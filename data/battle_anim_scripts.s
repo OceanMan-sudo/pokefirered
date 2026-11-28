@@ -11538,8 +11538,6 @@ Move_BULLDOZE:
 	createvisualtask AnimTask_HorizontalShake, 5, ANIM_TARGET, 6, 40
 	createvisualtask AnimTask_HorizontalShake, 5, ANIM_DEF_PARTNER, 6, 40
 	createvisualtask AnimTask_HorizontalShake, 5, ANIM_ATK_PARTNER, 6, 40
-	createsprite gDirtMoundSpriteTemplate, ANIM_ATTACKER, 1, 0, 0, 24
-	createsprite gDirtMoundSpriteTemplate, ANIM_ATTACKER, 1, 0, 1, 24
 	call BulldozeDirtUser
 	delay 8
 	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 0, 10

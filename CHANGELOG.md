@@ -3,24 +3,19 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 97 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 98 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
-- **New TMs and TM compatibility:** the seven swapped TMs, their icons, and who can learn each TM and HM.
-- **Level-up learnset reset:** Pokémon learn the original FireRed moves as they level.
-- **New egg moves:** breeding passes them down, including from lists longer than 10.
-- **Pallet Town clean-up:** the two people and nine doors are gone, and the house and lab doors still work.
-- **New game:** only a Potion in the PC, and no wild battles in the Pallet Town grass.
-- **Quick escape:** answering No, a much slower lead Pokémon, no box when it should not appear, the Smoke Ball and the Pokémon Tower ghost.
-- **Walled bosses switching** (testing in progress).
-- **Dragon Rage against Fairy types:** checked in a simulator only.
+- **Level-up rebuild:** most rebuilt families beyond the spot checks (starters, Butterfree, Beedrill, Meganium).
+- **Fae Voice for every Fairy type:** Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill and Mawile can now use TM15.
+- **Quick escape:** no box when it should not appear.
 - **Fairy move special cases:** Drain Kiss against Liquid Ooze, Fae Voice against Soundproof, and opponents using the spread moves.
 - **Multi-hit moves:** the new odds and accuracy.
-- **Reworked animations:** Bulldoze, Wild Charge and the Shell Smash shell break.
+- **Reworked animations:** Bulldoze (dirt mound under the user removed after your test), Wild Charge and the Shell Smash shell break.
 - **Four support moves:** Quiver Dance, Shell Smash, Aurora Veil and Tailwind.
 - **Five-turn weather abilities:** Drizzle, Drought, Sand Stream and Snow Warning.
 - **Ability fixes:** Solar Power's HP cost, hail immunity for Ice Body and Snow Cloak, the second-ability setting for trainers, and Seel's type.
@@ -90,11 +85,11 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Opponents send out the best matchup (Levels 2 and 3) or go in team order (Level 1) | Tested |
 | Level 3 trainers save the last Pokémon in their team for last | Tested |
 | Trainer AI uses the Physical/Special split; Facade and sandstorm/hail stalling mistakes corrected | Battles tested with nothing odd; these decisions not checked one by one |
-| Faster bosses use healing moves when hurt; Sp. Atk-lowering logic checks Sp. Atk | Not yet tested |
+| Faster bosses use healing moves when hurt; Sp. Atk-lowering logic checks Sp. Atk | Partly tested (Misty's Starmie uses Recover) |
 | Trainer AI accounts for Soundproof against Boomburst and Hyper Voice, immunities against Overheat-type moves, and new weather abilities | Not yet tested |
-| Level 3 trainers switch out when nothing they have can affect your Pokémon and a teammate can | Not yet tested |
+| Level 3 trainers switch out when nothing they have can affect your Pokémon and a teammate can | Tested |
 | Double battle enemy switching slip fixed (BUG-19) | Not yet tested |
-| Trainer AI no longer uses Dragon Rage on Pokémon immune to it | Not yet tested |
+| Trainer AI no longer uses Dragon Rage on Pokémon immune to it | Tested |
 | Trainer AI recognises Snow Warning's hail | Not yet tested |
 | Level 3 trainers also favor Sunny Day with Chlorophyll when slower, and Hail when it opens up Aurora Veil | Not yet tested |
 
@@ -112,7 +107,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Sturdy also leaves its Pokémon with 1 HP after a hit that would knock it out from full HP. Trainer AI updated to match | Tested; trainer AI decisions not checked one by one |
 | Magma Armor also takes in Water moves and heals from them, like Water Absorb. Trainer AI updated to match, and now allows for Water Absorb when choosing its next Pokémon | Tested; trainer AI decisions not checked one by one |
 | Slugma and Magcargo no longer have Water Absorb; Magma Armor is their only ability. A species with one ability now always shows it, including Pokémon caught when it had two | Not yet tested |
-| Quick escape: hold B as a wild Pokémon slides in to be asked about escaping | Partly tested (escaping, Run Away, Arena Trap) |
+| Quick escape: hold B as a wild Pokémon slides in to be asked about escaping | Partly tested (all but the no-box cases) |
 
 ### Fairy type
 | Change | In-game status |
@@ -133,7 +128,8 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Sky Attack: special, 140 power, 90 accuracy, 5 PP, lowers the user's Sp. Atk by two stages; no longer boosted by Reckless | Tested |
 | Rock Slide flinch chance 30%→20%; Double Slap is Fairy | Tested |
 | Multi-hit moves use modern odds for 2, 3, 4 and 5 hits (35/35/15/15%); Pin Missile accuracy 95, Bone Rush and Rock Blast 90; Bullet Seed 25 power | Not yet tested (odds checked outside the game) |
-| New moves: Close Combat, Brave Bird, Wild Charge, Icicle Crash, Iron Head, Bug Buzz, Power Gem, Energy Ball, Bulldoze and Snarl with animations; new effects for Close Combat and Bulldoze; Bug Buzz and Snarl blocked by Soundproof | Tested, except the reworked Bulldoze and Wild Charge animations |
+| New moves: Close Combat, Brave Bird, Wild Charge, Icicle Crash, Iron Head, Bug Buzz, Power Gem, Energy Ball, Bulldoze and Snarl with animations; new effects for Close Combat and Bulldoze; Bug Buzz and Snarl blocked by Soundproof | Tested, except the reworked Wild Charge animation and Bulldoze's latest change |
+| Bulldoze animation: no dirt mound under the user | Not yet tested |
 | New moves: Quiver Dance, Shell Smash, Aurora Veil and Tailwind with animations and trainer AI; four new effects; Brick Break removes Aurora Veil | Not yet tested |
 | Animations fixed or redrawn: Earth Power, X-Scissor, Poison Jab, Seed Bomb, Aqua Jet, Roost, Psycho Power, Dragon Pulse, Dark Pulse, Flash Cannon, Focus Blast, Shadow Claw, Shadow Sneak | Tested (Psycho Power and Shadow Claw after a second pass) |
 
@@ -147,14 +143,14 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Rock Tunnel dark again | Tested |
 | Prompt to use another Repel; prices 350/500/700 → 10/20/30 | Tested |
 | Pewter City aide gives a starter type booster from Mom instead of the Running Shoes | Tested |
-| TM moves swapped: TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam, TM43 Bulldoze, TM45 Will-O-Wisp, TM48 X-Scissor, TM49 Dark Pulse (new Bug and Fairy TM icon colors) | Not yet tested |
-| TM and HM compatibility rebuilt from Generation 1–9 data (see below) | Not yet tested |
-| Egg moves updated from the same games; up to 32 per Pokémon (was 10) | Not yet tested |
-| Level-up learnsets reset to the original FireRed lists, ahead of a rebuild | Not yet tested |
-| Starter families (9 Pokémon) rebuilt from your old lists; Blastoise gains Aura Sphere at level 1 | Not yet tested |
+| TM moves swapped: TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam, TM43 Bulldoze, TM45 Will-O-Wisp, TM48 X-Scissor, TM49 Dark Pulse (new Bug and Fairy TM icon colors) | Tested |
+| TM and HM compatibility rebuilt from Generation 1–9 data (see below) | Tested (spot checks) |
+| Egg moves updated from the same games; up to 32 per Pokémon (was 10) | Tested |
+| Level-up learnsets reset to the original FireRed lists, ahead of a rebuild | Tested |
+| Starter families (9 Pokémon) rebuilt from your old lists; Blastoise gains Aura Sphere at level 1 | Tested |
 | Caterpie, Weedle and Pidgey families rebuilt from your old lists | Not yet tested |
-| Evolution moves added (Butterfree: Confusion, Beedrill: Leech Life) | Not yet tested |
-| Butterfree can have Tinted Lens and Beedrill Adaptability | Not yet tested |
+| Evolution moves added (Butterfree: Confusion, Beedrill: Leech Life) | Tested |
+| Butterfree can have Tinted Lens and Beedrill Adaptability | Tested |
 | Rattata, Spearow and Ekans families rebuilt; Fearow gets Brave Bird and Sniper | Not yet tested |
 | Pikachu, Sandshrew and Nidoran♀ families rebuilt; Sandshrew family can have Sand Rush; Nidoqueen has Sheer Force | Not yet tested |
 | Nidoran♂, Clefairy and Vulpix families rebuilt; Nidoking has Sheer Force | Not yet tested |
@@ -183,7 +179,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Pinsir learns Fury Cutter at 15, X-Scissor at 32 and Submission at 35 | Not yet tested |
 | Gastly learns Dark Pulse at 45 (Haunter and Gengar at 49); Venonat line Poison Fang at 19; Rhyhorn line Bulldoze at 15 | Not yet tested |
 | Slowking has Regenerator in place of Oblivious | Not yet tested |
-| Chikorita, Cyndaquil and Totodile families rebuilt; Meganium learns Petal Dance on evolving | Not yet tested |
+| Chikorita, Cyndaquil and Totodile families rebuilt; Meganium learns Petal Dance on evolving | Partly tested (Meganium's Petal Dance) |
 
 ### Rules, options and screens
 | Change | In-game status |
@@ -206,7 +202,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Self-hit damage uses its own move; Technician no longer boosts it (BUG-05) | Tested |
 | Victory music plays after knocking out a wild Pokémon (BUG-06) | Tested |
 | Upper limit restored on items usable on Pokémon (BUG-12) | Tested |
-| Removed the added Pallet Town grass encounters (BUG-01) | Not yet tested |
+| Removed the added Pallet Town grass encounters (BUG-01) | Tested |
 
 ### Test tools and clean-up
 | Change | In-game status |
@@ -215,8 +211,8 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Temporary debug menu for testing (warp, Pokémon, items, progress, heal) | Tested |
 | Debug menu: Teach Move option | Tested |
 | Debug menu: Ability option, to give a party Pokémon any ability | Tested |
-| Pallet Town clean-up: removed the Giovanni and chef who set story flags, and the nine warp doors | Not yet tested |
-| New game PC back to the original single Potion | Not yet tested |
+| Pallet Town clean-up: removed the Giovanni and chef who set story flags, and the nine warp doors | Tested |
+| New game PC back to the original single Potion | Tested |
 | Removed the unused `Tester` script from Route 2 | Not needed (nothing used it) |
 
 Apart from the TM/HM compatibility and egg move updates, the Claude-assisted changes made few edits to Pokémon data and none to trainer teams (other than Brock's Geodude ability). Species data edits include the 18 Fairy retypes, Clefable's two stats and Seel's type. The only wild encounter edit is the Pallet Town grass. Level-up learnsets were reset to the original at your request, and the only tutor compatibility edit is the three punches, approved by you.
@@ -456,7 +452,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 
 | TM | Move | Pokémon that can learn it |
 |---|---|---|
-| 15 | Fae Voice | 29 |
+| 15 | Fae Voice | 36 |
 | 20 | Thunder Wave | 111 |
 | 41 | Dazzle Gleam | 63 |
 | 43 | Bulldoze | 148 |
@@ -464,7 +460,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | 48 | X-Scissor | 35 |
 | 49 | Dark Pulse | 51 |
 
-**Hand-picked additions** for Pokémon whose type you changed: Farfetch'd can use Bulk Up and Brick Break; Doduo and Dodrio can use Earthquake, Dig and Bulldoze (included in the Bulldoze count above).
+**Hand-picked additions** for Pokémon whose type you changed: Farfetch'd can use Bulk Up and Brick Break; Doduo and Dodrio can use Earthquake, Dig and Bulldoze (included in the Bulldoze count above). Every Fairy type can use TM15 Fae Voice; seven of them (Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill, Mawile) were added by hand (included in the count above).
 
 **Your earlier additions (`master`).** 23 Pokémon gained moves. None lost any.
 

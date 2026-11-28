@@ -338,7 +338,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
-Ticked items: you reported on 27 November 2026 that they work.
+Ticked items: you reported on 27 or 28 November 2026 that they work.
 - [x] Koga, Erika and Lt. Surge teams (committed as "UNTESTED"), plus the later edits to Sabrina, Blaine and others
 - [x] Sandstorm, hail, Solar Power and Blizzard changes
 - [x] TM changes: duplicates, shops, Game Corner, selling and holding
@@ -352,16 +352,16 @@ Ticked items: you reported on 27 November 2026 that they work.
 - [x] Repel prompt (yes, no, and with no Repels left) and shop prices
 - [x] Mom's gift in Pewter City, for each starter if possible
 - [x] Debug menu: every option (hold B, press SELECT)
-- [ ] New TMs: each of the seven shows the right name, color and move, and teaches it
-- [ ] TM and HM compatibility: spot-check a few Pokémon (Houndoom takes TM49 Dark Pulse and TM45 Will-O-Wisp; Charmander cannot take TM15)
-- [ ] Starter moves: Charmander learns Smokescreen at level 3; Blastoise can relearn Aura Sphere
-- [ ] Level-up reset: Pokémon not yet rebuilt learn their original moves
-- [ ] Evolution moves: evolve a Metapod or Kakuna above level 10 (it should still learn Confusion or Leech Life)
-- [ ] Evolution moves: cancel an evolution with B (nothing new is learned)
-- [ ] New bug abilities: catch a few Caterpie and Weedle and evolve them; some should get Tinted Lens or Adaptability
-- [ ] Egg moves: breed a father that knows a new egg move and check the hatched Pokémon has it
-- [ ] Pallet Town after the clean-up: the two people and nine doors are gone, and the house and lab doors still work
-- [ ] A new game: only a Potion in the PC, and no wild battles in the Pallet Town grass
+- [x] New TMs: each of the seven shows the right name, color and move, and teaches it
+- [x] TM and HM compatibility: spot-check a few Pokémon (Houndoom takes TM49 Dark Pulse and TM45 Will-O-Wisp; Charmander cannot take TM15)
+- [x] Starter moves: Charmander learns Smokescreen at level 3; Blastoise can relearn Aura Sphere
+- [x] Level-up reset: Pokémon not yet rebuilt learn their original moves
+- [x] Evolution moves: evolve a Metapod or Kakuna above level 10 (it should still learn Confusion or Leech Life)
+- [x] Evolution moves: cancel an evolution with B (nothing new is learned)
+- [x] New bug abilities: catch a few Caterpie and Weedle and evolve them; some should get Tinted Lens or Adaptability
+- [x] Egg moves: breed a father that knows a new egg move and check the hatched Pokémon has it
+- [x] Pallet Town after the clean-up: the two people and nine doors are gone, and the house and lab doors still work
+- [x] A new game: only a Potion in the PC, and no wild battles in the Pallet Town grass
 - [x] Level cap in battle: a Pokémon stops exactly at the cap, gains no EXP after that, and one below the cap still gains normally
 - [x] Level cap with Rare Candies: no effect at the cap, works again after the next badge
 - [x] A Pokémon at the cap still gains EVs, and its stats rise after the battle
@@ -373,20 +373,20 @@ Ticked items: you reported on 27 November 2026 that they work.
 - [x] A new game starts with Set style, level cap on, trainer battle items off and auto run off
 - [x] Quick escape: holding B as a wild Pokémon slides in shows "Try to escape?" with the cursor on Yes
 - [x] Quick escape: Yes gets you away
-- [ ] Quick escape: No (or pressing B again) starts the battle normally
-- [ ] Quick escape with a much slower lead Pokémon: "Can't escape!", your Pokémon comes out and the wild one moves first with no choice for you
+- [x] Quick escape: No (or pressing B again) starts the battle normally
+- [x] Quick escape with a much slower lead Pokémon: "Can't escape!", your Pokémon comes out and the wild one moves first with no choice for you
 - [ ] Quick escape: no box when B is not held, or in trainer battles and the Safari Zone
 - [x] Quick escape with Run Away: always escapes, with the ability message
 - [x] Quick escape against Arena Trap
-- [ ] Quick escape with a Smoke Ball: always escapes, with the item message
-- [ ] Quick escape in Pokémon Tower (ghost battle)
+- [x] Quick escape with a Smoke Ball: always escapes, with the item message
+- [x] Quick escape in Pokémon Tower (ghost battle)
 - [x] Trainer AI, beginner (Bug Catcher, Youngster, Lass): sends Pokémon out in team order
 - [x] Trainer AI, mid-level (Hiker, Channeler, Team Rocket): takes a knockout when your Pokémon is low
 - [x] Trainer AI, gym leader: after a knockout, sends out a sensible matchup and keeps the last team member for last
 - [x] Trainer AI: a double battle plays through without problems
-- [ ] Trainer AI: Misty's Starmie uses Recover when hurt
-- [ ] Walled boss: with a level 39 Chansey against Sabrina, Mr. Mime switches to Girafarig on the first turn
-- [ ] Walled boss: it does not switch this way two turns in a row
+- [x] Trainer AI: Misty's Starmie uses Recover when hurt
+- [x] Walled boss: with a level 39 Chansey against Sabrina, Mr. Mime switches to Girafarig on the first turn
+- [x] Walled boss: it does not switch this way two turns in a row
 - [x] Debug menu, Teach Move: fills an empty slot, replaces a chosen move when there are four, B cancels, and a known move is refused
 - [x] Fairy label: correct on the summary screen (both pages with types), when replacing a move, and in the Pokédex
 - [x] Fairy matchups against Clefairy: Dragon Claw (337) has no effect; Sludge Bomb (188) and Steel Wing (211) are super effective; Brick Break (280) and Crunch (242) are not very effective
@@ -394,7 +394,7 @@ Ticked items: you reported on 27 November 2026 that they work.
 - [x] Charm (204), Sweet Kiss (186) and Moonlight (236) show as Fairy and still work
 - [x] Clefable has the new Defense and Sp. Def
 - [x] TM Case: opens normally and the disc colors look as before
-- [ ] Trainer AI: Lance's Gyarados and Dragonair do not use Dragon Rage on a Fairy Pokémon
+- [x] Trainer AI: Lance's Gyarados and Dragonair do not use Dragon Rage on a Fairy Pokémon
 - [x] Moonblast (381): move and animation
 - [x] Play Rough (382): move and animation
 - [x] Fairy Wind (383): move and animation
@@ -417,7 +417,9 @@ Ticked items: you reported on 27 November 2026 that they work.
 - [x] Bug Buzz (392): animation; no effect on Soundproof
 - [x] Power Gem (393): animation
 - [x] Energy Ball (394): animation
-- [ ] Bulldoze (395): reworked animation; your Pokémon charges forward without rising or showing its cut-off edge
+- [ ] Bulldoze (395): reworked animation; your Pokémon charges forward without rising or showing its cut-off edge, and no dirt mound appears under it (the rest passed on 28 November)
+- [ ] Fae Voice TM15: Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill and Mawile can learn it
+- [x] Meganium learns Petal Dance when it evolves
 - [x] Bulldoze (395): damage and Speed drop
 - [x] Snarl (396): animation; in a double battle both opponents lose Sp. Atk
 - [ ] Moves 387 to 396 used by an opponent look right too
