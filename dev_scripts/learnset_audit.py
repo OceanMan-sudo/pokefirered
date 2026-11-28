@@ -15,7 +15,7 @@ LEARNSETS.md). Include a whole family, or the family checks are skipped.
 import re
 import sys
 
-MAX_MOVES = 20
+MAX_MOVES = int(re.search(r"#define MAX_LEVEL_UP_MOVES\s+(\d+)", open("include/constants/pokemon.h", encoding="utf-8").read()).group(1))
 LONG_GAP = 11       # levels from one move to the next that count as too long
 GAP_LIMIT = 50      # gaps starting at or after this level are ignored
 KNOWN_DUPLICATES = {("Metapod", "HARDEN"), ("Kakuna", "HARDEN"), ("Hitmontop", "REVENGE")}

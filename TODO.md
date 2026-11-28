@@ -135,7 +135,8 @@ Do these before changing teams area by area, so work is not redone.
     - [x] Earlier attacks of their own type, reviewed one family at a time
   - [x] Sentret, Hoothoot and Ledyba families
   - [x] No moves one level apart in the rebuilt lists
-  - [ ] Spinarak, Chinchou and Togepi families (next)
+  - [x] Spinarak, Chinchou and Togepi families
+  - [ ] Natu, Mareep and Marill families (next)
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
@@ -166,6 +167,7 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Dratini family (Dragonite: second ability Multiscale), Mewtwo and Mew (no change)
   - [x] Chikorita, Cyndaquil and Totodile families (no change)
   - [x] Sentret, Hoothoot and Ledyba families (no change)
+  - [x] Spinarak, Chinchou and Togepi families (no change)
 - [ ] After all learnsets are done: a generated `pokedex/` folder (index plus one page per Pokémon) with types, base stats, abilities, evolution, level-up, TM/HM, tutor and egg moves, locations, and what changed from the original game. Rebuild it after each change
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
 - [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work
@@ -424,6 +426,8 @@ Ticked items: you reported on 27 or 28 November 2026 that they work.
 - [ ] Bulldoze (395): reworked animation; your Pokémon charges forward without rising or showing its cut-off edge, and no dirt mound appears under it (the rest passed on 28 November)
 - [ ] Ledian can learn TM48 X-Scissor
 - [ ] Furret learns Agility and Noctowl Night Shade when they evolve
+- [ ] Ariados learns Swords Dance on evolving; Togepi learns Fairy Wind at 7
+- [ ] Move relearner with a Pokémon that has more than 20 level-up moves (Ariados above level 51): all are listed, CANCEL works, and the screen looks normal
 - [ ] Fae Voice TM15: Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill, Mawile and the Whismur line can learn it
 - [x] Meganium learns Petal Dance when it evolves
 - [x] Bulldoze (395): damage and Speed drop
