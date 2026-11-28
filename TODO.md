@@ -146,7 +146,8 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Teddiursa, Slugma and Swinub families
   - [x] Corsola, Remoraid and Delibird families (plus Aurora Veil for Lapras)
   - [x] Mantine, Skarmory and Houndour families (plus Quiver Dance for Butterfree)
-  - [ ] Quiver Dance for Venomoth and Bellossom; spots for Energy Ball and Scorch Sand (being discussed)
+  - [x] Quiver Dance for Venomoth (47) and Bellossom (42)
+  - [ ] Scorch Sand for Magcargo (level being discussed); later Gen 3 candidates: Numel line, Baltoy line, Trapinch line, Groudon
   - [ ] Phanpy, Stantler and Smeargle families (next)
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
@@ -192,6 +193,7 @@ Do these before changing teams area by area, so work is not redone.
 - [ ] After all learnsets are done: a generated `pokedex/` folder (index plus one page per Pokémon) with types, base stats, abilities, evolution, level-up, TM/HM, tutor and egg moves, locations, and what changed from the original game. Rebuild it after each change
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
 - [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work
+- [ ] Energy Ball: no level-up spot for now; consider it as a move tutor move (owner, 28 November). Candidates later: Vileplume, Bellossom, Celebi, Ludicolo, Cradily
 - [ ] Decide whether the 7 remaining friendship evolutions should change
 - [ ] Plan where each missing Pokémon will come from (list at the end)
 

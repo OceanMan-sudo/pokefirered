@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 125 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 127 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -194,6 +194,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Teddiursa, Slugma and Swinub families rebuilt; Piloswine learns Bulldoze on evolving | Not yet tested |
 | Corsola, Remoraid and Delibird families rebuilt; Remoraid and Octillery have Sniper; Delibird has a full list with Aurora Veil; Lapras learns Aurora Veil at 40 | Not yet tested |
 | Mantine, Skarmory and Houndour families rebuilt; Skarmory learns Brave Bird in place of Sky Attack; Butterfree learns Quiver Dance in place of Tail Glow | Not yet tested |
+| Venomoth learns Quiver Dance at 47 and Bellossom at 42 | Not yet tested |
 
 ### Rules, options and screens
 | Change | In-game status |
@@ -567,6 +568,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Lapras follow-up | Aurora Veil at 40 |
 | Mantine, Skarmory and Houndour families | Done. Mantine learns Water Pulse at 27. Skarmory learns Metal Claw at 20 and Brave Bird at 55 in place of Sky Attack. Houndour and Houndoom learn Snarl at 22 |
 | Butterfree follow-up | Quiver Dance at 36 in place of Tail Glow |
+| Venomoth and Bellossom follow-up | Quiver Dance: Venomoth at 47, Bellossom at 42 |
 | One level apart, fixed | Bulbasaur family Razor Leaf 15→14; Squirtle family Tail Whip 3→1 and Bite 15→14; Sandshrew family Swift 21→20; Nidoran♀ and Nidoran♂ Flatter 32→31; Nidorina, Nidoqueen, Nidorino and Nidoking Toxic 30→31; Jigglypuff Hyper Voice 44→45; Zubat family Poison Fang 19→18; Paras family Spore 23→22; Venomoth Sludge Bomb 42→43; Psyduck family Psybeam 34→35; Bellsprout family Poison Powder 14→15 and Acid 20→19; Doduo family Uproar 30→29; Exeggcute family Poison Powder 22→23 and Sleep Powder 23→25; Cubone family False Swipe 27→26 |
 | All others | Still original |
 

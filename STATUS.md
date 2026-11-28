@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Generation 2 level-up lists, three families at a time |
-| Next step | Settle Quiver Dance for Venomoth and Bellossom and spots for Energy Ball and Scorch Sand, then show the Phanpy, Stantler and Smeargle families |
-| Last finished | Mantine, Skarmory and Houndour families rebuilt; Butterfree has Quiver Dance (28 November) |
+| Next step | Settle Scorch Sand's level on Magcargo, then show the Phanpy, Stantler and Smeargle families |
+| Last finished | Quiver Dance for Venomoth (47) and Bellossom (42) (28 November) |
 
 ## Learnset progress
 
@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Quiver Dance: Venomoth at 47; Bellossom on evolving (Sun Stone). Energy Ball and Scorch Sand: candidate list shown 28 November.
+- Scorch Sand for Magcargo: on evolving (33) or at 48 in place of Body Slam.
 
 ## Needs in-game testing
 
