@@ -35,7 +35,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 None blocking right now.
 
 ### To discuss later
-- **TM locations** for the seven swapped TMs, and Fae Voice's price (still 7500, Hyper Beam's old price).
+- **TM locations** for the seven swapped TMs, and Fae Voice's price (still 7500, Hyper Beam's old price). Include Sludge Bomb (TM36, Five Island Rocket Warehouse): it is the Gastly line's only Poison attack from a TM, and they learn none by level.
 - **Move tutors:** replace the weak original tutors. The Thunder Wave tutor duplicates TM20.
 - **Who gets the newest abilities.** Sap Sipper and Regenerator work but no Pokémon has them (the debug menu can give them out for testing).
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges. Taking on Koga before Erika means a cap of 34 against a team of up to level 43 (until this is settled, the cap can be switched off in Options).
@@ -131,7 +131,7 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Dratini family, Mewtwo and Mew (Generation 1 complete)
   - [ ] Review Generation 1 and agree on design rules before Generation 2 (next)
     - [x] Gaps of more than 10 levels before 50 filled
-    - [ ] Earlier attacks of their own type, reviewed one family at a time
+    - [x] Earlier attacks of their own type, reviewed one family at a time
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
