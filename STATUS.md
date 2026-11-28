@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Sunkern, Yanma and Wooper families (shown 28 November): Sunflora Ember on evolving and Petal Dance at 40; Yanma Silver Wind at 25 and Bug Buzz at 53; Quagsire Waterfall at 30. No ability changes.
 
 ## Needs in-game testing
 
