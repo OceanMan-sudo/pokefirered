@@ -40,7 +40,7 @@ Also keep in mind:
 
 Do not suggest a declined change again without a new reason.
 
-**Liked:** evolution moves at the evolution level or signature to the species; filling a missing attack of the Pokémon's own type; TM compatibility that follows changed types; Roost on birds; Solar Beam as a Grass type's last, "ultimate" move (Meganium: Giga Drain at 40, Solar Beam at 53); the abilities Tinted Lens, Adaptability, Sniper, Sand Rush, Sheer Force, Moxie, Iron Fist, Skill Link, Download, Multiscale, Regenerator (Slowking) and Poison Point in place of Stench.
+**Liked:** evolution moves at the evolution level or signature to the species; filling a missing attack of the Pokémon's own type; TM compatibility that follows changed types; Roost on birds; Solar Beam as a Grass type's last, "ultimate" move (Meganium: Giga Drain at 40, Solar Beam at 53); the abilities Tinted Lens, Adaptability, Sniper, Sand Rush, Sheer Force, Moxie, Iron Fist, Skill Link, Download, Multiscale, Regenerator (Slowking), Sap Sipper (Girafarig) and Poison Point in place of Stench.
 
 **Declined:**
 
@@ -71,6 +71,7 @@ Do not suggest a declined change again without a new reason.
 | Zapdos | Thunderbolt at 49 |
 | Shellder | Aqua Jet |
 | Ledian | Losing Swift ("an iconic part of its kit") or Silver Wind; X-Scissor is a TM for it instead |
+| Forretress | X-Scissor (it does not get the TM either) |
 | Gastly family | Sludge ("doesn't fit this pokemon"; it can learn Sludge Bomb by TM); Shadow Ball moved to 36 |
 
 ## Cleaning up the old lists
@@ -110,7 +111,7 @@ Check `src/data/battle_moves.h` before describing any move.
 
 - **Not in the game:** Bug Bite, Storm Throw, Hex, Payback, Sucker Punch, Venoshock, Sludge Wave, Phantom Force, Acid Spray, Cursed Body (ability). Do not add moves unless asked.
 - The 46 added moves are numbers 355 to 400. **Not yet on any level-up list:** Scorch Sand, Dazzle Gleam, Fae Voice, Icicle Crash, Energy Ball, Quiver Dance, Aurora Veil.
-- **Sap Sipper** works but no Pokémon has it.
+- **Sap Sipper:** Girafarig (second ability, at the owner's request).
 - **Fae Voice** (TM15) is this game's Disarming Voice. Every Fairy type can learn it; the other users follow the newer games.
 
 ## Making a change
