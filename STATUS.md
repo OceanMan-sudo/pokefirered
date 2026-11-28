@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Gligar, Snubbull and Qwilfish families (shown 28 November): Gligar Bulldoze at 25; Snubbull and Granbull Play Rough at 36; Qwilfish Waterfall at 43. No ability changes.
 
 ## Needs in-game testing
 
