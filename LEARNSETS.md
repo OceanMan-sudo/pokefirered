@@ -72,6 +72,7 @@ Do not suggest a declined change again without a new reason.
 | Shellder | Aqua Jet |
 | Ledian | Losing Swift ("an iconic part of its kit") or Silver Wind; X-Scissor is a TM for it instead |
 | Forretress | X-Scissor (it does not get the TM either) |
+| Gligar | Bulldoze by level-up (it keeps the TM) |
 | Gastly family | Sludge ("doesn't fit this pokemon"; it can learn Sludge Bomb by TM); Shadow Ball moved to 36 |
 
 ## Cleaning up the old lists
