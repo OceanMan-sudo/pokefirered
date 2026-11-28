@@ -38,7 +38,7 @@ Also keep in mind:
 
 Do not suggest a declined change again without a new reason.
 
-**Liked:** evolution moves at the evolution level or signature to the species; filling a missing attack of the Pokémon's own type; TM compatibility that follows changed types; Roost on birds; the abilities Tinted Lens, Adaptability, Sniper, Sand Rush, Sheer Force, Moxie, Iron Fist, Skill Link, Download, Multiscale, Regenerator (Slowking) and Poison Point in place of Stench.
+**Liked:** evolution moves at the evolution level or signature to the species; filling a missing attack of the Pokémon's own type; TM compatibility that follows changed types; Roost on birds; Solar Beam as a Grass type's last, "ultimate" move (Meganium: Giga Drain at 40, Solar Beam at 53); the abilities Tinted Lens, Adaptability, Sniper, Sand Rush, Sheer Force, Moxie, Iron Fist, Skill Link, Download, Multiscale, Regenerator (Slowking) and Poison Point in place of Stench.
 
 **Declined:**
 

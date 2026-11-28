@@ -130,9 +130,10 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Aerodactyl, Snorlax and the legendary birds
   - [x] Dratini family, Mewtwo and Mew (Generation 1 complete)
   - [x] Review Generation 1 and agree on design rules before Generation 2 (see [LEARNSETS.md](LEARNSETS.md))
-  - [ ] Chikorita, Cyndaquil and Totodile families (next)
+  - [x] Chikorita, Cyndaquil and Totodile families
     - [x] Gaps of more than 10 levels before 50 filled
     - [x] Earlier attacks of their own type, reviewed one family at a time
+  - [ ] Sentret, Hoothoot and Ledyba families (next)
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
@@ -161,6 +162,7 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Porygon line (second ability Download), Omanyte and Kabuto families (no change)
   - [x] Aerodactyl, Snorlax and the legendary birds (no change)
   - [x] Dratini family (Dragonite: second ability Multiscale), Mewtwo and Mew (no change)
+  - [x] Chikorita, Cyndaquil and Totodile families (no change)
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
 - [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work
 - [ ] Decide whether the 7 remaining friendship evolutions should change
