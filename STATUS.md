@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Murkrow, Misdreavus and Wobbuffet families (shown 28 November): Murkrow Drill Peck at 39 and Moxie as a second ability; Misdreavus Ominous Wind at 22 and Power Gem at 49; Wynaut and Wobbuffet unchanged; Unown keeps Hidden Power only.
 
 ## Needs in-game testing
 
