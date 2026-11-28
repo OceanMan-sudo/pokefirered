@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Phanpy, Stantler and Smeargle (shown 28 November): Phanpy and Donphan Bulldoze at 21; Donphan Magnitude on evolving (removing the one at 1); Stantler Extrasensory at 30 and Sap Sipper as a second ability; Smeargle unchanged.
 
 ## Needs in-game testing
 
