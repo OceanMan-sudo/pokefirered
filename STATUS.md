@@ -7,15 +7,15 @@
 | Item | State |
 |---|---|
 | Current focus | Generation 2 level-up lists, three families at a time |
-| Next step | Show the Mantine, Skarmory and Houndour families for review ([LEARNSETS.md](LEARNSETS.md)) |
-| Last finished | Corsola, Remoraid and Delibird families rebuilt; Aurora Veil for Delibird and Lapras (28 November) |
+| Next step | Settle Quiver Dance for Venomoth and Bellossom and spots for Energy Ball and Scorch Sand, then show the Phanpy, Stantler and Smeargle families |
+| Last finished | Mantine, Skarmory and Houndour families rebuilt; Butterfree has Quiver Dance (28 November) |
 
 ## Learnset progress
 
 | Group | State |
 |---|---|
 | Generation 1 | Rebuilt and reviewed, except Ditto (original list, which is only Transform) |
-| Generation 2 | Chikorita, Cyndaquil, Totodile, Sentret, Hoothoot, Ledyba, Spinarak, Chinchou, Togepi, Natu, Mareep, Marill, Sudowoodo, Hoppip, Aipom, Sunkern, Yanma, Wooper, Murkrow, Misdreavus, Wobbuffet, Girafarig, Pineco, Dunsparce, Gligar, Snubbull, Qwilfish, Shuckle, Heracross, Sneasel, Teddiursa, Slugma, Swinub, Corsola, Remoraid and Delibird families done |
+| Generation 2 | Chikorita, Cyndaquil, Totodile, Sentret, Hoothoot, Ledyba, Spinarak, Chinchou, Togepi, Natu, Mareep, Marill, Sudowoodo, Hoppip, Aipom, Sunkern, Yanma, Wooper, Murkrow, Misdreavus, Wobbuffet, Girafarig, Pineco, Dunsparce, Gligar, Snubbull, Qwilfish, Shuckle, Heracross, Sneasel, Teddiursa, Slugma, Swinub, Corsola, Remoraid, Delibird, Mantine, Skarmory and Houndour families done |
 | Later relatives already rebuilt | Crobat, Pichu, Cleffa, Igglybuff, Bellossom, Politoed, Espeon, Umbreon, Slowking, Steelix, Scizor, Kingdra, Porygon2, Tyrogue, Hitmontop, Smoochum, Elekid, Magby, Blissey |
 | All other species | Original FireRed lists |
 
@@ -25,12 +25,12 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Mantine, Skarmory and Houndour families (shown 28 November): Mantine Water Pulse at 27; Skarmory Metal Claw at 20 and Brave Bird at 55 in place of Sky Attack; Houndour and Houndoom Snarl at 22. No ability changes.
+- Quiver Dance: Venomoth at 47; Bellossom on evolving (Sun Stone). Energy Ball and Scorch Sand: candidate list shown 28 November.
 
 ## Needs in-game testing
 
 - The 28 November checks passed (TMs, egg moves, starters, evolution moves, Pallet Town, quick escape, Misty, Lance, Sabrina).
-- Still open: the move relearner with more than 20 moves, the Sentret to Delibird families and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-17 and BUG-19.
+- Still open: the move relearner with more than 20 moves, the Sentret to Houndour families and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-17 and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 
 ## Later
