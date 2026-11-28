@@ -11,6 +11,7 @@ Read this with [CLAUDE.md](CLAUDE.md) before working on learnsets, abilities or 
 ### Layout of a review
 
 - Start from the owner's old list (on `master`) and clean up the inconsistencies. Do not just repeat it: add your own suggestions.
+- Show each species' **whole level-up list** with the suggestions in place (the owner asked for this on 28 November), not only the changes.
 - **Bold every suggested change**, and say it is not in the game yet.
 - Include each species' abilities, with any suggested ability change in bold.
 - Give a short reason for each suggestion, and say when a move from the newer games is not in this game.

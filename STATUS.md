@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Sudowoodo, Hoppip and Aipom families (shown 28 November): Sudowoodo Rock Slide at 37 and Slam at 41 (swapped); Hoppip, Skiploom and Jumpluff Tailwind at 30; Aipom Fake Out at 13 and Double-Edge at 44. No ability changes.
 
 ## Needs in-game testing
 
