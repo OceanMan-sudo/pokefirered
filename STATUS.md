@@ -25,7 +25,8 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Sentret, Hoothoot and Ledyba families (shown 28 November): Furret Rollout at 15 and Agility on evolving; Noctowl Night Shade on evolving and Air Cutter in place of Wing Attack at 27; Ledian Aerial Ace in place of Swift at 24 and X-Scissor in place of Silver Wind at 33. No ability changes.
+- Sentret, Hoothoot and Ledyba families: Ledian is settled (keeps its list; TM48 X-Scissor added). Still open: Furret Rollout at 15 with Agility on evolving (both at 15); Noctowl Night Shade on evolving, Take Down moved from 21 to 23 so nothing is one level apart, and Air Cutter in place of Wing Attack at 27.
+- New rule (no moves one level apart): 20 rebuilt Generation 1 lists break it, for example Ivysaur 15/16 and Nidorina 29/30. Offered to fix them in one pass.
 
 ## Needs in-game testing
 

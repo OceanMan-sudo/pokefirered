@@ -28,6 +28,7 @@ In the owner's words:
 - "Sometimes this stuff is just for flavor."
 - "The philosophy is this: aqua jet makes no sense on them, clamp makes sense and fits as a first water move, shell smash is a new move we added that this line is famous for. When it doubt, reference mine with what's in the current games. The changes shouldnt be so much that they're unrecognizable or make no sense. Keep flavor in mind."
 - "after 50 I'm not too concerned but 10 levels without a move is too long"
+- No Pokémon should learn moves one level apart (for example 20 and 21). Check evolution moves too: they count at the usual evolution level.
 
 Also keep in mind:
 
@@ -68,6 +69,7 @@ Do not suggest a declined change again without a new reason.
 | Kabutops | Rock Slide |
 | Zapdos | Thunderbolt at 49 |
 | Shellder | Aqua Jet |
+| Ledian | Losing Swift ("an iconic part of its kit") or Silver Wind; X-Scissor is a TM for it instead |
 | Gastly family | Sludge ("doesn't fit this pokemon"; it can learn Sludge Bomb by TM); Shadow Ball moved to 36 |
 
 ## Cleaning up the old lists

@@ -418,6 +418,7 @@ Ticked items: you reported on 27 or 28 November 2026 that they work.
 - [x] Power Gem (393): animation
 - [x] Energy Ball (394): animation
 - [ ] Bulldoze (395): reworked animation; your Pokémon charges forward without rising or showing its cut-off edge, and no dirt mound appears under it (the rest passed on 28 November)
+- [ ] Ledian can learn TM48 X-Scissor
 - [ ] Fae Voice TM15: Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill, Mawile and the Whismur line can learn it
 - [x] Meganium learns Petal Dance when it evolves
 - [x] Bulldoze (395): damage and Speed drop
