@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Shuckle, Heracross and Sneasel (shown 28 November): Shuckle unchanged; Heracross Close Combat at 46 in place of Superpower, and optionally Moxie in place of Swarm; Sneasel Icicle Crash at 47.
 
 ## Needs in-game testing
 
