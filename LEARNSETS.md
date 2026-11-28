@@ -1,16 +1,6 @@
 # LEARNSETS.md — working notes for movesets, abilities and rebalancing
 
-Read this with [CLAUDE.md](CLAUDE.md) before working on learnsets, abilities or stats. It records what the owner has asked for and decided, so a new chat can carry on. Update it when a decision is made.
-
-## Where things stand (28 November 2026)
-
-| Item | State |
-|---|---|
-| Level-up lists | The first generation is rebuilt and reviewed, except Ditto (original list, which is only Transform) |
-| Later relatives already rebuilt | Crobat, Pichu, Cleffa, Igglybuff, Bellossom, Politoed, Espeon, Umbreon, Slowking, Steelix, Scizor, Kingdra, Porygon2, Tyrogue, Hitmontop, Smoochum, Elekid, Magby, Blissey |
-| All other species | Original FireRed lists |
-| **Next** | Generation 2, three families at a time, starting with the Chikorita, Cyndaquil and Totodile families |
-| In-game testing | The owner planned to test the latest changes. Ask for results; mark [CHANGELOG.md](CHANGELOG.md) rows tested only when the owner reports it |
+Read this with [CLAUDE.md](CLAUDE.md) before working on learnsets, abilities or stats. It records what the owner has asked for and decided, so a new chat can carry on. Update it when a decision is made. Progress and the next step are in [STATUS.md](STATUS.md).
 
 ## How a round works
 
@@ -141,7 +131,8 @@ python3 dev_scripts/learnset_audit.py Chikorita Bayleef Meganium
 | `CHANGELOG.md` | Commit count near the top; a row in the learnset group table above "All others"; a "Not yet tested" row; the evolution-move paragraph; the ability table (in species-number order) and its total |
 | `DESIGN.md` | The "Done" list of families; the evolution-move sentence; the ability total and the "Pokémon" column of the ability table; the count and names of added moves in use |
 | `TODO.md` | Tick the family in the learnset and ability lists |
-| This file | "Where things stand" and any new decision |
+| `STATUS.md` | Progress, next step, anything waiting on the owner and what needs testing |
+| This file | Any new decision |
 
 5. Run `git diff --check`, commit, push to `claude-edits`, and give the owner the commands to get it: `git pull`, then `make`.
 

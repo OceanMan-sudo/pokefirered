@@ -2,7 +2,7 @@
 
 A Pokémon FireRed ROM hack built on the [pret/pokefirered](https://github.com/pret/pokefirered) decompilation. An in-game character calls it "Super POKéMON FireRed II Turbo HD Remix".
 
-Related files: [DESIGN.md](DESIGN.md) (how the game plays) · [TODO.md](TODO.md) (roadmap) · [CHANGELOG.md](CHANGELOG.md) (what changed) · [BUGS.md](BUGS.md) (known problems) · [LEARNSETS.md](LEARNSETS.md) (movesets, abilities and rebalancing: **read before that work**)
+Related files: [STATUS.md](STATUS.md) (where things stand: **read first**) · [DESIGN.md](DESIGN.md) (how the game plays) · [TODO.md](TODO.md) (roadmap) · [CHANGELOG.md](CHANGELOG.md) (what changed) · [BUGS.md](BUGS.md) (known problems) · [LEARNSETS.md](LEARNSETS.md) (movesets, abilities and rebalancing: **read before that work**)
 
 ## Working agreements
 
@@ -13,6 +13,15 @@ These are the owner's standing instructions.
 3. Work on the `claude-edits` branch. Leave `master` untouched.
 4. The owner is new to the terminal. Give copy-and-paste commands and plain explanations.
 5. **Remind the owner to remove the debug menu** before version 1 is finished. Steps are in [TODO.md](TODO.md) under "Removing the debug menu".
+6. **Any chat must be able to carry on.** Follow the steps below.
+
+### Starting and finishing work
+
+- **At the start of a chat:** get the latest `claude-edits`, then read [STATUS.md](STATUS.md). Read other files when the task calls for them.
+- **Whenever something is changed, decided or left unanswered:** update [STATUS.md](STATUS.md) and the file that holds that fact, then commit and push. Do this as you go, not at the end. These note updates need no separate approval.
+- Keep `STATUS.md` to one screen. Record each fact in one place and link to it.
+- If the notes and the game files disagree, trust the files, tell the owner and fix the notes.
+- Changes should come from one chat at a time. Pull before editing, and never force-push.
 
 ## Repository and history
 
