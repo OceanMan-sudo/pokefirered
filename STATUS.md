@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Sentret, Hoothoot and Ledyba families (shown 28 November): Furret Rollout at 15 and Agility on evolving; Noctowl Night Shade on evolving and Air Cutter in place of Wing Attack at 27; Ledian Aerial Ace in place of Swift at 24 and X-Scissor in place of Silver Wind at 33. No ability changes.
 
 ## Needs in-game testing
 
