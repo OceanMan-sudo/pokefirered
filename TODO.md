@@ -139,7 +139,8 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Natu, Mareep and Marill families
   - [x] Sudowoodo, Hoppip and Aipom families
   - [x] Sunkern, Yanma and Wooper families
-  - [ ] Murkrow, Misdreavus and Wobbuffet families (next; Unown keeps Hidden Power only, like Ditto)
+  - [x] Murkrow, Misdreavus and Wobbuffet families (Unown keeps Hidden Power only, like Ditto)
+  - [ ] Girafarig, Pineco and Dunsparce families (next)
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
@@ -174,6 +175,7 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Natu, Mareep and Marill families (no change)
   - [x] Sudowoodo, Hoppip and Aipom families (no change)
   - [x] Sunkern, Yanma and Wooper families (no change)
+  - [x] Murkrow (second ability Moxie), Misdreavus and Wobbuffet families (no change)
 - [ ] After all learnsets are done: a generated `pokedex/` folder (index plus one page per Pokémon) with types, base stats, abilities, evolution, level-up, TM/HM, tutor and egg moves, locations, and what changed from the original game. Rebuild it after each change
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
 - [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work
