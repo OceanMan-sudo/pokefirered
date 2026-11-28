@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Natu, Mareep and Marill families (shown 28 November): Natu and Xatu Psybeam at 28; Mareep, Flaaffy and Ampharos Shock Wave at 20; Marill and Azumarill Play Rough at 25. No ability changes.
 
 ## Needs in-game testing
 
