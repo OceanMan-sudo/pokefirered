@@ -25,7 +25,8 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Girafarig, Pineco and Dunsparce families (shown 28 November): Girafarig Hyper Voice at 40; Forretress Iron Head on evolving and X-Scissor at 47; Dunsparce Headbutt at 18 and Body Slam at 41 in place of Take Down. No ability changes.
+- Wynaut learns nothing between hatching at 5 and level 15 (the original list). Leave it?
 
 ## Needs in-game testing
 
