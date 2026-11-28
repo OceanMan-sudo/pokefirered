@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 98 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 99 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -11,7 +11,7 @@ Tables were generated from the game files, so they show the **net difference** f
 Claude-assisted changes you have not yet reported as working.
 
 - **Level-up rebuild:** most rebuilt families beyond the spot checks (starters, Butterfree, Beedrill, Meganium).
-- **Fae Voice for every Fairy type:** Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill and Mawile can now use TM15.
+- **Fae Voice for every Fairy type:** Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill and Mawile, plus the Whismur line, can now use TM15.
 - **Quick escape:** no box when it should not appear.
 - **Fairy move special cases:** Drain Kiss against Liquid Ooze, Fae Voice against Soundproof, and opponents using the spread moves.
 - **Multi-hit moves:** the new odds and accuracy.
@@ -452,7 +452,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 
 | TM | Move | Pokémon that can learn it |
 |---|---|---|
-| 15 | Fae Voice | 36 |
+| 15 | Fae Voice | 39 |
 | 20 | Thunder Wave | 111 |
 | 41 | Dazzle Gleam | 63 |
 | 43 | Bulldoze | 148 |
@@ -460,7 +460,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | 48 | X-Scissor | 35 |
 | 49 | Dark Pulse | 51 |
 
-**Hand-picked additions** for Pokémon whose type you changed: Farfetch'd can use Bulk Up and Brick Break; Doduo and Dodrio can use Earthquake, Dig and Bulldoze (included in the Bulldoze count above). Every Fairy type can use TM15 Fae Voice; seven of them (Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill, Mawile) were added by hand (included in the count above).
+**Hand-picked additions** for Pokémon whose type you changed: Farfetch'd can use Bulk Up and Brick Break; Doduo and Dodrio can use Earthquake, Dig and Bulldoze (included in the Bulldoze count above). Every Fairy type can use TM15 Fae Voice; seven of them (Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill, Mawile) were added by hand, as were Whismur, Loudred and Exploud, which get it as an egg move in newer games (included in the count above).
 
 **Your earlier additions (`master`).** 23 Pokémon gained moves. None lost any.
 

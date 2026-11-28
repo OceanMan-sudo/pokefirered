@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | Generation 2 level-up lists, three families at a time |
 | Next step | Show the Sentret, Hoothoot and Ledyba families for review ([LEARNSETS.md](LEARNSETS.md)) |
-| Last finished | Owner's test of the 28 November build passed; Bulldoze's dirt mound under the user removed; every Fairy type can use TM15 Fae Voice |
+| Last finished | Owner's test of the 28 November build passed; Bulldoze's dirt mound under the user removed; every Fairy type and the Whismur line can use TM15 Fae Voice |
 
 ## Learnset progress
 
@@ -21,16 +21,16 @@
 
 ## Waiting on the owner
 
-- Answer the Whismur line question below.
+Nothing right now.
 
 ## Suggested and not yet answered
 
-- Give TM15 Fae Voice to Whismur, Loudred and Exploud too (they get Disarming Voice as an egg move in newer games). Every other Pokémon here that learns it in newer games already can.
+None.
 
 ## Needs in-game testing
 
 - The 28 November checks passed (TMs, egg moves, starters, evolution moves, Pallet Town, quick escape, Misty, Lance, Sabrina).
-- Still open: the Bulldoze animation after its fix, Fae Voice on the seven Fairy types, the rebuilt families beyond the spot checks, and BUG-17 and BUG-19.
+- Still open: the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-17 and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 
 ## Later
