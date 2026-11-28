@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | Generation 2 level-up lists, three families at a time |
 | Next step | Wait for the owner's Sap Sipper test, remove the temporary Pallet Town Stantler, then show Miltank and the legendary beasts |
-| Last finished | Phanpy, Stantler and Smeargle families rebuilt; temporary wild Stantler in Pallet Town for testing (28 November) |
+| Last finished | Debug menu: Battle (wild or boss) and Walk through walls added (28 November) |
 
 ## Learnset progress
 
@@ -22,10 +22,11 @@
 ## Waiting on the owner
 
 - Test Sap Sipper on the temporary wild Stantler in Pallet Town (steps in [TODO.md](TODO.md#waiting-to-be-tested)). Remove the test table afterwards.
+- Try the new debug menu options: Battle and Walk through walls.
 
 ## Suggested and not yet answered
 
-- Three new debug menu options (asked 28 November, plan shown, waiting for go-ahead): walk through walls (on/off, not saved), a wild battle with a chosen species and level, and a rematch with any Gym Leader, Elite Four member, Champion or Giovanni without changing story progress.
+None.
 
 ## Needs in-game testing
 

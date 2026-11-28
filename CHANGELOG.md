@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 130 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 132 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -227,6 +227,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Temporary Pallet Town test characters (Aura Sphere giver, two move tutors) | Removed 27 November 2026 |
 | **Temporary:** level 10 Stantler as the only wild Pokémon in the Pallet Town grass (FireRed), to test Sap Sipper. It brings back BUG-01 while in place | In place; remove after your test |
 | Temporary debug menu for testing (warp, Pokémon, items, progress, heal) | Tested |
+| Debug menu additions: wild battle of your choice, Gym Leader / Elite Four / Champion / Giovanni battles that do not count, walk through walls | Not yet tested |
 | Debug menu: Teach Move option | Tested |
 | Debug menu: Ability option, to give a party Pokémon any ability | Tested |
 | Pallet Town clean-up: removed the Giovanni and chef who set story flags, and the nine warp doors | Tested |

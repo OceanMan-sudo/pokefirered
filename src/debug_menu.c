@@ -3,6 +3,7 @@
 #include "global.h"
 #include "gflib.h"
 #include "battle_main.h"
+#include "battle_setup.h"
 #include "data.h"
 #include "event_data.h"
 #include "field_fadetransition.h"
@@ -46,6 +47,11 @@ static const struct WindowTemplate sPickerWindowTemplate =
 };
 
 static void Task_DebugPickNumber(u8 taskId);
+
+// Read by CheckForPlayerAvatarCollision (src/field_player_avatar.c). Not saved, so a reset turns it off.
+EWRAM_DATA bool8 gDebugWalkThroughWalls = FALSE;
+static EWRAM_DATA u16 sDebugTrainerId = 0;
+static EWRAM_DATA bool8 sDebugTrainerWasBeaten = FALSE;
 
 static s32 GetPickerMax(u8 mode)
 {
@@ -307,4 +313,32 @@ void DebugMenu_SetAbility(void)
     SetMonData(mon, MON_DATA_DEBUG_ABILITY, &ability);
     GetMonNickname(mon, gStringVar1);
     StringCopy(gStringVar2, gAbilityNames[GetMonAbility(mon)]);
+}
+
+// Turns walking through walls on or off. Returns the new setting.
+u16 DebugMenu_ToggleWalkThroughWalls(void)
+{
+    gDebugWalkThroughWalls = !gDebugWalkThroughWalls;
+    return gDebugWalkThroughWalls;
+}
+
+// VAR_0x8005: National Pokedex number, VAR_0x8006: level. Use "dowildbattle" after it.
+void DebugMenu_SetUpWildBattle(void)
+{
+    CreateScriptedWildMon(NationalPokedexNumToSpecies(gSpecialVar_0x8005), gSpecialVar_0x8006, ITEM_NONE);
+}
+
+// VAR_0x8005: trainer. Call before a debug trainer battle, and DebugMenu_RestoreTrainer after it,
+// so that winning does not mark the trainer as beaten.
+void DebugMenu_RememberTrainer(void)
+{
+    sDebugTrainerId = gSpecialVar_0x8005;
+    sDebugTrainerWasBeaten = HasTrainerBeenFought(sDebugTrainerId);
+    gSpecialVar_LastTalked = 0; // No trainer on the map to animate
+}
+
+void DebugMenu_RestoreTrainer(void)
+{
+    if (!sDebugTrainerWasBeaten)
+        ClearTrainerFlag(sDebugTrainerId);
 }

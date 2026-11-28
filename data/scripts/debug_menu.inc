@@ -5,14 +5,16 @@ EventScript_DebugMenu::
 	lockall
 EventScript_DebugMain::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Warp, DebugMenu_Text_Pokemon, DebugMenu_Text_TeachMove, DebugMenu_Text_Ability, DebugMenu_Text_Items, DebugMenu_Text_Progress, DebugMenu_Text_Heal, DebugMenu_Text_Exit
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Warp, DebugMenu_Text_Pokemon, DebugMenu_Text_TeachMove, DebugMenu_Text_Ability, DebugMenu_Text_Items, DebugMenu_Text_Progress, DebugMenu_Text_Battle, DebugMenu_Text_Walls, DebugMenu_Text_Heal, DebugMenu_Text_Exit
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugWarp
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugMon
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugTeach
 	goto_if_eq VAR_RESULT, 3, EventScript_DebugAbility
 	goto_if_eq VAR_RESULT, 4, EventScript_DebugItems
 	goto_if_eq VAR_RESULT, 5, EventScript_DebugProgress
-	goto_if_eq VAR_RESULT, 6, EventScript_DebugHeal
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugBattle
+	goto_if_eq VAR_RESULT, 7, EventScript_DebugWalls
+	goto_if_eq VAR_RESULT, 8, EventScript_DebugHeal
 	goto EventScript_DebugExit
 
 EventScript_DebugExit::
@@ -522,6 +524,190 @@ EventScript_DebugProgressDone::
 	msgbox DebugMenu_Text_ProgressDone
 	goto EventScript_DebugProgress
 
+@ Battle a wild Pokemon of your choice, or a boss. Boss battles do not count:
+@ the trainer is only marked as beaten if it already was.
+	.macro debug_trainer_battle trainer:req
+	setvar VAR_0x8005, \trainer
+	special DebugMenu_RememberTrainer
+	closemessage
+	trainerbattle_no_intro \trainer, DebugMenu_Text_TrainerLost
+	special DebugMenu_RestoreTrainer
+	releaseall
+	end
+	.endm
+
+EventScript_DebugBattle::
+	checkflag FLAG_SYS_SAFARI_MODE
+	goto_if TRUE, EventScript_DebugNoBattleSafari
+	getpartysize
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugNoBattleParty
+EventScript_DebugBattleKind::
+	closemessage
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_BattleWild, DebugMenu_Text_BattleGym, DebugMenu_Text_BattleE4, DebugMenu_Text_BattleE4Rematch, DebugMenu_Text_BattleChamp, DebugMenu_Text_BattleChampRematch, DebugMenu_Text_BattleRocket, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugBattleWild
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugBattleGym
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugBattleE4
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugBattleE4Rematch
+	goto_if_eq VAR_RESULT, 4, EventScript_DebugBattleChamp
+	goto_if_eq VAR_RESULT, 5, EventScript_DebugBattleChampRematch
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugBattleRocket
+	goto EventScript_DebugMain
+
+EventScript_DebugNoBattleSafari::
+	msgbox DebugMenu_Text_NoBattleSafari
+	goto EventScript_DebugMain
+
+EventScript_DebugNoBattleParty::
+	msgbox DebugMenu_Text_NoBattleParty
+	goto EventScript_DebugMain
+
+EventScript_DebugBattleWild::
+	setvar VAR_0x8004, DEBUG_PICK_SPECIES
+	special DebugMenu_PickNumber
+	waitstate
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugBattleKind
+	copyvar VAR_0x8005, VAR_RESULT
+	setvar VAR_0x8004, DEBUG_PICK_LEVEL
+	special DebugMenu_PickNumber
+	waitstate
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugBattleWild
+	copyvar VAR_0x8006, VAR_RESULT
+	special DebugMenu_SetUpWildBattle
+	closemessage
+	dowildbattle
+	releaseall
+	end
+
+EventScript_DebugBattleGym::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_TrainerBrock, DebugMenu_Text_TrainerMisty, DebugMenu_Text_TrainerSurge, DebugMenu_Text_TrainerErika, DebugMenu_Text_TrainerKoga, DebugMenu_Text_TrainerSabrina, DebugMenu_Text_TrainerBlaine, DebugMenu_Text_TrainerGymGiovanni, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugTrainerBrock
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugTrainerMisty
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugTrainerSurge
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugTrainerErika
+	goto_if_eq VAR_RESULT, 4, EventScript_DebugTrainerKoga
+	goto_if_eq VAR_RESULT, 5, EventScript_DebugTrainerSabrina
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugTrainerBlaine
+	goto_if_eq VAR_RESULT, 7, EventScript_DebugTrainerGymGiovanni
+	goto EventScript_DebugBattleKind
+
+EventScript_DebugTrainerBrock::
+	debug_trainer_battle TRAINER_LEADER_BROCK
+
+EventScript_DebugTrainerMisty::
+	debug_trainer_battle TRAINER_LEADER_MISTY
+
+EventScript_DebugTrainerSurge::
+	debug_trainer_battle TRAINER_LEADER_LT_SURGE
+
+EventScript_DebugTrainerErika::
+	debug_trainer_battle TRAINER_LEADER_ERIKA
+
+EventScript_DebugTrainerKoga::
+	debug_trainer_battle TRAINER_LEADER_KOGA
+
+EventScript_DebugTrainerSabrina::
+	debug_trainer_battle TRAINER_LEADER_SABRINA
+
+EventScript_DebugTrainerBlaine::
+	debug_trainer_battle TRAINER_LEADER_BLAINE
+
+EventScript_DebugTrainerGymGiovanni::
+	debug_trainer_battle TRAINER_LEADER_GIOVANNI
+
+EventScript_DebugBattleE4::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_TrainerLorelei, DebugMenu_Text_TrainerBruno, DebugMenu_Text_TrainerAgatha, DebugMenu_Text_TrainerLance, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugTrainerLorelei
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugTrainerBruno
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugTrainerAgatha
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugTrainerLance
+	goto EventScript_DebugBattleKind
+
+EventScript_DebugTrainerLorelei::
+	debug_trainer_battle TRAINER_ELITE_FOUR_LORELEI
+
+EventScript_DebugTrainerBruno::
+	debug_trainer_battle TRAINER_ELITE_FOUR_BRUNO
+
+EventScript_DebugTrainerAgatha::
+	debug_trainer_battle TRAINER_ELITE_FOUR_AGATHA
+
+EventScript_DebugTrainerLance::
+	debug_trainer_battle TRAINER_ELITE_FOUR_LANCE
+
+EventScript_DebugBattleE4Rematch::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_TrainerLorelei2, DebugMenu_Text_TrainerBruno2, DebugMenu_Text_TrainerAgatha2, DebugMenu_Text_TrainerLance2, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugTrainerLorelei2
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugTrainerBruno2
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugTrainerAgatha2
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugTrainerLance2
+	goto EventScript_DebugBattleKind
+
+EventScript_DebugTrainerLorelei2::
+	debug_trainer_battle TRAINER_ELITE_FOUR_LORELEI_2
+
+EventScript_DebugTrainerBruno2::
+	debug_trainer_battle TRAINER_ELITE_FOUR_BRUNO_2
+
+EventScript_DebugTrainerAgatha2::
+	debug_trainer_battle TRAINER_ELITE_FOUR_AGATHA_2
+
+EventScript_DebugTrainerLance2::
+	debug_trainer_battle TRAINER_ELITE_FOUR_LANCE_2
+
+EventScript_DebugBattleChamp::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_TrainerChampV, DebugMenu_Text_TrainerChampC, DebugMenu_Text_TrainerChampB, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugTrainerChampV
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugTrainerChampC
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugTrainerChampB
+	goto EventScript_DebugBattleKind
+
+EventScript_DebugTrainerChampV::
+	debug_trainer_battle TRAINER_CHAMPION_FIRST_BULBASAUR
+
+EventScript_DebugTrainerChampC::
+	debug_trainer_battle TRAINER_CHAMPION_FIRST_CHARMANDER
+
+EventScript_DebugTrainerChampB::
+	debug_trainer_battle TRAINER_CHAMPION_FIRST_SQUIRTLE
+
+EventScript_DebugBattleChampRematch::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_TrainerChampV2, DebugMenu_Text_TrainerChampC2, DebugMenu_Text_TrainerChampB2, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugTrainerChampV2
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugTrainerChampC2
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugTrainerChampB2
+	goto EventScript_DebugBattleKind
+
+EventScript_DebugTrainerChampV2::
+	debug_trainer_battle TRAINER_CHAMPION_REMATCH_BULBASAUR
+
+EventScript_DebugTrainerChampC2::
+	debug_trainer_battle TRAINER_CHAMPION_REMATCH_CHARMANDER
+
+EventScript_DebugTrainerChampB2::
+	debug_trainer_battle TRAINER_CHAMPION_REMATCH_SQUIRTLE
+
+EventScript_DebugBattleRocket::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_TrainerHideout, DebugMenu_Text_TrainerSilph, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugTrainerHideout
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugTrainerSilph
+	goto EventScript_DebugBattleKind
+
+EventScript_DebugTrainerHideout::
+	debug_trainer_battle TRAINER_BOSS_GIOVANNI
+
+EventScript_DebugTrainerSilph::
+	debug_trainer_battle TRAINER_BOSS_GIOVANNI_2
+
+EventScript_DebugWalls::
+	specialvar VAR_RESULT, DebugMenu_ToggleWalkThroughWalls
+	goto_if_eq VAR_RESULT, TRUE, EventScript_DebugWallsOn
+	msgbox DebugMenu_Text_WallsOff
+	goto EventScript_DebugMain
+
+EventScript_DebugWallsOn::
+	msgbox DebugMenu_Text_WallsOn
+	goto EventScript_DebugMain
+
 DebugMenu_Text_Warp::
     .string "WARP$"
 
@@ -722,3 +908,117 @@ DebugMenu_Text_ConfirmChampion::
 
 DebugMenu_Text_ProgressDone::
     .string "Done!$"
+
+DebugMenu_Text_Battle::
+    .string "BATTLE$"
+
+DebugMenu_Text_Walls::
+    .string "WALK THROUGH WALLS$"
+
+DebugMenu_Text_BattleWild::
+    .string "WILD POKéMON$"
+
+DebugMenu_Text_BattleGym::
+    .string "GYM LEADERS$"
+
+DebugMenu_Text_BattleE4::
+    .string "ELITE FOUR$"
+
+DebugMenu_Text_BattleE4Rematch::
+    .string "ELITE FOUR REMATCH$"
+
+DebugMenu_Text_BattleChamp::
+    .string "CHAMPION$"
+
+DebugMenu_Text_BattleChampRematch::
+    .string "CHAMPION REMATCH$"
+
+DebugMenu_Text_BattleRocket::
+    .string "GIOVANNI (ROCKET)$"
+
+DebugMenu_Text_TrainerBrock::
+    .string "BROCK$"
+
+DebugMenu_Text_TrainerMisty::
+    .string "MISTY$"
+
+DebugMenu_Text_TrainerSurge::
+    .string "LT. SURGE$"
+
+DebugMenu_Text_TrainerErika::
+    .string "ERIKA$"
+
+DebugMenu_Text_TrainerKoga::
+    .string "KOGA$"
+
+DebugMenu_Text_TrainerSabrina::
+    .string "SABRINA$"
+
+DebugMenu_Text_TrainerBlaine::
+    .string "BLAINE$"
+
+DebugMenu_Text_TrainerGymGiovanni::
+    .string "GIOVANNI$"
+
+DebugMenu_Text_TrainerLorelei::
+    .string "LORELEI$"
+
+DebugMenu_Text_TrainerBruno::
+    .string "BRUNO$"
+
+DebugMenu_Text_TrainerAgatha::
+    .string "AGATHA$"
+
+DebugMenu_Text_TrainerLance::
+    .string "LANCE$"
+
+DebugMenu_Text_TrainerLorelei2::
+    .string "LORELEI$"
+
+DebugMenu_Text_TrainerBruno2::
+    .string "BRUNO$"
+
+DebugMenu_Text_TrainerAgatha2::
+    .string "AGATHA$"
+
+DebugMenu_Text_TrainerLance2::
+    .string "LANCE$"
+
+DebugMenu_Text_TrainerChampV::
+    .string "VENUSAUR TEAM$"
+
+DebugMenu_Text_TrainerChampC::
+    .string "CHARIZARD TEAM$"
+
+DebugMenu_Text_TrainerChampB::
+    .string "BLASTOISE TEAM$"
+
+DebugMenu_Text_TrainerChampV2::
+    .string "VENUSAUR TEAM$"
+
+DebugMenu_Text_TrainerChampC2::
+    .string "CHARIZARD TEAM$"
+
+DebugMenu_Text_TrainerChampB2::
+    .string "BLASTOISE TEAM$"
+
+DebugMenu_Text_TrainerHideout::
+    .string "ROCKET HIDEOUT$"
+
+DebugMenu_Text_TrainerSilph::
+    .string "SILPH CO.$"
+
+DebugMenu_Text_NoBattleSafari::
+    .string "You can't start a battle in the\nSAFARI ZONE.$"
+
+DebugMenu_Text_NoBattleParty::
+    .string "You need a POKéMON first.$"
+
+DebugMenu_Text_TrainerLost::
+    .string "Debug battle over.\nNothing was recorded.$"
+
+DebugMenu_Text_WallsOn::
+    .string "Walking through walls is ON.\nIt turns off when you reset.$"
+
+DebugMenu_Text_WallsOff::
+    .string "Walking through walls is OFF.$"

@@ -369,6 +369,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Debug menu, Battle: a wild Pokémon of a chosen species and level; Brock, an Elite Four member and the Champion. After winning, the real fight is still available and no badge was given
+- [ ] Debug menu, Walk through walls: walls, people and water can be crossed; ledges and doors still work; turning it off, or resetting, restores collisions
 - [ ] **Temporary:** Sap Sipper on the level 10 wild Stantler in the Pallet Town grass: a Grass move (including Leech Seed or Sleep Powder) does nothing and raises its Attack. Then remove the `land_mons` block from `sPalletTown_FireRed` in `src/data/wild_encounters.json`
 Ticked items: you reported on 27 or 28 November 2026 that they work.
 - [x] Koga, Erika and Lt. Surge teams (committed as "UNTESTED"), plus the later edits to Sabrina, Blaine and others
@@ -500,9 +502,9 @@ Removed on 27 November 2026: the Pallet Town Giovanni and chef, the nine warp do
 Before version 1 is finished. To only switch it off, set `DEBUG_MENU` to `FALSE` in `include/config.h` (the button combination stops working). To remove it completely:
 
 1. Delete `src/debug_menu.c`, `data/scripts/debug_menu.inc` and `include/constants/debug_menu.h`.
-2. Remove the `#if DEBUG_MENU` block in `src/field_control_avatar.c` and the `DEBUG_MENU` lines in `include/config.h`.
+2. Remove the `#if DEBUG_MENU` blocks in `src/field_control_avatar.c` and `src/field_player_avatar.c` (walk through walls), and the `DEBUG_MENU` lines in `include/config.h`.
 3. Remove the two `.include` / `#include` lines in `data/event_scripts.s`.
-4. Remove the nine `DebugMenu_` lines in `data/specials.inc`.
+4. Remove the thirteen `DebugMenu_` lines in `data/specials.inc`.
 5. Remove `EventScript_DebugMenu` from `include/event_scripts.h`.
 6. Remove the two `debug_menu.o` lines in `ld_script.ld`.
 7. Remove the `#if DEBUG_MENU` blocks in `GetMonAbility` (`src/pokemon.c`) and `Cmd_get_ability` (`src/battle_ai_script_commands.c`), the `MON_DATA_DEBUG_ABILITY` cases and constant, and rename `debugAbility` in `include/pokemon.h` back to `filler`. Pokémon given an ability in the debug menu go back to their usual one.

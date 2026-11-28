@@ -553,9 +553,14 @@ bool32 PlayerIsMovingOnRockStairs(u8 direction)
     }
 }
 
+#if DEBUG_MENU
+extern bool8 gDebugWalkThroughWalls; // src/debug_menu.c
+#endif
+
 static u8 CheckForPlayerAvatarCollision(u8 direction)
 {
     s16 x, y;
+    u8 collision;
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
 
     x = playerObjEvent->currentCoords.x;
@@ -563,7 +568,14 @@ static u8 CheckForPlayerAvatarCollision(u8 direction)
     if (IsDirectionalStairWarpMetatileBehavior(MapGridGetMetatileBehaviorAt(x, y), direction))
         return COLLISION_DIRECTIONAL_STAIR_WARP;
     MoveCoords(direction, &x, &y);
-    return CheckForObjectEventCollision(playerObjEvent, x, y, direction, MapGridGetMetatileBehaviorAt(x, y));
+    collision = CheckForObjectEventCollision(playerObjEvent, x, y, direction, MapGridGetMetatileBehaviorAt(x, y));
+#if DEBUG_MENU
+    // Debug menu: walk through walls, people and height changes. Ledges and the map edge work as usual.
+    if (gDebugWalkThroughWalls
+     && (collision == COLLISION_IMPASSABLE || collision == COLLISION_ELEVATION_MISMATCH || collision == COLLISION_OBJECT_EVENT))
+        collision = COLLISION_NONE;
+#endif
+    return collision;
 }
 
 u8 CheckForObjectEventCollision(struct ObjectEvent *objectEvent, s16 x, s16 y, u8 direction, u8 metatileBehavior)

@@ -126,7 +126,7 @@ Build, open `pokefirered.gba` in an emulator, and check the feature. If you save
 | Quick escape (hold B in a wild battle intro) | `BattleIntro...QuickEscape...` functions in `src/battle_main.c`; `quickEscapeFailed` in `include/battle.h`; text in `src/battle_message.c`; `BattleScript_QuickEscapeUsingItem` in `data/battle_scripts_1.s` |
 | Rule switches | `optionsLevelCapOff`, `optionsTrainerItemsOn`, `optionsAutoRun` in `SaveBlock2` (0 is the default for each); defaults in `SetDefaultRules` (`src/new_game.c`); second page in `src/option_menu.c` |
 | Dynamic multichoice menus | `src/script_menu.c`, `src/scrcmd.c` (script commands `0xd5`, `0xd6`) |
-| Debug menu (temporary) | `data/scripts/debug_menu.inc`, `src/debug_menu.c`, `include/constants/debug_menu.h`; opened from `src/field_control_avatar.c`; switch `DEBUG_MENU` in `include/config.h`. The Ability option stores its choice in `PokemonSubstruct0.debugAbility`, read by `GetMonAbility` (`src/pokemon.c`) and `Cmd_get_ability` (`src/battle_ai_script_commands.c`) |
+| Debug menu (temporary) | `data/scripts/debug_menu.inc`, `src/debug_menu.c`, `include/constants/debug_menu.h`; opened from `src/field_control_avatar.c`; switch `DEBUG_MENU` in `include/config.h`. Walk through walls is `gDebugWalkThroughWalls` (`src/debug_menu.c`), read in `CheckForPlayerAvatarCollision` (`src/field_player_avatar.c`). Debug trainer battles call `DebugMenu_RememberTrainer` / `DebugMenu_RestoreTrainer` so a win does not set the trainer flag. The Ability option stores its choice in `PokemonSubstruct0.debugAbility`, read by `GetMonAbility` (`src/pokemon.c`) and `Cmd_get_ability` (`src/battle_ai_script_commands.c`) |
 
 ## Rules that prevent common breakage
 

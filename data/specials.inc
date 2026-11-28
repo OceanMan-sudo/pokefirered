@@ -463,4 +463,8 @@ gSpecials::
 	def_special DebugMenu_SelectMoveToReplace
 	def_special DebugMenu_ReplaceMove
 	def_special DebugMenu_SetAbility
+	def_special DebugMenu_ToggleWalkThroughWalls
+	def_special DebugMenu_SetUpWildBattle
+	def_special DebugMenu_RememberTrainer
+	def_special DebugMenu_RestoreTrainer
 gSpecialsEnd::
