@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 117 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 119 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -190,6 +190,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Murkrow, Misdreavus and Wobbuffet families rebuilt; Murkrow can have Moxie | Not yet tested |
 | Girafarig, Pineco and Dunsparce families rebuilt; Girafarig can have Sap Sipper; Forretress learns Iron Head on evolving | Not yet tested |
 | Gligar, Snubbull and Qwilfish families rebuilt; Snubbull and Granbull learn Play Rough at 36; Granbull can have Sheer Force | Not yet tested |
+| Shuckle, Heracross and Sneasel rebuilt; Heracross has Moxie in place of Swarm; Sneasel learns Icicle Crash at 47 | Not yet tested |
 
 ### Rules, options and screens
 | Change | In-game status |
@@ -274,7 +275,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Tropius | Grass/Flying | Grass/Dragon |
 
 ### Pokémon abilities
-118 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
+119 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
 
 | Pokémon | Original | Now |
 |---|---|---|
@@ -375,6 +376,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Girafarig | Inner Focus/Early Bird | Inner Focus/Sap Sipper |
 | Gligar | Hyper Cutter/Sand Veil | Sand Stream/Sand Veil |
 | Granbull | Intimidate | Intimidate/Sheer Force |
+| Heracross | Swarm/Guts | Moxie/Guts |
 | Scizor | Swarm | Swarm/Technician |
 | Sneasel | Inner Focus/Keen Eye | Inner Focus/Snow Cloak |
 | Slugma | Magma Armor/Flame Body | Magma Armor |
@@ -556,6 +558,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Murkrow, Misdreavus and Wobbuffet families | Done. Murkrow learns Tailwind at 1, Drill Peck at 39 and Brave Bird at 59 in place of Sky Attack. Misdreavus learns Ominous Wind at 22 and Power Gem at 49. Wynaut, Wobbuffet and Unown keep their lists |
 | Girafarig, Pineco and Dunsparce families | Done. Evolution move: Forretress Iron Head (Revenge moves to 33). Girafarig learns Nasty Plot at 28 and Psych Up at 52 (swapped) and Hyper Voice at 40. Dunsparce learns Headbutt at 18 and Body Slam at 41 in place of Take Down. Pineco keeps your list |
 | Gligar, Snubbull and Qwilfish families | Done. Snubbull and Granbull learn Play Rough at 36. Qwilfish learns Waterfall at 43. Gligar keeps your list (Bulldoze stays a TM) |
+| Shuckle, Heracross and Sneasel | Done. Heracross learns Close Combat at 46 in place of Superpower and Rock Blast at 52 in place of Night Slash. Sneasel learns Icicle Crash at 47. Shuckle keeps your list |
 | One level apart, fixed | Bulbasaur family Razor Leaf 15→14; Squirtle family Tail Whip 3→1 and Bite 15→14; Sandshrew family Swift 21→20; Nidoran♀ and Nidoran♂ Flatter 32→31; Nidorina, Nidoqueen, Nidorino and Nidoking Toxic 30→31; Jigglypuff Hyper Voice 44→45; Zubat family Poison Fang 19→18; Paras family Spore 23→22; Venomoth Sludge Bomb 42→43; Psyduck family Psybeam 34→35; Bellsprout family Poison Powder 14→15 and Acid 20→19; Doduo family Uproar 30→29; Exeggcute family Poison Powder 22→23 and Sleep Powder 23→25; Cubone family False Swipe 27→26 |
 | All others | Still original |
 
