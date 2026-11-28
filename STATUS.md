@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Teddiursa, Slugma and Swinub families (shown 28 November): Ursaring's moves before 30 match Teddiursa's and its repeated Lick and Fury Swipes at 1 go; Slugma and Magcargo swap Flamethrower and Ancient Power (Flamethrower at 31) and learn Power Gem in place of Rock Slide; Piloswine Bulldoze on evolving and Icicle Crash at 43. No ability changes.
 
 ## Needs in-game testing
 
