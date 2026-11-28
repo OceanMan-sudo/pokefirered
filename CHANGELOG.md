@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 128 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 130 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -196,6 +196,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Mantine, Skarmory and Houndour families rebuilt; Skarmory learns Brave Bird in place of Sky Attack; Butterfree learns Quiver Dance in place of Tail Glow | Not yet tested |
 | Venomoth learns Quiver Dance at 47 and Bellossom at 42 | Not yet tested |
 | Magcargo learns Scorch Sand on evolving | Not yet tested |
+| Phanpy, Stantler and Smeargle rebuilt; Phanpy can have Cute Charm, Donphan Sand Veil and Stantler Sap Sipper | Not yet tested |
 
 ### Rules, options and screens
 | Change | In-game status |
@@ -224,6 +225,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Change | In-game status |
 |---|---|
 | Temporary Pallet Town test characters (Aura Sphere giver, two move tutors) | Removed 27 November 2026 |
+| **Temporary:** level 10 Stantler as the only wild Pokémon in the Pallet Town grass (FireRed), to test Sap Sipper. It brings back BUG-01 while in place | In place; remove after your test |
 | Temporary debug menu for testing (warp, Pokémon, items, progress, heal) | Tested |
 | Debug menu: Teach Move option | Tested |
 | Debug menu: Ability option, to give a party Pokémon any ability | Tested |
@@ -280,7 +282,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Tropius | Grass/Flying | Grass/Dragon |
 
 ### Pokémon abilities
-119 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
+122 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
 
 | Pokémon | Original | Now |
 |---|---|---|
@@ -381,8 +383,8 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Girafarig | Inner Focus/Early Bird | Inner Focus/Sap Sipper |
 | Gligar | Hyper Cutter/Sand Veil | Sand Stream/Sand Veil |
 | Granbull | Intimidate | Intimidate/Sheer Force |
-| Heracross | Swarm/Guts | Moxie/Guts |
 | Scizor | Swarm | Swarm/Technician |
+| Heracross | Swarm/Guts | Moxie/Guts |
 | Sneasel | Inner Focus/Keen Eye | Inner Focus/Snow Cloak |
 | Slugma | Magma Armor/Flame Body | Magma Armor |
 | Magcargo | Magma Armor/Flame Body | Magma Armor |
@@ -393,7 +395,10 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Delibird | Vital Spirit/Hustle | Vital Spirit/Snow Warning |
 | Houndoom | Early Bird/Flash Fire | Solar Power/Flash Fire |
 | Kingdra | Swift Swim | Swift Swim/Sniper |
+| Phanpy | Pickup | Pickup/Cute Charm |
+| Donphan | Sturdy | Sturdy/Sand Veil |
 | Porygon2 | Trace | Trace/Download |
+| Stantler | Intimidate | Intimidate/Sap Sipper |
 | Smeargle | Own Tempo | Own Tempo/Technician |
 | Tyrogue | Guts | Guts/Vital Spirit |
 | Hitmontop | Intimidate | Intimidate/Technician |
@@ -571,10 +576,11 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Butterfree follow-up | Quiver Dance at 36 in place of Tail Glow |
 | Venomoth and Bellossom follow-up | Quiver Dance: Venomoth at 47, Bellossom at 42 |
 | Magcargo follow-up | Evolution move: Scorch Sand |
+| Phanpy, Stantler and Smeargle families | Done. Evolution move: Donphan Magnitude (it was also at 1). Phanpy and Donphan learn Slam at 18 (was 19) and Bulldoze at 21. Donphan learns Spikes at 1, Giga Impact at 58 (was 64) and Fissure at 66 (was 68). Stantler learns Extrasensory at 30. Smeargle keeps its Sketch list |
 | One level apart, fixed | Bulbasaur family Razor Leaf 15→14; Squirtle family Tail Whip 3→1 and Bite 15→14; Sandshrew family Swift 21→20; Nidoran♀ and Nidoran♂ Flatter 32→31; Nidorina, Nidoqueen, Nidorino and Nidoking Toxic 30→31; Jigglypuff Hyper Voice 44→45; Zubat family Poison Fang 19→18; Paras family Spore 23→22; Venomoth Sludge Bomb 42→43; Psyduck family Psybeam 34→35; Bellsprout family Poison Powder 14→15 and Acid 20→19; Doduo family Uproar 30→29; Exeggcute family Poison Powder 22→23 and Sleep Powder 23→25; Cubone family False Swipe 27→26 |
 | All others | Still original |
 
-**Evolution moves** (Butterfree: Confusion, Beedrill: Leech Life, Raticate: Scary Face, Sandslash: Metal Claw, Golbat: Screech, Parasect: Shadow Claw, Venomoth: Gust, Dugtrio: Sand Tomb, Persian: Night Slash, Golduck: Aqua Jet, Arcanine: Crunch, Poliwhirl: Bubble Beam, Poliwrath: Drain Punch, Politoed: Hyper Voice, Kadabra: Confusion, Alakazam: Calm Mind, Machoke: Vital Throw, Weepinbell: Razor Leaf, Victreebel: Seed Bomb, Tentacruel: Sludge Bomb, Graveler: Rock Blast, Rapidash: Horn Attack, Slowbro: Extrasensory, Slowking: Nasty Plot, Dodrio: Drill Peck, Cloyster: Rock Blast, Haunter: Shadow Punch, Steelix: Iron Head, Exeggutor: Stomp, Marowak: Shadow Punch, Hitmonlee: Brick Break, Hitmonchan: Mach Punch, Hitmontop: Triple Kick, Seadra: Twister, Starmie: Psybeam, Scizor: Bullet Punch, Gyarados: Bite, Vaporeon: Water Gun, Jolteon: Thunder Shock, Flareon: Ember, Espeon: Confusion, Umbreon: Pursuit, Kabutops: Slash, Dragonite: Wing Attack, Meganium: Petal Dance, Furret: Agility, Noctowl: Night Shade, Ariados: Swords Dance, Togetic: Air Cutter, Sunflora: Ember, Forretress: Iron Head, Piloswine: Bulldoze, Octillery: Octazooka, Magcargo: Scorch Sand). New: a Pokémon learns them on evolving, at whatever level that happens, and the move relearner offers them at any level. Before, a Metapod or Kakuna that evolved later than level 10 missed the move.
+**Evolution moves** (Butterfree: Confusion, Beedrill: Leech Life, Raticate: Scary Face, Sandslash: Metal Claw, Golbat: Screech, Parasect: Shadow Claw, Venomoth: Gust, Dugtrio: Sand Tomb, Persian: Night Slash, Golduck: Aqua Jet, Arcanine: Crunch, Poliwhirl: Bubble Beam, Poliwrath: Drain Punch, Politoed: Hyper Voice, Kadabra: Confusion, Alakazam: Calm Mind, Machoke: Vital Throw, Weepinbell: Razor Leaf, Victreebel: Seed Bomb, Tentacruel: Sludge Bomb, Graveler: Rock Blast, Rapidash: Horn Attack, Slowbro: Extrasensory, Slowking: Nasty Plot, Dodrio: Drill Peck, Cloyster: Rock Blast, Haunter: Shadow Punch, Steelix: Iron Head, Exeggutor: Stomp, Marowak: Shadow Punch, Hitmonlee: Brick Break, Hitmonchan: Mach Punch, Hitmontop: Triple Kick, Seadra: Twister, Starmie: Psybeam, Scizor: Bullet Punch, Gyarados: Bite, Vaporeon: Water Gun, Jolteon: Thunder Shock, Flareon: Ember, Espeon: Confusion, Umbreon: Pursuit, Kabutops: Slash, Dragonite: Wing Attack, Meganium: Petal Dance, Furret: Agility, Noctowl: Night Shade, Ariados: Swords Dance, Togetic: Air Cutter, Sunflora: Ember, Forretress: Iron Head, Piloswine: Bulldoze, Octillery: Octazooka, Magcargo: Scorch Sand, Donphan: Magnitude). New: a Pokémon learns them on evolving, at whatever level that happens, and the move relearner offers them at any level. Before, a Metapod or Kakuna that evolved later than level 10 missed the move.
 
 Your earlier lists (230 Pokémon changed) are still in the history. To read them: `git diff 539ed3616 master -- src/data/pokemon/level_up_learnsets.h`.
 

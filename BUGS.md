@@ -18,7 +18,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 
 | ID | Severity | Confidence | Short description | Status |
 |---|---|---|---|---|
-| BUG-01 | High | Likely | Wild battles can start in Pallet Town before you own a Pokémon | Fixed, awaiting test |
+| BUG-01 | High | Likely | Wild battles can start in Pallet Town before you own a Pokémon | Fixed, tested (a temporary Stantler test table brings it back until removed) |
 | BUG-02 | High | Confirmed | Magneton's level-up list is out of order | Fixed, tested |
 | BUG-03 | High | Confirmed | Cinnabar Battle House is a copy of the Cerulean one and has no trainers | Deferred by you |
 | BUG-04 | High | Confirmed | Only Mewtwo can learn the Route 15 elemental punches | Fixed, tested |

@@ -148,7 +148,8 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Mantine, Skarmory and Houndour families (plus Quiver Dance for Butterfree)
   - [x] Quiver Dance for Venomoth (47) and Bellossom (42)
   - [x] Scorch Sand for Magcargo (on evolving); later Gen 3 candidates: Numel line, Baltoy line, Trapinch line, Groudon
-  - [ ] Phanpy, Stantler and Smeargle families (next)
+  - [x] Phanpy, Stantler and Smeargle families
+  - [ ] Miltank and the legendary beasts (next)
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
@@ -190,6 +191,7 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Teddiursa, Slugma and Swinub families (no change)
   - [x] Corsola and Delibird (no change), Remoraid and Octillery (Sniper in place of Super Luck)
   - [x] Mantine, Skarmory and Houndour families (no change)
+  - [x] Phanpy (Cute Charm), Donphan (Sand Veil), Stantler (Sap Sipper), Smeargle (no change)
 - [ ] After all learnsets are done: a generated `pokedex/` folder (index plus one page per Pokémon) with types, base stats, abilities, evolution, level-up, TM/HM, tutor and egg moves, locations, and what changed from the original game. Rebuild it after each change
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
 - [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work
@@ -367,6 +369,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] **Temporary:** Sap Sipper on the level 10 wild Stantler in the Pallet Town grass: a Grass move (including Leech Seed or Sleep Powder) does nothing and raises its Attack. Then remove the `land_mons` block from `sPalletTown_FireRed` in `src/data/wild_encounters.json`
 Ticked items: you reported on 27 or 28 November 2026 that they work.
 - [x] Koga, Erika and Lt. Surge teams (committed as "UNTESTED"), plus the later edits to Sabrina, Blaine and others
 - [x] Sandstorm, hail, Solar Power and Blizzard changes
