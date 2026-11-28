@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Mantine, Skarmory and Houndour families (shown 28 November): Mantine Water Pulse at 27; Skarmory Metal Claw at 20 and Brave Bird at 55 in place of Sky Attack; Houndour and Houndoom Snarl at 22. No ability changes.
 
 ## Needs in-game testing
 
