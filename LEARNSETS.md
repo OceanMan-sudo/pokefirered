@@ -28,7 +28,7 @@ In the owner's words:
 - "Sometimes this stuff is just for flavor."
 - "The philosophy is this: aqua jet makes no sense on them, clamp makes sense and fits as a first water move, shell smash is a new move we added that this line is famous for. When it doubt, reference mine with what's in the current games. The changes shouldnt be so much that they're unrecognizable or make no sense. Keep flavor in mind."
 - "after 50 I'm not too concerned but 10 levels without a move is too long"
-- No Pokémon should learn moves one level apart (for example 20 and 21). Check evolution moves too: they count at the usual evolution level.
+- No Pokémon should learn moves one level apart (for example 20 and 21). Check evolution moves too: they count at the usual evolution level. Learning two moves at the same level is fine (Furret: Rollout and Agility at 15). The rebuilt lists were fixed on 28 November, mostly by moving the later or minor move one or two levels.
 
 Also keep in mind:
 
