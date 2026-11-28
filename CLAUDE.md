@@ -2,14 +2,14 @@
 
 A Pokémon FireRed ROM hack built on the [pret/pokefirered](https://github.com/pret/pokefirered) decompilation. An in-game character calls it "Super POKéMON FireRed II Turbo HD Remix".
 
-Related files: [DESIGN.md](DESIGN.md) (how the game plays) · [TODO.md](TODO.md) (roadmap) · [CHANGELOG.md](CHANGELOG.md) (what changed) · [BUGS.md](BUGS.md) (known problems)
+Related files: [DESIGN.md](DESIGN.md) (how the game plays) · [TODO.md](TODO.md) (roadmap) · [CHANGELOG.md](CHANGELOG.md) (what changed) · [BUGS.md](BUGS.md) (known problems) · [LEARNSETS.md](LEARNSETS.md) (movesets, abilities and rebalancing: **read before that work**)
 
 ## Working agreements
 
 These are the owner's standing instructions.
 
 1. **Confirm before changing anything.** Describe the plan and wait for approval on anything new or open to interpretation. A direct, specific request counts as approval.
-2. **Do not edit learnsets** until the owner starts that work.
+2. **Learnset work is under way.** Follow [LEARNSETS.md](LEARNSETS.md), and change a learnset only once the owner has approved it.
 3. Work on the `claude-edits` branch. Leave `master` untouched.
 4. The owner is new to the terminal. Give copy-and-paste commands and plain explanations.
 5. **Remind the owner to remove the debug menu** before version 1 is finished. Steps are in [TODO.md](TODO.md) under "Removing the debug menu".

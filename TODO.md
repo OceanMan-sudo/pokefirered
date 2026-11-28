@@ -129,7 +129,8 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Porygon, Omanyte and Kabuto families
   - [x] Aerodactyl, Snorlax and the legendary birds
   - [x] Dratini family, Mewtwo and Mew (Generation 1 complete)
-  - [ ] Review Generation 1 and agree on design rules before Generation 2 (next)
+  - [x] Review Generation 1 and agree on design rules before Generation 2 (see [LEARNSETS.md](LEARNSETS.md))
+  - [ ] Chikorita, Cyndaquil and Totodile families (next)
     - [x] Gaps of more than 10 levels before 50 filled
     - [x] Earlier attacks of their own type, reviewed one family at a time
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use

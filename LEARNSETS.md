@@ -1,0 +1,156 @@
+# LEARNSETS.md — working notes for movesets, abilities and rebalancing
+
+Read this with [CLAUDE.md](CLAUDE.md) before working on learnsets, abilities or stats. It records what the owner has asked for and decided, so a new chat can carry on. Update it when a decision is made.
+
+## Where things stand (28 November 2026)
+
+| Item | State |
+|---|---|
+| Level-up lists | The first generation is rebuilt and reviewed, except Ditto (original list, which is only Transform) |
+| Later relatives already rebuilt | Crobat, Pichu, Cleffa, Igglybuff, Bellossom, Politoed, Espeon, Umbreon, Slowking, Steelix, Scizor, Kingdra, Porygon2, Tyrogue, Hitmontop, Smoochum, Elekid, Magby, Blissey |
+| All other species | Original FireRed lists |
+| **Next** | Generation 2, three families at a time, starting with the Chikorita, Cyndaquil and Totodile families |
+| In-game testing | The owner planned to test the latest changes. Ask for results; mark [CHANGELOG.md](CHANGELOG.md) rows tested only when the owner reports it |
+
+## How a round works
+
+1. **Show the next three families.** Nothing is changed yet.
+2. **Wait for the owner's answer.** "Rest is good, next three" approves everything not mentioned and asks for the next round. A direct instruction counts as approval. If one family was changed from the suggestion, apply exactly what was said.
+3. **Apply, check, document, commit and push** to `claude-edits` (steps below).
+
+### Layout of a review
+
+- Start from the owner's old list (on `master`) and clean up the inconsistencies. Do not just repeat it: add your own suggestions.
+- **Bold every suggested change**, and say it is not in the game yet.
+- Include each species' abilities, with any suggested ability change in bold.
+- Give a short reason for each suggestion, and say when a move from the newer games is not in this game.
+- For a single family looked at closely, a table with the columns "In game now", "Suggested" and the newer games works well. Link the sources.
+- End by asking whether to add it or change anything.
+
+## Design philosophy
+
+In the owner's words:
+
+- "No need to add new moves. Evolution moves could be fun. Slightly balance more but I don't need sunflora to be as busted as Dragonite. Use my old list as inspiration."
+- "Start from my list instead and just clean up the inconsistencies."
+- Weak Pokémon get "more powerful moves earlier to make up for their bad stats and be more fun and usable."
+- "Don't give an Evo move unless it makes sense or is in line with my design philosophy"
+- "Sometimes this stuff is just for flavor."
+- "The philosophy is this: aqua jet makes no sense on them, clamp makes sense and fits as a first water move, shell smash is a new move we added that this line is famous for. When it doubt, reference mine with what's in the current games. The changes shouldnt be so much that they're unrecognizable or make no sense. Keep flavor in mind."
+- "after 50 I'm not too concerned but 10 levels without a move is too long"
+
+Also keep in mind:
+
+- Move tutors and TMs will exist, so a late level for a strong move does not mean the player cannot get it sooner.
+- Assume the move relearner will **not** be free in Cerulean City.
+
+## Calls already made
+
+Do not suggest a declined change again without a new reason.
+
+**Liked:** evolution moves at the evolution level or signature to the species; filling a missing attack of the Pokémon's own type; TM compatibility that follows changed types; Roost on birds; the abilities Tinted Lens, Adaptability, Sniper, Sand Rush, Sheer Force, Moxie, Iron Fist, Skill Link, Download, Multiscale, Regenerator (Slowking) and Poison Point in place of Stench.
+
+**Declined:**
+
+| Species | Declined |
+|---|---|
+| Butterfree | Bug Buzz earlier than suggested |
+| Pidgeot | Technician |
+| Raichu | Thunder Punch as an evolution move |
+| Clefairy family | Serene Grace |
+| Crobat | Brave Bird |
+| Bellossom | Effect Spore |
+| Paras family | Regenerator |
+| Primeape | Shadow Claw as an evolution move |
+| Growlithe family | Heat Wave; Wild Charge as a later level-up move (it is at level 1) |
+| Poliwrath | Iron Fist |
+| Machamp | Cross Chop as an evolution move |
+| Golem | Iron Head as an evolution move |
+| Magneton | Flash Cannon as an evolution move (it is at 44) |
+| Magnemite family | Shock Wave in place of Spark |
+| Dewgong | Water Pulse as an evolution move |
+| Muk | Poison Jab as an evolution move |
+| Kingler | Iron Tail TM (Iron Head at 32 was chosen instead) |
+| Tangela | Ancient Power |
+| Magby, Elekid | Moving Sunny Day or Screech to 31 and adding Psycho Power (that was for Magmar and Electabuzz only) |
+| Gyarados | Waterfall as an evolution move |
+| Eevee | Body Slam |
+| Kabutops | Rock Slide |
+| Zapdos | Thunderbolt at 49 |
+| Shellder | Aqua Jet |
+| Gastly family | Sludge ("doesn't fit this pokemon"; it can learn Sludge Bomb by TM); Shadow Ball moved to 36 |
+
+## Cleaning up the old lists
+
+- Moves learned before a stage is reached use the earlier stage's levels, so the family agrees. Later moves keep the owner's levels.
+- Remove duplicates and make sure no family loses a move. Kept on purpose: Metapod and Kakuna list Harden twice, and Hitmontop has Revenge at 1 and 51.
+- Fix gaps of more than 10 levels before level 50. Left on purpose: gaps a player skips by evolving, the Magby and Elekid gaps, and Mewtwo (caught at level 70).
+- A later stage lists an earlier stage's evolution move at the level that evolution happens.
+
+## Rules for the data
+
+The breakage rules are in [CLAUDE.md](CLAUDE.md#rules-that-prevent-common-breakage). In addition:
+
+- **Evolution moves:** `EVOLUTION_MOVE(MOVE_X)`, placed where the evolution level falls. Moves listed at exactly the evolution level are also learned on evolving.
+- **Second abilities** go by personality and carry through evolution. If only an evolved form gets a second ability, enter the earlier stage's single ability in both slots, or a wild one can never evolve into it.
+- **Trainers** use a species' first ability unless the party entry has `.secondAbility = TRUE`. Trainers with hand-picked moves are not affected by learnset changes; the others are.
+
+## Moves that differ from what you might expect
+
+Check `src/data/battle_moves.h` before describing any move.
+
+| Move | In this hack |
+|---|---|
+| Psycho Power | Physical, 90 power, lowers Defense |
+| Double Slap | Fairy, physical |
+| Sky Attack | Special |
+| Dream Eater | Dark, special |
+| Night Shade | Ordinary 40-power special attack |
+| Sludge, Sludge Bomb | Special |
+| Spark | Physical |
+| Spike Cannon | Steel |
+| Icicle Spear | 30 power |
+| Clamp | Water, physical, 35 power |
+| Fae Voice | Fairy, special, 40 power |
+| Cut | Bug |
+| Strength | Rock |
+
+- **Not in the game:** Bug Bite, Storm Throw, Hex, Payback, Sucker Punch, Venoshock, Sludge Wave, Phantom Force, Acid Spray, Cursed Body (ability). Do not add moves unless asked.
+- The 46 added moves are numbers 355 to 400. **Not yet on any level-up list:** Shadow Sneak, Scorch Sand, Play Rough, Fairy Wind, Dazzle Gleam, Fae Voice, Icicle Crash, Energy Ball, Quiver Dance, Aurora Veil, Tailwind.
+- **Sap Sipper** works but no Pokémon has it.
+
+## Making a change
+
+All commands are run from the project folder.
+
+```bash
+# the owner's old list for a species
+git show origin/master:src/data/pokemon/level_up_learnsets.h | grep -A25 'sChikoritaLevelUpLearnset\[\]'
+
+# check whole families, before suggesting and after editing
+python3 dev_scripts/learnset_audit.py Chikorita Bayleef Meganium
+```
+
+1. Edit `src/data/pokemon/level_up_learnsets.h`, and `src/data/pokemon/species_info.h` for abilities.
+2. Run the audit. Fix any `PROBLEM` line and look at everything else it lists.
+3. Compile-check `src/pokemon.c`. A cloud session may lack the ARM tools for a full `make`. In that case, build [agbcc](https://github.com/pret/agbcc) and `tools/preproc`, run the file through `gcc -E` (replace each `INCBIN_*(...)` with `{0}`), then `preproc`, then `agbcc` with the Makefile's `CFLAGS`. Say plainly that the full ROM was not built.
+4. Update the documents:
+
+| File | What to update |
+|---|---|
+| `CHANGELOG.md` | Commit count near the top; a row in the learnset group table above "All others"; a "Not yet tested" row; the evolution-move paragraph; the ability table (in species-number order) and its total |
+| `DESIGN.md` | The "Done" list of families; the evolution-move sentence; the ability total and the "Pokémon" column of the ability table; the count and names of added moves in use |
+| `TODO.md` | Tick the family in the learnset and ability lists |
+| This file | "Where things stand" and any new decision |
+
+5. Run `git diff --check`, commit, push to `claude-edits`, and give the owner the commands to get it: `git pull`, then `make`.
+
+## Topics still open
+
+Details are in [TODO.md](TODO.md).
+
+- **Rebalancing stats:** to be discussed soon. The owner expects no drastic changes except for Pokémon whose evolutions are cut off.
+- **Move relearner:** available later or harder to use.
+- **Move tutors** and **TM locations**, including Sludge Bomb.
+- **After the learnsets:** egg moves with no parent, Generation 1–2-only TM entries, and putting the unused added moves on lists.
+- Friendship evolutions, trainer teams, and removing the debug menu before version 1.
