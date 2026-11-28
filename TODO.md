@@ -147,7 +147,7 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Corsola, Remoraid and Delibird families (plus Aurora Veil for Lapras)
   - [x] Mantine, Skarmory and Houndour families (plus Quiver Dance for Butterfree)
   - [x] Quiver Dance for Venomoth (47) and Bellossom (42)
-  - [ ] Scorch Sand for Magcargo (level being discussed); later Gen 3 candidates: Numel line, Baltoy line, Trapinch line, Groudon
+  - [x] Scorch Sand for Magcargo (on evolving); later Gen 3 candidates: Numel line, Baltoy line, Trapinch line, Groudon
   - [ ] Phanpy, Stantler and Smeargle families (next)
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor

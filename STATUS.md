@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Generation 2 level-up lists, three families at a time |
-| Next step | Settle Scorch Sand's level on Magcargo, then show the Phanpy, Stantler and Smeargle families |
-| Last finished | Quiver Dance for Venomoth (47) and Bellossom (42) (28 November) |
+| Next step | Show the Phanpy, Stantler and Smeargle families for review ([LEARNSETS.md](LEARNSETS.md)) |
+| Last finished | Quiver Dance for Venomoth and Bellossom; Scorch Sand for Magcargo on evolving (28 November) |
 
 ## Learnset progress
 
@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Scorch Sand for Magcargo: on evolving (33) or at 48 in place of Body Slam.
+None.
 
 ## Needs in-game testing
 
