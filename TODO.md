@@ -133,6 +133,7 @@ Do these before changing teams area by area, so work is not redone.
     - [x] Gaps of more than 10 levels before 50 filled
     - [ ] Earlier attacks of their own type, reviewed one family at a time
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
+  - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
 - [x] Evolution moves (learned on evolving at any level); first used by Butterfree and Beedrill
 - [ ] Review abilities group by group alongside the learnsets
