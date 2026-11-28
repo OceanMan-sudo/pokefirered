@@ -130,6 +130,8 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Aerodactyl, Snorlax and the legendary birds
   - [x] Dratini family, Mewtwo and Mew (Generation 1 complete)
   - [ ] Review Generation 1 and agree on design rules before Generation 2 (next)
+    - [x] Gaps of more than 10 levels before 50 filled
+    - [ ] Earlier attacks of their own type, reviewed one family at a time
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
 - [x] Evolution moves (learned on evolving at any level); first used by Butterfree and Beedrill
