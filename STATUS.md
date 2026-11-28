@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Spinarak, Chinchou and Togepi families (shown 28 November): Ariados drops Pursuit (it has 21 moves, one over the limit) and gets Swords Dance on evolving in place of Signal Beam at 1; Chinchou and Lanturn Shock Wave in place of Charge at 19; Togepi and Togetic Fairy Wind at 7 and Drain Kiss at 15; Togetic loses its repeated Metronome and Sweet Kiss at 1, learns Air Cutter on evolving and Moonblast at 50. No ability changes.
 
 ## Needs in-game testing
 
