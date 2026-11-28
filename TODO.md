@@ -137,7 +137,8 @@ Do these before changing teams area by area, so work is not redone.
   - [x] No moves one level apart in the rebuilt lists
   - [x] Spinarak, Chinchou and Togepi families
   - [x] Natu, Mareep and Marill families
-  - [ ] Sudowoodo, Hoppip and Aipom families (next)
+  - [x] Sudowoodo, Hoppip and Aipom families
+  - [ ] Sunkern, Yanma and Wooper families (next)
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
@@ -170,6 +171,7 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Sentret, Hoothoot and Ledyba families (no change)
   - [x] Spinarak, Chinchou and Togepi families (no change)
   - [x] Natu, Mareep and Marill families (no change)
+  - [x] Sudowoodo, Hoppip and Aipom families (no change)
 - [ ] After all learnsets are done: a generated `pokedex/` folder (index plus one page per Pokémon) with types, base stats, abilities, evolution, level-up, TM/HM, tutor and egg moves, locations, and what changed from the original game. Rebuild it after each change
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
 - [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work

@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 107 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 109 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -185,6 +185,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Spinarak, Chinchou and Togepi families rebuilt; Ariados learns Swords Dance and Togetic Air Cutter on evolving | Not yet tested |
 | Level-up lists can hold 25 moves (was 20), and the move relearner shows all of them | Not yet tested |
 | Natu, Mareep and Marill families rebuilt; Marill and Azumarill learn Play Rough at 25 | Not yet tested |
+| Sudowoodo, Hoppip family and Aipom rebuilt; the Hoppip family learns Tailwind at 30 | Not yet tested |
 
 ### Rules, options and screens
 | Change | In-game status |
@@ -544,6 +545,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Sentret, Hoothoot and Ledyba families | Done. Evolution moves: Furret Agility, Noctowl Night Shade (was 20). Furret learns Rollout at 15 like Sentret; Noctowl learns Take Down at 23 and Air Cutter at 27 in place of Wing Attack. Ledian keeps your list and can use TM48 X-Scissor |
 | Spinarak, Chinchou and Togepi families | Done. Evolution moves: Ariados Swords Dance (in place of Signal Beam at 1), Togetic Air Cutter. Chinchou and Lanturn learn Shock Wave at 19 in place of Charge. Togepi and Togetic learn Fairy Wind at 7 and Drain Kiss at 15; Togetic loses its repeated Metronome and Sweet Kiss at 1 and learns Moonblast at 50. Ariados keeps all 21 of your moves now that the limit is 25 |
 | Natu, Mareep and Marill families | Done. Natu and Xatu learn Psybeam at 28, and Xatu Psycho Power at 58. Mareep, Flaaffy and Ampharos learn Shock Wave at 20. Marill and Azumarill learn Play Rough at 25. Azurill keeps your list |
+| Sudowoodo, Hoppip and Aipom families | Done. Sudowoodo learns Rock Slide at 37 and Slam at 41 (swapped). Hoppip, Skiploom and Jumpluff learn Tailwind at 30. Aipom learns Fake Out at 13 and Double-Edge at 44 |
 | One level apart, fixed | Bulbasaur family Razor Leaf 15→14; Squirtle family Tail Whip 3→1 and Bite 15→14; Sandshrew family Swift 21→20; Nidoran♀ and Nidoran♂ Flatter 32→31; Nidorina, Nidoqueen, Nidorino and Nidoking Toxic 30→31; Jigglypuff Hyper Voice 44→45; Zubat family Poison Fang 19→18; Paras family Spore 23→22; Venomoth Sludge Bomb 42→43; Psyduck family Psybeam 34→35; Bellsprout family Poison Powder 14→15 and Acid 20→19; Doduo family Uproar 30→29; Exeggcute family Poison Powder 22→23 and Sleep Powder 23→25; Cubone family False Swipe 27→26 |
 | All others | Still original |
 

@@ -109,7 +109,7 @@ Check `src/data/battle_moves.h` before describing any move.
 | Strength | Rock |
 
 - **Not in the game:** Bug Bite, Storm Throw, Hex, Payback, Sucker Punch, Venoshock, Sludge Wave, Phantom Force, Acid Spray, Cursed Body (ability). Do not add moves unless asked.
-- The 46 added moves are numbers 355 to 400. **Not yet on any level-up list:** Scorch Sand, Dazzle Gleam, Fae Voice, Icicle Crash, Energy Ball, Quiver Dance, Aurora Veil, Tailwind.
+- The 46 added moves are numbers 355 to 400. **Not yet on any level-up list:** Scorch Sand, Dazzle Gleam, Fae Voice, Icicle Crash, Energy Ball, Quiver Dance, Aurora Veil.
 - **Sap Sipper** works but no Pokémon has it.
 - **Fae Voice** (TM15) is this game's Disarming Voice. Every Fairy type can learn it; the other users follow the newer games.
 
