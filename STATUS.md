@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Corsola, Remoraid and Delibird (shown 28 November): Corsola Power Gem at 41; Octillery Octazooka on evolving (removing its two other Octazookas) and Flamethrower at 36 (was 43); Delibird gets a full list (Present, Powder Snow 5, Ice Shard 10, Icy Wind 15, Aerial Ace 20, Aurora Beam 25, Drill Peck 30, Hail 35, Aurora Veil 40, Blizzard 45, Brave Bird 50). No ability changes.
 
 ## Needs in-game testing
 
