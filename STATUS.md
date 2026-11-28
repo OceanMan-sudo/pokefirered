@@ -25,7 +25,7 @@
 
 ## Suggested and not yet answered
 
-None.
+- Three new debug menu options (asked 28 November, plan shown, waiting for go-ahead): walk through walls (on/off, not saved), a wild battle with a chosen species and level, and a rematch with any Gym Leader, Elite Four member, Champion or Giovanni without changing story progress.
 
 ## Needs in-game testing
 
