@@ -150,7 +150,7 @@ python3 dev_scripts/learnset_audit.py Chikorita Bayleef Meganium
 
 Details are in [TODO.md](TODO.md).
 
-- **Rebalancing stats:** after the Generation 3 learnsets (owner, 28 November). The owner expects no drastic changes except for Pokémon whose evolutions are cut off.
+- **Rebalancing stats:** after the Generation 3 learnsets (owner, 28 November). The owner expects no drastic changes except for Pokémon whose evolutions are cut off. Round 1 done 29 November (list in [CHANGELOG.md](CHANGELOG.md)); the owner's own `master` changes were kept, except Noctowl's Speed back to 70. Rule: nothing should be overtuned.
 - **Move relearner:** the Cerulean one will be moved or reworked during the town-by-town pass (Phase 6 in TODO.md). Until then, strong level 1 moves stay as they are.
 - **Move tutors** and **TM locations**, including Sludge Bomb.
 - **After the learnsets:** egg moves with no parent, Generation 1–2-only TM entries. Breeding comes late in the game, so the owner wants a tutor that teaches egg moves (28 November).

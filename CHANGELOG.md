@@ -121,6 +121,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Fairy label and TM disc color; Fairy added to the Pokédex type order and the trade board; Hidden Power cannot be Fairy | Partly tested (trade board and Hidden Power not checked) |
 | Clefable: Defense and Sp. Def set to Generation 6 (90→73, 95→90) | Tested |
 | Noctowl Speed 70 (your `master` value was 60; the original is 70) | Not yet tested |
+| Stat rebalancing, round 1. Official Gen 6/7 updates not yet applied: Arbok, Dugtrio, Dodrio, Electrode, Exeggutor, Ariados, Qwilfish, Magcargo, Corsola, Mantine, Beautifly, Swellow, Pelipper, Masquerain, Delcatty, Exploud, Volbeat, Illumise, Lunatone, Solrock, Chimecho. Toward their later evolutions: Magneton (HP 60, SpD 80), Lickitung (HP 100, Atk 75, Def 85), Gligar (HP 75, Atk 90, Def 115), Primeape (HP 75, Atk 115), Girafarig (HP 90, SpA 100), Dunsparce (HP 110, Atk 80, Def 80), Stantler (HP 83, Atk 105), Qwilfish (Atk 105). Weak final forms: Delibird (HP 55, Spe 90, SpA 85), Parasect (HP 70, Atk 105), Furret (Atk 86), Raticate (Atk 91) | Not yet tested |
 
 ### Moves and animations
 | Change | In-game status |

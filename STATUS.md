@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Stat rebalancing (owner chose this before the Pokémon reference file). Level-up lists are done for all three generations |
-| Next step | Owner's own stat changes reviewed and kept (Noctowl's Speed back to 70). Now choosing untouched Pokémon to rebalance. Owner tests the rebuilt lists alongside |
-| Last finished | All remaining Generation 3 lists rebuilt without a family-by-family review, at the owner's request (29 November) |
+| Next step | Owner tests the rebuilt lists and round 1 of stat changes; then the Pokémon reference file |
+| Last finished | Stat rebalancing round 1: 36 Pokémon (29 November). Generation 3 lists finished the same day |
 
 ## Learnset progress
 
