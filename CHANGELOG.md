@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 136 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 138 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -198,6 +198,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Magcargo learns Scorch Sand on evolving | Not yet tested |
 | Phanpy, Stantler and Smeargle rebuilt; Phanpy can have Cute Charm, Donphan Sand Veil and Stantler Sap Sipper | Partly tested (Stantler's Sap Sipper) |
 | Miltank and the legendary beasts rebuilt; Miltank can have Sap Sipper; each beast knows its main attack of its own type when met at 50 | Not yet tested |
+| Larvitar family, Lugia, Ho-Oh and Celebi rebuilt (Generation 2 complete) | Not yet tested |
 
 ### Rules, options and screens
 | Change | In-game status |
@@ -581,6 +582,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Magcargo follow-up | Evolution move: Scorch Sand |
 | Phanpy, Stantler and Smeargle families | Done. Evolution move: Donphan Magnitude (it was also at 1). Phanpy and Donphan learn Slam at 18 (was 19) and Bulldoze at 21. Donphan learns Spikes at 1, Giga Impact at 58 (was 64) and Fissure at 66 (was 68). Stantler learns Extrasensory at 30. Smeargle keeps its Sketch list |
 | Miltank and the legendary beasts | Done. Miltank learns Charm at 42 (was 40). Raikou learns Thunderbolt at 47 and Entei Flamethrower at 47 (both were 51); Entei learns Sacred Fire at 61 and Fire Blast at 71 (swapped). Suicune learns Surf at 47 |
+| Larvitar family, Lugia, Ho-Oh and Celebi | Done. Pupitar and Tyranitar lose their repeated Sandstorm and Screech at 1; Tyranitar learns Earthquake at 56 (was 61). Lugia learns Aeroblast at 66 and Ho-Oh Sacred Fire at 66, each swapped with Swift (now 77), and both learn Sky Attack at 99 in place of Future Sight. Celebi learns Magical Leaf 15, Energy Ball 35, Psychic 45 and Leaf Storm 60. Larvitar keeps your list |
 | One level apart, fixed | Bulbasaur family Razor Leaf 15→14; Squirtle family Tail Whip 3→1 and Bite 15→14; Sandshrew family Swift 21→20; Nidoran♀ and Nidoran♂ Flatter 32→31; Nidorina, Nidoqueen, Nidorino and Nidoking Toxic 30→31; Jigglypuff Hyper Voice 44→45; Zubat family Poison Fang 19→18; Paras family Spore 23→22; Venomoth Sludge Bomb 42→43; Psyduck family Psybeam 34→35; Bellsprout family Poison Powder 14→15 and Acid 20→19; Doduo family Uproar 30→29; Exeggcute family Poison Powder 22→23 and Sleep Powder 23→25; Cubone family False Swipe 27→26 |
 | All others | Still original |
 

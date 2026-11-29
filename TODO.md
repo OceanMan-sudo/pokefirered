@@ -150,7 +150,8 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Scorch Sand for Magcargo (on evolving); later Gen 3 candidates: Numel line, Baltoy line, Trapinch line, Groudon
   - [x] Phanpy, Stantler and Smeargle families
   - [x] Miltank and the legendary beasts
-  - [ ] Larvitar family, Lugia, Ho-Oh and Celebi (next; the rest of Generation 2)
+  - [x] Larvitar family, Lugia, Ho-Oh and Celebi (Generation 2 complete)
+  - [ ] Review everything so far with the owner (next), then Generation 3
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
@@ -197,7 +198,7 @@ Do these before changing teams area by area, so work is not redone.
 - [ ] After all learnsets are done: a generated `pokedex/` folder (index plus one page per Pokémon) with types, base stats, abilities, evolution, level-up, TM/HM, tutor and egg moves, locations, and what changed from the original game. Rebuild it after each change
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
 - [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work
-- [ ] Energy Ball: no level-up spot for now; consider it as a move tutor move (owner, 28 November). Candidates later: Vileplume, Bellossom, Celebi, Ludicolo, Cradily
+- [ ] Energy Ball: no level-up spot for now; consider it as a move tutor move (owner, 28 November). Celebi learns it at 35. Candidates later: Vileplume, Bellossom, Ludicolo, Cradily
 - [ ] Legendary beasts: stop them roaming and give them a proper encounter instead (owner, 28 November; later)
 - [ ] Decide whether the 7 remaining friendship evolutions should change
 - [ ] Plan where each missing Pokémon will come from (list at the end)
