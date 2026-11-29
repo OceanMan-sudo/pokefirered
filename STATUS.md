@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Miltank and the legendary beasts (shown 28 November): Miltank Sap Sipper as a second ability, moves unchanged; Raikou Thunderbolt at 47, Entei Flamethrower at 47 and Sacred Fire at 57 (swapped with Fire Blast's slot), Suicune Surf at 47 (all three are met at level 50).
+- Miltank and the legendary beasts (shown 28 November): Miltank Sap Sipper as a second ability, moves unchanged; Raikou Thunderbolt at 47, Entei Flamethrower at 47, and Sacred Fire at 61 with Fire Blast at 71 (swapped), Suicune Surf at 47 (all three are met at level 50).
 
 ## Needs in-game testing
 
