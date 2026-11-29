@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Lotad, Seedot and Taillow families (shown 29 November): Lotad family Water Gun 5; Lombre and Ludicolo Bubble Beam 22, Mega Drain 28, Giga Drain 40; Ludicolo gets Lombre's whole list plus Energy Ball 46 (it had only four level 1 moves); Seedot family Bullet Seed 10; Nuzleaf and Shiftry Razor Leaf 22; Shiftry gets Nuzleaf's whole list plus Leaf Blade 34, Night Slash 46, Leaf Storm 55; Swellow repeated level 1 moves removed, Agility 46 (was 49), Brave Bird 54. No ability changes.
 
 ## Needs in-game testing
 
