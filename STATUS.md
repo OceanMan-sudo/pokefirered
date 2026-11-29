@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Move tutors: plan decided (see [TODO.md](TODO.md)); most of it happens during the Kanto pass and post-game. Route 25 reward is the first piece |
-| Next step | Owner approves the Route 25 reward design; then the Pokémon reference file. Owner tests the rebuilt lists and stat round 1 alongside |
-| Last finished | Stat rebalancing round 1: 32 Pokémon (29 November). Generation 3 lists finished the same day |
+| Next step | Owner tests the Route 25 reward. Then: homes for Focus Blast, Shadow Claw and Seed Bomb; then the post-game tutor slots; then the Pokémon reference file |
+| Last finished | Route 25 reward NPC teaching Icy Wind, the first route reward (29 November). Stat round 1 and Generation 3 lists the same day |
 
 ## Learnset progress
 
@@ -26,12 +26,14 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Route 25 reward NPC (Icy Wind once every trainer there is beaten): design shown to the owner 29 November, waiting for a yes. The rest of the tutor plan is decided and listed in [TODO.md](TODO.md) under "Move tutors".
+Nothing right now.
+
 
 ## Needs in-game testing
 
 - The 28 November checks passed (TMs, egg moves, starters, evolution moves, Pallet Town, quick escape, Misty, Lance, Sabrina).
 - Rebuilt level-up lists: Generation 3 is now done, so they are ready to test.
+- New: the Route 25 reward (steps in [TODO.md](TODO.md)).
 - Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 

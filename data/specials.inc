@@ -454,6 +454,7 @@ gSpecials::
 	def_special CreateEnemyEventMon
 	def_special GetRepelToReuse
 	def_special UseRepelAgain
+	def_special CountUnbeatenTrainersOnMap
 	def_special DebugMenu_PickNumber
 	def_special DebugMenu_GiveMon
 	def_special DebugMenu_IsSingleItem

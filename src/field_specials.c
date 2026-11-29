@@ -31,6 +31,7 @@
 #include "mystery_gift.h"
 #include "naming_screen.h"
 #include "party_menu.h"
+#include "battle_setup.h"
 #include "dynamic_placeholder_text_util.h"
 #include "new_menu_helpers.h"
 #include "constants/songs.h"
@@ -40,6 +41,7 @@
 #include "constants/moves.h"
 #include "constants/menu.h"
 #include "constants/event_objects.h"
+#include "constants/trainer_types.h"
 #include "constants/metatile_labels.h"
 
 static EWRAM_DATA u8 sElevatorCurrentFloorWindowId = 0;
@@ -2550,4 +2552,26 @@ static void Task_WingFlapSound(u8 taskId)
     }
     if (data[0] == gSpecialVar_0x8004 - 1)
         DestroyTask(taskId);
+}
+
+// Route rewards: how many trainers on the current map the player has not beaten yet.
+// Hidden objects (flag set) and clone objects are not counted.
+u16 CountUnbeatenTrainersOnMap(void)
+{
+    u8 i;
+    u16 count = 0;
+    const struct ObjectEventTemplate *templates = gMapHeader.events->objectEvents;
+
+    for (i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        if (templates[i].kind != OBJ_KIND_NORMAL)
+            continue;
+        if (templates[i].objUnion.normal.trainerType == TRAINER_TYPE_NONE || templates[i].script == NULL)
+            continue;
+        if (templates[i].flagId != 0 && FlagGet(templates[i].flagId))
+            continue;
+        if (!GetTrainerFlagFromScriptPointer(templates[i].script))
+            count++;
+    }
+    return count;
 }

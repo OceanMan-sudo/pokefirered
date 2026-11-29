@@ -353,7 +353,8 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
 
 ### Move tutors and relearner
 - **Move relearner**, free: Fuchsia City House 3 and the new Cerulean City house. It can offer up to 25 level-up moves per Pokémon.
-- **Route 15 House of Elements:** Ice Punch, Fire Punch and Thunder Punch tutors. Compatibility follows newer official games (89 Pokémon for Fire Punch, 104 for Ice Punch, 109 for Thunder Punch).
+- **Route rewards:** an NPC rewards beating every trainer on a route. Route 25 (the first one): a Cooltrainer at the west end teaches Icy Wind once. He says how many trainers are left until then.
+- **Route 15 House of Elements:** Ice Punch, Fire Punch and Thunder Punch tutors, unlimited use. Compatibility follows newer official games (89 Pokémon for Fire Punch, 104 for Ice Punch, 109 for Thunder Punch).
 
 ## Items and shops
 

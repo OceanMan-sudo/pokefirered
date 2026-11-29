@@ -117,3 +117,36 @@ Route25_Text_AreYouHereAlone::
     .string "If you're out at CERULEAN's cape…\n"
     .string "Well, it should be as a couple.$"
 
+
+Route25_Text_RewardTutorSomeLeft::
+    .string "The trainers on this cape think\n"
+    .string "they're the toughest around.\p"
+    .string "Beat every last one of them, and\n"
+    .string "I'll teach one of your POKéMON a\l"
+    .string "cool move!\p"
+    .string "There are still {STR_VAR_1} trainers\n"
+    .string "left to beat.$"
+
+Route25_Text_RewardTutorOneLeft::
+    .string "Just one trainer left on this cape!\n"
+    .string "Beat them, and come see me.$"
+
+Route25_Text_RewardTutorBeatEveryone::
+    .string "You beat every trainer on this\n"
+    .string "cape! That was something!\p"
+    .string "As promised, I'll teach one of your\n"
+    .string "POKéMON ICY WIND.\p"
+    .string "It chills the foe and slows it\n"
+    .string "down. Want to learn it?$"
+
+Route25_Text_RewardTutorWhichMon::
+    .string "Which POKéMON should learn\n"
+    .string "ICY WIND?$"
+
+Route25_Text_RewardTutorDeclined::
+    .string "No? Come back if you change\n"
+    .string "your mind.$"
+
+Route25_Text_RewardTutorDone::
+    .string "Clearing a whole route takes real\n"
+    .string "skill. Keep it up!$"

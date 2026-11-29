@@ -117,6 +117,8 @@ Build, open `pokefirered.gba` in an emulator, and check the feature. If you save
 | Release protection (Surf) | `src/pokemon_storage_system_data.c`, `src/pokemon_storage_system_tasks.c` |
 | IV/EV viewer | `src/pokemon_summary_screen.c` |
 | Move relearner | `data/scripts/move_relearner_pc.inc` |
+| Route rewards (beat every trainer on a route) | Special `CountUnbeatenTrainersOnMap` in `src/field_specials.c` counts the map's trainers whose flag is not set; first use is `Route25_EventScript_RewardTutor` (`data/maps/Route25/`), one flag each (`FLAG_ROUTE25_REWARD_ICY_WIND`) |
+| Tutor moves | `TUTOR_MOVE_*` in `include/constants/party_menu.h` and `MOVETUTOR_*` in `include/constants/moves.h` (keep both in step; the three starter moves come after the regular ones); moves and compatibility in `src/data/pokemon/tutor_learnsets.h`, at most 32 regular tutor moves |
 | Repel reuse prompt | `data/scripts/repel.inc`, `GetRepelToReuse` in `src/item_use.c`, `VAR_LAST_REPEL_USED` |
 | Trainer AI levels | Classes in `src/data/trainer_ai_levels.h`; `GetOpponentAiLevel` and AI commands `0x5E`, `0x5F` in `src/battle_ai_script_commands.c`; replacement choice, saved ace and walled switching (`ShouldSwitchIfWalled`) in `src/battle_ai_switch_items.c`; scripts in `data/battle_ai_scripts.s` |
 | Enemy trainers use no items | `BattleAI_HandleItemUseBeforeAISetup` in `src/battle_ai_script_commands.c` (the `items` fields in `trainers.h` are ignored) |

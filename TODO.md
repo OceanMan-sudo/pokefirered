@@ -40,7 +40,7 @@ None blocking right now.
   - Tutors stay one use each. The House of Elements punch tutors stay unlimited ("it's fun"). Pre-game tutors are free.
   - Removed as tutor moves entirely: Dream Eater, Counter, Soft-Boiled, Thunder Wave. Mega Punch and Mega Kick stay on Route 4 (iconic).
   - Moved, during the Kanto pass (dialogue rewritten then): Body Slam goes to the Counter tutor (Celadon Dept. Store 3F); Swords Dance goes to the Dream Eater tutor (Viridian City); Tailwind goes to the Thunder Wave tutor (Silph Co. 2F). Each area's row in Phase 6 has a reminder.
-  - New before the post-game: Focus Blast, Shadow Claw, Tailwind, Seed Bomb, Icy Wind. Icy Wind is the first **route reward**: an NPC teaches it once every trainer on Route 25 is beaten. Route rewards (a TM, a rare Pokémon or a tutor move for clearing a route) are the owner's idea; Route 25 is the test.
+  - New before the post-game: Focus Blast, Shadow Claw, Tailwind, Seed Bomb, Icy Wind. Icy Wind is the first **route reward**: an NPC teaches it once every trainer on Route 25 is beaten (built 29 November, not yet tested). Route rewards (a TM, a rare Pokémon or a tutor move for clearing a route) are the owner's idea; Route 25 is the test.
   - Post-game: one house with an all-moves tutor (reusable, price to discuss), the egg move tutor, the move relearner and a move deleter. Post-game-only moves: Wild Charge, Energy Ball, Heat Wave, Earth Power, Draco Meteor, Dragon Pulse; the 7 spare slots (of 32) are chosen then (candidates Iron Head, Flash Cannon, Poison Jab, Superpower, Drain Punch, Play Rough, Knock Off). Discuss in Part 8.
   - Compatibility: any Pokémon that can learn the move in a main-series game (same rule and source as TMs). Draco Meteor: 14 Pokémon. Counts: Focus Blast 84, Shadow Claw 62, Tailwind 62, Seed Bomb 73, Icy Wind 165, Wild Charge 47, Energy Ball 76, Heat Wave 58, Earth Power 82, Dragon Pulse 43.
   - Still to place: Focus Blast, Shadow Claw, Seed Bomb (ideas: Fighting Dojo, Lavender Tower, Celadon).
@@ -270,7 +270,7 @@ For each area:
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | Route 24 | Teams changed 6/7, Lv 10–17; wild tables changed 1/1, Lv 9–14 | ☐ | ☐ | ☐ |
-| Route 25 | Teams changed 0/9, Lv 13–17; wild tables changed 1/1, Lv 9–14; **route reward test: Icy Wind for beating every trainer** | ☐ | ☐ | ☐ |
+| Route 25 | Teams changed 0/9, Lv 13–17; wild tables changed 1/1, Lv 9–14; **route reward built: Icy Wind for beating every trainer (Cooltrainer at the west end)** | ☐ | ☐ | ☐ |
 | Route 5 | Wild tables changed 1/1, Lv 10–16; Wrong door (BUG-09) | ☐ | ☐ | — |
 | Route 6 | Teams changed 0/6, Lv 16–20; wild tables changed 1/1, Lv 12–16 | ☐ | ☐ | ☐ |
 | Underground Paths | No trainers or wild Pokémon | ☐ | — | — |
@@ -388,6 +388,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Route 25 reward (Icy Wind): the Cooltrainer at the west end of Route 25 says how many trainers are left ("just one" when one is left). After all 9 are beaten he teaches Icy Wind once, to a Pokémon that can learn it (Squirtle, Lapras, Seel, etc.). Talking again after that gives a closing line. Debug menu trainer battles do not count, since they restore the trainer's flag
 - [ ] Lightning Rod: Thunderbolt and Thunder Wave on a Lightning Rod Pokémon do nothing and raise its Sp. Atk ("…'s LIGHTNINGROD raised its SP. ATK!"); at +6 they just fail; in a double battle it still draws the partner's Electric moves
 - [ ] Sceptile can have Lightning Rod, Blaziken Speed Boost, Swampert Damp (the earlier stages keep one ability)
 - [x] Debug menu, Battle: a wild Pokémon of a chosen species and level; Brock, an Elite Four member and the Champion. After winning, the real fight is still available and no badge was given
