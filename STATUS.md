@@ -6,8 +6,8 @@
 
 | Item | State |
 |---|---|
-| Current focus | Move tutors: which original tutors to change, which moves to add, which NPCs teach them, and making every tutor reusable (owner, 29 November). Comes before the Pokémon reference file |
-| Next step | Owner answers the tutor proposal below. Owner tests the rebuilt lists and stat round 1 alongside |
+| Current focus | Move tutors: plan decided (see [TODO.md](TODO.md)); most of it happens during the Kanto pass and post-game. Route 25 reward is the first piece |
+| Next step | Owner approves the Route 25 reward design; then the Pokémon reference file. Owner tests the rebuilt lists and stat round 1 alongside |
 | Last finished | Stat rebalancing round 1: 32 Pokémon (29 November). Generation 3 lists finished the same day |
 
 ## Learnset progress
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Move tutors, owner's plan (29 November): tutors stay one use each; after the Elite Four, one area teaches every tutor move and more, reusable, maybe for a price. Remove Dream Eater, Counter, Soft-Boiled and Thunder Wave. Move Body Slam and Swords Dance earlier (before the post-game). Add before the post-game: Focus Blast, Shadow Claw, Tailwind, Seed Bomb, Icy Wind. Post-game only: Wild Charge, Energy Ball, Heat Wave, Earth Power, Draco Meteor, Dragon Pulse. That makes 25 of 32 tutor slots. Open questions sent to the owner: locations, price, what happens to removed moves and the punch tutors.
+- Route 25 reward NPC (Icy Wind once every trainer there is beaten): design shown to the owner 29 November, waiting for a yes. The rest of the tutor plan is decided and listed in [TODO.md](TODO.md) under "Move tutors".
 
 ## Needs in-game testing
 

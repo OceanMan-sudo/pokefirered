@@ -36,7 +36,14 @@ None blocking right now.
 
 ### To discuss later
 - **TM locations** for the seven swapped TMs, and Fae Voice's price (still 7500, Hyper Beam's old price). Include Sludge Bomb (TM36, Five Island Rocket Warehouse): it is the Gastly line's only Poison attack from a TM, and they learn none by level.
-- **Move tutors:** replace the weak original tutors. The Thunder Wave tutor duplicates TM20. Owner wants every tutor reusable (29 November); the House of Elements punch tutors already are. Owner changed this on 29 November: tutors stay one use, and a post-game area teaches all of them reusably. Plan and open questions in STATUS.md.
+- **Move tutors (decided 29 November):**
+  - Tutors stay one use each. The House of Elements punch tutors stay unlimited ("it's fun"). Pre-game tutors are free.
+  - Removed as tutor moves entirely: Dream Eater, Counter, Soft-Boiled, Thunder Wave. Mega Punch and Mega Kick stay on Route 4 (iconic).
+  - Moved, during the Kanto pass (dialogue rewritten then): Body Slam goes to the Counter tutor (Celadon Dept. Store 3F); Swords Dance goes to the Dream Eater tutor (Viridian City); Tailwind goes to the Thunder Wave tutor (Silph Co. 2F). Each area's row in Phase 6 has a reminder.
+  - New before the post-game: Focus Blast, Shadow Claw, Tailwind, Seed Bomb, Icy Wind. Icy Wind is the first **route reward**: an NPC teaches it once every trainer on Route 25 is beaten. Route rewards (a TM, a rare Pokémon or a tutor move for clearing a route) are the owner's idea; Route 25 is the test.
+  - Post-game: one house with an all-moves tutor (reusable, price to discuss), the egg move tutor, the move relearner and a move deleter. Post-game-only moves: Wild Charge, Energy Ball, Heat Wave, Earth Power, Draco Meteor, Dragon Pulse; the 7 spare slots (of 32) are chosen then (candidates Iron Head, Flash Cannon, Poison Jab, Superpower, Drain Punch, Play Rough, Knock Off). Discuss in Part 8.
+  - Compatibility: any Pokémon that can learn the move in a main-series game (same rule and source as TMs). Draco Meteor: 14 Pokémon. Counts: Focus Blast 84, Shadow Claw 62, Tailwind 62, Seed Bomb 73, Icy Wind 165, Wild Charge 47, Energy Ball 76, Heat Wave 58, Earth Power 82, Dragon Pulse 43.
+  - Still to place: Focus Blast, Shadow Claw, Seed Bomb (ideas: Fighting Dojo, Lavender Tower, Celadon).
 - **Who gets the newest abilities.** Sap Sipper: Girafarig, from 28 November.
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges. Taking on Koga before Erika means a cap of 34 against a team of up to level 43 (until this is settled, the cap can be switched off in Options).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
@@ -243,7 +250,7 @@ For each area:
 |---|---|---|---|---|
 | Pallet Town | Rival fight; wild tables same as the original; 3 new maps | ☐ | ☐ | ☐ |
 | Route 1 | Wild tables changed 1/1, Lv 2–5 | ☐ | ☐ | — |
-| Viridian City | Wild tables changed 0/1; 1 new map; Nuzlocke house; Old Rod hint (BUG-07) | ☐ | ☐ | — |
+| Viridian City | Wild tables changed 0/1; 1 new map; Nuzlocke house; Old Rod hint (BUG-07); **remind: Dream Eater tutor becomes Swords Dance, rewrite dialogue** | ☐ | ☐ | — |
 | Route 22 | Rival fight; wild tables changed 1/1, Lv 2–5 | ☐ | ☐ | ☐ |
 | Route 2 | Teams changed 1/1, Lv 5; wild tables changed 1/1, Lv 3–5 | ☐ | ☐ | ☐ |
 | Viridian Forest | Teams changed 0/5, Lv 6–9; wild tables changed 1/1, Lv 3–8 | ☐ | ☐ | ☐ |
@@ -263,7 +270,7 @@ For each area:
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | Route 24 | Teams changed 6/7, Lv 10–17; wild tables changed 1/1, Lv 9–14 | ☐ | ☐ | ☐ |
-| Route 25 | Teams changed 0/9, Lv 13–17; wild tables changed 1/1, Lv 9–14 | ☐ | ☐ | ☐ |
+| Route 25 | Teams changed 0/9, Lv 13–17; wild tables changed 1/1, Lv 9–14; **route reward test: Icy Wind for beating every trainer** | ☐ | ☐ | ☐ |
 | Route 5 | Wild tables changed 1/1, Lv 10–16; Wrong door (BUG-09) | ☐ | ☐ | — |
 | Route 6 | Teams changed 0/6, Lv 16–20; wild tables changed 1/1, Lv 12–16 | ☐ | ☐ | ☐ |
 | Underground Paths | No trainers or wild Pokémon | ☐ | — | — |
@@ -282,7 +289,7 @@ For each area:
 | Lavender Town | No trainers or wild Pokémon | ☐ | — | — |
 | Route 8 | Teams changed 0/12, Lv 19–26; wild tables changed 1/1, Lv 15–20 | ☐ | ☐ | ☐ |
 | Route 7 | Wild tables changed 1/1, Lv 17–22 | ☐ | ☐ | — |
-| Celadon City | Teams changed 1/9, Lv 20–34; wild tables changed 1/1, Lv 19–24; 3 new maps | ☐ | ☐ | ☐ |
+| Celadon City | Teams changed 1/9, Lv 20–34; wild tables changed 1/1, Lv 19–24; 3 new maps; **remind: Counter tutor (Dept. Store 3F) becomes Body Slam, rewrite dialogue; Soft-Boiled tutor removed (give the NPC a new role)** | ☐ | ☐ | ☐ |
 | Rocket Hideout | Teams changed 1/12, Lv 17–30 | ☐ | — | ☐ |
 
 #### Part 5: Koga, Sabrina and Blaine
@@ -300,7 +307,7 @@ For each area:
 | Fuchsia City | Teams changed 1/7, Lv 31–43; wild tables changed 0/1 | ☐ | ☐ | ☐ |
 | Safari Zone | Wild tables changed 0/4, Lv 22–33 | ☐ | ☐ | — |
 | Saffron City | Teams changed 5/17, Lv 31–44; 1 new map | ☐ | — | ☐ |
-| Silph Co. | Teams changed 0/31, Lv 25–41; rival fight | ☐ | — | ☐ |
+| Silph Co. | Teams changed 0/31, Lv 25–41; rival fight; **remind: Thunder Wave tutor (2F) becomes Tailwind, rewrite dialogue** | ☐ | — | ☐ |
 | Power Plant | Wild tables changed 1/1, Lv 22–35 | ☐ | ☐ | — |
 | Route 19 | Teams changed 0/11, Lv 27–30; wild tables changed 0/1 | ☐ | ☐ | ☐ |
 | Route 20 | Teams changed 0/10, Lv 28–35; wild tables changed 0/1 | ☐ | ☐ | ☐ |
@@ -332,10 +339,10 @@ For each area:
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | Cerulean Cave | Wild tables changed 0/3, Lv 46–67 | ☐ | ☐ | — |
-| Four Island | Teams changed 0/1, Lv 38; wild tables changed 0/5, Lv 23–53 | ☐ | ☐ | ☐ |
+| Four Island | Teams changed 0/1, Lv 38; wild tables changed 0/5, Lv 23–53; **remind: Body Slam tutor moves to Celadon (new role for this NPC)** | ☐ | ☐ | ☐ |
 | Five Island | Teams changed 0/23, Lv 46–55; wild tables changed 0/19, Lv 6–52 | ☐ | ☐ | ☐ |
 | Six Island | Teams changed 0/29, Lv 45–50; wild tables changed 0/14, Lv 3–52 | ☐ | ☐ | ☐ |
-| Seven Island | Teams changed 0/18, Lv 47–52; wild tables changed 0/11, Lv 10–54 | ☐ | ☐ | ☐ |
+| Seven Island | Teams changed 0/18, Lv 47–52; wild tables changed 0/11, Lv 10–54; **remind: Swords Dance tutor moves to Viridian (new role for this NPC)** | ☐ | ☐ | ☐ |
 | Trainer Tower | No trainers or wild Pokémon | ☐ | — | — |
 | Navel Rock and Birth Island | No trainers or wild Pokémon | ☐ | — | — |
 
