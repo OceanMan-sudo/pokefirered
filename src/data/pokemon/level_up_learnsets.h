@@ -5347,11 +5347,8 @@ static const u16 sCrawdauntLevelUpLearnset[] = {
 
 static const u16 sFeebasLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_SPLASH),
-    LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
     LEVEL_UP_MOVE(15, MOVE_TACKLE),
-    LEVEL_UP_MOVE(25, MOVE_FLAIL),
-    LEVEL_UP_MOVE(35, MOVE_WATER_PULSE),
-    LEVEL_UP_MOVE(45, MOVE_REFRESH),
+    LEVEL_UP_MOVE(30, MOVE_FLAIL),
     LEVEL_UP_END
 };
 

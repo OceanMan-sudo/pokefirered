@@ -155,7 +155,7 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Treecko, Torchic and Mudkip families (Generation 3)
   - [x] Poochyena, Zigzagoon and Wurmple families
   - [x] All remaining Generation 3 families, in one pass at the owner's request (29 November)
-  - [ ] Clamperl and Beldum: still only their original level 1 moves (ask the owner)
+  - Clamperl, Beldum and Feebas keep their original lists (owner, 29 November)
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City

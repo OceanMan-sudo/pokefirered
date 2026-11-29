@@ -16,7 +16,7 @@
 |---|---|
 | Generation 1 | Rebuilt and reviewed, except Ditto (original list, which is only Transform) |
 | Generation 2 | Rebuilt and reviewed (Unown keeps Hidden Power only) |
-| Generation 3 | Rebuilt. After Wurmple the owner approved the rest in one pass; Clamperl and Beldum keep their short original lists |
+| Generation 3 | Rebuilt. After Wurmple the owner approved the rest in one pass; Clamperl, Beldum and Feebas keep their original lists |
 | Later relatives already rebuilt | Crobat, Pichu, Cleffa, Igglybuff, Bellossom, Politoed, Espeon, Umbreon, Slowking, Steelix, Scizor, Kingdra, Porygon2, Tyrogue, Hitmontop, Smoochum, Elekid, Magby, Blissey |
 | All other species | None left (Ditto, Unown, Clamperl and Beldum are original on purpose) |
 
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Clamperl and Beldum still learn only their original level 1 moves (as in the original game). Leave them, or give them a few moves?
+Nothing right now.
 
 ## Needs in-game testing
 
