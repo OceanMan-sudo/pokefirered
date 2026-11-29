@@ -29,6 +29,7 @@ In the owner's words:
 - "Sometimes this stuff is just for flavor."
 - "The philosophy is this: aqua jet makes no sense on them, clamp makes sense and fits as a first water move, shell smash is a new move we added that this line is famous for. When it doubt, reference mine with what's in the current games. The changes shouldnt be so much that they're unrecognizable or make no sense. Keep flavor in mind."
 - "after 50 I'm not too concerned but 10 levels without a move is too long"
+- Generation 3: "right now I don't expect to see many of them until the post game". There are no old lists from the owner for it, so start from the original FireRed lists and the newer games.
 - No Pokémon should learn moves one level apart (for example 20 and 21). Check evolution moves too: they count at the usual evolution level. Learning two moves at the same level is fine (Furret: Rollout and Agility at 15). The rebuilt lists were fixed on 28 November, mostly by moving the later or minor move one or two levels.
 
 Also keep in mind:
@@ -148,7 +149,7 @@ python3 dev_scripts/learnset_audit.py Chikorita Bayleef Meganium
 
 Details are in [TODO.md](TODO.md).
 
-- **Rebalancing stats:** to be discussed soon. The owner expects no drastic changes except for Pokémon whose evolutions are cut off.
+- **Rebalancing stats:** after the Generation 3 learnsets (owner, 28 November). The owner expects no drastic changes except for Pokémon whose evolutions are cut off.
 - **Move relearner:** the Cerulean one will be moved or reworked during the town-by-town pass (Phase 6 in TODO.md). Until then, strong level 1 moves stay as they are.
 - **Move tutors** and **TM locations**, including Sludge Bomb.
 - **After the learnsets:** egg moves with no parent, Generation 1–2-only TM entries. Breeding comes late in the game, so the owner wants a tutor that teaches egg moves (28 November).

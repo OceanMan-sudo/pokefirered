@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Review of Generations 1 and 2, then Generation 3 |
-| Next step | Owner decides: Generation 3 learnsets now, or something else first (options shown 28 November) |
-| Last finished | Generation 2 level-up lists complete (28 November) |
+| Current focus | Generation 3 level-up lists, three families at a time (most Gen 3 Pokémon will only appear after the main game) |
+| Next step | Show the Treecko, Torchic and Mudkip families for review |
+| Last finished | BUG-10 and BUG-11 fixed (folder name, poryscript permission) (28 November) |
 
 ## Learnset progress
 
@@ -31,7 +31,7 @@ None.
 
 - The 28 November checks passed (TMs, egg moves, starters, evolution moves, Pallet Town, quick escape, Misty, Lance, Sabrina).
 - Rebuilt level-up lists: test after Generation 3 (owner's choice).
-- Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-17 and BUG-19.
+- Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 
 ## Later

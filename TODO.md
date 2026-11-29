@@ -348,7 +348,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - [ ] **Remove the debug menu** (you asked to be reminded; steps under "Removing the debug menu")
 - [ ] Remove test content (table below)
 - [ ] Remaining bugs and typos in [BUGS.md](BUGS.md) (BUG-10, 11, 13, 14, 15, 16, 17, 18)
-- [ ] Rename the `SeaFoamResort` folders to `SeafoamResort` and mark `poryscript` as runnable
+- [x] Rename the `SeaFoamResort` folders to `SeafoamResort` and mark `poryscript` as runnable (28 November)
 - [ ] Decide when to merge `claude-edits` into `master`
 
 ## Later and stretch goals

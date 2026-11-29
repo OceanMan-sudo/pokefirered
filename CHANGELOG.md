@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 138 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 140 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -100,7 +100,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Sandstorm and hail defence boosts; Solar Power respects Cloud Nine and Air Lock; only Blizzard never misses in hail | Tested |
 | Drizzle, Drought, Sand Stream and Snow Warning set five turns of weather instead of lasting the whole battle | Not yet tested |
 | Solar Power costs 1/8 of max HP at the end of each turn in sun | Not yet tested |
-| Ice Body and Snow Cloak holders take no hail damage (BUG-17) | Not yet tested |
+| Ice Body and Snow Cloak holders take no hail damage (BUG-17) | Partly tested (Snow Cloak) |
 | Trainer Pokémon can be given their second ability. Brock's Geodude uses it for Sturdy | Not yet tested |
 | Seel is a pure Water type again | Not yet tested |
 | Eleven abilities added: Adaptability, Skill Link, Sniper, Tinted Lens, Sand Rush, Download, Sap Sipper, Moxie, Sheer Force, Multiscale and Regenerator. No Pokémon had them when they were added. Trainer AI updated to allow for them | Tested; trainer AI decisions not checked one by one |

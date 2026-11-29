@@ -27,14 +27,14 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-07 | Medium | Confirmed | NPC hints mention things that are not in the game yet | Open |
 | BUG-08 | Medium | Confirmed | Seafoam Resort cannot be reached and its exits are wrong | Open |
 | BUG-09 | Medium | Likely | Two doors lead to the wrong place (Route 5, Cinnabar Island) | Open |
-| BUG-10 | Medium | Confirmed | Build fails on case-sensitive computers (Seafoam folder name) | Open |
-| BUG-11 | Low | Confirmed | `poryscript` is not marked as runnable | Open |
+| BUG-10 | Medium | Confirmed | Build fails on case-sensitive computers (Seafoam folder name) | Fixed |
+| BUG-11 | Low | Confirmed | `poryscript` is not marked as runnable | Fixed |
 | BUG-12 | Low | Confirmed | Using a TM can read past the end of the item effect table | Fixed, tested |
 | BUG-13 | Low | Confirmed | Ariados and Donphan have one more move than the relearner can hold | Fixed (the limit is now 25) |
 | BUG-14 | Low | Confirmed | Mr. Nuzlocke rewards can be missed after beating the game | Open |
 | BUG-15 | Low | Confirmed | Early National Dex means two vanilla events behave differently | Open |
 | BUG-16 | Low | Confirmed | Rare Candy man and elemental tutors have small script faults | Open |
-| BUG-17 | Low | Confirmed | Ice Body and Snow Cloak holders are not protected from hail by the ability itself | Fixed, awaiting test |
+| BUG-17 | Low | Confirmed | Ice Body and Snow Cloak holders are not protected from hail by the ability itself | Fixed, tested (Snow Cloak) |
 | BUG-18 | Low | Confirmed | Typos and small code tidiness issues | Open |
 | BUG-19 | Low | Confirmed | In double battles the enemy can try to switch in a Pokémon already out (from the original game) | Fixed, awaiting test |
 
@@ -102,7 +102,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 - **Assumption:** These may be changes you planned but have not made. If you remember making them in Porymap, check they were saved.
 
 ### BUG-08: Seafoam Resort cannot be reached
-- **Where:** `data/maps/SeaFoamResort/map.json`.
+- **Where:** `data/maps/SeafoamResort/map.json`.
 - **Confirmed:** No door anywhere leads into it. Its exit at (14, 34) leads back to itself, and its exit at (14, 7) leads to the rival's house door in Pallet Town. All 7 people and Pokémon in it have no script.
 - **Effect:** Mantine, which only appears there, cannot be obtained.
 - **Assumption:** Unfinished area.
@@ -113,12 +113,14 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 - **Assumption:** Placeholders. I did not check visually whether the Cinnabar one is on a visible door.
 
 ### BUG-10: Build fails on case-sensitive computers
-- **Where:** `data/maps/SeaFoamResort/` and `data/layouts/SeaFoamResort/` are stored with a capital **F**, but the game files ask for `SeafoamResort`.
+**Status (2026-11-28):** Fixed. Both folders are now `SeafoamResort`, matching the game files.
+- **Where:** the `data/maps/` and `data/layouts/` folders were stored as `SeaFoamResort`, with a capital **F**, but the game files ask for `SeafoamResort`.
 - **Effect:** Works on your Windows drive, which ignores capitals. A normal Linux or Mac case-sensitive copy would not find the files.
 
 ## Low
 
 ### BUG-11: `poryscript` is not marked as runnable
+**Status (2026-11-28):** Fixed: the file is stored as executable.
 `tools/poryscript/poryscript` is stored without "executable" permission. On a native Linux copy, rebuilding scripts fails with `Permission denied`. Your Windows drive under WSL is not affected.
 
 ### BUG-12: Using a TM can read past the item effect table
