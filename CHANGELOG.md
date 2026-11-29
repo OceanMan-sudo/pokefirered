@@ -120,6 +120,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | 18 Pokémon become Fairy; Charm, Sweet Kiss and Moonlight are Fairy moves | Tested |
 | Fairy label and TM disc color; Fairy added to the Pokédex type order and the trade board; Hidden Power cannot be Fairy | Partly tested (trade board and Hidden Power not checked) |
 | Clefable: Defense and Sp. Def set to Generation 6 (90→73, 95→90) | Tested |
+| Noctowl Speed 70 (your `master` value was 60; the original is 70) | Not yet tested |
 
 ### Moves and animations
 | Change | In-game status |
