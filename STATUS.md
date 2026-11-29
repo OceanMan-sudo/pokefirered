@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Last Generation 2 round (shown 28 November): Pupitar and Tyranitar lose their repeated level 1 moves; Tyranitar Earthquake at 56 (was 61); Lugia Aeroblast at 66 and Swift at 77 (swapped) and Extrasensory at 50; Ho-Oh Sacred Fire at 66 and Swift at 77 (swapped), Extrasensory at 50 and Brave Bird at 60; Celebi Magical Leaf 15, Giga Drain 35, Psychic 45 and Leaf Storm 60. No ability changes.
 
 ## Needs in-game testing
 
