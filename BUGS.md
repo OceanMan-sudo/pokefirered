@@ -30,7 +30,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-10 | Medium | Confirmed | Build fails on case-sensitive computers (Seafoam folder name) | Open |
 | BUG-11 | Low | Confirmed | `poryscript` is not marked as runnable | Open |
 | BUG-12 | Low | Confirmed | Using a TM can read past the end of the item effect table | Fixed, tested |
-| BUG-13 | Low | Confirmed | Ariados and Donphan have one more move than the relearner can hold | Fixed by learnset reset |
+| BUG-13 | Low | Confirmed | Ariados and Donphan have one more move than the relearner can hold | Fixed (the limit is now 25) |
 | BUG-14 | Low | Confirmed | Mr. Nuzlocke rewards can be missed after beating the game | Open |
 | BUG-15 | Low | Confirmed | Early National Dex means two vanilla events behave differently | Open |
 | BUG-16 | Low | Confirmed | Rare Candy man and elemental tutors have small script faults | Open |

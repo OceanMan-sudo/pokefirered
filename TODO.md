@@ -199,6 +199,7 @@ Do these before changing teams area by area, so work is not redone.
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
 - [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work
 - [ ] Energy Ball: no level-up spot for now; consider it as a move tutor move (owner, 28 November). Celebi learns it at 35. Candidates later: Vileplume, Bellossom, Ludicolo, Cradily
+- [ ] Egg move tutor: teaches a Pokémon its egg moves, since breeding comes late (owner, 28 November)
 - [ ] Legendary beasts: stop them roaming and give them a proper encounter instead (owner, 28 November; later)
 - [ ] Decide whether the 7 remaining friendship evolutions should change
 - [ ] Plan where each missing Pokémon will come from (list at the end)
@@ -356,6 +357,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 |---|---|
 | New areas, legend areas | Easy for buildings, medium for routes and towns. Waiting on your ideas |
 | Battle Island and secret boss | Waiting on your ideas |
+| Rework the post-game Sevii Islands | Beyond version 1. The owner finds them boring (28 November) |
 | Evolutionary relatives | About 30 extra Pokédex entries should fit without changing the save layout, with one adjustment (read from code, untested). Enough for the 29 Generation 4 relatives plus Sylveon. Toolkit artwork could be adapted, with credit |
 | Day/night | Medium to hard. An in-game clock is simpler than real-world time |
 | Battle Frontier | Hard. Would have to be ported from Emerald |

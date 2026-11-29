@@ -149,7 +149,10 @@ python3 dev_scripts/learnset_audit.py Chikorita Bayleef Meganium
 Details are in [TODO.md](TODO.md).
 
 - **Rebalancing stats:** to be discussed soon. The owner expects no drastic changes except for Pokémon whose evolutions are cut off.
-- **Move relearner:** available later or harder to use.
+- **Move relearner:** the Cerulean one will be moved or reworked during the town-by-town pass (Phase 6 in TODO.md). Until then, strong level 1 moves stay as they are.
 - **Move tutors** and **TM locations**, including Sludge Bomb.
-- **After the learnsets:** egg moves with no parent, Generation 1–2-only TM entries, and putting the unused added moves on lists.
+- **After the learnsets:** egg moves with no parent, Generation 1–2-only TM entries. Breeding comes late in the game, so the owner wants a tutor that teaches egg moves (28 November).
+- **Own-type gaps accepted (28 November):** Gyarados (Flying), Gastly line (Poison), Lugia (Psychic), Ledian (Flying), Magnemite (Steel), and the Fairy babies.
+- **Generation 3:** most of it will only be available after the main game; encounters are reworked later.
+- **In-game testing of the rebuilt lists** waits until Generation 3 is done.
 - Friendship evolutions, trainer teams, and removing the debug menu before version 1.
