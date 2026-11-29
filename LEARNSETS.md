@@ -156,5 +156,5 @@ Details are in [TODO.md](TODO.md).
 - **After the learnsets:** egg moves with no parent, Generation 1–2-only TM entries. Breeding comes late in the game, so the owner wants a tutor that teaches egg moves (28 November).
 - **Own-type gaps accepted (28 November):** Gyarados (Flying), Gastly line (Poison), Lugia (Psychic), Ledian (Flying), Magnemite (Steel), and the Fairy babies.
 - **Generation 3:** most of it will only be available after the main game; encounters are reworked later.
-- **In-game testing of the rebuilt lists** waits until Generation 3 is done.
+- **In-game testing of the rebuilt lists** waits until Generation 3 is done. Generation 3 was finished on 29 November; after Wurmple the owner approved the rest in one pass, asking to hear only about big changes.
 - Friendship evolutions, trainer teams, and removing the debug menu before version 1.

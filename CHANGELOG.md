@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 146 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 147 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -108,6 +108,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Magma Armor also takes in Water moves and heals from them, like Water Absorb. Trainer AI updated to match, and now allows for Water Absorb when choosing its next Pokémon | Tested; trainer AI decisions not checked one by one |
 | Treecko, Torchic and Mudkip families rebuilt; Cubone and Marowak have Battle Armor in place of Lightning Rod | Not yet tested |
 | Poochyena, Zigzagoon and Wurmple families rebuilt; Mightyena can have Moxie and Beautifly Tinted Lens | Not yet tested |
+| All remaining Generation 3 lists rebuilt (Lotad through Deoxys). Full lists for Ludicolo, Shiftry and Delcatty; Azurill's list extended; Ninjask gets Aerial Ace and X-Scissor; Breloom Seed Bomb and Drain Punch; Bagon line gets Dragon Rage and earlier Dragon Breath; Feebas gets Water Gun and Water Pulse; Aron line Rock Tomb; new evolution moves for Pelipper, Masquerain, Claydol, Milotic, Vibrava, Flygon, Camerupt, Altaria, Dusclops, Slaking, Swalot, Exploud, Gardevoir, Shelgon, Salamence, Glalie, Ninjask and Breloom. No ability changes | Not yet tested |
 | Lightning Rod works as in the newer games: Electric moves aimed at the holder do nothing and raise its Sp. Atk. It still draws Electric moves in double battles. Trainer AI updated to match | Not yet tested |
 | Slugma and Magcargo no longer have Water Absorb; Magma Armor is their only ability. A species with one ability now always shows it, including Pokémon caught when it had two | Not yet tested |
 | Quick escape: hold B as a wild Pokémon slides in to be asked about escaping | Partly tested (all but the no-box cases) |
