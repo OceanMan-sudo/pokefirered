@@ -151,7 +151,9 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Phanpy, Stantler and Smeargle families
   - [x] Miltank and the legendary beasts
   - [x] Larvitar family, Lugia, Ho-Oh and Celebi (Generation 2 complete)
-  - [ ] Review everything so far with the owner (next), then Generation 3
+  - [x] Review everything so far with the owner
+  - [x] Treecko, Torchic and Mudkip families (Generation 3)
+  - [ ] Poochyena, Zigzagoon and Wurmple families (next)
   - Philosophy: weak Pokémon such as Butterfree and Beedrill get stronger moves earlier, to make up for low stats and stay fun to use
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
@@ -195,6 +197,7 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Mantine, Skarmory and Houndour families (no change)
   - [x] Phanpy (Cute Charm), Donphan (Sand Veil), Stantler (Sap Sipper), Smeargle (no change)
   - [x] Miltank (second ability Sap Sipper), legendary beasts (no change)
+  - [x] Sceptile (Lightning Rod), Blaziken (Speed Boost), Swampert (Damp); Cubone and Marowak Battle Armor in place of Lightning Rod
 - [ ] After all learnsets are done: a generated `pokedex/` folder (index plus one page per Pokémon) with types, base stats, abilities, evolution, level-up, TM/HM, tutor and egg moves, locations, and what changed from the original game. Rebuild it after each change
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
 - [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work
