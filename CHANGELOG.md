@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 133 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 136 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -197,6 +197,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Venomoth learns Quiver Dance at 47 and Bellossom at 42 | Not yet tested |
 | Magcargo learns Scorch Sand on evolving | Not yet tested |
 | Phanpy, Stantler and Smeargle rebuilt; Phanpy can have Cute Charm, Donphan Sand Veil and Stantler Sap Sipper | Partly tested (Stantler's Sap Sipper) |
+| Miltank and the legendary beasts rebuilt; Miltank can have Sap Sipper; each beast knows its main attack of its own type when met at 50 | Not yet tested |
 
 ### Rules, options and screens
 | Change | In-game status |
@@ -283,7 +284,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Tropius | Grass/Flying | Grass/Dragon |
 
 ### Pokémon abilities
-122 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
+123 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
 
 | Pokémon | Original | Now |
 |---|---|---|
@@ -406,6 +407,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Smoochum | Oblivious | Oblivious/Cute Charm |
 | Elekid | Static | Static/Vital Spirit |
 | Magby | Flame Body | Flame Body/Vital Spirit |
+| Miltank | Thick Fat | Thick Fat/Sap Sipper |
 | Raikou | Pressure | Volt Absorb |
 | Entei | Pressure | Flash Fire |
 | Suicune | Pressure | Water Absorb |
@@ -578,6 +580,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Venomoth and Bellossom follow-up | Quiver Dance: Venomoth at 47, Bellossom at 42 |
 | Magcargo follow-up | Evolution move: Scorch Sand |
 | Phanpy, Stantler and Smeargle families | Done. Evolution move: Donphan Magnitude (it was also at 1). Phanpy and Donphan learn Slam at 18 (was 19) and Bulldoze at 21. Donphan learns Spikes at 1, Giga Impact at 58 (was 64) and Fissure at 66 (was 68). Stantler learns Extrasensory at 30. Smeargle keeps its Sketch list |
+| Miltank and the legendary beasts | Done. Miltank learns Charm at 42 (was 40). Raikou learns Thunderbolt at 47 and Entei Flamethrower at 47 (both were 51); Entei learns Sacred Fire at 61 and Fire Blast at 71 (swapped). Suicune learns Surf at 47 |
 | One level apart, fixed | Bulbasaur family Razor Leaf 15→14; Squirtle family Tail Whip 3→1 and Bite 15→14; Sandshrew family Swift 21→20; Nidoran♀ and Nidoran♂ Flatter 32→31; Nidorina, Nidoqueen, Nidorino and Nidoking Toxic 30→31; Jigglypuff Hyper Voice 44→45; Zubat family Poison Fang 19→18; Paras family Spore 23→22; Venomoth Sludge Bomb 42→43; Psyduck family Psybeam 34→35; Bellsprout family Poison Powder 14→15 and Acid 20→19; Doduo family Uproar 30→29; Exeggcute family Poison Powder 22→23 and Sleep Powder 23→25; Cubone family False Swipe 27→26 |
 | All others | Still original |
 
