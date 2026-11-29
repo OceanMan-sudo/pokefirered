@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Poochyena, Zigzagoon and Wurmple families (shown 28 November): repeated level 1 moves removed; Poochyena Faint Attack 23, Mightyena Faint Attack 25 and Moxie as a second ability; Linoone Extreme Speed 44; Silcoon and Cascoon Harden on evolving; Beautifly and Dustox Gust on evolving, Quiver Dance 45; Beautifly Silver Wind 22 (was 34), Bug Buzz 41, Tinted Lens as a second ability; Dustox Sludge 22 and Sludge Bomb 41.
 
 ## Needs in-game testing
 
