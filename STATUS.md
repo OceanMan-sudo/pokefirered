@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Generation 2 level-up lists, three families at a time |
-| Next step | Wait for the owner's Sap Sipper test, remove the temporary Pallet Town Stantler, then show Miltank and the legendary beasts |
-| Last finished | Debug menu: Battle (wild or boss) and Walk through walls added (28 November) |
+| Next step | Show Miltank and the legendary beasts for review ([LEARNSETS.md](LEARNSETS.md)) |
+| Last finished | Sap Sipper and the new debug options tested; temporary Pallet Town Stantler removed (28 November) |
 
 ## Learnset progress
 
@@ -21,8 +21,7 @@
 
 ## Waiting on the owner
 
-- Test Sap Sipper on the temporary wild Stantler in Pallet Town (steps in [TODO.md](TODO.md#waiting-to-be-tested)). Remove the test table afterwards.
-- Try the new debug menu options: Battle and Walk through walls.
+Nothing right now.
 
 ## Suggested and not yet answered
 

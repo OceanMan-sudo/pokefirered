@@ -369,9 +369,9 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
-- [ ] Debug menu, Battle: a wild Pokémon of a chosen species and level; Brock, an Elite Four member and the Champion. After winning, the real fight is still available and no badge was given
-- [ ] Debug menu, Walk through walls: walls, people and water can be crossed; ledges and doors still work; turning it off, or resetting, restores collisions
-- [ ] **Temporary:** Sap Sipper on the level 10 wild Stantler in the Pallet Town grass: a Grass move (including Leech Seed or Sleep Powder) does nothing and raises its Attack. Then remove the `land_mons` block from `sPalletTown_FireRed` in `src/data/wild_encounters.json`
+- [x] Debug menu, Battle: a wild Pokémon of a chosen species and level; Brock, an Elite Four member and the Champion. After winning, the real fight is still available and no badge was given
+- [x] Debug menu, Walk through walls: walls, people and water can be crossed; ledges and doors still work; turning it off, or resetting, restores collisions
+- [x] Sap Sipper (Stantler): a Grass move does nothing and raises its Attack
 Ticked items: you reported on 27 or 28 November 2026 that they work.
 - [x] Koga, Erika and Lt. Surge teams (committed as "UNTESTED"), plus the later edits to Sabrina, Blaine and others
 - [x] Sandstorm, hail, Solar Power and Blizzard changes
