@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Generation 3 level-up lists, three families at a time (most Gen 3 Pokémon will only appear after the main game) |
-| Next step | Show the Poochyena, Zigzagoon and Wurmple families for review |
-| Last finished | Treecko, Torchic and Mudkip families rebuilt; Cubone and Marowak have Battle Armor (28 November) |
+| Next step | Show the Lotad, Seedot and Taillow families for review |
+| Last finished | Poochyena, Zigzagoon and Wurmple families rebuilt (29 November) |
 
 ## Learnset progress
 
@@ -16,7 +16,7 @@
 |---|---|
 | Generation 1 | Rebuilt and reviewed, except Ditto (original list, which is only Transform) |
 | Generation 2 | Rebuilt and reviewed (Unown keeps Hidden Power only) |
-| Generation 3 | Treecko, Torchic and Mudkip families done |
+| Generation 3 | Treecko, Torchic, Mudkip, Poochyena, Zigzagoon and Wurmple families done |
 | Later relatives already rebuilt | Crobat, Pichu, Cleffa, Igglybuff, Bellossom, Politoed, Espeon, Umbreon, Slowking, Steelix, Scizor, Kingdra, Porygon2, Tyrogue, Hitmontop, Smoochum, Elekid, Magby, Blissey |
 | All other species | Original FireRed lists |
 
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Poochyena, Zigzagoon and Wurmple families (shown 28 November): repeated level 1 moves removed; Poochyena Faint Attack 23, Mightyena Faint Attack 25 and Moxie as a second ability; Linoone Extreme Speed 44; Silcoon and Cascoon Harden on evolving; Beautifly and Dustox Gust on evolving, Quiver Dance 45; Beautifly Silver Wind 22 (was 34), Bug Buzz 41, Tinted Lens as a second ability; Dustox Sludge 22 and Sludge Bomb 41.
+None.
 
 ## Needs in-game testing
 

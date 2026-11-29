@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 144 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 146 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -107,6 +107,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Sturdy also leaves its Pokémon with 1 HP after a hit that would knock it out from full HP. Trainer AI updated to match | Tested; trainer AI decisions not checked one by one |
 | Magma Armor also takes in Water moves and heals from them, like Water Absorb. Trainer AI updated to match, and now allows for Water Absorb when choosing its next Pokémon | Tested; trainer AI decisions not checked one by one |
 | Treecko, Torchic and Mudkip families rebuilt; Cubone and Marowak have Battle Armor in place of Lightning Rod | Not yet tested |
+| Poochyena, Zigzagoon and Wurmple families rebuilt; Mightyena can have Moxie and Beautifly Tinted Lens | Not yet tested |
 | Lightning Rod works as in the newer games: Electric moves aimed at the holder do nothing and raise its Sp. Atk. It still draws Electric moves in double battles. Trainer AI updated to match | Not yet tested |
 | Slugma and Magcargo no longer have Water Absorb; Magma Armor is their only ability. A species with one ability now always shows it, including Pokémon caught when it had two | Not yet tested |
 | Quick escape: hold B as a wild Pokémon slides in to be asked about escaping | Partly tested (all but the no-box cases) |
@@ -287,7 +288,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Tropius | Grass/Flying | Grass/Dragon |
 
 ### Pokémon abilities
-128 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
+130 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
 
 | Pokémon | Original | Now |
 |---|---|---|
@@ -419,6 +420,8 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Sceptile | Overgrow | Overgrow/Lightning Rod |
 | Blaziken | Blaze | Blaze/Speed Boost |
 | Swampert | Torrent | Torrent/Damp |
+| Mightyena | Intimidate | Intimidate/Moxie |
+| Beautifly | Swarm | Swarm/Tinted Lens |
 
 ### Pokémon base stats
 41 Pokémon.
@@ -591,10 +594,11 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Miltank and the legendary beasts | Done. Miltank learns Charm at 42 (was 40). Raikou learns Thunderbolt at 47 and Entei Flamethrower at 47 (both were 51); Entei learns Sacred Fire at 61 and Fire Blast at 71 (swapped). Suicune learns Surf at 47 |
 | Larvitar family, Lugia, Ho-Oh and Celebi | Done. Pupitar and Tyranitar lose their repeated Sandstorm and Screech at 1; Tyranitar learns Earthquake at 56 (was 61). Lugia learns Aeroblast at 66 and Ho-Oh Sacred Fire at 66, each swapped with Swift (now 77), and both learn Sky Attack at 99 in place of Future Sight. Celebi learns Magical Leaf 15, Energy Ball 35, Psychic 45 and Leaf Storm 60. Larvitar keeps your list |
 | Treecko, Torchic and Mudkip families | Done (from the original FireRed lists). Evolution moves: Grovyle Fury Cutter, Combusken Double Kick, Blaziken Blaze Kick, Marshtomp Mud Shot. Repeated level 1 moves removed; Grovyle Pursuit 16, Combusken Ember 10 and Peck 16, the Mudkip family Bide 13. Sceptile learns Dragon Pulse 39 and Leaf Storm 55; Combusken and Blaziken Flame Wheel 25; Blaziken Flare Blitz 54; Swampert Waterfall 43 |
+| Poochyena, Zigzagoon and Wurmple families | Done (from the original lists). Evolution moves: Silcoon and Cascoon Harden, Beautifly and Dustox Gust. Repeated level 1 moves removed. Poochyena learns Faint Attack 23 and Mightyena 25; Linoone Extreme Speed 44; Beautifly Silver Wind 22 (was 34), Bug Buzz 41, Quiver Dance 45; Dustox Sludge 22, Sludge Bomb 41, Quiver Dance 45 |
 | One level apart, fixed | Bulbasaur family Razor Leaf 15→14; Squirtle family Tail Whip 3→1 and Bite 15→14; Sandshrew family Swift 21→20; Nidoran♀ and Nidoran♂ Flatter 32→31; Nidorina, Nidoqueen, Nidorino and Nidoking Toxic 30→31; Jigglypuff Hyper Voice 44→45; Zubat family Poison Fang 19→18; Paras family Spore 23→22; Venomoth Sludge Bomb 42→43; Psyduck family Psybeam 34→35; Bellsprout family Poison Powder 14→15 and Acid 20→19; Doduo family Uproar 30→29; Exeggcute family Poison Powder 22→23 and Sleep Powder 23→25; Cubone family False Swipe 27→26 |
 | All others | Still original |
 
-**Evolution moves** (Butterfree: Confusion, Beedrill: Leech Life, Raticate: Scary Face, Sandslash: Metal Claw, Golbat: Screech, Parasect: Shadow Claw, Venomoth: Gust, Dugtrio: Sand Tomb, Persian: Night Slash, Golduck: Aqua Jet, Arcanine: Crunch, Poliwhirl: Bubble Beam, Poliwrath: Drain Punch, Politoed: Hyper Voice, Kadabra: Confusion, Alakazam: Calm Mind, Machoke: Vital Throw, Weepinbell: Razor Leaf, Victreebel: Seed Bomb, Tentacruel: Sludge Bomb, Graveler: Rock Blast, Rapidash: Horn Attack, Slowbro: Extrasensory, Slowking: Nasty Plot, Dodrio: Drill Peck, Cloyster: Rock Blast, Haunter: Shadow Punch, Steelix: Iron Head, Exeggutor: Stomp, Marowak: Shadow Punch, Hitmonlee: Brick Break, Hitmonchan: Mach Punch, Hitmontop: Triple Kick, Seadra: Twister, Starmie: Psybeam, Scizor: Bullet Punch, Gyarados: Bite, Vaporeon: Water Gun, Jolteon: Thunder Shock, Flareon: Ember, Espeon: Confusion, Umbreon: Pursuit, Kabutops: Slash, Dragonite: Wing Attack, Meganium: Petal Dance, Furret: Agility, Noctowl: Night Shade, Ariados: Swords Dance, Togetic: Air Cutter, Sunflora: Ember, Forretress: Iron Head, Piloswine: Bulldoze, Octillery: Octazooka, Magcargo: Scorch Sand, Donphan: Magnitude, Grovyle: Fury Cutter, Combusken: Double Kick, Blaziken: Blaze Kick, Marshtomp: Mud Shot). New: a Pokémon learns them on evolving, at whatever level that happens, and the move relearner offers them at any level. Before, a Metapod or Kakuna that evolved later than level 10 missed the move.
+**Evolution moves** (Butterfree: Confusion, Beedrill: Leech Life, Raticate: Scary Face, Sandslash: Metal Claw, Golbat: Screech, Parasect: Shadow Claw, Venomoth: Gust, Dugtrio: Sand Tomb, Persian: Night Slash, Golduck: Aqua Jet, Arcanine: Crunch, Poliwhirl: Bubble Beam, Poliwrath: Drain Punch, Politoed: Hyper Voice, Kadabra: Confusion, Alakazam: Calm Mind, Machoke: Vital Throw, Weepinbell: Razor Leaf, Victreebel: Seed Bomb, Tentacruel: Sludge Bomb, Graveler: Rock Blast, Rapidash: Horn Attack, Slowbro: Extrasensory, Slowking: Nasty Plot, Dodrio: Drill Peck, Cloyster: Rock Blast, Haunter: Shadow Punch, Steelix: Iron Head, Exeggutor: Stomp, Marowak: Shadow Punch, Hitmonlee: Brick Break, Hitmonchan: Mach Punch, Hitmontop: Triple Kick, Seadra: Twister, Starmie: Psybeam, Scizor: Bullet Punch, Gyarados: Bite, Vaporeon: Water Gun, Jolteon: Thunder Shock, Flareon: Ember, Espeon: Confusion, Umbreon: Pursuit, Kabutops: Slash, Dragonite: Wing Attack, Meganium: Petal Dance, Furret: Agility, Noctowl: Night Shade, Ariados: Swords Dance, Togetic: Air Cutter, Sunflora: Ember, Forretress: Iron Head, Piloswine: Bulldoze, Octillery: Octazooka, Magcargo: Scorch Sand, Donphan: Magnitude, Grovyle: Fury Cutter, Combusken: Double Kick, Blaziken: Blaze Kick, Marshtomp: Mud Shot, Silcoon and Cascoon: Harden, Beautifly and Dustox: Gust). New: a Pokémon learns them on evolving, at whatever level that happens, and the move relearner offers them at any level. Before, a Metapod or Kakuna that evolved later than level 10 missed the move.
 
 Your earlier lists (230 Pokémon changed) are still in the history. To read them: `git diff 539ed3616 master -- src/data/pokemon/level_up_learnsets.h`.
 
