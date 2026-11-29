@@ -25,7 +25,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-None.
+- Treecko, Torchic and Mudkip families (shown 28 November): repeated level 1 moves removed and early levels matched; evolution moves Grovyle Fury Cutter, Combusken Double Kick, Blaziken Blaze Kick, Marshtomp Mud Shot; Bide at 13; Sceptile Dragon Pulse 39 and Leaf Storm 55; Combusken and Blaziken Flame Wheel 25; Blaziken Flare Blitz 54; Swampert Waterfall 43; Torchic line Speed Boost as a second ability.
 
 ## Needs in-game testing
 
