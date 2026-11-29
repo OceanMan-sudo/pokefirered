@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Move tutor plan (29 November): make all tutors reusable; replace Thunder Wave (duplicates TM20) and maybe Mega Punch/Mega Kick; add up to 14 moves (room for 32 tutor moves in total). Candidates: Energy Ball, Seed Bomb, Earth Power, Dragon Pulse, Draco Meteor, Iron Head, Flash Cannon, Poison Jab, Focus Blast, Superpower, Drain Punch, Shadow Claw, Play Rough, Heat Wave, Icy Wind, Knock Off. Teachers: themed houses like the House of Elements, or rewritten original NPCs.
+- Move tutors, owner's plan (29 November): tutors stay one use each; after the Elite Four, one area teaches every tutor move and more, reusable, maybe for a price. Remove Dream Eater, Counter, Soft-Boiled and Thunder Wave. Move Body Slam and Swords Dance earlier (before the post-game). Add before the post-game: Focus Blast, Shadow Claw, Tailwind, Seed Bomb, Icy Wind. Post-game only: Wild Charge, Energy Ball, Heat Wave, Earth Power, Draco Meteor, Dragon Pulse. That makes 25 of 32 tutor slots. Open questions sent to the owner: locations, price, what happens to removed moves and the punch tutors.
 
 ## Needs in-game testing
 
