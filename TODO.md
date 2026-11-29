@@ -36,7 +36,7 @@ None blocking right now.
 
 ### To discuss later
 - **TM locations** for the seven swapped TMs, and Fae Voice's price (still 7500, Hyper Beam's old price). Include Sludge Bomb (TM36, Five Island Rocket Warehouse): it is the Gastly line's only Poison attack from a TM, and they learn none by level.
-- **Move tutors:** replace the weak original tutors. The Thunder Wave tutor duplicates TM20.
+- **Move tutors:** replace the weak original tutors. The Thunder Wave tutor duplicates TM20. Owner wants every tutor reusable (29 November); the House of Elements punch tutors already are. Being planned now (see STATUS.md).
 - **Who gets the newest abilities.** Sap Sipper: Girafarig, from 28 November.
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges. Taking on Koga before Erika means a cap of 34 against a team of up to level 43 (until this is settled, the cap can be switched off in Options).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.

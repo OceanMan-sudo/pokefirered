@@ -6,8 +6,8 @@
 
 | Item | State |
 |---|---|
-| Current focus | Stat rebalancing (owner chose this before the Pokémon reference file). Level-up lists are done for all three generations |
-| Next step | Owner tests the rebuilt lists and round 1 of stat changes; then the Pokémon reference file |
+| Current focus | Move tutors: which original tutors to change, which moves to add, which NPCs teach them, and making every tutor reusable (owner, 29 November). Comes before the Pokémon reference file |
+| Next step | Owner answers the tutor proposal below. Owner tests the rebuilt lists and stat round 1 alongside |
 | Last finished | Stat rebalancing round 1: 32 Pokémon (29 November). Generation 3 lists finished the same day |
 
 ## Learnset progress
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-Nothing right now.
+- Move tutor plan (29 November): make all tutors reusable; replace Thunder Wave (duplicates TM20) and maybe Mega Punch/Mega Kick; add up to 14 moves (room for 32 tutor moves in total). Candidates: Energy Ball, Seed Bomb, Earth Power, Dragon Pulse, Draco Meteor, Iron Head, Flash Cannon, Poison Jab, Focus Blast, Superpower, Drain Punch, Shadow Claw, Play Rough, Heat Wave, Icy Wind, Knock Off. Teachers: themed houses like the House of Elements, or rewritten original NPCs.
 
 ## Needs in-game testing
 
