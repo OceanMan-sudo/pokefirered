@@ -127,11 +127,12 @@ Trainer Pokémon use their first ability unless their team entry asks for the se
 | Ability | In the original | Now |
 |---|---|---|
 | Sturdy | Only blocked one-hit KO moves | Still blocks them. Also, a hit that would knock the Pokémon out from full HP leaves it with 1 HP, including a confusion self-hit and Future Sight. Only the first hit of a multi-hit move is survived. Weather, poison, Spikes and recoil are not hits, and a hit on a Substitute does not count |
+| Lightning Rod | Only drew Electric moves to the holder in double battles | Still does. Also, Electric moves aimed at the holder, status moves included, do nothing and raise its Sp. Atk (like Sap Sipper with Grass and Attack). Holders: Cubone, Marowak, Electrike, Manectric, Sceptile (second ability) |
 | Magma Armor | Only prevented freezing | Still prevents freezing. Also works like Water Absorb: Water moves with a power rating do no damage and restore 1/4 of max HP |
 
 Pokémon with Sturdy as their first ability: Sudowoodo, Pineco, Forretress, Shuckle, Donphan, Nosepass and the Aron line; as their second: the Geodude line, Onix, Steelix, Magnemite, Magneton and Skarmory. Pokémon with Magma Armor: Slugma, Magcargo and Camerupt. It is the only ability of all three.
 
-123 Pokémon have had their abilities changed. See the table in [CHANGELOG.md](CHANGELOG.md#pokémon-abilities).
+126 Pokémon have had their abilities changed. See the table in [CHANGELOG.md](CHANGELOG.md#pokémon-abilities).
 
 ### Battle conveniences
 - You gain EXP when you catch a Pokémon, and level-up evolutions happen after a catch (**Tested**).

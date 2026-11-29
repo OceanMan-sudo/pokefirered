@@ -1558,7 +1558,8 @@ u8 AI_TypeCalc(u16 move, u16 targetSpecies, u8 targetAbility)
 
     moveType = gBattleMoves[move].type;
 
-    if (targetAbility == ABILITY_SAP_SIPPER && moveType == TYPE_GRASS && gBattleMoves[move].target != MOVE_TARGET_USER)
+    if (((targetAbility == ABILITY_SAP_SIPPER && moveType == TYPE_GRASS) || (targetAbility == ABILITY_LIGHTNING_ROD && moveType == TYPE_ELECTRIC))
+     && gBattleMoves[move].target != MOVE_TARGET_USER)
     {
         flags = MOVE_RESULT_MISSED | MOVE_RESULT_DOESNT_AFFECT_FOE;
     }

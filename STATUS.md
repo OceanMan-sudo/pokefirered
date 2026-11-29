@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | Generation 3 level-up lists, three families at a time (most Gen 3 Pokémon will only appear after the main game) |
 | Next step | Show the Treecko, Torchic and Mudkip families for review |
-| Last finished | BUG-10 and BUG-11 fixed (folder name, poryscript permission) (28 November) |
+| Last finished | Lightning Rod now absorbs Electric moves and raises Sp. Atk; Sceptile, Blaziken and Swampert get second abilities (28 November) |
 
 ## Learnset progress
 
@@ -25,7 +25,8 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Treecko, Torchic and Mudkip families (shown 28 November): repeated level 1 moves removed and early levels matched; evolution moves Grovyle Fury Cutter, Combusken Double Kick, Blaziken Blaze Kick, Marshtomp Mud Shot; Bide at 13; Sceptile Dragon Pulse 39 and Leaf Storm 55; Combusken and Blaziken Flame Wheel 25; Blaziken Flare Blitz 54; Swampert Waterfall 43; Torchic line Speed Boost as a second ability.
+- Treecko, Torchic and Mudkip level-up lists (shown 28 November; abilities settled): repeated level 1 moves removed and early levels matched; evolution moves Grovyle Fury Cutter, Combusken Double Kick, Blaziken Blaze Kick, Marshtomp Mud Shot; Bide at 13; Sceptile Dragon Pulse 39 and Leaf Storm 55; Combusken and Blaziken Flame Wheel 25; Blaziken Flare Blitz 54; Swampert Waterfall 43.
+- New abilities for Cubone and Marowak in place of Lightning Rod (owner wants to change them).
 
 ## Needs in-game testing
 

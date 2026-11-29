@@ -116,6 +116,7 @@ Check `src/data/battle_moves.h` before describing any move.
 - **Not in the game:** Bug Bite, Storm Throw, Hex, Payback, Sucker Punch, Venoshock, Sludge Wave, Phantom Force, Acid Spray, Cursed Body (ability). Do not add moves unless asked.
 - The 46 added moves are numbers 355 to 400. **Not yet on any level-up list:** Dazzle Gleam and Fae Voice (both TMs). Energy Ball is only on Celebi's list and is still a move tutor candidate.
 - **Sap Sipper:** Girafarig, Stantler and Miltank (second abilities).
+- **Lightning Rod** now absorbs Electric moves and raises Sp. Atk (owner, 28 November). Holders: Cubone and Marowak (Ground types, already immune to Electric, so the owner wants to change theirs), Electrike, Manectric, and Sceptile as a second ability.
 - **Fae Voice** (TM15) is this game's Disarming Voice. Every Fairy type can learn it; the other users follow the newer games.
 
 ## Making a change

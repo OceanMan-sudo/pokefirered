@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 140 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 142 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -106,6 +106,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Eleven abilities added: Adaptability, Skill Link, Sniper, Tinted Lens, Sand Rush, Download, Sap Sipper, Moxie, Sheer Force, Multiscale and Regenerator. No Pokémon had them when they were added. Trainer AI updated to allow for them | Tested; trainer AI decisions not checked one by one |
 | Sturdy also leaves its Pokémon with 1 HP after a hit that would knock it out from full HP. Trainer AI updated to match | Tested; trainer AI decisions not checked one by one |
 | Magma Armor also takes in Water moves and heals from them, like Water Absorb. Trainer AI updated to match, and now allows for Water Absorb when choosing its next Pokémon | Tested; trainer AI decisions not checked one by one |
+| Lightning Rod works as in the newer games: Electric moves aimed at the holder do nothing and raise its Sp. Atk. It still draws Electric moves in double battles. Trainer AI updated to match | Not yet tested |
 | Slugma and Magcargo no longer have Water Absorb; Magma Armor is their only ability. A species with one ability now always shows it, including Pokémon caught when it had two | Not yet tested |
 | Quick escape: hold B as a wild Pokémon slides in to be asked about escaping | Partly tested (all but the no-box cases) |
 
@@ -285,7 +286,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Tropius | Grass/Flying | Grass/Dragon |
 
 ### Pokémon abilities
-123 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
+126 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
 
 | Pokémon | Original | Now |
 |---|---|---|
@@ -412,6 +413,9 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Raikou | Pressure | Volt Absorb |
 | Entei | Pressure | Flash Fire |
 | Suicune | Pressure | Water Absorb |
+| Sceptile | Overgrow | Overgrow/Lightning Rod |
+| Blaziken | Blaze | Blaze/Speed Boost |
+| Swampert | Torrent | Torrent/Damp |
 
 ### Pokémon base stats
 41 Pokémon.

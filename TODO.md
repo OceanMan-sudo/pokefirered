@@ -375,6 +375,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Lightning Rod: Thunderbolt and Thunder Wave on a Lightning Rod Pokémon do nothing and raise its Sp. Atk ("…'s LIGHTNINGROD raised its SP. ATK!"); at +6 they just fail; in a double battle it still draws the partner's Electric moves
+- [ ] Sceptile can have Lightning Rod, Blaziken Speed Boost, Swampert Damp (the earlier stages keep one ability)
 - [x] Debug menu, Battle: a wild Pokémon of a chosen species and level; Brock, an Elite Four member and the Champion. After winning, the real fight is still available and no badge was given
 - [x] Debug menu, Walk through walls: walls, people and water can be crossed; ledges and doors still work; turning it off, or resetting, restores collisions
 - [x] Sap Sipper (Stantler): a Grass move does nothing and raises its Attack

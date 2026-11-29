@@ -169,6 +169,7 @@ extern const u8 BattleScript_FlinchPrevention[];
 extern const u8 BattleScript_OwnTempoPrevents[];
 extern const u8 BattleScript_SoundproofProtected[];
 extern const u8 BattleScript_SapSipperActivates[];
+extern const u8 BattleScript_LightningRodActivates[];
 extern const u8 BattleScript_MoxieActivates[];
 extern const u8 BattleScript_DownloadAttack[];
 extern const u8 BattleScript_DownloadSpAtk[];

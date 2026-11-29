@@ -153,7 +153,8 @@ static bool8 FindMonThatAbsorbsOpponentsMove(void)
     else
         return FALSE;
     if (gBattleMons[gActiveBattler].ability == absorbingTypeAbility
-     || (absorbingTypeAbility == ABILITY_WATER_ABSORB && SoaksUpWater(gBattleMons[gActiveBattler].ability)))
+     || (absorbingTypeAbility == ABILITY_WATER_ABSORB && SoaksUpWater(gBattleMons[gActiveBattler].ability))
+     || (absorbingTypeAbility == ABILITY_VOLT_ABSORB && gBattleMons[gActiveBattler].ability == ABILITY_LIGHTNING_ROD))
         return FALSE;
     for (i = 0; i < PARTY_SIZE; ++i)
     {
@@ -566,6 +567,8 @@ static u32 GetBestMoveDamage(struct BattlePokemon *attacker, u8 defender)
             effectiveness = 0;
         if (gBattleMons[defender].ability == ABILITY_SAP_SIPPER && moveType == TYPE_GRASS)
             effectiveness = 0;
+        if (gBattleMons[defender].ability == ABILITY_LIGHTNING_ROD && moveType == TYPE_ELECTRIC)
+            effectiveness = 0;
         if (SoaksUpWater(gBattleMons[defender].ability) && moveType == TYPE_WATER)
             effectiveness = 0;
         if (gBattleMons[defender].ability == ABILITY_WONDER_GUARD && effectiveness <= 10)
@@ -599,6 +602,8 @@ static u8 GetTypeThreat(struct BattlePokemon *mon, u8 opposingBattler)
         if (mon->ability == ABILITY_LEVITATE && atkType == TYPE_GROUND)
             effectiveness = 0;
         if (mon->ability == ABILITY_SAP_SIPPER && atkType == TYPE_GRASS)
+            effectiveness = 0;
+        if (mon->ability == ABILITY_LIGHTNING_ROD && atkType == TYPE_ELECTRIC)
             effectiveness = 0;
         if (SoaksUpWater(mon->ability) && atkType == TYPE_WATER)
             effectiveness = 0;
@@ -686,7 +691,8 @@ static u32 EstimateMoveDamage(struct BattlePokemon *attacker, u16 move, u8 defen
          || (target->ability == ABILITY_VOLT_ABSORB && moveType == TYPE_ELECTRIC)
          || (SoaksUpWater(target->ability) && moveType == TYPE_WATER)
          || (target->ability == ABILITY_FLASH_FIRE && moveType == TYPE_FIRE && !(target->status1 & STATUS1_FREEZE))
-         || (target->ability == ABILITY_SAP_SIPPER && moveType == TYPE_GRASS))
+         || (target->ability == ABILITY_SAP_SIPPER && moveType == TYPE_GRASS)
+         || (target->ability == ABILITY_LIGHTNING_ROD && moveType == TYPE_ELECTRIC))
             return 0;
         if (target->ability == ABILITY_SOUNDPROOF
          && (move == MOVE_SNORE || move == MOVE_UPROAR || move == MOVE_HYPER_VOICE || move == MOVE_BOOMBURST
@@ -793,8 +799,9 @@ static bool8 IsUsefulStatusMove(u16 move, u8 defender)
     if (target->ability == ABILITY_SOUNDPROOF
      && (move == MOVE_SING || move == MOVE_GRASS_WHISTLE || move == MOVE_SUPERSONIC || move == MOVE_PERISH_SONG))
         return FALSE;
-    // Sap Sipper takes in Grass moves.
-    if (target->ability == ABILITY_SAP_SIPPER && gBattleMoves[move].type == TYPE_GRASS
+    // Sap Sipper takes in Grass moves, Lightning Rod Electric moves.
+    if (((target->ability == ABILITY_SAP_SIPPER && gBattleMoves[move].type == TYPE_GRASS)
+      || (target->ability == ABILITY_LIGHTNING_ROD && gBattleMoves[move].type == TYPE_ELECTRIC))
      && gBattleMoves[move].target != MOVE_TARGET_USER)
         return FALSE;
     // Perish Song gets past Substitute and Safeguard.

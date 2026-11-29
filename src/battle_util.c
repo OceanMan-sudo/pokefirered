@@ -1751,14 +1751,15 @@ static bool8 TryActivateDownload(u8 battler)
     return TRUE;
 }
 
-// Whether the attacker's move is a Grass move that Sap Sipper takes in
-static bool8 IsBlockedBySapSipper(u8 battler, u16 move)
+// Whether the attacker's move is a move of absorbedType that an absorbing ability takes in
+// (Sap Sipper: Grass, Lightning Rod: Electric)
+static bool8 IsTakenInByAbility(u8 battler, u16 move, u8 absorbedType)
 {
     u8 type = gBattleMoves[move].type;
 
     if (gBattleMoves[move].effect == EFFECT_HIDDEN_POWER)
         type = GetHiddenPowerType(gBattlerAttacker);
-    if (type != TYPE_GRASS
+    if (type != absorbedType
      || gBattleMoves[move].target == MOVE_TARGET_USER
      || battler == gBattlerAttacker
      || gBattleMons[battler].hp == 0)
@@ -2077,21 +2078,24 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
                     effect = 1;
                 }
             }
-            else if (gLastUsedAbility == ABILITY_SAP_SIPPER && IsBlockedBySapSipper(battler, move))
+            else if ((gLastUsedAbility == ABILITY_SAP_SIPPER && IsTakenInByAbility(battler, move, TYPE_GRASS))
+                  || (gLastUsedAbility == ABILITY_LIGHTNING_ROD && IsTakenInByAbility(battler, move, TYPE_ELECTRIC)))
             {
+                u8 stat = (gLastUsedAbility == ABILITY_SAP_SIPPER) ? STAT_ATK : STAT_SPATK;
+
                 if (gBattleMons[gBattlerAttacker].status2 & STATUS2_MULTIPLETURNS)
                 {
                     // The PP was paid on the first turn
                     gHitMarker |= HITMARKER_NO_PPDEDUCT;
                     CancelMultiTurnMoves(gBattlerAttacker);
                 }
-                if (gBattleMons[battler].statStages[STAT_ATK] < MAX_STAT_STAGE)
+                if (gBattleMons[battler].statStages[stat] < MAX_STAT_STAGE)
                 {
-                    gBattleMons[battler].statStages[STAT_ATK]++;
-                    gBattleScripting.animArg1 = 14 + STAT_ATK;
+                    gBattleMons[battler].statStages[stat]++;
+                    gBattleScripting.animArg1 = 14 + stat;
                     gBattleScripting.animArg2 = 0;
                     gBattleScripting.battler = battler;
-                    gBattlescriptCurrInstr = BattleScript_SapSipperActivates;
+                    gBattlescriptCurrInstr = (stat == STAT_ATK) ? BattleScript_SapSipperActivates : BattleScript_LightningRodActivates;
                 }
                 else
                 {

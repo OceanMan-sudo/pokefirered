@@ -93,6 +93,7 @@ CheckIfLevitateCancelsGroundMove::
 AI_CheckBadMove_CheckSoundproof::
 	get_ability AI_TARGET
 	if_equal ABILITY_SAP_SIPPER, CheckIfSapSipperCancelsGrass
+	if_equal ABILITY_LIGHTNING_ROD, CheckIfLightningRodCancelsElectric
 	if_not_equal ABILITY_SOUNDPROOF, AI_CheckBadMove_CheckEffect
 	if_move MOVE_GROWL, Score_Minus10
 	if_move MOVE_ROAR, Score_Minus10
@@ -108,6 +109,11 @@ AI_CheckBadMove_CheckSoundproof::
 	if_move MOVE_FAE_VOICE, Score_Minus10
 	if_move MOVE_BUG_BUZZ, Score_Minus10
 	if_move MOVE_SNARL, Score_Minus10
+	goto AI_CheckBadMove_CheckEffect
+
+CheckIfLightningRodCancelsElectric::
+	get_curr_move_type
+	if_equal_ TYPE_ELECTRIC, Score_Minus12
 	goto AI_CheckBadMove_CheckEffect
 
 CheckIfSapSipperCancelsGrass::
