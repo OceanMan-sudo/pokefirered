@@ -1,0 +1,106 @@
+# #294 Loudred
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Normal |
+| Ability 1 | Soundproof |
+| Ability 2 | — |
+| Wild held item | Chesto Berry (rare) |
+| Gender | 50% female |
+| Egg groups | Monster / Field |
+| Catch rate | 120 |
+| Growth rate | Medium Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 84 | 71 | 43 | 71 | 43 | 48 | 360 |
+
+## Evolution
+
+- Whismur → [Loudred](294-loudred.md) (level 20)
+  - Loudred → [Exploud](295-exploud.md) (level 40)
+
+## Where to find it (FireRed)
+
+Not found in the wild in FireRed. Evolve Whismur.
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Pound | Normal | Physical | 40 | 100 |
+| 5 | Uproar | Normal | Special | 50 | 100 |
+| 11 | Astonish | Ghost | Physical | 30 | 100 |
+| 15 | Howl | Normal | Status | — | — |
+| 23 | Supersonic | Normal | Status | — | 55 |
+| 29 | Stomp | Normal | Physical | 65 | 100 |
+| 37 | Screech | Normal | Status | — | 85 |
+| 43 | Roar | Normal | Status | — | 100 |
+| 51 | Rest | Psychic | Status | — | — |
+| 51 | Sleep Talk | Normal | Status | — | — |
+| 57 | Hyper Voice | Normal | Special | 90 | 100 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM05 | Roar | Normal | Status | — | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM11 | Sunny Day | Fire | Status | — | — |
+| TM12 | Taunt | Dark | Status | — | 100 |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM22 | Solarbeam | Grass | Special | 120 | 100 |
+| TM26 | Earthquake | Ground | Physical | 100 | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
+| TM31 | Brick Break | Fighting | Physical | 75 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM34 | Shock Wave | Electric | Special | 60 | — |
+| TM35 | Flamethrower | Fire | Special | 95 | 100 |
+| TM38 | Fire Blast | Fire | Special | 120 | 85 |
+| TM39 | Rock Tomb | Rock | Physical | 50 | 80 |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM43 | Bulldoze | Ground | Physical | 60 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM50 | Overheat | Fire | Special | 140 | 90 |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
+| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
+| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
+| Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
+| Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Level-up moves:** rebuilt
+- **TMs and HMs:** added TM15 Fae Voice, TM39 Rock Tomb, TM43 Bulldoze; removed TM41 Torment, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch

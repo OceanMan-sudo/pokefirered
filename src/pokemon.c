@@ -10,6 +10,7 @@
 #include "item.h"
 #include "level_cap.h"
 #include "event_data.h"
+#include "daycare.h"
 #include "util.h"
 #include "pokemon_storage_system.h"
 #include "battle_gfx_sfx_util.h"
@@ -3444,6 +3445,9 @@ u32 GetBoxMonData(struct BoxPokemon *boxMon, s32 field, u8 *data)
     case MON_DATA_DEBUG_ABILITY:
         retVal = substruct0->debugAbility;
         break;
+    case MON_DATA_NATURE_OVERRIDE:
+        retVal = substruct0->natureOverride;
+        break;
     default:
         break;
     }
@@ -3792,6 +3796,9 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
     }
     case MON_DATA_DEBUG_ABILITY:
         SET16(substruct0->debugAbility);
+        break;
+    case MON_DATA_NATURE_OVERRIDE:
+        SET8(substruct0->natureOverride);
         break;
     default:
         break;
@@ -5160,7 +5167,20 @@ const u8 *Battle_PrintStatBoosterEffectMessage(u16 itemId)
 
 u8 GetNature(struct Pokemon *mon)
 {
+    // A nature set by the nature changer replaces the one from the personality
+    u8 override = GetMonData(mon, MON_DATA_NATURE_OVERRIDE, NULL);
+
+    if (override != 0 && override <= NUM_NATURES)
+        return override - 1;
     return GetMonData(mon, MON_DATA_PERSONALITY, NULL) % NUM_NATURES;
+}
+
+// +1 if the nature raises the stat (STAT_ATK to STAT_SPDEF), -1 if it lowers it, 0 otherwise
+s8 GetNatureStatEffect(u8 nature, u8 stat)
+{
+    if (nature >= NUM_NATURES || stat < STAT_ATK || stat > STAT_SPDEF)
+        return 0;
+    return sNatureStatTable[nature][stat - 1];
 }
 
 static u8 GetNatureFromPersonality(u32 personality)
@@ -5889,6 +5909,19 @@ u32 CanSpeciesLearnTMHM(u16 species, u8 tm)
     }
 }
 
+// TRUE while the egg move tutor is open: the relearner lists egg moves instead
+EWRAM_DATA bool8 gEggMoveTutorMode = FALSE;
+
+void StartEggMoveTutor(void)
+{
+    gEggMoveTutorMode = TRUE;
+}
+
+void EndEggMoveTutor(void)
+{
+    gEggMoveTutorMode = FALSE;
+}
+
 u8 GetMoveRelearnerMoves(struct Pokemon *mon, u16 *moves)
 {
     u16 learnedMoves[MAX_MON_MOVES];
@@ -5896,6 +5929,9 @@ u8 GetMoveRelearnerMoves(struct Pokemon *mon, u16 *moves)
     u16 species = GetMonData(mon, MON_DATA_SPECIES, NULL);
     u8 level = GetMonData(mon, MON_DATA_LEVEL, NULL);
     int i, j, k;
+
+    if (gEggMoveTutorMode)
+        return GetEggMovesForTutor(mon, moves);
 
     for (i = 0; i < MAX_MON_MOVES; i++)
         learnedMoves[i] = GetMonData(mon, MON_DATA_MOVE1 + i, NULL);
@@ -5950,6 +5986,8 @@ u8 GetNumberOfRelearnableMoves(struct Pokemon *mon)
 
     if (species == SPECIES_EGG)
         return 0;
+    if (gEggMoveTutorMode)
+        return GetEggMovesForTutor(mon, moves);
 
     for (i = 0; i < MAX_MON_MOVES; i++)
         learnedMoves[i] = GetMonData(mon, MON_DATA_MOVE1 + i, NULL);

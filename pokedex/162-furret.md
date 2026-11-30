@@ -1,0 +1,113 @@
+# #162 Furret
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Normal |
+| Ability 1 | Pickup |
+| Ability 2 | Technician |
+| Wild held item | Oran Berry (common), Sitrus Berry (rare) |
+| Gender | 50% female |
+| Egg groups | Field |
+| Catch rate | 90 |
+| Growth rate | Medium Fast |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 85 | 86 | 64 | 45 | 55 | 90 | 425 |
+
+## Evolution
+
+- Sentret → [Furret](162-furret.md) (level 15)
+
+## Where to find it (FireRed)
+
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Route 14 | Grass | 24 | 20% |
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Scratch | Normal | Physical | 40 | 100 |
+| 1 | Foresight | Normal | Status | — | 100 |
+| 4 | Defense Curl | Normal | Status | — | — |
+| 7 | Quick Attack | Normal | Physical | 40 | 100 |
+| 12 | Fury Swipes | Normal | Physical | 18 | 80 |
+| Evolve | Agility | Psychic | Status | — | — |
+| 15 | Rollout | Rock | Physical | 30 | 90 |
+| 20 | Helping Hand | Normal | Status | — | 100 |
+| 24 | Slam | Normal | Physical | 80 | 75 |
+| 27 | Rest | Psychic | Status | — | — |
+| 30 | Baton Pass | Normal | Status | — | — |
+| 34 | Follow Me | Normal | Status | — | 100 |
+| 37 | Amnesia | Psychic | Status | — | — |
+| 42 | Hyper Voice | Normal | Special | 90 | 100 |
+| 50 | Double-Edge | Normal | Physical | 120 | 100 |
+| 60 | Belly Drum | Normal | Status | — | — |
+
+"Evolve" means it learns the move when it evolves into Furret.
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM01 | Focus Punch | Fighting | Physical | 150 | 100 |
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM11 | Sunny Day | Fire | Status | — | — |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM22 | Solarbeam | Grass | Special | 120 | 100 |
+| TM23 | Iron Tail | Steel | Physical | 100 | 85 |
+| TM24 | Thunderbolt | Electric | Special | 95 | 100 |
+| TM25 | Thunder | Electric | Special | 120 | 75 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
+| TM31 | Brick Break | Fighting | Physical | 75 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM34 | Shock Wave | Electric | Special | 60 | — |
+| TM35 | Flamethrower | Fire | Special | 95 | 100 |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM46 | Thief | Dark | Physical | 40 | 100 |
+| HM01 | Cut | Bug | Physical | 60 | 100 |
+| HM03 | Surf | Water | Special | 95 | 100 |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
+| Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
+| Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Stats:** Atk 76 → 86 (total 415 → 425)
+- **Abilities:** Run Away or Keen Eye → Pickup or Technician
+- **Level-up moves:** rebuilt; added Foresight, Agility, Rollout, Baton Pass, Hyper Voice, Double-Edge, Belly Drum
+- **TMs and HMs:** removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Seed Bomb, Shadow Claw, Thunderpunch

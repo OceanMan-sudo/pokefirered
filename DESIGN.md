@@ -26,6 +26,8 @@ In the number picker, up and down change by 1, left and right by 10, A confirms.
 
 The settings and level cap below are **Tested**.
 
+**Text speed** has a fourth choice, **INSTANT**: each message appears at once and still waits for A where it pauses.
+
 The Options menu has a second page. Press **Down** past FRAME to reach it, and **Up** to go back. **A** or **B** saves and closes from either page.
 
 | Setting | Where | New game | What it does |
@@ -153,6 +155,15 @@ Choosing Yes makes the usual escape check with your first Pokémon, before it co
 | Trapped by an ability (such as Arena Trap) | The ability is named, your Pokémon comes out and you take your turn normally |
 
 It works in wild battles, including legendary and ghost battles. It does not appear in trainer battles, the Safari Zone or the catching tutorials. In ghost battles the question follows the ghost's own message.
+
+## Quality of life
+
+- **Stats page:** the stat a nature raises is shown in red, the one it lowers in blue.
+- **Battle pace:** the pause after each battle message is half as long (32 frames instead of 64 for most). HP and EXP bars and animations are unchanged.
+- **Move menu:** START switches the box beside the moves between type and PP, and power and accuracy.
+- **Low HP warning** beeps three times, then stops.
+- **Saving** asks once; the "already a saved file" question only appears when saving over a different game.
+- **Pokémon Centers:** hold B during the healing machine to speed it up and cut the jingle short.
 
 ## Training and progression
 
@@ -353,6 +364,10 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
 
 ### Move tutors and relearner
 - **Move relearner**, free: Fuchsia City House 3 and the new Cerulean City house. It can offer up to 25 level-up moves per Pokémon.
+- **Helpful NPCs** (test copies in Pallet Town, north of the lab; real homes chosen during the Kanto pass):
+  - Ability changer: switches a Pokémon to its other ability.
+  - Nature changer: asks which stat to raise and which to lower (the same stat twice gives a neutral nature). Only the nature changes; gender, shininess and ability stay.
+  - Egg move tutor: teaches the egg moves of the Pokémon's first stage, through the relearner's menu.
 - **Route rewards:** an NPC rewards beating every trainer on a route. Each teaches its move once:
   - Route 25: a Cooltrainer at the west end, beside the bottom bush by the hedge, teaches Icy Wind.
   - Route 8: a Channeler near the Lavender end teaches Shadow Claw.

@@ -1,0 +1,116 @@
+# #160 Feraligatr
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Water |
+| Ability 1 | Torrent |
+| Ability 2 | Intimidate |
+| Wild held item | — |
+| Gender | 12.5% female |
+| Egg groups | Monster / Water 1 |
+| Catch rate | 45 |
+| Growth rate | Medium Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 85 | 105 | 100 | 79 | 83 | 78 | 530 |
+
+## Evolution
+
+- Totodile → [Croconaw](159-croconaw.md) (level 18)
+  - Croconaw → [Feraligatr](160-feraligatr.md) (level 30)
+
+## Where to find it (FireRed)
+
+Not found in the wild in FireRed. Evolve Croconaw.
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Scratch | Normal | Physical | 40 | 100 |
+| 1 | Outrage | Dragon | Physical | 120 | 100 |
+| 1 | Leer | Normal | Status | — | 100 |
+| 3 | Rage | Normal | Physical | 20 | 100 |
+| 6 | Water Gun | Water | Special | 40 | 100 |
+| 10 | Bite | Dark | Physical | 60 | 100 |
+| 12 | Scary Face | Normal | Status | — | 90 |
+| 16 | Flail | Normal | Physical | — | 100 |
+| 20 | Aqua Jet | Water | Physical | 40 | 100 |
+| 25 | Slash | Normal | Physical | 70 | 100 |
+| 29 | Crunch | Dark | Physical | 80 | 100 |
+| 34 | Ice Punch | Ice | Physical | 75 | 100 |
+| 37 | Screech | Normal | Status | — | 85 |
+| 41 | Waterfall | Water | Physical | 80 | 100 |
+| 45 | Superpower | Fighting | Physical | 120 | 100 |
+| 53 | Dragon Dance | Dragon | Status | — | — |
+| 60 | Hydro Pump | Water | Special | 120 | 80 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM01 | Focus Punch | Fighting | Physical | 150 | 100 |
+| TM02 | Dragon Claw | Dragon | Physical | 80 | 100 |
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM05 | Roar | Normal | Status | — | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM07 | Hail | Ice | Status | — | — |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM23 | Iron Tail | Steel | Physical | 100 | 85 |
+| TM26 | Earthquake | Ground | Physical | 100 | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM31 | Brick Break | Fighting | Physical | 75 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM39 | Rock Tomb | Rock | Physical | 50 | 80 |
+| TM40 | Aerial Ace | Flying | Physical | 60 | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM43 | Bulldoze | Ground | Physical | 60 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM46 | Thief | Dark | Physical | 40 | 100 |
+| HM01 | Cut | Bug | Physical | 60 | 100 |
+| HM03 | Surf | Water | Special | 95 | 100 |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+| HM07 | Waterfall | Water | Physical | 80 | 100 |
+| HM08 | Dive | Water | Physical | 60 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
+| Swords Dance | Normal | Status | — | — | Seven Island |
+| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
+| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Abilities:** Torrent → Torrent or Intimidate
+- **Level-up moves:** rebuilt; added Outrage, Flail, Aqua Jet, Crunch, Ice Punch, Waterfall, Superpower, Dragon Dance
+- **TMs and HMs:** added TM39 Rock Tomb, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Shadow Claw

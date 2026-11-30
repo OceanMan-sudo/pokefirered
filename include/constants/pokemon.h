@@ -92,6 +92,7 @@
 #define MON_DATA_SPATK2                   87
 #define MON_DATA_SPDEF2                   88
 #define MON_DATA_DEBUG_ABILITY            89 // TEMPORARY, see DEBUG_MENU
+#define MON_DATA_NATURE_OVERRIDE          90 // 0 for none, otherwise nature + 1 (nature changer)
 
 // Pokemon types
 #define TYPE_NONE           255

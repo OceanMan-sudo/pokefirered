@@ -1,0 +1,102 @@
+# #355 Duskull
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Ghost |
+| Ability 1 | Levitate |
+| Ability 2 | — |
+| Wild held item | Spell Tag (rare) |
+| Gender | 50% female |
+| Egg groups | Amorphous |
+| Catch rate | 190 |
+| Growth rate | Fast |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 20 | 40 | 90 | 30 | 90 | 25 | 295 |
+
+## Evolution
+
+- Duskull → [Dusclops](356-dusclops.md) (level 37)
+
+## Where to find it (FireRed)
+
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Pokémon Tower B1F | Grass | 16 | 10% |
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Leer | Normal | Status | — | 100 |
+| 1 | Night Shade | Ghost | Special | 40 | 100 |
+| 5 | Disable | Normal | Status | — | 55 |
+| 12 | Foresight | Normal | Status | — | 100 |
+| 16 | Astonish | Ghost | Physical | 30 | 100 |
+| 23 | Confuse Ray | Ghost | Status | — | 100 |
+| 27 | Pursuit | Dark | Physical | 40 | 100 |
+| 34 | Curse | Ghost | Status | — | — |
+| 38 | Will-O-Wisp | Fire | Status | — | 75 |
+| 45 | Mean Look | Normal | Status | — | 100 |
+| 49 | Future Sight | Psychic | Special | 120 | 100 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM04 | Calm Mind | Psychic | Status | — | — |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM11 | Sunny Day | Fire | Status | — | — |
+| TM12 | Taunt | Dark | Status | — | 100 |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM29 | Psychic | Psychic | Special | 90 | 100 |
+| TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM45 | Will-O-Wisp | Fire | Status | — | 75 |
+| TM46 | Thief | Dark | Physical | 40 | 100 |
+| TM49 | Dark Pulse | Dark | Special | 80 | 100 |
+| HM05 | Flash | Normal | Status | — | 70 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+
+## Egg moves
+
+| Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|
+| Imprison | Psychic | Status | — | 100 |
+| Destiny Bond | Ghost | Status | — | — |
+| Pain Split | Normal | Status | — | 100 |
+| Grudge | Ghost | Status | — | 100 |
+| Memento | Dark | Status | — | 100 |
+| Faint Attack | Dark | Physical | 60 | — |
+| Haze | Ice | Status | — | — |
+| Skill Swap | Psychic | Status | — | 100 |
+| Dark Pulse | Dark | Special | 80 | 100 |
+| Ominous Wind | Ghost | Special | 60 | 100 |
+
+## Changed from FireRed
+
+- **TMs and HMs:** added TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
+- **Tutor moves:** added Icy Wind

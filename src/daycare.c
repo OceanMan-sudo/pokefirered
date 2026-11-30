@@ -852,6 +852,38 @@ static void InheritIVs(struct Pokemon *egg, struct DayCare *daycare)
     }
 }
 
+// Egg move tutor: the egg moves of the Pokémon's first stage that it doesn't
+// already know, as many as the move relearner's list can hold.
+u8 GetEggMovesForTutor(struct Pokemon *mon, u16 *moves)
+{
+    u16 species = GetEggSpecies(GetMonData(mon, MON_DATA_SPECIES));
+    u16 known[MAX_MON_MOVES];
+    u16 start = 0xFFFF;
+    u8 count = 0;
+    u16 i, j;
+
+    for (i = 0; i < MAX_MON_MOVES; i++)
+        known[i] = GetMonData(mon, MON_DATA_MOVE1 + i);
+    for (i = 0; i < NELEMS(gEggMoves) - 1; i++)
+    {
+        if (gEggMoves[i] == species + EGG_MOVES_SPECIES_OFFSET)
+        {
+            start = i + 1;
+            break;
+        }
+    }
+    if (start == 0xFFFF)
+        return 0;
+    for (i = start; i < NELEMS(gEggMoves) && gEggMoves[i] < EGG_MOVES_SPECIES_OFFSET && count < MAX_LEVEL_UP_MOVES; i++)
+    {
+        for (j = 0; j < MAX_MON_MOVES && known[j] != gEggMoves[i]; j++)
+            ;
+        if (j == MAX_MON_MOVES)
+            moves[count++] = gEggMoves[i];
+    }
+    return count;
+}
+
 // Counts the number of egg moves a pokemon learns and stores the moves in
 // the given array.
 static u8 GetEggMoves(struct Pokemon *pokemon, u16 *eggMoves)

@@ -309,9 +309,10 @@
 #define BATTLE_TERRAIN_LANCE       18
 #define BATTLE_TERRAIN_CHAMPION    19
 
-#define B_WAIT_TIME_LONG  64
-#define B_WAIT_TIME_MED   48
-#define B_WAIT_TIME_SHORT 32
+// Pauses after battle messages, in frames. Halved for a faster battle pace (original 64, 48, 32)
+#define B_WAIT_TIME_LONG  32
+#define B_WAIT_TIME_MED   24
+#define B_WAIT_TIME_SHORT 16
 
 #define CASTFORM_NORMAL     0
 #define CASTFORM_FIRE       1

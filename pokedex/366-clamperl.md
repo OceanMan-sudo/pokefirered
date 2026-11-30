@@ -1,0 +1,88 @@
+# #366 Clamperl
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Water |
+| Ability 1 | Shell Armor |
+| Ability 2 | — |
+| Wild held item | Blue Shard (rare) |
+| Gender | 50% female |
+| Egg groups | Water 1 |
+| Catch rate | 255 |
+| Growth rate | Erratic |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 35 | 64 | 85 | 74 | 55 | 32 | 345 |
+
+## Evolution
+
+- Clamperl → [Huntail](367-huntail.md) (Deepseatooth)
+- Clamperl → [Gorebyss](368-gorebyss.md) (Deepseascale)
+
+## Where to find it (FireRed)
+
+Not found in the wild in FireRed.
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Clamp | Water | Physical | 35 | 75 |
+| 1 | Water Gun | Water | Special | 40 | 100 |
+| 1 | Whirlpool | Water | Special | 15 | 70 |
+| 1 | Iron Defense | Steel | Status | — | — |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM07 | Hail | Ice | Status | — | — |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| HM03 | Surf | Water | Special | 95 | 100 |
+| HM07 | Waterfall | Water | Physical | 80 | 100 |
+| HM08 | Dive | Water | Physical | 60 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+
+## Egg moves
+
+| Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|
+| Refresh | Normal | Status | — | 100 |
+| Mud Sport | Ground | Status | — | 100 |
+| Body Slam | Normal | Physical | 85 | 100 |
+| Supersonic | Normal | Status | — | 55 |
+| Barrier | Psychic | Status | — | — |
+| Confuse Ray | Ghost | Status | — | 100 |
+| Endure | Normal | Status | — | — |
+| Muddy Water | Water | Special | 95 | 85 |
+| Water Pulse | Water | Special | 60 | 100 |
+
+## Changed from FireRed
+
+- **TMs and HMs:** removed TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Icy Wind

@@ -455,6 +455,13 @@ gSpecials::
 	def_special GetRepelToReuse
 	def_special UseRepelAgain
 	def_special CountUnbeatenTrainersOnMap
+	def_special GetAbilityChangeInfo
+	def_special ChangeMonAbility
+	def_special GetNatureChangeInfo
+	def_special BufferChosenNatureName
+	def_special ChangeMonNature
+	def_special StartEggMoveTutor
+	def_special EndEggMoveTutor
 	def_special DebugMenu_PickNumber
 	def_special DebugMenu_GiveMon
 	def_special DebugMenu_IsSingleItem

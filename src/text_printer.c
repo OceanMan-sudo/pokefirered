@@ -121,6 +121,20 @@ void RunTextPrinters(void)
         if (sTextPrinters[i].active)
         {
             u16 renderCmd = RenderFont(&sTextPrinters[i]);
+
+            // Instant text: keep printing until the message ends or waits (for a button, a pause or a scroll)
+            if (renderCmd == RENDER_PRINT && sTextPrinters[i].textSpeed == 0
+             && gSaveBlock2Ptr->optionsTextSpeed == OPTIONS_TEXT_SPEED_INSTANT)
+            {
+                u16 j;
+
+                for (j = 0; j < 0x400 && renderCmd == RENDER_PRINT; j++)
+                    renderCmd = RenderFont(&sTextPrinters[i]);
+                CopyWindowToVram(sTextPrinters[i].printerTemplate.windowId, COPYWIN_GFX);
+                if (renderCmd == RENDER_PRINT)
+                    renderCmd = RENDER_UPDATE;
+            }
+
             switch (renderCmd)
             {
             case RENDER_PRINT:

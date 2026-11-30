@@ -29,4 +29,6 @@ void EggHatch(void);
 u8 GetEggStepsToSubtract(void);
 bool8 ShouldEggHatch(void);
 
+u8 GetEggMovesForTutor(struct Pokemon *mon, u16 *moves);
+
 #endif // GUARD_DAYCARE_H

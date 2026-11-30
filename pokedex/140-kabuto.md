@@ -1,0 +1,110 @@
+# #140 Kabuto
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Rock / Water |
+| Ability 1 | Swift Swim |
+| Ability 2 | Battle Armor |
+| Wild held item | — |
+| Gender | 12.5% female |
+| Egg groups | Water 1 / Water 3 |
+| Catch rate | 45 |
+| Growth rate | Medium Fast |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 30 | 80 | 90 | 55 | 45 | 55 | 355 |
+
+## Evolution
+
+- Kabuto → [Kabutops](141-kabutops.md) (level 28)
+
+## Where to find it (FireRed)
+
+- Gift: Cinnabar Island Pokémon Lab Experiment Room, level 5
+- Gift: Vermilion City Fossil House, level 20
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Scratch | Normal | Physical | 40 | 100 |
+| 1 | Harden | Normal | Status | — | — |
+| 7 | Absorb | Grass | Special | 35 | 100 |
+| 11 | Leer | Normal | Status | — | 100 |
+| 15 | Mud-Slap | Ground | Special | 20 | 100 |
+| 20 | Aqua Jet | Water | Physical | 40 | 100 |
+| 25 | Mud Shot | Ground | Special | 55 | 95 |
+| 31 | Slash | Normal | Physical | 70 | 100 |
+| 37 | Endure | Normal | Status | — | — |
+| 43 | Mega Drain | Grass | Special | 60 | 100 |
+| 46 | Metal Sound | Steel | Status | — | 85 |
+| 55 | Ancientpower | Rock | Special | 60 | 100 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM07 | Hail | Ice | Status | — | — |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM19 | Giga Drain | Grass | Special | 75 | 100 |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM33 | Reflect | Psychic | Status | — | — |
+| TM37 | Sandstorm | Rock | Status | — | — |
+| TM39 | Rock Tomb | Rock | Physical | 50 | 80 |
+| TM40 | Aerial Ace | Flying | Physical | 60 | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM46 | Thief | Dark | Physical | 40 | 100 |
+| HM03 | Surf | Water | Special | 95 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+| HM07 | Waterfall | Water | Physical | 80 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+
+## Egg moves
+
+| Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|
+| Bubblebeam | Water | Special | 65 | 100 |
+| Aurora Beam | Ice | Special | 65 | 100 |
+| Rapid Spin | Normal | Physical | 20 | 100 |
+| Dig | Ground | Physical | 60 | 100 |
+| Flail | Normal | Physical | — | 100 |
+| Knock Off | Dark | Physical | 20 | 100 |
+| Confuse Ray | Ghost | Status | — | 100 |
+| Take Down | Normal | Physical | 90 | 85 |
+| Mega Drain | Grass | Special | 60 | 100 |
+| Screech | Normal | Status | — | 85 |
+| Foresight | Normal | Status | — | 100 |
+| Icy Wind | Ice | Special | 55 | 95 |
+| Giga Drain | Grass | Special | 75 | 100 |
+| Mud Shot | Ground | Special | 55 | 95 |
+
+## Changed from FireRed
+
+- **Level-up moves:** rebuilt; added Mud-Slap, Aqua Jet, Slash; removed Sand-Attack
+- **TMs and HMs:** added TM33 Reflect; removed TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Icy Wind

@@ -1,0 +1,112 @@
+# #186 Politoed
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Water |
+| Ability 1 | Water Absorb |
+| Ability 2 | Drizzle |
+| Wild held item | King's Rock (rare) |
+| Gender | 50% female |
+| Egg groups | Water 1 |
+| Catch rate | 45 |
+| Growth rate | Medium Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 90 | 75 | 75 | 90 | 100 | 70 | 500 |
+
+## Evolution
+
+- Poliwag → [Poliwhirl](061-poliwhirl.md) (level 18)
+  - Poliwhirl → [Poliwrath](062-poliwrath.md) (Water Stone)
+  - Poliwhirl → [Politoed](186-politoed.md) (King's Rock)
+
+## Where to find it (FireRed)
+
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Route 12 | Grass | 33 | 1% |
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Bubble | Water | Special | 30 | 100 |
+| 1 | Bounce | Flying | Physical | 85 | 85 |
+| 1 | Water Sport | Water | Status | — | 100 |
+| 7 | Hypnosis | Psychic | Status | — | 60 |
+| 11 | Water Gun | Water | Special | 40 | 100 |
+| 15 | Doubleslap | Fairy | Physical | 15 | 85 |
+| 18 | Rain Dance | Water | Status | — | — |
+| 18 | Bubblebeam | Water | Special | 65 | 100 |
+| 21 | Body Slam | Normal | Physical | 85 | 100 |
+| Evolve | Hyper Voice | Normal | Special | 90 | 100 |
+| 30 | Mud Shot | Ground | Special | 55 | 95 |
+| 38 | Belly Drum | Normal | Status | — | — |
+| 42 | Swagger | Normal | Status | — | 90 |
+| 46 | Perish Song | Normal | Status | — | — |
+| 51 | Hydro Pump | Water | Special | 120 | 80 |
+
+"Evolve" means it learns the move when it evolves into Politoed.
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM01 | Focus Punch | Fighting | Physical | 150 | 100 |
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM07 | Hail | Ice | Status | — | — |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM26 | Earthquake | Ground | Physical | 100 | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM29 | Psychic | Psychic | Special | 90 | 100 |
+| TM31 | Brick Break | Fighting | Physical | 75 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM43 | Bulldoze | Ground | Physical | 60 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM46 | Thief | Dark | Physical | 40 | 100 |
+| HM03 | Surf | Water | Special | 95 | 100 |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+| HM07 | Waterfall | Water | Physical | 80 | 100 |
+| HM08 | Dive | Water | Physical | 60 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
+| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
+| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Metronome | Normal | Status | — | — | Cinnabar Lab |
+| Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Abilities:** Water Absorb or Damp → Water Absorb or Drizzle
+- **Level-up moves:** rebuilt; added Bubble, Bounce, Water Sport, Rain Dance, Bubblebeam, Body Slam, Hyper Voice, Mud Shot, Belly Drum, Hydro Pump
+- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind

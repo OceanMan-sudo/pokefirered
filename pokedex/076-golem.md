@@ -1,0 +1,108 @@
+# #076 Golem
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Rock / Ground |
+| Ability 1 | Rock Head |
+| Ability 2 | Sturdy |
+| Wild held item | Hard Stone (rare) |
+| Gender | 50% female |
+| Egg groups | Mineral |
+| Catch rate | 45 |
+| Growth rate | Medium Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 80 | 120 | 130 | 55 | 65 | 45 | 495 |
+
+## Evolution
+
+- Geodude → [Graveler](075-graveler.md) (level 18)
+  - Graveler → [Golem](076-golem.md) (level 38)
+
+## Where to find it (FireRed)
+
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Victory Road 1F | Grass | 49 | 5% |
+| Victory Road 2F | Grass | 49 | 5% |
+| Victory Road 3F | Grass | 50 | 5% |
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Tackle | Normal | Physical | 35 | 95 |
+| 1 | Defense Curl | Normal | Status | — | — |
+| 4 | Mud Sport | Ground | Status | — | 100 |
+| 10 | Rock Throw | Rock | Physical | 50 | 95 |
+| 15 | Magnitude | Ground | Physical | — | 100 |
+| 18 | Rollout | Rock | Physical | 30 | 90 |
+| 18 | Rock Blast | Rock | Physical | 25 | 90 |
+| 21 | Selfdestruct | Normal | Physical | 200 | 100 |
+| 31 | Bulldoze | Ground | Physical | 60 | 100 |
+| 37 | Spikes | Ground | Status | — | — |
+| 42 | Rock Slide | Rock | Physical | 90 | 90 |
+| 47 | Explosion | Normal | Physical | 250 | 100 |
+| 51 | Double-Edge | Normal | Physical | 120 | 100 |
+| 54 | Earthquake | Ground | Physical | 100 | 100 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM01 | Focus Punch | Fighting | Physical | 150 | 100 |
+| TM05 | Roar | Normal | Status | — | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM11 | Sunny Day | Fire | Status | — | — |
+| TM17 | Protect | Normal | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM26 | Earthquake | Ground | Physical | 100 | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM31 | Brick Break | Fighting | Physical | 75 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM35 | Flamethrower | Fire | Special | 95 | 100 |
+| TM37 | Sandstorm | Rock | Status | — | — |
+| TM38 | Fire Blast | Fire | Special | 120 | 85 |
+| TM39 | Rock Tomb | Rock | Physical | 50 | 80 |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM43 | Bulldoze | Ground | Physical | 60 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
+| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
+| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Metronome | Normal | Status | — | — | Cinnabar Lab |
+| Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
+| Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Stats:** Atk 110 → 120 (total 485 → 495)
+- **Level-up moves:** rebuilt; added Bulldoze, Spikes, Rock Slide
+- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Fire Punch, Focus Blast, Thunderpunch

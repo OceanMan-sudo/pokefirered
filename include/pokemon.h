@@ -12,7 +12,9 @@ struct PokemonSubstruct0
     u32 experience;
     u8 ppBonuses;
     u8 friendship;
-    u16 debugAbility; // TEMPORARY: ability set in the debug menu, 0 for none. Unused in the original game
+    u16 debugAbility:8;   // TEMPORARY: ability set in the debug menu, 0 for none. Unused in the original game
+    u16 natureOverride:5; // Nature changer: 0 for none, otherwise the nature + 1 (KEEP when the debug menu is removed)
+    u16 unusedBits:3;
 };
 
 struct PokemonSubstruct1
@@ -374,6 +376,9 @@ bool8 PokemonItemUseNoEffect(struct Pokemon *mon, u16 item, u8 partyIndex, u8 mo
 u8 GetItemEffectParamOffset(u16 itemId, u8 effectByte, u8 effectBit);
 const u8 *Battle_PrintStatBoosterEffectMessage(u16 itemId);
 u8 GetNature(struct Pokemon *mon);
+void StartEggMoveTutor(void);
+void EndEggMoveTutor(void);
+s8 GetNatureStatEffect(u8 nature, u8 stat);
 u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 type, u16 evolutionItem);
 u16 NationalPokedexNumToSpecies(u16 nationalNum);
 u16 SpeciesToNationalPokedexNum(u16 species);
