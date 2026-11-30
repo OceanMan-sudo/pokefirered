@@ -138,6 +138,8 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Viridian City: two-tree border on the east edge below the pond; text fixes for the fisherman, Nuzlocke girl, policeman, HOUSE OF NUZLOCKE sign and the people inside (typos, capitals, lines filled to the box); Nuzlocke flags named `FLAG_GOT_NUZLOCKE_RARE_CANDIES`, `_TM10`, `_FOCUS_BAND` (same numbers, saves unaffected) | Not yet tested |
 | Route 1 (FireRed): Pidgey levels back to the original 2–5 (it was 2–3) | Not yet tested |
 | Pallet Town: an old man by the south-east pond (placed by the owner) talks about time passing and how PALLET TOWN brings him back to his childhood | Not yet tested |
+| Route 22: a hidden POKé BALL in the grass patch above the ledges at the top east (x 34, y 2), flag `FLAG_HIDDEN_ITEM_ROUTE22_POKE_BALL` (the original's unused hidden-item slot 7) | Not yet tested |
+| Route 2: Picnicker SALLY sees 3 tiles instead of 1; her defeat line is split over two lines ("One trainer down, / many more to go!") | Not yet tested |
 | Oak's lab: the right-hand aide's line before you're Champion now points out the POKéDEX's new pages (learnset and evolution methods); his post-game Daisy hint is unchanged | Not yet tested |
 | Pallet Town: a flower bed in the south-west (left of the Developer's Office), two rows of five flowers in a shaded patch | Not yet tested |
 | Pallet Town text pass: ROUTE 1 and PALLET TOWN in capitals, every added line re-wrapped to use the full width of the box (Fat Man, berry kid, Beauty, both New Home 1 floors), Fat Man's POKÉMON now POKéMON | Not yet tested |

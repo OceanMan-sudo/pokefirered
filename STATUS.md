@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Route 22 decided (see its row in [TODO.md](TODO.md)); now reviewing Route 2. Rival fights wait for one overhaul later |
+| Current focus | Kanto pass: Route 22 and Route 2 done (owner to test). Next: Viridian Forest. Rival fights wait for one overhaul later; in-game trades get reviewed at Vermilion |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
-| Last finished | Viridian Trainer school sign; owner reviewed which useful items the game never hands out (30 November) |
+| Last finished | Route 22 hidden POKé BALL; Route 2 Sally's sight and defeat line (30 November) |
 
 ## Learnset progress
 
@@ -26,8 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Route 22 hidden item (top east grass patch above the ledges): which item?
-- Route 2 suggestions (30 November): see the Route 2 row in [TODO.md](TODO.md).
+Nothing right now.
 
 ## Needs in-game testing
 
@@ -35,6 +34,7 @@ Nothing right now.
 - Rebuilt level-up lists: Generation 3 is now done, so they are ready to test.
 - Passed 29 November: Lightning Rod, the Route 25 reward, stat round 1 and Noctowl.
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
+- New 30 November: Route 22 hidden POKé BALL and Route 2 Sally (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 

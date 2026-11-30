@@ -35,7 +35,7 @@ PicnickerSallyIntro::
 
 PicnickerSallyDefeated::
 # 24 "data/maps/Route2/scripts.pory"
-	.string "One trainer down, many more to go!$"
+	.string "One trainer down,\nmany more to go!$"
 
 PicnickerSallyPostBattle::
 # 28 "data/maps/Route2/scripts.pory"

@@ -259,8 +259,8 @@ For each area:
 | Pallet Town | Rival fight; wild tables same as the original; 3 new maps | ☐ | ☐ | ☐ |
 | Route 1 | Wild tables changed 1/1, Lv 2–5 | ☐ | ☐ | — |
 | Viridian City | Wild tables changed 0/1; 1 new map; Nuzlocke house; Old Rod hint (BUG-07); Dream Eater tutor now teaches Swords Dance with new dialogue (done 30 November) | ☐ | ☐ | — |
-| Route 22 | Rival fight; wild tables changed 1/1, Lv 2–5. **Owner (30 November): grass table stays as is (Jigglypuff 1% on purpose); surf and fishing later; both rival fights wait for the rival overhaul; add a hidden item in the grass patch above the ledges at the top east (item not chosen yet)** | ☐ | ☐ | — |
-| Route 2 | Teams changed 1/1, Lv 5; wild tables changed 1/1, Lv 3–5. **Suggested 30 November, not answered:** Picnicker Sally sees only 1 tile, so players can walk past her through the gap in the ledge (raise her sight or move her into the gap); her defeat line is 34 letters, longer than the original game's lines (check it fits); Mankey and Hoppip repeat Route 22; Mr. Mime trade (for Abra) is less special now that Mr. Mime is wild on Route 15 | ☐ | ☐ | ☐ |
+| Route 22 | Rival fight; wild tables changed 1/1, Lv 2–5. **Owner (30 November): grass table stays as is (Jigglypuff 1% on purpose); surf and fishing later; both rival fights wait for the rival overhaul. Hidden POKé BALL added above the top-east ledges (to test)** | ☐ | ☐ | — |
+| Route 2 | Teams changed 1/1, Lv 5; wild tables changed 1/1, Lv 3–5. **Owner (30 November): Sally sees 3 tiles and her defeat line is split (to test); grass table stays as is; Mr. Mime trade goes with the in-game trades review** | ☐ | ☐ | ☐ |
 | Viridian Forest | Teams changed 0/5, Lv 6–9; wild tables changed 1/1, Lv 3–8 | ☐ | ☐ | ☐ |
 | Pewter City | Teams changed 1/2, Lv 10–14; wild tables changed 1/1, Lv 3–6; 1 new map | ☐ | ☐ | ☐ |
 
@@ -284,7 +284,7 @@ For each area:
 | Route 5 | Wild tables changed 1/1, Lv 10–16; Wrong door (BUG-09) | ☐ | ☐ | — |
 | Route 6 | Teams changed 0/6, Lv 16–20; wild tables changed 1/1, Lv 12–16 | ☐ | ☐ | ☐ |
 | Underground Paths | No trainers or wild Pokémon | ☐ | — | — |
-| Vermilion City | Teams changed 1/4, Lv 21–26; wild tables changed 0/1; 2 new maps; Rod and fossil hints (BUG-07) | ☐ | ☐ | ☐ |
+| Vermilion City | Teams changed 1/4, Lv 21–26; wild tables changed 0/1; 2 new maps; Rod and fossil hints (BUG-07); **remind: review every in-game trade here (owner, 30 November; the Route 2 Mr. Mime trade for Abra is less special now that Mr. Mime is wild on Route 15)** | ☐ | ☐ | ☐ |
 | S.S. Anne | Teams changed 0/16, Lv 17–23; rival fight; wild tables changed 0/1 | ☐ | ☐ | ☐ |
 
 #### Part 4: to Erika
@@ -400,6 +400,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 ## Waiting to be tested
 - [ ] Viridian Trainer school (rebuilt 30 November; the sign outside on the right reads VIRIDIAN CITY TRAINER SCHOOL): bigger classroom, windows on both sides of the blackboard, bookshelf top right; the exit works; the blackboard menu scrolls through 12 lessons (incl. TYPE CHART) and EXIT (B also leaves); each of the four desk notebooks has one tip, and the girl's makes her turn around; SALLY (ODDISH), TIMMY (SNUBBULL) and OLIVER (NIDORAN♂), all level 5, explain their lesson and ask before battling, and give a tip afterwards; the head teacher's QUICK CLAW once all three are beaten; the gentleman by the bookshelf talks about natures and wonders if they can be changed; the POKéMON journal on the bookshelf
 - [ ] Viridian City: fish with the OLD ROD anywhere (GOLDEEN or REMORAID, never MAGIKARP); the fisherman by the east pond gives the OLD ROD only if you answer YES; the new tree border on the east edge; read the policeman, Nuzlocke girl, sign and House of Nuzlocke people for text that fits the box
+- [ ] Route 22: walk through the one-tile gap in the top-east ledges and press A on the far-left grass tile of that strip (x 34, y 2): a POKé BALL; pressing A again finds nothing
+- [ ] Route 2: walk north toward Viridian Forest; Picnicker SALLY (south of the Forest gate) spots you from up to 3 tiles away; after the battle her line shows on two lines
 - [ ] Pallet Town 48x26 (with the south-west flower bed): walk the town and its edges (no gaps in the tree border); Surf on the new south-east pond and fish there; the Developer's Office mailbox reads DEVELOPER'S OFFICE; the scientist in front of its door says he's on break and is gone after Oak gives you the POKéDEX; then go inside: the door works both ways, the office looks right (desks, computers, shelves) and all six staff talk (scientist, Fairy type, Repel and items, Physical/Special, Sunflora, smaller adjustments), with no text running off the box; Surf south to Route 21 and back; no stray Fat Man seen from Route 21. If you saved inside Pallet Town on an older build, leave and come back first
 - [ ] Pokédex: one list only. The table of contents shows NUMERICAL MODE (all Pokémon) with no Kanto entry, and SEEN/OWNED show one count each. Oak's rating and the Four Island rival no longer say "NATIONAL"
 - [ ] Pokédex: open a seen Pokémon, A for the area page, A again for LEVEL-UP MOVES (three columns, moves learned on evolving first, marked EV), A again for EVOLUTION (the whole family with how each evolves; this Pokémon highlighted; unseen ones show ?????), A again leaves to the list. B goes back one page (evolution to moves, moves to area, area to entry). Page changes should be clean (no stray graphics for a frame), and the bottom bar reads NEXT DATA / PREVIOUS DATA on the area and moves pages, CANCEL / PREVIOUS DATA on the evolution page (fixed 29 November). Try Eevee (five evolutions), Pichu/Pikachu, a non-evolver, a trade evolution, and the same from a category page
