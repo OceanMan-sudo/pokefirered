@@ -1,0 +1,117 @@
+# #055 Golduck
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Water |
+| Ability 1 | Damp |
+| Ability 2 | Cloud Nine |
+| Wild held item | — |
+| Gender | 50% female |
+| Egg groups | Water 1 / Field |
+| Catch rate | 75 |
+| Growth rate | Medium Fast |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 80 | 82 | 78 | 95 | 80 | 85 | 500 |
+
+## Evolution
+
+- Psyduck → [Golduck](055-golduck.md) (level 33)
+
+## Where to find it (FireRed)
+
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Cerulean Cave 1F | Surfing | 40–55 | 35% |
+| Cerulean Cave B1F | Surfing | 50–65 | 35% |
+| Route 6 | Grass | 16 | 1% |
+| Three Island Berry Forest | Surfing | 35–40 | 5% |
+| Two Island Cape Brink | Surfing | 35–40 | 5% |
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Water Sport | Water | Status | — | 100 |
+| 1 | Psycho Power | Psychic | Physical | 90 | 100 |
+| 1 | Scratch | Normal | Physical | 40 | 100 |
+| 4 | Tail Whip | Normal | Status | — | 100 |
+| 7 | Water Gun | Water | Special | 40 | 100 |
+| 10 | Confusion | Psychic | Special | 50 | 100 |
+| 14 | Disable | Normal | Status | — | 55 |
+| 18 | Bubblebeam | Water | Special | 65 | 100 |
+| 23 | Screech | Normal | Status | — | 85 |
+| 27 | Hypnosis | Psychic | Status | — | 60 |
+| 31 | Psych Up | Normal | Status | — | — |
+| Evolve | Aqua Jet | Water | Physical | 40 | 100 |
+| 35 | Psybeam | Psychic | Special | 65 | 100 |
+| 42 | Psychic | Psychic | Special | 90 | 100 |
+| 50 | Hydro Pump | Water | Special | 120 | 80 |
+
+"Evolve" means it learns the move when it evolves into Golduck.
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM01 | Focus Punch | Fighting | Physical | 150 | 100 |
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM04 | Calm Mind | Psychic | Status | — | — |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM07 | Hail | Ice | Status | — | — |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM12 | Taunt | Dark | Status | — | 100 |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM16 | Light Screen | Psychic | Status | — | — |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM23 | Iron Tail | Steel | Physical | 100 | 85 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM29 | Psychic | Psychic | Special | 90 | 100 |
+| TM31 | Brick Break | Fighting | Physical | 75 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM40 | Aerial Ace | Flying | Physical | 60 | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM46 | Thief | Dark | Physical | 40 | 100 |
+| HM03 | Surf | Water | Special | 95 | 100 |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM05 | Flash | Normal | Status | — | 70 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+| HM07 | Waterfall | Water | Physical | 80 | 100 |
+| HM08 | Dive | Water | Physical | 60 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
+| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
+| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Level-up moves:** rebuilt; added Psycho Power, Water Gun, Bubblebeam, Hypnosis, Aqua Jet, Psybeam, Psychic; removed Fury Swipes
+- **TMs and HMs:** added TM12 Taunt, TM16 Light Screen, TM29 Psychic, TM46 Thief; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Shadow Claw

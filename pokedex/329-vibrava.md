@@ -1,0 +1,94 @@
+# #329 Vibrava
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Ground / Dragon |
+| Ability 1 | Levitate |
+| Ability 2 | — |
+| Wild held item | — |
+| Gender | 50% female |
+| Egg groups | Bug |
+| Catch rate | 120 |
+| Growth rate | Medium Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 50 | 70 | 50 | 50 | 50 | 70 | 340 |
+
+## Evolution
+
+- Trapinch → [Vibrava](329-vibrava.md) (level 35)
+  - Vibrava → [Flygon](330-flygon.md) (level 45)
+
+## Where to find it (FireRed)
+
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Mt. Ember Exterior | Grass | 36 | 5% |
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Bite | Dark | Physical | 60 | 100 |
+| 9 | Sand-Attack | Ground | Status | — | 100 |
+| 17 | Faint Attack | Dark | Physical | 60 | — |
+| 25 | Sand Tomb | Ground | Physical | 15 | 70 |
+| 33 | Crunch | Dark | Physical | 80 | 100 |
+| Evolve | Dragonbreath | Dragon | Special | 60 | 100 |
+| 38 | Scorch Sand | Ground | Special | 70 | 100 |
+| 41 | Screech | Normal | Status | — | 85 |
+| 49 | Sandstorm | Rock | Status | — | — |
+| 57 | Hyper Beam | Normal | Special | 150 | 90 |
+
+"Evolve" means it learns the move when it evolves into Vibrava.
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM02 | Dragon Claw | Dragon | Physical | 80 | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM11 | Sunny Day | Fire | Status | — | — |
+| TM17 | Protect | Normal | Status | — | — |
+| TM19 | Giga Drain | Grass | Special | 75 | 100 |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM22 | Solarbeam | Grass | Special | 120 | 100 |
+| TM26 | Earthquake | Ground | Physical | 100 | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM37 | Sandstorm | Rock | Status | — | — |
+| TM39 | Rock Tomb | Rock | Physical | 50 | 80 |
+| TM40 | Aerial Ace | Flying | Physical | 60 | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM43 | Bulldoze | Ground | Physical | 60 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM47 | Steel Wing | Steel | Physical | 75 | 100 |
+| HM02 | Fly | Flying | Physical | 100 | 100 |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Level-up moves:** rebuilt; added Scorch Sand
+- **TMs and HMs:** added TM02 Dragon Claw, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract

@@ -1,0 +1,93 @@
+# #310 Manectric
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Electric |
+| Ability 1 | Static |
+| Ability 2 | Lightningrod |
+| Wild held item | — |
+| Gender | 50% female |
+| Egg groups | Field |
+| Catch rate | 45 |
+| Growth rate | Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 70 | 75 | 60 | 105 | 60 | 105 | 475 |
+
+## Evolution
+
+- Electrike → [Manectric](310-manectric.md) (level 26)
+
+## Where to find it (FireRed)
+
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Three Island Bond Bridge | Grass | 40 | 1% |
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Tackle | Normal | Physical | 35 | 95 |
+| 4 | Thunder Wave | Electric | Status | — | 100 |
+| 9 | Leer | Normal | Status | — | 100 |
+| 12 | Howl | Normal | Status | — | — |
+| 17 | Quick Attack | Normal | Physical | 40 | 100 |
+| 20 | Spark | Electric | Physical | 65 | 100 |
+| 23 | Shock Wave | Electric | Special | 60 | — |
+| 25 | Odor Sleuth | Normal | Status | — | 100 |
+| 31 | Roar | Normal | Status | — | 100 |
+| 35 | Thunderbolt | Electric | Special | 95 | 100 |
+| 39 | Bite | Dark | Physical | 60 | 100 |
+| 45 | Thunder | Electric | Special | 120 | 75 |
+| 53 | Charge | Electric | Status | — | 100 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM05 | Roar | Normal | Status | — | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM16 | Light Screen | Psychic | Status | — | — |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM20 | Thunder Wave | Electric | Status | — | 100 |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM23 | Iron Tail | Steel | Physical | 100 | 85 |
+| TM24 | Thunderbolt | Electric | Special | 95 | 100 |
+| TM25 | Thunder | Electric | Special | 120 | 75 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM34 | Shock Wave | Electric | Special | 60 | — |
+| TM35 | Flamethrower | Fire | Special | 95 | 100 |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM46 | Thief | Dark | Physical | 40 | 100 |
+| TM50 | Overheat | Fire | Special | 140 | 90 |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM05 | Flash | Normal | Status | — | 70 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Level-up moves:** rebuilt; added Shock Wave, Thunderbolt
+- **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM35 Flamethrower, TM50 Overheat; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract

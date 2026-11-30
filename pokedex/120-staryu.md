@@ -1,0 +1,95 @@
+# #120 Staryu
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Water |
+| Ability 1 | Rain Dish |
+| Ability 2 | Natural Cure |
+| Wild held item | Stardust (common), Star Piece (rare) |
+| Gender | Genderless |
+| Egg groups | Water 3 |
+| Catch rate | 225 |
+| Growth rate | Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 30 | 45 | 55 | 70 | 55 | 85 | 340 |
+
+## Evolution
+
+- Staryu → [Starmie](121-starmie.md) (Water Stone)
+
+## Where to find it (FireRed)
+
+Not found in the wild in FireRed.
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Tackle | Normal | Physical | 35 | 95 |
+| 1 | Harden | Normal | Status | — | — |
+| 6 | Water Gun | Water | Special | 40 | 100 |
+| 10 | Rapid Spin | Normal | Physical | 20 | 100 |
+| 12 | Recover | Normal | Status | — | — |
+| 15 | Camouflage | Normal | Status | — | 100 |
+| 18 | Swift | Normal | Special | 60 | — |
+| 22 | Bubblebeam | Water | Special | 65 | 100 |
+| 26 | Minimize | Normal | Status | — | — |
+| 33 | Light Screen | Psychic | Status | — | — |
+| 42 | Cosmic Power | Psychic | Status | — | — |
+| 46 | Hydro Pump | Water | Special | 120 | 80 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM07 | Hail | Ice | Status | — | — |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM16 | Light Screen | Psychic | Status | — | — |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM20 | Thunder Wave | Electric | Status | — | 100 |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM24 | Thunderbolt | Electric | Special | 95 | 100 |
+| TM25 | Thunder | Electric | Special | 120 | 75 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM29 | Psychic | Psychic | Special | 90 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM33 | Reflect | Psychic | Status | — | — |
+| TM41 | Dazzle Gleam | Fairy | Special | 80 | 100 |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| HM03 | Surf | Water | Special | 95 | 100 |
+| HM05 | Flash | Normal | Status | — | 70 |
+| HM07 | Waterfall | Water | Physical | 80 | 100 |
+| HM08 | Dive | Water | Physical | 60 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+
+## Egg moves
+
+None.
+
+## Changed from FireRed
+
+- **Abilities:** Illuminate or Natural Cure → Rain Dish or Natural Cure
+- **Level-up moves:** rebuilt
+- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM43 Secret Power
+- **Tutor moves:** added Icy Wind

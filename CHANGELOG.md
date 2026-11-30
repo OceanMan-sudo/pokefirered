@@ -121,6 +121,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Fairy label and TM disc color; Fairy added to the Pokédex type order and the trade board; Hidden Power cannot be Fairy | Partly tested (trade board and Hidden Power not checked) |
 | Clefable: Defense and Sp. Def set to Generation 6 (90→73, 95→90) | Tested |
 | Noctowl Speed 70 (your `master` value was 60; the original is 70) | Tested |
+| New `pokedex/` folder: a page for each of the 386 Pokémon (type, abilities, stats, evolution, FireRed locations and gifts, every way to learn moves, and what changed from FireRed), generated from the game files | Documentation |
 | More route rewards: a Channeler on Route 8 (east end, near Lavender) teaches Shadow Claw, a Beauty on Route 13 (east end, where Route 12 comes down) teaches Seed Bomb, and a Black Belt in the Saffron Fighting Dojo (by the door) teaches Focus Blast, each once after every trainer there is beaten. Dialogue is a placeholder until each area's pass | Not yet tested |
 | Pichu, Pikachu and Raichu can have Lightning Rod | Not yet tested |
 | Route rewards: a new Cooltrainer on Route 25 (west end, beside the bottom bush by the hedge) teaches Icy Wind once every trainer on the route is beaten (165 Pokémon can learn it); new tutor slot for Icy Wind | Tested |

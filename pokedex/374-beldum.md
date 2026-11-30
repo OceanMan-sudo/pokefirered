@@ -1,0 +1,51 @@
+# #374 Beldum
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Steel / Psychic |
+| Ability 1 | Clear Body |
+| Ability 2 | — |
+| Wild held item | Metal Coat (rare) |
+| Gender | Genderless |
+| Egg groups | Mineral |
+| Catch rate | 3 |
+| Growth rate | Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 40 | 55 | 80 | 35 | 60 | 30 | 300 |
+
+## Evolution
+
+- Beldum → [Metang](375-metang.md) (level 20)
+  - Metang → [Metagross](376-metagross.md) (level 45)
+
+## Where to find it (FireRed)
+
+Not found in the wild in FireRed.
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Take Down | Normal | Physical | 90 | 85 |
+
+## TMs and HMs
+
+None.
+
+## Tutor moves
+
+None.
+
+## Egg moves
+
+None.
+
+## Changed from FireRed
+
+- Nothing.

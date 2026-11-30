@@ -1,0 +1,96 @@
+# #279 Pelipper
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Water / Flying |
+| Ability 1 | Keen Eye |
+| Ability 2 | — |
+| Wild held item | — |
+| Gender | 50% female |
+| Egg groups | Water 1 / Flying |
+| Catch rate | 45 |
+| Growth rate | Medium Fast |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 60 | 50 | 100 | 95 | 70 | 65 | 440 |
+
+## Evolution
+
+- Wingull → [Pelipper](279-pelipper.md) (level 25)
+
+## Where to find it (FireRed)
+
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| One Island Treasure Beach | Grass | 40 | 5% |
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Growl | Normal | Status | — | 100 |
+| 1 | Water Gun | Water | Special | 40 | 100 |
+| 1 | Water Sport | Water | Status | — | 100 |
+| 7 | Supersonic | Normal | Status | — | 55 |
+| 13 | Wing Attack | Flying | Physical | 60 | 100 |
+| 21 | Mist | Ice | Status | — | — |
+| Evolve | Protect | Normal | Status | — | — |
+| 28 | Water Pulse | Water | Special | 60 | 100 |
+| 33 | Stockpile | Normal | Status | — | — |
+| 33 | Swallow | Normal | Status | — | — |
+| 40 | Air Cutter | Flying | Special | 55 | 95 |
+| 47 | Spit Up | Normal | Special | 100 | 100 |
+| 55 | Hydro Pump | Water | Special | 120 | 80 |
+
+"Evolve" means it learns the move when it evolves into Pelipper.
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM07 | Hail | Ice | Status | — | — |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM13 | Ice Beam | Ice | Special | 95 | 100 |
+| TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM34 | Shock Wave | Electric | Special | 60 | — |
+| TM40 | Aerial Ace | Flying | Physical | 60 | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM46 | Thief | Dark | Physical | 40 | 100 |
+| TM47 | Steel Wing | Steel | Physical | 75 | 100 |
+| HM02 | Fly | Flying | Physical | 100 | 100 |
+| HM03 | Surf | Water | Special | 95 | 100 |
+| HM07 | Waterfall | Water | Physical | 80 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Stats:** SpA 85 → 95 (total 430 → 440)
+- **Level-up moves:** rebuilt; added Water Pulse, Air Cutter
+- **TMs and HMs:** added HM07 Waterfall; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Icy Wind, Seed Bomb

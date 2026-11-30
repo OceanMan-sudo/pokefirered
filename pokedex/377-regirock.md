@@ -1,0 +1,100 @@
+# #377 Regirock
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Rock |
+| Ability 1 | Clear Body |
+| Ability 2 | — |
+| Wild held item | — |
+| Gender | Genderless |
+| Egg groups | Undiscovered |
+| Catch rate | 3 |
+| Growth rate | Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 80 | 100 | 200 | 50 | 100 | 50 | 580 |
+
+## Evolution
+
+Does not evolve.
+
+## Where to find it (FireRed)
+
+Not found in the wild in FireRed.
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Explosion | Normal | Physical | 250 | 100 |
+| 9 | Rock Throw | Rock | Physical | 50 | 95 |
+| 17 | Curse | Ghost | Status | — | — |
+| 25 | Superpower | Fighting | Physical | 120 | 100 |
+| 33 | Ancientpower | Rock | Special | 60 | 100 |
+| 41 | Iron Defense | Steel | Status | — | — |
+| 45 | Rock Slide | Rock | Physical | 90 | 90 |
+| 49 | Zap Cannon | Electric | Special | 100 | 50 |
+| 57 | Lock-On | Normal | Status | — | 100 |
+| 65 | Hyper Beam | Normal | Special | 150 | 90 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM01 | Focus Punch | Fighting | Physical | 150 | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM11 | Sunny Day | Fire | Status | — | — |
+| TM17 | Protect | Normal | Status | — | — |
+| TM20 | Thunder Wave | Electric | Status | — | 100 |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM24 | Thunderbolt | Electric | Special | 95 | 100 |
+| TM25 | Thunder | Electric | Special | 120 | 75 |
+| TM26 | Earthquake | Ground | Physical | 100 | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM31 | Brick Break | Fighting | Physical | 75 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM34 | Shock Wave | Electric | Special | 60 | — |
+| TM37 | Sandstorm | Rock | Status | — | — |
+| TM39 | Rock Tomb | Rock | Physical | 50 | 80 |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM43 | Bulldoze | Ground | Physical | 60 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
+| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
+| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
+| Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
+| Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
+| Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
+
+## Egg moves
+
+None.
+
+## Changed from FireRed
+
+- **Level-up moves:** rebuilt; added Rock Slide
+- **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch

@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Move tutors: plan decided (see [TODO.md](TODO.md)); most of it happens during the Kanto pass and post-game. Route 25 reward is the first piece |
-| Next step | Owner tests the three new route rewards and Pikachu's Lightning Rod. Then the post-game tutor slots, then the Pokémon reference file. The NPC reworks (Body Slam, Swords Dance, Tailwind) wait for the Kanto pass |
-| Last finished | Route rewards on Route 8 (Shadow Claw), Route 13 (Seed Bomb) and the Fighting Dojo (Focus Blast); Pikachu line can have Lightning Rod (29 November) |
+| Next step | Owner tests the three new route rewards and Pikachu's Lightning Rod, and looks over the new [pokedex/](pokedex/README.md) pages. Pokémon balancing is done for now (adjust along the way). The NPC reworks (Body Slam, Swords Dance, Tailwind) wait for the Kanto pass; the post-game tutor slots wait for the post-game part |
+| Last finished | [pokedex/](pokedex/README.md) reference pages for all 386 Pokémon (29 November). Route rewards on Route 8, Route 13 and the Fighting Dojo the same day |
 
 ## Learnset progress
 

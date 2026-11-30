@@ -1,0 +1,98 @@
+# #305 Lairon
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Steel / Rock |
+| Ability 1 | Sturdy |
+| Ability 2 | Rock Head |
+| Wild held item | Hard Stone (rare) |
+| Gender | 50% female |
+| Egg groups | Monster |
+| Catch rate | 90 |
+| Growth rate | Slow |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 60 | 90 | 140 | 50 | 50 | 40 | 430 |
+
+## Evolution
+
+- Aron → [Lairon](305-lairon.md) (level 32)
+  - Lairon → [Aggron](306-aggron.md) (level 42)
+
+## Where to find it (FireRed)
+
+Not found in the wild in FireRed. Evolve Aron.
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Tackle | Normal | Physical | 35 | 95 |
+| 4 | Harden | Normal | Status | — | — |
+| 7 | Mud-Slap | Ground | Special | 20 | 100 |
+| 10 | Headbutt | Normal | Physical | 70 | 100 |
+| 13 | Metal Claw | Steel | Physical | 50 | 100 |
+| 17 | Iron Defense | Steel | Status | — | — |
+| 21 | Roar | Normal | Status | — | 100 |
+| 21 | Rock Tomb | Rock | Physical | 50 | 80 |
+| 25 | Take Down | Normal | Physical | 90 | 85 |
+| 29 | Iron Tail | Steel | Physical | 100 | 85 |
+| 37 | Protect | Normal | Status | — | — |
+| 41 | Iron Head | Steel | Physical | 80 | 100 |
+| 45 | Metal Sound | Steel | Status | — | 85 |
+| 49 | Rock Slide | Rock | Physical | 90 | 90 |
+| 53 | Double-Edge | Normal | Physical | 120 | 100 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM05 | Roar | Normal | Status | — | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM11 | Sunny Day | Fire | Status | — | — |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM23 | Iron Tail | Steel | Physical | 100 | 85 |
+| TM26 | Earthquake | Ground | Physical | 100 | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM34 | Shock Wave | Electric | Special | 60 | — |
+| TM37 | Sandstorm | Rock | Status | — | — |
+| TM39 | Rock Tomb | Rock | Physical | 50 | 80 |
+| TM40 | Aerial Ace | Flying | Physical | 60 | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM43 | Bulldoze | Ground | Physical | 60 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| HM01 | Cut | Bug | Physical | 60 | 100 |
+| HM04 | Strength | Rock | Physical | 75 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Level-up moves:** rebuilt; added Rock Tomb, Iron Head, Rock Slide
+- **TMs and HMs:** added TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Shadow Claw

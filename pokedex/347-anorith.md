@@ -1,0 +1,99 @@
+# #347 Anorith
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Rock / Bug |
+| Ability 1 | Battle Armor |
+| Ability 2 | — |
+| Wild held item | — |
+| Gender | 12.5% female |
+| Egg groups | Water 3 |
+| Catch rate | 45 |
+| Growth rate | Erratic |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 45 | 95 | 50 | 40 | 50 | 75 | 355 |
+
+## Evolution
+
+- Anorith → [Armaldo](348-armaldo.md) (level 40)
+
+## Where to find it (FireRed)
+
+- Gift: Vermilion City Fossil House, level 20
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Scratch | Normal | Physical | 40 | 100 |
+| 4 | Harden | Normal | Status | — | — |
+| 7 | Fury Cutter | Bug | Physical | 10 | 95 |
+| 13 | Mud Sport | Ground | Status | — | 100 |
+| 16 | Rock Tomb | Rock | Physical | 50 | 80 |
+| 19 | Water Gun | Water | Special | 40 | 100 |
+| 25 | Metal Claw | Steel | Physical | 50 | 100 |
+| 31 | Protect | Normal | Status | — | — |
+| 37 | Ancientpower | Rock | Special | 60 | 100 |
+| 43 | X Scissor | Bug | Physical | 80 | 100 |
+| 49 | Slash | Normal | Physical | 70 | 100 |
+| 55 | Rock Blast | Rock | Physical | 25 | 90 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM03 | Water Pulse | Water | Special | 60 | 100 |
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM11 | Sunny Day | Fire | Status | — | — |
+| TM17 | Protect | Normal | Status | — | — |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM28 | Dig | Ground | Physical | 60 | 100 |
+| TM31 | Brick Break | Fighting | Physical | 75 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM37 | Sandstorm | Rock | Status | — | — |
+| TM39 | Rock Tomb | Rock | Physical | 50 | 80 |
+| TM40 | Aerial Ace | Flying | Physical | 60 | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM48 | X Scissor | Bug | Physical | 80 | 100 |
+| HM01 | Cut | Bug | Physical | 60 | 100 |
+| HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Swords Dance | Normal | Status | — | — | Seven Island |
+| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+
+## Egg moves
+
+| Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|
+| Rapid Spin | Normal | Physical | 20 | 100 |
+| Knock Off | Dark | Physical | 20 | 100 |
+| Swords Dance | Normal | Status | — | — |
+| Rock Slide | Rock | Physical | 90 | 90 |
+| Sand-Attack | Ground | Status | — | 100 |
+| Screech | Normal | Status | — | 85 |
+| Curse | Ghost | Status | — | — |
+| Iron Defense | Steel | Status | — | — |
+| Water Pulse | Water | Special | 60 | 100 |
+| Aqua Jet | Water | Physical | 40 | 100 |
+
+## Changed from FireRed
+
+- **Level-up moves:** rebuilt; added Rock Tomb, X Scissor
+- **TMs and HMs:** added TM48 X Scissor; removed TM43 Secret Power, TM45 Attract

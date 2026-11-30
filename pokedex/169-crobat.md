@@ -1,0 +1,89 @@
+# #169 Crobat
+
+[← All Pokémon](README.md)
+
+| | |
+|---|---|
+| Type | Poison / Flying |
+| Ability 1 | Inner Focus |
+| Ability 2 | — |
+| Wild held item | — |
+| Gender | 50% female |
+| Egg groups | Flying |
+| Catch rate | 90 |
+| Growth rate | Medium Fast |
+
+## Base stats
+
+| HP | Atk | Def | SpA | SpD | Spe | Total |
+|---|---|---|---|---|---|---|
+| 85 | 90 | 80 | 70 | 80 | 130 | 535 |
+
+## Evolution
+
+- Zubat → [Golbat](042-golbat.md) (level 22)
+  - Golbat → [Crobat](169-crobat.md) (high friendship)
+
+## Where to find it (FireRed)
+
+Not found in the wild in FireRed. Evolve Golbat.
+
+## Level-up moves
+
+| Level | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| 1 | Astonish | Ghost | Physical | 30 | 100 |
+| 6 | Leech Life | Bug | Physical | 40 | 100 |
+| 9 | Supersonic | Normal | Status | — | 55 |
+| 12 | Bite | Dark | Physical | 60 | 100 |
+| 16 | Wing Attack | Flying | Physical | 60 | 100 |
+| 18 | Poison Fang | Poison | Physical | 50 | 100 |
+| 20 | Confuse Ray | Ghost | Status | — | 100 |
+| 25 | Screech | Normal | Status | — | 85 |
+| 29 | Air Cutter | Flying | Special | 55 | 95 |
+| 32 | Swift | Normal | Special | 60 | — |
+| 35 | Mean Look | Normal | Status | — | 100 |
+| 44 | Haze | Ice | Status | — | — |
+| 50 | Razor Wind | Flying | Special | 80 | 95 |
+
+## TMs and HMs
+
+| TM | Move | Type | Category | Power | Accuracy |
+|---|---|---|---|---|---|
+| TM06 | Toxic | Poison | Status | — | 85 |
+| TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM11 | Sunny Day | Fire | Status | — | — |
+| TM12 | Taunt | Dark | Status | — | 100 |
+| TM17 | Protect | Normal | Status | — | — |
+| TM18 | Rain Dance | Water | Status | — | — |
+| TM19 | Giga Drain | Grass | Special | 75 | 100 |
+| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM27 | Return | Normal | Physical | — | 100 |
+| TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
+| TM32 | Double Team | Normal | Status | — | — |
+| TM36 | Sludge Bomb | Poison | Special | 90 | 100 |
+| TM40 | Aerial Ace | Flying | Physical | 60 | — |
+| TM42 | Facade | Normal | Physical | 70 | 100 |
+| TM44 | Rest | Psychic | Status | — | — |
+| TM46 | Thief | Dark | Physical | 40 | 100 |
+| TM47 | Steel Wing | Steel | Physical | 75 | 100 |
+| TM48 | X Scissor | Bug | Physical | 80 | 100 |
+| TM49 | Dark Pulse | Dark | Special | 80 | 100 |
+| HM02 | Fly | Flying | Physical | 100 | 100 |
+
+## Tutor moves
+
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Substitute | Normal | Status | — | — | Fuchsia City |
+
+## Egg moves
+
+See the first stage of its family.
+
+## Changed from FireRed
+
+- **Level-up moves:** rebuilt; added Swift, Razor Wind
+- **TMs and HMs:** added TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
