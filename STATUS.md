@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Route 22. Reviewed 30 November (map, gate and both rival fights are original; only the grass table and the global Old Rod change differ). Waiting on the owner's picks below |
+| Current focus | Kanto pass: Route 22 decided (see its row in [TODO.md](TODO.md)); now reviewing Route 2. Rival fights wait for one overhaul later |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Trainer school sign; owner reviewed which useful items the game never hands out (30 November) |
 
@@ -26,11 +26,8 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-Route 22 (30 November), nothing changed yet:
-- Grass: Jigglypuff is 1% (Route 3 has 10%); Hoppip L2 repeats Route 2; Spearow fills six slots. Tidy, or give a slot to a Pokémon missing from early Kanto.
-- Early rival (Lv 9): still original moves (Tackle, Sand Attack, Growl/Tail Whip), weaker than the rebuilt lists give at Lv 9.
-- Late rival (Lv 45–53): Rhyhorn, Growlithe and Exeggcute unevolved; weak sets (Blastoise Water Gun/Rapid Spin, Venusaur Sweet Scent/Growth).
-- Map: no trainers or items (seen or hidden); room for a hidden item, a late-game trainer or an NPC.
+- Route 22 hidden item (top east grass patch above the ledges): which item?
+- Route 2 suggestions (30 November): see the Route 2 row in [TODO.md](TODO.md).
 
 ## Needs in-game testing
 

@@ -259,10 +259,12 @@ For each area:
 | Pallet Town | Rival fight; wild tables same as the original; 3 new maps | ☐ | ☐ | ☐ |
 | Route 1 | Wild tables changed 1/1, Lv 2–5 | ☐ | ☐ | — |
 | Viridian City | Wild tables changed 0/1; 1 new map; Nuzlocke house; Old Rod hint (BUG-07); Dream Eater tutor now teaches Swords Dance with new dialogue (done 30 November) | ☐ | ☐ | — |
-| Route 22 | Rival fight; wild tables changed 1/1, Lv 2–5 | ☐ | ☐ | ☐ |
-| Route 2 | Teams changed 1/1, Lv 5; wild tables changed 1/1, Lv 3–5 | ☐ | ☐ | ☐ |
+| Route 22 | Rival fight; wild tables changed 1/1, Lv 2–5. **Owner (30 November): grass table stays as is (Jigglypuff 1% on purpose); surf and fishing later; both rival fights wait for the rival overhaul; add a hidden item in the grass patch above the ledges at the top east (item not chosen yet)** | ☐ | ☐ | — |
+| Route 2 | Teams changed 1/1, Lv 5; wild tables changed 1/1, Lv 3–5. **Suggested 30 November, not answered:** Picnicker Sally sees only 1 tile, so players can walk past her through the gap in the ledge (raise her sight or move her into the gap); her defeat line is 34 letters, longer than the original game's lines (check it fits); Mankey and Hoppip repeat Route 22; Mr. Mime trade (for Abra) is less special now that Mr. Mime is wild on Route 15 | ☐ | ☐ | ☐ |
 | Viridian Forest | Teams changed 0/5, Lv 6–9; wild tables changed 1/1, Lv 3–8 | ☐ | ☐ | ☐ |
 | Pewter City | Teams changed 1/2, Lv 10–14; wild tables changed 1/1, Lv 3–6; 1 new map | ☐ | ☐ | ☐ |
+
+**Rival overhaul (owner, 30 November):** rework every rival fight together in one pass later, not area by area.
 
 #### Part 2: to Misty
 
