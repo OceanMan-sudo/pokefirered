@@ -268,6 +268,14 @@ PalletTown_ProfessorOaksLab_Text_StudyAsOaksAide::
     .string "I study POKéMON as PROF. OAK's\n"
     .string "AIDE.$"
 
+PalletTown_ProfessorOaksLab_Text_PokedexImprovements::
+    .string "PROF. OAK has made some improvements\n"
+    .string "to the POKéDEX!\p"
+    .string "Open a POKéMON's entry and you'll see\n"
+    .string "tons of information, including its\l"
+    .string "learnset and evolution methods.\p"
+    .string "Pretty helpful, right?$"
+
 PalletTown_ProfessorOaksLab_Text_DaisyWillGroomMons::
     .string "Hi, {PLAYER}. I bet you've become\n"
     .string "good friends with your POKéMON.\p"

@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | Kanto pass: Pallet Town. Developer's Office built (inside and door); owner to test |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Pallet Town south-west flower bed (5x2, no fence or sign); text pass with capitalised place names and full-width lines (30 November) |
+| Last finished | Oak's lab: the right-hand aide now talks about the new POKéDEX pages (before you're Champion); Developer's Office lines updated (30 November) |
 
 ## Learnset progress
 

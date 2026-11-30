@@ -12,7 +12,7 @@ script PalletTown_DevelopersOffice_EventScript_Scientist {
 script PalletTown_DevelopersOffice_EventScript_FairyResearcher {
     lock
     faceplayer
-    msgbox(format("Have you heard of the FAIRY type? It's been around all along, we just never noticed!\pFAIRY moves are super effective on FIGHTING, DRAGON and DARK types, and DRAGON moves can't touch a FAIRY POKéMON at all.\pOnly POISON and STEEL moves really hurt them.\pThe whole type chart has been updated, too. STEEL types can't shrug off GHOST and DARK moves anymore!"))
+    msgbox(format("Have you heard of the FAIRY type?\pFAIRY moves are super effective on FIGHTING, DRAGON and DARK types, and DRAGON moves can't touch a FAIRY POKéMON at all.\pOnly POISON and STEEL moves really hurt them.\pWe've redone the whole type chart, too. STEEL types can't shrug off GHOST and DARK moves anymore!"))
     release
     end
 }
@@ -20,7 +20,7 @@ script PalletTown_DevelopersOffice_EventScript_FairyResearcher {
 script PalletTown_DevelopersOffice_EventScript_HelpfulTools {
     lock
     faceplayer
-    msgbox(format("Running out of REPEL halfway through a cave is the worst.\pNow when one wears off, you'll be asked if you want to use another right away.\pAnd if you use a POTION from your BAG, you can keep using them one after another. No more digging through your BAG every time!"))
+    msgbox(format("Reaching into your BAG every time you need a REPEL is the worst.\pNow when one wears off, you'll be asked if you want to use another right away.\pAnd if you use a POTION from your BAG, you can keep using them one after another. No more digging through your BAG every time!"))
     release
     end
 }
@@ -28,7 +28,7 @@ script PalletTown_DevelopersOffice_EventScript_HelpfulTools {
 script PalletTown_DevelopersOffice_EventScript_MoveCategories {
     lock
     faceplayer
-    msgbox(format("Every move is either PHYSICAL or SPECIAL, and it's the move that decides, not its type.\pFIRE PUNCH hits with ATTACK, while FLAMETHROWER uses SP. ATK.\pCheck the icon next to a move on your POKéMON's summary, or in battle!"))
+    msgbox(format("The PHYSICAL/SPECIAL split has been implemented.\pYou won't be seeing an ALAKAZAM throw out an effective ICE PUNCH anytime soon!\pCheck the icon next to a move on your POKéMON's move summary page to see if it is a PHYSICAL, SPECIAL or STATUS move.\pThis change was something we were particularly proud of implementing!"))
     release
     end
 }
