@@ -600,3 +600,11 @@ Kept as you first wrote it. The decisions above replace it where they differ.
 - Battle Frontier
 - New areas for legend encounters
 - Battle Island w/Secret Boss
+
+## Useful items the game never hands out (checked 30 November)
+
+Candidates for rewards during the Kanto pass (gifts, item balls, route rewards, shops).
+- **Not obtainable at all:** Black Belt; Light Ball; the pinch berries (Liechi, Ganlon, Salac, Petaya, Apicot, Lansat); the EV-lowering berries (Pomeg, Kelpsy, Qualot, Hondew, Grepa, Tamato); Premier Ball; the flutes.
+- **Only as random post-game Trainer Tower prizes:** Scope Lens, White Herb, Mental Herb, Bright Powder (Choice Band also comes from the Cinnabar Battle House).
+- **Only on wild Pokémon (5% or 50% held items):** Lucky Egg (Chansey), Soft Sand, Hard Stone, Sharp Beak, Poison Barb, Spell Tag, Twisted Spoon, Dragon Fang, Silver Powder, Thick Club, Metal Powder, Stick.
+
