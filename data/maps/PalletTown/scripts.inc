@@ -1000,6 +1000,18 @@ PalletTown_EventScript_DevOfficeScientist::
 	end
 
 
+PalletTown_EventScript_NostalgicBoy::
+# 529 "data/maps/PalletTown/scripts.pory"
+	lock
+# 530 "data/maps/PalletTown/scripts.pory"
+	faceplayer
+# 531 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_EventScript_NostalgicBoy_Text_0
+# 532 "data/maps/PalletTown/scripts.pory"
+	release
+	end
+
+
 PalletTown_EventScript_HelloSign_Text_0:
 # 460 "data/maps/PalletTown/scripts.pory"
 	.string "Welcome to the world of {COLOR RED}{SHADOW LIGHT_RED}Super\n"
@@ -1045,3 +1057,17 @@ PalletTown_EventScript_DevOfficeScientist_Text_0:
 	.string "Hey kid, I'm on break.\p"
 	.string "Stop by later if you want to hear\n"
 	.string "about some of what we've worked on.$"
+
+PalletTown_EventScript_NostalgicBoy_Text_0:
+# 531 "data/maps/PalletTown/scripts.pory"
+	.string "The flow of time can be cruel.\p"
+	.string "Its speed differs for us all, bringing\n"
+	.string "endless farewells.\p"
+	.string "But there are some things even that\n"
+	.string "relentless flow cannot change, such\l"
+	.string "as the memories of younger days.\p"
+	.string "PALLET TOWN has a way of bringing me\n"
+	.string "back to my childhood.\p"
+	.string "No matter where life takes me, I'll\n"
+	.string "always have a small part of me\l"
+	.string "here to return to.$"

@@ -523,3 +523,12 @@ script PalletTown_EventScript_DevOfficeScientist {
     release
     end
 }
+
+# Little boy by the south-east pond
+script PalletTown_EventScript_NostalgicBoy {
+    lock
+    faceplayer
+    msgbox(format("The flow of time can be cruel.\pIts speed differs for us all, bringing endless farewells.\pBut there are some things even that relentless flow cannot change, such as the memories of younger days.\pPALLET TOWN has a way of bringing me back to my childhood.\pNo matter where life takes me, I'll always have a small part of me here to return to."))
+    release
+    end
+}
