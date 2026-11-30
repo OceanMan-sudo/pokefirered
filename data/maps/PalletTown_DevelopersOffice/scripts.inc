@@ -74,6 +74,38 @@ PalletTown_DevelopersOffice_EventScript_LittleThings::
 	end
 
 
+PalletTown_DevelopersOffice_EventScript_ClaudePorygon::
+# 54 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	lock
+# 55 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	faceplayer
+# 56 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	setvar VAR_0x8004, SPECIES_PORYGON
+# 57 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	special SetSeenMon
+# 58 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	playmoncry SPECIES_PORYGON, CRY_MODE_NORMAL
+# 59 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_ClaudePorygon_Text_0
+# 60 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	waitmoncry
+# 61 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	release
+	end
+
+
+PalletTown_DevelopersOffice_EventScript_ClaudeIntro::
+# 66 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	lock
+# 67 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	faceplayer
+# 68 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_ClaudeIntro_Text_0
+# 69 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	release
+	end
+
+
 PalletTown_DevelopersOffice_EventScript_Scientist_Text_0:
 # 7 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "Oh, it's you! Glad you stopped by.\p"
@@ -140,3 +172,15 @@ PalletTown_DevelopersOffice_EventScript_LittleThings_Text_0:
 	.string "list!\p"
 	.string "You'll just have to get out there\n"
 	.string "and discover them all for yourself.$"
+
+PalletTown_DevelopersOffice_EventScript_ClaudePorygon_Text_0:
+# 59 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	.string "PORYY!$"
+
+PalletTown_DevelopersOffice_EventScript_ClaudeIntro_Text_0:
+# 68 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	.string "This is CLAUDE, the PORYGON.\p"
+	.string "CLAUDE is an artificial assistant that\n"
+	.string "helped in the developments you'll\l"
+	.string "experience throughout your\l"
+	.string "adventure!$"

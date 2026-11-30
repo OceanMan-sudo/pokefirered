@@ -494,6 +494,18 @@ static const struct SpriteFrameImage sPicTable_Cynthia[] = {
     overworld_frame(gObjectEventPic_Cynthia, 2, 4, 9),
 };
 
+static const struct SpriteFrameImage sPicTable_Porygon[] = {
+    overworld_frame(gObjectEventPic_Porygon, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Porygon, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Porygon, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Porygon, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Porygon, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Porygon, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Porygon, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Porygon, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Porygon, 4, 4, 8),
+};
+
 static const struct SpriteFrameImage sPicTable_Boy[] = {
     overworld_frame(gObjectEventPic_Boy, 2, 4, 0),
     overworld_frame(gObjectEventPic_Boy, 2, 4, 1),
