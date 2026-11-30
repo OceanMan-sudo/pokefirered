@@ -48,3 +48,24 @@ script PalletTown_DevelopersOffice_EventScript_LittleThings {
     release
     end
 }
+
+# CLAUDE the PORYGON: plays its cry and marks PORYGON as seen in the POKéDEX
+script PalletTown_DevelopersOffice_EventScript_ClaudePorygon {
+    lock
+    faceplayer
+    setvar(VAR_0x8004, SPECIES_PORYGON)
+    special(SetSeenMon)
+    playmoncry(SPECIES_PORYGON, CRY_MODE_NORMAL)
+    msgbox("PORYY!")
+    waitmoncry
+    release
+    end
+}
+
+script PalletTown_DevelopersOffice_EventScript_ClaudeIntro {
+    lock
+    faceplayer
+    msgbox(format("This is CLAUDE, the PORYGON.\pCLAUDE is an artificial assistant that helped in the developments you'll experience throughout your adventure!"))
+    release
+    end
+}
