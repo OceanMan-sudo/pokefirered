@@ -39,11 +39,11 @@ PalletTown_NewHome1_1F_EventScript_Lass_Text_0:
 # 20 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
 	.string "KANTO has grown quite a bit in recent\n"
 # 21 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
-	.string "years. You'll find new developments in\l"
+	.string "years. New developments can be seen\l"
 # 22 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
-	.string "many cities around the region just\l"
+	.string "in many cities and routes around the\l"
 # 23 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
-	.string "like here in Pallet Town.$"
+	.string "region, just like here in Pallet Town.$"
 
 PalletTown_NewHome1_1F_Man::
 # 27 "data/maps/PalletTown_NewHome1_1F/scripts.pory"

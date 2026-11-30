@@ -505,7 +505,7 @@ script PalletTown_Poliwrath {
 script PalletTownGirl {
     lock
     faceplayer
- 	 msgbox(format("This expansion didn't just happen overnight. You should've seen the construction! It felt like PALLET TOWN was a sort of testing grounds for the rest of the region's expansion."))
+ 	 msgbox(format("This expansion didn't just happen overnight. You should've seen the construction! It felt like Pallet Town was a testing ground of sorts for the region."))
     release
     end
 }

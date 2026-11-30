@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pallet Town (layout back to 48x20; deciding what to do next) |
+| Current focus | Kanto pass: Pallet Town. Preview shown (not applied): 6 rows taller, a pond in a shaded patch in the south-east, a house below Oak's lab fence. Waiting for the owner's go-ahead |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Pallet Town text fixes (Beauty, old man, retro gamer, berry kid, welcome sign) and the berry kid's flag moved to `FLAG_GOT_CHERI_BERRY_PALLET` (0x4AB). Pallet layout is the 48x20 one (30 November) |
+| Last finished | Pallet Town text: typo fixes, new lines for the Picnicker and New Home 1's woman; the berry kid's flag moved to `FLAG_GOT_CHERI_BERRY_PALLET` (30 November) |
 
 ## Learnset progress
 
