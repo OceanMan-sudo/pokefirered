@@ -324,3 +324,8 @@ script ViridianCity_EventScript_SwordsDanceTutorTalk {
     release
     end
 }
+
+script ViridianCity_EventScript_SchoolSign {
+    msgbox("VIRIDIAN CITY TRAINER SCHOOL", MSGBOX_SIGN)
+    end
+}

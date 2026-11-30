@@ -623,6 +623,12 @@ ViridianCity_EventScript_SwordsDanceTutorTalk_11:
 	end
 
 
+ViridianCity_EventScript_SchoolSign::
+# 329 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SchoolSign_Text_0, MSGBOX_SIGN
+	end
+
+
 ViridianCity_NuzlockeGirl_Text_0:
 # 248 "data/maps/ViridianCity/scripts.pory"
 	.string "The people in that house play\n"
@@ -716,3 +722,7 @@ ViridianCity_EventScript_SwordsDanceTutorTalk_Text_3:
 # 314 "data/maps/ViridianCity/scripts.pory"
 	.string "Which POKéMON wants to learn SWORDS\n"
 	.string "DANCE?$"
+
+ViridianCity_EventScript_SchoolSign_Text_0:
+# 329 "data/maps/ViridianCity/scripts.pory"
+	.string "VIRIDIAN CITY TRAINER SCHOOL$"

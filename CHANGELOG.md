@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 221 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 222 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -127,6 +127,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | New lines for Pallet Town's Picnicker ("…a testing ground of sorts for the region.") and New Home 1's woman ("New developments can be seen in many cities and routes…") | Not yet tested |
 | Pallet Town 6 rows taller (48x26): a surfable pond in the south-east (the light lawn there now ends below the two houses), and a Developer's Office below Oak's lab fence with a mailbox sign and a scientist blocking the door until you have the POKéDEX (`FLAG_SYS_POKEDEX_GET` hides him). Route 21's copy of the Fat Man moved to match | Not yet tested |
 | Developer's Office inside: an office with desks and computers (Celadon Condominiums tiles), where five staff talk about the Fairy type and new type chart, the Repel prompt and reusing items, the Physical/Special split, Sunflora's change, the many smaller adjustments, and enjoying the journey | Not yet tested |
+| Viridian City: a sign on the right of the Trainer school reads VIRIDIAN CITY TRAINER SCHOOL | Not yet tested |
 | Trainer school changes after review: the top-right map is now a second window strip (a symmetrical try with the bookshelf moved was undone); students are level 5, talk about their lesson and ask before battling; the four desk notebooks have one tip each: running (girl's desk), registering items, move POWER/ACCURACY, and holding B to flee (teacher's desk); the Pokémon Center and OPTIONS tips are gone; new TYPE CHART lesson (STEEL no longer resists GHOST or DARK); the gentleman talks about natures and wonders if there's a way to change one | Not yet tested |
 | Fix: LOCKE the NUZLEAF arrived as a Bad Egg (his trainer ID was changed after he was created, which scrambles a Pokémon's data). He is now created with his own ID and given without it being overwritten. Mr. NUZLOCKE's first speech has no dashes, and his CHAMPION line no longer has "…" after KANTO | Tested |
 | Fix: the LOCKE and school-prize flags had taken 0x0B2 and 0x0B3, which the Celadon Macho Brace and Saffron Battle House scripts already use, so the game didn't build. They now use the free 0x0B9 and 0x0BA | Fixed |
