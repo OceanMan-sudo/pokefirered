@@ -153,6 +153,7 @@ Build, open `pokefirered.gba` in an emulator, and check the feature. If you save
 - **Wild encounters:** when the owner asks about encounters, answer for the FireRed tables only. Tables ending in `_FireRed` or `_LeafGreen` apply to that version only. Tables with other names (the three new ones) apply to both. Slot counts are fixed: 12 land, 5 surf, 5 Rock Smash, 10 fishing.
 - **`.pal` files** need Windows (CRLF) line endings. `.gitattributes` handles this.
 - **File names are case-sensitive** on some computers even though Windows ignores it (see BUG-10).
+- **Picking a spare flag:** names like `FLAG_0x0B4` look unused but several are used by the owner's own scripts (Celadon Vitamin House 0x0B2, Saffron and Cerulean Battle Houses 0x0B3/0x0B4, Fuchsia 0x0B5). Search `data/` for the name before taking one, and give it a real name when you do.
 - **Flags and variables** are part of the save file. Adding flags beyond the current end changes the save layout.
 - **Windows and WSL line endings:** many files can show as "modified" without real changes. Check with `git diff --ignore-cr-at-eol --stat` before committing.
 - **Battle animations** must never move the player's Pokémon upward: its sprite is cut off at the bottom and the edge shows. Also finish any shake on a Pokémon before another task moves it, or the two fight over its position.

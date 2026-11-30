@@ -193,15 +193,15 @@
 #define FLAG_GOT_NUZLOCKE_RARE_CANDIES 0x0AF // Viridian House of Nuzlocke
 #define FLAG_GOT_NUZLOCKE_TM10    0x0B0 // Viridian House of Nuzlocke
 #define FLAG_GOT_NUZLOCKE_FOCUS_BAND 0x0B1 // Viridian House of Nuzlocke
-#define FLAG_GOT_NUZLOCKE_LOCKE   0x0B2 // Viridian House of Nuzlocke: LOCKE the NUZLEAF
-#define FLAG_GOT_SCHOOL_PRIZE     0x0B3 // Viridian Trainer school teacher's prize
+#define FLAG_0x0B2               0x0B2 // used: Celadon Vitamin House (Macho Brace)
+#define FLAG_0x0B3               0x0B3 // used: Saffron Battle House
 #define FLAG_0x0B4               0x0B4
 #define FLAG_0x0B5               0x0B5
 #define FLAG_0x0B6               0x0B6
 #define FLAG_0x0B7               0x0B7
 #define FLAG_0x0B8               0x0B8
-#define FLAG_0x0B9               0x0B9
-#define FLAG_0x0BA               0x0BA
+#define FLAG_GOT_NUZLOCKE_LOCKE   0x0B9 // Viridian House of Nuzlocke: LOCKE the NUZLEAF
+#define FLAG_GOT_SCHOOL_PRIZE     0x0BA // Viridian Trainer school teacher's prize
 #define FLAG_0x0BB               0x0BB
 #define FLAG_0x0BC               0x0BC
 #define FLAG_0x0BD               0x0BD
