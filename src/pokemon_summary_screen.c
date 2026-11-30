@@ -358,6 +358,8 @@ extern const u32 gSummaryScreen_ExpBar_Gfx[];
 static const u32 sTextHeaderPalette[] = INCBIN_U32("graphics/summary_screen/text_header.gbapal");
 static const u16 sMonMarkingSpritePalette[] = INCBIN_U16("graphics/summary_screen/marking.gbapal");
 static const u32 sTextMovesPalette[] = INCBIN_U32("graphics/summary_screen/text_moves.gbapal");
+// Physical, special and status icons (16x16 each), coloured for the list menu palette the moves window uses
+static const u8 sSplitIcons_Gfx[] = INCBIN_U8("graphics/summary_screen/split_icons.4bpp");
 static const u16 sMoveSelectionCursorPals[] = INCBIN_U16("graphics/summary_screen/move_selection_cursor.gbapal");
 static const u32 sMoveSelectionCursorTiles_Left[] = INCBIN_U32("graphics/summary_screen/move_selection_cursor_left.4bpp.lz");
 static const u32 sMoveSelectionCursorTiles_Right[] = INCBIN_U32("graphics/summary_screen/move_selection_cursor_right.4bpp.lz");
@@ -2996,6 +2998,14 @@ static void PokeSum_PrintAbilityNameAndDesc(void)
 
 }
 
+// The physical/special/status icon, centred under the move's type icon
+static void PokeSum_DrawMoveSplitIcon(u16 move, u8 y)
+{
+    if (move == MOVE_NONE || move >= MOVES_COUNT)
+        return;
+    BlitBitmapToWindow(sMonSummaryScreen->windowIds[5], sSplitIcons_Gfx + 0x80 * gBattleMoves[move].category, 13, y + 8, 16, 16);
+}
+
 static void PokeSum_DrawMoveTypeIcons(void)
 {
     u8 i;
@@ -3008,10 +3018,14 @@ static void PokeSum_DrawMoveTypeIcons(void)
             continue;
 
         BlitMenuInfoIcon(sMonSummaryScreen->windowIds[5], sMonSummaryScreen->moveTypes[i] + 1, 3, GetMoveNamePrinterYpos(i));
+        PokeSum_DrawMoveSplitIcon(sMonSummaryScreen->moveIds[i], GetMoveNamePrinterYpos(i));
     }
 
     if (sMonSummaryScreen->mode == PSS_MODE_SELECT_MOVE)
+    {
         BlitMenuInfoIcon(sMonSummaryScreen->windowIds[5], sMonSummaryScreen->moveTypes[4] + 1, 3, GetMoveNamePrinterYpos(4));
+        PokeSum_DrawMoveSplitIcon(sMonSummaryScreen->moveIds[4], GetMoveNamePrinterYpos(4));
+    }
 }
 
 static void PokeSum_PrintPageHeaderText(u8 curPageIndex)

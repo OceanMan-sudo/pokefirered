@@ -159,6 +159,7 @@ It works in wild battles, including legendary and ghost battles. It does not app
 ## Quality of life
 
 - **Stats page:** the stat a nature raises is shown in red, the one it lowers in blue.
+- **Moves page:** each move shows a physical, special or status icon under its type.
 - **Battle pace:** the pause after each battle message is half as long (32 frames instead of 64 for most). HP and EXP bars and animations are unchanged.
 - **Move menu:** START switches the box beside the moves between type and PP, and power and accuracy.
 - **Low HP warning** beeps three times, then stops.

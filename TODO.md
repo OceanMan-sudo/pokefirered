@@ -390,6 +390,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Summary moves page: a physical (orange), special (blue) or status (grey) icon under each move's type icon, including the new move when learning one
 - [ ] Stats page: the stat the nature raises is red, the one it lowers is blue; neutral natures stay black (first try showed green and purple, fixed 29 November)
 - [ ] Options: TEXT SPEED has a fourth choice, INSTANT: messages appear all at once and still wait for A at each pause. Battle messages too
 - [ ] Battles: the pause after each message is about half as long (HP and EXP bars and move animations unchanged)
@@ -532,6 +533,8 @@ Removed on 27 November 2026: the Pallet Town Giovanni and chef, the nine warp do
 | **Debug menu** (hold B, press SELECT) | See below | Claude, at your request |
 
 ### Removing the debug menu
+
+> **Warning:** keep the 16-bit slot in `PokemonSubstruct0` that holds `debugAbility` and `natureOverride`. Only `debugAbility` goes (becomes spare bits); deleting the whole slot breaks the nature changer and shifts saved Pokémon data.
 
 Before version 1 is finished. To only switch it off, set `DEBUG_MENU` to `FALSE` in `include/config.h` (the button combination stops working). To remove it completely:
 
