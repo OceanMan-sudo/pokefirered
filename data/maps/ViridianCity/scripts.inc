@@ -640,8 +640,10 @@ ViridianCity_OldRod_Text_0:
 # 257 "data/maps/ViridianCity/scripts.pory"
 	.string "The OLD ROD usually nets you\n"
 	.string "GOLDEEN or REMORAID.\p"
-	.string "But certain areas will have different\n"
-	.string "POKéMON.\p"
+	.string "But the ponds around here are a\n"
+	.string "little different. I've hooked a few\l"
+	.string "POLIWAG in VIRIDIAN CITY and\l"
+	.string "PALLET TOWN!\p"
 	.string "You never know what you'll find!$"
 
 ViridianCity_OldRod_Text_1:

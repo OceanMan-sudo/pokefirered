@@ -38,6 +38,7 @@
 | Four Island Icefall Cave Entrance | Good Rod | 5–15 | 60% |
 | Four Island Icefall Cave Entrance | Super Rod | 15–25 | 40% |
 | Fuchsia City | Good Rod | 5–15 | 20% |
+| Pallet Town | Old Rod | 5–10 | 70% |
 | Route 12 | Grass | 24 | 20% |
 | Route 22 | Good Rod | 5–15 | 60% |
 | Route 22 | Super Rod | 15–25 | 40% |
@@ -57,6 +58,7 @@
 | Two Island Cape Brink | Good Rod | 5–15 | 60% |
 | Two Island Cape Brink | Super Rod | 15–25 | 40% |
 | Viridian City | Good Rod | 5–15 | 60% |
+| Viridian City | Old Rod | 5 | 70% |
 | Viridian City | Super Rod | 15–25 | 40% |
 
 ## Level-up moves

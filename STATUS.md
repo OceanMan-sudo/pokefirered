@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pewter City fixes done (to test); open: BERRY prices and POLIWAG on the OLD ROD (see its row in [TODO.md](TODO.md)) |
+| Current focus | Kanto pass: Pewter City fixes, BERRY prices and OLD ROD POLIWAG done (to test). Next: Route 3 |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- BERRY prices (all 20 now) and the OLD ROD POLIWAG plan with new fisherman lines (see the Pewter City row in [TODO.md](TODO.md)).
+- Celadon BERRY HOUSE: the ENIGMA fan still talks about buying ENIGMA BERRIES there, which it no longer sells. New line needed.
 
 ## Needs in-game testing
 
@@ -34,7 +34,7 @@ Nothing right now.
 - Rebuilt level-up lists: Generation 3 is now done, so they are ready to test.
 - Passed 29 November: Lightning Rod, the Route 25 reward, stat round 1 and Noctowl.
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
-- New 30 November: Pewter City fixes (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
+- New 30 November: Pewter City fixes, BERRY prices, OLD ROD POLIWAG (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 

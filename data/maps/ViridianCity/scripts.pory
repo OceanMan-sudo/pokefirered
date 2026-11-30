@@ -254,7 +254,7 @@ script ViridianCity_OldRod {
     lock
     faceplayer
     if (flag(FLAG_GOT_OLD_ROD)) {
-        msgbox(format("The OLD ROD usually nets you GOLDEEN or REMORAID.\pBut certain areas will have different POKéMON.\pYou never know what you'll find!"))
+        msgbox(format("The OLD ROD usually nets you GOLDEEN or REMORAID.\pBut the ponds around here are a little different. I've hooked a few POLIWAG in VIRIDIAN CITY and PALLET TOWN!\pYou never know what you'll find!"))
         release
         end
     }
