@@ -150,3 +150,44 @@ SaffronCity_Dojo_EventScript_DefeatedMasterKoichi::
 	setvar VAR_MAP_SCENE_SAFFRON_CITY_DOJO, 1
 	release
 	end
+
+@ Route reward: teaches Focus Blast once every trainer on this map is beaten
+SaffronCity_Dojo_EventScript_RewardTutor::
+	lock
+	faceplayer
+	goto_if_set FLAG_DOJO_REWARD_FOCUS_BLAST, SaffronCity_Dojo_EventScript_RewardTutorDone
+	specialvar VAR_RESULT, CountUnbeatenTrainersOnMap
+	goto_if_eq VAR_RESULT, 1, SaffronCity_Dojo_EventScript_RewardTutorOneLeft
+	goto_if_ne VAR_RESULT, 0, SaffronCity_Dojo_EventScript_RewardTutorSomeLeft
+	msgbox SaffronCity_Dojo_Text_RewardTutorBeatEveryone, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SaffronCity_Dojo_EventScript_RewardTutorDeclined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, SaffronCity_Dojo_EventScript_RewardTutorDeclined
+	msgbox SaffronCity_Dojo_Text_RewardTutorWhichMon
+	setvar VAR_0x8005, MOVETUTOR_FOCUS_BLAST
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, SaffronCity_Dojo_EventScript_RewardTutorDeclined
+	setflag FLAG_DOJO_REWARD_FOCUS_BLAST
+	goto SaffronCity_Dojo_EventScript_RewardTutorDone
+	end
+
+SaffronCity_Dojo_EventScript_RewardTutorSomeLeft::
+	buffernumberstring STR_VAR_1, VAR_RESULT
+	msgbox SaffronCity_Dojo_Text_RewardTutorSomeLeft
+	release
+	end
+
+SaffronCity_Dojo_EventScript_RewardTutorOneLeft::
+	msgbox SaffronCity_Dojo_Text_RewardTutorOneLeft
+	release
+	end
+
+SaffronCity_Dojo_EventScript_RewardTutorDeclined::
+	msgbox SaffronCity_Dojo_Text_RewardTutorDeclined
+	release
+	end
+
+SaffronCity_Dojo_EventScript_RewardTutorDone::
+	msgbox SaffronCity_Dojo_Text_RewardTutorDone
+	release
+	end

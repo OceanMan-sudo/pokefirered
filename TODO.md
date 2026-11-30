@@ -43,7 +43,7 @@ None blocking right now.
   - New before the post-game: Focus Blast, Shadow Claw, Tailwind, Seed Bomb, Icy Wind. Icy Wind is the first **route reward**: an NPC teaches it once every trainer on Route 25 is beaten (built 29 November, not yet tested). Route rewards (a TM, a rare Pokémon or a tutor move for clearing a route) are the owner's idea; Route 25 is the test.
   - Post-game: one house with an all-moves tutor (reusable, price to discuss), the egg move tutor, the move relearner and a move deleter. Post-game-only moves: Wild Charge, Energy Ball, Heat Wave, Earth Power, Draco Meteor, Dragon Pulse; the 7 spare slots (of 32) are chosen then (candidates Iron Head, Flash Cannon, Poison Jab, Superpower, Drain Punch, Play Rough, Knock Off). Discuss in Part 8.
   - Compatibility: any Pokémon that can learn the move in a main-series game (same rule and source as TMs). Draco Meteor: 14 Pokémon. Counts: Focus Blast 84, Shadow Claw 62, Tailwind 62, Seed Bomb 73, Icy Wind 165, Wild Charge 47, Energy Ball 76, Heat Wave 58, Earth Power 82, Dragon Pulse 43.
-  - Still to place: Focus Blast, Shadow Claw, Seed Bomb (ideas: Fighting Dojo, Lavender Tower, Celadon).
+  - Placed 29 November as route rewards: Shadow Claw (Route 8 Channeler, with Pokémon Tower flavour), Seed Bomb (Route 13 Beauty), Focus Blast (Black Belt in the Fighting Dojo, after beating everyone inside). Tutor slots used: 22 of 32. Still waiting for the Kanto pass: Tailwind, plus moving Body Slam and Swords Dance.
 - **Who gets the newest abilities.** Sap Sipper: Girafarig, from 28 November.
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges. Taking on Koga before Erika means a cap of 34 against a team of up to level 43 (until this is settled, the cap can be switched off in Options).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
@@ -388,6 +388,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Route rewards on Route 8 (Channeler near the Lavender end, Shadow Claw), Route 13 (Beauty at the east end, Seed Bomb) and the Saffron Fighting Dojo (Black Belt by the door, Focus Blast, counts the Master too): same steps as Route 25. Also check that none of them blocks a path or a trainer's line of sight
+- [ ] Pikachu line: some wild Pikachu have Lightning Rod
 - [x] Route 25 reward (Icy Wind): the Cooltrainer at the west end of Route 25 says how many trainers are left ("just one" when one is left). After all 9 are beaten he teaches Icy Wind once, to a Pokémon that can learn it (Squirtle, Lapras, Seel, etc.). Talking again after that gives a closing line. Debug menu trainer battles do not count, since they restore the trainer's flag
 - [x] Lightning Rod: Thunderbolt and Thunder Wave on a Lightning Rod Pokémon do nothing and raise its Sp. Atk ("…'s LIGHTNINGROD raised its SP. ATK!"); at +6 they just fail; in a double battle it still draws the partner's Electric moves
 - [ ] Sceptile can have Lightning Rod, Blaziken Speed Boost, Swampert Damp (the earlier stages keep one ability)

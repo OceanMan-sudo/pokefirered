@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Move tutors: plan decided (see [TODO.md](TODO.md)); most of it happens during the Kanto pass and post-game. Route 25 reward is the first piece |
-| Next step | Homes for Focus Blast, Shadow Claw and Seed Bomb; then the post-game tutor slots; then the Pokémon reference file. The NPC reworks (Body Slam, Swords Dance, Tailwind) wait for the Kanto pass |
-| Last finished | Route 25 reward NPC teaching Icy Wind, the first route reward (29 November). Stat round 1 and Generation 3 lists the same day |
+| Next step | Owner tests the three new route rewards and Pikachu's Lightning Rod. Then the post-game tutor slots, then the Pokémon reference file. The NPC reworks (Body Slam, Swords Dance, Tailwind) wait for the Kanto pass |
+| Last finished | Route rewards on Route 8 (Shadow Claw), Route 13 (Seed Bomb) and the Fighting Dojo (Focus Blast); Pikachu line can have Lightning Rod (29 November) |
 
 ## Learnset progress
 
@@ -34,6 +34,7 @@ Nothing right now.
 - The 28 November checks passed (TMs, egg moves, starters, evolution moves, Pallet Town, quick escape, Misty, Lance, Sabrina).
 - Rebuilt level-up lists: Generation 3 is now done, so they are ready to test.
 - Passed 29 November: Lightning Rod, the Route 25 reward, stat round 1 and Noctowl.
+- New: route rewards on Route 8, Route 13 and the Fighting Dojo; Pikachu's Lightning Rod.
 - Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 

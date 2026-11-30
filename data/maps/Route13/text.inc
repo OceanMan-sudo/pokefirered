@@ -126,3 +126,34 @@ Route13_Text_RouteSign::
     .string "ROUTE 13\n"
     .string "North to SILENCE BRIDGE$"
 
+
+Route13_Text_RewardTutorSomeLeft::
+    .string "Ooh, a trainer! Beat everyone on\n"
+    .string "this route, and I'll teach one of\l"
+    .string "your POKéMON a lovely move!\p"
+    .string "There are still {STR_VAR_1} trainers\n"
+    .string "left to beat.$"
+
+Route13_Text_RewardTutorOneLeft::
+    .string "Just one trainer left on this\n"
+    .string "route! You can do it!$"
+
+Route13_Text_RewardTutorBeatEveryone::
+    .string "You beat every trainer on this\n"
+    .string "route! How wonderful!\p"
+    .string "As promised, I'll teach one of your\n"
+    .string "POKéMON SEED BOMB.\p"
+    .string "It pelts the foe with hard seeds.\n"
+    .string "Want to learn it?$"
+
+Route13_Text_RewardTutorWhichMon::
+    .string "Which POKéMON should learn\n"
+    .string "SEED BOMB?$"
+
+Route13_Text_RewardTutorDeclined::
+    .string "Oh, that's a shame. Come back if\n"
+    .string "you change your mind!$"
+
+Route13_Text_RewardTutorDone::
+    .string "Isn't SEED BOMB a lovely move?\n"
+    .string "Use it well!$"

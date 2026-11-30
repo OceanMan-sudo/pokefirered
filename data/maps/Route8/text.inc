@@ -160,3 +160,36 @@ Route8_Text_JarenDefeat::
 Route8_Text_JarenPostBattle::
     .string "Don't think you're all special and\n"
     .string "all just because of this.$"
+
+Route8_Text_RewardTutorSomeLeft::
+    .string "The spirits in POKéMON TOWER\n"
+    .string "are restless these days…\p"
+    .string "Show me your strength. Beat every\n"
+    .string "trainer on this road, and I'll\l"
+    .string "teach your POKéMON SHADOW CLAW.\p"
+    .string "{STR_VAR_1} trainers are still\n"
+    .string "waiting for you.$"
+
+Route8_Text_RewardTutorOneLeft::
+    .string "One trainer left on this road…\n"
+    .string "The spirits are watching.$"
+
+Route8_Text_RewardTutorBeatEveryone::
+    .string "You beat everyone on this road…\n"
+    .string "The spirits approve.\p"
+    .string "Ghosts fear a claw made of shadow.\n"
+    .string "SHADOW CLAW will serve you well in\l"
+    .string "POKéMON TOWER.\p"
+    .string "Shall I teach it?$"
+
+Route8_Text_RewardTutorWhichMon::
+    .string "Which POKéMON should learn\n"
+    .string "SHADOW CLAW?$"
+
+Route8_Text_RewardTutorDeclined::
+    .string "Very well… The spirits are\n"
+    .string "patient.$"
+
+Route8_Text_RewardTutorDone::
+    .string "Be careful in POKéMON TOWER.\n"
+    .string "Not every ghost is friendly…$"
