@@ -135,7 +135,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Pewter City grass: POLIWAG removed; its 15% spread over the others: RATTATA 34%, HOOTHOOT 24%, SUNKERN 22%, VULPIX 20% (levels unchanged, 3–6) | Tested |
 | BERRY prices (were all 20): CHERI, CHESTO, PECHA, RAWST, ASPEAR, PERSIM 200; ORAN 150; LEPPA 500; FIGY, WIKI, MAGO, AGUAV, IAPAPA 300; SITRUS 500; LUM 800 (berries no shop sells stay at 20 for now). ENIGMA BERRY removed from the Celadon BERRY HOUSE | Tested |
 | OLD ROD in Viridian City and Pallet Town (FireRed): POLIWAG 70%, GOLDEEN 30% (REMORAID stays everywhere else); the Viridian fisherman now mentions POLIWAG in VIRIDIAN CITY and PALLET TOWN | Tested |
-| Pewter City grass 1 level higher (2 was too much): RATTATA 4–5, HOOTHOOT 5, SUNKERN 4–6, VULPIX 5–7 | Not yet tested |
+| Pewter City grass 3 levels higher than before (owner asked for one more level after testing +2): RATTATA 6–7, HOOTHOOT 7, SUNKERN 6–8, VULPIX 7–9 | Not yet tested |
 | All three BERRY HOUSES (Pewter, Vermilion, Celadon): the door mat now has the row beneath it that other buildings have (Pewter and Vermilion are one row taller), so it no longer looks cut off | Tested |
 | Celadon BERRY HOUSE: the ENIGMA fan now says the ENIGMA BERRIES are sold out | Tested |
 | Developer's Office inside: an office with desks and computers (Celadon Condominiums tiles), where five staff talk about the Fairy type and new type chart, the Repel prompt and reusing items, the Physical/Special split, Sunflora's change, the many smaller adjustments, and enjoying the journey | Not yet tested |

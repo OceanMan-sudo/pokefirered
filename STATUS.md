@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pewter City done and tested except the grass levels (now 1 higher). Next: Route 3 |
+| Current focus | Kanto pass: Pewter City done and tested except the grass levels (now 3 higher). Next: Route 3 |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 
