@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Setting goals for the Kanto pass (feel like FireRed, spiced up). Owner asked what graphics work is possible (answered 29 November) |
+| Current focus | Kanto pass: Pallet Town. Map made 10 rows taller (48x30) so the owner can add houses and people in the south in Porymap |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Cynthia test finished: walking sprite kept (`OBJ_EVENT_GFX_CYNTHIA`, maybe for a legend event); test NPC and trainer battle removed (29 November) |
+| Last finished | Pallet Town expanded south (rows 17–26 are new open grass; the Fat Man and the berry kid moved down with the bottom edge). Cynthia's walking sprite kept, her test NPC and battle removed (29 November) |
 
 ## Learnset progress
 
