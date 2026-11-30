@@ -370,7 +370,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
 
 ### Move tutors and relearner
 - **Move relearner**, free: Fuchsia City House 3 and the new Cerulean City house. It can offer up to 25 level-up moves per Pokémon.
-- **Helpful NPCs** (test copies in Pallet Town, north of the lab; real homes chosen during the Kanto pass):
+- **Helpful NPCs** (tested; the Pallet Town test copies were removed on 29 November, and their real homes are chosen during the Kanto pass):
   - Ability changer: switches a Pokémon to its other ability.
   - Nature changer: asks which stat to raise and which to lower (the same stat twice gives a neutral nature). Only the nature changes; gender, shininess and ability stay.
   - Egg move tutor: teaches the egg moves of the Pokémon's first stage, through the relearner's menu.

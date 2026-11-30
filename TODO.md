@@ -74,7 +74,7 @@ Checked items are fixed in the code. Test them using the list under [Waiting to 
 - [x] Remove the cycling music
 - [x] Pewter City aide gives Mom's starter gift
 - [x] Nature colours on the stats page, Instant text speed, shorter battle message pauses, START in the move menu shows power and accuracy, low-HP warning beeps three times, saving skips the overwrite question, holding B speeds up Pokémon Center healing (29 November)
-- [x] Ability changer, nature changer and egg move tutor NPCs (29 November). **Test copies stand in Pallet Town**; choose their real homes during the Kanto pass (the egg move tutor and nature changer could join the post-game house)
+- [x] Ability changer, nature changer and egg move tutor NPCs (29 November). Tested, and the Pallet Town test copies are removed; **choose their real homes during the Kanto pass** (any NPC can use `EventScript_AbilityChanger`, `EventScript_NatureChanger` or `EventScript_EggMoveTutor`) (the egg move tutor and nature changer could join the post-game house)
 
 Checked items are in the code. Test them using the list under [Waiting to be tested](#waiting-to-be-tested).
 
@@ -391,17 +391,17 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 
 ## Waiting to be tested
 - [x] L button: in the Bag's Key Items, REGISTER asks SELECT or L BUTTON; an item on L shows "L" in the list and is used by pressing L in the field (with nothing on L you get the "can be registered" message). DESELECT clears it. Registering an item to one button takes it off the other. The Bicycle swap keeps working
-- [ ] R button: toggles auto run with no sound (sounds removed 29 November)
+- [x] R button: toggles auto run with no sound (sounds removed 29 November)
 - [x] Options: BUTTON MODE shows NORMAL or L=A; no HELP menu appears anywhere on L or R; in NORMAL, L/R still flip summary pages and PC boxes; with L=A, L works as A and not as the L item
 - [x] Items: use a Potion from the Bag and the party screen stays; use more, on others too; "won't have any effect" also stays; B returns to the Bag; using the last one says "That was your last POTION." Try Rare Candy (with a move learned and with an evolution), a vitamin, an Ether. TMs and evolution stones behave as before
-- [ ] Summary moves page: select a move and its physical (orange), special (blue) or status (grey) icon shows to the right of power and accuracy (moved there 29 November)
+- [x] Summary moves page: select a move and its physical (orange), special (blue) or status (grey) icon shows to the right of power and accuracy (moved there 29 November)
 - [x] Stats page: the stat the nature raises is red, the one it lowers is blue; neutral natures stay black (first try showed green and purple, fixed 29 November)
 - [x] Options: TEXT SPEED has a fourth choice, INSTANT: messages appear all at once and still wait for A at each pause. Battle messages too
 - [x] Battles: the pause after each message is about half as long (HP and EXP bars and move animations unchanged)
 - [x] Move menu: START switches the right-hand box to POWER/… and accuracy (…%), and back. "---" for moves without a set power or that never miss. SELECT still swaps moves
 - [x] Low HP: the warning plays three beeps and stops (it starts again for the next Pokémon that drops low)
 - [x] Saving: YES saves straight away, with no "already a saved file" question. Saving over a different game's file still asks
-- [ ] Pokémon Center: hold B and talk to the nurse: no talk or YES/NO, she heals your Pokémon with the normal jingle and bows. Talking normally works as before
+- [x] Pokémon Center: hold B and talk to the nurse: no talk or YES/NO, she heals your Pokémon with the normal jingle and bows. Talking normally works as before
 - [x] Pallet Town test NPCs (row of three, north of the lab): the Scientist switches a Pokémon to its other ability (says so if there is only one); the woman changes nature by asking which stat to raise and which to lower (stats and the summary change; gender and shininess don't); the old woman teaches egg moves of the Pokémon's first stage through the relearner menu. All refuse Eggs
 - [x] Route rewards on Route 8 (Channeler near the Lavender end, Shadow Claw), Route 13 (Beauty at the east end, Seed Bomb) and the Saffron Fighting Dojo (Black Belt by the door, Focus Blast, counts the Master too): same steps as Route 25. Also check that none of them blocks a path or a trainer's line of sight
 - [x] Pikachu line: some wild Pikachu have Lightning Rod
