@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pallet Town. Owner added a blue house (west), a path, an orange house and flower beds (south); Claude tidied the tiles. Neither new house has a door that leads anywhere yet (asked whether they need insides) |
+| Current focus | Kanto pass: Pallet Town (layout back to 48x20; deciding what to do next) |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Pallet Town south tidy-up: blue house roof hole fixed, shaded grass around the blue house and both flower beds, Route 21's copy of the Fat Man moved to match (30 November) |
+| Last finished | Pallet Town put back to its earlier 48x20 layout: the south expansion and the edits in it were undone at the owner's request (30 November) |
 
 ## Learnset progress
 
@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- Pallet Town's two new houses (blue at the west, orange at the south-east): enterable with insides, or just scenery? What should they be?
+Nothing right now.
 
 ## Suggested and not yet answered
 
