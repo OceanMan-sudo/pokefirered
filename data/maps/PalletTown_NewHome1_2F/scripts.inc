@@ -28,8 +28,13 @@ RetroGamerSister::
 
 RetroGamer_Text_0:
 # 5 "data/maps/PalletTown_NewHome1_2F/scripts.pory"
-	.string "Modern games are loaded with\nbugs and microtransactions.\pThat's why I prefer retro gaming!$"
+	.string "Modern games are loaded with bugs\n"
+	.string "and microtransactions.\p"
+	.string "That's why I prefer retro gaming!$"
 
 RetroGamerSister_Text_0:
 # 13 "data/maps/PalletTown_NewHome1_2F/scripts.pory"
-	.string "My brother only plays old and boring\nNintendo games.\pEveryone knows that gaming on\nthe PC is the best!$"
+	.string "My brother only plays old and boring\n"
+	.string "Nintendo games.\p"
+	.string "Everyone knows that gaming on the PC\n"
+	.string "is the best!$"

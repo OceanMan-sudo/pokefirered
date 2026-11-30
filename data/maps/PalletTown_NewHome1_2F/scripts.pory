@@ -2,7 +2,7 @@ mapscripts PalletTown_NewHome1_2F_MapScripts {}
 script RetroGamer {
 	lock
 	faceplayer
-	msgbox("Modern games are loaded with\nbugs and microtransactions.\pThat's why I prefer retro gaming!")
+	msgbox(format("Modern games are loaded with bugs and microtransactions.\pThat's why I prefer retro gaming!"))
 	release
 	end
 }
@@ -10,7 +10,7 @@ script RetroGamer {
 script RetroGamerSister {
 	lock
 	faceplayer
-	msgbox("My brother only plays old and boring\nNintendo games.\pEveryone knows that gaming on\nthe PC is the best!")
+	msgbox(format("My brother only plays old and boring Nintendo games.\pEveryone knows that gaming on the PC is the best!"))
 	release
 	end
 }

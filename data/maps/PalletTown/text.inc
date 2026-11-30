@@ -16,13 +16,11 @@ PalletTown_Text_RaisingMonsToo::
     .string "protect me.$"
 
 PalletTown_Text_CanStoreItemsAndMonsInPC::
-    .string "Technology is\nincredible!\p"
-    .string "Now you can actually\n"
-    .string "go into the ROM's data and\l"
-    .string "modify it yourself.\p"
-    .string "This allows you to create\n"
-    .string "a new and unique\l"
-    .string "POKÉMON experience!$"
+    .string "Technology is incredible!\p"
+    .string "Now you can actually go into the\n"
+    .string "ROM's data and modify it yourself.\p"
+    .string "This allows you to create a new and\n"
+    .string "unique POKéMON experience!$"
 
 
 PalletTown_Text_OakPokemonResearchLab::

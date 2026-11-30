@@ -468,7 +468,7 @@ if(!flag(FLAG_GOT_CHERI_BERRY_PALLET))
 {
   # lock
     faceplayer
-    msgbox(format("Have you heard? There are PICHU\nall over Route 1 now!\pYou better take this just in case."))
+    msgbox(format("Have you heard? There are PICHU all over ROUTE 1 now!\pYou better take this just in case."))
     giveitem(ITEM_CHERI_BERRY)
 	setflag(FLAG_GOT_CHERI_BERRY_PALLET)
 	release
@@ -478,7 +478,7 @@ else
 {
   # lock
     faceplayer
-    msgbox (format("Watch out for PICHU's\nelectricity!"))
+    msgbox(format("Watch out for PICHU's electricity!"))
 	release
 	end
 	}
@@ -487,7 +487,7 @@ else
 script PalletTown_BeautyWithPoliwrath {
     lock
     faceplayer
-    msgbox("You'll find KANTO looks a bit\ndifferent now.\pMy POKéMON seem to enjoy the\nchanges.\pPOLIWRATH loves playing in the\npuddles!")
+    msgbox(format("You'll find KANTO looks a bit different now.\pMy POKéMON seem to enjoy the changes.\pPOLIWRATH loves playing in the puddles!"))
     release
     end
 }
@@ -505,7 +505,7 @@ script PalletTown_Poliwrath {
 script PalletTownGirl {
     lock
     faceplayer
- 	 msgbox(format("This expansion didn't just happen overnight. You should've seen the construction! It felt like Pallet Town was a testing ground of sorts for the region."))
+ 	 msgbox(format("This expansion didn't just happen overnight. You should've seen the construction! It felt like PALLET TOWN was a testing ground of sorts for the region."))
     release
     end
 }

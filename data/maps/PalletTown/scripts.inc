@@ -1007,18 +1007,22 @@ PalletTown_EventScript_HelloSign_Text_0:
 
 PalletTown_CheriBerryKid_Text_0:
 # 471 "data/maps/PalletTown/scripts.pory"
-	.string "Have you heard? There are PICHU\n"
-	.string "all over Route 1 now!\p"
+	.string "Have you heard? There are PICHU all\n"
+	.string "over ROUTE 1 now!\p"
 	.string "You better take this just in case.$"
 
 PalletTown_CheriBerryKid_Text_1:
 # 481 "data/maps/PalletTown/scripts.pory"
-	.string "Watch out for PICHU's\n"
-	.string "electricity!$"
+	.string "Watch out for PICHU's electricity!$"
 
 PalletTown_BeautyWithPoliwrath_Text_0:
 # 490 "data/maps/PalletTown/scripts.pory"
-	.string "You'll find KANTO looks a bit\ndifferent now.\pMy POKéMON seem to enjoy the\nchanges.\pPOLIWRATH loves playing in the\npuddles!$"
+	.string "You'll find KANTO looks a bit\n"
+	.string "different now.\p"
+	.string "My POKéMON seem to enjoy the\n"
+	.string "changes.\p"
+	.string "POLIWRATH loves playing in the\n"
+	.string "puddles!$"
 
 PalletTown_Poliwrath_Text_0:
 # 500 "data/maps/PalletTown/scripts.pory"
@@ -1028,8 +1032,8 @@ PalletTownGirl_Text_0:
 # 508 "data/maps/PalletTown/scripts.pory"
 	.string "This expansion didn't just happen\n"
 	.string "overnight. You should've seen the\l"
-	.string "construction! It felt like Pallet\l"
-	.string "Town was a testing ground of sorts\l"
+	.string "construction! It felt like PALLET\l"
+	.string "TOWN was a testing ground of sorts\l"
 	.string "for the region.$"
 
 PalletTown_EventScript_DevOfficeSign_Text_0:

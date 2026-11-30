@@ -1,32 +1,17 @@
-raw `
-PalletTown_NewHome1_1F_MapScripts::
-	.byte 0
+mapscripts PalletTown_NewHome1_1F_MapScripts {}
 
-
-PalletTown_NewHome1_1F_EventScript_Lass::
-# 4 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
+script PalletTown_NewHome1_1F_EventScript_Lass {
 	lock
-# 5 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
 	faceplayer
-# 6 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
-	msgbox PalletTown_NewHome1_1F_EventScript_Lass_Text_0
-# 7 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
+	msgbox(format("KANTO has grown quite a bit in recent years. New developments can be seen in many cities and routes around the region, just like here in PALLET TOWN."))
 	release
 	end
-
-
-PalletTown_NewHome1_1F_EventScript_Lass_Text_0:
-# 6 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
-	.string "KANTO has grown quite a bit in recent\n"
-	.string "years. New developments can be seen\l"
-	.string "in many cities and routes around the\l"
-	.string "region, just like here in Pallet Town.$"
-`
+}
 
 script PalletTown_NewHome1_1F_Man {
 	lock
 	faceplayer
-	msgbox("POKéMON from the JOHTO region have\nbeen seen all throughout KANTO.\pYou might even find some in the\nRoutes up ahead.")
+	msgbox(format("POKéMON from the JOHTO region have been seen all throughout KANTO.\pYou might even find some on the routes up ahead."))
 	release
 	end
 }
