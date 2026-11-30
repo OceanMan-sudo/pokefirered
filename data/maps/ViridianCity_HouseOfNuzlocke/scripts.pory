@@ -44,11 +44,11 @@ script MrNuzlocke {
     faceplayer
     # First visit: TM10 whatever the answer
     if (!flag(FLAG_GOT_NUZLOCKE_TM10)) {
-        msgbox(format("MR. NUZLOCKE: Ah, a new face! Welcome to the world of Nuzlocke! There's a certain magic in it you see... Each encounter, each battle, each victory, every fainted POKéMON - it all has weight, consequence! It's not just a challenge, it's a journey of bonding, loss, and triumph. Why, in a Nuzlocke, every POKéMON you catch is a friend you cherish - until fate decides to take them away... But that's the beauty in it! The uncertainty, the bittersweetness. It makes every victory all the more special! So, are you ready to embrace the adventure with no regrets?"), MSGBOX_YESNO)
+        msgbox(format("MR. NUZLOCKE: Ah, a new face! Welcome to the world of Nuzlocke! There's a certain magic in it you see... Each encounter, each battle, each victory, every fainted POKéMON. It all has weight and consequence! It's not just a challenge, it's a journey of bonding, loss, and triumph. Why, in a Nuzlocke, every POKéMON you catch is a friend you cherish, until fate decides to take them away... But that's the beauty in it! The uncertainty, the bittersweetness. It makes every victory all the more special! So, are you ready to embrace the adventure with no regrets?"), MSGBOX_YESNO)
         if (var(VAR_RESULT) == YES) {
-            msgbox(format("Excellent! I knew you'd understand. The thrill of a true Nuzlocke adventurer runs deep in you! To honor your commitment to the journey, take this - a token of the HOUSE OF NUZLOCKE."))
+            msgbox(format("Excellent! I knew you'd understand. The thrill of a true Nuzlocke adventurer runs deep in you! To honor your commitment to the journey, take this token of the HOUSE OF NUZLOCKE."))
             giveitem(ITEM_TM10, 1)
-            msgbox(format("Remember, it's not the strength of the move that matters most - it's the bond with the POKéMON who wields it! Now, go forth! Your Nuzlocke adventure awaits!"))
+            msgbox(format("Remember, it's not the strength of the move that matters most. It's the bond with the POKéMON who wields it! Now, go forth! Your Nuzlocke adventure awaits!"))
         } else {
             msgbox(format("Oh, I see... Perhaps the Nuzlocke journey isn't for everyone. But that's alright! Take this anyways."))
             giveitem(ITEM_TM10, 1)
@@ -63,7 +63,7 @@ script MrNuzlocke {
         setflag(FLAG_GOT_NUZLOCKE_FOCUS_BAND)
     # CHAMPION: LOCKE the NUZLEAF
     } elif (flag(FLAG_SYS_GAME_CLEAR) && !flag(FLAG_GOT_NUZLOCKE_LOCKE)) {
-        msgbox(format("MR. NUZLOCKE: The CHAMPION of KANTO... in my humble house!\pI knew it the moment you walked through that door. This was all happening for a reason!\pEvery run needs a hero, and every hero carries the memory of those who fell along the way.\pRemember those that got you to the top of the INDIGO LEAGUE.\pNow, to mark this momentous accomplishment, allow me to present you with a companion forged in the spirit of Nuzlocke.\pThe NUZLEAF known as LOCKE!"))
+        msgbox(format("MR. NUZLOCKE: The CHAMPION of KANTO in my humble house!\pI knew it the moment you walked through that door. This was all happening for a reason!\pEvery run needs a hero, and every hero carries the memory of those who fell along the way.\pRemember those that got you to the top of the INDIGO LEAGUE.\pNow, to mark this momentous accomplishment, allow me to present you with a companion forged in the spirit of Nuzlocke.\pThe NUZLEAF known as LOCKE!"))
         setvar(VAR_TEMP_1, SPECIES_NUZLEAF)
         special(GiveLockeTheNuzleaf)
         if (var(VAR_RESULT) == MON_CANT_GIVE) {

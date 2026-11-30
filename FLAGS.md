@@ -1,0 +1,33 @@
+# FLAGS.md — save flags this hack uses
+
+A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
+
+Free and checked (30 November 2026): `FLAG_UNUSED_0x4AC` to `0x4AF`, `FLAG_0x0B6`, `FLAG_0x0BB` to `0x0BF`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+
+## Added during the Claude-assisted work
+
+| Number | Name | Used by |
+|---|---|---|
+| 0x0B9 | `FLAG_GOT_NUZLOCKE_LOCKE` | Mr. NUZLOCKE gave LOCKE the NUZLEAF (Viridian, House of Nuzlocke) |
+| 0x0BA | `FLAG_GOT_SCHOOL_PRIZE` | Viridian Trainer school teacher gave the QUICK CLAW |
+| 0x4A7 | `FLAG_ROUTE25_REWARD_ICY_WIND` | Route 25 reward tutor |
+| 0x4A8 | `FLAG_ROUTE8_REWARD_SHADOW_CLAW` | Route 8 reward tutor |
+| 0x4A9 | `FLAG_ROUTE13_REWARD_SEED_BOMB` | Route 13 reward tutor |
+| 0x4AA | `FLAG_DOJO_REWARD_FOCUS_BLAST` | Saffron Fighting Dojo reward tutor |
+| 0x4AB | `FLAG_GOT_CHERI_BERRY_PALLET` | Pallet Town berry kid (it used `FLAG_0x900`, the save's last flag, before) |
+
+## The owner's own flags
+
+| Number | Name | Used by |
+|---|---|---|
+| 0x0AF | `FLAG_GOT_NUZLOCKE_RARE_CANDIES` (renamed from `FLAG_0x0AF`) | Rare Candy man, House of Nuzlocke |
+| 0x0B0 | `FLAG_GOT_NUZLOCKE_TM10` (renamed from `FLAG_0x0B0`) | Mr. NUZLOCKE's TM10 |
+| 0x0B1 | `FLAG_GOT_NUZLOCKE_FOCUS_BAND` (renamed from `FLAG_0x0B1`) | Mr. NUZLOCKE's FOCUS BAND |
+| 0x0B2 | `FLAG_0x0B2` | Celadon Vitamin House (Macho Brace) |
+| 0x0B3 | `FLAG_0x0B3` | Saffron Battle House |
+| 0x0B4 | `FLAG_0x0B4` | Cerulean Battle House |
+| 0x0B5 | `FLAG_0x0B5` | Fuchsia City |
+| 0x0B7 | `FLAG_0x0B7` | Cinnabar Island |
+| 0x0B8 | `FLAG_0x0B8` | Cinnabar Battle House |
+
+Rename these when we reach each place in the Kanto pass. Renaming changes nothing in saves.

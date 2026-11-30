@@ -3838,6 +3838,27 @@ u8 GiveMonToPlayer(struct Pokemon *mon)
     return MON_GIVEN_TO_PARTY;
 }
 
+// Like GiveMonToPlayer, but keeps the Pokémon's own original trainer (name, gender and ID).
+// The ID is part of the key that encrypts a Pokémon's data, so it must be set when the
+// Pokémon is created (CreateMon with OT_ID_PRESET), never changed afterwards.
+u8 GiveMonToPlayerKeepOT(struct Pokemon *mon)
+{
+    s32 i;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES, NULL) == SPECIES_NONE)
+            break;
+    }
+
+    if (i >= PARTY_SIZE)
+        return SendMonToPC(mon);
+
+    CopyMon(&gPlayerParty[i], mon, sizeof(*mon));
+    gPlayerPartyCount = i + 1;
+    return MON_GIVEN_TO_PARTY;
+}
+
 static u8 SendMonToPC(struct Pokemon* mon)
 {
     s32 boxNo, boxPos;

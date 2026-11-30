@@ -2696,24 +2696,12 @@ void GiveLockeTheNuzleaf(void)
     StringCopy(nickname, sNickname);
     SetMonData(mon, MON_DATA_NICKNAME, nickname);
     DeleteFirstMoveAndGiveMoveToMon(mon, MOVE_MEMENTO);
-
-    result = GiveMonToPlayer(mon); // this sets the player as the original trainer, so put NUZLOCK back below
     memset(otName, EOS, sizeof(otName));
     StringCopy(otName, sOtName);
-    if (result == MON_GIVEN_TO_PARTY)
-    {
-        struct Pokemon *given = &gPlayerParty[gPlayerPartyCount - 1];
-        SetMonData(given, MON_DATA_OT_NAME, otName);
-        SetMonData(given, MON_DATA_OT_GENDER, &otGender);
-        SetMonData(given, MON_DATA_OT_ID, &otId);
-    }
-    else if (result == MON_GIVEN_TO_PC)
-    {
-        struct BoxPokemon *given = GetBoxedMonPtr(gSpecialVar_MonBoxId, gSpecialVar_MonBoxPos);
-        SetBoxMonData(given, MON_DATA_OT_NAME, otName);
-        SetBoxMonData(given, MON_DATA_OT_GENDER, &otGender);
-        SetBoxMonData(given, MON_DATA_OT_ID, &otId);
-    }
+    SetMonData(mon, MON_DATA_OT_NAME, otName);   // name and gender are safe to change; the ID was set by CreateMon
+    SetMonData(mon, MON_DATA_OT_GENDER, &otGender);
+
+    result = GiveMonToPlayerKeepOT(mon);
     if (result != MON_CANT_GIVE)
     {
         u16 dexNum = SpeciesToNationalPokedexNum(SPECIES_NUZLEAF);
