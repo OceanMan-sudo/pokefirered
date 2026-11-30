@@ -109,15 +109,15 @@ PalletTown_DevelopersOffice_EventScript_HelpfulTools_Text_0:
 
 PalletTown_DevelopersOffice_EventScript_MoveCategories_Text_0:
 # 31 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
-	.string "The Physical/Special split has been\n"
+	.string "The PHYSICAL/SPECIAL split has been\n"
 	.string "implemented.\p"
 	.string "You won't be seeing an ALAKAZAM\n"
 	.string "throw out an effective ICE PUNCH\l"
 	.string "anytime soon!\p"
 	.string "Check the icon next to a move on\n"
 	.string "your POKéMON's move summary page\l"
-	.string "to see if it is a Physical, Special\l"
-	.string "or Status move.\p"
+	.string "to see if it is a PHYSICAL, SPECIAL\l"
+	.string "or STATUS move.\p"
 	.string "This change was something we were\n"
 	.string "particularly proud of implementing!$"
 

@@ -28,7 +28,7 @@ script PalletTown_DevelopersOffice_EventScript_HelpfulTools {
 script PalletTown_DevelopersOffice_EventScript_MoveCategories {
     lock
     faceplayer
-    msgbox(format("The Physical/Special split has been implemented.\pYou won't be seeing an ALAKAZAM throw out an effective ICE PUNCH anytime soon!\pCheck the icon next to a move on your POKéMON's move summary page to see if it is a Physical, Special or Status move.\pThis change was something we were particularly proud of implementing!"))
+    msgbox(format("The PHYSICAL/SPECIAL split has been implemented.\pYou won't be seeing an ALAKAZAM throw out an effective ICE PUNCH anytime soon!\pCheck the icon next to a move on your POKéMON's move summary page to see if it is a PHYSICAL, SPECIAL or STATUS move.\pThis change was something we were particularly proud of implementing!"))
     release
     end
 }
