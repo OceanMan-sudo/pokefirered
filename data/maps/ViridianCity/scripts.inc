@@ -497,26 +497,29 @@ ViridianCity_NuzlockeGirl::
 
 ViridianCity_OldRod::
 # 254 "data/maps/ViridianCity/scripts.pory"
-	goto_if_set FLAG_GOT_OLD_ROD, ViridianCity_OldRod_2
-# 260 "data/maps/ViridianCity/scripts.pory"
 	lock
-# 261 "data/maps/ViridianCity/scripts.pory"
+# 255 "data/maps/ViridianCity/scripts.pory"
 	faceplayer
-# 262 "data/maps/ViridianCity/scripts.pory"
+# 256 "data/maps/ViridianCity/scripts.pory"
+	goto_if_set FLAG_GOT_OLD_ROD, ViridianCity_OldRod_2
+# 261 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_OldRod_Text_1, MSGBOX_YESNO
-# 263 "data/maps/ViridianCity/scripts.pory"
-	switch VAR_RESULT
-# 264 "data/maps/ViridianCity/scripts.pory"
-	case YES, ViridianCity_OldRod_5
+# 262 "data/maps/ViridianCity/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq ViridianCity_OldRod_5
+# 267 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_OldRod_Text_3
+# 268 "data/maps/ViridianCity/scripts.pory"
+	giveitem ITEM_OLD_ROD, 1
+# 269 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_OldRod_Text_4
+# 270 "data/maps/ViridianCity/scripts.pory"
+	setflag FLAG_GOT_OLD_ROD
 # 271 "data/maps/ViridianCity/scripts.pory"
-	case NO, ViridianCity_OldRod_6
-	return
+	release
+	end
 
 ViridianCity_OldRod_2:
-# 255 "data/maps/ViridianCity/scripts.pory"
-	lock
-# 256 "data/maps/ViridianCity/scripts.pory"
-	faceplayer
 # 257 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_OldRod_Text_0
 # 258 "data/maps/ViridianCity/scripts.pory"
@@ -524,104 +527,103 @@ ViridianCity_OldRod_2:
 	end
 
 ViridianCity_OldRod_5:
-# 265 "data/maps/ViridianCity/scripts.pory"
+# 263 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_OldRod_Text_2
-# 266 "data/maps/ViridianCity/scripts.pory"
-	giveitem ITEM_OLD_ROD, 1
-# 267 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_OldRod_Text_3
-# 268 "data/maps/ViridianCity/scripts.pory"
-	setflag FLAG_GOT_OLD_ROD
-# 269 "data/maps/ViridianCity/scripts.pory"
-	release
-	end
-
-ViridianCity_OldRod_6:
-# 272 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_OldRod_Text_4
-# 273 "data/maps/ViridianCity/scripts.pory"
+# 264 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 
 NuzlockeHouse::
-# 279 "data/maps/ViridianCity/scripts.pory"
-	lock
-# 280 "data/maps/ViridianCity/scripts.pory"
-	faceplayer
-# 281 "data/maps/ViridianCity/scripts.pory"
-	msgbox NuzlockeHouse_Text_0
-# 282 "data/maps/ViridianCity/scripts.pory"
-	release
+# 276 "data/maps/ViridianCity/scripts.pory"
+	msgbox NuzlockeHouse_Text_0, MSGBOX_SIGN
 	end
 
 
 ViridianCityPolice::
-# 287 "data/maps/ViridianCity/scripts.pory"
+# 281 "data/maps/ViridianCity/scripts.pory"
 	lock
-# 288 "data/maps/ViridianCity/scripts.pory"
+# 282 "data/maps/ViridianCity/scripts.pory"
 	faceplayer
-# 289 "data/maps/ViridianCity/scripts.pory"
-	goto_if_set SYS_FLAGS + 0x27, ViridianCityPolice_1
-# 294 "data/maps/ViridianCity/scripts.pory"
+# 283 "data/maps/ViridianCity/scripts.pory"
+	goto_if_set FLAG_BADGE08_GET, ViridianCityPolice_2
+# 286 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCityPolice_Text_1
-# 295 "data/maps/ViridianCity/scripts.pory"
+ViridianCityPolice_1:
+# 288 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
-ViridianCityPolice_1:
-# 290 "data/maps/ViridianCity/scripts.pory"
+ViridianCityPolice_2:
+# 284 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCityPolice_Text_0
-# 291 "data/maps/ViridianCity/scripts.pory"
-	release
-	end
+	goto ViridianCityPolice_1
 
 
 ViridianCity_NuzlockeGirl_Text_0:
 # 248 "data/maps/ViridianCity/scripts.pory"
-	.string "The people in that house\nplay POKéMON under Nuzlocke rules.\pMe personaly?\pI can't imagine playing\nlike that.$"
+	.string "The people in that house play\n"
+	.string "POKéMON under Nuzlocke rules.\p"
+	.string "Me personally?\p"
+	.string "I can't imagine playing like that.$"
 
 ViridianCity_OldRod_Text_0:
 # 257 "data/maps/ViridianCity/scripts.pory"
-	.string "The OLD ROD usually nets you\nGOLDEEN or REMORAID.\pBut certain areas will have\ndifferent POKéMON.\pYou never know what you'll\nfind!$"
+	.string "The OLD ROD usually nets you\n"
+	.string "GOLDEEN or REMORAID.\p"
+	.string "But certain areas will have different\n"
+	.string "POKéMON.\p"
+	.string "You never know what you'll find!$"
 
 ViridianCity_OldRod_Text_1:
-# 262 "data/maps/ViridianCity/scripts.pory"
-	.string "Ah, I can't think of anything better\nthan fishing on a beautiful day.\pWouldn't you agree, kid?$"
+# 261 "data/maps/ViridianCity/scripts.pory"
+	.string "Ah, I can't think of anything better\n"
+	.string "than fishing on a beautiful day.\p"
+	.string "Wouldn't you agree, kid?$"
 
 ViridianCity_OldRod_Text_2:
-# 265 "data/maps/ViridianCity/scripts.pory"
-	.string "Ha! I knew it!\pThere's nothing like casting a line\nand waiting for that first nibble.\pTake this, kid, and enjoy the peace\nof fishing whenever you want.$"
+# 263 "data/maps/ViridianCity/scripts.pory"
+	.string "Oh? You don't know what you're\n"
+	.string "missing!\p"
+	.string "There's nothing more relaxing than\n"
+	.string "fishing for POKéMON.$"
 
 ViridianCity_OldRod_Text_3:
 # 267 "data/maps/ViridianCity/scripts.pory"
-	.string "Give it a try at any\nbody of water you see.\pYou never know what you're\ngoing to catch!$"
+	.string "Ha! I knew it!\p"
+	.string "There's nothing like casting a line\n"
+	.string "and waiting for that first nibble.\p"
+	.string "Take this, kid, and enjoy the peace\n"
+	.string "of fishing whenever you want.$"
 
 ViridianCity_OldRod_Text_4:
-# 272 "data/maps/ViridianCity/scripts.pory"
-	.string "Oh? You don't know what you're\nmissing!\pThere's nothing more relaxing than\nfishing for POKéMON.$"
+# 269 "data/maps/ViridianCity/scripts.pory"
+	.string "Give it a try at any body of water\n"
+	.string "you see.\p"
+	.string "You never know what you're going to\n"
+	.string "catch!$"
 
 NuzlockeHouse_Text_0:
-# 281 "data/maps/ViridianCity/scripts.pory"
-	.string "{COLOR GREEN}{SHADOW LIGHT_GREEN}Welcome to the\n"
-	.string "Illustrious House of Nuzlocke,\p"
-	.string "where we believe all of this is\n"
-	.string "happening for a reason!$"
+# 276 "data/maps/ViridianCity/scripts.pory"
+	.string "{COLOR GREEN}{SHADOW LIGHT_GREEN}Welcome to the Illustrious HOUSE OF\n"
+	.string "NUZLOCKE, where we believe all of\l"
+	.string "this is happening for a reason!$"
 
 ViridianCityPolice_Text_0:
-# 290 "data/maps/ViridianCity/scripts.pory"
-	.string "Wait, GIOVANNI was the Gym Leader of\n"
-	.string "VIRIDIAN CITY? And he was\l"
-	.string "operating in that Gym the entire\l"
-	.string "time? And he was literally right\l"
-	.string "under my nose? Oh boy... Please,\l"
-	.string "don't tell my boss about this!$"
+# 284 "data/maps/ViridianCity/scripts.pory"
+	.string "Wait, GIOVANNI was the GYM LEADER\n"
+	.string "of VIRIDIAN CITY?\p"
+	.string "And he was operating in that GYM the\n"
+	.string "entire time? He was literally right\l"
+	.string "under my nose?\p"
+	.string "Oh boy... Please don't tell my boss\n"
+	.string "about this!$"
 
 ViridianCityPolice_Text_1:
-# 294 "data/maps/ViridianCity/scripts.pory"
-	.string "We have intel saying that Team\n"
-	.string "Rocket is operating somewhere within\l"
-	.string "VIRIDIAN CITY. Well, if they're\l"
-	.string "here, I'll find them! Nothing gets\l"
-	.string "past the police! Now where could\l"
-	.string "they be...$"
+# 286 "data/maps/ViridianCity/scripts.pory"
+	.string "We have intel saying that TEAM\n"
+	.string "ROCKET is operating somewhere\l"
+	.string "within VIRIDIAN CITY.\p"
+	.string "Well, if they're here, I'll find them!\n"
+	.string "Nothing gets past the police!\p"
+	.string "Now where could they be...$"

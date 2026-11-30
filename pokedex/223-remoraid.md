@@ -25,7 +25,58 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Celadon City | Old Rod | 5 | 30% |
+| Cerulean Cave 1F | Old Rod | 5 | 30% |
+| Cerulean Cave B1F | Old Rod | 5 | 30% |
+| Cerulean City | Old Rod | 5 | 30% |
+| Cinnabar Island | Old Rod | 5 | 30% |
+| Five Island | Old Rod | 5 | 30% |
+| Five Island Meadow | Old Rod | 5 | 30% |
+| Five Island Memorial Pillar | Old Rod | 5 | 30% |
+| Five Island Resort Gorgeous | Old Rod | 5 | 30% |
+| Five Island Water Labyrinth | Old Rod | 5 | 30% |
+| Four Island | Old Rod | 5 | 30% |
+| Four Island Icefall Cave Back | Old Rod | 5 | 30% |
+| Four Island Icefall Cave Entrance | Old Rod | 5 | 30% |
+| Fuchsia City | Old Rod | 5 | 30% |
+| One Island | Old Rod | 5 | 30% |
+| One Island Kindle Road | Old Rod | 5 | 30% |
+| One Island Treasure Beach | Old Rod | 5 | 30% |
+| Pallet Town | Old Rod | 5–10 | 30% |
+| Route 10 | Old Rod | 5 | 30% |
+| Route 11 | Old Rod | 5 | 30% |
+| Route 12 | Old Rod | 5 | 30% |
+| Route 13 | Old Rod | 5 | 30% |
+| Route 19 | Old Rod | 5 | 30% |
+| Route 20 | Old Rod | 5 | 30% |
+| Route 21 North | Old Rod | 5 | 30% |
+| Route 21 South | Old Rod | 5 | 30% |
+| Route 22 | Old Rod | 5 | 30% |
+| Route 23 | Old Rod | 5 | 30% |
+| Route 24 | Old Rod | 5 | 30% |
+| Route 25 | Old Rod | 5 | 30% |
+| Route 4 | Old Rod | 5 | 30% |
+| Route 6 | Old Rod | 5 | 30% |
+| S.S. Anne Exterior | Old Rod | 5 | 30% |
+| Safari Zone Center | Old Rod | 5 | 30% |
+| Safari Zone East | Old Rod | 5 | 30% |
+| Safari Zone North | Old Rod | 5 | 30% |
+| Safari Zone West | Old Rod | 5 | 30% |
+| Seafoam Islands B3F | Old Rod | 5 | 30% |
+| Seafoam Islands B4F | Old Rod | 5 | 30% |
+| Seven Island Tanoby Ruins | Old Rod | 5 | 30% |
+| Seven Island Trainer Tower | Old Rod | 5 | 30% |
+| Six Island Green Path | Old Rod | 5 | 30% |
+| Six Island Outcast Island | Old Rod | 5 | 30% |
+| Six Island Ruin Valley | Old Rod | 5 | 30% |
+| Six Island Water Path | Old Rod | 5 | 30% |
+| Three Island Berry Forest | Old Rod | 5 | 30% |
+| Three Island Bond Bridge | Old Rod | 5 | 30% |
+| Two Island Cape Brink | Old Rod | 5 | 30% |
+| Vermilion City | Old Rod | 5 | 30% |
+| Viridian City | Old Rod | 5 | 30% |
 
 ## Level-up moves
 

@@ -243,56 +243,48 @@ ViridianCity_EventScript_DoTutorialBattle::
 `
 
 script ViridianCity_NuzlockeGirl {
-	lock
-	faceplayer
-	msgbox("The people in that house\nplay POKéMON under Nuzlocke rules.\pMe personaly?\pI can't imagine playing\nlike that.")
-	release
-	end
+    lock
+    faceplayer
+    msgbox(format("The people in that house play POKéMON under Nuzlocke rules.\pMe personally?\pI can't imagine playing like that."))
+    release
+    end
 }
 
 script ViridianCity_OldRod {
-    if(flag(FLAG_GOT_OLD_ROD)){
-		lock
-		faceplayer
-        msgbox("The OLD ROD usually nets you\nGOLDEEN or REMORAID.\pBut certain areas will have\ndifferent POKéMON.\pYou never know what you'll\nfind!")
-        release
-		end}
-	lock
+    lock
     faceplayer
-    msgbox("Ah, I can't think of anything better\nthan fishing on a beautiful day.\pWouldn't you agree, kid?", MSGBOX_YESNO)
-    switch (var(VAR_RESULT)){
-         case YES:
-		 	msgbox("Ha! I knew it!\pThere's nothing like casting a line\nand waiting for that first nibble.\pTake this, kid, and enjoy the peace\nof fishing whenever you want.")
-              giveitem(ITEM_OLD_ROD, 1)
-			  msgbox("Give it a try at any\nbody of water you see.\pYou never know what you're\ngoing to catch!")
-			  setflag(FLAG_GOT_OLD_ROD)
-			  release
-			  end
-         case NO:
-              msgbox("Oh? You don't know what you're\nmissing!\pThere's nothing more relaxing than\nfishing for POKéMON.")
-			  release
-			  end
+    if (flag(FLAG_GOT_OLD_ROD)) {
+        msgbox(format("The OLD ROD usually nets you GOLDEEN or REMORAID.\pBut certain areas will have different POKéMON.\pYou never know what you'll find!"))
+        release
+        end
     }
+    msgbox(format("Ah, I can't think of anything better than fishing on a beautiful day.\pWouldn't you agree, kid?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Oh? You don't know what you're missing!\pThere's nothing more relaxing than fishing for POKéMON."))
+        release
+        end
+    }
+    msgbox(format("Ha! I knew it!\pThere's nothing like casting a line and waiting for that first nibble.\pTake this, kid, and enjoy the peace of fishing whenever you want."))
+    giveitem(ITEM_OLD_ROD, 1)
+    msgbox(format("Give it a try at any body of water you see.\pYou never know what you're going to catch!"))
+    setflag(FLAG_GOT_OLD_ROD)
+    release
+    end
 }
 
 script NuzlockeHouse {
-    lock
-    faceplayer
-	msgbox(format("{COLOR GREEN}{SHADOW LIGHT_GREEN}Welcome to the\nIllustrious House of Nuzlocke,\pwhere we believe all of this is\nhappening for a reason!"))   
-	release
+    msgbox(format("{COLOR GREEN}{SHADOW LIGHT_GREEN}Welcome to the Illustrious HOUSE OF NUZLOCKE, where we believe all of this is happening for a reason!"), MSGBOX_SIGN)
     end
 }
 
 script ViridianCityPolice {
-	lock
-	faceplayer
-	if (flag(SYS_FLAGS + 0x27)){
-	msgbox(format("Wait, GIOVANNI was the Gym Leader of VIRIDIAN CITY? And he was operating in that Gym the entire time? And he was literally right under my nose? Oh boy... Please, don't tell my boss about this!"))
-	release
-	end}
-	else{
-	msgbox(format("We have intel saying that Team Rocket is operating somewhere within VIRIDIAN CITY. Well, if they're here, I'll find them! Nothing gets past the police! Now where could they be..."))
-	release
-	end
-}
+    lock
+    faceplayer
+    if (flag(FLAG_BADGE08_GET)) {
+        msgbox(format("Wait, GIOVANNI was the GYM LEADER of VIRIDIAN CITY?\pAnd he was operating in that GYM the entire time? He was literally right under my nose?\pOh boy... Please don't tell my boss about this!"))
+    } else {
+        msgbox(format("We have intel saying that TEAM ROCKET is operating somewhere within VIRIDIAN CITY.\pWell, if they're here, I'll find them! Nothing gets past the police!\pNow where could they be..."))
+    }
+    release
+    end
 }

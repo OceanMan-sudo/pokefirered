@@ -4,279 +4,268 @@ ViridianCity_HouseOfNuzlocke_MapScripts::
 
 ViridianCity_GiveRareCandy::
 # 4 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	goto_if_set FLAG_0x0AF, ViridianCity_GiveRareCandy_2
-# 19 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 20 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 5 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	faceplayer
-# 21 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 6 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	goto_if_set FLAG_GOT_NUZLOCKE_RARE_CANDIES, ViridianCity_GiveRareCandy_2
+# 18 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox ViridianCity_GiveRareCandy_Text_3, MSGBOX_YESNO
-# 22 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	switch VAR_RESULT
-# 23 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	case YES, ViridianCity_GiveRareCandy_5
-# 29 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	case NO, ViridianCity_GiveRareCandy_6
-	return
+# 19 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq ViridianCity_GiveRareCandy_5
+# 24 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	giveitem ITEM_RARE_CANDY, 99
+# 25 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	msgbox ViridianCity_GiveRareCandy_Text_5
+# 26 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	setflag FLAG_GOT_NUZLOCKE_RARE_CANDIES
+# 27 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	release
+	end
 
 ViridianCity_GiveRareCandy_2:
-# 5 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	lock
-# 6 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	faceplayer
 # 7 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox ViridianCity_GiveRareCandy_Text_0
 # 8 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	checkitem ITEM_RARE_CANDY, 1
 # 9 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq ViridianCity_GiveRareCandy_7
-# 14 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	goto_if_eq ViridianCity_GiveRareCandy_8
+# 12 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	giveitem ITEM_RARE_CANDY, 99
-# 15 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 13 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox ViridianCity_GiveRareCandy_Text_2
-# 16 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+ViridianCity_GiveRareCandy_7:
+# 15 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 ViridianCity_GiveRareCandy_5:
-# 24 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	giveitem ITEM_RARE_CANDY, 99
-# 25 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 20 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox ViridianCity_GiveRareCandy_Text_4
-# 26 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	setflag FLAG_0x0AF
-# 27 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 21 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
-ViridianCity_GiveRareCandy_6:
-# 30 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	msgbox ViridianCity_GiveRareCandy_Text_5
-# 31 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	release
-	end
-
-ViridianCity_GiveRareCandy_7:
+ViridianCity_GiveRareCandy_8:
 # 10 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	msgbox ViridianCity_GiveRareCandy_Text_1, MSGBOX_NPC
-# 11 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	release
-	end
+	msgbox ViridianCity_GiveRareCandy_Text_1
+	goto ViridianCity_GiveRareCandy_7
 
 
 NuzlockeMeowth::
-# 37 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 32 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 38 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 33 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	faceplayer
-# 39 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 34 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox NuzlockeMeowth_Text_0
-# 40 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 35 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	playmoncry SPECIES_MEOWTH, CRY_MODE_NORMAL
-# 41 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 36 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	delay 40
-# 42 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 37 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox NuzlockeMeowth_Text_1
-# 43 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 38 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 
 MrNuzlocke::
-# 48 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 43 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 49 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 44 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	faceplayer
-# 50 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	goto_if_set SYS_FLAGS + 0x2C, MrNuzlocke_1
+# 45 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	goto_if_set FLAG_SYS_GAME_CLEAR, MrNuzlocke_1
+# 47 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	goto_if_set FLAG_GOT_NUZLOCKE_FOCUS_BAND, MrNuzlocke_2
 # 52 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	goto_if_set FLAG_0x0B1, MrNuzlocke_2
-# 57 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	goto_if_set SYS_FLAGS + 0x27, MrNuzlocke_7
+	goto_if_set FLAG_BADGE08_GET, MrNuzlocke_7
 MrNuzlocke_6:
+# 59 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	goto_if_set FLAG_GOT_NUZLOCKE_TM10, MrNuzlocke_4
 # 64 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	goto_if_set FLAG_0x0B0, MrNuzlocke_4
-# 69 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_5, MSGBOX_YESNO
-# 70 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 65 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	switch VAR_RESULT
-# 71 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 66 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	case YES, MrNuzlocke_14
-# 78 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 73 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	case NO, MrNuzlocke_15
-# 86 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 81 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 MrNuzlocke_1:
-# 51 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 46 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_0
 	return
 
 MrNuzlocke_2:
-# 53 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 48 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_1
-# 54 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 49 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 MrNuzlocke_3:
-# 58 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 53 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_2
-# 59 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 54 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	giveitem ITEM_FOCUS_BAND, 1
-# 60 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 55 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_3
-# 61 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	setflag FLAG_0x0B1
-# 62 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 56 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	setflag FLAG_GOT_NUZLOCKE_FOCUS_BAND
+# 57 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 MrNuzlocke_4:
-# 65 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 60 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_4
-# 66 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 61 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 MrNuzlocke_7:
-# 57 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	goto_if_unset FLAG_0x0B1, MrNuzlocke_3
+# 52 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	goto_if_unset FLAG_GOT_NUZLOCKE_FOCUS_BAND, MrNuzlocke_3
 	goto MrNuzlocke_6
 
 MrNuzlocke_14:
-# 72 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 67 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_6
-# 73 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 68 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	giveitem ITEM_TM10, 1
-# 74 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 69 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_7
-# 75 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	setflag FLAG_0x0B0
-# 76 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 70 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	setflag FLAG_GOT_NUZLOCKE_TM10
+# 71 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 MrNuzlocke_15:
-# 79 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 74 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_8
-# 80 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 75 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	giveitem ITEM_TM10, 1
-# 81 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 76 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox MrNuzlocke_Text_9
-# 82 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	setflag FLAG_0x0B0
-# 83 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 77 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	setflag FLAG_GOT_NUZLOCKE_TM10
+# 78 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 
 testguy::
-# 92 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 87 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 93 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 88 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	faceplayer
-# 94 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 89 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox testguy_Text_0
-# 95 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 90 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 
 TheRules::
-# 100 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 95 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 101 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 96 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox TheRules_Text_0
-# 102 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 97 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 
 HardCoreNuzlocke::
-# 107 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 102 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 108 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 103 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox HardCoreNuzlocke_Text_0
-# 109 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 104 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 
 NewNuzlocker::
-# 114 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 109 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 115 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 110 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	faceplayer
-# 116 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 111 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox NewNuzlocker_Text_0
-# 117 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 112 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 
 NewNuzlocker2::
-# 122 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 117 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 123 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 118 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	faceplayer
-# 124 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 119 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox NewNuzlocker2_Text_0
-# 125 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 120 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 
 NuzlockePikachu::
-# 130 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 125 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 131 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 126 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	faceplayer
-# 132 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 127 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	playmoncry SPECIES_PIKACHU, CRY_MODE_NORMAL
-# 133 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 128 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	delay 40
-# 134 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 129 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox NuzlockePikachu_Text_0
-# 135 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 130 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox NuzlockePikachu_Text_1
-# 136 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 131 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 
 NuzlockeDoduo::
-# 141 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 136 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 142 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 137 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	faceplayer
-# 143 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 138 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	playmoncry SPECIES_DODUO, CRY_MODE_NORMAL
-# 144 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 139 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	delay 40
-# 145 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 140 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox NuzlockeDoduo_Text_0
-# 146 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 141 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox NuzlockeDoduo_Text_1
-# 147 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 142 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	playmoncry SPECIES_DODUO, CRY_MODE_NORMAL
-# 148 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 143 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	delay 40
-# 149 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 144 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
 
 NuzlockeSign::
-# 154 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 149 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	lock
-# 155 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 150 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	faceplayer
-# 156 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 151 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	msgbox NuzlockeSign_Text_0
-# 157 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 152 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	release
 	end
 
@@ -290,60 +279,84 @@ ViridianCity_GiveRareCandy_Text_1:
 	.string "You still have candies left...$"
 
 ViridianCity_GiveRareCandy_Text_2:
-# 15 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 13 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "Use them responsibly!$"
 
 ViridianCity_GiveRareCandy_Text_3:
-# 21 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	.string "Grinding is such a pain,\nNuzlocke run or not.\pWho has time to catch a new\nPOKéMON, and train it and\lget it up to speed?\pChildren, that's who!\pAnd we aren't kids\nanymore!\pWe have jobs and responsibilites!\pI don't want to spend what\nlittle time I have training\la MEOWTH to use PAY DAY!\pSo how about I get rid of all\nthe grinding in your playthrough?\pWant to take these Rare Candies?\pI guess it sort of is cheating\nbut who cares?\pPlay the game your own\nway.\pWhat do you say?\pWould you like to take the Rare\nCandies?$"
+# 18 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	.string "Grinding is such a pain, Nuzlocke run\n"
+	.string "or not.\p"
+	.string "Who has time to catch a new POKéMON,\n"
+	.string "train it and get it up to speed?\p"
+	.string "Children, that's who!\p"
+	.string "And we aren't kids anymore! We have\n"
+	.string "jobs and responsibilities!\p"
+	.string "I don't want to spend what little time\n"
+	.string "I have training a MEOWTH to use\l"
+	.string "PAY DAY!\p"
+	.string "So how about I get rid of all the\n"
+	.string "grinding in your playthrough?\p"
+	.string "Want to take these RARE CANDIES?\p"
+	.string "I guess it sort of is cheating, but\n"
+	.string "who cares? Play the game your own\l"
+	.string "way.\p"
+	.string "What do you say? Would you like to\n"
+	.string "take the RARE CANDIES?$"
 
 ViridianCity_GiveRareCandy_Text_4:
-# 25 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	.string "Use them responsibly!\pWhile grinding is a pain,\nso is removing any sort of\lchallenge.\pCome see me again if\nyou end up running out.$"
-
-ViridianCity_GiveRareCandy_Text_5:
-# 30 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 20 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "Suit yourself.$"
 
+ViridianCity_GiveRareCandy_Text_5:
+# 25 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	.string "Use them responsibly!\p"
+	.string "While grinding is a pain, so is\n"
+	.string "removing any sort of challenge.\p"
+	.string "Come see me again if you end up\n"
+	.string "running out.$"
+
 NuzlockeMeowth_Text_0:
-# 39 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	.string "I say you ain't trying if\nyou ain't cheating!\pI-I mean -$"
+# 34 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	.string "I say you ain't trying if you ain't\n"
+	.string "cheating!\p"
+	.string "I-I mean -$"
 
 NuzlockeMeowth_Text_1:
-# 42 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	.string "NYAH!\p...Nevermind what I said earlier.$"
+# 37 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	.string "NYAH!\p"
+	.string "...Never mind what I said earlier.$"
 
 MrNuzlocke_Text_0:
-# 51 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 46 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "MR. NUZLOCKE: Good work dude.$"
 
 MrNuzlocke_Text_1:
-# 53 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 48 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "MR. NUZLOCKE: Go forth! And let the\n"
 	.string "spirit of Nuzlocke guide you to the\l"
 	.string "top!$"
 
 MrNuzlocke_Text_2:
-# 58 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 53 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "MR. NUZLOCKE: Incredible! All the\n"
 	.string "badges of the region are yours.\l"
 	.string "You've proven your strength,\l"
 	.string "resilience, and mastery! As a token\l"
-	.string "of the Illustrious House of\l"
-	.string "Nuzlocke, take this Focus Band. It\l"
+	.string "of the Illustrious HOUSE OF\l"
+	.string "NUZLOCKE, take this FOCUS BAND. It\l"
 	.string "might just save a run when all\l"
 	.string "hope seems lost.$"
 
 MrNuzlocke_Text_3:
-# 60 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 55 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "Go forth, adventurer! And let the\n"
 	.string "spirit of Nuzlocke guide you to the\l"
 	.string "top!$"
 
 MrNuzlocke_Text_4:
-# 65 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	.string "MR. NUZLOCKE: The Illustrious House\n"
-	.string "of Nuzlocke will always stand as a\l"
+# 60 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	.string "MR. NUZLOCKE: The Illustrious HOUSE\n"
+	.string "OF NUZLOCKE will always stand as a\l"
 	.string "bastion for any brave soul who\l"
 	.string "dares the challenge. Return to me\l"
 	.string "when you've collected all the\l"
@@ -352,7 +365,7 @@ MrNuzlocke_Text_4:
 	.string "you at the end of your journey!$"
 
 MrNuzlocke_Text_5:
-# 69 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 64 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "MR. NUZLOCKE: Ah, a new face!\n"
 	.string "Welcome to the world of Nuzlocke!\l"
 	.string "There's a certain magic in it you\l"
@@ -373,16 +386,16 @@ MrNuzlocke_Text_5:
 	.string "adventure with no regrets?$"
 
 MrNuzlocke_Text_6:
-# 72 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 67 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "Excellent! I knew you'd understand.\n"
 	.string "The thrill of a true Nuzlocke\l"
 	.string "adventurer runs deep in you! To\l"
 	.string "honor your commitment to the\l"
 	.string "journey, take this - a token of the\l"
-	.string "House of Nuzlocke.$"
+	.string "HOUSE OF NUZLOCKE.$"
 
 MrNuzlocke_Text_7:
-# 74 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 69 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "Remember, it's not the strength of\n"
 	.string "the move that matters most - it's\l"
 	.string "the bond with the POKéMON who\l"
@@ -390,30 +403,30 @@ MrNuzlocke_Text_7:
 	.string "Nuzlocke adventure awaits!$"
 
 MrNuzlocke_Text_8:
-# 79 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 74 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "Oh, I see... Perhaps the Nuzlocke\n"
 	.string "journey isn't for everyone. But\l"
 	.string "that's alright! Take this anyways.$"
 
 MrNuzlocke_Text_9:
-# 81 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	.string "TM10 contains Hidden Power. It's a\n"
+# 76 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	.string "TM10 contains HIDDEN POWER. It's a\n"
 	.string "fitting move, don't you think? Just\l"
 	.string "like in life, its true nature is a\l"
 	.string "mystery until you dig a little\l"
 	.string "deeper. Even if you are not on a\l"
 	.string "Nuzlocke journey, know that the\l"
-	.string "illustrious House of Nuzlocke will\l"
+	.string "Illustrious HOUSE OF NUZLOCKE will\l"
 	.string "always welcome any adventurer!$"
 
 testguy_Text_0:
-# 94 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
-	.string "I once beat a Gym Leader with\n"
+# 89 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+	.string "I once beat a GYM LEADER with\n"
 	.string "nothing but an ELECTRODE, the move\l"
-	.string "Explosion, and a ballpoint pen.$"
+	.string "EXPLOSION, and a ballpoint pen.$"
 
 TheRules_Text_0:
-# 101 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 96 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "There are two and only two rules for\n"
 	.string "a standard Nuzlocke run. The First\l"
 	.string "Rule: You can only obtain the first\l"
@@ -429,7 +442,7 @@ TheRules_Text_0:
 	.string "nickname every POKéMON!$"
 
 HardCoreNuzlocke_Text_0:
-# 108 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 103 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "A variant of the standard Nuzlocke is\n"
 	.string "the Hardcore Nuzlocke playthrough.\l"
 	.string "Under these rules, the battle style\l"
@@ -437,16 +450,16 @@ HardCoreNuzlocke_Text_0:
 	.string "cannot use items in battle aside\l"
 	.string "from held items, and you cannot\l"
 	.string "level your POKéMON past the\l"
-	.string "highest level of the next Gym\l"
-	.string "Leader or Champion. For instance,\l"
-	.string "BROCK's ONIX is Level 14. Your\l"
+	.string "highest level of the next GYM\l"
+	.string "LEADER or CHAMPION. For instance,\l"
+	.string "BROCK's ONIX is level 14. Your\l"
 	.string "POKéMON cannot exceed that level\l"
 	.string "until you have defeated BROCK.\l"
 	.string "These are the rules of the\l"
 	.string "Hardcore Nuzlocke.$"
 
 NewNuzlocker_Text_0:
-# 116 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 111 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "My favorite part about Nuzlocke\n"
 	.string "playthroughs is using POKéMON that\l"
 	.string "don't usually get noticed. I never\l"
@@ -455,38 +468,38 @@ NewNuzlocker_Text_0:
 	.string "quickly grown into my ace POKéMON!$"
 
 NewNuzlocker2_Text_0:
-# 124 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 119 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "At first, I was hesitant to try a\n"
 	.string "Nuzlocke run. But now I can't\l"
 	.string "imagine playing POKéMON any other\l"
 	.string "way!$"
 
 NuzlockePikachu_Text_0:
-# 134 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 129 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "PIKA!$"
 
 NuzlockePikachu_Text_1:
-# 135 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 130 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "It's MR. NUZLOCKE's own PIKACHU. It\n"
 	.string "seems to be MR. NUZLOCKE's starter\l"
 	.string "POKéMON.$"
 
 NuzlockeDoduo_Text_0:
-# 145 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 140 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "DO-DO!$"
 
 NuzlockeDoduo_Text_1:
-# 146 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 141 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "This DODUO has seen things you\n"
 	.string "people wouldn't believe... Attack\l"
 	.string "ships on fire off the shoulder of\l"
 	.string "CINNABAR. This DODUO has watched\l"
-	.string "Hyper Beams glitter in the dark\l"
-	.string "near Saffron City's gates. All those\l"
-	.string "precious moments will be lost in\l"
-	.string "time like tears in the rain.$"
+	.string "HYPER BEAMS glitter in the dark\l"
+	.string "near SAFFRON CITY's gates. All\l"
+	.string "those precious moments will be lost\l"
+	.string "in time like tears in the rain.$"
 
 NuzlockeSign_Text_0:
-# 156 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
+# 151 "data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory"
 	.string "Remember, this is all happening for a\n"
 	.string "reason!$"

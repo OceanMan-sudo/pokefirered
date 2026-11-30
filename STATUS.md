@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Viridian City (reviewing the owner's changes). Pallet Town done for now; Route 1 needed only a Pidgey level fix |
+| Current focus | Kanto pass: Viridian City. Fixes done; next is the House of Nuzlocke (Mr. NUZLOCKE's dialogue, and his post-game line, which ends without `release`) |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
-| Last finished | Route 1 (FireRed): Pidgey back to levels 2–5 (30 November) |
+| Last finished | Viridian: Old Rod now catches GOLDEEN or REMORAID in every FireRed fishing spot; tree border on the east edge; text fixes (typos, capitals, full-width lines); Nuzlocke flags named (30 November) |
 
 ## Learnset progress
 

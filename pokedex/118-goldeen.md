@@ -27,29 +27,79 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Celadon City | Old Rod | 5 | 70% |
 | Cerulean Cave 1F | Good Rod | 5–15 | 20% |
+| Cerulean Cave 1F | Old Rod | 5 | 70% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
+| Cerulean Cave B1F | Old Rod | 5 | 70% |
+| Cerulean City | Old Rod | 5 | 70% |
+| Cinnabar Island | Old Rod | 5 | 70% |
+| Five Island | Old Rod | 5 | 70% |
+| Five Island Meadow | Old Rod | 5 | 70% |
+| Five Island Memorial Pillar | Old Rod | 5 | 70% |
+| Five Island Resort Gorgeous | Old Rod | 5 | 70% |
+| Five Island Water Labyrinth | Old Rod | 5 | 70% |
 | Four Island | Good Rod | 5–15 | 20% |
+| Four Island | Old Rod | 5 | 70% |
+| Four Island Icefall Cave Back | Old Rod | 5 | 70% |
 | Four Island Icefall Cave Entrance | Good Rod | 5–15 | 20% |
+| Four Island Icefall Cave Entrance | Old Rod | 5 | 70% |
 | Fuchsia City | Good Rod | 5–15 | 60% |
+| Fuchsia City | Old Rod | 5 | 70% |
 | Fuchsia City | Super Rod | 15–25 | 40% |
+| One Island | Old Rod | 5 | 70% |
+| One Island Kindle Road | Old Rod | 5 | 70% |
+| One Island Treasure Beach | Old Rod | 5 | 70% |
+| Pallet Town | Old Rod | 5–10 | 70% |
+| Route 10 | Old Rod | 5 | 70% |
+| Route 11 | Old Rod | 5 | 70% |
+| Route 12 | Old Rod | 5 | 70% |
+| Route 13 | Old Rod | 5 | 70% |
+| Route 19 | Old Rod | 5 | 70% |
+| Route 20 | Old Rod | 5 | 70% |
+| Route 21 North | Old Rod | 5 | 70% |
+| Route 21 South | Old Rod | 5 | 70% |
 | Route 22 | Good Rod | 5–15 | 20% |
+| Route 22 | Old Rod | 5 | 70% |
 | Route 23 | Good Rod | 5–15 | 20% |
+| Route 23 | Old Rod | 5 | 70% |
+| Route 24 | Old Rod | 5 | 70% |
 | Route 25 | Good Rod | 5–15 | 20% |
+| Route 25 | Old Rod | 5 | 70% |
+| Route 4 | Old Rod | 5 | 70% |
 | Route 6 | Good Rod | 5–15 | 20% |
+| Route 6 | Old Rod | 5 | 70% |
+| S.S. Anne Exterior | Old Rod | 5 | 70% |
 | Safari Zone Center | Good Rod | 5–15 | 60% |
+| Safari Zone Center | Old Rod | 5 | 70% |
 | Safari Zone Center | Super Rod | 15–25 | 40% |
 | Safari Zone East | Good Rod | 5–15 | 60% |
+| Safari Zone East | Old Rod | 5 | 70% |
 | Safari Zone East | Super Rod | 15–25 | 40% |
 | Safari Zone North | Good Rod | 5–15 | 60% |
+| Safari Zone North | Old Rod | 5 | 70% |
 | Safari Zone North | Super Rod | 15–25 | 40% |
 | Safari Zone West | Good Rod | 5–15 | 60% |
+| Safari Zone West | Old Rod | 5 | 70% |
 | Safari Zone West | Super Rod | 15–25 | 40% |
+| Seafoam Islands B3F | Old Rod | 5 | 70% |
+| Seafoam Islands B4F | Old Rod | 5 | 70% |
+| Seven Island Tanoby Ruins | Old Rod | 5 | 70% |
+| Seven Island Trainer Tower | Old Rod | 5 | 70% |
+| Six Island Green Path | Old Rod | 5 | 70% |
+| Six Island Outcast Island | Old Rod | 5 | 70% |
 | Six Island Ruin Valley | Good Rod | 5–15 | 20% |
+| Six Island Ruin Valley | Old Rod | 5 | 70% |
+| Six Island Water Path | Old Rod | 5 | 70% |
 | Three Island Berry Forest | Good Rod | 5–15 | 60% |
+| Three Island Berry Forest | Old Rod | 5 | 70% |
 | Three Island Berry Forest | Super Rod | 15–25 | 40% |
+| Three Island Bond Bridge | Old Rod | 5 | 70% |
 | Two Island Cape Brink | Good Rod | 5–15 | 20% |
+| Two Island Cape Brink | Old Rod | 5 | 70% |
+| Vermilion City | Old Rod | 5 | 70% |
 | Viridian City | Good Rod | 5–15 | 20% |
+| Viridian City | Old Rod | 5 | 70% |
 
 ## Level-up moves
 

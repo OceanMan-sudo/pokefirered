@@ -1,45 +1,40 @@
 mapscripts ViridianCity_HouseOfNuzlocke_MapScripts {}
 
 script ViridianCity_GiveRareCandy {
-    if(flag(FLAG_0x0AF)){
-		lock
-		faceplayer
-        msgbox("Come back for more?" MSGBOX_NPC)
-		checkitem(ITEM_RARE_CANDY, 1)
-		if(var(VAR_RESULT) == TRUE){
-		msgbox("You still have candies left...", MSGBOX_NPC)
-		release
-		end}
-		else{
-		giveitem(ITEM_RARE_CANDY, 99)
-        msgbox("Use them responsibly!")
-        release
-		end}
-    }
-	lock
+    lock
     faceplayer
-    msgbox("Grinding is such a pain,\nNuzlocke run or not.\pWho has time to catch a new\nPOKéMON, and train it and\lget it up to speed?\pChildren, that's who!\pAnd we aren't kids\nanymore!\pWe have jobs and responsibilites!\pI don't want to spend what\nlittle time I have training\la MEOWTH to use PAY DAY!\pSo how about I get rid of all\nthe grinding in your playthrough?\pWant to take these Rare Candies?\pI guess it sort of is cheating\nbut who cares?\pPlay the game your own\nway.\pWhat do you say?\pWould you like to take the Rare\nCandies?", MSGBOX_YESNO)
-    switch (var(VAR_RESULT)){
-         case YES:
-              giveitem(ITEM_RARE_CANDY, 99)
-			  msgbox("Use them responsibly!\pWhile grinding is a pain,\nso is removing any sort of\lchallenge.\pCome see me again if\nyou end up running out.")
-			  setflag(FLAG_0x0AF)
-			  release
-			  end
-         case NO:
-              msgbox("Suit yourself.")
-			  release
-			  end
+    if (flag(FLAG_GOT_NUZLOCKE_RARE_CANDIES)) {
+        msgbox(format("Come back for more?"))
+        checkitem(ITEM_RARE_CANDY, 1)
+        if (var(VAR_RESULT) == TRUE) {
+            msgbox(format("You still have candies left..."))
+        } else {
+            giveitem(ITEM_RARE_CANDY, 99)
+            msgbox(format("Use them responsibly!"))
+        }
+        release
+        end
     }
+    msgbox(format("Grinding is such a pain, Nuzlocke run or not.\pWho has time to catch a new POKéMON, train it and get it up to speed?\pChildren, that's who!\pAnd we aren't kids anymore! We have jobs and responsibilities!\pI don't want to spend what little time I have training a MEOWTH to use PAY DAY!\pSo how about I get rid of all the grinding in your playthrough?\pWant to take these RARE CANDIES?\pI guess it sort of is cheating, but who cares? Play the game your own way.\pWhat do you say? Would you like to take the RARE CANDIES?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Suit yourself."))
+        release
+        end
+    }
+    giveitem(ITEM_RARE_CANDY, 99)
+    msgbox(format("Use them responsibly!\pWhile grinding is a pain, so is removing any sort of challenge.\pCome see me again if you end up running out."))
+    setflag(FLAG_GOT_NUZLOCKE_RARE_CANDIES)
+    release
+    end
 }
 
 script NuzlockeMeowth {
 lock
 faceplayer
-msgbox("I say you ain't trying if\nyou ain't cheating!\pI-I mean -")
+msgbox(format("I say you ain't trying if you ain't cheating!\pI-I mean -"))
 	playmoncry(SPECIES_MEOWTH, CRY_MODE_NORMAL)
 	delay(40)
-    msgbox("NYAH!\p...Nevermind what I said earlier.")
+    msgbox(format("NYAH!\p...Never mind what I said earlier."))
     release
     end
 }
@@ -47,39 +42,39 @@ msgbox("I say you ain't trying if\nyou ain't cheating!\pI-I mean -")
 script MrNuzlocke {
     lock
     faceplayer
-    if (flag(SYS_FLAGS + 0x2C)) {
+    if (flag(FLAG_SYS_GAME_CLEAR)) {
         msgbox(format("MR. NUZLOCKE: Good work dude."))
-    } elif (flag(FLAG_0x0B1)){
+    } elif (flag(FLAG_GOT_NUZLOCKE_FOCUS_BAND)){
         msgbox(format("MR. NUZLOCKE: Go forth! And let the spirit of Nuzlocke guide you to the top!"))
         release
         end
     }
-    elif (flag(SYS_FLAGS + 0x27) && !(flag(FLAG_0x0B1))){
-        msgbox(format("MR. NUZLOCKE: Incredible! All the badges of the region are yours. You've proven your strength, resilience, and mastery! As a token of the Illustrious House of Nuzlocke, take this Focus Band. It might just save a run when all hope seems lost."))
+    elif (flag(FLAG_BADGE08_GET) && !(flag(FLAG_GOT_NUZLOCKE_FOCUS_BAND))){
+        msgbox(format("MR. NUZLOCKE: Incredible! All the badges of the region are yours. You've proven your strength, resilience, and mastery! As a token of the Illustrious HOUSE OF NUZLOCKE, take this FOCUS BAND. It might just save a run when all hope seems lost."))
         giveitem(ITEM_FOCUS_BAND, 1)
         msgbox(format("Go forth, adventurer! And let the spirit of Nuzlocke guide you to the top!"))
-        setflag(FLAG_0x0B1)
+        setflag(FLAG_GOT_NUZLOCKE_FOCUS_BAND)
         release
         end
-    } elif (flag(FLAG_0x0B0)) {
-        msgbox(format("MR. NUZLOCKE: The Illustrious House of Nuzlocke will always stand as a bastion for any brave soul who dares the challenge. Return to me when you've collected all the badges of this region. There may be something even grander waiting for you at the end of your journey!"))
+    } elif (flag(FLAG_GOT_NUZLOCKE_TM10)) {
+        msgbox(format("MR. NUZLOCKE: The Illustrious HOUSE OF NUZLOCKE will always stand as a bastion for any brave soul who dares the challenge. Return to me when you've collected all the badges of this region. There may be something even grander waiting for you at the end of your journey!"))
         release
         end
     } else {
         msgbox(format("MR. NUZLOCKE: Ah, a new face! Welcome to the world of Nuzlocke! There's a certain magic in it you see... Each encounter, each battle, each victory, every fainted POKéMON - it all has weight, consequence! It's not just a challenge, it's a journey of bonding, loss, and triumph. Why, in a Nuzlocke, every POKéMON you catch is a friend you cherish - until fate decides to take them away... But that's the beauty in it! The uncertainty, the bittersweetness. It makes every victory all the more special! So, are you ready to embrace the adventure with no regrets?"), MSGBOX_YESNO)
         switch (var(VAR_RESULT)){
         case YES:
-            msgbox(format("Excellent! I knew you'd understand. The thrill of a true Nuzlocke adventurer runs deep in you! To honor your commitment to the journey, take this - a token of the House of Nuzlocke."))
+            msgbox(format("Excellent! I knew you'd understand. The thrill of a true Nuzlocke adventurer runs deep in you! To honor your commitment to the journey, take this - a token of the HOUSE OF NUZLOCKE."))
             giveitem(ITEM_TM10, 1)
             msgbox(format("Remember, it's not the strength of the move that matters most - it's the bond with the POKéMON who wields it! Now, go forth! Your Nuzlocke adventure awaits!"))
-            setflag(FLAG_0x0B0)
+            setflag(FLAG_GOT_NUZLOCKE_TM10)
             release
             end
         case NO:
             msgbox(format("Oh, I see... Perhaps the Nuzlocke journey isn't for everyone. But that's alright! Take this anyways."))
             giveitem(ITEM_TM10, 1)
-            msgbox(format("TM10 contains Hidden Power. It's a fitting move, don't you think? Just like in life, its true nature is a mystery until you dig a little deeper. Even if you are not on a Nuzlocke journey, know that the illustrious House of Nuzlocke will always welcome any adventurer!"))
-            setflag(FLAG_0x0B0)
+            msgbox(format("TM10 contains HIDDEN POWER. It's a fitting move, don't you think? Just like in life, its true nature is a mystery until you dig a little deeper. Even if you are not on a Nuzlocke journey, know that the Illustrious HOUSE OF NUZLOCKE will always welcome any adventurer!"))
+            setflag(FLAG_GOT_NUZLOCKE_TM10)
             release
             end
     }
@@ -91,7 +86,7 @@ script MrNuzlocke {
 script testguy {
     lock
     faceplayer
-    msgbox(format("I once beat a Gym Leader with nothing but an ELECTRODE, the move Explosion, and a ballpoint pen."))
+    msgbox(format("I once beat a GYM LEADER with nothing but an ELECTRODE, the move EXPLOSION, and a ballpoint pen."))
     release
     end
 }
@@ -105,7 +100,7 @@ script TheRules {
 
 script HardCoreNuzlocke {
     lock
-    msgbox(format("A variant of the standard Nuzlocke is the Hardcore Nuzlocke playthrough. Under these rules, the battle style must be SET and not SHIFT, you cannot use items in battle aside from held items, and you cannot level your POKéMON past the highest level of the next Gym Leader or Champion. For instance, BROCK's ONIX is Level 14. Your POKéMON cannot exceed that level until you have defeated BROCK. These are the rules of the Hardcore Nuzlocke."))
+    msgbox(format("A variant of the standard Nuzlocke is the Hardcore Nuzlocke playthrough. Under these rules, the battle style must be SET and not SHIFT, you cannot use items in battle aside from held items, and you cannot level your POKéMON past the highest level of the next GYM LEADER or CHAMPION. For instance, BROCK's ONIX is level 14. Your POKéMON cannot exceed that level until you have defeated BROCK. These are the rules of the Hardcore Nuzlocke."))
     release
     end
 }
@@ -143,7 +138,7 @@ faceplayer
 	playmoncry(SPECIES_DODUO, CRY_MODE_NORMAL)
 	delay(40)
     msgbox("DO-DO!")
-    msgbox(format("This DODUO has seen things you people wouldn't believe... Attack ships on fire off the shoulder of CINNABAR. This DODUO has watched Hyper Beams glitter in the dark near Saffron City's gates. All those precious moments will be lost in time like tears in the rain."))
+    msgbox(format("This DODUO has seen things you people wouldn't believe... Attack ships on fire off the shoulder of CINNABAR. This DODUO has watched HYPER BEAMS glitter in the dark near SAFFRON CITY's gates. All those precious moments will be lost in time like tears in the rain."))
     playmoncry(SPECIES_DODUO, CRY_MODE_NORMAL)
 	delay(40)
     release
