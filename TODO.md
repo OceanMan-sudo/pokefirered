@@ -390,7 +390,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
-- [ ] Stats page: the stat the nature raises is red, the one it lowers is blue; neutral natures stay black
+- [ ] Stats page: the stat the nature raises is red, the one it lowers is blue; neutral natures stay black (first try showed green and purple, fixed 29 November)
 - [ ] Options: TEXT SPEED has a fourth choice, INSTANT: messages appear all at once and still wait for A at each pause. Battle messages too
 - [ ] Battles: the pause after each message is about half as long (HP and EXP bars and move animations unchanged)
 - [ ] Move menu: START switches the right-hand box to POWER/… and accuracy (…%), and back. "---" for moves without a set power or that never miss. SELECT still swaps moves

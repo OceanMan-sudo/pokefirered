@@ -6145,6 +6145,15 @@ static s8 GetMonFlavorRelation(struct Pokemon *mon, u8 flavor)
     return sPokeblockFlavorCompatibilityTable[nature * FLAVOR_COUNT + flavor];
 }
 
+// Like GetFlavorRelationByPersonality, but uses the battler's party Pokémon so
+// that a nature set by the nature changer counts (for the confusion berries)
+s8 GetBattlerFlavorRelation(u8 battlerId, u8 flavor)
+{
+    struct Pokemon *party = GetBattlerSide(battlerId) == B_SIDE_PLAYER ? gPlayerParty : gEnemyParty;
+
+    return GetMonFlavorRelation(&party[gBattlerPartyIndexes[battlerId]], flavor);
+}
+
 s8 GetFlavorRelationByPersonality(u32 personality, u8 flavor)
 {
     u8 nature = GetNatureFromPersonality(personality);

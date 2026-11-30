@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-Nothing right now.
+- Owner has more QoL ideas to share (29 November).
 
 ## Needs in-game testing
 

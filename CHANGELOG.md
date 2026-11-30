@@ -122,7 +122,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Clefable: Defense and Sp. Def set to Generation 6 (90→73, 95→90) | Tested |
 | Noctowl Speed 70 (your `master` value was 60; the original is 70) | Tested |
 | QoL: nature colours on the stats page; Instant text speed; battle message pauses halved; START in the move menu shows power and accuracy; low-HP beeping stops after three beeps; no overwrite question when saving; holding B speeds up Pokémon Center healing | Not yet tested |
-| Ability changer, nature changer (raise one stat, lower one) and egg move tutor NPCs, as test copies in Pallet Town. The nature changer keeps gender, shininess and ability | Not yet tested |
+| Ability changer, nature changer (raise one stat, lower one) and egg move tutor NPCs, as test copies in Pallet Town. The nature changer keeps gender, shininess and ability; confusion berries (Figy and others) follow the new nature | Not yet tested |
 | New `pokedex/` folder: a page for each of the 386 Pokémon (type, abilities, stats, evolution, FireRed locations and gifts, every way to learn moves, and what changed from FireRed), generated from the game files | Documentation |
 | More route rewards: a Channeler on Route 8 (east end, near Lavender) teaches Shadow Claw, a Beauty on Route 13 (east end, where Route 12 comes down) teaches Seed Bomb, and a Black Belt in the Saffron Fighting Dojo (by the door) teaches Focus Blast, each once after every trainer there is beaten. Dialogue is a placeholder until each area's pass | Not yet tested |
 | Pichu, Pikachu and Raichu can have Lightning Rod | Not yet tested |

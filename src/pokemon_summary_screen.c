@@ -2565,10 +2565,14 @@ static const u8 *GetStatTextColors(u8 stat)
 {
     s8 effect = GetNatureStatEffect(GetNature(&sMonSummaryScreen->currentMon), stat);
 
+    // The stats window uses the list menu palette: 1 is red, 7 is blue, 10 the shadow
+    static const u8 sNatureUpColors[3]   = {0, 1, 10};
+    static const u8 sNatureDownColors[3] = {0, 7, 10};
+
     if (effect > 0)
-        return sLevelNickTextColors[3];
+        return sNatureUpColors;
     if (effect < 0)
-        return sLevelNickTextColors[2];
+        return sNatureDownColors;
     return sLevelNickTextColors[0];
 }
 
