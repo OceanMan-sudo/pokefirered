@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | Kanto pass: Pallet Town. Developer's Office built (inside and door); owner to test |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Pallet Town text pass: place names in capitals (ROUTE 1, PALLET TOWN), all added lines filled out to the full box width, Fat Man's POKéMON spelling (30 November) |
+| Last finished | Pallet Town south-west flower bed (5x2, no fence or sign); text pass with capitalised place names and full-width lines (30 November) |
 
 ## Learnset progress
 
@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- What goes in Pallet Town's empty south-west corner (left of the Developer's Office, above the west pond)? Options given 30 November
+Nothing right now.
 
 ## Suggested and not yet answered
 
