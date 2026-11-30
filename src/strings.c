@@ -95,6 +95,7 @@ const u8 gText_Cry[] = _("{START_BUTTON}CRY");
 const u8 gText_NextDataCancel[] = _("{A_BUTTON}NEXT DATA {B_BUTTON}CANCEL");
 const u8 gText_Next[] = _("{A_BUTTON}NEXT");
 const u8 gText_CancelPreviousData[] = _("{A_BUTTON}CANCEL {B_BUTTON}PREVIOUS DATA");
+const u8 gText_NextDataPreviousData[] = _("{A_BUTTON}NEXT DATA {B_BUTTON}PREVIOUS DATA");
 const u8 gText_Area[] = _("AREA");
 const u8 gText_Size[] = _("SIZE");
 const u8 gText_AreaUnknown[] = _("AREA UNKNOWN");

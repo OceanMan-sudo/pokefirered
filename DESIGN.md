@@ -162,7 +162,7 @@ It works in wild battles, including legendary and ghost battles. It does not app
 
 - **Stats page:** the stat a nature raises is shown in red, the one it lowers in blue.
 - **Moves page:** selecting a move shows its physical, special or status icon to the right of its power and accuracy.
-- **Pokédex:** after the area page, A shows the Pokémon's level-up moves, then its whole evolution family with how each stage evolves (unseen Pokémon show as ?????). Works for any Pokémon you've seen.
+- **Pokédex:** after the area page, A shows the Pokémon's level-up moves (moves learned on evolving first, marked EV), then its whole evolution family with how each stage evolves (unseen Pokémon show as ?????). Works for any Pokémon you've seen.
 - **L button:** a second registered item. REGISTER in the Bag asks "SELECT or L BUTTON?"; the Bag marks an L item with an "L". DESELECT takes it off either button.
 - **R button:** switches auto run on and off, silently.
 - **Using items from the Bag** (Potions, status heals, Rare Candy, vitamins, PP items and the like): the party screen stays open so you can use another on the same or a different Pokémon. B goes back to the Bag; after the last one it says "That was your last …". TMs, evolution stones and Sacred Ash work as before.
