@@ -23,7 +23,7 @@ script ViridianCity_School_EventScript_Teacher {
 script ViridianCity_School_EventScript_NatureTeacher {
     lock
     faceplayer
-    msgbox(format("Every POKéMON has a nature. It raises one stat and lowers another.\pOn the summary screen, the raised stat is shown in red and the lowered one in blue.\pThey say a POKéMON's nature is part of who it is…\pYet I've heard whispers of someone, somewhere, who can coax a POKéMON into a new one. Curious, isn't it?"))
+    msgbox(format("Every POKéMON has a nature of its own, just like people do.\pA nature raises one stat and lowers another. On the summary screen, the raised stat is shown in red and the lowered one in blue.\pI wonder if there's a way to change a POKéMON's nature?"))
     release
     end
 }
@@ -124,12 +124,12 @@ script ViridianCity_School_EventScript_NotebookItems {
 }
 
 script ViridianCity_School_EventScript_NotebookBattle {
-    msgbox(format("Looked at the notebook!\pIn battle, press START on the move list to see each move's POWER and ACCURACY.\pHold B as a wild battle begins to try to run right away."), MSGBOX_SIGN)
+    msgbox(format("Looked at the notebook!\pIn battle, press START on the move list to see each move's POWER and ACCURACY."), MSGBOX_SIGN)
     end
 }
 
 script ViridianCity_School_EventScript_TeacherNotebook {
-    msgbox(format("It's the teacher's notebook.\pThe second page of OPTIONS has the game's rules, like the level cap."), MSGBOX_SIGN)
+    msgbox(format("It's the teacher's notebook.\pHold B as a wild battle begins to try to run away right away."), MSGBOX_SIGN)
     end
 }
 

@@ -381,16 +381,14 @@ ViridianCity_School_EventScript_Teacher_Text_3:
 
 ViridianCity_School_EventScript_NatureTeacher_Text_0:
 # 26 "data/maps/ViridianCity_School/scripts.pory"
-	.string "Every POKéMON has a nature. It\n"
-	.string "raises one stat and lowers another.\p"
-	.string "On the summary screen, the raised\n"
-	.string "stat is shown in red and the\l"
+	.string "Every POKéMON has a nature of its\n"
+	.string "own, just like people do.\p"
+	.string "A nature raises one stat and lowers\n"
+	.string "another. On the summary screen, the\l"
+	.string "raised stat is shown in red and the\l"
 	.string "lowered one in blue.\p"
-	.string "They say a POKéMON's nature is part\n"
-	.string "of who it is…\p"
-	.string "Yet I've heard whispers of someone,\n"
-	.string "somewhere, who can coax a POKéMON\l"
-	.string "into a new one. Curious, isn't it?$"
+	.string "I wonder if there's a way to change\n"
+	.string "a POKéMON's nature?$"
 
 ViridianCity_School_EventScript_Lass_Text_0:
 # 34 "data/maps/ViridianCity_School/scripts.pory"
@@ -460,15 +458,13 @@ ViridianCity_School_EventScript_NotebookBattle_Text_0:
 	.string "Looked at the notebook!\p"
 	.string "In battle, press START on the move\n"
 	.string "list to see each move's POWER and\l"
-	.string "ACCURACY.\p"
-	.string "Hold B as a wild battle begins to try\n"
-	.string "to run right away.$"
+	.string "ACCURACY.$"
 
 ViridianCity_School_EventScript_TeacherNotebook_Text_0:
 # 132 "data/maps/ViridianCity_School/scripts.pory"
 	.string "It's the teacher's notebook.\p"
-	.string "The second page of OPTIONS has the\n"
-	.string "game's rules, like the level cap.$"
+	.string "Hold B as a wild battle begins to try\n"
+	.string "to run away right away.$"
 
 ViridianCity_School_Text_SallyIntro::
 # 102 "data/maps/ViridianCity_School/scripts.pory"
