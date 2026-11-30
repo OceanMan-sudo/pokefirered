@@ -95,10 +95,10 @@ BerryCustomer_Text_0:
 
 EnigmaFan_Text_0:
 # 25 "data/maps/CeladonCity_BerryHouse/scripts.pory"
-	.string "They sell ENIGMA BERRIES here! Do\n"
-	.string "you know how hard it is to get a\l"
-	.string "hold of an ENIGMA BERRY elsewhere?\l"
-	.string "It's very, very hard!$"
+	.string "I came here hoping to find an ENIGMA\n"
+	.string "BERRY, but they're all sold out!\p"
+	.string "Do you know how hard it is to get a\n"
+	.string "hold of one? It's very, very hard!$"
 
 ErikaFan_Text_0:
 # 33 "data/maps/CeladonCity_BerryHouse/scripts.pory"

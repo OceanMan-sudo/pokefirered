@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pewter City fixes, BERRY prices and OLD ROD POLIWAG done (to test). Next: Route 3 |
+| Current focus | Kanto pass: Pewter City done (Brock tested; grass levels, BERRY HOUSE mats and the rest to test). Next: Route 3 |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Celadon BERRY HOUSE: the ENIGMA fan still talks about buying ENIGMA BERRIES there, which it no longer sells. New line needed.
+Nothing right now.
 
 ## Needs in-game testing
 

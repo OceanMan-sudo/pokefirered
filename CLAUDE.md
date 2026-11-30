@@ -15,6 +15,7 @@ These are the owner's standing instructions.
 5. **Remind the owner to remove the debug menu** before version 1 is finished. Steps are in [TODO.md](TODO.md) under "Removing the debug menu".
 6. **Any chat must be able to carry on.** Follow the steps below.
 7. **When asking the owner to test trainers or wild Pokémon, suggest a test team** (species and levels) that fits that point in the game, so difficulty is checked against a realistic party.
+8. **When describing an area's wild Pokémon, always give their levels** along with the species and chances.
 
 ### Starting and finishing work
 
