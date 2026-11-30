@@ -27,7 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Pewter City | Grass | 4–6 | 15% |
+| Pewter City | Grass | 4–6 | 20% |
 | Pokémon Tower 3F | Grass | 13–19 | 39% |
 | Route 2 | Grass | 3 | 10% |
 

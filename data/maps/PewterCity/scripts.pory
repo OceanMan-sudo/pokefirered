@@ -871,7 +871,7 @@ PewterCity_Movement_WalkInPlaceLeft::
 script PewterOldLady {
     lock
     faceplayer
-    msgbox(format("The Museum's landscaping has been sloppy as of late. I've seen wild POKeMON in the tall grass there!"))
+    msgbox(format("The MUSEUM's landscaping has been sloppy as of late. I've seen wild POKéMON in the tall grass there!"))
     release
     end
 }
@@ -879,23 +879,20 @@ script PewterOldLady {
 script PewterHiker {
     lock
     faceplayer
-    msgbox(format("PEWTER CITY is a great place for us Hikers since we're right at the base of MT. MOON. I heard you can find rare POKeMON like ONIX and CLEFAIRY in there!"))
+    msgbox(format("PEWTER CITY is a great place for us HIKERS since we're right at the base of MT. MOON. I heard you can find rare POKéMON like ONIX and CLEFAIRY in there!"))
     release
     end
 }
 
 script PewterBerryHouse {
-    lock
-    faceplayer
-    msgbox(format("PEWTER CITY Berry House"))
-    release
+    msgbox("PEWTER CITY BERRY HOUSE", MSGBOX_SIGN)
     end
 }
 
 script PewterSuperNerd {
 	lock
 	faceplayer
-	msgbox(format("There's someone in the museum trying to pawn off his OLD AMBER. He thinks it can be revived into a rare POKéMON. If only I could cut this pesky little bush, I could take the OLD AMBER and revive it in VERMILLION CITY!"))
+	msgbox(format("There's someone in the MUSEUM trying to give away his OLD AMBER. He thinks it can be revived into a rare POKéMON. If only I could cut this pesky little bush, I could take the OLD AMBER and revive it in VERMILION CITY!"))
 	release
 	end
 }

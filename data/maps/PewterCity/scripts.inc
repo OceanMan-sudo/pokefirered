@@ -1761,52 +1761,46 @@ PewterHiker::
 
 PewterBerryHouse::
 # 888 "data/maps/PewterCity/scripts.pory"
-	lock
-# 889 "data/maps/PewterCity/scripts.pory"
-	faceplayer
-# 890 "data/maps/PewterCity/scripts.pory"
-	msgbox PewterBerryHouse_Text_0
-# 891 "data/maps/PewterCity/scripts.pory"
-	release
+	msgbox PewterBerryHouse_Text_0, MSGBOX_SIGN
 	end
 
 
 PewterSuperNerd::
-# 896 "data/maps/PewterCity/scripts.pory"
+# 893 "data/maps/PewterCity/scripts.pory"
 	lock
-# 897 "data/maps/PewterCity/scripts.pory"
+# 894 "data/maps/PewterCity/scripts.pory"
 	faceplayer
-# 898 "data/maps/PewterCity/scripts.pory"
+# 895 "data/maps/PewterCity/scripts.pory"
 	msgbox PewterSuperNerd_Text_0
-# 899 "data/maps/PewterCity/scripts.pory"
+# 896 "data/maps/PewterCity/scripts.pory"
 	release
 	end
 
 
 PewterOldLady_Text_0:
 # 874 "data/maps/PewterCity/scripts.pory"
-	.string "The Museum's landscaping has been\n"
+	.string "The MUSEUM's landscaping has been\n"
 	.string "sloppy as of late. I've seen wild\l"
-	.string "POKeMON in the tall grass there!$"
+	.string "POKéMON in the tall grass there!$"
 
 PewterHiker_Text_0:
 # 882 "data/maps/PewterCity/scripts.pory"
 	.string "PEWTER CITY is a great place for us\n"
-	.string "Hikers since we're right at the base\l"
-	.string "of MT. MOON. I heard you can find\l"
-	.string "rare POKeMON like ONIX and\l"
+	.string "HIKERS since we're right at the\l"
+	.string "base of MT. MOON. I heard you can\l"
+	.string "find rare POKéMON like ONIX and\l"
 	.string "CLEFAIRY in there!$"
 
 PewterBerryHouse_Text_0:
-# 890 "data/maps/PewterCity/scripts.pory"
-	.string "PEWTER CITY Berry House$"
+# 888 "data/maps/PewterCity/scripts.pory"
+	.string "PEWTER CITY BERRY HOUSE$"
 
 PewterSuperNerd_Text_0:
-# 898 "data/maps/PewterCity/scripts.pory"
-	.string "There's someone in the museum trying\n"
-	.string "to pawn off his OLD AMBER. He\l"
+# 895 "data/maps/PewterCity/scripts.pory"
+	.string "There's someone in the MUSEUM trying\n"
+	.string "to give away his OLD AMBER. He\l"
 	.string "thinks it can be revived into a rare\l"
 	.string "POKéMON. If only I could cut this\l"
 	.string "pesky little bush, I could take the\l"
 	.string "OLD AMBER and revive it in\l"
-	.string "VERMILLION CITY!$"
+	.string "VERMILION CITY!$"

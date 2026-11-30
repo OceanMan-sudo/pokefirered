@@ -68,25 +68,21 @@ PewterBerryHouse_Mart::
     .2byte ITEM_PERSIM_BERRY
 # 40 "data/maps/PewterCity_BerryHouse/scripts.pory"
     .2byte ITEM_NONE
-# 41 "data/maps/PewterCity_BerryHouse/scripts.pory"
-    release
-# 42 "data/maps/PewterCity_BerryHouse/scripts.pory"
-    end
 
 StockingUp_Text_0:
 # 5 "data/maps/PewterCity_BerryHouse/scripts.pory"
 	.string "I'm stocking up on PECHA and PERSIM\n"
 	.string "BERRIES before my hike through MT.\l"
-	.string "MOON. I don't want to poisoned or\l"
-	.string "confused by the wild ZUBAT!$"
+	.string "MOON. I don't want to be poisoned\l"
+	.string "or confused by the wild ZUBAT!$"
 
 PewterKantoBerries_Text_0:
 # 13 "data/maps/PewterCity_BerryHouse/scripts.pory"
-	.string "Berries don't grow as well in KANTO\n"
+	.string "BERRIES don't grow as well in KANTO\n"
 	.string "as they do in other regions.\l"
-	.string "Luckily the Berry Sisters have\l"
+	.string "Luckily the BERRY SISTERS have\l"
 	.string "opened up shop in a few areas to\l"
-	.string "sell all sorts of berries.$"
+	.string "sell all sorts of BERRIES.$"
 
 PewterBerrySister_Text_0:
 # 21 "data/maps/PewterCity_BerryHouse/scripts.pory"

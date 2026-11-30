@@ -91,21 +91,22 @@ PewterCity_PokemonCenter_1F_EventScript_GBAKid2::
 # 46 "data/maps/PewterCity_PokemonCenter_1F/scripts.pory"
 	end
 
-SunkirnTip::
+SunkernTip::
 # 50 "data/maps/PewterCity_PokemonCenter_1F/scripts.pory"
 	lock
 # 51 "data/maps/PewterCity_PokemonCenter_1F/scripts.pory"
 	faceplayer
 # 52 "data/maps/PewterCity_PokemonCenter_1F/scripts.pory"
-	msgbox SunkirnTip_Text_0
+	msgbox SunkernTip_Text_0
 # 53 "data/maps/PewterCity_PokemonCenter_1F/scripts.pory"
 	release
 	end
 
 
-SunkirnTip_Text_0:
+SunkernTip_Text_0:
 # 52 "data/maps/PewterCity_PokemonCenter_1F/scripts.pory"
-	.string "Did you know that SUNKIRN now\n"
-	.string "evolves into a GRASS and FIRE-TYPE\l"
-	.string "POKéMON? I think I saw some hiding\l"
-	.string "in the grass near the Museum.$"
+	.string "Did you know that SUNKERN now\n"
+	.string "evolves into a GRASS- and\l"
+	.string "FIRE-type POKéMON? I think I saw\l"
+	.string "some hiding in the grass near the\l"
+	.string "MUSEUM.$"
