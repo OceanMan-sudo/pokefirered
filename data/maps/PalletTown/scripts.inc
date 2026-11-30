@@ -982,6 +982,24 @@ PalletTownGirl::
 	end
 
 
+PalletTown_EventScript_DevOfficeSign::
+# 514 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_EventScript_DevOfficeSign_Text_0, MSGBOX_SIGN
+	end
+
+
+PalletTown_EventScript_DevOfficeScientist::
+# 520 "data/maps/PalletTown/scripts.pory"
+	lock
+# 521 "data/maps/PalletTown/scripts.pory"
+	faceplayer
+# 522 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_EventScript_DevOfficeScientist_Text_0
+# 523 "data/maps/PalletTown/scripts.pory"
+	release
+	end
+
+
 PalletTown_EventScript_HelloSign_Text_0:
 # 460 "data/maps/PalletTown/scripts.pory"
 	.string "Welcome to the world of {COLOR RED}{SHADOW LIGHT_RED}Super\n"
@@ -1013,3 +1031,13 @@ PalletTownGirl_Text_0:
 	.string "construction! It felt like Pallet\l"
 	.string "Town was a testing ground of sorts\l"
 	.string "for the region.$"
+
+PalletTown_EventScript_DevOfficeSign_Text_0:
+# 514 "data/maps/PalletTown/scripts.pory"
+	.string "DEVELOPER'S OFFICE$"
+
+PalletTown_EventScript_DevOfficeScientist_Text_0:
+# 522 "data/maps/PalletTown/scripts.pory"
+	.string "Hey kid, I'm on break.\p"
+	.string "Stop by later if you want to hear\n"
+	.string "about some of what we've worked on.$"

@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pallet Town. Preview shown (not applied): 6 rows taller, a pond in a shaded patch in the south-east, a house below Oak's lab fence. Waiting for the owner's go-ahead |
+| Current focus | Kanto pass: Pallet Town. New layout applied (48x26): surfable pond in the south-east, Developer's Office below Oak's lab fence with a scientist blocking it until the POKéDEX. Next: what the office is inside |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Pallet Town text: typo fixes, new lines for the Picnicker and New Home 1's woman; the berry kid's flag moved to `FLAG_GOT_CHERI_BERRY_PALLET` (30 November) |
+| Last finished | Pallet Town 6 rows taller with the south-east pond and the Developer's Office (mailbox sign, scientist on break) (30 November) |
 
 ## Learnset progress
 
@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-Nothing right now.
+- The Developer's Office (Pallet Town, below Oak's lab) has no inside yet: its door leads nowhere once the scientist leaves. What should be in it?
 
 ## Suggested and not yet answered
 

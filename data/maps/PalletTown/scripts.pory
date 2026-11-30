@@ -509,3 +509,17 @@ script PalletTownGirl {
     release
     end
 }
+
+script PalletTown_EventScript_DevOfficeSign {
+    msgbox("DEVELOPER'S OFFICE", MSGBOX_SIGN)
+    end
+}
+
+# Stands in front of the Developer's Office door; hidden once the player has the POKéDEX (FLAG_SYS_POKEDEX_GET)
+script PalletTown_EventScript_DevOfficeScientist {
+    lock
+    faceplayer
+    msgbox(format("Hey kid, I'm on break.\pStop by later if you want to hear about some of what we've worked on."))
+    release
+    end
+}
