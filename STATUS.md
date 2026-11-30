@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Move tutors: plan decided (see [TODO.md](TODO.md)); most of it happens during the Kanto pass and post-game. Route 25 reward is the first piece |
+| Current focus | Pokémon data is done for now (learnsets, stats, pre-game tutors, reference pages). Next on the roadmap is the town-by-town Kanto pass in [TODO.md](TODO.md); the owner picks when to start |
 | Next step | Owner tests the three new route rewards and Pikachu's Lightning Rod, and looks over the new [pokedex/](pokedex/README.md) pages. Pokémon balancing is done for now (adjust along the way). The NPC reworks (Body Slam, Swords Dance, Tailwind) wait for the Kanto pass; the post-game tutor slots wait for the post-game part |
 | Last finished | [pokedex/](pokedex/README.md) reference pages for all 386 Pokémon (29 November). Route rewards on Route 8, Route 13 and the Fighting Dojo the same day |
 
