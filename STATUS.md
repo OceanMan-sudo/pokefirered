@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Viridian Forest: Sammy gets only a Pinsir; the owner suggested level 4, Claude suggested 6–7 (level 4 hits a level 10 starter for about 4 HP). Sammy still has the 3-Pokémon team until this is settled. Charlie now ends with Kakuna 10.
+Nothing right now.
 
 ## Needs in-game testing
 
