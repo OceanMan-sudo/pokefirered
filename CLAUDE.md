@@ -14,6 +14,7 @@ These are the owner's standing instructions.
 4. The owner is new to the terminal. Give copy-and-paste commands and plain explanations.
 5. **Remind the owner to remove the debug menu** before version 1 is finished. Steps are in [TODO.md](TODO.md) under "Removing the debug menu".
 6. **Any chat must be able to carry on.** Follow the steps below.
+7. **When asking the owner to test trainers or wild Pokémon, suggest a test team** (species and levels) that fits that point in the game, so difficulty is checked against a realistic party.
 
 ### Starting and finishing work
 

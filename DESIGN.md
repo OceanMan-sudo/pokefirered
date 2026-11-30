@@ -381,7 +381,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
   - Route 25: a Cooltrainer at the west end, beside the bottom bush by the hedge, teaches Icy Wind.
   - Route 8: a Channeler near the Lavender end teaches Shadow Claw.
   - Route 13: a Beauty at the east end teaches Seed Bomb.
-  - Viridian Forest: the Bug Catcher leader in the north gatehouse (to Pewter), by the forest door, gives a SILVER POWDER (an item, not a move) once all five Bug Catchers in the forest are beaten. He says how many are left.
+  - Viridian Forest: a Bug Catcher in the north gatehouse (to Pewter), by the forest door, gives a SILVER POWDER (an item, not a move) once all five Bug Catchers in the forest are beaten. He says how many are left.
   - Saffron Fighting Dojo: a Black Belt by the door teaches Focus Blast once everyone inside, the Master included, is beaten. He says how many trainers are left until then.
 - **Route 15 House of Elements:** Ice Punch, Fire Punch and Thunder Punch tutors, unlimited use. Compatibility follows newer official games (89 Pokémon for Fire Punch, 104 for Ice Punch, 109 for Thunder Punch).
 
