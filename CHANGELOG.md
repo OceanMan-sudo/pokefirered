@@ -121,6 +121,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Fairy label and TM disc color; Fairy added to the Pokédex type order and the trade board; Hidden Power cannot be Fairy | Partly tested (trade board and Hidden Power not checked) |
 | Clefable: Defense and Sp. Def set to Generation 6 (90→73, 95→90) | Tested |
 | Noctowl Speed 70 (your `master` value was 60; the original is 70) | Tested |
+| One Pokédex: the Kanto-only list is gone, NUMERICAL MODE lists every Pokémon, the counts are just SEEN and OWNED, and Oak and the rival no longer say "NATIONAL" | Not yet tested |
 | Pokédex has two more pages after the area page: level-up moves and the evolution family (unseen Pokémon shown as ?????) | Not yet tested |
 | Summary moves page shows a physical, special or status icon beside the selected move's power and accuracy | Tested |
 | L uses a second registered item (REGISTER asks SELECT or L), R toggles auto run silently; the help menu is gone and BUTTON MODE is NORMAL or L=A | Tested |

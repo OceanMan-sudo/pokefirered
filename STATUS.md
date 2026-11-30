@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Easy quality-of-life features (owner, 29 November): first batch built, waiting for testing. The Kanto pass comes after |
-| Next step | Owner tests the new Pokédex pages (steps in [TODO.md](TODO.md)); layout may need a tweak from screenshots. Then the Kanto pass |
-| Last finished | Pokédex pages: B now goes back one page (29 November) |
+| Current focus | Choosing the next phase (29 November): QoL and Pokémon data are done; Phase 5 leftovers, then the Kanto pass |
+| Next step | Owner tests the single Pokédex and B on the new pages, and picks the next phase (options sent 29 November) |
+| Last finished | One Pokédex (Kanto list removed); Pokédex pages B goes back one page (29 November) |
 
 ## Learnset progress
 
@@ -26,7 +26,6 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Pokédex: drop the Kanto list and call the National one just "POKéDEX" (owner's idea, 29 November). Feasible; waiting for a yes. Getting the National Dex at the start was checked: nothing gets locked out (details in [DESIGN.md](DESIGN.md)).
 
 ## Needs in-game testing
 

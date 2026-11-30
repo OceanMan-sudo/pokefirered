@@ -112,7 +112,7 @@ Do these before changing teams area by area, so work is not redone.
 - [x] TM list: seven moves swapped, TM/HM compatibility rebuilt from Generations 1–9
 - [x] Egg moves updated from the same games (some have no parent until level-up lists change)
 - [x] Level-up learnsets reset to the original FireRed lists
-- [ ] Rebuild level-up learnsets from your old lists, group by group (show each group before adding it). Teams without hand-picked moves use level-up moves
+- [x] Rebuild level-up learnsets from your old lists, group by group (all three generations done 29 November) (show each group before adding it). Teams without hand-picked moves use level-up moves
   - [x] Bulbasaur, Charmander and Squirtle families
   - [x] Caterpie, Weedle and Pidgey families
   - [x] Rattata, Spearow and Ekans families
@@ -169,7 +169,7 @@ Do these before changing teams area by area, so work is not redone.
   - Philosophy: when in doubt, compare the old list with the current games. Changes should make sense, keep each Pokémon recognizable and keep its flavor
 - [ ] Move relearner: make it available later or harder to use, so strong level 1 moves are not free right after evolving (details to agree). Plan on it not being free in Cerulean City
 - [x] Evolution moves (learned on evolving at any level); first used by Butterfree and Beedrill
-- [ ] Review abilities group by group alongside the learnsets
+- [x] Review abilities group by group alongside the learnsets (done with the learnsets)
   - [x] Starters (no change), Caterpie and Weedle families (Butterfree: Tinted Lens; Beedrill: Adaptability), Pidgey family (keeps Keen Eye only; Technician judged too strong)
   - [x] Rattata and Ekans families (no change), Spearow family (Fearow: Sniper in place of Keen Eye)
   - [x] Pikachu family (no change), Sandshrew family (second ability Sand Rush), Nidoran♀ family (Nidoqueen: Sheer Force in place of Rough Skin)
@@ -212,9 +212,9 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Mightyena (Moxie), Beautifly (Tinted Lens); Zigzagoon, Linoone and Dustox no change
 - [x] A generated `pokedex/` folder (index plus one page per Pokémon) with types, base stats, abilities, evolution, level-up, TM/HM, tutor and egg moves, locations, and what changed from the original game (29 November). Rebuilt by `python3 dev_scripts/make_pokedex.py` after each change
 - [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
-- [ ] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work
-- [ ] Energy Ball: no level-up spot for now; consider it as a move tutor move (owner, 28 November). Celebi learns it at 35. Candidates later: Vileplume, Bellossom, Ludicolo, Cradily
-- [ ] Egg move tutor: teaches a Pokémon its egg moves, since breeding comes late (owner, 28 November)
+- [x] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work (Dazzle Gleam and Fae Voice are TM/level-up only where they fit; see LEARNSETS.md)
+- [x] Energy Ball: planned as a post-game tutor move (29 November); Celebi and Ludicolo also learn it by level. Originally: no level-up spot for now; consider it as a move tutor move (owner, 28 November). Celebi learns it at 35. Candidates later: Vileplume, Bellossom, Ludicolo, Cradily
+- [x] Egg move tutor: built and tested 29 November (`EventScript_EggMoveTutor`); its home is chosen during the Kanto pass
 - [ ] Legendary beasts: stop them roaming and give them a proper encounter instead (owner, 28 November; later)
 - [ ] Decide whether the 7 remaining friendship evolutions should change
 - [ ] Plan where each missing Pokémon will come from (list at the end)
@@ -390,6 +390,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Pokédex: one list only. The table of contents shows NUMERICAL MODE (all Pokémon) with no Kanto entry, and SEEN/OWNED show one count each. Oak's rating and the Four Island rival no longer say "NATIONAL"
 - [ ] Pokédex: open a seen Pokémon, A for the area page, A again for LEVEL-UP MOVES (three columns, moves learned on evolving first, marked EV), A again for EVOLUTION (the whole family with how each evolves; this Pokémon highlighted; unseen ones show ?????), A again leaves to the list. B goes back one page (evolution to moves, moves to area, area to entry). Page changes should be clean (no stray graphics for a frame), and the bottom bar reads NEXT DATA / PREVIOUS DATA on the area and moves pages, CANCEL / PREVIOUS DATA on the evolution page (fixed 29 November). Try Eevee (five evolutions), Pichu/Pikachu, a non-evolver, a trade evolution, and the same from a category page
 - [x] L button: in the Bag's Key Items, REGISTER asks SELECT or L BUTTON; an item on L shows "L" in the list and is used by pressing L in the field (with nothing on L you get the "can be registered" message). DESELECT clears it. Registering an item to one button takes it off the other. The Bicycle swap keeps working
 - [x] R button: toggles auto run with no sound (sounds removed 29 November)
