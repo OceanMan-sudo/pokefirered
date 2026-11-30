@@ -524,7 +524,7 @@ script PalletTown_EventScript_DevOfficeScientist {
     end
 }
 
-# Little boy by the south-east pond
+# Old man by the south-east pond
 script PalletTown_EventScript_NostalgicBoy {
     lock
     faceplayer

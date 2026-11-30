@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pallet Town. Developer's Office built (inside and door); owner to test |
-| Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Pallet Town: the owner's little boy by the south-east pond now has his nostalgia speech; Oak's right-hand aide talks about the POKéDEX (30 November) |
+| Current focus | Kanto pass: Pallet Town finished for now (owner to test the TODO list). Next stop: Route 1 |
+| Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
+| Last finished | Pallet Town: an old man by the south-east pond gives a nostalgia speech. Pallet Town is done for now; Oak's right-hand aide talks about the POKéDEX (30 November) |
 
 ## Learnset progress
 
