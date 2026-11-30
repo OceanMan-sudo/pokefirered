@@ -149,7 +149,7 @@ Build, open `pokefirered.gba` in an emulator, and check the feature. If you save
 - **Evolution moves** use `EVOLUTION_MOVE(move)` (stored as level 0) and are the one exception: place each where the species' usual evolution level falls, because wild and trainer Pokémon get moves in list order. They are taught by `MonTryLearningEvolutionMove` (`src/pokemon.c`), called from `src/evolution_scene.c`.
 - **At most 25 level-up moves** per Pokémon (`MAX_LEVEL_UP_MOVES`, raised from 20 on 28 November 2026). Moves past the limit are still learned by levelling, but the move relearner and the Day Care check ignore them. The relearner's lists in `src/learn_move.c` hold one more entry for CANCEL, with a padding byte that keeps `bg1TilemapBuffer` 4-byte aligned.
 - **At most 32 egg moves** per Pokémon (`EGG_MOVES_ARRAY_COUNT` in `include/constants/daycare.h`); the game ignores any beyond that.
-- **Wild encounters:** tables ending in `_FireRed` or `_LeafGreen` apply to that version only. Tables with other names (the three new ones) apply to both. Slot counts are fixed: 12 land, 5 surf, 5 Rock Smash, 10 fishing.
+- **Wild encounters:** when the owner asks about encounters, answer for the FireRed tables only. Tables ending in `_FireRed` or `_LeafGreen` apply to that version only. Tables with other names (the three new ones) apply to both. Slot counts are fixed: 12 land, 5 surf, 5 Rock Smash, 10 fishing.
 - **`.pal` files** need Windows (CRLF) line endings. `.gitattributes` handles this.
 - **File names are case-sensitive** on some computers even though Windows ignores it (see BUG-10).
 - **Flags and variables** are part of the save file. Adding flags beyond the current end changes the save layout.

@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pallet Town finished for now (owner to test the TODO list). Next stop: Route 1 |
+| Current focus | Kanto pass: Viridian City (reviewing the owner's changes). Pallet Town done for now; Route 1 needed only a Pidgey level fix |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
-| Last finished | Pallet Town: an old man by the south-east pond gives a nostalgia speech. Pallet Town is done for now; Oak's right-hand aide talks about the POKéDEX (30 November) |
+| Last finished | Route 1 (FireRed): Pidgey back to levels 2–5 (30 November) |
 
 ## Learnset progress
 
