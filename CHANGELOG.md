@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 187 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 188 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -123,8 +123,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Noctowl Speed 70 (your `master` value was 60; the original is 70) | Tested |
 | One Pokédex: the Kanto-only list is gone, NUMERICAL MODE lists every Pokémon, the counts are just SEEN and OWNED, and Oak and the rival no longer say "NATIONAL" | Not yet tested |
 | Pokédex has two more pages after the area page: level-up moves and the evolution family (unseen Pokémon shown as ?????) | Not yet tested |
-| First new overworld sprite: Cynthia (from an Essentials sheet, halved to FRLG size, own palette), with a temporary test NPC in Pallet Town | Tested (looks and walks right) |
-| First new trainer and battle picture: CHAMPION CYNTHIA (DP sprite fitted to 64x64 by removing 15 rows below the head; the shin crop looked wrong in game), a temporary test battle in Pallet Town with a level 5 Umbreon, Champion music | Not yet tested |
+| First new overworld sprite: Cynthia (from an Essentials sheet, halved to FRLG size, own palette), kept for later use (a test NPC in Pallet Town and a test trainer battle worked, then were removed) | Tested |
 | Summary moves page shows a physical, special or status icon beside the selected move's power and accuracy | Tested |
 | L uses a second registered item (REGISTER asks SELECT or L), R toggles auto run silently; the help menu is gone and BUTTON MODE is NORMAL or L=A | Tested |
 | Items used from the Bag keep the party screen open while you have more ("That was your last …" after the last one) | Tested |

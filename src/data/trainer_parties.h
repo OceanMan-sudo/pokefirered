@@ -11038,14 +11038,6 @@ static const struct TrainerMonItemCustomMoves sParty_ChampionRematchCharmander[]
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_Cynthia[] = {
-    {
-        .iv = 255,
-        .lvl = 5,
-        .species = SPECIES_UMBREON,
-    },
-};
-
 static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
     {
         .iv = 50,

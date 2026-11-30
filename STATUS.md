@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Setting goals for the Kanto pass (feel like FireRed, spiced up). Owner asked what graphics work is possible (answered 29 November) |
-| Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex and the Cynthia battle |
-| Last finished | Cynthia's walking sprite (tested) and a temporary test battle against her in Pallet Town (29 November) |
+| Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
+| Last finished | Cynthia test finished: walking sprite kept (`OBJ_EVENT_GFX_CYNTHIA`, maybe for a legend event); test NPC and trainer battle removed (29 November) |
 
 ## Learnset progress
 
