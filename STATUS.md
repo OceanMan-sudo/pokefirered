@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Viridian Forest and its gatehouses, reviewed 30 November; waiting on the owner's picks (see its row in [TODO.md](TODO.md)) |
+| Current focus | Kanto pass: Viridian Forest done (teams, wild levels, SILVER POWDER reward), owner to test. Next: Pewter City |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Pallet Town clear-water pond and CLAUDE the PORYGON, both tested (30 November) |
 
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Viridian Forest: reward prize and giver, trainer teams, wild levels (see its row in [TODO.md](TODO.md)).
+Nothing right now.
 
 ## Needs in-game testing
 
@@ -34,6 +34,7 @@ Nothing right now.
 - Rebuilt level-up lists: Generation 3 is now done, so they are ready to test.
 - Passed 29 November: Lightning Rod, the Route 25 reward, stat round 1 and Noctowl.
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
+- New 30 November: Viridian Forest teams, wild levels and the SILVER POWDER reward (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 
