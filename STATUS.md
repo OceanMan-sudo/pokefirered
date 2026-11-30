@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pallet Town. Map made 10 rows taller (48x30) so the owner can add houses and people in the south in Porymap |
+| Current focus | Kanto pass: Pallet Town. Owner added a blue house (west), a path, an orange house and flower beds (south); Claude tidied the tiles. Neither new house has a door that leads anywhere yet (asked whether they need insides) |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Pallet Town expanded south (rows 17–26 are new open grass; the Fat Man and the berry kid moved down with the bottom edge). Cynthia's walking sprite kept, her test NPC and battle removed (29 November) |
+| Last finished | Pallet Town south tidy-up: blue house roof hole fixed, shaded grass around the blue house and both flower beds, Route 21's copy of the Fat Man moved to match (30 November) |
 
 ## Learnset progress
 
@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-Nothing right now.
+- Pallet Town's two new houses (blue at the west, orange at the south-east): enterable with insides, or just scenery? What should they be?
 
 ## Suggested and not yet answered
 
