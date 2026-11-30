@@ -22,7 +22,7 @@ text PicnickerSallyIntro {
 }
 
 text PicnickerSallyDefeated {
-    "One trainer down, many more to go!"
+    "One trainer down,\nmany more to go!"
 }
 
 text PicnickerSallyPostBattle {
