@@ -18,3 +18,32 @@ Route2_ViridianForest_NorthEntrance_Text_CanCancelEvolution::
     .string "It's a technique for raising\n"
     .string "POKéMON the way they are.$"
 
+
+Route2_ViridianForest_NorthEntrance_Text_LeaderSomeLeft::
+	.string "I'm the leader of the BUG CATCHERS\n"
+	.string "in VIRIDIAN FOREST.\p"
+	.string "Beat every one of my crew and I'll\n"
+	.string "give you something nice.\p"
+	.string "There are still {STR_VAR_1} of them\n"
+	.string "waiting for you in there!$"
+
+Route2_ViridianForest_NorthEntrance_Text_LeaderOneLeft::
+	.string "I'm the leader of the BUG CATCHERS\n"
+	.string "in VIRIDIAN FOREST.\p"
+	.string "You've beaten almost all of my crew!\n"
+	.string "Just one more is left in there!$"
+
+Route2_ViridianForest_NorthEntrance_Text_LeaderBeatEveryone::
+	.string "Whoa! You beat my whole crew,\n"
+	.string "even SAMMY and his PINSIR!\p"
+	.string "You earned this. Take it!$"
+
+Route2_ViridianForest_NorthEntrance_Text_LeaderExplainPowder::
+	.string "SILVER POWDER makes BUG-type moves\n"
+	.string "stronger when a POKéMON holds it.\p"
+	.string "BUG POKéMON are tougher than\n"
+	.string "people think!$"
+
+Route2_ViridianForest_NorthEntrance_Text_LeaderBagFull::
+	.string "Your BAG is full!\n"
+	.string "Make some room and come back.$"

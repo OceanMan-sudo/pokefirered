@@ -381,6 +381,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
   - Route 25: a Cooltrainer at the west end, beside the bottom bush by the hedge, teaches Icy Wind.
   - Route 8: a Channeler near the Lavender end teaches Shadow Claw.
   - Route 13: a Beauty at the east end teaches Seed Bomb.
+  - Viridian Forest: the Bug Catcher leader in the north gatehouse (to Pewter), by the forest door, gives a SILVER POWDER (an item, not a move) once all five Bug Catchers in the forest are beaten. He says how many are left.
   - Saffron Fighting Dojo: a Black Belt by the door teaches Focus Blast once everyone inside, the Master included, is beaten. He says how many trainers are left until then.
 - **Route 15 House of Elements:** Ice Punch, Fire Punch and Thunder Punch tutors, unlimited use. Compatibility follows newer official games (89 Pokémon for Fire Punch, 104 for Ice Punch, 109 for Thunder Punch).
 
@@ -520,6 +521,7 @@ The rival and Champion teams are unchanged. Full movesets for changed trainers a
 - **Cerulean Battle House** (levels 15–16): Youngster Jamie, Black Belt Rogan, Hiker Jones.
 - **Saffron Battle House** (levels 34–37): Brendan, May, Cooltrainer Duke, Cooltrainer Sylvia.
 - **Route 2:** Picnicker Sally (level 5).
+- **Viridian Forest:** all five Bug Catchers have new teams (levels 7–10); Sammy, the last one before the exit, has a lone level 6 Pinsir.
 - **Route 24 (Nugget Bridge):** five of the battles are now double battles.
 - **Rocket Hideout:** Giovanni leads with Persian.
 
@@ -529,7 +531,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 
 | Location | Pokémon (level range) |
 |---|---|
-| Viridian Forest | **Grass/floor:** Caterpie 4–5, Weedle 4, Pineco 5, Spinarak 3, Ledyba 3, Metapod 5, Kakuna 4–5, Pikachu 3–5, Pidgeotto 8 |
+| Viridian Forest | **Grass/floor:** Caterpie 4–5, Weedle 4, Pineco 5, Spinarak 4–5, Ledyba 4–5, Metapod 5, Kakuna 4–5, Pikachu 3–5, Pidgeotto 8 |
 | Mt Moon 1F | **Grass/floor:** Zubat 7–8, Geodude 7–9, Teddiursa 9, Phanpy 9, Paras 7–8, Cleffa 7, Clefairy 8 |
 | Mt Moon B1F | **Grass/floor:** Paras 5–10, Parasect 10 |
 | Mt Moon B2F | **Grass/floor:** Zubat 8–11, Geodude 9–10, Teddiursa 9, Phanpy 9, Paras 10–12, Clefairy 10–12, Cleffa 11 |

@@ -126,8 +126,9 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Pallet Town text fixes: typos (different, microtransactions, POKéMON) and stray spaces at line starts; the berry kid now uses a normal flag (`FLAG_GOT_CHERI_BERRY_PALLET`) instead of the save's last flag, so an old save gets the berry once more | Not yet tested |
 | New lines for Pallet Town's Picnicker ("…a testing ground of sorts for the region.") and New Home 1's woman ("New developments can be seen in many cities and routes…") | Not yet tested |
 | Pallet Town 6 rows taller (48x26): a surfable pond in the south-east (the light lawn there now ends below the two houses), and a Developer's Office below Oak's lab fence with a mailbox sign and a scientist blocking the door until you have the POKéDEX (`FLAG_SYS_POKEDEX_GET` hides him). Route 21's copy of the Fat Man moved to match | Not yet tested |
-| Pallet Town: the south-east pond now uses the clear pond water from Viridian City (still surfable and fishable) instead of sea water | Not yet tested |
-| Developer's Office: CLAUDE the PORYGON, a new overworld sprite (from Dragoon's Kanto overworld sheet for TSR, supplied by the owner). Talking to it plays PORYGON's cry, shows "PORYY!" and marks PORYGON as seen in the POKéDEX. A scientist beside it introduces CLAUDE as the artificial assistant that helped develop the game | Not yet tested |
+| Pallet Town: the south-east pond now uses the clear pond water from Viridian City (still surfable and fishable) instead of sea water | Tested |
+| Developer's Office: CLAUDE the PORYGON, a new overworld sprite (from Dragoon's Kanto overworld sheet for TSR, supplied by the owner). Talking to it plays PORYGON's cry, shows "PORYY!" and marks PORYGON as seen in the POKéDEX. A scientist beside it introduces CLAUDE as the artificial assistant that helped develop the game | Tested |
+| Viridian Forest: new Bug Catcher teams (Rick Caterpie/Weedle 7, Doug Spinarak/Ledyba 8, Anthony Pineco/Ledyba 9, Charlie Pineco 9, Metapod 10, Kakuna 10; Sammy, the last before the exit, a lone Pinsir 6); wild Spinarak and Ledyba now level 4–5 (were 3); a Bug Catcher leader in the north gatehouse gives a SILVER POWDER once all five are beaten (`FLAG_GOT_VIRIDIAN_FOREST_SILVER_POWDER`) | Not yet tested |
 | Developer's Office inside: an office with desks and computers (Celadon Condominiums tiles), where five staff talk about the Fairy type and new type chart, the Repel prompt and reusing items, the Physical/Special split, Sunflora's change, the many smaller adjustments, and enjoying the journey | Not yet tested |
 | Viridian City: a sign on the right of the Trainer school reads VIRIDIAN CITY TRAINER SCHOOL | Not yet tested |
 | Trainer school changes after review: the top-right map is now a second window strip (a symmetrical try with the bookshelf moved was undone); students are level 5, talk about their lesson and ask before battling; the four desk notebooks have one tip each: running (girl's desk), registering items, move POWER/ACCURACY, and holding B to flee (teacher's desk); the Pokémon Center and OPTIONS tips are gone; new TYPE CHART lesson (STEEL no longer resists GHOST or DARK); the gentleman talks about natures and wonders if there's a way to change one | Not yet tested |
@@ -716,7 +717,7 @@ Bulbasaur, Ivysaur, Venusaur, Charmander, Charmeleon, Charizard, Squirtle, Warto
 See [DESIGN.md](DESIGN.md#46-new-moves).
 
 ### Trainers
-22 trainers added or changed. Numbers after each Pokémon are levels.
+27 trainers added or changed. Numbers after each Pokémon are levels.
 
 | Trainer | Change | Original team | Current team |
 |---|---|---|---|
@@ -725,6 +726,11 @@ See [DESIGN.md](DESIGN.md#46-new-moves).
 | YOUNGSTER_JAMIE | new trainer | — | Whismur 15<br>Whismur 16 |
 | COOLTRAINER_SYLVIA | new trainer | — | Glalie 34 [Ice Beam, Protect, Body Slam, Rollout]<br>Mawile 34 [Torment, Secret Power, Faint Attack, Brick Break]<br>Seviper 34 [Swagger, Giga Drain, Iron Tail, Glare] |
 | PICNICKER_SALLY | new trainer | — | Sentret 5<br>Hoothoot 5 |
+| BUG_CATCHER_RICK | team changed (Viridian Forest, 30 November) | Weedle 6<br>Caterpie 6 | Caterpie 7<br>Weedle 7 |
+| BUG_CATCHER_DOUG | team changed (Viridian Forest, 30 November) | Weedle 7<br>Kakuna 7<br>Weedle 7 | Spinarak 8<br>Ledyba 8 |
+| BUG_CATCHER_ANTHONY | team changed (Viridian Forest, 30 November) | Caterpie 7<br>Caterpie 8 | Pineco 9<br>Ledyba 9 |
+| BUG_CATCHER_CHARLIE | team changed (Viridian Forest, 30 November) | Metapod 7<br>Caterpie 7<br>Metapod 7 | Pineco 9<br>Metapod 10<br>Kakuna 10 |
+| BUG_CATCHER_SAMMY | team changed (Viridian Forest, 30 November) | Weedle 9 | Pinsir 6 [Vice Grip, Bind, Focus Energy, Harden] |
 | YOUNGSTER_TIMMY | now a double battle | (same team) | Sandshrew 14<br>Ekans 14 |
 | BUG_CATCHER_CALE | team changed, now a double battle | Caterpie 10<br>Weedle 10<br>Metapod 10<br>Kakuna 10 | Metapod 10<br>Kakuna 10<br>Pineco 10<br>Yanma 10 |
 | LASS_RELI | team changed, now a double battle | Nidoran♂ 16<br>Nidoran♀ 16 | Nidorino 16<br>Nidorina 16 |
