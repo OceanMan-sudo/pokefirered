@@ -28,7 +28,7 @@ RetroGamerSister::
 
 RetroGamer_Text_0:
 # 5 "data/maps/PalletTown_NewHome1_2F/scripts.pory"
-	.string "Modern games are loaded with\nbugs and microstransactions.\pThat's why I prefer retro gaming!$"
+	.string "Modern games are loaded with\nbugs and microtransactions.\pThat's why I prefer retro gaming!$"
 
 RetroGamerSister_Text_0:
 # 13 "data/maps/PalletTown_NewHome1_2F/scripts.pory"

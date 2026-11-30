@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | Kanto pass: Pallet Town (layout back to 48x20; deciding what to do next) |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Pallet Town put back to its earlier 48x20 layout: the south expansion and the edits in it were undone at the owner's request (30 November) |
+| Last finished | Pallet Town text fixes (Beauty, old man, retro gamer, berry kid, welcome sign) and the berry kid's flag moved to `FLAG_GOT_CHERI_BERRY_PALLET` (0x4AB). Pallet layout is the 48x20 one (30 November) |
 
 ## Learnset progress
 

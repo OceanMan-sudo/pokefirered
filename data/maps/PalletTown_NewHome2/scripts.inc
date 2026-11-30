@@ -29,7 +29,7 @@ LittleGirl::
 OldMan_Text_0:
 # 5 "data/maps/PalletTown_NewHome2/scripts.pory"
 	.string "Many POKéMON in the region have\n"
-	.string "differt types, stats, and moves to\l"
+	.string "different types, stats, and moves to\l"
 	.string "utilize. Enjoy discovering\l"
 	.string "everything new in KANTO!$"
 

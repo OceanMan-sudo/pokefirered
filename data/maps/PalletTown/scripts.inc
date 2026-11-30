@@ -919,7 +919,7 @@ PalletTown_EventScript_HelloSign::
 
 PalletTown_CheriBerryKid::
 # 467 "data/maps/PalletTown/scripts.pory"
-	goto_if_unset FLAG_0x900, PalletTown_CheriBerryKid_1
+	goto_if_unset FLAG_GOT_CHERI_BERRY_PALLET, PalletTown_CheriBerryKid_1
 # 480 "data/maps/PalletTown/scripts.pory"
 	faceplayer
 # 481 "data/maps/PalletTown/scripts.pory"
@@ -936,7 +936,7 @@ PalletTown_CheriBerryKid_1:
 # 472 "data/maps/PalletTown/scripts.pory"
 	giveitem ITEM_CHERI_BERRY
 # 473 "data/maps/PalletTown/scripts.pory"
-	setflag FLAG_0x900
+	setflag FLAG_GOT_CHERI_BERRY_PALLET
 # 474 "data/maps/PalletTown/scripts.pory"
 	release
 	end
@@ -1000,7 +1000,7 @@ PalletTown_CheriBerryKid_Text_1:
 
 PalletTown_BeautyWithPoliwrath_Text_0:
 # 490 "data/maps/PalletTown/scripts.pory"
-	.string "You'll find KANTO looks a bit\ndifferent now.\p My POKeMON seem to enjoy the\n changes.\p POLIWRATH loves playing in the\n puddles!$"
+	.string "You'll find KANTO looks a bit\ndifferent now.\pMy POKéMON seem to enjoy the\nchanges.\pPOLIWRATH loves playing in the\npuddles!$"
 
 PalletTown_Poliwrath_Text_0:
 # 500 "data/maps/PalletTown/scripts.pory"

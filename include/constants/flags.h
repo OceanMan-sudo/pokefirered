@@ -1227,7 +1227,7 @@
 #define FLAG_ROUTE8_REWARD_SHADOW_CLAW  0x4A8 // Route 8 reward tutor has taught Shadow Claw
 #define FLAG_ROUTE13_REWARD_SEED_BOMB   0x4A9 // Route 13 reward tutor has taught Seed Bomb
 #define FLAG_DOJO_REWARD_FOCUS_BLAST    0x4AA // Fighting Dojo reward tutor has taught Focus Blast
-#define FLAG_UNUSED_0x4AB               0x4AB // Unused Flag
+#define FLAG_GOT_CHERI_BERRY_PALLET     0x4AB // Pallet Town berry kid (was the last flag, FLAG_0x900)
 #define FLAG_UNUSED_0x4AC               0x4AC // Unused Flag
 #define FLAG_UNUSED_0x4AD               0x4AD // Unused Flag
 #define FLAG_UNUSED_0x4AE               0x4AE // Unused Flag

@@ -2,7 +2,7 @@ mapscripts PalletTown_NewHome1_2F_MapScripts {}
 script RetroGamer {
 	lock
 	faceplayer
-	msgbox("Modern games are loaded with\nbugs and microstransactions.\pThat's why I prefer retro gaming!")
+	msgbox("Modern games are loaded with\nbugs and microtransactions.\pThat's why I prefer retro gaming!")
 	release
 	end
 }

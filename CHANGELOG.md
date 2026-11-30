@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 193 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 194 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -123,6 +123,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Noctowl Speed 70 (your `master` value was 60; the original is 70) | Tested |
 | One Pokédex: the Kanto-only list is gone, NUMERICAL MODE lists every Pokémon, the counts are just SEEN and OWNED, and Oak and the rival no longer say "NATIONAL" | Not yet tested |
 | Pokédex has two more pages after the area page: level-up moves and the evolution family (unseen Pokémon shown as ?????) | Not yet tested |
+| Pallet Town text fixes: typos (different, microtransactions, POKéMON) and stray spaces at line starts; the berry kid now uses a normal flag (`FLAG_GOT_CHERI_BERRY_PALLET`) instead of the save's last flag, so an old save gets the berry once more | Not yet tested |
 | Pallet Town was made 10 rows taller and filled in, then put back to 48x20 at your request (30 November); `dev_scripts/render_map.py` (draws a map as a picture) kept | Undone |
 | First new overworld sprite: Cynthia (from an Essentials sheet, halved to FRLG size, own palette), kept for later use (a test NPC in Pallet Town and a test trainer battle worked, then were removed) | Tested |
 | Summary moves page shows a physical, special or status icon beside the selected move's power and accuracy | Tested |

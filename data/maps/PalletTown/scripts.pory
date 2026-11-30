@@ -457,20 +457,20 @@ PalletTown_EventScript_SignLadyStartShowSign::
 script PalletTown_EventScript_HelloSign {
     lock
     faceplayer
-    msgbox(format("Welcome to the world of {COLOR RED}{SHADOW LIGHT_RED}Super\n POKéMON FireRed II Turbo HD Remix!"))
+    msgbox(format("Welcome to the world of {COLOR RED}{SHADOW LIGHT_RED}Super\nPOKéMON FireRed II Turbo HD Remix!"))
     release
     end
 }
 
 script PalletTown_CheriBerryKid {
 
-if(!flag(FLAG_0x900))
+if(!flag(FLAG_GOT_CHERI_BERRY_PALLET))
 {
   # lock
     faceplayer
-    msgbox(format("Have you heard? There are PICHU\n all over Route 1 now!\p You better take this just in case."))
+    msgbox(format("Have you heard? There are PICHU\nall over Route 1 now!\pYou better take this just in case."))
     giveitem(ITEM_CHERI_BERRY)
-	setflag(FLAG_0x900)
+	setflag(FLAG_GOT_CHERI_BERRY_PALLET)
 	release
 	end
 }
@@ -478,7 +478,7 @@ else
 {
   # lock
     faceplayer
-    msgbox (format("Watch out for PICHU's\n electricity!"))
+    msgbox (format("Watch out for PICHU's\nelectricity!"))
 	release
 	end
 	}
@@ -487,7 +487,7 @@ else
 script PalletTown_BeautyWithPoliwrath {
     lock
     faceplayer
-    msgbox("You'll find KANTO looks a bit\ndifferent now.\p My POKeMON seem to enjoy the\n changes.\p POLIWRATH loves playing in the\n puddles!")
+    msgbox("You'll find KANTO looks a bit\ndifferent now.\pMy POKéMON seem to enjoy the\nchanges.\pPOLIWRATH loves playing in the\npuddles!")
     release
     end
 }

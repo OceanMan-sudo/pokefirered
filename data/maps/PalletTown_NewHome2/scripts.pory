@@ -2,7 +2,7 @@ mapscripts PalletTown_NewHome2_MapScripts {}
 script OldMan {
     lock
     faceplayer
-  msgbox(format("Many POKéMON in the region have differt types, stats, and moves to utilize. Enjoy discovering everything new in KANTO!"))
+  msgbox(format("Many POKéMON in the region have different types, stats, and moves to utilize. Enjoy discovering everything new in KANTO!"))
   release
   end
 }
