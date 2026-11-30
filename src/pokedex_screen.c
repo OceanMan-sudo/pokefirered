@@ -20,6 +20,9 @@
 #include "constants/sound.h"
 #include "pokedex_area_markers.h"
 #include "field_specials.h"
+#include "item.h"
+
+extern const struct Evolution gEvolutionTable[][EVOS_PER_MON];
 
 #define TAG_AREA_MARKERS 2001
 
@@ -128,6 +131,8 @@ static bool8 DexScreen_IsCategoryUnlocked(u8 category);
 static u8 DexScreen_GetPageLimitsForCategory(u8 category);
 static bool8 DexScreen_LookUpCategoryBySpecies(u16 species);
 u8 DexScreen_DestroyAreaScreenResources(void);
+static void DexScreen_DrawInfoPage(u8 page);
+static void DexScreen_DestroyInfoPage(void);
 void DexScreen_CreateCategoryPageSpeciesList(u8 category, u8 pageNum);
 static u8 DexScreen_PageNumberToRenderablePages(u16 page);
 void DexScreen_InputHandler_StartToCry(void);
@@ -1826,13 +1831,11 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
     case 23:
         if (JOY_NEW(A_BUTTON))
         {
+            // Next page: level-up moves
             FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
             FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
             FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
-            CopyBgTilemapBufferToVram(2);
-            CopyBgTilemapBufferToVram(1);
-            CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 26;
+            sPokedexScreenData->state = 40;
         }
         else if (JOY_NEW(B_BUTTON))
         {
@@ -1864,6 +1867,47 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
     case 26:
         DexScreen_DestroyAreaScreenResources();
         sPokedexScreenData->state = 18;
+        break;
+    // Level-up moves and evolution pages, after the area page
+    case 40:
+        DexScreen_DestroyAreaScreenResources();
+        DexScreen_DrawInfoPage(0);
+        sPokedexScreenData->state = 41;
+        break;
+    case 41:
+    case 42:
+        if (JOY_NEW(A_BUTTON))
+        {
+            DexScreen_DestroyInfoPage();
+            if (sPokedexScreenData->state == 41)
+            {
+                DexScreen_DrawInfoPage(1);
+                sPokedexScreenData->state = 42;
+            }
+            else
+            {
+                FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
+                FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
+                FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+                CopyBgTilemapBufferToVram(2);
+                CopyBgTilemapBufferToVram(1);
+                CopyBgTilemapBufferToVram(0);
+                sPokedexScreenData->state = 18;
+            }
+        }
+        else if (JOY_NEW(B_BUTTON))
+        {
+            // Back to the entry, as from the area page
+            DexScreen_DestroyInfoPage();
+            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+            sPokedexScreenData->state = 25;
+        }
+        else
+        {
+            DexScreen_InputHandler_StartToCry();
+        }
         break;
     }
 }
@@ -1992,8 +2036,11 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
     case 9:
         if (JOY_NEW(A_BUTTON))
         {
-            BeginNormalPaletteFade(~0x8000, 0, 0, 16, RGB_WHITEALPHA);
-            sPokedexScreenData->state = 12;
+            // Next page: level-up moves
+            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+            sPokedexScreenData->state = 30;
         }
         else if (JOY_NEW(B_BUTTON))
         {
@@ -2027,6 +2074,44 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
         FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
         CopyBgTilemapBufferToVram(0);
         sPokedexScreenData->state = 1;
+        break;
+    // Level-up moves and evolution pages, after the area page
+    case 30:
+        DexScreen_DestroyAreaScreenResources();
+        DexScreen_DrawInfoPage(0);
+        sPokedexScreenData->state = 31;
+        break;
+    case 31:
+    case 32:
+        if (JOY_NEW(A_BUTTON))
+        {
+            DexScreen_DestroyInfoPage();
+            if (sPokedexScreenData->state == 31)
+            {
+                DexScreen_DrawInfoPage(1);
+                sPokedexScreenData->state = 32;
+            }
+            else
+            {
+                BeginNormalPaletteFade(~0x8000, 0, 0, 16, RGB_WHITEALPHA);
+                FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+                CopyBgTilemapBufferToVram(0);
+                sPokedexScreenData->state = 1;
+            }
+        }
+        else if (JOY_NEW(B_BUTTON))
+        {
+            // Back to the entry, as from the area page
+            DexScreen_DestroyInfoPage();
+            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+            sPokedexScreenData->state = 11;
+        }
+        else
+        {
+            DexScreen_InputHandler_StartToCry();
+        }
         break;
     }
 }
@@ -3449,4 +3534,232 @@ void DexScreen_PrintStringWithAlignment(const u8 * str, s32 mode)
     }
 
     DexScreen_AddTextPrinterParameterized(0, FONT_NORMAL, str, x, 2, 4);
+}
+
+// ---------------------------------------------------------------------------
+// Extra Pokédex pages after the area page: level-up moves (page 0) and the
+// evolution family (page 1). Shown for any Pokémon that has been seen.
+// ---------------------------------------------------------------------------
+
+static const struct WindowTemplate sWindowTemplate_InfoPage = {
+    .bg = 2,
+    .tilemapLeft = 1,
+    .tilemapTop = 3,
+    .width = 28,
+    .height = 14,
+    .paletteNum = 0,
+    .baseBlock = 0x01a8 // the area page's windows, which are removed first
+};
+
+static const u8 sText_InfoPage_Moves[] = _("LEVEL-UP MOVES");
+static const u8 sText_InfoPage_Evolution[] = _("EVOLUTION");
+static const u8 sText_InfoPage_DoesNotEvolve[] = _("Does not evolve.");
+static const u8 sText_InfoPage_Unknown[] = _("?????");
+static const u8 sText_InfoPage_Evo[] = _("Ev");
+static const u8 sText_InfoPage_Lv[] = _("Lv. ");
+static const u8 sText_InfoPage_Friendship[] = _("Friendship");
+static const u8 sText_InfoPage_Trade[] = _("Trade");
+static const u8 sText_InfoPage_TradeHolding[] = _("Trade, ");
+static const u8 sText_InfoPage_AtkHigher[] = _(", ATK higher");
+static const u8 sText_InfoPage_AtkEqual[] = _(", ATK = DEF");
+static const u8 sText_InfoPage_DefHigher[] = _(", DEF higher");
+static const u8 sText_InfoPage_Random[] = _(", random");
+static const u8 sText_InfoPage_FreeSlot[] = _(", free slot");
+static const u8 sText_InfoPage_Beauty[] = _("High Beauty");
+
+static void DexScreen_DestroyInfoPage(void)
+{
+    DexScreen_RemoveWindow(&sPokedexScreenData->windowIds[0]);
+}
+
+// Name of a Pokémon on the evolution page, or ????? if it hasn't been seen
+static const u8 *DexScreen_InfoPageMonName(u16 species)
+{
+    if (species == sPokedexScreenData->dexSpecies
+     || DexScreen_GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_SEEN, FALSE))
+        return gSpeciesNames[species];
+    return sText_InfoPage_Unknown;
+}
+
+static void DexScreen_BufferEvoMethod(u8 *dest, const struct Evolution *evo)
+{
+    u8 *end = dest;
+
+    *dest = EOS;
+    switch (evo->method)
+    {
+    case EVO_FRIENDSHIP:
+    case EVO_FRIENDSHIP_DAY:
+    case EVO_FRIENDSHIP_NIGHT:
+        StringCopy(dest, sText_InfoPage_Friendship);
+        return;
+    case EVO_TRADE:
+        StringCopy(dest, sText_InfoPage_Trade);
+        return;
+    case EVO_TRADE_ITEM:
+        end = StringCopy(dest, sText_InfoPage_TradeHolding);
+        StringCopy(end, ItemId_GetName(evo->param));
+        return;
+    case EVO_ITEM:
+        StringCopy(dest, ItemId_GetName(evo->param));
+        return;
+    case EVO_BEAUTY:
+        StringCopy(dest, sText_InfoPage_Beauty);
+        return;
+    }
+    // The rest evolve at a level
+    end = StringCopy(dest, sText_InfoPage_Lv);
+    end = ConvertIntToDecimalStringN(end, evo->param, STR_CONV_MODE_LEFT_ALIGN, 3);
+    switch (evo->method)
+    {
+    case EVO_LEVEL_ATK_GT_DEF:
+        StringCopy(end, sText_InfoPage_AtkHigher);
+        break;
+    case EVO_LEVEL_ATK_EQ_DEF:
+        StringCopy(end, sText_InfoPage_AtkEqual);
+        break;
+    case EVO_LEVEL_ATK_LT_DEF:
+        StringCopy(end, sText_InfoPage_DefHigher);
+        break;
+    case EVO_LEVEL_SILCOON:
+    case EVO_LEVEL_CASCOON:
+        StringCopy(end, sText_InfoPage_Random);
+        break;
+    case EVO_LEVEL_SHEDINJA:
+        StringCopy(end, sText_InfoPage_FreeSlot);
+        break;
+    }
+}
+
+// The first stage of a species' family
+static u16 DexScreen_GetFamilyRoot(u16 species)
+{
+    u16 j;
+    u8 i, k;
+    bool8 found;
+
+    for (i = 0; i < 3; i++)
+    {
+        found = FALSE;
+        for (j = 1; j < NUM_SPECIES && !found; j++)
+        {
+            for (k = 0; k < EVOS_PER_MON; k++)
+            {
+                if (gEvolutionTable[j][k].method != 0 && gEvolutionTable[j][k].targetSpecies == species)
+                {
+                    species = j;
+                    found = TRUE;
+                    break;
+                }
+            }
+        }
+        if (!found)
+            break;
+    }
+    return species;
+}
+
+#define INFO_PAGE_ROW_HEIGHT 13
+#define INFO_PAGE_MAX_ROWS   7
+
+// Prints every evolution below `species`, one row each, indented by depth
+static void DexScreen_PrintEvolutionsFrom(u8 windowId, u16 species, u8 depth, u8 *row)
+{
+    u8 k;
+    u8 *str;
+
+    if (depth > 2)
+        return;
+    for (k = 0; k < EVOS_PER_MON; k++)
+    {
+        const struct Evolution *evo = &gEvolutionTable[species][k];
+
+        if (evo->method == 0 || evo->targetSpecies == SPECIES_NONE)
+            continue;
+        if (*row >= INFO_PAGE_MAX_ROWS)
+            return;
+        str = gStringVar4;
+        *str++ = CHAR_RIGHT_ARROW;
+        StringCopy(str, DexScreen_InfoPageMonName(evo->targetSpecies));
+        DexScreen_AddTextPrinterParameterized(windowId, FONT_NORMAL, gStringVar4, 4 + depth * 12, 16 + *row * INFO_PAGE_ROW_HEIGHT,
+                                              evo->targetSpecies == sPokedexScreenData->dexSpecies ? 1 : 0);
+        DexScreen_BufferEvoMethod(gStringVar4, evo);
+        DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gStringVar4,
+                                              220 - GetStringWidth(FONT_SMALL, gStringVar4, 0), 18 + *row * INFO_PAGE_ROW_HEIGHT, 0);
+        (*row)++;
+        DexScreen_PrintEvolutionsFrom(windowId, evo->targetSpecies, depth + 1, row);
+    }
+}
+
+static void DexScreen_DrawInfoPage(u8 page)
+{
+    u16 species = sPokedexScreenData->dexSpecies;
+    u8 windowId;
+    u8 width = 28, height = 14;
+    s16 left = 0, top = 2;
+
+    // Same frame as the area page
+    FillBgTilemapBufferRect_Palette0(3, 4, left, top, 1, 1);
+    FillBgTilemapBufferRect_Palette0(3, BG_TILE_H_FLIP(4), left + 1 + width, top, 1, 1);
+    FillBgTilemapBufferRect_Palette0(3, BG_TILE_V_FLIP(4), left, top + 1 + height, 1, 1);
+    FillBgTilemapBufferRect_Palette0(3, BG_TILE_H_V_FLIP(4), left + 1 + width, top + 1 + height, 1, 1);
+    FillBgTilemapBufferRect_Palette0(3, 5, left + 1, top, width, 1);
+    FillBgTilemapBufferRect_Palette0(3, BG_TILE_V_FLIP(5), left + 1, top + 1 + height, width, 1);
+    FillBgTilemapBufferRect_Palette0(3, 6, left, top + 1, 1, height);
+    FillBgTilemapBufferRect_Palette0(3, BG_TILE_H_FLIP(6), left + 1 + width, top + 1, 1, height);
+    FillBgTilemapBufferRect_Palette0(3, 1, left + 1, top + 1, width, height);
+    FillBgTilemapBufferRect_Palette0(2, 0, 0, 0, 30, 20);
+    FillBgTilemapBufferRect_Palette0(1, 0, 0, 0, 30, 20);
+    FillBgTilemapBufferRect_Palette0(0, 0, 0, 2, 30, 16);
+
+    sPokedexScreenData->windowIds[0] = AddWindow(&sWindowTemplate_InfoPage);
+    windowId = sPokedexScreenData->windowIds[0];
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
+
+    // Title: name on the left, page name on the right
+    DexScreen_AddTextPrinterParameterized(windowId, FONT_NORMAL, gSpeciesNames[species], 4, 0, 0);
+    {
+        const u8 *title = page == 0 ? sText_InfoPage_Moves : sText_InfoPage_Evolution;
+        DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, title, 220 - GetStringWidth(FONT_SMALL, title, 0), 2, 0);
+    }
+
+    if (page == 0)
+    {
+        // Level-up moves: three columns of nine, "Ev" for moves learned on evolving
+        const u16 *learnset = gLevelUpLearnsets[species];
+        u8 i;
+
+        for (i = 0; i < MAX_LEVEL_UP_MOVES && learnset[i] != LEVEL_UP_END; i++)
+        {
+            u8 x = 2 + (i / 9) * 74;
+            u8 y = 18 + (i % 9) * 10;
+            u16 level = (learnset[i] & LEVEL_UP_MOVE_LV) >> 9;
+
+            if (level == 0)
+                StringCopy(gStringVar4, sText_InfoPage_Evo);
+            else
+                ConvertIntToDecimalStringN(gStringVar4, level, STR_CONV_MODE_RIGHT_ALIGN, 2);
+            DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gStringVar4, x, y, 0);
+            DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gMoveNames[learnset[i] & LEVEL_UP_MOVE_ID], x + 12, y, 0);
+        }
+    }
+    else
+    {
+        // Evolution family, from the first stage down; this Pokémon is highlighted
+        u16 root = DexScreen_GetFamilyRoot(species);
+        u8 row = 0;
+
+        DexScreen_AddTextPrinterParameterized(windowId, FONT_NORMAL, DexScreen_InfoPageMonName(root), 4, 16, root == species ? 1 : 0);
+        row = 1;
+        DexScreen_PrintEvolutionsFrom(windowId, root, 0, &row);
+        if (row == 1)
+            DexScreen_AddTextPrinterParameterized(windowId, FONT_NORMAL, sText_InfoPage_DoesNotEvolve, 4, 16 + INFO_PAGE_ROW_HEIGHT, 0);
+    }
+
+    PutWindowTilemap(windowId);
+    CopyWindowToVram(windowId, COPYWIN_GFX);
+    CopyBgTilemapBufferToVram(3);
+    CopyBgTilemapBufferToVram(2);
+    CopyBgTilemapBufferToVram(1);
+    CopyBgTilemapBufferToVram(0);
 }

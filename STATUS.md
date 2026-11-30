@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Easy quality-of-life features (owner, 29 November): first batch built, waiting for testing. The Kanto pass comes after |
-| Next step | Owner answers questions on the Pokédex learnset and evolution pages (proposal below). Then the Kanto pass |
-| Last finished | All QoL work tested, follow-ups included; Pallet Town test NPCs removed (29 November) |
+| Next step | Owner tests the new Pokédex pages (steps in [TODO.md](TODO.md)); layout may need a tweak from screenshots. Then the Kanto pass |
+| Last finished | Pokédex level-up moves and evolution pages; Pallet Town test NPCs removed (29 November) |
 
 ## Learnset progress
 
@@ -26,7 +26,6 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Pokédex: add a level-up moves page and an evolution page after the area page (owner's idea, 29 November). Feasible; questions sent on who can see them and what the evolution page shows.
 
 ## Needs in-game testing
 
