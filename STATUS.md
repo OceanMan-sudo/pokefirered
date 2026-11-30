@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Setting goals for the Kanto pass (feel like FireRed, spiced up). Owner asked what graphics work is possible (answered 29 November) |
-| Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | One Pokédex (Kanto list removed); Pokédex pages B goes back one page (29 November) |
+| Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex and the Cynthia sprite |
+| Last finished | First new overworld sprite (Cynthia) with a temporary test NPC in Pallet Town (29 November) |
 
 ## Learnset progress
 

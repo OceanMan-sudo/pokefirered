@@ -366,6 +366,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 ### Phase 7: finish version 1
 - [ ] Finish the unfinished areas: Seafoam Resort (BUG-08), Pokémon Tower B1F, `NewMap1`, Cinnabar Battle House (BUG-03)
 - [ ] Full playthrough to the Hall of Fame and the Sevii Islands quest
+- [ ] Remove or reuse the Cynthia test NPC in Pallet Town (`EventScript_CynthiaTest`, `data/scripts/cynthia_test.inc` and `data/text/cynthia_test.inc`); the sprite itself can stay
 - [ ] **Remove the debug menu** (you asked to be reminded; steps under "Removing the debug menu")
 - [ ] Remove test content (table below)
 - [ ] Remaining bugs and typos in [BUGS.md](BUGS.md) (BUG-10, 11, 13, 14, 15, 16, 17, 18)
@@ -396,6 +397,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Cynthia sprite test (Pallet Town, east of the lab entrance, wandering): she walks in all four directions without stray pixels or wrong colours, her text fits the box, and nearby NPCs keep their colours. Also check her reflection if she ever stands by water (none in this spot). **Temporary:** remove the NPC (or move her to her real spot) during the Kanto pass
 - [ ] Pokédex: one list only. The table of contents shows NUMERICAL MODE (all Pokémon) with no Kanto entry, and SEEN/OWNED show one count each. Oak's rating and the Four Island rival no longer say "NATIONAL"
 - [ ] Pokédex: open a seen Pokémon, A for the area page, A again for LEVEL-UP MOVES (three columns, moves learned on evolving first, marked EV), A again for EVOLUTION (the whole family with how each evolves; this Pokémon highlighted; unseen ones show ?????), A again leaves to the list. B goes back one page (evolution to moves, moves to area, area to entry). Page changes should be clean (no stray graphics for a frame), and the bottom bar reads NEXT DATA / PREVIOUS DATA on the area and moves pages, CANCEL / PREVIOUS DATA on the evolution page (fixed 29 November). Try Eevee (five evolutions), Pichu/Pikachu, a non-evolver, a trade evolution, and the same from a category page
 - [x] L button: in the Bag's Key Items, REGISTER asks SELECT or L BUTTON; an item on L shows "L" in the list and is used by pressing L in the field (with nothing on L you get the "can be registered" message). DESELECT clears it. Registering an item to one button takes it off the other. The Bicycle swap keeps working

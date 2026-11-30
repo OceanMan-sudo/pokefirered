@@ -1,0 +1,11 @@
+Text_CynthiaTest::
+    .string "Oh, hello there. I'm CYNTHIA.\p"
+    .string "I came all the way from SINNOH to\n"
+    .string "study the old legends of KANTO.\p"
+    .string "People and POKéMON have lived side\n"
+    .string "by side since long before any of us.\p"
+    .string "I think that bond is what makes a\n"
+    .string "trainer truly strong.\p"
+    .string "When you and your POKéMON have\n"
+    .string "grown, come find me.\p"
+    .string "I'd love to see what you've become.$"

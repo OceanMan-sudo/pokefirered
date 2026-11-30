@@ -808,6 +808,8 @@ gStdScriptsEnd::
 	.include "data/text/move_relearner_pc.inc"
 	.include "data/scripts/qol_npcs.inc"
 	.include "data/text/qol_npcs.inc"
+	.include "data/scripts/cynthia_test.inc"
+	.include "data/text/cynthia_test.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"
