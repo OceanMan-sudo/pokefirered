@@ -2968,8 +2968,8 @@
     {
       "id": "LAYOUT_VIRIDIAN_CITY_SCHOOL",
       "name": "ViridianCity_School_Layout",
-      "width": 10,
-      "height": 9,
+      "width": 14,
+      "height": 13,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Building",

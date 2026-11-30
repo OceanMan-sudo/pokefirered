@@ -54,14 +54,36 @@ static const struct TrainerMonNoItemDefaultMoves sParty_EliteFourPhoebe[] = {DUM
 static const struct TrainerMonNoItemDefaultMoves sParty_LeaderRoxanne[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_LeaderBrawly[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_LeaderTateLiza[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidM[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidF[] = {DUMMY_TRAINER_MON};
+// Viridian City Trainer school students: one lesson each
+static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidM[] = {   // TIMMY: the FAIRY type
+    {
+        .iv = 0,
+        .lvl = 7,
+        .species = SPECIES_SNUBBULL,
+        .moves = {MOVE_TACKLE, MOVE_SCARY_FACE, MOVE_TAIL_WHIP, MOVE_CHARM},
+    },
+};
+static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidF[] = {   // SALLY: status problems
+    {
+        .iv = 0,
+        .lvl = 7,
+        .species = SPECIES_ODDISH,
+        .moves = {MOVE_ABSORB, MOVE_POISON_POWDER, MOVE_GROWTH, MOVE_NONE},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_SrAndJr[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_PokefanM[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_PokefanF[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_ExpertM[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_ExpertF[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_RSYoungster[] = {DUMMY_TRAINER_MON};
+static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidM2[] = {  // OLIVER: stat changes
+    {
+        .iv = 0,
+        .lvl = 8,
+        .species = SPECIES_NIDORAN_M,
+        .moves = {MOVE_PECK, MOVE_LEER, MOVE_FOCUS_ENERGY, MOVE_HORN_ATTACK},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSChampion[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSFisherman[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_CyclingTriathleteM[] = {DUMMY_TRAINER_MON};

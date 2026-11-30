@@ -39,7 +39,7 @@
 #define TRAINER_POKEFAN_F                         34
 #define TRAINER_EXPERT_M                          35
 #define TRAINER_EXPERT_F                          36
-#define TRAINER_RS_YOUNGSTER                      37
+#define TRAINER_SCHOOL_KID_M2                     37 // Viridian Trainer school (was the unused RS Youngster)
 #define TRAINER_RS_CHAMPION                       38
 #define TRAINER_RS_FISHERMAN                      39
 #define TRAINER_CYCLING_TRIATHLETE_M              40

@@ -80,7 +80,7 @@ Checked items are fixed in the code. Test them using the list under [Waiting to 
 - [x] Remove the cycling music
 - [x] Pewter City aide gives Mom's starter gift
 - [x] Nature colours on the stats page, Instant text speed, shorter battle message pauses, START in the move menu shows power and accuracy, low-HP warning beeps three times, saving skips the overwrite question, holding B speeds up Pokémon Center healing (29 November)
-- [x] Ability changer, nature changer and egg move tutor NPCs (29 November). Tested, and the Pallet Town test copies are removed; **choose their real homes during the Kanto pass** (any NPC can use `EventScript_AbilityChanger`, `EventScript_NatureChanger` or `EventScript_EggMoveTutor`) (the egg move tutor and nature changer could join the post-game house)
+- [x] Ability changer, nature changer and egg move tutor NPCs (29 November). Tested, and the Pallet Town test copies are removed; **choose their real homes during the Kanto pass** (nature changer: the teacher by the shelf in Viridian City's Trainer school, 30 November) (any NPC can use `EventScript_AbilityChanger`, `EventScript_NatureChanger` or `EventScript_EggMoveTutor`) (the egg move tutor and nature changer could join the post-game house)
 
 Checked items are in the code. Test them using the list under [Waiting to be tested](#waiting-to-be-tested).
 
@@ -396,6 +396,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Viridian Trainer school (rebuilt 30 November): bigger classroom; the exit works; the blackboard menu scrolls through 11 lessons and EXIT (B also leaves); the notebook's 5 pages of control tips, then the girl's "Don't look at my notes!"; battles with SALLY (ODDISH), TIMMY (SNUBBULL) and OLIVER (NIDORAN♂), each talking about their lesson afterwards; the head teacher's QUICK CLAW once all three are beaten; the gentleman by the shelf explains natures and changes one; the POKéMON journal on the shelf
 - [ ] Viridian City: the napping Fat Man now teaches SWORDS DANCE once (dream of a dancing SCYTHER); afterwards he mumbles "Left… right… slash…"
 - [ ] Mr. NUZLOCKE (Viridian, House of Nuzlocke): TM10 on the first visit, FOCUS BAND with 8 badges, and after becoming CHAMPION, LOCKE the NUZLEAF (summary: level 30, male, Brave, MEMENTO among its moves, OT NUZLOCK). Try once with a full party (LOCKE should go to the PC). Talking to him afterwards gives his CHAMPION line and he no longer freezes. The debug menu can set the CHAMPION flag for a quick test
 - [ ] Viridian City: fish with the OLD ROD anywhere (GOLDEEN or REMORAID, never MAGIKARP); the fisherman by the east pond gives the OLD ROD only if you answer YES; the new tree border on the east edge; read the policeman, Nuzlocke girl, sign and House of Nuzlocke people for text that fits the box

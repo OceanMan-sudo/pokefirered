@@ -409,6 +409,7 @@ No new items were created. These sources were added or changed:
 | Good Rod | Vermilion City house (replaces the original Old Rod there) |
 | 99 Rare Candies, refilled when you run out | Viridian City, House of Nuzlocke |
 | TM10 Hidden Power, later a Focus Band after all 8 badges, then LOCKE the Nuzleaf after you become Champion (level 30, male, Brave, knows Memento, original trainer NUZLOCK) | Mr. Nuzlocke, same house |
+| Quick Claw, for beating all three students | The teacher in Viridian City's Trainer school |
 | Macho Brace | Celadon Vitamin House |
 | Nest Ball | Item ball in Fuchsia City |
 | Enigma Berry | A woman on Cinnabar Island |
