@@ -521,7 +521,7 @@ The rival and Champion teams are unchanged. Full movesets for changed trainers a
 - **Cerulean Battle House** (levels 15–16): Youngster Jamie, Black Belt Rogan, Hiker Jones.
 - **Saffron Battle House** (levels 34–37): Brendan, May, Cooltrainer Duke, Cooltrainer Sylvia.
 - **Route 2:** Picnicker Sally (level 5).
-- **Viridian Forest:** all five Bug Catchers have new teams (levels 7–10); Sammy, the last one before the exit, has a lone level 6 Pinsir.
+- **Viridian Forest:** all five Bug Catchers have new teams (levels 7–10); Sammy, the last one before the exit, has a lone level 7 Pinsir. No trainer Pineco here knows Self-Destruct.
 - **Route 24 (Nugget Bridge):** five of the battles are now double battles.
 - **Rocket Hideout:** Giovanni leads with Persian.
 
