@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Back in Pallet Town: south-east pond changed to clear water (to test); Porygon in the Developer's Office waits on a sprite from the owner. Then Viridian Forest |
+| Current focus | Back in Pallet Town: south-east pond changed to clear water (to test); Porygon in the Developer's Office waits on the sprite sheet from the owner. Then Viridian Forest |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Route 22 hidden POKé BALL and Route 2 Sally, both tested (30 November) |
 
@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- A Porygon overworld sprite (PNG) for the Developer's Office; Claude wires it in using the Cynthia sprite pattern in [CLAUDE.md](CLAUDE.md).
+- The Gen 1 overworld sprite sheet (the upload on 30 November did not arrive). Plan, approved: take Porygon from it and put it in the Developer's Office as CLAUDE the PORYGON (plays Porygon's cry and says "PORYY"), with an NPC beside it: "This is CLAUDE, the PORYGON. CLAUDE is an artificial assistant that helped in the developments you'll experience throughout your adventure!" Wire the sprite in using the Cynthia pattern in [CLAUDE.md](CLAUDE.md).
 
 ## Suggested and not yet answered
 
