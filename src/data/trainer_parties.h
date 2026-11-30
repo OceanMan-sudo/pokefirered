@@ -7596,7 +7596,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherCharlie[] = {
     {
         .iv = 0,
         .lvl = 10,
-        .species = SPECIES_BUTTERFREE,
+        .species = SPECIES_KAKUNA,
     },
 };
 
