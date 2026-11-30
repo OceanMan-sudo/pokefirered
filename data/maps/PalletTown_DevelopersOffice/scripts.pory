@@ -1,0 +1,42 @@
+mapscripts PalletTown_DevelopersOffice_MapScripts {}
+
+# The scientist who was on break outside
+script PalletTown_DevelopersOffice_EventScript_Scientist {
+    lock
+    faceplayer
+    msgbox(format("Oh, it's you! Glad you stopped by.\pKANTO has changed a lot lately. New POKéMON, new places, new people...\pGet out there and see it all for yourself. Enjoy your journey!"))
+    release
+    end
+}
+
+script PalletTown_DevelopersOffice_EventScript_FairyResearcher {
+    lock
+    faceplayer
+    msgbox(format("Have you heard of the FAIRY type? It's been around all along, we just never noticed!\pFAIRY moves are super effective on FIGHTING, DRAGON and DARK types, and DRAGON moves can't touch a FAIRY POKéMON at all.\pOnly POISON and STEEL moves really hurt them.\pWe've redone the whole type chart, too. STEEL types can't shrug off GHOST and DARK moves anymore!"))
+    release
+    end
+}
+
+script PalletTown_DevelopersOffice_EventScript_HelpfulTools {
+    lock
+    faceplayer
+    msgbox(format("Running out of REPEL halfway through a cave is the worst.\pNow when one wears off, you'll be asked if you want to use another right away.\pAnd if you use a POTION from your BAG, you can keep using them one after another. No more digging through your BAG every time!"))
+    release
+    end
+}
+
+script PalletTown_DevelopersOffice_EventScript_MoveCategories {
+    lock
+    faceplayer
+    msgbox(format("Every move is either PHYSICAL or SPECIAL, and it's the move that decides, not its type.\pFIRE PUNCH hits with ATTACK, while FLAMETHROWER uses SP. ATK.\pCheck the icon next to a move on your POKéMON's summary, or in battle!"))
+    release
+    end
+}
+
+script PalletTown_DevelopersOffice_EventScript_Sunflora {
+    lock
+    faceplayer
+    msgbox(format("Have you ever seen a SUNFLORA? It soaks up so much sunlight that it's started breathing fire!\pLots of POKéMON have been growing in surprising ways lately.\pDon't judge any of them by what you remember!"))
+    release
+    end
+}

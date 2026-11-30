@@ -4596,6 +4596,18 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SeafoamResort/border.bin",
       "blockdata_filepath": "data/layouts/SeafoamResort/map.bin"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN_DEVELOPERS_OFFICE",
+      "name": "PalletTown_DevelopersOffice_Layout",
+      "width": 13,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Condominiums",
+      "border_filepath": "data/layouts/PalletTown_DevelopersOffice/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown_DevelopersOffice/map.bin"
     }
   ]
 }

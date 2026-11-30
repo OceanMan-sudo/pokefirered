@@ -1,0 +1,118 @@
+PalletTown_DevelopersOffice_MapScripts::
+	.byte 0
+
+
+PalletTown_DevelopersOffice_EventScript_Scientist::
+# 5 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	lock
+# 6 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	faceplayer
+# 7 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_Scientist_Text_0
+# 8 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	release
+	end
+
+
+PalletTown_DevelopersOffice_EventScript_FairyResearcher::
+# 13 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	lock
+# 14 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	faceplayer
+# 15 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_FairyResearcher_Text_0
+# 16 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	release
+	end
+
+
+PalletTown_DevelopersOffice_EventScript_HelpfulTools::
+# 21 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	lock
+# 22 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	faceplayer
+# 23 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_HelpfulTools_Text_0
+# 24 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	release
+	end
+
+
+PalletTown_DevelopersOffice_EventScript_MoveCategories::
+# 29 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	lock
+# 30 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	faceplayer
+# 31 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_MoveCategories_Text_0
+# 32 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	release
+	end
+
+
+PalletTown_DevelopersOffice_EventScript_Sunflora::
+# 37 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	lock
+# 38 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	faceplayer
+# 39 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_Sunflora_Text_0
+# 40 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	release
+	end
+
+
+PalletTown_DevelopersOffice_EventScript_Scientist_Text_0:
+# 7 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	.string "Oh, it's you! Glad you stopped by.\p"
+	.string "KANTO has changed a lot lately. New\n"
+	.string "POKéMON, new places, new people...\p"
+	.string "Get out there and see it all for\n"
+	.string "yourself. Enjoy your journey!$"
+
+PalletTown_DevelopersOffice_EventScript_FairyResearcher_Text_0:
+# 15 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	.string "Have you heard of the FAIRY type?\n"
+	.string "It's been around all along, we just\l"
+	.string "never noticed!\p"
+	.string "FAIRY moves are super effective on\n"
+	.string "FIGHTING, DRAGON and DARK types,\l"
+	.string "and DRAGON moves can't touch a\l"
+	.string "FAIRY POKéMON at all.\p"
+	.string "Only POISON and STEEL moves really\n"
+	.string "hurt them.\p"
+	.string "We've redone the whole type chart,\n"
+	.string "too. STEEL types can't shrug off\l"
+	.string "GHOST and DARK moves anymore!$"
+
+PalletTown_DevelopersOffice_EventScript_HelpfulTools_Text_0:
+# 23 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	.string "Running out of REPEL halfway through\n"
+	.string "a cave is the worst.\p"
+	.string "Now when one wears off, you'll be\n"
+	.string "asked if you want to use another\l"
+	.string "right away.\p"
+	.string "And if you use a POTION from your\n"
+	.string "BAG, you can keep using them one\l"
+	.string "after another. No more digging\l"
+	.string "through your BAG every time!$"
+
+PalletTown_DevelopersOffice_EventScript_MoveCategories_Text_0:
+# 31 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	.string "Every move is either PHYSICAL or\n"
+	.string "SPECIAL, and it's the move that\l"
+	.string "decides, not its type.\p"
+	.string "FIRE PUNCH hits with ATTACK, while\n"
+	.string "FLAMETHROWER uses SP. ATK.\p"
+	.string "Check the icon next to a move on\n"
+	.string "your POKéMON's summary, or in battle!$"
+
+PalletTown_DevelopersOffice_EventScript_Sunflora_Text_0:
+# 39 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	.string "Have you ever seen a SUNFLORA? It\n"
+	.string "soaks up so much sunlight that it's\l"
+	.string "started breathing fire!\p"
+	.string "Lots of POKéMON have been growing in\n"
+	.string "surprising ways lately.\p"
+	.string "Don't judge any of them by what you\n"
+	.string "remember!$"

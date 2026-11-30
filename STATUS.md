@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Pallet Town. New layout applied (48x26): surfable pond in the south-east, Developer's Office below Oak's lab fence with a scientist blocking it until the POKéDEX. Next: what the office is inside |
+| Current focus | Kanto pass: Pallet Town. Developer's Office built (inside and door); owner to test |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Pallet Town 6 rows taller with the south-east pond and the Developer's Office (mailbox sign, scientist on break) (30 November) |
+| Last finished | Developer's Office inside (`PalletTown_DevelopersOffice`, office tiles from the Celadon Condominiums): five staff explain the Fairy type and type chart, Repel and item reuse, Physical/Special, Sunflora (now part Fire) and say enjoy the journey (30 November) |
 
 ## Learnset progress
 
@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- The Developer's Office (Pallet Town, below Oak's lab) has no inside yet: its door leads nowhere once the scientist leaves. What should be in it?
+Nothing right now.
 
 ## Suggested and not yet answered
 
