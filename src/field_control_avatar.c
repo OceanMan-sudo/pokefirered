@@ -84,7 +84,7 @@ void FieldClearPlayerInput(struct FieldInput *input)
     input->tookStep = FALSE;
     input->pressedBButton = FALSE;
     input->pressedRButton = FALSE;
-    input->input_field_1_0 = FALSE;
+    input->pressedLButton = FALSE;
     input->input_field_1_1 = FALSE;
     input->input_field_1_2 = FALSE;
     input->input_field_1_3 = FALSE;
@@ -119,6 +119,9 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
                         input->pressedBButton = TRUE;
                     if (newKeys & R_BUTTON)
                         input->pressedRButton = TRUE;
+                    // With L=A, L acts as A instead of using the L item
+                    if ((newKeys & L_BUTTON) && gSaveBlock2Ptr->optionsButtonMode != OPTIONS_BUTTON_MODE_L_EQUALS_A)
+                        input->pressedLButton = TRUE;
                 }
             }
         }
@@ -303,6 +306,15 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     {
         gFieldInputRecord.pressedSelectButton = TRUE;
         return TRUE;
+    }
+    // L uses the second registered item
+    if (input->pressedLButton && UseRegisteredKeyItemLOnField() == TRUE)
+        return TRUE;
+    // R switches auto run on and off (the same setting as in Options)
+    if (input->pressedRButton)
+    {
+        gSaveBlock2Ptr->optionsAutoRun ^= 1;
+        PlaySE(gSaveBlock2Ptr->optionsAutoRun ? SE_PC_ON : SE_PC_OFF);
     }
 
     return FALSE;

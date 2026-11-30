@@ -861,7 +861,8 @@ Text_WantWhichFloor::
 
 Text_BagItemCanBeRegistered::
 	.string "An item in the BAG can be\n"
-	.string "registered to SELECT for easy use.$"
+	.string "registered to SELECT or L for easy\l"
+	.string "use.$"
 
 @ Unused (email from R/S Rivals computer)
 Text_TrainerSchoolEmail::

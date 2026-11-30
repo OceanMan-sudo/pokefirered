@@ -390,6 +390,10 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] L button: in the Bag's Key Items, REGISTER asks SELECT or L BUTTON; an item on L shows "L" in the list and is used by pressing L in the field (with nothing on L you get the "can be registered" message). DESELECT clears it. Registering an item to one button takes it off the other. The Bicycle swap keeps working
+- [ ] R button: toggles auto run in the field (two different sounds), same setting as Options
+- [ ] Options: BUTTON MODE shows NORMAL or L=A; no HELP menu appears anywhere on L or R; in NORMAL, L/R still flip summary pages and PC boxes; with L=A, L works as A and not as the L item
+- [ ] Items: use a Potion from the Bag and the party screen stays; use more, on others too; "won't have any effect" also stays; B returns to the Bag; using the last one says "That was your last POTION." Try Rare Candy (with a move learned and with an evolution), a vitamin, an Ether. TMs and evolution stones behave as before
 - [ ] Summary moves page: a physical (orange), special (blue) or status (grey) icon under each move's type icon, including the new move when learning one
 - [ ] Stats page: the stat the nature raises is red, the one it lowers is blue; neutral natures stay black (first try showed green and purple, fixed 29 November)
 - [ ] Options: TEXT SPEED has a fourth choice, INSTANT: messages appear all at once and still wait for A at each pause. Battle messages too

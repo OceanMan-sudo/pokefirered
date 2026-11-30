@@ -26,6 +26,8 @@ In the number picker, up and down change by 1, left and right by 10, A confirms.
 
 The settings and level cap below are **Tested**.
 
+**Button mode** now has two choices: **NORMAL** (L uses a second registered item, R switches auto run on and off, and L and R flip pages in menus such as the summary and PC) and **L=A**. The HELP menu is gone; saves set to HELP or LR use NORMAL.
+
 **Text speed** has a fourth choice, **INSTANT**: each message appears at once and still waits for A where it pauses.
 
 The Options menu has a second page. Press **Down** past FRAME to reach it, and **Up** to go back. **A** or **B** saves and closes from either page.
@@ -160,6 +162,9 @@ It works in wild battles, including legendary and ghost battles. It does not app
 
 - **Stats page:** the stat a nature raises is shown in red, the one it lowers in blue.
 - **Moves page:** each move shows a physical, special or status icon under its type.
+- **L button:** a second registered item. REGISTER in the Bag asks "SELECT or L BUTTON?"; the Bag marks an L item with an "L". DESELECT takes it off either button.
+- **R button:** switches auto run on (PC-on sound) and off (PC-off sound).
+- **Using items from the Bag** (Potions, status heals, Rare Candy, vitamins, PP items and the like): the party screen stays open so you can use another on the same or a different Pokémon. B goes back to the Bag; after the last one it says "That was your last …". TMs, evolution stones and Sacred Ash work as before.
 - **Battle pace:** the pause after each battle message is half as long (32 frames instead of 64 for most). HP and EXP bars and animations are unchanged.
 - **Move menu:** START switches the box beside the moves between type and PP, and power and accuracy.
 - **Low HP warning** beeps three times, then stops.

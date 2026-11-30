@@ -301,6 +301,10 @@ static void ReadKeys(void)
     gMain.heldKeysRaw = keyInput;
     gMain.heldKeys = gMain.heldKeysRaw;
 
+    // The help menu is gone: saves still set to HELP use the normal mode
+    if (gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_HELP)
+        gSaveBlock2Ptr->optionsButtonMode = OPTIONS_BUTTON_MODE_LR;
+
     // Remap L to A if the L=A option is enabled.
     if (gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A)
     {

@@ -470,17 +470,23 @@ void ItemPcCompaction(void)
     }
 }
 
-void RegisteredItemHandleBikeSwap(void)
+static void SwapRegisteredBikeSlot(u16 *slot)
 {
-    switch (gSaveBlock1Ptr->registeredItem)
+    switch (*slot)
     {
     case ITEM_MACH_BIKE:
-        gSaveBlock1Ptr->registeredItem = ITEM_ACRO_BIKE;
+        *slot = ITEM_ACRO_BIKE;
         break;
     case ITEM_ACRO_BIKE:
-        gSaveBlock1Ptr->registeredItem = ITEM_MACH_BIKE;
+        *slot = ITEM_MACH_BIKE;
         break;
     }
+}
+
+void RegisteredItemHandleBikeSwap(void)
+{
+    SwapRegisteredBikeSlot(&gSaveBlock1Ptr->registeredItem);
+    SwapRegisteredBikeSlot(&gSaveBlock1Ptr->registeredItemL);
 }
 
 void SwapItemSlots(struct ItemSlot * a, struct ItemSlot * b)

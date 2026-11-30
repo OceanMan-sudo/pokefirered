@@ -60,6 +60,7 @@ struct BagSlots
     u16 itemsAbove[3];
     u16 cursorPos[3];
     u16 registeredItem;
+    u16 registeredItemL;
     u16 pocket;
 };
 
@@ -121,6 +122,10 @@ static void Task_SelectQuantityToToss(u8 taskId);
 static void Task_TossItem_Yes(u8 taskId);
 static void Task_WaitAB_RedrawAndReturnToBag(u8 taskId);
 static void Task_ItemMenuAction_ToggleSelect(u8 taskId);
+static void Task_ItemMenuAction_ChooseRegisterButton(u8 taskId);
+static void Task_ItemMenuAction_RegisterSelect(u8 taskId);
+static void Task_ItemMenuAction_RegisterL(u8 taskId);
+static void Task_ItemMenuAction_RefreshAfterRegister(u8 taskId);
 static void Task_ItemMenuAction_Give(u8 taskId);
 static void Task_PrintThereIsNoPokemon(u8 taskId);
 static void Task_ItemMenuAction_Cancel(u8 taskId);
@@ -194,7 +199,7 @@ static const u16 sItemListTilemap[LIST_TILES_WIDTH * LIST_TILES_HEIGHT] = INCBIN
 static const struct MenuAction sItemMenuContextActions[] = {
     [ITEMMENUACTION_USE] = {gOtherText_Use, {.void_u8 = Task_ItemMenuAction_Use}},
     [ITEMMENUACTION_TOSS] = {gOtherText_Toss, {.void_u8 = Task_ItemMenuAction_Toss}},
-    [ITEMMENUACTION_REGISTER] = {gOtherText_Register, {.void_u8 = Task_ItemMenuAction_ToggleSelect}},
+    [ITEMMENUACTION_REGISTER] = {gOtherText_Register, {.void_u8 = Task_ItemMenuAction_ChooseRegisterButton}},
     [ITEMMENUACTION_GIVE] = {gOtherText_Give, {.void_u8 = Task_ItemMenuAction_Give}},
     [ITEMMENUACTION_CANCEL] = {gFameCheckerText_Cancel, {.void_u8 = Task_ItemMenuAction_Cancel}},
     [ITEMMENUACTION_BATTLE_USE] = {gOtherText_Use, {.void_u8 = Task_ItemMenuAction_BattleUse}},
@@ -203,7 +208,16 @@ static const struct MenuAction sItemMenuContextActions[] = {
     [ITEMMENUACTION_OPEN_BERRIES] = {gOtherText_Open, {.void_u8 = Task_ItemMenuAction_BattleUse}},
     [ITEMMENUACTION_WALK] = {gOtherText_Walk, {.void_u8 = Task_ItemMenuAction_Use}},
     [ITEMMENUACTION_DESELECT] = {gOtherText_Deselect, {.void_u8 = Task_ItemMenuAction_ToggleSelect}},
-    [ITEMMENUACTION_DUMMY] = {gString_Dummy, {.void_u8 = NULL}}
+    [ITEMMENUACTION_DUMMY] = {gString_Dummy, {.void_u8 = NULL}},
+    [ITEMMENUACTION_REGISTER_SELECT] = {gOtherText_RegisterSelect, {.void_u8 = Task_ItemMenuAction_RegisterSelect}},
+    [ITEMMENUACTION_REGISTER_L] = {gOtherText_RegisterL, {.void_u8 = Task_ItemMenuAction_RegisterL}}
+};
+
+// After REGISTER: which button should the item go on?
+static const u8 sContextMenuItems_RegisterWhich[] = {
+    ITEMMENUACTION_REGISTER_SELECT,
+    ITEMMENUACTION_REGISTER_L,
+    ITEMMENUACTION_CANCEL
 };
 
 static const u8 sContextMenuItems_Field[][4] = {
@@ -718,6 +732,10 @@ static void BagListMenuItemPrintFunc(u8 windowId, u32 itemId, u8 y)
         else if (gSaveBlock1Ptr->registeredItem != ITEM_NONE && gSaveBlock1Ptr->registeredItem == bagItemId)
         {
             BlitBitmapToWindow(windowId, sBlit_SelectButton, 0x70, y, 0x18, 0x10);
+        }
+        else if (gSaveBlock1Ptr->registeredItemL != ITEM_NONE && gSaveBlock1Ptr->registeredItemL == bagItemId)
+        {
+            BagPrintTextOnWindow(windowId, FONT_SMALL, gText_RegisteredL, 0x72, y, 0, 0, 0xFF, 1);
         }
     }
 }
@@ -1398,7 +1416,7 @@ static void OpenContextMenu(u8 taskId)
                 sContextMenuItemsPtr = sContextMenuItemsBuffer;
                 sContextMenuNumItems = 3;
                 sContextMenuItemsBuffer[2] = ITEMMENUACTION_CANCEL;
-                if (gSaveBlock1Ptr->registeredItem == gSpecialVar_ItemId)
+                if (gSaveBlock1Ptr->registeredItem == gSpecialVar_ItemId || gSaveBlock1Ptr->registeredItemL == gSpecialVar_ItemId)
                     sContextMenuItemsBuffer[1] = ITEMMENUACTION_DESELECT;
                 else
                     sContextMenuItemsBuffer[1] = ITEMMENUACTION_REGISTER;
@@ -1580,15 +1598,78 @@ static void Task_WaitAB_RedrawAndReturnToBag(u8 taskId)
     }
 }
 
+// REGISTER: ask whether the item goes on SELECT or L
+static void Task_ItemMenuAction_ChooseRegisterButton(u8 taskId)
+{
+    u8 windowId;
+
+    HideBagWindow(10);
+    HideBagWindow(6);
+    sContextMenuItemsPtr = sContextMenuItems_RegisterWhich;
+    sContextMenuNumItems = ARRAY_COUNT(sContextMenuItems_RegisterWhich);
+    windowId = ShowBagWindow(10, sContextMenuNumItems - 1);
+    AddItemMenuActionTextPrinters(
+        windowId,
+        FONT_NORMAL,
+        GetMenuCursorDimensionByFont(FONT_NORMAL, 0),
+        2,
+        GetFontAttribute(FONT_NORMAL, FONTATTR_LETTER_SPACING),
+        GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT) + 2,
+        sContextMenuNumItems,
+        sItemMenuContextActions,
+        sContextMenuItemsPtr
+    );
+    Menu_InitCursor(windowId, FONT_NORMAL, 0, 2, GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT) + 2, sContextMenuNumItems, 0);
+    BagPrintTextOnWindow(ShowBagWindow(6, 0), FONT_NORMAL, gText_RegisterToWhichButton, 0, 2, 1, 0, 0, 1);
+    ScheduleBgCopyTilemapToVram(0);
+    gTasks[taskId].func = Task_FieldItemContextMenuHandleInput;
+}
+
+static void Task_ItemMenuAction_RegisterSelect(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    u16 itemId = BagGetItemIdByPocketPosition(gBagMenuState.pocket + 1, data[1]);
+
+    gSaveBlock1Ptr->registeredItem = itemId;
+    if (gSaveBlock1Ptr->registeredItemL == itemId)
+        gSaveBlock1Ptr->registeredItemL = ITEM_NONE;
+    Task_ItemMenuAction_RefreshAfterRegister(taskId);
+}
+
+static void Task_ItemMenuAction_RegisterL(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    u16 itemId = BagGetItemIdByPocketPosition(gBagMenuState.pocket + 1, data[1]);
+
+    gSaveBlock1Ptr->registeredItemL = itemId;
+    if (gSaveBlock1Ptr->registeredItem == itemId)
+        gSaveBlock1Ptr->registeredItem = ITEM_NONE;
+    Task_ItemMenuAction_RefreshAfterRegister(taskId);
+}
+
+// DESELECT: takes the item off SELECT and L
 static void Task_ItemMenuAction_ToggleSelect(u8 taskId)
 {
     u16 itemId;
     s16 *data = gTasks[taskId].data;
     itemId = BagGetItemIdByPocketPosition(gBagMenuState.pocket + 1, data[1]);
-    if (gSaveBlock1Ptr->registeredItem == itemId)
-        gSaveBlock1Ptr->registeredItem = ITEM_NONE;
+    if (gSaveBlock1Ptr->registeredItem == itemId || gSaveBlock1Ptr->registeredItemL == itemId)
+    {
+        if (gSaveBlock1Ptr->registeredItem == itemId)
+            gSaveBlock1Ptr->registeredItem = ITEM_NONE;
+        if (gSaveBlock1Ptr->registeredItemL == itemId)
+            gSaveBlock1Ptr->registeredItemL = ITEM_NONE;
+    }
     else
+    {
         gSaveBlock1Ptr->registeredItem = itemId;
+    }
+    Task_ItemMenuAction_RefreshAfterRegister(taskId);
+}
+
+static void Task_ItemMenuAction_RefreshAfterRegister(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
 
     DestroyListMenuTask(data[0], &gBagMenuState.cursorPos[gBagMenuState.pocket], &gBagMenuState.itemsAbove[gBagMenuState.pocket]);
     Bag_BuildListMenuTemplate(gBagMenuState.pocket);
@@ -2019,30 +2100,41 @@ static void Task_TryDoItemDeposit(u8 taskId)
     }
 }
 
-bool8 UseRegisteredKeyItemOnField(void)
+// Uses the item in a registered slot (SELECT or L)
+static bool8 UseRegisteredItem(u16 *slot)
 {
     u8 taskId;
     if (InUnionRoom() == TRUE)
         return FALSE;
     DismissMapNamePopup();
     ChangeBgY(0, 0, 0);
-    if (gSaveBlock1Ptr->registeredItem != ITEM_NONE)
+    if (*slot != ITEM_NONE)
     {
-        if (CheckBagHasItem(gSaveBlock1Ptr->registeredItem, 1) == TRUE)
+        if (CheckBagHasItem(*slot, 1) == TRUE)
         {
             LockPlayerFieldControls();
             FreezeObjectEvents();
             HandleEnforcedLookDirectionOnPlayerStopMoving();
             StopPlayerAvatar();
-            gSpecialVar_ItemId = gSaveBlock1Ptr->registeredItem;
-            taskId = CreateTask(ItemId_GetFieldFunc(gSaveBlock1Ptr->registeredItem), 8);
+            gSpecialVar_ItemId = *slot;
+            taskId = CreateTask(ItemId_GetFieldFunc(*slot), 8);
             gTasks[taskId].data[3] = 1;
             return TRUE;
         }
-        gSaveBlock1Ptr->registeredItem = ITEM_NONE;
+        *slot = ITEM_NONE;
     }
     ScriptContext_SetupScript(EventScript_BagItemCanBeRegistered);
     return TRUE;
+}
+
+bool8 UseRegisteredKeyItemOnField(void)
+{
+    return UseRegisteredItem(&gSaveBlock1Ptr->registeredItem);
+}
+
+bool8 UseRegisteredKeyItemLOnField(void)
+{
+    return UseRegisteredItem(&gSaveBlock1Ptr->registeredItemL);
 }
 
 static bool8 BagIsTutorial(void)
@@ -2066,6 +2158,7 @@ static void BackUpPlayerBag(void)
     memcpy(sBackupPlayerBag->bagPocket_KeyItems, gSaveBlock1Ptr->bagPocket_KeyItems, BAG_KEYITEMS_COUNT * sizeof(struct ItemSlot));
     memcpy(sBackupPlayerBag->bagPocket_PokeBalls, gSaveBlock1Ptr->bagPocket_PokeBalls, BAG_POKEBALLS_COUNT * sizeof(struct ItemSlot));
     sBackupPlayerBag->registeredItem = gSaveBlock1Ptr->registeredItem;
+    sBackupPlayerBag->registeredItemL = gSaveBlock1Ptr->registeredItemL;
     sBackupPlayerBag->pocket = gBagMenuState.pocket;
     for (i = 0; i < 3; i++)
     {
@@ -2076,6 +2169,7 @@ static void BackUpPlayerBag(void)
     ClearItemSlots(gSaveBlock1Ptr->bagPocket_KeyItems, BAG_KEYITEMS_COUNT);
     ClearItemSlots(gSaveBlock1Ptr->bagPocket_PokeBalls, BAG_POKEBALLS_COUNT);
     gSaveBlock1Ptr->registeredItem = ITEM_NONE;
+    gSaveBlock1Ptr->registeredItemL = ITEM_NONE;
     ResetBagCursorPositions();
 }
 
@@ -2086,6 +2180,7 @@ static void RestorePlayerBag(void)
     memcpy(gSaveBlock1Ptr->bagPocket_KeyItems, sBackupPlayerBag->bagPocket_KeyItems, BAG_KEYITEMS_COUNT * sizeof(struct ItemSlot));
     memcpy(gSaveBlock1Ptr->bagPocket_PokeBalls, sBackupPlayerBag->bagPocket_PokeBalls, BAG_POKEBALLS_COUNT * sizeof(struct ItemSlot));
     gSaveBlock1Ptr->registeredItem = sBackupPlayerBag->registeredItem;
+    gSaveBlock1Ptr->registeredItemL = sBackupPlayerBag->registeredItemL;
     gBagMenuState.pocket = sBackupPlayerBag->pocket;
     for (i = 0; i < 3; i++)
     {

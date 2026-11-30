@@ -122,6 +122,8 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Clefable: Defense and Sp. Def set to Generation 6 (90→73, 95→90) | Tested |
 | Noctowl Speed 70 (your `master` value was 60; the original is 70) | Tested |
 | Summary moves page shows a physical, special or status icon under each move's type | Not yet tested |
+| L uses a second registered item (REGISTER asks SELECT or L), R toggles auto run; the help menu is gone and BUTTON MODE is NORMAL or L=A | Not yet tested |
+| Items used from the Bag keep the party screen open while you have more ("That was your last …" after the last one) | Not yet tested |
 | QoL: nature colours on the stats page; Instant text speed; battle message pauses halved; START in the move menu shows power and accuracy; low-HP beeping stops after three beeps; no overwrite question when saving; holding B speeds up Pokémon Center healing | Not yet tested |
 | Ability changer, nature changer (raise one stat, lower one) and egg move tutor NPCs, as test copies in Pallet Town. The nature changer keeps gender, shininess and ability; confusion berries (Figy and others) follow the new nature | Not yet tested |
 | New `pokedex/` folder: a page for each of the 386 Pokémon (type, abilities, stats, evolution, FireRed locations and gifts, every way to learn moves, and what changed from FireRed), generated from the game files | Documentation |

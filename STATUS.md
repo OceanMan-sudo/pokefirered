@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Easy quality-of-life features (owner, 29 November): first batch built, waiting for testing. The Kanto pass comes after |
-| Next step | Owner tests the QoL batch and the Pallet Town helper NPCs (steps in [TODO.md](TODO.md)), plus the three route rewards. Helper NPC homes are chosen during the Kanto pass |
-| Last finished | QoL batch: nature colours, Instant text, faster battle messages, move power/accuracy (START), three-beep low HP, quicker save, faster healing; ability changer, nature changer and egg move tutor test NPCs (29 November) |
+| Next step | Owner tests both QoL rounds and the helper NPCs (steps in [TODO.md](TODO.md)). Helper NPC homes are chosen during the Kanto pass |
+| Last finished | QoL round 2: move category icons on the summary, L as a second registered item, R toggles auto run, help menu removed, items stay on the party screen for reuse (29 November) |
 
 ## Learnset progress
 
@@ -26,7 +26,6 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- QoL round 2 (29 November): move category icons on the summary are built. Waiting on the owner's answers before building: how to register an item to L, what R should do, and the Options "Button mode" (HELP) setting; then the modern item use (stay on the party screen while using Potions, Rare Candies and the like).
 
 ## Needs in-game testing
 

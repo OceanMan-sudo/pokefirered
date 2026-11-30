@@ -314,6 +314,7 @@ static void Task_FieldMoveWaitForFade(u8 taskId);
 static u16 GetFieldMoveMonSpecies(void);
 static u8 GetPartyLayoutFromBattleType(void);
 static void Task_SetSacredAshCB(u8 taskId);
+static bool8 CanReuseItemOnParty(u16 item);
 static void CB2_ReturnToBagMenu(void);
 static u8 GetPartyIdFromBattleSlot(u8 slot);
 static void Task_DisplayHPRestoredMessage(u8 taskId);
@@ -419,6 +420,11 @@ ALIGNED(4) EWRAM_DATA u8 gBattlePartyCurrentOrder[PARTY_SIZE / 2] = {0}; // bits
 
 void (*gItemUseCB)(u8, TaskFunc);
 
+// Modern item use: after using a Potion, Rare Candy, vitamin and so on from the
+// Bag, the party screen stays open while the player still has another one.
+// Holds the item's first callback while that is going on, NULL otherwise.
+static EWRAM_DATA void (*sItemReuseCB)(u8, TaskFunc) = NULL;
+
 #include "data/pokemon/tutor_learnsets.h"
 #include "data/party_menu.h"
 
@@ -432,6 +438,9 @@ void InitPartyMenu(u8 menuType, u8 layout, u8 partyAction, bool8 keepCursorPos, 
         SetMainCallback2(callback);
     else
     {
+        // Reopening after the item-use animation keeps the item in use
+        if (task != Task_SetSacredAshCB)
+            sItemReuseCB = NULL;
         gPartyMenu.menuType = menuType;
         gPartyMenu.exitCallback = callback;
         gPartyMenu.action = partyAction;
@@ -1169,6 +1178,10 @@ static void HandleChooseMonSelection(u8 taskId, s8 *slotPtr)
             {
                 if (gPartyMenu.menuType == PARTY_MENU_TYPE_IN_BATTLE)
                     sPartyMenuInternal->exitCallback = CB2_SetUpExitToBattleScreen;
+                if (gPartyMenu.menuType == PARTY_MENU_TYPE_FIELD && CanReuseItemOnParty(gSpecialVar_ItemId))
+                    sItemReuseCB = gItemUseCB;
+                else
+                    sItemReuseCB = NULL;
                 gItemUseCB(taskId, Task_ClosePartyMenuAfterText);
             }
             break;
@@ -4602,10 +4615,42 @@ static void Task_DisplayHPRestoredMessage(u8 taskId)
     gTasks[taskId].func = Task_ClosePartyMenuAfterText;
 }
 
+// Items that keep the party screen open for another use (see sItemReuseCB)
+static bool8 CanReuseItemOnParty(u16 item)
+{
+    if (ItemId_GetType(item) != ITEM_TYPE_PARTY_MENU)
+        return FALSE;
+    if (ItemId_GetPocket(item) == POCKET_TM_CASE || CheckIfItemIsTMHMOrEvolutionStone(item) != 0)
+        return FALSE;
+    if (item == ITEM_SACRED_ASH) // already heals the whole party
+        return FALSE;
+    return TRUE;
+}
+
 static void Task_ClosePartyMenuAfterText(u8 taskId)
 {
     if (IsPartyMenuTextPrinterActive() != TRUE)
     {
+        if (sItemReuseCB != NULL && gPartyMenu.menuType == PARTY_MENU_TYPE_FIELD)
+        {
+            ClearStdWindowAndFrameToTransparent(6, FALSE);
+            ClearWindowTilemap(6);
+            if (CheckBagHasItem(gSpecialVar_ItemId, 1) == TRUE)
+            {
+                // Another one is left: choose the next Pokémon
+                gItemUseCB = sItemReuseCB;
+                gPartyMenu.action = PARTY_ACTION_USE_ITEM;
+                ReturnToUseOnWhichMon(taskId);
+                return;
+            }
+            // That was the last one: say so, then close as usual (this task runs again)
+            sItemReuseCB = NULL;
+            CopyItemName(gSpecialVar_ItemId, gStringVar2);
+            StringExpandPlaceholders(gStringVar4, gText_ThatWasYourLastItem);
+            DisplayPartyMenuMessage(gStringVar4, TRUE);
+            ScheduleBgCopyTilemapToVram(2);
+            return;
+        }
         if (gPartyMenuUseExitCallback == FALSE)
             sPartyMenuInternal->exitCallback = NULL;
         Task_ClosePartyMenu(taskId);
