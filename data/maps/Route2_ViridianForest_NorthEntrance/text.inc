@@ -20,22 +20,21 @@ Route2_ViridianForest_NorthEntrance_Text_CanCancelEvolution::
 
 
 Route2_ViridianForest_NorthEntrance_Text_LeaderSomeLeft::
-	.string "I'm the leader of the BUG CATCHERS\n"
-	.string "in VIRIDIAN FOREST.\p"
-	.string "Beat every one of my crew and I'll\n"
-	.string "give you something nice.\p"
-	.string "There are still {STR_VAR_1} of them\n"
-	.string "waiting for you in there!$"
+	.string "Have you battled your way through\n"
+	.string "VIRIDIAN FOREST?\p"
+	.string "Beat every TRAINER in there and\n"
+	.string "I'll give you something nice.\p"
+	.string "There are still {STR_VAR_1} TRAINERS\n"
+	.string "waiting for you in the forest!$"
 
 Route2_ViridianForest_NorthEntrance_Text_LeaderOneLeft::
-	.string "I'm the leader of the BUG CATCHERS\n"
-	.string "in VIRIDIAN FOREST.\p"
-	.string "You've beaten almost all of my crew!\n"
+	.string "You've beaten almost every TRAINER\n"
+	.string "in VIRIDIAN FOREST!\p"
 	.string "Just one more is left in there!$"
 
 Route2_ViridianForest_NorthEntrance_Text_LeaderBeatEveryone::
-	.string "Whoa! You beat my whole crew,\n"
-	.string "even SAMMY and his PINSIR!\p"
+	.string "Whoa! You beat every TRAINER\n"
+	.string "in VIRIDIAN FOREST!\p"
 	.string "You earned this. Take it!$"
 
 Route2_ViridianForest_NorthEntrance_Text_LeaderExplainPowder::

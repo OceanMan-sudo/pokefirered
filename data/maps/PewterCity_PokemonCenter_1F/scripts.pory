@@ -46,10 +46,10 @@ PewterCity_PokemonCenter_1F_EventScript_GBAKid2::
 	end
 `
 
-script SunkirnTip {
+script SunkernTip {
     lock
     faceplayer
-    msgbox(format("Did you know that SUNKIRN now evolves into a GRASS and FIRE-TYPE POKéMON? I think I saw some hiding in the grass near the Museum."))
+    msgbox(format("Did you know that SUNKERN now evolves into a GRASS- and FIRE-type POKéMON? I think I saw some hiding in the grass near the MUSEUM."))
     release
     end
 }

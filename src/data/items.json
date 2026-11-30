@@ -2131,7 +2131,7 @@
     {
       "english": "CHERI BERRY",
       "itemId": "ITEM_CHERI_BERRY",
-      "price": 20,
+      "price": 200,
       "holdEffect": "HOLD_EFFECT_CURE_PAR",
       "holdEffectParam": 0,
       "description_english": "When held by a POKéMON, it will be\\nused in battle to heal paralysis.",
@@ -2147,7 +2147,7 @@
     {
       "english": "CHESTO BERRY",
       "itemId": "ITEM_CHESTO_BERRY",
-      "price": 20,
+      "price": 200,
       "holdEffect": "HOLD_EFFECT_CURE_SLP",
       "holdEffectParam": 0,
       "description_english": "When held by a POKéMON, it will be\\nused in battle to wake up.",
@@ -2163,7 +2163,7 @@
     {
       "english": "PECHA BERRY",
       "itemId": "ITEM_PECHA_BERRY",
-      "price": 20,
+      "price": 200,
       "holdEffect": "HOLD_EFFECT_CURE_PSN",
       "holdEffectParam": 0,
       "description_english": "When held by a POKéMON, it will be\\nused in battle to cure poison.",
@@ -2179,7 +2179,7 @@
     {
       "english": "RAWST BERRY",
       "itemId": "ITEM_RAWST_BERRY",
-      "price": 20,
+      "price": 200,
       "holdEffect": "HOLD_EFFECT_CURE_BRN",
       "holdEffectParam": 0,
       "description_english": "When held by a POKéMON, it will be\\nused in battle to heal a burn.",
@@ -2195,7 +2195,7 @@
     {
       "english": "ASPEAR BERRY",
       "itemId": "ITEM_ASPEAR_BERRY",
-      "price": 20,
+      "price": 200,
       "holdEffect": "HOLD_EFFECT_CURE_FRZ",
       "holdEffectParam": 0,
       "description_english": "When held by a POKéMON, it will be\\nused in battle for defrosting.",
@@ -2211,7 +2211,7 @@
     {
       "english": "LEPPA BERRY",
       "itemId": "ITEM_LEPPA_BERRY",
-      "price": 20,
+      "price": 500,
       "holdEffect": "HOLD_EFFECT_RESTORE_PP",
       "holdEffectParam": 10,
       "description_english": "When held by a POKéMON, it will be\\nused in battle to restore 10 PP.",
@@ -2227,7 +2227,7 @@
     {
       "english": "ORAN BERRY",
       "itemId": "ITEM_ORAN_BERRY",
-      "price": 20,
+      "price": 150,
       "holdEffect": "HOLD_EFFECT_RESTORE_HP",
       "holdEffectParam": 10,
       "description_english": "When held by a POKéMON, it will be\\nused in battle to restore 10 HP.",
@@ -2243,7 +2243,7 @@
     {
       "english": "PERSIM BERRY",
       "itemId": "ITEM_PERSIM_BERRY",
-      "price": 20,
+      "price": 200,
       "holdEffect": "HOLD_EFFECT_CURE_CONFUSION",
       "holdEffectParam": 0,
       "description_english": "When held by a POKéMON, it will be\\nused in battle to lift confusion.",
@@ -2259,7 +2259,7 @@
     {
       "english": "LUM BERRY",
       "itemId": "ITEM_LUM_BERRY",
-      "price": 20,
+      "price": 800,
       "holdEffect": "HOLD_EFFECT_CURE_STATUS",
       "holdEffectParam": 0,
       "description_english": "When held by a POKéMON, it will be\\nused in battle to heal any problem.",
@@ -2275,7 +2275,7 @@
     {
       "english": "SITRUS BERRY",
       "itemId": "ITEM_SITRUS_BERRY",
-      "price": 20,
+      "price": 500,
       "holdEffect": "HOLD_EFFECT_RESTORE_HP",
       "holdEffectParam": 30,
       "description_english": "When held by a POKéMON, it will be\\nused in battle to restore 30 HP.",
@@ -2291,7 +2291,7 @@
     {
       "english": "FIGY BERRY",
       "itemId": "ITEM_FIGY_BERRY",
-      "price": 20,
+      "price": 300,
       "holdEffect": "HOLD_EFFECT_CONFUSE_SPICY",
       "holdEffectParam": 8,
       "description_english": "A hold item that restores HP but\\nmay cause confusion when used.",
@@ -2307,7 +2307,7 @@
     {
       "english": "WIKI BERRY",
       "itemId": "ITEM_WIKI_BERRY",
-      "price": 20,
+      "price": 300,
       "holdEffect": "HOLD_EFFECT_CONFUSE_DRY",
       "holdEffectParam": 8,
       "description_english": "A hold item that restores HP but\\nmay cause confusion when used.",
@@ -2323,7 +2323,7 @@
     {
       "english": "MAGO BERRY",
       "itemId": "ITEM_MAGO_BERRY",
-      "price": 20,
+      "price": 300,
       "holdEffect": "HOLD_EFFECT_CONFUSE_SWEET",
       "holdEffectParam": 8,
       "description_english": "A hold item that restores HP but\\nmay cause confusion when used.",
@@ -2339,7 +2339,7 @@
     {
       "english": "AGUAV BERRY",
       "itemId": "ITEM_AGUAV_BERRY",
-      "price": 20,
+      "price": 300,
       "holdEffect": "HOLD_EFFECT_CONFUSE_BITTER",
       "holdEffectParam": 8,
       "description_english": "A hold item that restores HP but\\nmay cause confusion when used.",
@@ -2355,7 +2355,7 @@
     {
       "english": "IAPAPA BERRY",
       "itemId": "ITEM_IAPAPA_BERRY",
-      "price": 20,
+      "price": 300,
       "holdEffect": "HOLD_EFFECT_CONFUSE_SOUR",
       "holdEffectParam": 8,
       "description_english": "A hold item that restores HP but\\nmay cause confusion when used.",

@@ -381,7 +381,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
   - Route 25: a Cooltrainer at the west end, beside the bottom bush by the hedge, teaches Icy Wind.
   - Route 8: a Channeler near the Lavender end teaches Shadow Claw.
   - Route 13: a Beauty at the east end teaches Seed Bomb.
-  - Viridian Forest: the Bug Catcher leader in the north gatehouse (to Pewter), by the forest door, gives a SILVER POWDER (an item, not a move) once all five Bug Catchers in the forest are beaten. He says how many are left.
+  - Viridian Forest: a Bug Catcher in the north gatehouse (to Pewter), by the forest door, gives a SILVER POWDER (an item, not a move) once all five Bug Catchers in the forest are beaten. He says how many are left.
   - Saffron Fighting Dojo: a Black Belt by the door teaches Focus Blast once everyone inside, the Master included, is beaten. He says how many trainers are left until then.
 - **Route 15 House of Elements:** Ice Punch, Fire Punch and Thunder Punch tutors, unlimited use. Compatibility follows newer official games (89 Pokémon for Fire Punch, 104 for Ice Punch, 109 for Thunder Punch).
 
@@ -406,7 +406,7 @@ No new items were created. These sources were added or changed:
 |---|---|
 | Cheri Berry | A boy in Pallet Town |
 | Miracle Seed, Mystic Water or Charcoal, matching your starter (a gift from Mom, replacing the Running Shoes) | Oak's aide in Pewter City |
-| Old Rod (catches GOLDEEN or REMORAID everywhere) | A fisherman by the east pond in Viridian City, if you say you love fishing |
+| Old Rod (catches GOLDEEN or REMORAID; POLIWAG or GOLDEEN in Viridian City and Pallet Town) | A fisherman by the east pond in Viridian City, if you say you love fishing |
 | Good Rod | Vermilion City house (replaces the original Old Rod there) |
 | 99 Rare Candies, refilled when you run out | Viridian City, House of Nuzlocke |
 | TM10 Hidden Power, later a Focus Band after all 8 badges, then LOCKE the Nuzleaf after you become Champion (level 30, male, Brave, knows Memento, original trainer NUZLOCK) | Mr. Nuzlocke, same house |
@@ -599,7 +599,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Celadon City | **Grass/floor:** Shroomish 19–21, Seedot 19–21, Exeggcute 21–22, Roselia 22–24, Chimecho 19<br>**Surf:** Psyduck 5–40, Koffing 30–40<br>**Fishing:** Magikarp 5–35, Grimer 30–40 |
 | Pokemon Tower B1F | **Grass/floor:** Misdreavus 15–18, Gastly 15–17, Duskull 16, Shuppet 16, Haunter 20, Cubone 15–17, Gengar 33 |
 | Seafoam Resort | **Surf:** Wooper 23–24, Quagsire 28–31, Mantine 21–55 |
-| Pewter City | **Grass/floor:** Rattata 3–4, Hoothoot 4, Sunkern 3–5, Vulpix 4–6, Poliwag 3–5 |
+| Pewter City | **Grass/floor:** Rattata 3–4, Hoothoot 4, Sunkern 3–5, Vulpix 4–6 |
 
 ### Not obtainable (from Pokémon #1–251)
 I checked wild tables, gifts, set encounters, evolution, and breeding and in-game trades:

@@ -44,7 +44,6 @@
 | One Island | Old Rod | 5 | 30% |
 | One Island Kindle Road | Old Rod | 5 | 30% |
 | One Island Treasure Beach | Old Rod | 5 | 30% |
-| Pallet Town | Old Rod | 5–10 | 30% |
 | Route 10 | Old Rod | 5 | 30% |
 | Route 11 | Old Rod | 5 | 30% |
 | Route 12 | Old Rod | 5 | 30% |
@@ -76,7 +75,6 @@
 | Three Island Bond Bridge | Old Rod | 5 | 30% |
 | Two Island Cape Brink | Old Rod | 5 | 30% |
 | Vermilion City | Old Rod | 5 | 30% |
-| Viridian City | Old Rod | 5 | 30% |
 
 ## Level-up moves
 

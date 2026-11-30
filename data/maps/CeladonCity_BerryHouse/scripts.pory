@@ -40,7 +40,6 @@ raw `
 CeladonBerryHouse_Mart::
     .2byte ITEM_SITRUS_BERRY
     .2byte ITEM_LUM_BERRY
-    .2byte ITEM_ENIGMA_BERRY
     .2byte ITEM_LEPPA_BERRY
     .2byte ITEM_NONE
     release

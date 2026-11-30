@@ -67,14 +67,12 @@ CeladonBerryHouse_Mart::
 # 42 "data/maps/CeladonCity_BerryHouse/scripts.pory"
     .2byte ITEM_LUM_BERRY
 # 43 "data/maps/CeladonCity_BerryHouse/scripts.pory"
-    .2byte ITEM_ENIGMA_BERRY
-# 44 "data/maps/CeladonCity_BerryHouse/scripts.pory"
     .2byte ITEM_LEPPA_BERRY
-# 45 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 44 "data/maps/CeladonCity_BerryHouse/scripts.pory"
     .2byte ITEM_NONE
-# 46 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 45 "data/maps/CeladonCity_BerryHouse/scripts.pory"
     release
-# 47 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 46 "data/maps/CeladonCity_BerryHouse/scripts.pory"
     end
 
 CeladonBerrySister_Text_0:
