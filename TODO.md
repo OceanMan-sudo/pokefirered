@@ -313,7 +313,7 @@ For each area:
 | Route 17 | Teams changed 0/10, Lv 25–33; wild tables changed 1/1, Lv 20–30 | ☐ | ☐ | ☐ |
 | Route 18 | Teams changed 0/3, Lv 26–34; wild tables changed 1/1, Lv 20–29 | ☐ | ☐ | ☐ |
 | Fuchsia City | Teams changed 1/7, Lv 31–43; wild tables changed 0/1 | ☐ | ☐ | ☐ |
-| Safari Zone | Wild tables changed 0/4, Lv 22–33 | ☐ | ☐ | — |
+| Safari Zone | Wild tables changed 0/4, Lv 22–33; **remind: swap the QUICK CLAW item ball (north area) for another item, since the Viridian school teacher now gives one** | ☐ | ☐ | — |
 | Saffron City | Teams changed 5/17, Lv 31–44; 1 new map | ☐ | — | ☐ |
 | Silph Co. | Teams changed 0/31, Lv 25–41; rival fight; **remind: Thunder Wave tutor (2F) becomes Tailwind, rewrite dialogue** | ☐ | — | ☐ |
 | Power Plant | Wild tables changed 1/1, Lv 22–35 | ☐ | ☐ | — |
