@@ -262,7 +262,7 @@ For each area:
 | Route 22 | Rival fight; wild tables changed 1/1, Lv 2–5. **Owner (30 November): grass table stays as is (Jigglypuff 1% on purpose); surf and fishing later; both rival fights wait for the rival overhaul. Hidden POKé BALL added above the top-east ledges (tested)** | ☐ | ☐ | — |
 | Route 2 | Teams changed 1/1, Lv 5; wild tables changed 1/1, Lv 3–5. **Owner (30 November): Sally sees 3 tiles and her defeat line is split (tested); grass table stays as is; Mr. Mime trade goes with the in-game trades review** | ☐ | ☐ | ☐ |
 | Viridian Forest | Teams changed 5/5, Lv 7–10 (Sammy's lone Pinsir 7 is the closer, tested 30 November with Bulbasaur 10 and Vulpix 4 entering: right difficulty; no trainer Pineco with Self-Destruct here; owner's first test: Lv 8 trainers were too hard for a Lv 9 Squirtle and Lv 4 Vulpix, Pinsir 6 too easy for a Lv 11 Squirtle); wild tables changed 1/1, Lv 3–8 (Spinarak and Ledyba now 4–5); gatehouses: south fine as is, north has the Bug Catcher leader who gives SILVER POWDER for beating all 5 (done 30 November, to test) | ☐ | ☐ | ☐ |
-| Pewter City | Teams changed 1/2, Lv 10–14; wild tables changed 1/1, Lv 3–6; 1 new map | ☐ | ☐ | ☐ |
+| Pewter City | Teams changed 1/2, Lv 10–14; wild tables changed 1/1, Lv 3–6; 1 new map; **reviewed 30 November, waiting on the owner:** text fixes (POKeMON, SUNKIRN, VERMILLION, "want to poisoned", BERRY HOUSE sign, MUSEUM capitals), stray lines after the Berry House shop list, Brock's Zubat on a Rock gym, Poliwag in city grass, Camper Liam still original | ☐ | ☐ | ☐ |
 
 **Rival overhaul (owner, 30 November):** rework every rival fight together in one pass later, not area by area.
 

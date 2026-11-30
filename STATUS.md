@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Viridian Forest finished and tested. Next: Pewter City |
+| Current focus | Kanto pass: Pewter City reviewed 30 November; waiting on the owner's picks (see its row in [TODO.md](TODO.md)) |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-Nothing right now.
+- Pewter City: text fixes and suggestions (see its row in [TODO.md](TODO.md)).
 
 ## Needs in-game testing
 
