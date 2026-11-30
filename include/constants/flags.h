@@ -193,7 +193,7 @@
 #define FLAG_GOT_NUZLOCKE_RARE_CANDIES 0x0AF // Viridian House of Nuzlocke
 #define FLAG_GOT_NUZLOCKE_TM10    0x0B0 // Viridian House of Nuzlocke
 #define FLAG_GOT_NUZLOCKE_FOCUS_BAND 0x0B1 // Viridian House of Nuzlocke
-#define FLAG_0x0B2               0x0B2
+#define FLAG_GOT_NUZLOCKE_LOCKE   0x0B2 // Viridian House of Nuzlocke: LOCKE the NUZLEAF
 #define FLAG_0x0B3               0x0B3
 #define FLAG_0x0B4               0x0B4
 #define FLAG_0x0B5               0x0B5

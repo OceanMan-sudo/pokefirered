@@ -2666,3 +2666,60 @@ bool8 IsBButtonHeld(void)
 {
     return JOY_HELD(B_BUTTON) ? TRUE : FALSE;
 }
+
+// Viridian City, House of Nuzlocke: MR. NUZLOCKE's post-game gift.
+// A level 30 male NUZLEAF with a Brave nature, nicknamed LOCKE, original trainer NUZLOCK
+// (trainer names hold 7 letters), with MEMENTO in place of its oldest move.
+// VAR_RESULT: MON_GIVEN_TO_PARTY, MON_GIVEN_TO_PC or MON_CANT_GIVE.
+#define LOCKE_OT_ID 0x5A1C0B7E
+void GiveLockeTheNuzleaf(void)
+{
+    static const u8 sNickname[] = _("LOCKE");
+    static const u8 sOtName[] = _("NUZLOCK");
+    u8 nickname[POKEMON_NAME_LENGTH + 1];
+    u8 otName[PLAYER_NAME_LENGTH + 1];
+    u8 otGender = MALE;
+    u32 otId = LOCKE_OT_ID;
+    u32 personality;
+    u8 result;
+    struct Pokemon *mon = AllocZeroed(sizeof(struct Pokemon));
+
+    do
+    {
+        personality = Random32();
+    } while (personality % NUM_NATURES != NATURE_BRAVE
+          || GetGenderFromSpeciesAndPersonality(SPECIES_NUZLEAF, personality) != MON_MALE
+          || GET_SHINY_VALUE(otId, personality) < SHINY_ODDS);
+
+    CreateMon(mon, SPECIES_NUZLEAF, 30, USE_RANDOM_IVS, TRUE, personality, OT_ID_PRESET, otId);
+    memset(nickname, EOS, sizeof(nickname));
+    StringCopy(nickname, sNickname);
+    SetMonData(mon, MON_DATA_NICKNAME, nickname);
+    DeleteFirstMoveAndGiveMoveToMon(mon, MOVE_MEMENTO);
+
+    result = GiveMonToPlayer(mon); // this sets the player as the original trainer, so put NUZLOCK back below
+    memset(otName, EOS, sizeof(otName));
+    StringCopy(otName, sOtName);
+    if (result == MON_GIVEN_TO_PARTY)
+    {
+        struct Pokemon *given = &gPlayerParty[gPlayerPartyCount - 1];
+        SetMonData(given, MON_DATA_OT_NAME, otName);
+        SetMonData(given, MON_DATA_OT_GENDER, &otGender);
+        SetMonData(given, MON_DATA_OT_ID, &otId);
+    }
+    else if (result == MON_GIVEN_TO_PC)
+    {
+        struct BoxPokemon *given = GetBoxedMonPtr(gSpecialVar_MonBoxId, gSpecialVar_MonBoxPos);
+        SetBoxMonData(given, MON_DATA_OT_NAME, otName);
+        SetBoxMonData(given, MON_DATA_OT_GENDER, &otGender);
+        SetBoxMonData(given, MON_DATA_OT_ID, &otId);
+    }
+    if (result != MON_CANT_GIVE)
+    {
+        u16 dexNum = SpeciesToNationalPokedexNum(SPECIES_NUZLEAF);
+        GetSetPokedexFlag(dexNum, FLAG_SET_SEEN);
+        GetSetPokedexFlag(dexNum, FLAG_SET_CAUGHT);
+    }
+    Free(mon);
+    gSpecialVar_Result = result;
+}

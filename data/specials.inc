@@ -456,6 +456,7 @@ gSpecials::
 	def_special UseRepelAgain
 	def_special CountUnbeatenTrainersOnMap
 	def_special IsBButtonHeld
+	def_special GiveLockeTheNuzleaf
 	def_special GetAbilityChangeInfo
 	def_special ChangeMonAbility
 	def_special GetNatureChangeInfo

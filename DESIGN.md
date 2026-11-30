@@ -408,7 +408,7 @@ No new items were created. These sources were added or changed:
 | Old Rod (catches GOLDEEN or REMORAID everywhere) | A fisherman by the east pond in Viridian City, if you say you love fishing |
 | Good Rod | Vermilion City house (replaces the original Old Rod there) |
 | 99 Rare Candies, refilled when you run out | Viridian City, House of Nuzlocke |
-| TM10 Hidden Power, later a Focus Band after all 8 badges | Mr. Nuzlocke, same house |
+| TM10 Hidden Power, later a Focus Band after all 8 badges, then LOCKE the Nuzleaf after you become Champion (level 30, male, Brave, knows Memento, original trainer NUZLOCK) | Mr. Nuzlocke, same house |
 | Macho Brace | Celadon Vitamin House |
 | Nest Ball | Item ball in Fuchsia City |
 | Enigma Berry | A woman on Cinnabar Island |

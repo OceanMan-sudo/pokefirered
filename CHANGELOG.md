@@ -3,7 +3,7 @@
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
-- **Claude-assisted work** is on `claude-edits`: 212 commits (some are temporary test setups and their removal).
+- **Claude-assisted work** is on `claude-edits`: 214 commits (some are temporary test setups and their removal).
 
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
@@ -127,6 +127,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | New lines for Pallet Town's Picnicker ("…a testing ground of sorts for the region.") and New Home 1's woman ("New developments can be seen in many cities and routes…") | Not yet tested |
 | Pallet Town 6 rows taller (48x26): a surfable pond in the south-east (the light lawn there now ends below the two houses), and a Developer's Office below Oak's lab fence with a mailbox sign and a scientist blocking the door until you have the POKéDEX (`FLAG_SYS_POKEDEX_GET` hides him). Route 21's copy of the Fat Man moved to match | Not yet tested |
 | Developer's Office inside: an office with desks and computers (Celadon Condominiums tiles), where five staff talk about the Fairy type and new type chart, the Repel prompt and reusing items, the Physical/Special split, Sunflora's change, the many smaller adjustments, and enjoying the journey | Not yet tested |
+| Mr. NUZLOCKE gives LOCKE the NUZLEAF once you are CHAMPION (level 30, male, Brave, MEMENTO, original trainer NUZLOCK; goes to the PC if the party is full), with a new CHAMPION line afterwards. His gifts now come in order even if you skipped a visit, and his old post-game line no longer leaves him frozen | Not yet tested |
 | Old Rod (FireRed and shared tables): its two slots are now GOLDEEN (70%) and REMORAID (30%) everywhere, instead of MAGIKARP | Not yet tested |
 | Viridian City: two-tree border on the east edge below the pond; text fixes for the fisherman, Nuzlocke girl, policeman, HOUSE OF NUZLOCKE sign and the people inside (typos, capitals, lines filled to the box); Nuzlocke flags named `FLAG_GOT_NUZLOCKE_RARE_CANDIES`, `_TM10`, `_FOCUS_BAND` (same numbers, saves unaffected) | Not yet tested |
 | Route 1 (FireRed): Pidgey levels back to the original 2–5 (it was 2–3) | Not yet tested |

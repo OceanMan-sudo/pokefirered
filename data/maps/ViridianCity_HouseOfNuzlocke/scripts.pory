@@ -42,45 +42,51 @@ msgbox(format("I say you ain't trying if you ain't cheating!\pI-I mean -"))
 script MrNuzlocke {
     lock
     faceplayer
-    if (flag(FLAG_SYS_GAME_CLEAR)) {
-        msgbox(format("MR. NUZLOCKE: Good work dude."))
-    } elif (flag(FLAG_GOT_NUZLOCKE_FOCUS_BAND)){
-        msgbox(format("MR. NUZLOCKE: Go forth! And let the spirit of Nuzlocke guide you to the top!"))
-        release
-        end
-    }
-    elif (flag(FLAG_BADGE08_GET) && !(flag(FLAG_GOT_NUZLOCKE_FOCUS_BAND))){
+    # First visit: TM10 whatever the answer
+    if (!flag(FLAG_GOT_NUZLOCKE_TM10)) {
+        msgbox(format("MR. NUZLOCKE: Ah, a new face! Welcome to the world of Nuzlocke! There's a certain magic in it you see... Each encounter, each battle, each victory, every fainted POKéMON - it all has weight, consequence! It's not just a challenge, it's a journey of bonding, loss, and triumph. Why, in a Nuzlocke, every POKéMON you catch is a friend you cherish - until fate decides to take them away... But that's the beauty in it! The uncertainty, the bittersweetness. It makes every victory all the more special! So, are you ready to embrace the adventure with no regrets?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            msgbox(format("Excellent! I knew you'd understand. The thrill of a true Nuzlocke adventurer runs deep in you! To honor your commitment to the journey, take this - a token of the HOUSE OF NUZLOCKE."))
+            giveitem(ITEM_TM10, 1)
+            msgbox(format("Remember, it's not the strength of the move that matters most - it's the bond with the POKéMON who wields it! Now, go forth! Your Nuzlocke adventure awaits!"))
+        } else {
+            msgbox(format("Oh, I see... Perhaps the Nuzlocke journey isn't for everyone. But that's alright! Take this anyways."))
+            giveitem(ITEM_TM10, 1)
+            msgbox(format("TM10 contains HIDDEN POWER. It's a fitting move, don't you think? Just like in life, its true nature is a mystery until you dig a little deeper. Even if you are not on a Nuzlocke journey, know that the Illustrious HOUSE OF NUZLOCKE will always welcome any adventurer!"))
+        }
+        setflag(FLAG_GOT_NUZLOCKE_TM10)
+    # All eight badges: FOCUS BAND
+    } elif (flag(FLAG_BADGE08_GET) && !flag(FLAG_GOT_NUZLOCKE_FOCUS_BAND)) {
         msgbox(format("MR. NUZLOCKE: Incredible! All the badges of the region are yours. You've proven your strength, resilience, and mastery! As a token of the Illustrious HOUSE OF NUZLOCKE, take this FOCUS BAND. It might just save a run when all hope seems lost."))
         giveitem(ITEM_FOCUS_BAND, 1)
         msgbox(format("Go forth, adventurer! And let the spirit of Nuzlocke guide you to the top!"))
         setflag(FLAG_GOT_NUZLOCKE_FOCUS_BAND)
-        release
-        end
-    } elif (flag(FLAG_GOT_NUZLOCKE_TM10)) {
-        msgbox(format("MR. NUZLOCKE: The Illustrious HOUSE OF NUZLOCKE will always stand as a bastion for any brave soul who dares the challenge. Return to me when you've collected all the badges of this region. There may be something even grander waiting for you at the end of your journey!"))
-        release
-        end
+    # CHAMPION: LOCKE the NUZLEAF
+    } elif (flag(FLAG_SYS_GAME_CLEAR) && !flag(FLAG_GOT_NUZLOCKE_LOCKE)) {
+        msgbox(format("MR. NUZLOCKE: The CHAMPION of KANTO... in my humble house!\pI knew it the moment you walked through that door. This was all happening for a reason!\pEvery run needs a hero, and every hero carries the memory of those who fell along the way.\pRemember those that got you to the top of the INDIGO LEAGUE.\pNow, to mark this momentous accomplishment, allow me to present you with a companion forged in the spirit of Nuzlocke.\pThe NUZLEAF known as LOCKE!"))
+        setvar(VAR_TEMP_1, SPECIES_NUZLEAF)
+        special(GiveLockeTheNuzleaf)
+        if (var(VAR_RESULT) == MON_CANT_GIVE) {
+            goto(EventScript_NoMoreRoomForPokemon)
+        }
+        playfanfare(MUS_LEVEL_UP)
+        message(format("{PLAYER} received LOCKE the NUZLEAF!"))
+        waitmessage
+        waitfanfare
+        if (var(VAR_RESULT) == MON_GIVEN_TO_PC) {
+            call(EventScript_TransferredToPC)
+        }
+        msgbox(format("MR. NUZLOCKE: LOCKE knows MEMENTO. He'll give everything so his team can carry on.\pTreat him as the friend he is, and may he never need to use it!"))
+        setflag(FLAG_GOT_NUZLOCKE_LOCKE)
+    } elif (flag(FLAG_GOT_NUZLOCKE_LOCKE)) {
+        msgbox(format("MR. NUZLOCKE: Ah, the CHAMPION returns! How's LOCKE treating you?\pEvery brave soul who walks through that door will hear the tale of the CHAMPION who conquered KANTO.\pRemember, this is all happening for a reason!"))
+    } elif (flag(FLAG_GOT_NUZLOCKE_FOCUS_BAND)) {
+        msgbox(format("MR. NUZLOCKE: Go forth! And let the spirit of Nuzlocke guide you to the top!"))
     } else {
-        msgbox(format("MR. NUZLOCKE: Ah, a new face! Welcome to the world of Nuzlocke! There's a certain magic in it you see... Each encounter, each battle, each victory, every fainted POKéMON - it all has weight, consequence! It's not just a challenge, it's a journey of bonding, loss, and triumph. Why, in a Nuzlocke, every POKéMON you catch is a friend you cherish - until fate decides to take them away... But that's the beauty in it! The uncertainty, the bittersweetness. It makes every victory all the more special! So, are you ready to embrace the adventure with no regrets?"), MSGBOX_YESNO)
-        switch (var(VAR_RESULT)){
-        case YES:
-            msgbox(format("Excellent! I knew you'd understand. The thrill of a true Nuzlocke adventurer runs deep in you! To honor your commitment to the journey, take this - a token of the HOUSE OF NUZLOCKE."))
-            giveitem(ITEM_TM10, 1)
-            msgbox(format("Remember, it's not the strength of the move that matters most - it's the bond with the POKéMON who wields it! Now, go forth! Your Nuzlocke adventure awaits!"))
-            setflag(FLAG_GOT_NUZLOCKE_TM10)
-            release
-            end
-        case NO:
-            msgbox(format("Oh, I see... Perhaps the Nuzlocke journey isn't for everyone. But that's alright! Take this anyways."))
-            giveitem(ITEM_TM10, 1)
-            msgbox(format("TM10 contains HIDDEN POWER. It's a fitting move, don't you think? Just like in life, its true nature is a mystery until you dig a little deeper. Even if you are not on a Nuzlocke journey, know that the Illustrious HOUSE OF NUZLOCKE will always welcome any adventurer!"))
-            setflag(FLAG_GOT_NUZLOCKE_TM10)
-            release
-            end
+        msgbox(format("MR. NUZLOCKE: The Illustrious HOUSE OF NUZLOCKE will always stand as a bastion for any brave soul who dares the challenge. Return to me when you've collected all the badges of this region. There may be something even grander waiting for you at the end of your journey!"))
     }
     release
     end
-}
 }
 
 script testguy {
