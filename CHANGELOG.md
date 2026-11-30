@@ -109,7 +109,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Treecko, Torchic and Mudkip families rebuilt; Cubone and Marowak have Battle Armor in place of Lightning Rod | Not yet tested |
 | Poochyena, Zigzagoon and Wurmple families rebuilt; Mightyena can have Moxie and Beautifly Tinted Lens | Not yet tested |
 | All remaining Generation 3 lists rebuilt (Lotad through Deoxys). Full lists for Ludicolo, Shiftry and Delcatty; Azurill's list extended; Ninjask gets Aerial Ace and X-Scissor; Breloom Seed Bomb and Drain Punch; Bagon line gets Dragon Rage and earlier Dragon Breath; Aron line Rock Tomb; new evolution moves for Pelipper, Masquerain, Claydol, Milotic, Vibrava, Flygon, Camerupt, Altaria, Dusclops, Slaking, Swalot, Exploud, Gardevoir, Shelgon, Salamence, Glalie, Ninjask and Breloom. No ability changes | Not yet tested |
-| Lightning Rod works as in the newer games: Electric moves aimed at the holder do nothing and raise its Sp. Atk. It still draws Electric moves in double battles. Trainer AI updated to match | Not yet tested |
+| Lightning Rod works as in the newer games: Electric moves aimed at the holder do nothing and raise its Sp. Atk. It still draws Electric moves in double battles. Trainer AI updated to match | Tested |
 | Slugma and Magcargo no longer have Water Absorb; Magma Armor is their only ability. A species with one ability now always shows it, including Pokémon caught when it had two | Not yet tested |
 | Quick escape: hold B as a wild Pokémon slides in to be asked about escaping | Partly tested (all but the no-box cases) |
 
@@ -120,9 +120,9 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | 18 Pokémon become Fairy; Charm, Sweet Kiss and Moonlight are Fairy moves | Tested |
 | Fairy label and TM disc color; Fairy added to the Pokédex type order and the trade board; Hidden Power cannot be Fairy | Partly tested (trade board and Hidden Power not checked) |
 | Clefable: Defense and Sp. Def set to Generation 6 (90→73, 95→90) | Tested |
-| Noctowl Speed 70 (your `master` value was 60; the original is 70) | Not yet tested |
-| Route rewards: a new Cooltrainer on Route 25 teaches Icy Wind once every trainer on the route is beaten (165 Pokémon can learn it); new tutor slot for Icy Wind | Not yet tested |
-| Stat rebalancing, round 1. Official Gen 6/7 updates not yet applied: Arbok, Dugtrio, Dodrio, Electrode, Exeggutor, Ariados, Qwilfish, Magcargo, Corsola, Mantine, Beautifly, Swellow, Pelipper, Masquerain, Delcatty, Exploud, Volbeat, Illumise, Lunatone, Solrock, Chimecho. Toward their later evolutions: Magneton (HP 60, SpD 80), Lickitung (HP 100, Atk 75, Def 85), Gligar (HP 75, Atk 90, Def 115), Primeape (HP 75, Atk 115), Girafarig (HP 90, SpA 100), Dunsparce (HP 110, Atk 80, Def 80), Stantler (HP 83, Atk 105), Qwilfish (Atk 105). Weak final forms: Delibird (HP 55, Spe 90, SpA 85), Parasect (HP 70, Atk 105), Furret (Atk 86), Raticate (Atk 91) | Not yet tested |
+| Noctowl Speed 70 (your `master` value was 60; the original is 70) | Tested |
+| Route rewards: a new Cooltrainer on Route 25 (west end, beside the bottom bush by the hedge) teaches Icy Wind once every trainer on the route is beaten (165 Pokémon can learn it); new tutor slot for Icy Wind | Tested |
+| Stat rebalancing, round 1. Official Gen 6/7 updates not yet applied: Arbok, Dugtrio, Dodrio, Electrode, Exeggutor, Ariados, Qwilfish, Magcargo, Corsola, Mantine, Beautifly, Swellow, Pelipper, Masquerain, Delcatty, Exploud, Volbeat, Illumise, Lunatone, Solrock, Chimecho. Toward their later evolutions: Magneton (HP 60, SpD 80), Lickitung (HP 100, Atk 75, Def 85), Gligar (HP 75, Atk 90, Def 115), Primeape (HP 75, Atk 115), Girafarig (HP 90, SpA 100), Dunsparce (HP 110, Atk 80, Def 80), Stantler (HP 83, Atk 105), Qwilfish (Atk 105). Weak final forms: Delibird (HP 55, Spe 90, SpA 85), Parasect (HP 70, Atk 105), Furret (Atk 86), Raticate (Atk 91) | Tested |
 
 ### Moves and animations
 | Change | In-game status |

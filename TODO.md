@@ -270,7 +270,7 @@ For each area:
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | Route 24 | Teams changed 6/7, Lv 10–17; wild tables changed 1/1, Lv 9–14 | ☐ | ☐ | ☐ |
-| Route 25 | Teams changed 0/9, Lv 13–17; wild tables changed 1/1, Lv 9–14; **route reward built: Icy Wind for beating every trainer (Cooltrainer at the west end)** | ☐ | ☐ | ☐ |
+| Route 25 | Teams changed 0/9, Lv 13–17; wild tables changed 1/1, Lv 9–14; **route reward built and tested: Icy Wind for beating every trainer (Cooltrainer beside the bottom bush at the west end). Remind: rewrite his dialogue in this pass** | ☐ | ☐ | ☐ |
 | Route 5 | Wild tables changed 1/1, Lv 10–16; Wrong door (BUG-09) | ☐ | ☐ | — |
 | Route 6 | Teams changed 0/6, Lv 16–20; wild tables changed 1/1, Lv 12–16 | ☐ | ☐ | ☐ |
 | Underground Paths | No trainers or wild Pokémon | ☐ | — | — |
@@ -388,13 +388,13 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
-- [ ] Route 25 reward (Icy Wind): the Cooltrainer at the west end of Route 25 says how many trainers are left ("just one" when one is left). After all 9 are beaten he teaches Icy Wind once, to a Pokémon that can learn it (Squirtle, Lapras, Seel, etc.). Talking again after that gives a closing line. Debug menu trainer battles do not count, since they restore the trainer's flag
-- [ ] Lightning Rod: Thunderbolt and Thunder Wave on a Lightning Rod Pokémon do nothing and raise its Sp. Atk ("…'s LIGHTNINGROD raised its SP. ATK!"); at +6 they just fail; in a double battle it still draws the partner's Electric moves
+- [x] Route 25 reward (Icy Wind): the Cooltrainer at the west end of Route 25 says how many trainers are left ("just one" when one is left). After all 9 are beaten he teaches Icy Wind once, to a Pokémon that can learn it (Squirtle, Lapras, Seel, etc.). Talking again after that gives a closing line. Debug menu trainer battles do not count, since they restore the trainer's flag
+- [x] Lightning Rod: Thunderbolt and Thunder Wave on a Lightning Rod Pokémon do nothing and raise its Sp. Atk ("…'s LIGHTNINGROD raised its SP. ATK!"); at +6 they just fail; in a double battle it still draws the partner's Electric moves
 - [ ] Sceptile can have Lightning Rod, Blaziken Speed Boost, Swampert Damp (the earlier stages keep one ability)
 - [x] Debug menu, Battle: a wild Pokémon of a chosen species and level; Brock, an Elite Four member and the Champion. After winning, the real fight is still available and no badge was given
 - [x] Debug menu, Walk through walls: walls, people and water can be crossed; ledges and doors still work; turning it off, or resetting, restores collisions
 - [x] Sap Sipper (Stantler): a Grass move does nothing and raises its Attack
-Ticked items: you reported on 27 or 28 November 2026 that they work.
+Ticked items: you reported between 27 and 29 November 2026 that they work.
 - [x] Koga, Erika and Lt. Surge teams (committed as "UNTESTED"), plus the later edits to Sabrina, Blaine and others
 - [x] Sandstorm, hail, Solar Power and Blizzard changes
 - [x] TM changes: duplicates, shops, Game Corner, selling and holding
