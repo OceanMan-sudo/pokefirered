@@ -22,7 +22,7 @@ script BerryCustomer {
 script EnigmaFan {
     lock
     faceplayer
-    msgbox(format("They sell ENIGMA BERRIES here! Do you know how hard it is to get a hold of an ENIGMA BERRY elsewhere? It's very, very hard!"))
+    msgbox(format("I came here hoping to find an ENIGMA BERRY, but they're all sold out!\pDo you know how hard it is to get a hold of one? It's very, very hard!"))
     release
     end
 }

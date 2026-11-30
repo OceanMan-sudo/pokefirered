@@ -29,7 +29,7 @@
 |---|---|---|---|
 | Route 2 | Grass | 4–5 | 10% |
 | Route 22 | Grass | 4 | 20% |
-| Route 3 | Grass | 7 | 10% |
+| Route 3 | Grass | 9 | 10% |
 
 ## Level-up moves
 

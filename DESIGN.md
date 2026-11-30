@@ -521,6 +521,7 @@ The rival and Champion teams are unchanged. Full movesets for changed trainers a
 - **Cerulean Battle House** (levels 15–16): Youngster Jamie, Black Belt Rogan, Hiker Jones.
 - **Saffron Battle House** (levels 34–37): Brendan, May, Cooltrainer Duke, Cooltrainer Sylvia.
 - **Route 2:** Picnicker Sally (level 5).
+- **Route 3:** Bug Catchers Colton and Greg removed; James has Butterfree and Beedrill (level 10); Janice has one Vulpix 13; Sally Nidoran♂/♀ 11; Robin adds Igglybuff 10; Ben's Ekans is 12.
 - **Viridian Forest:** all five Bug Catchers have new teams (levels 7–10); Sammy, the last one before the exit, has a lone level 7 Pinsir. No trainer Pineco here knows Self-Destruct.
 - **Route 24 (Nugget Bridge):** five of the battles are now double battles.
 - **Rocket Hideout:** Giovanni leads with Persian.
@@ -574,7 +575,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Three Island Port | **Grass/floor:** Spinda 10–30, Dunsparce 5–35 |
 | Route 1 | **Grass/floor:** Pidgey 2–3, Rattata 3–4, Pichu 2, Sentret 3–5, Eevee 3 |
 | Route 2 | **Grass/floor:** Pidgey 3–4, Rattata 3–4, Vulpix 3, Hoothoot 4, Hoppip 5, Mankey 4–5 |
-| Route 3 | **Grass/floor:** Spearow 6–8, Pidgey 6, Teddiursa 7, Mankey 7, Nidoran♂ 6–7, Phanpy 7, Jigglypuff 3–7, Nidoran♀ 6 |
+| Route 3 | **Grass/floor:** Spearow 8–10, Pidgey 8, Nidoran♂ 8–9, Teddiursa 9, Mankey 9, Phanpy 9, Jigglypuff 5–9, Nidoran♀ 8 |
 | Route 4 | **Grass/floor:** Sandshrew 10, Ekans 10, Spearow 10–13, Smoochum 10–12, Magby 10–12, Elekid 10–12, Corsola 12<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 5 | **Grass/floor:** Meowth 10–12, Pidgey 13, Farfetch'd 13–16, Psyduck 15, Lickitung 16 |
 | Route 6 | **Grass/floor:** Meowth 13, Natu 13, Ekans 13–15, Sandshrew 12–15, Psyduck 14–16, Golduck 16<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
@@ -599,7 +600,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Celadon City | **Grass/floor:** Shroomish 19–21, Seedot 19–21, Exeggcute 21–22, Roselia 22–24, Chimecho 19<br>**Surf:** Psyduck 5–40, Koffing 30–40<br>**Fishing:** Magikarp 5–35, Grimer 30–40 |
 | Pokemon Tower B1F | **Grass/floor:** Misdreavus 15–18, Gastly 15–17, Duskull 16, Shuppet 16, Haunter 20, Cubone 15–17, Gengar 33 |
 | Seafoam Resort | **Surf:** Wooper 23–24, Quagsire 28–31, Mantine 21–55 |
-| Pewter City | **Grass/floor:** Rattata 3–4, Hoothoot 4, Sunkern 3–5, Vulpix 4–6 |
+| Pewter City | **Grass/floor:** Rattata 6–7, Hoothoot 7, Sunkern 6–8, Vulpix 7–9 |
 
 ### Not obtainable (from Pokémon #1–251)
 I checked wild tables, gifts, set encounters, evolution, and breeding and in-game trades:
