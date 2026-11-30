@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-- Owner has more QoL ideas to share (29 November).
+- QoL round 2 (29 November): move category icons on the summary are built. Waiting on the owner's answers before building: how to register an item to L, what R should do, and the Options "Button mode" (HELP) setting; then the modern item use (stay on the party screen while using Potions, Rare Candies and the like).
 
 ## Needs in-game testing
 
