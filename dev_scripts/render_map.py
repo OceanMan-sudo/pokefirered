@@ -10,9 +10,10 @@ def tsdir(name):
     import re
     base = re.sub(r"^gTileset_", "", name)
     snake = re.sub(r"(?<!^)(?=[A-Z])", "_", base).lower()
-    for kind in ("primary", "secondary"):
-        p = f"{repo}/data/tilesets/{kind}/{snake}"
-        if os.path.isdir(p): return p
+    for name in (snake, re.sub(r"(?<=[a-z])(?=\d)", "_", snake)):
+        for kind in ("primary", "secondary"):
+            p = f"{repo}/data/tilesets/{kind}/{name}"
+            if os.path.isdir(p): return p
     raise SystemExit("no tileset dir for " + name)
 P, S = tsdir(L["primary_tileset"]), tsdir(L["secondary_tileset"])
 def pal(f):
