@@ -6,8 +6,8 @@
 
 | Item | State |
 |---|---|
-| Current focus | Choosing the next phase (29 November): QoL and Pokémon data are done; Phase 5 leftovers, then the Kanto pass |
-| Next step | Owner tests the single Pokédex and B on the new pages, and picks the next phase (options sent 29 November) |
+| Current focus | Setting goals for the Kanto pass (feel like FireRed, spiced up). Owner asked what graphics work is possible (answered 29 November) |
+| Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
 | Last finished | One Pokédex (Kanto list removed); Pokédex pages B goes back one page (29 November) |
 
 ## Learnset progress

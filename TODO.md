@@ -6,6 +6,8 @@ Last updated: 27 November 2026, after the scope discussion. Items are not starte
 
 A quality-of-life upgrade and a new difficulty curve with fresh teams, across a freshened-up Kanto, with rules that suit Nuzlocke play. Bigger new adventures are a stretch goal.
 
+**Guiding rule for the Kanto pass (owner, 29 November):** FireRed should still feel like FireRed, and Kanto like Kanto, but spiced up with QoL and interesting new things (new graphics, NPCs and features are welcome where they fit).
+
 ## Decisions
 
 | Topic | Decision |
@@ -29,6 +31,10 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 | All 386 obtainable | Not required for version 1; some can wait |
 | Unfinished areas | Seafoam Resort, Pokémon Tower B1F, `NewMap1` and Cinnabar Battle House are part of version 1, tackled later |
 | New areas | Both after the story and woven into it. Ideas later |
+| Friendship evolutions | Keep as they are (owner, 29 November) |
+| Move relearner | Decide when the Kanto pass reaches Cerulean City (owner, 29 November) |
+| Egg moves without a parent, Gen 1–2-only TM entries | Drop them (owner, 29 November). List to be shown before removal |
+| Missing Pokémon | Give them sources during the Kanto pass |
 
 ## Open questions
 
@@ -211,12 +217,12 @@ Do these before changing teams area by area, so work is not redone.
   - [x] Sceptile (Lightning Rod), Blaziken (Speed Boost), Swampert (Damp); Cubone and Marowak Battle Armor in place of Lightning Rod
   - [x] Mightyena (Moxie), Beautifly (Tinted Lens); Zigzagoon, Linoone and Dustox no change
 - [x] A generated `pokedex/` folder (index plus one page per Pokémon) with types, base stats, abilities, evolution, level-up, TM/HM, tutor and egg moves, locations, and what changed from the original game (29 November). Rebuilt by `python3 dev_scripts/make_pokedex.py` after each change
-- [ ] Afterwards: recheck egg moves that have no parent, and decide whether to keep Generation 1–2-only TM entries (mostly Reflect)
+- [ ] Drop egg moves that have no parent and the Generation 1–2-only TM entries (decided 29 November; show the list first)
 - [x] Add Scorch Sand, Aura Sphere, the Fairy moves and moves 387 to 400 to learnsets as part of that work (Dazzle Gleam and Fae Voice are TM/level-up only where they fit; see LEARNSETS.md)
 - [x] Energy Ball: planned as a post-game tutor move (29 November); Celebi and Ludicolo also learn it by level. Originally: no level-up spot for now; consider it as a move tutor move (owner, 28 November). Celebi learns it at 35. Candidates later: Vileplume, Bellossom, Ludicolo, Cradily
 - [x] Egg move tutor: built and tested 29 November (`EventScript_EggMoveTutor`); its home is chosen during the Kanto pass
 - [ ] Legendary beasts: stop them roaming and give them a proper encounter instead (owner, 28 November; later)
-- [ ] Decide whether the 7 remaining friendship evolutions should change
+- [x] Friendship evolutions stay as they are (29 November)
 - [ ] Plan where each missing Pokémon will come from (list at the end)
 
 #### Level curve
