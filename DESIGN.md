@@ -599,7 +599,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Celadon City | **Grass/floor:** Shroomish 19–21, Seedot 19–21, Exeggcute 21–22, Roselia 22–24, Chimecho 19<br>**Surf:** Psyduck 5–40, Koffing 30–40<br>**Fishing:** Magikarp 5–35, Grimer 30–40 |
 | Pokemon Tower B1F | **Grass/floor:** Misdreavus 15–18, Gastly 15–17, Duskull 16, Shuppet 16, Haunter 20, Cubone 15–17, Gengar 33 |
 | Seafoam Resort | **Surf:** Wooper 23–24, Quagsire 28–31, Mantine 21–55 |
-| Pewter City | **Grass/floor:** Rattata 5–6, Hoothoot 6, Sunkern 5–7, Vulpix 6–8 |
+| Pewter City | **Grass/floor:** Rattata 4–5, Hoothoot 5, Sunkern 4–6, Vulpix 5–7 |
 
 ### Not obtainable (from Pokémon #1–251)
 I checked wild tables, gifts, set encounters, evolution, and breeding and in-game trades:

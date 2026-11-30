@@ -27,7 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Pewter City | Grass | 5–7 | 22% |
+| Pewter City | Grass | 4–6 | 22% |
 
 ## Level-up moves
 
