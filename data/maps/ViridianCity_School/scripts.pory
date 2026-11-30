@@ -14,7 +14,7 @@ script ViridianCity_School_EventScript_Teacher {
         msgbox(format("A POKéMON holding a QUICK CLAW sometimes gets to move first.\pIt's a small edge, but small edges win battles!"))
         setflag(FLAG_GOT_SCHOOL_PRIZE)
     } else {
-        msgbox(format("Welcome to the POKéMON TRAINER SCHOOL!\pThe blackboard covers everything from STATUS problems to the newest discoveries.\pEach of my students has a lesson to show you, too. Beat all three, and I'll give you a prize!"))
+        msgbox(format("Welcome to the POKéMON TRAINER SCHOOL!\pThe blackboard covers everything from STATUS problems to the newest discoveries.\pEach of my students is studying a lesson, too. Battle all three, and I'll give you a prize!"))
     }
     release
     end
@@ -23,8 +23,9 @@ script ViridianCity_School_EventScript_Teacher {
 script ViridianCity_School_EventScript_NatureTeacher {
     lock
     faceplayer
-    msgbox(format("Every POKéMON has a nature. It raises one stat and lowers another.\pOn the summary screen, the raised stat is shown in red and the lowered one in blue."))
-    goto(EventScript_NatureChanger)
+    msgbox(format("Every POKéMON has a nature. It raises one stat and lowers another.\pOn the summary screen, the raised stat is shown in red and the lowered one in blue.\pThey say a POKéMON's nature is part of who it is…\pYet I've heard whispers of someone, somewhere, who can coax a POKéMON into a new one. Curious, isn't it?"))
+    release
+    end
 }
 
 script ViridianCity_School_EventScript_Lass {
@@ -39,51 +40,96 @@ script ViridianCity_School_EventScript_Lass {
 }
 
 script ViridianCity_School_EventScript_Sally {
+    lock
+    faceplayer
+    if (defeated(TRAINER_SCHOOL_KID_F)) {
+        msgbox(format("Always carry an ANTIDOTE or two. Poison doesn't wear off by itself!"))
+        release
+        end
+    }
+    msgbox(format("I'm studying STATUS problems! A poisoned POKéMON keeps losing HP, even after the battle ends.\pWant to battle and see for yourself?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Okay! Come back when you're ready for a lesson."))
+        release
+        end
+    }
     trainerbattle_single(TRAINER_SCHOOL_KID_F, ViridianCity_School_Text_SallyIntro, ViridianCity_School_Text_SallyDefeat)
-    msgbox(format("A poisoned POKéMON keeps losing HP, even after the battle ends.\pAlways carry an ANTIDOTE or two!"), MSGBOX_AUTOCLOSE)
+    msgbox(format("Always carry an ANTIDOTE or two. Poison doesn't wear off by itself!"))
+    release
     end
 }
 
 script ViridianCity_School_EventScript_Timmy {
+    lock
+    faceplayer
+    if (defeated(TRAINER_SCHOOL_KID_M)) {
+        msgbox(format("FAIRY POKéMON are weak to POISON and STEEL moves. Remember that!"))
+        release
+        end
+    }
+    msgbox(format("I'm learning about the FAIRY type! FAIRY moves hit DRAGON, FIGHTING and DARK types hard.\pWant to battle and see for yourself?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Okay! Come back when you're ready for a lesson."))
+        release
+        end
+    }
     trainerbattle_single(TRAINER_SCHOOL_KID_M, ViridianCity_School_Text_TimmyIntro, ViridianCity_School_Text_TimmyDefeat)
-    msgbox(format("FAIRY moves are great against DRAGON, FIGHTING and DARK types.\pBut watch out for POISON and STEEL moves!"), MSGBOX_AUTOCLOSE)
+    msgbox(format("FAIRY POKéMON are weak to POISON and STEEL moves. Remember that!"))
+    release
     end
 }
 
 script ViridianCity_School_EventScript_Oliver {
+    lock
+    faceplayer
+    if (defeated(TRAINER_SCHOOL_KID_M2)) {
+        msgbox(format("LEER lowers DEFENSE, so every hit lands harder afterward. Switching out resets stat changes!"))
+        release
+        end
+    }
+    msgbox(format("I'm studying stat changes! Lowering your foe's stats is a real strategy.\pWant to battle and see for yourself?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Okay! Come back when you're ready for a lesson."))
+        release
+        end
+    }
     trainerbattle_single(TRAINER_SCHOOL_KID_M2, ViridianCity_School_Text_OliverIntro, ViridianCity_School_Text_OliverDefeat)
-    msgbox(format("LEER lowers DEFENSE, so every hit lands harder afterward.\pSwitching out a POKéMON resets all of its stat changes!"), MSGBOX_AUTOCLOSE)
+    msgbox(format("LEER lowers DEFENSE, so every hit lands harder afterward. Switching out resets stat changes!"))
+    release
     end
 }
 
-text ViridianCity_School_Text_SallyIntro { format("Today's lesson is STATUS problems! Let's see if you were paying attention!") }
+text ViridianCity_School_Text_SallyIntro { format("My ODDISH knows POISON POWDER!") }
 text ViridianCity_School_Text_SallyDefeat { format("I should have studied harder…") }
-text ViridianCity_School_Text_TimmyIntro { format("I just learned all about the FAIRY type! Let me show you!") }
+text ViridianCity_School_Text_TimmyIntro { format("Let me show you what FAIRY types can do!") }
 text ViridianCity_School_Text_TimmyDefeat { format("Even FAIRY types can lose…") }
-text ViridianCity_School_Text_OliverIntro { format("Lowering your foe's stats is a real strategy! Watch this!") }
-text ViridianCity_School_Text_OliverDefeat { format("My DEFENSE trick wasn't enough!") }
+text ViridianCity_School_Text_OliverIntro { format("Watch my NIDORAN's LEER!") }
+text ViridianCity_School_Text_OliverDefeat { format("My stat trick wasn't enough!") }
 
-# The girl's notebook: tips on this game's controls
+# Notebooks on the four desks: one tip each (the girl's own notebook makes her turn around)
 script ViridianCity_School_EventScript_Notebook {
     lockall
-    msgbox(format("Looked at the notebook!\pPage 1: Press R in the field to switch between running and walking."))
-    msgbox(format("Turn the page?"), MSGBOX_YESNO)
-    if (var(VAR_RESULT) == NO) { releaseall end }
-    msgbox(format("Page 2: You can register two items. Choose REGISTER on an item in the BAG, then pick SELECT or L."))
-    msgbox(format("Turn the page?"), MSGBOX_YESNO)
-    if (var(VAR_RESULT) == NO) { releaseall end }
-    msgbox(format("Page 3: Hold B when you talk to the POKéMON CENTER nurse to skip straight to healing."))
-    msgbox(format("Turn the page?"), MSGBOX_YESNO)
-    if (var(VAR_RESULT) == NO) { releaseall end }
-    msgbox(format("Page 4: In battle, press START on the move list to see each move's POWER and ACCURACY.\pHold B as a wild battle begins to try to run right away."))
-    msgbox(format("Turn the page?"), MSGBOX_YESNO)
-    if (var(VAR_RESULT) == NO) { releaseall end }
-    msgbox(format("Page 5: The second page of OPTIONS has the game's rules, like the level cap."))
+    msgbox(format("Looked at the notebook!\pPress R in the field to switch between running and walking."))
     applymovement(LOCALID_LASS, Common_Movement_WalkInPlaceFasterUp)
     waitmovement(0)
     textcolor(NPC_TEXT_COLOR_FEMALE)
     msgbox(format("GIRL: Hey! Don't look at my notes!"))
     releaseall
+    end
+}
+
+script ViridianCity_School_EventScript_NotebookItems {
+    msgbox(format("Looked at the notebook!\pYou can register two items. Choose REGISTER on an item in the BAG, then pick SELECT or L."), MSGBOX_SIGN)
+    end
+}
+
+script ViridianCity_School_EventScript_NotebookBattle {
+    msgbox(format("Looked at the notebook!\pIn battle, press START on the move list to see each move's POWER and ACCURACY.\pHold B as a wild battle begins to try to run right away."), MSGBOX_SIGN)
+    end
+}
+
+script ViridianCity_School_EventScript_TeacherNotebook {
+    msgbox(format("It's the teacher's notebook.\pThe second page of OPTIONS has the game's rules, like the level cap."), MSGBOX_SIGN)
     end
 }
 
@@ -95,7 +141,7 @@ ViridianCity_School_EventScript_Blackboard::
 ViridianCity_School_EventScript_ChooseBlackboardTopic::
 	message ViridianCity_School_Text_ReadWhichTopic
 	waitmessage
-	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, ViridianCity_School_Text_TopicSleep, ViridianCity_School_Text_TopicPoison, ViridianCity_School_Text_TopicParalysis, ViridianCity_School_Text_TopicBurn, ViridianCity_School_Text_TopicFreeze, ViridianCity_School_Text_TopicFairy, ViridianCity_School_Text_TopicCategories, ViridianCity_School_Text_TopicNatures, ViridianCity_School_Text_TopicAbilities, ViridianCity_School_Text_TopicLevelCap, ViridianCity_School_Text_TopicIvsEvs, ViridianCity_School_Text_TopicExit
+	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, ViridianCity_School_Text_TopicSleep, ViridianCity_School_Text_TopicPoison, ViridianCity_School_Text_TopicParalysis, ViridianCity_School_Text_TopicBurn, ViridianCity_School_Text_TopicFreeze, ViridianCity_School_Text_TopicFairy, ViridianCity_School_Text_TopicTypeChart, ViridianCity_School_Text_TopicCategories, ViridianCity_School_Text_TopicNatures, ViridianCity_School_Text_TopicAbilities, ViridianCity_School_Text_TopicLevelCap, ViridianCity_School_Text_TopicIvsEvs, ViridianCity_School_Text_TopicExit
 	switch VAR_RESULT
 	case 0, ViridianCity_School_EventScript_ReadSleep
 	case 1, ViridianCity_School_EventScript_ReadPoison
@@ -103,11 +149,12 @@ ViridianCity_School_EventScript_ChooseBlackboardTopic::
 	case 3, ViridianCity_School_EventScript_ReadBurn
 	case 4, ViridianCity_School_EventScript_ReadFreeze
 	case 5, ViridianCity_School_EventScript_ReadFairy
-	case 6, ViridianCity_School_EventScript_ReadCategories
-	case 7, ViridianCity_School_EventScript_ReadNatures
-	case 8, ViridianCity_School_EventScript_ReadAbilities
-	case 9, ViridianCity_School_EventScript_ReadLevelCap
-	case 10, ViridianCity_School_EventScript_ReadIvsEvs
+	case 6, ViridianCity_School_EventScript_ReadTypeChart
+	case 7, ViridianCity_School_EventScript_ReadCategories
+	case 8, ViridianCity_School_EventScript_ReadNatures
+	case 9, ViridianCity_School_EventScript_ReadAbilities
+	case 10, ViridianCity_School_EventScript_ReadLevelCap
+	case 11, ViridianCity_School_EventScript_ReadIvsEvs
 	goto ViridianCity_School_EventScript_ExitBlackboard
 	end
 
@@ -128,6 +175,9 @@ ViridianCity_School_EventScript_ReadFreeze::
 	goto ViridianCity_School_EventScript_ChooseBlackboardTopic
 ViridianCity_School_EventScript_ReadFairy::
 	msgbox ViridianCity_School_Text_ExplainFairy
+	goto ViridianCity_School_EventScript_ChooseBlackboardTopic
+ViridianCity_School_EventScript_ReadTypeChart::
+	msgbox ViridianCity_School_Text_ExplainTypeChart
 	goto ViridianCity_School_EventScript_ChooseBlackboardTopic
 ViridianCity_School_EventScript_ReadCategories::
 	msgbox ViridianCity_School_Text_ExplainCategories
@@ -156,6 +206,7 @@ text ViridianCity_School_Text_TopicParalysis { "PARALYSIS" }
 text ViridianCity_School_Text_TopicBurn { "BURN" }
 text ViridianCity_School_Text_TopicFreeze { "FREEZE" }
 text ViridianCity_School_Text_TopicFairy { "FAIRY TYPE" }
+text ViridianCity_School_Text_TopicTypeChart { "TYPE CHART" }
 text ViridianCity_School_Text_TopicCategories { "PHYSICAL/SPECIAL" }
 text ViridianCity_School_Text_TopicNatures { "NATURES" }
 text ViridianCity_School_Text_TopicAbilities { "ABILITIES" }
@@ -164,6 +215,7 @@ text ViridianCity_School_Text_TopicIvsEvs { "IVs AND EVs" }
 text ViridianCity_School_Text_TopicExit { "EXIT" }
 
 text ViridianCity_School_Text_ExplainFairy { format("FAIRY moves are super effective against FIGHTING, DRAGON and DARK types.\pFIRE, POISON and STEEL types resist them.\pFAIRY POKéMON are weak to POISON and STEEL moves, and DRAGON moves have no effect on them.") }
+text ViridianCity_School_Text_ExplainTypeChart { format("The type chart has been updated!\pSTEEL types no longer resist GHOST or DARK moves, so those moves now hit them normally.\pAnd the new FAIRY type changes many match-ups. See the FAIRY TYPE lesson!") }
 text ViridianCity_School_Text_ExplainCategories { format("Every move is PHYSICAL, SPECIAL or STATUS. The move decides, not its type.\pPHYSICAL moves use ATTACK and DEFENSE. SPECIAL moves use SP. ATK and SP. DEF.\pThe icon next to a move shows which kind it is.") }
 text ViridianCity_School_Text_ExplainNatures { format("A POKéMON's nature raises one stat and lowers another.\pOn the summary screen, the raised stat is shown in red and the lowered one in blue.") }
 text ViridianCity_School_Text_ExplainAbilities { format("Every POKéMON has an ability that can help it in battle.\pSome kinds of POKéMON can have one of two different abilities. Check yours on the summary screen!") }

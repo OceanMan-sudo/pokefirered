@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | Kanto pass: Viridian City done apart from testing (Trainer school rebuilt for the owner to review). Next chat: Route 22 / Route 2 / Viridian Forest |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
-| Last finished | LOCKE Bad Egg fixed; flag list started in [FLAGS.md](FLAGS.md); Swords Dance tutor tested (30 November) |
+| Last finished | House of Nuzlocke tested (LOCKE works). Trainer school revised after review (30 November) |
 
 ## Learnset progress
 

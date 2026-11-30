@@ -58,7 +58,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LeaderTateLiza[] = {DUMM
 static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidM[] = {   // TIMMY: the FAIRY type
     {
         .iv = 0,
-        .lvl = 7,
+        .lvl = 5,
         .species = SPECIES_SNUBBULL,
         .moves = {MOVE_TACKLE, MOVE_SCARY_FACE, MOVE_TAIL_WHIP, MOVE_CHARM},
     },
@@ -66,7 +66,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidM[] = {   // TIM
 static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidF[] = {   // SALLY: status problems
     {
         .iv = 0,
-        .lvl = 7,
+        .lvl = 5,
         .species = SPECIES_ODDISH,
         .moves = {MOVE_ABSORB, MOVE_POISON_POWDER, MOVE_GROWTH, MOVE_NONE},
     },
@@ -79,9 +79,9 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ExpertF[] = {DUMMY_TRAIN
 static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidM2[] = {  // OLIVER: stat changes
     {
         .iv = 0,
-        .lvl = 8,
+        .lvl = 5,
         .species = SPECIES_NIDORAN_M,
-        .moves = {MOVE_PECK, MOVE_LEER, MOVE_FOCUS_ENERGY, MOVE_HORN_ATTACK},
+        .moves = {MOVE_PECK, MOVE_LEER, MOVE_FOCUS_ENERGY, MOVE_NONE},
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_RSChampion[] = {DUMMY_TRAINER_MON};
