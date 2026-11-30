@@ -87,7 +87,7 @@
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
-| Swords Dance | Normal | Status | — | — | Seven Island |
+| Swords Dance | Normal | Status | — | — | Viridian City |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |

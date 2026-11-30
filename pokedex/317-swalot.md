@@ -86,7 +86,7 @@
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |

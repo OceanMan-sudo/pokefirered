@@ -94,14 +94,14 @@ Does not evolve.
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
-| Swords Dance | Normal | Status | — | — | Seven Island |
+| Swords Dance | Normal | Status | — | — | Viridian City |
 | Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |

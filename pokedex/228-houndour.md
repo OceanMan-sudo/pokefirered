@@ -88,7 +88,7 @@
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 
 ## Egg moves

@@ -79,7 +79,7 @@ Does not evolve.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Swords Dance | Normal | Status | — | — | Seven Island |
+| Swords Dance | Normal | Status | — | — | Viridian City |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |

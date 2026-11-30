@@ -86,7 +86,7 @@
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Metronome | Normal | Status | — | — | Cinnabar Lab |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |

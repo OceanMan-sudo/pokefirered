@@ -80,7 +80,7 @@ Not found in the wild in FireRed. Evolve Porygon.
 |---|---|---|---|---|---|
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |

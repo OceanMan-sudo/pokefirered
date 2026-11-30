@@ -76,7 +76,7 @@ Not found in the wild in FireRed. Evolve Nincada.
 |---|---|---|---|---|---|
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
 

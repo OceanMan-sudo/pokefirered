@@ -77,7 +77,7 @@ Not found in the wild in FireRed. Evolve Seedot.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Swords Dance | Normal | Status | — | — | Seven Island |
+| Swords Dance | Normal | Status | — | — | Viridian City |
 | Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |

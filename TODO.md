@@ -49,7 +49,7 @@ None blocking right now.
   - New before the post-game: Focus Blast, Shadow Claw, Tailwind, Seed Bomb, Icy Wind. Icy Wind is the first **route reward**: an NPC teaches it once every trainer on Route 25 is beaten (built 29 November, not yet tested). Route rewards (a TM, a rare Pokémon or a tutor move for clearing a route) are the owner's idea; Route 25 is the test.
   - Post-game: one house with an all-moves tutor (reusable, price to discuss), the egg move tutor, the move relearner and a move deleter. Post-game-only moves: Wild Charge, Energy Ball, Heat Wave, Earth Power, Draco Meteor, Dragon Pulse; the 7 spare slots (of 32) are chosen then (candidates Iron Head, Flash Cannon, Poison Jab, Superpower, Drain Punch, Play Rough, Knock Off). Discuss in Part 8.
   - Compatibility: any Pokémon that can learn the move in a main-series game (same rule and source as TMs). Draco Meteor: 14 Pokémon. Counts: Focus Blast 84, Shadow Claw 62, Tailwind 62, Seed Bomb 73, Icy Wind 165, Wild Charge 47, Energy Ball 76, Heat Wave 58, Earth Power 82, Dragon Pulse 43.
-  - Placed 29 November as route rewards: Shadow Claw (Route 8 Channeler, with Pokémon Tower flavour), Seed Bomb (Route 13 Beauty), Focus Blast (Black Belt in the Fighting Dojo, after beating everyone inside). Tutor slots used: 22 of 32. Still waiting for the Kanto pass: Tailwind, plus moving Body Slam and Swords Dance.
+  - Placed 29 November as route rewards: Shadow Claw (Route 8 Channeler, with Pokémon Tower flavour), Seed Bomb (Route 13 Beauty), Focus Blast (Black Belt in the Fighting Dojo, after beating everyone inside). Tutor slots used: 22 of 32. Swords Dance moved to Viridian City (30 November). Still waiting for the Kanto pass: Tailwind, plus moving Body Slam.
 - **Who gets the newest abilities.** Sap Sipper: Girafarig, from 28 November.
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges. Taking on Koga before Erika means a cap of 34 against a team of up to level 43 (until this is settled, the cap can be switched off in Options).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
@@ -258,7 +258,7 @@ For each area:
 |---|---|---|---|---|
 | Pallet Town | Rival fight; wild tables same as the original; 3 new maps | ☐ | ☐ | ☐ |
 | Route 1 | Wild tables changed 1/1, Lv 2–5 | ☐ | ☐ | — |
-| Viridian City | Wild tables changed 0/1; 1 new map; Nuzlocke house; Old Rod hint (BUG-07); **remind: Dream Eater tutor becomes Swords Dance, rewrite dialogue** | ☐ | ☐ | — |
+| Viridian City | Wild tables changed 0/1; 1 new map; Nuzlocke house; Old Rod hint (BUG-07); Dream Eater tutor now teaches Swords Dance with new dialogue (done 30 November) | ☐ | ☐ | — |
 | Route 22 | Rival fight; wild tables changed 1/1, Lv 2–5 | ☐ | ☐ | ☐ |
 | Route 2 | Teams changed 1/1, Lv 5; wild tables changed 1/1, Lv 3–5 | ☐ | ☐ | ☐ |
 | Viridian Forest | Teams changed 0/5, Lv 6–9; wild tables changed 1/1, Lv 3–8 | ☐ | ☐ | ☐ |
@@ -396,6 +396,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Viridian City: the napping Fat Man now teaches SWORDS DANCE once (dream of a dancing SCYTHER); afterwards he mumbles "Left… right… slash…"
 - [ ] Mr. NUZLOCKE (Viridian, House of Nuzlocke): TM10 on the first visit, FOCUS BAND with 8 badges, and after becoming CHAMPION, LOCKE the NUZLEAF (summary: level 30, male, Brave, MEMENTO among its moves, OT NUZLOCK). Try once with a full party (LOCKE should go to the PC). Talking to him afterwards gives his CHAMPION line and he no longer freezes. The debug menu can set the CHAMPION flag for a quick test
 - [ ] Viridian City: fish with the OLD ROD anywhere (GOLDEEN or REMORAID, never MAGIKARP); the fisherman by the east pond gives the OLD ROD only if you answer YES; the new tree border on the east edge; read the policeman, Nuzlocke girl, sign and House of Nuzlocke people for text that fits the box
 - [ ] Pallet Town 48x26 (with the south-west flower bed): walk the town and its edges (no gaps in the tree border); Surf on the new south-east pond and fish there; the Developer's Office mailbox reads DEVELOPER'S OFFICE; the scientist in front of its door says he's on break and is gone after Oak gives you the POKéDEX; then go inside: the door works both ways, the office looks right (desks, computers, shelves) and all six staff talk (scientist, Fairy type, Repel and items, Physical/Special, Sunflora, smaller adjustments), with no text running off the box; Surf south to Route 21 and back; no stray Fat Man seen from Route 21. If you saved inside Pallet Town on an older build, leave and come back first

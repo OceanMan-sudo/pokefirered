@@ -73,7 +73,7 @@ Not found in the wild in FireRed.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Swords Dance | Normal | Status | — | — | Seven Island |
+| Swords Dance | Normal | Status | — | — | Viridian City |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |

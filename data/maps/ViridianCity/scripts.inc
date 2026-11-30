@@ -375,9 +375,9 @@ ViridianCity_EventScript_WomanRoadBlocked::
 # 188 "data/maps/ViridianCity/scripts.pory"
 
 # 189 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_DreamEaterTutor::
+ViridianCity_EventScript_SwordsDanceTutor::
 # 190 "data/maps/ViridianCity/scripts.pory"
-	goto EventScript_DreamEaterTutor
+	goto ViridianCity_EventScript_SwordsDanceTutorTalk
 # 191 "data/maps/ViridianCity/scripts.pory"
 	end
 # 192 "data/maps/ViridianCity/scripts.pory"
@@ -560,6 +560,69 @@ ViridianCityPolice_2:
 	goto ViridianCityPolice_1
 
 
+ViridianCity_EventScript_SwordsDanceTutorTalk::
+# 295 "data/maps/ViridianCity/scripts.pory"
+	lock
+# 296 "data/maps/ViridianCity/scripts.pory"
+	faceplayer
+# 297 "data/maps/ViridianCity/scripts.pory"
+	goto_if_set FLAG_TUTOR_SWORDS_DANCE, ViridianCity_EventScript_SwordsDanceTutorTalk_2
+# 302 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_1, MSGBOX_YESNO
+# 303 "data/maps/ViridianCity/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq ViridianCity_EventScript_SwordsDanceTutorTalk_5
+# 308 "data/maps/ViridianCity/scripts.pory"
+	call EventScript_CanOnlyBeLearnedOnce
+# 309 "data/maps/ViridianCity/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq ViridianCity_EventScript_SwordsDanceTutorTalk_8
+# 314 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_3
+# 315 "data/maps/ViridianCity/scripts.pory"
+	setvar VAR_0x8005, MOVETUTOR_SWORDS_DANCE
+# 316 "data/maps/ViridianCity/scripts.pory"
+	call EventScript_ChooseMoveTutorMon
+# 317 "data/maps/ViridianCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq ViridianCity_EventScript_SwordsDanceTutorTalk_11
+# 322 "data/maps/ViridianCity/scripts.pory"
+	setflag FLAG_TUTOR_SWORDS_DANCE
+# 323 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_0
+# 324 "data/maps/ViridianCity/scripts.pory"
+	release
+	end
+
+ViridianCity_EventScript_SwordsDanceTutorTalk_2:
+# 298 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_0
+# 299 "data/maps/ViridianCity/scripts.pory"
+	release
+	end
+
+ViridianCity_EventScript_SwordsDanceTutorTalk_5:
+# 304 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_2
+# 305 "data/maps/ViridianCity/scripts.pory"
+	release
+	end
+
+ViridianCity_EventScript_SwordsDanceTutorTalk_8:
+# 310 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_2
+# 311 "data/maps/ViridianCity/scripts.pory"
+	release
+	end
+
+ViridianCity_EventScript_SwordsDanceTutorTalk_11:
+# 318 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_2
+# 319 "data/maps/ViridianCity/scripts.pory"
+	release
+	end
+
+
 ViridianCity_NuzlockeGirl_Text_0:
 # 248 "data/maps/ViridianCity/scripts.pory"
 	.string "The people in that house play\n"
@@ -627,3 +690,29 @@ ViridianCityPolice_Text_1:
 	.string "Well, if they're here, I'll find them!\n"
 	.string "Nothing gets past the police!\p"
 	.string "Now where could they be...$"
+
+ViridianCity_EventScript_SwordsDanceTutorTalk_Text_0:
+# 298 "data/maps/ViridianCity/scripts.pory"
+	.string "…ZZZ…\n"
+	.string "Left… right… slash…$"
+
+ViridianCity_EventScript_SwordsDanceTutorTalk_Text_1:
+# 302 "data/maps/ViridianCity/scripts.pory"
+	.string "Yawn! I must have dozed off in the\n"
+	.string "sun.\p"
+	.string "I dreamed a SCYTHER was dancing with\n"
+	.string "its blades all around me…\p"
+	.string "And when I woke up, I knew the\n"
+	.string "steps!\p"
+	.string "Ugh, my feet won't stop twitching!\n"
+	.string "Let me teach it to a POKéMON so I\l"
+	.string "can get some rest!$"
+
+ViridianCity_EventScript_SwordsDanceTutorTalk_Text_2:
+# 304 "data/maps/ViridianCity/scripts.pory"
+	.string "…Snore…$"
+
+ViridianCity_EventScript_SwordsDanceTutorTalk_Text_3:
+# 314 "data/maps/ViridianCity/scripts.pory"
+	.string "Which POKéMON wants to learn SWORDS\n"
+	.string "DANCE?$"

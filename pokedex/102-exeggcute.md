@@ -81,7 +81,7 @@
 |---|---|---|---|---|---|
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |

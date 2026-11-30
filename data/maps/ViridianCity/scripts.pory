@@ -186,8 +186,8 @@ ViridianCity_EventScript_WomanRoadBlocked::
 	release
 	end
 
-ViridianCity_EventScript_DreamEaterTutor::
-	goto EventScript_DreamEaterTutor
+ViridianCity_EventScript_SwordsDanceTutor::
+	goto ViridianCity_EventScript_SwordsDanceTutorTalk
 	end
 
 ViridianCity_EventScript_RoadBlocked::
@@ -285,6 +285,42 @@ script ViridianCityPolice {
     } else {
         msgbox(format("We have intel saying that TEAM ROCKET is operating somewhere within VIRIDIAN CITY.\pWell, if they're here, I'll find them! Nothing gets past the police!\pNow where could they be..."))
     }
+    release
+    end
+}
+
+# Napping Fat Man: teaches SWORDS DANCE once (was the DREAM EATER tutor). Shares FLAG_TUTOR_SWORDS_DANCE
+# with the old Seven Island tutor, who gets a new role later.
+script ViridianCity_EventScript_SwordsDanceTutorTalk {
+    lock
+    faceplayer
+    if (flag(FLAG_TUTOR_SWORDS_DANCE)) {
+        msgbox(format("…ZZZ…\nLeft… right… slash…"))
+        release
+        end
+    }
+    msgbox(format("Yawn! I must have dozed off in the sun.\pI dreamed a SCYTHER was dancing with its blades all around me…\pAnd when I woke up, I knew the steps!\pUgh, my feet won't stop twitching! Let me teach it to a POKéMON so I can get some rest!"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox("…Snore…")
+        release
+        end
+    }
+    call(EventScript_CanOnlyBeLearnedOnce)
+    if (var(VAR_RESULT) == NO) {
+        msgbox("…Snore…")
+        release
+        end
+    }
+    msgbox(format("Which POKéMON wants to learn SWORDS DANCE?"))
+    setvar(VAR_0x8005, MOVETUTOR_SWORDS_DANCE)
+    call(EventScript_ChooseMoveTutorMon)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox("…Snore…")
+        release
+        end
+    }
+    setflag(FLAG_TUTOR_SWORDS_DANCE)
+    msgbox(format("…ZZZ…\nLeft… right… slash…"))
     release
     end
 }

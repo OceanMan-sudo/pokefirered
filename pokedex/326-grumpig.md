@@ -86,7 +86,7 @@ Not found in the wild in FireRed. Evolve Spoink.
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |

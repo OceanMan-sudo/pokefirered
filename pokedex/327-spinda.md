@@ -85,7 +85,7 @@ Does not evolve.
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Metronome | Normal | Status | — | — | Cinnabar Lab |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |

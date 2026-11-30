@@ -106,7 +106,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Metronome | Normal | Status | — | — | Cinnabar Lab |
 | Softboiled | Normal | Status | — | 100 | Celadon City |
-| Dream Eater | Dark | Special | 100 | 120 | Viridian City |
+| Dream Eater | Dark | Special | 100 | 120 |  |
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |

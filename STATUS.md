@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | Kanto pass: Viridian City, House of Nuzlocke. Mr. NUZLOCKE now gives LOCKE the NUZLEAF after you become CHAMPION; waiting on the owner's thoughts about his last line and the 7-letter trainer name |
+| Current focus | Kanto pass: Viridian City, last item: overhauling the Trainer school (`ViridianCity_School`) |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
-| Last finished | Mr. NUZLOCKE's gifts in order (TM10, FOCUS BAND, LOCKE the NUZLEAF), his post-game freeze fixed (30 November) |
+| Last finished | Viridian: the napping tutor teaches SWORDS DANCE instead of DREAM EATER; Mr. NUZLOCKE gives LOCKE the NUZLEAF (30 November) |
 
 ## Learnset progress
 
