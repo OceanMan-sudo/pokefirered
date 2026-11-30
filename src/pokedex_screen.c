@@ -1908,7 +1908,7 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
             CopyBgTilemapBufferToVram(2);
             CopyBgTilemapBufferToVram(1);
             CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 47;
+            sPokedexScreenData->state = 50;
         }
         else
         {
@@ -1947,7 +1947,7 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
             CopyBgTilemapBufferToVram(2);
             CopyBgTilemapBufferToVram(1);
             CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 47;
+            sPokedexScreenData->state = 51;
         }
         else
         {
@@ -1958,6 +1958,16 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
         // Leave to the list
         DexScreen_DestroyInfoPage();
         sPokedexScreenData->state = 18;
+        break;
+    case 50:
+        // Moves page, B: back to the area page
+        DexScreen_DestroyInfoPage();
+        sPokedexScreenData->state = 21;
+        break;
+    case 51:
+        // Evolution page, B: back to the moves page
+        DexScreen_DestroyInfoPage();
+        sPokedexScreenData->state = 41;
         break;
     }
 }
@@ -2165,7 +2175,7 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
             CopyBgTilemapBufferToVram(2);
             CopyBgTilemapBufferToVram(1);
             CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 37;
+            sPokedexScreenData->state = 40;
         }
         else
         {
@@ -2201,7 +2211,7 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
             CopyBgTilemapBufferToVram(2);
             CopyBgTilemapBufferToVram(1);
             CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 37;
+            sPokedexScreenData->state = 41;
         }
         else
         {
@@ -2212,6 +2222,16 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
         // Leave to the list
         DexScreen_DestroyInfoPage();
         sPokedexScreenData->state = 1;
+        break;
+    case 40:
+        // Moves page, B: back to the area page
+        DexScreen_DestroyInfoPage();
+        sPokedexScreenData->state = 7;
+        break;
+    case 41:
+        // Evolution page, B: back to the moves page
+        DexScreen_DestroyInfoPage();
+        sPokedexScreenData->state = 31;
         break;
     }
 }

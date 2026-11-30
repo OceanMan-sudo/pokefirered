@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | Easy quality-of-life features (owner, 29 November): first batch built, waiting for testing. The Kanto pass comes after |
 | Next step | Owner tests the new Pokédex pages (steps in [TODO.md](TODO.md)); layout may need a tweak from screenshots. Then the Kanto pass |
-| Last finished | Pokédex level-up moves and evolution pages; Pallet Town test NPCs removed (29 November) |
+| Last finished | Pokédex pages: B now goes back one page (29 November) |
 
 ## Learnset progress
 
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-Nothing right now.
+- Pokédex: drop the Kanto list and call the National one just "POKéDEX" (owner's idea, 29 November). Feasible; waiting for a yes. Getting the National Dex at the start was checked: nothing gets locked out (details in [DESIGN.md](DESIGN.md)).
 
 ## Needs in-game testing
 

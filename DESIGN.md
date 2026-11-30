@@ -162,6 +162,7 @@ It works in wild battles, including legendary and ghost battles. It does not app
 
 - **Stats page:** the stat a nature raises is shown in red, the one it lowers in blue.
 - **Moves page:** selecting a move shows its physical, special or status icon to the right of its power and accuracy.
+- **National Dex from the start** (your change, September 2024): Oak's lab gives it with the Pokédex. Checked 29 November; nothing is locked out. Effects: Kanto Pokémon can evolve into later-generation forms (Golbat into Crobat and so on) and non-Kanto Pokémon can hatch and be traded; Oak's post-game "Pokédex upgrade" scene never plays (it only gives the National Dex); the Three Island Dunsparce Tunnel is already dug out and its prospector gives his Nugget straight away. The roaming beasts start from Celio's quest as usual.
 - **Pokédex:** after the area page, A shows the Pokémon's level-up moves (moves learned on evolving first, marked EV), then its whole evolution family with how each stage evolves (unseen Pokémon show as ?????). Works for any Pokémon you've seen.
 - **L button:** a second registered item. REGISTER in the Bag asks "SELECT or L BUTTON?"; the Bag marks an L item with an "L". DESELECT takes it off either button.
 - **R button:** switches auto run on and off, silently.
