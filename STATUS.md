@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | Kanto pass: Pallet Town. Developer's Office built (inside and door); owner to test |
 | Next step | Show the egg move / Gen 1–2 TM removal list; then start the Kanto pass at Pallet Town. Owner tests the single Pokédex |
-| Last finished | Developer's Office inside (`PalletTown_DevelopersOffice`, office tiles from the Celadon Condominiums): five staff explain the Fairy type and type chart, Repel and item reuse, Physical/Special, Sunflora (now part Fire) and say enjoy the journey (30 November) |
+| Last finished | Developer's Office inside (`PalletTown_DevelopersOffice`, office tiles from the Celadon Condominiums): six staff explain the Fairy type and type chart, Repel and item reuse, Physical/Special, Sunflora (now part Fire), the many smaller adjustments, and say enjoy the journey (30 November) |
 
 ## Learnset progress
 

@@ -62,6 +62,18 @@ PalletTown_DevelopersOffice_EventScript_Sunflora::
 	end
 
 
+PalletTown_DevelopersOffice_EventScript_LittleThings::
+# 45 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	lock
+# 46 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	faceplayer
+# 47 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_LittleThings_Text_0
+# 48 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	release
+	end
+
+
 PalletTown_DevelopersOffice_EventScript_Scientist_Text_0:
 # 7 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "Oh, it's you! Glad you stopped by.\p"
@@ -81,9 +93,10 @@ PalletTown_DevelopersOffice_EventScript_FairyResearcher_Text_0:
 	.string "FAIRY POKéMON at all.\p"
 	.string "Only POISON and STEEL moves really\n"
 	.string "hurt them.\p"
-	.string "We've redone the whole type chart,\n"
-	.string "too. STEEL types can't shrug off\l"
-	.string "GHOST and DARK moves anymore!$"
+	.string "The whole type chart has been\n"
+	.string "updated, too. STEEL types can't\l"
+	.string "shrug off GHOST and DARK moves\l"
+	.string "anymore!$"
 
 PalletTown_DevelopersOffice_EventScript_HelpfulTools_Text_0:
 # 23 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
@@ -116,3 +129,13 @@ PalletTown_DevelopersOffice_EventScript_Sunflora_Text_0:
 	.string "surprising ways lately.\p"
 	.string "Don't judge any of them by what you\n"
 	.string "remember!$"
+
+PalletTown_DevelopersOffice_EventScript_LittleThings_Text_0:
+# 47 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	.string "We've made all sorts of little\n"
+	.string "adjustments to make your journey\l"
+	.string "smoother.\p"
+	.string "Honestly, there are too many to\n"
+	.string "list!\p"
+	.string "You'll just have to get out there\n"
+	.string "and discover them all for yourself.$"

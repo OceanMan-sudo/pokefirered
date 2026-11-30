@@ -12,7 +12,7 @@ script PalletTown_DevelopersOffice_EventScript_Scientist {
 script PalletTown_DevelopersOffice_EventScript_FairyResearcher {
     lock
     faceplayer
-    msgbox(format("Have you heard of the FAIRY type? It's been around all along, we just never noticed!\pFAIRY moves are super effective on FIGHTING, DRAGON and DARK types, and DRAGON moves can't touch a FAIRY POKéMON at all.\pOnly POISON and STEEL moves really hurt them.\pWe've redone the whole type chart, too. STEEL types can't shrug off GHOST and DARK moves anymore!"))
+    msgbox(format("Have you heard of the FAIRY type? It's been around all along, we just never noticed!\pFAIRY moves are super effective on FIGHTING, DRAGON and DARK types, and DRAGON moves can't touch a FAIRY POKéMON at all.\pOnly POISON and STEEL moves really hurt them.\pThe whole type chart has been updated, too. STEEL types can't shrug off GHOST and DARK moves anymore!"))
     release
     end
 }
@@ -37,6 +37,14 @@ script PalletTown_DevelopersOffice_EventScript_Sunflora {
     lock
     faceplayer
     msgbox(format("Have you ever seen a SUNFLORA? It soaks up so much sunlight that it's started breathing fire!\pLots of POKéMON have been growing in surprising ways lately.\pDon't judge any of them by what you remember!"))
+    release
+    end
+}
+
+script PalletTown_DevelopersOffice_EventScript_LittleThings {
+    lock
+    faceplayer
+    msgbox(format("We've made all sorts of little adjustments to make your journey smoother.\pHonestly, there are too many to list!\pYou'll just have to get out there and discover them all for yourself."))
     release
     end
 }
