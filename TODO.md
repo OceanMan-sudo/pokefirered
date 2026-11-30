@@ -313,7 +313,7 @@ For each area:
 | Route 17 | Teams changed 0/10, Lv 25–33; wild tables changed 1/1, Lv 20–30 | ☐ | ☐ | ☐ |
 | Route 18 | Teams changed 0/3, Lv 26–34; wild tables changed 1/1, Lv 20–29 | ☐ | ☐ | ☐ |
 | Fuchsia City | Teams changed 1/7, Lv 31–43; wild tables changed 0/1 | ☐ | ☐ | ☐ |
-| Safari Zone | Wild tables changed 0/4, Lv 22–33 | ☐ | ☐ | — |
+| Safari Zone | Wild tables changed 0/4, Lv 22–33; **remind: swap the QUICK CLAW item ball (north area) for another item, since the Viridian school teacher now gives one** | ☐ | ☐ | — |
 | Saffron City | Teams changed 5/17, Lv 31–44; 1 new map | ☐ | — | ☐ |
 | Silph Co. | Teams changed 0/31, Lv 25–41; rival fight; **remind: Thunder Wave tutor (2F) becomes Tailwind, rewrite dialogue** | ☐ | — | ☐ |
 | Power Plant | Wild tables changed 1/1, Lv 22–35 | ☐ | ☐ | — |
@@ -396,7 +396,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
-- [ ] Viridian Trainer school (rebuilt 30 November): bigger classroom, windows on both sides of the blackboard, bookshelf top right; the exit works; the blackboard menu scrolls through 12 lessons (incl. TYPE CHART) and EXIT (B also leaves); each of the four desk notebooks has one tip, and the girl's makes her turn around; SALLY (ODDISH), TIMMY (SNUBBULL) and OLIVER (NIDORAN♂), all level 5, explain their lesson and ask before battling, and give a tip afterwards; the head teacher's QUICK CLAW once all three are beaten; the gentleman by the bookshelf talks about natures and wonders if they can be changed; the POKéMON journal on the bookshelf
+- [ ] Viridian Trainer school (rebuilt 30 November; the sign outside on the right reads VIRIDIAN CITY TRAINER SCHOOL): bigger classroom, windows on both sides of the blackboard, bookshelf top right; the exit works; the blackboard menu scrolls through 12 lessons (incl. TYPE CHART) and EXIT (B also leaves); each of the four desk notebooks has one tip, and the girl's makes her turn around; SALLY (ODDISH), TIMMY (SNUBBULL) and OLIVER (NIDORAN♂), all level 5, explain their lesson and ask before battling, and give a tip afterwards; the head teacher's QUICK CLAW once all three are beaten; the gentleman by the bookshelf talks about natures and wonders if they can be changed; the POKéMON journal on the bookshelf
 - [ ] Viridian City: fish with the OLD ROD anywhere (GOLDEEN or REMORAID, never MAGIKARP); the fisherman by the east pond gives the OLD ROD only if you answer YES; the new tree border on the east edge; read the policeman, Nuzlocke girl, sign and House of Nuzlocke people for text that fits the box
 - [ ] Pallet Town 48x26 (with the south-west flower bed): walk the town and its edges (no gaps in the tree border); Surf on the new south-east pond and fish there; the Developer's Office mailbox reads DEVELOPER'S OFFICE; the scientist in front of its door says he's on break and is gone after Oak gives you the POKéDEX; then go inside: the door works both ways, the office looks right (desks, computers, shelves) and all six staff talk (scientist, Fairy type, Repel and items, Physical/Special, Sunflora, smaller adjustments), with no text running off the box; Surf south to Route 21 and back; no stray Fat Man seen from Route 21. If you saved inside Pallet Town on an older build, leave and come back first
 - [ ] Pokédex: one list only. The table of contents shows NUMERICAL MODE (all Pokémon) with no Kanto entry, and SEEN/OWNED show one count each. Oak's rating and the Four Island rival no longer say "NATIONAL"
@@ -600,3 +600,11 @@ Kept as you first wrote it. The decisions above replace it where they differ.
 - Battle Frontier
 - New areas for legend encounters
 - Battle Island w/Secret Boss
+
+## Useful items the game never hands out (checked 30 November)
+
+Candidates for rewards during the Kanto pass (gifts, item balls, route rewards, shops).
+- **Not obtainable at all:** Black Belt; Light Ball; the pinch berries (Liechi, Ganlon, Salac, Petaya, Apicot, Lansat); the EV-lowering berries (Pomeg, Kelpsy, Qualot, Hondew, Grepa, Tamato); Premier Ball; the flutes.
+- **Only as random post-game Trainer Tower prizes:** Scope Lens, White Herb, Mental Herb, Bright Powder (Choice Band also comes from the Cinnabar Battle House).
+- **Only on wild Pokémon (5% or 50% held items):** Lucky Egg (Chansey), Soft Sand, Hard Stone, Sharp Beak, Poison Barb, Spell Tag, Twisted Spoon, Dragon Fang, Silver Powder, Thick Club, Metal Powder, Stick.
+
