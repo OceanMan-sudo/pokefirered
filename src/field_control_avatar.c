@@ -310,12 +310,9 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     // L uses the second registered item
     if (input->pressedLButton && UseRegisteredKeyItemLOnField() == TRUE)
         return TRUE;
-    // R switches auto run on and off (the same setting as in Options)
+    // R switches auto run on and off (the same setting as in Options), silently
     if (input->pressedRButton)
-    {
         gSaveBlock2Ptr->optionsAutoRun ^= 1;
-        PlaySE(gSaveBlock2Ptr->optionsAutoRun ? SE_PC_ON : SE_PC_OFF);
-    }
 
     return FALSE;
 }

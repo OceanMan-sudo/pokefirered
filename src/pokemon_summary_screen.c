@@ -125,6 +125,7 @@ static bool32 CurrentMonIsFromGBA(void);
 static u8 PokeSum_BufferOtName_IsEqualToCurrentOwner(struct Pokemon * mon);
 static void PokeSum_PrintAbilityNameAndDesc(void);
 static void PokeSum_DrawMoveTypeIcons(void);
+static void PokeSum_DrawMoveSplitIcon(u16 move);
 static void PokeSum_DestroySprites(void);
 static void PokeSum_FlipPages_HandleBgHofs(void);
 static void SwapMonMoveSlots(void);
@@ -2959,6 +2960,8 @@ static void PokeSum_PrintSelectedMoveStats(void)
                                      sLevelNickTextColors[0], TEXT_SKIP_DRAW,
                                      sMonSummaryScreen->summary.moveAccuracyStrBufs[sMoveSelectionCursorPos]);
 
+        PokeSum_DrawMoveSplitIcon(sMonSummaryScreen->moveIds[sMoveSelectionCursorPos]);
+
         AddTextPrinterParameterized4(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO], FONT_NORMAL,
                                      7, 42,
                                      0, 0,
@@ -2998,12 +3001,12 @@ static void PokeSum_PrintAbilityNameAndDesc(void)
 
 }
 
-// The physical/special/status icon, centred under the move's type icon
-static void PokeSum_DrawMoveSplitIcon(u16 move, u8 y)
+// The physical/special/status icon, to the right of the selected move's power and accuracy
+static void PokeSum_DrawMoveSplitIcon(u16 move)
 {
     if (move == MOVE_NONE || move >= MOVES_COUNT)
         return;
-    BlitBitmapToWindow(sMonSummaryScreen->windowIds[5], sSplitIcons_Gfx + 0x80 * gBattleMoves[move].category, 13, y + 8, 16, 16);
+    BlitBitmapToWindow(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO], sSplitIcons_Gfx + 0x80 * gBattleMoves[move].category, 84, 4, 16, 16);
 }
 
 static void PokeSum_DrawMoveTypeIcons(void)
@@ -3018,14 +3021,10 @@ static void PokeSum_DrawMoveTypeIcons(void)
             continue;
 
         BlitMenuInfoIcon(sMonSummaryScreen->windowIds[5], sMonSummaryScreen->moveTypes[i] + 1, 3, GetMoveNamePrinterYpos(i));
-        PokeSum_DrawMoveSplitIcon(sMonSummaryScreen->moveIds[i], GetMoveNamePrinterYpos(i));
     }
 
     if (sMonSummaryScreen->mode == PSS_MODE_SELECT_MOVE)
-    {
         BlitMenuInfoIcon(sMonSummaryScreen->windowIds[5], sMonSummaryScreen->moveTypes[4] + 1, 3, GetMoveNamePrinterYpos(4));
-        PokeSum_DrawMoveSplitIcon(sMonSummaryScreen->moveIds[4], GetMoveNamePrinterYpos(4));
-    }
 }
 
 static void PokeSum_PrintPageHeaderText(u8 curPageIndex)

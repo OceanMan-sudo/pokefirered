@@ -2660,3 +2660,9 @@ void ChangeMonNature(void)
     SetMonData(mon, MON_DATA_NATURE_OVERRIDE, &override);
     CalculateMonStats(mon);
 }
+
+// TRUE while B is held (the Pokémon Center nurse skips her talk)
+bool8 IsBButtonHeld(void)
+{
+    return JOY_HELD(B_BUTTON) ? TRUE : FALSE;
+}

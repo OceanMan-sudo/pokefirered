@@ -161,15 +161,15 @@ It works in wild battles, including legendary and ghost battles. It does not app
 ## Quality of life
 
 - **Stats page:** the stat a nature raises is shown in red, the one it lowers in blue.
-- **Moves page:** each move shows a physical, special or status icon under its type.
+- **Moves page:** selecting a move shows its physical, special or status icon to the right of its power and accuracy.
 - **L button:** a second registered item. REGISTER in the Bag asks "SELECT or L BUTTON?"; the Bag marks an L item with an "L". DESELECT takes it off either button.
-- **R button:** switches auto run on (PC-on sound) and off (PC-off sound).
+- **R button:** switches auto run on and off, silently.
 - **Using items from the Bag** (Potions, status heals, Rare Candy, vitamins, PP items and the like): the party screen stays open so you can use another on the same or a different Pokémon. B goes back to the Bag; after the last one it says "That was your last …". TMs, evolution stones and Sacred Ash work as before.
 - **Battle pace:** the pause after each battle message is half as long (32 frames instead of 64 for most). HP and EXP bars and animations are unchanged.
 - **Move menu:** START switches the box beside the moves between type and PP, and power and accuracy.
 - **Low HP warning** beeps three times, then stops.
 - **Saving** asks once; the "already a saved file" question only appears when saving over a different game.
-- **Pokémon Centers:** hold B during the healing machine to speed it up and cut the jingle short.
+- **Pokémon Centers:** hold B while talking to the nurse to skip her talk: she takes your Pokémon, heals them (with the usual jingle) and bows.
 
 ## Training and progression
 

@@ -771,18 +771,6 @@ bool8 FldEff_PokecenterHeal(void)
 static void Task_PokecenterHeal(u8 taskId)
 {
     struct Task *task = &gTasks[taskId];
-
-    // Holding B runs the healing machine four times as fast and cuts the jingle short
-    if (task->tState != 0 && JOY_HELD(B_BUTTON))
-    {
-        struct Sprite *glow = &gSprites[task->tGlowEffectSpriteId];
-        u8 i;
-
-        for (i = 0; i < 3 && glow->sState < 6; i++)
-            SpriteCB_PokeballGlowEffect(glow);
-        if (glow->sState >= 6)
-            CutFanfareShort(MUS_HEAL);
-    }
     sPokecenterHealEffectFuncs[task->tState](task);
 }
 

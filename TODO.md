@@ -390,28 +390,28 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
-- [ ] L button: in the Bag's Key Items, REGISTER asks SELECT or L BUTTON; an item on L shows "L" in the list and is used by pressing L in the field (with nothing on L you get the "can be registered" message). DESELECT clears it. Registering an item to one button takes it off the other. The Bicycle swap keeps working
-- [ ] R button: toggles auto run in the field (two different sounds), same setting as Options
-- [ ] Options: BUTTON MODE shows NORMAL or L=A; no HELP menu appears anywhere on L or R; in NORMAL, L/R still flip summary pages and PC boxes; with L=A, L works as A and not as the L item
-- [ ] Items: use a Potion from the Bag and the party screen stays; use more, on others too; "won't have any effect" also stays; B returns to the Bag; using the last one says "That was your last POTION." Try Rare Candy (with a move learned and with an evolution), a vitamin, an Ether. TMs and evolution stones behave as before
-- [ ] Summary moves page: a physical (orange), special (blue) or status (grey) icon under each move's type icon, including the new move when learning one
-- [ ] Stats page: the stat the nature raises is red, the one it lowers is blue; neutral natures stay black (first try showed green and purple, fixed 29 November)
-- [ ] Options: TEXT SPEED has a fourth choice, INSTANT: messages appear all at once and still wait for A at each pause. Battle messages too
-- [ ] Battles: the pause after each message is about half as long (HP and EXP bars and move animations unchanged)
-- [ ] Move menu: START switches the right-hand box to POWER/… and accuracy (…%), and back. "---" for moves without a set power or that never miss. SELECT still swaps moves
-- [ ] Low HP: the warning plays three beeps and stops (it starts again for the next Pokémon that drops low)
-- [ ] Saving: YES saves straight away, with no "already a saved file" question. Saving over a different game's file still asks
-- [ ] Pokémon Center: holding B during the healing machine makes it about four times faster and cuts the jingle short; the map music comes back
-- [ ] Pallet Town test NPCs (row of three, north of the lab): the Scientist switches a Pokémon to its other ability (says so if there is only one); the woman changes nature by asking which stat to raise and which to lower (stats and the summary change; gender and shininess don't); the old woman teaches egg moves of the Pokémon's first stage through the relearner menu. All refuse Eggs
-- [ ] Route rewards on Route 8 (Channeler near the Lavender end, Shadow Claw), Route 13 (Beauty at the east end, Seed Bomb) and the Saffron Fighting Dojo (Black Belt by the door, Focus Blast, counts the Master too): same steps as Route 25. Also check that none of them blocks a path or a trainer's line of sight
-- [ ] Pikachu line: some wild Pikachu have Lightning Rod
+- [x] L button: in the Bag's Key Items, REGISTER asks SELECT or L BUTTON; an item on L shows "L" in the list and is used by pressing L in the field (with nothing on L you get the "can be registered" message). DESELECT clears it. Registering an item to one button takes it off the other. The Bicycle swap keeps working
+- [ ] R button: toggles auto run with no sound (sounds removed 29 November)
+- [x] Options: BUTTON MODE shows NORMAL or L=A; no HELP menu appears anywhere on L or R; in NORMAL, L/R still flip summary pages and PC boxes; with L=A, L works as A and not as the L item
+- [x] Items: use a Potion from the Bag and the party screen stays; use more, on others too; "won't have any effect" also stays; B returns to the Bag; using the last one says "That was your last POTION." Try Rare Candy (with a move learned and with an evolution), a vitamin, an Ether. TMs and evolution stones behave as before
+- [ ] Summary moves page: select a move and its physical (orange), special (blue) or status (grey) icon shows to the right of power and accuracy (moved there 29 November)
+- [x] Stats page: the stat the nature raises is red, the one it lowers is blue; neutral natures stay black (first try showed green and purple, fixed 29 November)
+- [x] Options: TEXT SPEED has a fourth choice, INSTANT: messages appear all at once and still wait for A at each pause. Battle messages too
+- [x] Battles: the pause after each message is about half as long (HP and EXP bars and move animations unchanged)
+- [x] Move menu: START switches the right-hand box to POWER/… and accuracy (…%), and back. "---" for moves without a set power or that never miss. SELECT still swaps moves
+- [x] Low HP: the warning plays three beeps and stops (it starts again for the next Pokémon that drops low)
+- [x] Saving: YES saves straight away, with no "already a saved file" question. Saving over a different game's file still asks
+- [ ] Pokémon Center: hold B and talk to the nurse: no talk or YES/NO, she heals your Pokémon with the normal jingle and bows. Talking normally works as before
+- [x] Pallet Town test NPCs (row of three, north of the lab): the Scientist switches a Pokémon to its other ability (says so if there is only one); the woman changes nature by asking which stat to raise and which to lower (stats and the summary change; gender and shininess don't); the old woman teaches egg moves of the Pokémon's first stage through the relearner menu. All refuse Eggs
+- [x] Route rewards on Route 8 (Channeler near the Lavender end, Shadow Claw), Route 13 (Beauty at the east end, Seed Bomb) and the Saffron Fighting Dojo (Black Belt by the door, Focus Blast, counts the Master too): same steps as Route 25. Also check that none of them blocks a path or a trainer's line of sight
+- [x] Pikachu line: some wild Pikachu have Lightning Rod
 - [x] Route 25 reward (Icy Wind): the Cooltrainer at the west end of Route 25 says how many trainers are left ("just one" when one is left). After all 9 are beaten he teaches Icy Wind once, to a Pokémon that can learn it (Squirtle, Lapras, Seel, etc.). Talking again after that gives a closing line. Debug menu trainer battles do not count, since they restore the trainer's flag
 - [x] Lightning Rod: Thunderbolt and Thunder Wave on a Lightning Rod Pokémon do nothing and raise its Sp. Atk ("…'s LIGHTNINGROD raised its SP. ATK!"); at +6 they just fail; in a double battle it still draws the partner's Electric moves
 - [ ] Sceptile can have Lightning Rod, Blaziken Speed Boost, Swampert Damp (the earlier stages keep one ability)
 - [x] Debug menu, Battle: a wild Pokémon of a chosen species and level; Brock, an Elite Four member and the Champion. After winning, the real fight is still available and no badge was given
 - [x] Debug menu, Walk through walls: walls, people and water can be crossed; ledges and doors still work; turning it off, or resetting, restores collisions
 - [x] Sap Sipper (Stantler): a Grass move does nothing and raises its Attack
-Ticked items: you reported between 27 and 29 November 2026 that they work.
+Ticked items: you reported between 27 and 29 November 2026 that they work. Rare Candy closes the party screen after you decline a new move or when the Pokémon evolves; you said that's fine.
 - [x] Koga, Erika and Lt. Surge teams (committed as "UNTESTED"), plus the later edits to Sabrina, Blaine and others
 - [x] Sandstorm, hail, Solar Power and Blizzard changes
 - [x] TM changes: duplicates, shops, Game Corner, selling and holding

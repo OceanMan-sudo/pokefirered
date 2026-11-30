@@ -121,14 +121,14 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Fairy label and TM disc color; Fairy added to the Pokédex type order and the trade board; Hidden Power cannot be Fairy | Partly tested (trade board and Hidden Power not checked) |
 | Clefable: Defense and Sp. Def set to Generation 6 (90→73, 95→90) | Tested |
 | Noctowl Speed 70 (your `master` value was 60; the original is 70) | Tested |
-| Summary moves page shows a physical, special or status icon under each move's type | Not yet tested |
-| L uses a second registered item (REGISTER asks SELECT or L), R toggles auto run; the help menu is gone and BUTTON MODE is NORMAL or L=A | Not yet tested |
-| Items used from the Bag keep the party screen open while you have more ("That was your last …" after the last one) | Not yet tested |
-| QoL: nature colours on the stats page; Instant text speed; battle message pauses halved; START in the move menu shows power and accuracy; low-HP beeping stops after three beeps; no overwrite question when saving; holding B speeds up Pokémon Center healing | Not yet tested |
-| Ability changer, nature changer (raise one stat, lower one) and egg move tutor NPCs, as test copies in Pallet Town. The nature changer keeps gender, shininess and ability; confusion berries (Figy and others) follow the new nature | Not yet tested |
+| Summary moves page shows a physical, special or status icon beside the selected move's power and accuracy | Not yet tested |
+| L uses a second registered item (REGISTER asks SELECT or L), R toggles auto run silently; the help menu is gone and BUTTON MODE is NORMAL or L=A | Tested |
+| Items used from the Bag keep the party screen open while you have more ("That was your last …" after the last one) | Tested |
+| QoL: nature colours on the stats page; Instant text speed; battle message pauses halved; START in the move menu shows power and accuracy; low-HP beeping stops after three beeps; no overwrite question when saving; holding B while talking to a Pokémon Center nurse skips her talk (changed after testing; first version sped up the machine) | Tested, except the nurse change |
+| Ability changer, nature changer (raise one stat, lower one) and egg move tutor NPCs, as test copies in Pallet Town. The nature changer keeps gender, shininess and ability; confusion berries (Figy and others) follow the new nature | Tested |
 | New `pokedex/` folder: a page for each of the 386 Pokémon (type, abilities, stats, evolution, FireRed locations and gifts, every way to learn moves, and what changed from FireRed), generated from the game files | Documentation |
-| More route rewards: a Channeler on Route 8 (east end, near Lavender) teaches Shadow Claw, a Beauty on Route 13 (east end, where Route 12 comes down) teaches Seed Bomb, and a Black Belt in the Saffron Fighting Dojo (by the door) teaches Focus Blast, each once after every trainer there is beaten. Dialogue is a placeholder until each area's pass | Not yet tested |
-| Pichu, Pikachu and Raichu can have Lightning Rod | Not yet tested |
+| More route rewards: a Channeler on Route 8 (east end, near Lavender) teaches Shadow Claw, a Beauty on Route 13 (east end, where Route 12 comes down) teaches Seed Bomb, and a Black Belt in the Saffron Fighting Dojo (by the door) teaches Focus Blast, each once after every trainer there is beaten. Dialogue is a placeholder until each area's pass | Tested |
+| Pichu, Pikachu and Raichu can have Lightning Rod | Tested |
 | Route rewards: a new Cooltrainer on Route 25 (west end, beside the bottom bush by the hedge) teaches Icy Wind once every trainer on the route is beaten (165 Pokémon can learn it); new tutor slot for Icy Wind | Tested |
 | Stat rebalancing, round 1. Official Gen 6/7 updates not yet applied: Arbok, Dugtrio, Dodrio, Electrode, Exeggutor, Ariados, Qwilfish, Magcargo, Corsola, Mantine, Beautifly, Swellow, Pelipper, Masquerain, Delcatty, Exploud, Volbeat, Illumise, Lunatone, Solrock, Chimecho. Toward their later evolutions: Magneton (HP 60, SpD 80), Lickitung (HP 100, Atk 75, Def 85), Gligar (HP 75, Atk 90, Def 115), Primeape (HP 75, Atk 115), Girafarig (HP 90, SpA 100), Dunsparce (HP 110, Atk 80, Def 80), Stantler (HP 83, Atk 105), Qwilfish (Atk 105). Weak final forms: Delibird (HP 55, Spe 90, SpA 85), Parasect (HP 70, Atk 105), Furret (Atk 86), Raticate (Atk 91) | Tested |
 

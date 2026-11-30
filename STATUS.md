@@ -7,8 +7,8 @@
 | Item | State |
 |---|---|
 | Current focus | Easy quality-of-life features (owner, 29 November): first batch built, waiting for testing. The Kanto pass comes after |
-| Next step | Owner tests both QoL rounds and the helper NPCs (steps in [TODO.md](TODO.md)). Helper NPC homes are chosen during the Kanto pass |
-| Last finished | QoL round 2: move category icons on the summary, L as a second registered item, R toggles auto run, help menu removed, items stay on the party screen for reuse (29 November) |
+| Next step | Owner tests three small follow-ups (summary icon position, silent R, nurse skip with B). Then the Kanto pass, unless more QoL ideas come up |
+| Last finished | Both QoL rounds tested (29 November); follow-ups built the same night |
 
 ## Learnset progress
 
@@ -33,7 +33,7 @@ Nothing right now.
 - The 28 November checks passed (TMs, egg moves, starters, evolution moves, Pallet Town, quick escape, Misty, Lance, Sabrina).
 - Rebuilt level-up lists: Generation 3 is now done, so they are ready to test.
 - Passed 29 November: Lightning Rod, the Route 25 reward, stat round 1 and Noctowl.
-- New: route rewards on Route 8, Route 13 and the Fighting Dojo; Pikachu's Lightning Rod; the QoL batch and Pallet Town helper NPCs.
+- Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and the Pallet Town helper NPCs. Waiting: the three follow-ups in [TODO.md](TODO.md).
 - Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 

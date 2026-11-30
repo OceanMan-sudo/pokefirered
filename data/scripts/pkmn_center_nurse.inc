@@ -1,5 +1,8 @@
 EventScript_PkmnCenterNurse::
 	goto_if_questlog EventScript_ReleaseEnd
+	@ Holding B while talking to her skips the talk and goes straight to healing
+	specialvar VAR_RESULT, IsBButtonHeld
+	goto_if_eq VAR_RESULT, TRUE, EventScript_PkmnCenterNurse_QuickHeal
 	message Text_WelcomeWantToHealPkmn
 	waitmessage
 	multichoice 19, 8, MULTICHOICE_YES_NO, FALSE | (TRUE << 1)
@@ -17,6 +20,14 @@ EventScript_PkmnCenterNurse_HealPkmn::
 	special SetUsedPkmnCenterQuestLogEvent
 	goto EventScript_PkmnCenterNurse_CheckTrainerTowerAndUnionRoom
 	end
+
+EventScript_PkmnCenterNurse_QuickHeal::
+	incrementgamestat GAME_STAT_USED_POKECENTER
+	call EventScript_PkmnCenterNurse_TakeAndHealPkmn
+	special SetUsedPkmnCenterQuestLogEvent
+	applymovement VAR_LAST_TALKED, Movement_Bow
+	waitmovement 0
+	return
 
 EventScript_PkmnCenterNurse_TakeAndHealPkmn::
 	applymovement VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterLeft
