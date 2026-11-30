@@ -109,6 +109,9 @@ static void EndDrawPartyStatusSummary(void);
 
 static void MoveSelectionDisplaySplitIcon(void);
 
+// START in the move menu switches the right-hand box between type and PP, and power and accuracy
+static EWRAM_DATA bool8 sShowMovePowerAccuracy = FALSE;
+
 
 static void (*const sPlayerBufferCommands[CONTROLLER_CMDS_COUNT])(void) =
 {
@@ -577,6 +580,13 @@ void HandleInputChooseMove(void)
             MoveSelectionDisplayMoveType();
             BeginNormalPaletteFade(0xF0000, 0, 0, 0, RGB_WHITE);
         }
+    }
+    else if (JOY_NEW(START_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        sShowMovePowerAccuracy ^= TRUE;
+        MoveSelectionDisplayPpNumber();
+        MoveSelectionDisplayMoveType();
     }
     else if (JOY_NEW(SELECT_BUTTON))
     {
@@ -1407,8 +1417,27 @@ static void MoveSelectionDisplayPpNumber(void)
 
     if (gBattleBufferA[gActiveBattler][2] == TRUE) // check if we didn't want to display pp number
         return;
-    SetPpNumbersPaletteInMoveSelection();
     moveInfo = (struct ChooseMoveStruct *)(&gBattleBufferA[gActiveBattler][4]);
+    if (sShowMovePowerAccuracy)
+    {
+        // Accuracy as a percentage, or --- for moves that never miss
+        u8 accuracy = gBattleMoves[moveInfo->moves[gMoveSelectionCursor[gActiveBattler]]].accuracy;
+
+        SetPpNumbersPaletteToFull();
+        if (accuracy == 0)
+        {
+            StringCopy(gDisplayedStringBattle, gText_MoveInterfaceNoValue);
+        }
+        else
+        {
+            txtPtr = ConvertIntToDecimalStringN(gDisplayedStringBattle, accuracy, STR_CONV_MODE_RIGHT_ALIGN, 3);
+            *txtPtr++ = CHAR_PERCENT;
+            *txtPtr = EOS;
+        }
+        BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_PP_REMAINING);
+        return;
+    }
+    SetPpNumbersPaletteInMoveSelection();
     txtPtr = ConvertIntToDecimalStringN(gDisplayedStringBattle, moveInfo->currentPp[gMoveSelectionCursor[gActiveBattler]], STR_CONV_MODE_RIGHT_ALIGN, 2);
     *txtPtr = CHAR_SLASH;
     ConvertIntToDecimalStringN(++txtPtr, moveInfo->maxPp[gMoveSelectionCursor[gActiveBattler]], STR_CONV_MODE_RIGHT_ALIGN, 2);
@@ -1420,6 +1449,24 @@ static void MoveSelectionDisplayMoveType(void)
     u8 *txtPtr;
     struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleBufferA[gActiveBattler][4]);
 
+    if (sShowMovePowerAccuracy)
+    {
+        // Power, or --- for moves without a set power
+        u8 power = gBattleMoves[moveInfo->moves[gMoveSelectionCursor[gActiveBattler]]].power;
+
+        txtPtr = StringCopy(gDisplayedStringBattle, gText_MoveInterfacePower);
+        *txtPtr++ = EXT_CTRL_CODE_BEGIN;
+        *txtPtr++ = 6;
+        *txtPtr++ = 1;
+        txtPtr = StringCopy(txtPtr, gText_MoveInterfaceDynamicColors);
+        if (power <= 1)
+            StringCopy(txtPtr, gText_MoveInterfaceNoValue);
+        else
+            ConvertIntToDecimalStringN(txtPtr, power, STR_CONV_MODE_LEFT_ALIGN, 3);
+        BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_MOVE_TYPE);
+        MoveSelectionDisplaySplitIcon();
+        return;
+    }
     txtPtr = StringCopy(gDisplayedStringBattle, gText_MoveInterfaceType);
     *txtPtr++ = EXT_CTRL_CODE_BEGIN;
     *txtPtr++ = 6;

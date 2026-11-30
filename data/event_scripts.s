@@ -806,6 +806,8 @@ gStdScriptsEnd::
 	.include "data/maps/SevenIsland_SevaultCanyon_House/text.inc"
 	.include "data/scripts/move_relearner_pc.inc"
 	.include "data/text/move_relearner_pc.inc"
+	.include "data/scripts/qol_npcs.inc"
+	.include "data/text/qol_npcs.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"

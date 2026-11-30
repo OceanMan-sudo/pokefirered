@@ -73,6 +73,8 @@ Checked items are fixed in the code. Test them using the list under [Waiting to 
 - [x] Repel prices set to 10, 20 and 30
 - [x] Remove the cycling music
 - [x] Pewter City aide gives Mom's starter gift
+- [x] Nature colours on the stats page, Instant text speed, shorter battle message pauses, START in the move menu shows power and accuracy, low-HP warning beeps three times, saving skips the overwrite question, holding B speeds up Pokémon Center healing (29 November)
+- [x] Ability changer, nature changer and egg move tutor NPCs (29 November). **Test copies stand in Pallet Town**; choose their real homes during the Kanto pass (the egg move tutor and nature changer could join the post-game house)
 
 Checked items are in the code. Test them using the list under [Waiting to be tested](#waiting-to-be-tested).
 
@@ -388,6 +390,14 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Stats page: the stat the nature raises is red, the one it lowers is blue; neutral natures stay black
+- [ ] Options: TEXT SPEED has a fourth choice, INSTANT: messages appear all at once and still wait for A at each pause. Battle messages too
+- [ ] Battles: the pause after each message is about half as long (HP and EXP bars and move animations unchanged)
+- [ ] Move menu: START switches the right-hand box to POWER/… and accuracy (…%), and back. "---" for moves without a set power or that never miss. SELECT still swaps moves
+- [ ] Low HP: the warning plays three beeps and stops (it starts again for the next Pokémon that drops low)
+- [ ] Saving: YES saves straight away, with no "already a saved file" question. Saving over a different game's file still asks
+- [ ] Pokémon Center: holding B during the healing machine makes it about four times faster and cuts the jingle short; the map music comes back
+- [ ] Pallet Town test NPCs (row of three, north of the lab): the Scientist switches a Pokémon to its other ability (says so if there is only one); the woman changes nature by asking which stat to raise and which to lower (stats and the summary change; gender and shininess don't); the old woman teaches egg moves of the Pokémon's first stage through the relearner menu. All refuse Eggs
 - [ ] Route rewards on Route 8 (Channeler near the Lavender end, Shadow Claw), Route 13 (Beauty at the east end, Seed Bomb) and the Saffron Fighting Dojo (Black Belt by the door, Focus Blast, counts the Master too): same steps as Route 25. Also check that none of them blocks a path or a trainer's line of sight
 - [ ] Pikachu line: some wild Pikachu have Lightning Rod
 - [x] Route 25 reward (Icy Wind): the Cooltrainer at the west end of Route 25 says how many trainers are left ("just one" when one is left). After all 9 are beaten he teaches Icy Wind once, to a Pokémon that can learn it (Squirtle, Lapras, Seel, etc.). Talking again after that gives a closing line. Debug menu trainer battles do not count, since they restore the trainer's flag
@@ -531,7 +541,7 @@ Before version 1 is finished. To only switch it off, set `DEBUG_MENU` to `FALSE`
 4. Remove the thirteen `DebugMenu_` lines in `data/specials.inc`.
 5. Remove `EventScript_DebugMenu` from `include/event_scripts.h`.
 6. Remove the two `debug_menu.o` lines in `ld_script.ld`.
-7. Remove the `#if DEBUG_MENU` blocks in `GetMonAbility` (`src/pokemon.c`) and `Cmd_get_ability` (`src/battle_ai_script_commands.c`), the `MON_DATA_DEBUG_ABILITY` cases and constant, and rename `debugAbility` in `include/pokemon.h` back to `filler`. Pokémon given an ability in the debug menu go back to their usual one.
+7. Remove the `#if DEBUG_MENU` blocks in `GetMonAbility` (`src/pokemon.c`) and `Cmd_get_ability` (`src/battle_ai_script_commands.c`), the `MON_DATA_DEBUG_ABILITY` cases and constant, and remove `debugAbility` from `include/pokemon.h`, **keeping `natureOverride`** (the nature changer uses it): replace the 8 bits with `unusedBits2:8`. Pokémon given an ability in the debug menu go back to their usual one.
 
 ## Pokémon without a source
 

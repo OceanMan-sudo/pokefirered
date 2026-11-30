@@ -32,6 +32,8 @@
 #include "naming_screen.h"
 #include "party_menu.h"
 #include "battle_setup.h"
+#include "battle_main.h"
+#include "pokemon_summary_screen.h"
 #include "dynamic_placeholder_text_util.h"
 #include "new_menu_helpers.h"
 #include "constants/songs.h"
@@ -2574,4 +2576,87 @@ u16 CountUnbeatenTrainersOnMap(void)
             count++;
     }
     return count;
+}
+
+// Ability changer. VAR_0x8004 is the chosen party slot. Returns 0 for an Egg or
+// an empty slot, 1 if the species has only one ability, and 2 if it can change.
+// STR_VAR_1 = current ability, STR_VAR_2 = the other one, STR_VAR_3 = nickname.
+u16 GetAbilityChangeInfo(void)
+{
+    struct Pokemon *mon;
+    u16 species;
+    u8 abilityNum, current, other;
+
+    if (gSpecialVar_0x8004 >= PARTY_SIZE)
+        return 0;
+    mon = &gPlayerParty[gSpecialVar_0x8004];
+    if (GetMonData(mon, MON_DATA_IS_EGG) || GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE)
+        return 0;
+    species = GetMonData(mon, MON_DATA_SPECIES);
+    abilityNum = GetMonData(mon, MON_DATA_ABILITY_NUM);
+    current = GetAbilityBySpecies(species, abilityNum);
+    other = GetAbilityBySpecies(species, abilityNum ^ 1);
+    GetMonData(mon, MON_DATA_NICKNAME, gStringVar3);
+    StringGet_Nickname(gStringVar3);
+    StringCopy(gStringVar1, gAbilityNames[current]);
+    StringCopy(gStringVar2, gAbilityNames[other]);
+    if (current == other)
+        return 1;
+    return 2;
+}
+
+// Switches the chosen Pokémon (VAR_0x8004) to its other ability
+void ChangeMonAbility(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u8 abilityNum = GetMonData(mon, MON_DATA_ABILITY_NUM) ^ 1;
+    u16 none = ABILITY_NONE;
+
+    SetMonData(mon, MON_DATA_ABILITY_NUM, &abilityNum);
+    SetMonData(mon, MON_DATA_DEBUG_ABILITY, &none);
+}
+
+// Nature changer. VAR_0x8004 is the chosen party slot. Returns FALSE for an Egg.
+// STR_VAR_1 = current nature, STR_VAR_3 = nickname.
+bool8 GetNatureChangeInfo(void)
+{
+    struct Pokemon *mon;
+
+    if (gSpecialVar_0x8004 >= PARTY_SIZE)
+        return FALSE;
+    mon = &gPlayerParty[gSpecialVar_0x8004];
+    if (GetMonData(mon, MON_DATA_IS_EGG) || GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE)
+        return FALSE;
+    GetMonData(mon, MON_DATA_NICKNAME, gStringVar3);
+    StringGet_Nickname(gStringVar3);
+    StringCopy(gStringVar1, gNatureNamePointers[GetNature(mon)]);
+    return TRUE;
+}
+
+// The nature that raises stat VAR_0x8005 and lowers stat VAR_0x8006
+// (0 Attack, 1 Defense, 2 Speed, 3 Sp. Atk, 4 Sp. Def; the same stat twice
+// gives a neutral nature).
+static u8 GetChosenNature(void)
+{
+    return (gSpecialVar_0x8005 % NUM_NATURE_STATS) * NUM_NATURE_STATS + (gSpecialVar_0x8006 % NUM_NATURE_STATS);
+}
+
+// Puts the name of the nature picked above in STR_VAR_2
+void BufferChosenNatureName(void)
+{
+    StringCopy(gStringVar2, gNatureNamePointers[GetChosenNature()]);
+}
+
+// Gives the chosen Pokémon (VAR_0x8004) the nature picked above and updates its stats.
+// Only the nature changes: gender, shininess and ability stay as they were.
+void ChangeMonNature(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u8 nature = GetChosenNature();
+    u8 override = nature + 1;
+
+    if (GetMonData(mon, MON_DATA_PERSONALITY) % NUM_NATURES == nature)
+        override = 0; // back to its own nature
+    SetMonData(mon, MON_DATA_NATURE_OVERRIDE, &override);
+    CalculateMonStats(mon);
 }

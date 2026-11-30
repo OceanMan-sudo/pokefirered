@@ -221,6 +221,16 @@ bool8 WaitFanfare(bool8 stop)
     }
 }
 
+// Ends a playing fanfare early; the fanfare task then resumes the map music
+void CutFanfareShort(u16 songNum)
+{
+    if (!IsFanfareTaskInactive())
+    {
+        m4aSongNumStop(songNum);
+        sFanfareCounter = 0;
+    }
+}
+
 // Unused
 void StopFanfareByFanfareNum(u8 fanfareNum)
 {
