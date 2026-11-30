@@ -29,7 +29,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 22 | Grass | 3 | 20% |
-| Route 3 | Grass | 6 | 1% |
+| Route 3 | Grass | 8 | 1% |
 | Safari Zone East | Grass | 24 | 5% |
 | Safari Zone West | Grass | 30 | 5% |
 

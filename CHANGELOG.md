@@ -136,6 +136,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | BERRY prices (were all 20): CHERI, CHESTO, PECHA, RAWST, ASPEAR, PERSIM 200; ORAN 150; LEPPA 500; FIGY, WIKI, MAGO, AGUAV, IAPAPA 300; SITRUS 500; LUM 800 (berries no shop sells stay at 20 for now). ENIGMA BERRY removed from the Celadon BERRY HOUSE | Tested |
 | OLD ROD in Viridian City and Pallet Town (FireRed): POLIWAG 70%, GOLDEEN 30% (REMORAID stays everywhere else); the Viridian fisherman now mentions POLIWAG in VIRIDIAN CITY and PALLET TOWN | Tested |
 | Pewter City grass 3 levels higher than before (owner asked for one more level after testing +2): RATTATA 6–7, HOOTHOOT 7, SUNKERN 6–8, VULPIX 7–9 | Not yet tested |
+| Route 3: Bug Catchers COLTON and GREG removed from the map (GREG could be walked around; JAMES stays as the one fight you can't skip in the middle); grass 2 levels higher: Spearow 8–10, Pidgey 8, Nidoran♂ 8–9, Teddiursa 9, Mankey 9, Phanpy 9, Jigglypuff 5–9, Nidoran♀ 8; new teams for BEN, JANICE, SALLY, JAMES and ROBIN | Not yet tested |
 | All three BERRY HOUSES (Pewter, Vermilion, Celadon): the door mat now has the row beneath it that other buildings have (Pewter and Vermilion are one row taller), so it no longer looks cut off | Tested |
 | Celadon BERRY HOUSE: the ENIGMA fan now says the ENIGMA BERRIES are sold out | Tested |
 | Developer's Office inside: an office with desks and computers (Celadon Condominiums tiles), where five staff talk about the Fairy type and new type chart, the Repel prompt and reusing items, the Physical/Special split, Sunflora's change, the many smaller adjustments, and enjoying the journey | Not yet tested |
@@ -726,7 +727,7 @@ Bulbasaur, Ivysaur, Venusaur, Charmander, Charmeleon, Charizard, Squirtle, Warto
 See [DESIGN.md](DESIGN.md#46-new-moves).
 
 ### Trainers
-27 trainers added or changed. Numbers after each Pokémon are levels.
+32 trainers added or changed. Numbers after each Pokémon are levels.
 
 | Trainer | Change | Original team | Current team |
 |---|---|---|---|
@@ -740,6 +741,11 @@ See [DESIGN.md](DESIGN.md#46-new-moves).
 | BUG_CATCHER_ANTHONY | team changed (Viridian Forest, 30 November) | Caterpie 7<br>Caterpie 8 | Pineco 8 [Tackle, Protect]<br>Ledyba 8 [Tackle, Supersonic, Comet Punch] |
 | BUG_CATCHER_CHARLIE | team changed (Viridian Forest, 30 November) | Metapod 7<br>Caterpie 7<br>Metapod 7 | Weedle 7<br>Caterpie 7<br>Metapod 10<br>Kakuna 10 |
 | BUG_CATCHER_SAMMY | team changed (Viridian Forest, 30 November) | Weedle 9 | Pinsir 7 [Vice Grip, Bind, Focus Energy, Harden] |
+| YOUNGSTER_BEN | team changed (Route 3, 30 November) | Rattata 11<br>Ekans 11 | Rattata 11<br>Ekans 12 |
+| LASS_JANICE | team changed (Route 3, 30 November) | Pidgey 9<br>Pidgey 9 | Vulpix 13 |
+| LASS_SALLY | team changed (Route 3, 30 November) | Rattata 10<br>Nidoran♀ 10 | Nidoran♂ 11<br>Nidoran♀ 11 |
+| BUG_CATCHER_JAMES | team changed (Route 3, 30 November) | Caterpie 11<br>Metapod 11 | Butterfree 10<br>Beedrill 10 |
+| LASS_ROBIN | team changed (Route 3, 30 November) | Jigglypuff 14 | Igglybuff 10<br>Jigglypuff 14 |
 | YOUNGSTER_TIMMY | now a double battle | (same team) | Sandshrew 14<br>Ekans 14 |
 | BUG_CATCHER_CALE | team changed, now a double battle | Caterpie 10<br>Weedle 10<br>Metapod 10<br>Kakuna 10 | Metapod 10<br>Kakuna 10<br>Pineco 10<br>Yanma 10 |
 | LASS_RELI | team changed, now a double battle | Nidoran♂ 16<br>Nidoran♀ 16 | Nidorino 16<br>Nidorina 16 |
