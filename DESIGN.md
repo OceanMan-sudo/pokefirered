@@ -389,7 +389,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
 
 ### New held items (1 December 2026)
 
-Item numbers 52–61 (the original game's unused slots `ITEM_034`–`ITEM_03D`), all in the Items pocket. Icons were cut from the owner-supplied Gen IV item sheet; FOCUS SASH (Focus Band's icon) and ASSAULT VEST (Silk Scarf's icon) still use placeholders.
+Item numbers 52–61 (the original game's unused slots `ITEM_034`–`ITEM_03D`), all in the Items pocket. Icons were cut from the owner-supplied Gen IV item sheet; ASSAULT VEST's icon is shrunk from an image the owner supplied; FOCUS SASH still uses Focus Band's icon.
 
 | Item | Price | Effect |
 |---|---|---|

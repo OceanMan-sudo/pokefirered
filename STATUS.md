@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- Icons for FOCUS SASH and ASSAULT VEST (neither is on the Gen IV sheet; Assault Vest is from a later generation). Also confirm CHOICE SCARF (sheet cell 306, blue scarf) and CHOICE SPECS (cell 310, gold glasses), which were matched by eye.
+- An icon for FOCUS SASH (not on the Gen IV sheet). Also confirm CHOICE SCARF (sheet cell 306, blue scarf) and CHOICE SPECS (cell 310, gold glasses), which were matched by eye.
 
 ## Suggested and not yet answered
 
