@@ -329,3 +329,13 @@ script ViridianCity_EventScript_SchoolSign {
     msgbox("VIRIDIAN CITY TRAINER SCHOOL", MSGBOX_SIGN)
     end
 }
+
+
+# Teacher outside the Trainer school door; hidden once the player has the POKéDEX (FLAG_SYS_POKEDEX_GET)
+script ViridianCity_EventScript_SchoolTeacherOnBreak {
+    lock
+    faceplayer
+    msgbox(format("Oh, hello there! I'm the teacher at this TRAINER SCHOOL.\pClass is on break right now, but we'll be starting again soon.\pStop by a little later and join us!"))
+    release
+    end
+}

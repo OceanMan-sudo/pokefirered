@@ -629,6 +629,18 @@ ViridianCity_EventScript_SchoolSign::
 	end
 
 
+ViridianCity_EventScript_SchoolTeacherOnBreak::
+# 336 "data/maps/ViridianCity/scripts.pory"
+	lock
+# 337 "data/maps/ViridianCity/scripts.pory"
+	faceplayer
+# 338 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SchoolTeacherOnBreak_Text_0
+# 339 "data/maps/ViridianCity/scripts.pory"
+	release
+	end
+
+
 ViridianCity_NuzlockeGirl_Text_0:
 # 248 "data/maps/ViridianCity/scripts.pory"
 	.string "The people in that house play\n"
@@ -728,3 +740,11 @@ ViridianCity_EventScript_SwordsDanceTutorTalk_Text_3:
 ViridianCity_EventScript_SchoolSign_Text_0:
 # 329 "data/maps/ViridianCity/scripts.pory"
 	.string "VIRIDIAN CITY TRAINER SCHOOL$"
+
+ViridianCity_EventScript_SchoolTeacherOnBreak_Text_0:
+# 338 "data/maps/ViridianCity/scripts.pory"
+	.string "Oh, hello there! I'm the teacher at\n"
+	.string "this TRAINER SCHOOL.\p"
+	.string "Class is on break right now, but we'll\n"
+	.string "be starting again soon.\p"
+	.string "Stop by a little later and join us!$"

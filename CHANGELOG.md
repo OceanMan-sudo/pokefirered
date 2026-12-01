@@ -138,6 +138,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Pewter City grass 3 levels higher than before (owner asked for one more level after testing +2): RATTATA 6–7, HOOTHOOT 7, SUNKERN 6–8, VULPIX 7–9 | Not yet tested |
 | Route 3: Bug Catchers COLTON and GREG removed from the map (GREG could be walked around; JAMES stays as the one fight you can't skip in the middle); grass 2 levels higher: Spearow 8–10, Pidgey 8, Nidoran♂ 8–9, Teddiursa 9, Mankey 9, Phanpy 9, Jigglypuff 5–9, Nidoran♀ 8; new teams for BEN, JANICE, SALLY, JAMES and ROBIN | Tested |
 | All th| Route 3: the owner moved Youngster CALVIN from x 29, y 10 (facing left) to x 23, y 6 (facing up) | Tested |
+| Viridian City: the Trainer school teacher stands outside the school door (x 25, y 19) until you have the POKéDEX, saying class is on break and to stop by later; hidden by `FLAG_SYS_POKEDEX_GET` like the Developer's Office scientist | Not yet tested |
 ree BERRY HOUSES (Pewter, Vermilion, Celadon): the door mat now has the row beneath it that other buildings have (Pewter and Vermilion are one row taller), so it no longer looks cut off | Tested |
 | Celadon BERRY HOUSE: the ENIGMA fan now says the ENIGMA BERRIES are sold out | Tested |
 | Developer's Office inside: an office with desks and computers (Celadon Condominiums tiles), where five staff talk about the Fairy type and new type chart, the Repel prompt and reusing items, the Physical/Special split, Sunflora's change, the many smaller adjustments, and enjoying the journey | Not yet tested |
