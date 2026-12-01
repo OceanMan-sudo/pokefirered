@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | More items done (EV berries, QUICK BALL with placeholder art, free PREMIER BALLS), to test; [ITEMS.md](ITEMS.md) started as the running list of held items and TMs. Then Mt. Moon |
+| Current focus | More items done (EV berries, QUICK BALL, free PREMIER BALLS), to test; [ITEMS.md](ITEMS.md) started as the running list of held items and TMs. Then Mt. Moon |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 
@@ -22,7 +22,6 @@
 
 ## Waiting on the owner
 
-- QUICK BALL art: a Bag icon and the battle throw sprite (placeholders are the Poké Ball's).
 - Where to sell the EV-lowering berries: decide at Celadon (the owner's nutrition shop).
 
 ## Suggested and not yet answered

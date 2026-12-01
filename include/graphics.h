@@ -4,7 +4,9 @@
 #include "global.h"
 
 extern const u32 gBallGfx_Poke[];
+extern const u32 gBallGfx_Quick[];
 extern const u32 gBallPal_Poke[];
+extern const u32 gBallPal_Quick[];
 extern const u32 gBallGfx_Great[];
 extern const u32 gBallPal_Great[];
 extern const u32 gBallGfx_Safari[];
@@ -3077,6 +3079,8 @@ extern const u32 gItemIcon_InBattleHerb[];
 extern const u32 gItemIconPalette_MentalHerb[];
 extern const u32 gItemIcon_ChoiceBand[];
 extern const u32 gItemIconPalette_ChoiceBand[];
+extern const u32 gItemIcon_QuickBall[];
+extern const u32 gItemIconPalette_QuickBall[];
 extern const u32 gItemIcon_LifeOrb[];
 extern const u32 gItemIconPalette_LifeOrb[];
 extern const u32 gItemIcon_ChoiceSpecs[];

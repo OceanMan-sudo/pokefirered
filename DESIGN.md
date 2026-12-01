@@ -409,7 +409,7 @@ Where they are given out is decided area by area in the Kanto pass.
 ### Other item changes (1 December 2026)
 
 - **EV-lowering berries** (POMEG, KELPSY, QUALOT, HONDEW, GREPA, TAMATO): lower one EV by 10 and raise friendship. To be sold at Celadon.
-- **QUICK BALL**: 5x catch rate on the first turn of a battle, normal afterwards. 1000. Placeholder icon and throw sprite.
+- **QUICK BALL**: 5x catch rate on the first turn of a battle, normal afterwards. 1000. Icon and throw sprite from the owner's sheets.
 - **Free PREMIER BALL**: one for every 10 balls of any kind bought in one go.
 - Where held items and TMs can be found: [ITEMS.md](ITEMS.md).
 
