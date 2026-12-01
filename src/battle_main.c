@@ -4328,9 +4328,12 @@ static void HandleAction_UseItem(void)
     gBattle_BG0_Y = 0;
     ClearFuryCutterDestinyBondGrudge(gBattlerAttacker);
     gLastUsedItem = gBattleBufferB[gBattlerAttacker][1] | (gBattleBufferB[gBattlerAttacker][2] << 8);
-    if (gLastUsedItem <= ITEM_PREMIER_BALL) // is ball
+    if (IS_ITEM_POKEBALL(gLastUsedItem)) // is ball
     {
-        gBattlescriptCurrInstr = gBattlescriptsForBallThrow[gLastUsedItem];
+        if (gLastUsedItem == ITEM_QUICK_BALL)
+            gBattlescriptCurrInstr = gBattlescriptsForBallThrow[ITEM_POKE_BALL];
+        else
+            gBattlescriptCurrInstr = gBattlescriptsForBallThrow[gLastUsedItem];
     }
     else if (gLastUsedItem == ITEM_POKE_DOLL || gLastUsedItem == ITEM_FLUFFY_TAIL)
     {

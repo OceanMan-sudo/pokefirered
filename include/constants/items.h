@@ -14,6 +14,12 @@
 #define ITEM_TIMER_BALL 10
 #define ITEM_LUXURY_BALL 11
 #define ITEM_PREMIER_BALL 12
+
+// Balls past PREMIER BALL have item numbers above 15, but a Pokémon stores its ball in 4 bits,
+// so each one gets a stored ball number of its own (13-15 are free)
+#define POKEBALL_STORED_QUICK 13
+#define IS_ITEM_POKEBALL(item) (((item) >= ITEM_MASTER_BALL && (item) <= ITEM_PREMIER_BALL) || (item) == ITEM_QUICK_BALL)
+#define BALL_ITEM_TO_STORED(item) ((item) == ITEM_QUICK_BALL ? POKEBALL_STORED_QUICK : (item))
 #define ITEM_POTION 13
 #define ITEM_ANTIDOTE 14
 #define ITEM_BURN_HEAL 15
@@ -63,7 +69,7 @@
 #define ITEM_WIDE_LENS 59
 #define ITEM_ROCKY_HELMET 60
 #define ITEM_ASSAULT_VEST 61
-#define ITEM_03E 62
+#define ITEM_QUICK_BALL 62
 #define ITEM_HP_UP 63
 #define ITEM_PROTEIN 64
 #define ITEM_IRON 65

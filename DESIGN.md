@@ -406,6 +406,13 @@ Item numbers 52–61 (the original game's unused slots `ITEM_034`–`ITEM_03D`),
 
 Where they are given out is decided area by area in the Kanto pass.
 
+### Other item changes (1 December 2026)
+
+- **EV-lowering berries** (POMEG, KELPSY, QUALOT, HONDEW, GREPA, TAMATO): lower one EV by 10 and raise friendship. To be sold at Celadon.
+- **QUICK BALL**: 5x catch rate on the first turn of a battle, normal afterwards. 1000. Placeholder icon and throw sprite.
+- **Free PREMIER BALL**: one for every 10 balls of any kind bought in one go.
+- Where held items and TMs can be found: [ITEMS.md](ITEMS.md).
+
 Apart from the new held items above, no items were created. These sources were added or changed:
 
 | Where | Sells |

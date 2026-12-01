@@ -4417,6 +4417,14 @@ static bool8 IsHPRecoveryItem(u16 item)
         return FALSE;
 }
 
+// Vitamins raise a base stat (EVs); the EV-lowering berries lower one
+static const u8 *GetEvItemMessage(u16 item)
+{
+    if (item >= ITEM_POMEG_BERRY && item <= ITEM_TAMATO_BERRY)
+        return gText_PkmnBaseVar2StatLowered;
+    return gText_PkmnBaseVar2StatIncreased;
+}
+
 static void GetMedicineItemEffectMessage(u16 item)
 {
     switch (GetItemEffectType(item))
@@ -4447,27 +4455,27 @@ static void GetMedicineItemEffectMessage(u16 item)
         break;
     case ITEM_EFFECT_HP_EV:
         StringCopy(gStringVar2, gText_ItemEffect_HP);
-        StringExpandPlaceholders(gStringVar4, gText_PkmnBaseVar2StatIncreased);
+        StringExpandPlaceholders(gStringVar4, GetEvItemMessage(item));
         break;
     case ITEM_EFFECT_ATK_EV:
         StringCopy(gStringVar2, gText_ItemEffect_Attack);
-        StringExpandPlaceholders(gStringVar4, gText_PkmnBaseVar2StatIncreased);
+        StringExpandPlaceholders(gStringVar4, GetEvItemMessage(item));
         break;
     case ITEM_EFFECT_DEF_EV:
         StringCopy(gStringVar2, gText_ItemEffect_Defense);
-        StringExpandPlaceholders(gStringVar4, gText_PkmnBaseVar2StatIncreased);
+        StringExpandPlaceholders(gStringVar4, GetEvItemMessage(item));
         break;
     case ITEM_EFFECT_SPEED_EV:
         StringCopy(gStringVar2, gText_ItemEffect_Speed);
-        StringExpandPlaceholders(gStringVar4, gText_PkmnBaseVar2StatIncreased);
+        StringExpandPlaceholders(gStringVar4, GetEvItemMessage(item));
         break;
     case ITEM_EFFECT_SPATK_EV:
         StringCopy(gStringVar2, gText_ItemEffect_SpAtk);
-        StringExpandPlaceholders(gStringVar4, gText_PkmnBaseVar2StatIncreased);
+        StringExpandPlaceholders(gStringVar4, GetEvItemMessage(item));
         break;
     case ITEM_EFFECT_SPDEF_EV:
         StringCopy(gStringVar2, gText_ItemEffect_SpDef);
-        StringExpandPlaceholders(gStringVar4, gText_PkmnBaseVar2StatIncreased);
+        StringExpandPlaceholders(gStringVar4, GetEvItemMessage(item));
         break;
     case ITEM_EFFECT_PP_UP:
     case ITEM_EFFECT_PP_MAX:

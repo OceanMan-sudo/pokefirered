@@ -66,7 +66,7 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_WIDE_LENS] = {gItemIcon_WideLens, gItemIconPalette_WideLens},
     [ITEM_ROCKY_HELMET] = {gItemIcon_RockyHelmet, gItemIconPalette_RockyHelmet},
     [ITEM_ASSAULT_VEST] = {gItemIcon_AssaultVest, gItemIconPalette_AssaultVest},
-    [ITEM_03E]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
+    [ITEM_QUICK_BALL] = {gItemIcon_PokeBall, gItemIconPalette_PokeBall}, // placeholder icon
     // Vitamins
     [ITEM_HP_UP]          = {gItemIcon_HPUp, gItemIconPalette_HPUp},
     [ITEM_PROTEIN]        = {gItemIcon_Vitamin, gItemIconPalette_Protein},

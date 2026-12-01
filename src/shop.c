@@ -33,6 +33,7 @@
 #define tItemCount data[1]
 #define tItemId data[5]
 #define tListTaskId data[7]
+#define tGotPremierBonus data[8]
 
 // mart types
 enum
@@ -1020,6 +1021,7 @@ static void BuyMenuTryMakePurchase(u8 taskId)
     PutWindowTilemap(4);
     if (AddBagItem(tItemId, tItemCount) == TRUE)
     {
+        tGotPremierBonus = FALSE;
         BuyMenuDisplayMessage(taskId, gText_HereYouGoThankYou, BuyMenuSubtractMoney);
         DebugFunc_PrintPurchaseDetails(taskId);
         RecordItemTransaction(tItemId, tItemCount, QL_EVENT_BOUGHT_ITEM - QL_EVENT_USED_POKEMART);
@@ -1046,6 +1048,24 @@ static void Task_ReturnToItemListAfterItemPurchase(u8 taskId)
     if (JOY_NEW(A_BUTTON) || JOY_NEW(B_BUTTON))
     {
         PlaySE(SE_SELECT);
+        // One free PREMIER BALL for every 10 balls of any kind bought at once
+        if (!tGotPremierBonus && ItemId_GetPocket(tItemId) == POCKET_POKE_BALLS && tItemCount >= 10)
+        {
+            tGotPremierBonus = TRUE;
+            if (AddBagItem(ITEM_PREMIER_BALL, tItemCount / 10) == TRUE)
+            {
+                if (tItemCount >= 20)
+                {
+                    ConvertIntToDecimalStringN(gStringVar1, tItemCount / 10, STR_CONV_MODE_LEFT_ALIGN, 2);
+                    BuyMenuDisplayMessage(taskId, gText_ThrowInPremierBalls, Task_ReturnToItemListAfterItemPurchase);
+                }
+                else
+                {
+                    BuyMenuDisplayMessage(taskId, gText_ThrowInPremierBall, Task_ReturnToItemListAfterItemPurchase);
+                }
+                return;
+            }
+        }
         // A TM that was just bought comes off the list
         if (ItemId_GetPocket(tItemId) == POCKET_TM_CASE)
             BuyMenuRebuildList(taskId);

@@ -4413,6 +4413,20 @@ bool8 PokemonUseItemEffects(struct Pokemon *mon, u16 item, u8 partyIndex, u8 mov
                     {
                     case 0: // ITEM4_EV_HP
                     case 1: // ITEM4_EV_ATK
+                        // EV-lowering berries: lower this EV by 10 (not below 0)
+                        if (itemEffect[idx] == (u8)ITEM6_SUBTRACT_EV)
+                        {
+                            data = GetMonData(mon, sGetMonDataEVConstants[i], NULL);
+                            if (data != 0)
+                            {
+                                data = (data > 10) ? data - 10 : 0;
+                                SetMonData(mon, sGetMonDataEVConstants[i], &data);
+                                CalculateMonStats(mon);
+                                idx++;
+                                retVal = FALSE;
+                            }
+                            break;
+                        }
                         evCount = GetMonEVCount(mon);
 
                         // Has EV increase limit already been reached?
@@ -4620,6 +4634,20 @@ bool8 PokemonUseItemEffects(struct Pokemon *mon, u16 item, u8 partyIndex, u8 mov
                     case 1: // ITEM5_EV_SPEED
                     case 2: // ITEM5_EV_SPDEF
                     case 3: // ITEM5_EV_SPATK
+                        // EV-lowering berries: lower this EV by 10 (not below 0)
+                        if (itemEffect[idx] == (u8)ITEM6_SUBTRACT_EV)
+                        {
+                            data = GetMonData(mon, sGetMonDataEVConstants[i + 2], NULL);
+                            if (data != 0)
+                            {
+                                data = (data > 10) ? data - 10 : 0;
+                                SetMonData(mon, sGetMonDataEVConstants[i + 2], &data);
+                                CalculateMonStats(mon);
+                                idx++;
+                                retVal = FALSE;
+                            }
+                            break;
+                        }
                         evCount = GetMonEVCount(mon);
                         
                         // Has EV increase limit already been reached?
@@ -4880,6 +4908,16 @@ bool8 PokemonItemUseNoEffect(struct Pokemon *mon, u16 item, u8 partyIndex, u8 mo
                     {
                     case 0: // ITEM4_EV_HP
                     case 1: // ITEM4_EV_ATK
+                        // EV-lowering berries can be used while this EV is above 0
+                        if (itemEffect[idx] == (u8)ITEM6_SUBTRACT_EV)
+                        {
+                            if (GetMonData(mon, sGetMonDataEVConstants[i], NULL) != 0)
+                            {
+                                idx++;
+                                retVal = FALSE;
+                            }
+                            break;
+                        }
 
                         // Has EV increase limit already been reached?
                         if (GetMonEVCount(mon) >= MAX_TOTAL_EVS)
@@ -4966,6 +5004,16 @@ bool8 PokemonItemUseNoEffect(struct Pokemon *mon, u16 item, u8 partyIndex, u8 mo
                     case 1: // ITEM5_EV_SPEED
                     case 2: // ITEM5_EV_SPDEF
                     case 3: // ITEM5_EV_SPATK
+                        // EV-lowering berries can be used while this EV is above 0
+                        if (itemEffect[idx] == (u8)ITEM6_SUBTRACT_EV)
+                        {
+                            if (GetMonData(mon, sGetMonDataEVConstants[i + 2], NULL) != 0)
+                            {
+                                idx++;
+                                retVal = FALSE;
+                            }
+                            break;
+                        }
                         if (GetMonEVCount(mon) >= MAX_TOTAL_EVS)
                             return TRUE;
                         data = GetMonData(mon, sGetMonDataEVConstants[i + 2], NULL);

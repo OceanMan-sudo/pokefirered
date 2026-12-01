@@ -374,6 +374,7 @@ extern const u8 gText_ItemEffect_Speed[];
 extern const u8 gText_ItemEffect_SpAtk[];
 extern const u8 gText_ItemEffect_SpDef[];
 extern const u8 gText_PkmnBaseVar2StatIncreased[];
+extern const u8 gText_PkmnBaseVar2StatLowered[];
 extern const u8 gText_MovesPPIncreased[];
 extern const u8 gText_PPWasRestored[];
 extern const u8 gText_PkmnHPRestoredByVar2[];
@@ -967,6 +968,8 @@ extern const u8 gText_Var1CertainlyHowMany[];
 extern const u8 gText_InBagVar1[];
 extern const u8 gText_Var1AndYouWantedVar2[];
 extern const u8 gText_HereYouGoThankYou[];
+extern const u8 gText_ThrowInPremierBall[];
+extern const u8 gText_ThrowInPremierBalls[];
 extern const u8 gText_NoMoreRoomForThis[];
 
 // pokedex_screen

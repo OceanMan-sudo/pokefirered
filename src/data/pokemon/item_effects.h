@@ -217,6 +217,57 @@ static const u8 sItemEffect_Zinc[10] = {
     VITAMIN_FRIENDSHIP_CHANGE(7),
 };
 
+// EV-lowering berries: lower one EV by 10 and raise friendship (+10 / +5 / +2)
+static const u8 sItemEffect_PomegBerry[10] = {
+    [4] = ITEM4_EV_HP,
+    [5] = ITEM5_FRIENDSHIP_ALL,
+    [6] = ITEM6_SUBTRACT_EV,
+    [7] = 10,
+    [8] = 5,
+    [9] = 2,
+};
+
+static const u8 sItemEffect_KelpsyBerry[10] = {
+    [4] = ITEM4_EV_ATK,
+    [5] = ITEM5_FRIENDSHIP_ALL,
+    [6] = ITEM6_SUBTRACT_EV,
+    [7] = 10,
+    [8] = 5,
+    [9] = 2,
+};
+
+static const u8 sItemEffect_QualotBerry[10] = {
+    [5] = ITEM5_EV_DEF | ITEM5_FRIENDSHIP_ALL,
+    [6] = ITEM6_SUBTRACT_EV,
+    [7] = 10,
+    [8] = 5,
+    [9] = 2,
+};
+
+static const u8 sItemEffect_HondewBerry[10] = {
+    [5] = ITEM5_EV_SPATK | ITEM5_FRIENDSHIP_ALL,
+    [6] = ITEM6_SUBTRACT_EV,
+    [7] = 10,
+    [8] = 5,
+    [9] = 2,
+};
+
+static const u8 sItemEffect_GrepaBerry[10] = {
+    [5] = ITEM5_EV_SPDEF | ITEM5_FRIENDSHIP_ALL,
+    [6] = ITEM6_SUBTRACT_EV,
+    [7] = 10,
+    [8] = 5,
+    [9] = 2,
+};
+
+static const u8 sItemEffect_TamatoBerry[10] = {
+    [5] = ITEM5_EV_SPEED | ITEM5_FRIENDSHIP_ALL,
+    [6] = ITEM6_SUBTRACT_EV,
+    [7] = 10,
+    [8] = 5,
+    [9] = 2,
+};
+
 static const u8 sItemEffect_PPMax[9] = {
     [5] = ITEM5_PP_MAX | ITEM5_FRIENDSHIP_ALL,
     VITAMIN_FRIENDSHIP_CHANGE(6),
@@ -430,5 +481,11 @@ const u8 *const gItemEffectTable[] =
     [ITEM_PERSIM_BERRY - ITEM_POTION]  = sItemEffect_PersimBerry,
     [ITEM_LUM_BERRY - ITEM_POTION]     = sItemEffect_LumBerry,
     [ITEM_SITRUS_BERRY - ITEM_POTION]  = sItemEffect_SitrusBerry,
+    [ITEM_POMEG_BERRY - ITEM_POTION] = sItemEffect_PomegBerry,
+    [ITEM_KELPSY_BERRY - ITEM_POTION] = sItemEffect_KelpsyBerry,
+    [ITEM_QUALOT_BERRY - ITEM_POTION] = sItemEffect_QualotBerry,
+    [ITEM_HONDEW_BERRY - ITEM_POTION] = sItemEffect_HondewBerry,
+    [ITEM_GREPA_BERRY - ITEM_POTION] = sItemEffect_GrepaBerry,
+    [ITEM_TAMATO_BERRY - ITEM_POTION] = sItemEffect_TamatoBerry,
     [LAST_BERRY_INDEX - ITEM_POTION]   = NULL,
 };
