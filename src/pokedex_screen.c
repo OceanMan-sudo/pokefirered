@@ -21,6 +21,8 @@
 #include "pokedex_area_markers.h"
 #include "field_specials.h"
 #include "item.h"
+#include "battle_main.h"
+#include "constants/abilities.h"
 
 extern const struct Evolution gEvolutionTable[][EVOS_PER_MON];
 
@@ -132,6 +134,15 @@ static u8 DexScreen_GetPageLimitsForCategory(u8 category);
 static bool8 DexScreen_LookUpCategoryBySpecies(u16 species);
 u8 DexScreen_DestroyAreaScreenResources(void);
 static void DexScreen_DrawInfoPage(u8 page);
+
+// Extra pages after the area page, in order
+enum {
+    INFO_PAGE_STATS,
+    INFO_PAGE_MOVES,
+    INFO_PAGE_EVOLUTION,
+    INFO_PAGE_COUNT
+};
+static EWRAM_DATA u8 sInfoPage = 0;
 static void DexScreen_DestroyInfoPage(void);
 void DexScreen_CreateCategoryPageSpeciesList(u8 category, u8 pageNum);
 static u8 DexScreen_PageNumberToRenderablePages(u16 page);
@@ -1826,7 +1837,7 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
     case 23:
         if (JOY_NEW(A_BUTTON))
         {
-            // Next page: level-up moves. Blank the page this frame, swap over the next ones
+            // Next page: base stats. Blank the page this frame, swap over the next ones
             FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
             FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
             FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
@@ -1866,34 +1877,47 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
         DexScreen_DestroyAreaScreenResources();
         sPokedexScreenData->state = 18;
         break;
-    // Level-up moves and evolution pages, after the area page. Each change
-    // takes a few frames (blank, free, draw, show) so nothing old shows through.
+    // Base stats, level-up moves and evolution pages, after the area page. Each
+    // change takes a few frames (blank, free, draw, show) so nothing old shows through.
     case 40:
         DexScreen_DestroyAreaScreenResources();
+        sInfoPage = 0;
         sPokedexScreenData->state = 41;
         break;
     case 41:
-        DexScreen_DrawInfoPage(0);
+        DexScreen_DrawInfoPage(sInfoPage);
         sPokedexScreenData->state = 42;
         break;
     case 42:
-    case 46:
         CopyBgTilemapBufferToVram(3);
         CopyBgTilemapBufferToVram(2);
         CopyBgTilemapBufferToVram(1);
         CopyBgTilemapBufferToVram(0);
-        sPokedexScreenData->state = sPokedexScreenData->state == 42 ? 43 : 48;
+        sPokedexScreenData->state = 43;
         break;
     case 43:
         if (JOY_NEW(A_BUTTON))
         {
-            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
-            CopyBgTilemapBufferToVram(2);
-            CopyBgTilemapBufferToVram(1);
-            CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 44;
+            if (sInfoPage < INFO_PAGE_COUNT - 1)
+            {
+                FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
+                FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
+                FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+                CopyBgTilemapBufferToVram(2);
+                CopyBgTilemapBufferToVram(1);
+                CopyBgTilemapBufferToVram(0);
+                sPokedexScreenData->state = 44;
+            }
+            else
+            {
+                FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
+                FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
+                FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+                CopyBgTilemapBufferToVram(2);
+                CopyBgTilemapBufferToVram(1);
+                CopyBgTilemapBufferToVram(0);
+                sPokedexScreenData->state = 49;
+            }
         }
         else if (JOY_NEW(B_BUTTON))
         {
@@ -1903,7 +1927,7 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
             CopyBgTilemapBufferToVram(2);
             CopyBgTilemapBufferToVram(1);
             CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 50;
+            sPokedexScreenData->state = sInfoPage == 0 ? 50 : 45;
         }
         else
         {
@@ -1911,58 +1935,26 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
         }
         break;
     case 44:
+        // A: next page
         DexScreen_DestroyInfoPage();
-        sPokedexScreenData->state = 45;
+        sInfoPage++;
+        sPokedexScreenData->state = 41;
         break;
     case 45:
-        DexScreen_DrawInfoPage(1);
-        sPokedexScreenData->state = 46;
-        break;
-    case 47:
-        // Back to the entry
+        // B: previous page
         DexScreen_DestroyInfoPage();
-        sPokedexScreenData->state = 25;
-        break;
-    case 48:
-        if (JOY_NEW(A_BUTTON))
-        {
-            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
-            CopyBgTilemapBufferToVram(2);
-            CopyBgTilemapBufferToVram(1);
-            CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 49;
-        }
-        else if (JOY_NEW(B_BUTTON))
-        {
-            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
-            CopyBgTilemapBufferToVram(2);
-            CopyBgTilemapBufferToVram(1);
-            CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 51;
-        }
-        else
-        {
-            DexScreen_InputHandler_StartToCry();
-        }
+        sInfoPage--;
+        sPokedexScreenData->state = 41;
         break;
     case 49:
-        // Leave to the list
+        // A on the last page: leave to the list
         DexScreen_DestroyInfoPage();
         sPokedexScreenData->state = 18;
         break;
     case 50:
-        // Moves page, B: back to the area page
+        // B on the first page: back to the area page
         DexScreen_DestroyInfoPage();
         sPokedexScreenData->state = 21;
-        break;
-    case 51:
-        // Evolution page, B: back to the moves page
-        DexScreen_DestroyInfoPage();
-        sPokedexScreenData->state = 41;
         break;
     }
 }
@@ -2091,7 +2083,7 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
     case 9:
         if (JOY_NEW(A_BUTTON))
         {
-            // Next page: level-up moves. Blank the page this frame, swap over the next ones
+            // Next page: base stats. Blank the page this frame, swap over the next ones
             FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
             FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
             FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
@@ -2133,34 +2125,44 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
         CopyBgTilemapBufferToVram(0);
         sPokedexScreenData->state = 1;
         break;
-    // Level-up moves and evolution pages, after the area page. Each change
-    // takes a few frames (blank, free, draw, show) so nothing old shows through.
+    // Base stats, level-up moves and evolution pages, after the area page. Each
+    // change takes a few frames (blank, free, draw, show) so nothing old shows through.
     case 30:
         DexScreen_DestroyAreaScreenResources();
+        sInfoPage = 0;
         sPokedexScreenData->state = 31;
         break;
     case 31:
-        DexScreen_DrawInfoPage(0);
+        DexScreen_DrawInfoPage(sInfoPage);
         sPokedexScreenData->state = 32;
         break;
     case 32:
-    case 36:
         CopyBgTilemapBufferToVram(3);
         CopyBgTilemapBufferToVram(2);
         CopyBgTilemapBufferToVram(1);
         CopyBgTilemapBufferToVram(0);
-        sPokedexScreenData->state = sPokedexScreenData->state == 32 ? 33 : 38;
+        sPokedexScreenData->state = 33;
         break;
     case 33:
         if (JOY_NEW(A_BUTTON))
         {
-            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
-            CopyBgTilemapBufferToVram(2);
-            CopyBgTilemapBufferToVram(1);
-            CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 34;
+            if (sInfoPage < INFO_PAGE_COUNT - 1)
+            {
+                FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
+                FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
+                FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+                CopyBgTilemapBufferToVram(2);
+                CopyBgTilemapBufferToVram(1);
+                CopyBgTilemapBufferToVram(0);
+                sPokedexScreenData->state = 34;
+            }
+            else
+            {
+                BeginNormalPaletteFade(~0x8000, 0, 0, 16, RGB_WHITEALPHA);
+                FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+                CopyBgTilemapBufferToVram(0);
+                sPokedexScreenData->state = 39;
+            }
         }
         else if (JOY_NEW(B_BUTTON))
         {
@@ -2170,7 +2172,7 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
             CopyBgTilemapBufferToVram(2);
             CopyBgTilemapBufferToVram(1);
             CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 40;
+            sPokedexScreenData->state = sInfoPage == 0 ? 40 : 35;
         }
         else
         {
@@ -2178,55 +2180,26 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
         }
         break;
     case 34:
+        // A: next page
         DexScreen_DestroyInfoPage();
-        sPokedexScreenData->state = 35;
+        sInfoPage++;
+        sPokedexScreenData->state = 31;
         break;
     case 35:
-        DexScreen_DrawInfoPage(1);
-        sPokedexScreenData->state = 36;
-        break;
-    case 37:
-        // Back to the entry
+        // B: previous page
         DexScreen_DestroyInfoPage();
-        sPokedexScreenData->state = 11;
-        break;
-    case 38:
-        if (JOY_NEW(A_BUTTON))
-        {
-            BeginNormalPaletteFade(~0x8000, 0, 0, 16, RGB_WHITEALPHA);
-            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
-            CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 39;
-        }
-        else if (JOY_NEW(B_BUTTON))
-        {
-            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
-            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
-            CopyBgTilemapBufferToVram(2);
-            CopyBgTilemapBufferToVram(1);
-            CopyBgTilemapBufferToVram(0);
-            sPokedexScreenData->state = 41;
-        }
-        else
-        {
-            DexScreen_InputHandler_StartToCry();
-        }
+        sInfoPage--;
+        sPokedexScreenData->state = 31;
         break;
     case 39:
-        // Leave to the list
+        // A on the last page: leave to the list
         DexScreen_DestroyInfoPage();
         sPokedexScreenData->state = 1;
         break;
     case 40:
-        // Moves page, B: back to the area page
+        // B on the first page: back to the area page
         DexScreen_DestroyInfoPage();
         sPokedexScreenData->state = 7;
-        break;
-    case 41:
-        // Evolution page, B: back to the moves page
-        DexScreen_DestroyInfoPage();
-        sPokedexScreenData->state = 31;
         break;
     }
 }
@@ -3652,8 +3625,8 @@ void DexScreen_PrintStringWithAlignment(const u8 * str, s32 mode)
 }
 
 // ---------------------------------------------------------------------------
-// Extra Pokédex pages after the area page: level-up moves (page 0) and the
-// evolution family (page 1). Shown for any Pokémon that has been seen.
+// Extra Pokédex pages after the area page: base stats, level-up moves and the
+// evolution family (INFO_PAGE_*). Shown for any Pokémon that has been seen.
 // ---------------------------------------------------------------------------
 
 static const struct WindowTemplate sWindowTemplate_InfoPage = {
@@ -3666,6 +3639,34 @@ static const struct WindowTemplate sWindowTemplate_InfoPage = {
     .baseBlock = 0x01a8 // the area page's windows, which are removed first
 };
 
+// The stats page uses its own BG palette (13, unused by the Pokédex): colours
+// 0-11 copied from palette 0 for the text, 12-15 for the stat bars
+#define INFO_PAGE_STATS_PAL 13
+static const struct WindowTemplate sWindowTemplate_InfoPageStats = {
+    .bg = 2,
+    .tilemapLeft = 1,
+    .tilemapTop = 3,
+    .width = 28,
+    .height = 14,
+    .paletteNum = INFO_PAGE_STATS_PAL,
+    .baseBlock = 0x01a8
+};
+static const u16 sStatBarColors[] = {
+    RGB(28, 8, 7),  // 12: below 50
+    RGB(31, 20, 5), // 13: 50-79
+    RGB(19, 26, 5), // 14: 80-109
+    RGB(5, 21, 11), // 15: 110 and up
+};
+static const u8 sText_InfoPage_Stats[] = _("BASE STATS");
+static const u8 sText_InfoPage_StatHP[] = _("HP");
+static const u8 sText_InfoPage_StatAtk[] = _("ATTACK");
+static const u8 sText_InfoPage_StatDef[] = _("DEFENSE");
+static const u8 sText_InfoPage_StatSpAtk[] = _("SP. ATK");
+static const u8 sText_InfoPage_StatSpDef[] = _("SP. DEF");
+static const u8 sText_InfoPage_StatSpeed[] = _("SPEED");
+static const u8 sText_InfoPage_StatTotal[] = _("TOTAL");
+static const u8 sText_InfoPage_Ability[] = _("ABILITY");
+static const u8 sText_InfoPage_Slash[] = _(" / ");
 static const u8 sText_InfoPage_Moves[] = _("LEVEL-UP MOVES");
 static const u8 sText_InfoPage_Evolution[] = _("EVOLUTION");
 static const u8 sText_InfoPage_DoesNotEvolve[] = _("Does not evolve.");
@@ -3806,6 +3807,65 @@ static void DexScreen_PrintEvolutionsFrom(u8 windowId, u16 species, u8 depth, u8
     }
 }
 
+#define STATS_ROW_HEIGHT 11
+#define STATS_BAR_X      84
+#define STATS_BAR_MAX    132 // pixels for a stat of 255
+
+// Base stats with coloured bars, the total, and the two abilities
+static void DexScreen_DrawStatsPage(u8 windowId, u16 species)
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[species];
+    const u8 *labels[NUM_STATS];
+    u8 values[NUM_STATS];
+    u16 total = 0;
+    u8 i, y, color, width;
+    u8 *str;
+
+    labels[0] = sText_InfoPage_StatHP;    values[0] = info->baseHP;
+    labels[1] = sText_InfoPage_StatAtk;   values[1] = info->baseAttack;
+    labels[2] = sText_InfoPage_StatDef;   values[2] = info->baseDefense;
+    labels[3] = sText_InfoPage_StatSpAtk; values[3] = info->baseSpAttack;
+    labels[4] = sText_InfoPage_StatSpDef; values[4] = info->baseSpDefense;
+    labels[5] = sText_InfoPage_StatSpeed; values[5] = info->baseSpeed;
+
+    for (i = 0; i < NUM_STATS; i++)
+    {
+        y = 16 + i * STATS_ROW_HEIGHT;
+        total += values[i];
+        DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, labels[i], 6, y, 0);
+        ConvertIntToDecimalStringN(gStringVar4, values[i], STR_CONV_MODE_RIGHT_ALIGN, 3);
+        DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gStringVar4, 60, y, 0);
+
+        if (values[i] < 50)
+            color = 12;
+        else if (values[i] < 80)
+            color = 13;
+        else if (values[i] < 110)
+            color = 14;
+        else
+            color = 15;
+        width = (values[i] * STATS_BAR_MAX) / 255;
+        if (width == 0)
+            width = 1;
+        FillWindowPixelRect(windowId, PIXEL_FILL(color), STATS_BAR_X, y + 3, width, 5);
+    }
+
+    y = 16 + NUM_STATS * STATS_ROW_HEIGHT + 2;
+    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, sText_InfoPage_StatTotal, 6, y, 0);
+    ConvertIntToDecimalStringN(gStringVar4, total, STR_CONV_MODE_RIGHT_ALIGN, 3);
+    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gStringVar4, 60, y, 0);
+
+    y += STATS_ROW_HEIGHT + 2;
+    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, sText_InfoPage_Ability, 6, y, 0);
+    str = StringCopy(gStringVar4, gAbilityNames[info->abilities[0]]);
+    if (info->abilities[1] != ABILITY_NONE && info->abilities[1] != info->abilities[0])
+    {
+        str = StringCopy(str, sText_InfoPage_Slash);
+        StringCopy(str, gAbilityNames[info->abilities[1]]);
+    }
+    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gStringVar4, 60, y, 0);
+}
+
 static void DexScreen_DrawInfoPage(u8 page)
 {
     u16 species = sPokedexScreenData->dexSpecies;
@@ -3827,18 +3887,33 @@ static void DexScreen_DrawInfoPage(u8 page)
     FillBgTilemapBufferRect_Palette0(1, 0, 0, 0, 30, 20);
     FillBgTilemapBufferRect_Palette0(0, 0, 0, 2, 30, 16);
 
-    sPokedexScreenData->windowIds[0] = AddWindow(&sWindowTemplate_InfoPage);
+    if (page == INFO_PAGE_STATS)
+    {
+        LoadPalette(gPlttBufferUnfaded, BG_PLTT_ID(INFO_PAGE_STATS_PAL), PLTT_SIZEOF(12));
+        LoadPalette(sStatBarColors, BG_PLTT_ID(INFO_PAGE_STATS_PAL) + 12, sizeof(sStatBarColors));
+        sPokedexScreenData->windowIds[0] = AddWindow(&sWindowTemplate_InfoPageStats);
+    }
+    else
+    {
+        sPokedexScreenData->windowIds[0] = AddWindow(&sWindowTemplate_InfoPage);
+    }
     windowId = sPokedexScreenData->windowIds[0];
     FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
 
     // Title: name on the left, page name on the right
     DexScreen_AddTextPrinterParameterized(windowId, FONT_NORMAL, gSpeciesNames[species], 4, 0, 0);
     {
-        const u8 *title = page == 0 ? sText_InfoPage_Moves : sText_InfoPage_Evolution;
+        const u8 *title = page == INFO_PAGE_STATS ? sText_InfoPage_Stats
+                        : page == INFO_PAGE_MOVES ? sText_InfoPage_Moves
+                        : sText_InfoPage_Evolution;
         DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, title, 220 - GetStringWidth(FONT_SMALL, title, 0), 2, 0);
     }
 
-    if (page == 0)
+    if (page == INFO_PAGE_STATS)
+    {
+        DexScreen_DrawStatsPage(windowId, species);
+    }
+    else if (page == INFO_PAGE_MOVES)
     {
         // Level-up moves: three columns of nine. Moves learned on evolving come
         // first, marked EV, then the rest in level order.
@@ -3884,7 +3959,7 @@ static void DexScreen_DrawInfoPage(u8 page)
     // Control info: A goes on to the next page; the last page's A leaves
     FillWindowPixelBuffer(1, PIXEL_FILL(15));
     DexScreen_AddTextPrinterParameterized(1, FONT_SMALL, gText_Cry, 8, 2, 4);
-    DexScreen_PrintControlInfo(page == 0 ? gText_NextDataPreviousData : gText_CancelPreviousData);
+    DexScreen_PrintControlInfo(page < INFO_PAGE_COUNT - 1 ? gText_NextDataPreviousData : gText_CancelPreviousData);
     PutWindowTilemap(1);
     CopyWindowToVram(1, COPYWIN_GFX);
 }

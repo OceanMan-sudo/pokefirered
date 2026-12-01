@@ -123,6 +123,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Noctowl Speed 70 (your `master` value was 60; the original is 70) | Tested |
 | One Pokédex: the Kanto-only list is gone, NUMERICAL MODE lists every Pokémon, the counts are just SEEN and OWNED, and Oak and the rival no longer say "NATIONAL" | Not yet tested |
 | Pokédex has two more pages after the area page: level-up moves and the evolution family (unseen Pokémon shown as ?????) | Not yet tested |
+| Pokédex BASE STATS page, between the area page and the level-up moves: HP, ATTACK, DEFENSE, SP. ATK, SP. DEF and SPEED with bars (red below 50, orange 50–79, lime 80–109, green 110 and up), the TOTAL, and the Pokémon's abilities. Any Pokémon you've seen | Not yet tested |
 | Pallet Town text fixes: typos (different, microtransactions, POKéMON) and stray spaces at line starts; the berry kid now uses a normal flag (`FLAG_GOT_CHERI_BERRY_PALLET`) instead of the save's last flag, so an old save gets the berry once more | Not yet tested |
 | New lines for Pallet Town's Picnicker ("…a testing ground of sorts for the region.") and New Home 1's woman ("New developments can be seen in many cities and routes…") | Not yet tested |
 | Pallet Town 6 rows taller (48x26): a surfable pond in the south-east (the light lawn there now ends below the two houses), and a Developer's Office below Oak's lab fence with a mailbox sign and a scientist blocking the door until you have the POKéDEX (`FLAG_SYS_POKEDEX_GET` hides him). Route 21's copy of the Fat Man moved to match | Not yet tested |
