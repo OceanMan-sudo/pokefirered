@@ -18,6 +18,13 @@ Free and checked (30 November 2026): `FLAG_UNUSED_0x4AD` to `0x4AF`, `FLAG_0x0B6
 | 0x4AC | `FLAG_GOT_VIRIDIAN_FOREST_SILVER_POWDER` (was `FLAG_UNUSED_0x4AC`) | Viridian Forest north gatehouse Bug Catcher leader |
 | 0x4AB | `FLAG_GOT_CHERI_BERRY_PALLET` | Pallet Town berry kid (it used `FLAG_0x900`, the save's last flag, before) |
 
+Variables (also saved):
+
+| Number | Name | Used by |
+|---|---|---|
+| 0x408C | `VAR_LAST_REPEL_USED` | Repel reuse prompt |
+| 0x408D | `VAR_LAST_BALL_THROWN` (was `VAR_0x408D`) | R button "throw the last ball" in wild battles; set in `Cmd_handleballthrow` |
+
 ## The owner's own flags
 
 | Number | Name | Used by |

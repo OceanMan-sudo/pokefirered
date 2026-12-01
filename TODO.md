@@ -422,6 +422,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - [ ] More items (1 December). Get them from the debug menu's "any item" option: QUICK BALL is 062; the EV berries are 153–158 (POMEG to TAMATO). Suggested team: any level 20+ Pokémon with some EVs (a few wild battles first), plus wild Pokémon to catch on Route 1 or 22.
   - Each EV berry, used from the BERRY POUCH on a Pokémon with EVs in that stat, says the stat was lowered; the IV/EV view shows 10 fewer; on a Pokémon with 0 EVs there it says it won't have an effect
   - Buy 10 POKé BALLS at a Mart: an extra line gives a PREMIER BALL; buy 20 GREAT BALLS: 2 PREMIER BALLS; buy 9: none
+  - QUICK BALL thrown and on the summary screen now looks like FireRed's own balls (Poké Ball shape, blue top, yellow stripes)
+  - R button in a wild battle, on the FIGHT/BAG menu: asks to throw your last ball with the count; YES throws it (one fewer in the Bag), NO or B goes back to the menu. After throwing a GREAT BALL, R offers GREAT BALL again, also after saving and reloading. Use up that kind: R offers another ball you have. With no balls: "You don't have any POKé BALLS!". In a trainer battle and the Safari Zone R does nothing
   - Throw a QUICK BALL on the first turn (catches easily) and on a later turn (normal); the Bag icon is the blue-and-yellow QUICK BALL; the thrown ball looks like it; the caught Pokémon's summary shows it and it still shows correctly after saving and reloading
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box

@@ -9686,6 +9686,11 @@ static void Cmd_handleballthrow(void)
     gActiveBattler = gBattlerAttacker;
     gBattlerTarget = gBattlerAttacker ^ BIT_SIDE;
 
+    // Remembered for the R button "throw the last ball" prompt
+    if (gLastUsedItem != ITEM_SAFARI_BALL
+     && !(gBattleTypeFlags & (BATTLE_TYPE_OLD_MAN_TUTORIAL | BATTLE_TYPE_POKEDUDE)))
+        VarSet(VAR_LAST_BALL_THROWN, gLastUsedItem);
+
     if (gBattleTypeFlags & BATTLE_TYPE_GHOST)
     {
         BtlController_EmitBallThrowAnim(BUFFER_A, BALL_GHOST_DODGE);

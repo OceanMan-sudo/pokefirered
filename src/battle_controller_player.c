@@ -1,6 +1,7 @@
 #include "global.h"
 #include "gflib.h"
 #include "data.h"
+#include "event_data.h"
 #include "item.h"
 #include "item_menu.h"
 #include "link.h"
@@ -22,6 +23,7 @@
 #include "constants/items.h"
 #include "constants/moves.h"
 #include "constants/songs.h"
+#include "constants/vars.h"
 #include "constants/sound.h"
 
 static void PlayerHandleGetMonData(void);
@@ -111,6 +113,16 @@ static void MoveSelectionDisplaySplitIcon(void);
 
 // START in the move menu switches the right-hand box between type and PP, and power and accuracy
 static EWRAM_DATA bool8 sShowMovePowerAccuracy = FALSE;
+
+// R button on the action menu: throw the last ball used (wild battles only)
+static EWRAM_DATA u16 sLastBallItem = ITEM_NONE;
+static EWRAM_DATA u8 sLastBallState = 0;
+static EWRAM_DATA u8 sLastBallCursor = 0;
+static EWRAM_DATA bool8 sLastBallAsk = FALSE;
+static EWRAM_DATA bool8 sThrowLastBall = FALSE;
+
+static void StartLastBallPrompt(void);
+static void HandleInputLastBallPrompt(void);
 
 
 static void (*const sPlayerBufferCommands[CONTROLLER_CMDS_COUNT])(void) =
@@ -251,6 +263,17 @@ static void HandleInputChooseAction(void)
             break;
         }
         PlayerBufferExecCompleted();
+    }
+    else if (JOY_NEW(R_BUTTON)
+          && !(gBattleTypeFlags & (BATTLE_TYPE_TRAINER
+                                 | BATTLE_TYPE_LINK
+                                 | BATTLE_TYPE_DOUBLE
+                                 | BATTLE_TYPE_SAFARI
+                                 | BATTLE_TYPE_OLD_MAN_TUTORIAL
+                                 | BATTLE_TYPE_POKEDUDE)))
+    {
+        PlaySE(SE_SELECT);
+        StartLastBallPrompt();
     }
     else if (JOY_NEW(DPAD_LEFT))
     {
@@ -2515,6 +2538,14 @@ static void PlayerHandleChooseItem(void)
 {
     s32 i;
 
+    if (sThrowLastBall)
+    {
+        sThrowLastBall = FALSE;
+        gSpecialVar_ItemId = sLastBallItem;
+        BtlController_EmitOneReturnValue(1, sLastBallItem);
+        PlayerBufferExecCompleted();
+        return;
+    }
     BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 0x10, RGB_BLACK);
     gBattlerControllerFuncs[gActiveBattler] = OpenBagAndChooseItem;
     gBattlerInMenuId = gActiveBattler;
@@ -3032,5 +3063,158 @@ static void PreviewDeterminativeMoveTargets(void)
             break;
         }
         BeginNormalPaletteFade(bitMask, 8, startY, 0, RGB_WHITE);
+    }
+}
+
+// ---------------------------------------------------------------------------
+// R button: throw the last ball used.
+// The last ball thrown is kept in VAR_LAST_BALL_THROWN (set in Cmd_handleballthrow).
+// If none is left, or none was thrown yet, another ball from the Bag is offered
+// (never a MASTER BALL unless it was the last one thrown).
+
+static const u16 sFallbackBalls[] =
+{
+    ITEM_POKE_BALL,
+    ITEM_GREAT_BALL,
+    ITEM_ULTRA_BALL,
+    ITEM_PREMIER_BALL,
+    ITEM_QUICK_BALL,
+    ITEM_REPEAT_BALL,
+    ITEM_TIMER_BALL,
+    ITEM_NET_BALL,
+    ITEM_DIVE_BALL,
+    ITEM_NEST_BALL,
+    ITEM_LUXURY_BALL,
+};
+
+static u16 ChooseLastBallToThrow(void)
+{
+    u16 ball = VarGet(VAR_LAST_BALL_THROWN);
+    u32 i;
+
+    if (IS_ITEM_POKEBALL(ball) && ball != ITEM_SAFARI_BALL && CheckBagHasItem(ball, 1))
+        return ball;
+    for (i = 0; i < NELEMS(sFallbackBalls); i++)
+    {
+        if (CheckBagHasItem(sFallbackBalls[i], 1))
+            return sFallbackBalls[i];
+    }
+    return ITEM_NONE;
+}
+
+static void LastBallCursor(bool8 draw)
+{
+    u16 src[2];
+
+    src[0] = draw ? 1 : 32;
+    src[1] = draw ? 2 : 32;
+    CopyToBgTilemapBufferRect_ChangePalette(0, src, 0x18, 9 + (2 * sLastBallCursor), 1, 2, 0x11);
+    CopyBgTilemapBufferToVram(0);
+}
+
+static void StartLastBallPrompt(void)
+{
+    u8 name[ITEM_NAME_LENGTH + 1];
+
+    sLastBallItem = ChooseLastBallToThrow();
+    sLastBallAsk = FALSE;
+    if (sLastBallItem == ITEM_NONE)
+    {
+        BattleStringExpandPlaceholdersToDisplayedString(gText_LastBallNoBalls);
+    }
+    else if (IsPlayerPartyAndPokemonStorageFull())
+    {
+        BattleStringExpandPlaceholdersToDisplayedString(gText_LastBallBoxFull);
+    }
+    else
+    {
+        sLastBallAsk = TRUE;
+        PREPARE_ITEM_BUFFER(gBattleTextBuff1, sLastBallItem);
+        PREPARE_HWORD_NUMBER_BUFFER(gBattleTextBuff2, 3, BagGetQuantityByItemId(sLastBallItem));
+        CopyItemName(sLastBallItem, name);
+        if (name[0] == CHAR_A || name[0] == CHAR_E || name[0] == CHAR_I || name[0] == CHAR_O || name[0] == CHAR_U)
+            BattleStringExpandPlaceholdersToDisplayedString(gText_LastBallThrowAn);
+        else
+            BattleStringExpandPlaceholdersToDisplayedString(gText_LastBallThrowA);
+    }
+    gBattle_BG0_Y = 0; // show the message box in place of the action menu
+    BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_MSG);
+    sLastBallState = 0;
+    gBattlerControllerFuncs[gActiveBattler] = HandleInputLastBallPrompt;
+}
+
+static void LeaveLastBallPrompt(void)
+{
+    BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
+    gBattle_BG0_Y = 160;
+    gBattlerControllerFuncs[gActiveBattler] = HandleInputChooseAction;
+}
+
+static void HandleInputLastBallPrompt(void)
+{
+    switch (sLastBallState)
+    {
+    case 0: // wait for the text
+        if (!IsTextPrinterActive(B_WIN_MSG))
+        {
+            if (sLastBallAsk)
+            {
+                HandleBattleWindow(23, 8, 29, 13, 0);
+                BattlePutTextOnWindow(gText_BattleYesNoChoice, B_WIN_YESNO);
+                sLastBallCursor = 0; // starts on Yes
+                LastBallCursor(TRUE);
+                sLastBallState = 1;
+            }
+            else
+            {
+                sLastBallState = 2;
+            }
+        }
+        break;
+    case 1: // Yes / No
+        if (JOY_NEW(DPAD_UP) && sLastBallCursor != 0)
+        {
+            PlaySE(SE_SELECT);
+            LastBallCursor(FALSE);
+            sLastBallCursor = 0;
+            LastBallCursor(TRUE);
+        }
+        else if (JOY_NEW(DPAD_DOWN) && sLastBallCursor == 0)
+        {
+            PlaySE(SE_SELECT);
+            LastBallCursor(FALSE);
+            sLastBallCursor = 1;
+            LastBallCursor(TRUE);
+        }
+        else if (JOY_NEW(A_BUTTON | B_BUTTON))
+        {
+            bool8 yes = JOY_NEW(A_BUTTON) && sLastBallCursor == 0;
+
+            PlaySE(SE_SELECT);
+            LastBallCursor(FALSE);
+            HandleBattleWindow(23, 8, 29, 13, WINDOW_CLEAR);
+            CopyBgTilemapBufferToVram(0);
+            if (yes)
+            {
+                // The Bag would take the ball away; do the same here
+                RemoveBagItem(sLastBallItem, 1);
+                sThrowLastBall = TRUE;
+                BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
+                BtlController_EmitTwoReturnValues(1, B_ACTION_USE_ITEM, 0);
+                PlayerBufferExecCompleted();
+            }
+            else
+            {
+                LeaveLastBallPrompt();
+            }
+        }
+        break;
+    case 2: // "no balls" or "no room": any button goes back
+        if (JOY_NEW(A_BUTTON | B_BUTTON))
+        {
+            PlaySE(SE_SELECT);
+            LeaveLastBallPrompt();
+        }
+        break;
     }
 }

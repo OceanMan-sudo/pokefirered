@@ -192,7 +192,7 @@
 
 
 #define VAR_LAST_REPEL_USED        0x408C // item id, for the "use another?" prompt
-#define VAR_0x408D                 0x408D
+#define VAR_LAST_BALL_THROWN       0x408D // item id, offered by R in wild battles
 #define VAR_0x408E                 0x408E
 #define VAR_0x408F                 0x408F
 #define VAR_0x4090                 0x4090
