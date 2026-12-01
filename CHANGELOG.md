@@ -148,10 +148,10 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Route 22 hidden item is now a PECHA BERRY instead of a POKé BALL, so no Pokémon can be caught before the POKéDEX; flag renamed `FLAG_HIDDEN_ITEM_ROUTE22_PECHA_BERRY` (same number) | Not yet tested |
 | Brock's ONIX always has STURDY, like his GEODUDE | Not yet tested |
 | Pokémon Center: after healing, the player turns to face the exit so mashing A doesn't start the nurse's talk again (normal and quick healing) | Not yet tested |
-| 10 new held items (1 December): LIFE ORB, CHOICE SPECS, CHOICE SCARF, FOCUS SASH, EXPERT BELT, MUSCLE BAND, WISE GLASSES, WIDE LENS, ROCKY HELMET, ASSAULT VEST (effects and prices in [DESIGN.md](DESIGN.md)); item numbers 52–61; placeholder icons; not given out anywhere yet | Not yet tested |
-| Real icons for 8 of the new held items (LIFE ORB, CHOICE SPECS, CHOICE SCARF, EXPERT BELT, MUSCLE BAND, WISE GLASSES, WIDE LENS, ROCKY HELMET), cut from the owner-supplied Gen IV item sheet (ripped by redblueyellow, no credit needed). FOCUS SASH and ASSAULT VEST keep placeholders (not on the sheet / not found) | Not yet tested |
-| ASSAULT VEST icon: the owner's own image, shrunk from 160x160 to 24x24 (15 colours). FOCUS SASH still uses Focus Band's icon | Not yet tested |
-| FOCUS SASH icon: cell 386 of the owner's Gen IV sheet, so all 10 new held items now have real icons | Not yet tested |
+| 10 new held items (1 December): LIFE ORB, CHOICE SPECS, CHOICE SCARF, FOCUS SASH, EXPERT BELT, MUSCLE BAND, WISE GLASSES, WIDE LENS, ROCKY HELMET, ASSAULT VEST (effects and prices in [DESIGN.md](DESIGN.md)); item numbers 52–61; placeholder icons; not given out anywhere yet | Tested |
+| Real icons for 8 of the new held items (LIFE ORB, CHOICE SPECS, CHOICE SCARF, EXPERT BELT, MUSCLE BAND, WISE GLASSES, WIDE LENS, ROCKY HELMET), cut from the owner-supplied Gen IV item sheet (ripped by redblueyellow, no credit needed). FOCUS SASH and ASSAULT VEST keep placeholders (not on the sheet / not found) | Tested |
+| ASSAULT VEST icon: the owner's own image, shrunk from 160x160 to 24x24 (15 colours). FOCUS SASH still uses Focus Band's icon | Tested |
+| FOCUS SASH icon: cell 386 of the owner's Gen IV sheet, so all 10 new held items now have real icons | Tested |
 ree BERRY HOUSES (Pewter, Vermilion, Celadon): the door mat now has the row beneath it that other buildings have (Pewter and Vermilion are one row taller), so it no longer looks cut off | Tested |
 | Celadon BERRY HOUSE: the ENIGMA fan now says the ENIGMA BERRIES are sold out | Tested |
 | Developer's Office inside: an office with desks and computers (Celadon Condominiums tiles), where five staff talk about the Fairy type and new type chart, the Repel prompt and reusing items, the Physical/Special split, Sunflora's change, the many smaller adjustments, and enjoying the journey | Not yet tested |
