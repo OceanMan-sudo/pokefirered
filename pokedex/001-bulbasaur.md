@@ -34,13 +34,13 @@ Not found in the wild in FireRed.
 |---|---|---|---|---|---|
 | 1 | Tackle | Normal | Physical | 35 | 95 |
 | 1 | Growl | Normal | Status | — | 100 |
-| 3 | Leech Seed | Grass | Status | — | 90 |
+| 3 | Sweet Scent | Normal | Status | — | 100 |
 | 6 | Vine Whip | Grass | Physical | 35 | 100 |
-| 9 | Poisonpowder | Poison | Status | — | 75 |
+| 9 | Leech Seed | Grass | Status | — | 90 |
+| 12 | Poisonpowder | Poison | Status | — | 75 |
 | 12 | Sleep Powder | Grass | Status | — | 75 |
 | 14 | Razor Leaf | Grass | Physical | 55 | 95 |
 | 18 | Growth | Normal | Status | — | — |
-| 22 | Sweet Scent | Normal | Status | — | 100 |
 | 26 | Giga Drain | Grass | Special | 75 | 100 |
 | 31 | Synthesis | Grass | Status | — | — |
 | 36 | Solarbeam | Grass | Special | 120 | 100 |

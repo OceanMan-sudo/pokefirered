@@ -339,3 +339,12 @@ script ViridianCity_EventScript_SchoolTeacherOnBreak {
     release
     end
 }
+
+# Stands outside the HOUSE OF NUZLOCKE door; hidden once the player has the POKéDEX (FLAG_SYS_POKEDEX_GET)
+script ViridianCity_EventScript_NuzlockeDoorman {
+    lock
+    faceplayer
+    msgbox(format("Welcome to the HOUSE OF NUZLOCKE!\pThe house is closed to visitors right now.\pCome back once PROF. OAK trusts you with a POKéDEX!"))
+    release
+    end
+}

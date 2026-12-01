@@ -27,6 +27,13 @@ EventScript_PkmnCenterNurse_QuickHeal::
 	special SetUsedPkmnCenterQuestLogEvent
 	applymovement VAR_LAST_TALKED, Movement_Bow
 	waitmovement 0
+	call EventScript_PkmnCenterNurse_TurnPlayerAway
+	return
+
+@ After healing, the player turns to face the exit so mashing A doesn't start the talk again
+EventScript_PkmnCenterNurse_TurnPlayerAway::
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
 	return
 
 EventScript_PkmnCenterNurse_TakeAndHealPkmn::
@@ -54,6 +61,7 @@ EventScript_PkmnCenterNurse_ReturnPkmn::
 	applymovement VAR_LAST_TALKED, Movement_Bow
 	waitmovement 0
 	msgbox Text_WeHopeToSeeYouAgain
+	call EventScript_PkmnCenterNurse_TurnPlayerAway
 	return
 
 EventScript_PkmnCenterNurse_PlayerWaitingInUnionRoom::
@@ -65,6 +73,7 @@ EventScript_PkmnCenterNurse_PlayerWaitingInUnionRoom::
 	applymovement VAR_LAST_TALKED, Movement_Bow
 	waitmovement 0
 	msgbox Text_WeHopeToSeeYouAgain
+	call EventScript_PkmnCenterNurse_TurnPlayerAway
 	return
 
 EventScript_PkmnCenterNurse_Goodbye::

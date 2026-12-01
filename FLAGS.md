@@ -14,7 +14,7 @@ Free and checked (30 November 2026): `FLAG_UNUSED_0x4AD` to `0x4AF`, `FLAG_0x0B6
 | 0x4A8 | `FLAG_ROUTE8_REWARD_SHADOW_CLAW` | Route 8 reward tutor |
 | 0x4A9 | `FLAG_ROUTE13_REWARD_SEED_BOMB` | Route 13 reward tutor |
 | 0x4AA | `FLAG_DOJO_REWARD_FOCUS_BLAST` | Saffron Fighting Dojo reward tutor |
-| 0x3EF | `FLAG_HIDDEN_ITEM_ROUTE22_POKE_BALL` (was `FLAG_HIDDEN_ITEM_UNUSED_0x07`) | Route 22 hidden POKé BALL |
+| 0x3EF | `FLAG_HIDDEN_ITEM_ROUTE22_PECHA_BERRY` (was `FLAG_HIDDEN_ITEM_UNUSED_0x07`, then `_ROUTE22_POKE_BALL`) | Route 22 hidden PECHA BERRY |
 | 0x4AC | `FLAG_GOT_VIRIDIAN_FOREST_SILVER_POWDER` (was `FLAG_UNUSED_0x4AC`) | Viridian Forest north gatehouse Bug Catcher leader |
 | 0x4AB | `FLAG_GOT_CHERI_BERRY_PALLET` | Pallet Town berry kid (it used `FLAG_0x900`, the save's last flag, before) |
 

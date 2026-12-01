@@ -28,7 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Pewter City | Grass | 6–7 | 34% |
-| Route 1 | Grass | 3–4 | 35% |
+| Route 1 | Grass | 3 | 35% |
 | Route 2 | Grass | 3–4 | 30% |
 | Route 9 | Grass | 16 | 20% |
 

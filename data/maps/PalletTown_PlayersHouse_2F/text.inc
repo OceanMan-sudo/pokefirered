@@ -5,6 +5,8 @@ PalletTown_PlayersHouse_2F_Text_PlayedWithNES::
 
 PalletTown_PlayersHouse_2F_Text_PressLRForHelp::
     .string "It's a posted notice…\p"
-    .string "If you're confused, ask for HELP!\n"
-    .string "Press the L or R Button!$"
+    .string "Hold the B Button to run.\p"
+    .string "To run without holding it, turn on\n"
+    .string "AUTO RUN in the OPTIONS menu,\l"
+    .string "or press the R Button to switch it!$"
 

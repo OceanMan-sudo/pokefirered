@@ -5748,6 +5748,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderBrock[] = {
         .iv = 0,
         .lvl = 14,
         .species = SPECIES_ONIX,
+        .secondAbility = TRUE, // Sturdy
         .moves = {MOVE_DRAGON_BREATH, MOVE_BIND, MOVE_ROCK_TOMB, MOVE_TORMENT},
     },
 };

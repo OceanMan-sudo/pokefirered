@@ -641,6 +641,18 @@ ViridianCity_EventScript_SchoolTeacherOnBreak::
 	end
 
 
+ViridianCity_EventScript_NuzlockeDoorman::
+# 345 "data/maps/ViridianCity/scripts.pory"
+	lock
+# 346 "data/maps/ViridianCity/scripts.pory"
+	faceplayer
+# 347 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_NuzlockeDoorman_Text_0
+# 348 "data/maps/ViridianCity/scripts.pory"
+	release
+	end
+
+
 ViridianCity_NuzlockeGirl_Text_0:
 # 248 "data/maps/ViridianCity/scripts.pory"
 	.string "The people in that house play\n"
@@ -748,3 +760,11 @@ ViridianCity_EventScript_SchoolTeacherOnBreak_Text_0:
 	.string "Class is on break right now, but we'll\n"
 	.string "be starting again soon.\p"
 	.string "Stop by a little later and join us!$"
+
+ViridianCity_EventScript_NuzlockeDoorman_Text_0:
+# 347 "data/maps/ViridianCity/scripts.pory"
+	.string "Welcome to the HOUSE OF NUZLOCKE!\p"
+	.string "The house is closed to visitors right\n"
+	.string "now.\p"
+	.string "Come back once PROF. OAK trusts you\n"
+	.string "with a POKéDEX!$"

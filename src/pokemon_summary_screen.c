@@ -2290,6 +2290,26 @@ static void BufferMonMoves(void)
 
 #define GetRightAlignXpos_NDigits(a, b) ((6 * (a)) - StringLength((b)) * 6)
 
+// Hidden Power's real type from the Pokémon's IVs, worked out the same way as
+// GetHiddenPowerType in battle_script_commands.c (never Normal, ??? or Fairy)
+static u8 GetMonHiddenPowerType(struct Pokemon *mon)
+{
+    s32 typeBits;
+    u8 type;
+
+    typeBits  = ((GetMonData(mon, MON_DATA_HP_IV) & 1) << 0)
+              | ((GetMonData(mon, MON_DATA_ATK_IV) & 1) << 1)
+              | ((GetMonData(mon, MON_DATA_DEF_IV) & 1) << 2)
+              | ((GetMonData(mon, MON_DATA_SPEED_IV) & 1) << 3)
+              | ((GetMonData(mon, MON_DATA_SPATK_IV) & 1) << 4)
+              | ((GetMonData(mon, MON_DATA_SPDEF_IV) & 1) << 5);
+
+    type = ((NUMBER_OF_MON_TYPES - 4) * typeBits) / 63 + 1;
+    if (type >= TYPE_MYSTERY)
+        type++;
+    return type;
+}
+
 static void BufferMonMoveI(u8 i)
 {
     if (i < 4)
@@ -2307,7 +2327,10 @@ static void BufferMonMoveI(u8 i)
     }
 
     sMonSummaryScreen->numMoves++;
-    sMonSummaryScreen->moveTypes[i] = gBattleMoves[sMonSummaryScreen->moveIds[i]].type;
+    if (sMonSummaryScreen->moveIds[i] == MOVE_HIDDEN_POWER)
+        sMonSummaryScreen->moveTypes[i] = GetMonHiddenPowerType(&sMonSummaryScreen->currentMon);
+    else
+        sMonSummaryScreen->moveTypes[i] = gBattleMoves[sMonSummaryScreen->moveIds[i]].type;
     StringCopy(sMonSummaryScreen->summary.moveNameStrBufs[i], gMoveNames[sMonSummaryScreen->moveIds[i]]);
 
     if (i >= 4 && sMonSummaryScreen->mode == PSS_MODE_SELECT_MOVE)

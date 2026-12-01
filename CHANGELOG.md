@@ -139,6 +139,15 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Route 3: Bug Catchers COLTON and GREG removed from the map (GREG could be walked around; JAMES stays as the one fight you can't skip in the middle); grass 2 levels higher: Spearow 8–10, Pidgey 8, Nidoran♂ 8–9, Teddiursa 9, Mankey 9, Phanpy 9, Jigglypuff 5–9, Nidoran♀ 8; new teams for BEN, JANICE, SALLY, JAMES and ROBIN | Tested |
 | All th| Route 3: the owner moved Youngster CALVIN from x 29, y 10 (facing left) to x 23, y 6 (facing up) | Tested |
 | Viridian City: the Trainer school teacher stands outside the school door (x 25, y 19) until you have the POKéDEX, saying class is on break and to stop by later; hidden by `FLAG_SYS_POKEDEX_GET` like the Developer's Office scientist | Not yet tested |
+| Owner playthrough to Mt. Moon (30 November) changes: |  |
+| Player's room notice: explains holding B to run, AUTO RUN in OPTIONS and the R Button switch (it used to say press L or R for HELP, which those buttons no longer do) | Not yet tested |
+| Bulbasaur: SWEET SCENT at 3 (was 22), LEECH SEED at 9 (was 3), POISON POWDER at 12 with SLEEP POWDER (was 9), so the first rival fight isn't decided by LEECH SEED. Ivysaur and Venusaur unchanged | Not yet tested |
+| Route 1 (FireRed): every wild Pokémon at level 2–3 again (PIDGEY 2–3, PICHU 2, RATTATA, SENTRET and EEVEE 3) | Not yet tested |
+| Viridian City: a gentleman stands outside the HOUSE OF NUZLOCKE door until you have the POKéDEX (hidden by `FLAG_SYS_POKEDEX_GET`) | Not yet tested |
+| Summary screen: HIDDEN POWER shows its real type (from the Pokémon's IVs) instead of NORMAL (`GetMonHiddenPowerType` in `src/pokemon_summary_screen.c`) | Not yet tested |
+| Route 22 hidden item is now a PECHA BERRY instead of a POKé BALL, so no Pokémon can be caught before the POKéDEX; flag renamed `FLAG_HIDDEN_ITEM_ROUTE22_PECHA_BERRY` (same number) | Not yet tested |
+| Brock's ONIX always has STURDY, like his GEODUDE | Not yet tested |
+| Pokémon Center: after healing, the player turns to face the exit so mashing A doesn't start the nurse's talk again (normal and quick healing) | Not yet tested |
 ree BERRY HOUSES (Pewter, Vermilion, Celadon): the door mat now has the row beneath it that other buildings have (Pewter and Vermilion are one row taller), so it no longer looks cut off | Tested |
 | Celadon BERRY HOUSE: the ENIGMA fan now says the ENIGMA BERRIES are sold out | Tested |
 | Developer's Office inside: an office with desks and computers (Celadon Condominiums tiles), where five staff talk about the Fairy type and new type chart, the Repel prompt and reusing items, the Physical/Special split, Sunflora's change, the many smaller adjustments, and enjoying the journey | Not yet tested |
