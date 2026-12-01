@@ -27,8 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Mt. Moon 1F | Grass | 9 | 10% |
-| Mt. Moon B2F | Grass | 9 | 10% |
+| Mt. Moon 1F | Grass | 11 | 10% |
+| Mt. Moon B2F | Grass | 11 | 10% |
 | Route 3 | Grass | 9 | 10% |
 | Route 7 | Grass | 17 | 20% |
 | Route 8 | Grass | 18 | 20% |

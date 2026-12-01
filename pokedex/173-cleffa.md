@@ -28,7 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Mt. Moon 1F | Grass | 7 | 4% |
+| Mt. Moon 1F | Grass | 10 | 4% |
 | Mt. Moon B2F | Grass | 11 | 5% |
 
 ## Level-up moves

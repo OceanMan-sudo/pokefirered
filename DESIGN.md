@@ -564,9 +564,9 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Location | Pokémon (level range) |
 |---|---|
 | Viridian Forest | **Grass/floor:** Caterpie 4–5, Weedle 4, Pineco 5, Spinarak 4–5, Ledyba 4–5, Metapod 5, Kakuna 4–5, Pikachu 3–5, Pidgeotto 8 |
-| Mt Moon 1F | **Grass/floor:** Zubat 7–8, Geodude 7–9, Teddiursa 9, Phanpy 9, Paras 7–8, Cleffa 7, Clefairy 8 |
+| Mt Moon 1F | **Grass/floor:** Zubat 8–10, Geodude 8–10, Teddiursa 11, Phanpy 11, Paras 8–10, Cleffa 10, Clefairy 15 |
 | Mt Moon B1F | **Grass/floor:** Paras 5–10, Parasect 10 |
-| Mt Moon B2F | **Grass/floor:** Zubat 8–11, Geodude 9–10, Teddiursa 9, Phanpy 9, Paras 10–12, Clefairy 10–12, Cleffa 11 |
+| Mt Moon B2F | **Grass/floor:** Zubat 9–11, Geodude 9–10, Teddiursa 11, Phanpy 11, Paras 10–12, Clefairy 10–12, Cleffa 11 |
 | Digletts Cave B1F | **Grass/floor:** Diglett 17–22, Phanpy 15–17, Swinub 16, Dugtrio 29–31 |
 | Victory Road 1F | **Grass/floor:** Rhyhorn 37, Graveler 38, Onix 40–46, Golbat 38–44, Golem 49, Ursaring 44–46, Tyrogue 44, Steelix 46 |
 | Victory Road 2F | **Grass/floor:** Donphan 37, Graveler 38, Marowak 40, Machoke 43–46, Golbat 38–44, Golem 49, Larvitar 33, Pupitar 49 |

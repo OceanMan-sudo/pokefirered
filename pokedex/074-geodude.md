@@ -38,7 +38,7 @@
 | Mt. Ember Ruby Path B2F | Rock Smash | 25–40 | 65% |
 | Mt. Ember Ruby Path B2F Stairs | Rock Smash | 25–40 | 65% |
 | Mt. Ember Summit Path 2F | Rock Smash | 5–30 | 95% |
-| Mt. Moon 1F | Grass | 7–9 | 25% |
+| Mt. Moon 1F | Grass | 8–10 | 25% |
 | Mt. Moon B2F | Grass | 9–10 | 30% |
 | One Island Kindle Road | Rock Smash | 5–30 | 95% |
 | Rock Tunnel 1F | Grass | 16 | 20% |

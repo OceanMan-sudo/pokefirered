@@ -15,9 +15,9 @@ MtMoon_1F_EventScript_Marcos::
 	msgbox MtMoon_1F_Text_MarcosPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-MtMoon_1F_EventScript_Josh::
-	trainerbattle_single TRAINER_YOUNGSTER_JOSH, MtMoon_1F_Text_JoshIntro, MtMoon_1F_Text_JoshDefeat
-	msgbox MtMoon_1F_Text_JoshPostBattle, MSGBOX_AUTOCLOSE
+MtMoon_1F_EventScript_Moony::
+	trainerbattle_single TRAINER_RUIN_MANIAC_MOONY, MtMoon_1F_Text_MoonyIntro, MtMoon_1F_Text_MoonyDefeat
+	msgbox MtMoon_1F_Text_MoonyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 MtMoon_1F_EventScript_Miriam::
@@ -40,7 +40,7 @@ MtMoon_1F_EventScript_Kent::
 	msgbox MtMoon_1F_Text_KentPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-MtMoon_1F_EventScript_Robby::
-	trainerbattle_single TRAINER_BUG_CATCHER_ROBBY, MtMoon_1F_Text_RobbyIntro, MtMoon_1F_Text_RobbyDefeat
-	msgbox MtMoon_1F_Text_RobbyPostBattle, MSGBOX_AUTOCLOSE
+MtMoon_1F_EventScript_Remus::
+	trainerbattle_single TRAINER_RUIN_MANIAC_REMUS, MtMoon_1F_Text_RemusIntro, MtMoon_1F_Text_RemusDefeat
+	msgbox MtMoon_1F_Text_RemusPostBattle, MSGBOX_AUTOCLOSE
 	end

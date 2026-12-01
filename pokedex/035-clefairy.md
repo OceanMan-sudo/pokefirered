@@ -28,7 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Mt. Moon 1F | Grass | 8 | 1% |
+| Mt. Moon 1F | Grass | 15 | 1% |
 | Mt. Moon B2F | Grass | 10–12 | 6% |
 
 - Celadon Game Corner prize: 500 coins, level 8

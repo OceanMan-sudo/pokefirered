@@ -11,17 +11,22 @@ MtMoon_1F_Text_MarcosPostBattle::
     .string "Kids like you shouldn't be\n"
     .string "wandering around here in the dark.$"
 
-MtMoon_1F_Text_JoshIntro::
-    .string "Did you come to explore the cave,\n"
-    .string "too?$"
+MtMoon_1F_Text_MoonyIntro::
+    .string "Shh! The moon calls to this\n"
+    .string "mountain. I can feel it in the\l"
+    .string "rocks!\p"
+    .string "Let's see if your POKéMON can\n"
+    .string "feel it too!$"
 
-MtMoon_1F_Text_JoshDefeat::
-    .string "Losing stinks!\n"
-    .string "It's so uncool.$"
+MtMoon_1F_Text_MoonyDefeat::
+    .string "Eclipsed!\n"
+    .string "Totally eclipsed!$"
 
-MtMoon_1F_Text_JoshPostBattle::
-    .string "I came all the way down here to\n"
-    .string "show off to girls.$"
+MtMoon_1F_Text_MoonyPostBattle::
+    .string "Long ago, a shooting star fell on\n"
+    .string "MT. MOON.\p"
+    .string "They say the MOON STONES here are\n"
+    .string "pieces of it. I'll find one yet!$"
 
 MtMoon_1F_Text_MiriamIntro::
     .string "Wow! It's way bigger in here than\n"
@@ -69,17 +74,20 @@ MtMoon_1F_Text_KentPostBattle::
     .string "I saw them!\n"
     .string "I'm sure they're from TEAM ROCKET!$"
 
-MtMoon_1F_Text_RobbyIntro::
-    .string "You need to go through this cave\n"
-    .string "to get to CERULEAN CITY.$"
+MtMoon_1F_Text_RemusIntro::
+    .string "These tunnels are older than\n"
+    .string "PEWTER CITY itself!\p"
+    .string "Don't go stomping on my dig site!$"
 
-MtMoon_1F_Text_RobbyDefeat::
-    .string "I lost.$"
+MtMoon_1F_Text_RemusDefeat::
+    .string "Buried by a beginner!$"
 
-MtMoon_1F_Text_RobbyPostBattle::
-    .string "ZUBAT is tough!\n"
-    .string "But if you can catch one, you'll\l"
-    .string "be able to count on it.$"
+MtMoon_1F_Text_RemusPostBattle::
+    .string "Some say CLEFAIRY carved these\n"
+    .string "tunnels.\p"
+    .string "I've been here every full moon, and\n"
+    .string "I still haven't spotted one\l"
+    .string "dancing.$"
 
 MtMoon_1F_Text_ZubatIsABloodsucker::
     .string "Beware!\n"

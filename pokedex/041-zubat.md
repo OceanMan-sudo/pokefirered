@@ -46,8 +46,8 @@
 | Four Island Icefall Cave B1F | Grass | 40 | 10% |
 | Four Island Icefall Cave Back | Grass | 40 | 10% |
 | Four Island Icefall Cave Entrance | Grass | 40 | 10% |
-| Mt. Moon 1F | Grass | 7–8 | 40% |
-| Mt. Moon B2F | Grass | 8–11 | 24% |
+| Mt. Moon 1F | Grass | 8–10 | 40% |
+| Mt. Moon B2F | Grass | 9–11 | 24% |
 | Rock Tunnel 1F | Grass | 15–16 | 30% |
 | Rock Tunnel B1F | Grass | 15–16 | 30% |
 | Seafoam Islands 1F | Grass | 22–26 | 24% |

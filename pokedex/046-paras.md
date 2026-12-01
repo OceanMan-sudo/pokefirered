@@ -27,7 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Mt. Moon 1F | Grass | 7–8 | 10% |
+| Mt. Moon 1F | Grass | 8–10 | 10% |
 | Mt. Moon B1F | Grass | 5–10 | 99% |
 | Mt. Moon B2F | Grass | 10–12 | 15% |
 | Safari Zone East | Grass | 22 | 15% |

@@ -94,7 +94,7 @@
 // Actual FRLG trainers start here
 #define TRAINER_YOUNGSTER_BEN                     89
 #define TRAINER_YOUNGSTER_CALVIN                  90
-#define TRAINER_YOUNGSTER_JOSH                    91
+#define TRAINER_RUIN_MANIAC_MOONY                 91
 #define TRAINER_YOUNGSTER_TIMMY                   92
 #define TRAINER_YOUNGSTER_JOEY                    93
 #define TRAINER_YOUNGSTER_DAN                     94
@@ -112,7 +112,7 @@
 #define TRAINER_BUG_CATCHER_GREG                 106
 #define TRAINER_BUG_CATCHER_JAMES                107
 #define TRAINER_BUG_CATCHER_KENT                 108
-#define TRAINER_BUG_CATCHER_ROBBY                109
+#define TRAINER_RUIN_MANIAC_REMUS                109
 #define TRAINER_BUG_CATCHER_CALE                 110
 #define TRAINER_BUG_CATCHER_KEIGO                111
 #define TRAINER_BUG_CATCHER_ELIJAH               112

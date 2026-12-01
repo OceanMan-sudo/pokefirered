@@ -137,6 +137,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | HOPPIP, SKIPLOOM and JUMPLUFF moved to the right of the berry shop ladies (tile 5,2) | Not yet tested |
 | Route 2 wild Pokémon one level higher: PIDGEY 4/5, RATTATA 4/5, VULPIX 4, HOOTHOOT 5, HOPPIP 6, MANKEY 5–6 | Not yet tested |
 | Pewter City hiker: MT. MOON has "POKéMON like PARAS and CLEFAIRY" (ONIX no longer lives there) | Not yet tested |
+| Mt. Moon (1 December): wild levels up on 1F (ZUBAT 8–10, GEODUDE 8–10, TEDDIURSA 11, PHANPY 11, PARAS 8–10, CLEFFA 10, CLEFAIRY 15 at 1%) and B2F (ZUBAT 9 and 11, TEDDIURSA and PHANPY 11; the rest unchanged); B1F unchanged. Youngster JOSH and Bug Catcher ROBBY replaced by Ruin Maniacs MOONY and REMUS (same trainer numbers and beaten flags, FireRed Ruin Maniac picture, HIKER overworld sprite and encounter music, new moon and dig-site lines); new teams for all 12 trainers except Lass IRIS and the first Rocket Grunt | Not yet tested |
 | Pallet Town text fixes: typos (different, microtransactions, POKéMON) and stray spaces at line starts; the berry kid now uses a normal flag (`FLAG_GOT_CHERI_BERRY_PALLET`) instead of the save's last flag, so an old save gets the berry once more | Not yet tested |
 | New lines for Pallet Town's Picnicker ("…a testing ground of sorts for the region.") and New Home 1's woman ("New developments can be seen in many cities and routes…") | Not yet tested |
 | Pallet Town 6 rows taller (48x26): a surfable pond in the south-east (the light lawn there now ends below the two houses), and a Developer's Office below Oak's lab fence with a mailbox sign and a scientist blocking the door until you have the POKéDEX (`FLAG_SYS_POKEDEX_GET` hides him). Route 21's copy of the Fat Man moved to match | Not yet tested |
@@ -783,6 +784,16 @@ See [DESIGN.md](DESIGN.md#46-new-moves).
 | LASS_SALLY | team changed (Route 3, 30 November) | Rattata 10<br>Nidoran♀ 10 | Nidoran♂ 11<br>Nidoran♀ 11 |
 | BUG_CATCHER_JAMES | team changed (Route 3, 30 November) | Caterpie 11<br>Metapod 11 | Butterfree 10<br>Beedrill 10 |
 | LASS_ROBIN | team changed (Route 3, 30 November) | Jigglypuff 14 | Igglybuff 10<br>Jigglypuff 14 |
+| RUIN_MANIAC_MOONY | replaces YOUNGSTER_JOSH (Mt. Moon 1F, 1 December) | Rattata 10<br>Rattata 10<br>Zubat 10 | Diglett 12<br>Sandshrew 12<br>Geodude 12 |
+| HIKER_MARCOS | team changed (Mt. Moon 1F, 1 December) | Geodude 10<br>Geodude 10<br>Onix 10 | Onix 11<br>Larvitar 13 |
+| RUIN_MANIAC_REMUS | replaces BUG_CATCHER_ROBBY (Mt. Moon 1F, 1 December) | Caterpie 10<br>Metapod 10<br>Caterpie 10 | Phanpy 12<br>Rhyhorn 12 |
+| BUG_CATCHER_KENT | team changed (Mt. Moon 1F, 1 December) | Weedle 11<br>Kakuna 11 | Ledyba 12<br>Paras 13 |
+| LASS_MIRIAM | team changed (Mt. Moon 1F, 1 December) | Oddish 11<br>Bellsprout 11 | Hoppip 12<br>Sunkern 12 |
+| SUPER_NERD_JOVAN | team changed (Mt. Moon 1F, 1 December) | Magnemite 11<br>Voltorb 11 | Dunsparce 14 [Defense Curl, Rollout, Glare, Yawn] |
+| TEAM_ROCKET_GRUNT_2 | team changed (Mt. Moon B2F, 1 December) | Sandshrew 11<br>Rattata 11<br>Zubat 11 | Houndour 11<br>Sentret 11<br>Hoothoot 11 |
+| TEAM_ROCKET_GRUNT_3 | team changed (Mt. Moon B2F, 1 December) | Zubat 11<br>Ekans 11 | Ekans 14 |
+| TEAM_ROCKET_GRUNT_4 | team changed (Mt. Moon B2F, 1 December) | Rattata 13<br>Sandshrew 13 | Paras 13<br>Sandshrew 13 |
+| SUPER_NERD_MIGUEL | team changed (Mt. Moon B2F, 1 December) | Grimer 12<br>Voltorb 12<br>Koffing 12 | Grimer 12<br>Porygon 13 |
 | YOUNGSTER_TIMMY | now a double battle | (same team) | Sandshrew 14<br>Ekans 14 |
 | BUG_CATCHER_CALE | team changed, now a double battle | Caterpie 10<br>Weedle 10<br>Metapod 10<br>Kakuna 10 | Metapod 10<br>Kakuna 10<br>Pineco 10<br>Yanma 10 |
 | LASS_RELI | team changed, now a double battle | Nidoran♂ 16<br>Nidoran♀ 16 | Nidorino 16<br>Nidorina 16 |
