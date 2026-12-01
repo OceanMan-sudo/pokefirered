@@ -26,7 +26,7 @@
 
 ## Suggested and not yet answered
 
-Nothing right now.
+- R button in wild battles: throw the last-used ball after a YES/NO prompt. Plan given 1 December (remember it in spare save variable `VAR_0x408D`); waiting on the owner's answers about what happens with no ball used yet or none left.
 
 ## Needs in-game testing
 
