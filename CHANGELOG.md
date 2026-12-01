@@ -141,9 +141,9 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Viridian City: the Trainer school teacher stands outside the school door (x 25, y 19) until you have the POKéDEX, saying class is on break and to stop by later; hidden by `FLAG_SYS_POKEDEX_GET` like the Developer's Office scientist | Not yet tested |
 | Owner playthrough to Mt. Moon (30 November) changes: |  |
 | Player's room notice: explains holding B to run, AUTO RUN in OPTIONS and the R Button switch (it used to say press L or R for HELP, which those buttons no longer do) | Not yet tested |
-| Bulbasaur: SWEET SCENT at 3 (was 22), LEECH SEED at 9 (was 3), POISON POWDER at 12 with SLEEP POWDER (was 9), so the first rival fight isn't decided by LEECH SEED. Ivysaur and Venusaur unchanged | Not yet tested |
+| Bulbasaur: SWEET SCENT at 3 (was 22), LEECH SEED at 9 (was 3), POISON POWDER at 12 with SLEEP POWDER (was 9), so the first rival fight isn't decided by LEECH SEED; level 22 left empty. Ivysaur learns SLUDGE at 22 (was 23). Venusaur unchanged | Not yet tested |
 | Route 1 (FireRed): every wild Pokémon at level 2–3 again (PIDGEY 2–3, PICHU 2, RATTATA, SENTRET and EEVEE 3) | Not yet tested |
-| Viridian City: a gentleman stands outside the HOUSE OF NUZLOCKE door until you have the POKéDEX (hidden by `FLAG_SYS_POKEDEX_GET`) | Not yet tested |
+| Viridian City: a gentleman stands outside the HOUSE OF NUZLOCKE door until you have the POKéDEX (hidden by `FLAG_SYS_POKEDEX_GET`); he says the house is closed to visitors but will re-open very soon | Not yet tested |
 | Summary screen: HIDDEN POWER shows its real type (from the Pokémon's IVs) instead of NORMAL (`GetMonHiddenPowerType` in `src/pokemon_summary_screen.c`) | Not yet tested |
 | Route 22 hidden item is now a PECHA BERRY instead of a POKé BALL, so no Pokémon can be caught before the POKéDEX; flag renamed `FLAG_HIDDEN_ITEM_ROUTE22_PECHA_BERRY` (same number) | Not yet tested |
 | Brock's ONIX always has STURDY, like his GEODUDE | Not yet tested |

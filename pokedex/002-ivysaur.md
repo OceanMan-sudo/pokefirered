@@ -41,7 +41,7 @@ Not found in the wild in FireRed. Evolve Bulbasaur.
 | 14 | Razor Leaf | Grass | Physical | 55 | 95 |
 | 16 | Magical Leaf | Grass | Special | 60 | — |
 | 19 | Sweet Scent | Normal | Status | — | 100 |
-| 23 | Sludge | Poison | Special | 65 | 100 |
+| 22 | Sludge | Poison | Special | 65 | 100 |
 | 29 | Synthesis | Grass | Status | — | — |
 | 34 | Growth | Normal | Status | — | — |
 | 37 | Giga Drain | Grass | Special | 75 | 100 |

@@ -763,8 +763,6 @@ ViridianCity_EventScript_SchoolTeacherOnBreak_Text_0:
 
 ViridianCity_EventScript_NuzlockeDoorman_Text_0:
 # 347 "data/maps/ViridianCity/scripts.pory"
-	.string "Welcome to the HOUSE OF NUZLOCKE!\p"
+	.string "Welcome to the HOUSE OF NUZLOCKE.\p"
 	.string "The house is closed to visitors right\n"
-	.string "now.\p"
-	.string "Come back once PROF. OAK trusts you\n"
-	.string "with a POKéDEX!$"
+	.string "now but will re-open very soon!$"

@@ -414,7 +414,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - [ ] Viridian City school door: on a new game, before getting the POKéDEX, the teacher stands in front of the TRAINER SCHOOL door and talks about class being on break; you can't go in. After Oak gives you the POKéDEX she is gone and the door works
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box
-  - BULBASAUR learns SWEET SCENT at 3, VINE WHIP at 6, LEECH SEED at 9, POISON POWDER and SLEEP POWDER at 12; the rival's level 5 BULBASAUR has no LEECH SEED
+  - BULBASAUR learns SWEET SCENT at 3, VINE WHIP at 6, LEECH SEED at 9, POISON POWDER and SLEEP POWDER at 12; the rival's level 5 BULBASAUR has no LEECH SEED; IVYSAUR learns SLUDGE at 22
   - Route 1 wild Pokémon are all level 2–3
   - A gentleman blocks the HOUSE OF NUZLOCKE door until you have the POKéDEX, then is gone
   - A Pokémon with HIDDEN POWER shows its real type on the summary screen (it changes from Pokémon to Pokémon)

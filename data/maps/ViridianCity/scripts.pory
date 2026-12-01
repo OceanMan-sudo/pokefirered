@@ -344,7 +344,7 @@ script ViridianCity_EventScript_SchoolTeacherOnBreak {
 script ViridianCity_EventScript_NuzlockeDoorman {
     lock
     faceplayer
-    msgbox(format("Welcome to the HOUSE OF NUZLOCKE!\pThe house is closed to visitors right now.\pCome back once PROF. OAK trusts you with a POKéDEX!"))
+    msgbox(format("Welcome to the HOUSE OF NUZLOCKE.\pThe house is closed to visitors right now but will re-open very soon!"))
     release
     end
 }
