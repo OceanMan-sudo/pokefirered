@@ -128,12 +128,15 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Pewter Museum 2F PIKACHU request: the balding man asks you to catch a PIKACHU for his daughter (VIRIDIAN FOREST). Give him one from your party (not your only Pokémon; a held item goes back to the Bag) for a LIGHT BALL, the game's only one; the PIKACHU then stands beside the girl, and both have new lines. Specials `PartyHasSpecies` and `GiveAwayPartyMon` | Tested |
 | Pewter Museum 1F: the owner's new scientist (by the KABUTOPS fossil) is a fossil researcher from HOENN. Show him a KABUTOPS for a CLAW FOSSIL, an OMASTAR for a ROOT FOSSIL (each once; it only has to be in your party). These were the game's missing sources for both fossils | Tested |
 | Pewter Museum 2F: girl faces her PIKACHU | Tested |
-| Lileep and Anorith evolve at level 28 (were 40), matching Omanyte and Kabuto | Not yet tested |
-| PC: MOVE POKéMON is now the first choice (order: MOVE POKéMON, WITHDRAW, DEPOSIT, MOVE ITEMS, SEE YA!) | Not yet tested |
-| Rapid Spin raises the user's Speed by one stage after hitting (Generation 8); description updated | Not yet tested |
-| Pewter City: the owner's new picnicker (by the museum) says people walk past the museum but there may be new things inside | Not yet tested |
-| Pewter Museum 2F old man: longer moon-landing speech (Aldrin, Armstrong, Collins, Nixon, Watergate, "Think NIXON had a GRIMER or something?"), owner's text with caps and line breaks fixed | Not yet tested |
-| New overworld sprites HOPPIP, SKIPLOOM and JUMPLUFF (from the Johto overworld sheet by Dragoon, TSR), left of the berry shop lady in the Pewter, Vermilion and Celadon Berry Houses, bobbing in place (walking on the spot, facing down; the owner tried standing still first); talking plays the cry | Not yet tested |
+| Lileep and Anorith evolve at level 28 (were 40), matching Omanyte and Kabuto | Tested |
+| PC: MOVE POKéMON is now the first choice (order: MOVE POKéMON, WITHDRAW, DEPOSIT, MOVE ITEMS, SEE YA!) | Tested |
+| Rapid Spin raises the user's Speed by one stage after hitting (Generation 8); description updated | Tested |
+| Pewter City: the owner's new picnicker (by the museum) says people walk past the museum but there may be new things inside | Tested |
+| Pewter Museum 2F old man: longer moon-landing speech (Aldrin, Armstrong, Collins, Nixon, Watergate, "Think NIXON had a GRIMER or something?"), owner's text with caps and line breaks fixed | Tested |
+| New overworld sprites HOPPIP, SKIPLOOM and JUMPLUFF (from the Johto overworld sheet by Dragoon, TSR), left of the berry shop lady in the Pewter, Vermilion and Celadon Berry Houses, bobbing in place (walking on the spot, facing down; the owner tried standing still first); talking plays the cry | Tested |
+| HOPPIP, SKIPLOOM and JUMPLUFF moved to the right of the berry shop ladies (tile 5,2) | Not yet tested |
+| Route 2 wild Pokémon one level higher: PIDGEY 4/5, RATTATA 4/5, VULPIX 4, HOOTHOOT 5, HOPPIP 6, MANKEY 5–6 | Not yet tested |
+| Pewter City hiker: MT. MOON has "POKéMON like PARAS and CLEFAIRY" (ONIX no longer lives there) | Not yet tested |
 | Pallet Town text fixes: typos (different, microtransactions, POKéMON) and stray spaces at line starts; the berry kid now uses a normal flag (`FLAG_GOT_CHERI_BERRY_PALLET`) instead of the save's last flag, so an old save gets the berry once more | Not yet tested |
 | New lines for Pallet Town's Picnicker ("…a testing ground of sorts for the region.") and New Home 1's woman ("New developments can be seen in many cities and routes…") | Not yet tested |
 | Pallet Town 6 rows taller (48x26): a surfable pond in the south-east (the light lawn there now ends below the two houses), and a Developer's Office below Oak's lab fence with a mailbox sign and a scientist blocking the door until you have the POKéDEX (`FLAG_SYS_POKEDEX_GET` hides him). Route 21's copy of the Fat Man moved to match | Not yet tested |

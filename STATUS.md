@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Back to Pewter City for the Pewter Museum (skipped in the Pewter pass). Then Mt. Moon |
+| Current focus | Pewter City and its museum are done. **Next: Mt. Moon**, in a new chat |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 

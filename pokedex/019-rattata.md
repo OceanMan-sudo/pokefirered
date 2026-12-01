@@ -29,7 +29,7 @@
 |---|---|---|---|
 | Pewter City | Grass | 6–7 | 34% |
 | Route 1 | Grass | 3 | 35% |
-| Route 2 | Grass | 3–4 | 30% |
+| Route 2 | Grass | 4–5 | 30% |
 | Route 9 | Grass | 16 | 20% |
 
 ## Level-up moves

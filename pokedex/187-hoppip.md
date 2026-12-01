@@ -35,7 +35,7 @@
 | Five Island Memorial Pillar | Surfing | 5–15 | 30% |
 | Five Island Resort Gorgeous | Surfing | 5–15 | 30% |
 | Five Island Water Labyrinth | Surfing | 5–15 | 30% |
-| Route 2 | Grass | 5 | 10% |
+| Route 2 | Grass | 6 | 10% |
 | Route 22 | Grass | 2 | 10% |
 
 ## Level-up moves

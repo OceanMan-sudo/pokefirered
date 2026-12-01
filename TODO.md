@@ -426,12 +426,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - R button in a wild battle, on the FIGHT/BAG menu: asks to throw your last ball with the count; YES throws it (one fewer in the Bag), NO or B goes back to the menu. After throwing a GREAT BALL, R offers GREAT BALL again, also after saving and reloading. Use up that kind: R offers another ball you have. With no balls: "You don't have any POKé BALLS!". In a trainer battle and the Safari Zone R does nothing
 - [x] Pewter Museum PIKACHU request (1 December, tested)
 - [x] Pewter Museum follow-ups (1 December, tested)
-- [ ] Batch of 1 December afternoon:
-  - LILEEP and ANORITH evolve at 28 (debug menu: a level 27 LILEEP, then one level)
-  - PC: MOVE POKéMON is first and starts highlighted; each choice still works, and leaving the boxes returns to the choice you used
-  - RAPID SPIN: SPEED rises by one stage after the hit; it still frees from WRAP/LEECH SEED/SPIKES; no rise against a GHOST type or on a miss. Read its new description in the summary
-  - Pewter City picnicker by the museum, and the museum 2F old man's new speech (check nothing runs off the box)
-  - HOPPIP (Pewter), SKIPLOOM (Vermilion) and JUMPLUFF (Celadon) Berry Houses: left of the lady, bobbing in place facing down (does it look good, or back to standing still?), colours right; talk to each across the counter (cry and a short line). Walk around the room to check the sprite doesn't flicker or swap colours
+- [x] Batch of 1 December afternoon (tested)
+- [ ] Small Pewter follow-ups (1 December): HOPPIP/SKIPLOOM/JUMPLUFF now right of each berry lady, still talkable across the counter; Route 2 grass one level higher (level 6 starter is enough to check); Pewter hiker mentions PARAS
 - [ ] Pokédex buttons (1 December): on any page of a Pokémon's entry (the entry itself, area, BASE STATS, moves, evolution), SELECT plays the cry and the footer reads START EXIT, SELECT CRY (with room before A NEXT DATA); START closes the entry back to the list. Try it from the list and from a category (habitat) page
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box

@@ -879,7 +879,7 @@ script PewterOldLady {
 script PewterHiker {
     lock
     faceplayer
-    msgbox(format("PEWTER CITY is a great place for us HIKERS since we're right at the base of MT. MOON. I heard you can find rare POKéMON like ONIX and CLEFAIRY in there!"))
+    msgbox(format("PEWTER CITY is a great place for us HIKERS since we're right at the base of MT. MOON. I heard you can find POKéMON like PARAS and CLEFAIRY in there!"))
     release
     end
 }

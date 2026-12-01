@@ -1800,7 +1800,7 @@ PewterHiker_Text_0:
 	.string "PEWTER CITY is a great place for us\n"
 	.string "HIKERS since we're right at the\l"
 	.string "base of MT. MOON. I heard you can\l"
-	.string "find rare POKéMON like ONIX and\l"
+	.string "find POKéMON like PARAS and\l"
 	.string "CLEFAIRY in there!$"
 
 PewterBerryHouse_Text_0:
