@@ -21,7 +21,7 @@
 
 ## Evolution
 
-- Lileep → [Cradily](346-cradily.md) (level 40)
+- Lileep → [Cradily](346-cradily.md) (level 28)
 
 ## Where to find it (FireRed)
 

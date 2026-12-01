@@ -1777,6 +1777,18 @@ PewterSuperNerd::
 	end
 
 
+PewterPicnicker::
+# 901 "data/maps/PewterCity/scripts.pory"
+	lock
+# 902 "data/maps/PewterCity/scripts.pory"
+	faceplayer
+# 903 "data/maps/PewterCity/scripts.pory"
+	msgbox PewterPicnicker_Text_0
+# 904 "data/maps/PewterCity/scripts.pory"
+	release
+	end
+
+
 PewterOldLady_Text_0:
 # 874 "data/maps/PewterCity/scripts.pory"
 	.string "The MUSEUM's landscaping has been\n"
@@ -1804,3 +1816,11 @@ PewterSuperNerd_Text_0:
 	.string "pesky little bush, I could take the\l"
 	.string "OLD AMBER and revive it in\l"
 	.string "VERMILION CITY!$"
+
+PewterPicnicker_Text_0:
+# 903 "data/maps/PewterCity/scripts.pory"
+	.string "A lot of people walk right past the\n"
+	.string "PEWTER MUSEUM OF SCIENCE. It\l"
+	.string "might be worth a look, though! I\l"
+	.string "heard there are some new things to\l"
+	.string "see in there.$"

@@ -21,7 +21,7 @@
 
 ## Evolution
 
-- Anorith → [Armaldo](348-armaldo.md) (level 40)
+- Anorith → [Armaldo](348-armaldo.md) (level 28)
 
 ## Where to find it (FireRed)
 

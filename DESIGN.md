@@ -167,6 +167,7 @@ It works in wild battles, including legendary and ghost battles. It does not app
 - **Pokédex:** after the area page, A shows the Pokémon's base stats (six stats with bars coloured by size, the total and its abilities), then its level-up moves (moves learned on evolving first, marked EV), then its whole evolution family with how each stage evolves (unseen Pokémon show as ?????). Works for any Pokémon you've seen. On every page of an entry, SELECT plays the cry and START closes the entry.
 - **L button:** a second registered item. REGISTER in the Bag asks "SELECT or L BUTTON?"; the Bag marks an L item with an "L". DESELECT takes it off either button.
 - **R button:** switches auto run on and off, silently.
+- **PC:** MOVE POKéMON is the first choice in the POKéMON STORAGE SYSTEM menu, above WITHDRAW and DEPOSIT.
 - **Using items from the Bag** (Potions, status heals, Rare Candy, vitamins, PP items and the like): the party screen stays open so you can use another on the same or a different Pokémon. B goes back to the Bag; after the last one it says "That was your last …". TMs, evolution stones and Sacred Ash work as before.
 - **Battle pace:** the pause after each battle message is half as long (32 frames instead of 64 for most). HP and EXP bars and animations are unchanged.
 - **Move menu:** START switches the box beside the moves between type and PP, and power and accuracy.
@@ -262,6 +263,8 @@ No Pokémon needs to be traded. Former trade-item evolutions work by using the i
 | Porygon | Porygon2: trade holding Up Grade | Porygon2: use Up Grade |
 | Omanyte | Omastar: level 40 | Omastar: level 28 |
 | Kabuto | Kabutops: level 40 | Kabutops: level 28 |
+| Lileep | Cradily: level 40 | Cradily: level 28 (like Omanyte and Kabuto) |
+| Anorith | Armaldo: level 40 | Armaldo: level 28 |
 | Dragonair | Dragonite: level 55 | Dragonite: level 50 |
 | Slugma | Magcargo: level 38 | Magcargo: level 33 |
 | Swinub | Piloswine: level 33 | Piloswine: level 30 |
@@ -365,9 +368,10 @@ Multi-hit moves follow modern games:
 - Triple Kick checks accuracy before each kick and stops at the first miss.
 - A multi-hit move that breaks a Substitute carries on into the Pokémon behind it.
 
-### Sky Attack and Double Slap
+### Sky Attack, Double Slap and Rapid Spin
 - **Sky Attack** is a special Flying move that hits in one turn: 140 power, 90 accuracy, 5 PP. It lowers the user's Sp. Atk by two stages, like Overheat.
 - **Double Slap** is a Fairy move. It is still physical and looks the same.
+- **Rapid Spin** also raises the user's Speed by one stage after hitting, as in Generation 8 (not if it misses or the target is immune).
 
 Animations for thirteen of the new moves were fixed or redrawn with Claude (**Tested**).
 

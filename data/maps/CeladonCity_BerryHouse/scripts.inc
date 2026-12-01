@@ -75,6 +75,22 @@ CeladonBerryHouse_Mart::
 # 46 "data/maps/CeladonCity_BerryHouse/scripts.pory"
     end
 
+CeladonBerryHouse_Jumpluff::
+# 51 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	lock
+# 52 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	faceplayer
+# 53 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	playmoncry SPECIES_JUMPLUFF, CRY_MODE_NORMAL
+# 54 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	msgbox CeladonBerryHouse_Jumpluff_Text_0
+# 55 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	waitmoncry
+# 56 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	release
+	end
+
+
 CeladonBerrySister_Text_0:
 # 6 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	.string "Welcome to the CELADON CITY BERRY\n"
@@ -108,3 +124,7 @@ ErikaFan_Text_0:
 	.string "count on her POKéMON holding some\l"
 	.string "of the BERRIES they sell at this\l"
 	.string "store.$"
+
+CeladonBerryHouse_Jumpluff_Text_0:
+# 54 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	.string "JUMPLUFF: Jump-luff!$"

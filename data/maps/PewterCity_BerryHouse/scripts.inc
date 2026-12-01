@@ -69,6 +69,22 @@ PewterBerryHouse_Mart::
 # 40 "data/maps/PewterCity_BerryHouse/scripts.pory"
     .2byte ITEM_NONE
 
+PewterBerryHouse_Hoppip::
+# 45 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	lock
+# 46 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	faceplayer
+# 47 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	playmoncry SPECIES_HOPPIP, CRY_MODE_NORMAL
+# 48 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	msgbox PewterBerryHouse_Hoppip_Text_0
+# 49 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	waitmoncry
+# 50 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	release
+	end
+
+
 StockingUp_Text_0:
 # 5 "data/maps/PewterCity_BerryHouse/scripts.pory"
 	.string "I'm stocking up on PECHA and PERSIM\n"
@@ -92,3 +108,7 @@ PewterBerrySister_Text_0:
 PewterBerrySister_Text_1:
 # 24 "data/maps/PewterCity_BerryHouse/scripts.pory"
 	.string "Please come again!$"
+
+PewterBerryHouse_Hoppip_Text_0:
+# 48 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	.string "HOPPIP: Hoppip!$"

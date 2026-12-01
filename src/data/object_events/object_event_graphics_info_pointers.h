@@ -43,6 +43,9 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CooltrainerM;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CooltrainerF;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cynthia;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Porygon;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hoppip;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Skiploom;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jumpluff;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerFWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMLand;
@@ -309,4 +312,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SS_ANNE]                  = &gObjectEventGraphicsInfo_SSAnne,
     [OBJ_EVENT_GFX_CYNTHIA]                  = &gObjectEventGraphicsInfo_Cynthia,
     [OBJ_EVENT_GFX_PORYGON]                  = &gObjectEventGraphicsInfo_Porygon,
+    [OBJ_EVENT_GFX_HOPPIP]                  = &gObjectEventGraphicsInfo_Hoppip,
+    [OBJ_EVENT_GFX_SKIPLOOM]                = &gObjectEventGraphicsInfo_Skiploom,
+    [OBJ_EVENT_GFX_JUMPLUFF]                = &gObjectEventGraphicsInfo_Jumpluff,
 };

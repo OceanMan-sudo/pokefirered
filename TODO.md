@@ -387,6 +387,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 | New areas, legend areas | Easy for buildings, medium for routes and towns. Waiting on your ideas |
 | Battle Island and secret boss | Waiting on your ideas |
 | Rework the post-game Sevii Islands | Beyond version 1. The owner finds them boring (28 November) |
+| **Steven Stone in the Pewter Museum** | Post-game. **Remind the owner when the post-game work starts** (asked 1 December). He fits beside the HOENN fossil researcher on 1F; he would need a new overworld sprite (copy the Cynthia pattern in CLAUDE.md) |
 | Evolutionary relatives | About 30 extra Pokédex entries should fit without changing the save layout, with one adjustment (read from code, untested). Enough for the 29 Generation 4 relatives plus Sylveon. Toolkit artwork could be adapted, with credit |
 | Day/night | Medium to hard. An in-game clock is simpler than real-world time |
 | Battle Frontier | Hard. Would have to be ported from Emerald |
@@ -424,7 +425,13 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - Buy 10 POKé BALLS at a Mart: an extra line gives a PREMIER BALL; buy 20 GREAT BALLS: 2 PREMIER BALLS; buy 9: none
   - R button in a wild battle, on the FIGHT/BAG menu: asks to throw your last ball with the count; YES throws it (one fewer in the Bag), NO or B goes back to the menu. After throwing a GREAT BALL, R offers GREAT BALL again, also after saving and reloading. Use up that kind: R offers another ball you have. With no balls: "You don't have any POKé BALLS!". In a trainer battle and the Safari Zone R does nothing
 - [x] Pewter Museum PIKACHU request (1 December, tested)
-- [ ] Pewter Museum follow-ups (1 December). 2F: after giving the PIKACHU, the girl turns left to face it; leave and come back and she still faces it. 1F: the scientist below the KABUTOPS fossil faces the display, then talks about coming from HOENN and wanting to see a strong fossil POKéMON. With a KABUTOPS in the party (debug menu species 141): CLAW FOSSIL; with an OMASTAR (139): ROOT FOSSIL; both in the party: one per talk; afterwards his "Have you revived that fossil" line. Revive each at the Vermilion Fossil House (ANORITH / LILEEP)
+- [x] Pewter Museum follow-ups (1 December, tested)
+- [ ] Batch of 1 December afternoon:
+  - LILEEP and ANORITH evolve at 28 (debug menu: a level 27 LILEEP, then one level)
+  - PC: MOVE POKéMON is first and starts highlighted; each choice still works, and leaving the boxes returns to the choice you used
+  - RAPID SPIN: SPEED rises by one stage after the hit; it still frees from WRAP/LEECH SEED/SPIKES; no rise against a GHOST type or on a miss. Read its new description in the summary
+  - Pewter City picnicker by the museum, and the museum 2F old man's new speech (check nothing runs off the box)
+  - HOPPIP (Pewter), SKIPLOOM (Vermilion) and JUMPLUFF (Celadon) Berry Houses: standing left of the lady, facing down, colours right; talk to each across the counter (cry and a short line). Walk around the room to check the sprite doesn't flicker or swap colours
 - [ ] Pokédex buttons (1 December): on any page of a Pokémon's entry (the entry itself, area, BASE STATS, moves, evolution), SELECT plays the cry and the footer reads START EXIT, SELECT CRY (with room before A NEXT DATA); START closes the entry back to the list. Try it from the list and from a category (habitat) page
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box

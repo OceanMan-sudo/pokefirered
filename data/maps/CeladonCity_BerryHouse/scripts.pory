@@ -45,3 +45,14 @@ CeladonBerryHouse_Mart::
     release
     end
     `
+
+# JUMPLUFF beside the berry shop lady
+script CeladonBerryHouse_Jumpluff {
+    lock
+    faceplayer
+    playmoncry(SPECIES_JUMPLUFF, CRY_MODE_NORMAL)
+    msgbox(format("JUMPLUFF: Jump-luff!"))
+    waitmoncry
+    release
+    end
+}

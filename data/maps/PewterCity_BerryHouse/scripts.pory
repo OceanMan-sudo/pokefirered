@@ -39,3 +39,14 @@ PewterBerryHouse_Mart::
     .2byte ITEM_PERSIM_BERRY
     .2byte ITEM_NONE
     `
+
+# HOPPIP beside the berry shop lady
+script PewterBerryHouse_Hoppip {
+    lock
+    faceplayer
+    playmoncry(SPECIES_HOPPIP, CRY_MODE_NORMAL)
+    msgbox(format("HOPPIP: Hoppip!"))
+    waitmoncry
+    release
+    end
+}

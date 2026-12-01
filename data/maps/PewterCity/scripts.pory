@@ -896,3 +896,11 @@ script PewterSuperNerd {
 	release
 	end
 }
+
+script PewterPicnicker {
+    lock
+    faceplayer
+    msgbox(format("A lot of people walk right past the PEWTER MUSEUM OF SCIENCE. It might be worth a look, though! I heard there are some new things to see in there."))
+    release
+    end
+}

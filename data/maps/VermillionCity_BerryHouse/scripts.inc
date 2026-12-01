@@ -85,6 +85,22 @@ VermillionBerryHouse_Mart::
 # 51 "data/maps/VermillionCity_BerryHouse/scripts.pory"
     end
 
+VermillionBerryHouse_Skiploom::
+# 56 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	lock
+# 57 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	faceplayer
+# 58 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	playmoncry SPECIES_SKIPLOOM, CRY_MODE_NORMAL
+# 59 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	msgbox VermillionBerryHouse_Skiploom_Text_0
+# 60 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	waitmoncry
+# 61 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	release
+	end
+
+
 VermillionBerryHouse_LittleGirl_Text_0:
 # 6 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	.string "I gave my POKéMON an IAPAPA BERRY\n"
@@ -111,3 +127,7 @@ VermillionBerrySister_Text_0:
 VermillionBerrySister_Text_1:
 # 35 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	.string "Please come again!$"
+
+VermillionBerryHouse_Skiploom_Text_0:
+# 59 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	.string "SKIPLOOM: Skip-loom!$"

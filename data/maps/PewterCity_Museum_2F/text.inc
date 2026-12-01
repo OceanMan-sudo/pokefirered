@@ -30,8 +30,17 @@ PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding::
     .string "July 20, 1969!\p"
     .string "Humankind first set foot on the\n"
     .string "moon that day.\p"
+    .string "That's right. The moon landing is\n"
+    .string "canon in the POKéMON universe!\p"
+    .string "BUZZ ALDRIN, NEIL ARMSTRONG,\n"
+    .string "MICHAEL COLLINS… All real!\p"
+    .string "You know what that means?\p"
+    .string "That means NIXON was around too,\n"
+    .string "so the Watergate scandal happened!\p"
     .string "I bought a color TV just so I\n"
-    .string "could watch that news.$"
+    .string "could watch that news.\p"
+    .string "Think NIXON had a GRIMER or\n"
+    .string "something?$"
 
 PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth::
     .string "This month, we're running a space\n"

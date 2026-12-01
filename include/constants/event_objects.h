@@ -155,8 +155,11 @@
 #define OBJ_EVENT_GFX_SS_ANNE 151
 #define OBJ_EVENT_GFX_CYNTHIA 152
 #define OBJ_EVENT_GFX_PORYGON 153
+#define OBJ_EVENT_GFX_HOPPIP 154
+#define OBJ_EVENT_GFX_SKIPLOOM 155
+#define OBJ_EVENT_GFX_JUMPLUFF 156
 
-#define NUM_OBJ_EVENT_GFX     154
+#define NUM_OBJ_EVENT_GFX     157
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

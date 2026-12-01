@@ -50,3 +50,14 @@ VermillionBerryHouse_Mart::
     release
     end
     `
+
+# SKIPLOOM beside the berry shop lady
+script VermillionBerryHouse_Skiploom {
+    lock
+    faceplayer
+    playmoncry(SPECIES_SKIPLOOM, CRY_MODE_NORMAL)
+    msgbox(format("SKIPLOOM: Skip-loom!"))
+    waitmoncry
+    release
+    end
+}
