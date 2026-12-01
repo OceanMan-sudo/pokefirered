@@ -26,7 +26,7 @@
 
 ## Suggested and not yet answered
 
-- None right now.
+- Pewter Museum Pikachu request (balding man and daughter, 2F; LIGHT BALL reward, PIKACHU appears beside her): dialogue and plan given 1 December, waiting on the owner's approval. The owner has another museum idea to discuss after.
 
 ## Needs in-game testing
 
