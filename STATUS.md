@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Mt. Moon** (started 1 December): current tables, trainers and items reviewed and suggestions given; waiting for the owner's own Mt. Moon suggestions before changing anything. The owner also asked which trainer battle pictures are free: 85 have no story trainer (Ruby/Sapphire classes, Aqua/Magma, Hoenn leaders and Elite Four, Steven, Wally, Brendan, May, Professor Oak, Red, Leaf), most with a spare leftover trainer entry to reuse |
+| Current focus | **Mt. Moon**: the owner sent wild tables and teams (1 December), including two new Ruin Maniacs (MOONY replaces Youngster JOSH, REMUS replaces Bug Catcher ROBBY). Waiting for the owner to confirm the plan, pick a battle picture and edit the dialogue suggestions before anything changes. 85 battle pictures have no story trainer (list given 1 December) |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 

@@ -394,6 +394,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 | Your own new Pokémon | Needs original art and sounds |
 | More legends | After the 386 |
 | LeafGreen | After FireRed |
+| **Area catch rewards** | Owner's idea (1 December): catching every Pokémon in an area's wild tables earns a reward, like the route rewards for beating every trainer. Design later; not part of the Mt. Moon pass |
 
 ## Already done
 
