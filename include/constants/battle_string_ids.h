@@ -391,8 +391,11 @@
 #define STRINGID_PKMNABILITYRAISEDATTACK    390
 #define STRINGID_PKMNABILITYRAISEDSPATK     391
 #define STRINGID_PKMNENDUREDHITUSING        392
+#define STRINGID_PKMNLOSTHPTOITEM           393
+#define STRINGID_PKMNHURTBYITEM             394
+#define STRINGID_ITEMPREVENTSSTATUSMOVES    395
 
-#define BATTLESTRINGS_COUNT     393
+#define BATTLESTRINGS_COUNT     396
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,

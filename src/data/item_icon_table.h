@@ -56,16 +56,16 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_YELLOW_SHARD]   = {gItemIcon_Shard, gItemIconPalette_YellowShard},
     [ITEM_GREEN_SHARD]    = {gItemIcon_Shard, gItemIconPalette_GreenShard},
     // ????????
-    [ITEM_034]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_035]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_036]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_037]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_038]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_039]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_03A]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_03B]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_03C]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_03D]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
+    [ITEM_LIFE_ORB] = {gItemIcon_SoulDew, gItemIconPalette_SoulDew}, // placeholder icon
+    [ITEM_CHOICE_SPECS] = {gItemIcon_ChoiceBand, gItemIconPalette_ChoiceBand}, // placeholder icon
+    [ITEM_CHOICE_SCARF] = {gItemIcon_ChoiceBand, gItemIconPalette_ChoiceBand}, // placeholder icon
+    [ITEM_FOCUS_SASH] = {gItemIcon_FocusBand, gItemIconPalette_FocusBand}, // placeholder icon
+    [ITEM_EXPERT_BELT] = {gItemIcon_BlackBelt, gItemIconPalette_BlackTypeEnhancingItem}, // placeholder icon
+    [ITEM_MUSCLE_BAND] = {gItemIcon_MachoBrace, gItemIconPalette_MachoBrace}, // placeholder icon
+    [ITEM_WISE_GLASSES] = {gItemIcon_BlackGlasses, gItemIconPalette_BlackTypeEnhancingItem}, // placeholder icon
+    [ITEM_WIDE_LENS] = {gItemIcon_ScopeLens, gItemIconPalette_ScopeLens}, // placeholder icon
+    [ITEM_ROCKY_HELMET] = {gItemIcon_HardStone, gItemIconPalette_HardStone}, // placeholder icon
+    [ITEM_ASSAULT_VEST] = {gItemIcon_SilkScarf, gItemIconPalette_SilkScarf}, // placeholder icon
     [ITEM_03E]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     // Vitamins
     [ITEM_HP_UP]          = {gItemIcon_HPUp, gItemIconPalette_HPUp},

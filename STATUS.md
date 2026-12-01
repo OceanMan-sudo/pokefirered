@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | New held items, first round (Life Orb, Choice Specs, Choice Scarf, Focus Sash, Expert Belt, Muscle Band, Wise Glasses / Wide Lens, Rocky Helmet, Assault Vest): feasibility checked 1 December, waiting on the owner's answers. Then Mt. Moon |
+| Current focus | 10 new held items added (1 December), to test; real icons waiting on the owner. Then Mt. Moon |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 
@@ -22,11 +22,11 @@
 
 ## Waiting on the owner
 
-Nothing right now.
+- Icons for the 10 new held items (downloaded images; Claude can't reach the web from here). Claude fits them to FireRed's 24x24 format and replaces the placeholders in `src/data/item_icon_table.h`.
 
 ## Suggested and not yet answered
 
-- New held items: icons (owner supplies 24x24 PNGs, or Claude uses existing in-game icons as placeholders); "Wise lens" and "Wide glasses" mean WISE GLASSES (special 1.1x) and WIDE LENS (accuracy 1.1x)?; modern effects as standard? Plenty of free item numbers (ITEM_034 and up, about 60), no save change.
+Nothing right now.
 
 ## Needs in-game testing
 
@@ -35,6 +35,7 @@ Nothing right now.
 - Passed 29 November: Lightning Rod, the Route 25 reward, stat round 1 and Noctowl.
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
 - New 30 November: Pewter City grass levels, the Viridian school teacher on break and the playthrough fixes (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
+- New 1 December: the 10 new held items (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 

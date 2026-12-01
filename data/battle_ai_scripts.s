@@ -2468,6 +2468,8 @@ AI_CV_Trick_EffectsToEncourage::
 
 AI_CV_Trick_ChoiceEffects::
 	.byte HOLD_EFFECT_CHOICE_BAND
+	.byte HOLD_EFFECT_CHOICE_SPECS
+	.byte HOLD_EFFECT_CHOICE_SCARF
 	.byte -1
 
 AI_CV_ChangeSelfAbility::

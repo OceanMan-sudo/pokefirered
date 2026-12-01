@@ -1098,6 +1098,8 @@ static void Cmd_accuracycheck(void)
 
         if (holdEffect == HOLD_EFFECT_EVASION_UP)
             calc = (calc * (100 - param)) / 100;
+        if (ItemId_GetHoldEffect(gBattleMons[gBattlerAttacker].item) == HOLD_EFFECT_WIDE_LENS)
+            calc = (calc * 110) / 100;
 
         // final calculation
         if ((Random() % 100 + 1) > calc)
@@ -1361,6 +1363,11 @@ static void Cmd_typecalc(void)
      && (gMoveResultFlags & MOVE_RESULT_NOT_VERY_EFFECTIVE)
      && !(gMoveResultFlags & MOVE_RESULT_NO_EFFECT))
         gBattleMoveDamage *= 2;
+    // Expert Belt: super effective (and not cancelled out by a resisting second type)
+    if (ItemId_GetHoldEffect(gBattleMons[gBattlerAttacker].item) == HOLD_EFFECT_EXPERT_BELT
+     && (gMoveResultFlags & MOVE_RESULT_SUPER_EFFECTIVE)
+     && !(gMoveResultFlags & (MOVE_RESULT_NOT_VERY_EFFECTIVE | MOVE_RESULT_NO_EFFECT)))
+        gBattleMoveDamage = (gBattleMoveDamage * 120) / 100;
     if (gMoveResultFlags & MOVE_RESULT_DOESNT_AFFECT_FOE)
         gProtectStructs[gBattlerAttacker].targetNotAffected = 1;
 
@@ -1642,6 +1649,23 @@ static bool8 TryActivateSturdy(void)
     return TRUE;
 }
 
+static const u8 *GetHangOnBattleScript(void)
+{
+    if (ItemId_GetHoldEffect(gBattleMons[gBattlerTarget].item) == HOLD_EFFECT_FOCUS_SASH)
+        return BattleScript_FocusSashActivates;
+    return BattleScript_FocusBandActivates;
+}
+
+// Focus Band holds on by chance; Focus Sash always holds on when the target is at full HP (then it is used up)
+static bool8 ShouldHoldOnWithItem(u8 holdEffect, u8 param)
+{
+    if (holdEffect == HOLD_EFFECT_FOCUS_BAND && (Random() % 100) < param)
+        return TRUE;
+    if (holdEffect == HOLD_EFFECT_FOCUS_SASH && gBattleMons[gBattlerTarget].hp == gBattleMons[gBattlerTarget].maxHP)
+        return TRUE;
+    return FALSE;
+}
+
 static void Cmd_adjustnormaldamage(void)
 {
     u8 holdEffect, param;
@@ -1661,7 +1685,7 @@ static void Cmd_adjustnormaldamage(void)
 
     gPotentialItemEffectBattler = gBattlerTarget;
 
-    if (!TryActivateSturdy() && holdEffect == HOLD_EFFECT_FOCUS_BAND && (Random() % 100) < param)
+    if (!TryActivateSturdy() && ShouldHoldOnWithItem(holdEffect, param))
     {
         RecordItemEffectBattle(gBattlerTarget, holdEffect);
         gSpecialStatuses[gBattlerTarget].focusBanded = 1;
@@ -1704,7 +1728,7 @@ static void Cmd_adjustnormaldamage2(void)
 
     gPotentialItemEffectBattler = gBattlerTarget;
 
-    if (!TryActivateSturdy() && holdEffect == HOLD_EFFECT_FOCUS_BAND && (Random() % 100) < param)
+    if (!TryActivateSturdy() && ShouldHoldOnWithItem(holdEffect, param))
     {
         RecordItemEffectBattle(gBattlerTarget, holdEffect);
         gSpecialStatuses[gBattlerTarget].focusBanded = 1;
@@ -2041,7 +2065,7 @@ static void Cmd_resultmessage(void)
             gPotentialItemEffectBattler = gBattlerTarget;
             gMoveResultFlags &= ~(MOVE_RESULT_FOE_ENDURED | MOVE_RESULT_FOE_HUNG_ON);
             BattleScriptPushCursor();
-            gBattlescriptCurrInstr = BattleScript_FocusBandActivates;
+            gBattlescriptCurrInstr = GetHangOnBattleScript();
             return;
         default:
             if (gMoveResultFlags & MOVE_RESULT_DOESNT_AFFECT_FOE)
@@ -2070,7 +2094,7 @@ static void Cmd_resultmessage(void)
                 gPotentialItemEffectBattler = gBattlerTarget;
                 gMoveResultFlags &= ~(MOVE_RESULT_FOE_ENDURED | MOVE_RESULT_FOE_HUNG_ON);
                 BattleScriptPushCursor();
-                gBattlescriptCurrInstr = BattleScript_FocusBandActivates;
+                gBattlescriptCurrInstr = GetHangOnBattleScript();
                 return;
             }
             else if (gMoveResultFlags & MOVE_RESULT_FAILED)
@@ -4248,7 +4272,7 @@ static void Cmd_moveend(void)
             break;
         case MOVEEND_CHOICE_MOVE: // update choice band move
             if (gHitMarker & HITMARKER_OBEYS
-             && holdEffectAtk == HOLD_EFFECT_CHOICE_BAND
+             && IS_CHOICE_HOLD_EFFECT(holdEffectAtk)
              && gChosenMove != MOVE_STRUGGLE
              && (*choicedMoveAtk == MOVE_NONE || *choicedMoveAtk == MOVE_UNAVAILABLE))
             {
@@ -5716,7 +5740,7 @@ static void Cmd_adjustsetdamage(void)
 
     gPotentialItemEffectBattler = gBattlerTarget;
 
-    if (!TryActivateSturdy() && holdEffect == HOLD_EFFECT_FOCUS_BAND && (Random() % 100) < param)
+    if (!TryActivateSturdy() && ShouldHoldOnWithItem(holdEffect, param))
     {
         RecordItemEffectBattle(gBattlerTarget, holdEffect);
         gSpecialStatuses[gBattlerTarget].focusBanded = 1;
@@ -7281,9 +7305,9 @@ static void Cmd_tryKO(void)
 
     gPotentialItemEffectBattler = gBattlerTarget;
 
-    if (holdEffect == HOLD_EFFECT_FOCUS_BAND && (Random() % 100) < param)
+    if (ShouldHoldOnWithItem(holdEffect, param))
     {
-        RecordItemEffectBattle(gBattlerTarget, HOLD_EFFECT_FOCUS_BAND);
+        RecordItemEffectBattle(gBattlerTarget, holdEffect);
         gSpecialStatuses[gBattlerTarget].focusBanded = 1;
     }
 

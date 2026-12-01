@@ -387,6 +387,25 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
 
 ## Items and shops
 
+### New held items (1 December 2026)
+
+Item numbers 52–61 (the original game's unused slots `ITEM_034`–`ITEM_03D`), all in the Items pocket. Icons are placeholders borrowed from similar items until the owner supplies real ones.
+
+| Item | Price | Effect |
+|---|---|---|
+| LIFE ORB | 2000 | Moves have 1.3x power; the holder loses 1/10 of its max HP after each hit that does damage |
+| CHOICE SPECS | 2000 | 1.5x Sp. Atk; locked into the first move used (same rules as CHOICE BAND) |
+| CHOICE SCARF | 2000 | 1.5x Speed; locked into the first move used |
+| FOCUS SASH | 2000 | At full HP, survives any hit (one-hit KO moves too) with 1 HP; then used up |
+| EXPERT BELT | 1000 | Super-effective hits do 1.2x damage |
+| MUSCLE BAND | 1000 | Physical moves have 1.1x power |
+| WISE GLASSES | 1000 | Special moves have 1.1x power |
+| WIDE LENS | 1000 | The holder's moves are 1.1x as accurate |
+| ROCKY HELMET | 1000 | An attacker that makes contact loses 1/6 of its max HP |
+| ASSAULT VEST | 2000 | 1.5x Sp. Def; the holder can't choose status moves |
+
+Where they are given out is decided area by area in the Kanto pass.
+
 No new items were created. These sources were added or changed:
 
 | Where | Sells |
