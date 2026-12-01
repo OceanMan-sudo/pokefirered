@@ -146,7 +146,7 @@ static EWRAM_DATA u8 sInfoPage = 0;
 static void DexScreen_DestroyInfoPage(void);
 void DexScreen_CreateCategoryPageSpeciesList(u8 category, u8 pageNum);
 static u8 DexScreen_PageNumberToRenderablePages(u16 page);
-void DexScreen_InputHandler_StartToCry(void);
+void DexScreen_InputHandler_SelectToCry(void);
 void DexScreen_PrintStringWithAlignment(const u8 *str, s32 mode);
 static void MoveCursorFunc_DexModeSelect(s32 itemIndex, bool8 onInit, struct ListMenu *list);
 static void ItemPrintFunc_DexModeSelect(u8 windowId, u32 itemId, u8 y);
@@ -1783,9 +1783,14 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
         {
             sPokedexScreenData->state = 18;
         }
+        else if (JOY_NEW(START_BUTTON))
+        {
+            // START: close the entry and go back to the list
+            sPokedexScreenData->state = 18;
+        }
         else
         {
-            DexScreen_InputHandler_StartToCry();
+            DexScreen_InputHandler_SelectToCry();
         }
         break;
     case 18:
@@ -1856,9 +1861,20 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
             CopyBgTilemapBufferToVram(0);
             sPokedexScreenData->state = 24;
         }
+        else if (JOY_NEW(START_BUTTON))
+        {
+            // START: close the entry and go back to the list
+            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+            CopyBgTilemapBufferToVram(2);
+            CopyBgTilemapBufferToVram(1);
+            CopyBgTilemapBufferToVram(0);
+            sPokedexScreenData->state = 26;
+        }
         else
         {
-            DexScreen_InputHandler_StartToCry();
+            DexScreen_InputHandler_SelectToCry();
         }
         break;
     case 24:
@@ -1929,9 +1945,20 @@ static void Task_DexScreen_CategorySubmenu(u8 taskId)
             CopyBgTilemapBufferToVram(0);
             sPokedexScreenData->state = sInfoPage == 0 ? 50 : 45;
         }
+        else if (JOY_NEW(START_BUTTON))
+        {
+            // START: close the entry and go back to the list
+            FillBgTilemapBufferRect_Palette0(2, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(1, 0x000, 0, 2, 30, 16);
+            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+            CopyBgTilemapBufferToVram(2);
+            CopyBgTilemapBufferToVram(1);
+            CopyBgTilemapBufferToVram(0);
+            sPokedexScreenData->state = 49;
+        }
         else
         {
-            DexScreen_InputHandler_StartToCry();
+            DexScreen_InputHandler_SelectToCry();
         }
         break;
     case 44:
@@ -2058,9 +2085,16 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
             BeginNormalPaletteFade(~0x8000, 0, 0, 16, RGB_WHITEALPHA);
             sPokedexScreenData->state = 6;
         }
+        else if (JOY_NEW(START_BUTTON))
+        {
+            // START: close the entry and go back to the list
+            RemoveDexPageWindows();
+            BeginNormalPaletteFade(~0x8000, 0, 0, 16, RGB_WHITEALPHA);
+            sPokedexScreenData->state = 1;
+        }
         else
         {
-            DexScreen_InputHandler_StartToCry();
+            DexScreen_InputHandler_SelectToCry();
         }
         break;
     case 6:
@@ -2102,9 +2136,17 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
             CopyBgTilemapBufferToVram(0);
             sPokedexScreenData->state = 10;
         }
+        else if (JOY_NEW(START_BUTTON))
+        {
+            // START: close the entry and go back to the list
+            BeginNormalPaletteFade(~0x8000, 0, 0, 16, RGB_WHITEALPHA);
+            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+            CopyBgTilemapBufferToVram(0);
+            sPokedexScreenData->state = 12;
+        }
         else
         {
-            DexScreen_InputHandler_StartToCry();
+            DexScreen_InputHandler_SelectToCry();
         }
         break;
     case 10:
@@ -2174,9 +2216,17 @@ static void Task_DexScreen_ShowMonPage(u8 taskId)
             CopyBgTilemapBufferToVram(0);
             sPokedexScreenData->state = sInfoPage == 0 ? 40 : 35;
         }
+        else if (JOY_NEW(START_BUTTON))
+        {
+            // START: close the entry and go back to the list
+            BeginNormalPaletteFade(~0x8000, 0, 0, 16, RGB_WHITEALPHA);
+            FillBgTilemapBufferRect_Palette0(0, 0x000, 0, 2, 30, 16);
+            CopyBgTilemapBufferToVram(0);
+            sPokedexScreenData->state = 39;
+        }
         else
         {
-            DexScreen_InputHandler_StartToCry();
+            DexScreen_InputHandler_SelectToCry();
         }
         break;
     case 34:
@@ -3470,9 +3520,9 @@ static u8 DexScreen_PageNumberToRenderablePages(u16 page)
     return count + 1;
 }
 
-void DexScreen_InputHandler_StartToCry(void)
+void DexScreen_InputHandler_SelectToCry(void)
 {
-    if (JOY_NEW(START_BUTTON))
+    if (JOY_NEW(SELECT_BUTTON))
         PlayCry_NormalNoDucking(sPokedexScreenData->dexSpecies, 0, CRY_VOLUME_RS, CRY_PRIORITY_NORMAL);
 }
 
