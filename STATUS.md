@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Owner playthrough to Mt. Moon (30 November): 8 fixes done, to test. Next: Mt. Moon |
+| Current focus | New held items, first round (Life Orb, Choice Specs, Choice Scarf, Focus Sash, Expert Belt, Muscle Band, Wise Glasses / Wide Lens, Rocky Helmet, Assault Vest): feasibility checked 1 December, waiting on the owner's answers. Then Mt. Moon |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 
@@ -26,7 +26,7 @@ Nothing right now.
 
 ## Suggested and not yet answered
 
-Nothing right now.
+- New held items: icons (owner supplies 24x24 PNGs, or Claude uses existing in-game icons as placeholders); "Wise lens" and "Wide glasses" mean WISE GLASSES (special 1.1x) and WIDE LENS (accuracy 1.1x)?; modern effects as standard? Plenty of free item numbers (ITEM_034 and up, about 60), no save change.
 
 ## Needs in-game testing
 
