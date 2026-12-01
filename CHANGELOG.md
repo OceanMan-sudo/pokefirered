@@ -153,11 +153,12 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | ASSAULT VEST icon: the owner's own image, shrunk from 160x160 to 24x24 (15 colours). FOCUS SASH still uses Focus Band's icon | Tested |
 | FOCUS SASH icon: cell 386 of the owner's Gen IV sheet, so all 10 new held items now have real icons | Tested |
 | EV-lowering berries: POMEG (HP), KELPSY (ATTACK), QUALOT (DEFENSE), HONDEW (SP. ATK), GREPA (SP. DEF), TAMATO (SPEED) now lower that EV by 10 (not below 0) and raise friendship (+10/+5/+2), used from the BERRY POUCH like ORAN; message says the stat was lowered. Not sold anywhere yet (to be placed at Celadon) | Not yet tested |
-| EV-lowering berry descriptions shortened to two lines (the BERRY POUCH shows only two): "Makes a POKéMON friendlier but / lowers its DEFENSE EVs." | Not yet tested |
+| EV-lowering berry descriptions shortened to two lines and no longer mention EVs: "Makes a POKéMON friendlier but / lowers its DEFENSE." | Not yet tested |
 | Shops: one free PREMIER BALL for every 10 balls of any kind bought at once (20 gives 2). Uses the original game's unused Japanese line `gText_ThrowInPremierBall`, now in English | Not yet tested |
 | QUICK BALL (item 62): 5x catch rate on the first turn, normal after; 1000. Stored as ball number 13 in the caught Pokémon's data (`POKEBALL_STORED_QUICK`). Placeholder Bag icon and battle sprite (both Poké Ball's) until the owner finds real ones. Not sold anywhere yet | Not yet tested |
 | QUICK BALL art: Bag icon from cell 390 of the owner's Gen IV item sheet; battle throw sprite (closed and open frames) shrunk automatically from 24 to 16 pixels from the owner's ball sheet (Quick Ball column, rows 0 and 10) | Not yet tested |
 | QUICK BALL throw sprite shrunk to the same size and position as the other balls (12x12 closed, 12x13 open, inside the 16x16 frame); it was filling the whole frame | Not yet tested |
+| QUICK BALL closed picture (summary screen and throw) now uses row 9 of the owner's ball sheet, which is seen slightly from above like FireRed's other balls; it was the straight-on row 0 | Not yet tested |
 ree BERRY HOUSES (Pewter, Vermilion, Celadon): the door mat now has the row beneath it that other buildings have (Pewter and Vermilion are one row taller), so it no longer looks cut off | Tested |
 | Celadon BERRY HOUSE: the ENIGMA fan now says the ENIGMA BERRIES are sold out | Tested |
 | Developer's Office inside: an office with desks and computers (Celadon Condominiums tiles), where five staff talk about the Fairy type and new type chart, the Repel prompt and reusing items, the Physical/Special split, Sunflora's change, the many smaller adjustments, and enjoying the journey | Not yet tested |
