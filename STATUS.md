@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- An icon for FOCUS SASH (not on the Gen IV sheet). Also confirm CHOICE SCARF (sheet cell 306, blue scarf) and CHOICE SPECS (cell 310, gold glasses), which were matched by eye.
+- Confirm CHOICE SCARF (sheet cell 306, blue scarf) and CHOICE SPECS (cell 310, gold glasses), which were matched by eye.
 
 ## Suggested and not yet answered
 
