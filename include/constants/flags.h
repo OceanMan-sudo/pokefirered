@@ -202,8 +202,8 @@
 #define FLAG_0x0B8               0x0B8
 #define FLAG_GOT_NUZLOCKE_LOCKE   0x0B9 // Viridian House of Nuzlocke: LOCKE the NUZLEAF
 #define FLAG_GOT_SCHOOL_PRIZE     0x0BA // Viridian Trainer school teacher's prize
-#define FLAG_0x0BB               0x0BB
-#define FLAG_0x0BC               0x0BC
+#define FLAG_GOT_MUSEUM_CLAW_FOSSIL 0x0BB // Pewter Museum 1F: Hoenn scientist, for showing a KABUTOPS
+#define FLAG_GOT_MUSEUM_ROOT_FOSSIL 0x0BC // Pewter Museum 1F: Hoenn scientist, for showing an OMASTAR
 #define FLAG_0x0BD               0x0BD
 #define FLAG_0x0BE               0x0BE
 #define FLAG_0x0BF               0x0BF

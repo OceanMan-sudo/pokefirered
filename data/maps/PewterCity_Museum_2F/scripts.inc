@@ -1,3 +1,4 @@
+.equ LOCALID_MUSEUM_GIRL, 4
 .equ LOCALID_MUSEUM_PIKACHU, 6
 
 PewterCity_Museum_2F_MapScripts::
@@ -16,6 +17,7 @@ PewterCity_Museum_2F_EventScript_HidePikachu::
 
 PewterCity_Museum_2F_EventScript_ShowPikachu::
 	clearflag FLAG_HIDE_MUSEUM_PIKACHU
+	setobjectmovementtype LOCALID_MUSEUM_GIRL, MOVEMENT_TYPE_FACE_LEFT @ looking at her PIKACHU
 	return
 
 PewterCity_Museum_2F_EventScript_Man::
@@ -103,6 +105,9 @@ PewterCity_Museum_2F_EventScript_HandOver::
 	msgbox PewterCity_Museum_2F_Text_LookSweetie
 	clearflag FLAG_HIDE_MUSEUM_PIKACHU
 	addobject LOCALID_MUSEUM_PIKACHU
+	applymovement LOCALID_MUSEUM_GIRL, PewterCity_Museum_2F_Movement_GirlFaceLeft
+	waitmovement 0
+	setobjectmovementtype LOCALID_MUSEUM_GIRL, MOVEMENT_TYPE_FACE_LEFT
 	playmoncry SPECIES_PIKACHU, CRY_MODE_NORMAL
 	waitmoncry
 	msgbox PewterCity_Museum_2F_Text_TakeThisLightBall
@@ -147,3 +152,7 @@ PewterCity_Museum_2F_EventScript_SpaceShuttle::
 PewterCity_Museum_2F_EventScript_MoonStone::
 	msgbox PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon, MSGBOX_SIGN
 	end
+
+PewterCity_Museum_2F_Movement_GirlFaceLeft:
+	face_left
+	step_end

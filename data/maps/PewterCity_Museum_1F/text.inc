@@ -85,3 +85,60 @@ PewterCity_Museum_1F_Text_KabutopsFossil::
     .string "KABUTOPS Fossil\n"
     .string "A primitive and rare POKéMON.$"
 
+@ Hoenn fossil researcher
+PewterCity_Museum_1F_Text_HoennScientistIntro::
+    .string "Oh, hello there! I'm a researcher\n"
+    .string "visiting from the HOENN region.\p"
+    .string "Back home, I study the fossils\n"
+    .string "buried in HOENN's deserts.\p"
+    .string "I came all this way to learn about\n"
+    .string "the fossils of KANTO.\p"
+    .string "If only I could meet someone who\n"
+    .string "loves fossils as much as I do…\p"
+    .string "Someone who'd take the time to\n"
+    .string "raise a revived POKéMON and make\l"
+    .string "it truly strong.\p"
+    .string "Oh, how I'd love to see an ancient\n"
+    .string "POKéMON at the height of its power!$"
+
+PewterCity_Museum_1F_Text_IsThatKabutops::
+    .string "Wait… Is that a KABUTOPS?!\p"
+    .string "Look at those scythes!\n"
+    .string "You've raised it beautifully!\p"
+    .string "I knew there had to be a trainer\n"
+    .string "who loves fossils as much as I do!\p"
+    .string "Please, take this. I dug it up back\n"
+    .string "home in HOENN.$"
+
+PewterCity_Museum_1F_Text_ClawFossilExplained::
+    .string "The POKéMON in that CLAW FOSSIL\n"
+    .string "was a fierce hunter, just like\l"
+    .string "KABUTOPS.\p"
+    .string "I hear someone in VERMILION CITY\n"
+    .string "can bring fossils back to life.$"
+
+PewterCity_Museum_1F_Text_IsThatOmastar::
+    .string "Wait… Is that an OMASTAR?!\p"
+    .string "What a magnificent shell!\n"
+    .string "You've raised it beautifully!\p"
+    .string "I knew there had to be a trainer\n"
+    .string "who loves fossils as much as I do!\p"
+    .string "Please, take this. I dug it up back\n"
+    .string "home in HOENN.$"
+
+PewterCity_Museum_1F_Text_RootFossilExplained::
+    .string "The POKéMON in that ROOT FOSSIL\n"
+    .string "clung to rocks on the ancient\l"
+    .string "seafloor, like OMASTAR's prey.\p"
+    .string "I hear someone in VERMILION CITY\n"
+    .string "can bring fossils back to life.$"
+
+PewterCity_Museum_1F_Text_HoennScientistNoRoom::
+    .string "Oh, but your BAG is full!\n"
+    .string "Come back when you have room.$"
+
+PewterCity_Museum_1F_Text_HoennScientistAfter::
+    .string "Have you revived that fossil from\n"
+    .string "HOENN yet?\p"
+    .string "Raise it well. I'd love to see it\n"
+    .string "at the height of its power, too!$"

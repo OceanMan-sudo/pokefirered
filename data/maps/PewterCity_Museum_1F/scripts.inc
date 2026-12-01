@@ -190,3 +190,54 @@ PewterCity_Museum_1F_EventScript_KabutopsFossil::
 	special CloseMuseumFossilPic
 	releaseall
 	end
+
+@ Hoenn fossil researcher: show him a KABUTOPS for the CLAW FOSSIL, an OMASTAR for the ROOT FOSSIL.
+@ Each once (FLAG_GOT_MUSEUM_CLAW_FOSSIL, FLAG_GOT_MUSEUM_ROOT_FOSSIL). The Pokémon only has to be in the party.
+PewterCity_Museum_1F_EventScript_HoennScientist::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_MUSEUM_CLAW_FOSSIL, PewterCity_Museum_1F_EventScript_HoennScientistCheckOmastar
+	setvar VAR_0x8005, SPECIES_KABUTOPS
+	specialvar VAR_RESULT, PartyHasSpecies
+	goto_if_eq VAR_RESULT, TRUE, PewterCity_Museum_1F_EventScript_HoennScientistKabutops
+PewterCity_Museum_1F_EventScript_HoennScientistCheckOmastar::
+	goto_if_set FLAG_GOT_MUSEUM_ROOT_FOSSIL, PewterCity_Museum_1F_EventScript_HoennScientistNoNews
+	setvar VAR_0x8005, SPECIES_OMASTAR
+	specialvar VAR_RESULT, PartyHasSpecies
+	goto_if_eq VAR_RESULT, TRUE, PewterCity_Museum_1F_EventScript_HoennScientistOmastar
+PewterCity_Museum_1F_EventScript_HoennScientistNoNews::
+	goto_if_set FLAG_GOT_MUSEUM_CLAW_FOSSIL, PewterCity_Museum_1F_EventScript_HoennScientistAfter
+	goto_if_set FLAG_GOT_MUSEUM_ROOT_FOSSIL, PewterCity_Museum_1F_EventScript_HoennScientistAfter
+	msgbox PewterCity_Museum_1F_Text_HoennScientistIntro
+	release
+	end
+
+PewterCity_Museum_1F_EventScript_HoennScientistAfter::
+	msgbox PewterCity_Museum_1F_Text_HoennScientistAfter
+	release
+	end
+
+PewterCity_Museum_1F_EventScript_HoennScientistKabutops::
+	msgbox PewterCity_Museum_1F_Text_IsThatKabutops
+	checkitemspace ITEM_CLAW_FOSSIL
+	goto_if_eq VAR_RESULT, FALSE, PewterCity_Museum_1F_EventScript_HoennScientistNoRoom
+	giveitem ITEM_CLAW_FOSSIL
+	setflag FLAG_GOT_MUSEUM_CLAW_FOSSIL
+	msgbox PewterCity_Museum_1F_Text_ClawFossilExplained
+	release
+	end
+
+PewterCity_Museum_1F_EventScript_HoennScientistOmastar::
+	msgbox PewterCity_Museum_1F_Text_IsThatOmastar
+	checkitemspace ITEM_ROOT_FOSSIL
+	goto_if_eq VAR_RESULT, FALSE, PewterCity_Museum_1F_EventScript_HoennScientistNoRoom
+	giveitem ITEM_ROOT_FOSSIL
+	setflag FLAG_GOT_MUSEUM_ROOT_FOSSIL
+	msgbox PewterCity_Museum_1F_Text_RootFossilExplained
+	release
+	end
+
+PewterCity_Museum_1F_EventScript_HoennScientistNoRoom::
+	msgbox PewterCity_Museum_1F_Text_HoennScientistNoRoom
+	release
+	end

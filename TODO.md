@@ -423,11 +423,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - Each EV berry, used from the BERRY POUCH on a Pokémon with EVs in that stat, says the stat was lowered; the IV/EV view shows 10 fewer; on a Pokémon with 0 EVs there it says it won't have an effect
   - Buy 10 POKé BALLS at a Mart: an extra line gives a PREMIER BALL; buy 20 GREAT BALLS: 2 PREMIER BALLS; buy 9: none
   - R button in a wild battle, on the FIGHT/BAG menu: asks to throw your last ball with the count; YES throws it (one fewer in the Bag), NO or B goes back to the menu. After throwing a GREAT BALL, R offers GREAT BALL again, also after saving and reloading. Use up that kind: R offers another ball you have. With no balls: "You don't have any POKé BALLS!". In a trainer battle and the Safari Zone R does nothing
-- [ ] Pewter Museum PIKACHU request (1 December). Suggested team: what you'd have after Brock, e.g. a level 14 starter and a level 10 SUNKERN, plus a PIKACHU caught in VIRIDIAN FOREST (5%; or the debug menu, species 25). On 2F:
-  - Talk to the girl (old line), then her dad: old line, then he asks. Say NO: he says he'll be here; talk again and he asks again
-  - Say YES with no PIKACHU: "Come back when you've caught one"; talking again: "Any luck finding a PIKACHU?"
-  - With a PIKACHU: he asks to give it. Pick a different Pokémon: "That's not a PIKACHU". With only a PIKACHU in the party: "your only POKéMON". With a PIKACHU holding an item (e.g. an ORAN BERRY): the item goes back to the Bag with a message
-  - Give it: PIKACHU appears left of the girl with its cry, you get the LIGHT BALL. Afterwards new lines for dad, girl and PIKACHU (cry); leave and come back: PIKACHU is still there. On a save from before this change, PIKACHU must not show up early
+- [x] Pewter Museum PIKACHU request (1 December, tested)
+- [ ] Pewter Museum follow-ups (1 December). 2F: after giving the PIKACHU, the girl turns left to face it; leave and come back and she still faces it. 1F: the scientist below the KABUTOPS fossil faces the display, then talks about coming from HOENN and wanting to see a strong fossil POKéMON. With a KABUTOPS in the party (debug menu species 141): CLAW FOSSIL; with an OMASTAR (139): ROOT FOSSIL; both in the party: one per talk; afterwards his "Have you revived that fossil" line. Revive each at the Vermilion Fossil House (ANORITH / LILEEP)
 - [ ] Pokédex buttons (1 December): on any page of a Pokémon's entry (the entry itself, area, BASE STATS, moves, evolution), SELECT plays the cry and the footer reads START EXIT, SELECT CRY (with room before A NEXT DATA); START closes the entry back to the list. Try it from the list and from a category (habitat) page
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box
@@ -610,7 +607,7 @@ A code check found no way to get these 88 Pokémon (wild, gifts, set encounters,
 - **Generation 3:** Treecko, Grovyle, Sceptile, Torchic, Combusken, Blaziken, Mudkip, Marshtomp, Swampert, Nincada, Ninjask, Shedinja, Surskit, Masquerain, Wailmer, Wailord, Kecleon, Baltoy, Claydol, Nosepass, Sableye, Barboach, Whiscash, Luvdisc, Feebas, Milotic, Carvanha, Sharpedo, Spheal, Sealeo, Walrein, Cacnea, Cacturne, Snorunt, Glalie, Lunatone, Solrock, Mawile, Swablu, Altaria, Tropius, Whismur, Loudred, Exploud, Clamperl, Huntail, Gorebyss, Absol, Seviper, Zangoose, Relicanth, Lileep, Cradily, Anorith, Armaldo, Beldum, Metang, Metagross, Regirock, Regice, Registeel, Kyogre, Groudon, Rayquaza, Latias, Latios, Jirachi, Deoxys
 
 Also note:
-- Mantine appears only in the unreachable Seafoam Resort. Lugia, Ho-Oh and Deoxys need event tickets nothing gives. The Root and Claw Fossils have no source.
+- Mantine appears only in the unreachable Seafoam Resort. Lugia, Ho-Oh and Deoxys need event tickets nothing gives.
 - Only one of Raikou, Entei and Suicune appears per save, and some others are one-time choices (starters, fossils), so a single save needs another source for the rest.
 - Some of today's sources may be removed during clean-up. With the Pallet Town grass battles gone, the Bulbasaur line comes only from the starter choice.
 

@@ -446,7 +446,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Choice Band | Cinnabar Battle House (faulty, see BUG-03) |
 
 ### Fossils
-The Vermilion Fossil House revives Helix, Dome and Old Amber (and Root and Claw, which cannot currently be obtained) instantly, at level 20.
+The Vermilion Fossil House revives Helix, Dome, Old Amber, Root and Claw instantly, at level 20. The Root and Claw Fossils come from a HOENN researcher in the Pewter Museum (1F, by the KABUTOPS fossil): show him an OMASTAR for the Root Fossil or a KABUTOPS for the Claw Fossil.
 
 Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon Scale, Goldeen and Lapras a Mystic Water, Sentret an Oran Berry. Nidoqueen can now breed.
 
