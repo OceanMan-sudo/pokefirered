@@ -56,15 +56,15 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_YELLOW_SHARD]   = {gItemIcon_Shard, gItemIconPalette_YellowShard},
     [ITEM_GREEN_SHARD]    = {gItemIcon_Shard, gItemIconPalette_GreenShard},
     // ????????
-    [ITEM_LIFE_ORB] = {gItemIcon_SoulDew, gItemIconPalette_SoulDew}, // placeholder icon
-    [ITEM_CHOICE_SPECS] = {gItemIcon_ChoiceBand, gItemIconPalette_ChoiceBand}, // placeholder icon
-    [ITEM_CHOICE_SCARF] = {gItemIcon_ChoiceBand, gItemIconPalette_ChoiceBand}, // placeholder icon
+    [ITEM_LIFE_ORB] = {gItemIcon_LifeOrb, gItemIconPalette_LifeOrb},
+    [ITEM_CHOICE_SPECS] = {gItemIcon_ChoiceSpecs, gItemIconPalette_ChoiceSpecs},
+    [ITEM_CHOICE_SCARF] = {gItemIcon_ChoiceScarf, gItemIconPalette_ChoiceScarf},
     [ITEM_FOCUS_SASH] = {gItemIcon_FocusBand, gItemIconPalette_FocusBand}, // placeholder icon
-    [ITEM_EXPERT_BELT] = {gItemIcon_BlackBelt, gItemIconPalette_BlackTypeEnhancingItem}, // placeholder icon
-    [ITEM_MUSCLE_BAND] = {gItemIcon_MachoBrace, gItemIconPalette_MachoBrace}, // placeholder icon
-    [ITEM_WISE_GLASSES] = {gItemIcon_BlackGlasses, gItemIconPalette_BlackTypeEnhancingItem}, // placeholder icon
-    [ITEM_WIDE_LENS] = {gItemIcon_ScopeLens, gItemIconPalette_ScopeLens}, // placeholder icon
-    [ITEM_ROCKY_HELMET] = {gItemIcon_HardStone, gItemIconPalette_HardStone}, // placeholder icon
+    [ITEM_EXPERT_BELT] = {gItemIcon_ExpertBelt, gItemIconPalette_ExpertBelt},
+    [ITEM_MUSCLE_BAND] = {gItemIcon_MuscleBand, gItemIconPalette_MuscleBand},
+    [ITEM_WISE_GLASSES] = {gItemIcon_WiseGlasses, gItemIconPalette_WiseGlasses},
+    [ITEM_WIDE_LENS] = {gItemIcon_WideLens, gItemIconPalette_WideLens},
+    [ITEM_ROCKY_HELMET] = {gItemIcon_RockyHelmet, gItemIconPalette_RockyHelmet},
     [ITEM_ASSAULT_VEST] = {gItemIcon_SilkScarf, gItemIconPalette_SilkScarf}, // placeholder icon
     [ITEM_03E]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     // Vitamins

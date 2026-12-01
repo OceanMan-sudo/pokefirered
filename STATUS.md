@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- Icons for the 10 new held items (downloaded images; Claude can't reach the web from here). Claude fits them to FireRed's 24x24 format and replaces the placeholders in `src/data/item_icon_table.h`.
+- Icons for FOCUS SASH and ASSAULT VEST (neither is on the Gen IV sheet; Assault Vest is from a later generation). Also confirm CHOICE SCARF (sheet cell 306, blue scarf) and CHOICE SPECS (cell 310, gold glasses), which were matched by eye.
 
 ## Suggested and not yet answered
 
