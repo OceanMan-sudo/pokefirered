@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Pewter City and its museum are done. **Next: Mt. Moon**, in a new chat |
+| Current focus | **Mt. Moon** (started 1 December): current tables, trainers and items reviewed and suggestions given; waiting for the owner's own Mt. Moon suggestions before changing anything. The owner also asked which trainer battle pictures are free: 85 have no story trainer (Ruby/Sapphire classes, Aqua/Magma, Hoenn leaders and Elite Four, Steven, Wally, Brendan, May, Professor Oak, Red, Leaf), most with a spare leftover trainer entry to reuse |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Viridian Forest teams, wild levels and reward (tested 30 November) |
 
