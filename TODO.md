@@ -266,6 +266,12 @@ For each area:
 
 **Rival overhaul (owner, 30 November):** rework every rival fight together in one pass later, not area by area.
 
+**Battle items to phase out (owner, 1 December):** X ATTACK, X DEFEND, X SPEED, X SPECIAL, X ACCURACY, DIRE HIT and GUARD SPEC. are useless now (no Bag in trainer battles), so swap them out as each area comes up and flag any new ones found. Found so far:
+- Sold: Celadon Dept. Store 5F (all seven)
+- Item balls: S.S. Anne 2F room 4 (X ATTACK), Route 11 (X DEFEND), Pokémon Tower 6F (X ACCURACY), Rocket Hideout B2F (X SPEED), Silph Co. 6F (X SPECIAL), Victory Road 2F (GUARD SPEC.), Mt. Ember outside (DIRE HIT)
+- Mentioned in text: Celadon City (X ACCURACY, DIRE HIT, GUARD SPEC. tips), Lavender Mart, Fuchsia Mart, Cinnabar Mart customers
+- No trainer or hidden item uses them
+
 #### Part 2: to Misty
 
 | Area | Now | Clean-up | Encounters | Teams |
