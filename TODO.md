@@ -423,7 +423,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - Each EV berry, used from the BERRY POUCH on a Pokémon with EVs in that stat, says the stat was lowered; the IV/EV view shows 10 fewer; on a Pokémon with 0 EVs there it says it won't have an effect
   - Buy 10 POKé BALLS at a Mart: an extra line gives a PREMIER BALL; buy 20 GREAT BALLS: 2 PREMIER BALLS; buy 9: none
   - R button in a wild battle, on the FIGHT/BAG menu: asks to throw your last ball with the count; YES throws it (one fewer in the Bag), NO or B goes back to the menu. After throwing a GREAT BALL, R offers GREAT BALL again, also after saving and reloading. Use up that kind: R offers another ball you have. With no balls: "You don't have any POKé BALLS!". In a trainer battle and the Safari Zone R does nothing
-- [ ] Pokédex buttons (1 December): on any page of a Pokémon's entry (the entry itself, area, BASE STATS, moves, evolution), SELECT plays the cry and the footer reads SELECT CRY; START closes the entry back to the list. Try it from the list and from a category (habitat) page
+- [ ] Pokédex buttons (1 December): on any page of a Pokémon's entry (the entry itself, area, BASE STATS, moves, evolution), SELECT plays the cry and the footer reads START EXIT, SELECT CRY (with room before A NEXT DATA); START closes the entry back to the list. Try it from the list and from a category (habitat) page
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box
   - BULBASAUR learns SWEET SCENT at 3, VINE WHIP at 6, LEECH SEED at 9, POISON POWDER and SLEEP POWDER at 12; the rival's level 5 BULBASAUR has no LEECH SEED; IVYSAUR learns SLUDGE at 22
