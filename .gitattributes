@@ -16,6 +16,7 @@ Makefile text eol=lf
 .gitattributes text eol=lf
 *.yml text eol=lf
 *.py text eol=lf
+*.md text eol=lf
 
 *.png binary
 *.bin binary
