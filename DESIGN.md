@@ -406,7 +406,7 @@ Item numbers 52–61 (the original game's unused slots `ITEM_034`–`ITEM_03D`),
 
 Where they are given out is decided area by area in the Kanto pass.
 
-No new items were created. These sources were added or changed:
+Apart from the new held items above, no items were created. These sources were added or changed:
 
 | Where | Sells |
 |---|---|
