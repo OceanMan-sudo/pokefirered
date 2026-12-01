@@ -1229,9 +1229,9 @@
 #define FLAG_DOJO_REWARD_FOCUS_BLAST    0x4AA // Fighting Dojo reward tutor has taught Focus Blast
 #define FLAG_GOT_CHERI_BERRY_PALLET     0x4AB // Pallet Town berry kid (was the last flag, FLAG_0x900)
 #define FLAG_GOT_VIRIDIAN_FOREST_SILVER_POWDER 0x4AC // Viridian Forest north gatehouse Bug Catcher leader gave SILVER POWDER
-#define FLAG_UNUSED_0x4AD               0x4AD // Unused Flag
-#define FLAG_UNUSED_0x4AE               0x4AE // Unused Flag
-#define FLAG_UNUSED_0x4AF               0x4AF // Unused Flag
+#define FLAG_MUSEUM_PIKACHU_AGREED      0x4AD // Pewter Museum 2F: agreed to catch a PIKACHU for the girl
+#define FLAG_MUSEUM_PIKACHU_GIVEN       0x4AE // Pewter Museum 2F: gave the PIKACHU (got the LIGHT BALL)
+#define FLAG_HIDE_MUSEUM_PIKACHU        0x4AF // Pewter Museum 2F: the girl's PIKACHU, hidden until given (set on entering)
 
 // Boss clear flags, 1200
 #define FLAG_DEFEATED_BROCK           0x4B0

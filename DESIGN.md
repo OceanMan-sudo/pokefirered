@@ -437,6 +437,7 @@ Apart from the new held items above, no items were created. These sources were a
 | 99 Rare Candies, refilled when you run out | Viridian City, House of Nuzlocke |
 | TM10 Hidden Power, later a Focus Band after all 8 badges, then LOCKE the Nuzleaf after you become Champion (level 30, male, Brave, knows Memento, original trainer NUZLOCK) | Mr. Nuzlocke, same house |
 | Quick Claw, for beating all three students | The teacher in Viridian City's Trainer school |
+| Light Ball, for giving him a PIKACHU (caught for his daughter; she then keeps it beside her) | The balding man on Pewter Museum 2F |
 | Macho Brace | Celadon Vitamin House |
 | Nest Ball | Item ball in Fuchsia City |
 | Enigma Berry | A woman on Cinnabar Island |

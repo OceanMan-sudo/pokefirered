@@ -1,5 +1,22 @@
+.equ LOCALID_MUSEUM_PIKACHU, 6
+
 PewterCity_Museum_2F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PewterCity_Museum_2F_OnTransition
 	.byte 0
+
+@ The girl's PIKACHU only shows once the player has given it
+PewterCity_Museum_2F_OnTransition::
+	call_if_unset FLAG_MUSEUM_PIKACHU_GIVEN, PewterCity_Museum_2F_EventScript_HidePikachu
+	call_if_set FLAG_MUSEUM_PIKACHU_GIVEN, PewterCity_Museum_2F_EventScript_ShowPikachu
+	end
+
+PewterCity_Museum_2F_EventScript_HidePikachu::
+	setflag FLAG_HIDE_MUSEUM_PIKACHU
+	return
+
+PewterCity_Museum_2F_EventScript_ShowPikachu::
+	clearflag FLAG_HIDE_MUSEUM_PIKACHU
+	return
 
 PewterCity_Museum_2F_EventScript_Man::
 	msgbox PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone, MSGBOX_NPC
@@ -14,11 +31,113 @@ PewterCity_Museum_2F_EventScript_Scientist::
 	end
 
 PewterCity_Museum_2F_EventScript_LittleGirl::
+	goto_if_set FLAG_MUSEUM_PIKACHU_GIVEN, PewterCity_Museum_2F_EventScript_LittleGirlHappy
 	msgbox PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu, MSGBOX_NPC
 	end
 
+PewterCity_Museum_2F_EventScript_LittleGirlHappy::
+	msgbox PewterCity_Museum_2F_Text_PikachuSoCute, MSGBOX_NPC
+	end
+
+PewterCity_Museum_2F_EventScript_Pikachu::
+	lock
+	faceplayer
+	playmoncry SPECIES_PIKACHU, CRY_MODE_NORMAL
+	msgbox PewterCity_Museum_2F_Text_PikaPika
+	waitmoncry
+	release
+	end
+
+@ PIKACHU request: the dad asks the player to catch one for his daughter.
+@ FLAG_MUSEUM_PIKACHU_AGREED once the player says yes, FLAG_MUSEUM_PIKACHU_GIVEN when it's done.
 PewterCity_Museum_2F_EventScript_BaldingMan::
-	msgbox PewterCity_Museum_1F_Text_PikachuSoonIPromise, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_MUSEUM_PIKACHU_GIVEN, PewterCity_Museum_2F_EventScript_BaldingManThanks
+	goto_if_set FLAG_MUSEUM_PIKACHU_AGREED, PewterCity_Museum_2F_EventScript_BaldingManAskAgain
+	msgbox PewterCity_Museum_1F_Text_PikachuSoonIPromise
+	msgbox PewterCity_Museum_2F_Text_WouldYouCatchPikachu, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PewterCity_Museum_2F_EventScript_DeclinedRequest
+	setflag FLAG_MUSEUM_PIKACHU_AGREED
+	setvar VAR_0x8005, SPECIES_PIKACHU
+	specialvar VAR_RESULT, PartyHasSpecies
+	goto_if_eq VAR_RESULT, TRUE, PewterCity_Museum_2F_EventScript_OfferPikachu
+	msgbox PewterCity_Museum_2F_Text_ComeBackWhenCaught
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_DeclinedRequest::
+	msgbox PewterCity_Museum_2F_Text_IfYouChangeYourMind
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_BaldingManAskAgain::
+	setvar VAR_0x8005, SPECIES_PIKACHU
+	specialvar VAR_RESULT, PartyHasSpecies
+	goto_if_eq VAR_RESULT, TRUE, PewterCity_Museum_2F_EventScript_OfferPikachu
+	msgbox PewterCity_Museum_2F_Text_AnyLuckFindingPikachu
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_OfferPikachu::
+	msgbox PewterCity_Museum_2F_Text_IsThatAPikachu, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PewterCity_Museum_2F_EventScript_NotGivingYet
+	checkitemspace ITEM_LIGHT_BALL
+	goto_if_eq VAR_RESULT, FALSE, PewterCity_Museum_2F_EventScript_BagFull
+	msgbox PewterCity_Museum_2F_Text_WhichPokemon
+	special ChoosePartyMon
+	waitstate
+	goto_if_ge VAR_0x8004, PARTY_SIZE, PewterCity_Museum_2F_EventScript_NotGivingYet
+	specialvar VAR_RESULT, GetPartyMonSpecies
+	goto_if_ne VAR_RESULT, SPECIES_PIKACHU, PewterCity_Museum_2F_EventScript_NotAPikachu
+	getpartysize
+	goto_if_eq VAR_RESULT, 1, PewterCity_Museum_2F_EventScript_OnlyPokemon
+	special GiveAwayPartyMon
+	goto_if_eq VAR_RESULT, FALSE, PewterCity_Museum_2F_EventScript_CantTakeItem
+	setflag FLAG_MUSEUM_PIKACHU_GIVEN
+	goto_if_eq VAR_0x8005, ITEM_NONE, PewterCity_Museum_2F_EventScript_HandOver
+	bufferitemname STR_VAR_1, VAR_0x8005
+	msgbox PewterCity_Museum_2F_Text_ItemReturnedToBag
+PewterCity_Museum_2F_EventScript_HandOver::
+	msgbox PewterCity_Museum_2F_Text_HandedOverPikachu
+	msgbox PewterCity_Museum_2F_Text_LookSweetie
+	clearflag FLAG_HIDE_MUSEUM_PIKACHU
+	addobject LOCALID_MUSEUM_PIKACHU
+	playmoncry SPECIES_PIKACHU, CRY_MODE_NORMAL
+	waitmoncry
+	msgbox PewterCity_Museum_2F_Text_TakeThisLightBall
+	giveitem ITEM_LIGHT_BALL
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_NotGivingYet::
+	msgbox PewterCity_Museum_2F_Text_LetMeKnow
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_BagFull::
+	msgbox PewterCity_Museum_2F_Text_BagIsFull
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_NotAPikachu::
+	msgbox PewterCity_Museum_2F_Text_ThatsNotAPikachu
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_OnlyPokemon::
+	msgbox PewterCity_Museum_2F_Text_YourOnlyPokemon
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_CantTakeItem::
+	msgbox PewterCity_Museum_2F_Text_CantTakeHeldItem
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_BaldingManThanks::
+	msgbox PewterCity_Museum_2F_Text_HasntStoppedSmiling
+	release
 	end
 
 PewterCity_Museum_2F_EventScript_SpaceShuttle::

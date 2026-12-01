@@ -42,7 +42,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | METAL COAT | Celadon City Department Store 4F (shop); Five Island Memorial Pillar (item ball) |
 | LEFTOVERS | Route 12 (hidden); Route 16 (hidden) |
 | DRAGON SCALE | Celadon City Department Store 4F (shop); Six Island Water Path (item ball) |
-| LIGHT BALL | **nowhere yet** |
+| LIGHT BALL | Pewter City Museum 2F (given or found (script)) |
 | SOFT SAND | **nowhere yet** |
 | HARD STONE | **nowhere yet** |
 | MIRACLE SEED | Celadon City Department Store 5F (shop); Pewter City (given or found (script)) |

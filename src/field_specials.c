@@ -21,6 +21,7 @@
 #include "menu_indicators.h"
 #include "random.h"
 #include "mail_data.h"
+#include "item.h"
 #include "help_system.h"
 #include "pokemon_storage_system.h"
 #include "script_menu.h"
@@ -2710,4 +2711,36 @@ void GiveLockeTheNuzleaf(void)
     }
     Free(mon);
     gSpecialVar_Result = result;
+}
+
+// TRUE if a party Pokémon (not an Egg) is the species in VAR_0x8005.
+// Used by the Pewter Museum PIKACHU request.
+bool8 PartyHasSpecies(void)
+{
+    u8 i;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG, NULL) == gSpecialVar_0x8005)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// Gives away the party Pokémon in slot VAR_0x8004 (the Pewter Museum PIKACHU request).
+// Its held item goes back to the Bag first; VAR_0x8005 is set to that item (or ITEM_NONE).
+// VAR_RESULT is FALSE, and nothing happens, if it holds MAIL or the item doesn't fit.
+void GiveAwayPartyMon(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u16 item = GetMonData(mon, MON_DATA_HELD_ITEM, NULL);
+
+    gSpecialVar_0x8005 = item;
+    gSpecialVar_Result = FALSE;
+    if (item != ITEM_NONE && (ItemIsMail(item) || !AddBagItem(item, 1)))
+        return;
+    ZeroMonData(mon);
+    CompactPartySlots();
+    CalculatePlayerPartyCount();
+    gSpecialVar_Result = TRUE;
 }
