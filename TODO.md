@@ -277,7 +277,7 @@ For each area:
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | Route 3 | Teams changed 5/6 (Colton and Greg removed), Lv 10–14; wild tables changed 1/1, Lv 5–10: Spearow 8–10, Pidgey 8, Nidoran♂ 8–9, Teddiursa 9, Mankey 9, Phanpy 9, Jigglypuff 5–9, Nidoran♀ 8 (30 November; tested with SQUIRTLE 14, NIDORAN 13, HOPPIP 13: felt good; owner moved CALVIN to x 23, y 6) | ☐ | ☐ | ☐ |
-| Mt. Moon | **1 December, to test:** wild 1F 8–15, B1F 5–10 (unchanged, PARAS 99%), B2F 9–12; teams changed 10/12, Lv 11–14 (IRIS Clefairy 14 and the first Rocket Grunt unchanged; Grunt 2 stays at 11 on purpose); JOSH and ROBBY are now Ruin Maniacs MOONY and REMUS | ☐ | ☐ | ☐ |
+| Mt. Moon | **Tested 1 December** (owner, with about WARTORTLE 16, NIDORAN♂ 15, HOPPIP 14): wild 1F 8–15, B1F 5–10 (unchanged, PARAS 99%), B2F 9–12; teams changed 10/12, Lv 11–14 (IRIS Clefairy 14 and the first Rocket Grunt unchanged; Grunt 2 stays at 11 on purpose); JOSH and ROBBY are now Ruin Maniacs MOONY and REMUS | ☐ | ☐ | ☐ |
 | Route 4 | Teams changed 0/1, Lv 31; wild tables changed 1/1, Lv 10–13 | ☐ | ☐ | ☐ |
 | Cerulean City | Teams changed 4/7, Lv 15–23; rival fight; wild tables changed 1/1, Lv 15–19; 2 new maps | ☐ | ☐ | ☐ |
 
@@ -430,9 +430,9 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - [x] Batch of 1 December afternoon (tested)
 - [ ] Small Pewter follow-ups (1 December): HOPPIP/SKIPLOOM/JUMPLUFF now right of each berry lady, still talkable across the counter; Route 2 grass one level higher (level 6 starter is enough to check); Pewter hiker mentions PARAS
 - [ ] Pokédex buttons (1 December): on any page of a Pokémon's entry (the entry itself, area, BASE STATS, moves, evolution), SELECT plays the cry and the footer reads START EXIT, SELECT CRY (with room before A NEXT DATA); START closes the entry back to the list. Try it from the list and from a category (habitat) page
-- [ ] Mt. Moon (1 December). Suggested team: WARTORTLE 16, NIDORAN♂ 15, HOPPIP 14 (your Route 3 team carried forward; a GEODUDE caught on 1F is a good fourth).
+- [x] Mt. Moon (1 December, tested). Suggested team: WARTORTLE 16, NIDORAN♂ 15, HOPPIP 14 (your Route 3 team carried forward; a GEODUDE caught on 1F is a good fourth).
   - 1F: two HIKER-looking people where the Youngster (x 13, y 17) and the Bug Catcher (x 36, y 30) stood are Ruin Maniacs MOONY (Diglett, Sandshrew, Geodude 12) and REMUS (Phanpy, Rhyhorn 12), with the Hiker chime and the FireRed Ruin Maniac picture; their lines fit the box
-  - 1F teams: MARCOS Onix 11, Larvitar 13; KENT Ledyba 12, Paras 13; MIRIAM Hoppip, Sunkern 12; JOVAN Dunsparce 14 (Defense Curl, Rollout, Glare, Yawn); IRIS Clefairy 14
+  - 1F teams: MARCOS Onix 11, Larvitar 13; KENT Ledyba 12, Paras 13; MIRIAM Hoppip, Sunkern 12; JOVAN Dunsparce 14 (Defense Curl, Rage, Glare, Yawn; Rollout was too strong); IRIS Clefairy 14
   - B2F teams: Grunts Rattata/Zubat 13, Houndour/Sentret/Hoothoot 11, Ekans 14, Paras/Sandshrew 13; MIGUEL Grimer 12, Porygon 13
   - Wild: 1F ZUBAT and GEODUDE 8–10, TEDDIURSA and PHANPY 11, PARAS 8–10, CLEFFA 10, rare CLEFAIRY 15; B2F ZUBAT 9/11, TEDDIURSA and PHANPY 11
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):

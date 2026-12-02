@@ -1275,7 +1275,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_SuperNerdJovan[] = {
         .iv = 0,
         .lvl = 14,
         .species = SPECIES_DUNSPARCE,
-        .moves = {MOVE_DEFENSE_CURL, MOVE_ROLLOUT, MOVE_GLARE, MOVE_YAWN},
+        .moves = {MOVE_DEFENSE_CURL, MOVE_RAGE, MOVE_GLARE, MOVE_YAWN},
     },
 };
 
