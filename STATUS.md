@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **DEXNAV** finished and tested 2 December (BILL gives it in Vermilion). Controls guide text updated, to test. Next: Route 5 and the Underground Path |
+| Current focus | **Next: area pass for Route 5 and the Underground Path** (encounter table with levels, what's new, suggestions, trainers, new vs repeated Pokémon). DEXNAV and the controls guide were finished and tested 2 December |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 

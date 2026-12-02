@@ -84,12 +84,25 @@ for d in sorted(glob.glob(os.path.join(ROOT, 'data/maps/*'))):
             if it != 'ITEM_NONE':
                 add(it, map_title(folder), 'shop')
 
+# TM number -> move name, from sTMHMMoves (src/data/party_menu.h) and move_names.h
+_pm = open(os.path.join(ROOT, 'src/data/party_menu.h')).read()
+_pm = _pm[_pm.index('static const u16 sTMHMMoves[]'):]
+_pm = _pm[:_pm.index('};')]
+TM_MOVES = re.findall(r'(MOVE_\w+)', _pm)
+MOVE_NAMES = dict(re.findall(r'\[(MOVE_\w+)\]\s*=\s*_\("([^"]*)"\)', open(os.path.join(ROOT, 'src/data/text/move_names.h')).read()))
+
+def tm_move(item):
+    n = int(re.match(r'ITEM_TM(\d+)', item).group(1))
+    return MOVE_NAMES.get(TM_MOVES[n - 1], TM_MOVES[n - 1]) if n <= len(TM_MOVES) else '?'
+
 def name(item):
     return info[item]['english']
 
 def row(item):
     places = sorted(found.get(item, []))
     where = '; '.join(f'{p} ({h})' for p, h in places) if places else '**nowhere yet**'
+    if is_tm(item):
+        return f'| {name(item)} | {tm_move(item)} | {where} |'
     return f'| {name(item)} | {where} |'
 
 held = sorted([i for i in info if is_held(i)], key=lambda i: int(items.index(info[i])))
@@ -116,8 +129,8 @@ lines = [
     '',
     '## TMs',
     '',
-    '| TM | Where |',
-    '|---|---|',
+    '| TM | Move | Where |',
+    '|---|---|---|',
 ] + [row(i) for i in tms] + ['']
 
 with open(OUT, 'w', encoding='utf-8') as f:
