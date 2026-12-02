@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Cerulean City** tested 1 December except Misty (meant for after BILL); small follow-ups and SHELLDER Water/Ice added after testing, to check next time. **Next: Route 24 and 25** (Nugget Bridge, BILL). Move relearner placement is decided at Fuchsia |
+| Current focus | **Routes 24 and 25** (1 December): the owner sent a full plan (Nugget Bridge back to single battles, new teams, Route 24 TM swap, both wild tables, Route 25 class changes, a Sun Stone scientist with an Octillery, seen-on-interaction for overworld Pokémon, Bill's portable PC, a DexNav). Questions sent back; nothing changed yet. The owner's own Route 25 tweak is not on GitHub yet |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
