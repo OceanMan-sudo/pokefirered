@@ -4608,6 +4608,18 @@
       "secondary_tileset": "gTileset_Condominiums",
       "border_filepath": "data/layouts/PalletTown_DevelopersOffice/border.bin",
       "blockdata_filepath": "data/layouts/PalletTown_DevelopersOffice/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE5_LOCAL_CARD_SHOP",
+      "name": "Route5_LocalCardShop_Layout",
+      "width": 16,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Mart",
+      "border_filepath": "data/layouts/Route5_LocalCardShop/border.bin",
+      "blockdata_filepath": "data/layouts/Route5_LocalCardShop/map.bin"
     }
   ]
 }

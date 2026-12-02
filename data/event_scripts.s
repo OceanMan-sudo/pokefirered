@@ -1424,3 +1424,6 @@ Text_TestMsg::
 
 	.include "data/maps/SeafoamResort/scripts.inc"
 	.include "data/maps/SeafoamResort/text.inc"
+
+	.include "data/maps/Route5_LocalCardShop/scripts.inc"
+	.include "data/maps/Route5_LocalCardShop/text.inc"

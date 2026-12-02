@@ -412,6 +412,7 @@
 // gMapGroup_IndoorRoute5
 #define MAP_ROUTE5_POKEMON_DAY_CARE (0 | (17 << 8))
 #define MAP_ROUTE5_SOUTH_ENTRANCE   (1 | (17 << 8))
+#define MAP_ROUTE5_LOCAL_CARD_SHOP  (2 | (17 << 8))
 
 // gMapGroup_IndoorRoute6
 #define MAP_ROUTE6_NORTH_ENTRANCE (0 | (18 << 8))
