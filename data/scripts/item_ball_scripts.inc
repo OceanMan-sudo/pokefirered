@@ -634,8 +634,8 @@ FiveIsland_RocketWarehouse_EventScript_ItemBigPearl::
 	finditem ITEM_BIG_PEARL
 	end
 
-FiveIsland_RocketWarehouse_EventScript_ItemTM36::
-	finditem ITEM_TM36
+FiveIsland_RocketWarehouse_EventScript_ItemPPUp::
+	finditem ITEM_PP_UP
 	end
 
 FiveIsland_RocketWarehouse_EventScript_ItemPearl::

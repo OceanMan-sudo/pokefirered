@@ -6,6 +6,16 @@ Route5_EventScript_UndergroundPathSign::
 	end
 `
 
+script Route5_EventScript_CardShopSign {
+    msgbox(format("TRADING CARD SHOP"), MSGBOX_SIGN)
+    end
+}
+
+script Route5_EventScript_DayCareSign {
+    msgbox(format("POKéMON DAY CARE\nLet us raise your POKéMON."), MSGBOX_SIGN)
+    end
+}
+
 # Bottom left: a fidgety little boy who gives 5 QUICK BALLs once (owner, 2 December)
 script Route5_EventScript_QuickBallBoy {
     lock

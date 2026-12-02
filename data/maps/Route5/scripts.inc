@@ -11,175 +11,167 @@ Route5_EventScript_UndergroundPathSign::
 # 6 "data/maps/Route5/scripts.pory"
 	end
 
+Route5_EventScript_CardShopSign::
+# 10 "data/maps/Route5/scripts.pory"
+	msgbox Route5_EventScript_CardShopSign_Text_0, MSGBOX_SIGN
+	end
+
+
+Route5_EventScript_DayCareSign::
+# 15 "data/maps/Route5/scripts.pory"
+	msgbox Route5_EventScript_DayCareSign_Text_0, MSGBOX_SIGN
+	end
+
+
 Route5_EventScript_QuickBallBoy::
-# 11 "data/maps/Route5/scripts.pory"
+# 21 "data/maps/Route5/scripts.pory"
 	lock
-# 12 "data/maps/Route5/scripts.pory"
+# 22 "data/maps/Route5/scripts.pory"
 	faceplayer
-# 13 "data/maps/Route5/scripts.pory"
+# 23 "data/maps/Route5/scripts.pory"
 	goto_if_set FLAG_GOT_ROUTE5_QUICK_BALLS, Route5_EventScript_QuickBallBoy_2
-# 18 "data/maps/Route5/scripts.pory"
+# 28 "data/maps/Route5/scripts.pory"
 	msgbox Route5_EventScript_QuickBallBoy_Text_1
-# 19 "data/maps/Route5/scripts.pory"
+# 29 "data/maps/Route5/scripts.pory"
 	checkitemspace ITEM_QUICK_BALL, 5
-# 20 "data/maps/Route5/scripts.pory"
+# 30 "data/maps/Route5/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq Route5_EventScript_QuickBallBoy_5
-# 25 "data/maps/Route5/scripts.pory"
+# 35 "data/maps/Route5/scripts.pory"
 	giveitem ITEM_QUICK_BALL, 5
-# 26 "data/maps/Route5/scripts.pory"
+# 36 "data/maps/Route5/scripts.pory"
 	setflag FLAG_GOT_ROUTE5_QUICK_BALLS
-# 27 "data/maps/Route5/scripts.pory"
+# 37 "data/maps/Route5/scripts.pory"
 	msgbox Route5_EventScript_QuickBallBoy_Text_3
-# 28 "data/maps/Route5/scripts.pory"
+# 38 "data/maps/Route5/scripts.pory"
 	release
 	end
 
 Route5_EventScript_QuickBallBoy_2:
-# 14 "data/maps/Route5/scripts.pory"
+# 24 "data/maps/Route5/scripts.pory"
 	msgbox Route5_EventScript_QuickBallBoy_Text_0
-# 15 "data/maps/Route5/scripts.pory"
+# 25 "data/maps/Route5/scripts.pory"
 	release
 	end
 
 Route5_EventScript_QuickBallBoy_5:
-# 21 "data/maps/Route5/scripts.pory"
+# 31 "data/maps/Route5/scripts.pory"
 	msgbox Route5_EventScript_QuickBallBoy_Text_2
-# 22 "data/maps/Route5/scripts.pory"
+# 32 "data/maps/Route5/scripts.pory"
 	release
 	end
 
 
 Route5_EventScript_Picnicker::
-# 33 "data/maps/Route5/scripts.pory"
+# 43 "data/maps/Route5/scripts.pory"
 	msgbox Route5_EventScript_Picnicker_Text_0, MSGBOX_NPC
 	end
 
 
 Route5_EventScript_Beauty::
-# 38 "data/maps/Route5/scripts.pory"
+# 48 "data/maps/Route5/scripts.pory"
 	msgbox Route5_EventScript_Beauty_Text_0, MSGBOX_NPC
 	end
 
 
-# 43 "data/maps/Route5/scripts.pory"
-
-# 44 "data/maps/Route5/scripts.pory"
-Route5_EventScript_DaycareLady::
-# 45 "data/maps/Route5/scripts.pory"
-	goto_if_questlog EventScript_ReleaseEnd
-# 46 "data/maps/Route5/scripts.pory"
-	special QuestLog_CutRecording
-# 47 "data/maps/Route5/scripts.pory"
-	lock
-# 48 "data/maps/Route5/scripts.pory"
-	faceplayer
-# 49 "data/maps/Route5/scripts.pory"
-	special GetDaycareMonNicknames
-# 50 "data/maps/Route5/scripts.pory"
-	specialvar VAR_RESULT, GetDaycareState
-# 51 "data/maps/Route5/scripts.pory"
-	goto_if_eq VAR_RESULT, DAYCARE_EGG_WAITING, Route5_EventScript_DaycareLadyDaycareEggWaiting
-# 52 "data/maps/Route5/scripts.pory"
-	goto_if_eq VAR_RESULT, DAYCARE_ONE_MON, Route5_EventScript_DaycareLadyCheckOnOneMon
 # 53 "data/maps/Route5/scripts.pory"
-	goto_if_eq VAR_RESULT, DAYCARE_TWO_MONS, Route5_EventScript_DaycareLadyCheckOnTwoMons
+
 # 54 "data/maps/Route5/scripts.pory"
-	msgbox Route5_Text_DaycareLadySpeakToHusband
+Route5_EventScript_DaycareLady::
 # 55 "data/maps/Route5/scripts.pory"
-	release
+	goto_if_questlog EventScript_ReleaseEnd
 # 56 "data/maps/Route5/scripts.pory"
-	end
+	special QuestLog_CutRecording
 # 57 "data/maps/Route5/scripts.pory"
-
+	lock
 # 58 "data/maps/Route5/scripts.pory"
-Route5_EventScript_DaycareLadyDaycareEggWaiting::
+	faceplayer
 # 59 "data/maps/Route5/scripts.pory"
-	msgbox DayCare_Text_DoYouWantEgg, MSGBOX_YESNO
+	special GetDaycareMonNicknames
 # 60 "data/maps/Route5/scripts.pory"
-	goto_if_eq VAR_RESULT, YES, Route5_EventScript_DaycareLadyDaycareAcceptEgg
+	specialvar VAR_RESULT, GetDaycareState
 # 61 "data/maps/Route5/scripts.pory"
-	msgbox DayCare_Text_IWillKeepDoYouWantIt, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, DAYCARE_EGG_WAITING, Route5_EventScript_DaycareLadyDaycareEggWaiting
 # 62 "data/maps/Route5/scripts.pory"
-	goto_if_eq VAR_RESULT, YES, Route5_EventScript_DaycareLadyDaycareAcceptEgg
+	goto_if_eq VAR_RESULT, DAYCARE_ONE_MON, Route5_EventScript_DaycareLadyCheckOnOneMon
 # 63 "data/maps/Route5/scripts.pory"
-	msgbox DayCare_Text_IllKeepIt
+	goto_if_eq VAR_RESULT, DAYCARE_TWO_MONS, Route5_EventScript_DaycareLadyCheckOnTwoMons
 # 64 "data/maps/Route5/scripts.pory"
-	clearflag FLAG_PENDING_DAYCARE_EGG
+	msgbox Route5_Text_DaycareLadySpeakToHusband
 # 65 "data/maps/Route5/scripts.pory"
-	special RejectEggFromDayCare
+	release
 # 66 "data/maps/Route5/scripts.pory"
-	release
+	end
 # 67 "data/maps/Route5/scripts.pory"
-	end
+
 # 68 "data/maps/Route5/scripts.pory"
-
+Route5_EventScript_DaycareLadyDaycareEggWaiting::
 # 69 "data/maps/Route5/scripts.pory"
-Route5_EventScript_DaycareLadyDaycareAcceptEgg::
+	msgbox DayCare_Text_DoYouWantEgg, MSGBOX_YESNO
 # 70 "data/maps/Route5/scripts.pory"
-	specialvar VAR_RESULT, CalculatePlayerPartyCount
+	goto_if_eq VAR_RESULT, YES, Route5_EventScript_DaycareLadyDaycareAcceptEgg
 # 71 "data/maps/Route5/scripts.pory"
-	goto_if_ne VAR_RESULT, PARTY_SIZE, Route5_EventScript_DaycareLadyDaycareReceivedEgg
+	msgbox DayCare_Text_IWillKeepDoYouWantIt, MSGBOX_YESNO
 # 72 "data/maps/Route5/scripts.pory"
-	msgbox DayCare_Text_YouHaveNoRoomForIt
+	goto_if_eq VAR_RESULT, YES, Route5_EventScript_DaycareLadyDaycareAcceptEgg
 # 73 "data/maps/Route5/scripts.pory"
-	release
+	msgbox DayCare_Text_IllKeepIt
 # 74 "data/maps/Route5/scripts.pory"
-	end
-# 75 "data/maps/Route5/scripts.pory"
-
-# 76 "data/maps/Route5/scripts.pory"
-Route5_EventScript_DaycareLadyDaycareReceivedEgg::
-# 77 "data/maps/Route5/scripts.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 78 "data/maps/Route5/scripts.pory"
-	message DayCare_Text_ReceivedEgg
-# 79 "data/maps/Route5/scripts.pory"
-	call EventScript_RestorePrevTextColor
-# 80 "data/maps/Route5/scripts.pory"
-	playfanfare MUS_LEVEL_UP
-# 81 "data/maps/Route5/scripts.pory"
-	waitfanfare
-# 82 "data/maps/Route5/scripts.pory"
-	waitbuttonpress
-# 83 "data/maps/Route5/scripts.pory"
-	msgbox DayCare_Text_TakeGoodCareOfIt
-# 84 "data/maps/Route5/scripts.pory"
-	special GiveEggFromDaycare
-# 85 "data/maps/Route5/scripts.pory"
 	clearflag FLAG_PENDING_DAYCARE_EGG
+# 75 "data/maps/Route5/scripts.pory"
+	special RejectEggFromDayCare
+# 76 "data/maps/Route5/scripts.pory"
+	release
+# 77 "data/maps/Route5/scripts.pory"
+	end
+# 78 "data/maps/Route5/scripts.pory"
+
+# 79 "data/maps/Route5/scripts.pory"
+Route5_EventScript_DaycareLadyDaycareAcceptEgg::
+# 80 "data/maps/Route5/scripts.pory"
+	specialvar VAR_RESULT, CalculatePlayerPartyCount
+# 81 "data/maps/Route5/scripts.pory"
+	goto_if_ne VAR_RESULT, PARTY_SIZE, Route5_EventScript_DaycareLadyDaycareReceivedEgg
+# 82 "data/maps/Route5/scripts.pory"
+	msgbox DayCare_Text_YouHaveNoRoomForIt
+# 83 "data/maps/Route5/scripts.pory"
+	release
+# 84 "data/maps/Route5/scripts.pory"
+	end
+# 85 "data/maps/Route5/scripts.pory"
+
 # 86 "data/maps/Route5/scripts.pory"
-	release
+Route5_EventScript_DaycareLadyDaycareReceivedEgg::
 # 87 "data/maps/Route5/scripts.pory"
-	end
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 88 "data/maps/Route5/scripts.pory"
-
+	message DayCare_Text_ReceivedEgg
 # 89 "data/maps/Route5/scripts.pory"
-Route5_EventScript_DaycareLadyCheckOnOneMon::
+	call EventScript_RestorePrevTextColor
 # 90 "data/maps/Route5/scripts.pory"
-	special GetDaycareMonNicknames
+	playfanfare MUS_LEVEL_UP
 # 91 "data/maps/Route5/scripts.pory"
-	msgbox DayCare_Text_YourMonIsDoingFine
+	waitfanfare
 # 92 "data/maps/Route5/scripts.pory"
-	release
-# 93 "data/maps/Route5/scripts.pory"
-	end
-# 94 "data/maps/Route5/scripts.pory"
-
-# 95 "data/maps/Route5/scripts.pory"
-Route5_EventScript_DaycareLadyCheckOnTwoMons::
-# 96 "data/maps/Route5/scripts.pory"
-	special GetDaycareMonNicknames
-# 97 "data/maps/Route5/scripts.pory"
-	msgbox DayCare_Text_YourMonsAreDoingFine
-# 98 "data/maps/Route5/scripts.pory"
-	special SetDaycareCompatibilityString
-# 99 "data/maps/Route5/scripts.pory"
-	special ShowFieldMessageStringVar4
-# 100 "data/maps/Route5/scripts.pory"
-	waitmessage
-# 101 "data/maps/Route5/scripts.pory"
 	waitbuttonpress
+# 93 "data/maps/Route5/scripts.pory"
+	msgbox DayCare_Text_TakeGoodCareOfIt
+# 94 "data/maps/Route5/scripts.pory"
+	special GiveEggFromDaycare
+# 95 "data/maps/Route5/scripts.pory"
+	clearflag FLAG_PENDING_DAYCARE_EGG
+# 96 "data/maps/Route5/scripts.pory"
+	release
+# 97 "data/maps/Route5/scripts.pory"
+	end
+# 98 "data/maps/Route5/scripts.pory"
+
+# 99 "data/maps/Route5/scripts.pory"
+Route5_EventScript_DaycareLadyCheckOnOneMon::
+# 100 "data/maps/Route5/scripts.pory"
+	special GetDaycareMonNicknames
+# 101 "data/maps/Route5/scripts.pory"
+	msgbox DayCare_Text_YourMonIsDoingFine
 # 102 "data/maps/Route5/scripts.pory"
 	release
 # 103 "data/maps/Route5/scripts.pory"
@@ -187,27 +179,56 @@ Route5_EventScript_DaycareLadyCheckOnTwoMons::
 # 104 "data/maps/Route5/scripts.pory"
 
 # 105 "data/maps/Route5/scripts.pory"
-Route5_Text_DaycareLadySpeakToHusband::
+Route5_EventScript_DaycareLadyCheckOnTwoMons::
 # 106 "data/maps/Route5/scripts.pory"
-	.string "I'm the DAY-CARE LADY.\p"
+	special GetDaycareMonNicknames
 # 107 "data/maps/Route5/scripts.pory"
-	.string "My husband looks after TRAINERS'\n"
+	msgbox DayCare_Text_YourMonsAreDoingFine
 # 108 "data/maps/Route5/scripts.pory"
-	.string "POKéMON inside.\p"
+	special SetDaycareCompatibilityString
 # 109 "data/maps/Route5/scripts.pory"
-	.string "If you'd like us to raise your\n"
+	special ShowFieldMessageStringVar4
 # 110 "data/maps/Route5/scripts.pory"
+	waitmessage
+# 111 "data/maps/Route5/scripts.pory"
+	waitbuttonpress
+# 112 "data/maps/Route5/scripts.pory"
+	release
+# 113 "data/maps/Route5/scripts.pory"
+	end
+# 114 "data/maps/Route5/scripts.pory"
+
+# 115 "data/maps/Route5/scripts.pory"
+Route5_Text_DaycareLadySpeakToHusband::
+# 116 "data/maps/Route5/scripts.pory"
+	.string "I'm the DAY-CARE LADY.\p"
+# 117 "data/maps/Route5/scripts.pory"
+	.string "My husband looks after TRAINERS'\n"
+# 118 "data/maps/Route5/scripts.pory"
+	.string "POKéMON inside.\p"
+# 119 "data/maps/Route5/scripts.pory"
+	.string "If you'd like us to raise your\n"
+# 120 "data/maps/Route5/scripts.pory"
 	.string "POKéMON, have a word with him.$"
 
+Route5_EventScript_CardShopSign_Text_0:
+# 10 "data/maps/Route5/scripts.pory"
+	.string "TRADING CARD SHOP$"
+
+Route5_EventScript_DayCareSign_Text_0:
+# 15 "data/maps/Route5/scripts.pory"
+	.string "POKéMON DAY CARE\n"
+	.string "Let us raise your POKéMON.$"
+
 Route5_EventScript_QuickBallBoy_Text_0:
-# 14 "data/maps/Route5/scripts.pory"
+# 24 "data/maps/Route5/scripts.pory"
 	.string "Zoom! Zoom! Did you try 'em yet?\n"
 	.string "Throw a QUICK BALL right when the\l"
 	.string "battle starts! Fast, fast, FAST!\p"
 	.string "Gotta go, gotta go!$"
 
 Route5_EventScript_QuickBallBoy_Text_1:
-# 18 "data/maps/Route5/scripts.pory"
+# 28 "data/maps/Route5/scripts.pory"
 	.string "Hi! Hi! Hi! I'm the fastest kid on\n"
 	.string "ROUTE 5! I can't sit still! Nope!\l"
 	.string "Never!\p"
@@ -215,18 +236,18 @@ Route5_EventScript_QuickBallBoy_Text_1:
 	.string "Here, take these! Quick, quick!$"
 
 Route5_EventScript_QuickBallBoy_Text_2:
-# 21 "data/maps/Route5/scripts.pory"
+# 31 "data/maps/Route5/scripts.pory"
 	.string "Aww, your BAG's all full! Come back\n"
 	.string "fast, okay?$"
 
 Route5_EventScript_QuickBallBoy_Text_3:
-# 27 "data/maps/Route5/scripts.pory"
+# 37 "data/maps/Route5/scripts.pory"
 	.string "QUICK BALLs work best if you throw\n"
 	.string "'em right when the battle starts!\l"
 	.string "Zoom!$"
 
 Route5_EventScript_Picnicker_Text_0:
-# 33 "data/maps/Route5/scripts.pory"
+# 43 "data/maps/Route5/scripts.pory"
 	.string "The POKéMON TRADING CARD GAME has\n"
 	.string "taken off like a rocket.\p"
 	.string "This new CARD SHOP opened up\n"
@@ -236,7 +257,7 @@ Route5_EventScript_Picnicker_Text_0:
 	.string "friendly!$"
 
 Route5_EventScript_Beauty_Text_0:
-# 38 "data/maps/Route5/scripts.pory"
+# 48 "data/maps/Route5/scripts.pory"
 	.string "The DAY CARE can watch up to two of\n"
 	.string "your POKéMON at a time.\p"
 	.string "I've heard that you might sometimes\n"

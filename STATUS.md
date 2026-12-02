@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Route 5, the card shop and the card trading quest** ([plan](docs/owner_notes/2026-12-02_route5_and_card_shop.md)). Built 2 December, waiting for the owner's test: Cerulean TM11, Route 5 wild table and people, Day Care breeding, card shop people and FLAREON, WIDE LENS scientist, card items and the quest's start and prize. Next: where the six card trades happen; the item for the second TM36 ball (Five Island) |
+| Current focus | **Route 5** ([plan](docs/owner_notes/2026-12-02_route5_and_card_shop.md)): everything built on 2 December tested by the owner. Last bits: the two Route 5 sign events (card shop at (26, 11), Day Care at (26, 25); scripts `Route5_EventScript_CardShopSign` and `_DayCareSign` are ready) and the Five Island PP UP to test. The card trade partners wait until we reach their areas. Next: the Underground Path |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
