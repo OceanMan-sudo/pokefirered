@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Cerulean City** (started 1 December): current state reviewed and suggestions given; waiting for the owner's choices. Route 4 reviewed with no changes; Good/Super Rod and surfing tables wait for a later water sweep (TODO) |
+| Current focus | **Cerulean City** (1 December): the owner sent a full plan (Battle House as double battles with SHELLY, KEVIN and GALE; Berry Powder house becomes a herb shop; Misty, LUIS and both early rival fights; a Picnicker NPC; an Officer Jenny sprite; permanent Cut trees). Questions sent back; nothing changed yet |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
