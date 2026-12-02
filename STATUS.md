@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Route 5 local card shop**: room, tileset, brighter floor and the door from Route 5 done 2 December (details in [TODO.md](TODO.md) under Route 5). Owner to test walking in and out. Next: what the shop is for and its people. After that: area pass for Route 5 and the Underground Path |
+| Current focus | **Route 5 area pass**: the owner is writing his suggestions for Route 5 (2 December). The local card shop room and its door are done and tested; what the shop is for and its people are still to decide (details in [TODO.md](TODO.md) under Route 5). Then the Underground Path |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
@@ -25,6 +25,8 @@
 - Where to sell the EV-lowering berries: decide at Celadon (the owner's nutrition shop).
 
 ## Suggested and not yet answered
+
+- Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 
 - Pewter Museum: helper-NPC home suggestion still unanswered. Steven Stone for the museum is a post-game reminder in TODO.md.
 
