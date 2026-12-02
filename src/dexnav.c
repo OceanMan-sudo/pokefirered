@@ -216,6 +216,17 @@ static const struct BgTemplate sBgTemplates[] = {
         .paletteMode = 0,
         .priority = 0,
         .baseTile = 0x000
+    },
+    {
+        // The list sits behind the title and bottom bar, so a tall icon
+        // on the last row goes under the bar instead of over it
+        .bg = 1,
+        .charBaseIndex = 0,
+        .mapBaseIndex = 30,
+        .screenSize = 0,
+        .paletteMode = 0,
+        .priority = 1,
+        .baseTile = 0x000
     }
 };
 
@@ -230,7 +241,7 @@ static const struct WindowTemplate sWindowTemplates[] = {
         .baseBlock = 0x001
     },
     [WIN_LIST] = {
-        .bg = 0,
+        .bg = 1,
         .tilemapLeft = 0,
         .tilemapTop = 2,
         .width = 30,
@@ -265,7 +276,9 @@ static void CB2_InitDexNav(void)
     SetVBlankCallback(NULL);
     ResetBgsAndClearDma3BusyFlags(FALSE);
     InitBgsFromTemplates(0, sBgTemplates, ARRAY_COUNT(sBgTemplates));
+    CpuFill16(0, (void *)BG_CHAR_ADDR(0), 0x20); // tile 0 blank, so the empty part of BG0 shows the list
     SetBgTilemapBuffer(0, AllocZeroed(BG_SCREEN_SIZE));
+    SetBgTilemapBuffer(1, AllocZeroed(BG_SCREEN_SIZE));
     InitWindows(sWindowTemplates);
     DeactivateAllTextPrinters();
     ResetPaletteFade();
@@ -276,9 +289,12 @@ static void CB2_InitDexNav(void)
     m4aSoundVSyncOn();
     ChangeBgX(0, 0, BG_COORD_SET);
     ChangeBgY(0, 0, BG_COORD_SET);
+    ChangeBgX(1, 0, BG_COORD_SET);
+    ChangeBgY(1, 0, BG_COORD_SET);
     Menu_LoadStdPalAt(BG_PLTT_ID(15));
     LoadPalette(&gStandardMenuPalette[TEXT_COLOR_WHITE], BG_PLTT_ID(0), PLTT_SIZEOF(1));
     FillBgTilemapBufferRect(0, 0x000, 0, 0, 32, 32, 15);
+    FillBgTilemapBufferRect(1, 0x000, 0, 0, 32, 32, 15);
     LoadMonIconPalettes();
     for (i = 0; i < DEXNAV_ROWS; i++)
         sDexNav->iconSpriteIds[i] = DEXNAV_NO_ICON;
@@ -609,7 +625,7 @@ static void DexNav_CreateIcon(u8 row, u16 species)
 {
     u8 spriteId = CreateMonIcon(species, SpriteCB_MonIcon, 18, DEXNAV_LIST_TOP + row * DEXNAV_ROW_HEIGHT + 10, 0, 0, FALSE);
 
-    gSprites[spriteId].oam.priority = 0;
+    gSprites[spriteId].oam.priority = 1; // over the list, under the bottom bar
     sDexNav->iconSpriteIds[row] = spriteId;
 }
 
@@ -776,6 +792,7 @@ static void Task_DexNav(u8 taskId)
     case 0:
         SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
         ShowBg(0);
+        ShowBg(1);
         BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, RGB_BLACK);
         gTasks[taskId].tState++;
         break;
@@ -844,6 +861,7 @@ static void Task_DexNav(u8 taskId)
             FreeMonIconPalettes();
             FreeAllWindowBuffers();
             Free(GetBgTilemapBuffer(0));
+            Free(GetBgTilemapBuffer(1));
             FREE_AND_SET_NULL(sDexNav);
             SetMainCallback2(exitCallback);
         }
