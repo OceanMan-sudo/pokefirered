@@ -163,13 +163,12 @@ def cabinet_cards(img):
 
 def decorate(img):
     px = img.load()
-    # remove the Poke Balls from both counter ends (copy the arm from the cell below)
+    # remove the Poke Balls from both counter ends (copy the arm from the cell below);
+    # the register and booster display (REGISTER, BOOSTERS) were taken off at the owner's request
     for ax in (112, 160):
         for y in range(33, 48):
             for x in range(ax+1, ax+15):
                 px[x, y] = px[x, y+16]
-    sprite(img, 114, 35, REGISTER, REG_C)
-    sprite(img, 162, 35, BOOSTERS, BOOST_C)
     binder_shelf(img, 65, 18)
     poster(img, 132, 9)
     cabinet_cards(img)

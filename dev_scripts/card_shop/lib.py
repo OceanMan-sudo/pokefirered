@@ -17,6 +17,16 @@ def read_mts(f):
     b = open(f, "rb").read(); return [list(struct.unpack("<8H", b[i:i+16])) for i in range(0, len(b), 16)]
 
 PPALS = [read_pal(f"{PRIM}/palettes/{i:02d}.pal") for i in range(7)]
+
+def _vivid(c, sat=1.3, val=1.05):
+    import colorsys
+    h, s, v = colorsys.rgb_to_hsv(*(x/255 for x in c))
+    r, g, b = colorsys.hsv_to_rgb(h, min(1, s*sat), min(1, v*val))
+    return (round(r*255), round(g*255), round(b*255))
+# The shop's own copy of the wood floor: palette 1's wood colours (9-13) made more vivid.
+# Only this tileset uses it; the shared indoor tileset is unchanged.
+VPALS = [list(p) for p in PPALS]
+for i in range(9, 14): VPALS[1][i] = _vivid(PPALS[1][i])
 PTILES = read_tiles(f"{PRIM}/tiles.png")
 PMTS = read_mts(f"{PRIM}/metatiles.bin")
 
@@ -33,17 +43,23 @@ def draw_entry(img, e, ox, oy, pals, tiles, sec_tiles=None, transparent0=True):
             if c == 0 and transparent0: continue
             px[ox+x, oy+y] = p[c] + (255,)
 
-def render_prim(mid, layers=(0, 1)):
+def render_prim(mid, layers=(0, 1), pals=PPALS):
     """16x16 RGBA picture of a primary metatile."""
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
     for layer in layers:
         for k in range(4):
-            draw_entry(img, PMTS[mid][layer*4+k], (k % 2)*8, (k//2)*8, PPALS, PTILES, transparent0=True)
+            draw_entry(img, PMTS[mid][layer*4+k], (k % 2)*8, (k//2)*8, pals, PTILES, transparent0=True)
     return img
 
-def render_prim_bottom_opaque(mid):
+def render_prim_bottom_opaque(mid, pals=PPALS):
     """Bottom layer drawn with index 0 shown (as the game shows the floor)."""
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 255))
     for k in range(4):
-        draw_entry(img, PMTS[mid][k], (k % 2)*8, (k//2)*8, PPALS, PTILES, transparent0=False)
+        draw_entry(img, PMTS[mid][k], (k % 2)*8, (k//2)*8, pals, PTILES, transparent0=False)
+    return img
+
+def render_vivid(mid, layers=(0, 1)):
+    """A primary metatile (floor, plant, mat) as the shop shows it: vivid floor, both layers, opaque."""
+    img = render_prim_bottom_opaque(mid, VPALS)
+    if 1 in layers: img.alpha_composite(render_prim(mid, (1,), VPALS))
     return img

@@ -9,7 +9,7 @@ import sys, struct, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image
 import assemble as A
-from lib import PMTS, REPO, render_prim_bottom_opaque
+from lib import PMTS, REPO, render_vivid
 
 A.style()
 W, H = A.W, A.H
@@ -26,7 +26,7 @@ def cell_layers(x, y):
     sh = A.SHAD.crop((x*16, y*16, x*16+16, y*16+16)).load()
     o = ov.load()
     if A.FLOOR[y][x] is not None:
-        f = render_prim_bottom_opaque(A.FLOOR[y][x]).load()
+        f = render_vivid(A.FLOOR[y][x], (0,)).load()
         for yy in range(16):
             for xx in range(16):
                 if sh[xx, yy] and o[xx, yy][3] == 0:
@@ -51,12 +51,15 @@ def tiles_of(img):
 cells = {}; metas = []; meta_index = {}
 for y in range(H):
     for x in range(W):
-        if A.PRIM[y][x] is not None: cells[(x, y)] = ("p", A.PRIM[y][x]); continue
-        ov, top = cell_layers(x, y)
-        ot, tt = tiles_of(ov), tiles_of(top)
-        fl = A.FLOOR[y][x]
-        if all(t is None for t in ot) and all(t is None for t in tt) and fl is not None:
-            cells[(x, y)] = ("p", fl); continue
+        p = A.PRIM[y][x]
+        if p is not None and p not in A.VIVID: cells[(x, y)] = ("p", p); continue
+        if p is not None:
+            fl = tuple(tiles_of(render_vivid(p))); ot = tt = (None,)*4
+        else:
+            ov, top = cell_layers(x, y)
+            ot, tt = tiles_of(ov), tiles_of(top)
+            fl = A.FLOOR[y][x]
+            fl = tuple(tiles_of(render_vivid(fl, (0,)))) if fl is not None else None
         layer = LAYER_NORMAL if (x, y) in SPLIT else LAYER_COVERED
         beh = MB_COUNTER if (x, y) in COUNTER else 0
         key = (fl, tuple(ot), tuple(tt), layer, beh)
@@ -69,7 +72,7 @@ import collections
 def tsets(metas):
     out = set()
     for (fl, ot, tt, layer, beh) in metas:
-        for t in ot + tt:
+        for t in (fl or ()) + ot + tt:
             if t is not None: out.add(frozenset(c for c in t if c is not None))
     return out
 def pack(sets):
@@ -106,18 +109,18 @@ def npack(sets):
 def dist(a, b): return 3*(a[0]-b[0])**2 + 4*(a[1]-b[1])**2 + 2*(a[2]-b[2])**2
 cnt = collections.Counter()
 for (fl, ot, tt, layer, beh) in metas:
-    for t in ot + tt:
+    for t in (fl or ()) + ot + tt:
         if t: cnt.update(c for c in t if c)
 merges = {}
 def apply(metas, m):
     def fix(t): return None if t is None else tuple(None if c is None else m.get(c, c) for c in t)
-    return [(fl, tuple(fix(t) for t in ot), tuple(fix(t) for t in tt), layer, beh) for (fl, ot, tt, layer, beh) in metas]
+    return [(fl and tuple(fix(t) for t in fl), tuple(fix(t) for t in ot), tuple(fix(t) for t in tt), layer, beh) for (fl, ot, tt, layer, beh) in metas]
 # Tile-based palette quantisation: 6 palettes of 15 colours, each tile uses one.
 import random
 random.seed(1)
 alltiles = []
 for (fl, ot, tt, layer, beh) in metas:
-    for t in ot + tt:
+    for t in (fl or ()) + ot + tt:
         if t is not None: alltiles.append(t)
 uniq_t = list(dict.fromkeys(alltiles))
 def hist(t): return collections.Counter(c for c in t if c is not None)
@@ -168,7 +171,7 @@ qmap = {}
 for t, h, a in zip(uniq_t, H_, assign):
     m = {c: min(pals[a], key=lambda p: dist(c, p)) for c in h}
     qmap[t] = tuple(None if c is None else m[c] for c in t)
-metas = [(fl, tuple(None if t is None else qmap[t] for t in ot), tuple(None if t is None else qmap[t] for t in tt), layer, beh)
+metas = [(fl and tuple(qmap[t] for t in fl), tuple(None if t is None else qmap[t] for t in ot), tuple(None if t is None else qmap[t] for t in tt), layer, beh)
          for (fl, ot, tt, layer, beh) in metas]
 pals = [set(p) for p in pals]
 # quantising can make two metatiles identical: rebuild the index
@@ -203,7 +206,7 @@ def entry(t):
 
 mt_bin = b""; attr_bin = b""
 for (fl, ot, tt, layer, beh) in metas:
-    first = PMTS[fl][:4] if fl is not None else BLACK_BOTTOM
+    first = [entry(t) for t in fl] if fl is not None else BLACK_BOTTOM
     if layer == LAYER_COVERED: ents = list(first) + [entry(t) for t in ot]
     else: ents = list(first) + [entry(t) for t in tt]
     mt_bin += struct.pack("<8H", *ents)

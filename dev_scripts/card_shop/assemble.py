@@ -4,7 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image
 from pieces import piece, recolour
-from lib import render_prim, render_prim_bottom_opaque
+from lib import render_prim, render_prim_bottom_opaque, render_vivid
+VIVID = {18, 19, 20, 87, 95}   # primary pieces standing on the floor: redrawn with the shop's vivid floor
 
 W, H = 13, 11
 FLOOR = [[1]*W for _ in range(H)]          # bottom-layer primary metatile, None = none
@@ -60,10 +61,11 @@ def preview(path, scale=3):
     for y in range(H):
         for x in range(W):
             if PRIM[y][x] is not None:
-                c = render_prim_bottom_opaque(PRIM[y][x]); c.alpha_composite(render_prim(PRIM[y][x], (1,)))
+                c = render_vivid(PRIM[y][x]) if PRIM[y][x] in VIVID else render_prim_bottom_opaque(PRIM[y][x])
+                if PRIM[y][x] not in VIVID: c.alpha_composite(render_prim(PRIM[y][x], (1,)))
                 img.paste(c, (x*16, y*16)); continue
             if FLOOR[y][x] is not None:
-                f = render_prim_bottom_opaque(FLOOR[y][x])
+                f = render_vivid(FLOOR[y][x], (0,))
                 img.paste(f, (x*16, y*16))
     # shadows: darken floor
     px = img.load(); s = SHAD.load()
