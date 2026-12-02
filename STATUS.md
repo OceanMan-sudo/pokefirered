@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Route 5 local card shop** (owner's new indoor map `Route5_LocalCardShop`, added 2 December; uses Building + Mart tiles, 16x16, not yet linked to Route 5 by a door, no people or scripts yet). Owner wants a better look, possibly a custom tileset; options suggested 2 December, waiting on the owner's choice. Its purpose is still to be discussed. After that: area pass for Route 5 and the Underground Path |
+| Current focus | **Route 5 local card shop**: room and its own tileset done 2 December (preview sent; details in [TODO.md](TODO.md) under Route 5). Waiting on the owner's look at it, then the door on Route 5, what the shop is for and its people. After that: area pass for Route 5 and the Underground Path |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
