@@ -116,13 +116,9 @@ def binder_shelf(img, x0, y0):
     w, h = 30, 33
     TOP, TOP_L, FR, FR_L, FR_D, BACK = (208, 152, 96), (232, 184, 128), (168, 104, 64), (200, 136, 88), (120, 72, 48), (88, 56, 40)
     rect(img, x0, y0, x0+w, y0+h, O)
-    # top surface, seen from above, with a few things lying on it
+    # top surface, seen from above (left bare at the owner's request)
     rect(img, x0+1, y0+1, x0+w-1, y0+8, TOP)
     rect(img, x0+1, y0+1, x0+w-1, y0+2, TOP_L)
-    rect(img, x0+3, y0+3, x0+11, y0+7, O); rect(img, x0+4, y0+4, x0+10, y0+6, (88, 136, 232))      # binders lying flat
-    rect(img, x0+4, y0+3, x0+12, y0+5, O); rect(img, x0+5, y0+3, x0+11, y0+4, (232, 88, 72))
-    rect(img, x0+20, y0+2, x0+27, y0+7, O); rect(img, x0+21, y0+3, x0+26, y0+6, (248, 216, 72))     # a card box
-    pset(img, [(x0+23, y0+4), (x0+24, y0+4)], WHITE)
     # front
     rect(img, x0+1, y0+9, x0+w-1, y0+h-1, FR)
     rect(img, x0+1, y0+9, x0+w-1, y0+10, FR_L)
