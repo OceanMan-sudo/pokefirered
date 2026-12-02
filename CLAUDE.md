@@ -16,6 +16,7 @@ These are the owner's standing instructions.
 6. **Any chat must be able to carry on.** Follow the steps below.
 7. **When asking the owner to test trainers or wild Pokémon, suggest a test team** (species and levels) that fits that point in the game, so difficulty is checked against a realistic party.
 8. **When describing an area's wild Pokémon, always give their levels** along with the species and chances.
+9. **If something looks off (a level spike, an odd Pokémon), look for the reason before flagging it**, such as when the spot can first be reached (Surf, Cut, a story flag). Example: Route 4's Lass CRISSY at level 31 is only reachable after Surf (owner, 1 December).
 
 ### Starting and finishing work
 

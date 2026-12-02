@@ -264,6 +264,8 @@ For each area:
 | Viridian Forest | Teams changed 5/5, Lv 7–10 (Sammy's lone Pinsir 7 is the closer, tested 30 November with Bulbasaur 10 and Vulpix 4 entering: right difficulty; no trainer Pineco with Self-Destruct here; owner's first test: Lv 8 trainers were too hard for a Lv 9 Squirtle and Lv 4 Vulpix, Pinsir 6 too easy for a Lv 11 Squirtle); wild tables changed 1/1, Lv 3–8 (Spinarak and Ledyba now 4–5); gatehouses: south fine as is, north has the Bug Catcher leader who gives SILVER POWDER for beating all 5 (done 30 November, to test) | ☐ | ☐ | ☐ |
 | Pewter City | Teams changed 1/2, Lv 10–14; wild tables changed 1/1, Lv 3–6; 1 new map; **30 November:** text fixes done, city sign moved to the south entrance, POLIWAG out of the grass (to test). Brock's Zubat stays (anime reference); Liam stays. BERRY prices set and ENIGMA BERRY removed from Celadon; OLD ROD POLIWAG 70% / GOLDEEN 30% in Viridian and Pallet with new fisherman line (to test). **Brock tested 30 November:** CHARMANDER 14 + SUNKERN 11 lost (fine), adding POLIWAG 10 won losing one Pokémon: right difficulty for the CHARMANDER route. Grass 3 levels above the earlier table (RATTATA 6–7, HOOTHOOT 7, SUNKERN 6–8, VULPIX 7–9, to test); the rest tested. Owner: Onix (Sturdy, stronger Rock Tomb) should be tough even for BULBASAUR and SQUIRTLE | ☐ | ☐ | ☐ |
 
+**Water sweep (owner, 1 December):** revise every Good Rod, Super Rod and surfing table together in one later pass (Route 4 showed they are still mostly the original ones; OLD ROD tables were already done).
+
 **Rival overhaul (owner, 30 November):** rework every rival fight together in one pass later, not area by area.
 
 **Battle items to phase out (owner, 1 December):** X ATTACK, X DEFEND, X SPEED, X SPECIAL, X ACCURACY, DIRE HIT and GUARD SPEC. are useless now (no Bag in trainer battles), so swap them out as each area comes up and flag any new ones found. Found so far:
@@ -278,7 +280,7 @@ For each area:
 |---|---|---|---|---|
 | Route 3 | Teams changed 5/6 (Colton and Greg removed), Lv 10–14; wild tables changed 1/1, Lv 5–10: Spearow 8–10, Pidgey 8, Nidoran♂ 8–9, Teddiursa 9, Mankey 9, Phanpy 9, Jigglypuff 5–9, Nidoran♀ 8 (30 November; tested with SQUIRTLE 14, NIDORAN 13, HOPPIP 13: felt good; owner moved CALVIN to x 23, y 6) | ☐ | ☐ | ☐ |
 | Mt. Moon | **Tested 1 December** (owner, with about WARTORTLE 16, NIDORAN♂ 15, HOPPIP 14): wild 1F 8–15, B1F 5–10 (unchanged, PARAS 99%), B2F 9–12; teams changed 10/12, Lv 11–14 (IRIS Clefairy 14 and the first Rocket Grunt unchanged; Grunt 2 stays at 11 on purpose); JOSH and ROBBY are now Ruin Maniacs MOONY and REMUS | ☐ | ☐ | ☐ |
-| Route 4 | Teams changed 0/1, Lv 31; wild tables changed 1/1, Lv 10–13 | ☐ | ☐ | ☐ |
+| Route 4 | **Reviewed 1 December: no changes.** Grass Lv 10–13 kept; Lass CRISSY (Lv 31) stays, she's only reachable after Surf; Mega Punch and Mega Kick tutors stay. Good Rod, Super Rod and surfing tables wait for the water sweep below | ☐ | ☑ | ☑ |
 | Cerulean City | Teams changed 4/7, Lv 15–23; rival fight; wild tables changed 1/1, Lv 15–19; 2 new maps | ☐ | ☐ | ☐ |
 
 #### Part 3: to Lt. Surge
