@@ -206,9 +206,9 @@
 #define FLAG_GOT_MUSEUM_ROOT_FOSSIL 0x0BC // Pewter Museum 1F: Hoenn scientist, for showing an OMASTAR
 #define FLAG_GOT_SUN_STONE_ROUTE25 0x0BD // was FLAG_0x0BD: Route 25 scientist gave the SUN STONE
 #define FLAG_GOT_DEXNAV          0x0BE // BILL gave the DEXNAV at Vermilion
-#define FLAG_0x0BF               0x0BF
-#define FLAG_0x0C0               0x0C0
-#define FLAG_0x0C1               0x0C1
+#define FLAG_HIDE_CERULEAN_CITY_TM11 0x0BF // was FLAG_0x0BF: Cerulean City TM11 item ball (southwest grass)
+#define FLAG_GOT_ROUTE5_QUICK_BALLS 0x0C0 // was FLAG_0x0C0: Route 5 little boy gave 5 QUICK BALLs
+#define FLAG_GOT_ROUTE5_WIDE_LENS 0x0C1 // was FLAG_0x0C1: card shop scientist gave the WIDE LENS (caught every Route 5 POKeMON)
 #define FLAG_0x0C2               0x0C2
 #define FLAG_0x0C3               0x0C3
 #define FLAG_0x0C4               0x0C4

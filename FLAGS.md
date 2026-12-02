@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (1 December 2026): `FLAG_0x0BF`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (2 December 2026): `FLAG_0x0C2` to `FLAG_0x0C4`; `VAR_0x408E` to `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -24,6 +24,9 @@ Free and checked (1 December 2026): `FLAG_0x0BF`. The temporary flags (`FLAG_TEM
 | 0x0BD | `FLAG_GOT_SUN_STONE_ROUTE25` (was `FLAG_0x0BD`) | Route 25 SCIENTIST gave the SUN STONE |
 | 0x0B6 | `FLAG_CUT_TREE_CERULEAN` (was `FLAG_0x0B6`) | Cerulean City Cut tree stays cut once cut |
 | 0x4AB | `FLAG_GOT_CHERI_BERRY_PALLET` | Pallet Town berry kid (it used `FLAG_0x900`, the save's last flag, before) |
+| 0x0BF | `FLAG_HIDE_CERULEAN_CITY_TM11` (was `FLAG_0x0BF`) | Cerulean City TM11 item ball in the southwest grass |
+| 0x0C0 | `FLAG_GOT_ROUTE5_QUICK_BALLS` (was `FLAG_0x0C0`) | Route 5 little boy gave 5 QUICK BALLs |
+| 0x0C1 | `FLAG_GOT_ROUTE5_WIDE_LENS` (was `FLAG_0x0C1`) | Card shop scientist gave the WIDE LENS for catching every Route 5 POKéMON |
 
 Variables (also saved):
 

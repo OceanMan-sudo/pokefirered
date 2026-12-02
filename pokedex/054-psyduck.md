@@ -70,7 +70,7 @@
 | Route 25 | Super Rod | 15–35 | 5% |
 | Route 25 | Surfing | 20–40 | 100% |
 | Route 4 | Super Rod | 25–35 | 1% |
-| Route 5 | Grass | 15 | 20% |
+| Route 5 | Grass | 15–16 | 20% |
 | Route 6 | Grass | 14–16 | 19% |
 | Route 6 | Super Rod | 15–35 | 5% |
 | Route 6 | Surfing | 20–40 | 100% |

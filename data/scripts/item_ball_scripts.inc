@@ -190,8 +190,12 @@ SafariZone_East_EventScript_ItemFullRestore::
 	finditem ITEM_FULL_RESTORE
 	end
 
-SafariZone_East_EventScript_ItemTM11::
+CeruleanCity_EventScript_ItemTM11::
 	finditem ITEM_TM11
+	end
+
+SafariZone_East_EventScript_ItemTM36::
+	finditem ITEM_TM36
 	end
 
 SafariZone_East_EventScript_ItemLeafStone::

@@ -28,7 +28,7 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 11 | Grass | 14 | 20% |
-| Route 5 | Grass | 13–16 | 20% |
+| Route 5 | Grass | 15–16 | 20% |
 
 - In-game trade for Spearow
 

@@ -81,7 +81,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM08 | BULK UP | Silph Co 7F (item ball) |
 | TM09 | BULLET SEED | Mt Moon 1F (item ball) |
 | TM10 | HIDDEN POWER | Viridian City House Of Nuzlocke (given or found (script)) |
-| TM11 | SUNNY DAY | Safari Zone East (item ball) |
+| TM11 | SUNNY DAY | Cerulean City (item ball) |
 | TM12 | TAUNT | Rocket Hideout B2F (item ball) |
 | TM13 | ICE BEAM | **nowhere yet** |
 | TM14 | BLIZZARD | Pokemon Mansion B1F (item ball) |
@@ -106,7 +106,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM33 | REFLECT | **nowhere yet** |
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) |
 | TM35 | FLAMETHROWER | **nowhere yet** |
-| TM36 | SLUDGE BOMB | Five Island Rocket Warehouse (item ball) |
+| TM36 | SLUDGE BOMB | Five Island Rocket Warehouse (item ball); Safari Zone East (item ball) |
 | TM37 | SANDSTORM | Victory Road 2F (item ball) |
 | TM38 | FIRE BLAST | Cinnabar Island Gym (given or found (script)) |
 | TM39 | ROCK TOMB | Pewter City Gym (given or found (script)) |

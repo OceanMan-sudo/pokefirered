@@ -59,11 +59,11 @@ Route25_Text_ChadDefeat::
     .string "My little ones did their best…$"
 
 Route25_Text_ChadPostBattle::
-    .string "When I'm too busy to train them, I\n"
-    .string "leave my POKéMON at the DAY CARE\l"
-    .string "on ROUTE 5.\p"
-    .string "They always come back a little\n"
-    .string "stronger!$"
+    .string "There's a DAY CARE on ROUTE 5 where\n"
+    .string "you can drop off two of your\l"
+    .string "POKéMON.\p"
+    .string "Sometimes, the DAY CARE will even\n"
+    .string "find an EGG!$"
 
 Route25_Text_HaleyIntro::
     .string "Raising POKéMON from the moment\n"
