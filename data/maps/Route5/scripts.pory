@@ -1,0 +1,40 @@
+mapscripts Route5_MapScripts {}
+
+raw `
+Route5_EventScript_UndergroundPathSign::
+	msgbox Route5_Text_UndergroundPathSign, MSGBOX_SIGN
+	end
+`
+
+# Bottom left: a fidgety little boy who gives 5 QUICK BALLs once (owner, 2 December)
+script Route5_EventScript_QuickBallBoy {
+    lock
+    faceplayer
+    if (flag(FLAG_GOT_ROUTE5_QUICK_BALLS)) {
+        msgbox(format("Zoom! Zoom! Did you try 'em yet? Throw a QUICK BALL right when the battle starts! Fast, fast, FAST!\pGotta go, gotta go!"))
+        release
+        end
+    }
+    msgbox(format("Hi! Hi! Hi! I'm the fastest kid on ROUTE 5! I can't sit still! Nope! Never!\pYou look kinda slow. No offense! Here, take these! Quick, quick!"))
+    checkitemspace(ITEM_QUICK_BALL, 5)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Aww, your BAG's all full! Come back fast, okay?"))
+        release
+        end
+    }
+    giveitem(ITEM_QUICK_BALL, 5)
+    setflag(FLAG_GOT_ROUTE5_QUICK_BALLS)
+    msgbox(format("QUICK BALLs work best if you throw 'em right when the battle starts! Zoom!"))
+    release
+    end
+}
+
+script Route5_EventScript_Picnicker {
+    msgbox(format("The POKéMON TRADING CARD GAME has taken off like a rocket.\pThis new CARD SHOP opened up recently due to demand. You should check it out.\pAll of the people in there are very friendly!"), MSGBOX_NPC)
+    end
+}
+
+script Route5_EventScript_Beauty {
+    msgbox(format("The DAY CARE can watch up to two of your POKéMON at a time.\pI've heard that you might sometimes find an EGG if you leave your POKéMON there long enough."), MSGBOX_NPC)
+    end
+}
