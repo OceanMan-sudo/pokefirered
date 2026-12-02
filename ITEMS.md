@@ -106,7 +106,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM33 | REFLECT | **nowhere yet** |
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) |
 | TM35 | FLAMETHROWER | **nowhere yet** |
-| TM36 | SLUDGE BOMB | Five Island Rocket Warehouse (item ball); Safari Zone East (item ball) |
+| TM36 | SLUDGE BOMB | Safari Zone East (item ball) |
 | TM37 | SANDSTORM | Victory Road 2F (item ball) |
 | TM38 | FIRE BLAST | Cinnabar Island Gym (given or found (script)) |
 | TM39 | ROCK TOMB | Pewter City Gym (given or found (script)) |
