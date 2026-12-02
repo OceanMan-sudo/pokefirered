@@ -35,8 +35,6 @@
 | Safari Zone North | Grass | 30 | 20% |
 | Safari Zone West | Grass | 22 | 20% |
 
-- In-game trade for Nidoran♀
-
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

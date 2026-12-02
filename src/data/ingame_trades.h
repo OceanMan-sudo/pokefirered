@@ -31,37 +31,23 @@ static const struct InGameTrade sInGameTrades[] = {
         .sheen = 10,
         .requestedSpecies = SPECIES_SMOOCHUM
     }, 
-    [INGAME_TRADE_NIDORAN] = 
+    // Underground Path north entrance (Route 5 side), SAIGE: her SEEL "PIER" for your MARILL
+    // (owner, 2 December; was MS. NIDO / MR. NIDO for a NIDORAN). Same in both versions.
+    [INGAME_TRADE_PIER] = 
     {
-#if defined(FIRERED)
-        .nickname = _("MS. NIDO"),
-        .species = SPECIES_NIDORAN_F,
-        .ivs = {22, 18, 25, 19, 15, 22},
+        .nickname = _("PIER"),
+        .species = SPECIES_SEEL,
+        .ivs = {24, 15, 22, 16, 23, 22},
         .abilityNum = 0,
         .otId = 63184,
         .conditions = {5, 5, 5, 5, 30},
-        .personality = 0x4c970b89,
+        .personality = 0x482cac89,
         .heldItem = ITEM_TINY_MUSHROOM,
         .mailNum = 255,
         .otName = _("SAIGE"),
         .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_NIDORAN_M
-#elif defined(LEAFGREEN)
-        .nickname = _("MR. NIDO"),
-        .species = SPECIES_NIDORAN_M,
-        .ivs = {19, 25, 18, 22, 22, 15},
-        .abilityNum = 0,
-        .otId = 63184,
-        .conditions = {30, 5, 5, 5, 5},
-        .personality = 0x4c970b9e,
-        .heldItem = ITEM_TINY_MUSHROOM,
-        .mailNum = 255,
-        .otName = _("SAIGE"),
-        .otGender = FEMALE,
-        .sheen = 10,
-        .requestedSpecies = SPECIES_NIDORAN_F
-#endif
+        .requestedSpecies = SPECIES_MARILL
     }, 
     [INGAME_TRADE_FARFETCHD] = 
     {

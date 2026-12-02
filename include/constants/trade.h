@@ -12,7 +12,7 @@
 // In-game Trade IDs
 #define INGAME_TRADE_MR_MIME   0
 #define INGAME_TRADE_IGGLYBUFF 1 // was INGAME_TRADE_JYNX
-#define INGAME_TRADE_NIDORAN   2  // M or F depending on version
+#define INGAME_TRADE_PIER      2  // was INGAME_TRADE_NIDORAN: SAIGE's SEEL "PIER" for a MARILL (Underground Path north entrance)
 #define INGAME_TRADE_FARFETCHD 3
 #define INGAME_TRADE_NIDORINOA 4  // Nidorino or Nidorina depending on version
 #define INGAME_TRADE_LICKITUNG 5

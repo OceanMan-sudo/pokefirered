@@ -610,7 +610,7 @@
 #define FLAG_DID_MIMIEN_TRADE                            0x248
 #define FLAG_BOUGHT_MAGIKARP                             0x249
 #define FLAG_DID_MELEE_TRADE                             0x24A // was FLAG_DID_ZYNX_TRADE
-#define FLAG_DID_MS_NIDO_TRADE                           0x24B
+#define FLAG_DID_MS_NIDO_TRADE                           0x24B // now the SEEL "PIER" trade (Underground Path north entrance)
 #define FLAG_0x24C                                       0x24C
 #define FLAG_DID_CH_DING_TRADE                           0x24D
 #define FLAG_GOT_TM38_FROM_BLAINE                        0x24E

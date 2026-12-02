@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Route 5** ([plan](docs/owner_notes/2026-12-02_route5_and_card_shop.md)): everything built on 2 December tested by the owner. Last bits: the two Route 5 sign events (card shop at (26, 11), Day Care at (26, 25); scripts `Route5_EventScript_CardShopSign` and `_DayCareSign` are ready) and the Five Island PP UP to test. The card trade partners wait until we reach their areas. Next: the Underground Path |
+| Current focus | **Route 5** ([plan](docs/owner_notes/2026-12-02_route5_and_card_shop.md)): everything built on 2 December tested by the owner, except the last bits waiting for his test: the two Route 5 signs, the Five Island PP UP, and SAIGE's new trade (SEEL "PIER" for a MARILL). The card trade partners wait until we reach their areas. Next: the Underground Path |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
