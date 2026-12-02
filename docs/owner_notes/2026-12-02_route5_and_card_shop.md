@@ -99,3 +99,11 @@ Mewtwo for Charizard
 
 These would all be key items that are removed upon trade. Only the Charizard is kept at the end of the quest. Let me know what would be needed to do this. We can remove some Hoenn items to make room. Suggest items for removal.
 
+
+## Decisions (2 December, answers to Claude's questions)
+
+- Quest prize: the MYSTIC TICKET (Navel Rock, Ho-Oh and Lugia). The ferry only runs once the Sevii Islands open, so the last trades should come late.
+- The Five Island Rocket Warehouse TM36 ball becomes an item instead; which item is still to choose.
+- Route 25 breeder CHAD's line: "There's a DAY CARE on ROUTE 5 where you can drop off two of your POKéMON. Sometimes, the DAY CARE will even find an EGG!"
+- The egg-giving woman outside the Route 5 Day Care uses WOMAN_3 (curly hair, apron).
+- Card key items reuse unused Hoenn key items: CONTEST PASS, WAILMER PAIL, DEVON GOODS, SOOT SACK, BASEMENT KEY, POKéBLOCK CASE, LETTER.
