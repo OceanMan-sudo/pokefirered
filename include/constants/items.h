@@ -280,15 +280,15 @@
 #define ITEM_GOOD_ROD 263
 #define ITEM_SUPER_ROD 264
 #define ITEM_SS_TICKET 265
-#define ITEM_CONTEST_PASS 266
+#define ITEM_RATTATA_CARD 266 // was ITEM_CONTEST_PASS (unused Hoenn key item): Route 5 card shop quest
 #define ITEM_10B 267
-#define ITEM_WAILMER_PAIL 268
-#define ITEM_DEVON_GOODS 269
-#define ITEM_SOOT_SACK 270
-#define ITEM_BASEMENT_KEY 271
+#define ITEM_STARMIE_CARD 268 // was ITEM_WAILMER_PAIL (unused Hoenn key item): Route 5 card shop quest
+#define ITEM_TAUROS_CARD 269 // was ITEM_DEVON_GOODS (unused Hoenn key item): Route 5 card shop quest
+#define ITEM_GYARADOS_CARD 270 // was ITEM_SOOT_SACK (unused Hoenn key item): Route 5 card shop quest
+#define ITEM_HITMONCHAN_CARD 271 // was ITEM_BASEMENT_KEY (unused Hoenn key item): Route 5 card shop quest
 #define ITEM_ACRO_BIKE 272
-#define ITEM_POKEBLOCK_CASE 273
-#define ITEM_LETTER 274
+#define ITEM_MEWTWO_CARD 273 // was ITEM_POKEBLOCK_CASE (unused Hoenn key item): Route 5 card shop quest
+#define ITEM_CHARIZARD_CARD 274 // was ITEM_LETTER (unused Hoenn key item): Route 5 card shop quest
 #define ITEM_EON_TICKET 275
 #define ITEM_RED_ORB 276
 #define ITEM_BLUE_ORB 277

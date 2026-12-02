@@ -16,7 +16,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | EXPERT BELT | **nowhere yet** |
 | MUSCLE BAND | **nowhere yet** |
 | WISE GLASSES | **nowhere yet** |
-| WIDE LENS | **nowhere yet** |
+| WIDE LENS | Route 5 Local Card Shop (given or found (script)) |
 | ROCKY HELMET | **nowhere yet** |
 | ASSAULT VEST | **nowhere yet** |
 | BRIGHTPOWDER | Saffron City Battle House (given or found (script)) |

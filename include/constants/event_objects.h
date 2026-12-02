@@ -160,8 +160,10 @@
 #define OBJ_EVENT_GFX_JUMPLUFF 156
 #define OBJ_EVENT_GFX_OFFICER_JENNY 157
 #define OBJ_EVENT_GFX_OCTILLERY 158
+#define OBJ_EVENT_GFX_FLAREON 159
+#define OBJ_EVENT_GFX_CARD_SHOP_OWNER 160
 
-#define NUM_OBJ_EVENT_GFX     159
+#define NUM_OBJ_EVENT_GFX     161
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

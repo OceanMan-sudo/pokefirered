@@ -10,6 +10,7 @@ s32 CountDigits(s32 number);
 void TV_PrintIntToStringVar(u8 varidx, s32 number);
 u16 GetStarterSpecies(void);
 u16 CountUnbeatenTrainersOnMap(void);
+u16 CountUncaughtWildSpecies(void);
 bool8 IsBButtonHeld(void);
 bool8 PartyHasSpecies(void);
 void GiveAwayPartyMon(void);

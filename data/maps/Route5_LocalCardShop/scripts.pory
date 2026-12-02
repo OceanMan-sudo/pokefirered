@@ -1,0 +1,147 @@
+# Route 5 local card shop (owner's people and lines, 2 December 2026)
+mapscripts Route5_LocalCardShop_MapScripts {}
+
+# ---- The shop owner: starts the card trading quest and takes the BASE SET CHARIZARD at the end.
+# VAR_CARD_SHOP_QUEST: 0 not started, 1 has had the RATTATA CARD, 2 got the MYSTIC TICKET.
+script Route5_LocalCardShop_EventScript_Owner {
+    lock
+    faceplayer
+    if (var(VAR_CARD_SHOP_QUEST) == 2) {
+        msgbox(format("I still can't believe I got to see a real BASE SET CHARIZARD!\pEnjoy your trip to NAVEL ROCK. Tell me what you find there!"))
+        release
+        end
+    }
+    if (var(VAR_CARD_SHOP_QUEST) == 1) {
+        checkitem(ITEM_CHARIZARD_CARD, 1)
+        if (var(VAR_RESULT) == TRUE) {
+            goto(Route5_LocalCardShop_EventScript_OwnerSeesCharizard)
+        }
+        msgbox(format("Have you been collecting rare POKéMON cards?\pThe rarest of them all is the legendary BASE SET CHARIZARD.\pWhat I wouldn't give to see one in person someday…"))
+        release
+        end
+    }
+    msgbox(format("Welcome to my CARD SHOP!\pSay, have you ever heard of the POKéMON TRADING CARD GAME?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == YES) {
+        msgbox(format("You have?! Of course you have! How could you not? The TRADING CARD GAME is everywhere!"))
+    } else {
+        msgbox(format("You haven't?! Where have you been?! It's the latest craze sweeping the world!\pPeople collect and trade cards featuring their favorite POKéMON. You can even battle with them!"))
+    }
+    msgbox(format("I've been collecting cards for years. Opening my very own CARD SHOP has been a dream come true!\pSay, why don't I help you start a collection of your own?\pHere! Your first POKéMON card!"))
+    giveitem_msg(Route5_LocalCardShop_Text_ReceivedRattataCard, ITEM_RATTATA_CARD)
+    setvar(VAR_CARD_SHOP_QUEST, 1)
+    msgbox(format("It may be a common card, but every collection has to start somewhere!\pTry trading it with someone on your travels. You never know what you might get in return!\pThat's the beauty of collecting!\pOf course, the crown jewel of any collection is the legendary BASE SET CHARIZARD.\pI've heard stories of collectors traveling across the region just to get their hands on one!\pWhat I wouldn't give to see one in person someday…"))
+    release
+    end
+}
+
+script Route5_LocalCardShop_EventScript_OwnerSeesCharizard {
+    msgbox(format("Wait… Is that…?!\pThe BASE SET CHARIZARD?! A real one?!\pI've waited my whole life to see this card in person… Thank you, {PLAYER}!\pYou've got the heart of a true collector. You deserve something just as rare.\pAn old collector once gave me this ticket. They say a POKéMON that shines like a holo card waits at NAVEL ROCK.\pI want you to have it!"))
+    giveitem_msg(Route5_LocalCardShop_Text_ReceivedMysticTicket, ITEM_MYSTIC_TICKET)
+    setflag(FLAG_ENABLE_SHIP_NAVEL_ROCK)
+    setvar(VAR_CARD_SHOP_QUEST, 2)
+    msgbox(format("Show the MYSTIC TICKET at the SEAGALLOP FERRY in VERMILION CITY's port.\pAnd keep that CHARIZARD safe. It belongs in your collection!"))
+    release
+    end
+}
+
+text Route5_LocalCardShop_Text_ReceivedRattataCard { format("{PLAYER} received the RATTATA CARD!") }
+text Route5_LocalCardShop_Text_ReceivedMysticTicket { format("{PLAYER} received the MYSTIC TICKET!") }
+
+# ---- Shoppers
+script Route5_LocalCardShop_EventScript_Youngster {
+    msgbox(format("I'll never forget my dad getting me and my brothers our first structure deck at the local drug store.\pIt had a holographic First Edition MACHAMP!"), MSGBOX_NPC)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_Woman {
+    lock
+    faceplayer
+    msgbox(format("My favorite POKéMON card is the JUNGLE SET FLAREON!\pThe artwork is so cool, isn't that right FLAREON?"))
+    playmoncry(SPECIES_FLAREON, CRY_MODE_NORMAL)
+    waitmoncry
+    release
+    end
+}
+
+script Route5_LocalCardShop_EventScript_Flareon {
+    lock
+    faceplayer
+    playmoncry(SPECIES_FLAREON, CRY_MODE_NORMAL)
+    msgbox(format("FLAREON: Flaaa!"))
+    waitmoncry
+    release
+    end
+}
+
+script Route5_LocalCardShop_EventScript_CooltrainerF {
+    msgbox(format("Collecting POKéMON cards is a wonderful hobby!\pBut the game has gotten very popular to the point where people have been buying them all up just to sell cards for ridiculous prices.\pIt's a shame, really. Some kids can't even get their hands on a single pack anymore.\pI wish more people collected cards for the joy of it, rather than the money."), MSGBOX_NPC)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_CooltrainerM {
+    msgbox(format("Remember kids: scalpers aren't people so feel free to throw batteries at them whenever you spot one!"), MSGBOX_NPC)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_Lass {
+    msgbox(format("Those four guys in the corner over there kind of smell…"), MSGBOX_NPC)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_SuperNerd {
+    msgbox(format("POKéMON isn't the only card game we play around here.\pThere is this one Ancient Egyptian children's card game that a lot of grown men in their 30's play.\pIt's loads of fun when you're winning and no fun at all when you're losing.\pMy favorite part is watching my opponent spend ten minutes building a board only for me to dump two LAVA GOLEMS on their side of the field.\pIt's a game of intelligence, you see."), MSGBOX_NPC)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_BaldingMan {
+    msgbox(format("Wait, WHAT?!\pSo I discard a card to activate this effect, but that's not actually part of the effect? It's a COST?!\pBut if you negate the effect, I don't get my card back?!\pAnd what's with all these semicolons?! I'm playing a card game, not taking a grammar exam!"), MSGBOX_NPC)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_FatMan {
+    msgbox(format("Get a load of this guy. He doesn't know the difference between cost and effect.\pI bet he doesn't even realize his MIRRORJADE THE ICEBLADE DRAGON forgot it was fusion summoned."), MSGBOX_NPC)
+    end
+}
+
+# ---- Scientist: WIDE LENS for catching every POKéMON on Route 5 (CountUncaughtWildSpecies)
+script Route5_LocalCardShop_EventScript_Scientist {
+    lock
+    faceplayer
+    if (flag(FLAG_GOT_ROUTE5_WIDE_LENS)) {
+        msgbox(format("This WIDE LENS sure helps. Now, back to reading children's trading cards."))
+        release
+        end
+    }
+    setvar(VAR_0x8004, MAP_GROUP(ROUTE5))
+    setvar(VAR_0x8005, MAP_NUM(ROUTE5))
+    specialvar(VAR_RESULT, CountUncaughtWildSpecies)
+    if (var(VAR_RESULT) != 0) {
+        buffernumberstring(STR_VAR_1, VAR_RESULT)
+        msgbox(format("The text on these cards can be hard to read. Thankfully, I have a new lens for my glasses that helps out a lot.\pMy prescription gave me a spare lens. Say, if you're able to catch every POKéMON on ROUTE 5, I'll give it to you.\pYou still have {STR_VAR_1} kinds to catch there."))
+        release
+        end
+    }
+    msgbox(format("That's all of them! Way to go.\pHere, take this WIDE LENS. It'll improve your POKéMON's accuracy!"))
+    checkitemspace(ITEM_WIDE_LENS, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Oh, your BAG is full. Come back when you have room."))
+        release
+        end
+    }
+    giveitem(ITEM_WIDE_LENS)
+    setflag(FLAG_GOT_ROUTE5_WIDE_LENS)
+    msgbox(format("Now, back to reading children's trading cards."))
+    release
+    end
+}
+
+# ---- Things to look at
+script Route5_LocalCardShop_EventScript_DisplayCase {
+    msgbox(format("There are tons of rare TRADING CARDS on display!"), MSGBOX_SIGN)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_Binders {
+    msgbox(format("They have all sorts of different trading cards in these binders."), MSGBOX_SIGN)
+    end
+}

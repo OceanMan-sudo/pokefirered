@@ -244,7 +244,7 @@ for y in range(2, 10):
 BLOCK = {(x, y) for x in (2, 3) for y in (1, 2)} | {(x, y) for x in (4, 5) for y in (1, 2)} \
       | {(x, y) for x in range(7, 11) for y in range(1, 5)} | {(11, 3), (11, 4)}
 for (tx, ty) in ((2, 4), (2, 7), (9, 7)): BLOCK |= {(tx, ty), (tx+1, ty), (tx, ty+1), (tx+1, ty+1)}
-BLOCK |= {(1, 4), (4, 5), (1, 8), (4, 7), (8, 7), (11, 8), (11, 7), (8, 8)}
+BLOCK |= {(1, 4), (4, 4), (1, 5), (4, 5), (1, 7), (4, 7), (1, 8), (4, 8), (8, 7), (11, 7), (8, 8), (11, 8)}
 blocks = b""
 for y in range(H):
     for x in range(W):

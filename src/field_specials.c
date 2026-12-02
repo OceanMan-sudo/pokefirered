@@ -27,6 +27,7 @@
 #include "script_menu.h"
 #include "data.h"
 #include "pokedex.h"
+#include "wild_encounter.h"
 #include "text_window.h"
 #include "menu.h"
 #include "mystery_gift.h"
@@ -2743,4 +2744,52 @@ void GiveAwayPartyMon(void)
     CompactPartySlots();
     CalculatePlayerPartyCount();
     gSpecialVar_Result = TRUE;
+}
+
+// Counts the species in a map's wild tables (grass, water, Rock Smash and fishing) that the player
+// has not caught. VAR_0x8004 = map group, VAR_0x8005 = map number. Each species is counted once.
+// Used by "catch every POKeMON in an area" rewards (first: the Route 5 card shop scientist).
+u16 CountUncaughtWildSpecies(void)
+{
+    u16 checked[LAND_WILD_COUNT + WATER_WILD_COUNT + ROCK_WILD_COUNT + FISH_WILD_COUNT];
+    const struct WildPokemonInfo *infos[4];
+    u8 counts[4];
+    u16 numChecked = 0, uncaught = 0;
+    u16 i, j, k, n, species;
+
+    counts[0] = LAND_WILD_COUNT;
+    counts[1] = WATER_WILD_COUNT;
+    counts[2] = ROCK_WILD_COUNT;
+    counts[3] = FISH_WILD_COUNT;
+    for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
+    {
+        if (gWildMonHeaders[i].mapGroup != gSpecialVar_0x8004 || gWildMonHeaders[i].mapNum != gSpecialVar_0x8005)
+            continue;
+        infos[0] = gWildMonHeaders[i].landMonsInfo;
+        infos[1] = gWildMonHeaders[i].waterMonsInfo;
+        infos[2] = gWildMonHeaders[i].rockSmashMonsInfo;
+        infos[3] = gWildMonHeaders[i].fishingMonsInfo;
+        for (j = 0; j < 4; j++)
+        {
+            if (infos[j] == NULL)
+                continue;
+            for (k = 0; k < counts[j]; k++)
+            {
+                species = infos[j]->wildPokemon[k].species;
+                if (species == SPECIES_NONE)
+                    continue;
+                for (n = 0; n < numChecked; n++)
+                {
+                    if (checked[n] == species)
+                        break;
+                }
+                if (n < numChecked || numChecked >= ARRAY_COUNT(checked))
+                    continue;
+                checked[numChecked++] = species;
+                if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
+                    uncaught++;
+            }
+        }
+    }
+    return uncaught;
 }

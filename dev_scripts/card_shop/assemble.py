@@ -48,8 +48,11 @@ put(11, 1, 10, 1, 1, 5, keep_rows=1)
 # play tables and stools
 for (tx, ty) in ((2, 4), (2, 7), (9, 7)):
     put(1, 9, tx, ty, 2, 2)
-for (sc, sr, x, y) in ((1, 5, 1, 4), (3, 10, 4, 5), (3, 10, 1, 8), (2, 11, 4, 7), (1, 5, 8, 7), (2, 11, 11, 8),
-                       (3, 10, 11, 7), (3, 10, 8, 8)):   # last two added by the owner in Porymap
+# Four stools at every table (the owner added the extra ones in Porymap, 2 December)
+PEACH, PINK = (1, 5), (3, 10)
+for (x, y), (sc, sr) in {(1, 4): PEACH, (4, 4): PEACH, (1, 5): PINK, (4, 5): PINK,
+                         (1, 7): PEACH, (4, 7): PINK, (1, 8): PINK, (4, 8): PEACH,
+                         (8, 7): PEACH, (11, 7): PINK, (8, 8): PINK, (11, 8): PEACH}.items():
     put(sc, sr, x, y)
 # primary pieces: plant, mat, black
 PRIM[3][11], PRIM[4][11] = 87, 95

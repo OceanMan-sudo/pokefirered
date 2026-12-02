@@ -193,7 +193,7 @@
 
 #define VAR_LAST_REPEL_USED        0x408C // item id, for the "use another?" prompt
 #define VAR_LAST_BALL_THROWN       0x408D // item id, offered by R in wild battles
-#define VAR_0x408E                 0x408E
+#define VAR_CARD_SHOP_QUEST        0x408E // was VAR_0x408E: Route 5 card shop quest (0 not started, 1 has the RATTATA CARD, 2 got the MYSTIC TICKET)
 #define VAR_0x408F                 0x408F
 #define VAR_0x4090                 0x4090
 #define VAR_0x4091                 0x4091
