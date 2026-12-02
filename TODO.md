@@ -294,7 +294,7 @@ For each area:
 | Route 5 | Wild tables changed 1/1, Lv 10–16; Wrong door (BUG-09) | ☐ | ☐ | — |
 | Route 6 | Teams changed 0/6, Lv 16–20; wild tables changed 1/1, Lv 12–16 | ☐ | ☐ | ☐ |
 | Underground Paths | No trainers or wild Pokémon | ☐ | — | — |
-| Vermilion City | Teams changed 1/4, Lv 21–26; wild tables changed 0/1; 2 new maps; Rod and fossil hints (BUG-07); **remind: review every in-game trade here (owner, 30 November; the Route 2 Mr. Mime trade for Abra is less special now that Mr. Mime is wild on Route 15)** | ☐ | ☐ | ☐ |
+| Vermilion City | Teams changed 1/4, Lv 21–26; wild tables changed 0/1; 2 new maps; Rod and fossil hints (BUG-07); **remind: review every in-game trade here; rule from 1 December: trade for Gen 1–2 Pokémon that are hard or impossible to catch; Cerulean done (owner, 30 November; the Route 2 Mr. Mime trade for Abra is less special now that Mr. Mime is wild on Route 15)** | ☐ | ☐ | ☐ |
 | S.S. Anne | Teams changed 0/16, Lv 17–23; rival fight; wild tables changed 0/1 | ☐ | ☐ | ☐ |
 
 #### Part 4: to Erika
@@ -444,6 +444,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - Misty: Corsola 21, Psyduck 20, Starmie 23 holding an ORAN BERRY; LUIS: Horsea 18, Seel 18
   - Rival on Route 22 (first fight): Pidgey 9 and starter 9; in Cerulean: Pidgeotto 18 (Shell Bell), Abra 15, Eevee 17, starter 18 (Oran Berry); his line afterwards says BILL gave him a rare POKéMON
   - House 5 (north row): the old man sells the four herbs; the woman and the board have new lines; a boy outside mentions the shop
+  - House 3 (DONTAE): trade a SMOOCHUM for IGGLYBUFF "MELEE"; check every line (yes, no, wrong POKéMON, after trading). The "always been here" house: the woman and the HIKER face each other across the table
   - OFFICER JENNY in front of the robbed house looks right walking in every direction; the Picnicker beside the Cut tree has her line; the Cut tree stays gone after leaving and coming back
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box

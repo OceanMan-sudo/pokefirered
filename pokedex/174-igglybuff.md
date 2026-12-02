@@ -26,7 +26,7 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- In-game trade for Smoochum
 
 ## Level-up moves
 

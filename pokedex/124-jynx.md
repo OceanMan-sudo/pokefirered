@@ -31,8 +31,6 @@
 | Seafoam Islands B3F | Grass | 26–34 | 20% |
 | Seafoam Islands B4F | Grass | 26–34 | 20% |
 
-- In-game trade for Poliwhirl
-
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |
