@@ -747,13 +747,13 @@ const struct Tileset gTileset_HallOfFame =
 };
 
 
-const struct Tileset gTileset_CardShop =
+const struct Tileset gTileset_Test =
 {
     .isCompressed = TRUE,
     .isSecondary = TRUE,
-    .tiles = gTilesetTiles_CardShop,
-    .palettes = gTilesetPalettes_CardShop,
-    .metatiles = gMetatiles_CardShop,
-    .metatileAttributes = gMetatileAttributes_CardShop,
+    .tiles = gTilesetTiles_Test,
+    .palettes = gTilesetPalettes_Test,
+    .metatiles = gMetatiles_Test,
+    .metatileAttributes = gMetatileAttributes_Test,
     .callback = NULL,
 };
