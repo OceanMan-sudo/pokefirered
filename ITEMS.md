@@ -69,58 +69,58 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 
 ## TMs
 
-| TM | Where |
-|---|---|
-| TM01 | Silph Co 5F (item ball) |
-| TM02 | Victory Road 1F (item ball) |
-| TM03 | Cerulean City Gym (given or found (script)) |
-| TM04 | Saffron City Gym (given or found (script)) |
-| TM05 | Celadon City Department Store 2F (shop); Route 4 (item ball) |
-| TM06 | Fuchsia City Gym (given or found (script)) |
-| TM07 | Victory Road 2F (item ball) |
-| TM08 | Silph Co 7F (item ball) |
-| TM09 | Mt Moon 1F (item ball) |
-| TM10 | Viridian City House Of Nuzlocke (given or found (script)) |
-| TM11 | Safari Zone East (item ball) |
-| TM12 | Rocket Hideout B2F (item ball) |
-| TM13 | **nowhere yet** |
-| TM14 | Pokemon Mansion B1F (item ball) |
-| TM15 | Celadon City Department Store 2F (shop); Route 24 (item ball) |
-| TM16 | **nowhere yet** |
-| TM17 | Power Plant (item ball) |
-| TM18 | Route 15 (item ball) |
-| TM19 | Celadon City Gym (given or found (script)) |
-| TM20 | **nowhere yet** |
-| TM21 | Rocket Hideout B3F (item ball) |
-| TM22 | Pokemon Mansion B1F (item ball) |
-| TM23 | **nowhere yet** |
-| TM24 | **nowhere yet** |
-| TM25 | Power Plant (item ball) |
-| TM26 | Viridian City Gym (given or found (script)) |
-| TM27 | Route 12 North Entrance 2F (given or found (script)) |
-| TM28 | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |
-| TM29 | Saffron City Mr Psychics House (given or found (script)) |
-| TM30 | **nowhere yet** |
-| TM31 | Celadon City Department Store 2F (shop); SSAnne 1F Room 2 (item ball) |
-| TM32 | Safari Zone West (item ball) |
-| TM33 | **nowhere yet** |
-| TM34 | Vermilion City Gym (given or found (script)) |
-| TM35 | **nowhere yet** |
-| TM36 | Five Island Rocket Warehouse (item ball) |
-| TM37 | Victory Road 2F (item ball) |
-| TM38 | Cinnabar Island Gym (given or found (script)) |
-| TM39 | Pewter City Gym (given or found (script)) |
-| TM40 | Route 9 (item ball) |
-| TM41 | Silph Co 4F (item ball) |
-| TM42 | Five Island Memorial Pillar (given or found (script)) |
-| TM43 | Celadon City Department Store 2F (shop); Route 25 (item ball) |
-| TM44 | SSAnne B1F Room 2 (item ball) |
-| TM45 | Celadon City Department Store 2F (shop) |
-| TM46 | Mt Moon B2F (item ball) |
-| TM47 | Safari Zone North (item ball) |
-| TM48 | Route 12 (item ball) |
-| TM49 | Rocket Hideout B4F (item ball) |
-| TM50 | Victory Road 3F (item ball) |
+| TM | Move | Where |
+|---|---|---|
+| TM01 | FOCUS PUNCH | Silph Co 5F (item ball) |
+| TM02 | DRAGON CLAW | Victory Road 1F (item ball) |
+| TM03 | WATER PULSE | Cerulean City Gym (given or found (script)) |
+| TM04 | CALM MIND | Saffron City Gym (given or found (script)) |
+| TM05 | ROAR | Celadon City Department Store 2F (shop); Route 4 (item ball) |
+| TM06 | TOXIC | Fuchsia City Gym (given or found (script)) |
+| TM07 | HAIL | Victory Road 2F (item ball) |
+| TM08 | BULK UP | Silph Co 7F (item ball) |
+| TM09 | BULLET SEED | Mt Moon 1F (item ball) |
+| TM10 | HIDDEN POWER | Viridian City House Of Nuzlocke (given or found (script)) |
+| TM11 | SUNNY DAY | Safari Zone East (item ball) |
+| TM12 | TAUNT | Rocket Hideout B2F (item ball) |
+| TM13 | ICE BEAM | **nowhere yet** |
+| TM14 | BLIZZARD | Pokemon Mansion B1F (item ball) |
+| TM15 | FAE VOICE | Celadon City Department Store 2F (shop); Route 24 (item ball) |
+| TM16 | LIGHT SCREEN | **nowhere yet** |
+| TM17 | PROTECT | Power Plant (item ball) |
+| TM18 | RAIN DANCE | Route 15 (item ball) |
+| TM19 | GIGA DRAIN | Celadon City Gym (given or found (script)) |
+| TM20 | THUNDER WAVE | **nowhere yet** |
+| TM21 | FRUSTRATION | Rocket Hideout B3F (item ball) |
+| TM22 | SOLARBEAM | Pokemon Mansion B1F (item ball) |
+| TM23 | IRON TAIL | **nowhere yet** |
+| TM24 | THUNDERBOLT | **nowhere yet** |
+| TM25 | THUNDER | Power Plant (item ball) |
+| TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) |
+| TM27 | RETURN | Route 12 North Entrance 2F (given or found (script)) |
+| TM28 | DIG | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |
+| TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
+| TM30 | SHADOW BALL | **nowhere yet** |
+| TM31 | BRICK BREAK | Celadon City Department Store 2F (shop); SSAnne 1F Room 2 (item ball) |
+| TM32 | DOUBLE TEAM | Safari Zone West (item ball) |
+| TM33 | REFLECT | **nowhere yet** |
+| TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) |
+| TM35 | FLAMETHROWER | **nowhere yet** |
+| TM36 | SLUDGE BOMB | Five Island Rocket Warehouse (item ball) |
+| TM37 | SANDSTORM | Victory Road 2F (item ball) |
+| TM38 | FIRE BLAST | Cinnabar Island Gym (given or found (script)) |
+| TM39 | ROCK TOMB | Pewter City Gym (given or found (script)) |
+| TM40 | AERIAL ACE | Route 9 (item ball) |
+| TM41 | DAZZLE GLEAM | Silph Co 4F (item ball) |
+| TM42 | FACADE | Five Island Memorial Pillar (given or found (script)) |
+| TM43 | BULLDOZE | Celadon City Department Store 2F (shop); Route 25 (item ball) |
+| TM44 | REST | SSAnne B1F Room 2 (item ball) |
+| TM45 | WILL-O-WISP | Celadon City Department Store 2F (shop) |
+| TM46 | THIEF | Mt Moon B2F (item ball) |
+| TM47 | STEEL WING | Safari Zone North (item ball) |
+| TM48 | X SCISSOR | Route 12 (item ball) |
+| TM49 | DARK PULSE | Rocket Hideout B4F (item ball) |
+| TM50 | OVERHEAT | Victory Road 3F (item ball) |
 
 ## Planned (kept by hand)
 
