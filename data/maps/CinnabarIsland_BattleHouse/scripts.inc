@@ -10,7 +10,7 @@ CinnabarIslandBattleHouseClerk::
 # 6 "data/maps/CinnabarIsland_BattleHouse/scripts.pory"
 	goto_if_set FLAG_0x0B8, CinnabarIslandBattleHouseClerk_1
 # 10 "data/maps/CinnabarIsland_BattleHouse/scripts.pory"
-	checktrainerflag TRAINER_BLACK_BELT_ROGAN
+	checktrainerflag TRAINER_KINDLER_KEVIN
 	goto_if 1, CinnabarIslandBattleHouseClerk_4
 CinnabarIslandBattleHouseClerk_3:
 # 18 "data/maps/CinnabarIsland_BattleHouse/scripts.pory"
@@ -41,13 +41,13 @@ CinnabarIslandBattleHouseClerk_2:
 
 CinnabarIslandBattleHouseClerk_4:
 # 10 "data/maps/CinnabarIsland_BattleHouse/scripts.pory"
-	checktrainerflag TRAINER_HIKER_JONES
+	checktrainerflag TRAINER_SCHOOL_KID_SHELLY
 	goto_if 1, CinnabarIslandBattleHouseClerk_6
 	goto CinnabarIslandBattleHouseClerk_3
 
 CinnabarIslandBattleHouseClerk_6:
 # 10 "data/maps/CinnabarIsland_BattleHouse/scripts.pory"
-	checktrainerflag TRAINER_YOUNGSTER_JAMIE
+	checktrainerflag TRAINER_GUITARIST_GALE
 	goto_if 1, CinnabarIslandBattleHouseClerk_2
 	goto CinnabarIslandBattleHouseClerk_3
 

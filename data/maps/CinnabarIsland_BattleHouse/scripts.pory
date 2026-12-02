@@ -7,7 +7,7 @@ script CinnabarIslandBattleHouseClerk {
         msgbox(format("Congratulations on completing the CERULEAN CITY BATTLE HOUSE. We hope you enjoy your prize!"))
     release 
     end}
-    elif ((defeated(TRAINER_BLACK_BELT_ROGAN)) && (defeated(TRAINER_HIKER_JONES)) && (defeated(TRAINER_YOUNGSTER_JAMIE))){
+    elif ((defeated(TRAINER_KINDLER_KEVIN)) && (defeated(TRAINER_SCHOOL_KID_SHELLY)) && (defeated(TRAINER_GUITARIST_GALE))){
     msgbox(format("Congratulations on defeating each of the trainers in the CERULEAN CITY BATTLE HOUSE! Please accept this SHELL BELL as a reward for completing our challenge!"))
             giveitem(ITEM_CHOICE_BAND, 1)
 msgbox(format("We do hope you enjoy your prize!"))
