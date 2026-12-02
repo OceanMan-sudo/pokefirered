@@ -283,7 +283,7 @@ For each area:
 | Route 3 | Teams changed 5/6 (Colton and Greg removed), Lv 10–14; wild tables changed 1/1, Lv 5–10: Spearow 8–10, Pidgey 8, Nidoran♂ 8–9, Teddiursa 9, Mankey 9, Phanpy 9, Jigglypuff 5–9, Nidoran♀ 8 (30 November; tested with SQUIRTLE 14, NIDORAN 13, HOPPIP 13: felt good; owner moved CALVIN to x 23, y 6) | ☐ | ☐ | ☐ |
 | Mt. Moon | **Tested 1 December** (owner, with about WARTORTLE 16, NIDORAN♂ 15, HOPPIP 14): wild 1F 8–15, B1F 5–10 (unchanged, PARAS 99%), B2F 9–12; teams changed 10/12, Lv 11–14 (IRIS Clefairy 14 and the first Rocket Grunt unchanged; Grunt 2 stays at 11 on purpose); JOSH and ROBBY are now Ruin Maniacs MOONY and REMUS | ☐ | ☐ | ☐ |
 | Route 4 | **Reviewed 1 December: no changes.** Grass Lv 10–13 kept; Lass CRISSY (Lv 31) stays, she's only reachable after Surf; Mega Punch and Mega Kick tutors stay. Good Rod, Super Rod and surfing tables wait for the water sweep below | ☐ | ☑ | ☑ |
-| Cerulean City | **1 December, to test:** Battle House doubles (SHELLY, KEVIN, GALE), herb shop in House 5, Misty and LUIS, both early rival fights, OFFICER JENNY, Picnicker, permanent Cut tree. DIANA (Goldeen 19) and Grunt 5 kept on purpose; wild grass kept (reachable only after the S.S. Ticket) | ☐ | ☐ | ☐ |
+| Cerulean City | **Tested 1 December** (owner, about Lv 16: NIDORINA, SPEAROW, WARTORTLE, SUNKERN) except Misty, who is meant to be fought after BILL. Small follow-ups added afterwards (to check next time): Picnicker faces up, Battle House clerk double-battle line and SUPER NERD, POKéMON CENTER COOLTRAINER (hold B tip), LOLA's husband after the trade, herb shop old woman on the chair; SHELLDER now Water/Ice | ☐ | ☑ | ☑ |
 
 #### Part 3: to Lt. Surge
 
@@ -439,13 +439,14 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - 1F teams: MARCOS Onix 11, Larvitar 13; KENT Ledyba 12, Paras 13; MIRIAM Hoppip, Sunkern 12; JOVAN Dunsparce 14 (Defense Curl, Rage, Glare, Yawn; Rollout was too strong); IRIS Clefairy 14
   - B2F teams: Grunts Rattata/Zubat 13, Houndour/Sentret/Hoothoot 11, Ekans 14, Paras/Sandshrew 13; MIGUEL Grimer 12, Porygon 13
   - Wild: 1F ZUBAT and GEODUDE 8–10, TEDDIURSA and PHANPY 11, PARAS 8–10, CLEFFA 10, rare CLEFAIRY 15; B2F ZUBAT 9/11, TEDDIURSA and PHANPY 11
-- [ ] Cerulean City (1 December). Suggested team: WARTORTLE 20, NIDORINO 19, SKIPLOOM 19, GEODUDE 17.
+- [ ] Cerulean City (1 December; everything tested except Misty and the follow-ups below). Suggested team: WARTORTLE 20, NIDORINO 19, SKIPLOOM 19, GEODUDE 17.
   - Battle House: SHELLY, KEVIN and GALE are double battles; talking to one with only one healthy POKéMON gives their "come back with two" line; beating all three still gives the SHELL BELL
   - Misty: Corsola 21, Psyduck 20, Starmie 23 holding an ORAN BERRY; LUIS: Horsea 18, Seel 18
   - Rival on Route 22 (first fight): Pidgey 9 and starter 9; in Cerulean: Pidgeotto 18 (Shell Bell), Abra 15, Eevee 17, starter 18 (Oran Berry); his line afterwards says BILL gave him a rare POKéMON
   - House 5 (north row): the old man sells the four herbs; the woman and the board have new lines; a boy outside mentions the shop
   - House 3 (the old woman, LOLA): trade a SMOOCHUM for IGGLYBUFF "MELEE"; check every line (yes, no, wrong POKéMON, after trading). The "always been here" house: the woman and the HIKER face each other across the table
   - OFFICER JENNY in front of the robbed house looks right walking in every direction; the Picnicker beside the Cut tree has her line; the Cut tree stays gone after leaving and coming back
+  - Follow-ups: the Picnicker faces up; the Battle House clerk mentions double battles; the SUPER NERD in the lower left; the COOLTRAINER in the POKéMON CENTER; LOLA's husband after the trade; the herb shop old woman sitting on the chair; a SHELLDER shows Water/Ice
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box
   - BULBASAUR learns SWEET SCENT at 3, VINE WHIP at 6, LEECH SEED at 9, POISON POWDER and SLEEP POWDER at 12; the rival's level 5 BULBASAUR has no LEECH SEED; IVYSAUR learns SLUDGE at 22

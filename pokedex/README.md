@@ -97,7 +97,7 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 087 | [Dewgong](087-dewgong.md) | Water / Ice | Thick Fat or Ice Body | 485 |
 | 088 | [Grimer](088-grimer.md) | Poison | Poison Point or Sticky Hold | 325 |
 | 089 | [Muk](089-muk.md) | Poison | Poison Point or Sticky Hold | 500 |
-| 090 | [Shellder](090-shellder.md) | Water | Shell Armor | 305 |
+| 090 | [Shellder](090-shellder.md) | Water / Ice | Shell Armor | 305 |
 | 091 | [Cloyster](091-cloyster.md) | Water / Ice | Shell Armor or Skill Link | 525 |
 | 092 | [Gastly](092-gastly.md) | Ghost / Poison | Levitate | 310 |
 | 093 | [Haunter](093-haunter.md) | Ghost / Poison | Levitate | 405 |

@@ -25,3 +25,9 @@ CeruleanCity_PokemonCenter_1F_Text_TryTradingUpstairs::
     .string "The POKéMON you get in trades grow\n"
     .string "quickly, too.$"
 
+
+CeruleanCity_PokemonCenter_1F_Text_HoldBAtNurse::
+    .string "Psst, next time you talk to the\n"
+    .string "nurse, hold the B Button.\p"
+    .string "Watch what happens!\n"
+    .string "It's a secret to everybody.$"
