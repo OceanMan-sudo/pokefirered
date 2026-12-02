@@ -1,12 +1,12 @@
 # STATUS.md — where things stand
 
-**Last updated:** 2 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 1 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Route 5 local card shop**: room and its own tileset done 2 December (preview sent; details in [TODO.md](TODO.md) under Route 5). Waiting on the owner's look at it, then the door on Route 5, what the shop is for and its people. After that: area pass for Route 5 and the Underground Path |
+| Current focus | **Next: area pass for Route 5 and the Underground Path** (encounter table with levels, what's new, suggestions, trainers, new vs repeated Pokémon). DEXNAV and the controls guide were finished and tested 2 December |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
