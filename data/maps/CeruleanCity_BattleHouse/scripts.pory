@@ -1,24 +1,20 @@
-mapscripts CeruleanCity_BattleHouse_MapScripts{}
+mapscripts CeruleanCity_BattleHouse_MapScripts {}
 
 script CeruleanCityBattleHouseClerk {
     lock
     faceplayer
     if (flag(FLAG_0x0B4)) {
-        msgbox(format("Congratulations on completing the CERULEAN CITY BATTLE HOUSE. We hope you enjoy your prize!"))
-    release 
-    end}
-    elif ((defeated(TRAINER_BLACK_BELT_ROGAN)) && (defeated(TRAINER_HIKER_JONES)) && (defeated(TRAINER_YOUNGSTER_JAMIE))){
-    msgbox(format("Congratulations on defeating each of the trainers in the CERULEAN CITY BATTLE HOUSE! Please accept this SHELL BELL as a reward for completing our challenge!"))
-            giveitem(ITEM_SHELL_BELL, 1)
-msgbox(format("We do hope you enjoy your prize!"))
+        msgbox(format("Congratulations on completing the CERULEAN CITY BATTLE HOUSE! We hope you enjoy your prize!"))
+    } elif (defeated(TRAINER_SCHOOL_KID_SHELLY) && defeated(TRAINER_KINDLER_KEVIN) && defeated(TRAINER_GUITARIST_GALE)) {
+        msgbox(format("Congratulations on defeating every trainer in the CERULEAN CITY BATTLE HOUSE! Please accept this SHELL BELL as a reward for completing our challenge!"))
+        giveitem(ITEM_SHELL_BELL, 1)
+        msgbox(format("We do hope you enjoy your prize!"))
         setflag(FLAG_0x0B4)
-        release
-        end }
-else {
-    msgbox(format("Welcome to the CERULEAN CITY BATTLE HOUSE! Defeat all three trainers and win a fabulous prize! Do you have what it takes?"))
+    } else {
+        msgbox(format("Welcome to the CERULEAN CITY BATTLE HOUSE! Defeat all three trainers and win a fabulous prize! Do you have what it takes?"))
+    }
     release
     end
-}
 }
 
 script NonTrainer {
@@ -32,73 +28,73 @@ script NonTrainer {
 script NonTrainer2 {
     lock
     faceplayer
-    msgbox(format("There are new BATTLE HOUSE facilities spread across KANTO that offer really powerful items as prizes. The prize at this facility is the SHELL BELL which heals a POKéMON by a little bit any time it inflicts damage on an opponent. Pretty convenient!"))
-release
-end
-}
-
-script YoungsterJamie {
-    lock  
-     faceplayer
-    trainerbattle_single(TRAINER_YOUNGSTER_JAMIE, JamieIntro, JamieDefeated)
-    msgbox(JamiePostBattle, MSGBOX_AUTOCLOSE)
-    waitmessage
+    msgbox(format("There are new BATTLE HOUSE facilities spread across KANTO that offer really powerful items as prizes. The prize at this facility is the SHELL BELL, which heals a POKéMON a little every time it damages an opponent. Pretty convenient!"))
     release
     end
 }
 
-text JamieIntro {
-    format("Want a battle? Sure, let me pull that up for you!")
-}
-
-text JamieDefeated {
-    format("Wait, let me pull that up!")
-}
-
-text JamiePostBattle {
-    format("I can pull up just about anything.")
-}
-
-script JoeRogan {
-    lock  
-     faceplayer
-    trainerbattle_single(TRAINER_BLACK_BELT_ROGAN, RoganIntro, RoganDefeated)
-    msgbox(RoganPostBattle, MSGBOX_AUTOCLOSE)
-    waitmessage
-    release
+script CeruleanCity_BattleHouse_EventScript_Shelly {
+    trainerbattle_double(TRAINER_SCHOOL_KID_SHELLY, ShellyIntro, ShellyDefeat, ShellyNotEnoughMons)
+    msgbox(ShellyPostBattle, MSGBOX_AUTOCLOSE)
     end
 }
 
-text RoganIntro {
-    format("You ever seen a PRIMEAPE out in the wild? They will literally rip your face off!")
+text ShellyIntro {
+    format("Did you know double battles are twice the fun? Two POKéMON at once! Let's try one!")
 }
 
-text RoganDefeated {
-    format("If only I had a PRIMEAPE!")
+text ShellyDefeat {
+    format("Twice the fun, and twice the losing…")
 }
 
-text RoganPostBattle{
-    format("Tough as nails!")
+text ShellyPostBattle {
+    format("In a double battle, you have to think about both of your POKéMON at once. That's what makes it so fun!")
 }
 
-script AlexJones {
-    lock
-         faceplayer
-    trainerbattle_single(TRAINER_HIKER_JONES, JonesIntro, JonesDefeated)
-    msgbox(JonesPostBattle, MSGBOX_AUTOCLOSE)
-    waitmessage
-    release
+text ShellyNotEnoughMons {
+    format("Oh, you only have one POKéMON that can battle? Come back with two for a double battle!")
+}
+
+script CeruleanCity_BattleHouse_EventScript_Kevin {
+    trainerbattle_double(TRAINER_KINDLER_KEVIN, KevinIntro, KevinDefeat, KevinNotEnoughMons)
+    msgbox(KevinPostBattle, MSGBOX_AUTOCLOSE)
     end
 }
 
-text JonesIntro {
-    format("It's over for the globalist!")
+text KevinIntro {
+    format("The BATTLE HOUSE is the hottest spot in CERULEAN! Let's turn up the heat!")
 }
 
-text JonesDefeated {
-    format("They must have rigged the damage rolls... It’s all a setup!")
+text KevinDefeat {
+    format("Ow, ow, ow! I got burned!")
 }
 
-text JonesPostBattle {
-    format("You may have won, but the global POKéMON LEAGUE still controls everything!")
+text KevinPostBattle {
+    format("Win or lose, nothing beats a day at the BATTLE HOUSE. I'll be back tomorrow!")
+}
+
+text KevinNotEnoughMons {
+    format("A double battle needs two POKéMON ready to fight. Come back when you have them!")
+}
+
+script CeruleanCity_BattleHouse_EventScript_Gale {
+    trainerbattle_double(TRAINER_GUITARIST_GALE, GaleIntro, GaleDefeat, GaleNotEnoughMons)
+    msgbox(GalePostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+text GaleIntro {
+    format("Let's make some noise! Two POKéMON, one double-time duet!")
+}
+
+text GaleDefeat {
+    format("Guess I hit a sour note…")
+}
+
+text GalePostBattle {
+    format("I hear SAFFRON CITY has a BATTLE HOUSE too. That's where I'm playing my next gig!")
+}
+
+text GaleNotEnoughMons {
+    format("You'll need two POKéMON to jam with me in a double battle!")
 }

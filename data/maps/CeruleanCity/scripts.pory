@@ -371,3 +371,12 @@ script CeruleanBattleHouseSign {
     release
     end
 }
+script CeruleanCity_EventScript_CityPlanningPicnicker {
+    msgbox(format("It sure is strange that the only way out of this town is by either cutting that single bush over there or just strolling through that one guy's ransacked house. Did we not have better city planning in the 90's?"), MSGBOX_NPC)
+    end
+}
+
+script CeruleanCity_EventScript_BerryCrushBoy {
+    msgbox(format("They stopped BERRY CRUSHING for good. I guess nobody was playing it. The old man in that house still sells the medicine he used to make from BERRY POWDER, though. He's a really nice guy!"), MSGBOX_NPC)
+    end
+}

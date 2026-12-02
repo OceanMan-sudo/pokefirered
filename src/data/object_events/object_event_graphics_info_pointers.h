@@ -46,6 +46,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Porygon;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hoppip;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Skiploom;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jumpluff;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OfficerJenny;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerFWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMLand;
@@ -315,4 +316,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_HOPPIP]                  = &gObjectEventGraphicsInfo_Hoppip,
     [OBJ_EVENT_GFX_SKIPLOOM]                = &gObjectEventGraphicsInfo_Skiploom,
     [OBJ_EVENT_GFX_JUMPLUFF]                = &gObjectEventGraphicsInfo_Jumpluff,
+    [OBJ_EVENT_GFX_OFFICER_JENNY]           = &gObjectEventGraphicsInfo_OfficerJenny,
 };

@@ -14,10 +14,10 @@ CeruleanCity_Text_RivalDefeat::
 
 CeruleanCity_Text_RivalPostBattle::
     .string "{RIVAL}: Hey, guess what?\p"
-    .string "I went to BILL's and got him to\n"
-    .string "show me his rare POKéMON.\p"
-    .string "That added a lot of pages to my\n"
-    .string "POKéDEX!\p"
+    .string "I went to BILL's, and he gave me\n"
+    .string "one of his rare POKéMON!\p"
+    .string "You saw how cool it was, right?\n"
+    .string "That's what a real trainer gets!\p"
     .string "After all, BILL's world famous as a\n"
     .string "POKéMANIAC.\p"
     .string "He invented the POKéMON Storage\n"

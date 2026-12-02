@@ -739,6 +739,36 @@ CeruleanBattleHouseSign::
 	end
 
 
+CeruleanCity_EventScript_CityPlanningPicnicker::
+# 375 "data/maps/CeruleanCity/scripts.pory"
+	msgbox CeruleanCity_EventScript_CityPlanningPicnicker_Text_0, MSGBOX_NPC
+	end
+
+
+CeruleanCity_EventScript_BerryCrushBoy::
+# 380 "data/maps/CeruleanCity/scripts.pory"
+	msgbox CeruleanCity_EventScript_BerryCrushBoy_Text_0, MSGBOX_NPC
+	end
+
+
 CeruleanBattleHouseSign_Text_0:
 # 370 "data/maps/CeruleanCity/scripts.pory"
 	.string "CERULEAN CITY BATTLE HOUSE$"
+
+CeruleanCity_EventScript_CityPlanningPicnicker_Text_0:
+# 375 "data/maps/CeruleanCity/scripts.pory"
+	.string "It sure is strange that the only way\n"
+	.string "out of this town is by either\l"
+	.string "cutting that single bush over there\l"
+	.string "or just strolling through that one\l"
+	.string "guy's ransacked house. Did we not\l"
+	.string "have better city planning in the 90's?$"
+
+CeruleanCity_EventScript_BerryCrushBoy_Text_0:
+# 380 "data/maps/CeruleanCity/scripts.pory"
+	.string "They stopped BERRY CRUSHING for\n"
+	.string "good. I guess nobody was playing\l"
+	.string "it. The old man in that house still\l"
+	.string "sells the medicine he used to make\l"
+	.string "from BERRY POWDER, though. He's a\l"
+	.string "really nice guy!$"

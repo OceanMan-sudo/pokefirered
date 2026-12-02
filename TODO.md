@@ -264,9 +264,11 @@ For each area:
 | Viridian Forest | Teams changed 5/5, Lv 7–10 (Sammy's lone Pinsir 7 is the closer, tested 30 November with Bulbasaur 10 and Vulpix 4 entering: right difficulty; no trainer Pineco with Self-Destruct here; owner's first test: Lv 8 trainers were too hard for a Lv 9 Squirtle and Lv 4 Vulpix, Pinsir 6 too easy for a Lv 11 Squirtle); wild tables changed 1/1, Lv 3–8 (Spinarak and Ledyba now 4–5); gatehouses: south fine as is, north has the Bug Catcher leader who gives SILVER POWDER for beating all 5 (done 30 November, to test) | ☐ | ☐ | ☐ |
 | Pewter City | Teams changed 1/2, Lv 10–14; wild tables changed 1/1, Lv 3–6; 1 new map; **30 November:** text fixes done, city sign moved to the south entrance, POLIWAG out of the grass (to test). Brock's Zubat stays (anime reference); Liam stays. BERRY prices set and ENIGMA BERRY removed from Celadon; OLD ROD POLIWAG 70% / GOLDEEN 30% in Viridian and Pallet with new fisherman line (to test). **Brock tested 30 November:** CHARMANDER 14 + SUNKERN 11 lost (fine), adding POLIWAG 10 won losing one Pokémon: right difficulty for the CHARMANDER route. Grass 3 levels above the earlier table (RATTATA 6–7, HOOTHOOT 7, SUNKERN 6–8, VULPIX 7–9, to test); the rest tested. Owner: Onix (Sturdy, stronger Rock Tomb) should be tough even for BULBASAUR and SQUIRTLE | ☐ | ☐ | ☐ |
 
+**Permanent Cut trees (owner, 1 December):** choose case by case which other "significant or in the way" trees stay cut, to save flags (45 trees in all; Cerulean's is done).
+
 **Water sweep (owner, 1 December):** revise every Good Rod, Super Rod and surfing table together in one later pass (Route 4 showed they are still mostly the original ones; OLD ROD tables were already done).
 
-**Rival overhaul (owner, 30 November):** rework every rival fight together in one pass later, not area by area.
+**Rival overhaul (owner, 30 November):** rework every rival fight together in one pass later, not area by area. *The first two (Route 22 and Cerulean) were done on 1 December at the owner's request; the rest still wait.*
 
 **Battle items to phase out (owner, 1 December):** X ATTACK, X DEFEND, X SPEED, X SPECIAL, X ACCURACY, DIRE HIT and GUARD SPEC. are useless now (no Bag in trainer battles), so swap them out as each area comes up and flag any new ones found. Found so far:
 - Sold: Celadon Dept. Store 5F (all seven)
@@ -281,7 +283,7 @@ For each area:
 | Route 3 | Teams changed 5/6 (Colton and Greg removed), Lv 10–14; wild tables changed 1/1, Lv 5–10: Spearow 8–10, Pidgey 8, Nidoran♂ 8–9, Teddiursa 9, Mankey 9, Phanpy 9, Jigglypuff 5–9, Nidoran♀ 8 (30 November; tested with SQUIRTLE 14, NIDORAN 13, HOPPIP 13: felt good; owner moved CALVIN to x 23, y 6) | ☐ | ☐ | ☐ |
 | Mt. Moon | **Tested 1 December** (owner, with about WARTORTLE 16, NIDORAN♂ 15, HOPPIP 14): wild 1F 8–15, B1F 5–10 (unchanged, PARAS 99%), B2F 9–12; teams changed 10/12, Lv 11–14 (IRIS Clefairy 14 and the first Rocket Grunt unchanged; Grunt 2 stays at 11 on purpose); JOSH and ROBBY are now Ruin Maniacs MOONY and REMUS | ☐ | ☐ | ☐ |
 | Route 4 | **Reviewed 1 December: no changes.** Grass Lv 10–13 kept; Lass CRISSY (Lv 31) stays, she's only reachable after Surf; Mega Punch and Mega Kick tutors stay. Good Rod, Super Rod and surfing tables wait for the water sweep below | ☐ | ☑ | ☑ |
-| Cerulean City | Teams changed 4/7, Lv 15–23; rival fight; wild tables changed 1/1, Lv 15–19; 2 new maps | ☐ | ☐ | ☐ |
+| Cerulean City | **1 December, to test:** Battle House doubles (SHELLY, KEVIN, GALE), herb shop in House 5, Misty and LUIS, both early rival fights, OFFICER JENNY, Picnicker, permanent Cut tree. DIANA (Goldeen 19) and Grunt 5 kept on purpose; wild grass kept (reachable only after the S.S. Ticket) | ☐ | ☐ | ☐ |
 
 #### Part 3: to Lt. Surge
 
@@ -437,6 +439,12 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - 1F teams: MARCOS Onix 11, Larvitar 13; KENT Ledyba 12, Paras 13; MIRIAM Hoppip, Sunkern 12; JOVAN Dunsparce 14 (Defense Curl, Rage, Glare, Yawn; Rollout was too strong); IRIS Clefairy 14
   - B2F teams: Grunts Rattata/Zubat 13, Houndour/Sentret/Hoothoot 11, Ekans 14, Paras/Sandshrew 13; MIGUEL Grimer 12, Porygon 13
   - Wild: 1F ZUBAT and GEODUDE 8–10, TEDDIURSA and PHANPY 11, PARAS 8–10, CLEFFA 10, rare CLEFAIRY 15; B2F ZUBAT 9/11, TEDDIURSA and PHANPY 11
+- [ ] Cerulean City (1 December). Suggested team: WARTORTLE 20, NIDORINO 19, SKIPLOOM 19, GEODUDE 17.
+  - Battle House: SHELLY, KEVIN and GALE are double battles; talking to one with only one healthy POKéMON gives their "come back with two" line; beating all three still gives the SHELL BELL
+  - Misty: Corsola 21, Psyduck 20, Starmie 23 holding an ORAN BERRY; LUIS: Horsea 18, Seel 18
+  - Rival on Route 22 (first fight): Pidgey 9 and starter 9; in Cerulean: Pidgeotto 18 (Shell Bell), Abra 15, Eevee 17, starter 18 (Oran Berry); his line afterwards says BILL gave him a rare POKéMON
+  - House 5 (north row): the old man sells the four herbs; the woman and the board have new lines; a boy outside mentions the shop
+  - OFFICER JENNY in front of the robbed house looks right walking in every direction; the Picnicker beside the Cut tree has her line; the Cut tree stays gone after leaving and coming back
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box
   - BULBASAUR learns SWEET SCENT at 3, VINE WHIP at 6, LEECH SEED at 9, POISON POWDER and SLEEP POWDER at 12; the rival's level 5 BULBASAUR has no LEECH SEED; IVYSAUR learns SLUDGE at 22

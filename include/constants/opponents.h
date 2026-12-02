@@ -85,9 +85,9 @@
 #define TRAINER_MAGMA_ADMIN_TABITHA               80
 #define TRAINER_MAGMA_ADMIN_COURTNEY              81
 #define TRAINER_LEADER_WATTSON                    82
-#define TRAINER_HIKER_JONES                   83
-#define TRAINER_BLACK_BELT_ROGAN                     84
-#define TRAINER_YOUNGSTER_JAMIE                     85
+#define TRAINER_SCHOOL_KID_SHELLY             83
+#define TRAINER_KINDLER_KEVIN                        84
+#define TRAINER_GUITARIST_GALE                      85
 #define TRAINER_COOLTRAINER_SYLVIA                   86
 #define TRAINER_COOLTRAINER_DUKE                  87
 #define TRAINER_PICNICKER_SALLY                   88

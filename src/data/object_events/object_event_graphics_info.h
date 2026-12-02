@@ -686,6 +686,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jumpluff = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// Officer Jenny (Cerulean City, in place of the policeman): her own palette, in the special NPC palette slot like Cynthia
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OfficerJenny = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_OFFICER_JENNY,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_OfficerJenny,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SuperNerd = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_NPC_PINK,

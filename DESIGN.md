@@ -462,6 +462,8 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 - **Cinnabar Island:** taller (20 → 26).
 - Layout edits in Pewter, Cerulean, Vermilion, Celadon, Saffron, Route 5, Route 15, Route 20 and Pokémon Tower 1F.
 - Some Cut trees removed (four in Fuchsia, one on Route 15).
+- Cut trees that matter can stay cut for good: give the tree object its own saved flag instead of a `FLAG_TEMP_*` one (cutting runs `removeobject`, which sets the object's flag). Done for Cerulean City (`FLAG_CUT_TREE_CERULEAN`); others are chosen case by case to save flags (owner, 1 December).
+- Cerulean City's Berry Powder man sells the four herbal medicines instead of running the Berry Crush exchange.
 - Oak's Aide removed from Vermilion City.
 - Routes 12 and 13 now have rain.
 
@@ -534,7 +536,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Boss | Team (species, level) | Status |
 |---|---|---|
 | Brock | Geodude 13 (Sturdy), Zubat 12, Onix 14 | Changed |
-| Misty | Psyduck 20, Corsola 21, Starmie 23 | Changed |
+| Misty | Corsola 21, Psyduck 20, Starmie 23 (Oran Berry) | Changed |
 | Lt. Surge | Lanturn 23, Voltorb 21, Elekid 22, Raichu 26 | Changed |
 | Erika | Victreebel 33, Sunflora 32, Tangela 32, Vileplume 34 | Changed |
 | Koga | Crobat 39, Ariados 38, Muk 41, Venomoth 38, Weezing 43 | Changed |
@@ -546,10 +548,10 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Agatha | Gengar 54, Golbat 54, Haunter 53, Arbok 56, Gengar 58 | Original |
 | Lance | Gyarados 56, Dragonair 54, Dragonair 54, Aerodactyl 58, Dragonite 60 | Original |
 
-The rival and Champion teams are unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
+The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); his later teams and the Champion are unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
 
 ### Other additions
-- **Cerulean Battle House** (levels 15–16): Youngster Jamie, Black Belt Rogan, Hiker Jones.
+- **Cerulean Battle House** (levels 15–16, double battles): School Kid Shelly (Shellder, Smoochum), Kindler Kevin (Houndour, Magby), Guitarist Gale (Pikachu, Elekid).
 - **Saffron Battle House** (levels 34–37): Brendan, May, Cooltrainer Duke, Cooltrainer Sylvia.
 - **Route 2:** Picnicker Sally (level 5).
 - **Route 3:** Bug Catchers Colton and Greg removed; James has Butterfree and Beedrill (level 10); Janice has one Vulpix 13; Sally Nidoran♂/♀ 11; Robin adds Igglybuff 10; Ben's Ekans is 12.
