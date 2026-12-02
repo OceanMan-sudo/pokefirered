@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Mt. Moon done and tested 1 December (only change after testing: JOVAN's Dunsparce has Rage instead of Rollout). **Next: Route 4** |
+| Current focus | **Route 4** (started 1 December): current state reviewed and suggestions given; waiting for the owner's choices. Mt. Moon done and tested 1 December |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 

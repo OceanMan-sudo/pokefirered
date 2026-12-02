@@ -610,12 +610,13 @@ Before version 1 is finished. To only switch it off, set `DEBUG_MENU` to `FALSE`
 
 ## Pokémon without a source
 
-A code check found no way to get these 88 Pokémon (wild, gifts, set encounters, evolution, breeding and trades were considered; not tested in game).
+A code check found no way to get these 86 Pokémon (wild, gifts, set encounters, evolution, breeding and trades were considered; not tested in game).
 
-- **Generations 1 and 2:** Staryu, Starmie, Mew, Chikorita, Bayleef, Meganium, Cyndaquil, Quilava, Typhlosion, Totodile, Croconaw, Feraligatr, Chinchou, Lanturn, Remoraid, Octillery, Mantine, Lugia, Ho-Oh, Celebi
+- **Generations 1 and 2:** Staryu, Starmie, Mew, Chikorita, Bayleef, Meganium, Cyndaquil, Quilava, Typhlosion, Totodile, Croconaw, Feraligatr, Chinchou, Lanturn, Mantine, Lugia, Ho-Oh, Celebi
 - **Generation 3:** Treecko, Grovyle, Sceptile, Torchic, Combusken, Blaziken, Mudkip, Marshtomp, Swampert, Nincada, Ninjask, Shedinja, Surskit, Masquerain, Wailmer, Wailord, Kecleon, Baltoy, Claydol, Nosepass, Sableye, Barboach, Whiscash, Luvdisc, Feebas, Milotic, Carvanha, Sharpedo, Spheal, Sealeo, Walrein, Cacnea, Cacturne, Snorunt, Glalie, Lunatone, Solrock, Mawile, Swablu, Altaria, Tropius, Whismur, Loudred, Exploud, Clamperl, Huntail, Gorebyss, Absol, Seviper, Zangoose, Relicanth, Lileep, Cradily, Anorith, Armaldo, Beldum, Metang, Metagross, Regirock, Regice, Registeel, Kyogre, Groudon, Rayquaza, Latias, Latios, Jirachi, Deoxys
 
 Also note:
+- Remoraid (and so Octillery) is no longer missing: it is on the OLD ROD in most fishing spots (removed from this list 1 December).
 - Mantine appears only in the unreachable Seafoam Resort. Lugia, Ho-Oh and Deoxys need event tickets nothing gives.
 - Only one of Raikou, Entei and Suicune appears per save, and some others are one-time choices (starters, fossils), so a single save needs another source for the rest.
 - Some of today's sources may be removed during clean-up. With the Pallet Town grass battles gone, the Bulbasaur line comes only from the starter choice.
