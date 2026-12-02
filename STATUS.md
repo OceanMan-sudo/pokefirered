@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Route 5 area pass**: the owner is writing his suggestions for Route 5 (2 December). The local card shop room and its door are done and tested; what the shop is for and its people are still to decide (details in [TODO.md](TODO.md) under Route 5). Then the Underground Path |
+| Current focus | **Route 5, the card shop and the card trading quest**: the owner's plan is in [docs/owner_notes/2026-12-02_route5_and_card_shop.md](docs/owner_notes/2026-12-02_route5_and_card_shop.md). Claude sent a build plan and questions on 2 December; waiting on his answers (quest reward, the second TM36, the Route 25 breeder's line, the egg-giver's sprite). Nothing built yet |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
