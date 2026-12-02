@@ -372,7 +372,7 @@ script CeruleanBattleHouseSign {
     end
 }
 script CeruleanCity_EventScript_CityPlanningPicnicker {
-    msgbox(format("It sure is strange that the only way out of this town is by either cutting that single bush over there or just strolling through that one guy's ransacked house. Did we not have better city planning in the 90's?"), MSGBOX_NPC)
+    msgbox(format("It sure is strange that the only way out of this town is by either cutting that single bush over there or just strolling through that one guy's ransacked house. Did we not have better city planning?"), MSGBOX_NPC)
     end
 }
 

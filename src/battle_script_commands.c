@@ -8710,18 +8710,24 @@ u8 GetHiddenPowerType(u8 battler)
     return type;
 }
 
-static void Cmd_hiddenpowercalc(void)
+// Also used by the battle move menu so HIDDEN POWER shows its real power
+u8 GetHiddenPowerPower(u8 battler)
 {
     s32 powerBits;
 
-    powerBits = ((gBattleMons[gBattlerAttacker].hpIV & 2) >> 1)
-              | ((gBattleMons[gBattlerAttacker].attackIV & 2) << 0)
-              | ((gBattleMons[gBattlerAttacker].defenseIV & 2) << 1)
-              | ((gBattleMons[gBattlerAttacker].speedIV & 2) << 2)
-              | ((gBattleMons[gBattlerAttacker].spAttackIV & 2) << 3)
-              | ((gBattleMons[gBattlerAttacker].spDefenseIV & 2) << 4);
+    powerBits = ((gBattleMons[battler].hpIV & 2) >> 1)
+              | ((gBattleMons[battler].attackIV & 2) << 0)
+              | ((gBattleMons[battler].defenseIV & 2) << 1)
+              | ((gBattleMons[battler].speedIV & 2) << 2)
+              | ((gBattleMons[battler].spAttackIV & 2) << 3)
+              | ((gBattleMons[battler].spDefenseIV & 2) << 4);
 
-    gDynamicBasePower = (40 * powerBits) / 63 + 30;
+    return (40 * powerBits) / 63 + 30;
+}
+
+static void Cmd_hiddenpowercalc(void)
+{
+    gDynamicBasePower = GetHiddenPowerPower(gBattlerAttacker);
 
     gBattleStruct->dynamicMoveType = GetHiddenPowerType(gBattlerAttacker) | F_DYNAMIC_TYPE_1 | F_DYNAMIC_TYPE_2;
 

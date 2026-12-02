@@ -20,6 +20,7 @@
 #include "battle_script_commands.h"
 #include "reshow_battle_screen.h"
 #include "constants/battle_anim.h"
+#include "battle_script_commands.h"
 #include "constants/items.h"
 #include "constants/moves.h"
 #include "constants/songs.h"
@@ -1475,7 +1476,11 @@ static void MoveSelectionDisplayMoveType(void)
     if (sShowMovePowerAccuracy)
     {
         // Power, or --- for moves without a set power
-        u8 power = gBattleMoves[moveInfo->moves[gMoveSelectionCursor[gActiveBattler]]].power;
+        u16 move = moveInfo->moves[gMoveSelectionCursor[gActiveBattler]];
+        u8 power = gBattleMoves[move].power;
+
+        if (move == MOVE_HIDDEN_POWER)
+            power = GetHiddenPowerPower(gActiveBattler);
 
         txtPtr = StringCopy(gDisplayedStringBattle, gText_MoveInterfacePower);
         *txtPtr++ = EXT_CTRL_CODE_BEGIN;
@@ -1495,7 +1500,11 @@ static void MoveSelectionDisplayMoveType(void)
     *txtPtr++ = 6;
     *txtPtr++ = 1;
     txtPtr = StringCopy(txtPtr, gText_MoveInterfaceDynamicColors);
-    StringCopy(txtPtr, gTypeNames[gBattleMoves[moveInfo->moves[gMoveSelectionCursor[gActiveBattler]]].type]);
+    // HIDDEN POWER shows the type it really has, as on the summary screen
+    if (moveInfo->moves[gMoveSelectionCursor[gActiveBattler]] == MOVE_HIDDEN_POWER)
+        StringCopy(txtPtr, gTypeNames[GetHiddenPowerType(gActiveBattler)]);
+    else
+        StringCopy(txtPtr, gTypeNames[gBattleMoves[moveInfo->moves[gMoveSelectionCursor[gActiveBattler]]].type]);
     BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_MOVE_TYPE);
 	MoveSelectionDisplaySplitIcon();
 }

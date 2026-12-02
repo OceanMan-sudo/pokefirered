@@ -762,7 +762,7 @@ CeruleanCity_EventScript_CityPlanningPicnicker_Text_0:
 	.string "cutting that single bush over there\l"
 	.string "or just strolling through that one\l"
 	.string "guy's ransacked house. Did we not\l"
-	.string "have better city planning in the 90's?$"
+	.string "have better city planning?$"
 
 CeruleanCity_EventScript_BerryCrushBoy_Text_0:
 # 380 "data/maps/CeruleanCity/scripts.pory"
