@@ -16,6 +16,7 @@
 #include "item.h"
 #include "item_menu.h"
 #include "item_use.h"
+#include "dexnav.h"
 #include "itemfinder.h"
 #include "mail.h"
 #include "event_object_lock.h"
@@ -67,6 +68,8 @@ static void UseTownMapFromBag(void);
 static void Task_UseTownMapFromField(u8 taskId);
 static void UseFameCheckerFromBag(void);
 static void Task_UseFameCheckerFromField(u8 taskId);
+static void UseDexNavFromBag(void);
+static void Task_UseDexNavFromField(u8 taskId);
 static void Task_BattleUse_StatBooster_DelayAndPrint(u8 taskId);
 static void Task_BattleUse_StatBooster_WaitButton_ReturnToBattle(u8 taskId);
 
@@ -743,6 +746,37 @@ static void Task_UseFameCheckerFromField(u8 taskId)
         CleanupOverworldWindowsAndTilemaps();
         SetFieldCallback2ForItemUse();
         UseFameChecker(CB2_ReturnToField);
+        DestroyTask(taskId);
+    }
+}
+
+void FieldUseFunc_DexNav(u8 taskId)
+{
+    if (gTasks[taskId].data[3] == 0)
+    {
+        ItemMenu_SetExitCallback(UseDexNavFromBag);
+        ItemMenu_StartFadeToExitCallback(taskId);
+    }
+    else
+    {
+        StopPokemonLeagueLightingEffectTask();
+        FadeScreen(FADE_TO_BLACK, 0);
+        gTasks[taskId].func = Task_UseDexNavFromField;
+    }
+}
+
+static void UseDexNavFromBag(void)
+{
+    ShowDexNav(CB2_BagMenuFromStartMenu);
+}
+
+static void Task_UseDexNavFromField(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        CleanupOverworldWindowsAndTilemaps();
+        SetFieldCallback2ForItemUse();
+        ShowDexNav(CB2_ReturnToField);
         DestroyTask(taskId);
     }
 }

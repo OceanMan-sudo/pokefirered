@@ -2137,6 +2137,16 @@ bool8 UseRegisteredKeyItemLOnField(void)
     return UseRegisteredItem(&gSaveBlock1Ptr->registeredItemL);
 }
 
+// R on the field opens the DEXNAV once the player has it
+bool8 UseDexNavOnField(void)
+{
+    u16 item = ITEM_DEXNAV;
+
+    if (!CheckBagHasItem(ITEM_DEXNAV, 1))
+        return FALSE;
+    return UseRegisteredItem(&item);
+}
+
 static bool8 BagIsTutorial(void)
 {
     if (

@@ -26,7 +26,7 @@ In the number picker, up and down change by 1, left and right by 10, A confirms.
 
 The settings and level cap below are **Tested**.
 
-**Button mode** now has two choices: **NORMAL** (L uses a second registered item, R switches auto run on and off, and L and R flip pages in menus such as the summary and PC) and **L=A**. The HELP menu is gone; saves set to HELP or LR use NORMAL.
+**Button mode** now has two choices: **NORMAL** (L uses a second registered item, R opens the DEXNAV once you have it, and L and R flip pages in menus such as the summary and PC) and **L=A**. The HELP menu is gone; saves set to HELP or LR use NORMAL.
 
 **Text speed** has a fourth choice, **INSTANT**: each message appears at once and still waits for A where it pauses.
 
@@ -168,7 +168,8 @@ It works in wild battles, including legendary and ghost battles. It does not app
 - **One Pokédex:** there is no separate Kanto list; NUMERICAL MODE shows every Pokémon and the top screen shows one SEEN and one OWNED count. Oak's ratings still check the Kanto count for the diploma.
 - **Pokédex:** after the area page, A shows the Pokémon's base stats (six stats with bars coloured by size, the total and its abilities), then its level-up moves (moves learned on evolving first, marked EV), then its whole evolution family with how each stage evolves (unseen Pokémon show as ?????). Works for any Pokémon you've seen. On every page of an entry, SELECT plays the cry and START closes the entry.
 - **L button:** a second registered item. REGISTER in the Bag asks "SELECT or L BUTTON?"; the Bag marks an L item with an "L". DESELECT takes it off either button.
-- **R button:** switches auto run on and off, silently.
+- **R button:** opens the DEXNAV once you have it (it used to switch auto run; auto run is now only in OPTIONS, 1 December).
+- **DEXNAV** (key item, 1 December): shows the current map's wild POKéMON for each way of finding them (grass, cave or land; surfing; Rock Smash; Old, Good and Super Rod), with level range, total chance, and OWN or SEEN; unseen ones show as ?????; LEFT/RIGHT change method, UP/DOWN scroll, B or R closes; a CAUGHT X/Y count for the whole map. Starts on SURFING while surfing. Opened from the BAG, a registered button, or R. Icons are the next step
 - **PC:** MOVE POKéMON is the first choice in the POKéMON STORAGE SYSTEM menu, above WITHDRAW and DEPOSIT.
 - **Using items from the Bag** (Potions, status heals, Rare Candy, vitamins, PP items and the like): the party screen stays open so you can use another on the same or a different Pokémon. B goes back to the Bag; after the last one it says "That was your last …". TMs, evolution stones and Sacred Ash work as before.
 - **Battle pace:** the pause after each battle message is half as long (32 frames instead of 64 for most). HP and EXP bars and animations are unchanged.

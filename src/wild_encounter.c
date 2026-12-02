@@ -173,7 +173,8 @@ static u8 ChooseWildMonLevel(const struct WildPokemon * info)
     return lo + res;
 }
 
-static u16 GetCurrentMapWildMonHeaderId(void)
+// Also used by the DEXNAV (src/dexnav.c)
+u16 GetCurrentMapWildMonHeaderId(void)
 {
     u16 i;
 

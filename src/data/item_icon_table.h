@@ -78,7 +78,7 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_ZINC]           = {gItemIcon_Vitamin, gItemIconPalette_Zinc},
     [ITEM_PP_MAX]         = {gItemIcon_PPMax, gItemIconPalette_PPMax},
     // ????????
-    [ITEM_048]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
+    [ITEM_DEXNAV]         = {gItemIcon_DexNav, gItemIconPalette_DexNav},
     // Battle items
     [ITEM_GUARD_SPEC]     = {gItemIcon_BattleStatItem, gItemIconPalette_GuardSpec},
     [ITEM_DIRE_HIT]       = {gItemIcon_BattleStatItem, gItemIconPalette_DireHit},

@@ -742,5 +742,7 @@ const u32 gItemIcon_AssaultVest[] = INCBIN_U32("graphics/items/icons/assault_ves
 const u32 gItemIconPalette_AssaultVest[] = INCBIN_U32("graphics/items/icon_palettes/assault_vest.gbapal.lz");
 const u32 gItemIcon_FocusSash[] = INCBIN_U32("graphics/items/icons/focus_sash.4bpp.lz");
 const u32 gItemIconPalette_FocusSash[] = INCBIN_U32("graphics/items/icon_palettes/focus_sash.gbapal.lz");
+const u32 gItemIcon_DexNav[] = INCBIN_U32("graphics/items/icons/dexnav.4bpp.lz");
+const u32 gItemIconPalette_DexNav[] = INCBIN_U32("graphics/items/icon_palettes/dexnav.gbapal.lz");
 const u32 gItemIcon_QuickBall[] = INCBIN_U32("graphics/items/icons/quick_ball.4bpp.lz");
 const u32 gItemIconPalette_QuickBall[] = INCBIN_U32("graphics/items/icon_palettes/quick_ball.gbapal.lz");

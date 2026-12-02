@@ -41,5 +41,6 @@ void PocketCalculateInitialCursorPosAndItemsAbove(u8 pocketId);
 void GoToBagMenu(u8 menuType, u8 pocket, MainCallback callback);
 bool8 UseRegisteredKeyItemOnField(void);
 bool8 UseRegisteredKeyItemLOnField(void);
+bool8 UseDexNavOnField(void);
 
 #endif //GUARD_ITEM_MENU_H

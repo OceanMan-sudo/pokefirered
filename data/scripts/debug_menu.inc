@@ -420,7 +420,13 @@ EventScript_DebugAllTms::
 EventScript_DebugBicycle::
 	checkitem ITEM_BICYCLE
 	call_if_eq VAR_RESULT, FALSE, EventScript_DebugAddBicycle
+	checkitem ITEM_DEXNAV
+	call_if_eq VAR_RESULT, FALSE, EventScript_DebugAddDexNav
 	goto EventScript_DebugItemsDone
+
+EventScript_DebugAddDexNav::
+	additem ITEM_DEXNAV
+	return
 
 EventScript_DebugMoney::
 	addmoney 999999
@@ -871,7 +877,7 @@ DebugMenu_Text_AllTmsAndHms::
     .string "ALL TMs AND HMs$"
 
 DebugMenu_Text_Bicycle::
-    .string "BICYCLE$"
+    .string "BICYCLE + DEXNAV$"
 
 DebugMenu_Text_Money::
     .string "MONEY$"

@@ -313,9 +313,9 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     // L uses the second registered item
     if (input->pressedLButton && UseRegisteredKeyItemLOnField() == TRUE)
         return TRUE;
-    // R switches auto run on and off (the same setting as in Options), silently
-    if (input->pressedRButton)
-        gSaveBlock2Ptr->optionsAutoRun ^= 1;
+    // R opens the DEXNAV once the player has it (it used to switch auto run)
+    if (input->pressedRButton && UseDexNavOnField() == TRUE)
+        return TRUE;
 
     return FALSE;
 }

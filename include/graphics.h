@@ -3079,6 +3079,8 @@ extern const u32 gItemIcon_InBattleHerb[];
 extern const u32 gItemIconPalette_MentalHerb[];
 extern const u32 gItemIcon_ChoiceBand[];
 extern const u32 gItemIconPalette_ChoiceBand[];
+extern const u32 gItemIcon_DexNav[];
+extern const u32 gItemIconPalette_DexNav[];
 extern const u32 gItemIcon_QuickBall[];
 extern const u32 gItemIconPalette_QuickBall[];
 extern const u32 gItemIcon_LifeOrb[];
