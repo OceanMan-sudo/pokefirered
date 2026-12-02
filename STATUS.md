@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **DEXNAV** step 1 tested 1 December; colours fixed after testing. **Waiting on the owner:** how to show dungeons with several floors (plan: floor label plus an ALL FLOORS view on SELECT). Then step 2 (icons) and step 3 (BILL's Vermilion event). Then Route 5 and the Underground Path |
+| Current focus | **DEXNAV**: step 1 tested 1 December; colours, floor labels and the ALL FLOORS view (SELECT) added afterwards, **owner to test**. Then step 2 (icons) and step 3 (BILL's Vermilion event). Then Route 5 and the Underground Path |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
