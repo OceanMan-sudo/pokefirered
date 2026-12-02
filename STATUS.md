@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | Routes 24 and 25 **tested** 1 December. Small fixes made after testing (HIDDEN POWER's type in battle, Picnicker line, back-yard Rocket at 20), to check next time. **Waiting on the owner:** the FAE VOICE (TM15) additions for the Fairy egg group, (DexNav with icons is planned for after the Kanto run-through). Then Route 5 and the Underground Path |
+| Current focus | Routes 24 and 25 **tested** 1 December. Small fixes made after testing (HIDDEN POWER's type in battle, Picnicker line, back-yard Rocket at 20, FAE VOICE for the whole Fairy egg group), to check next time. **Next:** the owner wants the DexNav (with icons) built now, given by BILL in a Vermilion event; plan and questions sent 1 December. Then Route 5 and the Underground Path |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
