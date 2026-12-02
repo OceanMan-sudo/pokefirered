@@ -129,3 +129,36 @@ VermilionCity_Text_Route2AideHasPackageForYou::
     .string "If you're in the ROUTE 2 area,\n"
     .string "please look for him.$"
 
+VermilionCity_Text_BillWaitUp::
+    .string "{PLAYER}! Hey, wait up!$"
+
+VermilionCity_Text_BillGiveDexNav::
+    .string "BILL: Phew… {PLAYER}!\n"
+    .string "You sure move fast!\p"
+    .string "I've been looking for you since\n"
+    .string "you left CERULEAN!\p"
+    .string "I've been working on a little\n"
+    .string "invention of mine, and I could use\l"
+    .string "a TRAINER to put it to the test.\p"
+    .string "Naturally, I thought of you!\p"
+    .string "Here, have a look at this!$"
+
+VermilionCity_Text_ReceivedDexNav::
+    .string "{PLAYER} received a DEXNAV\n"
+    .string "from BILL.$"
+
+VermilionCity_Text_BillExplainDexNav::
+    .string "I call it the DEXNAV! It identifies\n"
+    .string "the wild POKéMON that inhabit the\l"
+    .string "surrounding area.\p"
+    .string "Grass, caves, water…\n"
+    .string "It'll even tell you what you can\l"
+    .string "reel in with a fishing rod!\p"
+    .string "Just press R to open it.\n"
+    .string "Pretty handy, wouldn't you say?\p"
+    .string "Now, if only I could figure out how\n"
+    .string "to fit an entire POKéMON STORAGE\l"
+    .string "SYSTEM into your pocket…\p"
+    .string "Ah, but that's a project for\n"
+    .string "another day!\p"
+    .string "Enjoy the party on the S.S. ANNE!$"

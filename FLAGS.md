@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (1 December 2026): `FLAG_0x0BE` and `FLAG_0x0BF`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (1 December 2026): `FLAG_0x0BF`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -45,5 +45,6 @@ Variables (also saved):
 | 0x0B5 | `FLAG_0x0B5` | Fuchsia City |
 | 0x0B7 | `FLAG_0x0B7` | Cinnabar Island |
 | 0x0B8 | `FLAG_0x0B8` | Cinnabar Battle House |
+| 0x0BE | `FLAG_GOT_DEXNAV` | BILL gave the DEXNAV on entering Vermilion from the north (scene plays once) |
 
 Rename these when we reach each place in the Kanto pass. Renaming changes nothing in saves.
