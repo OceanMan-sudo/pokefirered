@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (1 December 2026): `FLAG_0x0BD` to `0x0BF`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (1 December 2026): `FLAG_0x0BE` and `FLAG_0x0BF`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -21,6 +21,7 @@ Free and checked (1 December 2026): `FLAG_0x0BD` to `0x0BF`. The temporary flags
 | 0x4AD | `FLAG_MUSEUM_PIKACHU_AGREED` (was `FLAG_UNUSED_0x4AD`) | Pewter Museum 2F: agreed to catch a PIKACHU for the girl |
 | 0x4AE | `FLAG_MUSEUM_PIKACHU_GIVEN` (was `FLAG_UNUSED_0x4AE`) | Pewter Museum 2F: gave the PIKACHU, got the LIGHT BALL |
 | 0x4AF | `FLAG_HIDE_MUSEUM_PIKACHU` (was `FLAG_UNUSED_0x4AF`) | Pewter Museum 2F: hides the girl's PIKACHU; set or cleared on entering from `FLAG_MUSEUM_PIKACHU_GIVEN` |
+| 0x0BD | `FLAG_GOT_SUN_STONE_ROUTE25` (was `FLAG_0x0BD`) | Route 25 SCIENTIST gave the SUN STONE |
 | 0x0B6 | `FLAG_CUT_TREE_CERULEAN` (was `FLAG_0x0B6`) | Cerulean City Cut tree stays cut once cut |
 | 0x4AB | `FLAG_GOT_CHERI_BERRY_PALLET` | Pallet Town berry kid (it used `FLAG_0x900`, the save's last flag, before) |
 

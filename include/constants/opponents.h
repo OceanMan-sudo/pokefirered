@@ -97,8 +97,8 @@
 #define TRAINER_RUIN_MANIAC_MOONY                 91
 #define TRAINER_YOUNGSTER_TIMMY                   92
 #define TRAINER_YOUNGSTER_JOEY                    93
-#define TRAINER_YOUNGSTER_DAN                     94
-#define TRAINER_YOUNGSTER_CHAD                    95
+#define TRAINER_RICH_BOY_DAN                      94
+#define TRAINER_PKMN_BREEDER_CHAD                 95
 #define TRAINER_YOUNGSTER_TYLER                   96
 #define TRAINER_YOUNGSTER_EDDIE                   97
 #define TRAINER_YOUNGSTER_DILLON                  98
@@ -128,7 +128,7 @@
 #define TRAINER_LASS_RELI                        122
 #define TRAINER_LASS_ALI                         123
 #define TRAINER_LASS_2                           124
-#define TRAINER_LASS_HALEY                       125
+#define TRAINER_PKMN_BREEDER_HALEY               125
 #define TRAINER_LASS_ANN                         126
 #define TRAINER_LASS_DAWN                        127
 #define TRAINER_LASS_PAIGE                       128

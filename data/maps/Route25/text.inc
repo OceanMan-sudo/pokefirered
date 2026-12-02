@@ -12,15 +12,20 @@ Route25_Text_JoeyPostBattle::
     .string "POKéMON of different types.$"
 
 Route25_Text_DanIntro::
-    .string "Dad took me to a great party on\n"
-    .string "the S.S. ANNE at VERMILION CITY.$"
+    .string "Daddy got me a VIP ticket for the\n"
+    .string "S.S. ANNE before it even docked!\p"
+    .string "I bet you don't even have a\n"
+    .string "ticket, do you?$"
 
 Route25_Text_DanDefeat::
-    .string "I'm not mad!$"
+    .string "What?! Money can't buy\n"
+    .string "everything?!$"
 
 Route25_Text_DanPostBattle::
-    .string "On the S.S. ANNE, I saw TRAINERS\n"
-    .string "from around the world.$"
+    .string "I can board the S.S. ANNE any time\n"
+    .string "I like. VIP cabin, of course.\p"
+    .string "You'll have to go beg BILL for a\n"
+    .string "ticket!$"
 
 Route25_Text_FlintIntro::
     .string "I'm a cool guy.\n"
@@ -45,27 +50,36 @@ Route25_Text_KelseyPostBattle::
     .string "as you.$"
 
 Route25_Text_ChadIntro::
-    .string "I had this feeling…\n"
-    .string "I knew I had to battle you!$"
+    .string "Every one of my POKéMON hatched\n"
+    .string "from an EGG I raised myself!\p"
+    .string "Let me show you how they turned\n"
+    .string "out!$"
 
 Route25_Text_ChadDefeat::
-    .string "I knew I'd lose, too!$"
+    .string "My little ones did their best…$"
 
 Route25_Text_ChadPostBattle::
-    .string "If your POKéMON gets confused,\n"
-    .string "switch it out.\p"
-    .string "That's a good tactic.$"
+    .string "When I'm too busy to train them, I\n"
+    .string "leave my POKéMON at the DAY CARE\l"
+    .string "on ROUTE 5.\p"
+    .string "They always come back a little\n"
+    .string "stronger!$"
 
 Route25_Text_HaleyIntro::
-    .string "My friend has many cute POKéMON.\n"
-    .string "I'm so jealous!$"
+    .string "Raising POKéMON from the moment\n"
+    .string "they hatch is so rewarding!\p"
+    .string "Want to see how strong mine have\n"
+    .string "grown?$"
 
 Route25_Text_HaleyDefeat::
-    .string "I'm not so jealous!$"
+    .string "Oh my! You've raised yours well,\n"
+    .string "too.$"
 
 Route25_Text_HaleyPostBattle::
-    .string "You came from MT. MOON?\n"
-    .string "May I have a CLEFAIRY?$"
+    .string "Watching a POKéMON hatch and grow\n"
+    .string "up is the most rewarding feeling.\p"
+    .string "You should try breeding POKéMON\n"
+    .string "yourself someday!$"
 
 Route25_Text_FranklinIntro::
     .string "I just got down from MT. MOON,\n"
@@ -150,3 +164,42 @@ Route25_Text_RewardTutorDeclined::
 Route25_Text_RewardTutorDone::
     .string "Clearing a whole route takes real\n"
     .string "skill. Keep it up!$"
+
+Route25_Text_FlintNotEnoughMons::
+    .string "My POKéMON always battle as a team.\n"
+    .string "Bring two POKéMON next time!$"
+
+Route25_Text_PowerOfTheSun::
+    .string "The power of the sun…\n"
+    .string "in the palm of my hand.$"
+
+Route25_Text_TakeThisSunStone::
+    .string "Huh? Er, what?\n"
+    .string "Did you hear that?\p"
+    .string "Well, never mind that.\p"
+    .string "I've been studying this peculiar\n"
+    .string "stone. It seems to harness the\l"
+    .string "energy of the sun itself!\p"
+    .string "But perhaps its power would be\n"
+    .string "better suited to a POKéMON than to\l"
+    .string "my research.\p"
+    .string "Here, take it.$"
+
+Route25_Text_ReceivedSunStone::
+    .string "{PLAYER} received a SUN STONE\n"
+    .string "from the SCIENTIST.$"
+
+Route25_Text_IntelligenceIsAPrivilege::
+    .string "Intelligence is a privilege, you\n"
+    .string "know. It should be used for the\l"
+    .string "good of POKéMON.$"
+
+Route25_Text_SunStoneNoRoom::
+    .string "Oh, your BAG is full.\n"
+    .string "Come back when you have room.$"
+
+Route25_Text_AmbitiousExperiment::
+    .string "I had a rather ambitious experiment\n"
+    .string "in mind for that stone.\p"
+    .string "Perhaps it's for the best that I\n"
+    .string "gave it away.$"

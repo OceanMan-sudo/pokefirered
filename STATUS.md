@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Routes 24 and 25** (1 December): the owner sent a full plan (Nugget Bridge back to single battles, new teams, Route 24 TM swap, both wild tables, Route 25 class changes, a Sun Stone scientist with an Octillery, seen-on-interaction for overworld Pokémon, Bill's portable PC, a DexNav). Questions sent back; nothing changed yet. The owner moved the Route 25 reward tutor to (10, 3) and a Route 3 Youngster one tile right (pushed 1 December) |
+| Current focus | **Routes 24 and 25** changes made 1 December (trainers, wild tables, TM15, Sun Stone scientist, BILL's portable PC line, seen-on-talk for overworld POKéMON, Pallet POLIWRATH hidden until the POKéDEX, Cerulean steamed hams TV); **owner to test** (steps in [TODO.md](TODO.md#waiting-to-be-tested)). Waiting on the owner: the Johto overworld sheet for OCTILLERY, and new lines for the Route 25 reward tutor. Then Route 5 and the Underground Path |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 

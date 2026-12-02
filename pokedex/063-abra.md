@@ -29,7 +29,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 24 | Grass | 10 | 10% |
-| Route 25 | Grass | 11 | 10% |
+| Route 25 | Grass | 10 | 10% |
 
 - Celadon Game Corner prize: 180 coins, level 9
 

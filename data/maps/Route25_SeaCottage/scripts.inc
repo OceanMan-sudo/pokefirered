@@ -124,6 +124,7 @@ Route25_SeaCottage_EventScript_NoRoomForSSTicket::
 
 Route25_SeaCottage_EventScript_BillGoLookAtPC::
 	msgbox Route25_SeaCottage_Text_CheckOutRareMonsOnPC
+	msgbox Route25_SeaCottage_Text_WorkingOnPortablePC
 	release
 	end
 

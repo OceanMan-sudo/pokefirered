@@ -17,6 +17,8 @@
 #include "wonder_news.h"
 #include "metatile_behavior.h"
 #include "overworld.h"
+#include "pokedex.h"
+#include "pokemon.h"
 #include "renewable_hidden_items.h"
 #include "quest_log.h"
 #include "safari_zone.h"
@@ -29,6 +31,7 @@
 #include "constants/event_bg.h"
 #include "constants/event_objects.h"
 #include "constants/maps.h"
+#include "constants/species.h"
 #include "constants/metatile_behaviors.h"
 
 #define SIGNPOST_POKECENTER 0
@@ -448,6 +451,81 @@ const u8 *GetInteractedLinkPlayerScript(struct MapPosition *position, u8 metatil
     return GetObjectEventScriptPointerByObjectEventId(objectEventId);
 }
 
+// Talking to a Pokémon in the overworld marks its species as seen once the
+// player has the Pokédex (owner, 1 December). Dolls use the same sprites, so
+// their scripts are skipped.
+extern const u8 FourIsland_LoreleisHouse_EventScript_Doll[];
+extern const u8 SaffronCity_CopycatsHouse_2F_EventScript_Doll[];
+
+static const u16 sOverworldMonSpecies[][2] = {
+    {OBJ_EVENT_GFX_SNORLAX,    SPECIES_SNORLAX},
+    {OBJ_EVENT_GFX_SPEAROW,    SPECIES_SPEAROW},
+    {OBJ_EVENT_GFX_CUBONE,     SPECIES_CUBONE},
+    {OBJ_EVENT_GFX_POLIWRATH,  SPECIES_POLIWRATH},
+    {OBJ_EVENT_GFX_CLEFAIRY,   SPECIES_CLEFAIRY},
+    {OBJ_EVENT_GFX_PIDGEOT,    SPECIES_PIDGEOT},
+    {OBJ_EVENT_GFX_JIGGLYPUFF, SPECIES_JIGGLYPUFF},
+    {OBJ_EVENT_GFX_PIDGEY,     SPECIES_PIDGEY},
+    {OBJ_EVENT_GFX_CHANSEY,    SPECIES_CHANSEY},
+    {OBJ_EVENT_GFX_OMANYTE,    SPECIES_OMANYTE},
+    {OBJ_EVENT_GFX_KANGASKHAN, SPECIES_KANGASKHAN},
+    {OBJ_EVENT_GFX_PIKACHU,    SPECIES_PIKACHU},
+    {OBJ_EVENT_GFX_PSYDUCK,    SPECIES_PSYDUCK},
+    {OBJ_EVENT_GFX_NIDORAN_F,  SPECIES_NIDORAN_F},
+    {OBJ_EVENT_GFX_NIDORAN_M,  SPECIES_NIDORAN_M},
+    {OBJ_EVENT_GFX_NIDORINO,   SPECIES_NIDORINO},
+    {OBJ_EVENT_GFX_MEOWTH,     SPECIES_MEOWTH},
+    {OBJ_EVENT_GFX_SEEL,       SPECIES_SEEL},
+    {OBJ_EVENT_GFX_VOLTORB,    SPECIES_VOLTORB},
+    {OBJ_EVENT_GFX_SLOWPOKE,   SPECIES_SLOWPOKE},
+    {OBJ_EVENT_GFX_SLOWBRO,    SPECIES_SLOWBRO},
+    {OBJ_EVENT_GFX_MACHOP,     SPECIES_MACHOP},
+    {OBJ_EVENT_GFX_WIGGLYTUFF, SPECIES_WIGGLYTUFF},
+    {OBJ_EVENT_GFX_DODUO,      SPECIES_DODUO},
+    {OBJ_EVENT_GFX_FEAROW,     SPECIES_FEAROW},
+    {OBJ_EVENT_GFX_MACHOKE,    SPECIES_MACHOKE},
+    {OBJ_EVENT_GFX_LAPRAS,     SPECIES_LAPRAS},
+    {OBJ_EVENT_GFX_ZAPDOS,     SPECIES_ZAPDOS},
+    {OBJ_EVENT_GFX_MOLTRES,    SPECIES_MOLTRES},
+    {OBJ_EVENT_GFX_ARTICUNO,   SPECIES_ARTICUNO},
+    {OBJ_EVENT_GFX_MEWTWO,     SPECIES_MEWTWO},
+    {OBJ_EVENT_GFX_MEW,        SPECIES_MEW},
+    {OBJ_EVENT_GFX_ENTEI,      SPECIES_ENTEI},
+    {OBJ_EVENT_GFX_SUICUNE,    SPECIES_SUICUNE},
+    {OBJ_EVENT_GFX_RAIKOU,     SPECIES_RAIKOU},
+    {OBJ_EVENT_GFX_LUGIA,      SPECIES_LUGIA},
+    {OBJ_EVENT_GFX_HO_OH,      SPECIES_HO_OH},
+    {OBJ_EVENT_GFX_CELEBI,     SPECIES_CELEBI},
+    {OBJ_EVENT_GFX_KABUTO,     SPECIES_KABUTO},
+    {OBJ_EVENT_GFX_DEOXYS_D,   SPECIES_DEOXYS},
+    {OBJ_EVENT_GFX_DEOXYS_A,   SPECIES_DEOXYS},
+    {OBJ_EVENT_GFX_DEOXYS_N,   SPECIES_DEOXYS},
+    {OBJ_EVENT_GFX_PORYGON,    SPECIES_PORYGON},
+    {OBJ_EVENT_GFX_HOPPIP,     SPECIES_HOPPIP},
+    {OBJ_EVENT_GFX_SKIPLOOM,   SPECIES_SKIPLOOM},
+    {OBJ_EVENT_GFX_JUMPLUFF,   SPECIES_JUMPLUFF},
+};
+
+static void MarkTalkedToMonAsSeen(u8 objectEventId, const u8 *script)
+{
+    u16 i;
+    u8 graphicsId;
+
+    if (!FlagGet(FLAG_SYS_POKEDEX_GET) || script == NULL)
+        return;
+    if (script == FourIsland_LoreleisHouse_EventScript_Doll || script == SaffronCity_CopycatsHouse_2F_EventScript_Doll)
+        return;
+    graphicsId = gObjectEvents[objectEventId].graphicsId;
+    for (i = 0; i < ARRAY_COUNT(sOverworldMonSpecies); i++)
+    {
+        if (sOverworldMonSpecies[i][0] == graphicsId)
+        {
+            GetSetPokedexFlag(SpeciesToNationalPokedexNum(sOverworldMonSpecies[i][1]), FLAG_SET_SEEN);
+            return;
+        }
+    }
+}
+
 static const u8 *GetInteractedObjectEventScript(struct MapPosition *position, u8 metatileBehavior, u8 direction)
 {
     u8 objectEventId;
@@ -475,6 +553,7 @@ static const u8 *GetInteractedObjectEventScript(struct MapPosition *position, u8
     script = GetObjectEventScriptPointerByObjectEventId(objectEventId);
 
     script = GetRamScript(gSpecialVar_LastTalked, script);
+    MarkTalkedToMonAsSeen(objectEventId, script);
     return script;
 }
 

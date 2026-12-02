@@ -93,3 +93,7 @@ CeruleanCity_House4_EventScript_NoRoomForBerries::
 	msgbox CeruleanCity_House4_Text_YourBerryPouchIsFull
 	release
 	end
+
+CeruleanCity_House4_EventScript_SteamedHamsTV::
+	msgbox CeruleanCity_House4_Text_SteamedHamsTV, MSGBOX_SIGN
+	end

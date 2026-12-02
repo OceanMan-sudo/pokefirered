@@ -14,7 +14,14 @@ PalletTown_OnTransition::
 	call_if_set FLAG_PALLET_LADY_NOT_BLOCKING_SIGN, PalletTown_EventScript_TryReadySignLady
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 0, PalletTown_EventScript_SetSignLadyPos
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 1, PalletTown_EventScript_SetSignLadyDone
+	call_if_unset FLAG_SYS_POKEDEX_GET, PalletTown_EventScript_HidePoliwrathAndTrainer
 	end
+
+@ The Beauty and her POLIWRATH stay away until the player has the POKéDEX,
+@ so talking to POLIWRATH can always mark it as seen (owner, 1 December).
+PalletTown_EventScript_HidePoliwrathAndTrainer::
+	setflag FLAG_TEMP_3
+	return
 
 PalletTown_EventScript_TryReadySignLady::
 	goto_if_unset FLAG_OPENED_START_MENU, EventScript_Return

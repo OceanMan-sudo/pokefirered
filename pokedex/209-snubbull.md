@@ -29,8 +29,8 @@
 |---|---|---|---|
 | Cerulean City | Grass | 17 | 10% |
 | Route 16 | Grass | 20 | 10% |
-| Route 24 | Grass | 9 | 20% |
-| Route 25 | Grass | 12 | 20% |
+| Route 24 | Grass | 10–12 | 20% |
+| Route 25 | Grass | 10–12 | 20% |
 
 ## Level-up moves
 

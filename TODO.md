@@ -289,8 +289,8 @@ For each area:
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| Route 24 | Teams changed 6/7, Lv 10–17; wild tables changed 1/1, Lv 9–14 | ☐ | ☐ | ☐ |
-| Route 25 | Teams changed 0/9, Lv 13–17; wild tables changed 1/1, Lv 9–14; **route reward built and tested: Icy Wind for beating every trainer (Cooltrainer beside the bottom bush at the west end). Remind: rewrite his dialogue in this pass** | ☐ | ☐ | ☐ |
+| Route 24 | **1 December, to test:** Nugget Bridge back to single battles with new teams (CALE, ALI, TIMMY, RELI, ETHAN, Rocket), SHANE a double battle (Mareep, Snubbull 16), TM15 Fae Voice instead of TM45 in the item ball, new wild table (Lv 10–14) | ☐ | ☐ | ☐ |
+| Route 25 | **1 December, to test:** FRANKLIN removed (8 trainers); new teams for all; DAN is a RICH BOY, CHAD and HALEY are {PKMN} BREEDERS (MAN and WOMAN sprites); FLINT a double battle; new wild table (Lv 10–14, rare FLAAFFY); Sun Stone SCIENTIST at (60, 10) (`FLAG_GOT_SUN_STONE_ROUTE25`); **OCTILLERY beside him waits for the owner to re-send the Johto overworld sheet**; route reward tutor moved to (10, 3) by the owner. **Remind: rewrite the reward tutor's dialogue (still open)** | ☐ | ☐ | ☐ |
 | Route 5 | Wild tables changed 1/1, Lv 10–16; Wrong door (BUG-09) | ☐ | ☐ | — |
 | Route 6 | Teams changed 0/6, Lv 16–20; wild tables changed 1/1, Lv 12–16 | ☐ | ☐ | ☐ |
 | Underground Paths | No trainers or wild Pokémon | ☐ | — | — |
@@ -391,6 +391,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 | New areas, legend areas | Easy for buildings, medium for routes and towns. Waiting on your ideas |
 | Battle Island and secret boss | Waiting on your ideas |
 | Rework the post-game Sevii Islands | Beyond version 1. The owner finds them boring (28 November) |
+| **Portable PC from BILL** | Post-game, after the Kanto run-through (owner, 1 December). A key item that opens BILL's PC (Pokémon boxes only) from the BAG; BILL gives it at the Sea Cottage after the Champion; remove the GO-GOGGLES item to free its slot (can be added back). BILL already mentions working on it after the S.S. Ticket (done 1 December) |
+| DexNav | Considered 1 December and **dropped** by the owner. EWRAM was at 99.6% |
 | **Steven Stone in the Pewter Museum** | Post-game. **Remind the owner when the post-game work starts** (asked 1 December). He fits beside the HOENN fossil researcher on 1F; he would need a new overworld sprite (copy the Cynthia pattern in CLAUDE.md) |
 | Evolutionary relatives | About 30 extra Pokédex entries should fit without changing the save layout, with one adjustment (read from code, untested). Enough for the 29 Generation 4 relatives plus Sylveon. Toolkit artwork could be adapted, with credit |
 | Day/night | Medium to hard. An in-game clock is simpler than real-world time |
@@ -447,6 +449,15 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - House 3 (the old woman, LOLA): trade a SMOOCHUM for IGGLYBUFF "MELEE"; check every line (yes, no, wrong POKéMON, after trading). The "always been here" house: the woman and the HIKER face each other across the table
   - OFFICER JENNY in front of the robbed house looks right walking in every direction; the Picnicker beside the Cut tree has her line; the Cut tree stays gone after leaving and coming back
   - Follow-ups: the Picnicker faces up; the Battle House clerk mentions double battles; the SUPER NERD in the lower left; the COOLTRAINER in the POKéMON CENTER; LOLA's husband after the trade; the herb shop old woman sitting on the chair; a SHELLDER shows Water/Ice
+- [ ] Routes 24 and 25 (1 December). Suggested team: WARTORTLE 18, NIDORINA 18, SPEAROW 17, SUNKERN 16 (your Cerulean team a little higher).
+  - Nugget Bridge: CALE (Pineco without Self-Destruct, Yanma 14), ALI (Oddish, Bellsprout 14), TIMMY (Sandshrew, Ekans 14, Sentret 15; his "will I dream?" line afterwards), RELI (Nidorino, Nidorina 16), ETHAN (Mankey 18), all single battles; the Rocket: Gligar 17, Delibird 18
+  - SHANE (left grass) and FLINT (Route 25) are double battles; try each with only one healthy POKéMON
+  - Route 24 item ball gives TM15 FAE VOICE
+  - Route 25: JOEY, WAYNE, DAN (RICH BOY, new lines), KELSEY, NOB (Sudowoodo has Rock Throw), CHAD (male breeder, MAN sprite; Pichu has Thunder Shock) and HALEY (female breeder, WOMAN sprite); FRANKLIN is gone and the reward tutor still counts correctly
+  - Sun Stone SCIENTIST: the first line while he faces the sea, then he turns, gives the SUN STONE, and has a different line afterwards
+  - BILL: when you come back after the S.S. Ticket, he mentions the portable PC
+  - Talking to an overworld POKéMON (after getting the POKéDEX) marks it as seen; Lorelei's and the Copycat's dolls don't. Pallet's Beauty and POLIWRATH only appear once you have the POKéDEX
+  - Cerulean House 4 (the news man): the TV shows the steamed hams sitcom
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box
   - BULBASAUR learns SWEET SCENT at 3, VINE WHIP at 6, LEECH SEED at 9, POISON POWDER and SLEEP POWDER at 12; the rival's level 5 BULBASAUR has no LEECH SEED; IVYSAUR learns SLUDGE at 22

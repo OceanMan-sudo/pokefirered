@@ -54,8 +54,8 @@ Route4_EventScript_ItemTM05::
 	finditem ITEM_TM05
 	end
 
-Route24_EventScript_ItemTM45::
-	finditem ITEM_TM45
+Route24_EventScript_ItemTM15::
+	finditem ITEM_TM15
 	end
 
 Route25_EventScript_ItemTM43::

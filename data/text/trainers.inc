@@ -646,8 +646,8 @@ Route25_Text_JoeyRematchIntro::
 	.string "I won't lose while I'm here!$"
 
 Route25_Text_DanRematchIntro::
-	.string "Dad took me to a great party on\n"
-	.string "the S.S. ANNE at VERMILION CITY.$"
+	.string "Back again? Daddy bought me even\n"
+	.string "stronger POKéMON since last time!$"
 
 Route25_Text_FlintRematchIntro::
 	.string "I'm a cool guy.\n"
@@ -661,12 +661,12 @@ Route25_Text_KelseyRematchIntro::
 	.string "My conditioning's good today!$"
 
 Route25_Text_ChadRematchIntro::
-	.string "I had this feeling…\n"
-	.string "I knew I had to battle you again!$"
+	.string "My babies have grown so much!\n"
+	.string "Let's see how they do now!$"
 
 Route25_Text_HaleyRematchIntro::
-	.string "My friend has many cute POKéMON.\n"
-	.string "I'm so jealous!$"
+	.string "My POKéMON have grown up so\n"
+	.string "nicely! Let me show you!$"
 
 Route25_Text_FranklinRematchIntro::
 	.string "I just trained up on MT. MOON,\n"

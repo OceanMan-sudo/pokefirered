@@ -465,6 +465,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 - Layout edits in Pewter, Cerulean, Vermilion, Celadon, Saffron, Route 5, Route 15, Route 20 and Pokémon Tower 1F.
 - Some Cut trees removed (four in Fuchsia, one on Route 15).
 - Cut trees that matter can stay cut for good: give the tree object its own saved flag instead of a `FLAG_TEMP_*` one (cutting runs `removeobject`, which sets the object's flag). Done for Cerulean City (`FLAG_CUT_TREE_CERULEAN`); others are chosen case by case to save flags (owner, 1 December).
+- **Overworld POKéMON** (people's pets, Bill as a Clefairy, legendaries) are marked as seen in the POKéDEX when you talk to them, once you have it. Dolls do not count.
 - **In-game trades (owner, 1 December):** a trade should offer a Gen 1 or 2 Pokémon that is hard or impossible to catch. In Cerulean, the old woman LOLA (House 3) trades IGGLYBUFF "MELEE" (OT LOLA, no held item) for a SMOOCHUM.
 - Cerulean City's Berry Powder man sells the four herbal medicines instead of running the Berry Crush exchange.
 - Oak's Aide removed from Vermilion City.

@@ -29,7 +29,7 @@
 |---|---|---|---|
 | Cerulean City | Grass | 16 | 20% |
 | Route 24 | Grass | 10–14 | 10% |
-| Route 25 | Grass | 13 | 20% |
+| Route 25 | Grass | 11–14 | 20% |
 | Six Island Altering Cave | Grass | 12–22 | 100% |
 
 ## Level-up moves

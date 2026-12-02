@@ -106,3 +106,11 @@ Route25_SeaCottage_Text_BillsFavoriteMonList::
 Route25_SeaCottage_Text_SeeWhichMon::
     .string "Which POKéMON do you want to see?$"
 
+Route25_SeaCottage_Text_WorkingOnPortablePC::
+    .string "Oh, and guess what I'm working on\n"
+    .string "next?\p"
+    .string "A PC small enough to carry around\n"
+    .string "in your BAG!\p"
+    .string "It's still in pieces, though.\n"
+    .string "Come visit me later and see how\l"
+    .string "it's coming along!$"

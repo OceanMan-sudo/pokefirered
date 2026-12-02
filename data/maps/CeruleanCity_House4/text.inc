@@ -60,3 +60,14 @@ CeruleanCity_House4_Text_YourBerryPouchIsFull::
     .string "Hm? Your BERRY POUCH is full.\n"
     .string "My gift remains ungiven, then.$"
 
+
+CeruleanCity_House4_Text_SteamedHamsTV::
+    .string "It's an animated sitcom!\p"
+    .string "A man is serving hamburgers to\n"
+    .string "his dinner guest.\p"
+    .string "He insists they're steamed hams,\n"
+    .string "a regional delicacy from Albany.\p"
+    .string "Now his kitchen is on fire!\p"
+    .string "He claims it's the aurora borealis,\n"
+    .string "but refuses to let his guest see it.\p"
+    .string "What a strange television program!$"

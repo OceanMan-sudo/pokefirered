@@ -73,7 +73,10 @@ Route24_Text_TimmyDefeat::
     .string "Stomped flat!$"
 
 Route24_Text_TimmyPostBattle::
-    .string "I did my best. I have no regrets!$"
+    .string "And now to stand here for all of\n"
+    .string "eternity.\p"
+    .string "I wonder, when the battery finally\n"
+    .string "runs out, will I dream?$"
 
 Route24_Text_AliIntro::
     .string "I'm second!\n"
@@ -101,3 +104,7 @@ Route24_Text_CalePostBattle::
 
 Route24_Text_CaleNotEnoughMons::
     .string "You need more POKéMON!$"
+
+Route24_Text_ShaneNotEnoughMons::
+    .string "We're battling two on two!\n"
+    .string "Come back with another POKéMON.$"

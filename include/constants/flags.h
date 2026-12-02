@@ -204,7 +204,7 @@
 #define FLAG_GOT_SCHOOL_PRIZE     0x0BA // Viridian Trainer school teacher's prize
 #define FLAG_GOT_MUSEUM_CLAW_FOSSIL 0x0BB // Pewter Museum 1F: Hoenn scientist, for showing a KABUTOPS
 #define FLAG_GOT_MUSEUM_ROOT_FOSSIL 0x0BC // Pewter Museum 1F: Hoenn scientist, for showing an OMASTAR
-#define FLAG_0x0BD               0x0BD
+#define FLAG_GOT_SUN_STONE_ROUTE25 0x0BD // was FLAG_0x0BD: Route 25 scientist gave the SUN STONE
 #define FLAG_0x0BE               0x0BE
 #define FLAG_0x0BF               0x0BF
 #define FLAG_0x0C0               0x0C0

@@ -28,8 +28,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Route 24 | Grass | 11 | 20% |
-| Route 25 | Grass | 9 | 9% |
+| Route 24 | Grass | 10–13 | 20% |
+| Route 25 | Grass | 10–13 | 9% |
 | Six Island Altering Cave | Grass | 3–13 | 100% |
 
 ## Level-up moves

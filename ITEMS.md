@@ -85,7 +85,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM12 | Rocket Hideout B2F (item ball) |
 | TM13 | **nowhere yet** |
 | TM14 | Pokemon Mansion B1F (item ball) |
-| TM15 | Celadon City Department Store 2F (shop) |
+| TM15 | Celadon City Department Store 2F (shop); Route 24 (item ball) |
 | TM16 | **nowhere yet** |
 | TM17 | Power Plant (item ball) |
 | TM18 | Route 15 (item ball) |
@@ -115,7 +115,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM42 | Five Island Memorial Pillar (given or found (script)) |
 | TM43 | Celadon City Department Store 2F (shop); Route 25 (item ball) |
 | TM44 | SSAnne B1F Room 2 (item ball) |
-| TM45 | Celadon City Department Store 2F (shop); Route 24 (item ball) |
+| TM45 | Celadon City Department Store 2F (shop) |
 | TM46 | Mt Moon B2F (item ball) |
 | TM47 | Safari Zone North (item ball) |
 | TM48 | Route 12 (item ball) |
