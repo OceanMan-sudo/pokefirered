@@ -17,6 +17,7 @@
 #include "strings.h"
 #include "wild_encounter.h"
 #include "field_player_avatar.h"
+#include "pokemon_icon.h"
 #include "graphics.h"
 #include "dexnav.h"
 #include "constants/songs.h"
@@ -34,8 +35,10 @@ enum {
 };
 
 #define DEXNAV_MAX_ENTRIES  24 // more than one table holds, for the ALL FLOORS view
-#define DEXNAV_ROWS         8
-#define DEXNAV_ROW_HEIGHT   14
+#define DEXNAV_ROWS         6
+#define DEXNAV_ROW_HEIGHT   21
+#define DEXNAV_LIST_TOP     16 // pixels, where the list window starts
+#define DEXNAV_NO_ICON      0xFF
 
 enum {
     WIN_TITLE,
@@ -70,6 +73,7 @@ struct DexNav
     u8 hasAny;
     u8 allFloors;
     u8 hasOtherFloors;
+    u8 iconSpriteIds[DEXNAV_ROWS];
 };
 
 static EWRAM_DATA struct DexNav *sDexNav = NULL;
@@ -95,14 +99,6 @@ static const u8 sText_OldRod[] = _("OLD ROD");
 static const u8 sText_GoodRod[] = _("GOOD ROD");
 static const u8 sText_SuperRod[] = _("SUPER ROD");
 
-static const u8 sText_HintGrass[] = _("Walk in tall grass.");
-static const u8 sText_HintCave[] = _("Walk around the cave.");
-static const u8 sText_HintLand[] = _("Walk around this area.");
-static const u8 sText_HintSurfing[] = _("SURF across the water.");
-static const u8 sText_HintRockSmash[] = _("Smash cracked rocks.");
-static const u8 sText_HintOldRod[] = _("Fish with an OLD ROD.");
-static const u8 sText_HintGoodRod[] = _("Fish with a GOOD ROD.");
-static const u8 sText_HintSuperRod[] = _("Fish with a SUPER ROD.");
 
 static const u8 sText_NoWildMons[] = _("There are no wild POKéMON here.");
 static const u8 sText_UpTo[] = _("UP TO ");
@@ -200,13 +196,12 @@ static const u8 sText_Own[] = _("OWN");
 static const u8 sText_Seen[] = _("SEEN");
 static const u8 sText_Lv[] = _("Lv");
 static const u8 sText_Caught[] = _("CAUGHT ");
-static const u8 sText_Exit[] = _("B: EXIT");
 static const u8 sText_Arrows[] = _("{LEFT_ARROW}{RIGHT_ARROW}");
 
 // White on red with a dark shadow reads better than the light grey shadow it had
 static const u8 sColors_Title[] = {TEXT_COLOR_RED, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY};
-// The footer is grey, so its text needs a grey background (not white boxes)
-static const u8 sColors_Footer[] = {TEXT_COLOR_LIGHT_GRAY, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE};
+// White text on a dark grey bar (the light grey bar was hard to read)
+static const u8 sColors_Footer[] = {TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY};
 static const u8 sColors_Normal[] = {TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY};
 static const u8 sColors_Faded[] = {TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY, TEXT_COLOR_WHITE};
 static const u8 sColors_Own[] = {TEXT_COLOR_WHITE, TEXT_COLOR_RED, TEXT_COLOR_LIGHT_RED};
@@ -239,18 +234,18 @@ static const struct WindowTemplate sWindowTemplates[] = {
         .tilemapLeft = 0,
         .tilemapTop = 2,
         .width = 30,
-        .height = 14,
+        .height = 16,
         .paletteNum = 15,
         .baseBlock = 0x03D
     },
     [WIN_FOOTER] = {
         .bg = 0,
         .tilemapLeft = 0,
-        .tilemapTop = 16,
+        .tilemapTop = 18,
         .width = 30,
-        .height = 4,
+        .height = 2,
         .paletteNum = 15,
-        .baseBlock = 0x1E1
+        .baseBlock = 0x21D
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -264,6 +259,8 @@ void ShowDexNav(MainCallback exitCallback)
 
 static void CB2_InitDexNav(void)
 {
+    u8 i;
+
     SetGpuReg(REG_OFFSET_DISPCNT, 0);
     SetVBlankCallback(NULL);
     ResetBgsAndClearDma3BusyFlags(FALSE);
@@ -273,6 +270,7 @@ static void CB2_InitDexNav(void)
     DeactivateAllTextPrinters();
     ResetPaletteFade();
     ResetSpriteData();
+    FreeAllSpritePalettes();
     ResetTasks();
     ScanlineEffect_Stop();
     m4aSoundVSyncOn();
@@ -281,6 +279,9 @@ static void CB2_InitDexNav(void)
     Menu_LoadStdPalAt(BG_PLTT_ID(15));
     LoadPalette(&gStandardMenuPalette[TEXT_COLOR_WHITE], BG_PLTT_ID(0), PLTT_SIZEOF(1));
     FillBgTilemapBufferRect(0, 0x000, 0, 0, 32, 32, 15);
+    LoadMonIconPalettes();
+    for (i = 0; i < DEXNAV_ROWS; i++)
+        sDexNav->iconSpriteIds[i] = DEXNAV_NO_ICON;
     DexNav_BuildEntries();
     DexNav_PrintAll();
     SetVBlankCallback(VBlankCB_DexNav);
@@ -542,29 +543,6 @@ static const u8 *DexNav_GetMethodName(u8 method)
     }
 }
 
-static const u8 *DexNav_GetMethodHint(u8 method)
-{
-    switch (method)
-    {
-    case DEXNAV_METHOD_LAND:
-        if (gMapHeader.mapType == MAP_TYPE_UNDERGROUND)
-            return sText_HintCave;
-        if (gMapHeader.mapType == MAP_TYPE_INDOOR)
-            return sText_HintLand;
-        return sText_HintGrass;
-    case DEXNAV_METHOD_WATER:
-        return sText_HintSurfing;
-    case DEXNAV_METHOD_ROCK_SMASH:
-        return sText_HintRockSmash;
-    case DEXNAV_METHOD_OLD_ROD:
-        return sText_HintOldRod;
-    case DEXNAV_METHOD_GOOD_ROD:
-        return sText_HintGoodRod;
-    default:
-        return sText_HintSuperRod;
-    }
-}
-
 static const u8 *DexNav_GetFloorLabel(void)
 {
     u16 i;
@@ -612,6 +590,29 @@ static void DexNav_PrintTitle(void)
     CopyWindowToVram(WIN_TITLE, COPYWIN_FULL);
 }
 
+static void DexNav_DestroyIcons(void)
+{
+    u8 i;
+
+    for (i = 0; i < DEXNAV_ROWS; i++)
+    {
+        if (sDexNav->iconSpriteIds[i] != DEXNAV_NO_ICON)
+        {
+            DestroyMonIcon(&gSprites[sDexNav->iconSpriteIds[i]]);
+            sDexNav->iconSpriteIds[i] = DEXNAV_NO_ICON;
+        }
+    }
+}
+
+// The POKéMON's menu icon at the start of a row; the ? icon if not seen yet
+static void DexNav_CreateIcon(u8 row, u16 species)
+{
+    u8 spriteId = CreateMonIcon(species, SpriteCB_MonIcon, 18, DEXNAV_LIST_TOP + row * DEXNAV_ROW_HEIGHT + 10, 0, 0, FALSE);
+
+    gSprites[spriteId].oam.priority = 0;
+    sDexNav->iconSpriteIds[row] = spriteId;
+}
+
 static void DexNav_PrintList(void)
 {
     u8 i, row, y;
@@ -622,6 +623,7 @@ static void DexNav_PrintList(void)
     u16 dexNum;
     bool8 seen, caught;
 
+    DexNav_DestroyIcons();
     FillWindowPixelBuffer(WIN_LIST, PIXEL_FILL(TEXT_COLOR_WHITE));
     if (!sDexNav->hasAny)
     {
@@ -634,17 +636,18 @@ static void DexNav_PrintList(void)
             i = sDexNav->scroll + row;
             if (i >= list->numEntries[method])
                 break;
-            y = 1 + row * DEXNAV_ROW_HEIGHT;
+            y = 4 + row * DEXNAV_ROW_HEIGHT;
             entry = &list->entries[method][i];
             dexNum = SpeciesToNationalPokedexNum(entry->species);
             seen = GetSetPokedexFlag(dexNum, FLAG_GET_SEEN);
             caught = GetSetPokedexFlag(dexNum, FLAG_GET_CAUGHT);
 
-            // Name, or ????? if not seen yet
+            // Icon and name, or ? and ????? if not seen yet
+            DexNav_CreateIcon(row, seen ? entry->species : SPECIES_NONE);
             if (seen)
-                AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 8, y, sColors_Normal, TEXT_SKIP_DRAW, gSpeciesNames[entry->species]);
+                AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 36, y, sColors_Normal, TEXT_SKIP_DRAW, gSpeciesNames[entry->species]);
             else
-                AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 8, y, sColors_Faded, TEXT_SKIP_DRAW, sText_Unknown);
+                AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 36, y, sColors_Faded, TEXT_SKIP_DRAW, sText_Unknown);
 
             // Level range
             str = StringCopy(gStringVar4, sText_Lv);
@@ -654,7 +657,7 @@ static void DexNav_PrintList(void)
                 *str++ = CHAR_HYPHEN;
                 str = ConvertIntToDecimalStringN(str, entry->maxLevel, STR_CONV_MODE_LEFT_ALIGN, 3);
             }
-            AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 84, y, sColors_Normal, TEXT_SKIP_DRAW, gStringVar4);
+            AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 100, y, sColors_Normal, TEXT_SKIP_DRAW, gStringVar4);
 
             // Chance: the total here, or the best on any one floor
             str = gStringVar4;
@@ -663,26 +666,13 @@ static void DexNav_PrintList(void)
             str = ConvertIntToDecimalStringN(str, entry->chance, STR_CONV_MODE_LEFT_ALIGN, 3);
             *str++ = CHAR_PERCENT;
             *str = EOS;
-            AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, sDexNav->allFloors ? 132 : 148, y, sColors_Normal, TEXT_SKIP_DRAW, gStringVar4);
+            AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 146, y, sColors_Normal, TEXT_SKIP_DRAW, gStringVar4);
 
             // OWN or SEEN
             if (caught)
-                AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 200, y, sColors_Own, TEXT_SKIP_DRAW, sText_Own);
+                AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 212, y, sColors_Own, TEXT_SKIP_DRAW, sText_Own);
             else if (seen)
-                AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 200, y, sColors_Seen, TEXT_SKIP_DRAW, sText_Seen);
-        }
-        // Arrows when the list is longer than the window
-        if (sDexNav->scroll > 0)
-        {
-            gStringVar4[0] = CHAR_UP_ARROW;
-            gStringVar4[1] = EOS;
-            AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 228, 1, sColors_Normal, TEXT_SKIP_DRAW, gStringVar4);
-        }
-        if (sDexNav->scroll + DEXNAV_ROWS < list->numEntries[method])
-        {
-            gStringVar4[0] = CHAR_DOWN_ARROW;
-            gStringVar4[1] = EOS;
-            AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 228, 1 + (DEXNAV_ROWS - 1) * DEXNAV_ROW_HEIGHT, sColors_Normal, TEXT_SKIP_DRAW, gStringVar4);
+                AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 212, y, sColors_Seen, TEXT_SKIP_DRAW, sText_Seen);
         }
     }
     PutWindowTilemap(WIN_LIST);
@@ -695,15 +685,23 @@ static void DexNav_PrintFooter(void)
     s32 width;
     struct DexNavList *list = DexNav_GetList();
 
-    FillWindowPixelBuffer(WIN_FOOTER, PIXEL_FILL(TEXT_COLOR_LIGHT_GRAY));
+    FillWindowPixelBuffer(WIN_FOOTER, PIXEL_FILL(TEXT_COLOR_DARK_GRAY));
     if (sDexNav->hasAny)
     {
         str = StringCopy(gStringVar4, sText_Caught);
         str = ConvertIntToDecimalStringN(str, list->caught, STR_CONV_MODE_LEFT_ALIGN, 3);
         *str++ = CHAR_SLASH;
-        ConvertIntToDecimalStringN(str, list->total, STR_CONV_MODE_LEFT_ALIGN, 3);
+        str = ConvertIntToDecimalStringN(str, list->total, STR_CONV_MODE_LEFT_ALIGN, 3);
+        // Arrows when the list is longer than the window
+        if (sDexNav->scroll > 0 || sDexNav->scroll + DEXNAV_ROWS < list->numEntries[sDexNav->method])
+        {
+            *str++ = CHAR_SPACE;
+            *str++ = CHAR_SPACE;
+            *str++ = (sDexNav->scroll > 0) ? CHAR_UP_ARROW : CHAR_SPACE;
+            *str++ = (sDexNav->scroll + DEXNAV_ROWS < list->numEntries[sDexNav->method]) ? CHAR_DOWN_ARROW : CHAR_SPACE;
+            *str = EOS;
+        }
         AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 8, 1, sColors_Footer, TEXT_SKIP_DRAW, gStringVar4);
-        AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 8, 16, sColors_Footer, TEXT_SKIP_DRAW, DexNav_GetMethodHint(sDexNav->method));
     }
     if (sDexNav->hasOtherFloors)
     {
@@ -712,8 +710,6 @@ static void DexNav_PrintFooter(void)
         width = GetStringWidth(FONT_NORMAL, selectText, 0);
         AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 236 - width, 1, sColors_Footer, TEXT_SKIP_DRAW, selectText);
     }
-    width = GetStringWidth(FONT_NORMAL, sText_Exit, 0);
-    AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 236 - width, 16, sColors_Footer, TEXT_SKIP_DRAW, sText_Exit);
     PutWindowTilemap(WIN_FOOTER);
     CopyWindowToVram(WIN_FOOTER, COPYWIN_FULL);
 }
@@ -778,6 +774,7 @@ static void Task_DexNav(u8 taskId)
     switch (gTasks[taskId].tState)
     {
     case 0:
+        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
         ShowBg(0);
         BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, RGB_BLACK);
         gTasks[taskId].tState++;
@@ -823,6 +820,7 @@ static void Task_DexNav(u8 taskId)
                 sDexNav->scroll++;
                 PlaySE(SE_SELECT);
                 DexNav_PrintList();
+                DexNav_PrintFooter();
             }
         }
         else if (sDexNav->hasAny && (gMain.newAndRepeatedKeys & DPAD_UP))
@@ -832,6 +830,7 @@ static void Task_DexNav(u8 taskId)
                 sDexNav->scroll--;
                 PlaySE(SE_SELECT);
                 DexNav_PrintList();
+                DexNav_PrintFooter();
             }
         }
         break;
@@ -841,6 +840,8 @@ static void Task_DexNav(u8 taskId)
             MainCallback exitCallback = sDexNav->exitCallback;
 
             DestroyTask(taskId);
+            DexNav_DestroyIcons();
+            FreeMonIconPalettes();
             FreeAllWindowBuffers();
             Free(GetBgTilemapBuffer(0));
             FREE_AND_SET_NULL(sDexNav);
