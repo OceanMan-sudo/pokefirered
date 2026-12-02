@@ -1408,21 +1408,21 @@ const u16 gTilesetPalettes_HallOfFame[][16] =
 	INCBIN_U16("data/tilesets/secondary/hall_of_fame/palettes/15.gbapal"),
 };
 
-const u16 gTilesetPalettes_Test[][16] =
+const u16 gTilesetPalettes_CardShop[][16] =
 {
-    INCBIN_U16("data/tilesets/secondary/test/palettes/00.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/01.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/02.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/03.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/04.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/05.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/06.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/07.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/08.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/09.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/10.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/11.gbapal"),
-    INCBIN_U16("data/tilesets/secondary/test/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/card_shop/palettes/12.gbapal"),
 };
 
-const u32 gTilesetTiles_Test[] = INCBIN_U32("data/tilesets/secondary/test/tiles.4bpp.lz");
+const u32 gTilesetTiles_CardShop[] = INCBIN_U32("data/tilesets/secondary/card_shop/tiles.4bpp.lz");

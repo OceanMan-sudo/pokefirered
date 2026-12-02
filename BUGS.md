@@ -26,7 +26,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-06 | Medium | Confirmed | Victory music never plays after knocking out a wild Pokémon | Fixed, tested |
 | BUG-07 | Medium | Confirmed | NPC hints mention things that are not in the game yet | Open |
 | BUG-08 | Medium | Confirmed | Seafoam Resort cannot be reached and its exits are wrong | Open |
-| BUG-09 | Medium | Likely | Two doors lead to the wrong place (Route 5, Cinnabar Island) | Open |
+| BUG-09 | Medium | Likely | Two doors lead to the wrong place (Route 5 fixed 2 December; Cinnabar Island still open) | Open |
 | BUG-10 | Medium | Confirmed | Build fails on case-sensitive computers (Seafoam folder name) | Fixed |
 | BUG-11 | Low | Confirmed | `poryscript` is not marked as runnable | Fixed |
 | BUG-12 | Low | Confirmed | Using a TM can read past the end of the item effect table | Fixed, tested |
@@ -110,7 +110,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 - **Assumption:** Unfinished area.
 
 ### BUG-09: Two doors lead to the wrong place
-- **Route 5**, door at (23, 11): drops you elsewhere on Route 5 (by the Underground Path entrance), one way.
+- **Route 5**, door at (23, 11): fixed 2 December; it now leads into the local card shop (the owner linked it).
 - **Cinnabar Island**, door at (8, 16): leads into the Gym, the same as the real Gym door.
 - **Assumption:** Placeholders. I did not check visually whether the Cinnabar one is on a visible door.
 
