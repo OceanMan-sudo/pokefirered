@@ -1,11 +1,11 @@
 CeruleanCity_House3_MapScripts::
 	.byte 0
 
-CeruleanCity_House3_EventScript_OldWoman::
-	msgbox CeruleanCity_House3_Text_PleaseTradeWithMyHusband, MSGBOX_NPC
+CeruleanCity_House3_EventScript_OldMan::
+	msgbox CeruleanCity_House3_Text_PleaseTradeWithMyWife, MSGBOX_NPC
 	end
 
-CeruleanCity_House3_EventScript_Dontae::
+CeruleanCity_House3_EventScript_Lola::
 	lock
 	faceplayer
 	setvar VAR_0x8008, INGAME_TRADE_IGGLYBUFF

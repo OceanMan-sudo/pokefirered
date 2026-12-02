@@ -8,6 +8,6 @@ script AlwaysBeenHere {
 }
 
 script CeruleanCity_AlwaysBeenHere_EventScript_JustAHouse {
-    msgbox(format("KANTO is really odd in a lot of ways. You can just barge into anyone's home, no questions asked, and expect the owners to give you something. That's what you're doing now, isn't it? Expecting something from me? Well, I've got nothing. Sometimes a house is just a house!"), MSGBOX_NPC)
+    msgbox(format("KANTO is really odd in a lot of ways. You can just barge into anyone's home, no questions asked, and expect the owners to give you something. That's what you're doing now, isn't it? Do you expect something from me? Well, I've got nothing. Sometimes a house is just a house!"), MSGBOX_NPC)
     end
 }

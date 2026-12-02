@@ -26,8 +26,8 @@ static const struct InGameTrade sInGameTrades[] = {
         .personality = 0x498a2e1d,
         .heldItem = ITEM_NONE,
         .mailNum = 255,
-        .otName = _("DONTAE"),
-        .otGender = MALE,
+        .otName = _("LOLA"),
+        .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_SMOOCHUM
     }, 

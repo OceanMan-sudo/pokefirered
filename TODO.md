@@ -324,7 +324,7 @@ For each area:
 | Route 16 | Teams changed 0/7, Lv 28–33; wild tables changed 1/1, Lv 18–25 | ☐ | ☐ | ☐ |
 | Route 17 | Teams changed 0/10, Lv 25–33; wild tables changed 1/1, Lv 20–30 | ☐ | ☐ | ☐ |
 | Route 18 | Teams changed 0/3, Lv 26–34; wild tables changed 1/1, Lv 20–29 | ☐ | ☐ | ☐ |
-| Fuchsia City | Teams changed 1/7, Lv 31–43; wild tables changed 0/1 | ☐ | ☐ | ☐ |
+| Fuchsia City | **Remind the owner: decide where the move relearner goes; Cerulean's was removed on 1 December and Fuchsia House 3 is now the only one (if not done yet).** Teams changed 1/7, Lv 31–43; wild tables changed 0/1 | ☐ | ☐ | ☐ |
 | Safari Zone | Wild tables changed 0/4, Lv 22–33; **remind: swap the QUICK CLAW item ball (north area) for another item, since the Viridian school teacher now gives one** | ☐ | ☐ | — |
 | Saffron City | Teams changed 5/17, Lv 31–44; 1 new map | ☐ | — | ☐ |
 | Silph Co. | Teams changed 0/31, Lv 25–41; rival fight; **remind: Thunder Wave tutor (2F) becomes Tailwind, rewrite dialogue** | ☐ | — | ☐ |
@@ -444,7 +444,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - Misty: Corsola 21, Psyduck 20, Starmie 23 holding an ORAN BERRY; LUIS: Horsea 18, Seel 18
   - Rival on Route 22 (first fight): Pidgey 9 and starter 9; in Cerulean: Pidgeotto 18 (Shell Bell), Abra 15, Eevee 17, starter 18 (Oran Berry); his line afterwards says BILL gave him a rare POKéMON
   - House 5 (north row): the old man sells the four herbs; the woman and the board have new lines; a boy outside mentions the shop
-  - House 3 (DONTAE): trade a SMOOCHUM for IGGLYBUFF "MELEE"; check every line (yes, no, wrong POKéMON, after trading). The "always been here" house: the woman and the HIKER face each other across the table
+  - House 3 (the old woman, LOLA): trade a SMOOCHUM for IGGLYBUFF "MELEE"; check every line (yes, no, wrong POKéMON, after trading). The "always been here" house: the woman and the HIKER face each other across the table
   - OFFICER JENNY in front of the robbed house looks right walking in every direction; the Picnicker beside the Cut tree has her line; the Cut tree stays gone after leaving and coming back
 - [ ] Owner playthrough fixes (30 November; any team works, a new game is best):
   - Player's room notice reads about B to run, AUTO RUN and the R Button, and fits the box
