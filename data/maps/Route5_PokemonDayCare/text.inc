@@ -66,3 +66,14 @@ Route5_PokemonDayCare_Text_WantMeToTakeALookAtYours::
 Route5_PokemonDayCare_Text_CantAcceptMonWithHM::
     .string "わるいけど　ひでんのわざを　もった\n"
     .string "ポケモンは　あずかれないなぁ$"
+
+@ Two-POKéMON day care (2 December)
+Route5_PokemonDayCare_Text_WeCanRaiseTwoMons::
+	.string "I'm the DAY-CARE MAN.\p"
+	.string "My wife and I can raise up to two\n"
+	.string "POKéMON for you at a time.\p"
+	.string "Would you like us to raise one?$"
+
+Route5_PokemonDayCare_Text_WifeWasLookingForYou::
+	.string "My wife was looking for you.\n"
+	.string "She's right outside.$"

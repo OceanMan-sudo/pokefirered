@@ -38,3 +38,74 @@ script Route5_EventScript_Beauty {
     msgbox(format("The DAY CARE can watch up to two of your POKéMON at a time.\pI've heard that you might sometimes find an EGG if you leave your POKéMON there long enough."), MSGBOX_NPC)
     end
 }
+
+# DAY-CARE LADY outside the Route 5 DAY CARE: hands over EGGS (copied from the Four Island DAY-CARE MAN, 2 December)
+raw `
+Route5_EventScript_DaycareLady::
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	lock
+	faceplayer
+	special GetDaycareMonNicknames
+	specialvar VAR_RESULT, GetDaycareState
+	goto_if_eq VAR_RESULT, DAYCARE_EGG_WAITING, Route5_EventScript_DaycareLadyDaycareEggWaiting
+	goto_if_eq VAR_RESULT, DAYCARE_ONE_MON, Route5_EventScript_DaycareLadyCheckOnOneMon
+	goto_if_eq VAR_RESULT, DAYCARE_TWO_MONS, Route5_EventScript_DaycareLadyCheckOnTwoMons
+	msgbox Route5_Text_DaycareLadySpeakToHusband
+	release
+	end
+
+Route5_EventScript_DaycareLadyDaycareEggWaiting::
+	msgbox DayCare_Text_DoYouWantEgg, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Route5_EventScript_DaycareLadyDaycareAcceptEgg
+	msgbox DayCare_Text_IWillKeepDoYouWantIt, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Route5_EventScript_DaycareLadyDaycareAcceptEgg
+	msgbox DayCare_Text_IllKeepIt
+	clearflag FLAG_PENDING_DAYCARE_EGG
+	special RejectEggFromDayCare
+	release
+	end
+
+Route5_EventScript_DaycareLadyDaycareAcceptEgg::
+	specialvar VAR_RESULT, CalculatePlayerPartyCount
+	goto_if_ne VAR_RESULT, PARTY_SIZE, Route5_EventScript_DaycareLadyDaycareReceivedEgg
+	msgbox DayCare_Text_YouHaveNoRoomForIt
+	release
+	end
+
+Route5_EventScript_DaycareLadyDaycareReceivedEgg::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	message DayCare_Text_ReceivedEgg
+	call EventScript_RestorePrevTextColor
+	playfanfare MUS_LEVEL_UP
+	waitfanfare
+	waitbuttonpress
+	msgbox DayCare_Text_TakeGoodCareOfIt
+	special GiveEggFromDaycare
+	clearflag FLAG_PENDING_DAYCARE_EGG
+	release
+	end
+
+Route5_EventScript_DaycareLadyCheckOnOneMon::
+	special GetDaycareMonNicknames
+	msgbox DayCare_Text_YourMonIsDoingFine
+	release
+	end
+
+Route5_EventScript_DaycareLadyCheckOnTwoMons::
+	special GetDaycareMonNicknames
+	msgbox DayCare_Text_YourMonsAreDoingFine
+	special SetDaycareCompatibilityString
+	special ShowFieldMessageStringVar4
+	waitmessage
+	waitbuttonpress
+	release
+	end
+
+Route5_Text_DaycareLadySpeakToHusband::
+	.string "I'm the DAY-CARE LADY.\p"
+	.string "My husband looks after TRAINERS'\n"
+	.string "POKéMON inside.\p"
+	.string "If you'd like us to raise your\n"
+	.string "POKéMON, have a word with him.$"
+`
