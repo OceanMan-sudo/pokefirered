@@ -74,3 +74,12 @@ Route25_EventScript_SunStoneScientistAfter::
 	msgbox Route25_Text_AmbitiousExperiment
 	release
 	end
+
+Route25_EventScript_Octillery::
+	lock
+	faceplayer
+	playmoncry SPECIES_OCTILLERY, CRY_MODE_NORMAL
+	msgbox Route25_Text_Octillery
+	waitmoncry
+	release
+	end

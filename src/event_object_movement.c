@@ -473,6 +473,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_SKIPLOOM                       0x111F
 #define OBJ_EVENT_PAL_TAG_JUMPLUFF                       0x1120
 #define OBJ_EVENT_PAL_TAG_OFFICER_JENNY                  0x1121
+#define OBJ_EVENT_PAL_TAG_OCTILLERY                      0x1122
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -509,6 +510,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Skiploom,                OBJ_EVENT_PAL_TAG_SKIPLOOM},
     {gObjectEventPal_Jumpluff,                OBJ_EVENT_PAL_TAG_JUMPLUFF},
     {gObjectEventPal_OfficerJenny,            OBJ_EVENT_PAL_TAG_OFFICER_JENNY},
+    {gObjectEventPal_Octillery,               OBJ_EVENT_PAL_TAG_OCTILLERY},
     {},
 };
 

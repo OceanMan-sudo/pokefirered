@@ -290,7 +290,7 @@ For each area:
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | Route 24 | **1 December, to test:** Nugget Bridge back to single battles with new teams (CALE, ALI, TIMMY, RELI, ETHAN, Rocket), SHANE a double battle (Mareep, Snubbull 16), TM15 Fae Voice instead of TM45 in the item ball, new wild table (Lv 10–14) | ☐ | ☐ | ☐ |
-| Route 25 | **1 December, to test:** FRANKLIN removed (8 trainers); new teams for all; DAN is a RICH BOY, CHAD and HALEY are {PKMN} BREEDERS (MAN and WOMAN sprites); FLINT a double battle; new wild table (Lv 10–14, rare FLAAFFY); Sun Stone SCIENTIST at (60, 10) (`FLAG_GOT_SUN_STONE_ROUTE25`); **OCTILLERY beside him waits for the owner to re-send the Johto overworld sheet**; route reward tutor moved to (10, 3) by the owner. **Remind: rewrite the reward tutor's dialogue (still open)** | ☐ | ☐ | ☐ |
+| Route 25 | **1 December, to test:** FRANKLIN removed (8 trainers); new teams for all; DAN is a RICH BOY, CHAD and HALEY are {PKMN} BREEDERS (MAN and WOMAN sprites); FLINT a double battle; new wild table (Lv 10–14, rare FLAAFFY); Sun Stone SCIENTIST at (60, 10) (`FLAG_GOT_SUN_STONE_ROUTE25`); OCTILLERY one tile above him (added 1 December); route reward tutor moved to (10, 3) by the owner. **Remind: rewrite the reward tutor's dialogue (still open)** | ☐ | ☐ | ☐ |
 | Route 5 | Wild tables changed 1/1, Lv 10–16; Wrong door (BUG-09) | ☐ | ☐ | — |
 | Route 6 | Teams changed 0/6, Lv 16–20; wild tables changed 1/1, Lv 12–16 | ☐ | ☐ | ☐ |
 | Underground Paths | No trainers or wild Pokémon | ☐ | — | — |
@@ -454,7 +454,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - SHANE (left grass) and FLINT (Route 25) are double battles; try each with only one healthy POKéMON
   - Route 24 item ball gives TM15 FAE VOICE
   - Route 25: JOEY, WAYNE, DAN (RICH BOY, new lines), KELSEY, NOB (Sudowoodo has Rock Throw), CHAD (male breeder, MAN sprite; Pichu has Thunder Shock) and HALEY (female breeder, WOMAN sprite); FRANKLIN is gone and the reward tutor still counts correctly
-  - Sun Stone SCIENTIST: the first line while he faces the sea, then he turns, gives the SUN STONE, and has a different line afterwards
+  - Sun Stone SCIENTIST (with OCTILLERY above him; talking to it plays its cry and marks it as seen): the first line while he faces the sea, then he turns, gives the SUN STONE, and has a different line afterwards
   - BILL: when you come back after the S.S. Ticket, he mentions the portable PC
   - Talking to an overworld POKéMON (after getting the POKéDEX) marks it as seen; Lorelei's and the Copycat's dolls don't. Pallet's Beauty and POLIWRATH only appear once you have the POKéDEX
   - Cerulean House 4 (the news man): the TV shows the steamed hams sitcom

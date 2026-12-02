@@ -203,3 +203,6 @@ Route25_Text_AmbitiousExperiment::
     .string "in mind for that stone.\p"
     .string "Perhaps it's for the best that I\n"
     .string "gave it away.$"
+
+Route25_Text_Octillery::
+    .string "OCTILLERY: Octi-lleeery!$"
