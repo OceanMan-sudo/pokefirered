@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **DEXNAV step 1** (text screen, item, R button) built 1 December, **owner to build and test** (steps in [TODO.md](TODO.md#waiting-to-be-tested)); then step 2 (icons) and step 3 (BILL's Vermilion event). Routes 24 and 25 tested; small post-test fixes (HIDDEN POWER display, Picnicker line, back-yard Rocket, FAE VOICE) also to check. Then Route 5 and the Underground Path |
+| Current focus | **DEXNAV** step 1 tested 1 December; colours fixed after testing. **Waiting on the owner:** how to show dungeons with several floors (plan: floor label plus an ALL FLOORS view on SELECT). Then step 2 (icons) and step 3 (BILL's Vermilion event). Then Route 5 and the Underground Path |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 

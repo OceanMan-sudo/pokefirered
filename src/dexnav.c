@@ -103,7 +103,10 @@ static const u8 sText_Caught[] = _("CAUGHT ");
 static const u8 sText_Exit[] = _("B: EXIT");
 static const u8 sText_Arrows[] = _("{LEFT_ARROW}{RIGHT_ARROW}");
 
-static const u8 sColors_Title[] = {TEXT_COLOR_RED, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY};
+// White on red with a dark shadow reads better than the light grey shadow it had
+static const u8 sColors_Title[] = {TEXT_COLOR_RED, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY};
+// The footer is grey, so its text needs a grey background (not white boxes)
+static const u8 sColors_Footer[] = {TEXT_COLOR_LIGHT_GRAY, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE};
 static const u8 sColors_Normal[] = {TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY};
 static const u8 sColors_Faded[] = {TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY, TEXT_COLOR_WHITE};
 static const u8 sColors_Own[] = {TEXT_COLOR_WHITE, TEXT_COLOR_RED, TEXT_COLOR_LIGHT_RED};
@@ -472,11 +475,11 @@ static void DexNav_PrintFooter(void)
         str = ConvertIntToDecimalStringN(str, sDexNav->caught, STR_CONV_MODE_LEFT_ALIGN, 3);
         *str++ = CHAR_SLASH;
         ConvertIntToDecimalStringN(str, sDexNav->total, STR_CONV_MODE_LEFT_ALIGN, 3);
-        AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 8, 1, sColors_Normal, TEXT_SKIP_DRAW, gStringVar4);
-        AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 8, 16, sColors_Normal, TEXT_SKIP_DRAW, DexNav_GetMethodHint(sDexNav->method));
+        AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 8, 1, sColors_Footer, TEXT_SKIP_DRAW, gStringVar4);
+        AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 8, 16, sColors_Footer, TEXT_SKIP_DRAW, DexNav_GetMethodHint(sDexNav->method));
     }
     width = GetStringWidth(FONT_NORMAL, sText_Exit, 0);
-    AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 236 - width, 16, sColors_Normal, TEXT_SKIP_DRAW, sText_Exit);
+    AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 236 - width, 16, sColors_Footer, TEXT_SKIP_DRAW, sText_Exit);
     PutWindowTilemap(WIN_FOOTER);
     CopyWindowToVram(WIN_FOOTER, COPYWIN_FULL);
 }
