@@ -34,3 +34,8 @@ CeruleanCity_House3_Text_HowsMeleeDoing::
     .string "How's my little MELEE doing?\p"
     .string "Babies grow up so fast… Before you\n"
     .string "know it, it'll be a JIGGLYPUFF!$"
+
+CeruleanCity_House3_Text_ThanksForTradingWithWife::
+    .string "Thank you for trading POKéMON with\n"
+    .string "my wife! She's taking good care of\l"
+    .string "SMOOCHUM.$"

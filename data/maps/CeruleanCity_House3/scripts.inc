@@ -2,7 +2,16 @@ CeruleanCity_House3_MapScripts::
 	.byte 0
 
 CeruleanCity_House3_EventScript_OldMan::
-	msgbox CeruleanCity_House3_Text_PleaseTradeWithMyWife, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_DID_MELEE_TRADE, CeruleanCity_House3_EventScript_OldManAfterTrade
+	msgbox CeruleanCity_House3_Text_PleaseTradeWithMyWife
+	release
+	end
+
+CeruleanCity_House3_EventScript_OldManAfterTrade::
+	msgbox CeruleanCity_House3_Text_ThanksForTradingWithWife
+	release
 	end
 
 CeruleanCity_House3_EventScript_Lola::

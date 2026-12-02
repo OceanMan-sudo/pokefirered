@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Type | Water |
+| Type | Water / Ice |
 | Ability 1 | Shell Armor |
 | Ability 2 | — |
 | Wild held item | Pearl (common), Big Pearl (rare) |
@@ -104,6 +104,7 @@
 
 ## Changed from FireRed
 
+- **Type:** Water → Water / Ice
 - **Abilities:** Shell Armor → Shell Armor
 - **Level-up moves:** rebuilt; added Ice Shard, Whirlpool, Shell Smash, Iron Defense, Hydro Pump; removed Leer
 - **TMs and HMs:** added HM07 Waterfall, TM33 Reflect; removed TM43 Secret Power, TM45 Attract

@@ -11,7 +11,8 @@ script CeruleanCityBattleHouseClerk {
         msgbox(format("We do hope you enjoy your prize!"))
         setflag(FLAG_0x0B4)
     } else {
-        msgbox(format("Welcome to the CERULEAN CITY BATTLE HOUSE! Defeat all three trainers and win a fabulous prize! Do you have what it takes?"))
+        msgbox(format("Welcome to the CERULEAN CITY BATTLE HOUSE! Defeat all three trainers and win a fabulous prize!"))
+        msgbox(format("Please note that every battle here is a double battle, so you will need at least two POKéMON to compete for the prize. Do you have what it takes?"))
     }
     release
     end
@@ -30,6 +31,11 @@ script NonTrainer2 {
     faceplayer
     msgbox(format("There are new BATTLE HOUSE facilities spread across KANTO that offer really powerful items as prizes. The prize at this facility is the SHELL BELL, which heals a POKéMON a little every time it damages an opponent. Pretty convenient!"))
     release
+    end
+}
+
+script CeruleanCity_BattleHouse_EventScript_FamiliarDesign {
+    msgbox(format("The design of this place looks really familiar, but most people probably never saw it in the originals."), MSGBOX_NPC)
     end
 }
 
