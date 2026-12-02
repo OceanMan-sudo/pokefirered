@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Routes 24 and 25** changes made 1 December (trainers, wild tables, TM15, Sun Stone scientist, BILL's portable PC line, seen-on-talk for overworld POKéMON, Pallet POLIWRATH hidden until the POKéDEX, Cerulean steamed hams TV); **owner to test** (steps in [TODO.md](TODO.md#waiting-to-be-tested)). OCTILLERY added. Waiting on the owner: whether to rewrite the Route 25 reward tutor's lines. Then Route 5 and the Underground Path |
+| Current focus | **Routes 24 and 25** changes made 1 December (trainers, wild tables, TM15, Sun Stone scientist, BILL's portable PC line, seen-on-talk for overworld POKéMON, Pallet POLIWRATH hidden until the POKéDEX, Cerulean steamed hams TV); **owner to test** (steps in [TODO.md](TODO.md#waiting-to-be-tested)). OCTILLERY added. The Route 25 reward tutor keeps his lines. Then Route 5 and the Underground Path |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 
