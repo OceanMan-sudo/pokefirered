@@ -53,6 +53,7 @@ Does not evolve.
 |---|---|---|---|---|---|
 | TM06 | Toxic | Poison | Status | — | 85 |
 | TM10 | Hidden Power | Normal | Special | — | 100 |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
@@ -98,5 +99,5 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Shock Wave, Thunderbolt
-- **TMs and HMs:** added TM20 Thunder Wave; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave; removed TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Thunderpunch

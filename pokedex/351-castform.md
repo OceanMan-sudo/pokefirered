@@ -56,6 +56,7 @@ Does not evolve.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM13 | Ice Beam | Ice | Special | 95 | 100 |
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
@@ -100,5 +101,5 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Hydro Pump, Fire Blast, Blizzard
-- **TMs and HMs:** added TM20 Thunder Wave; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave; removed TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

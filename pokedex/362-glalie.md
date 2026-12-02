@@ -58,6 +58,7 @@ Not found in the wild in FireRed. Evolve Snorunt.
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM13 | Ice Beam | Ice | Special | 95 | 100 |
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
@@ -90,5 +91,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Icicle Crash
-- **TMs and HMs:** added TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

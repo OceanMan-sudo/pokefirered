@@ -57,6 +57,7 @@ Not found in the wild in FireRed. Evolve Shroomish.
 | TM09 | Bullet Seed | Grass | Physical | 25 | 100 |
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
@@ -102,5 +103,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Seed Bomb, Drain Punch
-- **TMs and HMs:** added TM18 Rain Dance, TM28 Dig, TM39 Rock Tomb, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM15 Fae Voice, TM18 Rain Dance, TM28 Dig, TM39 Rock Tomb, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Focus Blast, Seed Bomb, Thunderpunch

@@ -117,7 +117,7 @@ Check `src/data/battle_moves.h` before describing any move.
 - The 46 added moves are numbers 355 to 400. **Not yet on any level-up list:** Dazzle Gleam and Fae Voice (both TMs). Energy Ball is only on Celebi's list and is still a move tutor candidate.
 - **Sap Sipper:** Girafarig, Stantler and Miltank (second abilities).
 - **Lightning Rod** now absorbs Electric moves and raises Sp. Atk (owner, 28 November). Holders: Electrike, Manectric, and Sceptile as a second ability. Cubone and Marowak have Battle Armor in its place, since as Ground types they are immune to Electric anyway.
-- **Fae Voice** (TM15) is this game's Disarming Voice. Every Fairy type can learn it; the other users follow the newer games.
+- **Fae Voice** (TM15) is this game's Disarming Voice. Every Fairy type and every Pokémon in the Fairy egg group can learn it (the last 11 egg-group members, Hoppip line, Shroomish, Breloom, Roselia, Plusle, Minun, Snorunt, Glalie and Castform, added 1 December at the owner's request); the other users follow the newer games.
 
 ## Making a change
 
