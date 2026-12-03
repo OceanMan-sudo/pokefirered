@@ -3,7 +3,7 @@ mapscripts VermillionCity_BerryHouse_MapScripts{}
 script VermillionBerryHouse_LittleGirl {
     lock
     faceplayer
-    msgbox(format("I gave my POKéMON an IAPAPA BERRY to hold but it ended up getting confused after eating the berry!"))
+    msgbox(format("I gave my POKéMON an IAPAPA BERRY to hold, but it ended up getting confused after eating the berry!"))
     release
     end
 }
@@ -21,7 +21,7 @@ script VermillionBerryHouse_Nidoran {
 script VermillionBerryHouse_Sailor {
     lock
     faceplayer
-    msgbox(format("Have you been onboard the S.S. ANNE? There are lots of tough trainers on the ship, so I make sure to stock up on berries just in case."))
+    msgbox(format("Have you been on board the S.S. ANNE? There are lots of tough TRAINERS on the ship, so I make sure to stock up on BERRIES just in case."))
     release
     end
 }

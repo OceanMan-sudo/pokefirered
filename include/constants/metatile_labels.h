@@ -256,6 +256,10 @@
 // gTileset_VermilionCity
 #define METATILE_VermilionCity_Door        0x29E
 #define METATILE_VermilionCity_SSAnneWarp  0x2E1
+// Copies of the gangway awning (0x2EB-0x2ED) without the S.S. ANNE arrow warp; put in place once the ship has left
+#define METATILE_VermilionCity_GangwayAwning_Left  0x328
+#define METATILE_VermilionCity_GangwayAwning_Mid   0x329
+#define METATILE_VermilionCity_GangwayAwning_Right 0x32A
 
 // gTileset_VermilionGym
 #define METATILE_VermilionGym_Beam_MidBottom                     0x28D

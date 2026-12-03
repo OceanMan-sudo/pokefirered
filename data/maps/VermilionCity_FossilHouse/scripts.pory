@@ -1,144 +1,69 @@
 mapscripts VermilionCity_FossilHouse_MapScripts {}
 
+# The fossil scientist revives one fossil per talk, at level 20 (cleaned up 3 December: one path for every fossil;
+# with no room the fossil is kept and nothing else is tried).
+# VAR_0x8005 = fossil item, VAR_TEMP_1 = species (EventScript_TransferredToPC reads VAR_TEMP_1)
 script ReviveFossilNPC {
     lock
     faceplayer
     if (checkitem(ITEM_HELIX_FOSSIL)) {
-        msgbox(format("I used to research POKéMON on CINNABAR ISLAND but I've relocated here to VERMILION CITY. Ah! I see you have a HELIX FOSSIL! Let me revive it for you."))
-        givemon(SPECIES_OMANYTE, 20)        
-            if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved OMANYTE!")
-                call(NicknamePartyMon)
-                removeitem(ITEM_HELIX_FOSSIL)
-                msgbox(format("You made an excellent choice selecting the path of Helix... Come back if you find any more fossils!"))
-                release
-                end}
-            elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved OMANYTE!")
-                call(NameReceivedBoxMon)
-                removeitem(ITEM_HELIX_FOSSIL)
-                msgbox(format("You made an excellent choice selecting the path of Helix... Come back if you find any more fossils!"))
-                release
-                end}
-            else{
-                msgbox("You don't have room.")
-            }
-        }
-    if (checkitem(ITEM_DOME_FOSSIL)) {
-        msgbox(format("I used to research POKéMON on CINNABAR ISLAND but I've relocated here to VERMILION CITY. Ah! I see you have a DOME FOSSIL! Let me revive it for you."))
-        givemon(SPECIES_KABUTO, 20)
-            if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved KABUTO!")
-                call(NicknamePartyMon)
-                removeitem(ITEM_DOME_FOSSIL)
-                msgbox(format("The DOME FOSSIL... An interesting choice. Come back if you find any more fossils!"))
-                release
-                end}
-            elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved KABUTO!")
-                call(NameReceivedBoxMon)
-                removeitem(ITEM_DOME_FOSSIL)
-                msgbox(format("The DOME FOSSIL... An interesting choice. Come back if you find any more fossils!"))
-                release
-                end}
-            else{
-                msgbox("You don't have room.")
-            }
-    } 
-    if (checkitem(ITEM_ROOT_FOSSIL)) {
-        msgbox(format("I used to research POKéMON on CINNABAR ISLAND but I've relocated here to VERMILION CITY. Ah! I see you have a ROOT FOSSIL! Let me revive it for you."))
-        givemon(SPECIES_LILEEP, 20)
-                    if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved LILEEP!")
-                call(NicknamePartyMon)
-                removeitem(ITEM_ROOT_FOSSIL)
-                msgbox(format("Come back if you find any more fossils!"))
-                release
-                end}
-            elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved LILEEP!")
-                call(NameReceivedBoxMon)
-                removeitem(ITEM_ROOT_FOSSIL)
-                msgbox(format("Come back if you find any more fossils!"))
-                release
-                end}
-            else{
-                msgbox("You don't have room.")
-            }
-    } 
-    if (checkitem(ITEM_CLAW_FOSSIL)) {
-        msgbox(format("I used to research POKéMON on CINNABAR ISLAND but I've relocated here to VERMILION CITY. Ah! I see you have a a CLAW FOSSIL! Let me revive it for you."))
-        givemon(SPECIES_ANORITH, 20)
-                    if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved ANORITH!")
-                call(NicknamePartyMon)
-                removeitem(ITEM_CLAW_FOSSIL)
-                msgbox(format("Come back if you find any more fossils!"))
-                release
-                end}
-            elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved ANORITH!")
-                call(NameReceivedBoxMon)
-                removeitem(ITEM_CLAW_FOSSIL)
-               msgbox(format("Come back if you find any more fossils!"))
-               release
-               end}
-            else{
-                msgbox("You don't have room.")
-            }
-    } 
-    if (checkitem(ITEM_OLD_AMBER)) {
-        msgbox(format("I used to research POKéMON on CINNABAR ISLAND but I've relocated here to VERMILION CITY. Ah! I see you have an OLD AMBER! Let me revive it for you."))
-        givemon(SPECIES_AERODACTYL, 20)
-                            if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved AERODACTYL!")
-                call(NicknamePartyMon)
-                removeitem(ITEM_OLD_AMBER)
-                msgbox(format("Come back if you find any more fossils!"))
-                release
-                end}
-            elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("Recieved AERODACTYL!")
-                call(NameReceivedBoxMon)
-                removeitem(ITEM_OLD_AMBER)
-                msgbox(format("Come back if you find any more fossils!"))
-                release
-                end}
-            else{
-                msgbox("You don't have room.")
-            }
+        setvar(VAR_0x8005, ITEM_HELIX_FOSSIL)
+        setvar(VAR_TEMP_1, SPECIES_OMANYTE)
+    } elif (checkitem(ITEM_DOME_FOSSIL)) {
+        setvar(VAR_0x8005, ITEM_DOME_FOSSIL)
+        setvar(VAR_TEMP_1, SPECIES_KABUTO)
+    } elif (checkitem(ITEM_ROOT_FOSSIL)) {
+        setvar(VAR_0x8005, ITEM_ROOT_FOSSIL)
+        setvar(VAR_TEMP_1, SPECIES_LILEEP)
+    } elif (checkitem(ITEM_CLAW_FOSSIL)) {
+        setvar(VAR_0x8005, ITEM_CLAW_FOSSIL)
+        setvar(VAR_TEMP_1, SPECIES_ANORITH)
+    } elif (checkitem(ITEM_OLD_AMBER)) {
+        setvar(VAR_0x8005, ITEM_OLD_AMBER)
+        setvar(VAR_TEMP_1, SPECIES_AERODACTYL)
     } else {
         msgbox(format("I enjoyed living on CINNABAR ISLAND, but it's just so far! I'm happy I moved my research to VERMILION CITY."))
+        release
+        end
+    }
+    bufferitemname(STR_VAR_1, VAR_0x8005)
+    bufferspeciesname(STR_VAR_2, VAR_TEMP_1)
+    msgbox(format("I used to research POKéMON on CINNABAR ISLAND, but I've relocated here to VERMILION CITY.\pAh! I see you have the {STR_VAR_1}! Let me revive it for you."))
+    givemon(VAR_TEMP_1, 20)
+    if (var(VAR_RESULT) == MON_CANT_GIVE) {
+        msgbox(format("Oh, you don't have room for another POKéMON. Make some room, then come back!"))
+        release
+        end
+    }
+    copyvar(VAR_0x8006, VAR_RESULT)
+    removeitem(VAR_0x8005)
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    playfanfare(MUS_OBTAIN_ITEM)
+    message("{PLAYER} received {STR_VAR_2}!")
+    waitmessage
+    waitfanfare
+    msgbox("Give it a nickname?", MSGBOX_YESNO)
+    if (var(VAR_0x8006) == MON_GIVEN_TO_PARTY) {
+        if (var(VAR_RESULT) == YES) {
+            call(EventScript_GetGiftMonPartySlot)
+            call(EventScript_ChangePokemonNickname)
+        }
+    } else {
+        if (var(VAR_RESULT) == YES) {
+            call(EventScript_NameReceivedBoxMon)
+        }
+        call(EventScript_TransferredToPC)
+    }
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    if (var(VAR_0x8005) == ITEM_HELIX_FOSSIL) {
+        msgbox(format("You made an excellent choice selecting the path of Helix… Come back if you find any more FOSSILS!"))
+    } elif (var(VAR_0x8005) == ITEM_DOME_FOSSIL) {
+        msgbox(format("The DOME FOSSIL… An interesting choice. Come back if you find any more FOSSILS!"))
+    } else {
+        msgbox(format("Come back if you find any more FOSSILS!"))
     }
     release
     end
-}
-
-script NicknamePartyMon {
-
-    msgbox("Give it a nickname?", MSGBOX_YESNO)
-    if(var(VAR_RESULT) == YES){
-        call(EventScript_GetGiftMonPartySlot)
-        call(EventScript_ChangePokemonNickname)
-    }
-}
-
-script NameReceivedBoxMon {
-        msgbox("Give it a nickname?", MSGBOX_YESNO)
-            if(var(VAR_RESULT) == YES){
-call(EventScript_NameReceivedBoxMon)
-}
-msgbox(format("POKéMON was sent to BILL's PC!"))
 }
 
 script FossilNerdVermilion {
@@ -152,7 +77,7 @@ script FossilNerdVermilion {
 script FossilWorker {
     lock
     faceplayer
-    msgbox(format("While you can still restore your FOSSIL POKéMON on CINNABAR ISLAND, we here in VERMILION CITY are able to bring the POKéMON back at a much higher level! Now you can enjoy POKéMON like KABUTO or OMANYTE without needing to play catchup! What's more is that we've discovered ways to evolve these POKéMON at earlier levels. We hope you enjoy the results of our research!"))
+    msgbox(format("While you can still restore your FOSSIL POKéMON on CINNABAR ISLAND, we here in VERMILION CITY are able to bring the POKéMON back at a much higher level! Now you can enjoy POKéMON like KABUTO or OMANYTE without needing to play catch-up! What's more, we've discovered ways to evolve these POKéMON at earlier levels. We hope you enjoy the results of our research!"))
     release
     end
 }

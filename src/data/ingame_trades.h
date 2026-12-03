@@ -51,21 +51,23 @@ static const struct InGameTrade sInGameTrades[] = {
         .sheen = 10,
         .requestedSpecies = SPECIES_MARILL
     }, 
-    [INGAME_TRADE_FARFETCHD] = 
+    // Vermilion City house, ELYSSA: her SNEASEL "FEINT", holding a QUICK CLAW, for your FARFETCH'D
+    // (owner, 3 December; was FARFETCH'D "CH'DING" for a SPEAROW). ELYSSA is now marked female.
+    [INGAME_TRADE_SNEASEL] = 
     {
-        .nickname = _("CH'DING"),
-        .species = SPECIES_FARFETCHD,
+        .nickname = _("FEINT"),
+        .species = SPECIES_SNEASEL,
         .ivs = {20, 25, 21, 24, 15, 20},
         .abilityNum = 0,
         .otId = 8810,
         .conditions = {30, 5, 5, 5, 5},
         .personality = 0x151943d7,
-        .heldItem = ITEM_STICK,
+        .heldItem = ITEM_QUICK_CLAW,
         .mailNum = 255,
         .otName = _("ELYSSA"),
-        .otGender = MALE,
+        .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_SPEAROW
+        .requestedSpecies = SPECIES_FARFETCHD
     }, 
     [INGAME_TRADE_NIDORINOA] = 
     {

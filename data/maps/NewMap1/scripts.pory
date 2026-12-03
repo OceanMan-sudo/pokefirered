@@ -2,7 +2,16 @@ mapscripts NewMap1_MapScripts {}
 script VermilionCity_SurgeHype {
     lock
     faceplayer
-    msgbox(format("You're planning on taking on LT. SURGE? Good luck! His LANTURN is really tough!"))
+    msgbox(format("You're taking on LT. SURGE? Good luck! His LANTURN is really tough!"))
+    release
+    end
+}
+
+# Sits across the table from the SURGE fan (owner, 3 December)
+script VermilionCity_SurgeAdvice {
+    lock
+    faceplayer
+    msgbox(format("Think you can beat LT. SURGE with just a DIGLETT? His POKéMON have a few tricks up their sleeves.\pDon't rely on GROUND types alone! I'd bring some CHERI BERRIES, too.\pAlso, some of his POKéMON wear a FOCUS BAND. They might hang on when you least expect it!"))
     release
     end
 }
@@ -10,7 +19,7 @@ script VermilionCity_SurgeHype {
 script VermilionCity_HiddenTruck {
     lock
     faceplayer
-    msgbox(format("I heard there's a truck hidden near the dock. It's almost impossible to access though..."))
+    msgbox(format("I heard there's a truck hidden down by the dock. It's really hard to get to, though…"))
     release
     end
 }

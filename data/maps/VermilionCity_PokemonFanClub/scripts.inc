@@ -120,3 +120,56 @@ VermilionCity_PokemonFanClub_EventScript_RulesSign1::
 VermilionCity_PokemonFanClub_EventScript_RulesSign2::
 	msgbox VermilionCity_PokemonFanClub_Text_SomeoneBragsBragBack, MSGBOX_SIGN
 	end
+
+@ Friendship checker (owner, 3 December): rates the lead POKéMON's friendship like DAISY does,
+@ and gives TM27 RETURN once for a POKéMON at the highest friendship (255)
+VermilionCity_PokemonFanClub_EventScript_FriendshipBeauty::
+	lock
+	faceplayer
+	msgbox VermilionCity_PokemonFanClub_Text_LetMeSeeYourFirstMon
+	bufferleadmonspeciesname STR_VAR_1
+	specialvar VAR_RESULT, GetLeadMonFriendship
+	goto_if_eq VAR_RESULT, 6, VermilionCity_PokemonFanClub_EventScript_FriendshipMax
+	goto_if_ge VAR_RESULT, 5, VermilionCity_PokemonFanClub_EventScript_FriendshipHigh
+	goto_if_ge VAR_RESULT, 3, VermilionCity_PokemonFanClub_EventScript_FriendshipMid
+	msgbox VermilionCity_PokemonFanClub_Text_MonNotFriendlyYet
+	goto VermilionCity_PokemonFanClub_EventScript_FriendshipPromise
+	end
+
+VermilionCity_PokemonFanClub_EventScript_FriendshipHigh::
+	msgbox VermilionCity_PokemonFanClub_Text_MonLovesYou
+	goto VermilionCity_PokemonFanClub_EventScript_FriendshipPromise
+	end
+
+VermilionCity_PokemonFanClub_EventScript_FriendshipMid::
+	msgbox VermilionCity_PokemonFanClub_Text_MonGettingFriendly
+	goto VermilionCity_PokemonFanClub_EventScript_FriendshipPromise
+	end
+
+VermilionCity_PokemonFanClub_EventScript_FriendshipPromise::
+	goto_if_set FLAG_GOT_FAN_CLUB_TM27, EventScript_ReleaseEnd
+	msgbox VermilionCity_PokemonFanClub_Text_ComeShowMe
+	release
+	end
+
+VermilionCity_PokemonFanClub_EventScript_FriendshipMax::
+	msgbox VermilionCity_PokemonFanClub_Text_MonAdoresYou
+	goto_if_set FLAG_GOT_FAN_CLUB_TM27, EventScript_ReleaseEnd
+	msgbox VermilionCity_PokemonFanClub_Text_TakeThisTM
+	checkitemspace ITEM_TM27
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	giveitem ITEM_TM27
+	setflag FLAG_GOT_FAN_CLUB_TM27
+	msgbox VermilionCity_PokemonFanClub_Text_ExplainTM27
+	release
+	end
+
+VermilionCity_PokemonFanClub_EventScript_Teddiursa::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TEDDIURSA, CRY_MODE_NORMAL
+	msgbox VermilionCity_PokemonFanClub_Text_Teddiursa
+	waitmoncry
+	release
+	end

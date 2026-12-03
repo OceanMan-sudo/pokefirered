@@ -111,8 +111,19 @@ EventScript_SetSail::
 
 EventScript_CancelSail::
 	specialvar VAR_RESULT, IsPlayerLeftOfVermilionSailor
-	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_WalkUpPier
+	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_CancelSailAtGate
 	release
+	end
+
+@ Once the S.S. ANNE has left, the dock past the gate is open, so cancelling no longer
+@ walks the player back up the pier (owner, 3 December)
+VermilionCity_EventScript_CancelSailAtGate::
+	goto_if_ne VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_WalkUpPier
+	closemessage
+	applymovement LOCALID_FERRY_SAILOR, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	setvar VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER, 1
+	releaseall
 	end
 
 VermilionCity_EventScript_WalkUpPier::

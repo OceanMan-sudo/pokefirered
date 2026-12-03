@@ -35,26 +35,26 @@ VermilionCity_House1_EventScript_NoRoomForOldRod::
 `
 
 script VermillionCity_GoodRod {
-    if(flag(FLAG_GOT_GOOD_ROD)){
-		lock
-		faceplayer
-        msgbox(format("The GOOD ROD will net you rarer POKéMON than the OLD ROD would. If you fish here in VERMILLION, you might even find ELECTRIC POKéMON in the waters!"))
-        release
-		end}
-	lock
+    lock
     faceplayer
-    msgbox(format("Ah, the thrill of fishing! There's nothing quite like it. The calm of the water, the tug of a bite, and the excitement of reeling in a big catch! It’s not just about the fish; it’s about the peace and joy of being out here. Wouldn't you agree, kid?"), MSGBOX_YESNO)
-    switch (var(VAR_RESULT)){
-         case YES:
-		 	msgbox(format("I knew you’d understand! Here, take this GOOD ROD."))
-              giveitem(ITEM_GOOD_ROD, 1)
-			  msgbox(format("It’ll help you reel in even more POKéMON! With it, you can fish in the waters and discover all sorts of amazing catches. Happy fishing!"))
-			  setflag(FLAG_GOT_GOOD_ROD)
-			  release
-			  end
-         case NO:
-              msgbox("Oh? You don't know what you're\nmissing!\pThere's nothing more relaxing than\nfishing for POKéMON.")
-			  release
-			  end
+    if (flag(FLAG_GOT_GOOD_ROD)) {
+        msgbox(format("The GOOD ROD will net you rarer POKéMON than the OLD ROD would.\pTry fishing right here in VERMILION CITY. You might even hook a CHINCHOU!"))
+        release
+        end
     }
+    msgbox(format("Ah, the thrill of fishing! There's nothing quite like it. The calm of the water, the tug of a bite, and the excitement of reeling in a big catch!\pIt's not just about the fish; it's about the peace and joy of being out here. Wouldn't you agree, kid?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox("Oh? You don't know what you're\nmissing!\pThere's nothing more relaxing than\nfishing for POKéMON.")
+        release
+        end
+    }
+    msgbox(format("I knew you'd understand! Here, take this GOOD ROD."))
+    giveitem(ITEM_GOOD_ROD, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        goto(EventScript_BagIsFull)
+    }
+    setflag(FLAG_GOT_GOOD_ROD)
+    msgbox(format("It'll help you reel in even more POKéMON! With it, you can fish in the waters and discover all sorts of amazing catches. Happy fishing!"))
+    release
+    end
 }

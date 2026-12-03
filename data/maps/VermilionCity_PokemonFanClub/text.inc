@@ -94,3 +94,50 @@ VermilionCity_PokemonFanClub_Text_ChairmanReallyAdoresHisMons::
     .string "POKéMON.\p"
     .string "But the person who is most liked by\n"
     .string "POKéMON is DAISY, I think.$"
+
+VermilionCity_PokemonFanClub_Text_LetMeSeeYourFirstMon::
+    .string "I just love seeing POKéMON that\n"
+    .string "adore their TRAINERS!\p"
+    .string "May I see the POKéMON at the front\n"
+    .string "of your party?$"
+
+VermilionCity_PokemonFanClub_Text_MonAdoresYou::
+    .string "Oh my! Your {STR_VAR_1} adores\n"
+    .string "you completely! You two share a\l"
+    .string "bond that nothing could ever break!$"
+
+VermilionCity_PokemonFanClub_Text_TakeThisTM::
+    .string "A bond like that deserves a reward.\n"
+    .string "Here, take this!$"
+
+VermilionCity_PokemonFanClub_Text_ExplainTM27::
+    .string "TM27 is RETURN. The more a POKéMON\n"
+    .string "loves its TRAINER, the stronger\l"
+    .string "RETURN gets.\p"
+    .string "With a bond like yours, it'll hit\n"
+    .string "hard!$"
+
+VermilionCity_PokemonFanClub_Text_MonLovesYou::
+    .string "Your {STR_VAR_1} really loves\n"
+    .string "you! It's so close to adoring you\l"
+    .string "completely.$"
+
+VermilionCity_PokemonFanClub_Text_MonGettingFriendly::
+    .string "Your {STR_VAR_1} is getting\n"
+    .string "friendly with you.\p"
+    .string "Keep it with you and treat it kindly,\n"
+    .string "and you two will grow even closer.$"
+
+VermilionCity_PokemonFanClub_Text_MonNotFriendlyYet::
+    .string "Hmm… Your {STR_VAR_1} doesn't\n"
+    .string "seem to like you very much yet.\p"
+    .string "Keep it with you and treat it kindly.\n"
+    .string "A SOOTHE BELL would help, too!$"
+
+VermilionCity_PokemonFanClub_Text_ComeShowMe::
+    .string "If a POKéMON ever adores you\n"
+    .string "completely, come show me. I'll\l"
+    .string "have something special for you!$"
+
+VermilionCity_PokemonFanClub_Text_Teddiursa::
+    .string "TEDDIURSA: Teddi! Teddi!$"

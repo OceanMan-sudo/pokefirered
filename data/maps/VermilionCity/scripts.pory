@@ -3,9 +3,24 @@ raw `
 .equ LOCALID_BILL, 9
 
 VermilionCity_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, VermilionCity_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, VermilionCity_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, VermilionCity_OnFrame
 	.byte 0
+
+@ Once the S.S. ANNE has left, the dock beyond the ticket gate is open (owner, 3 December).
+@ The gangway's arrow-warp tiles (22-24, 34) would take the player onto the S.S. ANNE, so they are
+@ swapped for copies that look the same but do nothing. The SEAGALLOP ferry is boarded by the
+@ sailor's menu and arrives at (23, 32), so it never uses these warps.
+VermilionCity_OnLoad::
+	call_if_ge VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_OpenDock
+	end
+
+VermilionCity_EventScript_OpenDock::
+	setmetatile 22, 34, METATILE_VermilionCity_GangwayAwning_Left, FALSE
+	setmetatile 23, 34, METATILE_VermilionCity_GangwayAwning_Mid, FALSE
+	setmetatile 24, 34, METATILE_VermilionCity_GangwayAwning_Right, FALSE
+	return
 
 VermilionCity_OnFrame::
 	map_script_2 VAR_MAP_SCENE_VERMILION_CITY, 2, VermilionCity_EventScript_ExitSSAnne
@@ -16,6 +31,8 @@ VermilionCity_EventScript_ExitSSAnne::
 	applymovement OBJ_EVENT_ID_PLAYER, VermilionCity_Movement_ExitSSAnne
 	waitmovement 0
 	setvar VAR_MAP_SCENE_VERMILION_CITY, 3
+	call VermilionCity_EventScript_OpenDock
+	special DrawWholeMapView
 	releaseall
 	end
 
@@ -246,11 +263,8 @@ VermilionCity_EventScript_ExitedTicketCheck::
 	end
 
 VermilionCity_EventScript_CheckTicket::
-	textcolor NPC_TEXT_COLOR_MALE
-	applymovement LOCALID_FERRY_SAILOR, Common_Movement_WalkInPlaceFasterLeft
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	waitmovement 0
 	goto_if_eq VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_CheckSeagallopPresentTrigger
+	call VermilionCity_EventScript_SailorFacesPlayer
 	msgbox VermilionCity_Text_DoYouHaveATicket
 	goto_if_unset FLAG_GOT_SS_TICKET, VermilionCity_EventScript_DontHaveSSTicket
 	msgbox VermilionCity_Text_FlashedSSTicket
@@ -264,13 +278,26 @@ VermilionCity_EventScript_DontHaveSSTicket::
 	goto VermilionCity_EventScript_WalkUpPier
 	end
 
+VermilionCity_EventScript_SailorFacesPlayer::
+	textcolor NPC_TEXT_COLOR_MALE
+	applymovement LOCALID_FERRY_SAILOR, Common_Movement_WalkInPlaceFasterLeft
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	return
+
+@ After the S.S. ANNE has left: with no SEAGALLOP pass the player simply walks through to the dock;
+@ with one the sailor offers the ferry, and cancelling also lets the player through (EventScript_CancelSail)
 VermilionCity_EventScript_CheckSeagallopPresentTrigger::
+	goto_if_lt VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_DockOpenWalkThrough
+	call VermilionCity_EventScript_SailorFacesPlayer
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
-	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_ChooseSeagallopDestTriPass
-	msgbox VermilionCity_Text_TheShipSetSail
-	closemessage
-	goto VermilionCity_EventScript_WalkUpPier
+	goto VermilionCity_EventScript_ChooseSeagallopDestTriPass
+	end
+
+VermilionCity_EventScript_DockOpenWalkThrough::
+	setvar VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER, 1
+	releaseall
 	end
 
 VermilionCity_EventScript_Sailor::
