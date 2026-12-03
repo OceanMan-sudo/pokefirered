@@ -507,6 +507,8 @@ static const u16 sOverworldMonSpecies[][2] = {
     {OBJ_EVENT_GFX_OCTILLERY,  SPECIES_OCTILLERY},
     {OBJ_EVENT_GFX_FLAREON,    SPECIES_FLAREON},
     {OBJ_EVENT_GFX_BUTTERFREE, SPECIES_BUTTERFREE},
+    {OBJ_EVENT_GFX_MR_MIME,    SPECIES_MR_MIME},
+    {OBJ_EVENT_GFX_TEDDIURSA,  SPECIES_TEDDIURSA},
 };
 
 static void MarkTalkedToMonAsSeen(u8 objectEventId, const u8 *script)

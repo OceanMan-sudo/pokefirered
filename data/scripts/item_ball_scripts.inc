@@ -1,9 +1,11 @@
-Route2_EventScript_ItemEther::
-	finditem ITEM_ETHER
+@ was an ETHER (owner, 3 December); flag FLAG_HIDE_ROUTE2_ETHER kept
+Route2_EventScript_ItemMoonStone::
+	finditem ITEM_MOON_STONE
 	end
 
-Route2_EventScript_ItemParalyzeHeal::
-	finditem ITEM_PARALYZE_HEAL
+@ was a PARLYZ HEAL (owner, 3 December); flag FLAG_HIDE_ROUTE2_PARALYZE_HEAL kept
+Route2_EventScript_ItemNetBall::
+	finditem ITEM_NET_BALL
 	end
 
 ViridianForest_EventScript_ItemPokeBall::

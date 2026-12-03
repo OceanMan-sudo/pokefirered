@@ -1,19 +1,21 @@
 static const struct InGameTrade sInGameTrades[] = {
-    [INGAME_TRADE_MR_MIME] = 
+    // Route 2 house, REYLEY: his SUDOWOODO "CHUCK" for your SUNKERN
+    // (owner, 3 December; was MR. MIME "MIMIEN" for an ABRA, and MIMIEN now stands in the house)
+    [INGAME_TRADE_SUDOWOODO] = 
     {
-        .nickname = _("MIMIEN"),
-        .species = SPECIES_MR_MIME,
+        .nickname = _("CHUCK"),
+        .species = SPECIES_SUDOWOODO,
         .ivs = {20, 15, 17, 24, 23, 22},
         .abilityNum = 0,
         .otId = 1985,
         .conditions = {5, 5, 5, 30, 5},
-        .personality = 0x00009cae,
+        .personality = 0x00009cc0, // male, ADAMANT (was 0x9cae, TIMID)
         .heldItem = ITEM_NONE,
         .mailNum = 255,
         .otName = _("REYLEY"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_ABRA
+        .requestedSpecies = SPECIES_SUNKERN
     }, 
     [INGAME_TRADE_IGGLYBUFF] = 
     {

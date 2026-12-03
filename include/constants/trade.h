@@ -10,7 +10,7 @@
 #define LINK_TRADE_TIMEOUT 300
 
 // In-game Trade IDs
-#define INGAME_TRADE_MR_MIME   0
+#define INGAME_TRADE_SUDOWOODO 0  // was INGAME_TRADE_MR_MIME: REYLEY's SUDOWOODO "CHUCK" for a SUNKERN (Route 2 house)
 #define INGAME_TRADE_IGGLYBUFF 1 // was INGAME_TRADE_JYNX
 #define INGAME_TRADE_PIER      2  // was INGAME_TRADE_NIDORAN: SAIGE's SEEL "PIER" for a MARILL (Underground Path north entrance)
 #define INGAME_TRADE_FARFETCHD 3

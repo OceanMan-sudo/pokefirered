@@ -10,8 +10,8 @@ script ViridianCity_School_EventScript_Teacher {
         msgbox(format("Keep studying, and keep battling! The best TRAINERS never stop learning."))
     } elif (defeated(TRAINER_SCHOOL_KID_F) && defeated(TRAINER_SCHOOL_KID_M) && defeated(TRAINER_SCHOOL_KID_M2)) {
         msgbox(format("You beat all three of my students! I think you've earned top marks.\pHere, take this as your prize!"))
-        giveitem(ITEM_QUICK_CLAW, 1)
-        msgbox(format("A POKéMON holding a QUICK CLAW sometimes gets to move first.\pIt's a small edge, but small edges win battles!"))
+        giveitem(ITEM_SOOTHE_BELL, 1)
+        msgbox(format("A POKéMON holding a SOOTHE BELL grows friendly toward you more quickly.\pA POKéMON that loves its TRAINER can grow in ways you might not expect!"))
         setflag(FLAG_GOT_SCHOOL_PRIZE)
     } else {
         msgbox(format("Welcome to the POKéMON TRAINER SCHOOL!\pThe blackboard covers everything from STATUS problems to the newest discoveries.\pEach of my students is studying a lesson, too. Battle all three, and I'll give you a prize!"))
