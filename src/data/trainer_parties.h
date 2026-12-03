@@ -342,16 +342,17 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterDave[] = {
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterBen2[] = {
     {
-        .iv = 20,
-        .lvl = 17,
-        .species = SPECIES_RATTATA,
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_RATICATE,
     },
     {
-        .iv = 20,
-        .lvl = 17,
-        .species = SPECIES_EKANS,
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_ARBOK,
     },
 };
 
@@ -7208,29 +7209,41 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterBen4[] = {
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterChad2[] = {
     {
-        .iv = 20,
-        .lvl = 20,
-        .species = SPECIES_EKANS,
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_PIKACHU,
     },
     {
-        .iv = 20,
-        .lvl = 20,
-        .species = SPECIES_SANDSHREW,
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_CLEFAIRY,
+    },
+    {
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_JIGGLYPUFF,
+    },
+    {
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_HITMONTOP,
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_LassReli2[] = {
     {
-        .iv = 20,
-        .lvl = 20,
-        .species = SPECIES_PIDGEY,
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_NIDORINO,
     },
     {
-        .iv = 20,
-        .lvl = 20,
-        .species = SPECIES_NIDORAN_F,
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_NIDORINA,
     },
 };
 
@@ -7247,21 +7260,22 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassReli3[] = {
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterTimmy2[] = {
     {
-        .iv = 20,
-        .lvl = 19,
-        .species = SPECIES_RATICATE,
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_SANDSLASH,
     },
     {
-        .iv = 20,
-        .lvl = 19,
-        .species = SPECIES_EKANS,
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_ARBOK,
     },
     {
-        .iv = 20,
-        .lvl = 19,
-        .species = SPECIES_ZUBAT,
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_FURRET,
     },
 };
 
@@ -7314,16 +7328,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterChad3[] = {
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_LassJanice2[] = {
     {
-        .iv = 20,
-        .lvl = 20,
-        .species = SPECIES_PIDGEOTTO,
-    },
-    {
-        .iv = 20,
-        .lvl = 20,
-        .species = SPECIES_PIDGEOTTO,
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_VULPIX,
     },
 };
 
@@ -9011,16 +9021,22 @@ static const struct TrainerMonNoItemDefaultMoves sParty_RuinManiacLayton[] = {
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerKelsey2[] = {
     {
-        .iv = 20,
-        .lvl = 21,
-        .species = SPECIES_NIDORAN_M,
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_SKIPLOOM,
     },
     {
-        .iv = 20,
-        .lvl = 21,
-        .species = SPECIES_NIDORAN_F,
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_GLOOM,
+    },
+    {
+        .iv = 0,
+        .lvl = 25,
+        .species = SPECIES_SKIPLOOM,
     },
 };
 
@@ -9050,11 +9066,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerKelsey4[] = {
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_CamperRicky2[] = {
     {
-        .iv = 20,
-        .lvl = 22,
-        .species = SPECIES_SQUIRTLE,
+        .iv = 0,
+        .lvl = 25,
+        .species = SPECIES_WARTORTLE,
     },
 };
 
@@ -9074,15 +9091,21 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperRicky4[] = {
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_CamperJeff2[] = {
     {
-        .iv = 20,
-        .lvl = 21,
-        .species = SPECIES_SPEAROW,
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_FURRET,
     },
     {
-        .iv = 20,
-        .lvl = 21,
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_GRANBULL,
+    },
+    {
+        .iv = 0,
+        .lvl = 25,
         .species = SPECIES_RATICATE,
     },
 };
@@ -9113,21 +9136,22 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperJeff4[] = {
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerIsabelle2[] = {
     {
-        .iv = 20,
-        .lvl = 21,
-        .species = SPECIES_PIDGEOTTO,
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_NOCTOWL,
     },
     {
-        .iv = 20,
-        .lvl = 21,
-        .species = SPECIES_PIDGEOTTO,
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_NATU,
     },
     {
-        .iv = 20,
-        .lvl = 18,
-        .species = SPECIES_PIDGEY,
+        .iv = 0,
+        .lvl = 25,
+        .species = SPECIES_PIDGEOTTO,
     },
 };
 
@@ -10707,21 +10731,22 @@ static const struct TrainerMonNoItemCustomMoves sParty_CoolCoupleLexNya2[] = {
     },
 };
 
+// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherColton2[] = {
     {
-        .iv = 20,
-        .lvl = 19,
-        .species = SPECIES_METAPOD,
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_BUTTERFREE,
     },
     {
-        .iv = 20,
-        .lvl = 19,
-        .species = SPECIES_WEEDLE,
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_BEEDRILL,
     },
     {
-        .iv = 20,
-        .lvl = 19,
-        .species = SPECIES_METAPOD,
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_BUTTERFREE,
     },
 };
 
