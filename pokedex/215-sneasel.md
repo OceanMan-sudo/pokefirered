@@ -32,6 +32,8 @@ Does not evolve.
 | Seafoam Islands B3F | Grass | 24–32 | 50% |
 | Seafoam Islands B4F | Grass | 32 | 30% |
 
+- In-game trade for Farfetch'd
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

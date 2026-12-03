@@ -29,8 +29,6 @@ Does not evolve.
 |---|---|---|---|
 | Route 15 | Grass | 28–30 | 10% |
 
-- In-game trade for Abra
-
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

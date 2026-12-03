@@ -30,8 +30,6 @@ Does not evolve.
 | Route 11 | Grass | 15–16 | 20% |
 | Route 5 | Grass | 15–16 | 20% |
 
-- In-game trade for Spearow
-
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

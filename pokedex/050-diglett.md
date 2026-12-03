@@ -27,7 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Diglett's Cave B1F | Grass | 17–22 | 65% |
+| Diglett's Cave B1F | Grass | 15–22 | 95% |
 
 ## Level-up moves
 

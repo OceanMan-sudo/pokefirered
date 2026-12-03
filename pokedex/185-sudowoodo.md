@@ -29,6 +29,8 @@ Does not evolve.
 |---|---|---|---|
 | Route 7 | Grass | 20 | 1% |
 
+- In-game trade for Sunkern
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

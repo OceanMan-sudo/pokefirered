@@ -27,7 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Diglett's Cave B1F | Grass | 15–17 | 20% |
 | Mt. Moon 1F | Grass | 11 | 10% |
 | Mt. Moon B2F | Grass | 11 | 10% |
 | Route 3 | Grass | 9 | 10% |

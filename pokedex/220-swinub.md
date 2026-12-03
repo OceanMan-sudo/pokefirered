@@ -27,7 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Diglett's Cave B1F | Grass | 16 | 10% |
 | Four Island Icefall Cave 1F | Grass | 23–31 | 50% |
 | Four Island Icefall Cave B1F | Grass | 23–31 | 50% |
 | Seafoam Islands 1F | Grass | 29–31 | 30% |

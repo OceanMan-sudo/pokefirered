@@ -304,6 +304,10 @@ for d, _, files in os.walk(os.path.join(ROOT, "data", "maps")):
         place = place.replace(" _", " ").replace("  ", " ")
         for kind, sp, lv in re.findall(r"\b(givemon|setwildbattle)\s*\(?\s*SPECIES_(\w+)\s*,\s*(\d+)", txt):
             OTHER.setdefault(sp, set()).add("%s: %s, level %s" % ("Gift" if kind == "givemon" else "Battle", place, lv))
+        # One givemon for several species chosen in VAR_TEMP_1 (Vermilion fossil scientist)
+        for lv in re.findall(r"\bgivemon\s*\(\s*VAR_TEMP_1\s*,\s*(\d+)", txt):
+            for sp in re.findall(r"\bsetvar\s*\(\s*VAR_TEMP_1\s*,\s*SPECIES_(\w+)", txt):
+                OTHER.setdefault(sp, set()).add("Gift: %s, level %s" % (place, lv))
         for sp in re.findall(r"\bgiveegg\s*\(?\s*SPECIES_(\w+)", txt):
             OTHER.setdefault(sp, set()).add("Egg gift: %s" % place)
 prize = read("data/maps/CeladonCity_GameCorner_PrizeRoom/scripts.inc")

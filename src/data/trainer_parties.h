@@ -10731,22 +10731,21 @@ static const struct TrainerMonNoItemCustomMoves sParty_CoolCoupleLexNya2[] = {
     },
 };
 
-// First VS SEEKER rematch: the new team grown up (3 December)
 static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherColton2[] = {
     {
         .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_BUTTERFREE,
+        .lvl = 19,
+        .species = SPECIES_METAPOD,
     },
     {
         .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_BEEDRILL,
+        .lvl = 19,
+        .species = SPECIES_WEEDLE,
     },
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_BUTTERFREE,
+        .lvl = 19,
+        .species = SPECIES_METAPOD,
     },
 };
 

@@ -1,14 +1,14 @@
 # STATUS.md — where things stand
 
-**Last updated:** 2 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 3 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Vermilion City** next (owner, 2 December). Its TODO row has the reminders: update every rematch team so far when the VS SEEKER is given there, and review every in-game trade |
-| Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
-| Last finished | Route 5, Route 6 and Route 11 ([plan](docs/owner_notes/2026-12-02_route6_route11.md)), all tested 2 December. The Five Island PP UP is checked when we get there |
+| Current focus | **Vermilion City built 3 December, waiting for the owner's test** ([plan and answers](docs/owner_notes/2026-12-03_vermilion.md); test steps at the top of [TODO.md](TODO.md#waiting-to-be-tested)). The dock opening after the S.S. ANNE is the critical check |
+| Next step | Owner tests Vermilion (and Pallet Town, still listed in TODO). Then the S.S. ANNE. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
+| Last finished | Vermilion City, the gym, its earlier-area fixes (Viridian school, Diglett's Cave, Route 2) and the first VS SEEKER rematch tier (3 December, not built here: no ARM toolchain in the cloud workspace; scripts and C checked) |
 
 ## Learnset progress
 
@@ -23,6 +23,7 @@
 ## Waiting on the owner
 
 - Where to sell the EV-lowering berries: decide at Celadon (the owner's nutrition shop).
+- JANICE (Route 3): her old first rematch had two POKéMON, her new team has one VULPIX. What should the second be? (Rematch is VULPIX Lv 23 alone for now.)
 
 ## Suggested and not yet answered
 
@@ -38,6 +39,7 @@
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
 - New 30 November: Pewter City grass levels, the Viridian school teacher on break and the playthrough fixes (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - New 1 December: EV berries, PREMIER BALL bonus, the R button last-ball throw, the POKéDEX START/SELECT buttons, and the 1 December afternoon batch (fossil evolution levels, PC order, Rapid Spin, Pewter picnicker and museum old man, HOPPIP line sprites) (QUICK BALL and BASE STATS passed) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
+- New 3 December: the Vermilion batch (town, gym, dock, trades, fan club, Diglett's Cave, Route 2, VS SEEKER rematches) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 

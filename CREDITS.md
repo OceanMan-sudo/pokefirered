@@ -5,6 +5,6 @@ Credit these in the hack's release notes. Add a line whenever outside art or cod
 | What | Used for | Credit |
 |---|---|---|
 | Alternative Pokecenter secondary tileset ([Team Aqua's Asset Repo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo), The Great Tileset Exchange) | Route 5 card shop (`card_shop` tileset): counter, tables, stools, display case, walls, window | Ekat; Vurtax (FRLG rips); Heartlessdragoon (RSE rips); Rahtak (insertable version) |
-| Kanto and Johto overworld sheets | PORYGON, HOPPIP, SKIPLOOM, JUMPLUFF, OCTILLERY, FLAREON and BUTTERFREE overworld sprites | Dragoon (TSR) |
+| Kanto and Johto overworld sheets | PORYGON, HOPPIP, SKIPLOOM, JUMPLUFF, OCTILLERY, FLAREON, BUTTERFREE, MR. MIME and TEDDIURSA overworld sprites | Dragoon (TSR) |
 | Card shop owner overworld sprite (`card_shop_owner.png`, from a sheet named Anime_NPC_40) | Route 5 card shop owner | Unknown: from the owner's files; find the artist before release |
 | Dynamic multichoice (`sbird_multichoice` branch) | Script menus | RavePossum |

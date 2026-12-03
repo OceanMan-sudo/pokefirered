@@ -23,8 +23,8 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | WHITE HERB | **nowhere yet** |
 | MACHO BRACE | Celadon City Vitamin House (given or found (script)); Viridian City Gym (hidden) |
 | EXP. SHARE | Route 15 West Entrance 2F (given or found (script)) |
-| QUICK CLAW | Safari Zone North (item ball); Viridian City School (given or found (script)) |
-| SOOTHE BELL | Pokemon Tower 7F (hidden) |
+| QUICK CLAW | Safari Zone North (item ball) |
+| SOOTHE BELL | Viridian City School (given or found (script)) |
 | MENTAL HERB | **nowhere yet** |
 | CHOICE BAND | Cinnabar Island Battle House (given or found (script)) |
 | KING'S ROCK | Celadon City Department Store 4F (shop); Seven Island Sevault Canyon (item ball) |
@@ -34,7 +34,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | SOUL DEW | **nowhere yet** |
 | DEEPSEATOOTH | Celadon City Department Store 4F (shop) |
 | DEEPSEASCALE | Celadon City Department Store 4F (shop) |
-| SMOKE BALL | Celadon City Department Store 5F (shop) |
+| SMOKE BALL | Celadon City Department Store 5F (shop); Digletts Cave South Entrance (given or found (script)) |
 | EVERSTONE | Route 10 Pokemon Center 1F (given or found (script)) |
 | FOCUS BAND | Celadon City Department Store 5F (shop); Viridian City House Of Nuzlocke (given or found (script)) |
 | LUCKY EGG | Route 11 (given or found (script)) |
@@ -97,7 +97,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM24 | THUNDERBOLT | **nowhere yet** |
 | TM25 | THUNDER | Power Plant (item ball) |
 | TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) |
-| TM27 | RETURN | Route 12 North Entrance 2F (given or found (script)) |
+| TM27 | RETURN | Route 12 North Entrance 2F (given or found (script)); Vermilion City Pokemon Fan Club (given or found (script)) |
 | TM28 | DIG | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
 | TM30 | SHADOW BALL | **nowhere yet** |
