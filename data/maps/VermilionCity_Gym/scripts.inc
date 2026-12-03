@@ -1,4 +1,6 @@
-.equ FOUND_FIRST_SWITCH, FLAG_TEMP_1
+@ Trash can puzzle (owner, 3 December): a found switch stays found. Finding the first one saves
+@ which can hides the second in VAR_VERMILION_GYM_SWITCH2 (0 = first not found yet), and a wrong
+@ can after that no longer resets anything, even after leaving the gym.
 .equ SWITCH1_ID,         VAR_0x8004
 .equ SWITCH2_ID,         VAR_0x8005
 .equ TRASH_CAN_ID,       VAR_0x8008
@@ -9,7 +11,7 @@ VermilionCity_Gym_MapScripts::
 	.byte 0
 
 VermilionCity_Gym_OnLoad::
-	call_if_set FOUND_FIRST_SWITCH, VermilionCity_Gym_EventScript_SetOneBeamOff
+	call_if_ne VAR_VERMILION_GYM_SWITCH2, 0, VermilionCity_Gym_EventScript_SetOneBeamOff
 	call_if_set FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES, VermilionCity_Gym_EventScript_SetBeamsOff
 	end
 
@@ -45,9 +47,14 @@ VermilionCity_Gym_OnTransition::
 
 VermilionCity_Gym_EventScript_InitTrashCans::
 	goto_if_set FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES, EventScript_Return
+	goto_if_ne VAR_VERMILION_GYM_SWITCH2, 0, VermilionCity_Gym_EventScript_RestoreSecondSwitch
 	special SetVermilionTrashCans
 	copyvar VAR_TEMP_0, SWITCH1_ID
 	copyvar VAR_TEMP_1, SWITCH2_ID
+	return
+
+VermilionCity_Gym_EventScript_RestoreSecondSwitch::
+	copyvar VAR_TEMP_1, VAR_VERMILION_GYM_SWITCH2
 	return
 
 VermilionCity_Gym_EventScript_TrashCan1::
@@ -146,7 +153,7 @@ VermilionCity_Gym_EventScript_TrashCan::
 	copyvar SWITCH1_ID, VAR_TEMP_0
 	copyvar SWITCH2_ID, VAR_TEMP_1
 	goto_if_set FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES, VermilionCity_Gym_EventScript_LocksAlreadyOpen
-	goto_if_set FOUND_FIRST_SWITCH, VermilionCity_Gym_EventScript_TrySwitchTwo
+	goto_if_ne VAR_VERMILION_GYM_SWITCH2, 0, VermilionCity_Gym_EventScript_TrySwitchTwo
 	goto_if_eq SWITCH1_ID, TRASH_CAN_ID, VermilionCity_Gym_EventScript_FoundSwitchOne
 	msgbox VermilionCity_Gym_Text_NopeOnlyTrashHere
 	releaseall
@@ -158,19 +165,13 @@ VermilionCity_Gym_EventScript_FoundSwitchOne::
 	waitse
 	call VermilionCity_Gym_EventScript_SetOneBeamOff
 	special DrawWholeMapView
-	setflag FOUND_FIRST_SWITCH
+	copyvar VAR_VERMILION_GYM_SWITCH2, SWITCH2_ID
 	releaseall
 	end
 
 VermilionCity_Gym_EventScript_TrySwitchTwo::
 	goto_if_eq SWITCH2_ID, TRASH_CAN_ID, VermilionCity_Gym_EventScript_FoundSwitchTwo
-	msgbox VermilionCity_Gym_Text_OnlyTrashLocksWereReset
-	clearflag FOUND_FIRST_SWITCH
-	special SetVermilionTrashCans
-	copyvar VAR_TEMP_0, SWITCH1_ID
-	copyvar VAR_TEMP_1, SWITCH2_ID
-	call VermilionCity_Gym_EventScript_SetBeamsOn
-	special DrawWholeMapView
+	msgbox VermilionCity_Gym_Text_OnlyTrashFirstLockStillOpen
 	releaseall
 	end
 
@@ -189,19 +190,6 @@ VermilionCity_Gym_EventScript_LocksAlreadyOpen::
 	msgbox VermilionCity_Gym_Text_NopeOnlyTrashHere
 	releaseall
 	end
-
-VermilionCity_Gym_EventScript_SetBeamsOn::
-	setmetatile 3, 6, METATILE_VermilionGym_Beam_Node_TopLeft_On, 1
-	setmetatile 4, 6, METATILE_VermilionGym_Beam_Node_TopLeft_Edge_On, 1
-	setmetatile 5, 6, METATILE_VermilionGym_Beam_MidTop, 1
-	setmetatile 6, 6, METATILE_VermilionGym_Beam_Node_TopRight_Edge_On, 1
-	setmetatile 7, 6, METATILE_VermilionGym_Beam_Node_TopRight_On, 1
-	setmetatile 3, 7, METATILE_VermilionGym_Beam_Node_BottomLeft_On, 1
-	setmetatile 4, 7, METATILE_VermilionGym_Beam_Node_BottomLeft_Edge_On, 1
-	setmetatile 5, 7, METATILE_VermilionGym_Beam_MidBottom, 1
-	setmetatile 6, 7, METATILE_VermilionGym_Beam_Node_BottomRight_Edge_On, 1
-	setmetatile 7, 7, METATILE_VermilionGym_Beam_Node_BottomRight_On, 1
-	return
 
 VermilionCity_Gym_EventScript_LtSurge::
 	famechecker FAMECHECKER_LTSURGE, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005

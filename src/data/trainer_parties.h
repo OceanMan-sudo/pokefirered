@@ -898,13 +898,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SailorPhillip[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_SailorDwayne[] = {
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_PIKACHU,
+        .lvl = 22,
+        .species = SPECIES_CHINCHOU,
     },
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_PIKACHU,
+        .lvl = 22,
+        .species = SPECIES_CHINCHOU,
     },
 };
 
@@ -2123,12 +2123,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BurglarLewis[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_EngineerBaily[] = {
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_VOLTORB,
+        .lvl = 22,
+        .species = SPECIES_PIKACHU,
     },
     {
         .iv = 0,
-        .lvl = 21,
+        .lvl = 22,
         .species = SPECIES_MAGNEMITE,
     },
 };
@@ -5785,30 +5785,37 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderMisty[] = {
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge[] = {
+// Owner's team, 3 December
+static const struct TrainerMonItemCustomMoves sParty_LeaderLtSurge[] = {
     {
         .iv = 0,
         .lvl = 23,
+        .secondAbility = TRUE, // Water Absorb
         .species = SPECIES_LANTURN,
-        .moves = {MOVE_BUBBLE_BEAM, MOVE_CHARGE, MOVE_CONFUSE_RAY, MOVE_SHOCK_WAVE},
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_BUBBLE_BEAM, MOVE_SHOCK_WAVE, MOVE_THUNDER_WAVE, MOVE_CONFUSE_RAY},
     },
     {
         .iv = 0,
-        .lvl = 21,
+        .lvl = 23,
+        .secondAbility = TRUE, // Static
         .species = SPECIES_VOLTORB,
-        .moves = {MOVE_SONIC_BOOM, MOVE_TACKLE, MOVE_SCREECH, MOVE_SHOCK_WAVE},
+        .heldItem = ITEM_FOCUS_BAND,
+        .moves = {MOVE_SONIC_BOOM, MOVE_SWIFT, MOVE_THUNDER_WAVE, MOVE_SHOCK_WAVE},
     },
     {
         .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_ELEKID,
-        .moves = {MOVE_LOW_KICK, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE, MOVE_SHOCK_WAVE},
+        .lvl = 24,
+        .species = SPECIES_ELEKID, // Static
+        .heldItem = ITEM_FOCUS_BAND,
+        .moves = {MOVE_LOW_KICK, MOVE_SWIFT, MOVE_SHOCK_WAVE, MOVE_ICE_PUNCH},
     },
     {
         .iv = 0,
         .lvl = 26,
-        .species = SPECIES_RAICHU,
-        .moves = {MOVE_QUICK_ATTACK, MOVE_THUNDER_WAVE, MOVE_DOUBLE_TEAM, MOVE_SHOCK_WAVE},
+        .species = SPECIES_RAICHU, // Static
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SHOCK_WAVE, MOVE_DOUBLE_TEAM, MOVE_QUICK_ATTACK, MOVE_BRICK_BREAK},
     },
 };
 
@@ -6004,7 +6011,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GentlemanTucker[] = {
     {
         .iv = 0,
         .lvl = 23,
-        .species = SPECIES_PIKACHU,
+        .species = SPECIES_MAREEP,
+    },
+    {
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_FLAAFFY,
     },
 };
 

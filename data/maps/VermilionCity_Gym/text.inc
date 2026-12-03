@@ -54,52 +54,58 @@ VermilionCity_Gym_Text_TuckerPostBattle::
     .string "his cautious nature in the Army.$"
 
 VermilionCity_Gym_Text_BailyIntro::
-    .string "I'm a lightweight, but I'm good\n"
-    .string "with electricity!\p"
-    .string "That's why I joined this GYM.$"
+    .string "The implications of LT. SURGE's\n"
+    .string "military service are very odd, to\l"
+    .string "say the least.$"
 
 VermilionCity_Gym_Text_BailyDefeat::
-    .string "Fried!$"
+    .string "Don't think about it too much.$"
 
 VermilionCity_Gym_Text_BailyPostBattle::
-    .string "Okay, I'll talk!\p"
-    .string "LT. SURGE said he hid door\n"
-    .string "switches inside something.$"
+    .string "So did LT. SURGE fight in Vietnam or\n"
+    .string "Iraq?\p"
+    .string "You know what? Never mind that.$"
 
 VermilionCity_Gym_Text_DwayneIntro::
-    .string "This is no place for kids!\n"
-    .string "Not even if you're good!$"
+    .string "GOOOOD MOOORNING, VERMILION CITY!$"
 
 VermilionCity_Gym_Text_DwayneDefeat::
-    .string "Wow!\n"
-    .string "Surprised me!$"
+    .string "We're experiencing technical\n"
+    .string "difficulties!$"
 
 VermilionCity_Gym_Text_DwaynePostBattle::
-    .string "LT. SURGE installed the traps in\n"
-    .string "the GYM himself.\p"
-    .string "He set up double locks everywhere.\n"
-    .string "Let me give you a hint.\p"
-    .string "When you open the first lock, the\n"
-    .string "second lock is right next to it.$"
+    .string "And now, a message from our\n"
+    .string "commanding officer!\p"
+    .string "The second switch is always next to\n"
+    .string "the first.\p"
+    .string "This concludes today's military\n"
+    .string "intelligence report!$"
 
 VermilionCity_Gym_Text_GymGuyAdvice::
-    .string "Yo!\n"
-    .string "Champ in the making!\p"
-    .string "LT. SURGE has a nickname.\p"
-    .string "People refer to him as the\n"
-    .string "Lightning American!\p"
-    .string "He's an expert on electric\n"
-    .string "POKéMON.\p"
-    .string "BIRD/WATER-type POKéMON match\n"
-    .string "poorly against the ELECTRIC type.\p"
-    .string "Beware of paralysis, too.\p"
-    .string "LT. SURGE is very cautious.\p"
-    .string "He's locked himself in, so it won't\n"
-    .string "be easy getting to him.$"
+    .string "Yo! Champ in the making!\p"
+    .string "LT. SURGE is known as the Lightning\n"
+    .string "American! He served in 'Nam!\p"
+    .string "Ever been to Da Nang, kid? Well,\n"
+    .string "never mind that.\p"
+    .string "SURGE is an expert on ELECTRIC\n"
+    .string "POKéMON. His time in the war has\l"
+    .string "made him very cautious.\p"
+    .string "He locks himself in, so it won't be\n"
+    .string "easy getting to him.\p"
+    .string "In the past, you had to find two\n"
+    .string "switches to reach SURGE. They'd\l"
+    .string "reset if you chose the wrong one.\p"
+    .string "SURGE called it an “advanced\n"
+    .string "interrogation technique.”\p"
+    .string "But the puzzle has since been deemed\n"
+    .string "inhumane and in direct violation of\l"
+    .string "the GENEVA CONVENTION.\p"
+    .string "Now, the switches won't reset. A\n"
+    .string "tremendous victory for humanity!$"
 
 VermilionCity_Gym_Text_GymGuyPostVictory::
-    .string "Whew!\n"
-    .string "That match was electric!$"
+    .string "Way to go, kid! Never mind that stuff\n"
+    .string "about Da Nang…$"
 
 VermilionCity_Gym_Text_GymStatue::
     .string "VERMILION POKéMON GYM\n"
@@ -132,9 +138,8 @@ VermilionCity_Gym_Text_SecondLockOpened::
     .string "The second electric lock opened!\n"
     .string "The motorized door opened!$"
 
-VermilionCity_Gym_Text_OnlyTrashLocksWereReset::
-    .string "Nope!\n"
-    .string "There's only trash here.\p"
-    .string "Hey!\n"
-    .string "The electric locks were reset!$"
+VermilionCity_Gym_Text_OnlyTrashFirstLockStillOpen::
+    .string "Nope! There's only trash here.\p"
+    .string "The first electric lock is still open,\n"
+    .string "though!$"
 
