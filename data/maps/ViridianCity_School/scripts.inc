@@ -29,7 +29,7 @@ ViridianCity_School_EventScript_Teacher_3:
 # 12 "data/maps/ViridianCity_School/scripts.pory"
 	msgbox ViridianCity_School_EventScript_Teacher_Text_1
 # 13 "data/maps/ViridianCity_School/scripts.pory"
-	giveitem ITEM_QUICK_CLAW, 1
+	giveitem ITEM_SOOTHE_BELL, 1
 # 14 "data/maps/ViridianCity_School/scripts.pory"
 	msgbox ViridianCity_School_EventScript_Teacher_Text_2
 # 15 "data/maps/ViridianCity_School/scripts.pory"
@@ -363,10 +363,11 @@ ViridianCity_School_EventScript_Teacher_Text_1:
 
 ViridianCity_School_EventScript_Teacher_Text_2:
 # 14 "data/maps/ViridianCity_School/scripts.pory"
-	.string "A POKéMON holding a QUICK CLAW\n"
-	.string "sometimes gets to move first.\p"
-	.string "It's a small edge, but small edges\n"
-	.string "win battles!$"
+	.string "A POKéMON holding a SOOTHE BELL\n"
+	.string "grows friendly toward you more\l"
+	.string "quickly.\p"
+	.string "A POKéMON that loves its TRAINER can\n"
+	.string "grow in ways you might not expect!$"
 
 ViridianCity_School_EventScript_Teacher_Text_3:
 # 17 "data/maps/ViridianCity_School/scripts.pory"

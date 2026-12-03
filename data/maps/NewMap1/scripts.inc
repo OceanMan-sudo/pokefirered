@@ -14,46 +14,68 @@ VermilionCity_SurgeHype::
 	end
 
 
-VermilionCity_HiddenTruck::
-# 11 "data/maps/NewMap1/scripts.pory"
-	lock
+VermilionCity_SurgeAdvice::
 # 12 "data/maps/NewMap1/scripts.pory"
-	faceplayer
+	lock
 # 13 "data/maps/NewMap1/scripts.pory"
-	msgbox VermilionCity_HiddenTruck_Text_0
+	faceplayer
 # 14 "data/maps/NewMap1/scripts.pory"
+	msgbox VermilionCity_SurgeAdvice_Text_0
+# 15 "data/maps/NewMap1/scripts.pory"
+	release
+	end
+
+
+VermilionCity_HiddenTruck::
+# 20 "data/maps/NewMap1/scripts.pory"
+	lock
+# 21 "data/maps/NewMap1/scripts.pory"
+	faceplayer
+# 22 "data/maps/NewMap1/scripts.pory"
+	msgbox VermilionCity_HiddenTruck_Text_0
+# 23 "data/maps/NewMap1/scripts.pory"
 	release
 	end
 
 
 VermilionSpearow::
-# 19 "data/maps/NewMap1/scripts.pory"
+# 28 "data/maps/NewMap1/scripts.pory"
 	lock
-# 20 "data/maps/NewMap1/scripts.pory"
+# 29 "data/maps/NewMap1/scripts.pory"
 	faceplayer
-# 21 "data/maps/NewMap1/scripts.pory"
+# 30 "data/maps/NewMap1/scripts.pory"
 	playmoncry SPECIES_SPEAROW, CRY_MODE_NORMAL
-# 22 "data/maps/NewMap1/scripts.pory"
+# 31 "data/maps/NewMap1/scripts.pory"
 	delay 40
-# 23 "data/maps/NewMap1/scripts.pory"
+# 32 "data/maps/NewMap1/scripts.pory"
 	msgbox VermilionSpearow_Text_0
-# 24 "data/maps/NewMap1/scripts.pory"
+# 33 "data/maps/NewMap1/scripts.pory"
 	release
 	end
 
 
 VermilionCity_SurgeHype_Text_0:
 # 5 "data/maps/NewMap1/scripts.pory"
-	.string "You're planning on taking on LT.\n"
-	.string "SURGE? Good luck! His LANTURN is\l"
-	.string "really tough!$"
+	.string "You're taking on LT. SURGE? Good\n"
+	.string "luck! His LANTURN is really tough!$"
+
+VermilionCity_SurgeAdvice_Text_0:
+# 14 "data/maps/NewMap1/scripts.pory"
+	.string "Think you can beat LT. SURGE with\n"
+	.string "just a DIGLETT? His POKéMON have\l"
+	.string "a few tricks up their sleeves.\p"
+	.string "Don't rely on GROUND types alone! I'd\n"
+	.string "bring some CHERI BERRIES, too.\p"
+	.string "Also, some of his POKéMON wear a\n"
+	.string "FOCUS BAND. They might hang on\l"
+	.string "when you least expect it!$"
 
 VermilionCity_HiddenTruck_Text_0:
-# 13 "data/maps/NewMap1/scripts.pory"
-	.string "I heard there's a truck hidden near\n"
-	.string "the dock. It's almost impossible to\l"
-	.string "access though...$"
+# 22 "data/maps/NewMap1/scripts.pory"
+	.string "I heard there's a truck hidden down\n"
+	.string "by the dock. It's really hard to\l"
+	.string "get to, though…$"
 
 VermilionSpearow_Text_0:
-# 23 "data/maps/NewMap1/scripts.pory"
+# 32 "data/maps/NewMap1/scripts.pory"
 	.string "SPARR!$"

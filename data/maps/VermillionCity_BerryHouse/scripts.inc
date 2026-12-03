@@ -104,7 +104,7 @@ VermillionBerryHouse_Skiploom::
 VermillionBerryHouse_LittleGirl_Text_0:
 # 6 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	.string "I gave my POKéMON an IAPAPA BERRY\n"
-	.string "to hold but it ended up getting\l"
+	.string "to hold, but it ended up getting\l"
 	.string "confused after eating the berry!$"
 
 VermillionBerryHouse_Nidoran_Text_0:
@@ -113,10 +113,10 @@ VermillionBerryHouse_Nidoran_Text_0:
 
 VermillionBerryHouse_Sailor_Text_0:
 # 24 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-	.string "Have you been onboard the S.S.\n"
+	.string "Have you been on board the S.S.\n"
 	.string "ANNE? There are lots of tough\l"
-	.string "trainers on the ship, so I make\l"
-	.string "sure to stock up on berries just in\l"
+	.string "TRAINERS on the ship, so I make\l"
+	.string "sure to stock up on BERRIES just in\l"
 	.string "case.$"
 
 VermillionBerrySister_Text_0:
