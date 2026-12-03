@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Route 6 and Route 11** ([plan](docs/owner_notes/2026-12-02_route6_route11.md)): questions sent to the owner 2 December; nothing built yet. Route 5 is done and tested (signs and SAIGE's PIER trade passed); the Five Island PP UP is checked when we get there. Vermilion comes after Route 11 |
+| Current focus | **Route 6 and Route 11** ([plan](docs/owner_notes/2026-12-02_route6_route11.md)): built 2 December, waiting for the owner's test (steps in [TODO.md](TODO.md#waiting-to-be-tested)). The nurse's dialogue was drafted by Claude (owner gave only the idea). Rematch teams for every area so far get updated at Vermilion with the VS SEEKER (owner). Route 5 is done and tested; the Five Island PP UP is checked when we get there. Next: Vermilion |
 | Next step | Owner tests Pallet Town (TODO "Waiting to be tested"). Then Route 1 in the Kanto pass. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Mt. Moon wild levels, teams and Ruin Maniacs MOONY and REMUS (tested 1 December) |
 

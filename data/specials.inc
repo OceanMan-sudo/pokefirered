@@ -467,6 +467,7 @@ gSpecials::
 	def_special StartEggMoveTutor
 	def_special EndEggMoveTutor
 	def_special CountUncaughtWildSpecies
+	def_special CountUncaughtGrassSpecies
 	def_special DebugMenu_PickNumber
 	def_special DebugMenu_GiveMon
 	def_special DebugMenu_IsSingleItem

@@ -223,17 +223,8 @@ Route11_Text_DarianRematchIntro::
 	.string "Perhaps I am destined to remain\n"
 	.string "that way…$"
 
-Route11_Text_YasuRematchIntro::
-	.string "I'm the best in my class.\n"
-	.string "I train every morning and night!$"
-
 Route11_Text_BernieRematchIntro::
 	.string "Keep your eyes out for live wires!$"
-
-Route11_Text_DaveRematchIntro::
-	.string "I raised my POKéMON carefully.\n"
-	.string "They should be ready by now.\l"
-	.string "This time, they should win, too.$"
 
 Route12_Text_NedRematchIntro::
 	.string "Yeah!\n"

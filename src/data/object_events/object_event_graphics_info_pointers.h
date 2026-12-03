@@ -50,6 +50,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OfficerJenny;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Octillery;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Flareon;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CardShopOwner;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Butterfree;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerFWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMLand;
@@ -323,4 +324,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_OCTILLERY]               = &gObjectEventGraphicsInfo_Octillery,
     [OBJ_EVENT_GFX_FLAREON]                 = &gObjectEventGraphicsInfo_Flareon,
     [OBJ_EVENT_GFX_CARD_SHOP_OWNER]         = &gObjectEventGraphicsInfo_CardShopOwner,
+    [OBJ_EVENT_GFX_BUTTERFREE]              = &gObjectEventGraphicsInfo_Butterfree,
 };

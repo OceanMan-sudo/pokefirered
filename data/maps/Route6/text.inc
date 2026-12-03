@@ -29,8 +29,9 @@ Route6_Text_KeigoDefeat::
     .string "You're kidding!$"
 
 Route6_Text_KeigoPostBattle::
-    .string "I like bugs, so I'm going back to\n"
-    .string "VIRIDIAN FOREST.$"
+    .string "You won't believe this, but\n"
+    .string "BUG POKéMON?\p"
+    .string "I think they're pretty cool.$"
 
 Route6_Text_JeffIntro::
     .string "Huh?\n"
@@ -56,16 +57,15 @@ Route6_Text_IsabellePostBattle::
     .string "What's your secret?$"
 
 Route6_Text_ElijahIntro::
-    .string "I've never seen you around.\n"
-    .string "Are you good?$"
+    .string "My BUTTERFREE is the toughest\n"
+    .string "POKéMON around!$"
 
 Route6_Text_ElijahDefeat::
     .string "You're too good!$"
 
 Route6_Text_ElijahPostBattle::
-    .string "Are my POKéMON weak?\n"
-    .string "Or, am I just bad?\l"
-    .string "Which do you think?$"
+    .string "My BUTTERFREE is pretty tough,\n"
+    .string "right? I love this little guy.$"
 
 Route6_Text_UndergroundPathSign::
     .string "UNDERGROUND PATH\n"

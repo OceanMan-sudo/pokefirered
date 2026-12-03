@@ -209,9 +209,9 @@
 #define FLAG_HIDE_CERULEAN_CITY_TM11 0x0BF // was FLAG_0x0BF: Cerulean City TM11 item ball (southwest grass)
 #define FLAG_GOT_ROUTE5_QUICK_BALLS 0x0C0 // was FLAG_0x0C0: Route 5 little boy gave 5 QUICK BALLs
 #define FLAG_GOT_ROUTE5_WIDE_LENS 0x0C1 // was FLAG_0x0C1: card shop scientist gave the WIDE LENS (caught every Route 5 POKeMON)
-#define FLAG_0x0C2               0x0C2
-#define FLAG_0x0C3               0x0C3
-#define FLAG_0x0C4               0x0C4
+#define FLAG_GOT_ROUTE6_TM44 0x0C2 // was FLAG_0x0C2: Route 6 napping Fat Man gave TM44 for beating every Route 6 trainer
+#define FLAG_ROUTE6_FAT_MAN_ASKED 0x0C3 // was FLAG_0x0C3: the Fat Man asked the player to quiet the Route 6 trainers
+#define FLAG_GOT_LUCKY_EGG 0x0C4 // was FLAG_0x0C4: Route 11 survey nurse gave the LUCKY EGG (caught every Route 11 grass POKeMON)
 #define FLAG_0x0C5               0x0C5
 #define FLAG_0x0C6               0x0C6
 #define FLAG_0x0C7               0x0C7

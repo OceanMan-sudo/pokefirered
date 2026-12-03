@@ -1,5 +1,5 @@
 Route11_Text_HugoIntro::
-    .string "Win, lose, or draw!$"
+    .string "Let's roll some dice!$"
 
 Route11_Text_HugoDefeat::
     .string "Atcha!\n"
@@ -10,26 +10,30 @@ Route11_Text_HugoPostBattle::
     .string "And to live is to play games!$"
 
 Route11_Text_JasperIntro::
-    .string "Competition!\n"
-    .string "I can't get enough!$"
+    .string "This battle brought to you\n"
+    .string "by DRAFTKINGS!$"
 
 Route11_Text_JasperDefeat::
     .string "I had a chance!$"
 
 Route11_Text_JasperPostBattle::
-    .string "You can't be a coward in the world\n"
-    .string "of POKéMON!$"
+    .string "I have more betting apps on my\n"
+    .string "phone than there are stars in\l"
+    .string "the LEO CLUSTER.$"
 
 Route11_Text_EddieIntro::
-    .string "Let's go, but don't cheat!$"
+    .string "Boy, this grass is itchy!$"
 
 Route11_Text_EddieDefeat::
     .string "Huh?\n"
     .string "That's not right!$"
 
 Route11_Text_EddiePostBattle::
-    .string "I did my best.\n"
-    .string "I have no regrets.$"
+    .string "There sure are a lot of old\n"
+    .string "gamblers on this ROUTE.\p"
+    .string "Not really sure why. We're pretty\n"
+    .string "far from the GAME CORNER in\l"
+    .string "CELADON.$"
 
 Route11_Text_BraxtonIntro::
     .string "Careful!\n"
@@ -42,49 +46,39 @@ Route11_Text_BraxtonPostBattle::
     .string "Spread the word to save energy!$"
 
 Route11_Text_DillonIntro::
-    .string "I just became a TRAINER.\n"
-    .string "But, I think I can win.$"
+    .string "I caught this cool POKéMON in\n"
+    .string "that cave over there.$"
 
 Route11_Text_DillonDefeat::
     .string "My POKéMON couldn't win…\n"
-    .string "Haven't they grown enough?$"
+    .string "But they can dig!$"
 
 Route11_Text_DillonPostBattle::
-    .string "What now?\n"
-    .string "Leave me alone!$"
+    .string "DIGLETT dig! DIGLETT dig!\n"
+    .string "TRIO! TRIO! TRIO!$"
 
 Route11_Text_DirkIntro::
-    .string "Fwahaha!\n"
-    .string "I have never lost!$"
+    .string "Tails never fails!$"
 
 Route11_Text_DirkDefeat::
-    .string "My first loss!$"
+    .string "How could tails fail?!$"
 
 Route11_Text_DirkPostBattle::
-    .string "You were just lucky, that's all.$"
+    .string "Tails never fails.\n"
+    .string "You remember that, kid.\l"
+    .string "Ya hear!?$"
 
 Route11_Text_DarianIntro::
-    .string "I have never won before…$"
+    .string "Daddy needs this parlay to hit!$"
 
 Route11_Text_DarianDefeat::
-    .string "I saw this coming…$"
+    .string "I was +220!$"
 
 Route11_Text_DarianPostBattle::
-    .string "I was unlucky, as always.$"
-
-Route11_Text_YasuIntro::
-    .string "I'm the best in my class.\n"
-    .string "I train every morning.$"
-
-Route11_Text_YasuDefeat::
-    .string "Darn!\n"
-    .string "My POKéMON need to be stronger!$"
-
-Route11_Text_YasuPostBattle::
-    .string "There's a fat POKéMON that comes\n"
-    .string "down from the mountains.\p"
-    .string "I bet it'd be strong if you can\n"
-    .string "catch it.$"
+    .string "I just need the SUNS to win,\n"
+    .string "LAWRENCE to throw three TDs…\p"
+    .string "…and Saturn to exit the Solar\n"
+    .string "System and I win ¥34!$"
 
 Route11_Text_BernieIntro::
     .string "Watch out for live wires!$"
@@ -95,18 +89,6 @@ Route11_Text_BernieDefeat::
 
 Route11_Text_BerniePostBattle::
     .string "Well, better get back to work.$"
-
-Route11_Text_DaveIntro::
-    .string "I raised my POKéMON carefully.\n"
-    .string "They should be ready by now!$"
-
-Route11_Text_DaveDefeat::
-    .string "Bye-bye!\n"
-    .string "Thank you, and good-bye!$"
-
-Route11_Text_DavePostBattle::
-    .string "Tch…\n"
-    .string "I better go find stronger ones!$"
 
 Route11_Text_DiglettsCave::
     .string "DIGLETT'S CAVE$"

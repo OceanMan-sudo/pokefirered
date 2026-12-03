@@ -475,6 +475,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_OFFICER_JENNY                  0x1121
 #define OBJ_EVENT_PAL_TAG_OCTILLERY                      0x1122
 #define OBJ_EVENT_PAL_TAG_CARD_SHOP_OWNER                0x1123
+#define OBJ_EVENT_PAL_TAG_BUTTERFREE                     0x1124
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -513,6 +514,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_OfficerJenny,            OBJ_EVENT_PAL_TAG_OFFICER_JENNY},
     {gObjectEventPal_Octillery,               OBJ_EVENT_PAL_TAG_OCTILLERY},
     {gObjectEventPal_CardShopOwner,           OBJ_EVENT_PAL_TAG_CARD_SHOP_OWNER},
+    {gObjectEventPal_Butterfree,              OBJ_EVENT_PAL_TAG_BUTTERFREE},
     {},
 };
 

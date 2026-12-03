@@ -74,8 +74,8 @@ SSAnne_2F_Room4_EventScript_ItemXAttack::
 	finditem ITEM_X_ATTACK
 	end
 
-SSAnne_B1F_Room2_EventScript_ItemTM44::
-	finditem ITEM_TM44
+SSAnne_B1F_Room2_EventScript_ItemPPUp::
+	finditem ITEM_PP_UP
 	end
 
 SSAnne_B1F_Room3_EventScript_ItemEther::
@@ -426,8 +426,8 @@ MtMoon_B2F_EventScript_ItemAntidote::
 	finditem ITEM_ANTIDOTE
 	end
 
-Route11_EventScript_ItemXDefend::
-	finditem ITEM_X_DEFEND
+Route11_EventScript_ItemSuperPotion::
+	finditem ITEM_SUPER_POTION
 	end
 
 Route9_EventScript_ItemBurnHeal::
@@ -482,8 +482,8 @@ Route11_EventScript_ItemGreatBall::
 	finditem ITEM_GREAT_BALL
 	end
 
-Route11_EventScript_ItemAwakening::
-	finditem ITEM_AWAKENING
+Route11_EventScript_ItemQuickBall::
+	finditem ITEM_QUICK_BALL
 	end
 
 PokemonTower_5F_EventScript_ItemCleanseTag::

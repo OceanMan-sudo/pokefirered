@@ -31,7 +31,6 @@
 | Cerulean Cave 2F | Grass | 52 | 10% |
 | Cerulean Cave B1F | Grass | 55 | 10% |
 | Power Plant | Grass | 31–34 | 10% |
-| Route 11 | Grass | 22 | 1% |
 
 ## Level-up moves
 

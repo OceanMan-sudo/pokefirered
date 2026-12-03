@@ -2746,10 +2746,11 @@ void GiveAwayPartyMon(void)
     gSpecialVar_Result = TRUE;
 }
 
-// Counts the species in a map's wild tables (grass, water, Rock Smash and fishing) that the player
-// has not caught. VAR_0x8004 = map group, VAR_0x8005 = map number. Each species is counted once.
-// Used by "catch every POKeMON in an area" rewards (first: the Route 5 card shop scientist).
-u16 CountUncaughtWildSpecies(void)
+// Counts the species in a map's wild tables that the player has not caught. VAR_0x8004 = map group,
+// VAR_0x8005 = map number. Each species is counted once. Used by "catch every POKeMON in an area"
+// rewards: CountUncaughtWildSpecies checks grass, water, Rock Smash and fishing (the Route 5 card
+// shop scientist); CountUncaughtGrassSpecies checks only the grass (the Route 11 survey nurse).
+static u16 CountUncaughtSpeciesInTables(bool8 grassOnly)
 {
     u16 checked[LAND_WILD_COUNT + WATER_WILD_COUNT + ROCK_WILD_COUNT + FISH_WILD_COUNT];
     const struct WildPokemonInfo *infos[4];
@@ -2771,7 +2772,7 @@ u16 CountUncaughtWildSpecies(void)
         infos[3] = gWildMonHeaders[i].fishingMonsInfo;
         for (j = 0; j < 4; j++)
         {
-            if (infos[j] == NULL)
+            if (infos[j] == NULL || (grassOnly && j != 0))
                 continue;
             for (k = 0; k < counts[j]; k++)
             {
@@ -2792,4 +2793,14 @@ u16 CountUncaughtWildSpecies(void)
         }
     }
     return uncaught;
+}
+
+u16 CountUncaughtWildSpecies(void)
+{
+    return CountUncaughtSpeciesInTables(FALSE);
+}
+
+u16 CountUncaughtGrassSpecies(void)
+{
+    return CountUncaughtSpeciesInTables(TRUE);
 }

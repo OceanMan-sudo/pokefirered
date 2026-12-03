@@ -1,0 +1,40 @@
+mapscripts Route11_MapScripts {}
+
+raw `
+Route11_EventScript_DiglettsCaveSign::
+	msgbox Route11_Text_DiglettsCave, MSGBOX_SIGN
+	end
+`
+
+# By DIGLETT'S CAVE: a POKéMON CENTER nurse surveying the route. Catch every Route 11 grass
+# POKéMON (CountUncaughtGrassSpecies) and she gives the LUCKY EGG (owner, 2 December).
+script Route11_EventScript_SurveyNurse {
+    lock
+    faceplayer
+    if (flag(FLAG_GOT_LUCKY_EGG)) {
+        msgbox(format("Thanks to your POKéDEX data, our medicine is getting better every day. Take good care of your POKéMON!"))
+        release
+        end
+    }
+    setvar(VAR_0x8004, MAP_GROUP(ROUTE11))
+    setvar(VAR_0x8005, MAP_NUM(ROUTE11))
+    specialvar(VAR_RESULT, CountUncaughtGrassSpecies)
+    if (var(VAR_RESULT) != 0) {
+        buffernumberstring(STR_VAR_1, VAR_RESULT)
+        msgbox(format("Hello! I'm from the POKéMON CENTER. We're surveying the POKéMON on this route to help improve our medicine.\pCould you catch one of every POKéMON in the grass here? Then I can review your POKéDEX data.\pYou still have {STR_VAR_1} kinds to catch."))
+        release
+        end
+    }
+    msgbox(format("Oh! You've caught every POKéMON in the grass here! May I see your POKéDEX?\p… … …\pThis data is wonderful! Please take this as thanks. It's a LUCKY EGG!"))
+    checkitemspace(ITEM_LUCKY_EGG, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Oh, your BAG is full. Come back when you have room."))
+        release
+        end
+    }
+    giveitem(ITEM_LUCKY_EGG)
+    setflag(FLAG_GOT_LUCKY_EGG)
+    msgbox(format("A POKéMON holding a LUCKY EGG earns extra EXP. Points in battle!"))
+    release
+    end
+}

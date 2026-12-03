@@ -382,30 +382,6 @@ Route11_EventScript_DillonRematch::
 	msgbox Route11_Text_DillonPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route11_EventScript_Yasu::
-	trainerbattle_single TRAINER_YOUNGSTER_YASU, Route11_Text_YasuIntro, Route11_Text_YasuDefeat
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route11_EventScript_YasuRematch
-	msgbox Route11_Text_YasuPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route11_EventScript_YasuRematch::
-	trainerbattle_rematch TRAINER_YOUNGSTER_YASU, Route11_Text_YasuRematchIntro, Route11_Text_YasuDefeat
-	msgbox Route11_Text_YasuPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route11_EventScript_Dave::
-	trainerbattle_single TRAINER_YOUNGSTER_DAVE, Route11_Text_DaveIntro, Route11_Text_DaveDefeat
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route11_EventScript_DaveRematch
-	msgbox Route11_Text_DavePostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route11_EventScript_DaveRematch::
-	trainerbattle_rematch TRAINER_YOUNGSTER_DAVE, Route11_Text_DaveRematchIntro, Route11_Text_DaveDefeat
-	msgbox Route11_Text_DavePostBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route11_EventScript_Braxton::
 	trainerbattle_single TRAINER_ENGINEER_BRAXTON, Route11_Text_BraxtonIntro, Route11_Text_BraxtonDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle

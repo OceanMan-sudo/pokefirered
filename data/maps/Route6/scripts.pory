@@ -1,0 +1,60 @@
+mapscripts Route6_MapScripts {}
+
+raw `
+Route6_EventScript_UndergroundPathSign::
+	msgbox Route6_Text_UndergroundPathSign, MSGBOX_SIGN
+	end
+`
+
+# Top left: a Fat Man napping before his shift at the dock. Beat all six Route 6 trainers
+# (CountUnbeatenTrainersOnMap) and he gives TM44 REST (owner, 2 December).
+script Route6_EventScript_NappingFatMan {
+    lock
+    faceplayer
+    if (flag(FLAG_GOT_ROUTE6_TM44)) {
+        msgbox(format("Zzz… REST time is the best time… Zzz…"))
+        release
+        end
+    }
+    specialvar(VAR_RESULT, CountUnbeatenTrainersOnMap)
+    if (var(VAR_RESULT) != 0) {
+        if (flag(FLAG_ROUTE6_FAT_MAN_ASKED)) {
+            buffernumberstring(STR_VAR_1, VAR_RESULT)
+            msgbox(format("Zzz… Huh? Those TRAINERS are still making a racket…\p{STR_VAR_1} of them left to quiet down. Zzz…"))
+            release
+            end
+        }
+        setflag(FLAG_ROUTE6_FAT_MAN_ASKED)
+        msgbox(format("Zzz… hrhmm - what? Huh? Oh, those darned kids.\pI'm trying to catch a nice nap before my shift at the dock, but these POKéMON TRAINERS are causing a racket!\pSay, kid, can you do me a favor? Can you quiet the TRAINERS on this route down so I can catch some Z's?\pI'll give you a reward for the trouble."))
+        release
+        end
+    }
+    if (flag(FLAG_ROUTE6_FAT_MAN_ASKED)) {
+        msgbox(format("Thanks for taking care of the racket. Here, TM44."))
+    } else {
+        setflag(FLAG_ROUTE6_FAT_MAN_ASKED)
+        msgbox(format("Zzz… hrhmm - what? Huh? Oh, those darned kids.\pI'm trying to catch a nice nap before my shift at the dock, but these POKéMON TRAINERS are causing a racket!\pSay, kid, can you do me a favor? Can you quiet the TRAINERS on this route down so I can catch some Z's?\pI'll give you a reward for the… Oh, you've already taken care of it? Great!\pThanks for taking care of the racket. Here, TM44."))
+    }
+    checkitemspace(ITEM_TM44, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Oh, your BAG is full. Come back when you have room. Zzz…"))
+        release
+        end
+    }
+    giveitem(ITEM_TM44)
+    setflag(FLAG_GOT_ROUTE6_TM44)
+    msgbox(format("This will help you get some sleep next time you're tossing and turning at night.\pNow where was I? Oh, right. Time for REST. Zzz… Zzz…"))
+    release
+    end
+}
+
+# Above BUG CATCHER ELIJAH: his BUTTERFREE (owner, 2 December)
+script Route6_EventScript_Butterfree {
+    lock
+    faceplayer
+    playmoncry(SPECIES_BUTTERFREE, CRY_MODE_NORMAL)
+    msgbox(format("BUTTERFREE: Freeee!"))
+    waitmoncry
+    release
+    end
+}

@@ -28,7 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 4 | Grass | 10 | 20% |
-| Route 6 | Grass | 13–15 | 20% |
+| Route 6 | Grass | 14–15 | 20% |
 
 ## Level-up moves
 

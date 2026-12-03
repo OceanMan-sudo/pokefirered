@@ -30,7 +30,7 @@
 | Five Island Meadow | Grass | 41 | 10% |
 | Route 16 | Grass | 20 | 20% |
 | Route 5 | Grass | 12–15 | 30% |
-| Route 6 | Grass | 13 | 20% |
+| Route 6 | Grass | 13–15 | 20% |
 | Seven Island Sevault Canyon | Grass | 43 | 10% |
 | Seven Island Sevault Canyon Entrance | Grass | 41 | 10% |
 | Six Island Ruin Valley | Grass | 43 | 10% |

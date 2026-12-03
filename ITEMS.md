@@ -37,7 +37,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | SMOKE BALL | Celadon City Department Store 5F (shop) |
 | EVERSTONE | Route 10 Pokemon Center 1F (given or found (script)) |
 | FOCUS BAND | Celadon City Department Store 5F (shop); Viridian City House Of Nuzlocke (given or found (script)) |
-| LUCKY EGG | **nowhere yet** |
+| LUCKY EGG | Route 11 (given or found (script)) |
 | SCOPE LENS | **nowhere yet** |
 | METAL COAT | Celadon City Department Store 4F (shop); Five Island Memorial Pillar (item ball) |
 | LEFTOVERS | Route 12 (hidden); Route 16 (hidden) |
@@ -114,7 +114,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM41 | DAZZLE GLEAM | Silph Co 4F (item ball) |
 | TM42 | FACADE | Five Island Memorial Pillar (given or found (script)) |
 | TM43 | BULLDOZE | Celadon City Department Store 2F (shop); Route 25 (item ball) |
-| TM44 | REST | SSAnne B1F Room 2 (item ball) |
+| TM44 | REST | Route 6 (given or found (script)) |
 | TM45 | WILL-O-WISP | Celadon City Department Store 2F (shop) |
 | TM46 | THIEF | Mt Moon B2F (item ball) |
 | TM47 | STEEL WING | Safari Zone North (item ball) |
