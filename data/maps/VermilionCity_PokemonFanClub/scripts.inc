@@ -147,8 +147,6 @@ VermilionCity_PokemonFanClub_EventScript_FriendshipMid::
 	end
 
 VermilionCity_PokemonFanClub_EventScript_FriendshipPromise::
-	goto_if_set FLAG_GOT_FAN_CLUB_TM27, EventScript_ReleaseEnd
-	msgbox VermilionCity_PokemonFanClub_Text_ComeShowMe
 	release
 	end
 

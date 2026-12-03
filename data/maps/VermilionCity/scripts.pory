@@ -389,3 +389,8 @@ script VermilionCity_Lab {
 	release
 	end
 }
+# Battle girl placed by the owner (3 December)
+script VermilionCity_EventScript_BattleGirl {
+    msgbox(format("This town reminds me of a place called YOKOHAMA. The weather, the dock, the wide-open sea… It's all very similar.\pThe only thing this place needs is a life-sized GUNDAM!"), MSGBOX_NPC)
+    end
+}

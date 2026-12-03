@@ -54,6 +54,12 @@ VermilionSpearow::
 	end
 
 
+VermilionCity_NewMap1_TV::
+# 38 "data/maps/NewMap1/scripts.pory"
+	msgbox VermilionCity_NewMap1_TV_Text_0, MSGBOX_SIGN
+	end
+
+
 VermilionCity_SurgeHype_Text_0:
 # 5 "data/maps/NewMap1/scripts.pory"
 	.string "You're taking on LT. SURGE? Good\n"
@@ -79,3 +85,13 @@ VermilionCity_HiddenTruck_Text_0:
 VermilionSpearow_Text_0:
 # 32 "data/maps/NewMap1/scripts.pory"
 	.string "SPARR!$"
+
+VermilionCity_NewMap1_TV_Text_0:
+# 38 "data/maps/NewMap1/scripts.pory"
+	.string "Two giant robots are battling in\n"
+	.string "outer space! The red one appears\l"
+	.string "to be moving three times faster\l"
+	.string "than the other.\p"
+	.string "A young pilot is reluctant to get\n"
+	.string "back into his robot.\p"
+	.string "…It's a science fiction anime!$"

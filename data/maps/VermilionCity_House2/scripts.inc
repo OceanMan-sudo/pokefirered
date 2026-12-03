@@ -35,3 +35,7 @@ VermilionCity_House2_EventScript_AlreadyTraded::
 	msgbox VermilionCity_House2_Text_SneaselCantChangeItsClaws
 	release
 	end
+
+VermilionCity_House2_EventScript_TV::
+	msgbox VermilionCity_House2_Text_TV, MSGBOX_SIGN
+	end

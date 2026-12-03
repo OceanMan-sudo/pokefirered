@@ -7335,6 +7335,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassJanice2[] = {
         .lvl = 23,
         .species = SPECIES_VULPIX,
     },
+    {
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_VULPIX,
+    },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_LassJanice3[] = {

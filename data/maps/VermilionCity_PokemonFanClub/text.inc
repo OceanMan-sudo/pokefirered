@@ -134,10 +134,6 @@ VermilionCity_PokemonFanClub_Text_MonNotFriendlyYet::
     .string "Keep it with you and treat it kindly.\n"
     .string "A SOOTHE BELL would help, too!$"
 
-VermilionCity_PokemonFanClub_Text_ComeShowMe::
-    .string "If a POKéMON ever adores you\n"
-    .string "completely, come show me. I'll\l"
-    .string "have something special for you!$"
-
 VermilionCity_PokemonFanClub_Text_Teddiursa::
-    .string "TEDDIURSA: Teddi! Teddi!$"
+    .string "It's a TEDDIURSA.\n"
+    .string "It loves its TRAINER!$"

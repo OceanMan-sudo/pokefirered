@@ -49,3 +49,7 @@ Route2_House_EventScript_MrMime::
 	waitmoncry
 	release
 	end
+
+Route2_House_EventScript_TV::
+	msgbox Route2_House_Text_TV, MSGBOX_SIGN
+	end

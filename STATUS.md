@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Vermilion City built 3 December, waiting for the owner's test** ([plan and answers](docs/owner_notes/2026-12-03_vermilion.md); test steps at the top of [TODO.md](TODO.md#waiting-to-be-tested)). The dock opening after the S.S. ANNE is the critical check |
-| Next step | Owner tests Vermilion (and Pallet Town, still listed in TODO). Then the S.S. ANNE. Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
+| Next step | S.S. ANNE rework (new chat). Then the owner's fresh playthrough to badge 3 tests everything, including the VS SEEKER, the dock after the S.S. ANNE and the gym (the rest of Vermilion tested fine, 3 December). Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | Vermilion City, the gym, its earlier-area fixes (Viridian school, Diglett's Cave, Route 2) and the first VS SEEKER rematch tier (3 December, not built here: no ARM toolchain in the cloud workspace; scripts and C checked) |
 
 ## Learnset progress
@@ -23,7 +23,6 @@
 ## Waiting on the owner
 
 - Where to sell the EV-lowering berries: decide at Celadon (the owner's nutrition shop).
-- JANICE (Route 3): her old first rematch had two POKéMON, her new team has one VULPIX. What should the second be? (Rematch is VULPIX Lv 23 alone for now.)
 
 ## Suggested and not yet answered
 

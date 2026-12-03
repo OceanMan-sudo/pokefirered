@@ -31,3 +31,11 @@ VermilionCity_House2_Text_SneaselCantChangeItsClaws::
     .string "ought to be!\p"
     .string "Keep an eye on your belongings. That\n"
     .string "little rascal can be sneaky!$"
+
+VermilionCity_House2_Text_TV::
+    .string "A masked duck emerges from a cloud\n"
+    .string "of smoke.\p"
+    .string "“I am the terror that flaps in the\n"
+    .string "night!”\p"
+    .string "He trips over his cape.\p"
+    .string "…It's a cartoon!$"

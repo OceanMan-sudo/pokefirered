@@ -763,6 +763,12 @@ VermilionCity_Lab::
 	end
 
 
+VermilionCity_EventScript_BattleGirl::
+# 394 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_EventScript_BattleGirl_Text_0, MSGBOX_NPC
+	end
+
+
 VermillionCity_FossilNerd_Text_0:
 # 356 "data/maps/VermilionCity/scripts.pory"
 	.string "The researchers in that lab up there\n"
@@ -792,3 +798,12 @@ VermillionCity_Machop_Text_1:
 VermilionCity_Lab_Text_0:
 # 388 "data/maps/VermilionCity/scripts.pory"
 	.string "VERMILION CITY RESEARCH LAB$"
+
+VermilionCity_EventScript_BattleGirl_Text_0:
+# 394 "data/maps/VermilionCity/scripts.pory"
+	.string "This town reminds me of a place\n"
+	.string "called YOKOHAMA. The weather, the\l"
+	.string "dock, the wide-open sea… It's all\l"
+	.string "very similar.\p"
+	.string "The only thing this place needs is a\n"
+	.string "life-sized GUNDAM!$"
