@@ -6074,7 +6074,7 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneSquirtle[] = {
     },
     {
         .iv = 50,
-        .lvl = 20,
+        .lvl = 23,
         .species = SPECIES_EEVEE,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_BITE, MOVE_QUICK_ATTACK, MOVE_SWIFT, MOVE_TAIL_WHIP},
@@ -6105,7 +6105,7 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneBulbasaur[] = {
     },
     {
         .iv = 50,
-        .lvl = 20,
+        .lvl = 23,
         .species = SPECIES_EEVEE,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_BITE, MOVE_QUICK_ATTACK, MOVE_SWIFT, MOVE_TAIL_WHIP},
@@ -6136,7 +6136,7 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneCharmander[] = {
     },
     {
         .iv = 50,
-        .lvl = 20,
+        .lvl = 23,
         .species = SPECIES_EEVEE,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_BITE, MOVE_QUICK_ATTACK, MOVE_SWIFT, MOVE_TAIL_WHIP},

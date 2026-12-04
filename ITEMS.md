@@ -101,7 +101,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM28 | DIG | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
 | TM30 | SHADOW BALL | **nowhere yet** |
-| TM31 | BRICK BREAK | Celadon City Department Store 2F (shop) |
+| TM31 | BRICK BREAK | Celadon City Department Store 2F (shop); Route 11 (item ball) |
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | **nowhere yet** |
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) |

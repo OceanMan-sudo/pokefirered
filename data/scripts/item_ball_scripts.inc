@@ -480,8 +480,8 @@ ViridianCity_EventScript_ItemPotion::
 	finditem ITEM_POTION
 	end
 
-Route11_EventScript_ItemGreatBall::
-	finditem ITEM_GREAT_BALL
+Route11_EventScript_ItemTM31::
+	finditem ITEM_TM31
 	end
 
 Route11_EventScript_ItemQuickBall::

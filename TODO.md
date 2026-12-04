@@ -296,7 +296,7 @@ For each area:
 | Route 6 | **Tested 2 December** (owner's plan, [notes](docs/owner_notes/2026-12-02_route6_route11.md)): new grass table (Lv 13–19), new teams (Lv 18–20), Fat Man TM44 reward, ELIJAH's BUTTERFREE; S.S. Anne TM44 ball became a PP UP. VS SEEKER first rematches updated 3 December: RICKY (WARTORTLE 25), JEFF (FURRET, GRANBULL 24, RATICATE 25), ISABELLE (NOCTOWL, NATU 24, PIDGEOTTO 25); KEIGO, ELIJAH and NANCY rematch with their own teams | ☐ | ☑ | ☑ |
 | Underground Paths | No trainers or wild Pokémon | ☐ | — | — |
 | Vermilion City | **Done 3 December, to test** ([plan](docs/owner_notes/2026-12-03_vermilion.md)): dock past the ticket gate open once the S.S. ANNE has left (SEAGALLOP boarding unchanged); GOOD ROD guru mentions CHINCHOU; ELYSSA trades SNEASEL "FEINT" (QUICK CLAW) for a FARFETCH'D; SURGE advice man in the hype house (`NewMap1`); the truck woman says it's hard to reach; fan club friendship checker (BEAUTY, TEDDIURSA) gives TM27; fossil scientist cleaned up; typos fixed in the owner's NPCs; gym: Cut tree stays cut, found switches stay found, new Gym Guy, DWAYNE, BAILY lines and teams for all four. **Later:** fishing tables (CHINCHOU here); the truck itself; rename `NewMap1` if wanted | ☐ | ☐ | ☐ |
-| S.S. Anne | **Done 3 December, to test** ([plan](docs/owner_notes/2026-12-03_ss_anne.md)): 11 new teams (Lv 18–20), 5 trainers now plain NPCs, new rival teams (Lv 19–24, held items, set moves), 5 item swaps, new lines, BRENDAN and MAY talk; TM21 is now POISON JAB | ☐ | ☐ | ☐ |
+| S.S. Anne | **Tested 3 December** (small follow-ups to test) ([plan](docs/owner_notes/2026-12-03_ss_anne.md)): 11 new teams (Lv 18–20), 5 trainers now plain NPCs, new rival teams (Lv 19–24, held items, set moves), 5 item swaps, new lines, BRENDAN and MAY talk; TM21 is now POISON JAB | ☐ | ☐ | ☐ |
 
 #### Part 4: to Erika
 
@@ -414,7 +414,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
-- [ ] S.S. ANNE (3 December, [plan](docs/owner_notes/2026-12-03_ss_anne.md)). Suggested team, before LT. SURGE: WARTORTLE 25, NIDORINO 24, SKIPLOOM 24, DIGLETT 22, PIDGEOTTO 23 (cap 26).
+- [ ] S.S. ANNE follow-ups (3 December): TREVOR on the deck says only "Ahoy there. Are ye seasick?"; the rival's EEVEE is level 23; Route 11's item ball that held a GREAT BALL now gives TM31 BRICK BREAK.
+- [x] S.S. ANNE (tested 3 December; follow-ups below, [plan](docs/owner_notes/2026-12-03_ss_anne.md)). Suggested team, before LT. SURGE: WARTORTLE 25, NIDORINO 24, SKIPLOOM 24, DIGLETT 22, PIDGEOTTO 23 (cap 26).
   - Trainers' new teams: 1F ANN, TYLER, THOMAS; B1F PHILLIP, BARNY, HUEY, DYLAN (his new lines); 2F DALE, BROOKS, LAMAR; deck EDMOND.
   - No battle, just talk: ARTHUR (1F), LEONARD and DUNCAN (B1F), DAWN (2F), TREVOR (deck). Walk past each in their line of sight: nobody stops you.
   - New lines: B1F room 5 boy, kitchen chef by the trash cans (long speech: check no line runs off the box), 2F room 3 old man, BRENDAN and MAY in 2F room 6.
