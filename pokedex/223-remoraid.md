@@ -107,7 +107,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -153,5 +152,5 @@
 
 - **Abilities:** Hustle → Hustle or Sniper
 - **Level-up moves:** rebuilt; added Water Pulse, Signal Beam, Bullet Seed, Hydro Pump
-- **TMs and HMs:** added TM09 Bullet Seed, TM20 Thunder Wave; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM09 Bullet Seed, TM20 Thunder Wave; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Seed Bomb

@@ -58,7 +58,6 @@
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -106,4 +105,4 @@
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Reversal, Snarl, Morning Sun, Outrage, Flare Blitz; removed Agility
-- **TMs and HMs:** added TM33 Reflect, TM45 Will-O-Wisp; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM33 Reflect, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract

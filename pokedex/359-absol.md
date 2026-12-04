@@ -60,7 +60,6 @@ Not found in the wild in FireRed.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -119,5 +118,5 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Night Slash
-- **TMs and HMs:** added TM20 Thunder Wave, TM39 Rock Tomb, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM20 Thunder Wave, TM39 Rock Tomb, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Icy Wind, Shadow Claw

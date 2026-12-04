@@ -67,7 +67,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
@@ -109,5 +108,5 @@ See the first stage of its family.
 - **Type:** Psychic → Psychic / Dark
 - **Abilities:** Insomnia → Insomnia or Inner Focus
 - **Level-up moves:** rebuilt; added Knock Off, Psybeam, Dream Eater, Dark Pulse, Nasty Plot
-- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch

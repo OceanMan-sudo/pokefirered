@@ -63,7 +63,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
 | TM40 | Aerial Ace | Flying | Physical | 60 | — |
@@ -90,4 +89,4 @@ See the first stage of its family.
 
 - **Abilities:** Keen Eye → Sniper or Super Luck
 - **Level-up moves:** rebuilt; added Night Slash, Wing Attack, Slash, Aerial Ace, Roost, Brave Bird
-- **TMs and HMs:** added HM01 Cut; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM01 Cut; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

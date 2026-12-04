@@ -57,7 +57,6 @@ Does not evolve.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -94,4 +93,4 @@ None.
 
 - **Abilities:** Pressure → Volt Absorb
 - **Level-up moves:** rebuilt; added Rain Dance, Extrasensory, Thunderbolt; removed Reflect
-- **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM30 Shadow Ball, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power
+- **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM30 Shadow Ball, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power

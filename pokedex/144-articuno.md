@@ -61,7 +61,6 @@ Does not evolve.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
 | TM33 | Reflect | Psychic | Status | — | — |
@@ -90,5 +89,5 @@ None.
 
 - **Abilities:** Pressure → Snow Cloak
 - **Level-up moves:** rebuilt; added Ice Shard, Ancientpower, Hail, Roost, Razor Wind
-- **TMs and HMs:** added TM16 Light Screen; removed TM15 Hyper Beam, TM43 Secret Power
+- **TMs and HMs:** added TM16 Light Screen; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Icy Wind

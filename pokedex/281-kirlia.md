@@ -62,7 +62,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -100,5 +99,5 @@ See the first stage of its family.
 
 - **Type:** Psychic → Psychic / Fairy
 - **Level-up moves:** rebuilt; added Fairy Wind
-- **TMs and HMs:** added TM13 Ice Beam, TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam, TM45 Will-O-Wisp; removed TM20 Safeguard, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** added TM13 Ice Beam, TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam, TM45 Will-O-Wisp; removed TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch

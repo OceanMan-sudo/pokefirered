@@ -68,7 +68,7 @@ Does not evolve.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
@@ -128,5 +128,5 @@ None.
 
 - **Abilities:** Pressure → Intimidate
 - **Level-up moves:** rebuilt; added Focus Blast, Dark Pulse, Psycho Power, Nasty Plot, Ancientpower, Aura Sphere
-- **TMs and HMs:** added HM01 Cut, HM02 Fly, HM03 Surf, HM08 Dive, TM20 Thunder Wave, TM43 Bulldoze, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM41 Torment, TM43 Secret Power, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** added HM01 Cut, HM02 Fly, HM03 Surf, HM08 Dive, TM20 Thunder Wave, TM21 Poison Jab, TM43 Bulldoze, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Thunderpunch

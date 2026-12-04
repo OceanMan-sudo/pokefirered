@@ -62,7 +62,7 @@ Not found in the wild in FireRed. Evolve Cacnea.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -103,5 +103,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Seed Bomb, Night Slash
-- **TMs and HMs:** added TM12 Taunt, TM18 Rain Dance, TM28 Dig, TM30 Shadow Ball, TM31 Brick Break, TM43 Bulldoze, TM46 Thief, TM49 Dark Pulse; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM30 Shadow Ball, TM31 Brick Break, TM43 Bulldoze, TM46 Thief, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Seed Bomb, Thunderpunch

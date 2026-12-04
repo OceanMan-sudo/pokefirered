@@ -60,7 +60,7 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -89,5 +89,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Knock Off, Poison Jab
-- **TMs and HMs:** added TM33 Reflect; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

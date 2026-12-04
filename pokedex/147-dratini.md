@@ -67,7 +67,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -113,5 +112,5 @@
 
 - **Abilities:** Shed Skin → Shed Skin
 - **Level-up moves:** rebuilt; added Waterfall, Dragon Pulse
-- **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

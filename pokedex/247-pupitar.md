@@ -55,7 +55,6 @@
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -88,4 +87,4 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt
-- **TMs and HMs:** added TM23 Iron Tail, TM39 Rock Tomb, TM40 Aerial Ace, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM23 Iron Tail, TM39 Rock Tomb, TM40 Aerial Ace, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract

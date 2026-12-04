@@ -55,7 +55,6 @@ Does not evolve.
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -98,4 +97,4 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Rollout, Rock Throw, Rock Slide, Spikes, Knock Off
-- **TMs and HMs:** added TM43 Bulldoze; removed TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract

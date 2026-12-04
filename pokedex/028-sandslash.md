@@ -65,7 +65,7 @@
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -108,5 +108,5 @@ See the first stage of its family.
 - **Type:** Ground → Ground / Steel
 - **Abilities:** Sand Veil → Sand Veil or Sand Rush
 - **Level-up moves:** rebuilt; added Shadow Claw, X Scissor, Rollout, Fury Cutter, Rapid Spin, Metal Claw, Dig, Agility, Night Slash, Earthquake, Swords Dance, Meteor Mash; removed Fury Swipes
-- **TMs and HMs:** added TM43 Bulldoze, TM48 X Scissor; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM43 Bulldoze, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Shadow Claw

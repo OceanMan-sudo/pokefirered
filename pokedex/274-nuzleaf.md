@@ -56,7 +56,6 @@ Not found in the wild in FireRed. Evolve Seedot.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -93,5 +92,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Bullet Seed, Razor Leaf
-- **TMs and HMs:** added TM18 Rain Dance, TM49 Dark Pulse; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM18 Rain Dance, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

@@ -61,7 +61,7 @@ Does not evolve.
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -115,4 +115,4 @@ Does not evolve.
 - **Stats:** HP 65 → 75, Atk 75 → 90, Def 105 → 115 (total 430 → 465)
 - **Abilities:** Hyper Cutter or Sand Veil → Sand Stream or Sand Veil
 - **Level-up moves:** rebuilt; added Knock Off, Fury Cutter, Aerial Ace, X Scissor, Sky Uppercut, Swords Dance, Earthquake, Night Slash
-- **TMs and HMs:** added TM12 Taunt, TM31 Brick Break, TM43 Bulldoze, TM48 X Scissor, TM49 Dark Pulse; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM21 Poison Jab, TM31 Brick Break, TM43 Bulldoze, TM48 X Scissor, TM49 Dark Pulse; removed TM21 Frustration, TM43 Secret Power, TM45 Attract

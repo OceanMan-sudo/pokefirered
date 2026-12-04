@@ -1,6 +1,8 @@
 SSAnne_1F_Room5_Text_ArthurIntro::
     .string "You insolent pup!\n"
-    .string "How dare you barge in!$"
+    .string "How dare you barge in?\p"
+    .string "Not everyone on this ship wants\n"
+    .string "to battle!$"
 
 SSAnne_1F_Room5_Text_ArthurDefeat::
     .string "Humph! You rude child!\n"

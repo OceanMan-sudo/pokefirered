@@ -53,7 +53,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -103,5 +102,5 @@
 
 ## Changed from FireRed
 
-- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM20 Safeguard, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Ice Punch, Thunderpunch

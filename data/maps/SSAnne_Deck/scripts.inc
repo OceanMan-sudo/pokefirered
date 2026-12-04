@@ -19,6 +19,5 @@ SSAnne_Deck_EventScript_Edmond::
 	end
 
 SSAnne_Deck_EventScript_Trevor::
-	trainerbattle_single TRAINER_SAILOR_TREVOR, SSAnne_Deck_Text_TrevorIntro, SSAnne_Deck_Text_TrevorDefeat
-	msgbox SSAnne_Deck_Text_TrevorPostBattle, MSGBOX_AUTOCLOSE
+	msgbox SSAnne_Deck_Text_TrevorIntro, MSGBOX_NPC
 	end

@@ -61,7 +61,7 @@ Not found in the wild in FireRed. Evolve Shroomish.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -103,5 +103,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Seed Bomb, Drain Punch
-- **TMs and HMs:** added TM15 Fae Voice, TM18 Rain Dance, TM28 Dig, TM39 Rock Tomb, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM15 Fae Voice, TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM39 Rock Tomb, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Focus Blast, Seed Bomb, Thunderpunch

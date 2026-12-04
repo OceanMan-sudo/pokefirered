@@ -69,7 +69,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -103,5 +102,5 @@ See the first stage of its family.
 - **Stats:** HP 100 → 110, Atk 100 → 110 (total 450 → 470)
 - **Abilities:** Oblivious → Thick Fat or Snow Cloak
 - **Level-up moves:** rebuilt; added Tackle, Earth Power, Curse, Mud Sport, Mud-Slap, Ice Shard, Bulldoze, Ice Ball, Thrash, Icicle Crash, Earthquake; removed Fury Attack, Horn Attack
-- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

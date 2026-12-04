@@ -60,7 +60,7 @@ Not found in the wild in FireRed. Evolve Pineco.
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -95,5 +95,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Pin Missile, Iron Head, Revenge, Iron Defense
-- **TMs and HMs:** added TM18 Rain Dance, TM20 Thunder Wave, TM39 Rock Tomb, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM18 Rain Dance, TM20 Thunder Wave, TM21 Poison Jab, TM39 Rock Tomb, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

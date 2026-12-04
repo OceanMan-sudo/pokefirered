@@ -61,7 +61,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -104,5 +103,5 @@ See the first stage of its family.
 - **Stats:** Def 30 → 40, SpD 40 → 50 (total 300 → 320)
 - **Abilities:** Static → Static or Lightningrod
 - **Level-up moves:** rebuilt; added Volt Tackle
-- **TMs and HMs:** added HM02 Fly, HM03 Surf, TM04 Calm Mind, TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM46 Thief; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM02 Fly, HM03 Surf, TM04 Calm Mind, TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Thunderpunch

@@ -59,7 +59,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -108,5 +107,5 @@
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Absorb
-- **TMs and HMs:** added TM16 Light Screen, TM31 Brick Break, TM33 Reflect, TM48 X Scissor; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM16 Light Screen, TM31 Brick Break, TM33 Reflect, TM48 X Scissor; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

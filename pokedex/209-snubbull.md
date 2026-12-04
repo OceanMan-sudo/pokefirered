@@ -65,7 +65,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -132,5 +131,5 @@
 
 - **Type:** Normal → Fairy
 - **Level-up moves:** rebuilt; added Headbutt, Play Rough
-- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Ice Punch, Thunderpunch

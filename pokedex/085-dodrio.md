@@ -63,7 +63,6 @@
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -96,4 +95,4 @@ See the first stage of its family.
 - **Type:** Normal / Flying → Ground / Flying
 - **Abilities:** Run Away or Early Bird → Guts or Early Bird
 - **Level-up moves:** rebuilt; added Quick Attack, Bulldoze, Jump Kick, Swords Dance, Endeavor, Thrash, Earthquake, Hi Jump Kick
-- **TMs and HMs:** added TM18 Rain Dance, TM26 Earthquake, TM28 Dig, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM18 Rain Dance, TM26 Earthquake, TM28 Dig, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract

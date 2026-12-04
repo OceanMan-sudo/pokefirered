@@ -54,7 +54,6 @@ Not found in the wild in FireRed.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -93,4 +92,4 @@ None.
 
 - **Stats:** HP 70 → 90 (total 440 → 460)
 - **Level-up moves:** rebuilt; added Flare Blitz
-- **TMs and HMs:** added TM18 Rain Dance, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM48 Skill Swap
+- **TMs and HMs:** added TM18 Rain Dance, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM48 Skill Swap

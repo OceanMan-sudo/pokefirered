@@ -69,7 +69,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -108,5 +107,5 @@ See the first stage of its family.
 - **Type:** Normal → Normal / Dark
 - **Abilities:** Limber → Limber or Technician
 - **Level-up moves:** rebuilt; added Night Slash, Taunt, Nasty Plot, Dark Pulse
-- **TMs and HMs:** added TM20 Thunder Wave, TM49 Dark Pulse; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM20 Thunder Wave, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Icy Wind, Seed Bomb, Shadow Claw

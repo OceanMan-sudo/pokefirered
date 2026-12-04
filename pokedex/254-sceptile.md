@@ -60,7 +60,6 @@ Not found in the wild in FireRed. Evolve Grovyle.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
@@ -106,5 +105,5 @@ See the first stage of its family.
 - **Type:** Grass → Grass / Dragon
 - **Abilities:** Overgrow → Overgrow or Lightningrod
 - **Level-up moves:** rebuilt; added Dragon Pulse, Leaf Storm
-- **TMs and HMs:** added TM43 Bulldoze, TM46 Thief, TM48 X Scissor; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze, TM46 Thief, TM48 X Scissor; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Seed Bomb, Thunderpunch

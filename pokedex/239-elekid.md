@@ -57,7 +57,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -108,5 +107,5 @@
 
 - **Abilities:** Static → Static or Vital Spirit
 - **Level-up moves:** rebuilt; added Helping Hand, Thundershock, Low Kick, Thunder Wave; removed Thunder
-- **TMs and HMs:** added TM12 Taunt, TM20 Thunder Wave; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM20 Thunder Wave; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch

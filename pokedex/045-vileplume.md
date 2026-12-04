@@ -58,7 +58,6 @@ Not found in the wild in FireRed. Evolve Gloom.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -90,5 +89,5 @@ See the first stage of its family.
 - **Stats:** SpA 100 → 110 (total 480 → 490)
 - **Abilities:** Chlorophyll → Chlorophyll or Effect Spore
 - **Level-up moves:** rebuilt; added Drain Punch, Sludge Bomb, Sweet Scent, Acid, Poisonpowder, Sleep Powder, Toxic, Moonlight, Giga Drain, Solarbeam; removed Aromatherapy
-- **TMs and HMs:** added TM33 Reflect, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM33 Reflect, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

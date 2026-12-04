@@ -65,7 +65,6 @@ Does not evolve.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -113,5 +112,5 @@ Does not evolve.
 
 - **Stats:** SpA 85 → 95, SpD 85 → 95, Spe 85 → 95 (total 435 → 465)
 - **Level-up moves:** rebuilt; added Ominous Wind, Magical Leaf, Shadow Ball, Power Gem, Destiny Bond
-- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Icy Wind

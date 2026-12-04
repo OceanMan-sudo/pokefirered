@@ -12,9 +12,20 @@ SSAnne_Kitchen_Text_SoBusyImDizzy::
     .string "You have to give me room here!$"
 
 SSAnne_Kitchen_Text_PeelSpudsEveryDay::
-    .string "Hum-de-hum-de-ho…\p"
-    .string "I peel spuds every day!\n"
-    .string "Hum-hum…$"
+    .string "See this trash can right here?\n"
+    .string "Go ahead and take a peek inside.\p"
+    .string "Now, for the rest of your life\n"
+    .string "you'll be chasing that high by\l"
+    .string "randomly pressing A next to every\l"
+    .string "trash can you see.\p"
+    .string "Fufufu, you absolute fool.\n"
+    .string "There will be nothing in them.\p"
+    .string "Time and time again you'll be left\n"
+    .string "disappointed, thinking of this day\l"
+    .string "on the S.S. ANNE when you\l"
+    .string "miraculously found an ORAN BERRY\l"
+    .string "or whatever garbage nonsense was\l"
+    .string "in there.$"
 
 SSAnne_Kitchen_Text_HearAboutSnorlaxItsAGlutton::
     .string "Did you hear about SNORLAX?\n"

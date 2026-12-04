@@ -57,7 +57,6 @@ Not found in the wild in FireRed. Evolve Silcoon.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -86,4 +85,4 @@ See the first stage of its family.
 - **Stats:** SpA 90 → 100 (total 385 → 395)
 - **Abilities:** Swarm → Swarm or Tinted Lens
 - **Level-up moves:** rebuilt; added Bug Buzz, Quiver Dance
-- **TMs and HMs:** removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract

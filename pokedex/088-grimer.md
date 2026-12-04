@@ -62,7 +62,7 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -113,5 +113,5 @@
 
 - **Abilities:** Stench or Sticky Hold → Poison Point or Sticky Hold
 - **Level-up moves:** rebuilt; added Mud-Slap, Mud Shot, Toxic
-- **TMs and HMs:** added HM04 Strength, TM30 Shadow Ball, TM37 Sandstorm; removed TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM04 Strength, TM21 Poison Jab, TM30 Shadow Ball, TM37 Sandstorm; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Ice Punch, Thunderpunch

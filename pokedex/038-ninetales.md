@@ -60,7 +60,6 @@
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -93,4 +92,4 @@ See the first stage of its family.
 
 - **Abilities:** Flash Fire → Flash Fire or Drought
 - **Level-up moves:** rebuilt; added Nasty Plot, Tail Whip, Roar, Faint Attack, Will-O-Wisp, Imprison, Flamethrower, Grudge, Extrasensory, Shadow Ball, Fire Blast
-- **TMs and HMs:** added TM04 Calm Mind, TM22 Solarbeam, TM30 Shadow Ball, TM33 Reflect, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM04 Calm Mind, TM22 Solarbeam, TM30 Shadow Ball, TM33 Reflect, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract

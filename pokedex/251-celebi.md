@@ -59,7 +59,6 @@ Not found in the wild in FireRed.
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -94,5 +93,5 @@ None.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Magical Leaf, Energy Ball, Psychic, Leaf Storm
-- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM48 Skill Swap
+- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM48 Skill Swap
 - **Tutor moves:** added Seed Bomb

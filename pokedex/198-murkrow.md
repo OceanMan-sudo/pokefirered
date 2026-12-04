@@ -76,7 +76,6 @@ Does not evolve.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
@@ -124,5 +123,5 @@ Does not evolve.
 - **Stats:** HP 60 → 80, Atk 85 → 95, SpA 85 → 75 (total 405 → 425)
 - **Abilities:** Insomnia → Super Luck or Moxie
 - **Level-up moves:** rebuilt; added Tailwind, Wing Attack, Night Slash, Drill Peck, Dark Pulse, Torment, Roost, Brave Bird
-- **TMs and HMs:** added TM20 Thunder Wave, TM29 Psychic, TM49 Dark Pulse; removed TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM20 Thunder Wave, TM29 Psychic, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Icy Wind

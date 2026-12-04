@@ -61,7 +61,6 @@ Does not evolve.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -113,5 +112,5 @@ Does not evolve.
 - **Stats:** HP 45 → 55, SpA 65 → 85, Spe 75 → 90 (total 330 → 375)
 - **Abilities:** Vital Spirit or Hustle → Vital Spirit or Snow Warning
 - **Level-up moves:** rebuilt; added Powder Snow, Ice Shard, Icy Wind, Aerial Ace, Aurora Beam, Drill Peck, Hail, Aurora Veil, Blizzard, Brave Bird
-- **TMs and HMs:** added TM31 Brick Break, TM47 Steel Wing; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM31 Brick Break, TM47 Steel Wing; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Ice Punch, Icy Wind, Seed Bomb

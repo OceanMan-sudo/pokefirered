@@ -68,7 +68,7 @@
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -120,5 +120,5 @@
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Close Combat
-- **TMs and HMs:** added TM12 Taunt, TM43 Bulldoze, TM46 Thief; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM21 Poison Jab, TM43 Bulldoze, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch

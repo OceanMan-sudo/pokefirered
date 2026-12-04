@@ -59,7 +59,6 @@ Does not evolve.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -105,5 +104,5 @@ Does not evolve.
 
 - **Abilities:** Hyper Cutter → Hyper Cutter or Moxie
 - **Level-up moves:** rebuilt; added Fury Cutter, Vital Throw, X Scissor, Thrash, Close Combat; removed Revenge
-- **TMs and HMs:** added TM43 Bulldoze, TM48 X Scissor; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast

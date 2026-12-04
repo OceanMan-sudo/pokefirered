@@ -63,7 +63,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -103,4 +102,4 @@
 
 - **Abilities:** Run Away → Run Away or Adaptability
 - **Level-up moves:** rebuilt; added Swift, Refresh, Covet
-- **TMs and HMs:** added TM04 Calm Mind, TM05 Roar, TM33 Reflect; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM04 Calm Mind, TM05 Roar, TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract

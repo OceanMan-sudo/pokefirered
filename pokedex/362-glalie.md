@@ -62,7 +62,6 @@ Not found in the wild in FireRed. Evolve Snorunt.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
@@ -91,5 +90,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Icicle Crash
-- **TMs and HMs:** added TM15 Fae Voice, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

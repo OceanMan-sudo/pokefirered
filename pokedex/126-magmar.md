@@ -62,7 +62,7 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -105,5 +105,5 @@ See the first stage of its family.
 - **Stats:** Def 57 → 80, SpD 85 → 90 (total 495 → 523)
 - **Abilities:** Flame Body → Flame Body or Vital Spirit
 - **Level-up moves:** rebuilt; added Helping Hand, Fire Spin, Faint Attack, Sludge, Psycho Power
-- **TMs and HMs:** added TM05 Roar, TM12 Taunt, TM22 Solarbeam, TM36 Sludge Bomb, TM45 Will-O-Wisp, TM50 Overheat; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM05 Roar, TM12 Taunt, TM21 Poison Jab, TM22 Solarbeam, TM36 Sludge Bomb, TM45 Will-O-Wisp, TM50 Overheat; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Thunderpunch

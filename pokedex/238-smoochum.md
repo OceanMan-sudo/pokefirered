@@ -63,7 +63,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
@@ -107,5 +106,5 @@
 
 - **Abilities:** Oblivious → Oblivious or Cute Charm
 - **Level-up moves:** rebuilt; added Helping Hand, Lovely Kiss, Doubleslap, Ice Punch, Psybeam, Drain Punch, Body Slam, Encore; removed Blizzard, Confusion, Sing, Sweet Kiss
-- **TMs and HMs:** removed TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
 - **Tutor moves:** added Ice Punch, Icy Wind

@@ -58,7 +58,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -106,5 +105,5 @@
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Mud-Slap, Aqua Jet, Slash; removed Sand-Attack
-- **TMs and HMs:** added TM33 Reflect; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

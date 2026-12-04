@@ -63,7 +63,6 @@ Does not evolve.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -112,5 +111,5 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Sand-Attack, Fake Out, Rock Tomb, Curse, Counter, Seed Bomb, Selfdestruct
-- **TMs and HMs:** added TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Ice Punch, Thunderpunch

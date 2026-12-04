@@ -64,7 +64,7 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
@@ -107,5 +107,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Psycho Power
-- **TMs and HMs:** added TM12 Taunt, TM40 Aerial Ace, TM46 Thief; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM21 Poison Jab, TM40 Aerial Ace, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch

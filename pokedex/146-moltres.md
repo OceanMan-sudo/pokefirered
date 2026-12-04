@@ -56,7 +56,6 @@ Does not evolve.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -89,4 +88,4 @@ None.
 
 - **Abilities:** Pressure → Flame Body
 - **Level-up moves:** rebuilt; added Will-O-Wisp, Ancientpower, Sunny Day, Roost, Solarbeam
-- **TMs and HMs:** added TM22 Solarbeam, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power
+- **TMs and HMs:** added TM22 Solarbeam, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power

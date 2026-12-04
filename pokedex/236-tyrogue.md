@@ -53,7 +53,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
@@ -96,4 +95,4 @@
 
 - **Abilities:** Guts → Guts or Vital Spirit
 - **Level-up moves:** rebuilt; added Fake Out, Helping Hand, Foresight, Double Kick, Karate Chop
-- **TMs and HMs:** added TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract

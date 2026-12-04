@@ -60,7 +60,6 @@ Not found in the wild in FireRed.
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -104,5 +103,5 @@ None.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Sky Attack; removed Future Sight
-- **TMs and HMs:** added HM05 Flash, TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM48 Skill Swap
+- **TMs and HMs:** added HM05 Flash, TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM48 Skill Swap
 - **Tutor moves:** added Icy Wind

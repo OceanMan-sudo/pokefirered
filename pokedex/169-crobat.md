@@ -57,7 +57,6 @@ Not found in the wild in FireRed. Evolve Golbat.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -86,4 +85,4 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Swift, Razor Wind
-- **TMs and HMs:** added TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch

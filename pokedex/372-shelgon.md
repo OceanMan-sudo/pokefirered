@@ -61,7 +61,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -93,5 +92,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Dragon Rage
-- **TMs and HMs:** removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Shadow Claw

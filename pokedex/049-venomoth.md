@@ -66,7 +66,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -96,4 +95,4 @@ See the first stage of its family.
 - **Type:** Bug / Poison → Bug / Psychic
 - **Abilities:** Shield Dust → Shield Dust or Tinted Lens
 - **Level-up moves:** rebuilt; added Razor Wind, Poison Fang, Signal Beam, Sludge Bomb, Quiver Dance
-- **TMs and HMs:** added TM04 Calm Mind, TM16 Light Screen, TM33 Reflect; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** added TM04 Calm Mind, TM16 Light Screen, TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap

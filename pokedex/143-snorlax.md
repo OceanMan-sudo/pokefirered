@@ -63,7 +63,6 @@ Does not evolve.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -126,5 +125,5 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Lick, Crunch, Giga Impact
-- **TMs and HMs:** added HM06 Rock Smash, TM28 Dig, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM06 Rock Smash, TM28 Dig, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Seed Bomb, Thunderpunch

@@ -59,7 +59,6 @@
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
@@ -107,5 +106,5 @@
 
 ## Changed from FireRed
 
-- **TMs and HMs:** added TM46 Thief, TM48 X Scissor; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM46 Thief, TM48 X Scissor; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

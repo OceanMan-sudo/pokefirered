@@ -52,7 +52,6 @@ Not found in the wild in FireRed.
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -106,5 +105,5 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Abilities:** Blaze → Blaze
-- **TMs and HMs:** added TM45 Will-O-Wisp; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Shadow Claw

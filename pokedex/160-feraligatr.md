@@ -65,7 +65,6 @@ Not found in the wild in FireRed. Evolve Croconaw.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -112,5 +111,5 @@ See the first stage of its family.
 
 - **Abilities:** Torrent → Torrent or Intimidate
 - **Level-up moves:** rebuilt; added Outrage, Flail, Aqua Jet, Crunch, Ice Punch, Waterfall, Superpower, Dragon Dance
-- **TMs and HMs:** added TM39 Rock Tomb, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM39 Rock Tomb, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Shadow Claw

@@ -60,7 +60,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -106,5 +105,5 @@
 
 - **Abilities:** Pickup → Pickup or Cute Charm
 - **Level-up moves:** rebuilt; added Slam, Bulldoze, Charm
-- **TMs and HMs:** added TM18 Rain Dance, TM28 Dig, TM43 Bulldoze, TM46 Thief; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM18 Rain Dance, TM28 Dig, TM43 Bulldoze, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

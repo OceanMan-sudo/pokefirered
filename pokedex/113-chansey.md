@@ -69,7 +69,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
@@ -134,5 +133,5 @@
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Aromatherapy, Seismic Toss, Wish
-- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Thunderpunch

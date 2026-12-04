@@ -62,7 +62,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -110,5 +109,5 @@
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Bullet Seed, Egg Bomb, Extrasensory
-- **TMs and HMs:** removed TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
 - **Tutor moves:** added Seed Bomb

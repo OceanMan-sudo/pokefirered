@@ -61,7 +61,6 @@ Not found in the wild in FireRed. Evolve Duskull.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -106,5 +105,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt
-- **TMs and HMs:** added TM31 Brick Break, TM43 Bulldoze, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** added TM31 Brick Break, TM43 Bulldoze, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch

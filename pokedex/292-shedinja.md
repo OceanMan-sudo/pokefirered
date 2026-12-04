@@ -54,7 +54,6 @@ Not found in the wild in FireRed. Evolve Nincada.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -87,5 +86,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Shadow Claw, X Scissor
-- **TMs and HMs:** added TM45 Will-O-Wisp, TM48 X Scissor; removed TM15 Hyper Beam, TM43 Secret Power
+- **TMs and HMs:** added TM45 Will-O-Wisp, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Shadow Claw

@@ -58,7 +58,7 @@
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -115,5 +115,5 @@
 
 ## Changed from FireRed
 
-- **TMs and HMs:** added TM39 Rock Tomb, TM46 Thief, TM48 X Scissor; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM39 Rock Tomb, TM46 Thief, TM48 X Scissor; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Seed Bomb, Shadow Claw, Thunderpunch

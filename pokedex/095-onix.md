@@ -64,7 +64,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -105,4 +104,4 @@
 
 - **Stats:** Atk 45 → 70 (total 385 → 410)
 - **Level-up moves:** rebuilt; added Mud Sport, Curse, Rock Tomb, Bide
-- **TMs and HMs:** added TM43 Bulldoze; removed TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract

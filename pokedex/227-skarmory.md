@@ -61,7 +61,6 @@ Does not evolve.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
 | TM37 | Sandstorm | Rock | Status | — | — |
@@ -107,5 +106,5 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Roost, Metal Claw, Night Slash, Drill Peck, Brave Bird
-- **TMs and HMs:** added HM05 Flash, TM39 Rock Tomb, TM48 X Scissor, TM49 Dark Pulse; removed TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM05 Flash, TM39 Rock Tomb, TM48 X Scissor, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

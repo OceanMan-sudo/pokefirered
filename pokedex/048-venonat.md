@@ -59,7 +59,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -96,4 +95,4 @@
 
 - **Abilities:** Compoundeyes → Compoundeyes or Tinted Lens
 - **Level-up moves:** rebuilt; added Poison Fang, Signal Beam
-- **TMs and HMs:** added TM33 Reflect; removed TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** added TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap

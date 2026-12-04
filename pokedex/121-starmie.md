@@ -63,7 +63,6 @@ Not found in the wild in FireRed. Evolve Staryu.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -97,5 +96,5 @@ See the first stage of its family.
 
 - **Abilities:** Illuminate or Natural Cure → Rain Dish or Natural Cure
 - **Level-up moves:** rebuilt; added Tackle, Signal Beam, Harden, Camouflage, Bubblebeam, Psybeam, Minimize, Light Screen, Cosmic Power, Hydro Pump
-- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM43 Secret Power, TM48 Skill Swap
+- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM48 Skill Swap
 - **Tutor moves:** added Icy Wind

@@ -54,7 +54,6 @@
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -101,5 +100,5 @@
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Astonish, Sandstorm
-- **TMs and HMs:** added TM37 Sandstorm, TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM37 Sandstorm, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Shadow Claw

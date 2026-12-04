@@ -67,7 +67,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
@@ -100,4 +99,4 @@ See the first stage of its family.
 - **Type:** Normal / Flying → Ghost / Flying
 - **Abilities:** Insomnia or Keen Eye → Insomnia or Compoundeyes
 - **Level-up moves:** rebuilt; added Razor Wind, Shadow Sneak, Uproar, Night Shade, Air Cutter, Ominous Wind, Extrasensory, Roost, Shadow Ball, Sky Attack
-- **TMs and HMs:** added TM04 Calm Mind; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM04 Calm Mind; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

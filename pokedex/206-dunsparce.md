@@ -64,7 +64,7 @@ Does not evolve.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
@@ -121,4 +121,4 @@ Does not evolve.
 
 - **Stats:** HP 100 → 110, Atk 70 → 80, Def 70 → 80 (total 415 → 445)
 - **Level-up moves:** rebuilt; added Headbutt, Ancientpower, Dig, Body Slam, Double-Edge; removed Take Down
-- **TMs and HMs:** added TM20 Thunder Wave, TM37 Sandstorm, TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM20 Thunder Wave, TM21 Poison Jab, TM37 Sandstorm, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract

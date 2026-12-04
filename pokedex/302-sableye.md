@@ -63,7 +63,7 @@ Not found in the wild in FireRed.
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -122,5 +122,5 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Shadow Claw
-- **TMs and HMs:** added TM08 Bulk Up, TM16 Light Screen, TM19 Giga Drain, TM20 Thunder Wave, TM33 Reflect, TM41 Dazzle Gleam, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM08 Bulk Up, TM16 Light Screen, TM19 Giga Drain, TM20 Thunder Wave, TM21 Poison Jab, TM33 Reflect, TM41 Dazzle Gleam, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Shadow Claw, Thunderpunch

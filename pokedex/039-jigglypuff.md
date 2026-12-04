@@ -67,7 +67,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -117,5 +116,5 @@ See the first stage of its family.
 
 - **Type:** Normal → Normal / Fairy
 - **Level-up moves:** rebuilt; added Drain Kiss, Moonblast
-- **TMs and HMs:** added TM04 Calm Mind, TM12 Taunt, TM15 Fae Voice, TM20 Thunder Wave, TM37 Sandstorm, TM41 Dazzle Gleam, TM46 Thief, TM49 Dark Pulse; removed TM20 Safeguard, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM04 Calm Mind, TM12 Taunt, TM15 Fae Voice, TM20 Thunder Wave, TM37 Sandstorm, TM41 Dazzle Gleam, TM46 Thief, TM49 Dark Pulse; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch

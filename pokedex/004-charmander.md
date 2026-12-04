@@ -55,7 +55,6 @@ Not found in the wild in FireRed.
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -119,5 +118,5 @@ Not found in the wild in FireRed.
 
 - **Abilities:** Blaze → Blaze or Solar Power
 - **Level-up moves:** rebuilt; added Dragonbreath, Fire Blast; removed Scary Face
-- **TMs and HMs:** added TM05 Roar, TM33 Reflect, TM39 Rock Tomb, TM45 Will-O-Wisp; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM05 Roar, TM33 Reflect, TM39 Rock Tomb, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch

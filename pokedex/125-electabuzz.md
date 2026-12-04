@@ -61,7 +61,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -105,5 +104,5 @@ See the first stage of its family.
 - **Stats:** Def 57 → 80, SpD 85 → 90 (total 490 → 518)
 - **Abilities:** Static → Static or Vital Spirit
 - **Level-up moves:** rebuilt; added Helping Hand, Thundershock, Low Kick, Thunder Wave, Psycho Power, Cross Chop
-- **TMs and HMs:** added TM08 Bulk Up, TM12 Taunt, TM20 Thunder Wave, TM33 Reflect; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM08 Bulk Up, TM12 Taunt, TM20 Thunder Wave, TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch

@@ -70,7 +70,7 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -105,5 +105,5 @@ See the first stage of its family.
 
 - **Abilities:** Sturdy → Sturdy or Sand Veil
 - **Level-up moves:** rebuilt; added Poison Jab, Knock Off, Spikes, Tackle, Take Down, Slam, Bulldoze, Charm, Magnitude, Endure, Scary Face, Faint Attack, Double-Edge, Giga Impact, Fissure; removed Fury Attack, Horn Attack
-- **TMs and HMs:** added TM18 Rain Dance, TM28 Dig, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

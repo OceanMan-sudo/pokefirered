@@ -91,7 +91,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM18 | RAIN DANCE | Route 15 (item ball) |
 | TM19 | GIGA DRAIN | Celadon City Gym (given or found (script)) |
 | TM20 | THUNDER WAVE | **nowhere yet** |
-| TM21 | FRUSTRATION | Rocket Hideout B3F (item ball) |
+| TM21 | POISON JAB | Rocket Hideout B3F (item ball) |
 | TM22 | SOLARBEAM | Pokemon Mansion B1F (item ball) |
 | TM23 | IRON TAIL | **nowhere yet** |
 | TM24 | THUNDERBOLT | **nowhere yet** |
@@ -101,7 +101,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | TM28 | DIG | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
 | TM30 | SHADOW BALL | **nowhere yet** |
-| TM31 | BRICK BREAK | Celadon City Department Store 2F (shop); SSAnne 1F Room 2 (item ball) |
+| TM31 | BRICK BREAK | Celadon City Department Store 2F (shop) |
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | **nowhere yet** |
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) |

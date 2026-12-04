@@ -63,7 +63,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -106,4 +105,4 @@
 
 - **Abilities:** Swarm → Swarm or Technician
 - **Level-up moves:** rebuilt; added X Scissor, Razor Wind, Night Slash
-- **TMs and HMs:** added TM04 Calm Mind, TM16 Light Screen, TM31 Brick Break, TM48 X Scissor; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM04 Calm Mind, TM16 Light Screen, TM31 Brick Break, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

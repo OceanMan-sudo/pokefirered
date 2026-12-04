@@ -62,7 +62,7 @@
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -116,5 +116,5 @@
 
 - **Abilities:** Lightningrod or Rock Head → Reckless or Rock Head
 - **Level-up moves:** rebuilt; added Bulldoze, Curse, Double-Edge
-- **TMs and HMs:** added TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

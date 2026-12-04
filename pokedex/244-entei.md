@@ -55,7 +55,6 @@ Does not evolve.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -93,4 +92,4 @@ None.
 
 - **Abilities:** Pressure → Flash Fire
 - **Level-up moves:** rebuilt; added Eruption, Extrasensory, Sunny Day, Sacred Fire; removed Fire Spin, Swagger
-- **TMs and HMs:** added TM30 Shadow Ball, TM43 Bulldoze, TM45 Will-O-Wisp, TM50 Overheat; removed TM15 Hyper Beam, TM43 Secret Power
+- **TMs and HMs:** added TM30 Shadow Ball, TM43 Bulldoze, TM45 Will-O-Wisp, TM50 Overheat; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power

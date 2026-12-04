@@ -63,7 +63,6 @@ Not found in the wild in FireRed. Evolve Natu.
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -97,4 +96,4 @@ See the first stage of its family.
 
 - **Abilities:** Synchronize or Early Bird → Synchronize or Trace
 - **Level-up moves:** rebuilt; added Nasty Plot, Confusion, Ominous Wind, Detect, Psybeam, Razor Wind, Roost, Featherdance, Magic Coat, Psycho Power
-- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap

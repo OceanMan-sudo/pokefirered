@@ -66,7 +66,6 @@ Does not evolve.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -118,5 +117,5 @@ Does not evolve.
 
 - **Stats:** HP 55 → 65, Def 85 → 95, SpD 85 → 95 (total 380 → 410)
 - **Level-up moves:** rebuilt; added Iron Defense, Power Gem, Endure, Earth Power, Flail, Reversal
-- **TMs and HMs:** added TM43 Bulldoze; removed TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

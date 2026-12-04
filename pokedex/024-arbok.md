@@ -59,7 +59,7 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -94,5 +94,5 @@ See the first stage of its family.
 - **Stats:** Atk 85 → 95 (total 438 → 448)
 - **Type:** Poison → Poison / Dark
 - **Level-up moves:** rebuilt; added Egg Bomb, Poison Fang, Slam, Crunch, Poison Jab; removed Acid
-- **TMs and HMs:** added TM39 Rock Tomb, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM21 Poison Jab, TM39 Rock Tomb, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Seed Bomb

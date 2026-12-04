@@ -61,7 +61,7 @@ Not found in the wild in FireRed.
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
@@ -127,5 +127,5 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Close Combat
-- **TMs and HMs:** added HM03 Surf, TM20 Thunder Wave, TM39 Rock Tomb, TM48 X Scissor; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM03 Surf, TM20 Thunder Wave, TM21 Poison Jab, TM39 Rock Tomb, TM48 X Scissor; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Seed Bomb, Shadow Claw, Thunderpunch

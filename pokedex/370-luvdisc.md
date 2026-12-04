@@ -54,7 +54,6 @@ Not found in the wild in FireRed.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
 | TM42 | Facade | Normal | Physical | 70 | 100 |
@@ -85,5 +84,5 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Water Pulse
-- **TMs and HMs:** removed TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

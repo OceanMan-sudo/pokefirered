@@ -75,7 +75,7 @@ Does not evolve.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -130,5 +130,5 @@ Does not evolve.
 - **Stats:** HP 55 → 65, Atk 95 → 105 (total 430 → 450)
 - **Abilities:** Inner Focus or Keen Eye → Inner Focus or Snow Cloak
 - **Level-up moves:** rebuilt; added Dark Pulse, Nasty Plot, Ice Shard, Snatch, Fake Out, Night Slash, Meteor Mash, Icicle Crash, Swords Dance; removed Metal Claw
-- **TMs and HMs:** added TM03 Water Pulse, TM33 Reflect, TM48 X Scissor, TM49 Dark Pulse; removed TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM03 Water Pulse, TM21 Poison Jab, TM33 Reflect, TM48 X Scissor, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Ice Punch, Icy Wind, Shadow Claw

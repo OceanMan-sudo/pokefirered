@@ -62,7 +62,7 @@ Does not evolve.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
@@ -106,5 +106,5 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Sludge Bomb
-- **TMs and HMs:** added TM15 Fae Voice, TM18 Rain Dance, TM41 Dazzle Gleam; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM18 Rain Dance, TM21 Poison Jab, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

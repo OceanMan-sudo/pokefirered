@@ -66,7 +66,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -125,5 +124,5 @@
 
 - **Type:** Water → Water / Fairy
 - **Level-up moves:** rebuilt; added Bubble, Water Sport, Helping Hand, Play Rough, Superpower, Waterfall
-- **TMs and HMs:** added TM15 Fae Voice, TM16 Light Screen, TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM16 Light Screen, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Ice Punch, Icy Wind

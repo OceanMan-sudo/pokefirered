@@ -59,7 +59,6 @@ Not found in the wild in FireRed. Evolve Squirtle.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -98,5 +97,5 @@ See the first stage of its family.
 
 - **Abilities:** Torrent → Torrent or Rain Dish
 - **Level-up moves:** rebuilt; added Yawn, Body Slam
-- **TMs and HMs:** added TM33 Reflect, TM39 Rock Tomb; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM33 Reflect, TM39 Rock Tomb; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Ice Punch, Icy Wind

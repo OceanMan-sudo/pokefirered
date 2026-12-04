@@ -62,7 +62,7 @@
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -101,5 +101,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt
-- **TMs and HMs:** added TM20 Thunder Wave, TM26 Earthquake, TM31 Brick Break, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM20 Thunder Wave, TM21 Poison Jab, TM26 Earthquake, TM31 Brick Break, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Ice Punch, Seed Bomb, Thunderpunch

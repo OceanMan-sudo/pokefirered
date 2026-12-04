@@ -66,7 +66,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -105,5 +104,5 @@ See the first stage of its family.
 - **Stats:** HP 60 → 70, Atk 95 → 105 (total 405 → 425)
 - **Type:** Bug / Grass → Bug / Ghost
 - **Level-up moves:** rebuilt; added Grudge, Absorb, Shadow Claw, Nightmare, Destiny Bond
-- **TMs and HMs:** added TM16 Light Screen, TM30 Shadow Ball, TM31 Brick Break, TM33 Reflect, TM48 X Scissor; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM16 Light Screen, TM30 Shadow Ball, TM31 Brick Break, TM33 Reflect, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

@@ -60,7 +60,6 @@ Does not evolve.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -95,5 +94,5 @@ None.
 
 - **Abilities:** Pressure → Water Absorb
 - **Level-up moves:** rebuilt; added Extrasensory, Blizzard, Surf
-- **TMs and HMs:** added TM30 Shadow Ball, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power
+- **TMs and HMs:** added TM30 Shadow Ball, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Icy Wind

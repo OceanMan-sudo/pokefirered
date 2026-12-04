@@ -70,7 +70,6 @@
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -101,5 +100,5 @@ See the first stage of its family.
 - **Stats:** SpA 70 → 80 (total 475 → 485)
 - **Abilities:** Thick Fat → Thick Fat or Ice Body
 - **Level-up moves:** rebuilt; added Perish Song, Water Sport, Encore, Ice Shard, Bubblebeam, Sleep Talk, Fake Out, Aqua Jet, Sing, Hail
-- **TMs and HMs:** added HM04 Strength, TM23 Iron Tail; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM04 Strength, TM23 Iron Tail; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

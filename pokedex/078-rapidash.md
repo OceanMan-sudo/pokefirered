@@ -61,7 +61,7 @@
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -93,4 +93,4 @@ See the first stage of its family.
 - **Stats:** Spe 105 → 115 (total 500 → 510)
 - **Abilities:** Run Away or Flash Fire → Speed Boost or Flash Fire
 - **Level-up moves:** rebuilt; added Megahorn, Poison Jab, Flame Wheel, Horn Attack, Flare Blitz, Hi Jump Kick, Horn Drill; removed Fury Attack
-- **TMs and HMs:** added TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

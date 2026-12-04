@@ -62,7 +62,6 @@
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -122,5 +121,5 @@
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt
-- **TMs and HMs:** added TM39 Rock Tomb, TM43 Bulldoze; removed TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM39 Rock Tomb, TM43 Bulldoze; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Ice Punch, Seed Bomb, Shadow Claw, Thunderpunch

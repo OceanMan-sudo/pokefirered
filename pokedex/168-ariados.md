@@ -66,7 +66,7 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -97,4 +97,4 @@ See the first stage of its family.
 - **Stats:** SpD 60 → 70 (total 390 → 400)
 - **Abilities:** Swarm or Insomnia → Swarm or Super Luck
 - **Level-up moves:** rebuilt; added Twineedle, Slash, Swords Dance, Pin Missile, Night Slash, Poison Jab, X Scissor, Toxic, Pursuit, Pain Split, Megahorn
-- **TMs and HMs:** added TM48 X Scissor; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

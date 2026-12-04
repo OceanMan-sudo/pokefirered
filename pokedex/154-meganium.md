@@ -62,7 +62,6 @@ Not found in the wild in FireRed. Evolve Bayleef.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
@@ -97,5 +96,5 @@ See the first stage of its family.
 
 - **Abilities:** Overgrow → Overgrow or Marvel Scale
 - **Level-up moves:** rebuilt; added Sweet Scent, Aromatherapy, Magical Leaf, Petal Dance, Giga Drain, Leaf Storm
-- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

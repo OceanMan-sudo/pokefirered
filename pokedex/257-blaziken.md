@@ -62,7 +62,7 @@ Not found in the wild in FireRed. Evolve Combusken.
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -110,5 +110,5 @@ See the first stage of its family.
 
 - **Abilities:** Blaze → Blaze or Speed Boost
 - **Level-up moves:** rebuilt; added Flame Wheel, Flare Blitz
-- **TMs and HMs:** added TM22 Solarbeam, TM43 Bulldoze, TM45 Will-O-Wisp, TM46 Thief; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM22 Solarbeam, TM43 Bulldoze, TM45 Will-O-Wisp, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch

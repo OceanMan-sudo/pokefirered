@@ -68,7 +68,6 @@ Not found in the wild in FireRed. Evolve Togepi.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -114,4 +113,4 @@ See the first stage of its family.
 - **Stats:** Def 85 → 95, SpD 105 → 115, Spe 40 → 80 (total 405 → 465)
 - **Type:** Normal / Flying → Fairy / Flying
 - **Level-up moves:** rebuilt; added Rapid Spin, Air Cutter, Fairy Wind, Drain Kiss, Aromatherapy, Moonblast
-- **TMs and HMs:** added TM04 Calm Mind, TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM04 Calm Mind, TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract

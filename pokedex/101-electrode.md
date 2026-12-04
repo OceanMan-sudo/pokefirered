@@ -64,7 +64,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -93,4 +92,4 @@ See the first stage of its family.
 
 - **Stats:** Spe 140 → 150 (total 480 → 490)
 - **Level-up moves:** rebuilt; added Shock Wave, Thunderbolt, Thunder
-- **TMs and HMs:** added TM20 Thunder Wave, TM33 Reflect; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power
+- **TMs and HMs:** added TM20 Thunder Wave, TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power

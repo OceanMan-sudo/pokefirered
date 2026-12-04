@@ -64,7 +64,6 @@ Does not evolve.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -117,5 +116,5 @@ Does not evolve.
 
 - **Abilities:** Swarm or Guts → Moxie or Guts
 - **Level-up moves:** rebuilt; added Arm Thrust, Aerial Ace, Pin Missile, Bullet Seed, Close Combat, Rock Blast
-- **TMs and HMs:** added TM04 Calm Mind, TM09 Bullet Seed, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM04 Calm Mind, TM09 Bullet Seed, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Shadow Claw

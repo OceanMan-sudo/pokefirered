@@ -63,7 +63,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -100,4 +99,4 @@ See the first stage of its family.
 - **Stats:** HP 50 → 60, SpA 80 → 90 (total 410 → 430)
 - **Abilities:** Magma Armor or Flame Body → Magma Armor
 - **Level-up moves:** rebuilt; added Recover, Scorch Sand, Ancientpower, Power Gem, Earth Power, Overheat; removed Rock Slide
-- **TMs and HMs:** added TM22 Solarbeam, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM22 Solarbeam, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

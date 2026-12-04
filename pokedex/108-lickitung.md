@@ -64,7 +64,6 @@ Does not evolve.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
@@ -130,5 +129,5 @@ Does not evolve.
 - **Stats:** HP 90 → 100, Atk 55 → 75, Def 75 → 85 (total 385 → 425)
 - **Abilities:** Own Tempo or Oblivious → Own Tempo or Thick Fat
 - **Level-up moves:** rebuilt; added Yawn, Body Slam, Amnesia, Flail, Hyper Voice
-- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch

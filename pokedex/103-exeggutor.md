@@ -62,7 +62,6 @@ Not found in the wild in FireRed. Evolve Exeggcute.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -96,5 +95,5 @@ See the first stage of its family.
 
 - **Stats:** SpD 65 → 75 (total 520 → 530)
 - **Level-up moves:** rebuilt; added Uproar, Reflect, Leech Seed, Bullet Seed, Stun Spore, Poisonpowder, Sleep Powder, Giga Drain, Extrasensory, Solarbeam, Leaf Storm
-- **TMs and HMs:** added TM04 Calm Mind, TM26 Earthquake, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** added TM04 Calm Mind, TM26 Earthquake, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
 - **Tutor moves:** added Seed Bomb

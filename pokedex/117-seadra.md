@@ -80,7 +80,6 @@
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
 | TM42 | Facade | Normal | Physical | 70 | 100 |
@@ -106,5 +105,5 @@ See the first stage of its family.
 
 - **Abilities:** Poison Point → Poison Point or Sniper
 - **Level-up moves:** rebuilt; added Focus Energy, Bubblebeam, Dragonbreath
-- **TMs and HMs:** removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

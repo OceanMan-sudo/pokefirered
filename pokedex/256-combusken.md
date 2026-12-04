@@ -58,7 +58,7 @@ Not found in the wild in FireRed. Evolve Torchic.
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
@@ -103,5 +103,5 @@ See the first stage of its family.
 
 - **Abilities:** Blaze → Blaze
 - **Level-up moves:** rebuilt; added Flame Wheel
-- **TMs and HMs:** added TM45 Will-O-Wisp, TM46 Thief; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM45 Will-O-Wisp, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch

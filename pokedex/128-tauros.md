@@ -63,7 +63,6 @@ Does not evolve.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
@@ -107,5 +106,5 @@ Does not evolve.
 
 - **Abilities:** Intimidate → Intimidate or Sheer Force
 - **Level-up moves:** rebuilt; added Volt Tackle, Outrage, Psycho Power, Giga Impact
-- **TMs and HMs:** added TM28 Dig, TM30 Shadow Ball, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM28 Dig, TM30 Shadow Ball, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

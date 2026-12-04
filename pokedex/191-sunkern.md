@@ -59,7 +59,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -99,5 +98,5 @@
 
 - **Abilities:** Chlorophyll → Chlorophyll or Solar Power
 - **Level-up moves:** rebuilt; added Grasswhistle, Razor Leaf, Seed Bomb, Solarbeam, Double-Edge
-- **TMs and HMs:** added TM18 Rain Dance; removed TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM18 Rain Dance; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

@@ -1,6 +1,9 @@
 SSAnne_B1F_Room4_Text_LeonardIntro::
-    .string "You know what they say about\n"
-    .string "sailors and battling!$"
+    .string "I used to battle passengers all\n"
+    .string "the time, but the captain said to\l"
+    .string "cut it out and that people were\l"
+    .string "sick and tired of fighting\l"
+    .string "TENTACOOL over and over.$"
 
 SSAnne_B1F_Room4_Text_LeonardDefeat::
     .string "Right!\n"
@@ -11,8 +14,10 @@ SSAnne_B1F_Room4_Text_LeonardPostBattle::
     .string "Want to be a sailor, mate?$"
 
 SSAnne_B1F_Room4_Text_DuncanIntro::
-    .string "Come on, then!\n"
-    .string "My sailor's pride is at stake!$"
+    .string "The HM CUT can be used to CUT\n"
+    .string "down trees!\p"
+    .string "There you go. That's what you're\n"
+    .string "getting out of me.$"
 
 SSAnne_B1F_Room4_Text_DuncanDefeat::
     .string "Your spirit sank me!$"

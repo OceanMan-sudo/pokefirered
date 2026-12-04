@@ -57,7 +57,7 @@ Not found in the wild in FireRed. Evolve Kakuna.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
@@ -91,4 +91,4 @@ See the first stage of its family.
 - **Stats:** Atk 80 → 90 (total 385 → 395)
 - **Abilities:** Swarm → Swarm or Adaptability
 - **Level-up moves:** rebuilt; added Poison Sting, String Shot, Harden, Leech Life, Faint Attack, Poison Jab, Swords Dance; removed Agility, Rage
-- **TMs and HMs:** added HM05 Flash, TM33 Reflect, TM48 X Scissor; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM05 Flash, TM21 Poison Jab, TM33 Reflect, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

@@ -57,7 +57,6 @@ Does not evolve.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -114,5 +113,5 @@ Does not evolve.
 
 ## Changed from FireRed
 
-- **TMs and HMs:** removed TM20 Safeguard, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch

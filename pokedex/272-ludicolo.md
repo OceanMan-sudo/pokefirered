@@ -65,7 +65,6 @@ Not found in the wild in FireRed. Evolve Lombre.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
@@ -108,5 +107,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Water Gun, Fake Out, Bubblebeam, Fury Swipes, Mega Drain, Water Sport, Thief, Giga Drain, Uproar, Energy Ball, Hydro Pump
-- **TMs and HMs:** added TM15 Fae Voice; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Seed Bomb, Thunderpunch

@@ -71,7 +71,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -113,5 +112,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Psycho Power, Water Gun, Bubblebeam, Hypnosis, Aqua Jet, Psybeam, Psychic; removed Fury Swipes
-- **TMs and HMs:** added TM12 Taunt, TM16 Light Screen, TM29 Psychic, TM46 Thief; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM16 Light Screen, TM29 Psychic, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Shadow Claw

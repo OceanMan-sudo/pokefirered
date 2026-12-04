@@ -62,7 +62,6 @@ Does not evolve.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -102,4 +101,4 @@ Does not evolve.
 
 - **Stats:** Def 45 → 65, SpA 75 → 100 (total 390 → 435)
 - **Level-up moves:** rebuilt; added Silver Wind, Pursuit, Signal Beam, Razor Wind, Ominous Wind, Boomburst, Bug Buzz
-- **TMs and HMs:** removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract

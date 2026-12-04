@@ -61,7 +61,6 @@ Not found in the wild in FireRed. Evolve Bulbasaur.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -93,5 +92,5 @@ See the first stage of its family.
 
 - **Abilities:** Overgrow → Overgrow or Chlorophyll
 - **Level-up moves:** rebuilt; added Magical Leaf, Sludge, Giga Drain, Sunny Day, Sludge Bomb
-- **TMs and HMs:** added TM05 Roar, TM16 Light Screen, TM33 Reflect; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM05 Roar, TM16 Light Screen, TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

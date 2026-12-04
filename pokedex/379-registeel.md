@@ -54,7 +54,6 @@ Not found in the wild in FireRed.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
@@ -98,5 +97,5 @@ None.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Iron Head
-- **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power
+- **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Focus Blast, Ice Punch, Shadow Claw, Thunderpunch

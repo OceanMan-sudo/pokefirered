@@ -57,7 +57,7 @@
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -111,5 +111,5 @@
 
 - **Abilities:** Sand Veil → Sand Veil or Sand Rush
 - **Level-up moves:** rebuilt; added Rollout, Fury Cutter, Rapid Spin, Dig, Agility; removed Fury Swipes
-- **TMs and HMs:** added TM43 Bulldoze, TM48 X Scissor; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM43 Bulldoze, TM48 X Scissor; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Shadow Claw

@@ -69,7 +69,7 @@ Does not evolve.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -111,5 +111,5 @@ Does not evolve.
 
 - **Stats:** Atk 95 → 105, Def 75 → 85 (total 430 → 450)
 - **Level-up moves:** rebuilt; added Poison Jab, Waterfall
-- **TMs and HMs:** added TM12 Taunt, TM20 Thunder Wave; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM20 Thunder Wave, TM21 Poison Jab; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

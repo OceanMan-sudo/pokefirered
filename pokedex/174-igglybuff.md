@@ -51,7 +51,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -99,5 +98,5 @@
 ## Changed from FireRed
 
 - **Type:** Normal → Normal / Fairy
-- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

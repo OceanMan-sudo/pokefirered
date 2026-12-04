@@ -68,7 +68,6 @@
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -113,4 +112,4 @@
 
 - **Abilities:** Magma Armor or Flame Body → Magma Armor
 - **Level-up moves:** rebuilt; added Recover, Ancientpower, Power Gem, Earth Power; removed Rock Slide
-- **TMs and HMs:** added TM26 Earthquake, TM37 Sandstorm, TM39 Rock Tomb, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM26 Earthquake, TM37 Sandstorm, TM39 Rock Tomb, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract

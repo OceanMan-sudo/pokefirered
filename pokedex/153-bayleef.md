@@ -57,7 +57,6 @@ Not found in the wild in FireRed. Evolve Chikorita.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -90,5 +89,5 @@ See the first stage of its family.
 
 - **Abilities:** Overgrow → Overgrow or Marvel Scale
 - **Level-up moves:** rebuilt; added Sweet Scent, Aromatherapy, Magical Leaf
-- **TMs and HMs:** removed TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

@@ -61,7 +61,6 @@ Not found in the wild in FireRed. Evolve Baltoy.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -98,4 +97,4 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Scorch Sand, Earth Power
-- **TMs and HMs:** added TM04 Calm Mind, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM48 Skill Swap
+- **TMs and HMs:** added TM04 Calm Mind, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM48 Skill Swap

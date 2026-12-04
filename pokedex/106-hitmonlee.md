@@ -62,7 +62,7 @@ Not found in the wild in FireRed. Evolve Tyrogue.
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
@@ -99,5 +99,5 @@ See the first stage of its family.
 
 - **Abilities:** Limber → Limber or Reckless
 - **Level-up moves:** rebuilt; added Blaze Kick
-- **TMs and HMs:** added TM12 Taunt, TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM21 Poison Jab, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast

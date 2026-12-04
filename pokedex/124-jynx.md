@@ -67,7 +67,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
@@ -105,5 +104,5 @@ See the first stage of its family.
 
 - **Abilities:** Oblivious → Oblivious or Snow Warning
 - **Level-up moves:** rebuilt; added Psybeam, Drain Punch, Psychic, Encore
-- **TMs and HMs:** removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind

@@ -59,7 +59,6 @@ Not found in the wild in FireRed. Evolve Gloom.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -88,5 +87,5 @@ See the first stage of its family.
 
 - **Stats:** Def 85 → 95 (total 480 → 490)
 - **Level-up moves:** rebuilt; added Drain Punch, Leaf Storm, Acid, Poisonpowder, Sleep Powder, Mega Drain, Sunny Day, Moonlight, Giga Drain, Quiver Dance; removed Magical Leaf
-- **TMs and HMs:** added TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

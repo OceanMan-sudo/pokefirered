@@ -54,7 +54,7 @@
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM29 | Psychic | Psychic | Special | 90 | 100 |
@@ -107,5 +107,5 @@
 
 - **Abilities:** Flame Body → Flame Body or Vital Spirit
 - **Level-up moves:** rebuilt; added Helping Hand, Fire Spin, Faint Attack, Sludge; removed Fire Blast, Sunny Day
-- **TMs and HMs:** added TM45 Will-O-Wisp, TM50 Overheat; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM45 Will-O-Wisp, TM50 Overheat; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Thunderpunch

@@ -64,7 +64,6 @@
 | TM13 | Ice Beam | Ice | Special | 95 | 100 |
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -123,5 +122,5 @@
 
 - **Abilities:** Rock Head or Lightningrod → Rock Head or Battle Armor
 - **Level-up moves:** rebuilt; added Endeavor
-- **TMs and HMs:** added TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Icy Wind, Thunderpunch

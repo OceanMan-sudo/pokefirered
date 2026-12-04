@@ -64,7 +64,6 @@ Not found in the wild in FireRed. Evolve Sunkern.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -98,5 +97,5 @@ See the first stage of its family.
 - **Type:** Grass → Grass / Fire
 - **Abilities:** Chlorophyll → Chlorophyll or Solar Power
 - **Level-up moves:** rebuilt; added Earth Power, Ember, Grasswhistle, Mega Drain, Synthesis, Endeavor, Flamethrower, Giga Drain, Double-Edge, Will-O-Wisp, Fire Blast; removed Bullet Seed, Pound
-- **TMs and HMs:** added TM18 Rain Dance, TM35 Flamethrower, TM38 Fire Blast, TM41 Dazzle Gleam, TM50 Overheat; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM18 Rain Dance, TM35 Flamethrower, TM38 Fire Blast, TM41 Dazzle Gleam, TM50 Overheat; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

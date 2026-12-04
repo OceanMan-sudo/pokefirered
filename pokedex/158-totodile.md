@@ -61,7 +61,6 @@ Not found in the wild in FireRed.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -122,5 +121,5 @@ Not found in the wild in FireRed.
 
 - **Abilities:** Torrent → Torrent or Intimidate
 - **Level-up moves:** rebuilt; added Flail, Aqua Jet, Crunch, Ice Punch, Superpower
-- **TMs and HMs:** added TM02 Dragon Claw, TM39 Rock Tomb, TM46 Thief; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM02 Dragon Claw, TM39 Rock Tomb, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Ice Punch, Icy Wind, Shadow Claw

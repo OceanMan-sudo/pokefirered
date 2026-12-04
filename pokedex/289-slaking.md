@@ -64,7 +64,7 @@ Not found in the wild in FireRed. Evolve Vigoroth.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -116,5 +116,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Double-Edge, Giga Impact
-- **TMs and HMs:** added TM20 Thunder Wave, TM28 Dig, TM39 Rock Tomb, TM43 Bulldoze, TM46 Thief, TM48 X Scissor; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM20 Thunder Wave, TM21 Poison Jab, TM28 Dig, TM39 Rock Tomb, TM43 Bulldoze, TM46 Thief, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Seed Bomb, Shadow Claw, Thunderpunch

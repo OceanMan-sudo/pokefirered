@@ -64,7 +64,6 @@ Does not evolve.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
@@ -117,4 +116,4 @@ Does not evolve.
 - **Stats:** HP 73 → 83, Atk 95 → 105 (total 465 → 485)
 - **Abilities:** Intimidate → Intimidate or Sap Sipper
 - **Level-up moves:** rebuilt; added Disable, Extrasensory, Jump Kick, Psycho Power, Megahorn, Double-Edge
-- **TMs and HMs:** added TM20 Thunder Wave, TM28 Dig, TM43 Bulldoze; removed TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** added TM20 Thunder Wave, TM28 Dig, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap

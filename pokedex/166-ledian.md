@@ -66,7 +66,6 @@
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -104,5 +103,5 @@ See the first stage of its family.
 - **Stats:** Atk 35 → 80, SpA 55 → 30, SpD 110 → 100, Spe 85 → 80 (total 390 → 395)
 - **Abilities:** Swarm or Early Bird → Iron Fist
 - **Level-up moves:** rebuilt; added Fire Punch, Ice Punch, Thunderpunch, Mach Punch, Mega Punch, Drain Punch, Meteor Mash, Silver Wind, Dynamicpunch, Focus Punch
-- **TMs and HMs:** added HM04 Strength, HM06 Rock Smash, TM48 X Scissor; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM04 Strength, HM06 Rock Smash, TM48 X Scissor; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Ice Punch, Thunderpunch

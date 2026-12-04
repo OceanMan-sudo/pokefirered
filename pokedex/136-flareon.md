@@ -63,7 +63,6 @@ Not found in the wild in FireRed. Evolve Eevee.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -96,4 +95,4 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Flame Wheel, Crunch, Wish, Flare Blitz; removed Leer
-- **TMs and HMs:** added HM04 Strength, HM06 Rock Smash, TM04 Calm Mind, TM22 Solarbeam, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added HM04 Strength, HM06 Rock Smash, TM04 Calm Mind, TM22 Solarbeam, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

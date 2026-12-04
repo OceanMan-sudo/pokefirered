@@ -69,7 +69,7 @@ Not found in the wild in FireRed. Evolve Poliwhirl.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -113,5 +113,5 @@ See the first stage of its family.
 - **Stats:** Atk 85 → 95 (total 500 → 510)
 - **Abilities:** Water Absorb or Damp → Water Absorb or Swift Swim
 - **Level-up moves:** rebuilt; added Dynamicpunch, Waterfall, Ice Punch, Bubble, Water Sport, Rain Dance, Bubblebeam, Body Slam, Drain Punch, Mud Shot, Belly Drum, Hydro Pump, Superpower
-- **TMs and HMs:** added TM12 Taunt, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM21 Poison Jab, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind

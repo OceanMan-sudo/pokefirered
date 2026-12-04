@@ -68,7 +68,6 @@ Not found in the wild in FireRed. Evolve Slowpoke.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -117,5 +116,5 @@ See the first stage of its family.
 
 - **Abilities:** Oblivious or Own Tempo → Regenerator or Own Tempo
 - **Level-up moves:** rebuilt; added Slack Off, Water Pulse, Nasty Plot, Amnesia, Rain Dance
-- **TMs and HMs:** added HM07 Waterfall, TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect, TM39 Rock Tomb, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** added HM07 Waterfall, TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect, TM39 Rock Tomb, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind

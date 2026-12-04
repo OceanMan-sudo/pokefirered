@@ -61,7 +61,6 @@ Does not evolve.
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -113,5 +112,5 @@ Does not evolve.
 
 - **Stats:** Def 55 → 75, SpD 75 → 85 (total 400 → 430)
 - **Level-up moves:** rebuilt; added Signal Beam, Bug Buzz
-- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Ice Punch, Thunderpunch

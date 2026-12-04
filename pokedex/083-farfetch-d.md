@@ -61,7 +61,7 @@ Does not evolve.
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM31 | Brick Break | Fighting | Physical | 75 | 100 |
@@ -111,4 +111,4 @@ Does not evolve.
 - **Type:** Normal / Flying → Fighting / Flying
 - **Abilities:** Keen Eye or Inner Focus → Guts or Super Luck
 - **Level-up moves:** rebuilt; added Karate Chop, Wing Attack, Mach Punch, Aerial Ace, Leaf Blade, Sky Uppercut, Brave Bird, Roost, Featherdance, Cross Chop; removed Agility, False Swipe, Fury Attack
-- **TMs and HMs:** added TM08 Bulk Up, TM31 Brick Break, TM33 Reflect; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM08 Bulk Up, TM21 Poison Jab, TM31 Brick Break, TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract

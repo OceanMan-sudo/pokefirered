@@ -64,28 +64,28 @@ Route25_EventScript_ItemTM43::
 	finditem ITEM_TM43
 	end
 
-SSAnne_1F_Room2_EventScript_ItemTM31::
-	finditem ITEM_TM31
+SSAnne_1F_Room2_EventScript_ItemPPUp::
+	finditem ITEM_PP_UP
 	end
 
 SSAnne_2F_Room2_EventScript_ItemStardust::
 	finditem ITEM_STARDUST
 	end
 
-SSAnne_2F_Room4_EventScript_ItemXAttack::
-	finditem ITEM_X_ATTACK
+SSAnne_2F_Room4_EventScript_ItemThunderStone::
+	finditem ITEM_THUNDER_STONE
 	end
 
-SSAnne_B1F_Room2_EventScript_ItemPPUp::
-	finditem ITEM_PP_UP
+SSAnne_B1F_Room2_EventScript_ItemWaterStone::
+	finditem ITEM_WATER_STONE
 	end
 
-SSAnne_B1F_Room3_EventScript_ItemEther::
-	finditem ITEM_ETHER
+SSAnne_B1F_Room3_EventScript_ItemFireStone::
+	finditem ITEM_FIRE_STONE
 	end
 
-SSAnne_B1F_Room5_EventScript_ItemSuperPotion::
-	finditem ITEM_SUPER_POTION
+SSAnne_B1F_Room5_EventScript_ItemProtein::
+	finditem ITEM_PROTEIN
 	end
 
 SSAnne_Kitchen_EventScript_ItemGreatBall::

@@ -62,7 +62,7 @@ Not found in the wild in FireRed.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -110,5 +110,5 @@ None.
 
 ## Changed from FireRed
 
-- **TMs and HMs:** added TM20 Thunder Wave, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM41 Torment, TM43 Secret Power, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** added TM20 Thunder Wave, TM21 Poison Jab, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Thunderpunch

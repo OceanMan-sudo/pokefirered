@@ -59,7 +59,6 @@ Does not evolve.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -92,4 +91,4 @@ None.
 
 - **Abilities:** Pressure → Static
 - **Level-up moves:** rebuilt; added Ancientpower, Rain Dance, Roost, Thunderbolt, Zap Cannon
-- **TMs and HMs:** added TM07 Hail, TM20 Thunder Wave, TM33 Reflect; removed TM15 Hyper Beam, TM43 Secret Power
+- **TMs and HMs:** added TM07 Hail, TM20 Thunder Wave, TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power

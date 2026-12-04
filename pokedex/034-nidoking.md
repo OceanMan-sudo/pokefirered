@@ -64,7 +64,7 @@ Not found in the wild in FireRed. Evolve Nidorino.
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
+| TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -119,5 +119,5 @@ See the first stage of its family.
 - **Stats:** Atk 92 → 102 (total 495 → 505)
 - **Abilities:** Poison Point → Poison Point or Sheer Force
 - **Level-up moves:** rebuilt; added Leer, Fury Attack, Horn Attack, Helping Hand, Poison Jab, Toxic, Flatter, Crunch, Earth Power, Earthquake, Fissure; removed Thrash
-- **TMs and HMs:** added TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM21 Poison Jab, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Shadow Claw, Thunderpunch

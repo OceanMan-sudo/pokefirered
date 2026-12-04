@@ -53,7 +53,6 @@ Not found in the wild in FireRed.
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
@@ -98,5 +97,5 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Power Gem
-- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Ice Punch, Thunderpunch

@@ -62,7 +62,6 @@ Not found in the wild in FireRed. Evolve Flaaffy.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
@@ -105,5 +104,5 @@ See the first stage of its family.
 
 - **Stats:** Def 75 → 85 (total 500 → 510)
 - **Level-up moves:** rebuilt; added Fire Punch, Charge, Take Down, Shock Wave, Confuse Ray, Signal Beam, Zap Cannon, Dragon Pulse
-- **TMs and HMs:** added TM05 Roar, TM11 Sunny Day, TM20 Thunder Wave, TM28 Dig, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM05 Roar, TM11 Sunny Day, TM20 Thunder Wave, TM28 Dig, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Thunderpunch

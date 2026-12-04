@@ -65,7 +65,6 @@
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -94,5 +93,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Bullet Seed, Tailwind, Bounce, Giga Drain, Sunny Day, Aromatherapy, Memento
-- **TMs and HMs:** added TM15 Fae Voice, TM16 Light Screen, TM18 Rain Dance, TM33 Reflect, TM41 Dazzle Gleam, TM46 Thief; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM16 Light Screen, TM18 Rain Dance, TM33 Reflect, TM41 Dazzle Gleam, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

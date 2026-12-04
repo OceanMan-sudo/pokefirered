@@ -270,8 +270,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnBreederChad[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterTyler[] = {
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_NIDORAN_M,
+        .lvl = 19,
+        .species = SPECIES_PHANPY,
+    },
+    {
+        .iv = 0,
+        .lvl = 19,
+        .species = SPECIES_MARILL,
     },
 };
 
@@ -684,13 +689,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PkmnBreederHaley[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_LassAnn[] = {
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_PIDGEY,
+        .lvl = 19,
+        .species = SPECIES_HORSEA,
     },
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_NIDORAN_F,
+        .lvl = 19,
+        .species = SPECIES_GLOOM,
     },
 };
 
@@ -809,12 +814,17 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SailorEdmond[] = {
     {
         .iv = 0,
         .lvl = 18,
-        .species = SPECIES_MACHOP,
+        .species = SPECIES_KRABBY,
     },
     {
         .iv = 0,
         .lvl = 18,
-        .species = SPECIES_SHELLDER,
+        .species = SPECIES_STARYU,
+    },
+    {
+        .iv = 0,
+        .lvl = 20,
+        .species = SPECIES_POLIWHIRL,
     },
 };
 
@@ -860,30 +870,35 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SailorDuncan[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_SailorHuey[] = {
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_TENTACOOL,
+        .lvl = 19,
+        .species = SPECIES_GOLDEEN,
     },
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_STARYU,
+        .lvl = 19,
+        .species = SPECIES_CORSOLA,
+    },
+    {
+        .iv = 0,
+        .lvl = 19,
+        .species = SPECIES_KRABBY,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_SailorDylan[] = {
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_HORSEA,
+        .lvl = 18,
+        .species = SPECIES_POLIWAG,
     },
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_HORSEA,
+        .lvl = 18,
+        .species = SPECIES_MACHOP,
     },
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 18,
         .species = SPECIES_HORSEA,
     },
 };
@@ -892,7 +907,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SailorPhillip[] = {
     {
         .iv = 0,
         .lvl = 20,
-        .species = SPECIES_MACHOP,
+        .species = SPECIES_TENTACOOL,
     },
 };
 
@@ -2163,35 +2178,35 @@ static const struct TrainerMonNoItemDefaultMoves sParty_EngineerBernie[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanDale[] = {
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 19,
+        .species = SPECIES_REMORAID,
+    },
+    {
+        .iv = 0,
+        .lvl = 19,
         .species = SPECIES_GOLDEEN,
     },
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 19,
         .species = SPECIES_TENTACOOL,
-    },
-    {
-        .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_GOLDEEN,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanBarny[] = {
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 18,
         .species = SPECIES_TENTACOOL,
     },
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 18,
         .species = SPECIES_STARYU,
     },
     {
         .iv = 0,
-        .lvl = 17,
+        .lvl = 18,
         .species = SPECIES_SHELLDER,
     },
 };
@@ -5985,13 +6000,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PlayerSaffronBrendan[] =
 static const struct TrainerMonNoItemDefaultMoves sParty_GentlemanThomas[] = {
     {
         .iv = 0,
-        .lvl = 18,
+        .lvl = 19,
         .species = SPECIES_GROWLITHE,
     },
     {
         .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_GROWLITHE,
+        .lvl = 19,
+        .species = SPECIES_HOUNDOUR,
     },
 };
 
@@ -6042,72 +6057,96 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GentlemanWalter[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_RivalSsAnneSquirtle[] = {
+static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneSquirtle[] = {
+    {
+        .iv = 50,
+        .lvl = 21,
+        .species = SPECIES_PIDGEOTTO,
+        .heldItem = ITEM_SHELL_BELL,
+        .moves = {MOVE_WING_ATTACK, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_GUST},
+    },
     {
         .iv = 50,
         .lvl = 19,
-        .species = SPECIES_PIDGEOTTO,
-    },
-    {
-        .iv = 50,
-        .lvl = 16,
-        .species = SPECIES_RATICATE,
-    },
-    {
-        .iv = 50,
-        .lvl = 18,
         .species = SPECIES_KADABRA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYBEAM, MOVE_DISABLE, MOVE_FUTURE_SIGHT, MOVE_KINESIS},
+    },
+    {
+        .iv = 50,
+        .lvl = 20,
+        .species = SPECIES_EEVEE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_BITE, MOVE_QUICK_ATTACK, MOVE_SWIFT, MOVE_TAIL_WHIP},
     },
     {
         .iv = 100,
-        .lvl = 20,
+        .lvl = 24,
         .species = SPECIES_WARTORTLE,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_WATER_PULSE, MOVE_BITE, MOVE_RAPID_SPIN, MOVE_YAWN},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_RivalSsAnneBulbasaur[] = {
+static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneBulbasaur[] = {
+    {
+        .iv = 50,
+        .lvl = 21,
+        .species = SPECIES_PIDGEOTTO,
+        .heldItem = ITEM_SHELL_BELL,
+        .moves = {MOVE_WING_ATTACK, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_GUST},
+    },
     {
         .iv = 50,
         .lvl = 19,
-        .species = SPECIES_PIDGEOTTO,
-    },
-    {
-        .iv = 50,
-        .lvl = 16,
-        .species = SPECIES_RATICATE,
-    },
-    {
-        .iv = 50,
-        .lvl = 18,
         .species = SPECIES_KADABRA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYBEAM, MOVE_DISABLE, MOVE_FUTURE_SIGHT, MOVE_KINESIS},
+    },
+    {
+        .iv = 50,
+        .lvl = 20,
+        .species = SPECIES_EEVEE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_BITE, MOVE_QUICK_ATTACK, MOVE_SWIFT, MOVE_TAIL_WHIP},
     },
     {
         .iv = 100,
-        .lvl = 20,
+        .lvl = 24,
         .species = SPECIES_IVYSAUR,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_RAZOR_LEAF, MOVE_SLUDGE, MOVE_LEECH_SEED, MOVE_POISON_POWDER},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_RivalSsAnneCharmander[] = {
+static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneCharmander[] = {
+    {
+        .iv = 50,
+        .lvl = 21,
+        .species = SPECIES_PIDGEOTTO,
+        .heldItem = ITEM_SHELL_BELL,
+        .moves = {MOVE_WING_ATTACK, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_GUST},
+    },
     {
         .iv = 50,
         .lvl = 19,
-        .species = SPECIES_PIDGEOTTO,
-    },
-    {
-        .iv = 50,
-        .lvl = 16,
-        .species = SPECIES_RATICATE,
-    },
-    {
-        .iv = 50,
-        .lvl = 18,
         .species = SPECIES_KADABRA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYBEAM, MOVE_DISABLE, MOVE_FUTURE_SIGHT, MOVE_KINESIS},
+    },
+    {
+        .iv = 50,
+        .lvl = 20,
+        .species = SPECIES_EEVEE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_BITE, MOVE_QUICK_ATTACK, MOVE_SWIFT, MOVE_TAIL_WHIP},
     },
     {
         .iv = 100,
-        .lvl = 20,
+        .lvl = 24,
         .species = SPECIES_CHARMELEON,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_EMBER, MOVE_SLASH, MOVE_METAL_CLAW, MOVE_SMOKESCREEN},
     },
 };
 
@@ -7050,21 +7089,26 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerCelia[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_GentlemanBrooks[] = {
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_PIKACHU,
+        .lvl = 18,
+        .species = SPECIES_GROWLITHE,
+    },
+    {
+        .iv = 0,
+        .lvl = 20,
+        .species = SPECIES_NOCTOWL,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_GentlemanLamar[] = {
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_GROWLITHE,
+        .lvl = 18,
+        .species = SPECIES_VULPIX,
     },
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_PONYTA,
+        .lvl = 20,
+        .species = SPECIES_FEAROW,
     },
 };
 

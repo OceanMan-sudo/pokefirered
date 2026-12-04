@@ -58,7 +58,6 @@ Not found in the wild in FireRed.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
 | TM25 | Thunder | Electric | Special | 120 | 75 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -91,5 +90,5 @@ None.
 
 - **Abilities:** Illuminate or Natural Cure → Rain Dish or Natural Cure
 - **Level-up moves:** rebuilt
-- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM43 Secret Power
+- **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Icy Wind

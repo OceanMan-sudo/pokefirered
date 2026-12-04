@@ -57,7 +57,6 @@ Not found in the wild in FireRed.
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
@@ -109,5 +108,5 @@ None.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Scorch Sand
-- **TMs and HMs:** added TM01 Focus Punch, TM20 Thunder Wave, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power
+- **TMs and HMs:** added TM01 Focus Punch, TM20 Thunder Wave, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch

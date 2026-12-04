@@ -65,7 +65,6 @@ Not found in the wild in FireRed. Evolve Eevee.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM20 | Thunder Wave | Electric | Status | — | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -97,4 +96,4 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Bite, Signal Beam, Future Sight, Wish; removed Swift
-- **TMs and HMs:** added HM06 Rock Smash, TM05 Roar, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** added HM06 Rock Smash, TM05 Roar, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap

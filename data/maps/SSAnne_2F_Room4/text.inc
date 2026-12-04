@@ -10,8 +10,9 @@ SSAnne_2F_Room4_Text_LamarPostBattle::
     .string "rare POKéMON.$"
 
 SSAnne_2F_Room4_Text_DawnIntro::
-    .string "I don't believe I saw you at the\n"
-    .string "party?$"
+    .string "We're setting sail soon! I've\n"
+    .string "never been on a real cruise before.\p"
+    .string "I can't wait to see the open sea!$"
 
 SSAnne_2F_Room4_Text_DawnDefeat::
     .string "Take it easy!$"

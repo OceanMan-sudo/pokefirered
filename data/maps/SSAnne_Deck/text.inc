@@ -24,7 +24,9 @@ SSAnne_Deck_Text_EdmondPostBattle::
 
 SSAnne_Deck_Text_TrevorIntro::
     .string "Ahoy, there!\n"
-    .string "Are you seasick?$"
+    .string "Are you seasick?\p"
+    .string "My pa said there are 100 kinds of\n"
+    .string "POKéMON. I think there are more.$"
 
 SSAnne_Deck_Text_TrevorDefeat::
     .string "I was just careless!$"

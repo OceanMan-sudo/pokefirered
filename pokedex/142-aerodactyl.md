@@ -58,7 +58,6 @@ Does not evolve.
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -105,4 +104,4 @@ Does not evolve.
 - **Type:** Rock / Flying → Rock / Dragon
 - **Abilities:** Rock Head or Pressure → Rock Head or Levitate
 - **Level-up moves:** rebuilt; added Rock Blast, Crunch, Dragon Claw, Rock Slide, Giga Impact
-- **TMs and HMs:** added TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract

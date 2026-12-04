@@ -57,7 +57,6 @@ Not found in the wild in FireRed.
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
@@ -90,5 +89,5 @@ Not found in the wild in FireRed.
 
 ## Changed from FireRed
 
-- **TMs and HMs:** added TM15 Fae Voice; removed TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

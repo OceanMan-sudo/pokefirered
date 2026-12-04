@@ -62,7 +62,6 @@ Not found in the wild in FireRed. Evolve Growlithe.
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -97,4 +96,4 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Close Combat, Wild Charge, Double-Edge, Leer, Helping Hand, Flame Wheel, Reversal, Snarl, Crunch, Take Down, Morning Sun, Flamethrower, Outrage, Flare Blitz
-- **TMs and HMs:** added TM22 Solarbeam, TM33 Reflect, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM22 Solarbeam, TM33 Reflect, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

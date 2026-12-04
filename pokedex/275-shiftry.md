@@ -60,7 +60,6 @@ Not found in the wild in FireRed. Evolve Nuzleaf.
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM28 | Dig | Ground | Physical | 60 | 100 |
@@ -102,5 +101,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Bullet Seed, Fake Out, Razor Leaf, Torment, Faint Attack, Leaf Blade, Razor Wind, Swagger, Night Slash, Extrasensory, Leaf Storm
-- **TMs and HMs:** added TM12 Taunt, TM18 Rain Dance, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM18 Rain Dance, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Icy Wind, Seed Bomb

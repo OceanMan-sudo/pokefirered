@@ -67,7 +67,6 @@ Does not evolve.
 | TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
 | TM24 | Thunderbolt | Electric | Special | 95 | 100 |
@@ -121,5 +120,5 @@ Does not evolve.
 
 - **Stats:** Atk 85 → 75, Def 80 → 90, SpA 85 → 90, SpD 95 → 105 (total 535 → 550)
 - **Level-up moves:** rebuilt; added Recover, Ice Shard, Aurora Veil, Heal Bell
-- **TMs and HMs:** added TM04 Calm Mind, TM15 Fae Voice, TM22 Solarbeam, TM26 Earthquake, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM04 Calm Mind, TM15 Fae Voice, TM22 Solarbeam, TM26 Earthquake, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

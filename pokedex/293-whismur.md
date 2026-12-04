@@ -58,7 +58,6 @@ Not found in the wild in FireRed.
 | TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
-| TM21 | Frustration | Normal | Physical | — | 100 |
 | TM22 | Solarbeam | Grass | Special | 120 | 100 |
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM30 | Shadow Ball | Ghost | Special | 80 | 100 |
@@ -103,5 +102,5 @@ Not found in the wild in FireRed.
 
 ## Changed from FireRed
 
-- **TMs and HMs:** added TM15 Fae Voice; removed TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch
