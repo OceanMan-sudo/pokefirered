@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **The owner's new-game playthrough to LT. SURGE passed (4 December)**; its notes are done ([notes](docs/owner_notes/2026-12-04_playthrough_to_surge.md)): TVs, AUTO RUN on by default, Gen 9 paralysis/powder rules, Cerulean BATTLE HOUSE gives the EXP. SHARE, Vermilion dock warps to the harbour again, SURGE raised. Light checks only, not built here |
-| Next step | Owner builds and tests the 4 December batch (steps in [TODO.md](TODO.md#waiting-to-be-tested); the dock is the critical check), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
+| Next step | Owner builds and tests the 4 December batch (steps in [TODO.md](TODO.md#waiting-to-be-tested); the dock passed 4 December), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
 | Last finished | Playthrough-to-SURGE notes (4 December). Before that: Route 11 scientist and card trader (4 December), S.S. ANNE rework (3 December) |
 
 ## Learnset progress
