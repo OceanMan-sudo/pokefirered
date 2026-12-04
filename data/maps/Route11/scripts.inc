@@ -183,7 +183,7 @@ Route11_EventScript_CardTrader_Text_1:
 # 54 "data/maps/Route11/scripts.pory"
 	.string "RATTATA is so cool! I take my\n"
 	.string "RATTATA everywhere.\p"
-	.string "We're trying to find a trading card\n"
+	.string "We're looking for a trading card\n"
 	.string "that's as cool as RATTATA! Let me\l"
 	.string "know if you find one.$"
 
