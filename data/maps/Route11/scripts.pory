@@ -51,7 +51,7 @@ script Route11_EventScript_CardTrader {
     }
     checkitem(ITEM_RATTATA_CARD, 1)
     if (var(VAR_RESULT) == FALSE) {
-        msgbox(format("RATTATA is so cool! I take my RATTATA everywhere.\pHey, do you have a RATTATA card? I'd trade you my STARMIE card for it!"))
+        msgbox(format("RATTATA is so cool! I take my RATTATA everywhere.\pWe're trying to find a trading card that's as cool as RATTATA! Let me know if you find one."))
         release
         end
     }
