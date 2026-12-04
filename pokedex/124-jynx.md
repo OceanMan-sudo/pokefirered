@@ -64,6 +64,7 @@
 | TM12 | Taunt | Dark | Status | — | 100 |
 | TM13 | Ice Beam | Ice | Special | 95 | 100 |
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
@@ -83,7 +84,7 @@
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
-| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Mega Kick | Normal | Physical | 110 | 85 | Route 4 |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
@@ -104,5 +105,5 @@ See the first stage of its family.
 
 - **Abilities:** Oblivious → Oblivious or Snow Warning
 - **Level-up moves:** rebuilt; added Psybeam, Drain Punch, Psychic, Encore
-- **TMs and HMs:** removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** added TM15 Fae Voice; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind

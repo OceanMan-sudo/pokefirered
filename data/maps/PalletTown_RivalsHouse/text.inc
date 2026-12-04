@@ -124,3 +124,14 @@ PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy::
     .string "“The lovely and sweet\n"
     .string "CLEFAIRY”$"
 
+
+PalletTown_RivalsHouse_Text_TV::
+    .string "There's a show on TV.\p"
+    .string "A billionaire teenage CEO is telling\n"
+    .string "his opponent to draw his last\l"
+    .string "pathetic card.\p"
+    .string "His opponent, a kid with ridiculous\n"
+    .string "spiky hair, is using his grandpa's\l"
+    .string "deck, which has no pathetic cards.\p"
+    .string "But it does contain the unstoppable\n"
+    .string "EXODIA! That's not possible!$"

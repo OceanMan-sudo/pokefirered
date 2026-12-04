@@ -59,6 +59,7 @@ Not found in the wild in FireRed. Evolve Cacnea.
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM12 | Taunt | Dark | Status | — | 100 |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
@@ -85,7 +86,7 @@ Not found in the wild in FireRed. Evolve Cacnea.
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
 | Swords Dance | Normal | Status | — | — | Viridian City |
-| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Mega Kick | Normal | Physical | 110 | 85 | Route 4 |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
@@ -103,5 +104,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Seed Bomb, Night Slash
-- **TMs and HMs:** added TM12 Taunt, TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM30 Shadow Ball, TM31 Brick Break, TM43 Bulldoze, TM46 Thief, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM15 Fae Voice, TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM30 Shadow Ball, TM31 Brick Break, TM43 Bulldoze, TM46 Thief, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Seed Bomb, Thunderpunch

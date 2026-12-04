@@ -169,3 +169,7 @@ PalletTown_RivalsHouse_EventScript_Bookshelf::
 PalletTown_RivalsHouse_EventScript_Picture::
 	msgbox PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy, MSGBOX_SIGN
 	end
+
+PalletTown_RivalsHouse_EventScript_TV::
+	msgbox PalletTown_RivalsHouse_Text_TV, MSGBOX_SIGN
+	end

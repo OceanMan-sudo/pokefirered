@@ -117,7 +117,11 @@ script Route5_LocalCardShop_EventScript_Scientist {
     specialvar(VAR_RESULT, CountUncaughtWildSpecies)
     if (var(VAR_RESULT) != 0) {
         buffernumberstring(STR_VAR_1, VAR_RESULT)
-        msgbox(format("The text on these cards can be hard to read. Thankfully, I have a new lens for my glasses that helps out a lot.\pMy prescription gave me a spare lens. Say, if you're able to catch every POKéMON on ROUTE 5, I'll give it to you.\pYou still have {STR_VAR_1} kinds to catch there."))
+        if (var(VAR_RESULT) == 1) {
+            msgbox(format("The text on these cards can be hard to read. Thankfully, I have a new lens for my glasses that helps out a lot.\pMy prescription gave me a spare lens. Say, if you're able to catch every POKéMON on ROUTE 5, I'll give it to you.\pYou still have one kind left to catch there."))
+        } else {
+            msgbox(format("The text on these cards can be hard to read. Thankfully, I have a new lens for my glasses that helps out a lot.\pMy prescription gave me a spare lens. Say, if you're able to catch every POKéMON on ROUTE 5, I'll give it to you.\pYou still have {STR_VAR_1} kinds to catch there."))
+        }
         release
         end
     }

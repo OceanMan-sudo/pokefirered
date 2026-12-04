@@ -55,6 +55,7 @@ Does not evolve.
 | TM06 | Toxic | Poison | Status | — | 85 |
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM27 | Return | Normal | Physical | — | 100 |
@@ -77,7 +78,7 @@ Does not evolve.
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
-| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Mega Kick | Normal | Physical | 110 | 85 | Route 4 |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
@@ -113,5 +114,5 @@ Does not evolve.
 
 ## Changed from FireRed
 
-- **TMs and HMs:** removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
+- **TMs and HMs:** added TM15 Fae Voice; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch

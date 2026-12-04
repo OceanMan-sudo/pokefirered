@@ -29,8 +29,8 @@
 |---|---|---|---|
 | Cerulean City | Grass | 17 | 10% |
 | Route 16 | Grass | 20 | 10% |
-| Route 24 | Grass | 10–12 | 20% |
-| Route 25 | Grass | 10–12 | 20% |
+| Route 24 | Grass | 12–14 | 20% |
+| Route 25 | Grass | 12–14 | 20% |
 
 ## Level-up moves
 
@@ -93,7 +93,7 @@
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
-| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Mega Kick | Normal | Physical | 110 | 85 | Route 4 |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |

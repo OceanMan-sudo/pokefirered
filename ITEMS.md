@@ -22,7 +22,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | BRIGHTPOWDER | Saffron City Battle House (given or found (script)) |
 | WHITE HERB | **nowhere yet** |
 | MACHO BRACE | Celadon City Vitamin House (given or found (script)); Viridian City Gym (hidden) |
-| EXP. SHARE | Route 15 West Entrance 2F (given or found (script)) |
+| EXP. SHARE | Cerulean City Battle House (given or found (script)); Route 15 West Entrance 2F (given or found (script)) |
 | QUICK CLAW | Safari Zone North (item ball) |
 | SOOTHE BELL | Viridian City School (given or found (script)) |
 | MENTAL HERB | **nowhere yet** |
@@ -59,7 +59,7 @@ How: item ball, hidden, given or found (script), shop. A script can name an item
 | DRAGON FANG | **nowhere yet** |
 | SILK SCARF | Five Island Lost Cave Room 10 (item ball) |
 | UP-GRADE | Celadon City Department Store 4F (shop); Five Island Rocket Warehouse (item ball) |
-| SHELL BELL | Cerulean City Battle House (given or found (script)) |
+| SHELL BELL | **nowhere yet** |
 | SEA INCENSE | Five Island Lost Cave Room 12 (item ball) |
 | LAX INCENSE | Five Island Lost Cave Room 11 (item ball) |
 | LUCKY PUNCH | Seven Island Sevault Canyon House (item ball) |

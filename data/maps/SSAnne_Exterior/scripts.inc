@@ -1,6 +1,7 @@
 .set LOCALID_SS_ANNE, 1
 
 SSAnne_Exterior_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, SSAnne_Exterior_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, SSAnne_Exterior_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, SSAnne_Exterior_OnFrame
 	.byte 0
@@ -8,6 +9,16 @@ SSAnne_Exterior_MapScripts::
 SSAnne_Exterior_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_SSANNE_EXTERIOR
 	end
+
+@ Once the S.S. ANNE has sailed, the arrow warp at the end of the pier (32, 14) would still lead
+@ onto the ship, so it becomes a plain pier tile (the one just north of it) (owner, 4 December)
+SSAnne_Exterior_OnLoad::
+	call_if_ge VAR_MAP_SCENE_VERMILION_CITY, 3, SSAnne_Exterior_EventScript_CloseShipWarp
+	end
+
+SSAnne_Exterior_EventScript_CloseShipWarp::
+	setmetatile 32, 14, 0x1C1, FALSE
+	return
 
 SSAnne_Exterior_OnFrame::
 	map_script_2 VAR_MAP_SCENE_VERMILION_CITY, 1, SSAnne_Exterior_ExitSSAnne

@@ -440,8 +440,11 @@ ViridianCity_School_EventScript_Oliver_Text_1:
 ViridianCity_School_EventScript_Notebook_Text_0:
 # 112 "data/maps/ViridianCity_School/scripts.pory"
 	.string "Looked at the notebook!\p"
-	.string "Press R in the field to switch\n"
-	.string "between running and walking.$"
+	.string "A move's type doesn't decide if it's\n"
+	.string "PHYSICAL or SPECIAL. Each move\l"
+	.string "has its own category.\p"
+	.string "Check the icon next to a move in the\n"
+	.string "summary to see which it is.$"
 
 ViridianCity_School_EventScript_Notebook_Text_1:
 # 116 "data/maps/ViridianCity_School/scripts.pory"

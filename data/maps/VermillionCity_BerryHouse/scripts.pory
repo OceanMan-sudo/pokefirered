@@ -21,7 +21,7 @@ script VermillionBerryHouse_Nidoran {
 script VermillionBerryHouse_Sailor {
     lock
     faceplayer
-    msgbox(format("Have you been on board the S.S. ANNE? There are lots of tough TRAINERS on the ship, so I make sure to stock up on BERRIES just in case."))
+    msgbox(format("Have you been on board the S.S. ANNE? There are lots of tough TRAINERS on the ship. I make sure to stock up on BERRIES just in case."))
     release
     end
 }
@@ -40,6 +40,7 @@ script VermillionBerrySister {
 raw `
 .align 2
 VermillionBerryHouse_Mart::
+    .2byte ITEM_CHERI_BERRY
     .2byte ITEM_FIGY_BERRY
     .2byte ITEM_WIKI_BERRY
     .2byte ITEM_MAGO_BERRY

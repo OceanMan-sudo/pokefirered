@@ -20,6 +20,12 @@ CeruleanCity_AlwaysBeenHere_EventScript_JustAHouse::
 	end
 
 
+CeruleanCity_AlwaysBeenHere_EventScript_TV::
+# 16 "data/maps/CeruleanCity_AlwaysBeenHere/scripts.pory"
+	msgbox CeruleanCity_AlwaysBeenHere_EventScript_TV_Text_0, MSGBOX_SIGN
+	end
+
+
 AlwaysBeenHere_Text_0:
 # 5 "data/maps/CeruleanCity_AlwaysBeenHere/scripts.pory"
 	.string "This house here? Why, it's always\n"
@@ -37,3 +43,11 @@ CeruleanCity_AlwaysBeenHere_EventScript_JustAHouse_Text_0:
 	.string "something from me? Well, I've got\l"
 	.string "nothing. Sometimes a house is just\l"
 	.string "a house!$"
+
+CeruleanCity_AlwaysBeenHere_EventScript_TV_Text_0:
+# 16 "data/maps/CeruleanCity_AlwaysBeenHere/scripts.pory"
+	.string "There's a show on TV.\p"
+	.string "A nice man with a perm haircut is\n"
+	.string "painting a few happy trees.\p"
+	.string "He's smacking the devil out of that\n"
+	.string "brush!$"

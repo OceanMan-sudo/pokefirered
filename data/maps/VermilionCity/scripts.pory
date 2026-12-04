@@ -8,19 +8,12 @@ VermilionCity_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, VermilionCity_OnFrame
 	.byte 0
 
-@ Once the S.S. ANNE has left, the dock beyond the ticket gate is open (owner, 3 December).
-@ The gangway's arrow-warp tiles (22-24, 34) would take the player onto the S.S. ANNE, so they are
-@ swapped for copies that look the same but do nothing. The SEAGALLOP ferry is boarded by the
-@ sailor's menu and arrives at (23, 32), so it never uses these warps.
+@ Once the S.S. ANNE has left, the dock beyond the ticket gate is open (owner, 3 December), and
+@ the gangway's arrow warps (22-24, 34) lead to the harbour (SSAnne_Exterior) as before, so the
+@ player can reach the truck there (owner, 4 December). The harbour blanks its own warp onto the
+@ ship once it has gone. The SEAGALLOP ferry is boarded by the sailor's menu and arrives at (23, 32).
 VermilionCity_OnLoad::
-	call_if_ge VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_OpenDock
 	end
-
-VermilionCity_EventScript_OpenDock::
-	setmetatile 22, 34, METATILE_VermilionCity_GangwayAwning_Left, FALSE
-	setmetatile 23, 34, METATILE_VermilionCity_GangwayAwning_Mid, FALSE
-	setmetatile 24, 34, METATILE_VermilionCity_GangwayAwning_Right, FALSE
-	return
 
 VermilionCity_OnFrame::
 	map_script_2 VAR_MAP_SCENE_VERMILION_CITY, 2, VermilionCity_EventScript_ExitSSAnne
@@ -31,8 +24,6 @@ VermilionCity_EventScript_ExitSSAnne::
 	applymovement OBJ_EVENT_ID_PLAYER, VermilionCity_Movement_ExitSSAnne
 	waitmovement 0
 	setvar VAR_MAP_SCENE_VERMILION_CITY, 3
-	call VermilionCity_EventScript_OpenDock
-	special DrawWholeMapView
 	releaseall
 	end
 

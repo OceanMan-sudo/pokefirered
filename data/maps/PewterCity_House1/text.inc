@@ -13,3 +13,11 @@ PewterCity_House1_Text_TradeMonsAreFinicky::
     .string "unskilled TRAINER in battle.\p"
     .string "If only we had some BADGES…$"
 
+
+PewterCity_House1_Text_TV::
+    .string "There's a movie on TV.\p"
+    .string "A martial artist enters a shop and\n"
+    .string "demands a pound of nuts.\p"
+    .string "The shopkeeper remarks that's a lot\n"
+    .string "of nuts!\p"
+    .string "It's a kung fu movie!$"

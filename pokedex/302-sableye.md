@@ -58,6 +58,7 @@ Not found in the wild in FireRed.
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
 | TM12 | Taunt | Dark | Status | — | 100 |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
@@ -90,7 +91,7 @@ Not found in the wild in FireRed.
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
-| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Mega Kick | Normal | Physical | 110 | 85 | Route 4 |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
@@ -122,5 +123,5 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Level-up moves:** rebuilt; added Shadow Claw
-- **TMs and HMs:** added TM08 Bulk Up, TM16 Light Screen, TM19 Giga Drain, TM20 Thunder Wave, TM21 Poison Jab, TM33 Reflect, TM41 Dazzle Gleam, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **TMs and HMs:** added TM08 Bulk Up, TM15 Fae Voice, TM16 Light Screen, TM19 Giga Drain, TM20 Thunder Wave, TM21 Poison Jab, TM33 Reflect, TM41 Dazzle Gleam, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Shadow Claw, Thunderpunch

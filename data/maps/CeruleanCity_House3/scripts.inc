@@ -47,3 +47,7 @@ CeruleanCity_House3_EventScript_AlreadyTraded::
 	msgbox CeruleanCity_House3_Text_HowsMeleeDoing
 	release
 	end
+
+CeruleanCity_House3_EventScript_TV::
+	msgbox CeruleanCity_House3_Text_TV, MSGBOX_SIGN
+	end

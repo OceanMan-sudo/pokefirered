@@ -389,6 +389,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 
 | Goal | Notes |
 |---|---|
+| EXP. SHARE and SHELL BELL homes (4 December) | The Cerulean BATTLE HOUSE now gives the EXP. SHARE; Route 15's aide still gives one too ("we'll change the EXP. SHARE location later"). The SHELL BELL has no home now |
 | New areas, legend areas | Easy for buildings, medium for routes and towns. Waiting on your ideas |
 | Battle Island and secret boss | Waiting on your ideas |
 | Rework the post-game Sevii Islands | Beyond version 1. The owner finds them boring (28 November) |
@@ -414,8 +415,18 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Playthrough-to-SURGE batch (4 December, [notes](docs/owner_notes/2026-12-04_playthrough_to_surge.md)). Start a **new game** (AUTO RUN is only on by default for new saves). Suggested team before LT. SURGE: WARTORTLE 25, NIDORINO 24, SKIPLOOM 24, DIGLETT 22, PIDGEOTTO 23 (cap 26).
+  - Pallet: you run without holding B, and B walks; the room notice says so. TVs (face them from below): your house (bar show, as boy and girl), new two-floor house 1F (anchorman), rival's house (card duel). NINTENDO in capitals upstairs. The BEAUTY and POLIWRATH are there from the start with the "Splash, splash, splash!" line.
+  - Viridian school: TIMMY is a little boy; the left notebook talks about PHYSICAL/SPECIAL. Viridian Forest: the ROCKER at (25, 23) talks about PIDGEOTTO. Forest exit Bug Catcher: with one trainer left he explains the challenge first.
+  - Pewter: TVs in the old man's house (western) and the NIDORAN house (kung fu); the fat man's "jabronis". Mt. Moon: MIGUEL's PORYGON is 14.
+  - Wild levels (FireRed grass, +2): Route 4 SANDSHREW, EKANS, SPEAROW, SMOOCHUM, MAGBY, ELEKID 12 (SMOOCHUM/ELEKID/MAGBY/CORSOLA 14, SPEAROW 15); Routes 24/25 roughly 12–16 (check with the DEXNAV).
+  - Cerulean: TVs in the IGGLYBUFF trade house and the hiker house; BATTLE HOUSE gives an EXP. SHARE and the GBA kid explains it; the Mart's OLD MAN hints at buying ten balls. Card shop (Route 5) and Route 11 scientist: with one kind left they say "one kind left".
+  - Battle rules: THUNDER WAVE on an ELECTRIC type "doesn't affect" it; STATIC never paralyses an ELECTRIC attacker; STUN SPORE / SLEEP POWDER on a GRASS type "doesn't affect" it (try ODDISH vs ODDISH); MEGA KICK shows 110 / 85; e.g. ABRA can learn TM15 FAE VOICE.
+  - Vermilion: TV in the GOOD ROD house (sponge); BERRY HOUSE sells CHERI BERRIES; sailor's line is two sentences. S.S. ANNE rival: PIDGEOTTO 22, KADABRA 22.
+  - **Dock (critical):** after the S.S. ANNE has left, walk past the sailor and down the gangway, press DOWN: you arrive in the harbour (top of the long pier). The truck pier is across the water (SURF). At the bottom of the ship's pier, pressing DOWN does nothing (before the ship leaves it still takes you aboard). Walk back up to return to Vermilion.
+  - LT. SURGE: LANTURN 24 with VOLT ABSORB (electric moves heal it), VOLTORB 25, ELEKID 24, RAICHU 27.
 - [ ] Route 11 (4 December): the scientist by DIGLETT'S CAVE (was the nurse) talks about his survey and your POKéDEX; the LUCKY EGG reward works as before. The YOUNGSTER at the top: without the RATTATA CARD he only talks; with it, NO keeps the card, YES swaps it for the STARMIE CARD (check the KEY ITEMS pocket) and he then says the "top percentage" line. His RATTATA (new sprite) faces down, cries and counts as seen.
-- [ ] S.S. ANNE follow-ups (3 December): TREVOR on the deck says only "Ahoy there. Are ye seasick?"; the rival's EEVEE is level 23; Route 11's item ball that held a GREAT BALL now gives TM31 BRICK BREAK.
+- [x] **Tested 4 December (playthrough to LT. SURGE).** S.S. ANNE follow-ups (3 December): TREVOR on the deck says only "Ahoy there. Are ye seasick?"; the rival's EEVEE is level 23; Route 11's item ball that held a GREAT BALL now gives TM31 BRICK BREAK.
 - [x] S.S. ANNE (tested 3 December; follow-ups below, [plan](docs/owner_notes/2026-12-03_ss_anne.md)). Suggested team, before LT. SURGE: WARTORTLE 25, NIDORINO 24, SKIPLOOM 24, DIGLETT 22, PIDGEOTTO 23 (cap 26).
   - Trainers' new teams: 1F ANN, TYLER, THOMAS; B1F PHILLIP, BARNY, HUEY, DYLAN (his new lines); 2F DALE, BROOKS, LAMAR; deck EDMOND.
   - No battle, just talk: ARTHUR (1F), LEONARD and DUNCAN (B1F), DAWN (2F), TREVOR (deck). Walk past each in their line of sight: nobody stops you.
@@ -423,7 +434,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - Items: 1F room 2 PP UP, B1F HUEY's room WATER STONE, DYLAN's room FIRE STONE, room 5 PROTEIN, 2F DAWN's room THUNDER STONE.
   - Rival: PIDGEOTTO 21 (SHELL BELL), KADABRA 19, EEVEE 20, starter 24 (SITRUS BERRY) with the set moves.
   - TM21 POISON JAB: check the name and description in the TM CASE (debug menu), teach it to e.g. NIDORINO, and watch the new animation (purple tint, fist, bubbles, no swoosh).
-- [ ] Vermilion City and the earlier fixes (3 December, [plan](docs/owner_notes/2026-12-03_vermilion.md)). Suggested team, before LT. SURGE: WARTORTLE 25, NIDORINO 24, SKIPLOOM 24, DIGLETT 22, PIDGEOTTO 23 (cap 26).
+- [x] **Tested 4 December (playthrough to LT. SURGE).** Vermilion City and the earlier fixes (3 December, [plan](docs/owner_notes/2026-12-03_vermilion.md)). Suggested team, before LT. SURGE: WARTORTLE 25, NIDORINO 24, SKIPLOOM 24, DIGLETT 22, PIDGEOTTO 23 (cap 26).
   - Viridian school: the head teacher now gives a SOOTHE BELL and explains it. Pokémon Tower 7F: no hidden item at (11, 4).
   - Diglett's Cave, Vermilion side: the OLD MAN asks if you're heading through; YES gives a SMOKE BALL once, NO gets a warning; talking again explains it. Inside: only DIGLETT 15–22 and DUGTRIO 29/31.
   - Route 2 (once reachable): REYLEY asks for a SUNKERN and trades CHUCK (SUDOWOODO, male); his lines before and after; MIMIEN (MR. MIME, new sprite) looks around, cries, counts as seen; the ROCKER's new line; the two balls are a MOON STONE and a NET BALL.
@@ -438,8 +449,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
   - Route 6 grass: MEOWTH, NATU 13–15, EKANS, SANDSHREW 14–15, PSYDUCK 14–16, rare GOLDUCK 19
   - Route 11: no DAVE or YASU; DIRK stands where YASU walked; HUGO's and JASPER's POKéMON only know METRONOME; the others' new teams and lines (DARIAN's "¥34" line shows in full); the ball near DIGLETT'S CAVE is a QUICK BALL and the one near BRAXTON a SUPER POTION
   - Route 11 grass: FARFETCH'D 15–16, NATU, GROWLITHE, DROWZEE, MAGNEMITE 14–16, HERACROSS 16, no MAGNETON. The nurse by DIGLETT'S CAVE says how many kinds are left and gives the LUCKY EGG once all six are caught (surf and fishing POKéMON don't count)
-- [ ] Viridian Trainer school (rebuilt 30 November; the sign outside on the right reads VIRIDIAN CITY TRAINER SCHOOL): bigger classroom, windows on both sides of the blackboard, bookshelf top right; the exit works; the blackboard menu scrolls through 12 lessons (incl. TYPE CHART) and EXIT (B also leaves); each of the four desk notebooks has one tip, and the girl's makes her turn around; SALLY (ODDISH), TIMMY (SNUBBULL) and OLIVER (NIDORAN♂), all level 5, explain their lesson and ask before battling, and give a tip afterwards; the head teacher's prize once all three are beaten (QUICK CLAW, a SOOTHE BELL since 3 December); the gentleman by the bookshelf talks about natures and wonders if they can be changed; the POKéMON journal on the bookshelf
-- [ ] Viridian City: fish with the OLD ROD anywhere (GOLDEEN or REMORAID, never MAGIKARP); the fisherman by the east pond gives the OLD ROD only if you answer YES; the new tree border on the east edge; read the policeman, Nuzlocke girl, sign and House of Nuzlocke people for text that fits the box
+- [x] **Tested 4 December (playthrough to LT. SURGE).** Viridian Trainer school (rebuilt 30 November; the sign outside on the right reads VIRIDIAN CITY TRAINER SCHOOL): bigger classroom, windows on both sides of the blackboard, bookshelf top right; the exit works; the blackboard menu scrolls through 12 lessons (incl. TYPE CHART) and EXIT (B also leaves); each of the four desk notebooks has one tip, and the girl's makes her turn around; SALLY (ODDISH), TIMMY (SNUBBULL) and OLIVER (NIDORAN♂), all level 5, explain their lesson and ask before battling, and give a tip afterwards; the head teacher's prize once all three are beaten (QUICK CLAW, a SOOTHE BELL since 3 December); the gentleman by the bookshelf talks about natures and wonders if they can be changed; the POKéMON journal on the bookshelf
+- [x] **Tested 4 December (playthrough to LT. SURGE).** Viridian City: fish with the OLD ROD anywhere (GOLDEEN or REMORAID, never MAGIKARP); the fisherman by the east pond gives the OLD ROD only if you answer YES; the new tree border on the east edge; read the policeman, Nuzlocke girl, sign and House of Nuzlocke people for text that fits the box
 - [x] Route 22: walk through the one-tile gap in the top-east ledges and press A on the far-left grass tile of that strip (x 34, y 2): a POKé BALL; pressing A again finds nothing
 - [x] Route 2: walk north toward Viridian Forest; Picnicker SALLY (south of the Forest gate) spots you from up to 3 tiles away; after the battle her line shows on two lines
 - [x] Pallet Town: the south-east pond is light, clear water like Viridian City's ponds; you can still SURF and fish on it, and the edges look right
@@ -450,8 +461,8 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - [x] BERRY prices: Pewter BERRY HOUSE shows 200 for the status berries, 150 ORAN, 500 LEPPA; Celadon no longer sells ENIGMA BERRY
 - [x] OLD ROD in Viridian City and Pallet Town catches mostly POLIWAG, sometimes GOLDEEN, never REMORAID; elsewhere still GOLDEEN or REMORAID; the Viridian fisherman's line after giving the rod mentions POLIWAG
 - [x] BERRY HOUSES in Pewter, Vermilion and Celadon: the door mat looks whole like other buildings' and you can still leave normally; the Celadon ENIGMA fan says they're sold out
-- [ ] Pewter City grass: RATTATA 6–7, HOOTHOOT 7, SUNKERN 6–8, VULPIX 7–9
-- [ ] Viridian City school door: on a new game, before getting the POKéDEX, the teacher stands in front of the TRAINER SCHOOL door and talks about class being on break; you can't go in. After Oak gives you the POKéDEX she is gone and the door works
+- [x] **Tested 4 December (playthrough to LT. SURGE).** Pewter City grass: RATTATA 6–7, HOOTHOOT 7, SUNKERN 6–8, VULPIX 7–9
+- [x] **Tested 4 December (playthrough to LT. SURGE).** Viridian City school door: on a new game, before getting the POKéDEX, the teacher stands in front of the TRAINER SCHOOL door and talks about class being on break; you can't go in. After Oak gives you the POKéDEX she is gone and the door works
 - [x] New held items (1 December). Get them from the debug menu's "any item" option, numbers 52–61 (52 LIFE ORB, 53 CHOICE SPECS, 54 CHOICE SCARF, 55 FOCUS SASH, 56 EXPERT BELT, 57 MUSCLE BAND, 58 WISE GLASSES, 59 WIDE LENS, 60 ROCKY HELMET, 61 ASSAULT VEST). Suggested team: a level 20 mix such as IVYSAUR (special), NIDORINO (physical, contact) and a fast Pokémon like PIKACHU. Check: names, descriptions and icons in the Bag (all 10 real); LIFE ORB message and HP loss after each hit; CHOICE SPECS / SCARF lock you into one move and SCARF moves first more often; FOCUS SASH leaves 1 HP from full and disappears; ROCKY HELMET hurts a foe that uses Tackle or Scratch on you; ASSAULT VEST blocks Growl or Leech Seed with a message; Bag view and selling work
 - [ ] More items (1 December). Get them from the debug menu's "any item" option: QUICK BALL is 062; the EV berries are 153–158 (POMEG to TAMATO). Suggested team: any level 20+ Pokémon with some EVs (a few wild battles first), plus wild Pokémon to catch on Route 1 or 22.
   - Each EV berry, used from the BERRY POUCH on a Pokémon with EVs in that stat, says the stat was lowered; the IV/EV view shows 10 fewer; on a Pokémon with 0 EVs there it says it won't have an effect
@@ -460,14 +471,14 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - [x] Pewter Museum PIKACHU request (1 December, tested)
 - [x] Pewter Museum follow-ups (1 December, tested)
 - [x] Batch of 1 December afternoon (tested)
-- [ ] Small Pewter follow-ups (1 December): HOPPIP/SKIPLOOM/JUMPLUFF now right of each berry lady, still talkable across the counter; Route 2 grass one level higher (level 6 starter is enough to check); Pewter hiker mentions PARAS
+- [x] **Tested 4 December (playthrough to LT. SURGE).** Small Pewter follow-ups (1 December): HOPPIP/SKIPLOOM/JUMPLUFF now right of each berry lady, still talkable across the counter; Route 2 grass one level higher (level 6 starter is enough to check); Pewter hiker mentions PARAS
 - [ ] Pokédex buttons (1 December): on any page of a Pokémon's entry (the entry itself, area, BASE STATS, moves, evolution), SELECT plays the cry and the footer reads START EXIT, SELECT CRY (with room before A NEXT DATA); START closes the entry back to the list. Try it from the list and from a category (habitat) page
 - [x] Mt. Moon (1 December, tested). Suggested team: WARTORTLE 16, NIDORAN♂ 15, HOPPIP 14 (your Route 3 team carried forward; a GEODUDE caught on 1F is a good fourth).
   - 1F: two HIKER-looking people where the Youngster (x 13, y 17) and the Bug Catcher (x 36, y 30) stood are Ruin Maniacs MOONY (Diglett, Sandshrew, Geodude 12) and REMUS (Phanpy, Rhyhorn 12), with the Hiker chime and the FireRed Ruin Maniac picture; their lines fit the box
   - 1F teams: MARCOS Onix 11, Larvitar 13; KENT Ledyba 12, Paras 13; MIRIAM Hoppip, Sunkern 12; JOVAN Dunsparce 14 (Defense Curl, Rage, Glare, Yawn; Rollout was too strong); IRIS Clefairy 14
   - B2F teams: Grunts Rattata/Zubat 13, Houndour/Sentret/Hoothoot 11, Ekans 14, Paras/Sandshrew 13; MIGUEL Grimer 12, Porygon 13
   - Wild: 1F ZUBAT and GEODUDE 8–10, TEDDIURSA and PHANPY 11, PARAS 8–10, CLEFFA 10, rare CLEFAIRY 15; B2F ZUBAT 9/11, TEDDIURSA and PHANPY 11
-- [ ] Cerulean City (1 December; everything tested except Misty and the follow-ups below). Suggested team: WARTORTLE 20, NIDORINO 19, SKIPLOOM 19, GEODUDE 17.
+- [x] **Tested 4 December (playthrough to LT. SURGE).** Cerulean City (1 December; everything tested except Misty and the follow-ups below). Suggested team: WARTORTLE 20, NIDORINO 19, SKIPLOOM 19, GEODUDE 17.
   - Battle House: SHELLY, KEVIN and GALE are double battles; talking to one with only one healthy POKéMON gives their "come back with two" line; beating all three still gives the SHELL BELL
   - Misty: Corsola 21, Psyduck 20, Starmie 23 holding an ORAN BERRY; LUIS: Horsea 18, Seel 18
   - Rival on Route 22 (first fight): Pidgey 9 and starter 9; in Cerulean: Pidgeotto 18 (Shell Bell), Abra 15, Eevee 17, starter 18 (Oran Berry); his line afterwards says BILL gave him a rare POKéMON

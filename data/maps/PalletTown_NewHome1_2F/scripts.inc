@@ -35,6 +35,6 @@ RetroGamer_Text_0:
 RetroGamerSister_Text_0:
 # 13 "data/maps/PalletTown_NewHome1_2F/scripts.pory"
 	.string "My brother only plays old and boring\n"
-	.string "Nintendo games.\p"
+	.string "NINTENDO games.\p"
 	.string "Everyone knows that gaming on the PC\n"
 	.string "is the best!$"

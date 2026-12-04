@@ -1336,7 +1336,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdMiguel[] = {
     },
     {
         .iv = 0,
-        .lvl = 13,
+        .lvl = 14,
         .species = SPECIES_PORYGON,
     },
 };
@@ -5805,15 +5805,14 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderMisty[] = {
 static const struct TrainerMonItemCustomMoves sParty_LeaderLtSurge[] = {
     {
         .iv = 0,
-        .lvl = 23,
-        .secondAbility = TRUE, // Water Absorb
-        .species = SPECIES_LANTURN,
+        .lvl = 24,
+        .species = SPECIES_LANTURN, // Volt Absorb
         .heldItem = ITEM_NONE,
         .moves = {MOVE_BUBBLE_BEAM, MOVE_SHOCK_WAVE, MOVE_THUNDER_WAVE, MOVE_CONFUSE_RAY},
     },
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 25,
         .secondAbility = TRUE, // Static
         .species = SPECIES_VOLTORB,
         .heldItem = ITEM_FOCUS_BAND,
@@ -5828,7 +5827,7 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderLtSurge[] = {
     },
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 27,
         .species = SPECIES_RAICHU, // Static
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_SHOCK_WAVE, MOVE_DOUBLE_TEAM, MOVE_QUICK_ATTACK, MOVE_BRICK_BREAK},
@@ -6060,14 +6059,14 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GentlemanWalter[] = {
 static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneSquirtle[] = {
     {
         .iv = 50,
-        .lvl = 21,
+        .lvl = 22,
         .species = SPECIES_PIDGEOTTO,
         .heldItem = ITEM_SHELL_BELL,
         .moves = {MOVE_WING_ATTACK, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_GUST},
     },
     {
         .iv = 50,
-        .lvl = 19,
+        .lvl = 22,
         .species = SPECIES_KADABRA,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_PSYBEAM, MOVE_DISABLE, MOVE_FUTURE_SIGHT, MOVE_KINESIS},
@@ -6091,14 +6090,14 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneSquirtle[] = {
 static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneBulbasaur[] = {
     {
         .iv = 50,
-        .lvl = 21,
+        .lvl = 22,
         .species = SPECIES_PIDGEOTTO,
         .heldItem = ITEM_SHELL_BELL,
         .moves = {MOVE_WING_ATTACK, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_GUST},
     },
     {
         .iv = 50,
-        .lvl = 19,
+        .lvl = 22,
         .species = SPECIES_KADABRA,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_PSYBEAM, MOVE_DISABLE, MOVE_FUTURE_SIGHT, MOVE_KINESIS},
@@ -6122,14 +6121,14 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneBulbasaur[] = {
 static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneCharmander[] = {
     {
         .iv = 50,
-        .lvl = 21,
+        .lvl = 22,
         .species = SPECIES_PIDGEOTTO,
         .heldItem = ITEM_SHELL_BELL,
         .moves = {MOVE_WING_ATTACK, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_GUST},
     },
     {
         .iv = 50,
-        .lvl = 19,
+        .lvl = 22,
         .species = SPECIES_KADABRA,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_PSYBEAM, MOVE_DISABLE, MOVE_FUTURE_SIGHT, MOVE_KINESIS},

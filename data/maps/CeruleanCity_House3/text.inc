@@ -39,3 +39,13 @@ CeruleanCity_House3_Text_ThanksForTradingWithWife::
     .string "Thank you for trading POKéMON with\n"
     .string "my wife! She's taking good care of\l"
     .string "SMOOCHUM.$"
+
+CeruleanCity_House3_Text_TV::
+    .string "There's a movie on TV.\p"
+    .string "A man is being dragged before some\n"
+    .string "sort of martial artist. The man\l"
+    .string "taunts the martial artist.\p"
+    .string "The martial artist demands the man be\n"
+    .string "taken to Detroit.\p"
+    .string "Goodness! This is some sort of horror\n"
+    .string "movie!$"

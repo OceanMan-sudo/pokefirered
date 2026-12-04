@@ -20,7 +20,11 @@ script Route6_EventScript_NappingFatMan {
     if (var(VAR_RESULT) != 0) {
         if (flag(FLAG_ROUTE6_FAT_MAN_ASKED)) {
             buffernumberstring(STR_VAR_1, VAR_RESULT)
-            msgbox(format("Zzz… Huh? Those TRAINERS are still making a racket…\p{STR_VAR_1} of them left to quiet down. Zzz…"))
+            if (var(VAR_RESULT) == 1) {
+                msgbox(format("Zzz… Huh? There's still one TRAINER making a racket…\pJust one more to quiet down. Zzz…"))
+            } else {
+                msgbox(format("Zzz… Huh? Those TRAINERS are still making a racket…\p{STR_VAR_1} of them left to quiet down. Zzz…"))
+            }
             release
             end
         }

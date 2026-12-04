@@ -85,7 +85,7 @@ Not found in the wild in FireRed. Evolve Kabuto.
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
 | Swords Dance | Normal | Status | — | — | Viridian City |
-| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Mega Kick | Normal | Physical | 110 | 85 | Route 4 |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |

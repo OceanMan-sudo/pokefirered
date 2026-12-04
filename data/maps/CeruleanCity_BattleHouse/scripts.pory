@@ -6,8 +6,8 @@ script CeruleanCityBattleHouseClerk {
     if (flag(FLAG_0x0B4)) {
         msgbox(format("Congratulations on completing the CERULEAN CITY BATTLE HOUSE! We hope you enjoy your prize!"))
     } elif (defeated(TRAINER_SCHOOL_KID_SHELLY) && defeated(TRAINER_KINDLER_KEVIN) && defeated(TRAINER_GUITARIST_GALE)) {
-        msgbox(format("Congratulations on defeating every trainer in the CERULEAN CITY BATTLE HOUSE! Please accept this SHELL BELL as a reward for completing our challenge!"))
-        giveitem(ITEM_SHELL_BELL, 1)
+        msgbox(format("Congratulations on defeating every trainer in the CERULEAN CITY BATTLE HOUSE! Please accept this EXP. SHARE as a reward for completing our challenge!"))
+        giveitem(ITEM_EXP_SHARE, 1)
         msgbox(format("We do hope you enjoy your prize!"))
         setflag(FLAG_0x0B4)
     } else {
@@ -29,7 +29,7 @@ script NonTrainer {
 script NonTrainer2 {
     lock
     faceplayer
-    msgbox(format("There are new BATTLE HOUSE facilities spread across KANTO that offer really powerful items as prizes. The prize at this facility is the SHELL BELL, which heals a POKéMON a little every time it damages an opponent. Pretty convenient!"))
+    msgbox(format("There are new BATTLE HOUSE facilities spread across KANTO that offer really powerful items as prizes. The prize at this facility is the EXP. SHARE.\pGive it to a POKéMON to hold, and it gets a share of the EXP. points from every battle, even if it never comes out to fight.\pIt's great for training up a weak POKéMON!"))
     release
     end
 }

@@ -5,7 +5,8 @@ PalletTown_PlayersHouse_2F_Text_PlayedWithNES::
 
 PalletTown_PlayersHouse_2F_Text_PressLRForHelp::
     .string "It's a posted notice…\p"
-    .string "Hold the B Button to run.\p"
-    .string "To run without holding it, turn on\n"
-    .string "AUTO RUN in the OPTIONS menu!$"
+    .string "AUTO RUN is on! Hold the B Button to\n"
+    .string "walk instead.\p"
+    .string "You can turn AUTO RUN off in the\n"
+    .string "OPTIONS menu.$"
 

@@ -67,6 +67,15 @@ AI_CBM_CheckIfNegatesType::
 	if_equal ABILITY_LEVITATE, CheckIfLevitateCancelsGroundMove
 	goto AI_CheckBadMove_CheckSoundproof
 
+@ Gen 9: GRASS types are immune to powder and spore moves
+AI_CBM_CheckPowderVsGrass::
+	if_move MOVE_POISON_POWDER, Score_Minus10
+	if_move MOVE_STUN_SPORE, Score_Minus10
+	if_move MOVE_SLEEP_POWDER, Score_Minus10
+	if_move MOVE_SPORE, Score_Minus10
+	if_move MOVE_COTTON_SPORE, Score_Minus10
+	goto AI_CheckBadMove_CheckSoundproofAbility
+
 CheckIfVoltAbsorbCancelsElectric::
 	get_curr_move_type
 	if_equal_ TYPE_ELECTRIC, Score_Minus12
@@ -91,6 +100,11 @@ CheckIfLevitateCancelsGroundMove::
 	if_equal_ TYPE_GROUND, Score_Minus10
 
 AI_CheckBadMove_CheckSoundproof::
+	get_target_type1
+	if_equal TYPE_GRASS, AI_CBM_CheckPowderVsGrass
+	get_target_type2
+	if_equal TYPE_GRASS, AI_CBM_CheckPowderVsGrass
+AI_CheckBadMove_CheckSoundproofAbility::
 	get_ability AI_TARGET
 	if_equal ABILITY_SAP_SIPPER, CheckIfSapSipperCancelsGrass
 	if_equal ABILITY_LIGHTNING_ROD, CheckIfLightningRodCancelsElectric
@@ -429,6 +443,10 @@ AI_CBM_Reflect::
 
 AI_CBM_Paralyze::
 	if_type_effectiveness AI_EFFECTIVENESS_x0, Score_Minus10
+	get_target_type1
+	if_equal TYPE_ELECTRIC, Score_Minus10
+	get_target_type2
+	if_equal TYPE_ELECTRIC, Score_Minus10
 	get_ability AI_TARGET
 	if_equal ABILITY_LIMBER, Score_Minus10
 	if_status AI_TARGET, STATUS1_ANY, Score_Minus10

@@ -109,7 +109,7 @@ text ViridianCity_School_Text_OliverDefeat { format("My stat trick wasn't enough
 # Notebooks on the four desks: one tip each (the girl's own notebook makes her turn around)
 script ViridianCity_School_EventScript_Notebook {
     lockall
-    msgbox(format("Looked at the notebook!\pPress R in the field to switch between running and walking."))
+    msgbox(format("Looked at the notebook!\pA move's type doesn't decide if it's PHYSICAL or SPECIAL. Each move has its own category.\pCheck the icon next to a move in the summary to see which it is."))
     applymovement(LOCALID_LASS, Common_Movement_WalkInPlaceFasterUp)
     waitmovement(0)
     textcolor(NPC_TEXT_COLOR_FEMALE)

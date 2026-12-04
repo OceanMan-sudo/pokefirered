@@ -15,3 +15,9 @@ script PalletTown_NewHome1_1F_Man {
 	release
 	end
 }
+
+
+script PalletTown_NewHome1_1F_EventScript_TV {
+	msgbox(format("There's a movie on TV.\pAn anchorman with really great hair is delivering the news.\pHe's beloved by everyone in San Diego!"), MSGBOX_SIGN)
+	end
+}

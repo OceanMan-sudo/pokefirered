@@ -30,7 +30,7 @@ PewterCity_Text_BrockOnlySeriousTrainerHere::
     .string "There aren't many serious POKéMON\n"
     .string "TRAINERS here.\p"
     .string "They're all like BUG CATCHERS,\n"
-    .string "you know, just hobbyists.\p"
+    .string "you know, just jabronis.\p"
     .string "But PEWTER GYM's BROCK isn't like\n"
     .string "that, not one bit.$"
 

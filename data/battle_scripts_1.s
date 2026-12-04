@@ -1017,6 +1017,7 @@ BattleScript_EffectParalyze::
 	jumpifstatus2 BS_TARGET, STATUS2_SUBSTITUTE, BattleScript_ButItFailed
 	typecalc
 	jumpifmovehadnoeffect BattleScript_ButItFailed
+	jumpiftype BS_TARGET, TYPE_ELECTRIC, BattleScript_NotAffected
 	jumpifstatus BS_TARGET, STATUS1_PARALYSIS, BattleScript_AlreadyParalyzed
 	jumpifstatus BS_TARGET, STATUS1_ANY, BattleScript_ButItFailed
 	accuracycheck BattleScript_ButItFailed, ACC_CURR_MOVE
@@ -2134,6 +2135,12 @@ BattleScript_ButItFailed::
 	resultmessage
 	waitmessage B_WAIT_TIME_LONG
 	goto BattleScript_MoveEnd
+
+@ Gen 9: a powder or spore move used on a GRASS type
+BattleScript_PowderMoveNoEffect::
+	attackstring
+	ppreduce
+	goto BattleScript_NotAffected
 
 BattleScript_NotAffected::
 	pause B_WAIT_TIME_SHORT

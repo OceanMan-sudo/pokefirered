@@ -28,9 +28,12 @@ Route2_ViridianForest_NorthEntrance_Text_LeaderSomeLeft::
 	.string "waiting for you in the forest!$"
 
 Route2_ViridianForest_NorthEntrance_Text_LeaderOneLeft::
-	.string "You've beaten almost every TRAINER\n"
-	.string "in VIRIDIAN FOREST!\p"
-	.string "Just one more is left in there!$"
+	.string "Have you battled your way through\n"
+	.string "VIRIDIAN FOREST?\p"
+	.string "Beat every TRAINER in there and I'll\n"
+	.string "give you something nice.\p"
+	.string "There's just one TRAINER left waiting\n"
+	.string "for you in the forest!$"
 
 Route2_ViridianForest_NorthEntrance_Text_LeaderBeatEveryone::
 	.string "Whoa! You beat every TRAINER\n"

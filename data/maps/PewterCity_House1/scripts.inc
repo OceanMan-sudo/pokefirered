@@ -31,3 +31,7 @@ PewterCity_House1_EventScript_DoNidoranCry::
 	waitmoncry
 	call EventScript_RestorePrevTextColor
 	return
+
+PewterCity_House1_EventScript_TV::
+	msgbox PewterCity_House1_Text_TV, MSGBOX_SIGN
+	end

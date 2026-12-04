@@ -34,3 +34,7 @@ CeruleanCity_Mart_Items::
 	.2byte ITEM_NONE
 	release
 	end
+
+CeruleanCity_Mart_EventScript_PremierBallHint::
+	msgbox CeruleanCity_Mart_Text_PremierBallHint, MSGBOX_NPC
+	end

@@ -8,3 +8,7 @@ PewterCity_House2_EventScript_OldMan::
 PewterCity_House2_EventScript_LittleBoy::
 	msgbox PewterCity_House2_Text_MonsEasierCatchIfStatused, MSGBOX_NPC
 	end
+
+PewterCity_House2_EventScript_TV::
+	msgbox PewterCity_House2_Text_TV, MSGBOX_SIGN
+	end

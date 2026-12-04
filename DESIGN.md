@@ -37,7 +37,7 @@ The Options menu has a second page. Press **Down** past FRAME to reach it, and *
 | Battle style | Page 1 | **Set** | Set gives no free switch when the opponent sends out its next Pokémon |
 | Level cap | Page 2 | **On** | Shows the current cap beside ON |
 | Items vs trainers | Page 2 | **Off** | Off: your Bag cannot be used in trainer battles (this includes the first rival battle). Wild battles and held items work normally |
-| Auto run | Page 2 | **Off** | On: you run without holding B, and holding B walks |
+| Auto run | Page 2 | **On** (4 December) | On: you run without holding B, and holding B walks |
 
 A save made before these settings existed starts with the cap on, trainer battle items off and auto run off, and keeps the battle style it had.
 
@@ -58,6 +58,10 @@ A save made before these settings existed starts with the cap on, trainer battle
 
 ### Physical/Special split
 Each move is Physical, Special or Status on its own, whatever its type. An icon in the battle move menu shows which. Counter and Mirror Coat follow the category.
+
+### Type immunities (Generation 9, added 4 December)
+- Electric types can't be paralysed, by any move or ability.
+- Grass types are immune to powder and spore moves: Poison Powder, Stun Spore, Sleep Powder, Spore and Cotton Spore. Code: `IsPowderMove` and `Cmd_attackcanceler` in `src/battle_script_commands.c`.
 
 ### Fairy type
 Fairy follows Generation 6.

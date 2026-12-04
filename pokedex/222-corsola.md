@@ -28,7 +28,7 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Cerulean City | Grass | 18–19 | 5% |
-| Route 4 | Grass | 12 | 1% |
+| Route 4 | Grass | 14 | 1% |
 
 ## Level-up moves
 

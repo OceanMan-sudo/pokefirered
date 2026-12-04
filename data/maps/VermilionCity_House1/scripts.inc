@@ -115,6 +115,12 @@ VermillionCity_GoodRod_8:
 	goto VermillionCity_GoodRod_7
 
 
+VermilionCity_House1_EventScript_TV::
+# 63 "data/maps/VermilionCity_House1/scripts.pory"
+	msgbox VermilionCity_House1_EventScript_TV_Text_0, MSGBOX_SIGN
+	end
+
+
 VermillionCity_GoodRod_Text_0:
 # 41 "data/maps/VermilionCity_House1/scripts.pory"
 	.string "The GOOD ROD will net you rarer\n"
@@ -149,3 +155,13 @@ VermillionCity_GoodRod_Text_4:
 	.string "POKéMON! With it, you can fish in\l"
 	.string "the waters and discover all sorts\l"
 	.string "of amazing catches. Happy fishing!$"
+
+VermilionCity_House1_EventScript_TV_Text_0:
+# 63 "data/maps/VermilionCity_House1/scripts.pory"
+	.string "There's a show on TV.\p"
+	.string "A talking sponge is cooking a burger\n"
+	.string "for a very large and very ugly\l"
+	.string "bass.\p"
+	.string "Hopefully the sponge doesn't forget\n"
+	.string "the pickles this time.\p"
+	.string "…It's a cartoon!$"

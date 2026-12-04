@@ -58,6 +58,7 @@ Not found in the wild in FireRed. Evolve Tyrogue.
 | TM08 | Bulk Up | Fighting | Status | — | — |
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
@@ -78,7 +79,7 @@ Not found in the wild in FireRed. Evolve Tyrogue.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Mega Kick | Normal | Physical | 120 | 90 | Route 4 |
+| Mega Kick | Normal | Physical | 110 | 85 | Route 4 |
 | Body Slam | Normal | Physical | 85 | 100 | Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
@@ -96,5 +97,5 @@ See the first stage of its family.
 
 - **Abilities:** Intimidate → Intimidate or Technician
 - **Level-up moves:** rebuilt; added Mach Punch, Close Combat
-- **TMs and HMs:** added TM40 Aerial Ace, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM40 Aerial Ace, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast

@@ -21,7 +21,11 @@ script Route11_EventScript_SurveyScientist {
     specialvar(VAR_RESULT, CountUncaughtGrassSpecies)
     if (var(VAR_RESULT) != 0) {
         buffernumberstring(STR_VAR_1, VAR_RESULT)
-        msgbox(format("Hello! I'm doing a survey of the POKéMON that live on ROUTE 11.\pOh! Is that a POKéDEX you have there?\pCould you catch one of every POKéMON in the grass here? Then I can examine your POKéDEX for data.\pYou still have {STR_VAR_1} kinds to catch."))
+        if (var(VAR_RESULT) == 1) {
+            msgbox(format("Hello! I'm doing a survey of the POKéMON that live on ROUTE 11.\pOh! Is that a POKéDEX you have there?\pCould you catch one of every POKéMON in the grass here? Then I can examine your POKéDEX for data.\pYou still have one kind left to catch."))
+        } else {
+            msgbox(format("Hello! I'm doing a survey of the POKéMON that live on ROUTE 11.\pOh! Is that a POKéDEX you have there?\pCould you catch one of every POKéMON in the grass here? Then I can examine your POKéDEX for data.\pYou still have {STR_VAR_1} kinds to catch."))
+        }
         release
         end
     }

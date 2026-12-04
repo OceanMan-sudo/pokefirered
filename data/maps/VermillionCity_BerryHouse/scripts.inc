@@ -67,36 +67,38 @@ VermillionBerrySister::
 # 42 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 VermillionBerryHouse_Mart::
 # 43 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_FIGY_BERRY
+    .2byte ITEM_CHERI_BERRY
 # 44 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_WIKI_BERRY
+    .2byte ITEM_FIGY_BERRY
 # 45 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_MAGO_BERRY
+    .2byte ITEM_WIKI_BERRY
 # 46 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_AGUAV_BERRY
+    .2byte ITEM_MAGO_BERRY
 # 47 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_IAPAPA_BERRY
+    .2byte ITEM_AGUAV_BERRY
 # 48 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_ORAN_BERRY
+    .2byte ITEM_IAPAPA_BERRY
 # 49 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_NONE
+    .2byte ITEM_ORAN_BERRY
 # 50 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    release
+    .2byte ITEM_NONE
 # 51 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+    release
+# 52 "data/maps/VermillionCity_BerryHouse/scripts.pory"
     end
 
 VermillionBerryHouse_Skiploom::
-# 56 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-	lock
 # 57 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-	faceplayer
+	lock
 # 58 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-	playmoncry SPECIES_SKIPLOOM, CRY_MODE_NORMAL
+	faceplayer
 # 59 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-	msgbox VermillionBerryHouse_Skiploom_Text_0
+	playmoncry SPECIES_SKIPLOOM, CRY_MODE_NORMAL
 # 60 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-	waitmoncry
+	msgbox VermillionBerryHouse_Skiploom_Text_0
 # 61 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	waitmoncry
+# 62 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	release
 	end
 
@@ -115,9 +117,8 @@ VermillionBerryHouse_Sailor_Text_0:
 # 24 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	.string "Have you been on board the S.S.\n"
 	.string "ANNE? There are lots of tough\l"
-	.string "TRAINERS on the ship, so I make\l"
-	.string "sure to stock up on BERRIES just in\l"
-	.string "case.$"
+	.string "TRAINERS on the ship. I make sure\l"
+	.string "to stock up on BERRIES just in case.$"
 
 VermillionBerrySister_Text_0:
 # 32 "data/maps/VermillionCity_BerryHouse/scripts.pory"
@@ -129,5 +130,5 @@ VermillionBerrySister_Text_1:
 	.string "Please come again!$"
 
 VermillionBerryHouse_Skiploom_Text_0:
-# 59 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 60 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	.string "SKIPLOOM: Skip-loom!$"

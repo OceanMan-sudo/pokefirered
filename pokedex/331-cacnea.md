@@ -55,6 +55,7 @@ Not found in the wild in FireRed.
 | TM09 | Bullet Seed | Grass | Physical | 25 | 100 |
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
@@ -107,5 +108,5 @@ Not found in the wild in FireRed.
 
 ## Changed from FireRed
 
-- **TMs and HMs:** added TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM31 Brick Break, TM43 Bulldoze, TM46 Thief, TM49 Dark Pulse; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM31 Brick Break, TM43 Bulldoze, TM46 Thief, TM49 Dark Pulse; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb, Thunderpunch

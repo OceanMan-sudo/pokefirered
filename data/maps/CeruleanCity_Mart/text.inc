@@ -12,3 +12,9 @@ CeruleanCity_Mart_Text_DoYouKnowAboutRareCandy::
     .string "I think it makes POKéMON grow\n"
     .string "very quickly all of a sudden.$"
 
+
+CeruleanCity_Mart_Text_PremierBallHint::
+    .string "Here's an old shopper's secret!\p"
+    .string "When you buy POKé BALLS, buy ten at\n"
+    .string "a time and see what happens.\p"
+    .string "The clerks here are very generous!$"

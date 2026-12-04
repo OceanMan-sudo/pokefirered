@@ -63,7 +63,7 @@ static void SetDefaultRules(void)
     gSaveBlock2Ptr->optionsBattleStyle = OPTIONS_BATTLE_STYLE_SET;
     gSaveBlock2Ptr->optionsLevelCapOff = FALSE;
     gSaveBlock2Ptr->optionsTrainerItemsOn = FALSE;
-    gSaveBlock2Ptr->optionsAutoRun = FALSE;
+    gSaveBlock2Ptr->optionsAutoRun = TRUE; // on by default (owner, 4 December)
 }
 
 static void SetDefaultOptions(void)

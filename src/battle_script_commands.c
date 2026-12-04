@@ -817,6 +817,21 @@ static const u8 sBallCatchBonuses[] =
 // unused
 ALIGNED(4) static const u8 sJPText_Turn[] = _("ターン");
 
+// Gen 9: Grass types are immune to powder and spore moves (owner, 4 December)
+static bool8 IsPowderMove(u16 move)
+{
+    switch (move)
+    {
+    case MOVE_POISON_POWDER:
+    case MOVE_STUN_SPORE:
+    case MOVE_SLEEP_POWDER:
+    case MOVE_SPORE:
+    case MOVE_COTTON_SPORE:
+        return TRUE;
+    }
+    return FALSE;
+}
+
 static void Cmd_attackcanceler(void)
 {
     s32 i;
@@ -904,6 +919,11 @@ static void Cmd_attackcanceler(void)
         gLastHitByType[gBattlerTarget] = 0;
         gBattleCommunication[MISS_TYPE] = B_MSG_PROTECTED;
         gBattlescriptCurrInstr++;
+    }
+    else if (IsPowderMove(gCurrentMove) && gBattlerTarget != gBattlerAttacker
+          && IS_BATTLER_OF_TYPE(gBattlerTarget, TYPE_GRASS))
+    {
+        gBattlescriptCurrInstr = BattleScript_PowderMoveNoEffect;
     }
     else
     {
@@ -2392,6 +2412,8 @@ void SetMoveEffect(bool8 primary, u8 certain)
                 else
                     break;
             }
+            if (IS_BATTLER_OF_TYPE(gEffectBattler, TYPE_ELECTRIC)) // Gen 9: Electric types can't be paralyzed
+                break;
             if (gBattleMons[gEffectBattler].status1)
                 break;
 

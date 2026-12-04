@@ -31,7 +31,7 @@ CeruleanCityBattleHouseClerk_3:
 # 9 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_1
 # 10 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
-	giveitem ITEM_SHELL_BELL, 1
+	giveitem ITEM_EXP_SHARE, 1
 # 11 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_2
 # 12 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
@@ -116,7 +116,7 @@ CeruleanCityBattleHouseClerk_Text_1:
 	.string "Congratulations on defeating every\n"
 	.string "trainer in the CERULEAN CITY\l"
 	.string "BATTLE HOUSE! Please accept this\l"
-	.string "SHELL BELL as a reward for\l"
+	.string "EXP. SHARE as a reward for\l"
 	.string "completing our challenge!$"
 
 CeruleanCityBattleHouseClerk_Text_2:
@@ -148,10 +148,13 @@ NonTrainer2_Text_0:
 	.string "facilities spread across KANTO that\l"
 	.string "offer really powerful items as\l"
 	.string "prizes. The prize at this facility\l"
-	.string "is the SHELL BELL, which heals a\l"
-	.string "POKéMON a little every time it\l"
-	.string "damages an opponent. Pretty\l"
-	.string "convenient!$"
+	.string "is the EXP. SHARE.\p"
+	.string "Give it to a POKéMON to hold, and it\n"
+	.string "gets a share of the EXP. points\l"
+	.string "from every battle, even if it never\l"
+	.string "comes out to fight.\p"
+	.string "It's great for training up a weak\n"
+	.string "POKéMON!$"
 
 CeruleanCity_BattleHouse_EventScript_FamiliarDesign_Text_0:
 # 38 "data/maps/CeruleanCity_BattleHouse/scripts.pory"

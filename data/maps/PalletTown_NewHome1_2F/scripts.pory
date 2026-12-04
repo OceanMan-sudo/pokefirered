@@ -10,7 +10,7 @@ script RetroGamer {
 script RetroGamerSister {
 	lock
 	faceplayer
-	msgbox(format("My brother only plays old and boring Nintendo games.\pEveryone knows that gaming on the PC is the best!"))
+	msgbox(format("My brother only plays old and boring NINTENDO games.\pEveryone knows that gaming on the PC is the best!"))
 	release
 	end
 }

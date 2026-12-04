@@ -103,3 +103,10 @@ ViridianForest_Text_LeavingViridianForest::
     .string "LEAVING VIRIDIAN FOREST\n"
     .string "PEWTER CITY AHEAD$"
 
+
+ViridianForest_Text_PidgeottoRocker::
+    .string "I'm looking for a PIDGEOTTO. They\n"
+    .string "live in this forest, but they're\l"
+    .string "particularly rare.\p"
+    .string "I've been searching all day and\n"
+    .string "haven't seen a single feather!$"

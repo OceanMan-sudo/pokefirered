@@ -11,3 +11,8 @@ script CeruleanCity_AlwaysBeenHere_EventScript_JustAHouse {
     msgbox(format("KANTO is really odd in a lot of ways. You can just barge into anyone's home, no questions asked, and expect the owners to give you something. That's what you're doing now, isn't it? Do you expect something from me? Well, I've got nothing. Sometimes a house is just a house!"), MSGBOX_NPC)
     end
 }
+
+script CeruleanCity_AlwaysBeenHere_EventScript_TV {
+	msgbox(format("There's a show on TV.\pA nice man with a perm haircut is painting a few happy trees.\pHe's smacking the devil out of that brush!"), MSGBOX_SIGN)
+	end
+}

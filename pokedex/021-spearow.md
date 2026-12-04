@@ -29,7 +29,7 @@
 |---|---|---|---|
 | Route 22 | Grass | 2–5 | 29% |
 | Route 3 | Grass | 8–10 | 25% |
-| Route 4 | Grass | 10–13 | 14% |
+| Route 4 | Grass | 12–15 | 14% |
 | Route 9 | Grass | 16 | 20% |
 | Seven Island Sevault Canyon Entrance | Grass | 44 | 20% |
 | Six Island Ruin Valley | Grass | 44 | 20% |
