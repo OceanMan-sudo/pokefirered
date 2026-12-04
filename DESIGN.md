@@ -44,7 +44,7 @@ A save made before these settings existed starts with the cap on, trainer battle
 ### Level cap
 | Badges | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|
-| Cap | 14 | 23 | 26 | 34 | 43 | 44 | 46 | 50 | 63 |
+| Cap | 14 | 23 | 27 | 34 | 43 | 44 | 46 | 50 | 63 |
 
 - The cap counts badges, whatever order you got them in. The whole League uses 63.
 - It lifts after you first beat the Champion.

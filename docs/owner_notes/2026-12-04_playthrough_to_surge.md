@@ -5,14 +5,14 @@ The owner played a new game to LT. SURGE: no game-breaking bugs; the VS SEEKER, 
 ## How each note was handled
 
 - Pallet TVs: the two-floor house has a TV on both floors; the anchorman is on the **1F** TV (living room). The 2F TV (the retro gamer's) keeps the shared "POKéMON on TV" line.
-- Mt. Moon "buff the PORYGON trainer": read as PORYGON +1 level (13 → 14) only; GRIMER 12 unchanged. Ask if more was wanted.
+- Mt. Moon "buff the PORYGON trainer": read as PORYGON +1 level (13 → 14) only; GRIMER 12 unchanged. The owner confirmed that was enough.
 - Routes 4, 24, 25: FireRed **grass** tables +2. Water and fishing (shared rod tiers) unchanged.
 - Gen 9 rules: done in C and battle scripts, plus AI checks.
-- FAE VOICE: the 23 Human-Like species that lacked it. The baby forms (SMOOCHUM, ELEKID, MAGBY, TYROGUE) are in the No Eggs group, so they were not added.
+- FAE VOICE: the 23 Human-Like species that lacked it. The baby forms (SMOOCHUM, ELEKID, MAGBY, TYROGUE) are in the No Eggs group, so at first they were not added; the owner then asked for them too.
 - "1 kinds": fixed for the Route 5 card shop and the Route 11 scientist; Route 6's fat man also got a one-left line. Routes 8, 13, 25 and the Dojo already had one-left lines.
 - S.S. ANNE rival: PIDGEOTTO 22, KADABRA 22 (EEVEE 23 and starter 24 already set).
 - Dock: the 3 December change had turned the gangway warps off. They now lead to the harbour (SSAnne_Exterior, where the truck is), and the harbour's warp onto the ship (32, 14) turns into plain pier once the ship has sailed.
-- SURGE: LANTURN 24 with VOLT ABSORB (first ability), VOLTORB 25, ELEKID 24, RAICHU 27 (one above the badge-3 cap of 26).
+- SURGE: LANTURN 24 with VOLT ABSORB (first ability), VOLTORB 25, ELEKID 24, RAICHU 27. The owner then set the rule that caps follow the leader's ace, so the 2-badge cap is now 27.
 
 ## The notes as sent
 

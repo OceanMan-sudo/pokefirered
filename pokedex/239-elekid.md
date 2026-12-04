@@ -53,6 +53,7 @@
 | TM06 | Toxic | Poison | Status | — | 85 |
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM12 | Taunt | Dark | Status | — | 100 |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
@@ -107,5 +108,5 @@
 
 - **Abilities:** Static → Static or Vital Spirit
 - **Level-up moves:** rebuilt; added Helping Hand, Thundershock, Low Kick, Thunder Wave; removed Thunder
-- **TMs and HMs:** added TM12 Taunt, TM20 Thunder Wave; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM12 Taunt, TM15 Fae Voice, TM20 Thunder Wave; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch

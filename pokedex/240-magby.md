@@ -53,6 +53,7 @@
 | TM06 | Toxic | Poison | Status | — | 85 |
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM21 | Poison Jab | Poison | Physical | 80 | 100 |
 | TM23 | Iron Tail | Steel | Physical | 100 | 85 |
@@ -107,5 +108,5 @@
 
 - **Abilities:** Flame Body → Flame Body or Vital Spirit
 - **Level-up moves:** rebuilt; added Helping Hand, Fire Spin, Faint Attack, Sludge; removed Fire Blast, Sunny Day
-- **TMs and HMs:** added TM21 Poison Jab, TM45 Will-O-Wisp, TM50 Overheat; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM21 Poison Jab, TM45 Will-O-Wisp, TM50 Overheat; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Thunderpunch

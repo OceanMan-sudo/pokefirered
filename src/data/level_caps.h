@@ -8,7 +8,7 @@ static const u8 sLevelCaps[NUM_BADGES + 1] =
 {
     14, // 0 badges (next: Brock)
     23, // 1 badge  (next: Misty)
-    26, // 2 badges (next: Lt. Surge)
+    27, // 2 badges (next: Lt. Surge)
     34, // 3 badges (next: Erika)
     43, // 4 badges (next: Koga)
     44, // 5 badges (next: Sabrina)

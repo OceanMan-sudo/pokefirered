@@ -60,6 +60,7 @@
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM13 | Ice Beam | Ice | Special | 95 | 100 |
 | TM14 | Blizzard | Ice | Special | 120 | 75 |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
@@ -106,5 +107,5 @@
 
 - **Abilities:** Oblivious → Oblivious or Cute Charm
 - **Level-up moves:** rebuilt; added Helping Hand, Lovely Kiss, Doubleslap, Ice Punch, Psybeam, Drain Punch, Body Slam, Encore; removed Blizzard, Confusion, Sing, Sweet Kiss
-- **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **TMs and HMs:** added TM15 Fae Voice; removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
 - **Tutor moves:** added Ice Punch, Icy Wind

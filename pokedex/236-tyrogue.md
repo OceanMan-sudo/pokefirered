@@ -51,6 +51,7 @@
 | TM08 | Bulk Up | Fighting | Status | — | — |
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM18 | Rain Dance | Water | Status | — | — |
 | TM26 | Earthquake | Ground | Physical | 100 | 100 |
@@ -95,4 +96,4 @@
 
 - **Abilities:** Guts → Guts or Vital Spirit
 - **Level-up moves:** rebuilt; added Fake Out, Helping Hand, Foresight, Double Kick, Karate Chop
-- **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract

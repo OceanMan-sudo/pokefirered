@@ -26,7 +26,6 @@
 
 ## Suggested and not yet answered
 
-- 4 December: is MIGUEL's PORYGON +1 level the whole "buff", or should GRIMER/moves change too? Should the No Eggs babies (SMOOCHUM, ELEKID, MAGBY, TYROGUE) also get FAE VOICE?
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 
