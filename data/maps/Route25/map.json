@@ -221,7 +221,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OCTILLERY",
       "x": 60,
-      "y": 9,
+      "y": 11,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
