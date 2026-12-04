@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **S.S. ANNE tested 3 December** ([plan](docs/owner_notes/2026-12-03_ss_anne.md)); three small follow-ups to check (TREVOR's line, rival EEVEE 23, Route 11 TM31: see [TODO.md](TODO.md#waiting-to-be-tested)). Vermilion is still to test too (the dock after the S.S. ANNE is the critical check) |
+| Current focus | **Route 11 scientist and card trader added 4 December**; the owner is testing a new game up to LT. SURGE. **S.S. ANNE tested 3 December** ([plan](docs/owner_notes/2026-12-03_ss_anne.md)); three small follow-ups to check (TREVOR's line, rival EEVEE 23, Route 11 TM31: see [TODO.md](TODO.md#waiting-to-be-tested)). Vermilion is still to test too (the dock after the S.S. ANNE is the critical check) |
 | Next step | Quick check of the S.S. ANNE follow-ups. Then the owner's fresh playthrough to badge 3 tests everything, including the VS SEEKER, the dock after the S.S. ANNE and the gym (the rest of Vermilion tested fine, 3 December). Still open: the egg move / Gen 1–2 TM removal list, and the tutor NPC swaps listed in TODO |
 | Last finished | S.S. ANNE rework and TM21 POISON JAB (3 December, light checks, not built here). Before that: Vermilion City, the gym, its earlier-area fixes (Viridian school, Diglett's Cave, Route 2) and the first VS SEEKER rematch tier (3 December, not built here: no ARM toolchain in the cloud workspace; scripts and C checked) |
 
@@ -38,7 +38,7 @@
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
 - New 30 November: Pewter City grass levels, the Viridian school teacher on break and the playthrough fixes (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - New 1 December: EV berries, PREMIER BALL bonus, the R button last-ball throw, the POKéDEX START/SELECT buttons, and the 1 December afternoon batch (fossil evolution levels, PC order, Rapid Spin, Pewter picnicker and museum old man, HOPPIP line sprites) (QUICK BALL and BASE STATS passed) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
-- Passed 3 December: the S.S. ANNE batch and TM21 POISON JAB. New 3 December: the S.S. ANNE follow-ups; the Vermilion batch (town, gym, dock, trades, fan club, Diglett's Cave, Route 2, VS SEEKER rematches) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
+- Passed 3 December: the S.S. ANNE batch and TM21 POISON JAB. New: Route 11 scientist and card trader (4 December); the S.S. ANNE follow-ups; the Vermilion batch (town, gym, dock, trades, fan club, Diglett's Cave, Route 2, VS SEEKER rematches) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - Still open: the move relearner with more than 20 moves, Generation 2 and the one-level shifts, Ledian's TM48, the Bulldoze animation after its fix, Fae Voice on the seven Fairy types and the Whismur line, the rebuilt families beyond the spot checks, and BUG-19.
 - The full list is every "Not yet tested" row in [CHANGELOG.md](CHANGELOG.md), with steps under "Waiting to be tested" in [TODO.md](TODO.md).
 

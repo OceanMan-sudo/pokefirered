@@ -6,13 +6,13 @@ Route11_EventScript_DiglettsCaveSign::
 	end
 `
 
-# By DIGLETT'S CAVE: a POKéMON CENTER nurse surveying the route. Catch every Route 11 grass
-# POKéMON (CountUncaughtGrassSpecies) and she gives the LUCKY EGG (owner, 2 December).
-script Route11_EventScript_SurveyNurse {
+# By DIGLETT'S CAVE: a scientist surveying the route's POKéMON (was a nurse until 4 December). Catch every
+# Route 11 grass POKéMON (CountUncaughtGrassSpecies) and he gives the LUCKY EGG (owner, 2 December).
+script Route11_EventScript_SurveyScientist {
     lock
     faceplayer
     if (flag(FLAG_GOT_LUCKY_EGG)) {
-        msgbox(format("Thanks to your POKéDEX data, our medicine is getting better every day. Take good care of your POKéMON!"))
+        msgbox(format("Thanks to your POKéDEX data, my survey of ROUTE 11 is complete. Take good care of your POKéMON!"))
         release
         end
     }
@@ -21,11 +21,11 @@ script Route11_EventScript_SurveyNurse {
     specialvar(VAR_RESULT, CountUncaughtGrassSpecies)
     if (var(VAR_RESULT) != 0) {
         buffernumberstring(STR_VAR_1, VAR_RESULT)
-        msgbox(format("Hello! I'm from the POKéMON CENTER. We're surveying the POKéMON on this route to help improve our medicine.\pCould you catch one of every POKéMON in the grass here? Then I can review your POKéDEX data.\pYou still have {STR_VAR_1} kinds to catch."))
+        msgbox(format("Hello! I'm doing a survey of the POKéMON that live on ROUTE 11.\pOh! Is that a POKéDEX you have there?\pCould you catch one of every POKéMON in the grass here? Then I can examine your POKéDEX for data.\pYou still have {STR_VAR_1} kinds to catch."))
         release
         end
     }
-    msgbox(format("Oh! You've caught every POKéMON in the grass here! May I see your POKéDEX?\p… … …\pThis data is wonderful! Please take this as thanks. It's a LUCKY EGG!"))
+    msgbox(format("Oh! You've caught every POKéMON in the grass here! May I see your POKéDEX?\p… … …\pThis data is perfect for my survey! Please take this as thanks. It's a LUCKY EGG!"))
     checkitemspace(ITEM_LUCKY_EGG, 1)
     if (var(VAR_RESULT) == FALSE) {
         msgbox(format("Oh, your BAG is full. Come back when you have room."))
@@ -35,6 +35,46 @@ script Route11_EventScript_SurveyNurse {
     giveitem(ITEM_LUCKY_EGG)
     setflag(FLAG_GOT_LUCKY_EGG)
     msgbox(format("A POKéMON holding a LUCKY EGG earns extra EXP. Points in battle!"))
+    release
+    end
+}
+
+# Card trading quest (owner, 4 December): this YOUNGSTER trades his STARMIE CARD for the RATTATA CARD
+# from the Route 5 card shop. FLAG_TRADED_RATTATA_CARD is set once the trade is done.
+script Route11_EventScript_CardTrader {
+    lock
+    faceplayer
+    if (flag(FLAG_TRADED_RATTATA_CARD)) {
+        msgbox(format("My RATTATA is different from regular RATTATA. It's like my RATTATA is in the top percentage of all RATTATA."))
+        release
+        end
+    }
+    checkitem(ITEM_RATTATA_CARD, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("RATTATA is so cool! I take my RATTATA everywhere.\pHey, do you have a RATTATA card? I'd trade you my STARMIE card for it!"))
+        release
+        end
+    }
+    msgbox(format("RATTATA is so cool! I take my RATTATA everywhere.\pHey, do you have a RATTATA card? I'll trade you my STARMIE card for it!"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Aw, I get it. I'd hang on to a cool RATTATA card too!"))
+        release
+        end
+    }
+    removeitem(ITEM_RATTATA_CARD)
+    giveitem(ITEM_STARMIE_CARD)
+    setflag(FLAG_TRADED_RATTATA_CARD)
+    msgbox(format("All right! You take STARMIE. Wait until RATTATA sees this!"))
+    release
+    end
+}
+
+script Route11_EventScript_CardTraderRattata {
+    lock
+    faceplayer
+    playmoncry(SPECIES_RATTATA, CRY_MODE_NORMAL)
+    msgbox(format("RATTATA: Rattat!"))
+    waitmoncry
     release
     end
 }

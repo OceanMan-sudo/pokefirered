@@ -478,6 +478,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_BUTTERFREE                     0x1124
 #define OBJ_EVENT_PAL_TAG_MR_MIME                        0x1125
 #define OBJ_EVENT_PAL_TAG_TEDDIURSA                      0x1126
+#define OBJ_EVENT_PAL_TAG_RATTATA                        0x1127
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -519,6 +520,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Butterfree,              OBJ_EVENT_PAL_TAG_BUTTERFREE},
     {gObjectEventPal_MrMime,                  OBJ_EVENT_PAL_TAG_MR_MIME},
     {gObjectEventPal_Teddiursa,               OBJ_EVENT_PAL_TAG_TEDDIURSA},
+    {gObjectEventPal_Rattata,                 OBJ_EVENT_PAL_TAG_RATTATA},
     {},
 };
 

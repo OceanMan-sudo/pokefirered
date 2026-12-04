@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (3 December 2026): `FLAG_0x0C8` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (3 December 2026): `FLAG_0x0C9` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -33,6 +33,7 @@ Free and checked (3 December 2026): `FLAG_0x0C8` and up (check before using them
 | 0x0C5 | `FLAG_GOT_DIGLETTS_CAVE_SMOKE_BALL` (was `FLAG_0x0C5`) | Diglett's Cave (Vermilion side) OLD MAN gave the SMOKE BALL |
 | 0x0C6 | `FLAG_GOT_FAN_CLUB_TM27` (was `FLAG_0x0C6`) | Vermilion fan club BEAUTY gave TM27 for a fully friendly POKéMON |
 | 0x0C7 | `FLAG_CUT_TREE_VERMILION` (was `FLAG_0x0C7`) | Vermilion City Cut tree by the GYM stays cut once cut |
+| 0x0C8 | `FLAG_TRADED_RATTATA_CARD` (was `FLAG_0x0C8`) | Route 11 YOUNGSTER traded his STARMIE CARD for the RATTATA CARD |
 
 Variables (also saved):
 

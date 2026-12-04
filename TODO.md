@@ -414,6 +414,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Route 11 (4 December): the scientist by DIGLETT'S CAVE (was the nurse) talks about his survey and your POKéDEX; the LUCKY EGG reward works as before. The YOUNGSTER at the top: without the RATTATA CARD he only talks; with it, NO keeps the card, YES swaps it for the STARMIE CARD (check the KEY ITEMS pocket) and he then says the "top percentage" line. His RATTATA (new sprite) faces down, cries and counts as seen.
 - [ ] S.S. ANNE follow-ups (3 December): TREVOR on the deck says only "Ahoy there. Are ye seasick?"; the rival's EEVEE is level 23; Route 11's item ball that held a GREAT BALL now gives TM31 BRICK BREAK.
 - [x] S.S. ANNE (tested 3 December; follow-ups below, [plan](docs/owner_notes/2026-12-03_ss_anne.md)). Suggested team, before LT. SURGE: WARTORTLE 25, NIDORINO 24, SKIPLOOM 24, DIGLETT 22, PIDGEOTTO 23 (cap 26).
   - Trainers' new teams: 1F ANN, TYLER, THOMAS; B1F PHILLIP, BARNY, HUEY, DYLAN (his new lines); 2F DALE, BROOKS, LAMAR; deck EDMOND.

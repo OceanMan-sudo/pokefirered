@@ -215,7 +215,7 @@
 #define FLAG_GOT_DIGLETTS_CAVE_SMOKE_BALL 0x0C5 // was FLAG_0x0C5: old man at the Vermilion-side entrance gave the SMOKE BALL
 #define FLAG_GOT_FAN_CLUB_TM27   0x0C6 // was FLAG_0x0C6: Vermilion POKeMON Fan Club friendship checker gave TM27
 #define FLAG_CUT_TREE_VERMILION  0x0C7 // was FLAG_0x0C7: Vermilion City Cut tree by the GYM stays cut once cut
-#define FLAG_0x0C8               0x0C8
+#define FLAG_TRADED_RATTATA_CARD 0x0C8 // was FLAG_0x0C8: Route 11 YOUNGSTER traded his STARMIE CARD for the RATTATA CARD
 #define FLAG_0x0C9               0x0C9
 #define FLAG_0x0CA               0x0CA
 #define FLAG_0x0CB               0x0CB
