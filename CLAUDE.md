@@ -2,7 +2,7 @@
 
 A Pokémon FireRed ROM hack built on the [pret/pokefirered](https://github.com/pret/pokefirered) decompilation. An in-game character calls it "Super POKéMON FireRed II Turbo HD Remix".
 
-Related files: [STATUS.md](STATUS.md) (where things stand: **read first**) · [DESIGN.md](DESIGN.md) (how the game plays) · [TODO.md](TODO.md) (roadmap) · [CHANGELOG.md](CHANGELOG.md) (what changed) · [BUGS.md](BUGS.md) (known problems) · [LEARNSETS.md](LEARNSETS.md) (movesets, abilities and rebalancing: **read before that work**) · [FLAGS.md](FLAGS.md) (every save flag the hack uses: **update it whenever a flag is taken**) · [ITEMS.md](ITEMS.md) and [TM_OVERVIEW.md](TM_OVERVIEW.md) (where held items and TMs are, and every TM now and in the original game; both are written by `python3 dev_scripts/item_locations.py`: **rerun it whenever a TM's move, place or way of getting it changes**, or an item moves) · [CREDITS.md](CREDITS.md) (outside art and code to credit: **add a line whenever some is used**) · [SYSTEMS.md](SYSTEMS.md) (where each custom system lives: **read before changing one**)
+Related files: [STATUS.md](STATUS.md) (where things stand: **read first**) · [DESIGN.md](DESIGN.md) (how the game plays) · [TODO.md](TODO.md) (roadmap) · [CHANGELOG.md](CHANGELOG.md) (what changed) · [BUGS.md](BUGS.md) (known problems) · [LEARNSETS.md](LEARNSETS.md) (movesets, abilities and rebalancing: **read before that work**) · [FLAGS.md](FLAGS.md) (every save flag the hack uses: **update it whenever a flag is taken**) · [ITEMS.md](ITEMS.md) and [TM_OVERVIEW.md](TM_OVERVIEW.md) (where held items and TMs are, and every TM now and in the original game; both are written by `python3 dev_scripts/item_locations.py`: **rerun it whenever a TM's move, place or way of getting it changes**, or an item moves) · [MOVES.md](MOVES.md) (every move's power, accuracy and effect; written by `python3 dev_scripts/move_list.py`: **rerun it whenever a move's data, name or description changes**, or a move is added) · [CREDITS.md](CREDITS.md) (outside art and code to credit: **add a line whenever some is used**) · [SYSTEMS.md](SYSTEMS.md) (where each custom system lives: **read before changing one**)
 
 ## Working agreements
 
@@ -90,7 +90,7 @@ Build, open `pokefirered.gba` in an emulator, and check the feature. If you save
 | Egg moves | `src/data/pokemon/egg_moves.h` |
 | Evolutions | `src/data/pokemon/evolution.h` |
 | Move data (power, type, category…) | `src/data/battle_moves.h` |
-| Move names / descriptions | `src/data/text/move_names.h`, `src/move_descriptions.c` |
+| Move names / descriptions | `src/data/text/move_names.h`, `src/move_descriptions.c`. Afterwards rerun `python3 dev_scripts/move_list.py` to update MOVES.md |
 | Move numbers | `include/constants/moves.h` |
 | Move animations | `data/battle_anim_scripts.s`, `src/battle_anim_*.c` |
 | Ability numbers / names / descriptions | `include/constants/abilities.h`, `src/data/text/abilities.h` |

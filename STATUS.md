@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | **Kanto pass: Routes 9 and 10 and Rock Tunnel done (4–5 December).** Before it, **the owner's new-game playthrough to LT. SURGE passed (4 December)** ([notes](docs/owner_notes/2026-12-04_playthrough_to_surge.md)). Light checks only, not built here |
 | Next step | Owner builds and tests the 4 December batch, Routes 9 and 10 and Rock Tunnel together (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
-| Last finished | New [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md) (5 December, documentation only; found Dream Eater has no tutor and Seven Island still has the original Swords Dance tutor). Before that: Rock Tunnel ([notes](docs/owner_notes/2026-12-05_rock_tunnel.md), 5 December) and the new [TM_OVERVIEW.md](TM_OVERVIEW.md) (made by `item_locations.py`). Before that: Routes 9 and 10 (4 December) |
+| Last finished | New [MOVES.md](MOVES.md) (all 400 moves, made by `dev_scripts/move_list.py`) and [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md) (5 December, documentation only; found Dream Eater has no tutor and Seven Island still has the original Swords Dance tutor). Before that: Rock Tunnel ([notes](docs/owner_notes/2026-12-05_rock_tunnel.md), 5 December) and the new [TM_OVERVIEW.md](TM_OVERVIEW.md) (made by `item_locations.py`). Before that: Routes 9 and 10 (4 December) |
 
 ## Learnset progress
 
