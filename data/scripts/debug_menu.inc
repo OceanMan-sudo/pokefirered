@@ -549,14 +549,15 @@ EventScript_DebugBattle::
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugNoBattleParty
 EventScript_DebugBattleKind::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_BattleWild, DebugMenu_Text_BattleGym, DebugMenu_Text_BattleE4, DebugMenu_Text_BattleE4Rematch, DebugMenu_Text_BattleChamp, DebugMenu_Text_BattleChampRematch, DebugMenu_Text_BattleRocket, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_BattleWild, DebugMenu_Text_BattleGym, DebugMenu_Text_BattleRival, DebugMenu_Text_BattleE4, DebugMenu_Text_BattleE4Rematch, DebugMenu_Text_BattleChamp, DebugMenu_Text_BattleChampRematch, DebugMenu_Text_BattleRocket, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBattleWild
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugBattleGym
-	goto_if_eq VAR_RESULT, 2, EventScript_DebugBattleE4
-	goto_if_eq VAR_RESULT, 3, EventScript_DebugBattleE4Rematch
-	goto_if_eq VAR_RESULT, 4, EventScript_DebugBattleChamp
-	goto_if_eq VAR_RESULT, 5, EventScript_DebugBattleChampRematch
-	goto_if_eq VAR_RESULT, 6, EventScript_DebugBattleRocket
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugBattleRival
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugBattleE4
+	goto_if_eq VAR_RESULT, 4, EventScript_DebugBattleE4Rematch
+	goto_if_eq VAR_RESULT, 5, EventScript_DebugBattleChamp
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugBattleChampRematch
+	goto_if_eq VAR_RESULT, 7, EventScript_DebugBattleRocket
 	goto EventScript_DebugMain
 
 EventScript_DebugNoBattleSafari::
@@ -659,6 +660,129 @@ EventScript_DebugTrainerAgatha2::
 
 EventScript_DebugTrainerLance2::
 	debug_trainer_battle TRAINER_ELITE_FOUR_LANCE_2
+
+EventScript_DebugBattleRival::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_RivalOaksLab, DebugMenu_Text_RivalRoute22Early, DebugMenu_Text_RivalCerulean, DebugMenu_Text_RivalSsAnne, DebugMenu_Text_RivalPokemonTower, DebugMenu_Text_RivalSilph, DebugMenu_Text_RivalRoute22Late, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugRivalOaksLab
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugRivalRoute22Early
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugRivalCerulean
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugRivalSsAnne
+	goto_if_eq VAR_RESULT, 4, EventScript_DebugRivalPokemonTower
+	goto_if_eq VAR_RESULT, 5, EventScript_DebugRivalSilph
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugRivalRoute22Late
+	goto EventScript_DebugBattleKind
+
+EventScript_DebugRivalOaksLab::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_RivalYouBulbasaur, DebugMenu_Text_RivalYouCharmander, DebugMenu_Text_RivalYouSquirtle, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugRivalOaksLabBulbasaur
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugRivalOaksLabCharmander
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugRivalOaksLabSquirtle
+	goto EventScript_DebugBattleRival
+
+EventScript_DebugRivalOaksLabBulbasaur::
+	debug_trainer_battle TRAINER_RIVAL_OAKS_LAB_CHARMANDER
+
+EventScript_DebugRivalOaksLabCharmander::
+	debug_trainer_battle TRAINER_RIVAL_OAKS_LAB_SQUIRTLE
+
+EventScript_DebugRivalOaksLabSquirtle::
+	debug_trainer_battle TRAINER_RIVAL_OAKS_LAB_BULBASAUR
+
+EventScript_DebugRivalRoute22Early::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_RivalYouBulbasaur, DebugMenu_Text_RivalYouCharmander, DebugMenu_Text_RivalYouSquirtle, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugRivalRoute22EarlyBulbasaur
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugRivalRoute22EarlyCharmander
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugRivalRoute22EarlySquirtle
+	goto EventScript_DebugBattleRival
+
+EventScript_DebugRivalRoute22EarlyBulbasaur::
+	debug_trainer_battle TRAINER_RIVAL_ROUTE22_EARLY_CHARMANDER
+
+EventScript_DebugRivalRoute22EarlyCharmander::
+	debug_trainer_battle TRAINER_RIVAL_ROUTE22_EARLY_SQUIRTLE
+
+EventScript_DebugRivalRoute22EarlySquirtle::
+	debug_trainer_battle TRAINER_RIVAL_ROUTE22_EARLY_BULBASAUR
+
+EventScript_DebugRivalCerulean::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_RivalYouBulbasaur, DebugMenu_Text_RivalYouCharmander, DebugMenu_Text_RivalYouSquirtle, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugRivalCeruleanBulbasaur
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugRivalCeruleanCharmander
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugRivalCeruleanSquirtle
+	goto EventScript_DebugBattleRival
+
+EventScript_DebugRivalCeruleanBulbasaur::
+	debug_trainer_battle TRAINER_RIVAL_CERULEAN_CHARMANDER
+
+EventScript_DebugRivalCeruleanCharmander::
+	debug_trainer_battle TRAINER_RIVAL_CERULEAN_SQUIRTLE
+
+EventScript_DebugRivalCeruleanSquirtle::
+	debug_trainer_battle TRAINER_RIVAL_CERULEAN_BULBASAUR
+
+EventScript_DebugRivalSsAnne::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_RivalYouBulbasaur, DebugMenu_Text_RivalYouCharmander, DebugMenu_Text_RivalYouSquirtle, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugRivalSsAnneBulbasaur
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugRivalSsAnneCharmander
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugRivalSsAnneSquirtle
+	goto EventScript_DebugBattleRival
+
+EventScript_DebugRivalSsAnneBulbasaur::
+	debug_trainer_battle TRAINER_RIVAL_SS_ANNE_CHARMANDER
+
+EventScript_DebugRivalSsAnneCharmander::
+	debug_trainer_battle TRAINER_RIVAL_SS_ANNE_SQUIRTLE
+
+EventScript_DebugRivalSsAnneSquirtle::
+	debug_trainer_battle TRAINER_RIVAL_SS_ANNE_BULBASAUR
+
+EventScript_DebugRivalPokemonTower::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_RivalYouBulbasaur, DebugMenu_Text_RivalYouCharmander, DebugMenu_Text_RivalYouSquirtle, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugRivalPokemonTowerBulbasaur
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugRivalPokemonTowerCharmander
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugRivalPokemonTowerSquirtle
+	goto EventScript_DebugBattleRival
+
+EventScript_DebugRivalPokemonTowerBulbasaur::
+	debug_trainer_battle TRAINER_RIVAL_POKEMON_TOWER_CHARMANDER
+
+EventScript_DebugRivalPokemonTowerCharmander::
+	debug_trainer_battle TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE
+
+EventScript_DebugRivalPokemonTowerSquirtle::
+	debug_trainer_battle TRAINER_RIVAL_POKEMON_TOWER_BULBASAUR
+
+EventScript_DebugRivalSilph::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_RivalYouBulbasaur, DebugMenu_Text_RivalYouCharmander, DebugMenu_Text_RivalYouSquirtle, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugRivalSilphBulbasaur
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugRivalSilphCharmander
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugRivalSilphSquirtle
+	goto EventScript_DebugBattleRival
+
+EventScript_DebugRivalSilphBulbasaur::
+	debug_trainer_battle TRAINER_RIVAL_SILPH_CHARMANDER
+
+EventScript_DebugRivalSilphCharmander::
+	debug_trainer_battle TRAINER_RIVAL_SILPH_SQUIRTLE
+
+EventScript_DebugRivalSilphSquirtle::
+	debug_trainer_battle TRAINER_RIVAL_SILPH_BULBASAUR
+
+EventScript_DebugRivalRoute22Late::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_RivalYouBulbasaur, DebugMenu_Text_RivalYouCharmander, DebugMenu_Text_RivalYouSquirtle, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugRivalRoute22LateBulbasaur
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugRivalRoute22LateCharmander
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugRivalRoute22LateSquirtle
+	goto EventScript_DebugBattleRival
+
+EventScript_DebugRivalRoute22LateBulbasaur::
+	debug_trainer_battle TRAINER_RIVAL_ROUTE22_LATE_CHARMANDER
+
+EventScript_DebugRivalRoute22LateCharmander::
+	debug_trainer_battle TRAINER_RIVAL_ROUTE22_LATE_SQUIRTLE
+
+EventScript_DebugRivalRoute22LateSquirtle::
+	debug_trainer_battle TRAINER_RIVAL_ROUTE22_LATE_BULBASAUR
 
 EventScript_DebugBattleChamp::
 	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_TrainerChampV, DebugMenu_Text_TrainerChampC, DebugMenu_Text_TrainerChampB, DebugMenu_Text_Back
@@ -932,6 +1056,39 @@ DebugMenu_Text_BattleE4::
 
 DebugMenu_Text_BattleE4Rematch::
     .string "ELITE FOUR REMATCH$"
+
+DebugMenu_Text_BattleRival::
+    .string "RIVAL$"
+
+DebugMenu_Text_RivalOaksLab::
+    .string "OAK'S LAB$"
+
+DebugMenu_Text_RivalRoute22Early::
+    .string "ROUTE 22 (EARLY)$"
+
+DebugMenu_Text_RivalCerulean::
+    .string "CERULEAN CITY$"
+
+DebugMenu_Text_RivalSsAnne::
+    .string "S.S. ANNE$"
+
+DebugMenu_Text_RivalPokemonTower::
+    .string "POKéMON TOWER$"
+
+DebugMenu_Text_RivalSilph::
+    .string "SILPH CO.$"
+
+DebugMenu_Text_RivalRoute22Late::
+    .string "ROUTE 22 (LATE)$"
+
+DebugMenu_Text_RivalYouBulbasaur::
+    .string "YOU CHOSE BULBASAUR$"
+
+DebugMenu_Text_RivalYouCharmander::
+    .string "YOU CHOSE CHARMANDER$"
+
+DebugMenu_Text_RivalYouSquirtle::
+    .string "YOU CHOSE SQUIRTLE$"
 
 DebugMenu_Text_BattleChamp::
     .string "CHAMPION$"
