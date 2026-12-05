@@ -1,10 +1,10 @@
-RockTunnel_B1F_Text_ChrisIntro::
+RockTunnel_B1F_Text_TillIntro::
     .string "Bang! Bang! Feuer Frei!$"
 
-RockTunnel_B1F_Text_ChrisDefeat::
+RockTunnel_B1F_Text_TillDefeat::
     .string "Bang! Bang!$"
 
-RockTunnel_B1F_Text_ChrisPostBattle::
+RockTunnel_B1F_Text_TillPostBattle::
     .string "Bang! Bang! Feuer Frei!$"
 
 RockTunnel_B1F_Text_DudleyIntro::
@@ -52,13 +52,13 @@ RockTunnel_B1F_Text_AllenDefeat::
 RockTunnel_B1F_Text_AllenPostBattle::
     .string "A golden opportunity awaits!$"
 
-RockTunnel_B1F_Text_KennyIntro::
+RockTunnel_B1F_Text_PhilIntro::
     .string "This fire burns, always!$"
 
-RockTunnel_B1F_Text_KennyDefeat::
+RockTunnel_B1F_Text_PhilDefeat::
     .string "Always!$"
 
-RockTunnel_B1F_Text_KennyPostBattle::
+RockTunnel_B1F_Text_PhilPostBattle::
     .string "Even through the darkest caves,\n"
     .string "this fire burns! Always!$"
 

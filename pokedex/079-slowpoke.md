@@ -28,7 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Rock Tunnel 1F | Grass | 19–20 | 10% |
+| Rock Tunnel 1F | Grass | 20–21 | 10% |
 | Route 10 | Grass | 17–20 | 20% |
 | Route 9 | Grass | 17–20 | 20% |
 

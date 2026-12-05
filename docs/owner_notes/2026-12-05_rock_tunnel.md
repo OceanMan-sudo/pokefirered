@@ -72,3 +72,10 @@ New lines: ASHTON, LUCAS, ARIANA, WINSTON, KENNY, ALLEN and CHRIS as the owner w
 | 1F (1, 28) | — | TM23 IRON TAIL (new flag `FLAG_HIDE_ROCK_TUNNEL_1F_TM23`, 0x0C9) |
 
 The original places (TM37 on Victory Road 2F, TM23 in the Game Corner) stay until the Kanto pass gets there (owner).
+
+## After testing (5 December)
+
+Passed with CHARMELEON, POLIWRATH, ELECTABUZZ and BUTTERFREE at 26. Follow-ups (owner):
+
+- Every floor Pokémon and every trainer's Pokémon is 1 level higher than in the tables above (floor Lv 15–23, trainers Lv 24–29, LENNY's UNOWN 29). Rock Smash unchanged.
+- KINDLER KENNY is now PHIL (`TRAINER_KINDLER_PHIL`), KINDLER CHRIS is now TILL (`TRAINER_KINDLER_TILL`), HIKER LUCAS is now ROCK (`TRAINER_HIKER_ROCK`). Same trainer numbers, so beaten flags carry over.

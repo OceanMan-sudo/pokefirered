@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (3 December 2026): `FLAG_0x0CA` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (3 December 2026): `FLAG_0x0CB` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -35,6 +35,7 @@ Free and checked (3 December 2026): `FLAG_0x0CA` and up (check before using them
 | 0x0C7 | `FLAG_CUT_TREE_VERMILION` (was `FLAG_0x0C7`) | Vermilion City Cut tree by the GYM stays cut once cut |
 | 0x0C8 | `FLAG_TRADED_RATTATA_CARD` (was `FLAG_0x0C8`) | Route 11 YOUNGSTER traded his STARMIE CARD for the RATTATA CARD |
 | 0x0C9 | `FLAG_HIDE_ROCK_TUNNEL_1F_TM23` (was `FLAG_0x0C9`) | Rock Tunnel 1F TM23 item ball at (1, 28) |
+| 0x0CA | `FLAG_CUT_TREE_ROUTE9` (was `FLAG_0x0CA`) | Route 9 Cut tree at (2, 8) stays cut once cut (Cerulean's clone of it too) |
 
 Variables (also saved):
 

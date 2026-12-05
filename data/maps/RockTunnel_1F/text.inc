@@ -26,13 +26,13 @@ RockTunnel_1F_Text_OliverPostBattle::
     .string "That sleeping POKéMON on ROUTE 12\n"
     .string "forced me to take this detour.$"
 
-RockTunnel_1F_Text_LucasIntro::
+RockTunnel_1F_Text_RockIntro::
     .string "Air-sick lowlander!$"
 
-RockTunnel_1F_Text_LucasDefeat::
+RockTunnel_1F_Text_RockDefeat::
     .string "I make good stew.$"
 
-RockTunnel_1F_Text_LucasPostBattle::
+RockTunnel_1F_Text_RockPostBattle::
     .string "Air-sick lowlanders.\n"
     .string "Too much air make you sick.$"
 

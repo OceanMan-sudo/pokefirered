@@ -41,8 +41,8 @@
 | Mt. Moon 1F | Grass | 8–10 | 25% |
 | Mt. Moon B2F | Grass | 9–10 | 30% |
 | One Island Kindle Road | Rock Smash | 5–30 | 95% |
-| Rock Tunnel 1F | Grass | 16–20 | 20% |
-| Rock Tunnel B1F | Grass | 16–20 | 20% |
+| Rock Tunnel 1F | Grass | 17–21 | 20% |
+| Rock Tunnel B1F | Grass | 17–21 | 20% |
 | Rock Tunnel B1F | Rock Smash | 5–30 | 95% |
 | Seven Island Sevault Canyon | Grass | 46 | 20% |
 | Seven Island Sevault Canyon | Rock Smash | 25–40 | 65% |

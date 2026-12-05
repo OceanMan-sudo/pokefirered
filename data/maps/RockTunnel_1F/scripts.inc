@@ -20,9 +20,9 @@ RockTunnel_1F_EventScript_Oliver::
 	msgbox RockTunnel_1F_Text_OliverPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-RockTunnel_1F_EventScript_Lucas::
-	trainerbattle_single TRAINER_HIKER_LUCAS, RockTunnel_1F_Text_LucasIntro, RockTunnel_1F_Text_LucasDefeat
-	msgbox RockTunnel_1F_Text_LucasPostBattle, MSGBOX_AUTOCLOSE
+RockTunnel_1F_EventScript_Rock::
+	trainerbattle_single TRAINER_HIKER_ROCK, RockTunnel_1F_Text_RockIntro, RockTunnel_1F_Text_RockDefeat
+	msgbox RockTunnel_1F_Text_RockPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 RockTunnel_1F_EventScript_Ashton::

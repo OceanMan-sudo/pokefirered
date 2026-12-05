@@ -588,8 +588,8 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Pokemon Mansion 2F | **Grass/floor:** Slugma 28–30, Grimer 28–32, Koffing 30–34, Magmar 35, Magcargo 36, Weezing 32, Muk 32 |
 | Pokemon Mansion 3F | **Grass/floor:** Slugma 28–30, Grimer 28–32, Koffing 30–34, Magmar 35, Magcargo 36, Weezing 32, Muk 32, Castform 30 |
 | Pokemon Mansion B1F | **Grass/floor:** Slugma 30, Grimer 28–32, Koffing 30–34, Magmar 35, Magcargo 36–42, Weezing 32, Muk 32 |
-| Rock Tunnel 1F | **Grass/floor:** Zubat 16–19, Machop 18–20, Geodude 16–20, Slowpoke 19–20, Onix 20, Skarmory 22, Wooper 16–19 |
-| Rock Tunnel B1F | **Grass/floor:** Zubat 16–19, Machop 18–20, Geodude 16–20, Skarmory 20, Onix 20, Larvitar 14–15, Rhyhorn 16–20<br>**Rock Smash:** Geodude 5–30, Graveler 25–40 |
+| Rock Tunnel 1F | **Grass/floor:** Zubat 17–20, Machop 19–21, Geodude 17–21, Slowpoke 20–21, Onix 21, Skarmory 23, Wooper 17–20 |
+| Rock Tunnel B1F | **Grass/floor:** Zubat 17–20, Machop 19–21, Geodude 17–21, Skarmory 21, Onix 21, Larvitar 15–16, Rhyhorn 17–21<br>**Rock Smash:** Geodude 5–30, Graveler 25–40 |
 | Seafoam Islands 1F | **Grass/floor:** Seel 27–28, Swinub 29–31, Zubat 22–26, Golbat 26–30, Piloswine 30–33 |
 | Seafoam Islands B1F | **Grass/floor:** Seel 27–28, Swinub 29–31, Zubat 22–26, Golbat 26–30, Piloswine 30–33 |
 | Seafoam Islands B2F | **Grass/floor:** Seel 30, Swinub 29–32, Sneasel 28–32, Jynx 26–34 |

@@ -217,7 +217,7 @@
 #define FLAG_CUT_TREE_VERMILION  0x0C7 // was FLAG_0x0C7: Vermilion City Cut tree by the GYM stays cut once cut
 #define FLAG_TRADED_RATTATA_CARD 0x0C8 // was FLAG_0x0C8: Route 11 YOUNGSTER traded his STARMIE CARD for the RATTATA CARD
 #define FLAG_HIDE_ROCK_TUNNEL_1F_TM23 0x0C9 // was FLAG_0x0C9: Rock Tunnel 1F TM23 item ball (x 1, y 28)
-#define FLAG_0x0CA               0x0CA
+#define FLAG_CUT_TREE_ROUTE9     0x0CA // was FLAG_0x0CA: Route 9 Cut tree at (2, 8) stays cut once cut
 #define FLAG_0x0CB               0x0CB
 #define FLAG_0x0CC               0x0CC
 #define FLAG_0x0CD               0x0CD

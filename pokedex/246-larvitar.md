@@ -28,7 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Rock Tunnel B1F | Grass | 14–15 | 5% |
+| Rock Tunnel B1F | Grass | 15–16 | 5% |
 | Route 23 | Grass | 32 | 5% |
 | Seven Island Sevault Canyon | Grass | 15–20 | 5% |
 | Victory Road 2F | Grass | 33 | 4% |

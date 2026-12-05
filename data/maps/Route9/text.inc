@@ -68,7 +68,7 @@ Route9_Text_BricePostBattle::
 
 Route9_Text_BrentIntro::
     .string "Go BEEDRILL!\n"
-    .string "Yours is a needle that will\l"
+    .string "Yours is a drill that will\l"
     .string "pierce the heavens!$"
 
 Route9_Text_BrentDefeat::

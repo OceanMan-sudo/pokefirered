@@ -1,14 +1,14 @@
 RockTunnel_B1F_MapScripts::
 	.byte 0
 
-RockTunnel_B1F_EventScript_Chris::
-	trainerbattle_single TRAINER_KINDLER_CHRIS, RockTunnel_B1F_Text_ChrisIntro, RockTunnel_B1F_Text_ChrisDefeat
-	msgbox RockTunnel_B1F_Text_ChrisPostBattle, MSGBOX_AUTOCLOSE
+RockTunnel_B1F_EventScript_Till::
+	trainerbattle_single TRAINER_KINDLER_TILL, RockTunnel_B1F_Text_TillIntro, RockTunnel_B1F_Text_TillDefeat
+	msgbox RockTunnel_B1F_Text_TillPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-RockTunnel_B1F_EventScript_Kenny::
-	trainerbattle_single TRAINER_KINDLER_KENNY, RockTunnel_B1F_Text_KennyIntro, RockTunnel_B1F_Text_KennyDefeat
-	msgbox RockTunnel_B1F_Text_KennyPostBattle, MSGBOX_AUTOCLOSE
+RockTunnel_B1F_EventScript_Phil::
+	trainerbattle_single TRAINER_KINDLER_PHIL, RockTunnel_B1F_Text_PhilIntro, RockTunnel_B1F_Text_PhilDefeat
+	msgbox RockTunnel_B1F_Text_PhilPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 RockTunnel_B1F_EventScript_Dudley::
