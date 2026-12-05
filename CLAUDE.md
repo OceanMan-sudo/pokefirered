@@ -18,6 +18,7 @@ These are the owner's standing instructions.
 8. **When describing an area's wild Pokémon, always give their levels** along with the species and chances.
 9. **If something looks off (a level spike, an odd Pokémon), look for the reason before flagging it**, such as when the spot can first be reached (Surf, Cut, a story flag). Example: Route 4's Lass CRISSY at level 31 is only reachable after Surf (owner, 1 December).
 10. **When a gym leader's levels change, change that badge's level cap to match** (`src/data/level_caps.h` and the table in DESIGN.md): the cap before each gym equals the leader's highest level (owner, 4 December).
+11. **When a move tutor's move or location changes, update [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md)** in the same commit (current vs original tutors; unplaced tutor moves are marked "Not implemented") (owner, 5 December).
 
 ### Starting and finishing work
 
@@ -132,7 +133,7 @@ The table of every custom system (files, functions, flags, sprite numbers, palet
 - **Windows and WSL line endings:** many files can show as "modified" without real changes. Check with `git diff --ignore-cr-at-eol --stat` before committing. `.md` files are forced to LF in `.gitattributes` (added 1 December 2026) because GitHub Desktop's Windows git wrote them with CRLF, which then blocked `git pull` in WSL.
 - **Battle animations** must never move the player's Pokémon upward: its sprite is cut off at the bottom and the edge shows. Also finish any shake on a Pokémon before another task moves it, or the two fight over its position.
 - **Reading a Pokémon's ability:** use `GetMonAbility` for a party Pokémon (or `GetBattlerPartyAbility` in battle), not `GetAbilityBySpecies`, so the debug menu's choice applies.
-- **Keep `pokedex/` current:** after changing Pokémon, moves, TMs, tutors, egg moves, evolutions, encounters or gifts, run `python3 dev_scripts/make_pokedex.py` and commit the result with the change. Update `TUTOR_PLACES` in the script when a tutor moves.
+- **Keep `pokedex/` current:** after changing Pokémon, moves, TMs, tutors, egg moves, evolutions, encounters or gifts, run `python3 dev_scripts/make_pokedex.py` and commit the result with the change. Update `TUTOR_PLACES` in the script when a tutor moves, and update [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md) to match.
 - **Never delete the debug ability's save space.** `PokemonSubstruct0` holds `debugAbility:8`, `natureOverride:5` and 3 spare bits in one 16-bit slot of every saved Pokémon. When the debug menu goes, turn only `debugAbility` into spare bits; `natureOverride` must stay or changed natures are lost (steps in [TODO.md](TODO.md)).
 - **Debug content** is still in the game. See the cleanup list in [TODO.md](TODO.md).
 
