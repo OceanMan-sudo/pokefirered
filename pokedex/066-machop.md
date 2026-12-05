@@ -28,8 +28,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Rock Tunnel 1F | Grass | 16–17 | 25% |
-| Rock Tunnel B1F | Grass | 16–17 | 20% |
+| Rock Tunnel 1F | Grass | 18–20 | 20% |
+| Rock Tunnel B1F | Grass | 18–20 | 20% |
 
 ## Level-up moves
 

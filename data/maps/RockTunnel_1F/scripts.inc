@@ -11,7 +11,7 @@ RockTunnel_1F_EventScript_RouteSign::
 	end
 
 RockTunnel_1F_EventScript_Lenny::
-	trainerbattle_single TRAINER_HIKER_LENNY, RockTunnel_1F_Text_LennyIntro, RockTunnel_1F_Text_LennyDefeat
+	trainerbattle_single TRAINER_RUIN_MANIAC_LENNY, RockTunnel_1F_Text_LennyIntro, RockTunnel_1F_Text_LennyDefeat
 	msgbox RockTunnel_1F_Text_LennyPostBattle, MSGBOX_AUTOCLOSE
 	end
 

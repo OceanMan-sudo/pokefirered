@@ -436,8 +436,12 @@ Route9_EventScript_ItemBurnHeal::
 	finditem ITEM_BURN_HEAL
 	end
 
-RockTunnel_1F_EventScript_ItemRepel::
-	finditem ITEM_REPEL
+RockTunnel_1F_EventScript_ItemTM37::
+	finditem ITEM_TM37
+	end
+
+RockTunnel_1F_EventScript_ItemTM23::
+	finditem ITEM_TM23
 	end
 
 RockTunnel_1F_EventScript_ItemPearl::

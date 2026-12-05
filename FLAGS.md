@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (3 December 2026): `FLAG_0x0C9` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (3 December 2026): `FLAG_0x0CA` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -34,6 +34,7 @@ Free and checked (3 December 2026): `FLAG_0x0C9` and up (check before using them
 | 0x0C6 | `FLAG_GOT_FAN_CLUB_TM27` (was `FLAG_0x0C6`) | Vermilion fan club BEAUTY gave TM27 for a fully friendly POKéMON |
 | 0x0C7 | `FLAG_CUT_TREE_VERMILION` (was `FLAG_0x0C7`) | Vermilion City Cut tree by the GYM stays cut once cut |
 | 0x0C8 | `FLAG_TRADED_RATTATA_CARD` (was `FLAG_0x0C8`) | Route 11 YOUNGSTER traded his STARMIE CARD for the RATTATA CARD |
+| 0x0C9 | `FLAG_HIDE_ROCK_TUNNEL_1F_TM23` (was `FLAG_0x0C9`) | Rock Tunnel 1F TM23 item ball at (1, 28) |
 
 Variables (also saved):
 
@@ -43,6 +44,8 @@ Variables (also saved):
 | 0x408D | `VAR_LAST_BALL_THROWN` (was `VAR_0x408D`) | R button "throw the last ball" in wild battles; set in `Cmd_handleballthrow` |
 | 0x408E | `VAR_CARD_SHOP_QUEST` (was `VAR_0x408E`) | Route 5 card shop quest: 0 not started, 1 got the RATTATA CARD, 2 got the MYSTIC TICKET |
 | 0x408F | `VAR_VERMILION_GYM_SWITCH2` (was `VAR_0x408F`) | Vermilion Gym trash cans: 0 until the first switch is found, then the can hiding the second (keeps the first lock open) |
+
+Renamed, same number: 0x1C3 `FLAG_HIDE_ROCK_TUNNEL_1F_REPEL` is now `FLAG_HIDE_ROCK_TUNNEL_1F_TM37` (5 December).
 
 ## The owner's own flags
 

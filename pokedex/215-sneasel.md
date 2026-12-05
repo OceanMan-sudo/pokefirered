@@ -27,7 +27,6 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Rock Tunnel B1F | Grass | 16–17 | 15% |
 | Seafoam Islands B2F | Grass | 28–32 | 20% |
 | Seafoam Islands B3F | Grass | 24–32 | 50% |
 | Seafoam Islands B4F | Grass | 32 | 30% |

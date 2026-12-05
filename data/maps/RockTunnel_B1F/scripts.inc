@@ -1,14 +1,14 @@
 RockTunnel_B1F_MapScripts::
 	.byte 0
 
-RockTunnel_B1F_EventScript_Sofia::
-	trainerbattle_single TRAINER_PICNICKER_SOFIA, RockTunnel_B1F_Text_SofiaIntro, RockTunnel_B1F_Text_SofiaDefeat
-	msgbox RockTunnel_B1F_Text_SofiaPostBattle, MSGBOX_AUTOCLOSE
+RockTunnel_B1F_EventScript_Chris::
+	trainerbattle_single TRAINER_KINDLER_CHRIS, RockTunnel_B1F_Text_ChrisIntro, RockTunnel_B1F_Text_ChrisDefeat
+	msgbox RockTunnel_B1F_Text_ChrisPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-RockTunnel_B1F_EventScript_Martha::
-	trainerbattle_single TRAINER_PICNICKER_MARTHA, RockTunnel_B1F_Text_MarthaIntro, RockTunnel_B1F_Text_MarthaDefeat
-	msgbox RockTunnel_B1F_Text_MarthaPostBattle, MSGBOX_AUTOCLOSE
+RockTunnel_B1F_EventScript_Kenny::
+	trainerbattle_single TRAINER_KINDLER_KENNY, RockTunnel_B1F_Text_KennyIntro, RockTunnel_B1F_Text_KennyDefeat
+	msgbox RockTunnel_B1F_Text_KennyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 RockTunnel_B1F_EventScript_Dudley::
@@ -17,7 +17,7 @@ RockTunnel_B1F_EventScript_Dudley::
 	end
 
 RockTunnel_B1F_EventScript_Allen::
-	trainerbattle_single TRAINER_HIKER_ALLEN, RockTunnel_B1F_Text_AllenIntro, RockTunnel_B1F_Text_AllenDefeat
+	trainerbattle_single TRAINER_RUIN_MANIAC_ALLEN, RockTunnel_B1F_Text_AllenIntro, RockTunnel_B1F_Text_AllenDefeat
 	msgbox RockTunnel_B1F_Text_AllenPostBattle, MSGBOX_AUTOCLOSE
 	end
 

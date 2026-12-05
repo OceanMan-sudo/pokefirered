@@ -27,8 +27,8 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Rock Tunnel 1F | Grass | 17–18 | 5% |
-| Rock Tunnel B1F | Grass | 16–19 | 5% |
+| Rock Tunnel 1F | Grass | 22 | 5% |
+| Rock Tunnel B1F | Grass | 20 | 10% |
 | Seven Island Sevault Canyon | Grass | 30 | 5% |
 
 ## Level-up moves

@@ -161,8 +161,8 @@
 #define TRAINER_PICNICKER_CAITLIN                155
 #define TRAINER_PICNICKER_HEIDI                  156
 #define TRAINER_PICNICKER_CAROL                  157
-#define TRAINER_PICNICKER_SOFIA                  158
-#define TRAINER_PICNICKER_MARTHA                 159
+#define TRAINER_KINDLER_CHRIS                    158
+#define TRAINER_KINDLER_KENNY                    159
 #define TRAINER_PICNICKER_TINA                   160
 #define TRAINER_PICNICKER_HANNAH                 161
 #define TRAINER_POKEMANIAC_MARK                  162
@@ -193,9 +193,9 @@
 #define TRAINER_HIKER_CLARK                      187
 #define TRAINER_HIKER_TRENT                      188
 #define TRAINER_HIKER_DUDLEY                     189
-#define TRAINER_HIKER_ALLEN                      190
+#define TRAINER_RUIN_MANIAC_ALLEN                190
 #define TRAINER_HIKER_ERIC                       191
-#define TRAINER_HIKER_LENNY                      192
+#define TRAINER_RUIN_MANIAC_LENNY                192
 #define TRAINER_HIKER_OLIVER                     193
 #define TRAINER_HIKER_LUCAS                      194
 #define TRAINER_BIKER_JARED                      195

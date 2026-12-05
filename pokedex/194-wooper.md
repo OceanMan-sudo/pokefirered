@@ -29,6 +29,7 @@
 |---|---|---|---|
 | Four Island | Surfing | 5–25 | 70% |
 | Four Island Icefall Cave Entrance | Surfing | 5–15 | 5% |
+| Rock Tunnel 1F | Grass | 16–19 | 15% |
 | Route 10 | Grass | 16–18 | 25% |
 | Route 9 | Grass | 16–18 | 20% |
 | Seafoam Resort | Surfing | 23–24 | 60% |

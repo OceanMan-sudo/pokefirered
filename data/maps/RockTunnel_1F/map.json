@@ -74,20 +74,6 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 5,
-      "y": 20,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "4",
-      "script": "RockTunnel_1F_EventScript_Oliver",
-      "flag": "0"
-    },
-    {
-      "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_HIKER",
       "x": 7,
       "y": 5,
       "elevation": 3,
@@ -124,8 +110,8 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "RockTunnel_1F_EventScript_ItemRepel",
-      "flag": "FLAG_HIDE_ROCK_TUNNEL_1F_REPEL"
+      "script": "RockTunnel_1F_EventScript_ItemTM37",
+      "flag": "FLAG_HIDE_ROCK_TUNNEL_1F_TM37"
     },
     {
       "type": "object",
@@ -166,8 +152,8 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
-      "flag": "0"
+      "script": "RockTunnel_1F_EventScript_ItemTM23",
+      "flag": "FLAG_HIDE_ROCK_TUNNEL_1F_TM23"
     }
   ],
   "warp_events": [
@@ -214,9 +200,7 @@
       "dest_warp_id": "1"
     }
   ],
-  "coord_events": [
-
-  ],
+  "coord_events": [],
   "bg_events": [
     {
       "type": "sign",

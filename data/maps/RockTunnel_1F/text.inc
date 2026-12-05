@@ -1,15 +1,17 @@
 RockTunnel_1F_Text_LennyIntro::
-    .string "This tunnel goes a long way, kid!$"
+    .string "I just got back from the RUINS OF\n"
+    .string "ALPH, far away in JOHTO!\p"
+    .string "Let me show you what I found!$"
 
 RockTunnel_1F_Text_LennyDefeat::
-    .string "Doh!\n"
-    .string "You win!$"
+    .string "My UNOWN spelled out\n"
+    .string "L-O-S-S…$"
 
 RockTunnel_1F_Text_LennyPostBattle::
-    .string "Watch for ONIX.\n"
-    .string "They appear only occasionally.\p"
-    .string "High-level ones can put the\n"
-    .string "squeeze on you!$"
+    .string "The walls of the RUINS OF ALPH\n"
+    .string "are covered in UNOWN.\p"
+    .string "I keep digging in caves, hoping\n"
+    .string "to find ruins like those here!$"
 
 RockTunnel_1F_Text_OliverIntro::
     .string "Hmm.\n"
@@ -25,24 +27,27 @@ RockTunnel_1F_Text_OliverPostBattle::
     .string "forced me to take this detour.$"
 
 RockTunnel_1F_Text_LucasIntro::
-    .string "Outsiders like you need to show me\n"
-    .string "some respect!$"
+    .string "Air-sick lowlander!$"
 
 RockTunnel_1F_Text_LucasDefeat::
-    .string "I give!$"
+    .string "I make good stew.$"
 
 RockTunnel_1F_Text_LucasPostBattle::
-    .string "You're talented enough to hike!$"
+    .string "Air-sick lowlanders.\n"
+    .string "Too much air make you sick.$"
 
 RockTunnel_1F_Text_AshtonIntro::
-    .string "POKéMON fight!\n"
-    .string "Ready, go!$"
+    .string "ROCK TUNNEL is named ROCK TUNNEL\n"
+    .string "because it is a tunnel through\l"
+    .string "rocks.$"
 
 RockTunnel_1F_Text_AshtonDefeat::
-    .string "Game over!$"
+    .string "Game Over!$"
 
 RockTunnel_1F_Text_AshtonPostBattle::
-    .string "Oh well, I'll get a ZUBAT as I go!$"
+    .string "If you look carefully, you will\n"
+    .string "notice this is, indeed, a rocky\l"
+    .string "tunnel.$"
 
 RockTunnel_1F_Text_LeahIntro::
     .string "Eek!\p"
@@ -67,15 +72,14 @@ RockTunnel_1F_Text_DanaPostBattle::
     .string "Was I ever wrong!$"
 
 RockTunnel_1F_Text_ArianaIntro::
-    .string "You have POKéMON!\n"
-    .string "Let's start!$"
+    .string "There sure are a lot of weirdos\n"
+    .string "in this cave.$"
 
 RockTunnel_1F_Text_ArianaDefeat::
-    .string "You play hard!$"
+    .string "You weirdo!$"
 
 RockTunnel_1F_Text_ArianaPostBattle::
-    .string "Whew!\n"
-    .string "I'm all sweaty now.$"
+    .string "Everyone is weird but me!$"
 
 RockTunnel_1F_Text_RouteSign::
     .string "ROCK TUNNEL\n"
