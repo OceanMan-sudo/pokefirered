@@ -40,7 +40,7 @@ Not found in the wild in FireRed.
 | 13 | Fire Spin | Fire | Special | 15 | 70 |
 | 18 | Slash | Normal | Physical | 70 | 100 |
 | 22 | Dragon Rage | Dragon | Special | — | 100 |
-| 26 | Dragonbreath | Dragon | Special | 60 | 100 |
+| 26 | Fire Punch | Fire | Physical | 75 | 100 |
 | 31 | Flamethrower | Fire | Special | 95 | 100 |
 | 40 | Fire Blast | Fire | Special | 120 | 85 |
 
@@ -117,6 +117,6 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Abilities:** Blaze → Blaze or Solar Power
-- **Level-up moves:** rebuilt; added Dragonbreath, Fire Blast; removed Scary Face
+- **Level-up moves:** rebuilt; added Fire Punch, Fire Blast; removed Scary Face
 - **TMs and HMs:** added TM05 Roar, TM33 Reflect, TM39 Rock Tomb, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch

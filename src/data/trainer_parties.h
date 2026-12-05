@@ -1149,7 +1149,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_KindlerTill[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_KindlerPhil[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_KindlerJesse[] = {
     {
         .iv = 0,
         .lvl = 24,

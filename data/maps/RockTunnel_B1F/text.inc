@@ -52,13 +52,13 @@ RockTunnel_B1F_Text_AllenDefeat::
 RockTunnel_B1F_Text_AllenPostBattle::
     .string "A golden opportunity awaits!$"
 
-RockTunnel_B1F_Text_PhilIntro::
+RockTunnel_B1F_Text_JesseIntro::
     .string "This fire burns, always!$"
 
-RockTunnel_B1F_Text_PhilDefeat::
+RockTunnel_B1F_Text_JesseDefeat::
     .string "Always!$"
 
-RockTunnel_B1F_Text_PhilPostBattle::
+RockTunnel_B1F_Text_JessePostBattle::
     .string "Even through the darkest caves,\n"
     .string "this fire burns! Always!$"
 

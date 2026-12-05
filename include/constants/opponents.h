@@ -162,7 +162,7 @@
 #define TRAINER_PICNICKER_HEIDI                  156
 #define TRAINER_PICNICKER_CAROL                  157
 #define TRAINER_KINDLER_TILL                     158
-#define TRAINER_KINDLER_PHIL                     159
+#define TRAINER_KINDLER_JESSE                    159
 #define TRAINER_PICNICKER_TINA                   160
 #define TRAINER_PICNICKER_HANNAH                 161
 #define TRAINER_POKEMANIAC_MARK                  162

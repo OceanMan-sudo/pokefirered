@@ -6,9 +6,9 @@ RockTunnel_B1F_EventScript_Till::
 	msgbox RockTunnel_B1F_Text_TillPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-RockTunnel_B1F_EventScript_Phil::
-	trainerbattle_single TRAINER_KINDLER_PHIL, RockTunnel_B1F_Text_PhilIntro, RockTunnel_B1F_Text_PhilDefeat
-	msgbox RockTunnel_B1F_Text_PhilPostBattle, MSGBOX_AUTOCLOSE
+RockTunnel_B1F_EventScript_Jesse::
+	trainerbattle_single TRAINER_KINDLER_JESSE, RockTunnel_B1F_Text_JesseIntro, RockTunnel_B1F_Text_JesseDefeat
+	msgbox RockTunnel_B1F_Text_JessePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 RockTunnel_B1F_EventScript_Dudley::

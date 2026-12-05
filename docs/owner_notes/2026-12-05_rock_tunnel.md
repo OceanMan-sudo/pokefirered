@@ -78,4 +78,4 @@ The original places (TM37 on Victory Road 2F, TM23 in the Game Corner) stay unti
 Passed with CHARMELEON, POLIWRATH, ELECTABUZZ and BUTTERFREE at 26. Follow-ups (owner):
 
 - Every floor Pokémon and every trainer's Pokémon is 1 level higher than in the tables above (floor Lv 15–23, trainers Lv 24–29, LENNY's UNOWN 29). Rock Smash unchanged.
-- KINDLER KENNY is now PHIL (`TRAINER_KINDLER_PHIL`), KINDLER CHRIS is now TILL (`TRAINER_KINDLER_TILL`), HIKER LUCAS is now ROCK (`TRAINER_HIKER_ROCK`). Same trainer numbers, so beaten flags carry over.
+- KINDLER KENNY is now JESSE (`TRAINER_KINDLER_JESSE`; briefly PHIL), KINDLER CHRIS is now TILL (`TRAINER_KINDLER_TILL`), HIKER LUCAS is now ROCK (`TRAINER_HIKER_ROCK`). Same trainer numbers, so beaten flags carry over.

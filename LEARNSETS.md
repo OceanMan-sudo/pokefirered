@@ -43,6 +43,8 @@ Do not suggest a declined change again without a new reason.
 
 **Liked:** evolution moves at the evolution level or signature to the species; filling a missing attack of the Pokémon's own type; TM compatibility that follows changed types; Roost on birds; Solar Beam as a Grass type's last, "ultimate" move (Meganium: Giga Drain at 40, Solar Beam at 53); the abilities Tinted Lens, Adaptability, Sniper, Sand Rush, Sheer Force, Moxie, Iron Fist, Skill Link, Download, Multiscale, Regenerator (Slowking), Sap Sipper (Girafarig) and Poison Point in place of Stench.
 
+**Owner's own calls:** Charmander family: Fire Punch replaces Dragon Breath at the same levels (5 December).
+
 **Declined:**
 
 | Species | Declined |
