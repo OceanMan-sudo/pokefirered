@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Route 10 | Grass | 24 | 5% |
 | Seafoam Resort | Surfing | 28–31 | 30% |
 
 ## Level-up moves
