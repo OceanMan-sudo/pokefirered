@@ -155,8 +155,9 @@ Route9_Text_BriceRematchIntro::
 	.string "A little toughie, as always!$"
 
 Route9_Text_BrentRematchIntro::
-	.string "I got up early every day to train\n"
-	.string "my POKéMON from cocoons!$"
+	.string "Go BEEDRILL!\n"
+	.string "This time we'll pierce the\l"
+	.string "heavens!$"
 
 Route9_Text_AlanRematchIntro::
 	.string "Hahahaha!\n"

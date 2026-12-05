@@ -343,6 +343,9 @@ $(OBJEVENTGFXDIR)/pokemon/teddiursa.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/pokemon/rattata.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 
+$(OBJEVENTGFXDIR)/pokemon/beedrill.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
 $(OBJEVENTGFXDIR)/pokemon/clefairy.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2
 

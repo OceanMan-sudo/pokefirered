@@ -67,16 +67,16 @@ Route9_Text_BricePostBattle::
     .string "Kids should be tough!$"
 
 Route9_Text_BrentIntro::
-    .string "I got up early every day to raise\n"
-    .string "my POKéMON from cocoons!$"
+    .string "Go BEEDRILL!\n"
+    .string "Yours is a needle that will\l"
+    .string "pierce the heavens!$"
 
 Route9_Text_BrentDefeat::
-    .string "WHAT?\p"
-    .string "What a total waste of time!$"
+    .string "No, BEEDRILL!$"
 
 Route9_Text_BrentPostBattle::
-    .string "I have to collect more than bugs\n"
-    .string "to get stronger…$"
+    .string "My BEEDRILL is the drill that\n"
+    .string "will pierce the heavens!$"
 
 Route9_Text_AlanIntro::
     .string "Hahahaha!\n"
@@ -104,3 +104,5 @@ Route9_Text_RouteSign::
     .string "ROUTE 9\n"
     .string "CERULEAN CITY - ROCK TUNNEL$"
 
+Route9_Text_Beedrill::
+    .string "BEEDRILL: Bzzzz!$"

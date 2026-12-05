@@ -28,7 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 10 | Grass | 11–15 | 20% |
-| Route 9 | Grass | 15–16 | 20% |
+| Route 9 | Grass | 17–20 | 20% |
 | Safari Zone Center | Grass | 22 | 15% |
 | Safari Zone West | Grass | 23 | 15% |
 

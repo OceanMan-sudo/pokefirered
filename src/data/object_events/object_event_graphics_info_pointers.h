@@ -54,6 +54,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Butterfree;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MrMime;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Teddiursa;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rattata;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Beedrill;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerFWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMLand;
@@ -331,4 +332,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_MR_MIME]                 = &gObjectEventGraphicsInfo_MrMime,
     [OBJ_EVENT_GFX_TEDDIURSA]               = &gObjectEventGraphicsInfo_Teddiursa,
     [OBJ_EVENT_GFX_RATTATA]                 = &gObjectEventGraphicsInfo_Rattata,
+    [OBJ_EVENT_GFX_BEEDRILL]                = &gObjectEventGraphicsInfo_Beedrill,
 };
