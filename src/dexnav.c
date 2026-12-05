@@ -157,7 +157,6 @@ static const struct {
     {MAP_POKEMON_TOWER_5F, sText_Floor_5F},
     {MAP_POKEMON_TOWER_6F, sText_Floor_6F},
     {MAP_POKEMON_TOWER_7F, sText_Floor_7F},
-    {MAP_POKEMON_TOWER_B1F, sText_Floor_B1F},
     {MAP_POKEMON_MANSION_1F, sText_Floor_1F},
     {MAP_POKEMON_MANSION_2F, sText_Floor_2F},
     {MAP_POKEMON_MANSION_3F, sText_Floor_3F},

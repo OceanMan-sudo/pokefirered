@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Pokémon Tower B1F | Grass | 16 | 10% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

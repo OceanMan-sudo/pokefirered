@@ -28,7 +28,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Pokémon Tower B1F | Grass | 33 | 1% |
 
 ## Level-up moves
 

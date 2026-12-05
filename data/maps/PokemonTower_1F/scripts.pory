@@ -37,11 +37,3 @@ PokemonTower_1F_EventScript_WorkerF::
 	msgbox PokemonTower_1F_Text_ErectedInMemoryOfDeadMons, MSGBOX_NPC
 	end
 `
-
-script NewBasementChanneler {
-    lock
-    faceplayer
-	msgbox(format("POKéMON from other regions haunt the new POKéMON TOWER basement. Please, do be careful."))   
-	release
-    end
-}

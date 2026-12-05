@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Kanto pass: Routes 9 and 10 and Rock Tunnel tested 5 December** (owner's small follow-ups done, to test). Next area in the Kanto pass is up to the owner. Light checks only, not built here |
+| Current focus | **Kanto pass: Lavender first changes done 5 December** (Pokémon Tower rival with the new Element 1, basement removed). Next: Route 8 and Celadon City, then a full Lavender revisit (owner, 5 December). Light checks only, not built here |
 | Next step | Owner builds and tests the 4 December batch and the Rock Tunnel / Route 9 follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
-| Last finished | New [MOVES.md](MOVES.md) (all 400 moves, made by `dev_scripts/move_list.py`) and [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md) (5 December, documentation only; found Dream Eater has no tutor and Seven Island still has the original Swords Dance tutor). Before that: Rock Tunnel ([notes](docs/owner_notes/2026-12-05_rock_tunnel.md), 5 December) and the new [TM_OVERVIEW.md](TM_OVERVIEW.md) (made by `item_locations.py`). Before that: Routes 9 and 10 (4 December) |
+| Last finished | Lavender first changes (5 December; rival rule for Element 1 in [DESIGN.md](DESIGN.md)). Before that: new [MOVES.md](MOVES.md) (all 400 moves, made by `dev_scripts/move_list.py`) and [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md) (5 December, documentation only; found Dream Eater has no tutor and Seven Island still has the original Swords Dance tutor). Before that: Rock Tunnel ([notes](docs/owner_notes/2026-12-05_rock_tunnel.md), 5 December) and the new [TM_OVERVIEW.md](TM_OVERVIEW.md) (made by `item_locations.py`). Before that: Routes 9 and 10 (4 December) |
 
 ## Learnset progress
 
@@ -39,6 +39,7 @@
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
 - New 30 November: Pewter City grass levels, the Viridian school teacher on break and the playthrough fixes (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - New 1 December: EV berries, PREMIER BALL bonus, the R button last-ball throw, the POKéDEX START/SELECT buttons, and the 1 December afternoon batch (fossil evolution levels, PC order, Rapid Spin, Pewter picnicker and museum old man, HOPPIP line sprites) (QUICK BALL and BASE STATS passed) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
+- New 5 December: Lavender first changes (Pokémon Tower rival, basement gone; save outside the newer custom rooms before updating, see [TODO.md](TODO.md#waiting-to-be-tested)).
 - Passed 5 December: Routes 9 and 10 and Rock Tunnel. New: Rock Tunnel levels +1, KINDLERs JESSE and TILL, HIKER ROCK, BRENT's line, Route 9 Cut tree stays cut, Charmander line Fire Punch for Dragon Breath.
 - Passed 4 December: everything up to LT. SURGE in a new game (Vermilion, S.S. ANNE follow-ups, earlier areas). New: the 4 December playthrough batch.
 - Passed 3 December: the S.S. ANNE batch and TM21 POISON JAB. New: Route 11 scientist and card trader (4 December); the S.S. ANNE follow-ups; the Vermilion batch (town, gym, dock, trades, fan club, Diglett's Cave, Route 2, VS SEEKER rematches) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).

@@ -47,7 +47,6 @@
 | Pokémon Tower 5F | Grass | 20 | 5% |
 | Pokémon Tower 6F | Grass | 21–23 | 6% |
 | Pokémon Tower 7F | Grass | 23–25 | 15% |
-| Pokémon Tower B1F | Grass | 20 | 4% |
 
 ## Level-up moves
 

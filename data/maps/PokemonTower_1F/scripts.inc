@@ -75,20 +75,3 @@ PokemonTower_1F_EventScript_WorkerF::
 # 38 "data/maps/PokemonTower_1F/scripts.pory"
 	end
 
-NewBasementChanneler::
-# 42 "data/maps/PokemonTower_1F/scripts.pory"
-	lock
-# 43 "data/maps/PokemonTower_1F/scripts.pory"
-	faceplayer
-# 44 "data/maps/PokemonTower_1F/scripts.pory"
-	msgbox NewBasementChanneler_Text_0
-# 45 "data/maps/PokemonTower_1F/scripts.pory"
-	release
-	end
-
-
-NewBasementChanneler_Text_0:
-# 44 "data/maps/PokemonTower_1F/scripts.pory"
-	.string "POKéMON from other regions haunt the\n"
-	.string "new POKéMON TOWER basement.\l"
-	.string "Please, do be careful.$"

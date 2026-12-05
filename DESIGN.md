@@ -490,7 +490,6 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Vermilion Berry House | Berry shop | In use |
 | Vermilion Fossil House | Fossil revival | In use |
 | `NewMap1` (Vermilion) | Surge fan, truck rumour | Reachable; placeholder name |
-| Pokémon Tower B1F | Wild Pokémon only | Reachable from 1F; no people or items (**Assumption:** unfinished) |
 | Celadon Vitamin House | Two shops, Macho Brace, EV talk | In use |
 | Celadon Berry House | Berry shop | In use |
 | Celadon Poké Ball shop | Ball shop | In use |
@@ -559,7 +558,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Agatha | Gengar 54, Golbat 54, Haunter 53, Arbok 56, Gengar 58 | Original |
 | Lance | Gyarados 56, Dragonair 54, Dragonair 54, Aerodactyl 58, Dragonite 60 | Original |
 
-The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); his later teams and the Champion are unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
+The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); the S.S. ANNE fight's EEVEE is level 23 (3 December). Pokémon Tower (5 December): Pidgeotto 28, Element 1 27, Eevee 28, Kadabra 26, starter 29 (second form), all with normal moves. **Element 1** is a fifth team member from the Pokémon Tower on, chosen by the player's starter: Bulbasaur → Krabby, Charmander → Exeggcute, Squirtle → Growlithe; the owner will say when it evolves. His later teams and the Champion are unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
 
 ### Other additions
 - **Cerulean Battle House** (levels 15–16, double battles): School Kid Shelly (Shellder, Smoochum), Kindler Kevin (Houndour, Magby), Guitarist Gale (Pikachu, Elekid).
@@ -642,7 +641,6 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Route 25 | **Grass/floor:** Snubbull 12, Houndour 13, Bellsprout 11–13, Oddish 13–14, Abra 11, Mareep 9, Flaaffy 13<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Cerulean City | **Grass/floor:** Marill 15–16, Houndour 16, Psyduck 15–17, Snubbull 17, Corsola 18–19<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Celadon City | **Grass/floor:** Shroomish 19–21, Seedot 19–21, Exeggcute 21–22, Roselia 22–24, Chimecho 19<br>**Surf:** Psyduck 5–40, Koffing 30–40<br>**Fishing:** Magikarp 5–35, Grimer 30–40 |
-| Pokemon Tower B1F | **Grass/floor:** Misdreavus 15–18, Gastly 15–17, Duskull 16, Shuppet 16, Haunter 20, Cubone 15–17, Gengar 33 |
 | Seafoam Resort | **Surf:** Wooper 23–24, Quagsire 28–31, Mantine 21–55 |
 | Pewter City | **Grass/floor:** Rattata 6–7, Hoothoot 7, Sunkern 6–8, Vulpix 7–9 |
 

@@ -6120,27 +6120,27 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneCharmander[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_RivalPokemonTowerSquirtle[] = {
     {
         .iv = 100,
-        .lvl = 25,
+        .lvl = 28,
         .species = SPECIES_PIDGEOTTO,
     },
     {
         .iv = 100,
-        .lvl = 23,
-        .species = SPECIES_GROWLITHE,
-    },
-    {
-        .iv = 100,
-        .lvl = 22,
+        .lvl = 27,
         .species = SPECIES_EXEGGCUTE,
     },
     {
         .iv = 100,
-        .lvl = 20,
+        .lvl = 28,
+        .species = SPECIES_EEVEE,
+    },
+    {
+        .iv = 100,
+        .lvl = 26,
         .species = SPECIES_KADABRA,
     },
     {
         .iv = 100,
-        .lvl = 25,
+        .lvl = 29,
         .species = SPECIES_WARTORTLE,
     },
 };
@@ -6148,27 +6148,27 @@ static const struct TrainerMonNoItemDefaultMoves sParty_RivalPokemonTowerSquirtl
 static const struct TrainerMonNoItemDefaultMoves sParty_RivalPokemonTowerBulbasaur[] = {
     {
         .iv = 100,
-        .lvl = 25,
+        .lvl = 28,
         .species = SPECIES_PIDGEOTTO,
     },
     {
         .iv = 100,
-        .lvl = 23,
-        .species = SPECIES_GYARADOS,
-    },
-    {
-        .iv = 100,
-        .lvl = 22,
+        .lvl = 27,
         .species = SPECIES_GROWLITHE,
     },
     {
         .iv = 100,
-        .lvl = 20,
+        .lvl = 28,
+        .species = SPECIES_EEVEE,
+    },
+    {
+        .iv = 100,
+        .lvl = 26,
         .species = SPECIES_KADABRA,
     },
     {
         .iv = 100,
-        .lvl = 25,
+        .lvl = 29,
         .species = SPECIES_IVYSAUR,
     },
 };
@@ -6176,27 +6176,27 @@ static const struct TrainerMonNoItemDefaultMoves sParty_RivalPokemonTowerBulbasa
 static const struct TrainerMonNoItemDefaultMoves sParty_RivalPokemonTowerCharmander[] = {
     {
         .iv = 100,
-        .lvl = 25,
+        .lvl = 28,
         .species = SPECIES_PIDGEOTTO,
     },
     {
         .iv = 100,
-        .lvl = 23,
-        .species = SPECIES_EXEGGCUTE,
+        .lvl = 27,
+        .species = SPECIES_KRABBY,
     },
     {
         .iv = 100,
-        .lvl = 22,
-        .species = SPECIES_GYARADOS,
+        .lvl = 28,
+        .species = SPECIES_EEVEE,
     },
     {
         .iv = 100,
-        .lvl = 20,
+        .lvl = 26,
         .species = SPECIES_KADABRA,
     },
     {
         .iv = 100,
-        .lvl = 25,
+        .lvl = 29,
         .species = SPECIES_CHARMELEON,
     },
 };
