@@ -6117,87 +6117,117 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSsAnneCharmander[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_RivalPokemonTowerSquirtle[] = {
+static const struct TrainerMonItemCustomMoves sParty_RivalPokemonTowerSquirtle[] = {
     {
         .iv = 100,
         .lvl = 28,
         .species = SPECIES_PIDGEOTTO,
+        .heldItem = ITEM_SHELL_BELL,
+        .moves = {MOVE_AERIAL_ACE, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_STEEL_WING},
     },
     {
         .iv = 100,
         .lvl = 27,
         .species = SPECIES_EXEGGCUTE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_MEGA_DRAIN, MOVE_CONFUSION, MOVE_LEECH_SEED, MOVE_STUN_SPORE},
     },
     {
         .iv = 100,
         .lvl = 28,
         .species = SPECIES_EEVEE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_SHADOW_BALL, MOVE_QUICK_ATTACK, MOVE_SWIFT, MOVE_DIG},
     },
     {
         .iv = 100,
         .lvl = 26,
         .species = SPECIES_KADABRA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYBEAM, MOVE_REFLECT, MOVE_SHOCK_WAVE, MOVE_DISABLE},
     },
     {
         .iv = 100,
         .lvl = 29,
         .species = SPECIES_WARTORTLE,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_WATER_PULSE, MOVE_BITE, MOVE_WITHDRAW, MOVE_MEGA_PUNCH},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_RivalPokemonTowerBulbasaur[] = {
+static const struct TrainerMonItemCustomMoves sParty_RivalPokemonTowerBulbasaur[] = {
     {
         .iv = 100,
         .lvl = 28,
         .species = SPECIES_PIDGEOTTO,
+        .heldItem = ITEM_SHELL_BELL,
+        .moves = {MOVE_AERIAL_ACE, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_STEEL_WING},
     },
     {
         .iv = 100,
         .lvl = 27,
         .species = SPECIES_GROWLITHE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_FLAME_WHEEL, MOVE_SNARL, MOVE_ROAR, MOVE_WILL_O_WISP},
     },
     {
         .iv = 100,
         .lvl = 28,
         .species = SPECIES_EEVEE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_SHADOW_BALL, MOVE_QUICK_ATTACK, MOVE_SWIFT, MOVE_DIG},
     },
     {
         .iv = 100,
         .lvl = 26,
         .species = SPECIES_KADABRA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYBEAM, MOVE_REFLECT, MOVE_SHOCK_WAVE, MOVE_DISABLE},
     },
     {
         .iv = 100,
         .lvl = 29,
         .species = SPECIES_IVYSAUR,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_MAGICAL_LEAF, MOVE_SLUDGE, MOVE_LEECH_SEED, MOVE_SLEEP_POWDER},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_RivalPokemonTowerCharmander[] = {
+static const struct TrainerMonItemCustomMoves sParty_RivalPokemonTowerCharmander[] = {
     {
         .iv = 100,
         .lvl = 28,
         .species = SPECIES_PIDGEOTTO,
+        .heldItem = ITEM_SHELL_BELL,
+        .moves = {MOVE_AERIAL_ACE, MOVE_QUICK_ATTACK, MOVE_MUD_SLAP, MOVE_STEEL_WING},
     },
     {
         .iv = 100,
         .lvl = 27,
         .species = SPECIES_KRABBY,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_CRABHAMMER, MOVE_HARDEN, MOVE_MUD_SHOT, MOVE_VICE_GRIP},
     },
     {
         .iv = 100,
         .lvl = 28,
         .species = SPECIES_EEVEE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_SHADOW_BALL, MOVE_QUICK_ATTACK, MOVE_SWIFT, MOVE_DIG},
     },
     {
         .iv = 100,
         .lvl = 26,
         .species = SPECIES_KADABRA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYBEAM, MOVE_REFLECT, MOVE_SHOCK_WAVE, MOVE_DISABLE},
     },
     {
         .iv = 100,
         .lvl = 29,
         .species = SPECIES_CHARMELEON,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_FIRE_PUNCH, MOVE_DRAGON_RAGE, MOVE_FIRE_SPIN, MOVE_SLASH},
     },
 };
 
