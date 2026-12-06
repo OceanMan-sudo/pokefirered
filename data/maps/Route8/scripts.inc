@@ -235,31 +235,36 @@ Route8_EventScript_FarmNurse::
 	faceplayer
 # 131 "data/maps/Route8/scripts.pory"
 	goto_if_set FLAG_ROUTE8_MILTANK_CURED, Route8_EventScript_FarmNurse_2
-# 136 "data/maps/Route8/scripts.pory"
+# 138 "data/maps/Route8/scripts.pory"
 	checkitem ITEM_SITRUS_BERRY, 1
-# 137 "data/maps/Route8/scripts.pory"
-	compare VAR_RESULT, FALSE
+# 139 "data/maps/Route8/scripts.pory"
+	copyvar VAR_0x8004, VAR_RESULT
+# 140 "data/maps/Route8/scripts.pory"
+	goto_if_unset FLAG_ROUTE8_NURSE_MET, Route8_EventScript_FarmNurse_5
+# 140 "data/maps/Route8/scripts.pory"
+	compare VAR_0x8004, FALSE
 	goto_if_eq Route8_EventScript_FarmNurse_5
-# 142 "data/maps/Route8/scripts.pory"
-	msgbox Route8_EventScript_FarmNurse_Text_2, MSGBOX_YESNO
-# 143 "data/maps/Route8/scripts.pory"
-	compare VAR_RESULT, NO
-	goto_if_eq Route8_EventScript_FarmNurse_8
+Route8_EventScript_FarmNurse_4:
 # 148 "data/maps/Route8/scripts.pory"
-	removeitem ITEM_SITRUS_BERRY
+	msgbox Route8_EventScript_FarmNurse_Text_2, MSGBOX_YESNO
 # 149 "data/maps/Route8/scripts.pory"
-	msgbox Route8_EventScript_FarmNurse_Text_4
-# 150 "data/maps/Route8/scripts.pory"
-	closemessage
-# 151 "data/maps/Route8/scripts.pory"
-	playmoncry SPECIES_MILTANK, CRY_MODE_NORMAL
-# 152 "data/maps/Route8/scripts.pory"
-	waitmoncry
-# 153 "data/maps/Route8/scripts.pory"
-	setflag FLAG_ROUTE8_MILTANK_CURED
+	compare VAR_RESULT, NO
+	goto_if_eq Route8_EventScript_FarmNurse_10
 # 154 "data/maps/Route8/scripts.pory"
-	msgbox Route8_EventScript_FarmNurse_Text_5
+	removeitem ITEM_SITRUS_BERRY
 # 155 "data/maps/Route8/scripts.pory"
+	msgbox Route8_EventScript_FarmNurse_Text_4
+# 156 "data/maps/Route8/scripts.pory"
+	closemessage
+# 157 "data/maps/Route8/scripts.pory"
+	playmoncry SPECIES_MILTANK, CRY_MODE_NORMAL
+# 158 "data/maps/Route8/scripts.pory"
+	waitmoncry
+# 159 "data/maps/Route8/scripts.pory"
+	setflag FLAG_ROUTE8_MILTANK_CURED
+# 160 "data/maps/Route8/scripts.pory"
+	msgbox Route8_EventScript_FarmNurse_Text_5
+# 161 "data/maps/Route8/scripts.pory"
 	release
 	end
 
@@ -271,145 +276,153 @@ Route8_EventScript_FarmNurse_2:
 	end
 
 Route8_EventScript_FarmNurse_5:
-# 138 "data/maps/Route8/scripts.pory"
+# 141 "data/maps/Route8/scripts.pory"
+	setflag FLAG_ROUTE8_NURSE_MET
+# 142 "data/maps/Route8/scripts.pory"
 	msgbox Route8_EventScript_FarmNurse_Text_1
-# 139 "data/maps/Route8/scripts.pory"
+# 143 "data/maps/Route8/scripts.pory"
+	compare VAR_0x8004, FALSE
+	goto_if_eq Route8_EventScript_FarmNurse_12
+	goto Route8_EventScript_FarmNurse_4
+
+Route8_EventScript_FarmNurse_10:
+# 150 "data/maps/Route8/scripts.pory"
+	msgbox Route8_EventScript_FarmNurse_Text_3
+# 151 "data/maps/Route8/scripts.pory"
 	release
 	end
 
-Route8_EventScript_FarmNurse_8:
+Route8_EventScript_FarmNurse_12:
 # 144 "data/maps/Route8/scripts.pory"
-	msgbox Route8_EventScript_FarmNurse_Text_3
-# 145 "data/maps/Route8/scripts.pory"
 	release
 	end
 
 
 Route8_EventScript_FarmBeauty::
-# 161 "data/maps/Route8/scripts.pory"
+# 167 "data/maps/Route8/scripts.pory"
 	lock
-# 162 "data/maps/Route8/scripts.pory"
-	faceplayer
-# 163 "data/maps/Route8/scripts.pory"
-	goto_if_unset FLAG_ROUTE8_MILTANK_CURED, Route8_EventScript_FarmBeauty_2
 # 168 "data/maps/Route8/scripts.pory"
-	message Route8_EventScript_FarmBeauty_Text_1
+	faceplayer
 # 169 "data/maps/Route8/scripts.pory"
+	goto_if_unset FLAG_ROUTE8_MILTANK_CURED, Route8_EventScript_FarmBeauty_2
+# 174 "data/maps/Route8/scripts.pory"
+	message Route8_EventScript_FarmBeauty_Text_1
+# 175 "data/maps/Route8/scripts.pory"
 	waitmessage
-# 170 "data/maps/Route8/scripts.pory"
+# 176 "data/maps/Route8/scripts.pory"
 	showmoneybox 0, 0
-# 171 "data/maps/Route8/scripts.pory"
+# 177 "data/maps/Route8/scripts.pory"
 	dynmultichoice 12, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, Route8_Text_MilkOne, Route8_Text_MilkDozen, Route8_Text_MilkNoThanks
-# 172 "data/maps/Route8/scripts.pory"
+# 178 "data/maps/Route8/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Route8_EventScript_FarmBeauty_5
-# 175 "data/maps/Route8/scripts.pory"
+# 181 "data/maps/Route8/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Route8_EventScript_FarmBeauty_6
-# 179 "data/maps/Route8/scripts.pory"
-	hidemoneybox
-# 180 "data/maps/Route8/scripts.pory"
-	msgbox Route8_EventScript_FarmBeauty_Text_2
-# 181 "data/maps/Route8/scripts.pory"
-	release
-	end
-
-Route8_EventScript_FarmBeauty_2:
-# 164 "data/maps/Route8/scripts.pory"
-	msgbox Route8_EventScript_FarmBeauty_Text_0
-# 165 "data/maps/Route8/scripts.pory"
-	release
-	end
-
-Route8_EventScript_FarmBeauty_4:
-# 184 "data/maps/Route8/scripts.pory"
-	compare VAR_RESULT, FALSE
-	goto_if_eq Route8_EventScript_FarmBeauty_11
-# 190 "data/maps/Route8/scripts.pory"
-	checkitemspace ITEM_MOOMOO_MILK, VAR_TEMP_1
-# 191 "data/maps/Route8/scripts.pory"
-	compare VAR_RESULT, FALSE
-	goto_if_eq Route8_EventScript_FarmBeauty_14
-# 197 "data/maps/Route8/scripts.pory"
-	compare VAR_TEMP_1, 1
-	goto_if_eq Route8_EventScript_FarmBeauty_17
-# 200 "data/maps/Route8/scripts.pory"
-	removemoney 5000
-Route8_EventScript_FarmBeauty_16:
-# 202 "data/maps/Route8/scripts.pory"
-	updatemoneybox
-# 203 "data/maps/Route8/scripts.pory"
-	additem ITEM_MOOMOO_MILK, VAR_TEMP_1
-# 204 "data/maps/Route8/scripts.pory"
-	playse SE_SHOP
-# 205 "data/maps/Route8/scripts.pory"
-	msgbox Route8_EventScript_FarmBeauty_Text_5
-# 206 "data/maps/Route8/scripts.pory"
-	hidemoneybox
-# 207 "data/maps/Route8/scripts.pory"
-	release
-	end
-
-Route8_EventScript_FarmBeauty_5:
-# 173 "data/maps/Route8/scripts.pory"
-	setvar VAR_TEMP_1, 1
-# 174 "data/maps/Route8/scripts.pory"
-	checkmoney 500
-	goto Route8_EventScript_FarmBeauty_4
-
-Route8_EventScript_FarmBeauty_6:
-# 176 "data/maps/Route8/scripts.pory"
-	setvar VAR_TEMP_1, 12
-# 177 "data/maps/Route8/scripts.pory"
-	checkmoney 5000
-	goto Route8_EventScript_FarmBeauty_4
-
-Route8_EventScript_FarmBeauty_11:
 # 185 "data/maps/Route8/scripts.pory"
 	hidemoneybox
 # 186 "data/maps/Route8/scripts.pory"
-	msgbox Route8_EventScript_FarmBeauty_Text_3
+	msgbox Route8_EventScript_FarmBeauty_Text_2
 # 187 "data/maps/Route8/scripts.pory"
 	release
 	end
 
-Route8_EventScript_FarmBeauty_14:
-# 192 "data/maps/Route8/scripts.pory"
+Route8_EventScript_FarmBeauty_2:
+# 170 "data/maps/Route8/scripts.pory"
+	msgbox Route8_EventScript_FarmBeauty_Text_0
+# 171 "data/maps/Route8/scripts.pory"
+	release
+	end
+
+Route8_EventScript_FarmBeauty_4:
+# 190 "data/maps/Route8/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq Route8_EventScript_FarmBeauty_11
+# 196 "data/maps/Route8/scripts.pory"
+	checkitemspace ITEM_MOOMOO_MILK, VAR_TEMP_1
+# 197 "data/maps/Route8/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq Route8_EventScript_FarmBeauty_14
+# 203 "data/maps/Route8/scripts.pory"
+	compare VAR_TEMP_1, 1
+	goto_if_eq Route8_EventScript_FarmBeauty_17
+# 206 "data/maps/Route8/scripts.pory"
+	removemoney 5000
+Route8_EventScript_FarmBeauty_16:
+# 208 "data/maps/Route8/scripts.pory"
+	updatemoneybox
+# 209 "data/maps/Route8/scripts.pory"
+	additem ITEM_MOOMOO_MILK, VAR_TEMP_1
+# 210 "data/maps/Route8/scripts.pory"
+	playse SE_SHOP
+# 211 "data/maps/Route8/scripts.pory"
+	msgbox Route8_EventScript_FarmBeauty_Text_5
+# 212 "data/maps/Route8/scripts.pory"
 	hidemoneybox
+# 213 "data/maps/Route8/scripts.pory"
+	release
+	end
+
+Route8_EventScript_FarmBeauty_5:
+# 179 "data/maps/Route8/scripts.pory"
+	setvar VAR_TEMP_1, 1
+# 180 "data/maps/Route8/scripts.pory"
+	checkmoney 500
+	goto Route8_EventScript_FarmBeauty_4
+
+Route8_EventScript_FarmBeauty_6:
+# 182 "data/maps/Route8/scripts.pory"
+	setvar VAR_TEMP_1, 12
+# 183 "data/maps/Route8/scripts.pory"
+	checkmoney 5000
+	goto Route8_EventScript_FarmBeauty_4
+
+Route8_EventScript_FarmBeauty_11:
+# 191 "data/maps/Route8/scripts.pory"
+	hidemoneybox
+# 192 "data/maps/Route8/scripts.pory"
+	msgbox Route8_EventScript_FarmBeauty_Text_3
 # 193 "data/maps/Route8/scripts.pory"
+	release
+	end
+
+Route8_EventScript_FarmBeauty_14:
+# 198 "data/maps/Route8/scripts.pory"
+	hidemoneybox
+# 199 "data/maps/Route8/scripts.pory"
 	msgbox Route8_EventScript_FarmBeauty_Text_4
-# 194 "data/maps/Route8/scripts.pory"
+# 200 "data/maps/Route8/scripts.pory"
 	release
 	end
 
 Route8_EventScript_FarmBeauty_17:
-# 198 "data/maps/Route8/scripts.pory"
+# 204 "data/maps/Route8/scripts.pory"
 	removemoney 500
 	goto Route8_EventScript_FarmBeauty_16
 
 
 Route8_EventScript_TaurosLass::
-# 216 "data/maps/Route8/scripts.pory"
+# 222 "data/maps/Route8/scripts.pory"
 	msgbox Route8_EventScript_TaurosLass_Text_0, MSGBOX_NPC
 	end
 
 
 Route8_EventScript_PoliceLass::
-# 221 "data/maps/Route8/scripts.pory"
+# 227 "data/maps/Route8/scripts.pory"
 	msgbox Route8_EventScript_PoliceLass_Text_0, MSGBOX_NPC
 	end
 
 
 Route8_EventScript_FarmSign::
-# 226 "data/maps/Route8/scripts.pory"
+# 232 "data/maps/Route8/scripts.pory"
 	msgbox Route8_EventScript_FarmSign_Text_0, MSGBOX_SIGN
 	end
 
 
 Route8_EventScript_Growlithe_Text_0:
 # 88 "data/maps/Route8/scripts.pory"
-	.string "It's a GROWLITHE! It seems well\n"
-	.string "behaved. Pet the dog?$"
+	.string "It's a GROWLITHE! It's well behaved!\n"
+	.string "Pet the dog?$"
 
 Route8_EventScript_Growlithe_Text_1:
 # 91 "data/maps/Route8/scripts.pory"
@@ -441,11 +454,10 @@ Route8_EventScript_SickMiltank_Text_1:
 
 Route8_EventScript_FarmNurse_Text_0:
 # 132 "data/maps/Route8/scripts.pory"
-	.string "MILTANK is back to her old self!\n"
-	.string "Thank you for your help!$"
+	.string "Thank you for your assistance!$"
 
 Route8_EventScript_FarmNurse_Text_1:
-# 138 "data/maps/Route8/scripts.pory"
+# 142 "data/maps/Route8/scripts.pory"
 	.string "This MILTANK isn't feeling well.\n"
 	.string "Thankfully, a SITRUS BERRY will fix\l"
 	.string "her right up.\p"
@@ -455,20 +467,20 @@ Route8_EventScript_FarmNurse_Text_1:
 	.string "should have some in stock.$"
 
 Route8_EventScript_FarmNurse_Text_2:
-# 142 "data/maps/Route8/scripts.pory"
+# 148 "data/maps/Route8/scripts.pory"
 	.string "Oh! You have a SITRUS BERRY! Would\n"
 	.string "you mind giving it to MILTANK?$"
 
 Route8_EventScript_FarmNurse_Text_3:
-# 144 "data/maps/Route8/scripts.pory"
+# 150 "data/maps/Route8/scripts.pory"
 	.string "I hope you'll reconsider…$"
 
 Route8_EventScript_FarmNurse_Text_4:
-# 149 "data/maps/Route8/scripts.pory"
+# 155 "data/maps/Route8/scripts.pory"
 	.string "Thank you! Let's see if this helps…$"
 
 Route8_EventScript_FarmNurse_Text_5:
-# 154 "data/maps/Route8/scripts.pory"
+# 160 "data/maps/Route8/scripts.pory"
 	.string "Oh, wonderful! She already looks\n"
 	.string "much better! She'll be making\l"
 	.string "MOOMOO MILK again in no time.\p"
@@ -477,7 +489,7 @@ Route8_EventScript_FarmNurse_Text_5:
 	.string "to thank you!$"
 
 Route8_EventScript_FarmBeauty_Text_0:
-# 164 "data/maps/Route8/scripts.pory"
+# 170 "data/maps/Route8/scripts.pory"
 	.string "Welcome to MOO MOO MEADOWS on ROUTE\n"
 	.string "8!\p"
 	.string "I'd offer you some of our famous\n"
@@ -486,54 +498,54 @@ Route8_EventScript_FarmBeauty_Text_0:
 	.string "right now…$"
 
 Route8_EventScript_FarmBeauty_Text_1:
-# 168 "data/maps/Route8/scripts.pory"
+# 174 "data/maps/Route8/scripts.pory"
 	.string "Thank you for helping MILTANK! Would\n"
 	.string "you like to buy some of our famous\l"
 	.string "MOOMOO MILK? It's ¥500 for one, or\l"
 	.string "¥5000 for a dozen!$"
 
 Route8_EventScript_FarmBeauty_Text_2:
-# 180 "data/maps/Route8/scripts.pory"
+# 186 "data/maps/Route8/scripts.pory"
 	.string "Come back anytime!$"
 
 Route8_EventScript_FarmBeauty_Text_3:
-# 186 "data/maps/Route8/scripts.pory"
+# 192 "data/maps/Route8/scripts.pory"
 	.string "Oh… You don't have enough money.$"
 
 Route8_EventScript_FarmBeauty_Text_4:
-# 193 "data/maps/Route8/scripts.pory"
+# 199 "data/maps/Route8/scripts.pory"
 	.string "Oh… You don't have room in your BAG.$"
 
 Route8_EventScript_FarmBeauty_Text_5:
-# 205 "data/maps/Route8/scripts.pory"
+# 211 "data/maps/Route8/scripts.pory"
 	.string "Enjoy!$"
 
 Route8_EventScript_TaurosLass_Text_0:
-# 216 "data/maps/Route8/scripts.pory"
+# 222 "data/maps/Route8/scripts.pory"
 	.string "MILTANK is so cute! But that TAUROS\n"
 	.string "is really scary!\p"
 	.string "I want to play with MILTANK, but I'm\n"
 	.string "afraid TAUROS might charge at me!$"
 
 Route8_EventScript_PoliceLass_Text_0:
-# 221 "data/maps/Route8/scripts.pory"
+# 227 "data/maps/Route8/scripts.pory"
 	.string "The police officers here sure are\n"
 	.string "bizarre. They're the ones we have\l"
 	.string "to rely on to stop TEAM ROCKET?$"
 
 Route8_EventScript_FarmSign_Text_0:
-# 226 "data/maps/Route8/scripts.pory"
+# 232 "data/maps/Route8/scripts.pory"
 	.string "MOO MOO MEADOWS\n"
 	.string "Home of the famous MOOMOO MILK!$"
 
 Route8_Text_MilkOne::
-# 211 "data/maps/Route8/scripts.pory"
+# 217 "data/maps/Route8/scripts.pory"
 	.string "ONE ¥500$"
 
 Route8_Text_MilkDozen::
-# 212 "data/maps/Route8/scripts.pory"
+# 218 "data/maps/Route8/scripts.pory"
 	.string "A DOZEN ¥5000$"
 
 Route8_Text_MilkNoThanks::
-# 213 "data/maps/Route8/scripts.pory"
+# 219 "data/maps/Route8/scripts.pory"
 	.string "NO THANKS$"

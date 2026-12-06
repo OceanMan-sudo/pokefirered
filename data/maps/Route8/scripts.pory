@@ -85,7 +85,7 @@ Route8_EventScript_Tauros::
 script Route8_EventScript_Growlithe {
     lock
     faceplayer
-    msgbox(format("It's a GROWLITHE! It seems well behaved. Pet the dog?"), MSGBOX_YESNO)
+    msgbox(format("It's a GROWLITHE! It's well behaved! Pet the dog?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == YES) {
         playmoncry(SPECIES_GROWLITHE, CRY_MODE_NORMAL)
         msgbox(format("GROWLITHE is a good boy!"))
@@ -129,15 +129,21 @@ script Route8_EventScript_FarmNurse {
     lock
     faceplayer
     if (flag(FLAG_ROUTE8_MILTANK_CURED)) {
-        msgbox(format("MILTANK is back to her old self! Thank you for your help!"))
+        msgbox(format("Thank you for your assistance!"))
         release
         end
     }
+    # The first time she always explains (FLAG_ROUTE8_NURSE_MET); after that she asks straight away if the
+    # player has a SITRUS BERRY (owner, 6 December)
     checkitem(ITEM_SITRUS_BERRY, 1)
-    if (var(VAR_RESULT) == FALSE) {
+    copyvar(VAR_0x8004, VAR_RESULT)
+    if (!flag(FLAG_ROUTE8_NURSE_MET) || var(VAR_0x8004) == FALSE) {
+        setflag(FLAG_ROUTE8_NURSE_MET)
         msgbox(format("This MILTANK isn't feeling well. Thankfully, a SITRUS BERRY will fix her right up.\pWould you mind finding one for her? I have to stay by her side.\pThe BERRY HOUSE in CELADON CITY should have some in stock."))
-        release
-        end
+        if (var(VAR_0x8004) == FALSE) {
+            release
+            end
+        }
     }
     msgbox(format("Oh! You have a SITRUS BERRY! Would you mind giving it to MILTANK?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {

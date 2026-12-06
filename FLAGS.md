@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (6 December 2026): `FLAG_0x0CF` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (6 December 2026): `FLAG_0x0D0` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -40,6 +40,7 @@ Free and checked (6 December 2026): `FLAG_0x0CF` and up (check before using them
 | 0x0CC | `FLAG_GOT_FARMHOUSE_TM42` (was `FLAG_0x0CC`) | Route 8 farmhouse old man gave TM42 FACADE |
 | 0x0CD | `FLAG_TRADED_TAUROS_CARD` (was `FLAG_0x0CD`) | Route 8 farmhouse boy traded his GYARADOS CARD for the TAUROS CARD |
 | 0x0CE | `FLAG_HIDE_ROUTE8_SILK_SCARF` (was `FLAG_0x0CE`) | Route 8 SILK SCARF item ball at (22, 13) |
+| 0x0CF | `FLAG_ROUTE8_NURSE_MET` (was `FLAG_0x0CF`) | Route 8 farm NURSE has given her first explanation (afterwards she asks for the SITRUS BERRY straight away) |
 
 Variables (also saved):
 
