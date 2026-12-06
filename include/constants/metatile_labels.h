@@ -76,6 +76,7 @@
 
 // gTileset_LavenderTown
 #define METATILE_LavenderTown_Door  0x2A2
+#define METATILE_LavenderTown_FarmhouseDoor  0x377   // Route 8 farmhouse (dev_scripts/farmhouse/exterior.py)
 
 // gTileset_Mart
 #define METATILE_Mart_CounterMid_Bottom  0x2C0

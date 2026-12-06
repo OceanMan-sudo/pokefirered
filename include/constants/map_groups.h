@@ -422,6 +422,7 @@
 
 // gMapGroup_IndoorRoute8
 #define MAP_ROUTE8_WEST_ENTRANCE (0 | (20 << 8))
+#define MAP_ROUTE8_FARMHOUSE     (1 | (20 << 8))
 
 // gMapGroup_IndoorRoute10
 #define MAP_ROUTE10_POKEMON_CENTER_1F (0 | (21 << 8))

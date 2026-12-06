@@ -1426,3 +1426,22 @@ const u16 gTilesetPalettes_CardShop[][16] =
 };
 
 const u32 gTilesetTiles_CardShop[] = INCBIN_U32("data/tilesets/secondary/card_shop/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_Farmhouse[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/farmhouse/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_Farmhouse[] = INCBIN_U32("data/tilesets/secondary/farmhouse/tiles.4bpp.lz");

@@ -4608,6 +4608,18 @@
       "secondary_tileset": "gTileset_CardShop",
       "border_filepath": "data/layouts/Route5_LocalCardShop/border.bin",
       "blockdata_filepath": "data/layouts/Route5_LocalCardShop/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE8_FARMHOUSE",
+      "name": "Route8_Farmhouse_Layout",
+      "width": 15,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Farmhouse",
+      "border_filepath": "data/layouts/Route8_Farmhouse/border.bin",
+      "blockdata_filepath": "data/layouts/Route8_Farmhouse/map.bin"
     }
   ]
 }

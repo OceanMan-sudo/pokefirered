@@ -1,0 +1,20 @@
+# Route 8 farmhouse (6 December 2026)
+
+The owner's farm sheet (outside) and farmhouse interior sheet. Both are drawn at 2x; the scripts use them at game size (`dev_scripts/farmhouse/exterior_source.png`, `interior_source.png`).
+
+## Outside
+
+- The house is 7×6 metatiles at (37–43, 8–13) in Route 8's middle field (owner approved the spot and removed the flowers there). Door (40, 12), step (40, 13); the rest of the house is solid.
+- Added to the **end** of the Lavender secondary tileset: 85 tiles (now 341 of 384) and 40 metatiles (now 258 of 384), in Lavender's unused palette 7 (the art cut from 26 colours to 15). Nothing already in Lavender moved: Lavender Town and Routes 10, 12, 13 and 14 render the same as before.
+- Both layers are under sprites (the bottom layer is the grass that was there, so the house's edges show grass). The see-through shadow under the house was dropped (the GBA cannot draw it).
+- Door: `METATILE_LavenderTown_FarmhouseDoor` (0x377), `MB_WARP_DOOR`, with an opening animation (owner's choice) in `graphics/door_anims/farmhouse.png` (3 frames: the door swings away into the dark), listed in `src/field_door.c`.
+- The hidden RAWST BERRY (42, 10) and LUM BERRY (38, 11) were inside the house; moved to (45, 10) and (35, 11).
+- Remake: `python3 dev_scripts/farmhouse/exterior.py` (safe to rerun; it cuts Lavender back to its original 256 tiles and 218 metatiles first). Rerunning puts the house back on Route 8, so redo any Porymap edits to those cells.
+
+## Inside
+
+- New map `MAP_ROUTE8_FARMHOUSE` (end of the Route 8 indoor group, so saved locations don't shift), layout `LAYOUT_ROUTE8_FARMHOUSE` 15×11, own tileset `gTileset_Farmhouse` (183 tiles, 97 metatiles, 6 palettes). Music MUS_ROUTE3 like Route 8. No people or signs yet.
+- Room: kitchen on the left (fridge, sink and stove, checked table, stool, basket, vegetable crate), fireplace with rug and two sofas in the middle, woodpile, small dresser, bed under the big window, bookshelf, sunflower and plant on the right. Exit mat of three warps at (6–8, 9), as in the original houses.
+- Designed in `dev_scripts/farmhouse/assemble.py` (pieces named in `pieces.py`), made into the tileset and `map.bin` by `export.py`. `export.py` rewrites `map.bin`, so Porymap edits to the room are lost if it is run again.
+- Not used: the Sawsbuck pieces (two antlered wall mounts, the grey statue) at the owner's request; red-X boxes (placeholders); the black fill behind some rugs; the grey-green square piece and its narrow partner (unclear what they are). Spare pieces for later: the desk with kettle, dresser, front-facing green sofa, grey chairs, the other stools, small rugs, jar table, small shelf, the yellow-flower basket, boots, the stone floor, the wall with stairs, the dark doorway, plates, books, food.
+- Art credit: unknown (owner's files; the sheet names look like DeviantArt downloads). Find the artist before release.

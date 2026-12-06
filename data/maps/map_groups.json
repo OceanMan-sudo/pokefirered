@@ -460,7 +460,8 @@
     "Route7_EastEntrance"
   ],
   "gMapGroup_IndoorRoute8": [
-    "Route8_WestEntrance"
+    "Route8_WestEntrance",
+    "Route8_Farmhouse"
   ],
   "gMapGroup_IndoorRoute10": [
     "Route10_PokemonCenter_1F",

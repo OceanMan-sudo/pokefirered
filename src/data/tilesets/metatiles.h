@@ -204,3 +204,6 @@ const u32 gMetatileAttributes_HallOfFame[] = INCBIN_U32("data/tilesets/secondary
 
 const u16 gMetatiles_CardShop[] = INCBIN_U16("data/tilesets/secondary/card_shop/metatiles.bin");
 const u32 gMetatileAttributes_CardShop[] = INCBIN_U32("data/tilesets/secondary/card_shop/metatile_attributes.bin");
+
+const u16 gMetatiles_Farmhouse[] = INCBIN_U16("data/tilesets/secondary/farmhouse/metatiles.bin");
+const u32 gMetatileAttributes_Farmhouse[] = INCBIN_U32("data/tilesets/secondary/farmhouse/metatile_attributes.bin");

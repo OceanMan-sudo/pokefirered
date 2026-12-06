@@ -757,3 +757,14 @@ const struct Tileset gTileset_CardShop =
     .metatileAttributes = gMetatileAttributes_CardShop,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Farmhouse =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Farmhouse,
+    .palettes = gTilesetPalettes_Farmhouse,
+    .metatiles = gMetatiles_Farmhouse,
+    .metatileAttributes = gMetatileAttributes_Farmhouse,
+    .callback = NULL,
+};
