@@ -21,7 +21,6 @@ Claude-assisted changes you have not yet reported as working.
 - **Ability fixes:** Solar Power's HP cost, hail immunity for Ice Body and Snow Cloak, the second-ability setting for trainers, and Seel's type.
 - **Brock's Geodude** having Sturdy, and caught Slugma showing Magma Armor.
 - **Other AI fixes:** healing when hurt, Soundproof, immunities and the new weather abilities. The Physical/Special and Facade decisions were not checked one by one.
-- **Route 8 farmhouse:** the house, its opening door and the room inside (6 December).
 - **Double battle switching fix (BUG-19):** too rare to check reliably in game.
 
 Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
