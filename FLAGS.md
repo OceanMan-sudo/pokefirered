@@ -39,7 +39,7 @@ Free and checked (6 December 2026): `FLAG_0x0D1` and up (check before using them
 | 0x0CB | `FLAG_ROUTE8_MILTANK_CURED` (was `FLAG_0x0CB`) | Route 8 MOO MOO MEADOWS: the NURSE was given a SITRUS BERRY; the sick MILTANK is cured, the BEAUTY sells MOOMOO MILK |
 | 0x0CC | `FLAG_GOT_FARMHOUSE_TM42` (was `FLAG_0x0CC`) | Route 8 farmhouse old man gave TM42 FACADE |
 | 0x0CD | `FLAG_TRADED_TAUROS_CARD` (was `FLAG_0x0CD`) | Route 8 farmhouse boy traded his GYARADOS CARD for the TAUROS CARD |
-| 0x0CE | `FLAG_HIDE_ROUTE8_SILK_SCARF` (was `FLAG_0x0CE`) | Route 8 SILK SCARF item ball at (22, 13) |
+| 0x0CE | `FLAG_HIDE_ROUTE8_SILK_SCARF` (was `FLAG_0x0CE`) | Route 8 farmhouse SILK SCARF item ball at (1, 4) (was on Route 8 at (22, 13)) |
 | 0x0D0 | `FLAG_ROUTE8_JENNY_ASKED` (was `FLAG_0x0D0`) | Route 8 OFFICER JENNY has given her request once (she gives it on the first talk even if officers are already beaten) |
 | 0x0CF | `FLAG_ROUTE8_NURSE_MET` (was `FLAG_0x0CF`) | Route 8 farm NURSE has given her first explanation (afterwards she asks for the SITRUS BERRY straight away) |
 

@@ -96,7 +96,7 @@ Route9_EventScript_ItemTM40::
 	finditem ITEM_TM40
 	end
 
-Route8_EventScript_ItemSilkScarf::
+Route8_Farmhouse_EventScript_ItemSilkScarf::
 	finditem ITEM_SILK_SCARF
 	end
 

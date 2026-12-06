@@ -57,7 +57,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TWISTEDSPOON | **nowhere yet** |
 | CHARCOAL | Celadon City Department Store 5F (shop); Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | DRAGON FANG | **nowhere yet** |
-| SILK SCARF | Five Island Lost Cave Room 10 (item ball); Route 8 (item ball) |
+| SILK SCARF | Five Island Lost Cave Room 10 (item ball); Route 8 Farmhouse (item ball) |
 | UP-GRADE | Celadon City Department Store 4F (shop); Five Island Rocket Warehouse (item ball) |
 | SHELL BELL | **nowhere yet** |
 | SEA INCENSE | Five Island Lost Cave Room 12 (item ball) |

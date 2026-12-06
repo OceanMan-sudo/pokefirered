@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | **Kanto pass: Route 8** — trainer part made 6 December ([notes](docs/owner_notes/2026-12-06_route8.md)), not built here; the owner's map changes are next, then Celadon City and a full Lavender revisit |
 | Next step | Owner builds and tests the 4 December batch and the Rock Tunnel / Route 9 follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
-| Last finished | Route 8 MOO MOO MEADOWS (6 December; **tested 6 December**) and its follow-ups (NURSE's first visit and last line, GROWLITHE's line and petting with the healing tune, OFFICER JENNY always giving her request first, no click before the milk menu, LASS JULIA restored), not built here ([notes](docs/owner_notes/2026-12-06_route8.md)). Before that: MILTANK and TAUROS overworld sprites, the Route 8 farmhouse, Route 8 trainers and OFFICER JENNY |
+| Last finished | Route 8 MOO MOO MEADOWS (6 December; **tested 6 December**) and its follow-ups (NURSE's first visit and last line, GROWLITHE's line and petting with the healing tune, OFFICER JENNY always giving her request first, the SILK SCARF ball moved into the farmhouse, no click before the milk menu, LASS JULIA restored), not built here ([notes](docs/owner_notes/2026-12-06_route8.md)). Before that: MILTANK and TAUROS overworld sprites, the Route 8 farmhouse, Route 8 trainers and OFFICER JENNY |
 
 ## Learnset progress
 
