@@ -17745,64 +17745,64 @@
             "encounter_rate": 21,
             "mons": [
               {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_PONYTA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_TEDDIURSA"
-              },
-              {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_PONYTA"
+                "min_level": 19,
+                "max_level": 22,
+                "species": "SPECIES_GROWLITHE"
               },
               {
                 "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_PIDGEOTTO"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_AIPOM"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_AIPOM"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
+                "max_level": 22,
                 "species": "SPECIES_MURKROW"
+              },
+              {
+                "min_level": 20,
+                "max_level": 22,
+                "species": "SPECIES_PONYTA"
+              },
+              {
+                "min_level": 20,
+                "max_level": 22,
+                "species": "SPECIES_PONYTA"
+              },
+              {
+                "min_level": 20,
+                "max_level": 22,
+                "species": "SPECIES_MISDREAVUS"
+              },
+              {
+                "min_level": 20,
+                "max_level": 22,
+                "species": "SPECIES_MISDREAVUS"
+              },
+              {
+                "min_level": 18,
+                "max_level": 21,
+                "species": "SPECIES_AIPOM"
+              },
+              {
+                "min_level": 18,
+                "max_level": 21,
+                "species": "SPECIES_AIPOM"
               },
               {
                 "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_MURKROW"
+                "max_level": 20,
+                "species": "SPECIES_MILTANK"
               },
               {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_MURKROW"
+                "min_level": 19,
+                "max_level": 20,
+                "species": "SPECIES_MILTANK"
               },
               {
-                "min_level": 15,
-                "max_level": 15,
-                "species": "SPECIES_MURKROW"
+                "min_level": 19,
+                "max_level": 20,
+                "species": "SPECIES_MILTANK"
               },
               {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_MURKROW"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_SMEARGLE"
+                "min_level": 19,
+                "max_level": 20,
+                "species": "SPECIES_MILTANK"
               }
             ]
           }

@@ -623,7 +623,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Route 5 | **Grass/floor:** Meowth 10–12, Pidgey 13, Farfetch'd 13–16, Psyduck 15, Lickitung 16 |
 | Route 6 | **Grass/floor:** Meowth 13, Natu 13, Ekans 13–15, Sandshrew 12–15, Psyduck 14–16, Golduck 16<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Route 7 | **Grass/floor:** Aipom 17–19, Teddiursa 17, Oddish 19, Bellsprout 18, Weepinbell 22, Gloom 22, Skiploom 17–19, Scyther 20, Sudowoodo 20 |
-| Route 8 | **Grass/floor:** Ponyta 16–18, Teddiursa 18, Pidgeotto 20, Aipom 17–20, Murkrow 15–19, Smeargle 18 |
+| Route 8 | **Grass/floor:** Growlithe 19–22 20%, Murkrow 20–22 20%, Ponyta 20–22 20%, Misdreavus 20–22 20%, Aipom 18–21 10%, Miltank 19–20 10% |
 | Route 9 | **Grass/floor:** Spearow 16, Rattata 16, Venonat 15–16, Tangela 13–14, Slowpoke 15–18 |
 | Route 10 | **Grass/floor:** Wooper 13–17, Voltorb 14–16, Venonat 11–15, Yanma 13–17<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 11 | **Grass/floor:** Farfetch'd 14, Natu 15, Growlithe 12–13, Drowzee 11–13, Magnemite 12–17, Heracross 15, Magneton 22<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |

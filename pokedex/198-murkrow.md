@@ -41,7 +41,7 @@ Does not evolve.
 | Five Island Lost Cave Room 7 | Grass | 22 | 5% |
 | Five Island Lost Cave Room 8 | Grass | 22 | 5% |
 | Five Island Lost Cave Room 9 | Grass | 22 | 5% |
-| Route 8 | Grass | 15–19 | 19% |
+| Route 8 | Grass | 20–22 | 20% |
 
 ## Level-up moves
 
