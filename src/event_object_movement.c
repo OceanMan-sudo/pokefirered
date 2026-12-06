@@ -71,6 +71,7 @@ static void MakeObjectTemplateFromObjectEventTemplate(const struct ObjectEventTe
 static void GetObjectEventMovingCameraOffset(s16 *, s16 *);
 static const struct ObjectEventTemplate *GetObjectEventTemplateByLocalIdAndMap(u8, u8, u8);
 static void LoadObjectEventPalette(u16);
+static void PatchOwnPaletteIntoSharedSlot(const struct ObjectEventGraphicsInfo *graphicsInfo);
 static void RemoveObjectEventIfOutsideView(struct ObjectEvent *);
 static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y);
 static void SetPlayerAvatarObjectEventIdAndObjectId(u8, u8);
@@ -480,6 +481,8 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_TEDDIURSA                      0x1126
 #define OBJ_EVENT_PAL_TAG_RATTATA                        0x1127
 #define OBJ_EVENT_PAL_TAG_BEEDRILL                       0x1128
+#define OBJ_EVENT_PAL_TAG_MILTANK                        0x1129
+#define OBJ_EVENT_PAL_TAG_TAUROS                         0x112A
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -523,6 +526,8 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Teddiursa,               OBJ_EVENT_PAL_TAG_TEDDIURSA},
     {gObjectEventPal_Rattata,                 OBJ_EVENT_PAL_TAG_RATTATA},
     {gObjectEventPal_Beedrill,                OBJ_EVENT_PAL_TAG_BEEDRILL},
+    {gObjectEventPal_Miltank,                 OBJ_EVENT_PAL_TAG_MILTANK},
+    {gObjectEventPal_Tauros,                  OBJ_EVENT_PAL_TAG_TAUROS},
     {},
 };
 
@@ -1593,6 +1598,8 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
         LoadPlayerObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
     else if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
         LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+    else
+        PatchOwnPaletteIntoSharedSlot(graphicsInfo);
 
 
     if (objectEvent->movementType == MOVEMENT_TYPE_INVISIBLE)
@@ -1929,6 +1936,8 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
     if (graphicsInfo->paletteSlot >= PALSLOT_NPC_SPECIAL)
         LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
 
+    PatchOwnPaletteIntoSharedSlot(graphicsInfo);
+
     *(u16 *)&spriteTemplate.paletteTag = TAG_NONE;
     spriteId = CreateSprite(&spriteTemplate, 0, 0, 0);
     if (spriteId != MAX_SPRITES)
@@ -1995,6 +2004,8 @@ void ObjectEventSetGraphicsId(struct ObjectEvent *objectEvent, u8 graphicsId)
 
     if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
         LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+
+    PatchOwnPaletteIntoSharedSlot(graphicsInfo);
     
     var = sprite->images->size / TILE_SIZE_4BPP;
     if (!sprite->usingSheet)
@@ -2203,6 +2214,18 @@ void PatchObjectPalette(u16 paletteTag, u8 paletteSlot)
 
     LoadPalette(sObjectEventSpritePalettes[paletteIndex].data, OBJ_PLTT_ID(paletteSlot), PLTT_SIZE_4BPP);
     ApplyGlobalFieldPaletteTint(paletteSlot);
+}
+
+// A sprite with its own palette tag in one of the four shared NPC slots (MILTANK and TAUROS on Route 8)
+// loads that palette into the slot when it appears, replacing the shared blue/pink/green/white palette
+// there for the rest of the map. Only use it in a slot no other sprite on that map uses (see SYSTEMS.md).
+static void PatchOwnPaletteIntoSharedSlot(const struct ObjectEventGraphicsInfo *graphicsInfo)
+{
+    u8 slot = graphicsInfo->paletteSlot;
+
+    if (slot >= PALSLOT_NPC_1 && slot <= PALSLOT_NPC_4
+     && graphicsInfo->paletteTag != gObjectPaletteTagSets[sCurrentReflectionType][slot])
+        PatchObjectPalette(graphicsInfo->paletteTag, slot);
 }
 
 void PatchObjectPaletteRange(const u16 *paletteTags, u8 minSlot, u8 maxSlot)

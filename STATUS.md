@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | **Kanto pass: Route 8** — trainer part made 6 December ([notes](docs/owner_notes/2026-12-06_route8.md)), not built here; the owner's map changes are next, then Celadon City and a full Lavender revisit |
 | Next step | Owner builds and tests the 4 December batch and the Rock Tunnel / Route 9 follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
-| Last finished | Route 8 farm animals (6 December): MILTANK (44, 17) and TAUROS (43, 17) overworld sprites by the farmhouse, not built here. Before that, Route 8 farmhouse (6 December; step below the door removed, house at the owner's new spot): the owner's house added to Route 8 with an opening door and a furnished room inside (tested 6 December) ([notes](docs/owner_notes/2026-12-06_route8_farmhouse.md)); not built here. Before that, Route 8 trainers (6 December): five POLICEMEN (new class and picture), OFFICER JENNY teaches WILD CHARGE (power 110) in place of the Shadow Claw tutor, GROWLITHE sprite. Before that: Lavender first changes (5 December), MOVES.md and MOVE_TUTOR_LOCATIONS.md, Rock Tunnel, Routes 9 and 10 |
+| Last finished | Route 8 farm animals (6 December): MILTANK and TAUROS overworld sprites, now in their exact sheet colours (own palettes in the shared green and white slots), not built here. Scripts for the owner's new farm NPCs come next. Before that, Route 8 farmhouse (6 December; step below the door removed, house at the owner's new spot): the owner's house added to Route 8 with an opening door and a furnished room inside (tested 6 December) ([notes](docs/owner_notes/2026-12-06_route8_farmhouse.md)); not built here. Before that, Route 8 trainers (6 December): five POLICEMEN (new class and picture), OFFICER JENNY teaches WILD CHARGE (power 110) in place of the Shadow Claw tutor, GROWLITHE sprite. Before that: Lavender first changes (5 December), MOVES.md and MOVE_TUTOR_LOCATIONS.md, Rock Tunnel, Routes 9 and 10 |
 
 ## Learnset progress
 
@@ -27,7 +27,6 @@
 ## Suggested and not yet answered
 
 
-- Route 8 MILTANK and TAUROS in their exact sheet colours (approved 6 December if nothing clashes): MILTANK would take the green shared slot and TAUROS the white one, but the owner's new WOMAN_1 (48, 9) uses green and WOMAN_2 (42, 13) uses white. Waiting on the owner: swap those two for blue- or pink-palette sprites (e.g. BEAUTY, COOLTRAINER_F, MOM, OLD_WOMAN, NURSE), or keep them and do only one animal or neither.
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 

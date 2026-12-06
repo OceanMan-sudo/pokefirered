@@ -3228,15 +3228,16 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Growlithe = {
 };
 
 // MILTANK (Route 8 farm, beside TAUROS): cut from the Johto overworld sheet by Dragoon (TSR) at cell (390, 1425)
-// and fitted to the shared NPC pink palette, because OFFICER JENNY uses the special palette slot
+// with its own palette, loaded into the shared green slot (PALSLOT_NPC_3) by PatchOwnPaletteIntoSharedSlot:
+// no other sprite on Route 8 may use the green NPC palette
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Miltank = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_PINK,
+    .paletteTag = OBJ_EVENT_PAL_TAG_MILTANK,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 512,
     .width = 32,
     .height = 32,
-    .paletteSlot = PALSLOT_NPC_2,
+    .paletteSlot = PALSLOT_NPC_3,
     .shadowSize = SHADOW_SIZE_M,
     .inanimate = FALSE,
     .disableReflectionPaletteLoad = FALSE,
@@ -3249,10 +3250,11 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Miltank = {
 };
 
 // TAUROS (Route 8 farm, beside MILTANK): cut from the Kanto overworld sheet by Dragoon (TSR) at cell (584, 1032)
-// and fitted to the shared NPC white palette, because OFFICER JENNY uses the special palette slot
+// with its own palette, loaded into the shared white slot (PALSLOT_NPC_4) by PatchOwnPaletteIntoSharedSlot:
+// no other sprite on Route 8 may use the white NPC palette
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Tauros = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_WHITE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_TAUROS,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 512,
     .width = 32,
