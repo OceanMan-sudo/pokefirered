@@ -27,7 +27,7 @@
 ## Suggested and not yet answered
 
 
-- Route 8 MILTANK (and maybe TAUROS) in their exact sheet colours: give each its own palette in a shared slot Route 8 doesn't use (MILTANK in green, TAUROS in white), with a small engine change so a sprite can load its own palette into a shared slot. Offered 6 December after the owner said MILTANK looks off.
+- Route 8 MILTANK and TAUROS in their exact sheet colours (approved 6 December if nothing clashes): MILTANK would take the green shared slot and TAUROS the white one, but the owner's new WOMAN_1 (48, 9) uses green and WOMAN_2 (42, 13) uses white. Waiting on the owner: swap those two for blue- or pink-palette sprites (e.g. BEAUTY, COOLTRAINER_F, MOM, OLD_WOMAN, NURSE), or keep them and do only one animal or neither.
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 
