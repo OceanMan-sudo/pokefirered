@@ -10,7 +10,7 @@ SHEET = Image.open(HERE + "/interior_source.png").convert("RGBA")
 RECTS = {
     "floor_wood":     (48, 0, 96, 48),
     "floor_stone":    (96, 0, 128, 48),
-    "wall_plain":     (0, 48, 48, 80),
+    "wall_plain":     (0, 44, 48, 80),   # with its 4-pixel trim cap
     "wall_window":    (20, 95, 60, 128),
     "window_big":     (0, 176, 48, 208),
     "window_small":   (96, 192, 112, 224),
@@ -68,4 +68,23 @@ def piece(name):
         for y in range(h):
             for x in range(w):
                 if (x, y) not in keep: p[x, y] = (0, 0, 0, 0)
+    if name == "kitchen":                  # 4 rows out of the plain white worktop: 16 deep, flush to the grid
+        k = SHEET.crop(RECTS[name]).copy(); out = Image.new("RGBA", (k.size[0], k.size[1] - 4))
+        out.paste(_cleaned(k).crop((0, 0, k.size[0], 13)), (0, 0))
+        out.paste(_cleaned(k).crop((0, 17, k.size[0], k.size[1])), (0, 13))
+        im = out
+    if name == "mat":                      # widened to three blocks (the exit has three warps)
+        out = Image.new("RGBA", (im.size[0] + 16, im.size[1]))
+        out.paste(im.crop((0, 0, 16, im.size[1])), (0, 0))
+        out.paste(im.crop((8, 0, 24, im.size[1])), (16, 0))
+        out.paste(im.crop((16, 0, im.size[0], im.size[1])), (32, 0))
+        im = out
+    box = im.getbbox()                     # trim to the drawn pixels, so pieces sit exactly where placed
+    return im.crop(box) if box else im
+
+def _cleaned(im):
+    im = im.copy(); p = im.load()
+    for y in range(im.size[1]):
+        for x in range(im.size[0]):
+            if _clean(*p[x, y]): p[x, y] = (0, 0, 0, 0)
     return im

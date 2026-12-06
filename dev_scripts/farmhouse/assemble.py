@@ -6,25 +6,22 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image
 from pieces import piece
 
-W, H = 15, 11                     # cells; the floor is columns 1-13, rows 3-9
+W, H = 17, 11                     # cells; the floor is columns 1-15, rows 3-9 (five wall panels wide)
 BLACK = (0, 0, 0, 255)
 BASE = Image.new("RGBA", (W * 16, H * 16), BLACK)
 OBJ = Image.new("RGBA", (W * 16, H * 16), (0, 0, 0, 0))
 BLOCKED = set()                   # cells the player cannot enter
-EXIT = [(6, 9), (7, 9), (8, 9)]   # the mat (like the original houses: three warps, arrow in the middle)
+EXIT = [(7, 9), (8, 9), (9, 9)]   # the mat: three warps back to Route 8, south arrow in the middle
 
 # ---- floor: the plank floor repeated over the room
 floor = piece("floor_wood")
 for y in range(48, H * 16 - 16, 48):
     for x in range(16, W * 16 - 16, 48):
         BASE.paste(floor, (x, y))
-# ---- back wall: four timber panels (each brings its own top trim), the right one with the big window
+# ---- back wall: five timber panels, 48 x 36 each (4-pixel trim cap, then the panel down to the floor)
 wall = piece("wall_plain")
-for i in range(4):
-    BASE.paste(wall, (16 + 48 * i, 12))
-BASE.paste(wall.crop((16, 0, 32, wall.size[1])), (208, 12))   # a 16-pixel plaster strip to finish the wall
-BASE.alpha_composite(piece("window_big"), (176, 16))
-BASE.alpha_composite(piece("window_small"), (64, 16))
+for i in range(5):
+    BASE.paste(wall, (16 + 48 * i, 48 - wall.size[1]))
 # ---- side and bottom trims (the sheet's 4-pixel beige edge: grey, beige, beige, grey)
 TRIM = [(120, 120, 128, 255), (212, 185, 151, 255), (212, 185, 151, 255), (120, 120, 128, 255)]
 bp = BASE.load()
@@ -48,26 +45,34 @@ def put(name, x, bottom, block=None):
         x0, y0, x1, y1 = block
         BLOCKED.update((cx, cy) for cx in range(x0, x1 + 1) for cy in range(y0, y1 + 1))
 
-# kitchen (left)
-put("fridge", 16, 64, (1, 3, 1, 3))
-put("kitchen", 32, 64, (2, 3, 3, 3))
-put("table", 16, 128, (1, 5, 3, 7))
-put("stool_red", 64, 112, (4, 6, 4, 6))
-put("basket_a", 16, 160, (1, 9, 1, 9))
-put("veg_crate", 32, 160, (2, 9, 3, 9))
-# hearth (middle): fireplace on the back wall, rug and two sofas in front of it
-put("fireplace", 99, 64, (6, 3, 8, 3))
-put("rug_big", 96, 128)
-put("sofa_side_r", 80, 128, (5, 5, 5, 7))
-put("sofa_side_l", 144, 128, (9, 5, 9, 7))
-put("woodpile", 144, 64, (9, 3, 10, 3))
-# bedroom corner (right)
-put("dresser_small", 176, 64, (11, 3, 11, 3))
-put("bed_yellow", 192, 80, (12, 3, 13, 4))
-put("bookshelf", 192, 128, (12, 7, 13, 7))
-put("sunflower", 192, 160, (12, 9, 12, 9))
-put("plant", 208, 160, (13, 9, 13, 9))
-put("mat", 104, 160)
+def place(name, col, row, cols=1, top=False, block=True, dx=0):
+    """Snap a piece to the grid: centred across `cols` cells from `col`, its bottom on the bottom
+    line of `row` (or, with top=True, its top on the top line of `row`). Blocks the cells it covers."""
+    im = piece(name); w, h = im.size
+    x = col * 16 + (cols * 16 - w) // 2 + dx
+    y = row * 16 if top else (row + 1) * 16 - h
+    OBJ.alpha_composite(im, (x, y))
+    if block:
+        rows = range(y // 16, (y + h - 1) // 16 + 1)
+        BLOCKED.update((c, r) for c in range(col, col + cols) for r in rows if r >= 3)
+
+# along the back wall (every piece's base on the line between rows 3 and 4)
+place("fridge", 1, 3)
+place("kitchen", 2, 3, 2)
+place("bookshelf", 4, 3, 2)
+place("fireplace", 7, 3, 3)
+place("woodpile", 10, 3, 2)
+place("dresser_small", 12, 3)
+place("sunflower", 13, 3)
+place("bed_yellow", 14, 3, 2, top=True)       # head against the wall: rows 3-4
+# room
+place("table", 1, 7, 3)                        # rows 5-7
+place("stool_red", 4, 6)
+place("rug_big", 7, 7, 3, block=False)         # rows 5-7, walkable
+place("basket_a", 1, 9)
+place("veg_crate", 2, 9, 2)
+place("plant", 15, 9)
+place("mat", 7, 9, 3, block=False)
 
 for y in range(H):
     for x in range(W):

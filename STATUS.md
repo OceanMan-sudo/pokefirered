@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | **Kanto pass: Route 8** — trainer part made 6 December ([notes](docs/owner_notes/2026-12-06_route8.md)), not built here; the owner's map changes are next, then Celadon City and a full Lavender revisit |
 | Next step | Owner builds and tests the 4 December batch and the Rock Tunnel / Route 9 follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
-| Last finished | Route 8 farmhouse (6 December): the owner's house added to Route 8 with an opening door and a furnished room inside ([notes](docs/owner_notes/2026-12-06_route8_farmhouse.md)); not built here. Before that, Route 8 trainers (6 December): five POLICEMEN (new class and picture), OFFICER JENNY teaches WILD CHARGE (power 110) in place of the Shadow Claw tutor, GROWLITHE sprite. Before that: Lavender first changes (5 December), MOVES.md and MOVE_TUTOR_LOCATIONS.md, Rock Tunnel, Routes 9 and 10 |
+| Last finished | Route 8 farmhouse (6 December): the owner's house added to Route 8 with an opening door and a furnished room inside (outside and door tested; room redone after the test: wall, alignment, no windows or sofas) ([notes](docs/owner_notes/2026-12-06_route8_farmhouse.md)); not built here. Before that, Route 8 trainers (6 December): five POLICEMEN (new class and picture), OFFICER JENNY teaches WILD CHARGE (power 110) in place of the Shadow Claw tutor, GROWLITHE sprite. Before that: Lavender first changes (5 December), MOVES.md and MOVE_TUTOR_LOCATIONS.md, Rock Tunnel, Routes 9 and 10 |
 
 ## Learnset progress
 

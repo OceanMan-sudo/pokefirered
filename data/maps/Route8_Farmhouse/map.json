@@ -17,6 +17,13 @@
   "object_events": [],
   "warp_events": [
     {
+      "x": 8,
+      "y": 9,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE8",
+      "dest_warp_id": "2"
+    },
+    {
       "x": 7,
       "y": 9,
       "elevation": 3,
@@ -24,14 +31,7 @@
       "dest_warp_id": "2"
     },
     {
-      "x": 6,
-      "y": 9,
-      "elevation": 3,
-      "dest_map": "MAP_ROUTE8",
-      "dest_warp_id": "2"
-    },
-    {
-      "x": 8,
+      "x": 9,
       "y": 9,
       "elevation": 3,
       "dest_map": "MAP_ROUTE8",
