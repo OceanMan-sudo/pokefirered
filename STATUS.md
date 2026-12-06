@@ -22,6 +22,7 @@
 
 ## Waiting on the owner
 
+- Route 8 script and MILTANK quest (owner's plan sent 6 December): cleaned-up lines sent back with questions: who sells MOOMOO MILK (BEAUTY or LASS) and a dozen for ¥5000 or ¥6000; what the Five Island Memorial Pillar gives once TM42 FACADE moves to the farmhouse; whether the sign at (43, 12) is the farm sign; the fainting cry for the sick MILTANK. Not built yet.
 - Where to sell the EV-lowering berries: decide at Celadon (the owner's nutrition shop).
 
 ## Suggested and not yet answered
