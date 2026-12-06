@@ -181,9 +181,6 @@ Route8_Text_JennyDone::
     .string "I expect my officers to put up a\l"
     .string "better fight!$"
 
-Route8_Text_Growlithe::
-    .string "GROWLITHE: Grrrowl!$"
-
 Route8_Text_Miltank::
     .string "MILTANK: Mooo!$"
 

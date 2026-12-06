@@ -24,12 +24,11 @@ FiveIsland_MemorialPillar_EventScript_AlreadyGotTM42::
 	release
 	end
 
+@ TM42 FACADE moved to the Route 8 farmhouse (6 December): the man no longer gives a reward. A save that
+@ was waiting for the TM (no room) is treated as done.
 FiveIsland_MemorialPillar_EventScript_ReturnedForTM42::
-	msgbox FiveIsland_MemorialPillar_Text_StillHaveThingAsMyThanks
-	giveitem ITEM_TM42
-	goto_if_eq VAR_RESULT, FALSE, FiveIsland_MemorialPillar_EventScript_NoRoomForTM42
-	call FiveIsland_MemorialPillar_EventScript_ReceivedTM42
-	release
+	setflag FLAG_GOT_TM42_AT_MEMORIAL_PILLAR
+	goto FiveIsland_MemorialPillar_EventScript_AlreadyGotTM42
 	end
 
 FiveIsland_MemorialPillar_EventScript_Memorial::
@@ -61,8 +60,6 @@ FiveIsland_MemorialPillar_EventScript_PlaceLemonade::
 	waitmovement 0
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis
-	giveitem ITEM_TM42
-	goto_if_eq VAR_RESULT, FALSE, FiveIsland_MemorialPillar_EventScript_NoRoomForTM42
 	call FiveIsland_MemorialPillar_EventScript_ReceivedTM42
 	releaseall
 	end
@@ -73,12 +70,6 @@ FiveIsland_MemorialPillar_EventScript_ReceivedTM42::
 	waitmovement 0
 	setflag FLAG_GOT_TM42_AT_MEMORIAL_PILLAR
 	return
-
-FiveIsland_MemorialPillar_EventScript_NoRoomForTM42::
-	setflag FLAG_NO_ROOM_FOR_TM42_AT_MEMORIAL_PILLAR
-	msgbox FiveIsland_MemorialPillar_Text_DontHaveRoomForIt
-	releaseall
-	end
 
 FiveIsland_MemorialPillar_EventScript_MemorialLemonadeAlreadyPlaced::
 	msgbox FiveIsland_MemorialPillar_Text_HereLiesTectonix

@@ -57,7 +57,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TWISTEDSPOON | **nowhere yet** |
 | CHARCOAL | Celadon City Department Store 5F (shop); Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | DRAGON FANG | **nowhere yet** |
-| SILK SCARF | Five Island Lost Cave Room 10 (item ball) |
+| SILK SCARF | Five Island Lost Cave Room 10 (item ball); Route 8 (item ball) |
 | UP-GRADE | Celadon City Department Store 4F (shop); Five Island Rocket Warehouse (item ball) |
 | SHELL BELL | **nowhere yet** |
 | SEA INCENSE | Five Island Lost Cave Room 12 (item ball) |
@@ -112,7 +112,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM39 | ROCK TOMB | Pewter City Gym (given or found (script)) |
 | TM40 | AERIAL ACE | Route 9 (item ball) |
 | TM41 | DAZZLE GLEAM | Silph Co 4F (item ball) |
-| TM42 | FACADE | Five Island Memorial Pillar (given or found (script)) |
+| TM42 | FACADE | Route 8 Farmhouse (given or found (script)) |
 | TM43 | BULLDOZE | Celadon City Department Store 2F (shop); Route 25 (item ball) |
 | TM44 | REST | Route 6 (given or found (script)) |
 | TM45 | WILL-O-WISP | Celadon City Department Store 2F (shop) |
