@@ -31,7 +31,6 @@
 | Mt. Moon B2F | Grass | 11 | 10% |
 | Route 3 | Grass | 9 | 10% |
 | Route 7 | Grass | 17 | 20% |
-| Route 8 | Grass | 18 | 20% |
 | Six Island Altering Cave | Grass | 18–28 | 100% |
 
 ## Level-up moves

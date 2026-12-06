@@ -31,6 +31,7 @@ Does not evolve.
 | Pokémon Tower 5F | Grass | 13–17 | 30% |
 | Pokémon Tower 6F | Grass | 14–19 | 30% |
 | Pokémon Tower 7F | Grass | 15–19 | 30% |
+| Route 8 | Grass | 20–22 | 20% |
 
 ## Level-up moves
 

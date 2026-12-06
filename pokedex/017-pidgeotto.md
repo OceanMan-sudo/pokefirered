@@ -32,7 +32,6 @@
 | Route 14 | Grass | 24 | 20% |
 | Route 15 | Grass | 25–27 | 20% |
 | Route 21 North | Grass | 25 | 20% |
-| Route 8 | Grass | 20 | 10% |
 | Viridian Forest | Grass | 8 | 1% |
 
 ## Level-up moves
