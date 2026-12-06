@@ -97,7 +97,7 @@
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
 
 ## Egg moves
 

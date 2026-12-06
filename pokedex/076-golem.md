@@ -94,6 +94,7 @@
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -104,4 +105,4 @@ See the first stage of its family.
 - **Stats:** Atk 110 → 120 (total 485 → 495)
 - **Level-up moves:** rebuilt; added Bulldoze, Spikes, Rock Slide
 - **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Thunderpunch, Wild Charge

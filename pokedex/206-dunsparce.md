@@ -98,6 +98,7 @@ Does not evolve.
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
 | Substitute | Normal | Status | — | — | Fuchsia City |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -122,3 +123,4 @@ Does not evolve.
 - **Stats:** HP 100 → 110, Atk 70 → 80, Def 70 → 80 (total 415 → 445)
 - **Level-up moves:** rebuilt; added Headbutt, Ancientpower, Dig, Body Slam, Double-Edge; removed Take Down
 - **TMs and HMs:** added TM20 Thunder Wave, TM21 Poison Jab, TM37 Sandstorm, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Wild Charge

@@ -5435,7 +5435,7 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
     [MOVE_WILD_CHARGE] =
     {
         .effect = EFFECT_RECOIL,
-        .power = 90,
+        .power = 110,
         .type = TYPE_ELECTRIC,
         .accuracy = 100,
         .pp = 15,

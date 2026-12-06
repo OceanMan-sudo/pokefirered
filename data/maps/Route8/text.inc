@@ -1,94 +1,62 @@
 Route8_Text_AidanIntro::
-    .string "You look good at POKéMON, but how\n"
-    .string "is your chemistry grade?$"
+    .string "Cops and women don't mix.$"
 
 Route8_Text_AidanDefeat::
-    .string "Ow!\n"
-    .string "Meltdown!$"
+    .string "It's true what they say…$"
 
 Route8_Text_AidanPostBattle::
-    .string "I am better at school than this!$"
+    .string "It's true what they say:\n"
+    .string "Cops and women don't mix.\p"
+    .string "It's like eating a spoonful of\n"
+    .string "Drano. Sure, it'll clean you out,\l"
+    .string "but it'll leave you hollow inside.$"
 
 Route8_Text_StanIntro::
-    .string "All right!\n"
-    .string "Let's play a game!$"
+    .string "Sixty percent of the time,\n"
+    .string "gambling works every time.$"
 
 Route8_Text_StanDefeat::
-    .string "Drat!\n"
-    .string "Came up short!$"
+    .string "Should've bet on come.$"
+
+Route8_Text_StanNotEnoughMons::
+    .string "You need two POKéMON to take\n"
+    .string "this bet!$"
 
 Route8_Text_StanPostBattle::
-    .string "Things didn't work today.$"
+    .string "I can quit gambling any time.\n"
+    .string "Don't believe me?\p"
+    .string "Wanna bet on it?$"
 
 Route8_Text_GlennIntro::
-    .string "You should be informed.\n"
-    .string "You need strategy to win at this!$"
+    .string "It says here you did ten years\n"
+    .string "for man's laughter.$"
 
 Route8_Text_GlennDefeat::
-    .string "It's not logical!$"
+    .string "Manslaughter?$"
 
 Route8_Text_GlennPostBattle::
-    .string "Go with GRIMER first…and…\n"
-    .string "…and…then…$"
-
-Route8_Text_PaigeIntro::
-    .string "I like NIDORAN, so I collect them!$"
-
-Route8_Text_PaigeDefeat::
-    .string "Why?\n"
-    .string "Why??$"
-
-Route8_Text_PaigePostBattle::
-    .string "When POKéMON grow up, they get\n"
-    .string "ugly! They shouldn't evolve.$"
+    .string "Must have been some joke.$"
 
 Route8_Text_LeslieIntro::
-    .string "School is fun, but so are POKéMON.$"
+    .string "Nothing to see here! We've got\n"
+    .string "everything under control.$"
 
 Route8_Text_LeslieDefeat::
-    .string "You made it clear to me that\n"
-    .string "I should stick with school.$"
+    .string "Please disperse.$"
 
 Route8_Text_LesliePostBattle::
-    .string "I was planning on getting some\n"
-    .string "fresh air for a change, but…\p"
-    .string "We're stuck here because of the\n"
-    .string "gates at SAFFRON.$"
-
-Route8_Text_AndreaIntro::
-    .string "MEOWTH is so cute, meow, meow,\n"
-    .string "meow!$"
-
-Route8_Text_AndreaDefeat::
-    .string "Meeeeyow!$"
-
-Route8_Text_AndreaPostBattle::
-    .string "I think PIDGEY and RATTATA are\n"
-    .string "cute, too!$"
-
-Route8_Text_MeganIntro::
-    .string "We must look silly standing here\n"
-    .string "like this.$"
-
-Route8_Text_MeganDefeat::
-    .string "Look what you did to my poor, cute\n"
-    .string "POKéMON!$"
-
-Route8_Text_MeganPostBattle::
-    .string "SAFFRON's gatekeeper won't let us\n"
-    .string "go through.\p"
-    .string "I know he's doing his job, but I\n"
-    .string "think he's mean.$"
+    .string "There's nothing to see here!\n"
+    .string "Please disperse!$"
 
 Route8_Text_RichIntro::
-    .string "I'm a rambling, gaming dude!$"
+    .string "I'm a rambling, gambling man!$"
 
 Route8_Text_RichDefeat::
     .string "Missed the big chance!$"
 
 Route8_Text_RichPostBattle::
-    .string "Playing games and POKéMON are like\n"
-    .string "eating peanuts! I just can't stop!$"
+    .string "The GAME CORNER knows me by name.\n"
+    .string "That's probably not a good thing.$"
 
 Route8_Text_JuliaIntro::
     .string "What's a cute, round, and fluffy\n"
@@ -140,56 +108,78 @@ Route8_Text_AnneNotEnoughMons::
     .string "But bring two POKéMON.$"
 
 Route8_Text_RicardoIntro::
-    .string "My bike's acting up, man.$"
+    .string "FRANK, you're in charge.\n"
+    .string "Wait, where's FRANK?$"
 
 Route8_Text_RicardoDefeat::
-    .string "Aww, man.\n"
-    .string "I'm not into this.$"
+    .string "Good grief!$"
 
 Route8_Text_RicardoPostBattle::
-    .string "I got grass caught up in my\n"
-    .string "spokes, man.$"
+    .string "I chose the wrong week to give\n"
+    .string "up POTIONS.$"
 
 Route8_Text_JarenIntro::
-    .string "Clear the way, or I'll run you\n"
-    .string "down!$"
+    .string "It was like a dream. But there\n"
+    .string "she was, just as I remembered her!$"
 
 Route8_Text_JarenDefeat::
-    .string "You for real, kid?$"
+    .string "I couldn't believe it was her.$"
 
 Route8_Text_JarenPostBattle::
-    .string "Don't think you're all special and\n"
-    .string "all just because of this.$"
+    .string "She was the kind of woman that\n"
+    .string "made you want to drop to your\l"
+    .string "knees and thank God you were a man!\p"
+    .string "She reminded me of my mother,\n"
+    .string "all right.$"
 
-Route8_Text_RewardTutorSomeLeft::
-    .string "The spirits in POKéMON TOWER\n"
-    .string "are restless these days…\p"
-    .string "Show me your strength. Beat every\n"
-    .string "trainer on this road, and I'll\l"
-    .string "teach your POKéMON SHADOW CLAW.\p"
-    .string "{STR_VAR_1} trainers are still\n"
-    .string "waiting for you.$"
+Route8_Text_JennyIntro::
+    .string "We're conducting training\n"
+    .string "exercises to prepare for a\l"
+    .string "confrontation with TEAM ROCKET.\p"
+    .string "But my officers have been doing\n"
+    .string "nothing but slacking off!\p"
+    .string "Say, you're a POKéMON TRAINER,\n"
+    .string "aren't you?\p"
+    .string "Would you mind knocking some\n"
+    .string "sense into my officers?\l"
+    .string "They could use some toughening up!\p"
+    .string "If you defeat them all, I'll teach\n"
+    .string "one of your POKéMON an\l"
+    .string "electrifying move!$"
 
-Route8_Text_RewardTutorOneLeft::
-    .string "One trainer left on this road…\n"
-    .string "The spirits are watching.$"
+Route8_Text_JennySomeLeft::
+    .string "Those lazy officers are still\n"
+    .string "slacking off?\p"
+    .string "Don't go easy on them! There are\n"
+    .string "still {STR_VAR_1} officers left to beat!$"
 
-Route8_Text_RewardTutorBeatEveryone::
-    .string "You beat everyone on this road…\n"
-    .string "The spirits approve.\p"
-    .string "Ghosts fear a claw made of shadow.\n"
-    .string "SHADOW CLAW will serve you well in\l"
-    .string "POKéMON TOWER.\p"
-    .string "Shall I teach it?$"
+Route8_Text_JennyOneLeft::
+    .string "Those lazy officers are still\n"
+    .string "slacking off?\p"
+    .string "Don't go easy on them! There's\n"
+    .string "still 1 officer left to beat!$"
 
-Route8_Text_RewardTutorWhichMon::
+Route8_Text_JennyAllBeaten::
+    .string "You've defeated all five of my\n"
+    .string "officers? Good work!\p"
+    .string "As promised, I'll teach your\n"
+    .string "POKéMON a special move called\l"
+    .string "WILD CHARGE!\p"
+    .string "Would you like me to teach it to\n"
+    .string "one of your POKéMON?$"
+
+Route8_Text_JennyWhichMon::
     .string "Which POKéMON should learn\n"
-    .string "SHADOW CLAW?$"
+    .string "WILD CHARGE?$"
 
-Route8_Text_RewardTutorDeclined::
-    .string "Very well… The spirits are\n"
-    .string "patient.$"
+Route8_Text_JennyDeclined::
+    .string "Come back if you change your mind.\n"
+    .string "A promise is a promise!$"
 
-Route8_Text_RewardTutorDone::
-    .string "Be careful in POKéMON TOWER.\n"
-    .string "Not every ghost is friendly…$"
+Route8_Text_JennyDone::
+    .string "The next time TEAM ROCKET strikes,\n"
+    .string "I expect my officers to put up a\l"
+    .string "better fight!$"
+
+Route8_Text_Growlithe::
+    .string "GROWLITHE: Grrrowl!$"

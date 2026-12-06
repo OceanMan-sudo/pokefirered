@@ -94,6 +94,7 @@ Does not evolve.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -107,4 +108,4 @@ Does not evolve.
 - **Abilities:** Intimidate → Intimidate or Sheer Force
 - **Level-up moves:** rebuilt; added Volt Tackle, Outrage, Psycho Power, Giga Impact
 - **TMs and HMs:** added TM28 Dig, TM30 Shadow Ball, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind, Wild Charge

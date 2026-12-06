@@ -78,6 +78,7 @@
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -103,4 +104,4 @@
 - **Abilities:** Static → Static or Lightningrod
 - **Level-up moves:** rebuilt; added Nasty Plot
 - **TMs and HMs:** added HM03 Surf, TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Thunderpunch
+- **Tutor moves:** added Thunderpunch, Wild Charge

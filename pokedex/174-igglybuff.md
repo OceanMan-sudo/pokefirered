@@ -81,6 +81,7 @@
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -99,4 +100,4 @@
 
 - **Type:** Normal → Normal / Fairy
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind, Wild Charge

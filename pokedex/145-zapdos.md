@@ -82,6 +82,7 @@ Does not evolve.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -92,3 +93,4 @@ None.
 - **Abilities:** Pressure → Static
 - **Level-up moves:** rebuilt; added Ancientpower, Rain Dance, Roost, Thunderbolt, Zap Cannon
 - **TMs and HMs:** added TM07 Hail, TM20 Thunder Wave, TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
+- **Tutor moves:** added Wild Charge

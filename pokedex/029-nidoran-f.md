@@ -90,7 +90,7 @@
 | Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Substitute | Normal | Status | — | — | Fuchsia City |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
 
 ## Egg moves
 

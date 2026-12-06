@@ -327,7 +327,7 @@ Friendship evolution still applies to Golbat, Chansey, Pichu, Cleffa, Igglybuff,
 | Fae Voice † | Fairy | Special | 40 | never misses | 15 | Always Hit, both opponents |
 | Close Combat † | Fighting | Physical | 120 | 100 | 5 | Close Combat (new) |
 | Brave Bird † | Flying | Physical | 120 | 100 | 15 | Double Edge (recoil 1/3) |
-| Wild Charge † | Electric | Physical | 90 | 100 | 15 | Recoil (1/4) |
+| Wild Charge † | Electric | Physical | 110 | 100 | 15 | Recoil (1/4) |
 | Icicle Crash † | Ice | Physical | 85 | 90 | 10 | Flinch Hit (30%) |
 | Iron Head † | Steel | Physical | 80 | 100 | 15 | Flinch Hit (20%) |
 | Bug Buzz † | Bug | Special | 90 | 100 | 10 | Special Defense Down Hit (10%) |
@@ -392,7 +392,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
   - Egg move tutor: teaches the egg moves of the Pokémon's first stage, through the relearner's menu.
 - **Route rewards:** an NPC rewards beating every trainer on a route. Each teaches its move once:
   - Route 25: a Cooltrainer at the west end, beside the bottom bush by the hedge, teaches Icy Wind.
-  - Route 8: a Channeler near the Lavender end teaches Shadow Claw.
+  - Route 8: OFFICER JENNY (with her GROWLITHE) near the Lavender end teaches Wild Charge once her five POLICEMEN on the route are beaten (other trainers do not count). She says how many are left. Shadow Claw has no tutor for now.
   - Route 13: a Beauty at the east end teaches Seed Bomb.
   - Viridian Forest: a Bug Catcher in the north gatehouse (to Pewter), by the forest door, gives a SILVER POWDER (an item, not a move) once all five Bug Catchers in the forest are beaten. He says how many are left.
   - Saffron Fighting Dojo: a Black Belt by the door teaches Focus Blast once everyone inside, the Master included, is beaten. He says how many trainers are left until then.

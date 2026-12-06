@@ -87,7 +87,7 @@
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
 | Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
 
 ## Egg moves

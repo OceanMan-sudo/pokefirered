@@ -92,6 +92,7 @@ Does not evolve.
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -117,3 +118,4 @@ Does not evolve.
 - **Abilities:** Intimidate → Intimidate or Sap Sipper
 - **Level-up moves:** rebuilt; added Disable, Extrasensory, Jump Kick, Psycho Power, Megahorn, Double-Edge
 - **TMs and HMs:** added TM20 Thunder Wave, TM28 Dig, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **Tutor moves:** added Wild Charge

@@ -77,6 +77,7 @@ Not found in the wild in FireRed.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Substitute | Normal | Status | — | — | Fuchsia City |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -103,3 +104,4 @@ Not found in the wild in FireRed.
 - **Abilities:** Blaze → Blaze or Flash Fire
 - **Level-up moves:** rebuilt; added Defense Curl, Rollout, Double-Edge, Crush Claw, Extrasensory, Reversal
 - **TMs and HMs:** added TM05 Roar, TM23 Iron Tail, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Wild Charge

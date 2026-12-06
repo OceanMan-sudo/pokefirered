@@ -33,7 +33,7 @@ Not found in the wild in FireRed. Evolve Growlithe.
 |---|---|---|---|---|---|
 | 1 | Bite | Dark | Physical | 60 | 100 |
 | 1 | Close Combat | Fighting | Physical | 120 | 100 |
-| 1 | Wild Charge | Electric | Physical | 90 | 100 |
+| 1 | Wild Charge | Electric | Physical | 110 | 100 |
 | 1 | Double-Edge | Normal | Physical | 120 | 100 |
 | 1 | Roar | Normal | Status | — | 100 |
 | 6 | Ember | Fire | Special | 40 | 100 |
@@ -88,6 +88,7 @@ Not found in the wild in FireRed. Evolve Growlithe.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Substitute | Normal | Status | — | — | Fuchsia City |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -97,3 +98,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Close Combat, Wild Charge, Double-Edge, Leer, Helping Hand, Flame Wheel, Reversal, Snarl, Crunch, Take Down, Morning Sun, Flamethrower, Outrage, Flare Blitz
 - **TMs and HMs:** added TM22 Solarbeam, TM33 Reflect, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Wild Charge

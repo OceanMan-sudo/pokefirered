@@ -106,6 +106,7 @@ Does not evolve.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
 | Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -126,4 +127,4 @@ Does not evolve.
 
 - **Level-up moves:** rebuilt; added Lick, Crunch, Giga Impact
 - **TMs and HMs:** added HM06 Rock Smash, TM28 Dig, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Seed Bomb, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Seed Bomb, Thunderpunch, Wild Charge

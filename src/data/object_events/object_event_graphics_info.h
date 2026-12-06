@@ -3205,3 +3205,24 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Beedrill = {
     .images = sPicTable_Beedrill,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// GROWLITHE (Route 8, beside OFFICER JENNY): cut from the Kanto overworld sheet by Dragoon (TSR) at cell (909, 387)
+// and fitted to the shared NPC blue palette like FLAREON, because OFFICER JENNY uses the special palette slot
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Growlithe = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_BLUE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Growlithe,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

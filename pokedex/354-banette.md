@@ -82,7 +82,7 @@ Not found in the wild in FireRed. Evolve Shuppet.
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
 
 ## Egg moves
 

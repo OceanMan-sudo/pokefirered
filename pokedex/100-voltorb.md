@@ -77,6 +77,7 @@
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
 | Substitute | Normal | Status | — | — | Fuchsia City |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -89,3 +90,4 @@
 
 - **Level-up moves:** rebuilt; added Shock Wave
 - **TMs and HMs:** added TM20 Thunder Wave, TM33 Reflect; removed TM21 Frustration, TM41 Torment, TM43 Secret Power
+- **Tutor moves:** added Wild Charge

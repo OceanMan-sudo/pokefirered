@@ -1224,7 +1224,7 @@
 
 // Unused hidden item flags
 #define FLAG_ROUTE25_REWARD_ICY_WIND    0x4A7 // Route 25 reward tutor has taught Icy Wind
-#define FLAG_ROUTE8_REWARD_SHADOW_CLAW  0x4A8 // Route 8 reward tutor has taught Shadow Claw
+#define FLAG_ROUTE8_REWARD_WILD_CHARGE  0x4A8 // Route 8 OFFICER JENNY has taught Wild Charge
 #define FLAG_ROUTE13_REWARD_SEED_BOMB   0x4A9 // Route 13 reward tutor has taught Seed Bomb
 #define FLAG_DOJO_REWARD_FOCUS_BLAST    0x4AA // Fighting Dojo reward tutor has taught Focus Blast
 #define FLAG_GOT_CHERI_BERRY_PALLET     0x4AB // Pallet Town berry kid (was the last flag, FLAG_0x900)

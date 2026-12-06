@@ -392,7 +392,7 @@ Made by `python3 dev_scripts/move_list.py` from `src/data/battle_moves.h`, the m
 | FAE VOICE | 40 | — | A charming cry that hits both foes. This attack never misses. |
 | CLOSE COMBAT | 120 | 100 | The user fights up close, lowering its own DEFENSE and SP. DEF. |
 | BRAVE BIRD | 120 | 100 | A reckless dive at full power. The user also takes damage. |
-| WILD CHARGE | 90 | 100 | An electrified tackle that also hurts the user a little. |
+| WILD CHARGE | 110 | 100 | An electrified tackle that also hurts the user a little. |
 | ICICLE CRASH | 85 | 90 | Large icicles drop onto the foe. It may make the foe flinch. (30% chance) |
 | IRON HEAD | 80 | 100 | The user rams with its steel-hard head. It may make the foe flinch. (20% chance) |
 | BUG BUZZ | 90 | 100 | A buzzing sound wave attacks. It may lower the foe's SP. DEF. (10% chance) |

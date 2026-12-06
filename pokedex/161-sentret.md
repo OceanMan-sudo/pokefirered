@@ -92,7 +92,7 @@
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
 | Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
 
 ## Egg moves

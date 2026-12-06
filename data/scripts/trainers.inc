@@ -634,42 +634,6 @@ Route10_EventScript_TrentRematch::
 	msgbox Route10_Text_TrentPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route8_EventScript_Paige::
-	trainerbattle_single TRAINER_LASS_PAIGE, Route8_Text_PaigeIntro, Route8_Text_PaigeDefeat
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route8_EventScript_PaigeRematch
-	msgbox Route8_Text_PaigePostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route8_EventScript_PaigeRematch::
-	trainerbattle_rematch TRAINER_LASS_PAIGE, Route8_Text_PaigeRematchIntro, Route8_Text_PaigeDefeat
-	msgbox Route8_Text_PaigePostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route8_EventScript_Andrea::
-	trainerbattle_single TRAINER_LASS_ANDREA, Route8_Text_AndreaIntro, Route8_Text_AndreaDefeat
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route8_EventScript_AndreaRematch
-	msgbox Route8_Text_AndreaPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route8_EventScript_AndreaRematch::
-	trainerbattle_rematch TRAINER_LASS_ANDREA, Route8_Text_AndreaRematchIntro, Route8_Text_AndreaDefeat
-	msgbox Route8_Text_AndreaPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route8_EventScript_Megan::
-	trainerbattle_single TRAINER_LASS_MEGAN, Route8_Text_MeganIntro, Route8_Text_MeganDefeat
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route8_EventScript_MeganRematch
-	msgbox Route8_Text_MeganPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route8_EventScript_MeganRematch::
-	trainerbattle_rematch TRAINER_LASS_MEGAN, Route8_Text_MeganRematchIntro, Route8_Text_MeganDefeat
-	msgbox Route8_Text_MeganPostBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route8_EventScript_Julia::
 	trainerbattle_single TRAINER_LASS_JULIA, Route8_Text_JuliaIntro, Route8_Text_JuliaDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
@@ -719,14 +683,14 @@ Route8_EventScript_LeslieRematch::
 	end
 
 Route8_EventScript_Stan::
-	trainerbattle_single TRAINER_GAMER_STAN, Route8_Text_StanIntro, Route8_Text_StanDefeat
+	trainerbattle_double TRAINER_GAMER_STAN, Route8_Text_StanIntro, Route8_Text_StanDefeat, Route8_Text_StanNotEnoughMons
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route8_EventScript_StanRematch
 	msgbox Route8_Text_StanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route8_EventScript_StanRematch::
-	trainerbattle_rematch TRAINER_GAMER_STAN, Route8_Text_StanRematchIntro, Route8_Text_StanDefeat
+	trainerbattle_rematch_double TRAINER_GAMER_STAN, Route8_Text_StanRematchIntro, Route8_Text_StanDefeat, Route8_Text_StanNotEnoughMons
 	msgbox Route8_Text_StanPostBattle, MSGBOX_AUTOCLOSE
 	end
 

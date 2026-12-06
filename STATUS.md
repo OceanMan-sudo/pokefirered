@@ -1,14 +1,14 @@
 # STATUS.md — where things stand
 
-**Last updated:** 5 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 6 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Kanto pass: Route 8 in progress** (6 December: trainer part planned — five POLICEMEN, OFFICER JENNY's WILD CHARGE reward replacing the Shadow Claw tutor; waiting on the owner's go-ahead, the Growlithe overworld sheet and three choices; map changes come later), then Celadon City, then a full Lavender revisit. Lavender first changes and the debug rival battles **tested 5 December**. Light checks only, not built here |
+| Current focus | **Kanto pass: Route 8** — trainer part made 6 December ([notes](docs/owner_notes/2026-12-06_route8.md)), not built here; the owner's map changes are next, then Celadon City and a full Lavender revisit |
 | Next step | Owner builds and tests the 4 December batch and the Rock Tunnel / Route 9 follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
-| Last finished | Lavender first changes (5 December; rival rule for Element 1 in [DESIGN.md](DESIGN.md)). Before that: new [MOVES.md](MOVES.md) (all 400 moves, made by `dev_scripts/move_list.py`) and [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md) (5 December, documentation only; found Dream Eater has no tutor and Seven Island still has the original Swords Dance tutor). Before that: Rock Tunnel ([notes](docs/owner_notes/2026-12-05_rock_tunnel.md), 5 December) and the new [TM_OVERVIEW.md](TM_OVERVIEW.md) (made by `item_locations.py`). Before that: Routes 9 and 10 (4 December) |
+| Last finished | Route 8 trainers (6 December): five POLICEMEN (new class and picture), OFFICER JENNY teaches WILD CHARGE (power 110) in place of the Shadow Claw tutor, GROWLITHE sprite. Before that: Lavender first changes (5 December), MOVES.md and MOVE_TUTOR_LOCATIONS.md, Rock Tunnel, Routes 9 and 10 |
 
 ## Learnset progress
 
@@ -39,6 +39,7 @@
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
 - New 30 November: Pewter City grass levels, the Viridian school teacher on break and the playthrough fixes (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - New 1 December: EV berries, PREMIER BALL bonus, the R button last-ball throw, the POKéDEX START/SELECT buttons, and the 1 December afternoon batch (fossil evolution levels, PC order, Rapid Spin, Pewter picnicker and museum old man, HOPPIP line sprites) (QUICK BALL and BASE STATS passed) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
+- New 6 December: Route 8 trainers and OFFICER JENNY (steps in [TODO.md](TODO.md#waiting-to-be-tested)). Shadow Claw has no tutor until a new home is picked.
 - Passed 5 December: Lavender first changes (Pokémon Tower rival, basement gone) and the debug menu rival battles.
 - Passed 5 December: Routes 9 and 10 and Rock Tunnel. New: Rock Tunnel levels +1, KINDLERs JESSE and TILL, HIKER ROCK, BRENT's line, Route 9 Cut tree stays cut, Charmander line Fire Punch for Dragon Breath.
 - Passed 4 December: everything up to LT. SURGE in a new game (Vermilion, S.S. ANNE follow-ups, earlier areas). New: the 4 December playthrough batch.

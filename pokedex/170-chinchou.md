@@ -80,6 +80,7 @@ Not found in the wild in FireRed.
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -101,4 +102,4 @@ Not found in the wild in FireRed.
 - **Abilities:** Volt Absorb or Illuminate → Volt Absorb or Water Absorb
 - **Level-up moves:** rebuilt; added Shock Wave, Bubblebeam, Signal Beam, Thunderbolt; removed Charge
 - **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind, Wild Charge

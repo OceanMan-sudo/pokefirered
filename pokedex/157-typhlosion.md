@@ -96,7 +96,8 @@ Not found in the wild in FireRed. Evolve Quilava.
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -107,4 +108,4 @@ See the first stage of its family.
 - **Abilities:** Blaze → Blaze or Flash Fire
 - **Level-up moves:** rebuilt; added Thunderpunch, Defense Curl, Rollout, Double-Edge, Crush Claw, Extrasensory, Reversal, Eruption
 - **TMs and HMs:** added TM22 Solarbeam, TM23 Iron Tail, TM30 Shadow Ball, TM39 Rock Tomb, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch, Wild Charge

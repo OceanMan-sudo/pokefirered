@@ -77,7 +77,7 @@ Not found in the wild in FireRed. Evolve Nincada.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Substitute | Normal | Status | — | — | Fuchsia City |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
 
 ## Egg moves
 

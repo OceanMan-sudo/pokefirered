@@ -77,36 +77,24 @@ Route6_Text_ElijahRematchIntro::
 	.string "Have you gotten better?$"
 
 Route8_Text_AidanRematchIntro::
-	.string "You are good at POKéMON, but how\n"
-	.string "is your chemistry grade?$"
+	.string "Cops and women don't mix.\n"
+	.string "I learned that the hard way.$"
 
 Route8_Text_StanRematchIntro::
-	.string "All right!\n"
-	.string "Let's play another game!$"
+	.string "Sixty percent of the time,\n"
+	.string "gambling works every time.\p"
+	.string "Let's roll again!$"
 
 Route8_Text_GlennRematchIntro::
-	.string "You need strategy to win at\n"
-	.string "battling.\p"
-	.string "Are you following my advice?$"
-
-Route8_Text_PaigeRematchIntro::
-	.string "I've collected many NIDORAN.\n"
-	.string "I don't want them to evolve, but…$"
+	.string "It says here you did ten years\n"
+	.string "for man's laughter. Again?$"
 
 Route8_Text_LeslieRematchIntro::
-	.string "School is fun, but I still think\n"
-	.string "POKéMON are fun, too.$"
-
-Route8_Text_AndreaRematchIntro::
-	.string "MEOWTH and PERSIAN are so cute,\n"
-	.string "meow, meow, meow!$"
-
-Route8_Text_MeganRematchIntro::
-	.string "We may look silly standing here\n"
-	.string "like this, but I can still battle.$"
+	.string "Nothing to see here!\n"
+	.string "Still everything under control!$"
 
 Route8_Text_RichRematchIntro::
-	.string "I'm a rambling, gaming dude!\n"
+	.string "I'm a rambling, gambling man!\n"
 	.string "I'm on a winning streak!$"
 
 Route8_Text_JuliaRematchIntro::
@@ -115,11 +103,12 @@ Route8_Text_JuliaRematchIntro::
 	.string "You already know, don't you?$"
 
 Route8_Text_RicardoRematchIntro::
-	.string "My bike's still acting up, man.$"
+	.string "FRANK, you're in charge…\n"
+	.string "FRANK? Not again!$"
 
 Route8_Text_JarenRematchIntro::
-	.string "Okay, kid!\n"
-	.string "Don't expect mercy this time!$"
+	.string "It was like a dream… She came\n"
+	.string "back, just like I knew she would!$"
 
 Route8_Text_EliRematchIntro::
 	.string "ELI: Our twin power became even\n"

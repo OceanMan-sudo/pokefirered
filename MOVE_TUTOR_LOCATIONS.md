@@ -1,6 +1,6 @@
 # MOVE_TUTOR_LOCATIONS.md — move tutors now and in the original game
 
-Documentation only. Built from the game files on 5 December 2026 (light check: tutor constants in `include/constants/party_menu.h`, tutor scripts in `data/scripts/move_tutors.inc` and the maps that use them). Rows follow the tutor numbers; the vanilla columns are FireRed's original tutors.
+Documentation only. Built from the game files on 5 December 2026, updated 6 December (light check: tutor constants in `include/constants/party_menu.h`, tutor scripts in `data/scripts/move_tutors.inc` and the maps that use them). Rows follow the tutor numbers; the vanilla columns are FireRed's original tutors.
 
 | Current Tutor Move | Current Location | Vanilla Tutor Move | Vanilla Location |
 |---|---|---|---|
@@ -24,8 +24,9 @@ Documentation only. Built from the game files on 5 December 2026 (light check: t
 | Substitute | Fuchsia City | Substitute | Fuchsia City |
 | Icy Wind | Route 25 (beat every trainer) | — | — |
 | Focus Blast | Saffron Fighting Dojo (beat everyone) | — | — |
-| Shadow Claw | Route 8 (beat every trainer) | — | — |
+| Shadow Claw | Not implemented (Route 8 tutor removed 6 December; to be placed elsewhere) | — | — |
 | Seed Bomb | Route 13 (beat every trainer) | — | — |
+| Wild Charge | Route 8, OFFICER JENNY (beat her five POLICEMEN) | — | — |
 | Frenzy Plant | Two Island, Cape Brink | Frenzy Plant | Two Island, Cape Brink |
 | Blast Burn | Two Island, Cape Brink | Blast Burn | Two Island, Cape Brink |
 | Hydro Cannon | Two Island, Cape Brink | Hydro Cannon | Two Island, Cape Brink |

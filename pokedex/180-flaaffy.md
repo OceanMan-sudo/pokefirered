@@ -92,6 +92,7 @@
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -101,4 +102,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Charge, Take Down, Shock Wave, Thunderpunch, Confuse Ray, Signal Beam
 - **TMs and HMs:** added TM05 Roar, TM11 Sunny Day, TM20 Thunder Wave, TM28 Dig, TM33 Reflect, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Thunderpunch
+- **Tutor moves:** added Fire Punch, Thunderpunch, Wild Charge

@@ -80,6 +80,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -90,3 +91,4 @@ See the first stage of its family.
 - **Stats:** HP 50 → 60, SpD 70 → 80 (total 465 → 485)
 - **Level-up moves:** rebuilt; added Swift, Flash Cannon
 - **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM37 Sandstorm; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
+- **Tutor moves:** added Wild Charge

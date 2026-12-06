@@ -93,6 +93,7 @@ const u16 gObjectEventPic_MrMime[] = INCBIN_U16("graphics/object_events/pics/pok
 const u16 gObjectEventPic_Teddiursa[] = INCBIN_U16("graphics/object_events/pics/pokemon/teddiursa.4bpp");
 const u16 gObjectEventPic_Rattata[] = INCBIN_U16("graphics/object_events/pics/pokemon/rattata.4bpp");
 const u16 gObjectEventPic_Beedrill[] = INCBIN_U16("graphics/object_events/pics/pokemon/beedrill.4bpp");
+const u16 gObjectEventPic_Growlithe[] = INCBIN_U16("graphics/object_events/pics/pokemon/growlithe.4bpp");
 const u16 gObjectEventPic_Psyduck[] = INCBIN_U16("graphics/object_events/pics/pokemon/psyduck.4bpp");
 const u16 gObjectEventPic_SuperNerd[] = INCBIN_U16("graphics/object_events/pics/people/super_nerd.4bpp");
 const u16 gObjectEventPic_Channeler[] = INCBIN_U16("graphics/object_events/pics/people/channeler.4bpp");

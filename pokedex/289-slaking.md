@@ -106,8 +106,9 @@ Not found in the wild in FireRed. Evolve Vigoroth.
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
 | Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Route 8 (beat every trainer) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
 | Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -117,4 +118,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Double-Edge, Giga Impact
 - **TMs and HMs:** added TM20 Thunder Wave, TM21 Poison Jab, TM28 Dig, TM39 Rock Tomb, TM43 Bulldoze, TM46 Thief, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Seed Bomb, Shadow Claw, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Seed Bomb, Shadow Claw, Thunderpunch, Wild Charge

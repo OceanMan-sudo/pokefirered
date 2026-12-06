@@ -13,7 +13,7 @@ Free and checked (3 December 2026): `FLAG_0x0CB` and up (check before using them
 | 0x0BB | `FLAG_GOT_MUSEUM_CLAW_FOSSIL` (was `FLAG_0x0BB`) | Pewter Museum 1F Hoenn scientist: CLAW FOSSIL for showing a KABUTOPS |
 | 0x0BC | `FLAG_GOT_MUSEUM_ROOT_FOSSIL` (was `FLAG_0x0BC`) | Pewter Museum 1F Hoenn scientist: ROOT FOSSIL for showing an OMASTAR |
 | 0x4A7 | `FLAG_ROUTE25_REWARD_ICY_WIND` | Route 25 reward tutor |
-| 0x4A8 | `FLAG_ROUTE8_REWARD_SHADOW_CLAW` | Route 8 reward tutor |
+| 0x4A8 | `FLAG_ROUTE8_REWARD_WILD_CHARGE` | Route 8 OFFICER JENNY taught WILD CHARGE (was the Shadow Claw reward tutor until 6 December) |
 | 0x4A9 | `FLAG_ROUTE13_REWARD_SEED_BOMB` | Route 13 reward tutor |
 | 0x4AA | `FLAG_DOJO_REWARD_FOCUS_BLAST` | Saffron Fighting Dojo reward tutor |
 | 0x3EF | `FLAG_HIDDEN_ITEM_ROUTE22_PECHA_BERRY` (was `FLAG_HIDDEN_ITEM_UNUSED_0x07`, then `_ROUTE22_POKE_BALL`) | Route 22 hidden PECHA BERRY |

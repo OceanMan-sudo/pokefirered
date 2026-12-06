@@ -107,6 +107,7 @@
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
 
 ## Egg moves
 
@@ -117,4 +118,4 @@ See the first stage of its family.
 - **Type:** Normal → Normal / Fairy
 - **Level-up moves:** rebuilt; added Drain Kiss, Moonblast
 - **TMs and HMs:** added TM04 Calm Mind, TM12 Taunt, TM15 Fae Voice, TM20 Thunder Wave, TM37 Sandstorm, TM41 Dazzle Gleam, TM46 Thief, TM49 Dark Pulse; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch
+- **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch, Wild Charge
