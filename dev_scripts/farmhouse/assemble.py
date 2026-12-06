@@ -59,11 +59,9 @@ def place(name, col, row, cols=1, top=False, block=True, dx=0):
 # along the back wall (every piece's base on the line between rows 3 and 4)
 place("fridge", 1, 3)
 place("kitchen", 2, 3, 2)
-place("bookshelf", 4, 3, 2)
 place("fireplace", 7, 3, 3)
 place("woodpile", 10, 3, 2)
 place("dresser_small", 12, 3)
-place("sunflower", 13, 3)
 place("bed_yellow", 14, 3, 2, top=True)       # head against the wall: rows 3-4
 # room
 place("table", 1, 7, 3)                        # rows 5-7
@@ -71,6 +69,7 @@ place("stool_red", 4, 6)
 place("rug_big", 7, 7, 3, block=False)         # rows 5-7, walkable
 place("basket_a", 1, 9)
 place("veg_crate", 2, 9, 2)
+place("sunflower", 14, 9)
 place("plant", 15, 9)
 place("mat", 7, 9, 3, block=False)
 
