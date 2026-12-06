@@ -623,7 +623,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Route 4 | **Grass/floor:** Sandshrew 10, Ekans 10, Spearow 10–13, Smoochum 10–12, Magby 10–12, Elekid 10–12, Corsola 12<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 5 | **Grass/floor:** Meowth 10–12, Pidgey 13, Farfetch'd 13–16, Psyduck 15, Lickitung 16 |
 | Route 6 | **Grass/floor:** Meowth 13, Natu 13, Ekans 13–15, Sandshrew 12–15, Psyduck 14–16, Golduck 16<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
-| Route 7 | **Grass/floor:** Aipom 17–19, Teddiursa 17, Oddish 19, Bellsprout 18, Weepinbell 22, Gloom 22, Skiploom 17–19, Scyther 20, Sudowoodo 20 |
+| Route 7 | **Grass/floor (6 December):** Oddish 18–20 20%, Bellsprout 18–20 20%, Hoppip 18–20 20%, Gloom 21–24 10%, Weepinbell 21–24 10%, Skiploom 21–24 10%, Scyther 23 10% |
 | Route 8 | **Grass/floor:** Growlithe 19–22 20%, Murkrow 20–22 20%, Ponyta 20–22 20%, Misdreavus 20–22 20%, Aipom 18–21 10%, Miltank 19–20 10% |
 | Route 9 | **Grass/floor:** Spearow 16, Rattata 16, Venonat 15–16, Tangela 13–14, Slowpoke 15–18 |
 | Route 10 | **Grass/floor:** Wooper 13–17, Voltorb 14–16, Venonat 11–15, Yanma 13–17<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |

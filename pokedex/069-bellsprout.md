@@ -30,7 +30,7 @@
 |---|---|---|---|
 | Route 24 | Grass | 13–16 | 20% |
 | Route 25 | Grass | 13–15 | 20% |
-| Route 7 | Grass | 18 | 10% |
+| Route 7 | Grass | 18–20 | 20% |
 
 ## Level-up moves
 

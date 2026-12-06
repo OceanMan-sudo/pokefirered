@@ -37,6 +37,7 @@
 | Five Island Water Labyrinth | Surfing | 5–15 | 30% |
 | Route 2 | Grass | 6 | 10% |
 | Route 22 | Grass | 2 | 10% |
+| Route 7 | Grass | 18–20 | 20% |
 
 ## Level-up moves
 

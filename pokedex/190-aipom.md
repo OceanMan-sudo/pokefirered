@@ -27,7 +27,6 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Route 7 | Grass | 17–19 | 24% |
 | Route 8 | Grass | 18–21 | 10% |
 | Six Island Altering Cave | Grass | 18–28 | 100% |
 

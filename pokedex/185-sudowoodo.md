@@ -25,10 +25,6 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Route 7 | Grass | 20 | 1% |
-
 - In-game trade for Sunkern
 
 ## Level-up moves

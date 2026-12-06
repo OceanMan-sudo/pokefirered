@@ -27,7 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Route 7 | Grass | 20 | 5% |
+| Route 7 | Grass | 23 | 10% |
 | Safari Zone Center | Grass | 23 | 4% |
 | Safari Zone East | Grass | 28 | 1% |
 

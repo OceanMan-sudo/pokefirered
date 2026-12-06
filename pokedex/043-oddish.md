@@ -31,7 +31,7 @@
 |---|---|---|---|
 | Route 24 | Grass | 14–15 | 20% |
 | Route 25 | Grass | 15–16 | 20% |
-| Route 7 | Grass | 19 | 10% |
+| Route 7 | Grass | 18–20 | 20% |
 | Six Island Water Path | Grass | 44 | 10% |
 
 ## Level-up moves
