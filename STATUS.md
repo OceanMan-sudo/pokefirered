@@ -27,6 +27,8 @@
 ## Suggested and not yet answered
 
 
+- Route 8 MILTANK (and maybe TAUROS) in their exact sheet colours: give each its own palette in a shared slot Route 8 doesn't use (MILTANK in green, TAUROS in white), with a small engine change so a sprite can load its own palette into a shared slot. Offered 6 December after the owner said MILTANK looks off.
+
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 
 - Pewter Museum: helper-NPC home suggestion still unanswered. Steven Stone for the museum is a post-game reminder in TODO.md.
