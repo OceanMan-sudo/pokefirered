@@ -218,10 +218,10 @@
 #define FLAG_TRADED_RATTATA_CARD 0x0C8 // was FLAG_0x0C8: Route 11 YOUNGSTER traded his STARMIE CARD for the RATTATA CARD
 #define FLAG_HIDE_ROCK_TUNNEL_1F_TM23 0x0C9 // was FLAG_0x0C9: Rock Tunnel 1F TM23 item ball (x 1, y 28)
 #define FLAG_CUT_TREE_ROUTE9     0x0CA // was FLAG_0x0CA: Route 9 Cut tree at (2, 8) stays cut once cut
-#define FLAG_0x0CB               0x0CB
-#define FLAG_0x0CC               0x0CC
-#define FLAG_0x0CD               0x0CD
-#define FLAG_0x0CE               0x0CE
+#define FLAG_ROUTE8_MILTANK_CURED 0x0CB // was FLAG_0x0CB: Route 8 NURSE was given a SITRUS BERRY for the sick MILTANK
+#define FLAG_GOT_FARMHOUSE_TM42  0x0CC // was FLAG_0x0CC: Route 8 farmhouse old man gave TM42 FACADE
+#define FLAG_TRADED_TAUROS_CARD  0x0CD // was FLAG_0x0CD: Route 8 farmhouse boy traded his GYARADOS CARD for the TAUROS CARD
+#define FLAG_HIDE_ROUTE8_SILK_SCARF 0x0CE // was FLAG_0x0CE: Route 8 SILK SCARF item ball (x 22, y 13)
 #define FLAG_0x0CF               0x0CF
 #define FLAG_0x0D0               0x0D0
 #define FLAG_0x0D1               0x0D1

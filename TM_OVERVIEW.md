@@ -45,7 +45,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM39 | ROCK TOMB | Pewter City Gym (given or found (script)) | ROCK TOMB | Pewter City Gym (given or found (script)) |
 | TM40 | AERIAL ACE | Route 9 (item ball) | AERIAL ACE | Route 9 (item ball) |
 | TM41 | DAZZLE GLEAM | Silph Co 4F (item ball) | TORMENT | Silph Co 4F (item ball) |
-| TM42 | FACADE | Five Island Memorial Pillar (given or found (script)) | FACADE | Five Island Memorial Pillar (given or found (script)) |
+| TM42 | FACADE | Route 8 Farmhouse (given or found (script)) | FACADE | Five Island Memorial Pillar (given or found (script)) |
 | TM43 | BULLDOZE | Celadon City Department Store 2F (shop); Route 25 (item ball) | SECRET POWER | Celadon City Department Store 2F (shop); Route 25 (item ball) |
 | TM44 | REST | Route 6 (given or found (script)) | REST | SSAnne B1F Room 2 (item ball) |
 | TM45 | WILL-O-WISP | Celadon City Department Store 2F (shop) | ATTRACT | Celadon City Department Store 2F (shop); Route 24 (item ball) |

@@ -1,0 +1,228 @@
+mapscripts Route8_MapScripts {}
+
+raw `
+Route8_EventScript_UndergroundPathSign::
+	msgbox Route8_Text_UndergroundPathSign, MSGBOX_SIGN
+	end
+
+@ OFFICER JENNY: teaches Wild Charge once her five POLICEMEN on this route are beaten
+Route8_EventScript_OfficerJenny::
+	lock
+	faceplayer
+	goto_if_set FLAG_ROUTE8_REWARD_WILD_CHARGE, Route8_EventScript_JennyDone
+	setvar VAR_0x8004, 5
+	call_if_defeated TRAINER_SUPER_NERD_GLENN, Route8_EventScript_JennyCountOfficer
+	call_if_defeated TRAINER_SUPER_NERD_LESLIE, Route8_EventScript_JennyCountOfficer
+	call_if_defeated TRAINER_BIKER_JAREN, Route8_EventScript_JennyCountOfficer
+	call_if_defeated TRAINER_SUPER_NERD_AIDAN, Route8_EventScript_JennyCountOfficer
+	call_if_defeated TRAINER_BIKER_RICARDO, Route8_EventScript_JennyCountOfficer
+	goto_if_eq VAR_0x8004, 5, Route8_EventScript_JennyIntro
+	goto_if_eq VAR_0x8004, 1, Route8_EventScript_JennyOneLeft
+	goto_if_ne VAR_0x8004, 0, Route8_EventScript_JennySomeLeft
+	msgbox Route8_Text_JennyAllBeaten, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route8_EventScript_JennyDeclined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, Route8_EventScript_JennyDeclined
+	msgbox Route8_Text_JennyWhichMon
+	setvar VAR_0x8005, MOVETUTOR_WILD_CHARGE
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, Route8_EventScript_JennyDeclined
+	setflag FLAG_ROUTE8_REWARD_WILD_CHARGE
+	goto Route8_EventScript_JennyDone
+	end
+
+Route8_EventScript_JennyCountOfficer::
+	subvar VAR_0x8004, 1
+	return
+
+Route8_EventScript_JennyIntro::
+	msgbox Route8_Text_JennyIntro
+	release
+	end
+
+Route8_EventScript_JennySomeLeft::
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	msgbox Route8_Text_JennySomeLeft
+	release
+	end
+
+Route8_EventScript_JennyOneLeft::
+	msgbox Route8_Text_JennyOneLeft
+	release
+	end
+
+Route8_EventScript_JennyDeclined::
+	msgbox Route8_Text_JennyDeclined
+	release
+	end
+
+Route8_EventScript_JennyDone::
+	msgbox Route8_Text_JennyDone
+	release
+	end
+
+
+Route8_EventScript_Miltank::
+	lock
+	faceplayer
+	playmoncry SPECIES_MILTANK, CRY_MODE_NORMAL
+	msgbox Route8_Text_Miltank
+	waitmoncry
+	release
+	end
+
+Route8_EventScript_Tauros::
+	lock
+	faceplayer
+	playmoncry SPECIES_TAUROS, CRY_MODE_NORMAL
+	msgbox Route8_Text_Tauros
+	waitmoncry
+	release
+	end
+`
+
+# OFFICER JENNY's GROWLITHE: pet the dog (owner, 6 December)
+script Route8_EventScript_Growlithe {
+    lock
+    faceplayer
+    msgbox(format("It's a GROWLITHE! It seems well behaved. Pet the dog?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == YES) {
+        playmoncry(SPECIES_GROWLITHE, CRY_MODE_NORMAL)
+        msgbox(format("GROWLITHE is a good boy!"))
+        waitmoncry
+    } else {
+        msgbox(format("What's wrong with you?"))
+    }
+    release
+    end
+}
+
+# ---- MOO MOO MEADOWS: the MILTANK quest (owner, 6 December) ----
+# The sick MILTANK (47, 9) is cured by giving the NURSE (48, 9) a SITRUS BERRY (FLAG_ROUTE8_MILTANK_CURED).
+# Afterwards the BEAUTY (42, 13) sells MOOMOO MILK and the old man in the farmhouse gives TM42 FACADE.
+
+script Route8_EventScript_FarmLass {
+    if (flag(FLAG_ROUTE8_MILTANK_CURED)) {
+        msgbox(format("Thank you for your help! MILTANK is back to her old self!"), MSGBOX_NPC)
+    } else {
+        msgbox(format("Poor MILTANK is sick. She hasn't been able to make any MOOMOO MILK since she fell ill…"), MSGBOX_NPC)
+    }
+    end
+}
+
+script Route8_EventScript_SickMiltank {
+    lock
+    faceplayer
+    if (flag(FLAG_ROUTE8_MILTANK_CURED)) {
+        playmoncry(SPECIES_MILTANK, CRY_MODE_NORMAL)
+        msgbox(format("MILTANK is as healthy as can be!"))
+    } else {
+        playmoncry(SPECIES_MILTANK, CRY_MODE_FAINT)
+        msgbox(format("MILTANK isn't feeling well. She can't make any MOOMOO MILK like this…"))
+    }
+    waitmoncry
+    release
+    end
+}
+
+script Route8_EventScript_FarmNurse {
+    lock
+    faceplayer
+    if (flag(FLAG_ROUTE8_MILTANK_CURED)) {
+        msgbox(format("MILTANK is back to her old self! Thank you for your help!"))
+        release
+        end
+    }
+    checkitem(ITEM_SITRUS_BERRY, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("This MILTANK isn't feeling well. Thankfully, a SITRUS BERRY will fix her right up.\pWould you mind finding one for her? I have to stay by her side.\pThe BERRY HOUSE in CELADON CITY should have some in stock."))
+        release
+        end
+    }
+    msgbox(format("Oh! You have a SITRUS BERRY! Would you mind giving it to MILTANK?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("I hope you'll reconsider…"))
+        release
+        end
+    }
+    removeitem(ITEM_SITRUS_BERRY)
+    msgbox(format("Thank you! Let's see if this helps…"))
+    closemessage
+    playmoncry(SPECIES_MILTANK, CRY_MODE_NORMAL)
+    waitmoncry
+    setflag(FLAG_ROUTE8_MILTANK_CURED)
+    msgbox(format("Oh, wonderful! She already looks much better! She'll be making MOOMOO MILK again in no time.\pYou should speak to the gentleman inside the house. I'm sure he'd love to thank you!"))
+    release
+    end
+}
+
+# Sells MOOMOO MILK once MILTANK is cured: one for ¥500 or a dozen for ¥5000
+script Route8_EventScript_FarmBeauty {
+    lock
+    faceplayer
+    if (!flag(FLAG_ROUTE8_MILTANK_CURED)) {
+        msgbox(format("Welcome to MOO MOO MEADOWS on ROUTE 8!\pI'd offer you some of our famous MOOMOO MILK, but the MILTANK that usually makes it isn't feeling well right now…"))
+        release
+        end
+    }
+    message(format("Thank you for helping MILTANK! Would you like to buy some of our famous MOOMOO MILK? It's ¥500 for one, or ¥5000 for a dozen!"))
+    waitmessage
+    showmoneybox(0, 0)
+    dynmultichoice(12, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, Route8_Text_MilkOne, Route8_Text_MilkDozen, Route8_Text_MilkNoThanks)
+    if (var(VAR_RESULT) == 0) {
+        setvar(VAR_TEMP_1, 1)
+        checkmoney(500)
+    } elif (var(VAR_RESULT) == 1) {
+        setvar(VAR_TEMP_1, 12)
+        checkmoney(5000)
+    } else {
+        hidemoneybox
+        msgbox(format("Come back anytime!"))
+        release
+        end
+    }
+    if (var(VAR_RESULT) == FALSE) {
+        hidemoneybox
+        msgbox(format("Oh… You don't have enough money."))
+        release
+        end
+    }
+    checkitemspace(ITEM_MOOMOO_MILK, VAR_TEMP_1)
+    if (var(VAR_RESULT) == FALSE) {
+        hidemoneybox
+        msgbox(format("Oh… You don't have room in your BAG."))
+        release
+        end
+    }
+    if (var(VAR_TEMP_1) == 1) {
+        removemoney(500)
+    } else {
+        removemoney(5000)
+    }
+    updatemoneybox
+    additem(ITEM_MOOMOO_MILK, VAR_TEMP_1)
+    playse(SE_SHOP)
+    msgbox(format("Enjoy!"))
+    hidemoneybox
+    release
+    end
+}
+
+text Route8_Text_MilkOne { "ONE ¥500" }
+text Route8_Text_MilkDozen { "A DOZEN ¥5000" }
+text Route8_Text_MilkNoThanks { "NO THANKS" }
+
+script Route8_EventScript_TaurosLass {
+    msgbox(format("MILTANK is so cute! But that TAUROS is really scary!\pI want to play with MILTANK, but I'm afraid TAUROS might charge at me!"), MSGBOX_NPC)
+    end
+}
+
+script Route8_EventScript_PoliceLass {
+    msgbox(format("The police officers here sure are bizarre. They're the ones we have to rely on to stop TEAM ROCKET?"), MSGBOX_NPC)
+    end
+}
+
+script Route8_EventScript_FarmSign {
+    msgbox(format("MOO MOO MEADOWS\nHome of the famous MOOMOO MILK!"), MSGBOX_SIGN)
+    end
+}

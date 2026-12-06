@@ -439,6 +439,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Pewter Berry House | Cheri, Chesto, Pecha, Rawst, Aspear, Leppa, Oran, Persim Berries |
 | Vermilion Berry House | Figy, Wiki, Mago, Aguav, Iapapa, Oran Berries |
 | Celadon Berry House | Sitrus, Lum, Enigma, Leppa Berries |
+| Route 8, MOO MOO MEADOWS BEAUTY | MooMoo Milk: ¥500 each or a dozen for ¥5000 (after the MILTANK quest) |
 
 ### Gifts
 | Gift | Where |

@@ -1,1 +1,61 @@
 mapscripts Route8_Farmhouse_MapScripts {}
+
+# ---- MOO MOO MEADOWS farmhouse (owner, 6 December) ----
+
+# Gives TM42 FACADE once the sick MILTANK outside is cured (FLAG_ROUTE8_MILTANK_CURED); TM42 was the
+# Five Island Memorial Pillar's reward until 6 December
+script Route8_Farmhouse_EventScript_OldMan {
+    lock
+    faceplayer
+    if (flag(FLAG_GOT_FARMHOUSE_TM42)) {
+        msgbox(format("There's nothing quite like a hard day's work followed by a glass of fresh MOOMOO MILK.\pIt's the secret to a long and healthy life, you know!"))
+        release
+        end
+    }
+    if (!flag(FLAG_ROUTE8_MILTANK_CURED)) {
+        msgbox(format("Welcome to MOO MOO MEADOWS! My family has been raising MILTANK for generations. Our MOOMOO MILK is known for its rich flavor!\pUnfortunately, one of our MILTANK has fallen ill. The NURSE outside has been looking after her.\pI do hope she gets better soon…"))
+        release
+        end
+    }
+    msgbox(format("Welcome to MOO MOO MEADOWS!\pAh! You're the young TRAINER who helped our sick MILTANK! She's already on the mend!\pPlease take this as a token of my gratitude."))
+    giveitem(ITEM_TM42)
+    setflag(FLAG_GOT_FARMHOUSE_TM42)
+    msgbox(format("That's FACADE! It's a move that grows stronger when a POKéMON has a status problem.\pOur MILTANK are a hardy bunch. Even when they're feeling poorly, they never give up!"))
+    release
+    end
+}
+
+script Route8_Farmhouse_EventScript_OldWoman {
+    msgbox(format("My husband's relatives run a MILTANK farm in the JOHTO region. We decided to start a little farm of our own here in KANTO.\pOur farm may be new, but our family has raised MILTANK for generations!\pOur MOOMOO MILK is every bit as rich and nutritious as theirs!"), MSGBOX_NPC)
+    end
+}
+
+# Card shop quest: trades his GYARADOS CARD for the TAUROS CARD (the STARMIE-for-TAUROS trade comes first, still to place)
+script Route8_Farmhouse_EventScript_LittleBoy {
+    lock
+    faceplayer
+    if (flag(FLAG_TRADED_TAUROS_CARD)) {
+        msgbox(format("Thanks again! This card looks just like my best buddy, TAUROS!"))
+        release
+        end
+    }
+    checkitem(ITEM_TAUROS_CARD, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Strangers are scared of our TAUROS outside, but he's my best buddy and wouldn't hurt a fly!\pSay, do you have a TAUROS CARD? I've always wanted one!\p…Oh, you don't have one? If you ever find one, I'll trade you my GYARADOS CARD!"))
+        release
+        end
+    }
+    msgbox(format("Strangers are scared of our TAUROS outside, but he's my best buddy and wouldn't hurt a fly!\pSay, do you have a TAUROS CARD? I've always wanted one! I'll trade you my GYARADOS CARD for it. What do you say?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Let me know if you change your mind!"))
+        release
+        end
+    }
+    removeitem(ITEM_TAUROS_CARD)
+    msgbox(format("Great! Here you go!"))
+    giveitem(ITEM_GYARADOS_CARD)
+    setflag(FLAG_TRADED_TAUROS_CARD)
+    msgbox(format("Thanks a lot! I can't wait to show TAUROS!"))
+    release
+    end
+}

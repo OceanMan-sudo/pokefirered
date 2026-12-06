@@ -96,6 +96,10 @@ Route9_EventScript_ItemTM40::
 	finditem ITEM_TM40
 	end
 
+Route8_EventScript_ItemSilkScarf::
+	finditem ITEM_SILK_SCARF
+	end
+
 RocketHideout_B1F_EventScript_ItemEscapeRope::
 	finditem ITEM_ESCAPE_ROPE
 	end

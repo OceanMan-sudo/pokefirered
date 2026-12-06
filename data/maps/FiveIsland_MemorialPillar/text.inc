@@ -70,8 +70,7 @@ FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis::
     .string "I don't even know you, but your\n"
     .string "act of kindness…\p"
     .string "It's uplifted me a little.\p"
-    .string "Can you please take this as my\n"
-    .string "thanks?$"
+    .string "Thank you.$"
 
 FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo::
     .string "Please be good to your POKéMON,\n"
