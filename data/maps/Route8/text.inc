@@ -153,6 +153,14 @@ Route8_Text_JennySomeLeft::
     .string "Don't go easy on them! There are\n"
     .string "still {STR_VAR_1} officers left to beat!$"
 
+Route8_Text_JennySomeLeftShort::
+    .string "Don't go easy on them! There are\n"
+    .string "still {STR_VAR_1} officers left to beat!$"
+
+Route8_Text_JennyOneLeftShort::
+    .string "Don't go easy on them! There's\n"
+    .string "still 1 officer left to beat!$"
+
 Route8_Text_JennyOneLeft::
     .string "Those lazy officers are still\n"
     .string "slacking off?\p"

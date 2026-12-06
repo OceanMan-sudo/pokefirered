@@ -8,7 +8,7 @@
 |---|---|
 | Current focus | **Kanto pass: Route 8** — trainer part made 6 December ([notes](docs/owner_notes/2026-12-06_route8.md)), not built here; the owner's map changes are next, then Celadon City and a full Lavender revisit |
 | Next step | Owner builds and tests the 4 December batch and the Rock Tunnel / Route 9 follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
-| Last finished | Route 8 MOO MOO MEADOWS (6 December; **tested 6 December**) and its follow-ups (NURSE's first visit and last line, GROWLITHE's line, no click before the milk menu, LASS JULIA restored), not built here ([notes](docs/owner_notes/2026-12-06_route8.md)). Before that: MILTANK and TAUROS overworld sprites, the Route 8 farmhouse, Route 8 trainers and OFFICER JENNY |
+| Last finished | Route 8 MOO MOO MEADOWS (6 December; **tested 6 December**) and its follow-ups (NURSE's first visit and last line, GROWLITHE's line and petting with the healing tune, OFFICER JENNY always giving her request first, no click before the milk menu, LASS JULIA restored), not built here ([notes](docs/owner_notes/2026-12-06_route8.md)). Before that: MILTANK and TAUROS overworld sprites, the Route 8 farmhouse, Route 8 trainers and OFFICER JENNY |
 
 ## Learnset progress
 
@@ -40,7 +40,7 @@
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
 - New 30 November: Pewter City grass levels, the Viridian school teacher on break and the playthrough fixes (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - New 1 December: EV berries, PREMIER BALL bonus, the R button last-ball throw, the POKéDEX START/SELECT buttons, and the 1 December afternoon batch (fossil evolution levels, PC order, Rapid Spin, Pewter picnicker and museum old man, HOPPIP line sprites) (QUICK BALL and BASE STATS passed) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
-- Passed 6 December: Route 8 trainers, OFFICER JENNY and the POLICEMAN VS SEEKER frame. Passed 6 December: the Route 8 farmhouse. Passed 6 December: MOO MOO MEADOWS. New 6 December: Route 8 grass table, the MILTANK and TAUROS farm sprites and the MOO MOO MEADOWS follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)). Shadow Claw has no tutor until a new home is picked.
+- Passed 6 December: Route 8 trainers, OFFICER JENNY and the POLICEMAN VS SEEKER frame. Passed 6 December: the Route 8 farmhouse. Passed 6 December: MOO MOO MEADOWS. New 6 December: Route 8 grass table, the MILTANK and TAUROS farm sprites and the MOO MOO MEADOWS follow-ups and OFFICER JENNY / GROWLITHE (steps in [TODO.md](TODO.md#waiting-to-be-tested)). Shadow Claw has no tutor until a new home is picked.
 - Passed 5 December: Lavender first changes (Pokémon Tower rival, basement gone) and the debug menu rival battles.
 - Passed 5 December: Routes 9 and 10 and Rock Tunnel. New: Rock Tunnel levels +1, KINDLERs JESSE and TILL, HIKER ROCK, BRENT's line, Route 9 Cut tree stays cut, Charmander line Fire Punch for Dragon Breath.
 - Passed 4 December: everything up to LT. SURGE in a new game (Vermilion, S.S. ANNE follow-ups, earlier areas). New: the 4 December playthrough batch.

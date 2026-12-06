@@ -16,9 +16,11 @@ Route8_EventScript_OfficerJenny::
 	call_if_defeated TRAINER_BIKER_JAREN, Route8_EventScript_JennyCountOfficer
 	call_if_defeated TRAINER_SUPER_NERD_AIDAN, Route8_EventScript_JennyCountOfficer
 	call_if_defeated TRAINER_BIKER_RICARDO, Route8_EventScript_JennyCountOfficer
+	goto_if_unset FLAG_ROUTE8_JENNY_ASKED, Route8_EventScript_JennyFirstTalk
 	goto_if_eq VAR_0x8004, 5, Route8_EventScript_JennyIntro
 	goto_if_eq VAR_0x8004, 1, Route8_EventScript_JennyOneLeft
 	goto_if_ne VAR_0x8004, 0, Route8_EventScript_JennySomeLeft
+Route8_EventScript_JennyAllBeaten::
 	msgbox Route8_Text_JennyAllBeaten, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route8_EventScript_JennyDeclined
 	call EventScript_CanOnlyBeLearnedOnce
@@ -37,6 +39,28 @@ Route8_EventScript_JennyCountOfficer::
 
 Route8_EventScript_JennyIntro::
 	msgbox Route8_Text_JennyIntro
+	release
+	end
+
+@ First talk: always give the request, even if some or all officers are already beaten, then check how
+@ many are left (owner, 6 December). FLAG_ROUTE8_JENNY_ASKED
+Route8_EventScript_JennyFirstTalk::
+	setflag FLAG_ROUTE8_JENNY_ASKED
+	msgbox Route8_Text_JennyIntro
+	goto_if_eq VAR_0x8004, 0, Route8_EventScript_JennyAllBeaten
+	goto_if_eq VAR_0x8004, 5, Route8_EventScript_JennyReleaseEnd
+	goto_if_eq VAR_0x8004, 1, Route8_EventScript_JennyOneLeftShort
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	msgbox Route8_Text_JennySomeLeftShort
+	release
+	end
+
+Route8_EventScript_JennyOneLeftShort::
+	msgbox Route8_Text_JennyOneLeftShort
+	release
+	end
+
+Route8_EventScript_JennyReleaseEnd::
 	release
 	end
 
@@ -87,6 +111,11 @@ script Route8_EventScript_Growlithe {
     faceplayer
     msgbox(format("It's a GROWLITHE! It's well behaved! Pet the dog?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == YES) {
+        # The POKéMON CENTER healing tune plays while the pats show (owner, 6 December)
+        message(format("PAT. PAT."))
+        waitmessage
+        playfanfare(MUS_HEAL)
+        waitfanfare
         playmoncry(SPECIES_GROWLITHE, CRY_MODE_NORMAL)
         msgbox(format("GROWLITHE is a good boy!"))
         waitmoncry

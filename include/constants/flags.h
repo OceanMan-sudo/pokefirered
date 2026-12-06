@@ -223,7 +223,7 @@
 #define FLAG_TRADED_TAUROS_CARD  0x0CD // was FLAG_0x0CD: Route 8 farmhouse boy traded his GYARADOS CARD for the TAUROS CARD
 #define FLAG_HIDE_ROUTE8_SILK_SCARF 0x0CE // was FLAG_0x0CE: Route 8 SILK SCARF item ball (x 22, y 13)
 #define FLAG_ROUTE8_NURSE_MET    0x0CF // was FLAG_0x0CF: Route 8 farm NURSE has explained the sick MILTANK once
-#define FLAG_0x0D0               0x0D0
+#define FLAG_ROUTE8_JENNY_ASKED  0x0D0 // was FLAG_0x0D0: Route 8 OFFICER JENNY has given her request once
 #define FLAG_0x0D1               0x0D1
 #define FLAG_0x0D2               0x0D2
 #define FLAG_0x0D3               0x0D3
