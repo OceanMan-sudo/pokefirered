@@ -22,6 +22,7 @@
 
 ## Waiting on the owner
 
+- Route 8 farmhouse step (40, 13) shows as plain grass in the owner's build (screenshot, 6 December). The repository has the step block (0x37E: porch steps and brick stoop) there, and the game's door code never redraws that square, so it was most likely painted over during the owner's local Route 8 edits (tree, sign, girl, flowers), which are not pushed yet. Waiting for the push to check.
 - Where to sell the EV-lowering berries: decide at Celadon (the owner's nutrition shop).
 
 ## Suggested and not yet answered
