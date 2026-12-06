@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Kanto pass: Route 8 next** (owner, 5 December: a new chat), then Celadon City, then a full Lavender revisit. Lavender first changes and the debug rival battles **tested 5 December**. Light checks only, not built here |
+| Current focus | **Kanto pass: Route 8 in progress** (6 December: trainer part planned — five POLICEMEN, OFFICER JENNY's WILD CHARGE reward replacing the Shadow Claw tutor; waiting on the owner's go-ahead, the Growlithe overworld sheet and three choices; map changes come later), then Celadon City, then a full Lavender revisit. Lavender first changes and the debug rival battles **tested 5 December**. Light checks only, not built here |
 | Next step | Owner builds and tests the 4 December batch and the Rock Tunnel / Route 9 follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
 | Last finished | Lavender first changes (5 December; rival rule for Element 1 in [DESIGN.md](DESIGN.md)). Before that: new [MOVES.md](MOVES.md) (all 400 moves, made by `dev_scripts/move_list.py`) and [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md) (5 December, documentation only; found Dream Eater has no tutor and Seven Island still has the original Swords Dance tutor). Before that: Rock Tunnel ([notes](docs/owner_notes/2026-12-05_rock_tunnel.md), 5 December) and the new [TM_OVERVIEW.md](TM_OVERVIEW.md) (made by `item_locations.py`). Before that: Routes 9 and 10 (4 December) |
 
