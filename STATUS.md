@@ -26,6 +26,7 @@
 
 ## Suggested and not yet answered
 
+- Route 8 farmhouse (6 December): the owner's sheet is drawn at 2× size; at true size the house is 7×6 metatiles, 86 tiles, and fits in 15 colours. Plan: add it to the end of the Lavender secondary tileset (Lavender has room: 247 of 384 tiles, 218 of 384 metatiles, palette 7 unused), so no existing tile, metatile or palette moves and Lavender, Routes 10, 12, 13, 14 look the same. Door gets `MB_WARP_DOOR` (an opening animation is optional). Waiting on: where on Route 8, door animation or not, and the interior plan.
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 
