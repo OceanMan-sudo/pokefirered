@@ -3,6 +3,7 @@
 # palette moves; uses Lavender's empty palette 7; writes the door animation
 # (graphics/door_anims/farmhouse.png) and places the house on Route 8 (data/layouts/Route8/map.bin).
 # Usage (from the repository folder): python3 dev_scripts/farmhouse/exterior.py
+# Rerunning rewrites the house's 7x6 cells on Route 8 (36-42, 8-13); the rest of the map is untouched.
 # Safe to run again: it first cuts Lavender back to its original 256 tiles and 218 metatiles.
 # Art: the owner's farm sheet (6 December 2026), drawn at 2x; exterior_source.png is the house at game size.
 import os, struct, collections
@@ -15,9 +16,9 @@ GEN = REPO + "/data/tilesets/primary/general"
 BASE_TILES, BASE_METAS = 256, 218      # Lavender before the farmhouse
 PAL = 7                                # Lavender's unused palette slot
 ROUTE_W = 72
-HOUSE_X, HOUSE_Y = 37, 8               # top-left map cell of the 7x6 house
+HOUSE_X, HOUSE_Y = 36, 8               # top-left map cell of the 7x6 house (owner moved it one left, 6 December)
 OFFSET_X = 10                          # puts the door on a 16-pixel column
-DOOR, STEP = (3, 4), (3, 5)            # house cells (column, row)
+DOOR, STEP = (3, 4), (3, 5)            # house cells (column, row); the step cell is left as plain grass (owner, 6 December)
 MB_WARP_DOOR = 0x69
 COVERED = 1 << 29                      # metatile layer type: both layers under sprites
 
@@ -84,16 +85,12 @@ def entry(t):
 gen_mt = open(GEN + "/metatiles.bin", "rb").read()
 route = bytearray(open(REPO + "/data/layouts/Route8/map.bin", "rb").read())
 def cell(x, y): return struct.unpack_from("<H", route, (y * ROUTE_W + x) * 2)[0]
-# Route 8's cells under the house before it was added (grass 0x008/0x009, elevation 3), so a
-# rerun puts the house back on grass and empty corners of the house rectangle stay as they were.
-UNDER = [
-    [0x3008, 0x3009, 0x3008, 0x3009, 0x3008, 0x3009, 0x3008],
-    [0x3009, 0x3008, 0x3009, 0x3008, 0x3009, 0x3008, 0x3009],
-    [0x3009, 0x3008, 0x3009, 0x3008, 0x3009, 0x3008, 0x3009],
-    [0x3008, 0x3009, 0x3008, 0x3009, 0x3008, 0x3009, 0x3008],
-    [0x3008, 0x3009, 0x3008, 0x3009, 0x3008, 0x3009, 0x3008],
-    [0x3008, 0x3009, 0x3008, 0x3008, 0x3008, 0x3009, 0x3009],
-]
+# Route 8's grass under the house: 0x008 and 0x009 alternate along each row (0x009 on odd
+# columns), and rows 9-10 are the other way round (elevation 3 throughout).
+def grass(x, y):
+    odd = (x % 2 == 1) != (y in (9, 10))
+    return 0x3009 if odd else 0x3008
+UNDER = [[grass(HOUSE_X + cx, HOUSE_Y + cy) for cx in range(7)] for cy in range(6)]
 def orig_cell(x, y): return UNDER[y - HOUSE_Y][x - HOUSE_X]
 
 mt = bytearray(open(LAV + "/metatiles.bin", "rb").read()[:BASE_METAS * 16])
@@ -104,8 +101,10 @@ for cy in range(6):
         x, y = HOUSE_X + cx, HOUSE_Y + cy
         o = orig_cell(x, y)
         quads = [tile_ix(cx * 16 + (k % 2) * 8, cy * 16 + (k // 2) * 8) for k in range(4)]
-        if not any(any(q) for q in quads):
-            struct.pack_into("<H", route, (y * ROUTE_W + x) * 2, o); continue
+        if not any(any(q) for q in quads) or (cx, cy) == STEP:
+            if (cell(x, y) & 0x3FF) >= 640 + BASE_METAS:   # only clear old house cells; leave the owner's tiles alone
+                struct.pack_into("<H", route, (y * ROUTE_W + x) * 2, o)
+            continue
         grass = o & 0x3FF
         assert grass < 640, "expected a primary (grass) metatile under the house"
         bottom = struct.unpack_from("<4H", gen_mt, grass * 16)
@@ -114,8 +113,12 @@ for cy in range(6):
         beh = MB_WARP_DOOR if (cx, cy) == DOOR else 0
         at += struct.pack("<I", beh | COVERED)
         if (cx, cy) == DOOR: door_id = 640 + mid
-        walk = (cx, cy) in (DOOR, STEP)
-        struct.pack_into("<H", route, (y * ROUTE_W + x) * 2, (640 + mid) | (0 if walk else 1) << 10 | (o & 0xF000))
+        walk = (cx, cy) == DOOR
+        bits = (0 if walk else 1) << 10 | (o & 0xF000)
+        cur = cell(x, y)
+        if (cur & 0x3FF) >= 640 + BASE_METAS:   # already a house cell: keep the collision and elevation set on the map
+            bits = cur & 0xFC00
+        struct.pack_into("<H", route, (y * ROUTE_W + x) * 2, (640 + mid) | bits)
 assert BASE_TILES + len(tiles) <= 384 and len(mt) // 16 <= 384
 
 # tiles.png: keep Lavender's first 256 tiles, append the new ones

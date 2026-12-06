@@ -4,12 +4,13 @@ The owner's farm sheet (outside) and farmhouse interior sheet. Both are drawn at
 
 ## Outside
 
-- The house is 7×6 metatiles at (37–43, 8–13) in Route 8's middle field (owner approved the spot and removed the flowers there). Door (40, 12), step (40, 13); the rest of the house is solid.
-- Added to the **end** of the Lavender secondary tileset: 85 tiles (now 341 of 384) and 40 metatiles (now 258 of 384), in Lavender's unused palette 7 (the art cut from 26 colours to 15). Nothing already in Lavender moved: Lavender Town and Routes 10, 12, 13 and 14 render the same as before.
+- The house is 7×6 metatiles in Route 8's middle field, now at (36–42, 8–13): the owner moved it one square left in Porymap and added the tree, sign, flowers and LASS around it. Door (39, 12); the square below it is plain grass (the porch-step and brick-stoop block was removed at the owner's request, 6 December). The owner made the house's bottom row (planter edges) walkable; the rest of the house is solid.
+- Added to the **end** of the Lavender secondary tileset: 83 tiles (now 339 of 384) and 39 metatiles (now 257 of 384), in Lavender's unused palette 7 (the art cut from 26 colours to 15). Nothing already in Lavender moved: Lavender Town and Routes 10, 12, 13 and 14 render the same as before.
 - Both layers are under sprites (the bottom layer is the grass that was there, so the house's edges show grass). The see-through shadow under the house was dropped (the GBA cannot draw it).
 - Door: `METATILE_LavenderTown_FarmhouseDoor` (0x377), `MB_WARP_DOOR`, with an opening animation (owner's choice) in `graphics/door_anims/farmhouse.png` (3 frames: the door swings away into the dark), listed in `src/field_door.c`.
 - The hidden RAWST BERRY (42, 10) and LUM BERRY (38, 11) were inside the house; moved to (45, 10) and (35, 11).
-- Remake: `python3 dev_scripts/farmhouse/exterior.py` (safe to rerun; it cuts Lavender back to its original 256 tiles and 218 metatiles first). Rerunning puts the house back on Route 8, so redo any Porymap edits to those cells.
+- Remake: `python3 dev_scripts/farmhouse/exterior.py` (safe to rerun; it cuts Lavender back to its original 256 tiles and 218 metatiles first). It only rewrites the house's own squares in (36–42, 8–13), keeping the collision and elevation already set on them; empty corners and the square below the door are left as painted.
+- The step glitch (6 December): in the owner's build the step square showed plain grass while entering. The door code never redraws that square; the step had been painted over during the owner's Porymap edits. Removing the step settled it.
 
 ## Inside
 
