@@ -115,8 +115,8 @@ Route8_Text_RicardoDefeat::
     .string "Good grief!$"
 
 Route8_Text_RicardoPostBattle::
-    .string "I chose the wrong week to give\n"
-    .string "up POTIONS.$"
+    .string "I chose the wrong week to stop\n"
+    .string "sniffing ETHER.$"
 
 Route8_Text_JarenIntro::
     .string "It was like a dream. But there\n"

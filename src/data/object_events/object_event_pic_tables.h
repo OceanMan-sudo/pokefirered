@@ -176,6 +176,7 @@ static const struct SpriteFrameImage sPicTable_Policeman[] = {
     overworld_frame(gObjectEventPic_Policeman, 2, 4, 6),
     overworld_frame(gObjectEventPic_Policeman, 2, 4, 7),
     overworld_frame(gObjectEventPic_Policeman, 2, 4, 8),
+    overworld_frame(gObjectEventPic_Policeman, 2, 4, 9), // raised hand for the VS SEEKER (added 6 December)
 };
 
 static const struct SpriteFrameImage sPicTable_LittleBoy[] = {

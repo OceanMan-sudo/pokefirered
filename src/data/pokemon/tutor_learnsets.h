@@ -701,8 +701,7 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_ROCK_SLIDE)
                       | TUTOR(MOVE_FIRE_PUNCH)
                       | TUTOR(MOVE_THUNDER_PUNCH)
-                      | TUTOR(MOVE_SUBSTITUTE)
-                      | TUTOR(MOVE_WILD_CHARGE),
+                      | TUTOR(MOVE_SUBSTITUTE),
 
     [SPECIES_GRAVELER] = TUTOR(MOVE_MEGA_PUNCH)
                        | TUTOR(MOVE_BODY_SLAM)
@@ -716,8 +715,7 @@ static const u32 sTutorLearnsets[] =
                        | TUTOR(MOVE_FIRE_PUNCH)
                        | TUTOR(MOVE_THUNDER_PUNCH)
                        | TUTOR(MOVE_SUBSTITUTE)
-                       | TUTOR(MOVE_FOCUS_BLAST)
-                       | TUTOR(MOVE_WILD_CHARGE),
+                       | TUTOR(MOVE_FOCUS_BLAST),
 
     [SPECIES_GOLEM] = TUTOR(MOVE_MEGA_PUNCH)
                     | TUTOR(MOVE_MEGA_KICK)
@@ -732,8 +730,7 @@ static const u32 sTutorLearnsets[] =
                     | TUTOR(MOVE_FIRE_PUNCH)
                     | TUTOR(MOVE_THUNDER_PUNCH)
                     | TUTOR(MOVE_SUBSTITUTE)
-                    | TUTOR(MOVE_FOCUS_BLAST)
-                    | TUTOR(MOVE_WILD_CHARGE),
+                    | TUTOR(MOVE_FOCUS_BLAST),
 
     [SPECIES_PONYTA] = TUTOR(MOVE_BODY_SLAM)
                      | TUTOR(MOVE_DOUBLE_EDGE)
@@ -2794,13 +2791,15 @@ static const u32 sTutorLearnsets[] =
                         | TUTOR(MOVE_DOUBLE_EDGE)
                         | TUTOR(MOVE_MIMIC)
                         | TUTOR(MOVE_THUNDER_WAVE)
-                        | TUTOR(MOVE_SUBSTITUTE),
+                        | TUTOR(MOVE_SUBSTITUTE)
+                        | TUTOR(MOVE_WILD_CHARGE),
 
     [SPECIES_MANECTRIC] = TUTOR(MOVE_BODY_SLAM)
                         | TUTOR(MOVE_DOUBLE_EDGE)
                         | TUTOR(MOVE_MIMIC)
                         | TUTOR(MOVE_THUNDER_WAVE)
-                        | TUTOR(MOVE_SUBSTITUTE),
+                        | TUTOR(MOVE_SUBSTITUTE)
+                        | TUTOR(MOVE_WILD_CHARGE),
 
     [SPECIES_NUMEL] = TUTOR(MOVE_BODY_SLAM)
                     | TUTOR(MOVE_DOUBLE_EDGE)
