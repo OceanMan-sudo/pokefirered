@@ -56,6 +56,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Teddiursa;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rattata;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Beedrill;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Growlithe;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Miltank;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Tauros;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerFWater;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SwimmerMLand;
@@ -335,4 +337,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_RATTATA]                 = &gObjectEventGraphicsInfo_Rattata,
     [OBJ_EVENT_GFX_BEEDRILL]                = &gObjectEventGraphicsInfo_Beedrill,
     [OBJ_EVENT_GFX_GROWLITHE]               = &gObjectEventGraphicsInfo_Growlithe,
+    [OBJ_EVENT_GFX_MILTANK]                 = &gObjectEventGraphicsInfo_Miltank,
+    [OBJ_EVENT_GFX_TAUROS]                  = &gObjectEventGraphicsInfo_Tauros,
 };

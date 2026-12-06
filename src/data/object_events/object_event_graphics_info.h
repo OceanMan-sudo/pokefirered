@@ -3226,3 +3226,45 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Growlithe = {
     .images = sPicTable_Growlithe,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// MILTANK (Route 8 farm, beside TAUROS): cut from the Johto overworld sheet by Dragoon (TSR) at cell (390, 1425)
+// and fitted to the shared NPC pink palette, because OFFICER JENNY uses the special palette slot
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Miltank = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_PINK,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Miltank,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+// TAUROS (Route 8 farm, beside MILTANK): cut from the Kanto overworld sheet by Dragoon (TSR) at cell (584, 1032)
+// and fitted to the shared NPC white palette, because OFFICER JENNY uses the special palette slot
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Tauros = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_WHITE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_4,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Tauros,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

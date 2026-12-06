@@ -69,3 +69,21 @@ Route8_EventScript_Growlithe::
 	waitmoncry
 	release
 	end
+
+Route8_EventScript_Miltank::
+	lock
+	faceplayer
+	playmoncry SPECIES_MILTANK, CRY_MODE_NORMAL
+	msgbox Route8_Text_Miltank
+	waitmoncry
+	release
+	end
+
+Route8_EventScript_Tauros::
+	lock
+	faceplayer
+	playmoncry SPECIES_TAUROS, CRY_MODE_NORMAL
+	msgbox Route8_Text_Tauros
+	waitmoncry
+	release
+	end

@@ -183,3 +183,9 @@ Route8_Text_JennyDone::
 
 Route8_Text_Growlithe::
     .string "GROWLITHE: Grrrowl!$"
+
+Route8_Text_Miltank::
+    .string "MILTANK: Mooo!$"
+
+Route8_Text_Tauros::
+    .string "TAUROS: Brrrmooo!$"
