@@ -107,9 +107,8 @@ CeladonCity_EventScript_GameCornerSign::
 `
 
 script VitaminHouseSign {
-msgbox(format("CELADON CITY NUTRITION CAFE"))
-release
-end
+    msgbox(format("CELADON NUTRITION\nYour one-stop shop for all your POKéMON's nutritional needs!"), MSGBOX_SIGN)
+    end
 }
 
 script AxMan {

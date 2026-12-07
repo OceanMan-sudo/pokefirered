@@ -297,13 +297,12 @@ EffortValuesTrainer_Text_0:
 
 EffortValuesTrainer2_Text_0:
 # 22 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-	.string "Training isn't just about leveling up.\n"
-	.string "How you battle shapes your\l"
-	.string "POKéMON's true potential! Defeating\l"
-	.string "certain POKéMON makes your own\l"
-	.string "grow stronger in different ways. A\l"
-	.string "well-trained team isn't just strong.\l"
-	.string "It's specialized.$"
+	.string "Did you know that battling different\n"
+	.string "kinds of POKéMON raises different\l"
+	.string "stats? Battling GEODUDE raises\l"
+	.string "DEFENSE, while battling MACHOP\l"
+	.string "raises ATTACK. Keep that in mind\l"
+	.string "when training your POKéMON!$"
 
 CasualPlayer_Text_0:
 # 30 "data/maps/CeladonCity_VitaminHouse/scripts.pory"

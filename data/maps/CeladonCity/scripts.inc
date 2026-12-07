@@ -213,70 +213,70 @@ CeladonCity_EventScript_GameCornerSign::
 
 VitaminHouseSign::
 # 110 "data/maps/CeladonCity/scripts.pory"
-	msgbox VitaminHouseSign_Text_0
-# 111 "data/maps/CeladonCity/scripts.pory"
-	release
+	msgbox VitaminHouseSign_Text_0, MSGBOX_SIGN
 	end
 
 
 AxMan::
-# 116 "data/maps/CeladonCity/scripts.pory"
+# 115 "data/maps/CeladonCity/scripts.pory"
 	lock
-# 117 "data/maps/CeladonCity/scripts.pory"
+# 116 "data/maps/CeladonCity/scripts.pory"
 	faceplayer
-# 118 "data/maps/CeladonCity/scripts.pory"
+# 117 "data/maps/CeladonCity/scripts.pory"
 	msgbox AxMan_Text_0
-# 119 "data/maps/CeladonCity/scripts.pory"
+# 118 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 VitaminFan::
-# 123 "data/maps/CeladonCity/scripts.pory"
+# 122 "data/maps/CeladonCity/scripts.pory"
 	lock
-# 124 "data/maps/CeladonCity/scripts.pory"
+# 123 "data/maps/CeladonCity/scripts.pory"
 	faceplayer
-# 125 "data/maps/CeladonCity/scripts.pory"
+# 124 "data/maps/CeladonCity/scripts.pory"
 	msgbox VitaminFan_Text_0
-# 126 "data/maps/CeladonCity/scripts.pory"
+# 125 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 DragonQuestFan::
-# 131 "data/maps/CeladonCity/scripts.pory"
+# 130 "data/maps/CeladonCity/scripts.pory"
 	lock
-# 132 "data/maps/CeladonCity/scripts.pory"
+# 131 "data/maps/CeladonCity/scripts.pory"
 	faceplayer
-# 133 "data/maps/CeladonCity/scripts.pory"
+# 132 "data/maps/CeladonCity/scripts.pory"
 	msgbox DragonQuestFan_Text_0
-# 134 "data/maps/CeladonCity/scripts.pory"
+# 133 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 CeladonBerryHouse::
-# 139 "data/maps/CeladonCity/scripts.pory"
+# 138 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonBerryHouse_Text_0
-# 140 "data/maps/CeladonCity/scripts.pory"
+# 139 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 YeOlde::
-# 145 "data/maps/CeladonCity/scripts.pory"
+# 144 "data/maps/CeladonCity/scripts.pory"
 	msgbox YeOlde_Text_0
-# 146 "data/maps/CeladonCity/scripts.pory"
+# 145 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 VitaminHouseSign_Text_0:
 # 110 "data/maps/CeladonCity/scripts.pory"
-	.string "CELADON CITY NUTRITION CAFE$"
+	.string "CELADON NUTRITION\n"
+	.string "Your one-stop shop for all your\l"
+	.string "POKéMON's nutritional needs!$"
 
 AxMan_Text_0:
-# 118 "data/maps/CeladonCity/scripts.pory"
+# 117 "data/maps/CeladonCity/scripts.pory"
 	.string "There used to be these trees\n"
 	.string "blocking the path here to the gym,\l"
 	.string "but I hacked them down! In the\l"
@@ -285,7 +285,7 @@ AxMan_Text_0:
 	.string "nonsense!$"
 
 VitaminFan_Text_0:
-# 125 "data/maps/CeladonCity/scripts.pory"
+# 124 "data/maps/CeladonCity/scripts.pory"
 	.string "CELADON CITY now has a NUTRITION\n"
 	.string "CAFE that sells VITAMINS. The\l"
 	.string "DEPARTMENT STORE used to sell\l"
@@ -294,7 +294,7 @@ VitaminFan_Text_0:
 	.string "prices.$"
 
 DragonQuestFan_Text_0:
-# 133 "data/maps/CeladonCity/scripts.pory"
+# 132 "data/maps/CeladonCity/scripts.pory"
 	.string "The POKéMON series, especially RED &\n"
 	.string "GREEN, took a lot of inspiration\l"
 	.string "from the DRAGON QUEST games. The\l"
@@ -305,9 +305,9 @@ DragonQuestFan_Text_0:
 	.string "AKIRA TORIYAMA for that one.$"
 
 CeladonBerryHouse_Text_0:
-# 139 "data/maps/CeladonCity/scripts.pory"
+# 138 "data/maps/CeladonCity/scripts.pory"
 	.string "CELADON CITY BERRY HOUSE$"
 
 YeOlde_Text_0:
-# 145 "data/maps/CeladonCity/scripts.pory"
+# 144 "data/maps/CeladonCity/scripts.pory"
 	.string "THE POKéBALL SHOP$"

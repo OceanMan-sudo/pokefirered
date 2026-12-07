@@ -98,7 +98,7 @@ script VitaminFella {
 script CeladonBerrySeller {
     lock
     faceplayer
-    msgbox(format("Welcome to the CELADON NUTRITION. What can I get for you?"))
+    msgbox(format("Welcome to CELADON NUTRITION. What can I get for you?"))
     waitmessage
     pokemart(CeladonBerryStore)
     msgbox(format("Come back anytime!")) 
