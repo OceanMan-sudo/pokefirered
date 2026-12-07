@@ -21,6 +21,7 @@ OUT = os.path.join(HERE, "..", "..", "graphics", "card_match")
 
 CARD_X, CARD_Y, CARD_W, CARD_H = 6, 3, 52, 58
 ART_BOX = 44
+DARK_WEIGHT = 2.5
 TRANSPARENT = (255, 0, 255)
 
 OUTLINE = (40, 40, 56)
@@ -137,16 +138,73 @@ def card_frame(pic, fill):
             pic.px[y][x] = v
 
 
+def flat_palette(im, n, taken, mindist=48, taken_dist=32):
+    """The art's own flat colours, most used first, skipping any within
+    mindist of one already chosen (anti-aliased in-between shades), so small
+    details such as eye whites and a pink mouth keep their colour."""
+    counts = {}
+    for p in im.get_flattened_data():
+        if p[3] == 255:
+            counts[p[:3]] = counts.get(p[:3], 0) + 1
+    chosen = []
+    for c, _ in sorted(counts.items(), key=lambda kv: -kv[1]):
+        if len(chosen) >= n:
+            break
+        # a smaller gap from the card's own colours, so white stays apart from cream
+        if all(sum((a - b) ** 2 for a, b in zip(c, d)) >= mindist ** 2 for d in chosen) and \
+                all(sum((a - b) ** 2 for a, b in zip(c, d)) >= taken_dist ** 2 for d in taken):
+            chosen.append(c)
+    return chosen
+
+
 def make_face(name):
     pic = Indexed(64, 64)
     cream = pic.colour(CREAM)
     card_frame(pic, cream)
-    art = fit(crop_alpha(load(name)), ART_BOX, ART_BOX)
-    art, idx = add_quantized(pic, art, 16 - len(pic.pal), CREAM)
+    src = crop_alpha(load(name))
+    # The card's cream and outline count as the art's cream and outline too
+    shared = [CREAM, OUTLINE]
+    colours = flat_palette(src, 16 - len(pic.pal), shared)
+    idx = [pic.colour(CREAM), pic.colour(OUTLINE)] + [pic.colour(c) for c in colours]
+    flat = shrink_by_majority(src, ART_BOX, [pic.pal[i] for i in idx])
+    art = flat
     ox = CARD_X + (CARD_W - art.width) // 2
     oy = CARD_Y + (CARD_H - art.height) // 2
-    pic.put_rgba(art, ox, oy, idx)
+    pic.put_rgba(flat, ox, oy, idx)
     return pic
+
+
+def shrink_by_majority(src, box, palette):
+    """Shrinks flat-coloured art to fit box x box: each new pixel takes the
+    palette colour most of its source pixels are nearest to (no blending, so
+    small details keep their real colour instead of turning grey)."""
+    scale = min(box / src.width, box / src.height)
+    w, h = max(1, round(src.width * scale)), max(1, round(src.height * scale))
+    sw, sh = src.width, src.height
+    px = src.load()
+    cache = {}
+    # Dark outline pixels count more, or thin outlines would disappear
+    weights = [DARK_WEIGHT if sum(c) < 3 * 72 else 1 for c in palette]
+    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    for y in range(h):
+        for x in range(w):
+            x0, x1 = int(x * sw / w), max(int(x * sw / w) + 1, int((x + 1) * sw / w))
+            y0, y1 = int(y * sh / h), max(int(y * sh / h) + 1, int((y + 1) * sh / h))
+            votes, clear = {}, 0
+            for yy in range(y0, y1):
+                for xx in range(x0, x1):
+                    r, g, b, a = px[xx, yy]
+                    if a < 128:
+                        clear += 1
+                        continue
+                    if (r, g, b) not in cache:
+                        cache[(r, g, b)] = nearest((r, g, b), palette)
+                    k = cache[(r, g, b)]
+                    votes[k] = votes.get(k, 0) + weights[k]
+            if votes and sum(n for n in votes.values()) >= clear:
+                k = max(votes, key=votes.get)
+                out.putpixel((x, y), palette[k] + (255,))
+    return out
 
 
 def make_back():

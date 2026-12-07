@@ -24,12 +24,20 @@ The owner changed two mistakes from 2× to 1× after a simulation showed that a 
 
 ## Design choices made by Claude (owner: "use your best judgement")
 
-- **Bet limits:** a multiple of 10, no more than the coins you have, and small enough that a 5× win still fits in the COIN CASE (9999). Above 7999 coins the highest bet is (9999 − coins) ÷ 4; at 9960 or more you can't play ("Your COIN CASE is too full to play.").
+- **Bet limits:** a multiple of 10, from 10 up to 500 or the coins you have, whichever is lower. Winnings past 9999 coins are lost, as with the slots (owner, after the first test: the bet should always go up to 500; the first version lowered it near the coin limit).
 - The bet is taken when the cards are dealt. Once a game starts B does nothing, so it can't be abandoned to dodge a loss.
 - After a game, A plays again (new shuffle, same bet if it still fits) and B leaves.
 - Chances left are three POKé BALLS at the top right; one turns grey for each mistake.
-- Sounds: card flip `SE_CARD_FLIP`, match `SE_SUCCESS`, no match `SE_FAILURE`, bet placed `SE_SHOP`; PERFECT plays the slots jackpot tune, a 3× win the slots win tune, the bet back `SE_SHOP`, BUST `SE_FAILURE`.
+- Sounds: card flip `SE_CARD_FLIP`; after a pause of 12 frames with both cards up, a match plays the ding of Lt. Surge's gym switches (`SE_PIN`) and a wrong pair the buzzer of the Cinnabar gym quiz (`SE_BOO`) (owner, 7 December); bet placed `SE_SHOP`; PERFECT plays the slots jackpot tune, a 3× win the slots win tune, the bet back `SE_SHOP`, BUST `SE_FAILURE`.
 - Screen: green table felt, dark text bars at the top and bottom like the DEXNAV. Cards are 52×58 with a gold rim: blue backs with the POKé BALL, cream fronts with the POKéMON.
+
+## Changes after the first test (7 December)
+
+The owner tested the first version: it played as designed. Fixed afterwards:
+
+- A garbled picture flashed when the game opened: for a frame the screen showed the field's old message box still in video memory. Now everything is drawn and every colour starts black before the screen is switched on.
+- Card colours: KRABBY's and KADABRA's eye whites had turned cream, POLIWAG had lost its pink mouth and KADABRA its pink star, and VENONAT's feet were greyish. The cards now use the art's own flat colours (white kept apart from the card's cream) and are shrunk by majority colour, with outlines counted extra so they stay. VENONAT's feet now match the art (tan, 232/200/128).
+- The highest bet is always 500 (see above), and the ding and buzzer were added.
 
 ## Art
 
@@ -37,7 +45,7 @@ The owner's images were changed to fit the GBA by `dev_scripts/card_match/make_g
 
 | Owner's file | Became | Size on the GBA |
 |---|---|---|
-| BT098, BT048, BT060, BT064 (128×128) | card fronts: art shrunk to fit 44×44 on a cream card | 64×64 sprite each, own 16 colours |
+| BT098, BT048, BT060, BT064 (128×128) | card fronts: art shrunk to fit 44×44 on a cream card, keeping the art's own colours | 64×64 sprite each, own 16 colours |
 | BT000 POKé BALL (64×64) | card back (shrunk to 32×32 on a blue card) and the three chance markers (14×14, plus a grey copy) | 64×64 and 16×16 |
 | PERFECT!, WINNER!, BUST! banners | shrunk to 192×32, cut into three 64×32 pieces | own 16 colours each |
 | (drawn by the script) | felt, red cursor frame | |

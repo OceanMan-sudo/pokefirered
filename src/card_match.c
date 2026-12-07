@@ -31,11 +31,11 @@
 #define MAX_BET         500
 #define BET_STEP_SMALL  10
 #define BET_STEP_BIG    100
-#define BEST_PAYOUT     5   // must match sPayouts[0]: used to keep the COIN CASE from overflowing
 #define NO_CARD         0xFF
 #define NO_BANNER       0xFF
 #define FLIP_FRAMES     8   // frames for a card to close (and again to open)
 #define FLIP_SHRINK     30  // scale lost each frame: 256 -> 16 (0 would divide by zero)
+#define COMPARE_PAUSE   12  // frames between the second card opening and the ding or buzzer
 
 // Card positions: centres of the 64x64 sprites (the card is 52x58 inside it)
 #define CARD_X(i)       (33 + ((i) % NUM_COLUMNS) * 58)
@@ -137,7 +137,7 @@ static const u32 sFelt_Gfx[]        = INCBIN_U32("graphics/card_match/felt.4bpp"
 static const u16 sBlack = RGB_BLACK;
 
 // Multiplier of the bet for 0, 1, 2 and 3 mistakes
-static const u8 sPayouts[MAX_MISTAKES + 1] = {BEST_PAYOUT, 3, 1, 0};
+static const u8 sPayouts[MAX_MISTAKES + 1] = {5, 3, 1, 0};
 
 static const struct SpriteSheet sSpriteSheets[] = {
     {sCardBack_Gfx,    0x800, TAG_CARD_BACK},
@@ -289,7 +289,6 @@ static const u8 sText_BetBack[] = _("You got your {STR_VAR_1} coins back.");
 static const u8 sText_LostCoins[] = _("You lost {STR_VAR_1} coins…");
 static const u8 sText_PlayAgain[] = _("A: Play again   B: Quit");
 static const u8 sText_NotEnoughCoins[] = _("You need at least 10 coins to play.");
-static const u8 sText_CaseFull[] = _("Your COIN CASE is too full to play.");
 
 // White text on a dark grey bar, as on the DEXNAV
 static const u8 sColors_Bar[] = {TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY};
@@ -348,19 +347,15 @@ void PlayCardMatch(void)
     SetMainCallback2(CB2_InitCardMatch);
 }
 
-// The largest bet the player can make: a multiple of 10, no more than they
-// have, and small enough that the best payout still fits in the COIN CASE
+// The largest bet the player can make: a multiple of 10, up to 500, and no
+// more than they have (owner, 7 December: always up to 500; winnings past
+// 9999 coins are lost, as with the slots)
 static u16 CardMatch_GetMaxBet(void)
 {
-    u16 coins = GetCoins();
-    u16 max = MAX_BET;
+    u16 max = GetCoins();
 
-    if (coins < max)
-        max = coins;
-    if (coins >= MAX_COINS)
-        max = 0;
-    else if ((MAX_COINS - coins) / (BEST_PAYOUT - 1) < max)
-        max = (MAX_COINS - coins) / (BEST_PAYOUT - 1);
+    if (max > MAX_BET)
+        max = MAX_BET;
     return max - (max % BET_STEP_SMALL);
 }
 
@@ -574,10 +569,7 @@ static void CardMatch_StartBetting(u8 taskId)
         if (sCardMatch->bet > sCardMatch->maxBet)
             sCardMatch->bet = 0;
         CardMatch_PrintTopBar();
-        if (GetCoins() < MIN_BET)
-            CardMatch_PrintBottomBar(sText_NotEnoughCoins);
-        else
-            CardMatch_PrintBottomBar(sText_CaseFull);
+        CardMatch_PrintBottomBar(sText_NotEnoughCoins);
         gTasks[taskId].data[0] = STATE_CANT_PLAY;
         return;
     }
@@ -629,7 +621,7 @@ static void CardMatch_ShowResult(void)
 
 static void CB2_InitCardMatch(void)
 {
-    u8 x, y;
+    u8 x, y, taskId;
 
     SetGpuReg(REG_OFFSET_DISPCNT, 0);
     SetVBlankCallback(NULL);
@@ -669,8 +661,16 @@ static void CB2_InitCardMatch(void)
     CardMatch_CreateSprites();
     CardMatch_Deal();
 
+    // Everything is drawn before the screen is switched on, and every colour
+    // starts black, so the old field picture in VRAM is never shown
+    taskId = CreateTask(Task_CardMatch, 0);
+    CardMatch_StartBetting(taskId);
+    sCardMatch->nextState = gTasks[taskId].data[0];
+    gTasks[taskId].data[0] = STATE_FADE_IN;
+    CopyBgTilemapBufferToVram(0);
+    BlendPalettes(PALETTES_ALL, 16, RGB_BLACK);
+
     SetVBlankCallback(VBlankCB_CardMatch);
-    CreateTask(Task_CardMatch, 0);
     SetMainCallback2(CB2_RunCardMatch);
 }
 
@@ -700,12 +700,11 @@ static void Task_CardMatch(u8 taskId)
     switch (tState)
     {
     case STATE_FADE_IN:
+        // One frame after setup, so the new tiles and maps are in VRAM
         SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
         ShowBg(0);
         ShowBg(1);
-        CardMatch_StartBetting(taskId);
         BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, RGB_BLACK);
-        sCardMatch->nextState = tState;
         tState = STATE_WAIT_FADE_IN;
         break;
     case STATE_WAIT_FADE_IN:
@@ -774,9 +773,13 @@ static void Task_CardMatch(u8 taskId)
         }
         break;
     case STATE_COMPARE:
+        // A short pause with both cards up, then the ding (Lt. Surge's gym
+        // switch) or the buzzer (the Cinnabar gym quiz)
+        if (++sCardMatch->timer < COMPARE_PAUSE)
+            break;
         if (sCardMatch->cards[sCardMatch->firstPick] == sCardMatch->cards[sCardMatch->secondPick])
         {
-            PlaySE(SE_SUCCESS);
+            PlaySE(SE_PIN);
             sCardMatch->pairsFound++;
             sCardMatch->firstPick = NO_CARD;
             sCardMatch->secondPick = NO_CARD;
@@ -792,7 +795,7 @@ static void Task_CardMatch(u8 taskId)
         }
         else
         {
-            PlaySE(SE_FAILURE);
+            PlaySE(SE_BOO);
             StartSpriteAnim(&gSprites[sCardMatch->lifeSpriteIds[sCardMatch->mistakes]], 1);
             sCardMatch->mistakes++;
             CardMatch_PrintBottomBar(sText_NoMatch);
