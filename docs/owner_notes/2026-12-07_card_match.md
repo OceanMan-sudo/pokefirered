@@ -56,7 +56,16 @@ To change the art, replace a file in `source/` (same name) and run `python3 dev_
 
 ## A base for more minigames
 
-Done 7 December: the bet screen, COIN CASE limit, result banners, cards, felt and screen set-up and clean-up are now in `src/game_corner_minigame.c`, shared with [HIGHER OR LOWER](2026-12-07_higher_or_lower.md). CARD MATCH keeps only its rules, card fronts and green felt palette.
+Done 7 December: the bet screen, COIN CASE limit, result banners, cards, felt and screen set-up and clean-up are now in `src/game_corner_minigame.c`, shared with [HIGHER OR LOWER](2026-12-07_higher_or_lower.md). CARD MATCH keeps only its rules, card fronts and green felt palette. Both games were tested after the move (owner, 7 December).
+
+### Adding another minigame (checklist)
+
+1. New `src/<game>.c` and `include/<game>.h`, with HIGHER OR LOWER (`src/higher_or_lower.c`) as the pattern: a state struct that starts with `struct GameCornerMinigame`, a `Play<Game>` special calling `GameCornerMinigame_Open`, an init calling `GameCornerMinigame_InitScreen` with its window list and felt palette, then `PutWindowTilemap` for **each of its own windows** (the shared code places only the two bars; forgetting this hid HIGHER OR LOWER's menu), then its sprites and `GameCornerMinigame_StartScreen`; exit through `GameCornerMinigame_FreeScreen`.
+2. Add its `.o(.text)` and `.o(.rodata)` lines after `higher_or_lower.o` in `ld_script.ld`, and `def_special Play<Game>` at the end of `data/specials.inc`.
+3. Art: card fronts through `make_gfx.py` (like `HOL_SPECIES`), a felt palette with `make_felt(<colours>)`, into `graphics/<game>/`; check CARD MATCH's and HIGHER OR LOWER's files come out unchanged.
+4. A script in `data/maps/CeladonCity_GameCorner/scripts.inc` and text in `text.inc` (copy the HIGHER OR LOWER pair), and point the chosen machines' bg events in `map.json` at it. Slot machines still free (7 December): (6, 6), (6, 7), (6, 9), (11, 6), (11, 7), (11, 8), (11, 10), (12, 6), (12, 9), (12, 10), (17, 7), (17, 8), (17, 9).
+5. Limits on one screen: the shared sprites and a banner take about 230 of the 1024 sprite tiles and 4 of the 16 sprite palettes, so a game can have **at most 12 different 64×64 card fronts loaded at once** (each takes 64 tiles and its own palette). Sprite tags from `GCM_TAG_FACES` (0x5308) are free for each game. BG0 window tiles from `GCM_WINDOW_FREE_BLOCK` to about 0x3FF; BG palettes 2–14 are free.
+6. Update SYSTEMS.md, CHANGELOG.md, TODO.md (test steps), CREDITS.md (art) and an owner notes page.
 
 ## Not yet done
 
