@@ -19,10 +19,10 @@ script BerryCustomer {
     end
 }
 
-script EnigmaFan {
+script PinchBerryFan {
     lock
     faceplayer
-    msgbox(format("I came here hoping to find an ENIGMA BERRY, but they're all sold out!\pDo you know how hard it is to get a hold of one? It's very, very hard!"))
+    msgbox(format("They sell stat-boosting BERRIES like the GANLON BERRY and SALAC BERRY. These will help you in a pinch.\pHowever, they're tricky to grow and come at a premium price tag…"))
     release
     end
 }
@@ -41,6 +41,13 @@ CeladonBerryHouse_Mart::
     .2byte ITEM_SITRUS_BERRY
     .2byte ITEM_LUM_BERRY
     .2byte ITEM_LEPPA_BERRY
+    .2byte ITEM_LIECHI_BERRY
+    .2byte ITEM_GANLON_BERRY
+    .2byte ITEM_SALAC_BERRY
+    .2byte ITEM_PETAYA_BERRY
+    .2byte ITEM_APICOT_BERRY
+    .2byte ITEM_LANSAT_BERRY
+    .2byte ITEM_STARF_BERRY
     .2byte ITEM_NONE
     release
     end

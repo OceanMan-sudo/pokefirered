@@ -32,13 +32,13 @@ BerryCustomer::
 	end
 
 
-EnigmaFan::
+PinchBerryFan::
 # 23 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	lock
 # 24 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	faceplayer
 # 25 "data/maps/CeladonCity_BerryHouse/scripts.pory"
-	msgbox EnigmaFan_Text_0
+	msgbox PinchBerryFan_Text_0
 # 26 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	release
 	end
@@ -69,24 +69,38 @@ CeladonBerryHouse_Mart::
 # 43 "data/maps/CeladonCity_BerryHouse/scripts.pory"
     .2byte ITEM_LEPPA_BERRY
 # 44 "data/maps/CeladonCity_BerryHouse/scripts.pory"
-    .2byte ITEM_NONE
+    .2byte ITEM_LIECHI_BERRY
 # 45 "data/maps/CeladonCity_BerryHouse/scripts.pory"
-    release
+    .2byte ITEM_GANLON_BERRY
 # 46 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+    .2byte ITEM_SALAC_BERRY
+# 47 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+    .2byte ITEM_PETAYA_BERRY
+# 48 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+    .2byte ITEM_APICOT_BERRY
+# 49 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+    .2byte ITEM_LANSAT_BERRY
+# 50 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+    .2byte ITEM_STARF_BERRY
+# 51 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+    .2byte ITEM_NONE
+# 52 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+    release
+# 53 "data/maps/CeladonCity_BerryHouse/scripts.pory"
     end
 
 CeladonBerryHouse_Jumpluff::
-# 51 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 58 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	lock
-# 52 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 59 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	faceplayer
-# 53 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 60 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	playmoncry SPECIES_JUMPLUFF, CRY_MODE_NORMAL
-# 54 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 61 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	msgbox CeladonBerryHouse_Jumpluff_Text_0
-# 55 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 62 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	waitmoncry
-# 56 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 63 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	release
 	end
 
@@ -109,12 +123,13 @@ BerryCustomer_Text_0:
 	.string "have that sort of agricultural\l"
 	.string "know-how back in 1996 I guess.$"
 
-EnigmaFan_Text_0:
+PinchBerryFan_Text_0:
 # 25 "data/maps/CeladonCity_BerryHouse/scripts.pory"
-	.string "I came here hoping to find an ENIGMA\n"
-	.string "BERRY, but they're all sold out!\p"
-	.string "Do you know how hard it is to get a\n"
-	.string "hold of one? It's very, very hard!$"
+	.string "They sell stat-boosting BERRIES like\n"
+	.string "the GANLON BERRY and SALAC BERRY.\l"
+	.string "These will help you in a pinch.\p"
+	.string "However, they're tricky to grow and\n"
+	.string "come at a premium price tag…$"
 
 ErikaFan_Text_0:
 # 33 "data/maps/CeladonCity_BerryHouse/scripts.pory"
@@ -126,5 +141,5 @@ ErikaFan_Text_0:
 	.string "store.$"
 
 CeladonBerryHouse_Jumpluff_Text_0:
-# 54 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+# 61 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	.string "JUMPLUFF: Jump-luff!$"

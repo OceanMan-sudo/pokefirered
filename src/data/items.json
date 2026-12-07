@@ -2691,7 +2691,7 @@
     {
       "english": "LIECHI BERRY",
       "itemId": "ITEM_LIECHI_BERRY",
-      "price": 20,
+      "price": 2000,
       "holdEffect": "HOLD_EFFECT_ATTACK_UP",
       "holdEffectParam": 4,
       "description_english": "When held by a POKéMON, it raises\\nthe ATTACK stat in a pinch.",
@@ -2707,7 +2707,7 @@
     {
       "english": "GANLON BERRY",
       "itemId": "ITEM_GANLON_BERRY",
-      "price": 20,
+      "price": 2000,
       "holdEffect": "HOLD_EFFECT_DEFENSE_UP",
       "holdEffectParam": 4,
       "description_english": "When held by a POKéMON, it raises\\nthe DEFENSE stat in a pinch.",
@@ -2723,7 +2723,7 @@
     {
       "english": "SALAC BERRY",
       "itemId": "ITEM_SALAC_BERRY",
-      "price": 20,
+      "price": 2000,
       "holdEffect": "HOLD_EFFECT_SPEED_UP",
       "holdEffectParam": 4,
       "description_english": "When held by a POKéMON, it raises\\nthe SPEED stat in a pinch.",
@@ -2739,7 +2739,7 @@
     {
       "english": "PETAYA BERRY",
       "itemId": "ITEM_PETAYA_BERRY",
-      "price": 20,
+      "price": 2000,
       "holdEffect": "HOLD_EFFECT_SP_ATTACK_UP",
       "holdEffectParam": 4,
       "description_english": "When held by a POKéMON, it raises\\nthe SP. ATK stat in a pinch.",
@@ -2755,7 +2755,7 @@
     {
       "english": "APICOT BERRY",
       "itemId": "ITEM_APICOT_BERRY",
-      "price": 20,
+      "price": 2000,
       "holdEffect": "HOLD_EFFECT_SP_DEFENSE_UP",
       "holdEffectParam": 4,
       "description_english": "When held by a POKéMON, it raises\\nthe SP. DEF stat in a pinch.",
@@ -2771,7 +2771,7 @@
     {
       "english": "LANSAT BERRY",
       "itemId": "ITEM_LANSAT_BERRY",
-      "price": 20,
+      "price": 2000,
       "holdEffect": "HOLD_EFFECT_CRITICAL_UP",
       "holdEffectParam": 4,
       "description_english": "When held by a POKéMON, it raises\\nthe critical-hit ratio in a pinch.",
@@ -2787,7 +2787,7 @@
     {
       "english": "STARF BERRY",
       "itemId": "ITEM_STARF_BERRY",
-      "price": 20,
+      "price": 2000,
       "holdEffect": "HOLD_EFFECT_RANDOM_STAT_UP",
       "holdEffectParam": 4,
       "description_english": "When held by a POKéMON, it sharply\\nraises one stat in a pinch.",
