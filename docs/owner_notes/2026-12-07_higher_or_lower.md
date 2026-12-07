@@ -1,0 +1,65 @@
+# Celadon Game Corner: HIGHER OR LOWER (7 December 2026)
+
+The second new Game Corner minigame. It shares its bet screen, coin limits, result banners, cards, felt and play-again steps with [CARD MATCH](2026-12-07_card_match.md).
+
+## Rules (owner, 7 December)
+
+- Bet 10 to 500 coins, exactly as in CARD MATCH.
+- Two cards side by side: the left one face up with its POKéMON's base stat total (BST) under it, the right one face down.
+- Choose HIGHER or LOWER: will the face-down POKéMON's BST be higher or lower? The right card then turns over and shows its BST.
+- A right guess: cash out or carry on. Carrying on moves the revealed card to the left and deals a new face-down card on the right.
+- A wrong guess ends the game and the bet is lost. Five right guesses in a row end the game with the top payout.
+- CASH OUT is offered only after the first right guess.
+
+### The ten POKéMON
+
+BSTs are read from the game's own species data, not typed into the minigame, so a stat change carries over. On 7 December they were:
+
+| POKéMON | BST |
+|---|---|
+| WEEDLE | 195 |
+| MARILL | 250 |
+| PIKACHU | 320 |
+| GLOOM | 395 |
+| RATICATE | 423 |
+| MISDREAVUS | 465 |
+| DEWGONG | 485 |
+| SCIZOR | 500 |
+| ARCANINE | 555 |
+| DRAGONITE | 600 |
+
+### Drawing cards
+
+- Each new card is any of the ten, with equal chances, except the POKéMON on the left card and any POKéMON with the same BST as it (none today, since all ten differ). Earlier cards can come back.
+- WEEDLE and DRAGONITE can come up at any time; with one of them on the left the guess is a sure thing.
+
+### Payouts (owner, 7 December)
+
+The payout includes the bet. The owner's first table was 1× / 2× / 3× / 4× / 7×; a calculation showed a player who guesses sensibly would average about 1.70× their bet, so the owner chose a smaller table (about 1.23×, close to CARD MATCH's 1.29×):
+
+| Right guesses | Payout | Banner |
+|---|---|---|
+| Wrong guess | nothing | BUST! |
+| 1 (cash out) | 1× (the bet back) | WINNER! |
+| 2 (cash out) | 1× (the bet back) | WINNER! |
+| 3 (cash out) | 2× | WINNER! |
+| 4 (cash out) | 3× | WINNER! |
+| 5 (automatic) | 5× | PERFECT! |
+
+Winnings past 9999 coins are lost, as in CARD MATCH and the slots.
+
+## Owner's choices (7 December)
+
+- Machines: the column at x = 5, the three usable slot machines (5, 6), (5, 9) and (5, 10) ((5, 8) can't be used).
+- Code: the steps both games share (bet screen, coin limits, top and bottom bars, banners, cards, felt, the screen set-up and clean-up) move into one shared file, `src/game_corner_minigame.c`. CARD MATCH plays the same but needs a quick retest.
+- Streak: five POKé BALLS at the top right, grey at first, one lighting up for each right guess.
+- Felt: CARD MATCH's felt pattern and scrolling with a yellow palette of its own.
+
+## Design choices made by Claude
+
+- Once the bet is down B does nothing until the game ends, as in CARD MATCH; after a right guess the only way out is CASH OUT.
+- HIGHER, LOWER and CASH OUT are a small menu between the two cards (Up/Down and A), so a stray press can't make a guess.
+- Under each card a dark plate shows "BST 320"; under the face-down card it shows "BST ???".
+- A plate below shows the bet's value now ("PAYOUT") and after one more right guess ("NEXT").
+- Sounds as in CARD MATCH: card flip, then the ding (`SE_PIN`) for a right guess and the buzzer (`SE_BOO`) for a wrong one; the PERFECT, WINNER and BUST tunes are CARD MATCH's.
+- After a BUST, A plays again with the same bet and B leaves, as in CARD MATCH.
