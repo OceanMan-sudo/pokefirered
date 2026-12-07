@@ -154,3 +154,11 @@ CeladonCity_GameCorner_Text_CardMatchWantToPlay::
 CeladonCity_GameCorner_Text_CardMatchNotEnoughCoins::
     .string "You need at least 10 coins\n"
     .string "to play CARD MATCH.$"
+
+CeladonCity_GameCorner_Text_HigherOrLowerWantToPlay::
+    .string "A higher-or-lower game!\n"
+    .string "Want to play?$"
+
+CeladonCity_GameCorner_Text_HigherOrLowerNotEnoughCoins::
+    .string "You need at least 10 coins\n"
+    .string "to play HIGHER OR LOWER.$"

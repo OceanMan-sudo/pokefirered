@@ -352,7 +352,7 @@
       "y": 6,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
-      "script": "CeladonCity_GameCorner_EventScript_SlotMachine3"
+      "script": "CeladonCity_GameCorner_EventScript_HigherOrLower"
     },
     {
       "type": "sign",
@@ -368,7 +368,7 @@
       "y": 9,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
-      "script": "CeladonCity_GameCorner_EventScript_SlotMachine5"
+      "script": "CeladonCity_GameCorner_EventScript_HigherOrLower"
     },
     {
       "type": "sign",
@@ -376,7 +376,7 @@
       "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
-      "script": "CeladonCity_GameCorner_EventScript_SlotMachine6"
+      "script": "CeladonCity_GameCorner_EventScript_HigherOrLower"
     },
     {
       "type": "sign",

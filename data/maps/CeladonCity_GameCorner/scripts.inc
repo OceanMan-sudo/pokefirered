@@ -500,3 +500,36 @@ CeladonCity_GameCorner_EventScript_CardMatchNotEnoughCoins::
 	msgbox CeladonCity_GameCorner_Text_CardMatchNotEnoughCoins
 	releaseall
 	end
+
+@ HIGHER OR LOWER (7 December 2026): the slot machines at (5, 6), (5, 9) and
+@ (5, 10) play this game instead (src/higher_or_lower.c). Same checks and
+@ smiley face as CARD MATCH
+CeladonCity_GameCorner_EventScript_HigherOrLower::
+	lockall
+	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_EventScript_SlotMachineNoCoinCase
+	msgbox CeladonCity_GameCorner_Text_HigherOrLowerWantToPlay, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_EventScript_DontPlaySlotMachine
+	checkcoins VAR_TEMP_1
+	goto_if_lt VAR_TEMP_1, 10, CeladonCity_GameCorner_EventScript_HigherOrLowerNotEnoughCoins
+	goto_if_questlog EventScript_ReleaseEnd
+	setfieldeffectargument 0, OBJ_EVENT_ID_PLAYER
+.ifdef BUGFIX
+	setfieldeffectargument 1, MAP_NUM(CELADON_CITY_GAME_CORNER)
+	setfieldeffectargument 2, MAP_GROUP(CELADON_CITY_GAME_CORNER)
+.else
+	@ Map num/group were provided in the wrong order
+	setfieldeffectargument 1, MAP_GROUP(CELADON_CITY_GAME_CORNER)
+	setfieldeffectargument 2, MAP_NUM(CELADON_CITY_GAME_CORNER)
+.endif
+	dofieldeffect FLDEFF_SMILEY_FACE_ICON
+	waitfieldeffect FLDEFF_SMILEY_FACE_ICON
+	fadescreen FADE_TO_BLACK
+	special PlayHigherOrLower
+	waitstate
+	releaseall
+	end
+
+CeladonCity_GameCorner_EventScript_HigherOrLowerNotEnoughCoins::
+	msgbox CeladonCity_GameCorner_Text_HigherOrLowerNotEnoughCoins
+	releaseall
+	end

@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Makes the Game Corner card match graphics (graphics/card_match/).
+"""Makes the Game Corner minigame graphics: CARD MATCH (graphics/card_match/,
+which also holds the parts both games share) and HIGHER OR LOWER
+(graphics/higher_or_lower/: its ten card fronts and yellow felt).
 
 Sources are in dev_scripts/card_match/source/ (art supplied by the owner,
 7 December 2026; the banners were halved in size before being stored).
 Every output is a 4-bit indexed PNG with its own 16-colour palette,
 colour 0 transparent, which the build turns into .4bpp and .gbapal.
 
-    python3 dev_scripts/card_match/make_gfx.py [preview.png]
+    python3 dev_scripts/card_match/make_gfx.py [preview.png [hol_preview.png]]
 
-Card layout (must match src/card_match.c): each card is drawn in a 64x64
+Card layout (must match src/card_match.c and src/higher_or_lower.c): each card is drawn in a 64x64
 sprite, the card itself being 54x58 at (5, 3).
 """
 import os
@@ -18,6 +20,15 @@ from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "source")
 OUT = os.path.join(HERE, "..", "..", "graphics", "card_match")
+HOL_OUT = os.path.join(HERE, "..", "..", "graphics", "higher_or_lower")
+
+# HIGHER OR LOWER's ten POKéMON, in the order of sSpecies in src/higher_or_lower.c
+# (owner's icons BT013, BT183, BT025, BT044, BT020, BT200, BT087, BT212, BT059, BT149)
+HOL_SPECIES = ["weedle", "marill", "pikachu", "gloom", "raticate",
+               "misdreavus", "dewgong", "scizor", "arcanine", "dragonite"]
+
+GREEN_FELT = ((24, 104, 56), (16, 80, 40), (40, 128, 72))
+YELLOW_FELT = ((200, 152, 24), (168, 120, 16), (224, 176, 48))
 
 CARD_X, CARD_Y, CARD_W, CARD_H = 5, 3, 54, 58
 ART_BOX = 46
@@ -252,10 +263,11 @@ def make_banner(name):
     return pic
 
 
-def make_felt():
-    """16x16 (four BG tiles) of green table felt with a diamond pattern."""
+def make_felt(colours=GREEN_FELT):
+    """16x16 (four BG tiles) of table felt with a diamond pattern. The yellow
+    felt has the same tiles, so only its palette differs."""
     pic = Indexed(16, 16)
-    base, dark, light = pic.colour((24, 104, 56)), pic.colour((16, 80, 40)), pic.colour((40, 128, 72))
+    base, dark, light = (pic.colour(c) for c in colours)
     for y in range(16):
         for x in range(16):
             v = base
@@ -289,8 +301,17 @@ def main():
         imgs[name] = pic.save(os.path.join(OUT, name + ".png"))
         print(f"{name}.png  {pic.w}x{pic.h}  {len(pic.pal) - 1} colours")
 
+    os.makedirs(HOL_OUT, exist_ok=True)
+    hol = {"card_" + n: make_face(n + ".png") for n in HOL_SPECIES}
+    hol["felt_yellow"] = make_felt(YELLOW_FELT)
+    for name, pic in hol.items():
+        imgs[name] = pic.save(os.path.join(HOL_OUT, name + ".png"))
+        print(f"higher_or_lower/{name}.png  {pic.w}x{pic.h}  {len(pic.pal) - 1} colours")
+
     if len(sys.argv) > 1:
         preview(imgs, sys.argv[1])
+    if len(sys.argv) > 2:
+        preview_hol(imgs, sys.argv[2])
 
 
 def preview(imgs, path):
@@ -326,6 +347,48 @@ def preview(imgs, path):
         sprite("lives", 184 + i * 18 - 8, 0, 16, 1 if i == 2 else 0)
     for part in range(3):
         sprite("banner_perfect", 24 + part * 64, 64, 32, part)
+    scr.resize((720, 480), Image.NEAREST).save(path)
+
+
+
+def preview_hol(imgs, path):
+    """A mock-up of the HIGHER OR LOWER screen, three times size (layout must
+    match src/higher_or_lower.c: cards at x 52 and 188, y 64)."""
+    scr = Image.new("RGB", (240, 160))
+    felt = imgs["felt_yellow"].convert("RGB")
+    for y in range(0, 160, 16):
+        for x in range(0, 240, 16):
+            scr.paste(felt, (x, y))
+    d = ImageDraw.Draw(scr)
+    grey, white = (72, 72, 72), (255, 255, 255)
+
+    def plate(tx, ty, tw, th, lines, centre=True):
+        d.rectangle((tx * 8, ty * 8, (tx + tw) * 8 - 1, (ty + th) * 8 - 1), fill=grey)
+        for i, t in enumerate(lines):
+            w = d.textlength(t)
+            x = tx * 8 + ((tw * 8 - w) / 2 if centre else 10)
+            d.text((x, ty * 8 + 2 + i * 16), t, fill=white)
+
+    plate(0, 0, 30, 2, ["COINS 1130   BET 100"], centre=False)
+    plate(0, 18, 30, 2, ["Higher or lower?"], centre=False)
+    plate(3, 12, 7, 2, ["BST 320"])
+    plate(20, 12, 7, 2, ["BST ???"])
+    plate(11, 5, 8, 6, ["HIGHER", "LOWER", "CASH OUT"], centre=False)
+    d.text((90, 40 + 2 + 16), ">", fill=white)
+    plate(4, 15, 22, 2, ["PAYOUT 100   NEXT 200"])
+
+    def sprite(name, x, y, frame_h=None, frame=0):
+        src = imgs[name]
+        if frame_h:
+            src = src.crop((0, frame * frame_h, src.width, (frame + 1) * frame_h))
+        mask = Image.new("L", src.size, 0)
+        mask.putdata([0 if p == 0 else 255 for p in src.get_flattened_data()])
+        scr.paste(src.convert("RGBA"), (x, y), mask)
+
+    sprite("card_pikachu", 52 - 32, 64 - 32)
+    sprite("card_back", 188 - 32, 64 - 32)
+    for i in range(5):
+        sprite("lives", 150 + i * 18 - 8, 0, 16, 0 if i < 2 else 1)
     scr.resize((720, 480), Image.NEAREST).save(path)
 
 

@@ -56,7 +56,7 @@ To change the art, replace a file in `source/` (same name) and run `python3 dev_
 
 ## A base for more minigames
 
-The bet screen, COIN CASE limit, payout table, result banner and play-again steps are separate functions in `src/card_match.c` (`CardMatch_GetMaxBet`, `CardMatch_StartBetting`, `CardMatch_ShowResult`, `CardMatch_ShowBanner`). A second game would move them into a shared file. Each game would then supply only its own rules and graphics.
+Done 7 December: the bet screen, COIN CASE limit, result banners, cards, felt and screen set-up and clean-up are now in `src/game_corner_minigame.c`, shared with [HIGHER OR LOWER](2026-12-07_higher_or_lower.md). CARD MATCH keeps only its rules, card fronts and green felt palette.
 
 ## Not yet done
 

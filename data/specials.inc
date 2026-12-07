@@ -482,4 +482,5 @@ gSpecials::
 	def_special DebugMenu_RememberTrainer
 	def_special DebugMenu_RestoreTrainer
 	def_special PlayCardMatch
+	def_special PlayHigherOrLower
 gSpecialsEnd::

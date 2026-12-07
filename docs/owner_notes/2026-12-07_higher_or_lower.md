@@ -2,6 +2,10 @@
 
 The second new Game Corner minigame. It shares its bet screen, coin limits, result banners, cards, felt and play-again steps with [CARD MATCH](2026-12-07_card_match.md).
 
+![Mock-up of the screen](2026-12-07_higher_or_lower_preview.png)
+
+The picture is drawn by `make_gfx.py`, not taken from the game; the in-game text uses the game's own font.
+
 ## Rules (owner, 7 December)
 
 - Bet 10 to 500 coins, exactly as in CARD MATCH.
@@ -63,3 +67,14 @@ Winnings past 9999 coins are lost, as in CARD MATCH and the slots.
 - A plate below shows the bet's value now ("PAYOUT") and after one more right guess ("NEXT").
 - Sounds as in CARD MATCH: card flip, then the ding (`SE_PIN`) for a right guess and the buzzer (`SE_BOO`) for a wrong one; the PERFECT, WINNER and BUST tunes are CARD MATCH's.
 - After a BUST, A plays again with the same bet and B leaves, as in CARD MATCH.
+- Before the bet both cards are face down ("BST ???" under both), so the first card can't sway the bet; the left card turns over once the bet is placed.
+- After a right guess the answer stays up a moment, then both cards turn at once: the revealed POKéMON is now on the left and a new card is face down on the right, and the menu offers CASH OUT. Choosing HIGHER or LOWER again is carrying on.
+
+## Art
+
+The owner's ten 128×128 icons (BT013 WEEDLE, BT020 RATICATE, BT025 PIKACHU, BT044 GLOOM, BT059 ARCANINE, BT087 DEWGONG, BT149 DRAGONITE, BT183 MARILL, BT200 MISDREAVUS, BT212 SCIZOR) are stored in `dev_scripts/card_match/source/` by POKéMON name and turned into card fronts exactly as CARD MATCH's are (art shrunk to fit 46×50 on the cream card, the art's own colours). The card back, the streak POKé BALLS and the banners are CARD MATCH's own files. The yellow felt uses CARD MATCH's felt tiles with its own palette (200/152/24 with darker and lighter diamonds). To change the art: replace a file in `source/` and run `python3 dev_scripts/card_match/make_gfx.py docs/owner_notes/2026-12-07_card_match_preview.png docs/owner_notes/2026-12-07_higher_or_lower_preview.png`, then `make`.
+
+## Not yet done
+
+- Not built or tested: this chat had no GBA compiler. The C code was checked with the PC compiler and the card drawing with a small PC test (equal chances; never the same POKéMON or BST).
+- The card art's source should be confirmed for [CREDITS.md](../../CREDITS.md) before release.
