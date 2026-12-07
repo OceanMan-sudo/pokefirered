@@ -435,7 +435,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Celadon Dept. Store 5F | Magnet, Charcoal, Miracle Seed, Mystic Water, Focus Band, Smoke Ball (vitamins removed here) |
 | Celadon Vitamin House | HP Up, Protein, Iron, Carbos, Calcium, Zinc and PP Up (4800 each, originally 9800), PP Max (9900, originally 9800) |
 | Celadon Vitamin House, second seller (11, 6) | Pomeg, Kelpsy, Qualot, Hondew, Grepa, Tamato Berries (300 each; from the start) |
-| Celadon Poké Ball shop | Poké, Great, Ultra, Quick (1000, 6 December), Luxury, Nest, Net, Dive, Timer and Repeat Balls |
+| Celadon Poké Ball shop | Poké, Great, Ultra, Quick (1000, 6 December), Nest, Net, Dive, Timer, Repeat and Luxury (3000, last; 6 December) Balls |
 | Pewter Berry House | Cheri, Chesto, Pecha, Rawst, Aspear, Leppa, Oran, Persim Berries |
 | Vermilion Berry House | Figy, Wiki, Mago, Aguav, Iapapa, Oran Berries |
 | Celadon Berry House | Sitrus, Lum, Leppa Berries; Liechi, Ganlon, Salac, Petaya, Apicot, Lansat, Starf Berries (2000 each, 6 December) |

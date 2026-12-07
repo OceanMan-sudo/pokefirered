@@ -416,7 +416,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
-- [ ] Celadon Poké Ball shop (6 December). The clerk lists QUICK BALL (1000) after ULTRA BALL. The new COOLTRAINER♀ at (9, 6) talks about the DEPT. STORE; read every line in the shop for text running off the box; CLEFAIRY cries and says "CLEFAIRY: Clef-fairy!".
+- [ ] Celadon Poké Ball shop (6 December). The clerk lists QUICK BALL (1000) after ULTRA BALL and LUXURY BALL (3000) last. The new COOLTRAINER♀ at (9, 6) talks about the DEPT. STORE; read every line in the shop for text running off the box; CLEFAIRY cries and says "CLEFAIRY: Clef-fairy!".
 - [ ] Celadon Restaurant BEAUTY (6 December). Talk to her at (9, 6): the bent spoon lines, then the TWISTEDSPOON; talking again: "Waiter! Where's my silverware? What's taking so long?". With a full Bag she keeps it and offers again next time.
 - [ ] Celadon Hotel ROCKER (6 December). Talk to him at (12, 3): his hotel line, then a PP MAX, then "Nothing beats a good night's sleep!"; talking again gives only that last line. With a full Bag he keeps it and offers again next time.
 - [ ] Celadon Berry House (6 December). The shop lady sells SITRUS, LUM, LEPPA, then LIECHI, GANLON, SALAC, PETAYA, APICOT, LANSAT and STARF BERRY (the last seven 2000 each). The SWIMMER♀ at (11, 4) talks about GANLON and SALAC BERRIES and their premium price tag. Optional: give one a SALAC BERRY and let it drop below 1/4 HP in battle: its SPEED rises.

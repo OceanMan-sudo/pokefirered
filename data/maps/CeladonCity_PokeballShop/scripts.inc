@@ -87,17 +87,17 @@ PokeballShop::
 # 54 "data/maps/CeladonCity_PokeballShop/scripts.pory"
     .2byte ITEM_QUICK_BALL
 # 55 "data/maps/CeladonCity_PokeballShop/scripts.pory"
-    .2byte ITEM_LUXURY_BALL
-# 56 "data/maps/CeladonCity_PokeballShop/scripts.pory"
     .2byte ITEM_NEST_BALL
-# 57 "data/maps/CeladonCity_PokeballShop/scripts.pory"
+# 56 "data/maps/CeladonCity_PokeballShop/scripts.pory"
     .2byte ITEM_NET_BALL
-# 58 "data/maps/CeladonCity_PokeballShop/scripts.pory"
+# 57 "data/maps/CeladonCity_PokeballShop/scripts.pory"
     .2byte ITEM_DIVE_BALL
-# 59 "data/maps/CeladonCity_PokeballShop/scripts.pory"
+# 58 "data/maps/CeladonCity_PokeballShop/scripts.pory"
     .2byte ITEM_TIMER_BALL
-# 60 "data/maps/CeladonCity_PokeballShop/scripts.pory"
+# 59 "data/maps/CeladonCity_PokeballShop/scripts.pory"
     .2byte ITEM_REPEAT_BALL
+# 60 "data/maps/CeladonCity_PokeballShop/scripts.pory"
+    .2byte ITEM_LUXURY_BALL
 # 61 "data/maps/CeladonCity_PokeballShop/scripts.pory"
     .2byte ITEM_NONE
 # 62 "data/maps/CeladonCity_PokeballShop/scripts.pory"
