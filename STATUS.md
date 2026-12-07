@@ -26,6 +26,8 @@
 
 ## Suggested and not yet answered
 
+- Game Corner minigames: maroon-and-gold framed text boxes like the owner's "Pixel Casino" picture (7 December). Moderate job, done once in the shared code; offered a GBA-size mock-up first. Open: both games or HIGHER OR LOWER only, and whether the bars grow taller.
+
 
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
