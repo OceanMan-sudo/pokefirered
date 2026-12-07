@@ -230,6 +230,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | ASSAULT VEST icon: the owner's own image, shrunk from 160x160 to 24x24 (15 colours). FOCUS SASH still uses Focus Band's icon | Tested |
 | FOCUS SASH icon: cell 386 of the owner's Gen IV sheet, so all 10 new held items now have real icons | Tested |
 | EV-lowering berries: POMEG (HP), KELPSY (ATTACK), QUALOT (DEFENSE), HONDEW (SP. ATK), GREPA (SP. DEF), TAMATO (SPEED) now lower that EV by 10 (not below 0) and raise friendship (+10/+5/+2), used from the BERRY POUCH like ORAN; message says the stat was lowered. Not sold anywhere yet (to be placed at Celadon) | Not yet tested |
+| Celadon Vitamin House (6 December): the second seller (BLACKBELT at 11, 6) now sells the six EV-lowering berries at 300 each instead of MOOMOO MILK, LAVA COOKIE and BERRY JUICE; the six vitamins cost 4800 (originally 9800) everywhere | Not yet tested |
 | EV-lowering berry descriptions shortened to two lines and no longer mention EVs: "Makes a POKéMON friendlier but / lowers its DEFENSE." | Not yet tested |
 | Shops: one free PREMIER BALL for every 10 balls of any kind bought at once (20 gives 2). Uses the original game's unused Japanese line `gText_ThrowInPremierBall`, now in English | Not yet tested |
 | QUICK BALL (item 62): 5x catch rate on the first turn, normal after; 1000. Stored as ball number 13 in the caught Pokémon's data (`POKEBALL_STORED_QUICK`). Placeholder Bag icon and battle sprite (both Poké Ball's) until the owner finds real ones. Not sold anywhere yet | Tested |

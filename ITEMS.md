@@ -8,7 +8,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 
 | Item | Where |
 |---|---|
-| BERRY JUICE | Celadon City Vitamin House (shop) |
+| BERRY JUICE | **nowhere yet** |
 | LIFE ORB | **nowhere yet** |
 | CHOICE SPECS | **nowhere yet** |
 | CHOICE SCARF | **nowhere yet** |

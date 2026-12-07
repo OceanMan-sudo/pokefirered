@@ -421,7 +421,7 @@ Where they are given out is decided area by area in the Kanto pass.
 
 ### Other item changes (1 December 2026)
 
-- **EV-lowering berries** (POMEG, KELPSY, QUALOT, HONDEW, GREPA, TAMATO): lower one EV by 10 and raise friendship. To be sold at Celadon.
+- **EV-lowering berries** (POMEG, KELPSY, QUALOT, HONDEW, GREPA, TAMATO): lower one EV by 10 and raise friendship. Sold at the Celadon Vitamin House for 300 each (6 December).
 - **QUICK BALL**: 5x catch rate on the first turn of a battle, normal afterwards. 1000. Icon and throw sprite from the owner's sheets.
 - **Free PREMIER BALL**: one for every 10 balls of any kind bought in one go.
 - Where held items and TMs can be found: [ITEMS.md](ITEMS.md).
@@ -433,8 +433,8 @@ Apart from the new held items above, no items were created. These sources were a
 | Celadon Dept. Store 4F | Original stock plus Sun Stone and Moon Stone |
 | Celadon Dept. Store 4F, "evolution seller" | Metal Coat, King's Rock, Dragon Scale, Up-Grade, Deep Sea Tooth, Deep Sea Scale |
 | Celadon Dept. Store 5F | Magnet, Charcoal, Miracle Seed, Mystic Water, Focus Band, Smoke Ball (vitamins removed here) |
-| Celadon Vitamin House | HP Up, Protein, Iron, Carbos, Calcium, Zinc, PP Up, PP Max |
-| Celadon Vitamin House, second seller | MooMoo Milk, Lava Cookie, Berry Juice |
+| Celadon Vitamin House | HP Up, Protein, Iron, Carbos, Calcium, Zinc (4800 each, originally 9800), PP Up, PP Max |
+| Celadon Vitamin House, second seller (11, 6) | Pomeg, Kelpsy, Qualot, Hondew, Grepa, Tamato Berries (300 each; from the start) |
 | Celadon Poké Ball shop | Poké, Great, Ultra, Luxury, Nest, Net, Dive, Timer and Repeat Balls |
 | Pewter Berry House | Cheri, Chesto, Pecha, Rawst, Aspear, Leppa, Oran, Persim Berries |
 | Vermilion Berry House | Figy, Wiki, Mago, Aguav, Iapapa, Oran Berries |
