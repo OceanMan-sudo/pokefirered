@@ -476,6 +476,12 @@ static void CB2_InitHigherOrLower(void)
     u8 taskId;
 
     GameCornerMinigame_InitScreen(sWindowTemplates, sFeltYellow_Pal);
+    // The shared set-up places only the two text bars on the screen; without
+    // these the plates and the menu are drawn but never shown
+    PutWindowTilemap(WIN_BST_LEFT);
+    PutWindowTilemap(WIN_BST_RIGHT);
+    PutWindowTilemap(WIN_MENU);
+    PutWindowTilemap(WIN_PAYOUT);
     HigherOrLower_CreateSprites();
     HigherOrLower_Deal();
 

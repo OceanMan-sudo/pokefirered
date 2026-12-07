@@ -74,6 +74,10 @@ Winnings past 9999 coins are lost, as in CARD MATCH and the slots.
 
 The owner's ten 128×128 icons (BT013 WEEDLE, BT020 RATICATE, BT025 PIKACHU, BT044 GLOOM, BT059 ARCANINE, BT087 DEWGONG, BT149 DRAGONITE, BT183 MARILL, BT200 MISDREAVUS, BT212 SCIZOR) are stored in `dev_scripts/card_match/source/` by POKéMON name and turned into card fronts exactly as CARD MATCH's are (art shrunk to fit 46×50 on the cream card, the art's own colours). The card back, the streak POKé BALLS and the banners are CARD MATCH's own files. The yellow felt uses CARD MATCH's felt tiles with its own palette (200/152/24 with darker and lighter diamonds). To change the art: replace a file in `source/` and run `python3 dev_scripts/card_match/make_gfx.py docs/owner_notes/2026-12-07_card_match_preview.png docs/owner_notes/2026-12-07_higher_or_lower_preview.png`, then `make`.
 
+## Changes after the first test (7 December)
+
+- The owner's first test showed the cards, felt, bet and POKé BALLS but not the HIGHER/LOWER/CASH OUT menu, the BST plates or the PAYOUT plate, so there was no way to choose. Their text was drawn, but their windows were never placed on the screen (`PutWindowTilemap`): the shared set-up places only the two text bars. HIGHER OR LOWER now places its four windows itself.
+
 ## Not yet done
 
 - Not built or tested: this chat had no GBA compiler. The C code was checked with the PC compiler and the card drawing with a small PC test (equal chances; never the same POKéMON or BST).
