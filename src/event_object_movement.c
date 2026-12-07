@@ -8122,7 +8122,16 @@ static void ObjectEventUpdateMetatileBehaviors(struct ObjectEvent *objEvent)
 static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *flags)
 {
     u32 reflectionFlags[2] = { GROUND_EFFECT_FLAG_REFLECTION, GROUND_EFFECT_FLAG_ICE_REFLECTION };
-    u8 type = ObjectEventCheckForReflectiveSurface(objEvent);
+    u8 type;
+
+    // Sprites with no reflection: EXEGGCUTE's showed glitched in the Celadon City pond (6 December)
+    if (objEvent->graphicsId == OBJ_EVENT_GFX_EXEGGCUTE)
+    {
+        objEvent->hasReflection = 0;
+        return;
+    }
+
+    type = ObjectEventCheckForReflectiveSurface(objEvent);
 
     if (type)
     {
