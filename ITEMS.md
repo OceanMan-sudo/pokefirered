@@ -54,7 +54,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | POISON BARB | **nowhere yet** |
 | NEVERMELTICE | Four Island Icefall Cave B1F (item ball) |
 | SPELL TAG | **nowhere yet** |
-| TWISTEDSPOON | **nowhere yet** |
+| TWISTEDSPOON | Celadon City Restaurant (given or found (script)) |
 | CHARCOAL | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | DRAGON FANG | **nowhere yet** |
 | SILK SCARF | Five Island Lost Cave Room 10 (item ball); Route 8 Farmhouse (item ball) |

@@ -35,3 +35,13 @@ CeladonCity_Restaurant_Text_ThoughtIdWinItBack::
     .string "I always thought I was going to\n"
     .string "win it back…$"
 
+CeladonCity_Restaurant_Text_BentSpoon::
+    .string "Oh, darn! This spoon is all bent out\n"
+    .string "of shape.\p"
+    .string "Say, are you the waiter? Could you\n"
+    .string "bring me some new silverware?\p"
+    .string "Here, take this one.$"
+
+CeladonCity_Restaurant_Text_WheresMySilverware::
+    .string "Waiter! Where's my silverware? What's\n"
+    .string "taking so long?$"

@@ -38,3 +38,20 @@ CeladonCity_Restaurant_EventScript_WorkerM::
 CeladonCity_Restaurant_EventScript_FatMan::
 	msgbox CeladonCity_Restaurant_Text_ManLostItAllAtSlots, MSGBOX_NPC
 	end
+
+@ BEAUTY (9, 6) gives the TWISTEDSPOON once (owner, 6 December)
+CeladonCity_Restaurant_EventScript_Beauty::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_RESTAURANT_TWISTEDSPOON, CeladonCity_Restaurant_EventScript_BeautyAfter
+	msgbox CeladonCity_Restaurant_Text_BentSpoon
+	giveitem ITEM_TWISTED_SPOON
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_RESTAURANT_TWISTEDSPOON
+	release
+	end
+
+CeladonCity_Restaurant_EventScript_BeautyAfter::
+	msgbox CeladonCity_Restaurant_Text_WheresMySilverware
+	release
+	end

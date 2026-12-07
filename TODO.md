@@ -416,6 +416,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Celadon Restaurant BEAUTY (6 December). Talk to her at (9, 6): the bent spoon lines, then the TWISTEDSPOON; talking again: "Waiter! Where's my silverware? What's taking so long?". With a full Bag she keeps it and offers again next time.
 - [ ] Celadon Hotel ROCKER (6 December). Talk to him at (12, 3): his hotel line, then a PP MAX, then "Nothing beats a good night's sleep!"; talking again gives only that last line. With a full Bag he keeps it and offers again next time.
 - [ ] Celadon Berry House (6 December). The shop lady sells SITRUS, LUM, LEPPA, then LIECHI, GANLON, SALAC, PETAYA, APICOT, LANSAT and STARF BERRY (the last seven 2000 each). The SWIMMER♀ at (11, 4) talks about GANLON and SALAC BERRIES and their premium price tag. Optional: give one a SALAC BERRY and let it drop below 1/4 HP in battle: its SPEED rises.
 - [x] Celadon Vitamin House (6 December; **tested 6 December**). The BLACKBELT at (11, 6) sells POMEG, KELPSY, QUALOT, HONDEW, GREPA and TAMATO BERRY at 300 each (nothing else); the vitamin seller's HP UP to ZINC and PP UP cost 4800, PP MAX 9900. New people: HIKER (3, 7) on BERRIES making POKéMON weaker, YOUNGSTER (1, 6) on HONDEW BERRIES for a MACHOKE, MACHOKE (2, 6) cries and says "MACHOKE: Machoke!"; PIDGEOT now says "PIDGEOT: Pidgeo-o!". Read every line in the house for text running off the box. Outside, the sign right of the door (24, 34) reads CELADON NUTRITION / Your one-stop shop for all your POKéMON's nutritional needs! Buy one berry and use it from the BERRY POUCH on a POKéMON with EVs in that stat: it says the stat was lowered and the IV/EV view shows 10 fewer (with 0 EVs it won't have any effect). Any team works; a few wild battles first give some EVs.
@@ -735,5 +736,5 @@ Kept as you first wrote it. The decisions above replace it where they differ.
 Candidates for rewards during the Kanto pass (gifts, item balls, route rewards, shops). **Owner (30 November): the Trainer Tower prizes and the wild-held items below are good prizes to hand out.**
 - **Not obtainable at all:** Berry Juice (its only shop now sells the EV berries, 6 December); Black Belt; Light Ball; Premier Ball; the flutes.
 - **Only as random post-game Trainer Tower prizes:** Scope Lens, White Herb, Mental Herb, Bright Powder (Choice Band also comes from the Cinnabar Battle House).
-- **Only on wild Pokémon (5% or 50% held items):** Lucky Egg (Chansey), Soft Sand, Hard Stone, Sharp Beak, Poison Barb, Spell Tag, Twisted Spoon, Dragon Fang, Silver Powder, Thick Club, Metal Powder, Stick.
+- **Only on wild Pokémon (5% or 50% held items):** Lucky Egg (Chansey), Soft Sand, Hard Stone, Sharp Beak, Poison Barb, Spell Tag, Dragon Fang, Silver Powder, Thick Club, Metal Powder, Stick.
 

@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (6 December 2026): `FLAG_0x0D3` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (6 December 2026): `FLAG_0x0D4` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -37,6 +37,7 @@ Free and checked (6 December 2026): `FLAG_0x0D3` and up (check before using them
 | 0x0C9 | `FLAG_HIDE_ROCK_TUNNEL_1F_TM23` (was `FLAG_0x0C9`) | Rock Tunnel 1F TM23 item ball at (1, 28) |
 | 0x0CA | `FLAG_CUT_TREE_ROUTE9` (was `FLAG_0x0CA`) | Route 9 Cut tree at (2, 8) stays cut once cut (Cerulean's clone of it too) |
 | 0x0CB | `FLAG_ROUTE8_MILTANK_CURED` (was `FLAG_0x0CB`) | Route 8 MOO MOO MEADOWS: the NURSE was given a SITRUS BERRY; the sick MILTANK is cured, the BEAUTY sells MOOMOO MILK |
+| 0x0D3 | `FLAG_GOT_RESTAURANT_TWISTEDSPOON` (was `FLAG_0x0D3`) | Celadon Restaurant BEAUTY at (9, 6) gave the TWISTEDSPOON |
 | 0x0D2 | `FLAG_GOT_HOTEL_PP_MAX` (was `FLAG_0x0D2`) | Celadon Hotel ROCKER at (12, 3) gave the PP MAX |
 | 0x0CC | `FLAG_GOT_FARMHOUSE_TM42` (was `FLAG_0x0CC`) | Route 8 farmhouse old man gave TM42 FACADE |
 | 0x0CD | `FLAG_TRADED_TAUROS_CARD` (was `FLAG_0x0CD`) | Route 8 farmhouse boy traded his GYARADOS CARD for the TAUROS CARD |
