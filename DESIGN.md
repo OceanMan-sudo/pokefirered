@@ -433,7 +433,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Celadon Dept. Store 4F | Original stock plus Sun Stone and Moon Stone |
 | Celadon Dept. Store 4F, "evolution seller" | Metal Coat, King's Rock, Dragon Scale, Up-Grade, Deep Sea Tooth, Deep Sea Scale |
 | Celadon Dept. Store 5F | Magnet, Charcoal, Miracle Seed, Mystic Water, Focus Band, Smoke Ball (vitamins removed here) |
-| Celadon Vitamin House | HP Up, Protein, Iron, Carbos, Calcium, Zinc (4800 each, originally 9800), PP Up, PP Max |
+| Celadon Vitamin House | HP Up, Protein, Iron, Carbos, Calcium, Zinc and PP Up (4800 each, originally 9800), PP Max (9900, originally 9800) |
 | Celadon Vitamin House, second seller (11, 6) | Pomeg, Kelpsy, Qualot, Hondew, Grepa, Tamato Berries (300 each; from the start) |
 | Celadon Poké Ball shop | Poké, Great, Ultra, Luxury, Nest, Net, Dive, Timer and Repeat Balls |
 | Pewter Berry House | Cheri, Chesto, Pecha, Rawst, Aspear, Leppa, Oran, Persim Berries |

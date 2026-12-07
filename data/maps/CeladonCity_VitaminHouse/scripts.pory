@@ -3,7 +3,7 @@ mapscripts CeladonCity_VitaminHouse_MapScripts{}
 script VitaminHouseMan {
     lock
     faceplayer
-    msgbox(format("This place is your one-stop shop for anything related to POKéMON nutrition and Effort Values. It's very convenient!"))
+    msgbox(format("This place is your one-stop shop for anything related to POKéMON nutrition and EFFORT VALUES. It's very convenient!"))
     release
     end
 }
@@ -11,7 +11,7 @@ script VitaminHouseMan {
 script EffortValuesTrainer {
     lock
     faceplayer
-    msgbox(format("The Effort Values of a POKéMON determine how high their stats will be. For instance, a POKéMON that has maxed out it's Attack EVs will have a much more powerful physical attack when compared to a POKéMON that focused on another stat. Taking the time to think about how you'd like to invest in your POKéMON's Effort Values will help your team outshine others."))
+    msgbox(format("The EFFORT VALUES of a POKéMON help determine how high its stats will be. For instance, a POKéMON that has maxed out its ATTACK EVs will have a much more powerful physical attack when compared to a POKéMON that focused on another stat. Taking the time to think about how you'd like to invest in your POKéMON's EFFORT VALUES will help your team outshine others."))
     release
     end
 }
@@ -19,7 +19,7 @@ script EffortValuesTrainer {
 script EffortValuesTrainer2 {
     lock
     faceplayer
-    msgbox(format("Training isn’t just about leveling up. How you battle shapes your POKéMON's true potential! Defeating certain POKéMON makes your own grow stronger in different ways. A well-trained team isn’t just strong, it’s specialized."))
+    msgbox(format("Training isn't just about leveling up. How you battle shapes your POKéMON's true potential! Defeating certain POKéMON makes your own grow stronger in different ways. A well-trained team isn't just strong. It's specialized."))
     release
     end
 }
@@ -27,7 +27,7 @@ script EffortValuesTrainer2 {
 script CasualPlayer {
     lock
     faceplayer
-    msgbox(format("I don't pay attention to things like Effort Values and Individual Values. I just like to train my POKéMON in a way that's fun for both of us!"))
+    msgbox(format("I don't pay attention to things like EFFORT VALUES and INDIVIDUAL VALUES. I just like to train my POKéMON in a way that's fun for both of us!"))
     release
     end
 }
@@ -35,7 +35,7 @@ script CasualPlayer {
 script SeriousPlayer {
     lock
     faceplayer
-    msgbox(format("I make sure all of my POKéMON are raised right by using VITAMINS. My friend on the other hand takes a much more casual approach."))
+    msgbox(format("I make sure all of my POKéMON are raised right by using VITAMINS. My friend on the other hand, takes a much more casual approach."))
     release
     end
 }
@@ -44,9 +44,10 @@ script Pidgeot {
     lock
     faceplayer
     playmoncry(SPECIES_PIDGEOT, CRY_MODE_NORMAL)
-    msgbox(format("PIDG-PIDGO!"))
-	delay(40)
+    msgbox(format("PIDGEOT: Pidgeo-o!"))
+    waitmoncry
     release
+    end
 }
 
 script MachoBrace {
@@ -64,7 +65,7 @@ script MachoBrace {
     else {
     lock
     faceplayer
-    msgbox(format("I've heard they're trying to import this special type of POWER ITEM from other regions so they can sell it here in this shop. It sounds like its taking a lot of effort to import those items at the moment..."))
+    msgbox(format("I've heard they're trying to import this special type of POWER ITEM from other regions so they can sell it here in this shop. It sounds like it's taking a lot of effort to import those items at the moment..."))
    release
    end
     }
@@ -73,7 +74,7 @@ script MachoBrace {
 script BerryEnjoyer {
     lock
     faceplayer
-    msgbox(format("I don't know much about Effort Values. All I know is that feeding my POKéMON the drinks they sell here makes them happier and that's enough for me!"))
+    msgbox(format("I don't know much about EFFORT VALUES. All I know is that feeding my POKéMON the BERRIES they sell here makes them happier, and that's enough for me!"))
     release
     end
 }
@@ -81,7 +82,7 @@ script BerryEnjoyer {
 script VitaminSuperNerd {
     lock
     faceplayer
-    msgbox(format("Effort Values are really important, but if you're not playing competitively or running a Nuzlocke then I wouldn't worry about it too much."))
+    msgbox(format("EFFORT VALUES are really important, but if you're not playing competitively or running a Nuzlocke, then I wouldn't worry about it too much."))
     release
     end
 }
@@ -89,7 +90,7 @@ script VitaminSuperNerd {
 script VitaminFella {
     lock
     faceplayer
-    msgbox(format("There's no limit to the amount of VITAMINS you can give your POKéMON. If you wanted to max out their HP stat using only VITAMINS, you're free to do so, though I feel like that takes the fun out it."))
+    msgbox(format("VITAMINS work all the way up to a stat's limit. If you wanted to max out your POKéMON's HP using only VITAMINS, you're free to do so, though I feel like that takes the fun out of it."))
     release
     end
 }
@@ -112,6 +113,32 @@ script CeladonVitaminSeller {
     waitmessage
     pokemart(CeladonVitaminStore)
     msgbox(format("Come back anytime!")) 
+    release
+    end
+}
+
+script VitaminHouse_Hiker {
+    lock
+    faceplayer
+    msgbox(format("The BERRIES they sell here make your POKéMON friendlier. They also make them weaker…"))
+    release
+    end
+}
+
+script VitaminHouse_Youngster {
+    lock
+    faceplayer
+    msgbox(format("You can use the BERRIES here to correct any unwanted EFFORT VALUE gains. For instance, if your MACHOKE accidentally picked up SP. ATK EVs, you can use HONDEW BERRIES to lower them. As an added bonus, your POKéMON will love the taste!"))
+    release
+    end
+}
+
+script VitaminHouse_Machoke {
+    lock
+    faceplayer
+    playmoncry(SPECIES_MACHOKE, CRY_MODE_NORMAL)
+    msgbox(format("MACHOKE: Machoke!"))
+    waitmoncry
     release
     end
 }
