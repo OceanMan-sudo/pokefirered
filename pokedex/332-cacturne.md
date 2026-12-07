@@ -95,7 +95,7 @@ Not found in the wild in FireRed. Evolve Cacnea.
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 | Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
-| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
 
 ## Egg moves
 

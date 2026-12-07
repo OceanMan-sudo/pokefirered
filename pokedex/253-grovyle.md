@@ -89,7 +89,7 @@ Not found in the wild in FireRed. Evolve Treecko.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City |
-| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
 
 ## Egg moves
 

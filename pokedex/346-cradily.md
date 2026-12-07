@@ -80,7 +80,7 @@ Not found in the wild in FireRed. Evolve Lileep.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
 | Substitute | Normal | Status | — | — | Fuchsia City |
-| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
 
 ## Egg moves
 

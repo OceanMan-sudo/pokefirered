@@ -1,6 +1,6 @@
 # MOVE_TUTOR_LOCATIONS.md — move tutors now and in the original game
 
-Documentation only. Built from the game files on 5 December 2026, updated 6 December (Celadon Body Slam; light check: tutor constants in `include/constants/party_menu.h`, tutor scripts in `data/scripts/move_tutors.inc` and the maps that use them). Rows follow the tutor numbers; the vanilla columns are FireRed's original tutors.
+Documentation only. Built from the game files on 5 December 2026, updated 6 December (Celadon Body Slam, Celadon Seed Bomb; light check: tutor constants in `include/constants/party_menu.h`, tutor scripts in `data/scripts/move_tutors.inc` and the maps that use them). Rows follow the tutor numbers; the vanilla columns are FireRed's original tutors.
 
 | Current Tutor Move | Current Location | Vanilla Tutor Move | Vanilla Location |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Seismic Toss | Pewter Museum 1F | Seismic Toss | Pewter Museum 1F |
 | Mimic | Saffron City, Copycat's house 2F | Mimic | Saffron City, Copycat's house 2F |
 | Metronome | Cinnabar Lab | Metronome | Cinnabar Lab |
-| Soft-Boiled | Celadon City | Soft-Boiled | Celadon City |
+| Soft-Boiled | Not implemented (removed as a tutor move; the Celadon tutor teaches Seed Bomb since 6 December) | Soft-Boiled | Celadon City |
 | Dream Eater | Not implemented | Dream Eater | Viridian City |
 | Thunder Wave | Silph Co. 2F | Thunder Wave | Silph Co. 2F |
 | Explosion | Mt. Ember | Explosion | Mt. Ember |
@@ -25,7 +25,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Icy Wind | Route 25 (beat every trainer) | — | — |
 | Focus Blast | Saffron Fighting Dojo (beat everyone) | — | — |
 | Shadow Claw | Not implemented (Route 8 tutor removed 6 December; to be placed elsewhere) | — | — |
-| Seed Bomb | Route 13 (beat every trainer) | — | — |
+| Seed Bomb | Celadon City, old man behind the pond (was the Route 13 reward until 6 December; that NPC needs a new prize) | — | — |
 | Wild Charge | Route 8, OFFICER JENNY (beat her five POLICEMEN) | — | — |
 | Frenzy Plant | Two Island, Cape Brink | Frenzy Plant | Two Island, Cape Brink |
 | Blast Burn | Two Island, Cape Brink | Blast Burn | Two Island, Cape Brink |

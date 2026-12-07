@@ -84,7 +84,7 @@
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
 | Substitute | Normal | Status | — | — | Fuchsia City |
-| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
 
 ## Egg moves
 

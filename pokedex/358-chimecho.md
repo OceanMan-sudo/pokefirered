@@ -25,9 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Celadon City | Grass | 19 | 5% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

@@ -27,7 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Grass | 21–22 | 20% |
 | Safari Zone Center | Grass | 24–25 | 20% |
 | Safari Zone East | Grass | 23–25 | 20% |
 | Safari Zone North | Grass | 25–27 | 20% |
@@ -83,7 +82,7 @@
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
 | Substitute | Normal | Status | — | — | Fuchsia City |
-| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
 
 ## Egg moves
 

@@ -350,10 +350,8 @@ script VermillionCity_FossilNerd {
 }
 
 script VermillionCity_BerryHouseSign {
-lock
-msgbox(format("VERMILION CITY BERRY HOUSE"))
-release
-end
+    msgbox("VERMILION CITY BERRY HOUSE", MSGBOX_SIGN)
+    end
 }
 
 script VermillionCity_MachopOwner {

@@ -355,6 +355,9 @@ $(OBJEVENTGFXDIR)/pokemon/miltank.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/pokemon/tauros.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 
+$(OBJEVENTGFXDIR)/pokemon/exeggcute.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
 $(OBJEVENTGFXDIR)/pokemon/clefairy.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2
 

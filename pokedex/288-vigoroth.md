@@ -105,7 +105,7 @@
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
 | Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
-| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
 
 ## Egg moves
 

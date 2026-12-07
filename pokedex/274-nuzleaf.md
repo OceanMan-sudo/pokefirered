@@ -83,7 +83,7 @@ Not found in the wild in FireRed. Evolve Seedot.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
 | Substitute | Normal | Status | — | — | Fuchsia City |
-| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
 
 ## Egg moves
 

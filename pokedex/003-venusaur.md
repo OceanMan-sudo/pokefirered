@@ -87,7 +87,7 @@ Not found in the wild in FireRed. Evolve Ivysaur.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Substitute | Normal | Status | — | — | Fuchsia City |
-| Seed Bomb | Grass | Physical | 80 | 100 | Route 13 (beat every trainer) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
 | Frenzy Plant | Grass | Special | 150 | 90 | Two Island, Cape Brink |
 
 ## Egg moves

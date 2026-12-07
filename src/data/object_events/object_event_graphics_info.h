@@ -3270,3 +3270,24 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Tauros = {
     .images = sPicTable_Tauros,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// EXEGGCUTE (Celadon City, beside the SEED BOMB tutor): cut from the Kanto overworld sheet by Dragoon (TSR) at cell (844, 774)
+// with its own palette in PALSLOT_NPC_SPECIAL (only one own-palette special sprite per map)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Exeggcute = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_EXEGGCUTE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Exeggcute,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

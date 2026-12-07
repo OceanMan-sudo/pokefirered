@@ -57,257 +57,376 @@ CeladonCity_EventScript_OldMan2::
 # 29 "data/maps/CeladonCity/scripts.pory"
 
 # 30 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_SoftboiledTutor::
-# 31 "data/maps/CeladonCity/scripts.pory"
-	goto EventScript_SoftboiledTutor
-# 32 "data/maps/CeladonCity/scripts.pory"
-	end
-# 33 "data/maps/CeladonCity/scripts.pory"
-
-# 34 "data/maps/CeladonCity/scripts.pory"
 CeladonCity_EventScript_FatMan::
-# 35 "data/maps/CeladonCity/scripts.pory"
+# 31 "data/maps/CeladonCity/scripts.pory"
 	lock
-# 36 "data/maps/CeladonCity/scripts.pory"
+# 32 "data/maps/CeladonCity/scripts.pory"
 	faceplayer
-# 37 "data/maps/CeladonCity/scripts.pory"
+# 33 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_Text_MyTrustedPalPoliwrath
-# 38 "data/maps/CeladonCity/scripts.pory"
+# 34 "data/maps/CeladonCity/scripts.pory"
 	closemessage
-# 39 "data/maps/CeladonCity/scripts.pory"
+# 35 "data/maps/CeladonCity/scripts.pory"
 	applymovement LOCALID_FAT_MAN, Common_Movement_FaceOriginalDirection
-# 40 "data/maps/CeladonCity/scripts.pory"
+# 36 "data/maps/CeladonCity/scripts.pory"
 	waitmovement 0
-# 41 "data/maps/CeladonCity/scripts.pory"
+# 37 "data/maps/CeladonCity/scripts.pory"
 	release
-# 42 "data/maps/CeladonCity/scripts.pory"
+# 38 "data/maps/CeladonCity/scripts.pory"
 	end
-# 43 "data/maps/CeladonCity/scripts.pory"
+# 39 "data/maps/CeladonCity/scripts.pory"
 
-# 44 "data/maps/CeladonCity/scripts.pory"
+# 40 "data/maps/CeladonCity/scripts.pory"
 CeladonCity_EventScript_Poliwrath::
-# 45 "data/maps/CeladonCity/scripts.pory"
+# 41 "data/maps/CeladonCity/scripts.pory"
 	lock
-# 46 "data/maps/CeladonCity/scripts.pory"
+# 42 "data/maps/CeladonCity/scripts.pory"
 	faceplayer
-# 47 "data/maps/CeladonCity/scripts.pory"
+# 43 "data/maps/CeladonCity/scripts.pory"
 	waitse
-# 48 "data/maps/CeladonCity/scripts.pory"
+# 44 "data/maps/CeladonCity/scripts.pory"
 	playmoncry SPECIES_POLIWRATH, CRY_MODE_NORMAL
-# 49 "data/maps/CeladonCity/scripts.pory"
+# 45 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_Text_Poliwrath
-# 50 "data/maps/CeladonCity/scripts.pory"
+# 46 "data/maps/CeladonCity/scripts.pory"
 	closemessage
-# 51 "data/maps/CeladonCity/scripts.pory"
+# 47 "data/maps/CeladonCity/scripts.pory"
 	waitmoncry
-# 52 "data/maps/CeladonCity/scripts.pory"
+# 48 "data/maps/CeladonCity/scripts.pory"
 	applymovement LOCALID_POLIWRATH, Common_Movement_FaceOriginalDirection
-# 53 "data/maps/CeladonCity/scripts.pory"
+# 49 "data/maps/CeladonCity/scripts.pory"
 	waitmovement 0
-# 54 "data/maps/CeladonCity/scripts.pory"
+# 50 "data/maps/CeladonCity/scripts.pory"
 	release
+# 51 "data/maps/CeladonCity/scripts.pory"
+	end
+# 52 "data/maps/CeladonCity/scripts.pory"
+
+# 53 "data/maps/CeladonCity/scripts.pory"
+CeladonCity_EventScript_RocketGrunt1::
+# 54 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_Text_KeepOutOfTeamRocketsWay, MSGBOX_NPC
 # 55 "data/maps/CeladonCity/scripts.pory"
 	end
 # 56 "data/maps/CeladonCity/scripts.pory"
 
 # 57 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_RocketGrunt1::
+CeladonCity_EventScript_RocketGrunt2::
 # 58 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_KeepOutOfTeamRocketsWay, MSGBOX_NPC
+	msgbox CeladonCity_Text_GetLostOrIllPunchYou, MSGBOX_NPC
 # 59 "data/maps/CeladonCity/scripts.pory"
 	end
 # 60 "data/maps/CeladonCity/scripts.pory"
 
 # 61 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_RocketGrunt2::
+CeladonCity_EventScript_Boy::
 # 62 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_GetLostOrIllPunchYou, MSGBOX_NPC
+	msgbox CeladonCity_Text_ScaldedTongueOnTea, MSGBOX_NPC
 # 63 "data/maps/CeladonCity/scripts.pory"
 	end
 # 64 "data/maps/CeladonCity/scripts.pory"
 
 # 65 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_Boy::
+CeladonCity_EventScript_SilphCoScientist::
 # 66 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_ScaldedTongueOnTea, MSGBOX_NPC
+	msgbox CeladonCity_Text_SomeoneStoleSilphScope, MSGBOX_NPC
 # 67 "data/maps/CeladonCity/scripts.pory"
 	end
 # 68 "data/maps/CeladonCity/scripts.pory"
 
 # 69 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_SilphCoScientist::
+CeladonCity_EventScript_CitySign::
 # 70 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_SomeoneStoleSilphScope, MSGBOX_NPC
+	msgbox CeladonCity_Text_CitySign, MSGBOX_SIGN
 # 71 "data/maps/CeladonCity/scripts.pory"
 	end
 # 72 "data/maps/CeladonCity/scripts.pory"
 
 # 73 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_TrainerTips1::
-# 74 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_ExplainXAccuracyDireHit, MSGBOX_SIGN
-# 75 "data/maps/CeladonCity/scripts.pory"
-	end
-# 76 "data/maps/CeladonCity/scripts.pory"
-
-# 77 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_CitySign::
-# 78 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_CitySign, MSGBOX_SIGN
-# 79 "data/maps/CeladonCity/scripts.pory"
-	end
-# 80 "data/maps/CeladonCity/scripts.pory"
-
-# 81 "data/maps/CeladonCity/scripts.pory"
 CeladonCity_EventScript_GymSign::
-# 82 "data/maps/CeladonCity/scripts.pory"
+# 74 "data/maps/CeladonCity/scripts.pory"
 	lockall
-# 83 "data/maps/CeladonCity/scripts.pory"
+# 75 "data/maps/CeladonCity/scripts.pory"
 	famechecker FAMECHECKER_ERIKA, 0
-# 84 "data/maps/CeladonCity/scripts.pory"
+# 76 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_Text_GymSign
-# 85 "data/maps/CeladonCity/scripts.pory"
+# 77 "data/maps/CeladonCity/scripts.pory"
 	releaseall
+# 78 "data/maps/CeladonCity/scripts.pory"
+	end
+# 79 "data/maps/CeladonCity/scripts.pory"
+
+# 80 "data/maps/CeladonCity/scripts.pory"
+CeladonCity_EventScript_MansionSign::
+# 81 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_Text_MansionSign, MSGBOX_SIGN
+# 82 "data/maps/CeladonCity/scripts.pory"
+	end
+# 83 "data/maps/CeladonCity/scripts.pory"
+
+# 84 "data/maps/CeladonCity/scripts.pory"
+CeladonCity_EventScript_DeptStoreSign::
+# 85 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_Text_DeptStoreSign, MSGBOX_SIGN
 # 86 "data/maps/CeladonCity/scripts.pory"
 	end
 # 87 "data/maps/CeladonCity/scripts.pory"
 
 # 88 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_MansionSign::
+CeladonCity_EventScript_PrizeExchangeSign::
 # 89 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_MansionSign, MSGBOX_SIGN
+	msgbox CeladonCity_Text_PrizeExchangeSign, MSGBOX_SIGN
 # 90 "data/maps/CeladonCity/scripts.pory"
 	end
 # 91 "data/maps/CeladonCity/scripts.pory"
 
 # 92 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_DeptStoreSign::
-# 93 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_DeptStoreSign, MSGBOX_SIGN
-# 94 "data/maps/CeladonCity/scripts.pory"
-	end
-# 95 "data/maps/CeladonCity/scripts.pory"
-
-# 96 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_TrainerTips2::
-# 97 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_GuardSpecProtectsFromStatus, MSGBOX_SIGN
-# 98 "data/maps/CeladonCity/scripts.pory"
-	end
-# 99 "data/maps/CeladonCity/scripts.pory"
-
-# 100 "data/maps/CeladonCity/scripts.pory"
-CeladonCity_EventScript_PrizeExchangeSign::
-# 101 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_Text_PrizeExchangeSign, MSGBOX_SIGN
-# 102 "data/maps/CeladonCity/scripts.pory"
-	end
-# 103 "data/maps/CeladonCity/scripts.pory"
-
-# 104 "data/maps/CeladonCity/scripts.pory"
 CeladonCity_EventScript_GameCornerSign::
-# 105 "data/maps/CeladonCity/scripts.pory"
+# 93 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_Text_GameCornerSign, MSGBOX_SIGN
-# 106 "data/maps/CeladonCity/scripts.pory"
+# 94 "data/maps/CeladonCity/scripts.pory"
 	end
 
 VitaminHouseSign::
-# 110 "data/maps/CeladonCity/scripts.pory"
+# 98 "data/maps/CeladonCity/scripts.pory"
 	msgbox VitaminHouseSign_Text_0, MSGBOX_SIGN
 	end
 
 
 AxMan::
-# 115 "data/maps/CeladonCity/scripts.pory"
+# 103 "data/maps/CeladonCity/scripts.pory"
 	lock
-# 116 "data/maps/CeladonCity/scripts.pory"
+# 104 "data/maps/CeladonCity/scripts.pory"
 	faceplayer
-# 117 "data/maps/CeladonCity/scripts.pory"
+# 105 "data/maps/CeladonCity/scripts.pory"
 	msgbox AxMan_Text_0
-# 118 "data/maps/CeladonCity/scripts.pory"
+# 106 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 VitaminFan::
-# 122 "data/maps/CeladonCity/scripts.pory"
+# 110 "data/maps/CeladonCity/scripts.pory"
 	lock
-# 123 "data/maps/CeladonCity/scripts.pory"
+# 111 "data/maps/CeladonCity/scripts.pory"
 	faceplayer
-# 124 "data/maps/CeladonCity/scripts.pory"
+# 112 "data/maps/CeladonCity/scripts.pory"
 	msgbox VitaminFan_Text_0
-# 125 "data/maps/CeladonCity/scripts.pory"
+# 113 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 DragonQuestFan::
-# 130 "data/maps/CeladonCity/scripts.pory"
+# 118 "data/maps/CeladonCity/scripts.pory"
 	lock
-# 131 "data/maps/CeladonCity/scripts.pory"
+# 119 "data/maps/CeladonCity/scripts.pory"
 	faceplayer
-# 132 "data/maps/CeladonCity/scripts.pory"
+# 120 "data/maps/CeladonCity/scripts.pory"
 	msgbox DragonQuestFan_Text_0
-# 133 "data/maps/CeladonCity/scripts.pory"
+# 121 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 CeladonBerryHouse::
-# 138 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonBerryHouse_Text_0
-# 139 "data/maps/CeladonCity/scripts.pory"
-	release
+# 126 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonBerryHouse_Text_0, MSGBOX_SIGN
 	end
 
 
 YeOlde::
-# 144 "data/maps/CeladonCity/scripts.pory"
-	msgbox YeOlde_Text_0
-# 145 "data/maps/CeladonCity/scripts.pory"
+# 131 "data/maps/CeladonCity/scripts.pory"
+	msgbox YeOlde_Text_0, MSGBOX_SIGN
+	end
+
+
+CeladonCity_EventScript_TrainerTips1::
+# 136 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_EventScript_TrainerTips1_Text_0, MSGBOX_SIGN
+	end
+
+
+CeladonCity_EventScript_TrainerTips2::
+# 141 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_EventScript_TrainerTips2_Text_0, MSGBOX_SIGN
+	end
+
+
+CeladonCity_EventScript_SeedBombTutor::
+# 147 "data/maps/CeladonCity/scripts.pory"
+	lock
+# 148 "data/maps/CeladonCity/scripts.pory"
+	faceplayer
+# 149 "data/maps/CeladonCity/scripts.pory"
+	goto_if_set FLAG_TUTOR_SOFT_BOILED, CeladonCity_EventScript_SeedBombTutor_2
+CeladonCity_EventScript_SeedBombTutor_1:
+# 152 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_EventScript_SeedBombTutor_Text_0, MSGBOX_YESNO
+# 153 "data/maps/CeladonCity/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq CeladonCity_EventScript_SeedBombTutor_5
+CeladonCity_EventScript_SeedBombTutor_4:
+# 156 "data/maps/CeladonCity/scripts.pory"
+	call EventScript_CanOnlyBeLearnedOnce
+# 157 "data/maps/CeladonCity/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq CeladonCity_EventScript_SeedBombTutor_8
+CeladonCity_EventScript_SeedBombTutor_7:
+# 160 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_EventScript_SeedBombTutor_Text_1
+# 161 "data/maps/CeladonCity/scripts.pory"
+	setvar VAR_0x8005, MOVETUTOR_SEED_BOMB
+# 162 "data/maps/CeladonCity/scripts.pory"
+	call EventScript_ChooseMoveTutorMon
+# 163 "data/maps/CeladonCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq CeladonCity_EventScript_SeedBombTutor_11
+CeladonCity_EventScript_SeedBombTutor_10:
+# 166 "data/maps/CeladonCity/scripts.pory"
+	setflag FLAG_TUTOR_SOFT_BOILED
+# 167 "data/maps/CeladonCity/scripts.pory"
+	goto CeladonCity_EventScript_SeedBombTaught
+	end
+
+CeladonCity_EventScript_SeedBombTutor_2:
+# 150 "data/maps/CeladonCity/scripts.pory"
+	goto CeladonCity_EventScript_SeedBombTaught
+	goto CeladonCity_EventScript_SeedBombTutor_1
+
+CeladonCity_EventScript_SeedBombTutor_5:
+# 154 "data/maps/CeladonCity/scripts.pory"
+	goto CeladonCity_EventScript_SeedBombDeclined
+	goto CeladonCity_EventScript_SeedBombTutor_4
+
+CeladonCity_EventScript_SeedBombTutor_8:
+# 158 "data/maps/CeladonCity/scripts.pory"
+	goto CeladonCity_EventScript_SeedBombDeclined
+	goto CeladonCity_EventScript_SeedBombTutor_7
+
+CeladonCity_EventScript_SeedBombTutor_11:
+# 164 "data/maps/CeladonCity/scripts.pory"
+	goto CeladonCity_EventScript_SeedBombDeclined
+	goto CeladonCity_EventScript_SeedBombTutor_10
+
+
+CeladonCity_EventScript_SeedBombDeclined::
+# 172 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_EventScript_SeedBombDeclined_Text_0
+# 173 "data/maps/CeladonCity/scripts.pory"
+	release
+	end
+
+
+CeladonCity_EventScript_SeedBombTaught::
+# 178 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_EventScript_SeedBombTaught_Text_0
+# 179 "data/maps/CeladonCity/scripts.pory"
+	release
+	end
+
+
+CeladonCity_EventScript_Exeggcute::
+# 184 "data/maps/CeladonCity/scripts.pory"
+	lock
+# 185 "data/maps/CeladonCity/scripts.pory"
+	faceplayer
+# 186 "data/maps/CeladonCity/scripts.pory"
+	playmoncry SPECIES_EXEGGCUTE, CRY_MODE_NORMAL
+# 187 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_EventScript_Exeggcute_Text_0
+# 188 "data/maps/CeladonCity/scripts.pory"
+	waitmoncry
+# 189 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 VitaminHouseSign_Text_0:
-# 110 "data/maps/CeladonCity/scripts.pory"
+# 98 "data/maps/CeladonCity/scripts.pory"
 	.string "CELADON NUTRITION\n"
 	.string "Your one-stop shop for all your\l"
 	.string "POKéMON's nutritional needs!$"
 
 AxMan_Text_0:
-# 117 "data/maps/CeladonCity/scripts.pory"
-	.string "There used to be these trees\n"
-	.string "blocking the path here to the gym,\l"
-	.string "but I hacked them down! In the\l"
-	.string "past you had to use the HM Move\l"
-	.string "CUT to get to the gym. Absolute\l"
-	.string "nonsense!$"
+# 105 "data/maps/CeladonCity/scripts.pory"
+	.string "There used to be trees blocking the\n"
+	.string "path to the GYM, but I hacked them\l"
+	.string "all down! You used to need the HM\l"
+	.string "move CUT just to reach the GYM.\l"
+	.string "Absolute nonsense!$"
 
 VitaminFan_Text_0:
-# 124 "data/maps/CeladonCity/scripts.pory"
-	.string "CELADON CITY now has a NUTRITION\n"
-	.string "CAFE that sells VITAMINS. The\l"
-	.string "DEPARTMENT STORE used to sell\l"
-	.string "VITAMINS, but they couldn't\l"
-	.string "compete with the cafe's cheaper\l"
-	.string "prices.$"
+# 112 "data/maps/CeladonCity/scripts.pory"
+	.string "CELADON now has a shop called\n"
+	.string "CELADON NUTRITION that sells\l"
+	.string "vitamins. The DEPT. STORE used to\l"
+	.string "sell them too, but it couldn't\l"
+	.string "compete with the shop's lower prices.$"
 
 DragonQuestFan_Text_0:
-# 132 "data/maps/CeladonCity/scripts.pory"
-	.string "The POKéMON series, especially RED &\n"
-	.string "GREEN, took a lot of inspiration\l"
-	.string "from the DRAGON QUEST games. The\l"
-	.string "RPG elements, the monster capturing\l"
-	.string "mechanics, the dungeon designs - we\l"
-	.string "even have a GAME CORNER inspired\l"
-	.string "by DRAGON QUEST! You can thank\l"
-	.string "AKIRA TORIYAMA for that one.$"
+# 120 "data/maps/CeladonCity/scripts.pory"
+	.string "The POKéMON series, especially RED\n"
+	.string "and GREEN, took a lot of inspiration\l"
+	.string "from the DRAGON QUEST games: the\l"
+	.string "RPG elements, the monster catching,\l"
+	.string "the dungeon designs.\p"
+	.string "We even have a GAME CORNER inspired\n"
+	.string "by DRAGON QUEST's casinos! You can\l"
+	.string "thank YUJI HORII for that one.$"
 
 CeladonBerryHouse_Text_0:
-# 138 "data/maps/CeladonCity/scripts.pory"
+# 126 "data/maps/CeladonCity/scripts.pory"
 	.string "CELADON CITY BERRY HOUSE$"
 
 YeOlde_Text_0:
-# 144 "data/maps/CeladonCity/scripts.pory"
-	.string "THE POKéBALL SHOP$"
+# 131 "data/maps/CeladonCity/scripts.pory"
+	.string "CELADON CITY POKé BALL SHOP$"
+
+CeladonCity_EventScript_TrainerTips1_Text_0:
+# 136 "data/maps/CeladonCity/scripts.pory"
+	.string "TRAINER TIPS\p"
+	.string "CELADON has grown! New shops have\n"
+	.string "opened all over the city, and the\l"
+	.string "DEPT. STORE has all-new stock.\p"
+	.string "Take a look around!$"
+
+CeladonCity_EventScript_TrainerTips2_Text_0:
+# 141 "data/maps/CeladonCity/scripts.pory"
+	.string "TRAINER TIPS\p"
+	.string "Need BERRIES or vitamins? Visit\n"
+	.string "CELADON NUTRITION and the BERRY\l"
+	.string "HOUSE!\p"
+	.string "Looking for special POKé BALLS? Try\n"
+	.string "the new POKé BALL SHOP!$"
+
+CeladonCity_EventScript_SeedBombTutor_Text_0:
+# 152 "data/maps/CeladonCity/scripts.pory"
+	.string "Oh! You found my hiding spot! My\n"
+	.string "POKéMON and I like to spit seeds at\l"
+	.string "people from here. We can even hit\l"
+	.string "folks on the other side of the\l"
+	.string "pond!\p"
+	.string "Hehehe! Want to give it a try? I can\n"
+	.string "teach one of your POKéMON SEED\l"
+	.string "BOMB!$"
+
+CeladonCity_EventScript_SeedBombTutor_Text_1:
+# 160 "data/maps/CeladonCity/scripts.pory"
+	.string "Which POKéMON should learn SEED\n"
+	.string "BOMB?$"
+
+CeladonCity_EventScript_SeedBombDeclined_Text_0:
+# 172 "data/maps/CeladonCity/scripts.pory"
+	.string "Aww, no fun. Come back if you change\n"
+	.string "your mind!$"
+
+CeladonCity_EventScript_SeedBombTaught_Text_0:
+# 178 "data/maps/CeladonCity/scripts.pory"
+	.string "Hehehe! Just don't tell anyone who\n"
+	.string "taught you that!$"
+
+CeladonCity_EventScript_Exeggcute_Text_0:
+# 187 "data/maps/CeladonCity/scripts.pory"
+	.string "EXEGGCUTE: Ex-egg-cute!\p"
+	.string "This EXEGGCUTE has a dastardly look.$"

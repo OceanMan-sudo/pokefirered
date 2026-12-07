@@ -14,7 +14,7 @@ Free and checked (6 December 2026): `FLAG_0x0D4` and up (check before using them
 | 0x0BC | `FLAG_GOT_MUSEUM_ROOT_FOSSIL` (was `FLAG_0x0BC`) | Pewter Museum 1F Hoenn scientist: ROOT FOSSIL for showing an OMASTAR |
 | 0x4A7 | `FLAG_ROUTE25_REWARD_ICY_WIND` | Route 25 reward tutor |
 | 0x4A8 | `FLAG_ROUTE8_REWARD_WILD_CHARGE` | Route 8 OFFICER JENNY taught WILD CHARGE (was the Shadow Claw reward tutor until 6 December) |
-| 0x4A9 | `FLAG_ROUTE13_REWARD_SEED_BOMB` | Route 13 reward tutor |
+| 0x4A9 | `FLAG_ROUTE13_REWARD_SEED_BOMB` | Route 13 reward NPC: no longer set since 6 December (SEED BOMB moved to Celadon); kept for the new prize, rename it then |
 | 0x4AA | `FLAG_DOJO_REWARD_FOCUS_BLAST` | Saffron Fighting Dojo reward tutor |
 | 0x3EF | `FLAG_HIDDEN_ITEM_ROUTE22_PECHA_BERRY` (was `FLAG_HIDDEN_ITEM_UNUSED_0x07`, then `_ROUTE22_POKE_BALL`) | Route 22 hidden PECHA BERRY |
 | 0x4AC | `FLAG_GOT_VIRIDIAN_FOREST_SILVER_POWDER` (was `FLAG_UNUSED_0x4AC`) | Viridian Forest north gatehouse Bug Catcher leader |
@@ -45,6 +45,7 @@ Free and checked (6 December 2026): `FLAG_0x0D4` and up (check before using them
 | 0x0D0 | `FLAG_ROUTE8_JENNY_ASKED` (was `FLAG_0x0D0`) | Route 8 OFFICER JENNY has given her request once (she gives it on the first talk even if officers are already beaten) |
 | 0x0CF | `FLAG_ROUTE8_NURSE_MET` (was `FLAG_0x0CF`) | Route 8 farm NURSE has given her first explanation (afterwards she asks for the SITRUS BERRY straight away) |
 | 0x0D1 | `FLAG_GOT_DEPT_STORE_TM01` (was `FLAG_0x0D1`) | Celadon Dept. Store 2F: the former TM clerk gave TM01 FOCUS PUNCH |
+| 0x2C7 | `FLAG_TUTOR_SOFT_BOILED` (original name kept) | Celadon City old man behind the pond taught SEED BOMB (6 December; Soft-Boiled is no longer a tutor move) |
 | 0x2CB | `FLAG_TUTOR_COUNTER` (original name kept) | Celadon Dept. Store 3F tutor taught BODY SLAM (6 December; COUNTER is no longer a tutor move). Four Island's Body Slam tutor still uses `FLAG_TUTOR_BODY_SLAM` until it gets a new role |
 
 Variables (also saved):

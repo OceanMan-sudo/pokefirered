@@ -697,56 +697,52 @@ VermillionCity_FossilNerd::
 
 VermillionCity_BerryHouseSign::
 # 353 "data/maps/VermilionCity/scripts.pory"
-	lock
-# 354 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermillionCity_BerryHouseSign_Text_0
-# 355 "data/maps/VermilionCity/scripts.pory"
-	release
+	msgbox VermillionCity_BerryHouseSign_Text_0, MSGBOX_SIGN
 	end
 
 
 VermillionCity_MachopOwner::
-# 360 "data/maps/VermilionCity/scripts.pory"
+# 358 "data/maps/VermilionCity/scripts.pory"
 	lock
-# 361 "data/maps/VermilionCity/scripts.pory"
+# 359 "data/maps/VermilionCity/scripts.pory"
 	faceplayer
-# 362 "data/maps/VermilionCity/scripts.pory"
+# 360 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermillionCity_MachopOwner_Text_0
-# 363 "data/maps/VermilionCity/scripts.pory"
+# 361 "data/maps/VermilionCity/scripts.pory"
 	release
 	end
 
 
 VermillionCity_Machop::
-# 368 "data/maps/VermilionCity/scripts.pory"
+# 366 "data/maps/VermilionCity/scripts.pory"
 	lock
-# 369 "data/maps/VermilionCity/scripts.pory"
+# 367 "data/maps/VermilionCity/scripts.pory"
 	faceplayer
-# 370 "data/maps/VermilionCity/scripts.pory"
+# 368 "data/maps/VermilionCity/scripts.pory"
 	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
-# 371 "data/maps/VermilionCity/scripts.pory"
+# 369 "data/maps/VermilionCity/scripts.pory"
 	delay 40
-# 372 "data/maps/VermilionCity/scripts.pory"
+# 370 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermillionCity_Machop_Text_0
-# 373 "data/maps/VermilionCity/scripts.pory"
+# 371 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermillionCity_Machop_Text_1
-# 374 "data/maps/VermilionCity/scripts.pory"
+# 372 "data/maps/VermilionCity/scripts.pory"
 	release
 	end
 
 
 VermilionCity_Lab::
-# 378 "data/maps/VermilionCity/scripts.pory"
+# 376 "data/maps/VermilionCity/scripts.pory"
 	lock
-# 379 "data/maps/VermilionCity/scripts.pory"
+# 377 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermilionCity_Lab_Text_0
-# 380 "data/maps/VermilionCity/scripts.pory"
+# 378 "data/maps/VermilionCity/scripts.pory"
 	release
 	end
 
 
 VermilionCity_EventScript_BattleGirl::
-# 385 "data/maps/VermilionCity/scripts.pory"
+# 383 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermilionCity_EventScript_BattleGirl_Text_0, MSGBOX_NPC
 	end
 
@@ -760,29 +756,29 @@ VermillionCity_FossilNerd_Text_0:
 	.string "get your mediocre ROCK monster!$"
 
 VermillionCity_BerryHouseSign_Text_0:
-# 354 "data/maps/VermilionCity/scripts.pory"
+# 353 "data/maps/VermilionCity/scripts.pory"
 	.string "VERMILION CITY BERRY HOUSE$"
 
 VermillionCity_MachopOwner_Text_0:
-# 362 "data/maps/VermilionCity/scripts.pory"
+# 360 "data/maps/VermilionCity/scripts.pory"
 	.string "MACHOP helped lay the foundation for\n"
 	.string "the BERRY HOUSE! I'm very proud of\l"
 	.string "it.$"
 
 VermillionCity_Machop_Text_0:
-# 372 "data/maps/VermilionCity/scripts.pory"
+# 370 "data/maps/VermilionCity/scripts.pory"
 	.string "MAACH!$"
 
 VermillionCity_Machop_Text_1:
-# 373 "data/maps/VermilionCity/scripts.pory"
+# 371 "data/maps/VermilionCity/scripts.pory"
 	.string "This POKéMON is proud of its work!$"
 
 VermilionCity_Lab_Text_0:
-# 379 "data/maps/VermilionCity/scripts.pory"
+# 377 "data/maps/VermilionCity/scripts.pory"
 	.string "VERMILION CITY RESEARCH LAB$"
 
 VermilionCity_EventScript_BattleGirl_Text_0:
-# 385 "data/maps/VermilionCity/scripts.pory"
+# 383 "data/maps/VermilionCity/scripts.pory"
 	.string "This town reminds me of a place\n"
 	.string "called YOKOHAMA. The weather, the\l"
 	.string "dock, the wide-open sea… It's all\l"

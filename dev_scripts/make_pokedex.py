@@ -176,14 +176,14 @@ STARTER_TUTOR = {k: v for k, v in STARTER_TUTOR.items() if k in ("VENUSAUR", "CH
 TUTOR_PLACES = {
     "MEGA_PUNCH": "Route 4", "MEGA_KICK": "Route 4", 
     "SEISMIC_TOSS": "Pewter Museum", "ROCK_SLIDE": "Rock Tunnel", "COUNTER": "Not implemented",
-    "SOFT_BOILED": "Celadon City", "MIMIC": "Saffron City, Copycat's house", "THUNDER_WAVE": "Silph Co. 2F",
+    "SOFT_BOILED": "Not implemented", "MIMIC": "Saffron City, Copycat's house", "THUNDER_WAVE": "Silph Co. 2F",
     "SUBSTITUTE": "Fuchsia City", "METRONOME": "Cinnabar Lab", "DOUBLE_EDGE": "Victory Road",
     "EXPLOSION": "Mt. Ember", "BODY_SLAM": "Celadon Dept. Store 3F; Four Island", "SWORDS_DANCE": "Viridian City",
     "FIRE_PUNCH": "Route 15, House of Elements", "ICE_PUNCH": "Route 15, House of Elements",
     "THUNDER_PUNCH": "Route 15, House of Elements",
     "ICY_WIND": "Route 25 (beat every trainer)", "SHADOW_CLAW": "Not implemented",
     "WILD_CHARGE": "Route 8, OFFICER JENNY (beat her five POLICEMEN)",
-    "SEED_BOMB": "Route 13 (beat every trainer)", "FOCUS_BLAST": "Saffron Fighting Dojo (beat everyone)",
+    "SEED_BOMB": "Celadon City (old man behind the pond)", "FOCUS_BLAST": "Saffron Fighting Dojo (beat everyone)",
     "FRENZY_PLANT": "Two Island, Cape Brink", "BLAST_BURN": "Two Island, Cape Brink",
     "HYDRO_CANNON": "Two Island, Cape Brink",
 }

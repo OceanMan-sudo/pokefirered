@@ -27,10 +27,6 @@ CeladonCity_EventScript_OldMan2::
 	msgbox CeladonCity_Text_BlewItAllAtSlots, MSGBOX_NPC
 	end
 
-CeladonCity_EventScript_SoftboiledTutor::
-	goto EventScript_SoftboiledTutor
-	end
-
 CeladonCity_EventScript_FatMan::
 	lock
 	faceplayer
@@ -70,10 +66,6 @@ CeladonCity_EventScript_SilphCoScientist::
 	msgbox CeladonCity_Text_SomeoneStoleSilphScope, MSGBOX_NPC
 	end
 
-CeladonCity_EventScript_TrainerTips1::
-	msgbox CeladonCity_Text_ExplainXAccuracyDireHit, MSGBOX_SIGN
-	end
-
 CeladonCity_EventScript_CitySign::
 	msgbox CeladonCity_Text_CitySign, MSGBOX_SIGN
 	end
@@ -93,10 +85,6 @@ CeladonCity_EventScript_DeptStoreSign::
 	msgbox CeladonCity_Text_DeptStoreSign, MSGBOX_SIGN
 	end
 
-CeladonCity_EventScript_TrainerTips2::
-	msgbox CeladonCity_Text_GuardSpecProtectsFromStatus, MSGBOX_SIGN
-	end
-
 CeladonCity_EventScript_PrizeExchangeSign::
 	msgbox CeladonCity_Text_PrizeExchangeSign, MSGBOX_SIGN
 	end
@@ -114,14 +102,14 @@ script VitaminHouseSign {
 script AxMan {
     lock
     faceplayer
-    msgbox(format("There used to be these trees blocking the path here to the gym, but I hacked them down! In the past you had to use the HM Move CUT to get to the gym. Absolute nonsense!"))
+    msgbox(format("There used to be trees blocking the path to the GYM, but I hacked them all down! You used to need the HM move CUT just to reach the GYM. Absolute nonsense!"))
     release
     end
 }
 script VitaminFan {
     lock
     faceplayer
-    msgbox(format("CELADON CITY now has a NUTRITION CAFE that sells VITAMINS. The DEPARTMENT STORE used to sell VITAMINS, but they couldn't compete with the cafe's cheaper prices."))
+    msgbox(format("CELADON now has a shop called CELADON NUTRITION that sells vitamins. The DEPT. STORE used to sell them too, but it couldn't compete with the shop's lower prices."))
     release
     end
 }
@@ -129,19 +117,75 @@ script VitaminFan {
 script DragonQuestFan {
     lock
     faceplayer
-    msgbox(format("The POKéMON series, especially RED & GREEN, took a lot of inspiration from the DRAGON QUEST games. The RPG elements, the monster capturing mechanics, the dungeon designs - we even have a GAME CORNER inspired by DRAGON QUEST! You can thank AKIRA TORIYAMA for that one."))
+    msgbox(format("The POKéMON series, especially RED and GREEN, took a lot of inspiration from the DRAGON QUEST games: the RPG elements, the monster catching, the dungeon designs.\pWe even have a GAME CORNER inspired by DRAGON QUEST's casinos! You can thank YUJI HORII for that one."))
     release
     end
 }
 
 script CeladonBerryHouse {
-msgbox(format("CELADON CITY BERRY HOUSE"))
-release    
-end
+    msgbox("CELADON CITY BERRY HOUSE", MSGBOX_SIGN)
+    end
 }
 
 script YeOlde {
-    msgbox(format("THE POKéBALL SHOP"))
+    msgbox("CELADON CITY POKé BALL SHOP", MSGBOX_SIGN)
+    end
+}
+
+script CeladonCity_EventScript_TrainerTips1 {
+    msgbox(format("TRAINER TIPS\pCELADON has grown! New shops have opened all over the city, and the DEPT. STORE has all-new stock.\pTake a look around!"), MSGBOX_SIGN)
+    end
+}
+
+script CeladonCity_EventScript_TrainerTips2 {
+    msgbox(format("TRAINER TIPS\pNeed BERRIES or vitamins? Visit CELADON NUTRITION and the BERRY HOUSE!\pLooking for special POKé BALLS? Try the new POKé BALL SHOP!"), MSGBOX_SIGN)
+    end
+}
+
+# Old man behind the pond (was the Soft-Boiled tutor until 6 December); one use, FLAG_TUTOR_SOFT_BOILED reused
+script CeladonCity_EventScript_SeedBombTutor {
+    lock
+    faceplayer
+    if (flag(FLAG_TUTOR_SOFT_BOILED)) {
+        goto(CeladonCity_EventScript_SeedBombTaught)
+    }
+    msgbox(format("Oh! You found my hiding spot! My POKéMON and I like to spit seeds at people from here. We can even hit folks on the other side of the pond!\pHehehe! Want to give it a try? I can teach one of your POKéMON SEED BOMB!"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        goto(CeladonCity_EventScript_SeedBombDeclined)
+    }
+    call(EventScript_CanOnlyBeLearnedOnce)
+    if (var(VAR_RESULT) == NO) {
+        goto(CeladonCity_EventScript_SeedBombDeclined)
+    }
+    msgbox(format("Which POKéMON should learn SEED BOMB?"))
+    setvar(VAR_0x8005, MOVETUTOR_SEED_BOMB)
+    call(EventScript_ChooseMoveTutorMon)
+    if (var(VAR_RESULT) == FALSE) {
+        goto(CeladonCity_EventScript_SeedBombDeclined)
+    }
+    setflag(FLAG_TUTOR_SOFT_BOILED)
+    goto(CeladonCity_EventScript_SeedBombTaught)
+    end
+}
+
+script CeladonCity_EventScript_SeedBombDeclined {
+    msgbox(format("Aww, no fun. Come back if you change your mind!"))
+    release
+    end
+}
+
+script CeladonCity_EventScript_SeedBombTaught {
+    msgbox(format("Hehehe! Just don't tell anyone who taught you that!"))
+    release
+    end
+}
+
+script CeladonCity_EventScript_Exeggcute {
+    lock
+    faceplayer
+    playmoncry(SPECIES_EXEGGCUTE, CRY_MODE_NORMAL)
+    msgbox(format("EXEGGCUTE: Ex-egg-cute!\pThis EXEGGCUTE has a dastardly look."))
+    waitmoncry
     release
     end
 }
