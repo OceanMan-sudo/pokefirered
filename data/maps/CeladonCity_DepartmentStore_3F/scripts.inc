@@ -1,8 +1,8 @@
 CeladonCity_DepartmentStore_3F_MapScripts::
 	.byte 0
 
-CeladonCity_DepartmentStore_3F_EventScript_CounterTutor::
-	goto EventScript_CounterTutor
+CeladonCity_DepartmentStore_3F_EventScript_CeladonBodySlamTutor::
+	goto EventScript_CeladonBodySlamTutor
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_GBAKid1::
@@ -14,11 +14,11 @@ CeladonCity_DepartmentStore_3F_EventScript_GBAKid2::
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_GBAKid3::
-	msgbox CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade, MSGBOX_NPC
+	msgbox CeladonCity_DepartmentStore_3F_Text_HaunterEvolvesByLevel, MSGBOX_NPC
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_LittleGirl::
-	msgbox CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID, MSGBOX_NPC
+	msgbox CeladonCity_DepartmentStore_3F_Text_TheyHaveSuperMetroid, MSGBOX_NPC
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_SuperNES::
@@ -26,23 +26,23 @@ CeladonCity_DepartmentStore_3F_EventScript_SuperNES::
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_TV1::
-	msgbox CeladonCity_DepartmentStore_3F_Text_AnRPG, MSGBOX_SIGN
+	msgbox CeladonCity_DepartmentStore_3F_Text_SuperMetroid, MSGBOX_SIGN
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_TV2::
-	msgbox CeladonCity_DepartmentStore_3F_Text_SportsGame, MSGBOX_SIGN
+	msgbox CeladonCity_DepartmentStore_3F_Text_DonkeyKongCountry, MSGBOX_SIGN
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_TV3::
-	msgbox CeladonCity_DepartmentStore_3F_Text_PuzzleGame, MSGBOX_SIGN
+	msgbox CeladonCity_DepartmentStore_3F_Text_SuperMarioWorld, MSGBOX_SIGN
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_TV4::
-	msgbox CeladonCity_DepartmentStore_3F_Text_FightingGame, MSGBOX_SIGN
+	msgbox CeladonCity_DepartmentStore_3F_Text_KirbySuperStar, MSGBOX_SIGN
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_FloorSign::
-	msgbox CeladonCity_DepartmentStore_3F_Text_TVGameShop, MSGBOX_SIGN
+	msgbox CeladonCity_DepartmentStore_3F_Text_RetroGames, MSGBOX_SIGN
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_Poster::

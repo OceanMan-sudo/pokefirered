@@ -175,10 +175,10 @@ STARTER_TUTOR = {k: v for k, v in STARTER_TUTOR.items() if k in ("VENUSAUR", "CH
 # Where each tutor move is taught (kept by hand; update when tutors move).
 TUTOR_PLACES = {
     "MEGA_PUNCH": "Route 4", "MEGA_KICK": "Route 4", 
-    "SEISMIC_TOSS": "Pewter Museum", "ROCK_SLIDE": "Rock Tunnel", "COUNTER": "Celadon Dept. Store 3F",
+    "SEISMIC_TOSS": "Pewter Museum", "ROCK_SLIDE": "Rock Tunnel", "COUNTER": "Not implemented",
     "SOFT_BOILED": "Celadon City", "MIMIC": "Saffron City, Copycat's house", "THUNDER_WAVE": "Silph Co. 2F",
     "SUBSTITUTE": "Fuchsia City", "METRONOME": "Cinnabar Lab", "DOUBLE_EDGE": "Victory Road",
-    "EXPLOSION": "Mt. Ember", "BODY_SLAM": "Four Island", "SWORDS_DANCE": "Viridian City",
+    "EXPLOSION": "Mt. Ember", "BODY_SLAM": "Celadon Dept. Store 3F; Four Island", "SWORDS_DANCE": "Viridian City",
     "FIRE_PUNCH": "Route 15, House of Elements", "ICE_PUNCH": "Route 15, House of Elements",
     "THUNDER_PUNCH": "Route 15, House of Elements",
     "ICY_WIND": "Route 25 (beat every trainer)", "SHADOW_CLAW": "Not implemented",

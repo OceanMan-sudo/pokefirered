@@ -224,7 +224,7 @@
 #define FLAG_HIDE_ROUTE8_SILK_SCARF 0x0CE // was FLAG_0x0CE: Route 8 farmhouse SILK SCARF item ball (x 1, y 4)
 #define FLAG_ROUTE8_NURSE_MET    0x0CF // was FLAG_0x0CF: Route 8 farm NURSE has explained the sick MILTANK once
 #define FLAG_ROUTE8_JENNY_ASKED  0x0D0 // was FLAG_0x0D0: Route 8 OFFICER JENNY has given her request once
-#define FLAG_0x0D1               0x0D1
+#define FLAG_GOT_DEPT_STORE_TM01 0x0D1 // was FLAG_0x0D1: Celadon Dept. Store 2F former TM clerk gave TM01 FOCUS PUNCH
 #define FLAG_0x0D2               0x0D2
 #define FLAG_0x0D3               0x0D3
 #define FLAG_0x0D4               0x0D4
@@ -740,7 +740,7 @@
 #define FLAG_TUTOR_SUBSTITUTE                            0x2C8
 #define FLAG_TUTOR_SWORDS_DANCE                          0x2C9
 #define FLAG_TUTOR_SEISMIC_TOSS                          0x2CA
-#define FLAG_TUTOR_COUNTER                               0x2CB
+#define FLAG_TUTOR_COUNTER                               0x2CB // Celadon Dept. Store 3F tutor taught BODY SLAM (was COUNTER until 6 December; Counter is no longer a tutor move)
 #define FLAG_TUTOR_METRONOME                             0x2CC
 #define FLAG_TUTOR_MIMIC                                 0x2CD
 #define FLAG_TUTOR_BODY_SLAM                             0x2CE

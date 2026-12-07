@@ -7,9 +7,9 @@ CeladonCity_DepartmentStore_1F_Text_WelcomeToDeptStore::
 CeladonCity_DepartmentStore_1F_Text_FloorDescriptions::
     .string "1F: SERVICE COUNTER\p"
     .string "2F: TRAINER'S MARKET\p"
-    .string "3F: TV GAME SHOP\p"
+    .string "3F: RETRO GAMES\p"
     .string "4F: WISE MAN GIFTS\p"
-    .string "5F: DRUGSTORE\p"
+    .string "5F: GENERAL GOODS\p"
     .string "ROOFTOP SQUARE: VENDING MACHINES$"
 
 CeladonCity_DepartmentStore_1F_Text_ServiceCounter::

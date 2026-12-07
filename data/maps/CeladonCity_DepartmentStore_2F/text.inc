@@ -17,3 +17,20 @@ CeladonCity_DepartmentStore_2F_Text_LanceComesToBuyCapes::
     .string "He always buys capes.\p"
     .string "I wonder… Does he have many\n"
     .string "identical capes at home?$"
+
+CeladonCity_DepartmentStore_2F_Text_WeUsedToSellTMs::
+    .string "We used to sell TMs here.\p"
+    .string "But ever since they stopped\n"
+    .string "breaking after a single use,\l"
+    .string "business has been terrible!\p"
+    .string "I've still got some old stock\n"
+    .string "lying around.\p"
+    .string "Here, take this for stopping by!$"
+
+CeladonCity_DepartmentStore_2F_Text_HappyPunching::
+    .string "Happy punching!$"
+
+CeladonCity_DepartmentStore_2F_Text_ReusableTMsBadForBusiness::
+    .string "Reusable TMs are great for\n"
+    .string "TRAINERS, but they're terrible\l"
+    .string "for business!$"

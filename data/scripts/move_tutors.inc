@@ -284,29 +284,29 @@ EventScript_SeismicTossTaught::
 	release
 	end
 
-EventScript_CounterTutor::
+EventScript_CeladonBodySlamTutor::
 	lock
 	faceplayer
-	goto_if_set FLAG_TUTOR_COUNTER, EventScript_CounterTaught
-	msgbox Text_CounterTeach, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, EventScript_CounterDeclined
+	goto_if_set FLAG_TUTOR_COUNTER, EventScript_CeladonBodySlamTaught
+	msgbox Text_CeladonBodySlamTeach, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_CeladonBodySlamDeclined
 	call EventScript_CanOnlyBeLearnedOnce
-	goto_if_eq VAR_RESULT, NO, EventScript_CounterDeclined
-	msgbox Text_CounterWhichMon
-	setvar VAR_0x8005, MOVETUTOR_COUNTER
+	goto_if_eq VAR_RESULT, NO, EventScript_CeladonBodySlamDeclined
+	msgbox Text_CeladonBodySlamWhichMon
+	setvar VAR_0x8005, MOVETUTOR_BODY_SLAM
 	call EventScript_ChooseMoveTutorMon
-	goto_if_eq VAR_RESULT, FALSE, EventScript_CounterDeclined
+	goto_if_eq VAR_RESULT, FALSE, EventScript_CeladonBodySlamDeclined
 	setflag FLAG_TUTOR_COUNTER
-	goto EventScript_CounterTaught
+	goto EventScript_CeladonBodySlamTaught
 	end
 
-EventScript_CounterDeclined::
-	msgbox Text_CounterDeclined
+EventScript_CeladonBodySlamDeclined::
+	msgbox Text_CeladonBodySlamDeclined
 	release
 	end
 
-EventScript_CounterTaught::
-	msgbox Text_CounterTaught
+EventScript_CeladonBodySlamTaught::
+	msgbox Text_CeladonBodySlamTaught
 	release
 	end
 

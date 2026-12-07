@@ -83,9 +83,9 @@ Not found in the wild in FireRed. Evolve Pikachu.
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
 | Mega Kick | Normal | Physical | 110 | 85 | Route 4 |
-| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
-| Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
+| Counter | Fighting | Physical | — | 100 | Not implemented |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |

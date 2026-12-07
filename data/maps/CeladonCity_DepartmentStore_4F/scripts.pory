@@ -28,24 +28,29 @@ CeladonCity_DepartmentStore_4F_EventScript_Clerk::
 	.align 2
 CeladonCity_DepartmentStore_4F_Items::
 	.2byte ITEM_POKE_DOLL
-	.2byte ITEM_RETRO_MAIL
 	.2byte ITEM_FIRE_STONE
 	.2byte ITEM_THUNDER_STONE
 	.2byte ITEM_WATER_STONE
 	.2byte ITEM_LEAF_STONE
-    .2byte ITEM_SUN_STONE
-    .2byte ITEM_MOON_STONE
+	.2byte ITEM_SUN_STONE
+	.2byte ITEM_MOON_STONE
 	.2byte ITEM_NONE
 	release
 	end
 `
 script EvolutionSeller {
+    goto_if_questlog(EventScript_ReleaseEnd)
     lock
     faceplayer
-    msgbox(format("Welcome! How can I help you?"))
+    if (!flag(FLAG_BADGE08_GET)) {
+        msgbox(format("Sorry! We're out of stock at the moment.\pA new shipment of evolution items is on its way, so please check back later!"))
+        release
+        end
+    }
+    message(format("Welcome! Our evolution items just arrived!"))
     waitmessage
     pokemart(EvolutionItems)
-    msgbox(format("Come back anytime!")) 
+    msgbox(format("Come back anytime!"))
     release
     end
 }
@@ -53,8 +58,8 @@ script EvolutionSeller {
 raw `	
 .align 2
 EvolutionItems::
-	.2byte ITEM_METAL_COAT
 	.2byte ITEM_KINGS_ROCK
+	.2byte ITEM_METAL_COAT
 	.2byte ITEM_DRAGON_SCALE
 	.2byte ITEM_UP_GRADE
 	.2byte ITEM_DEEP_SEA_TOOTH

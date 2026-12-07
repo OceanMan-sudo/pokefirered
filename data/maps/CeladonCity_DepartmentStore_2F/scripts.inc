@@ -26,8 +26,11 @@ CeladonCity_DepartmentStore_2F_EventScript_ClerkItems::
 
 	.align 2
 CeladonCity_DepartmentStore_2F_Items::
+	.2byte ITEM_POKE_BALL
 	.2byte ITEM_GREAT_BALL
+	.2byte ITEM_ULTRA_BALL
 	.2byte ITEM_SUPER_POTION
+	.2byte ITEM_HYPER_POTION
 	.2byte ITEM_REVIVE
 	.2byte ITEM_ANTIDOTE
 	.2byte ITEM_PARALYZE_HEAL
@@ -43,21 +46,16 @@ CeladonCity_DepartmentStore_2F_EventScript_ClerkTMs::
 	goto_if_questlog EventScript_ReleaseEnd
 	lock
 	faceplayer
-	message Text_MayIHelpYou
-	waitmessage
-	pokemart CeladonCity_DepartmentStore_2F_TMs
-	msgbox Text_PleaseComeAgain
+	goto_if_set FLAG_GOT_DEPT_STORE_TM01, CeladonCity_DepartmentStore_2F_EventScript_ClerkTMsAfter
+	msgbox CeladonCity_DepartmentStore_2F_Text_WeUsedToSellTMs
+	giveitem ITEM_TM01
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_DEPT_STORE_TM01
+	msgbox CeladonCity_DepartmentStore_2F_Text_HappyPunching
 	release
 	end
 
-	.align 2
-CeladonCity_DepartmentStore_2F_TMs::
-	.2byte ITEM_TM05
-	.2byte ITEM_TM15
-	.2byte ITEM_TM28
-	.2byte ITEM_TM31
-	.2byte ITEM_TM43
-	.2byte ITEM_TM45
-	.2byte ITEM_NONE
+CeladonCity_DepartmentStore_2F_EventScript_ClerkTMsAfter::
+	msgbox CeladonCity_DepartmentStore_2F_Text_ReusableTMsBadForBusiness
 	release
 	end

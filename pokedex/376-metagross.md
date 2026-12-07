@@ -77,7 +77,7 @@ Not found in the wild in FireRed. Evolve Metang.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Body Slam | Normal | Physical | 85 | 100 | Four Island |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember |

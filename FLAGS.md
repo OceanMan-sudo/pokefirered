@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (6 December 2026): `FLAG_0x0D1` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (6 December 2026): `FLAG_0x0D2` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -42,6 +42,8 @@ Free and checked (6 December 2026): `FLAG_0x0D1` and up (check before using them
 | 0x0CE | `FLAG_HIDE_ROUTE8_SILK_SCARF` (was `FLAG_0x0CE`) | Route 8 farmhouse SILK SCARF item ball at (1, 4) (was on Route 8 at (22, 13)) |
 | 0x0D0 | `FLAG_ROUTE8_JENNY_ASKED` (was `FLAG_0x0D0`) | Route 8 OFFICER JENNY has given her request once (she gives it on the first talk even if officers are already beaten) |
 | 0x0CF | `FLAG_ROUTE8_NURSE_MET` (was `FLAG_0x0CF`) | Route 8 farm NURSE has given her first explanation (afterwards she asks for the SITRUS BERRY straight away) |
+| 0x0D1 | `FLAG_GOT_DEPT_STORE_TM01` (was `FLAG_0x0D1`) | Celadon Dept. Store 2F: the former TM clerk gave TM01 FOCUS PUNCH |
+| 0x2CB | `FLAG_TUTOR_COUNTER` (original name kept) | Celadon Dept. Store 3F tutor taught BODY SLAM (6 December; COUNTER is no longer a tutor move). Four Island's Body Slam tutor still uses `FLAG_TUTOR_BODY_SLAM` until it gets a new role |
 
 Variables (also saved):
 

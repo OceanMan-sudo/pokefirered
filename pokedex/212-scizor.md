@@ -81,7 +81,7 @@ Not found in the wild in FireRed. Evolve Scyther.
 |---|---|---|---|---|---|
 | Swords Dance | Normal | Status | — | — | Viridian City |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
-| Counter | Fighting | Physical | — | 100 | Celadon Dept. Store 3F |
+| Counter | Fighting | Physical | — | 100 | Not implemented |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
 | Substitute | Normal | Status | — | — | Fuchsia City |
 

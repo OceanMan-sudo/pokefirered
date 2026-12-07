@@ -10,31 +10,15 @@ CeladonCity_DepartmentStore_5F_EventScript_Sailor::
 	end
 
 CeladonCity_DepartmentStore_5F_EventScript_FloorSign::
-	msgbox CeladonCity_DepartmentStore_5F_Text_Drugstore, MSGBOX_SIGN
+	msgbox CeladonCity_DepartmentStore_5F_Text_GeneralGoods, MSGBOX_SIGN
 	end
 
 CeladonCity_DepartmentStore_5F_EventScript_ClerkXItems::
-	goto_if_questlog EventScript_ReleaseEnd
-	lock
-	faceplayer
-	message Text_MayIHelpYou
-	waitmessage
-	pokemart CeladonCity_DepartmentStore_5F_XItems
-	msgbox Text_PleaseComeAgain
-	release
+	msgbox CeladonCity_DepartmentStore_5F_Text_WeUsedToSellBattleItems, MSGBOX_NPC
 	end
 
-	.align 2
-CeladonCity_DepartmentStore_5F_XItems::
-	.2byte ITEM_X_ATTACK
-	.2byte ITEM_X_DEFEND
-	.2byte ITEM_X_SPEED
-	.2byte ITEM_X_SPECIAL
-	.2byte ITEM_X_ACCURACY
-	.2byte ITEM_GUARD_SPEC
-	.2byte ITEM_DIRE_HIT
-	.2byte ITEM_NONE
-	release
+CeladonCity_DepartmentStore_5F_EventScript_OldMan::
+	msgbox CeladonCity_DepartmentStore_5F_Text_FocusBandThrill, MSGBOX_NPC
 	end
 
 CeladonCity_DepartmentStore_5F_EventScript_ClerkVitamins::
@@ -50,12 +34,13 @@ CeladonCity_DepartmentStore_5F_EventScript_ClerkVitamins::
 
 	.align 2
 CeladonCity_DepartmentStore_5F_Vitamins::
-	.2byte ITEM_MAGNET
-	.2byte ITEM_CHARCOAL
-	.2byte ITEM_MIRACLE_SEED
-	.2byte ITEM_MYSTIC_WATER
+	.2byte ITEM_MENTAL_HERB
+	.2byte ITEM_WHITE_HERB
+	.2byte ITEM_MUSCLE_BAND
+	.2byte ITEM_WISE_GLASSES
 	.2byte ITEM_FOCUS_BAND
-	.2byte ITEM_SMOKE_BALL
+	.2byte ITEM_SHELL_BELL
+	.2byte ITEM_RETRO_MAIL
 	.2byte ITEM_NONE
 	release
 	end

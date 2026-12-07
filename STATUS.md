@@ -1,14 +1,14 @@
 # STATUS.md — where things stand
 
-**Last updated:** 6 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 6 December 2026 (evening). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Kanto pass: Route 8** — trainer part made 6 December ([notes](docs/owner_notes/2026-12-06_route8.md)), not built here; the owner's map changes are next, then Celadon City and a full Lavender revisit |
-| Next step | Owner builds and tests the 4 December batch and the Rock Tunnel / Route 9 follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and new homes for the EXP. SHARE (Route 15 still gives one) and the SHELL BELL |
-| Last finished | Route 8 MOO MOO MEADOWS (6 December; **tested 6 December**) and its follow-ups (NURSE's first visit and last line, GROWLITHE's line and petting with the healing tune, OFFICER JENNY always giving her request first, the SILK SCARF ball moved into the farmhouse, no click before the milk menu, LASS JULIA restored), not built here ([notes](docs/owner_notes/2026-12-06_route8.md)). Before that: MILTANK and TAUROS overworld sprites, the Route 8 farmhouse, Route 8 trainers and OFFICER JENNY |
+| Current focus | **Kanto pass: Celadon overhaul.** Part 1, the Dept. Store, made 6 December, not built here (details in [CHANGELOG.md](CHANGELOG.md), test steps in [TODO.md](TODO.md#waiting-to-be-tested)). Still to do: Game Corner, Rocket Hideout, Berry House, Vitamin Shop (ability changer, EV-lowering berries), Poké Ball shop, gift Pokémon, spelling check, water encounters, removing the grass, new NPCs, the gym, and last Celadon Park (new area to the north). Then a full Lavender revisit |
+| Next step | Owner builds and tests the 4 December batch and the Rock Tunnel / Route 9 follow-ups (steps in [TODO.md](TODO.md#waiting-to-be-tested)), then answers the open questions below. Still open: the egg move / Gen 1–2 TM removal list, the tutor NPC swaps in TODO, and a new home for the EXP. SHARE (Route 15 still gives one). The SHELL BELL is now sold at the Celadon Dept. Store 5F |
+| Last finished | Celadon Dept. Store (6 December, not built here). Before that: Route 8 MOO MOO MEADOWS (6 December; **tested 6 December**) and its follow-ups (NURSE's first visit and last line, GROWLITHE's line and petting with the healing tune, OFFICER JENNY always giving her request first, the SILK SCARF ball moved into the farmhouse, no click before the milk menu, LASS JULIA restored), not built here ([notes](docs/owner_notes/2026-12-06_route8.md)). Before that: MILTANK and TAUROS overworld sprites, the Route 8 farmhouse, Route 8 trainers and OFFICER JENNY |
 
 ## Learnset progress
 
@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- Where to sell the EV-lowering berries: decide at Celadon (the owner's nutrition shop).
+- EV-lowering berries: to be sold at the Celadon Vitamin Shop (owner, 6 December); part of the Celadon overhaul.
 
 ## Suggested and not yet answered
 

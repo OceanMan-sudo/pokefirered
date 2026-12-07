@@ -915,7 +915,7 @@
     {
       "english": "MUSCLE BAND",
       "itemId": "ITEM_MUSCLE_BAND",
-      "price": 1000,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_MUSCLE_BAND",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt slightly powers up physical\\nmoves.",
@@ -931,7 +931,7 @@
     {
       "english": "WISE GLASSES",
       "itemId": "ITEM_WISE_GLASSES",
-      "price": 1000,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_WISE_GLASSES",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt slightly powers up special\\nmoves.",
@@ -1507,7 +1507,7 @@
     {
       "english": "MOON STONE",
       "itemId": "ITEM_MOON_STONE",
-      "price": 0,
+      "price": 2100,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
       "description_english": "A peculiar stone that makes certain\\nspecies of POKéMON evolve.\\nIt is as black as the night sky.",
@@ -2883,7 +2883,7 @@
     {
       "english": "WHITE HERB",
       "itemId": "ITEM_WHITE_HERB",
-      "price": 100,
+      "price": 4000,
       "holdEffect": "HOLD_EFFECT_RESTORE_STATS",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt restores any lowered stat in\\nbattle. It can be used only once.",
@@ -2963,7 +2963,7 @@
     {
       "english": "MENTAL HERB",
       "itemId": "ITEM_MENTAL_HERB",
-      "price": 100,
+      "price": 4000,
       "holdEffect": "HOLD_EFFECT_CURE_ATTRACT",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt snaps the holder out of\\ninfatuation. It can be used once.",
@@ -2995,7 +2995,7 @@
     {
       "english": "KING'S ROCK",
       "itemId": "ITEM_KINGS_ROCK",
-      "price": 100,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_FLINCH",
       "holdEffectParam": 10,
       "description_english": "An item to be held by a POKéMON.\\nIt may cause the foe to flinch\\nupon taking damage.",
@@ -3075,7 +3075,7 @@
     {
       "english": "DEEPSEATOOTH",
       "itemId": "ITEM_DEEP_SEA_TOOTH",
-      "price": 200,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_DEEP_SEA_TOOTH",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nA fang that gleams a sharp silver.\\nIt raises the SP. ATK stat.",
@@ -3091,7 +3091,7 @@
     {
       "english": "DEEPSEASCALE",
       "itemId": "ITEM_DEEP_SEA_SCALE",
-      "price": 200,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_DEEP_SEA_SCALE",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nA scale that shines a faint pink.\\nIt raises the SP. DEF stat.",
@@ -3139,7 +3139,7 @@
     {
       "english": "FOCUS BAND",
       "itemId": "ITEM_FOCUS_BAND",
-      "price": 200,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_FOCUS_BAND",
       "holdEffectParam": 10,
       "description_english": "An item to be held by a POKéMON.\\nThe holding POKéMON may endure an\\nattack, leaving just 1 HP.",
@@ -3187,7 +3187,7 @@
     {
       "english": "METAL COAT",
       "itemId": "ITEM_METAL_COAT",
-      "price": 100,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_STEEL_POWER",
       "holdEffectParam": 10,
       "description_english": "An item to be held by a POKéMON.\\nA special metallic film that boosts\\nthe power of STEEL-type moves.",
@@ -3219,7 +3219,7 @@
     {
       "english": "DRAGON SCALE",
       "itemId": "ITEM_DRAGON_SCALE",
-      "price": 2100,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_DRAGON_SCALE",
       "holdEffectParam": 10,
       "description_english": "A thick and tough scale.\\nA DRAGON-type POKéMON may be\\nholding it.",
@@ -3491,7 +3491,7 @@
     {
       "english": "UP-GRADE",
       "itemId": "ITEM_UP_GRADE",
-      "price": 2100,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_UP_GRADE",
       "holdEffectParam": 0,
       "description_english": "A transparent device filled with all\\nsorts of data.\\nIt is made by SILPH CO.",
@@ -3507,7 +3507,7 @@
     {
       "english": "SHELL BELL",
       "itemId": "ITEM_SHELL_BELL",
-      "price": 200,
+      "price": 3000,
       "holdEffect": "HOLD_EFFECT_SHELL_BELL",
       "holdEffectParam": 8,
       "description_english": "An item to be held by a POKéMON.\\nThe holding POKéMON regains some\\nHP upon striking the foe.",
