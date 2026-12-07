@@ -9,7 +9,7 @@ colour 0 transparent, which the build turns into .4bpp and .gbapal.
     python3 dev_scripts/card_match/make_gfx.py [preview.png]
 
 Card layout (must match src/card_match.c): each card is drawn in a 64x64
-sprite, the card itself being 52x58 at (6, 3).
+sprite, the card itself being 54x58 at (5, 3).
 """
 import os
 import sys
@@ -19,9 +19,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "source")
 OUT = os.path.join(HERE, "..", "..", "graphics", "card_match")
 
-CARD_X, CARD_Y, CARD_W, CARD_H = 6, 3, 52, 58
-ART_BOX = 44
-DARK_WEIGHT = 2.5
+CARD_X, CARD_Y, CARD_W, CARD_H = 5, 3, 54, 58
+ART_BOX = 46
 TRANSPARENT = (255, 0, 255)
 
 OUTLINE = (40, 40, 56)
@@ -157,54 +156,36 @@ def flat_palette(im, n, taken, mindist=48, taken_dist=32):
     return chosen
 
 
-def make_face(name):
+def mirror_left_half(im):
+    """Makes a face exactly symmetric (left half copied onto the right), so
+    small details such as pupils come out the same on both sides."""
+    w = im.width
+    half = im.crop((0, 0, (w + 1) // 2, im.height))
+    out = im.copy()
+    out.paste(half.transpose(Image.FLIP_LEFT_RIGHT), (w // 2, 0))
+    return out
+
+
+def make_face(name, mirror=False):
     pic = Indexed(64, 64)
     cream = pic.colour(CREAM)
     card_frame(pic, cream)
     src = crop_alpha(load(name))
+    if mirror:
+        src = mirror_left_half(src)
     # The card's cream and outline count as the art's cream and outline too
     shared = [CREAM, OUTLINE]
     colours = flat_palette(src, 16 - len(pic.pal), shared)
     idx = [pic.colour(CREAM), pic.colour(OUTLINE)] + [pic.colour(c) for c in colours]
-    flat = shrink_by_majority(src, ART_BOX, [pic.pal[i] for i in idx])
-    art = flat
+    # Smooth shrink, then each pixel takes the nearest of the art's colours
+    art = fit(src, ART_BOX, CARD_H - 8)
+    flat = Image.new("RGBA", art.size, CREAM + (255,))
+    flat.alpha_composite(art)
+    flat.putalpha(art.getchannel("A").point(lambda a: 255 if a >= 128 else 0))
     ox = CARD_X + (CARD_W - art.width) // 2
     oy = CARD_Y + (CARD_H - art.height) // 2
     pic.put_rgba(flat, ox, oy, idx)
     return pic
-
-
-def shrink_by_majority(src, box, palette):
-    """Shrinks flat-coloured art to fit box x box: each new pixel takes the
-    palette colour most of its source pixels are nearest to (no blending, so
-    small details keep their real colour instead of turning grey)."""
-    scale = min(box / src.width, box / src.height)
-    w, h = max(1, round(src.width * scale)), max(1, round(src.height * scale))
-    sw, sh = src.width, src.height
-    px = src.load()
-    cache = {}
-    # Dark outline pixels count more, or thin outlines would disappear
-    weights = [DARK_WEIGHT if sum(c) < 3 * 72 else 1 for c in palette]
-    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    for y in range(h):
-        for x in range(w):
-            x0, x1 = int(x * sw / w), max(int(x * sw / w) + 1, int((x + 1) * sw / w))
-            y0, y1 = int(y * sh / h), max(int(y * sh / h) + 1, int((y + 1) * sh / h))
-            votes, clear = {}, 0
-            for yy in range(y0, y1):
-                for xx in range(x0, x1):
-                    r, g, b, a = px[xx, yy]
-                    if a < 128:
-                        clear += 1
-                        continue
-                    if (r, g, b) not in cache:
-                        cache[(r, g, b)] = nearest((r, g, b), palette)
-                    k = cache[(r, g, b)]
-                    votes[k] = votes.get(k, 0) + weights[k]
-            if votes and sum(n for n in votes.values()) >= clear:
-                k = max(votes, key=votes.get)
-                out.putpixel((x, y), palette[k] + (255,))
-    return out
 
 
 def make_back():
@@ -295,7 +276,7 @@ def main():
         "card_krabby": make_face("krabby.png"),
         "card_venonat": make_face("venonat.png"),
         "card_poliwag": make_face("poliwag.png"),
-        "card_kadabra": make_face("kadabra.png"),
+        "card_kadabra": make_face("kadabra.png", mirror=True),
         "cursor": make_cursor(),
         "lives": make_lives(),
         "banner_perfect": make_banner("banner_perfect.png"),

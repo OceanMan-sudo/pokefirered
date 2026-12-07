@@ -37,7 +37,7 @@
 #define FLIP_SHRINK     30  // scale lost each frame: 256 -> 16 (0 would divide by zero)
 #define COMPARE_PAUSE   12  // frames between the second card opening and the ding or buzzer
 
-// Card positions: centres of the 64x64 sprites (the card is 52x58 inside it)
+// Card positions: centres of the 64x64 sprites (the card is 54x58 inside it)
 #define CARD_X(i)       (33 + ((i) % NUM_COLUMNS) * 58)
 #define CARD_Y(i)       (49 + ((i) / NUM_COLUMNS) * 62)
 
@@ -777,6 +777,9 @@ static void Task_CardMatch(u8 taskId)
         // switch) or the buzzer (the Cinnabar gym quiz)
         if (++sCardMatch->timer < COMPARE_PAUSE)
             break;
+        // The card flip sound has a higher priority than the ding and the
+        // buzzer, so while it is still playing they would be skipped
+        m4aMPlayStop(&gMPlayInfo_SE1);
         if (sCardMatch->cards[sCardMatch->firstPick] == sCardMatch->cards[sCardMatch->secondPick])
         {
             PlaySE(SE_PIN);
