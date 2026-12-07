@@ -19,7 +19,7 @@ script EffortValuesTrainer {
 script EffortValuesTrainer2 {
     lock
     faceplayer
-    msgbox(format("Training isn't just about leveling up. How you battle shapes your POKéMON's true potential! Defeating certain POKéMON makes your own grow stronger in different ways. A well-trained team isn't just strong. It's specialized."))
+    msgbox(format("Did you know that battling different kinds of POKéMON raises different stats? Battling GEODUDE raises DEFENSE, while battling MACHOP raises ATTACK. Keep that in mind when training your POKéMON!"))
     release
     end
 }
@@ -98,7 +98,7 @@ script VitaminFella {
 script CeladonBerrySeller {
     lock
     faceplayer
-    msgbox(format("Welcome to CELADON NUTRITION. What can I get for you?"))
+    msgbox(format("Welcome to the CELADON NUTRITION. What can I get for you?"))
     waitmessage
     pokemart(CeladonBerryStore)
     msgbox(format("Come back anytime!")) 
