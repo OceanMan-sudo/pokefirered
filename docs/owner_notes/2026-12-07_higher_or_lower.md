@@ -85,6 +85,8 @@ The owner's ten 128×128 icons (BT013 WEEDLE, BT020 RATICATE, BT025 PIKACHU, BT0
 
 ## Framed text boxes: mock-up (7 December)
 
+**Decision (owner, 7 December): not done; the text boxes stay as they are.** The mock-ups and the script are kept in case the idea comes back.
+
 The owner asked whether the text boxes could look like a "Pixel Casino" picture (maroon boxes with gold borders and ornaments), with a different trim for each game, the layout left to Claude, and a mock-up before any code. Nothing in the game has changed yet.
 
 | Screen | Mock-up |

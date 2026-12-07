@@ -26,8 +26,6 @@
 
 ## Suggested and not yet answered
 
-- Game Corner minigames: framed text boxes like the owner's "Pixel Casino" picture (7 December). Owner: a different trim for each game, layout up to Claude, mock-up before any code. Mock-ups made 7 December, **waiting for the owner's verdict**: [notes](docs/owner_notes/2026-12-07_higher_or_lower.md#framed-text-boxes-mock-up-7-december).
-
 
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
