@@ -1,6 +1,6 @@
 # Celadon Game Corner: CARD MATCH (7 December 2026)
 
-The first new Game Corner minigame, a card memory game like the one in New Super Mario Bros. For now it replaces the slot machine at (0, 10) (bottom left), as the owner asked; the other slot machines are unchanged.
+The first new Game Corner minigame, a card memory game like the one in New Super Mario Bros. It replaced the slot machine at (0, 10) first; after testing, the owner had all three usable machines on the left wall use it: (0, 7), (0, 9) and (0, 10) (the wall machines at (0, 6) and (0, 8) can't be reached: people stand in front of them). The slot machines in the middle and on the right are unchanged. They all have the same odds: the game picks a random odds setting for each play, whichever machine is used.
 
 ![Mock-up of the screen](2026-12-07_card_match_preview.png)
 

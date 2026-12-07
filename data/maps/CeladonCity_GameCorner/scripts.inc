@@ -467,8 +467,9 @@ CeladonCity_GameCorner_EventScript_UnusableSlotMachine3::
 	msgbox CeladonCity_GameCorner_Text_SomeonesKeys, MSGBOX_SIGN
 	end
 
-@ CARD MATCH (7 December 2026): the slot machine at (0, 10) plays the card
-@ memory game in src/card_match.c instead of the slots
+@ CARD MATCH (7 December 2026): the left-wall machines at (0, 7), (0, 9) and
+@ (0, 10) play the card memory game in src/card_match.c instead of the slots
+@ (SlotMachine0 and 1 are no longer used by the map)
 CeladonCity_GameCorner_EventScript_CardMatch::
 	lockall
 	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_EventScript_SlotMachineNoCoinCase
