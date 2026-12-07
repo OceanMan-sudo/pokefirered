@@ -35,6 +35,7 @@
 #define NO_BANNER       0xFF
 #define FLIP_FRAMES     8   // frames for a card to close (and again to open)
 #define FLIP_SHRINK     30  // scale lost each frame: 256 -> 16 (0 would divide by zero)
+#define FELT_SCROLL_SPEED 0x40 // 1/256ths of a pixel per frame, on both axes
 #define COMPARE_PAUSE   12  // frames between the second card opening and the ding or buzzer
 
 // Card positions: centres of the 64x64 sprites (the card is 54x58 inside it)
@@ -676,6 +677,10 @@ static void CB2_InitCardMatch(void)
 
 static void CB2_RunCardMatch(void)
 {
+    // The felt drifts diagonally, a quarter pixel each frame. Its 16x16
+    // pattern fits the 256x256 map exactly, so the wrap is seamless
+    ChangeBgX(1, FELT_SCROLL_SPEED, BG_COORD_ADD);
+    ChangeBgY(1, FELT_SCROLL_SPEED, BG_COORD_ADD);
     RunTasks();
     RunTextPrinters();
     AnimateSprites();

@@ -29,7 +29,7 @@ The owner changed two mistakes from 2× to 1× after a simulation showed that a 
 - After a game, A plays again (new shuffle, same bet if it still fits) and B leaves.
 - Chances left are three POKé BALLS at the top right; one turns grey for each mistake.
 - Sounds: card flip `SE_CARD_FLIP`; after a pause of 12 frames with both cards up, a match plays the ding of Lt. Surge's gym switches (`SE_PIN`) and a wrong pair the buzzer of the Cinnabar gym quiz (`SE_BOO`) (owner, 7 December); bet placed `SE_SHOP`; PERFECT plays the slots jackpot tune, a 3× win the slots win tune, the bet back `SE_SHOP`, BUST `SE_FAILURE`.
-- Screen: green table felt, dark text bars at the top and bottom like the DEXNAV. Cards are 54×58 with a gold rim: blue backs with the POKé BALL, cream fronts with the POKéMON.
+- Screen: green table felt (drifting slowly diagonally since 7 December, owner), dark text bars at the top and bottom like the DEXNAV. Cards are 54×58 with a gold rim: blue backs with the POKé BALL, cream fronts with the POKéMON.
 
 ## Changes after the first test (7 December)
 
