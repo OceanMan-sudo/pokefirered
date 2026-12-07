@@ -477,6 +477,18 @@ CeladonCity_GameCorner_EventScript_CardMatch::
 	checkcoins VAR_TEMP_1
 	goto_if_lt VAR_TEMP_1, 10, CeladonCity_GameCorner_EventScript_CardMatchNotEnoughCoins
 	goto_if_questlog EventScript_ReleaseEnd
+	@ Smiley face over the player, as for the slot machines
+	setfieldeffectargument 0, OBJ_EVENT_ID_PLAYER
+.ifdef BUGFIX
+	setfieldeffectargument 1, MAP_NUM(CELADON_CITY_GAME_CORNER)
+	setfieldeffectargument 2, MAP_GROUP(CELADON_CITY_GAME_CORNER)
+.else
+	@ Map num/group were provided in the wrong order
+	setfieldeffectargument 1, MAP_GROUP(CELADON_CITY_GAME_CORNER)
+	setfieldeffectargument 2, MAP_NUM(CELADON_CITY_GAME_CORNER)
+.endif
+	dofieldeffect FLDEFF_SMILEY_FACE_ICON
+	waitfieldeffect FLDEFF_SMILEY_FACE_ICON
 	fadescreen FADE_TO_BLACK
 	special PlayCardMatch
 	waitstate

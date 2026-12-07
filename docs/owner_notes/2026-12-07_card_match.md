@@ -38,6 +38,7 @@ The owner tested the first version: it played as designed. Fixed afterwards:
 - A garbled picture flashed when the game opened: for a frame the screen showed the field's old message box still in video memory. Now everything is drawn and every colour starts black before the screen is switched on.
 - Card colours: KRABBY's and KADABRA's eye whites had turned cream, POLIWAG had lost its pink mouth and KADABRA its pink star, and VENONAT's feet were greyish. The cards now use the art's own flat colours (white kept apart from the card's cream). VENONAT's feet now match the art (tan, 232/200/128).
 - Second round (owner: no chime on a match, cards looked lower quality, KADABRA's pupils didn't match): a "majority colour" shrink tried in between looked jagged and was dropped; the art is shrunk smoothly again, now a little larger (up to 46×50 on a 54×58 card, the rim the same). KADABRA is made from its left half mirrored, so both eyes match. The ding and buzzer were being skipped because the card flip sound has a higher priority and was still playing; it is now stopped first.
+- Third round (owner): the machine now just says "A card matching game! Want to play?" (the rules message is gone), and YES shows the smiley face over the player, exactly as the slot machines do.
 - The highest bet is always 500 (see above), and the ding and buzzer were added.
 
 ## Art

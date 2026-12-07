@@ -148,12 +148,7 @@ CeladonCity_GameCorner_Text_SomeonesKeys::
 
 
 CeladonCity_GameCorner_Text_CardMatchWantToPlay::
-    .string "CARD MATCH! Find the four pairs\n"
-    .string "of POKéMON cards.\p"
-    .string "No mistakes pays 5 times your bet,\n"
-    .string "one mistake 3 times, two mistakes\l"
-    .string "gets your bet back.\p"
-    .string "Three mistakes and you lose it!\n"
+    .string "A card matching game!\n"
     .string "Want to play?$"
 
 CeladonCity_GameCorner_Text_CardMatchNotEnoughCoins::
