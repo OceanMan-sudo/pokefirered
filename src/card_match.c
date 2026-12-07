@@ -677,9 +677,9 @@ static void CB2_InitCardMatch(void)
 
 static void CB2_RunCardMatch(void)
 {
-    // The felt drifts diagonally, a quarter pixel each frame. Its 16x16
-    // pattern fits the 256x256 map exactly, so the wrap is seamless
-    ChangeBgX(1, FELT_SCROLL_SPEED, BG_COORD_ADD);
+    // The felt drifts up and to the right, a quarter pixel each frame. Its
+    // 16x16 pattern fits the 256x256 map exactly, so the wrap is seamless
+    ChangeBgX(1, FELT_SCROLL_SPEED, BG_COORD_SUB);
     ChangeBgY(1, FELT_SCROLL_SPEED, BG_COORD_ADD);
     RunTasks();
     RunTextPrinters();
