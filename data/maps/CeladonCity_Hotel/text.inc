@@ -16,3 +16,14 @@ CeladonCity_Hotel_Text_SisBroughtMeOnVacation::
     .string "Yippee! I'm on vacation!\n"
     .string "My sis brought me along! Awesome!$"
 
+CeladonCity_Hotel_Text_RockerGivePPMax::
+    .string "Some hotels let you rent a room for\n"
+    .string "just a few hours. That can come in\l"
+    .string "handy late at night!\p"
+    .string "This place is a little classier,\n"
+    .string "though. I don't think I'll be\l"
+    .string "needing this tonight.\p"
+    .string "Here you go, kid!$"
+
+CeladonCity_Hotel_Text_RockerAfter::
+    .string "Nothing beats a good night's sleep!$"

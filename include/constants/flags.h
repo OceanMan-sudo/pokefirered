@@ -225,7 +225,7 @@
 #define FLAG_ROUTE8_NURSE_MET    0x0CF // was FLAG_0x0CF: Route 8 farm NURSE has explained the sick MILTANK once
 #define FLAG_ROUTE8_JENNY_ASKED  0x0D0 // was FLAG_0x0D0: Route 8 OFFICER JENNY has given her request once
 #define FLAG_GOT_DEPT_STORE_TM01 0x0D1 // was FLAG_0x0D1: Celadon Dept. Store 2F former TM clerk gave TM01 FOCUS PUNCH
-#define FLAG_0x0D2               0x0D2
+#define FLAG_GOT_HOTEL_PP_MAX    0x0D2
 #define FLAG_0x0D3               0x0D3
 #define FLAG_0x0D4               0x0D4
 #define FLAG_0x0D5               0x0D5
