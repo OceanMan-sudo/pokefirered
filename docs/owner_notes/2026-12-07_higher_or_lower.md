@@ -82,3 +82,21 @@ The owner's ten 128×128 icons (BT013 WEEDLE, BT020 RATICATE, BT025 PIKACHU, BT0
 
 - Not built or tested: this chat had no GBA compiler. The C code was checked with the PC compiler and the card drawing with a small PC test (equal chances; never the same POKéMON or BST).
 - The card art's source should be confirmed for [CREDITS.md](../../CREDITS.md) before release.
+
+## Framed text boxes: mock-up (7 December)
+
+The owner asked whether the text boxes could look like a "Pixel Casino" picture (maroon boxes with gold borders and ornaments), with a different trim for each game, the layout left to Claude, and a mock-up before any code. Nothing in the game has changed yet.
+
+| Screen | Mock-up |
+|---|---|
+| HIGHER OR LOWER, after a right guess | ![](2026-12-07_frames_hol.png) |
+| HIGHER OR LOWER, first guess (CASH OUT grey) | ![](2026-12-07_frames_hol_first_guess.png) |
+| CARD MATCH | ![](2026-12-07_frames_card_match.png) |
+
+Drawn by `dev_scripts/card_match/mock_frames.py` with the game's own font, card art and felt, at the GBA's 240×160 (shown 3× size).
+
+- **Trims:** HIGHER OR LOWER maroon with gold; CARD MATCH navy with silver (to go with the blue card backs).
+- **Every box:** a dark outline, a light trim line and a darker line inside along the top and left, with cut corners. Bars: a stud at each end. BST plates: a diamond at each end. PAYOUT plate: a small curl at each end. Menu: a gold pointer in place of ▶; plain frame (corner studs crowded HIGHER and CASH OUT).
+- **Space:** the font's capitals use rows 3–11 of its 16-pixel line and the tails of g and y reach row 13, so with the text one pixel higher a 3-pixel top and 2-pixel bottom border fit the current 16-pixel bars. The bars stay the same size.
+- **Layout change (HIGHER OR LOWER only):** the BST plates grow from 7 to 8 tiles so the diamonds clear "BST 320" (42 pixels wide); the cards move 4 pixels out (x 56 and 192) to stay centred over them; the menu grows from 8 to 9 tiles.
+- **How it would be built:** each game's text windows get their own 16-colour palette (fill, text, shadow, outline, trim, dark trim, grey for CASH OUT), and the shared code draws the frame and ornaments into each window's pixels before the text. No change to the tilemap or the sprites.

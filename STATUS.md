@@ -26,7 +26,7 @@
 
 ## Suggested and not yet answered
 
-- Game Corner minigames: maroon-and-gold framed text boxes like the owner's "Pixel Casino" picture (7 December). Moderate job, done once in the shared code; offered a GBA-size mock-up first. Open: both games or HIGHER OR LOWER only, and whether the bars grow taller.
+- Game Corner minigames: framed text boxes like the owner's "Pixel Casino" picture (7 December). Owner: a different trim for each game, layout up to Claude, mock-up before any code. Mock-ups made 7 December, **waiting for the owner's verdict**: [notes](docs/owner_notes/2026-12-07_higher_or_lower.md#framed-text-boxes-mock-up-7-december).
 
 
 
