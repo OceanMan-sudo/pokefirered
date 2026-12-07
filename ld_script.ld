@@ -166,6 +166,7 @@ SECTIONS {
         src/debug_menu.o(.text);
         src/level_cap.o(.text);
         src/dexnav.o(.text);
+        src/card_match.o(.text);
         src/battle_anim_effects_1.o(.text);
         src/battle_anim_effects_2.o(.text);
         src/battle_anim_water.o(.text);
@@ -480,6 +481,7 @@ SECTIONS {
         src/debug_menu.o(.rodata);
         src/level_cap.o(.rodata);
         src/dexnav.o(.rodata);
+        src/card_match.o(.rodata);
         src/battle_anim_effects_1.o(.rodata);
         src/battle_anim_effects_2.o(.rodata);
         src/battle_anim_water.o(.rodata);

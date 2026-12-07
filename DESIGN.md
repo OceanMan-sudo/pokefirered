@@ -478,6 +478,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 - Cerulean City's Berry Powder man sells the four herbal medicines instead of running the Berry Crush exchange.
 - Oak's Aide removed from Vermilion City.
 - Routes 12 and 13 now have rain.
+- **Celadon Game Corner CARD MATCH** (owner, 7 December): the slot machine at (0, 10) plays a memory game instead. Bet 10–500 coins (a multiple of 10; never more than you have, and small enough that the best payout fits in the COIN CASE), then find four pairs among eight face-down cards (KRABBY, VENONAT, POLIWAG, KADABRA), shuffled each game. Mistakes allowed: 3. Payout: no mistakes 5× the bet (PERFECT!), one 3× (WINNER!), two 1×, the bet back (WINNER!), three nothing (BUST!). The bet is taken when the cards are dealt, and the game can't be left once it starts. Details in [the notes](docs/owner_notes/2026-12-07_card_match.md).
 
 ### 18 new maps
 | Map | Contents | State |

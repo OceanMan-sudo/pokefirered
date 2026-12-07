@@ -8,5 +8,7 @@ Credit these in the hack's release notes. Add a line whenever outside art or cod
 | Kanto and Johto overworld sheets | PORYGON, HOPPIP, SKIPLOOM, JUMPLUFF, OCTILLERY, FLAREON, BUTTERFREE, MR. MIME, TEDDIURSA, RATTATA, BEEDRILL, GROWLITHE, MILTANK, TAUROS and EXEGGCUTE overworld sprites | Dragoon (TSR) |
 | Card shop owner overworld sprite (`card_shop_owner.png`, from a sheet named Anime_NPC_40) | Route 5 card shop owner | Unknown: from the owner's files; find the artist before release |
 | Farm sheet (house) and farmhouse interior sheet (owner's files; names look like DeviantArt downloads) | Route 8 farmhouse: outside in the Lavender tileset, room in the `farmhouse` tileset | Unknown: find the artist before release |
+| CARD MATCH card art: KRABBY, VENONAT, POLIWAG and KADABRA icons (files BT098, BT048, BT060, BT064) and a POKé BALL icon (BT000), shrunk for the GBA | Game Corner CARD MATCH card faces, card back and the chances left | From the owner's files; the BT numbering suggests Pokémon Battle Trozei icons (Game Freak / Genius Sonority): confirm before release |
+| CARD MATCH PERFECT!, WINNER! and BUST! banners | Game Corner CARD MATCH results | Owner-supplied images; artist unknown: confirm before release |
 | Dynamic multichoice (`sbird_multichoice` branch) | Script menus | RavePossum |
 | POLICEMAN battle picture (`policeman_front_pic.png`, from `Spr_DP_Officer.png`) | Route 8 POLICEMEN | Pokémon Diamond and Pearl (Game Freak); sprite rip from the owner's files, ripper unknown: find before release |

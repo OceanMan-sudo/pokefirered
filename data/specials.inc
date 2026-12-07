@@ -481,4 +481,5 @@ gSpecials::
 	def_special DebugMenu_SetUpWildBattle
 	def_special DebugMenu_RememberTrainer
 	def_special DebugMenu_RestoreTrainer
+	def_special PlayCardMatch
 gSpecialsEnd::

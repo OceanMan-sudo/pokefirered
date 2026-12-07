@@ -1,0 +1,294 @@
+#!/usr/bin/env python3
+"""Makes the Game Corner card match graphics (graphics/card_match/).
+
+Sources are in dev_scripts/card_match/source/ (art supplied by the owner,
+7 December 2026; the banners were halved in size before being stored).
+Every output is a 4-bit indexed PNG with its own 16-colour palette,
+colour 0 transparent, which the build turns into .4bpp and .gbapal.
+
+    python3 dev_scripts/card_match/make_gfx.py [preview.png]
+
+Card layout (must match src/card_match.c): each card is drawn in a 64x64
+sprite, the card itself being 52x58 at (6, 3).
+"""
+import os
+import sys
+from PIL import Image, ImageDraw
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(HERE, "source")
+OUT = os.path.join(HERE, "..", "..", "graphics", "card_match")
+
+CARD_X, CARD_Y, CARD_W, CARD_H = 6, 3, 52, 58
+ART_BOX = 44
+TRANSPARENT = (255, 0, 255)
+
+OUTLINE = (40, 40, 56)
+GOLD = (248, 200, 64)
+GOLD_DARK = (192, 136, 32)
+CREAM = (248, 240, 216)
+BLUE = (40, 72, 160)
+BLUE_LIGHT = (72, 112, 200)
+
+
+def gba(c):
+    """Rounds a colour to what the GBA can show (5 bits a channel)."""
+    return tuple((v >> 3) << 3 for v in c[:3])
+
+
+def load(name):
+    return Image.open(os.path.join(SRC, name)).convert("RGBA")
+
+
+def crop_alpha(im):
+    return im.crop(im.getchannel("A").point(lambda a: 255 if a >= 64 else 0).getbbox())
+
+
+def fit(im, w, h, method=Image.LANCZOS):
+    scale = min(w / im.width, h / im.height)
+    size = (max(1, round(im.width * scale)), max(1, round(im.height * scale)))
+    # premultiplied, so transparent pixels don't bleed into the edges
+    return im.convert("RGBa").resize(size, method).convert("RGBA")
+
+
+def quantize_rgb(pixels_img, n):
+    """Returns up to n colours that best cover an RGB image."""
+    q = pixels_img.quantize(colors=n, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    pal = q.getpalette()[: 3 * n]
+    used = sorted(set(q.get_flattened_data()))
+    return [gba(tuple(pal[3 * i: 3 * i + 3])) for i in used]
+
+
+def nearest(c, palette):
+    best, bi = None, 0
+    for i, p in enumerate(palette):
+        d = (c[0] - p[0]) ** 2 * 3 + (c[1] - p[1]) ** 2 * 4 + (c[2] - p[2]) ** 2 * 2
+        if best is None or d < best:
+            best, bi = d, i
+    return bi
+
+
+class Indexed:
+    """A 16-colour picture: index 0 is transparent."""
+
+    def __init__(self, w, h):
+        self.w, self.h = w, h
+        self.px = [[0] * w for _ in range(h)]
+        self.pal = [TRANSPARENT]
+
+    def colour(self, c):
+        c = gba(c)
+        if c in self.pal[1:]:
+            return self.pal.index(c, 1)
+        if len(self.pal) >= 16:
+            raise ValueError("more than 15 colours")
+        self.pal.append(c)
+        return len(self.pal) - 1
+
+    def put_rgba(self, im, ox, oy, palette_indices):
+        """Draws an RGBA picture, mapping colours to the given indices."""
+        cols = [self.pal[i] for i in palette_indices]
+        for y in range(im.height):
+            for x in range(im.width):
+                r, g, b, a = im.getpixel((x, y))
+                if a >= 128:
+                    self.px[oy + y][ox + x] = palette_indices[nearest((r, g, b), cols)]
+
+    def save(self, path):
+        img = Image.new("P", (self.w, self.h))
+        pal = []
+        for c in self.pal + [(0, 0, 0)] * (16 - len(self.pal)):
+            pal += list(c)
+        img.putpalette(pal)
+        img.putdata([v for row in self.px for v in row])
+        img.save(path, bits=4)
+        return img
+
+
+def add_quantized(pic, im, n, background=None):
+    """Picks up to n colours for an RGBA picture and adds them to pic."""
+    if background is not None:
+        flat = Image.new("RGBA", im.size, background + (255,))
+        flat.alpha_composite(im)
+        flat.putalpha(im.getchannel("A").point(lambda a: 255 if a >= 128 else 0))
+        im = flat
+    opaque = [p[:3] for p in im.get_flattened_data() if p[3] >= 128]
+    strip = Image.new("RGB", (len(opaque), 1))
+    strip.putdata(opaque)
+    return im, [pic.colour(c) for c in quantize_rgb(strip, n)]
+
+
+def card_frame(pic, fill):
+    """Draws the card: dark outline, gold rim, rounded corners."""
+    outline, gold, gold_dark = pic.colour(OUTLINE), pic.colour(GOLD), pic.colour(GOLD_DARK)
+    x0, y0, x1, y1 = CARD_X, CARD_Y, CARD_X + CARD_W - 1, CARD_Y + CARD_H - 1
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            dx = min(x - x0, x1 - x)
+            dy = min(y - y0, y1 - y)
+            if dx + dy < 2:  # rounded corner
+                continue
+            if dx == 0 or dy == 0 or dx + dy == 2:
+                v = outline
+            elif dx <= 2 or dy <= 2:
+                v = gold_dark if (dx == 2 or dy == 2) else gold
+            else:
+                v = fill
+            pic.px[y][x] = v
+
+
+def make_face(name):
+    pic = Indexed(64, 64)
+    cream = pic.colour(CREAM)
+    card_frame(pic, cream)
+    art = fit(crop_alpha(load(name)), ART_BOX, ART_BOX)
+    art, idx = add_quantized(pic, art, 16 - len(pic.pal), CREAM)
+    ox = CARD_X + (CARD_W - art.width) // 2
+    oy = CARD_Y + (CARD_H - art.height) // 2
+    pic.put_rgba(art, ox, oy, idx)
+    return pic
+
+
+def make_back():
+    pic = Indexed(64, 64)
+    blue, light = pic.colour(BLUE), pic.colour(BLUE_LIGHT)
+    card_frame(pic, blue)
+    # diagonal lattice inside the rim
+    for y in range(CARD_Y + 3, CARD_Y + CARD_H - 3):
+        for x in range(CARD_X + 3, CARD_X + CARD_W - 3):
+            if pic.px[y][x] == blue and ((x + y) % 8 == 0 or (x - y) % 8 == 0):
+                pic.px[y][x] = light
+    ball = fit(crop_alpha(load("pokeball.png")), 32, 32)
+    ball, idx = add_quantized(pic, ball, 16 - len(pic.pal), BLUE)
+    ox = CARD_X + (CARD_W - ball.width) // 2
+    oy = CARD_Y + (CARD_H - ball.height) // 2
+    pic.put_rgba(ball, ox, oy, idx)
+    return pic
+
+
+def make_cursor():
+    pic = Indexed(64, 64)
+    red, white = pic.colour((248, 48, 48)), pic.colour((248, 248, 248))
+    x0, y0, x1, y1 = CARD_X - 3, CARD_Y - 3, CARD_X + CARD_W + 2, CARD_Y + CARD_H + 2
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            dx = min(x - x0, x1 - x)
+            dy = min(y - y0, y1 - y)
+            if dx + dy < 3:
+                continue
+            if dx <= 1 or dy <= 1 or dx + dy <= 4:
+                pic.px[y][x] = red
+            elif dx == 2 or dy == 2 or dx + dy == 5:
+                pic.px[y][x] = white
+    return pic
+
+
+def make_lives():
+    """16x32: a POKé BALL (chance left) above a grey one (chance used)."""
+    pic = Indexed(16, 32)
+    ball = fit(crop_alpha(load("pokeball.png")), 14, 14)
+    flat, idx = add_quantized(pic, ball, 7)
+    ox, oy = (16 - flat.width) // 2, (16 - flat.height) // 2
+    pic.put_rgba(flat, ox, oy, idx)
+    for y in range(16):
+        for x in range(16):
+            v = pic.px[y][x]
+            if v:
+                r, g, b = pic.pal[v]
+                lum = int(0.3 * r + 0.59 * g + 0.11 * b) // 2 + 40
+                pic.px[16 + y][x] = pic.colour((lum, lum, lum))
+    return pic
+
+
+def make_banner(name):
+    """192x32, stored as three 64x32 pieces stacked (left, middle, right)."""
+    pic = Indexed(64, 96)
+    art = fit(crop_alpha(load(name)), 192, 32)
+    full = Image.new("RGBA", (192, 32), (0, 0, 0, 0))
+    full.alpha_composite(art, ((192 - art.width) // 2, (32 - art.height) // 2))
+    flat, idx = add_quantized(pic, full, 15)
+    for part in range(3):
+        piece = flat.crop((part * 64, 0, part * 64 + 64, 32))
+        pic.put_rgba(piece, 0, part * 32, idx)
+    return pic
+
+
+def make_felt():
+    """16x16 (four BG tiles) of green table felt with a diamond pattern."""
+    pic = Indexed(16, 16)
+    base, dark, light = pic.colour((24, 104, 56)), pic.colour((16, 80, 40)), pic.colour((40, 128, 72))
+    for y in range(16):
+        for x in range(16):
+            v = base
+            if (x + y) % 16 == 0 or (x - y) % 16 == 0:
+                v = dark
+            elif (x + y) % 16 == 1 and (x - y) % 16 == 15:
+                v = light
+            pic.px[y][x] = v
+    pic.px[8][0] = light
+    pic.px[0][8] = light
+    return pic
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    outputs = {
+        "card_back": make_back(),
+        "card_krabby": make_face("krabby.png"),
+        "card_venonat": make_face("venonat.png"),
+        "card_poliwag": make_face("poliwag.png"),
+        "card_kadabra": make_face("kadabra.png"),
+        "cursor": make_cursor(),
+        "lives": make_lives(),
+        "banner_perfect": make_banner("banner_perfect.png"),
+        "banner_winner": make_banner("banner_winner.png"),
+        "banner_bust": make_banner("banner_bust.png"),
+        "felt": make_felt(),
+    }
+    imgs = {}
+    for name, pic in outputs.items():
+        imgs[name] = pic.save(os.path.join(OUT, name + ".png"))
+        print(f"{name}.png  {pic.w}x{pic.h}  {len(pic.pal) - 1} colours")
+
+    if len(sys.argv) > 1:
+        preview(imgs, sys.argv[1])
+
+
+def preview(imgs, path):
+    """A mock-up of the game screen, three times size."""
+    scr = Image.new("RGB", (240, 160))
+    felt = imgs["felt"].convert("RGB")
+    for y in range(0, 160, 16):
+        for x in range(0, 240, 16):
+            scr.paste(felt, (x, y))
+    d = ImageDraw.Draw(scr)
+    d.rectangle((0, 0, 239, 15), fill=(72, 72, 72))
+    d.rectangle((0, 144, 239, 159), fill=(72, 72, 72))
+    d.text((4, 2), "COINS 1230   BET 100", fill=(255, 255, 255))
+    d.text((4, 146), "Pick a card!", fill=(255, 255, 255))
+
+    def sprite(name, x, y, frame_h=None, frame=0):
+        im = imgs[name].convert("RGBA")
+        if frame_h:
+            im = im.crop((0, frame * frame_h, im.width, (frame + 1) * frame_h))
+        mask = Image.new("L", im.size, 0)
+        mask.putdata([0 if p == 0 else 255 for p in imgs[name].crop(
+            (0, frame * (frame_h or 0), im.width, frame * (frame_h or 0) + im.height)).get_flattened_data()])
+        scr.paste(im, (x, y), mask)
+
+    faces = ["card_back", "card_krabby", "card_back", "card_venonat",
+             "card_poliwag", "card_back", "card_kadabra", "card_back"]
+    for i, f in enumerate(faces):
+        cx = 33 + (i % 4) * 58
+        cy = 49 + (i // 4) * 62
+        sprite(f, cx - 32, cy - 32)
+    sprite("cursor", 33 + 58 - 32, 49 - 32)
+    for i in range(3):
+        sprite("lives", 184 + i * 18 - 8, 0, 16, 1 if i == 2 else 0)
+    for part in range(3):
+        sprite("banner_perfect", 24 + part * 64, 64, 32, part)
+    scr.resize((720, 480), Image.NEAREST).save(path)
+
+
+if __name__ == "__main__":
+    main()

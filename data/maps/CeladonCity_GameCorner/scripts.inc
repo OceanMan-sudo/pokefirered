@@ -466,3 +466,24 @@ CeladonCity_GameCorner_EventScript_UnusableSlotMachine2::
 CeladonCity_GameCorner_EventScript_UnusableSlotMachine3::
 	msgbox CeladonCity_GameCorner_Text_SomeonesKeys, MSGBOX_SIGN
 	end
+
+@ CARD MATCH (7 December 2026): the slot machine at (0, 10) plays the card
+@ memory game in src/card_match.c instead of the slots
+CeladonCity_GameCorner_EventScript_CardMatch::
+	lockall
+	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_EventScript_SlotMachineNoCoinCase
+	msgbox CeladonCity_GameCorner_Text_CardMatchWantToPlay, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_EventScript_DontPlaySlotMachine
+	checkcoins VAR_TEMP_1
+	goto_if_lt VAR_TEMP_1, 10, CeladonCity_GameCorner_EventScript_CardMatchNotEnoughCoins
+	goto_if_questlog EventScript_ReleaseEnd
+	fadescreen FADE_TO_BLACK
+	special PlayCardMatch
+	waitstate
+	releaseall
+	end
+
+CeladonCity_GameCorner_EventScript_CardMatchNotEnoughCoins::
+	msgbox CeladonCity_GameCorner_Text_CardMatchNotEnoughCoins
+	releaseall
+	end
