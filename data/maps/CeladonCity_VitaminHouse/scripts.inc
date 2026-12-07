@@ -188,44 +188,50 @@ CeladonVitaminSeller::
 # 121 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
 CeladonBerryStore::
 # 122 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_MOOMOO_MILK
+    .2byte ITEM_POMEG_BERRY
 # 123 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_LAVA_COOKIE
+    .2byte ITEM_KELPSY_BERRY
 # 124 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_BERRY_JUICE
+    .2byte ITEM_QUALOT_BERRY
 # 125 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_NONE
+    .2byte ITEM_HONDEW_BERRY
 # 126 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    release
+    .2byte ITEM_GREPA_BERRY
 # 127 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    end
+    .2byte ITEM_TAMATO_BERRY
 # 128 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-
-# 129 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .align 2
-# 130 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-CeladonVitaminStore::
-# 131 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_HP_UP
-# 132 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_PROTEIN
-# 133 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_IRON
-# 134 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_CARBOS
-# 135 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_CALCIUM
-# 136 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_ZINC
-# 137 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_PP_UP
-# 138 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
-    .2byte ITEM_PP_MAX
-# 139 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
     .2byte ITEM_NONE
-# 140 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+# 129 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
     release
+# 130 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    end
+# 131 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+
+# 132 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .align 2
+# 133 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+CeladonVitaminStore::
+# 134 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .2byte ITEM_HP_UP
+# 135 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .2byte ITEM_PROTEIN
+# 136 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .2byte ITEM_IRON
+# 137 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .2byte ITEM_CARBOS
+# 138 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .2byte ITEM_CALCIUM
+# 139 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .2byte ITEM_ZINC
+# 140 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .2byte ITEM_PP_UP
 # 141 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .2byte ITEM_PP_MAX
+# 142 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    .2byte ITEM_NONE
+# 143 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
+    release
+# 144 "data/maps/CeladonCity_VitaminHouse/scripts.pory"
     end
 
 VitaminHouseMan_Text_0:
