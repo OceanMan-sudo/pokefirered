@@ -416,7 +416,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
-- [ ] Celadon City cleanup (6 December; **tested 6 December**). One follow-up: the EXEGGCUTE at (25, 19) beside the old man behind the pond should no longer show a (glitched) reflection in the pond; everything else passed.
+- [x] Celadon City cleanup (6 December; **tested 6 December**, including the EXEGGCUTE with no reflection in the pond).
 - [x] Celadon Poké Ball shop (6 December; **tested 6 December**). The clerk lists QUICK BALL (1000) after ULTRA BALL and LUXURY BALL (3000) last. The new COOLTRAINER♀ at (9, 6) talks about the DEPT. STORE; read every line in the shop for text running off the box; CLEFAIRY cries and says "CLEFAIRY: Clef-fairy!".
 - [ ] Celadon Restaurant BEAUTY (6 December). Talk to her at (9, 6): the bent spoon lines, then the TWISTEDSPOON; talking again: "Waiter! Where's my silverware? What's taking so long?". With a full Bag she keeps it and offers again next time.
 - [ ] Celadon Hotel ROCKER (6 December). Talk to him at (12, 3): his hotel line, then a PP MAX, then "Nothing beats a good night's sleep!"; talking again gives only that last line. With a full Bag he keeps it and offers again next time.
