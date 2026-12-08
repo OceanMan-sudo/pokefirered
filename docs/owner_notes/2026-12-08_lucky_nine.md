@@ -56,9 +56,25 @@ When the round ends every face-down card turns over to show where the rest were.
 - **Input** is ignored while a card turns and while a banner shows; the payout is paid once.
 - **Shared code:** add the JACKPOT! banner without changing how CARD MATCH and HIGHER OR LOWER call the result screen, so both play exactly as before. The new card back, cursor and fronts are LUCKY NINE's own files.
 - After the VOLTORB's SELF-DESTRUCT finishes, the bottom bar says "VOLTORB used SELF-DESTRUCT!" and the other cards turn over before BUST! shows.
-- The machine says "A lucky card game! Watch out for VOLTORB! Want to play?".
+- The machine says "LUCKY NINE! Watch out for VOLTORB! Want to play?" (owner, after testing 8 December: start with the name).
 - **Files:** `src/lucky_nine.c`, `include/lucky_nine.h`, `graphics/lucky_nine/` (made by `make_gfx.py`; details in [SYSTEMS.md](../../SYSTEMS.md)). The owner's art is in `dev_scripts/card_match/source/` (`wobbuffet`, `koffing`, `arbok`, `meowth`, `voltorb`: icons BT202, BT109, BT024, BT052, BT100; `rocket_logo.png`; `banner_jackpot.png`, stored at half size like the other banners).
 
 ## Art
 
 To change it: replace a file in `dev_scripts/card_match/source/` and run `python3 dev_scripts/card_match/make_gfx.py`, then `make`.
+
+## Side panel restyle: mock-ups (8 December, after testing)
+
+The owner tested LUCKY NINE and found the grey panel on the right bland: detach it from the top bar and give it a casino look. Nothing in the game has changed yet; **waiting on the owner to pick a style**.
+
+| Style | Mock-up |
+|---|---|
+| A, marquee: black panel, gold frame with light bulbs (they could blink in a chase), red CASH OUT button | ![](2026-12-08_lucky_nine_panel_a_marquee.png) |
+| A with the cursor on CASH OUT (the card frame hides, gold diamonds either side) | ![](2026-12-08_lucky_nine_panel_a_cash_out.png) |
+| B, velvet: burgundy panel, gold trim with diamonds, gold CASH OUT button | ![](2026-12-08_lucky_nine_panel_b_velvet.png) |
+| B at the start of a round (CASH OUT grey) | ![](2026-12-08_lucky_nine_panel_b_grey.png) |
+
+Drawn by `dev_scripts/card_match/mock_l9_panel.py` with the game's font and LUCKY NINE's real cards and felt.
+
+- **Both:** the panel starts 8 pixels below the top bar (rows 3–14) and the PAYOUT line moves inside it under a gold divider; the CASH OUT button sits on the felt below (rows 15–17). Values in gold, BUST in red, names white; a POKéMON's line still greys once all of it are found. Lines are 14 pixels apart instead of 16 so everything fits.
+- **How it would be built:** the panel and button get their own 16-colour palette, and the frame, bulbs and divider are drawn into the windows' pixels before the text. Blinking bulbs would swap two palette colours every few frames. No change to the cards, the other games or the shared code.
