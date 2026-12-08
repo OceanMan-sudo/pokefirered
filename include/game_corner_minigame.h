@@ -2,7 +2,7 @@
 #define GUARD_GAME_CORNER_MINIGAME_H
 
 // Parts shared by the Celadon Game Corner minigames (CARD MATCH and HIGHER OR
-// LOWER, 7 December 2026): the screen (text bars and scrolling felt), the bet,
+// LOWER, 7 December 2026; LUCKY NINE, 8 December): the screen (text bars and scrolling felt), the bet,
 // the COIN CASE limits, the cards and their turning-over animation, the result
 // banners and the payout. Each game keeps only its own rules and card fronts.
 
@@ -54,7 +54,7 @@ enum {
 #define GCM_WINDOW_FREE_BLOCK 0x079 // first tile free for a game's own windows
 
 enum {
-    GCM_BANNER_PERFECT,
+    GCM_BANNER_JACKPOT, // was PERFECT! until 8 December 2026
     GCM_BANNER_WINNER,
     GCM_BANNER_BUST,
 };
@@ -99,7 +99,7 @@ void GameCornerMinigame_PrintCoinMessage(const u8 *text, u16 coins);
 bool8 GameCornerMinigame_StartBetting(struct GameCornerMinigame *gcm);
 void GameCornerMinigame_HandleBetInput(struct GameCornerMinigame *gcm);
 void GameCornerMinigame_PlaceBet(struct GameCornerMinigame *gcm);
-void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier, bool8 perfect);
+void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier, bool8 jackpot);
 void GameCornerMinigame_HideBanner(struct GameCornerMinigame *gcm);
 
 void GameCornerMinigame_SetSpriteGfx(u8 spriteId, u16 tag);

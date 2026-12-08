@@ -48,7 +48,7 @@ The payout includes the bet. The owner's first table was 1× / 2× / 3× / 4× /
 | 2 (cash out) | 1× (the bet back) | WINNER! |
 | 3 (cash out) | 2× | WINNER! |
 | 4 (cash out) | 3× | WINNER! |
-| 5 (automatic) | 5× | PERFECT! |
+| 5 (automatic) | 5× | JACKPOT! (PERFECT! until 8 December) |
 
 Winnings past 9999 coins are lost, as in CARD MATCH and the slots.
 
@@ -65,7 +65,7 @@ Winnings past 9999 coins are lost, as in CARD MATCH and the slots.
 - HIGHER, LOWER and CASH OUT are a small menu between the two cards (Up/Down and A), so a stray press can't make a guess.
 - Under each card a dark plate shows "BST 320"; under the face-down card it shows "BST ???".
 - A plate below shows the bet's value now ("PAYOUT") and after one more right guess ("NEXT").
-- Sounds as in CARD MATCH: card flip, then the ding (`SE_PIN`) for a right guess and the buzzer (`SE_BOO`) for a wrong one; the PERFECT, WINNER and BUST tunes are CARD MATCH's.
+- Sounds as in CARD MATCH: card flip, then the ding (`SE_PIN`) for a right guess and the buzzer (`SE_BOO`) for a wrong one; the JACKPOT, WINNER and BUST tunes are CARD MATCH's.
 - After a BUST, A plays again with the same bet and B leaves, as in CARD MATCH.
 - Before the bet both cards are face down ("BST ???" under both), so the first card can't sway the bet; the left card turns over once the bet is placed.
 - After a right guess the answer stays up a moment, then both cards turn at once: the revealed POKéMON is now on the left and a new card is face down on the right, and the menu offers CASH OUT. Choosing HIGHER or LOWER again is carrying on.

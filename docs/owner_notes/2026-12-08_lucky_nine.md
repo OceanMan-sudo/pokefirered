@@ -2,12 +2,12 @@
 
 The third new Game Corner minigame: nine face-down cards, turn them over one at a time to build a payout, cash out before a VOLTORB. It shares the bet screen, coin limits, banners, cards, felt and play-again steps with [CARD MATCH](2026-12-07_card_match.md) and [HIGHER OR LOWER](2026-12-07_higher_or_lower.md).
 
-**State (8 December):** rules and layout decided; **waiting on the owner** to approve the build and to send a Team Rocket logo for the card backs. No game code changed yet. The owner's art is stored in `dev_scripts/card_match/source/` (`arbok.png`, `koffing.png`, `meowth.png`, `wobbuffet.png`, `voltorb.png`: icons BT024, BT109, BT052, BT202, BT100; `banner_jackpot.png`, the gold JACKPOT! banner, stored at half size like the others).
+**State (8 December):** built (owner approved the plan); **not yet built into a ROM or tested** (this chat had no GBA compiler; the C code was checked with the PC compiler). Test steps in [TODO.md](../../TODO.md#waiting-to-be-tested).
 
 ![Mock-up while playing](2026-12-08_lucky_nine_preview.png)
 ![Mock-up of a JACKPOT](2026-12-08_lucky_nine_jackpot_preview.png)
 
-Mock-ups at the GBA's 240×160 (shown 3× size) with the game's font and the owner's art. The card backs are plain black until the Rocket logo arrives. (Drawn before the card mix changed, so they show two KOFFING; the layout is what matters.)
+Mock-ups at the GBA's 240×160 (shown 3× size), drawn from the game's real card, felt and banner graphics and its font, not taken from the game.
 
 ## Rules (owner, 8 December)
 
@@ -43,14 +43,22 @@ When the round ends every face-down card turns over to show where the rest were.
 
 - Machines: the three usable slot machines in the x = 6 column, (6, 6), (6, 7) and (6, 9) (slot machines 7, 8 and 9). (6, 8) and (6, 10) are blocked by people.
 - CASH OUT pays at once, with no YES/NO.
-- Card backs: a Team Rocket logo on a black card, shaded like the POKé BALL card. The slot machine's only Rocket symbol is a blue winged R, so the owner will send a logo.
+- Card backs: a Team Rocket logo on a black card, shaded like the POKé BALL card. The slot machine's only Rocket symbol is a blue winged R, so the owner sent a red R logo (credited in [CREDITS.md](../../CREDITS.md)), shrunk to 20×22.
+- KOFFING's pupils were lost when its art was shrunk: its eye whites are made white again and the pupils drawn back in (owner, 8 December).
+- The gold JACKPOT! banner also replaces PERFECT! in CARD MATCH and HIGHER OR LOWER (owner, 8 December); payouts and tunes there are unchanged.
 - Felt: red, the same scrolling pattern.
 
-## Plan (Claude, waiting for approval)
+## How it works (approved by the owner, 8 December)
 
 - **Layout (mock-up above):** cards 36×38 (CARD MATCH's are 54×58) in a 3×3 grid on the left, in the same 64×64 card sprite so the shared turning animation works unchanged; art shrunk to fit 30×30. On the right: a legend of each POKéMON's value (a line turns grey once all of that POKéMON are face up), a PAYOUT plate and the CASH OUT button. Coins and bet stay in the top bar.
 - **Controls:** Right from the right-hand column, or START from anywhere, moves the cursor onto CASH OUT (skipped and grey until the payout reaches 1×); Left or Up goes back to the grid. A on a face-up card does nothing. B does nothing once the bet is down, as in the other games. After the round A plays again (same bet if it fits), B leaves.
 - **Sounds:** card flip as in the other games; the ding (`SE_PIN`) for KOFFING, ARBOK and MEOWTH; nothing extra for WOBBUFFET.
 - **Input** is ignored while a card turns and while a banner shows; the payout is paid once.
 - **Shared code:** add the JACKPOT! banner without changing how CARD MATCH and HIGHER OR LOWER call the result screen, so both play exactly as before. The new card back, cursor and fronts are LUCKY NINE's own files.
-- **Files:** `src/lucky_nine.c`, `include/lucky_nine.h`, `graphics/lucky_nine/`, art through `make_gfx.py`, following the checklist in the CARD MATCH notes.
+- After the VOLTORB's SELF-DESTRUCT finishes, the bottom bar says "VOLTORB used SELF-DESTRUCT!" and the other cards turn over before BUST! shows.
+- The machine says "A lucky card game! Watch out for VOLTORB! Want to play?".
+- **Files:** `src/lucky_nine.c`, `include/lucky_nine.h`, `graphics/lucky_nine/` (made by `make_gfx.py`; details in [SYSTEMS.md](../../SYSTEMS.md)). The owner's art is in `dev_scripts/card_match/source/` (`wobbuffet`, `koffing`, `arbok`, `meowth`, `voltorb`: icons BT202, BT109, BT024, BT052, BT100; `rocket_logo.png`; `banner_jackpot.png`, stored at half size like the other banners).
+
+## Art
+
+To change it: replace a file in `dev_scripts/card_match/source/` and run `python3 dev_scripts/card_match/make_gfx.py`, then `make`.

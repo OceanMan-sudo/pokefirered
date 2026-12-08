@@ -169,6 +169,7 @@ SECTIONS {
         src/card_match.o(.text);
         src/game_corner_minigame.o(.text);
         src/higher_or_lower.o(.text);
+        src/lucky_nine.o(.text);
         src/battle_anim_effects_1.o(.text);
         src/battle_anim_effects_2.o(.text);
         src/battle_anim_water.o(.text);
@@ -486,6 +487,7 @@ SECTIONS {
         src/card_match.o(.rodata);
         src/game_corner_minigame.o(.rodata);
         src/higher_or_lower.o(.rodata);
+        src/lucky_nine.o(.rodata);
         src/battle_anim_effects_1.o(.rodata);
         src/battle_anim_effects_2.o(.rodata);
         src/battle_anim_water.o(.rodata);

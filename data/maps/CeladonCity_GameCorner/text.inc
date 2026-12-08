@@ -162,3 +162,11 @@ CeladonCity_GameCorner_Text_HigherOrLowerWantToPlay::
 CeladonCity_GameCorner_Text_HigherOrLowerNotEnoughCoins::
     .string "You need at least 10 coins\n"
     .string "to play HIGHER OR LOWER.$"
+
+CeladonCity_GameCorner_Text_LuckyNineWantToPlay::
+    .string "A lucky card game! Watch out\n"
+    .string "for VOLTORB! Want to play?$"
+
+CeladonCity_GameCorner_Text_LuckyNineNotEnoughCoins::
+    .string "You need at least 10 coins\n"
+    .string "to play LUCKY NINE.$"

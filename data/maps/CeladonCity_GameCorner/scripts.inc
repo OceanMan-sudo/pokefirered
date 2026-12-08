@@ -533,3 +533,36 @@ CeladonCity_GameCorner_EventScript_HigherOrLowerNotEnoughCoins::
 	msgbox CeladonCity_GameCorner_Text_HigherOrLowerNotEnoughCoins
 	releaseall
 	end
+
+@ LUCKY NINE (8 December 2026): the slot machines at (6, 6), (6, 7) and
+@ (6, 9) play this game instead (src/lucky_nine.c). Same checks and smiley
+@ face as CARD MATCH
+CeladonCity_GameCorner_EventScript_LuckyNine::
+	lockall
+	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_EventScript_SlotMachineNoCoinCase
+	msgbox CeladonCity_GameCorner_Text_LuckyNineWantToPlay, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_EventScript_DontPlaySlotMachine
+	checkcoins VAR_TEMP_1
+	goto_if_lt VAR_TEMP_1, 10, CeladonCity_GameCorner_EventScript_LuckyNineNotEnoughCoins
+	goto_if_questlog EventScript_ReleaseEnd
+	setfieldeffectargument 0, OBJ_EVENT_ID_PLAYER
+.ifdef BUGFIX
+	setfieldeffectargument 1, MAP_NUM(CELADON_CITY_GAME_CORNER)
+	setfieldeffectargument 2, MAP_GROUP(CELADON_CITY_GAME_CORNER)
+.else
+	@ Map num/group were provided in the wrong order
+	setfieldeffectargument 1, MAP_GROUP(CELADON_CITY_GAME_CORNER)
+	setfieldeffectargument 2, MAP_NUM(CELADON_CITY_GAME_CORNER)
+.endif
+	dofieldeffect FLDEFF_SMILEY_FACE_ICON
+	waitfieldeffect FLDEFF_SMILEY_FACE_ICON
+	fadescreen FADE_TO_BLACK
+	special PlayLuckyNine
+	waitstate
+	releaseall
+	end
+
+CeladonCity_GameCorner_EventScript_LuckyNineNotEnoughCoins::
+	msgbox CeladonCity_GameCorner_Text_LuckyNineNotEnoughCoins
+	releaseall
+	end

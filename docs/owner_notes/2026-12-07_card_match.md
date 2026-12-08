@@ -15,7 +15,7 @@ The picture is drawn by `make_gfx.py`, not taken from the game; the in-game text
 
 | Mistakes | Payout | Banner |
 |---|---|---|
-| 0 | 5× the bet | PERFECT! |
+| 0 | 5× the bet | JACKPOT! (PERFECT! until 8 December) |
 | 1 | 3× the bet | WINNER! |
 | 2 | 1× (the bet back) | WINNER! |
 | 3 | nothing | BUST! (every card is turned face up to show where they were) |
@@ -49,7 +49,7 @@ The owner's images were changed to fit the GBA by `dev_scripts/card_match/make_g
 |---|---|---|
 | BT098, BT048, BT060, BT064 (128×128) | card fronts: art shrunk to fit 46×50 on a cream card, keeping the art's own colours (KADABRA mirrored from its left half) | 64×64 sprite each, own 16 colours |
 | BT000 POKé BALL (64×64) | card back (shrunk to 32×32 on a blue card) and the three chance markers (14×14, plus a grey copy) | 64×64 and 16×16 |
-| PERFECT!, WINNER!, BUST! banners | shrunk to 192×32, cut into three 64×32 pieces | own 16 colours each |
+| JACKPOT! (replaced PERFECT! 8 December), WINNER!, BUST! banners | shrunk to 192×32, cut into three 64×32 pieces | own 16 colours each |
 | (drawn by the script) | felt, red cursor frame | |
 
 To change the art, replace a file in `source/` (same name) and run `python3 dev_scripts/card_match/make_gfx.py docs/owner_notes/2026-12-07_card_match_preview.png`, then `make`.

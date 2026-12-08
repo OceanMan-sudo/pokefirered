@@ -483,4 +483,5 @@ gSpecials::
 	def_special DebugMenu_RestoreTrainer
 	def_special PlayCardMatch
 	def_special PlayHigherOrLower
+	def_special PlayLuckyNine
 gSpecialsEnd::

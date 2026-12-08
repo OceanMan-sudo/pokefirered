@@ -1,6 +1,7 @@
 // Parts shared by the Celadon Game Corner minigames: CARD MATCH
-// (src/card_match.c) and HIGHER OR LOWER (src/higher_or_lower.c). Moved here
-// from CARD MATCH unchanged on 7 December 2026, when the second game was added.
+// (src/card_match.c), HIGHER OR LOWER (src/higher_or_lower.c) and LUCKY NINE
+// (src/lucky_nine.c). Moved here from CARD MATCH unchanged on 7 December 2026,
+// when the second game was added.
 //
 // The screen: BG0 holds the text bars (and any windows a game adds), BG1 a
 // 16x16 felt pattern that drifts up and to the right. Each game supplies the
@@ -31,8 +32,9 @@ static const u16 sCursor_Pal[]      = INCBIN_U16("graphics/card_match/cursor.gba
 static const u32 sCursor_Gfx[]      = INCBIN_U32("graphics/card_match/cursor.4bpp");
 static const u16 sLives_Pal[]       = INCBIN_U16("graphics/card_match/lives.gbapal");
 static const u32 sLives_Gfx[]       = INCBIN_U32("graphics/card_match/lives.4bpp");
-static const u16 sBannerPerfect_Pal[] = INCBIN_U16("graphics/card_match/banner_perfect.gbapal");
-static const u32 sBannerPerfect_Gfx[] = INCBIN_U32("graphics/card_match/banner_perfect.4bpp");
+// JACKPOT! replaced PERFECT! in every game (owner, 8 December 2026)
+static const u16 sBannerJackpot_Pal[] = INCBIN_U16("graphics/card_match/banner_jackpot.gbapal");
+static const u32 sBannerJackpot_Gfx[] = INCBIN_U32("graphics/card_match/banner_jackpot.4bpp");
 static const u16 sBannerWinner_Pal[]  = INCBIN_U16("graphics/card_match/banner_winner.gbapal");
 static const u32 sBannerWinner_Gfx[]  = INCBIN_U32("graphics/card_match/banner_winner.4bpp");
 static const u16 sBannerBust_Pal[]    = INCBIN_U16("graphics/card_match/banner_bust.gbapal");
@@ -58,13 +60,13 @@ static const struct SpritePalette sSpritePalettes[] = {
 
 // Loaded only when the game ends, one at a time
 static const struct SpriteSheet sBannerSheets[] = {
-    [GCM_BANNER_PERFECT] = {sBannerPerfect_Gfx, 0xC00, GCM_TAG_BANNER},
+    [GCM_BANNER_JACKPOT] = {sBannerJackpot_Gfx, 0xC00, GCM_TAG_BANNER},
     [GCM_BANNER_WINNER]  = {sBannerWinner_Gfx,  0xC00, GCM_TAG_BANNER},
     [GCM_BANNER_BUST]    = {sBannerBust_Gfx,    0xC00, GCM_TAG_BANNER},
 };
 
 static const struct SpritePalette sBannerPalettes[] = {
-    [GCM_BANNER_PERFECT] = {sBannerPerfect_Pal, GCM_TAG_BANNER},
+    [GCM_BANNER_JACKPOT] = {sBannerJackpot_Pal, GCM_TAG_BANNER},
     [GCM_BANNER_WINNER]  = {sBannerWinner_Pal,  GCM_TAG_BANNER},
     [GCM_BANNER_BUST]    = {sBannerBust_Pal,    GCM_TAG_BANNER},
 };
@@ -436,16 +438,16 @@ void GameCornerMinigame_HideBanner(struct GameCornerMinigame *gcm)
 
 // Pays out multiplier x the bet (the bet was taken when the game started) and
 // shows the banner, tune and message. Called once at the end of each game
-void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier, bool8 perfect)
+void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier, bool8 jackpot)
 {
     gcm->payout = gcm->bet * multiplier;
     if (gcm->payout != 0)
         AddCoins(gcm->payout); // stops at the COIN CASE's 9999
     GameCornerMinigame_PrintTopBar(gcm);
 
-    if (perfect)
+    if (jackpot)
     {
-        ShowBanner(gcm, GCM_BANNER_PERFECT);
+        ShowBanner(gcm, GCM_BANNER_JACKPOT);
         PlayFanfare(MUS_SLOTS_JACKPOT);
         GameCornerMinigame_PrintCoinMessage(sText_WonCoins, gcm->payout);
     }

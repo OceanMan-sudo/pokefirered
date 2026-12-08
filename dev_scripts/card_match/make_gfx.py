@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
 """Makes the Game Corner minigame graphics: CARD MATCH (graphics/card_match/,
-which also holds the parts both games share) and HIGHER OR LOWER
-(graphics/higher_or_lower/: its ten card fronts and yellow felt).
+which also holds the parts every game shares), HIGHER OR LOWER
+(graphics/higher_or_lower/: its ten card fronts and yellow felt) and LUCKY
+NINE (graphics/lucky_nine/: smaller cards, Rocket card back, red felt).
 
 Sources are in dev_scripts/card_match/source/ (art supplied by the owner,
 7 December 2026; the banners were halved in size before being stored).
 Every output is a 4-bit indexed PNG with its own 16-colour palette,
 colour 0 transparent, which the build turns into .4bpp and .gbapal.
 
-    python3 dev_scripts/card_match/make_gfx.py [preview.png [hol_preview.png]]
+    python3 dev_scripts/card_match/make_gfx.py [preview.png [hol_preview.png [l9_preview.png]]]
 
 Card layout (must match src/card_match.c and src/higher_or_lower.c): each card is drawn in a 64x64
-sprite, the card itself being 54x58 at (5, 3).
+sprite, the card itself being 54x58 at (5, 3). LUCKY NINE's cards are 36x38 at
+(14, 13) in the same 64x64 sprite (SMALL below; must match src/lucky_nine.c).
 """
 import os
 import sys
@@ -21,17 +23,36 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "source")
 OUT = os.path.join(HERE, "..", "..", "graphics", "card_match")
 HOL_OUT = os.path.join(HERE, "..", "..", "graphics", "higher_or_lower")
+L9_OUT = os.path.join(HERE, "..", "..", "graphics", "lucky_nine")
 
 # HIGHER OR LOWER's ten POKéMON, in the order of sSpecies in src/higher_or_lower.c
 # (owner's icons BT013, BT183, BT025, BT044, BT020, BT200, BT087, BT212, BT059, BT149)
 HOL_SPECIES = ["weedle", "marill", "pikachu", "gloom", "raticate",
                "misdreavus", "dewgong", "scizor", "arcanine", "dragonite"]
 
+# LUCKY NINE's POKéMON, in the order of sSpecies in src/lucky_nine.c (owner's
+# icons BT202, BT109, BT024, BT052, BT100). KOFFING's eyes blur when its art
+# is shrunk (owner, 8 December: fix the pupils), so its eye whites are made
+# white again and the pupils drawn back in. In the source's pixels: the eyes'
+# boxes, then the pupils' centres
+L9_SPECIES = ["wobbuffet", "koffing", "arbok", "meowth", "voltorb"]
+L9_EYES = {"koffing": ([(38, 34, 57, 40), (73, 34, 91, 40)], [(50, 37), (80, 37)])}
+
 GREEN_FELT = ((24, 104, 56), (16, 80, 40), (40, 128, 72))
 YELLOW_FELT = ((200, 152, 24), (168, 120, 16), (224, 176, 48))
+RED_FELT = ((176, 40, 40), (144, 24, 24), (208, 64, 64))
+
+class Geo:
+    """Where a card sits in its 64x64 sprite, and the box its art fits in."""
+
+    def __init__(self, x, y, w, h, art_w, art_h):
+        self.x, self.y, self.w, self.h, self.art_w, self.art_h = x, y, w, h, art_w, art_h
+
 
 CARD_X, CARD_Y, CARD_W, CARD_H = 5, 3, 54, 58
 ART_BOX = 46
+BIG = Geo(CARD_X, CARD_Y, CARD_W, CARD_H, ART_BOX, CARD_H - 8)  # CARD MATCH, HIGHER OR LOWER
+SMALL = Geo(14, 13, 36, 38, 30, 30)                              # LUCKY NINE
 TRANSPARENT = (255, 0, 255)
 
 OUTLINE = (40, 40, 56)
@@ -40,6 +61,8 @@ GOLD_DARK = (192, 136, 32)
 CREAM = (248, 240, 216)
 BLUE = (40, 72, 160)
 BLUE_LIGHT = (72, 112, 200)
+BLACK_CARD = (32, 32, 40)
+BLACK_CARD_LIGHT = (56, 56, 72)
 
 
 def gba(c):
@@ -129,10 +152,10 @@ def add_quantized(pic, im, n, background=None):
     return im, [pic.colour(c) for c in quantize_rgb(strip, n)]
 
 
-def card_frame(pic, fill):
+def card_frame(pic, fill, geo=BIG):
     """Draws the card: dark outline, gold rim, rounded corners."""
     outline, gold, gold_dark = pic.colour(OUTLINE), pic.colour(GOLD), pic.colour(GOLD_DARK)
-    x0, y0, x1, y1 = CARD_X, CARD_Y, CARD_X + CARD_W - 1, CARD_Y + CARD_H - 1
+    x0, y0, x1, y1 = geo.x, geo.y, geo.x + geo.w - 1, geo.y + geo.h - 1
     for y in range(y0, y1 + 1):
         for x in range(x0, x1 + 1):
             dx = min(x - x0, x1 - x)
@@ -177,11 +200,13 @@ def mirror_left_half(im):
     return out
 
 
-def make_face(name, mirror=False):
+def make_face(name, mirror=False, geo=BIG, eyes=((), ())):
     pic = Indexed(64, 64)
     cream = pic.colour(CREAM)
-    card_frame(pic, cream)
-    src = crop_alpha(load(name))
+    card_frame(pic, cream, geo)
+    full = load(name)
+    box = full.getchannel("A").point(lambda a: 255 if a >= 64 else 0).getbbox()
+    src = full.crop(box)
     if mirror:
         src = mirror_left_half(src)
     # The card's cream and outline count as the art's cream and outline too
@@ -189,13 +214,31 @@ def make_face(name, mirror=False):
     colours = flat_palette(src, 16 - len(pic.pal), shared)
     idx = [pic.colour(CREAM), pic.colour(OUTLINE)] + [pic.colour(c) for c in colours]
     # Smooth shrink, then each pixel takes the nearest of the art's colours
-    art = fit(src, ART_BOX, CARD_H - 8)
+    art = fit(src, geo.art_w, geo.art_h)
     flat = Image.new("RGBA", art.size, CREAM + (255,))
     flat.alpha_composite(art)
     flat.putalpha(art.getchannel("A").point(lambda a: 255 if a >= 128 else 0))
-    ox = CARD_X + (CARD_W - art.width) // 2
-    oy = CARD_Y + (CARD_H - art.height) // 2
+    ox = geo.x + (geo.w - art.width) // 2
+    oy = geo.y + (geo.h - art.height) // 2
     pic.put_rgba(flat, ox, oy, idx)
+    # Eyes too small to survive the shrink: light pixels in each eye become
+    # white, then each pupil is a 1x2 dot of the outline colour
+    sx, sy = art.width / src.width, art.height / src.height
+
+    def at(px, py):
+        return ox + int((px - box[0]) * sx), oy + int((py - box[1]) * sy)
+
+    whites, pupils = eyes
+    for x0, y0, x1, y1 in whites:
+        (ax, ay), (bx, by) = at(x0, y0), at(x1, y1)
+        for y in range(ay, by + 1):
+            for x in range(ax, bx + 1):
+                r, g, b = pic.pal[pic.px[y][x]]
+                if 0.3 * r + 0.59 * g + 0.11 * b > 130:
+                    pic.px[y][x] = pic.colour((248, 248, 248))
+    for px, py in pupils:
+        x, y = at(px, py)
+        pic.px[y][x] = pic.px[y + 1][x] = pic.colour(OUTLINE)
     return pic
 
 
@@ -216,10 +259,34 @@ def make_back():
     return pic
 
 
-def make_cursor():
+def make_rocket_back():
+    """LUCKY NINE's card back: the owner's Team Rocket R on a black card,
+    with the same lattice as the POKé BALL card."""
+    geo = SMALL
+    pic = Indexed(64, 64)
+    black, light = pic.colour(BLACK_CARD), pic.colour(BLACK_CARD_LIGHT)
+    card_frame(pic, black, geo)
+    for y in range(geo.y + 3, geo.y + geo.h - 3):
+        for x in range(geo.x + 3, geo.x + geo.w - 3):
+            if pic.px[y][x] == black and ((x + y) % 8 == 0 or (x - y) % 8 == 0):
+                pic.px[y][x] = light
+    # The logo is red on white: white becomes see-through
+    src = load("rocket_logo.png")
+    logo = Image.new("RGBA", src.size, (255, 255, 255, 255))
+    logo.alpha_composite(src)
+    logo.putalpha(logo.convert("L").point(lambda v: 0 if v > 200 else 255))
+    logo = fit(crop_alpha(logo), 20, 22)
+    logo, idx = add_quantized(pic, logo, 16 - len(pic.pal), BLACK_CARD)
+    ox = geo.x + (geo.w - logo.width) // 2
+    oy = geo.y + (geo.h - logo.height) // 2
+    pic.put_rgba(logo, ox, oy, idx)
+    return pic
+
+
+def make_cursor(geo=BIG):
     pic = Indexed(64, 64)
     red, white = pic.colour((248, 48, 48)), pic.colour((248, 248, 248))
-    x0, y0, x1, y1 = CARD_X - 3, CARD_Y - 3, CARD_X + CARD_W + 2, CARD_Y + CARD_H + 2
+    x0, y0, x1, y1 = geo.x - 3, geo.y - 3, geo.x + geo.w + 2, geo.y + geo.h + 2
     for y in range(y0, y1 + 1):
         for x in range(x0, x1 + 1):
             dx = min(x - x0, x1 - x)
@@ -291,7 +358,7 @@ def main():
         "card_kadabra": make_face("kadabra.png", mirror=True),
         "cursor": make_cursor(),
         "lives": make_lives(),
-        "banner_perfect": make_banner("banner_perfect.png"),
+        "banner_jackpot": make_banner("banner_jackpot.png"),
         "banner_winner": make_banner("banner_winner.png"),
         "banner_bust": make_banner("banner_bust.png"),
         "felt": make_felt(),
@@ -307,6 +374,15 @@ def main():
     for name, pic in hol.items():
         imgs[name] = pic.save(os.path.join(HOL_OUT, name + ".png"))
         print(f"higher_or_lower/{name}.png  {pic.w}x{pic.h}  {len(pic.pal) - 1} colours")
+
+    os.makedirs(L9_OUT, exist_ok=True)
+    l9 = {"card_" + n: make_face(n + ".png", geo=SMALL, eyes=L9_EYES.get(n, ((), ()))) for n in L9_SPECIES}
+    l9["card_back"] = make_rocket_back()
+    l9["cursor"] = make_cursor(SMALL)
+    l9["felt_red"] = make_felt(RED_FELT)
+    for name, pic in l9.items():
+        imgs["l9_" + name] = pic.save(os.path.join(L9_OUT, name + ".png"))
+        print(f"lucky_nine/{name}.png  {pic.w}x{pic.h}  {len(pic.pal) - 1} colours")
 
     if len(sys.argv) > 1:
         preview(imgs, sys.argv[1])
@@ -346,7 +422,7 @@ def preview(imgs, path):
     for i in range(3):
         sprite("lives", 184 + i * 18 - 8, 0, 16, 1 if i == 2 else 0)
     for part in range(3):
-        sprite("banner_perfect", 24 + part * 64, 64, 32, part)
+        sprite("banner_jackpot", 24 + part * 64, 64, 32, part)
     scr.resize((720, 480), Image.NEAREST).save(path)
 
 
