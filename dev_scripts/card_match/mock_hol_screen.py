@@ -72,7 +72,7 @@ def report(name, box, wx, wy):
 def screen(path, left, right, right_up, streak, option, cash_ok, do_report=False):
     global ink
     scr = Image.new("RGB", (240, 160))
-    felt = Image.open(H + "felt_yellow.png").convert("RGB")
+    felt = Image.open(H + "felt_purple.png").convert("RGB")
     for y in range(0, 160, 16):
         for x in range(0, 240, 16):
             scr.paste(felt, (x, y))

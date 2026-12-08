@@ -154,7 +154,7 @@ G = f"{R}/graphics"
 
 def hol():
     t = TRIMS["gold"]
-    img = felt(f"{G}/higher_or_lower/felt_yellow.png")
+    img = felt(f"{G}/higher_or_lower/felt_purple.png")
     # top bar: tiles 0-29, rows 0-1 (as now)
     frame(img, 0, 0, 240, 16, t, "studs")
     text_in(img, 0, 0, 240, "COINS 1130   BET 100", t, x=11)

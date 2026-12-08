@@ -416,6 +416,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] HIGHER OR LOWER purple felt (8 December): the background behind the cards is purple instead of yellow, still drifting up and to the right.
 - [ ] HIGHER OR LOWER marquee boxes (8 December, [notes](docs/owner_notes/2026-12-07_higher_or_lower.md#marquee-text-boxes-8-december)): play at (5, 10). The BST boxes, the menu and the PAYOUT box are black with gold frames and blinking bulbs; BST/PAYOUT/NEXT and the arrow gold, numbers and options white, CASH OUT grey before the first right guess. Check the text sits evenly, the menu and PAYOUT box are hidden before the bet and appear after it, nothing flashes while fading, and LUCKY NINE's bulbs still blink.
 - [x] LUCKY NINE marquee panel (8 December, **tested 8 December**): the panel right of the cards is black with a gold frame and blinking bulbs, one row below the top bar, with PAYOUT inside it under a gold line; the CASH OUT button below is grey until 1×, then red, and lit gold with diamonds when the cursor is on it. Check the text sits evenly in the panel and on the button, the bulbs blink and nothing flashes while the screen fades in or out, and lines still grey when all of a POKéMON are found.
 - [x] LUCKY NINE's machine text (8 December, **tested 8 December**): it now starts "LUCKY NINE! Watch out for VOLTORB! Want to play?".

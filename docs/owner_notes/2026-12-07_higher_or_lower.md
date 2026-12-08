@@ -57,7 +57,7 @@ Winnings past 9999 coins are lost, as in CARD MATCH and the slots.
 - Machines: the column at x = 5, the three usable slot machines (5, 6), (5, 9) and (5, 10) ((5, 8) can't be used).
 - Code: the steps both games share (bet screen, coin limits, top and bottom bars, banners, cards, felt, the screen set-up and clean-up) move into one shared file, `src/game_corner_minigame.c`. CARD MATCH plays the same but needs a quick retest.
 - Streak: five POKé BALLS at the top right, grey at first, one lighting up for each right guess.
-- Felt: CARD MATCH's felt pattern and scrolling with a yellow palette of its own.
+- Felt: CARD MATCH's felt pattern and scrolling with a palette of its own: yellow at first, purple since 8 December (owner).
 
 ## Design choices made by Claude
 
@@ -72,7 +72,7 @@ Winnings past 9999 coins are lost, as in CARD MATCH and the slots.
 
 ## Art
 
-The owner's ten 128×128 icons (BT013 WEEDLE, BT020 RATICATE, BT025 PIKACHU, BT044 GLOOM, BT059 ARCANINE, BT087 DEWGONG, BT149 DRAGONITE, BT183 MARILL, BT200 MISDREAVUS, BT212 SCIZOR) are stored in `dev_scripts/card_match/source/` by POKéMON name and turned into card fronts exactly as CARD MATCH's are (art shrunk to fit 46×50 on the cream card, the art's own colours). The card back, the streak POKé BALLS and the banners are CARD MATCH's own files. The yellow felt uses CARD MATCH's felt tiles with its own palette (200/152/24 with darker and lighter diamonds). To change the art: replace a file in `source/` and run `python3 dev_scripts/card_match/make_gfx.py docs/owner_notes/2026-12-07_card_match_preview.png docs/owner_notes/2026-12-07_higher_or_lower_preview.png`, then `make`.
+The owner's ten 128×128 icons (BT013 WEEDLE, BT020 RATICATE, BT025 PIKACHU, BT044 GLOOM, BT059 ARCANINE, BT087 DEWGONG, BT149 DRAGONITE, BT183 MARILL, BT200 MISDREAVUS, BT212 SCIZOR) are stored in `dev_scripts/card_match/source/` by POKéMON name and turned into card fronts exactly as CARD MATCH's are (art shrunk to fit 46×50 on the cream card, the art's own colours). The card back, the streak POKé BALLS and the banners are CARD MATCH's own files. The purple felt (yellow until 8 December) uses CARD MATCH's felt tiles with its own palette (112/56/160 with darker and lighter diamonds). To change the art: replace a file in `source/` and run `python3 dev_scripts/card_match/make_gfx.py docs/owner_notes/2026-12-07_card_match_preview.png docs/owner_notes/2026-12-07_higher_or_lower_preview.png`, then `make`.
 
 ## Changes after the first test (7 December)
 

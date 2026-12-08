@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Makes the Game Corner minigame graphics: CARD MATCH (graphics/card_match/,
 which also holds the parts every game shares), HIGHER OR LOWER
-(graphics/higher_or_lower/: its ten card fronts and yellow felt) and LUCKY
+(graphics/higher_or_lower/: its ten card fronts and purple felt) and LUCKY
 NINE (graphics/lucky_nine/: smaller cards, Rocket card back, red felt).
 
 Sources are in dev_scripts/card_match/source/ (art supplied by the owner,
@@ -39,7 +39,7 @@ L9_SPECIES = ["wobbuffet", "koffing", "arbok", "meowth", "voltorb"]
 L9_EYES = {"koffing": ([(38, 34, 57, 40), (73, 34, 91, 40)], [(50, 37), (80, 37)])}
 
 GREEN_FELT = ((24, 104, 56), (16, 80, 40), (40, 128, 72))
-YELLOW_FELT = ((200, 152, 24), (168, 120, 16), (224, 176, 48))
+PURPLE_FELT = ((112, 56, 160), (88, 40, 128), (136, 80, 184))  # yellow until 8 December (owner)
 RED_FELT = ((176, 40, 40), (144, 24, 24), (208, 64, 64))
 
 class Geo:
@@ -464,8 +464,8 @@ def make_banner(name):
 
 
 def make_felt(colours=GREEN_FELT):
-    """16x16 (four BG tiles) of table felt with a diamond pattern. The yellow
-    felt has the same tiles, so only its palette differs."""
+    """16x16 (four BG tiles) of table felt with a diamond pattern. The other felts
+    have the same tiles, so only their palettes differ."""
     pic = Indexed(16, 16)
     base, dark, light = (pic.colour(c) for c in colours)
     for y in range(16):
@@ -503,7 +503,7 @@ def main():
 
     os.makedirs(HOL_OUT, exist_ok=True)
     hol = {"card_" + n: make_face(n + ".png") for n in HOL_SPECIES}
-    hol["felt_yellow"] = make_felt(YELLOW_FELT)
+    hol["felt_purple"] = make_felt(PURPLE_FELT)
     for name, (w, h, box) in HOL_BOXES.items():
         hol[name] = marquee_box(w, h, box)
     for name, pic in hol.items():
@@ -568,7 +568,7 @@ def preview_hol(imgs, path):
     """A mock-up of the HIGHER OR LOWER screen, three times size (layout must
     match src/higher_or_lower.c: cards at x 52 and 188, y 64)."""
     scr = Image.new("RGB", (240, 160))
-    felt = imgs["felt_yellow"].convert("RGB")
+    felt = imgs["felt_purple"].convert("RGB")
     for y in range(0, 160, 16):
         for x in range(0, 240, 16):
             scr.paste(felt, (x, y))
