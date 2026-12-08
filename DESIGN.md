@@ -93,7 +93,7 @@ Steel no longer resists Ghost or Dark.
 - No held item boosts Fairy moves.
 
 ### Damage rules that differ from the original
-- Type-boosting held items (Charcoal and so on) boost both Attack and Sp. Atk.
+- Type-boosting held items (Charcoal and so on, plus the FAIRY FEATHER) boost both Attack and Sp. Atk., by 20% (was 10%; owner, 8 December). SEA INCENSE stays at 5%.
 - Thick Fat halves the move's power.
 - Weather and Flash Fire apply to physical moves as well as special ones.
 - Light Ball doubles Pikachu's Sp. Atk only.
