@@ -4,10 +4,11 @@ The third new Game Corner minigame: nine face-down cards, turn them over one at 
 
 **State (8 December):** built (owner approved the plan); **not yet built into a ROM or tested** (this chat had no GBA compiler; the C code was checked with the PC compiler). Test steps in [TODO.md](../../TODO.md#waiting-to-be-tested).
 
-![Mock-up while playing](2026-12-08_lucky_nine_preview.png)
-![Mock-up of a JACKPOT](2026-12-08_lucky_nine_jackpot_preview.png)
+| While playing | Cursor on CASH OUT (bulbs in their other phase) | Start of a round |
+|---|---|---|
+| ![](2026-12-08_lucky_nine_preview.png) | ![](2026-12-08_lucky_nine_cash_out_preview.png) | ![](2026-12-08_lucky_nine_start_preview.png) |
 
-Mock-ups at the GBA's 240×160 (shown 3× size), drawn from the game's real card, felt and banner graphics and its font, not taken from the game.
+Mock-ups at the GBA's 240×160 (shown 3× size), drawn by `dev_scripts/card_match/mock_l9_screen.py` from the game's real graphics and font with the text placed exactly as `src/lucky_nine.c` places it, not taken from the game. The script also prints how evenly the text sits in the panel and on the button.
 
 ## Rules (owner, 8 December)
 
@@ -50,8 +51,8 @@ When the round ends every face-down card turns over to show where the rest were.
 
 ## How it works (approved by the owner, 8 December)
 
-- **Layout (mock-up above):** cards 36×38 (CARD MATCH's are 54×58) in a 3×3 grid on the left, in the same 64×64 card sprite so the shared turning animation works unchanged; art shrunk to fit 30×30. On the right: a legend of each POKéMON's value (a line turns grey once all of that POKéMON are face up), a PAYOUT plate and the CASH OUT button. Coins and bet stay in the top bar.
-- **Controls:** Right from the right-hand column, or START from anywhere, moves the cursor onto CASH OUT (skipped and grey until the payout reaches 1×); Left or Up goes back to the grid. A on a face-up card does nothing. B does nothing once the bet is down, as in the other games. After the round A plays again (same bet if it fits), B leaves.
+- **Layout (mock-ups above):** cards 36×38 (CARD MATCH's are 54×58) in a 3×3 grid on the left, in the same 64×64 card sprite so the shared turning animation works unchanged; art shrunk to fit 30×30. On the right the marquee panel and the CASH OUT button (see below). Coins and bet stay in the top bar.
+- **Controls:** Right from the right-hand column, or START from anywhere, moves the cursor onto CASH OUT (skipped and grey until the payout reaches 1×; the card frame hides and the button lights up); Left or Up goes back to the grid. A on a face-up card does nothing. B does nothing once the bet is down, as in the other games. After the round A plays again (same bet if it fits), B leaves.
 - **Sounds:** card flip as in the other games; the ding (`SE_PIN`) for KOFFING, ARBOK and MEOWTH; nothing extra for WOBBUFFET.
 - **Input** is ignored while a card turns and while a banner shows; the payout is paid once.
 - **Shared code:** add the JACKPOT! banner without changing how CARD MATCH and HIGHER OR LOWER call the result screen, so both play exactly as before. The new card back, cursor and fronts are LUCKY NINE's own files.
@@ -63,18 +64,11 @@ When the round ends every face-down card turns over to show where the rest were.
 
 To change it: replace a file in `dev_scripts/card_match/source/` and run `python3 dev_scripts/card_match/make_gfx.py`, then `make`.
 
-## Side panel restyle: mock-ups (8 December, after testing)
+## Side panel restyle (8 December, after testing)
 
-The owner tested LUCKY NINE and found the grey panel on the right bland: detach it from the top bar and give it a casino look. Nothing in the game has changed yet; **waiting on the owner to pick a style**.
+The owner tested LUCKY NINE and found the grey panel bland: detach it from the top bar and give it a casino look. Of two mock-ups (A marquee, B velvet) **the owner chose A, with blinking bulbs**, and asked that the text sit evenly in the boxes (the mock-up's CASH OUT looked off-centre and high).
 
-| Style | Mock-up |
-|---|---|
-| A, marquee: black panel, gold frame with light bulbs (they could blink in a chase), red CASH OUT button | ![](2026-12-08_lucky_nine_panel_a_marquee.png) |
-| A with the cursor on CASH OUT (the card frame hides, gold diamonds either side) | ![](2026-12-08_lucky_nine_panel_a_cash_out.png) |
-| B, velvet: burgundy panel, gold trim with diamonds, gold CASH OUT button | ![](2026-12-08_lucky_nine_panel_b_velvet.png) |
-| B at the start of a round (CASH OUT grey) | ![](2026-12-08_lucky_nine_panel_b_grey.png) |
-
-Drawn by `dev_scripts/card_match/mock_l9_panel.py` with the game's font and LUCKY NINE's real cards and felt.
-
-- **Both:** the panel starts 8 pixels below the top bar (rows 3–14) and the PAYOUT line moves inside it under a gold divider; the CASH OUT button sits on the felt below (rows 15–17). Values in gold, BUST in red, names white; a POKéMON's line still greys once all of it are found. Lines are 14 pixels apart instead of 16 so everything fits.
-- **How it would be built:** the panel and button get their own 16-colour palette, and the frame, bulbs and divider are drawn into the windows' pixels before the text. Blinking bulbs would swap two palette colours every few frames. No change to the cards, the other games or the shared code.
+- **Panel:** black, gold frame with 2×2 light bulbs all round that blink in alternation every 16 frames (two palette colours swapped, only while the screen isn't fading). It starts one tile row below the top bar (rows 3–14) and 2 pixels in from the right edge. The PAYOUT line is inside it under a gold divider. Values gold, BUST red, names white; a POKéMON's line greys once all of it are found. Lines 13 pixels apart.
+- **CASH OUT button** on the felt below (rows 15–17): red with a gold rim; with the cursor on it a bright gold outline and a gold diamond either side; grey until 1×.
+- **Even text:** placed by the ink, not the font's 16-pixel box (capitals use pixel rows 3–10, digits 2–10). Panel: 4 pixels of space on every side inside the frame, 3 above and below the divider. Button: 1 pixel above and below inside the red, 8 and 9 pixels left and right (the text is an odd width).
+- **Built:** `graphics/lucky_nine/panel.png` and `cash_out.png` (ready, selected, grey), drawn by `make_gfx.py` with fixed palettes (BG palettes 13 and 14); `src/lucky_nine.c` copies them into the windows, then prints on top. No change to the cards, the other games or the shared code.

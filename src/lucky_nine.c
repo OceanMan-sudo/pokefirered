@@ -31,6 +31,31 @@
 #define CURSOR_CASH_OUT NUM_CARDS // the cursor is on the CASH OUT button
 #define START_CARD      4   // the cursor starts on the middle card
 #define BUST_PAUSE_MAX  90  // most frames to wait for SELF-DESTRUCT to finish
+#define BULB_FRAMES     16  // frames between the panel's bulbs blinking
+
+// The side panel, style A "marquee" (owner, 8 December): pictures drawn by
+// make_gfx.py (L9_PANEL_*, L9_BUTTON_*), text placed on them so the capitals
+// (pixel rows 3-10 of a line) sit evenly inside. All in window pixels
+#define PANEL_PAL       13  // BG palettes for the panel and the button
+#define BUTTON_PAL      14
+#define PANEL_TILES     (13 * 12)
+#define BUTTON_TILES    (11 * 3)
+#define PANEL_TEXT_LEFT 10  // names start here
+#define PANEL_INK_RIGHT 93  // values end here
+#define PANEL_LINE_Y    7   // first legend line
+#define PANEL_LINE_GAP  13
+#define PANEL_PAYOUT_Y  76  // below the gold divider (rows 73-74)
+#define BUTTON_LEFT     8   // the button's frame, x 8-79, y 3-20
+#define BUTTON_WIDTH    72
+#define BUTTON_TEXT_Y   5
+#define BULB_A          10  // palette colours the bulbs use
+#define BULB_B          11
+
+enum {
+    BUTTON_READY,
+    BUTTON_SELECTED,
+    BUTTON_GREY,
+};
 
 // Card positions: centres of the 64x64 sprites (the card is 36x38 inside it).
 // Must match SMALL in dev_scripts/card_match/make_gfx.py
@@ -52,8 +77,7 @@ enum {
 };
 
 enum {
-    WIN_LEGEND = GCM_WIN_COUNT,
-    WIN_PAYOUT,
+    WIN_PANEL = GCM_WIN_COUNT, // what each POKéMON adds, and the PAYOUT
     WIN_CASH_OUT,
 };
 
@@ -92,6 +116,8 @@ struct LuckyNine
     u8 bust;
     u8 jackpot;
     u8 nextState;
+    u8 bulbTimer;
+    u8 bulbPhase;
 };
 
 static EWRAM_DATA struct LuckyNine *sLuckyNine = NULL;
@@ -141,6 +167,13 @@ static const u16 sCursor_Pal[]        = INCBIN_U16("graphics/lucky_nine/cursor.g
 static const u32 sCursor_Gfx[]        = INCBIN_U32("graphics/lucky_nine/cursor.4bpp");
 // Same tiles as CARD MATCH's felt (loaded by the shared code), own palette
 static const u16 sFeltRed_Pal[]       = INCBIN_U16("graphics/lucky_nine/felt_red.gbapal");
+static const u16 sPanel_Pal[]         = INCBIN_U16("graphics/lucky_nine/panel.gbapal");
+static const u32 sPanel_Gfx[]         = INCBIN_U32("graphics/lucky_nine/panel.4bpp");
+static const u16 sButton_Pal[]        = INCBIN_U16("graphics/lucky_nine/cash_out.gbapal");
+static const u32 sButton_Gfx[]        = INCBIN_U32("graphics/lucky_nine/cash_out.4bpp"); // ready, selected, grey
+
+// The bulbs' two colours: lit and unlit, swapped every BULB_FRAMES
+static const u16 sBulbColors[2] = {RGB(31, 31, 25), RGB(17, 11, 3)};
 
 static const struct SpriteSheet sSpriteSheets[] = {
     {sCardWobbuffet_Gfx, 0x800, GCM_TAG_FACES + KIND_WOBBUFFET},
@@ -182,45 +215,42 @@ static const u8 sText_Value[] = _("+{STR_VAR_1}×");
 static const u8 sText_Bust[] = _("BUST");
 static const u8 sText_Payout[] = _("PAYOUT");
 static const u8 sText_CashOut[] = _("CASH OUT");
-static const u8 sText_CashOutSelected[] = _("▶CASH OUT");
 static const u8 sText_PickACard[] = _("Pick a card!   A: Turn over");
 static const u8 sText_PickOrCashOut[] = _("Pick a card!   START: Cash out");
 static const u8 sText_CashOutPrompt[] = _("A: Cash out");
 static const u8 sText_SelfDestruct[] = _("VOLTORB used SELF-DESTRUCT!");
 
-// Grey: a legend line once all of that POKéMON are found, CASH OUT under 1x
-static const u8 sColors_Disabled[] = {TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY, TEXT_COLOR_DARK_GRAY};
+// Text on the panel's own palette (background 0: the picture shows through)
+static const u8 sColors_Name[]   = {0, 6, 7};
+static const u8 sColors_Value[]  = {0, 4, 7};
+static const u8 sColors_Bust[]   = {0, 8, 7};
+static const u8 sColors_Found[]  = {0, 9, 7}; // all of that POKéMON are up
+// On the button's palette
+static const u8 sColors_Button[]     = {0, 6, 7};
+static const u8 sColors_ButtonGrey[] = {0, 13, 14};
 
 static const struct WindowTemplate sWindowTemplates[] = {
     [GCM_WIN_TOP] = GCM_WINDOW_TOP,
     [GCM_WIN_BOTTOM] = GCM_WINDOW_BOTTOM,
-    // What each POKéMON is worth, right of the grid
-    [WIN_LEGEND] = {
+    // The marquee panel right of the grid, one row below the top bar
+    [WIN_PANEL] = {
         .bg = 0,
         .tilemapLeft = 17,
-        .tilemapTop = 2,
+        .tilemapTop = 3,
         .width = 13,
-        .height = 10,
-        .paletteNum = 15,
+        .height = 12,
+        .paletteNum = PANEL_PAL,
         .baseBlock = GCM_WINDOW_FREE_BLOCK
     },
-    [WIN_PAYOUT] = {
-        .bg = 0,
-        .tilemapLeft = 17,
-        .tilemapTop = 12,
-        .width = 13,
-        .height = 2,
-        .paletteNum = 15,
-        .baseBlock = GCM_WINDOW_FREE_BLOCK + 130
-    },
+    // The CASH OUT button below it
     [WIN_CASH_OUT] = {
         .bg = 0,
-        .tilemapLeft = 17,
+        .tilemapLeft = 18,
         .tilemapTop = 15,
-        .width = 13,
-        .height = 2,
-        .paletteNum = 15,
-        .baseBlock = GCM_WINDOW_FREE_BLOCK + 156
+        .width = 11,
+        .height = 3,
+        .paletteNum = BUTTON_PAL,
+        .baseBlock = GCM_WINDOW_FREE_BLOCK + PANEL_TILES
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -249,67 +279,84 @@ static u8 CountFaceUp(u8 kind)
     return count;
 }
 
-// Text right-aligned in a 13-tile window, 4 pixels from its edge
-static void PrintRight(u8 windowId, u8 y, const u8 *colors, const u8 *text)
+// Text whose ink (all but the last column, the shadow) ends at PANEL_INK_RIGHT
+static void PrintPanelRight(u8 y, const u8 *colors, const u8 *text)
 {
-    s32 x = 13 * 8 - 4 - GetStringWidth(FONT_NORMAL, text, 0);
+    s32 x = PANEL_INK_RIGHT + 2 - GetStringWidth(FONT_NORMAL, text, 0);
 
-    AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, y, colors, TEXT_SKIP_DRAW, text);
+    AddTextPrinterParameterized3(WIN_PANEL, FONT_NORMAL, x, y, colors, TEXT_SKIP_DRAW, text);
 }
 
-// Each POKéMON and what it adds; a line turns grey once all of them are found
-static void PrintLegend(void)
+// The panel: each POKéMON and what it adds (a line greys once all of them
+// are found), then what cashing out would pay now
+static void DrawPanel(void)
 {
-    u8 i, kind;
-    const u8 *colors;
+    u8 i, kind, y;
+    bool8 found;
 
-    FillWindowPixelBuffer(WIN_LEGEND, PIXEL_FILL(TEXT_COLOR_DARK_GRAY));
+    CopyToWindowPixelBuffer(WIN_PANEL, sPanel_Gfx, PANEL_TILES * TILE_SIZE_4BPP, 0);
     for (i = 0; i < NUM_KINDS; i++)
     {
         kind = sLegendOrder[i];
-        colors = (kind != KIND_VOLTORB && CountFaceUp(kind) == sCounts[kind])
-               ? sColors_Disabled : gGameCornerMinigame_BarColors;
-        AddTextPrinterParameterized3(WIN_LEGEND, FONT_NORMAL, 4, 1 + i * 16, colors, TEXT_SKIP_DRAW, sNames[kind]);
+        y = PANEL_LINE_Y + i * PANEL_LINE_GAP;
+        found = (kind != KIND_VOLTORB && CountFaceUp(kind) == sCounts[kind]);
+        AddTextPrinterParameterized3(WIN_PANEL, FONT_NORMAL, PANEL_TEXT_LEFT, y,
+                                     found ? sColors_Found : sColors_Name, TEXT_SKIP_DRAW, sNames[kind]);
         if (kind == KIND_VOLTORB)
         {
-            PrintRight(WIN_LEGEND, 1 + i * 16, colors, sText_Bust);
+            PrintPanelRight(y, sColors_Bust, sText_Bust);
         }
         else
         {
             ConvertIntToDecimalStringN(gStringVar1, sValues[kind], STR_CONV_MODE_LEFT_ALIGN, 1);
             StringExpandPlaceholders(gStringVar4, sText_Value);
-            PrintRight(WIN_LEGEND, 1 + i * 16, colors, gStringVar4);
+            PrintPanelRight(y, found ? sColors_Found : sColors_Value, gStringVar4);
         }
     }
-    CopyWindowToVram(WIN_LEGEND, COPYWIN_FULL);
-}
-
-// What cashing out would pay now
-static void PrintPayout(void)
-{
-    FillWindowPixelBuffer(WIN_PAYOUT, PIXEL_FILL(TEXT_COLOR_DARK_GRAY));
-    AddTextPrinterParameterized3(WIN_PAYOUT, FONT_NORMAL, 4, 1, gGameCornerMinigame_BarColors, TEXT_SKIP_DRAW, sText_Payout);
+    AddTextPrinterParameterized3(WIN_PANEL, FONT_NORMAL, PANEL_TEXT_LEFT, PANEL_PAYOUT_Y,
+                                 sColors_Value, TEXT_SKIP_DRAW, sText_Payout);
     ConvertIntToDecimalStringN(gStringVar1, sLuckyNine->bust ? 0 : sLuckyNine->gcm.bet * sLuckyNine->value,
                                STR_CONV_MODE_LEFT_ALIGN, 4);
-    PrintRight(WIN_PAYOUT, 1, gGameCornerMinigame_BarColors, gStringVar1);
-    CopyWindowToVram(WIN_PAYOUT, COPYWIN_FULL);
+    PrintPanelRight(PANEL_PAYOUT_Y, sColors_Name, gStringVar1);
+    CopyWindowToVram(WIN_PANEL, COPYWIN_FULL);
 }
 
-// The CASH OUT button: grey under 1x, with an arrow while the cursor is on it
-static void PrintCashOut(void)
+// The CASH OUT button: red once it can be used (a bright gold outline and
+// diamonds while the cursor is on it), grey before. The text is centred on its ink
+static void DrawCashOut(void)
 {
-    const u8 *text = (sLuckyNine->cursor == CURSOR_CASH_OUT) ? sText_CashOutSelected : sText_CashOut;
-    s32 x = (13 * 8 - GetStringWidth(FONT_NORMAL, text, 0)) / 2;
+    u8 look;
+    s32 x = BUTTON_LEFT + (BUTTON_WIDTH - (GetStringWidth(FONT_NORMAL, sText_CashOut, 0) - 1)) / 2;
 
-    FillWindowPixelBuffer(WIN_CASH_OUT, PIXEL_FILL(TEXT_COLOR_DARK_GRAY));
-    AddTextPrinterParameterized3(WIN_CASH_OUT, FONT_NORMAL, x, 1,
-                                 CanCashOut() ? gGameCornerMinigame_BarColors : sColors_Disabled,
-                                 TEXT_SKIP_DRAW, text);
+    if (!CanCashOut())
+        look = BUTTON_GREY;
+    else if (sLuckyNine->cursor == CURSOR_CASH_OUT)
+        look = BUTTON_SELECTED;
+    else
+        look = BUTTON_READY;
+    CopyToWindowPixelBuffer(WIN_CASH_OUT, sButton_Gfx + look * BUTTON_TILES * TILE_SIZE_4BPP / 4,
+                            BUTTON_TILES * TILE_SIZE_4BPP, 0);
+    AddTextPrinterParameterized3(WIN_CASH_OUT, FONT_NORMAL, x, BUTTON_TEXT_Y,
+                                 look == BUTTON_GREY ? sColors_ButtonGrey : sColors_Button,
+                                 TEXT_SKIP_DRAW, sText_CashOut);
     CopyWindowToVram(WIN_CASH_OUT, COPYWIN_FULL);
 }
 
+// The bulbs swap lit and unlit, only while the screen isn't fading
+static void UpdateBulbs(u8 state)
+{
+    if (state < STATE_CANT_PLAY || state >= STATE_FADE_OUT || gPaletteFade.active)
+        return;
+    if (++sLuckyNine->bulbTimer < BULB_FRAMES)
+        return;
+    sLuckyNine->bulbTimer = 0;
+    sLuckyNine->bulbPhase ^= 1;
+    LoadPalette(&sBulbColors[sLuckyNine->bulbPhase], BG_PLTT_ID(PANEL_PAL) + BULB_A, PLTT_SIZEOF(1));
+    LoadPalette(&sBulbColors[sLuckyNine->bulbPhase ^ 1], BG_PLTT_ID(PANEL_PAL) + BULB_B, PLTT_SIZEOF(1));
+}
+
 // The red frame sits on the chosen card; on CASH OUT it hides and the button
-// shows an arrow instead
+// shows gold diamonds instead
 static void UpdateCursor(void)
 {
     struct Sprite *cursor = &gSprites[sLuckyNine->cursorSpriteId];
@@ -324,7 +371,7 @@ static void UpdateCursor(void)
         cursor->x = CARD_X(sLuckyNine->cursor);
         cursor->y = CARD_Y(sLuckyNine->cursor);
     }
-    PrintCashOut();
+    DrawCashOut();
 }
 
 static void PrintPickMessage(void)
@@ -372,8 +419,7 @@ static void LuckyNine_Deal(void)
     UpdateCursor();
     // The frame only shows once the bet is placed
     gSprites[sLuckyNine->cursorSpriteId].invisible = TRUE;
-    PrintLegend();
-    PrintPayout();
+    DrawPanel();
 }
 
 static void LuckyNine_CreateSprites(void)
@@ -537,9 +583,10 @@ static void CB2_InitLuckyNine(void)
 
     GameCornerMinigame_InitScreen(sWindowTemplates, sFeltRed_Pal);
     // The shared set-up places only the two text bars on the screen
-    PutWindowTilemap(WIN_LEGEND);
-    PutWindowTilemap(WIN_PAYOUT);
+    PutWindowTilemap(WIN_PANEL);
     PutWindowTilemap(WIN_CASH_OUT);
+    LoadPalette(sPanel_Pal, BG_PLTT_ID(PANEL_PAL), PLTT_SIZE_4BPP);
+    LoadPalette(sButton_Pal, BG_PLTT_ID(BUTTON_PAL), PLTT_SIZE_4BPP);
     LuckyNine_CreateSprites();
     LuckyNine_Deal();
 
@@ -560,6 +607,7 @@ static void Task_LuckyNine(u8 taskId)
     s16 *data = gTasks[taskId].data;
     u8 kind;
 
+    UpdateBulbs(tState);
     switch (tState)
     {
     case STATE_FADE_IN:
@@ -583,7 +631,7 @@ static void Task_LuckyNine(u8 taskId)
             // The bet is taken once, here; the game then can't be left until
             // it ends, so B does nothing
             GameCornerMinigame_PlaceBet(&sLuckyNine->gcm);
-            PrintPayout();
+            DrawPanel();
             tState = STATE_ENTER_PICK;
         }
         else if (JOY_NEW(B_BUTTON))
@@ -638,8 +686,8 @@ static void Task_LuckyNine(u8 taskId)
             sLuckyNine->value = 0;
             gSprites[sLuckyNine->cursorSpriteId].invisible = TRUE;
             GameCornerMinigame_PrintBar(GCM_WIN_BOTTOM, sText_SelfDestruct);
-            PrintPayout();
-            PrintCashOut();
+            DrawPanel();
+            DrawCashOut();
             sLuckyNine->timer = 0;
             tState = STATE_BUST;
             break;
@@ -655,8 +703,7 @@ static void Task_LuckyNine(u8 taskId)
             m4aMPlayStop(&gMPlayInfo_SE1);
             PlaySE(SE_PIN);
         }
-        PrintLegend();
-        PrintPayout();
+        DrawPanel();
         if (sLuckyNine->safeFound == NUM_SAFE)
         {
             sLuckyNine->jackpot = TRUE;
@@ -689,7 +736,7 @@ static void Task_LuckyNine(u8 taskId)
     case STATE_RESULT:
         // Run once per round, so the payout is made once
         LuckyNine_ShowResult();
-        PrintCashOut();
+        DrawCashOut();
         sLuckyNine->timer = 0;
         tState = STATE_RESULT_WAIT;
         break;

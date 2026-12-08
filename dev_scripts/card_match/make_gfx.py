@@ -283,6 +283,121 @@ def make_rocket_back():
     return pic
 
 
+# LUCKY NINE's side panel, style A "marquee" (owner, 8 December): a black
+# panel with a gold frame lined with light bulbs, and a red CASH OUT button.
+# Drawn into BG0 windows (src/lucky_nine.c copies them in before printing),
+# so the colour numbers are fixed: the C code prints with them and blinks the
+# bulbs by swapping colours L9_BULB_A and L9_BULB_B.
+L9_PANEL_PAL = [
+    TRANSPARENT,
+    (24, 16, 24),     # 1 fill
+    (8, 0, 8),        # 2 inner shadow line
+    (40, 16, 16),     # 3 outline
+    (248, 208, 64),   # 4 gold (trim, values, PAYOUT)
+    (184, 128, 24),   # 5 dark gold
+    (248, 248, 248),  # 6 white text
+    (8, 0, 8),        # 7 text shadow
+    (248, 72, 56),    # 8 BUST red
+    (96, 88, 96),     # 9 grey (all of a POKéMON found)
+    (255, 248, 200),  # 10 bulb A (lit at first)
+    (136, 88, 24),    # 11 bulb B (unlit at first)
+]
+L9_BULB_A, L9_BULB_B = 10, 11
+L9_PANEL_W, L9_PANEL_H = 104, 96          # window 13x12 tiles at tile (17, 3)
+L9_PANEL_FRAME = (2, 1, 101, 94)          # in the window's pixels
+L9_DIVIDER_Y = 73                         # gold line above PAYOUT, 2 rows
+L9_BUTTON_W, L9_BUTTON_H = 88, 24         # window 11x3 tiles at tile (18, 15)
+L9_BUTTON_FRAME = (8, 3, 79, 20)
+L9_BUTTON_PAL = [
+    TRANSPARENT,
+    (40, 16, 16),     # 1 outline
+    (248, 208, 64),   # 2 gold trim
+    (184, 128, 24),   # 3 dark gold
+    (200, 32, 40),    # 4 red fill
+    (136, 16, 24),    # 5 red inner line
+    (248, 248, 248),  # 6 text
+    (96, 8, 16),      # 7 text shadow
+    (32, 32, 32),     # 8 grey outline
+    (168, 168, 168),  # 9 grey trim
+    (112, 112, 112),  # 10 grey dark trim
+    (72, 72, 72),     # 11 grey fill
+    (48, 48, 48),     # 12 grey inner line
+    (152, 152, 152),  # 13 grey text
+    (40, 40, 40),     # 14 grey text shadow
+    (248, 232, 96),   # 15 selection diamonds
+]
+
+
+def fixed_pic(w, h, pal):
+    pic = Indexed(w, h)
+    pic.pal = [TRANSPARENT] + [gba(c) for c in pal[1:]]
+    return pic
+
+
+def framed_box(pic, box, outline, trim, trim_dark, shadow, fill, oy=0):
+    """Rounded box: outline, 2-pixel trim (light outside, dark inside), a
+    dark inner line, then the fill."""
+    x0, y0, x1, y1 = box
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            dx, dy = min(x - x0, x1 - x), min(y - y0, y1 - y)
+            if dx + dy < 2:
+                continue
+            if dx == 0 or dy == 0 or dx + dy == 2:
+                v = outline
+            elif dx <= 2 or dy <= 2:
+                v = trim if (dx == 1 or dy == 1) else trim_dark
+            elif dx == 3 or dy == 3:
+                v = shadow
+            else:
+                v = fill
+            pic.px[oy + y][x] = v
+
+
+def spaced(lo, hi, step):
+    """Positions step apart, centred between lo and hi (both inclusive)."""
+    n = (hi - lo) // step + 1
+    start = lo + ((hi - lo) - (n - 1) * step) // 2
+    return [start + i * step for i in range(n)]
+
+
+def make_l9_panel():
+    pic = fixed_pic(L9_PANEL_W, L9_PANEL_H, L9_PANEL_PAL)
+    x0, y0, x1, y1 = L9_PANEL_FRAME
+    framed_box(pic, L9_PANEL_FRAME, 3, 4, 5, 2, 1)
+    # 2x2 bulbs on the trim, alternating A and B all the way round
+    bulbs = [(x, y0 + 1) for x in spaced(x0 + 4, x1 - 5, 6)]
+    bulbs += [(x1 - 2, y) for y in spaced(y0 + 6, y1 - 7, 6)]
+    bulbs += [(x, y1 - 2) for x in reversed(spaced(x0 + 4, x1 - 5, 6))]
+    bulbs += [(x0 + 1, y) for y in reversed(spaced(y0 + 6, y1 - 7, 6))]
+    for i, (bx, by) in enumerate(bulbs):
+        for dx in range(2):
+            for dy in range(2):
+                pic.px[by + dy][bx + dx] = L9_BULB_A if i % 2 == 0 else L9_BULB_B
+    for x in range(x0 + 8, x1 - 7):
+        pic.px[L9_DIVIDER_Y][x] = 4
+        pic.px[L9_DIVIDER_Y + 1][x] = 5
+    return pic
+
+
+def make_l9_cash_out():
+    """Three 88x24 buttons stacked: ready, ready with the cursor on it (a
+    bright gold outline and diamonds either side), and grey (can't cash out
+    yet)."""
+    pic = fixed_pic(L9_BUTTON_W, L9_BUTTON_H * 3, L9_BUTTON_PAL)
+    framed_box(pic, L9_BUTTON_FRAME, 1, 2, 3, 5, 4, 0)
+    framed_box(pic, L9_BUTTON_FRAME, 15, 2, 3, 5, 4, L9_BUTTON_H)
+    framed_box(pic, L9_BUTTON_FRAME, 8, 9, 10, 12, 11, L9_BUTTON_H * 2)
+    cy = L9_BUTTON_H + (L9_BUTTON_FRAME[1] + L9_BUTTON_FRAME[3]) // 2
+    for cx in (3, L9_BUTTON_W - 4):
+        for dy in range(-3, 4):
+            for dx in range(-3, 4):
+                d = abs(dx) + abs(dy)
+                if d <= 3:
+                    pic.px[cy + dy][cx + dx] = 15 if d < 3 else 1
+    return pic
+
+
 def make_cursor(geo=BIG):
     pic = Indexed(64, 64)
     red, white = pic.colour((248, 48, 48)), pic.colour((248, 248, 248))
@@ -380,6 +495,8 @@ def main():
     l9["card_back"] = make_rocket_back()
     l9["cursor"] = make_cursor(SMALL)
     l9["felt_red"] = make_felt(RED_FELT)
+    l9["panel"] = make_l9_panel()
+    l9["cash_out"] = make_l9_cash_out()
     for name, pic in l9.items():
         imgs["l9_" + name] = pic.save(os.path.join(L9_OUT, name + ".png"))
         print(f"lucky_nine/{name}.png  {pic.w}x{pic.h}  {len(pic.pal) - 1} colours")
