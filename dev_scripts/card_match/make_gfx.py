@@ -424,20 +424,20 @@ def make_l9_cash_out():
 
 
 # POKéMON DERBY (owner, 8 December 2026): a board of 7 x 4 squares, each
-# square 32x24 (4x3 BG tiles). board.png holds two squares side by side, a
-# plain one and the checkered finish, as 24 tiles (12 each, read left to
-# right then down within each square, so the C code's tile number is
-# kind * 12 + row * 4 + column). Colours: 1 outline, 2 fill, 3 light edge,
+# square 32x32 (4x4 BG tiles; 32x24 until the owner asked for bigger pieces,
+# 8 December). board.png holds two squares, a plain one and the checkered
+# finish, as 32 tiles (16 each, read left to right then down within each
+# square, so the C code's tile number is kind * 16 + row * 4 + column). Colours: 1 outline, 2 fill, 3 light edge,
 # 4 dark edge, 5 and 6 the checks. The lanes take their colours from three
 # palettes with the same colour numbers (board.png, board_lane_b.png,
 # board_selected.png); only the palette changes from lane to lane.
-DERBY_SQUARE_W, DERBY_SQUARE_H = 32, 24
-DERBY_ICON_W, DERBY_ICON_H = 26, 22        # art box inside the 32x32 racer sprite
+DERBY_SQUARE_W, DERBY_SQUARE_H = 32, 32
+DERBY_ICON_W, DERBY_ICON_H = 30, 30        # art box inside the 32x32 racer sprite
 DERBY_LANE_A = [TRANSPARENT, (96, 56, 24), (248, 232, 192), (255, 248, 232), (216, 184, 136), (40, 40, 48), (248, 248, 248)]
 DERBY_LANE_B = [TRANSPARENT, (96, 56, 24), (232, 200, 152), (248, 224, 184), (192, 152, 104), (40, 40, 48), (248, 248, 248)]
 DERBY_SELECTED = [TRANSPARENT, (152, 72, 0), (248, 216, 80), (255, 248, 168), (216, 152, 24), (40, 40, 48), (248, 248, 248)]
-DERBY_PANEL_W, DERBY_PANEL_H = 192, 96     # window 24x12 tiles at tile (5, 4), over columns 2-7
-DERBY_PANEL_FRAME = (0, 0, 191, 95)
+DERBY_PANEL_W, DERBY_PANEL_H = 192, 128    # window 24x16 tiles at tile (5, 2), over columns 2-7
+DERBY_PANEL_FRAME = (0, 0, 191, 127)
 
 
 def derby_square(pic, ox, checkered):
@@ -458,17 +458,17 @@ def derby_square(pic, ox, checkered):
 
 
 def make_derby_board():
-    """The two squares, stored as one tile row each so the build keeps the
-    tile order: 24 tiles in a 192x8 strip (plain square's 12, then the
-    finish square's 12)."""
+    """The two squares as one row of tiles, so the build keeps the tile
+    order: the plain square's tiles, then the finish square's."""
+    tw, th = DERBY_SQUARE_W // 8, DERBY_SQUARE_H // 8
     squares = fixed_pic(DERBY_SQUARE_W * 2, DERBY_SQUARE_H, DERBY_LANE_A)
     derby_square(squares, 0, False)
     derby_square(squares, DERBY_SQUARE_W, True)
-    strip = fixed_pic(24 * 8, 8, DERBY_LANE_A)
+    strip = fixed_pic(2 * tw * th * 8, 8, DERBY_LANE_A)
     t = 0
     for kind in range(2):
-        for ty in range(3):
-            for tx in range(4):
+        for ty in range(th):
+            for tx in range(tw):
                 for y in range(8):
                     for x in range(8):
                         strip.px[y][t * 8 + x] = squares.px[ty * 8 + y][kind * DERBY_SQUARE_W + tx * 8 + x]
@@ -477,14 +477,16 @@ def make_derby_board():
 
 
 def make_derby_icon(name):
-    """A 32x32 racing piece: the owner's icon with its own flat colours,
-    shrunk to fit DERBY_ICON_W x DERBY_ICON_H, on a see-through background."""
+    """A 32x32 racing piece: the owner's icon shrunk to fit DERBY_ICON_W x
+    DERBY_ICON_H on a see-through background. Shrunk in two steps (averaged
+    to twice the size, then a smooth resize) and given the 15 colours that
+    best cover the result, so in-between shades survive (owner, 8 December:
+    the first version, nearest flat colours at 26x22, looked crunchy)."""
     pic = Indexed(32, 32)
     src = crop_alpha(load(name + ".png"))
-    colours = flat_palette(src, 15, [])
-    idx = [pic.colour(c) for c in colours]
-    art = fit(src, DERBY_ICON_W, DERBY_ICON_H)
+    art = fit(fit(src, DERBY_ICON_W * 2, DERBY_ICON_H * 2, Image.BOX), DERBY_ICON_W, DERBY_ICON_H)
     art.putalpha(art.getchannel("A").point(lambda a: 255 if a >= 128 else 0))
+    art, idx = add_quantized(pic, art, 15)
     pic.put_rgba(art, (32 - art.width) // 2, (32 - art.height) // 2, idx)
     return pic
 

@@ -30,12 +30,14 @@
 #define MOVE_FRAMES     24  // frames between moves
 #define FINISH_PAUSE    50  // frames "<name> wins!" shows before the banner
 
-// The board: squares of 32x24 pixels (4x3 BG tiles), the top-left square at
-// tile (1, 4). Must match dev_scripts/card_match/mock_derby_screen.py
+// The board: squares of 32x32 pixels (4x4 BG tiles; 32x24 until the owner
+// asked for bigger pieces, 8 December), the top-left square at tile (1, 2),
+// so the board fills the space between the text bars. Must match
+// dev_scripts/card_match/mock_derby_screen.py and make_gfx.py
 #define BOARD_TILE_X    1
-#define BOARD_TILE_Y    4
+#define BOARD_TILE_Y    2
 #define SQUARE_TILES_W  4
-#define SQUARE_TILES_H  3
+#define SQUARE_TILES_H  4
 #define SQUARE_W        (SQUARE_TILES_W * 8)
 #define SQUARE_H        (SQUARE_TILES_H * 8)
 #define TILES_PER_SQUARE (SQUARE_TILES_W * SQUARE_TILES_H)
@@ -50,13 +52,13 @@
 
 // The panel listing the racers, over columns 2-7 while betting and picking.
 // One line per lane, level with it (capitals use pixel rows 3-10 of a line,
-// so a line at y 5 sits in the middle of its 24-pixel lane). Window pixels
-#define PANEL_TILES     (24 * 12)
+// so a line at y 9 sits in the middle of its 32-pixel lane). Window pixels
+#define PANEL_TILES     (24 * 16)
 #define PANEL_ARROW_X   8
 #define PANEL_NAME_X    18
 #define PANEL_WIN_INK_RIGHT  120 // "WIN 40%" ends its ink here
 #define PANEL_PAYS_INK_RIGHT 182 // "PAYS 3×" ends its ink here
-#define PANEL_LINE_Y    5
+#define PANEL_LINE_Y    9
 
 enum {
     WIN_PANEL = GCM_WIN_COUNT,
@@ -208,7 +210,7 @@ static const struct WindowTemplate sWindowTemplates[] = {
         .tilemapLeft = BOARD_TILE_X + SQUARE_TILES_W,
         .tilemapTop = BOARD_TILE_Y,
         .width = 24,
-        .height = 12,
+        .height = 16,
         .paletteNum = GCM_MARQUEE_PAL,
         .baseBlock = GCM_WINDOW_FREE_BLOCK
     },

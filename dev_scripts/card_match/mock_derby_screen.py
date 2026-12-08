@@ -16,13 +16,13 @@ exec(compile(src, "mock_frames", "exec"), ns)
 font, gid, WIDTHS, text_width = ns["font"], ns["gid"], ns["WIDTHS"], ns["text_width"]
 
 # src/pokemon_derby.c
-BOARD_TILE_X, BOARD_TILE_Y = 1, 4
-SQUARE_W, SQUARE_H = 32, 24
+BOARD_TILE_X, BOARD_TILE_Y = 1, 2
+SQUARE_W, SQUARE_H = 32, 32
 NUM_COLUMNS, NUM_LANES = 7, 4
-PANEL_TILE_X, PANEL_TILE_Y = 5, 4
+PANEL_TILE_X, PANEL_TILE_Y = 5, 2
 PANEL_ARROW_X, PANEL_NAME_X = 8, 18
 PANEL_WIN_INK_RIGHT, PANEL_PAYS_INK_RIGHT = 120, 182
-PANEL_LINE_Y = 5          # capitals' ink rows 3-10: lands on the lane's middle
+PANEL_LINE_Y = 9          # capitals' ink rows 3-10: lands on the lane's middle
 
 RACERS = [("RAPIDASH", "40%", "3×"), ("DODRIO", "30%", "4×"),
           ("TAUROS", "20%", "6×"), ("SLOWPOKE", "10%", "13×")]
@@ -67,15 +67,15 @@ def board(scr, selected):
         p = pals["s"] if lane == selected else pals["a" if lane % 2 == 0 else "b"]
         for col in range(NUM_COLUMNS):
             kind = 1 if col == NUM_COLUMNS - 1 else 0
-            for ty in range(3):
-                for tx in range(4):
-                    t = kind * 12 + ty * 4 + tx
+            for ty in range(SQUARE_H // 8):
+                for tx in range(SQUARE_W // 8):
+                    t = kind * (SQUARE_W // 8) * (SQUARE_H // 8) + ty * (SQUARE_W // 8) + tx
                     for y in range(8):
                         for x in range(8):
                             v = strip.getpixel((t * 8 + x, y))
                             if v:
                                 scr.putpixel(((BOARD_TILE_X + col * 4 + tx) * 8 + x,
-                                              (BOARD_TILE_Y + lane * 3 + ty) * 8 + y), p[v])
+                                              (BOARD_TILE_Y + lane * (SQUARE_H // 8) + ty) * 8 + y), p[v])
 
 
 def racer(scr, lane, col):
@@ -133,10 +133,10 @@ screen(f"{OUT}/2026-12-08_pokemon_derby_result_preview.png", "COINS 2330   BET 1
        "You won 1300 coins!", 3, [5, 4, 5, 6], banner="banner_jackpot")
 # Inside the panel's frame (inside the dark inner line), screen pixels
 px, py = PANEL_TILE_X * 8, PANEL_TILE_Y * 8
-inner = (px + 4, py + 4, px + 187, py + 91)
+inner = (px + 4, py + 4, px + 187, py + 123)
 xs, ys = [q[0] for q in p], [q[1] for q in p]
 print(f"panel: space left {min(xs) - inner[0]}, right {inner[2] - max(xs)}, "
       f"top {min(ys) - inner[1]}, bottom {inner[3] - max(ys)}")
 for lane in range(NUM_LANES):
     lane_ys = [y for (x, y) in p if py + lane * SQUARE_H <= y < py + (lane + 1) * SQUARE_H]
-    print(f"lane {lane}: ink rows {min(lane_ys) - py - lane * SQUARE_H}-{max(lane_ys) - py - lane * SQUARE_H} of 0-23")
+    print(f"lane {lane}: ink rows {min(lane_ys) - py - lane * SQUARE_H}-{max(lane_ys) - py - lane * SQUARE_H} of 0-{SQUARE_H - 1}")
