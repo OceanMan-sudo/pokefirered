@@ -72,3 +72,7 @@ Done 7 December: the bet screen, COIN CASE limit, result banners, cards, felt an
 
 - Not built or tested: this chat had no GBA compiler. The C code was checked with the PC compiler and the scripts by reading only.
 - The card art's source should be confirmed for [CREDITS.md](../../CREDITS.md) before release.
+
+## Felt colour (8 December)
+
+After POKéMON DERBY was tested the owner swapped the felts: CARD MATCH is now **purple** (`graphics/card_match/felt_purple.png`, palette only; the green `felt.png` still holds the tiles every game shares), HIGHER OR LOWER orange, POKéMON DERBY green. LUCKY NINE stays red. Older mock-ups show the old colours.

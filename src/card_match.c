@@ -78,7 +78,8 @@ static const u16 sCardPoliwag_Pal[] = INCBIN_U16("graphics/card_match/card_poliw
 static const u32 sCardPoliwag_Gfx[] = INCBIN_U32("graphics/card_match/card_poliwag.4bpp");
 static const u16 sCardKadabra_Pal[] = INCBIN_U16("graphics/card_match/card_kadabra.gbapal");
 static const u32 sCardKadabra_Gfx[] = INCBIN_U32("graphics/card_match/card_kadabra.4bpp");
-static const u16 sFelt_Pal[]        = INCBIN_U16("graphics/card_match/felt.gbapal");
+// Purple (owner, 8 December; green before). The felt's tiles are the shared ones
+static const u16 sFelt_Pal[]        = INCBIN_U16("graphics/card_match/felt_purple.gbapal");
 
 // Multiplier of the bet for 0, 1, 2 and 3 mistakes
 static const u8 sPayouts[MAX_MISTAKES + 1] = {5, 3, 1, 0};

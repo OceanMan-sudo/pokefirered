@@ -140,7 +140,7 @@ static const u32 sCardArcanine_Gfx[]   = INCBIN_U32("graphics/higher_or_lower/ca
 static const u16 sCardDragonite_Pal[]  = INCBIN_U16("graphics/higher_or_lower/card_dragonite.gbapal");
 static const u32 sCardDragonite_Gfx[]  = INCBIN_U32("graphics/higher_or_lower/card_dragonite.4bpp");
 // Same tiles as CARD MATCH's felt (loaded by the shared code), own palette
-static const u16 sFeltPurple_Pal[]     = INCBIN_U16("graphics/higher_or_lower/felt_purple.gbapal");
+static const u16 sFeltOrange_Pal[]     = INCBIN_U16("graphics/higher_or_lower/felt_orange.gbapal"); // purple until 8 December (owner)
 // The marquee boxes all share one palette
 static const u16 sBox_Pal[]            = INCBIN_U16("graphics/higher_or_lower/box_bst.gbapal");
 static const u32 sBoxBst_Gfx[]         = INCBIN_U32("graphics/higher_or_lower/box_bst.4bpp");
@@ -517,7 +517,7 @@ static void CB2_InitHigherOrLower(void)
 {
     u8 taskId;
 
-    GameCornerMinigame_InitScreen(sWindowTemplates, sFeltPurple_Pal);
+    GameCornerMinigame_InitScreen(sWindowTemplates, sFeltOrange_Pal);
     // The shared set-up places only the two text bars on the screen; without
     // these the plates and the menu are drawn but never shown
     PutWindowTilemap(WIN_BST_LEFT);

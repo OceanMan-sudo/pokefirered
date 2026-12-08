@@ -2,7 +2,7 @@
 
 The fourth and last new Game Corner minigame: bet on one of four POKéMON racing across a board-game track. It shares the bet screen, coin limits, banners, felt and play-again steps with [CARD MATCH](2026-12-07_card_match.md), [HIGHER OR LOWER](2026-12-07_higher_or_lower.md) and [LUCKY NINE](2026-12-08_lucky_nine.md).
 
-**State (8 December):** built (owner approved the plan); **not yet built into a ROM or tested** (this chat had no GBA compiler; the C code was checked with the PC compiler, and the race planner was run a million times on the PC). Test steps in [TODO.md](../../TODO.md#waiting-to-be-tested).
+**State (8 December):** built and **tested 8 December** by the owner (with the bigger pieces). This chat had no GBA compiler; the C code was checked with the PC compiler and the race planner run a million times on the PC. Test steps in [TODO.md](../../TODO.md#waiting-to-be-tested).
 
 | Picking a racer | During the race | SLOWPOKE wins |
 |---|---|---|
@@ -31,7 +31,7 @@ Every racer pays back more than the bet on average. Claude pointed this out; the
 - **Board:** 7 columns (Claude suggested it over the 5 in the brief, for longer comebacks), 4 lanes. Start on the left, checkered finish on the right.
 - **Payouts:** as above, kept generous on purpose.
 - **Machines:** slot machines 10, 11 and 12, at (11, 6), (11, 7) and (11, 8) (stand to the left, facing right). Owner hadn't objected to Claude's suggestion; easy to move.
-- **Felt:** orange, the same scrolling pattern.
+- **Felt:** green, the same scrolling pattern (orange at first; after testing on 8 December the owner swapped felts: DERBY green, HIGHER OR LOWER orange, CARD MATCH purple).
 
 ## How it works
 

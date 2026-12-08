@@ -40,10 +40,10 @@ HOL_SPECIES = ["weedle", "marill", "pikachu", "gloom", "raticate",
 L9_SPECIES = ["wobbuffet", "koffing", "arbok", "meowth", "voltorb"]
 L9_EYES = {"koffing": ([(38, 34, 57, 40), (73, 34, 91, 40)], [(50, 37), (80, 37)])}
 
-GREEN_FELT = ((24, 104, 56), (16, 80, 40), (40, 128, 72))
-PURPLE_FELT = ((112, 56, 160), (88, 40, 128), (136, 80, 184))  # yellow until 8 December (owner)
+GREEN_FELT = ((24, 104, 56), (16, 80, 40), (40, 128, 72))  # POKéMON DERBY (CARD MATCH until 8 December)
+PURPLE_FELT = ((112, 56, 160), (88, 40, 128), (136, 80, 184))  # CARD MATCH (HIGHER OR LOWER until 8 December)
 RED_FELT = ((176, 40, 40), (144, 24, 24), (208, 64, 64))
-ORANGE_FELT = ((216, 112, 32), (184, 88, 16), (240, 144, 64))
+ORANGE_FELT = ((216, 112, 32), (184, 88, 16), (240, 144, 64))  # HIGHER OR LOWER (POKéMON DERBY until 8 December)
 
 # POKéMON DERBY's racers, in the order of sRacers in src/pokemon_derby.c
 # (owner's icons BT078, BT085, BT128, BT079)
@@ -569,7 +569,8 @@ def main():
         "banner_jackpot": make_banner("banner_jackpot.png"),
         "banner_winner": make_banner("banner_winner.png"),
         "banner_bust": make_banner("banner_bust.png"),
-        "felt": make_felt(),
+        "felt": make_felt(),                     # the shared felt tiles (green palette, not used)
+        "felt_purple": make_felt(PURPLE_FELT),   # CARD MATCH's colours (green until 8 December, owner)
     }
     imgs = {}
     for name, pic in outputs.items():
@@ -578,7 +579,7 @@ def main():
 
     os.makedirs(HOL_OUT, exist_ok=True)
     hol = {"card_" + n: make_face(n + ".png") for n in HOL_SPECIES}
-    hol["felt_purple"] = make_felt(PURPLE_FELT)
+    hol["felt_orange"] = make_felt(ORANGE_FELT)  # yellow, then purple until 8 December (owner)
     for name, (w, h, box) in HOL_BOXES.items():
         hol[name] = marquee_box(w, h, box)
     for name, pic in hol.items():
@@ -598,7 +599,7 @@ def main():
 
     os.makedirs(DERBY_OUT, exist_ok=True)
     derby = {"racer_" + n: make_derby_icon(n) for n in DERBY_SPECIES}
-    derby["felt_orange"] = make_felt(ORANGE_FELT)
+    derby["felt_green"] = make_felt(GREEN_FELT)  # orange until 8 December (owner)
     derby["board"] = make_derby_board()
     derby["board_lane_b"] = fixed_pic(8, 8, DERBY_LANE_B)          # palette only
     derby["board_selected"] = fixed_pic(8, 8, DERBY_SELECTED)      # palette only
@@ -616,7 +617,7 @@ def main():
 def preview(imgs, path):
     """A mock-up of the game screen, three times size."""
     scr = Image.new("RGB", (240, 160))
-    felt = imgs["felt"].convert("RGB")
+    felt = imgs["felt_purple"].convert("RGB")
     for y in range(0, 160, 16):
         for x in range(0, 240, 16):
             scr.paste(felt, (x, y))
@@ -654,7 +655,7 @@ def preview_hol(imgs, path):
     """A mock-up of the HIGHER OR LOWER screen, three times size (layout must
     match src/higher_or_lower.c: cards at x 52 and 188, y 64)."""
     scr = Image.new("RGB", (240, 160))
-    felt = imgs["felt_purple"].convert("RGB")
+    felt = imgs["felt_orange"].convert("RGB")
     for y in range(0, 160, 16):
         for x in range(0, 240, 16):
             scr.paste(felt, (x, y))

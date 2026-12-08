@@ -57,7 +57,7 @@ Winnings past 9999 coins are lost, as in CARD MATCH and the slots.
 - Machines: the column at x = 5, the three usable slot machines (5, 6), (5, 9) and (5, 10) ((5, 8) can't be used).
 - Code: the steps both games share (bet screen, coin limits, top and bottom bars, banners, cards, felt, the screen set-up and clean-up) move into one shared file, `src/game_corner_minigame.c`. CARD MATCH plays the same but needs a quick retest.
 - Streak: five POKé BALLS at the top right, grey at first, one lighting up for each right guess.
-- Felt: CARD MATCH's felt pattern and scrolling with a palette of its own: yellow at first, purple since 8 December (owner).
+- Felt: CARD MATCH's felt pattern and scrolling with a palette of its own: yellow at first, purple from 8 December, then orange later that day (owner, after POKéMON DERBY; the mock-ups here still show the older colours) (owner).
 
 ## Design choices made by Claude
 
