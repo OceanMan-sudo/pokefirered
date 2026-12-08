@@ -170,3 +170,11 @@ CeladonCity_GameCorner_Text_LuckyNineWantToPlay::
 CeladonCity_GameCorner_Text_LuckyNineNotEnoughCoins::
     .string "You need at least 10 coins\n"
     .string "to play LUCKY NINE.$"
+
+CeladonCity_GameCorner_Text_PokemonDerbyWantToPlay::
+    .string "POKéMON DERBY! Bet on a racer!\n"
+    .string "Want to play?$"
+
+CeladonCity_GameCorner_Text_PokemonDerbyNotEnoughCoins::
+    .string "You need at least 10 coins\n"
+    .string "to play POKéMON DERBY.$"

@@ -566,3 +566,35 @@ CeladonCity_GameCorner_EventScript_LuckyNineNotEnoughCoins::
 	msgbox CeladonCity_GameCorner_Text_LuckyNineNotEnoughCoins
 	releaseall
 	end
+
+@ POKéMON DERBY (owner, 8 December 2026): slot machines 10, 11 and 12, at
+@ (11, 6), (11, 7) and (11, 8). Game in src/pokemon_derby.c
+CeladonCity_GameCorner_EventScript_PokemonDerby::
+	lockall
+	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_EventScript_SlotMachineNoCoinCase
+	msgbox CeladonCity_GameCorner_Text_PokemonDerbyWantToPlay, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_EventScript_DontPlaySlotMachine
+	checkcoins VAR_TEMP_1
+	goto_if_lt VAR_TEMP_1, 10, CeladonCity_GameCorner_EventScript_PokemonDerbyNotEnoughCoins
+	goto_if_questlog EventScript_ReleaseEnd
+	setfieldeffectargument 0, OBJ_EVENT_ID_PLAYER
+.ifdef BUGFIX
+	setfieldeffectargument 1, MAP_NUM(CELADON_CITY_GAME_CORNER)
+	setfieldeffectargument 2, MAP_GROUP(CELADON_CITY_GAME_CORNER)
+.else
+	@ Map num/group were provided in the wrong order
+	setfieldeffectargument 1, MAP_GROUP(CELADON_CITY_GAME_CORNER)
+	setfieldeffectargument 2, MAP_NUM(CELADON_CITY_GAME_CORNER)
+.endif
+	dofieldeffect FLDEFF_SMILEY_FACE_ICON
+	waitfieldeffect FLDEFF_SMILEY_FACE_ICON
+	fadescreen FADE_TO_BLACK
+	special PlayPokemonDerby
+	waitstate
+	releaseall
+	end
+
+CeladonCity_GameCorner_EventScript_PokemonDerbyNotEnoughCoins::
+	msgbox CeladonCity_GameCorner_Text_PokemonDerbyNotEnoughCoins
+	releaseall
+	end

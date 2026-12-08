@@ -484,4 +484,5 @@ gSpecials::
 	def_special PlayCardMatch
 	def_special PlayHigherOrLower
 	def_special PlayLuckyNine
+	def_special PlayPokemonDerby
 gSpecialsEnd::

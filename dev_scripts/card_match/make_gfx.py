@@ -2,7 +2,8 @@
 """Makes the Game Corner minigame graphics: CARD MATCH (graphics/card_match/,
 which also holds the parts every game shares), HIGHER OR LOWER
 (graphics/higher_or_lower/: its ten card fronts and purple felt) and LUCKY
-NINE (graphics/lucky_nine/: smaller cards, Rocket card back, red felt).
+NINE (graphics/lucky_nine/: smaller cards, Rocket card back, red felt) and
+POKéMON DERBY (graphics/pokemon_derby/: racing pieces, board, orange felt).
 
 Sources are in dev_scripts/card_match/source/ (art supplied by the owner,
 7 December 2026; the banners were halved in size before being stored).
@@ -24,6 +25,7 @@ SRC = os.path.join(HERE, "source")
 OUT = os.path.join(HERE, "..", "..", "graphics", "card_match")
 HOL_OUT = os.path.join(HERE, "..", "..", "graphics", "higher_or_lower")
 L9_OUT = os.path.join(HERE, "..", "..", "graphics", "lucky_nine")
+DERBY_OUT = os.path.join(HERE, "..", "..", "graphics", "pokemon_derby")
 
 # HIGHER OR LOWER's ten POKéMON, in the order of sSpecies in src/higher_or_lower.c
 # (owner's icons BT013, BT183, BT025, BT044, BT020, BT200, BT087, BT212, BT059, BT149)
@@ -41,6 +43,11 @@ L9_EYES = {"koffing": ([(38, 34, 57, 40), (73, 34, 91, 40)], [(50, 37), (80, 37)
 GREEN_FELT = ((24, 104, 56), (16, 80, 40), (40, 128, 72))
 PURPLE_FELT = ((112, 56, 160), (88, 40, 128), (136, 80, 184))  # yellow until 8 December (owner)
 RED_FELT = ((176, 40, 40), (144, 24, 24), (208, 64, 64))
+ORANGE_FELT = ((216, 112, 32), (184, 88, 16), (240, 144, 64))
+
+# POKéMON DERBY's racers, in the order of sRacers in src/pokemon_derby.c
+# (owner's icons BT078, BT085, BT128, BT079)
+DERBY_SPECIES = ["rapidash", "dodrio", "tauros", "slowpoke"]
 
 class Geo:
     """Where a card sits in its 64x64 sprite, and the box its art fits in."""
@@ -416,6 +423,72 @@ def make_l9_cash_out():
     return pic
 
 
+# POKéMON DERBY (owner, 8 December 2026): a board of 7 x 4 squares, each
+# square 32x24 (4x3 BG tiles). board.png holds two squares side by side, a
+# plain one and the checkered finish, as 24 tiles (12 each, read left to
+# right then down within each square, so the C code's tile number is
+# kind * 12 + row * 4 + column). Colours: 1 outline, 2 fill, 3 light edge,
+# 4 dark edge, 5 and 6 the checks. The lanes take their colours from three
+# palettes with the same colour numbers (board.png, board_lane_b.png,
+# board_selected.png); only the palette changes from lane to lane.
+DERBY_SQUARE_W, DERBY_SQUARE_H = 32, 24
+DERBY_ICON_W, DERBY_ICON_H = 26, 22        # art box inside the 32x32 racer sprite
+DERBY_LANE_A = [TRANSPARENT, (96, 56, 24), (248, 232, 192), (255, 248, 232), (216, 184, 136), (40, 40, 48), (248, 248, 248)]
+DERBY_LANE_B = [TRANSPARENT, (96, 56, 24), (232, 200, 152), (248, 224, 184), (192, 152, 104), (40, 40, 48), (248, 248, 248)]
+DERBY_SELECTED = [TRANSPARENT, (152, 72, 0), (248, 216, 80), (255, 248, 168), (216, 152, 24), (40, 40, 48), (248, 248, 248)]
+DERBY_PANEL_W, DERBY_PANEL_H = 192, 96     # window 24x12 tiles at tile (5, 4), over columns 2-7
+DERBY_PANEL_FRAME = (0, 0, 191, 95)
+
+
+def derby_square(pic, ox, checkered):
+    w, h = DERBY_SQUARE_W, DERBY_SQUARE_H
+    for y in range(h):
+        for x in range(w):
+            if x == 0 or y == 0 or x == w - 1 or y == h - 1:
+                v = 1
+            elif x == 1 or y == 1:
+                v = 3
+            elif x == w - 2 or y == h - 2:
+                v = 4
+            elif checkered:
+                v = 5 if ((x - 2) // 4 + (y - 2) // 4) % 2 == 0 else 6
+            else:
+                v = 2
+            pic.px[y][ox + x] = v
+
+
+def make_derby_board():
+    """The two squares, stored as one tile row each so the build keeps the
+    tile order: 24 tiles in a 192x8 strip (plain square's 12, then the
+    finish square's 12)."""
+    squares = fixed_pic(DERBY_SQUARE_W * 2, DERBY_SQUARE_H, DERBY_LANE_A)
+    derby_square(squares, 0, False)
+    derby_square(squares, DERBY_SQUARE_W, True)
+    strip = fixed_pic(24 * 8, 8, DERBY_LANE_A)
+    t = 0
+    for kind in range(2):
+        for ty in range(3):
+            for tx in range(4):
+                for y in range(8):
+                    for x in range(8):
+                        strip.px[y][t * 8 + x] = squares.px[ty * 8 + y][kind * DERBY_SQUARE_W + tx * 8 + x]
+                t += 1
+    return strip
+
+
+def make_derby_icon(name):
+    """A 32x32 racing piece: the owner's icon with its own flat colours,
+    shrunk to fit DERBY_ICON_W x DERBY_ICON_H, on a see-through background."""
+    pic = Indexed(32, 32)
+    src = crop_alpha(load(name + ".png"))
+    colours = flat_palette(src, 15, [])
+    idx = [pic.colour(c) for c in colours]
+    art = fit(src, DERBY_ICON_W, DERBY_ICON_H)
+    art.putalpha(art.getchannel("A").point(lambda a: 255 if a >= 128 else 0))
+    pic.put_rgba(art, (32 - art.width) // 2, (32 - art.height) // 2, idx)
+    return pic
+
+
 def make_cursor(geo=BIG):
     pic = Indexed(64, 64)
     red, white = pic.colour((248, 48, 48)), pic.colour((248, 248, 248))
@@ -520,6 +593,17 @@ def main():
     for name, pic in l9.items():
         imgs["l9_" + name] = pic.save(os.path.join(L9_OUT, name + ".png"))
         print(f"lucky_nine/{name}.png  {pic.w}x{pic.h}  {len(pic.pal) - 1} colours")
+
+    os.makedirs(DERBY_OUT, exist_ok=True)
+    derby = {"racer_" + n: make_derby_icon(n) for n in DERBY_SPECIES}
+    derby["felt_orange"] = make_felt(ORANGE_FELT)
+    derby["board"] = make_derby_board()
+    derby["board_lane_b"] = fixed_pic(8, 8, DERBY_LANE_B)          # palette only
+    derby["board_selected"] = fixed_pic(8, 8, DERBY_SELECTED)      # palette only
+    derby["panel"] = marquee_box(DERBY_PANEL_W, DERBY_PANEL_H, DERBY_PANEL_FRAME)
+    for name, pic in derby.items():
+        imgs["derby_" + name] = pic.save(os.path.join(DERBY_OUT, name + ".png"))
+        print(f"pokemon_derby/{name}.png  {pic.w}x{pic.h}  {len(pic.pal) - 1} colours")
 
     if len(sys.argv) > 1:
         preview(imgs, sys.argv[1])

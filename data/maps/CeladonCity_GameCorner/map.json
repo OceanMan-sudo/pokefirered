@@ -408,7 +408,7 @@
       "y": 6,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
-      "script": "CeladonCity_GameCorner_EventScript_SlotMachine10"
+      "script": "CeladonCity_GameCorner_EventScript_PokemonDerby"
     },
     {
       "type": "sign",
@@ -416,7 +416,7 @@
       "y": 7,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
-      "script": "CeladonCity_GameCorner_EventScript_SlotMachine11"
+      "script": "CeladonCity_GameCorner_EventScript_PokemonDerby"
     },
     {
       "type": "sign",
@@ -424,7 +424,7 @@
       "y": 8,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
-      "script": "CeladonCity_GameCorner_EventScript_SlotMachine12"
+      "script": "CeladonCity_GameCorner_EventScript_PokemonDerby"
     },
     {
       "type": "sign",
