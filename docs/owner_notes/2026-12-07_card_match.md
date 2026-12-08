@@ -75,4 +75,4 @@ Done 7 December: the bet screen, COIN CASE limit, result banners, cards, felt an
 
 ## Felt colour (8 December)
 
-After POKéMON DERBY was tested the owner swapped the felts: CARD MATCH is now **purple** (`graphics/card_match/felt_purple.png`, palette only; the green `felt.png` still holds the tiles every game shares), HIGHER OR LOWER orange, POKéMON DERBY green. LUCKY NINE stays red. Older mock-ups show the old colours.
+After POKéMON DERBY was tested the owner swapped the felts: briefly CARD MATCH purple, then (owner, same day) back to **green**. Final colours: CARD MATCH green, HIGHER OR LOWER orange, LUCKY NINE red, POKéMON DERBY purple.

@@ -88,7 +88,7 @@ def screen(path, top, bottom, selected, cols, panel_arrow=None, banner=None):
     global ink
     ink = []
     scr = Image.new("RGB", (240, 160))
-    felt = Image.open(G + "felt_green.png").convert("RGB")
+    felt = Image.open(G + "felt_purple.png").convert("RGB")
     for y in range(0, 160, 16):
         for x in range(0, 240, 16):
             scr.paste(felt, (x, y))

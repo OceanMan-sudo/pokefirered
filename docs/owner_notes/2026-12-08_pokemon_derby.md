@@ -31,7 +31,7 @@ Every racer pays back more than the bet on average. Claude pointed this out; the
 - **Board:** 7 columns (Claude suggested it over the 5 in the brief, for longer comebacks), 4 lanes. Start on the left, checkered finish on the right.
 - **Payouts:** as above, kept generous on purpose.
 - **Machines:** slot machines 10, 11 and 12, at (11, 6), (11, 7) and (11, 8) (stand to the left, facing right). Owner hadn't objected to Claude's suggestion; easy to move.
-- **Felt:** green, the same scrolling pattern (orange at first; after testing on 8 December the owner swapped felts: DERBY green, HIGHER OR LOWER orange, CARD MATCH purple).
+- **Felt:** purple, the same scrolling pattern (owner, 8 December: orange at first, then green, then purple; HIGHER OR LOWER took the orange, CARD MATCH kept its green).
 
 ## How it works
 

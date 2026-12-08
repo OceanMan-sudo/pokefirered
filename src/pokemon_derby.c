@@ -148,7 +148,7 @@ static const u32 sRacerTauros_Gfx[]   = INCBIN_U32("graphics/pokemon_derby/racer
 static const u16 sRacerSlowpoke_Pal[] = INCBIN_U16("graphics/pokemon_derby/racer_slowpoke.gbapal");
 static const u32 sRacerSlowpoke_Gfx[] = INCBIN_U32("graphics/pokemon_derby/racer_slowpoke.4bpp");
 // Same tiles as CARD MATCH's felt (loaded by the shared code), own palette
-static const u16 sFeltGreen_Pal[]     = INCBIN_U16("graphics/pokemon_derby/felt_green.gbapal"); // orange until 8 December (owner)
+static const u16 sFeltPurple_Pal[]    = INCBIN_U16("graphics/pokemon_derby/felt_purple.gbapal"); // orange, then green, until 8 December (owner)
 static const u32 sBoard_Gfx[]         = INCBIN_U32("graphics/pokemon_derby/board.4bpp");
 static const u16 sBoardA_Pal[]        = INCBIN_U16("graphics/pokemon_derby/board.gbapal");
 static const u16 sBoardB_Pal[]        = INCBIN_U16("graphics/pokemon_derby/board_lane_b.gbapal");
@@ -463,7 +463,7 @@ static void CB2_InitPokemonDerby(void)
 {
     u8 taskId;
 
-    GameCornerMinigame_InitScreen(sWindowTemplates, sFeltGreen_Pal);
+    GameCornerMinigame_InitScreen(sWindowTemplates, sFeltPurple_Pal);
     // The shared set-up places only the two text bars on the screen
     PutWindowTilemap(WIN_PANEL);
     LoadPalette(sPanel_Pal, BG_PLTT_ID(GCM_MARQUEE_PAL), PLTT_SIZE_4BPP);
