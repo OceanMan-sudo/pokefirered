@@ -186,6 +186,15 @@ static const u8 sText_NotEnoughCoins[] = _("You need at least 10 coins to play."
 // White text on a dark grey bar, as on the DEXNAV
 const u8 gGameCornerMinigame_BarColors[] = {TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY};
 
+// On a marquee box (colour numbers of L9_PANEL_PAL in make_gfx.py)
+const u8 gGameCornerMinigame_MarqueeWhite[] = {0, 6, 7};
+const u8 gGameCornerMinigame_MarqueeGold[]  = {0, 4, 7};
+const u8 gGameCornerMinigame_MarqueeRed[]   = {0, 8, 7};
+const u8 gGameCornerMinigame_MarqueeGrey[]  = {0, 9, 7};
+
+// The bulbs' two colours, lit and unlit
+static const u16 sBulbColors[2] = {RGB(31, 31, 25), RGB(17, 11, 3)};
+
 static const struct BgTemplate sBgTemplates[] = {
     {
         // Text bars
@@ -469,6 +478,21 @@ void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier
         PlaySE(SE_FAILURE);
         GameCornerMinigame_PrintCoinMessage(sText_LostCoins, gcm->bet);
     }
+}
+
+// Called every frame by a game with marquee boxes: the bulbs swap lit and
+// unlit every GCM_BULB_FRAMES. canBlink must be FALSE until the screen has
+// faded in and from when it starts fading out, or a bulb would flash
+void GameCornerMinigame_BlinkBulbs(struct GameCornerMinigame *gcm, bool8 canBlink)
+{
+    if (!canBlink || gPaletteFade.active)
+        return;
+    if (++gcm->bulbTimer < GCM_BULB_FRAMES)
+        return;
+    gcm->bulbTimer = 0;
+    gcm->bulbPhase ^= 1;
+    LoadPalette(&sBulbColors[gcm->bulbPhase], BG_PLTT_ID(GCM_MARQUEE_PAL) + GCM_BULB_A, PLTT_SIZEOF(1));
+    LoadPalette(&sBulbColors[gcm->bulbPhase ^ 1], BG_PLTT_ID(GCM_MARQUEE_PAL) + GCM_BULB_B, PLTT_SIZEOF(1));
 }
 
 // Points a sprite at another loaded picture and palette (a card turning over)

@@ -31,12 +31,11 @@
 #define CURSOR_CASH_OUT NUM_CARDS // the cursor is on the CASH OUT button
 #define START_CARD      4   // the cursor starts on the middle card
 #define BUST_PAUSE_MAX  90  // most frames to wait for SELF-DESTRUCT to finish
-#define BULB_FRAMES     16  // frames between the panel's bulbs blinking
 
 // The side panel, style A "marquee" (owner, 8 December): pictures drawn by
 // make_gfx.py (L9_PANEL_*, L9_BUTTON_*), text placed on them so the capitals
 // (pixel rows 3-10 of a line) sit evenly inside. All in window pixels
-#define PANEL_PAL       13  // BG palettes for the panel and the button
+#define PANEL_PAL       GCM_MARQUEE_PAL // BG palettes for the panel and the button
 #define BUTTON_PAL      14
 #define PANEL_TILES     (13 * 12)
 #define BUTTON_TILES    (11 * 3)
@@ -48,8 +47,6 @@
 #define BUTTON_LEFT     8   // the button's frame, x 8-79, y 3-20
 #define BUTTON_WIDTH    72
 #define BUTTON_TEXT_Y   5
-#define BULB_A          10  // palette colours the bulbs use
-#define BULB_B          11
 
 enum {
     BUTTON_READY,
@@ -116,8 +113,6 @@ struct LuckyNine
     u8 bust;
     u8 jackpot;
     u8 nextState;
-    u8 bulbTimer;
-    u8 bulbPhase;
 };
 
 static EWRAM_DATA struct LuckyNine *sLuckyNine = NULL;
@@ -172,8 +167,6 @@ static const u32 sPanel_Gfx[]         = INCBIN_U32("graphics/lucky_nine/panel.4b
 static const u16 sButton_Pal[]        = INCBIN_U16("graphics/lucky_nine/cash_out.gbapal");
 static const u32 sButton_Gfx[]        = INCBIN_U32("graphics/lucky_nine/cash_out.4bpp"); // ready, selected, grey
 
-// The bulbs' two colours: lit and unlit, swapped every BULB_FRAMES
-static const u16 sBulbColors[2] = {RGB(31, 31, 25), RGB(17, 11, 3)};
 
 static const struct SpriteSheet sSpriteSheets[] = {
     {sCardWobbuffet_Gfx, 0x800, GCM_TAG_FACES + KIND_WOBBUFFET},
@@ -220,11 +213,12 @@ static const u8 sText_PickOrCashOut[] = _("Pick a card!   START: Cash out");
 static const u8 sText_CashOutPrompt[] = _("A: Cash out");
 static const u8 sText_SelfDestruct[] = _("VOLTORB used SELF-DESTRUCT!");
 
-// Text on the panel's own palette (background 0: the picture shows through)
-static const u8 sColors_Name[]   = {0, 6, 7};
-static const u8 sColors_Value[]  = {0, 4, 7};
-static const u8 sColors_Bust[]   = {0, 8, 7};
-static const u8 sColors_Found[]  = {0, 9, 7}; // all of that POKéMON are up
+// Text on the panel (shared marquee colours; background 0, so the picture
+// shows through)
+#define sColors_Name    gGameCornerMinigame_MarqueeWhite
+#define sColors_Value   gGameCornerMinigame_MarqueeGold
+#define sColors_Bust    gGameCornerMinigame_MarqueeRed
+#define sColors_Found   gGameCornerMinigame_MarqueeGrey // all of that POKéMON are up
 // On the button's palette
 static const u8 sColors_Button[]     = {0, 6, 7};
 static const u8 sColors_ButtonGrey[] = {0, 13, 14};
@@ -340,19 +334,6 @@ static void DrawCashOut(void)
                                  look == BUTTON_GREY ? sColors_ButtonGrey : sColors_Button,
                                  TEXT_SKIP_DRAW, sText_CashOut);
     CopyWindowToVram(WIN_CASH_OUT, COPYWIN_FULL);
-}
-
-// The bulbs swap lit and unlit, only while the screen isn't fading
-static void UpdateBulbs(u8 state)
-{
-    if (state < STATE_CANT_PLAY || state >= STATE_FADE_OUT || gPaletteFade.active)
-        return;
-    if (++sLuckyNine->bulbTimer < BULB_FRAMES)
-        return;
-    sLuckyNine->bulbTimer = 0;
-    sLuckyNine->bulbPhase ^= 1;
-    LoadPalette(&sBulbColors[sLuckyNine->bulbPhase], BG_PLTT_ID(PANEL_PAL) + BULB_A, PLTT_SIZEOF(1));
-    LoadPalette(&sBulbColors[sLuckyNine->bulbPhase ^ 1], BG_PLTT_ID(PANEL_PAL) + BULB_B, PLTT_SIZEOF(1));
 }
 
 // The red frame sits on the chosen card; on CASH OUT it hides and the button
@@ -607,7 +588,8 @@ static void Task_LuckyNine(u8 taskId)
     s16 *data = gTasks[taskId].data;
     u8 kind;
 
-    UpdateBulbs(tState);
+    // Not before the screen has faded in, nor once it starts fading out
+    GameCornerMinigame_BlinkBulbs(&sLuckyNine->gcm, tState >= STATE_CANT_PLAY && tState < STATE_FADE_OUT);
     switch (tState)
     {
     case STATE_FADE_IN:

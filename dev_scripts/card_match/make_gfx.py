@@ -283,11 +283,13 @@ def make_rocket_back():
     return pic
 
 
-# LUCKY NINE's side panel, style A "marquee" (owner, 8 December): a black
-# panel with a gold frame lined with light bulbs, and a red CASH OUT button.
-# Drawn into BG0 windows (src/lucky_nine.c copies them in before printing),
-# so the colour numbers are fixed: the C code prints with them and blinks the
-# bulbs by swapping colours L9_BULB_A and L9_BULB_B.
+# The "marquee" boxes (owner, 8 December): a black box with a gold frame
+# lined with light bulbs. LUCKY NINE's side panel and red CASH OUT button
+# first, then HIGHER OR LOWER's BST plates, menu and PAYOUT plate. Drawn into
+# BG0 windows (the C code copies them in before printing), so the colour
+# numbers are fixed: the games print with them and blink the bulbs by
+# swapping colours L9_BULB_A and L9_BULB_B (GCM_BULB_A/B in
+# include/game_corner_minigame.h).
 L9_PANEL_PAL = [
     TRANSPARENT,
     (24, 16, 24),     # 1 fill
@@ -361,10 +363,11 @@ def spaced(lo, hi, step):
     return [start + i * step for i in range(n)]
 
 
-def make_l9_panel():
-    pic = fixed_pic(L9_PANEL_W, L9_PANEL_H, L9_PANEL_PAL)
-    x0, y0, x1, y1 = L9_PANEL_FRAME
-    framed_box(pic, L9_PANEL_FRAME, 3, 4, 5, 2, 1)
+def marquee_box(w, h, box):
+    """A w x h window picture: the marquee frame at box, bulbs round it."""
+    pic = fixed_pic(w, h, L9_PANEL_PAL)
+    x0, y0, x1, y1 = box
+    framed_box(pic, box, 3, 4, 5, 2, 1)
     # 2x2 bulbs on the trim, alternating A and B all the way round
     bulbs = [(x, y0 + 1) for x in spaced(x0 + 4, x1 - 5, 6)]
     bulbs += [(x1 - 2, y) for y in spaced(y0 + 6, y1 - 7, 6)]
@@ -374,6 +377,21 @@ def make_l9_panel():
         for dx in range(2):
             for dy in range(2):
                 pic.px[by + dy][bx + dx] = L9_BULB_A if i % 2 == 0 else L9_BULB_B
+    return pic
+
+
+# HIGHER OR LOWER's boxes (window size, frame inside it); text positions in
+# src/higher_or_lower.c must match
+HOL_BOXES = {
+    "box_bst": (72, 24, (4, 1, 67, 21)),      # 9x3 tiles under each card
+    "box_menu": (80, 48, (5, 1, 74, 46)),     # 10x6 tiles between the cards
+    "box_payout": (176, 24, (2, 1, 173, 21)), # 22x3 tiles below
+}
+
+
+def make_l9_panel():
+    pic = marquee_box(L9_PANEL_W, L9_PANEL_H, L9_PANEL_FRAME)
+    x0, y0, x1, y1 = L9_PANEL_FRAME
     for x in range(x0 + 8, x1 - 7):
         pic.px[L9_DIVIDER_Y][x] = 4
         pic.px[L9_DIVIDER_Y + 1][x] = 5
@@ -486,6 +504,8 @@ def main():
     os.makedirs(HOL_OUT, exist_ok=True)
     hol = {"card_" + n: make_face(n + ".png") for n in HOL_SPECIES}
     hol["felt_yellow"] = make_felt(YELLOW_FELT)
+    for name, (w, h, box) in HOL_BOXES.items():
+        hol[name] = marquee_box(w, h, box)
     for name, pic in hol.items():
         imgs[name] = pic.save(os.path.join(HOL_OUT, name + ".png"))
         print(f"higher_or_lower/{name}.png  {pic.w}x{pic.h}  {len(pic.pal) - 1} colours")

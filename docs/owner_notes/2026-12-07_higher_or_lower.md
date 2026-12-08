@@ -83,22 +83,17 @@ The owner's ten 128×128 icons (BT013 WEEDLE, BT020 RATICATE, BT025 PIKACHU, BT0
 - Not built or tested: this chat had no GBA compiler. The C code was checked with the PC compiler and the card drawing with a small PC test (equal chances; never the same POKéMON or BST).
 - The card art's source should be confirmed for [CREDITS.md](../../CREDITS.md) before release.
 
-## Framed text boxes: mock-up (7 December)
+## Marquee text boxes (8 December)
 
-**Decision (owner, 7 December): not done; the text boxes stay as they are.** The mock-ups and the script are kept in case the idea comes back.
+The owner liked LUCKY NINE's marquee panel and asked for the same style on HIGHER OR LOWER's boxes in the playing area (the BST boxes, the HIGHER/LOWER/CASH OUT menu and the PAYOUT box). The top and bottom bars are unchanged.
 
-The owner asked whether the text boxes could look like a "Pixel Casino" picture (maroon boxes with gold borders and ornaments), with a different trim for each game, the layout left to Claude, and a mock-up before any code. Nothing in the game has changed yet.
+![After two right guesses](2026-12-07_higher_or_lower_preview.png) ![First guess (CASH OUT grey)](2026-12-08_higher_or_lower_first_guess.png)
 
-| Screen | Mock-up |
-|---|---|
-| HIGHER OR LOWER, after a right guess | ![](2026-12-07_frames_hol.png) |
-| HIGHER OR LOWER, first guess (CASH OUT grey) | ![](2026-12-07_frames_hol_first_guess.png) |
-| CARD MATCH | ![](2026-12-07_frames_card_match.png) |
+Drawn by `dev_scripts/card_match/mock_hol_screen.py` from the game's real graphics and font, with the text placed exactly as the game places it; not taken from the game.
 
-Drawn by `dev_scripts/card_match/mock_frames.py` with the game's own font, card art and felt, at the GBA's 240×160 (shown 3× size).
+- Every box is black with a gold frame and blinking light bulbs, as in LUCKY NINE (shared palette and blinking in `src/game_corner_minigame.c`).
+- Labels (BST, PAYOUT, NEXT) and the menu arrow are gold; numbers and HIGHER/LOWER/CASH OUT white; CASH OUT grey before the first right guess.
+- The boxes grew to fit the frame: BST boxes 9×3 tiles (were 7×2), still centred under the cards; menu 10×6 (was 8×6); PAYOUT 22×3 (was 22×2).
+- Even text: inside each frame the space is left 7 / right 8 and 2 above and below in the BST boxes ("???" sits a pixel higher, as the question mark is taller; it stays on the same line so "BST" doesn't jump when the card turns), 4 / 4 and 3 / 3 in the menu (4 between lines), 19 / 20 and 2 / 2 in the PAYOUT box.
 
-- **Trims:** HIGHER OR LOWER maroon with gold; CARD MATCH navy with silver (to go with the blue card backs).
-- **Every box:** a dark outline, a light trim line and a darker line inside along the top and left, with cut corners. Bars: a stud at each end. BST plates: a diamond at each end. PAYOUT plate: a small curl at each end. Menu: a gold pointer in place of ▶; plain frame (corner studs crowded HIGHER and CASH OUT).
-- **Space:** the font's capitals use rows 3–11 of its 16-pixel line and the tails of g and y reach row 13, so with the text one pixel higher a 3-pixel top and 2-pixel bottom border fit the current 16-pixel bars. The bars stay the same size.
-- **Layout change (HIGHER OR LOWER only):** the BST plates grow from 7 to 8 tiles so the diamonds clear "BST 320" (42 pixels wide); the cards move 4 pixels out (x 56 and 192) to stay centred over them; the menu grows from 8 to 9 tiles.
-- **How it would be built:** each game's text windows get their own 16-colour palette (fill, text, shadow, outline, trim, dark trim, grey for CASH OUT), and the shared code draws the frame and ornaments into each window's pixels before the text. No change to the tilemap or the sprites.
+The 7 December "framed text boxes" idea (maroon and gold, different trims per game) was not done; this replaces it. Its mock-ups (`2026-12-07_frames_*.png`) are kept for reference.

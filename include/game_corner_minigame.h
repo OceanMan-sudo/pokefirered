@@ -16,6 +16,15 @@
 #define GCM_FELT_SCROLL_SPEED 0x40 // 1/256ths of a pixel per frame, on both axes
 #define GCM_COMPARE_PAUSE   12  // frames between a card opening and the ding or buzzer
 
+// "Marquee" text boxes (owner, 8 December: LUCKY NINE's panel, then HIGHER OR
+// LOWER's boxes): black with a gold frame and light bulbs, pictures drawn by
+// make_gfx.py with one fixed palette, loaded at GCM_MARQUEE_PAL. Text is
+// printed on them with background colour 0, so the picture shows through
+#define GCM_MARQUEE_PAL     13  // BG palette
+#define GCM_BULB_A          10  // the two bulb colours, swapped to blink
+#define GCM_BULB_B          11
+#define GCM_BULB_FRAMES     16  // frames between blinks
+
 // Sprite tags. Only one minigame is open at a time, so each game's own card
 // fronts start at GCM_TAG_FACES
 #define GCM_TAG_CARD_BACK   0x5300
@@ -75,12 +84,19 @@ struct GameCornerMinigame
     u16 payout;
     u8 bannerSpriteIds[3];
     u8 banner;
+    u8 bulbTimer;
+    u8 bulbPhase;
 };
 
 // White text on a dark grey bar
 extern const u8 gGameCornerMinigame_BarColors[];
 extern const u8 gText_GameCornerMinigame_ChooseBet[];
 extern const u8 gText_GameCornerMinigame_PlayAgain[];
+// Text colours on a marquee box
+extern const u8 gGameCornerMinigame_MarqueeWhite[];
+extern const u8 gGameCornerMinigame_MarqueeGold[];
+extern const u8 gGameCornerMinigame_MarqueeRed[];
+extern const u8 gGameCornerMinigame_MarqueeGrey[];
 
 extern const struct SpriteTemplate gGameCornerMinigame_CardTemplate;  // a 64x64 card, face down
 extern const struct SpriteTemplate gGameCornerMinigame_CursorTemplate;
@@ -103,5 +119,6 @@ void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier
 void GameCornerMinigame_HideBanner(struct GameCornerMinigame *gcm);
 
 void GameCornerMinigame_SetSpriteGfx(u8 spriteId, u16 tag);
+void GameCornerMinigame_BlinkBulbs(struct GameCornerMinigame *gcm, bool8 canBlink);
 
 #endif // GUARD_GAME_CORNER_MINIGAME_H

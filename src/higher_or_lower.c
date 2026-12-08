@@ -35,6 +35,22 @@
 #define CARD_X(slot)    ((slot) == SLOT_LEFT ? 52 : 188)
 #define CARD_Y          64
 
+// The marquee boxes (owner, 8 December: LUCKY NINE's style), pictures drawn
+// by make_gfx.py (HOL_BOXES), text placed on them so the capitals (pixel rows
+// 3-10 of a line) sit evenly inside. All in window pixels
+#define BST_TILES       (9 * 3)
+#define MENU_TILES      (10 * 6)
+#define PAYOUT_TILES    (22 * 3)
+#define BOX_TEXT_Y      5   // the one line of a BST or PAYOUT box
+#define BST_INNER_LEFT  8   // inside the BST box's frame: x 8-63, y 5-17
+#define BST_INNER_WIDTH 56
+#define PAYOUT_INNER_LEFT  6  // inside the PAYOUT box's frame: x 6-169, y 5-17
+#define PAYOUT_INNER_WIDTH 164
+#define MENU_ARROW_X    12
+#define MENU_TEXT_X     20
+#define MENU_LINE_Y     5
+#define MENU_LINE_GAP   12
+
 enum {
     WIN_BST_LEFT = GCM_WIN_COUNT,
     WIN_BST_RIGHT,
@@ -125,6 +141,11 @@ static const u16 sCardDragonite_Pal[]  = INCBIN_U16("graphics/higher_or_lower/ca
 static const u32 sCardDragonite_Gfx[]  = INCBIN_U32("graphics/higher_or_lower/card_dragonite.4bpp");
 // Same tiles as CARD MATCH's felt (loaded by the shared code), own palette
 static const u16 sFeltYellow_Pal[]     = INCBIN_U16("graphics/higher_or_lower/felt_yellow.gbapal");
+// The marquee boxes all share one palette
+static const u16 sBox_Pal[]            = INCBIN_U16("graphics/higher_or_lower/box_bst.gbapal");
+static const u32 sBoxBst_Gfx[]         = INCBIN_U32("graphics/higher_or_lower/box_bst.4bpp");
+static const u32 sBoxMenu_Gfx[]        = INCBIN_U32("graphics/higher_or_lower/box_menu.4bpp");
+static const u32 sBoxPayout_Gfx[]      = INCBIN_U32("graphics/higher_or_lower/box_payout.4bpp");
 
 // Multiplier of the bet when cashing out after 0 to 5 right guesses (owner,
 // 7 December; a wrong guess pays nothing). Includes the bet
@@ -158,9 +179,10 @@ static const struct SpritePalette sSpritePalettes[] = {
     {NULL},
 };
 
-static const u8 sText_Bst[] = _("BST {STR_VAR_1}");
-static const u8 sText_BstHidden[] = _("BST ???");
-static const u8 sText_Payout[] = _("PAYOUT {STR_VAR_1}   NEXT {STR_VAR_2}");
+static const u8 sText_Bst[] = _("BST ");
+static const u8 sText_Unknown[] = _("???");
+static const u8 sText_PayoutLabel[] = _("PAYOUT ");
+static const u8 sText_NextLabel[] = _("   NEXT ");
 static const u8 sText_HigherOrLower[] = _("Higher or lower?   A: Choose");
 static const u8 sText_KeepGoing[] = _("Higher, lower or cash out?");
 static const u8 sText_Right[] = _("Right!");
@@ -175,40 +197,38 @@ static const u8 *const sOptionTexts[NUM_OPTIONS] = {
     [OPTION_CASH_OUT] = sText_CashOut,
 };
 
-// CASH OUT before the first right guess: grey on the dark bar
-static const u8 sColors_Disabled[] = {TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY, TEXT_COLOR_DARK_GRAY};
 
 static const struct WindowTemplate sWindowTemplates[] = {
     [GCM_WIN_TOP] = GCM_WINDOW_TOP,
     [GCM_WIN_BOTTOM] = GCM_WINDOW_BOTTOM,
-    // Plates under the cards for the BSTs
+    // Boxes under the cards for the BSTs (centred under them)
     [WIN_BST_LEFT] = {
         .bg = 0,
-        .tilemapLeft = 3,
+        .tilemapLeft = 2,
         .tilemapTop = 12,
-        .width = 7,
-        .height = 2,
-        .paletteNum = 15,
+        .width = 9,
+        .height = 3,
+        .paletteNum = GCM_MARQUEE_PAL,
         .baseBlock = GCM_WINDOW_FREE_BLOCK
     },
     [WIN_BST_RIGHT] = {
         .bg = 0,
-        .tilemapLeft = 20,
+        .tilemapLeft = 19,
         .tilemapTop = 12,
-        .width = 7,
-        .height = 2,
-        .paletteNum = 15,
-        .baseBlock = GCM_WINDOW_FREE_BLOCK + 14
+        .width = 9,
+        .height = 3,
+        .paletteNum = GCM_MARQUEE_PAL,
+        .baseBlock = GCM_WINDOW_FREE_BLOCK + BST_TILES
     },
     // HIGHER / LOWER / CASH OUT, between the cards
     [WIN_MENU] = {
         .bg = 0,
-        .tilemapLeft = 11,
+        .tilemapLeft = 10,
         .tilemapTop = 5,
-        .width = 8,
+        .width = 10,
         .height = 6,
-        .paletteNum = 15,
-        .baseBlock = GCM_WINDOW_FREE_BLOCK + 28
+        .paletteNum = GCM_MARQUEE_PAL,
+        .baseBlock = GCM_WINDOW_FREE_BLOCK + BST_TILES * 2
     },
     // What cashing out pays now and after one more right guess
     [WIN_PAYOUT] = {
@@ -216,9 +236,9 @@ static const struct WindowTemplate sWindowTemplates[] = {
         .tilemapLeft = 4,
         .tilemapTop = 15,
         .width = 22,
-        .height = 2,
-        .paletteNum = 15,
-        .baseBlock = GCM_WINDOW_FREE_BLOCK + 76
+        .height = 3,
+        .paletteNum = GCM_MARQUEE_PAL,
+        .baseBlock = GCM_WINDOW_FREE_BLOCK + BST_TILES * 2 + MENU_TILES
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -267,44 +287,66 @@ static void HideWindow(u8 windowId)
     CopyWindowToVram(windowId, COPYWIN_FULL);
 }
 
-// Text centred on a dark plate
-static void PrintPlate(u8 windowId, const u8 *text)
+// Prints pieces of text side by side, each in its own colour, the whole
+// line centred on its ink (all but the last column, the shadow) in a box
+static void PrintCentredPieces(u8 windowId, u8 left, u8 width, const u8 *const *texts, const u8 *const *colors, u8 count)
 {
-    s32 x = (sWindowTemplates[windowId].width * 8 - GetStringWidth(FONT_NORMAL, text, 0)) / 2;
+    u8 i;
+    s32 total = 0, x;
 
-    if (x < 0)
-        x = 0;
-    FillWindowPixelBuffer(windowId, PIXEL_FILL(TEXT_COLOR_DARK_GRAY));
-    AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 1, gGameCornerMinigame_BarColors, TEXT_SKIP_DRAW, text);
-    CopyWindowToVram(windowId, COPYWIN_FULL);
+    for (i = 0; i < count; i++)
+        total += GetStringWidth(FONT_NORMAL, texts[i], 0);
+    x = left + (width - (total - 1)) / 2;
+    for (i = 0; i < count; i++)
+    {
+        AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, BOX_TEXT_Y, colors[i], TEXT_SKIP_DRAW, texts[i]);
+        x += GetStringWidth(FONT_NORMAL, texts[i], 0);
+    }
 }
 
-// The BST under a card, or ??? while it is face down
+// "BST" in gold and the number (or ??? while the card is face down) in white
 static void PrintBst(u8 slot)
 {
     u8 windowId = (slot == SLOT_LEFT) ? WIN_BST_LEFT : WIN_BST_RIGHT;
+    const u8 *texts[2];
+    const u8 *colors[2];
 
+    texts[0] = sText_Bst;
+    colors[0] = gGameCornerMinigame_MarqueeGold;
     if (sHigherOrLower->faceUp[slot])
     {
         ConvertIntToDecimalStringN(gStringVar1, GetBst(sHigherOrLower->cards[slot]), STR_CONV_MODE_LEFT_ALIGN, 3);
-        StringExpandPlaceholders(gStringVar4, sText_Bst);
-        PrintPlate(windowId, gStringVar4);
+        texts[1] = gStringVar1;
     }
     else
     {
-        PrintPlate(windowId, sText_BstHidden);
+        texts[1] = sText_Unknown;
     }
+    colors[1] = gGameCornerMinigame_MarqueeWhite;
+    CopyToWindowPixelBuffer(windowId, sBoxBst_Gfx, BST_TILES * TILE_SIZE_4BPP, 0);
+    PrintCentredPieces(windowId, BST_INNER_LEFT, BST_INNER_WIDTH, texts, colors, 2);
+    CopyWindowToVram(windowId, COPYWIN_FULL);
 }
 
+// "PAYOUT" and "NEXT" in gold, the amounts in white
 static void PrintPayout(void)
 {
     u16 bet = sHigherOrLower->gcm.bet;
     u8 streak = sHigherOrLower->streak;
+    const u8 *texts[4];
+    const u8 *colors[4];
 
     ConvertIntToDecimalStringN(gStringVar1, bet * sPayouts[streak], STR_CONV_MODE_LEFT_ALIGN, 4);
     ConvertIntToDecimalStringN(gStringVar2, bet * sPayouts[streak < MAX_STREAK ? streak + 1 : MAX_STREAK], STR_CONV_MODE_LEFT_ALIGN, 4);
-    StringExpandPlaceholders(gStringVar4, sText_Payout);
-    PrintPlate(WIN_PAYOUT, gStringVar4);
+    texts[0] = sText_PayoutLabel;
+    texts[1] = gStringVar1;
+    texts[2] = sText_NextLabel;
+    texts[3] = gStringVar2;
+    colors[0] = colors[2] = gGameCornerMinigame_MarqueeGold;
+    colors[1] = colors[3] = gGameCornerMinigame_MarqueeWhite;
+    CopyToWindowPixelBuffer(WIN_PAYOUT, sBoxPayout_Gfx, PAYOUT_TILES * TILE_SIZE_4BPP, 0);
+    PrintCentredPieces(WIN_PAYOUT, PAYOUT_INNER_LEFT, PAYOUT_INNER_WIDTH, texts, colors, 4);
+    CopyWindowToVram(WIN_PAYOUT, COPYWIN_FULL);
 }
 
 static bool8 IsOptionAvailable(u8 option)
@@ -318,16 +360,16 @@ static void PrintMenu(bool8 showArrow)
 {
     u8 i;
 
-    FillWindowPixelBuffer(WIN_MENU, PIXEL_FILL(TEXT_COLOR_DARK_GRAY));
+    CopyToWindowPixelBuffer(WIN_MENU, sBoxMenu_Gfx, MENU_TILES * TILE_SIZE_4BPP, 0);
     for (i = 0; i < NUM_OPTIONS; i++)
     {
-        AddTextPrinterParameterized3(WIN_MENU, FONT_NORMAL, 10, 1 + i * 16,
-                                     IsOptionAvailable(i) ? gGameCornerMinigame_BarColors : sColors_Disabled,
+        AddTextPrinterParameterized3(WIN_MENU, FONT_NORMAL, MENU_TEXT_X, MENU_LINE_Y + i * MENU_LINE_GAP,
+                                     IsOptionAvailable(i) ? gGameCornerMinigame_MarqueeWhite : gGameCornerMinigame_MarqueeGrey,
                                      TEXT_SKIP_DRAW, sOptionTexts[i]);
     }
     if (showArrow)
-        AddTextPrinterParameterized3(WIN_MENU, FONT_NORMAL, 2, 1 + sHigherOrLower->option * 16,
-                                     gGameCornerMinigame_BarColors, TEXT_SKIP_DRAW, sText_Arrow);
+        AddTextPrinterParameterized3(WIN_MENU, FONT_NORMAL, MENU_ARROW_X, MENU_LINE_Y + sHigherOrLower->option * MENU_LINE_GAP,
+                                     gGameCornerMinigame_MarqueeGold, TEXT_SKIP_DRAW, sText_Arrow);
     CopyWindowToVram(WIN_MENU, COPYWIN_FULL);
 }
 
@@ -482,6 +524,7 @@ static void CB2_InitHigherOrLower(void)
     PutWindowTilemap(WIN_BST_RIGHT);
     PutWindowTilemap(WIN_MENU);
     PutWindowTilemap(WIN_PAYOUT);
+    LoadPalette(sBox_Pal, BG_PLTT_ID(GCM_MARQUEE_PAL), PLTT_SIZE_4BPP);
     HigherOrLower_CreateSprites();
     HigherOrLower_Deal();
 
@@ -501,6 +544,8 @@ static void Task_HigherOrLower(u8 taskId)
     s16 *data = gTasks[taskId].data;
     u8 left;
 
+    // Not before the screen has faded in, nor once it starts fading out
+    GameCornerMinigame_BlinkBulbs(&sHigherOrLower->gcm, tState >= STATE_CANT_PLAY && tState < STATE_FADE_OUT);
     switch (tState)
     {
     case STATE_FADE_IN:
