@@ -19,6 +19,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | WIDE LENS | Route 5 Local Card Shop (given or found (script)) |
 | ROCKY HELMET | **nowhere yet** |
 | ASSAULT VEST | **nowhere yet** |
+| FAIRY FEATHER | Celadon City Game Corner Prize Room (Game Corner prize) |
 | BRIGHTPOWDER | Saffron City Battle House (given or found (script)) |
 | WHITE HERB | Celadon City Department Store 5F (shop) |
 | MACHO BRACE | Celadon City Vitamin House (given or found (script)); Viridian City Gym (hidden) |
@@ -28,36 +29,36 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | MENTAL HERB | Celadon City Department Store 5F (shop) |
 | CHOICE BAND | Cinnabar Island Battle House (given or found (script)) |
 | KING'S ROCK | Celadon City Department Store 4F (shop); Seven Island Sevault Canyon (item ball) |
-| SILVERPOWDER | Route 2 Viridian Forest North Entrance (given or found (script)) |
+| SILVERPOWDER | Celadon City Game Corner Prize Room (Game Corner prize); Route 2 Viridian Forest North Entrance (given or found (script)) |
 | AMULET COIN | Route 16 North Entrance 2F (given or found (script)) |
 | CLEANSE TAG | Pokemon Tower 5F (item ball) |
 | SOUL DEW | **nowhere yet** |
 | DEEPSEATOOTH | Celadon City Department Store 4F (shop) |
 | DEEPSEASCALE | Celadon City Department Store 4F (shop) |
-| SMOKE BALL | Celadon City Game Corner Prize Room (Game Corner prize); Digletts Cave South Entrance (given or found (script)) |
+| SMOKE BALL | Digletts Cave South Entrance (given or found (script)) |
 | EVERSTONE | Route 10 Pokemon Center 1F (given or found (script)) |
 | FOCUS BAND | Celadon City Department Store 5F (shop); Viridian City House Of Nuzlocke (given or found (script)) |
 | LUCKY EGG | Route 11 (given or found (script)) |
 | SCOPE LENS | **nowhere yet** |
-| METAL COAT | Celadon City Department Store 4F (shop); Five Island Memorial Pillar (item ball) |
+| METAL COAT | Celadon City Department Store 4F (shop); Celadon City Game Corner Prize Room (Game Corner prize); Five Island Memorial Pillar (item ball) |
 | LEFTOVERS | Route 12 (hidden); Route 16 (hidden) |
 | DRAGON SCALE | Celadon City Department Store 4F (shop); Six Island Water Path (item ball) |
 | LIGHT BALL | Pewter City Museum 2F (given or found (script)) |
-| SOFT SAND | **nowhere yet** |
-| HARD STONE | **nowhere yet** |
+| SOFT SAND | Celadon City Game Corner Prize Room (Game Corner prize) |
+| HARD STONE | Celadon City Game Corner Prize Room (Game Corner prize) |
 | MIRACLE SEED | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
-| BLACKGLASSES | Rocket Hideout B3F (item ball) |
-| BLACK BELT | **nowhere yet** |
-| MAGNET | **nowhere yet** |
+| BLACKGLASSES | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B3F (item ball) |
+| BLACK BELT | Celadon City Game Corner Prize Room (Game Corner prize) |
+| MAGNET | Celadon City Game Corner Prize Room (Game Corner prize) |
 | MYSTIC WATER | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
-| SHARP BEAK | **nowhere yet** |
-| POISON BARB | **nowhere yet** |
-| NEVERMELTICE | Four Island Icefall Cave B1F (item ball) |
-| SPELL TAG | **nowhere yet** |
-| TWISTEDSPOON | Celadon City Restaurant (given or found (script)) |
+| SHARP BEAK | Celadon City Game Corner Prize Room (Game Corner prize) |
+| POISON BARB | Celadon City Game Corner Prize Room (Game Corner prize) |
+| NEVERMELTICE | Celadon City Game Corner Prize Room (Game Corner prize); Four Island Icefall Cave B1F (item ball) |
+| SPELL TAG | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TWISTEDSPOON | Celadon City Game Corner Prize Room (Game Corner prize); Celadon City Restaurant (given or found (script)) |
 | CHARCOAL | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
-| DRAGON FANG | **nowhere yet** |
-| SILK SCARF | Five Island Lost Cave Room 10 (item ball); Route 8 Farmhouse (item ball) |
+| DRAGON FANG | Celadon City Game Corner Prize Room (Game Corner prize) |
+| SILK SCARF | Celadon City Game Corner Prize Room (Game Corner prize); Five Island Lost Cave Room 10 (item ball); Route 8 Farmhouse (item ball) |
 | UP-GRADE | Celadon City Department Store 4F (shop); Five Island Rocket Warehouse (item ball) |
 | SHELL BELL | Celadon City Department Store 5F (shop) |
 | SEA INCENSE | Five Island Lost Cave Room 12 (item ball) |
@@ -83,7 +84,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM10 | HIDDEN POWER | Viridian City House Of Nuzlocke (given or found (script)) |
 | TM11 | SUNNY DAY | Cerulean City (item ball) |
 | TM12 | TAUNT | Rocket Hideout B2F (item ball) |
-| TM13 | ICE BEAM | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM13 | ICE BEAM | **nowhere yet** |
 | TM14 | BLIZZARD | Pokemon Mansion B1F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
@@ -93,19 +94,19 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM20 | THUNDER WAVE | Celadon City Department Store Roof (given or found (script)) |
 | TM21 | POISON JAB | Rocket Hideout B3F (item ball) |
 | TM22 | SOLARBEAM | Pokemon Mansion B1F (item ball) |
-| TM23 | IRON TAIL | Celadon City Game Corner Prize Room (Game Corner prize); Rock Tunnel 1F (item ball) |
-| TM24 | THUNDERBOLT | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM23 | IRON TAIL | Rock Tunnel 1F (item ball) |
+| TM24 | THUNDERBOLT | **nowhere yet** |
 | TM25 | THUNDER | Power Plant (item ball) |
 | TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) |
 | TM27 | RETURN | Route 12 North Entrance 2F (given or found (script)); Vermilion City Pokemon Fan Club (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
-| TM30 | SHADOW BALL | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM30 | SHADOW BALL | **nowhere yet** |
 | TM31 | BRICK BREAK | Route 11 (item ball) |
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | Celadon City Department Store Roof (given or found (script)) |
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) |
-| TM35 | FLAMETHROWER | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM35 | FLAMETHROWER | **nowhere yet** |
 | TM36 | SLUDGE BOMB | Safari Zone East (item ball) |
 | TM37 | SANDSTORM | Rock Tunnel 1F (item ball); Victory Road 2F (item ball) |
 | TM38 | FIRE BLAST | Cinnabar Island Gym (given or found (script)) |

@@ -85,11 +85,11 @@ Not found in the wild in FireRed.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
-| Substitute | Normal | Status | — | — | Fuchsia City |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

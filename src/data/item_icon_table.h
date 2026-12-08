@@ -90,7 +90,7 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_POKE_DOLL]      = {gItemIcon_PokeDoll, gItemIconPalette_PokeDoll},
     [ITEM_FLUFFY_TAIL]    = {gItemIcon_FluffyTail, gItemIconPalette_FluffyTail},
     // ????????
-    [ITEM_052]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
+    [ITEM_FAIRY_FEATHER]  = {gItemIcon_FairyFeather, gItemIconPalette_FairyFeather},
     // Field items
     [ITEM_SUPER_REPEL]    = {gItemIcon_Repel, gItemIconPalette_SuperRepel},
     [ITEM_MAX_REPEL]      = {gItemIcon_Repel, gItemIconPalette_MaxRepel},

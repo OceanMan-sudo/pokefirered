@@ -95,14 +95,14 @@
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
+| Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
-| Substitute | Normal | Status | — | — | Fuchsia City |
-| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

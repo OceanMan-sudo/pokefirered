@@ -30,6 +30,8 @@ Does not evolve.
 | Route 13 | Grass | 25–26 | 10% |
 | Six Island Altering Cave | Grass | 18–28 | 100% |
 
+- Celadon Game Corner prize: 1200 coins, level 30 (one only)
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |
@@ -73,11 +75,11 @@ Does not evolve.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island |
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
-| Substitute | Normal | Status | — | — | Fuchsia City |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

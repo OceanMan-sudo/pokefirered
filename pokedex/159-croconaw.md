@@ -83,19 +83,19 @@ Not found in the wild in FireRed. Evolve Totodile.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
-| Swords Dance | Normal | Status | — | — | Viridian City |
-| Mega Kick | Normal | Physical | 110 | 85 | Route 4 |
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island |
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mega Punch | Normal | Physical | 80 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
+| Swords Dance | Normal | Status | — | — | Viridian City; Celadon Game Corner prize room (coins, after the tutor) |
+| Mega Kick | Normal | Physical | 110 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Counter | Fighting | Physical | — | 100 | Not implemented |
-| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
-| Substitute | Normal | Status | — | — | Fuchsia City |
-| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented (Celadon Game Corner prize room once a tutor teaches it) |
 
 ## Egg moves
 

@@ -97,15 +97,15 @@ Does not evolve.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Swords Dance | Normal | Status | — | — | Viridian City |
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Swords Dance | Normal | Status | — | — | Viridian City; Celadon Game Corner prize room (coins, after the tutor) |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Counter | Fighting | Physical | — | 100 | Not implemented |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
-| Substitute | Normal | Status | — | — | Fuchsia City |
-| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented (Celadon Game Corner prize room once a tutor teaches it) |
 
 ## Egg moves
 

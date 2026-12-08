@@ -94,19 +94,19 @@
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Mega Punch | Normal | Physical | 80 | 85 | Route 4 |
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island |
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Mega Punch | Normal | Physical | 80 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Counter | Fighting | Physical | — | 100 | Not implemented |
-| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Metronome | Normal | Status | — | — | Cinnabar Lab |
-| Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
-| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel |
+| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
+| Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
+| Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |
+| Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
-| Substitute | Normal | Status | — | — | Fuchsia City |
-| Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone) |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

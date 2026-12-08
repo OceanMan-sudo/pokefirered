@@ -73,11 +73,11 @@
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
-| Explosion | Normal | Physical | 250 | 100 | Mt. Ember |
-| Substitute | Normal | Status | — | — | Fuchsia City |
-| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN) |
+| Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

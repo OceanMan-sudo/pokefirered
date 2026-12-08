@@ -66,10 +66,10 @@
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Counter | Fighting | Physical | — | 100 | Not implemented |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Substitute | Normal | Status | — | — | Fuchsia City |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

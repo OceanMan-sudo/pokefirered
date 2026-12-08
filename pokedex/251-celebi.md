@@ -78,13 +78,13 @@ Not found in the wild in FireRed.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Swords Dance | Normal | Status | — | — | Viridian City |
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Metronome | Normal | Status | — | — | Cinnabar Lab |
+| Swords Dance | Normal | Status | — | — | Viridian City; Celadon Game Corner prize room (coins, after the tutor) |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
+| Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Substitute | Normal | Status | — | — | Fuchsia City |
-| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

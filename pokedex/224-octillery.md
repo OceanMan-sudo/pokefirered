@@ -80,13 +80,13 @@ Not found in the wild in FireRed. Evolve Remoraid.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
-| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
+| Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
-| Substitute | Normal | Status | — | — | Fuchsia City |
-| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
-| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond) |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
+| Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

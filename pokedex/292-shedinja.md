@@ -73,11 +73,11 @@ Not found in the wild in FireRed. Evolve Nincada.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Substitute | Normal | Status | — | — | Fuchsia City |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented (Celadon Game Corner prize room once a tutor teaches it) |
 
 ## Egg moves
 

@@ -9,97 +9,108 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_OldMan::
 	msgbox CeladonCity_GameCorner_PrizeRoom_Text_RakedItInToday, MSGBOX_NPC
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkMons::
-	lock
-	faceplayer
-	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_PrizeRoom_EventScript_NeedCoinCase
-	goto_if_questlog EventScript_ReleaseEnd
-	showcoinsbox 0, 0
-	msgbox CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForPrizes
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeMon
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeMon::
-	message CeladonCity_GameCorner_PrizeRoom_Text_WhichPrize
-	waitmessage
-	multichoice 11, 0, MULTICHOICE_GAME_CORNER_POKEMON_PRIZES, FALSE
-	switch VAR_RESULT
-	case 0, CeladonCity_GameCorner_PrizeRoom_EventScript_Abra
-	case 1, CeladonCity_GameCorner_PrizeRoom_EventScript_Clefairy
-	case 2, CeladonCity_GameCorner_PrizeRoom_EventScript_DratiniPinsir
-	case 3, CeladonCity_GameCorner_PrizeRoom_EventScript_ScytherDratini
-	case 4, CeladonCity_GameCorner_PrizeRoom_EventScript_Porygon
-	case 5, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
-	case 127, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
-	end
-
 CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange::
 	hidecoinsbox 0, 0
 	release
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_Abra::
-	.ifdef FIRERED
-	setvar VAR_TEMP_1, SPECIES_ABRA
-	setvar VAR_TEMP_2, 180
-	.else
-	.ifdef LEAFGREEN
-	setvar VAR_TEMP_1, SPECIES_ABRA
-	setvar VAR_TEMP_2, 120
-	.endif
-	.endif
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+CeladonCity_GameCorner_PrizeRoom_EventScript_NeedCoinCase::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_CoinCaseRequired
+	release
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins::
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_NeedMoreCoins
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
+	end
+
+@ ---------------------------------------------------------------------------
+@ Center cashier: five prize POKEMON at level 30. Each can be bought once
+@ (FLAG_BOUGHT_PRIZE_*). When all five flags are set the cashier has none left;
+@ the Celadon reward NPC checks the same five flags.
+@ ---------------------------------------------------------------------------
+CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkMons::
+	lock
+	faceplayer
+	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_PrizeRoom_EventScript_NeedCoinCase
+	goto_if_questlog EventScript_ReleaseEnd
+	call CeladonCity_GameCorner_PrizeRoom_EventScript_CheckAllPrizeMonsBought
+	goto_if_eq VAR_RESULT, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_NoPrizeMonsLeft
+	showcoinsbox 0, 0
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForPokemon
+	message CeladonCity_GameCorner_PrizeRoom_Text_WhichPrize
+	waitmessage
+	goto_if_set FLAG_BOUGHT_PRIZE_CLEFAIRY, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonClefairy
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuClefairy, 0
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonClefairy:
+	goto_if_set FLAG_BOUGHT_PRIZE_DELIBIRD, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonDelibird
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuDelibird, 1
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonDelibird:
+	goto_if_set FLAG_BOUGHT_PRIZE_SHUCKLE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonShuckle
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuShuckle, 2
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonShuckle:
+	goto_if_set FLAG_BOUGHT_PRIZE_WOBBUFFET, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonWobbuffet
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuWobbuffet, 3
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonWobbuffet:
+	goto_if_set FLAG_BOUGHT_PRIZE_PORYGON, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonPorygon
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuPorygon, 4
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMonPorygon:
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuNoThanks, 5
+	dynmultistack 11, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	switch VAR_RESULT
+	case 0, CeladonCity_GameCorner_PrizeRoom_EventScript_Clefairy
+	case 1, CeladonCity_GameCorner_PrizeRoom_EventScript_Delibird
+	case 2, CeladonCity_GameCorner_PrizeRoom_EventScript_Shuckle
+	case 3, CeladonCity_GameCorner_PrizeRoom_EventScript_Wobbuffet
+	case 4, CeladonCity_GameCorner_PrizeRoom_EventScript_Porygon
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
+	end
+
+@ VAR_RESULT = TRUE once every prize POKEMON has been bought
+CeladonCity_GameCorner_PrizeRoom_EventScript_CheckAllPrizeMonsBought::
+	setvar VAR_RESULT, FALSE
+	goto_if_unset FLAG_BOUGHT_PRIZE_CLEFAIRY, CeladonCity_GameCorner_PrizeRoom_EventScript_CheckAllPrizeMonsBoughtEnd
+	goto_if_unset FLAG_BOUGHT_PRIZE_DELIBIRD, CeladonCity_GameCorner_PrizeRoom_EventScript_CheckAllPrizeMonsBoughtEnd
+	goto_if_unset FLAG_BOUGHT_PRIZE_SHUCKLE, CeladonCity_GameCorner_PrizeRoom_EventScript_CheckAllPrizeMonsBoughtEnd
+	goto_if_unset FLAG_BOUGHT_PRIZE_WOBBUFFET, CeladonCity_GameCorner_PrizeRoom_EventScript_CheckAllPrizeMonsBoughtEnd
+	goto_if_unset FLAG_BOUGHT_PRIZE_PORYGON, CeladonCity_GameCorner_PrizeRoom_EventScript_CheckAllPrizeMonsBoughtEnd
+	setvar VAR_RESULT, TRUE
+CeladonCity_GameCorner_PrizeRoom_EventScript_CheckAllPrizeMonsBoughtEnd:
+	return
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_NoPrizeMonsLeft::
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_NoPrizeMonsLeft
+	release
 	end
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_Clefairy::
-	.ifdef FIRERED
 	setvar VAR_TEMP_1, SPECIES_CLEFAIRY
+	setvar VAR_TEMP_2, 180
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_Delibird::
+	setvar VAR_TEMP_1, SPECIES_DELIBIRD
 	setvar VAR_TEMP_2, 500
-	.else
-	.ifdef LEAFGREEN
-	setvar VAR_TEMP_1, SPECIES_CLEFAIRY
-	setvar VAR_TEMP_2, 750
-	.endif
-	.endif
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_DratiniPinsir::
-	.ifdef FIRERED
-	setvar VAR_TEMP_1, SPECIES_DRATINI
-	setvar VAR_TEMP_2, 2800
-	.else
-	.ifdef LEAFGREEN
-	setvar VAR_TEMP_1, SPECIES_PINSIR
-	setvar VAR_TEMP_2, 2500
-	.endif
-	.endif
+CeladonCity_GameCorner_PrizeRoom_EventScript_Shuckle::
+	setvar VAR_TEMP_1, SPECIES_SHUCKLE
+	setvar VAR_TEMP_2, 1200
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_ScytherDratini::
-	.ifdef FIRERED
-	setvar VAR_TEMP_1, SPECIES_SCYTHER
+CeladonCity_GameCorner_PrizeRoom_EventScript_Wobbuffet::
+	setvar VAR_TEMP_1, SPECIES_WOBBUFFET
 	setvar VAR_TEMP_2, 5500
-	.else
-	.ifdef LEAFGREEN
-	setvar VAR_TEMP_1, SPECIES_DRATINI
-	setvar VAR_TEMP_2, 4600
-	.endif
-	.endif
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
 	end
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_Porygon::
-	.ifdef FIRERED
 	setvar VAR_TEMP_1, SPECIES_PORYGON
 	setvar VAR_TEMP_2, 9999
-	.else
-	.ifdef LEAFGREEN
-	setvar VAR_TEMP_1, SPECIES_PORYGON
-	setvar VAR_TEMP_2, 6500
-	.endif
-	.endif
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
 	end
 
@@ -110,74 +121,40 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon::
 	checkcoins VAR_RESULT
 	goto_if_lt VAR_RESULT, VAR_TEMP_2, CeladonCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-	switch VAR_TEMP_1
-	case SPECIES_ABRA,     CeladonCity_GameCorner_PrizeRoom_EventScript_GiveAbra
-	case SPECIES_CLEFAIRY, CeladonCity_GameCorner_PrizeRoom_EventScript_GiveClefairy
-	case SPECIES_DRATINI,  CeladonCity_GameCorner_PrizeRoom_EventScript_GiveDratini
-	case SPECIES_SCYTHER,  CeladonCity_GameCorner_PrizeRoom_EventScript_GiveScyther
-	case SPECIES_PORYGON,  CeladonCity_GameCorner_PrizeRoom_EventScript_GivePorygon
-	case SPECIES_PINSIR,   CeladonCity_GameCorner_PrizeRoom_EventScript_GivePinsir
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_GiveAbra::
-	.ifdef FIRERED
-	givemon VAR_TEMP_1, 9
-	.else
-	.ifdef LEAFGREEN
-	givemon VAR_TEMP_1, 7
-	.endif
-	.endif
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_GiveClefairy::
-	.ifdef FIRERED
-	givemon VAR_TEMP_1, 8
-	.else
-	.ifdef LEAFGREEN
-	givemon VAR_TEMP_1, 12
-	.endif
-	.endif
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_GiveDratini::
-	.ifdef FIRERED
-	givemon VAR_TEMP_1, 18
-	.else
-	.ifdef LEAFGREEN
-	givemon VAR_TEMP_1, 24
-	.endif
-	.endif
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_GiveScyther::
-	givemon VAR_TEMP_1, 25
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_GivePorygon::
-	.ifdef FIRERED
-	givemon VAR_TEMP_1, 26
-	.else
-	.ifdef LEAFGREEN
-	givemon VAR_TEMP_1, 18
-	.endif
-	.endif
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_GivePinsir::
-	givemon VAR_TEMP_1, 18
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon::
+	givemon VAR_TEMP_1, 30
 	goto_if_eq VAR_RESULT, 0, CeladonCity_GameCorner_PrizeRoom_EventScript_ReceivedMonParty
 	goto_if_eq VAR_RESULT, 1, CeladonCity_GameCorner_PrizeRoom_EventScript_ReceivedMonPC
 	goto_if_eq VAR_RESULT, 2, CeladonCity_GameCorner_PrizeRoom_EventScript_PartyFull
 	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_SetPrizeMonBought::
+	switch VAR_TEMP_1
+	case SPECIES_CLEFAIRY, CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtClefairy
+	case SPECIES_DELIBIRD, CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtDelibird
+	case SPECIES_SHUCKLE, CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtShuckle
+	case SPECIES_WOBBUFFET, CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtWobbuffet
+	case SPECIES_PORYGON, CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtPorygon
+	return
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtClefairy:
+	setflag FLAG_BOUGHT_PRIZE_CLEFAIRY
+	return
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtDelibird:
+	setflag FLAG_BOUGHT_PRIZE_DELIBIRD
+	return
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtShuckle:
+	setflag FLAG_BOUGHT_PRIZE_SHUCKLE
+	return
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtWobbuffet:
+	setflag FLAG_BOUGHT_PRIZE_WOBBUFFET
+	return
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_SetBoughtPorygon:
+	setflag FLAG_BOUGHT_PRIZE_PORYGON
+	return
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_PartyFull::
 	textcolor NPC_TEXT_COLOR_NEUTRAL
@@ -194,18 +171,8 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_NicknamePartyMon::
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_NeedCoinCase::
-	textcolor NPC_TEXT_COLOR_NEUTRAL
-	msgbox CeladonCity_GameCorner_PrizeRoom_Text_CoinCaseRequired
-	release
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins::
-	msgbox CeladonCity_GameCorner_PrizeRoom_Text_NeedMoreCoins
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
-	end
-
 CeladonCity_GameCorner_PrizeRoom_EventScript_ReceivedMonParty::
+	call CeladonCity_GameCorner_PrizeRoom_EventScript_SetPrizeMonBought
 	removecoins VAR_TEMP_2
 	updatecoinsbox 0, 5
 	bufferspeciesname STR_VAR_1, VAR_TEMP_1
@@ -219,6 +186,7 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_ReceivedMonParty::
 	end
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_ReceivedMonPC::
+	call CeladonCity_GameCorner_PrizeRoom_EventScript_SetPrizeMonBought
 	removecoins VAR_TEMP_2
 	updatecoinsbox 0, 5
 	bufferspeciesname STR_VAR_1, VAR_TEMP_1
@@ -237,80 +205,136 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_TransferredToPC::
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTMs::
+@ ---------------------------------------------------------------------------
+@ Left cashier: the 18 type-boosting held items, 1,000 COINS each
+@ ---------------------------------------------------------------------------
+CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkItems::
 	lock
 	faceplayer
 	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_PrizeRoom_EventScript_NeedCoinCase
 	goto_if_questlog EventScript_ReleaseEnd
 	showcoinsbox 0, 0
-	msgbox CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForPrizes
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeTM
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeTM::
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForItems
 	message CeladonCity_GameCorner_PrizeRoom_Text_WhichPrize
 	waitmessage
-	multichoice 11, 0, MULTICHOICE_GAME_CORNER_TMPRIZES, FALSE
+	dynmultichoice 10, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, CeladonCity_GameCorner_PrizeRoom_Text_MenuSilkScarf, CeladonCity_GameCorner_PrizeRoom_Text_MenuBlackBelt, CeladonCity_GameCorner_PrizeRoom_Text_MenuSharpBeak, CeladonCity_GameCorner_PrizeRoom_Text_MenuPoisonBarb, CeladonCity_GameCorner_PrizeRoom_Text_MenuSoftSand, CeladonCity_GameCorner_PrizeRoom_Text_MenuHardStone, CeladonCity_GameCorner_PrizeRoom_Text_MenuSilverPowder, CeladonCity_GameCorner_PrizeRoom_Text_MenuSpellTag, CeladonCity_GameCorner_PrizeRoom_Text_MenuMetalCoat, CeladonCity_GameCorner_PrizeRoom_Text_MenuCharcoal, CeladonCity_GameCorner_PrizeRoom_Text_MenuMysticWater, CeladonCity_GameCorner_PrizeRoom_Text_MenuMiracleSeed, CeladonCity_GameCorner_PrizeRoom_Text_MenuMagnet, CeladonCity_GameCorner_PrizeRoom_Text_MenuTwistedSpoon, CeladonCity_GameCorner_PrizeRoom_Text_MenuNeverMeltIce, CeladonCity_GameCorner_PrizeRoom_Text_MenuDragonFang, CeladonCity_GameCorner_PrizeRoom_Text_MenuBlackGlasses, CeladonCity_GameCorner_PrizeRoom_Text_MenuFairyFeather, CeladonCity_GameCorner_PrizeRoom_Text_MenuNoThanks
 	switch VAR_RESULT
-	case 0, CeladonCity_GameCorner_PrizeRoom_EventScript_TM13
-	case 1, CeladonCity_GameCorner_PrizeRoom_EventScript_TM23
-	case 2, CeladonCity_GameCorner_PrizeRoom_EventScript_TM24
-	case 3, CeladonCity_GameCorner_PrizeRoom_EventScript_TM30
-	case 4, CeladonCity_GameCorner_PrizeRoom_EventScript_TM35
-	case 5, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
-	case 127, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
+	case 0, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSilkScarf
+	case 1, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemBlackBelt
+	case 2, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSharpBeak
+	case 3, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemPoisonBarb
+	case 4, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSoftSand
+	case 5, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemHardStone
+	case 6, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSilverPowder
+	case 7, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSpellTag
+	case 8, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemMetalCoat
+	case 9, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemCharcoal
+	case 10, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemMysticWater
+	case 11, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemMiracleSeed
+	case 12, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemMagnet
+	case 13, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemTwistedSpoon
+	case 14, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemNeverMeltIce
+	case 15, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemDragonFang
+	case 16, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemBlackGlasses
+	case 17, CeladonCity_GameCorner_PrizeRoom_EventScript_ItemFairyFeather
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_TM13::
-	setvar VAR_TEMP_1, ITEM_TM13
-	setvar VAR_TEMP_2, 4000
-	buffermovename STR_VAR_2, MOVE_ICE_BEAM
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeTM
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSilkScarf:
+	setvar VAR_TEMP_1, ITEM_SILK_SCARF
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_TM23::
-	setvar VAR_TEMP_1, ITEM_TM23
-	setvar VAR_TEMP_2, 3500
-	buffermovename STR_VAR_2, MOVE_IRON_TAIL
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeTM
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemBlackBelt:
+	setvar VAR_TEMP_1, ITEM_BLACK_BELT
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_TM24::
-	setvar VAR_TEMP_1, ITEM_TM24
-	setvar VAR_TEMP_2, 4000
-	buffermovename STR_VAR_2, MOVE_THUNDERBOLT
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeTM
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSharpBeak:
+	setvar VAR_TEMP_1, ITEM_SHARP_BEAK
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_TM30::
-	setvar VAR_TEMP_1, ITEM_TM30
-	setvar VAR_TEMP_2, 4500
-	buffermovename STR_VAR_2, MOVE_SHADOW_BALL
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeTM
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemPoisonBarb:
+	setvar VAR_TEMP_1, ITEM_POISON_BARB
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_TM35::
-	setvar VAR_TEMP_1, ITEM_TM35
-	setvar VAR_TEMP_2, 4000
-	buffermovename STR_VAR_2, MOVE_FLAMETHROWER
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeTM
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSoftSand:
+	setvar VAR_TEMP_1, ITEM_SOFT_SAND
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeTM::
-	msgbox CeladonCity_GameCorner_PrizeRoom_Text_YouWantTM, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_TryGivePrize
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemHardStone:
+	setvar VAR_TEMP_1, ITEM_HARD_STONE
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSilverPowder:
+	setvar VAR_TEMP_1, ITEM_SILVER_POWDER
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemSpellTag:
+	setvar VAR_TEMP_1, ITEM_SPELL_TAG
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemMetalCoat:
+	setvar VAR_TEMP_1, ITEM_METAL_COAT
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemCharcoal:
+	setvar VAR_TEMP_1, ITEM_CHARCOAL
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemMysticWater:
+	setvar VAR_TEMP_1, ITEM_MYSTIC_WATER
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemMiracleSeed:
+	setvar VAR_TEMP_1, ITEM_MIRACLE_SEED
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemMagnet:
+	setvar VAR_TEMP_1, ITEM_MAGNET
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemTwistedSpoon:
+	setvar VAR_TEMP_1, ITEM_TWISTED_SPOON
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemNeverMeltIce:
+	setvar VAR_TEMP_1, ITEM_NEVER_MELT_ICE
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemDragonFang:
+	setvar VAR_TEMP_1, ITEM_DRAGON_FANG
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemBlackGlasses:
+	setvar VAR_TEMP_1, ITEM_BLACK_GLASSES
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ItemFairyFeather:
+	setvar VAR_TEMP_1, ITEM_FAIRY_FEATHER
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
 	end
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem::
+	setvar VAR_TEMP_2, 1000
 	bufferitemname STR_VAR_1, VAR_TEMP_1
 	msgbox CeladonCity_GameCorner_PrizeRoom_Text_YouWantPrize, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_TryGivePrize
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_TryGivePrize::
-	bufferitemname STR_VAR_1, VAR_TEMP_1
 	checkcoins VAR_RESULT
 	goto_if_lt VAR_RESULT, VAR_TEMP_2, CeladonCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins
 	checkitemspace VAR_TEMP_1
@@ -328,56 +352,304 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_BagFull::
 	release
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkItems::
+@ ---------------------------------------------------------------------------
+@ Right cashier: move tutor for COINS. A move is listed only once its one-time
+@ tutor (or route reward) has been used. Repeatable tutors (the three punches)
+@ and the Two Island starter moves are not here. Sorted by cost, then name.
+@ ---------------------------------------------------------------------------
+CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTutor::
 	lock
 	faceplayer
 	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_PrizeRoom_EventScript_NeedCoinCase
 	goto_if_questlog EventScript_ReleaseEnd
+	setvar VAR_TEMP_5, FALSE
+	call CeladonCity_GameCorner_PrizeRoom_EventScript_CountTutorMoves
+	goto_if_eq VAR_TEMP_4, 0, CeladonCity_GameCorner_PrizeRoom_EventScript_NoTutorMovesYet
 	showcoinsbox 0, 0
-	msgbox CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForPrizes
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeItem
-	end
-
-CeladonCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeItem::
-	message CeladonCity_GameCorner_PrizeRoom_Text_WhichPrize
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_WeTeachMovesForCoins
+	message CeladonCity_GameCorner_PrizeRoom_Text_WhichMove
 	waitmessage
-	multichoice 10, 0, MULTICHOICE_GAME_CORNER_BATTLE_ITEM_PRIZES, FALSE
+	setvar VAR_TEMP_5, TRUE
+	call CeladonCity_GameCorner_PrizeRoom_EventScript_CountTutorMoves
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuNoThanks, 16
+	dynmultistack 10, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	switch VAR_RESULT
-	case 0, CeladonCity_GameCorner_PrizeRoom_EventScript_SmokeBall
-	case 1, CeladonCity_GameCorner_PrizeRoom_EventScript_MiracleSeed
-	case 2, CeladonCity_GameCorner_PrizeRoom_EventScript_Charcoal
-	case 3, CeladonCity_GameCorner_PrizeRoom_EventScript_MysticWater
-	case 4, CeladonCity_GameCorner_PrizeRoom_EventScript_YellowFlute
-	case 5, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
-	case 127, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
+	case 0, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorMetronome
+	case 1, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorMimic
+	case 2, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSeismicToss
+	case 3, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorMegaPunch
+	case 4, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSubstitute
+	case 5, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorBodySlam
+	case 6, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorFocusBlast
+	case 7, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorIcyWind
+	case 8, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSeedBomb
+	case 9, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorShadowClaw
+	case 10, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorDoubleEdge
+	case 11, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorMegaKick
+	case 12, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorRockSlide
+	case 13, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSwordsDance
+	case 14, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorWildCharge
+	case 15, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorExplosion
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_SmokeBall::
-	setvar VAR_TEMP_1, ITEM_SMOKE_BALL
-	setvar VAR_TEMP_2, 800
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+@ Counts the unlocked moves into VAR_TEMP_4; when VAR_TEMP_5 is TRUE it also
+@ adds each one to the menu
+CeladonCity_GameCorner_PrizeRoom_EventScript_CountTutorMoves::
+	setvar VAR_TEMP_4, 0
+	goto_if_set FLAG_TUTOR_METRONOME, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedMetronome
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMetronome
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedMetronome:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMetronome
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuMetronome, 0
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMetronome:
+	goto_if_set FLAG_TUTOR_MIMIC, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedMimic
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMimic
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedMimic:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMimic
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuMimic, 1
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMimic:
+	goto_if_set FLAG_TUTOR_SEISMIC_TOSS, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedSeismicToss
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSeismicToss
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedSeismicToss:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSeismicToss
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuSeismicToss, 2
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSeismicToss:
+	goto_if_set FLAG_TUTOR_MEGA_PUNCH, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedMegaPunch
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMegaPunch
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedMegaPunch:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMegaPunch
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuMegaPunch, 3
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMegaPunch:
+	goto_if_set FLAG_TUTOR_SUBSTITUTE, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedSubstitute
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSubstitute
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedSubstitute:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSubstitute
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuSubstitute, 4
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSubstitute:
+	goto_if_set FLAG_TUTOR_COUNTER, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedBodySlam
+	goto_if_set FLAG_TUTOR_BODY_SLAM, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedBodySlam
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipBodySlam
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedBodySlam:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipBodySlam
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuBodySlam, 5
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipBodySlam:
+	goto_if_set FLAG_DOJO_REWARD_FOCUS_BLAST, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedFocusBlast
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipFocusBlast
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedFocusBlast:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipFocusBlast
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuFocusBlast, 6
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipFocusBlast:
+	goto_if_set FLAG_ROUTE25_REWARD_ICY_WIND, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedIcyWind
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipIcyWind
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedIcyWind:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipIcyWind
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuIcyWind, 7
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipIcyWind:
+	goto_if_set FLAG_TUTOR_SOFT_BOILED, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedSeedBomb
+	goto_if_set FLAG_ROUTE13_REWARD_SEED_BOMB, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedSeedBomb
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSeedBomb
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedSeedBomb:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSeedBomb
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuSeedBomb, 8
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSeedBomb:
+	goto_if_set FLAG_TUTOR_SHADOW_CLAW, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedShadowClaw
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipShadowClaw
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedShadowClaw:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipShadowClaw
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuShadowClaw, 9
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipShadowClaw:
+	goto_if_set FLAG_TUTOR_DOUBLE_EDGE, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedDoubleEdge
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipDoubleEdge
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedDoubleEdge:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipDoubleEdge
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuDoubleEdge, 10
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipDoubleEdge:
+	goto_if_set FLAG_TUTOR_MEGA_KICK, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedMegaKick
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMegaKick
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedMegaKick:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMegaKick
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuMegaKick, 11
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipMegaKick:
+	goto_if_set FLAG_TUTOR_ROCK_SLIDE, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedRockSlide
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipRockSlide
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedRockSlide:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipRockSlide
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuRockSlide, 12
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipRockSlide:
+	goto_if_set FLAG_TUTOR_SWORDS_DANCE, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedSwordsDance
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSwordsDance
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedSwordsDance:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSwordsDance
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuSwordsDance, 13
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipSwordsDance:
+	goto_if_set FLAG_ROUTE8_REWARD_WILD_CHARGE, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedWildCharge
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipWildCharge
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedWildCharge:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipWildCharge
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuWildCharge, 14
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipWildCharge:
+	goto_if_set FLAG_TUTOR_EXPLOSION, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedExplosion
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipExplosion
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedExplosion:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipExplosion
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuExplosion, 15
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipExplosion:
+	setvar VAR_TEMP_5, FALSE
+	return
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorMetronome:
+	setvar VAR_0x8005, MOVETUTOR_METRONOME
+	setvar VAR_TEMP_3, MOVE_METRONOME
+	setvar VAR_TEMP_2, 300
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_MiracleSeed::
-	setvar VAR_TEMP_1, ITEM_MIRACLE_SEED
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorMimic:
+	setvar VAR_0x8005, MOVETUTOR_MIMIC
+	setvar VAR_TEMP_3, MOVE_MIMIC
+	setvar VAR_TEMP_2, 300
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSeismicToss:
+	setvar VAR_0x8005, MOVETUTOR_SEISMIC_TOSS
+	setvar VAR_TEMP_3, MOVE_SEISMIC_TOSS
+	setvar VAR_TEMP_2, 300
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorMegaPunch:
+	setvar VAR_0x8005, MOVETUTOR_MEGA_PUNCH
+	setvar VAR_TEMP_3, MOVE_MEGA_PUNCH
+	setvar VAR_TEMP_2, 500
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSubstitute:
+	setvar VAR_0x8005, MOVETUTOR_SUBSTITUTE
+	setvar VAR_TEMP_3, MOVE_SUBSTITUTE
+	setvar VAR_TEMP_2, 500
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorBodySlam:
+	setvar VAR_0x8005, MOVETUTOR_BODY_SLAM
+	setvar VAR_TEMP_3, MOVE_BODY_SLAM
 	setvar VAR_TEMP_2, 1000
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_Charcoal::
-	setvar VAR_TEMP_1, ITEM_CHARCOAL
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorFocusBlast:
+	setvar VAR_0x8005, MOVETUTOR_FOCUS_BLAST
+	setvar VAR_TEMP_3, MOVE_FOCUS_BLAST
 	setvar VAR_TEMP_2, 1000
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_MysticWater::
-	setvar VAR_TEMP_1, ITEM_MYSTIC_WATER
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorIcyWind:
+	setvar VAR_0x8005, MOVETUTOR_ICY_WIND
+	setvar VAR_TEMP_3, MOVE_ICY_WIND
 	setvar VAR_TEMP_2, 1000
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_YellowFlute::
-	setvar VAR_TEMP_1, ITEM_YELLOW_FLUTE
-	setvar VAR_TEMP_2, 1600
-	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSeedBomb:
+	setvar VAR_0x8005, MOVETUTOR_SEED_BOMB
+	setvar VAR_TEMP_3, MOVE_SEED_BOMB
+	setvar VAR_TEMP_2, 1000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorShadowClaw:
+	setvar VAR_0x8005, MOVETUTOR_SHADOW_CLAW
+	setvar VAR_TEMP_3, MOVE_SHADOW_CLAW
+	setvar VAR_TEMP_2, 1000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorDoubleEdge:
+	setvar VAR_0x8005, MOVETUTOR_DOUBLE_EDGE
+	setvar VAR_TEMP_3, MOVE_DOUBLE_EDGE
+	setvar VAR_TEMP_2, 2000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorMegaKick:
+	setvar VAR_0x8005, MOVETUTOR_MEGA_KICK
+	setvar VAR_TEMP_3, MOVE_MEGA_KICK
+	setvar VAR_TEMP_2, 2000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorRockSlide:
+	setvar VAR_0x8005, MOVETUTOR_ROCK_SLIDE
+	setvar VAR_TEMP_3, MOVE_ROCK_SLIDE
+	setvar VAR_TEMP_2, 2000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSwordsDance:
+	setvar VAR_0x8005, MOVETUTOR_SWORDS_DANCE
+	setvar VAR_TEMP_3, MOVE_SWORDS_DANCE
+	setvar VAR_TEMP_2, 2000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorWildCharge:
+	setvar VAR_0x8005, MOVETUTOR_WILD_CHARGE
+	setvar VAR_TEMP_3, MOVE_WILD_CHARGE
+	setvar VAR_TEMP_2, 2000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorExplosion:
+	setvar VAR_0x8005, MOVETUTOR_EXPLOSION
+	setvar VAR_TEMP_3, MOVE_EXPLOSION
+	setvar VAR_TEMP_2, 5000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_NoTutorMovesYet::
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_NoTutorMovesYet
+	release
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove::
+	buffermovename STR_VAR_1, VAR_TEMP_3
+	buffernumberstring STR_VAR_2, VAR_TEMP_2
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_TeachMoveForCoins, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
+	checkcoins VAR_RESULT
+	goto_if_lt VAR_RESULT, VAR_TEMP_2, CeladonCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_TeachWhichMon
+	hidecoinsbox 0, 0
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorDeclined
+	removecoins VAR_TEMP_2
+	showcoinsbox 0, 0
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_TutorThanks
+	hidecoinsbox 0, 0
+	release
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorDeclined::
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_TutorDeclined
+	release
 	end

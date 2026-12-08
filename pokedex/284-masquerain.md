@@ -76,10 +76,10 @@ Not found in the wild in FireRed. Evolve Surskit.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Double-Edge | Normal | Physical | 120 | 100 | Victory Road |
-| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house |
-| Substitute | Normal | Status | — | — | Fuchsia City |
-| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer) |
+| Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
+| Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

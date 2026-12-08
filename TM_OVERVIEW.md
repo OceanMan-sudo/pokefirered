@@ -16,7 +16,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM10 | HIDDEN POWER | Viridian City House Of Nuzlocke (given or found (script)) | HIDDEN POWER | Pickup ability (rare find after battle) |
 | TM11 | SUNNY DAY | Cerulean City (item ball) | SUNNY DAY | Safari Zone East (item ball) |
 | TM12 | TAUNT | Rocket Hideout B2F (item ball) | TAUNT | Rocket Hideout B2F (item ball) |
-| TM13 | ICE BEAM | Celadon City Game Corner Prize Room (Game Corner prize) | ICE BEAM | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM13 | ICE BEAM | **nowhere yet** | ICE BEAM | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM14 | BLIZZARD | Pokemon Mansion B1F (item ball) | BLIZZARD | Pokemon Mansion B1F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) | HYPER BEAM | Celadon City Department Store 2F (shop) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
@@ -26,19 +26,19 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM20 | THUNDER WAVE | Celadon City Department Store Roof (given or found (script)) | SAFEGUARD | Celadon City Department Store Roof (given or found (script)) |
 | TM21 | POISON JAB | Rocket Hideout B3F (item ball) | FRUSTRATION | Rocket Hideout B3F (item ball) |
 | TM22 | SOLARBEAM | Pokemon Mansion B1F (item ball) | SOLARBEAM | Pokemon Mansion B1F (item ball) |
-| TM23 | IRON TAIL | Celadon City Game Corner Prize Room (Game Corner prize); Rock Tunnel 1F (item ball) | IRON TAIL | Celadon City Game Corner Prize Room (Game Corner prize) |
-| TM24 | THUNDERBOLT | Celadon City Game Corner Prize Room (Game Corner prize) | THUNDERBOLT | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM23 | IRON TAIL | Rock Tunnel 1F (item ball) | IRON TAIL | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM24 | THUNDERBOLT | **nowhere yet** | THUNDERBOLT | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM25 | THUNDER | Power Plant (item ball) | THUNDER | Power Plant (item ball) |
 | TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) | EARTHQUAKE | Viridian City Gym (given or found (script)) |
 | TM27 | RETURN | Route 12 North Entrance 2F (given or found (script)); Vermilion City Pokemon Fan Club (given or found (script)) | RETURN | Route 12 North Entrance 2F (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) | DIG | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
-| TM30 | SHADOW BALL | Celadon City Game Corner Prize Room (Game Corner prize) | SHADOW BALL | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM30 | SHADOW BALL | **nowhere yet** | SHADOW BALL | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM31 | BRICK BREAK | Route 11 (item ball) | BRICK BREAK | Celadon City Department Store 2F (shop); SSAnne 1F Room 2 (item ball) |
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | Celadon City Department Store Roof (given or found (script)) | REFLECT | Celadon City Department Store Roof (given or found (script)) |
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) | SHOCK WAVE | Vermilion City Gym (given or found (script)) |
-| TM35 | FLAMETHROWER | Celadon City Game Corner Prize Room (Game Corner prize) | FLAMETHROWER | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM35 | FLAMETHROWER | **nowhere yet** | FLAMETHROWER | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM36 | SLUDGE BOMB | Safari Zone East (item ball) | SLUDGE BOMB | Five Island Rocket Warehouse (item ball) |
 | TM37 | SANDSTORM | Rock Tunnel 1F (item ball); Victory Road 2F (item ball) | SANDSTORM | Victory Road 2F (item ball) |
 | TM38 | FIRE BLAST | Cinnabar Island Gym (given or found (script)) | FIRE BLAST | Cinnabar Island Gym (given or found (script)) |

@@ -3101,6 +3101,8 @@ extern const u32 gItemIcon_QuickBall[];
 extern const u32 gItemIconPalette_QuickBall[];
 extern const u32 gItemIcon_LifeOrb[];
 extern const u32 gItemIconPalette_LifeOrb[];
+extern const u32 gItemIcon_FairyFeather[];
+extern const u32 gItemIconPalette_FairyFeather[];
 extern const u32 gItemIcon_ChoiceSpecs[];
 extern const u32 gItemIconPalette_ChoiceSpecs[];
 extern const u32 gItemIcon_ChoiceScarf[];

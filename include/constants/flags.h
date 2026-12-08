@@ -227,12 +227,12 @@
 #define FLAG_GOT_DEPT_STORE_TM01 0x0D1 // was FLAG_0x0D1: Celadon Dept. Store 2F former TM clerk gave TM01 FOCUS PUNCH
 #define FLAG_GOT_HOTEL_PP_MAX    0x0D2
 #define FLAG_GOT_RESTAURANT_TWISTEDSPOON 0x0D3
-#define FLAG_0x0D4               0x0D4
-#define FLAG_0x0D5               0x0D5
-#define FLAG_0x0D6               0x0D6
-#define FLAG_0x0D7               0x0D7
-#define FLAG_0x0D8               0x0D8
-#define FLAG_0x0D9               0x0D9
+#define FLAG_BOUGHT_PRIZE_CLEFAIRY 0x0D4 // was FLAG_0x0D4: Celadon Game Corner prize room: CLEFAIRY bought
+#define FLAG_BOUGHT_PRIZE_DELIBIRD 0x0D5 // was FLAG_0x0D5: Celadon Game Corner prize room: DELIBIRD bought
+#define FLAG_BOUGHT_PRIZE_SHUCKLE 0x0D6 // was FLAG_0x0D6: Celadon Game Corner prize room: SHUCKLE bought
+#define FLAG_BOUGHT_PRIZE_WOBBUFFET 0x0D7 // was FLAG_0x0D7: Celadon Game Corner prize room: WOBBUFFET bought
+#define FLAG_BOUGHT_PRIZE_PORYGON 0x0D8 // was FLAG_0x0D8: Celadon Game Corner prize room: PORYGON bought
+#define FLAG_TUTOR_SHADOW_CLAW 0x0D9 // was FLAG_0x0D9: Shadow Claw tutor has taught it (tutor not placed yet); unlocks it at the Game Corner prize room
 #define FLAG_0x0DA               0x0DA
 #define FLAG_0x0DB               0x0DB
 #define FLAG_0x0DC               0x0DC

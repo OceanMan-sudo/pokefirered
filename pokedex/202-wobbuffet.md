@@ -32,6 +32,8 @@
 | Cerulean Cave B1F | Grass | 61 | 1% |
 | Six Island Ruin Valley | Grass | 25 | 5% |
 
+- Celadon Game Corner prize: 5500 coins, level 30 (one only)
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

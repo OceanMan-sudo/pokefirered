@@ -174,16 +174,16 @@ STARTER_TUTOR = {k: v for k, v in STARTER_TUTOR.items() if k in ("VENUSAUR", "CH
 
 # Where each tutor move is taught (kept by hand; update when tutors move).
 TUTOR_PLACES = {
-    "MEGA_PUNCH": "Route 4", "MEGA_KICK": "Route 4", 
-    "SEISMIC_TOSS": "Pewter Museum", "ROCK_SLIDE": "Rock Tunnel", "COUNTER": "Not implemented",
-    "SOFT_BOILED": "Not implemented", "MIMIC": "Saffron City, Copycat's house", "THUNDER_WAVE": "Silph Co. 2F",
-    "SUBSTITUTE": "Fuchsia City", "METRONOME": "Cinnabar Lab", "DOUBLE_EDGE": "Victory Road",
-    "EXPLOSION": "Mt. Ember", "BODY_SLAM": "Celadon Dept. Store 3F; Four Island", "SWORDS_DANCE": "Viridian City",
+    "MEGA_PUNCH": "Route 4; Celadon Game Corner prize room (coins, after the tutor)", "MEGA_KICK": "Route 4; Celadon Game Corner prize room (coins, after the tutor)", 
+    "SEISMIC_TOSS": "Pewter Museum; Celadon Game Corner prize room (coins, after the tutor)", "ROCK_SLIDE": "Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor)", "COUNTER": "Not implemented",
+    "SOFT_BOILED": "Not implemented", "MIMIC": "Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor)", "THUNDER_WAVE": "Silph Co. 2F",
+    "SUBSTITUTE": "Fuchsia City; Celadon Game Corner prize room (coins, after the tutor)", "METRONOME": "Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor)", "DOUBLE_EDGE": "Victory Road; Celadon Game Corner prize room (coins, after the tutor)",
+    "EXPLOSION": "Mt. Ember; Celadon Game Corner prize room (coins, after the tutor)", "BODY_SLAM": "Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor)", "SWORDS_DANCE": "Viridian City; Celadon Game Corner prize room (coins, after the tutor)",
     "FIRE_PUNCH": "Route 15, House of Elements", "ICE_PUNCH": "Route 15, House of Elements",
     "THUNDER_PUNCH": "Route 15, House of Elements",
-    "ICY_WIND": "Route 25 (beat every trainer)", "SHADOW_CLAW": "Not implemented",
-    "WILD_CHARGE": "Route 8, OFFICER JENNY (beat her five POLICEMEN)",
-    "SEED_BOMB": "Celadon City (old man behind the pond)", "FOCUS_BLAST": "Saffron Fighting Dojo (beat everyone)",
+    "ICY_WIND": "Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor)", "SHADOW_CLAW": "Not implemented (Celadon Game Corner prize room once a tutor teaches it)",
+    "WILD_CHARGE": "Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor)",
+    "SEED_BOMB": "Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor)", "FOCUS_BLAST": "Saffron Fighting Dojo (beat everyone); Celadon Game Corner prize room (coins, after the tutor)",
     "FRENZY_PLANT": "Two Island, Cape Brink", "BLAST_BURN": "Two Island, Cape Brink",
     "HYDRO_CANNON": "Two Island, Cape Brink",
 }
@@ -312,10 +312,11 @@ for d, _, files in os.walk(os.path.join(ROOT, "data", "maps")):
         for sp in re.findall(r"\bgiveegg\s*\(?\s*SPECIES_(\w+)", txt):
             OTHER.setdefault(sp, set()).add("Egg gift: %s" % place)
 prize = read("data/maps/CeladonCity_GameCorner_PrizeRoom/scripts.inc")
-prices = dict(re.findall(r"\.ifdef FIRERED\s*setvar VAR_TEMP_1, SPECIES_(\w+)\s*setvar VAR_TEMP_2, (\d+)", prize))
-levels = {k.upper(): v for k, v in re.findall(r"EventScript_Give(\w+)::\s*(?:\.ifdef FIRERED\s*)?givemon VAR_TEMP_1, (\d+)", prize)}
+# One prize each (8 December 2026): every species gets the level of the single givemon
+prices = dict(re.findall(r"setvar VAR_TEMP_1, SPECIES_(\w+)\s*setvar VAR_TEMP_2, (\d+)", prize))
+prize_level = re.search(r"givemon VAR_TEMP_1, (\d+)", prize)
 for sp, price in prices.items():
-    OTHER.setdefault(sp, set()).add("Celadon Game Corner prize: %s coins, level %s" % (price, levels.get(sp, "?")))
+    OTHER.setdefault(sp, set()).add("Celadon Game Corner prize: %s coins, level %s (one only)" % (price, prize_level.group(1) if prize_level else "?"))
 for m in re.finditer(r"\.species\s*=\s*SPECIES_(\w+),.*?\.requestedSpecies\s*=\s*SPECIES_(\w+)", read("src/data/ingame_trades.h"), re.S):
     OTHER.setdefault(m.group(1), set()).add("In-game trade for %s" % SPECIES_NAMES.get(m.group(2), m.group(2)))
 for sp in re.findall(r"SPECIES_(RAIKOU|ENTEI|SUICUNE)", read("src/roamer.c")):

@@ -89,7 +89,7 @@
 #define ITEM_X_SPECIAL 79
 #define ITEM_POKE_DOLL 80
 #define ITEM_FLUFFY_TAIL 81
-#define ITEM_052 82
+#define ITEM_FAIRY_FEATHER 82 // was ITEM_052 (unused); boosts FAIRY-type moves
 #define ITEM_SUPER_REPEL 83
 #define ITEM_MAX_REPEL 84
 #define ITEM_ESCAPE_ROPE 85
