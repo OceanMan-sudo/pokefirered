@@ -14,6 +14,7 @@ PokemonTower_7F_MapScripts::
 @ Doppelganger event (9 December): after MR. FUJI is rescued, a copy of the player
 @ stands at (11, 4). Triggers on row 10 (x 9-13) use VAR_TEMP_1: 0 = armed.
 PokemonTower_7F_OnTransition::
+	call_if_set FLAG_RESCUED_MR_FUJI, PokemonTower_7F_EventScript_LavenderMusic
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, PokemonTower_7F_EventScript_DoppelgangerLooksLikeRed
 	call_if_eq VAR_RESULT, FEMALE, PokemonTower_7F_EventScript_DoppelgangerLooksLikeLeaf
@@ -22,6 +23,12 @@ PokemonTower_7F_OnTransition::
 	clearflag FLAG_HIDE_TOWER_DOPPELGANGER
 	setflag FLAG_HIDE_TOWER_LIFE_ORB
 	end
+
+@ Once FUJI is rescued, 7F plays Lavender Town's theme (the map's own music stays
+@ the tower theme for before; the saved music is cleared again by the next warp)
+PokemonTower_7F_EventScript_LavenderMusic::
+	savebgm MUS_LAVENDER
+	return
 
 PokemonTower_7F_EventScript_DoppelgangerLooksLikeRed::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RED_NORMAL
