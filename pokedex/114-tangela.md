@@ -106,6 +106,7 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Stats:** HP 65 → 80, SpA 100 → 110, SpD 40 → 50 (total 435 → 470)
+- **Abilities:** Chlorophyll → Chlorophyll or Regenerator
 - **Level-up moves:** rebuilt; added Knock Off, Sunny Day, Leaf Storm, Block
 - **TMs and HMs:** added TM33 Reflect, TM34 Shock Wave; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb

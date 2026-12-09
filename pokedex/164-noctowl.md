@@ -27,9 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Pokémon Tower 3F | Grass | 18 | 10% |
-| Pokémon Tower 4F | Grass | 14 | 10% |
-| Pokémon Tower 5F | Grass | 18 | 10% |
+| Pokémon Tower 4F | Grass | 26 | 10% |
+| Pokémon Tower 5F | Grass | 26 | 10% |
 
 ## Level-up moves
 

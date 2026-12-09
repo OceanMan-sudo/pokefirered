@@ -27,3 +27,18 @@ PokemonTower_1F_Text_SenseSpiritsUpToMischief::
     .string "There are spirits up to mischief.\n"
     .string "I sense them high in the TOWER.$"
 
+PokemonTower_1F_Text_NoWayToIdentifyGastly::
+    .string "There is simply no way to identify\n"
+    .string "the GASTLY that haunt the floors\l"
+    .string "above us. No chance!\p"
+    .string "Not without some miracle device,\n"
+    .string "at least.\p"
+    .string "How do other regions do it?$"
+
+PokemonTower_1F_Text_ListenToLavenderMusic::
+    .string "Listen carefully to the music of\n"
+    .string "LAVENDER TOWN. Can you hear it?\p"
+    .string "That faint sound beneath the\n"
+    .string "melody?\p"
+    .string "…No?\n"
+    .string "Perhaps I'm getting old.$"

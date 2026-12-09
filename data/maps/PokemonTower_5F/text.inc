@@ -4,24 +4,28 @@ PokemonTower_5F_Text_RestHereInPurifiedSpace::
     .string "You can rest here.$"
 
 PokemonTower_5F_Text_TammyIntro::
-    .string "Give…me…\n"
-    .string "your…all…$"
+    .string "I am your mother!$"
 
 PokemonTower_5F_Text_TammyDefeat::
-    .string "Gasp!$"
+    .string "Don't you look at me like that!$"
 
 PokemonTower_5F_Text_TammyPostBattle::
-    .string "I was under possession.$"
+    .string "Oh… Forgive me.\p"
+    .string "I don't even have living\n"
+    .string "children.$"
 
 PokemonTower_5F_Text_RuthIntro::
-    .string "You…shall…\n"
-    .string "join…us…$"
+    .string "Nightmare! Nightmare!\n"
+    .string "Nightmare!$"
 
 PokemonTower_5F_Text_RuthDefeat::
     .string "What a nightmare!$"
 
 PokemonTower_5F_Text_RuthPostBattle::
-    .string "I was possessed.$"
+    .string "We would lock arms around the\n"
+    .string "possessed kid and scream\l"
+    .string "“Nightmare! Nightmare! Nightmare!”\p"
+    .string "This would actually cure them!$"
 
 PokemonTower_5F_Text_KarinaIntro::
     .string "Zombies!$"
@@ -30,18 +34,9 @@ PokemonTower_5F_Text_KarinaDefeat::
     .string "Ha?$"
 
 PokemonTower_5F_Text_KarinaPostBattle::
-    .string "I regained my senses.$"
-
-PokemonTower_5F_Text_JanaeIntro::
-    .string "Urgah…\n"
-    .string "Urff…$"
-
-PokemonTower_5F_Text_JanaeDefeat::
-    .string "Whoo!$"
-
-PokemonTower_5F_Text_JanaePostBattle::
-    .string "I fell to evil spirits despite my\n"
-    .string "training in the mountains…$"
+    .string "I screamed out the word\n"
+    .string "“zombies”? What an odd thing\l"
+    .string "to say.$"
 
 PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed::
     .string "Entered the purified and protected\n"

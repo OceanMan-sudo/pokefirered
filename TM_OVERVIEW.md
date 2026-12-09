@@ -48,7 +48,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM42 | FACADE | Route 8 Farmhouse (given or found (script)) | FACADE | Five Island Memorial Pillar (given or found (script)) |
 | TM43 | BULLDOZE | Route 25 (item ball) | SECRET POWER | Celadon City Department Store 2F (shop); Route 25 (item ball) |
 | TM44 | REST | Route 6 (given or found (script)) | REST | SSAnne B1F Room 2 (item ball) |
-| TM45 | WILL-O-WISP | **nowhere yet** | ATTRACT | Celadon City Department Store 2F (shop); Route 24 (item ball) |
+| TM45 | WILL-O-WISP | Pokemon Tower 4F (item ball) | ATTRACT | Celadon City Department Store 2F (shop); Route 24 (item ball) |
 | TM46 | THIEF | Mt Moon B2F (item ball) | THIEF | Mt Moon B2F (item ball) |
 | TM47 | STEEL WING | Safari Zone North (item ball) | STEEL WING | Safari Zone North (item ball) |
 | TM48 | X SCISSOR | Route 12 (item ball) | SKILL SWAP | Route 12 (item ball) |

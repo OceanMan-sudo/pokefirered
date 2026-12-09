@@ -152,8 +152,8 @@ PokemonTower_4F_EventScript_ItemElixir::
 	finditem ITEM_ELIXIR
 	end
 
-PokemonTower_4F_EventScript_ItemAwakening::
-	finditem ITEM_AWAKENING
+PokemonTower_4F_EventScript_ItemTM45::
+	finditem ITEM_TM45
 	end
 
 PokemonTower_4F_EventScript_ItemGreatBall::
@@ -168,8 +168,8 @@ PokemonTower_6F_EventScript_ItemRareCandy::
 	finditem ITEM_RARE_CANDY
 	end
 
-PokemonTower_6F_EventScript_ItemXAccuracy::
-	finditem ITEM_X_ACCURACY
+PokemonTower_6F_EventScript_ItemSpellTag::
+	finditem ITEM_SPELL_TAG
 	end
 
 Route12_EventScript_ItemTM48::

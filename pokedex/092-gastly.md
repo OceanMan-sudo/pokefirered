@@ -42,11 +42,11 @@
 | Five Island Lost Cave Room 7 | Grass | 38–40 | 25% |
 | Five Island Lost Cave Room 8 | Grass | 38–40 | 25% |
 | Five Island Lost Cave Room 9 | Grass | 38–40 | 25% |
-| Pokémon Tower 3F | Grass | 15–16 | 40% |
-| Pokémon Tower 4F | Grass | 15–17 | 44% |
-| Pokémon Tower 5F | Grass | 16–19 | 46% |
-| Pokémon Tower 6F | Grass | 16–18 | 55% |
-| Pokémon Tower 7F | Grass | 16–18 | 45% |
+| Pokémon Tower 3F | Grass | 18–25 | 80% |
+| Pokémon Tower 4F | Grass | 20–25 | 40% |
+| Pokémon Tower 5F | Grass | 20–25 | 40% |
+| Pokémon Tower 6F | Grass | 20–26 | 40% |
+| Pokémon Tower 7F | Grass | 20–26 | 40% |
 
 ## Level-up moves
 

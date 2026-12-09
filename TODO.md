@@ -273,7 +273,7 @@ For each area:
 
 **Battle items to phase out (owner, 1 December):** X ATTACK, X DEFEND, X SPEED, X SPECIAL, X ACCURACY, DIRE HIT and GUARD SPEC. are useless now (no Bag in trainer battles), so swap them out as each area comes up and flag any new ones found. Found so far:
 - Sold: Celadon Dept. Store 5F (all seven): **removed 6 December**; the clerk now explains
-- Item balls: S.S. Anne 2F room 4 (X ATTACK), Route 11 (X DEFEND), Pokémon Tower 6F (X ACCURACY), Silph Co. 6F (X SPECIAL), Victory Road 2F (GUARD SPEC.), Mt. Ember outside (DIRE HIT)
+- Item balls: S.S. Anne 2F room 4 (X ATTACK), Route 11 (X DEFEND), Silph Co. 6F (X SPECIAL), Victory Road 2F (GUARD SPEC.), Mt. Ember outside (DIRE HIT)
 - Mentioned in text: Celadon City (X ACCURACY, DIRE HIT, GUARD SPEC. tips), Lavender Mart, Fuchsia Mart, Cinnabar Mart customers
 - No trainer or hidden item uses them
 
@@ -317,7 +317,7 @@ For each area:
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| Pokémon Tower | Teams changed 0/16, Lv 22–26; rival fight changed 5 December (Lv 26–29, Element 1 added); wild tables changed 5/5, Lv 13–26; basement (B1F) removed 5 December. 7F hidden SOOTHE BELL removed (3 December: the Viridian school teacher gives it) | ☐ | ☐ | ☐ |
+| Pokémon Tower | **Reworked 9 December** (owner's plan, not yet tested): 13 trainers (HOPE, JANAE, JENNIFER removed), all teams changed, Lv 27–32; MAROWAK ghost 35; new people on 1F and 2F; wild tables Lv 15–28; TM45 and SPELL TAG item balls. Rival fight changed 5 December (Lv 26–29, Element 1 added); basement (B1F) removed 5 December. 7F hidden SOOTHE BELL removed (3 December: the Viridian school teacher gives it) | ☐ | ☐ | ☐ |
 | Route 12 | Teams changed 0/8, Lv 21–29; wild tables changed 1/1, Lv 22–33. **Remind (owner, 3 December): replace TM27 from the north gate 2F girl** (the Vermilion fan club gives it now) | ☐ | ☐ | ☐ |
 | Route 13 | Teams changed 0/10, Lv 24–30; wild tables changed 1/1, Lv 22–30; **remind (owner, 6 December): the reward NPC needs a new prize (SEED BOMB moved to Celadon City); she says it is coming for now** | ☐ | ☐ | ☐ |
 | Route 14 | Teams changed 0/11, Lv 26–33; wild tables changed 1/1, Lv 22–29 | ☐ | ☐ | ☐ |
@@ -417,6 +417,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Pokémon Tower rework (9 December). Suggested team: your starter's second form 32 (CHARMELEON, IVYSAUR or WARTORTLE), PIDGEOTTO 30, KADABRA 30, ELECTABUZZ 30, MURKROW or GROWLITHE 29 (3 badges, cap 34). 1F: GENTLEMAN and OLD MAN talk (the gentleman wanders). 2F: the OLD MAN lying down and the DELIVERYMAN at the bottom talk; the rival fight still starts from both trigger squares and he walks out normally. Every channeler and grunt has the team and lines in [CHANGELOG.md](CHANGELOG.md) (Pokémon Tower, 9 December); HOPE (3F), JANAE (5F) and JENNIFER (6F) are gone; 6F ANGELICA is called SONNY. Item balls: 4F gives TM45 WILL-O-WISP, 6F a SPELL TAG. MAROWAK ghost with the SILPH SCOPE: level 35, uses WILL-O-WISP, SHADOW PUNCH, BONEMERANG, FACADE; without the scope you still can't fight it. Walk the grass on each floor for the new species and levels.
 - [x] Farm colours in Lavender Town (BUG-20, 9 December, **tested 9 December**). Walk from Lavender Town west to the Route 8 farm until MILTANK and TAUROS are on screen, then walk back: the BOY at (10, 7) and the WORKER at (12, 12) keep their normal colours. Repeat a few times, once after a battle on Route 8. On Route 8, MILTANK and TAUROS still show their own colours.
 - [x] Berries right after a hit (8 December, **tested 9 December** with ERIKA's pinch berries; the what's-new BEAUTY's menu tested too). Not yet tried: a holder behind a SUBSTITUTE, a holder knocked out, a FIGY-type berry with a disliked flavour, and poison taking a holder into range; check these if they come up.
 - [x] Celadon KOFFING (8 December, **tested 9 December**). Load a save outside Celadon City. A KOFFING follows the LITTLE GIRL round the fountain, one side behind her, without catching up; talk to it (cry, "It's chasing the little girl around the fountain!"). Stand where both it and the EXEGGCUTE at (25, 19) are on screen: both keep their own colours. Block their path for a moment and check they carry on. Also the actor's speech now says "MACHIAVEL".

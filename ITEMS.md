@@ -54,7 +54,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | SHARP BEAK | Celadon City Game Corner Prize Room (Game Corner prize) |
 | POISON BARB | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B1F (item ball) |
 | NEVERMELTICE | Celadon City Game Corner Prize Room (Game Corner prize); Four Island Icefall Cave B1F (item ball) |
-| SPELL TAG | Celadon City Game Corner Prize Room (Game Corner prize) |
+| SPELL TAG | Celadon City Game Corner Prize Room (Game Corner prize); Pokemon Tower 6F (item ball) |
 | TWISTEDSPOON | Celadon City Game Corner Prize Room (Game Corner prize); Celadon City Restaurant (given or found (script)) |
 | CHARCOAL | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | DRAGON FANG | Celadon City Game Corner Prize Room (Game Corner prize) |
@@ -116,7 +116,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM42 | FACADE | Route 8 Farmhouse (given or found (script)) |
 | TM43 | BULLDOZE | Route 25 (item ball) |
 | TM44 | REST | Route 6 (given or found (script)) |
-| TM45 | WILL-O-WISP | **nowhere yet** |
+| TM45 | WILL-O-WISP | Pokemon Tower 4F (item ball) |
 | TM46 | THIEF | Mt Moon B2F (item ball) |
 | TM47 | STEEL WING | Safari Zone North (item ball) |
 | TM48 | X SCISSOR | Route 12 (item ball) |

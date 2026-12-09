@@ -36,3 +36,12 @@ PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts::
     .string "A SILPH SCOPE might be able to\n"
     .string "unmask them.$"
 
+PokemonTower_2F_Text_ImNotDead::
+    .string "I'm not dead!\n"
+    .string "I'm getting better!\p"
+    .string "I feel happy!\n"
+    .string "I feel happy!$"
+
+PokemonTower_2F_Text_BringOutYourDead::
+    .string "Bring out your dead!\n"
+    .string "Bring out your dead!$"

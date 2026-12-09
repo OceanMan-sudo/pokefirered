@@ -7,6 +7,14 @@ PokemonTower_2F_EventScript_Channeler::
 	msgbox PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts, MSGBOX_NPC
 	end
 
+PokemonTower_2F_EventScript_OldManLyingDown::
+	msgbox PokemonTower_2F_Text_ImNotDead, MSGBOX_NPC
+	end
+
+PokemonTower_2F_EventScript_Deliveryman::
+	msgbox PokemonTower_2F_Text_BringOutYourDead, MSGBOX_NPC
+	end
+
 PokemonTower_2F_EventScript_RivalTriggerRight::
 	lockall
 	setvar VAR_TEMP_1, 0

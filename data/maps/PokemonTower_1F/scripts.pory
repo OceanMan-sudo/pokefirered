@@ -33,6 +33,14 @@ PokemonTower_1F_EventScript_Woman2MalePlayer::
 	release
 	end
 
+PokemonTower_1F_EventScript_Gentleman::
+	msgbox PokemonTower_1F_Text_NoWayToIdentifyGastly, MSGBOX_NPC
+	end
+
+PokemonTower_1F_EventScript_OldMan::
+	msgbox PokemonTower_1F_Text_ListenToLavenderMusic, MSGBOX_NPC
+	end
+
 PokemonTower_1F_EventScript_WorkerF::
 	msgbox PokemonTower_1F_Text_ErectedInMemoryOfDeadMons, MSGBOX_NPC
 	end

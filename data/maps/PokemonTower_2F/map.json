@@ -48,13 +48,13 @@
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_LYING_DOWN",
       "x": 10,
       "y": 15,
-      "elevation": 0,
+      "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "PokemonTower_2F_EventScript_OldManLyingDown",
       "flag": "0"
     },
     {
@@ -62,13 +62,13 @@
       "graphics_id": "OBJ_EVENT_GFX_MG_DELIVERYMAN",
       "x": 12,
       "y": 15,
-      "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_NONE",
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "PokemonTower_2F_EventScript_Deliveryman",
       "flag": "0"
     }
   ],
@@ -108,7 +108,5 @@
       "script": "PokemonTower_2F_EventScript_RivalTriggerDown"
     }
   ],
-  "bg_events": [
-
-  ]
+  "bg_events": []
 }

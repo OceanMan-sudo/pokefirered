@@ -27,11 +27,9 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Pokémon Tower 3F | Grass | 15–17 | 10% |
-| Pokémon Tower 4F | Grass | 15–18 | 20% |
-| Pokémon Tower 5F | Grass | 15–17 | 9% |
-| Pokémon Tower 6F | Grass | 17–19 | 9% |
-| Pokémon Tower 7F | Grass | 17–19 | 10% |
+| Pokémon Tower 4F | Grass | 18–22 | 20% |
+| Pokémon Tower 5F | Grass | 18–22 | 20% |
+| Pokémon Tower 6F | Grass | 20–22 | 20% |
 | Seven Island Sevault Canyon | Grass | 46 | 10% |
 
 ## Level-up moves

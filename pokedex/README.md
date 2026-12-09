@@ -121,7 +121,7 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 111 | [Rhyhorn](111-rhyhorn.md) | Ground / Rock | Reckless or Rock Head | 345 |
 | 112 | [Rhydon](112-rhydon.md) | Ground / Rock | Reckless or Rock Head | 495 |
 | 113 | [Chansey](113-chansey.md) | Normal | Natural Cure or Serene Grace | 450 |
-| 114 | [Tangela](114-tangela.md) | Grass | Chlorophyll | 470 |
+| 114 | [Tangela](114-tangela.md) | Grass | Chlorophyll or Regenerator | 470 |
 | 115 | [Kangaskhan](115-kangaskhan.md) | Normal | Iron Fist or Inner Focus | 490 |
 | 116 | [Horsea](116-horsea.md) | Water | Swift Swim or Sniper | 295 |
 | 117 | [Seadra](117-seadra.md) | Water | Poison Point or Sniper | 440 |

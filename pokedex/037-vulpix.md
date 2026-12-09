@@ -28,7 +28,8 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Pewter City | Grass | 7–9 | 20% |
-| Pokémon Tower 3F | Grass | 13–19 | 39% |
+| Pokémon Tower 4F | Grass | 20–24 | 10% |
+| Pokémon Tower 5F | Grass | 20–24 | 10% |
 | Route 2 | Grass | 4 | 10% |
 
 ## Level-up moves

@@ -30,7 +30,7 @@
 | Seven Island Sevault Canyon | Grass | 52 | 10% |
 | Victory Road 2F | Grass | 40 | 10% |
 
-- Battle: Pokémon Tower 6F, level 30
+- Battle: Pokémon Tower 6F, level 35
 
 ## Level-up moves
 

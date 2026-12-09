@@ -1,15 +1,3 @@
-PokemonTower_3F_Text_HopeIntro::
-    .string "Urrg… Awaa…\n"
-    .string "Huhu… Graa…$"
-
-PokemonTower_3F_Text_HopeDefeat::
-    .string "Hwa!\n"
-    .string "I'm saved!$"
-
-PokemonTower_3F_Text_HopePostBattle::
-    .string "The ghosts can be identified by\n"
-    .string "the SILPH SCOPE.$"
-
 PokemonTower_3F_Text_CarlyIntro::
     .string "Kekeke…\n"
     .string "Kwaaah!$"
@@ -20,7 +8,7 @@ PokemonTower_3F_Text_CarlyDefeat::
 
 PokemonTower_3F_Text_CarlyPostBattle::
     .string "Sorry!\n"
-    .string "I was possessed!$"
+    .string "I was possessed by a spooky ghost!$"
 
 PokemonTower_3F_Text_PatriciaIntro::
     .string "Be gone!\n"

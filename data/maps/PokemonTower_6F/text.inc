@@ -3,31 +3,27 @@ PokemonTower_6F_Text_AngelicaIntro::
     .string "blood…$"
 
 PokemonTower_6F_Text_AngelicaDefeat::
-    .string "Groan!$"
+    .string "Yeah, yeah, yeah!$"
 
 PokemonTower_6F_Text_AngelicaPostBattle::
-    .string "I feel anemic and weak…$"
+    .string "We want blood! We want blood!\n"
+    .string "Yeah, yeah, yeah,\l"
+    .string "give us some!$"
 
 PokemonTower_6F_Text_EmiliaIntro::
-    .string "Urff…\n"
-    .string "Kwaah!$"
+    .string "What is a man!?\p"
+    .string "A miserable little pile\n"
+    .string "of secrets!$"
 
 PokemonTower_6F_Text_EmiliaDefeat::
-    .string "Something fell out!$"
+    .string "Have at you!$"
 
 PokemonTower_6F_Text_EmiliaPostBattle::
-    .string "My hair didn't fall out!\n"
-    .string "It was a malevolent spirit!$"
-
-PokemonTower_6F_Text_JenniferIntro::
-    .string "Ke…ke…ke…\n"
-    .string "ke…ke…ke!$"
-
-PokemonTower_6F_Text_JenniferDefeat::
-    .string "Keee!$"
-
-PokemonTower_6F_Text_JenniferPostBattle::
-    .string "What's going on here?$"
+    .string "What is a man?\n"
+    .string "A miserable little pile of\l"
+    .string "secrets!\p"
+    .string "But enough talk…\n"
+    .string "Have at you!$"
 
 PokemonTower_6F_Text_BeGoneIntruders::
     .string "Be gone…\n"

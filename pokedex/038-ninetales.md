@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Pokémon Tower 4F | Grass | 26 | 1% |
+Not found in the wild in FireRed. Evolve Vulpix.
 
 ## Level-up moves
 

@@ -35,8 +35,3 @@ PokemonTower_5F_EventScript_Karina::
 	trainerbattle_single TRAINER_CHANNELER_KARINA, PokemonTower_5F_Text_KarinaIntro, PokemonTower_5F_Text_KarinaDefeat
 	msgbox PokemonTower_5F_Text_KarinaPostBattle, MSGBOX_AUTOCLOSE
 	end
-
-PokemonTower_5F_EventScript_Janae::
-	trainerbattle_single TRAINER_CHANNELER_JANAE, PokemonTower_5F_Text_JanaeIntro, PokemonTower_5F_Text_JanaeDefeat
-	msgbox PokemonTower_5F_Text_JanaePostBattle, MSGBOX_AUTOCLOSE
-	end

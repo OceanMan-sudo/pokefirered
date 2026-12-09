@@ -6,7 +6,7 @@ PokemonTower_6F_EventScript_MarowakGhost::
 	textcolor NPC_TEXT_COLOR_MON
 	msgbox PokemonTower_6F_Text_BeGoneIntruders
 	goto_if_questlog EventScript_ReleaseEnd
-	setwildbattle SPECIES_MAROWAK, 30
+	setwildbattle SPECIES_MAROWAK, 35
 	special StartMarowakBattle
 	waitstate
 	special QuestLog_CutRecording
@@ -40,9 +40,4 @@ PokemonTower_6F_EventScript_Angelica::
 PokemonTower_6F_EventScript_Emilia::
 	trainerbattle_single TRAINER_CHANNELER_EMILIA, PokemonTower_6F_Text_EmiliaIntro, PokemonTower_6F_Text_EmiliaDefeat
 	msgbox PokemonTower_6F_Text_EmiliaPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-PokemonTower_6F_EventScript_Jennifer::
-	trainerbattle_single TRAINER_CHANNELER_JENNIFER, PokemonTower_6F_Text_JenniferIntro, PokemonTower_6F_Text_JenniferDefeat
-	msgbox PokemonTower_6F_Text_JenniferPostBattle, MSGBOX_AUTOCLOSE
 	end

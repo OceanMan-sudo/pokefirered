@@ -28,6 +28,7 @@
 #include "battle_controllers.h"
 #include "constants/battle_setup.h"
 #include "constants/items.h"
+#include "constants/moves.h"
 #include "constants/maps.h"
 #include "constants/songs.h"
 #include "constants/pokemon.h"
@@ -323,7 +324,11 @@ void StartMarowakBattle(void)
     if (CheckBagHasItem(ITEM_SILPH_SCOPE, 1))
     {
         gBattleTypeFlags = BATTLE_TYPE_GHOST | BATTLE_TYPE_GHOST_UNVEILED;
-        CreateMonWithGenderNatureLetter(gEnemyParty, SPECIES_MAROWAK, 30, 31, MON_FEMALE, NATURE_SERIOUS, 0);
+        CreateMonWithGenderNatureLetter(gEnemyParty, SPECIES_MAROWAK, 35, 31, MON_FEMALE, NATURE_SERIOUS, 0);
+        SetMonMoveSlot(&gEnemyParty[0], MOVE_WILL_O_WISP, 0);
+        SetMonMoveSlot(&gEnemyParty[0], MOVE_SHADOW_PUNCH, 1);
+        SetMonMoveSlot(&gEnemyParty[0], MOVE_BONEMERANG, 2);
+        SetMonMoveSlot(&gEnemyParty[0], MOVE_FACADE, 3);
     }
     else
     {
