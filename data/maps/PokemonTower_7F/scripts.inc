@@ -1,9 +1,189 @@
 .set LOCALID_GRUNT1, 2
 .set LOCALID_GRUNT2, 3
 .set LOCALID_GRUNT3, 4
+.set LOCALID_DOPPELGANGER, 5
+.set LOCALID_LIFE_ORB, 6
+
+@ The heavy thud played with each white flash (owner chose Mega Kick's impact)
+.set DOPPELGANGER_THUD, SE_M_MEGA_KICK2
 
 PokemonTower_7F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PokemonTower_7F_OnTransition
 	.byte 0
+
+@ Doppelganger event (9 December): after MR. FUJI is rescued, a copy of the player
+@ stands at (11, 4). Triggers on row 10 (x 9-13) use VAR_TEMP_1: 0 = armed.
+PokemonTower_7F_OnTransition::
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, PokemonTower_7F_EventScript_DoppelgangerLooksLikeRed
+	call_if_eq VAR_RESULT, FEMALE, PokemonTower_7F_EventScript_DoppelgangerLooksLikeLeaf
+	goto_if_set FLAG_TOWER_DOPPELGANGER_DONE, PokemonTower_7F_EventScript_DoppelgangerGone
+	goto_if_unset FLAG_RESCUED_MR_FUJI, PokemonTower_7F_EventScript_DoppelgangerNotYet
+	clearflag FLAG_HIDE_TOWER_DOPPELGANGER
+	setflag FLAG_HIDE_TOWER_LIFE_ORB
+	end
+
+PokemonTower_7F_EventScript_DoppelgangerLooksLikeRed::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RED_NORMAL
+	return
+
+PokemonTower_7F_EventScript_DoppelgangerLooksLikeLeaf::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_GREEN_NORMAL
+	return
+
+PokemonTower_7F_EventScript_DoppelgangerNotYet::
+	setflag FLAG_HIDE_TOWER_DOPPELGANGER
+	setflag FLAG_HIDE_TOWER_LIFE_ORB
+	setvar VAR_TEMP_1, 1
+	end
+
+@ The LIFE ORB ball is left as it is (shown until picked up)
+PokemonTower_7F_EventScript_DoppelgangerGone::
+	setflag FLAG_HIDE_TOWER_DOPPELGANGER
+	setvar VAR_TEMP_1, 1
+	end
+
+PokemonTower_7F_EventScript_Doppelganger::
+	lockall
+	setvar VAR_TEMP_1, 1
+	delay 20
+	msgbox PokemonTower_7F_Text_LostControl
+	closemessage
+	delay 20
+	getplayerxy VAR_0x8004, VAR_0x8005
+	call_if_eq VAR_0x8004, 9, PokemonTower_7F_EventScript_DragFrom9
+	call_if_eq VAR_0x8004, 10, PokemonTower_7F_EventScript_DragFrom10
+	call_if_eq VAR_0x8004, 12, PokemonTower_7F_EventScript_DragFrom12
+	call_if_eq VAR_0x8004, 13, PokemonTower_7F_EventScript_DragFrom13
+	applymovement OBJ_EVENT_ID_PLAYER, PokemonTower_7F_Movement_DraggedUp
+	waitmovement 0
+	delay 60
+	applymovement LOCALID_DOPPELGANGER, Common_Movement_FaceDown
+	waitmovement 0
+	delay 40
+	call PokemonTower_7F_EventScript_BufferStarterName
+	msgbox PokemonTower_7F_Text_Doppelganger
+	closemessage
+	delay 30
+	@ Flash 1: the doppelganger glitches
+	playse DOPPELGANGER_THUD
+	fadescreenspeed FADE_TO_WHITE, 0
+	setvar VAR_0x8004, LOCALID_DOPPELGANGER
+	special GlitchObjectEventPalette
+	fadescreenspeed FADE_FROM_WHITE, 0
+	applymovement LOCALID_DOPPELGANGER, PokemonTower_7F_Movement_Flicker
+	waitmovement 0
+	delay 40
+	@ Flash 2: it vanishes
+	playse DOPPELGANGER_THUD
+	fadescreenspeed FADE_TO_WHITE, 0
+	removeobject LOCALID_DOPPELGANGER
+	fadescreenspeed FADE_FROM_WHITE, 0
+	delay 50
+	@ Flash 3: the LIFE ORB is left behind
+	playse DOPPELGANGER_THUD
+	fadescreenspeed FADE_TO_WHITE, 0
+	clearflag FLAG_HIDE_TOWER_LIFE_ORB
+	addobject LOCALID_LIFE_ORB
+	fadescreenspeed FADE_FROM_WHITE, 0
+	setflag FLAG_TOWER_DOPPELGANGER_DONE
+	releaseall
+	end
+
+PokemonTower_7F_EventScript_DragFrom9::
+	applymovement OBJ_EVENT_ID_PLAYER, PokemonTower_7F_Movement_DraggedRight2
+	waitmovement 0
+	return
+
+PokemonTower_7F_EventScript_DragFrom10::
+	applymovement OBJ_EVENT_ID_PLAYER, PokemonTower_7F_Movement_DraggedRight1
+	waitmovement 0
+	return
+
+PokemonTower_7F_EventScript_DragFrom12::
+	applymovement OBJ_EVENT_ID_PLAYER, PokemonTower_7F_Movement_DraggedLeft1
+	waitmovement 0
+	return
+
+PokemonTower_7F_EventScript_DragFrom13::
+	applymovement OBJ_EVENT_ID_PLAYER, PokemonTower_7F_Movement_DraggedLeft2
+	waitmovement 0
+	return
+
+@ VAR_STARTER_MON: 0 BULBASAUR, 1 SQUIRTLE, 2 CHARMANDER (set in Oak's lab)
+PokemonTower_7F_EventScript_BufferStarterName::
+	bufferspeciesname STR_VAR_1, SPECIES_BULBASAUR
+	call_if_eq VAR_STARTER_MON, 1, PokemonTower_7F_EventScript_BufferSquirtle
+	call_if_eq VAR_STARTER_MON, 2, PokemonTower_7F_EventScript_BufferCharmander
+	return
+
+PokemonTower_7F_EventScript_BufferSquirtle::
+	bufferspeciesname STR_VAR_1, SPECIES_SQUIRTLE
+	return
+
+PokemonTower_7F_EventScript_BufferCharmander::
+	bufferspeciesname STR_VAR_1, SPECIES_CHARMANDER
+	return
+
+PokemonTower_7F_EventScript_ItemLifeOrb::
+	finditem ITEM_LIFE_ORB
+	end
+
+@ One slow step (32 frames) plus a 32-frame pause: about one step a second
+PokemonTower_7F_Movement_DraggedRight2::
+	walk_slow_right
+	delay_16
+	delay_16
+PokemonTower_7F_Movement_DraggedRight1::
+	walk_slow_right
+	delay_16
+	delay_16
+	step_end
+
+PokemonTower_7F_Movement_DraggedLeft2::
+	walk_slow_left
+	delay_16
+	delay_16
+PokemonTower_7F_Movement_DraggedLeft1::
+	walk_slow_left
+	delay_16
+	delay_16
+	step_end
+
+@ From row 10 to (11, 5), one step below the doppelganger
+PokemonTower_7F_Movement_DraggedUp::
+	walk_slow_up
+	delay_16
+	delay_16
+	walk_slow_up
+	delay_16
+	delay_16
+	walk_slow_up
+	delay_16
+	delay_16
+	walk_slow_up
+	delay_16
+	delay_16
+	walk_slow_up
+	step_end
+
+PokemonTower_7F_Movement_Flicker::
+	set_invisible
+	delay_4
+	set_visible
+	delay_8
+	set_invisible
+	delay_2
+	set_visible
+	delay_4
+	set_invisible
+	delay_8
+	set_visible
+	delay_2
+	set_invisible
+	delay_4
+	set_visible
+	step_end
 
 PokemonTower_7F_EventScript_MrFuji::
 	lock

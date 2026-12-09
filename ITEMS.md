@@ -9,7 +9,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | Item | Where |
 |---|---|
 | BERRY JUICE | **nowhere yet** |
-| LIFE ORB | **nowhere yet** |
+| LIFE ORB | Pokemon Tower 7F (given or found (script)) |
 | CHOICE SPECS | **nowhere yet** |
 | CHOICE SCARF | **nowhere yet** |
 | FOCUS SASH | **nowhere yet** |

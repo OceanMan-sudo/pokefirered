@@ -486,4 +486,5 @@ gSpecials::
 	def_special PlayLuckyNine
 	def_special PlayPokemonDerby
 	def_special GiveShinyGiftMon
+	def_special GlitchObjectEventPalette
 gSpecialsEnd::

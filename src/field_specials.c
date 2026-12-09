@@ -2804,3 +2804,44 @@ u16 CountUncaughtGrassSpecies(void)
 {
     return CountUncaughtSpeciesInTables(TRUE);
 }
+
+// special GlitchObjectEventPalette (9 December 2026, Pokémon Tower 7F doppelganger):
+// gives the object event with local ID VAR_0x8004 a "haunted" copy of its own
+// palette in the free special NPC slot, so a copy of the player can change colour
+// without changing the player. Only the unfaded buffer is written, so call it while
+// the screen is faded (the next fade-in shows the new colours). The colours last
+// until the sprite is recreated (a menu or battle); the script removes it first.
+void GlitchObjectEventPalette(void)
+{
+    u8 objectEventId;
+    struct Sprite *sprite;
+    u16 *src;
+    u16 colors[16];
+    u16 i, r, g, b, lum;
+
+    objectEventId = GetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+    if (objectEventId >= OBJECT_EVENTS_COUNT)
+        return;
+    sprite = &gSprites[gObjectEvents[objectEventId].spriteId];
+    src = &gPlttBufferUnfaded[OBJ_PLTT_ID(sprite->oam.paletteNum)];
+    colors[0] = src[0]; // transparent
+    for (i = 1; i < 16; i++)
+    {
+        r = src[i] & 0x1F;
+        g = (src[i] >> 5) & 0x1F;
+        b = (src[i] >> 10) & 0x1F;
+        // Washed-out ghostly grey-purple: brightness kept, colour drained, tinted violet.
+        // For an inverted look instead, use: r = 31 - r; g = 31 - g; b = 31 - b;
+        lum = (r * 77 + g * 150 + b * 29) >> 8;
+        r = (lum * 7) / 8 + 3;
+        g = (lum * 5) / 8 + 3;
+        b = lum + 7;
+        if (r > 31)
+            r = 31;
+        if (b > 31)
+            b = 31;
+        colors[i] = RGB(r, g, b);
+    }
+    CpuCopy16(colors, &gPlttBufferUnfaded[OBJ_PLTT_ID(PALSLOT_NPC_SPECIAL)], sizeof(colors));
+    sprite->oam.paletteNum = PALSLOT_NPC_SPECIAL;
+}

@@ -242,9 +242,9 @@
 #define FLAG_HEARD_PRIZE_RESCUE 0x0E0 // was FLAG_0x0E0: Celadon Hotel WOMAN (15, 8) has asked the player to rescue the prize POKéMON
 #define FLAG_GOT_PRIZE_RESCUE_STARTER 0x0E1 // was FLAG_0x0E1: Celadon Hotel WOMAN gave the Johto starter for buying all five prize POKéMON
 #define FLAG_GOT_ACTOR_KINGS_ROCK 0x0E2 // was FLAG_0x0E2: Celadon City actor at (55, 9) gave the KING'S ROCK for listening to his rehearsal
-#define FLAG_0x0E3               0x0E3
-#define FLAG_0x0E4               0x0E4
-#define FLAG_0x0E5               0x0E5
+#define FLAG_TOWER_DOPPELGANGER_DONE      0x0E3 // was FLAG_0x0E3; Pokémon Tower 7F doppelganger event seen
+#define FLAG_HIDE_TOWER_DOPPELGANGER      0x0E4 // was FLAG_0x0E4
+#define FLAG_HIDE_TOWER_LIFE_ORB          0x0E5 // was FLAG_0x0E5
 #define FLAG_0x0E6               0x0E6
 #define FLAG_0x0E7               0x0E7
 #define FLAG_0x0E8               0x0E8

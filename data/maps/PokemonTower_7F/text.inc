@@ -48,3 +48,15 @@ PokemonTower_7F_Text_MrFujiThankYouFollowMe::
     .string "Follow me to my home, POKéMON\n"
     .string "HOUSE, at the foot of this tower.$"
 
+
+PokemonTower_7F_Text_LostControl::
+    .string "You feel strange…\p"
+    .string "Your body won't obey you!$"
+
+PokemonTower_7F_Text_Doppelganger::
+    .string "… …I… remember…\p"
+    .string "…PALLET TOWN?\p"
+    .string "…{STR_VAR_1}?\p"
+    .string "…Will you leave soon?\p"
+    .string "…How I wish…\n"
+    .string "…I wish I could leave…$"
