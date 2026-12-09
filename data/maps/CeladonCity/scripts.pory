@@ -189,3 +189,96 @@ script CeladonCity_EventScript_Exeggcute {
     release
     end
 }
+// BEAUTY at (45, 12) (8 December 2026): explains what's new in Celadon from a menu.
+// Add CELADON PARK as another choice once the park exists.
+script CeladonCity_EventScript_ChangesBeauty {
+    lock
+    faceplayer
+    msgbox(format("CELADON CITY has grown quite a bit. Want to learn more about the changes?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        goto(CeladonCity_EventScript_ChangesBeautyBye)
+    }
+    message(format("What would you like to hear about?"))
+    waitmessage
+    goto(CeladonCity_EventScript_ChangesBeautyMenu)
+    end
+}
+
+script CeladonCity_EventScript_ChangesBeautyMenu {
+    dynmultichoice(13, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, CeladonCity_Text_ChangesMenuNutrition, CeladonCity_Text_ChangesMenuBerryHouse, CeladonCity_Text_ChangesMenuGameCorner, CeladonCity_Text_ChangesMenuDeptStore, CeladonCity_Text_ChangesMenuExit)
+    switch (var(VAR_RESULT)) {
+        case 0:
+            msgbox(format("CELADON NUTRITION sells berries and vitamins that shape how your POKéMON grow. They even stock rare berries!"))
+        case 1:
+            msgbox(format("The BERRY HOUSE sells berries that kick in when a POKéMON's HP gets low. Perfect for a tough battle!"))
+        case 2:
+            msgbox(format("The GAME CORNER has four brand-new games! Win enough COINS and you can trade them for rare POKéMON and items."))
+        case 3:
+            msgbox(format("Every floor of the DEPT. STORE has changed. There's even a RETRO GAMES floor on 3F now!"))
+        default:
+            goto(CeladonCity_EventScript_ChangesBeautyBye)
+    }
+    message(format("Anything else you'd like to hear about?"))
+    waitmessage
+    goto(CeladonCity_EventScript_ChangesBeautyMenu)
+    end
+}
+
+script CeladonCity_EventScript_ChangesBeautyBye {
+    msgbox(format("Enjoy your stay in CELADON!"))
+    release
+    end
+}
+
+text CeladonCity_Text_ChangesMenuNutrition { "NUTRITION" }
+text CeladonCity_Text_ChangesMenuBerryHouse { "BERRY HOUSE" }
+text CeladonCity_Text_ChangesMenuGameCorner { "GAME CORNER" }
+text CeladonCity_Text_ChangesMenuDeptStore { "DEPT. STORE" }
+text CeladonCity_Text_ChangesMenuExit { "EXIT" }
+
+// Actor at (55, 9) (8 December 2026): gives the KING'S ROCK once for listening to his
+// rehearsal (Richard of Gloucester, HENRY VI Part 3, Act 3 Scene 2).
+script CeladonCity_EventScript_Actor {
+    lock
+    faceplayer
+    if (flag(FLAG_GOT_ACTOR_KINGS_ROCK)) {
+        msgbox(format("Today, CELADON CITY! Tomorrow, POKéSTAR STUDIOS! The stage awaits!"))
+        release
+        end
+    }
+    msgbox(format("Oh, I'm so nervous… I'm auditioning for a play, but I'm worried I'll flub my lines!\pSay, would you mind listening to me rehearse my soliloquy?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Ah, well, just let me know if you change your mind!"))
+        release
+        end
+    }
+    msgbox(format("You will? Thanks! Okay, hrhmm, here we go!\p…"))
+    msgbox(format(
+        "I'll make my heaven to dream upon the crown,\p"
+        "And yet I know not how to get the crown,\p"
+        "For many lives stand between me and home:\p"
+        "And I, like one lost in a thorny wood,\p"
+        "That rends the thorns and is rent with the thorns,\p"
+        "Seeking a way and straying from the way;\p"
+        "Not knowing how to find the open air,\p"
+        "But toiling desperately to find it out,\p"
+        "Torment myself to catch the English crown:\p"
+        "And from that torment I will free myself,\p"
+        "Or hew my way out with a bloody axe.\p"
+        "Why, I can smile, and murder whiles I smile,\p"
+        "I can add colours to the chameleon,\p"
+        "Change shapes with Proteus for advantages,\p"
+        "And set the murderous Machiavel to school.\p"
+        "Can I do this, and cannot get a crown?\p"
+        "Tut, were it farther off, I'll pluck it down.\p"
+        "…"))
+    msgbox(format("Phew! Well, what did you think? Was my performance moving? Stirring?\p…Are you SNORING?!\pOh, never mind. Thank you for lending me your ears, even if I lost you somewhere along the way.\pHere, you can have this little prop as a token of my appreciation!"))
+    giveitem(ITEM_KINGS_ROCK)
+    if (var(VAR_RESULT) == FALSE) {
+        goto(EventScript_BagIsFull)
+    }
+    setflag(FLAG_GOT_ACTOR_KINGS_ROCK)
+    msgbox(format("Who needs a crown when you've got a promising acting career? Next stop, POKéSTAR STUDIOS!"))
+    release
+    end
+}

@@ -29,6 +29,8 @@ Does not evolve.
 |---|---|---|---|
 | Six Island Altering Cave | Grass | 18–28 | 100% |
 
+- Gift: Celadon City Condominiums Roof Room, level 25
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

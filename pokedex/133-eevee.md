@@ -33,8 +33,6 @@
 |---|---|---|---|
 | Route 1 | Grass | 3 | 5% |
 
-- Gift: Celadon City Condominiums Roof Room, level 25
-
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

@@ -9,7 +9,10 @@ CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead::
 CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea::
     .string "Nothing beats thirst like some hot\n"
     .string "TEA.\p"
-    .string "It really is the best.$"
+    .string "It really is the best.\p"
+    .string "That 8oz. cup should be just enough\n"
+    .string "for the entire guard force in all of\l"
+    .string "KANTO.$"
 
 CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany::
     .string "My dear POKéMON keep me company.\n"

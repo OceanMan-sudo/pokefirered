@@ -51,6 +51,7 @@ Free and checked (6 December 2026): `FLAG_0x0E2` and up (check before using them
 | 0x0DF | `FLAG_HEARD_GAMBLER_CHALLENGE` (was `FLAG_0x0DF`) | Celadon Game Corner: the legendary gambler has given his challenge (later talks show how many JACKPOTS are left) |
 | 0x0E0 | `FLAG_HEARD_PRIZE_RESCUE` (was `FLAG_0x0E0`) | Celadon Hotel WOMAN (15, 8) has asked the player to rescue the prize POKéMON (later talks count the ones left) |
 | 0x0E1 | `FLAG_GOT_PRIZE_RESCUE_STARTER` (was `FLAG_0x0E1`) | Celadon Hotel WOMAN gave the level 5 Johto starter for buying all five prize POKéMON |
+| 0x0E2 | `FLAG_GOT_ACTOR_KINGS_ROCK` (was `FLAG_0x0E2`) | Celadon City actor (MAN) at (55, 9) gave the KING'S ROCK for hearing his rehearsal |
 | 0x0D3 | `FLAG_GOT_RESTAURANT_TWISTEDSPOON` (was `FLAG_0x0D3`) | Celadon Restaurant BEAUTY at (9, 6) gave the TWISTEDSPOON |
 | 0x0D2 | `FLAG_GOT_HOTEL_PP_MAX` (was `FLAG_0x0D2`) | Celadon Hotel ROCKER at (12, 3) gave the PP MAX |
 | 0x0CC | `FLAG_GOT_FARMHOUSE_TM42` (was `FLAG_0x0CC`) | Route 8 farmhouse old man gave TM42 FACADE |

@@ -1,13 +1,11 @@
 CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow::
-    .string "There is nothing that I don't know,\n"
-    .string "like I wrote on the blackboard.\p"
-    .string "I know about the world of POKéMON\n"
-    .string "in your GAME BOY ADVANCE!\p"
-    .string "Get together with your friends and\n"
-    .string "enjoy trading POKéMON!$"
+    .string "You should try trading with someone\n"
+    .string "who owns the vanilla version of this\l"
+    .string "game.\p"
+    .string "Who knows? Maybe it'll work.$"
 
-CeladonCity_Condominiums_RoofRoom_Text_ObtainedAnEevee::
-    .string "{PLAYER} obtained an EEVEE!$"
+CeladonCity_Condominiums_RoofRoom_Text_ObtainedASmeargle::
+    .string "{PLAYER} obtained a SMEARGLE!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_BoxIsFull::
     .string "ポケモンが　いっぱいだ\n"
@@ -50,3 +48,8 @@ CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
     .string "can be used repeatedly.\p"
     .string "SILPH CO.$"
 
+
+CeladonCity_Condominiums_RoofRoom_Text_WillNotWasteChalk::
+    .string "It's a chalkboard with the words\n"
+    .string "“I WILL NOT WASTE CHALK” written\l"
+    .string "over and over.$"
