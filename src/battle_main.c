@@ -226,6 +226,9 @@ EWRAM_DATA struct BattleSpriteData *gBattleSpritesDataPtr = NULL;
 EWRAM_DATA struct MonSpritesGfx *gMonSpritesGfxPtr = NULL;
 EWRAM_DATA u16 gBattleMovePower = 0;
 EWRAM_DATA u16 gMoveToLearn = 0;
+// Battler + 1 of a wild POKéMON caught this battle (0 = none). Lets the battle screen,
+// rebuilt after the move-learning screen of catch EXP, show the ball instead of the POKéMON.
+EWRAM_DATA u8 gCaughtWildMonBattler = 0;
 EWRAM_DATA u8 gBattleMonForms[MAX_BATTLERS_COUNT] = {0};
 
 void (*gPreBattleCallback1)(void);
@@ -2348,6 +2351,7 @@ static void BattleStartClearSetData(void)
     gBattleResults.playerMon1Species = SPECIES_NONE;
     gBattleResults.playerMon2Species = SPECIES_NONE;
     gBattleResults.caughtMonSpecies = SPECIES_NONE;
+    gCaughtWildMonBattler = 0;
     for (i = 0; i < POKEMON_NAME_LENGTH; ++i)
     {
         gBattleResults.playerMon1Name[i] = 0;

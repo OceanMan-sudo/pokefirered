@@ -80,6 +80,7 @@
 | TM42 | Facade | Normal | Physical | 70 | 100 |
 | TM43 | Bulldoze | Ground | Physical | 60 | 100 |
 | TM44 | Rest | Psychic | Status | — | — |
+| TM45 | Will-O-Wisp | Fire | Status | — | 75 |
 | TM46 | Thief | Dark | Physical | 40 | 100 |
 | HM04 | Strength | Rock | Physical | 75 | 100 |
 | HM06 | Rock Smash | Fighting | Physical | 20 | 100 |
@@ -113,5 +114,5 @@ See the first stage of its family.
 - **Type:** Ground → Ground / Ghost
 - **Abilities:** Rock Head or Lightningrod → Rock Head or Battle Armor
 - **Level-up moves:** rebuilt; added Outrage, Shadow Punch, Endeavor, Shadow Ball
-- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Icy Wind, Thunderpunch

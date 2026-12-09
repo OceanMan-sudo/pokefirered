@@ -38,6 +38,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-18 | Low | Confirmed | Typos and small code tidiness issues | Open |
 | BUG-19 | Low | Confirmed | In double battles the enemy can try to switch in a Pokémon already out (from the original game) | Fixed, awaiting test |
 | BUG-20 | Medium | Confirmed | Walking from Route 8 into Lavender Town shows Lavender's BOY and WORKER in MILTANK and TAUROS colours | Fixed, tested |
+| BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again instead of its ball | Fixed, not yet tested |
 
 ---
 
@@ -179,6 +180,13 @@ In the main games these abilities protect from hail damage on their own. Here on
 - **Seen:** after walking from Lavender Town to the Route 8 farm and back, the BOY at (10, 7) is drawn in MILTANK's dark colours and the WORKER at (12, 12) in TAUROS's browns. Happens every time.
 - **Cause:** MILTANK and TAUROS load their own palettes into the shared green and white NPC slots (`PatchOwnPaletteIntoSharedSlot`). Crossing a map edge does not reset NPC palettes (only warps, battles and menus do, through `InitObjectEventPalettes`), so Lavender's green and white NPCs used the farm palettes.
 - **Fix:** `src/event_object_movement.c` now tracks which palette each shared slot holds (`sSharedNpcSlotPaletteTags`, reset in `InitObjectEventPalettes`). Any sprite in a shared slot whose palette differs from what the slot holds loads its own, so the usual palettes come back when Lavender's NPCs appear. If sprites from both maps are on screen at the edge, the one that appeared last decides the colours.
+
+### BUG-21: Caught POKéMON reappears after learning a move
+**Status (2026-12-09):** Fixed, not yet tested. Found by the owner on 9 December.
+
+- **Seen:** catch a POKéMON; catch EXP levels up one of yours, which tries to learn a move; after the move-replace screen the caught POKéMON's sprite is back where its ball was.
+- **Cause:** leaving for the summary screen frees every sprite; `CB2_ReshowBattleScreenAfterMenu` (`src/reshow_battle_screen.c`) rebuilds each battler that still has HP, and a just-caught wild POKéMON still has HP (it is only given to the player later in the script). The ball was a sprite of the throw animation, so it was not rebuilt.
+- **Fix:** `Cmd_handleballthrow` notes the caught battler in `gCaughtWildMonBattler` (battler + 1, reset in `BattleStartClearSetData`). On a rebuild, `ShowCaughtMonBall` hides that battler's sprite and puts the ball it was caught in (its `MON_DATA_POKEBALL`, so QUICK BALL etc. show correctly) where the throw left it (battler X, Y + 24).
 
 ## Things to keep an eye on (not bugs)
 

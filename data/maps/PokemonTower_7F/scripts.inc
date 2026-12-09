@@ -129,23 +129,27 @@ PokemonTower_7F_EventScript_ItemLifeOrb::
 	finditem ITEM_LIFE_ORB
 	end
 
-@ One slow step (32 frames) plus a 32-frame pause: about one step a second
+@ One slow step (32 frames), face_* so the standing frame shows while paused, plus a 32-frame pause: about one step a second
 PokemonTower_7F_Movement_DraggedRight2::
 	walk_slow_right
+	face_right
 	delay_16
 	delay_16
 PokemonTower_7F_Movement_DraggedRight1::
 	walk_slow_right
+	face_right
 	delay_16
 	delay_16
 	step_end
 
 PokemonTower_7F_Movement_DraggedLeft2::
 	walk_slow_left
+	face_left
 	delay_16
 	delay_16
 PokemonTower_7F_Movement_DraggedLeft1::
 	walk_slow_left
+	face_left
 	delay_16
 	delay_16
 	step_end
@@ -153,18 +157,23 @@ PokemonTower_7F_Movement_DraggedLeft1::
 @ From row 10 to (11, 5), one step below the doppelganger
 PokemonTower_7F_Movement_DraggedUp::
 	walk_slow_up
+	face_up
 	delay_16
 	delay_16
 	walk_slow_up
+	face_up
 	delay_16
 	delay_16
 	walk_slow_up
+	face_up
 	delay_16
 	delay_16
 	walk_slow_up
+	face_up
 	delay_16
 	delay_16
 	walk_slow_up
+	face_up
 	step_end
 
 PokemonTower_7F_Movement_Flicker::

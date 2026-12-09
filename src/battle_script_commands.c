@@ -9829,6 +9829,7 @@ static void Cmd_handleballthrow(void)
             BtlController_EmitBallThrowAnim(BUFFER_A, BALL_3_SHAKES_SUCCESS);
             MarkBattlerForControllerExec(gActiveBattler);
             gBattlescriptCurrInstr = BattleScript_SuccessBallThrow;
+            gCaughtWildMonBattler = gBattlerTarget + 1;
             { u16 storedBall = BALL_ITEM_TO_STORED(gLastUsedItem); SetMonData(&gEnemyParty[gBattlerPartyIndexes[gBattlerTarget]], MON_DATA_POKEBALL, &storedBall); }
 
             if (CalculatePlayerPartyCount() == PARTY_SIZE)
@@ -9854,6 +9855,7 @@ static void Cmd_handleballthrow(void)
             if (shakes == BALL_3_SHAKES_SUCCESS) // mon caught, copy of the code above
             {
                 gBattlescriptCurrInstr = BattleScript_SuccessBallThrow;
+            gCaughtWildMonBattler = gBattlerTarget + 1;
                 { u16 storedBall = BALL_ITEM_TO_STORED(gLastUsedItem); SetMonData(&gEnemyParty[gBattlerPartyIndexes[gBattlerTarget]], MON_DATA_POKEBALL, &storedBall); }
 
                 if (CalculatePlayerPartyCount() == PARTY_SIZE)

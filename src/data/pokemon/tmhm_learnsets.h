@@ -2324,6 +2324,7 @@ static const u32 sTMHMLearnsets[][2] =
                                         | TMHM(TM42_FACADE)
                                         | TMHM(TM43_BULLDOZE)
                                         | TMHM(TM44_REST)
+                                        | TMHM(TM45_WILL_O_WISP)
                                         | TMHM(TM46_THIEF)
                                         | TMHM(HM04_STRENGTH)
                                         | TMHM(HM06_ROCK_SMASH)),
