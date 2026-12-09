@@ -6,7 +6,7 @@
 |---|---|
 | Type | Grass |
 | Ability 1 | Chlorophyll |
-| Ability 2 | — |
+| Ability 2 | Regenerator |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Grass |

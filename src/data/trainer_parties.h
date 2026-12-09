@@ -787,26 +787,26 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassJulia[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_LassKay[] = {
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_BELLSPROUT,
+        .lvl = 28,
+        .species = SPECIES_CHIKORITA,
     },
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_WEEPINBELL,
+        .lvl = 28,
+        .species = SPECIES_BAYLEEF,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_LassLisa[] = {
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_ODDISH,
+        .lvl = 28,
+        .species = SPECIES_PARAS,
     },
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_GLOOM,
+        .lvl = 28,
+        .species = SPECIES_BAYLEEF,
     },
 };
 
@@ -1165,12 +1165,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_KindlerJesse[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerTina[] = {
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 28,
         .species = SPECIES_BULBASAUR,
     },
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 28,
         .species = SPECIES_IVYSAUR,
     },
 };
@@ -2806,43 +2806,33 @@ static const struct TrainerMonNoItemCustomMoves sParty_GamerRich[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_BeautyBridget[] = {
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_ODDISH,
+        .lvl = 28,
+        .species = SPECIES_GLOOM,
     },
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_BELLSPROUT,
-    },
-    {
-        .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_ODDISH,
-    },
-    {
-        .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_BELLSPROUT,
+        .lvl = 28,
+        .species = SPECIES_WEEPINBELL,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BeautyTamia[] = {
     {
         .iv = 0,
-        .lvl = 24,
-        .species = SPECIES_BELLSPROUT,
+        .lvl = 28,
+        .species = SPECIES_SKIPLOOM,
     },
     {
         .iv = 0,
-        .lvl = 24,
-        .species = SPECIES_BELLSPROUT,
+        .lvl = 28,
+        .species = SPECIES_SUNFLORA,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BeautyLori[] = {
     {
         .iv = 0,
-        .lvl = 24,
+        .lvl = 30,
         .species = SPECIES_EXEGGCUTE,
     },
 };
@@ -5219,36 +5209,31 @@ static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerWarren[] = {
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerMary[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerMary[] = {
     {
         .iv = 100,
-        .lvl = 22,
+        .lvl = 26,
         .species = SPECIES_BELLSPROUT,
-        .moves = {MOVE_WRAP, MOVE_STUN_SPORE, MOVE_POISON_POWDER, MOVE_GROWTH},
     },
     {
         .iv = 100,
-        .lvl = 22,
+        .lvl = 26,
         .species = SPECIES_ODDISH,
-        .moves = {MOVE_POISON_POWDER, MOVE_STUN_SPORE, MOVE_ABSORB, MOVE_SWEET_SCENT},
     },
     {
         .iv = 100,
-        .lvl = 22,
+        .lvl = 26,
         .species = SPECIES_WEEPINBELL,
-        .moves = {MOVE_VINE_WHIP, MOVE_STUN_SPORE, MOVE_POISON_POWDER, MOVE_GROWTH},
     },
     {
         .iv = 100,
-        .lvl = 22,
+        .lvl = 26,
         .species = SPECIES_GLOOM,
-        .moves = {MOVE_ABSORB, MOVE_STUN_SPORE, MOVE_POISON_POWDER, MOVE_SWEET_SCENT},
     },
     {
         .iv = 100,
-        .lvl = 22,
+        .lvl = 26,
         .species = SPECIES_IVYSAUR,
-        .moves = {MOVE_RAZOR_LEAF, MOVE_SLEEP_POWDER, MOVE_VINE_WHIP, MOVE_LEECH_SEED},
     },
 };
 
@@ -5757,30 +5742,35 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderLtSurge[] = {
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_LeaderErika[] = {
+static const struct TrainerMonItemCustomMoves sParty_LeaderErika[] = {
+    {
+        .iv = 0,
+        .lvl = 33,
+        .species = SPECIES_JUMPLUFF,
+        .heldItem = ITEM_STARF_BERRY,
+        .moves = {MOVE_SUNNY_DAY, MOVE_AIR_CUTTER, MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER},
+    },
     {
         .iv = 0,
         .lvl = 33,
         .species = SPECIES_VICTREEBEL,
-        .moves = {MOVE_STUN_SPORE, MOVE_ACID, MOVE_KNOCK_OFF, MOVE_GIGA_DRAIN},
-    },
-    {
-        .iv = 0,
-        .lvl = 32,
-        .species = SPECIES_SUNFLORA,
-        .moves = {MOVE_SYNTHESIS, MOVE_EARTH_POWER, MOVE_SUNNY_DAY, MOVE_GIGA_DRAIN},
+        .heldItem = ITEM_APICOT_BERRY,
+        .moves = {MOVE_POISON_POWDER, MOVE_GIGA_DRAIN, MOVE_POISON_JAB, MOVE_SUNNY_DAY},
     },
     {
         .iv = 0,
         .lvl = 32,
         .species = SPECIES_TANGELA,
-        .moves = {MOVE_SLEEP_POWDER, MOVE_GROWTH, MOVE_CONFUSION, MOVE_GIGA_DRAIN},
+        .secondAbility = TRUE, // Regenerator
+        .heldItem = ITEM_SALAC_BERRY,
+        .moves = {MOVE_SLEEP_POWDER, MOVE_GIGA_DRAIN, MOVE_SUNNY_DAY, MOVE_SHOCK_WAVE},
     },
     {
         .iv = 0,
         .lvl = 34,
         .species = SPECIES_VILEPLUME,
-        .moves = {MOVE_SLEEP_POWDER, MOVE_DRAIN_PUNCH, MOVE_SOLAR_BEAM, MOVE_GIGA_DRAIN},
+        .heldItem = ITEM_PETAYA_BERRY,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_DAZZLE_GLEAM, MOVE_SUNNY_DAY, MOVE_SLEEP_POWDER},
     },
 };
 

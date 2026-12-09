@@ -2,7 +2,12 @@ Route7_EastEntrance_MapScripts::
 	.byte 0
 
 Route7_EastEntrance_EventScript_Guard::
+	goto_if_ge VAR_MAP_SCENE_ROUTE5_ROUTE6_ROUTE7_ROUTE8_GATES, 1, Route7_EastEntrance_EventScript_GuardAfterTea
 	msgbox Route7_EastEntrance_Text_HiHowsItGoing, MSGBOX_NPC
+	end
+
+Route7_EastEntrance_EventScript_GuardAfterTea::
+	msgbox Route7_EastEntrance_Text_ThanksForSmallCupOfTea, MSGBOX_NPC
 	end
 
 Route7_EastEntrance_EventScript_GuardTriggerTop::

@@ -4,23 +4,27 @@ Route8_WestEntrance_Text_ThirstyOnGuardDuty::
     .string "Oh, wait there, the road's closed.$"
 
 Route8_WestEntrance_Text_ThatTeaLooksTasty::
-    .string "Oh, that TEA…\n"
-    .string "It looks awfully tasty…$"
+    .string "Whoa, boy! I'm parched!\p"
+    .string "Huh? Is that a small cup of TEA?\n"
+    .string "Can I have some?\p"
+    .string "Gee, thanks!$"
 
 Route8_WestEntrance_Text_ThanksIllShareTeaWithGuards::
-    .string "Huh? I can have this drink?\n"
-    .string "Gee, thanks!\l"
-    .string "… …\l"
-    .string "Glug, glug…\l"
-    .string "… …\l"
-    .string "Gulp…\l"
-    .string "If you want to go to SAFFRON\l"
-    .string "CITY…\l"
-    .string "… …\l"
-    .string "You can go on through.\p"
-    .string "I'll share this TEA with the other\n"
-    .string "guards!$"
+    .string "Glug, glug… Gulp…\p"
+    .string "If you want to go to SAFFRON CITY,\n"
+    .string "you can go on through.\p"
+    .string "I'll share this 8oz. cup of TEA with\n"
+    .string "every other guard in the KANTO\l"
+    .string "region. This will suffice!\p"
+    .string "Road closure? What?\n"
+    .string "Oh, I made that up. Go ahead.$"
 
 Route8_WestEntrance_Text_HiHowsItGoing::
     .string "Hi, how's it going?$"
 
+
+Route8_WestEntrance_Text_ThanksForSmallCupOfTea::
+    .string "Hi! Thanks for that very small cup of\n"
+    .string "TEA I had to share with, like,\l"
+    .string "three other dudes!\p"
+    .string "That was really great!$"

@@ -2,7 +2,12 @@ Route8_WestEntrance_MapScripts::
 	.byte 0
 
 Route8_WestEntrance_EventScript_Guard::
+	goto_if_ge VAR_MAP_SCENE_ROUTE5_ROUTE6_ROUTE7_ROUTE8_GATES, 1, Route8_WestEntrance_EventScript_GuardAfterTea
 	msgbox Route8_WestEntrance_Text_HiHowsItGoing, MSGBOX_NPC
+	end
+
+Route8_WestEntrance_EventScript_GuardAfterTea::
+	msgbox Route8_WestEntrance_Text_ThanksForSmallCupOfTea, MSGBOX_NPC
 	end
 
 Route8_WestEntrance_EventScript_GuardTriggerTop::

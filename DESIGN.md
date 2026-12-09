@@ -130,7 +130,7 @@ Steel no longer resists Ghost or Dark.
 | Moxie | +1 Attack each time its move knocks out a Pokémon. Spikes, Future Sight and end-of-turn damage do not count | Primeape, Pinsir, Murkrow, Heracross, Mightyena |
 | Sheer Force | 1.3× power for moves with an extra effect (flinch, status, confusion or stat change, including Fake Out), and that effect never happens. Those moves also get no King's Rock flinch or Shell Bell healing. Drawback moves such as Overheat, trapping moves, Thrash-style moves, Thief, Knock Off and Pay Day are unchanged | Nidoqueen, Nidoking, Tauros, Granbull |
 | Multiscale | Halves attack damage while at full HP. Fixed-damage moves such as Seismic Toss ignore it | Dragonite |
-| Regenerator | Heals 1/3 of max HP when it switches out, including by Baton Pass, Roar or Whirlwind | Slowking |
+| Regenerator | Heals 1/3 of max HP when it switches out, including by Baton Pass, Roar or Whirlwind | Slowking; Tangela (second ability, 8 December) |
 
 Trainer Pokémon use their first ability unless their team entry asks for the second (`.secondAbility = TRUE` in `src/data/trainer_parties.h`). Only Brock's Geodude does, which gives it Sturdy.
 
@@ -554,7 +554,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Brock | Geodude 13 (Sturdy), Zubat 12, Onix 14 | Changed |
 | Misty | Corsola 21, Psyduck 20, Starmie 23 (Oran Berry) | Changed |
 | Lt. Surge | Lanturn 23, Voltorb 21, Elekid 22, Raichu 26 | Changed |
-| Erika | Victreebel 33, Sunflora 32, Tangela 32, Vileplume 34 | Changed |
+| Erika | Jumpluff 33, Victreebel 33, Tangela 32 (Regenerator), Vileplume 34, each holding a pinch berry (8 December) | Changed |
 | Koga | Crobat 39, Ariados 38, Muk 41, Venomoth 38, Weezing 43 | Changed |
 | Sabrina | Mr. Mime 39, Espeon 41, Haunter 37, Girafarig 37, Alakazam 44 | Changed |
 | Blaine | Magcargo 43, Rapidash 44, Magmar 45, Octillery 44, Arcanine 46 | Changed |
