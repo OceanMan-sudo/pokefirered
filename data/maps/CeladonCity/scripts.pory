@@ -218,7 +218,8 @@ script CeladonCity_EventScript_ChangesBeauty {
 }
 
 script CeladonCity_EventScript_ChangesBeautyMenu {
-    dynmultichoice(13, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, CeladonCity_Text_ChangesMenuNutrition, CeladonCity_Text_ChangesMenuBerryHouse, CeladonCity_Text_ChangesMenuGameCorner, CeladonCity_Text_ChangesMenuDeptStore, CeladonCity_Text_ChangesMenuExit)
+    // Menu on the right edge (left 28 is moved left by its width) so it doesn't cover the player (owner, 8 December)
+    dynmultichoice(28, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, CeladonCity_Text_ChangesMenuNutrition, CeladonCity_Text_ChangesMenuBerryHouse, CeladonCity_Text_ChangesMenuGameCorner, CeladonCity_Text_ChangesMenuDeptStore, CeladonCity_Text_ChangesMenuExit)
     switch (var(VAR_RESULT)) {
         case 0:
             msgbox(format("CELADON NUTRITION sells berries and vitamins that shape how your POKéMON grow. They even stock rare berries!"))

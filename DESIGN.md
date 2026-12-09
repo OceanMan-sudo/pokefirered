@@ -151,6 +151,7 @@ Pokémon with Sturdy as their first ability: Sudowoodo, Pineco, Forretress, Shuc
 - Enemy trainers never use items, including gym leaders and the League.
 - By default you cannot use your Bag in trainer battles either (see [Rules and settings](#rules-and-settings)).
 - **Quick escape** (below).
+- **Berries work as soon as HP drops** (8 December): ORAN, SITRUS, the FIGY-type berries (FIGY, WIKI, MAGO, AGUAV, IAPAPA) and the pinch berries (LIECHI, GANLON, SALAC, PETAYA, APICOT, LANSAT, STARF) are eaten right after the move that brings HP low enough, as in later games, instead of waiting for the end of the turn. They still work at the end of the turn for HP lost other ways (poison, weather, Leech Seed). After a move that misses or has no effect, the healing berries wait for the end of the turn.
 
 ### Quick escape
 Hold **B** as a wild Pokémon slides in. "Wild ___ appeared!" shows with **Try to escape?** and a Yes/No box that starts on **Yes**. Pressing B again, or choosing No, starts the battle normally.

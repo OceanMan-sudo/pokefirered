@@ -2718,6 +2718,132 @@ enum
         effect = ITEM_STATS_CHANGE;                                                         \
     }
 
+// Pinch berries right after a hit (8 December 2026, owner). In the original game the HP
+// berries (ORAN, SITRUS), the FIGY-type berries and the pinch berries (LIECHI to STARF)
+// were only checked at the end of the turn (ITEMEFFECT_NORMAL). They are now also checked
+// in the move-end step (ITEMEFFECT_MOVE_END), as in later games, so they work as soon as
+// HP drops low enough. The end-of-turn check stays for HP lost other ways (poison, weather).
+// The scripts heal through gBattleMoveDamage, which still holds the move's damage at this
+// point, so it is saved here and put back when the move-end step calls in again.
+static EWRAM_DATA s32 sPinchBerrySavedDamage = 0;
+static EWRAM_DATA bool8 sPinchBerryRestoreDamage = FALSE;
+
+static u8 TryPinchBerryAfterHit(u8 battlerId, u8 holdEffect, u8 param)
+{
+    u8 stat, flavor, i;
+    const u8 *script = NULL;
+    u8 effect = ITEM_NO_EFFECT;
+    struct BattlePokemon *mon = &gBattleMons[battlerId];
+
+    if (mon->hp == 0)
+        return ITEM_NO_EFFECT;
+
+    switch (holdEffect)
+    {
+    case HOLD_EFFECT_RESTORE_HP:
+    case HOLD_EFFECT_CONFUSE_SPICY:
+    case HOLD_EFFECT_CONFUSE_DRY:
+    case HOLD_EFFECT_CONFUSE_SWEET:
+    case HOLD_EFFECT_CONFUSE_BITTER:
+    case HOLD_EFFECT_CONFUSE_SOUR:
+        // A move with no effect skips the HP update, so leave those to the end of the turn
+        if (mon->hp > mon->maxHP / 2 || mon->hp == mon->maxHP || (gMoveResultFlags & MOVE_RESULT_NO_EFFECT))
+            return ITEM_NO_EFFECT;
+        sPinchBerrySavedDamage = gBattleMoveDamage;
+        sPinchBerryRestoreDamage = TRUE;
+        if (holdEffect == HOLD_EFFECT_RESTORE_HP)
+        {
+            gBattleMoveDamage = param;
+            script = BattleScript_BerryHealHPRet;
+        }
+        else
+        {
+            flavor = holdEffect - HOLD_EFFECT_CONFUSE_SPICY; // FLAVOR_SPICY ... FLAVOR_SOUR
+            PREPARE_FLAVOR_BUFFER(gBattleTextBuff1, flavor);
+            gBattleMoveDamage = mon->maxHP / param;
+            if (gBattleMoveDamage == 0)
+                gBattleMoveDamage = 1;
+            if (GetBattlerFlavorRelation(battlerId, flavor) >= 0)
+                script = BattleScript_BerryHealHPRet;
+            else if (mon->ability == ABILITY_OWN_TEMPO || (mon->status2 & STATUS2_CONFUSION))
+                script = BattleScript_BerryConfuseHealNoConfusionRet;
+            else
+            {
+                mon->status2 |= STATUS2_CONFUSION_TURN((Random() % 4) + 2); // 2-5 turns, as the original
+                gEffectBattler = battlerId;
+                script = BattleScript_BerryConfuseHealRet;
+            }
+        }
+        if (mon->hp + gBattleMoveDamage > mon->maxHP)
+            gBattleMoveDamage = mon->maxHP - mon->hp;
+        gBattleMoveDamage *= -1;
+        effect = ITEM_HP_CHANGE;
+        break;
+    case HOLD_EFFECT_ATTACK_UP:
+    case HOLD_EFFECT_DEFENSE_UP:
+    case HOLD_EFFECT_SPEED_UP:
+    case HOLD_EFFECT_SP_ATTACK_UP:
+    case HOLD_EFFECT_SP_DEFENSE_UP:
+        stat = STAT_ATK + (holdEffect - HOLD_EFFECT_ATTACK_UP);
+        if (mon->hp > mon->maxHP / param || mon->statStages[stat] >= MAX_STAT_STAGE)
+            return ITEM_NO_EFFECT;
+        mon->statStages[stat]++;
+        PREPARE_STAT_BUFFER(gBattleTextBuff1, stat);
+        PREPARE_STRING_BUFFER(gBattleTextBuff2, STRINGID_STATROSE);
+        gBattleScripting.animArg1 = 14 + stat;
+        gBattleScripting.animArg2 = 0;
+        script = BattleScript_BerryStatRaiseRet;
+        effect = ITEM_STATS_CHANGE;
+        break;
+    case HOLD_EFFECT_CRITICAL_UP:
+        if (mon->hp > mon->maxHP / param || (mon->status2 & STATUS2_FOCUS_ENERGY))
+            return ITEM_NO_EFFECT;
+        mon->status2 |= STATUS2_FOCUS_ENERGY;
+        script = BattleScript_BerryFocusEnergyRet;
+        effect = ITEM_EFFECT_OTHER;
+        break;
+    case HOLD_EFFECT_RANDOM_STAT_UP:
+        if (mon->hp > mon->maxHP / param)
+            return ITEM_NO_EFFECT;
+        for (i = 0; i < NUM_STATS - 1; i++)
+        {
+            if (mon->statStages[STAT_ATK + i] < MAX_STAT_STAGE)
+                break;
+        }
+        if (i == NUM_STATS - 1)
+            return ITEM_NO_EFFECT;
+        do
+        {
+            i = Random() % (NUM_STATS - 1);
+        } while (mon->statStages[STAT_ATK + i] == MAX_STAT_STAGE);
+        mon->statStages[STAT_ATK + i] += 2;
+        if (mon->statStages[STAT_ATK + i] > MAX_STAT_STAGE)
+            mon->statStages[STAT_ATK + i] = MAX_STAT_STAGE;
+        PREPARE_STAT_BUFFER(gBattleTextBuff1, i + 1);
+        gBattleTextBuff2[0] = B_BUFF_PLACEHOLDER_BEGIN;
+        gBattleTextBuff2[1] = B_BUFF_STRING;
+        gBattleTextBuff2[2] = STRINGID_STATSHARPLY;
+        gBattleTextBuff2[3] = STRINGID_STATSHARPLY >> 8;
+        gBattleTextBuff2[4] = B_BUFF_STRING;
+        gBattleTextBuff2[5] = STRINGID_STATROSE;
+        gBattleTextBuff2[6] = STRINGID_STATROSE >> 8;
+        gBattleTextBuff2[7] = EOS;
+        gBattleScripting.animArg1 = 0x21 + i + 6;
+        gBattleScripting.animArg2 = 0;
+        script = BattleScript_BerryStatRaiseRet;
+        effect = ITEM_STATS_CHANGE;
+        break;
+    default:
+        return ITEM_NO_EFFECT;
+    }
+
+    gBattleScripting.battler = battlerId;
+    gPotentialItemEffectBattler = battlerId;
+    BattleScriptPushCursor();
+    gBattlescriptCurrInstr = script;
+    return effect;
+}
+
 u8 ItemBattleEffects(u8 caseID, u8 battlerId, bool8 moveTurn)
 {
     int i = 0;
@@ -3086,6 +3212,11 @@ u8 ItemBattleEffects(u8 caseID, u8 battlerId, bool8 moveTurn)
     case ITEMEFFECT_DUMMY:
         break;
     case ITEMEFFECT_MOVE_END:
+        if (sPinchBerryRestoreDamage)
+        {
+            gBattleMoveDamage = sPinchBerrySavedDamage;
+            sPinchBerryRestoreDamage = FALSE;
+        }
         for (battlerId = 0; battlerId < gBattlersCount; battlerId++)
         {
             gLastUsedItem = gBattleMons[battlerId].item;
@@ -3101,6 +3232,23 @@ u8 ItemBattleEffects(u8 caseID, u8 battlerId, bool8 moveTurn)
             }
             switch (battlerHoldEffect)
             {
+            case HOLD_EFFECT_RESTORE_HP:
+            case HOLD_EFFECT_CONFUSE_SPICY:
+            case HOLD_EFFECT_CONFUSE_DRY:
+            case HOLD_EFFECT_CONFUSE_SWEET:
+            case HOLD_EFFECT_CONFUSE_BITTER:
+            case HOLD_EFFECT_CONFUSE_SOUR:
+            case HOLD_EFFECT_ATTACK_UP:
+            case HOLD_EFFECT_DEFENSE_UP:
+            case HOLD_EFFECT_SPEED_UP:
+            case HOLD_EFFECT_SP_ATTACK_UP:
+            case HOLD_EFFECT_SP_DEFENSE_UP:
+            case HOLD_EFFECT_CRITICAL_UP:
+            case HOLD_EFFECT_RANDOM_STAT_UP:
+                effect = TryPinchBerryAfterHit(battlerId, battlerHoldEffect, battlerHoldEffectParam);
+                if (effect != ITEM_NO_EFFECT)
+                    return effect;
+                break;
             case HOLD_EFFECT_CURE_PAR:
                 if (gBattleMons[battlerId].status1 & STATUS1_PARALYSIS)
                 {
@@ -3230,6 +3378,11 @@ u8 ItemBattleEffects(u8 caseID, u8 battlerId, bool8 moveTurn)
         }
         break;
     case ITEMEFFECT_KINGSROCK_SHELLBELL:
+        if (sPinchBerryRestoreDamage) // safety: the move-end item step normally puts it back
+        {
+            gBattleMoveDamage = sPinchBerrySavedDamage;
+            sPinchBerryRestoreDamage = FALSE;
+        }
         if (gBattleMoveDamage)
         {
             switch (atkHoldEffect)
