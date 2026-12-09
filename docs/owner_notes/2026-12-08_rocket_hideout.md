@@ -21,7 +21,7 @@ Pokémon without listed moves use their normal level-up moves.
 | B1F Grunt1 (24, 12) | ROCKET GRUNT 8 | DROWZEE 26, MACHOKE 26 | "Who are you? Where are you? Why are you?" / "No one ever asks why…" / "Why indeed…" |
 | B1F Grunt2 (4, 9) | ROCKET GRUNT 9 | RATTATA 21 (DIG only), RATICATE 26, RATICATE 26 (Hyper Fang, Focus Energy, Scary Face, Pursuit) | "RATTATA, please don't use DIG!" / "Not again!" / "My RATTATA digs me out of here any time I get near the BOSS!" |
 | B1F Grunt3 (10, 22) | ROCKET GRUNT 10, now with the female battle picture (the map sprite was already female) | KOFFING 26, ARIADOS 26 | "On no account allow an ARIADOS to read poetry at you." / "ARIADOS, put down the poetry!" / "Never let an ARIADOS read poetry. Ever…" |
-| B1F Grunt4 (6, 32) | ROCKET GRUNT 11 | GRIMER 27, GLOOM 27 | "TEAM ROCKET's rockin'!!?" / "Double trouble!" / "Walking trouble! Talking trouble! Double trouble!" (changed after testing) |
+| B1F Grunt4 (6, 32) | ROCKET GRUNT 11 | GRIMER 27, GLOOM 27 | "TEAM ROCKET's rockin'!!" / "Double trouble!" / "Walking trouble! Talking trouble! Double trouble!" (changed after testing) |
 | B1F Grunt5 (21, 27) | ROCKET GRUNT 12 (opens the B1F door) | PRIMEAPE 27 | unchanged |
 | B2F (20, 6) | ROCKET GRUNT 13 | GOLBAT 26, PINSIR 26 | before and beaten unchanged; after: "Kids see ghosts sometimes. Kids see ghosts! …If they have the SILPH SCOPE, that is." |
 | B3F Grunt2 (19, 9), the spinning one | ROCKET GRUNT 15 | HITMONTOP 27 | "Hope you like spin tiles!" / "But the spin tiles!" / "I couldn't stop you, but let's see you survive the spin tiles! Spinny, spin, spin! Everyone loves to spin!" |

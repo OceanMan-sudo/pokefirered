@@ -30,7 +30,7 @@ RocketHideout_B1F_Text_Grunt3PostBattle::
     .string "Ever…$"
 
 RocketHideout_B1F_Text_Grunt4Intro::
-    .string "TEAM ROCKET's rockin'!!?$"
+    .string "TEAM ROCKET's rockin'!!$"
 
 RocketHideout_B1F_Text_Grunt4Defeat::
     .string "Double trouble!$"
