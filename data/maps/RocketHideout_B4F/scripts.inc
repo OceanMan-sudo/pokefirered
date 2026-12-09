@@ -24,6 +24,7 @@ RocketHideout_B4F_OnTransition::
 
 RocketHideout_B4F_EventScript_SetJessieSceneDone::
 	setvar JESSIE_SCENE_DONE, 1
+	textcolor NPC_TEXT_COLOR_DEFAULT
 	return
 
 RocketHideout_B4F_EventScript_Giovanni::
@@ -89,22 +90,25 @@ RocketHideout_B4F_EventScript_JessieTriggerRight::
 	setvar VAR_0x8008, 1
 	goto RocketHideout_B4F_EventScript_Jessie
 
+@ Cue first (owner, 8 December, after testing): "!" with its sound over the
+@ player, who turns round; then JESSIE walks in. Her lines use the female text
+@ colour, which a step trigger doesn't get on its own (no object was talked to).
 RocketHideout_B4F_EventScript_Jessie::
+	playse SE_PIN
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
 	clearflag FLAG_TEMP_1
 	addobject LOCALID_JESSIE
 	call_if_eq VAR_0x8008, 0, RocketHideout_B4F_EventScript_JessieApproachLeft
 	call_if_eq VAR_0x8008, 1, RocketHideout_B4F_EventScript_JessieApproachRight
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
-	waitmovement 0
-	playse SE_PIN
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
-	waitmovement 0
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_Delay48
-	waitmovement 0
+	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox RocketHideout_B4F_Text_JessieYouAgain
 	playbgm MUS_ENCOUNTER_ROCKET, 0
 	msgbox RocketHideout_B4F_Text_JessieIntro
 	trainerbattle_no_intro TRAINER_ROCKET_JESSIE_HIDEOUT, RocketHideout_B4F_Text_JessieDefeat
+	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox RocketHideout_B4F_Text_JessiePostBattle
 	closemessage
 	call RocketHideout_B4F_EventScript_RemoveBarrier

@@ -30,15 +30,14 @@ RocketHideout_B1F_Text_Grunt3PostBattle::
     .string "Ever…$"
 
 RocketHideout_B1F_Text_Grunt4Intro::
-    .string "Who farted?\n"
-    .string "Was it you?$"
+    .string "TEAM ROCKET's rockin'!!?$"
 
 RocketHideout_B1F_Text_Grunt4Defeat::
-    .string "Whoever smelled it, dealt it!$"
+    .string "Double trouble!$"
 
 RocketHideout_B1F_Text_Grunt4PostBattle::
-    .string "Ah, but you see…\n"
-    .string "'twas I who farted!$"
+    .string "Walking trouble! Talking trouble!\n"
+    .string "Double trouble!$"
 
 RocketHideout_B1F_Text_Grunt5Intro::
     .string "Are you lost, you little mouse?$"
