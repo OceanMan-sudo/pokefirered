@@ -189,6 +189,19 @@ script CeladonCity_EventScript_Exeggcute {
     release
     end
 }
+// KOFFING (8 December 2026): starts at (11, 22) and walks the same square as the LITTLE GIRL
+// (11–15, 18–22) one side behind her, so it chases her round the fountain. Sprite shares
+// EXEGGCUTE's palette (one special NPC palette per map).
+script CeladonCity_EventScript_Koffing {
+    lock
+    faceplayer
+    playmoncry(SPECIES_KOFFING, CRY_MODE_NORMAL)
+    msgbox(format("KOFFING: Koffing!\pIt's chasing the little girl around the fountain!"))
+    waitmoncry
+    release
+    end
+}
+
 // BEAUTY at (45, 12) (8 December 2026): explains what's new in Celadon from a menu.
 // Add CELADON PARK as another choice once the park exists.
 script CeladonCity_EventScript_ChangesBeauty {
@@ -268,7 +281,7 @@ script CeladonCity_EventScript_Actor {
         "Why, I can smile, and murder whiles I smile,\p"
         "I can add colours to the chameleon,\p"
         "Change shapes with Proteus for advantages,\p"
-        "And set the murderous Machiavel to school.\p"
+        "And set the murderous MACHIAVEL to school.\p"
         "Can I do this, and cannot get a crown?\p"
         "Tut, were it farther off, I'll pluck it down.\p"
         "…"))

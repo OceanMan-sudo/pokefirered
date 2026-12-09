@@ -49,6 +49,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jumpluff;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OfficerJenny;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_James;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jessie;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Koffing;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Octillery;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Flareon;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CardShopOwner;
@@ -345,4 +346,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_EXEGGCUTE]               = &gObjectEventGraphicsInfo_Exeggcute,
     [OBJ_EVENT_GFX_JAMES]                   = &gObjectEventGraphicsInfo_James,
     [OBJ_EVENT_GFX_JESSIE]                  = &gObjectEventGraphicsInfo_Jessie,
+    [OBJ_EVENT_GFX_KOFFING]                 = &gObjectEventGraphicsInfo_Koffing,
 };

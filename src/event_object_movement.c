@@ -8128,8 +8128,9 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
     u32 reflectionFlags[2] = { GROUND_EFFECT_FLAG_REFLECTION, GROUND_EFFECT_FLAG_ICE_REFLECTION };
     u8 type;
 
-    // Sprites with no reflection: EXEGGCUTE's showed glitched in the Celadon City pond (6 December)
-    if (objEvent->graphicsId == OBJ_EVENT_GFX_EXEGGCUTE)
+    // Sprites with no reflection: EXEGGCUTE's showed glitched in the Celadon City pond (6 December);
+    // KOFFING shares its palette and floats near the Celadon fountain (8 December)
+    if (objEvent->graphicsId == OBJ_EVENT_GFX_EXEGGCUTE || objEvent->graphicsId == OBJ_EVENT_GFX_KOFFING)
     {
         objEvent->hasReflection = 0;
         return;

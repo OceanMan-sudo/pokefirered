@@ -99,6 +99,7 @@ const u16 gObjectEventPic_Tauros[] = INCBIN_U16("graphics/object_events/pics/pok
 const u16 gObjectEventPic_Exeggcute[] = INCBIN_U16("graphics/object_events/pics/pokemon/exeggcute.4bpp");
 const u16 gObjectEventPic_James[] = INCBIN_U16("graphics/object_events/pics/people/james.4bpp");
 const u16 gObjectEventPic_Jessie[] = INCBIN_U16("graphics/object_events/pics/people/jessie.4bpp");
+const u16 gObjectEventPic_Koffing[] = INCBIN_U16("graphics/object_events/pics/pokemon/koffing.4bpp");
 const u16 gObjectEventPic_Psyduck[] = INCBIN_U16("graphics/object_events/pics/pokemon/psyduck.4bpp");
 const u16 gObjectEventPic_SuperNerd[] = INCBIN_U16("graphics/object_events/pics/people/super_nerd.4bpp");
 const u16 gObjectEventPic_Channeler[] = INCBIN_U16("graphics/object_events/pics/people/channeler.4bpp");

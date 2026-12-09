@@ -342,132 +342,148 @@ CeladonCity_EventScript_Exeggcute::
 	end
 
 
-CeladonCity_EventScript_ChangesBeauty::
-# 195 "data/maps/CeladonCity/scripts.pory"
-	lock
+CeladonCity_EventScript_Koffing::
 # 196 "data/maps/CeladonCity/scripts.pory"
-	faceplayer
+	lock
 # 197 "data/maps/CeladonCity/scripts.pory"
-	msgbox CeladonCity_EventScript_ChangesBeauty_Text_0, MSGBOX_YESNO
+	faceplayer
 # 198 "data/maps/CeladonCity/scripts.pory"
+	playmoncry SPECIES_KOFFING, CRY_MODE_NORMAL
+# 199 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_EventScript_Koffing_Text_0
+# 200 "data/maps/CeladonCity/scripts.pory"
+	waitmoncry
+# 201 "data/maps/CeladonCity/scripts.pory"
+	release
+	end
+
+
+CeladonCity_EventScript_ChangesBeauty::
+# 208 "data/maps/CeladonCity/scripts.pory"
+	lock
+# 209 "data/maps/CeladonCity/scripts.pory"
+	faceplayer
+# 210 "data/maps/CeladonCity/scripts.pory"
+	msgbox CeladonCity_EventScript_ChangesBeauty_Text_0, MSGBOX_YESNO
+# 211 "data/maps/CeladonCity/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq CeladonCity_EventScript_ChangesBeauty_2
 CeladonCity_EventScript_ChangesBeauty_1:
-# 201 "data/maps/CeladonCity/scripts.pory"
+# 214 "data/maps/CeladonCity/scripts.pory"
 	message CeladonCity_EventScript_ChangesBeauty_Text_1
-# 202 "data/maps/CeladonCity/scripts.pory"
+# 215 "data/maps/CeladonCity/scripts.pory"
 	waitmessage
-# 203 "data/maps/CeladonCity/scripts.pory"
+# 216 "data/maps/CeladonCity/scripts.pory"
 	goto CeladonCity_EventScript_ChangesBeautyMenu
 	end
 
 CeladonCity_EventScript_ChangesBeauty_2:
-# 199 "data/maps/CeladonCity/scripts.pory"
+# 212 "data/maps/CeladonCity/scripts.pory"
 	goto CeladonCity_EventScript_ChangesBeautyBye
 	goto CeladonCity_EventScript_ChangesBeauty_1
 
 
 CeladonCity_EventScript_ChangesBeautyMenu::
-# 208 "data/maps/CeladonCity/scripts.pory"
+# 221 "data/maps/CeladonCity/scripts.pory"
 	dynmultichoice 13, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, CeladonCity_Text_ChangesMenuNutrition, CeladonCity_Text_ChangesMenuBerryHouse, CeladonCity_Text_ChangesMenuGameCorner, CeladonCity_Text_ChangesMenuDeptStore, CeladonCity_Text_ChangesMenuExit
-# 209 "data/maps/CeladonCity/scripts.pory"
+# 222 "data/maps/CeladonCity/scripts.pory"
 	switch VAR_RESULT
-# 210 "data/maps/CeladonCity/scripts.pory"
+# 223 "data/maps/CeladonCity/scripts.pory"
 	case 0, CeladonCity_EventScript_ChangesBeautyMenu_3
-# 212 "data/maps/CeladonCity/scripts.pory"
+# 225 "data/maps/CeladonCity/scripts.pory"
 	case 1, CeladonCity_EventScript_ChangesBeautyMenu_4
-# 214 "data/maps/CeladonCity/scripts.pory"
+# 227 "data/maps/CeladonCity/scripts.pory"
 	case 2, CeladonCity_EventScript_ChangesBeautyMenu_5
-# 216 "data/maps/CeladonCity/scripts.pory"
+# 229 "data/maps/CeladonCity/scripts.pory"
 	case 3, CeladonCity_EventScript_ChangesBeautyMenu_6
-# 219 "data/maps/CeladonCity/scripts.pory"
+# 232 "data/maps/CeladonCity/scripts.pory"
 	goto CeladonCity_EventScript_ChangesBeautyBye
 CeladonCity_EventScript_ChangesBeautyMenu_1:
-# 221 "data/maps/CeladonCity/scripts.pory"
+# 234 "data/maps/CeladonCity/scripts.pory"
 	message CeladonCity_EventScript_ChangesBeautyMenu_Text_4
-# 222 "data/maps/CeladonCity/scripts.pory"
+# 235 "data/maps/CeladonCity/scripts.pory"
 	waitmessage
-# 223 "data/maps/CeladonCity/scripts.pory"
+# 236 "data/maps/CeladonCity/scripts.pory"
 	goto CeladonCity_EventScript_ChangesBeautyMenu
 	end
 
 CeladonCity_EventScript_ChangesBeautyMenu_3:
-# 211 "data/maps/CeladonCity/scripts.pory"
+# 224 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_ChangesBeautyMenu_Text_0
 	goto CeladonCity_EventScript_ChangesBeautyMenu_1
 
 CeladonCity_EventScript_ChangesBeautyMenu_4:
-# 213 "data/maps/CeladonCity/scripts.pory"
+# 226 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_ChangesBeautyMenu_Text_1
 	goto CeladonCity_EventScript_ChangesBeautyMenu_1
 
 CeladonCity_EventScript_ChangesBeautyMenu_5:
-# 215 "data/maps/CeladonCity/scripts.pory"
+# 228 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_ChangesBeautyMenu_Text_2
 	goto CeladonCity_EventScript_ChangesBeautyMenu_1
 
 CeladonCity_EventScript_ChangesBeautyMenu_6:
-# 217 "data/maps/CeladonCity/scripts.pory"
+# 230 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_ChangesBeautyMenu_Text_3
 	goto CeladonCity_EventScript_ChangesBeautyMenu_1
 
 
 CeladonCity_EventScript_ChangesBeautyBye::
-# 228 "data/maps/CeladonCity/scripts.pory"
+# 241 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_ChangesBeautyBye_Text_0
-# 229 "data/maps/CeladonCity/scripts.pory"
+# 242 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 
 CeladonCity_EventScript_Actor::
-# 242 "data/maps/CeladonCity/scripts.pory"
+# 255 "data/maps/CeladonCity/scripts.pory"
 	lock
-# 243 "data/maps/CeladonCity/scripts.pory"
+# 256 "data/maps/CeladonCity/scripts.pory"
 	faceplayer
-# 244 "data/maps/CeladonCity/scripts.pory"
+# 257 "data/maps/CeladonCity/scripts.pory"
 	goto_if_set FLAG_GOT_ACTOR_KINGS_ROCK, CeladonCity_EventScript_Actor_2
-# 249 "data/maps/CeladonCity/scripts.pory"
+# 262 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_Actor_Text_1, MSGBOX_YESNO
-# 250 "data/maps/CeladonCity/scripts.pory"
+# 263 "data/maps/CeladonCity/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq CeladonCity_EventScript_Actor_5
-# 255 "data/maps/CeladonCity/scripts.pory"
+# 268 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_Actor_Text_3
-# 256 "data/maps/CeladonCity/scripts.pory"
+# 269 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_Actor_Text_4
-# 275 "data/maps/CeladonCity/scripts.pory"
+# 288 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_Actor_Text_5
-# 276 "data/maps/CeladonCity/scripts.pory"
+# 289 "data/maps/CeladonCity/scripts.pory"
 	giveitem ITEM_KINGS_ROCK
-# 277 "data/maps/CeladonCity/scripts.pory"
+# 290 "data/maps/CeladonCity/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq CeladonCity_EventScript_Actor_8
 CeladonCity_EventScript_Actor_7:
-# 280 "data/maps/CeladonCity/scripts.pory"
+# 293 "data/maps/CeladonCity/scripts.pory"
 	setflag FLAG_GOT_ACTOR_KINGS_ROCK
-# 281 "data/maps/CeladonCity/scripts.pory"
+# 294 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_Actor_Text_6
-# 282 "data/maps/CeladonCity/scripts.pory"
+# 295 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 CeladonCity_EventScript_Actor_2:
-# 245 "data/maps/CeladonCity/scripts.pory"
+# 258 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_Actor_Text_0
-# 246 "data/maps/CeladonCity/scripts.pory"
+# 259 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 CeladonCity_EventScript_Actor_5:
-# 251 "data/maps/CeladonCity/scripts.pory"
+# 264 "data/maps/CeladonCity/scripts.pory"
 	msgbox CeladonCity_EventScript_Actor_Text_2
-# 252 "data/maps/CeladonCity/scripts.pory"
+# 265 "data/maps/CeladonCity/scripts.pory"
 	release
 	end
 
 CeladonCity_EventScript_Actor_8:
-# 278 "data/maps/CeladonCity/scripts.pory"
+# 291 "data/maps/CeladonCity/scripts.pory"
 	goto EventScript_BagIsFull
 	goto CeladonCity_EventScript_Actor_7
 
@@ -561,58 +577,64 @@ CeladonCity_EventScript_Exeggcute_Text_0:
 	.string "EXEGGCUTE: Ex-egg-cute!\p"
 	.string "This EXEGGCUTE has a dastardly look.$"
 
+CeladonCity_EventScript_Koffing_Text_0:
+# 199 "data/maps/CeladonCity/scripts.pory"
+	.string "KOFFING: Koffing!\p"
+	.string "It's chasing the little girl around\n"
+	.string "the fountain!$"
+
 CeladonCity_EventScript_ChangesBeauty_Text_0:
-# 197 "data/maps/CeladonCity/scripts.pory"
+# 210 "data/maps/CeladonCity/scripts.pory"
 	.string "CELADON CITY has grown quite a bit.\n"
 	.string "Want to learn more about the\l"
 	.string "changes?$"
 
 CeladonCity_EventScript_ChangesBeauty_Text_1:
-# 201 "data/maps/CeladonCity/scripts.pory"
+# 214 "data/maps/CeladonCity/scripts.pory"
 	.string "What would you like to hear about?$"
 
 CeladonCity_EventScript_ChangesBeautyMenu_Text_0:
-# 211 "data/maps/CeladonCity/scripts.pory"
+# 224 "data/maps/CeladonCity/scripts.pory"
 	.string "CELADON NUTRITION sells berries and\n"
 	.string "vitamins that shape how your\l"
 	.string "POKéMON grow. They even stock rare\l"
 	.string "berries!$"
 
 CeladonCity_EventScript_ChangesBeautyMenu_Text_1:
-# 213 "data/maps/CeladonCity/scripts.pory"
+# 226 "data/maps/CeladonCity/scripts.pory"
 	.string "The BERRY HOUSE sells berries that\n"
 	.string "kick in when a POKéMON's HP gets\l"
 	.string "low. Perfect for a tough battle!$"
 
 CeladonCity_EventScript_ChangesBeautyMenu_Text_2:
-# 215 "data/maps/CeladonCity/scripts.pory"
+# 228 "data/maps/CeladonCity/scripts.pory"
 	.string "The GAME CORNER has four brand-new\n"
 	.string "games! Win enough COINS and you\l"
 	.string "can trade them for rare POKéMON\l"
 	.string "and items.$"
 
 CeladonCity_EventScript_ChangesBeautyMenu_Text_3:
-# 217 "data/maps/CeladonCity/scripts.pory"
+# 230 "data/maps/CeladonCity/scripts.pory"
 	.string "Every floor of the DEPT. STORE has\n"
 	.string "changed. There's even a RETRO\l"
 	.string "GAMES floor on 3F now!$"
 
 CeladonCity_EventScript_ChangesBeautyMenu_Text_4:
-# 221 "data/maps/CeladonCity/scripts.pory"
+# 234 "data/maps/CeladonCity/scripts.pory"
 	.string "Anything else you'd like to hear\n"
 	.string "about?$"
 
 CeladonCity_EventScript_ChangesBeautyBye_Text_0:
-# 228 "data/maps/CeladonCity/scripts.pory"
+# 241 "data/maps/CeladonCity/scripts.pory"
 	.string "Enjoy your stay in CELADON!$"
 
 CeladonCity_EventScript_Actor_Text_0:
-# 245 "data/maps/CeladonCity/scripts.pory"
+# 258 "data/maps/CeladonCity/scripts.pory"
 	.string "Today, CELADON CITY! Tomorrow,\n"
 	.string "POKéSTAR STUDIOS! The stage awaits!$"
 
 CeladonCity_EventScript_Actor_Text_1:
-# 249 "data/maps/CeladonCity/scripts.pory"
+# 262 "data/maps/CeladonCity/scripts.pory"
 	.string "Oh, I'm so nervous… I'm auditioning\n"
 	.string "for a play, but I'm worried I'll\l"
 	.string "flub my lines!\p"
@@ -620,18 +642,18 @@ CeladonCity_EventScript_Actor_Text_1:
 	.string "rehearse my soliloquy?$"
 
 CeladonCity_EventScript_Actor_Text_2:
-# 251 "data/maps/CeladonCity/scripts.pory"
+# 264 "data/maps/CeladonCity/scripts.pory"
 	.string "Ah, well, just let me know if you\n"
 	.string "change your mind!$"
 
 CeladonCity_EventScript_Actor_Text_3:
-# 255 "data/maps/CeladonCity/scripts.pory"
+# 268 "data/maps/CeladonCity/scripts.pory"
 	.string "You will? Thanks! Okay, hrhmm, here\n"
 	.string "we go!\p"
 	.string "…$"
 
 CeladonCity_EventScript_Actor_Text_4:
-# 257 "data/maps/CeladonCity/scripts.pory"
+# 270 "data/maps/CeladonCity/scripts.pory"
 	.string "I'll make my heaven to dream upon\n"
 	.string "the crown,\p"
 	.string "And yet I know not how to get the\n"
@@ -660,7 +682,7 @@ CeladonCity_EventScript_Actor_Text_4:
 	.string "chameleon,\p"
 	.string "Change shapes with Proteus for\n"
 	.string "advantages,\p"
-	.string "And set the murderous Machiavel to\n"
+	.string "And set the murderous MACHIAVEL to\n"
 	.string "school.\p"
 	.string "Can I do this, and cannot get a\n"
 	.string "crown?\p"
@@ -669,7 +691,7 @@ CeladonCity_EventScript_Actor_Text_4:
 	.string "…$"
 
 CeladonCity_EventScript_Actor_Text_5:
-# 275 "data/maps/CeladonCity/scripts.pory"
+# 288 "data/maps/CeladonCity/scripts.pory"
 	.string "Phew! Well, what did you think? Was\n"
 	.string "my performance moving? Stirring?\p"
 	.string "…Are you SNORING?!\p"
@@ -680,27 +702,27 @@ CeladonCity_EventScript_Actor_Text_5:
 	.string "as a token of my appreciation!$"
 
 CeladonCity_EventScript_Actor_Text_6:
-# 281 "data/maps/CeladonCity/scripts.pory"
+# 294 "data/maps/CeladonCity/scripts.pory"
 	.string "Who needs a crown when you've got a\n"
 	.string "promising acting career? Next stop,\l"
 	.string "POKéSTAR STUDIOS!$"
 
 CeladonCity_Text_ChangesMenuNutrition::
-# 233 "data/maps/CeladonCity/scripts.pory"
+# 246 "data/maps/CeladonCity/scripts.pory"
 	.string "NUTRITION$"
 
 CeladonCity_Text_ChangesMenuBerryHouse::
-# 234 "data/maps/CeladonCity/scripts.pory"
+# 247 "data/maps/CeladonCity/scripts.pory"
 	.string "BERRY HOUSE$"
 
 CeladonCity_Text_ChangesMenuGameCorner::
-# 235 "data/maps/CeladonCity/scripts.pory"
+# 248 "data/maps/CeladonCity/scripts.pory"
 	.string "GAME CORNER$"
 
 CeladonCity_Text_ChangesMenuDeptStore::
-# 236 "data/maps/CeladonCity/scripts.pory"
+# 249 "data/maps/CeladonCity/scripts.pory"
 	.string "DEPT. STORE$"
 
 CeladonCity_Text_ChangesMenuExit::
-# 237 "data/maps/CeladonCity/scripts.pory"
+# 250 "data/maps/CeladonCity/scripts.pory"
 	.string "EXIT$"
