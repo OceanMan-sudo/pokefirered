@@ -1,4 +1,4 @@
-# Celadon prize-rescue NPC (owner, 8 December 2026) — built 8 December, not yet tested
+# Celadon prize-rescue NPC (owner, 8 December 2026) — built and tested 8 December
 
 A kind woman who is sad that the Game Corner gives POKéMON away as prizes. She won enough COINS to rescue one but has no luck for the rest, and asks the player to rescue them all. When all five prize POKéMON are bought (`CeladonCity_GameCorner_PrizeRoom_EventScript_CheckAllPrizeMonsBought`, `FLAG_BOUGHT_PRIZE_*`) she gives a level 5 Johto starter of the same type as the player's starter (`VAR_STARTER_MON`: 0 BULBASAUR → CHIKORITA, 1 SQUIRTLE → TOTODILE, 2 CHARMANDER → CYNDAQUIL). Calm and concerned, not hysterical. The Johto starters can't be obtained anywhere else yet (DESIGN.md, "Not obtainable").
 
