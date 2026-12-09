@@ -3311,3 +3311,23 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_James = {
     .images = sPicTable_James,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// JESSIE (Rocket Hideout B4F, at the gate in place of the two grunts): own palette, special NPC slot like JAMES
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jessie = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_JESSIE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Jessie,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

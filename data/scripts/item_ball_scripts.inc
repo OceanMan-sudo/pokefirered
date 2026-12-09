@@ -104,12 +104,12 @@ RocketHideout_B1F_EventScript_ItemEscapeRope::
 	finditem ITEM_ESCAPE_ROPE
 	end
 
-RocketHideout_B1F_EventScript_ItemHyperPotion::
-	finditem ITEM_HYPER_POTION
+RocketHideout_B1F_EventScript_ItemPoisonBarb::
+	finditem ITEM_POISON_BARB
 	end
 
-RocketHideout_B2F_EventScript_ItemXSpeed::
-	finditem ITEM_X_SPEED
+RocketHideout_B2F_EventScript_ItemWiseGlasses::
+	finditem ITEM_WISE_GLASSES
 	end
 
 RocketHideout_B2F_EventScript_ItemMoonStone::
@@ -120,8 +120,8 @@ RocketHideout_B2F_EventScript_ItemTM12::
 	finditem ITEM_TM12
 	end
 
-RocketHideout_B2F_EventScript_ItemSuperPotion::
-	finditem ITEM_SUPER_POTION
+RocketHideout_B2F_EventScript_ItemHyperPotion::
+	finditem ITEM_HYPER_POTION
 	end
 
 RocketHideout_B3F_EventScript_ItemRareCandy::

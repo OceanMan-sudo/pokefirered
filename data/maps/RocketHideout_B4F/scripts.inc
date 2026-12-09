@@ -1,22 +1,29 @@
 .equ LOCALID_GIOVANNI,    1
 .equ LOCALID_SILPH_SCOPE, 2
 .equ LOCALID_LIFT_KEY,    4
+.equ LOCALID_JESSIE,      8
 
-.equ NUM_DOOR_GRUNTS_DEFEATED, VAR_TEMP_1
+@ JESSIE at the gate (owner, 8 December 2026), in place of the two gate grunts.
+@ She is hidden by FLAG_TEMP_1 until she walks in; VAR_TEMP_2 is 1 once she is
+@ beaten, which switches off the two triggers in front of the gate.
+.equ JESSIE_SCENE_DONE, VAR_TEMP_2
 
 RocketHideout_B4F_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, RocketHideout_B4F_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, RocketHideout_B4F_OnTransition
 	.byte 0
 
 RocketHideout_B4F_OnLoad::
-	setvar NUM_DOOR_GRUNTS_DEFEATED, 0
-	call_if_defeated TRAINER_TEAM_ROCKET_GRUNT_16, RocketHideout_B4F_EventScript_CountGruntDefeated
-	call_if_defeated TRAINER_TEAM_ROCKET_GRUNT_17, RocketHideout_B4F_EventScript_CountGruntDefeated
-	call_if_ne NUM_DOOR_GRUNTS_DEFEATED, 2, RocketHideout_B4F_EventScript_SetBarrier
+	call_if_not_defeated TRAINER_ROCKET_JESSIE_HIDEOUT, RocketHideout_B4F_EventScript_SetBarrier
 	end
 
-RocketHideout_B4F_EventScript_CountGruntDefeated::
-	addvar NUM_DOOR_GRUNTS_DEFEATED, 1
+RocketHideout_B4F_OnTransition::
+	setflag FLAG_TEMP_1
+	call_if_defeated TRAINER_ROCKET_JESSIE_HIDEOUT, RocketHideout_B4F_EventScript_SetJessieSceneDone
+	end
+
+RocketHideout_B4F_EventScript_SetJessieSceneDone::
+	setvar JESSIE_SCENE_DONE, 1
 	return
 
 RocketHideout_B4F_EventScript_Giovanni::
@@ -72,33 +79,106 @@ RocketHideout_B4F_EventScript_LiftKey::
 	release
 	end
 
-RocketHideout_B4F_EventScript_Grunt2::
-	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_16, RocketHideout_B4F_Text_Grunt2Intro, RocketHideout_B4F_Text_Grunt2Defeat, RocketHideout_B4F_EventScript_DefeatedGrunt2
-	msgbox RocketHideout_B4F_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE
+RocketHideout_B4F_EventScript_JessieTriggerLeft::
+	lockall
+	setvar VAR_0x8008, 0
+	goto RocketHideout_B4F_EventScript_Jessie
+
+RocketHideout_B4F_EventScript_JessieTriggerRight::
+	lockall
+	setvar VAR_0x8008, 1
+	goto RocketHideout_B4F_EventScript_Jessie
+
+RocketHideout_B4F_EventScript_Jessie::
+	clearflag FLAG_TEMP_1
+	addobject LOCALID_JESSIE
+	call_if_eq VAR_0x8008, 0, RocketHideout_B4F_EventScript_JessieApproachLeft
+	call_if_eq VAR_0x8008, 1, RocketHideout_B4F_EventScript_JessieApproachRight
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	playse SE_PIN
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_Delay48
+	waitmovement 0
+	msgbox RocketHideout_B4F_Text_JessieYouAgain
+	playbgm MUS_ENCOUNTER_ROCKET, 0
+	msgbox RocketHideout_B4F_Text_JessieIntro
+	trainerbattle_no_intro TRAINER_ROCKET_JESSIE_HIDEOUT, RocketHideout_B4F_Text_JessieDefeat
+	msgbox RocketHideout_B4F_Text_JessiePostBattle
+	closemessage
+	call RocketHideout_B4F_EventScript_RemoveBarrier
+	call RocketHideout_B4F_EventScript_DrawMapForBarrierRemoval
+	call_if_eq VAR_0x8008, 0, RocketHideout_B4F_EventScript_JessieExitLeft
+	call_if_eq VAR_0x8008, 1, RocketHideout_B4F_EventScript_JessieExitRight
+	removeobject LOCALID_JESSIE
+	setvar JESSIE_SCENE_DONE, 1
+	releaseall
 	end
 
-RocketHideout_B4F_EventScript_DefeatedGrunt2::
-	setvar NUM_DOOR_GRUNTS_DEFEATED, 0
-	call_if_defeated TRAINER_TEAM_ROCKET_GRUNT_16, RocketHideout_B4F_EventScript_CountGruntDefeated
-	call_if_defeated TRAINER_TEAM_ROCKET_GRUNT_17, RocketHideout_B4F_EventScript_CountGruntDefeated
-	call_if_eq NUM_DOOR_GRUNTS_DEFEATED, 2, RocketHideout_B4F_EventScript_RemoveBarrier
-	call_if_eq NUM_DOOR_GRUNTS_DEFEATED, 2, RocketHideout_B4F_EventScript_DrawMapForBarrierRemoval
-	release
-	end
+RocketHideout_B4F_EventScript_JessieApproachLeft::
+	applymovement LOCALID_JESSIE, RocketHideout_B4F_Movement_JessieApproachLeft
+	waitmovement 0
+	return
 
-RocketHideout_B4F_EventScript_Grunt3::
-	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_17, RocketHideout_B4F_Text_Grunt3Intro, RocketHideout_B4F_Text_Grunt3Defeat, RocketHideout_B4F_EventScript_DefeatedGrunt3
-	msgbox RocketHideout_B4F_Text_Grunt3PostBattle, MSGBOX_AUTOCLOSE
-	end
+RocketHideout_B4F_EventScript_JessieApproachRight::
+	applymovement LOCALID_JESSIE, RocketHideout_B4F_Movement_JessieApproachRight
+	waitmovement 0
+	return
 
-RocketHideout_B4F_EventScript_DefeatedGrunt3::
-	setvar NUM_DOOR_GRUNTS_DEFEATED, 0
-	call_if_defeated TRAINER_TEAM_ROCKET_GRUNT_16, RocketHideout_B4F_EventScript_CountGruntDefeated
-	call_if_defeated TRAINER_TEAM_ROCKET_GRUNT_17, RocketHideout_B4F_EventScript_CountGruntDefeated
-	call_if_eq NUM_DOOR_GRUNTS_DEFEATED, 2, RocketHideout_B4F_EventScript_RemoveBarrier
-	call_if_eq NUM_DOOR_GRUNTS_DEFEATED, 2, RocketHideout_B4F_EventScript_DrawMapForBarrierRemoval
-	release
-	end
+RocketHideout_B4F_EventScript_JessieExitLeft::
+	applymovement LOCALID_JESSIE, RocketHideout_B4F_Movement_JessieExitLeft
+	waitmovement 0
+	return
+
+RocketHideout_B4F_EventScript_JessieExitRight::
+	applymovement LOCALID_JESSIE, RocketHideout_B4F_Movement_JessieExitRight
+	waitmovement 0
+	return
+
+@ She starts at (17, 22), out of sight, and stops just behind the player:
+@ (17, 15) when the player is at (17, 14), (18, 15) when at (18, 14)
+RocketHideout_B4F_Movement_JessieApproachLeft::
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+RocketHideout_B4F_Movement_JessieApproachRight::
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_right
+	walk_up
+	step_end
+
+RocketHideout_B4F_Movement_JessieExitLeft::
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+RocketHideout_B4F_Movement_JessieExitRight::
+	walk_down
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
 
 RocketHideout_B4F_EventScript_DrawMapForBarrierRemoval::
 	playse SE_UNLOCK

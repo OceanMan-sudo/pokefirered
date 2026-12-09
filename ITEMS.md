@@ -15,7 +15,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | FOCUS SASH | **nowhere yet** |
 | EXPERT BELT | **nowhere yet** |
 | MUSCLE BAND | Celadon City Department Store 5F (shop) |
-| WISE GLASSES | Celadon City Department Store 5F (shop) |
+| WISE GLASSES | Celadon City Department Store 5F (shop); Rocket Hideout B2F (item ball) |
 | WIDE LENS | Route 5 Local Card Shop (given or found (script)) |
 | ROCKY HELMET | **nowhere yet** |
 | ASSAULT VEST | **nowhere yet** |
@@ -52,7 +52,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | MAGNET | Celadon City Game Corner Prize Room (Game Corner prize) |
 | MYSTIC WATER | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | SHARP BEAK | Celadon City Game Corner Prize Room (Game Corner prize) |
-| POISON BARB | Celadon City Game Corner Prize Room (Game Corner prize) |
+| POISON BARB | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B1F (item ball) |
 | NEVERMELTICE | Celadon City Game Corner Prize Room (Game Corner prize); Four Island Icefall Cave B1F (item ball) |
 | SPELL TAG | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TWISTEDSPOON | Celadon City Game Corner Prize Room (Game Corner prize); Celadon City Restaurant (given or found (script)) |

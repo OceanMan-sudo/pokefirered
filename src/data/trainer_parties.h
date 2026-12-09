@@ -4182,21 +4182,29 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ScientistIvan[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_BossGiovanni[] = {
+// Rocket Hideout (owner, 8 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_BossGiovanni[] = {
     {
         .iv = 250,
         .lvl = 30,
         .species = SPECIES_PERSIAN,
+        .secondAbility = TRUE, // Technician
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_SLASH, MOVE_FAINT_ATTACK, MOVE_SCREECH, MOVE_FAKE_OUT},
     },
     {
         .iv = 250,
-        .lvl = 28,
+        .lvl = 29,
         .species = SPECIES_RHYHORN,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_BULLDOZE, MOVE_ROCK_BLAST, MOVE_SCARY_FACE, MOVE_FIRE_BLAST},
     },
     {
         .iv = 250,
         .lvl = 30,
         .species = SPECIES_KANGASKHAN,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_FAKE_OUT, MOVE_MEGA_PUNCH, MOVE_ICE_PUNCH, MOVE_FIRE_PUNCH},
     },
 };
 
@@ -4346,135 +4354,99 @@ static const struct TrainerMonNoItemDefaultMoves sParty_RocketJamesGameCorner[] 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt8[] = {
     {
         .iv = 0,
-        .lvl = 21,
+        .lvl = 26,
         .species = SPECIES_DROWZEE,
     },
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_MACHOP,
+        .lvl = 26,
+        .species = SPECIES_MACHOKE,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt9[] = {
+// Rocket Hideout B1F: RATTATA knows only DIG; RATICATE have their level 26 level-up moves (owner, 8 December)
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt9[] = {
     {
         .iv = 0,
         .lvl = 21,
-        .species = SPECIES_RATICATE,
+        .species = SPECIES_RATTATA,
+        .moves = {MOVE_DIG, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
         .iv = 0,
-        .lvl = 21,
+        .lvl = 26,
         .species = SPECIES_RATICATE,
+        .moves = {MOVE_HYPER_FANG, MOVE_FOCUS_ENERGY, MOVE_SCARY_FACE, MOVE_PURSUIT},
+    },
+    {
+        .iv = 0,
+        .lvl = 26,
+        .species = SPECIES_RATICATE,
+        .moves = {MOVE_HYPER_FANG, MOVE_FOCUS_ENERGY, MOVE_SCARY_FACE, MOVE_PURSUIT},
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt10[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt10[] = {
     {
         .iv = 0,
-        .lvl = 20,
-        .species = SPECIES_GRIMER,
-        .moves = {MOVE_MINIMIZE, MOVE_SLUDGE, MOVE_DISABLE, MOVE_HARDEN},
+        .lvl = 26,
+        .species = SPECIES_KOFFING,
     },
     {
         .iv = 0,
-        .lvl = 20,
-        .species = SPECIES_KOFFING,
-        .moves = {MOVE_SMOG, MOVE_TACKLE, MOVE_POISON_GAS, MOVE_NONE},
-    },
-    {
-        .iv = 0,
-        .lvl = 20,
-        .species = SPECIES_KOFFING,
-        .moves = {MOVE_SMOG, MOVE_TACKLE, MOVE_POISON_GAS, MOVE_NONE},
+        .lvl = 26,
+        .species = SPECIES_ARIADOS,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt11[] = {
     {
         .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_RATTATA,
+        .lvl = 27,
+        .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_RATICATE,
-    },
-    {
-        .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_RATICATE,
-    },
-    {
-        .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_RATTATA,
+        .lvl = 27,
+        .species = SPECIES_GLOOM,
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt12[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt12[] = {
     {
         .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_GRIMER,
-        .moves = {MOVE_MINIMIZE, MOVE_SLUDGE, MOVE_DISABLE, MOVE_HARDEN},
-    },
-    {
-        .iv = 0,
-        .lvl = 22,
-        .species = SPECIES_KOFFING,
-        .moves = {MOVE_SLUDGE, MOVE_SMOG, MOVE_TACKLE, MOVE_POISON_GAS},
+        .lvl = 27,
+        .species = SPECIES_PRIMEAPE,
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt13[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt13[] = {
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_ZUBAT,
-        .moves = {MOVE_BITE, MOVE_ASTONISH, MOVE_SUPERSONIC, MOVE_LEECH_LIFE},
+        .lvl = 26,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_KOFFING,
-        .moves = {MOVE_SMOG, MOVE_TACKLE, MOVE_POISON_GAS, MOVE_NONE},
-    },
-    {
-        .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_GRIMER,
-        .moves = {MOVE_SLUDGE, MOVE_DISABLE, MOVE_HARDEN, MOVE_POUND},
-    },
-    {
-        .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_ZUBAT,
-        .moves = {MOVE_BITE, MOVE_ASTONISH, MOVE_SUPERSONIC, MOVE_LEECH_LIFE},
-    },
-    {
-        .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_RATICATE,
-        .moves = {MOVE_HYPER_FANG, MOVE_QUICK_ATTACK, MOVE_TAIL_WHIP, MOVE_TACKLE},
+        .lvl = 26,
+        .species = SPECIES_PINSIR,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt14[] = {
     {
         .iv = 0,
-        .lvl = 20,
+        .lvl = 26,
         .species = SPECIES_RATTATA,
     },
     {
         .iv = 0,
-        .lvl = 20,
+        .lvl = 26,
         .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 20,
+        .lvl = 26,
         .species = SPECIES_DROWZEE,
     },
 };
@@ -4482,62 +4454,48 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt14[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt15[] = {
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_MACHOP,
-    },
-    {
-        .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_MACHOP,
+        .lvl = 27,
+        .species = SPECIES_HITMONTOP,
     },
 };
 
+// Unused since 8 December 2026 (Rocket Hideout B4F gate grunt removed); number free to reuse
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt16[] = {
     {
         .iv = 0,
         .lvl = 23,
         .species = SPECIES_SANDSHREW,
     },
-    {
-        .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_EKANS,
-    },
-    {
-        .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_SANDSLASH,
-    },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt17[] = {
+// JESSIE, Rocket Hideout B4F gate (owner, 8 December 2026); was ROCKET GRUNT 17
+static const struct TrainerMonItemCustomMoves sParty_RocketJessieHideout[] = {
     {
         .iv = 0,
-        .lvl = 23,
+        .lvl = 28,
+        .species = SPECIES_LICKITUNG,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_YAWN, MOVE_SHOCK_WAVE, MOVE_STOMP, MOVE_WATER_PULSE},
+    },
+    {
+        .iv = 0,
+        .lvl = 29,
         .species = SPECIES_EKANS,
-    },
-    {
-        .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_SANDSHREW,
-    },
-    {
-        .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_ARBOK,
+        .heldItem = ITEM_FOCUS_SASH,
+        .moves = {MOVE_POISON_FANG, MOVE_CRUNCH, MOVE_DIG, MOVE_DOUBLE_TEAM},
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt18[] = {
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_KOFFING,
+        .lvl = 27,
+        .species = SPECIES_ZUBAT,
     },
     {
         .iv = 0,
-        .lvl = 21,
-        .species = SPECIES_ZUBAT,
+        .lvl = 27,
+        .species = SPECIES_SANDSLASH,
     },
 };
 

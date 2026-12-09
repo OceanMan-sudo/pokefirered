@@ -21,28 +21,6 @@ RocketHideout_B4F_Text_GiovanniPostBattle::
     .string "I shall step aside this time!\p"
     .string "I hope we meet again…$"
 
-RocketHideout_B4F_Text_Grunt2Intro::
-    .string "I know you!\n"
-    .string "You ruined our plans at MT. MOON!$"
-
-RocketHideout_B4F_Text_Grunt2Defeat::
-    .string "Burned again!$"
-
-RocketHideout_B4F_Text_Grunt2PostBattle::
-    .string "Do you have something against TEAM\n"
-    .string "ROCKET?$"
-
-RocketHideout_B4F_Text_Grunt3Intro::
-    .string "How can you not see the beauty of\n"
-    .string "our evil?$"
-
-RocketHideout_B4F_Text_Grunt3Defeat::
-    .string "Ayaya!$"
-
-RocketHideout_B4F_Text_Grunt3PostBattle::
-    .string "BOSS!\n"
-    .string "I'm sorry I failed you!$"
-
 RocketHideout_B4F_Text_Grunt1Intro::
     .string "The elevator doesn't work?\n"
     .string "Who has the LIFT KEY?$"
@@ -54,3 +32,25 @@ RocketHideout_B4F_Text_Grunt1PostBattle::
     .string "Oh, no!\n"
     .string "I dropped the LIFT KEY!$"
 
+RocketHideout_B4F_Text_JessieYouAgain::
+    .string "You again?!\p"
+    .string "That good-for-nothing JAMES\n"
+    .string "couldn't even keep one little\l"
+    .string "twerp out of our hideout!\p"
+    .string "Well, your luck ends here.\p"
+    .string "Nobody gets to the BOSS without\n"
+    .string "getting through me!$"
+
+RocketHideout_B4F_Text_JessieIntro::
+    .string "Prepare for trouble!$"
+
+RocketHideout_B4F_Text_JessieDefeat::
+    .string "Oh!\n"
+    .string "How humiliating!$"
+
+RocketHideout_B4F_Text_JessiePostBattle::
+    .string "Of all the indignities, losing to\n"
+    .string "the same twerp twice!\p"
+    .string "Fine! Go see the BOSS!\p"
+    .string "Let's see how smug you are after\n"
+    .string "he's through with you!$"

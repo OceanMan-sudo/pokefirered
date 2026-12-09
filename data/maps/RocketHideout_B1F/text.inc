@@ -1,45 +1,44 @@
 RocketHideout_B1F_Text_Grunt1Intro::
-    .string "Who are you?\n"
-    .string "How did you get here?$"
+    .string "Who are you? Where are you?\n"
+    .string "Why are you?$"
 
 RocketHideout_B1F_Text_Grunt1Defeat::
-    .string "Oww!\n"
-    .string "Beaten!$"
+    .string "No one ever asks why…$"
 
 RocketHideout_B1F_Text_Grunt1PostBattle::
-    .string "Blast it… You're dissing TEAM\n"
-    .string "ROCKET, aren't you?$"
+    .string "Why indeed…$"
 
 RocketHideout_B1F_Text_Grunt2Intro::
-    .string "You broke into TEAM ROCKET's\n"
-    .string "operation? What nerve!$"
+    .string "RATTATA, please don't use DIG!$"
 
 RocketHideout_B1F_Text_Grunt2Defeat::
-    .string "Boom!$"
+    .string "Not again!$"
 
 RocketHideout_B1F_Text_Grunt2PostBattle::
-    .string "You're not going to get away with\n"
-    .string "this, brat!$"
+    .string "My RATTATA digs me out of here\n"
+    .string "any time I get near the BOSS!$"
 
 RocketHideout_B1F_Text_Grunt3Intro::
-    .string "Intruder alert!$"
+    .string "On no account allow an ARIADOS\n"
+    .string "to read poetry at you.$"
 
 RocketHideout_B1F_Text_Grunt3Defeat::
-    .string "I can't do it!$"
+    .string "ARIADOS, put down the poetry!$"
 
 RocketHideout_B1F_Text_Grunt3PostBattle::
-    .string "SILPH SCOPE? Humph!\n"
-    .string "I don't know where it is.$"
+    .string "Never let an ARIADOS read poetry.\n"
+    .string "Ever…$"
 
 RocketHideout_B1F_Text_Grunt4Intro::
-    .string "Why did you come here?$"
+    .string "Who farted?\n"
+    .string "Was it you?$"
 
 RocketHideout_B1F_Text_Grunt4Defeat::
-    .string "This won't do!$"
+    .string "Whoever smelled it, dealt it!$"
 
 RocketHideout_B1F_Text_Grunt4PostBattle::
-    .string "Okay, I'll talk…\n"
-    .string "Take the elevator to see my BOSS.$"
+    .string "Ah, but you see…\n"
+    .string "'twas I who farted!$"
 
 RocketHideout_B1F_Text_Grunt5Intro::
     .string "Are you lost, you little mouse?$"
@@ -50,4 +49,3 @@ RocketHideout_B1F_Text_Grunt5Defeat::
 RocketHideout_B1F_Text_Grunt5PostBattle::
     .string "Uh-oh, that ruckus somehow opened\n"
     .string "the door!$"
-

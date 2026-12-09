@@ -573,7 +573,7 @@ The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and 
 - **Route 3:** Bug Catchers Colton and Greg removed; James has Butterfree and Beedrill (level 10); Janice has one Vulpix 13; Sally Nidoran♂/♀ 11; Robin adds Igglybuff 10; Ben's Ekans is 12.
 - **Viridian Forest:** all five Bug Catchers have new teams (levels 7–10); Sammy, the last one before the exit, has a lone level 7 Pinsir. No trainer Pineco here knows Self-Destruct.
 - **Route 24 (Nugget Bridge):** five of the battles are now double battles.
-- **Rocket Hideout:** Giovanni leads with Persian.
+- **Rocket Hideout** (reworked 8 December, [notes](docs/owner_notes/2026-12-08_rocket_hideout.md)): grunts at levels 21–27 with joke lines; Jessie (Lickitung 28, Ekans 29) walks up behind you at the B4F gate and opens it when beaten, in place of the two gate grunts; Giovanni leads with a Technician Persian (Scope Lens), then Rhyhorn 29 and an Iron Fist Kangaskhan (Silk Scarf).
 
 ## Where to find Pokémon (changed and new areas)
 

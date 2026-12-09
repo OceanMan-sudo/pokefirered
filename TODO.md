@@ -273,7 +273,7 @@ For each area:
 
 **Battle items to phase out (owner, 1 December):** X ATTACK, X DEFEND, X SPEED, X SPECIAL, X ACCURACY, DIRE HIT and GUARD SPEC. are useless now (no Bag in trainer battles), so swap them out as each area comes up and flag any new ones found. Found so far:
 - Sold: Celadon Dept. Store 5F (all seven): **removed 6 December**; the clerk now explains
-- Item balls: S.S. Anne 2F room 4 (X ATTACK), Route 11 (X DEFEND), Pokémon Tower 6F (X ACCURACY), Rocket Hideout B2F (X SPEED), Silph Co. 6F (X SPECIAL), Victory Road 2F (GUARD SPEC.), Mt. Ember outside (DIRE HIT)
+- Item balls: S.S. Anne 2F room 4 (X ATTACK), Route 11 (X DEFEND), Pokémon Tower 6F (X ACCURACY), Silph Co. 6F (X SPECIAL), Victory Road 2F (GUARD SPEC.), Mt. Ember outside (DIRE HIT)
 - Mentioned in text: Celadon City (X ACCURACY, DIRE HIT, GUARD SPEC. tips), Lavender Mart, Fuchsia Mart, Cinnabar Mart customers
 - No trainer or hidden item uses them
 
@@ -311,7 +311,7 @@ For each area:
 | Route 8 | Trainer part done 6 December (9 trainers, Lv 25–26, five POLICEMEN, OFFICER JENNY's WILD CHARGE); farmhouse added 6 December (outside and room); the owner's other map changes are next; grass table redone 6 December, Lv 18–22 | ☐ | ☐ | ☐ |
 | Route 7 | Grass table redone 6 December (FireRed), Lv 18–24 | ☐ | ☐ | — |
 | Celadon City | Teams changed 1/9, Lv 20–34; wild tables changed 1/1, Lv 19–24; 3 new maps; Dept. Store done 6 December (Counter tutor now Body Slam, SMOKE BALL off 5F); city cleanup done 6 December (grass, signs, dialogue; the old Soft-Boiled tutor now teaches SEED BOMB); **remind (owner, 6 December): a new home for TM45 WILL-O-WISP (the MAGNET is now a Game Corner prize, 8 December)**; **remind (owner, 8 December): new homes for TM13 ICE BEAM, TM24 THUNDERBOLT, TM30 SHADOW BALL and TM35 FLAMETHROWER (no longer Game Corner prizes; TM23 IRON TAIL is still in Rock Tunnel 1F), and something new for the Silph Co. 5F TM01 ball (FOCUS PUNCH is now given at the Dept. Store 2F)**;  **the VS SEEKER's second rematch tier opens on reaching Celadon: update those teams then** (owner, 3 December); **remind (owner, 6 December): take MOOMOO MILK off the Vitamin House second seller** (Route 8's MOO MOO MEADOWS sells it now) | ☐ | ☐ | ☐ |
-| Rocket Hideout | Teams changed 1/12, Lv 17–30 | ☐ | — | ☐ |
+| Rocket Hideout | Reworked 8 December ([notes](docs/owner_notes/2026-12-08_rocket_hideout.md)): every grunt, JESSIE at the B4F gate, GIOVANNI; Lv 21–30 | ☐ | — | ☐ |
 
 #### Part 5: Koga, Sabrina and Blaine
 
@@ -416,6 +416,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 - House that gives Rare Candies
 
 ## Waiting to be tested
+- [ ] Rocket Hideout rework (8 December; [notes](docs/owner_notes/2026-12-08_rocket_hideout.md)). Build, then load a save from **before** the hideout (a save that already beat the B4F gate grunts counts JESSIE as beaten). Suggested team, about the level cap of 34 before ERIKA: IVYSAUR 32, PIKACHU 30, PIDGEOTTO 30, plus a level 28–30 Water or Ground type. **Items:** B1F (1, 22) POISON BARB, B2F (15, 3) WISE GLASSES, B2F (0, 14) HYPER POTION. **Grunts:** each team and its three lines as in the notes, every line fits its box; B1F GRUNT 2's RATTATA only uses DIG; B1F GRUNT 3 shows the female battle picture; B1F GRUNT 5 (PRIMEAPE) still opens the door. **JESSIE:** on B4F walk up to the gate square (17, 14), and on another try (18, 14): she walks in from the south and stops behind you, you turn with a "!", her lines, the Rocket music starts on "Prepare for trouble!", battle (LICKITUNG's SILK SCARF, EKANS's FOCUS SASH holds at 1 HP), "Oh! How humiliating!", her after-battle lines, the gate unlocks with the sound, and she walks off south. Leave and come back: no JESSIE, gate open. Lose to her once: after the PC you can trigger her again. **GIOVANNI:** PERSIAN (Technician, SCOPE LENS), RHYHORN 29, KANGASKHAN (Iron Fist, SILK SCARF) with the set moves.
 - [x] Debug menu ITEMS > MAX COINS (8 December, **tested 8 December**): COINS go to 9,999; on a save with no COIN CASE you also get one and the Game Corner machines work.
 - [x] Celadon prize rescue (8 December, **tested 8 December**; [notes](docs/owner_notes/2026-12-08_prize_rescue_npc.md)). Celadon Hotel, the WOMAN at (15, 8): first talk asks you to rescue the prize POKéMON; talking again says how many are left ("still one POKéMON… lonely all by itself" with one left). Buy all five at the prize room (debug coins: CLEFAIRY 180, DELIBIRD 500, SHUCKLE 1,200, WOBBUFFET 5,500, PORYGON 9,999), come back: "You rescued all of them!…", then a level 5 CHIKORITA (BULBASAUR save), CYNDAQUIL (CHARMANDER) or TOTODILE (SQUIRTLE), nickname offer, "Please take good care of each other."; talking again: "I peek at the prize counter now and then…". Try once with a full party: "CYNDAQUIL (etc.) was sent to…".
 - [x] Gambler SNORLAX with a full party (8 December fix, **tested 8 December**): debug PROGRESS > ALL JACKPOTS on a save with six POKéMON that hasn't had the SNORLAX, talk to the OLD MAN at (8, 4): the message should say "SNORLAX was sent to…" (it showed "????????"). The rest of the follow-ups were **tested 8 December**.
