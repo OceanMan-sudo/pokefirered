@@ -4343,11 +4343,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt6[] = {
 };
 
 // JAMES at the Game Corner poster (8 December 2026; was ROCKET GRUNT 7 with RATICATE and ZUBAT 20)
-static const struct TrainerMonNoItemDefaultMoves sParty_RocketJamesGameCorner[] = {
+static const struct TrainerMonItemCustomMoves sParty_RocketJamesGameCorner[] = {
     {
         .iv = 0,
         .lvl = 28,
-        .species = SPECIES_KOFFING,
+        .species = SPECIES_WEEZING,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SLUDGE, MOVE_SMOKESCREEN, MOVE_DARK_PULSE, MOVE_POISON_GAS},
     },
 };
 
@@ -4480,8 +4482,8 @@ static const struct TrainerMonItemCustomMoves sParty_RocketJessieHideout[] = {
     {
         .iv = 0,
         .lvl = 29,
-        .species = SPECIES_EKANS,
-        .heldItem = ITEM_FOCUS_SASH,
+        .species = SPECIES_ARBOK,
+        .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_POISON_FANG, MOVE_CRUNCH, MOVE_DIG, MOVE_DOUBLE_TEAM},
     },
 };
