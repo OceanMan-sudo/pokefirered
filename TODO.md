@@ -404,6 +404,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 | More legends | After the 386 |
 | LeafGreen | After FireRed |
 | **Raikou beach west of Vermilion** | Owner's idea (3 December), post-game after 1.0: a Surf route west of Vermilion to a small beach with a cave holding RAIKOU |
+| **THE GRAVEYARD east of Lavender** | Owner's idea (9 December), **on hold** (like CELADON PARK and the Vermilion ideas). A gatehouse between the Pokémon Tower and the Mart (Lavender widened 24 → 32) leads to a misty forest burial ground for people: Viridian Forest trees, grey Pokémon Tower gravestones, a Lavender house, Lavender's music, "THE GRAVEYARD" name on entry. Needs a new tileset and a toned-down copy of the Tower mist. Assessment, decisions and mockups: [plan](docs/owner_notes/2026-12-09_the_graveyard.md) |
 | **Area catch rewards** | Owner's idea (1 December): catching every Pokémon in an area's wild tables earns a reward, like the route rewards for beating every trainer. Design later; not part of the Mt. Moon pass |
 
 ## Already done
