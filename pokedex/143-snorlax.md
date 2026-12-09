@@ -27,6 +27,7 @@ Does not evolve.
 
 - Battle: Route 12, level 30
 - Battle: Route 16, level 30
+- Gift: Celadon Game Corner, level 35, shiny (the gambler, for a JACKPOT on all four new games)
 
 ## Level-up moves
 

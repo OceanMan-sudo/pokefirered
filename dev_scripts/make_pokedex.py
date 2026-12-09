@@ -317,6 +317,10 @@ prices = dict(re.findall(r"setvar VAR_TEMP_1, SPECIES_(\w+)\s*setvar VAR_TEMP_2,
 prize_level = re.search(r"givemon VAR_TEMP_1, (\d+)", prize)
 for sp, price in prices.items():
     OTHER.setdefault(sp, set()).add("Celadon Game Corner prize: %s coins, level %s (one only)" % (price, prize_level.group(1) if prize_level else "?"))
+# Gifts given through a variable or a special (8 December 2026)
+OTHER.setdefault("SNORLAX", set()).add("Gift: Celadon Game Corner, level 35, shiny (the gambler, for a JACKPOT on all four new games)")
+for sp, starter in (("CHIKORITA", "BULBASAUR"), ("CYNDAQUIL", "CHARMANDER"), ("TOTODILE", "SQUIRTLE")):
+    OTHER.setdefault(sp, set()).add("Gift: Celadon Hotel, level 5, if you chose %s (for buying all five Game Corner prize POKéMON)" % SPECIES_NAMES.get(starter, starter.title()))
 for m in re.finditer(r"\.species\s*=\s*SPECIES_(\w+),.*?\.requestedSpecies\s*=\s*SPECIES_(\w+)", read("src/data/ingame_trades.h"), re.S):
     OTHER.setdefault(m.group(1), set()).add("In-game trade for %s" % SPECIES_NAMES.get(m.group(2), m.group(2)))
 for sp in re.findall(r"SPECIES_(RAIKOU|ENTEI|SUICUNE)", read("src/roamer.c")):

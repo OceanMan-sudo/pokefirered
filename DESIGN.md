@@ -481,6 +481,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 - **Celadon Game Corner CARD MATCH** (owner, 7 December): the three usable machines on the left wall, (0, 7), (0, 9) and (0, 10), play a memory game instead ("A card matching game! Want to play?"; YES shows the smiley face over the player, as for the slots). Bet 10–500 coins (a multiple of 10, no more than you have; winnings past 9999 coins are lost, as with the slots), then find four pairs among eight face-down cards (KRABBY, VENONAT, POLIWAG, KADABRA), shuffled each game. Mistakes allowed: 3. Payout: no mistakes 15× the bet (JACKPOT!; 5× until 8 December), one 3× (WINNER!), two 1×, the bet back (WINNER!), three nothing (BUST!). The bet is taken when the cards are dealt, and the game can't be left once it starts. A match dings and a wrong pair buzzes, after a short pause. Details in [the notes](docs/owner_notes/2026-12-07_card_match.md).
 - **Celadon Game Corner LUCKY NINE** (owner, 8 December): the slot machines at (6, 6), (6, 7) and (6, 9) play a card game instead. Bet 10–500 coins; nine shuffled face-down cards (4 WOBBUFFET +0×, KOFFING +1×, ARBOK +2×, MEOWTH +3×, 2 VOLTORB); the values add up, CASH OUT pays them at 1× or more, a VOLTORB loses everything, all seven safe cards pay a 10× JACKPOT. Best play averages about 1.35× the bet. Details in [the notes](docs/owner_notes/2026-12-08_lucky_nine.md). The PERFECT! banner of CARD MATCH and HIGHER OR LOWER is now JACKPOT! (owner, 8 December).
 - **Celadon Game Corner people and the jackpot quest** (owner, 8 December): every machine in column 11 plays POKéMON DERBY. The INFO CLERK explains the four new games from a menu. A legendary gambler (OLD MAN at (8, 4)) challenges the player to hit a JACKPOT on all four new games (not the slots); each game remembers its first JACKPOT, even one won before meeting him. The reward is a level 35 shiny SNORLAX (over the level cap of 34 before ERIKA, on purpose). JAMES (KOFFING 28) replaces the ROCKET GRUNT at the poster. Details in [the notes](docs/owner_notes/2026-12-08_game_corner_review.md).
+- **Celadon prize rescue** (owner, 8 December): a WOMAN in the Celadon Hotel (15, 8) is sad that POKéMON are Game Corner prizes and asks the player to rescue them. With all five prize POKéMON bought she gives a level 5 Johto starter matching the player's starter (BULBASAUR → CHIKORITA, CHARMANDER → CYNDAQUIL, SQUIRTLE → TOTODILE). [Notes](docs/owner_notes/2026-12-08_prize_rescue_npc.md).
 - **Slot machine odds:** every slot machine plays the same. The machine number the script sets is never used; each play draws a random odds setting (`GetRandomSlotMachineId`, `src/field_specials.c`: setting 0 in 11 of 22 plays, 1 in 2, 2, 3 in 3 each, 4 in 2, 5 in 1).
 
 ### 18 new maps
@@ -654,7 +655,7 @@ I checked wild tables, gifts, set encounters, evolution, and breeding and in-gam
 
 - **Staryu, Starmie, Chinchou, Lanturn, Remoraid, Octillery**
 - **Mantine** (only in the unreachable Seafoam Resort)
-- **All Johto starters** and their evolutions (9 Pokémon)
+- **Johto starters:** only one per game, the one matching your starter's type (gift from the Celadon Hotel WOMAN for buying all five Game Corner prize POKéMON, 8 December); the other two and their evolutions can't be obtained
 - **Mew and Celebi** (event Pokémon)
 
 Also limited:

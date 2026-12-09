@@ -239,8 +239,8 @@
 #define FLAG_JACKPOT_POKEMON_DERBY 0x0DD // was FLAG_0x0DD: Celadon Game Corner: POKéMON DERBY jackpot hit (gambler quest)
 #define FLAG_GOT_GAMBLER_SNORLAX 0x0DE // was FLAG_0x0DE: Celadon Game Corner: the legendary gambler gave the shiny SNORLAX
 #define FLAG_HEARD_GAMBLER_CHALLENGE 0x0DF // was FLAG_0x0DF: Celadon Game Corner: the legendary gambler has given his challenge
-#define FLAG_0x0E0               0x0E0
-#define FLAG_0x0E1               0x0E1
+#define FLAG_HEARD_PRIZE_RESCUE 0x0E0 // was FLAG_0x0E0: Celadon Hotel WOMAN (15, 8) has asked the player to rescue the prize POKéMON
+#define FLAG_GOT_PRIZE_RESCUE_STARTER 0x0E1 // was FLAG_0x0E1: Celadon Hotel WOMAN gave the Johto starter for buying all five prize POKéMON
 #define FLAG_0x0E2               0x0E2
 #define FLAG_0x0E3               0x0E3
 #define FLAG_0x0E4               0x0E4

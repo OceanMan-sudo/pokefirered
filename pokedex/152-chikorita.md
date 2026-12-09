@@ -26,7 +26,7 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Gift: Celadon Hotel, level 5, if you chose Bulbasaur (for buying all five Game Corner prize POKéMON)
 
 ## Level-up moves
 

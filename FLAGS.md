@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (6 December 2026): `FLAG_0x0E0` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (6 December 2026): `FLAG_0x0E2` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -49,6 +49,8 @@ Free and checked (6 December 2026): `FLAG_0x0E0` and up (check before using them
 | 0x0DD | `FLAG_JACKPOT_POKEMON_DERBY` (was `FLAG_0x0DD`) | Celadon Game Corner: POKéMON DERBY jackpot hit (gambler quest) |
 | 0x0DE | `FLAG_GOT_GAMBLER_SNORLAX` (was `FLAG_0x0DE`) | Celadon Game Corner: the legendary gambler gave the shiny SNORLAX |
 | 0x0DF | `FLAG_HEARD_GAMBLER_CHALLENGE` (was `FLAG_0x0DF`) | Celadon Game Corner: the legendary gambler has given his challenge (later talks show how many JACKPOTS are left) |
+| 0x0E0 | `FLAG_HEARD_PRIZE_RESCUE` (was `FLAG_0x0E0`) | Celadon Hotel WOMAN (15, 8) has asked the player to rescue the prize POKéMON (later talks count the ones left) |
+| 0x0E1 | `FLAG_GOT_PRIZE_RESCUE_STARTER` (was `FLAG_0x0E1`) | Celadon Hotel WOMAN gave the level 5 Johto starter for buying all five prize POKéMON |
 | 0x0D3 | `FLAG_GOT_RESTAURANT_TWISTEDSPOON` (was `FLAG_0x0D3`) | Celadon Restaurant BEAUTY at (9, 6) gave the TWISTEDSPOON |
 | 0x0D2 | `FLAG_GOT_HOTEL_PP_MAX` (was `FLAG_0x0D2`) | Celadon Hotel ROCKER at (12, 3) gave the PP MAX |
 | 0x0CC | `FLAG_GOT_FARMHOUSE_TM42` (was `FLAG_0x0CC`) | Route 8 farmhouse old man gave TM42 FACADE |
