@@ -4522,11 +4522,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt20[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt21[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt21[] = {
     {
         .iv = 0,
         .lvl = 32,
         .species = SPECIES_HOUNDOOM,
+        .moves = {MOVE_DARK_PULSE, MOVE_FLAME_WHEEL, MOVE_DESTINY_BOND, MOVE_TAUNT},
     },
 };
 

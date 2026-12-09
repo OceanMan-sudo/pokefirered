@@ -8,7 +8,9 @@ PokemonTower_2F_EventScript_Channeler::
 	end
 
 PokemonTower_2F_EventScript_OldManLyingDown::
-	msgbox PokemonTower_2F_Text_ImNotDead, MSGBOX_NPC
+	lock
+	msgbox PokemonTower_2F_Text_ImNotDead
+	release
 	end
 
 PokemonTower_2F_EventScript_Deliveryman::
