@@ -115,7 +115,8 @@ void GameCornerMinigame_PrintCoinMessage(const u8 *text, u16 coins);
 bool8 GameCornerMinigame_StartBetting(struct GameCornerMinigame *gcm);
 void GameCornerMinigame_HandleBetInput(struct GameCornerMinigame *gcm);
 void GameCornerMinigame_PlaceBet(struct GameCornerMinigame *gcm);
-void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier, bool8 jackpot);
+// jackpotFlag: the game's FLAG_JACKPOT_*, set on a jackpot (the legendary gambler's quest)
+void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier, bool8 jackpot, u16 jackpotFlag);
 void GameCornerMinigame_HideBanner(struct GameCornerMinigame *gcm);
 
 void GameCornerMinigame_SetSpriteGfx(u8 spriteId, u16 tag);

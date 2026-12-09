@@ -19,6 +19,7 @@
 #include "random.h"
 #include "pokemon_derby.h"
 #include "game_corner_minigame.h"
+#include "constants/flags.h"
 #include "constants/songs.h"
 
 #define NUM_RACERS      4
@@ -503,7 +504,8 @@ static void PokemonDerby_ShowResult(void)
     // JACKPOT! for a win on SLOWPOKE, the long shot (owner)
     GameCornerMinigame_ShowResult(&sPokemonDerby->gcm,
                                   won ? sRacers[sPokemonDerby->pick].payout : 0,
-                                  won && sPokemonDerby->pick == RACER_SLOWPOKE);
+                                  won && sPokemonDerby->pick == RACER_SLOWPOKE,
+                                  FLAG_JACKPOT_POKEMON_DERBY);
 }
 
 #define tState data[0]

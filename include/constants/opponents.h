@@ -360,7 +360,7 @@
 #define TRAINER_TEAM_ROCKET_GRUNT_4              354
 #define TRAINER_TEAM_ROCKET_GRUNT_5              355
 #define TRAINER_TEAM_ROCKET_GRUNT_6              356
-#define TRAINER_TEAM_ROCKET_GRUNT_7              357
+#define TRAINER_ROCKET_JAMES_GAME_CORNER         357 // was TRAINER_TEAM_ROCKET_GRUNT_7 (8 December 2026)
 #define TRAINER_TEAM_ROCKET_GRUNT_8              358
 #define TRAINER_TEAM_ROCKET_GRUNT_9              359
 #define TRAINER_TEAM_ROCKET_GRUNT_10             360

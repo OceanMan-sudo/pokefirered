@@ -22,6 +22,7 @@
 #include "sound.h"
 #include "lucky_nine.h"
 #include "game_corner_minigame.h"
+#include "constants/flags.h"
 #include "constants/songs.h"
 
 #define NUM_CARDS       9
@@ -555,7 +556,7 @@ static void LuckyNine_ShowResult(void)
     else
         mult = sLuckyNine->value;
     gSprites[sLuckyNine->cursorSpriteId].invisible = TRUE;
-    GameCornerMinigame_ShowResult(&sLuckyNine->gcm, mult, sLuckyNine->jackpot);
+    GameCornerMinigame_ShowResult(&sLuckyNine->gcm, mult, sLuckyNine->jackpot, FLAG_JACKPOT_LUCKY_NINE);
 }
 
 static void CB2_InitLuckyNine(void)

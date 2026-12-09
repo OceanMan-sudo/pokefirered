@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (6 December 2026): `FLAG_0x0DA` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (6 December 2026): `FLAG_0x0E0` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -43,6 +43,12 @@ Free and checked (6 December 2026): `FLAG_0x0DA` and up (check before using them
 | 0x0D7 | `FLAG_BOUGHT_PRIZE_WOBBUFFET` (was `FLAG_0x0D7`) | Celadon Game Corner prize room: WOBBUFFET bought |
 | 0x0D8 | `FLAG_BOUGHT_PRIZE_PORYGON` (was `FLAG_0x0D8`) | Celadon Game Corner prize room: PORYGON bought |
 | 0x0D9 | `FLAG_TUTOR_SHADOW_CLAW` (was `FLAG_0x0D9`) | Set by the future Shadow Claw tutor (not placed yet); unlocks Shadow Claw at the Game Corner prize room tutor |
+| 0x0DA | `FLAG_JACKPOT_CARD_MATCH` (was `FLAG_0x0DA`) | Celadon Game Corner: CARD MATCH jackpot hit (gambler quest) |
+| 0x0DB | `FLAG_JACKPOT_HIGHER_OR_LOWER` (was `FLAG_0x0DB`) | Celadon Game Corner: HIGHER OR LOWER jackpot hit (gambler quest) |
+| 0x0DC | `FLAG_JACKPOT_LUCKY_NINE` (was `FLAG_0x0DC`) | Celadon Game Corner: LUCKY NINE jackpot hit (gambler quest) |
+| 0x0DD | `FLAG_JACKPOT_POKEMON_DERBY` (was `FLAG_0x0DD`) | Celadon Game Corner: POKéMON DERBY jackpot hit (gambler quest) |
+| 0x0DE | `FLAG_GOT_GAMBLER_SNORLAX` (was `FLAG_0x0DE`) | Celadon Game Corner: the legendary gambler gave the shiny SNORLAX |
+| 0x0DF | `FLAG_HEARD_GAMBLER_CHALLENGE` (was `FLAG_0x0DF`) | Celadon Game Corner: the legendary gambler has given his challenge (later talks show how many JACKPOTS are left) |
 | 0x0D3 | `FLAG_GOT_RESTAURANT_TWISTEDSPOON` (was `FLAG_0x0D3`) | Celadon Restaurant BEAUTY at (9, 6) gave the TWISTEDSPOON |
 | 0x0D2 | `FLAG_GOT_HOTEL_PP_MAX` (was `FLAG_0x0D2`) | Celadon Hotel ROCKER at (12, 3) gave the PP MAX |
 | 0x0CC | `FLAG_GOT_FARMHOUSE_TM42` (was `FLAG_0x0CC`) | Route 8 farmhouse old man gave TM42 FACADE |

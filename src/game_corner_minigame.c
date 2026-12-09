@@ -19,6 +19,7 @@
 #include "overworld.h"
 #include "coins.h"
 #include "quest_log.h"
+#include "event_data.h"
 #include "game_corner_minigame.h"
 #include "constants/songs.h"
 #include "constants/coins.h"
@@ -447,7 +448,7 @@ void GameCornerMinigame_HideBanner(struct GameCornerMinigame *gcm)
 
 // Pays out multiplier x the bet (the bet was taken when the game started) and
 // shows the banner, tune and message. Called once at the end of each game
-void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier, bool8 jackpot)
+void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier, bool8 jackpot, u16 jackpotFlag)
 {
     gcm->payout = gcm->bet * multiplier;
     if (gcm->payout != 0)
@@ -456,6 +457,7 @@ void GameCornerMinigame_ShowResult(struct GameCornerMinigame *gcm, u8 multiplier
 
     if (jackpot)
     {
+        FlagSet(jackpotFlag);
         ShowBanner(gcm, GCM_BANNER_JACKPOT);
         PlayFanfare(MUS_SLOTS_JACKPOT);
         GameCornerMinigame_PrintCoinMessage(sText_WonCoins, gcm->payout);

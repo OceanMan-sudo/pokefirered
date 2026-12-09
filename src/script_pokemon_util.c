@@ -8,6 +8,8 @@
 #include "party_menu.h"
 #include "pokedex.h"
 #include "script_pokemon_util.h"
+#include "field_specials.h"
+#include "random.h"
 #include "constants/items.h"
 #include "constants/pokemon.h"
 
@@ -70,6 +72,31 @@ u8 ScriptGiveMon(u16 species, u8 level, u16 item, u32 unused1, u32 unused2, u8 u
 
     Free(mon);
     return sentToPc;
+}
+
+// special GiveShinyGiftMon (8 December 2026): gives VAR_0x8004 (species) at
+// level VAR_0x8005, shiny for the player's own trainer ID (so it is not
+// treated as traded), random IVs and nature. VAR_RESULT is MON_GIVEN_TO_PARTY,
+// MON_GIVEN_TO_PC or MON_CANT_GIVE, as with givemon. First used by the
+// legendary gambler's SNORLAX in the Celadon Game Corner
+void GiveShinyGiftMon(void)
+{
+    u16 species = gSpecialVar_0x8004;
+    u32 otId = GetPlayerTrainerId();
+    u16 low = Random();
+    u16 high = (otId >> 16) ^ (otId & 0xFFFF) ^ low; // shiny value 0
+    u16 nationalDexNum;
+    struct Pokemon *mon = AllocZeroed(sizeof(struct Pokemon));
+
+    CreateMon(mon, species, gSpecialVar_0x8005, USE_RANDOM_IVS, TRUE, ((u32)high << 16) | low, OT_ID_PLAYER_ID, 0);
+    gSpecialVar_Result = GiveMonToPlayer(mon);
+    if (gSpecialVar_Result == MON_GIVEN_TO_PARTY || gSpecialVar_Result == MON_GIVEN_TO_PC)
+    {
+        nationalDexNum = SpeciesToNationalPokedexNum(species);
+        GetSetPokedexFlag(nationalDexNum, FLAG_SET_SEEN);
+        GetSetPokedexFlag(nationalDexNum, FLAG_SET_CAUGHT);
+    }
+    Free(mon);
 }
 
 u8 ScriptGiveEgg(u16 species)

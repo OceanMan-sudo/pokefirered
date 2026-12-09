@@ -157,7 +157,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_ROCKET_M",
+      "graphics_id": "OBJ_EVENT_GFX_JAMES",
       "x": 11,
       "y": 2,
       "elevation": 3,
@@ -166,7 +166,7 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CeladonCity_GameCorner_EventScript_RocketGrunt",
+      "script": "CeladonCity_GameCorner_EventScript_James",
       "flag": "FLAG_HIDE_GAME_CORNER_ROCKET"
     },
     {
@@ -180,7 +180,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "CeladonCity_GameCorner_EventScript_Hiker",
       "flag": "0"
     },
     {
@@ -194,7 +194,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "CeladonCity_GameCorner_EventScript_BaldingMan2",
       "flag": "0"
     },
     {
@@ -208,7 +208,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "CeladonCity_GameCorner_EventScript_FatMan",
       "flag": "0"
     },
     {
@@ -222,7 +222,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "CeladonCity_GameCorner_EventScript_Gambler",
       "flag": "0"
     }
   ],
@@ -256,9 +256,7 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [
-
-  ],
+  "coord_events": [],
   "bg_events": [
     {
       "type": "hidden_item",
@@ -487,10 +485,18 @@
     {
       "type": "sign",
       "x": 11,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
+      "script": "CeladonCity_GameCorner_EventScript_PokemonDerby"
+    },
+    {
+      "type": "sign",
+      "x": 11,
       "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
-      "script": "CeladonCity_GameCorner_EventScript_SlotMachine13"
+      "script": "CeladonCity_GameCorner_EventScript_PokemonDerby"
     },
     {
       "type": "sign",

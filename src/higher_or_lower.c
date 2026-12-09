@@ -20,6 +20,7 @@
 #include "pokemon.h"
 #include "higher_or_lower.h"
 #include "game_corner_minigame.h"
+#include "constants/flags.h"
 #include "constants/songs.h"
 #include "constants/species.h"
 
@@ -510,7 +511,7 @@ static void HigherOrLower_ShowResult(void)
     u8 mult = sHigherOrLower->lost ? 0 : sPayouts[sHigherOrLower->streak];
 
     HideWindow(WIN_MENU);
-    GameCornerMinigame_ShowResult(&sHigherOrLower->gcm, mult, !sHigherOrLower->lost && sHigherOrLower->streak == MAX_STREAK);
+    GameCornerMinigame_ShowResult(&sHigherOrLower->gcm, mult, !sHigherOrLower->lost && sHigherOrLower->streak == MAX_STREAK, FLAG_JACKPOT_HIGHER_OR_LOWER);
 }
 
 static void CB2_InitHigherOrLower(void)

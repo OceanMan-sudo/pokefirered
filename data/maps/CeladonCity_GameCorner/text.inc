@@ -1,7 +1,56 @@
-CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
-    .string "Welcome!\p"
-    .string "You can exchange your COINS for\n"
-    .string "fabulous prizes next door.$"
+CeladonCity_GameCorner_Text_ClerkNewGames::
+    .string "Welcome to the GAME CORNER!\p"
+    .string "We've got four brand-new games,\n"
+    .string "and we're so excited about them!\p"
+    .string "Would you like to hear about them?$"
+
+CeladonCity_GameCorner_Text_ClerkWhichGame::
+    .string "Which game would you like\n"
+    .string "to hear about?$"
+
+CeladonCity_GameCorner_Text_ClerkAnythingElse::
+    .string "Anything else?$"
+
+CeladonCity_GameCorner_Text_ClerkGoodLuck::
+    .string "Then good luck out there!$"
+
+CeladonCity_GameCorner_Text_MenuCardMatch::
+    .string "CARD MATCH$"
+
+CeladonCity_GameCorner_Text_MenuHigherOrLower::
+    .string "HIGHER OR LOWER$"
+
+CeladonCity_GameCorner_Text_MenuLuckyNine::
+    .string "LUCKY NINE$"
+
+CeladonCity_GameCorner_Text_MenuPokemonDerby::
+    .string "POKéMON DERBY$"
+
+CeladonCity_GameCorner_Text_MenuNoThanks::
+    .string "NO THANKS$"
+
+CeladonCity_GameCorner_Text_ClerkCardMatch::
+    .string "Eight cards, four pairs. Flip two\n"
+    .string "at a time to find a match.\p"
+    .string "Three misses and it's over!\n"
+    .string "Fewer misses, bigger payout!$"
+
+CeladonCity_GameCorner_Text_ClerkHigherOrLower::
+    .string "Will the next POKéMON's base stat\n"
+    .string "total be higher or lower?\p"
+    .string "Cash out after any right guess,\n"
+    .string "or go for five in a row!$"
+
+CeladonCity_GameCorner_Text_ClerkLuckyNine::
+    .string "Flip cards to add up your prize,\n"
+    .string "but if VOLTORB shows up,\l"
+    .string "it's all gone!\p"
+    .string "Cash out while you can!$"
+
+CeladonCity_GameCorner_Text_ClerkPokemonDerby::
+    .string "Pick a racer and place your bet!\p"
+    .string "SLOWPOKE rarely wins, but when\n"
+    .string "it does, it pays out big!$"
 
 CeladonCity_GameCorner_Text_WelcomeBuySomeCoins::
     .string "Welcome to ROCKET GAME CORNER!\p"
@@ -33,8 +82,11 @@ CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace::
     .string "by TEAM ROCKET.$"
 
 CeladonCity_GameCorner_Text_ThinkMachinesHaveDifferentOdds::
-    .string "I think these machines have\n"
-    .string "different odds.$"
+    .string "The odds of hitting the jackpot in\n"
+    .string "CARD MATCH are less than one\l"
+    .string "percent!\p"
+    .string "But no other game pays out\n"
+    .string "as much!$"
 
 CeladonCity_GameCorner_Text_DoYouWantToPlay::
     .string "Kid, do you want to play?$"
@@ -51,8 +103,10 @@ CeladonCity_GameCorner_Text_WinsComeAndGo::
     .string "Nothing's a sure thing.$"
 
 CeladonCity_GameCorner_Text_WinOrLoseItsOnlyLuck::
-    .string "These slot games…\n"
-    .string "Win or lose, it's only by luck.$"
+    .string "As soon as I find MEOWTH,\n"
+    .string "I cash out!\p"
+    .string "I'm scared of risking it all\n"
+    .string "for the jackpot!$"
 
 CeladonCity_GameCorner_Text_GymGuyAdvice::
     .string "Hey!\p"
@@ -72,8 +126,72 @@ CeladonCity_GameCorner_Text_RareMonsForCoins::
     .string "But, I just can't seem to win!$"
 
 CeladonCity_GameCorner_Text_SoEasyToGetHooked::
-    .string "Games are scary!\n"
-    .string "It's so easy to get hooked!$"
+    .string "I love winning the big one!\p"
+    .string "But the truth is losing feels\n"
+    .string "worse than winning feels good…$"
+
+CeladonCity_GameCorner_Text_HikerArcanine::
+    .string "Whenever I get SCIZOR, I bet the\n"
+    .string "next card will be lower.\p"
+    .string "But somehow, ARCANINE always\n"
+    .string "turns up! Just my luck…$"
+
+CeladonCity_GameCorner_Text_ComeOnSlowpoke::
+    .string "C'mon SLOWPOKE!\n"
+    .string "If you ain't first, you're last!$"
+
+CeladonCity_GameCorner_Text_ChasingThatHigh::
+    .string "I won the jackpot once.\n"
+    .string "That was over ten years ago.\p"
+    .string "I've been chasing that high\n"
+    .string "ever since…$"
+
+CeladonCity_GameCorner_Text_GamblerChallenge::
+    .string "Heh… you've got that look, kid.\p"
+    .string "That look that tells me you're\n"
+    .string "a real gamer, not like these\l"
+    .string "amateurs.\p"
+    .string "I've got a proposition for you.\n"
+    .string "A challenge, if you will.\p"
+    .string "Are you good enough to be\n"
+    .string "a legend like me?\p"
+    .string "I've hit the JACKPOT on every\n"
+    .string "new game in this place.\l"
+    .string "Think you can do the same?\p"
+    .string "Go ahead and hit the JACKPOT on\n"
+    .string "every new game in here, and I'll\l"
+    .string "show you something that really\l"
+    .string "shines.$"
+
+CeladonCity_GameCorner_Text_GamblerJackpotsLeft::
+    .string "Think you've got what it takes,\n"
+    .string "kid? Gambling isn't for the faint\l"
+    .string "of heart!\p"
+    .string "You still have {STR_VAR_1} JACKPOTS\n"
+    .string "to hit!$"
+
+CeladonCity_GameCorner_Text_GamblerOneJackpotLeft::
+    .string "Think you've got what it takes,\n"
+    .string "kid? Gambling isn't for the faint\l"
+    .string "of heart!\p"
+    .string "You still have {STR_VAR_1} JACKPOT\n"
+    .string "to hit!$"
+
+CeladonCity_GameCorner_Text_GamblerAllFour::
+    .string "All four JACKPOTS! Incredible, kid.\n"
+    .string "You're the real deal.\p"
+    .string "I told you I've got something\n"
+    .string "that shines for you.\p"
+    .string "I'm a gambler of my word!\p"
+    .string "So here it is:\n"
+    .string "a very special SNORLAX!$"
+
+CeladonCity_GameCorner_Text_GamblerKeepShining::
+    .string "Keep shining, kid.$"
+
+CeladonCity_GameCorner_Text_GamblerRememberThisRoll::
+    .string "Keep shining, kid.\n"
+    .string "You'll remember this roll forever.$"
 
 CeladonCity_GameCorner_Text_WantSomeCoins::
     .string "What's up?\n"
@@ -106,17 +224,27 @@ CeladonCity_GameCorner_Text_WatchReelsClosely::
     .string "The trick is to watch the reels\n"
     .string "closely.$"
 
-CeladonCity_GameCorner_Text_GruntIntro::
-    .string "I'm guarding this poster!\n"
-    .string "Go away, or else!$"
+CeladonCity_GameCorner_Text_JamesIntro::
+    .string "Now, where did JESSIE say the\n"
+    .string "hidden button was?\p"
+    .string "Behind the poster or under the…\p"
+    .string "Huh?! You again?!\p"
+    .string "Of all the people to run into,\n"
+    .string "it had to be that meddlesome\l"
+    .string "little twerp!\p"
+    .string "Well, JESSIE isn't here to take\n"
+    .string "the credit this time!\p"
+    .string "Prepare for trouble!$"
 
-CeladonCity_GameCorner_Text_GruntDefeat::
-    .string "Dang!$"
+CeladonCity_GameCorner_Text_JamesDefeat::
+    .string "Oh, the indignity!$"
 
-CeladonCity_GameCorner_Text_GruntPostBattle::
-    .string "The TEAM ROCKET HIDEOUT might\n"
-    .string "be discovered!\p"
-    .string "I better tell BOSS!$"
+CeladonCity_GameCorner_Text_JamesPostBattle::
+    .string "First I lose to the twerp, and now\n"
+    .string "our secret hideout is as good as\l"
+    .string "discovered!\p"
+    .string "Oh, the BOSS is going to kill me!\n"
+    .string "And if he doesn't, JESSIE will!$"
 
 CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt::
     .string "Hey!\p"
@@ -156,7 +284,7 @@ CeladonCity_GameCorner_Text_CardMatchNotEnoughCoins::
     .string "to play CARD MATCH.$"
 
 CeladonCity_GameCorner_Text_HigherOrLowerWantToPlay::
-    .string "A higher-or-lower game!\n"
+    .string "A game of HIGHER OR LOWER!\n"
     .string "Want to play?$"
 
 CeladonCity_GameCorner_Text_HigherOrLowerNotEnoughCoins::

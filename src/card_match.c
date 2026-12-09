@@ -2,7 +2,7 @@
 // the three left-wall machines of the Celadon Game Corner. Eight cards in two
 // rows of four hide four pairs. The player bets 10 to 500 coins, then turns
 // over two cards at a time; a pair stays face up, two different cards turn
-// back over. Three mistakes end the game. Payout: no mistakes 5x the bet, one
+// back over. Three mistakes end the game. Payout: no mistakes 15x the bet, one
 // 3x, two 1x (the bet back), three nothing.
 //
 // The screen, bet, cards, banners and payout are shared with HIGHER OR LOWER
@@ -16,6 +16,7 @@
 #include "random.h"
 #include "card_match.h"
 #include "game_corner_minigame.h"
+#include "constants/flags.h"
 #include "constants/songs.h"
 
 #define NUM_CARDS       8
@@ -81,7 +82,8 @@ static const u32 sCardKadabra_Gfx[] = INCBIN_U32("graphics/card_match/card_kadab
 static const u16 sFelt_Pal[]        = INCBIN_U16("graphics/card_match/felt.gbapal");
 
 // Multiplier of the bet for 0, 1, 2 and 3 mistakes
-static const u8 sPayouts[MAX_MISTAKES + 1] = {5, 3, 1, 0};
+// (no mistakes: 15x since 8 December, was 5x; a perfect game is 1 in 105)
+static const u8 sPayouts[MAX_MISTAKES + 1] = {15, 3, 1, 0};
 
 static const struct SpriteSheet sSpriteSheets[] = {
     {sCardKrabby_Gfx,  0x800, TAG_CARD_FACE + 0},
@@ -249,7 +251,7 @@ static void CardMatch_StartBetting(u8 taskId)
 static void CardMatch_ShowResult(void)
 {
     gSprites[sCardMatch->cursorSpriteId].invisible = TRUE;
-    GameCornerMinigame_ShowResult(&sCardMatch->gcm, sPayouts[sCardMatch->mistakes], sCardMatch->mistakes == 0);
+    GameCornerMinigame_ShowResult(&sCardMatch->gcm, sPayouts[sCardMatch->mistakes], sCardMatch->mistakes == 0, FLAG_JACKPOT_CARD_MATCH);
 }
 
 static void CB2_InitCardMatch(void)

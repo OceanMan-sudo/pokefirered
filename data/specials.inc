@@ -485,4 +485,5 @@ gSpecials::
 	def_special PlayHigherOrLower
 	def_special PlayLuckyNine
 	def_special PlayPokemonDerby
+	def_special GiveShinyGiftMon
 gSpecialsEnd::

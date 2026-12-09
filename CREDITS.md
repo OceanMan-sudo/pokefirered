@@ -16,3 +16,4 @@ Credit these in the hack's release notes. Add a line whenever outside art or cod
 | Team Rocket "R" logo (file `team_rocket_logo_by_jormxdos_dffpqj4-fullview.png`, `dev_scripts/card_match/source/rocket_logo.png`) | Game Corner LUCKY NINE card backs | jormxdos (DeviantArt, going by the file name): confirm before release |
 | Dynamic multichoice (`sbird_multichoice` branch) | Script menus | RavePossum |
 | POLICEMAN battle picture (`policeman_front_pic.png`, from `Spr_DP_Officer.png`) | Route 8 POLICEMEN | Pokémon Diamond and Pearl (Game Freak); sprite rip from the owner's files, ripper unknown: find before release |
+| JAMES overworld sprite (`james.png`, from the owner's `Anime_James.png`, a 2× sheet) and battle picture (`james_front_pic.png`, from the owner's `James.png`) | Celadon Game Corner JAMES | Owner-supplied; artists unknown: confirm before release |

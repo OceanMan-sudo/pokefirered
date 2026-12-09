@@ -1,6 +1,6 @@
-# Game Corner review (owner, 8 December 2026) — planned, not yet built
+# Game Corner review (owner, 8 December 2026) — built 8 December, not yet tested
 
-The owner's review of the Celadon Game Corner. Nothing here is in the game yet; it waits for the owner's answers (STATUS.md, "Waiting on the owner").
+The owner's review of the Celadon Game Corner. Answers (8 December): HIGHER OR LOWER keeps that name everywhere; JAMES has one KOFFING 28 for now; SNORLAX stays level 35 even though it is over the cap; the gambler's lines are the owner's wording; the owner supplied a new 64×64 JAMES battle picture, used as it is (the Pokémon Yellow cut-out was dropped). Test steps in [TODO.md](../../TODO.md#waiting-to-be-tested).
 
 ## Requested
 
@@ -25,10 +25,11 @@ The owner's review of the Celadon Game Corner. Nothing here is in the game yet; 
 - Jackpot flags: four new flags (`FLAG_JACKPOT_CARD_MATCH`, `_HIGHER_OR_LOWER`, `_LUCKY_NINE`, `_POKEMON_DERBY`) plus `FLAG_GOT_SHINY_SNORLAX`; each game sets its flag where it calls `GameCornerMinigame_ShowResult` with `jackpot` TRUE. Jackpots won before meeting the gambler count.
 - Shiny gift: FireRed has no shiny `givemon`; a small special will give the SNORLAX a personality that is shiny for the player's own trainer ID (the ID is not changed, so it is not treated as traded).
 - JAMES overworld: the owner's sheet is an exact 2× of 16×24 frames (rows down, left, right, up; columns stand, step, stand, step; right is the left row mirrored; 15 colours + transparent); same pipeline as OFFICER JENNY (halve, place each frame 8 px down in 16×32, nine frames, own palette, `PALSLOT_NPC_SPECIAL`).
-- JAMES trainer picture: cut from the Pokémon Yellow Jessie & James picture (`dev_scripts/james/cut_trainer.py`, `color_trainer.py`, sources in `dev_scripts/james/source/`), recoloured with the overworld sprite's hair colours, 12 colours, first pass `dev_scripts/james/james_trainer_v1.png`, preview `2026-12-08_james_preview.png`. Kept at the original pixel size (56 px tall), so it is smaller and less detailed than FRLG pictures.
-- JAMES trainer: a new trainer (class TEAM ROCKET, name JAMES) replacing `TRAINER_TEAM_ROCKET_GRUNT_7` at the poster; picture like the POLICEMAN (`TRAINER_PIC_*` at the end).
+- JAMES trainer picture: the owner's own 64×64, 16-colour picture, copied as it is by `dev_scripts/james/make_gfx.py` (y offset 0: it fills the frame).
+- JAMES trainer: trainer 357 (was `TRAINER_TEAM_ROCKET_GRUNT_7`) renamed `TRAINER_ROCKET_JAMES_GAME_CORNER`, class TEAM ROCKET, name JAMES, KOFFING 28, picture `TRAINER_PIC_JAMES` (149). A save that already beat the grunt counts JAMES as beaten.
+- (11, 9) has a DERBY event, but the OLD MAN sits in front of it, so it cannot be used.
 
-## INFO CLERK draft
+## INFO CLERK (as built)
 
 Intro: "Welcome to the GAME CORNER! / We've got four brand-new games, / and we're so excited about them! / Would you like to hear about them?" (YES/NO; NO: "Then good luck out there!")
 
@@ -39,6 +40,3 @@ Menu: CARD MATCH, HIGHER OR LOWER, LUCKY NINE, POKéMON DERBY, NO THANKS. After 
 - LUCKY NINE: "Flip cards to add up your prize, / but if VOLTORB shows up, it's / all gone! Cash out while you can!"
 - POKéMON DERBY: "Pick a racer and place your bet! / SLOWPOKE rarely wins, but when / it does, it pays out big!"
 
-## Open questions (8 December)
-
-See STATUS.md.

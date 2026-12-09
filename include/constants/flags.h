@@ -233,12 +233,12 @@
 #define FLAG_BOUGHT_PRIZE_WOBBUFFET 0x0D7 // was FLAG_0x0D7: Celadon Game Corner prize room: WOBBUFFET bought
 #define FLAG_BOUGHT_PRIZE_PORYGON 0x0D8 // was FLAG_0x0D8: Celadon Game Corner prize room: PORYGON bought
 #define FLAG_TUTOR_SHADOW_CLAW 0x0D9 // was FLAG_0x0D9: Shadow Claw tutor has taught it (tutor not placed yet); unlocks it at the Game Corner prize room
-#define FLAG_0x0DA               0x0DA
-#define FLAG_0x0DB               0x0DB
-#define FLAG_0x0DC               0x0DC
-#define FLAG_0x0DD               0x0DD
-#define FLAG_0x0DE               0x0DE
-#define FLAG_0x0DF               0x0DF
+#define FLAG_JACKPOT_CARD_MATCH 0x0DA // was FLAG_0x0DA: Celadon Game Corner: CARD MATCH jackpot hit (gambler quest)
+#define FLAG_JACKPOT_HIGHER_OR_LOWER 0x0DB // was FLAG_0x0DB: Celadon Game Corner: HIGHER OR LOWER jackpot hit (gambler quest)
+#define FLAG_JACKPOT_LUCKY_NINE 0x0DC // was FLAG_0x0DC: Celadon Game Corner: LUCKY NINE jackpot hit (gambler quest)
+#define FLAG_JACKPOT_POKEMON_DERBY 0x0DD // was FLAG_0x0DD: Celadon Game Corner: POKéMON DERBY jackpot hit (gambler quest)
+#define FLAG_GOT_GAMBLER_SNORLAX 0x0DE // was FLAG_0x0DE: Celadon Game Corner: the legendary gambler gave the shiny SNORLAX
+#define FLAG_HEARD_GAMBLER_CHALLENGE 0x0DF // was FLAG_0x0DF: Celadon Game Corner: the legendary gambler has given his challenge
 #define FLAG_0x0E0               0x0E0
 #define FLAG_0x0E1               0x0E1
 #define FLAG_0x0E2               0x0E2

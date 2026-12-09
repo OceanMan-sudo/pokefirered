@@ -3605,15 +3605,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketGrunt6),
     },
-    [TRAINER_TEAM_ROCKET_GRUNT_7] = {
+    [TRAINER_ROCKET_JAMES_GAME_CORNER] = {
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_AQUA,
-        .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-        .trainerName = _("GRUNT"),
+        .trainerPic = TRAINER_PIC_JAMES,
+        .trainerName = _("JAMES"),
         .items = {},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_TeamRocketGrunt7),
+        .party = NO_ITEM_DEFAULT_MOVES(sParty_RocketJamesGameCorner),
     },
     [TRAINER_TEAM_ROCKET_GRUNT_8] = {
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,

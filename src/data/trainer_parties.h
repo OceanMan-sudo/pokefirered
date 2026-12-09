@@ -4334,16 +4334,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt6[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt7[] = {
+// JAMES at the Game Corner poster (8 December 2026; was ROCKET GRUNT 7 with RATICATE and ZUBAT 20)
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketJamesGameCorner[] = {
     {
         .iv = 0,
-        .lvl = 20,
-        .species = SPECIES_RATICATE,
-    },
-    {
-        .iv = 0,
-        .lvl = 20,
-        .species = SPECIES_ZUBAT,
+        .lvl = 28,
+        .species = SPECIES_KOFFING,
     },
 };
 

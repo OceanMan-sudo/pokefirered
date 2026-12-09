@@ -1,4 +1,4 @@
-.set LOCALID_GRUNT, 11
+.set LOCALID_JAMES, 11
 
 CeladonCity_GameCorner_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, CeladonCity_GameCorner_OnLoad
@@ -16,8 +16,53 @@ CeladonCity_GameCorner_EventScript_HideRocketHideout::
 	setmetatile 17, 3, METATILE_GameCorner_PurpleWall_Floor, 1
 	return
 
+@ INFO CLERK (8 December 2026): explains the four new games from a menu
 CeladonCity_GameCorner_EventScript_InfoClerk::
-	msgbox CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox CeladonCity_GameCorner_Text_ClerkNewGames, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_EventScript_ClerkGoodLuck
+	message CeladonCity_GameCorner_Text_ClerkWhichGame
+	waitmessage
+CeladonCity_GameCorner_EventScript_ClerkMenu::
+	dynmultichoice 13, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, CeladonCity_GameCorner_Text_MenuCardMatch, CeladonCity_GameCorner_Text_MenuHigherOrLower, CeladonCity_GameCorner_Text_MenuLuckyNine, CeladonCity_GameCorner_Text_MenuPokemonDerby, CeladonCity_GameCorner_Text_MenuNoThanks
+	switch VAR_RESULT
+	case 0, CeladonCity_GameCorner_EventScript_ClerkCardMatch
+	case 1, CeladonCity_GameCorner_EventScript_ClerkHigherOrLower
+	case 2, CeladonCity_GameCorner_EventScript_ClerkLuckyNine
+	case 3, CeladonCity_GameCorner_EventScript_ClerkPokemonDerby
+	goto CeladonCity_GameCorner_EventScript_ClerkGoodLuck
+	end
+
+CeladonCity_GameCorner_EventScript_ClerkCardMatch::
+	msgbox CeladonCity_GameCorner_Text_ClerkCardMatch
+	goto CeladonCity_GameCorner_EventScript_ClerkAnythingElse
+	end
+
+CeladonCity_GameCorner_EventScript_ClerkHigherOrLower::
+	msgbox CeladonCity_GameCorner_Text_ClerkHigherOrLower
+	goto CeladonCity_GameCorner_EventScript_ClerkAnythingElse
+	end
+
+CeladonCity_GameCorner_EventScript_ClerkLuckyNine::
+	msgbox CeladonCity_GameCorner_Text_ClerkLuckyNine
+	goto CeladonCity_GameCorner_EventScript_ClerkAnythingElse
+	end
+
+CeladonCity_GameCorner_EventScript_ClerkPokemonDerby::
+	msgbox CeladonCity_GameCorner_Text_ClerkPokemonDerby
+	goto CeladonCity_GameCorner_EventScript_ClerkAnythingElse
+	end
+
+CeladonCity_GameCorner_EventScript_ClerkAnythingElse::
+	message CeladonCity_GameCorner_Text_ClerkAnythingElse
+	waitmessage
+	goto CeladonCity_GameCorner_EventScript_ClerkMenu
+	end
+
+CeladonCity_GameCorner_EventScript_ClerkGoodLuck::
+	msgbox CeladonCity_GameCorner_Text_ClerkGoodLuck
+	release
 	end
 
 CeladonCity_GameCorner_EventScript_CoinsClerk::
@@ -176,6 +221,117 @@ CeladonCity_GameCorner_EventScript_OldMan::
 	faceplayer
 	msgbox CeladonCity_GameCorner_Text_SoEasyToGetHooked
 	goto CeladonCity_GameCorner_EventScript_FaceSlotMachine
+	end
+
+CeladonCity_GameCorner_EventScript_Hiker::
+	lock
+	faceplayer
+	msgbox CeladonCity_GameCorner_Text_HikerArcanine
+	goto CeladonCity_GameCorner_EventScript_FaceSlotMachine
+	end
+
+CeladonCity_GameCorner_EventScript_BaldingMan2::
+	lock
+	faceplayer
+	msgbox CeladonCity_GameCorner_Text_ComeOnSlowpoke
+	goto CeladonCity_GameCorner_EventScript_FaceSlotMachine
+	end
+
+CeladonCity_GameCorner_EventScript_FatMan::
+	lock
+	faceplayer
+	msgbox CeladonCity_GameCorner_Text_ChasingThatHigh
+	goto CeladonCity_GameCorner_EventScript_FaceSlotMachine
+	end
+
+@ The legendary gambler (8 December 2026): a JACKPOT on all four new games
+@ (FLAG_JACKPOT_*, set by the games) earns a level 35 shiny SNORLAX
+CeladonCity_GameCorner_EventScript_Gambler::
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_GAMBLER_SNORLAX, CeladonCity_GameCorner_EventScript_GamblerDone
+	setvar VAR_TEMP_1, 0
+	call_if_unset FLAG_JACKPOT_CARD_MATCH, CeladonCity_GameCorner_EventScript_GamblerCountMissing
+	call_if_unset FLAG_JACKPOT_HIGHER_OR_LOWER, CeladonCity_GameCorner_EventScript_GamblerCountMissing
+	call_if_unset FLAG_JACKPOT_LUCKY_NINE, CeladonCity_GameCorner_EventScript_GamblerCountMissing
+	call_if_unset FLAG_JACKPOT_POKEMON_DERBY, CeladonCity_GameCorner_EventScript_GamblerCountMissing
+	goto_if_eq VAR_TEMP_1, 0, CeladonCity_GameCorner_EventScript_GamblerReward
+	goto_if_set FLAG_HEARD_GAMBLER_CHALLENGE, CeladonCity_GameCorner_EventScript_GamblerProgress
+	msgbox CeladonCity_GameCorner_Text_GamblerChallenge
+	setflag FLAG_HEARD_GAMBLER_CHALLENGE
+	release
+	end
+
+CeladonCity_GameCorner_EventScript_GamblerCountMissing::
+	addvar VAR_TEMP_1, 1
+	return
+
+CeladonCity_GameCorner_EventScript_GamblerProgress::
+	buffernumberstring STR_VAR_1, VAR_TEMP_1
+	goto_if_eq VAR_TEMP_1, 1, CeladonCity_GameCorner_EventScript_GamblerOneLeft
+	msgbox CeladonCity_GameCorner_Text_GamblerJackpotsLeft
+	release
+	end
+
+CeladonCity_GameCorner_EventScript_GamblerOneLeft::
+	msgbox CeladonCity_GameCorner_Text_GamblerOneJackpotLeft
+	release
+	end
+
+CeladonCity_GameCorner_EventScript_GamblerReward::
+	msgbox CeladonCity_GameCorner_Text_GamblerAllFour
+	setvar VAR_0x8004, SPECIES_SNORLAX
+	setvar VAR_0x8005, 35
+	special GiveShinyGiftMon
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, CeladonCity_GameCorner_EventScript_GamblerSnorlaxParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, CeladonCity_GameCorner_EventScript_GamblerSnorlaxPC
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox Text_NoMoreRoomForPokemon
+	release
+	end
+
+CeladonCity_GameCorner_EventScript_GamblerSnorlaxParty::
+	setflag FLAG_GOT_GAMBLER_SNORLAX
+	call CeladonCity_GameCorner_EventScript_GamblerObtainedSnorlax
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_EventScript_GamblerKeepShining
+	getpartysize
+	subvar VAR_RESULT, 1
+	copyvar VAR_0x8004, VAR_RESULT
+	call EventScript_ChangePokemonNickname
+	goto CeladonCity_GameCorner_EventScript_GamblerKeepShining
+	end
+
+CeladonCity_GameCorner_EventScript_GamblerSnorlaxPC::
+	setflag FLAG_GOT_GAMBLER_SNORLAX
+	call CeladonCity_GameCorner_EventScript_GamblerObtainedSnorlax
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_EventScript_GamblerSnorlaxSentToPC
+	call EventScript_NameReceivedBoxMon
+CeladonCity_GameCorner_EventScript_GamblerSnorlaxSentToPC::
+	call EventScript_TransferredToPC
+	goto CeladonCity_GameCorner_EventScript_GamblerKeepShining
+	end
+
+CeladonCity_GameCorner_EventScript_GamblerObtainedSnorlax::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	bufferspeciesname STR_VAR_1, SPECIES_SNORLAX
+	playfanfare MUS_LEVEL_UP
+	message Text_PlayerObtainedTheMon
+	waitmessage
+	waitfanfare
+	return
+
+CeladonCity_GameCorner_EventScript_GamblerKeepShining::
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox CeladonCity_GameCorner_Text_GamblerKeepShining
+	release
+	end
+
+CeladonCity_GameCorner_EventScript_GamblerDone::
+	msgbox CeladonCity_GameCorner_Text_GamblerRememberThisRoll
+	release
 	end
 
 CeladonCity_GameCorner_EventScript_Scientist::
@@ -411,31 +567,32 @@ CeladonCity_GameCorner_EventScript_OpenRocketHideout::
 	setflag FLAG_OPENED_ROCKET_HIDEOUT
 	return
 
-CeladonCity_GameCorner_EventScript_RocketGrunt::
-	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_7, CeladonCity_GameCorner_Text_GruntIntro, CeladonCity_GameCorner_Text_GruntDefeat, CeladonCity_GameCorner_Text_DefeatedGrunt
-	msgbox CeladonCity_GameCorner_Text_GruntPostBattle, MSGBOX_AUTOCLOSE
+@ JAMES (8 December 2026) in place of the ROCKET GRUNT at the poster; same event
+CeladonCity_GameCorner_EventScript_James::
+	trainerbattle_single TRAINER_ROCKET_JAMES_GAME_CORNER, CeladonCity_GameCorner_Text_JamesIntro, CeladonCity_GameCorner_Text_JamesDefeat, CeladonCity_GameCorner_Text_DefeatedJames
+	msgbox CeladonCity_GameCorner_Text_JamesPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-CeladonCity_GameCorner_Text_DefeatedGrunt::
-	msgbox CeladonCity_GameCorner_Text_GruntPostBattle
+CeladonCity_GameCorner_Text_DefeatedJames::
+	msgbox CeladonCity_GameCorner_Text_JamesPostBattle
 	closemessage
-	call_if_eq VAR_FACING, DIR_WEST, CeladonCity_GameCorner_Text_GruntExitWest
-	call_if_ne VAR_FACING, DIR_WEST, CeladonCity_GameCorner_Text_GruntExit
-	removeobject LOCALID_GRUNT
+	call_if_eq VAR_FACING, DIR_WEST, CeladonCity_GameCorner_Text_JamesExitWest
+	call_if_ne VAR_FACING, DIR_WEST, CeladonCity_GameCorner_Text_JamesExit
+	removeobject LOCALID_JAMES
 	release
 	end
 
-CeladonCity_GameCorner_Text_GruntExitWest::
-	applymovement LOCALID_GRUNT, CeladonCity_GameCorner_Movement_GruntExitWest
+CeladonCity_GameCorner_Text_JamesExitWest::
+	applymovement LOCALID_JAMES, CeladonCity_GameCorner_Movement_JamesExitWest
 	waitmovement 0
 	return
 
-CeladonCity_GameCorner_Text_GruntExit::
-	applymovement LOCALID_GRUNT, CeladonCity_GameCorner_Movement_GruntExit
+CeladonCity_GameCorner_Text_JamesExit::
+	applymovement LOCALID_JAMES, CeladonCity_GameCorner_Movement_JamesExit
 	waitmovement 0
 	return
 
-CeladonCity_GameCorner_Movement_GruntExitWest::
+CeladonCity_GameCorner_Movement_JamesExitWest::
 	walk_down
 	walk_right
 	walk_right
@@ -446,7 +603,7 @@ CeladonCity_GameCorner_Movement_GruntExitWest::
 	walk_right
 	step_end
 
-CeladonCity_GameCorner_Movement_GruntExit::
+CeladonCity_GameCorner_Movement_JamesExit::
 	walk_right
 	walk_right
 	walk_right
