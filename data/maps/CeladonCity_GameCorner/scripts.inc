@@ -310,6 +310,9 @@ CeladonCity_GameCorner_EventScript_GamblerSnorlaxPC::
 	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_EventScript_GamblerSnorlaxSentToPC
 	call EventScript_NameReceivedBoxMon
 CeladonCity_GameCorner_EventScript_GamblerSnorlaxSentToPC::
+	@ EventScript_TransferredToPC names the species from VAR_TEMP_1, which held
+	@ the jackpot count ("???????? was sent to…" until fixed, 8 December)
+	setvar VAR_TEMP_1, SPECIES_SNORLAX
 	call EventScript_TransferredToPC
 	goto CeladonCity_GameCorner_EventScript_GamblerKeepShining
 	end
