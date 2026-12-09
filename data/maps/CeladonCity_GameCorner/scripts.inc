@@ -569,6 +569,20 @@ CeladonCity_GameCorner_EventScript_OpenRocketHideout::
 
 @ JAMES (8 December 2026) in place of the ROCKET GRUNT at the poster; same event
 CeladonCity_GameCorner_EventScript_James::
+	@ First talk: his opening lines before the battle starts, so the encounter
+	@ music only begins with "Prepare for trouble!" (owner, 8 December)
+	checktrainerflag TRAINER_ROCKET_JAMES_GAME_CORNER
+	goto_if_eq VAR_RESULT, TRUE, CeladonCity_GameCorner_EventScript_JamesBattle
+	lock
+	msgbox CeladonCity_GameCorner_Text_JamesMuttering
+	closemessage
+	playse SE_PIN
+	applymovement LOCALID_JAMES, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_JAMES, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox CeladonCity_GameCorner_Text_JamesYouAgain
+CeladonCity_GameCorner_EventScript_JamesBattle::
 	trainerbattle_single TRAINER_ROCKET_JAMES_GAME_CORNER, CeladonCity_GameCorner_Text_JamesIntro, CeladonCity_GameCorner_Text_JamesDefeat, CeladonCity_GameCorner_Text_DefeatedJames
 	msgbox CeladonCity_GameCorner_Text_JamesPostBattle, MSGBOX_AUTOCLOSE
 	end

@@ -82,7 +82,7 @@ CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace::
     .string "by TEAM ROCKET.$"
 
 CeladonCity_GameCorner_Text_ThinkMachinesHaveDifferentOdds::
-    .string "The odds of hitting the jackpot in\n"
+    .string "The odds of hitting the JACKPOT in\n"
     .string "CARD MATCH are less than one\l"
     .string "percent!\p"
     .string "But no other game pays out\n"
@@ -106,7 +106,7 @@ CeladonCity_GameCorner_Text_WinOrLoseItsOnlyLuck::
     .string "As soon as I find MEOWTH,\n"
     .string "I cash out!\p"
     .string "I'm scared of risking it all\n"
-    .string "for the jackpot!$"
+    .string "for the JACKPOT!$"
 
 CeladonCity_GameCorner_Text_GymGuyAdvice::
     .string "Hey!\p"
@@ -141,7 +141,7 @@ CeladonCity_GameCorner_Text_ComeOnSlowpoke::
     .string "If you ain't first, you're last!$"
 
 CeladonCity_GameCorner_Text_ChasingThatHigh::
-    .string "I won the jackpot once.\n"
+    .string "I won the JACKPOT once.\n"
     .string "That was over ten years ago.\p"
     .string "I've been chasing that high\n"
     .string "ever since…$"
@@ -153,15 +153,13 @@ CeladonCity_GameCorner_Text_GamblerChallenge::
     .string "amateurs.\p"
     .string "I've got a proposition for you.\n"
     .string "A challenge, if you will.\p"
-    .string "Are you good enough to be\n"
-    .string "a legend like me?\p"
-    .string "I've hit the JACKPOT on every\n"
-    .string "new game in this place.\l"
-    .string "Think you can do the same?\p"
-    .string "Go ahead and hit the JACKPOT on\n"
-    .string "every new game in here, and I'll\l"
-    .string "show you something that really\l"
-    .string "shines.$"
+    .string "Are you good enough to be a\n"
+    .string "gambling legend like me?\p"
+    .string "I've hit the JACKPOT everywhere.\n"
+    .string "I challenge you to do the same!\p"
+    .string "Hit it big in every new game they\n"
+    .string "got here, and I'll show you\l"
+    .string "something that really shines.$"
 
 CeladonCity_GameCorner_Text_GamblerJackpotsLeft::
     .string "Think you've got what it takes,\n"
@@ -224,16 +222,20 @@ CeladonCity_GameCorner_Text_WatchReelsClosely::
     .string "The trick is to watch the reels\n"
     .string "closely.$"
 
-CeladonCity_GameCorner_Text_JamesIntro::
+CeladonCity_GameCorner_Text_JamesMuttering::
     .string "Now, where did JESSIE say the\n"
     .string "hidden button was?\p"
-    .string "Behind the poster or under the…\p"
+    .string "Behind the poster or under the…$"
+
+CeladonCity_GameCorner_Text_JamesYouAgain::
     .string "Huh?! You again?!\p"
     .string "Of all the people to run into,\n"
     .string "it had to be that meddlesome\l"
     .string "little twerp!\p"
-    .string "Well, JESSIE isn't here to take\n"
-    .string "the credit this time!\p"
+    .string "Well, JESSIE isn't here to\n"
+    .string "screw it up this time!$"
+
+CeladonCity_GameCorner_Text_JamesIntro::
     .string "Prepare for trouble!$"
 
 CeladonCity_GameCorner_Text_JamesDefeat::
@@ -280,7 +282,7 @@ CeladonCity_GameCorner_Text_CardMatchWantToPlay::
     .string "Want to play?$"
 
 CeladonCity_GameCorner_Text_CardMatchNotEnoughCoins::
-    .string "You need at least 10 coins\n"
+    .string "You need at least 10 COINS\n"
     .string "to play CARD MATCH.$"
 
 CeladonCity_GameCorner_Text_HigherOrLowerWantToPlay::
@@ -288,7 +290,7 @@ CeladonCity_GameCorner_Text_HigherOrLowerWantToPlay::
     .string "Want to play?$"
 
 CeladonCity_GameCorner_Text_HigherOrLowerNotEnoughCoins::
-    .string "You need at least 10 coins\n"
+    .string "You need at least 10 COINS\n"
     .string "to play HIGHER OR LOWER.$"
 
 CeladonCity_GameCorner_Text_LuckyNineWantToPlay::
@@ -296,7 +298,7 @@ CeladonCity_GameCorner_Text_LuckyNineWantToPlay::
     .string "VOLTORB! Want to play?$"
 
 CeladonCity_GameCorner_Text_LuckyNineNotEnoughCoins::
-    .string "You need at least 10 coins\n"
+    .string "You need at least 10 COINS\n"
     .string "to play LUCKY NINE.$"
 
 CeladonCity_GameCorner_Text_PokemonDerbyWantToPlay::
@@ -304,5 +306,5 @@ CeladonCity_GameCorner_Text_PokemonDerbyWantToPlay::
     .string "Want to play?$"
 
 CeladonCity_GameCorner_Text_PokemonDerbyNotEnoughCoins::
-    .string "You need at least 10 coins\n"
+    .string "You need at least 10 COINS\n"
     .string "to play POKéMON DERBY.$"

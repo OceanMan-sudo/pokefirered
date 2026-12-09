@@ -178,11 +178,11 @@ static const struct SpriteTemplate sSpriteTemplate_Banner = {
 
 static const u8 sText_TopBar[] = _("COINS {STR_VAR_1}   BET {STR_VAR_2}");
 const u8 gText_GameCornerMinigame_ChooseBet[] = _("{UP_ARROW}{DOWN_ARROW}{LEFT_ARROW}{RIGHT_ARROW} Bet   A: Deal   B: Quit");
-static const u8 sText_WonCoins[] = _("You won {STR_VAR_1} coins!");
-static const u8 sText_BetBack[] = _("You got your {STR_VAR_1} coins back.");
-static const u8 sText_LostCoins[] = _("You lost {STR_VAR_1} coins…");
+static const u8 sText_WonCoins[] = _("You won {STR_VAR_1} COINS!");
+static const u8 sText_BetBack[] = _("You got your {STR_VAR_1} COINS back.");
+static const u8 sText_LostCoins[] = _("You lost {STR_VAR_1} COINS…");
 const u8 gText_GameCornerMinigame_PlayAgain[] = _("A: Play again   B: Quit");
-static const u8 sText_NotEnoughCoins[] = _("You need at least 10 coins to play.");
+static const u8 sText_NotEnoughCoins[] = _("You need at least 10 COINS to play.");
 
 // White text on a dark grey bar, as on the DEXNAV
 const u8 gGameCornerMinigame_BarColors[] = {TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY};

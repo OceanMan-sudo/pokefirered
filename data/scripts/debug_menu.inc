@@ -462,12 +462,13 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
 	goto_if_eq VAR_RESULT, 3, EventScript_DebugDex
 	goto_if_eq VAR_RESULT, 4, EventScript_DebugChampion
+	goto_if_eq VAR_RESULT, 5, EventScript_DebugJackpots
 	goto EventScript_DebugMain
 
 EventScript_DebugBadges::
@@ -524,6 +525,14 @@ EventScript_DebugChampion::
 	msgbox DebugMenu_Text_ConfirmChampion, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, EventScript_DebugProgress
 	setflag FLAG_SYS_GAME_CLEAR
+	goto EventScript_DebugProgressDone
+
+@ Celadon Game Corner gambler's quest: all four new games count as JACKPOT hit
+EventScript_DebugJackpots::
+	setflag FLAG_JACKPOT_CARD_MATCH
+	setflag FLAG_JACKPOT_HIGHER_OR_LOWER
+	setflag FLAG_JACKPOT_LUCKY_NINE
+	setflag FLAG_JACKPOT_POKEMON_DERBY
 	goto EventScript_DebugProgressDone
 
 EventScript_DebugProgressDone::
@@ -1035,6 +1044,9 @@ DebugMenu_Text_BeatTheChampion::
 
 DebugMenu_Text_ConfirmChampion::
     .string "Mark the game as beaten?\pThis changes the story and\ncannot be undone here.$"
+
+DebugMenu_Text_AllJackpots::
+    .string "ALL JACKPOTS$"
 
 DebugMenu_Text_ProgressDone::
     .string "Done!$"

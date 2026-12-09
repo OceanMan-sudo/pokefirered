@@ -29,6 +29,10 @@ The owner's review of the Celadon Game Corner. Answers (8 December): HIGHER OR L
 - JAMES trainer: trainer 357 (was `TRAINER_TEAM_ROCKET_GRUNT_7`) renamed `TRAINER_ROCKET_JAMES_GAME_CORNER`, class TEAM ROCKET, name JAMES, KOFFING 28, picture `TRAINER_PIC_JAMES` (149). A save that already beat the grunt counts JAMES as beaten.
 - (11, 9) has a DERBY event, but the OLD MAN sits in front of it, so it cannot be used.
 
+## Follow-ups (8 December, evening)
+
+- Owner tested: JAMES's sprites, event and battle are right; the gambler counts jackpots down correctly. Changed: JACKPOT/COINS in capitals everywhere in the Game Corner, new challenge wording, JAMES's "screw it up this time!", his intro split so the encounter music starts at "Prepare for trouble!", debug PROGRESS > ALL JACKPOTS to test the reward.
+
 ## INFO CLERK (as built)
 
 Intro: "Welcome to the GAME CORNER! / We've got four brand-new games, / and we're so excited about them! / Would you like to hear about them?" (YES/NO; NO: "Then good luck out there!")
