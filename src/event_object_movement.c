@@ -194,6 +194,8 @@ static u8 setup##_callback(struct ObjectEvent *objectEvent, struct Sprite *sprit
 
 EWRAM_DATA u8 sCurrentReflectionType = 0;
 EWRAM_DATA u16 sCurrentSpecialObjectPaletteTag = 0;
+// Palette tag each shared NPC slot (PALSLOT_NPC_1 to _4) holds right now; see PatchOwnPaletteIntoSharedSlot
+static EWRAM_DATA u16 sSharedNpcSlotPaletteTags[PALSLOT_NPC_4 - PALSLOT_NPC_1 + 1] = {0};
 
 const u8 gReflectionEffectPaletteMap[16] = {
     [PALSLOT_PLAYER]                 = PALSLOT_PLAYER_REFLECTION,
@@ -2224,14 +2226,20 @@ void PatchObjectPalette(u16 paletteTag, u8 paletteSlot)
 
 // A sprite with its own palette tag in one of the four shared NPC slots (MILTANK and TAUROS on Route 8)
 // loads that palette into the slot when it appears, replacing the shared blue/pink/green/white palette
-// there for the rest of the map. Only use it in a slot no other sprite on that map uses (see SYSTEMS.md).
+// there. Only use it in a slot no other sprite on that map uses (see SYSTEMS.md).
+// The slot's current tag is tracked, so when a sprite with the slot's usual palette appears later (for
+// example after walking from Route 8 into Lavender Town, which does not reset palettes), the usual
+// palette is loaded back. Whichever sprite appeared last decides the slot's colours.
 static void PatchOwnPaletteIntoSharedSlot(const struct ObjectEventGraphicsInfo *graphicsInfo)
 {
     u8 slot = graphicsInfo->paletteSlot;
 
     if (slot >= PALSLOT_NPC_1 && slot <= PALSLOT_NPC_4
-     && graphicsInfo->paletteTag != gObjectPaletteTagSets[sCurrentReflectionType][slot])
+     && graphicsInfo->paletteTag != sSharedNpcSlotPaletteTags[slot - PALSLOT_NPC_1])
+    {
         PatchObjectPalette(graphicsInfo->paletteTag, slot);
+        sSharedNpcSlotPaletteTags[slot - PALSLOT_NPC_1] = graphicsInfo->paletteTag;
+    }
 }
 
 void PatchObjectPaletteRange(const u16 *paletteTags, u8 minSlot, u8 maxSlot)
@@ -2715,6 +2723,8 @@ void TryOverrideObjectEventTemplateCoords(u8 localId, u8 mapNum, u8 mapGroup)
 
 void InitObjectEventPalettes(u8 palSlot)
 {
+    u8 i;
+
     FreeAndReserveObjectSpritePalettes();
     sCurrentSpecialObjectPaletteTag = OBJ_EVENT_PAL_TAG_NONE;
     sCurrentReflectionType = palSlot;
@@ -2727,6 +2737,8 @@ void InitObjectEventPalettes(u8 palSlot)
     {
         PatchObjectPaletteRange(gObjectPaletteTagSets[sCurrentReflectionType], 0, 10);
     }
+    for (i = 0; i < ARRAY_COUNT(sSharedNpcSlotPaletteTags); i++)
+        sSharedNpcSlotPaletteTags[i] = gObjectPaletteTagSets[sCurrentReflectionType][PALSLOT_NPC_1 + i];
 }
 
 u16 GetObjectPaletteTag(u8 palSlot)

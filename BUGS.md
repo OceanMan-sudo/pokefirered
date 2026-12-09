@@ -37,6 +37,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-17 | Low | Confirmed | Ice Body and Snow Cloak holders are not protected from hail by the ability itself | Fixed, tested (Snow Cloak) |
 | BUG-18 | Low | Confirmed | Typos and small code tidiness issues | Open |
 | BUG-19 | Low | Confirmed | In double battles the enemy can try to switch in a Pokémon already out (from the original game) | Fixed, awaiting test |
+| BUG-20 | Medium | Confirmed | Walking from Route 8 into Lavender Town shows Lavender's BOY and WORKER in MILTANK and TAUROS colours | Fixed, awaiting test |
 
 ---
 
@@ -171,6 +172,13 @@ In the main games these abilities protect from hail damage on their own. Here on
 
 - **Where:** `FindMonWithFlagsAndSuperEffective` in `src/battle_ai_switch_items.c`.
 - **Confirmed:** Part way through its search it reuses the variable that remembers which Pokémon is already out, so in a double battle it can pick that one as the "replacement". This comes from the original game. Found while testing the AI changes; it showed up 2 times in 200,000 random test situations.
+
+### BUG-20: Farm colours carried into Lavender Town
+**Status (2026-12-09):** Fixed, awaiting test. Found by the owner on 9 December.
+
+- **Seen:** after walking from Lavender Town to the Route 8 farm and back, the BOY at (10, 7) is drawn in MILTANK's dark colours and the WORKER at (12, 12) in TAUROS's browns. Happens every time.
+- **Cause:** MILTANK and TAUROS load their own palettes into the shared green and white NPC slots (`PatchOwnPaletteIntoSharedSlot`). Crossing a map edge does not reset NPC palettes (only warps, battles and menus do, through `InitObjectEventPalettes`), so Lavender's green and white NPCs used the farm palettes.
+- **Fix:** `src/event_object_movement.c` now tracks which palette each shared slot holds (`sSharedNpcSlotPaletteTags`, reset in `InitObjectEventPalettes`). Any sprite in a shared slot whose palette differs from what the slot holds loads its own, so the usual palettes come back when Lavender's NPCs appear. If sprites from both maps are on screen at the edge, the one that appeared last decides the colours.
 
 ## Things to keep an eye on (not bugs)
 

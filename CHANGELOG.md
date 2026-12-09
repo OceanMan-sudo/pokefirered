@@ -22,6 +22,7 @@ Claude-assisted changes you have not yet reported as working.
 - **Brock's Geodude** having Sturdy, and caught Slugma showing Magma Armor.
 - **Other AI fixes:** healing when hurt, Soundproof, immunities and the new weather abilities. The Physical/Special and Facade decisions were not checked one by one.
 - **Double battle switching fix (BUG-19):** too rare to check reliably in game.
+- **Farm colours no longer carry into Lavender Town (BUG-20, 9 December):** shared NPC palette slots are restored when a sprite with the usual palette appears.
 
 Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 
