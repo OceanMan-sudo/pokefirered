@@ -373,14 +373,15 @@ EventScript_DebugAbilityEgg::
 
 EventScript_DebugItems::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Repels, DebugMenu_Text_PokeBalls, DebugMenu_Text_EvolutionItems, DebugMenu_Text_AllTmsAndHms, DebugMenu_Text_Bicycle, DebugMenu_Text_Money, DebugMenu_Text_ChooseAnyItem, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Repels, DebugMenu_Text_PokeBalls, DebugMenu_Text_EvolutionItems, DebugMenu_Text_AllTmsAndHms, DebugMenu_Text_Bicycle, DebugMenu_Text_Money, DebugMenu_Text_MaxCoins, DebugMenu_Text_ChooseAnyItem, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugRepels
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugBalls
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugEvoItems
 	goto_if_eq VAR_RESULT, 3, EventScript_DebugAllTms
 	goto_if_eq VAR_RESULT, 4, EventScript_DebugBicycle
 	goto_if_eq VAR_RESULT, 5, EventScript_DebugMoney
-	goto_if_eq VAR_RESULT, 6, EventScript_DebugAnyItem
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugMaxCoins
+	goto_if_eq VAR_RESULT, 7, EventScript_DebugAnyItem
 	goto EventScript_DebugMain
 
 EventScript_DebugRepels::
@@ -431,6 +432,18 @@ EventScript_DebugAddDexNav::
 EventScript_DebugMoney::
 	addmoney 999999
 	goto EventScript_DebugItemsDone
+
+@ COINS to the 9999 limit, and a COIN CASE if you have none (8 December)
+EventScript_DebugMaxCoins::
+	checkitem ITEM_COIN_CASE
+	call_if_eq VAR_RESULT, FALSE, EventScript_DebugGiveCoinCase
+	setflag FLAG_GOT_COIN_CASE
+	addcoins MAX_COINS
+	goto EventScript_DebugItemsDone
+
+EventScript_DebugGiveCoinCase::
+	additem ITEM_COIN_CASE
+	return
 
 EventScript_DebugItemsDone::
 	msgbox DebugMenu_Text_ItemsDone
@@ -1014,6 +1027,9 @@ DebugMenu_Text_Bicycle::
 
 DebugMenu_Text_Money::
     .string "MONEY$"
+
+DebugMenu_Text_MaxCoins::
+    .string "MAX COINS$"
 
 DebugMenu_Text_ChooseAnyItem::
     .string "CHOOSE ANY ITEM$"

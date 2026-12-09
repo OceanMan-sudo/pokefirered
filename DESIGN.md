@@ -14,8 +14,8 @@ A **debug menu** is in the normal game for testing and will be removed before ve
 | Pokémon | Pick any of the 386 by National Dex number and a level from 1 to 100 |
 | Teach Move | Pick a party Pokémon and any move by number. If it already knows four moves, you choose which to replace. Learnsets are not changed |
 | Ability | Pick a party Pokémon and any ability by number, or **Usual ability** (the last number) to undo it. The choice stays with that Pokémon, in battle and on its summary screen, until changed. Opposing trainers' Pokémon can't be changed |
-| Items | Repels, Poké Balls, evolution items, all TMs and HMs, Bicycle, money, or any item by number |
-| Progress | All badges; badges plus HM01–HM07; Fly map; Pokédex with National Dex; mark the Champion as beaten |
+| Items | Repels, Poké Balls, evolution items, all TMs and HMs, Bicycle, money, max COINS (9,999, plus a COIN CASE if you have none), or any item by number |
+| Progress | All badges; badges plus HM01–HM07; Fly map; Pokédex with National Dex; mark the Champion as beaten; all four Game Corner JACKPOTS (the gambler's quest) |
 | Battle | **Wild Pokémon:** pick a species and level, then the battle starts (it can be caught). **Rival** (pick the fight: Oak's Lab, Route 22 early, Cerulean, S.S. ANNE, Pokémon Tower, Silph Co., Route 22 late; then which starter you chose), **Gym Leaders, Elite Four, Elite Four rematch, Champion, Champion rematch, Giovanni (Rocket Hideout, Silph Co.):** fight that trainer with the usual rules. Winning gives no badge and does not mark the trainer as beaten; losing blacks out as usual. Needs a Pokémon; not in the Safari Zone |
 | Walk through walls | On or off. Walk through walls, people and height changes (including onto water). Ledges, doors and the map edge work as usual. Not saved: a reset turns it off |
 | Heal | Heals the party |
