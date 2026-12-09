@@ -38,7 +38,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-18 | Low | Confirmed | Typos and small code tidiness issues | Open |
 | BUG-19 | Low | Confirmed | In double battles the enemy can try to switch in a Pokémon already out (from the original game) | Fixed, awaiting test |
 | BUG-20 | Medium | Confirmed | Walking from Route 8 into Lavender Town shows Lavender's BOY and WORKER in MILTANK and TAUROS colours | Fixed, tested |
-| BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again instead of its ball | Fixed, not yet tested |
+| BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again | Fixed, not yet tested |
 
 ---
 
@@ -186,7 +186,7 @@ In the main games these abilities protect from hail damage on their own. Here on
 
 - **Seen:** catch a POKéMON; catch EXP levels up one of yours, which tries to learn a move; after the move-replace screen the caught POKéMON's sprite is back where its ball was.
 - **Cause:** leaving for the summary screen frees every sprite; `CB2_ReshowBattleScreenAfterMenu` (`src/reshow_battle_screen.c`) rebuilds each battler that still has HP, and a just-caught wild POKéMON still has HP (it is only given to the player later in the script). The ball was a sprite of the throw animation, so it was not rebuilt.
-- **Fix:** `Cmd_handleballthrow` notes the caught battler in `gCaughtWildMonBattler` (battler + 1, reset in `BattleStartClearSetData`). On a rebuild, `ShowCaughtMonBall` hides that battler's sprite and puts the ball it was caught in (its `MON_DATA_POKEBALL`, so QUICK BALL etc. show correctly) where the throw left it (battler X, Y + 24).
+- **Fix:** `Cmd_handleballthrow` notes the caught battler in `gCaughtWildMonBattler` (battler + 1, reset in `BattleStartClearSetData`). On a rebuild, `HideCaughtMon` keeps that battler's sprite hidden. No ball is drawn: the throw animation fades the ball out after a catch (a first version put the ball back; the owner pointed out it should be gone, 9 December).
 
 ## Things to keep an eye on (not bugs)
 

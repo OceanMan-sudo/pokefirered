@@ -8,14 +8,13 @@
 #include "battle_interface.h"
 #include "battle_anim.h"
 #include "battle_controllers.h"
-#include "pokeball.h"
 
 static void CB2_ReshowBattleScreenAfterMenu(void);
 static void ReshowBattleScreen_TurnOnDisplay(void);
 static bool8 LoadBattlerSpriteGfx(u8 battlerId);
 static void CreateBattlerSprite(u8 battlerId);
 static void CreateHealthboxSprite(u8 battlerId);
-static void ShowCaughtMonBall(u8 battler);
+static void HideCaughtMon(u8 battler);
 
 void ReshowBattleScreenDummy(void)
 {
@@ -276,26 +275,16 @@ static void CreateBattlerSprite(u8 battler)
         }
         gSprites[gBattlerSpriteIds[battler]].invisible = gBattleSpritesDataPtr->battlerData[battler].invisible;
         if (gCaughtWildMonBattler == battler + 1)
-            ShowCaughtMonBall(battler);
+            HideCaughtMon(battler);
     }
 }
 
 // Fix (9 December 2026): catch EXP can open the move-learning screen right after a catch.
-// Coming back rebuilt the caught POKéMON's sprite; hide it and put back the ball it was
-// caught in, resting where the throw animation leaves it.
-static void ShowCaughtMonBall(u8 battler)
+// Coming back rebuilt the caught POKéMON's sprite. Keep it hidden; the ball isn't put
+// back, because the throw animation fades the ball out after the catch anyway.
+static void HideCaughtMon(u8 battler)
 {
-    u8 ballId, spriteId;
-
     gSprites[gBattlerSpriteIds[battler]].invisible = TRUE;
-    ballId = ItemIdToBallId(GetMonData(&gEnemyParty[gBattlerPartyIndexes[battler]], MON_DATA_POKEBALL));
-    LoadBallGfx(ballId);
-    spriteId = CreateSprite(&gBallSpriteTemplates[ballId],
-                            GetBattlerSpriteCoord(battler, BATTLER_COORD_X),
-                            GetBattlerSpriteCoord(battler, BATTLER_COORD_Y) + 24,
-                            29);
-    if (spriteId != MAX_SPRITES)
-        gSprites[spriteId].callback = SpriteCallbackDummy;
 }
 
 static void CreateHealthboxSprite(u8 battler)
