@@ -156,5 +156,7 @@
       "script": "PokemonTower_7F_EventScript_Doppelganger"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+
+  ]
 }
