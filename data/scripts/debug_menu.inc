@@ -5,7 +5,7 @@ EventScript_DebugMenu::
 	lockall
 EventScript_DebugMain::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Warp, DebugMenu_Text_Pokemon, DebugMenu_Text_TeachMove, DebugMenu_Text_Ability, DebugMenu_Text_Items, DebugMenu_Text_Progress, DebugMenu_Text_Battle, DebugMenu_Text_Walls, DebugMenu_Text_Heal, DebugMenu_Text_Exit
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Warp, DebugMenu_Text_Pokemon, DebugMenu_Text_TeachMove, DebugMenu_Text_Ability, DebugMenu_Text_Items, DebugMenu_Text_Progress, DebugMenu_Text_Battle, DebugMenu_Text_Walls, DebugMenu_Text_Heal, DebugMenu_Text_PC, DebugMenu_Text_Exit
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugWarp
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugMon
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugTeach
@@ -15,6 +15,7 @@ EventScript_DebugMain::
 	goto_if_eq VAR_RESULT, 6, EventScript_DebugBattle
 	goto_if_eq VAR_RESULT, 7, EventScript_DebugWalls
 	goto_if_eq VAR_RESULT, 8, EventScript_DebugHeal
+	goto_if_eq VAR_RESULT, 9, EventScript_DebugPC
 	goto EventScript_DebugExit
 
 EventScript_DebugExit::
@@ -28,6 +29,60 @@ EventScript_DebugHeal::
 	waitfanfare
 	msgbox DebugMenu_Text_Healed
 	goto EventScript_DebugMain
+
+@ The usual PC menu, without the turn-on animation (that would draw a PC tile in front of the player)
+EventScript_DebugPC::
+	closemessage
+	playse SE_PC_ON
+EventScript_DebugPCMenu::
+	message Text_AccessWhichPC
+	waitmessage
+	special CreatePCMenu
+	waitstate
+	switch VAR_RESULT
+	case 0, EventScript_DebugPCStorage
+	case 1, EventScript_DebugPCPlayer
+	case 2, EventScript_DebugPCOak
+	case 3, EventScript_DebugPCHallOfFame
+	goto EventScript_DebugPCOff
+	end
+
+EventScript_DebugPCStorage::
+	playse SE_PC_LOGIN
+	special ShowPokemonStorageSystemPC
+	waitstate
+	goto EventScript_DebugPCMenu
+	end
+
+EventScript_DebugPCPlayer::
+	playse SE_PC_LOGIN
+	special PlayerPC
+	waitstate
+	goto EventScript_DebugPCMenu
+	end
+
+EventScript_DebugPCOak::
+	goto_if_unset FLAG_SYS_POKEDEX_GET, EventScript_DebugPCMenu
+	playse SE_PC_LOGIN
+	setflag FLAG_OAKS_RATING_IS_VIA_PC
+	call PokedexRating_EventScript_Rate
+	clearflag FLAG_OAKS_RATING_IS_VIA_PC
+	goto EventScript_DebugPCMenu
+	end
+
+EventScript_DebugPCHallOfFame::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, EventScript_DebugPCMenu
+	playse SE_PC_LOGIN
+	special HallOfFamePCBeginFade
+	waitstate
+	goto EventScript_DebugPCMenu
+	end
+
+EventScript_DebugPCOff::
+	playse SE_PC_OFF
+	special SetHelpContextForMap
+	goto EventScript_DebugMain
+	end
 
 EventScript_DebugWarp::
 	checkflag FLAG_SYS_SAFARI_MODE
@@ -898,6 +953,9 @@ DebugMenu_Text_Progress::
 
 DebugMenu_Text_Heal::
     .string "HEAL$"
+
+DebugMenu_Text_PC::
+    .string "PC$"
 
 DebugMenu_Text_Exit::
     .string "EXIT$"

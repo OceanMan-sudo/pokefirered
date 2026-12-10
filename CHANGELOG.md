@@ -10,6 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
+- **Debug menu PC (10 December):** a PC option that opens the usual PC menu (boxes, your item PC, PROF. OAK's rating, Hall of Fame) anywhere.
 - **ROOST CAFE people (10 December):** everyone's dialogue; PIDGEOT's shop with the new ACAI BOWL (Full Heal, ¥800), SMOOTHIE (Max Ether, ¥800) and COLD BREW (Max Elixir, ¥1800); ¥200 MILKSHAKE heal; GYARADOS → HITMONCHAN card trade; TAILWIND tutor (new tutor move, 41 species from Gen 9 and Pokémon Champions); TOGEPI EGG and Johto starter reward; JESSIE, JAMES and MEOWTH scenes and their double battles ([notes](docs/owner_notes/2026-12-09_route14_cafe.md)).
 - **DEXNAV opening flash** fixed, **Route 14 sign** reads on walk-in, **LUKAS's BLASTOISE** moveset (10 December).
 - **Route 14 trainers and grass (10 December, tested):** new bird-cult teams and lines, RIPLEY, JANICE and LUKAS, three trainers removed, SHARP BEAK ball, cafe sign, bird-only grass ([notes](docs/owner_notes/2026-12-10_route14.md)).
