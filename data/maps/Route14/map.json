@@ -238,11 +238,15 @@
     }
   ],
   "warp_events": [
-
+    {
+      "x": 9,
+      "y": 22,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE14_CAFE",
+      "dest_warp_id": "1"
+    }
   ],
-  "coord_events": [
-
-  ],
+  "coord_events": [],
   "bg_events": [
     {
       "type": "sign",
@@ -254,8 +258,8 @@
     },
     {
       "type": "hidden_item",
-      "x": 9,
-      "y": 20,
+      "x": 11,
+      "y": 24,
       "elevation": 3,
       "item": "ITEM_ZINC",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE14_ZINC",

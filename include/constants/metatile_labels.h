@@ -78,6 +78,9 @@
 #define METATILE_LavenderTown_Door  0x2A2
 #define METATILE_LavenderTown_FarmhouseDoor  0x377   // Route 8 farmhouse (dev_scripts/farmhouse/exterior.py)
 
+// gTileset_Route14
+#define METATILE_Route14_CafeDoor  0x36B   // dev_scripts/route14_cafe/build.py (open archway, no door animation)
+
 // gTileset_Mart
 #define METATILE_Mart_CounterMid_Bottom  0x2C0
 #define METATILE_Mart_CounterMid_Top     0x2BF

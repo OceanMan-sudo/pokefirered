@@ -1381,6 +1381,8 @@ Text_TestMsg::
 	.include "data/maps/PalletTown_DevelopersOffice/text.inc"
 	.include "data/maps/Route8_Farmhouse/scripts.inc"
 	.include "data/maps/Route8_Farmhouse/text.inc"
+	.include "data/maps/Route14_Cafe/scripts.inc"
+	.include "data/maps/Route14_Cafe/text.inc"
 
 	.include "data/maps/ViridianCity_HouseOfNuzlocke/scripts.inc"
 	.include "data/maps/ViridianCity_HouseOfNuzlocke/text.inc"

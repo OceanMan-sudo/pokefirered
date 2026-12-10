@@ -479,7 +479,8 @@
   "gMapGroup_IndoorRoute15": [
     "Route15_WestEntrance_1F",
     "Route15_WestEntrance_2F",
-    "Route15_HouseofElements"
+    "Route15_HouseofElements",
+    "Route14_Cafe"
   ],
   "gMapGroup_IndoorRoute16": [
     "Route16_House",

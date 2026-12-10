@@ -207,3 +207,6 @@ const u32 gMetatileAttributes_CardShop[] = INCBIN_U32("data/tilesets/secondary/c
 
 const u16 gMetatiles_Farmhouse[] = INCBIN_U16("data/tilesets/secondary/farmhouse/metatiles.bin");
 const u32 gMetatileAttributes_Farmhouse[] = INCBIN_U32("data/tilesets/secondary/farmhouse/metatile_attributes.bin");
+
+const u16 gMetatiles_Route14[] = INCBIN_U16("data/tilesets/secondary/route14/metatiles.bin");
+const u32 gMetatileAttributes_Route14[] = INCBIN_U32("data/tilesets/secondary/route14/metatile_attributes.bin");

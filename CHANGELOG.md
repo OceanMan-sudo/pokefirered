@@ -10,6 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
+- **Route 14 cafe (outside and empty room):** own Route 14 tileset, cafe at (7–11, 19–23), grass patch removed, ZINC moved ([notes](docs/owner_notes/2026-12-09_route14_cafe.md)).
 - **Level-up rebuild:** most rebuilt families beyond the spot checks (starters, Butterfree, Beedrill, Meganium).
 - **Fae Voice for every Fairy type:** Mr. Mime, Togepi, Togetic, Snubbull, Granbull, Azurill and Mawile, plus the Whismur line, can now use TM15.
 - **Quick escape:** no box when it should not appear.

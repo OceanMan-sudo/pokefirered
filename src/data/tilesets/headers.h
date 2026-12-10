@@ -768,3 +768,15 @@ const struct Tileset gTileset_Farmhouse =
     .metatileAttributes = gMetatileAttributes_Farmhouse,
     .callback = NULL,
 };
+
+// Route 14: Lavender plus the cafe (dev_scripts/route14_cafe/build.py)
+const struct Tileset gTileset_Route14 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Route14,
+    .palettes = gTilesetPalettes_Route14,
+    .metatiles = gMetatiles_Route14,
+    .metatileAttributes = gMetatileAttributes_Route14,
+    .callback = NULL,
+};
