@@ -57,3 +57,31 @@ Route12_EventScript_RouteSign::
 Route12_EventScript_FishingSign::
 	msgbox Route12_Text_SportfishingArea, MSGBOX_SIGN
 	end
+
+@ BATTLE GIRL at (17, 85) (owner, 9 December): EXPERT BELT for beating all five FISHERMEN
+Route12_EventScript_BattleGirl::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_ROUTE12_EXPERT_BELT, Route12_EventScript_BattleGirlAfterBelt
+	goto_if_not_defeated TRAINER_FISHERMAN_NED, Route12_EventScript_BattleGirlChallenge
+	goto_if_not_defeated TRAINER_FISHERMAN_CHIP, Route12_EventScript_BattleGirlChallenge
+	goto_if_not_defeated TRAINER_FISHERMAN_HANK, Route12_EventScript_BattleGirlChallenge
+	goto_if_not_defeated TRAINER_FISHERMAN_ELLIOT, Route12_EventScript_BattleGirlChallenge
+	goto_if_not_defeated TRAINER_FISHERMAN_ANDREW, Route12_EventScript_BattleGirlChallenge
+	msgbox Route12_Text_BattleGirlYouBeatThemAll
+	giveitem ITEM_EXPERT_BELT
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_ROUTE12_EXPERT_BELT
+	msgbox Route12_Text_BattleGirlExpertBelt
+	release
+	end
+
+Route12_EventScript_BattleGirlChallenge::
+	msgbox Route12_Text_BattleGirlChallenge
+	release
+	end
+
+Route12_EventScript_BattleGirlAfterBelt::
+	msgbox Route12_Text_BattleGirlExpertBelt
+	release
+	end

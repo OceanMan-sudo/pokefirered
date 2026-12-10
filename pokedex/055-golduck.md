@@ -29,6 +29,7 @@
 |---|---|---|---|
 | Cerulean Cave 1F | Surfing | 40–55 | 35% |
 | Cerulean Cave B1F | Surfing | 50–65 | 35% |
+| Route 12 | Grass | 26–30 | 20% |
 | Route 6 | Grass | 19 | 1% |
 | Three Island Berry Forest | Surfing | 35–40 | 5% |
 | Two Island Cape Brink | Surfing | 35–40 | 5% |

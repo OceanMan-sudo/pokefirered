@@ -28,6 +28,7 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 10 | Grass | 17–20 | 10% |
+| Route 12 | Grass | 25–29 | 10% |
 | Six Island Ruin Valley | Grass | 18 | 10% |
 
 ## Level-up moves

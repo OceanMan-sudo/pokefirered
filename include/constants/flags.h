@@ -245,7 +245,7 @@
 #define FLAG_TOWER_DOPPELGANGER_DONE      0x0E3 // was FLAG_0x0E3; Pokémon Tower 7F doppelganger event seen
 #define FLAG_HIDE_TOWER_DOPPELGANGER      0x0E4 // was FLAG_0x0E4
 #define FLAG_HIDE_TOWER_LIFE_ORB          0x0E5 // was FLAG_0x0E5
-#define FLAG_0x0E6               0x0E6
+#define FLAG_GOT_ROUTE12_EXPERT_BELT      0x0E6 // was FLAG_0x0E6; Route 12 BATTLE GIRL gave the EXPERT BELT
 #define FLAG_0x0E7               0x0E7
 #define FLAG_0x0E8               0x0E8
 #define FLAG_0x0E9               0x0E9

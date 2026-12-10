@@ -33,7 +33,6 @@
 | Route 10 | Good Rod | 5–15 | 20% |
 | Route 11 | Good Rod | 5–15 | 20% |
 | Route 12 | Good Rod | 5–15 | 20% |
-| Route 12 | Grass | 24 | 20% |
 | Route 13 | Good Rod | 5–15 | 20% |
 | Route 19 | Good Rod | 5–15 | 20% |
 | Route 20 | Good Rod | 5–15 | 20% |

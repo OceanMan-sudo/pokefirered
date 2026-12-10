@@ -27,9 +27,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Route 12 | Grass | 33 | 1% |
+Not found in the wild in FireRed. Evolve Poliwhirl.
 
 ## Level-up moves
 

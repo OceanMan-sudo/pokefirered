@@ -39,7 +39,7 @@
 | Four Island Icefall Cave Entrance | Super Rod | 15–25 | 40% |
 | Fuchsia City | Good Rod | 5–15 | 20% |
 | Pallet Town | Old Rod | 5–10 | 70% |
-| Route 12 | Grass | 24 | 20% |
+| Route 12 | Grass | 22–26 | 20% |
 | Route 22 | Good Rod | 5–15 | 60% |
 | Route 22 | Super Rod | 15–25 | 40% |
 | Route 23 | Good Rod | 5–15 | 60% |

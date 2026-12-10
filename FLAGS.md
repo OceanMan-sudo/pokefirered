@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (6 December 2026): `FLAG_0x0E6` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (6 December 2026): `FLAG_0x0E7` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -57,6 +57,7 @@ Free and checked (6 December 2026): `FLAG_0x0E6` and up (check before using them
 | 0x0CC | `FLAG_GOT_FARMHOUSE_TM42` (was `FLAG_0x0CC`) | Route 8 farmhouse old man gave TM42 FACADE |
 | 0x0CD | `FLAG_TRADED_TAUROS_CARD` (was `FLAG_0x0CD`) | Route 8 farmhouse boy traded his GYARADOS CARD for the TAUROS CARD |
 | 0x0CE | `FLAG_HIDE_ROUTE8_SILK_SCARF` (was `FLAG_0x0CE`) | Route 8 farmhouse SILK SCARF item ball at (1, 4) (was on Route 8 at (22, 13)) |
+| 0x0E6 | `FLAG_GOT_ROUTE12_EXPERT_BELT` (was `FLAG_0x0E6`) | Route 12 BATTLE GIRL at (17, 85) gave the EXPERT BELT for beating the five FISHERMEN |
 | 0x0E3 | `FLAG_TOWER_DOPPELGANGER_DONE` (was `FLAG_0x0E3`) | Pokémon Tower 7F: the doppelganger event has happened (no copy, no trigger) |
 | 0x0E4 | `FLAG_HIDE_TOWER_DOPPELGANGER` (was `FLAG_0x0E4`) | Pokémon Tower 7F: hides the player's copy at (11, 4); set or cleared on entering |
 | 0x0E5 | `FLAG_HIDE_TOWER_LIFE_ORB` (was `FLAG_0x0E5`) | Pokémon Tower 7F LIFE ORB item ball at (11, 4): set on entering until the event, cleared by it, set again when picked up |

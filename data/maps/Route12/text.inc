@@ -18,89 +18,92 @@ Text_PlayedPokeFlute::
     .string "{PLAYER} played the POKé FLUTE.$"
 
 Route12_Text_NedIntro::
-    .string "Yeah!\n"
-    .string "I got a bite here!$"
+    .string "When's the best time to go\n"
+    .string "fishing?\p"
+    .string "When it's WORM.$"
 
 Route12_Text_NedDefeat::
-    .string "Tch!\n"
-    .string "Just a small fry…$"
+    .string "I'll leave.$"
 
 Route12_Text_NedPostBattle::
-    .string "Hang on!\n"
-    .string "My line's snagged!$"
+    .string "I'll be here all day, folks!$"
 
 Route12_Text_ChipIntro::
-    .string "Be patient.\n"
-    .string "Fishing is a waiting game.$"
+    .string "Ahoy, kid! All hands on deck!\p"
+    .string "Let's hear a hearty YO-HO!$"
 
 Route12_Text_ChipDefeat::
-    .string "That one got away!$"
+    .string "Avast! I've been sunk!$"
 
 Route12_Text_ChipPostBattle::
-    .string "With a better ROD, I could catch\n"
-    .string "better POKéMON…$"
+    .string "Something lives way down in\n"
+    .string "the deep…\p"
+    .string "I'll hook it one day, mark my\n"
+    .string "words!$"
 
 Route12_Text_JustinIntro::
-    .string "I'm searching for a MOON STONE.\n"
-    .string "Have you found one?$"
+    .string "Excuse me! Who's responsible\n"
+    .string "for the weather around here?\p"
+    .string "I'd like to file a complaint!$"
 
 Route12_Text_JustinDefeat::
-    .string "Oww!$"
+    .string "This is unacceptable!$"
 
 Route12_Text_JustinPostBattle::
-    .string "I could have made my POKéMON\n"
-    .string "evolve with a MOON STONE.\p"
-    .string "I would have won then, I bet.$"
+    .string "What's the point of having money\n"
+    .string "if you can't even buy decent\l"
+    .string "weather?$"
 
 Route12_Text_LucaIntro::
-    .string "Electricity is my specialty.\p"
-    .string "I don't know a thing about POKéMON\n"
-    .string "of the sea, though.$"
+    .string "Hear that thunder? That's my\n"
+    .string "kind of music!\p"
+    .string "Let's make some noise!$"
 
 Route12_Text_LucaDefeat::
-    .string "Unplugged!$"
+    .string "Blown out like an amp in the\n"
+    .string "rain!$"
 
 Route12_Text_LucaPostBattle::
-    .string "Water conducts electricity, so you\n"
-    .string "should zap sea POKéMON.$"
+    .string "I'm writing a metal song about\n"
+    .string "this storm.\p"
+    .string "It's gonna shake this whole\n"
+    .string "ROUTE!$"
 
 Route12_Text_HankIntro::
-    .string "The FISHING FOOL versus POKéMON\n"
-    .string "KID!$"
+    .string "You're fond of me LOBSTER,\n"
+    .string "ain't ye!?$"
 
 Route12_Text_HankDefeat::
-    .string "Touch too much!$"
+    .string "Say it!$"
 
 Route12_Text_HankPostBattle::
-    .string "I guess you get to be good at\n"
-    .string "what you like.\p"
-    .string "Well, you beat me at POKéMON,\n"
-    .string "but you can't top me at fishing.$"
+    .string "I seen it! Yer fond of me\n"
+    .string "LOBSTER!\p"
+    .string "Say it! Say it.\n"
+    .string "Say it!$"
 
 Route12_Text_ElliotIntro::
-    .string "I love fishing, don't get me wrong.\p"
-    .string "But it'd be best if I also had more\n"
-    .string "work.$"
+    .string "Every sailor has a sweetheart\n"
+    .string "waiting back in port!$"
 
 Route12_Text_ElliotDefeat::
-    .string "It's not easy…$"
+    .string "Sunk by a landlubber…$"
 
 Route12_Text_ElliotPostBattle::
-    .string "It's all right.\n"
-    .string "Losing doesn't bug me anymore.$"
+    .string "Sweethearts wait in every port,\n"
+    .string "but none could keep me ashore.\p"
+    .string "My one true love is the sea.$"
 
 Route12_Text_AndrewIntro::
-    .string "What's catching?\p"
-    .string "You never know what you could\n"
-    .string "catch!$"
+    .string "Leave her, JOHNNY!\n"
+    .string "Leave her!$"
 
 Route12_Text_AndrewDefeat::
-    .string "Lost it!$"
+    .string "It's time for us to leave her!$"
 
 Route12_Text_AndrewPostBattle::
-    .string "What, MAGIKARP?\p"
-    .string "I catch them all the time, sure.\n"
-    .string "But, boy are they wimpy.$"
+    .string "I thought I heard the old man\n"
+    .string "say…$"
 
 Route12_Text_RouteSign::
     .string "ROUTE 12 \n"
@@ -142,3 +145,28 @@ Route12_Text_GiaNotEnoughMons::
     .string "GIA: I can't bear to battle\n"
     .string "without my JES!\p"
     .string "Don't you have one more POKéMON?$"
+
+Route12_Text_JustinNotEnoughMons::
+    .string "Hmph! You need two POKéMON to\n"
+    .string "battle me properly!$"
+
+Route12_Text_BattleGirlChallenge::
+    .string "The rain certainly makes battles\n"
+    .string "a little more interesting,\l"
+    .string "doesn't it?\p"
+    .string "Why not test your skills against\n"
+    .string "all the FISHERMEN on this ROUTE?\p"
+    .string "I've got a little something for\n"
+    .string "you if you beat them all!$"
+
+Route12_Text_BattleGirlYouBeatThemAll::
+    .string "You beat them all?\p"
+    .string "I'd say you've become quite the\n"
+    .string "expert at battling in the rain!\p"
+    .string "I've got just the thing for you!$"
+
+Route12_Text_BattleGirlExpertBelt::
+    .string "An EXPERT BELT boosts the power\n"
+    .string "of super-effective moves.\p"
+    .string "Now, if only it could keep my\n"
+    .string "clothes dry…$"

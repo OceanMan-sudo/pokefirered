@@ -176,8 +176,9 @@ Route12_EventScript_ItemTM48::
 	finditem ITEM_TM48
 	end
 
-Route12_EventScript_ItemIron::
-	finditem ITEM_IRON
+@ was an IRON (owner, 9 December); flag FLAG_HIDE_ROUTE12_IRON kept
+Route12_EventScript_ItemDragonFang::
+	finditem ITEM_DRAGON_FANG
 	end
 
 Route15_EventScript_ItemTM18::

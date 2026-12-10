@@ -634,7 +634,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Route 9 | **Grass/floor:** Spearow 16, Rattata 16, Venonat 15–16, Tangela 13–14, Slowpoke 15–18 |
 | Route 10 | **Grass/floor:** Wooper 13–17, Voltorb 14–16, Venonat 11–15, Yanma 13–17<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 11 | **Grass/floor:** Farfetch'd 14, Natu 15, Growlithe 12–13, Drowzee 11–13, Magnemite 12–17, Heracross 15, Magneton 22<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
-| Route 12 | **Grass/floor:** Poliwag 24, Krabby 24, Marill 22–26, Tauros 23, Miltank 25, Poliwhirl 26–27, Growlithe 23–28, Politoed 33<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
+| Route 12 | **Grass/floor:** Poliwag 22–26, Poliwhirl 24–28, Marill 22–26, Golduck 26–30, Yanma 25–29, Pinsir 29–33<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 13 | **Grass/floor:** Ledian 24–29, Stantler 24–28, Girafarig 22–27, Tauros 26, Miltank 26, Shuckle 25–26, Chansey 30<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 14 | **Grass/floor:** Pidgeotto 24, Furret 24, Ledian 22, Ditto 23, Nidorino 26–27, Nidorina 26–27, Girafarig 26–29 |
 | Route 15 | **Grass/floor:** Gloom 24, Weepinbell 24, Gligar 22–26, Pidgeotto 25–27, Ditto 25, Mr. Mime 28–30 |
