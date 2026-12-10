@@ -27,7 +27,6 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Route 13 | Grass | 25–26 | 10% |
 | Six Island Altering Cave | Grass | 18–28 | 100% |
 
 - Celadon Game Corner prize: 1200 coins, level 30 (one only)

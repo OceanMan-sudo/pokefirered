@@ -30,6 +30,7 @@
 | Cerulean Cave 1F | Surfing | 40–55 | 35% |
 | Cerulean Cave B1F | Surfing | 50–65 | 35% |
 | Route 12 | Grass | 26–30 | 20% |
+| Route 13 | Grass | 24–28 | 20% |
 | Route 6 | Grass | 19 | 1% |
 | Three Island Berry Forest | Surfing | 35–40 | 5% |
 | Two Island Cape Brink | Surfing | 35–40 | 5% |
@@ -112,7 +113,6 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
-- **Evolution:** Golduck at level 24 (was 33)
-- **Level-up moves:** rebuilt; added Psycho Power, Water Gun, Bubblebeam, Hypnosis, Aqua Jet, Psybeam, Psychic; removed Fury Swipes
+- **Level-up moves:** rebuilt; added Psycho Power, Water Gun, Bubblebeam, Aqua Jet, Hypnosis, Psybeam, Psychic; removed Fury Swipes
 - **TMs and HMs:** added TM12 Taunt, TM16 Light Screen, TM29 Psychic, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Shadow Claw

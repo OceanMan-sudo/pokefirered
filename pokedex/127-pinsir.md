@@ -28,6 +28,7 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 12 | Grass | 29–33 | 10% |
+| Route 13 | Grass | 29–33 | 10% |
 | Route 16 | Grass | 22–25 | 5% |
 
 ## Level-up moves

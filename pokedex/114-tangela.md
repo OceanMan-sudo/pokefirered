@@ -27,6 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Route 13 | Grass | 25–30 | 20% |
 | Route 21 North | Grass | 22–28 | 40% |
 | Route 21 South | Grass | 17–28 | 100% |
 | Route 9 | Grass | 17–20 | 20% |

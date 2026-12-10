@@ -27,7 +27,6 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Route 13 | Grass | 26 | 10% |
 | Safari Zone North | Grass | 28 | 1% |
 | Safari Zone West | Grass | 25 | 4% |
 
