@@ -23,6 +23,8 @@ DOOR = (2, 3)                          # cafe cell of the door (walk-in warp)
 BLOCKED_ROWS = 4                       # rows 0-3 are solid except the door; row 4 (pillar feet) is walkable
 MB_WARP_DOOR = 0x69
 COVERED = 1 << 29
+NORMAL = 0                             # top layer above sprites
+AWNING = (2, 2)                        # cell above the door: drawn over the player's head in the archway
 
 def ground(x, y): return 0x008 if x % 2 else 0x009   # Route 14's plain ground (as on row 25)
 
@@ -85,7 +87,7 @@ for cy in range(CH):
         bottom = struct.unpack_from("<4H", gen_mt, g * 16)
         mid = len(mt) // 16
         mt += struct.pack("<8H", *bottom, *[entry(q) for q in quads])
-        at += struct.pack("<I", (MB_WARP_DOOR if (cx, cy) == DOOR else 0) | COVERED)
+        at += struct.pack("<I", (MB_WARP_DOOR if (cx, cy) == DOOR else 0) | (NORMAL if (cx, cy) == AWNING else COVERED))
         if (cx, cy) == DOOR: door_id = 640 + mid
         solid = cy < BLOCKED_ROWS and (cx, cy) != DOOR
         put(x, y, (640 + mid) | (1 << 10 if solid else 0) | elev)

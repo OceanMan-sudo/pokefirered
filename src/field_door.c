@@ -513,6 +513,9 @@ bool8 FieldIsDoorAnimationRunning(void)
 
 u16 GetDoorSoundEffect(int x, int y)
 {
+    // Route 14 cafe: an open archway, so the walk-in sound (as for stairs) instead of a door
+    if (MapGridGetMetatileIdAt(x, y) == METATILE_Route14_CafeDoor)
+        return SE_EXIT;
     if (GetDoorSoundType(sDoorGraphics, x, y) == DOOR_SOUND_NORMAL)
         return SE_DOOR;
     else // DOOR_SOUND_SLIDING
