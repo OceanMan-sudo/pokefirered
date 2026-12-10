@@ -103,7 +103,7 @@ Not found in the wild in FireRed.
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
-| Focus Blast | Fighting | Special | 110 | 80 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented (Celadon Game Corner prize room once a tutor teaches it) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
 

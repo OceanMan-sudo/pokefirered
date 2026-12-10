@@ -34,7 +34,7 @@ Not found in the wild in FireRed. Evolve Wartortle.
 |---|---|---|---|---|---|
 | 1 | Tackle | Normal | Physical | 35 | 95 |
 | 1 | Dragon Pulse | Dragon | Special | 90 | 100 |
-| 1 | Focus Blast | Fighting | Special | 110 | 80 |
+| 1 | Focus Blast | Fighting | Special | 120 | 70 |
 | 1 | Aura Sphere |  |  | — | — |
 | 1 | Tail Whip | Normal | Status | — | 100 |
 | 4 | Withdraw | Water | Status | — | — |
@@ -98,7 +98,7 @@ Not found in the wild in FireRed. Evolve Wartortle.
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
-| Focus Blast | Fighting | Special | 110 | 80 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Hydro Cannon | Water | Special | 150 | 90 | Two Island, Cape Brink |
 
 ## Egg moves

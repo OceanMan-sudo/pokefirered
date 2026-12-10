@@ -359,7 +359,7 @@ Made by `python3 dev_scripts/move_list.py` from `src/data/battle_moves.h`, the m
 | DOOM DESIRE | 120 | 85 | A move that attacks the foe with a blast of light two turns after use. |
 | PSYCHO BOOST | 140 | 90 | An intense attack that also sharply reduces the user's SP. ATK stat. |
 | DRAGON PULSE | 90 | 100 | The foe is attacked with a shock wave made by the user. |
-| FOCUS BLAST | 110 | 80 | The user attacks at full power. May lower foe's Sp. Def stat. (10% chance) |
+| FOCUS BLAST | 120 | 70 | The user attacks at full power. May lower foe's Sp. Def stat. (10% chance) |
 | SHADOW CLAW | 70 | 100 | The user slashes the foe the instant an opportunity arises. |
 | DARK PULSE | 80 | 100 | The user releases an aura of darkness. May make the target flinch. (20% chance) |
 | ROOST | — | — | The user lands and rests it's body, restoring HP by half. |

@@ -46,7 +46,7 @@
 | 33 | Role Play | Psychic | Status | — | 100 |
 | 36 | Psychic | Psychic | Special | 90 | 100 |
 | 43 | Trick | Psychic | Status | — | 100 |
-| 50 | Focus Blast | Fighting | Special | 110 | 80 |
+| 50 | Focus Blast | Fighting | Special | 120 | 70 |
 
 "Evolve" means it learns the move when it evolves into Kadabra.
 

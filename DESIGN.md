@@ -295,7 +295,7 @@ Friendship evolution still applies to Golbat, Chansey, Pichu, Cleffa, Igglybuff,
 | Move | Type | Category | Power | Acc | PP | Effect code |
 |---|---|---|---|---|---|---|
 | Dragon Pulse | Dragon | Special | 90 | 100 | 15 | Hit |
-| Focus Blast | Fighting | Special | 110 | 80 | 10 | Special Defense Down Hit (10%) |
+| Focus Blast | Fighting | Special | 120 | 70 | 10 | Special Defense Down Hit (10%) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | 20 | High Critical |
 | Dark Pulse | Dark | Special | 80 | 100 | 15 | Flinch Hit (20%) |
 | Roost | Flying | Status | — | — | 5 | Restore Hp |
@@ -394,7 +394,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
 - **Route rewards:** an NPC rewards beating every trainer on a route. Each teaches its move once:
   - Route 25: a Cooltrainer at the west end, beside the bottom bush by the hedge, teaches Icy Wind.
   - Route 8: OFFICER JENNY (with her GROWLITHE) near the Lavender end teaches Wild Charge once her five POLICEMEN on the route are beaten (other trainers do not count). She says how many are left. Shadow Claw has no tutor for now.
-  - Route 13: a Black Belt by the water (45, 13) teaches Focus Blast once the nine trainers of the fence maze are beaten (Sheila, Lola, Victor, Gwen, Perry, Jared, Robert, and Route 14's Mitch and Carter). He says how many are left; afterwards he fires Focus Blast at the sea and misses.
+  - Route 13: a Black Belt by the water (45, 13) teaches Focus Blast once the nine trainers of the fence maze are beaten (Sheila, Lola, Victor, Gwen, Perry, Jared, Robert, and Route 14's Mitch and Carter). He says how many are left; afterwards he fires Focus Blast at the sea and misses ("some call it FOCUS MISS").
   - Viridian Forest: a Bug Catcher in the north gatehouse (to Pewter), by the forest door, gives a SILVER POWDER (an item, not a move) once all five Bug Catchers in the forest are beaten. He says how many are left.
 - **Route 15 House of Elements:** Ice Punch, Fire Punch and Thunder Punch tutors, unlimited use. Compatibility follows newer official games (89 Pokémon for Fire Punch, 104 for Ice Punch, 109 for Thunder Punch).
 

@@ -32,7 +32,7 @@ Does not evolve.
 | Level | Move | Type | Category | Power | Accuracy |
 |---|---|---|---|---|---|
 | 1 | Confusion | Psychic | Special | 50 | 100 |
-| 1 | Focus Blast | Fighting | Special | 110 | 80 |
+| 1 | Focus Blast | Fighting | Special | 120 | 70 |
 | 1 | Dark Pulse | Dark | Special | 80 | 100 |
 | 1 | Psycho Power | Psychic | Physical | 90 | 100 |
 | 1 | Nasty Plot | Dark | Status | — | 100 |
@@ -118,7 +118,7 @@ Does not evolve.
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
-| Focus Blast | Fighting | Special | 110 | 80 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

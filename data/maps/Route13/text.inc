@@ -174,5 +174,5 @@ Route13_Text_RewardTutorCharge::
 Route13_Text_RewardTutorMissed::
     .string "…Missed.\p"
     .string "Even the sea dodges me.\p"
-    .string "Don't look at me like that!\n"
-    .string "It's only 80% accurate!$"
+    .string "Perhaps this is why some call it\n"
+    .string "FOCUS MISS!$"
