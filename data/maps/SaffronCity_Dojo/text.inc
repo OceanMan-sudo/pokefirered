@@ -101,34 +101,3 @@ SaffronCity_Dojo_Text_FightingDojo::
     .string "FIGHTING DOJO$"
 
 
-SaffronCity_Dojo_Text_RewardTutorSomeLeft::
-    .string "I trained in this DOJO for years.\p"
-    .string "Beat everyone here, MASTER\n"
-    .string "included, and I'll teach your\l"
-    .string "POKéMON FOCUS BLAST!\p"
-    .string "{STR_VAR_1} fighters are still\n"
-    .string "standing.$"
-
-SaffronCity_Dojo_Text_RewardTutorOneLeft::
-    .string "Only one fighter left standing!\n"
-    .string "Finish it!$"
-
-SaffronCity_Dojo_Text_RewardTutorBeatEveryone::
-    .string "You beat the whole DOJO!\n"
-    .string "Hoo-hah! Impressive!\p"
-    .string "As promised, I'll teach your\n"
-    .string "POKéMON FOCUS BLAST.\p"
-    .string "It's powerful, but you need focus\n"
-    .string "to land it. Want to learn it?$"
-
-SaffronCity_Dojo_Text_RewardTutorWhichMon::
-    .string "Which POKéMON should learn\n"
-    .string "FOCUS BLAST?$"
-
-SaffronCity_Dojo_Text_RewardTutorDeclined::
-    .string "Not ready yet? Come back when\n"
-    .string "you are!$"
-
-SaffronCity_Dojo_Text_RewardTutorDone::
-    .string "Keep your focus sharp, and keep\n"
-    .string "training!$"

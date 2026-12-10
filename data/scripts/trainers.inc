@@ -875,26 +875,26 @@ Route13_EventScript_JaredRematch::
 	end
 
 Route13_EventScript_Lola::
-	trainerbattle_single TRAINER_BEAUTY_LOLA, Route13_Text_LolaIntro, Route13_Text_LolaDefeat
+	trainerbattle_double TRAINER_BEAUTY_LOLA, Route13_Text_LolaIntro, Route13_Text_LolaDefeat, Route13_Text_LolaNotEnoughMons
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route13_EventScript_LolaRematch
 	msgbox Route13_Text_LolaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route13_EventScript_LolaRematch::
-	trainerbattle_rematch TRAINER_BEAUTY_LOLA, Route13_Text_LolaRematchIntro, Route13_Text_LolaDefeat
+	trainerbattle_rematch_double TRAINER_BEAUTY_LOLA, Route13_Text_LolaRematchIntro, Route13_Text_LolaDefeat, Route13_Text_LolaNotEnoughMons
 	msgbox Route13_Text_LolaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route13_EventScript_Sheila::
-	trainerbattle_single TRAINER_BEAUTY_SHEILA, Route13_Text_SheilaIntro, Route13_Text_SheilaDefeat
+	trainerbattle_double TRAINER_BEAUTY_SHEILA, Route13_Text_SheilaIntro, Route13_Text_SheilaDefeat, Route13_Text_SheilaNotEnoughMons
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route13_EventScript_SheilaRematch
 	msgbox Route13_Text_SheilaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route13_EventScript_SheilaRematch::
-	trainerbattle_rematch TRAINER_BEAUTY_SHEILA, Route13_Text_SheilaRematchIntro, Route13_Text_SheilaDefeat
+	trainerbattle_rematch_double TRAINER_BEAUTY_SHEILA, Route13_Text_SheilaRematchIntro, Route13_Text_SheilaDefeat, Route13_Text_SheilaNotEnoughMons
 	msgbox Route13_Text_SheilaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -959,14 +959,14 @@ Route13_EventScript_SusieRematch::
 	end
 
 Route13_EventScript_Valerie::
-	trainerbattle_single TRAINER_PICNICKER_VALERIE, Route13_Text_ValerieIntro, Route13_Text_ValerieDefeat
+	trainerbattle_double TRAINER_PICNICKER_VALERIE, Route13_Text_ValerieIntro, Route13_Text_ValerieDefeat, Route13_Text_ValerieNotEnoughMons
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route13_EventScript_ValerieRematch
 	msgbox Route13_Text_ValeriePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route13_EventScript_ValerieRematch::
-	trainerbattle_rematch TRAINER_PICNICKER_VALERIE, Route13_Text_ValerieRematchIntro, Route13_Text_ValerieDefeat
+	trainerbattle_rematch_double TRAINER_PICNICKER_VALERIE, Route13_Text_ValerieRematchIntro, Route13_Text_ValerieDefeat, Route13_Text_ValerieNotEnoughMons
 	msgbox Route13_Text_ValeriePostBattle, MSGBOX_AUTOCLOSE
 	end
 

@@ -258,27 +258,28 @@ Route12_Text_GiaRematchIntro::
 	.string "If we win today, I'll marry you!$"
 
 Route13_Text_SebastianRematchIntro::
-	.string "My bird POKéMON remember you!$"
+	.string "I dreamed of you again last night…\p"
+	.string "This time, I won!$"
 
 Route13_Text_SusieRematchIntro::
-	.string "I want to be the best TRAINER \n"
-	.string "while I'm a kid!$"
+	.string "Back again? I've trained without\n"
+	.string "mercy since then!$"
 
 Route13_Text_ValerieRematchIntro::
-	.string "Wow!\n"
-	.string "You got more cool BADGES!$"
+	.string "My POKéMON have grown even\n"
+	.string "stronger since last time!$"
 
 Route13_Text_GwenRematchIntro::
 	.string "My cutely grown POKéMON wish to\n"
 	.string "become reacquainted with you.$"
 
 Route13_Text_AlmaRematchIntro::
-	.string "I cleaned out my savings and\n"
-	.string "bought more CARBOS.$"
+	.string "My POKéMON have grown so much\n"
+	.string "since our last stroll!$"
 
 Route13_Text_PerryRematchIntro::
-	.string "I'm not going to lose this time.\n"
-	.string "The wind's blowing my way!$"
+	.string "SKRAW! The mudman returns! Destroy\n"
+	.string "the mudman, my brothers!$"
 
 Route13_Text_LolaRematchIntro::
 	.string "Oh, you're back?\p"
@@ -286,15 +287,17 @@ Route13_Text_LolaRematchIntro::
 	.string "sweetie.$"
 
 Route13_Text_SheilaRematchIntro::
-	.string "Can't you forget that you battled\n"
-	.string "with me?$"
+	.string "Oh, it's you again!\p"
+	.string "Aren't my POKéMON just the cutest?$"
 
 Route13_Text_JaredRematchIntro::
-	.string "What're you starin' at?$"
+	.string "Still can't guess my favorite\n"
+	.string "POKéMON?\p"
+	.string "Here's a hint: it's not on my team!$"
 
 Route13_Text_RobertRematchIntro::
-	.string "I always go with bird POKéMON.\n"
-	.string "I've dedicated myself to them.$"
+	.string "The mudman returns!\p"
+	.string "To me, my birdmen!$"
 
 Route14_Text_CarterRematchIntro::
 	.string "I used TMs to teach good moves\n"

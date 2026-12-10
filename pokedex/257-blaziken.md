@@ -99,7 +99,7 @@ Not found in the wild in FireRed. Evolve Combusken.
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
-| Focus Blast | Fighting | Special | 110 | 80 | Saffron Fighting Dojo (beat everyone); Celadon Game Corner prize room (coins, after the tutor) |
+| Focus Blast | Fighting | Special | 110 | 80 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented (Celadon Game Corner prize room once a tutor teaches it) |
 
 ## Egg moves

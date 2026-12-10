@@ -1226,7 +1226,7 @@
 #define FLAG_ROUTE25_REWARD_ICY_WIND    0x4A7 // Route 25 reward tutor has taught Icy Wind
 #define FLAG_ROUTE8_REWARD_WILD_CHARGE  0x4A8 // Route 8 OFFICER JENNY has taught Wild Charge
 #define FLAG_ROUTE13_REWARD_SEED_BOMB   0x4A9 // Route 13 reward tutor has taught Seed Bomb
-#define FLAG_DOJO_REWARD_FOCUS_BLAST    0x4AA // Fighting Dojo reward tutor has taught Focus Blast
+#define FLAG_ROUTE13_REWARD_FOCUS_BLAST 0x4AA // was FLAG_DOJO_REWARD_FOCUS_BLAST; Route 13 maze BLACK BELT has taught Focus Blast (9 December)
 #define FLAG_GOT_CHERI_BERRY_PALLET     0x4AB // Pallet Town berry kid (was the last flag, FLAG_0x900)
 #define FLAG_GOT_VIRIDIAN_FOREST_SILVER_POWDER 0x4AC // Viridian Forest north gatehouse Bug Catcher leader gave SILVER POWDER
 #define FLAG_MUSEUM_PIKACHU_AGREED      0x4AD // Pewter Museum 2F: agreed to catch a PIKACHU for the girl

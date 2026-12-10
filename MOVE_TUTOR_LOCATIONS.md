@@ -25,7 +25,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Thunder Punch | Route 15, House of Elements | — | — |
 | Substitute | Fuchsia City + prize room | Substitute | Fuchsia City |
 | Icy Wind | Route 25 (beat every trainer) + prize room | — | — |
-| Focus Blast | Saffron Fighting Dojo (beat everyone) + prize room | — | — |
+| Focus Blast | Route 13 BLACK BELT at (45, 13), beat the nine maze trainers (9 December; was the Saffron Dojo) + prize room | — | — |
 | Shadow Claw | Not implemented (Route 8 tutor removed 6 December; to be placed elsewhere; its tutor must set `FLAG_TUTOR_SHADOW_CLAW` for the prize room) | — | — |
 | Seed Bomb | Celadon City, old man behind the pond (was the Route 13 reward until 6 December; that NPC needs a new prize) + prize room | — | — |
 | Wild Charge | Route 8, OFFICER JENNY (beat her five POLICEMEN) + prize room | — | — |
