@@ -29,17 +29,15 @@ Route12_Text_NedPostBattle::
     .string "I'll be here all day, folks!$"
 
 Route12_Text_ChipIntro::
-    .string "Ahoy, kid! All hands on deck!\p"
-    .string "Let's hear a hearty YO-HO!$"
+    .string "Be patient.\n"
+    .string "Fishing is a waiting game.$"
 
 Route12_Text_ChipDefeat::
-    .string "Avast! I've been sunk!$"
+    .string "That one got away!$"
 
 Route12_Text_ChipPostBattle::
-    .string "Something lives way down in\n"
-    .string "the deep…\p"
-    .string "I'll hook it one day, mark my\n"
-    .string "words!$"
+    .string "With a better ROD, I could catch\n"
+    .string "better POKéMON…$"
 
 Route12_Text_JustinIntro::
     .string "Excuse me! Who's responsible\n"
@@ -55,19 +53,16 @@ Route12_Text_JustinPostBattle::
     .string "weather?$"
 
 Route12_Text_LucaIntro::
-    .string "Hear that thunder? That's my\n"
-    .string "kind of music!\p"
-    .string "Let's make some noise!$"
+    .string "Electricity is my specialty.\p"
+    .string "I don't know a thing about POKéMON\n"
+    .string "of the sea, though.$"
 
 Route12_Text_LucaDefeat::
-    .string "Blown out like an amp in the\n"
-    .string "rain!$"
+    .string "Unplugged!$"
 
 Route12_Text_LucaPostBattle::
-    .string "I'm writing a metal song about\n"
-    .string "this storm.\p"
-    .string "It's gonna shake this whole\n"
-    .string "ROUTE!$"
+    .string "Water conducts electricity, so you\n"
+    .string "should zap sea POKéMON.$"
 
 Route12_Text_HankIntro::
     .string "You're fond of me LOBSTER,\n"
@@ -83,16 +78,16 @@ Route12_Text_HankPostBattle::
     .string "Say it!$"
 
 Route12_Text_ElliotIntro::
-    .string "Every sailor has a sweetheart\n"
-    .string "waiting back in port!$"
+    .string "I love fishing, don't get me wrong.\p"
+    .string "But it'd be best if I also had more\n"
+    .string "work.$"
 
 Route12_Text_ElliotDefeat::
-    .string "Sunk by a landlubber…$"
+    .string "It's not easy…$"
 
 Route12_Text_ElliotPostBattle::
-    .string "Sweethearts wait in every port,\n"
-    .string "but none could keep me ashore.\p"
-    .string "My one true love is the sea.$"
+    .string "It's all right.\n"
+    .string "Losing doesn't bug me anymore.$"
 
 Route12_Text_AndrewIntro::
     .string "Leave her, JOHNNY!\n"

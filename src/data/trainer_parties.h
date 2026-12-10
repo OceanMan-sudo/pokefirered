@@ -2218,7 +2218,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FishermanChip[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanHank[] = {
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 28,
         .species = SPECIES_KINGLER,
     },
 };

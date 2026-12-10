@@ -21,7 +21,7 @@
 
 ## Evolution
 
-- Psyduck → [Golduck](055-golduck.md) (level 33)
+- Psyduck → [Golduck](055-golduck.md) (level 24)
 
 ## Where to find it (FireRed)
 
@@ -47,9 +47,9 @@
 | 14 | Disable | Normal | Status | — | 55 |
 | 18 | Bubblebeam | Water | Special | 65 | 100 |
 | 23 | Screech | Normal | Status | — | 85 |
+| Evolve | Aqua Jet | Water | Physical | 40 | 100 |
 | 27 | Hypnosis | Psychic | Status | — | 60 |
 | 31 | Psych Up | Normal | Status | — | — |
-| Evolve | Aqua Jet | Water | Physical | 40 | 100 |
 | 35 | Psybeam | Psychic | Special | 65 | 100 |
 | 42 | Psychic | Psychic | Special | 90 | 100 |
 | 50 | Hydro Pump | Water | Special | 120 | 80 |
@@ -112,6 +112,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Evolution:** Golduck at level 24 (was 33)
 - **Level-up moves:** rebuilt; added Psycho Power, Water Gun, Bubblebeam, Hypnosis, Aqua Jet, Psybeam, Psychic; removed Fury Swipes
 - **TMs and HMs:** added TM12 Taunt, TM16 Light Screen, TM29 Psychic, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Shadow Claw

@@ -21,7 +21,7 @@
 
 ## Evolution
 
-- Psyduck → [Golduck](055-golduck.md) (level 33)
+- Psyduck → [Golduck](055-golduck.md) (level 24)
 
 ## Where to find it (FireRed)
 
@@ -191,6 +191,7 @@
 
 ## Changed from FireRed
 
+- **Evolution:** Golduck at level 24 (was 33)
 - **Level-up moves:** rebuilt; added Water Gun, Bubblebeam, Hypnosis, Psybeam
 - **TMs and HMs:** added TM12 Taunt, TM16 Light Screen, TM29 Psychic, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Ice Punch, Icy Wind, Shadow Claw
