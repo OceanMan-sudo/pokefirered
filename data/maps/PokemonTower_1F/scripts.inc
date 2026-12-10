@@ -69,9 +69,24 @@ PokemonTower_1F_EventScript_Woman2MalePlayer::
 # 35 "data/maps/PokemonTower_1F/scripts.pory"
 
 # 36 "data/maps/PokemonTower_1F/scripts.pory"
-PokemonTower_1F_EventScript_WorkerF::
+PokemonTower_1F_EventScript_Gentleman::
 # 37 "data/maps/PokemonTower_1F/scripts.pory"
-	msgbox PokemonTower_1F_Text_ErectedInMemoryOfDeadMons, MSGBOX_NPC
+	msgbox PokemonTower_1F_Text_NoWayToIdentifyGastly, MSGBOX_NPC
 # 38 "data/maps/PokemonTower_1F/scripts.pory"
 	end
+# 39 "data/maps/PokemonTower_1F/scripts.pory"
 
+# 40 "data/maps/PokemonTower_1F/scripts.pory"
+PokemonTower_1F_EventScript_OldMan::
+# 41 "data/maps/PokemonTower_1F/scripts.pory"
+	msgbox PokemonTower_1F_Text_ListenToLavenderMusic, MSGBOX_NPC
+# 42 "data/maps/PokemonTower_1F/scripts.pory"
+	end
+# 43 "data/maps/PokemonTower_1F/scripts.pory"
+
+# 44 "data/maps/PokemonTower_1F/scripts.pory"
+PokemonTower_1F_EventScript_WorkerF::
+# 45 "data/maps/PokemonTower_1F/scripts.pory"
+	msgbox PokemonTower_1F_Text_ErectedInMemoryOfDeadMons, MSGBOX_NPC
+# 46 "data/maps/PokemonTower_1F/scripts.pory"
+	end
