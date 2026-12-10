@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Route 14 | Grass | 22 | 10% |
+Not found in the wild in FireRed. Evolve Ledyba.
 
 ## Level-up moves
 

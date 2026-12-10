@@ -1,39 +1,36 @@
 Route14_Text_CarterIntro::
-    .string "You need to use TMs to teach good\n"
-    .string "moves to POKéMON.$"
+    .string "SCRAW! The mudman approaches!$"
 
 Route14_Text_CarterDefeat::
-    .string "Not good enough quite yet.$"
+    .string "Mudman trickery!$"
 
 Route14_Text_CarterPostBattle::
-    .string "You have some HMs, right? POKéMON\n"
-    .string "can't forget those moves easily.$"
+    .string "The brotherhood of ENLIGHTENED\n"
+    .string "BIRDMEN will rise! SCRAW!$"
 
 Route14_Text_MitchIntro::
-    .string "My bird POKéMON should be ready\n"
-    .string "for battle.$"
+    .string "SCRAW! Look at what the mudmen\n"
+    .string "need to mimic a fraction of our\l"
+    .string "power!$"
 
 Route14_Text_MitchDefeat::
-    .string "Not ready yet!$"
+    .string "Trickster mudman!$"
 
 Route14_Text_MitchPostBattle::
-    .string "My bird POKéMON need to learn\n"
-    .string "better moves.$"
+    .string "SCRAW! Your mudman wings are no\n"
+    .string "match for the bird people!\l"
+    .string "SCRAW!$"
 
 Route14_Text_BeckIntro::
-    .string "They have TMs on sale at the\n"
-    .string "CELADON DEPT. STORE.\p"
-    .string "TMs aren't really rare, but not\n"
-    .string "many people have HMs.$"
+    .string "To wings, brothers!\n"
+    .string "Keep up with me if you can!$"
 
 Route14_Text_BeckDefeat::
-    .string "Aww, bummer!$"
+    .string "Clipped!$"
 
 Route14_Text_BeckPostBattle::
-    .string "Try teaching POKéMON a move that's\n"
-    .string "the same type as it.\p"
-    .string "That apparently boosts the power\n"
-    .string "of the move.$"
+    .string "Have you been to PHOENICIS?\n"
+    .string "I've heard it's very far away.$"
 
 Route14_Text_MarlonIntro::
     .string "Have you taught your bird POKéMON\n"
@@ -49,41 +46,36 @@ Route14_Text_MarlonPostBattle::
     .string "I don't want to raise anything else.$"
 
 Route14_Text_DonaldIntro::
-    .string "Have you heard the legend of the\n"
-    .string "winged mirages?$"
+    .string "SCRAW! SCRAW, I say!$"
 
 Route14_Text_DonaldDefeat::
-    .string "Why?\n"
-    .string "Why'd I lose?$"
+    .string "S-scraw!?$"
 
 Route14_Text_DonaldPostBattle::
-    .string "Well, the winged mirages are the\n"
-    .string "legendary bird POKéMON.\p"
-    .string "There are three of them: ARTICUNO,\n"
-    .string "ZAPDOS, and MOLTRES.$"
+    .string "SCRAW! SCRAW!$"
 
 Route14_Text_BennyIntro::
-    .string "I'm not into it, but okay.\n"
-    .string "Let's go!$"
+    .string "My attacks are always plus on\n"
+    .string "block!$"
 
 Route14_Text_BennyDefeat::
-    .string "I knew it!$"
+    .string "But the frames!$"
 
 Route14_Text_BennyPostBattle::
-    .string "Winning, losing… It's insignificant\n"
-    .string "under this huge sky.$"
+    .string "Being plus is a state of mind!$"
 
 Route14_Text_LukasIntro::
-    .string "C'mon, c'mon.\n"
-    .string "Let's go, let's go, let's go!$"
+    .string "Raising POKéMON takes patience.\n"
+    .string "Or does it?$"
 
 Route14_Text_LukasDefeat::
-    .string "Arrg!\n"
-    .string "Lost! Get lost!$"
+    .string "Should have drawn into it sooner…$"
 
 Route14_Text_LukasPostBattle::
-    .string "What, what, what?\n"
-    .string "What do you want still?$"
+    .string "Why bother with the middle stage?\n"
+    .string "Straight to the good part, I\l"
+    .string "always say.\p"
+    .string "Now if only it would rain…$"
 
 Route14_Text_IsaacIntro::
     .string "I need to burn some time.\n"
@@ -97,17 +89,19 @@ Route14_Text_IsaacPostBattle::
     .string "Raising POKéMON is a drag, man.$"
 
 Route14_Text_GeraldIntro::
-    .string "We ride out here because of the\n"
-    .string "wide-open spaces.$"
+    .string "My POKéMON and I are off to the\n"
+    .string "new cafe on this route!\p"
+    .string "Let's have a battle first. We'll\n"
+    .string "work up an appetite!$"
 
 Route14_Text_GeraldDefeat::
-    .string "Wipeout!$"
+    .string "Oh my! They'll definitely need a\n"
+    .string "treat after that.$"
 
 Route14_Text_GeraldPostBattle::
-    .string "It's cool you made your POKéMON so\n"
-    .string "strong.\p"
-    .string "Might is right!\n"
-    .string "And you know it!$"
+    .string "The cafe just opened up the road.\n"
+    .string "My babies have been begging to go\l"
+    .string "all week!$"
 
 Route14_Text_MalikIntro::
     .string "POKéMON battle?\n"
@@ -123,6 +117,9 @@ Route14_Text_MalikPostBattle::
 Route14_Text_RouteSign::
     .string "ROUTE 14\n"
     .string "West to FUCHSIA CITY$"
+
+Route14_Text_RoostSign::
+    .string "THE ROOST on FABULOUS ROUTE 14!$"
 
 Route14_Text_KiriIntro::
     .string "KIRI: JAN, let's try really,\n"

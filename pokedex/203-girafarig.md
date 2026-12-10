@@ -25,9 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Route 14 | Grass | 26–29 | 10% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

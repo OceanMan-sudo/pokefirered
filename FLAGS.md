@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (6 December 2026): `FLAG_0x0EA` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (6 December 2026): `FLAG_0x0EB` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -17,6 +17,7 @@ Free and checked (6 December 2026): `FLAG_0x0EA` and up (check before using them
 | 0x4A9 | `FLAG_ROUTE13_REWARD_SEED_BOMB` | No longer set (SEED BOMB moved to Celadon 6 December; Route 13's reward uses 0x4AA since 9 December). The prize room still checks it for SEED BOMB (harmless); free to reuse after removing that check |
 | 0x4AA | `FLAG_ROUTE13_REWARD_FOCUS_BLAST` (was `FLAG_DOJO_REWARD_FOCUS_BLAST`) | Route 13 maze BLACK BELT has taught Focus Blast (moved from the Saffron Dojo, 9 December); also unlocks it in the prize room |
 | 0x3EF | `FLAG_HIDDEN_ITEM_ROUTE22_PECHA_BERRY` (was `FLAG_HIDDEN_ITEM_UNUSED_0x07`, then `_ROUTE22_POKE_BALL`) | Route 22 hidden PECHA BERRY |
+| 0x0EA | `FLAG_ITEM_ROUTE14_SHARP_BEAK` (was `FLAG_0x0EA`) | Route 14 item ball (20, 32), SHARP BEAK |
 | 0x4AC | `FLAG_GOT_VIRIDIAN_FOREST_SILVER_POWDER` (was `FLAG_UNUSED_0x4AC`) | Viridian Forest north gatehouse Bug Catcher leader |
 | 0x4AD | `FLAG_MUSEUM_PIKACHU_AGREED` (was `FLAG_UNUSED_0x4AD`) | Pewter Museum 2F: agreed to catch a PIKACHU for the girl |
 | 0x4AE | `FLAG_MUSEUM_PIKACHU_GIVEN` (was `FLAG_UNUSED_0x4AE`) | Pewter Museum 2F: gave the PIKACHU, got the LIGHT BALL |

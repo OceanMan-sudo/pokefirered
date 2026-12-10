@@ -28,7 +28,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Route 14 | Grass | 26–27 | 15% |
 | Safari Zone Center | Grass | 31 | 5% |
 | Safari Zone North | Grass | 30 | 5% |
 

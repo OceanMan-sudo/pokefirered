@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Route 14 | Grass | 24 | 20% |
+Not found in the wild in FireRed. Evolve Sentret.
 
 ## Level-up moves
 

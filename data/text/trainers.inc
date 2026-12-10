@@ -300,16 +300,16 @@ Route13_Text_RobertRematchIntro::
 	.string "To me, my birdmen!$"
 
 Route14_Text_CarterRematchIntro::
-	.string "I used TMs to teach good moves\n"
-	.string "to my POKéMON.$"
+	.string "SCRAW! The mudman returns!\n"
+	.string "The brotherhood is ready!$"
 
 Route14_Text_MitchRematchIntro::
-	.string "My bird POKéMON should be ready\n"
-	.string "for battle this time.$"
+	.string "SCRAW! Back to mimic our power\n"
+	.string "again, mudman?$"
 
 Route14_Text_BeckRematchIntro::
-	.string "Are you using TMs on POKéMON?\n"
-	.string "Just holding them is useless.$"
+	.string "To wings, brothers!\n"
+	.string "This time I won't be clipped!$"
 
 Route14_Text_MarlonRematchIntro::
 	.string "Have you taught your bird POKéMON\n"
@@ -318,26 +318,23 @@ Route14_Text_MarlonRematchIntro::
 	.string "the sky! Give it a try.$"
 
 Route14_Text_DonaldRematchIntro::
-	.string "The legend of the winged mirages…\n"
-	.string "You've heard it, right?$"
+	.string "SCRAW! SCRAW, I say again!$"
 
 Route14_Text_BennyRematchIntro::
-	.string "I'm really not into it, but okay.\n"
-	.string "Let's go!$"
+	.string "I've been labbing my combos.\n"
+	.string "Everything's plus now!$"
 
 Route14_Text_LukasRematchIntro::
-	.string "Hey!\n"
-	.string "I remember you!\p"
-	.string "C'mon, c'mon.\n"
-	.string "Let's go, let's go, let's go!$"
+	.string "Back again? Good. I've had plenty\n"
+	.string "of time to set up my hand.$"
 
 Route14_Text_IsaacRematchIntro::
 	.string "You're here again, huh?\n"
 	.string "Shut up and battle.$"
 
 Route14_Text_GeraldRematchIntro::
-	.string "We've been riding here because of\n"
-	.string "the wide-open spaces.$"
+	.string "We just came from the cafe!\n"
+	.string "My POKéMON are full of energy!$"
 
 Route14_Text_MalikRematchIntro::
 	.string "POKéMON battle, right?\n"

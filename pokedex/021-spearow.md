@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Route 14 | Grass | 18–22 | 20% |
 | Route 22 | Grass | 2–5 | 29% |
 | Route 3 | Grass | 8–10 | 25% |
 | Route 4 | Grass | 12–15 | 14% |

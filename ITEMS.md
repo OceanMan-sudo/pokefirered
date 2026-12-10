@@ -51,7 +51,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | BLACK BELT | Celadon City Game Corner Prize Room (Game Corner prize) |
 | MAGNET | Celadon City Game Corner Prize Room (Game Corner prize) |
 | MYSTIC WATER | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
-| SHARP BEAK | Celadon City Game Corner Prize Room (Game Corner prize) |
+| SHARP BEAK | Celadon City Game Corner Prize Room (Game Corner prize); Route 14 (given or found (script)) |
 | POISON BARB | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B1F (item ball) |
 | NEVERMELTICE | Celadon City Game Corner Prize Room (Game Corner prize); Four Island Icefall Cave B1F (item ball) |
 | SPELL TAG | Celadon City Game Corner Prize Room (Game Corner prize); Pokemon Tower 6F (item ball) |

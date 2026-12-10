@@ -249,7 +249,7 @@
 #define FLAG_GOT_CLAIR_DRAGON_SCALE       0x0E7 // was FLAG_0x0E7; CLAIR in the Route 12 north gatehouse 2F gave the DRAGON SCALE
 #define FLAG_TRADED_STARMIE_CARD          0x0E8 // was FLAG_0x0E8; Route 12 SWIMMER at (19, 49) traded her TAUROS CARD for the STARMIE CARD
 #define FLAG_MET_LAVENDER_NATURE_CHANGER  0x0E9 // was FLAG_0x0E9; Mr. Fuji's house OLD WOMAN has given her first speech
-#define FLAG_0x0EA               0x0EA
+#define FLAG_ITEM_ROUTE14_SHARP_BEAK 0x0EA  // was FLAG_0x0EA
 #define FLAG_0x0EB               0x0EB
 #define FLAG_0x0EC               0x0EC
 #define FLAG_0x0ED               0x0ED
