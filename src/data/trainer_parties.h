@@ -1913,16 +1913,18 @@ static const struct TrainerMonNoItemCustomMoves sParty_BikerWilliam[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_BikerLukas[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_BikerLukas[] = {
     {
         .iv = 0,
         .lvl = 34,
         .species = SPECIES_SQUIRTLE,
+        .moves = {MOVE_RAPID_SPIN, MOVE_PROTECT, MOVE_BODY_SLAM, MOVE_RAIN_DANCE},
     },
     {
         .iv = 0,
         .lvl = 34,
         .species = SPECIES_BLASTOISE,
+        .moves = {MOVE_YAWN, MOVE_PROTECT, MOVE_WATER_PULSE, MOVE_BODY_SLAM},
     },
 };
 
@@ -9541,16 +9543,18 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerSusie4[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_BikerLukas2[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_BikerLukas2[] = {
     {
         .iv = 80,
         .lvl = 47,
         .species = SPECIES_SQUIRTLE,
+        .moves = {MOVE_BODY_SLAM, MOVE_RAIN_DANCE, MOVE_SKULL_BASH, MOVE_HYDRO_PUMP},
     },
     {
         .iv = 80,
         .lvl = 47,
         .species = SPECIES_BLASTOISE,
+        .moves = {MOVE_YAWN, MOVE_PROTECT, MOVE_WATER_PULSE, MOVE_BODY_SLAM},
     },
 };
 

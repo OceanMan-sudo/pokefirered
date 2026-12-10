@@ -299,6 +299,8 @@ static void CB2_InitDexNav(void)
         sDexNav->iconSpriteIds[i] = DEXNAV_NO_ICON;
     DexNav_BuildEntries();
     DexNav_PrintAll();
+    // Start fully black, so nothing shows before the fade-in (the red title bar used to flash first)
+    BlendPalettes(PALETTES_ALL, 16, RGB_BLACK);
     SetVBlankCallback(VBlankCB_DexNav);
     CreateTask(Task_DexNav, 0);
     SetMainCallback2(CB2_RunDexNav);
@@ -789,6 +791,9 @@ static void Task_DexNav(u8 taskId)
     switch (gTasks[taskId].tState)
     {
     case 0:
+        // Wait until the whole screen has been copied to video memory before showing it
+        if (IsDma3ManagerBusyWithBgCopy())
+            break;
         SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
         ShowBg(0);
         ShowBg(1);
