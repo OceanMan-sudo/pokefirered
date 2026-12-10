@@ -217,9 +217,8 @@ Route11_Text_BernieRematchIntro::
 	.string "Keep your eyes out for live wires!$"
 
 Route12_Text_NedRematchIntro::
-	.string "Yeah!\n"
-	.string "I got a bite, here!\l"
-	.string "Th-this might be the real thing!$"
+	.string "You came back for more?\n"
+	.string "I knew you'd get hooked!$"
 
 Route12_Text_ChipRematchIntro::
 	.string "You're finally here.\n"
@@ -236,8 +235,8 @@ Route12_Text_LucaRematchIntro::
 	.string "of the sea, though.$"
 
 Route12_Text_HankRematchIntro::
-	.string "The FISHING FOOL vs. POKéMON KID!\n"
-	.string "Another round, fight!$"
+	.string "Ye came back!\n"
+	.string "Still fond of me lobster, ain't ye!?$"
 
 Route12_Text_ElliotRematchIntro::
 	.string "I love fishing, don't get me wrong.\n"
@@ -245,9 +244,9 @@ Route12_Text_ElliotRematchIntro::
 	.string "…It's hard to give up fishing!$"
 
 Route12_Text_AndrewRematchIntro::
-	.string "What's catching?\p"
-	.string "You'll never know unless you beat\n"
-	.string "me!$"
+	.string "Oh, the times are hard and the\n"
+	.string "wages low!\p"
+	.string "Leave her, JOHNNY! Leave her!$"
 
 Route12_Text_JesRematchIntro::
 	.string "JES: I'll win here today and\n"
