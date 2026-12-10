@@ -12,32 +12,41 @@ Route12_NorthEntrance_2F_EventScript_RightBinoculars::
 Route12_NorthEntrance_2F_EventScript_Lass::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_TM27, Route12_NorthEntrance_2F_EventScript_ExplainTM27
-	checkplayergender
-	call_if_eq VAR_RESULT, MALE, Route12_NorthEntrance_2F_EventScript_TakeTMMale
-	call_if_eq VAR_RESULT, FEMALE, Route12_NorthEntrance_2F_EventScript_TakeTMFemale
-	checkitemspace ITEM_TM27
-	goto_if_eq VAR_RESULT, FALSE, Route12_NorthEntrance_2F_EventScript_NoRoomForTM27
-	giveitem_msg Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl, ITEM_TM27
-	msgbox Route12_NorthEntrance_2F_Text_ExplainTM27
-	setflag FLAG_GOT_TM27
+	goto_if_set FLAG_GOT_ROUTE12_LAVA_COOKIE, Route12_NorthEntrance_2F_EventScript_LassAfterCookie
+	msgbox Route12_NorthEntrance_2F_Text_PokemonAshesInTower
+	giveitem ITEM_LAVA_COOKIE
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_ROUTE12_LAVA_COOKIE
+	msgbox Route12_NorthEntrance_2F_Text_LavaCookiesFavoriteTreat
 	release
 	end
 
-Route12_NorthEntrance_2F_EventScript_TakeTMMale::
-	msgbox Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreMale
-	return
-
-Route12_NorthEntrance_2F_EventScript_TakeTMFemale::
-	msgbox Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreFemale
-	return
-
-Route12_NorthEntrance_2F_EventScript_NoRoomForTM27::
-	msgbox Route12_NorthEntrance_2F_Text_DontHaveRoomForThis
+Route12_NorthEntrance_2F_EventScript_LassAfterCookie::
+	msgbox Route12_NorthEntrance_2F_Text_LavaCookiesFavoriteTreat
 	release
 	end
 
-Route12_NorthEntrance_2F_EventScript_ExplainTM27::
-	msgbox Route12_NorthEntrance_2F_Text_ExplainTM27
+Route12_NorthEntrance_2F_EventScript_BlackBelt::
+	msgbox Route12_NorthEntrance_2F_Text_NoMirrorsUpThere, MSGBOX_NPC
+	end
+
+Route12_NorthEntrance_2F_EventScript_BattleGirl::
+	msgbox Route12_NorthEntrance_2F_Text_BoyfriendNotHimself, MSGBOX_NPC
+	end
+
+Route12_NorthEntrance_2F_EventScript_Clair::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_CLAIR_DRAGON_SCALE, Route12_NorthEntrance_2F_EventScript_ClairAfterScale
+	msgbox Route12_NorthEntrance_2F_Text_ClairIntro
+	giveitem ITEM_DRAGON_SCALE
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_CLAIR_DRAGON_SCALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairDontBeRidiculous
+	release
+	end
+
+Route12_NorthEntrance_2F_EventScript_ClairAfterScale::
+	msgbox Route12_NorthEntrance_2F_Text_ClairDontBeRidiculous
 	release
 	end

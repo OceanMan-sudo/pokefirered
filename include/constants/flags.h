@@ -246,7 +246,7 @@
 #define FLAG_HIDE_TOWER_DOPPELGANGER      0x0E4 // was FLAG_0x0E4
 #define FLAG_HIDE_TOWER_LIFE_ORB          0x0E5 // was FLAG_0x0E5
 #define FLAG_GOT_ROUTE12_EXPERT_BELT      0x0E6 // was FLAG_0x0E6; Route 12 BATTLE GIRL gave the EXPERT BELT
-#define FLAG_0x0E7               0x0E7
+#define FLAG_GOT_CLAIR_DRAGON_SCALE       0x0E7 // was FLAG_0x0E7; CLAIR in the Route 12 north gatehouse 2F gave the DRAGON SCALE
 #define FLAG_0x0E8               0x0E8
 #define FLAG_0x0E9               0x0E9
 #define FLAG_0x0EA               0x0EA
@@ -626,7 +626,7 @@
 #define FLAG_BEAT_RIVAL_IN_OAKS_LAB                      0x258
 #define FLAG_GOT_TM06_FROM_KOGA                          0x259
 #define FLAG_0x25A                                       0x25A
-#define FLAG_GOT_TM27                                    0x25B
+#define FLAG_GOT_ROUTE12_LAVA_COOKIE                     0x25B // was FLAG_GOT_TM27; the Route 12 north gatehouse 2F LASS gives a LAVA COOKIE instead of TM27
 #define FLAG_0x25C                                       0x25C
 #define FLAG_0x25D                                       0x25D
 #define FLAG_GOT_OLD_AMBER                               0x25E

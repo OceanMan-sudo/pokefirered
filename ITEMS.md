@@ -42,7 +42,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | SCOPE LENS | **nowhere yet** |
 | METAL COAT | Celadon City Department Store 4F (shop); Celadon City Game Corner Prize Room (Game Corner prize); Five Island Memorial Pillar (item ball) |
 | LEFTOVERS | Route 12 (hidden); Route 16 (hidden) |
-| DRAGON SCALE | Celadon City Department Store 4F (shop); Six Island Water Path (item ball) |
+| DRAGON SCALE | Celadon City Department Store 4F (shop); Route 12 North Entrance 2F (given or found (script)); Six Island Water Path (item ball) |
 | LIGHT BALL | Pewter City Museum 2F (given or found (script)) |
 | SOFT SAND | Celadon City Game Corner Prize Room (Game Corner prize) |
 | HARD STONE | Celadon City Game Corner Prize Room (Game Corner prize) |
@@ -98,7 +98,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM24 | THUNDERBOLT | **nowhere yet** |
 | TM25 | THUNDER | Power Plant (item ball) |
 | TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) |
-| TM27 | RETURN | Route 12 North Entrance 2F (given or found (script)); Vermilion City Pokemon Fan Club (given or found (script)) |
+| TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
 | TM30 | SHADOW BALL | **nowhere yet** |

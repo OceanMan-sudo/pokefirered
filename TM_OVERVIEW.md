@@ -30,7 +30,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM24 | THUNDERBOLT | **nowhere yet** | THUNDERBOLT | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM25 | THUNDER | Power Plant (item ball) | THUNDER | Power Plant (item ball) |
 | TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) | EARTHQUAKE | Viridian City Gym (given or found (script)) |
-| TM27 | RETURN | Route 12 North Entrance 2F (given or found (script)); Vermilion City Pokemon Fan Club (given or found (script)) | RETURN | Route 12 North Entrance 2F (given or found (script)) |
+| TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) | RETURN | Route 12 North Entrance 2F (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) | DIG | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
 | TM30 | SHADOW BALL | **nowhere yet** | SHADOW BALL | Celadon City Game Corner Prize Room (Game Corner prize) |

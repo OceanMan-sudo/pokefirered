@@ -4,3 +4,7 @@ Route12_NorthEntrance_1F_MapScripts::
 Route12_NorthEntrance_1F_EventScript_Guard::
 	msgbox Route12_NorthEntrance_1F_Text_LookoutSpotUpstairs, MSGBOX_NPC
 	end
+
+Route12_NorthEntrance_1F_EventScript_RainGuard::
+	msgbox Route12_NorthEntrance_1F_Text_ReallyComingDown, MSGBOX_NPC
+	end
