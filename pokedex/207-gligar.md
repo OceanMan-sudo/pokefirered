@@ -94,6 +94,7 @@ Does not evolve.
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -116,3 +117,4 @@ Does not evolve.
 - **Abilities:** Hyper Cutter or Sand Veil → Sand Stream or Sand Veil
 - **Level-up moves:** rebuilt; added Knock Off, Fury Cutter, Aerial Ace, X Scissor, Sky Uppercut, Swords Dance, Earthquake, Night Slash
 - **TMs and HMs:** added TM12 Taunt, TM21 Poison Jab, TM31 Brick Break, TM43 Bulldoze, TM48 X Scissor, TM49 Dark Pulse; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Tailwind

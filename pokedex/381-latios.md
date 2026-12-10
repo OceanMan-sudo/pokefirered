@@ -94,6 +94,7 @@ Not found in the wild in FireRed.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented (Celadon Game Corner prize room once a tutor teaches it) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -102,4 +103,4 @@ None.
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind, Shadow Claw
+- **Tutor moves:** added Icy Wind, Shadow Claw, Tailwind

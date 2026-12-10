@@ -93,6 +93,7 @@ Not found in the wild in FireRed. Evolve Nuzleaf.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -102,4 +103,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Bullet Seed, Fake Out, Razor Leaf, Torment, Faint Attack, Leaf Blade, Razor Wind, Swagger, Night Slash, Extrasensory, Leaf Storm
 - **TMs and HMs:** added TM12 Taunt, TM18 Rain Dance, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Focus Blast, Icy Wind, Seed Bomb
+- **Tutor moves:** added Focus Blast, Icy Wind, Seed Bomb, Tailwind

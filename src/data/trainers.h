@@ -2,25 +2,25 @@ const struct Trainer gTrainers[] = {
     [TRAINER_NONE] = {
         .trainerName = _(""),
     },
-    [TRAINER_AQUA_LEADER] = {
-        .trainerClass = TRAINER_CLASS_AQUA_LEADER,
+    [TRAINER_ROCKET_DUO_CAFE] = {
+        .trainerClass = TRAINER_CLASS_ROCKET_DUO,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_AQUA,
-        .trainerPic = TRAINER_PIC_AQUA_LEADER_ARCHIE,
-        .trainerName = _(""),
+        .trainerPic = TRAINER_PIC_JESSIE_AND_JAMES,
+        .trainerName = _("JAMES"),
         .items = {},
-        .doubleBattle = FALSE,
+        .doubleBattle = TRUE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_AquaLeader),
+        .party = ITEM_CUSTOM_MOVES(sParty_RocketDuoCafe),
     },
-    [TRAINER_AQUA_GRUNT_M] = {
-        .trainerClass = TRAINER_CLASS_TEAM_AQUA,
+    [TRAINER_ROCKET_DUO_CAFE_CHAMPION] = {
+        .trainerClass = TRAINER_CLASS_ROCKET_DUO,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_AQUA,
-        .trainerPic = TRAINER_PIC_AQUA_GRUNT_M,
-        .trainerName = _(""),
+        .trainerPic = TRAINER_PIC_JESSIE_AND_JAMES,
+        .trainerName = _("JAMES"),
         .items = {},
-        .doubleBattle = FALSE,
+        .doubleBattle = TRUE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_AquaGruntM),
+        .party = ITEM_CUSTOM_MOVES(sParty_RocketDuoCafeChampion),
     },
     [TRAINER_AQUA_GRUNT_F] = {
         .trainerClass = TRAINER_CLASS_TEAM_AQUA,

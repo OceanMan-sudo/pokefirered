@@ -87,6 +87,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -99,3 +100,4 @@ See the first stage of its family.
 - **Abilities:** Insomnia or Keen Eye → Insomnia or Compoundeyes
 - **Level-up moves:** rebuilt; added Razor Wind, Shadow Sneak, Uproar, Night Shade, Air Cutter, Ominous Wind, Extrasensory, Roost, Shadow Ball, Sky Attack
 - **TMs and HMs:** added TM04 Calm Mind; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Tailwind

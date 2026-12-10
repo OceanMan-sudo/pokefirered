@@ -76,6 +76,7 @@ Not found in the wild in FireRed. Evolve Pidgeotto.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -86,3 +87,4 @@ See the first stage of its family.
 - **Stats:** Atk 80 → 70, SpA 70 → 90, Spe 91 → 101 (total 469 → 489)
 - **Level-up moves:** rebuilt; added Ominous Wind, Mud-Slap, Twister, Air Cutter, Razor Wind, Roost, Sky Attack, Boomburst
 - **TMs and HMs:** added TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Tailwind

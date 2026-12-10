@@ -74,6 +74,7 @@ Not found in the wild in FireRed.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -94,3 +95,4 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM15 Fae Voice, TM41 Dazzle Gleam; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Tailwind

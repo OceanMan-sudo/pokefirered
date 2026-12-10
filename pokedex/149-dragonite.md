@@ -110,6 +110,7 @@ Not found in the wild in FireRed. Evolve Dragonair.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -120,4 +121,4 @@ See the first stage of its family.
 - **Abilities:** Inner Focus → Inner Focus or Multiscale
 - **Level-up moves:** rebuilt; added Draco Meteor, Roost, Waterfall, Dragon Pulse, Dragon Claw, Dragon Dance
 - **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Tailwind, Thunderpunch

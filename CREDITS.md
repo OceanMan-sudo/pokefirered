@@ -18,4 +18,5 @@ Credit these in the hack's release notes. Add a line whenever outside art or cod
 | POLICEMAN battle picture (`policeman_front_pic.png`, from `Spr_DP_Officer.png`) | Route 8 POLICEMEN | Pokémon Diamond and Pearl (Game Freak); sprite rip from the owner's files, ripper unknown: find before release |
 | JAMES overworld sprite (`james.png`, from the owner's `Anime_James.png`, a 2× sheet) and battle picture (`james_front_pic.png`, from the owner's `James.png`) | Celadon Game Corner JAMES | Owner-supplied; artists unknown: confirm before release |
 | JESSIE overworld sprite (`jessie.png`, from the owner's `Anime_Jessie.png`, a 2× sheet) and battle picture (`jessie_front_pic.png`, from the owner's `Jessie.png`) | Rocket Hideout B4F JESSIE | Owner-supplied; artists unknown: confirm before release |
+| JESSIE & JAMES battle picture (`jessie_and_james_front_pic.png`, the owner's `Jessie__James.png`, used as is) | ROOST CAFE double battle | Owner-supplied; artist unknown: confirm before release |
 | CLAIR overworld sprite (`clair.png`, from the owner's 2× sheet) | Route 12 north gatehouse 2F CLAIR | Owner-supplied; artist unknown: confirm before release |

@@ -23,6 +23,7 @@ static const u32 sTutorMoves[TUTOR_MOVE_COUNT] =
     [TUTOR_MOVE_SHADOW_CLAW] = MOVE_SHADOW_CLAW,
     [TUTOR_MOVE_SEED_BOMB] = MOVE_SEED_BOMB,
     [TUTOR_MOVE_WILD_CHARGE] = MOVE_WILD_CHARGE,
+    [TUTOR_MOVE_TAILWIND] = MOVE_TAILWIND,
 };
 
 #define TUTOR(move) (1 << (TUTOR_##move))
@@ -151,15 +152,18 @@ static const u32 sTutorLearnsets[] =
 
     [SPECIES_PIDGEY] = TUTOR(MOVE_DOUBLE_EDGE)
                      | TUTOR(MOVE_MIMIC)
-                     | TUTOR(MOVE_SUBSTITUTE),
+                     | TUTOR(MOVE_SUBSTITUTE)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_PIDGEOTTO] = TUTOR(MOVE_DOUBLE_EDGE)
                         | TUTOR(MOVE_MIMIC)
-                        | TUTOR(MOVE_SUBSTITUTE),
+                        | TUTOR(MOVE_SUBSTITUTE)
+                        | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_PIDGEOT] = TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
-                      | TUTOR(MOVE_SUBSTITUTE),
+                      | TUTOR(MOVE_SUBSTITUTE)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_RATTATA] = TUTOR(MOVE_BODY_SLAM)
                       | TUTOR(MOVE_DOUBLE_EDGE)
@@ -785,12 +789,14 @@ static const u32 sTutorLearnsets[] =
     [SPECIES_DODUO] = TUTOR(MOVE_BODY_SLAM)
                     | TUTOR(MOVE_DOUBLE_EDGE)
                     | TUTOR(MOVE_MIMIC)
-                    | TUTOR(MOVE_SUBSTITUTE),
+                    | TUTOR(MOVE_SUBSTITUTE)
+                    | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_DODRIO] = TUTOR(MOVE_BODY_SLAM)
                      | TUTOR(MOVE_DOUBLE_EDGE)
                      | TUTOR(MOVE_MIMIC)
-                     | TUTOR(MOVE_SUBSTITUTE),
+                     | TUTOR(MOVE_SUBSTITUTE)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_SEEL] = TUTOR(MOVE_BODY_SLAM)
                    | TUTOR(MOVE_DOUBLE_EDGE)
@@ -1152,7 +1158,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_COUNTER)
                       | TUTOR(MOVE_MIMIC)
-                      | TUTOR(MOVE_SUBSTITUTE),
+                      | TUTOR(MOVE_SUBSTITUTE)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_JYNX] = TUTOR(MOVE_MEGA_PUNCH)
                    | TUTOR(MOVE_MEGA_KICK)
@@ -1294,7 +1301,8 @@ static const u32 sTutorLearnsets[] =
     [SPECIES_AERODACTYL] = TUTOR(MOVE_DOUBLE_EDGE)
                          | TUTOR(MOVE_MIMIC)
                          | TUTOR(MOVE_ROCK_SLIDE)
-                         | TUTOR(MOVE_SUBSTITUTE),
+                         | TUTOR(MOVE_SUBSTITUTE)
+                         | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_SNORLAX] = TUTOR(MOVE_MEGA_PUNCH)
                       | TUTOR(MOVE_MEGA_KICK)
@@ -1317,17 +1325,20 @@ static const u32 sTutorLearnsets[] =
     [SPECIES_ARTICUNO] = TUTOR(MOVE_DOUBLE_EDGE)
                        | TUTOR(MOVE_MIMIC)
                        | TUTOR(MOVE_SUBSTITUTE)
-                       | TUTOR(MOVE_ICY_WIND),
+                       | TUTOR(MOVE_ICY_WIND)
+                       | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_ZAPDOS] = TUTOR(MOVE_DOUBLE_EDGE)
                      | TUTOR(MOVE_MIMIC)
                      | TUTOR(MOVE_THUNDER_WAVE)
                      | TUTOR(MOVE_SUBSTITUTE)
-                     | TUTOR(MOVE_WILD_CHARGE),
+                     | TUTOR(MOVE_WILD_CHARGE)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_MOLTRES] = TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
-                      | TUTOR(MOVE_SUBSTITUTE),
+                      | TUTOR(MOVE_SUBSTITUTE)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_DRATINI] = TUTOR(MOVE_BODY_SLAM)
                       | TUTOR(MOVE_DOUBLE_EDGE)
@@ -1352,7 +1363,8 @@ static const u32 sTutorLearnsets[] =
                         | TUTOR(MOVE_THUNDER_PUNCH)
                         | TUTOR(MOVE_SUBSTITUTE)
                         | TUTOR(MOVE_ICY_WIND)
-                        | TUTOR(MOVE_FOCUS_BLAST),
+                        | TUTOR(MOVE_FOCUS_BLAST)
+                        | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_MEWTWO] = TUTOR(MOVE_MEGA_PUNCH)
                      | TUTOR(MOVE_MEGA_KICK)
@@ -1394,7 +1406,8 @@ static const u32 sTutorLearnsets[] =
                   | TUTOR(MOVE_FOCUS_BLAST)
                   | TUTOR(MOVE_SHADOW_CLAW)
                   | TUTOR(MOVE_SEED_BOMB)
-                  | TUTOR(MOVE_WILD_CHARGE),
+                  | TUTOR(MOVE_WILD_CHARGE)
+                  | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_CHIKORITA] = TUTOR(MOVE_SWORDS_DANCE)
                         | TUTOR(MOVE_BODY_SLAM)
@@ -1514,12 +1527,14 @@ static const u32 sTutorLearnsets[] =
     [SPECIES_HOOTHOOT] = TUTOR(MOVE_DOUBLE_EDGE)
                        | TUTOR(MOVE_MIMIC)
                        | TUTOR(MOVE_DREAM_EATER)
-                       | TUTOR(MOVE_SUBSTITUTE),
+                       | TUTOR(MOVE_SUBSTITUTE)
+                       | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_NOCTOWL] = TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
                       | TUTOR(MOVE_DREAM_EATER)
-                      | TUTOR(MOVE_SUBSTITUTE),
+                      | TUTOR(MOVE_SUBSTITUTE)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_LEDYBA] = TUTOR(MOVE_MEGA_PUNCH)
                      | TUTOR(MOVE_SWORDS_DANCE)
@@ -1735,19 +1750,22 @@ static const u32 sTutorLearnsets[] =
                      | TUTOR(MOVE_DOUBLE_EDGE)
                      | TUTOR(MOVE_MIMIC)
                      | TUTOR(MOVE_SUBSTITUTE)
-                     | TUTOR(MOVE_SEED_BOMB),
+                     | TUTOR(MOVE_SEED_BOMB)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_SKIPLOOM] = TUTOR(MOVE_SWORDS_DANCE)
                        | TUTOR(MOVE_DOUBLE_EDGE)
                        | TUTOR(MOVE_MIMIC)
                        | TUTOR(MOVE_SUBSTITUTE)
-                       | TUTOR(MOVE_SEED_BOMB),
+                       | TUTOR(MOVE_SEED_BOMB)
+                       | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_JUMPLUFF] = TUTOR(MOVE_SWORDS_DANCE)
                        | TUTOR(MOVE_DOUBLE_EDGE)
                        | TUTOR(MOVE_MIMIC)
                        | TUTOR(MOVE_SUBSTITUTE)
-                       | TUTOR(MOVE_SEED_BOMB),
+                       | TUTOR(MOVE_SEED_BOMB)
+                       | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_AIPOM] = TUTOR(MOVE_MEGA_PUNCH)
                     | TUTOR(MOVE_MEGA_KICK)
@@ -1781,7 +1799,8 @@ static const u32 sTutorLearnsets[] =
     [SPECIES_YANMA] = TUTOR(MOVE_DOUBLE_EDGE)
                     | TUTOR(MOVE_MIMIC)
                     | TUTOR(MOVE_DREAM_EATER)
-                    | TUTOR(MOVE_SUBSTITUTE),
+                    | TUTOR(MOVE_SUBSTITUTE)
+                    | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_WOOPER] = TUTOR(MOVE_BODY_SLAM)
                      | TUTOR(MOVE_DOUBLE_EDGE)
@@ -1819,7 +1838,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_DREAM_EATER)
                       | TUTOR(MOVE_THUNDER_WAVE)
                       | TUTOR(MOVE_SUBSTITUTE)
-                      | TUTOR(MOVE_ICY_WIND),
+                      | TUTOR(MOVE_ICY_WIND)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_SLOWKING] = TUTOR(MOVE_MEGA_PUNCH)
                        | TUTOR(MOVE_MEGA_KICK)
@@ -1887,7 +1907,8 @@ static const u32 sTutorLearnsets[] =
                      | TUTOR(MOVE_MIMIC)
                      | TUTOR(MOVE_DREAM_EATER)
                      | TUTOR(MOVE_ROCK_SLIDE)
-                     | TUTOR(MOVE_SUBSTITUTE),
+                     | TUTOR(MOVE_SUBSTITUTE)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_STEELIX] = TUTOR(MOVE_BODY_SLAM)
                       | TUTOR(MOVE_DOUBLE_EDGE)
@@ -1939,7 +1960,8 @@ static const u32 sTutorLearnsets[] =
                      | TUTOR(MOVE_DOUBLE_EDGE)
                      | TUTOR(MOVE_COUNTER)
                      | TUTOR(MOVE_MIMIC)
-                     | TUTOR(MOVE_SUBSTITUTE),
+                     | TUTOR(MOVE_SUBSTITUTE)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_SHUCKLE] = TUTOR(MOVE_BODY_SLAM)
                       | TUTOR(MOVE_DOUBLE_EDGE)
@@ -2061,7 +2083,8 @@ static const u32 sTutorLearnsets[] =
                        | TUTOR(MOVE_ICE_PUNCH)
                        | TUTOR(MOVE_SUBSTITUTE)
                        | TUTOR(MOVE_ICY_WIND)
-                       | TUTOR(MOVE_SEED_BOMB),
+                       | TUTOR(MOVE_SEED_BOMB)
+                       | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_MANTINE] = TUTOR(MOVE_BODY_SLAM)
                       | TUTOR(MOVE_DOUBLE_EDGE)
@@ -2075,7 +2098,8 @@ static const u32 sTutorLearnsets[] =
                        | TUTOR(MOVE_MIMIC)
                        | TUTOR(MOVE_ROCK_SLIDE)
                        | TUTOR(MOVE_SUBSTITUTE)
-                       | TUTOR(MOVE_ICY_WIND),
+                       | TUTOR(MOVE_ICY_WIND)
+                       | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_HOUNDOUR] = TUTOR(MOVE_BODY_SLAM)
                        | TUTOR(MOVE_DOUBLE_EDGE)
@@ -2239,7 +2263,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
                       | TUTOR(MOVE_SUBSTITUTE)
-                      | TUTOR(MOVE_ICY_WIND),
+                      | TUTOR(MOVE_ICY_WIND)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_LARVITAR] = TUTOR(MOVE_BODY_SLAM)
                        | TUTOR(MOVE_DOUBLE_EDGE)
@@ -2276,13 +2301,15 @@ static const u32 sTutorLearnsets[] =
                     | TUTOR(MOVE_DREAM_EATER)
                     | TUTOR(MOVE_THUNDER_WAVE)
                     | TUTOR(MOVE_SUBSTITUTE)
-                    | TUTOR(MOVE_ICY_WIND),
+                    | TUTOR(MOVE_ICY_WIND)
+                    | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_HO_OH] = TUTOR(MOVE_DOUBLE_EDGE)
                     | TUTOR(MOVE_MIMIC)
                     | TUTOR(MOVE_DREAM_EATER)
                     | TUTOR(MOVE_THUNDER_WAVE)
-                    | TUTOR(MOVE_SUBSTITUTE),
+                    | TUTOR(MOVE_SUBSTITUTE)
+                    | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_CELEBI] = TUTOR(MOVE_SWORDS_DANCE)
                      | TUTOR(MOVE_DOUBLE_EDGE)
@@ -2507,7 +2534,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_SUBSTITUTE)
                       | TUTOR(MOVE_ICY_WIND)
                       | TUTOR(MOVE_FOCUS_BLAST)
-                      | TUTOR(MOVE_SEED_BOMB),
+                      | TUTOR(MOVE_SEED_BOMB)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_NINCADA] = TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
@@ -2573,13 +2601,15 @@ static const u32 sTutorLearnsets[] =
     [SPECIES_WINGULL] = TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
                       | TUTOR(MOVE_SUBSTITUTE)
-                      | TUTOR(MOVE_ICY_WIND),
+                      | TUTOR(MOVE_ICY_WIND)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_PELIPPER] = TUTOR(MOVE_DOUBLE_EDGE)
                        | TUTOR(MOVE_MIMIC)
                        | TUTOR(MOVE_SUBSTITUTE)
                        | TUTOR(MOVE_ICY_WIND)
-                       | TUTOR(MOVE_SEED_BOMB),
+                       | TUTOR(MOVE_SEED_BOMB)
+                       | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_SURSKIT] = TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
@@ -2589,7 +2619,8 @@ static const u32 sTutorLearnsets[] =
     [SPECIES_MASQUERAIN] = TUTOR(MOVE_DOUBLE_EDGE)
                          | TUTOR(MOVE_MIMIC)
                          | TUTOR(MOVE_SUBSTITUTE)
-                         | TUTOR(MOVE_ICY_WIND),
+                         | TUTOR(MOVE_ICY_WIND)
+                         | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_WAILMER] = TUTOR(MOVE_BODY_SLAM)
                       | TUTOR(MOVE_DOUBLE_EDGE)
@@ -2747,7 +2778,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
                       | TUTOR(MOVE_ROCK_SLIDE)
-                      | TUTOR(MOVE_SUBSTITUTE),
+                      | TUTOR(MOVE_SUBSTITUTE)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_FLYGON] = TUTOR(MOVE_BODY_SLAM)
                      | TUTOR(MOVE_DOUBLE_EDGE)
@@ -2755,7 +2787,8 @@ static const u32 sTutorLearnsets[] =
                      | TUTOR(MOVE_ROCK_SLIDE)
                      | TUTOR(MOVE_FIRE_PUNCH)
                      | TUTOR(MOVE_THUNDER_PUNCH)
-                     | TUTOR(MOVE_SUBSTITUTE),
+                     | TUTOR(MOVE_SUBSTITUTE)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_MAKUHITA] = TUTOR(MOVE_MEGA_PUNCH)
                        | TUTOR(MOVE_MEGA_KICK)
@@ -2994,13 +3027,15 @@ static const u32 sTutorLearnsets[] =
                      | TUTOR(MOVE_DOUBLE_EDGE)
                      | TUTOR(MOVE_MIMIC)
                      | TUTOR(MOVE_DREAM_EATER)
-                     | TUTOR(MOVE_SUBSTITUTE),
+                     | TUTOR(MOVE_SUBSTITUTE)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_ALTARIA] = TUTOR(MOVE_BODY_SLAM)
                       | TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
                       | TUTOR(MOVE_DREAM_EATER)
-                      | TUTOR(MOVE_SUBSTITUTE),
+                      | TUTOR(MOVE_SUBSTITUTE)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_WYNAUT] = 0,
 
@@ -3114,7 +3149,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
                       | TUTOR(MOVE_SUBSTITUTE)
-                      | TUTOR(MOVE_SEED_BOMB),
+                      | TUTOR(MOVE_SEED_BOMB)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_WHISMUR] = TUTOR(MOVE_MEGA_PUNCH)
                       | TUTOR(MOVE_MEGA_KICK)
@@ -3287,7 +3323,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_THUNDER_WAVE)
                       | TUTOR(MOVE_ICE_PUNCH)
                       | TUTOR(MOVE_THUNDER_PUNCH)
-                      | TUTOR(MOVE_SUBSTITUTE),
+                      | TUTOR(MOVE_SUBSTITUTE)
+                      | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_ILLUMISE] = TUTOR(MOVE_MEGA_PUNCH)
                        | TUTOR(MOVE_MEGA_KICK)
@@ -3300,7 +3337,8 @@ static const u32 sTutorLearnsets[] =
                        | TUTOR(MOVE_THUNDER_WAVE)
                        | TUTOR(MOVE_ICE_PUNCH)
                        | TUTOR(MOVE_THUNDER_PUNCH)
-                       | TUTOR(MOVE_SUBSTITUTE),
+                       | TUTOR(MOVE_SUBSTITUTE)
+                       | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_LILEEP] = TUTOR(MOVE_BODY_SLAM)
                      | TUTOR(MOVE_DOUBLE_EDGE)
@@ -3385,7 +3423,8 @@ static const u32 sTutorLearnsets[] =
                         | TUTOR(MOVE_MIMIC)
                         | TUTOR(MOVE_ROCK_SLIDE)
                         | TUTOR(MOVE_SUBSTITUTE)
-                        | TUTOR(MOVE_SHADOW_CLAW),
+                        | TUTOR(MOVE_SHADOW_CLAW)
+                        | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_BELDUM] = 0,
 
@@ -3491,7 +3530,8 @@ static const u32 sTutorLearnsets[] =
                        | TUTOR(MOVE_ICY_WIND)
                        | TUTOR(MOVE_FOCUS_BLAST)
                        | TUTOR(MOVE_SHADOW_CLAW)
-                       | TUTOR(MOVE_WILD_CHARGE),
+                       | TUTOR(MOVE_WILD_CHARGE)
+                       | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_LATIAS] = TUTOR(MOVE_BODY_SLAM)
                      | TUTOR(MOVE_DOUBLE_EDGE)
@@ -3500,7 +3540,8 @@ static const u32 sTutorLearnsets[] =
                      | TUTOR(MOVE_THUNDER_WAVE)
                      | TUTOR(MOVE_SUBSTITUTE)
                      | TUTOR(MOVE_ICY_WIND)
-                     | TUTOR(MOVE_SHADOW_CLAW),
+                     | TUTOR(MOVE_SHADOW_CLAW)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_LATIOS] = TUTOR(MOVE_BODY_SLAM)
                      | TUTOR(MOVE_DOUBLE_EDGE)
@@ -3509,7 +3550,8 @@ static const u32 sTutorLearnsets[] =
                      | TUTOR(MOVE_THUNDER_WAVE)
                      | TUTOR(MOVE_SUBSTITUTE)
                      | TUTOR(MOVE_ICY_WIND)
-                     | TUTOR(MOVE_SHADOW_CLAW),
+                     | TUTOR(MOVE_SHADOW_CLAW)
+                     | TUTOR(MOVE_TAILWIND),
 
     [SPECIES_JIRACHI] = TUTOR(MOVE_BODY_SLAM)
                       | TUTOR(MOVE_DOUBLE_EDGE)

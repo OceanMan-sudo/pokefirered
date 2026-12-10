@@ -26,6 +26,7 @@
 ## Where to find it (FireRed)
 
 - Egg gift: Five Island Water Labyrinth
+- Egg gift: Route 14 Cafe
 
 ## Level-up moves
 

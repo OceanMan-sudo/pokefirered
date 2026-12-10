@@ -721,6 +721,13 @@ const u32 gItemIconPalette_LifeOrb[] = INCBIN_U32("graphics/items/icon_palettes/
 const u32 gItemIcon_FairyFeather[] = INCBIN_U32("graphics/items/icons/fairy_feather.4bpp.lz");
 const u32 gItemIconPalette_FairyFeather[] = INCBIN_U32("graphics/items/icon_palettes/fairy_feather.gbapal.lz");
 
+const u32 gItemIcon_AcaiBowl[] = INCBIN_U32("graphics/items/icons/acai_bowl.4bpp.lz");
+const u32 gItemIconPalette_AcaiBowl[] = INCBIN_U32("graphics/items/icon_palettes/acai_bowl.gbapal.lz");
+const u32 gItemIcon_Smoothie[] = INCBIN_U32("graphics/items/icons/smoothie.4bpp.lz");
+const u32 gItemIconPalette_Smoothie[] = INCBIN_U32("graphics/items/icon_palettes/smoothie.gbapal.lz");
+const u32 gItemIcon_ColdBrew[] = INCBIN_U32("graphics/items/icons/cold_brew.4bpp.lz");
+const u32 gItemIconPalette_ColdBrew[] = INCBIN_U32("graphics/items/icon_palettes/cold_brew.gbapal.lz");
+
 const u32 gItemIcon_ChoiceSpecs[] = INCBIN_U32("graphics/items/icons/choice_specs.4bpp.lz");
 const u32 gItemIconPalette_ChoiceSpecs[] = INCBIN_U32("graphics/items/icon_palettes/choice_specs.gbapal.lz");
 

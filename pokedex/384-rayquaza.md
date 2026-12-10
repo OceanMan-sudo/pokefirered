@@ -98,6 +98,7 @@ Not found in the wild in FireRed.
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented (Celadon Game Corner prize room once a tutor teaches it) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -106,4 +107,4 @@ None.
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM20 Thunder Wave, TM39 Rock Tomb, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Focus Blast, Icy Wind, Shadow Claw, Wild Charge
+- **Tutor moves:** added Focus Blast, Icy Wind, Shadow Claw, Tailwind, Wild Charge

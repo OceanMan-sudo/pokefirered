@@ -80,6 +80,7 @@ Does not evolve.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -90,4 +91,4 @@ None.
 - **Abilities:** Pressure → Snow Cloak
 - **Level-up moves:** rebuilt; added Ice Shard, Ancientpower, Hail, Roost, Razor Wind
 - **TMs and HMs:** added TM16 Light Screen; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind, Tailwind

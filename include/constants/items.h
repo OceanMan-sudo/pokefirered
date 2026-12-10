@@ -94,9 +94,9 @@
 #define ITEM_MAX_REPEL 84
 #define ITEM_ESCAPE_ROPE 85
 #define ITEM_REPEL 86
-#define ITEM_057 87
-#define ITEM_058 88
-#define ITEM_059 89
+#define ITEM_ACAI_BOWL 87 // was ITEM_057 (unused): ROOST CAFE (Route 14), works like FULL HEAL
+#define ITEM_SMOOTHIE 88 // was ITEM_058 (unused): ROOST CAFE, works like MAX ETHER
+#define ITEM_COLD_BREW 89 // was ITEM_059 (unused): ROOST CAFE, works like MAX ELIXIR
 #define ITEM_05A 90
 #define ITEM_05B 91
 #define ITEM_05C 92

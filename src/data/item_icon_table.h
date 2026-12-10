@@ -97,9 +97,9 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_ESCAPE_ROPE]    = {gItemIcon_EscapeRope, gItemIconPalette_EscapeRope},
     [ITEM_REPEL]          = {gItemIcon_Repel, gItemIconPalette_Repel},
     // ????????
-    [ITEM_057]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_058]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_059]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
+    [ITEM_ACAI_BOWL]      = {gItemIcon_AcaiBowl, gItemIconPalette_AcaiBowl},
+    [ITEM_SMOOTHIE]       = {gItemIcon_Smoothie, gItemIconPalette_Smoothie},
+    [ITEM_COLD_BREW]      = {gItemIcon_ColdBrew, gItemIconPalette_ColdBrew},
     [ITEM_05A]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     [ITEM_05B]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     [ITEM_05C]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},

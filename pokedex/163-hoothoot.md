@@ -79,6 +79,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -99,3 +100,4 @@
 
 - **Level-up moves:** rebuilt; added Uproar, Wing Attack, Extrasensory, Roost
 - **TMs and HMs:** added TM04 Calm Mind; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Tailwind

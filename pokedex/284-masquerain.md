@@ -80,6 +80,7 @@ Not found in the wild in FireRed. Evolve Surskit.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -90,4 +91,4 @@ See the first stage of its family.
 - **Stats:** SpA 80 → 100, Spe 60 → 80 (total 414 → 454)
 - **Level-up moves:** rebuilt; added Signal Beam, Air Cutter, Bug Buzz, Quiver Dance
 - **TMs and HMs:** added HM03 Surf, HM07 Waterfall; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind, Tailwind

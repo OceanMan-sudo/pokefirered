@@ -2596,6 +2596,7 @@ extern const u32 gTrainerFrontPic_Painter[];
 extern const u32 gTrainerFrontPic_Policeman[];
 extern const u32 gTrainerFrontPic_James[];
 extern const u32 gTrainerFrontPic_Jessie[];
+extern const u32 gTrainerFrontPic_JessieAndJames[];
 
 extern const u32 gTrainerPalette_AquaLeaderArchie[];
 extern const u32 gTrainerPalette_AquaGruntM[];
@@ -2752,6 +2753,7 @@ extern const u32 gTrainerPalette_Painter[];
 extern const u32 gTrainerPalette_Policeman[];
 extern const u32 gTrainerPalette_James[];
 extern const u32 gTrainerPalette_Jessie[];
+extern const u32 gTrainerPalette_JessieAndJames[];
 
 extern const u8 gMenuInfoElements_Gfx[];
 extern const u16 gMenuInfoElements1_Pal[];
@@ -3107,6 +3109,12 @@ extern const u32 gItemIcon_LifeOrb[];
 extern const u32 gItemIconPalette_LifeOrb[];
 extern const u32 gItemIcon_FairyFeather[];
 extern const u32 gItemIconPalette_FairyFeather[];
+extern const u32 gItemIcon_AcaiBowl[];
+extern const u32 gItemIconPalette_AcaiBowl[];
+extern const u32 gItemIcon_Smoothie[];
+extern const u32 gItemIconPalette_Smoothie[];
+extern const u32 gItemIcon_ColdBrew[];
+extern const u32 gItemIconPalette_ColdBrew[];
 extern const u32 gItemIcon_ChoiceSpecs[];
 extern const u32 gItemIconPalette_ChoiceSpecs[];
 extern const u32 gItemIcon_ChoiceScarf[];

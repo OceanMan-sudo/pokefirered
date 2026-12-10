@@ -87,6 +87,7 @@ Not found in the wild in FireRed. Evolve Vibrava.
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -96,4 +97,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Scorch Sand, Dragon Claw, Earthquake
 - **TMs and HMs:** added TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Thunderpunch
+- **Tutor moves:** added Fire Punch, Tailwind, Thunderpunch

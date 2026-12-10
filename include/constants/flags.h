@@ -250,10 +250,10 @@
 #define FLAG_TRADED_STARMIE_CARD          0x0E8 // was FLAG_0x0E8; Route 12 SWIMMER at (19, 49) traded her TAUROS CARD for the STARMIE CARD
 #define FLAG_MET_LAVENDER_NATURE_CHANGER  0x0E9 // was FLAG_0x0E9; Mr. Fuji's house OLD WOMAN has given her first speech
 #define FLAG_ITEM_ROUTE14_SHARP_BEAK 0x0EA  // was FLAG_0x0EA
-#define FLAG_0x0EB               0x0EB
-#define FLAG_0x0EC               0x0EC
-#define FLAG_0x0ED               0x0ED
-#define FLAG_0x0EE               0x0EE
+#define FLAG_GOT_ROOST_CAFE_EGG     0x0EB // was FLAG_0x0EB; ROOST CAFE SCIENTIST gave the TOGEPI EGG
+#define FLAG_GOT_ROOST_CAFE_STARTER 0x0EC // was FLAG_0x0EC; ROOST CAFE SCIENTIST gave the Johto starter for showing a TOGEPI
+#define FLAG_TRADED_GYARADOS_CARD   0x0ED // was FLAG_0x0ED; ROOST CAFE ROCKER traded his HITMONCHAN CARD for the GYARADOS CARD
+#define FLAG_TUTOR_TAILWIND         0x0EE // was FLAG_0x0EE; ROOST CAFE YOUNGSTER has taught TAILWIND
 #define FLAG_0x0EF               0x0EF
 #define FLAG_0x0F0               0x0F0
 #define FLAG_0x0F1               0x0F1

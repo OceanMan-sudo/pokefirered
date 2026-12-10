@@ -83,6 +83,7 @@
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -104,3 +105,4 @@
 - **Type:** Normal / Flying → Ground / Flying
 - **Level-up moves:** rebuilt; added Quick Attack, Bulldoze, Jump Kick, Swords Dance, Endeavor, Thrash; removed Rage
 - **TMs and HMs:** added TM18 Rain Dance, TM26 Earthquake, TM28 Dig, TM33 Reflect, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Tailwind

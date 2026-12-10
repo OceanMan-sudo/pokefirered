@@ -169,6 +169,7 @@
 #define TRAINER_PIC_POLICEMAN             148
 #define TRAINER_PIC_JAMES                 149
 #define TRAINER_PIC_JESSIE                150
+#define TRAINER_PIC_JESSIE_AND_JAMES      151 // ROOST CAFE double battle (owner's picture, 10 December 2026)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0
@@ -185,7 +186,7 @@
 
 #define TRAINER_CLASS_NONE                0
 #define TRAINER_CLASS_PKMN_TRAINER_UNUSED 1
-#define TRAINER_CLASS_AQUA_LEADER         2
+#define TRAINER_CLASS_ROCKET_DUO          2 // was TRAINER_CLASS_AQUA_LEADER (unused RS class): JESSIE & JAMES at the ROOST CAFE; shown as "JESSIE &" before the name "JAMES"
 #define TRAINER_CLASS_TEAM_AQUA           3
 #define TRAINER_CLASS_RS_AROMA_LADY       4
 #define TRAINER_CLASS_RS_RUIN_MANIAC      5

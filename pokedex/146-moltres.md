@@ -79,6 +79,7 @@ Does not evolve.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
 
 ## Egg moves
 
@@ -89,3 +90,4 @@ None.
 - **Abilities:** Pressure → Flame Body
 - **Level-up moves:** rebuilt; added Will-O-Wisp, Ancientpower, Sunny Day, Roost, Solarbeam
 - **TMs and HMs:** added TM22 Solarbeam, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
+- **Tutor moves:** added Tailwind

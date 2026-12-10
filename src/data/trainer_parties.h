@@ -25,8 +25,98 @@
         .species = SPECIES_STARMIE, \
     }
 
-static const struct TrainerMonNoItemDefaultMoves sParty_AquaLeader[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_AquaGruntM[] = {DUMMY_TRAINER_MON};
+// JESSIE & JAMES at the ROOST CAFE after the 8th badge (owner's team, 10 December 2026; moves and items by Claude)
+static const struct TrainerMonItemCustomMoves sParty_RocketDuoCafe[] = {
+    {
+        .iv = 200,
+        .lvl = 50,
+        .species = SPECIES_WEEZING,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_WILL_O_WISP, MOVE_DARK_PULSE, MOVE_FLAMETHROWER},
+    },
+    {
+        .iv = 200,
+        .lvl = 50,
+        .species = SPECIES_ARBOK,
+        .heldItem = ITEM_LIFE_ORB,
+        .moves = {MOVE_POISON_JAB, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_GLARE},
+    },
+    {
+        .iv = 200,
+        .lvl = 48,
+        .species = SPECIES_LICKITUNG,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_BODY_SLAM, MOVE_KNOCK_OFF, MOVE_THUNDERBOLT, MOVE_FLAMETHROWER},
+    },
+    {
+        .iv = 200,
+        .lvl = 48,
+        .species = SPECIES_WOBBUFFET,
+        .heldItem = ITEM_FOCUS_SASH,
+        .moves = {MOVE_COUNTER, MOVE_MIRROR_COAT, MOVE_ENCORE, MOVE_DESTINY_BOND},
+    },
+    {
+        .iv = 200,
+        .lvl = 48,
+        .species = SPECIES_VICTREEBEL,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_LEAF_BLADE, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER, MOVE_KNOCK_OFF},
+    },
+    {
+        .iv = 200,
+        .lvl = 14,
+        .species = SPECIES_MEOWTH,
+        .heldItem = ITEM_AMULET_COIN,
+        .moves = {MOVE_PAY_DAY, MOVE_FAKE_OUT, MOVE_BITE, MOVE_FURY_SWIPES},
+    },
+};
+
+// JESSIE & JAMES at the ROOST CAFE after the Champion
+static const struct TrainerMonItemCustomMoves sParty_RocketDuoCafeChampion[] = {
+    {
+        .iv = 255,
+        .lvl = 60,
+        .species = SPECIES_WEEZING,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_WILL_O_WISP, MOVE_DARK_PULSE, MOVE_FLAMETHROWER},
+    },
+    {
+        .iv = 255,
+        .lvl = 60,
+        .species = SPECIES_ARBOK,
+        .heldItem = ITEM_LIFE_ORB,
+        .moves = {MOVE_POISON_JAB, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_GLARE},
+    },
+    {
+        .iv = 255,
+        .lvl = 58,
+        .species = SPECIES_LICKITUNG,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_BODY_SLAM, MOVE_KNOCK_OFF, MOVE_THUNDERBOLT, MOVE_FLAMETHROWER},
+    },
+    {
+        .iv = 255,
+        .lvl = 58,
+        .species = SPECIES_WOBBUFFET,
+        .heldItem = ITEM_FOCUS_SASH,
+        .moves = {MOVE_COUNTER, MOVE_MIRROR_COAT, MOVE_ENCORE, MOVE_DESTINY_BOND},
+    },
+    {
+        .iv = 255,
+        .lvl = 58,
+        .species = SPECIES_VICTREEBEL,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_LEAF_BLADE, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER, MOVE_KNOCK_OFF},
+    },
+    {
+        .iv = 255,
+        .lvl = 15,
+        .species = SPECIES_MEOWTH,
+        .heldItem = ITEM_AMULET_COIN,
+        .moves = {MOVE_PAY_DAY, MOVE_FAKE_OUT, MOVE_BITE, MOVE_FURY_SWIPES},
+    },
+};
+
 static const struct TrainerMonNoItemDefaultMoves sParty_AquaGruntF[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSAromaLady[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSRuinManiac[] = {DUMMY_TRAINER_MON};

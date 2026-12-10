@@ -3,8 +3,8 @@
 
 #define TRAINER_NONE                               0
 // Dummy trainers for all the RS trainer classes
-#define TRAINER_AQUA_LEADER                        1
-#define TRAINER_AQUA_GRUNT_M                       2
+#define TRAINER_ROCKET_DUO_CAFE                    1 // was TRAINER_AQUA_LEADER (RS dummy): JESSIE & JAMES at the ROOST CAFE after the 8th badge
+#define TRAINER_ROCKET_DUO_CAFE_CHAMPION           2 // was TRAINER_AQUA_GRUNT_M (RS dummy): JESSIE & JAMES at the ROOST CAFE after the Champion
 #define TRAINER_AQUA_GRUNT_F                       3
 #define TRAINER_RS_AROMA_LADY                      4
 #define TRAINER_RS_RUIN_MANIAC                     5
