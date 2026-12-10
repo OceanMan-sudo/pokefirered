@@ -128,7 +128,7 @@ Route14_Cafe_EventScript_Scientist::
 	waitmessage
 	waitfanfare
 	call EventScript_RestorePrevTextColor
-	msgbox Route14_Cafe_Text_ScientistWaiting
+	msgbox Route14_Cafe_Text_ScientistEggGiven
 	release
 	end
 

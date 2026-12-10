@@ -31,8 +31,9 @@ Route14_Cafe_Text_CardTraderDeclined::
     .string "I'll be right here, confused.$"
 
 Route14_Cafe_Text_CardTraderNoCard::
-    .string "If you ever find a GYARADOS\n"
-    .string "CARD, bring it to me!$"
+    .string "Hey, you don't have GYARADOS! If\n"
+    .string "you ever find a GYARADOS CARD,\l"
+    .string "bring it to me!$"
 
 Route14_Cafe_Text_CardTraderAfter::
     .string "GYARADOS… FLYING type… I still\n"
@@ -79,25 +80,51 @@ Route14_Cafe_Text_ReceivedEgg::
     .string "{PLAYER} received an EGG from the\n"
     .string "SCIENTIST!$"
 
+Route14_Cafe_Text_ScientistEggGiven::
+    .string "Nobody knows exactly where\n"
+    .string "POKéMON EGGS come from. Even\l"
+    .string "PROF. OAK scratches his head\l"
+    .string "over that one!\p"
+    .string "When it hatches, bring it by so\n"
+    .string "I can see. I'm here most days.\l"
+    .string "The COLD BREW is that good.$"
+
 Route14_Cafe_Text_ScientistNoRoom::
     .string "Oh, your party is full. Come\n"
     .string "back when you have room for an\l"
     .string "EGG.$"
 
 Route14_Cafe_Text_ScientistWaiting::
-    .string "Take good care of that EGG! Come\n"
-    .string "show me when it hatches.$"
+    .string "How's the EGG doing? Some EGGS\n"
+    .string "hatch quickly, and others take\l"
+    .string "their sweet time.\p"
+    .string "Walking around seems to help.\n"
+    .string "…That's my excuse for walking\l"
+    .string "here for a COLD BREW every day,\l"
+    .string "anyway.$"
 
 Route14_Cafe_Text_ScientistHatched::
     .string "Oh! A {STR_VAR_2}! It looks so\n"
     .string "happy with you.\p"
+    .string "They say TOGEPI store up the\n"
+    .string "kindness people show them and\l"
+    .string "share it as happiness. You must\l"
+    .string "have treated it well!\p"
+    .string "My colleagues in JOHTO would\n"
+    .string "love to hear about this.\p"
     .string "As thanks, please take this\n"
-    .string "POKéMON from JOHTO.$"
+    .string "POKéMON from JOHTO. It's a long\l"
+    .string "way from home, so take good care\l"
+    .string "of it!$"
 
 Route14_Cafe_Text_ScientistAfter::
     .string "Raising POKéMON from different\n"
     .string "regions is wonderful research.\l"
-    .string "Keep it up!$"
+    .string "Keep it up!\p"
+    .string "I really should head back to\n"
+    .string "JOHTO soon… Right after one more\l"
+    .string "COLD BREW.\p"
+    .string "…Okay, maybe two.$"
 
 Route14_Cafe_Text_Picnicker::
     .string "The COLD BREW here is the real\n"
