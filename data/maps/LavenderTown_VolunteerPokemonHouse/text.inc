@@ -65,3 +65,50 @@ LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf::
     .string "POKéMON INSIDER…\p"
     .string "POKéMON FAN…$"
 
+
+LavenderTown_VolunteerPokemonHouse_Text_NatureChangerIntro::
+    .string "I've spent many years helping\n"
+    .string "MR. FUJI care for abandoned\l"
+    .string "POKéMON.\p"
+    .string "In that time, I've learned that\n"
+    .string "even the most stubborn POKéMON can\l"
+    .string "change its NATURE with a little\l"
+    .string "patience and affection.\p"
+    .string "Would you like me to help one of\n"
+    .string "your POKéMON?\p"
+    .string "All I ask is a donation of ¥1,000\n"
+    .string "to help us care for the little ones\l"
+    .string "here.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_NatureChangerAgain::
+    .string "Hello again, dear!\p"
+    .string "Would you like me to help change\n"
+    .string "one of your POKéMON's NATURES?\p"
+    .string "Your donation of ¥1,000 will go\n"
+    .string "toward caring for the POKéMON here.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_NatureChangerWhichMon::
+    .string "Wonderful! Now, which of your\n"
+    .string "POKéMON shall we work with?$"
+
+LavenderTown_VolunteerPokemonHouse_Text_NatureChangerWhatNature::
+    .string "And what sort of NATURE would you\n"
+    .string "like your POKéMON to develop?$"
+
+LavenderTown_VolunteerPokemonHouse_Text_NatureChangerDone::
+    .string "There we are!\p"
+    .string "Your POKéMON seems to have a\n"
+    .string "slightly different disposition now.\p"
+    .string "Thank you for your generous\n"
+    .string "donation, dear!$"
+
+LavenderTown_VolunteerPokemonHouse_Text_NatureChangerDeclined::
+    .string "That's quite all right, dear.\n"
+    .string "Every POKéMON is special in its\l"
+    .string "own way.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_NatureChangerNoMoney::
+    .string "Oh, dear. You don't seem to have\n"
+    .string "enough money.\p"
+    .string "Don't worry about it.\n"
+    .string "You're always welcome here.$"

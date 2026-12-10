@@ -2226,8 +2226,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FishermanHank[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanElliot[] = {
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 28,
         .species = SPECIES_LANTURN,
+    },
+    {
+        .iv = 0,
+        .lvl = 28,
+        .species = SPECIES_SEAKING,
     },
 };
 
@@ -3106,12 +3111,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_RockerRandall[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_RockerLuca[] = {
     {
         .iv = 0,
-        .lvl = 31,
-        .species = SPECIES_RHYHORN,
+        .lvl = 32,
+        .species = SPECIES_ELECTABUZZ,
     },
     {
         .iv = 0,
-        .lvl = 31,
+        .lvl = 32,
         .species = SPECIES_JYNX,
     },
 };
@@ -6942,12 +6947,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerLeah[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_CamperJustin[] = {
     {
         .iv = 0,
-        .lvl = 31,
+        .lvl = 32,
         .species = SPECIES_PERSIAN,
     },
     {
         .iv = 0,
-        .lvl = 31,
+        .lvl = 32,
         .species = SPECIES_AMPHAROS,
     },
 };
@@ -7066,12 +7071,12 @@ static const struct TrainerMonNoItemCustomMoves sParty_CoolCoupleRayTyra[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_YoungCoupleGiaJes[] = {
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 30,
         .species = SPECIES_NIDOKING,
     },
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 30,
         .species = SPECIES_NIDOQUEEN,
     },
 };
@@ -9487,13 +9492,18 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FishermanElliot2[] = {
         .lvl = 33,
         .species = SPECIES_LANTURN,
     },
+    {
+        .iv = 60,
+        .lvl = 33,
+        .species = SPECIES_SEAKING,
+    },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_RockerLuca2[] = {
     {
         .iv = 60,
         .lvl = 35,
-        .species = SPECIES_RHYDON,
+        .species = SPECIES_ELECTABUZZ,
     },
     {
         .iv = 60,

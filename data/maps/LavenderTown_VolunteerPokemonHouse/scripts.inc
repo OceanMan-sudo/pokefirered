@@ -79,3 +79,69 @@ LavenderTown_VolunteerPokemonHouse_EventScript_PokemonFanMagazine::
 LavenderTown_VolunteerPokemonHouse_EventScript_Bookshelf::
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf, MSGBOX_SIGN
 	end
+
+@ OLD WOMAN at (7, 4) (owner, 9 December): nature changer for a ¥1,000 donation; appears once MR. FUJI is
+@ rescued (shares FLAG_HIDE_POKEHOUSE_FUJI with him). Uses the shared nature specials (data/scripts/qol_npcs.inc).
+LavenderTown_VolunteerPokemonHouse_EventScript_NatureChanger::
+	lock
+	faceplayer
+	showmoneybox 0, 0
+	goto_if_set FLAG_MET_LAVENDER_NATURE_CHANGER, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerAgain
+	setflag FLAG_MET_LAVENDER_NATURE_CHANGER
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_NatureChangerIntro, MSGBOX_YESNO
+	goto LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerAnswer
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerAgain::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_NatureChangerAgain, MSGBOX_YESNO
+LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerAnswer::
+	hidemoneybox
+	goto_if_eq VAR_RESULT, NO, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerDeclined
+	checkmoney 1000
+	goto_if_eq VAR_RESULT, FALSE, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerNoMoney
+LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerChooseMon::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_NatureChangerWhichMon
+	special ChoosePartyMon
+	waitstate
+	goto_if_ge VAR_0x8004, PARTY_SIZE, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerDeclined
+	specialvar VAR_RESULT, GetNatureChangeInfo
+	goto_if_eq VAR_RESULT, FALSE, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerEgg
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_NatureChangerWhatNature
+	message Text_NatureChangerRaise
+	waitmessage
+	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Text_NatureStatAttack, Text_NatureStatDefense, Text_NatureStatSpeed, Text_NatureStatSpAtk, Text_NatureStatSpDef
+	goto_if_ge VAR_RESULT, NUM_NATURE_STATS, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerDeclined
+	copyvar VAR_0x8005, VAR_RESULT
+	message Text_NatureChangerLower
+	waitmessage
+	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Text_NatureStatAttack, Text_NatureStatDefense, Text_NatureStatSpeed, Text_NatureStatSpAtk, Text_NatureStatSpDef
+	goto_if_ge VAR_RESULT, NUM_NATURE_STATS, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerDeclined
+	copyvar VAR_0x8006, VAR_RESULT
+	special BufferChosenNatureName
+	msgbox Text_NatureChangerConfirm, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerDeclined
+	removemoney 1000
+	playse SE_SHOP
+	waitse
+	special ChangeMonNature
+	playse SE_EXP_MAX
+	waitse
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_NatureChangerDone
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerEgg::
+	msgbox Text_HelperNpcEgg
+	goto LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerChooseMon
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerDeclined::
+	closemessage
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_NatureChangerDeclined
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerNoMoney::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_NatureChangerNoMoney
+	release
+	end

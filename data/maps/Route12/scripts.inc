@@ -85,3 +85,34 @@ Route12_EventScript_BattleGirlAfterBelt::
 	msgbox Route12_Text_BattleGirlExpertBelt
 	release
 	end
+
+@ SWIMMER at (19, 49) (owner, 9 December): Route 5 card quest, trades her TAUROS CARD for the STARMIE CARD
+Route12_EventScript_CardTrader::
+	lock
+	faceplayer
+	goto_if_set FLAG_TRADED_STARMIE_CARD, Route12_EventScript_CardTraderAfter
+	msgbox Route12_Text_CardTraderAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route12_EventScript_CardTraderDeclined
+	checkitem ITEM_STARMIE_CARD
+	goto_if_eq VAR_RESULT, FALSE, Route12_EventScript_CardTraderNoCard
+	removeitem ITEM_STARMIE_CARD
+	giveitem ITEM_TAUROS_CARD
+	setflag FLAG_TRADED_STARMIE_CARD
+	msgbox Route12_Text_CardTraderThanks
+	release
+	end
+
+Route12_EventScript_CardTraderDeclined::
+	msgbox Route12_Text_CardTraderDeclined
+	release
+	end
+
+Route12_EventScript_CardTraderNoCard::
+	msgbox Route12_Text_CardTraderNoCard
+	release
+	end
+
+Route12_EventScript_CardTraderAfter::
+	msgbox Route12_Text_CardTraderAfter
+	release
+	end

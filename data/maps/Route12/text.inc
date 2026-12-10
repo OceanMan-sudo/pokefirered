@@ -20,7 +20,7 @@ Text_PlayedPokeFlute::
 Route12_Text_NedIntro::
     .string "When's the best time to go\n"
     .string "fishing?\p"
-    .string "When it's WORM.$"
+    .string "When it's worm.$"
 
 Route12_Text_NedDefeat::
     .string "I'll leave.$"
@@ -65,7 +65,7 @@ Route12_Text_LucaPostBattle::
     .string "should zap sea POKéMON.$"
 
 Route12_Text_HankIntro::
-    .string "You're fond of me LOBSTER,\n"
+    .string "You're fond of me lobster,\n"
     .string "ain't ye!?$"
 
 Route12_Text_HankDefeat::
@@ -73,7 +73,7 @@ Route12_Text_HankDefeat::
 
 Route12_Text_HankPostBattle::
     .string "I seen it! Yer fond of me\n"
-    .string "LOBSTER!\p"
+    .string "lobster!\p"
     .string "Say it! Say it.\n"
     .string "Say it!$"
 
@@ -165,3 +165,38 @@ Route12_Text_BattleGirlExpertBelt::
     .string "of super-effective moves.\p"
     .string "Now, if only it could keep my\n"
     .string "clothes dry…$"
+
+Route12_Text_CardTraderAsk::
+    .string "Have you heard of MISTY, the GYM\n"
+    .string "LEADER of CERULEAN CITY?\p"
+    .string "I absolutely adore her!\n"
+    .string "I want to be just as cool and\l"
+    .string "strong as she is someday!\p"
+    .string "I've been looking everywhere for a\n"
+    .string "CARD of her signature POKéMON,\l"
+    .string "STARMIE.\p"
+    .string "It's supposed to be pretty common,\n"
+    .string "but I haven't had any luck finding\l"
+    .string "one.\p"
+    .string "Say, would you trade me a STARMIE\n"
+    .string "CARD for my TAUROS CARD?$"
+
+Route12_Text_CardTraderThanks::
+    .string "Really? Oh, thank you so much!$"
+
+Route12_Text_CardTraderDeclined::
+    .string "Aw, that's too bad.\n"
+    .string "I guess I'll keep looking!$"
+
+Route12_Text_CardTraderNoCard::
+    .string "Oh, you don't have a STARMIE CARD\n"
+    .string "either?\p"
+    .string "I guess they're not as common as\n"
+    .string "people say!$"
+
+Route12_Text_CardTraderAfter::
+    .string "Isn't STARMIE just the coolest?\p"
+    .string "I'm going to train extra hard so\n"
+    .string "that one day I can stand alongside\l"
+    .string "MISTY as a powerful WATER-type\l"
+    .string "TRAINER!$"
