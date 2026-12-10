@@ -3313,6 +3313,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_James = {
 };
 
 // JESSIE (Rocket Hideout B4F, at the gate in place of the two grunts): own palette, special NPC slot like JAMES
+// JESSIE uses the shared pink slot with her own palette (10 December), so she and JAMES (special
+// slot) can share the ROOST CAFE. No other sprite on the cafe or Rocket Hideout B4F uses pink.
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jessie = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_JESSIE,
@@ -3320,7 +3322,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jessie = {
     .size = 256,
     .width = 16,
     .height = 32,
-    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .paletteSlot = PALSLOT_NPC_2,
     .shadowSize = SHADOW_SIZE_M,
     .inanimate = FALSE,
     .disableReflectionPaletteLoad = FALSE,
