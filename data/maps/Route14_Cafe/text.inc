@@ -104,8 +104,9 @@ Route14_Cafe_Text_ScientistWaiting::
     .string "anyway.$"
 
 Route14_Cafe_Text_ScientistHatched::
-    .string "Oh! A {STR_VAR_2}! It looks so\n"
-    .string "happy with you.\p"
+    .string "Oh, it hatched into a\n"
+    .string "{STR_VAR_2}! It looks so happy\l"
+    .string "with you.\p"
     .string "They say TOGEPI store up the\n"
     .string "kindness people show them and\l"
     .string "share it as happiness. You must\l"

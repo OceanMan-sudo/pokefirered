@@ -530,13 +530,14 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
 	goto_if_eq VAR_RESULT, 3, EventScript_DebugDex
 	goto_if_eq VAR_RESULT, 4, EventScript_DebugChampion
 	goto_if_eq VAR_RESULT, 5, EventScript_DebugJackpots
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugSilphCo
 	goto EventScript_DebugMain
 
 EventScript_DebugBadges::
@@ -601,6 +602,15 @@ EventScript_DebugJackpots::
 	setflag FLAG_JACKPOT_HIGHER_OR_LOWER
 	setflag FLAG_JACKPOT_LUCKY_NINE
 	setflag FLAG_JACKPOT_POKEMON_DERBY
+	goto EventScript_DebugProgressDone
+
+@ GIOVANNI beaten at SILPH CO. 11F (the same flags his defeat script sets): Saffron's ROCKETS leave,
+@ and the ROOST CAFE's JESSIE, JAMES and MEOWTH are away until the 8th badge
+EventScript_DebugSilphCo::
+	settrainerflag TRAINER_BOSS_GIOVANNI_2
+	setvar VAR_MAP_SCENE_SILPH_CO_11F, 1
+	setflag FLAG_HIDE_SAFFRON_ROCKETS
+	clearflag FLAG_HIDE_SAFFRON_CIVILIANS
 	goto EventScript_DebugProgressDone
 
 EventScript_DebugProgressDone::
@@ -1115,6 +1125,9 @@ DebugMenu_Text_Pokedex::
 
 DebugMenu_Text_BeatTheChampion::
     .string "BEAT THE CHAMPION$"
+
+DebugMenu_Text_ClearedSilphCo::
+    .string "CLEARED SILPH CO.$"
 
 DebugMenu_Text_ConfirmChampion::
     .string "Mark the game as beaten?\pThis changes the story and\ncannot be undone here.$"

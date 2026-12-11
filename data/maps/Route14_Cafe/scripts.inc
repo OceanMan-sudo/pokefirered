@@ -298,10 +298,13 @@ Route14_Cafe_EventScript_Rockets::
 	call Route14_Cafe_EventScript_RocketsNotice
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox Route14_Cafe_Text_JessieTwerp
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route14_Cafe_Text_JamesBreak
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MON
 	msgbox Route14_Cafe_Text_MeowthScram
+	playse SE_SELECT
 	closemessage
 	playse SE_WALL_HIT
 	applymovement OBJ_EVENT_ID_PLAYER, Route14_Cafe_Movement_Shoved
@@ -323,15 +326,20 @@ Route14_Cafe_EventScript_RocketsAfterBoss::
 	goto_if_set FLAG_TEMP_2, Route14_Cafe_EventScript_RocketsGoodBad
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox Route14_Cafe_Text_JessieBossGone
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route14_Cafe_Text_JamesNoPlan
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MON
 	msgbox Route14_Cafe_Text_MeowthTab2
+	playse SE_SELECT
 	call Route14_Cafe_EventScript_RocketsNotice
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox Route14_Cafe_Text_JessieFault
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route14_Cafe_Text_JamesRanBoss
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MON
 	goto_if_set FLAG_SYS_GAME_CLEAR, Route14_Cafe_EventScript_RocketsBattleChampion
 	cleartrainerflag TRAINER_ROCKET_DUO_CAFE
@@ -347,6 +355,7 @@ Route14_Cafe_EventScript_RocketsBeaten::
 	setflag FLAG_TEMP_2
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox Route14_Cafe_Text_JessieBeatIt
+	playse SE_SELECT
 	closemessage
 	call Route14_Cafe_EventScript_RocketsFaceCounter
 	textcolor NPC_TEXT_COLOR_DEFAULT
@@ -356,24 +365,34 @@ Route14_Cafe_EventScript_RocketsBeaten::
 Route14_Cafe_EventScript_RocketsGoodBad::
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox Route14_Cafe_Text_GoodBad1
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route14_Cafe_Text_GoodBad2
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MON
 	msgbox Route14_Cafe_Text_GoodBad3
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route14_Cafe_Text_GoodBad4
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox Route14_Cafe_Text_GoodBad5
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route14_Cafe_Text_GoodBad6
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MON
 	msgbox Route14_Cafe_Text_GoodBad7
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route14_Cafe_Text_GoodBad8
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox Route14_Cafe_Text_GoodBad9
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route14_Cafe_Text_GoodBad10
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_DEFAULT
 	release
 	end
@@ -381,10 +400,13 @@ Route14_Cafe_EventScript_RocketsGoodBad::
 Route14_Cafe_EventScript_RocketsArgueTab::
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox Route14_Cafe_Text_JessieTab
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route14_Cafe_Text_JamesTab
+	playse SE_SELECT
 	textcolor NPC_TEXT_COLOR_MON
 	msgbox Route14_Cafe_Text_MeowthTab
+	playse SE_SELECT
 	return
 
 @ "!" over all three, then they turn to the player (who stands left of them, or below MEOWTH)

@@ -19,6 +19,7 @@
 #include "constants/battle_anim.h"
 #include "constants/moves.h"
 #include "constants/songs.h"
+#include "constants/trainers.h"
 #include "constants/sound.h"
 
 static void OpponentHandleGetMonData(void);
@@ -1169,7 +1170,10 @@ static void OpponentHandleTrainerSlide(void)
                                                      (8 - gTrainerFrontPicCoords[trainerPicId].size) * 4 + 40,
                                                      30);
     gSprites[gBattlerSpriteIds[gActiveBattler]].x2 = 96;
-    gSprites[gBattlerSpriteIds[gActiveBattler]].x += 32;
+    // The defeated trainer usually stands 32 pixels right of the intro spot; the wide JESSIE & JAMES
+    // picture would touch the screen edge there, so it stays where it stood at the start (10 December)
+    if (trainerPicId != TRAINER_PIC_JESSIE_AND_JAMES)
+        gSprites[gBattlerSpriteIds[gActiveBattler]].x += 32;
     gSprites[gBattlerSpriteIds[gActiveBattler]].data[0] = -2;
     gSprites[gBattlerSpriteIds[gActiveBattler]].oam.paletteNum = IndexOfSpritePaletteTag(gTrainerFrontPicPaletteTable[trainerPicId].tag);
     gSprites[gBattlerSpriteIds[gActiveBattler]].data[5] = gSprites[gBattlerSpriteIds[gActiveBattler]].oam.tileNum;

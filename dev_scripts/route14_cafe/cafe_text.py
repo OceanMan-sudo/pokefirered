@@ -18,7 +18,7 @@ T=[
 ('ScientistEggGiven',["Nobody knows exactly where POKéMON EGGS come from. Even PROF. OAK scratches his head over that one!","When it hatches, bring it by so I can see. I'm here most days. The COLD BREW is that good."]),
 ('ScientistNoRoom',["Oh, your party is full. Come back when you have room for an EGG."]),
 ('ScientistWaiting',["How's the EGG doing? Some EGGS hatch quickly, and others take their sweet time.", "Walking around seems to help. …That's my excuse for walking here for a COLD BREW every day, anyway."]),
-('ScientistHatched',['Oh! A {STR_VAR_2}! It looks so happy with you.', 'They say TOGEPI store up the kindness people show them and share it as happiness. You must have treated it well!', 'My colleagues in JOHTO would love to hear about this.', "As thanks, please take this POKéMON from JOHTO. It's a long way from home, so take good care of it!"]),
+('ScientistHatched',['Oh, it hatched into a {STR_VAR_2}! It looks so happy with you.', 'They say TOGEPI store up the kindness people show them and share it as happiness. You must have treated it well!', 'My colleagues in JOHTO would love to hear about this.', "As thanks, please take this POKéMON from JOHTO. It's a long way from home, so take good care of it!"]),
 ('ScientistAfter',['Raising POKéMON from different regions is wonderful research. Keep it up!', 'I really should head back to JOHTO soon… Right after one more COLD BREW.', '…Okay, maybe two.']),
 ('Picnicker',["The COLD BREW here is the real deal. One sip and my whole team was ready to go!","…I may have had three."]),
 ('BaldingManRockets',["Of all the seats in this place, I end up next to THESE three weirdos.","Can't a guy enjoy his break in peace?"]),
