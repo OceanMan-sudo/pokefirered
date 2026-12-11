@@ -10,7 +10,8 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
-- **ROOST CAFE follow-ups (10 December):** a select beep between the ROCKETS' lines; the SCIENTIST says "it hatched into a TOGEPI"; the defeated JESSIE & JAMES stand where they started instead of at the screen edge (`OpponentHandleTrainerSlide`); debug menu PROGRESS > CLEARED SILPH CO.
+- **Route 14 last bits (10 December):** the ROOST sign at (7, 26) is now a real sign (route-sign tile plus a sign event, like other signs) instead of a sign sprite; PICNICKER at (11, 25) talks about the cafe's MILKSHAKES; the cafe PIDGEY's line says "This PIDGEY".
+- **ROOST CAFE follow-ups (10 December, tested):** a select beep between the ROCKETS' lines; the SCIENTIST says "it hatched into a TOGEPI"; the defeated JESSIE & JAMES stand where they started instead of at the screen edge (`OpponentHandleTrainerSlide`); debug menu PROGRESS > CLEARED SILPH CO.
 - **JAMES's colours in the ROOST CAFE (10 December):** he showed in JESSIE's palette (both used the one special palette slot); JESSIE now uses the pink slot.
 - **Debug menu PC (10 December):** a PC option that opens the usual PC menu (boxes, your item PC, PROF. OAK's rating, Hall of Fame) anywhere.
 - **ROOST CAFE people (10 December, tested 10 December):** everyone's dialogue; PIDGEOT's shop with the new ACAI BOWL (Full Heal, ¥800), SMOOTHIE (Max Ether, ¥800) and COLD BREW (Max Elixir, ¥1800); ¥200 MILKSHAKE heal; GYARADOS → HITMONCHAN card trade; TAILWIND tutor (new tutor move, 41 species from Gen 9 and Pokémon Champions); TOGEPI EGG and Johto starter reward; JESSIE, JAMES and MEOWTH scenes and their double battles ([notes](docs/owner_notes/2026-12-09_route14_cafe.md)).

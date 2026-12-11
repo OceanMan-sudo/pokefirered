@@ -186,7 +186,7 @@ Route14_Cafe_Text_PidgeotOrder::
     .string "looks happy to take your order!$"
 
 Route14_Cafe_Text_PidgeyChugging::
-    .string "This POKéMON felt a second wind\n"
+    .string "This PIDGEY felt a second wind\n"
     .string "and is chugging away!$"
 
 Route14_Cafe_Text_FearowCry::

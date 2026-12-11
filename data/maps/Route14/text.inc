@@ -118,6 +118,13 @@ Route14_Text_RouteSign::
     .string "ROUTE 14\n"
     .string "West to FUCHSIA CITY$"
 
+Route14_Text_CafePicnicker::
+    .string "Phew! It's a long way from\n"
+    .string "LAVENDER TOWN.\p"
+    .string "My POKéMON were tired, so I\n"
+    .string "stopped at this cafe for a break.\p"
+    .string "Their MILKSHAKES are delicious!$"
+
 Route14_Text_RoostSign::
     .string "THE ROOST on FABULOUS ROUTE 14!$"
 
