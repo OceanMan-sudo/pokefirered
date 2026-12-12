@@ -10,7 +10,6 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
-- **Route 15 (12 December, owner's plan, [notes](docs/owner_notes/2026-12-12_route15.md)):** new teams for all eight trainers left (Lv 32–36); CHESTER now a RICH BOY, ALEX a HIKER, CELIA is CAMPER JOE, GRACE a double battle; EDWIN, KINDRA and ERNEST removed; new FireRed grass (Gligar, Pidgeotto, Venonat, Venomoth, Scyther, Pinsir, Ditto; Mr. Mime no longer wild); Route 7 Scyther → Aipom; Route 12 gets Scyther 10% (Poliwhirl 20% → 10%); TM18 ball moved to Route 12 in TM48's place; BUG CATCHER gives TM48 for catching every Route 15 grass POKéMON; HOUSE OF ELEMENTS text and door fixed; gatehouse COOLTRAINER gives the ASSAULT VEST for beating every trainer on Routes 12–15; gatehouse PICNICKER and binoculars change once ARTICUNO is caught (`IsSpeciesCaught`); the AIDE gives TM30 SHADOW BALL instead of the EXP. SHARE.
 - **Route 13 BIKER JARED (11 December, tested):** after battle: "That's right! My favorite POKéMON is TANGELA!"
 - **Route 14 last bits (10 December, tested):** the ROOST sign at (7, 26) is now a real sign (route-sign tile plus a sign event, like other signs) instead of a sign sprite; PICNICKER at (11, 25) talks about the cafe's MILKSHAKES; the cafe PIDGEY's line says "This PIDGEY".
 - **ROOST CAFE follow-ups (10 December, tested):** a select beep between the ROCKETS' lines; the SCIENTIST says "it hatched into a TOGEPI"; the defeated JESSIE & JAMES stand where they started instead of at the screen edge (`OpponentHandleTrainerSlide`); debug menu PROGRESS > CLEARED SILPH CO.
@@ -87,6 +86,8 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 - Screenshots and save states committed to the repository root.
 
 ## Claude-assisted changes (`claude-edits`)
+
+- **Route 15 (12 December, tested by the owner 12 December, owner's plan, [notes](docs/owner_notes/2026-12-12_route15.md)):** new teams for all eight trainers left (Lv 32–36); CHESTER now a RICH BOY, ALEX a HIKER, CELIA is CAMPER JOE, GRACE a double battle; EDWIN, KINDRA and ERNEST removed; new FireRed grass (Gligar, Pidgeotto, Venonat, Venomoth, Scyther, Pinsir, Ditto; Mr. Mime no longer wild); Route 7 Scyther → Aipom; Route 12 gets Scyther 10% (Poliwhirl 20% → 10%); TM18 ball moved to Route 12 in TM48's place; BUG CATCHER gives TM48 for catching every Route 15 grass POKéMON; HOUSE OF ELEMENTS text and door fixed; gatehouse COOLTRAINER gives the ASSAULT VEST for beating every trainer on Routes 12–15; gatehouse PICNICKER and binoculars change once ARTICUNO is caught (`IsSpeciesCaught`); the AIDE gives TM30 SHADOW BALL instead of the EXP. SHARE. Later the same day: HOUSE OF ELEMENTS sign made a normal map sign, HIKER ALEX and PICNICKER BECKY lines (BIKER gang gone), nature changer confirmation reworded ("Its nature will be ADAMANT", not "a ADAMANT").
 
 ### Trainer AI
 | Change | In-game status |

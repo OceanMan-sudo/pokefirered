@@ -39,7 +39,7 @@ Text_NatureChangerLower::
     .string "(Pick the same one for no change.)$"
 
 Text_NatureChangerConfirm::
-    .string "That makes a {STR_VAR_2} nature.\n"
+    .string "Its nature will be {STR_VAR_2}.\n"
     .string "Go ahead?$"
 
 Text_NatureChangerDone::
