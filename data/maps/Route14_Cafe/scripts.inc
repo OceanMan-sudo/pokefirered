@@ -306,6 +306,7 @@ Route14_Cafe_EventScript_Rockets::
 	msgbox Route14_Cafe_Text_MeowthScram
 	playse SE_SELECT
 	closemessage
+	waitse @ the select beep would otherwise drown out the bump
 	playse SE_WALL_HIT
 	applymovement OBJ_EVENT_ID_PLAYER, Route14_Cafe_Movement_Shoved
 	waitmovement 0
