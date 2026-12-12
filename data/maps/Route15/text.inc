@@ -98,8 +98,8 @@ Route15_Text_AlexDefeat::
 
 Route15_Text_AlexPostBattle::
     .string "Heading north? Pace yourself.\p"
-    .string "It's a long trek to LAVENDER TOWN,\n"
-    .string "and those bridges go on forever!$"
+    .string "It's a long trek to LAVENDER TOWN.\n"
+    .string "Those bridges seem to go on forever!$"
 
 Route15_Text_CeliaIntro::
     .string "I just left FUCHSIA CITY! I'm off to\n"
