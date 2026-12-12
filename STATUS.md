@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Kanto pass: Routes 16–18, route by route (12 December).** Route 16 done (not yet tested); Route 17 next. Routes 12–15 and the ROOST CAFE are done and tested. |
+| Current focus | **Kanto pass: Routes 16–18, route by route (12 December).** Route 16 done (not yet tested; the owner tests 16–18 together). Route 17 first: replace the BIKER overworld sprites with Emerald's cyclists (male and female) and RS CYCLING TRIATHLETE battle pictures, recoloured into the shared NPC palettes; waiting on the owner's colour choice (12 December). |
 | Next step | **Routes 16, 17 and 18.** First the basic pass (trainers, items, wild tables); after that the Cycling Road extras agreed 12 December: a time trial, a BUTCH & CASSIDY theft chase and a bike gear upgrade as the reward (plan in [TODO.md](TODO.md#cycling-road-extras-agreed-12-december)). Open tests are in [TODO.md](TODO.md#waiting-to-be-tested). |
 | Last finished | **Route 16** ([notes](docs/owner_notes/2026-12-12_route16.md)): trainers, grass and the AMULET COIN aide; not yet tested |
 
