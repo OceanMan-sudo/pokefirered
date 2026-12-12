@@ -22,6 +22,7 @@
 
 ## Waiting on the owner
 
+- Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
 - Ability changer: repurpose the Celadon Poké Ball shop or make a new shop for it (owner, 6 December).
 
 ## Suggested and not yet answered

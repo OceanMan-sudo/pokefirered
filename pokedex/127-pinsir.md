@@ -29,7 +29,7 @@ Does not evolve.
 |---|---|---|---|
 | Route 12 | Grass | 29–33 | 10% |
 | Route 13 | Grass | 29–33 | 10% |
-| Route 15 | Grass | 24–30 | 10% |
+| Route 15 | Grass | 30–34 | 10% |
 | Route 16 | Grass | 22–25 | 5% |
 
 ## Level-up moves

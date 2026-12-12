@@ -19411,8 +19411,8 @@
                 "species": "SPECIES_GLIGAR"
               },
               {
-                "min_level": 24,
-                "max_level": 30,
+                "min_level": 30,
+                "max_level": 34,
                 "species": "SPECIES_PINSIR"
               },
               {
