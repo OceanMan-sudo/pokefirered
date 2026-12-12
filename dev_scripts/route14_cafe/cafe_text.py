@@ -30,7 +30,7 @@ T=[
 ('MilkshakeDeclined',["Suit yourself, but they look like they could use a treat."]),
 ('MilkshakeNoMoney',["Oh dear… you don't have enough money."]),
 ('PidgeotCry',["PIDGEOT: Pidgeooo!"]),
-('PidgeotOrder',["This is one smart PIDGEOT. It looks happy to take your order!"]),
+('PidgeotOrder',["This is one smart PIDGEOT. It's happy to take your order!"]),
 ('PidgeyChugging',["This PIDGEY felt a second wind and is chugging away!"]),
 ('FearowCry',["FEAROW: Fearoo!"]),
 ('FearowMenu',["It's glaring at the menu like it can't decide."]),

@@ -182,8 +182,8 @@ Route14_Cafe_Text_PidgeotCry::
     .string "PIDGEOT: Pidgeooo!$"
 
 Route14_Cafe_Text_PidgeotOrder::
-    .string "This is one smart PIDGEOT. It\n"
-    .string "looks happy to take your order!$"
+    .string "This is one smart PIDGEOT. It's\n"
+    .string "happy to take your order!$"
 
 Route14_Cafe_Text_PidgeyChugging::
     .string "This PIDGEY felt a second wind\n"
