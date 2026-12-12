@@ -5,11 +5,9 @@ Route15_EventScript_RouteSign::
 	msgbox Route15_Text_RouteSign, MSGBOX_SIGN
 	end
 `
-script ElementHouse{
-    lock
-    faceplayer
-    msgbox(format("The House of Elements"))
-    release
+# Sign outside the HOUSE OF ELEMENTS: a map sign like the others (was a sign object, changed 12 December 2026).
+script Route15_EventScript_ElementHouseSign {
+    msgbox(format("HOUSE OF ELEMENTS\nMasters of the elemental punches"), MSGBOX_SIGN)
     end
 }
 
