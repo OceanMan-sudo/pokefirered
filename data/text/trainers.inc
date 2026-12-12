@@ -362,8 +362,8 @@ Route15_Text_EdwinRematchIntro::
 	.string "They're amazingly cute!$"
 
 Route15_Text_ChesterRematchIntro::
-	.string "Hmm? My birds are shivering!\n"
-	.string "Wait, aren't you that TRAINER…$"
+	.string "Daddy hired me a new coach! Let's\n"
+	.string "see you win now!$"
 
 Route15_Text_GraceRematchIntro::
 	.string "Oh, you're a little cutie!\n"
@@ -380,16 +380,16 @@ Route15_Text_ErnestRematchIntro::
 	.string "I got these off some loser!$"
 
 Route15_Text_AlexRematchIntro::
-	.string "Fork over all your cash when you\n"
-	.string "lose to me, kid!$"
+	.string "Back from LAVENDER and my legs are\n"
+	.string "ready for more!$"
 
 Route15_Text_CeliaRematchIntro::
-	.string "What's cool and happening?\n"
-	.string "Trading POKéMON, of course.$"
+	.string "I still haven't made it to VERMILION!\n"
+	.string "Let's battle!$"
 
 Route15_Text_YazminRematchIntro::
-	.string "Want to play with my POKéMON\n"
-	.string "again?$"
+	.string "I rested my feet. FUCHSIA can wait!\n"
+	.string "Let's battle again!$"
 
 Route15_Text_MyaRematchIntro::
 	.string "MYA: Hi, we keep meeting,\n"

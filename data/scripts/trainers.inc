@@ -1151,14 +1151,14 @@ Route15_EventScript_AlexRematch::
 	end
 
 Route15_EventScript_Grace::
-	trainerbattle_single TRAINER_BEAUTY_GRACE, Route15_Text_GraceIntro, Route15_Text_GraceDefeat
+	trainerbattle_double TRAINER_BEAUTY_GRACE, Route15_Text_GraceIntro, Route15_Text_GraceDefeat, Route15_Text_GraceNotEnoughMons
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route15_EventScript_GraceRematch
 	msgbox Route15_Text_GracePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route15_EventScript_GraceRematch::
-	trainerbattle_rematch TRAINER_BEAUTY_GRACE, Route15_Text_GraceRematchIntro, Route15_Text_GraceDefeat
+	trainerbattle_rematch_double TRAINER_BEAUTY_GRACE, Route15_Text_GraceRematchIntro, Route15_Text_GraceDefeat, Route15_Text_GraceNotEnoughMons
 	msgbox Route15_Text_GracePostBattle, MSGBOX_AUTOCLOSE
 	end
 

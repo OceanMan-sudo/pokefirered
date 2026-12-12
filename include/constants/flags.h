@@ -254,9 +254,9 @@
 #define FLAG_GOT_ROOST_CAFE_STARTER 0x0EC // was FLAG_0x0EC; ROOST CAFE SCIENTIST gave the Johto starter for showing a TOGEPI
 #define FLAG_TRADED_GYARADOS_CARD   0x0ED // was FLAG_0x0ED; ROOST CAFE ROCKER traded his HITMONCHAN CARD for the GYARADOS CARD
 #define FLAG_TUTOR_TAILWIND         0x0EE // was FLAG_0x0EE; ROOST CAFE YOUNGSTER has taught TAILWIND
-#define FLAG_0x0EF               0x0EF
-#define FLAG_0x0F0               0x0F0
-#define FLAG_0x0F1               0x0F1
+#define FLAG_GOT_ROUTE15_TM48       0x0EF // was FLAG_0x0EF; Route 15 BUG CATCHER gave TM48 for catching every Route 15 POKeMON
+#define FLAG_ROUTE15_GATE_QUEST     0x0F0 // was FLAG_0x0F0; Route 15 gatehouse COOLTRAINER explained his beat-every-trainer challenge
+#define FLAG_GOT_ASSAULT_VEST       0x0F1 // was FLAG_0x0F1; Route 15 gatehouse COOLTRAINER gave the ASSAULT VEST
 #define FLAG_0x0F2               0x0F2
 #define FLAG_0x0F3               0x0F3
 #define FLAG_0x0F4               0x0F4
@@ -399,9 +399,9 @@
 #define FLAG_HIDE_POKEMON_TOWER_5F_NUGGET                       0x17B
 #define FLAG_HIDE_POKEMON_TOWER_6F_RARE_CANDY                   0x17C
 #define FLAG_HIDE_POKEMON_TOWER_6F_X_ACCURACY                   0x17D
-#define FLAG_HIDE_ROUTE12_TM48                                  0x17E
+#define FLAG_HIDE_ROUTE12_TM48                                  0x17E // unused since 12 December 2026 (the Route 12 ball is TM18 now, on 0x180)
 #define FLAG_HIDE_ROUTE12_IRON                                  0x17F
-#define FLAG_HIDE_ROUTE15_TM18                                  0x180
+#define FLAG_HIDE_ROUTE12_TM18                                  0x180 // was FLAG_HIDE_ROUTE15_TM18; TM18 moved to Route 12 (12 December 2026)
 #define FLAG_HIDE_SAFARI_ZONE_CENTER_NUGGET                     0x181
 #define FLAG_HIDE_SAFARI_ZONE_EAST_MAX_POTION                   0x182
 #define FLAG_HIDE_SAFARI_ZONE_EAST_FULL_RESTORE                 0x183
@@ -621,7 +621,7 @@
 #define FLAG_WOKE_UP_ROUTE_12_SNORLAX                    0x253
 #define FLAG_GOT_TM39_FROM_BROCK                         0x254
 #define FLAG_GOT_SUPER_ROD                               0x255
-#define FLAG_GOT_EXP_SHARE_FROM_OAKS_AIDE                0x256
+#define FLAG_GOT_TM30_FROM_OAKS_AIDE                     0x256 // was FLAG_GOT_EXP_SHARE_FROM_OAKS_AIDE; Route 15 gatehouse aide gives TM30 now
 #define FLAG_DID_MARC_TRADE                              0x257
 #define FLAG_BEAT_RIVAL_IN_OAKS_LAB                      0x258
 #define FLAG_GOT_TM06_FROM_KOGA                          0x259

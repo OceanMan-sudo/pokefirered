@@ -18,12 +18,12 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | WISE GLASSES | Celadon City Department Store 5F (shop); Rocket Hideout B2F (item ball) |
 | WIDE LENS | Route 5 Local Card Shop (given or found (script)) |
 | ROCKY HELMET | **nowhere yet** |
-| ASSAULT VEST | **nowhere yet** |
+| ASSAULT VEST | Route 15 West Entrance 2F (given or found (script)) |
 | FAIRY FEATHER | Celadon City Game Corner Prize Room (Game Corner prize) |
 | BRIGHTPOWDER | Saffron City Battle House (given or found (script)) |
 | WHITE HERB | Celadon City Department Store 5F (shop) |
 | MACHO BRACE | Celadon City Vitamin House (given or found (script)); Viridian City Gym (hidden) |
-| EXP. SHARE | Cerulean City Battle House (given or found (script)); Route 15 West Entrance 2F (given or found (script)) |
+| EXP. SHARE | Cerulean City Battle House (given or found (script)) |
 | QUICK CLAW | Safari Zone North (item ball) |
 | SOOTHE BELL | Viridian City School (given or found (script)) |
 | MENTAL HERB | Celadon City Department Store 5F (shop) |
@@ -89,7 +89,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM15 | FAE VOICE | Route 24 (item ball) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
 | TM17 | PROTECT | Power Plant (item ball) |
-| TM18 | RAIN DANCE | Route 15 (item ball) |
+| TM18 | RAIN DANCE | Route 12 (item ball) |
 | TM19 | GIGA DRAIN | Celadon City Gym (given or found (script)) |
 | TM20 | THUNDER WAVE | Celadon City Department Store Roof (given or found (script)) |
 | TM21 | POISON JAB | Rocket Hideout B3F (item ball) |
@@ -101,7 +101,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
-| TM30 | SHADOW BALL | **nowhere yet** |
+| TM30 | SHADOW BALL | Route 15 West Entrance 2F (given or found (script)) |
 | TM31 | BRICK BREAK | Route 11 (item ball) |
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | Celadon City Department Store Roof (given or found (script)) |
@@ -119,7 +119,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM45 | WILL-O-WISP | Pokemon Tower 4F (item ball) |
 | TM46 | THIEF | Mt Moon B2F (item ball) |
 | TM47 | STEEL WING | Safari Zone North (item ball) |
-| TM48 | X SCISSOR | Route 12 (item ball) |
+| TM48 | X SCISSOR | Route 15 (given or found (script)) |
 | TM49 | DARK PULSE | Rocket Hideout B4F (item ball) |
 | TM50 | OVERHEAT | Victory Road 3F (item ball) |
 

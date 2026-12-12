@@ -4565,7 +4565,7 @@
       "id": "LAYOUT_ROUTE15_HOUSEOF_ELEMENTS",
       "name": "Route15_HouseofElements_Layout",
       "width": 11,
-      "height": 9,
+      "height": 10,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Building",

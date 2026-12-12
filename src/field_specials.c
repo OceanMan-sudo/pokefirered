@@ -2805,6 +2805,13 @@ u16 CountUncaughtGrassSpecies(void)
     return CountUncaughtSpeciesInTables(TRUE);
 }
 
+// specialvar IsSpeciesCaught (12 December 2026): TRUE if the POKeDEX has species VAR_0x8004 as caught
+// (the Route 15 gatehouse binoculars and PICNICKER check ARTICUNO).
+bool16 IsSpeciesCaught(void)
+{
+    return GetSetPokedexFlag(SpeciesToNationalPokedexNum(gSpecialVar_0x8004), FLAG_GET_CAUGHT) ? TRUE : FALSE;
+}
+
 // special GlitchObjectEventPalette (9 December 2026, Pokémon Tower 7F doppelganger):
 // gives the object event with local ID VAR_0x8004 a "haunted" copy of its own
 // palette in the free special NPC slot, so a copy of the player can change colour

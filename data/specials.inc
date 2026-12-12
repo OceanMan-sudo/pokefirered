@@ -487,4 +487,5 @@ gSpecials::
 	def_special PlayPokemonDerby
 	def_special GiveShinyGiftMon
 	def_special GlitchObjectEventPalette
+	def_special IsSpeciesCaught
 gSpecialsEnd::

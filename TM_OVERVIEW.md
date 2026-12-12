@@ -21,7 +21,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM15 | FAE VOICE | Route 24 (item ball) | HYPER BEAM | Celadon City Department Store 2F (shop) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
 | TM17 | PROTECT | Power Plant (item ball) | PROTECT | Power Plant (item ball) |
-| TM18 | RAIN DANCE | Route 15 (item ball) | RAIN DANCE | Route 15 (item ball) |
+| TM18 | RAIN DANCE | Route 12 (item ball) | RAIN DANCE | Route 15 (item ball) |
 | TM19 | GIGA DRAIN | Celadon City Gym (given or found (script)) | GIGA DRAIN | Celadon City Gym (given or found (script)) |
 | TM20 | THUNDER WAVE | Celadon City Department Store Roof (given or found (script)) | SAFEGUARD | Celadon City Department Store Roof (given or found (script)) |
 | TM21 | POISON JAB | Rocket Hideout B3F (item ball) | FRUSTRATION | Rocket Hideout B3F (item ball) |
@@ -33,7 +33,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) | RETURN | Route 12 North Entrance 2F (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) | DIG | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
-| TM30 | SHADOW BALL | **nowhere yet** | SHADOW BALL | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM30 | SHADOW BALL | Route 15 West Entrance 2F (given or found (script)) | SHADOW BALL | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM31 | BRICK BREAK | Route 11 (item ball) | BRICK BREAK | Celadon City Department Store 2F (shop); SSAnne 1F Room 2 (item ball) |
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | Celadon City Department Store Roof (given or found (script)) | REFLECT | Celadon City Department Store Roof (given or found (script)) |
@@ -51,6 +51,6 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM45 | WILL-O-WISP | Pokemon Tower 4F (item ball) | ATTRACT | Celadon City Department Store 2F (shop); Route 24 (item ball) |
 | TM46 | THIEF | Mt Moon B2F (item ball) | THIEF | Mt Moon B2F (item ball) |
 | TM47 | STEEL WING | Safari Zone North (item ball) | STEEL WING | Safari Zone North (item ball) |
-| TM48 | X SCISSOR | Route 12 (item ball) | SKILL SWAP | Route 12 (item ball) |
+| TM48 | X SCISSOR | Route 15 (given or found (script)) | SKILL SWAP | Route 12 (item ball) |
 | TM49 | DARK PULSE | Rocket Hideout B4F (item ball) | SNATCH | Rocket Hideout B4F (item ball) |
 | TM50 | OVERHEAT | Victory Road 3F (item ball) | OVERHEAT | Victory Road 3F (item ball) |

@@ -13,10 +13,50 @@ script ElementHouse{
     end
 }
 
+# Outside the HOUSE OF ELEMENTS (owner, 12 December): the tutors inside can be used again and again.
 script BattleGirlElements {
     lock
     faceplayer
-  msgbox(format("The blackbelts in this house are practitioners of the elemental punches. They taught my MANKEY the move THUNDERPUNCH!"))
-release
-end
+    msgbox(format("The BLACK BELTS in this house are masters of the elemental punches. They taught my MANKEY THUNDERPUNCH!\pAnd they don't just teach a move once. You can come back and have them teach it again and again!"))
+    release
+    end
+}
+
+# BUG CATCHER at (20, 6), where the TM18 ball was (owner, 12 December): catch every Route 15 grass
+# POKéMON (CountUncaughtGrassSpecies) and he gives TM48 X SCISSOR (FLAG_GOT_ROUTE15_TM48).
+script Route15_EventScript_BugCatcher {
+    lock
+    faceplayer
+    if (flag(FLAG_GOT_ROUTE15_TM48)) {
+        msgbox(format("X SCISSOR slashes with claws or scythes crossed like an X. It's the coolest BUG-type move there is!"))
+        release
+        end
+    }
+    setvar(VAR_0x8004, MAP_GROUP(ROUTE15))
+    setvar(VAR_0x8005, MAP_NUM(ROUTE15))
+    specialvar(VAR_RESULT, CountUncaughtGrassSpecies)
+    if (var(VAR_RESULT) != 0) {
+        copyvar(VAR_0x8006, VAR_RESULT)
+        buffernumberstring(STR_VAR_1, VAR_0x8006)
+        msgbox(format("Hey! When's the last time you saw a BUG CATCHER? Feels like it's been a while, huh?\pEveryone thinks bugs only live in VIRIDIAN FOREST, but ROUTE 15 has rare ones! SCYTHER, PINSIR, VENOMOTH…\pI bet you can't catch every POKéMON on ROUTE 15! If you do, I'll give you my favorite TM!"))
+        if (var(VAR_0x8006) == 1) {
+            msgbox(format("You've still got one kind left to catch!"))
+        } else {
+            msgbox(format("You've still got {STR_VAR_1} kinds left to catch!"))
+        }
+        release
+        end
+    }
+    msgbox(format("Whoa! You caught every POKéMON on ROUTE 15? Even the rare bugs?\pThat's a real BUG CATCHER for you! Here, you've earned my favorite TM!"))
+    checkitemspace(ITEM_TM48, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Your BAG is full! Come back when you've got room."))
+        release
+        end
+    }
+    giveitem(ITEM_TM48)
+    setflag(FLAG_GOT_ROUTE15_TM48)
+    msgbox(format("X SCISSOR slashes with claws or scythes crossed like an X. It's the coolest BUG-type move there is!"))
+    release
+    end
 }

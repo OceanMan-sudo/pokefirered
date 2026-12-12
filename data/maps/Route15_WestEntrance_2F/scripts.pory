@@ -1,0 +1,203 @@
+mapscripts Route15_WestEntrance_2F_MapScripts {}
+
+raw `
+.equ REQUIRED_CAUGHT_MONS, 50
+
+@ Left binoculars: ARTICUNO flying toward the sea until it is caught (IsSpeciesCaught, owner 12 December 2026),
+@ then a resort being built near the SEAFOAM ISLANDS.
+Route15_WestEntrance_2F_EventScript_LeftBinoculars::
+	lockall
+	setvar VAR_0x8004, SPECIES_ARTICUNO
+	specialvar VAR_RESULT, IsSpeciesCaught
+	goto_if_eq VAR_RESULT, TRUE, Route15_WestEntrance_2F_EventScript_LeftBinocularsResort
+	msgbox Route15_WestEntrance_2F_Text_LargeShiningBird
+	showmonpic SPECIES_ARTICUNO, 10, 3
+	delay 20
+	waitbuttonpress
+	hidemonpic
+	setvar VAR_0x8004, SPECIES_ARTICUNO
+	special SetSeenMon
+	releaseall
+	end
+
+Route15_WestEntrance_2F_EventScript_LeftBinocularsResort::
+	msgbox Route15_WestEntrance_2F_Text_ResortConstruction
+	releaseall
+	end
+
+Route15_WestEntrance_2F_EventScript_RightBinoculars::
+	msgbox Route15_WestEntrance_2F_Text_SmallIslandOnHorizon, MSGBOX_SIGN
+	end
+
+@ PROF. OAK's AIDE: gives TM30 SHADOW BALL for 50 species caught (was the EXP. SHARE until 12 December 2026;
+@ the owner may move this reward later).
+Route15_WestEntrance_2F_EventScript_Aide::
+	lock
+	faceplayer
+	call Route15_WestEntrance_2F_EventScript_GetAideRequestInfo
+	goto_if_set FLAG_GOT_TM30_FROM_OAKS_AIDE, Route15_WestEntrance_2F_EventScript_AlreadyGotTM30
+	msgbox Route15_WestEntrance_2F_Text_GiveItemIfCaughtEnough, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Aide_EventScript_DeclineCheckMons
+	setvar VAR_0x8004, 0
+	specialvar VAR_RESULT, GetPokedexCount
+	buffernumberstring STR_VAR_3, VAR_0x8006
+	call Route15_WestEntrance_2F_EventScript_GetAideRequestInfo
+	goto_if_lt VAR_0x8006, REQUIRED_CAUGHT_MONS, Aide_EventScript_HaventCaughtEnough
+	msgbox Route15_WestEntrance_2F_Text_GreatHereYouGo
+	checkitemspace ITEM_TM30
+	goto_if_eq VAR_RESULT, FALSE, Aide_EventScript_NoRoomForItem
+	giveitem_msg Route15_WestEntrance_2F_Text_ReceivedItemFromAide, ITEM_TM30
+	setflag FLAG_GOT_TM30_FROM_OAKS_AIDE
+	msgbox Route15_WestEntrance_2F_Text_ExplainTM30
+	release
+	end
+
+Route15_WestEntrance_2F_EventScript_AlreadyGotTM30::
+	msgbox Route15_WestEntrance_2F_Text_ExplainTM30
+	release
+	end
+
+Route15_WestEntrance_2F_EventScript_GetAideRequestInfo::
+	buffernumberstring STR_VAR_1, REQUIRED_CAUGHT_MONS
+	bufferitemname STR_VAR_2, ITEM_TM30
+	return
+
+@ COOLTRAINER sitting at (10, 6) (owner, 12 December 2026): gives the ASSAULT VEST once every trainer on Routes 12-15
+@ is beaten (34 battles; double-battle pairs count once). Route 12: the seven along the water plus GIA & JES;
+@ Route 13: all ten; Route 14: all eight; Route 15: all eight. FLAG_ROUTE15_GATE_QUEST: he has explained the
+@ challenge; FLAG_GOT_ASSAULT_VEST: reward given. VAR_0x8004 counts the trainers still to beat.
+Route15_WestEntrance_2F_EventScript_CoolTrainer::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_ASSAULT_VEST, Route15_WestEntrance_2F_EventScript_CoolTrainerDone
+	setvar VAR_0x8004, 34
+	call_if_defeated TRAINER_FISHERMAN_NED, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_FISHERMAN_CHIP, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_FISHERMAN_HANK, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_FISHERMAN_ELLIOT, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_ROCKER_LUCA, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_CAMPER_JUSTIN, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_FISHERMAN_ANDREW, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_YOUNG_COUPLE_GIA_JES, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_PICNICKER_ALMA, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIRD_KEEPER_SEBASTIAN, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_PICNICKER_SUSIE, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BEAUTY_SHEILA, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BEAUTY_LOLA, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_PICNICKER_VALERIE, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_PICNICKER_GWEN, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIRD_KEEPER_ROBERT, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIRD_KEEPER_PERRY, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIKER_JARED, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIKER_GERALD, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIRD_KEEPER_DONALD, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIRD_KEEPER_BECK, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIRD_KEEPER_MITCH, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIRD_KEEPER_CARTER, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIKER_LUKAS, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIRD_KEEPER_BENNY, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_TWINS_KIRI_JAN, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_PICNICKER_YAZMIN, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIRD_KEEPER_CHESTER, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BEAUTY_OLIVIA, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BIKER_ALEX, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_PICNICKER_BECKY, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_BEAUTY_GRACE, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_PICNICKER_CELIA, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	call_if_defeated TRAINER_CRUSH_KIN_RON_MYA, Route15_WestEntrance_2F_EventScript_CoolTrainerCount
+	goto_if_eq VAR_0x8004, 0, Route15_WestEntrance_2F_EventScript_CoolTrainerReward
+	goto_if_set FLAG_ROUTE15_GATE_QUEST, Route15_WestEntrance_2F_EventScript_CoolTrainerActive
+	msgbox Route15_WestEntrance_2F_Text_CoolTrainerIntro
+	setflag FLAG_ROUTE15_GATE_QUEST
+	release
+	end
+
+Route15_WestEntrance_2F_EventScript_CoolTrainerCount::
+	subvar VAR_0x8004, 1
+	return
+
+Route15_WestEntrance_2F_EventScript_CoolTrainerActive::
+	goto_if_eq VAR_0x8004, 1, Route15_WestEntrance_2F_EventScript_CoolTrainerOneLeft
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	msgbox Route15_WestEntrance_2F_Text_CoolTrainerSomeLeft
+	release
+	end
+
+Route15_WestEntrance_2F_EventScript_CoolTrainerOneLeft::
+	msgbox Route15_WestEntrance_2F_Text_CoolTrainerOneLeft
+	release
+	end
+
+Route15_WestEntrance_2F_EventScript_CoolTrainerReward::
+	msgbox Route15_WestEntrance_2F_Text_CoolTrainerBeatEveryone
+	checkitemspace ITEM_ASSAULT_VEST
+	goto_if_eq VAR_RESULT, FALSE, Route15_WestEntrance_2F_EventScript_CoolTrainerNoRoom
+	giveitem ITEM_ASSAULT_VEST
+	setflag FLAG_ROUTE15_GATE_QUEST
+	setflag FLAG_GOT_ASSAULT_VEST
+	msgbox Route15_WestEntrance_2F_Text_CoolTrainerExplainVest
+	release
+	end
+
+Route15_WestEntrance_2F_EventScript_CoolTrainerNoRoom::
+	msgbox Route15_WestEntrance_2F_Text_CoolTrainerNoRoom
+	release
+	end
+
+Route15_WestEntrance_2F_EventScript_CoolTrainerDone::
+	msgbox Route15_WestEntrance_2F_Text_CoolTrainerAfter
+	release
+	end
+`
+
+# PICNICKER at (2, 2) (owner placed her, 12 December 2026): saw ARTICUNO through the binoculars; once it is caught she
+# can't find it any more and is amazed the player caught it.
+script Route15_WestEntrance_2F_EventScript_Picnicker {
+    lock
+    faceplayer
+    setvar(VAR_0x8004, SPECIES_ARTICUNO)
+    specialvar(VAR_RESULT, IsSpeciesCaught)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("I've been watching for that majestic bird for days, but I can't find it anywhere anymore…\pHuh? You caught it?! No way!\pYou have to tell me everything! What was it like up close?"))
+    } else {
+        msgbox(format("I was looking through the binoculars, and I saw the most majestic bird soaring over the sea!\pIts wings sparkled like ice! It flew off toward the SEAFOAM ISLANDS. I bet that's where it lives!"))
+    }
+    release
+    end
+}
+
+text Route15_WestEntrance_2F_Text_ResortConstruction {
+    format("Let's see what the binoculars have to show…\pCranes are at work on an island near the SEAFOAM ISLANDS. It looks like a huge resort is being built!")
+}
+
+text Route15_WestEntrance_2F_Text_ExplainTM30 {
+    format("TM30 contains SHADOW BALL. It's a GHOST-type attack that may also lower the target's SP. DEF.")
+}
+
+text Route15_WestEntrance_2F_Text_CoolTrainerIntro {
+    format("The roads along SOUTHEAST KANTO are some of the most notorious in the region. Most TRAINERS would rather take CYCLING ROAD than make this long journey.\pBut where's the challenge in that? If you want to be the very best like no one ever was, you ought to face every TRAINER you can find!\pWhat do you say? Think you can defeat every TRAINER on ROUTES 12, 13, 14 and 15? I've got something special for you if you can pull it off!")
+}
+
+text Route15_WestEntrance_2F_Text_CoolTrainerSomeLeft {
+    format("Have you faced every TRAINER between here and LAVENDER TOWN? You've still got {STR_VAR_1} TRAINERS left to defeat. Keep at it!")
+}
+
+text Route15_WestEntrance_2F_Text_CoolTrainerOneLeft {
+    format("Have you faced every TRAINER between here and LAVENDER TOWN? You've still got one TRAINER left to defeat. Keep at it!")
+}
+
+text Route15_WestEntrance_2F_Text_CoolTrainerBeatEveryone {
+    format("Well, I'll be! You really defeated every last one of them!\pMost TRAINERS wouldn't have the patience or the resolve to do what you've done. You've more than earned this!")
+}
+
+text Route15_WestEntrance_2F_Text_CoolTrainerNoRoom {
+    format("Hold on, your BAG is full! Make some room and come back.")
+}
+
+text Route15_WestEntrance_2F_Text_CoolTrainerExplainVest {
+    format("The ASSAULT VEST raises a POKéMON's SP. DEF, but prevents it from using status moves.\pA fine reward for a TRAINER who never backs down from a battle!")
+}
+
+text Route15_WestEntrance_2F_Text_CoolTrainerAfter {
+    format("There'll always be another TRAINER out there looking for a challenge. Never pass up the opportunity to test your strength!")
+}

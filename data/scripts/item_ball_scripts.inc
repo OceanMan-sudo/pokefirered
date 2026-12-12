@@ -172,17 +172,13 @@ PokemonTower_6F_EventScript_ItemSpellTag::
 	finditem ITEM_SPELL_TAG
 	end
 
-Route12_EventScript_ItemTM48::
-	finditem ITEM_TM48
+Route12_EventScript_ItemTM18::
+	finditem ITEM_TM18
 	end
 
 @ was an IRON (owner, 9 December); flag FLAG_HIDE_ROUTE12_IRON kept
 Route12_EventScript_ItemDragonFang::
 	finditem ITEM_DRAGON_FANG
-	end
-
-Route15_EventScript_ItemTM18::
-	finditem ITEM_TM18
 	end
 
 SafariZone_Center_EventScript_ItemNugget::

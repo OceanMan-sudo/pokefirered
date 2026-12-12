@@ -36,17 +36,20 @@ Route15_Text_EdwinPostBattle::
     .string "I'm not the right type, I guess.$"
 
 Route15_Text_ChesterIntro::
-    .string "Hmm? My birds are shivering!\n"
-    .string "You're good, aren't you?$"
+    .string "Daddy bought me a pass to the\n"
+    .string "SAFARI ZONE! I can go in whenever\l"
+    .string "I like.\p"
+    .string "You probably have to pay every time,\n"
+    .string "don't you?$"
 
 Route15_Text_ChesterDefeat::
-    .string "Just as I thought!$"
+    .string "Daddy will hear about this!$"
 
 Route15_Text_ChesterPostBattle::
-    .string "This is so obvious, you should know\n"
-    .string "this, but…\p"
-    .string "Moves like EARTHQUAKE and FISSURE\n"
-    .string "have no effect on bird POKéMON.$"
+    .string "You can't even battle in the SAFARI\n"
+    .string "ZONE. You just throw BALLS and\l"
+    .string "hope.\p"
+    .string "So I pay a man to throw them for me.$"
 
 Route15_Text_GraceIntro::
     .string "Oh, you're a little cutie!\n"
@@ -86,35 +89,45 @@ Route15_Text_ErnestPostBattle::
     .string "TEAM ROCKET RULES!$"
 
 Route15_Text_AlexIntro::
-    .string "Fork over all your cash when you\n"
-    .string "lose to me, kid!$"
+    .string "I'm hiking from FUCHSIA all the way\n"
+    .string "to LAVENDER TOWN! Let's warm up my\l"
+    .string "legs with a battle!$"
 
 Route15_Text_AlexDefeat::
-    .string "That can't be true!$"
+    .string "My legs feel like jelly now…$"
 
 Route15_Text_AlexPostBattle::
-    .string "I was just joking about the money.\n"
-    .string "Don't take me all serious.$"
+    .string "Heading north? Pace yourself.\p"
+    .string "It's a long trek to LAVENDER TOWN,\n"
+    .string "and those bridges go on forever!$"
 
 Route15_Text_CeliaIntro::
-    .string "What's cool and happening?\n"
-    .string "Trading POKéMON!$"
+    .string "I just left FUCHSIA CITY! I'm off to\n"
+    .string "VERMILION to start my journey!\p"
+    .string "Let's battle!$"
 
 Route15_Text_CeliaDefeat::
-    .string "I said trade!$"
+    .string "My journey's barely started!$"
 
 Route15_Text_CeliaPostBattle::
-    .string "I trade POKéMON with my friends\n"
-    .string "all the time.$"
+    .string "VERMILION is a long way from here.\n"
+    .string "I'll train my POKéMON the whole way\l"
+    .string "there!$"
 
 Route15_Text_YazminIntro::
-    .string "Want to play with my POKéMON?$"
+    .string "I walked all the way from LAVENDER\n"
+    .string "TOWN, and there's the FUCHSIA CITY\l"
+    .string "gate at last!\p"
+    .string "One more battle to celebrate!$"
 
 Route15_Text_YazminDefeat::
-    .string "I was too impatient!$"
+    .string "So close to the finish line…$"
 
 Route15_Text_YazminPostBattle::
-    .string "I'll go train with weaker people.$"
+    .string "I didn't lose once on the whole walk\n"
+    .string "from LAVENDER…\p"
+    .string "And then I lose right outside\n"
+    .string "FUCHSIA! Of all the places!$"
 
 Route15_Text_RouteSign::
     .string "ROUTE 15\n"
@@ -152,3 +165,7 @@ Route15_Text_RonNotEnoughMons::
     .string "RON: Did you want to battle with\n"
     .string "my sister and me?\p"
     .string "You need two POKéMON, then.$"
+
+Route15_Text_GraceNotEnoughMons::
+    .string "Oh, you only have one POKéMON? My\n"
+    .string "darlings battle as a pair, cutie!$"

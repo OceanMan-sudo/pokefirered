@@ -1,14 +1,14 @@
 # STATUS.md — where things stand
 
-**Last updated:** 11 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 12 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Kanto pass: Routes 12, 13 and 14 and the ROOST CAFE done and tested (owner, 11 December); Route 15 next** (next chat). Lavender Town and the Pokémon Tower are finished and tested. |
-| Next step | **Start Route 15** (trainers, grass, anything the owner wants added). Other open tests are in [TODO.md](TODO.md#waiting-to-be-tested), e.g. the nature changer in Mr. Fuji's house. |
-| Last finished | **Routes 12–14 and the ROOST CAFE** on Route 14 (people, shop and new drinks, TAILWIND tutor, TOGEPI egg quest, JESSIE & JAMES double battles), all tested 11 December ([notes](docs/owner_notes/2026-12-09_route14_cafe.md)) |
+| Current focus | **Kanto pass: Route 15 built from the owner's plan (12 December), waiting to be tested.** Routes 12–14 and the ROOST CAFE are done and tested; Lavender Town and the Pokémon Tower are finished. |
+| Next step | **Owner tests Route 15** (steps and test team in [TODO.md](TODO.md#waiting-to-be-tested), [notes](docs/owner_notes/2026-12-12_route15.md)), then Route 16 / Fuchsia. Other open tests are in [TODO.md](TODO.md#waiting-to-be-tested), e.g. the nature changer in Mr. Fuji's house. |
+| Last finished | **Route 15** (trainers, grass, BUG CATCHER TM48 quest, gatehouse ASSAULT VEST challenge, ARTICUNO binoculars, AIDE TM30, HOUSE OF ELEMENTS fixes), in the game 12 December, not yet tested. Before that Routes 12–14 and the ROOST CAFE, tested 11 December |
 
 ## Learnset progress
 

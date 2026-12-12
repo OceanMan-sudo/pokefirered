@@ -30,7 +30,7 @@
 |---|---|---|---|
 | Five Island Meadow | Grass | 48–50 | 15% |
 | Route 14 | Grass | 24–28 | 20% |
-| Route 15 | Grass | 25–27 | 20% |
+| Route 15 | Grass | 25–30 | 20% |
 | Route 21 North | Grass | 25 | 20% |
 | Viridian Forest | Grass | 8 | 1% |
 

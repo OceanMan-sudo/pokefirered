@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (10 December 2026): `FLAG_0x0EF` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (12 December 2026): `FLAG_0x0F2` and up (check before using them); `VAR_0x4090`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -41,6 +41,11 @@ Free and checked (10 December 2026): `FLAG_0x0EF` and up (check before using the
 | 0x0EC | `FLAG_GOT_ROOST_CAFE_STARTER` (was `FLAG_0x0EC`) | ROOST CAFE SCIENTIST gave the Johto starter for showing a TOGEPI or TOGETIC |
 | 0x0ED | `FLAG_TRADED_GYARADOS_CARD` (was `FLAG_0x0ED`) | ROOST CAFE ROCKER traded his HITMONCHAN CARD for the GYARADOS CARD |
 | 0x0EE | `FLAG_TUTOR_TAILWIND` (was `FLAG_0x0EE`) | ROOST CAFE YOUNGSTER has taught TAILWIND |
+| 0x0EF | `FLAG_GOT_ROUTE15_TM48` (was `FLAG_0x0EF`) | Route 15 BUG CATCHER (20, 6) gave TM48 X SCISSOR for catching every Route 15 grass POKéMON |
+| 0x0F0 | `FLAG_ROUTE15_GATE_QUEST` (was `FLAG_0x0F0`) | Route 15 gatehouse 2F COOLTRAINER has explained his beat-every-trainer challenge |
+| 0x0F1 | `FLAG_GOT_ASSAULT_VEST` (was `FLAG_0x0F1`) | Route 15 gatehouse 2F COOLTRAINER gave the ASSAULT VEST |
+| 0x180 | `FLAG_HIDE_ROUTE12_TM18` (was `FLAG_HIDE_ROUTE15_TM18`) | Route 12 item ball (18, 36), now TM18 RAIN DANCE (moved from Route 15, 12 December). The old Route 12 TM48 flag 0x17E is unused (left so a save that took TM48 still sees this ball) |
+| 0x256 | `FLAG_GOT_TM30_FROM_OAKS_AIDE` (was `FLAG_GOT_EXP_SHARE_FROM_OAKS_AIDE`) | Route 15 gatehouse 2F AIDE gave TM30 SHADOW BALL (was the EXP. SHARE until 12 December) |
 | 0x0CB | `FLAG_ROUTE8_MILTANK_CURED` (was `FLAG_0x0CB`) | Route 8 MOO MOO MEADOWS: the NURSE was given a SITRUS BERRY; the sick MILTANK is cured, the BEAUTY sells MOOMOO MILK |
 | 0x0D4 | `FLAG_BOUGHT_PRIZE_CLEFAIRY` (was `FLAG_0x0D4`) | Celadon Game Corner prize room: CLEFAIRY bought (one of the five prize POKéMON; all five set = sold out, checked by the coming Celadon reward NPC) |
 | 0x0D5 | `FLAG_BOUGHT_PRIZE_DELIBIRD` (was `FLAG_0x0D5`) | Celadon Game Corner prize room: DELIBIRD bought |
