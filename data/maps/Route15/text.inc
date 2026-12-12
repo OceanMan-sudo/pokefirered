@@ -20,7 +20,8 @@ Route15_Text_BeckyIntro::
     .string "battle!$"
 
 Route15_Text_BeckyDefeat::
-    .string "No, wrong!$"
+    .string "Even the BIKERS never beat me that\n"
+    .string "badly!$"
 
 Route15_Text_BeckyPostBattle::
     .string "I'm so glad those BIKERS are gone.\n"

@@ -352,9 +352,9 @@ Route15_Text_KindraRematchIntro::
 	.string "POKéMON I got in trades.$"
 
 Route15_Text_BeckyRematchIntro::
-	.string "You look gentle, so I think I can\n"
-	.string "beat you.\p"
-	.string "I'll give it one more go!$"
+	.string "With the BIKERS gone, I've had lots\n"
+	.string "of peaceful time to train. Let's\l"
+	.string "battle again!$"
 
 Route15_Text_EdwinRematchIntro::
 	.string "When I whistle, bird POKéMON\n"
