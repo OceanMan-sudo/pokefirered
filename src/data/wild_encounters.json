@@ -19529,24 +19529,29 @@
             "encounter_rate": 21,
             "mons": [
               {
-                "min_level": 20,
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_PIDGEY"
+              },
+              {
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_SNUBBULL"
+              },
+              {
+                "min_level": 18,
                 "max_level": 20,
                 "species": "SPECIES_MEOWTH"
               },
               {
                 "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_DODUO"
-              },
-              {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_PONYTA"
-              },
-              {
-                "min_level": 20,
                 "max_level": 20,
-                "species": "SPECIES_SNUBBULL"
+                "species": "SPECIES_MEOWTH"
+              },
+              {
+                "min_level": 18,
+                "max_level": 23,
+                "species": "SPECIES_PIDGEOTTO"
               },
               {
                 "min_level": 24,
@@ -19554,39 +19559,34 @@
                 "species": "SPECIES_PERSIAN"
               },
               {
-                "min_level": 20,
+                "min_level": 18,
                 "max_level": 20,
-                "species": "SPECIES_DODUO"
+                "species": "SPECIES_MEOWTH"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 24,
+                "max_level": 24,
                 "species": "SPECIES_GRANBULL"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 24,
+                "max_level": 24,
                 "species": "SPECIES_GRANBULL"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_PONYTA"
-              },
-              {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_PINSIR"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_PONYTA"
               },
               {
                 "min_level": 22,
                 "max_level": 25,
-                "species": "SPECIES_PINSIR"
+                "species": "SPECIES_EEVEE"
+              },
+              {
+                "min_level": 24,
+                "max_level": 24,
+                "species": "SPECIES_GRANBULL"
+              },
+              {
+                "min_level": 22,
+                "max_level": 25,
+                "species": "SPECIES_EEVEE"
               }
             ]
           }

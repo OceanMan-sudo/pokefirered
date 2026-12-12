@@ -637,7 +637,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Route 13 | **Grass/floor:** Ledian 24–29, Stantler 24–28, Girafarig 22–27, Tauros 26, Miltank 26, Shuckle 25–26, Chansey 30<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 14 | Grass in the east meadow, (17–20, 32–37) and (17–20, 49–54), placed by the owner 10 December. A joke bird route. **Grass:** Pidgey 18–22 20%, Spearow 18–22 20%, Pidgeotto 24–28 20%, Fearow 24–28 20%, Doduo 20–26 10%, Dodrio 24–28 10% (GIRAFARIG, FURRET, LEDIAN, DITTO and the NIDO pair left 10 December; the owner will put GIRAFARIG in the Safari Zone) |
 | Route 15 | **Grass/floor:** Gloom 24, Weepinbell 24, Gligar 22–26, Pidgeotto 25–27, Ditto 25, Mr. Mime 28–30 |
-| Route 16 | **Grass/floor:** Meowth 20, Doduo 18–20, Ponyta 18–23, Snubbull 20, Persian 24, Granbull 22, Pinsir 22–25 |
+| Route 16 | **Grass/floor:** Pidgey 18–20, Meowth 18–20, Pidgeotto 18–23, Snubbull 18–20, Persian 24, Granbull 24, Eevee 22–25 (12 December) |
 | Route 17 | **Grass/floor:** Ponyta 20, Doduo 24–26, Koffing 22–25, Raticate 25–27, Fearow 28–29, Rapidash 30 |
 | Route 18 | **Grass/floor:** Koffing 20–22, Doduo 24–26, Raticate 25–29, Fearow 25, Ariados 26–28, Dodrio 27–29, Weezing 29 |
 | Route 21 North | **Grass/floor:** Tangela 22–28, Pidgeotto 25, Poliwhirl 22–28, Kangaskhan 29, Dunsparce 25–28<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Krabby 5–15, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |

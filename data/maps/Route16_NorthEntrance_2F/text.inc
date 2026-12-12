@@ -21,13 +21,13 @@ Route16_NorthEntrance_2F_Text_GiveAmuletCoinIfCaught40::
     .string "Hi! Remember me?\n"
     .string "I'm one of PROF. OAK's AIDES.\p"
     .string "If your POKéDEX has complete data\n"
-    .string "on 40 species, I'm supposed to\l"
+    .string "on 20 species, I'm supposed to\l"
     .string "give you a reward.\p"
     .string "PROF. OAK entrusted me with an\n"
     .string "AMULET COIN for you.\p"
     .string "So, {PLAYER}, let me ask you.\p"
     .string "Have you gathered data on at least\n"
-    .string "40 kinds of POKéMON?$"
+    .string "20 kinds of POKéMON?$"
 
 Route16_NorthEntrance_2F_Text_GreatHereYouGo::
     .string "Great! You have caught or owned\n"

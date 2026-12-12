@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Kanto pass: Route 15 done and tested (12 December).** Routes 12–15 and the ROOST CAFE are done and tested; Lavender Town and the Pokémon Tower are finished. |
+| Current focus | **Kanto pass: Routes 16–18, route by route (12 December).** Route 16 done (not yet tested); Route 17 next. Routes 12–15 and the ROOST CAFE are done and tested. |
 | Next step | **Routes 16, 17 and 18.** First the basic pass (trainers, items, wild tables); after that the Cycling Road extras agreed 12 December: a time trial, a BUTCH & CASSIDY theft chase and a bike gear upgrade as the reward (plan in [TODO.md](TODO.md#cycling-road-extras-agreed-12-december)). Open tests are in [TODO.md](TODO.md#waiting-to-be-tested). |
-| Last finished | **Route 15** ([notes](docs/owner_notes/2026-12-12_route15.md)), tested by the owner 12 December, plus the nature changer's "a ADAMANT" fix (not yet seen in the game) |
+| Last finished | **Route 16** ([notes](docs/owner_notes/2026-12-12_route16.md)): trainers, grass and the AMULET COIN aide; not yet tested |
 
 ## Learnset progress
 

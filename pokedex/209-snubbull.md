@@ -28,7 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Cerulean City | Grass | 17 | 10% |
-| Route 16 | Grass | 20 | 10% |
+| Route 16 | Grass | 18–20 | 20% |
 | Route 24 | Grass | 12–14 | 20% |
 | Route 25 | Grass | 12–14 | 20% |
 

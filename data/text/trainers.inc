@@ -417,12 +417,12 @@ Route16_Text_HideoRematchIntro::
 	.string "Don't call me and then run away!$"
 
 Route16_Text_CamronRematchIntro::
-	.string "I'm feeling hungry and mean!\n"
-	.string "I really need a punching bag!$"
+	.string "Back again? CUE BALLS never\n"
+	.string "slow down!$"
 
 Route16_Text_RubenRematchIntro::
-	.string "Hey, there!\n"
-	.string "We'll have ourselves a good time!$"
+	.string "Back for more? Let's make it\n"
+	.string "another real good time!$"
 
 Route16_Text_JedRematchIntro::
 	.string "JED: Are you here to see our\n"

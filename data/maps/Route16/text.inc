@@ -19,52 +19,51 @@ Route16_Text_KojiPostBattle::
     .string "Forget it, who needs your BIKE!$"
 
 Route16_Text_LukeIntro::
-    .string "Come out and play, little mouse!$"
+    .string "Traaaaiiiners! Come out and\n"
+    .string "plaaayyy!!!$"
 
 Route16_Text_LukeDefeat::
-    .string "You little rat!$"
+    .string "You're good!$"
 
 Route16_Text_LukePostBattle::
-    .string "I hate losing!\n"
-    .string "Get out of my face!$"
+    .string "You TRAINERS are good. Real good!$"
 
 Route16_Text_HideoIntro::
-    .string "Hey, you just bumped me!$"
+    .string "We're the worst TRAINER archetype\n"
+    .string "in KANTO!$"
 
 Route16_Text_HideoDefeat::
-    .string "Kaboom!$"
+    .string "See what I mean?$"
 
 Route16_Text_HideoPostBattle::
-    .string "We'll always be hanging around here\n"
-    .string "even if you don't like it.\p"
-    .string "You can detour to VERMILION from\n"
-    .string "FUCHSIA going along the coast.$"
+    .string "KANTO got sick of us BIKERS\n"
+    .string "clogging up the ROUTES with our\l"
+    .string "super sweet GRIMERS and KOFFINGS.\p"
+    .string "They ran most of us out of town.\p"
+    .string "But I'm still here being my\n"
+    .string "regular unpleasant self!$"
 
 Route16_Text_CamronIntro::
-    .string "I'm feeling hungry and mean!\n"
-    .string "I need a punching bag!$"
+    .string "CUE BALLS go flying at the speed\n"
+    .string "of sound to show you how it all\l"
+    .string "began!$"
 
 Route16_Text_CamronDefeat::
-    .string "Bad, bad, bad!$"
+    .string "Crashed at the speed of sound!$"
 
 Route16_Text_CamronPostBattle::
-    .string "If I'm going to have POKéMON, they\n"
-    .string "may as well be ferocious.\p"
-    .string "I'd use them to leave my enemies\n"
-    .string "in tatters.$"
+    .string "Ah! When you see it, then you'll\n"
+    .string "understand!$"
 
 Route16_Text_RubenIntro::
-    .string "Hey, there!\n"
-    .string "Let's have ourselves a good time!$"
+    .string "Let's have ourselves a real good\n"
+    .string "time!$"
 
 Route16_Text_RubenDefeat::
-    .string "Don't make me mad!$"
+    .string "I'm about to explode!$"
 
 Route16_Text_RubenPostBattle::
-    .string "I get my kicks by harassing people\n"
-    .string "with my stinking POKéMON.\p"
-    .string "They're great for startling people.\n"
-    .string "And, they bite, too.$"
+    .string "I'm cycling by like Lady Godiva!$"
 
 Route16_Text_MonSprawledOutInSlumber::
     .string "A POKéMON is sprawled out in\n"
