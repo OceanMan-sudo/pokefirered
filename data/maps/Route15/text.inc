@@ -12,16 +12,20 @@ Route15_Text_KindraPostBattle::
     .string "the nickname changed.$"
 
 Route15_Text_BeckyIntro::
-    .string "You look gentle, so I think I can\n"
-    .string "beat you.\p"
-    .string "I'll give it a go!$"
+    .string "Did you know a gang of BIKERS used\n"
+    .string "to cause trouble all over\l"
+    .string "SOUTHEAST KANTO?\p"
+    .string "They'd race up and down these roads\n"
+    .string "and pick fights with everyone! Let's\l"
+    .string "battle!$"
 
 Route15_Text_BeckyDefeat::
     .string "No, wrong!$"
 
 Route15_Text_BeckyPostBattle::
-    .string "I'm afraid of BIKERS. They look so\n"
-    .string "ugly and mean!$"
+    .string "I'm so glad those BIKERS are gone.\n"
+    .string "Now I can walk these roads without\l"
+    .string "being scared!$"
 
 Route15_Text_EdwinIntro::
     .string "When I whistle, I can summon bird\n"
