@@ -10,11 +10,11 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
-- **Route 13 BIKER JARED (11 December):** after battle: "That's right! My favorite POKéMON is TANGELA!"
-- **Route 14 last bits (10 December):** the ROOST sign at (7, 26) is now a real sign (route-sign tile plus a sign event, like other signs) instead of a sign sprite; PICNICKER at (11, 25) talks about the cafe's MILKSHAKES; the cafe PIDGEY's line says "This PIDGEY".
+- **Route 13 BIKER JARED (11 December, tested):** after battle: "That's right! My favorite POKéMON is TANGELA!"
+- **Route 14 last bits (10 December, tested):** the ROOST sign at (7, 26) is now a real sign (route-sign tile plus a sign event, like other signs) instead of a sign sprite; PICNICKER at (11, 25) talks about the cafe's MILKSHAKES; the cafe PIDGEY's line says "This PIDGEY".
 - **ROOST CAFE follow-ups (10 December, tested):** a select beep between the ROCKETS' lines; the SCIENTIST says "it hatched into a TOGEPI"; the defeated JESSIE & JAMES stand where they started instead of at the screen edge (`OpponentHandleTrainerSlide`); debug menu PROGRESS > CLEARED SILPH CO.
-- **JAMES's colours in the ROOST CAFE (10 December):** he showed in JESSIE's palette (both used the one special palette slot); JESSIE now uses the pink slot.
-- **Debug menu PC (10 December):** a PC option that opens the usual PC menu (boxes, your item PC, PROF. OAK's rating, Hall of Fame) anywhere.
+- **JAMES's colours in the ROOST CAFE (10 December, tested):** he showed in JESSIE's palette (both used the one special palette slot); JESSIE now uses the pink slot.
+- **Debug menu PC (10 December, tested):** a PC option that opens the usual PC menu (boxes, your item PC, PROF. OAK's rating, Hall of Fame) anywhere.
 - **ROOST CAFE people (10 December, tested 10 December):** everyone's dialogue; PIDGEOT's shop with the new ACAI BOWL (Full Heal, ¥800), SMOOTHIE (Max Ether, ¥800) and COLD BREW (Max Elixir, ¥1800); ¥200 MILKSHAKE heal; GYARADOS → HITMONCHAN card trade; TAILWIND tutor (new tutor move, 41 species from Gen 9 and Pokémon Champions); TOGEPI EGG and Johto starter reward; JESSIE, JAMES and MEOWTH scenes and their double battles ([notes](docs/owner_notes/2026-12-09_route14_cafe.md)).
 - **DEXNAV opening flash** fixed, **Route 14 sign** reads on walk-in, **LUKAS's BLASTOISE** moveset (10 December).
 - **Route 14 trainers and grass (10 December, tested):** new bird-cult teams and lines, RIPLEY, JANICE and LUKAS, three trainers removed, SHARP BEAK ball, cafe sign, bird-only grass ([notes](docs/owner_notes/2026-12-10_route14.md)).
