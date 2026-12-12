@@ -3375,3 +3375,43 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Clair = {
     .images = sPicTable_Clair,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// Emerald's cycling triathletes, recoloured into the shared blue palette (12 December 2026)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CyclistM = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_BLUE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_BIKE_TIRE,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_CyclistM,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+// Emerald's cycling triathletes, recoloured into the shared pink palette (12 December 2026)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CyclistF = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_PINK,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_BIKE_TIRE,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_CyclistF,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

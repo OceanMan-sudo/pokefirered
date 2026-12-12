@@ -2007,6 +2007,32 @@ static const struct SpriteFrameImage sPicTable_Koffing[] = {
     overworld_frame(gObjectEventPic_Koffing, 4, 4, 8),
 };
 
+static const struct SpriteFrameImage sPicTable_CyclistM[] = {
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 2),
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 3),
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 4),
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 5),
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 6),
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 7),
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 8),
+    overworld_frame(gObjectEventPic_CyclistM, 4, 4, 9),
+};
+
+static const struct SpriteFrameImage sPicTable_CyclistF[] = {
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 2),
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 3),
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 4),
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 5),
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 6),
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 7),
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 8),
+    overworld_frame(gObjectEventPic_CyclistF, 4, 4, 9),
+};
+
 static const struct SpriteFrameImage sPicTable_Clair[] = {
     overworld_frame(gObjectEventPic_Clair, 2, 4, 0),
     overworld_frame(gObjectEventPic_Clair, 2, 4, 1),
