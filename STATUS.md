@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Kanto pass: Route 15 done and tested (12 December).** Routes 12–15 and the ROOST CAFE are done and tested; Lavender Town and the Pokémon Tower are finished. |
-| Next step | **Route 16 / Fuchsia** (wait for the owner's plan). Open tests are in [TODO.md](TODO.md#waiting-to-be-tested), e.g. the nature changer in Mr. Fuji's house (its confirmation line was reworded 12 December). |
+| Next step | **Routes 16, 17 and 18** (owner, 12 December: starting in a new chat; wait for the owner's plan). Open tests are in [TODO.md](TODO.md#waiting-to-be-tested). |
 | Last finished | **Route 15** ([notes](docs/owner_notes/2026-12-12_route15.md)), tested by the owner 12 December, plus the nature changer's "a ADAMANT" fix (not yet seen in the game) |
 
 ## Learnset progress
