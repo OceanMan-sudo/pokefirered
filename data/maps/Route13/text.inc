@@ -92,7 +92,8 @@ Route13_Text_JaredDefeat::
     .string "Take one guess!$"
 
 Route13_Text_JaredPostBattle::
-    .string "That's right! It's SPINARAK!$"
+    .string "That's right! My favorite\n"
+    .string "POKéMON is TANGELA!$"
 
 Route13_Text_RobertIntro::
     .string "To me, my birdmen!$"

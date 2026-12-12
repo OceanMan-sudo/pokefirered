@@ -10,6 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
+- **Route 13 BIKER JARED (11 December):** after battle: "That's right! My favorite POKéMON is TANGELA!"
 - **Route 14 last bits (10 December):** the ROOST sign at (7, 26) is now a real sign (route-sign tile plus a sign event, like other signs) instead of a sign sprite; PICNICKER at (11, 25) talks about the cafe's MILKSHAKES; the cafe PIDGEY's line says "This PIDGEY".
 - **ROOST CAFE follow-ups (10 December, tested):** a select beep between the ROCKETS' lines; the SCIENTIST says "it hatched into a TOGEPI"; the defeated JESSIE & JAMES stand where they started instead of at the screen edge (`OpponentHandleTrainerSlide`); debug menu PROGRESS > CLEARED SILPH CO.
 - **JAMES's colours in the ROOST CAFE (10 December):** he showed in JESSIE's palette (both used the one special palette slot); JESSIE now uses the pink slot.
