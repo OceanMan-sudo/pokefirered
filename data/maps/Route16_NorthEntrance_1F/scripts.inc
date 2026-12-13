@@ -196,8 +196,8 @@ Route16_NorthEntrance_1F_EventScript_RocketsSceneWestRow14::
 	goto Route16_NorthEntrance_1F_EventScript_RocketsScene
 	end
 
-@ VAR_0x8008 = the player's row, VAR_0x8009 = 0 if the player came in from the east (x 9: the ROCKETS
-@ run out of the west door) or 1 from the west (x 3: they run out of the east door)
+@ VAR_0x8008 = the player's row, VAR_0x8009 = 0 if the player came in from the east (x 9) or 1 from the west (x 3);
+@ either way the ROCKETS run out of the west door
 Route16_NorthEntrance_1F_EventScript_RocketsScene::
 	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_PlayerFaceLeft
 	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_PlayerFaceRight
@@ -213,7 +213,7 @@ Route16_NorthEntrance_1F_EventScript_RocketsScene::
 	msgbox Route16_NorthEntrance_1F_Text_ButchItsButch
 	closemessage
 	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_RocketsFleeWest
-	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_RocketsFleeEast
+	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_RocketsFleeWestPastPlayer
 	setvar VAR_BIKE_PARTS_QUEST, 1
 	playse SE_PIN
 	applymovement LOCALID_BIKE_CLERK, Common_Movement_ExclamationMark
@@ -253,13 +253,16 @@ Route16_NorthEntrance_1F_EventScript_RocketsFleeWest::
 	removeobject LOCALID_GATE_CASSIDY
 	return
 
-Route16_NorthEntrance_1F_EventScript_RocketsFleeEast::
-	applymovement LOCALID_GATE_CASSIDY, Route16_NorthEntrance_1F_Movement_CassidyFleeEast
-	applymovement LOCALID_GATE_BUTCH, Route16_NorthEntrance_1F_Movement_ButchFleeEast
-	waitmovement LOCALID_GATE_CASSIDY
-	removeobject LOCALID_GATE_CASSIDY
+@ The player came in from the west and stands at (3, row): the ROCKETS still leave by the west door
+@ (owner, 12 December), along row 10 and down column 1, or along row 12 if the player is on row 10
+Route16_NorthEntrance_1F_EventScript_RocketsFleeWestPastPlayer::
+	goto_if_eq VAR_0x8008, 10, Route16_NorthEntrance_1F_EventScript_RocketsFleeWest
+	applymovement LOCALID_GATE_BUTCH, Route16_NorthEntrance_1F_Movement_ButchFleeWestTop
+	applymovement LOCALID_GATE_CASSIDY, Route16_NorthEntrance_1F_Movement_CassidyFleeWestTop
 	waitmovement LOCALID_GATE_BUTCH
 	removeobject LOCALID_GATE_BUTCH
+	waitmovement LOCALID_GATE_CASSIDY
+	removeobject LOCALID_GATE_CASSIDY
 	return
 
 Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow10::
@@ -366,7 +369,28 @@ Route16_NorthEntrance_1F_EventScript_BikeClerkAfter::
 	end
 
 @ The CLERK is behind the upper counter (6, 8); BUTCH (6, 10) and CASSIDY (7, 10) face him across it.
-@ They run down to row 12 and out of the west door (1, 12) or the east door (11, 12), away from the player.
+@ They always leave by the west door (1, 12): along row 12, or along row 10 and down column 1 if the player came in from the west.
+Route16_NorthEntrance_1F_Movement_ButchFleeWestTop::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+Route16_NorthEntrance_1F_Movement_CassidyFleeWestTop::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_down
+	walk_fast_down
+	step_end
+
 Route16_NorthEntrance_1F_Movement_ButchFleeWest::
 	walk_fast_down
 	walk_fast_down
@@ -386,25 +410,6 @@ Route16_NorthEntrance_1F_Movement_CassidyFleeWest::
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
-	step_end
-
-Route16_NorthEntrance_1F_Movement_CassidyFleeEast::
-	walk_fast_down
-	walk_fast_down
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	step_end
-
-Route16_NorthEntrance_1F_Movement_ButchFleeEast::
-	walk_fast_down
-	walk_fast_down
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
 	step_end
 
 @ From (9, row) or (3, row) to (6, 10), facing the CLERK across the counter
