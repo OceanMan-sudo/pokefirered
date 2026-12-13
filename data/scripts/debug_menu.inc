@@ -635,9 +635,13 @@ EventScript_DebugCyclingRoadTrainers::
 	settrainerflag TRAINER_BIKER_WILLIAM
 	goto EventScript_DebugProgressDone
 
-@ Bike parts quest finished: the BICYCLE has its gears (B switches). BUTCH & CASSIDY are gone.
+@ Bike parts quest finished: gives the BICYCLE if it is not in the Bag, and the BICYCLE has its gears
+@ (B switches). BUTCH & CASSIDY are gone. The time trial is then offered by the Route 16 gatehouse CLERK.
 EventScript_DebugBikeGears::
 	setvar VAR_BIKE_PARTS_QUEST, 3
+	checkitem ITEM_BICYCLE
+	goto_if_eq VAR_RESULT, TRUE, EventScript_DebugProgressDone
+	additem ITEM_BICYCLE
 	goto EventScript_DebugProgressDone
 
 @ Cycling Road time trial: no run, no best time, no prizes given.
@@ -1174,7 +1178,7 @@ DebugMenu_Text_AllJackpots::
     .string "ALL JACKPOTS$"
 
 DebugMenu_Text_BikeGears::
-    .string "BIKE GEARS$"
+    .string "BIKE QUEST DONE$"
 
 DebugMenu_Text_TrialReset::
     .string "TRIAL RESET$"

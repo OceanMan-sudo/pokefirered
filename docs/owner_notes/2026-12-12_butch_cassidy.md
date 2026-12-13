@@ -32,7 +32,7 @@ The BIKE PARTS are a story flag (the quest variable), not a bag item.
 
 ## Debug
 
-PROGRESS > BIKE GEARS sets the quest to 3 (gears ready).
+PROGRESS > BIKE QUEST DONE (was BIKE GEARS) sets the quest to 3 (gears ready) and gives the BICYCLE if it is not in the Bag (12 December).
 
 ## Cycling Road music (12 December)
 
