@@ -225,7 +225,7 @@
     {
       "type": "hidden_item",
       "x": 11,
-      "y": 116,
+      "y": 115,
       "elevation": 3,
       "item": "ITEM_RARE_CANDY",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE17_RARE_CANDY",

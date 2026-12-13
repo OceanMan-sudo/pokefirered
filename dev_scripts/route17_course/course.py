@@ -1,4 +1,4 @@
-# Route 17 obstacle course (12 December 2026), applied 12 December; the owner may tidy it in Porymap,
+# Route 17 obstacle course (12 December 2026), applied 12 December, then reworked by the owner in Porymap; the owner may tidy it in Porymap,
 # so do not rerun this over a tidied map.
 # Usage: python3 dev_scripts/route17_course/course.py OUT.bin   (run from the repo root)
 # Reads the current Route17 map.bin, rebuilds rows 30-122 (slalom fences, pond chicane,
@@ -27,7 +27,8 @@ C=copy.deepcopy(cells)
 COLL=1<<10
 def base(x,y): return [830,831,838,839][(y%2)*2+x%2]
 def put(x,y,mt,coll=False):
-    elev=(C[y][x]>>12)&0xF
+    # ground 3, cycling-road water 1, fences and signs 0 with collision (as in FireRed's Route 17)
+    elev=0 if coll else 1 if 856<=mt<=868 else 3
     C[y][x]=mt|(COLL if coll else 0)|(elev<<12)
 def grass(x0,x1,y0,y1):
     for y in range(y0,y1+1):
