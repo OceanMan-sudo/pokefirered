@@ -41,7 +41,7 @@ Route18_EastEntrance_2F_EventScript_NotRequestedMon::
 	end
 
 Route18_EastEntrance_2F_EventScript_AlreadyTraded::
-	msgbox Trade_Text_IsntMyOldMonGreat
+	msgbox Route18_EastEntrance_2F_Text_TakingCareOfGranbull
 	release
 	end
 

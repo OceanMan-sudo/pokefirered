@@ -24,3 +24,9 @@ Route18_EastEntrance_2F_Text_Youngster::
     .string "just under 24 seconds!\p"
     .string "I hear there's an amazing prize if\n"
     .string "you beat 19 seconds!$"
+
+Route18_EastEntrance_2F_Text_TakingCareOfGranbull::
+    .string "I'm taking good care of the\n"
+    .string "GRANBULL you gave me!\p"
+    .string "I hope DRILLER is doing well\n"
+    .string "with you, too!$"
