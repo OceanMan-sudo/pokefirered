@@ -65,7 +65,8 @@ Route16_NorthEntrance_1F_EventScript_NeedBikeTrigger::
 	releaseall
 	end
 
-@ The guard moved behind the lower counter (6, 16) on 12 December, so the player is walked down to (6, 14)
+@ The guard stands behind the lower counter at (4, 16) (moved from (6, 16), owner, 12 December); the no-bike triggers are at x 4, rows 10-14,
+@ and the player is walked down to (4, 14) to face him
 Route16_NorthEntrance_1F_EventScript_PlayerWalkToGuardRow10::
 	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_WalkDownToGuardRow10
 	waitmovement 0
@@ -198,7 +199,7 @@ Route16_NorthEntrance_1F_EventScript_RocketsSceneWestRow14::
 
 @ VAR_0x8008 = the player's row (10-14), VAR_0x8009 = 0 if the player came in from the east (x 9) or 1 from the west (x 3).
 @ The player first walks to the centre of the carpet (6, 12) and faces up (owner, 12 December), then the scene plays.
-@ With the player on row 12, the ROCKETS always run along row 10 and down column 1 to the west door (1, 12).
+@ With the player on row 12, the ROCKETS run along row 10, down column 2 and left out of the west door (1, 12).
 Route16_NorthEntrance_1F_EventScript_RocketsScene::
 	call Route16_NorthEntrance_1F_EventScript_PlayerToCarpetCentre
 	textcolor NPC_TEXT_COLOR_MALE
@@ -306,15 +307,15 @@ Route16_NorthEntrance_1F_EventScript_BikeClerkAfter::
 	end
 
 @ The CLERK is behind the upper counter (6, 8); BUTCH (6, 10) and CASSIDY (7, 10) face him across it.
-@ They leave by the west door (1, 12) along row 10 and down column 1, passing above the player on the carpet.
+@ They leave by the west door (1, 12): along row 10, down column 2 and one step left, so they face left as they go out (owner, 12 December).
 Route16_NorthEntrance_1F_Movement_ButchFleeWest::
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
+	walk_fast_down
+	walk_fast_down
 	walk_fast_left
-	walk_fast_down
-	walk_fast_down
 	step_end
 
 Route16_NorthEntrance_1F_Movement_CassidyFleeWest::
@@ -323,9 +324,9 @@ Route16_NorthEntrance_1F_Movement_CassidyFleeWest::
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
+	walk_fast_down
+	walk_fast_down
 	walk_fast_left
-	walk_fast_down
-	walk_fast_down
 	step_end
 
 Route16_NorthEntrance_1F_Movement_Down2::

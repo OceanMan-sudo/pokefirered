@@ -24,7 +24,7 @@ Route16_NorthEntrance_1F_Text_ButchNoCanDo::
     .string "belong to TEAM ROCKET now.$"
 
 Route16_NorthEntrance_1F_Text_CassidyBossThrilled::
-    .string "CASSIDY: The boss will be thrilled\n"
+    .string "CASSIDY: The BOSS will be thrilled\n"
     .string "with a few free gears. Let's move,\l"
     .string "BOTCH!$"
 
