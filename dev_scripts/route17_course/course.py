@@ -1,4 +1,5 @@
-# Route 17 obstacle course DRAFT (12 December 2026), not applied yet.
+# Route 17 obstacle course (12 December 2026), applied 12 December; the owner may tidy it in Porymap,
+# so do not rerun this over a tidied map.
 # Usage: python3 dev_scripts/route17_course/course.py OUT.bin   (run from the repo root)
 # Reads the current Route17 map.bin, rebuilds rows 30-122 (slalom fences, pond chicane,
 # tall-grass shortcut vs fence weave, dead-end pocket) and checks that a downhill path exists.
@@ -74,10 +75,8 @@ fence(13,18,98,rightend=True)
 # E pocket
 pond(6,8,105,117); pond(15,17,105,117); pond(6,17,117,120)
 # signs (metatile 807: celadon sign, collision)
-signs={'(11,53)':(11,53),'(11,68)':(2,62),'(11,83)':(13,81),'(11,97)':(20,103),'(11,125)':(11,125)}
-for k,(x,y) in signs.items():
-    if (x,y)!=(11,53) and (x,y)!=(11,125): put(x,y,807,True)
-put(11,53,807,True)
+signs={'ItemsNotice':(12,53),'TrainerTips1':(2,62),'TrainerTips2':(13,81),'RouteSign':(20,103)}
+for k,(x,y) in signs.items(): put(x,y,807,True)
 hidden={'RARE_CANDY (18,83)':(11,116),'FULL_RESTORE (10,53)':(2,34),'PP_UP (4,68)':(3,90),'MAX_REVIVE (4,125)':(4,125),'MAX_ELIXIR (14,157)':(14,157)}
 def passable(x,y):
     v=C[y][x]; m=v&0x3FF

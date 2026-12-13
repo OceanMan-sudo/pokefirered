@@ -87,6 +87,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 
 ## Claude-assisted changes (`claude-edits`)
 
+- **Route 17 obstacle course (12 December, not yet tested, [draft](docs/owner_notes/2026-12-12_route17_course_draft.png)):** rows 30–122 of Cycling Road rebuilt: fence slalom, pond chicane, tall-grass vs fence-weave fork, dead-end pocket with the hidden RARE CANDY; signs and three hidden items moved.
 - **RICH BOY sprite (12 December, not yet tested):** Emerald's RICH BOY overworld (`OBJ_EVENT_GFX_RICH_BOY`, shared white palette) replaces the YOUNGSTER sprite for DAN (Route 25), JUSTIN (Route 12) and CHESTER (Route 15).
 - **CYCLIST sprites (12 December, not yet tested):** new overworld sprites `OBJ_EVENT_GFX_CYCLIST_M` (gold helmet, shared blue palette) and `_F` (shared pink palette) from Pokémon Emerald, for use in Porymap; trainer class TRIATHLETE renamed CYCLIST, with the RS cycling triathlete battle pictures.
 - **Route 16 (12 December, not yet tested, owner's plan, [notes](docs/owner_notes/2026-12-12_route16.md)):** new teams and lines for LUKE (Muk 33), RUBEN (Shellder, Cloyster 32), HIDEO (five Grimer/Koffing/Weezing 31) and CAMRON (Sneasel, Magneton 32); LAO and KOJI removed; rematches RUBEN 2 and CAMRON 2 updated; new FireRed grass (Pidgey, Meowth, Pidgeotto, Snubbull, Persian, Granbull, Eevee; no Doduo, Ponyta or Pinsir); gatehouse AIDE gives the AMULET COIN for 20 species (was 40).
