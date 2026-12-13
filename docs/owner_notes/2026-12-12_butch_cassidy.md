@@ -4,8 +4,8 @@ In the game 12 December (light checks: maps through `mapjson`, graphics through 
 
 ## Story
 
-1. **Route 16 gatehouse 1F, bottom half.** On the first walk across column x 9 (rows 10–14; coord triggers, `VAR_BIKE_PARTS_QUEST` 0), the player turns to watch: the CLERK (new, `WORKER_M` at (6, 16) behind the lower counter) demands the BIKE PARTS back from BUTCH (8, 15) and CASSIDY (8, 16); BUTCH: "These parts belong to TEAM ROCKET now"; CASSIDY: the boss will be thrilled, "Let's move, BOTCH!"; BUTCH: "It's BUTCH!". They run up beside the counter and out of the west door (1, 12). The CLERK gets a "!", calls "Hey, you! Can you help?", the player walks to (8, 16) facing him, and he asks the player to track them down (on foot, they can't have gone far). Quest 1.
-2. **Route 18 (11, 5) and (12, 5)**, facing down, only while the quest is 1. Riding over row 3 between x 8 and 16 (or talking to them) starts it: a "!" over both, they turn up, and the player rides to whichever is nearer, (11, 4) or (12, 4), facing down. BUTCH: "If it isn't the kid from the gatehouse", CASSIDY: "You followed us all this way for a bag of BIKE PARTS?", then the double battle (intro: "Now get lost! Stay out of TEAM ROCKET's business, twerp!"). With one POKéMON CASSIDY refuses. After winning: CASSIDY hands over the parts (key-item fanfare, "got the BIKE PARTS!", quest 2), BUTCH: "TEAM ROCKET never forgets a face!", CASSIDY: "Come on, BOTCH!", BUTCH: "For the last time, it's BUTCH!", and they run off east along the sand.
+1. **Route 16 gatehouse 1F, bottom half** (layout changed by the owner, 12 December). The CLERK (new, `WORKER_M`) now stands behind the upper counter at (6, 8), where the guard was; BUTCH (6, 10) and CASSIDY (7, 10) face him across it; the guard moved behind the lower counter at (6, 16), facing up (the no-bike turn-back now walks the player down to (6, 14) to face him). The scene starts on the first walk across x 9 (coming in from the east) or x 3 (from the west), rows 10–14 (`VAR_BIKE_PARTS_QUEST` 0). The player turns toward them; the CLERK demands the BIKE PARTS back; BUTCH: "These parts belong to TEAM ROCKET now"; CASSIDY: the boss will be thrilled, "Let's move, BOTCH!"; BUTCH: "It's BUTCH!". They run down to row 12 and out of the door away from the player (west door from the east side, east door from the west side). The CLERK gets a "!", calls "Hey, you! Can you help?", the player walks to (6, 10) facing him, and he asks the player to track them down. Quest 1.
+2. **Route 18 (11, 5) and (12, 5)**, facing down, only while the quest is 1. Riding over row 3 between x 8 and 16 (or talking to them) starts it: a "!" over both, they turn up, and the player rides to whichever is nearer, (11, 4) or (12, 4), facing down. BUTCH: "If it isn't that kid who keeps showing up" (the owner plans to add BUTCH & CASSIDY earlier in the game), CASSIDY: "You followed us all this way for a bag of BIKE PARTS?", then the double battle (intro: "Get lost! Stay out of TEAM ROCKET's business, twerp!"). With one POKéMON CASSIDY refuses. After winning: CASSIDY hands over the parts (key-item fanfare, "got the BIKE PARTS!", quest 2), BUTCH: "TEAM ROCKET never forgets a face!", CASSIDY: "Come on, BOTCH!", BUTCH: "For the last time, it's BUTCH!", and they run down to the sand and off east.
 3. **Back to the CLERK:** he fits the gear kit (fanfare, "{PLAYER}'s BICYCLE got new gears!", quest 3) and explains: B while riding switches between the normal and the fast gear; on CYCLING ROAD's slope B is still the brake. Afterwards he hints at "something special for CYCLING ROAD" (the time trial).
 
 The BIKE PARTS are a story flag (the quest variable), not a bag item.
@@ -28,8 +28,16 @@ The BIKE PARTS are a story flag (the quest variable), not a bag item.
 ## Graphics and palettes
 
 - Overworld BUTCH (177) and CASSIDY (178) from the owner's 2× sheets, made by `python3 dev_scripts/butch_cassidy/make_gfx.py`. BUTCH has his own palette in the special slot; CASSIDY has her own palette patched into the shared **green** slot (`PALSLOT_NPC_3`), so **nothing green may share a map with her**. The Route 16 gatehouse 1F (POLICEMAN blue, OLD MAN pink, CLERK white) and Route 18 (ROCKERS blue) have none.
-- Battle picture: the owner's two 64×64 pictures combined by the same script: BUTCH in front on the left, CASSIDY behind on the right (owner's choice), 24 colours merged to 15 (white highlights merged into the light grey). Like JESSIE & JAMES, the wide picture stays in place when the defeated trainer slides in.
+- Battle picture: the owner's two 64×64 pictures combined by the same script: BUTCH in front on the left, CASSIDY behind on the right (owner's choice), 24 colours merged to 15 (white highlights merged into the light grey). When the defeated pair slides back in it stops 8 px right of the intro spot, centred over the platform (other trainers stop 32 px right; JESSIE & JAMES stay at the intro spot).
 
 ## Debug
 
 PROGRESS > BIKE GEARS sets the quest to 3 (gears ready).
+
+## Cycling Road music (12 December)
+
+The cycling theme plays on Routes 16, 17 and 18 while `FLAG_SYS_ON_CYCLING_ROAD` is set (`GetLocationMusic`, `src/overworld.c`), so it starts on stepping out of the Route 16 gatehouse heading west (or the Route 18 gatehouse heading east) and stops on going back inside. Riding the bike anywhere else keeps the area's music.
+
+## Speed
+
+Emerald's MACH BIKE top speed is `PlayerWalkFaster` (pokeemerald `sMachBikeSpeedCallbacks`), the same move the fast gear and Cycling Road's downhill already use, so no change was needed. The normal gear (`PlayerRideWaterCurrent`) is FireRed's usual bike speed, between Emerald's MACH BIKE second and top speeds.

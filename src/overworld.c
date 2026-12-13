@@ -985,6 +985,12 @@ void Overworld_SetWarpDestinationFromWarp(struct WarpData * warp)
 
 static u16 GetLocationMusic(struct WarpData * warp)
 {
+    // Cycling Road plays the cycling theme while the player rides it (Routes 16 to 18 with
+    // FLAG_SYS_ON_CYCLING_ROAD set; owner, 12 December 2026). Biking elsewhere keeps the area's music.
+    if (FlagGet(FLAG_SYS_ON_CYCLING_ROAD)
+     && warp->mapGroup == MAP_GROUP(ROUTE17)
+     && (warp->mapNum == MAP_NUM(ROUTE16) || warp->mapNum == MAP_NUM(ROUTE17) || warp->mapNum == MAP_NUM(ROUTE18)))
+        return MUS_CYCLING;
     return Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
 }
 
@@ -1031,7 +1037,7 @@ void Overworld_PlaySpecialMapMusic(void)
 
     music = GetCurrLocationDefaultMusic();
 
-    // A save made on the bike may still remember the cycling theme
+    // A save made on the bike may still remember the cycling theme (Cycling Road gets it from GetLocationMusic)
     if (gSaveBlock1Ptr->savedMusic == MUS_CYCLING)
         Overworld_ClearSavedMusic();
 

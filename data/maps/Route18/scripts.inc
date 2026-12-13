@@ -133,14 +133,12 @@ Route18_Movement_StepDownFaceDown::
 	face_down
 	step_end
 
-@ CASSIDY (12, 5) leads, BUTCH (11, 5) follows: right to x 16, down to the sand (row 7), then east off screen
+@ CASSIDY (12, 5) leads, BUTCH (11, 5) follows: down to the sand (row 7), then east off screen (owner, 12 December)
 Route18_Movement_CassidyFlee::
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
 	walk_fast_down
 	walk_fast_down
+	walk_fast_right
+	walk_fast_right
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
@@ -152,13 +150,11 @@ Route18_Movement_CassidyFlee::
 	step_end
 
 Route18_Movement_ButchFlee::
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
 	walk_fast_down
 	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right

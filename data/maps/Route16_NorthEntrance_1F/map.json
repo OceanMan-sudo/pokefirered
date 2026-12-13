@@ -19,9 +19,9 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POLICEMAN",
       "x": 6,
-      "y": 8,
+      "y": 16,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -47,9 +47,9 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
       "x": 6,
-      "y": 16,
+      "y": 8,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -60,10 +60,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BUTCH",
-      "x": 8,
-      "y": 15,
+      "x": 6,
+      "y": 10,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -74,10 +74,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CASSIDY",
-      "x": 8,
-      "y": 16,
+      "x": 7,
+      "y": 10,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -230,7 +230,7 @@
       "elevation": 3,
       "var": "VAR_BIKE_PARTS_QUEST",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneRow10"
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneEastRow10"
     },
     {
       "type": "trigger",
@@ -239,7 +239,7 @@
       "elevation": 3,
       "var": "VAR_BIKE_PARTS_QUEST",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneRow11"
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneEastRow11"
     },
     {
       "type": "trigger",
@@ -248,7 +248,7 @@
       "elevation": 3,
       "var": "VAR_BIKE_PARTS_QUEST",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneRow12"
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneEastRow12"
     },
     {
       "type": "trigger",
@@ -257,7 +257,7 @@
       "elevation": 3,
       "var": "VAR_BIKE_PARTS_QUEST",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneRow13"
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneEastRow13"
     },
     {
       "type": "trigger",
@@ -266,7 +266,52 @@
       "elevation": 3,
       "var": "VAR_BIKE_PARTS_QUEST",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneRow14"
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneEastRow14"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 10,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "0",
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneWestRow10"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 11,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "0",
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneWestRow11"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "0",
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneWestRow12"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 13,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "0",
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneWestRow13"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 14,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "0",
+      "script": "Route16_NorthEntrance_1F_EventScript_RocketsSceneWestRow14"
     }
   ],
   "bg_events": []

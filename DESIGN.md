@@ -239,7 +239,7 @@ Which Pokémon can use each TM and HM follows what they can learn in Generations
 Hold **B** to run, from the start of the game. No Running Shoes are needed, and running is allowed on every map and floor tile, indoors included. With **Auto run** switched on, you run by default and hold **B** to walk.
 
 ### Cycling
-There is no cycling theme. The area's music keeps playing on the bike, including on Cycling Road.
+The cycling theme plays only on Cycling Road (Routes 16–18 while riding it, from 12 December); elsewhere the area's music keeps playing on the bike.
 
 On Cycling Road's slope, riding sideways is as fast as riding down (12 December). After the BUTCH & CASSIDY bike parts quest the BICYCLE has two gears: B switches between the normal gear and a fast gear (the slope's downhill speed), except on the slope, where B is still the brake ([notes](docs/owner_notes/2026-12-12_butch_cassidy.md)).
 

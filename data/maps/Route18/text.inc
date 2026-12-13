@@ -39,16 +39,16 @@ Route18_Text_CyclingRoadSign::
     .string "No pedestrians permitted!$"
 
 Route18_Text_ButchTwerp::
-    .string "BUTCH: Well, well. If it isn't the\n"
-    .string "kid from the gatehouse.$"
+    .string "BUTCH: Well, well. If it isn't that\n"
+    .string "kid who keeps showing up.$"
 
 Route18_Text_CassidyBusiness::
     .string "CASSIDY: You followed us all this\n"
     .string "way for a bag of BIKE PARTS?$"
 
 Route18_Text_CassidyIntro::
-    .string "CASSIDY: Now get lost! Stay out of\n"
-    .string "TEAM ROCKET's business, twerp!$"
+    .string "CASSIDY: Get lost! Stay out of TEAM\n"
+    .string "ROCKET's business, twerp!$"
 
 Route18_Text_Defeat::
     .string "CASSIDY: Beaten by a kid?! How\n"
