@@ -4620,6 +4620,18 @@
       "secondary_tileset": "gTileset_Farmhouse",
       "border_filepath": "data/layouts/Route8_Farmhouse/border.bin",
       "blockdata_filepath": "data/layouts/Route8_Farmhouse/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE18_EAST_ENTRANCE_1F",
+      "name": "Route18_EastEntrance_1F_Layout",
+      "width": 13,
+      "height": 12,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding2",
+      "border_filepath": "data/layouts/Route18_EastEntrance_1F/border.bin",
+      "blockdata_filepath": "data/layouts/Route18_EastEntrance_1F/map.bin"
     }
   ]
 }
