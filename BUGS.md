@@ -83,7 +83,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 ## Medium
 
 ### BUG-22: The player stops behaving like the player after the Route 18 BUTCH & CASSIDY battle
-**Status (2026-12-13):** Fixed, not yet tested. Seen by the owner on 12 December.
+**Status (2026-12-12):** Fixed, not yet tested. Seen by the owner on 12 December.
 
 - **Where:** `Route18_EventScript_BikeThievesTalk` in `data/maps/Route18/scripts.inc`; the game's `EventScript_TryDoDoubleTrainerBattle` (`data/scripts/trainer_battle.inc`) and `SetUpTrainerMovement` (`src/battle_setup.c`).
 - **Effects:** after the battle the player faced the wrong way while moving, did not pedal, was not slowed on the slope, and odd copies of the player's head appeared where the ROCKETS stood. Leaving the area put everything right.

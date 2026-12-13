@@ -197,7 +197,7 @@ Route16_NorthEntrance_1F_EventScript_RocketsSceneWestRow14::
 	end
 
 @ VAR_0x8008 = the player's row (10-14), VAR_0x8009 = 0 if the player came in from the east (x 9) or 1 from the west (x 3).
-@ The player first walks to the centre of the carpet (6, 12) and faces up (owner, 13 December), then the scene plays.
+@ The player first walks to the centre of the carpet (6, 12) and faces up (owner, 12 December), then the scene plays.
 @ With the player on row 12, the ROCKETS always run along row 10 and down column 1 to the west door (1, 12).
 Route16_NorthEntrance_1F_EventScript_RocketsScene::
 	call Route16_NorthEntrance_1F_EventScript_PlayerToCarpetCentre

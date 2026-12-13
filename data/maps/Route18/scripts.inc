@@ -96,7 +96,7 @@ Route18_EventScript_BikeThievesTalk::
 	cleartrainerflag TRAINER_ROCKET_DUO_BIKE_PARTS
 	@ CASSIDY's local ID is passed (trainerbattle_double always passes 0): the game's trainer-battle script
 	@ turns and re-sets the movement of the "selected" object, which after the row 3 trigger was the player,
-	@ so the player lost its player movement after the battle (odd facing, no pedalling, no slope; 13 December)
+	@ so the player lost its player movement after the battle (odd facing, no pedalling, no slope; 12 December)
 	trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT_DOUBLE, TRAINER_ROCKET_DUO_BIKE_PARTS, LOCALID_ROUTE18_CASSIDY, Route18_Text_CassidyIntro, Route18_Text_Defeat, Route18_Text_NotEnough, Route18_EventScript_BikeThievesBeaten
 	textcolor NPC_TEXT_COLOR_DEFAULT
 	releaseall
