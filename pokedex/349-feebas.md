@@ -25,7 +25,10 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Fuchsia City | Super Rod | 20 | 1% |
+| Fuchsia City | Surfing | 20 | 1% |
 
 ## Level-up moves
 

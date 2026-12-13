@@ -2751,9 +2751,17 @@ void GiveAwayPartyMon(void)
 // VAR_0x8005 = map number. Each species is counted once. Used by "catch every POKeMON in an area"
 // rewards: CountUncaughtWildSpecies checks grass, water, Rock Smash and fishing (the Route 5 card
 // shop scientist); CountUncaughtGrassSpecies checks only the grass (the Route 11 survey nurse).
-static u16 CountUncaughtSpeciesInTables(bool8 grassOnly)
+static bool8 IsSafariZoneWildArea(u8 mapGroup, u8 mapNum)
 {
-    u16 checked[LAND_WILD_COUNT + WATER_WILD_COUNT + ROCK_WILD_COUNT + FISH_WILD_COUNT];
+    return mapGroup == MAP_GROUP(SAFARI_ZONE_CENTER)
+        && (mapNum == MAP_NUM(SAFARI_ZONE_CENTER) || mapNum == MAP_NUM(SAFARI_ZONE_EAST)
+         || mapNum == MAP_NUM(SAFARI_ZONE_NORTH) || mapNum == MAP_NUM(SAFARI_ZONE_WEST));
+}
+
+// safari: count over all four Safari Zone areas together (VAR_0x8004/5 ignored)
+static u16 CountUncaughtSpeciesInTables(bool8 grassOnly, bool8 safari)
+{
+    u16 checked[4 * (LAND_WILD_COUNT + WATER_WILD_COUNT + ROCK_WILD_COUNT + FISH_WILD_COUNT)];
     const struct WildPokemonInfo *infos[4];
     u8 counts[4];
     u16 numChecked = 0, uncaught = 0;
@@ -2765,7 +2773,12 @@ static u16 CountUncaughtSpeciesInTables(bool8 grassOnly)
     counts[3] = FISH_WILD_COUNT;
     for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
     {
-        if (gWildMonHeaders[i].mapGroup != gSpecialVar_0x8004 || gWildMonHeaders[i].mapNum != gSpecialVar_0x8005)
+        if (safari)
+        {
+            if (!IsSafariZoneWildArea(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum))
+                continue;
+        }
+        else if (gWildMonHeaders[i].mapGroup != gSpecialVar_0x8004 || gWildMonHeaders[i].mapNum != gSpecialVar_0x8005)
             continue;
         infos[0] = gWildMonHeaders[i].landMonsInfo;
         infos[1] = gWildMonHeaders[i].waterMonsInfo;
@@ -2798,12 +2811,19 @@ static u16 CountUncaughtSpeciesInTables(bool8 grassOnly)
 
 u16 CountUncaughtWildSpecies(void)
 {
-    return CountUncaughtSpeciesInTables(FALSE);
+    return CountUncaughtSpeciesInTables(FALSE, FALSE);
 }
 
 u16 CountUncaughtGrassSpecies(void)
 {
-    return CountUncaughtSpeciesInTables(TRUE);
+    return CountUncaughtSpeciesInTables(TRUE, FALSE);
+}
+
+// Safari Zone challenge (Safari office nephew, 13 December 2026): species in all four Safari areas
+// (grass, surfing and fishing) not yet caught, each counted once.
+u16 CountUncaughtSafariSpecies(void)
+{
+    return CountUncaughtSpeciesInTables(FALSE, TRUE);
 }
 
 // specialvar IsSpeciesCaught (12 December 2026): TRUE if the POKeDEX has species VAR_0x8004 as caught

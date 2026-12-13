@@ -27,7 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Fuchsia City | Super Rod | 20–30 | 40% |
 | Safari Zone Center | Super Rod | 20–30 | 40% |
 | Safari Zone East | Super Rod | 20–30 | 40% |
 | Safari Zone North | Super Rod | 20–30 | 40% |

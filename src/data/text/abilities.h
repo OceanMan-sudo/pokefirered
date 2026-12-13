@@ -95,6 +95,7 @@ static const u8 sMoxieDescription[] = _("KOs raise ATTACK.");
 static const u8 sSheerForceDescription[] = _("Trades effects for power.");
 static const u8 sMultiscaleDescription[] = _("Halves damage at full HP.");
 static const u8 sRegeneratorDescription[] = _("Heals when switched out.");
+static const u8 sArmorTailDescription[] = _("Blocks foes' priority moves.");
 
 
 
@@ -197,6 +198,7 @@ const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
     [ABILITY_SHEER_FORCE] = sSheerForceDescription,
     [ABILITY_MULTISCALE] = sMultiscaleDescription,
     [ABILITY_REGENERATOR] = sRegeneratorDescription,
+    [ABILITY_ARMOR_TAIL] = sArmorTailDescription,
 
 
 };
@@ -300,5 +302,6 @@ const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =
     [ABILITY_SHEER_FORCE] = _("SHEER FORCE"),
     [ABILITY_MULTISCALE] = _("MULTISCALE"),
     [ABILITY_REGENERATOR] = _("REGENERATOR"),
+    [ABILITY_ARMOR_TAIL] = _("ARMOR TAIL"),
 
 };

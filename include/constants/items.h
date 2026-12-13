@@ -281,7 +281,7 @@
 #define ITEM_SUPER_ROD 264
 #define ITEM_SS_TICKET 265
 #define ITEM_RATTATA_CARD 266 // was ITEM_CONTEST_PASS (unused Hoenn key item): Route 5 card shop quest
-#define ITEM_10B 267
+#define ITEM_SHINY_CHARM 267 // was ITEM_10B (unused): Safari Zone challenge prize, Fuchsia (13 December 2026)
 #define ITEM_STARMIE_CARD 268 // was ITEM_WAILMER_PAIL (unused Hoenn key item): Route 5 card shop quest
 #define ITEM_TAUROS_CARD 269 // was ITEM_DEVON_GOODS (unused Hoenn key item): Route 5 card shop quest
 #define ITEM_GYARADOS_CARD 270 // was ITEM_SOOT_SACK (unused Hoenn key item): Route 5 card shop quest

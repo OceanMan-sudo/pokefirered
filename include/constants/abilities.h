@@ -98,7 +98,8 @@
 #define ABILITY_SHEER_FORCE 94
 #define ABILITY_MULTISCALE 95
 #define ABILITY_REGENERATOR 96
+#define ABILITY_ARMOR_TAIL 97 // 13 December 2026: foes can't use priority moves on it or its partner
 
-#define ABILITIES_COUNT 97
+#define ABILITIES_COUNT 98
 
 #endif  // GUARD_CONSTANTS_ABILITIES_H

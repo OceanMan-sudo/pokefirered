@@ -1,13 +1,13 @@
 # STATUS.md — where things stand
 
-**Last updated:** 12 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 13 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
 | Current focus | **Fuchsia City** (12 December): owner's map edits checked, SCIENTIST's OMANYTE line added. The old SLOWPOKE pen is kept empty for a new quest (GENTLEMAN placeholder at (37, 17)). |
-| Next step | Owner to test the Fuchsia batch (SCIENTIST both fossils, NEST BALL, new lines). **Fuchsia round 2 planned 13 December** (relearner to Safari office, GIRAFARIG zoo quest, Safari challenge + SHINY CHARM, shiny 1/4096, fishing house FEEBAS, JANINE sprite, ARMOR TAIL): [plan and open questions](docs/owner_notes/2026-12-13_fuchsia_plan.md). Nothing built yet; waiting on the owner's answers. |
+| Next step | **Owner to test Fuchsia round 2** (13 December: relearner in the Safari office, zoo GIRAFARIG, Safari challenge + SHINY CHARM, shiny 1/4096, eggs hatch at Lv 1, fishing guru + FEEBAS, JANINE/GIRAFARIG/nephew sprites, ARMOR TAIL; steps in [TODO.md](TODO.md#waiting-to-be-tested), [plan](docs/owner_notes/2026-12-13_fuchsia_plan.md)). Also still the first Fuchsia batch (SCIENTIST both fossils, NEST BALL). Later in Fuchsia: gym, move deleter, Bill's family house, TVs, SAFARI ZONE (add GIRAFARIG), JANINE's battle. |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress

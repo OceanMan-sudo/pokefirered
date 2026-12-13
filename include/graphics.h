@@ -3093,6 +3093,8 @@ extern const u32 gItemIcon_DexNav[];
 extern const u32 gItemIconPalette_DexNav[];
 extern const u32 gItemIcon_RattataCard[];
 extern const u32 gItemIconPalette_RattataCard[];
+extern const u32 gItemIcon_ShinyCharm[];
+extern const u32 gItemIconPalette_ShinyCharm[];
 extern const u32 gItemIcon_StarmieCard[];
 extern const u32 gItemIconPalette_StarmieCard[];
 extern const u32 gItemIcon_TaurosCard[];

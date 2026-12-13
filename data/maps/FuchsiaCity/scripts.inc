@@ -15,321 +15,590 @@ FuchsiaCity_OnTransition::
 # 8 "data/maps/FuchsiaCity/scripts.pory"
 	call_if_unset FLAG_GOT_DOME_FOSSIL, FuchsiaCity_EventScript_SetKabutoGfx
 # 9 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	call_if_unset FLAG_ZOO_GIRAFARIG_DONATED, FuchsiaCity_EventScript_HideZooGirafarig
 # 10 "data/maps/FuchsiaCity/scripts.pory"
-
+	end
 # 11 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_SetOmanyteGfx::
+
 # 12 "data/maps/FuchsiaCity/scripts.pory"
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_OMANYTE
+FuchsiaCity_EventScript_HideZooGirafarig::
 # 13 "data/maps/FuchsiaCity/scripts.pory"
-	return
+	setflag FLAG_HIDE_ZOO_GIRAFARIG
 # 14 "data/maps/FuchsiaCity/scripts.pory"
-
-# 15 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_SetKabutoGfx::
-# 16 "data/maps/FuchsiaCity/scripts.pory"
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_KABUTO
-# 17 "data/maps/FuchsiaCity/scripts.pory"
 	return
+# 15 "data/maps/FuchsiaCity/scripts.pory"
+
+# 16 "data/maps/FuchsiaCity/scripts.pory"
+FuchsiaCity_EventScript_SetOmanyteGfx::
+# 17 "data/maps/FuchsiaCity/scripts.pory"
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_OMANYTE
 # 18 "data/maps/FuchsiaCity/scripts.pory"
-
+	return
 # 19 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_LittleBoy::
+
 # 20 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_DidYouTrySafariGame, MSGBOX_NPC
+FuchsiaCity_EventScript_SetKabutoGfx::
 # 21 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_KABUTO
 # 22 "data/maps/FuchsiaCity/scripts.pory"
-
+	return
 # 23 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_OldMan::
+
 # 24 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_SafariZoneZooInFront, MSGBOX_NPC
+FuchsiaCity_EventScript_LittleBoy::
 # 25 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	msgbox FuchsiaCity_Text_DidYouTrySafariGame, MSGBOX_NPC
 # 26 "data/maps/FuchsiaCity/scripts.pory"
-
+	end
 # 27 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_Erik::
+
 # 28 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_WheresSara, MSGBOX_NPC
+FuchsiaCity_EventScript_OldMan::
 # 29 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	msgbox FuchsiaCity_Text_SafariZoneZooInFront, MSGBOX_NPC
 # 30 "data/maps/FuchsiaCity/scripts.pory"
-
+	end
 # 31 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_Youngster::
+
 # 32 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_ItemBallInThere, MSGBOX_NPC
+FuchsiaCity_EventScript_Erik::
 # 33 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	msgbox FuchsiaCity_Text_WheresSara, MSGBOX_NPC
 # 34 "data/maps/FuchsiaCity/scripts.pory"
-
+	end
 # 35 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_Lass::
+
 # 36 "data/maps/FuchsiaCity/scripts.pory"
-	lock
+FuchsiaCity_EventScript_Youngster::
 # 37 "data/maps/FuchsiaCity/scripts.pory"
-	faceplayer
+	msgbox FuchsiaCity_Text_ItemBallInThere, MSGBOX_NPC
 # 38 "data/maps/FuchsiaCity/scripts.pory"
-	famechecker FAMECHECKER_KOGA, 3
+	end
 # 39 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_MyFatherIsGymLeader
+
 # 40 "data/maps/FuchsiaCity/scripts.pory"
-	release
+FuchsiaCity_EventScript_Lass::
 # 41 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	lock
 # 42 "data/maps/FuchsiaCity/scripts.pory"
-
+	faceplayer
 # 43 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_CitySign::
+	famechecker FAMECHECKER_KOGA, 3
 # 44 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_CitySign, MSGBOX_SIGN
+	msgbox FuchsiaCity_Text_MyFatherIsGymLeader
 # 45 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	release
 # 46 "data/maps/FuchsiaCity/scripts.pory"
-
+	end
 # 47 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_SafariZoneSign::
+
 # 48 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_SafariZoneSign, MSGBOX_SIGN
+FuchsiaCity_EventScript_CitySign::
 # 49 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	msgbox FuchsiaCity_Text_CitySign, MSGBOX_SIGN
 # 50 "data/maps/FuchsiaCity/scripts.pory"
-
+	end
 # 51 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_SafariGameSign::
+
 # 52 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_SafariGameSign, MSGBOX_SIGN
+FuchsiaCity_EventScript_SafariZoneSign::
 # 53 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	msgbox FuchsiaCity_Text_SafariZoneSign, MSGBOX_SIGN
 # 54 "data/maps/FuchsiaCity/scripts.pory"
-
-# 55 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_WardensHomeSign::
-# 56 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_WardensHomeSign, MSGBOX_SIGN
-# 57 "data/maps/FuchsiaCity/scripts.pory"
 	end
-# 58 "data/maps/FuchsiaCity/scripts.pory"
+# 55 "data/maps/FuchsiaCity/scripts.pory"
 
+# 56 "data/maps/FuchsiaCity/scripts.pory"
+FuchsiaCity_EventScript_SafariGameSign::
+# 57 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_Text_SafariGameSign, MSGBOX_SIGN
+# 58 "data/maps/FuchsiaCity/scripts.pory"
+	end
 # 59 "data/maps/FuchsiaCity/scripts.pory"
-@ Unused
+
 # 60 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_SafariZoneOfficeSign::
+FuchsiaCity_EventScript_WardensHomeSign::
 # 61 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_SafariZoneOfficeSign, MSGBOX_SIGN
+	msgbox FuchsiaCity_Text_WardensHomeSign, MSGBOX_SIGN
 # 62 "data/maps/FuchsiaCity/scripts.pory"
 	end
 # 63 "data/maps/FuchsiaCity/scripts.pory"
 
 # 64 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_GymSign::
+@ Unused
 # 65 "data/maps/FuchsiaCity/scripts.pory"
-	lockall
+FuchsiaCity_EventScript_SafariZoneOfficeSign::
 # 66 "data/maps/FuchsiaCity/scripts.pory"
-	famechecker FAMECHECKER_KOGA, 0
+	msgbox FuchsiaCity_Text_SafariZoneOfficeSign, MSGBOX_SIGN
 # 67 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_GymSign
+	end
 # 68 "data/maps/FuchsiaCity/scripts.pory"
-	releaseall
+
 # 69 "data/maps/FuchsiaCity/scripts.pory"
-	end
+FuchsiaCity_EventScript_GymSign::
 # 70 "data/maps/FuchsiaCity/scripts.pory"
-
+	lockall
 # 71 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_ChanseySign::
+	famechecker FAMECHECKER_KOGA, 0
 # 72 "data/maps/FuchsiaCity/scripts.pory"
-	lockall
+	msgbox FuchsiaCity_Text_GymSign
 # 73 "data/maps/FuchsiaCity/scripts.pory"
-	setvar VAR_0x8004, SPECIES_CHANSEY
+	releaseall
 # 74 "data/maps/FuchsiaCity/scripts.pory"
-	special SetSeenMon
+	end
 # 75 "data/maps/FuchsiaCity/scripts.pory"
-	showmonpic SPECIES_CHANSEY, 10, 3
+
 # 76 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_ChanseySign
+FuchsiaCity_EventScript_ChanseySign::
 # 77 "data/maps/FuchsiaCity/scripts.pory"
-	hidemonpic
+	lockall
 # 78 "data/maps/FuchsiaCity/scripts.pory"
-	releaseall
+	setvar VAR_0x8004, SPECIES_CHANSEY
 # 79 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	special SetSeenMon
 # 80 "data/maps/FuchsiaCity/scripts.pory"
-
+	showmonpic SPECIES_CHANSEY, 10, 3
 # 81 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_VoltorbSign::
+	msgbox FuchsiaCity_Text_ChanseySign
 # 82 "data/maps/FuchsiaCity/scripts.pory"
-	lockall
+	hidemonpic
 # 83 "data/maps/FuchsiaCity/scripts.pory"
-	setvar VAR_0x8004, SPECIES_VOLTORB
+	releaseall
 # 84 "data/maps/FuchsiaCity/scripts.pory"
-	special SetSeenMon
+	end
 # 85 "data/maps/FuchsiaCity/scripts.pory"
-	showmonpic SPECIES_VOLTORB, 10, 3
+
 # 86 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_VoltorbSign
+FuchsiaCity_EventScript_VoltorbSign::
 # 87 "data/maps/FuchsiaCity/scripts.pory"
-	hidemonpic
+	lockall
 # 88 "data/maps/FuchsiaCity/scripts.pory"
-	releaseall
+	setvar VAR_0x8004, SPECIES_VOLTORB
 # 89 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	special SetSeenMon
 # 90 "data/maps/FuchsiaCity/scripts.pory"
-
+	showmonpic SPECIES_VOLTORB, 10, 3
 # 91 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_KangaskhanSign::
+	msgbox FuchsiaCity_Text_VoltorbSign
 # 92 "data/maps/FuchsiaCity/scripts.pory"
-	lockall
+	hidemonpic
 # 93 "data/maps/FuchsiaCity/scripts.pory"
-	setvar VAR_0x8004, SPECIES_KANGASKHAN
+	releaseall
 # 94 "data/maps/FuchsiaCity/scripts.pory"
-	special SetSeenMon
+	end
 # 95 "data/maps/FuchsiaCity/scripts.pory"
-	showmonpic SPECIES_KANGASKHAN, 10, 3
+
 # 96 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_KangaskhanSign
+FuchsiaCity_EventScript_KangaskhanSign::
 # 97 "data/maps/FuchsiaCity/scripts.pory"
-	hidemonpic
+	lockall
 # 98 "data/maps/FuchsiaCity/scripts.pory"
-	releaseall
+	setvar VAR_0x8004, SPECIES_KANGASKHAN
 # 99 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	special SetSeenMon
 # 100 "data/maps/FuchsiaCity/scripts.pory"
-
+	showmonpic SPECIES_KANGASKHAN, 10, 3
 # 101 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_SlowpokeSign::
+	msgbox FuchsiaCity_Text_KangaskhanSign
 # 102 "data/maps/FuchsiaCity/scripts.pory"
-	lockall
+	hidemonpic
 # 103 "data/maps/FuchsiaCity/scripts.pory"
-	setvar VAR_0x8004, SPECIES_SLOWPOKE
+	releaseall
 # 104 "data/maps/FuchsiaCity/scripts.pory"
-	special SetSeenMon
+	end
 # 105 "data/maps/FuchsiaCity/scripts.pory"
-	showmonpic SPECIES_SLOWPOKE, 10, 3
+
 # 106 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_SlowpokeSign
+FuchsiaCity_EventScript_SlowpokeSign::
 # 107 "data/maps/FuchsiaCity/scripts.pory"
-	hidemonpic
+	lockall
 # 108 "data/maps/FuchsiaCity/scripts.pory"
-	releaseall
+	setvar VAR_0x8004, SPECIES_SLOWPOKE
 # 109 "data/maps/FuchsiaCity/scripts.pory"
-	end
+	special SetSeenMon
 # 110 "data/maps/FuchsiaCity/scripts.pory"
-
+	showmonpic SPECIES_SLOWPOKE, 10, 3
 # 111 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_LaprasSign::
+	msgbox FuchsiaCity_Text_SlowpokeSign
 # 112 "data/maps/FuchsiaCity/scripts.pory"
-	lockall
+	hidemonpic
 # 113 "data/maps/FuchsiaCity/scripts.pory"
-	setvar VAR_0x8004, SPECIES_LAPRAS
+	releaseall
 # 114 "data/maps/FuchsiaCity/scripts.pory"
-	special SetSeenMon
+	end
 # 115 "data/maps/FuchsiaCity/scripts.pory"
-	showmonpic SPECIES_LAPRAS, 10, 3
+
 # 116 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_LaprasSign
+FuchsiaCity_EventScript_LaprasSign::
 # 117 "data/maps/FuchsiaCity/scripts.pory"
-	hidemonpic
-# 118 "data/maps/FuchsiaCity/scripts.pory"
-	releaseall
-# 119 "data/maps/FuchsiaCity/scripts.pory"
-	end
-# 120 "data/maps/FuchsiaCity/scripts.pory"
-
-# 121 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_FossilMonSign::
-# 122 "data/maps/FuchsiaCity/scripts.pory"
 	lockall
+# 118 "data/maps/FuchsiaCity/scripts.pory"
+	setvar VAR_0x8004, SPECIES_LAPRAS
+# 119 "data/maps/FuchsiaCity/scripts.pory"
+	special SetSeenMon
+# 120 "data/maps/FuchsiaCity/scripts.pory"
+	showmonpic SPECIES_LAPRAS, 10, 3
+# 121 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_Text_LaprasSign
+# 122 "data/maps/FuchsiaCity/scripts.pory"
+	hidemonpic
 # 123 "data/maps/FuchsiaCity/scripts.pory"
-	goto_if_set FLAG_GOT_DOME_FOSSIL, FuchsiaCity_EventScript_OmanyteSign
+	releaseall
 # 124 "data/maps/FuchsiaCity/scripts.pory"
-	setvar VAR_0x8004, SPECIES_KABUTO
-# 125 "data/maps/FuchsiaCity/scripts.pory"
-	special SetSeenMon
-# 126 "data/maps/FuchsiaCity/scripts.pory"
-	showmonpic SPECIES_KABUTO, 10, 3
-# 127 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_KabutoSign
-# 128 "data/maps/FuchsiaCity/scripts.pory"
-	hidemonpic
-# 129 "data/maps/FuchsiaCity/scripts.pory"
-	releaseall
-# 130 "data/maps/FuchsiaCity/scripts.pory"
 	end
-# 131 "data/maps/FuchsiaCity/scripts.pory"
+# 125 "data/maps/FuchsiaCity/scripts.pory"
 
-# 132 "data/maps/FuchsiaCity/scripts.pory"
-FuchsiaCity_EventScript_OmanyteSign::
-# 133 "data/maps/FuchsiaCity/scripts.pory"
-	setvar VAR_0x8004, SPECIES_OMANYTE
-# 134 "data/maps/FuchsiaCity/scripts.pory"
+# 126 "data/maps/FuchsiaCity/scripts.pory"
+FuchsiaCity_EventScript_FossilMonSign::
+# 127 "data/maps/FuchsiaCity/scripts.pory"
+	lockall
+# 128 "data/maps/FuchsiaCity/scripts.pory"
+	goto_if_set FLAG_GOT_DOME_FOSSIL, FuchsiaCity_EventScript_OmanyteSign
+# 129 "data/maps/FuchsiaCity/scripts.pory"
+	setvar VAR_0x8004, SPECIES_KABUTO
+# 130 "data/maps/FuchsiaCity/scripts.pory"
 	special SetSeenMon
-# 135 "data/maps/FuchsiaCity/scripts.pory"
-	showmonpic SPECIES_OMANYTE, 10, 3
-# 136 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox FuchsiaCity_Text_OmanyteSign
-# 137 "data/maps/FuchsiaCity/scripts.pory"
+# 131 "data/maps/FuchsiaCity/scripts.pory"
+	showmonpic SPECIES_KABUTO, 10, 3
+# 132 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_Text_KabutoSign
+# 133 "data/maps/FuchsiaCity/scripts.pory"
 	hidemonpic
-# 138 "data/maps/FuchsiaCity/scripts.pory"
+# 134 "data/maps/FuchsiaCity/scripts.pory"
 	releaseall
+# 135 "data/maps/FuchsiaCity/scripts.pory"
+	end
+# 136 "data/maps/FuchsiaCity/scripts.pory"
+
+# 137 "data/maps/FuchsiaCity/scripts.pory"
+FuchsiaCity_EventScript_OmanyteSign::
+# 138 "data/maps/FuchsiaCity/scripts.pory"
+	setvar VAR_0x8004, SPECIES_OMANYTE
 # 139 "data/maps/FuchsiaCity/scripts.pory"
+	special SetSeenMon
+# 140 "data/maps/FuchsiaCity/scripts.pory"
+	showmonpic SPECIES_OMANYTE, 10, 3
+# 141 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_Text_OmanyteSign
+# 142 "data/maps/FuchsiaCity/scripts.pory"
+	hidemonpic
+# 143 "data/maps/FuchsiaCity/scripts.pory"
+	releaseall
+# 144 "data/maps/FuchsiaCity/scripts.pory"
 	end
 
 LedgeGuy::
-# 142 "data/maps/FuchsiaCity/scripts.pory"
+# 149 "data/maps/FuchsiaCity/scripts.pory"
 	lock
-# 143 "data/maps/FuchsiaCity/scripts.pory"
+# 150 "data/maps/FuchsiaCity/scripts.pory"
 	faceplayer
-# 144 "data/maps/FuchsiaCity/scripts.pory"
+# 151 "data/maps/FuchsiaCity/scripts.pory"
 	msgbox LedgeGuy_Text_0
-# 145 "data/maps/FuchsiaCity/scripts.pory"
+# 152 "data/maps/FuchsiaCity/scripts.pory"
 	release
 	end
 
 
 DomeHater::
-# 149 "data/maps/FuchsiaCity/scripts.pory"
-	lock
-# 152 "data/maps/FuchsiaCity/scripts.pory"
-	goto_if_set FLAG_GOT_DOME_FOSSIL, DomeHater_2
 # 156 "data/maps/FuchsiaCity/scripts.pory"
+	lock
+# 159 "data/maps/FuchsiaCity/scripts.pory"
+	goto_if_set FLAG_GOT_DOME_FOSSIL, DomeHater_2
+# 163 "data/maps/FuchsiaCity/scripts.pory"
 	faceplayer
-# 157 "data/maps/FuchsiaCity/scripts.pory"
+# 164 "data/maps/FuchsiaCity/scripts.pory"
 	msgbox DomeHater_Text_1
 DomeHater_1:
-# 159 "data/maps/FuchsiaCity/scripts.pory"
+# 166 "data/maps/FuchsiaCity/scripts.pory"
 	release
 	end
 
 DomeHater_2:
-# 154 "data/maps/FuchsiaCity/scripts.pory"
+# 161 "data/maps/FuchsiaCity/scripts.pory"
 	msgbox DomeHater_Text_0
 	goto DomeHater_1
 
 
 FirstItem::
-# 166 "data/maps/FuchsiaCity/scripts.pory"
+# 173 "data/maps/FuchsiaCity/scripts.pory"
 	finditem ITEM_NEST_BALL
 	end
 
 
+FuchsiaCity_EventScript_OpenCityPicnicker::
+# 179 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_OpenCityPicnicker_Text_0, MSGBOX_NPC
+	end
+
+
+FuchsiaCity_EventScript_ZooGentleman::
+# 187 "data/maps/FuchsiaCity/scripts.pory"
+	lock
+# 188 "data/maps/FuchsiaCity/scripts.pory"
+	faceplayer
+# 189 "data/maps/FuchsiaCity/scripts.pory"
+	goto_if_set FLAG_ZOO_GIRAFARIG_DONATED, FuchsiaCity_EventScript_ZooGentleman_2
+# 194 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_1
+# 195 "data/maps/FuchsiaCity/scripts.pory"
+	setvar VAR_0x8005, SPECIES_GIRAFARIG
+# 196 "data/maps/FuchsiaCity/scripts.pory"
+	specialvar VAR_RESULT, PartyHasSpecies
+# 197 "data/maps/FuchsiaCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq FuchsiaCity_EventScript_ZooGentleman_5
+# 201 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_2, MSGBOX_YESNO
+# 202 "data/maps/FuchsiaCity/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq FuchsiaCity_EventScript_ZooGentleman_8
+# 207 "data/maps/FuchsiaCity/scripts.pory"
+	checkitemspace ITEM_LUXURY_BALL, 10
+# 208 "data/maps/FuchsiaCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq FuchsiaCity_EventScript_ZooGentleman_11
+# 213 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_5
+# 214 "data/maps/FuchsiaCity/scripts.pory"
+	special ChoosePartyMon
+# 215 "data/maps/FuchsiaCity/scripts.pory"
+	waitstate
+# 216 "data/maps/FuchsiaCity/scripts.pory"
+	compare VAR_0x8004, PARTY_SIZE
+	goto_if_ge FuchsiaCity_EventScript_ZooGentleman_14
+# 221 "data/maps/FuchsiaCity/scripts.pory"
+	specialvar VAR_RESULT, GetPartyMonSpecies
+# 222 "data/maps/FuchsiaCity/scripts.pory"
+	compare VAR_RESULT, SPECIES_GIRAFARIG
+	goto_if_ne FuchsiaCity_EventScript_ZooGentleman_17
+# 227 "data/maps/FuchsiaCity/scripts.pory"
+	getpartysize
+# 228 "data/maps/FuchsiaCity/scripts.pory"
+	compare VAR_RESULT, 1
+	goto_if_eq FuchsiaCity_EventScript_ZooGentleman_20
+# 233 "data/maps/FuchsiaCity/scripts.pory"
+	special GiveAwayPartyMon
+# 234 "data/maps/FuchsiaCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq FuchsiaCity_EventScript_ZooGentleman_23
+# 239 "data/maps/FuchsiaCity/scripts.pory"
+	setflag FLAG_ZOO_GIRAFARIG_DONATED
+# 240 "data/maps/FuchsiaCity/scripts.pory"
+	compare VAR_0x8005, ITEM_NONE
+	goto_if_ne FuchsiaCity_EventScript_ZooGentleman_26
+FuchsiaCity_EventScript_ZooGentleman_25:
+# 244 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_10
+# 245 "data/maps/FuchsiaCity/scripts.pory"
+	clearflag FLAG_HIDE_ZOO_GIRAFARIG
+# 246 "data/maps/FuchsiaCity/scripts.pory"
+	addobject 18
+# 247 "data/maps/FuchsiaCity/scripts.pory"
+	playmoncry SPECIES_GIRAFARIG, CRY_MODE_NORMAL
+# 248 "data/maps/FuchsiaCity/scripts.pory"
+	waitmoncry
+# 249 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_11
+# 250 "data/maps/FuchsiaCity/scripts.pory"
+	giveitem ITEM_LUXURY_BALL, 10
+# 251 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_12
+# 252 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+FuchsiaCity_EventScript_ZooGentleman_2:
+# 190 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_0
+# 191 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+FuchsiaCity_EventScript_ZooGentleman_5:
+# 198 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+FuchsiaCity_EventScript_ZooGentleman_8:
+# 203 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_3
+# 204 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+FuchsiaCity_EventScript_ZooGentleman_11:
+# 209 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_4
+# 210 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+FuchsiaCity_EventScript_ZooGentleman_14:
+# 217 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_3
+# 218 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+FuchsiaCity_EventScript_ZooGentleman_17:
+# 223 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_6
+# 224 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+FuchsiaCity_EventScript_ZooGentleman_20:
+# 229 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_7
+# 230 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+FuchsiaCity_EventScript_ZooGentleman_23:
+# 235 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_8
+# 236 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+FuchsiaCity_EventScript_ZooGentleman_26:
+# 241 "data/maps/FuchsiaCity/scripts.pory"
+	bufferitemname STR_VAR_1, VAR_0x8005
+# 242 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGentleman_Text_9
+	goto FuchsiaCity_EventScript_ZooGentleman_25
+
+
+FuchsiaCity_EventScript_ZooGirafarig::
+# 258 "data/maps/FuchsiaCity/scripts.pory"
+	lock
+# 259 "data/maps/FuchsiaCity/scripts.pory"
+	faceplayer
+# 260 "data/maps/FuchsiaCity/scripts.pory"
+	playmoncry SPECIES_GIRAFARIG, CRY_MODE_NORMAL
+# 261 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox FuchsiaCity_EventScript_ZooGirafarig_Text_0
+# 262 "data/maps/FuchsiaCity/scripts.pory"
+	waitmoncry
+# 263 "data/maps/FuchsiaCity/scripts.pory"
+	release
+	end
+
+
 LedgeGuy_Text_0:
-# 144 "data/maps/FuchsiaCity/scripts.pory"
+# 151 "data/maps/FuchsiaCity/scripts.pory"
 	.string "Don't you just hate that ledge\n"
 	.string "there? We could get rid of it but…\l"
-	.string "honestly it's just way funnier\l"
+	.string "honestly, it's just more funny\l"
 	.string "leaving it there.$"
 
 DomeHater_Text_0:
-# 154 "data/maps/FuchsiaCity/scripts.pory"
+# 161 "data/maps/FuchsiaCity/scripts.pory"
 	.string "LORD HELIX! To think they could\n"
 	.string "confine a creature of your\l"
 	.string "magnitude to such a space!$"
 
 DomeHater_Text_1:
-# 157 "data/maps/FuchsiaCity/scripts.pory"
+# 164 "data/maps/FuchsiaCity/scripts.pory"
 	.string "There's something about this FOSSIL\n"
 	.string "POKéMON that just doesn't sit right\l"
 	.string "with me…$"
+
+FuchsiaCity_EventScript_OpenCityPicnicker_Text_0:
+# 179 "data/maps/FuchsiaCity/scripts.pory"
+	.string "Don't you just love how open FUCHSIA\n"
+	.string "CITY has become?\p"
+	.string "No more fences or bushes or trees\n"
+	.string "blocking your way. You're free to\l"
+	.string "come and go as you please!$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_0:
+# 190 "data/maps/FuchsiaCity/scripts.pory"
+	.string "GIRAFARIG has settled in splendidly.\n"
+	.string "The visitors adore it, and the\l"
+	.string "keepers can't stop fussing over it.\p"
+	.string "Do pay my nephew a visit in the\n"
+	.string "SAFARI ZONE office if you fancy\l"
+	.string "more SAFARI challenges.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_1:
+# 194 "data/maps/FuchsiaCity/scripts.pory"
+	.string "Ah, hello there. Lovely day for the\n"
+	.string "zoo, isn't it?\p"
+	.string "This pen, sadly, is still empty. I've\n"
+	.string "been trying for ages to bring a\l"
+	.string "GIRAFARIG here for my zoo, but I\l"
+	.string "simply haven't been able to catch\l"
+	.string "one.\p"
+	.string "If you ever catch one, might you\n"
+	.string "consider donating it?\p"
+	.string "I assure you, the POKéMON in my zoo\n"
+	.string "are treated wonderfully. They\l"
+	.string "enjoy their many visitors and the\l"
+	.string "keepers who look after them.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_2:
+# 201 "data/maps/FuchsiaCity/scripts.pory"
+	.string "Oh my! Is that a GIRAFARIG with\n"
+	.string "you? Would you be willing to\l"
+	.string "donate it to my zoo?$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_3:
+# 203 "data/maps/FuchsiaCity/scripts.pory"
+	.string "I understand. Do let me know if you\n"
+	.string "change your mind.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_4:
+# 209 "data/maps/FuchsiaCity/scripts.pory"
+	.string "Oh, your BAG is full. I can't give\n"
+	.string "you my thanks like that. Do make\l"
+	.string "some room first.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_5:
+# 213 "data/maps/FuchsiaCity/scripts.pory"
+	.string "Which POKéMON will you donate?$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_6:
+# 223 "data/maps/FuchsiaCity/scripts.pory"
+	.string "Hmm? I'm afraid that isn't a\n"
+	.string "GIRAFARIG.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_7:
+# 229 "data/maps/FuchsiaCity/scripts.pory"
+	.string "Oh, but that's your only POKéMON! I\n"
+	.string "couldn't possibly take it.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_8:
+# 235 "data/maps/FuchsiaCity/scripts.pory"
+	.string "It's holding an item, and your BAG\n"
+	.string "has no room for it. Do make some\l"
+	.string "room first.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_9:
+# 242 "data/maps/FuchsiaCity/scripts.pory"
+	.string "The {STR_VAR_1} that GIRAFARIG\n"
+	.string "was holding was put in the BAG.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_10:
+# 244 "data/maps/FuchsiaCity/scripts.pory"
+	.string "{PLAYER} handed over GIRAFARIG.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_11:
+# 249 "data/maps/FuchsiaCity/scripts.pory"
+	.string "Splendid! Look at it, already at\n"
+	.string "home in its new pen!\p"
+	.string "Thank you, truly. Please, take these.$"
+
+FuchsiaCity_EventScript_ZooGentleman_Text_12:
+# 251 "data/maps/FuchsiaCity/scripts.pory"
+	.string "You seem to be a fine catcher, er,\n"
+	.string "SAFARI ZONE… catching… person…\l"
+	.string "sort of thing.\p"
+	.string "If you'd like more SAFARI challenges,\n"
+	.string "seek out my nephew. He works in the\l"
+	.string "SAFARI ZONE office.$"
+
+FuchsiaCity_EventScript_ZooGirafarig_Text_0:
+# 261 "data/maps/FuchsiaCity/scripts.pory"
+	.string "GIRAFARIG: Rarig!\n"
+	.string "It looks happy in its new home.$"

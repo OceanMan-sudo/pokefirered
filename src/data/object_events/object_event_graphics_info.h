@@ -3475,3 +3475,66 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cassidy = {
     .images = sPicTable_Cassidy,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// JANINE (postgame, Fuchsia City (40, 6), in place of the gossiping LASS): owner's sheet, halved by
+// dev_scripts/fuchsia/make_gfx.py; own palette in the special NPC palette slot (13 December 2026)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Janine = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_JANINE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Janine,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+// SAFARI NEPHEW (Safari Zone office, the Safari challenge): owner's sheet, halved by
+// dev_scripts/fuchsia/make_gfx.py; own palette in the special NPC palette slot (13 December 2026)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SafariNephew = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_SAFARI_NEPHEW,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_SafariNephew,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+// GIRAFARIG (Fuchsia City zoo pen): cut from the Johto overworld sheet by Dragoon (TSR) at cell (260, 905)
+// and fitted to the shared NPC blue palette, because JANINE uses the special slot in Fuchsia (13 December 2026)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Girafarig = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_BLUE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Girafarig,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

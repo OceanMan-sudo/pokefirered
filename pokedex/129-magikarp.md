@@ -41,7 +41,6 @@
 | Four Island | Good Rod | 5–15 | 20% |
 | Four Island Icefall Cave Back | Good Rod | 5–15 | 20% |
 | Four Island Icefall Cave Entrance | Good Rod | 5–15 | 20% |
-| Fuchsia City | Good Rod | 5–15 | 20% |
 | One Island | Good Rod | 5–15 | 20% |
 | One Island Kindle Road | Good Rod | 5–15 | 20% |
 | One Island Treasure Beach | Good Rod | 5–15 | 20% |

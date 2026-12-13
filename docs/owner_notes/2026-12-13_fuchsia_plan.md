@@ -1,6 +1,6 @@
 # Fuchsia City plan (owner, 13 December 2026)
 
-Owner's art is in `fuchsia_sprites/` beside this file: `shiny_charm_icon.png` (a 24×24 icon blown up to 512), `janine_sheet.png` (4×4 frames of 32×48, nearly a clean 2× scale, 17 colours), `safari_nephew_sheet.png` (4×4 frames, exact 2× scale, 15 colours).
+Owner's art is in `dev_scripts/fuchsia/source/`: `shiny_charm_icon.png` (a 24×24 icon blown up to 512), `janine_sheet.png` (4×4 frames of 32×48, nearly a clean 2× scale, 17 colours), `safari_nephew_sheet.png` (4×4 frames, exact 2× scale, 15 colours).
 
 ## The plan
 - **Move relearner:** remove the FAT MAN relearner from `FuchsiaCity_House3` (move deleter's house). The FAT MAN placeholder at (17, 8) in `FuchsiaCity_SafariZone_Office` becomes the relearner: says he's a move expert, though he may not look it, and asks for proof by catching a TAUROS. Once TAUROS is caught (POKéDEX), he's impressed, says it's hard to do, and teaches moves for free, as often as you like.
@@ -24,3 +24,14 @@ Owner's art is in `fuchsia_sprites/` beside this file: `shiny_charm_icon.png` (a
 
 ## Questions for the owner (13 December)
 See STATUS.md; answers go below.
+1. FEEBAS: yes, a one-off Generation 3 exception like NINJASK.
+2. OLD and GOOD ROD give 100% GOLDEEN; one table for all Fuchsia water is fine. GOLDEEN Lv 5–40 depending on the rod; FEEBAS always level 20.
+3. GIRAFARIG gets added to the SAFARI ZONE during the Safari edits.
+4. Every SAFARI ZONE POKéMON counts, surfing and fishing too; the list follows the Safari tables when they change.
+5. The GIRAFARIG is picked from the party and given away, like the Pewter Museum PIKACHU.
+6. Yes: no relearner until a TAUROS is caught; the payoff is free, unlimited relearning.
+7. The SHINY CHARM affects every POKéMON encounter.
+Also: eggs hatch at level 1 instead of 5.
+
+## Built (13 December)
+Everything above, in one batch. Choices Claude made: the pen GIRAFARIG walks x 34–40 on row 15 (the pen's sand; the plan said x 24, taken as 34); the nephew stands at (18, 4) in the office facing left; JANINE keeps the LASS's lines for now ("My father is the GYM LEADER…"); her battle comes later. FEEBAS evolves at level 20 in this game, so a caught FEEBAS (Lv 20) evolves into MILOTIC at its next level.

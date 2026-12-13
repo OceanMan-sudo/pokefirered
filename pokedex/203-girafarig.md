@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Type | Normal / Psychic |
-| Ability 1 | Inner Focus |
+| Ability 1 | Armor Tail |
 | Ability 2 | Sap Sipper |
 | Wild held item | Persim Berry (rare) |
 | Gender | 50% female |
@@ -113,6 +113,6 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Stats:** HP 70 → 90, SpA 90 → 100 (total 455 → 485)
-- **Abilities:** Inner Focus or Early Bird → Inner Focus or Sap Sipper
+- **Abilities:** Inner Focus or Early Bird → Armor Tail or Sap Sipper
 - **Level-up moves:** rebuilt; added Nasty Plot, Faint Attack, Psycho Power, Hyper Voice, Psychic, Psych Up
 - **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap

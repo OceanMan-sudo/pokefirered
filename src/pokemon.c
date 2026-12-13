@@ -1766,6 +1766,37 @@ void CreateMon(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV, u8 hasFix
     CalculateMonStats(mon);
 }
 
+// SHINY CHARM (13 December 2026): while the charm is in the Bag, a new POKeMON's personality
+// is rolled up to SHINY_CHARM_ROLLS times and the first shiny roll is kept (about 3/4096 with SHINY_ODDS 16).
+#define SHINY_CHARM_ROLLS 3
+
+static bool8 IsPersonalityShinyForPlayer(u32 personality)
+{
+    u32 otId = gSaveBlock2Ptr->playerTrainerId[0]
+             | (gSaveBlock2Ptr->playerTrainerId[1] << 8)
+             | (gSaveBlock2Ptr->playerTrainerId[2] << 16)
+             | (gSaveBlock2Ptr->playerTrainerId[3] << 24);
+    return GET_SHINY_VALUE(otId, personality) < SHINY_ODDS;
+}
+
+u8 GetShinyRollCount(void)
+{
+    return CheckBagHasItem(ITEM_SHINY_CHARM, 1) ? SHINY_CHARM_ROLLS : 1;
+}
+
+// Keeps rolling the high half of a personality (the low half sets nature and gender) while the charm allows.
+u32 RollEggPersonalityHigh(u32 personalityLow)
+{
+    u8 rolls = GetShinyRollCount();
+    u32 personality;
+
+    do
+    {
+        personality = personalityLow | ((u32)Random() << 16);
+    } while (--rolls != 0 && !IsPersonalityShinyForPlayer(personality));
+    return personality;
+}
+
 void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, u8 hasFixedPersonality, u32 fixedPersonality, u8 otIdType, u32 fixedOtId)
 {
     u8 speciesName[POKEMON_NAME_LENGTH + 1];
@@ -1776,9 +1807,18 @@ void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, 
     ZeroBoxMonData(boxMon);
 
     if (hasFixedPersonality)
+    {
         personality = fixedPersonality;
+    }
     else
-        personality = Random32();
+    {
+        u8 rolls = (otIdType == OT_ID_PLAYER_ID) ? GetShinyRollCount() : 1;
+
+        do
+        {
+            personality = Random32();
+        } while (--rolls != 0 && !IsPersonalityShinyForPlayer(personality));
+    }
 
     SetBoxMonData(boxMon, MON_DATA_PERSONALITY, &personality);
 
@@ -1867,12 +1907,16 @@ void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, 
 void CreateMonWithNature(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV, u8 nature)
 {
     u32 personality;
+    u8 rolls = GetShinyRollCount();
 
     do
     {
-        personality = Random32();
-    }
-    while (nature != GetNatureFromPersonality(personality));
+        do
+        {
+            personality = Random32();
+        }
+        while (nature != GetNatureFromPersonality(personality));
+    } while (--rolls != 0 && !IsPersonalityShinyForPlayer(personality));
 
     CreateMon(mon, species, level, fixedIV, TRUE, personality, OT_ID_PLAYER_ID, 0);
 }
@@ -1880,7 +1924,9 @@ void CreateMonWithNature(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV,
 void CreateMonWithGenderNatureLetter(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV, u8 gender, u8 nature, u8 unownLetter)
 {
     u32 personality;
+    u8 rolls = GetShinyRollCount();
 
+  reroll:
     if ((u8)(unownLetter - 1) < NUM_UNOWN_FORMS)
     {
         u16 actualLetter;
@@ -1903,6 +1949,8 @@ void CreateMonWithGenderNatureLetter(struct Pokemon *mon, u16 species, u8 level,
         while (nature != GetNatureFromPersonality(personality)
             || gender != GetGenderFromSpeciesAndPersonality(species, personality));
     }
+    if (--rolls != 0 && !IsPersonalityShinyForPlayer(personality))
+        goto reroll;
 
     CreateMon(mon, species, level, fixedIV, TRUE, personality, OT_ID_PLAYER_ID, 0);
 }

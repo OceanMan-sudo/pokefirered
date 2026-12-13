@@ -48,8 +48,6 @@
 | Four Island Icefall Cave Entrance | Grass | 41 | 5% |
 | Four Island Icefall Cave Entrance | Super Rod | 15–35 | 5% |
 | Four Island Icefall Cave Entrance | Surfing | 5–35 | 30% |
-| Fuchsia City | Super Rod | 15–35 | 5% |
-| Fuchsia City | Surfing | 20–40 | 100% |
 | One Island | Super Rod | 25–35 | 1% |
 | One Island Kindle Road | Super Rod | 25–35 | 1% |
 | One Island Treasure Beach | Super Rod | 25–35 | 1% |

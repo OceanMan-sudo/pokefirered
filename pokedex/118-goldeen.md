@@ -44,9 +44,10 @@
 | Four Island Icefall Cave Back | Old Rod | 5 | 70% |
 | Four Island Icefall Cave Entrance | Good Rod | 5–15 | 20% |
 | Four Island Icefall Cave Entrance | Old Rod | 5 | 70% |
-| Fuchsia City | Good Rod | 5–15 | 60% |
-| Fuchsia City | Old Rod | 5 | 70% |
-| Fuchsia City | Super Rod | 15–25 | 40% |
+| Fuchsia City | Good Rod | 5–15 | 100% |
+| Fuchsia City | Old Rod | 5–10 | 100% |
+| Fuchsia City | Super Rod | 15–40 | 99% |
+| Fuchsia City | Surfing | 20–40 | 99% |
 | One Island | Old Rod | 5 | 70% |
 | One Island Kindle Road | Old Rod | 5 | 70% |
 | One Island Treasure Beach | Old Rod | 5 | 70% |

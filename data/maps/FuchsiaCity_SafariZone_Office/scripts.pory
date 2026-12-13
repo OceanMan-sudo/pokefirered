@@ -1,0 +1,88 @@
+raw `
+FuchsiaCity_SafariZone_Office_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FuchsiaCity_SafariZone_Office_OnTransition
+	.byte 0
+
+@ The nephew appears once the Fuchsia zoo GIRAFARIG has been donated (13 December 2026)
+FuchsiaCity_SafariZone_Office_OnTransition::
+	call_if_unset FLAG_ZOO_GIRAFARIG_DONATED, FuchsiaCity_SafariZone_Office_EventScript_HideNephew
+	call_if_set FLAG_ZOO_GIRAFARIG_DONATED, FuchsiaCity_SafariZone_Office_EventScript_ShowNephew
+	end
+
+FuchsiaCity_SafariZone_Office_EventScript_HideNephew::
+	setflag FLAG_HIDE_SAFARI_NEPHEW
+	return
+
+FuchsiaCity_SafariZone_Office_EventScript_ShowNephew::
+	clearflag FLAG_HIDE_SAFARI_NEPHEW
+	return
+
+FuchsiaCity_SafariZone_Office_EventScript_Worker1::
+	msgbox FuchsiaCity_SafariZone_Office_Text_NicknamedWardenSlowpoke, MSGBOX_NPC
+	end
+
+FuchsiaCity_SafariZone_Office_EventScript_Worker2::
+	msgbox FuchsiaCity_SafariZone_Office_Text_WardenIsVeryKnowledgeable, MSGBOX_NPC
+	end
+
+FuchsiaCity_SafariZone_Office_EventScript_Worker3::
+	msgbox FuchsiaCity_SafariZone_Office_Text_CouldntUnderstandWarden, MSGBOX_NPC
+	end
+
+FuchsiaCity_SafariZone_Office_EventScript_Worker4::
+	msgbox FuchsiaCity_SafariZone_Office_Text_PrizeInSafariZone, MSGBOX_NPC
+	end
+`
+
+# ---- FAT MAN (17, 8): the move relearner, moved here from the move deleter's house (13 December 2026).
+# Free and unlimited once the player has caught a TAUROS (FLAG_SAFARI_RELEARNER_UNLOCKED).
+script FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner {
+    lock
+    faceplayer
+    if (!flag(FLAG_SAFARI_RELEARNER_UNLOCKED)) {
+        setvar(VAR_0x8004, SPECIES_TAUROS)
+        specialvar(VAR_RESULT, IsSpeciesCaught)
+        if (var(VAR_RESULT) == FALSE) {
+            msgbox(format("Hm? I may not look it, but I'm an expert at teaching POKéMON moves.\pI can help a POKéMON remember a move it has forgotten. But I only offer my services to TRAINERS who are great at the SAFARI GAME.\pProve it to me. Catch a TAUROS in the SAFARI ZONE and register it in your POKéDEX!"))
+            release
+            end
+        }
+        msgbox(format("Whoa, is that a TAUROS in your POKéDEX?! You actually caught one!\pThose things are incredibly hard to catch. They charge off before you can even throw a ball!\pAll right, you've proven yourself. From now on, I'll teach your POKéMON moves for free, as often as you like!"))
+        setflag(FLAG_SAFARI_RELEARNER_UNLOCKED)
+    }
+    release
+    goto(Common_EventScript_MoveRelearner)
+}
+
+# ---- The Safari challenge (nephew of the Fuchsia zoo GENTLEMAN, 13 December 2026): catch every POKéMON
+# in the four SAFARI ZONE areas (CountUncaughtSafariSpecies, follows the wild tables) for the SHINY CHARM.
+script FuchsiaCity_SafariZone_Office_EventScript_SafariNephew {
+    lock
+    faceplayer
+    if (flag(FLAG_GOT_SHINY_CHARM)) {
+        msgbox(format("Between you and me, the SAFARI ZONE is working on some new additions.\pI might have another challenge for you sometime soon. Keep an eye out!"))
+        release
+        end
+    }
+    if (!flag(FLAG_SAFARI_CHALLENGE_GIVEN)) {
+        msgbox(format("Oh, you're the one my uncle told me about! I hear you're not bad at the SAFARI GAME.\pThen how about a real challenge? Catch one of every POKéMON that lives in the SAFARI ZONE.\pI'll warn you, POKéMON like CHANSEY, TAUROS and KANGASKHAN can be quite elusive.\pIf you succeed, I'll give you a special prize!"))
+        setflag(FLAG_SAFARI_CHALLENGE_GIVEN)
+    }
+    specialvar(VAR_RESULT, CountUncaughtSafariSpecies)
+    if (var(VAR_RESULT) != 0) {
+        buffernumberstring(STR_VAR_1, VAR_RESULT)
+        msgbox(format("Let's see your POKéDEX… You still have {STR_VAR_1} more SAFARI ZONE POKéMON to catch. Good luck!"))
+        release
+        end
+    }
+    msgbox(format("Let's see your POKéDEX… Wow! You've caught every POKéMON in the SAFARI ZONE!\pYou're the real deal. Here's your prize, as promised!"))
+    giveitem(ITEM_SHINY_CHARM)
+    if (var(VAR_RESULT) == FALSE) {
+        release
+        end
+    }
+    setflag(FLAG_GOT_SHINY_CHARM)
+    msgbox(format("That's a SHINY CHARM. With it, you'll run into shiny POKéMON more often.\pBetween you and me, the SAFARI ZONE is working on some new additions.\pI might have another challenge for you sometime soon. Keep an eye out!"))
+    release
+    end
+}

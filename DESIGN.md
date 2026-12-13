@@ -131,6 +131,7 @@ Steel no longer resists Ghost or Dark.
 | Sheer Force | 1.3× power for moves with an extra effect (flinch, status, confusion or stat change, including Fake Out), and that effect never happens. Those moves also get no King's Rock flinch or Shell Bell healing. Drawback moves such as Overheat, trapping moves, Thrash-style moves, Thief, Knock Off and Pay Day are unchanged | Nidoqueen, Nidoking, Tauros, Granbull |
 | Multiscale | Halves attack damage while at full HP. Fixed-damage moves such as Seismic Toss ignore it | Dragonite |
 | Regenerator | Heals 1/3 of max HP when it switches out, including by Baton Pass, Roar or Whirlwind | Slowking; Tangela (second ability, 8 December) |
+| Armor Tail | Foes' moves with raised priority (Quick Attack, Extreme Speed, Fake Out, Aqua Jet and so on) fail when aimed at it or its partner, with "…'s ARMOR TAIL blocks …!". Its own side's moves and self-targeting moves such as Protect are unaffected (13 December) | Girafarig (in place of Inner Focus) |
 
 Trainer Pokémon use their first ability unless their team entry asks for the second (`.secondAbility = TRUE` in `src/data/trainer_parties.h`). Only Brock's Geodude does, which gives it Sturdy.
 
@@ -183,6 +184,11 @@ It works in wild battles, including legendary and ghost battles. It does not app
 - **Low HP warning** beeps three times, then stops.
 - **Saving** asks once; the "already a saved file" question only appears when saving over a different game.
 - **Pokémon Centers:** hold B while talking to the nurse to skip her talk: she takes your Pokémon, heals them (with the usual jingle) and bows.
+
+### Shinies and eggs (13 December)
+- Shiny odds are **1/4096** (1/8192 in FireRed; `SHINY_ODDS` 16).
+- **SHINY CHARM** (key item; prize for catching every SAFARI ZONE POKéMON): while it is in the Bag, every new POKéMON the player meets or receives (wild, static, gift, egg) gets up to three personality rolls and keeps the first shiny one, about 3/4096. Trainers' POKéMON and in-game trades are unaffected.
+- Eggs hatch at **level 1** (5 in FireRed).
 
 ## Training and progression
 
@@ -388,7 +394,7 @@ Multi-hit moves follow modern games:
 Animations for thirteen of the new moves were fixed or redrawn with Claude (**Tested**).
 
 ### Move tutors and relearner
-- **Move relearner**, free: Fuchsia City House 3 (the Cerulean City one was removed on 1 December at the owner's request). It can offer up to 25 level-up moves per Pokémon.
+- **Move relearner**, free and unlimited: the FAT MAN at (17, 8) in the Fuchsia SAFARI ZONE office, once the player has caught a TAUROS (moved from Fuchsia City House 3 on 13 December; the Cerulean City one was removed on 1 December). Until then there is no relearner. It can offer up to 25 level-up moves per Pokémon.
 - **Helpful NPCs** (tested; the Pallet Town test copies were removed on 29 November, and their real homes are chosen during the Kanto pass):
   - Ability changer: switches a Pokémon to its other ability.
   - Nature changer: asks which stat to raise and which to lower (the same stat twice gives a neutral nature). Only the nature changes; gender, shininess and ability stay.

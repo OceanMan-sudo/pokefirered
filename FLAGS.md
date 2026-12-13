@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (12 December 2026): `FLAG_0x0F9` and up (check before using them); `VAR_0x4094`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (13 December 2026): `FLAG_0x100` and up (check before using them); `VAR_0x4094`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -38,6 +38,13 @@ Free and checked (12 December 2026): `FLAG_0x0F9` and up (check before using the
 | 0x0C9 | `FLAG_HIDE_ROCK_TUNNEL_1F_TM23` (was `FLAG_0x0C9`) | Rock Tunnel 1F TM23 item ball at (1, 28) |
 | 0x0CA | `FLAG_CUT_TREE_ROUTE9` (was `FLAG_0x0CA`) | Route 9 Cut tree at (2, 8) stays cut once cut (Cerulean's clone of it too) |
 | 0x0EB | `FLAG_GOT_ROOST_CAFE_EGG` (was `FLAG_0x0EB`) | ROOST CAFE (Route 14) SCIENTIST gave the TOGEPI EGG |
+| 0x0F9 | `FLAG_SAFARI_RELEARNER_UNLOCKED` (was `FLAG_0x0F9`) | Safari office FAT MAN saw a caught TAUROS: free move relearning |
+| 0x0FA | `FLAG_ZOO_GIRAFARIG_DONATED` (was `FLAG_0x0FA`) | Fuchsia zoo GENTLEMAN (37, 17) was given a GIRAFARIG (10 LUXURY BALLS) |
+| 0x0FB | `FLAG_HIDE_ZOO_GIRAFARIG` (was `FLAG_0x0FB`) | Fuchsia zoo pen GIRAFARIG, hidden until donated (set on entering) |
+| 0x0FC | `FLAG_HIDE_SAFARI_NEPHEW` (was `FLAG_0x0FC`) | Safari office nephew, hidden until the GIRAFARIG is donated (set on entering) |
+| 0x0FD | `FLAG_GOT_SHINY_CHARM` (was `FLAG_0x0FD`) | Safari office nephew gave the SHINY CHARM (every Safari POKeMON caught) |
+| 0x0FF | `FLAG_SAFARI_CHALLENGE_GIVEN` (was `FLAG_0x0FF`) | Safari office nephew explained the Safari challenge |
+| 0x0FE | `FLAG_GOT_FEEBAS_DIVE_BALLS` (was `FLAG_0x0FE`) | Fuchsia fishing house guru gave 10 DIVE BALLS for a caught FEEBAS |
 | 0x0EC | `FLAG_GOT_ROOST_CAFE_STARTER` (was `FLAG_0x0EC`) | ROOST CAFE SCIENTIST gave the Johto starter for showing a TOGEPI or TOGETIC |
 | 0x0ED | `FLAG_TRADED_GYARADOS_CARD` (was `FLAG_0x0ED`) | ROOST CAFE ROCKER traded his HITMONCHAN CARD for the GYARADOS CARD |
 | 0x0EE | `FLAG_TUTOR_TAILWIND` (was `FLAG_0x0EE`) | ROOST CAFE YOUNGSTER has taught TAILWIND |

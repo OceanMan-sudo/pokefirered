@@ -39,7 +39,6 @@
 | Four Island | Super Rod | 15–25 | 15% |
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 15% |
 | Four Island Icefall Cave Entrance | Super Rod | 15–25 | 15% |
-| Fuchsia City | Super Rod | 15–25 | 15% |
 | One Island | Super Rod | 15–25 | 15% |
 | One Island Kindle Road | Super Rod | 15–25 | 15% |
 | One Island Treasure Beach | Super Rod | 15–25 | 15% |

@@ -832,6 +832,33 @@ static bool8 IsPowderMove(u16 move)
     return FALSE;
 }
 
+// ARMOR TAIL (13 December 2026): a foe's move with raised priority aimed at this POKeMON
+// or its partner fails, with the Soundproof message ("<target>'s ARMOR TAIL blocks <move>!").
+static bool8 TryArmorTailBlock(void)
+{
+    u8 holder;
+
+    if (gBattleMoves[gCurrentMove].priority <= 0
+     || (gBattleMoves[gCurrentMove].target & (MOVE_TARGET_DEPENDS | MOVE_TARGET_USER | MOVE_TARGET_OPPONENTS_FIELD))
+     || GetBattlerSide(gBattlerAttacker) == GetBattlerSide(gBattlerTarget))
+        return FALSE;
+    holder = gBattlerTarget;
+    if (gBattleMons[holder].ability != ABILITY_ARMOR_TAIL)
+    {
+        holder = gBattlerTarget ^ BIT_FLANK;
+        if (!(gBattleTypeFlags & BATTLE_TYPE_DOUBLE) || gBattleMons[holder].hp == 0
+         || gBattleMons[holder].ability != ABILITY_ARMOR_TAIL)
+            return FALSE;
+    }
+    if (gBattleMons[gBattlerAttacker].status2 & STATUS2_MULTIPLETURNS)
+        gHitMarker |= HITMARKER_NO_PPDEDUCT;
+    gBattlerTarget = holder;
+    gLastUsedAbility = ABILITY_ARMOR_TAIL;
+    RecordAbilityBattle(holder, ABILITY_ARMOR_TAIL);
+    gBattlescriptCurrInstr = BattleScript_SoundproofProtected;
+    return TRUE;
+}
+
 static void Cmd_attackcanceler(void)
 {
     s32 i;
@@ -850,6 +877,8 @@ static void Cmd_attackcanceler(void)
     if (AtkCanceller_UnableToUseMove())
         return;
     if (AbilityBattleEffects(ABILITYEFFECT_MOVES_BLOCK, gBattlerTarget, 0, 0, 0))
+        return;
+    if (TryArmorTailBlock())
         return;
     if (!gBattleMons[gBattlerAttacker].pp[gCurrMovePos] && gCurrentMove != MOVE_STRUGGLE && !(gHitMarker & (HITMARKER_ALLOW_NO_PP | HITMARKER_NO_ATTACKSTRING))
      && !(gBattleMons[gBattlerAttacker].status2 & STATUS2_MULTIPLETURNS))
