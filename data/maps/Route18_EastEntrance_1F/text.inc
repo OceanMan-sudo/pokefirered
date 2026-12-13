@@ -59,8 +59,8 @@ Route18_EastEntrance_1F_Text_TimeClerkAllPrizes::
     .string "your own record.$"
 
 Route18_EastEntrance_1F_Text_TimeClerkNiceJob::
-    .string "Nice job! Come back anytime if\n"
-    .string "you have a new time to clock!$"
+    .string "Nice job! Come back whenever you\n"
+    .string "have a new time!$"
 
 Route18_EastEntrance_1F_Text_TimeClerkPrizeSalac::
     .string "Under 0:40.00! A fine ride!\n"
@@ -127,7 +127,7 @@ Route18_EastEntrance_1F_Text_PrizeList::
     .string "Under 0:40.00: SALAC BERRY\n"
     .string "Under 0:28.00: 10 QUICK BALLS\p"
     .string "Under 0:25.00: ROCKY HELMET\n"
-    .string "Under 0:23.00: a rare POKéMON\p"
+    .string "Under 0:23.00: A rare POKéMON\p"
     .string "Under 0:21.00: CHOICE SCARF\n"
     .string "Under 0:19.00: ?????\p"
     .string "Every other finish: a TIMER BALL.\n"

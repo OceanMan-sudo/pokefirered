@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Cycling Road extras (12 December).** Routes 16 and 17, BUTCH & CASSIDY and the bike gears tested; next the time trial (owner: in a new chat), then Route 18. |
-| Next step | **Time trial**: tested 12 December except save and reload; six tiers, TIMER BALL, prize clipboard and CYCLIST CHAD added the same evening, clerks' dialogue sent to the owner for review ([notes](docs/owner_notes/2026-12-12_time_trial.md)). Owner asked whether the Bag can hold more (answer in the notes); then Route 18. Quick checks still open from the last batch: CASSIDY's "BOSS", the ROCKETS facing left at the gatehouse's west door, and the gatehouse guard and his no-bike turn-back now two squares left (4, 16). |
-| Last finished | **BUTCH & CASSIDY and the bike gears** ([notes](docs/owner_notes/2026-12-12_butch_cassidy.md)); tested 12 December, including BUG-22 and the scene from both sides of Route 18 |
+| Current focus | **Cycling Road (12 December).** Routes 16 and 17, BUTCH & CASSIDY, the bike gears and the time trial tested; Route 18 next. |
+| Next step | **Route 18** (owner: in a new chat). The time trial is done and tested (save and reload too); still to check in a build: the timer box fix after the POKéMON screen and after loading, the six tiers, the counter note, CYCLIST CHAD and the last line edits ([TODO.md](TODO.md#waiting-to-be-tested), [notes](docs/owner_notes/2026-12-12_time_trial.md)). |
+| Last finished | **Cycling Road time trial** ([notes](docs/owner_notes/2026-12-12_time_trial.md)): tested 12 December, then six prize tiers, a TIMER BALL for runs with no prize, a prize note on the Route 18 gatehouse counter and Route 17 CYCLIST CHAD added |
 
 ## Learnset progress
 

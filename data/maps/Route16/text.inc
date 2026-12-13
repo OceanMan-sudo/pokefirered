@@ -38,7 +38,7 @@ Route16_Text_HideoDefeat::
 Route16_Text_HideoPostBattle::
     .string "KANTO got sick of us BIKERS\n"
     .string "clogging up the ROUTES with our\l"
-    .string "super sweet GRIMERS and KOFFINGS.\p"
+    .string "super sweet GRIMER and KOFFING.\p"
     .string "They ran most of us out of town.\p"
     .string "But I'm still here being my\n"
     .string "regular unpleasant self!$"
