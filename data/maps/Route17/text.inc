@@ -9,9 +9,7 @@ Route17_Text_ChadDefeat::
 
 Route17_Text_ChadPostBattle::
     .string "Want to know my secret?\n"
-    .string "Never fear a dip!\p"
-    .string "Tuck in low and let the hill do\n"
-    .string "the work!$"
+    .string "Never fear a dip!$"
 
 Route17_Text_IsaiahIntro::
     .string "Uphill, downhill, uphill again! My\n"

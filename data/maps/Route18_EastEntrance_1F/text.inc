@@ -63,7 +63,7 @@ Route18_EastEntrance_1F_Text_TimeClerkNiceJob::
     .string "you have a new time to clock!$"
 
 Route18_EastEntrance_1F_Text_TimeClerkPrizeSalac::
-    .string "Under 0:40.00! A fine first ride!\n"
+    .string "Under 0:40.00! A fine ride!\n"
     .string "Here, take this SALAC BERRY!$"
 
 Route18_EastEntrance_1F_Text_TimeClerkPrizeQuickBalls::
@@ -73,8 +73,9 @@ Route18_EastEntrance_1F_Text_TimeClerkPrizeQuickBalls::
     .string "Take these QUICK BALLS!$"
 
 Route18_EastEntrance_1F_Text_TimeClerkPrizeHelmet::
-    .string "Under 0:25.00! Not bad at all.\n"
-    .string "Here, take this ROCKY HELMET!$"
+    .string "Under 0:25.00! Not bad at all.\p"
+    .string "Here, you've earned this\n"
+    .string "ROCKY HELMET!$"
 
 Route18_EastEntrance_1F_Text_TimeClerkPrizeNinjask::
     .string "Under 0:23.00! Now that's real\n"
@@ -101,7 +102,9 @@ Route18_EastEntrance_1F_Text_TimeClerkPrizeMasterBall::
     .string "Under 0:19.00?! That's the fastest\n"
     .string "I've ever clocked!\p"
     .string "I've been saving this for a rider\n"
-    .string "like you. It's a MASTER BALL!$"
+    .string "like you.\p"
+    .string "We received it from SILPH CO.\n"
+    .string "It's a MASTER BALL!$"
 
 Route18_EastEntrance_1F_Text_TimeClerkConsolation::
     .string "No new prize this time, but every\n"
@@ -126,6 +129,6 @@ Route18_EastEntrance_1F_Text_PrizeList::
     .string "Under 0:25.00: ROCKY HELMET\n"
     .string "Under 0:23.00: a rare POKéMON\p"
     .string "Under 0:21.00: CHOICE SCARF\n"
-    .string "Under 0:19.00: MASTER BALL\p"
+    .string "Under 0:19.00: ?????\p"
     .string "Every other finish: a TIMER BALL.\n"
     .string "One of each prize per rider!$"

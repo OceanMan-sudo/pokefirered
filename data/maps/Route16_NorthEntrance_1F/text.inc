@@ -68,8 +68,10 @@ Route16_NorthEntrance_1F_Text_ClerkExplainGears::
     .string "CYCLING ROAD's slope, so B won't\l"
     .string "shift gears there.\p"
     .string "Oh, and talk to me again once\n"
-    .string "you're ready. I've got something\l"
-    .string "special for CYCLING ROAD!$"
+    .string "you're comfortable on that\l"
+    .string "upgraded bike.\p"
+    .string "I've got something special for\n"
+    .string "CYCLING ROAD!$"
 
 Route16_NorthEntrance_1F_Text_TrialOffer::
     .string "Ready to put those gears to the\n"
@@ -85,8 +87,8 @@ Route16_NorthEntrance_1F_Text_TrialOffer::
     .string "Want to give it a try?$"
 
 Route16_NorthEntrance_1F_Text_TrialOfferAgain::
-    .string "Back for another TIME TRIAL?\n"
-    .string "Want to give it a try?$"
+    .string "Hey, there! Back for another\n"
+    .string "TIME TRIAL?$"
 
 Route16_NorthEntrance_1F_Text_TrialStartingLine::
     .string "Then let's get you to the\n"

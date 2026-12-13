@@ -22,6 +22,8 @@
 
 ## Waiting on the owner
 
+- **When the owner starts a new save to retest: remind him to increase the Bag space** (bigger Items pocket; moves the save layout, so only with a new save. Details in [the time trial notes](docs/owner_notes/2026-12-12_time_trial.md#after-testing-owner-12-december-evening)) (owner, 12 December).
+
 - Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
 - Ability changer: repurpose the Celadon Poké Ball shop or make a new shop for it (owner, 6 December).
 
