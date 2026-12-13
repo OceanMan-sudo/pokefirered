@@ -40,7 +40,7 @@ Route18_Text_CyclingRoadSign::
 
 Route18_Text_ButchTwerp::
     .string "BUTCH: Well, well. If it isn't that\n"
-    .string "kid who keeps showing up.$"
+    .string "kid who keeps wrecking our plans!$"
 
 Route18_Text_CassidyBusiness::
     .string "CASSIDY: You followed us all this\n"
