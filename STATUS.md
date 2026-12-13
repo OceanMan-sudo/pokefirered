@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Cycling Road (12 December).** Routes 16 and 17, BUTCH & CASSIDY, the bike gears and the time trial tested; **Route 18 put in** ([notes](docs/owner_notes/2026-12-12_route18.md)). |
-| Next step | **Owner tests Routes 16–18 together** (steps and team in [TODO.md](TODO.md#waiting-to-be-tested)); time trial build checks also still open ([notes](docs/owner_notes/2026-12-12_time_trial.md)). Gatehouses after that. |
-| Last finished | **Route 18** (12 December, not yet tested, [notes](docs/owner_notes/2026-12-12_route18.md)): BIRD KEEPER teams and lines, JACOB rematches, new grass, the DUNSPARCE "DRILLER" trade for a GRANBULL, gatehouse NPCs |
+| Current focus | **Fuchsia City next** (owner, in a new chat). Cycling Road and Routes 16–18 are done and tested (12 December). |
+| Next step | **Fuchsia City** (owner: new chat). |
+| Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress
 
