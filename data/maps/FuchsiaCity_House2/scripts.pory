@@ -16,7 +16,7 @@ script FuchsiaCity_House2_EventScript_FishingGurusBrother {
     setvar(VAR_0x8004, SPECIES_FEEBAS)
     specialvar(VAR_RESULT, IsSpeciesCaught)
     if (var(VAR_RESULT) == TRUE) {
-        msgbox(format("Well, I'll be! You fished up a FEEBAS from my pond!\\pMy friends and I have been trying for years… You truly are a master fisherman!\\pHere, you've earned these."))
+        msgbox(format("Well, I'll be! You fished up a FEEBAS from my pond!\pMy friends and I have been trying for years… You truly are a master fisherman!\pHere, you've earned these."))
         checkitemspace(ITEM_DIVE_BALL, 10)
         if (var(VAR_RESULT) == FALSE) {
             msgbox(format("Oh, your BAG is full. Come back once you've made some room."))
@@ -29,7 +29,7 @@ script FuchsiaCity_House2_EventScript_FishingGurusBrother {
         release
         end
     }
-    msgbox(format("Welcome to the FISHING HOUSE! I'm the FISHING GURU around these parts.\\pThe others tell me you're a pretty solid fisherman. But how about pushing yourself a little further?\\pThat pond right outside my house… Folks say there's something special swimming in it. Something most anglers never get to see.\\pAll they ever pull up is GOLDEEN, and they give up.\\pBut patience is a fisherman's best friend. Bring me proof, and I'll make it worth your while."))
+    msgbox(format("Welcome to the FISHING HOUSE! I'm the FISHING GURU around these parts.\pThe others tell me you're a pretty solid fisherman. But how about pushing yourself a little further?\pThat pond right outside my house… Folks say there's something special swimming in it. Something most anglers never get to see.\pAll they ever pull up is GOLDEEN, and they give up.\pBut patience is a fisherman's best friend. Bring me proof, and I'll make it worth your while."))
     release
     end
 }
