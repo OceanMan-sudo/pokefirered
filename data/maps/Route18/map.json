@@ -194,6 +194,87 @@
       "var": "VAR_BIKE_PARTS_QUEST",
       "var_value": "1",
       "script": "Route18_EventScript_BikeThievesTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTriggerSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTriggerSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTriggerSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTriggerSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTriggerSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTriggerSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTriggerSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTriggerSouth"
+    },
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTriggerSouth"
     }
   ],
   "bg_events": [

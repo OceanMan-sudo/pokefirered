@@ -67,6 +67,34 @@ Route18_EventScript_BikeThievesStepLeft::
 	goto Route18_EventScript_BikeThievesApproach
 	end
 
+@ Triggered on row 6 between x 8 and 16, coming up from the Route 18 side (owner, 12 December): they already
+@ face down, so they only get a "!", and the player rides to the nearer ROCKET, (11, 6) or (12, 6), facing up
+Route18_EventScript_BikeThievesTriggerSouth::
+	lockall
+	call Route18_EventScript_BikeThievesNotice
+	getplayerxy VAR_0x8004, VAR_0x8005
+Route18_EventScript_BikeThievesApproachSouth::
+	goto_if_lt VAR_0x8004, 11, Route18_EventScript_BikeThievesStepRightSouth
+	goto_if_gt VAR_0x8004, 12, Route18_EventScript_BikeThievesStepLeftSouth
+	applymovement OBJ_EVENT_ID_PLAYER, Route18_Movement_FaceUp
+	waitmovement 0
+	goto Route18_EventScript_BikeThievesTalk
+	end
+
+Route18_EventScript_BikeThievesStepRightSouth::
+	applymovement OBJ_EVENT_ID_PLAYER, Route18_Movement_StepRight
+	waitmovement 0
+	addvar VAR_0x8004, 1
+	goto Route18_EventScript_BikeThievesApproachSouth
+	end
+
+Route18_EventScript_BikeThievesStepLeftSouth::
+	applymovement OBJ_EVENT_ID_PLAYER, Route18_Movement_StepLeft
+	waitmovement 0
+	subvar VAR_0x8004, 1
+	goto Route18_EventScript_BikeThievesApproachSouth
+	end
+
 @ Talking to either of them does the same
 Route18_EventScript_BikeThieves::
 	lockall
@@ -121,14 +149,24 @@ Route18_EventScript_BikeThievesBeaten::
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route18_Text_ButchItsButchAgain
 	closemessage
+	@ If the player stands below them (row 6 or lower), they go east along row 5 and down past the fence instead
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ge VAR_0x8005, 6, Route18_EventScript_BikeThievesFleeEast
 	applymovement LOCALID_ROUTE18_CASSIDY, Route18_Movement_CassidyFlee
 	applymovement LOCALID_ROUTE18_BUTCH, Route18_Movement_ButchFlee
+Route18_EventScript_BikeThievesFleeDone::
 	waitmovement LOCALID_ROUTE18_CASSIDY
 	removeobject LOCALID_ROUTE18_CASSIDY
 	waitmovement LOCALID_ROUTE18_BUTCH
 	removeobject LOCALID_ROUTE18_BUTCH
 	textcolor NPC_TEXT_COLOR_DEFAULT
 	releaseall
+	end
+
+Route18_EventScript_BikeThievesFleeEast::
+	applymovement LOCALID_ROUTE18_CASSIDY, Route18_Movement_CassidyFleeEast
+	applymovement LOCALID_ROUTE18_BUTCH, Route18_Movement_ButchFleeEast
+	goto Route18_EventScript_BikeThievesFleeDone
 	end
 
 Route18_Movement_StepDownFaceDown::
@@ -158,6 +196,41 @@ Route18_Movement_ButchFlee::
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+@ Player below them: CASSIDY (12, 5) leads east along row 5 to x 16 (the fence ends there), down to row 7, then east off screen
+Route18_Movement_CassidyFleeEast::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+Route18_Movement_ButchFleeEast::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right

@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Cycling Road extras (12 December).** Routes 16 and 17 tested; BUTCH & CASSIDY and the bike gears built (not yet tested); next the time trial, then Route 18. |
-| Next step | **Retest BUTCH & CASSIDY** (12 December fixes, [notes](docs/owner_notes/2026-12-12_butch_cassidy.md)): in the Route 16 gatehouse the player now walks to the carpet centre (6, 12) facing up before the scene and the ROCKETS leave along row 10; after the Route 18 battle the player should ride normally (BUG-22: the battle turned the player into an ordinary NPC). Then the time trial and Route 18. |
+| Next step | **Retest BUTCH & CASSIDY** (12 December fixes, [notes](docs/owner_notes/2026-12-12_butch_cassidy.md)): in the Route 16 gatehouse the player now walks to the carpet centre (6, 12) facing up before the scene and the ROCKETS leave along row 10; after the Route 18 battle the player should ride normally (BUG-22: the battle turned the player into an ordinary NPC). Route 18 now also triggers from below (row 6, coming from the Route 18 side); test both directions. Then the time trial and Route 18. |
 | Last finished | **BUTCH & CASSIDY and the bike gears** ([notes](docs/owner_notes/2026-12-12_butch_cassidy.md)); not yet tested |
 
 ## Learnset progress
