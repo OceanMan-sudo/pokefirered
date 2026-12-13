@@ -29,8 +29,6 @@ Does not evolve.
 |---|---|---|---|
 | Route 5 | Grass | 16 | 10% |
 
-- In-game trade for Golduck
-
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

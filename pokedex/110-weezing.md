@@ -31,7 +31,6 @@
 | Pokémon Mansion 2F | Grass | 32 | 5% |
 | Pokémon Mansion 3F | Grass | 32 | 5% |
 | Pokémon Mansion B1F | Grass | 32 | 5% |
-| Route 18 | Grass | 29 | 1% |
 
 ## Level-up moves
 
