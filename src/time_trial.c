@@ -172,6 +172,13 @@ static void UpdateHud(bool8 locked)
     cs = FramesToCs(VarGet(VAR_TIME_TRIAL_TIME));
     if (!sHudShown)
     {
+        // After the field is set up again (returning from a menu screen, a battle or loading a save)
+        // wait until the player has control before making the box: the start menu may be open again
+        // on top of it (backing out of the POKéMON screen), or the Quest Log's ending may still be
+        // clearing its bars across the top rows (owner's test, 12 December). The countdown is the
+        // exception, so the box shows 0:00.00 before GO.
+        if (locked && VarGet(VAR_TIME_TRIAL_STATE) != TIME_TRIAL_STARTING)
+            return;
         sHudWindowId = AddWindow(&sTimerWindowTemplate);
         if (sHudWindowId == WINDOW_NONE)
             return;
