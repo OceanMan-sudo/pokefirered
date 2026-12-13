@@ -97,6 +97,7 @@ static const u8 sTextColorTable[] =
     [OBJ_EVENT_GFX_JAMES / 2]                   = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_FEMALE), // OBJ_EVENT_GFX_JESSIE
     [OBJ_EVENT_GFX_KOFFING / 2]                 = COLORS(NPC_TEXT_COLOR_MON, NPC_TEXT_COLOR_FEMALE), // OBJ_EVENT_GFX_CLAIR
     [OBJ_EVENT_GFX_CYCLIST_M / 2]               = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_FEMALE), // OBJ_EVENT_GFX_CYCLIST_F
+    [OBJ_EVENT_GFX_RICH_BOY / 2]                = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_MALE), // (177 unused)
 };
 
 void DynamicPlaceholderTextUtil_Reset(void)
