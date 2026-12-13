@@ -141,7 +141,7 @@ FuchsiaCity_EventScript_OmanyteSign::
 script LedgeGuy {
     lock
     faceplayer
-    msgbox(format("Don't you just hate that ledge there? We could get rid of it but...honestly it's just way funnier leaving it there."))
+    msgbox(format("Don't you just hate that ledge there? We could get rid of it but… honestly it's just way funnier leaving it there."))
 release
 end
 }
@@ -154,17 +154,15 @@ script DomeHater {
         msgbox(format("LORD HELIX! To think they could confine a creature of your magnitude to such a space!"))
     } else {
         faceplayer
-        msgbox(format("There's something about this FOSSIL POKéMON that just doesn't sit right with me..."))
+        msgbox(format("There's something about this FOSSIL POKéMON that just doesn't sit right with me…"))
     }
 release
 end
 }
 
 script FirstItem {
-    lock
-giveitem(ITEM_NEST_BALL, 1)
-removeobject(15)
-            setflag(FLAG_0x0B5)
-release
-end
+    # Normal item ball: keeps the ball on the map if the bag is full.
+    # The object's own flag (FLAG_0x0B5 in map.json) is set when picked up.
+    finditem(ITEM_NEST_BALL)
+    end
 }

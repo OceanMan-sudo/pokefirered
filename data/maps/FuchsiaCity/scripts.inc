@@ -310,24 +310,16 @@ DomeHater_2:
 
 
 FirstItem::
-# 164 "data/maps/FuchsiaCity/scripts.pory"
-	lock
-# 165 "data/maps/FuchsiaCity/scripts.pory"
-	giveitem ITEM_NEST_BALL, 1
 # 166 "data/maps/FuchsiaCity/scripts.pory"
-	removeobject 15
-# 167 "data/maps/FuchsiaCity/scripts.pory"
-	setflag FLAG_0x0B5
-# 168 "data/maps/FuchsiaCity/scripts.pory"
-	release
+	finditem ITEM_NEST_BALL
 	end
 
 
 LedgeGuy_Text_0:
 # 144 "data/maps/FuchsiaCity/scripts.pory"
 	.string "Don't you just hate that ledge\n"
-	.string "there? We could get rid of it\l"
-	.string "but...honestly it's just way funnier\l"
+	.string "there? We could get rid of it but…\l"
+	.string "honestly it's just way funnier\l"
 	.string "leaving it there.$"
 
 DomeHater_Text_0:
@@ -340,4 +332,4 @@ DomeHater_Text_1:
 # 157 "data/maps/FuchsiaCity/scripts.pory"
 	.string "There's something about this FOSSIL\n"
 	.string "POKéMON that just doesn't sit right\l"
-	.string "with me...$"
+	.string "with me…$"
