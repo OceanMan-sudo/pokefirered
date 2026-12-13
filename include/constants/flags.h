@@ -622,7 +622,7 @@
 #define FLAG_GOT_TM39_FROM_BROCK                         0x254
 #define FLAG_GOT_SUPER_ROD                               0x255
 #define FLAG_GOT_TM30_FROM_OAKS_AIDE                     0x256 // was FLAG_GOT_EXP_SHARE_FROM_OAKS_AIDE; Route 15 gatehouse aide gives TM30 now
-#define FLAG_DID_MARC_TRADE                              0x257
+#define FLAG_DID_MARC_TRADE                              0x257 // now the DUNSPARCE "DRILLER" trade (Route 18 gatehouse)
 #define FLAG_BEAT_RIVAL_IN_OAKS_LAB                      0x258
 #define FLAG_GOT_TM06_FROM_KOGA                          0x259
 #define FLAG_0x25A                                       0x25A

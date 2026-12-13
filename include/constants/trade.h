@@ -15,7 +15,7 @@
 #define INGAME_TRADE_PIER      2  // was INGAME_TRADE_NIDORAN: SAIGE's SEEL "PIER" for a MARILL (Underground Path north entrance)
 #define INGAME_TRADE_SNEASEL   3  // was INGAME_TRADE_FARFETCHD: ELYSSA's SNEASEL "FEINT" (QUICK CLAW) for a FARFETCH'D (Vermilion house)
 #define INGAME_TRADE_NIDORINOA 4  // Nidorino or Nidorina depending on version
-#define INGAME_TRADE_LICKITUNG 5
+#define INGAME_TRADE_DUNSPARCE 5  // was INGAME_TRADE_LICKITUNG: HADEN's DUNSPARCE "DRILLER" for a GRANBULL (Route 18 gatehouse 2F)
 #define INGAME_TRADE_ELECTRODE 6
 #define INGAME_TRADE_TANGELA   7
 #define INGAME_TRADE_SEEL      8

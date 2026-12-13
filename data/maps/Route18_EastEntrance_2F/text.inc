@@ -8,3 +8,19 @@ Route18_EastEntrance_2F_Text_PeopleSwimming::
     .string "to show…\p"
     .string "There are people swimming.$"
 
+Route18_EastEntrance_2F_Text_RichBoy::
+    .string "The SAFARI ZONE is famous all over\n"
+    .string "the world for its rare POKéMON.\p"
+    .string "Heading to FUCHSIA CITY to try\n"
+    .string "your luck?$"
+
+Route18_EastEntrance_2F_Text_Lass::
+    .string "I'm not sure why all of the BIRD\n"
+    .string "KEEPERS lost their marbles, and at\l"
+    .string "this point I'm too scared to ask…$"
+
+Route18_EastEntrance_2F_Text_Youngster::
+    .string "My best time on CYCLING ROAD is\n"
+    .string "just under 24 seconds!\p"
+    .string "I hear there's an amazing prize if\n"
+    .string "you beat 19 seconds!$"

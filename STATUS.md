@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Cycling Road (12 December).** Routes 16 and 17, BUTCH & CASSIDY, the bike gears and the time trial tested; Route 18 next. |
-| Next step | **Route 18** (owner: in a new chat). The time trial is done and tested (save and reload too); still to check in a build: the timer box fix after the POKéMON screen and after loading, the six tiers, the counter note, CYCLIST CHAD and the last line edits ([TODO.md](TODO.md#waiting-to-be-tested), [notes](docs/owner_notes/2026-12-12_time_trial.md)). |
-| Last finished | **Cycling Road time trial** ([notes](docs/owner_notes/2026-12-12_time_trial.md)): tested 12 December, then six prize tiers, a TIMER BALL for runs with no prize, a prize note on the Route 18 gatehouse counter and Route 17 CYCLIST CHAD added |
+| Current focus | **Cycling Road (12 December).** Routes 16 and 17, BUTCH & CASSIDY, the bike gears and the time trial tested; **Route 18 put in** ([notes](docs/owner_notes/2026-12-12_route18.md)). |
+| Next step | **Route 18 grass**: the owner's table adds up to 90%; waiting to hear where the last 10% goes. Then the owner tests Routes 16–18 together. `pokedex/` not yet rerun for the DUNSPARCE trade (shallow clone; do it with the grass). Time trial build checks still open ([TODO.md](TODO.md#waiting-to-be-tested), [notes](docs/owner_notes/2026-12-12_time_trial.md)). |
+| Last finished | **Route 18 trainers, gatehouse NPCs and the DUNSPARCE "DRILLER" trade** (12 December, not yet tested) |
 
 ## Learnset progress
 

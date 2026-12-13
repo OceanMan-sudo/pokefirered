@@ -324,7 +324,7 @@ For each area:
 | Route 15 | Teams changed 0/11, Lv 25–33; wild tables changed 1/1, Lv 22–30; 1 new map | ☐ | ☐ | ☐ |
 | Route 16 | Teams changed 4/5 (12 December, [notes](docs/owner_notes/2026-12-12_route16.md)), Lv 29–33; LAO and KOJI removed; new grass table (Lv 18–25); AMULET COIN for 20 species; gatehouses wait for the Cycling Road extras | ☐ | ☐ | ☐ |
 | Route 17 | Teams changed 8/8 (12 December, [notes](docs/owner_notes/2026-12-12_route17.md)), Lv 30–33; five CYCLISTS; RAUL and COREY removed; obstacle course; new grass (Lv 24–27) | ☐ | ☐ | ☐ |
-| Route 18 | Teams changed 0/3, Lv 26–34; wild tables changed 1/1, Lv 20–29 | ☐ | ☐ | ☐ |
+| Route 18 | Teams changed 3/3, Lv 35–37; wild tables changed 1/1, Lv 20–29 (owner's new table waiting, [notes](docs/owner_notes/2026-12-12_route18.md)); trade DUNSPARCE for GRANBULL | ☐ | ☐ | ☐ |
 | Fuchsia City | **Remind the owner: decide where the move relearner goes; Cerulean's was removed on 1 December and Fuchsia House 3 is now the only one (if not done yet).** Teams changed 1/7, Lv 31–43; wild tables changed 0/1 **The VS SEEKER's third rematch tier opens on reaching Fuchsia: update those teams then.** | ☐ | ☐ | ☐ |
 | Safari Zone | Wild tables changed 0/4, Lv 22–33; **remind: swap the QUICK CLAW item ball (north area) for another item? ELYSSA's SNEASEL now holds one (the school teacher gives a SOOTHE BELL since 3 December)** | ☐ | ☐ | — |
 | Saffron City | Teams changed 5/17, Lv 31–44; 1 new map | ☐ | — | ☐ |

@@ -101,10 +101,12 @@ static const struct InGameTrade sInGameTrades[] = {
         .requestedSpecies = SPECIES_NIDORINA
 #endif
     }, 
-    [INGAME_TRADE_LICKITUNG] = 
+    // Route 18 gatehouse 2F, HADEN: his DUNSPARCE "DRILLER" for your GRANBULL
+    // (owner, 12 December; was LICKITUNG "MARC" for a GOLDUCK / SLOWBRO). Same in both versions.
+    [INGAME_TRADE_DUNSPARCE] = 
     {
-        .nickname = _("MARC"),
-        .species = SPECIES_LICKITUNG,
+        .nickname = _("DRILLER"),
+        .species = SPECIES_DUNSPARCE,
         .ivs = {24, 19, 21, 15, 23, 21},
         .abilityNum = 0,
         .otId = 1239,
@@ -115,11 +117,7 @@ static const struct InGameTrade sInGameTrades[] = {
         .otName = _("HADEN"),
         .otGender = MALE,
         .sheen = 10,
-#if defined(FIRERED)
-        .requestedSpecies = SPECIES_GOLDUCK
-#elif defined(LEAFGREEN)
-        .requestedSpecies = SPECIES_SLOWBRO
-#endif
+        .requestedSpecies = SPECIES_GRANBULL
     }, 
     [INGAME_TRADE_ELECTRODE] = 
     {

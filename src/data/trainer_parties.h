@@ -3535,20 +3535,25 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperChester[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperWilton[] = {
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_SPEAROW,
+        .lvl = 35,
+        .species = SPECIES_NOCTOWL,
     },
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_FEAROW,
+        .lvl = 35,
+        .species = SPECIES_XATU,
+    },
+    {
+        .iv = 0,
+        .lvl = 35,
+        .species = SPECIES_DODRIO,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperRamiro[] = {
     {
         .iv = 0,
-        .lvl = 34,
+        .lvl = 37,
         .species = SPECIES_DODRIO,
     },
 };
@@ -3556,23 +3561,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperRamiro[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperJacob[] = {
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_SPEAROW,
+        .lvl = 35,
+        .species = SPECIES_MURKROW,
     },
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_SPEAROW,
-    },
-    {
-        .iv = 0,
-        .lvl = 26,
+        .lvl = 35,
         .species = SPECIES_FEAROW,
-    },
-    {
-        .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_SPEAROW,
     },
 };
 
@@ -9913,45 +9908,25 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallCorey2[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperJacob2[] = {
     {
         .iv = 60,
-        .lvl = 28,
+        .lvl = 47,
+        .species = SPECIES_MURKROW,
+    },
+    {
+        .iv = 60,
+        .lvl = 47,
         .species = SPECIES_FEAROW,
-    },
-    {
-        .iv = 60,
-        .lvl = 28,
-        .species = SPECIES_SPEAROW,
-    },
-    {
-        .iv = 60,
-        .lvl = 28,
-        .species = SPECIES_FEAROW,
-    },
-    {
-        .iv = 60,
-        .lvl = 28,
-        .species = SPECIES_SPEAROW,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperJacob3[] = {
     {
         .iv = 80,
-        .lvl = 47,
-        .species = SPECIES_FEAROW,
+        .lvl = 53,
+        .species = SPECIES_MURKROW,
     },
     {
         .iv = 80,
-        .lvl = 47,
-        .species = SPECIES_FEAROW,
-    },
-    {
-        .iv = 80,
-        .lvl = 47,
-        .species = SPECIES_FEAROW,
-    },
-    {
-        .iv = 80,
-        .lvl = 47,
+        .lvl = 53,
         .species = SPECIES_FEAROW,
     },
 };

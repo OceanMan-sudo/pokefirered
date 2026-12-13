@@ -9,10 +9,12 @@ Route18_EastEntrance_2F_EventScript_RightBinoculars::
 	msgbox Route18_EastEntrance_2F_Text_PeopleSwimming, MSGBOX_SIGN
 	end
 
+@ HADEN trades his DUNSPARCE "DRILLER" for a GRANBULL (owner, 12 December; was LICKITUNG "MARC").
+@ FLAG_DID_MARC_TRADE keeps its old name.
 Route18_EastEntrance_2F_EventScript_Haden::
 	lock
 	faceplayer
-	setvar VAR_0x8008, INGAME_TRADE_LICKITUNG
+	setvar VAR_0x8008, INGAME_TRADE_DUNSPARCE
 	call EventScript_GetInGameTradeSpeciesInfo
 	goto_if_set FLAG_DID_MARC_TRADE, Route18_EastEntrance_2F_EventScript_AlreadyTraded
 	msgbox Trade_Text_LookingForMonWannaTradeForMon, MSGBOX_YESNO
@@ -41,4 +43,16 @@ Route18_EastEntrance_2F_EventScript_NotRequestedMon::
 Route18_EastEntrance_2F_EventScript_AlreadyTraded::
 	msgbox Trade_Text_IsntMyOldMonGreat
 	release
+	end
+
+Route18_EastEntrance_2F_EventScript_RichBoy::
+	msgbox Route18_EastEntrance_2F_Text_RichBoy, MSGBOX_NPC
+	end
+
+Route18_EastEntrance_2F_EventScript_Lass::
+	msgbox Route18_EastEntrance_2F_Text_Lass, MSGBOX_NPC
+	end
+
+Route18_EastEntrance_2F_EventScript_Youngster::
+	msgbox Route18_EastEntrance_2F_Text_Youngster, MSGBOX_NPC
 	end

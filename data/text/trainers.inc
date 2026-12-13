@@ -468,18 +468,16 @@ Route17_Text_WilliamRematchIntro::
 	.string "slope. Again!$"
 
 Route18_Text_WiltonRematchIntro::
-	.string "I've been checking every grassy\n"
-	.string "area for new POKéMON.\p"
-	.string "But it's not always easy…$"
+	.string "Back for a rematch? My birds are\n"
+	.string "faster than ever! SCRAW!$"
 
 Route18_Text_RamiroRematchIntro::
-	.string "Koorukukukoo!\n"
-	.string "Is my birdcall getting better?$"
+	.string "SCRAW! We meet again!\n"
+	.string "The flock flies together!$"
 
 Route18_Text_JacobRematchIntro::
-	.string "I warned you before, this is my\n"
-	.string "turf!\p"
-	.string "I don't want you coming around.$"
+	.string "SCRAW! You again?!\n"
+	.string "Attack! ATTACK!$"
 
 Route19_Text_RichardRematchIntro::
 	.string "I'm almost warmed up to go\n"

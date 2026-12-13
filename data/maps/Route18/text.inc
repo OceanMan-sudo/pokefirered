@@ -1,34 +1,38 @@
 Route18_Text_WiltonIntro::
-    .string "I always check every grassy area\n"
-    .string "for new POKéMON.$"
+    .string "Your BIKE is no match for my\n"
+    .string "birds! SCRAW!$"
 
 Route18_Text_WiltonDefeat::
-    .string "Tch!$"
+    .string "Incredible speed!$"
 
 Route18_Text_WiltonPostBattle::
-    .string "I wish I had a BIKE!$"
+    .string "SCRAW! Your speed shall live on\n"
+    .string "in bird lore!$"
 
 Route18_Text_RamiroIntro::
-    .string "Kurukkoo!\n"
-    .string "How do you like my birdcall?$"
+    .string "Birds of a feather SCRAW\n"
+    .string "together!$"
 
 Route18_Text_RamiroDefeat::
-    .string "I had to bug you!$"
+    .string "S-SCRAW!?$"
 
 Route18_Text_RamiroPostBattle::
-    .string "I collect sea POKéMON on weekends\n"
-    .string "because the sea is so close.$"
+    .string "Birds of a feather SCRAW\n"
+    .string "together!\p"
+    .string "…That's how the saying goes,\n"
+    .string "right?$"
 
 Route18_Text_JacobIntro::
-    .string "This is my turf!\n"
-    .string "Get out of here!$"
+    .string "SCRAW!\n"
+    .string "Attack! Attack! Attack!$"
 
 Route18_Text_JacobDefeat::
-    .string "Darn!$"
+    .string "SCRAW?!\n"
+    .string "Retreat! RETREAT!$"
 
 Route18_Text_JacobPostBattle::
-    .string "This is my fave area for catching\n"
-    .string "POKéMON.$"
+    .string "SCRAW! Go for the eyes!\n"
+    .string "SCRAW!$"
 
 Route18_Text_RouteSign::
     .string "ROUTE 18\n"
