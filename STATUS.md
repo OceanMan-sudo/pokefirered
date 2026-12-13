@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Cycling Road extras (12 December).** Routes 16 and 17, BUTCH & CASSIDY and the bike gears tested; next the time trial (owner: in a new chat), then Route 18. |
-| Next step | **Cycling Road time trial** (owner, next chat; idea in [the notes](docs/owner_notes/2026-12-12_butch_cassidy.md) and TODO.md). Quick checks first: CASSIDY's "BOSS", the ROCKETS facing left at the gatehouse's west door, and the gatehouse guard and his no-bike turn-back now two squares left (4, 16). |
+| Next step | **Cycling Road time trial**: design agreed 12 December ([notes](docs/owner_notes/2026-12-12_time_trial.md)); dialogue drafted, waiting for the owner's OK to build. Quick checks still open from the last batch: CASSIDY's "BOSS", the ROCKETS facing left at the gatehouse's west door, and the gatehouse guard and his no-bike turn-back now two squares left (4, 16). |
 | Last finished | **BUTCH & CASSIDY and the bike gears** ([notes](docs/owner_notes/2026-12-12_butch_cassidy.md)); tested 12 December, including BUG-22 and the scene from both sides of Route 18 |
 
 ## Learnset progress

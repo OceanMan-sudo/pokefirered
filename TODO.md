@@ -421,7 +421,7 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 
 Owner, 12 December: do the basic pass of Routes 16–18 (trainers, items, wild tables) first, then these. Details still open are marked.
 
-- **Time trial**: a clerk in the Cycling Road gatehouse at the top starts a clock and the one at the bottom stops it; rewards for beating set times, best time remembered. Plan: a small special that reads the play-time clock at the start and finish (two saved variables). Open: whether battles on the way count toward the time.
+- **Time trial**: design agreed 12 December ([notes](docs/owner_notes/2026-12-12_time_trial.md)): Route 16 CLERK starts it (scripted walk out, 3-2-1-GO), clock pauses whenever the player can't move, finish at Route 17 row 159, new Route 18 clerk takes the time; prizes ROCKY HELMET (0:40), NINJASK Lv 30 (0:28), CHOICE SCARF (0:21). Dialogue drafted, waiting for the owner's OK before building.
 - **BUTCH & CASSIDY theft** and **bike gears**: done 12 December ([notes](docs/owner_notes/2026-12-12_butch_cassidy.md)): they steal the CLERK's BIKE PARTS in the Route 16 gatehouse, double battle on Route 18, the CLERK fits the gears (B switches gear off the slope).
 - Next: the time trial (the CLERK hints at it after the gears).
 
