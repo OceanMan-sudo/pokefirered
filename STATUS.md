@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Kanto pass: Routes 16–18, route by route (12 December).** Route 16 done; CYCLIST and RICH BOY sprites added; Route 17 obstacle course applied (owner tidies it in Porymap, then places the cyclists and sends the Route 17 trainer changes). The owner tests 16–18 together. |
+| Current focus | **Kanto pass: Routes 16–18, route by route (12 December).** Routes 16 and 17 done (not yet tested; the owner tests 16–18 together); Route 18 next, then the gatehouses and the Cycling Road extras. |
 | Next step | **Routes 16, 17 and 18.** First the basic pass (trainers, items, wild tables); after that the Cycling Road extras agreed 12 December: a time trial, a BUTCH & CASSIDY theft chase and a bike gear upgrade as the reward (plan in [TODO.md](TODO.md#cycling-road-extras-agreed-12-december)). Open tests are in [TODO.md](TODO.md#waiting-to-be-tested). |
-| Last finished | **Route 16** ([notes](docs/owner_notes/2026-12-12_route16.md)): trainers, grass and the AMULET COIN aide; not yet tested |
+| Last finished | **Route 17** ([notes](docs/owner_notes/2026-12-12_route17.md)): obstacle course, CYCLIST trainers, grass; not yet tested |
 
 ## Learnset progress
 

@@ -28,7 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 14 | Grass | 24–28 | 20% |
-| Route 17 | Grass | 28–29 | 10% |
+| Route 17 | Grass | 25–27 | 20% |
 | Route 18 | Grass | 25 | 10% |
 | Route 23 | Grass | 40 | 20% |
 | Seven Island Sevault Canyon | Grass | 50 | 10% |

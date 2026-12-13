@@ -87,6 +87,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 
 ## Claude-assisted changes (`claude-edits`)
 
+- **Route 17 trainers and grass (12 December, not yet tested, owner's plan, [notes](docs/owner_notes/2026-12-12_route17.md)):** VIRGIL is CYCLIST VIRGINIA, BILLY is CYCLIST BIANCA, ISAIAH and NIKOLAS CYCLISTS, with new teams and lines; JAMAL, ZEEK, JAXON and WILLIAM new teams (ZEEK and WILLIAM new lines); RAUL and COREY removed; ISAIAH 2 and JAXON 2 rematch teams; new grass (Doduo, Ponyta, Raticate, Fearow, Koffing, 20% each).
 - **Route 17 obstacle course (12 December, not yet tested, [draft](docs/owner_notes/2026-12-12_route17_course_draft.png)):** rows 30–122 of Cycling Road rebuilt: fence slalom, pond chicane, tall-grass vs fence-weave fork, dead-end pocket with the hidden RARE CANDY; signs and three hidden items moved.
 - **RICH BOY sprite (12 December, not yet tested):** Emerald's RICH BOY overworld (`OBJ_EVENT_GFX_RICH_BOY`, shared white palette) replaces the YOUNGSTER sprite for DAN (Route 25), JUSTIN (Route 12) and CHESTER (Route 15).
 - **CYCLIST sprites (12 December, not yet tested):** new overworld sprites `OBJ_EVENT_GFX_CYCLIST_M` (gold helmet, shared blue palette) and `_F` (shared pink palette) from Pokémon Emerald, for use in Porymap; trainer class TRIATHLETE renamed CYCLIST, with the RS cycling triathlete battle pictures.

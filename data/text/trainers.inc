@@ -437,23 +437,24 @@ Route17_Text_RaulRematchIntro::
 	.string "quick in battling kids.$"
 
 Route17_Text_IsaiahRematchIntro::
-	.string "I'm mighty proud of my bod, kiddo.\n"
-	.string "Come on!$"
+	.string "Back on the hill? My cardio's even\n"
+	.string "better now!$"
 
 Route17_Text_VirgilRematchIntro::
-	.string "You out for a stroll?$"
+	.string "The sea breeze brought you back!\n"
+	.string "Let's ride!$"
 
 Route17_Text_BillyRematchIntro::
-	.string "We're BIKERS!\n"
-	.string "We rule the roads, man!$"
+	.string "Another time trial? I've been\n"
+	.string "shaving seconds off!$"
 
 Route17_Text_NikolasRematchIntro::
-	.string "VOLTORB's going to seriously\n"
-	.string "electrify you today!$"
+	.string "I've been practicing my lines.\n"
+	.string "Ready to lose some time?$"
 
 Route17_Text_ZeekRematchIntro::
-	.string "I leveled up my POKéMON, but it\n"
-	.string "absolutely won't evolve. Why?$"
+	.string "You again? This time the BIKE is\n"
+	.string "mine!$"
 
 Route17_Text_JamalRematchIntro::
 	.string "Gaah! I really need to exercise\n"
@@ -467,8 +468,8 @@ Route17_Text_JaxonRematchIntro::
 	.string "How's it handle?$"
 
 Route17_Text_WilliamRematchIntro::
-	.string "Get lost, kid!\n"
-	.string "I'm bushed!$"
+	.string "Last stop before the end of the\n"
+	.string "slope. Again!$"
 
 Route18_Text_WiltonRematchIntro::
 	.string "I've been checking every grassy\n"

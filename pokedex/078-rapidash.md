@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Route 17 | Grass | 30 | 1% |
+Not found in the wild in FireRed. Evolve Ponyta.
 
 ## Level-up moves
 

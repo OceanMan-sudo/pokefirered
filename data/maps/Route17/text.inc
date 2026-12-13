@@ -12,55 +12,68 @@ Route17_Text_RaulPostBattle::
     .string "up and selling them.$"
 
 Route17_Text_IsaiahIntro::
-    .string "I'm mighty proud of my bod, kiddo.\n"
-    .string "Come on!$"
+    .string "Uphill, downhill, uphill again! My\n"
+    .string "cardio has never been better!$"
 
 Route17_Text_IsaiahDefeat::
-    .string "Whoo!$"
+    .string "Huff… huff… Out of breath…$"
 
 Route17_Text_IsaiahPostBattle::
-    .string "I could belly-bump you outta\n"
-    .string "here!$"
+    .string "I ride this slope up and down ten\n"
+    .string "times a day.\p"
+    .string "Next time, my lungs AND my POKéMON\n"
+    .string "will be ready!$"
 
 Route17_Text_VirgilIntro::
-    .string "You heading to FUCHSIA?$"
+    .string "Smell that salty sea breeze?\n"
+    .string "Nothing beats a ride along the\l"
+    .string "ocean!$"
 
 Route17_Text_VirgilDefeat::
-    .string "Crash and burn!$"
+    .string "Blown away by the breeze!$"
 
 Route17_Text_VirgilPostBattle::
-    .string "I love racing downhill!$"
+    .string "I ride CYCLING ROAD every day just\n"
+    .string "for the sea air.\p"
+    .string "It's better for you than any\n"
+    .string "POTION!$"
 
 Route17_Text_BillyIntro::
-    .string "We're BIKERS!\n"
-    .string "We rule the roads, man!$"
+    .string "Ooh, are you doing a time trial\n"
+    .string "too? Let's see if you can keep up!$"
 
 Route17_Text_BillyDefeat::
-    .string "Smoked!$"
+    .string "There goes my personal best!$"
 
 Route17_Text_BillyPostBattle::
-    .string "Are you looking for adventure?$"
+    .string "Battles eat up your time.\p"
+    .string "The fastest riders pick lines that\n"
+    .string "dodge TRAINERS!$"
 
 Route17_Text_NikolasIntro::
-    .string "Let VOLTORB electrify you!$"
+    .string "Holding down won't win you a good\n"
+    .string "time. Going fast takes real skill!$"
 
 Route17_Text_NikolasDefeat::
     .string "Grounded out!$"
 
 Route17_Text_NikolasPostBattle::
-    .string "I got my VOLTORB at the abandoned\n"
-    .string "POWER PLANT.$"
+    .string "Pick your line before the slope\n"
+    .string "picks it for you.\p"
+    .string "That's the secret to a better\n"
+    .string "time!$"
 
 Route17_Text_ZeekIntro::
-    .string "I leveled up my POKéMON, but it\n"
-    .string "won't evolve. Why?$"
+    .string "Nice wheels, kid. How about you\n"
+    .string "hand over that BIKE and your\l"
+    .string "wallet?$"
 
 Route17_Text_ZeekDefeat::
     .string "Why, you!$"
 
 Route17_Text_ZeekPostBattle::
-    .string "Maybe some POKéMON need element\n"
-    .string "STONES to evolve.$"
+    .string "Fine, keep your stuff! I'll jump\n"
+    .string "the next rider who comes by…$"
 
 Route17_Text_JamalIntro::
     .string "I need a little exercise!$"
@@ -92,14 +105,16 @@ Route17_Text_JaxonPostBattle::
     .string "The slope makes it hard to steer.$"
 
 Route17_Text_WilliamIntro::
-    .string "Get lost, kid!\n"
-    .string "I'm bushed!$"
+    .string "You made it to the bottom of the\n"
+    .string "slope. Too bad I'm the last one\l"
+    .string "standing in your way!$"
 
 Route17_Text_WilliamDefeat::
-    .string "Are you satisfied?$"
+    .string "End of the road for me…$"
 
 Route17_Text_WilliamPostBattle::
-    .string "I need to catch a few z's!$"
+    .string "FUCHSIA's just past the gate. Go\n"
+    .string "on, get outta here!$"
 
 Route17_Text_WatchOutForDiscardedItems::
     .string "It's a notice.\p"

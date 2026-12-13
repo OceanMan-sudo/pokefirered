@@ -638,7 +638,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Route 14 | Grass in the east meadow, (17–20, 32–37) and (17–20, 49–54), placed by the owner 10 December. A joke bird route. **Grass:** Pidgey 18–22 20%, Spearow 18–22 20%, Pidgeotto 24–28 20%, Fearow 24–28 20%, Doduo 20–26 10%, Dodrio 24–28 10% (GIRAFARIG, FURRET, LEDIAN, DITTO and the NIDO pair left 10 December; the owner will put GIRAFARIG in the Safari Zone) |
 | Route 15 | **Grass/floor:** Gloom 24, Weepinbell 24, Gligar 22–26, Pidgeotto 25–27, Ditto 25, Mr. Mime 28–30 |
 | Route 16 | **Grass/floor:** Pidgey 18–20, Meowth 18–20, Pidgeotto 18–23, Snubbull 18–20, Persian 24, Granbull 24, Eevee 22–25 (12 December) |
-| Route 17 | **Grass/floor:** Ponyta 20, Doduo 24–26, Koffing 22–25, Raticate 25–27, Fearow 28–29, Rapidash 30 |
+| Route 17 | **Grass/floor:** Doduo 24–26, Ponyta 24–26, Raticate 25–27, Fearow 25–27, Koffing 24–26 (12 December) |
 | Route 18 | **Grass/floor:** Koffing 20–22, Doduo 24–26, Raticate 25–29, Fearow 25, Ariados 26–28, Dodrio 27–29, Weezing 29 |
 | Route 21 North | **Grass/floor:** Tangela 22–28, Pidgeotto 25, Poliwhirl 22–28, Kangaskhan 29, Dunsparce 25–28<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Krabby 5–15, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
 | Route 22 | **Grass/floor:** Nidoran♀ 3, Nidoran♂ 3, Mankey 4, Hoppip 2, Spearow 2–5, Jigglypuff 5<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
