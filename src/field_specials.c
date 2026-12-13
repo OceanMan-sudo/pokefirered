@@ -102,7 +102,8 @@ void ShowDiploma(void)
 
 void ForcePlayerOntoBike(void)
 {
-    if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ON_FOOT)
+    // Mount from any on-foot state, running included (12 December 2026)
+    if (!(gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE | PLAYER_AVATAR_FLAG_SURFING | PLAYER_AVATAR_FLAG_UNDERWATER)))
         SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_MACH_BIKE);
 }
 

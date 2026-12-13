@@ -209,7 +209,13 @@ static void BikeTransition_Downhill(u8 v)
 static void BikeTransition_Uphill(u8 direction)
 {
     if (GetBikeCollision(direction) == COLLISION_NONE)
-        PlayerWalkNormal(direction);
+    {
+        // On the slope, riding sideways is as fast as riding down; only uphill is slow (owner, 12 December 2026)
+        if (direction == DIR_WEST || direction == DIR_EAST)
+            PlayerWalkFaster(direction);
+        else
+            PlayerWalkNormal(direction);
+    }
 }
 
 static u8 GetBikeCollision(u8 direction)

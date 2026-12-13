@@ -327,6 +327,7 @@ EventScript_DebugBeforeWarp::
 
 EventScript_DebugAddBicycle::
 	additem ITEM_BICYCLE
+	setflag FLAG_GOT_BICYCLE
 	return
 
 EventScript_DebugNoWarpSafari::
@@ -530,7 +531,7 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
@@ -538,6 +539,7 @@ EventScript_DebugProgress::
 	goto_if_eq VAR_RESULT, 4, EventScript_DebugChampion
 	goto_if_eq VAR_RESULT, 5, EventScript_DebugJackpots
 	goto_if_eq VAR_RESULT, 6, EventScript_DebugSilphCo
+	goto_if_eq VAR_RESULT, 7, EventScript_DebugCyclingRoadTrainers
 	goto EventScript_DebugMain
 
 EventScript_DebugBadges::
@@ -611,6 +613,23 @@ EventScript_DebugSilphCo::
 	setvar VAR_MAP_SCENE_SILPH_CO_11F, 1
 	setflag FLAG_HIDE_SAFFRON_ROCKETS
 	clearflag FLAG_HIDE_SAFFRON_CIVILIANS
+	goto EventScript_DebugProgressDone
+
+@ Every trainer on Routes 16 and 17 counts as beaten, so Cycling Road can be ridden without battles
+EventScript_DebugCyclingRoadTrainers::
+	settrainerflag TRAINER_CUE_BALL_LUKE
+	settrainerflag TRAINER_BIKER_RUBEN
+	settrainerflag TRAINER_BIKER_HIDEO
+	settrainerflag TRAINER_CUE_BALL_CAMRON
+	settrainerflag TRAINER_YOUNG_COUPLE_LEA_JED
+	settrainerflag TRAINER_BIKER_VIRGIL
+	settrainerflag TRAINER_CUE_BALL_ISAIAH
+	settrainerflag TRAINER_BIKER_BILLY
+	settrainerflag TRAINER_BIKER_NIKOLAS
+	settrainerflag TRAINER_CUE_BALL_JAMAL
+	settrainerflag TRAINER_CUE_BALL_ZEEK
+	settrainerflag TRAINER_BIKER_JAXON
+	settrainerflag TRAINER_BIKER_WILLIAM
 	goto EventScript_DebugProgressDone
 
 EventScript_DebugProgressDone::
@@ -1134,6 +1153,9 @@ DebugMenu_Text_ConfirmChampion::
 
 DebugMenu_Text_AllJackpots::
     .string "ALL JACKPOTS$"
+
+DebugMenu_Text_CyclingRoadTrainers::
+    .string "BEAT RTE 16-17 TRAINERS$"
 
 DebugMenu_Text_ProgressDone::
     .string "Done!$"
