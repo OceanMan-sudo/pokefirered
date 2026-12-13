@@ -2555,15 +2555,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_CueBallCamron),
     },
-    [TRAINER_CUE_BALL_RAUL] = {
-        .trainerClass = TRAINER_CLASS_CUE_BALL,
+    [TRAINER_CYCLIST_CHAD] = {
+        .trainerClass = TRAINER_CLASS_TRIATHLETE,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
-        .trainerPic = TRAINER_PIC_CUE_BALL,
-        .trainerName = _("RAUL"),
+        .trainerPic = TRAINER_PIC_CYCLING_TRIATHLETE_M,
+        .trainerName = _("CHAD"),
         .items = {},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_CueBallRaul),
+        .party = NO_ITEM_DEFAULT_MOVES(sParty_CyclistChad),
     },
     [TRAINER_CUE_BALL_ISAIAH] = {
         .trainerClass = TRAINER_CLASS_TRIATHLETE,

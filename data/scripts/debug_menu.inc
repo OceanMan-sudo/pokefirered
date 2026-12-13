@@ -649,9 +649,9 @@ EventScript_DebugTrialReset::
 	special TimeTrial_DebugReset
 	goto EventScript_DebugProgressDone
 
-@ Cycling Road time trial: best time 0:20.00 (beats every tier), so the ROUTE 18 clerk gives every prize not yet given.
+@ Cycling Road time trial: best time 0:18.00 (beats every tier), so the ROUTE 18 clerk gives every prize not yet given.
 EventScript_DebugTrialBest::
-	setvar VAR_0x8004, 2000
+	setvar VAR_0x8004, 1800
 	special TimeTrial_DebugSetBest
 	goto EventScript_DebugProgressDone
 
@@ -1184,7 +1184,7 @@ DebugMenu_Text_TrialReset::
     .string "TRIAL RESET$"
 
 DebugMenu_Text_TrialBest::
-    .string "TRIAL BEST 0:20$"
+    .string "TRIAL BEST 0:18$"
 
 DebugMenu_Text_CyclingRoadTrainers::
     .string "BEAT RTE 16-17 TRAINERS$"

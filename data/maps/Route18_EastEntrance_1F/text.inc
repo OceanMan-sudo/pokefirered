@@ -62,12 +62,22 @@ Route18_EastEntrance_1F_Text_TimeClerkNiceJob::
     .string "Nice job! Come back anytime if\n"
     .string "you have a new time to clock!$"
 
-Route18_EastEntrance_1F_Text_TimeClerkPrize1::
-    .string "Under 0:40.00! Not bad at all.\n"
+Route18_EastEntrance_1F_Text_TimeClerkPrizeSalac::
+    .string "Under 0:40.00! A fine first ride!\n"
+    .string "Here, take this SALAC BERRY!$"
+
+Route18_EastEntrance_1F_Text_TimeClerkPrizeQuickBalls::
+    .string "Under 0:28.00! You're picking up\n"
+    .string "speed!\p"
+    .string "A fast rider deserves fast BALLS.\n"
+    .string "Take these QUICK BALLS!$"
+
+Route18_EastEntrance_1F_Text_TimeClerkPrizeHelmet::
+    .string "Under 0:25.00! Not bad at all.\n"
     .string "Here, take this ROCKY HELMET!$"
 
-Route18_EastEntrance_1F_Text_TimeClerkPrize2::
-    .string "Under 0:28.00! Now that's real\n"
+Route18_EastEntrance_1F_Text_TimeClerkPrizeNinjask::
+    .string "Under 0:23.00! Now that's real\n"
     .string "speed!\p"
     .string "A cyclist from the faraway HOENN\n"
     .string "region left this POKéMON with me.\p"
@@ -82,10 +92,24 @@ Route18_EastEntrance_1F_Text_TimeClerkPrize2::
 Route18_EastEntrance_1F_Text_TimeClerkTakeCare::
     .string "Take good care of it!$"
 
-Route18_EastEntrance_1F_Text_TimeClerkPrize3::
-    .string "Under 0:21.00?! That's the\n"
-    .string "fastest I've ever clocked!\p"
+Route18_EastEntrance_1F_Text_TimeClerkPrizeScarf::
+    .string "Under 0:21.00?! Now you're really\n"
+    .string "flying!\p"
     .string "You've earned this CHOICE SCARF!$"
+
+Route18_EastEntrance_1F_Text_TimeClerkPrizeMasterBall::
+    .string "Under 0:19.00?! That's the fastest\n"
+    .string "I've ever clocked!\p"
+    .string "I've been saving this for a rider\n"
+    .string "like you. It's a MASTER BALL!$"
+
+Route18_EastEntrance_1F_Text_TimeClerkConsolation::
+    .string "No new prize this time, but every\n"
+    .string "rider gets a TIMER BALL from me!$"
+
+Route18_EastEntrance_1F_Text_TimeClerkConsolationNoRoom::
+    .string "I'd give you a TIMER BALL, but\n"
+    .string "your BAG is full!$"
 
 Route18_EastEntrance_1F_Text_TimeClerkBagFull::
     .string "Your BAG is full! Come back when\n"
@@ -94,3 +118,14 @@ Route18_EastEntrance_1F_Text_TimeClerkBagFull::
 Route18_EastEntrance_1F_Text_TimeClerkNoRoomForMon::
     .string "You've got no room for a POKéMON!\n"
     .string "Come back when you do.$"
+
+Route18_EastEntrance_1F_Text_PrizeList::
+    .string "CYCLING ROAD TIME TRIAL PRIZES\p"
+    .string "Under 0:40.00: SALAC BERRY\n"
+    .string "Under 0:28.00: 10 QUICK BALLS\p"
+    .string "Under 0:25.00: ROCKY HELMET\n"
+    .string "Under 0:23.00: a rare POKéMON\p"
+    .string "Under 0:21.00: CHOICE SCARF\n"
+    .string "Under 0:19.00: MASTER BALL\p"
+    .string "Every other finish: a TIMER BALL.\n"
+    .string "One of each prize per rider!$"

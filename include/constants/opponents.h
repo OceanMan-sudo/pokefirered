@@ -255,7 +255,7 @@
 #define TRAINER_CUE_BALL_KOJI                    249
 #define TRAINER_CUE_BALL_LUKE                    250
 #define TRAINER_CUE_BALL_CAMRON                  251
-#define TRAINER_CUE_BALL_RAUL                    252
+#define TRAINER_CYCLIST_CHAD                     252 // was TRAINER_CUE_BALL_RAUL (removed 12 December); Route 17 (19, 26)
 #define TRAINER_CUE_BALL_ISAIAH                  253
 #define TRAINER_CUE_BALL_ZEEK                    254
 #define TRAINER_CUE_BALL_JAMAL                   255

@@ -2698,16 +2698,21 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallCamron[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_CueBallRaul[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_CyclistChad[] = {
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_MANKEY,
+        .lvl = 32,
+        .species = SPECIES_PONYTA,
     },
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_PRIMEAPE,
+        .lvl = 32,
+        .species = SPECIES_DODRIO,
+    },
+    {
+        .iv = 0,
+        .lvl = 32,
+        .species = SPECIES_DONPHAN,
     },
 };
 

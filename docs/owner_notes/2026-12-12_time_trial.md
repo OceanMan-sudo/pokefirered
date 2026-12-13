@@ -23,3 +23,12 @@
 - Times assume the fast gear (4 frames a tile, as on the slopes; normal gear is 6). Estimated route about 230–260 tiles: a clean fast-gear run about 17–19 s, a relaxed one 25–30 s; tier 1 is generous on purpose for now.
 - No save-layout change: spare variables and flags only (to be listed in FLAGS.md when taken). Debug options: reset the trial, set the best time.
 - Level 30 NINJASK's moves by list order: FURY CUTTER, SCREECH, SWORDS DANCE, AERIAL ACE (ability SPEED BOOST).
+
+## After testing (owner, 12 December evening)
+
+- Tested: clock pauses for wild and trainer battles, the timer box returns on Routes 17–18 with a time not handed in. Owner's best just under 0:21; under 0:28 is very easy. Still to test: save and reload during a run.
+- **Six tiers** (owner): SALAC BERRY under 0:40, 10 QUICK BALLS 0:28, ROCKY HELMET 0:25, NINJASK 0:23, CHOICE SCARF 0:21, MASTER BALL 0:19 (`sTierLimits`, flags in FLAGS.md). A handed-in run that earns no new prize gets a TIMER BALL; with a full Ball pocket the clerk says so and gives none.
+- **Under 0:19 is possible:** the shortest line from the Route 16 door to Route 17's last row is 236 squares with today's map (trainers counted as obstacles), about 940 frames in the fast gear: roughly 15.7 seconds, plus a little for turns on the slope.
+- **Prize clipboard** (owner): `OBJ_EVENT_GFX_CLIPBOARD` at (2, 9) on the south counter of the Route 18 gatehouse, read from (2, 8).
+- Dialogue of both clerks sent to the owner for review (12 December).
+- **Bag space** (owner asked): the Items pocket holds 42 different items (Key Items 30, POKé BALLS 13, TM CASE 58, BERRY POUCH 43). It can be made bigger, but the pockets sit in the middle of the save, so a bigger pocket moves everything after it: existing saves would not load correctly unless a one-time conversion is written. The save has about 150 spare bytes at the end (4 bytes per slot).

@@ -1414,16 +1414,10 @@ Route17_EventScript_WilliamRematch::
 	msgbox Route17_Text_WilliamPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route17_EventScript_Raul::
-	trainerbattle_single TRAINER_CUE_BALL_RAUL, Route17_Text_RaulIntro, Route17_Text_RaulDefeat
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route17_EventScript_RaulRematch
-	msgbox Route17_Text_RaulPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route17_EventScript_RaulRematch::
-	trainerbattle_rematch TRAINER_CUE_BALL_RAUL, Route17_Text_RaulRematchIntro, Route17_Text_RaulDefeat
-	msgbox Route17_Text_RaulPostBattle, MSGBOX_AUTOCLOSE
+@ CYCLIST CHAD (12 December 2026, was RAUL's slot). No VS SEEKER rematch.
+Route17_EventScript_Chad::
+	trainerbattle_single TRAINER_CYCLIST_CHAD, Route17_Text_ChadIntro, Route17_Text_ChadDefeat
+	msgbox Route17_Text_ChadPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route17_EventScript_Isaiah::

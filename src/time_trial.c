@@ -30,15 +30,18 @@ enum {
 #define TIME_TRIAL_FINISH_Y  159    // Route 17's last row (the map is 160 rows tall)
 #define TIME_TRIAL_MAX_CS    59999  // 9:59.99
 #define TIME_TRIAL_MAX_FRAMES 35837 // frames that show as 9:59.99 (59.73 frames a second)
-#define NUM_TIME_TRIAL_TIERS 3
+#define NUM_TIME_TRIAL_TIERS 6
 
-// Prize tiers in hundredths of a second: a best time under the limit earns the prize
-// (provisional, owner, 12 December).
-static const u16 sTierLimits[NUM_TIME_TRIAL_TIERS] = { 4000, 2800, 2100 };
+// Prize tiers in hundredths of a second: a best time under the limit earns the prize, once
+// (owner, 12 December: six tiers after testing). The order matches the Route 18 clerk's script.
+static const u16 sTierLimits[NUM_TIME_TRIAL_TIERS] = { 4000, 2800, 2500, 2300, 2100, 1900 };
 static const u16 sTierFlags[NUM_TIME_TRIAL_TIERS] = {
-    FLAG_GOT_TIME_TRIAL_PRIZE_1,
-    FLAG_GOT_TIME_TRIAL_PRIZE_2,
-    FLAG_GOT_TIME_TRIAL_PRIZE_3,
+    FLAG_GOT_TIME_TRIAL_PRIZE_SALAC,       // 1: SALAC BERRY, under 0:40.00
+    FLAG_GOT_TIME_TRIAL_PRIZE_QUICK_BALLS, // 2: 10 QUICK BALLS, under 0:28.00
+    FLAG_GOT_TIME_TRIAL_PRIZE_HELMET,      // 3: ROCKY HELMET, under 0:25.00
+    FLAG_GOT_TIME_TRIAL_PRIZE_NINJASK,     // 4: NINJASK, under 0:23.00
+    FLAG_GOT_TIME_TRIAL_PRIZE_SCARF,       // 5: CHOICE SCARF, under 0:21.00
+    FLAG_GOT_TIME_TRIAL_PRIZE_MASTER_BALL, // 6: MASTER BALL, under 0:19.00
 };
 
 // Timer box: top right, framed like the Safari Zone box. Its tiles (0x2A0 on) are past every
@@ -267,7 +270,7 @@ static bool8 TierEarned(u8 tier)
     return best != 0 && FramesToCs(best) < sTierLimits[tier];
 }
 
-// VAR_RESULT: the first prize (1-3) the best time has earned but that has not been given, or 0.
+// VAR_RESULT: the first prize (1-6) the best time has earned but that has not been given, or 0.
 void TimeTrial_GetPrizeToGive(void)
 {
     u8 i;
@@ -283,7 +286,7 @@ void TimeTrial_GetPrizeToGive(void)
     gSpecialVar_Result = 0;
 }
 
-// VAR_RESULT: the next tier (1-3) the best time has not reached, with its limit in gStringVar3;
+// VAR_RESULT: the next tier (1-6) the best time has not reached, with its limit in gStringVar3;
 // 0 when every tier is reached.
 void TimeTrial_GetNextTarget(void)
 {

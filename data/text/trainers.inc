@@ -432,10 +432,6 @@ Route16_Text_LeaRematchIntro::
 	.string "LEA: Sometimes, the intensity of\n"
 	.string "our love scares me.$"
 
-Route17_Text_RaulRematchIntro::
-	.string "I told you, there's no getting rich\n"
-	.string "quick in battling kids.$"
-
 Route17_Text_IsaiahRematchIntro::
 	.string "Back on the hill? My cardio's even\n"
 	.string "better now!$"

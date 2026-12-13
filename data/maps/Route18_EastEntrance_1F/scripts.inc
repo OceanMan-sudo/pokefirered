@@ -113,11 +113,14 @@ Route18_EastEntrance_1F_Movement_WalkRight::
 @ Cycling Road time trial (12 December 2026): the clerk behind the south counter (4, 10) takes the
 @ time, keeps the best and gives the prizes; before the trial exists he talks about the BIKE PARTS.
 @ VAR_TIME_TRIAL_STATE 3 = a finished time waiting to be handed in. Clock: src/time_trial.c.
-@ VAR_TEMP_2 is set once a prize has been given during this talk.
+@ VAR_TEMP_2 is set once a prize has been given during this talk; VAR_TEMP_3 when a time was handed in.
+@ Six tiers (owner, 12 December), in the order of sTierLimits: SALAC BERRY, 10 QUICK BALLS,
+@ ROCKY HELMET, NINJASK, CHOICE SCARF, MASTER BALL. A handed-in run that earns none gets a TIMER BALL.
 Route18_EastEntrance_1F_EventScript_TimeClerk::
 	lock
 	faceplayer
 	setvar VAR_TEMP_2, 0
+	setvar VAR_TEMP_3, 0
 	goto_if_eq VAR_TIME_TRIAL_STATE, 3, Route18_EastEntrance_1F_EventScript_TimeClerkHandIn
 	goto_if_ne VAR_TIME_TRIAL_BEST, 0, Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
 	goto_if_ge VAR_BIKE_PARTS_QUEST, 3, Route18_EastEntrance_1F_EventScript_TimeClerkTrialOpen
@@ -143,6 +146,7 @@ Route18_EastEntrance_1F_EventScript_TimeClerkTrialOpen::
 	end
 
 Route18_EastEntrance_1F_EventScript_TimeClerkHandIn::
+	setvar VAR_TEMP_3, 1
 	special TimeTrial_BufferTimes
 	msgbox Route18_EastEntrance_1F_Text_TimeClerkYourTime
 	special TimeTrial_SubmitTime
@@ -160,10 +164,15 @@ Route18_EastEntrance_1F_EventScript_TimeClerkNewBest::
 @ Gives every prize the best time has earned and not yet received, one at a time.
 Route18_EastEntrance_1F_EventScript_TimeClerkPrizes::
 	special TimeTrial_GetPrizeToGive
-	goto_if_eq VAR_RESULT, 1, Route18_EastEntrance_1F_EventScript_TimeClerkPrize1
-	goto_if_eq VAR_RESULT, 2, Route18_EastEntrance_1F_EventScript_TimeClerkPrize2
-	goto_if_eq VAR_RESULT, 3, Route18_EastEntrance_1F_EventScript_TimeClerkPrize3
+	goto_if_eq VAR_RESULT, 1, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeSalac
+	goto_if_eq VAR_RESULT, 2, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeQuickBalls
+	goto_if_eq VAR_RESULT, 3, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeHelmet
+	goto_if_eq VAR_RESULT, 4, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeNinjask
+	goto_if_eq VAR_RESULT, 5, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeScarf
+	goto_if_eq VAR_RESULT, 6, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeMasterBall
 	goto_if_eq VAR_TEMP_2, 1, Route18_EastEntrance_1F_EventScript_TimeClerkNiceJob
+	goto_if_eq VAR_TEMP_3, 1, Route18_EastEntrance_1F_EventScript_TimeClerkConsolation
+Route18_EastEntrance_1F_EventScript_TimeClerkStatus::
 	special TimeTrial_BufferTimes
 	special TimeTrial_GetNextTarget
 	goto_if_eq VAR_RESULT, 0, Route18_EastEntrance_1F_EventScript_TimeClerkAllPrizes
@@ -181,22 +190,66 @@ Route18_EastEntrance_1F_EventScript_TimeClerkNiceJob::
 	release
 	end
 
-Route18_EastEntrance_1F_EventScript_TimeClerkPrize1::
-	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrize1
-	checkitemspace ITEM_ROCKY_HELMET
+@ A handed-in run that earned no new prize: a TIMER BALL, then the best time and next target.
+Route18_EastEntrance_1F_EventScript_TimeClerkConsolation::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkConsolation
+	checkitemspace ITEM_TIMER_BALL
+	goto_if_eq VAR_RESULT, FALSE, Route18_EastEntrance_1F_EventScript_TimeClerkConsolationNoRoom
+	giveitem ITEM_TIMER_BALL
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkStatus
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkConsolationNoRoom::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkConsolationNoRoom
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkStatus
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkPrizeSalac::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizeSalac
+	checkitemspace ITEM_SALAC_BERRY
 	goto_if_eq VAR_RESULT, FALSE, Route18_EastEntrance_1F_EventScript_TimeClerkBagFull
-	giveitem ITEM_ROCKY_HELMET
-	setflag FLAG_GOT_TIME_TRIAL_PRIZE_1
+	giveitem ITEM_SALAC_BERRY
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_SALAC
 	setvar VAR_TEMP_2, 1
 	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
 	end
 
-Route18_EastEntrance_1F_EventScript_TimeClerkPrize3::
-	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrize3
+Route18_EastEntrance_1F_EventScript_TimeClerkPrizeQuickBalls::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizeQuickBalls
+	checkitemspace ITEM_QUICK_BALL, 10
+	goto_if_eq VAR_RESULT, FALSE, Route18_EastEntrance_1F_EventScript_TimeClerkBagFull
+	giveitem ITEM_QUICK_BALL, 10
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_QUICK_BALLS
+	setvar VAR_TEMP_2, 1
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkPrizeHelmet::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizeHelmet
+	checkitemspace ITEM_ROCKY_HELMET
+	goto_if_eq VAR_RESULT, FALSE, Route18_EastEntrance_1F_EventScript_TimeClerkBagFull
+	giveitem ITEM_ROCKY_HELMET
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_HELMET
+	setvar VAR_TEMP_2, 1
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkPrizeScarf::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizeScarf
 	checkitemspace ITEM_CHOICE_SCARF
 	goto_if_eq VAR_RESULT, FALSE, Route18_EastEntrance_1F_EventScript_TimeClerkBagFull
 	giveitem ITEM_CHOICE_SCARF
-	setflag FLAG_GOT_TIME_TRIAL_PRIZE_3
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_SCARF
+	setvar VAR_TEMP_2, 1
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkPrizeMasterBall::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizeMasterBall
+	checkitemspace ITEM_MASTER_BALL
+	goto_if_eq VAR_RESULT, FALSE, Route18_EastEntrance_1F_EventScript_TimeClerkBagFull
+	giveitem ITEM_MASTER_BALL
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_MASTER_BALL
 	setvar VAR_TEMP_2, 1
 	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
 	end
@@ -206,8 +259,8 @@ Route18_EastEntrance_1F_EventScript_TimeClerkBagFull::
 	release
 	end
 
-Route18_EastEntrance_1F_EventScript_TimeClerkPrize2::
-	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrize2
+Route18_EastEntrance_1F_EventScript_TimeClerkPrizeNinjask::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizeNinjask
 	textcolor NPC_TEXT_COLOR_NEUTRAL
 	givemon SPECIES_NINJASK, 30
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskParty
@@ -218,7 +271,7 @@ Route18_EastEntrance_1F_EventScript_TimeClerkPrize2::
 	end
 
 Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskParty::
-	setflag FLAG_GOT_TIME_TRIAL_PRIZE_2
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_NINJASK
 	call Route18_EastEntrance_1F_EventScript_TimeClerkObtainedNinjask
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare
@@ -230,7 +283,7 @@ Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskParty::
 	end
 
 Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskPC::
-	setflag FLAG_GOT_TIME_TRIAL_PRIZE_2
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_NINJASK
 	call Route18_EastEntrance_1F_EventScript_TimeClerkObtainedNinjask
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskSentToPC
@@ -253,4 +306,9 @@ Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare::
 	msgbox Route18_EastEntrance_1F_Text_TimeClerkTakeCare
 	setvar VAR_TEMP_2, 1
 	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	end
+
+@ Prize list on the south counter (2, 9), read from (2, 8) (owner, 12 December).
+Route18_EastEntrance_1F_EventScript_PrizeList::
+	msgbox Route18_EastEntrance_1F_Text_PrizeList, MSGBOX_SIGN
 	end

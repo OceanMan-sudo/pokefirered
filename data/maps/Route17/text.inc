@@ -1,15 +1,17 @@
-Route17_Text_RaulIntro::
-    .string "There's no getting rich quick in\n"
-    .string "battling kids.$"
+Route17_Text_ChadIntro::
+    .string "I once beat LANCE ARMSTRONG in a\n"
+    .string "race, you know!\p"
+    .string "Think you can keep up with me?$"
 
-Route17_Text_RaulDefeat::
-    .string "Burned out!$"
+Route17_Text_ChadDefeat::
+    .string "Left in the dust?! Even LANCE\n"
+    .string "couldn't do that!$"
 
-Route17_Text_RaulPostBattle::
-    .string "You can find good stuff lying\n"
-    .string "around on CYCLING ROAD.\p"
-    .string "There's good money in picking them\n"
-    .string "up and selling them.$"
+Route17_Text_ChadPostBattle::
+    .string "Want to know my secret?\n"
+    .string "Never fear a dip!\p"
+    .string "Tuck in low and let the hill do\n"
+    .string "the work!$"
 
 Route17_Text_IsaiahIntro::
     .string "Uphill, downhill, uphill again! My\n"
