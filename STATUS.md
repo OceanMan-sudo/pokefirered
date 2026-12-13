@@ -6,8 +6,8 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Fuchsia City next** (owner, in a new chat). Cycling Road and Routes 16–18 are done and tested (12 December). |
-| Next step | **Fuchsia City** (owner: new chat). |
+| Current focus | **Fuchsia City** (12 December): owner's map edits checked, SCIENTIST's OMANYTE line added. The old SLOWPOKE pen is kept empty for a new quest (GENTLEMAN placeholder at (37, 17)). |
+| Next step | Owner to answer: switch the NEST BALL to a normal item ball, and `...` → `…` in the new lines; then the rest of Fuchsia. |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress

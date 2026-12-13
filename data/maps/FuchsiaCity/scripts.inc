@@ -292,25 +292,33 @@ LedgeGuy::
 DomeHater::
 # 149 "data/maps/FuchsiaCity/scripts.pory"
 	lock
-# 150 "data/maps/FuchsiaCity/scripts.pory"
-	faceplayer
-# 151 "data/maps/FuchsiaCity/scripts.pory"
-	msgbox DomeHater_Text_0
 # 152 "data/maps/FuchsiaCity/scripts.pory"
+	goto_if_set FLAG_GOT_DOME_FOSSIL, DomeHater_2
+# 156 "data/maps/FuchsiaCity/scripts.pory"
+	faceplayer
+# 157 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox DomeHater_Text_1
+DomeHater_1:
+# 159 "data/maps/FuchsiaCity/scripts.pory"
 	release
 	end
 
+DomeHater_2:
+# 154 "data/maps/FuchsiaCity/scripts.pory"
+	msgbox DomeHater_Text_0
+	goto DomeHater_1
+
 
 FirstItem::
-# 157 "data/maps/FuchsiaCity/scripts.pory"
+# 164 "data/maps/FuchsiaCity/scripts.pory"
 	lock
-# 158 "data/maps/FuchsiaCity/scripts.pory"
+# 165 "data/maps/FuchsiaCity/scripts.pory"
 	giveitem ITEM_NEST_BALL, 1
-# 159 "data/maps/FuchsiaCity/scripts.pory"
+# 166 "data/maps/FuchsiaCity/scripts.pory"
 	removeobject 15
-# 160 "data/maps/FuchsiaCity/scripts.pory"
+# 167 "data/maps/FuchsiaCity/scripts.pory"
 	setflag FLAG_0x0B5
-# 161 "data/maps/FuchsiaCity/scripts.pory"
+# 168 "data/maps/FuchsiaCity/scripts.pory"
 	release
 	end
 
@@ -323,7 +331,13 @@ LedgeGuy_Text_0:
 	.string "leaving it there.$"
 
 DomeHater_Text_0:
-# 151 "data/maps/FuchsiaCity/scripts.pory"
+# 154 "data/maps/FuchsiaCity/scripts.pory"
+	.string "LORD HELIX! To think they could\n"
+	.string "confine a creature of your\l"
+	.string "magnitude to such a space!$"
+
+DomeHater_Text_1:
+# 157 "data/maps/FuchsiaCity/scripts.pory"
 	.string "There's something about this FOSSIL\n"
 	.string "POKéMON that just doesn't sit right\l"
 	.string "with me...$"

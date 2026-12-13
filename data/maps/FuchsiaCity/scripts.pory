@@ -147,8 +147,15 @@ end
 }
 script DomeHater {
     lock
-    faceplayer
-    msgbox(format("There's something about this FOSSIL POKéMON that just doesn't sit right with me..."))
+    # The display holds the fossil the player did NOT pick:
+    # Dome Fossil taken -> OMANYTE on display, otherwise KABUTO.
+    if (flag(FLAG_GOT_DOME_FOSSIL)) {
+        # Stays facing the OMANYTE (up) on purpose.
+        msgbox(format("LORD HELIX! To think they could confine a creature of your magnitude to such a space!"))
+    } else {
+        faceplayer
+        msgbox(format("There's something about this FOSSIL POKéMON that just doesn't sit right with me..."))
+    }
 release
 end
 }
