@@ -1,13 +1,13 @@
 # STATUS.md — where things stand
 
-**Last updated:** 12 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 13 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
 | Current focus | **Cycling Road extras (12 December).** Routes 16 and 17 tested; BUTCH & CASSIDY and the bike gears built (not yet tested); next the time trial, then Route 18. |
-| Next step | **Troubleshoot the BUTCH & CASSIDY build** (owner, 12 December: "very bizarre issues" in testing after commit `f485cf3`; details to come in a new chat). Everything for the quest is listed in [the notes](docs/owner_notes/2026-12-12_butch_cassidy.md) and the SYSTEMS.md row. Suspects to check first: the Route 16 gatehouse scene scripts (new coord triggers at x 3 and x 9, rows 10–14; objects moved), CASSIDY's own palette patched into the shared green slot, the reused class 47 / trainer 3, the bike gear code in `src/bike.c`, and the Cycling Road music in `GetLocationMusic`. Then the time trial and Route 18. |
+| Next step | **Retest BUTCH & CASSIDY** (13 December fixes, [notes](docs/owner_notes/2026-12-12_butch_cassidy.md)): in the Route 16 gatehouse the player now walks to the carpet centre (6, 12) facing up before the scene and the ROCKETS leave along row 10; after the Route 18 battle the player should ride normally (BUG-22: the battle turned the player into an ordinary NPC). Then the time trial and Route 18. |
 | Last finished | **BUTCH & CASSIDY and the bike gears** ([notes](docs/owner_notes/2026-12-12_butch_cassidy.md)); not yet tested |
 
 ## Learnset progress

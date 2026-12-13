@@ -196,11 +196,11 @@ Route16_NorthEntrance_1F_EventScript_RocketsSceneWestRow14::
 	goto Route16_NorthEntrance_1F_EventScript_RocketsScene
 	end
 
-@ VAR_0x8008 = the player's row, VAR_0x8009 = 0 if the player came in from the east (x 9) or 1 from the west (x 3);
-@ either way the ROCKETS run out of the west door
+@ VAR_0x8008 = the player's row (10-14), VAR_0x8009 = 0 if the player came in from the east (x 9) or 1 from the west (x 3).
+@ The player first walks to the centre of the carpet (6, 12) and faces up (owner, 13 December), then the scene plays.
+@ With the player on row 12, the ROCKETS always run along row 10 and down column 1 to the west door (1, 12).
 Route16_NorthEntrance_1F_EventScript_RocketsScene::
-	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_PlayerFaceLeft
-	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_PlayerFaceRight
+	call Route16_NorthEntrance_1F_EventScript_PlayerToCarpetCentre
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route16_NorthEntrance_1F_Text_ClerkGiveThemBack
 	playse SE_SELECT
@@ -212,8 +212,12 @@ Route16_NorthEntrance_1F_EventScript_RocketsScene::
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox Route16_NorthEntrance_1F_Text_ButchItsButch
 	closemessage
-	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_RocketsFleeWest
-	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_RocketsFleeWestPastPlayer
+	applymovement LOCALID_GATE_BUTCH, Route16_NorthEntrance_1F_Movement_ButchFleeWest
+	applymovement LOCALID_GATE_CASSIDY, Route16_NorthEntrance_1F_Movement_CassidyFleeWest
+	waitmovement LOCALID_GATE_BUTCH
+	removeobject LOCALID_GATE_BUTCH
+	waitmovement LOCALID_GATE_CASSIDY
+	removeobject LOCALID_GATE_CASSIDY
 	setvar VAR_BIKE_PARTS_QUEST, 1
 	playse SE_PIN
 	applymovement LOCALID_BIKE_CLERK, Common_Movement_ExclamationMark
@@ -222,11 +226,8 @@ Route16_NorthEntrance_1F_EventScript_RocketsScene::
 	waitmovement 0
 	msgbox Route16_NorthEntrance_1F_Text_ClerkCanYouHelp
 	closemessage
-	call_if_eq VAR_0x8008, 10, Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow10
-	call_if_eq VAR_0x8008, 11, Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow11
-	call_if_eq VAR_0x8008, 12, Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow12
-	call_if_eq VAR_0x8008, 13, Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow13
-	call_if_eq VAR_0x8008, 14, Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow14
+	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerk
+	waitmovement 0
 	applymovement LOCALID_BIKE_CLERK, Common_Movement_FaceDown
 	waitmovement 0
 	msgbox Route16_NorthEntrance_1F_Text_ClerkTrackThemDown
@@ -234,109 +235,45 @@ Route16_NorthEntrance_1F_EventScript_RocketsScene::
 	releaseall
 	end
 
-Route16_NorthEntrance_1F_EventScript_PlayerFaceLeft::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_FaceLeft
+@ From (9, row) or (3, row) to the carpet centre (6, 12), facing up: up or down to row 12 first, then across
+Route16_NorthEntrance_1F_EventScript_PlayerToCarpetCentre::
+	switch VAR_0x8008
+	case 10, Route16_NorthEntrance_1F_EventScript_PlayerToCarpetRow10
+	case 11, Route16_NorthEntrance_1F_EventScript_PlayerToCarpetRow11
+	case 13, Route16_NorthEntrance_1F_EventScript_PlayerToCarpetRow13
+	case 14, Route16_NorthEntrance_1F_EventScript_PlayerToCarpetRow14
+Route16_NorthEntrance_1F_EventScript_PlayerToCarpetAcross::
+	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_PlayerToCarpetFromEast
+	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_PlayerToCarpetFromWest
+	return
+
+Route16_NorthEntrance_1F_EventScript_PlayerToCarpetRow10::
+	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_Down2
+	waitmovement 0
+	goto Route16_NorthEntrance_1F_EventScript_PlayerToCarpetAcross
+
+Route16_NorthEntrance_1F_EventScript_PlayerToCarpetRow11::
+	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_Down1
+	waitmovement 0
+	goto Route16_NorthEntrance_1F_EventScript_PlayerToCarpetAcross
+
+Route16_NorthEntrance_1F_EventScript_PlayerToCarpetRow13::
+	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_Up1
+	waitmovement 0
+	goto Route16_NorthEntrance_1F_EventScript_PlayerToCarpetAcross
+
+Route16_NorthEntrance_1F_EventScript_PlayerToCarpetRow14::
+	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_Up2
+	waitmovement 0
+	goto Route16_NorthEntrance_1F_EventScript_PlayerToCarpetAcross
+
+Route16_NorthEntrance_1F_EventScript_PlayerToCarpetFromEast::
+	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_Left3FaceUp
 	waitmovement 0
 	return
 
-Route16_NorthEntrance_1F_EventScript_PlayerFaceRight::
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_RocketsFleeWest::
-	applymovement LOCALID_GATE_BUTCH, Route16_NorthEntrance_1F_Movement_ButchFleeWest
-	applymovement LOCALID_GATE_CASSIDY, Route16_NorthEntrance_1F_Movement_CassidyFleeWest
-	waitmovement LOCALID_GATE_BUTCH
-	removeobject LOCALID_GATE_BUTCH
-	waitmovement LOCALID_GATE_CASSIDY
-	removeobject LOCALID_GATE_CASSIDY
-	return
-
-@ The player came in from the west and stands at (3, row): the ROCKETS still leave by the west door
-@ (owner, 12 December), along row 10 and down column 1, or along row 12 if the player is on row 10
-Route16_NorthEntrance_1F_EventScript_RocketsFleeWestPastPlayer::
-	goto_if_eq VAR_0x8008, 10, Route16_NorthEntrance_1F_EventScript_RocketsFleeWest
-	applymovement LOCALID_GATE_BUTCH, Route16_NorthEntrance_1F_Movement_ButchFleeWestTop
-	applymovement LOCALID_GATE_CASSIDY, Route16_NorthEntrance_1F_Movement_CassidyFleeWestTop
-	waitmovement LOCALID_GATE_BUTCH
-	removeobject LOCALID_GATE_BUTCH
-	waitmovement LOCALID_GATE_CASSIDY
-	removeobject LOCALID_GATE_CASSIDY
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow10::
-	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow10
-	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow10
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow10::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow10
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow10::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow10
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow11::
-	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow11
-	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow11
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow11::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow11
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow11::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow11
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow12::
-	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow12
-	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow12
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow12::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow12
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow12::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow12
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow13::
-	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow13
-	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow13
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow13::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow13
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow13::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow13
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkRow14::
-	call_if_eq VAR_0x8009, 0, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow14
-	call_if_eq VAR_0x8009, 1, Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow14
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromEastRow14::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow14
-	waitmovement 0
-	return
-
-Route16_NorthEntrance_1F_EventScript_PlayerToClerkFromWestRow14::
-	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow14
+Route16_NorthEntrance_1F_EventScript_PlayerToCarpetFromWest::
+	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_Right3FaceUp
 	waitmovement 0
 	return
 
@@ -369,140 +306,63 @@ Route16_NorthEntrance_1F_EventScript_BikeClerkAfter::
 	end
 
 @ The CLERK is behind the upper counter (6, 8); BUTCH (6, 10) and CASSIDY (7, 10) face him across it.
-@ They always leave by the west door (1, 12): along row 12, or along row 10 and down column 1 if the player came in from the west.
-Route16_NorthEntrance_1F_Movement_ButchFleeWestTop::
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_down
-	walk_fast_down
-	step_end
-
-Route16_NorthEntrance_1F_Movement_CassidyFleeWestTop::
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_down
-	walk_fast_down
-	step_end
-
+@ They leave by the west door (1, 12) along row 10 and down column 1, passing above the player on the carpet.
 Route16_NorthEntrance_1F_Movement_ButchFleeWest::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
 	walk_fast_down
 	walk_fast_down
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
 	step_end
 
 Route16_NorthEntrance_1F_Movement_CassidyFleeWest::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
 	walk_fast_down
 	walk_fast_down
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
 	step_end
 
-@ From (9, row) or (3, row) to (6, 10), facing the CLERK across the counter
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow10::
+Route16_NorthEntrance_1F_Movement_Down2::
+	walk_down
+	walk_down
+	step_end
+
+Route16_NorthEntrance_1F_Movement_Down1::
+	walk_down
+	step_end
+
+Route16_NorthEntrance_1F_Movement_Up1::
+	walk_up
+	step_end
+
+Route16_NorthEntrance_1F_Movement_Up2::
+	walk_up
+	walk_up
+	step_end
+
+Route16_NorthEntrance_1F_Movement_Left3FaceUp::
 	walk_left
 	walk_left
 	walk_left
 	face_up
 	step_end
 
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow10::
+Route16_NorthEntrance_1F_Movement_Right3FaceUp::
 	walk_right
 	walk_right
 	walk_right
 	face_up
 	step_end
 
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow11::
+@ From the carpet centre (6, 12) to (6, 10), facing the CLERK across the counter
+Route16_NorthEntrance_1F_Movement_PlayerToClerk::
 	walk_up
-	walk_left
-	walk_left
-	walk_left
+	walk_up
 	face_up
-	step_end
-
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow11::
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	face_up
-	step_end
-
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow12::
-	walk_up
-	walk_up
-	walk_left
-	walk_left
-	walk_left
-	face_up
-	step_end
-
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow12::
-	walk_up
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	face_up
-	step_end
-
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow13::
-	walk_up
-	walk_up
-	walk_up
-	walk_left
-	walk_left
-	walk_left
-	face_up
-	step_end
-
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow13::
-	walk_up
-	walk_up
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	face_up
-	step_end
-
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromEastRow14::
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_left
-	walk_left
-	walk_left
-	face_up
-	step_end
-
-Route16_NorthEntrance_1F_Movement_PlayerToClerkFromWestRow14::
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	face_up
-	step_end
-
-Route16_NorthEntrance_1F_Movement_FaceLeft::
-	face_left
 	step_end

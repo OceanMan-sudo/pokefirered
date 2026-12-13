@@ -39,6 +39,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-19 | Low | Confirmed | In double battles the enemy can try to switch in a Pokémon already out (from the original game) | Fixed, awaiting test |
 | BUG-20 | Medium | Confirmed | Walking from Route 8 into Lavender Town shows Lavender's BOY and WORKER in MILTANK and TAUROS colours | Fixed, tested |
 | BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again | Fixed, not yet tested |
+| BUG-22 | Medium | Confirmed | After the Route 18 BUTCH & CASSIDY battle the player faces the wrong way, stops pedalling and ignores the slope until leaving the area | Fixed, not yet tested |
 
 ---
 
@@ -80,6 +81,14 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 - **Likely cause:** The compatibility list was never filled in (**Assumption**).
 
 ## Medium
+
+### BUG-22: The player stops behaving like the player after the Route 18 BUTCH & CASSIDY battle
+**Status (2026-12-13):** Fixed, not yet tested. Seen by the owner on 12 December.
+
+- **Where:** `Route18_EventScript_BikeThievesTalk` in `data/maps/Route18/scripts.inc`; the game's `EventScript_TryDoDoubleTrainerBattle` (`data/scripts/trainer_battle.inc`) and `SetUpTrainerMovement` (`src/battle_setup.c`).
+- **Effects:** after the battle the player faced the wrong way while moving, did not pedal, was not slowed on the slope, and odd copies of the player's head appeared where the ROCKETS stood. Leaving the area put everything right.
+- **Cause:** `trainerbattle_double` always passes local ID 0, so the game does not point its "selected object" at a trainer. Its trainer-battle script then runs `faceplayer` and `SetUpTrainerMovement` on whatever object was selected last. After the row 3 trigger that was the player, so the player's movement type was changed from "player" to an ordinary "face down" NPC. On the return from battle the game only reconnects the controls to the object whose movement type is "player", so none was reconnected.
+- **Fix:** the battle now uses the full `trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT_DOUBLE` form with CASSIDY's local ID, so those steps act on her. Rule added to CLAUDE.md.
 
 ### BUG-05: Confusion and disobedience self-hits use the wrong rules
 **Status (2026-11-27):** Fixed, and you reported it tested. `CalculateBaseDamage` now uses the move passed to it, and Technician is skipped for self-hits.
