@@ -290,7 +290,7 @@ No Pokémon needs to be traded. Former trade-item evolutions work by using the i
 | Elekid | Electabuzz: level 30 | Electabuzz: level 25 |
 | Magby | Magmar: level 30 | Magmar: level 25 |
 | Pupitar | Tyranitar: level 55 | Tyranitar: level 50 |
-| Feebas | Milotic: beauty 170 | Milotic: level 20 |
+| Feebas | Milotic: beauty 170 | Milotic: high friendship (13 December; level 20 before) |
 | Clamperl | Huntail: trade holding Deep Sea Tooth; Gorebyss: trade holding Deep Sea Scale | Huntail: use Deep Sea Tooth; Gorebyss: use Deep Sea Scale |
 
 Friendship evolution still applies to Golbat, Chansey, Pichu, Cleffa, Igglybuff, Togepi and Azurill.

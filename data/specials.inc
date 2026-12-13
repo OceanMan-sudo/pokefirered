@@ -495,4 +495,5 @@ gSpecials::
 	def_special TimeTrial_DebugReset
 	def_special TimeTrial_DebugSetBest
 	def_special CountUncaughtSafariSpecies
+	def_special DebugMenu_SetSafariSpeciesCaught
 gSpecialsEnd::

@@ -34,4 +34,4 @@ See STATUS.md; answers go below.
 Also: eggs hatch at level 1 instead of 5.
 
 ## Built (13 December)
-Everything above, in one batch. Choices Claude made: the pen GIRAFARIG walks x 34–40 on row 15 (the pen's sand; the plan said x 24, taken as 34); the nephew stands at (18, 4) in the office facing left; JANINE keeps the LASS's lines for now ("My father is the GYM LEADER…"); her battle comes later. FEEBAS evolves at level 20 in this game, so a caught FEEBAS (Lv 20) evolves into MILOTIC at its next level.
+Everything above, in one batch. Choices Claude made: the pen GIRAFARIG walks x 34–40 on row 15 (the pen's sand; the plan said x 24, taken as 34); the nephew stands at (18, 4) in the office facing left; JANINE keeps the LASS's lines for now ("My father is the GYM LEADER…"); her battle comes later. FEEBAS evolved at level 20, so the owner changed it to high friendship, like GOLBAT into CROBAT (13 December). Debug menu PROGRESS > SAFARI DEX DONE marks every Safari species as seen and caught, for testing the SHINY CHARM.

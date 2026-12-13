@@ -21,7 +21,7 @@
 
 ## Evolution
 
-- Feebas → [Milotic](350-milotic.md) (level 20)
+- Feebas → [Milotic](350-milotic.md) (high friendship)
 
 ## Where to find it (FireRed)
 

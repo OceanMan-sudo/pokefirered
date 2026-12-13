@@ -2826,6 +2826,43 @@ u16 CountUncaughtSafariSpecies(void)
     return CountUncaughtSpeciesInTables(FALSE, TRUE);
 }
 
+// Debug menu PROGRESS > SAFARI DEX DONE (13 December 2026): every species in the four Safari areas'
+// tables (grass, surf, Rock Smash, fishing) is marked as seen and caught in the POKeDEX.
+void DebugMenu_SetSafariSpeciesCaught(void)
+{
+    const struct WildPokemonInfo *infos[4];
+    u8 counts[4];
+    u16 i, j, k, species, dexNum;
+
+    counts[0] = LAND_WILD_COUNT;
+    counts[1] = WATER_WILD_COUNT;
+    counts[2] = ROCK_WILD_COUNT;
+    counts[3] = FISH_WILD_COUNT;
+    for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
+    {
+        if (!IsSafariZoneWildArea(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum))
+            continue;
+        infos[0] = gWildMonHeaders[i].landMonsInfo;
+        infos[1] = gWildMonHeaders[i].waterMonsInfo;
+        infos[2] = gWildMonHeaders[i].rockSmashMonsInfo;
+        infos[3] = gWildMonHeaders[i].fishingMonsInfo;
+        for (j = 0; j < 4; j++)
+        {
+            if (infos[j] == NULL)
+                continue;
+            for (k = 0; k < counts[j]; k++)
+            {
+                species = infos[j]->wildPokemon[k].species;
+                if (species == SPECIES_NONE)
+                    continue;
+                dexNum = SpeciesToNationalPokedexNum(species);
+                GetSetPokedexFlag(dexNum, FLAG_SET_SEEN);
+                GetSetPokedexFlag(dexNum, FLAG_SET_CAUGHT);
+            }
+        }
+    }
+}
+
 // specialvar IsSpeciesCaught (12 December 2026): TRUE if the POKeDEX has species VAR_0x8004 as caught
 // (the Route 15 gatehouse binoculars and PICNICKER check ARTICUNO).
 bool16 IsSpeciesCaught(void)

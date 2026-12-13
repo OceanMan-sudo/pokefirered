@@ -531,7 +531,7 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
@@ -543,6 +543,7 @@ EventScript_DebugProgress::
 	goto_if_eq VAR_RESULT, 8, EventScript_DebugBikeGears
 	goto_if_eq VAR_RESULT, 9, EventScript_DebugTrialReset
 	goto_if_eq VAR_RESULT, 10, EventScript_DebugTrialBest
+	goto_if_eq VAR_RESULT, 11, EventScript_DebugSafariDexDone
 	goto EventScript_DebugMain
 
 EventScript_DebugBadges::
@@ -653,6 +654,11 @@ EventScript_DebugTrialReset::
 EventScript_DebugTrialBest::
 	setvar VAR_0x8004, 1800
 	special TimeTrial_DebugSetBest
+	goto EventScript_DebugProgressDone
+
+@ Every POKeMON in the SAFARI ZONE's wild tables is seen and caught (the Safari office nephew's SHINY CHARM challenge)
+EventScript_DebugSafariDexDone::
+	special DebugMenu_SetSafariSpeciesCaught
 	goto EventScript_DebugProgressDone
 
 EventScript_DebugProgressDone::
@@ -1188,6 +1194,9 @@ DebugMenu_Text_TrialBest::
 
 DebugMenu_Text_CyclingRoadTrainers::
     .string "BEAT RTE 16-17 TRAINERS$"
+
+DebugMenu_Text_SafariDexDone::
+    .string "SAFARI DEX DONE$"
 
 DebugMenu_Text_ProgressDone::
     .string "Done!$"
