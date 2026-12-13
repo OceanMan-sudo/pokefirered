@@ -241,6 +241,8 @@ Hold **B** to run, from the start of the game. No Running Shoes are needed, and 
 ### Cycling
 There is no cycling theme. The area's music keeps playing on the bike, including on Cycling Road.
 
+On Cycling Road's slope, riding sideways is as fast as riding down (12 December). After the BUTCH & CASSIDY bike parts quest the BICYCLE has two gears: B switches between the normal gear and a fast gear (the slope's downhill speed), except on the slope, where B is still the brake ([notes](docs/owner_notes/2026-12-12_butch_cassidy.md)).
+
 ### Repels
 When a Repel wears off, the game offers to use another: the kind used last, otherwise any other you carry (Repel first, then Super, then Max). Shop prices are 10, 20 and 30.
 

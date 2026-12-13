@@ -38,3 +38,42 @@ Route18_Text_CyclingRoadSign::
     .string "CYCLING ROAD\n"
     .string "No pedestrians permitted!$"
 
+Route18_Text_ButchTwerp::
+    .string "BUTCH: Well, well. If it isn't the\n"
+    .string "kid from the gatehouse.$"
+
+Route18_Text_CassidyBusiness::
+    .string "CASSIDY: You followed us all this\n"
+    .string "way for a bag of BIKE PARTS?$"
+
+Route18_Text_CassidyIntro::
+    .string "CASSIDY: Now get lost! Stay out of\n"
+    .string "TEAM ROCKET's business, twerp!$"
+
+Route18_Text_Defeat::
+    .string "CASSIDY: Beaten by a kid?! How\n"
+    .string "embarrassing!$"
+
+Route18_Text_NotEnough::
+    .string "CASSIDY: Only one POKéMON? You\n"
+    .string "need two to take on both of us,\l"
+    .string "twerp!$"
+
+Route18_Text_CassidyTakeThem::
+    .string "CASSIDY: Ugh! Fine, take your\n"
+    .string "precious BIKE PARTS!$"
+
+Route18_Text_GotParts::
+    .string "{PLAYER} got the BIKE PARTS!$"
+
+Route18_Text_ButchRetreat::
+    .string "BUTCH: This isn't over, kid! TEAM\n"
+    .string "ROCKET never forgets a face!$"
+
+Route18_Text_CassidyComeOn::
+    .string "CASSIDY: Come on, BOTCH! We're\n"
+    .string "leaving!$"
+
+Route18_Text_ButchItsButchAgain::
+    .string "BUTCH: For the last time, it's\n"
+    .string "BUTCH!$"

@@ -67,6 +67,34 @@
       "trainer_sight_or_berry_tree_id": "6",
       "script": "Route18_EventScript_Wilton",
       "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_BUTCH",
+      "x": 11,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route18_EventScript_BikeThieves",
+      "flag": "FLAG_TEMP_1"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_CASSIDY",
+      "x": 12,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route18_EventScript_BikeThieves",
+      "flag": "FLAG_TEMP_1"
     }
   ],
   "warp_events": [
@@ -86,7 +114,87 @@
     }
   ],
   "coord_events": [
-
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 3,
+      "elevation": 3,
+      "var": "VAR_BIKE_PARTS_QUEST",
+      "var_value": "1",
+      "script": "Route18_EventScript_BikeThievesTrigger"
+    }
   ],
   "bg_events": [
     {

@@ -257,7 +257,7 @@
 #define FLAG_GOT_ROUTE15_TM48       0x0EF // was FLAG_0x0EF; Route 15 BUG CATCHER gave TM48 for catching every Route 15 POKeMON
 #define FLAG_ROUTE15_GATE_QUEST     0x0F0 // was FLAG_0x0F0; Route 15 gatehouse COOLTRAINER explained his beat-every-trainer challenge
 #define FLAG_GOT_ASSAULT_VEST       0x0F1 // was FLAG_0x0F1; Route 15 gatehouse COOLTRAINER gave the ASSAULT VEST
-#define FLAG_0x0F2               0x0F2
+#define FLAG_BIKE_FAST_GEAR      0x0F2 // was FLAG_0x0F2; the BICYCLE is in its fast gear (B switches once VAR_BIKE_PARTS_QUEST is 3)
 #define FLAG_0x0F3               0x0F3
 #define FLAG_0x0F4               0x0F4
 #define FLAG_0x0F5               0x0F5

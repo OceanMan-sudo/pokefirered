@@ -22,15 +22,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = ITEM_CUSTOM_MOVES(sParty_RocketDuoCafeChampion),
     },
-    [TRAINER_AQUA_GRUNT_F] = {
-        .trainerClass = TRAINER_CLASS_TEAM_AQUA,
+    [TRAINER_ROCKET_DUO_BIKE_PARTS] = {
+        .trainerClass = TRAINER_CLASS_ROCKET_DUO_BC,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_AQUA,
-        .trainerPic = TRAINER_PIC_AQUA_GRUNT_F,
-        .trainerName = _(""),
+        .trainerPic = TRAINER_PIC_BUTCH_AND_CASSIDY,
+        .trainerName = _("CASSIDY"),
         .items = {},
-        .doubleBattle = FALSE,
+        .doubleBattle = TRUE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_AquaGruntF),
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_RocketDuoBikeParts),
     },
     [TRAINER_RS_AROMA_LADY] = {
         .trainerClass = TRAINER_CLASS_RS_AROMA_LADY,
@@ -686,7 +686,7 @@ const struct Trainer gTrainers[] = {
         .party = NO_ITEM_DEFAULT_MOVES(sParty_RSPkmnRangerF),
     },
     [TRAINER_MAGMA_LEADER] = {
-        .trainerClass = TRAINER_CLASS_MAGMA_LEADER,
+        .trainerClass = TRAINER_CLASS_ROCKET_DUO_BC,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MAGMA,
         .trainerPic = TRAINER_PIC_MAGMA_LEADER_MAXIE,
         .trainerName = _(""),

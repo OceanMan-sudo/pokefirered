@@ -117,7 +117,32 @@ static const struct TrainerMonItemCustomMoves sParty_RocketDuoCafeChampion[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_AquaGruntF[] = {DUMMY_TRAINER_MON};
+static const struct TrainerMonNoItemCustomMoves sParty_RocketDuoBikeParts[] = {
+    {
+        .iv = 0,
+        .lvl = 34,
+        .species = SPECIES_RATICATE,
+        .moves = {MOVE_SUPER_FANG, MOVE_HYPER_FANG, MOVE_QUICK_ATTACK, MOVE_CRUNCH},
+    },
+    {
+        .iv = 0,
+        .lvl = 34,
+        .species = SPECIES_HITMONTOP,
+        .moves = {MOVE_MACH_PUNCH, MOVE_FAKE_OUT, MOVE_DETECT, MOVE_RAPID_SPIN},
+    },
+    {
+        .iv = 0,
+        .lvl = 34,
+        .species = SPECIES_CLOYSTER,
+        .moves = {MOVE_PROTECT, MOVE_BUBBLE_BEAM, MOVE_ICY_WIND, MOVE_CLAMP},
+    },
+    {
+        .iv = 0,
+        .lvl = 34,
+        .species = SPECIES_TENTACRUEL,
+        .moves = {MOVE_ACID, MOVE_BUBBLE_BEAM, MOVE_BARRIER, MOVE_SUPERSONIC},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSAromaLady[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSRuinManiac[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_Interviewer[] = {DUMMY_TRAINER_MON};

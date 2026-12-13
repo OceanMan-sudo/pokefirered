@@ -54,6 +54,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Clair;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CyclistM;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CyclistF;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RichBoy;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Butch;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cassidy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Octillery;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Flareon;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CardShopOwner;
@@ -355,4 +357,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CYCLIST_M]               = &gObjectEventGraphicsInfo_CyclistM,
     [OBJ_EVENT_GFX_CYCLIST_F]               = &gObjectEventGraphicsInfo_CyclistF,
     [OBJ_EVENT_GFX_RICH_BOY]                = &gObjectEventGraphicsInfo_RichBoy,
+    [OBJ_EVENT_GFX_BUTCH]                   = &gObjectEventGraphicsInfo_Butch,
+    [OBJ_EVENT_GFX_CASSIDY]                 = &gObjectEventGraphicsInfo_Cassidy,
 };

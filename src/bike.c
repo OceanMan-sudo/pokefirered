@@ -6,6 +6,8 @@
 #include "fieldmap.h"
 #include "field_camera.h"
 #include "overworld.h"
+#include "event_data.h"
+#include "sound.h"
 #include "constants/map_types.h"
 #include "constants/songs.h"
 
@@ -42,6 +44,22 @@ static u8 (*const sBikeInputHandlers[])(u8 *, u16, u16) =
 
 void MovePlayerOnBike(u8 direction, u16 newKeys, u16 heldKeys)
 {
+    // Bike gears (12 December 2026): once the bike parts are returned (VAR_BIKE_PARTS_QUEST 3), B switches
+    // between the normal and the fast gear. On Cycling Road's slope B stays the brake, so it does not switch there.
+    if ((newKeys & B_BUTTON) && VarGet(VAR_BIKE_PARTS_QUEST) >= 3
+     && !MetatileBehavior_IsCyclingRoadPullDownTile(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior))
+    {
+        if (FlagGet(FLAG_BIKE_FAST_GEAR))
+        {
+            FlagClear(FLAG_BIKE_FAST_GEAR);
+            PlaySE(SE_SELECT);
+        }
+        else
+        {
+            FlagSet(FLAG_BIKE_FAST_GEAR);
+            PlaySE(SE_BIKE_BELL);
+        }
+    }
     sBikeTransitions[GetBikeTransitionId(&direction, newKeys, heldKeys)](direction);
 }
 
@@ -190,6 +208,8 @@ static void BikeTransition_MoveDirection(u8 direction)
                 PlayerWalkFast(direction);
             else if (PlayerIsMovingOnRockStairs(direction))
                 PlayerWalkFast(direction);
+            else if (FlagGet(FLAG_BIKE_FAST_GEAR) && VarGet(VAR_BIKE_PARTS_QUEST) >= 3)
+                PlayerWalkFaster(direction); // fast gear: the slope's downhill speed
             else
                 PlayerRideWaterCurrent(direction);
         }

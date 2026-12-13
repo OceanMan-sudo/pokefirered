@@ -195,7 +195,7 @@
 #define VAR_LAST_BALL_THROWN       0x408D // item id, offered by R in wild battles
 #define VAR_CARD_SHOP_QUEST        0x408E // was VAR_0x408E: Route 5 card shop quest (0 not started, 1 has the RATTATA CARD, 2 got the MYSTIC TICKET)
 #define VAR_VERMILION_GYM_SWITCH2  0x408F // was VAR_0x408F: Vermilion Gym trash cans: 0 until the first switch is found, then the number of the can hiding the second
-#define VAR_0x4090                 0x4090
+#define VAR_BIKE_PARTS_QUEST       0x4090 // was VAR_0x4090: Cycling Road bike parts (0 not started, 1 BUTCH & CASSIDY fled the Route 16 gate, 2 beaten on Route 18 and got the parts, 3 parts returned: bike gears)
 #define VAR_0x4091                 0x4091
 #define VAR_0x4092                 0x4092
 #define VAR_0x4093                 0x4093

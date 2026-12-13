@@ -6,9 +6,9 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Kanto pass: Routes 16–18, route by route (12 December).** Routes 16 and 17 done (not yet tested; the owner tests 16–18 together); Route 18 next, then the gatehouses and the Cycling Road extras. |
-| Next step | **Routes 16, 17 and 18.** First the basic pass (trainers, items, wild tables); after that the Cycling Road extras agreed 12 December: a time trial, a BUTCH & CASSIDY theft chase and a bike gear upgrade as the reward (plan in [TODO.md](TODO.md#cycling-road-extras-agreed-12-december)). Open tests are in [TODO.md](TODO.md#waiting-to-be-tested). |
-| Last finished | **Route 17** ([notes](docs/owner_notes/2026-12-12_route17.md)): obstacle course, CYCLIST trainers, grass; not yet tested |
+| Current focus | **Cycling Road extras (12 December).** Routes 16 and 17 tested; BUTCH & CASSIDY and the bike gears built (not yet tested); next the time trial, then Route 18. |
+| Next step | **Cycling Road time trial** (the CLERK in the Route 16 gatehouse hints at it), then **Route 18** trainers and grass, then the gatehouses. Open tests are in [TODO.md](TODO.md#waiting-to-be-tested). |
+| Last finished | **BUTCH & CASSIDY and the bike gears** ([notes](docs/owner_notes/2026-12-12_butch_cassidy.md)); not yet tested |
 
 ## Learnset progress
 

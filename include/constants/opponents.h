@@ -5,7 +5,7 @@
 // Dummy trainers for all the RS trainer classes
 #define TRAINER_ROCKET_DUO_CAFE                    1 // was TRAINER_AQUA_LEADER (RS dummy): JESSIE & JAMES at the ROOST CAFE after the 8th badge
 #define TRAINER_ROCKET_DUO_CAFE_CHAMPION           2 // was TRAINER_AQUA_GRUNT_M (RS dummy): JESSIE & JAMES at the ROOST CAFE after the Champion
-#define TRAINER_AQUA_GRUNT_F                       3
+#define TRAINER_ROCKET_DUO_BIKE_PARTS              3 // was TRAINER_AQUA_GRUNT_F (RS dummy): BUTCH & CASSIDY on Route 18 (bike parts quest)
 #define TRAINER_RS_AROMA_LADY                      4
 #define TRAINER_RS_RUIN_MANIAC                     5
 #define TRAINER_INTERVIEWER                        6

@@ -2597,6 +2597,7 @@ extern const u32 gTrainerFrontPic_Policeman[];
 extern const u32 gTrainerFrontPic_James[];
 extern const u32 gTrainerFrontPic_Jessie[];
 extern const u32 gTrainerFrontPic_JessieAndJames[];
+extern const u32 gTrainerFrontPic_ButchAndCassidy[];
 
 extern const u32 gTrainerPalette_AquaLeaderArchie[];
 extern const u32 gTrainerPalette_AquaGruntM[];
@@ -2754,6 +2755,7 @@ extern const u32 gTrainerPalette_Policeman[];
 extern const u32 gTrainerPalette_James[];
 extern const u32 gTrainerPalette_Jessie[];
 extern const u32 gTrainerPalette_JessieAndJames[];
+extern const u32 gTrainerPalette_ButchAndCassidy[];
 
 extern const u8 gMenuInfoElements_Gfx[];
 extern const u16 gMenuInfoElements1_Pal[];

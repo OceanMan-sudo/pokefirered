@@ -170,6 +170,7 @@
 #define TRAINER_PIC_JAMES                 149
 #define TRAINER_PIC_JESSIE                150
 #define TRAINER_PIC_JESSIE_AND_JAMES      151 // ROOST CAFE double battle (owner's picture, 10 December 2026)
+#define TRAINER_PIC_BUTCH_AND_CASSIDY     152 // Route 18 double battle (owner's two pictures combined, 12 December 2026)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0
@@ -231,7 +232,7 @@
 #define TRAINER_CLASS_PKMN_TRAINER        44
 #define TRAINER_CLASS_RS_PKMN_BREEDER     45
 #define TRAINER_CLASS_RS_PKMN_RANGER      46
-#define TRAINER_CLASS_MAGMA_LEADER        47
+#define TRAINER_CLASS_ROCKET_DUO_BC       47 // was TRAINER_CLASS_MAGMA_LEADER (unused RS class): BUTCH & CASSIDY on Route 18; shown as "BUTCH &" before the name "CASSIDY"
 #define TRAINER_CLASS_TEAM_MAGMA          48
 #define TRAINER_CLASS_RS_LASS             49
 #define TRAINER_CLASS_RS_BUG_CATCHER      50

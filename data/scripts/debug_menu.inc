@@ -531,7 +531,7 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
@@ -540,6 +540,7 @@ EventScript_DebugProgress::
 	goto_if_eq VAR_RESULT, 5, EventScript_DebugJackpots
 	goto_if_eq VAR_RESULT, 6, EventScript_DebugSilphCo
 	goto_if_eq VAR_RESULT, 7, EventScript_DebugCyclingRoadTrainers
+	goto_if_eq VAR_RESULT, 8, EventScript_DebugBikeGears
 	goto EventScript_DebugMain
 
 EventScript_DebugBadges::
@@ -630,6 +631,11 @@ EventScript_DebugCyclingRoadTrainers::
 	settrainerflag TRAINER_CUE_BALL_ZEEK
 	settrainerflag TRAINER_BIKER_JAXON
 	settrainerflag TRAINER_BIKER_WILLIAM
+	goto EventScript_DebugProgressDone
+
+@ Bike parts quest finished: the BICYCLE has its gears (B switches). BUTCH & CASSIDY are gone.
+EventScript_DebugBikeGears::
+	setvar VAR_BIKE_PARTS_QUEST, 3
 	goto EventScript_DebugProgressDone
 
 EventScript_DebugProgressDone::
@@ -1153,6 +1159,9 @@ DebugMenu_Text_ConfirmChampion::
 
 DebugMenu_Text_AllJackpots::
     .string "ALL JACKPOTS$"
+
+DebugMenu_Text_BikeGears::
+    .string "BIKE GEARS$"
 
 DebugMenu_Text_CyclingRoadTrainers::
     .string "BEAT RTE 16-17 TRAINERS$"
