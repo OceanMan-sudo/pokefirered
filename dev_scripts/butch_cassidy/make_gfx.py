@@ -8,7 +8,7 @@ frames each. Writes graphics/object_events/pics/people/butch.png, cassidy.png
 and palettes/butch.pal, cassidy.pal.
 
 Battle picture: one 64x64 picture of both for the double battle, made from the
-owner's two pictures: BUTCH at the left edge, CASSIDY in front at the right
+owner's two pictures: BUTCH in front at the left edge, CASSIDY behind at the right
 edge (they overlap by about 30 px), then the 24 colours reduced to 15 by
 merging near shades (fixed groups below: skin, reds, greys, yellows), with
 the white highlights merged into the light grey. Writes
@@ -95,8 +95,8 @@ GROUPS = [
 def trainer():
     b, c = figure('butch'), figure('cassidy')
     both = Image.new('RGBA', (64, 64), (0, 0, 0, 0))
-    both.alpha_composite(b, (0, 64 - b.height))
     both.alpha_composite(c, (64 - c.width, 64 - c.height))
+    both.alpha_composite(b, (0, 64 - b.height))  # BUTCH in front (owner, 12 December)
     count = {}
     for p in both.getdata():
         if p[3]:

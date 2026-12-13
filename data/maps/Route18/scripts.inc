@@ -28,7 +28,8 @@ Route18_EventScript_CyclingRoadSign::
 	msgbox Route18_Text_CyclingRoadSign, MSGBOX_SIGN
 	end
 
-@ BUTCH & CASSIDY with the bike parts (12 December 2026): here only while VAR_BIKE_PARTS_QUEST is 1
+@ BUTCH & CASSIDY with the bike parts (12 December 2026): here only while VAR_BIKE_PARTS_QUEST is 1.
+@ They stand facing down; crossing row 3 gives them a "!", they turn up and the player rides over (owner, 12 December).
 .equ LOCALID_ROUTE18_BUTCH, 4
 .equ LOCALID_ROUTE18_CASSIDY, 5
 
@@ -39,6 +40,10 @@ Route18_EventScript_HideBikeThieves::
 @ Triggered on row 3 between x 8 and 16: the player rides to the nearer ROCKET, (11, 4) or (12, 4), facing down
 Route18_EventScript_BikeThievesTrigger::
 	lockall
+	call Route18_EventScript_BikeThievesNotice
+	applymovement LOCALID_ROUTE18_BUTCH, Route18_Movement_FaceUp
+	applymovement LOCALID_ROUTE18_CASSIDY, Route18_Movement_FaceUp
+	waitmovement 0
 	getplayerxy VAR_0x8004, VAR_0x8005
 Route18_EventScript_BikeThievesApproach::
 	goto_if_lt VAR_0x8004, 11, Route18_EventScript_BikeThievesStepRight
@@ -65,8 +70,21 @@ Route18_EventScript_BikeThievesStepLeft::
 @ Talking to either of them does the same
 Route18_EventScript_BikeThieves::
 	lockall
+	call Route18_EventScript_BikeThievesNotice
+	applymovement VAR_LAST_TALKED, Common_Movement_FacePlayer
+	waitmovement 0
 	goto Route18_EventScript_BikeThievesTalk
 	end
+
+@ Both get a "!" (they stand facing down until the player shows up)
+Route18_EventScript_BikeThievesNotice::
+	playse SE_PIN
+	applymovement LOCALID_ROUTE18_BUTCH, Common_Movement_ExclamationMark
+	applymovement LOCALID_ROUTE18_CASSIDY, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_ROUTE18_BUTCH, Common_Movement_Delay48
+	waitmovement 0
+	return
 
 Route18_EventScript_BikeThievesTalk::
 	textcolor NPC_TEXT_COLOR_MALE
@@ -156,4 +174,8 @@ Route18_Movement_StepRight::
 
 Route18_Movement_StepLeft::
 	walk_left
+	step_end
+
+Route18_Movement_FaceUp::
+	face_up
 	step_end
