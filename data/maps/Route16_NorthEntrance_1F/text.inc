@@ -66,10 +66,39 @@ Route16_NorthEntrance_1F_Text_ClerkExplainGears::
     .string "fast gear.\p"
     .string "Your old brake still works on\n"
     .string "CYCLING ROAD's slope, so B won't\l"
-    .string "shift gears there.$"
+    .string "shift gears there.\p"
+    .string "Oh, and talk to me again once\n"
+    .string "you're ready. I've got something\l"
+    .string "special for CYCLING ROAD!$"
 
-Route16_NorthEntrance_1F_Text_ClerkAfter::
-    .string "How are those gears treating you?\p"
-    .string "I'm working on something special\n"
-    .string "for CYCLING ROAD. Come back and\l"
-    .string "see me soon!$"
+Route16_NorthEntrance_1F_Text_TrialOffer::
+    .string "Ready to put those gears to the\n"
+    .string "test? I've set up a TIME TRIAL!\p"
+    .string "Ride from this gate to the bottom\n"
+    .string "of CYCLING ROAD as fast as you\l"
+    .string "can.\p"
+    .string "My partner at the ROUTE 18 gate\n"
+    .string "keeps the times, and he has prizes\l"
+    .string "for fast riders.\p"
+    .string "Battles don't count against you,\n"
+    .string "so don't worry about trainers.\p"
+    .string "Want to give it a try?$"
+
+Route16_NorthEntrance_1F_Text_TrialOfferAgain::
+    .string "Back for another TIME TRIAL?\n"
+    .string "Want to give it a try?$"
+
+Route16_NorthEntrance_1F_Text_TrialStartingLine::
+    .string "Then let's get you to the\n"
+    .string "starting line!$"
+
+Route16_NorthEntrance_1F_Text_TrialDeclined::
+    .string "Come back whenever you're ready\n"
+    .string "to ride!$"
+
+Route16_NorthEntrance_1F_Text_TrialHandInFirst::
+    .string "You've already got a time on the\n"
+    .string "clock!\p"
+    .string "Hand it in to my partner at the\n"
+    .string "ROUTE 18 gate before you ride\l"
+    .string "again.$"

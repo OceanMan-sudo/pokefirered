@@ -258,9 +258,9 @@
 #define FLAG_ROUTE15_GATE_QUEST     0x0F0 // was FLAG_0x0F0; Route 15 gatehouse COOLTRAINER explained his beat-every-trainer challenge
 #define FLAG_GOT_ASSAULT_VEST       0x0F1 // was FLAG_0x0F1; Route 15 gatehouse COOLTRAINER gave the ASSAULT VEST
 #define FLAG_BIKE_FAST_GEAR      0x0F2 // was FLAG_0x0F2; the BICYCLE is in its fast gear (B switches once VAR_BIKE_PARTS_QUEST is 3)
-#define FLAG_0x0F3               0x0F3
-#define FLAG_0x0F4               0x0F4
-#define FLAG_0x0F5               0x0F5
+#define FLAG_GOT_TIME_TRIAL_PRIZE_1 0x0F3 // was FLAG_0x0F3: Cycling Road time trial ROCKY HELMET
+#define FLAG_GOT_TIME_TRIAL_PRIZE_2 0x0F4 // was FLAG_0x0F4: Cycling Road time trial NINJASK
+#define FLAG_GOT_TIME_TRIAL_PRIZE_3 0x0F5 // was FLAG_0x0F5: Cycling Road time trial CHOICE SCARF
 #define FLAG_0x0F6               0x0F6
 #define FLAG_0x0F7               0x0F7
 #define FLAG_0x0F8               0x0F8

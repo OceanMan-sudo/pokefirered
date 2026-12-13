@@ -109,3 +109,148 @@ Route18_EastEntrance_1F_Movement_WalkUp4::
 Route18_EastEntrance_1F_Movement_WalkRight::
 	walk_right
 	step_end
+
+@ Cycling Road time trial (12 December 2026): the clerk behind the south counter (4, 10) takes the
+@ time, keeps the best and gives the prizes; before the trial exists he talks about the BIKE PARTS.
+@ VAR_TIME_TRIAL_STATE 3 = a finished time waiting to be handed in. Clock: src/time_trial.c.
+@ VAR_TEMP_2 is set once a prize has been given during this talk.
+Route18_EastEntrance_1F_EventScript_TimeClerk::
+	lock
+	faceplayer
+	setvar VAR_TEMP_2, 0
+	goto_if_eq VAR_TIME_TRIAL_STATE, 3, Route18_EastEntrance_1F_EventScript_TimeClerkHandIn
+	goto_if_ne VAR_TIME_TRIAL_BEST, 0, Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	goto_if_ge VAR_BIKE_PARTS_QUEST, 3, Route18_EastEntrance_1F_EventScript_TimeClerkTrialOpen
+	goto_if_eq VAR_BIKE_PARTS_QUEST, 2, Route18_EastEntrance_1F_EventScript_TimeClerkReturnParts
+	goto_if_eq VAR_BIKE_PARTS_QUEST, 1, Route18_EastEntrance_1F_EventScript_TimeClerkRocketsOutside
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkIntro
+	release
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkRocketsOutside::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkRocketsOutside
+	release
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkReturnParts::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkReturnParts
+	release
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkTrialOpen::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkTrialOpen
+	release
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkHandIn::
+	special TimeTrial_BufferTimes
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkYourTime
+	special TimeTrial_SubmitTime
+	goto_if_eq VAR_RESULT, TRUE, Route18_EastEntrance_1F_EventScript_TimeClerkNewBest
+	special TimeTrial_BufferTimes
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkBestStill
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkNewBest::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkNewBest
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	end
+
+@ Gives every prize the best time has earned and not yet received, one at a time.
+Route18_EastEntrance_1F_EventScript_TimeClerkPrizes::
+	special TimeTrial_GetPrizeToGive
+	goto_if_eq VAR_RESULT, 1, Route18_EastEntrance_1F_EventScript_TimeClerkPrize1
+	goto_if_eq VAR_RESULT, 2, Route18_EastEntrance_1F_EventScript_TimeClerkPrize2
+	goto_if_eq VAR_RESULT, 3, Route18_EastEntrance_1F_EventScript_TimeClerkPrize3
+	goto_if_eq VAR_TEMP_2, 1, Route18_EastEntrance_1F_EventScript_TimeClerkNiceJob
+	special TimeTrial_BufferTimes
+	special TimeTrial_GetNextTarget
+	goto_if_eq VAR_RESULT, 0, Route18_EastEntrance_1F_EventScript_TimeClerkAllPrizes
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkNextTarget
+	release
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkAllPrizes::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkAllPrizes
+	release
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkNiceJob::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkNiceJob
+	release
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkPrize1::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrize1
+	checkitemspace ITEM_ROCKY_HELMET
+	goto_if_eq VAR_RESULT, FALSE, Route18_EastEntrance_1F_EventScript_TimeClerkBagFull
+	giveitem ITEM_ROCKY_HELMET
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_1
+	setvar VAR_TEMP_2, 1
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkPrize3::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrize3
+	checkitemspace ITEM_CHOICE_SCARF
+	goto_if_eq VAR_RESULT, FALSE, Route18_EastEntrance_1F_EventScript_TimeClerkBagFull
+	giveitem ITEM_CHOICE_SCARF
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_3
+	setvar VAR_TEMP_2, 1
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkBagFull::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkBagFull
+	release
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkPrize2::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrize2
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	givemon SPECIES_NINJASK, 30
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskPC
+	call EventScript_RestorePrevTextColor
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkNoRoomForMon
+	release
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskParty::
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_2
+	call Route18_EastEntrance_1F_EventScript_TimeClerkObtainedNinjask
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare
+	getpartysize
+	subvar VAR_RESULT, 1
+	copyvar VAR_0x8004, VAR_RESULT
+	call EventScript_ChangePokemonNickname
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskPC::
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_2
+	call Route18_EastEntrance_1F_EventScript_TimeClerkObtainedNinjask
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskSentToPC
+	call EventScript_NameReceivedBoxMon
+Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskSentToPC::
+	call EventScript_TransferredToPC
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkObtainedNinjask::
+	bufferspeciesname STR_VAR_1, SPECIES_NINJASK
+	playfanfare MUS_LEVEL_UP
+	message Text_PlayerObtainedTheMon
+	waitmessage
+	waitfanfare
+	return
+
+Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare::
+	call EventScript_RestorePrevTextColor
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkTakeCare
+	setvar VAR_TEMP_2, 1
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
+	end

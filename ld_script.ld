@@ -191,6 +191,7 @@ SECTIONS {
         src/battle_anim_utility_funcs.o(.text);
         src/battle_intro.o(.text);
         src/bike.o(.text);
+        src/time_trial.o(.text);
         src/easy_chat.o(.text);
         src/mon_markings.o(.text);
         src/mail.o(.text);
@@ -510,6 +511,7 @@ SECTIONS {
         src/battle_anim_utility_funcs.o(.rodata);
         src/battle_intro.o(.rodata);
         src/bike.o(.rodata);
+        src/time_trial.o(.rodata);
         src/easy_chat.o(.rodata);
         src/mon_markings.o(.rodata);
         src/mail.o(.rodata);

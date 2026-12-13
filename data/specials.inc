@@ -488,4 +488,10 @@ gSpecials::
 	def_special GiveShinyGiftMon
 	def_special GlitchObjectEventPalette
 	def_special IsSpeciesCaught
+	def_special TimeTrial_BufferTimes
+	def_special TimeTrial_SubmitTime
+	def_special TimeTrial_GetPrizeToGive
+	def_special TimeTrial_GetNextTarget
+	def_special TimeTrial_DebugReset
+	def_special TimeTrial_DebugSetBest
 gSpecialsEnd::

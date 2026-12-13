@@ -110,3 +110,15 @@ Route16_Text_LeaNotEnoughMons::
     .string "POKéMON with you?\p"
     .string "Doesn't it feel lonely for you or\n"
     .string "your POKéMON?$"
+
+Route16_Text_TimeTrial3::
+    .string "3…$"
+
+Route16_Text_TimeTrial2::
+    .string "2…$"
+
+Route16_Text_TimeTrial1::
+    .string "1…$"
+
+Route16_Text_TimeTrialGo::
+    .string "GO!$"

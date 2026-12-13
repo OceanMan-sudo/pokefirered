@@ -301,10 +301,59 @@ Route16_NorthEntrance_1F_EventScript_BikeClerkGotParts::
 	release
 	end
 
+@ Cycling Road time trial (12 December 2026): VAR_TIME_TRIAL_STATE 0 idle, 1 starting (countdown on
+@ Route 16), 2 running, 3 finished (time not handed in at the Route 18 gatehouse). Clock: src/time_trial.c.
 Route16_NorthEntrance_1F_EventScript_BikeClerkAfter::
-	msgbox Route16_NorthEntrance_1F_Text_ClerkAfter
+	goto_if_eq VAR_TIME_TRIAL_STATE, 3, Route16_NorthEntrance_1F_EventScript_TrialHandInFirst
+	goto_if_ne VAR_TIME_TRIAL_BEST, 0, Route16_NorthEntrance_1F_EventScript_TrialOfferAgain
+	msgbox Route16_NorthEntrance_1F_Text_TrialOffer, MSGBOX_YESNO
+	goto Route16_NorthEntrance_1F_EventScript_TrialAnswer
+	end
+
+Route16_NorthEntrance_1F_EventScript_TrialOfferAgain::
+	msgbox Route16_NorthEntrance_1F_Text_TrialOfferAgain, MSGBOX_YESNO
+	goto Route16_NorthEntrance_1F_EventScript_TrialAnswer
+	end
+
+Route16_NorthEntrance_1F_EventScript_TrialAnswer::
+	goto_if_eq VAR_RESULT, NO, Route16_NorthEntrance_1F_EventScript_TrialDeclined
+	msgbox Route16_NorthEntrance_1F_Text_TrialStartingLine
+	closemessage
+	@ The only spot facing the CLERK is (6, 10) (the counter fills row 9); walk from there to the
+	@ lower west door (1, 12). From anywhere else, go straight out.
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 6, Route16_NorthEntrance_1F_EventScript_TrialGoOut
+	goto_if_ne VAR_0x8005, 10, Route16_NorthEntrance_1F_EventScript_TrialGoOut
+	applymovement OBJ_EVENT_ID_PLAYER, Route16_NorthEntrance_1F_Movement_TrialWalkOut
+	waitmovement 0
+Route16_NorthEntrance_1F_EventScript_TrialGoOut::
+	@ As stepping out of the west door normally does: Cycling Road on, bike on (Route 16's map scripts).
+	setvar VAR_MAP_SCENE_ROUTE16, 1
+	setvar VAR_TIME_TRIAL_STATE, 1
+	warp MAP_ROUTE16, 3
+	waitstate
 	release
 	end
+
+Route16_NorthEntrance_1F_EventScript_TrialDeclined::
+	msgbox Route16_NorthEntrance_1F_Text_TrialDeclined
+	release
+	end
+
+Route16_NorthEntrance_1F_EventScript_TrialHandInFirst::
+	msgbox Route16_NorthEntrance_1F_Text_TrialHandInFirst
+	release
+	end
+
+Route16_NorthEntrance_1F_Movement_TrialWalkOut::
+	walk_down
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
 
 @ The CLERK is behind the upper counter (6, 8); BUTCH (6, 10) and CASSIDY (7, 10) face him across it.
 @ They leave by the west door (1, 12): along row 10, down column 2 and one step left, so they face left as they go out (owner, 12 December).

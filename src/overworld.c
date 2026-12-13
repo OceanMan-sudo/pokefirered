@@ -1,4 +1,5 @@
 #include "global.h"
+#include "time_trial.h"
 #include "gflib.h"
 #include "bg_regs.h"
 #include "cable_club.h"
@@ -1458,7 +1459,10 @@ void CB1_Overworld(void)
         if (QL_GetPlaybackState() == QL_PLAYBACK_STATE_RUNNING || gQuestLogState == QL_STATE_PLAYBACK)
             DoCB1_Overworld_QuestLogPlayback();
         else
+        {
             DoCB1_Overworld(gMain.newKeys, gMain.heldKeys);
+            TimeTrial_Update(); // Cycling Road time trial clock and timer box (12 December 2026)
+        }
     }
 }
 

@@ -2,7 +2,46 @@ Route16_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, Route16_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, Route16_OnTransition
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, Route16_OnWarp
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, Route16_OnFrame
 	.byte 0
+
+Route16_OnFrame::
+	map_script_2 VAR_TIME_TRIAL_STATE, 1, Route16_EventScript_TimeTrialCountdown
+	.2byte 0
+
+@ Cycling Road time trial (12 December 2026): the Route 16 gatehouse CLERK sends the player out of
+@ the west door with VAR_TIME_TRIAL_STATE 1; the clock (src/time_trial.c) runs from state 2.
+Route16_EventScript_TimeTrialCountdown::
+	lockall
+	applymovement OBJ_EVENT_ID_PLAYER, Route16_Movement_TimeTrialFaceLeft
+	waitmovement 0
+	delay 20
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playse SE_BALL_BOUNCE_1
+	message Route16_Text_TimeTrial3
+	waitmessage
+	delay 50
+	playse SE_BALL_BOUNCE_1
+	message Route16_Text_TimeTrial2
+	waitmessage
+	delay 50
+	playse SE_BALL_BOUNCE_1
+	message Route16_Text_TimeTrial1
+	waitmessage
+	delay 50
+	playse SE_BIKE_BELL
+	message Route16_Text_TimeTrialGo
+	waitmessage
+	delay 30
+	closemessage
+	call EventScript_RestorePrevTextColor
+	setvar VAR_TIME_TRIAL_STATE, 2
+	releaseall
+	end
+
+Route16_Movement_TimeTrialFaceLeft::
+	face_left
+	step_end
 
 Route16_OnResume::
 	call_if_set FLAG_SYS_SPECIAL_WILD_BATTLE, Route16_EventScript_RemoveSnorlax

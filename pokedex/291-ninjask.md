@@ -26,7 +26,7 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Nincada.
+- Gift: Route 18 East Entrance 1F, level 30
 
 ## Level-up moves
 

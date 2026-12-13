@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (12 December 2026): `FLAG_0x0F3` and up (check before using them); `VAR_0x4091`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (12 December 2026): `FLAG_0x0F6` and up (check before using them); `VAR_0x4094`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -46,6 +46,12 @@ Free and checked (12 December 2026): `FLAG_0x0F3` and up (check before using the
 | 0x0F1 | `FLAG_GOT_ASSAULT_VEST` (was `FLAG_0x0F1`) | Route 15 gatehouse 2F COOLTRAINER gave the ASSAULT VEST |
 | 0x0F2 | `FLAG_BIKE_FAST_GEAR` (was `FLAG_0x0F2`) | The BICYCLE is in its fast gear (only used once `VAR_BIKE_PARTS_QUEST` is 3) |
 | 0x4090 | `VAR_BIKE_PARTS_QUEST` (was `VAR_0x4090`, a variable) | BUTCH & CASSIDY bike parts: 0 not started, 1 fled the Route 16 gatehouse, 2 beaten on Route 18, 3 parts returned (gears) |
+| 0x0F3 | `FLAG_GOT_TIME_TRIAL_PRIZE_1` (was `FLAG_0x0F3`) | Cycling Road time trial: the Route 18 gatehouse clerk gave the ROCKY HELMET (best time under 0:40.00) |
+| 0x0F4 | `FLAG_GOT_TIME_TRIAL_PRIZE_2` (was `FLAG_0x0F4`) | Cycling Road time trial: gave the level 30 NINJASK (under 0:28.00) |
+| 0x0F5 | `FLAG_GOT_TIME_TRIAL_PRIZE_3` (was `FLAG_0x0F5`) | Cycling Road time trial: gave the CHOICE SCARF (under 0:21.00) |
+| 0x4091 | `VAR_TIME_TRIAL_STATE` (was `VAR_0x4091`, a variable) | Cycling Road time trial: 0 idle, 1 starting (countdown), 2 running, 3 finished (time not handed in) |
+| 0x4092 | `VAR_TIME_TRIAL_TIME` (was `VAR_0x4092`, a variable) | Cycling Road time trial: the current or finished run's time in frames |
+| 0x4093 | `VAR_TIME_TRIAL_BEST` (was `VAR_0x4093`, a variable) | Cycling Road time trial: best handed-in time in frames (0 = none) |
 | 0x180 | `FLAG_HIDE_ROUTE12_TM18` (was `FLAG_HIDE_ROUTE15_TM18`) | Route 12 item ball (18, 36), now TM18 RAIN DANCE (moved from Route 15, 12 December). The old Route 12 TM48 flag 0x17E is unused (left so a save that took TM48 still sees this ball) |
 | 0x256 | `FLAG_GOT_TM30_FROM_OAKS_AIDE` (was `FLAG_GOT_EXP_SHARE_FROM_OAKS_AIDE`) | Route 15 gatehouse 2F AIDE gave TM30 SHADOW BALL (was the EXP. SHARE until 12 December) |
 | 0x0CB | `FLAG_ROUTE8_MILTANK_CURED` (was `FLAG_0x0CB`) | Route 8 MOO MOO MEADOWS: the NURSE was given a SITRUS BERRY; the sick MILTANK is cured, the BEAUTY sells MOOMOO MILK |

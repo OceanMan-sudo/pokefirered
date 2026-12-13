@@ -1,6 +1,6 @@
 # Cycling Road time trial (owner's plan, 12 December 2026)
 
-**Status:** design agreed 12 December; dialogue drafted and waiting for the owner's OK; nothing built yet.
+**Status:** built 12 December (light checks: the C files syntax-checked with the host compiler, the scripts through a host assembler and a label check; the full ROM was not built in the chat). Not yet tested. Dialogue as approved by the owner 12 December (his edits to the ROCKETS line, NINJASK's lines and the "Nice job!" line after prizes). Small additions: a shorter offer once a time is on record ("Back for another TIME TRIAL?"), and the CLERK's gear explanation now ends by telling the player to talk to him again for "something special".
 
 ## Agreed
 

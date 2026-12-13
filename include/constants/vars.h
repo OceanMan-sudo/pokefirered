@@ -196,9 +196,9 @@
 #define VAR_CARD_SHOP_QUEST        0x408E // was VAR_0x408E: Route 5 card shop quest (0 not started, 1 has the RATTATA CARD, 2 got the MYSTIC TICKET)
 #define VAR_VERMILION_GYM_SWITCH2  0x408F // was VAR_0x408F: Vermilion Gym trash cans: 0 until the first switch is found, then the number of the can hiding the second
 #define VAR_BIKE_PARTS_QUEST       0x4090 // was VAR_0x4090: Cycling Road bike parts (0 not started, 1 BUTCH & CASSIDY fled the Route 16 gate, 2 beaten on Route 18 and got the parts, 3 parts returned: bike gears)
-#define VAR_0x4091                 0x4091
-#define VAR_0x4092                 0x4092
-#define VAR_0x4093                 0x4093
+#define VAR_TIME_TRIAL_STATE       0x4091 // was VAR_0x4091: Cycling Road time trial (0 idle, 1 starting, 2 running, 3 finished, time not handed in)
+#define VAR_TIME_TRIAL_TIME        0x4092 // was VAR_0x4092: time of the current or finished run, in frames
+#define VAR_TIME_TRIAL_BEST        0x4093 // was VAR_0x4093: best handed-in time, in frames (0 = none yet)
 #define VAR_0x4094                 0x4094
 #define VAR_0x4095                 0x4095
 #define VAR_0x4096                 0x4096

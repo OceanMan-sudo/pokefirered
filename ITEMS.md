@@ -11,13 +11,13 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | BERRY JUICE | Route 14 Cafe (shop) |
 | LIFE ORB | Pokemon Tower 7F (given or found (script)) |
 | CHOICE SPECS | **nowhere yet** |
-| CHOICE SCARF | **nowhere yet** |
+| CHOICE SCARF | Route 18 East Entrance 1F (given or found (script)) |
 | FOCUS SASH | **nowhere yet** |
 | EXPERT BELT | Route 12 (given or found (script)) |
 | MUSCLE BAND | Celadon City Department Store 5F (shop) |
 | WISE GLASSES | Celadon City Department Store 5F (shop); Rocket Hideout B2F (item ball) |
 | WIDE LENS | Route 5 Local Card Shop (given or found (script)) |
-| ROCKY HELMET | **nowhere yet** |
+| ROCKY HELMET | Route 18 East Entrance 1F (given or found (script)) |
 | ASSAULT VEST | Route 15 West Entrance 2F (given or found (script)) |
 | FAIRY FEATHER | Celadon City Game Corner Prize Room (Game Corner prize) |
 | BRIGHTPOWDER | Saffron City Battle House (given or found (script)) |
