@@ -531,7 +531,7 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
@@ -544,6 +544,7 @@ EventScript_DebugProgress::
 	goto_if_eq VAR_RESULT, 9, EventScript_DebugTrialReset
 	goto_if_eq VAR_RESULT, 10, EventScript_DebugTrialBest
 	goto_if_eq VAR_RESULT, 11, EventScript_DebugSafariDexDone
+	goto_if_eq VAR_RESULT, 12, EventScript_DebugSwapFossil
 	goto EventScript_DebugMain
 
 EventScript_DebugBadges::
@@ -660,6 +661,21 @@ EventScript_DebugTrialBest::
 EventScript_DebugSafariDexDone::
 	special DebugMenu_SetSafariSpeciesCaught
 	goto EventScript_DebugProgressDone
+
+@ Swaps the Mt. Moon fossil you took (DOME <-> HELIX), which decides the Fuchsia fossil display
+@ (DOME taken: OMANYTE and "LORD HELIX!"; HELIX taken: KABUTO). Leave and re-enter Fuchsia to see it.
+EventScript_DebugSwapFossil::
+	goto_if_set FLAG_GOT_DOME_FOSSIL, EventScript_DebugSwapToHelix
+	setflag FLAG_GOT_DOME_FOSSIL
+	clearflag FLAG_GOT_HELIX_FOSSIL
+	msgbox DebugMenu_Text_NowDomeFossil
+	goto EventScript_DebugProgress
+
+EventScript_DebugSwapToHelix::
+	clearflag FLAG_GOT_DOME_FOSSIL
+	setflag FLAG_GOT_HELIX_FOSSIL
+	msgbox DebugMenu_Text_NowHelixFossil
+	goto EventScript_DebugProgress
 
 EventScript_DebugProgressDone::
 	msgbox DebugMenu_Text_ProgressDone
@@ -1197,6 +1213,17 @@ DebugMenu_Text_CyclingRoadTrainers::
 
 DebugMenu_Text_SafariDexDone::
     .string "SAFARI DEX DONE$"
+
+DebugMenu_Text_SwapFossil::
+    .string "SWAP MT. MOON FOSSIL$"
+
+DebugMenu_Text_NowDomeFossil::
+    .string "You took the DOME FOSSIL.\n"
+    .string "Fuchsia shows OMANYTE.$"
+
+DebugMenu_Text_NowHelixFossil::
+    .string "You took the HELIX FOSSIL.\n"
+    .string "Fuchsia shows KABUTO.$"
 
 DebugMenu_Text_ProgressDone::
     .string "Done!$"
