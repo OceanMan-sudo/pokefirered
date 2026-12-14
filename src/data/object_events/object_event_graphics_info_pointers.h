@@ -365,4 +365,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_JANINE]                  = &gObjectEventGraphicsInfo_Janine,
     [OBJ_EVENT_GFX_SAFARI_NEPHEW]           = &gObjectEventGraphicsInfo_SafariNephew,
     [OBJ_EVENT_GFX_GIRAFARIG]               = &gObjectEventGraphicsInfo_Girafarig,
+    [OBJ_EVENT_GFX_NINJA_BOY]               = &gObjectEventGraphicsInfo_NinjaBoy,
 };

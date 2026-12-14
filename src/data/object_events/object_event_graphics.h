@@ -130,6 +130,7 @@ const u16 gObjectEventPic_Biker[] = INCBIN_U16("graphics/object_events/pics/peop
 const u16 gObjectEventPic_CyclistM[] = INCBIN_U16("graphics/object_events/pics/people/cyclist_m.4bpp");
 const u16 gObjectEventPic_CyclistF[] = INCBIN_U16("graphics/object_events/pics/people/cyclist_f.4bpp");
 const u16 gObjectEventPic_RichBoyEmerald[] = INCBIN_U16("graphics/object_events/pics/people/rich_boy_emerald.4bpp");
+const u16 gObjectEventPic_NinjaBoy[] = INCBIN_U16("graphics/object_events/pics/people/ninja_boy.4bpp");
 const u16 gObjectEventPic_GymGuy[] = INCBIN_U16("graphics/object_events/pics/people/gym_guy.4bpp");
 const u16 gObjectEventPic_Man[] = INCBIN_U16("graphics/object_events/pics/people/man.4bpp");
 const u16 gObjectEventPic_Rocker[] = INCBIN_U16("graphics/object_events/pics/people/rocker.4bpp");

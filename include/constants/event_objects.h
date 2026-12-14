@@ -183,8 +183,9 @@
 #define OBJ_EVENT_GFX_JANINE 179
 #define OBJ_EVENT_GFX_SAFARI_NEPHEW 180
 #define OBJ_EVENT_GFX_GIRAFARIG 181
+#define OBJ_EVENT_GFX_NINJA_BOY 182
 
-#define NUM_OBJ_EVENT_GFX     182
+#define NUM_OBJ_EVENT_GFX     183
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

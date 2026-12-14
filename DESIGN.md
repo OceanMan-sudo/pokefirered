@@ -563,7 +563,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Misty | Corsola 21, Psyduck 20, Starmie 23 (Oran Berry) | Changed |
 | Lt. Surge | Lanturn 23, Voltorb 21, Elekid 22, Raichu 26 | Changed |
 | Erika | Jumpluff 33, Victreebel 33, Tangela 32 (Regenerator), Vileplume 34, each holding a pinch berry (8 December) | Changed |
-| Koga | Crobat 39, Ariados 38, Muk 41, Venomoth 38, Weezing 43 | Changed |
+| Koga | Ariados 39 (BrightPowder), Muk 40 (Leftovers), Venomoth 42 (Smoke Ball), Weezing 40 (Sitrus Berry), Crobat 43 (Poison Barb) (13 December) | Changed |
 | Sabrina | Mr. Mime 39, Espeon 41, Haunter 37, Girafarig 37, Alakazam 44 | Changed |
 | Blaine | Magcargo 43, Rapidash 44, Magmar 45, Octillery 44, Arcanine 46 | Changed |
 | Giovanni | Rhyhorn 45, Dugtrio 42, Nidoqueen 44, Nidoking 45, Rhyhorn 50 | Original |

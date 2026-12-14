@@ -3271,36 +3271,21 @@ static const struct TrainerMonNoItemDefaultMoves sParty_JugglerNelson[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_JugglerKirk[] = {
     {
         .iv = 0,
-        .lvl = 31,
+        .lvl = 38,
         .species = SPECIES_DROWZEE,
     },
     {
         .iv = 0,
-        .lvl = 31,
-        .species = SPECIES_DROWZEE,
-    },
-    {
-        .iv = 0,
-        .lvl = 31,
-        .species = SPECIES_KADABRA,
-    },
-    {
-        .iv = 0,
-        .lvl = 31,
-        .species = SPECIES_DROWZEE,
+        .lvl = 38,
+        .species = SPECIES_HYPNO,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_JugglerShawn[] = {
     {
         .iv = 0,
-        .lvl = 34,
-        .species = SPECIES_DROWZEE,
-    },
-    {
-        .iv = 0,
-        .lvl = 34,
-        .species = SPECIES_HYPNO,
+        .lvl = 39,
+        .species = SPECIES_SCYTHER,
     },
 };
 
@@ -3340,36 +3325,43 @@ static const struct TrainerMonNoItemCustomMoves sParty_JugglerEdward[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_JugglerKayden[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_JugglerKayden[] = {
     {
         .iv = 0,
         .lvl = 38,
-        .species = SPECIES_HYPNO,
+        .species = SPECIES_QWILFISH,
+        .moves = {MOVE_WATER_GUN, MOVE_PIN_MISSILE, MOVE_REVENGE, MOVE_TAKE_DOWN},
+    },
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_FORRETRESS,
+        .moves = {MOVE_REVENGE, MOVE_IRON_HEAD, MOVE_SPIKES, MOVE_POISON_JAB},
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_JugglerNate[] = {
     {
         .iv = 0,
-        .lvl = 34,
-        .species = SPECIES_DROWZEE,
+        .lvl = 38,
+        .species = SPECIES_HAUNTER,
     },
     {
         .iv = 0,
-        .lvl = 34,
-        .species = SPECIES_KADABRA,
+        .lvl = 38,
+        .species = SPECIES_TENTACRUEL,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TamerPhil[] = {
     {
         .iv = 40,
-        .lvl = 34,
-        .species = SPECIES_SANDSLASH,
+        .lvl = 38,
+        .species = SPECIES_KOFFING,
     },
     {
         .iv = 40,
-        .lvl = 34,
+        .lvl = 38,
         .species = SPECIES_ARBOK,
     },
 };
@@ -3377,18 +3369,18 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TamerPhil[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_TamerEdgar[] = {
     {
         .iv = 40,
-        .lvl = 33,
-        .species = SPECIES_ARBOK,
+        .lvl = 37,
+        .species = SPECIES_ARIADOS,
     },
     {
         .iv = 40,
-        .lvl = 33,
+        .lvl = 37,
         .species = SPECIES_SANDSLASH,
     },
     {
         .iv = 40,
-        .lvl = 33,
-        .species = SPECIES_ARBOK,
+        .lvl = 37,
+        .species = SPECIES_ARIADOS,
     },
 };
 
@@ -5836,36 +5828,41 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderErika[] = {
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_LeaderKoga[] = {
+static const struct TrainerMonItemCustomMoves sParty_LeaderKoga[] = {
     {
         .iv = 0,
         .lvl = 39,
-        .species = SPECIES_CROBAT,
-        .moves = {MOVE_POISON_FANG, MOVE_CONFUSE_RAY, MOVE_AERIAL_ACE, MOVE_TOXIC},
-    },
-    {
-        .iv = 0,
-        .lvl = 38,
         .species = SPECIES_ARIADOS,
+        .heldItem = ITEM_BRIGHT_POWDER,
         .moves = {MOVE_NIGHT_SLASH, MOVE_TWINEEDLE, MOVE_PAIN_SPLIT, MOVE_TOXIC},
     },
     {
         .iv = 0,
-        .lvl = 41,
+        .lvl = 40,
         .species = SPECIES_MUK,
+        .heldItem = ITEM_LEFTOVERS,
         .moves = {MOVE_PROTECT, MOVE_SLUDGE_BOMB, MOVE_ACID_ARMOR, MOVE_TOXIC},
     },
     {
         .iv = 0,
-        .lvl = 38,
+        .lvl = 42,
         .species = SPECIES_VENOMOTH,
+        .heldItem = ITEM_SMOKE_BALL,
         .moves = {MOVE_SIGNAL_BEAM, MOVE_PSYCHIC, MOVE_DOUBLE_TEAM, MOVE_TOXIC},
     },
     {
         .iv = 0,
-        .lvl = 43,
+        .lvl = 40,
         .species = SPECIES_WEEZING,
+        .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_DOUBLE_TEAM, MOVE_SLUDGE_BOMB, MOVE_FLAMETHROWER, MOVE_TOXIC},
+    },
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_CROBAT,
+        .heldItem = ITEM_POISON_BARB,
+        .moves = {MOVE_POISON_FANG, MOVE_CONFUSE_RAY, MOVE_AERIAL_ACE, MOVE_TOXIC},
     },
 };
 

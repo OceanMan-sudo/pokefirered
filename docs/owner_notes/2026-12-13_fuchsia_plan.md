@@ -41,3 +41,6 @@ The owner edited every line in the "Fuchsia City dialogue" doc (claude.ai artifa
 
 ## TVs (13 December, night)
 Owner's text for the two TVs: BILL's family's house (House 1) shows a SHONEN ANIME, the MOVE DELETER's house (House 3) a VIDEO GAME CUTSCENE. Both houses use `LAYOUT_HOUSE1`, whose TV is at (5, 1); neither had a TV sign before, so each got a sign event and script. Gym next: the owner arrives at about level 40–41 and is happy with KOGA's top level of 43.
+
+## Gym (13 December, night)
+The owner gave new teams for KOGA (now with held items, CROBAT 43 last) and every gym trainer, made PHIL, EDGAR and SHAWN NINJA BOYs, and changed the gym guy's after-win line. Choices Claude made: FORRETRESS gets the custom moves (Revenge, Iron Head, Spikes, Poison Jab), and QWILFISH keeps the moves it would normally have at 38, written out; "Poison Bard" read as POISON BARB; NINJA BOY overworld recoloured grey with red hair to match its battle picture; NINJA BOY AI level KNOCKOUT like the classes it replaces. NINJA BOY prize money is still the RS value (3 per level, TAMER and JUGGLER were 10). SMOKE BALL has no effect in a trainer battle (it only helps flee wild battles).

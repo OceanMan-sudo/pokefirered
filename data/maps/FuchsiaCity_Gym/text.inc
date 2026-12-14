@@ -139,8 +139,8 @@ FuchsiaCity_Gym_Text_GymGuyAdvice::
     .string "to reach him.$"
 
 FuchsiaCity_Gym_Text_GymGuyPostVictory::
-    .string "It's amazing how ninja can terrify,\n"
-    .string "even now!$"
+    .string "You're going to be the next\n"
+    .string "CHAMPION. Believe it!$"
 
 FuchsiaCity_Gym_Text_GymStatue::
     .string "FUCHSIA POKéMON GYM\n"
