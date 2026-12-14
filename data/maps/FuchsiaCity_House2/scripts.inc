@@ -60,14 +60,15 @@ FuchsiaCity_House2_EventScript_FishingGurusBrother_8:
 
 FuchsiaCity_House2_EventScript_FishingGurusBrother_Text_0:
 # 12 "data/maps/FuchsiaCity_House2/scripts.pory"
-	.string "Happy fishing, master fisherman!$"
+	.string "Happy fishing! Make your next reel a\n"
+	.string "good one!$"
 
 FuchsiaCity_House2_EventScript_FishingGurusBrother_Text_1:
 # 19 "data/maps/FuchsiaCity_House2/scripts.pory"
 	.string "Well, I'll be! You fished up a\n"
-	.string "FEEBAS from my pond!\p"
-	.string "My friends and I have been trying for\n"
-	.string "years… You truly are a master\l"
+	.string "FEEBAS from the pond!\p"
+	.string "Many fishermen have failed to catch\n"
+	.string "one… You truly are a master\l"
 	.string "fisherman!\p"
 	.string "Here, you've earned these.$"
 
@@ -91,5 +92,5 @@ FuchsiaCity_House2_EventScript_FishingGurusBrother_Text_3:
 	.string "All they ever pull up is GOLDEEN,\n"
 	.string "and they give up.\p"
 	.string "But patience is a fisherman's best\n"
-	.string "friend. Bring me proof, and I'll\l"
-	.string "make it worth your while.$"
+	.string "friend! Why don't you try catching\l"
+	.string "that rare POKéMON yourself?$"

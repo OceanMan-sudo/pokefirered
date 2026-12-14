@@ -763,6 +763,11 @@ static const union AnimCmd *const sAnims_ButchAndCassidy[] =
     sAnim_GeneralFrame0,
 };
 
+static const union AnimCmd *const sAnims_KunoichiJanine[] =
+{
+    sAnim_GeneralFrame0,
+};
+
 const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
 {
     [TRAINER_PIC_AQUA_LEADER_ARCHIE]    = sAnims_AquaLeaderArchie,
@@ -918,4 +923,5 @@ const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
     [TRAINER_PIC_JESSIE]                = sAnims_Jessie,
     [TRAINER_PIC_JESSIE_AND_JAMES]      = sAnims_JessieAndJames,
     [TRAINER_PIC_BUTCH_AND_CASSIDY]     = sAnims_ButchAndCassidy,
+    [TRAINER_PIC_KUNOICHI_JANINE]       = sAnims_KunoichiJanine,
 };

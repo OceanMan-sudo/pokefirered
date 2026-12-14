@@ -7,6 +7,7 @@ FuchsiaCity_OnTransition::
 	call_if_set FLAG_GOT_DOME_FOSSIL, FuchsiaCity_EventScript_SetOmanyteGfx
 	call_if_unset FLAG_GOT_DOME_FOSSIL, FuchsiaCity_EventScript_SetKabutoGfx
 	call_if_unset FLAG_ZOO_GIRAFARIG_DONATED, FuchsiaCity_EventScript_HideZooGirafarig
+	cleartrainerflag TRAINER_KUNOICHI_JANINE
 	end
 
 FuchsiaCity_EventScript_HideZooGirafarig::
@@ -148,7 +149,7 @@ const LOCALID_ZOO_GIRAFARIG = 18
 script LedgeGuy {
     lock
     faceplayer
-    msgbox(format("Don't you just hate that ledge there? We could get rid of it but… honestly, it's just more funny leaving it there."))
+    msgbox(format("Isn't that ledge over there just the worst? The town had the option to remove it during the reconstruction but… honestly, it's pretty funny leaving it there."))
 release
 end
 }
@@ -187,11 +188,11 @@ script FuchsiaCity_EventScript_ZooGentleman {
     lock
     faceplayer
     if (flag(FLAG_ZOO_GIRAFARIG_DONATED)) {
-        msgbox(format("GIRAFARIG has settled in splendidly. The visitors adore it, and the keepers can't stop fussing over it.\pDo pay my nephew a visit in the SAFARI ZONE office if you fancy more SAFARI challenges."))
+        msgbox(format("GIRAFARIG has settled in splendidly. The visitors adore it, and the keepers can't stop fussing over it.\pDo pay my nephew a visit in the SAFARI ZONE office if you fancy more challenges."))
         release
         end
     }
-    msgbox(format("Ah, hello there. Lovely day for the zoo, isn't it?\pThis pen, sadly, is still empty. I've been trying for ages to bring a GIRAFARIG here for my zoo, but I simply haven't been able to catch one.\pIf you ever catch one, might you consider donating it?\pI assure you, the POKéMON in my zoo are treated wonderfully. They enjoy their many visitors and the keepers who look after them."))
+    msgbox(format("Ah, hello there. Lovely day for the zoo, isn't it?\pThis pen, sadly, is still empty. I've been trying for ages to bring a GIRAFARIG here for the zoo, but I simply haven't been able to catch one.\pIf you ever find one, might you consider donating it?\pDon't worry - the POKéMON in this zoo are treated wonderfully.\pThey enjoy their many visitors and the keepers who look after them.\pAny GIRAFARIG donated will be well taken care of."))
     setvar(VAR_0x8005, SPECIES_GIRAFARIG)
     specialvar(VAR_RESULT, PartyHasSpecies)
     if (var(VAR_RESULT) == FALSE) {
@@ -248,7 +249,7 @@ script FuchsiaCity_EventScript_ZooGentleman {
     waitmoncry
     msgbox(format("Splendid! Look at it, already at home in its new pen!\pThank you, truly. Please, take these."))
     giveitem(ITEM_LUXURY_BALL, 10)
-    msgbox(format("You seem to be a fine catcher, er, SAFARI ZONE… catching… person… sort of thing.\pIf you'd like more SAFARI challenges, seek out my nephew. He works in the SAFARI ZONE office."))
+    msgbox(format("You seem to be a natural in the SAFARI ZONE!\pIf you'd like more SAFARI challenges, seek out my nephew. He works in the SAFARI ZONE office."))
     release
     end
 }
@@ -262,4 +263,59 @@ script FuchsiaCity_EventScript_ZooGirafarig {
     waitmoncry
     release
     end
+}
+
+# ---- GIRAFARIG sign on the pen's fence (38, 16), like the other zoo signs (13 December 2026)
+script FuchsiaCity_EventScript_GirafarigSign {
+    lockall
+    if (!flag(FLAG_ZOO_GIRAFARIG_DONATED)) {
+        msgbox(format("And this is where I'd put my GIRAFARIG!\pIf only I had one..."))
+        releaseall
+        end
+    }
+    setvar(VAR_0x8004, SPECIES_GIRAFARIG)
+    special(SetSeenMon)
+    showmonpic(SPECIES_GIRAFARIG, 10, 3)
+    msgbox("Name: GIRAFARIG\nGraciously donated to the zoo\pby {PLAYER}!$")
+    hidemonpic
+    releaseall
+    end
+}
+
+# ---- KUNOICHI JANINE (40, 6): there from the start; after the Champion she battles
+# (TRAINER_KUNOICHI_JANINE; FuchsiaCity_OnTransition clears her trainer flag, so leaving
+# and coming back allows a rematch) (owner's lines, 13 December 2026)
+script FuchsiaCity_EventScript_Janine {
+    lock
+    faceplayer
+    famechecker(FAMECHECKER_KOGA, 3)
+    if (!flag(FLAG_SYS_GAME_CLEAR)) {
+        msgbox(FuchsiaCity_Text_MyFatherIsGymLeader)
+        release
+        end
+    }
+    if (defeated(TRAINER_KUNOICHI_JANINE)) {
+        msgbox(FuchsiaCity_Text_JaninePostBattle)
+        release
+        end
+    }
+    msgbox(format("Not only did you defeat my father, KOGA, but you managed to become the CHAMPION?\pYou must be strong!\pI'm always looking for powerful opponents.\pLet's have a battle!"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("That's a pity."))
+        release
+        end
+    }
+    msgbox(format("Fufufu, I won't let you win!"))
+    trainerbattle_no_intro(TRAINER_KUNOICHI_JANINE, FuchsiaCity_Text_JanineDefeat)
+    msgbox(FuchsiaCity_Text_JaninePostBattle)
+    release
+    end
+}
+
+text FuchsiaCity_Text_JanineDefeat {
+    format("Such strength!")
+}
+
+text FuchsiaCity_Text_JaninePostBattle {
+    format("I'm going to really apply myself and improve my skills. I want to become much better than both my father and you!")
 }

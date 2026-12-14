@@ -43,12 +43,14 @@ script FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner {
         setvar(VAR_0x8004, SPECIES_TAUROS)
         specialvar(VAR_RESULT, IsSpeciesCaught)
         if (var(VAR_RESULT) == FALSE) {
-            msgbox(format("Hm? I may not look it, but I'm an expert at teaching POKéMON moves.\pI can help a POKéMON remember a move it has forgotten. But I only offer my services to TRAINERS who are great at the SAFARI GAME.\pProve it to me. Catch a TAUROS in the SAFARI ZONE and register it in your POKéDEX!"))
+            msgbox(format("Hm? I may not look it, but I'm an expert at teaching POKéMON moves.\pI can help any POKéMON remember a move it has forgotten. But I only offer my services to skilled TRAINERS.\pWant to use my services? Catch a TAUROS in the SAFARI ZONE to prove you're the real deal!\pThen, I'll be happy to teach your POKéMON forgotten moves!"))
             release
             end
         }
-        msgbox(format("Whoa, is that a TAUROS in your POKéDEX?! You actually caught one!\pThose things are incredibly hard to catch. They charge off before you can even throw a ball!\pAll right, you've proven yourself. From now on, I'll teach your POKéMON moves for free, as often as you like!"))
+        msgbox(format("Whoa, you managed to catch a TAUROS! You actually caught one!\pThose things are incredibly hard to catch. They charge off before you can even throw a ball!\pAll right, you've proven yourself. From now on, I'll teach your POKéMON moves for free, as often as you like!"))
         setflag(FLAG_SAFARI_RELEARNER_UNLOCKED)
+    } else {
+        msgbox(format("Ah, my favorite TAUROS wrangler!\pGot another POKéMON that needs its memory jogged?\pCome on, then! Let's see what we can do!"))
     }
     release
     goto(Common_EventScript_MoveRelearner)
@@ -60,29 +62,29 @@ script FuchsiaCity_SafariZone_Office_EventScript_SafariNephew {
     lock
     faceplayer
     if (flag(FLAG_GOT_SHINY_CHARM)) {
-        msgbox(format("Between you and me, the SAFARI ZONE is working on some new additions.\pI might have another challenge for you sometime soon. Keep an eye out!"))
+        msgbox(format("You know, I've been coming to the SAFARI ZONE for years, and I've never grown tired of it.\pEven when you've caught every kind of POKéMON, you never quite know what you'll find on your next visit!\pI wonder what POKéMON they'll bring in when they expand the SAFARI ZONE...\pI may have another challenge for you once the expansion is complete."))
         release
         end
     }
     if (!flag(FLAG_SAFARI_CHALLENGE_GIVEN)) {
-        msgbox(format("Oh, you're the one my uncle told me about! I hear you're not bad at the SAFARI GAME.\pThen how about a real challenge? Catch one of every POKéMON that lives in the SAFARI ZONE.\pI'll warn you, POKéMON like CHANSEY, TAUROS and KANGASKHAN can be quite elusive.\pIf you succeed, I'll give you a special prize!"))
+        msgbox(format("Oh, you're the TRAINER my uncle told me about! I hear you've got a knack for the SAFARI GAME!\pIsn't the SAFARI ZONE wonderful?\pJust you, a handful of SAFARI BALLS, and the wild!\pThere's nothing like the thrill of spotting a rare POKéMON in the tall grass.\pWhy, my heart still races whenever I see a CHANSEY!\pSay, have you ever considered catching EVERY POKéMON in the SAFARI ZONE?\pI'm being serious!\pIt's the ultimate SAFARI challenge!\pIt's no easy feat, but I've got a special, shiny prize for the first trainer that can do it!\pCome see me if you ever complete the challenge!"))
         setflag(FLAG_SAFARI_CHALLENGE_GIVEN)
     }
     specialvar(VAR_RESULT, CountUncaughtSafariSpecies)
     if (var(VAR_RESULT) != 0) {
         buffernumberstring(STR_VAR_1, VAR_RESULT)
-        msgbox(format("Let's see your POKéDEX… You still have {STR_VAR_1} more SAFARI ZONE POKéMON to catch. Good luck!"))
+        msgbox(format("Ah! How goes the hunt? Let's have a look at your POKéDEX...\pYou've still got {STR_VAR_1} kinds of POKéMON left to catch!\pDon't get discouraged! The harder a POKéMON is to catch, the sweeter the feeling when you finally catch it!"))
         release
         end
     }
-    msgbox(format("Let's see your POKéDEX… Wow! You've caught every POKéMON in the SAFARI ZONE!\pYou're the real deal. Here's your prize, as promised!"))
+    msgbox(format("Ah! Let's have a look at your POKéDEX...\pIncredible! You've caught every kind of POKéMON in the SAFARI ZONE!\pAll those hours wandering through the tall grass, all those POKéMON that got away... It was worth it, wasn't it?\pIt's a pleasure to meet someone who appreciates the art of catching POKéMON as much as I do.\pHere! I'd like you to have this!"))
     giveitem(ITEM_SHINY_CHARM)
     if (var(VAR_RESULT) == FALSE) {
         release
         end
     }
     setflag(FLAG_GOT_SHINY_CHARM)
-    msgbox(format("That's a SHINY CHARM. With it, you'll run into shiny POKéMON more often.\pBetween you and me, the SAFARI ZONE is working on some new additions.\pI might have another challenge for you sometime soon. Keep an eye out!"))
+    msgbox(format("That's a SHINY CHARM! It'll improve your chances of finding POKéMON with unusual colors.\pJust imagine all the remarkable POKéMON out there waiting to be discovered!\pOh, and between you and me, I've heard they're planning to expand the SAFARI ZONE.\pExciting, isn't it? Our catching days are far from over!"))
     release
     end
 }

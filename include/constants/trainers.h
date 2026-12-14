@@ -171,6 +171,7 @@
 #define TRAINER_PIC_JESSIE                150
 #define TRAINER_PIC_JESSIE_AND_JAMES      151 // ROOST CAFE double battle (owner's picture, 10 December 2026)
 #define TRAINER_PIC_BUTCH_AND_CASSIDY     152 // Route 18 double battle (owner's two pictures combined, 12 December 2026)
+#define TRAINER_PIC_KUNOICHI_JANINE       153 // Fuchsia City (owner's picture by SacredGBC123, 13 December 2026)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0
@@ -191,7 +192,7 @@
 #define TRAINER_CLASS_TEAM_AQUA           3
 #define TRAINER_CLASS_RS_AROMA_LADY       4
 #define TRAINER_CLASS_RS_RUIN_MANIAC      5
-#define TRAINER_CLASS_INTERVIEWER         6
+#define TRAINER_CLASS_KUNOICHI            6 // was TRAINER_CLASS_INTERVIEWER (unused RS class): KUNOICHI JANINE, Fuchsia City (13 December 2026)
 #define TRAINER_CLASS_RS_TUBER_F          7
 #define TRAINER_CLASS_RS_TUBER_M          8
 #define TRAINER_CLASS_RS_COOLTRAINER      9

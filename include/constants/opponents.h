@@ -8,7 +8,7 @@
 #define TRAINER_ROCKET_DUO_BIKE_PARTS              3 // was TRAINER_AQUA_GRUNT_F (RS dummy): BUTCH & CASSIDY on Route 18 (bike parts quest)
 #define TRAINER_RS_AROMA_LADY                      4
 #define TRAINER_RS_RUIN_MANIAC                     5
-#define TRAINER_INTERVIEWER                        6
+#define TRAINER_KUNOICHI_JANINE                    6 // was TRAINER_INTERVIEWER (RS dummy): JANINE in Fuchsia City after the Champion, rematch on re-entering (13 December 2026)
 #define TRAINER_RS_TUBER_F                         7
 #define TRAINER_RS_TUBER_M                         8
 #define TRAINER_RS_COOLTRAINER_M                   9

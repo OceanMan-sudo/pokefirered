@@ -14,6 +14,7 @@ static const u8 sTrainerClassAiLevels[] =
 {
     // Bosses and strong trainers
     [TRAINER_CLASS_LEADER] = AI_LEVEL_BOSS,
+    [TRAINER_CLASS_KUNOICHI] = AI_LEVEL_BOSS,
     [TRAINER_CLASS_ELITE_FOUR] = AI_LEVEL_BOSS,
     [TRAINER_CLASS_CHAMPION] = AI_LEVEL_BOSS,
     [TRAINER_CLASS_RIVAL_EARLY] = AI_LEVEL_BOSS,

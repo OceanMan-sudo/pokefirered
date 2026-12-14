@@ -453,6 +453,8 @@ const u32 gTrainerFrontPic_JessieAndJames[] = INCBIN_U32("graphics/trainers/fron
 const u32 gTrainerPalette_JessieAndJames[] = INCBIN_U32("graphics/trainers/palettes/jessie_and_james.gbapal.lz");
 const u32 gTrainerFrontPic_ButchAndCassidy[] = INCBIN_U32("graphics/trainers/front_pics/butch_and_cassidy_front_pic.4bpp.lz");
 const u32 gTrainerPalette_ButchAndCassidy[] = INCBIN_U32("graphics/trainers/palettes/butch_and_cassidy.gbapal.lz");
+const u32 gTrainerFrontPic_KunoichiJanine[] = INCBIN_U32("graphics/trainers/front_pics/kunoichi_janine_front_pic.4bpp.lz");
+const u32 gTrainerPalette_KunoichiJanine[] = INCBIN_U32("graphics/trainers/palettes/kunoichi_janine.gbapal.lz");
 
 const u8 gTrainerBackPic_Red[] = INCBIN_U8("graphics/trainers/back_pics/red_back_pic.4bpp");
 const u8 gTrainerBackPic_Leaf[] = INCBIN_U8("graphics/trainers/back_pics/leaf_back_pic.4bpp");

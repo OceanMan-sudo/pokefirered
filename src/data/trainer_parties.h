@@ -72,6 +72,34 @@ static const struct TrainerMonItemCustomMoves sParty_RocketDuoCafe[] = {
 };
 
 // JESSIE & JAMES at the ROOST CAFE after the Champion
+// KUNOICHI JANINE, Fuchsia City after the Champion (owner's team, 13 December 2026); every one holds a BRIGHTPOWDER
+static const struct TrainerMonItemCustomMoves sParty_KunoichiJanine[] = {
+    {
+        .iv = 255,
+        .lvl = 58,
+        .species = SPECIES_ARIADOS,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_POISON_JAB, MOVE_TOXIC, MOVE_SHADOW_BALL, MOVE_PROTECT},
+        .nature = TRAINER_NATURE(NATURE_BRAVE), // +Atk -Spe: slow, mostly physical
+    },
+    {
+        .iv = 255,
+        .lvl = 58,
+        .species = SPECIES_VENOMOTH,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_QUIVER_DANCE, MOVE_BUG_BUZZ, MOVE_PSYCHIC, MOVE_SLEEP_POWDER},
+        .nature = TRAINER_NATURE(NATURE_TIMID), // +Spe -Atk: special
+    },
+    {
+        .iv = 255,
+        .lvl = 60,
+        .species = SPECIES_CROBAT,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_TOXIC, MOVE_DOUBLE_TEAM, MOVE_HEAT_WAVE, MOVE_POISON_FANG},
+        .nature = TRAINER_NATURE(NATURE_NAIVE), // +Spe -SpDef: keeps both Atk and SpAtk
+    },
+};
+
 static const struct TrainerMonItemCustomMoves sParty_RocketDuoCafeChampion[] = {
     {
         .iv = 255,

@@ -544,7 +544,7 @@ const struct TrainerMoney gTrainerMoneyTable[] =
     {TRAINER_CLASS_HEX_MANIAC, 6},
     {TRAINER_CLASS_RS_PKMN_BREEDER, 10},
     {TRAINER_CLASS_TEAM_MAGMA, 5},
-    {TRAINER_CLASS_INTERVIEWER, 12},
+    {TRAINER_CLASS_KUNOICHI, 25},
     {TRAINER_CLASS_RS_TUBER_M, 1},
     {TRAINER_CLASS_RS_YOUNG_COUPLE, 8},
     {TRAINER_CLASS_GUITARIST, 8},
@@ -1644,6 +1644,7 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
             case F_TRAINER_PARTY_CUSTOM_MOVESET | F_TRAINER_PARTY_HELD_ITEM:
             {
                 const struct TrainerMonItemCustomMoves *partyData = gTrainers[trainerNum].party.ItemCustomMoves;
+                u8 natureOverride;
 
                 for (j = 0; gSpeciesNames[partyData[i].species][j] != EOS; j++)
                     nameHash += gSpeciesNames[partyData[i].species][j];
@@ -1658,6 +1659,12 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
                 {
                     SetMonData(&party[i], MON_DATA_MOVE1 + j, &partyData[i].moves[j]);
                     SetMonData(&party[i], MON_DATA_PP1 + j, &gBattleMoves[partyData[i].moves[j]].pp);
+                }
+                if (partyData[i].nature != 0)
+                {
+                    natureOverride = partyData[i].nature;
+                    SetMonData(&party[i], MON_DATA_NATURE_OVERRIDE, &natureOverride);
+                    CalculateMonStats(&party[i]);
                 }
                 break;
             }

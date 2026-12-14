@@ -196,8 +196,8 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "FuchsiaCity_EventScript_Lass",
-      "flag": "FLAG_HIDE_POSTGAME_GOSSIPERS"
+      "script": "FuchsiaCity_EventScript_Janine",
+      "flag": "0"
     },
     {
       "type": "object",
@@ -454,6 +454,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "FuchsiaCity_EventScript_SafariGameSign"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 16,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "FuchsiaCity_EventScript_GirafarigSign"
     },
     {
       "type": "hidden_item",
