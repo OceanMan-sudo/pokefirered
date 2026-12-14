@@ -52,3 +52,7 @@ FuchsiaCity_House3_EventScript_CancelForgetMove::
 	msgbox FuchsiaCity_House3_Text_ComeAgainToForgetOtherMoves
 	release
 	end
+
+FuchsiaCity_House3_EventScript_TV::
+	msgbox FuchsiaCity_House3_Text_TV, MSGBOX_SIGN
+	end

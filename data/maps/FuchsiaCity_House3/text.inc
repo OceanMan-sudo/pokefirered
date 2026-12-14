@@ -33,3 +33,16 @@ FuchsiaCity_House3_Text_NoEggShouldKnowMoves::
     .string "What?\n"
     .string "No EGG should know any moves.$"
 
+
+FuchsiaCity_House3_Text_TV::
+    .string "There's something on TV.\p"
+    .string "A sorcerer with ashen skin mocks\n"
+    .string "his hired assassin by calling him\l"
+    .string "a ninja.\p"
+    .string "The warrior repeatedly insists\n"
+    .string "that he is not a ninja, and that\l"
+    .string "he is LIN KUEI.\p"
+    .string "The sorcerer gives him a smug\n"
+    .string "smile.\p"
+    .string "“Ninja!” he repeats gleefully.\p"
+    .string "It's a VIDEO GAME CUTSCENE!$"

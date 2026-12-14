@@ -16,3 +16,7 @@ FuchsiaCity_House1_EventScript_OldMan::
 FuchsiaCity_House1_EventScript_LittleBoy::
 	msgbox FuchsiaCity_House1_Text_BillFilesHisOwnMonData, MSGBOX_NPC
 	end
+
+FuchsiaCity_House1_EventScript_TV::
+	msgbox FuchsiaCity_House1_Text_TV, MSGBOX_SIGN
+	end

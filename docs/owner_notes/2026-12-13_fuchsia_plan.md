@@ -38,3 +38,6 @@ Everything above, in one batch. Choices Claude made: the pen GIRAFARIG walks x 3
 
 ## Dialogue pass and JANINE (13 December, evening)
 The owner edited every line in the "Fuchsia City dialogue" doc (claude.ai artifact 029adf2f); those lines are in the game. Decisions: JANINE is there from the start (old LASS line until the Champion), then KUNOICHI JANINE battles with the owner's team, all holding BRIGHTPOWDER, natures picked by Claude (ARIADOS Brave, VENOMOTH Timid, CROBAT Naive), rematch after leaving and coming back; battle sprite by SacredGBC123 (owner noted the outline is a bit thick; shrunk to 85% after testing, `JANINE_BATTLE_SCALE` in `dev_scripts/fuchsia/make_gfx.py`; JANINE moved to (40, 5)). GIRAFARIG sign on the pink sign tile at (38, 16), like the other zoo signs. The pen GIRAFARIG is talkable through the front fence (counter metatile).
+
+## TVs (13 December, night)
+Owner's text for the two TVs: BILL's family's house (House 1) shows a SHONEN ANIME, the MOVE DELETER's house (House 3) a VIDEO GAME CUTSCENE. Both houses use `LAYOUT_HOUSE1`, whose TV is at (5, 1); neither had a TV sign before, so each got a sign event and script. Gym next: the owner arrives at about level 40–41 and is happy with KOGA's top level of 43.
