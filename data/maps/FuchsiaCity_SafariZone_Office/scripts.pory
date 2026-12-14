@@ -37,6 +37,8 @@ FuchsiaCity_SafariZone_Office_EventScript_Worker4::
 # ---- FAT MAN (17, 8): the move relearner, moved here from the move deleter's house (13 December 2026).
 # Free and unlimited once the player has caught a TAUROS (FLAG_SAFARI_RELEARNER_UNLOCKED).
 script FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    special(QuestLog_CutRecording)
     lock
     faceplayer
     if (!flag(FLAG_SAFARI_RELEARNER_UNLOCKED)) {
@@ -47,13 +49,16 @@ script FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner {
             release
             end
         }
-        msgbox(format("Whoa, you managed to catch a TAUROS! You actually caught one!\pThose things are incredibly hard to catch. They charge off before you can even throw a ball!\pAll right, you've proven yourself. From now on, I'll teach your POKéMON moves for free, as often as you like!"))
         setflag(FLAG_SAFARI_RELEARNER_UNLOCKED)
+        msgbox(format("Whoa, you managed to catch a TAUROS! You actually caught one!\pThose things are incredibly hard to catch. They charge off before you can even throw a ball!\pAll right, you've proven yourself. From now on, I'll teach your POKéMON moves for free, as often as you like!\pDo you want me to teach a move to a POKéMON of yours?"), MSGBOX_YESNO)
     } else {
-        msgbox(format("Ah, my favorite TAUROS wrangler!\pGot another POKéMON that needs its memory jogged?\pCome on, then! Let's see what we can do!"))
+        msgbox(format("Ah, my favorite TAUROS wrangler!\pGot another POKéMON that needs its memory jogged?\pCome on, then! Let's see what we can do!\pDo you want me to teach a move to a POKéMON of yours?"), MSGBOX_YESNO)
     }
-    release
-    goto(Common_EventScript_MoveRelearner)
+    // Skips the shared relearner's own introduction (owner, 13 December 2026)
+    if (var(VAR_RESULT) == NO) {
+        goto(EventScript_EndTutorMove)
+    }
+    goto(EventScript_ChooseMonToTutor)
 }
 
 # ---- The Safari challenge (nephew of the Fuchsia zoo GENTLEMAN, 13 December 2026): catch every POKéMON

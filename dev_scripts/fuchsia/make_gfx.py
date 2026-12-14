@@ -40,14 +40,19 @@ def read_pal(path):
     return [tuple(vals[i:i + 3]) for i in range(0, 48, 3)]
 
 
-def person(src, name, merge=None):
+def person(src, name, merge=None, fw=16, fh=24):
+    """fw x fh: frame size after shrinking each 32x48 source frame by nearest-neighbour
+    sampling (16x24 is a plain halving; JANINE uses 14x21, owner asked for her smaller)."""
     merge = merge or {}
     sheet = Image.open(os.path.join(HERE, 'source', src)).convert('RGBA')
-    w, h = sheet.width // 2, sheet.height // 2
+    w, h = 4 * fw, 4 * fh
     half = Image.new('RGBA', (w, h))
     for y in range(h):
         for x in range(w):
-            p = sheet.getpixel((2 * x, 2 * y))
+            c, r = x // fw, y // fh
+            sx = c * 32 + (2 * (x % fw) if fw == 16 else int((x % fw + .5) * 32 / fw))
+            sy = r * 48 + (2 * (y % fh) if fh == 24 else int((y % fh + .5) * 48 / fh))
+            p = sheet.getpixel((sx, sy))
             if p[3] == 0:
                 p = (0, 0, 0, 0)
             else:
@@ -59,7 +64,7 @@ def person(src, name, merge=None):
             colours.append(p[:3])
     assert len(colours) <= 15, (name, len(colours), colours)
     pal = [TRANSPARENT] + colours
-    frame = lambda r, c: half.crop((c * 16, r * 24, c * 16 + 16, r * 24 + 24))
+    frame = lambda r, c: half.crop((c * fw, r * fh, c * fw + fw, r * fh + fh))
     DOWN, LEFT, UP = 0, 1, 3
     order = [frame(DOWN, 0), frame(UP, 0), frame(LEFT, 0),
              frame(DOWN, 1), frame(DOWN, 3), frame(UP, 1), frame(UP, 3),
@@ -70,11 +75,11 @@ def person(src, name, merge=None):
         flat += list(c)
     out.putpalette(flat + [0] * (768 - len(flat)))
     for i, fr in enumerate(order):
-        for y in range(24):
-            for x in range(16):
+        for y in range(fh):
+            for x in range(fw):
                 p = fr.getpixel((x, y))
                 if p[3]:
-                    out.putpixel((i * 16 + x, y + 8), pal.index(p[:3]))
+                    out.putpixel((i * 16 + x + (16 - fw + 1) // 2, y + 32 - fh), pal.index(p[:3]))
     out.save(os.path.join(ROOT, 'graphics/object_events/pics/people/%s.png' % name))
     write_pal(os.path.join(ROOT, 'graphics/object_events/palettes/%s.pal' % name), pal)
 
@@ -145,9 +150,44 @@ def shiny_charm():
     write_pal(os.path.join(ROOT, 'graphics/items/icon_palettes/shiny_charm.pal'), pal)
 
 
+JANINE_BATTLE_SCALE = 0.85  # owner: the picture looked too big at full size (13 December 2026)
+
+
+def janine_battle():
+    """KUNOICHI JANINE battle picture: owner's 64x64 picture by SacredGBC123, shrunk
+    (nearest neighbour) and placed bottom-centre in the 64x64 frame."""
+    src = Image.open(os.path.join(HERE, 'source', 'janine_battle_sacredgbc123.png')).convert('RGB')
+    bg = (255, 242, 0)
+    n = round(64 * JANINE_BATTLE_SCALE)
+    small = src.resize((n, n), Image.NEAREST)
+    frame = Image.new('RGB', (64, 64), bg)
+    frame.paste(small, ((64 - n) // 2, 64 - n))
+    colours = [c for _, c in sorted(src.getcolors(99), reverse=True) if c != bg]
+    pal = [bg] + colours
+    out = Image.new('P', (64, 64), 0)
+    flat = []
+    for c in pal:
+        flat += list(c)
+    out.putpalette(flat + [0] * (768 - len(flat)))
+    for y in range(64):
+        for x in range(64):
+            out.putpixel((x, y), pal.index(frame.getpixel((x, y))))
+    out.save(os.path.join(ROOT, 'graphics/trainers/front_pics/kunoichi_janine_front_pic.png'))
+    write_pal(os.path.join(ROOT, 'graphics/trainers/palettes/kunoichi_janine.pal'), pal)
+
+
+STEPS = ['janine', 'safari_nephew', 'girafarig', 'shiny_charm', 'janine_battle']
+
 if __name__ == '__main__':
-    person('janine_overworld_2x.png', 'janine',
-           {(247, 203, 177): (248, 216, 184), (109, 54, 54): (120, 64, 64)})
+    # Pass step names to redo only those, e.g. `python3 make_gfx.py janine_battle`.
+    # Note (13 December 2026): the committed janine.png (tested by the owner) does not match
+    # what the 'janine' step writes now, so don't rerun 'janine' without checking the result.
+    import sys
+    steps = sys.argv[1:] or [s for s in STEPS if s != 'janine']
+    if 'janine' in steps:
+        person('janine_overworld_2x.png', 'janine',
+           {(247, 203, 177): (248, 216, 184), (109, 54, 54): (120, 64, 64)}, 14, 21)
     person('safari_nephew_overworld_2x.png', 'safari_nephew')
     girafarig()
     shiny_charm()
+    janine_battle()

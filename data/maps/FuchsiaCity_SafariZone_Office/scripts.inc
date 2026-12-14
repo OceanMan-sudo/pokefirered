@@ -69,103 +69,114 @@ FuchsiaCity_SafariZone_Office_EventScript_Worker4::
 
 FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner::
 # 40 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	lock
+	goto_if_questlog EventScript_ReleaseEnd
 # 41 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	faceplayer
+	special QuestLog_CutRecording
 # 42 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	lock
+# 43 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	faceplayer
+# 44 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	goto_if_unset FLAG_SAFARI_RELEARNER_UNLOCKED, FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_2
-# 53 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_2
-FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_1:
 # 55 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	release
-# 56 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	goto Common_EventScript_MoveRelearner
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_2, MSGBOX_YESNO
+FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_1:
+# 58 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_6
+FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_5:
+# 61 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	goto EventScript_ChooseMonToTutor
 	return
 
 FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_2:
-# 43 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_0x8004, SPECIES_TAUROS
-# 44 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	specialvar VAR_RESULT, IsSpeciesCaught
 # 45 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	setvar VAR_0x8004, SPECIES_TAUROS
+# 46 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	specialvar VAR_RESULT, IsSpeciesCaught
+# 47 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_6
-# 50 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_1
-# 51 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_9
+# 52 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	setflag FLAG_SAFARI_RELEARNER_UNLOCKED
+# 53 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_1, MSGBOX_YESNO
 	goto FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_1
 
 FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_6:
-# 46 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 59 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	goto EventScript_EndTutorMove
+	goto FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_5
+
+FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_9:
+# 48 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_0
-# 47 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 49 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	release
 	end
 
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew::
-# 62 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 67 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	lock
-# 63 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 68 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	faceplayer
-# 64 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	goto_if_set FLAG_GOT_SHINY_CHARM, FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_2
 # 69 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	goto_if_set FLAG_GOT_SHINY_CHARM, FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_2
+# 74 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	goto_if_unset FLAG_SAFARI_CHALLENGE_GIVEN, FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_5
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_4:
-# 73 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 78 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	specialvar VAR_RESULT, CountUncaughtSafariSpecies
-# 74 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 79 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_ne FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_8
-# 80 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 85 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_3
-# 81 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 86 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	giveitem ITEM_SHINY_CHARM
-# 82 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 87 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_11
-# 86 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 91 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	setflag FLAG_GOT_SHINY_CHARM
-# 87 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 92 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_4
-# 88 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 93 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	release
 	end
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_2:
-# 65 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 70 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_0
-# 66 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 71 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	release
 	end
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_5:
-# 70 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 75 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_1
-# 71 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 76 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	setflag FLAG_SAFARI_CHALLENGE_GIVEN
 	goto FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_4
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_8:
-# 75 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 80 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	buffernumberstring STR_VAR_1, VAR_RESULT
-# 76 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 81 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_2
-# 77 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 82 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	release
 	end
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_11:
-# 83 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 88 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	release
 	end
 
 
 FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_0:
-# 46 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 48 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Hm? I may not look it, but I'm an\n"
 	.string "expert at teaching POKéMON moves.\p"
 	.string "I can help any POKéMON remember a\n"
@@ -179,7 +190,7 @@ FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_0:
 	.string "POKéMON forgotten moves!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_1:
-# 50 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 53 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Whoa, you managed to catch a\n"
 	.string "TAUROS! You actually caught one!\p"
 	.string "Those things are incredibly hard to\n"
@@ -188,18 +199,22 @@ FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_1:
 	.string "All right, you've proven yourself.\n"
 	.string "From now on, I'll teach your\l"
 	.string "POKéMON moves for free, as often\l"
-	.string "as you like!$"
+	.string "as you like!\p"
+	.string "Do you want me to teach a move to a\n"
+	.string "POKéMON of yours?$"
 
 FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_2:
-# 53 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 55 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Ah, my favorite TAUROS wrangler!\p"
 	.string "Got another POKéMON that needs its\n"
 	.string "memory jogged?\p"
 	.string "Come on, then! Let's see what we can\n"
-	.string "do!$"
+	.string "do!\p"
+	.string "Do you want me to teach a move to a\n"
+	.string "POKéMON of yours?$"
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_0:
-# 65 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 70 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "You know, I've been coming to the\n"
 	.string "SAFARI ZONE for years, and I've\l"
 	.string "never grown tired of it.\p"
@@ -213,7 +228,7 @@ FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_0:
 	.string "once the expansion is complete.$"
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_1:
-# 70 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 75 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Oh, you're the TRAINER my uncle told\n"
 	.string "me about! I hear you've got a\l"
 	.string "knack for the SAFARI GAME!\p"
@@ -237,7 +252,7 @@ FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_1:
 	.string "challenge!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_2:
-# 76 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 81 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Ah! How goes the hunt? Let's have a\n"
 	.string "look at your POKéDEX...\p"
 	.string "You've still got {STR_VAR_1} kinds\n"
@@ -248,7 +263,7 @@ FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_2:
 	.string "it!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_3:
-# 80 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 85 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Ah! Let's have a look at your\n"
 	.string "POKéDEX...\p"
 	.string "Incredible! You've caught every kind\n"
@@ -263,7 +278,7 @@ FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_3:
 	.string "Here! I'd like you to have this!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_4:
-# 87 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 92 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "That's a SHINY CHARM! It'll improve\n"
 	.string "your chances of finding POKéMON\l"
 	.string "with unusual colors.\p"
