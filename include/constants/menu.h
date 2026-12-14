@@ -115,6 +115,7 @@
 
 #define DYN_MULTICHOICE_CB_DEBUG      0
 #define DYN_MULTICHOICE_CB_SHOW_ITEM  1
+#define DYN_MULTICHOICE_CB_SAFARI_DEX 2 // Safari office bookshelf: a POKe BALL beside caught species (13 December 2026)
 #define DYN_MULTICHOICE_CB_NONE       255
 
 #endif //GUARD_CONSTANTS_MENU_H

@@ -156,6 +156,24 @@ FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_14:
 	end
 
 
+FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf::
+# 91 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	lockall
+# 92 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	special SafariDex_PushList
+# 93 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	message FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_Text_0
+# 94 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	waitmessage
+# 95 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	dynmultistack 1, 1, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_SAFARI_DEX
+# 96 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	closemessage
+# 97 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	releaseall
+	end
+
+
 FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_0:
 # 34 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Hm? I may not look it, but I'm an\n"
@@ -279,3 +297,7 @@ FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_5:
 	.string "the SAFARI ZONE.\p"
 	.string "Exciting, isn't it? Our catching days\n"
 	.string "are far from over!$"
+
+FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_Text_0:
+# 93 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	.string "SAFARI ZONE POKéMON RECORD\nCaught: {STR_VAR_1} of {STR_VAR_2}$"
