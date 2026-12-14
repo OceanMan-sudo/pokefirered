@@ -196,9 +196,9 @@ FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner_Text_2:
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariNephew_Text_0:
 # 56 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	.string "My uncle runs the zoo here in\n"
-	.string "FUCHSIA CITY. He's been trying to\l"
-	.string "get a GIRAFARIG for ages!\p"
+	.string "My uncle helps out with the zoo here\n"
+	.string "in FUCHSIA CITY. He's been trying\l"
+	.string "to get a GIRAFARIG for ages!\p"
 	.string "If you ever find one, he's the\n"
 	.string "GENTLEMAN standing by the empty pen.$"
 

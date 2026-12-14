@@ -53,7 +53,7 @@ script FuchsiaCity_SafariZone_Office_EventScript_SafariNephew {
     lock
     faceplayer
     if (!flag(FLAG_ZOO_GIRAFARIG_DONATED)) {
-        msgbox(format("My uncle runs the zoo here in FUCHSIA CITY. He's been trying to get a GIRAFARIG for ages!\pIf you ever find one, he's the GENTLEMAN standing by the empty pen."))
+        msgbox(format("My uncle helps out with the zoo here in FUCHSIA CITY. He's been trying to get a GIRAFARIG for ages!\pIf you ever find one, he's the GENTLEMAN standing by the empty pen."))
         release
         end
     }
