@@ -31,7 +31,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_NINJA_BOY",
+      "graphics_id": "OBJ_EVENT_GFX_ROCKER",
       "x": 2,
       "y": 9,
       "elevation": 3,
@@ -40,7 +40,7 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "1",
-      "script": "FuchsiaCity_Gym_EventScript_Shawn",
+      "script": "FuchsiaCity_Gym_EventScript_Nate",
       "flag": "0"
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_ROCKER",
+      "graphics_id": "OBJ_EVENT_GFX_NINJA_BOY",
       "x": 2,
       "y": 16,
       "elevation": 3,
@@ -96,7 +96,7 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
-      "script": "FuchsiaCity_Gym_EventScript_Nate",
+      "script": "FuchsiaCity_Gym_EventScript_Shawn",
       "flag": "0"
     },
     {

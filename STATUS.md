@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Fuchsia City** (12 December): owner's map edits checked, SCIENTIST's OMANYTE line added. The old SLOWPOKE pen is kept empty for a new quest (GENTLEMAN placeholder at (37, 17)). |
-| Next step | **Test the Fuchsia Gym** (owner's new teams for KOGA and his trainers, NINJA BOY sprites, gym guy line) and the two Fuchsia TVs, all added 13 December and **not yet tested** ([CHANGELOG](CHANGELOG.md)). Fuchsia so far (round 2, dialogue pass, KUNOICHI JANINE, Safari bookshelf, fixes) tested and working 13 December: [plan and notes](docs/owner_notes/2026-12-13_fuchsia_plan.md). Still later in Fuchsia: move deleter (NPC), Bill's family house, SAFARI ZONE (add GIRAFARIG). |
+| Next step | **Retest the Fuchsia Gym follow-ups** (SHAWN and NATE swapped, NINJA BOY music, kid-style NINJA BOY lines; 13 December, **not yet tested**). The gym and both TVs otherwise tested and working 13 December ([CHANGELOG](CHANGELOG.md)). Fuchsia so far: [plan and notes](docs/owner_notes/2026-12-13_fuchsia_plan.md). Still later in Fuchsia: move deleter (NPC), Bill's family house, SAFARI ZONE (add GIRAFARIG). |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress

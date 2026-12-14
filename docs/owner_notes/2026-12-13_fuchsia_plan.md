@@ -44,3 +44,5 @@ Owner's text for the two TVs: BILL's family's house (House 1) shows a SHONEN ANI
 
 ## Gym (13 December, night)
 The owner gave new teams for KOGA (now with held items, CROBAT 43 last) and every gym trainer, made PHIL, EDGAR and SHAWN NINJA BOYs, and changed the gym guy's after-win line. Choices Claude made: FORRETRESS gets the custom moves (Revenge, Iron Head, Spikes, Poison Jab), and QWILFISH keeps the moves it would normally have at 38, written out; "Poison Bard" read as POISON BARB; NINJA BOY overworld recoloured grey with red hair to match its battle picture; NINJA BOY AI level KNOCKOUT like the classes it replaces. NINJA BOY prize money is still the RS value (3 per level, TAMER and JUGGLER were 10). SMOKE BALL has no effect in a trainer battle (it only helps flee wild battles).
+
+Gym tested and working 13 December. Owner's follow-ups: swap a NINJA BOY with a JUGGLER lower down (Claude swapped SHAWN and NATE, same column), kid-style NINJA BOY lines with the same messages (written by Claude), JUGGLER encounter music for the NINJA BOYs.

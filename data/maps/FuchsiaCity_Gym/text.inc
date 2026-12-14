@@ -87,46 +87,49 @@ FuchsiaCity_Gym_Text_NatePostBattle::
     .string "as they linger after battle!$"
 
 FuchsiaCity_Gym_Text_PhilIntro::
-    .string "Stop right there!\p"
-    .string "The famed invisible walls of\n"
-    .string "FUCHSIA GYM have you frustrated?$"
+    .string "Hey, stop right there! Hee hee!\p"
+    .string "Are the invisible walls of\n"
+    .string "FUCHSIA GYM driving you nuts?$"
 
 FuchsiaCity_Gym_Text_PhilDefeat::
-    .string "Whoa!\n"
-    .string "You've got it!$"
+    .string "Whoa! No fair!\n"
+    .string "You got it!$"
 
 FuchsiaCity_Gym_Text_PhilPostBattle::
-    .string "You impressed me!\n"
-    .string "Here's a hint!\p"
-    .string "Look very closely for gaps in the\n"
-    .string "invisible walls!$"
+    .string "Okay, okay, you're pretty cool.\n"
+    .string "I'll tell you a secret!\p"
+    .string "Look really, really closely for\n"
+    .string "gaps in the invisible walls!$"
 
 FuchsiaCity_Gym_Text_EdgarIntro::
-    .string "I also study the way of the ninja\n"
-    .string "with Master KOGA!\p"
-    .string "Ninja have a long history of using\n"
-    .string "animals!$"
+    .string "I'm learning to be a ninja from\n"
+    .string "Master KOGA too!\p"
+    .string "Did you know ninja always had\n"
+    .string "animal buddies? Mine are the best!$"
 
 FuchsiaCity_Gym_Text_EdgarDefeat::
-    .string "Awoo!$"
+    .string "Awooo!\n"
+    .string "My buddies…$"
 
 FuchsiaCity_Gym_Text_EdgarPostBattle::
-    .string "I still have much to learn.$"
+    .string "Aww… I've still got lots and lots\n"
+    .string "to learn.$"
 
 FuchsiaCity_Gym_Text_ShawnIntro::
-    .string "Master KOGA comes from a long line\n"
-    .string "of ninjas.\p"
-    .string "What did you descend from?$"
+    .string "Master KOGA's family has been ninja\n"
+    .string "forever and ever!\p"
+    .string "What's your family? Bet it's not\n"
+    .string "as cool as his!$"
 
 FuchsiaCity_Gym_Text_ShawnDefeat::
-    .string "You're more skilled than I'd\n"
+    .string "Hey! You're way better than I\n"
     .string "thought!$"
 
 FuchsiaCity_Gym_Text_ShawnPostBattle::
-    .string "Where there is light, there is\n"
-    .string "shadow!\p"
-    .string "Light and shadow!\n"
-    .string "Which do you choose?$"
+    .string "Where there's light, there's shadow!\n"
+    .string "That's what Master KOGA says!\p"
+    .string "So which one are you?\n"
+    .string "I'm shadow, obviously!$"
 
 FuchsiaCity_Gym_Text_GymGuyAdvice::
     .string "Yo!\n"

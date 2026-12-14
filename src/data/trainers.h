@@ -2927,7 +2927,7 @@ const struct Trainer gTrainers[] = {
     },
     [TRAINER_JUGGLER_SHAWN] = {
         .trainerClass = TRAINER_CLASS_NINJA_BOY,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_HIKER,
         .trainerPic = TRAINER_PIC_NINJA_BOY,
         .trainerName = _("SHAWN"),
         .items = {},
@@ -2977,7 +2977,7 @@ const struct Trainer gTrainers[] = {
     },
     [TRAINER_TAMER_PHIL] = {
         .trainerClass = TRAINER_CLASS_NINJA_BOY,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_HIKER,
         .trainerPic = TRAINER_PIC_NINJA_BOY,
         .trainerName = _("PHIL"),
         .items = {},
@@ -2987,7 +2987,7 @@ const struct Trainer gTrainers[] = {
     },
     [TRAINER_TAMER_EDGAR] = {
         .trainerClass = TRAINER_CLASS_NINJA_BOY,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_HIKER,
         .trainerPic = TRAINER_PIC_NINJA_BOY,
         .trainerName = _("EDGAR"),
         .items = {},
