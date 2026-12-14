@@ -21,6 +21,10 @@
 #include "constants/seagallop.h"
 #include "constants/menu.h"
 #include "constants/items.h"
+#include "pokedex.h"
+#include "pokemon.h"
+#include "wild_encounter.h"
+#include "data.h"
 
 struct DynamicListMenuEventArgs
 {
@@ -88,8 +92,52 @@ static const struct DynamicListMenuEventCollection sDynamicListMenuEventCollecti
         .OnInit = MultichoiceDynamicEventShowItem_OnInit,
         .OnSelectionChanged = MultichoiceDynamicEventShowItem_OnSelectionChanged,
         .OnDestroy = MultichoiceDynamicEventShowItem_OnDestroy
-    }
+    },
+    [DYN_MULTICHOICE_CB_SAFARI_DEX] = {0}, // no events: only a different row drawing (see SafariDex_PrintRow)
 };
+
+// ---- Safari office bookshelf (13 December 2026): every SAFARI ZONE species, a POKe BALL beside caught ones.
+// The ball is the POKeDEX caught marker redrawn in the standard menu palette (1 white, 2 dark grey,
+// 3 light grey, 4 red, 5 orange), one 8x8 4bpp tile.
+#define SAFARI_DEX_BALL_X 9    // between the cursor and the name
+#define SAFARI_DEX_NAME_SHIFT 10 // names move right by this many pixels to make room
+
+static const u8 sSafariDexCaughtBall[] = {
+    0x11, 0x22, 0x22, 0x11, 0x21, 0x45, 0x44, 0x12, 0x42, 0x44, 0x44, 0x24, 0x12, 0x42, 0x44, 0x24,
+    0x12, 0x11, 0x42, 0x24, 0x12, 0x31, 0x33, 0x23, 0x21, 0x33, 0x33, 0x12, 0x11, 0x22, 0x22, 0x11,
+};
+
+static void SafariDex_PrintRow(u8 windowId, u32 species, u8 y)
+{
+    if (species < NUM_SPECIES && GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
+        BlitBitmapRectToWindow(windowId, sSafariDexCaughtBall, 0, 0, 8, 8, SAFARI_DEX_BALL_X, y + 4, 8, 8);
+    else
+        FillWindowPixelRect(windowId, PIXEL_FILL(1), SAFARI_DEX_BALL_X, y + 4, 8, 8);
+}
+
+// Special: puts every SAFARI ZONE species (POKeDEX order) on the dynamic multichoice stack, for
+// `dynmultistack ... DYN_MULTICHOICE_CB_SAFARI_DEX`. STR_VAR_1 = how many are caught, STR_VAR_2 = how many there are.
+void SafariDex_PushList(void)
+{
+    u16 species[4 * (LAND_WILD_COUNT + WATER_WILD_COUNT + ROCK_WILD_COUNT + FISH_WILD_COUNT)];
+    u16 count, i, caught = 0;
+    struct ListMenuItem item;
+    u8 *label;
+
+    count = GetSafariZoneSpeciesList(species, ARRAY_COUNT(species));
+    for (i = 0; i < count; i++)
+    {
+        label = Alloc(POKEMON_NAME_LENGTH + 1);
+        StringCopy(label, gSpeciesNames[species[i]]);
+        item.label = label;
+        item.index = species[i];
+        MultichoiceDynamic_PushElement(item);
+        if (GetSetPokedexFlag(SpeciesToNationalPokedexNum(species[i]), FLAG_GET_CAUGHT))
+            caught++;
+    }
+    ConvertIntToDecimalStringN(gStringVar1, caught, STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(gStringVar2, count, STR_CONV_MODE_LEFT_ALIGN, 3);
+}
 
 static const struct ListMenuTemplate sScriptableListMenuTemplate =
 {
@@ -1002,6 +1050,8 @@ static void DrawMultichoiceMenuDynamic(u8 left, u8 top, u8 argc, struct ListMenu
     {
         width = DisplayTextAndGetWidth(items[i].label, width);
     }
+    if (callbackSet == DYN_MULTICHOICE_CB_SAFARI_DEX)
+        width += SAFARI_DEX_NAME_SHIFT;
 
     windowHeight = (argc < maxBeforeScroll) ? argc * 2 : maxBeforeScroll * 2;
     newWidth = ConvertPixelWidthToTileWidth(width);
@@ -1026,6 +1076,11 @@ static void DrawMultichoiceMenuDynamic(u8 left, u8 top, u8 argc, struct ListMenu
     gMultiuseListMenuTemplate.totalItems = argc;
     gMultiuseListMenuTemplate.maxShowed = maxBeforeScroll;
     gMultiuseListMenuTemplate.moveCursorFunc = MultichoiceDynamic_MoveCursor;
+    if (callbackSet == DYN_MULTICHOICE_CB_SAFARI_DEX)
+    {
+        gMultiuseListMenuTemplate.item_X += SAFARI_DEX_NAME_SHIFT;
+        gMultiuseListMenuTemplate.itemPrintFunc = SafariDex_PrintRow;
+    }
 
     taskId = CreateTask(Task_HandleScrollingMultichoiceInput, 80);
     gTasks[taskId].data[0] = ListMenuInit(&gMultiuseListMenuTemplate, 0, 0);

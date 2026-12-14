@@ -183,7 +183,7 @@ script FuchsiaCity_EventScript_OpenCityPicnicker {
 
 # ---- Zoo GENTLEMAN (37, 17) by the empty pen: donate a GIRAFARIG (13 December 2026).
 # The GIRAFARIG then wanders the pen (FLAG_HIDE_ZOO_GIRAFARIG is set on entering until it's donated),
-# he gives 10 LUXURY BALLS, and his nephew appears in the SAFARI ZONE office (FLAG_HIDE_SAFARI_NEPHEW).
+# he gives 10 LUXURY BALLS, and his nephew in the SAFARI ZONE office then offers the Safari challenge.
 script FuchsiaCity_EventScript_ZooGentleman {
     lock
     faceplayer

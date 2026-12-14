@@ -2826,6 +2826,55 @@ u16 CountUncaughtSafariSpecies(void)
     return CountUncaughtSpeciesInTables(FALSE, TRUE);
 }
 
+// Every species in the four Safari areas' tables, each once, in national POKeDEX order; returns how many.
+u16 GetSafariZoneSpeciesList(u16 *out, u16 max)
+{
+    const struct WildPokemonInfo *infos[4];
+    u8 counts[4];
+    u16 i, j, k, n, count = 0, species, tmp;
+
+    counts[0] = LAND_WILD_COUNT;
+    counts[1] = WATER_WILD_COUNT;
+    counts[2] = ROCK_WILD_COUNT;
+    counts[3] = FISH_WILD_COUNT;
+    for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
+    {
+        if (!IsSafariZoneWildArea(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum))
+            continue;
+        infos[0] = gWildMonHeaders[i].landMonsInfo;
+        infos[1] = gWildMonHeaders[i].waterMonsInfo;
+        infos[2] = gWildMonHeaders[i].rockSmashMonsInfo;
+        infos[3] = gWildMonHeaders[i].fishingMonsInfo;
+        for (j = 0; j < 4; j++)
+        {
+            if (infos[j] == NULL)
+                continue;
+            for (k = 0; k < counts[j]; k++)
+            {
+                species = infos[j]->wildPokemon[k].species;
+                if (species == SPECIES_NONE)
+                    continue;
+                for (n = 0; n < count; n++)
+                {
+                    if (out[n] == species)
+                        break;
+                }
+                if (n == count && count < max)
+                    out[count++] = species;
+            }
+        }
+    }
+    // insertion sort by national POKeDEX number
+    for (i = 1; i < count; i++)
+    {
+        tmp = out[i];
+        for (j = i; j > 0 && SpeciesToNationalPokedexNum(out[j - 1]) > SpeciesToNationalPokedexNum(tmp); j--)
+            out[j] = out[j - 1];
+        out[j] = tmp;
+    }
+    return count;
+}
+
 // Debug menu PROGRESS > SAFARI DEX DONE (13 December 2026): every species in the four Safari areas'
 // tables (grass, surf, Rock Smash, fishing) is marked as seen and caught in the POKeDEX.
 void DebugMenu_SetSafariSpeciesCaught(void)

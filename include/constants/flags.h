@@ -267,7 +267,7 @@
 #define FLAG_SAFARI_RELEARNER_UNLOCKED 0x0F9 // was FLAG_0x0F9; Safari office FAT MAN saw a caught TAUROS: free move relearning (13 December 2026)
 #define FLAG_ZOO_GIRAFARIG_DONATED 0x0FA // was FLAG_0x0FA; Fuchsia zoo GENTLEMAN (37, 17) was given a GIRAFARIG (10 LUXURY BALLS) (13 December 2026)
 #define FLAG_HIDE_ZOO_GIRAFARIG 0x0FB // was FLAG_0x0FB; Fuchsia zoo pen GIRAFARIG, hidden until donated (set on entering) (13 December 2026)
-#define FLAG_HIDE_SAFARI_NEPHEW 0x0FC // was FLAG_0x0FC; Safari office nephew, hidden until the GIRAFARIG is donated (set on entering) (13 December 2026)
+#define FLAG_HIDE_SAFARI_NEPHEW 0x0FC // was FLAG_0x0FC; UNUSED since 13 December 2026 (the Safari office nephew is always there); free to reuse
 #define FLAG_GOT_SHINY_CHARM 0x0FD // was FLAG_0x0FD; Safari office nephew gave the SHINY CHARM (every Safari POKeMON caught) (13 December 2026)
 #define FLAG_GOT_FEEBAS_DIVE_BALLS 0x0FE // was FLAG_0x0FE; Fuchsia fishing house guru gave 10 DIVE BALLS for a caught FEEBAS (13 December 2026)
 #define FLAG_SAFARI_CHALLENGE_GIVEN 0x0FF // was FLAG_0x0FF; Safari office nephew explained the catch-every-Safari-POKeMON challenge (13 December 2026)

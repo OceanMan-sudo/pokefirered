@@ -13,6 +13,7 @@ u16 CountUnbeatenTrainersOnMap(void);
 u16 CountUncaughtWildSpecies(void);
 u16 CountUncaughtGrassSpecies(void);
 u16 CountUncaughtSafariSpecies(void);
+u16 GetSafariZoneSpeciesList(u16 *out, u16 max);
 void DebugMenu_SetSafariSpeciesCaught(void);
 bool16 IsSpeciesCaught(void);
 bool8 IsBButtonHeld(void);
