@@ -1,13 +1,13 @@
 # STATUS.md — where things stand
 
-**Last updated:** 13 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 13 December 2026 (late). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
 | Current focus | **Fuchsia City** (12 December): owner's map edits checked, SCIENTIST's OMANYTE line added. The old SLOWPOKE pen is kept empty for a new quest (GENTLEMAN placeholder at (37, 17)). |
-| Next step | **Owner to check three Fuchsia fixes** (13 December, late: JANINE at (40, 5), smaller JANINE battle picture, relearner skips the shared introduction; [TODO.md](TODO.md#waiting-to-be-tested)). The rest of Fuchsia round 2 and the dialogue pass were tested and work (13 December). Later in Fuchsia: gym, move deleter, Bill's family house, TVs, SAFARI ZONE (add GIRAFARIG). |
+| Next step | **Fuchsia gym and TVs** (next chat). Fuchsia so far (round 2, dialogue pass, KUNOICHI JANINE, Safari bookshelf, fixes) tested and working 13 December: [plan and notes](docs/owner_notes/2026-12-13_fuchsia_plan.md). Still later in Fuchsia: move deleter, Bill's family house, SAFARI ZONE (add GIRAFARIG). |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress
