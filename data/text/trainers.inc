@@ -186,12 +186,13 @@ Route11_Text_HugoRematchIntro::
 	.string "Now for our rematch!$"
 
 Route11_Text_JasperRematchIntro::
-	.string "Competing is the ultimate thrill.\n"
-	.string "I still can't get enough!$"
+	.string "This rematch is also brought to\n"
+	.string "you by DRAFTKINGS!$"
 
 Route11_Text_EddieRematchIntro::
-	.string "You know, right?\n"
-	.string "Let's go, but don't cheat!$"
+	.string "This grass is STILL itchy!\n"
+	.string "Let's battle so I can stop\l"
+	.string "scratching!$"
 
 Route11_Text_BraxtonRematchIntro::
 	.string "Hi, there!\p"
@@ -199,19 +200,18 @@ Route11_Text_BraxtonRematchIntro::
 	.string "I'm still laying down some cables!$"
 
 Route11_Text_DillonRematchIntro::
-	.string "I became a TRAINER a while ago.\n"
-	.string "But, I think I can win.$"
+	.string "DIGLETT dig! DIGLETT dig!\n"
+	.string "We've dug even deeper since\l"
+	.string "last time!$"
 
 Route11_Text_DirkRematchIntro::
-	.string "Fwahaha!\n"
-	.string "I have never lost!\p"
-	.string "…And if I did, I've forgotten all\n"
-	.string "about it!$"
+	.string "Tails never fails!\n"
+	.string "Last time was a fluke.\l"
+	.string "Flip it again!$"
 
 Route11_Text_DarianRematchIntro::
-	.string "I have never won before…\p"
-	.string "Perhaps I am destined to remain\n"
-	.string "that way…$"
+	.string "One leg left on the parlay!\n"
+	.string "Daddy needs this one!$"
 
 Route11_Text_BernieRematchIntro::
 	.string "Keep your eyes out for live wires!$"
@@ -413,8 +413,8 @@ Route16_Text_LukeRematchIntro::
 	.string "I'll treat you right!$"
 
 Route16_Text_HideoRematchIntro::
-	.string "Hey, wait a second!\n"
-	.string "Don't call me and then run away!$"
+	.string "Still the worst TRAINER archetype\n"
+	.string "in KANTO! Need a reminder?$"
 
 Route16_Text_CamronRematchIntro::
 	.string "Back again? CUE BALLS never\n"
@@ -667,8 +667,10 @@ Route24_Text_ReliRematchIntro::
 	.string "Aren't you getting tired?$"
 
 Route24_Text_TimmyRematchIntro::
-	.string "You really must love coming to\n"
-	.string "NUGGET BRIDGE.$"
+	.string "You came back.\n"
+	.string "I have been standing here the\l"
+	.string "whole time.\p"
+	.string "The battery is still not empty.$"
 
 Route24_Text_AliRematchIntro::
 	.string "The time we battled…\p"

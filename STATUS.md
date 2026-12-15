@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Fuchsia City** (12 December): owner's map edits checked, SCIENTIST's OMANYTE line added. The old SLOWPOKE pen is kept empty for a new quest (GENTLEMAN placeholder at (37, 17)). |
-| Next step | **Owner tests AIR SLASH** and the new OMINOUS WIND animation (put in 14 December, [list](LEARNSETS.md#air-slash-14-december-2026), steps in [TODO.md](TODO.md#waiting-to-be-tested)). Next, in a new chat: the move deleter (Fuchsia House 3) and Bill's family house (House 1), each waiting for the owner's lines; homes for TM13 ICE BEAM, TM24 THUNDERBOLT, TM35 FLAMETHROWER, SCOPE LENS and CHOICE SPECS (none can be found yet). Then Saffron City. The new Bag and its SORT menu were tested 14 December. The SAFARI ZONE (encounters, rest houses, FOCUS SASH) was tested by the owner 14 December; he'll try catching every POKéMON there later. Fuchsia Gym and both TVs tested and working 13 December; the owner found KOGA very beatable at those levels, and his VENOMOTH now holds a SALAC BERRY (not yet tested) ([CHANGELOG](CHANGELOG.md)). Fuchsia so far: [plan and notes](docs/owner_notes/2026-12-13_fuchsia_plan.md). Still later in Fuchsia: move deleter (NPC), Bill's family house. |
+| Next step | **Owner tests the VS SEEKER Fuchsia-tier rematches** (30 teams, 7 lines, newest team first; put in 14 December, [notes](docs/owner_notes/2026-12-14_rematches_after_koga.md)). **Owner tests AIR SLASH** and the new OMINOUS WIND animation (put in 14 December, [list](LEARNSETS.md#air-slash-14-december-2026), steps in [TODO.md](TODO.md#waiting-to-be-tested)). Next, in a new chat: the move deleter (Fuchsia House 3) and Bill's family house (House 1), each waiting for the owner's lines; homes for TM13 ICE BEAM, TM24 THUNDERBOLT, TM35 FLAMETHROWER, SCOPE LENS and CHOICE SPECS (none can be found yet). Then Saffron City. The new Bag and its SORT menu were tested 14 December. The SAFARI ZONE (encounters, rest houses, FOCUS SASH) was tested by the owner 14 December; he'll try catching every POKéMON there later. Fuchsia Gym and both TVs tested and working 13 December; the owner found KOGA very beatable at those levels, and his VENOMOTH now holds a SALAC BERRY (not yet tested) ([CHANGELOG](CHANGELOG.md)). Fuchsia so far: [plan and notes](docs/owner_notes/2026-12-13_fuchsia_plan.md). Still later in Fuchsia: move deleter (NPC), Bill's family house. |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress
@@ -22,7 +22,6 @@
 
 ## Waiting on the owner
 
-- **VS SEEKER rematches after KOGA** (14 December): teams for all 107 trainers on Routes 3–18, 24 and 25 are drafted, with four questions; nothing is in the game yet ([proposal](docs/owner_notes/2026-12-14_rematches_after_koga.md)).
 
 - Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
 - Ability changer: repurpose the Celadon Poké Ball shop or make a new shop for it (owner, 6 December).

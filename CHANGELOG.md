@@ -10,6 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
+- **VS SEEKER rematches, Fuchsia tier (14 December, owner, [notes](docs/owner_notes/2026-12-14_rematches_after_koga.md)):** the 30 trainers on Routes 3–18, 24 and 25 with a team in this tier follow their new teams at Lv 39–43 (JACOB 42, was 47); CHAD is a {PKMN} BREEDER there; trainers use the newest unlocked rematch team without beating the older ones first; new rematch lines for EDDIE, DILLON, JASPER, DIRK, DARIAN, TIMMY and HIDEO. **Not yet tested.**
 - **OMINOUS WIND animation (14 December, owner):** purple wind streaks blow across the whole screen over the ghost background (was a WING ATTACK copy with two gusts). **Not yet tested.**
 - **New move AIR SLASH (14 December, owner, [list](LEARNSETS.md#air-slash-14-december-2026)):** Flying, special, 75 power, 95 accuracy, 15 PP, 30% flinch, own animation; replaces RAZOR WIND on 13 POKéMON and added to 14 official learners. **Not yet tested.**
 - **Bag SORT menu (14 December, owner, [notes](docs/owner_notes/2026-12-14_bag_space.md)):** START in the Bag sorts the open pocket by NAME, TYPE or AMOUNT (Key Items: NAME or TYPE). MEDICINE opens the Key Items flap of the Bag picture. **Tested by the owner 14 December.**

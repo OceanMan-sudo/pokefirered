@@ -27,7 +27,7 @@
 #include "constants/trainer_types.h"
 
 // Each trainer can have up to 6 parties, including their original party.
-// Each rematch is unavailable until the player has progressed to a certain point in the story (see TryGetRematchTrainerIdGivenGameState).
+// Each rematch is unavailable until the player has progressed to a certain point in the story (see IsRematchTierUnlocked).
 // A list of the trainer ids for each party is in sRematches. If a party doesn't update for a progression point it will have SKIP instead,
 // and that trainer id will be ignored.
 #define MAX_REMATCH_PARTIES 6
@@ -98,7 +98,6 @@ static void GatherNearbyTrainerInfo(void);
 static void Task_VsSeeker_3(u8 taskId);
 static bool8 CanUseVsSeeker(void);
 static u8 GetVsSeekerResponseInArea(const struct RematchData * vsSeekerData);
-static u8 GetRematchTrainerIdGivenGameState(const u16 *trainerIdxs, u8 rematchIdx);
 static u8 ShouldTryRematchBattleInternal(const struct RematchData * vsSeekerData, u16 trainerBattleOpponent);
 static u8 HasRematchTrainerAlreadyBeenFought(const struct RematchData * vsSeekerData, u16 trainerBattleOpponent);
 static int LookupVsSeekerOpponentInArray(const struct RematchData * array, u16 trainerId);
@@ -924,42 +923,35 @@ void ClearRematchStateByTrainerId(void)
     }
 }
 
-static void TryGetRematchTrainerIdGivenGameState(const u16 * trainerIdxs, u8 * rematchIdx_p)
+static bool8 IsRematchTierUnlocked(u8 rematchIdx)
 {
-    switch (*rematchIdx_p)
+    switch (rematchIdx)
     {
-     case 0:
-         break;
-     case 1:
-         if (!FlagGet(FLAG_GOT_VS_SEEKER))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
-     case 2:
-         if (!FlagGet(FLAG_WORLD_MAP_CELADON_CITY))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
-     case 3:
-         if (!FlagGet(FLAG_WORLD_MAP_FUCHSIA_CITY))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
-     case 4:
-         if (!FlagGet(FLAG_SYS_GAME_CLEAR))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
-     case 5:
-         if (!FlagGet(FLAG_SYS_CAN_LINK_WITH_RS))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
+    case 1:
+        return FlagGet(FLAG_GOT_VS_SEEKER);
+    case 2:
+        return FlagGet(FLAG_WORLD_MAP_CELADON_CITY);
+    case 3:
+        return FlagGet(FLAG_WORLD_MAP_FUCHSIA_CITY);
+    case 4:
+        return FlagGet(FLAG_SYS_GAME_CLEAR);
+    case 5:
+        return FlagGet(FLAG_SYS_CAN_LINK_WITH_RS);
     }
+    return FALSE;
 }
 
-static u8 GetRematchTrainerIdGivenGameState(const u16 *trainerIdxs, u8 rematchIdx)
+// Returns the newest party the player's progress has unlocked, even if older rematch parties
+// were never beaten (the original game made the player beat them in order).
+// Returns 0 (the trainer's first party) if no rematch party is unlocked yet.
+static u8 GetNewestUnlockedRematchIdx(const u16 *trainerIdxs)
 {
-    while (--rematchIdx != 0)
+    u8 i;
+
+    for (i = MAX_REMATCH_PARTIES - 1; i != 0; i--)
     {
-        const u16 *rematch_p = trainerIdxs + rematchIdx;
-        if (*rematch_p != SKIP)
-            return rematchIdx;
+        if (trainerIdxs[i] != TRAINER_NONE && trainerIdxs[i] != SKIP && IsRematchTierUnlocked(i))
+            return i;
     }
     return 0;
 }
@@ -1033,7 +1025,7 @@ int GetRematchTrainerId(u16 trainerId)
     j = GetNextAvailableRematchTrainer(sRematches, trainerId, &i);
     if (!j)
         return 0;
-    TryGetRematchTrainerIdGivenGameState(sRematches[i].trainerIdxs, &j);
+    j = GetNewestUnlockedRematchIdx(sRematches[i].trainerIdxs);
     return sRematches[i].trainerIdxs[j];
 }
 
