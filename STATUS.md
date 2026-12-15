@@ -22,6 +22,7 @@
 
 ## Waiting on the owner
 
+- **VS SEEKER rematches after KOGA** (14 December): teams for all 107 trainers on Routes 3–18, 24 and 25 are drafted, with four questions; nothing is in the game yet ([proposal](docs/owner_notes/2026-12-14_rematches_after_koga.md)).
 
 - Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
 - Ability changer: repurpose the Celadon Poké Ball shop or make a new shop for it (owner, 6 December).
