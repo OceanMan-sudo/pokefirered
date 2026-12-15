@@ -1,15 +1,19 @@
-SafariZone_East_Text_KeepAnyItemFoundOnSafari::
-    .string "You can keep any item you find in\n"
-    .string "the SAFARI ZONE.\p"
-    .string "But, you'll run out of time if you\n"
-    .string "try for all of them at once.$"
+SafariZone_North_RestHouse_Text_Gentleman::
+    .string "There's an old legend about a\n"
+    .string "DRAGONAIR that dwells in the\l"
+    .string "waters of the SAFARI ZONE.\p"
+    .string "Most dismiss it as a myth, but I\n"
+    .string "know a man who saw it with his own\l"
+    .string "eyes when he was a boy!$"
 
-SafariZone_East_Text_PrizeInDeepestPartOfSafariZone::
-    .string "Go to the deepest part of the\n"
-    .string "SAFARI ZONE. You will win a prize!$"
+SafariZone_North_RestHouse_Text_Scientist::
+    .string "POKéMON like DONPHAN and HERACROSS\n"
+    .string "roam around the outskirts of the\l"
+    .string "SAFARI ZONE.\p"
+    .string "They're quite a rare sight.$"
 
-SafariZone_East_Text_MyEeveeEvolvedIntoFlareon::
-    .string "My EEVEE evolved into FLAREON.\p"
-    .string "But, a friend's EEVEE turned into a\n"
-    .string "VAPOREON. I wonder why?$"
-
+SafariZone_North_RestHouse_Text_Fisher::
+    .string "They say a kid from PALLET TOWN\n"
+    .string "caught 30 TAUROS all in one go!\p"
+    .string "But no one has the footage.\n"
+    .string "It was banned in this region…$"

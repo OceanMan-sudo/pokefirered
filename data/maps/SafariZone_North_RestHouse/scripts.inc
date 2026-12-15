@@ -1,14 +1,14 @@
 SafariZone_North_RestHouse_MapScripts::
 	.byte 0
 
-SafariZone_North_RestHouse_EventScript_Fisher::
-	msgbox SafariZone_East_Text_PrizeInDeepestPartOfSafariZone, MSGBOX_NPC
+SafariZone_North_RestHouse_EventScript_Gentleman::
+	msgbox SafariZone_North_RestHouse_Text_Gentleman, MSGBOX_NPC
 	end
 
 SafariZone_North_RestHouse_EventScript_Scientist::
-	msgbox SafariZone_East_Text_KeepAnyItemFoundOnSafari, MSGBOX_NPC
+	msgbox SafariZone_North_RestHouse_Text_Scientist, MSGBOX_NPC
 	end
 
-SafariZone_North_RestHouse_EventScript_Gentleman::
-	msgbox SafariZone_East_Text_MyEeveeEvolvedIntoFlareon, MSGBOX_NPC
+SafariZone_North_RestHouse_EventScript_Fisher::
+	msgbox SafariZone_North_RestHouse_Text_Fisher, MSGBOX_NPC
 	end
