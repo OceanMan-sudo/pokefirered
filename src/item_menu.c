@@ -47,18 +47,19 @@ struct BagMenuAlloc
     u16 contextMenuSelectedItem;
     u8 pocketScrollArrowsTask;
     u8 pocketSwitchArrowsTask;
-    u8 nItems[3];
-    u8 maxShowed[3];
+    u8 nItems[NUM_BAG_MENU_POCKETS];
+    u8 maxShowed[NUM_BAG_MENU_POCKETS];
     u8 data[4];
 };
 
 struct BagSlots
 {
     struct ItemSlot bagPocket_Items[BAG_ITEMS_COUNT];
+    struct ItemSlot bagPocket_Medicine[BAG_MEDICINE_COUNT];
     struct ItemSlot bagPocket_KeyItems[BAG_KEYITEMS_COUNT];
     struct ItemSlot bagPocket_PokeBalls[BAG_POKEBALLS_COUNT];
-    u16 itemsAbove[3];
-    u16 cursorPos[3];
+    u16 itemsAbove[NUM_BAG_MENU_POCKETS];
+    u16 cursorPos[NUM_BAG_MENU_POCKETS];
     u16 registeredItem;
     u16 registeredItemL;
     u16 pocket;
@@ -187,6 +188,7 @@ static const struct BgTemplate sBgTemplates[2] = {
 
 static const u8 *const sPocketNames[] = {
     gText_Items2,
+    gText_Medicine2,
     gText_KeyItems2,
     gText_PokeBalls2
 };
@@ -228,6 +230,11 @@ static const u8 sContextMenuItems_Field[][4] = {
         ITEMMENUACTION_CANCEL
     }, {
         ITEMMENUACTION_USE,
+        ITEMMENUACTION_GIVE,
+        ITEMMENUACTION_TOSS,
+        ITEMMENUACTION_CANCEL
+    }, {
+        ITEMMENUACTION_USE,
         ITEMMENUACTION_REGISTER,
         ITEMMENUACTION_CANCEL,
         ITEMMENUACTION_DUMMY
@@ -248,6 +255,9 @@ static const u8 sContextMenuItems_CheckGiveTossCancel[] = {
 
 static const u8 sContextMenuItems_GiveIfNotKeyItemPocket[][2] = {
     {
+        ITEMMENUACTION_GIVE,
+        ITEMMENUACTION_CANCEL
+    }, {
         ITEMMENUACTION_GIVE,
         ITEMMENUACTION_CANCEL
     }, {
@@ -306,7 +316,22 @@ static const struct ScrollArrowsTemplate sPocketSwitchArrowPairTemplate = {
     .secondX = 72,
     .secondY = 72,
     .fullyUpThreshold = 0,
-    .fullyDownThreshold = 2,
+    .fullyDownThreshold = NUM_BAG_MENU_POCKETS - 1,
+    .tileTag = 111,
+    .palTag = 111,
+    .palNum = 0,
+};
+
+// Depositing in the PC: only the Items and Medicine pockets
+static const struct ScrollArrowsTemplate sPocketSwitchArrowPairTemplate_Deposit = {
+    .firstArrowType = SCROLL_ARROW_LEFT,
+    .firstX = 8,
+    .firstY = 72,
+    .secondArrowType = SCROLL_ARROW_RIGHT,
+    .secondX = 72,
+    .secondY = 72,
+    .fullyUpThreshold = 0,
+    .fullyDownThreshold = POCKET_MEDICINE - 1,
     .tileTag = 111,
     .palTag = 111,
     .palNum = 0,
@@ -348,7 +373,7 @@ void GoToBagMenu(u8 location, u8 pocket, MainCallback bagCallback)
         {
             sBagMenuDisplay->data[i] = 0;
         }
-        if (pocket == OPEN_BAG_ITEMS || pocket == OPEN_BAG_KEYITEMS || pocket == OPEN_BAG_POKEBALLS)
+        if (pocket < OPEN_BAG_LAST)
             gBagMenuState.pocket = pocket;
         gTextFlags.autoScroll = FALSE;
         gSpecialVar_ItemId = ITEM_NONE;
@@ -790,10 +815,10 @@ static void CreatePocketScrollArrowPair(void)
 
 static void CreatePocketSwitchArrowPair(void)
 {
-    if (sBagMenuDisplay->pocketSwitchMode != 1)
-    {
+    if (sBagMenuDisplay->pocketSwitchMode == 1)
+        sBagMenuDisplay->pocketSwitchArrowsTask = AddScrollIndicatorArrowPair(&sPocketSwitchArrowPairTemplate_Deposit, &gBagMenuState.pocket);
+    else
         sBagMenuDisplay->pocketSwitchArrowsTask = AddScrollIndicatorArrowPair(&sPocketSwitchArrowPairTemplate, &gBagMenuState.pocket);
-    }
 }
 
 static void CreatePocketScrollArrowPair_SellQuantity(void)
@@ -850,7 +875,7 @@ void ResetBagCursorPositions(void)
     u8 i;
     gBagMenuState.pocket = POCKET_ITEMS - 1;
     gBagMenuState.bagOpen = FALSE;
-    for (i = 0; i < 3; i++)
+    for (i = 0; i < NUM_BAG_MENU_POCKETS; i++)
     {
         gBagMenuState.itemsAbove[i] = 0;
         gBagMenuState.cursorPos[i] = 0;
@@ -875,7 +900,7 @@ void PocketCalculateInitialCursorPosAndItemsAbove(u8 pocketId)
 static void CalculateInitialCursorPosAndItemsAbove(void)
 {
     u8 i;
-    for (i = 0; i < 3; i++)
+    for (i = 0; i < NUM_BAG_MENU_POCKETS; i++)
     {
         PocketCalculateInitialCursorPosAndItemsAbove(i);
     }
@@ -886,7 +911,7 @@ static void UpdatePocketScrollPositions(void)
     u8 i;
     u8 j;
 
-    for (i = 0; i < 3; i++)
+    for (i = 0; i < NUM_BAG_MENU_POCKETS; i++)
     {
         if (gBagMenuState.itemsAbove[i] > 3)
         {
@@ -1029,7 +1054,7 @@ void Pocket_CalculateNItemsAndMaxShowed(u8 pocketId)
 static void All_CalculateNItemsAndMaxShowed(void)
 {
     u8 i;
-    for (i = 0; i < 3; i++)
+    for (i = 0; i < NUM_BAG_MENU_POCKETS; i++)
         Pocket_CalculateNItemsAndMaxShowed(i);
 }
 
@@ -1142,8 +1167,11 @@ static void Bag_FillMessageBoxWithPalette(u32 a0)
 static u8 ProcessPocketSwitchInput(u8 taskId, u8 pocketId)
 {
     u8 lrState;
-    if (sBagMenuDisplay->pocketSwitchMode != 0)
+    u8 lastPocket = POCKET_POKE_BALLS - 1;
+    if (sBagMenuDisplay->pocketSwitchMode == 2)
         return 0;
+    if (sBagMenuDisplay->pocketSwitchMode == 1) // depositing in the PC
+        lastPocket = POCKET_MEDICINE - 1;
     lrState = GetLRKeysPressed();
     if (JOY_NEW(DPAD_LEFT) || lrState == MENU_L_PRESSED)
     {
@@ -1154,7 +1182,7 @@ static u8 ProcessPocketSwitchInput(u8 taskId, u8 pocketId)
     }
     if (JOY_NEW(DPAD_RIGHT) || lrState == MENU_R_PRESSED)
     {
-        if (pocketId >= POCKET_POKE_BALLS - 1)
+        if (pocketId >= lastPocket)
             return 0;
         PlaySE(SE_BAG_POCKET);
         return 2;
@@ -1219,7 +1247,10 @@ static void Task_AnimateSwitchPockets(u8 taskId)
         break;
     case 1:
         gBagMenuState.pocket += tSwitchDir;
-        PrintBagPocketName();
+        if (gBagMenuState.location != ITEMMENULOCATION_ITEMPC)
+            PrintBagPocketName();
+        else
+            BagDrawDepositItemTextBox();
         Bag_BuildListMenuTemplate(gBagMenuState.pocket);
         data[0] = ListMenuInit(&gMultiuseListMenuTemplate, gBagMenuState.cursorPos[gBagMenuState.pocket], gBagMenuState.itemsAbove[gBagMenuState.pocket]);
         PutWindowTilemap(1);
@@ -1411,6 +1442,10 @@ static void OpenContextMenu(u8 taskId)
                     sContextMenuItemsPtr = sContextMenuItems_CheckGiveTossCancel;
                 else
                     sContextMenuItemsPtr = sContextMenuItems_Field[gBagMenuState.pocket];
+                break;
+            case OPEN_BAG_MEDICINE:
+                sContextMenuNumItems = 4;
+                sContextMenuItemsPtr = sContextMenuItems_Field[gBagMenuState.pocket];
                 break;
             case OPEN_BAG_KEYITEMS:
                 sContextMenuItemsPtr = sContextMenuItemsBuffer;
@@ -2164,18 +2199,20 @@ static void BackUpPlayerBag(void)
 {
     u32 i;
     sBackupPlayerBag = AllocZeroed(sizeof(struct BagSlots));
-    memcpy(sBackupPlayerBag->bagPocket_Items, gSaveBlock1Ptr->bagPocket_Items, BAG_ITEMS_COUNT * sizeof(struct ItemSlot));
+    memcpy(sBackupPlayerBag->bagPocket_Items, gSaveBlock2Ptr->bagPocket_Items, BAG_ITEMS_COUNT * sizeof(struct ItemSlot));
+    memcpy(sBackupPlayerBag->bagPocket_Medicine, gSaveBlock1Ptr->bagPocket_Medicine, BAG_MEDICINE_COUNT * sizeof(struct ItemSlot));
     memcpy(sBackupPlayerBag->bagPocket_KeyItems, gSaveBlock1Ptr->bagPocket_KeyItems, BAG_KEYITEMS_COUNT * sizeof(struct ItemSlot));
     memcpy(sBackupPlayerBag->bagPocket_PokeBalls, gSaveBlock1Ptr->bagPocket_PokeBalls, BAG_POKEBALLS_COUNT * sizeof(struct ItemSlot));
     sBackupPlayerBag->registeredItem = gSaveBlock1Ptr->registeredItem;
     sBackupPlayerBag->registeredItemL = gSaveBlock1Ptr->registeredItemL;
     sBackupPlayerBag->pocket = gBagMenuState.pocket;
-    for (i = 0; i < 3; i++)
+    for (i = 0; i < NUM_BAG_MENU_POCKETS; i++)
     {
         sBackupPlayerBag->itemsAbove[i] = gBagMenuState.itemsAbove[i];
         sBackupPlayerBag->cursorPos[i] = gBagMenuState.cursorPos[i];
     }
-    ClearItemSlots(gSaveBlock1Ptr->bagPocket_Items, BAG_ITEMS_COUNT);
+    ClearItemSlots(gSaveBlock2Ptr->bagPocket_Items, BAG_ITEMS_COUNT);
+    ClearItemSlots(gSaveBlock1Ptr->bagPocket_Medicine, BAG_MEDICINE_COUNT);
     ClearItemSlots(gSaveBlock1Ptr->bagPocket_KeyItems, BAG_KEYITEMS_COUNT);
     ClearItemSlots(gSaveBlock1Ptr->bagPocket_PokeBalls, BAG_POKEBALLS_COUNT);
     gSaveBlock1Ptr->registeredItem = ITEM_NONE;
@@ -2186,13 +2223,14 @@ static void BackUpPlayerBag(void)
 static void RestorePlayerBag(void)
 {
     u32 i;
-    memcpy(gSaveBlock1Ptr->bagPocket_Items, sBackupPlayerBag->bagPocket_Items, BAG_ITEMS_COUNT * sizeof(struct ItemSlot));
+    memcpy(gSaveBlock2Ptr->bagPocket_Items, sBackupPlayerBag->bagPocket_Items, BAG_ITEMS_COUNT * sizeof(struct ItemSlot));
+    memcpy(gSaveBlock1Ptr->bagPocket_Medicine, sBackupPlayerBag->bagPocket_Medicine, BAG_MEDICINE_COUNT * sizeof(struct ItemSlot));
     memcpy(gSaveBlock1Ptr->bagPocket_KeyItems, sBackupPlayerBag->bagPocket_KeyItems, BAG_KEYITEMS_COUNT * sizeof(struct ItemSlot));
     memcpy(gSaveBlock1Ptr->bagPocket_PokeBalls, sBackupPlayerBag->bagPocket_PokeBalls, BAG_POKEBALLS_COUNT * sizeof(struct ItemSlot));
     gSaveBlock1Ptr->registeredItem = sBackupPlayerBag->registeredItem;
     gSaveBlock1Ptr->registeredItemL = sBackupPlayerBag->registeredItemL;
     gBagMenuState.pocket = sBackupPlayerBag->pocket;
-    for (i = 0; i < 3; i++)
+    for (i = 0; i < NUM_BAG_MENU_POCKETS; i++)
     {
         gBagMenuState.itemsAbove[i] = sBackupPlayerBag->itemsAbove[i];
         gBagMenuState.cursorPos[i] = sBackupPlayerBag->cursorPos[i];
@@ -2205,7 +2243,8 @@ void InitOldManBag(void)
     BackUpPlayerBag();
     AddBagItem(ITEM_POTION, 1);
     AddBagItem(ITEM_POKE_BALL, 1);
-    GoToBagMenu(ITEMMENULOCATION_OLD_MAN, OPEN_BAG_ITEMS, SetCB2ToReshowScreenAfterMenu2);
+    // Starts at the POTION: his two pocket switches go from there to the POKé BALLS
+    GoToBagMenu(ITEMMENULOCATION_OLD_MAN, OPEN_BAG_MEDICINE, SetCB2ToReshowScreenAfterMenu2);
 }
 
 static void Task_Bag_OldManTutorial(u8 taskId)
@@ -2291,7 +2330,8 @@ void InitPokedudeBag(u8 a0)
         location = ITEMMENULOCATION_TTVSCR_CATCHING;
         break;
     }
-    GoToBagMenu(location, OPEN_BAG_ITEMS, cb2);
+    // Starts at the POTION and ANTIDOTE: the tutorials' pocket switches count from there
+    GoToBagMenu(location, OPEN_BAG_MEDICINE, cb2);
 }
 
 static bool8 Task_BButtonInterruptTeachyTv(u8 taskId)

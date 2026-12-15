@@ -110,6 +110,7 @@
 #define STDSTRING_POKEBALLS_POCKET  26
 #define STDSTRING_TM_CASE           27
 #define STDSTRING_BERRY_POUCH       28
+#define STDSTRING_MEDICINE_POCKET   29
 
 // Dynamic Multichoice Callbacks
 

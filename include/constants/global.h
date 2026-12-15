@@ -33,8 +33,11 @@
 // capacities of various saveblock objects
 #define DAYCARE_MON_COUNT   2
 #define PC_ITEMS_COUNT      30
-#define BAG_ITEMS_COUNT     42
-#define BAG_KEYITEMS_COUNT  30
+// Items, Medicine and Key Items have a slot for every item there is (14 December 2026). The save
+// has room for these in blocks the original game left unused, see struct SaveBlock1 and SaveBlock2.
+#define BAG_ITEMS_COUNT     115
+#define BAG_MEDICINE_COUNT  50
+#define BAG_KEYITEMS_COUNT  60
 #define BAG_POKEBALLS_COUNT 13
 #define BAG_TMHM_COUNT      58
 #define BAG_BERRIES_COUNT   43
@@ -48,11 +51,13 @@
 #define GIFT_RIBBONS_COUNT 11
 
 #define POCKET_ITEMS        1
-#define POCKET_KEY_ITEMS    2
-#define POCKET_POKE_BALLS   3
-#define POCKET_TM_CASE      4
-#define POCKET_BERRY_POUCH  5
-#define NUM_BAG_POCKETS 5
+#define POCKET_MEDICINE     2
+#define POCKET_KEY_ITEMS    3
+#define POCKET_POKE_BALLS   4
+#define POCKET_TM_CASE      5
+#define POCKET_BERRY_POUCH  6
+#define NUM_BAG_POCKETS 6
+#define NUM_BAG_MENU_POCKETS POCKET_POKE_BALLS // the ones the Bag screen switches between
 
 // Contests
 #define CONTEST_CATEGORIES_COUNT  5

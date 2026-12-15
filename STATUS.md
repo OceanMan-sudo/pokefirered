@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Fuchsia City** (12 December): owner's map edits checked, SCIENTIST's OMANYTE line added. The old SLOWPOKE pen is kept empty for a new quest (GENTLEMAN placeholder at (37, 17)). |
-| Next step | **Bag space and a MEDICINE pocket**: plan and two questions waiting for the owner ([notes](docs/owner_notes/2026-12-14_bag_space.md)). The SAFARI ZONE (encounters, rest houses, FOCUS SASH) was tested by the owner 14 December; he'll try catching every POKéMON there later. Fuchsia Gym and both TVs tested and working 13 December; the owner found KOGA very beatable at those levels, and his VENOMOTH now holds a SALAC BERRY (not yet tested) ([CHANGELOG](CHANGELOG.md)). Fuchsia so far: [plan and notes](docs/owner_notes/2026-12-13_fuchsia_plan.md). Still later in Fuchsia: move deleter (NPC), Bill's family house. |
+| Next step | **Owner tests the new Bag** (MEDICINE pocket, bigger Items and Key Items pockets, old saves converted on CONTINUE; put in 14 December: [notes](docs/owner_notes/2026-12-14_bag_space.md), steps in [TODO.md](TODO.md#waiting-to-be-tested)). The SAFARI ZONE (encounters, rest houses, FOCUS SASH) was tested by the owner 14 December; he'll try catching every POKéMON there later. Fuchsia Gym and both TVs tested and working 13 December; the owner found KOGA very beatable at those levels, and his VENOMOTH now holds a SALAC BERRY (not yet tested) ([CHANGELOG](CHANGELOG.md)). Fuchsia so far: [plan and notes](docs/owner_notes/2026-12-13_fuchsia_plan.md). Still later in Fuchsia: move deleter (NPC), Bill's family house. |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress
@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- **Bag space and MEDICINE pocket:** go ahead? Vitamins and RARE CANDY in Medicine or Items? ([plan](docs/owner_notes/2026-12-14_bag_space.md); it no longer needs a new save.)
+- Optional: art for the Bag with its MEDICINE pocket open (it shares the Items picture).
 
 - Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
 - Ability changer: repurpose the Celadon Poké Ball shop or make a new shop for it (owner, 6 December).

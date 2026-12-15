@@ -1,6 +1,10 @@
 #ifndef GUARD_LOAD_SAVE_H
 #define GUARD_LOAD_SAVE_H
 
+// gSaveBlock1Ptr->bagLayout: how the Bag is arranged in the save
+#define BAG_LAYOUT_ORIGINAL 0
+#define BAG_LAYOUT_MEDICINE 1 // Medicine pocket, bigger Items and Key Items pockets
+
 #include "global.h"
 
 extern bool32 gFlashMemoryPresent;
@@ -21,6 +25,7 @@ void SavePlayerParty(void);
 void LoadPlayerParty(void);
 void SaveSerializedGame(void);
 void LoadSerializedGame(void);
+void UpdateOldSaveBag(void);
 void LoadPlayerBag(void);
 void SavePlayerBag(void);
 void SetSaveBlocksPointers(void);

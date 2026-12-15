@@ -801,6 +801,8 @@ u8 LoadGameSave(u8 saveType)
     default:
         result = TryLoadSaveSlot(FULL_SAVE_SLOT, gRamSaveSectorLocations);
         LoadSerializedGame();
+        if (result != SAVE_STATUS_EMPTY && result != SAVE_STATUS_INVALID)
+            UpdateOldSaveBag(); // only does something to saves from before the Medicine pocket
         gSaveFileStatus = result;
         gGameContinueCallback = NULL;
         break;

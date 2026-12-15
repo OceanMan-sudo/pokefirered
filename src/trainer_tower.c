@@ -10,6 +10,7 @@
 #include "battle_main.h"
 #include "overworld.h"
 #include "item.h"
+#include "strings.h"
 #include "menu.h"
 #include "new_menu_helpers.h"
 #include "constants/items.h"
@@ -807,6 +808,8 @@ static void GiveChallengePrize(void)
     else if (AddBagItem(itemId, 1) == TRUE)
     {
         CopyItemName(itemId, gStringVar2);
+        // The pocket it went in, for "put the ... away in the ..."
+        StringCopy(gStringVar3, ItemId_GetPocket(itemId) == POCKET_MEDICINE ? gText_MedicinePocket : gText_ItemsPocket);
         TRAINER_TOWER.receivedPrize = TRUE;
         gSpecialVar_Result = 0;
     }

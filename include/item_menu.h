@@ -15,8 +15,8 @@ struct BagStruct
     u8 location;
     bool8 bagOpen;
     u16 pocket;
-    u16 itemsAbove[3];
-    u16 cursorPos[3];
+    u16 itemsAbove[NUM_BAG_MENU_POCKETS];
+    u16 cursorPos[NUM_BAG_MENU_POCKETS];
 };
 
 extern struct BagStruct gBagMenuState;

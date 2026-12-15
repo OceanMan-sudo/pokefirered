@@ -717,12 +717,13 @@ Help_Text_HowToUseBag::
 	.string "{CIRCLE_2} Press left or right on the {PLUS} Control\n"
 	.string "   Pad to check the data headings:\n"
 	.string "   “ITEMS”\n"
+	.string "   “MEDICINE”\n"
 	.string "   “KEY ITEMS”\n"
 	.string "   “POKé BALLS”\n"
 	.string "   Press up or down to select an item.$"
 
 Help_Text_HowToUseAnItem::
-	.string "{CIRCLE_1} Select the “ITEMS” POCKET.\n"
+	.string "{CIRCLE_1} Select the POCKET the item is in.\n"
 	.string "{CIRCLE_2} Press up or down on the {PLUS} Control\n"
 	.string "   Pad to select an item.\n"
 	.string "{CIRCLE_3} Select “USE” to use the selected\n"
@@ -775,8 +776,8 @@ Help_Text_HowToUsePotion::
 	.string "{CIRCLE_1} Open the MENU.\n"
 	.string "{CIRCLE_2} Press up or down on the {PLUS} Control\n"
 	.string "   Pad and select “BAG.”\n"
-	.string "{CIRCLE_3} Select “POTION” in the “ITEMS”\n"
-	.string "   POCKET.\n"
+	.string "{CIRCLE_3} Select “POTION” in the\n"
+	.string "   “MEDICINE” POCKET.\n"
 	.string "{CIRCLE_4} Select “USE.”\n"
 	.string "{CIRCLE_5} Select the POKéMON to be healed.$"
 
@@ -895,7 +896,7 @@ Help_Text_HowToUseWithdrawItem::
 	.string "{CIRCLE_1} Select “WITHDRAW ITEM.”\n"
 	.string "{CIRCLE_2} Select the item to be withdrawn.\n"
 	.string "{CIRCLE_3} The item can be withdrawn and\n"
-	.string "   placed in the BAG's ITEMS POCKET.\n"
+	.string "   placed in the BAG.\n"
 	.string "   It may also be directly given to a\n"
 	.string "   POKéMON to hold.$"
 
@@ -967,6 +968,7 @@ Help_Text_HowToUseBag2::
 	.string "{CIRCLE_2} Press left or right on the {PLUS} Control\n"
 	.string "   Pad to check the data headings:\n"
 	.string "   “ITEMS”\n"
+	.string "   “MEDICINE”\n"
 	.string "   “KEY ITEMS”\n"
 	.string "   “POKé BALLS”\n"
 	.string "   Press up or down to select an item.$"
@@ -1002,7 +1004,7 @@ Help_Text_HowToUseWithdrawItem2::
 	.string "{CIRCLE_1} Select “WITHDRAW ITEM.”\n"
 	.string "{CIRCLE_2} Select the item to be withdrawn.\n"
 	.string "{CIRCLE_3} The item can be withdrawn and\n"
-	.string "   placed in the BAG's ITEMS POCKET.\n"
+	.string "   placed in the BAG.\n"
 	.string "   It may also be directly given to a\n"
 	.string "   POKéMON to hold.$"
 
@@ -1354,7 +1356,8 @@ Help_Text_DefineFNT::
 
 Help_Text_DefineItems::
 	.string "Ordinary items bought at any POKéMON\n"
-	.string "MART are placed in the ITEMS POCKET.\l"
+	.string "MART are placed in the ITEMS POCKET,\l"
+	.string "and medicine in the MEDICINE POCKET.\l"
 	.string "Items may be used, given to a POKéMON\l"
 	.string "to hold, or tossed out as garbage.$"
 

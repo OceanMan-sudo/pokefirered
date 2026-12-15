@@ -125,6 +125,7 @@ void NewGameInitData(void)
     ZeroEnemyPartyMons();
     ClearBattleTower();
     ClearSav1();
+    gSaveBlock1Ptr->bagLayout = BAG_LAYOUT_MEDICINE;
     ClearMailData();
     gSaveBlock2Ptr->specialSaveWarpFlags = 0;
     gSaveBlock2Ptr->gcnLinkFlags = 0;

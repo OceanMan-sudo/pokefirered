@@ -10,17 +10,19 @@
 #include "berry_powder.h"
 #include "overworld.h"
 #include "quest_log.h"
+#include "constants/items.h"
 
 #define SAVEBLOCK_MOVE_RANGE    128
 
 struct LoadedSaveData
 {
  /*0x0000*/ struct ItemSlot items[BAG_ITEMS_COUNT];
- /*0x0078*/ struct ItemSlot keyItems[BAG_KEYITEMS_COUNT];
- /*0x00F0*/ struct ItemSlot pokeBalls[BAG_POKEBALLS_COUNT];
- /*0x0130*/ struct ItemSlot TMsHMs[BAG_TMHM_COUNT];
- /*0x0230*/ struct ItemSlot berries[BAG_BERRIES_COUNT];
- /*0x02E8*/ struct Mail mail[MAIL_COUNT];
+ /*0x01CC*/ struct ItemSlot medicine[BAG_MEDICINE_COUNT];
+ /*0x0294*/ struct ItemSlot keyItems[BAG_KEYITEMS_COUNT];
+ /*0x0384*/ struct ItemSlot pokeBalls[BAG_POKEBALLS_COUNT];
+ /*0x03B8*/ struct ItemSlot TMsHMs[BAG_TMHM_COUNT];
+ /*0x04A0*/ struct ItemSlot berries[BAG_BERRIES_COUNT];
+ /*0x054C*/ struct Mail mail[MAIL_COUNT];
 };
 
 // EWRAM DATA
@@ -201,13 +203,59 @@ void LoadSerializedGame(void)
     LoadObjectEvents();
 }
 
+#define OLD_BAG_ITEMS_COUNT    42
+#define OLD_BAG_KEYITEMS_COUNT 30
+
+// Saves from before the Medicine pocket (14 December 2026) have 42 Items slots and then 30 Key Items
+// slots where the Medicine pocket is now. Moves those items to their new places, in the same order,
+// with medicine going to its own pocket. Runs once after a save is loaded; the next save keeps it.
+// Quantities are copied as they are, because the encryption key doesn't change here.
+void UpdateOldSaveBag(void)
+{
+    struct ItemSlot *old = gSaveBlock1Ptr->bagPocket_Medicine;
+    struct ItemSlot *items = gSaveBlock2Ptr->bagPocket_Items;
+    struct ItemSlot *keyItems = gSaveBlock1Ptr->bagPocket_KeyItems;
+    u16 i;
+    u16 numItems = 0;
+    u16 numMedicine = 0;
+    u16 numKeyItems = 0;
+
+    if (gSaveBlock1Ptr->bagLayout >= BAG_LAYOUT_MEDICINE)
+        return;
+
+    ClearItemSlots(items, BAG_ITEMS_COUNT);
+    ClearItemSlots(keyItems, BAG_KEYITEMS_COUNT);
+    for (i = OLD_BAG_ITEMS_COUNT; i < OLD_BAG_ITEMS_COUNT + OLD_BAG_KEYITEMS_COUNT; i++)
+    {
+        if (old[i].itemId != ITEM_NONE)
+            keyItems[numKeyItems++] = old[i];
+    }
+    // Medicine is packed into the start of the same slots, never ahead of the one being read
+    for (i = 0; i < OLD_BAG_ITEMS_COUNT; i++)
+    {
+        if (old[i].itemId == ITEM_NONE)
+            continue;
+        if (ItemId_GetPocket(old[i].itemId) == POCKET_MEDICINE)
+            old[numMedicine++] = old[i];
+        else
+            items[numItems++] = old[i];
+    }
+    ClearItemSlots(&old[numMedicine], BAG_MEDICINE_COUNT - numMedicine);
+    CpuFill16(0, gSaveBlock1Ptr->unused_3D8, sizeof(gSaveBlock1Ptr->unused_3D8));
+    gSaveBlock1Ptr->bagLayout = BAG_LAYOUT_MEDICINE;
+}
+
 void LoadPlayerBag(void)
 {
     int i;
 
     // load player items.
     for (i = 0; i < BAG_ITEMS_COUNT; i++)
-        gLoadedSaveData.items[i] = gSaveBlock1Ptr->bagPocket_Items[i];
+        gLoadedSaveData.items[i] = gSaveBlock2Ptr->bagPocket_Items[i];
+
+    // load player medicine.
+    for (i = 0; i < BAG_MEDICINE_COUNT; i++)
+        gLoadedSaveData.medicine[i] = gSaveBlock1Ptr->bagPocket_Medicine[i];
 
     // load player key items.
     for (i = 0; i < BAG_KEYITEMS_COUNT; i++)
@@ -239,7 +287,11 @@ void SavePlayerBag(void)
 
     // save player items.
     for (i = 0; i < BAG_ITEMS_COUNT; i++)
-        gSaveBlock1Ptr->bagPocket_Items[i] = gLoadedSaveData.items[i];
+        gSaveBlock2Ptr->bagPocket_Items[i] = gLoadedSaveData.items[i];
+
+    // save player medicine.
+    for (i = 0; i < BAG_MEDICINE_COUNT; i++)
+        gSaveBlock1Ptr->bagPocket_Medicine[i] = gLoadedSaveData.medicine[i];
 
     // save player key items.
     for (i = 0; i < BAG_KEYITEMS_COUNT; i++)

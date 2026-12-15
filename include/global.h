@@ -313,6 +313,12 @@ struct BattleTowerData // Leftover from R/S
     /*0x04D1, 0x0581*/ u8 filler_4D1[0x317];
 }; /* size = 0x7E8 */
 
+struct ItemSlot
+{
+    u16 itemId;
+    u16 quantity;
+};
+
 struct SaveBlock2
 {
     /*0x000*/ u8 playerName[PLAYER_NAME_LENGTH + 1];
@@ -347,7 +353,8 @@ struct SaveBlock2
     /*0xAF0*/ struct BerryCrush berryCrush;
     /*0xB00*/ struct PokemonJumpRecords pokeJump;
     /*0xB10*/ struct BerryPickingResults berryPick;
-    /*0xB20*/ u8 filler_B20[0x400];
+    /*0xB20*/ struct ItemSlot bagPocket_Items[BAG_ITEMS_COUNT]; // was unused
+    /*0xCEC*/ u8 filler_CEC[0x400 - BAG_ITEMS_COUNT * 4];
     /*0xF20*/ u32 encryptionKey;
 }; // size: 0xF24
 
@@ -388,12 +395,6 @@ struct WarpData
     s8 mapNum;
     s8 warpId;
     s16 x, y;
-};
-
-struct ItemSlot
-{
-    u16 itemId;
-    u16 quantity;
 };
 
 struct Pokeblock
@@ -768,15 +769,18 @@ struct SaveBlock1
     /*0x0294*/ u16 coins;
     /*0x0296*/ u16 registeredItem; // registered for use with SELECT button
     /*0x0298*/ struct ItemSlot pcItems[PC_ITEMS_COUNT];
-    /*0x0310*/ struct ItemSlot bagPocket_Items[BAG_ITEMS_COUNT];
-    /*0x03b8*/ struct ItemSlot bagPocket_KeyItems[BAG_KEYITEMS_COUNT];
+    // The next two were the Items (42 slots) and Key Items (30 slots) pockets until 14 December 2026.
+    // UpdateOldSaveBag (load_save.c) converts older saves. Keep their total size at 0x120 bytes.
+    /*0x0310*/ struct ItemSlot bagPocket_Medicine[BAG_MEDICINE_COUNT];
+    /*0x03d8*/ u8 unused_3D8[0x120 - BAG_MEDICINE_COUNT * 4];
     /*0x0430*/ struct ItemSlot bagPocket_PokeBalls[BAG_POKEBALLS_COUNT];
     /*0x0464*/ struct ItemSlot bagPocket_TMHM[BAG_TMHM_COUNT];
     /*0x054c*/ struct ItemSlot bagPocket_Berries[BAG_BERRIES_COUNT];
     /*0x05F8*/ u8 seen1[DEX_FLAGS_NO];
     /*0x062C*/ u16 berryBlenderRecords[3]; // unused
     /*0x0632*/ u16 registeredItemL; // registered for use with the L button (was unused)
-    /*0x0634*/ u8 unused_634[4];
+    /*0x0634*/ u8 bagLayout; // BAG_LAYOUT_* (load_save.h); 0 in saves from before the Medicine pocket
+    /*0x0635*/ u8 unused_635[3];
     /*0x0638*/ u16 trainerRematchStepCounter;
     /*0x063A*/ u8 ALIGNED(2) trainerRematches[MAX_REMATCH_ENTRIES];
     /*0x06A0*/ struct ObjectEvent objectEvents[OBJECT_EVENTS_COUNT];
@@ -800,7 +804,8 @@ struct SaveBlock1
     /*0x30D0*/ struct Roamer roamer;
     /*0x30EC*/ struct EnigmaBerry enigmaBerry;
     /*0x3120*/ struct MysteryGiftSave mysteryGift;
-    /*0x348C*/ u8 unused_348C[400];
+    /*0x348C*/ struct ItemSlot bagPocket_KeyItems[BAG_KEYITEMS_COUNT]; // was unused
+    /*0x357C*/ u8 unused_357C[400 - BAG_KEYITEMS_COUNT * 4];
     /*0x361C*/ struct RamScript ramScript;
     /*0x3A08*/ struct RecordMixingGift recordMixingGift; // unused
     /*0x3A18*/ u8 seen2[DEX_FLAGS_NO];
