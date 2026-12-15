@@ -6,17 +6,24 @@ SafariZone_West_Text_KogaPatrolsSafariEverySoOften::
     .string "Thanks to him, we can play here\n"
     .string "knowing that we're safe.$"
 
-SafariZone_West_Text_RocksMakeMonRunButEasierCatch::
-    .string "Tossing ROCKS at POKéMON might\n"
-    .string "make them run, but they'll be\l"
-    .string "easier to catch.$"
+SafariZone_West_RestHouse_Text_Scientist::
+    .string "You think the POKéMON inhabiting\n"
+    .string "the SAFARI ZONE are native to the\l"
+    .string "area?\p"
+    .string "Or do you think they're all\n"
+    .string "imported?$"
 
-SafariZone_West_Text_BaitMakesMonStickAround::
-    .string "Using BAIT will make POKéMON more\n"
-    .string "likely to stick around if they get\l"
-    .string "busy eating.$"
+SafariZone_West_RestHouse_Text_Man::
+    .string "Have you seen a TAUROS?\n"
+    .string "They're very difficult to catch.\p"
+    .string "I never caught one in the\n"
+    .string "originals, but my younger brother\l"
+    .string "did!\p"
+    .string "I couldn't believe it.\n"
+    .string "I still can't!$"
 
-SafariZone_West_Text_HikedLotsDidntSeeMonIWanted::
-    .string "I hiked a lot, but I didn't see any\n"
-    .string "POKéMON I wanted.$"
-
+SafariZone_West_RestHouse_Text_CooltrainerF::
+    .string "Why are we chucking ROCKS at\n"
+    .string "POKéMON like TEDDIURSA and AIPOM?\p"
+    .string "That's messed up!\n"
+    .string "I bet it isn't even that effective…$"

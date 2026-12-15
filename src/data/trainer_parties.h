@@ -5847,7 +5847,7 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderKoga[] = {
         .iv = 0,
         .lvl = 42,
         .species = SPECIES_VENOMOTH,
-        .heldItem = ITEM_SMOKE_BALL,
+        .heldItem = ITEM_SALAC_BERRY,
         .moves = {MOVE_SIGNAL_BEAM, MOVE_PSYCHIC, MOVE_DOUBLE_TEAM, MOVE_TOXIC},
     },
     {

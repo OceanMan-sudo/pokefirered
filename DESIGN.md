@@ -563,7 +563,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Misty | Corsola 21, Psyduck 20, Starmie 23 (Oran Berry) | Changed |
 | Lt. Surge | Lanturn 23, Voltorb 21, Elekid 22, Raichu 26 | Changed |
 | Erika | Jumpluff 33, Victreebel 33, Tangela 32 (Regenerator), Vileplume 34, each holding a pinch berry (8 December) | Changed |
-| Koga | Ariados 39 (BrightPowder), Muk 40 (Leftovers), Venomoth 42 (Smoke Ball), Weezing 40 (Sitrus Berry), Crobat 43 (Poison Barb) (13 December) | Changed |
+| Koga | Ariados 39 (BrightPowder), Muk 40 (Leftovers), Venomoth 42 (Salac Berry), Weezing 40 (Sitrus Berry), Crobat 43 (Poison Barb) (13 December) | Changed |
 | Sabrina | Mr. Mime 39, Espeon 41, Haunter 37, Girafarig 37, Alakazam 44 | Changed |
 | Blaine | Magcargo 43, Rapidash 44, Magmar 45, Octillery 44, Arcanine 46 | Changed |
 | Giovanni | Rhyhorn 45, Dugtrio 42, Nidoqueen 44, Nidoking 45, Rhyhorn 50 | Original |
@@ -648,6 +648,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Route 16 | **Grass/floor:** Pidgey 18–20, Meowth 18–20, Pidgeotto 18–23, Snubbull 18–20, Persian 24, Granbull 24, Eevee 22–25 (12 December) |
 | Route 17 | **Grass/floor:** Doduo 24–26, Ponyta 24–26, Raticate 25–27, Fearow 25–27, Koffing 24–26 (12 December) |
 | Route 18 | **Grass/floor:** Koffing 20–22, Doduo 24–26, Raticate 25–29, Fearow 25, Ariados 26–28, Dodrio 27–29, Weezing 29 |
+| Safari Zone | All four areas changed 14 December, Lv 22–35; the same surfing and fishing in each. Species, levels and chances: [notes](docs/owner_notes/2026-12-14_safari_zone.md) |
 | Route 21 North | **Grass/floor:** Tangela 22–28, Pidgeotto 25, Poliwhirl 22–28, Kangaskhan 29, Dunsparce 25–28<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Krabby 5–15, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
 | Route 22 | **Grass/floor:** Nidoran♀ 3, Nidoran♂ 3, Mankey 4, Hoppip 2, Spearow 2–5, Jigglypuff 5<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Route 23 | **Grass/floor:** Primeape 38, Fearow 40, Arbok 41–44, Sandslash 41–44, Donphan 38–44, Larvitar 32, Tyrogue 33<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |

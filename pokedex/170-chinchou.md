@@ -25,7 +25,12 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Safari Zone Center | Good Rod | 20–30 | 20% |
+| Safari Zone East | Good Rod | 20–30 | 20% |
+| Safari Zone North | Good Rod | 20–30 | 20% |
+| Safari Zone West | Good Rod | 20–30 | 20% |
 
 ## Level-up moves
 

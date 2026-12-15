@@ -96,7 +96,7 @@ Build, open `pokefirered.gba` in an emulator, and check the feature. If you save
 | Ability numbers / names / descriptions | `include/constants/abilities.h`, `src/data/text/abilities.h` |
 | Ability and damage rules | `src/pokemon.c` (`CalculateBaseDamage`), `src/battle_util.c`, `src/battle_script_commands.c` |
 | Trainers | `src/data/trainers.h`, `src/data/trainer_parties.h`, `include/constants/opponents.h`. Add `.secondAbility = TRUE` to a party entry to use that species' second ability |
-| Wild encounters | `src/data/wild_encounters.json` |
+| Wild encounters | `src/data/wild_encounters.json` (Safari Zone surfing and fishing: `src/data/safari_water_encounters.h`) |
 | Items | `src/data/items.json`, `src/data/pokemon/item_effects.h` |
 | Maps (people, doors, signs) | `data/maps/<MapName>/map.json` (Porymap edits this) |
 | Map tiles | `data/layouts/<MapName>/` |
@@ -128,7 +128,7 @@ The table of every custom system (files, functions, flags, sprite numbers, palet
 - **Evolution moves** use `EVOLUTION_MOVE(move)` (stored as level 0) and are the one exception: place each where the species' usual evolution level falls, because wild and trainer Pokémon get moves in list order. They are taught by `MonTryLearningEvolutionMove` (`src/pokemon.c`), called from `src/evolution_scene.c`.
 - **At most 25 level-up moves** per Pokémon (`MAX_LEVEL_UP_MOVES`, raised from 20 on 28 November 2026). Moves past the limit are still learned by levelling, but the move relearner and the Day Care check ignore them. The relearner's lists in `src/learn_move.c` hold one more entry for CANCEL, with a padding byte that keeps `bg1TilemapBuffer` 4-byte aligned.
 - **At most 32 egg moves** per Pokémon (`EGG_MOVES_ARRAY_COUNT` in `include/constants/daycare.h`); the game ignores any beyond that.
-- **Wild encounters:** when the owner asks about encounters, answer for the FireRed tables only. Tables ending in `_FireRed` or `_LeafGreen` apply to that version only. Tables with other names (the three new ones) apply to both. Slot counts are fixed: 12 land, 5 surf, 5 Rock Smash, 10 fishing.
+- **Wild encounters:** when the owner asks about encounters, answer for the FireRed tables only. Tables ending in `_FireRed` or `_LeafGreen` apply to that version only. Tables with other names (the three new ones) apply to both. Slot counts are fixed: 12 land, 5 surf, 5 Rock Smash, 10 fishing. Exception: Safari Zone surfing and fishing come from `src/data/safari_water_encounters.h`, not the JSON.
 - **`.pal` files** need Windows (CRLF) line endings. `.gitattributes` handles this.
 - **File names are case-sensitive** on some computers even though Windows ignores it (see BUG-10).
 - **Cut trees that stay cut:** give the tree a saved flag in its `map.json` entry instead of `FLAG_TEMP_*` (see `FLAG_CUT_TREE_CERULEAN`); clones on neighbouring maps use the original tree's flag automatically.

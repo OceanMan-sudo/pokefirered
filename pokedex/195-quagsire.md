@@ -28,6 +28,10 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 10 | Grass | 24 | 5% |
+| Safari Zone Center | Surfing | 28–31 | 10% |
+| Safari Zone East | Surfing | 28–31 | 10% |
+| Safari Zone North | Surfing | 28–31 | 10% |
+| Safari Zone West | Surfing | 28–31 | 10% |
 | Seafoam Resort | Surfing | 28–31 | 30% |
 
 ## Level-up moves

@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (13 December 2026): `FLAG_0x100` and up (check before using them); `VAR_0x4094`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x101` and up (check before using them); `VAR_0x4094`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -44,6 +44,7 @@ Free and checked (13 December 2026): `FLAG_0x100` and up (check before using the
 | 0x0FC | `FLAG_HIDE_SAFARI_NEPHEW` (was `FLAG_0x0FC`) | **Unused** since 13 December 2026 (the nephew is always there); free to reuse, but saves that reached the office before then may have it set |
 | 0x0FD | `FLAG_GOT_SHINY_CHARM` (was `FLAG_0x0FD`) | Safari office nephew gave the SHINY CHARM (every Safari POKeMON caught) |
 | 0x0FF | `FLAG_SAFARI_CHALLENGE_GIVEN` (was `FLAG_0x0FF`) | Safari office nephew explained the Safari challenge |
+| 0x100 | `FLAG_GOT_SAFARI_FOCUS_SASH` (was `FLAG_0x100`) | Safari Zone East rest house BALDING MAN gave the FOCUS SASH |
 | 0x0FE | `FLAG_GOT_FEEBAS_DIVE_BALLS` (was `FLAG_0x0FE`) | Fuchsia fishing house guru gave 10 DIVE BALLS for a caught FEEBAS |
 | 0x0EC | `FLAG_GOT_ROOST_CAFE_STARTER` (was `FLAG_0x0EC`) | ROOST CAFE SCIENTIST gave the Johto starter for showing a TOGEPI or TOGETIC |
 | 0x0ED | `FLAG_TRADED_GYARADOS_CARD` (was `FLAG_0x0ED`) | ROOST CAFE ROCKER traded his HITMONCHAN CARD for the GYARADOS CARD |

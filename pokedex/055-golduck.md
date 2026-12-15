@@ -32,6 +32,10 @@
 | Route 12 | Grass | 26–30 | 20% |
 | Route 13 | Grass | 24–28 | 20% |
 | Route 6 | Grass | 19 | 1% |
+| Safari Zone Center | Surfing | 28–31 | 10% |
+| Safari Zone East | Surfing | 28–31 | 10% |
+| Safari Zone North | Surfing | 28–31 | 10% |
+| Safari Zone West | Surfing | 28–31 | 10% |
 | Three Island Berry Forest | Surfing | 35–40 | 5% |
 | Two Island Cape Brink | Surfing | 35–40 | 5% |
 

@@ -60,10 +60,10 @@
 | Route 4 | Good Rod | 5–15 | 20% |
 | Route 6 | Good Rod | 5–15 | 20% |
 | S.S. Anne Exterior | Good Rod | 5–15 | 20% |
-| Safari Zone Center | Good Rod | 5–15 | 20% |
-| Safari Zone East | Good Rod | 5–15 | 20% |
-| Safari Zone North | Good Rod | 5–15 | 20% |
-| Safari Zone West | Good Rod | 5–15 | 20% |
+| Safari Zone Center | Old Rod | 5–15 | 100% |
+| Safari Zone East | Old Rod | 5–15 | 100% |
+| Safari Zone North | Old Rod | 5–15 | 100% |
+| Safari Zone West | Old Rod | 5–15 | 100% |
 | Seafoam Islands B3F | Good Rod | 5–15 | 20% |
 | Seafoam Islands B4F | Good Rod | 5–15 | 20% |
 | Seven Island Tanoby Ruins | Good Rod | 5–15 | 20% |

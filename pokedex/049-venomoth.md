@@ -28,8 +28,8 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 15 | Grass | 30–34 | 10% |
-| Safari Zone North | Grass | 32 | 5% |
-| Safari Zone West | Grass | 32 | 5% |
+| Safari Zone Center | Grass | 31 | 10% |
+| Safari Zone West | Grass | 31–33 | 5% |
 
 ## Level-up moves
 

@@ -47,10 +47,10 @@
 | Route 25 | Super Rod | 15–25 | 40% |
 | Route 6 | Good Rod | 5–15 | 60% |
 | Route 6 | Super Rod | 15–25 | 40% |
-| Safari Zone Center | Good Rod | 5–15 | 20% |
-| Safari Zone East | Good Rod | 5–15 | 20% |
-| Safari Zone North | Good Rod | 5–15 | 20% |
-| Safari Zone West | Good Rod | 5–15 | 20% |
+| Safari Zone Center | Good Rod | 20–30 | 20% |
+| Safari Zone East | Good Rod | 20–30 | 20% |
+| Safari Zone North | Good Rod | 20–30 | 20% |
+| Safari Zone West | Good Rod | 20–30 | 20% |
 | Six Island Ruin Valley | Good Rod | 5–15 | 60% |
 | Six Island Ruin Valley | Super Rod | 15–25 | 40% |
 | Three Island Berry Forest | Good Rod | 5–15 | 20% |

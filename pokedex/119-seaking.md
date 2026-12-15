@@ -27,10 +27,14 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Safari Zone Center | Super Rod | 20–30 | 40% |
-| Safari Zone East | Super Rod | 20–30 | 40% |
-| Safari Zone North | Super Rod | 20–30 | 40% |
-| Safari Zone West | Super Rod | 20–30 | 40% |
+| Safari Zone Center | Super Rod | 25–35 | 40% |
+| Safari Zone Center | Surfing | 30–35 | 5% |
+| Safari Zone East | Super Rod | 25–35 | 40% |
+| Safari Zone East | Surfing | 30–35 | 5% |
+| Safari Zone North | Super Rod | 25–35 | 40% |
+| Safari Zone North | Surfing | 30–35 | 5% |
+| Safari Zone West | Super Rod | 25–35 | 40% |
+| Safari Zone West | Surfing | 30–35 | 5% |
 | Three Island Berry Forest | Super Rod | 20–30 | 40% |
 
 ## Level-up moves

@@ -274,6 +274,14 @@ def add_loc(table, sp, place, method, lo, hi, pct):
         table[sp][key] = (lo, hi, pct)
 
 
+# The Safari Zone's own surfing and fishing lists, used instead of its tables in wild_encounters.json
+SAFARI_WATER = []
+_saf = read("src/data/safari_water_encounters.h")
+for name, label in (("Surf", "Surfing"), ("OldRod", "Old Rod"), ("GoodRod", "Good Rod"), ("SuperRod", "Super Rod")):
+    mons = re.findall(r"\{ (\d+), (\d+), SPECIES_(\w+) \}", re.search(r"sSafari%sMons\[\] =(.*?)\};" % name, _saf, re.S).group(1))
+    chances = re.search(r"sSafari%sChances\[.*?\] = \{(.*?)\}" % name, _saf).group(1).split(",")
+    SAFARI_WATER += [(sp, label, int(lo), int(hi), int(c)) for (lo, hi, sp), c in zip(mons, chances)]
+
 WILD = {}
 wild = json.loads(read("src/data/wild_encounters.json"))
 for grp in wild["wild_encounter_groups"]:
@@ -281,6 +289,10 @@ for grp in wild["wild_encounter_groups"]:
         if enc.get("base_label", "").endswith("_LeafGreen"):
             continue
         place = map_name(enc["map"])
+        if enc["map"].startswith("MAP_SAFARI_ZONE_"):
+            enc = {k: v for k, v in enc.items() if k not in ("water_mons", "fishing_mons")}
+            for sp, label, lo, hi, pct in SAFARI_WATER:
+                add_loc(WILD, sp, place, label, lo, hi, pct)
         for field, rates, label in [("land_mons", LAND, "Grass"), ("water_mons", WATER, "Surfing"),
                                     ("rock_smash_mons", WATER, "Rock Smash")]:
             if field in enc:

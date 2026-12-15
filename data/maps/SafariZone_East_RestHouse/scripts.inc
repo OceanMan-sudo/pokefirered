@@ -1,14 +1,34 @@
 SafariZone_East_RestHouse_MapScripts::
 	.byte 0
 
-SafariZone_East_RestHouse_EventScript_Rocker::
-	msgbox SafariZone_East_Text_CaughtChanseyAllWorthwhile, MSGBOX_NPC
-	end
-
 SafariZone_East_RestHouse_EventScript_Scientist::
-	msgbox SafariZone_East_Text_HowManyDidYouCatch, MSGBOX_NPC
+	msgbox SafariZone_East_RestHouse_Text_Scientist, MSGBOX_NPC
 	end
 
+SafariZone_East_RestHouse_EventScript_Rocker::
+	msgbox SafariZone_East_RestHouse_Text_Rocker, MSGBOX_NPC
+	end
+
+@ Gives the FOCUS SASH once (owner, 14 December 2026)
 SafariZone_East_RestHouse_EventScript_BaldingMan::
-	msgbox SafariZone_East_Text_TiredFromAllTheFun, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_SAFARI_FOCUS_SASH, SafariZone_East_RestHouse_EventScript_BaldingManAfter
+	msgbox SafariZone_East_RestHouse_Text_BaldingMan
+	checkitemspace ITEM_FOCUS_SASH
+	goto_if_eq VAR_RESULT, FALSE, SafariZone_East_RestHouse_EventScript_BaldingManNoRoom
+	giveitem ITEM_FOCUS_SASH
+	setflag FLAG_GOT_SAFARI_FOCUS_SASH
+	msgbox SafariZone_East_RestHouse_Text_BaldingManExplain
+	release
+	end
+
+SafariZone_East_RestHouse_EventScript_BaldingManNoRoom::
+	msgbox SafariZone_East_RestHouse_Text_BaldingManNoRoom
+	release
+	end
+
+SafariZone_East_RestHouse_EventScript_BaldingManAfter::
+	msgbox SafariZone_East_RestHouse_Text_BaldingManAfter
+	release
 	end

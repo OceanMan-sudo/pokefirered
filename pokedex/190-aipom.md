@@ -29,6 +29,8 @@ Does not evolve.
 |---|---|---|---|
 | Route 7 | Grass | 18–21 | 10% |
 | Route 8 | Grass | 18–21 | 10% |
+| Safari Zone Center | Grass | 26–29 | 20% |
+| Safari Zone North | Grass | 26–29 | 10% |
 | Six Island Altering Cave | Grass | 18–28 | 100% |
 
 ## Level-up moves

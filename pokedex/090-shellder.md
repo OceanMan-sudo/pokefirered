@@ -33,6 +33,10 @@
 | One Island | Super Rod | 15–25 | 40% |
 | Pallet Town | Super Rod | 15–25 | 40% |
 | S.S. Anne Exterior | Super Rod | 15–25 | 40% |
+| Safari Zone Center | Good Rod | 20–30 | 20% |
+| Safari Zone East | Good Rod | 20–30 | 20% |
+| Safari Zone North | Good Rod | 20–30 | 20% |
+| Safari Zone West | Good Rod | 20–30 | 20% |
 | Seafoam Islands B3F | Surfing | 25–35 | 60% |
 | Seafoam Islands B4F | Surfing | 25–35 | 60% |
 | Vermilion City | Super Rod | 15–25 | 40% |

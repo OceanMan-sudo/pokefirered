@@ -45,6 +45,12 @@ static u16 WildEncounterRandom(void);
 static void AddToWildEncounterRateBuff(u8 encouterRate);
 
 #include "data/wild_encounters.h"
+#include "data/safari_water_encounters.h"
+
+// Chance of each slot in the normal tables, in the order the slots are stored
+static const u8 sLandSlotChances[LAND_WILD_COUNT] = {20, 20, 10, 10, 10, 10, 5, 5, 4, 4, 1, 1};
+static const u8 sWaterRockSlotChances[WATER_WILD_COUNT] = {60, 30, 5, 4, 1};
+static const u8 sFishSlotChances[FISH_WILD_COUNT] = {70, 30, 60, 20, 20, 40, 40, 15, 4, 1};
 
 static const u8 sUnownLetterSlots[][LAND_WILD_COUNT] = {
   //  A   A   A   A   A   A   A   A   A   A   A   ?
@@ -150,6 +156,125 @@ static u8 ChooseWildMonIndex_Fishing(u8 rod)
         break;
     }
     return wildMonIndex;
+}
+
+bool8 IsSafariZoneWildArea(u8 mapGroup, u8 mapNum)
+{
+    return mapGroup == MAP_GROUP(SAFARI_ZONE_CENTER)
+        && (mapNum == MAP_NUM(SAFARI_ZONE_CENTER) || mapNum == MAP_NUM(SAFARI_ZONE_EAST)
+         || mapNum == MAP_NUM(SAFARI_ZONE_NORTH) || mapNum == MAP_NUM(SAFARI_ZONE_WEST));
+}
+
+// The Safari Zone's own surfing and fishing lists (src/data/safari_water_encounters.h).
+// NULL for grass and Rock Smash, which use the normal tables.
+static const struct WildPokemon *GetSafariWaterTable(u8 table, const u8 **chances, u8 *count)
+{
+    switch (table)
+    {
+    case WILD_TABLE_WATER:
+        *chances = sSafariSurfChances;
+        *count = ARRAY_COUNT(sSafariSurfMons);
+        return sSafariSurfMons;
+    case WILD_TABLE_OLD_ROD:
+        *chances = sSafariOldRodChances;
+        *count = ARRAY_COUNT(sSafariOldRodMons);
+        return sSafariOldRodMons;
+    case WILD_TABLE_GOOD_ROD:
+        *chances = sSafariGoodRodChances;
+        *count = ARRAY_COUNT(sSafariGoodRodMons);
+        return sSafariGoodRodMons;
+    case WILD_TABLE_SUPER_ROD:
+        *chances = sSafariSuperRodChances;
+        *count = ARRAY_COUNT(sSafariSuperRodMons);
+        return sSafariSuperRodMons;
+    }
+    return NULL;
+}
+
+// The wild Pokémon a map really has for one way of finding them (WILD_TABLE_*), with the chance of
+// each and how many there are. NULL if it has none. Anything that lists a map's wild Pokémon should
+// use this instead of reading the header's tables, so the Safari Zone's own lists are included.
+const struct WildPokemon *GetWildMonTable(const struct WildPokemonHeader *header, u8 table, const u8 **chances, u8 *count)
+{
+    const struct WildPokemonInfo *info;
+    u8 first = 0;
+
+    *count = 0;
+    switch (table)
+    {
+    case WILD_TABLE_LAND:
+        info = header->landMonsInfo;
+        *chances = sLandSlotChances;
+        *count = LAND_WILD_COUNT;
+        break;
+    case WILD_TABLE_WATER:
+        info = header->waterMonsInfo;
+        *chances = sWaterRockSlotChances;
+        *count = WATER_WILD_COUNT;
+        break;
+    case WILD_TABLE_ROCK_SMASH:
+        info = header->rockSmashMonsInfo;
+        *chances = sWaterRockSlotChances;
+        *count = ROCK_WILD_COUNT;
+        break;
+    case WILD_TABLE_OLD_ROD:
+        info = header->fishingMonsInfo;
+        *count = 2;
+        break;
+    case WILD_TABLE_GOOD_ROD:
+        info = header->fishingMonsInfo;
+        first = 2;
+        *count = 3;
+        break;
+    case WILD_TABLE_SUPER_ROD:
+        info = header->fishingMonsInfo;
+        first = 5;
+        *count = 5;
+        break;
+    default:
+        info = NULL;
+        break;
+    }
+    if (info == NULL)
+    {
+        *count = 0;
+        return NULL;
+    }
+    if (table != WILD_TABLE_LAND && table != WILD_TABLE_ROCK_SMASH && IsSafariZoneWildArea(header->mapGroup, header->mapNum))
+        return GetSafariWaterTable(table, chances, count);
+    if (table >= WILD_TABLE_OLD_ROD)
+        *chances = &sFishSlotChances[first];
+    return &info->wildPokemon[first];
+}
+
+static const struct WildPokemon *ChooseSafariWaterMon(u8 table)
+{
+    const u8 *chances;
+    u8 count, i;
+    const struct WildPokemon *mons = GetSafariWaterTable(table, &chances, &count);
+    u8 rand = Random() % 100;
+
+    for (i = 0; i < count - 1; i++)
+    {
+        if (rand < chances[i])
+            break;
+        rand -= chances[i];
+    }
+    return &mons[i];
+}
+
+static const struct WildPokemon *ChooseSurfingMon(const struct WildPokemonInfo * info)
+{
+    if (IsSafariZoneWildArea(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum))
+        return ChooseSafariWaterMon(WILD_TABLE_WATER);
+    return &info->wildPokemon[ChooseWildMonIndex_WaterRock()];
+}
+
+static const struct WildPokemon *ChooseFishingMon(const struct WildPokemonInfo * info, u8 rod)
+{
+    if (IsSafariZoneWildArea(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum))
+        return ChooseSafariWaterMon(WILD_TABLE_OLD_ROD + rod);
+    return &info->wildPokemon[ChooseWildMonIndex_Fishing(rod)];
 }
 
 static u8 ChooseWildMonLevel(const struct WildPokemon * info)
@@ -269,35 +394,38 @@ enum
 
 static bool8 TryGenerateWildMon(const struct WildPokemonInfo * info, u8 area, u8 flags)
 {
-    u8 slot = 0;
+    const struct WildPokemon *mon;
+    u8 slot = 0; // only matters for UNOWN, which are land encounters
     u8 level;
     switch (area)
     {
-    case WILD_AREA_LAND:
-        slot = ChooseWildMonIndex_Land();
-        break;
     case WILD_AREA_WATER:
-        slot = ChooseWildMonIndex_WaterRock();
+        mon = ChooseSurfingMon(info);
         break;
     case WILD_AREA_ROCKS:
-        slot = ChooseWildMonIndex_WaterRock();
+        mon = &info->wildPokemon[ChooseWildMonIndex_WaterRock()];
+        break;
+    case WILD_AREA_LAND:
+    default:
+        slot = ChooseWildMonIndex_Land();
+        mon = &info->wildPokemon[slot];
         break;
     }
-    level = ChooseWildMonLevel(&info->wildPokemon[slot]);
+    level = ChooseWildMonLevel(mon);
     if (flags == WILD_CHECK_REPEL && !IsWildLevelAllowedByRepel(level))
     {
         return FALSE;
     }
-    GenerateWildMon(info->wildPokemon[slot].species, level, slot);
+    GenerateWildMon(mon->species, level, slot);
     return TRUE;
 }
 
 static u16 GenerateFishingEncounter(const struct WildPokemonInfo * info, u8 rod)
 {
-    u8 slot = ChooseWildMonIndex_Fishing(rod);
-    u8 level = ChooseWildMonLevel(&info->wildPokemon[slot]);
-    GenerateWildMon(info->wildPokemon[slot].species, level, slot);
-    return info->wildPokemon[slot].species;
+    const struct WildPokemon *mon = ChooseFishingMon(info, rod);
+    u8 level = ChooseWildMonLevel(mon);
+    GenerateWildMon(mon->species, level, 0);
+    return mon->species;
 }
 
 static bool8 DoWildEncounterRateDiceRoll(u16 encounterRate)
@@ -546,7 +674,7 @@ u16 GetLocalWildMon(bool8 *isWaterMon)
     else if (landMonsInfo == NULL && waterMonsInfo != NULL)
     {
         *isWaterMon = TRUE;
-        return waterMonsInfo->wildPokemon[ChooseWildMonIndex_WaterRock()].species;
+        return ChooseSurfingMon(waterMonsInfo)->species;
     }
     // Either land or water Pokemon
     if ((Random() % 100) < 80)
@@ -556,7 +684,7 @@ u16 GetLocalWildMon(bool8 *isWaterMon)
     else
     {
         *isWaterMon = TRUE;
-        return waterMonsInfo->wildPokemon[ChooseWildMonIndex_WaterRock()].species;
+        return ChooseSurfingMon(waterMonsInfo)->species;
     }
 }
 
@@ -569,7 +697,7 @@ u16 GetLocalWaterMon(void)
         const struct WildPokemonInfo * waterMonsInfo = gWildMonHeaders[headerId].waterMonsInfo;
 
         if (waterMonsInfo)
-            return waterMonsInfo->wildPokemon[ChooseWildMonIndex_WaterRock()].species;
+            return ChooseSurfingMon(waterMonsInfo)->species;
     }
     return SPECIES_NONE;
 }

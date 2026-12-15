@@ -73,14 +73,10 @@
 | Route 6 | Super Rod | 15–35 | 5% |
 | Route 6 | Surfing | 20–40 | 100% |
 | S.S. Anne Exterior | Super Rod | 25–35 | 1% |
-| Safari Zone Center | Super Rod | 15–35 | 4% |
-| Safari Zone Center | Surfing | 20–40 | 100% |
-| Safari Zone East | Super Rod | 15–35 | 4% |
-| Safari Zone East | Surfing | 20–40 | 100% |
-| Safari Zone North | Super Rod | 15–35 | 4% |
-| Safari Zone North | Surfing | 20–40 | 100% |
-| Safari Zone West | Super Rod | 15–35 | 4% |
-| Safari Zone West | Surfing | 20–40 | 100% |
+| Safari Zone Center | Surfing | 20–30 | 20% |
+| Safari Zone East | Surfing | 20–30 | 20% |
+| Safari Zone North | Surfing | 20–30 | 20% |
+| Safari Zone West | Surfing | 20–30 | 20% |
 | Seafoam Islands B3F | Super Rod | 15–25 | 4% |
 | Seafoam Islands B4F | Super Rod | 15–25 | 4% |
 | Seven Island Sevault Canyon Entrance | Grass | 41 | 5% |

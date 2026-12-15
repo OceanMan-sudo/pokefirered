@@ -43,6 +43,10 @@
 | Route 20 | Super Rod | 25–35 | 4% |
 | Route 21 North | Super Rod | 25–35 | 4% |
 | Route 21 South | Super Rod | 25–35 | 4% |
+| Safari Zone Center | Super Rod | 25–35 | 10% |
+| Safari Zone East | Super Rod | 25–35 | 10% |
+| Safari Zone North | Super Rod | 25–35 | 10% |
+| Safari Zone West | Super Rod | 25–35 | 10% |
 | Seven Island Tanoby Ruins | Super Rod | 25–35 | 4% |
 | Seven Island Trainer Tower | Super Rod | 25–35 | 4% |
 | Six Island Green Path | Super Rod | 25–35 | 4% |
