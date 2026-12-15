@@ -1,13 +1,13 @@
 # STATUS.md — where things stand
 
-**Last updated:** 13 December 2026 (night). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 14 December 2026 (night). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
 | Current focus | **Fuchsia City** (12 December): owner's map edits checked, SCIENTIST's OMANYTE line added. The old SLOWPOKE pen is kept empty for a new quest (GENTLEMAN placeholder at (37, 17)). |
-| Next step | **SAFARI ZONE** (next chat; add GIRAFARIG). Fuchsia Gym and both TVs tested and working 13 December; the owner found KOGA very beatable at those levels, and his VENOMOTH now holds a SALAC BERRY (not yet tested) ([CHANGELOG](CHANGELOG.md)). Fuchsia so far: [plan and notes](docs/owner_notes/2026-12-13_fuchsia_plan.md). Still later in Fuchsia: move deleter (NPC), Bill's family house. |
+| Next step | **SAFARI ZONE**: the owner's encounter list is in, nothing changed in the game yet; five questions are waiting ([plan and questions](docs/owner_notes/2026-12-14_safari_zone.md)). Fuchsia Gym and both TVs tested and working 13 December; the owner found KOGA very beatable at those levels, and his VENOMOTH now holds a SALAC BERRY (not yet tested) ([CHANGELOG](CHANGELOG.md)). Fuchsia so far: [plan and notes](docs/owner_notes/2026-12-13_fuchsia_plan.md). Still later in Fuchsia: move deleter (NPC), Bill's family house. |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress
