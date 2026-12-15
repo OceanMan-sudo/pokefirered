@@ -12,7 +12,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | LIFE ORB | Pokemon Tower 7F (given or found (script)) |
 | CHOICE SPECS | **nowhere yet** |
 | CHOICE SCARF | Route 18 East Entrance 1F (given or found (script)) |
-| FOCUS SASH | **nowhere yet** |
+| FOCUS SASH | Safari Zone North (item ball) |
 | EXPERT BELT | Route 12 (given or found (script)) |
 | MUSCLE BAND | Celadon City Department Store 5F (shop) |
 | WISE GLASSES | Celadon City Department Store 5F (shop); Rocket Hideout B2F (item ball) |

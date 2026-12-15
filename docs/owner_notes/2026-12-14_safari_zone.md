@@ -1,6 +1,6 @@
 # Safari Zone encounters (14 December 2026)
 
-Owner's plan, put in by Claude the same night. **Not yet tested in game.** Next: the Safari Zone items.
+Owner's plan, put in by Claude the same night. **Not yet tested in game.** Items are settled too (below).
 
 ## Grass (FireRed): species, level, chance
 - **Center (100%):** Rhyhorn 28–30 20%, Exeggcute 27–29 20%, Aipom 26–29 20%, Venonat 26–29 15%, Venomoth 31 10%, Yanma 31 5%, Scyther 35 5%, Pinsir 35 5%
@@ -25,9 +25,9 @@ The normal tables have too few surfing and fishing slots, so the Safari Zone has
 - Flee rates changed (owner, 14 December): Chansey and Tauros 125 → 75, Heracross 0 → 75 (25% a turn). Chance to catch per encounter throwing only balls (simulated): Chansey 17%, Tauros and Heracross 26%, Kangaskhan / Scyther / Pinsir / Dragonair 16%, Dratini 20%, Aipom / Dodrio / Qwilfish 47%.
 - The real pick code was run 400,000 times per list: every chance matches the plan.
 
-## Next: items (owner, 14 December)
-The to-do list suggests swapping the QUICK CLAW in the north area, but **this ball is the only QUICK CLAW that can be picked up** ([ITEMS.md](../../ITEMS.md)), so swapping it needs a new home for it. Held items with no source yet: FOCUS SASH, SCOPE LENS, CHOICE SPECS. Item balls now:
+## Items (owner, 14 December)
+PROTEIN in the north area became a **FOCUS SASH** (the first one in the game; it is used up when it works). Everything else stays, including the QUICK CLAW, the only one that can be picked up. Item balls:
 - **Center:** NUGGET (24, 15); hidden LEAF STONE (27, 15)
 - **East:** MAX POTION (13, 12), FULL RESTORE (37, 15), TM36 SLUDGE BOMB (31, 18), LEAF STONE (36, 17)
-- **North:** PROTEIN (33, 5), TM47 STEEL WING (28, 9), QUICK CLAW (29, 17)
+- **North:** FOCUS SASH (33, 5; its flag is still `FLAG_HIDE_SAFARI_ZONE_NORTH_PROTEIN`), TM47 STEEL WING (28, 9), QUICK CLAW (29, 17)
 - **West:** GOLD TEETH (28, 14), TM32 DOUBLE TEAM (17, 13), MAX POTION (16, 27), MAX REVIVE (27, 24); hidden REVIVE (13, 11)

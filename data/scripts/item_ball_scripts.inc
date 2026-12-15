@@ -205,8 +205,8 @@ SafariZone_East_EventScript_ItemLeafStone::
 	finditem ITEM_LEAF_STONE
 	end
 
-SafariZone_North_EventScript_ItemProtein::
-	finditem ITEM_PROTEIN
+SafariZone_North_EventScript_ItemFocusSash::
+	finditem ITEM_FOCUS_SASH
 	end
 
 SafariZone_North_EventScript_ItemTM47::
