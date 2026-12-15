@@ -28,8 +28,8 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Rock Tunnel B1F | Grass | 17–21 | 15% |
-| Safari Zone Center | Grass | 25 | 20% |
-| Safari Zone North | Grass | 26 | 20% |
+| Safari Zone Center | Grass | 28–30 | 20% |
+| Safari Zone North | Grass | 29–31 | 20% |
 | Victory Road 1F | Grass | 37 | 20% |
 
 ## Level-up moves

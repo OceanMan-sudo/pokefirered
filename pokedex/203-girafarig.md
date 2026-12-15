@@ -25,7 +25,9 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Safari Zone North | Grass | 30–32 | 10% |
 
 ## Level-up moves
 

@@ -28,8 +28,7 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 21 North | Grass | 29 | 10% |
-| Safari Zone East | Grass | 25 | 4% |
-| Safari Zone West | Grass | 28 | 1% |
+| Safari Zone East | Grass | 35 | 5% |
 
 ## Level-up moves
 

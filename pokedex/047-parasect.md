@@ -31,8 +31,7 @@
 | Cerulean Cave 2F | Grass | 52–61 | 14% |
 | Cerulean Cave B1F | Grass | 55–64 | 14% |
 | Mt. Moon B1F | Grass | 10 | 1% |
-| Safari Zone Center | Grass | 30 | 5% |
-| Safari Zone East | Grass | 25 | 5% |
+| Safari Zone West | Grass | 31–33 | 5% |
 
 ## Level-up moves
 

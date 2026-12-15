@@ -30,6 +30,7 @@
 | Cerulean City | Grass | 16 | 20% |
 | Route 24 | Grass | 12–16 | 10% |
 | Route 25 | Grass | 13–16 | 20% |
+| Safari Zone West | Grass | 26–29 | 10% |
 | Six Island Altering Cave | Grass | 12–22 | 100% |
 
 ## Level-up moves

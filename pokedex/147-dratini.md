@@ -28,10 +28,14 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Safari Zone Center | Super Rod | 15–25 | 15% |
-| Safari Zone East | Super Rod | 15–25 | 15% |
-| Safari Zone North | Super Rod | 15–25 | 15% |
-| Safari Zone West | Super Rod | 15–25 | 15% |
+| Safari Zone Center | Super Rod | 15–25 | 10% |
+| Safari Zone Center | Surfing | 15–25 | 10% |
+| Safari Zone East | Super Rod | 15–25 | 10% |
+| Safari Zone East | Surfing | 15–25 | 10% |
+| Safari Zone North | Super Rod | 15–25 | 10% |
+| Safari Zone North | Surfing | 15–25 | 10% |
+| Safari Zone West | Super Rod | 15–25 | 10% |
+| Safari Zone West | Surfing | 15–25 | 10% |
 
 ## Level-up moves
 

@@ -32,6 +32,10 @@
 | Rock Tunnel 1F | Grass | 17–20 | 15% |
 | Route 10 | Grass | 16–18 | 25% |
 | Route 9 | Grass | 16–18 | 20% |
+| Safari Zone Center | Surfing | 20–30 | 20% |
+| Safari Zone East | Surfing | 20–30 | 20% |
+| Safari Zone North | Surfing | 20–30 | 20% |
+| Safari Zone West | Surfing | 20–30 | 20% |
 | Seafoam Resort | Surfing | 23–24 | 60% |
 | Six Island Ruin Valley | Grass | 15 | 10% |
 | Six Island Ruin Valley | Surfing | 5–25 | 100% |

@@ -28,8 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Safari Zone Center | Grass | 31 | 5% |
-| Safari Zone North | Grass | 30 | 5% |
+| Safari Zone East | Grass | 33 | 10% |
 
 - In-game trade for Nidorino
 

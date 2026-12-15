@@ -58,10 +58,6 @@
 | Route 4 | Old Rod | 5 | 30% |
 | Route 6 | Old Rod | 5 | 30% |
 | S.S. Anne Exterior | Old Rod | 5 | 30% |
-| Safari Zone Center | Old Rod | 5 | 30% |
-| Safari Zone East | Old Rod | 5 | 30% |
-| Safari Zone North | Old Rod | 5 | 30% |
-| Safari Zone West | Old Rod | 5 | 30% |
 | Seafoam Islands B3F | Old Rod | 5 | 30% |
 | Seafoam Islands B4F | Old Rod | 5 | 30% |
 | Seven Island Tanoby Ruins | Old Rod | 5 | 30% |

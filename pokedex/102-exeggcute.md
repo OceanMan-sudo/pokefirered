@@ -27,10 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Safari Zone Center | Grass | 24–25 | 20% |
-| Safari Zone East | Grass | 23–25 | 20% |
-| Safari Zone North | Grass | 25–27 | 20% |
-| Safari Zone West | Grass | 25–27 | 20% |
+| Safari Zone Center | Grass | 27–29 | 20% |
+| Safari Zone North | Grass | 27–29 | 20% |
 
 ## Level-up moves
 

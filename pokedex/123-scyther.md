@@ -29,8 +29,7 @@
 |---|---|---|---|
 | Route 12 | Grass | 29–33 | 10% |
 | Route 15 | Grass | 30–34 | 10% |
-| Safari Zone Center | Grass | 23 | 4% |
-| Safari Zone East | Grass | 28 | 1% |
+| Safari Zone Center | Grass | 35 | 5% |
 
 ## Level-up moves
 

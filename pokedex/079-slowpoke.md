@@ -31,6 +31,10 @@
 | Rock Tunnel 1F | Grass | 20–21 | 10% |
 | Route 10 | Grass | 17–20 | 20% |
 | Route 9 | Grass | 17–20 | 20% |
+| Safari Zone Center | Surfing | 20–30 | 20% |
+| Safari Zone East | Surfing | 20–30 | 20% |
+| Safari Zone North | Surfing | 20–30 | 20% |
+| Safari Zone West | Surfing | 20–30 | 20% |
 
 ## Level-up moves
 

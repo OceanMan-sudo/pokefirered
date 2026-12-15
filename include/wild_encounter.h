@@ -10,6 +10,18 @@
 
 #define NUM_ALTERING_CAVE_TABLES 9
 
+// One list per way of finding wild Pokémon, for GetWildMonTable
+enum
+{
+    WILD_TABLE_LAND,
+    WILD_TABLE_WATER,
+    WILD_TABLE_ROCK_SMASH,
+    WILD_TABLE_OLD_ROD, // the rods are in the order of OLD_ROD, GOOD_ROD, SUPER_ROD
+    WILD_TABLE_GOOD_ROD,
+    WILD_TABLE_SUPER_ROD,
+    WILD_TABLE_COUNT
+};
+
 struct WildPokemon
 {
     u8 minLevel;
@@ -36,6 +48,8 @@ struct WildPokemonHeader
 extern const struct WildPokemonHeader gWildMonHeaders[];
 
 void DisableWildEncounters(bool8 disabled);
+bool8 IsSafariZoneWildArea(u8 mapGroup, u8 mapNum);
+const struct WildPokemon *GetWildMonTable(const struct WildPokemonHeader *header, u8 table, const u8 **chances, u8 *count);
 bool8 StandardWildEncounter(u32 currMetatileAttrs, u16 previousMetaTileBehavior);
 bool8 SweetScentWildEncounter(void);
 bool8 DoesCurrentMapHaveFishingMons(void);

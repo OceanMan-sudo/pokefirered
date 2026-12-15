@@ -24,6 +24,7 @@
 #include "constants/map_types.h"
 #include "constants/maps.h"
 
+// Same order as WILD_TABLE_* in wild_encounter.h
 enum {
     DEXNAV_METHOD_LAND,
     DEXNAV_METHOD_WATER,
@@ -34,7 +35,7 @@ enum {
     DEXNAV_METHOD_COUNT
 };
 
-#define DEXNAV_MAX_ENTRIES  24 // more than one table holds, for the ALL FLOORS view
+#define DEXNAV_MAX_ENTRIES  32 // more than one table holds, for the ALL FLOORS view (the Safari Zone has 27 in the grass)
 #define DEXNAV_ROWS         6
 #define DEXNAV_ROW_HEIGHT   21
 #define DEXNAV_LIST_TOP     16 // pixels, where the list window starts
@@ -84,11 +85,6 @@ static void VBlankCB_DexNav(void);
 static void Task_DexNav(u8 taskId);
 static void DexNav_BuildEntries(void);
 static void DexNav_PrintAll(void);
-
-// Chance of each slot, in the order the slots are stored
-static const u8 sLandSlotChances[LAND_WILD_COUNT] = {20, 20, 10, 10, 10, 10, 5, 5, 4, 4, 1, 1};
-static const u8 sWaterRockSlotChances[WATER_WILD_COUNT] = {60, 30, 5, 4, 1};
-static const u8 sFishSlotChances[FISH_WILD_COUNT] = {70, 30, 60, 20, 20, 40, 40, 15, 4, 1};
 
 static const u8 sText_Grass[] = _("GRASS");
 static const u8 sText_Cave[] = _("CAVE");
@@ -323,12 +319,12 @@ static void VBlankCB_DexNav(void)
 }
 
 // Adds the slots of one table to a method's list, merging repeated species
-static void DexNav_AddSlots(struct DexNavList *list, u8 method, const struct WildPokemon *mons, const u8 *chances, u8 first, u8 count)
+static void DexNav_AddSlots(struct DexNavList *list, u8 method, const struct WildPokemon *mons, const u8 *chances, u8 count)
 {
     u8 i, j;
     struct DexNavEntry *entries = list->entries[method];
 
-    for (i = first; i < first + count; i++)
+    for (i = 0; i < count; i++)
     {
         u16 species = mons[i].species;
 
@@ -360,17 +356,15 @@ static void DexNav_AddSlots(struct DexNavList *list, u8 method, const struct Wil
 // Fills a list from one encounter header
 static void DexNav_AddHeader(struct DexNavList *list, const struct WildPokemonHeader *header)
 {
-    if (header->landMonsInfo != NULL)
-        DexNav_AddSlots(list, DEXNAV_METHOD_LAND, header->landMonsInfo->wildPokemon, sLandSlotChances, 0, LAND_WILD_COUNT);
-    if (header->waterMonsInfo != NULL)
-        DexNav_AddSlots(list, DEXNAV_METHOD_WATER, header->waterMonsInfo->wildPokemon, sWaterRockSlotChances, 0, WATER_WILD_COUNT);
-    if (header->rockSmashMonsInfo != NULL)
-        DexNav_AddSlots(list, DEXNAV_METHOD_ROCK_SMASH, header->rockSmashMonsInfo->wildPokemon, sWaterRockSlotChances, 0, ROCK_WILD_COUNT);
-    if (header->fishingMonsInfo != NULL)
+    const struct WildPokemon *mons;
+    const u8 *chances;
+    u8 method, count;
+
+    for (method = 0; method < DEXNAV_METHOD_COUNT; method++)
     {
-        DexNav_AddSlots(list, DEXNAV_METHOD_OLD_ROD, header->fishingMonsInfo->wildPokemon, sFishSlotChances, 0, 2);
-        DexNav_AddSlots(list, DEXNAV_METHOD_GOOD_ROD, header->fishingMonsInfo->wildPokemon, sFishSlotChances, 2, 3);
-        DexNav_AddSlots(list, DEXNAV_METHOD_SUPER_ROD, header->fishingMonsInfo->wildPokemon, sFishSlotChances, 5, 5);
+        mons = GetWildMonTable(header, method, &chances, &count);
+        if (mons != NULL)
+            DexNav_AddSlots(list, method, mons, chances, count);
     }
 }
 

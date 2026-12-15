@@ -29,6 +29,7 @@
 |---|---|---|---|
 | Route 14 | Grass | 24–28 | 10% |
 | Route 18 | Grass | 30 | 5% |
+| Safari Zone West | Grass | 31–33 | 10% |
 
 ## Level-up moves
 

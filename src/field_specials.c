@@ -2751,26 +2751,16 @@ void GiveAwayPartyMon(void)
 // VAR_0x8005 = map number. Each species is counted once. Used by "catch every POKeMON in an area"
 // rewards: CountUncaughtWildSpecies checks grass, water, Rock Smash and fishing (the Route 5 card
 // shop scientist); CountUncaughtGrassSpecies checks only the grass (the Route 11 survey nurse).
-static bool8 IsSafariZoneWildArea(u8 mapGroup, u8 mapNum)
-{
-    return mapGroup == MAP_GROUP(SAFARI_ZONE_CENTER)
-        && (mapNum == MAP_NUM(SAFARI_ZONE_CENTER) || mapNum == MAP_NUM(SAFARI_ZONE_EAST)
-         || mapNum == MAP_NUM(SAFARI_ZONE_NORTH) || mapNum == MAP_NUM(SAFARI_ZONE_WEST));
-}
-
 // safari: count over all four Safari Zone areas together (VAR_0x8004/5 ignored)
 static u16 CountUncaughtSpeciesInTables(bool8 grassOnly, bool8 safari)
 {
     u16 checked[4 * (LAND_WILD_COUNT + WATER_WILD_COUNT + ROCK_WILD_COUNT + FISH_WILD_COUNT)];
-    const struct WildPokemonInfo *infos[4];
-    u8 counts[4];
+    const struct WildPokemon *mons;
+    const u8 *chances;
+    u8 numSlots;
     u16 numChecked = 0, uncaught = 0;
     u16 i, j, k, n, species;
 
-    counts[0] = LAND_WILD_COUNT;
-    counts[1] = WATER_WILD_COUNT;
-    counts[2] = ROCK_WILD_COUNT;
-    counts[3] = FISH_WILD_COUNT;
     for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
     {
         if (safari)
@@ -2780,17 +2770,14 @@ static u16 CountUncaughtSpeciesInTables(bool8 grassOnly, bool8 safari)
         }
         else if (gWildMonHeaders[i].mapGroup != gSpecialVar_0x8004 || gWildMonHeaders[i].mapNum != gSpecialVar_0x8005)
             continue;
-        infos[0] = gWildMonHeaders[i].landMonsInfo;
-        infos[1] = gWildMonHeaders[i].waterMonsInfo;
-        infos[2] = gWildMonHeaders[i].rockSmashMonsInfo;
-        infos[3] = gWildMonHeaders[i].fishingMonsInfo;
-        for (j = 0; j < 4; j++)
+        for (j = 0; j < WILD_TABLE_COUNT; j++)
         {
-            if (infos[j] == NULL || (grassOnly && j != 0))
+            mons = GetWildMonTable(&gWildMonHeaders[i], j, &chances, &numSlots);
+            if (mons == NULL || (grassOnly && j != WILD_TABLE_LAND))
                 continue;
-            for (k = 0; k < counts[j]; k++)
+            for (k = 0; k < numSlots; k++)
             {
-                species = infos[j]->wildPokemon[k].species;
+                species = mons[k].species;
                 if (species == SPECIES_NONE)
                     continue;
                 for (n = 0; n < numChecked; n++)
@@ -2829,29 +2816,23 @@ u16 CountUncaughtSafariSpecies(void)
 // Every species in the four Safari areas' tables, each once, in national POKeDEX order; returns how many.
 u16 GetSafariZoneSpeciesList(u16 *out, u16 max)
 {
-    const struct WildPokemonInfo *infos[4];
-    u8 counts[4];
+    const struct WildPokemon *mons;
+    const u8 *chances;
+    u8 numSlots;
     u16 i, j, k, n, count = 0, species, tmp;
 
-    counts[0] = LAND_WILD_COUNT;
-    counts[1] = WATER_WILD_COUNT;
-    counts[2] = ROCK_WILD_COUNT;
-    counts[3] = FISH_WILD_COUNT;
     for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
     {
         if (!IsSafariZoneWildArea(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum))
             continue;
-        infos[0] = gWildMonHeaders[i].landMonsInfo;
-        infos[1] = gWildMonHeaders[i].waterMonsInfo;
-        infos[2] = gWildMonHeaders[i].rockSmashMonsInfo;
-        infos[3] = gWildMonHeaders[i].fishingMonsInfo;
-        for (j = 0; j < 4; j++)
+        for (j = 0; j < WILD_TABLE_COUNT; j++)
         {
-            if (infos[j] == NULL)
+            mons = GetWildMonTable(&gWildMonHeaders[i], j, &chances, &numSlots);
+            if (mons == NULL)
                 continue;
-            for (k = 0; k < counts[j]; k++)
+            for (k = 0; k < numSlots; k++)
             {
-                species = infos[j]->wildPokemon[k].species;
+                species = mons[k].species;
                 if (species == SPECIES_NONE)
                     continue;
                 for (n = 0; n < count; n++)
@@ -2879,29 +2860,23 @@ u16 GetSafariZoneSpeciesList(u16 *out, u16 max)
 // tables (grass, surf, Rock Smash, fishing) is marked as seen and caught in the POKeDEX.
 void DebugMenu_SetSafariSpeciesCaught(void)
 {
-    const struct WildPokemonInfo *infos[4];
-    u8 counts[4];
+    const struct WildPokemon *mons;
+    const u8 *chances;
+    u8 numSlots;
     u16 i, j, k, species, dexNum;
 
-    counts[0] = LAND_WILD_COUNT;
-    counts[1] = WATER_WILD_COUNT;
-    counts[2] = ROCK_WILD_COUNT;
-    counts[3] = FISH_WILD_COUNT;
     for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
     {
         if (!IsSafariZoneWildArea(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum))
             continue;
-        infos[0] = gWildMonHeaders[i].landMonsInfo;
-        infos[1] = gWildMonHeaders[i].waterMonsInfo;
-        infos[2] = gWildMonHeaders[i].rockSmashMonsInfo;
-        infos[3] = gWildMonHeaders[i].fishingMonsInfo;
-        for (j = 0; j < 4; j++)
+        for (j = 0; j < WILD_TABLE_COUNT; j++)
         {
-            if (infos[j] == NULL)
+            mons = GetWildMonTable(&gWildMonHeaders[i], j, &chances, &numSlots);
+            if (mons == NULL)
                 continue;
-            for (k = 0; k < counts[j]; k++)
+            for (k = 0; k < numSlots; k++)
             {
-                species = infos[j]->wildPokemon[k].species;
+                species = mons[k].species;
                 if (species == SPECIES_NONE)
                     continue;
                 dexNum = SpeciesToNationalPokedexNum(species);

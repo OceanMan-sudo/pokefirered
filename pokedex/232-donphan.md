@@ -28,6 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 23 | Grass | 38–44 | 11% |
+| Safari Zone North | Grass | 33 | 5% |
 | Victory Road 2F | Grass | 37 | 20% |
 | Victory Road 3F | Grass | 37 | 20% |
 

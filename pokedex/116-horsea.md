@@ -74,6 +74,10 @@
 | Route 4 | Super Rod | 15–35 | 84% |
 | S.S. Anne Exterior | Good Rod | 5–15 | 60% |
 | S.S. Anne Exterior | Super Rod | 15–35 | 44% |
+| Safari Zone Center | Good Rod | 20–30 | 20% |
+| Safari Zone East | Good Rod | 20–30 | 20% |
+| Safari Zone North | Good Rod | 20–30 | 20% |
+| Safari Zone West | Good Rod | 20–30 | 20% |
 | Seafoam Islands B3F | Good Rod | 5–15 | 60% |
 | Seafoam Islands B3F | Super Rod | 15–30 | 80% |
 | Seafoam Islands B4F | Good Rod | 5–15 | 60% |
