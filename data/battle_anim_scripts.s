@@ -7651,31 +7651,39 @@ FlashCannonRings:
 	blendoff
 	end
 
-	Move_OMINOUS_WIND:
-	loadspritegfx ANIM_TAG_GUST
-	loadspritegfx ANIM_TAG_IMPACT
-	monbg ANIM_DEF_PARTNER
+@ HEAT WAVE's full-screen wind in ghostly purple, over the ghost background (owner, 14 December 2026)
+Move_OMINOUS_WIND:
+	loadspritegfx ANIM_TAG_FLYING_DIRT
 	fadetobg BG_GHOST
 	waitbgfadein
-	delay 15
-	splitbgprio ANIM_TARGET
-	setalpha 12, 8
-	loopsewithpan SE_M_WING_ATTACK, SOUND_PAN_ATTACKER, 20, 2
-	createvisualtask AnimTask_TranslateMonElliptical, 2, 0, 12, 4, 1, 4
-	createvisualtask AnimTask_AnimateGustTornadoPalette, 5, 1, 70
-	createsprite gGustToTargetSpriteTemplate, ANIM_ATTACKER, 2, -25, 0, 0, 0, 20
-	createsprite gGustToTargetSpriteTemplate, ANIM_ATTACKER, 2, 25, 0, 0, 0, 20
-	delay 24
-	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, 0, 24, 0, 0, 9
-	delay 17
-	createsprite gBasicHitSplatSpriteTemplate, ANIM_ATTACKER, 2, 16, 0, ANIM_TARGET, 1
-	createsprite gBasicHitSplatSpriteTemplate, ANIM_ATTACKER, 2, -16, 0, ANIM_TARGET, 1
-	loopsewithpan SE_M_DOUBLE_SLAP, SOUND_PAN_TARGET, 5, 2
+	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_FLYING_DIRT, 0, 12, 12, RGB(20, 8, 28)
+	createvisualtask AnimTask_LoadSandstormBackground, 5, TRUE
+	createvisualtask AnimTask_BlendBackground, 6, 11, RGB(16, 3, 24)
+	panse SE_M_GUST, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, +2, 0
+	delay 16
+	createsprite gFlyingSandCrescentSpriteTemplate, ANIM_ATTACKER, 40, 10, 2304, 96, 1
+	delay 9
+	createsprite gFlyingSandCrescentSpriteTemplate, ANIM_ATTACKER, 40, 84, 2048, 96, 1
+	delay 9
+	playsewithpan SE_M_NIGHTMARE, SOUND_PAN_TARGET
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 2, 0, 32, 1
+	createvisualtask AnimTask_BlendColorCycle, 2, F_PAL_TARGET, 4, 2, 0, 10, RGB(14, 0, 20)
+	createsprite gFlyingSandCrescentSpriteTemplate, ANIM_ATTACKER, 40, 44, 2560, 96, 1
+	delay 9
+	createsprite gFlyingSandCrescentSpriteTemplate, ANIM_ATTACKER, 40, 100, 2304, 96, 1
+	delay 9
+	createsprite gFlyingSandCrescentSpriteTemplate, ANIM_ATTACKER, 40, 24, 2816, 96, 1
+	delay 9
+	panse SE_M_GUST2, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, +2, 0
+	createsprite gFlyingSandCrescentSpriteTemplate, ANIM_ATTACKER, 40, 66, 2048, 96, 1
+	delay 9
+	createsprite gFlyingSandCrescentSpriteTemplate, ANIM_ATTACKER, 40, 4, 2560, 96, 1
+	delay 9
+	createsprite gFlyingSandCrescentSpriteTemplate, ANIM_ATTACKER, 40, 92, 2816, 96, 1
+	delay 9
+	createsprite gFlyingSandCrescentSpriteTemplate, ANIM_ATTACKER, 40, 50, 2304, 96, 1
+	delay 9
 	waitforvisualfinish
-	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 0, 11
-	waitforvisualfinish
-	clearmonbg ANIM_DEF_PARTNER
-	blendoff
 	restorebg
 	waitbgfadein
 	end

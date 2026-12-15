@@ -10,6 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
+- **OMINOUS WIND animation (14 December, owner):** purple wind streaks blow across the whole screen over the ghost background (was a WING ATTACK copy with two gusts). **Not yet tested.**
 - **New move AIR SLASH (14 December, owner, [list](LEARNSETS.md#air-slash-14-december-2026)):** Flying, special, 75 power, 95 accuracy, 15 PP, 30% flinch, own animation; replaces RAZOR WIND on 13 POKéMON and added to 14 official learners. **Not yet tested.**
 - **Bag SORT menu (14 December, owner, [notes](docs/owner_notes/2026-12-14_bag_space.md)):** START in the Bag sorts the open pocket by NAME, TYPE or AMOUNT (Key Items: NAME or TYPE). MEDICINE opens the Key Items flap of the Bag picture. **Tested by the owner 14 December.**
 - **MEDICINE pocket and bigger Bag (14 December, owner, [notes](docs/owner_notes/2026-12-14_bag_space.md)):** fourth Bag pocket for medicine, vitamins and RARE CANDY (50 slots); Items 42 → 115, Key Items 30 → 60; every kind of item now fits. Old saves are converted when loaded. The PC's DEPOSIT ITEM can switch to MEDICINE. **Tested by the owner 14 December.**
