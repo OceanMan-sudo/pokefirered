@@ -26,8 +26,11 @@ The normal tables have too few surfing and fishing slots, so the Safari Zone has
 - The real pick code was run 400,000 times per list: every chance matches the plan.
 
 ## Items (owner, 14 December)
-PROTEIN in the north area became a **FOCUS SASH** (the first one in the game; it is used up when it works). Everything else stays, including the QUICK CLAW, the only one that can be picked up. Item balls:
+All item balls stay as they were. The north PROTEIN was briefly a FOCUS SASH; the owner undid it and may have an NPC in one of the rest houses give it instead. The QUICK CLAW is the only one that can be picked up. Item balls:
 - **Center:** NUGGET (24, 15); hidden LEAF STONE (27, 15)
 - **East:** MAX POTION (13, 12), FULL RESTORE (37, 15), TM36 SLUDGE BOMB (31, 18), LEAF STONE (36, 17)
-- **North:** FOCUS SASH (33, 5; its flag is still `FLAG_HIDE_SAFARI_ZONE_NORTH_PROTEIN`), TM47 STEEL WING (28, 9), QUICK CLAW (29, 17)
+- **North:** PROTEIN (33, 5), TM47 STEEL WING (28, 9), QUICK CLAW (29, 17)
 - **West:** GOLD TEETH (28, 14), TM32 DOUBLE TEAM (17, 13), MAX POTION (16, 27), MAX REVIVE (27, 24); hidden REVIVE (13, 11)
+
+## Rest houses (owner, 14 December: dialogue pass)
+Waiting for the owner's new lines and who gives the FOCUS SASH (a one-time gift needs a new flag in FLAGS.md). Claude suggested the ROCKER in the east house, whose CHANSEY line no longer fits well (CHANSEY is only in the north now). Current text is in `data/maps/SafariZone_*_RestHouse/text.inc`; the north BALDING MAN's script is in `data/scripts/fame_checker.inc` (his KOGA line also fills the FAME CHECKER, so keep him talking about KOGA).
