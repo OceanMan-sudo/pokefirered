@@ -10,7 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
-- **Bag SORT menu (14 December, owner, [notes](docs/owner_notes/2026-12-14_bag_space.md)):** START in the Bag sorts the open pocket by NAME, TYPE or AMOUNT (Key Items: NAME or TYPE). MEDICINE opens the Key Items flap of the Bag picture. **Not yet tested.**
+- **Bag SORT menu (14 December, owner, [notes](docs/owner_notes/2026-12-14_bag_space.md)):** START in the Bag sorts the open pocket by NAME, TYPE or AMOUNT (Key Items: NAME or TYPE). MEDICINE opens the Key Items flap of the Bag picture. **Tested by the owner 14 December.**
 - **MEDICINE pocket and bigger Bag (14 December, owner, [notes](docs/owner_notes/2026-12-14_bag_space.md)):** fourth Bag pocket for medicine, vitamins and RARE CANDY (50 slots); Items 42 → 115, Key Items 30 → 60; every kind of item now fits. Old saves are converted when loaded. The PC's DEPOSIT ITEM can switch to MEDICINE. **Tested by the owner 14 December.**
 - **DEXNAV footer (14 December, owner):** outdoors (the Safari Zone) SELECT now says ALL AREAS / THIS AREA; caves and buildings still say FLOORS / FLOOR. **Not yet tested.**
 - **Safari Zone rest houses (14 December, owner's dialogue, [notes](docs/owner_notes/2026-12-14_safari_zone.md#rest-houses-owners-dialogue-tested-14-december)):** new lines in all four; the east BALDING MAN gives a FOCUS SASH once. **Tested by the owner 14 December.**

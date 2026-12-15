@@ -160,3 +160,12 @@ Details are in [TODO.md](TODO.md).
 - **Generation 3:** most of it will only be available after the main game; encounters are reworked later.
 - **In-game testing of the rebuilt lists** waits until Generation 3 is done. Generation 3 was finished on 29 November; after Wurmple the owner approved the rest in one pass, asking to hear only about big changes.
 - Friendship evolutions, trainer teams, and removing the debug menu before version 1.
+
+## AIR SLASH plan (14 December 2026)
+
+Owner: add AIR SLASH; it replaces RAZOR WIND on the POKéMON that got RAZOR WIND from this hack, and goes to the POKéMON that officially learn it. **Waiting for the owner's yes to this list. Nothing changed yet.**
+
+- **Move:** Flying, special, power 75, accuracy 95, PP 15, 30% flinch. It would be move 401 (`MOVES_COUNT` 402), with its own animation.
+- **Swap at the same level:** Charizard 36, Pidgey 45, Pidgeotto 40, Pidgeot 38, Golbat 48, Crobat 50, Venomoth 1, Scyther 46, Articuno 55, Noctowl 1, Natu 37, Xatu 39, Yanma 37.
+- **Keep RAZOR WIND:** Nuzleaf and Absol (original learners), Shiftry (evolves from Nuzleaf), and every egg move.
+- **Add (official level-up learners without it; Brilliant Diamond list on game8.co, levels chosen to fit our lists):** Butterfree 34, Zubat 42, Farfetch'd 39, Moltres 55, Hoothoot 37, Ledyba 34, Ledian 38, Mantine 47, Taillow 38, Swellow 42, Wingull 40, Pelipper 44, Masquerain 36, Tropius 44.
