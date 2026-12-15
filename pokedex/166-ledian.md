@@ -47,6 +47,7 @@ Not found in the wild in FireRed. Evolve Ledyba.
 | 31 | Meteor Mash | Steel | Physical | 100 | 90 |
 | 33 | Silver Wind | Bug | Special | 60 | 100 |
 | 36 | Baton Pass | Normal | Status | — | — |
+| 38 | Air Slash | Flying | Special | 75 | 95 |
 | 40 | Agility | Psychic | Status | — | — |
 | 45 | Double-Edge | Normal | Physical | 120 | 100 |
 | 48 | Dynamicpunch | Fighting | Physical | 100 | 50 |
@@ -99,6 +100,6 @@ See the first stage of its family.
 
 - **Stats:** Atk 35 → 80, SpA 55 → 30, SpD 110 → 100, Spe 85 → 80 (total 390 → 395)
 - **Abilities:** Swarm or Early Bird → Iron Fist
-- **Level-up moves:** rebuilt; added Fire Punch, Ice Punch, Thunderpunch, Mach Punch, Mega Punch, Drain Punch, Meteor Mash, Silver Wind, Dynamicpunch, Focus Punch
+- **Level-up moves:** rebuilt; added Fire Punch, Ice Punch, Thunderpunch, Mach Punch, Mega Punch, Drain Punch, Meteor Mash, Silver Wind, Air Slash, Dynamicpunch, Focus Punch
 - **TMs and HMs:** added HM04 Strength, HM06 Rock Smash, TM48 X Scissor; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Ice Punch, Thunderpunch

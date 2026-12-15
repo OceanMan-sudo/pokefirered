@@ -42,6 +42,7 @@
 | 19 | Double Team | Normal | Status | — | — |
 | 26 | Endeavor | Normal | Physical | — | 100 |
 | 34 | Aerial Ace | Flying | Physical | 60 | — |
+| 38 | Air Slash | Flying | Special | 75 | 95 |
 | 43 | Agility | Psychic | Status | — | — |
 
 ## TMs and HMs
@@ -89,4 +90,5 @@
 
 ## Changed from FireRed
 
+- **Level-up moves:** rebuilt; added Air Slash
 - **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract

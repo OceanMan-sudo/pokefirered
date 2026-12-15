@@ -46,7 +46,7 @@
 | 26 | Detect | Fighting | Status | — | — |
 | 28 | Psybeam | Psychic | Special | 65 | 100 |
 | 30 | Future Sight | Psychic | Special | 120 | 100 |
-| 37 | Razor Wind | Flying | Special | 80 | 95 |
+| 37 | Air Slash | Flying | Special | 75 | 95 |
 | 41 | Roost | Flying | Status | — | — |
 | 45 | Psychic | Psychic | Special | 90 | 100 |
 | 51 | Magic Coat | Psychic | Status | — | 100 |
@@ -106,5 +106,5 @@
 ## Changed from FireRed
 
 - **Abilities:** Synchronize or Early Bird → Synchronize or Trace
-- **Level-up moves:** rebuilt; added Confusion, Ominous Wind, Detect, Psybeam, Razor Wind, Roost, Magic Coat
+- **Level-up moves:** rebuilt; added Confusion, Ominous Wind, Detect, Psybeam, Air Slash, Roost, Magic Coat
 - **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap

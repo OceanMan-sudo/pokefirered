@@ -402,8 +402,9 @@
 #define MOVE_SHELL_SMASH 398
 #define MOVE_AURORA_VEIL 399
 #define MOVE_TAILWIND 400
+#define MOVE_AIR_SLASH 401
 
-#define MOVES_COUNT 401
+#define MOVES_COUNT 402
 
 // Used for checks for moves affected by Disable, Mimic, etc.
 #define MOVE_UNAVAILABLE 0xFFFF

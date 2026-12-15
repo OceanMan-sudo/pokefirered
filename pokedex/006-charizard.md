@@ -45,7 +45,7 @@ Not found in the wild in FireRed. Evolve Charmeleon.
 | 23 | Dragon Rage | Dragon | Special | — | 100 |
 | 28 | Fire Punch | Fire | Physical | 75 | 100 |
 | 33 | Flamethrower | Fire | Special | 95 | 100 |
-| 36 | Razor Wind | Flying | Special | 80 | 95 |
+| 36 | Air Slash | Flying | Special | 75 | 95 |
 | 40 | Sunny Day | Fire | Status | — | — |
 | 44 | Seismic Toss | Fighting | Physical | — | 100 |
 | 49 | Dragon Pulse | Dragon | Special | 90 | 100 |
@@ -114,6 +114,6 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Abilities:** Blaze → Blaze or Solar Power
-- **Level-up moves:** rebuilt; added Shadow Claw, Fire Punch, Razor Wind, Sunny Day, Seismic Toss, Dragon Pulse, Fire Blast, Overheat; removed Wing Attack
+- **Level-up moves:** rebuilt; added Shadow Claw, Fire Punch, Air Slash, Sunny Day, Seismic Toss, Dragon Pulse, Fire Blast, Overheat; removed Wing Attack
 - **TMs and HMs:** added TM22 Solarbeam, TM33 Reflect, TM37 Sandstorm, TM39 Rock Tomb, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch

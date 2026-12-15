@@ -44,7 +44,7 @@ Not found in the wild in FireRed. Evolve Golbat.
 | 32 | Swift | Normal | Special | 60 | — |
 | 35 | Mean Look | Normal | Status | — | 100 |
 | 44 | Haze | Ice | Status | — | — |
-| 50 | Razor Wind | Flying | Special | 80 | 95 |
+| 50 | Air Slash | Flying | Special | 75 | 95 |
 
 ## TMs and HMs
 
@@ -84,5 +84,5 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
-- **Level-up moves:** rebuilt; added Swift, Razor Wind
+- **Level-up moves:** rebuilt; added Swift, Air Slash
 - **TMs and HMs:** added TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch

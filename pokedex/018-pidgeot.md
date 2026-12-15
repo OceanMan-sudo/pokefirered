@@ -44,7 +44,7 @@ Not found in the wild in FireRed. Evolve Pidgeotto.
 | 28 | Air Cutter | Flying | Special | 55 | 95 |
 | 32 | Featherdance | Flying | Status | — | 100 |
 | 35 | Mirror Move | Flying | Status | — | — |
-| 38 | Razor Wind | Flying | Special | 80 | 95 |
+| 38 | Air Slash | Flying | Special | 75 | 95 |
 | 43 | Roost | Flying | Status | — | — |
 | 47 | Sky Attack | Flying | Special | 140 | 90 |
 | 51 | Agility | Psychic | Status | — | — |
@@ -85,6 +85,6 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Stats:** Atk 80 → 70, SpA 70 → 90, Spe 91 → 101 (total 469 → 489)
-- **Level-up moves:** rebuilt; added Ominous Wind, Mud-Slap, Twister, Air Cutter, Razor Wind, Roost, Sky Attack, Boomburst
+- **Level-up moves:** rebuilt; added Ominous Wind, Mud-Slap, Twister, Air Cutter, Air Slash, Roost, Sky Attack, Boomburst
 - **TMs and HMs:** added TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind

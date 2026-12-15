@@ -35,7 +35,7 @@
 
 | Level | Move | Type | Category | Power | Accuracy |
 |---|---|---|---|---|---|
-| 1 | Razor Wind | Flying | Special | 80 | 95 |
+| 1 | Air Slash | Flying | Special | 75 | 95 |
 | 1 | Tackle | Normal | Physical | 35 | 95 |
 | 1 | Disable | Normal | Status | — | 55 |
 | 1 | Foresight | Normal | Status | — | 100 |
@@ -95,5 +95,5 @@ See the first stage of its family.
 
 - **Type:** Bug / Poison → Bug / Psychic
 - **Abilities:** Shield Dust → Shield Dust or Tinted Lens
-- **Level-up moves:** rebuilt; added Razor Wind, Poison Fang, Signal Beam, Sludge Bomb, Quiver Dance
+- **Level-up moves:** rebuilt; added Air Slash, Poison Fang, Signal Beam, Sludge Bomb, Quiver Dance
 - **TMs and HMs:** added TM04 Calm Mind, TM16 Light Screen, TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap

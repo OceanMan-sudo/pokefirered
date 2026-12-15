@@ -45,6 +45,7 @@
 | 21 | Take Down | Normal | Physical | 90 | 85 |
 | 25 | Wing Attack | Flying | Physical | 60 | 100 |
 | 34 | Extrasensory | Psychic | Special | 80 | 100 |
+| 37 | Air Slash | Flying | Special | 75 | 95 |
 | 40 | Roost | Flying | Status | — | — |
 | 48 | Dream Eater | Dark | Special | 100 | 120 |
 
@@ -98,6 +99,6 @@
 
 ## Changed from FireRed
 
-- **Level-up moves:** rebuilt; added Uproar, Wing Attack, Extrasensory, Roost
+- **Level-up moves:** rebuilt; added Uproar, Wing Attack, Extrasensory, Air Slash, Roost
 - **TMs and HMs:** added TM04 Calm Mind; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind

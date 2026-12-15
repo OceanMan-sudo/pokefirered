@@ -42,6 +42,7 @@
 | 19 | Double Team | Normal | Status | — | — |
 | 28 | Endeavor | Normal | Physical | — | 100 |
 | 38 | Aerial Ace | Flying | Physical | 60 | — |
+| 42 | Air Slash | Flying | Special | 75 | 95 |
 | 46 | Agility | Psychic | Status | — | — |
 | 54 | Brave Bird | Flying | Physical | 120 | 100 |
 
@@ -79,5 +80,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Stats:** SpA 50 → 75 (total 430 → 455)
-- **Level-up moves:** rebuilt; added Brave Bird
+- **Level-up moves:** rebuilt; added Air Slash, Brave Bird
 - **TMs and HMs:** removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

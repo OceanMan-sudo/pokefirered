@@ -44,6 +44,7 @@
 | 33 | Stockpile | Normal | Status | — | — |
 | 33 | Swallow | Normal | Status | — | — |
 | 40 | Air Cutter | Flying | Special | 55 | 95 |
+| 44 | Air Slash | Flying | Special | 75 | 95 |
 | 47 | Spit Up | Normal | Special | 100 | 100 |
 | 55 | Hydro Pump | Water | Special | 120 | 80 |
 
@@ -91,6 +92,6 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Stats:** SpA 85 → 95 (total 430 → 440)
-- **Level-up moves:** rebuilt; added Water Pulse, Air Cutter
+- **Level-up moves:** rebuilt; added Water Pulse, Air Cutter, Air Slash
 - **TMs and HMs:** added HM07 Waterfall; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Seed Bomb, Tailwind

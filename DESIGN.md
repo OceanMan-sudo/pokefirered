@@ -297,7 +297,7 @@ Friendship evolution still applies to Golbat, Chansey, Pichu, Cleffa, Igglybuff,
 
 ## Moves
 
-### 46 new moves
+### 47 new moves
 † added with Claude.
 
 | Move | Type | Category | Power | Acc | PP | Effect code |
@@ -348,10 +348,11 @@ Friendship evolution still applies to Golbat, Chansey, Pichu, Cleffa, Igglybuff,
 | Shell Smash † | Normal | Status | — | — | 15 | Shell Smash (new) |
 | Aurora Veil † | Ice | Status | — | — | 20 | Aurora Veil (new) |
 | Tailwind † | Flying | Status | — | — | 15 | Tailwind (new) |
+| Air Slash † | Flying | Special | 75 | 95 | 15 | Flinch Hit (30%) |
 
 "Effect code" is the name of the battle effect the move uses.
 
-Who can learn them: since the learnset reset, only 44 of the 46 new moves are on a level-up list, all in the rebuilt families (Shadow Sneak, Fairy Wind, Play Rough, Tailwind, Icicle Crash, Aurora Veil, Quiver Dance, Scorch Sand, Energy Ball, Dragon Pulse, Focus Blast, Shadow Claw, Roost, Poison Jab, Earth Power, Flash Cannon, Leaf Storm, Ominous Wind, Nasty Plot, X-Scissor, Drain Punch, Boomburst, Night Slash, Aura Sphere, Moonblast, Drain Kiss, Brave Bird, Bug Buzz, Dark Pulse, Psycho Power, Aqua Jet, Close Combat, Wild Charge, Flare Blitz, Snarl, Bullet Punch, Seed Bomb, Bulldoze, Ice Shard, Iron Head, Draco Meteor, Giga Impact, Power Gem and Shell Smash). Six are TMs (Poison Jab, Fae Voice, Dazzle Gleam, Bulldoze, X-Scissor and Dark Pulse; see [TMs](#tms)), and 29 are on egg move lists (see [Egg moves](#egg-moves)), but apart from those 44 and the TM moves, they cannot be learned in normal play for now. Moves 381 to 400 can also be taught with the debug menu. Trainers with hand-picked moves can still use any of them.
+Who can learn them: since the learnset reset, only 45 of the 47 new moves are on a level-up list, all in the rebuilt families (Shadow Sneak, Fairy Wind, Play Rough, Tailwind, Icicle Crash, Aurora Veil, Quiver Dance, Scorch Sand, Energy Ball, Dragon Pulse, Focus Blast, Shadow Claw, Roost, Poison Jab, Earth Power, Flash Cannon, Leaf Storm, Ominous Wind, Nasty Plot, X-Scissor, Drain Punch, Boomburst, Night Slash, Aura Sphere, Moonblast, Drain Kiss, Brave Bird, Bug Buzz, Dark Pulse, Psycho Power, Aqua Jet, Close Combat, Wild Charge, Flare Blitz, Snarl, Bullet Punch, Seed Bomb, Bulldoze, Ice Shard, Iron Head, Draco Meteor, Giga Impact, Power Gem, Shell Smash and Air Slash). Six are TMs (Poison Jab, Fae Voice, Dazzle Gleam, Bulldoze, X-Scissor and Dark Pulse; see [TMs](#tms)), and 29 are on egg move lists (see [Egg moves](#egg-moves)), but apart from those 45 and the TM moves, they cannot be learned in normal play for now. Moves 381 to 401 can also be taught with the debug menu. Trainers with hand-picked moves can still use any of them.
 
 Names in other games: Drain Kiss is Draining Kiss, Dazzle Gleam is Dazzling Gleam, and Fae Voice is Disarming Voice.
 

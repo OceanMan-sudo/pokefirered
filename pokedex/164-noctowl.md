@@ -35,7 +35,7 @@
 | Level | Move | Type | Category | Power | Accuracy |
 |---|---|---|---|---|---|
 | 1 | Tackle | Normal | Physical | 35 | 95 |
-| 1 | Razor Wind | Flying | Special | 80 | 95 |
+| 1 | Air Slash | Flying | Special | 75 | 95 |
 | 1 | Shadow Sneak | Ghost | Physical | 40 | 100 |
 | 1 | Growl | Normal | Status | — | 100 |
 | 3 | Foresight | Normal | Status | — | 100 |
@@ -98,6 +98,6 @@ See the first stage of its family.
 - **Stats:** SpA 76 → 86 (total 442 → 452)
 - **Type:** Normal / Flying → Ghost / Flying
 - **Abilities:** Insomnia or Keen Eye → Insomnia or Compoundeyes
-- **Level-up moves:** rebuilt; added Razor Wind, Shadow Sneak, Uproar, Night Shade, Air Cutter, Ominous Wind, Extrasensory, Roost, Shadow Ball, Sky Attack
+- **Level-up moves:** rebuilt; added Air Slash, Shadow Sneak, Uproar, Night Shade, Air Cutter, Ominous Wind, Extrasensory, Roost, Shadow Ball, Sky Attack
 - **TMs and HMs:** added TM04 Calm Mind; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind

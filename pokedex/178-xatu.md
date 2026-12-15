@@ -43,7 +43,7 @@ Not found in the wild in FireRed. Evolve Natu.
 | 26 | Detect | Fighting | Status | — | — |
 | 28 | Psybeam | Psychic | Special | 65 | 100 |
 | 32 | Future Sight | Psychic | Special | 120 | 100 |
-| 39 | Razor Wind | Flying | Special | 80 | 95 |
+| 39 | Air Slash | Flying | Special | 75 | 95 |
 | 44 | Roost | Flying | Status | — | — |
 | 48 | Featherdance | Flying | Status | — | 100 |
 | 52 | Psychic | Psychic | Special | 90 | 100 |
@@ -95,5 +95,5 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Abilities:** Synchronize or Early Bird → Synchronize or Trace
-- **Level-up moves:** rebuilt; added Nasty Plot, Confusion, Ominous Wind, Detect, Psybeam, Razor Wind, Roost, Featherdance, Magic Coat, Psycho Power
+- **Level-up moves:** rebuilt; added Nasty Plot, Confusion, Ominous Wind, Detect, Psybeam, Air Slash, Roost, Featherdance, Magic Coat, Psycho Power
 - **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap

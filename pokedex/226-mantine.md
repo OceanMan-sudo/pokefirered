@@ -47,6 +47,7 @@ Does not evolve.
 | 38 | Air Cutter | Flying | Special | 55 | 95 |
 | 41 | Haze | Ice | Status | — | — |
 | 45 | Signal Beam | Bug | Special | 75 | 100 |
+| 47 | Air Slash | Flying | Special | 75 | 95 |
 | 50 | Agility | Psychic | Status | — | — |
 | 52 | Hydro Pump | Water | Special | 120 | 80 |
 
@@ -107,6 +108,6 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Stats:** HP 65 → 85 (total 465 → 485)
-- **Level-up moves:** rebuilt; added Psybeam, Bullet Seed, Bounce, Air Cutter, Haze, Signal Beam, Hydro Pump
+- **Level-up moves:** rebuilt; added Psybeam, Bullet Seed, Bounce, Air Cutter, Haze, Signal Beam, Air Slash, Hydro Pump
 - **TMs and HMs:** added TM09 Bullet Seed, TM39 Rock Tomb, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Seed Bomb

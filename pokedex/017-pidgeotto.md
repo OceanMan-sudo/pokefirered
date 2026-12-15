@@ -50,7 +50,7 @@
 | 28 | Air Cutter | Flying | Special | 55 | 95 |
 | 32 | Featherdance | Flying | Status | — | 100 |
 | 35 | Mirror Move | Flying | Status | — | — |
-| 40 | Razor Wind | Flying | Special | 80 | 95 |
+| 40 | Air Slash | Flying | Special | 75 | 95 |
 | 44 | Agility | Psychic | Status | — | — |
 | 48 | Roost | Flying | Status | — | — |
 
@@ -89,6 +89,6 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Stats:** Atk 60 → 50, SpA 50 → 60 (total 349 → 349)
-- **Level-up moves:** rebuilt; added Mud-Slap, Twister, Air Cutter, Razor Wind, Roost
+- **Level-up moves:** rebuilt; added Mud-Slap, Twister, Air Cutter, Air Slash, Roost
 - **TMs and HMs:** added TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind

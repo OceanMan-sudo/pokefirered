@@ -69,6 +69,7 @@
 | 26 | Air Cutter | Flying | Special | 55 | 95 |
 | 30 | Mean Look | Normal | Status | — | 100 |
 | 38 | Haze | Ice | Status | — | — |
+| 42 | Air Slash | Flying | Special | 75 | 95 |
 
 ## TMs and HMs
 
@@ -119,5 +120,5 @@
 
 ## Changed from FireRed
 
-- **Level-up moves:** rebuilt
+- **Level-up moves:** rebuilt; added Air Slash
 - **TMs and HMs:** added HM02 Fly; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch

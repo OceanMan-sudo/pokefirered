@@ -47,7 +47,7 @@
 | 38 | X Scissor | Bug | Physical | 80 | 100 |
 | 40 | Swords Dance | Normal | Status | — | — |
 | 43 | Double Team | Normal | Status | — | — |
-| 46 | Razor Wind | Flying | Special | 80 | 95 |
+| 46 | Air Slash | Flying | Special | 75 | 95 |
 | 51 | Night Slash |  |  | — | — |
 
 ## TMs and HMs
@@ -103,6 +103,6 @@
 ## Changed from FireRed
 
 - **Abilities:** Swarm → Swarm or Technician
-- **Level-up moves:** rebuilt; added X Scissor, Razor Wind, Night Slash
+- **Level-up moves:** rebuilt; added X Scissor, Air Slash, Night Slash
 - **TMs and HMs:** added TM04 Calm Mind, TM16 Light Screen, TM31 Brick Break, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind

@@ -400,4 +400,5 @@ const u8 gMoveNames[MOVES_COUNT][MOVE_NAME_LENGTH + 1] = {
     [MOVE_SHELL_SMASH] = _("SHELL SMASH"),
     [MOVE_AURORA_VEIL] = _("AURORA VEIL"),
     [MOVE_TAILWIND] = _("TAILWIND"),
+    [MOVE_AIR_SLASH] = _("AIR SLASH"),
 };

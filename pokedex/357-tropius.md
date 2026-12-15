@@ -42,6 +42,7 @@ Not found in the wild in FireRed.
 | 31 | Magical Leaf | Grass | Special | 60 | — |
 | 37 | Body Slam | Normal | Physical | 85 | 100 |
 | 41 | Solarbeam | Grass | Special | 120 | 100 |
+| 44 | Air Slash | Flying | Special | 75 | 95 |
 | 47 | Synthesis | Grass | Status | — | — |
 | 51 | Dragon Pulse | Dragon | Special | 90 | 100 |
 
@@ -104,6 +105,6 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Type:** Grass / Flying → Grass / Dragon
-- **Level-up moves:** rebuilt; added Dragonbreath, Dragon Pulse
+- **Level-up moves:** rebuilt; added Dragonbreath, Air Slash, Dragon Pulse
 - **TMs and HMs:** added TM04 Calm Mind, TM18 Rain Dance, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb, Tailwind

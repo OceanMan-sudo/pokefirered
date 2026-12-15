@@ -50,7 +50,7 @@
 | 26 | Featherdance | Flying | Status | — | 100 |
 | 30 | Agility | Psychic | Status | — | — |
 | 40 | Mirror Move | Flying | Status | — | — |
-| 45 | Razor Wind | Flying | Special | 80 | 95 |
+| 45 | Air Slash | Flying | Special | 75 | 95 |
 
 ## TMs and HMs
 
@@ -95,6 +95,6 @@
 ## Changed from FireRed
 
 - **Stats:** Atk 45 → 35, SpA 35 → 45 (total 251 → 251)
-- **Level-up moves:** rebuilt; added Mud-Slap, Air Cutter, Razor Wind; removed Whirlwind
+- **Level-up moves:** rebuilt; added Mud-Slap, Air Cutter, Air Slash; removed Whirlwind
 - **TMs and HMs:** added TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind

@@ -41,6 +41,7 @@
 | 28 | Water Pulse | Water | Special | 60 | 100 |
 | 31 | Quick Attack | Normal | Physical | 40 | 100 |
 | 37 | Air Cutter | Flying | Special | 55 | 95 |
+| 40 | Air Slash | Flying | Special | 75 | 95 |
 | 43 | Pursuit | Dark | Physical | 40 | 100 |
 | 49 | Agility | Psychic | Status | — | — |
 
@@ -94,6 +95,6 @@
 
 ## Changed from FireRed
 
-- **Level-up moves:** rebuilt; added Water Pulse, Air Cutter
+- **Level-up moves:** rebuilt; added Water Pulse, Air Cutter, Air Slash
 - **TMs and HMs:** added HM03 Surf, HM07 Waterfall; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Tailwind

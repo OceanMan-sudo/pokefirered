@@ -46,6 +46,7 @@ Does not evolve.
 | 33 | Slash | Normal | Physical | 70 | 100 |
 | 35 | Leaf Blade | Grass | Physical | 90 | 100 |
 | 37 | Swords Dance | Normal | Status | — | — |
+| 39 | Air Slash | Flying | Special | 75 | 95 |
 | 41 | Sky Uppercut | Fighting | Physical | 85 | 95 |
 | 45 | Brave Bird | Flying | Physical | 120 | 100 |
 | 49 | Roost | Flying | Status | — | — |
@@ -110,5 +111,5 @@ Does not evolve.
 - **Stats:** HP 52 → 60, Atk 65 → 95, Def 55 → 65, Spe 60 → 85 (total 352 → 425)
 - **Type:** Normal / Flying → Fighting / Flying
 - **Abilities:** Keen Eye or Inner Focus → Guts or Super Luck
-- **Level-up moves:** rebuilt; added Karate Chop, Wing Attack, Mach Punch, Aerial Ace, Leaf Blade, Sky Uppercut, Brave Bird, Roost, Featherdance, Cross Chop; removed Agility, False Swipe, Fury Attack
+- **Level-up moves:** rebuilt; added Karate Chop, Wing Attack, Mach Punch, Aerial Ace, Leaf Blade, Air Slash, Sky Uppercut, Brave Bird, Roost, Featherdance, Cross Chop; removed Agility, False Swipe, Fury Attack
 - **TMs and HMs:** added TM08 Bulk Up, TM21 Poison Jab, TM31 Brick Break, TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract

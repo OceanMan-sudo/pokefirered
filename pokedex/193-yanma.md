@@ -49,7 +49,7 @@ Does not evolve.
 | 27 | Pursuit | Dark | Physical | 40 | 100 |
 | 30 | Hypnosis | Psychic | Status | — | 60 |
 | 34 | Signal Beam | Bug | Special | 75 | 100 |
-| 37 | Razor Wind | Flying | Special | 80 | 95 |
+| 37 | Air Slash | Flying | Special | 75 | 95 |
 | 41 | Uproar | Normal | Special | 50 | 100 |
 | 44 | Ominous Wind | Ghost | Special | 60 | 100 |
 | 47 | Screech | Normal | Status | — | 85 |
@@ -104,6 +104,6 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Stats:** Def 45 → 65, SpA 75 → 100 (total 390 → 435)
-- **Level-up moves:** rebuilt; added Silver Wind, Pursuit, Signal Beam, Razor Wind, Ominous Wind, Boomburst, Bug Buzz
+- **Level-up moves:** rebuilt; added Silver Wind, Pursuit, Signal Beam, Air Slash, Ominous Wind, Boomburst, Bug Buzz
 - **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind

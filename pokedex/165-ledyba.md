@@ -45,6 +45,7 @@
 | 25 | Baton Pass | Normal | Status | — | — |
 | 28 | Silver Wind | Bug | Special | 60 | 100 |
 | 32 | Mega Punch | Normal | Physical | 80 | 85 |
+| 34 | Air Slash | Flying | Special | 75 | 95 |
 | 36 | Agility | Psychic | Status | — | — |
 | 41 | Double-Edge | Normal | Physical | 120 | 100 |
 
@@ -105,6 +106,6 @@
 ## Changed from FireRed
 
 - **Abilities:** Swarm or Early Bird → Swarm
-- **Level-up moves:** rebuilt; added Mach Punch, Silver Wind, Mega Punch
+- **Level-up moves:** rebuilt; added Mach Punch, Silver Wind, Mega Punch, Air Slash
 - **TMs and HMs:** removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Ice Punch, Thunderpunch

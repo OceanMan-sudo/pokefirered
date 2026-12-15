@@ -423,6 +423,12 @@ const u8 gMoveDescription_Tailwind[] = _(
     "SPEED for four\n"
     "turns.");
 
+const u8 gMoveDescription_AirSlash[] = _(
+    "Attacks with a blade\n"
+    "of air that slices\n"
+    "the sky. It may make\n"
+    "the foe flinch.");
+
 const u8 *const gMoveDescriptionPointers[MOVES_COUNT - 1] = {
     [MOVE_POUND         - 1] = gMoveDescription_Pound,
     [MOVE_KARATE_CHOP   - 1] = gMoveDescription_KarateChop,
@@ -824,5 +830,6 @@ const u8 *const gMoveDescriptionPointers[MOVES_COUNT - 1] = {
     [MOVE_SHELL_SMASH -1] = gMoveDescription_ShellSmash,
     [MOVE_AURORA_VEIL -1] = gMoveDescription_AuroraVeil,
     [MOVE_TAILWIND -1] = gMoveDescription_Tailwind,
+    [MOVE_AIR_SLASH -1] = gMoveDescription_AirSlash,
 
 };

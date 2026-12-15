@@ -40,6 +40,7 @@ Does not evolve.
 | 31 | Sunny Day | Fire | Status | — | — |
 | 37 | Endure | Normal | Status | — | — |
 | 43 | Roost | Flying | Status | — | — |
+| 46 | Air Slash | Flying | Special | 75 | 95 |
 | 49 | Flamethrower | Fire | Special | 95 | 100 |
 | 55 | Solarbeam | Grass | Special | 120 | 100 |
 | 61 | Safeguard | Normal | Status | — | — |
@@ -88,6 +89,6 @@ None.
 ## Changed from FireRed
 
 - **Abilities:** Pressure → Flame Body
-- **Level-up moves:** rebuilt; added Will-O-Wisp, Ancientpower, Sunny Day, Roost, Solarbeam
+- **Level-up moves:** rebuilt; added Will-O-Wisp, Ancientpower, Sunny Day, Roost, Air Slash, Solarbeam
 - **TMs and HMs:** added TM22 Solarbeam, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Tailwind

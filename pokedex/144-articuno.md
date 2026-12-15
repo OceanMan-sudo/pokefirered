@@ -41,7 +41,7 @@ Does not evolve.
 | 37 | Mind Reader | Normal | Status | — | 100 |
 | 43 | Roost | Flying | Status | — | — |
 | 49 | Ice Beam | Ice | Special | 95 | 100 |
-| 55 | Razor Wind | Flying | Special | 80 | 95 |
+| 55 | Air Slash | Flying | Special | 75 | 95 |
 | 61 | Reflect | Psychic | Status | — | — |
 | 65 | Blizzard | Ice | Special | 120 | 75 |
 | 70 | Sheer Cold | Ice | Special | — | 30 |
@@ -89,6 +89,6 @@ None.
 ## Changed from FireRed
 
 - **Abilities:** Pressure → Snow Cloak
-- **Level-up moves:** rebuilt; added Ice Shard, Ancientpower, Hail, Roost, Razor Wind
+- **Level-up moves:** rebuilt; added Ice Shard, Ancientpower, Hail, Roost, Air Slash
 - **TMs and HMs:** added TM16 Light Screen; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Icy Wind, Tailwind

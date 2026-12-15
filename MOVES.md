@@ -404,3 +404,4 @@ Made by `python3 dev_scripts/move_list.py` from `src/data/battle_moves.h`, the m
 | SHELL SMASH | — | — | Lowers defenses to sharply raise ATTACK, SP. ATK, and SPEED. |
 | AURORA VEIL | — | — | Weakens all attacks for five turns. Can only be used in a hailstorm. |
 | TAILWIND | — | — | Stirs up a wind that doubles the party's SPEED for four turns. |
+| AIR SLASH | 75 | 95 | Attacks with a blade of air that slices the sky. It may make the foe flinch. (30% chance) |

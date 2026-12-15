@@ -69,7 +69,7 @@
 | 27 | Air Cutter | Flying | Special | 55 | 95 |
 | 33 | Mean Look | Normal | Status | — | 100 |
 | 38 | Haze | Ice | Status | — | — |
-| 48 | Razor Wind | Flying | Special | 80 | 95 |
+| 48 | Air Slash | Flying | Special | 75 | 95 |
 
 "Evolve" means it learns the move when it evolves into Golbat.
 
@@ -109,5 +109,5 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
-- **Level-up moves:** rebuilt; added Razor Wind
+- **Level-up moves:** rebuilt; added Air Slash
 - **TMs and HMs:** added HM02 Fly; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch

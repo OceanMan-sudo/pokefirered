@@ -48,6 +48,7 @@ Not found in the wild in FireRed. Evolve Metapod.
 | 26 | Safeguard | Normal | Status | — | — |
 | 28 | Giga Drain | Grass | Special | 75 | 100 |
 | 32 | Psychic | Psychic | Special | 90 | 100 |
+| 34 | Air Slash | Flying | Special | 75 | 95 |
 | 36 | Quiver Dance | Bug | Status | — | — |
 | 40 | Bug Buzz | Bug | Special | 90 | 100 |
 
@@ -92,5 +93,5 @@ See the first stage of its family.
 
 - **Stats:** SpA 80 → 90 (total 385 → 395)
 - **Abilities:** Compoundeyes → Compoundeyes or Tinted Lens
-- **Level-up moves:** rebuilt; added Tackle, String Shot, Harden, Mega Drain, Air Cutter, Giga Drain, Psychic, Quiver Dance, Bug Buzz; removed Whirlwind
+- **Level-up moves:** rebuilt; added Tackle, String Shot, Harden, Mega Drain, Air Cutter, Giga Drain, Psychic, Air Slash, Quiver Dance, Bug Buzz; removed Whirlwind
 - **TMs and HMs:** added TM33 Reflect; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
