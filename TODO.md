@@ -387,6 +387,13 @@ There are 455 placed trainers in these tables (22 changed), not counting rival a
 
 ## Later and stretch goals
 
+Bulk jobs offered 14 December; the owner said they can wait:
+- Check every NPC line, sign and hint against the changed game (includes BUG-07 and BUG-18); list first
+- Suggest a place and level for each missing Pokémon
+- After-Champion VS SEEKER teams (26 trainers, 29 teams; BEN, TIMMY, CHAD, KELSEY, RICKY, JEFF and ISABELLE still have FireRed's)
+- List the egg moves with no parent (decided 29 November)
+- BUG-14, BUG-15 and BUG-16
+
 | Goal | Notes |
 |---|---|
 | EXP. SHARE and SHELL BELL homes (4 December) | The Cerulean BATTLE HOUSE now gives the EXP. SHARE; Route 15's aide still gives one too ("we'll change the EXP. SHARE location later"). The SHELL BELL has no home now |
