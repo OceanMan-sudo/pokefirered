@@ -100,6 +100,8 @@ static const u8 sText_NoWildMons[] = _("There are no wild POKéMON here.");
 static const u8 sText_UpTo[] = _("UP TO ");
 static const u8 sText_SelectAllFloors[] = _("SELECT: ALL FLOORS");
 static const u8 sText_SelectThisFloor[] = _("SELECT: THIS FLOOR");
+static const u8 sText_SelectAllAreas[] = _("SELECT: ALL AREAS"); // outdoors (the Safari Zone)
+static const u8 sText_SelectThisArea[] = _("SELECT: THIS AREA");
 static const u8 sText_AllFloorsTitle[] = _(" (ALL)");
 
 static const u8 sText_Floor_1F[] = _("1F");
@@ -716,8 +718,12 @@ static void DexNav_PrintFooter(void)
     }
     if (sDexNav->hasOtherFloors)
     {
-        const u8 *selectText = sDexNav->allFloors ? sText_SelectThisFloor : sText_SelectAllFloors;
+        const u8 *selectText;
 
+        if (gMapHeader.mapType == MAP_TYPE_UNDERGROUND || gMapHeader.mapType == MAP_TYPE_INDOOR)
+            selectText = sDexNav->allFloors ? sText_SelectThisFloor : sText_SelectAllFloors;
+        else
+            selectText = sDexNav->allFloors ? sText_SelectThisArea : sText_SelectAllAreas;
         width = GetStringWidth(FONT_NORMAL, selectText, 0);
         AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 236 - width, 1, sColors_Footer, TEXT_SKIP_DRAW, selectText);
     }

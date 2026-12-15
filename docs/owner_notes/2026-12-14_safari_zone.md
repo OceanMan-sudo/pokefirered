@@ -1,6 +1,6 @@
 # Safari Zone encounters (14 December 2026)
 
-Owner's plan, put in by Claude the same night. **Not yet tested in game.** Items are settled too (below).
+Owner's plan, put in by Claude the same night. **Tested by the owner 14 December.** Items are settled too (below).
 
 ## Grass (FireRed): species, level, chance
 - **Center (100%):** Rhyhorn 28–30 20%, Exeggcute 27–29 20%, Aipom 26–29 20%, Venonat 26–29 15%, Venomoth 31 10%, Yanma 31 5%, Scyther 35 5%, Pinsir 35 5%
@@ -32,7 +32,7 @@ All item balls stay as they were. The north PROTEIN was briefly a FOCUS SASH; th
 - **North:** PROTEIN (33, 5), TM47 STEEL WING (28, 9), QUICK CLAW (29, 17)
 - **West:** GOLD TEETH (28, 14), TM32 DOUBLE TEAM (17, 13), MAX POTION (16, 27), MAX REVIVE (27, 24); hidden REVIVE (13, 11)
 
-## Rest houses (owner's dialogue, put in 14 December, not yet tested)
+## Rest houses (owner's dialogue, tested 14 December)
 Text in `data/maps/SafariZone_*_RestHouse/text.inc`.
 - **Focus Sash:** the BALDING MAN in the east house (7, 3) gives one FOCUS SASH (`FLAG_GOT_SAFARI_FOCUS_SASH`); afterwards "You hanging in there?". The full-Bag line ("Oh, your BAG is full. Hang on until you've made room!") is Claude's.
 - **New lines:** Center SCIENTIST, the whole east house, North GENTLEMAN, SCIENTIST and FISHERMAN, and the whole west house.
