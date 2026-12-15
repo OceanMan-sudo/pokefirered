@@ -17,6 +17,7 @@ void SortAndCompactBagPocket(struct BagPocket * pocket);
 
 // Item descriptions and data
 #include "data/items.h"
+#include "data/item_type_order.h"
 
 u16 GetBagItemQuantity(u16 * ptr)
 {
@@ -512,6 +513,63 @@ void BagPocketCompaction(struct ItemSlot * slots, u8 capacity)
                 SwapItemSlots(&slots[i], &slots[j]);
             }
         }
+    }
+}
+
+static u16 GetItemTypeOrder(u16 itemId)
+{
+    u16 i;
+
+    for (i = 0; i < ARRAY_COUNT(sItemTypeOrder); i++)
+    {
+        if (sItemTypeOrder[i] == itemId)
+            break;
+    }
+    return i;
+}
+
+// The Bag's SORT menu: A to Z, by kind of item (src/data/item_type_order.h), or most first.
+// Items that tie stay in the order they were in.
+void SortBagPocketBy(struct BagPocket * pocket, u8 sortBy)
+{
+    u16 keys[BAG_ITEMS_COUNT]; // the biggest pocket in the Bag screen
+    struct ItemSlot *slots = pocket->itemSlots;
+    struct ItemSlot slot;
+    u16 count, i, j, key;
+
+    BagPocketCompaction(slots, pocket->capacity);
+    for (count = 0; count < pocket->capacity && count < ARRAY_COUNT(keys); count++)
+    {
+        if (slots[count].itemId == ITEM_NONE)
+            break;
+        if (sortBy == BAG_SORT_TYPE)
+            keys[count] = GetItemTypeOrder(slots[count].itemId);
+        else if (sortBy == BAG_SORT_AMOUNT)
+            keys[count] = 0xFFFF - GetBagItemQuantity(&slots[count].quantity);
+        else
+            keys[count] = 0;
+    }
+
+    for (i = 1; i < count; i++)
+    {
+        slot = slots[i];
+        key = keys[i];
+        for (j = i; j > 0; j--)
+        {
+            if (sortBy == BAG_SORT_NAME)
+            {
+                if (StringCompare(ItemId_GetName(slots[j - 1].itemId), ItemId_GetName(slot.itemId)) <= 0)
+                    break;
+            }
+            else if (keys[j - 1] <= key)
+            {
+                break;
+            }
+            slots[j] = slots[j - 1];
+            keys[j] = keys[j - 1];
+        }
+        slots[j] = slot;
+        keys[j] = key;
     }
 }
 

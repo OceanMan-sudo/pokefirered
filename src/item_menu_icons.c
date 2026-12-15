@@ -69,7 +69,7 @@ static const union AnimCmd sAnim_Bag_OpenKeyItemsPocket[] = {
 
 static const union AnimCmd *const sAnims_Bag[] = {
     [POCKET_ITEMS - 1]      = sAnim_Bag_OpenItemsPocket,
-    [POCKET_MEDICINE - 1]   = sAnim_Bag_OpenItemsPocket, // no picture of its own yet
+    [POCKET_MEDICINE - 1]   = sAnim_Bag_OpenKeyItemsPocket, // shares the Key Items flap (owner, 14 December 2026)
     [POCKET_KEY_ITEMS - 1]  = sAnim_Bag_OpenKeyItemsPocket,
     [POCKET_POKE_BALLS - 1] = sAnim_Bag_OpenPokeBallsPocket,
 };

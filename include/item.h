@@ -81,6 +81,15 @@ u16 BagGetQuantityByPocketPosition(u8 pocketId, u16 itemId);
 u16 BagGetQuantityByItemId(u16 item);
 u8 ItemId_GetImportance(u16 itemId);
 void BagPocketCompaction(struct ItemSlot * slots, u8 capacity);
+void SortBagPocketBy(struct BagPocket * pocket, u8 sortBy);
+
+// For SortBagPocketBy
+enum
+{
+    BAG_SORT_NAME,
+    BAG_SORT_TYPE,
+    BAG_SORT_AMOUNT,
+};
 u16 GetPcItemQuantity(u16 *);
 void SetBagPocketsPointers(void);
 

@@ -158,6 +158,10 @@ extern const u8 gString_HelpSystem_ClearTo8[];
 
 extern const u8 gText_Var1IsSelected[];
 extern const u8 gOtherText_RegisterSelect[];
+extern const u8 gText_SortByWhat[];
+extern const u8 gOtherText_SortName[];
+extern const u8 gOtherText_SortType[];
+extern const u8 gOtherText_SortAmount[];
 extern const u8 gOtherText_RegisterL[];
 extern const u8 gText_RegisteredL[];
 extern const u8 gText_RegisterToWhichButton[];

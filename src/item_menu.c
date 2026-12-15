@@ -127,6 +127,10 @@ static void Task_ItemMenuAction_ChooseRegisterButton(u8 taskId);
 static void Task_ItemMenuAction_RegisterSelect(u8 taskId);
 static void Task_ItemMenuAction_RegisterL(u8 taskId);
 static void Task_ItemMenuAction_RefreshAfterRegister(u8 taskId);
+static void OpenSortMenu(u8 taskId);
+static void Task_ItemMenuAction_SortName(u8 taskId);
+static void Task_ItemMenuAction_SortType(u8 taskId);
+static void Task_ItemMenuAction_SortAmount(u8 taskId);
 static void Task_ItemMenuAction_Give(u8 taskId);
 static void Task_PrintThereIsNoPokemon(u8 taskId);
 static void Task_ItemMenuAction_Cancel(u8 taskId);
@@ -212,7 +216,25 @@ static const struct MenuAction sItemMenuContextActions[] = {
     [ITEMMENUACTION_DESELECT] = {gOtherText_Deselect, {.void_u8 = Task_ItemMenuAction_ToggleSelect}},
     [ITEMMENUACTION_DUMMY] = {gString_Dummy, {.void_u8 = NULL}},
     [ITEMMENUACTION_REGISTER_SELECT] = {gOtherText_RegisterSelect, {.void_u8 = Task_ItemMenuAction_RegisterSelect}},
-    [ITEMMENUACTION_REGISTER_L] = {gOtherText_RegisterL, {.void_u8 = Task_ItemMenuAction_RegisterL}}
+    [ITEMMENUACTION_REGISTER_L] = {gOtherText_RegisterL, {.void_u8 = Task_ItemMenuAction_RegisterL}},
+    [ITEMMENUACTION_SORT_NAME] = {gOtherText_SortName, {.void_u8 = Task_ItemMenuAction_SortName}},
+    [ITEMMENUACTION_SORT_TYPE] = {gOtherText_SortType, {.void_u8 = Task_ItemMenuAction_SortType}},
+    [ITEMMENUACTION_SORT_AMOUNT] = {gOtherText_SortAmount, {.void_u8 = Task_ItemMenuAction_SortAmount}}
+};
+
+// START in the Bag
+static const u8 sContextMenuItems_Sort[] = {
+    ITEMMENUACTION_SORT_NAME,
+    ITEMMENUACTION_SORT_TYPE,
+    ITEMMENUACTION_SORT_AMOUNT,
+    ITEMMENUACTION_CANCEL
+};
+
+// There is only ever one of each key item
+static const u8 sContextMenuItems_SortKeyItems[] = {
+    ITEMMENUACTION_SORT_NAME,
+    ITEMMENUACTION_SORT_TYPE,
+    ITEMMENUACTION_CANCEL
 };
 
 // After REGISTER: which button should the item go on?
@@ -1109,6 +1131,13 @@ static void Task_BagMenu_HandleInput(u8 taskId)
                 return;
             }
         }
+        if (JOY_NEW(START_BUTTON) && gBagMenuState.location == ITEMMENULOCATION_FIELD
+         && sBagMenuDisplay->nItems[gBagMenuState.pocket] > 1)
+        {
+            PlaySE(SE_SELECT);
+            OpenSortMenu(taskId);
+            return;
+        }
         break;
     }
     input = ListMenu_ProcessInput(data[0]);
@@ -1711,6 +1740,73 @@ static void Task_ItemMenuAction_RefreshAfterRegister(u8 taskId)
     data[0] = ListMenuInit(&gMultiuseListMenuTemplate, gBagMenuState.cursorPos[gBagMenuState.pocket], gBagMenuState.itemsAbove[gBagMenuState.pocket]);
     CopyWindowToVram(0, COPYWIN_MAP);
     Task_ItemMenuAction_Cancel(taskId);
+}
+
+// START in the Bag: how should this pocket be sorted?
+static void OpenSortMenu(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    u8 windowId;
+
+    BagDestroyPocketScrollArrowPair();
+    bag_menu_print_cursor_(data[0], 2);
+    Bag_FillMessageBoxWithPalette(1);
+    if (gBagMenuState.pocket == POCKET_KEY_ITEMS - 1)
+    {
+        sContextMenuItemsPtr = sContextMenuItems_SortKeyItems;
+        sContextMenuNumItems = ARRAY_COUNT(sContextMenuItems_SortKeyItems);
+    }
+    else
+    {
+        sContextMenuItemsPtr = sContextMenuItems_Sort;
+        sContextMenuNumItems = ARRAY_COUNT(sContextMenuItems_Sort);
+    }
+    windowId = ShowBagWindow(10, sContextMenuNumItems - 1);
+    AddItemMenuActionTextPrinters(
+        windowId,
+        FONT_NORMAL,
+        GetMenuCursorDimensionByFont(FONT_NORMAL, 0),
+        2,
+        GetFontAttribute(FONT_NORMAL, FONTATTR_LETTER_SPACING),
+        GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT) + 2,
+        sContextMenuNumItems,
+        sItemMenuContextActions,
+        sContextMenuItemsPtr
+    );
+    Menu_InitCursor(windowId, FONT_NORMAL, 0, 2, GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT) + 2, sContextMenuNumItems, 0);
+    BagPrintTextOnWindow(ShowBagWindow(6, 0), FONT_NORMAL, gText_SortByWhat, 0, 2, 1, 0, 0, 1);
+    ScheduleBgCopyTilemapToVram(0);
+    gTasks[taskId].func = Task_FieldItemContextMenuHandleInput;
+}
+
+// Sorts the open pocket and goes back to the top of its list
+static void SortOpenPocket(u8 taskId, u8 sortBy)
+{
+    s16 *data = gTasks[taskId].data;
+
+    DestroyListMenuTask(data[0], NULL, NULL);
+    SortBagPocketBy(&gBagPockets[gBagMenuState.pocket], sortBy);
+    gBagMenuState.cursorPos[gBagMenuState.pocket] = 0;
+    gBagMenuState.itemsAbove[gBagMenuState.pocket] = 0;
+    Bag_BuildListMenuTemplate(gBagMenuState.pocket);
+    data[0] = ListMenuInit(&gMultiuseListMenuTemplate, 0, 0);
+    CopyWindowToVram(0, COPYWIN_MAP);
+    Task_ItemMenuAction_Cancel(taskId);
+}
+
+static void Task_ItemMenuAction_SortName(u8 taskId)
+{
+    SortOpenPocket(taskId, BAG_SORT_NAME);
+}
+
+static void Task_ItemMenuAction_SortType(u8 taskId)
+{
+    SortOpenPocket(taskId, BAG_SORT_TYPE);
+}
+
+static void Task_ItemMenuAction_SortAmount(u8 taskId)
+{
+    SortOpenPocket(taskId, BAG_SORT_AMOUNT);
 }
 
 static void Task_ItemMenuAction_Give(u8 taskId)
