@@ -26,7 +26,7 @@ The normal tables have too few surfing and fishing slots, so the Safari Zone has
 - The real pick code was run 400,000 times per list: every chance matches the plan.
 
 ## Next: items (owner, 14 December)
-QUICK CLAW in the north area is the one to swap (other ways to get one exist). Item balls now:
+The to-do list suggests swapping the QUICK CLAW in the north area, but **this ball is the only QUICK CLAW that can be picked up** ([ITEMS.md](../../ITEMS.md)), so swapping it needs a new home for it. Held items with no source yet: FOCUS SASH, SCOPE LENS, CHOICE SPECS. Item balls now:
 - **Center:** NUGGET (24, 15); hidden LEAF STONE (27, 15)
 - **East:** MAX POTION (13, 12), FULL RESTORE (37, 15), TM36 SLUDGE BOMB (31, 18), LEAF STONE (36, 17)
 - **North:** PROTEIN (33, 5), TM47 STEEL WING (28, 9), QUICK CLAW (29, 17)
