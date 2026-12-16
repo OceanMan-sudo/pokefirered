@@ -1,6 +1,6 @@
 # Saffron Gym (owner's teams, 15 December 2026)
 
-**In the game, not yet tested.** The owner said it "might be overtuned but let's try this". Lines are unchanged so far.
+**Tested and working (owner, 15 December).** Before testing he thought it "might be overtuned"; he asked for no changes afterwards. Lines are unchanged so far.
 
 ## Gym trainers
 
@@ -32,4 +32,6 @@ The level cap with 5 badges went from 44 to 46 to match.
 
 ## Still open
 
+- The gym's dialogue: the owner planned to write it, not sent yet.
+- DREAM EATER: AMANDA's GASTLY and HAUNTER and STACY's HAUNTER have it by level-up but no HYPNOSIS, so it almost never works. Claude offered to swap another move for HYPNOSIS; not answered.
 - BLAINE's best is also 46, so the cap does not rise after SABRINA until his team goes up (owner to decide).

@@ -1,6 +1,6 @@
 # Fighting Dojo (owner's plan, 15 December 2026)
 
-**In the game, not yet tested.** Every trainer's POKéMON holds a BLACK BELT. HIDEKI, HITOSHI, MIKE and AARON have new lines (below); KOICHI's are unchanged.
+**Tested and working (owner, 15 December).** Every trainer's POKéMON holds a BLACK BELT. HIDEKI, HITOSHI, MIKE and AARON have new lines (below); KOICHI's are unchanged.
 
 | Spot | Trainer | Team |
 |---|---|---|
