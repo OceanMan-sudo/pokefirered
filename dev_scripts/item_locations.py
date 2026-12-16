@@ -81,6 +81,9 @@ for d in sorted(glob.glob(os.path.join(ROOT, 'data/maps/*'))):
     # Items handed over through a variable: Game Corner prizes, the Celadon roof drink gifts
     for m in re.finditer(r'setvar\s*\(?\s*VAR_\w+\s*,\s*(ITEM_\w+)', text):
         add(m.group(1), map_title(folder), 'Game Corner prize' if 'GameCorner_PrizeRoom' in folder else 'given or found (script)')
+    # Gift POKeMON that come holding an item
+    for m in re.finditer(r'givemon\s*\(?\s*\w+\s*,\s*\d+\s*,\s*(ITEM_(?!NONE)\w+)', text):
+        add(m.group(1), map_title(folder), 'held by a gift POKéMON')
     # Shop lists: a run of ".2byte ITEM_x" lines ending with ITEM_NONE
     for block in re.findall(r'((?:\s*\.2byte ITEM_\w+\s*\n)+)', text):
         for it in re.findall(r'ITEM_\w+', block):
