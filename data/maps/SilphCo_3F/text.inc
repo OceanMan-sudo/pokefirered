@@ -1,6 +1,8 @@
 SilphCo_3F_Text_WhatAmIToDo::
-    .string "I work for SILPH CO.\n"
-    .string "What am I to do?$"
+    .string "This building's floor plan\n"
+    .string "practically invites a hostage\l"
+    .string "takeover.\p"
+    .string "What were we thinking?$"
 
 SilphCo_3F_Text_YouAndYourMonsSavedUs::
     .string "{PLAYER}!\n"

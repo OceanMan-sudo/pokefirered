@@ -66,8 +66,8 @@ SilphCo_5F_Text_Over350TechniquesConfirmed::
 
 SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
     .string "It's a POKéMON REPORT!\p"
-    .string "Some POKéMON have been confirmed\n"
-    .string "to evolve when they are traded.$"
+    .string "POKéMON no longer need to be\n"
+    .string "traded to evolve.$"
 
 SilphCo_5F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"

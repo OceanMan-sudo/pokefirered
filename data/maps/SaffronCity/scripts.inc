@@ -19,97 +19,97 @@ SaffronCity_OnTransition::
 # 10 "data/maps/SaffronCity/scripts.pory"
 	call_if_unset FLAG_RESCUED_MR_FUJI, SaffronCity_EventScript_MoveDoorGuardGrunt
 # 11 "data/maps/SaffronCity/scripts.pory"
-	end
+	call_if_ge VAR_MAP_SCENE_SILPH_CO_11F, 1, SaffronCity_EventScript_SetSilphCoPeacefulMusic
 # 12 "data/maps/SaffronCity/scripts.pory"
-
+	end
 # 13 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_MoveDoorGuardGrunt::
+
 # 14 "data/maps/SaffronCity/scripts.pory"
-	setobjectxyperm LOCALID_DOOR_GUARD_GRUNT, 33, 31
+@ SILPH CO. plays the city's music from the first time the player steps outside after beating GIOVANNI (src/overworld.c)
 # 15 "data/maps/SaffronCity/scripts.pory"
-	return
+SaffronCity_EventScript_SetSilphCoPeacefulMusic::
 # 16 "data/maps/SaffronCity/scripts.pory"
-
+	setflag FLAG_SILPH_CO_PEACEFUL_MUSIC
 # 17 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_RocketGrunt1::
+	return
 # 18 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_WhatDoYouWantGetLost, MSGBOX_NPC
+
 # 19 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_MoveDoorGuardGrunt::
 # 20 "data/maps/SaffronCity/scripts.pory"
-
+	setobjectxyperm LOCALID_DOOR_GUARD_GRUNT, 33, 31
 # 21 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_RocketGrunt2::
+	return
 # 22 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_BossTakeTownForTeamRocket, MSGBOX_NPC
+
 # 23 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_RocketGrunt1::
 # 24 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_WhatDoYouWantGetLost, MSGBOX_NPC
 # 25 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_RocketGrunt3::
+	end
 # 26 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_DontGetDefiantOrIllHurtYou, MSGBOX_NPC
+
 # 27 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_RocketGrunt2::
 # 28 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_BossTakeTownForTeamRocket, MSGBOX_NPC
 # 29 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_RocketGrunt4::
+	end
 # 30 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_SaffronBelongsToTeamRocket, MSGBOX_NPC
+
 # 31 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_RocketGrunt3::
 # 32 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_DontGetDefiantOrIllHurtYou, MSGBOX_NPC
 # 33 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_RocketGrunt5::
+	end
 # 34 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_CriminalLifeMakesMeFeelAlive, MSGBOX_NPC
+
 # 35 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_RocketGrunt4::
 # 36 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_SaffronBelongsToTeamRocket, MSGBOX_NPC
 # 37 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_RocketGrunt6::
+	end
 # 38 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_WatchWhereYoureWalking, MSGBOX_NPC
+
 # 39 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_RocketGrunt5::
 # 40 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_CriminalLifeMakesMeFeelAlive, MSGBOX_NPC
 # 41 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_RocketGrunt7::
+	end
 # 42 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_WeCanExploitMonsAroundWorld, MSGBOX_NPC
+
 # 43 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_RocketGrunt6::
 # 44 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_WatchWhereYoureWalking, MSGBOX_NPC
 # 45 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_DoorGuardGrunt::
-# 46 "data/maps/SaffronCity/scripts.pory"
-	lock
-# 47 "data/maps/SaffronCity/scripts.pory"
-	goto_if_set FLAG_RESCUED_MR_FUJI, SaffronCity_EventScript_DoorGuardAsleep
-# 48 "data/maps/SaffronCity/scripts.pory"
-	applymovement LOCALID_DOOR_GUARD_GRUNT, Common_Movement_FacePlayer
-# 49 "data/maps/SaffronCity/scripts.pory"
-	waitmovement 0
-# 50 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_ImASecurityGuard
-# 51 "data/maps/SaffronCity/scripts.pory"
-	release
-# 52 "data/maps/SaffronCity/scripts.pory"
 	end
-# 53 "data/maps/SaffronCity/scripts.pory"
+# 46 "data/maps/SaffronCity/scripts.pory"
 
+# 47 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_RocketGrunt7::
+# 48 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_Text_WeCanExploitMonsAroundWorld, MSGBOX_NPC
+# 49 "data/maps/SaffronCity/scripts.pory"
+	end
+# 50 "data/maps/SaffronCity/scripts.pory"
+
+# 51 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_DoorGuardGrunt::
+# 52 "data/maps/SaffronCity/scripts.pory"
+	lock
+# 53 "data/maps/SaffronCity/scripts.pory"
+	goto_if_set FLAG_RESCUED_MR_FUJI, SaffronCity_EventScript_DoorGuardAsleep
 # 54 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_DoorGuardAsleep::
+	applymovement LOCALID_DOOR_GUARD_GRUNT, Common_Movement_FacePlayer
 # 55 "data/maps/SaffronCity/scripts.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
+	waitmovement 0
 # 56 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_HesTakingASnooze
+	msgbox SaffronCity_Text_ImASecurityGuard
 # 57 "data/maps/SaffronCity/scripts.pory"
 	release
 # 58 "data/maps/SaffronCity/scripts.pory"
@@ -117,170 +117,182 @@ SaffronCity_EventScript_DoorGuardAsleep::
 # 59 "data/maps/SaffronCity/scripts.pory"
 
 # 60 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_WorkerM::
+SaffronCity_EventScript_DoorGuardAsleep::
 # 61 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_YouBeatTeamRocket, MSGBOX_NPC
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 62 "data/maps/SaffronCity/scripts.pory"
-	end
+	msgbox SaffronCity_Text_HesTakingASnooze
 # 63 "data/maps/SaffronCity/scripts.pory"
-
-# 64 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_Youngster::
-# 65 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_SafeToGoOutAgain, MSGBOX_NPC
-# 66 "data/maps/SaffronCity/scripts.pory"
-	end
-# 67 "data/maps/SaffronCity/scripts.pory"
-
-# 68 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_Lass::
-# 69 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_PeopleComingBackToSaffron, MSGBOX_NPC
-# 70 "data/maps/SaffronCity/scripts.pory"
-	end
-# 71 "data/maps/SaffronCity/scripts.pory"
-
-# 72 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_Boy::
-# 73 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_FlewHereOnPidgeot, MSGBOX_NPC
-# 74 "data/maps/SaffronCity/scripts.pory"
-	end
-# 75 "data/maps/SaffronCity/scripts.pory"
-
-# 76 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_Pidgeot::
-# 77 "data/maps/SaffronCity/scripts.pory"
-	lock
-# 78 "data/maps/SaffronCity/scripts.pory"
-	faceplayer
-# 79 "data/maps/SaffronCity/scripts.pory"
-	waitse
-# 80 "data/maps/SaffronCity/scripts.pory"
-	playmoncry SPECIES_PIDGEOT, CRY_MODE_NORMAL
-# 81 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_Pidgeot
-# 82 "data/maps/SaffronCity/scripts.pory"
-	waitmoncry
-# 83 "data/maps/SaffronCity/scripts.pory"
 	release
+# 64 "data/maps/SaffronCity/scripts.pory"
+	end
+# 65 "data/maps/SaffronCity/scripts.pory"
+
+# 66 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_WorkerM::
+# 67 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_Text_YouBeatTeamRocket, MSGBOX_NPC
+# 68 "data/maps/SaffronCity/scripts.pory"
+	end
+# 69 "data/maps/SaffronCity/scripts.pory"
+
+# 70 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_Youngster::
+# 71 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_Text_SafeToGoOutAgain, MSGBOX_NPC
+# 72 "data/maps/SaffronCity/scripts.pory"
+	end
+# 73 "data/maps/SaffronCity/scripts.pory"
+
+# 74 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_Lass::
+# 75 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_Text_PeopleComingBackToSaffron, MSGBOX_NPC
+# 76 "data/maps/SaffronCity/scripts.pory"
+	end
+# 77 "data/maps/SaffronCity/scripts.pory"
+
+# 78 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_Boy::
+# 79 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_Text_FlewHereOnPidgeot, MSGBOX_NPC
+# 80 "data/maps/SaffronCity/scripts.pory"
+	end
+# 81 "data/maps/SaffronCity/scripts.pory"
+
+# 82 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_Pidgeot::
+# 83 "data/maps/SaffronCity/scripts.pory"
+	lock
 # 84 "data/maps/SaffronCity/scripts.pory"
-	end
+	faceplayer
 # 85 "data/maps/SaffronCity/scripts.pory"
-
+	waitse
 # 86 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_Man::
+	playmoncry SPECIES_PIDGEOT, CRY_MODE_NORMAL
 # 87 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_SawRocketBossEscaping, MSGBOX_NPC
+	msgbox SaffronCity_Text_Pidgeot
 # 88 "data/maps/SaffronCity/scripts.pory"
-	end
+	waitmoncry
 # 89 "data/maps/SaffronCity/scripts.pory"
-
+	release
 # 90 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_CitySign::
+	end
 # 91 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_CitySign, MSGBOX_SIGN
+
 # 92 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_Man::
 # 93 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_SawRocketBossEscaping, MSGBOX_NPC
 # 94 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_DojoSign::
+	end
 # 95 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_FightingDojo, MSGBOX_SIGN
+
 # 96 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_CitySign::
 # 97 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_CitySign, MSGBOX_SIGN
 # 98 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_GymSign::
+	end
 # 99 "data/maps/SaffronCity/scripts.pory"
-	lockall
+
 # 100 "data/maps/SaffronCity/scripts.pory"
-	famechecker FAMECHECKER_SABRINA, 0
+SaffronCity_EventScript_DojoSign::
 # 101 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_GymSign
+	msgbox SaffronCity_Text_FightingDojo, MSGBOX_SIGN
 # 102 "data/maps/SaffronCity/scripts.pory"
-	releaseall
+	end
 # 103 "data/maps/SaffronCity/scripts.pory"
-	end
+
 # 104 "data/maps/SaffronCity/scripts.pory"
-
+SaffronCity_EventScript_GymSign::
 # 105 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_TrainerTips1::
+	lockall
 # 106 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_FullHealCuresStatus, MSGBOX_SIGN
+	famechecker FAMECHECKER_SABRINA, 0
 # 107 "data/maps/SaffronCity/scripts.pory"
-	end
+	msgbox SaffronCity_Text_GymSign
 # 108 "data/maps/SaffronCity/scripts.pory"
-
+	releaseall
 # 109 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_TrainerTips2::
+	end
 # 110 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_GreatBallImprovedCatchRate, MSGBOX_SIGN
+
 # 111 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_TrainerTips1::
 # 112 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_FullHealCuresStatus, MSGBOX_SIGN
 # 113 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_SilphCoSign::
+	end
 # 114 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_SilphCoSign, MSGBOX_SIGN
+
 # 115 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_TrainerTips2::
 # 116 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_GreatBallImprovedCatchRate, MSGBOX_SIGN
 # 117 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_MrPsychicsHouseSign::
+	end
 # 118 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_MrPsychicsHouse, MSGBOX_SIGN
+
 # 119 "data/maps/SaffronCity/scripts.pory"
-	end
+SaffronCity_EventScript_SilphCoSign::
 # 120 "data/maps/SaffronCity/scripts.pory"
-
+	msgbox SaffronCity_Text_SilphCoSign, MSGBOX_SIGN
 # 121 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_SilphProductSign::
-# 122 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_SilphsLatestProduct, MSGBOX_SIGN
-# 123 "data/maps/SaffronCity/scripts.pory"
 	end
-# 124 "data/maps/SaffronCity/scripts.pory"
+# 122 "data/maps/SaffronCity/scripts.pory"
 
+# 123 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_MrPsychicsHouseSign::
+# 124 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_Text_MrPsychicsHouse, MSGBOX_SIGN
 # 125 "data/maps/SaffronCity/scripts.pory"
-SaffronCity_EventScript_TrainerFanClubSign::
+	end
 # 126 "data/maps/SaffronCity/scripts.pory"
-	msgbox SaffronCity_Text_TrainerFanClubSign, MSGBOX_SIGN
+
 # 127 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_SilphProductSign::
+# 128 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_Text_SilphsLatestProduct, MSGBOX_SIGN
+# 129 "data/maps/SaffronCity/scripts.pory"
+	end
+# 130 "data/maps/SaffronCity/scripts.pory"
+
+# 131 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_TrainerFanClubSign::
+# 132 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_Text_TrainerFanClubSign, MSGBOX_SIGN
+# 133 "data/maps/SaffronCity/scripts.pory"
 	end
 
 BattleHouseSign::
-# 131 "data/maps/SaffronCity/scripts.pory"
+# 137 "data/maps/SaffronCity/scripts.pory"
 	lock
-# 132 "data/maps/SaffronCity/scripts.pory"
+# 138 "data/maps/SaffronCity/scripts.pory"
 	msgbox BattleHouseSign_Text_0
-# 133 "data/maps/SaffronCity/scripts.pory"
+# 139 "data/maps/SaffronCity/scripts.pory"
 	release
 	end
 
 
 IronFist::
-# 138 "data/maps/SaffronCity/scripts.pory"
+# 144 "data/maps/SaffronCity/scripts.pory"
 	lock
-# 139 "data/maps/SaffronCity/scripts.pory"
+# 145 "data/maps/SaffronCity/scripts.pory"
 	faceplayer
-# 140 "data/maps/SaffronCity/scripts.pory"
+# 146 "data/maps/SaffronCity/scripts.pory"
 	msgbox IronFist_Text_0
-# 141 "data/maps/SaffronCity/scripts.pory"
+# 147 "data/maps/SaffronCity/scripts.pory"
 	release
 	end
 
 
 BattleHouseSign_Text_0:
-# 132 "data/maps/SaffronCity/scripts.pory"
+# 138 "data/maps/SaffronCity/scripts.pory"
 	.string "SAFFRON CITY BATTLE HOUSE$"
 
 IronFist_Text_0:
-# 140 "data/maps/SaffronCity/scripts.pory"
+# 146 "data/maps/SaffronCity/scripts.pory"
 	.string "POKéMON with the ability IRON FIST\n"
 	.string "have entered the TEKKEN! The IRON\l"
 	.string "FIST ability boosts punching moves\l"
