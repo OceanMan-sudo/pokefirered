@@ -115,8 +115,8 @@ SilphCo_11F_Text_RocketTrioMeowth::
     .string "Meowth! That's right!$"
 
 SilphCo_11F_Text_RocketTrioTwerp::
-    .string "JESSIE: You won't interfere with\n"
-    .string "our plans again!\p"
+    .string "JESSIE: You won't ruin our plans\n"
+    .string "again!\p"
     .string "This time, we're stopping you for\n"
     .string "good, twerp!$"
 
