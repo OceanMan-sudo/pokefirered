@@ -25,18 +25,8 @@ SaffronCity_BattleHouse_EventScript_EntranceTrigger::
 
 
 SaffronCity_BattleHouse_EventScript_Cashier::
-	lock
-	faceplayer
-	compare VAR_TEMP_1, 1
-	goto_if_eq SaffronCity_BattleHouse_EventScript_Cashier_2
-SaffronCity_BattleHouse_EventScript_Cashier_1:
-	msgbox SaffronCity_BattleHouse_Text_Welcome
-	goto BattleHouse_EventScript_AskFeeAtCounter
-	return
-
-SaffronCity_BattleHouse_EventScript_Cashier_2:
-	goto BattleHouse_EventScript_AlreadyPaid
-	goto SaffronCity_BattleHouse_EventScript_Cashier_1
+	msgbox BattleHouse_Text_AlreadyPaid, MSGBOX_NPC
+	end
 
 
 SaffronCityBattleHouseClerk::

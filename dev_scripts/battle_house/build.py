@@ -27,10 +27,10 @@ for x in range(W):
         g[y][x] = v
 for y in range(3, 11): g[y][0] = SHADE
 g[1][10] = 0x297                            # counter: an L from the back wall, down, then right
-for y in range(2, 6): g[y][10] = 0x293
-g[6][10], g[7][10] = 0x29e, 0x2ac
-g[6][11] = 0x2a6
-for x in range(11, W): g[7][x] = 0x29c
+for y in range(2, 7): g[y][10] = 0x293
+g[7][10], g[8][10] = 0x29e, 0x2ac
+g[7][11] = 0x2a6
+for x in range(11, W): g[8][x] = 0x29c
 for x in (12, 14):                          # shelves behind the counter
     for k in (0, 1):
         g[0][x+k], g[1][x+k], g[2][x+k] = 0x2cd + k, 0x2d5 + k, 0x2dd + k
@@ -52,7 +52,7 @@ def entries(m): return metas[(m - BASE) * 8:(m - BASE) * 8 + 8]
 
 e = entries(0x2a6)                          # counter edge without the corner's shadow: right half, mirrored
 edge = add_meta([e[1] ^ 0x400, e[1], e[3] ^ 0x400, e[3]] + e[4:], attrs[0x2a6 - BASE])
-for x in range(12, W): g[6][x] = edge
+for x in range(12, W): g[7][x] = edge
 
 court = Image.new("1", (W * 16, H * 16))
 d = ImageDraw.Draw(court)

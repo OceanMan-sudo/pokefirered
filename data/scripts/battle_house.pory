@@ -1,9 +1,9 @@
 # Battle Houses: the entrance fee, shared by every city's house (owner, 15 December 2026).
 #
-# Each house's map.json has three step triggers at (11, 8), (11, 9) and (11, 10) on VAR_TEMP_1 == 0,
-# and a cashier at (12, 6). VAR_TEMP_1 is 1 once the fee is paid. The game clears it whenever a map is
-# entered, so the fee is asked for again on every visit, but not after a battle inside.
-# The house's own scripts say the welcome, then go to one of these two.
+# Each house's map.json has two step triggers at (12, 9) and (12, 10) on VAR_TEMP_1 == 0, right in front
+# of the cashier at (12, 7), so nobody gets past without paying. VAR_TEMP_1 is 1 once the fee is paid.
+# The game clears it whenever a map is entered, so the fee is asked for again on every visit, but not
+# after a battle inside. The house's own trigger script says the welcome, then comes here.
 
 const BATTLE_HOUSE_FEE = 100
 
@@ -21,15 +21,10 @@ script BattleHouse_EventScript_AskFeeAtTrigger {
     }
     closemessage
     getplayerxy(VAR_0x8004, VAR_0x8005)
-    switch (var(VAR_0x8005)) {
-        case 8:
-            applymovement(OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_ToCashierFromRow8)
-        case 9:
-            applymovement(OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_ToCashierFromRow9)
-        default:
-            applymovement(OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_ToCashierFromRow10)
+    if (var(VAR_0x8005) == 10) {
+        applymovement(OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_UpToCashier)
+        waitmovement(0)
     }
-    waitmovement(0)
     call(BattleHouse_EventScript_TakeFee)
     releaseall
     end
@@ -41,30 +36,6 @@ script BattleHouse_EventScript_TurnAway {
     applymovement(OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_TurnAway)
     waitmovement(0)
     releaseall
-    end
-}
-
-# The player talked to the cashier over the counter instead of walking in.
-script BattleHouse_EventScript_AskFeeAtCounter {
-    showmoneybox(0, 0)
-    msgbox(BattleHouse_Text_AskFee, MSGBOX_YESNO)
-    if (var(VAR_RESULT) == NO) {
-        msgbox(BattleHouse_Text_ComeAgain)
-        closemessage
-        hidemoneybox
-        release
-        end
-    }
-    checkmoney(BATTLE_HOUSE_FEE)
-    if (var(VAR_RESULT) == FALSE) {
-        msgbox(BattleHouse_Text_NotEnoughMoney)
-        closemessage
-        hidemoneybox
-        release
-        end
-    }
-    call(BattleHouse_EventScript_TakeFee)
-    release
     end
 }
 
@@ -80,29 +51,11 @@ script BattleHouse_EventScript_TakeFee {
     return
 }
 
-script BattleHouse_EventScript_AlreadyPaid {
-    msgbox(BattleHouse_Text_AlreadyPaid)
-    release
-    end
-}
-
 movement BattleHouse_Movement_FaceCashier {
     walk_in_place_faster_up
 }
 
-movement BattleHouse_Movement_ToCashierFromRow8 {
-    walk_right
-    walk_in_place_faster_up
-}
-
-movement BattleHouse_Movement_ToCashierFromRow9 {
-    walk_right
-    walk_up
-}
-
-movement BattleHouse_Movement_ToCashierFromRow10 {
-    walk_up
-    walk_right
+movement BattleHouse_Movement_UpToCashier {
     walk_up
 }
 

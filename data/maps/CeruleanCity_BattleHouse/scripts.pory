@@ -20,14 +20,10 @@ script CeruleanCity_BattleHouse_EventScript_EntranceTrigger {
     goto(BattleHouse_EventScript_AskFeeAtTrigger)
 }
 
+# The step triggers ask for the fee, so she is only ever talked to after it is paid
 script CeruleanCity_BattleHouse_EventScript_Cashier {
-    lock
-    faceplayer
-    if (var(VAR_TEMP_1) == 1) {
-        goto(BattleHouse_EventScript_AlreadyPaid)
-    }
-    msgbox(CeruleanCity_BattleHouse_Text_Welcome)
-    goto(BattleHouse_EventScript_AskFeeAtCounter)
+    msgbox(BattleHouse_Text_AlreadyPaid, MSGBOX_NPC)
+    end
 }
 
 text CeruleanCity_BattleHouse_Text_Welcome {

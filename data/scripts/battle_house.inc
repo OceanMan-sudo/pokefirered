@@ -10,12 +10,9 @@ BattleHouse_EventScript_AskFeeAtTrigger_1:
 BattleHouse_EventScript_AskFeeAtTrigger_4:
 	closemessage
 	getplayerxy VAR_0x8004, VAR_0x8005
-	switch VAR_0x8005
-	case 8, BattleHouse_EventScript_AskFeeAtTrigger_9
-	case 9, BattleHouse_EventScript_AskFeeAtTrigger_10
-	applymovement OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_ToCashierFromRow10
+	compare VAR_0x8005, 10
+	goto_if_eq BattleHouse_EventScript_AskFeeAtTrigger_8
 BattleHouse_EventScript_AskFeeAtTrigger_7:
-	waitmovement 0
 	call BattleHouse_EventScript_TakeFee
 	releaseall
 	end
@@ -30,12 +27,9 @@ BattleHouse_EventScript_AskFeeAtTrigger_5:
 	goto BattleHouse_EventScript_TurnAway
 	goto BattleHouse_EventScript_AskFeeAtTrigger_4
 
-BattleHouse_EventScript_AskFeeAtTrigger_9:
-	applymovement OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_ToCashierFromRow8
-	goto BattleHouse_EventScript_AskFeeAtTrigger_7
-
-BattleHouse_EventScript_AskFeeAtTrigger_10:
-	applymovement OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_ToCashierFromRow9
+BattleHouse_EventScript_AskFeeAtTrigger_8:
+	applymovement OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_UpToCashier
+	waitmovement 0
 	goto BattleHouse_EventScript_AskFeeAtTrigger_7
 
 
@@ -45,33 +39,6 @@ BattleHouse_EventScript_TurnAway::
 	applymovement OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_TurnAway
 	waitmovement 0
 	releaseall
-	end
-
-
-BattleHouse_EventScript_AskFeeAtCounter::
-	showmoneybox 0, 0
-	msgbox BattleHouse_Text_AskFee, MSGBOX_YESNO
-	compare VAR_RESULT, NO
-	goto_if_eq BattleHouse_EventScript_AskFeeAtCounter_2
-	checkmoney 100
-	compare VAR_RESULT, FALSE
-	goto_if_eq BattleHouse_EventScript_AskFeeAtCounter_5
-	call BattleHouse_EventScript_TakeFee
-	release
-	end
-
-BattleHouse_EventScript_AskFeeAtCounter_2:
-	msgbox BattleHouse_Text_ComeAgain
-	closemessage
-	hidemoneybox
-	release
-	end
-
-BattleHouse_EventScript_AskFeeAtCounter_5:
-	msgbox BattleHouse_Text_NotEnoughMoney
-	closemessage
-	hidemoneybox
-	release
 	end
 
 
@@ -87,29 +54,11 @@ BattleHouse_EventScript_TakeFee::
 	return
 
 
-BattleHouse_EventScript_AlreadyPaid::
-	msgbox BattleHouse_Text_AlreadyPaid
-	release
-	end
-
-
 BattleHouse_Movement_FaceCashier:
 	walk_in_place_faster_up
 	step_end
 
-BattleHouse_Movement_ToCashierFromRow8:
-	walk_right
-	walk_in_place_faster_up
-	step_end
-
-BattleHouse_Movement_ToCashierFromRow9:
-	walk_right
-	walk_up
-	step_end
-
-BattleHouse_Movement_ToCashierFromRow10:
-	walk_up
-	walk_right
+BattleHouse_Movement_UpToCashier:
 	walk_up
 	step_end
 

@@ -24,18 +24,8 @@ CeruleanCity_BattleHouse_EventScript_EntranceTrigger::
 
 
 CeruleanCity_BattleHouse_EventScript_Cashier::
-	lock
-	faceplayer
-	compare VAR_TEMP_1, 1
-	goto_if_eq CeruleanCity_BattleHouse_EventScript_Cashier_2
-CeruleanCity_BattleHouse_EventScript_Cashier_1:
-	msgbox CeruleanCity_BattleHouse_Text_Welcome
-	goto BattleHouse_EventScript_AskFeeAtCounter
-	return
-
-CeruleanCity_BattleHouse_EventScript_Cashier_2:
-	goto BattleHouse_EventScript_AlreadyPaid
-	goto CeruleanCity_BattleHouse_EventScript_Cashier_1
+	msgbox BattleHouse_Text_AlreadyPaid, MSGBOX_NPC
+	end
 
 
 CeruleanCityBattleHouseClerk::

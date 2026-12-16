@@ -1,18 +1,20 @@
 # Battle Houses rework (15 December 2026)
 
-**In the game, not yet tested.** Cerulean and Saffron are complete; Cinnabar has the new room only. The owner will test Cerulean and Saffron.
+**In the game.** The owner opened the Saffron house and asked for three edits (counter and cashier down one row, fee asked one square earlier, wandering trainers), put in the same night. **The rest is not yet tested.** Cerulean and Saffron are complete; Cinnabar has the new room only. The owner will test Cerulean and Saffron.
 
 ## The room (all three houses)
 
 17x12, the Pewter Museum's tiles plus white court lines and one counter-edge piece. Own tileset `gTileset_BattleHouse`, made together with the three `map.bin` files by `python3 dev_scripts/battle_house/build.py` (running it again overwrites Porymap edits to these rooms).
 
-![Room mockup the owner approved](2026-12-15_battle_house_mockup.png)
+The picture is the first version; on the same night the owner moved the horizontal counter and the cashier down one row.
 
-Door mat (12–14, 10), the middle square is the exit; cashier (12, 6); prize giver (11, 4); counter x 10 (rows 1–7) and row 7 (x 10–16); trainers on the court at the left.
+![First version of the room](2026-12-15_battle_house_mockup.png)
+
+Door mat (12–14, 10), the middle square is the exit; cashier (12, 7); prize giver (11, 4); counter x 10 (rows 1–8) and row 8 (x 10–16); trainers wander around on the court at the left (owner), at most two squares from their spots (BRENDAN's, MAY's etc. in `map.json`), never as far as the cashier.
 
 ## Rules (owner)
 
-- **$100 to enter, on every visit.** Step triggers at (11, 8–10) ask for it: YES takes ¥100 and walks the player to the cashier; NO or too little money walks him back one step. Talking to the cashier over the counter works too. Battles inside don't charge again; leaving does.
+- **$100 to enter, on every visit.** Step triggers at (12, 9–10), right in front of the cashier (one square earlier than at first, owner), ask for it: YES takes ¥100; NO or too little money walks the player back one step. Battles inside don't charge again; leaving does.
 - **Rematches after the prize.** Until the prize is won, beaten trainers stay beaten. With the prize flag set, entering the house clears its trainers' beaten flags, so each visit allows one battle with each.
 - Prizes already won in a save stay won (same flag numbers). With a full Bag the prize giver now keeps the prize until there is room (Claude; before, it was lost).
 - Rematch prize money is unchanged: the owner was told it beats the fee by far (per visit, Saffron $2,744, Cerulean $2,688) and only answered that $100 is fine.
