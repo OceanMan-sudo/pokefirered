@@ -3142,22 +3142,22 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerFemaleShirley[] =
 static const struct TrainerMonNoItemDefaultMoves sParty_PsychicJohan[] = {
     {
         .iv = 50,
-        .lvl = 31,
+        .lvl = 38,
         .species = SPECIES_KADABRA,
     },
     {
         .iv = 50,
-        .lvl = 31,
+        .lvl = 38,
         .species = SPECIES_SLOWPOKE,
     },
     {
         .iv = 50,
-        .lvl = 31,
+        .lvl = 38,
         .species = SPECIES_MR_MIME,
     },
     {
         .iv = 50,
-        .lvl = 31,
+        .lvl = 38,
         .species = SPECIES_KADABRA,
     },
 };
@@ -3165,38 +3165,33 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PsychicJohan[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_PsychicTyron[] = {
     {
         .iv = 50,
-        .lvl = 34,
-        .species = SPECIES_MR_MIME,
+        .lvl = 39,
+        .species = SPECIES_KADABRA,
     },
     {
         .iv = 50,
-        .lvl = 34,
-        .species = SPECIES_KADABRA,
+        .lvl = 39,
+        .species = SPECIES_XATU,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PsychicCameron[] = {
     {
         .iv = 50,
-        .lvl = 33,
+        .lvl = 40,
         .species = SPECIES_SLOWPOKE,
     },
     {
         .iv = 50,
-        .lvl = 33,
-        .species = SPECIES_SLOWPOKE,
-    },
-    {
-        .iv = 50,
-        .lvl = 33,
-        .species = SPECIES_SLOWBRO,
+        .lvl = 40,
+        .species = SPECIES_SLOWKING,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PsychicPreston[] = {
     {
         .iv = 50,
-        .lvl = 38,
+        .lvl = 40,
         .species = SPECIES_SLOWBRO,
     },
 };
@@ -5882,36 +5877,41 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderBlaine[] = {
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_LeaderSabrina[] = {
+static const struct TrainerMonItemCustomMoves sParty_LeaderSabrina[] = {
     {
         .iv = 0,
-        .lvl = 39,
+        .lvl = 43,
         .species = SPECIES_MR_MIME,
-        .moves = {MOVE_PSYBEAM, MOVE_REFLECT, MOVE_MAGICAL_LEAF, MOVE_CALM_MIND},
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYCHIC, MOVE_REFLECT, MOVE_MAGICAL_LEAF, MOVE_CALM_MIND},
     },
     {
         .iv = 0,
-        .lvl = 41,
+        .lvl = 42,
         .species = SPECIES_ESPEON,
+        .heldItem = ITEM_NONE,
         .moves = {MOVE_PSYBEAM, MOVE_SIGNAL_BEAM, MOVE_SHADOW_BALL, MOVE_CALM_MIND},
     },
     {
         .iv = 0,
-        .lvl = 37,
+        .lvl = 43,
         .species = SPECIES_HAUNTER,
+        .heldItem = ITEM_NONE,
         .moves = {MOVE_DESTINY_BOND, MOVE_PERISH_SONG, MOVE_MEAN_LOOK, MOVE_SHADOW_PUNCH},
     },
     {
         .iv = 0,
-        .lvl = 37,
+        .lvl = 43,
         .species = SPECIES_GIRAFARIG,
-        .moves = {MOVE_PSYBEAM, MOVE_WISH, MOVE_NASTY_PLOT, MOVE_TAKE_DOWN},
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYBEAM, MOVE_WISH, MOVE_NASTY_PLOT, MOVE_HYPER_VOICE},
     },
     {
         .iv = 0,
-        .lvl = 44,
+        .lvl = 46,
         .species = SPECIES_ALAKAZAM,
-        .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_SAFEGUARD, MOVE_CALM_MIND},
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_DAZZLE_GLEAM, MOVE_CALM_MIND},
     },
 };
 
@@ -6793,12 +6793,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Channeler8[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_ChannelerAmanda[] = {
     {
         .iv = 0,
-        .lvl = 34,
+        .lvl = 39,
         .species = SPECIES_GASTLY,
     },
     {
         .iv = 0,
-        .lvl = 34,
+        .lvl = 39,
         .species = SPECIES_HAUNTER,
     },
 };
@@ -6806,7 +6806,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ChannelerAmanda[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_ChannelerStacy[] = {
     {
         .iv = 0,
-        .lvl = 38,
+        .lvl = 40,
         .species = SPECIES_HAUNTER,
     },
 };
@@ -6814,18 +6814,8 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ChannelerStacy[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_ChannelerTasha[] = {
     {
         .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_GASTLY,
-    },
-    {
-        .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_GASTLY,
-    },
-    {
-        .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_HAUNTER,
+        .lvl = 40,
+        .species = SPECIES_MISDREAVUS,
     },
 };
 
