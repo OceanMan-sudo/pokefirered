@@ -23,54 +23,52 @@ SaffronCity_Dojo_Text_StayAndTrainWithUs::
     .string "Stay and train at karate with us!$"
 
 SaffronCity_Dojo_Text_MikeIntro::
-    .string "Hoargh!\n"
-    .string "Take your shoes off!$"
+    .string "Enter the TEKKEN!$"
 
 SaffronCity_Dojo_Text_MikeDefeat::
     .string "I give up!$"
 
 SaffronCity_Dojo_Text_MikePostBattle::
-    .string "You wait 'til you see our MASTER!\n"
-    .string "I'm a small fry compared to him!$"
+    .string "In my family, the loser gets\n"
+    .string "thrown off a cliff.\p"
+    .string "I'm so glad you're not my dad!$"
 
 SaffronCity_Dojo_Text_HidekiIntro::
-    .string "I hear you're good!\n"
-    .string "Show me!$"
+    .string "Test your might in\n"
+    .string "MORTAL KOMBAT!$"
 
 SaffronCity_Dojo_Text_HidekiDefeat::
     .string "Judge!\n"
     .string "One point!$"
 
 SaffronCity_Dojo_Text_HidekiPostBattle::
-    .string "Our MASTER is a pro fighter.\n"
-    .string "Be prepared to lose!$"
+    .string "Please don't finish me!\p"
+    .string "I still have to mop the mat…$"
 
 SaffronCity_Dojo_Text_AaronIntro::
-    .string "Hiyah!\n"
-    .string "I have no fear for anything tough!\p"
-    .string "I shatter boulders for training\n"
-    .string "every day!$"
+    .string "I learned these moves as a\n"
+    .string "STREET FIGHTER!$"
 
 SaffronCity_Dojo_Text_AaronDefeat::
     .string "Yow!\n"
     .string "Stubbed fingers!$"
 
 SaffronCity_Dojo_Text_AaronPostBattle::
-    .string "The only thing that frightens us is\n"
-    .string "psychic power!$"
+    .string "You must defeat me to stand a\n"
+    .string "chance against our MASTER!\p"
+    .string "…Oh. Right. You did.$"
 
 SaffronCity_Dojo_Text_HitoshiIntro::
-    .string "Hwaah!\p"
-    .string "You're trespassing in our\n"
-    .string "FIGHTING DOJO!$"
+    .string "I'll unleash my FATAL FURY!$"
 
 SaffronCity_Dojo_Text_HitoshiDefeat::
     .string "Oof!\n"
     .string "I give up!$"
 
 SaffronCity_Dojo_Text_HitoshiPostBattle::
-    .string "The prime fighters across the land\n"
-    .string "train here.$"
+    .string "My FURY wasn't very FATAL…\p"
+    .string "I should go and train on a rooftop.\n"
+    .string "Far away from the edge.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonlee::
     .string "You want the hard-kicking\n"

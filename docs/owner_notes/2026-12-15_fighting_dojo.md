@@ -1,6 +1,6 @@
 # Fighting Dojo (owner's plan, 15 December 2026)
 
-**In the game, not yet tested.** Every trainer's POKéMON holds a BLACK BELT. Trainer lines unchanged.
+**In the game, not yet tested.** Every trainer's POKéMON holds a BLACK BELT. HIDEKI, HITOSHI, MIKE and AARON have new lines (below); KOICHI's are unchanged.
 
 | Spot | Trainer | Team |
 |---|---|---|
@@ -19,6 +19,17 @@ The first four use level-up moves. KOICHI's:
 | HITMONTOP 37 (level chosen by Claude to match; INTIMIDATE) | MACH PUNCH, FAKE OUT, RAPID SPIN, PURSUIT |
 
 The Dojo opens with the rest of Saffron (cap 34 at the earliest); nothing blocks it before Silph Co.
+
+## Lines
+
+Fighting-game jokes: the openings are the owner's, the after-battle lines Claude's (in `text.inc`). What they shout when beaten is unchanged.
+
+| Trainer | Opening | After the battle |
+|---|---|---|
+| HIDEKI | Test your might in MORTAL KOMBAT! | Please don't finish me! I still have to mop the mat… |
+| HITOSHI | I'll unleash my FATAL FURY! | My FURY wasn't very FATAL… I should go and train on a rooftop. Far away from the edge. |
+| MIKE | Enter the TEKKEN! | In my family, the loser gets thrown off a cliff. I'm so glad you're not my dad! |
+| AARON | I learned these moves as a STREET FIGHTER! | You must defeat me to stand a chance against our MASTER! …Oh. Right. You did. |
 
 ## Prizes
 
