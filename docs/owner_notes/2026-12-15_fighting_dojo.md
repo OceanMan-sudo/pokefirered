@@ -23,7 +23,7 @@ The Dojo opens with the rest of Saffron (cap 34 at the earliest); nothing blocks
 ## Prizes
 
 - All three prizes are level 30 (was 25) and hold a BLACK BELT (owner, same night). HITMONTOP is the new third one; still one per save for now. Its ball is in the middle of the row at (6, 3) (`FLAG_HIDE_DOJO_HITMONTOP_BALL`, 0x103), asking "You want the spin-kicking HITMONTOP?" (line by Claude). The other lines fit three prizes as they are.
-- The flower vase stood at (6, 2–3), so it moved to the top right corner (11, 2–3).
+- The flower vase that stood at (6, 2–3) is gone (owner, same night).
 
 ## Later (owner)
 
