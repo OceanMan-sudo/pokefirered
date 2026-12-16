@@ -80,20 +80,20 @@ SilphCo_11F_Text_RocketTrioDouble::
     .string "And make it double!$"
 
 SilphCo_11F_Text_RocketTrioMotto1::
-    .string "JESSIE: To seize this tower, floor\n"
-    .string "by floor!$"
+    .string "JESSIE: To protect the world from\n"
+    .string "devestation!$"
 
 SilphCo_11F_Text_RocketTrioMotto2::
-    .string "JAMES: And put a lock on every\n"
-    .string "door!$"
+    .string "JAMES: To unite all people\n"
+    .string "within our nation!$"
 
 SilphCo_11F_Text_RocketTrioMotto3::
-    .string "JESSIE: To crush all twerps who\n"
-    .string "dare to climb!$"
+    .string "JESSIE: To denounce the evils\n"
+    .string "of truth and love!$"
 
 SilphCo_11F_Text_RocketTrioMotto4::
-    .string "JAMES: And make them late for\n"
-    .string "dinnertime!$"
+    .string "JAMES: To extend our reach\n"
+    .string "to the stars above!$"
 
 SilphCo_11F_Text_RocketTrioMotto5::
     .string "JESSIE!$"
@@ -102,12 +102,12 @@ SilphCo_11F_Text_RocketTrioMotto6::
     .string "JAMES!$"
 
 SilphCo_11F_Text_RocketTrioMotto7::
-    .string "JESSIE: TEAM ROCKET stands at the\n"
-    .string "very top!$"
+    .string "JESSIE: TEAM ROCKET blasts off\n"
+    .string "at the speed of light!$"
 
 SilphCo_11F_Text_RocketTrioMotto8::
-    .string "JAMES: So turn around now, or get\n"
-    .string "ready to drop!$"
+    .string "JAMES: Surrender now or prepare\n"
+    .string "to fight!$"
 
 SilphCo_11F_Text_RocketTrioMeowth::
     .string "MEOWTH: Meowth! That's right!$"
