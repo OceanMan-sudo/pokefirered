@@ -4,6 +4,8 @@
 const u8 gExpandedPlaceholder_Empty[] = _("");
 const u8 gExpandedPlaceholder_Kun[] = _("");
 const u8 gExpandedPlaceholder_Chan[] = _("");
+const u8 gExpandedPlaceholder_He[] = _("he");
+const u8 gExpandedPlaceholder_She[] = _("she");
 const u8 gExpandedPlaceholder_Sapphire[] = _("SAPPHIRE");
 const u8 gExpandedPlaceholder_Ruby[] = _("RUBY");
 const u8 gExpandedPlaceholder_Aqua[] = _("AQUA");

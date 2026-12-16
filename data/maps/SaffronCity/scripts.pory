@@ -8,7 +8,13 @@ SaffronCity_MapScripts::
 SaffronCity_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_SAFFRON_CITY
 	call_if_unset FLAG_RESCUED_MR_FUJI, SaffronCity_EventScript_MoveDoorGuardGrunt
+	call_if_ge VAR_MAP_SCENE_SILPH_CO_11F, 1, SaffronCity_EventScript_SetSilphCoPeacefulMusic
 	end
+
+@ SILPH CO. plays the city's music from the first time the player steps outside after beating GIOVANNI (src/overworld.c)
+SaffronCity_EventScript_SetSilphCoPeacefulMusic::
+	setflag FLAG_SILPH_CO_PEACEFUL_MUSIC
+	return
 
 SaffronCity_EventScript_MoveDoorGuardGrunt::
 	setobjectxyperm LOCALID_DOOR_GUARD_GRUNT, 33, 31

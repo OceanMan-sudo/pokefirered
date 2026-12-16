@@ -992,6 +992,10 @@ static u16 GetLocationMusic(struct WarpData * warp)
      && warp->mapGroup == MAP_GROUP(ROUTE17)
      && (warp->mapNum == MAP_NUM(ROUTE16) || warp->mapNum == MAP_NUM(ROUTE17) || warp->mapNum == MAP_NUM(ROUTE18)))
         return MUS_CYCLING;
+    // Once GIOVANNI is beaten and the player has been outside, SILPH CO. plays Saffron City's music (owner, 15 December 2026)
+    if (FlagGet(FLAG_SILPH_CO_PEACEFUL_MUSIC)
+     && Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->regionMapSectionId == MAPSEC_SILPH_CO)
+        return Overworld_GetMapHeaderByGroupAndId(MAP_GROUP(SAFFRON_CITY), MAP_NUM(SAFFRON_CITY))->music;
     return Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
 }
 

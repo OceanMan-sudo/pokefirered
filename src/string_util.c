@@ -26,6 +26,8 @@ static const s32 sPowersOfTen[] =
 extern u8 gExpandedPlaceholder_Empty[];
 extern u8 gExpandedPlaceholder_Kun[];
 extern u8 gExpandedPlaceholder_Chan[];
+extern u8 gExpandedPlaceholder_He[];
+extern u8 gExpandedPlaceholder_She[];
 extern u8 gExpandedPlaceholder_Sapphire[];
 extern u8 gExpandedPlaceholder_Ruby[];
 extern u8 gExpandedPlaceholder_Aqua[];
@@ -387,6 +389,14 @@ static u8 *ExpandPlaceholder_KunChan(void)
         return gExpandedPlaceholder_Chan;
 }
 
+static u8 *ExpandPlaceholder_HeShe(void)
+{
+    if (gSaveBlock2Ptr->playerGender == MALE)
+        return gExpandedPlaceholder_He;
+    else
+        return gExpandedPlaceholder_She;
+}
+
 static u8 *ExpandPlaceholder_RivalName(void)
 {
     if (gSaveBlock1Ptr->rivalName[0] == EOS)
@@ -485,6 +495,7 @@ u8 *GetExpandedPlaceholder(u32 id)
         [PLACEHOLDER_ID_ARCHIE]       = ExpandPlaceholder_Archie,
         [PLACEHOLDER_ID_GROUDON]      = ExpandPlaceholder_Groudon,
         [PLACEHOLDER_ID_KYOGRE]       = ExpandPlaceholder_Kyogre,
+        [PLACEHOLDER_ID_HE_SHE]       = ExpandPlaceholder_HeShe,
     };
 
     if (id >= NELEMS(funcs))

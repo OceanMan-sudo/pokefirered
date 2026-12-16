@@ -11,7 +11,7 @@ static const u8 sLevelCaps[NUM_BADGES + 1] =
     27, // 2 badges (next: Lt. Surge)
     34, // 3 badges (next: Erika)
     43, // 4 badges (next: Koga)
-    44, // 5 badges (next: Sabrina)
+    46, // 5 badges (next: Sabrina)
     46, // 6 badges (next: Blaine)
     50, // 7 badges (next: Giovanni)
     63, // 8 badges (the whole Pokémon League)

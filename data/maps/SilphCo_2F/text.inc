@@ -36,7 +36,7 @@ SilphCo_2F_Text_Grunt1PostBattle::
 
 SilphCo_2F_Text_Grunt2Intro::
     .string "Get a job? Oh, sure!\n"
-    .string "“Get a job,” he says!$"
+    .string "“Get a job,” {HE_SHE} says!$"
 
 SilphCo_2F_Text_Grunt2Defeat::
     .string "Get a job?$"

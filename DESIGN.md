@@ -44,7 +44,7 @@ A save made before these settings existed starts with the cap on, trainer battle
 ### Level cap
 | Badges | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|
-| Cap | 14 | 23 | 27 | 34 | 43 | 44 | 46 | 50 | 63 |
+| Cap | 14 | 23 | 27 | 34 | 43 | 46 | 46 | 50 | 63 |
 
 - The cap counts badges, whatever order you got them in. The whole League uses 63.
 - It lifts after you first beat the Champion.
@@ -565,7 +565,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Lt. Surge | Lanturn 23, Voltorb 21, Elekid 22, Raichu 26 | Changed |
 | Erika | Jumpluff 33, Victreebel 33, Tangela 32 (Regenerator), Vileplume 34, each holding a pinch berry (8 December) | Changed |
 | Koga | Ariados 39 (BrightPowder), Muk 40 (Leftovers), Venomoth 42 (Salac Berry), Weezing 40 (Sitrus Berry), Crobat 43 (Poison Barb) (13 December) | Changed |
-| Sabrina | Mr. Mime 39, Espeon 41, Haunter 37, Girafarig 37, Alakazam 44 | Changed |
+| Sabrina | Mr. Mime 43, Espeon 42, Haunter 43, Girafarig 43, Alakazam 46 (TwistedSpoon) (15 December) | Changed |
 | Blaine | Magcargo 43, Rapidash 44, Magmar 45, Octillery 44, Arcanine 46 | Changed |
 | Giovanni | Rhyhorn 45, Dugtrio 42, Nidoqueen 44, Nidoking 45, Rhyhorn 50 | Original |
 | Lorelei | Dewgong 52, Cloyster 51, Slowbro 52, Jynx 54, Lapras 54 | Original |
@@ -582,7 +582,7 @@ The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and 
 - **Route 3:** Bug Catchers Colton and Greg removed; James has Butterfree and Beedrill (level 10); Janice has one Vulpix 13; Sally Nidoran♂/♀ 11; Robin adds Igglybuff 10; Ben's Ekans is 12.
 - **Viridian Forest:** all five Bug Catchers have new teams (levels 7–10); Sammy, the last one before the exit, has a lone level 7 Pinsir. No trainer Pineco here knows Self-Destruct.
 - **Route 24 (Nugget Bridge):** five of the battles are now double battles.
-- **Silph Co.** (reworked 15 December, [notes](docs/owner_notes/2026-12-15_silph_co.md)): regular trainers at levels 36–40 with the owner's lines; four Scientists and Grunts are now Tamers; Jessie, James and Meowth (levels 41–43, Meowth 13) stop the player on the way to Giovanni (11F left room) for a double battle; Giovanni has Persian, Kangaskhan, Murkrow, Nidoking and Nidoqueen at 41–44. The 7F rival has Pidgeot, Alakazam, an Eeveelution, Element 1 (evolved) and his final starter at 41–44.
+- **Silph Co.** (reworked 15 December, [notes](docs/owner_notes/2026-12-15_silph_co.md)): regular trainers at levels 36–40 with the owner's lines; four Scientists and Grunts are now Tamers; Jessie, James and Meowth (levels 41–43, Meowth 13) stop the player on the way to Giovanni (11F left room) for a double battle; Giovanni has Persian, Kangaskhan, Murkrow, Nidoking and Nidoqueen at 41–44. The 7F rival has Pidgeot, Alakazam, an Eeveelution, Element 1 (evolved) and his final starter at 40–43.
 - **Rocket Hideout** (reworked 8 December, [notes](docs/owner_notes/2026-12-08_rocket_hideout.md)): grunts at levels 21–27 with joke lines; Jessie (Lickitung 28, Arbok 29) walks up behind you at the B4F gate and opens it when beaten, in place of the two gate grunts; Giovanni leads with a Technician Persian (Scope Lens), then Rhyhorn 29 and an Iron Fist Kangaskhan (Silk Scarf).
 
 ## Where to find Pokémon (changed and new areas)
