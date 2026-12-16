@@ -22,12 +22,12 @@ The Dojo opens with the rest of Saffron (cap 34 at the earliest); nothing blocks
 
 ## Lines
 
-Fighting-game jokes: the openings are the owner's, the after-battle lines Claude's (in `text.inc`). What they shout when beaten is unchanged.
+Fighting-game jokes: the openings are the owner's, the after-battle lines Claude's, edited and approved by the owner (in `text.inc`). What they shout when beaten is unchanged.
 
 | Trainer | Opening | After the battle |
 |---|---|---|
-| HIDEKI | Test your might in MORTAL KOMBAT! | Please don't finish me! I still have to mop the mat… |
-| HITOSHI | I'll unleash my FATAL FURY! | My FURY wasn't very FATAL… I should go and train on a rooftop. Far away from the edge. |
+| HIDEKI | Test your might in MORTAL KOMBAT! | Please, no FATALITY! I still have to mop the mat… |
+| HITOSHI | I'll unleash my FATAL FURY! | My FURY wasn't very FATAL… |
 | MIKE | Enter the TEKKEN! | In my family, the loser gets thrown off a cliff. I'm so glad you're not my dad! |
 | AARON | I learned these moves as a STREET FIGHTER! | You must defeat me to stand a chance against our MASTER! …Oh. Right. You did. |
 

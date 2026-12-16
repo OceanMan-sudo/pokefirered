@@ -42,7 +42,7 @@ SaffronCity_Dojo_Text_HidekiDefeat::
     .string "One point!$"
 
 SaffronCity_Dojo_Text_HidekiPostBattle::
-    .string "Please don't finish me!\p"
+    .string "Please, no FATALITY!\p"
     .string "I still have to mop the mat…$"
 
 SaffronCity_Dojo_Text_AaronIntro::
@@ -66,9 +66,7 @@ SaffronCity_Dojo_Text_HitoshiDefeat::
     .string "I give up!$"
 
 SaffronCity_Dojo_Text_HitoshiPostBattle::
-    .string "My FURY wasn't very FATAL…\p"
-    .string "I should go and train on a rooftop.\n"
-    .string "Far away from the edge.$"
+    .string "My FURY wasn't very FATAL…$"
 
 SaffronCity_Dojo_Text_YouWantHitmonlee::
     .string "You want the hard-kicking\n"
