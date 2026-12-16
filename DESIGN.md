@@ -578,6 +578,7 @@ The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and 
 ### Other additions
 - **Cerulean Battle House** (levels 15–16, double battles): School Kid Shelly (Shellder, Smoochum), Kindler Kevin (Houndour, Magby), Guitarist Gale (Pikachu, Elekid).
 - **Saffron Battle House** (levels 34–37): Brendan, May, Cooltrainer Duke, Cooltrainer Sylvia.
+- **Saffron Fighting Dojo** (15 December, [notes](docs/owner_notes/2026-12-15_fighting_dojo.md)): levels 34–37, all holding a Black Belt; Koichi has Hitmonlee, Hitmonchan and Hitmontop; the prize is one of those three at level 25.
 - **Route 2:** Picnicker Sally (level 5).
 - **Route 3:** Bug Catchers Colton and Greg removed; James has Butterfree and Beedrill (level 10); Janice has one Vulpix 13; Sally Nidoran♂/♀ 11; Robin adds Igglybuff 10; Ben's Ekans is 12.
 - **Viridian Forest:** all five Bug Catchers have new teams (levels 7–10); Sammy, the last one before the exit, has a lone level 7 Pinsir. No trainer Pineco here knows Self-Destruct.

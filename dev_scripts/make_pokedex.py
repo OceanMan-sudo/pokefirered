@@ -331,6 +331,8 @@ prize_level = re.search(r"givemon VAR_TEMP_1, (\d+)", prize)
 for sp, price in prices.items():
     OTHER.setdefault(sp, set()).add("Celadon Game Corner prize: %s coins, level %s (one only)" % (price, prize_level.group(1) if prize_level else "?"))
 # Gifts given through a variable or a special (8 December 2026)
+for sp in ("HITMONLEE", "HITMONCHAN", "HITMONTOP"):
+    OTHER.setdefault(sp, set()).add("Gift: Saffron Fighting Dojo, level 25 (choose one of the three after beating the KARATE MASTER)")
 OTHER.setdefault("SNORLAX", set()).add("Gift: Celadon Game Corner, level 35, shiny (the gambler, for a JACKPOT on all four new games)")
 for sp, starter in (("CHIKORITA", "BULBASAUR"), ("CYNDAQUIL", "CHARMANDER"), ("TOTODILE", "SQUIRTLE")):
     OTHER.setdefault(sp, set()).add("Gift: Celadon Hotel, level 5, if you chose %s (for buying all five Game Corner prize POKéMON)" % SPECIES_NAMES.get(starter, starter.title()))

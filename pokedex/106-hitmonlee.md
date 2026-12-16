@@ -27,7 +27,7 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Tyrogue.
+- Gift: Saffron Fighting Dojo, level 25 (choose one of the three after beating the KARATE MASTER)
 
 ## Level-up moves
 
