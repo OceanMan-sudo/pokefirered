@@ -6250,7 +6250,7 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSilphSquirtle[] = {
     },
     {
         .iv = 150,
-        .lvl = 45,
+        .lvl = 44,
         .species = SPECIES_BLASTOISE,
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_SURF, MOVE_IRON_DEFENSE, MOVE_FLASH_CANNON, MOVE_BULLDOZE},
@@ -6289,7 +6289,7 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSilphBulbasaur[] = {
     },
     {
         .iv = 150,
-        .lvl = 45,
+        .lvl = 44,
         .species = SPECIES_VENUSAUR,
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_GIGA_DRAIN, MOVE_EARTHQUAKE, MOVE_SLEEP_POWDER, MOVE_SLUDGE},
@@ -6328,7 +6328,7 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSilphCharmander[] = {
     },
     {
         .iv = 150,
-        .lvl = 45,
+        .lvl = 44,
         .species = SPECIES_CHARIZARD,
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_FLAMETHROWER, MOVE_DRAGON_RAGE, MOVE_FIRE_SPIN, MOVE_STEEL_WING},
