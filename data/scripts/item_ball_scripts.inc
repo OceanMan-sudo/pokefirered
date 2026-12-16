@@ -249,8 +249,8 @@ SilphCo_5F_EventScript_ItemProtein::
 	finditem ITEM_PROTEIN
 	end
 
-SilphCo_5F_EventScript_ItemTM01::
-	finditem ITEM_TM01
+SilphCo_5F_EventScript_ItemFullRestore::
+	finditem ITEM_FULL_RESTORE
 	end
 
 SilphCo_5F_EventScript_ItemCardKey::

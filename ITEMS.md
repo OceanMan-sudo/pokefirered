@@ -72,7 +72,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 
 | TM | Move | Where |
 |---|---|---|
-| TM01 | FOCUS PUNCH | Celadon City Department Store 2F (given or found (script)); Silph Co 5F (item ball) |
+| TM01 | FOCUS PUNCH | Celadon City Department Store 2F (given or found (script)) |
 | TM02 | DRAGON CLAW | Victory Road 1F (item ball) |
 | TM03 | WATER PULSE | Cerulean City Gym (given or found (script)) |
 | TM04 | CALM MIND | Saffron City Gym (given or found (script)) |

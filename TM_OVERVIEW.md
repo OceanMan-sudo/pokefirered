@@ -4,7 +4,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 
 | TM Number | Current Move | Current Location(s) | Vanilla FireRed Move | Vanilla FireRed Location(s) |
 |---|---|---|---|---|
-| TM01 | FOCUS PUNCH | Celadon City Department Store 2F (given or found (script)); Silph Co 5F (item ball) | FOCUS PUNCH | Silph Co 5F (item ball) |
+| TM01 | FOCUS PUNCH | Celadon City Department Store 2F (given or found (script)) | FOCUS PUNCH | Silph Co 5F (item ball) |
 | TM02 | DRAGON CLAW | Victory Road 1F (item ball) | DRAGON CLAW | Victory Road 1F (item ball) |
 | TM03 | WATER PULSE | Cerulean City Gym (given or found (script)) | WATER PULSE | Cerulean City Gym (given or found (script)) |
 | TM04 | CALM MIND | Saffron City Gym (given or found (script)) | CALM MIND | Saffron City Gym (given or found (script)) |
