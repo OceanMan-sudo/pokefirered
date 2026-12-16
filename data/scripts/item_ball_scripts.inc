@@ -261,8 +261,8 @@ SilphCo_6F_EventScript_ItemHPUp::
 	finditem ITEM_HP_UP
 	end
 
-SilphCo_6F_EventScript_ItemUpGrade::
-	finditem ITEM_UP_GRADE
+SilphCo_6F_EventScript_ItemScopeLens::
+	finditem ITEM_SCOPE_LENS
 	end
 
 SilphCo_7F_EventScript_ItemCalcium::
