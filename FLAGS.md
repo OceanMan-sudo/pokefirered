@@ -121,8 +121,8 @@ Renamed, same number: 0x1C3 `FLAG_HIDE_ROCK_TUNNEL_1F_REPEL` is now `FLAG_HIDE_R
 | 0x0B0 | `FLAG_GOT_NUZLOCKE_TM10` (renamed from `FLAG_0x0B0`) | Mr. NUZLOCKE's TM10 |
 | 0x0B1 | `FLAG_GOT_NUZLOCKE_FOCUS_BAND` (renamed from `FLAG_0x0B1`) | Mr. NUZLOCKE's FOCUS BAND |
 | 0x0B2 | `FLAG_0x0B2` | Celadon Vitamin House (Macho Brace) |
-| 0x0B3 | `FLAG_0x0B3` | Saffron Battle House |
-| 0x0B4 | `FLAG_0x0B4` | Cerulean Battle House |
+| 0x0B3 | `FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE` (was `FLAG_0x0B3`) | Saffron Battle House prize given; opens rematches there |
+| 0x0B4 | `FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE` (was `FLAG_0x0B4`) | Cerulean Battle House prize given; opens rematches there |
 | 0x0B5 | `FLAG_0x0B5` | Fuchsia City |
 | 0x0B7 | `FLAG_0x0B7` | Cinnabar Island |
 | 0x0B8 | `FLAG_0x0B8` | Cinnabar Battle House |

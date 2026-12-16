@@ -769,6 +769,18 @@ const struct Tileset gTileset_Farmhouse =
     .callback = NULL,
 };
 
+// Battle Houses: the Pewter Museum's tiles plus a battle court (dev_scripts/battle_house/build.py)
+const struct Tileset gTileset_BattleHouse =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_BattleHouse,
+    .palettes = gTilesetPalettes_BattleHouse,
+    .metatiles = gMetatiles_BattleHouse,
+    .metatileAttributes = gMetatileAttributes_BattleHouse,
+    .callback = NULL,
+};
+
 // Route 14: Lavender plus the cafe (dev_scripts/route14_cafe/build.py)
 const struct Tileset gTileset_Route14 =
 {

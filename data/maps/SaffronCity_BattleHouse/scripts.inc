@@ -1,209 +1,216 @@
 SaffronCity_BattleHouse_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SaffronCity_BattleHouse_MapScripts_MAP_SCRIPT_ON_TRANSITION
 	.byte 0
+
+SaffronCity_BattleHouse_MapScripts_MAP_SCRIPT_ON_TRANSITION:
+	goto_if_set FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE, SaffronCity_BattleHouse_MapScripts_MAP_SCRIPT_ON_TRANSITION_1
+	return
+
+SaffronCity_BattleHouse_MapScripts_MAP_SCRIPT_ON_TRANSITION_1:
+	cleartrainerflag TRAINER_PLAYER_BRENDAN
+	cleartrainerflag TRAINER_PLAYER_MAY
+	cleartrainerflag TRAINER_COOLTRAINER_DUKE
+	cleartrainerflag TRAINER_COOLTRAINER_SYLVIA
+	return
+
+
+SaffronCity_BattleHouse_EventScript_EntranceTrigger::
+	lockall
+	textcolor NPC_TEXT_COLOR_FEMALE
+	applymovement OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_FaceCashier
+	waitmovement 0
+	msgbox SaffronCity_BattleHouse_Text_Welcome
+	goto BattleHouse_EventScript_AskFeeAtTrigger
+	return
+
+
+SaffronCity_BattleHouse_EventScript_Cashier::
+	lock
+	faceplayer
+	compare VAR_TEMP_1, 1
+	goto_if_eq SaffronCity_BattleHouse_EventScript_Cashier_2
+SaffronCity_BattleHouse_EventScript_Cashier_1:
+	msgbox SaffronCity_BattleHouse_Text_Welcome
+	goto BattleHouse_EventScript_AskFeeAtCounter
+	return
+
+SaffronCity_BattleHouse_EventScript_Cashier_2:
+	goto BattleHouse_EventScript_AlreadyPaid
+	goto SaffronCity_BattleHouse_EventScript_Cashier_1
 
 
 SaffronCityBattleHouseClerk::
-# 4 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	lock
-# 5 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	faceplayer
-# 6 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	goto_if_set FLAG_0x0B3, SaffronCityBattleHouseClerk_1
-# 10 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	checktrainerflag TRAINER_COOLTRAINER_DUKE
-	goto_if 1, SaffronCityBattleHouseClerk_4
-SaffronCityBattleHouseClerk_3:
-# 18 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	msgbox SaffronCityBattleHouseClerk_Text_3
-# 19 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	release
-	end
-
+	goto_if_set FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE, SaffronCityBattleHouseClerk_2
+	checktrainerflag TRAINER_PLAYER_BRENDAN
+	goto_if 1, SaffronCityBattleHouseClerk_6
+SaffronCityBattleHouseClerk_4:
+	msgbox SaffronCityBattleHouseClerk_Text_4
 SaffronCityBattleHouseClerk_1:
-# 7 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	msgbox SaffronCityBattleHouseClerk_Text_0
-# 8 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	release
 	end
 
 SaffronCityBattleHouseClerk_2:
-# 11 "data/maps/SaffronCity_BattleHouse/scripts.pory"
+	msgbox SaffronCityBattleHouseClerk_Text_0
+	goto SaffronCityBattleHouseClerk_1
+
+SaffronCityBattleHouseClerk_3:
 	msgbox SaffronCityBattleHouseClerk_Text_1
-# 12 "data/maps/SaffronCity_BattleHouse/scripts.pory"
+	checkitemspace ITEM_BRIGHT_POWDER, 1
+	compare VAR_RESULT, FALSE
+	goto_if_eq SaffronCityBattleHouseClerk_14
 	giveitem ITEM_BRIGHT_POWDER, 1
-# 13 "data/maps/SaffronCity_BattleHouse/scripts.pory"
+	setflag FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE
+	msgbox SaffronCityBattleHouseClerk_Text_3
+	goto SaffronCityBattleHouseClerk_1
+
+SaffronCityBattleHouseClerk_5:
+	checktrainerflag TRAINER_COOLTRAINER_DUKE
+	goto_if 1, SaffronCityBattleHouseClerk_9
+	goto SaffronCityBattleHouseClerk_4
+
+SaffronCityBattleHouseClerk_6:
+	checktrainerflag TRAINER_PLAYER_MAY
+	goto_if 1, SaffronCityBattleHouseClerk_5
+	goto SaffronCityBattleHouseClerk_4
+
+SaffronCityBattleHouseClerk_9:
+	checktrainerflag TRAINER_COOLTRAINER_SYLVIA
+	goto_if 1, SaffronCityBattleHouseClerk_3
+	goto SaffronCityBattleHouseClerk_4
+
+SaffronCityBattleHouseClerk_14:
 	msgbox SaffronCityBattleHouseClerk_Text_2
-# 14 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	setflag FLAG_0x0B3
-# 15 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	release
 	end
 
-SaffronCityBattleHouseClerk_4:
-# 10 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	checktrainerflag TRAINER_COOLTRAINER_SYLVIA
-	goto_if 1, SaffronCityBattleHouseClerk_6
-	goto SaffronCityBattleHouseClerk_3
-
-SaffronCityBattleHouseClerk_6:
-# 10 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	checktrainerflag TRAINER_PLAYER_BRENDAN
-	goto_if 1, SaffronCityBattleHouseClerk_8
-	goto SaffronCityBattleHouseClerk_3
-
-SaffronCityBattleHouseClerk_8:
-# 10 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	checktrainerflag TRAINER_PLAYER_MAY
-	goto_if 1, SaffronCityBattleHouseClerk_2
-	goto SaffronCityBattleHouseClerk_3
-
 
 SaffronMay::
-# 24 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	lock
-# 25 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	faceplayer
-# 26 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	trainerbattle_single TRAINER_PLAYER_MAY, MayIntro, MayDefeated
-# 27 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	msgbox MayPostBattle, MSGBOX_AUTOCLOSE
-# 28 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	waitmessage
-# 29 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	release
 	end
 
 
 SaffronBrendan::
-# 35 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	lock
-# 36 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	faceplayer
-# 37 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	trainerbattle_single TRAINER_PLAYER_BRENDAN, BrendanIntro, BrendanDefeated
-# 38 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	msgbox BrendanPostBattle, MSGBOX_AUTOCLOSE
-# 39 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	waitmessage
-# 40 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	release
 	end
 
 
 CoolTrainerDuke::
-# 45 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	lock
-# 46 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	faceplayer
-# 47 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	trainerbattle_single TRAINER_COOLTRAINER_DUKE, DukeIntro, DukeDefeated
-# 48 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	msgbox DukePostBattle, MSGBOX_AUTOCLOSE
-# 49 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	waitmessage
-# 50 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	release
 	end
 
 
 CoolTrainerSylvia::
-# 55 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	lock
-# 56 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	faceplayer
-# 57 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	trainerbattle_single TRAINER_COOLTRAINER_SYLVIA, SylviaIntro, SylviaDefeated
-# 58 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	msgbox SylviaPostBattle, MSGBOX_AUTOCLOSE
-# 59 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	waitmessage
-# 60 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	release
 	end
 
 
 SaffronCityBattleHouseClerk_Text_0:
-# 7 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "Congratulations on completing the\n"
-	.string "SAFFRON CITY BATTLE HOUSE. We\l"
-	.string "hope you enjoy your prize!$"
+	.string "SAFFRON CITY BATTLE HOUSE! We\l"
+	.string "hope you enjoy your prize!\p"
+	.string "Our trainers would love a rematch.\n"
+	.string "They're ready for you every time\l"
+	.string "you visit!$"
 
 SaffronCityBattleHouseClerk_Text_1:
-# 11 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	.string "Congratulations on defeating each of\n"
-	.string "the trainers in the SAFFRON CITY\l"
-	.string "BATTLE HOUSE! Please accept this\l"
-	.string "BRIGHT POWDER as a reward for\l"
-	.string "completing our challenge!$"
+	.string "Congratulations on defeating every\n"
+	.string "trainer in the SAFFRON CITY BATTLE\l"
+	.string "HOUSE! Please accept this BRIGHT\l"
+	.string "POWDER as a reward for completing\l"
+	.string "our challenge!$"
 
 SaffronCityBattleHouseClerk_Text_2:
-# 13 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	.string "We do hope you enjoy your prize!$"
+	.string "Oh, your BAG is full! Please make\n"
+	.string "some room and come back for your\l"
+	.string "prize.$"
 
 SaffronCityBattleHouseClerk_Text_3:
-# 18 "data/maps/SaffronCity_BattleHouse/scripts.pory"
+	.string "We do hope you enjoy your prize!\n"
+	.string "Come back any time for a rematch\l"
+	.string "with our trainers!$"
+
+SaffronCityBattleHouseClerk_Text_4:
+	.string "This is the prize counter! Defeat all\n"
+	.string "four trainers on the court, then\l"
+	.string "come and see me for a fabulous\l"
+	.string "prize!$"
+
+SaffronCity_BattleHouse_Text_Welcome::
 	.string "Welcome to the SAFFRON CITY BATTLE\n"
 	.string "HOUSE! Defeat all four trainers and\l"
-	.string "win a fabulous prize! Fair warning;\l"
-	.string "the trainers in here are tough!$"
+	.string "win a fabulous prize!\p"
+	.string "Fair warning: the trainers in here are\n"
+	.string "tough!$"
 
 MayIntro::
-# 64 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "You're saying I look familiar? Odd.\n"
 	.string "This is my first time in the KANTO\l"
 	.string "region!$"
 
 MayDefeated::
-# 68 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "Wow, you're tough!$"
 
 MayPostBattle::
-# 72 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "You should visit the HOENN region\n"
 	.string "sometime. There are tons of tough\l"
 	.string "trainers and rare POKéMON to catch!$"
 
 BrendanIntro::
-# 76 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "My neighbor and I are on vacation\n"
 	.string "from the HOENN region. Let's see\l"
 	.string "what you got!$"
 
 BrendanDefeated::
-# 80 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "Wow, you're no joke!$"
 
 BrendanPostBattle::
-# 84 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "I wish I could stick around KANTO a\n"
 	.string "bit longer, but I'll need to return\l"
 	.string "to LITTLEROOT TOWN soon.$"
 
 DukeIntro::
-# 88 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "This music is just so catchy!$"
 
 DukeDefeated::
-# 92 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "This tune is gonna be stuck in my\n"
 	.string "head all day!$"
 
 DukePostBattle::
-# 96 "data/maps/SaffronCity_BattleHouse/scripts.pory"
-	.string "You never really get to see this\n"
-	.string "room in regular playthroughs do you?$"
+	.string "This place got a full makeover! A\n"
+	.string "real battle court, a cashier, even\l"
+	.string "a prize counter. So this is where\l"
+	.string "my ¥100 went!$"
 
 SylviaIntro::
-# 100 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "Am I crazy or are those two HOENN\n"
 	.string "trainers super familiar?$"
 
 SylviaDefeated::
-# 104 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "Seriously, that's BRENDAN and MAY\n"
 	.string "from HOENN!$"
 
 SylviaPostBattle::
-# 108 "data/maps/SaffronCity_BattleHouse/scripts.pory"
 	.string "I wonder what those two are doing\n"
 	.string "here in SAFFRON CITY?$"

@@ -1,18 +1,57 @@
-mapscripts CeruleanCity_BattleHouse_MapScripts {}
+# The room, the fee and the rematch rules: docs/owner_notes/2026-12-15_battle_houses.md
+# (the fee itself is data/scripts/battle_house.pory, shared by the houses)
+mapscripts CeruleanCity_BattleHouse_MapScripts {
+    # Once the prize is won, everyone is ready to battle again on each visit
+    MAP_SCRIPT_ON_TRANSITION {
+        if (flag(FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE)) {
+            cleartrainerflag(TRAINER_SCHOOL_KID_SHELLY)
+            cleartrainerflag(TRAINER_KINDLER_KEVIN)
+            cleartrainerflag(TRAINER_GUITARIST_GALE)
+        }
+    }
+}
+
+script CeruleanCity_BattleHouse_EventScript_EntranceTrigger {
+    lockall
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    applymovement(OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_FaceCashier)
+    waitmovement(0)
+    msgbox(CeruleanCity_BattleHouse_Text_Welcome)
+    goto(BattleHouse_EventScript_AskFeeAtTrigger)
+}
+
+script CeruleanCity_BattleHouse_EventScript_Cashier {
+    lock
+    faceplayer
+    if (var(VAR_TEMP_1) == 1) {
+        goto(BattleHouse_EventScript_AlreadyPaid)
+    }
+    msgbox(CeruleanCity_BattleHouse_Text_Welcome)
+    goto(BattleHouse_EventScript_AskFeeAtCounter)
+}
+
+text CeruleanCity_BattleHouse_Text_Welcome {
+    format("Welcome to the CERULEAN CITY BATTLE HOUSE! Defeat all three trainers and win a fabulous prize!\pEvery battle here is a double battle, so you will need at least two POKéMON.")
+}
 
 script CeruleanCityBattleHouseClerk {
     lock
     faceplayer
-    if (flag(FLAG_0x0B4)) {
-        msgbox(format("Congratulations on completing the CERULEAN CITY BATTLE HOUSE! We hope you enjoy your prize!"))
+    if (flag(FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE)) {
+        msgbox(format("Congratulations on completing the CERULEAN CITY BATTLE HOUSE! We hope you enjoy your prize!\pOur trainers would love a rematch. They're ready for you every time you visit!"))
     } elif (defeated(TRAINER_SCHOOL_KID_SHELLY) && defeated(TRAINER_KINDLER_KEVIN) && defeated(TRAINER_GUITARIST_GALE)) {
         msgbox(format("Congratulations on defeating every trainer in the CERULEAN CITY BATTLE HOUSE! Please accept this EXP. SHARE as a reward for completing our challenge!"))
+        checkitemspace(ITEM_EXP_SHARE, 1)
+        if (var(VAR_RESULT) == FALSE) {
+            msgbox(format("Oh, your BAG is full! Please make some room and come back for your prize."))
+            release
+            end
+        }
         giveitem(ITEM_EXP_SHARE, 1)
-        msgbox(format("We do hope you enjoy your prize!"))
-        setflag(FLAG_0x0B4)
+        setflag(FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE)
+        msgbox(format("We do hope you enjoy your prize! Come back any time for a rematch with our trainers!"))
     } else {
-        msgbox(format("Welcome to the CERULEAN CITY BATTLE HOUSE! Defeat all three trainers and win a fabulous prize!"))
-        msgbox(format("Please note that every battle here is a double battle, so you will need at least two POKéMON to compete for the prize. Do you have what it takes?"))
+        msgbox(format("This is the prize counter! Defeat all three trainers on the court, then come and see me for a fabulous prize!"))
     }
     release
     end
@@ -34,8 +73,8 @@ script NonTrainer2 {
     end
 }
 
-script CeruleanCity_BattleHouse_EventScript_FamiliarDesign {
-    msgbox(format("The design of this place looks really familiar, but most people probably never saw it in the originals."), MSGBOX_NPC)
+script CeruleanCity_BattleHouse_EventScript_NewSetup {
+    msgbox(format("Have you seen the new setup? They gutted the old room and painted a proper battle court!\pThe prize counter is a nice touch too. It's ¥100 to get in, but I think it's worth every bit!"), MSGBOX_NPC)
     end
 }
 

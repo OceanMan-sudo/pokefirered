@@ -1,37 +1,32 @@
-# Battle Houses rework (proposal, 15 December 2026)
+# Battle Houses rework (15 December 2026)
 
-**Nothing is in the game yet: waiting for the owner's answers below.** Applies to all three (Cerulean, Saffron, Cinnabar), Saffron first.
+**In the game, not yet tested.** Cerulean and Saffron are complete; Cinnabar has the new room only. The owner will test Cerulean and Saffron.
 
-## What the owner asked for
+## The room (all three houses)
 
-1. Trainers can be battled again once the house's prize has been won.
-2. $100 entrance fee, asked for at a counter on entering.
-3. A new look, maybe with the Pewter Museum tileset: an L-shaped counter near the entrance heading right, a cashier who asks for the fee, the prize giver behind the counter, and the trainers in the room ready to battle.
+17x12, the Pewter Museum's tiles plus white court lines and one counter-edge piece. Own tileset `gTileset_BattleHouse`, made together with the three `map.bin` files by `python3 dev_scripts/battle_house/build.py` (running it again overwrites Porymap edits to these rooms).
 
-## Proposed room (Claude)
+![Room mockup the owner approved](2026-12-15_battle_house_mockup.png)
 
-![Mockup](2026-12-15_battle_house_mockup.png)
+Door mat (12–14, 10), the middle square is the exit; cashier (12, 6); prize giver (11, 4); counter x 10 (rows 1–7) and row 7 (x 10–16); trainers on the court at the left.
 
-17x12, museum tiles; only the white court lines and one counter-edge piece are new. Made by `dev_scripts/battle_house/mockup.py`. Door mat (12–14, 10), cashier (12, 6) facing down, prize giver (11, 4) facing left, counter x 10 (rows 2–7) and row 7 (x 10–16), trainers on the court at the left.
+## Rules (owner)
 
-## Proposed rules (Claude)
+- **$100 to enter, on every visit.** Step triggers at (11, 8–10) ask for it: YES takes ¥100 and walks the player to the cashier; NO or too little money walks him back one step. Talking to the cashier over the counter works too. Battles inside don't charge again; leaving does.
+- **Rematches after the prize.** Until the prize is won, beaten trainers stay beaten. With the prize flag set, entering the house clears its trainers' beaten flags, so each visit allows one battle with each.
+- Prizes already won in a save stay won (same flag numbers). With a full Bag the prize giver now keeps the prize until there is room (Claude; before, it was lost).
+- Rematch prize money is unchanged: the owner was told it beats the fee by far (per visit, Saffron $2,744, Cerulean $2,688) and only answered that $100 is fine.
 
-- Step triggers between the door and the court (3 squares, rows 8–10), like the museum's. YES takes $100; NO or too little money walks the player back.
-- The fee is per visit (a `VAR_TEMP_*`, cleared on leaving, kept through battles and saving inside).
-- Before the prize, beaten trainers stay beaten between visits. Once the prize flag is set, entering the house clears the trainers' flags (as with JANINE), so each visit allows one battle with each.
-- Prize flags stay: 0x0B3 Saffron, 0x0B4 Cerulean, 0x0B8 Cinnabar, so a prize already won stays won.
+## Lines by Claude (owner asked for the two old-room lines to be about the new setup)
 
-## Prize money per visit at the current teams
-
-| House | Payout | 
+| Who | Line |
 |---|---|
-| Saffron | DUKE 1224, SYLVIA 1224, BRENDAN 148, MAY 148 = $2,744 |
-| Cerulean (doubles) | SHELLY 640, KEVIN 1024, GALE 1024 = $2,688 |
+| Saffron, DUKE after the battle | This place got a full makeover! A real battle court, a cashier, even a prize counter. So this is where my ¥100 went! |
+| Cerulean, SUPER NERD (15, 9) | Have you seen the new setup? They gutted the old room and painted a proper battle court! / The prize counter is a nice touch too. It's ¥100 to get in, but I think it's worth every bit! |
 
-## Open questions
+The cashier's and prize giver's lines are adapted from the old clerk's.
 
-- Is the room right, and is it the same for all three houses?
-- Is the fee charged on every visit, and is the rematch money fine?
-- Cinnabar has no trainers (BUG-03): give it the room now, or wait for a team list?
-- Saffron's trainers (levels 34–37): keep the teams or rework them?
-- Lines that mention the old room need new ones: Saffron's DUKE ("You never really get to see this room in regular playthroughs do you?") and Cerulean's SUPER NERD ("The design of this place looks really familiar…").
+## Still to come
+
+- **Saffron's trainers:** the owner is replacing them entirely (next). Their names are in three places in the house's `scripts.pory`: the entry script, the prize giver and their own scripts.
+- **Cinnabar:** when the Kanto pass gets there. It has the room and its old clerk at the prize counter, with no cashier and no fee, because it has no trainers (BUG-03).

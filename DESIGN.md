@@ -464,7 +464,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Macho Brace | Celadon Vitamin House |
 | Nest Ball | Item ball in Fuchsia City |
 | Enigma Berry | A woman on Cinnabar Island |
-| Shell Bell | Cerulean Battle House prize |
+| Exp. Share | Cerulean Battle House prize |
 | Bright Powder | Saffron Battle House prize |
 | Choice Band | Cinnabar Battle House (faulty, see BUG-03) |
 
@@ -501,7 +501,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Viridian House of Nuzlocke | Rare Candies, Mr. Nuzlocke, rules signs | In use |
 | Pewter Berry House | Berry shop | In use |
 | Cerulean "Always Been Here" house | Joke house: the HIKER and a woman ("sometimes a house is just a house") at the table; the move relearner was removed on 1 December | In use |
-| Cerulean Battle House | 3 trainers, Shell Bell | In use |
+| Cerulean Battle House | 3 trainers, Exp. Share | In use |
 | Vermilion Berry House | Berry shop | In use |
 | Vermilion Fossil House | Fossil revival | In use |
 | `NewMap1` (Vermilion) | Surge fan, truck rumour | Reachable; placeholder name |
@@ -576,6 +576,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); the S.S. ANNE fight's EEVEE is level 23 (3 December). Pokémon Tower (5 December): Pidgeotto 28, Element 1 27, Eevee 28, Kadabra 26, starter 29 (second form) with a Sitrus Berry, Pidgeotto with a Shell Bell; movesets in [CHANGELOG.md](CHANGELOG.md#trainers). **Element 1** is a fifth team member from the Pokémon Tower on, chosen by the player's starter: Bulbasaur → Krabby, Charmander → Exeggcute, Squirtle → Growlithe; it is fully evolved from Silph Co. on (15 December), where EEVEE is JOLTEON, FLAREON or VAPOREON (player chose Bulbasaur, Charmander, Squirtle). His later teams and the Champion are unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
 
 ### Other additions
+- **Battle Houses** (15 December, [notes](docs/owner_notes/2026-12-15_battle_houses.md)): ¥100 to enter on every visit; win the prize by beating everyone, then each visit allows a rematch with every trainer. Cinnabar's has only the new room so far.
 - **Cerulean Battle House** (levels 15–16, double battles): School Kid Shelly (Shellder, Smoochum), Kindler Kevin (Houndour, Magby), Guitarist Gale (Pikachu, Elekid).
 - **Saffron Battle House** (levels 34–37): Brendan, May, Cooltrainer Duke, Cooltrainer Sylvia.
 - **Saffron Fighting Dojo** (15 December, [notes](docs/owner_notes/2026-12-15_fighting_dojo.md)): levels 34–37, all holding a Black Belt; Koichi has Hitmonlee, Hitmonchan and Hitmontop; the prize is one of those three at level 30, holding a Black Belt.

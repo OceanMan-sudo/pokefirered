@@ -66,6 +66,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 **Status (2026-11-27):** Deferred. You plan to change this room later.
 
 - **1 December:** its clerk still checks the three **Cerulean** Battle House trainers (by trainer number). When those became SHELLY, KEVIN and GALE, the old names broke the build; the clerk now uses the new names, so it behaves exactly as before.
+- **15 December:** the room has the new Battle House design, with no fee until it has trainers. Entering the Cerulean house after winning its prize now clears those trainers' beaten flags, so the Cinnabar clerk gives the Choice Band only if you come after beating them without re-entering.
 
 - **Where:** `data/maps/CinnabarIsland_BattleHouse/scripts.pory`.
 - **Confirmed:** The house has a clerk but no trainers. The clerk checks the three **Cerulean** trainers (Jamie, Rogan, Jones). The prize message says "CERULEAN CITY" and "SHELL BELL" but gives a **Choice Band**.

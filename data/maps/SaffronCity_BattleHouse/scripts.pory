@@ -1,25 +1,63 @@
-mapscripts SaffronCity_BattleHouse_MapScripts{}
+# The room, the fee and the rematch rules: docs/owner_notes/2026-12-15_battle_houses.md
+# (the fee itself is data/scripts/battle_house.pory, shared by the houses)
+mapscripts SaffronCity_BattleHouse_MapScripts {
+    # Once the prize is won, everyone is ready to battle again on each visit
+    MAP_SCRIPT_ON_TRANSITION {
+        if (flag(FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE)) {
+            cleartrainerflag(TRAINER_PLAYER_BRENDAN)
+            cleartrainerflag(TRAINER_PLAYER_MAY)
+            cleartrainerflag(TRAINER_COOLTRAINER_DUKE)
+            cleartrainerflag(TRAINER_COOLTRAINER_SYLVIA)
+        }
+    }
+}
+
+script SaffronCity_BattleHouse_EventScript_EntranceTrigger {
+    lockall
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    applymovement(OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_FaceCashier)
+    waitmovement(0)
+    msgbox(SaffronCity_BattleHouse_Text_Welcome)
+    goto(BattleHouse_EventScript_AskFeeAtTrigger)
+}
+
+script SaffronCity_BattleHouse_EventScript_Cashier {
+    lock
+    faceplayer
+    if (var(VAR_TEMP_1) == 1) {
+        goto(BattleHouse_EventScript_AlreadyPaid)
+    }
+    msgbox(SaffronCity_BattleHouse_Text_Welcome)
+    goto(BattleHouse_EventScript_AskFeeAtCounter)
+}
+
+text SaffronCity_BattleHouse_Text_Welcome {
+    format("Welcome to the SAFFRON CITY BATTLE HOUSE! Defeat all four trainers and win a fabulous prize!\pFair warning: the trainers in here are tough!")
+}
 
 script SaffronCityBattleHouseClerk {
     lock
     faceplayer
-    if (flag(FLAG_0x0B3)) {
-        msgbox(format("Congratulations on completing the SAFFRON CITY BATTLE HOUSE. We hope you enjoy your prize!"))
-    release 
-    end}
-    elif ((defeated(TRAINER_COOLTRAINER_DUKE)) && (defeated(TRAINER_COOLTRAINER_SYLVIA)) && (defeated(TRAINER_PLAYER_BRENDAN)) && (defeated(TRAINER_PLAYER_MAY))){
-    msgbox(format("Congratulations on defeating each of the trainers in the SAFFRON CITY BATTLE HOUSE! Please accept this BRIGHT POWDER as a reward for completing our challenge!"))
-            giveitem(ITEM_BRIGHT_POWDER, 1)
-msgbox(format("We do hope you enjoy your prize!"))
-        setflag(FLAG_0x0B3)
-        release
-        end }
-else {
-    msgbox(format("Welcome to the SAFFRON CITY BATTLE HOUSE! Defeat all four trainers and win a fabulous prize! Fair warning; the trainers in here are tough!"))
+    if (flag(FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE)) {
+        msgbox(format("Congratulations on completing the SAFFRON CITY BATTLE HOUSE! We hope you enjoy your prize!\pOur trainers would love a rematch. They're ready for you every time you visit!"))
+    } elif (defeated(TRAINER_PLAYER_BRENDAN) && defeated(TRAINER_PLAYER_MAY) && defeated(TRAINER_COOLTRAINER_DUKE) && defeated(TRAINER_COOLTRAINER_SYLVIA)) {
+        msgbox(format("Congratulations on defeating every trainer in the SAFFRON CITY BATTLE HOUSE! Please accept this BRIGHT POWDER as a reward for completing our challenge!"))
+        checkitemspace(ITEM_BRIGHT_POWDER, 1)
+        if (var(VAR_RESULT) == FALSE) {
+            msgbox(format("Oh, your BAG is full! Please make some room and come back for your prize."))
+            release
+            end
+        }
+        giveitem(ITEM_BRIGHT_POWDER, 1)
+        setflag(FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE)
+        msgbox(format("We do hope you enjoy your prize! Come back any time for a rematch with our trainers!"))
+    } else {
+        msgbox(format("This is the prize counter! Defeat all four trainers on the court, then come and see me for a fabulous prize!"))
+    }
     release
     end
 }
-}
+
 script SaffronMay{
     lock
     faceplayer
@@ -94,7 +132,7 @@ text DukeDefeated {
 }
 
 text DukePostBattle {
-    format("You never really get to see this room in regular playthroughs do you?")
+    format("This place got a full makeover! A real battle court, a cashier, even a prize counter. So this is where my ¥100 went!")
 }
 
 text SylviaIntro {
