@@ -39,7 +39,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | EVERSTONE | Route 10 Pokemon Center 1F (given or found (script)) |
 | FOCUS BAND | Celadon City Department Store 5F (shop); Viridian City House Of Nuzlocke (given or found (script)) |
 | LUCKY EGG | Route 11 (given or found (script)) |
-| SCOPE LENS | **nowhere yet** |
+| SCOPE LENS | Silph Co 6F (item ball) |
 | METAL COAT | Celadon City Department Store 4F (shop); Celadon City Game Corner Prize Room (Game Corner prize); Five Island Memorial Pillar (item ball) |
 | LEFTOVERS | Route 12 (hidden); Route 16 (hidden) |
 | DRAGON SCALE | Celadon City Department Store 4F (shop); Route 12 North Entrance 2F (given or found (script)); Six Island Water Path (item ball) |
@@ -59,7 +59,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | CHARCOAL | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | DRAGON FANG | Celadon City Game Corner Prize Room (Game Corner prize); Route 12 (item ball) |
 | SILK SCARF | Celadon City Game Corner Prize Room (Game Corner prize); Five Island Lost Cave Room 10 (item ball); Route 8 Farmhouse (item ball) |
-| UP-GRADE | Celadon City Department Store 4F (shop); Five Island Rocket Warehouse (item ball); Silph Co 6F (item ball) |
+| UP-GRADE | Celadon City Department Store 4F (shop); Five Island Rocket Warehouse (item ball) |
 | SHELL BELL | Celadon City Department Store 5F (shop) |
 | SEA INCENSE | Five Island Lost Cave Room 12 (item ball) |
 | LAX INCENSE | Five Island Lost Cave Room 11 (item ball) |

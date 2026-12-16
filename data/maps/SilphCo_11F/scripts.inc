@@ -4,7 +4,7 @@
 .set LOCALID_JAMES,    7
 .set LOCALID_MEOWTH,   8
 
-@ JESSIE & JAMES at the door: 0 = not met this visit, 1 = blocking the way (player could not double battle), 2 = done
+@ JESSIE, JAMES and MEOWTH: 0 = not met, 1 = blocking the way (player could not double battle, or lost), 2 = done
 .set ROCKET_TRIO_STATE, VAR_TEMP_2
 
 SilphCo_11F_MapScripts::
@@ -16,26 +16,37 @@ SilphCo_11F_OnLoad::
 	call_if_unset FLAG_SILPH_11F_DOOR, EventScript_Close11FDoor
 	end
 
-@ JESSIE, JAMES and MEOWTH guard the door to GIOVANNI (owner, 15 December 2026; docs/owner_notes/2026-12-15_silph_co.md).
-@ Hidden by FLAG_TEMP_1 until the player steps into the open doorway (row 17).
+@ JESSIE, JAMES and MEOWTH stop the player in the left room (owner, 15 December 2026; docs/owner_notes/2026-12-15_silph_co.md).
+@ The scene starts on row 10 (x 0-2). They come up from row 17, out of sight, and block row 11. It can't be
+@ row 13: the text box covers everything from row 12 down while the player stands on row 10.
 SilphCo_11F_OnTransition::
 	setflag FLAG_TEMP_1
+	call_if_set FLAG_MET_ROCKET_TRIO_SILPH, SilphCo_11F_EventScript_RocketTrioStillHere
 	call_if_defeated TRAINER_ROCKET_DUO_SILPH, SilphCo_11F_EventScript_RocketTrioGone
 	call_if_ge VAR_MAP_SCENE_SILPH_CO_11F, 1, SilphCo_11F_EventScript_RocketTrioGone
 	end
 
-SilphCo_11F_EventScript_RocketTrioGone::
-	setvar ROCKET_TRIO_STATE, 2
+SilphCo_11F_EventScript_RocketTrioStillHere::
+	setvar ROCKET_TRIO_STATE, 1
+	clearflag FLAG_TEMP_1
+	setobjectxyperm LOCALID_JESSIE, 0, 11
+	setobjectxyperm LOCALID_MEOWTH, 1, 11
+	setobjectxyperm LOCALID_JAMES, 2, 11
 	return
 
+SilphCo_11F_EventScript_RocketTrioGone::
+	setvar ROCKET_TRIO_STATE, 2
+	setflag FLAG_TEMP_1
+	return
+
+@ The floor's music keeps playing until the battle starts (owner, 15 December)
 SilphCo_11F_EventScript_RocketTrioTrigger::
 	lockall
 	playse SE_PIN
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
 	waitmovement 0
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
-	playbgm MUS_ENCOUNTER_ROCKET, 0
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox SilphCo_11F_Text_RocketTrioTrouble
 	playse SE_SELECT
@@ -46,8 +57,9 @@ SilphCo_11F_EventScript_RocketTrioTrigger::
 	clearflag FLAG_TEMP_1
 	addobject LOCALID_JESSIE
 	addobject LOCALID_JAMES
-	applymovement LOCALID_JESSIE, SilphCo_11F_Movement_JessieEnter
-	applymovement LOCALID_JAMES, SilphCo_11F_Movement_JamesEnter
+	applymovement LOCALID_JESSIE, SilphCo_11F_Movement_RocketEnter
+	applymovement LOCALID_JAMES, SilphCo_11F_Movement_RocketEnter
+	waitmovement LOCALID_JESSIE
 	waitmovement LOCALID_JAMES
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox SilphCo_11F_Text_RocketTrioMotto1
@@ -75,18 +87,16 @@ SilphCo_11F_EventScript_RocketTrioTrigger::
 	playse SE_SELECT
 	closemessage
 	addobject LOCALID_MEOWTH
-	applymovement LOCALID_MEOWTH, SilphCo_11F_Movement_MeowthEnter
+	applymovement LOCALID_MEOWTH, SilphCo_11F_Movement_RocketEnter
 	waitmovement LOCALID_MEOWTH
 	textcolor NPC_TEXT_COLOR_MON
 	msgbox SilphCo_11F_Text_RocketTrioMeowth
 	playse SE_SELECT
-	closemessage
-	applymovement LOCALID_MEOWTH, SilphCo_11F_Movement_MeowthJoin
-	waitmovement LOCALID_MEOWTH
-	@ Their new places are kept, so they still block the way if the player walks off and comes back
 	copyobjectxytoperm LOCALID_JESSIE
 	copyobjectxytoperm LOCALID_JAMES
 	copyobjectxytoperm LOCALID_MEOWTH
+	setflag FLAG_MET_ROCKET_TRIO_SILPH
+	setvar ROCKET_TRIO_STATE, 1
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox SilphCo_11F_Text_RocketTrioTwerp
 	playse SE_SELECT
@@ -96,40 +106,34 @@ SilphCo_11F_EventScript_RocketTrioTrigger::
 	goto SilphCo_11F_EventScript_RocketTrioBattle
 	end
 
-@ Coming back (or talking to them) while they block the way
-SilphCo_11F_EventScript_RocketTrioTriggerAgain::
+@ Talking to any of them while they block the way
 SilphCo_11F_EventScript_RocketTrio::
 	lockall
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
-	waitmovement 0
-	playbgm MUS_ENCOUNTER_ROCKET, 0
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox SilphCo_11F_Text_RocketTrioAgain
 	playse SE_SELECT
 	goto SilphCo_11F_EventScript_RocketTrioBattle
 	end
 
-@ The party is checked here rather than by trainerbattle, so that the map music comes back after a refusal.
-@ JESSIE's local ID is passed because a step trigger starts this (BUG-22).
+@ JESSIE's local ID is passed because a step trigger can start this (BUG-22)
 SilphCo_11F_EventScript_RocketTrioBattle::
 	special HasEnoughMonsForDoubleBattle
 	goto_if_ne VAR_RESULT, PLAYER_HAS_TWO_USABLE_MONS, SilphCo_11F_EventScript_RocketTrioNotEnough
 	textcolor NPC_TEXT_COLOR_MON
-	trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT_DOUBLE_NO_MUSIC, TRAINER_ROCKET_DUO_SILPH, LOCALID_JESSIE, SilphCo_11F_Text_RocketTrioIntro, SilphCo_11F_Text_RocketTrioDefeat, SilphCo_11F_Text_RocketTrioNotEnough, SilphCo_11F_EventScript_RocketTrioBeaten
+	trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT_DOUBLE, TRAINER_ROCKET_DUO_SILPH, LOCALID_JESSIE, SilphCo_11F_Text_RocketTrioIntro, SilphCo_11F_Text_RocketTrioDefeat, SilphCo_11F_Text_RocketTrioNotEnough, SilphCo_11F_EventScript_RocketTrioBeaten
 	textcolor NPC_TEXT_COLOR_DEFAULT
 	releaseall
 	end
 
 SilphCo_11F_EventScript_RocketTrioNotEnough::
-	setvar ROCKET_TRIO_STATE, 1
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox SilphCo_11F_Text_RocketTrioNotEnough
 	closemessage
-	fadedefaultbgm
 	textcolor NPC_TEXT_COLOR_DEFAULT
 	releaseall
 	end
 
+@ They leave upwards past the player, who stands on row 10: whoever is in the player's column goes round
 SilphCo_11F_EventScript_RocketTrioBeaten::
 	lockall
 	setvar ROCKET_TRIO_STATE, 2
@@ -142,9 +146,10 @@ SilphCo_11F_EventScript_RocketTrioBeaten::
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox SilphCo_11F_Text_RocketTrioBlastOff
 	closemessage
-	applymovement LOCALID_JESSIE, SilphCo_11F_Movement_JessieExit
-	applymovement LOCALID_JAMES, SilphCo_11F_Movement_JamesExit
-	applymovement LOCALID_MEOWTH, SilphCo_11F_Movement_MeowthExit
+	getplayerxy VAR_0x8004, VAR_0x8005
+	call_if_eq VAR_0x8004, 0, SilphCo_11F_EventScript_RocketTrioExitPlayerLeft
+	call_if_eq VAR_0x8004, 1, SilphCo_11F_EventScript_RocketTrioExitPlayerMiddle
+	call_if_eq VAR_0x8004, 2, SilphCo_11F_EventScript_RocketTrioExitPlayerRight
 	waitmovement LOCALID_JESSIE
 	waitmovement LOCALID_JAMES
 	waitmovement LOCALID_MEOWTH
@@ -155,40 +160,26 @@ SilphCo_11F_EventScript_RocketTrioBeaten::
 	releaseall
 	end
 
-@ They start out of sight, left of GIOVANNI at (6, 11). JESSIE: (5, 11) to (5, 15)
-SilphCo_11F_Movement_JessieEnter::
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	step_end
+SilphCo_11F_EventScript_RocketTrioExitPlayerLeft::
+	applymovement LOCALID_JESSIE, SilphCo_11F_Movement_RocketExitRightThenUp
+	applymovement LOCALID_JAMES, SilphCo_11F_Movement_RocketExitUp
+	applymovement LOCALID_MEOWTH, SilphCo_11F_Movement_RocketExitUpThenLeft
+	return
 
-@ JAMES: (5, 10) to (6, 15)
-SilphCo_11F_Movement_JamesEnter::
-	walk_down
-	walk_down
-	walk_right
-	walk_down
-	walk_down
-	walk_down
-	step_end
+SilphCo_11F_EventScript_RocketTrioExitPlayerMiddle::
+	applymovement LOCALID_JESSIE, SilphCo_11F_Movement_RocketExitUpThenRight
+	applymovement LOCALID_JAMES, SilphCo_11F_Movement_RocketExitUp
+	applymovement LOCALID_MEOWTH, SilphCo_11F_Movement_RocketExitLeftThenUp
+	return
 
-@ MEOWTH: (5, 11) to (5, 13), above JESSIE so he can be seen
-SilphCo_11F_Movement_MeowthEnter::
-	walk_down
-	walk_down
-	step_end
+SilphCo_11F_EventScript_RocketTrioExitPlayerRight::
+	applymovement LOCALID_JESSIE, SilphCo_11F_Movement_RocketExitUp
+	applymovement LOCALID_JAMES, SilphCo_11F_Movement_RocketExitLeftThenUp
+	applymovement LOCALID_MEOWTH, SilphCo_11F_Movement_RocketExitUpThenRight
+	return
 
-@ then beside JAMES at (7, 15)
-SilphCo_11F_Movement_MeowthJoin::
-	walk_down
-	walk_right
-	walk_right
-	walk_down
-	step_end
-
-@ All three leave in single file up column 5, past GIOVANNI
-SilphCo_11F_Movement_JessieExit::
+@ Row 17 to row 11
+SilphCo_11F_Movement_RocketEnter::
 	walk_up
 	walk_up
 	walk_up
@@ -197,24 +188,59 @@ SilphCo_11F_Movement_JessieExit::
 	walk_up
 	step_end
 
-@ JAMES: (6, 15) to (5, 10)
-SilphCo_11F_Movement_JamesExit::
-	walk_up
-	walk_up
-	walk_up
-	walk_left
-	walk_up
-	walk_up
+@ Row 11 to row 4, out of sight above the player
+SilphCo_11F_Movement_RocketExitUp::
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
 	step_end
 
-@ MEOWTH: (7, 15) to (5, 11)
-SilphCo_11F_Movement_MeowthExit::
-	walk_up
-	walk_left
-	walk_left
-	walk_up
-	walk_up
-	walk_up
+SilphCo_11F_Movement_RocketExitUpThenLeft::
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	step_end
+
+SilphCo_11F_Movement_RocketExitUpThenRight::
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	step_end
+
+SilphCo_11F_Movement_RocketExitLeftThenUp::
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	step_end
+
+SilphCo_11F_Movement_RocketExitRightThenUp::
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
 	step_end
 
 SilphCo_11F_EventScript_President::

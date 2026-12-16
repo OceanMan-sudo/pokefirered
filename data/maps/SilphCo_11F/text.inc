@@ -77,23 +77,23 @@ SilphCo_11F_Text_RocketTrioTrouble::
     .string "Prepare for trouble!$"
 
 SilphCo_11F_Text_RocketTrioDouble::
-    .string "And make it double!$"
+    .string "Make it double!$"
 
+@ The motto: one box per line. 1-4 are the rhyming lines, 5-6 their names, 7-8 the closing lines.
+@ At most about 34 letters per line of text; \n starts the second line, $ ends the box.
 SilphCo_11F_Text_RocketTrioMotto1::
-    .string "JESSIE: To seize this tower, floor\n"
-    .string "by floor!$"
+    .string "To seize this tower, floor by\n"
+    .string "floor!$"
 
 SilphCo_11F_Text_RocketTrioMotto2::
-    .string "JAMES: And put a lock on every\n"
-    .string "door!$"
+    .string "To put a lock on every door!$"
 
 SilphCo_11F_Text_RocketTrioMotto3::
-    .string "JESSIE: To crush all twerps who\n"
-    .string "dare to climb!$"
+    .string "To crush all twerps who dare to\n"
+    .string "climb!$"
 
 SilphCo_11F_Text_RocketTrioMotto4::
-    .string "JAMES: And make them late for\n"
-    .string "dinnertime!$"
+    .string "To make them late for dinnertime!$"
 
 SilphCo_11F_Text_RocketTrioMotto5::
     .string "JESSIE!$"
@@ -102,15 +102,15 @@ SilphCo_11F_Text_RocketTrioMotto6::
     .string "JAMES!$"
 
 SilphCo_11F_Text_RocketTrioMotto7::
-    .string "JESSIE: TEAM ROCKET stands at the\n"
-    .string "very top!$"
+    .string "TEAM ROCKET stands at the very\n"
+    .string "top!$"
 
 SilphCo_11F_Text_RocketTrioMotto8::
-    .string "JAMES: So turn around now, or get\n"
-    .string "ready to drop!$"
+    .string "So turn around now, or get ready\n"
+    .string "to drop!$"
 
 SilphCo_11F_Text_RocketTrioMeowth::
-    .string "MEOWTH: Meowth! That's right!$"
+    .string "Meowth! That's right!$"
 
 SilphCo_11F_Text_RocketTrioTwerp::
     .string "JESSIE: First the GAME CORNER,\n"
@@ -144,8 +144,8 @@ SilphCo_11F_Text_RocketTrioOver::
     .string "us, JAMES…$"
 
 SilphCo_11F_Text_RocketTrioBoss::
-    .string "JAMES: But the BOSS is right\n"
-    .string "through there!\p"
+    .string "JAMES: But the BOSS is just behind\n"
+    .string "that door!\p"
     .string "He'll stop you, twerp!$"
 
 SilphCo_11F_Text_RocketTrioBlastOff::
