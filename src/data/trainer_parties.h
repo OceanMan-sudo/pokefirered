@@ -6218,87 +6218,120 @@ static const struct TrainerMonItemCustomMoves sParty_RivalPokemonTowerCharmander
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_RivalSilphSquirtle[] = {
+// Silph Co. 7F, player chose CHARMANDER (owner, 15 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_RivalSilphSquirtle[] = {
     {
         .iv = 100,
-        .lvl = 37,
+        .lvl = 43,
         .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHELL_BELL,
+        .moves = {MOVE_AIR_SLASH, MOVE_QUICK_ATTACK, MOVE_TAILWIND, MOVE_FEATHER_DANCE},
     },
     {
         .iv = 100,
-        .lvl = 38,
-        .species = SPECIES_GROWLITHE,
-    },
-    {
-        .iv = 100,
-        .lvl = 35,
-        .species = SPECIES_EXEGGCUTE,
-    },
-    {
-        .iv = 100,
-        .lvl = 35,
+        .lvl = 42,
         .species = SPECIES_ALAKAZAM,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYCHIC, MOVE_FAE_VOICE, MOVE_SHOCK_WAVE, MOVE_RECOVER},
+    },
+    {
+        .iv = 100,
+        .lvl = 42,
+        .species = SPECIES_FLAREON,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_FLAMETHROWER, MOVE_CRUNCH, MOVE_FIRE_SPIN, MOVE_WILL_O_WISP},
+    },
+    {
+        .iv = 100,
+        .lvl = 41,
+        .species = SPECIES_EXEGGUTOR,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_EXTRASENSORY, MOVE_STOMP},
     },
     {
         .iv = 150,
-        .lvl = 40,
+        .lvl = 45,
         .species = SPECIES_BLASTOISE,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SURF, MOVE_IRON_DEFENSE, MOVE_FLASH_CANNON, MOVE_BULLDOZE},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_RivalSilphBulbasaur[] = {
+// Silph Co. 7F, player chose SQUIRTLE (owner, 15 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_RivalSilphBulbasaur[] = {
     {
         .iv = 100,
-        .lvl = 37,
+        .lvl = 43,
         .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHELL_BELL,
+        .moves = {MOVE_AIR_SLASH, MOVE_QUICK_ATTACK, MOVE_TAILWIND, MOVE_FEATHER_DANCE},
     },
     {
         .iv = 100,
-        .lvl = 38,
-        .species = SPECIES_GYARADOS,
-    },
-    {
-        .iv = 100,
-        .lvl = 35,
-        .species = SPECIES_GROWLITHE,
-    },
-    {
-        .iv = 100,
-        .lvl = 35,
+        .lvl = 42,
         .species = SPECIES_ALAKAZAM,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYCHIC, MOVE_FAE_VOICE, MOVE_SHOCK_WAVE, MOVE_RECOVER},
+    },
+    {
+        .iv = 100,
+        .lvl = 42,
+        .species = SPECIES_VAPOREON,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_MUDDY_WATER, MOVE_AURORA_BEAM, MOVE_HAZE, MOVE_REST},
+    },
+    {
+        .iv = 100,
+        .lvl = 41,
+        .species = SPECIES_ARCANINE,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED, MOVE_SNARL, MOVE_MORNING_SUN},
     },
     {
         .iv = 150,
-        .lvl = 40,
+        .lvl = 45,
         .species = SPECIES_VENUSAUR,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_EARTHQUAKE, MOVE_SLEEP_POWDER, MOVE_SLUDGE},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_RivalSilphCharmander[] = {
+// Silph Co. 7F, player chose BULBASAUR (owner, 15 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_RivalSilphCharmander[] = {
     {
         .iv = 100,
-        .lvl = 37,
+        .lvl = 43,
         .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHELL_BELL,
+        .moves = {MOVE_AIR_SLASH, MOVE_QUICK_ATTACK, MOVE_TAILWIND, MOVE_FEATHER_DANCE},
     },
     {
         .iv = 100,
-        .lvl = 38,
-        .species = SPECIES_EXEGGCUTE,
-    },
-    {
-        .iv = 100,
-        .lvl = 35,
-        .species = SPECIES_GYARADOS,
-    },
-    {
-        .iv = 100,
-        .lvl = 35,
+        .lvl = 42,
         .species = SPECIES_ALAKAZAM,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYCHIC, MOVE_FAE_VOICE, MOVE_SHOCK_WAVE, MOVE_RECOVER},
+    },
+    {
+        .iv = 100,
+        .lvl = 42,
+        .species = SPECIES_JOLTEON,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_PIN_MISSILE, MOVE_THUNDER_WAVE, MOVE_SHADOW_BALL},
+    },
+    {
+        .iv = 100,
+        .lvl = 41,
+        .species = SPECIES_KINGLER,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_CRABHAMMER, MOVE_IRON_HEAD, MOVE_MUD_SHOT, MOVE_DIVE},
     },
     {
         .iv = 150,
-        .lvl = 40,
+        .lvl = 45,
         .species = SPECIES_CHARIZARD,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_FLAMETHROWER, MOVE_DRAGON_RAGE, MOVE_FIRE_SPIN, MOVE_STEEL_WING},
     },
 };
 
