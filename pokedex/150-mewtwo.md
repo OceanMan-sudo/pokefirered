@@ -112,11 +112,11 @@ Does not evolve.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
-| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
+| Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
-| Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
+| Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 
@@ -129,4 +129,4 @@ None.
 - **Abilities:** Pressure → Intimidate
 - **Level-up moves:** rebuilt; added Focus Blast, Dark Pulse, Psycho Power, Nasty Plot, Ancientpower, Aura Sphere
 - **TMs and HMs:** added HM01 Cut, HM02 Fly, HM03 Surf, HM08 Dive, TM20 Thunder Wave, TM21 Poison Jab, TM43 Bulldoze, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM48 Skill Swap, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Thunderpunch, Trick; removed Thunder Wave

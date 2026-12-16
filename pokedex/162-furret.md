@@ -89,6 +89,7 @@ Not found in the wild in FireRed. Evolve Sentret.
 | Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
@@ -107,4 +108,4 @@ See the first stage of its family.
 - **Abilities:** Run Away or Keen Eye → Pickup or Technician
 - **Level-up moves:** rebuilt; added Foresight, Agility, Rollout, Baton Pass, Hyper Voice, Double-Edge, Belly Drum
 - **TMs and HMs:** removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Seed Bomb, Shadow Claw, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Seed Bomb, Shadow Claw, Thunderpunch, Trick

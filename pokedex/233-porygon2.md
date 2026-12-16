@@ -80,7 +80,7 @@ Not found in the wild in FireRed. Evolve Porygon.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 
@@ -93,4 +93,4 @@ See the first stage of its family.
 - **Abilities:** Trace → Trace or Download
 - **Level-up moves:** rebuilt; added Signal Beam, Sharpen, Magic Coat, Hyper Beam; removed Defense Curl
 - **TMs and HMs:** added TM20 Thunder Wave; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind, Trick; removed Thunder Wave

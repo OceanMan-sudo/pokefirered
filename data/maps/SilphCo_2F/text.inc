@@ -8,65 +8,67 @@ SilphCo_2F_Text_ConnorDefeat::
 
 SilphCo_2F_Text_ConnorPostBattle::
     .string "I work for both SILPH and TEAM\n"
-    .string "ROCKET.$"
+    .string "ROCKET.\p"
+    .string "I'm playing both sides!$"
 
 SilphCo_2F_Text_JerryIntro::
-    .string "It's off-limits here!\n"
-    .string "Go home!$"
+    .string "Well, first of all, through science\n"
+    .string "all things are possible!$"
 
 SilphCo_2F_Text_JerryDefeat::
-    .string "You're good.$"
+    .string "Jot that down.$"
 
 SilphCo_2F_Text_JerryPostBattle::
-    .string "Can you solve the maze in here?\n"
-    .string "It's not easy, I tell you!$"
+    .string "Well, first of all, through science\n"
+    .string "all things are possible, so jot\l"
+    .string "that down!$"
 
 SilphCo_2F_Text_Grunt1Intro::
-    .string "No kids are allowed in here!$"
+    .string "Can I offer you a nice egg in\n"
+    .string "this trying time?$"
 
 SilphCo_2F_Text_Grunt1Defeat::
-    .string "Tough!$"
+    .string "What's your problem?$"
 
 SilphCo_2F_Text_Grunt1PostBattle::
-    .string "Diamond-shaped tiles are teleport\n"
-    .string "blocks.\p"
-    .string "They're transporters for this\n"
-    .string "high-tech building.$"
+    .string "Oh no! I dropped my monster\n"
+    .string "POKé BALL for my magnum POKéMON!$"
 
 SilphCo_2F_Text_Grunt2Intro::
-    .string "Hey, kid!\n"
-    .string "What are you wandering here for?$"
+    .string "Get a job? Oh, sure!\n"
+    .string "“Get a job,” he says!$"
 
 SilphCo_2F_Text_Grunt2Defeat::
-    .string "I goofed!$"
+    .string "Get a job?$"
 
 SilphCo_2F_Text_Grunt2PostBattle::
-    .string "SILPH CO. will be associated with\n"
-    .string "TEAM ROCKET!$"
+    .string "Why don't I strap on my job helmet\n"
+    .string "and squeeze down into a job cannon\p"
+    .string "and fire off into JOBLAND, where\n"
+    .string "jobs grow on little jobbies?$"
 
-Text_ThunderWaveTeach::
-    .string "Eeek!\n"
-    .string "No! Stop! Help!\p"
-    .string "Oh, you're not with TEAM ROCKET.\n"
-    .string "I'm sorry, I thought…\p"
-    .string "Will you forgive me if I teach\n"
-    .string "you the THUNDER WAVE technique?$"
+Text_TrickTeach::
+    .string "Some of my own coworkers told me\n"
+    .string "they were on our side…\p"
+    .string "Then they turned out to be working\n"
+    .string "for TEAM ROCKET! They tricked me!\p"
+    .string "Oh, I wish I could trick them right\n"
+    .string "back…\p"
+    .string "Say, why don't I teach one of your\n"
+    .string "POKéMON to use TRICK?$"
 
-Text_ThunderWaveDeclined::
-    .string "Oh…\n"
-    .string "But THUNDER WAVE is convenient…$"
+Text_TrickDeclined::
+    .string "Oh… But wouldn't it feel good to\n"
+    .string "trick a trickster?$"
 
-Text_ThunderWaveWhichMon::
-    .string "Which POKéMON should I teach\n"
-    .string "THUNDER WAVE?$"
+Text_TrickWhichMon::
+    .string "Which POKéMON should learn TRICK?$"
 
-Text_ThunderWaveTaught::
-    .string "THUNDER WAVE causes paralysis in\n"
-    .string "the target POKéMON.\p"
-    .string "A paralyzed POKéMON may be unable\n"
-    .string "to move in battle.\p"
-    .string "It's an ELECTRIC-type move, so it\n"
-    .string "won't work on some POKéMON.$"
+Text_TrickTaught::
+    .string "TRICK swaps the user's held item\n"
+    .string "with the target's.\p"
+    .string "Stick one of those traitors with\n"
+    .string "something useless for me, okay?$"
 
 SilphCo_2F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"

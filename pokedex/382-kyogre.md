@@ -82,7 +82,6 @@ Not found in the wild in FireRed.
 | Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
@@ -94,4 +93,4 @@ None.
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind; removed Thunder Wave

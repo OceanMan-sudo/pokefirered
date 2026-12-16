@@ -88,7 +88,7 @@ Does not evolve.
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
@@ -114,4 +114,4 @@ Does not evolve.
 - **Stats:** Def 55 → 75, SpD 75 → 85 (total 400 → 430)
 - **Level-up moves:** rebuilt; added Signal Beam, Bug Buzz
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Ice Punch, Tailwind, Thunderpunch
+- **Tutor moves:** added Ice Punch, Tailwind, Thunderpunch, Trick; removed Thunder Wave

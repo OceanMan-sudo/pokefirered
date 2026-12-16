@@ -82,7 +82,6 @@ Not found in the wild in FireRed. Evolve Skitty.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 
@@ -95,4 +94,4 @@ See the first stage of its family.
 - **Stats:** Spe 70 → 90 (total 380 → 400)
 - **Level-up moves:** rebuilt; added Tackle, Tail Whip, Assist, Charm, Faint Attack, Covet, Heal Bell, Double-Edge
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind; removed Thunder Wave

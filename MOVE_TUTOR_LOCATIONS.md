@@ -17,7 +17,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Metronome | Cinnabar Lab + prize room | Metronome | Cinnabar Lab |
 | Soft-Boiled | Not implemented (removed as a tutor move; the Celadon tutor teaches Seed Bomb since 6 December) | Soft-Boiled | Celadon City |
 | Dream Eater | Not implemented | Dream Eater | Viridian City |
-| Thunder Wave | Silph Co. 2F | Thunder Wave | Silph Co. 2F |
+| Trick | Silph Co. 2F, once (`FLAG_TUTOR_TRICK`; 15 December, was Thunder Wave, now TM20). Not in the prize room yet | Thunder Wave | Silph Co. 2F |
 | Explosion | Mt. Ember + prize room | Explosion | Mt. Ember |
 | Rock Slide | Rock Tunnel B1F + prize room | Rock Slide | Rock Tunnel B1F |
 | Ice Punch | Route 15, House of Elements | — | — |

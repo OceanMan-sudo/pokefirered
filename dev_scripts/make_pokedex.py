@@ -176,7 +176,7 @@ STARTER_TUTOR = {k: v for k, v in STARTER_TUTOR.items() if k in ("VENUSAUR", "CH
 TUTOR_PLACES = {
     "MEGA_PUNCH": "Route 4; Celadon Game Corner prize room (coins, after the tutor)", "MEGA_KICK": "Route 4; Celadon Game Corner prize room (coins, after the tutor)", 
     "SEISMIC_TOSS": "Pewter Museum; Celadon Game Corner prize room (coins, after the tutor)", "ROCK_SLIDE": "Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor)", "COUNTER": "Not implemented",
-    "SOFT_BOILED": "Not implemented", "MIMIC": "Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor)", "THUNDER_WAVE": "Silph Co. 2F",
+    "SOFT_BOILED": "Not implemented", "MIMIC": "Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor)", "TRICK": "Silph Co. 2F",
     "SUBSTITUTE": "Fuchsia City; Celadon Game Corner prize room (coins, after the tutor)", "METRONOME": "Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor)", "DOUBLE_EDGE": "Victory Road; Celadon Game Corner prize room (coins, after the tutor)",
     "EXPLOSION": "Mt. Ember; Celadon Game Corner prize room (coins, after the tutor)", "BODY_SLAM": "Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor)", "SWORDS_DANCE": "Viridian City; Celadon Game Corner prize room (coins, after the tutor)",
     "FIRE_PUNCH": "Route 15, House of Elements", "ICE_PUNCH": "Route 15, House of Elements",

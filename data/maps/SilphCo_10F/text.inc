@@ -10,18 +10,22 @@ SilphCo_10F_Text_GruntPostBattle::
     .string "one more floor.$"
 
 SilphCo_10F_Text_TravisIntro::
-    .string "Enough of your silly games!$"
+    .string "I'm just here so I don't get fined.$"
 
 SilphCo_10F_Text_TravisDefeat::
-    .string "No continues left!$"
+    .string "I'm just here so I don't get fined.$"
 
 SilphCo_10F_Text_TravisPostBattle::
-    .string "Are you satisfied with beating me?\n"
-    .string "Then go on home!$"
+    .string "I'm just here so I don't get fined.$"
 
 SilphCo_10F_Text_WaaaImScared::
-    .string "Waaaaa!\n"
-    .string "I'm scared!$"
+    .string "Waaaaa!\p"
+    .string "The floor tiles teleport you to\n"
+    .string "random rooms! Who does that?!\p"
+    .string "Every door needs a CARD KEY, and\n"
+    .string "there's only ONE CARD KEY!\p"
+    .string "I haven't found the restroom\n"
+    .string "since Tuesday! Waaaaa!$"
 
 SilphCo_10F_Text_KeepMeCryingASecret::
     .string "About me crying…\n"

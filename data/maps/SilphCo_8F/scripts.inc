@@ -29,7 +29,7 @@ SilphCo_8F_EventScript_Parker::
 	end
 
 SilphCo_8F_EventScript_Grunt1::
-	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_32, SilphCo_8F_Text_Grunt1Intro, SilphCo_8F_Text_Grunt1Defeat
+	trainerbattle_single TRAINER_TAMER_BILL, SilphCo_8F_Text_Grunt1Intro, SilphCo_8F_Text_Grunt1Defeat
 	msgbox SilphCo_8F_Text_Grunt1PostBattle, MSGBOX_AUTOCLOSE
 	end
 

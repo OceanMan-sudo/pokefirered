@@ -90,7 +90,7 @@ Does not evolve.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
 
@@ -118,4 +118,4 @@ Does not evolve.
 - **Abilities:** Intimidate → Intimidate or Sap Sipper
 - **Level-up moves:** rebuilt; added Disable, Extrasensory, Jump Kick, Psycho Power, Megahorn, Double-Edge
 - **TMs and HMs:** added TM20 Thunder Wave, TM28 Dig, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
-- **Tutor moves:** added Wild Charge
+- **Tutor moves:** added Trick, Wild Charge; removed Thunder Wave

@@ -91,6 +91,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
@@ -115,4 +116,4 @@
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM12 Taunt, TM15 Fae Voice, TM21 Poison Jab, TM40 Aerial Ace, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch, Trick

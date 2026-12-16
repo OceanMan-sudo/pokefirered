@@ -342,13 +342,13 @@
 #define TRAINER_SCIENTIST_CONNOR                 336
 #define TRAINER_SCIENTIST_JERRY                  337
 #define TRAINER_SCIENTIST_JOSE                   338
-#define TRAINER_SCIENTIST_RODNEY                 339
-#define TRAINER_SCIENTIST_BEAU                   340
-#define TRAINER_SCIENTIST_TAYLOR                 341
-#define TRAINER_SCIENTIST_JOSHUA                 342
+#define TRAINER_TAMER_RODNEY                     339 // was TRAINER_SCIENTIST_RODNEY (Silph Co., 15 December 2026)
+#define TRAINER_TAMER_BEAU                       340 // was TRAINER_SCIENTIST_BEAU (Silph Co., 15 December 2026)
+#define TRAINER_SCIENTIST_TAYLOR                 341 // unused since 15 December 2026 (no longer battles at Silph Co.); free to reuse
+#define TRAINER_SCIENTIST_JOSHUA                 342 // unused since 15 December 2026 (no longer battles at Silph Co.); free to reuse
 #define TRAINER_SCIENTIST_PARKER                 343
 #define TRAINER_SCIENTIST_ED                     344
-#define TRAINER_SCIENTIST_TRAVIS                 345
+#define TRAINER_TAMER_TRAVIS                     345 // was TRAINER_SCIENTIST_TRAVIS (Silph Co., 15 December 2026)
 #define TRAINER_SCIENTIST_BRAYDON                346
 #define TRAINER_SCIENTIST_IVAN                   347
 #define TRAINER_BOSS_GIOVANNI                    348
@@ -380,21 +380,21 @@
 #define TRAINER_TEAM_ROCKET_GRUNT_24             374
 #define TRAINER_TEAM_ROCKET_GRUNT_25             375
 #define TRAINER_TEAM_ROCKET_GRUNT_26             376
-#define TRAINER_TEAM_ROCKET_GRUNT_27             377
+#define TRAINER_ROCKET_MANTIS_SILPH              377 // was TRAINER_TEAM_ROCKET_GRUNT_27 (Silph Co., 15 December 2026)
 #define TRAINER_TEAM_ROCKET_GRUNT_28             378
 #define TRAINER_TEAM_ROCKET_GRUNT_29             379
 #define TRAINER_TEAM_ROCKET_GRUNT_30             380
 #define TRAINER_TEAM_ROCKET_GRUNT_31             381
-#define TRAINER_TEAM_ROCKET_GRUNT_32             382
+#define TRAINER_TAMER_BILL                       382 // was TRAINER_TEAM_ROCKET_GRUNT_32 (Silph Co., 15 December 2026)
 #define TRAINER_TEAM_ROCKET_GRUNT_33             383
 #define TRAINER_TEAM_ROCKET_GRUNT_34             384
-#define TRAINER_TEAM_ROCKET_GRUNT_35             385
+#define TRAINER_TEAM_ROCKET_GRUNT_35             385 // unused since 15 December 2026 (no longer battles at Silph Co.); free to reuse
 #define TRAINER_TEAM_ROCKET_GRUNT_36             386
 #define TRAINER_TEAM_ROCKET_GRUNT_37             387
 #define TRAINER_TEAM_ROCKET_GRUNT_38             388
 #define TRAINER_TEAM_ROCKET_GRUNT_39             389
 #define TRAINER_TEAM_ROCKET_GRUNT_40             390
-#define TRAINER_TEAM_ROCKET_GRUNT_41             391
+#define TRAINER_ROCKET_DUO_SILPH                 391 // was TRAINER_TEAM_ROCKET_GRUNT_41 (Silph Co., 15 December 2026)
 #define TRAINER_COOLTRAINER_SAMUEL               392
 #define TRAINER_COOLTRAINER_GEORGE               393
 #define TRAINER_COOLTRAINER_COLBY                394

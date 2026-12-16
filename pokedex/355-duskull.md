@@ -75,6 +75,7 @@ Not found in the wild in FireRed.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 
@@ -96,4 +97,4 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind, Trick

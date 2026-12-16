@@ -7,15 +7,13 @@ SilphCo_4F_Text_TeamRocketIsGone::
     .string "TEAM ROCKET is gone?$"
 
 SilphCo_4F_Text_Grunt1Intro::
-    .string "TEAM ROCKET has taken control\n"
-    .string "of SILPH CO.!$"
+    .string "My roommate was a frog kid!$"
 
 SilphCo_4F_Text_Grunt1Defeat::
     .string "Arrgh!$"
 
 SilphCo_4F_Text_Grunt1PostBattle::
-    .string "Fwahahaha!\n"
-    .string "My BOSS has been after this place!$"
+    .string "You ever seen a frog kid before?$"
 
 SilphCo_4F_Text_RodneyIntro::
     .string "My POKéMON is my loyal servant.$"
@@ -25,19 +23,19 @@ SilphCo_4F_Text_RodneyDefeat::
     .string "You weak POKéMON!$"
 
 SilphCo_4F_Text_RodneyPostBattle::
-    .string "The doors are electronically\n"
-    .string "locked.\p"
-    .string "It takes a CARD KEY to open the\n"
-    .string "doors here.$"
+    .string "I'll have to return this POKéMON\n"
+    .string "to the SAFARI ZONE now…$"
 
 SilphCo_4F_Text_Grunt2Intro::
-    .string "Intruder spotted!$"
+    .string "You like CASTLEVANIA, don't you?$"
 
 SilphCo_4F_Text_Grunt2Defeat::
-    .string "Who are you?$"
+    .string "You save often.$"
 
 SilphCo_4F_Text_Grunt2PostBattle::
-    .string "I better tell the BOSS on 11F!$"
+    .string "You are a highly skilled warrior,\n"
+    .string "well suited to this stealth\l"
+    .string "mission.$"
 
 SilphCo_4F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"

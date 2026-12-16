@@ -24,29 +24,29 @@ EventScript_DoubleEdgeTaught::
 	release
 	end
 
-EventScript_ThunderWaveTutor::
+EventScript_TrickTutor::
 	lock
 	faceplayer
-	goto_if_set FLAG_TUTOR_THUNDER_WAVE, EventScript_ThunderWaveTaught
-	msgbox Text_ThunderWaveTeach, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, EventScript_ThunderWaveDeclined
+	goto_if_set FLAG_TUTOR_TRICK, EventScript_TrickTaught
+	msgbox Text_TrickTeach, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_TrickDeclined
 	call EventScript_CanOnlyBeLearnedOnce
-	goto_if_eq VAR_RESULT, NO, EventScript_ThunderWaveDeclined
-	msgbox Text_ThunderWaveWhichMon
-	setvar VAR_0x8005, MOVETUTOR_THUNDER_WAVE
+	goto_if_eq VAR_RESULT, NO, EventScript_TrickDeclined
+	msgbox Text_TrickWhichMon
+	setvar VAR_0x8005, MOVETUTOR_TRICK
 	call EventScript_ChooseMoveTutorMon
-	goto_if_eq VAR_RESULT, FALSE, EventScript_ThunderWaveDeclined
-	setflag FLAG_TUTOR_THUNDER_WAVE
-	goto EventScript_ThunderWaveTaught
+	goto_if_eq VAR_RESULT, FALSE, EventScript_TrickDeclined
+	setflag FLAG_TUTOR_TRICK
+	goto EventScript_TrickTaught
 	end
 
-EventScript_ThunderWaveDeclined::
-	msgbox Text_ThunderWaveDeclined
+EventScript_TrickDeclined::
+	msgbox Text_TrickDeclined
 	release
 	end
 
-EventScript_ThunderWaveTaught::
-	msgbox Text_ThunderWaveTaught
+EventScript_TrickTaught::
+	msgbox Text_TrickTaught
 	release
 	end
 

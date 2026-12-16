@@ -90,7 +90,7 @@ Not found in the wild in FireRed. Evolve Kadabra.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
@@ -106,4 +106,4 @@ See the first stage of its family.
 - **Stats:** SpD 85 → 95 (total 490 → 500)
 - **Level-up moves:** rebuilt; added Role Play, Focus Blast
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM28 Dig, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch, Trick; removed Thunder Wave

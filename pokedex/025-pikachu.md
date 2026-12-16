@@ -90,7 +90,6 @@
 | Counter | Fighting | Physical | — | 100 | Not implemented |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
@@ -105,4 +104,4 @@ See the first stage of its family.
 - **Abilities:** Static → Static or Lightningrod
 - **Level-up moves:** rebuilt; added Volt Tackle
 - **TMs and HMs:** added HM02 Fly, HM03 Surf, TM04 Calm Mind, TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Thunderpunch, Wild Charge
+- **Tutor moves:** added Thunderpunch, Wild Charge; removed Thunder Wave

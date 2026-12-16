@@ -101,7 +101,6 @@
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
@@ -118,4 +117,4 @@ See the first stage of its family.
 - **Type:** Normal → Normal / Fairy
 - **Level-up moves:** rebuilt; added Drain Kiss, Moonblast
 - **TMs and HMs:** added TM04 Calm Mind, TM12 Taunt, TM15 Fae Voice, TM20 Thunder Wave, TM37 Sandstorm, TM41 Dazzle Gleam, TM46 Thief, TM49 Dark Pulse; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch, Wild Charge
+- **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch, Wild Charge; removed Thunder Wave

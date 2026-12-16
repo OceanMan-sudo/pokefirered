@@ -76,6 +76,7 @@ Not found in the wild in FireRed. Evolve Nincada.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented (Celadon Game Corner prize room once a tutor teaches it) |
 
@@ -87,4 +88,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Shadow Claw, X Scissor
 - **TMs and HMs:** added TM45 Will-O-Wisp, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Shadow Claw
+- **Tutor moves:** added Shadow Claw, Trick

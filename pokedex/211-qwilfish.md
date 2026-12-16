@@ -92,7 +92,6 @@ Does not evolve.
 | Swords Dance | Normal | Status | — | — | Viridian City; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 
@@ -116,4 +115,4 @@ Does not evolve.
 - **Stats:** Atk 95 → 105, Def 75 → 85 (total 430 → 450)
 - **Level-up moves:** rebuilt; added Poison Jab, Waterfall
 - **TMs and HMs:** added TM12 Taunt, TM20 Thunder Wave, TM21 Poison Jab; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind; removed Thunder Wave

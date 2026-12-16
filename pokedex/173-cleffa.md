@@ -86,7 +86,7 @@
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Softboiled | Normal | Status | — | 100 | Not implemented |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 
@@ -111,4 +111,4 @@
 
 - **Type:** Normal → Fairy
 - **TMs and HMs:** added TM04 Calm Mind, TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Icy Wind, Trick; removed Thunder Wave

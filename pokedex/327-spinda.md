@@ -86,6 +86,7 @@ Does not evolve.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
@@ -115,4 +116,4 @@ Does not evolve.
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM15 Fae Voice; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch
+- **Tutor moves:** added Fire Punch, Ice Punch, Icy Wind, Thunderpunch, Trick

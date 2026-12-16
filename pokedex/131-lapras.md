@@ -29,7 +29,7 @@ Does not evolve.
 |---|---|---|---|
 | Four Island Icefall Cave Back | Surfing | 30–45 | 1% |
 
-- Gift: Silph Co. 7F, level 25
+- Gift: Silph Co. 7F, level 35
 
 ## Level-up moves
 

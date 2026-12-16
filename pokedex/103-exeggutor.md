@@ -83,6 +83,7 @@ Not found in the wild in FireRed. Evolve Exeggcute.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
@@ -96,4 +97,4 @@ See the first stage of its family.
 - **Stats:** SpD 65 → 75 (total 520 → 530)
 - **Level-up moves:** rebuilt; added Uproar, Reflect, Leech Seed, Bullet Seed, Stun Spore, Poisonpowder, Sleep Powder, Giga Drain, Extrasensory, Solarbeam, Leaf Storm
 - **TMs and HMs:** added TM04 Calm Mind, TM26 Earthquake, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
-- **Tutor moves:** added Seed Bomb
+- **Tutor moves:** added Seed Bomb, Trick

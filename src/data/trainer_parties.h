@@ -3232,15 +3232,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_RockerLuca[] = {
     },
 };
 
+// Silph Co. 5F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_JugglerDalton[] = {
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_KADABRA,
-    },
-    {
-        .iv = 0,
-        .lvl = 29,
+        .lvl = 39,
         .species = SPECIES_MR_MIME,
     },
 };
@@ -4021,98 +4017,83 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ScientistTed[] = {
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_ScientistConnor[] = {
+// Silph Co. 2F (owner, 15 December 2026)
+static const struct TrainerMonNoItemDefaultMoves sParty_ScientistConnor[] = {
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 37,
         .species = SPECIES_GRIMER,
-        .moves = {MOVE_SCREECH, MOVE_MINIMIZE, MOVE_SLUDGE, MOVE_DISABLE},
     },
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 37,
         .species = SPECIES_WEEZING,
-        .moves = {MOVE_SMOKESCREEN, MOVE_SLUDGE, MOVE_SMOG, MOVE_TACKLE},
     },
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 37,
         .species = SPECIES_KOFFING,
-        .moves = {MOVE_SMOKESCREEN, MOVE_SLUDGE, MOVE_SMOG, MOVE_SELF_DESTRUCT},
     },
     {
         .iv = 0,
-        .lvl = 26,
+        .lvl = 37,
         .species = SPECIES_WEEZING,
-        .moves = {MOVE_SMOKESCREEN, MOVE_SLUDGE, MOVE_SMOG, MOVE_TACKLE},
     },
 };
 
+// Silph Co. 2F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_ScientistJerry[] = {
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_MAGNEMITE,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_VOLTORB,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
+        .lvl = 39,
         .species = SPECIES_MAGNETON,
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_ScientistJose[] = {
+// Silph Co. 3F (owner, 15 December 2026)
+static const struct TrainerMonNoItemDefaultMoves sParty_ScientistJose[] = {
     {
         .iv = 0,
-        .lvl = 29,
+        .lvl = 38,
         .species = SPECIES_ELECTRODE,
-        .moves = {MOVE_SPARK, MOVE_SONIC_BOOM, MOVE_SCREECH, MOVE_TACKLE},
     },
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_WEEZING,
-        .moves = {MOVE_SMOKESCREEN, MOVE_SLUDGE, MOVE_SMOG, MOVE_TACKLE},
+        .lvl = 38,
+        .species = SPECIES_ELECTABUZZ,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_ScientistRodney[] = {
+// Silph Co. 4F; was a SCIENTIST (owner, 15 December 2026)
+static const struct TrainerMonNoItemDefaultMoves sParty_TamerRodney[] = {
     {
         .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_ELECTRODE,
+        .lvl = 39,
+        .species = SPECIES_TAUROS,
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_ScientistBeau[] = {
+// Silph Co. 5F; was a SCIENTIST (owner, 15 December 2026)
+static const struct TrainerMonNoItemDefaultMoves sParty_TamerBeau[] = {
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_MAGNETON,
-        .moves = {MOVE_SPARK, MOVE_THUNDER_WAVE, MOVE_SONIC_BOOM, MOVE_SUPERSONIC},
+        .lvl = 36,
+        .species = SPECIES_RHYHORN,
     },
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_KOFFING,
-        .moves = {MOVE_SMOKESCREEN, MOVE_SLUDGE, MOVE_SMOG, MOVE_TACKLE},
+        .lvl = 36,
+        .species = SPECIES_NIDORINO,
     },
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_WEEZING,
-        .moves = {MOVE_SMOKESCREEN, MOVE_SLUDGE, MOVE_SMOG, MOVE_TACKLE},
+        .lvl = 36,
+        .species = SPECIES_VENOMOTH,
     },
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_MAGNEMITE,
-        .moves = {MOVE_SPARK, MOVE_THUNDER_WAVE, MOVE_SONIC_BOOM, MOVE_SUPERSONIC},
+        .lvl = 36,
+        .species = SPECIES_SEAKING,
     },
 };
 
@@ -4162,50 +4143,45 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ScientistJoshua[] = {
     },
 };
 
+// Silph Co. 8F; same POKéMON as FireRed, levels raised to match the floor (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_ScientistParker[] = {
     {
         .iv = 0,
-        .lvl = 29,
+        .lvl = 38,
         .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 29,
+        .lvl = 38,
         .species = SPECIES_ELECTRODE,
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_ScientistEd[] = {
+// Silph Co. 9F (owner, 15 December 2026)
+static const struct TrainerMonNoItemDefaultMoves sParty_ScientistEd[] = {
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_VOLTORB,
-        .moves = {MOVE_SPARK, MOVE_SONIC_BOOM, MOVE_SCREECH, MOVE_TACKLE},
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_KOFFING,
-        .moves = {MOVE_SMOKESCREEN, MOVE_SLUDGE, MOVE_TACKLE, MOVE_SMOG},
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
+        .lvl = 38,
         .species = SPECIES_MAGNETON,
-        .moves = {MOVE_SPARK, MOVE_THUNDER_WAVE, MOVE_SONIC_BOOM, MOVE_SUPERSONIC},
+    },
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_PORYGON,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_ScientistTravis[] = {
+// Silph Co. 10F; was a SCIENTIST (owner, 15 December 2026)
+static const struct TrainerMonNoItemDefaultMoves sParty_TamerTravis[] = {
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_MAGNEMITE,
+        .lvl = 38,
+        .species = SPECIES_FEAROW,
     },
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_KOFFING,
+        .lvl = 38,
+        .species = SPECIES_KANGASKHAN,
     },
 };
 
@@ -4266,26 +4242,43 @@ static const struct TrainerMonItemCustomMoves sParty_BossGiovanni[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_BossGiovanni2[] = {
+// Silph Co. 11F (owner, 15 December 2026); both NIDOs have POISON POINT
+static const struct TrainerMonItemCustomMoves sParty_BossGiovanni2[] = {
     {
         .iv = 250,
-        .lvl = 37,
-        .species = SPECIES_NIDORINO,
-    },
-    {
-        .iv = 250,
-        .lvl = 35,
-        .species = SPECIES_KANGASKHAN,
-    },
-    {
-        .iv = 250,
-        .lvl = 37,
-        .species = SPECIES_RHYHORN,
+        .lvl = 43,
+        .species = SPECIES_PERSIAN,
+        .secondAbility = TRUE, // Technician, as in the Rocket Hideout
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_FAKE_OUT, MOVE_SLASH, MOVE_NIGHT_SLASH, MOVE_ICY_WIND},
     },
     {
         .iv = 250,
         .lvl = 41,
+        .species = SPECIES_KANGASKHAN,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_MEGA_PUNCH, MOVE_THUNDER_PUNCH, MOVE_ICE_PUNCH, MOVE_SUBSTITUTE},
+    },
+    {
+        .iv = 250,
+        .lvl = 42,
+        .species = SPECIES_MURKROW,
+        .heldItem = ITEM_FOCUS_SASH,
+        .moves = {MOVE_TAILWIND, MOVE_NIGHT_SHADE, MOVE_DRILL_PECK, MOVE_FAINT_ATTACK},
+    },
+    {
+        .iv = 250,
+        .lvl = 44,
+        .species = SPECIES_NIDOKING,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_FLATTER, MOVE_EARTH_POWER, MOVE_SHOCK_WAVE, MOVE_CRUNCH},
+    },
+    {
+        .iv = 250,
+        .lvl = 44,
         .species = SPECIES_NIDOQUEEN,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_POISON_JAB, MOVE_TOXIC, MOVE_WATER_PULSE, MOVE_CRUNCH},
     },
 };
 
@@ -4612,192 +4605,158 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt22[] = {
     },
 };
 
+// Silph Co. 2F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt23[] = {
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_CUBONE,
+        .lvl = 38,
+        .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_ZUBAT,
+        .lvl = 38,
+        .species = SPECIES_MAROWAK,
     },
 };
 
+// Silph Co. 2F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt24[] = {
     {
         .iv = 0,
-        .lvl = 25,
+        .lvl = 38,
+        .species = SPECIES_SNEASEL,
+    },
+    {
+        .iv = 0,
+        .lvl = 38,
         .species = SPECIES_GOLBAT,
     },
+};
+
+// Silph Co. 3F, SPLODES: everything knows only SELF-DESTRUCT (owner, 15 December 2026)
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt25[] = {
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_ZUBAT,
+        .lvl = 36,
+        .species = SPECIES_VOLTORB,
+        .moves = {MOVE_SELF_DESTRUCT, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_ZUBAT,
+        .lvl = 36,
+        .species = SPECIES_KOFFING,
+        .moves = {MOVE_SELF_DESTRUCT, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_RATICATE,
-    },
-    {
-        .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_ZUBAT,
+        .lvl = 36,
+        .species = SPECIES_RATTATA,
+        .moves = {MOVE_SELF_DESTRUCT, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt25[] = {
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_RATICATE,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_HYPNO,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_RATICATE,
-    },
-};
-
+// Silph Co. 4F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt26[] = {
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_MACHOP,
+        .lvl = 38,
+        .species = SPECIES_POLIWHIRL,
     },
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_DROWZEE,
+        .lvl = 38,
+        .species = SPECIES_POLITOED,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt27[] = {
+// Silph Co. 4F, "TEAM ROCKET MANTIS"; was ROCKET GRUNT 27 (owner, 15 December 2026)
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketMantisSilph[] = {
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_EKANS,
+        .lvl = 38,
+        .species = SPECIES_SCYTHER,
     },
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_ZUBAT,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_CUBONE,
+        .lvl = 38,
+        .species = SPECIES_KADABRA,
     },
 };
 
+// Silph Co. 5F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt28[] = {
     {
         .iv = 0,
-        .lvl = 33,
+        .lvl = 40,
         .species = SPECIES_ARBOK,
     },
 };
 
+// Silph Co. 5F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt29[] = {
     {
         .iv = 0,
-        .lvl = 33,
+        .lvl = 39,
         .species = SPECIES_HYPNO,
     },
 };
 
+// Silph Co. 6F, ROCKET BROTHER (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt30[] = {
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_MACHOP,
+        .lvl = 38,
+        .species = SPECIES_MACHOKE,
     },
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_MACHOKE,
+        .lvl = 38,
+        .species = SPECIES_GOLEM,
     },
 };
 
+// Silph Co. 6F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt31[] = {
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_ZUBAT,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_ZUBAT,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_GOLBAT,
+        .lvl = 39,
+        .species = SPECIES_HOUNDOOM,
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt32[] = {
+// Silph Co. 8F; was ROCKET GRUNT 32 (owner, 15 December 2026)
+static const struct TrainerMonNoItemDefaultMoves sParty_TamerBill[] = {
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_RATICATE,
-        .moves = {MOVE_SCARY_FACE, MOVE_HYPER_FANG, MOVE_QUICK_ATTACK, MOVE_TAIL_WHIP},
+        .lvl = 37,
+        .species = SPECIES_DODRIO,
     },
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_ARBOK,
-        .moves = {MOVE_GLARE, MOVE_BITE, MOVE_POISON_STING, MOVE_LEER},
+        .lvl = 37,
+        .species = SPECIES_RHYDON,
     },
     {
         .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_KOFFING,
-        .moves = {MOVE_SMOKESCREEN, MOVE_SLUDGE, MOVE_SMOG, MOVE_TACKLE},
-    },
-    {
-        .iv = 0,
-        .lvl = 26,
-        .species = SPECIES_GOLBAT,
-        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_ASTONISH, MOVE_SUPERSONIC},
+        .lvl = 37,
+        .species = SPECIES_PINSIR,
     },
 };
 
+// Silph Co. 7F, ROCKET BROTHER (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt33[] = {
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_CUBONE,
-    },
-    {
-        .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_CUBONE,
+        .lvl = 39,
+        .species = SPECIES_MAROWAK,
     },
 };
 
+// Silph Co. 7F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt34[] = {
     {
         .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_SANDSHREW,
-    },
-    {
-        .iv = 0,
-        .lvl = 29,
+        .lvl = 39,
         .species = SPECIES_SANDSLASH,
     },
 };
@@ -4825,111 +4784,135 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt35[] = {
     },
 };
 
+// Silph Co. 8F, ROCKET BROTHER (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt36[] = {
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_WEEZING,
+        .lvl = 38,
+        .species = SPECIES_ONIX,
     },
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_GOLBAT,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_KOFFING,
+        .lvl = 38,
+        .species = SPECIES_GRANBULL,
     },
 };
 
+// Silph Co. 9F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt37[] = {
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_DROWZEE,
+        .lvl = 37,
+        .species = SPECIES_KOFFING,
     },
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_GRIMER,
+        .lvl = 37,
+        .species = SPECIES_MUK,
     },
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_MACHOP,
+        .lvl = 37,
+        .species = SPECIES_GRANBULL,
     },
 };
 
+// Silph Co. 9F, ROCKET BROTHER; same POKéMON as FireRed, levels raised to match the floor (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt38[] = {
     {
         .iv = 0,
-        .lvl = 28,
+        .lvl = 37,
         .species = SPECIES_GOLBAT,
     },
     {
         .iv = 0,
-        .lvl = 28,
+        .lvl = 37,
         .species = SPECIES_DROWZEE,
     },
     {
         .iv = 0,
-        .lvl = 28,
+        .lvl = 37,
         .species = SPECIES_HYPNO,
     },
 };
 
+// Silph Co. 10F (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt39[] = {
     {
         .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_MACHOKE,
+        .lvl = 39,
+        .species = SPECIES_POLIWRATH,
     },
 };
 
+// Silph Co. 11F, the rat king (owner, 15 December 2026)
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt40[] = {
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_RATTATA,
+        .lvl = 36,
+        .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_RATTATA,
+        .lvl = 36,
+        .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_ZUBAT,
+        .lvl = 36,
+        .species = SPECIES_RATICATE,
     },
     {
         .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_RATTATA,
-    },
-    {
-        .iv = 0,
-        .lvl = 25,
-        .species = SPECIES_EKANS,
+        .lvl = 36,
+        .species = SPECIES_RATICATE,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt41[] = {
+// JESSIE & JAMES at GIOVANNI's door, Silph Co. 11F, double battle (owner's team, 15 December 2026); was ROCKET GRUNT 41
+static const struct TrainerMonItemCustomMoves sParty_RocketDuoSilph[] = {
     {
         .iv = 0,
-        .lvl = 32,
-        .species = SPECIES_CUBONE,
+        .lvl = 41,
+        .species = SPECIES_LICKITUNG,
+        .secondAbility = TRUE, // Thick Fat
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_YAWN, MOVE_DISABLE, MOVE_BODY_SLAM, MOVE_LICK},
     },
     {
         .iv = 0,
-        .lvl = 32,
-        .species = SPECIES_DROWZEE,
+        .lvl = 41,
+        .species = SPECIES_VICTREEBEL,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_SEED_BOMB, MOVE_POISON_JAB, MOVE_SLEEP_POWDER, MOVE_SUNNY_DAY},
     },
     {
         .iv = 0,
-        .lvl = 32,
-        .species = SPECIES_MAROWAK,
+        .lvl = 42,
+        .species = SPECIES_WOBBUFFET,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_MIRROR_COAT, MOVE_COUNTER, MOVE_CHARM, MOVE_SAFEGUARD},
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_MEOWTH,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_FURY_SWIPES, MOVE_SCRATCH, MOVE_TAUNT, MOVE_BITE},
+    },
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_WEEZING,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SMOKESCREEN, MOVE_SLUDGE_BOMB, MOVE_WILL_O_WISP, MOVE_FLAMETHROWER},
+    },
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_ARBOK,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_POISON_JAB, MOVE_CRUNCH, MOVE_IRON_TAIL, MOVE_EGG_BOMB},
     },
 };
 

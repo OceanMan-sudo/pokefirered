@@ -19,28 +19,29 @@ SilphCo_5F_Text_Grunt1PostBattle::
     .string "TEAM ROCKET!$"
 
 SilphCo_5F_Text_BeauIntro::
-    .string "We study POKé BALL technology on\n"
-    .string "this floor.$"
+    .string "How am I even allowed in this game?$"
 
 SilphCo_5F_Text_BeauDefeat::
     .string "Dang!\n"
     .string "Blast it!$"
 
 SilphCo_5F_Text_BeauPostBattle::
-    .string "We worked on the ultimate POKé\n"
-    .string "BALL which would catch anything.$"
+    .string "A TRAINER with a whip?\n"
+    .string "That's not cool.\p"
+    .string "If it helps you sleep at night,\n"
+    .string "none of us whip our POKéMON.$"
 
 SilphCo_5F_Text_DaltonIntro::
-    .string "Whaaat?\p"
-    .string "There shouldn't be any children\n"
-    .string "here!$"
+    .string "I'm a JUGGLER, spending lots of\n"
+    .string "dough!$"
 
 SilphCo_5F_Text_DaltonDefeat::
     .string "Oh, goodness!$"
 
 SilphCo_5F_Text_DaltonPostBattle::
-    .string "You're only on 5F.\n"
-    .string "It's a long way to my BOSS!$"
+    .string "Why is there a JUGGLER aiding in\n"
+    .string "this terrorist attack?\p"
+    .string "For levity!$"
 
 SilphCo_5F_Text_Grunt2Intro::
     .string "Show TEAM ROCKET a little respect!$"

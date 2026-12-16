@@ -79,7 +79,6 @@ Not found in the wild in FireRed.
 | Counter | Fighting | Physical | — | 100 | Not implemented |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
@@ -96,4 +95,4 @@ None.
 
 - **Level-up moves:** rebuilt; added Rock Slide
 - **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch; removed Thunder Wave

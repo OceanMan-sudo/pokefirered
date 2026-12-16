@@ -101,7 +101,7 @@ Not found in the wild in FireRed. Evolve Togepi.
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Softboiled | Normal | Status | — | 100 | Not implemented |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
@@ -114,3 +114,4 @@ See the first stage of its family.
 - **Type:** Normal / Flying → Fairy / Flying
 - **Level-up moves:** rebuilt; added Rapid Spin, Air Cutter, Fairy Wind, Drain Kiss, Aromatherapy, Moonblast
 - **TMs and HMs:** added TM04 Calm Mind, TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Trick; removed Thunder Wave

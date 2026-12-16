@@ -93,7 +93,6 @@ Not found in the wild in FireRed.
 | Counter | Fighting | Physical | — | 100 | Not implemented |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
@@ -119,4 +118,4 @@ Not found in the wild in FireRed.
 
 - **Level-up moves:** rebuilt; added Night Slash
 - **TMs and HMs:** added TM20 Thunder Wave, TM39 Rock Tomb, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
-- **Tutor moves:** added Icy Wind, Shadow Claw
+- **Tutor moves:** added Icy Wind, Shadow Claw; removed Thunder Wave

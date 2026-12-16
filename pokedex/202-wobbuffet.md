@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Type | Psychic |
-| Ability 1 | Shadow Tag |
+| Ability 1 | Immunity |
 | Ability 2 | — |
 | Wild held item | — |
 | Gender | 50% female |
@@ -57,4 +57,4 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
-- Nothing.
+- **Abilities:** Shadow Tag → Immunity

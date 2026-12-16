@@ -38,7 +38,7 @@ SilphCo_5F_EventScript_FloorSign::
 	end
 
 SilphCo_5F_EventScript_Beau::
-	trainerbattle_single TRAINER_SCIENTIST_BEAU, SilphCo_5F_Text_BeauIntro, SilphCo_5F_Text_BeauDefeat
+	trainerbattle_single TRAINER_TAMER_BEAU, SilphCo_5F_Text_BeauIntro, SilphCo_5F_Text_BeauDefeat
 	msgbox SilphCo_5F_Text_BeauPostBattle, MSGBOX_AUTOCLOSE
 	end
 

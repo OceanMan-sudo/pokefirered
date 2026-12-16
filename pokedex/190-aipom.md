@@ -96,7 +96,6 @@ Does not evolve.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
@@ -128,4 +127,4 @@ Does not evolve.
 - **Abilities:** Run Away or Pickup → Technician or Pickup
 - **Level-up moves:** rebuilt; added Fake Out, Headbutt, Nasty Plot, Double-Edge
 - **TMs and HMs:** added TM20 Thunder Wave; removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Ice Punch, Seed Bomb, Shadow Claw, Thunderpunch
+- **Tutor moves:** added Fire Punch, Ice Punch, Seed Bomb, Shadow Claw, Thunderpunch; removed Thunder Wave

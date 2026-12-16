@@ -92,6 +92,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
@@ -106,4 +107,4 @@ See the first stage of its family.
 - **Abilities:** Oblivious → Oblivious or Snow Warning
 - **Level-up moves:** rebuilt; added Psybeam, Drain Punch, Psychic, Encore
 - **TMs and HMs:** added TM15 Fae Voice; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
-- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind
+- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Trick

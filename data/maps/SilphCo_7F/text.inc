@@ -57,28 +57,6 @@ SilphCo_7F_Text_ReallyDangerousHere::
 SilphCo_7F_Text_ThankYouSoMuch::
     .string "Thank you so much!$"
 
-SilphCo_7F_Text_Grunt3Intro::
-    .string "Uh-oh!\n"
-    .string "I smell a little mouse!$"
-
-SilphCo_7F_Text_Grunt3Defeat::
-    .string "Lights out!$"
-
-SilphCo_7F_Text_Grunt3PostBattle::
-    .string "You won't find my BOSS by just\n"
-    .string "scurrying around!$"
-
-SilphCo_7F_Text_JoshuaIntro::
-    .string "Heheh!\p"
-    .string "You mistook me for a SILPH worker?$"
-
-SilphCo_7F_Text_JoshuaDefeat::
-    .string "I'm done!$"
-
-SilphCo_7F_Text_JoshuaPostBattle::
-    .string "Despite your age, you are a\n"
-    .string "skilled TRAINER!$"
-
 SilphCo_7F_Text_Grunt1Intro::
     .string "I am one of the four ROCKET\n"
     .string "BROTHERS!$"
@@ -92,16 +70,21 @@ SilphCo_7F_Text_Grunt1PostBattle::
     .string "My brothers will repay the favor!$"
 
 SilphCo_7F_Text_Grunt2Intro::
-    .string "A child intruder?\n"
-    .string "That must be you!$"
+    .string "We're really going to get jobbed\n"
+    .string "out by a ten-year-old, aren't we?$"
 
 SilphCo_7F_Text_Grunt2Defeat::
     .string "Fine!\n"
     .string "I lost!$"
 
 SilphCo_7F_Text_Grunt2PostBattle::
-    .string "Go on home before my BOSS gets\n"
-    .string "ticked off!$"
+    .string "There's, like, thirty of us.\n"
+    .string "We can just jump you.\p"
+    .string "No? We can't?\p"
+    .string "We have to settle this by throwing\n"
+    .string "our GOLBAT and KOFFING at your\l"
+    .string "LEVEL 40-something POKéMON?\p"
+    .string "Oh, okay. Cool, I guess.$"
 
 SilphCo_7F_Text_RivalWhatKeptYou::
     .string "{RIVAL}: What kept you, {PLAYER}?$"

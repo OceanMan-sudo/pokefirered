@@ -48,29 +48,26 @@ SilphCo_6F_Text_Grunt1PostBattle::
     .string "No matter!\n"
     .string "My brothers will avenge me!$"
 
-SilphCo_6F_Text_TaylorIntro::
-    .string "That rotten PRESIDENT!\p"
-    .string "Serves him right for shipping me\n"
-    .string "off to the TIKSI BRANCH!\p"
-    .string "That's why TEAM ROCKET came after\n"
-    .string "us, I'm sure of it!$"
-
-SilphCo_6F_Text_TaylorDefeat::
-    .string "Shoot!$"
-
-SilphCo_6F_Text_TaylorPostBattle::
+SilphCo_6F_Text_Taylor::
     .string "TIKSI BRANCH?\n"
-    .string "It's in Russian no-man's-land!$"
+    .string "It's in Russian no-man's-land!\p"
+    .string "That's right, there's a SILPH CO.\n"
+    .string "in Russia! It's cold!$"
 
 SilphCo_6F_Text_Grunt2Intro::
-    .string "You dare betray TEAM ROCKET?$"
+    .string "So, the SNAKE's finally come out of\n"
+    .string "his hole!\p"
+    .string "Are you ready now, my brother?$"
 
 SilphCo_6F_Text_Grunt2Defeat::
-    .string "You traitor!$"
+    .string "You enjoy all that battling!$"
 
 SilphCo_6F_Text_Grunt2PostBattle::
-    .string "If you stand for justice, you\n"
-    .string "betray us bad guys!$"
+    .string "Free from FOXDIE…\n"
+    .string "Free from the SYSTEM…\l"
+    .string "Free from ID control…\p"
+    .string "Our minds, free from their prisons.\p"
+    .string "That is the haven I've yearned for.$"
 
 SilphCo_6F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"

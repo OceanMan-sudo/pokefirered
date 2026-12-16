@@ -21,7 +21,7 @@
 #define TUTOR_MOVE_METRONOME       8
 #define TUTOR_MOVE_SOFT_BOILED     9
 #define TUTOR_MOVE_DREAM_EATER     10
-#define TUTOR_MOVE_THUNDER_WAVE    11
+#define TUTOR_MOVE_TRICK           11
 #define TUTOR_MOVE_EXPLOSION       12
 #define TUTOR_MOVE_ROCK_SLIDE      13
 #define TUTOR_MOVE_ICE_PUNCH       14

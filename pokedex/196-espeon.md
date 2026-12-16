@@ -87,6 +87,7 @@ Not found in the wild in FireRed. Evolve Eevee.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
@@ -97,3 +98,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Bite, Signal Beam, Future Sight, Wish; removed Swift
 - **TMs and HMs:** added HM06 Rock Smash, TM05 Roar, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
+- **Tutor moves:** added Trick

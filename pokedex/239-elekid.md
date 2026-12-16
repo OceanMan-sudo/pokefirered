@@ -82,7 +82,6 @@
 | Counter | Fighting | Physical | — | 100 | Not implemented |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
@@ -110,4 +109,4 @@
 - **Abilities:** Static → Static or Vital Spirit
 - **Level-up moves:** rebuilt; added Helping Hand, Thundershock, Low Kick, Thunder Wave; removed Thunder
 - **TMs and HMs:** added TM12 Taunt, TM15 Fae Voice, TM20 Thunder Wave; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch, Wild Charge
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch, Wild Charge; removed Thunder Wave

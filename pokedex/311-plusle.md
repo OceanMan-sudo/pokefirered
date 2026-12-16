@@ -80,7 +80,6 @@ Does not evolve.
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
@@ -100,4 +99,4 @@ Does not evolve.
 
 - **Level-up moves:** rebuilt; added Shock Wave, Thunderbolt
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Thunderpunch, Wild Charge
+- **Tutor moves:** added Thunderpunch, Wild Charge; removed Thunder Wave

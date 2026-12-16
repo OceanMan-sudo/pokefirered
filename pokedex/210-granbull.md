@@ -100,7 +100,6 @@
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
@@ -119,4 +118,4 @@ See the first stage of its family.
 - **Abilities:** Intimidate → Intimidate or Sheer Force
 - **Level-up moves:** rebuilt; added Headbutt, Play Rough, Superpower
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch, Wild Charge
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch, Wild Charge; removed Thunder Wave

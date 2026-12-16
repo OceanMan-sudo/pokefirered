@@ -214,7 +214,7 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 199 | [Slowking](199-slowking.md) | Water / Psychic | Regenerator or Own Tempo | 490 |
 | 200 | [Misdreavus](200-misdreavus.md) | Ghost | Levitate | 465 |
 | 201 | [Unown](201-unown.md) | Psychic | Levitate | 336 |
-| 202 | [Wobbuffet](202-wobbuffet.md) | Psychic | Shadow Tag | 405 |
+| 202 | [Wobbuffet](202-wobbuffet.md) | Psychic | Immunity | 405 |
 | 203 | [Girafarig](203-girafarig.md) | Normal / Psychic | Armor Tail or Sap Sipper | 485 |
 | 204 | [Pineco](204-pineco.md) | Bug | Sturdy | 290 |
 | 205 | [Forretress](205-forretress.md) | Bug / Steel | Sturdy | 465 |

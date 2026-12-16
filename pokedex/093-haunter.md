@@ -97,6 +97,7 @@
 |---|---|---|---|---|---|
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
@@ -114,4 +115,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Dark Pulse
 - **TMs and HMs:** added TM21 Poison Jab, TM25 Thunder, TM41 Dazzle Gleam, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Shadow Claw, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Shadow Claw, Thunderpunch, Trick

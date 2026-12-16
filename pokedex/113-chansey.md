@@ -106,7 +106,6 @@
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Softboiled | Normal | Status | — | 100 | Not implemented |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Thunder Wave | Electric | Status | — | 100 | Silph Co. 2F |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
@@ -133,4 +132,4 @@
 
 - **Level-up moves:** rebuilt; added Aromatherapy, Seismic Toss, Wish
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Thunderpunch, Wild Charge
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Thunderpunch, Wild Charge; removed Thunder Wave

@@ -62,28 +62,95 @@ SilphCo_11F_Text_GiovanniPostBattle::
     .string "POKéMON exist for TEAM ROCKET!\p"
     .string "I must go, but I shall return!$"
 
-SilphCo_11F_Text_Grunt2Intro::
-    .string "Stop right there!\n"
-    .string "Don't you move!$"
-
-SilphCo_11F_Text_Grunt2Defeat::
-    .string "Don't…\n"
-    .string "Please!$"
-
-SilphCo_11F_Text_Grunt2PostBattle::
-    .string "So, you want to see my BOSS?$"
-
 SilphCo_11F_Text_Grunt1Intro::
-    .string "Halt! Do you have an appointment\n"
-    .string "with my BOSS?$"
+    .string "They call me the rat king!$"
 
 SilphCo_11F_Text_Grunt1Defeat::
-    .string "Gaah!\n"
-    .string "Demolished!$"
+    .string "Gaah! Ratted out!$"
 
 SilphCo_11F_Text_Grunt1PostBattle::
-    .string "Watch your step…\n"
-    .string "My BOSS likes his POKéMON tough!$"
+    .string "Na-na-na-na-na-na-na-na.\n"
+    .string "Na-na-na-na-na-na-na-na.\p"
+    .string "RATMAN! RATMAN!$"
+
+SilphCo_11F_Text_RocketTrioTrouble::
+    .string "Prepare for trouble!$"
+
+SilphCo_11F_Text_RocketTrioDouble::
+    .string "And make it double!$"
+
+SilphCo_11F_Text_RocketTrioMotto1::
+    .string "JESSIE: To seize this tower, floor\n"
+    .string "by floor!$"
+
+SilphCo_11F_Text_RocketTrioMotto2::
+    .string "JAMES: And put a lock on every\n"
+    .string "door!$"
+
+SilphCo_11F_Text_RocketTrioMotto3::
+    .string "JESSIE: To crush all twerps who\n"
+    .string "dare to climb!$"
+
+SilphCo_11F_Text_RocketTrioMotto4::
+    .string "JAMES: And make them late for\n"
+    .string "dinnertime!$"
+
+SilphCo_11F_Text_RocketTrioMotto5::
+    .string "JESSIE!$"
+
+SilphCo_11F_Text_RocketTrioMotto6::
+    .string "JAMES!$"
+
+SilphCo_11F_Text_RocketTrioMotto7::
+    .string "JESSIE: TEAM ROCKET stands at the\n"
+    .string "very top!$"
+
+SilphCo_11F_Text_RocketTrioMotto8::
+    .string "JAMES: So turn around now, or get\n"
+    .string "ready to drop!$"
+
+SilphCo_11F_Text_RocketTrioMeowth::
+    .string "MEOWTH: Meowth! That's right!$"
+
+SilphCo_11F_Text_RocketTrioTwerp::
+    .string "JESSIE: First the GAME CORNER,\n"
+    .string "then our hideout!\p"
+    .string "This time, we're stopping you for\n"
+    .string "good, twerp!$"
+
+SilphCo_11F_Text_RocketTrioMeeting::
+    .string "JAMES: The BOSS is in a very\n"
+    .string "important meeting.\p"
+    .string "Nobody gets past us to interfere!$"
+
+SilphCo_11F_Text_RocketTrioAgain::
+    .string "JESSIE: Back for more, twerp?\n"
+    .string "You're still not getting through!$"
+
+SilphCo_11F_Text_RocketTrioIntro::
+    .string "MEOWTH: Let's get 'em!$"
+
+SilphCo_11F_Text_RocketTrioNotEnough::
+    .string "JESSIE: You can't even battle two\n"
+    .string "on two? How pathetic!\p"
+    .string "JAMES: We're not budging until you\n"
+    .string "have two POKéMON ready to battle!$"
+
+SilphCo_11F_Text_RocketTrioDefeat::
+    .string "Not again!$"
+
+SilphCo_11F_Text_RocketTrioOver::
+    .string "JESSIE: This might really be it for\n"
+    .string "us, JAMES…$"
+
+SilphCo_11F_Text_RocketTrioBoss::
+    .string "JAMES: But the BOSS is right\n"
+    .string "through there!\p"
+    .string "He'll stop you, twerp!$"
+
+SilphCo_11F_Text_RocketTrioBlastOff::
+    .string "Looks like TEAM ROCKET's\n"
+    .string "blasting off again!$"
 
 SilphCo_11F_Text_MonitorHasMonsOnIt::
     .string "The monitor has POKéMON on it!$"

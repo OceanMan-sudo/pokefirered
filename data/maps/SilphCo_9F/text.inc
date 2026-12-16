@@ -20,15 +20,15 @@ SilphCo_9F_Text_Grunt1PostBattle::
     .string "your age…$"
 
 SilphCo_9F_Text_EdIntro::
-    .string "Your POKéMON have weak points!\n"
-    .string "I can nail them!$"
+    .string "I've analyzed your weak points.\n"
+    .string "With science!$"
 
 SilphCo_9F_Text_EdDefeat::
-    .string "You hammered me!$"
+    .string "You out-scienced me!$"
 
 SilphCo_9F_Text_EdPostBattle::
-    .string "Exploiting weak spots does work.\n"
-    .string "Think about type advantages.$"
+    .string "My precious science wasn't enough\n"
+    .string "to outplay you.$"
 
 SilphCo_9F_Text_Grunt2Intro::
     .string "I am one of the four ROCKET\n"
