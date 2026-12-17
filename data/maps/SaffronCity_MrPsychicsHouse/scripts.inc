@@ -23,3 +23,7 @@ SaffronCity_MrPsychicsHouse_EventScript_AlreadyGotTM29::
 	msgbox SaffronCity_MrPsychicsHouse_Text_ExplainTM29
 	release
 	end
+
+SaffronCity_MrPsychicsHouse_EventScript_TV::
+	msgbox SaffronCity_MrPsychicsHouse_Text_TV, MSGBOX_SIGN
+	end

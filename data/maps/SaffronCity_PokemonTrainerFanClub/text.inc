@@ -288,3 +288,10 @@ SaffronCity_PokemonTrainerFanClub_Text_NeverBeFanOfAnyoneButMaster::
     .string "to spread word of his greatness.\p"
     .string "Hiyah!$"
 
+SaffronCity_PokemonTrainerFanClub_Text_TV::
+    .string "There's a show on TV.\p"
+    .string "On a dying planet, a golden warrior\n"
+    .string "clashes with an evil space tyrant.\p"
+    .string "“Can he defeat this powerful foe?\n"
+    .string "Find out next time on…”\p"
+    .string "It's an anime!$"

@@ -427,3 +427,7 @@ SaffronCity_PokemonTrainerFanClub_EventScript_BlackBeltOnlyNonFan::
 	msgbox SaffronCity_PokemonTrainerFanClub_Text_NeverBeFanOfAnyoneButMaster
 	release
 	end
+
+SaffronCity_PokemonTrainerFanClub_EventScript_TV::
+	msgbox SaffronCity_PokemonTrainerFanClub_Text_TV, MSGBOX_SIGN
+	end

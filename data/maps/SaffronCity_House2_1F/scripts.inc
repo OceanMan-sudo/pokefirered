@@ -20,6 +20,12 @@ SaffronCity_House2_1F_EventScript_Man::
 	end
 
 
+SaffronCity_House2_1F_EventScript_TV::
+# 20 "data/maps/SaffronCity_House2_1F/scripts.pory"
+	msgbox SaffronCity_House2_1F_EventScript_TV_Text_0, MSGBOX_SIGN
+	end
+
+
 SaffronCity_House2_1F_EventScript_OldMan_Text_0:
 # 5 "data/maps/SaffronCity_House2_1F/scripts.pory"
 	.string "The floating world of SAFFRON CITY…\n"
@@ -44,3 +50,14 @@ SaffronCity_House2_1F_EventScript_Man_Text_0:
 	.string "and even more people. Grandpa\l"
 	.string "loves telling stories about the\l"
 	.string "nights he spent there.$"
+
+SaffronCity_House2_1F_EventScript_TV_Text_0:
+# 20 "data/maps/SaffronCity_House2_1F/scripts.pory"
+	.string "There's a movie on TV.\p"
+	.string "A king leads his army to the gates of\n"
+	.string "a besieged city.\p"
+	.string "The king sits tall upon his mount and,\n"
+	.string "with a thunderous voice, commands\l"
+	.string "his men to ride now, ride for ruin\l"
+	.string "and the world's ending…\p"
+	.string "It's the greatest movie ever made!$"

@@ -22,3 +22,7 @@ SaffronCity_House_EventScript_Pidgey::
 SaffronCity_House_EventScript_Letter::
 	msgbox SaffronCity_House_Text_ExplainPPUp, MSGBOX_SIGN
 	end
+
+SaffronCity_House_EventScript_TV::
+	msgbox SaffronCity_House_Text_TV, MSGBOX_SIGN
+	end

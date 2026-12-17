@@ -18,3 +18,7 @@ SaffronCity_CopycatsHouse_1F_EventScript_Chansey::
 	waitmoncry
 	release
 	end
+
+SaffronCity_CopycatsHouse_1F_EventScript_TV::
+	msgbox SaffronCity_CopycatsHouse_1F_Text_TV, MSGBOX_SIGN
+	end

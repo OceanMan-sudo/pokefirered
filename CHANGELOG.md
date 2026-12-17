@@ -10,6 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
+- **Saffron TVs (16 December, owner's text, [notes](docs/owner_notes/2026-12-16_saffron_house2.md)):** the five readable TVs each have their own show or movie. **Not yet tested.**
 - **Saffron two-floor house and Battle House Lass (16 December, owner's plan, [notes](docs/owner_notes/2026-12-16_saffron_house2.md)):** new house at (36, 38) with an OLD MAN, BEAUTY and MAN downstairs and a LITTLE BOY upstairs (red and green words in his line); a LASS in the Battle House talks about BRIGHTPOWDER. **Not yet tested.**
 - **Saffron Battle House trainers and repeat prizes (16 December, owner's plan, [notes](docs/owner_notes/2026-12-15_battle_houses.md)):** COOLTRAINERS AARON and LINDSAY, NINJA BOY MIKEY and VETERAN THOMAS (new class) replace BRENDAN, MAY, DUKE and SYLVIA, all double battles at Lv 34–35; after the main prize, beating everyone again in a visit gives a FRESH WATER (Saffron) or SITRUS BERRY (Cerulean). **Not yet tested.**
 - **Battle Houses (15 December, owner's plan, [notes](docs/owner_notes/2026-12-15_battle_houses.md)):** new room in all three (museum tiles, battle court, L-shaped counter); in Cerulean and Saffron a cashier asks ¥100 on every visit, a prize giver stands behind the counter, and the trainers can be battled again on each visit once the prize is won; new line for the Cerulean SUPER NERD. **Not yet tested.**
