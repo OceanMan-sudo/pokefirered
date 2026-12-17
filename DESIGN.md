@@ -397,7 +397,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
 ### Move tutors and relearner
 - **Move relearner**, free and unlimited: the FAT MAN at (17, 8) in the Fuchsia SAFARI ZONE office, once the player has caught a TAUROS (moved from Fuchsia City House 3 on 13 December; the Cerulean City one was removed on 1 December). Until then there is no relearner. It can offer up to 25 level-up moves per Pokémon.
 - **Helpful NPCs** (tested; the Pallet Town test copies were removed on 29 November, and their real homes are chosen during the Kanto pass):
-  - Ability changer: switches a Pokémon to its other ability.
+  - Ability changer: switches a Pokémon to its other ability. Old man in his own house in Saffron City, 1,000 Game Corner coins (16 December).
   - Nature changer: asks which stat to raise and which to lower (the same stat twice gives a neutral nature). Only the nature changes; gender, shininess and ability stay.
   - Egg move tutor: teaches the egg moves of the Pokémon's first stage, through the relearner's menu.
 - **Route rewards:** an NPC rewards beating every trainer on a route. Each teaches its move once:
@@ -493,7 +493,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 - **Celadon prize rescue** (owner, 8 December): a WOMAN in the Celadon Hotel (15, 8) is sad that POKéMON are Game Corner prizes and asks the player to rescue them. With all five prize POKéMON bought she gives a level 5 Johto starter matching the player's starter (BULBASAUR → CHIKORITA, CHARMANDER → CYNDAQUIL, SQUIRTLE → TOTODILE). [Notes](docs/owner_notes/2026-12-08_prize_rescue_npc.md).
 - **Slot machine odds:** every slot machine plays the same. The machine number the script sets is never used; each play draws a random odds setting (`GetRandomSlotMachineId`, `src/field_specials.c`: setting 0 in 11 of 22 plays, 1 in 2, 2, 3 in 3 each, 4 in 2, 5 in 1).
 
-### 20 new maps
+### 22 new maps
 | Map | Contents | State |
 |---|---|---|
 | Pallet new home 1 (1F, 2F) | Residents | In use |
@@ -509,6 +509,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Celadon Berry House | Berry shop | In use |
 | Celadon Poké Ball shop | Ball shop | In use |
 | Saffron Battle House | 4 trainers, Bright Powder | In use |
+| Saffron ability changer's house (1F, 2F) | Ability changer for 1,000 coins (16 December) | In use |
 | Saffron two-floor house (1F, 2F) | Residents; same rooms as the Copycat's house (16 December) | In use |
 | Cinnabar Battle House | Clerk only | Unfinished |
 | Route 15 House of Elements | Punch tutors | In use |

@@ -1418,6 +1418,8 @@ Text_TestMsg::
 
 	.include "data/maps/SaffronCity_House2_1F/scripts.inc"
 	.include "data/maps/SaffronCity_House2_2F/scripts.inc"
+	.include "data/maps/SaffronCity_AbilityChangersHouse_1F/scripts.inc"
+	.include "data/maps/SaffronCity_AbilityChangersHouse_2F/scripts.inc"
 
 	.include "data/maps/CeruleanCity_BattleHouse/scripts.inc"
 	.include "data/maps/CeruleanCity_BattleHouse/text.inc"

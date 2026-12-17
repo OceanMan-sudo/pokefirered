@@ -1,0 +1,7 @@
+# Owner, 16 December 2026: upstairs in the ability changer's house
+mapscripts SaffronCity_AbilityChangersHouse_2F_MapScripts {}
+
+script SaffronCity_AbilityChangersHouse_2F_EventScript_Woman {
+    msgbox(format("Have you heard of the LEGENDARY BEASTS? They're POKéMON native to JOHTO, but people say they've been sighted around KANTO as well…"), MSGBOX_NPC)
+    end
+}

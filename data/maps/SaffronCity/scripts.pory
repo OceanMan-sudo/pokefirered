@@ -133,6 +133,11 @@ SaffronCity_EventScript_TrainerFanClubSign::
 	end
 `
 
+script SaffronCity_EventScript_AbilityChangerSign {
+    msgbox("POKéMON ABILITY CHANGER\p“If you've got COINS, you've got a\nnew ABILITY!”", MSGBOX_SIGN)
+    end
+}
+
 script BattleHouseSign {
     lock
     msgbox(format("SAFFRON CITY BATTLE HOUSE"))

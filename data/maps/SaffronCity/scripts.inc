@@ -265,34 +265,44 @@ SaffronCity_EventScript_TrainerFanClubSign::
 # 133 "data/maps/SaffronCity/scripts.pory"
 	end
 
-BattleHouseSign::
+SaffronCity_EventScript_AbilityChangerSign::
 # 137 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_EventScript_AbilityChangerSign_Text_0, MSGBOX_SIGN
+	end
+
+
+BattleHouseSign::
+# 142 "data/maps/SaffronCity/scripts.pory"
 	lock
-# 138 "data/maps/SaffronCity/scripts.pory"
+# 143 "data/maps/SaffronCity/scripts.pory"
 	msgbox BattleHouseSign_Text_0
-# 139 "data/maps/SaffronCity/scripts.pory"
+# 144 "data/maps/SaffronCity/scripts.pory"
 	release
 	end
 
 
 IronFist::
-# 144 "data/maps/SaffronCity/scripts.pory"
+# 149 "data/maps/SaffronCity/scripts.pory"
 	lock
-# 145 "data/maps/SaffronCity/scripts.pory"
+# 150 "data/maps/SaffronCity/scripts.pory"
 	faceplayer
-# 146 "data/maps/SaffronCity/scripts.pory"
+# 151 "data/maps/SaffronCity/scripts.pory"
 	msgbox IronFist_Text_0
-# 147 "data/maps/SaffronCity/scripts.pory"
+# 152 "data/maps/SaffronCity/scripts.pory"
 	release
 	end
 
 
+SaffronCity_EventScript_AbilityChangerSign_Text_0:
+# 137 "data/maps/SaffronCity/scripts.pory"
+	.string "POKéMON ABILITY CHANGER\p“If you've got COINS, you've got a\nnew ABILITY!”$"
+
 BattleHouseSign_Text_0:
-# 138 "data/maps/SaffronCity/scripts.pory"
+# 143 "data/maps/SaffronCity/scripts.pory"
 	.string "SAFFRON CITY BATTLE HOUSE$"
 
 IronFist_Text_0:
-# 146 "data/maps/SaffronCity/scripts.pory"
+# 151 "data/maps/SaffronCity/scripts.pory"
 	.string "POKéMON with the ability IRON FIST\n"
 	.string "have entered the TEKKEN! The IRON\l"
 	.string "FIST ability boosts punching moves\l"

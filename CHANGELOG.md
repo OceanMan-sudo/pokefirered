@@ -10,6 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
+- **Ability changer's house in Saffron (16 December, owner's plan, [notes](docs/owner_notes/2026-12-16_ability_changer.md)):** new two-floor house at (18, 14) with its own rooms; an OLD MAN switches a POKéMON to its other ABILITY for 1,000 COINS; sign outside. **Not yet tested.**
 - **Saffron TVs (16 December, owner's text, [notes](docs/owner_notes/2026-12-16_saffron_house2.md)):** the five readable TVs each have their own show or movie. **Not yet tested.**
 - **Saffron two-floor house and Battle House Lass (16 December, owner's plan, [notes](docs/owner_notes/2026-12-16_saffron_house2.md)):** new house at (36, 38) with an OLD MAN, BEAUTY and MAN downstairs and a LITTLE BOY upstairs (red and green words in his line); a LASS in the Battle House talks about BRIGHTPOWDER. **Not yet tested.**
 - **Saffron Battle House trainers and repeat prizes (16 December, owner's plan, [notes](docs/owner_notes/2026-12-15_battle_houses.md)):** COOLTRAINERS AARON and LINDSAY, NINJA BOY MIKEY and VETERAN THOMAS (new class) replace BRENDAN, MAY, DUKE and SYLVIA, all double battles at Lv 34–35; after the main prize, beating everyone again in a visit gives a FRESH WATER (Saffron) or SITRUS BERRY (Cerulean). **Not yet tested.**

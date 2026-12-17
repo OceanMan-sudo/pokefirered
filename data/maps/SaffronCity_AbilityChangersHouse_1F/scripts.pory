@@ -1,0 +1,99 @@
+# Owner, 16 December 2026: the ability changer's house at (18, 14) in Saffron City
+# Notes: docs/owner_notes/2026-12-16_ability_changer.md
+mapscripts SaffronCity_AbilityChangersHouse_1F_MapScripts {}
+
+const ABILITY_CHANGE_COINS = 1000
+
+# GetAbilityChangeInfo (src/field_specials.c) fills in STR_VAR_1 = the ABILITY it has now, STR_VAR_2 = the other
+# one and STR_VAR_3 = its name. The coins box also writes to STR_VAR_1, so ask again after drawing the box.
+script SaffronCity_AbilityChangersHouse_1F_EventScript_AbilityChanger {
+    lock
+    faceplayer
+    if (!flag(FLAG_GOT_COIN_CASE)) {
+        msgbox(SaffronCity_AbilityChangersHouse_1F_Text_Intro, MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            msgbox(format("What, you don't even have a COIN CASE? Then you can't have any COINS!\pGet yourself one in CELADON CITY, win big at the GAME CORNER, and then we'll talk."))
+        } else {
+            msgbox(SaffronCity_AbilityChangersHouse_1F_Text_Declined)
+        }
+        release
+        end
+    }
+    showcoinsbox(0, 0)
+    msgbox(SaffronCity_AbilityChangersHouse_1F_Text_Intro, MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        goto(SaffronCity_AbilityChangersHouse_1F_EventScript_Declined)
+    }
+    checkcoins(VAR_RESULT)
+    if (var(VAR_RESULT) < ABILITY_CHANGE_COINS) {
+        msgbox(format("Hey, you don't have 1,000 COINS! I may be a gambler, but I don't work for free.\pTry your luck at the GAME CORNER, then come back and see me!"))
+        closemessage
+        hidecoinsbox(0, 0)
+        release
+        end
+    }
+    msgbox(format("That's what I like to hear! So, which POKéMON am I working with?"))
+    closemessage
+    hidecoinsbox(0, 0)
+    goto(SaffronCity_AbilityChangersHouse_1F_EventScript_ChooseMon)
+}
+
+script SaffronCity_AbilityChangersHouse_1F_EventScript_ChooseMon {
+    special(ChoosePartyMon)
+    waitstate
+    if (var(VAR_0x8004) >= PARTY_SIZE) {
+        msgbox(SaffronCity_AbilityChangersHouse_1F_Text_Declined)
+        release
+        end
+    }
+    specialvar(VAR_RESULT, GetAbilityChangeInfo)
+    switch (var(VAR_RESULT)) {
+        case 0:
+            msgbox(format("Heh, that's an EGG! Even I can't work with that. Pick another one!"))
+            goto(SaffronCity_AbilityChangersHouse_1F_EventScript_ChooseMon)
+        case 1:
+            msgbox(format("Hmm… {STR_VAR_3} doesn't have the aptitude. {STR_VAR_1} is the only ABILITY it can have.\pGot another POKéMON for me?"))
+            goto(SaffronCity_AbilityChangersHouse_1F_EventScript_ChooseMon)
+    }
+    showcoinsbox(0, 0)
+    specialvar(VAR_RESULT, GetAbilityChangeInfo)
+    msgbox(format("Ah, {STR_VAR_3} has the aptitude!\pRight now, its ABILITY is {STR_VAR_1}. I can change it to {STR_VAR_2}.\pThat'll be 1,000 COINS. Do we have a deal?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        goto(SaffronCity_AbilityChangersHouse_1F_EventScript_Declined)
+    }
+    removecoins(ABILITY_CHANGE_COINS)
+    updatecoinsbox(0, 5)
+    playse(SE_SHOP)
+    waitse
+    msgbox(format("Heh, pleasure doing business with you! Now, watch a master at work…"))
+    closemessage
+    hidecoinsbox(0, 0)
+    special(ChangeMonAbility)
+    playse(SE_EXP_MAX)
+    waitse
+    specialvar(VAR_RESULT, GetAbilityChangeInfo)
+    msgbox(format("And that's that! {STR_VAR_3}'s ABILITY is now {STR_VAR_1}!\pNow, if you'll excuse me, I've got a feeling my luck's about to turn around…"))
+    release
+    end
+}
+
+script SaffronCity_AbilityChangersHouse_1F_EventScript_Declined {
+    msgbox(SaffronCity_AbilityChangersHouse_1F_Text_Declined)
+    closemessage
+    hidecoinsbox(0, 0)
+    release
+    end
+}
+
+text SaffronCity_AbilityChangersHouse_1F_Text_Intro {
+    format("Heh, I can change a POKéMON's ABILITY if it has the aptitude!\pIt'll cost you 1,000 COINS, though. I've got a few losses to make up at the GAME CORNER…\pSo, what do you say?")
+}
+
+text SaffronCity_AbilityChangersHouse_1F_Text_Declined {
+    format("Suit yourself! You know where to find me if you change your mind.")
+}
+
+script SaffronCity_AbilityChangersHouse_1F_EventScript_Youngster {
+    msgbox(format("My old man really is as good as they say. He's a genius when it comes to changing a POKéMON's ABILITY.\pUnfortunately, he's also quite the gambler… He insists on being paid in GAME CORNER COINS!"), MSGBOX_NPC)
+    end
+}

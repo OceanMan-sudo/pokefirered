@@ -4632,6 +4632,30 @@
       "secondary_tileset": "gTileset_GenericBuilding2",
       "border_filepath": "data/layouts/Route18_EastEntrance_1F/border.bin",
       "blockdata_filepath": "data/layouts/Route18_EastEntrance_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_ABILITY_CHANGERS_HOUSE_1F",
+      "name": "SaffronCity_AbilityChangersHouse_1F_Layout",
+      "width": 12,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding1",
+      "border_filepath": "data/layouts/SaffronCity_AbilityChangersHouse_1F/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCity_AbilityChangersHouse_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_ABILITY_CHANGERS_HOUSE_2F",
+      "name": "SaffronCity_AbilityChangersHouse_2F_Layout",
+      "width": 12,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding1",
+      "border_filepath": "data/layouts/SaffronCity_AbilityChangersHouse_2F/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCity_AbilityChangersHouse_2F/map.bin"
     }
   ]
 }
