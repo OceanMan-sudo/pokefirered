@@ -30,11 +30,26 @@ text CeruleanCity_BattleHouse_Text_Welcome {
     format("Welcome to the CERULEAN CITY BATTLE HOUSE! Defeat all three trainers and win a fabulous prize!\pEvery battle here is a double battle, so you will need at least two POKéMON.")
 }
 
+# VAR_TEMP_2 is 1 once a prize has been handed over on this visit (it clears on entering the house),
+# so one visit never gives two prizes
 script CeruleanCityBattleHouseClerk {
     lock
     faceplayer
-    if (flag(FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE)) {
-        msgbox(format("Congratulations on completing the CERULEAN CITY BATTLE HOUSE! We hope you enjoy your prize!\pOur trainers would love a rematch. They're ready for you every time you visit!"))
+    if (var(VAR_TEMP_2) == 1) {
+        msgbox(format("Thank you for battling with us today! Come back any time for a rematch with our trainers!\pThere's a SITRUS BERRY for you each time you defeat all three of them!"))
+    } elif (flag(FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE) && defeated(TRAINER_SCHOOL_KID_SHELLY) && defeated(TRAINER_KINDLER_KEVIN) && defeated(TRAINER_GUITARIST_GALE)) {
+        msgbox(format("Congratulations! You defeated all three trainers again! Please accept this SITRUS BERRY as your prize!"))
+        checkitemspace(ITEM_SITRUS_BERRY, 1)
+        if (var(VAR_RESULT) == FALSE) {
+            msgbox(format("Oh, your BAG is full! Please make some room before you leave, or you'll have to defeat everyone again for your prize."))
+            release
+            end
+        }
+        giveitem(ITEM_SITRUS_BERRY, 1)
+        setvar(VAR_TEMP_2, 1)
+        msgbox(format("We hope to see you again soon!"))
+    } elif (flag(FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE)) {
+        msgbox(format("Welcome back to the CERULEAN CITY BATTLE HOUSE! Our trainers are ready for a rematch!\pDefeat all three of them again, and I'll have a SITRUS BERRY for you!"))
     } elif (defeated(TRAINER_SCHOOL_KID_SHELLY) && defeated(TRAINER_KINDLER_KEVIN) && defeated(TRAINER_GUITARIST_GALE)) {
         msgbox(format("Congratulations on defeating every trainer in the CERULEAN CITY BATTLE HOUSE! Please accept this EXP. SHARE as a reward for completing our challenge!"))
         checkitemspace(ITEM_EXP_SHARE, 1)
@@ -45,7 +60,8 @@ script CeruleanCityBattleHouseClerk {
         }
         giveitem(ITEM_EXP_SHARE, 1)
         setflag(FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE)
-        msgbox(format("We do hope you enjoy your prize! Come back any time for a rematch with our trainers!"))
+        setvar(VAR_TEMP_2, 1)
+        msgbox(format("We do hope you enjoy your prize! Come back any time for a rematch with our trainers!\pThere's a SITRUS BERRY for you each time you defeat all three of them!"))
     } else {
         msgbox(format("This is the prize counter! Defeat all three trainers on the court, then come and see me for a fabulous prize!"))
     }

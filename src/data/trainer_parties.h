@@ -5491,45 +5491,39 @@ static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerJulie[] = {
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerDuke[] = {
+static const struct TrainerMonItemCustomMoves sParty_CooltrainerAaron[] = {
     {
         .iv = 100,
-        .lvl = 34,
-        .species = SPECIES_CAMERUPT,
-        .moves = {MOVE_AMNESIA, MOVE_MAGNITUDE, MOVE_REST, MOVE_EMBER},
+        .lvl = 35,
+        .species = SPECIES_FURRET,
+        .heldItem = ITEM_ROCKY_HELMET,
+        .moves = {MOVE_FOLLOW_ME, MOVE_HELPING_HAND, MOVE_BODY_SLAM, MOVE_SHADOW_BALL},
     },
     {
         .iv = 100,
-        .lvl = 34,
-        .species = SPECIES_SABLEYE,
-        .moves = {MOVE_FAKE_OUT, MOVE_AERIAL_ACE, MOVE_TORMENT, MOVE_FAINT_ATTACK},
-    },
-    {
-        .iv = 100,
-        .lvl = 34,
-        .species = SPECIES_ZANGOOSE,
-        .moves = {MOVE_CRUSH_CLAW, MOVE_PURSUIT, MOVE_MUD_SLAP, MOVE_SWIFT},
+        .lvl = 35,
+        .species = SPECIES_POLIWRATH,
+        .heldItem = ITEM_SALAC_BERRY,
+        .moves = {MOVE_BELLY_DRUM, MOVE_DIVE, MOVE_DYNAMIC_PUNCH, MOVE_MEGA_PUNCH},
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerSylvia[] = {
+static const struct TrainerMonItemCustomMoves sParty_CooltrainerLindsay[] = {
     {
         .iv = 100,
-        .lvl = 34,
-        .species = SPECIES_GLALIE,
-        .moves = {MOVE_ICE_BEAM, MOVE_PROTECT, MOVE_BODY_SLAM, MOVE_ROLLOUT},
+        .lvl = 35,
+        .species = SPECIES_NINETALES,
+        .heldItem = ITEM_CHARCOAL,
+        .secondAbility = TRUE,
+        .moves = {MOVE_FLAMETHROWER, MOVE_CONFUSE_RAY, MOVE_FAINT_ATTACK, MOVE_EXTRASENSORY},
     },
     {
         .iv = 100,
-        .lvl = 34,
-        .species = SPECIES_MAWILE,
-        .moves = {MOVE_TORMENT, MOVE_SECRET_POWER, MOVE_FAINT_ATTACK, MOVE_BRICK_BREAK},
-    },
-    {
-        .iv = 100,
-        .lvl = 34,
-        .species = SPECIES_SEVIPER,
-        .moves = {MOVE_SWAGGER, MOVE_GIGA_DRAIN, MOVE_IRON_TAIL, MOVE_GLARE},
+        .lvl = 35,
+        .species = SPECIES_SUNFLORA,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .secondAbility = TRUE,
+        .moves = {MOVE_SOLAR_BEAM, MOVE_FLAMETHROWER, MOVE_DAZZLE_GLEAM, MOVE_EARTH_POWER},
     },
 };
 
@@ -5906,39 +5900,44 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderSabrina[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_PlayerSaffronMay[] = {
+static const struct TrainerMonItemCustomMoves sParty_VeteranThomas[] = {
     {
         .iv = 100,
         .lvl = 35,
-        .species = SPECIES_BEAUTIFLY,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_MUSCLE_BAND,
+        .moves = {MOVE_CRUNCH, MOVE_DRAGON_RAGE, MOVE_DRAGON_DANCE, MOVE_WATERFALL},
     },
     {
         .iv = 100,
         .lvl = 35,
-        .species = SPECIES_SKITTY,
-    },
-    {
-        .iv = 100,
-        .lvl = 37,
-        .species = SPECIES_BLAZIKEN,
+        .species = SPECIES_DEWGONG,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_ENCORE, MOVE_FAKE_OUT, MOVE_AQUA_JET, MOVE_SING},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_PlayerSaffronBrendan[] = {
+static const struct TrainerMonItemCustomMoves sParty_NinjaBoyMikey[] = {
     {
         .iv = 100,
-        .lvl = 35,
-        .species = SPECIES_SWELLOW,
+        .lvl = 34,
+        .species = SPECIES_GLIGAR,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_AERIAL_ACE, MOVE_SLASH, MOVE_X_SCISSOR, MOVE_TAILWIND},
     },
     {
         .iv = 100,
-        .lvl = 35,
-        .species = SPECIES_SPINDA,
+        .lvl = 34,
+        .species = SPECIES_SANDSLASH,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_SLASH, MOVE_DIG, MOVE_METAL_CLAW, MOVE_ROLLOUT},
     },
     {
         .iv = 100,
-        .lvl = 37,
-        .species = SPECIES_SWAMPERT,
+        .lvl = 34,
+        .species = SPECIES_SUDOWOODO,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_FLAIL, MOVE_SEISMIC_TOSS, MOVE_SUBSTITUTE},
     },
 };
 

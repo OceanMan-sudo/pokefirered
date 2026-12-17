@@ -31,7 +31,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_RS_BRENDAN",
+      "graphics_id": "OBJ_EVENT_GFX_NINJA_BOY",
       "x": 2,
       "y": 4,
       "elevation": 3,
@@ -40,12 +40,12 @@
       "movement_range_y": 2,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SaffronBrendan",
+      "script": "SaffronCity_BattleHouse_EventScript_Mikey",
       "flag": "0"
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_RS_MAY",
+      "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
       "x": 7,
       "y": 4,
       "elevation": 3,
@@ -54,7 +54,7 @@
       "movement_range_y": 2,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "SaffronMay",
+      "script": "SaffronCity_BattleHouse_EventScript_Thomas",
       "flag": "0"
     },
     {
@@ -68,7 +68,7 @@
       "movement_range_y": 2,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CoolTrainerSylvia",
+      "script": "SaffronCity_BattleHouse_EventScript_Lindsay",
       "flag": "0"
     },
     {
@@ -82,7 +82,7 @@
       "movement_range_y": 2,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CoolTrainerDuke",
+      "script": "SaffronCity_BattleHouse_EventScript_Aaron",
       "flag": "0"
     },
     {

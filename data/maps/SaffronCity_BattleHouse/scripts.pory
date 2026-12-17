@@ -4,10 +4,10 @@ mapscripts SaffronCity_BattleHouse_MapScripts {
     # Once the prize is won, everyone is ready to battle again on each visit
     MAP_SCRIPT_ON_TRANSITION {
         if (flag(FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE)) {
-            cleartrainerflag(TRAINER_PLAYER_BRENDAN)
-            cleartrainerflag(TRAINER_PLAYER_MAY)
-            cleartrainerflag(TRAINER_COOLTRAINER_DUKE)
-            cleartrainerflag(TRAINER_COOLTRAINER_SYLVIA)
+            cleartrainerflag(TRAINER_COOLTRAINER_AARON)
+            cleartrainerflag(TRAINER_COOLTRAINER_LINDSAY)
+            cleartrainerflag(TRAINER_NINJA_BOY_MIKEY)
+            cleartrainerflag(TRAINER_VETERAN_THOMAS)
         }
     }
 }
@@ -28,15 +28,30 @@ script SaffronCity_BattleHouse_EventScript_Cashier {
 }
 
 text SaffronCity_BattleHouse_Text_Welcome {
-    format("Welcome to the SAFFRON CITY BATTLE HOUSE! Defeat all four trainers and win a fabulous prize!\pFair warning: the trainers in here are tough!")
+    format("Welcome to the SAFFRON CITY BATTLE HOUSE! Defeat all four trainers and win a fabulous prize!\pEvery battle here is a double battle, so you will need at least two POKéMON. Fair warning: the trainers in here are tough!")
 }
 
+# VAR_TEMP_2 is 1 once a prize has been handed over on this visit (it clears on entering the house),
+# so one visit never gives two prizes
 script SaffronCityBattleHouseClerk {
     lock
     faceplayer
-    if (flag(FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE)) {
-        msgbox(format("Congratulations on completing the SAFFRON CITY BATTLE HOUSE! We hope you enjoy your prize!\pOur trainers would love a rematch. They're ready for you every time you visit!"))
-    } elif (defeated(TRAINER_PLAYER_BRENDAN) && defeated(TRAINER_PLAYER_MAY) && defeated(TRAINER_COOLTRAINER_DUKE) && defeated(TRAINER_COOLTRAINER_SYLVIA)) {
+    if (var(VAR_TEMP_2) == 1) {
+        msgbox(format("Thank you for battling with us today! Come back any time for a rematch with our trainers!\pThere's a FRESH WATER for you each time you defeat all four of them!"))
+    } elif (flag(FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE) && defeated(TRAINER_COOLTRAINER_AARON) && defeated(TRAINER_COOLTRAINER_LINDSAY) && defeated(TRAINER_NINJA_BOY_MIKEY) && defeated(TRAINER_VETERAN_THOMAS)) {
+        msgbox(format("Congratulations! You defeated all four trainers again! Please accept this FRESH WATER as your prize!"))
+        checkitemspace(ITEM_FRESH_WATER, 1)
+        if (var(VAR_RESULT) == FALSE) {
+            msgbox(format("Oh, your BAG is full! Please make some room before you leave, or you'll have to defeat everyone again for your prize."))
+            release
+            end
+        }
+        giveitem(ITEM_FRESH_WATER, 1)
+        setvar(VAR_TEMP_2, 1)
+        msgbox(format("We hope to see you again soon!"))
+    } elif (flag(FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE)) {
+        msgbox(format("Welcome back to the SAFFRON CITY BATTLE HOUSE! Our trainers are ready for a rematch!\pDefeat all four of them again, and I'll have a FRESH WATER for you!"))
+    } elif (defeated(TRAINER_COOLTRAINER_AARON) && defeated(TRAINER_COOLTRAINER_LINDSAY) && defeated(TRAINER_NINJA_BOY_MIKEY) && defeated(TRAINER_VETERAN_THOMAS)) {
         msgbox(format("Congratulations on defeating every trainer in the SAFFRON CITY BATTLE HOUSE! Please accept this BRIGHT POWDER as a reward for completing our challenge!"))
         checkitemspace(ITEM_BRIGHT_POWDER, 1)
         if (var(VAR_RESULT) == FALSE) {
@@ -46,7 +61,8 @@ script SaffronCityBattleHouseClerk {
         }
         giveitem(ITEM_BRIGHT_POWDER, 1)
         setflag(FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE)
-        msgbox(format("We do hope you enjoy your prize! Come back any time for a rematch with our trainers!"))
+        setvar(VAR_TEMP_2, 1)
+        msgbox(format("We do hope you enjoy your prize! Come back any time for a rematch with our trainers!\pThere's a FRESH WATER for you each time you defeat all four of them!"))
     } else {
         msgbox(format("This is the prize counter! Defeat all four trainers on the court, then come and see me for a fabulous prize!"))
     }
@@ -54,91 +70,90 @@ script SaffronCityBattleHouseClerk {
     end
 }
 
-script SaffronMay{
-    lock
-    faceplayer
-	trainerbattle_single(TRAINER_PLAYER_MAY, MayIntro, MayDefeated)
-	msgbox(MayPostBattle, MSGBOX_AUTOCLOSE) 
-	waitmessage
-    release
-    end
- 
-}
-
-script SaffronBrendan{
-    lock
-    faceplayer
-	trainerbattle_single(TRAINER_PLAYER_BRENDAN, BrendanIntro, BrendanDefeated)
-	msgbox(BrendanPostBattle, MSGBOX_AUTOCLOSE) 
-	waitmessage
-    release
+script SaffronCity_BattleHouse_EventScript_Aaron {
+    trainerbattle_double(TRAINER_COOLTRAINER_AARON, SaffronCity_BattleHouse_Text_AaronIntro, SaffronCity_BattleHouse_Text_AaronDefeat, SaffronCity_BattleHouse_Text_AaronNotEnoughMons)
+    msgbox(SaffronCity_BattleHouse_Text_AaronPostBattle, MSGBOX_AUTOCLOSE)
     end
 }
 
-script CoolTrainerDuke {
-    lock
-    faceplayer
-    trainerbattle_single(TRAINER_COOLTRAINER_DUKE, DukeIntro, DukeDefeated)
-    msgbox(DukePostBattle, MSGBOX_AUTOCLOSE)
-    waitmessage
-    release
+text SaffronCity_BattleHouse_Text_AaronIntro {
+    format("Have you heard of the BATTLE FRONTIER?")
+}
+
+text SaffronCity_BattleHouse_Text_AaronDefeat {
+    format("You're good!")
+}
+
+text SaffronCity_BattleHouse_Text_AaronPostBattle {
+    format("The BATTLE FRONTIER is a huge park dedicated to battling. I want to visit it someday, but it's very far away…")
+}
+
+text SaffronCity_BattleHouse_Text_AaronNotEnoughMons {
+    format("We only do double battles here. Come back with two POKéMON that can battle!")
+}
+
+script SaffronCity_BattleHouse_EventScript_Lindsay {
+    trainerbattle_double(TRAINER_COOLTRAINER_LINDSAY, SaffronCity_BattleHouse_Text_LindsayIntro, SaffronCity_BattleHouse_Text_LindsayDefeat, SaffronCity_BattleHouse_Text_LindsayNotEnoughMons)
+    msgbox(SaffronCity_BattleHouse_Text_LindsayPostBattle, MSGBOX_AUTOCLOSE)
     end
 }
 
-script CoolTrainerSylvia {
-    lock  
-     faceplayer
-    trainerbattle_single(TRAINER_COOLTRAINER_SYLVIA, SylviaIntro, SylviaDefeated)
-    msgbox(SylviaPostBattle, MSGBOX_AUTOCLOSE)
-    waitmessage
-    release
+text SaffronCity_BattleHouse_Text_LindsayIntro {
+    format("The BATTLE HOUSE facilities let me test out my new teams!")
+}
+
+text SaffronCity_BattleHouse_Text_LindsayDefeat {
+    format("What a battle!")
+}
+
+text SaffronCity_BattleHouse_Text_LindsayPostBattle {
+    format("It's important to test out your new team compositions before taking part in serious battles.")
+}
+
+text SaffronCity_BattleHouse_Text_LindsayNotEnoughMons {
+    format("I'm testing a double battle team. I need you to have two POKéMON that can battle!")
+}
+
+script SaffronCity_BattleHouse_EventScript_Mikey {
+    trainerbattle_double(TRAINER_NINJA_BOY_MIKEY, SaffronCity_BattleHouse_Text_MikeyIntro, SaffronCity_BattleHouse_Text_MikeyDefeat, SaffronCity_BattleHouse_Text_MikeyNotEnoughMons)
+    msgbox(SaffronCity_BattleHouse_Text_MikeyPostBattle, MSGBOX_AUTOCLOSE)
     end
 }
 
-text MayIntro {
-    format("You're saying I look familiar? Odd. This is my first time in the KANTO region!")
+text SaffronCity_BattleHouse_Text_MikeyIntro {
+    format("I walk the path of the SHINOBI!")
 }
 
-text MayDefeated {
-    "Wow, you're tough!"
+text SaffronCity_BattleHouse_Text_MikeyDefeat {
+    format("Nani!?")
 }
 
-text MayPostBattle {
-    format("You should visit the HOENN region sometime. There are tons of tough trainers and rare POKéMON to catch!")
+text SaffronCity_BattleHouse_Text_MikeyPostBattle {
+    format("I never give up on my POKéMON. That's my ninja way!")
 }
 
-text BrendanIntro {
-    format("My neighbor and I are on vacation from the HOENN region. Let's see what you got!")
+text SaffronCity_BattleHouse_Text_MikeyNotEnoughMons {
+    format("A SHINOBI never fights two against one! Come back with two POKéMON that can battle!")
 }
 
-text BrendanDefeated {
-    format("Wow, you're no joke!")
+script SaffronCity_BattleHouse_EventScript_Thomas {
+    trainerbattle_double(TRAINER_VETERAN_THOMAS, SaffronCity_BattleHouse_Text_ThomasIntro, SaffronCity_BattleHouse_Text_ThomasDefeat, SaffronCity_BattleHouse_Text_ThomasNotEnoughMons)
+    msgbox(SaffronCity_BattleHouse_Text_ThomasPostBattle, MSGBOX_AUTOCLOSE)
+    end
 }
 
-text BrendanPostBattle {
-    format("I wish I could stick around KANTO a bit longer, but I'll need to return to LITTLEROOT TOWN soon.")
+text SaffronCity_BattleHouse_Text_ThomasIntro {
+    format("Show me the strength of KANTO!")
 }
 
-text DukeIntro {
-    format("This music is just so catchy!")
+text SaffronCity_BattleHouse_Text_ThomasDefeat {
+    format("Powerful, indeed.")
 }
 
-text DukeDefeated {
-    format("This tune is gonna be stuck in my head all day!")
+text SaffronCity_BattleHouse_Text_ThomasPostBattle {
+    format("I am visiting from the HOENN region. I intend to challenge every BATTLE HOUSE in KANTO.")
 }
 
-text DukePostBattle {
-    format("This place got a full makeover! A real battle court, a cashier, even a prize counter. So this is where my ¥100 went!")
-}
-
-text SylviaIntro {
-    format("Am I crazy or are those two HOENN trainers super familiar?")
-}
-
-text SylviaDefeated {
-    format("Seriously, that's BRENDAN and MAY from HOENN!")
-}
-
-text SylviaPostBattle {
-    format("I wonder what those two are doing here in SAFFRON CITY?")
+text SaffronCity_BattleHouse_Text_ThomasNotEnoughMons {
+    format("A double battle calls for two POKéMON. Return when you have two that can battle.")
 }

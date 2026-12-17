@@ -189,7 +189,7 @@
 #define TRAINER_CLASS_NONE                0
 #define TRAINER_CLASS_PKMN_TRAINER_UNUSED 1
 #define TRAINER_CLASS_ROCKET_DUO          2 // was TRAINER_CLASS_AQUA_LEADER (unused RS class): JESSIE & JAMES at the ROOST CAFE; shown as "JESSIE &" before the name "JAMES"
-#define TRAINER_CLASS_TEAM_AQUA           3
+#define TRAINER_CLASS_VETERAN             3 // was TRAINER_CLASS_TEAM_AQUA (unused RS class): VETERAN THOMAS, Saffron Battle House (16 December 2026)
 #define TRAINER_CLASS_RS_AROMA_LADY       4
 #define TRAINER_CLASS_RS_RUIN_MANIAC      5
 #define TRAINER_CLASS_KUNOICHI            6 // was TRAINER_CLASS_INTERVIEWER (unused RS class): KUNOICHI JANINE, Fuchsia City (13 December 2026)

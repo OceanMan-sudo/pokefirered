@@ -88,8 +88,8 @@
 #define TRAINER_SCHOOL_KID_SHELLY             83
 #define TRAINER_KINDLER_KEVIN                        84
 #define TRAINER_GUITARIST_GALE                      85
-#define TRAINER_COOLTRAINER_SYLVIA                   86
-#define TRAINER_COOLTRAINER_DUKE                  87
+#define TRAINER_COOLTRAINER_LINDSAY              86 // was TRAINER_COOLTRAINER_SYLVIA (replaced 16 December): Saffron Battle House
+#define TRAINER_COOLTRAINER_AARON                87 // was TRAINER_COOLTRAINER_DUKE (replaced 16 December): Saffron Battle House
 #define TRAINER_PICNICKER_SALLY                   88
 // Actual FRLG trainers start here
 #define TRAINER_YOUNGSTER_BEN                     89
@@ -515,8 +515,8 @@
 #define TRAINER_YOUNGSTER_CHAD_4                 509
 #define TRAINER_HIKER_FRANKLIN_2                 510
 #define TRAINER_PKMN_PROF_PROF_OAK               511
-#define TRAINER_PLAYER_BRENDAN                   512
-#define TRAINER_PLAYER_MAY                       513
+#define TRAINER_NINJA_BOY_MIKEY                  512 // was TRAINER_PLAYER_BRENDAN (replaced 16 December): Saffron Battle House
+#define TRAINER_VETERAN_THOMAS                   513 // was TRAINER_PLAYER_MAY (replaced 16 December): Saffron Battle House
 #define TRAINER_PLAYER_RED                       514
 #define TRAINER_PLAYER_LEAF                      515
 #define TRAINER_TEAM_ROCKET_GRUNT_42             516

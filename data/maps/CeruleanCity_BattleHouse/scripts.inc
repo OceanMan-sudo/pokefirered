@@ -31,11 +31,15 @@ CeruleanCity_BattleHouse_EventScript_Cashier::
 CeruleanCityBattleHouseClerk::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE, CeruleanCityBattleHouseClerk_2
+	compare VAR_TEMP_2, 1
+	goto_if_eq CeruleanCityBattleHouseClerk_2
+	goto_if_set FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE, CeruleanCityBattleHouseClerk_14
+CeruleanCityBattleHouseClerk_12:
+	goto_if_set FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE, CeruleanCityBattleHouseClerk_4
 	checktrainerflag TRAINER_SCHOOL_KID_SHELLY
-	goto_if 1, CeruleanCityBattleHouseClerk_6
-CeruleanCityBattleHouseClerk_4:
-	msgbox CeruleanCityBattleHouseClerk_Text_4
+	goto_if 1, CeruleanCityBattleHouseClerk_8
+CeruleanCityBattleHouseClerk_6:
+	msgbox CeruleanCityBattleHouseClerk_Text_8
 CeruleanCityBattleHouseClerk_1:
 	release
 	end
@@ -46,26 +50,61 @@ CeruleanCityBattleHouseClerk_2:
 
 CeruleanCityBattleHouseClerk_3:
 	msgbox CeruleanCityBattleHouseClerk_Text_1
-	checkitemspace ITEM_EXP_SHARE, 1
+	checkitemspace ITEM_SITRUS_BERRY, 1
 	compare VAR_RESULT, FALSE
-	goto_if_eq CeruleanCityBattleHouseClerk_12
-	giveitem ITEM_EXP_SHARE, 1
-	setflag FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE
+	goto_if_eq CeruleanCityBattleHouseClerk_22
+	giveitem ITEM_SITRUS_BERRY, 1
+	setvar VAR_TEMP_2, 1
 	msgbox CeruleanCityBattleHouseClerk_Text_3
 	goto CeruleanCityBattleHouseClerk_1
 
+CeruleanCityBattleHouseClerk_4:
+	msgbox CeruleanCityBattleHouseClerk_Text_4
+	goto CeruleanCityBattleHouseClerk_1
+
 CeruleanCityBattleHouseClerk_5:
+	msgbox CeruleanCityBattleHouseClerk_Text_5
+	checkitemspace ITEM_EXP_SHARE, 1
+	compare VAR_RESULT, FALSE
+	goto_if_eq CeruleanCityBattleHouseClerk_25
+	giveitem ITEM_EXP_SHARE, 1
+	setflag FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE
+	setvar VAR_TEMP_2, 1
+	msgbox CeruleanCityBattleHouseClerk_Text_7
+	goto CeruleanCityBattleHouseClerk_1
+
+CeruleanCityBattleHouseClerk_7:
+	checktrainerflag TRAINER_GUITARIST_GALE
+	goto_if 1, CeruleanCityBattleHouseClerk_5
+	goto CeruleanCityBattleHouseClerk_6
+
+CeruleanCityBattleHouseClerk_8:
+	checktrainerflag TRAINER_KINDLER_KEVIN
+	goto_if 1, CeruleanCityBattleHouseClerk_7
+	goto CeruleanCityBattleHouseClerk_6
+
+CeruleanCityBattleHouseClerk_13:
+	checktrainerflag TRAINER_KINDLER_KEVIN
+	goto_if 1, CeruleanCityBattleHouseClerk_17
+	goto CeruleanCityBattleHouseClerk_12
+
+CeruleanCityBattleHouseClerk_14:
+	checktrainerflag TRAINER_SCHOOL_KID_SHELLY
+	goto_if 1, CeruleanCityBattleHouseClerk_13
+	goto CeruleanCityBattleHouseClerk_12
+
+CeruleanCityBattleHouseClerk_17:
 	checktrainerflag TRAINER_GUITARIST_GALE
 	goto_if 1, CeruleanCityBattleHouseClerk_3
-	goto CeruleanCityBattleHouseClerk_4
+	goto CeruleanCityBattleHouseClerk_12
 
-CeruleanCityBattleHouseClerk_6:
-	checktrainerflag TRAINER_KINDLER_KEVIN
-	goto_if 1, CeruleanCityBattleHouseClerk_5
-	goto CeruleanCityBattleHouseClerk_4
-
-CeruleanCityBattleHouseClerk_12:
+CeruleanCityBattleHouseClerk_22:
 	msgbox CeruleanCityBattleHouseClerk_Text_2
+	release
+	end
+
+CeruleanCityBattleHouseClerk_25:
+	msgbox CeruleanCityBattleHouseClerk_Text_6
 	release
 	end
 
@@ -110,31 +149,53 @@ CeruleanCity_BattleHouse_EventScript_Gale::
 
 
 CeruleanCityBattleHouseClerk_Text_0:
-	.string "Congratulations on completing the\n"
-	.string "CERULEAN CITY BATTLE HOUSE! We\l"
-	.string "hope you enjoy your prize!\p"
-	.string "Our trainers would love a rematch.\n"
-	.string "They're ready for you every time\l"
-	.string "you visit!$"
+	.string "Thank you for battling with us today!\n"
+	.string "Come back any time for a rematch\l"
+	.string "with our trainers!\p"
+	.string "There's a SITRUS BERRY for you each\n"
+	.string "time you defeat all three of them!$"
 
 CeruleanCityBattleHouseClerk_Text_1:
+	.string "Congratulations! You defeated all\n"
+	.string "three trainers again! Please accept\l"
+	.string "this SITRUS BERRY as your prize!$"
+
+CeruleanCityBattleHouseClerk_Text_2:
+	.string "Oh, your BAG is full! Please make\n"
+	.string "some room before you leave, or\l"
+	.string "you'll have to defeat everyone\l"
+	.string "again for your prize.$"
+
+CeruleanCityBattleHouseClerk_Text_3:
+	.string "We hope to see you again soon!$"
+
+CeruleanCityBattleHouseClerk_Text_4:
+	.string "Welcome back to the CERULEAN CITY\n"
+	.string "BATTLE HOUSE! Our trainers are\l"
+	.string "ready for a rematch!\p"
+	.string "Defeat all three of them again, and\n"
+	.string "I'll have a SITRUS BERRY for you!$"
+
+CeruleanCityBattleHouseClerk_Text_5:
 	.string "Congratulations on defeating every\n"
 	.string "trainer in the CERULEAN CITY\l"
 	.string "BATTLE HOUSE! Please accept this\l"
 	.string "EXP. SHARE as a reward for\l"
 	.string "completing our challenge!$"
 
-CeruleanCityBattleHouseClerk_Text_2:
+CeruleanCityBattleHouseClerk_Text_6:
 	.string "Oh, your BAG is full! Please make\n"
 	.string "some room and come back for your\l"
 	.string "prize.$"
 
-CeruleanCityBattleHouseClerk_Text_3:
+CeruleanCityBattleHouseClerk_Text_7:
 	.string "We do hope you enjoy your prize!\n"
 	.string "Come back any time for a rematch\l"
-	.string "with our trainers!$"
+	.string "with our trainers!\p"
+	.string "There's a SITRUS BERRY for you each\n"
+	.string "time you defeat all three of them!$"
 
-CeruleanCityBattleHouseClerk_Text_4:
+CeruleanCityBattleHouseClerk_Text_8:
 	.string "This is the prize counter! Defeat all\n"
 	.string "three trainers on the court, then\l"
 	.string "come and see me for a fabulous\l"
