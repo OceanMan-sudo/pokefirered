@@ -22,6 +22,7 @@
 
 ## Waiting on the owner
 
+- **Silph Co. after the Rockets (16 December):** the 3F card trader's missing lines and which ideas to build for making the building worth revisiting. Nothing built yet ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: his best is 46, the same as SABRINA now, so the level cap does not rise after her badge. Raise him?
 - Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
 
