@@ -43,9 +43,9 @@ Everything switches when `VAR_MAP_SCENE_SILPH_CO_11F` is 1 (GIOVANNI beaten). Li
 
 Owner: "I do like the idea of a battle simulator. Something more low key. Like the player can face a virtual version of some characters. I do like that. But that sounds like post game stuff." On the postgame list in [TODO.md](../../TODO.md).
 
-## Two more ideas (owner, 17 December): nothing built
+## Two more ideas (owner, 17 December)
 
-### Wonder trade, 7F
+### Wonder trade, 7F: to discuss in the next chat (owner, 17 December), nothing built
 
 Owner: a script on the machine at (2, 12) asks the player to deposit a POKéMON; the whole trade animation plays and the player gets a random POKéMON from a pre-selected pool. The pool grows after the championship, after the postgame and after capturing MEWTWO. A SCIENTIST beside it says it is brand new SILPH technology and that the current pool is underwhelming, but can get stronger with time. "Are we able to create a trader that isn't infinitely repeatable?" **He asked for an assessment first; don't build it until he says so.**
 
@@ -57,6 +57,14 @@ What Claude found:
 - Pool steps: GIOVANNI beaten here; `FLAG_SYS_GAME_CLEAR`; `FLAG_SYS_CAN_LINK_WITH_RS` (Sevii quest done); MEWTWO. `FLAG_FOUGHT_MEWTWO` is also set when MEWTWO is knocked out, and it never comes back, so needing a capture would lock some players out.
 - Suggested rules: same level as the deposited POKéMON, first-stage POKéMON only, no Generation 3, no EGGS, held item goes back to the BAG, next result fixed in advance so reloading doesn't reroll it.
 
-### DITTO for CHOICE SPECS, 6F
+### DITTO for CHOICE SPECS, 6F: built 17 December, not yet tested
 
-Owner: a woman fascinated by DITTO asks if the player has one and could give it to her; then a DITTO sprite appears beside her and she gives the CHOICE SPECS. Claude's proposal (spot, lines, only after the rescue) is waiting for his answer. `PartyHasSpecies`, `ChoosePartyMon` and `GiveAwayPartyMon` from the Fuchsia zoo can be reused. DITTO is on Route 15 (Lv 25, 5%) before Cerulean Cave.
+Owner: a woman fascinated by DITTO asks if the player has one and could give it to her; then a DITTO sprite appears beside her and she gives the CHOICE SPECS. He approved Claude's lines and spot.
+
+- WOMAN_1 at (9, 8), DITTO at (8, 8). `SilphCo_6F_EventScript_DittoFan` and `_Ditto`; lines in 6F's `text.inc`.
+- `FLAG_TEMP_1` hides her until GIOVANNI is beaten; `FLAG_TEMP_2` hides DITTO until `FLAG_GAVE_SILPH_CO_DITTO` (0x105) is set.
+- If the player talks from the left, standing on DITTO's spot, it appears at (9, 9) for that visit and is at (8, 8) from the next one.
+- The player chooses which DITTO to give. A held item goes back to the BAG; one place is kept for the CHOICE SPECS so a nearly full BAG can't lose them. She refuses the player's only POKéMON.
+- Small lines Claude added for these cases: full BAG, wrong POKéMON, only POKéMON, held item that doesn't fit, and talking to DITTO.
+- DITTO can be caught on Route 15 (Lv 25, 5%).
+- Sprite: cut from the owner's Kanto sheet at cell (844, 1032) (`OBJ_EVENT_GFX_DITTO`, 183; palette tag 0x1133, own palette in `PALSLOT_NPC_SPECIAL`, so no other own-palette sprite on 6F).

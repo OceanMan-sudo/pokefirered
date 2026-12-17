@@ -276,7 +276,7 @@
 #define FLAG_SILPH_CO_PEACEFUL_MUSIC 0x102
 #define FLAG_HIDE_DOJO_HITMONTOP_BALL 0x103 // was FLAG_0x103: Saffron Fighting Dojo HITMONTOP prize ball (x 6, y 3)
 #define FLAG_TRADED_HITMONCHAN_CARD 0x104 // was FLAG_0x104: Silph Co. 3F SUPER_NERD traded his MEWTWO CARD
-#define FLAG_0x105               0x105
+#define FLAG_GAVE_SILPH_CO_DITTO 0x105 // was FLAG_0x105: Silph Co. 6F woman got a DITTO and gave the CHOICE SPECS
 #define FLAG_0x106               0x106
 #define FLAG_0x107               0x107
 #define FLAG_0x108               0x108
