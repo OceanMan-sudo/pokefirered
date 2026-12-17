@@ -167,6 +167,12 @@ SaffronCity_AbilityChangersHouse_1F_EventScript_Youngster::
 	end
 
 
+SaffronCity_AbilityChangersHouse_1F_EventScript_TV::
+# 102 "data/maps/SaffronCity_AbilityChangersHouse_1F/scripts.pory"
+	msgbox SaffronCity_AbilityChangersHouse_1F_EventScript_TV_Text_0, MSGBOX_SIGN
+	end
+
+
 SaffronCity_AbilityChangersHouse_1F_EventScript_AbilityChanger_Text_0:
 # 15 "data/maps/SaffronCity_AbilityChangersHouse_1F/scripts.pory"
 	.string "What, you don't even have a COIN\n"
@@ -232,6 +238,19 @@ SaffronCity_AbilityChangersHouse_1F_EventScript_Youngster_Text_0:
 	.string "Unfortunately, he's also quite the\n"
 	.string "gambler… He insists on being paid in\l"
 	.string "GAME CORNER COINS!$"
+
+SaffronCity_AbilityChangersHouse_1F_EventScript_TV_Text_0:
+# 102 "data/maps/SaffronCity_AbilityChangersHouse_1F/scripts.pory"
+	.string "There's a show on TV.\p"
+	.string "Two bounty hunters aboard a\n"
+	.string "spaceship are having a tense\l"
+	.string "conversation.\p"
+	.string "The woman doesn't want the man to\n"
+	.string "leave, fearing for his life.\p"
+	.string "He tells her that he's not going\n"
+	.string "there to die. He's going to find out\l"
+	.string "if he's really alive…\p"
+	.string "It's a sci-fi anime!$"
 
 SaffronCity_AbilityChangersHouse_1F_Text_Intro::
 # 88 "data/maps/SaffronCity_AbilityChangersHouse_1F/scripts.pory"
