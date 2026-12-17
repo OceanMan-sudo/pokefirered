@@ -6780,24 +6780,27 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Channeler8[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_ChannelerAmanda[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_ChannelerAmanda[] = {
     {
         .iv = 0,
         .lvl = 39,
         .species = SPECIES_GASTLY,
+        .moves = {MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_DESTINY_BOND, MOVE_SHADOW_BALL},
     },
     {
         .iv = 0,
         .lvl = 39,
         .species = SPECIES_HAUNTER,
+        .moves = {MOVE_SHADOW_PUNCH, MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_DESTINY_BOND},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_ChannelerStacy[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_ChannelerStacy[] = {
     {
         .iv = 0,
         .lvl = 40,
         .species = SPECIES_HAUNTER,
+        .moves = {MOVE_SHADOW_PUNCH, MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_DESTINY_BOND},
     },
 };
 

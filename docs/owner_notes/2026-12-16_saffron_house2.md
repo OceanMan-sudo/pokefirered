@@ -1,6 +1,6 @@
 # Saffron: new two-floor house, Battle House Lass, TVs (16 December 2026)
 
-**In the game, not yet tested.** Door at (36, 38) (owner's Porymap edit).
+**Tested and working (owner, 16 December).** Door at (36, 38) (owner's Porymap edit).
 
 ## The house
 
@@ -19,7 +19,7 @@ The upstairs PC (1, 1) and game console (3, 5) say nothing yet.
 
 BRIGHTPOWDER line. The prize giver's "BRIGHT POWDER" now matches the item's name, BRIGHTPOWDER.
 
-## TVs in Saffron (owner's lines, 16 December; not yet tested)
+## TVs in Saffron (owner's lines, 16 December)
 
 Claude tidied the grammar, added the "There's a movie/show on TV." opening his other TVs use, and chose which TV gets which line (owner: any order). Each is a sign event on the TV, read from below.
 
