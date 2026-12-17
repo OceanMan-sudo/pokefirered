@@ -1,6 +1,6 @@
 # Battle Houses rework (15 December 2026)
 
-**In the game.** The owner opened the Saffron house and asked for three edits (counter and cashier down one row, fee asked one square earlier, wandering trainers), put in the same night. **The rest, and Saffron's new trainers and the repeat prizes (16 December), are not yet tested.** Cerulean and Saffron are complete; Cinnabar has the new room only. The owner will test Cerulean and Saffron.
+**In the game.** The owner opened the Saffron house and asked for three edits (counter and cashier down one row, fee asked one square earlier, wandering trainers), put in the same night. **Everything, with Saffron's new trainers and the repeat prizes, tested and working (owner, 16 December).** Cerulean and Saffron are complete; Cinnabar has the new room only. The owner will test Cerulean and Saffron.
 
 ## The room (all three houses)
 
@@ -20,7 +20,7 @@ Door mat (12–14, 10), the middle square is the exit; cashier (12, 7); prize gi
 - **Repeat prize (owner, 16 December):** after the main prize, beating everyone again in one visit earns a FRESH WATER in Saffron and a SITRUS BERRY in Cerulean, from the prize giver. `VAR_TEMP_2` is 1 once any prize was given on this visit, so one visit never gives two. Leaving without collecting it loses it (the trainers are ready again on the next visit).
 - Rematch prize money is unchanged, paid in full. Double battles pay twice, so Saffron's new team pays $8,656 a visit (AARON 2520, LINDSAY 2520, MIKEY 816, THOMAS 2800); it was $2,744 with the old trainers. Cerulean pays $2,688. Owner, 16 December: leave it, rematch pay doesn't matter.
 
-## Saffron's trainers (owner, 16 December; not yet tested)
+## Saffron's trainers (owner, 16 December)
 
 They replace BRENDAN, MAY, DUKE and SYLVIA. All double battles; same trainer strength as the old ones (`.iv = 100`) and the smartest AI level.
 

@@ -1,6 +1,6 @@
 # Ability changer's house, Saffron City (16 December 2026)
 
-**In the game, not yet tested.** Door at (18, 14) and sign at (20, 15): owner's Porymap edits. This is the ability changer's real home (it replaces the idea of reusing the Celadon Poké Ball shop).
+**Tested and working (owner, 16 December).** Door at (18, 14) and sign at (20, 15): owner's Porymap edits. This is the ability changer's real home (it replaces the idea of reusing the Celadon Poké Ball shop).
 
 ![Both rooms](2026-12-16_ability_changer_house.png)
 
