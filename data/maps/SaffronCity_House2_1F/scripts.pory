@@ -1,0 +1,17 @@
+# Owner, 16 December 2026: the two-floor house at (36, 38) in Saffron; it shares the Copycat's house's rooms
+mapscripts SaffronCity_House2_1F_MapScripts {}
+
+script SaffronCity_House2_1F_EventScript_OldMan {
+    msgbox(format("The floating world of SAFFRON CITY… Brilliant, half-remembered nights spent in the company of friends and strangers alike. How fortunate I was to be young in those days."), MSGBOX_NPC)
+    end
+}
+
+script SaffronCity_House2_1F_EventScript_Beauty {
+    msgbox(format("There are people who save up for years just to visit SAFFRON CITY. Isn't that something? It makes me appreciate how fortunate I am to call this place home."), MSGBOX_NPC)
+    end
+}
+
+script SaffronCity_House2_1F_EventScript_Man {
+    msgbox(format("Have you ever heard of GOLDEN GAI? It's a maze of narrow alleyways packed with hundreds of tiny bars and even more people. Grandpa loves telling stories about the nights he spent there."), MSGBOX_NPC)
+    end
+}

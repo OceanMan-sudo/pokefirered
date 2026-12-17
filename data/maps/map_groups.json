@@ -435,7 +435,9 @@
     "SaffronCity_PokemonCenter_2F",
     "SaffronCity_MrPsychicsHouse",
     "SaffronCity_PokemonTrainerFanClub",
-    "SaffronCity_BattleHouse"
+    "SaffronCity_BattleHouse",
+    "SaffronCity_House2_1F",
+    "SaffronCity_House2_2F"
   ],
   "gMapGroup_IndoorRoute2": [
     "Route2_ViridianForest_SouthEntrance",

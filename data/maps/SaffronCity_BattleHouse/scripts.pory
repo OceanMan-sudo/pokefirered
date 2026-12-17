@@ -52,7 +52,7 @@ script SaffronCityBattleHouseClerk {
     } elif (flag(FLAG_GOT_SAFFRON_BATTLE_HOUSE_PRIZE)) {
         msgbox(format("Welcome back to the SAFFRON CITY BATTLE HOUSE! Our trainers are ready for a rematch!\pDefeat all four of them again, and I'll have a FRESH WATER for you!"))
     } elif (defeated(TRAINER_COOLTRAINER_AARON) && defeated(TRAINER_COOLTRAINER_LINDSAY) && defeated(TRAINER_NINJA_BOY_MIKEY) && defeated(TRAINER_VETERAN_THOMAS)) {
-        msgbox(format("Congratulations on defeating every trainer in the SAFFRON CITY BATTLE HOUSE! Please accept this BRIGHT POWDER as a reward for completing our challenge!"))
+        msgbox(format("Congratulations on defeating every trainer in the SAFFRON CITY BATTLE HOUSE! Please accept this BRIGHTPOWDER as a reward for completing our challenge!"))
         checkitemspace(ITEM_BRIGHT_POWDER, 1)
         if (var(VAR_RESULT) == FALSE) {
             msgbox(format("Oh, your BAG is full! Please make some room and come back for your prize."))
@@ -67,6 +67,11 @@ script SaffronCityBattleHouseClerk {
         msgbox(format("This is the prize counter! Defeat all four trainers on the court, then come and see me for a fabulous prize!"))
     }
     release
+    end
+}
+
+script SaffronCity_BattleHouse_EventScript_Lass {
+    msgbox(format("The prize at this BATTLE HOUSE is BRIGHTPOWDER. It never seems to work when your POKéMON holds it, but when your opponent's POKéMON holds it, suddenly none of your attacks land!\pAt least, that's how it feels…"), MSGBOX_NPC)
     end
 }
 

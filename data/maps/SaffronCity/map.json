@@ -378,8 +378,8 @@
       "x": 36,
       "y": 38,
       "elevation": 0,
-      "dest_map": "MAP_SAFFRON_CITY",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_SAFFRON_CITY_HOUSE2_1F",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [

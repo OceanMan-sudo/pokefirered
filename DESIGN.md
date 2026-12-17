@@ -493,7 +493,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 - **Celadon prize rescue** (owner, 8 December): a WOMAN in the Celadon Hotel (15, 8) is sad that POKéMON are Game Corner prizes and asks the player to rescue them. With all five prize POKéMON bought she gives a level 5 Johto starter matching the player's starter (BULBASAUR → CHIKORITA, CHARMANDER → CYNDAQUIL, SQUIRTLE → TOTODILE). [Notes](docs/owner_notes/2026-12-08_prize_rescue_npc.md).
 - **Slot machine odds:** every slot machine plays the same. The machine number the script sets is never used; each play draws a random odds setting (`GetRandomSlotMachineId`, `src/field_specials.c`: setting 0 in 11 of 22 plays, 1 in 2, 2, 3 in 3 each, 4 in 2, 5 in 1).
 
-### 18 new maps
+### 20 new maps
 | Map | Contents | State |
 |---|---|---|
 | Pallet new home 1 (1F, 2F) | Residents | In use |
@@ -509,6 +509,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Celadon Berry House | Berry shop | In use |
 | Celadon Poké Ball shop | Ball shop | In use |
 | Saffron Battle House | 4 trainers, Bright Powder | In use |
+| Saffron two-floor house (1F, 2F) | Residents; same rooms as the Copycat's house (16 December) | In use |
 | Cinnabar Battle House | Clerk only | Unfinished |
 | Route 15 House of Elements | Punch tutors | In use |
 | Seafoam Resort | 7 characters with no dialogue, surfing encounters | Unreachable, unfinished |

@@ -1,0 +1,7 @@
+# Owner, 16 December 2026: upstairs; the boy's line turns red and green, then back to the usual blue
+mapscripts SaffronCity_House2_2F_MapScripts {}
+
+script SaffronCity_House2_2F_EventScript_LittleBoy {
+    msgbox(format("Sometimes, I see PIKACHU and JIGGLYPUFF on the roof of SILPH CO. duking it out with a {COLOR RED}{SHADOW LIGHT_RED}plumber in red{COLOR BLUE}{SHADOW LIGHT_GRAY} and a {COLOR GREEN}{SHADOW LIGHT_GREEN}swordsman in a green tunic{COLOR BLUE}{SHADOW LIGHT_GRAY}."), MSGBOX_NPC)
+    end
+}

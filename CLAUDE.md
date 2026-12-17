@@ -119,7 +119,7 @@ The table of every custom system (files, functions, flags, sprite numbers, palet
 
 ## Rules that prevent common breakage
 
-- **Poryscript:** if a map has `scripts.pory`, edit only that. Its `scripts.inc` is generated and will be overwritten. All 32 pairs matched at the time of the audit.
+- **Poryscript:** if a map has `scripts.pory`, edit only that. Its `scripts.inc` is generated and will be overwritten. All 32 pairs matched at the time of the audit. Generate `.inc` files with exactly the Makefile's command (no `-lm=false`), so the owner's own build doesn't change them and block his next `git pull`.
 - **Resizing a map:** change its size in `data/layouts/layouts.json` and its `map.bin` together, keep the tree border's two-row pattern (add an even number of rows), keep connections lined up, and move any "clone" object on the neighbouring map (Route 21 North shows Pallet's Fat Man that way).
 - **Removing a map object renumbers the ones after it.** Clones on neighbouring maps point at objects by number (`target_local_id`), as do scripts that use numbers instead of `LOCALID_` names. After removing objects, search every `map.json` for clones targeting that map and fix them (12 December: Celadon's copy of Route 16's Cut tree became JED).
 - **Porymap:** after saving, check `git diff` for unexpected changes to maps you did not open.
