@@ -1,154 +1,214 @@
 CeruleanCity_BattleHouse_MapScripts::
+# 5 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	map_script MAP_SCRIPT_ON_TRANSITION, CeruleanCity_BattleHouse_MapScripts_MAP_SCRIPT_ON_TRANSITION
 	.byte 0
 
 CeruleanCity_BattleHouse_MapScripts_MAP_SCRIPT_ON_TRANSITION:
+# 6 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	goto_if_set FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE, CeruleanCity_BattleHouse_MapScripts_MAP_SCRIPT_ON_TRANSITION_1
 	return
 
 CeruleanCity_BattleHouse_MapScripts_MAP_SCRIPT_ON_TRANSITION_1:
+# 7 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	cleartrainerflag TRAINER_SCHOOL_KID_SHELLY
+# 8 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	cleartrainerflag TRAINER_KINDLER_KEVIN
+# 9 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	cleartrainerflag TRAINER_GUITARIST_GALE
 	return
 
 
 CeruleanCity_BattleHouse_EventScript_EntranceTrigger::
+# 15 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	lockall
+# 16 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	textcolor NPC_TEXT_COLOR_FEMALE
+# 17 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_FaceCashier
+# 18 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	waitmovement 0
+# 19 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCity_BattleHouse_Text_Welcome
+# 20 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	goto BattleHouse_EventScript_AskFeeAtTrigger
 	return
 
 
 CeruleanCity_BattleHouse_EventScript_Cashier::
+# 25 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox BattleHouse_Text_AlreadyPaid, MSGBOX_NPC
 	end
 
 
 CeruleanCityBattleHouseClerk::
+# 36 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	lock
+# 37 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	faceplayer
+# 38 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	compare VAR_TEMP_2, 1
 	goto_if_eq CeruleanCityBattleHouseClerk_2
+# 40 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	goto_if_set FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE, CeruleanCityBattleHouseClerk_14
 CeruleanCityBattleHouseClerk_12:
+# 51 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	goto_if_set FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE, CeruleanCityBattleHouseClerk_4
+# 53 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	checktrainerflag TRAINER_SCHOOL_KID_SHELLY
 	goto_if 1, CeruleanCityBattleHouseClerk_8
 CeruleanCityBattleHouseClerk_6:
+# 66 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_8
 CeruleanCityBattleHouseClerk_1:
+# 68 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	release
 	end
 
 CeruleanCityBattleHouseClerk_2:
+# 39 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_0
 	goto CeruleanCityBattleHouseClerk_1
 
 CeruleanCityBattleHouseClerk_3:
+# 41 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_1
+# 42 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	checkitemspace ITEM_SITRUS_BERRY, 1
+# 43 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq CeruleanCityBattleHouseClerk_22
+# 48 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	giveitem ITEM_SITRUS_BERRY, 1
+# 49 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	setvar VAR_TEMP_2, 1
+# 50 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_3
 	goto CeruleanCityBattleHouseClerk_1
 
 CeruleanCityBattleHouseClerk_4:
+# 52 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_4
 	goto CeruleanCityBattleHouseClerk_1
 
 CeruleanCityBattleHouseClerk_5:
+# 54 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_5
+# 55 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	checkitemspace ITEM_EXP_SHARE, 1
+# 56 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq CeruleanCityBattleHouseClerk_25
+# 61 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	giveitem ITEM_EXP_SHARE, 1
+# 62 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	setflag FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE
+# 63 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	setvar VAR_TEMP_2, 1
+# 64 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_7
 	goto CeruleanCityBattleHouseClerk_1
 
 CeruleanCityBattleHouseClerk_7:
+# 53 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	checktrainerflag TRAINER_GUITARIST_GALE
 	goto_if 1, CeruleanCityBattleHouseClerk_5
 	goto CeruleanCityBattleHouseClerk_6
 
 CeruleanCityBattleHouseClerk_8:
+# 53 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	checktrainerflag TRAINER_KINDLER_KEVIN
 	goto_if 1, CeruleanCityBattleHouseClerk_7
 	goto CeruleanCityBattleHouseClerk_6
 
 CeruleanCityBattleHouseClerk_13:
+# 40 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	checktrainerflag TRAINER_KINDLER_KEVIN
 	goto_if 1, CeruleanCityBattleHouseClerk_17
 	goto CeruleanCityBattleHouseClerk_12
 
 CeruleanCityBattleHouseClerk_14:
+# 40 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	checktrainerflag TRAINER_SCHOOL_KID_SHELLY
 	goto_if 1, CeruleanCityBattleHouseClerk_13
 	goto CeruleanCityBattleHouseClerk_12
 
 CeruleanCityBattleHouseClerk_17:
+# 40 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	checktrainerflag TRAINER_GUITARIST_GALE
 	goto_if 1, CeruleanCityBattleHouseClerk_3
 	goto CeruleanCityBattleHouseClerk_12
 
 CeruleanCityBattleHouseClerk_22:
+# 44 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_2
+# 45 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	release
 	end
 
 CeruleanCityBattleHouseClerk_25:
+# 57 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCityBattleHouseClerk_Text_6
+# 58 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	release
 	end
 
 
 NonTrainer::
+# 73 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	lock
+# 74 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	faceplayer
+# 75 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox NonTrainer_Text_0
+# 76 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	release
 	end
 
 
 NonTrainer2::
+# 81 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	lock
+# 82 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	faceplayer
+# 83 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox NonTrainer2_Text_0
+# 84 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	release
 	end
 
 
 CeruleanCity_BattleHouse_EventScript_NewSetup::
+# 89 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox CeruleanCity_BattleHouse_EventScript_NewSetup_Text_0, MSGBOX_NPC
 	end
 
 
 CeruleanCity_BattleHouse_EventScript_Shelly::
+# 94 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	trainerbattle_double TRAINER_SCHOOL_KID_SHELLY, ShellyIntro, ShellyDefeat, ShellyNotEnoughMons
+# 95 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox ShellyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
 CeruleanCity_BattleHouse_EventScript_Kevin::
+# 116 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	trainerbattle_double TRAINER_KINDLER_KEVIN, KevinIntro, KevinDefeat, KevinNotEnoughMons
+# 117 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox KevinPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
 CeruleanCity_BattleHouse_EventScript_Gale::
+# 138 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	trainerbattle_double TRAINER_GUITARIST_GALE, GaleIntro, GaleDefeat, GaleNotEnoughMons
+# 139 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	msgbox GalePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
 CeruleanCityBattleHouseClerk_Text_0:
+# 39 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Thank you for battling with us today!\n"
 	.string "Come back any time for a rematch\l"
 	.string "with our trainers!\p"
@@ -156,20 +216,24 @@ CeruleanCityBattleHouseClerk_Text_0:
 	.string "time you defeat all three of them!$"
 
 CeruleanCityBattleHouseClerk_Text_1:
+# 41 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Congratulations! You defeated all\n"
 	.string "three trainers again! Please accept\l"
 	.string "this SITRUS BERRY as your prize!$"
 
 CeruleanCityBattleHouseClerk_Text_2:
+# 44 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Oh, your BAG is full! Please make\n"
 	.string "some room before you leave, or\l"
 	.string "you'll have to defeat everyone\l"
 	.string "again for your prize.$"
 
 CeruleanCityBattleHouseClerk_Text_3:
+# 50 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "We hope to see you again soon!$"
 
 CeruleanCityBattleHouseClerk_Text_4:
+# 52 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Welcome back to the CERULEAN CITY\n"
 	.string "BATTLE HOUSE! Our trainers are\l"
 	.string "ready for a rematch!\p"
@@ -177,6 +241,7 @@ CeruleanCityBattleHouseClerk_Text_4:
 	.string "I'll have a SITRUS BERRY for you!$"
 
 CeruleanCityBattleHouseClerk_Text_5:
+# 54 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Congratulations on defeating every\n"
 	.string "trainer in the CERULEAN CITY\l"
 	.string "BATTLE HOUSE! Please accept this\l"
@@ -184,11 +249,13 @@ CeruleanCityBattleHouseClerk_Text_5:
 	.string "completing our challenge!$"
 
 CeruleanCityBattleHouseClerk_Text_6:
+# 57 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Oh, your BAG is full! Please make\n"
 	.string "some room and come back for your\l"
 	.string "prize.$"
 
 CeruleanCityBattleHouseClerk_Text_7:
+# 64 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "We do hope you enjoy your prize!\n"
 	.string "Come back any time for a rematch\l"
 	.string "with our trainers!\p"
@@ -196,16 +263,19 @@ CeruleanCityBattleHouseClerk_Text_7:
 	.string "time you defeat all three of them!$"
 
 CeruleanCityBattleHouseClerk_Text_8:
+# 66 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "This is the prize counter! Defeat all\n"
 	.string "three trainers on the court, then\l"
 	.string "come and see me for a fabulous\l"
 	.string "prize!$"
 
 NonTrainer_Text_0:
+# 75 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "I like to hang out in the BATTLE\n"
 	.string "HOUSE and watch trainers duke it out!$"
 
 NonTrainer2_Text_0:
+# 83 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "There are new BATTLE HOUSE\n"
 	.string "facilities spread across KANTO that\l"
 	.string "offer really powerful items as\l"
@@ -219,6 +289,7 @@ NonTrainer2_Text_0:
 	.string "POKéMON!$"
 
 CeruleanCity_BattleHouse_EventScript_NewSetup_Text_0:
+# 89 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Have you seen the new setup? They\n"
 	.string "gutted the old room and painted a\l"
 	.string "proper battle court!\p"
@@ -227,6 +298,7 @@ CeruleanCity_BattleHouse_EventScript_NewSetup_Text_0:
 	.string "think it's worth every bit!$"
 
 CeruleanCity_BattleHouse_Text_Welcome::
+# 29 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Welcome to the CERULEAN CITY BATTLE\n"
 	.string "HOUSE! Defeat all three trainers\l"
 	.string "and win a fabulous prize!\p"
@@ -235,52 +307,64 @@ CeruleanCity_BattleHouse_Text_Welcome::
 	.string "two POKéMON.$"
 
 ShellyIntro::
+# 99 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Did you know double battles are\n"
 	.string "twice the fun? Two POKéMON at\l"
 	.string "once! Let's try one!$"
 
 ShellyDefeat::
+# 103 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Twice the fun, and twice the losing…$"
 
 ShellyPostBattle::
+# 107 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "In a double battle, you have to\n"
 	.string "think about both of your POKéMON\l"
 	.string "at once. That's what makes it so fun!$"
 
 ShellyNotEnoughMons::
+# 111 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Oh, you only have one POKéMON that\n"
 	.string "can battle? Come back with two for\l"
 	.string "a double battle!$"
 
 KevinIntro::
+# 121 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "The BATTLE HOUSE is the hottest spot\n"
 	.string "in CERULEAN! Let's turn up the heat!$"
 
 KevinDefeat::
+# 125 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Ow, ow, ow! I got burned!$"
 
 KevinPostBattle::
+# 129 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Win or lose, nothing beats a day at\n"
 	.string "the BATTLE HOUSE. I'll be back\l"
 	.string "tomorrow!$"
 
 KevinNotEnoughMons::
+# 133 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "A double battle needs two POKéMON\n"
 	.string "ready to fight. Come back when you\l"
 	.string "have them!$"
 
 GaleIntro::
+# 143 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Let's make some noise! Two POKéMON,\n"
 	.string "one double-time duet!$"
 
 GaleDefeat::
+# 147 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Guess I hit a sour note…$"
 
 GalePostBattle::
+# 151 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "I hear SAFFRON CITY has a BATTLE\n"
 	.string "HOUSE too. That's where I'm playing\l"
 	.string "my next gig!$"
 
 GaleNotEnoughMons::
+# 155 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "You'll need two POKéMON to jam with\n"
 	.string "me in a double battle!$"
