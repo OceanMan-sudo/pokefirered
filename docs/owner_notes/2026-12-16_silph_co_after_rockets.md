@@ -42,3 +42,21 @@ Everything switches when `VAR_MAP_SCENE_SILPH_CO_11F` is 1 (GIOVANNI beaten). Li
 ## Battle simulator (postgame)
 
 Owner: "I do like the idea of a battle simulator. Something more low key. Like the player can face a virtual version of some characters. I do like that. But that sounds like post game stuff." On the postgame list in [TODO.md](../../TODO.md).
+
+## Two more ideas (owner, 17 December): nothing built
+
+### Wonder trade, 7F
+
+Owner: a script on the machine at (2, 12) asks the player to deposit a POKéMON; the whole trade animation plays and the player gets a random POKéMON from a pre-selected pool. The pool grows after the championship, after the postgame and after capturing MEWTWO. A SCIENTIST beside it says it is brand new SILPH technology and that the current pool is underwhelming, but can get stronger with time. "Are we able to create a trader that isn't infinitely repeatable?" **He asked for an assessment first; don't build it until he says so.**
+
+What Claude found:
+
+- The machine itself is tile (2, 11); (2, 12) is the floor in front of it. (3, 12) is free for the SCIENTIST. (0, 12) is an item ball.
+- `DoInGameTradeScene` (`src/trade_scene.c`) only needs the party slot (`VAR_0x8005`) and the new POKéMON in `gEnemyParty[0]`, so the animation can be reused. `BufferInGameTradeMonName` reads the fixed trade table by `VAR_0x8004` during the scene and has to be changed for random trades.
+- Needed: a function that picks and makes the POKéMON, a pool table, a recharge (steps or similar), two spare variables (`VAR_0x4094` onwards are free), scripts and lines.
+- Pool steps: GIOVANNI beaten here; `FLAG_SYS_GAME_CLEAR`; `FLAG_SYS_CAN_LINK_WITH_RS` (Sevii quest done); MEWTWO. `FLAG_FOUGHT_MEWTWO` is also set when MEWTWO is knocked out, and it never comes back, so needing a capture would lock some players out.
+- Suggested rules: same level as the deposited POKéMON, first-stage POKéMON only, no Generation 3, no EGGS, held item goes back to the BAG, next result fixed in advance so reloading doesn't reroll it.
+
+### DITTO for CHOICE SPECS, 6F
+
+Owner: a woman fascinated by DITTO asks if the player has one and could give it to her; then a DITTO sprite appears beside her and she gives the CHOICE SPECS. Claude's proposal (spot, lines, only after the rescue) is waiting for his answer. `PartyHasSpecies`, `ChoosePartyMon` and `GiveAwayPartyMon` from the Fuchsia zoo can be reused. DITTO is on Route 15 (Lv 25, 5%) before Cerulean Cave.

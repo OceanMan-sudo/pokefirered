@@ -22,6 +22,7 @@
 
 ## Waiting on the owner
 
+- **Silph Co. wonder trade (7F) and DITTO for CHOICE SPECS (6F) (17 December):** assessed and proposed, nothing built ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md#two-more-ideas-owner-17-december-nothing-built)).
 - **Silph Co. product lab (16 December):** Claude's idea of one new item after SABRINA, BLAINE, the last badge and the Champion; the owner didn't answer it ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: his best is 46, the same as SABRINA now, so the level cap does not rise after her badge. Raise him?
 - Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
