@@ -76,7 +76,7 @@ LavenderTown_VolunteerPokemonHouse_Text_NatureChangerIntro::
     .string "patience and affection.\p"
     .string "Would you like me to help one of\n"
     .string "your POKéMON?\p"
-    .string "All I ask is a donation of ¥1,000\n"
+    .string "All I ask is a donation of ¥9,800\n"
     .string "to help us care for the little ones\l"
     .string "here.$"
 
@@ -84,7 +84,7 @@ LavenderTown_VolunteerPokemonHouse_Text_NatureChangerAgain::
     .string "Hello again, dear!\p"
     .string "Would you like me to help change\n"
     .string "the NATURE of one of your POKéMON?\p"
-    .string "Your donation of ¥1,000 will go\n"
+    .string "Your donation of ¥9,800 will go\n"
     .string "toward caring for the POKéMON here.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_NatureChangerWhichMon::

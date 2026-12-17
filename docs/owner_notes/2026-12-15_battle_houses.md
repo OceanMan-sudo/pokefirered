@@ -18,7 +18,7 @@ Door mat (12–14, 10), the middle square is the exit; cashier (12, 7); prize gi
 - **Rematches after the prize.** Until the prize is won, beaten trainers stay beaten. With the prize flag set, entering the house clears its trainers' beaten flags, so each visit allows one battle with each.
 - Prizes already won in a save stay won (same flag numbers). With a full Bag the prize giver now keeps the prize until there is room (Claude; before, it was lost).
 - **Repeat prize (owner, 16 December):** after the main prize, beating everyone again in one visit earns a FRESH WATER in Saffron and a SITRUS BERRY in Cerulean, from the prize giver. `VAR_TEMP_2` is 1 once any prize was given on this visit, so one visit never gives two. Leaving without collecting it loses it (the trainers are ready again on the next visit).
-- Rematch prize money is unchanged, paid in full. Double battles pay twice, so Saffron's new team pays $8,656 a visit (AARON 2520, LINDSAY 2520, MIKEY 816, THOMAS 2800); it was $2,744 with the old trainers. Cerulean pays $2,688. **Asked the owner 16 December whether to cut it.**
+- Rematch prize money is unchanged, paid in full. Double battles pay twice, so Saffron's new team pays $8,656 a visit (AARON 2520, LINDSAY 2520, MIKEY 816, THOMAS 2800); it was $2,744 with the old trainers. Cerulean pays $2,688. Owner, 16 December: leave it, rematch pay doesn't matter.
 
 ## Saffron's trainers (owner, 16 December; not yet tested)
 
@@ -31,8 +31,8 @@ They replace BRENDAN, MAY, DUKE and SYLVIA. All double battles; same trainer str
 | NINJA BOY MIKEY | Gligar 34 (Sand Stream, Sitrus Berry): Aerial Ace, Slash, X-Scissor, Tailwind · Sandslash 34 (Sand Veil, BrightPowder): Slash, Dig, Metal Claw, Rollout · Sudowoodo 34 (Sturdy, Hard Stone): Rock Slide, Flail, Seismic Toss, Substitute |
 | VETERAN THOMAS | Gyarados 35 (Intimidate, Muscle Band): Crunch, Dragon Rage, Dragon Dance, Waterfall · Dewgong 35 (Thick Fat, Leftovers): Encore, Fake Out, Aqua Jet, Sing |
 
-- Every move is learnable in this hack. Only Gyarados's Dragon Dance comes early (it learns it at 50).
-- The owner wrote "Ninja Kid"; the game's class is NINJA BOY. VETERAN is a new class name (number 3, was the unused TEAM AQUA), prize money as EXPERT, with the Hoenn EXPERT's battle picture and the old man in blue on the map (Claude's pick).
+- Every move is learnable in this hack. Only Gyarados's Dragon Dance comes early (it learns it at 50); the owner is happy with that.
+- The owner wrote "Ninja Kid"; the game's class is NINJA BOY. VETERAN is a new class name (number 3, was the unused TEAM AQUA), prize money as EXPERT, with the Hoenn EXPERT's battle picture and the old man in blue on the map (Claude's pick; the owner chose to keep the old man over Emerald's EXPERT overworld, 16 December).
 - Furret's and Poliwrath's abilities were not given: Pickup and Water Absorb (their first ones).
 - Lines are the owner's. Claude wrote the four "you need two POKéMON" lines.
 - They took the old trainers' numbers (MIKEY BRENDAN's 512, THOMAS MAY's 513, AARON DUKE's 87, LINDSAY SYLVIA's 86), so in a save without the prize, a beaten old trainer counts as that new one beaten.

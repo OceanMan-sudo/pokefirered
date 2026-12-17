@@ -80,7 +80,7 @@ LavenderTown_VolunteerPokemonHouse_EventScript_Bookshelf::
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf, MSGBOX_SIGN
 	end
 
-@ OLD WOMAN at (7, 4) (owner, 9 December): nature changer for a ¥1,000 donation; appears once MR. FUJI is
+@ OLD WOMAN at (7, 4) (owner, 9 December): nature changer for a ¥9,800 donation; appears once MR. FUJI is
 @ rescued (shares FLAG_HIDE_POKEHOUSE_FUJI with him). Uses the shared nature specials (data/scripts/qol_npcs.inc).
 LavenderTown_VolunteerPokemonHouse_EventScript_NatureChanger::
 	lock
@@ -97,7 +97,7 @@ LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerAgain::
 LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerAnswer::
 	hidemoneybox
 	goto_if_eq VAR_RESULT, NO, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerDeclined
-	checkmoney 1000
+	checkmoney 9800
 	goto_if_eq VAR_RESULT, FALSE, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerNoMoney
 LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerChooseMon::
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_NatureChangerWhichMon
@@ -120,7 +120,7 @@ LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerChooseMon::
 	special BufferChosenNatureName
 	msgbox Text_NatureChangerConfirm, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerDeclined
-	removemoney 1000
+	removemoney 9800
 	playse SE_SHOP
 	waitse
 	special ChangeMonNature

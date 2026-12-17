@@ -22,8 +22,6 @@
 
 ## Waiting on the owner
 
-- VETERAN THOMAS's map sprite: no VETERAN exists in the files (FireRed, Ruby/Sapphire and Emerald have no such class). Emerald's EXPERT M overworld, or a Veteran sheet from the owner? He is OLD_MAN_1 for now (asked 16 December).
-- Battle House rematch money: Saffron's new double battles pay $8,656 for a $100 visit. Cut it on rematches? ([notes](docs/owner_notes/2026-12-15_battle_houses.md))
 - BLAINE: his best is 46, the same as SABRINA now, so the level cap does not rise after her badge. Raise him?
 - Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
 - Ability changer: repurpose the Celadon Poké Ball shop or make a new shop for it (owner, 6 December).
