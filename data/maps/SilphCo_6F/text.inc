@@ -10,7 +10,9 @@ SilphCo_6F_Text_HelpMePlease::
     .string "Help me, please!$"
 
 SilphCo_6F_Text_WeGotEngaged::
-    .string "We got engaged.\n"
+    .string "We got engaged! The wedding is in\n"
+    .string "the spring.\p"
+    .string "I already fainted at the rehearsal.\n"
     .string "Heheh!$"
 
 SilphCo_6F_Text_ThatManIsSuchACoward::
@@ -18,24 +20,30 @@ SilphCo_6F_Text_ThatManIsSuchACoward::
     .string "He's such a coward!$"
 
 SilphCo_6F_Text_NeedsMeToLookAfterHim::
-    .string "He's so helpless, he needed\n"
-    .string "someone like me to look after him.$"
+    .string "He cried when I said yes. He cried\n"
+    .string "when we picked the cake, too.\p"
+    .string "He's so helpless, he needs someone\n"
+    .string "like me to look after him.$"
 
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
     .string "TEAM ROCKET is trying to conquer\n"
     .string "the world with POKéMON.$"
 
 SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
-    .string "TEAM ROCKET ran away, and it's all\n"
-    .string "because of you!$"
+    .string "I have 600 unread messages!\p"
+    .string "Before they left, the ROCKETS signed\n"
+    .string "us up for every newsletter in\l"
+    .string "KANTO!$"
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
     .string "They must have targeted SILPH for\n"
     .string "our POKéMON products.$"
 
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
-    .string "Come work for SILPH when you\n"
-    .string "get older.$"
+    .string "Business is booming! Being on the\n"
+    .string "news sold a lot of POTIONS.\p"
+    .string "Come work for SILPH when you get\n"
+    .string "older.$"
 
 SilphCo_6F_Text_Grunt1Intro::
     .string "I am one of the four ROCKET\n"

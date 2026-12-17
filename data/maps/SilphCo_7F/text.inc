@@ -37,16 +37,20 @@ SilphCo_7F_Text_RocketsAfterMasterBall::
 
 SilphCo_7F_Text_CanceledMasterBallProject::
     .string "We canceled the MASTER BALL\n"
-    .string "project because of TEAM ROCKET.$"
+    .string "project because of TEAM ROCKET.\p"
+    .string "Now I'm designing a lunch box. It\n"
+    .string "opens without fail!$"
 
 SilphCo_7F_Text_BadIfTeamRocketTookOver::
     .string "It would be bad if TEAM ROCKET\n"
     .string "took over SILPH or our POKéMON.$"
 
 SilphCo_7F_Text_WowYouChasedOffTeamRocket::
-    .string "Wow!\p"
+    .string "I'm catching up on a week of work,\n"
+    .string "and the printer is jammed.\p"
     .string "You chased off TEAM ROCKET all by\n"
-    .string "yourself?$"
+    .string "yourself. Are you any good with\l"
+    .string "printers?$"
 
 SilphCo_7F_Text_ReallyDangerousHere::
     .string "You!\n"
@@ -55,7 +59,10 @@ SilphCo_7F_Text_ReallyDangerousHere::
     .string "You can't!$"
 
 SilphCo_7F_Text_ThankYouSoMuch::
-    .string "Thank you so much!$"
+    .string "We practice evacuation drills every\n"
+    .string "morning now.\p"
+    .string "Today, the teleporters sent half of\n"
+    .string "us to the wrong floor.$"
 
 SilphCo_7F_Text_Grunt1Intro::
     .string "I am one of the four ROCKET\n"
@@ -127,3 +134,13 @@ SilphCo_7F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "7F$"
 
+SilphCo_7F_Text_HaveMonRocketsGone::
+    .string "Oh! You're the one who saved us!\n"
+    .string "I never got to thank you!\p"
+    .string "I want you to have this POKéMON.$"
+
+SilphCo_7F_Text_HowIsLapras::
+    .string "How is LAPRAS doing?\p"
+    .string "The lab is quiet without it. We\n"
+    .string "still set out its food sometimes,\l"
+    .string "just out of habit.$"

@@ -2,7 +2,10 @@ SilphCo_8F_Text_WonderIfSilphIsFinished::
     .string "I wonder if SILPH is finished…$"
 
 SilphCo_8F_Text_ThanksForSavingUs::
-    .string "Thanks for saving us!$"
+    .string "I thought SILPH was finished, but\n"
+    .string "the orders keep pouring in!\p"
+    .string "I've never been so happy to do\n"
+    .string "paperwork.$"
 
 SilphCo_8F_Text_Grunt1Intro::
     .string "That's as far as you'll go!$"
@@ -47,3 +50,10 @@ SilphCo_8F_Text_ToRocketBossMonsAreTools::
     .string "be used.\p"
     .string "What will happen if that tyrant\n"
     .string "takes over our company…$"
+
+SilphCo_8F_Text_ScientistRocketsGone::
+    .string "To the ROCKETS' BOSS, POKéMON were\n"
+    .string "just tools to be used.\p"
+    .string "We make medicine to help POKéMON.\n"
+    .string "I've never been prouder to come to\l"
+    .string "work.$"

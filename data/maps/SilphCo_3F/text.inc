@@ -5,8 +5,10 @@ SilphCo_3F_Text_WhatAmIToDo::
     .string "What were we thinking?$"
 
 SilphCo_3F_Text_YouAndYourMonsSavedUs::
-    .string "{PLAYER}!\n"
-    .string "You and your POKéMON saved us!$"
+    .string "We're finally redesigning this\n"
+    .string "building's floor plan!\p"
+    .string "Step one: fewer teleporters.\n"
+    .string "Step two: a hallway.$"
 
 SilphCo_3F_Text_GruntIntro::
     .string "They call me SPLODES!\n"
@@ -43,3 +45,37 @@ SilphCo_3F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "3F$"
 
+SilphCo_3F_Text_CardTraderAsk::
+    .string "I keep getting taken to the\n"
+    .string "cleaners at the CARD SHOP.\p"
+    .string "I need a more meta deck if I hope\n"
+    .string "to keep up with the sweats there.\p"
+    .string "Say, would you happen to have a\n"
+    .string "HITMONCHAN CARD?\p"
+    .string "I'll trade you something rare for\n"
+    .string "it…$"
+
+SilphCo_3F_Text_CardTraderDeal::
+    .string "Whoa, you actually have one?!\p"
+    .string "A deal's a deal.\n"
+    .string "Take good care of this, okay?$"
+
+SilphCo_3F_Text_CardTraderDeclined::
+    .string "Aw, come on! I went 0 and 4 last\n"
+    .string "week!\p"
+    .string "Well, if you change your mind, I'll\n"
+    .string "be here, sleeving my deck.$"
+
+SilphCo_3F_Text_CardTraderNoCard::
+    .string "Wait, you don't have a HITMONCHAN\n"
+    .string "CARD! Don't get my hopes up like\l"
+    .string "that!\p"
+    .string "Bring me one if you ever find it.$"
+
+SilphCo_3F_Text_CardTraderAfter::
+    .string "Enjoying the MEWTWO CARD?\p"
+    .string "I know it's rare, but with this\n"
+    .string "HITMONCHAN, I can make a haymaker\l"
+    .string "deck.\p"
+    .string "Finally, I'll be able to win at\n"
+    .string "locals!$"

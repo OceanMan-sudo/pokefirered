@@ -3,8 +3,10 @@ SilphCo_4F_Text_CantYouSeeImHiding::
     .string "Can't you see I'm hiding?$"
 
 SilphCo_4F_Text_TeamRocketIsGone::
-    .string "Huh?\n"
-    .string "TEAM ROCKET is gone?$"
+    .string "I hid so well that nobody noticed\n"
+    .string "me the whole time.\p"
+    .string "My boss thought I never left my\n"
+    .string "desk. I'm EMPLOYEE OF THE MONTH!$"
 
 SilphCo_4F_Text_Grunt1Intro::
     .string "My roommate was a frog kid!$"

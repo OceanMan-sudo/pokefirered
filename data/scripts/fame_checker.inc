@@ -273,7 +273,13 @@ SilphCo_5F_EventScript_Scientist::
 	lock
 	faceplayer
 	famechecker FAMECHECKER_GIOVANNI, 1
+	goto_if_ge VAR_MAP_SCENE_SILPH_CO_11F, 1, SilphCo_5F_EventScript_ScientistRocketsGone
 	msgbox SilphCo_5F_Text_RocketBossLookingForStrongMons
+	release
+	end
+
+SilphCo_5F_EventScript_ScientistRocketsGone::
+	msgbox SilphCo_5F_Text_ScientistRocketsGone
 	release
 	end
 
@@ -281,6 +287,12 @@ SilphCo_8F_EventScript_Scientist::
 	lock
 	faceplayer
 	famechecker FAMECHECKER_GIOVANNI, 2
+	goto_if_ge VAR_MAP_SCENE_SILPH_CO_11F, 1, SilphCo_8F_EventScript_ScientistRocketsGone
 	msgbox SilphCo_8F_Text_ToRocketBossMonsAreTools
+	release
+	end
+
+SilphCo_8F_EventScript_ScientistRocketsGone::
+	msgbox SilphCo_8F_Text_ScientistRocketsGone
 	release
 	end

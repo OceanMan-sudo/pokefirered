@@ -272,12 +272,21 @@ SilphCo_11F_EventScript_NoRoomForMasterBall::
 	end
 
 SilphCo_11F_EventScript_AlreadyGotMasterBall::
-	msgbox SilphCo_11F_Text_ThatsOurSecretPrototype
+	msgbox SilphCo_11F_Text_PresidentBackToBusiness
 	release
 	end
 
 SilphCo_11F_EventScript_Secretary::
-	msgbox SilphCo_11F_Text_ThanksForRescuingUs, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_MASTER_BALL_FROM_SILPH, SilphCo_11F_EventScript_SecretaryBackToBusiness
+	msgbox SilphCo_11F_Text_ThanksForRescuingUs
+	release
+	end
+
+SilphCo_11F_EventScript_SecretaryBackToBusiness::
+	msgbox SilphCo_11F_Text_SecretaryBackToBusiness
+	release
 	end
 
 SilphCo_11F_EventScript_GiovanniTriggerLeft::

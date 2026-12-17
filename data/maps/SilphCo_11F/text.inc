@@ -161,3 +161,14 @@ SilphCo_11F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "11F$"
 
+SilphCo_11F_Text_PresidentBackToBusiness::
+    .string "PRESIDENT: Ah, {PLAYER}! Business is\n"
+    .string "booming again, all thanks to you!\p"
+    .string "Is that prototype serving you well?\n"
+    .string "Quietly, I hope?$"
+
+SilphCo_11F_Text_SecretaryBackToBusiness::
+    .string "SECRETARY: The PRESIDENT tells your\n"
+    .string "story at every meeting.\p"
+    .string "In the latest version, you fought\n"
+    .string "off two hundred ROCKETS.$"

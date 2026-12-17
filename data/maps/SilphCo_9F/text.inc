@@ -6,7 +6,9 @@ SilphCo_9F_Text_DontGiveUp::
     .string "Don't give up!$"
 
 SilphCo_9F_Text_ThankYouSoMuch::
-    .string "Thank you so much.$"
+    .string "It's so peaceful in here now.\p"
+    .string "You look tired.\n"
+    .string "You should take a quick nap.$"
 
 SilphCo_9F_Text_Grunt1Intro::
     .string "Your POKéMON seem to adore you,\n"
@@ -45,3 +47,6 @@ SilphCo_9F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "9F$"
 
+SilphCo_9F_Text_ComeBackAnyTime::
+    .string "Feeling better? Come back any time\n"
+    .string "you need a rest!$"

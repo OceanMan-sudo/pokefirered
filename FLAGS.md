@@ -130,5 +130,6 @@ Renamed, same number: 0x1C3 `FLAG_HIDE_ROCK_TUNNEL_1F_REPEL` is now `FLAG_HIDE_R
 | 0x102 | `FLAG_SILPH_CO_PEACEFUL_MUSIC` (was `FLAG_0x102`) | Set on entering Saffron City once GIOVANNI is beaten at Silph Co.; the building then plays the city's music |
 | 0x103 | `FLAG_HIDE_DOJO_HITMONTOP_BALL` (was `FLAG_0x103`) | Saffron Fighting Dojo: the HITMONTOP prize ball at (6, 3) was taken |
 | 0x0BE | `FLAG_GOT_DEXNAV` | BILL gave the DEXNAV on entering Vermilion from the north (scene plays once) |
+| 0x104 | `FLAG_TRADED_HITMONCHAN_CARD` (was `FLAG_0x104`) | Silph Co. 3F SUPER_NERD (14, 13) traded his MEWTWO CARD for the HITMONCHAN CARD |
 
 Rename these when we reach each place in the Kanto pass. Renaming changes nothing in saves.

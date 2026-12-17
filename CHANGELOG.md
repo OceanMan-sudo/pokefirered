@@ -10,6 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
+- **Silph Co. after the Rockets (16 December, owner, [notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)):** 3F SUPER_NERD trades the MEWTWO CARD for the HITMONCHAN CARD once GIOVANNI is beaten; 1F has a NURSE, a PC and a floor guide; the staff have new lines about being back at work; the 9F woman keeps healing. **Not yet tested.**
 - **Saffron Gym ghosts (16 December, owner, [notes](docs/owner_notes/2026-12-15_saffron_gym.md)):** AMANDA's GASTLY and HAUNTER and STACY's HAUNTER know HYPNOSIS (replacing CONFUSE RAY / MEAN LOOK) to go with DREAM EATER. **Tested by the owner 16 December.**
 - **Ability changer's house in Saffron (16 December, owner's plan, [notes](docs/owner_notes/2026-12-16_ability_changer.md)):** new two-floor house at (18, 14) with its own rooms; an OLD MAN switches a POKéMON to its other ABILITY for 1,000 COINS; sign outside. **Tested by the owner 16 December.**
 - **Saffron TVs (16 December, owner's text, [notes](docs/owner_notes/2026-12-16_saffron_house2.md)):** the five readable TVs each have their own show or movie. **Tested by the owner 16 December.**

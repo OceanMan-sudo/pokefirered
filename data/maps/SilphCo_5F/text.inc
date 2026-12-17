@@ -4,8 +4,11 @@ SilphCo_5F_Text_RocketsInUproarAboutIntruder::
     .string "That's you, right?$"
 
 SilphCo_5F_Text_YoureOurHeroThankYou::
-    .string "TEAM ROCKET took off!\n"
-    .string "You're our hero! Thank you!$"
+    .string "I'm forty POKéMON REPORTS behind!\p"
+    .string "One of the ROCKETS used my desk all\n"
+    .string "day, and he organized it.\p"
+    .string "I hate to say it, but it's a lot\n"
+    .string "better now.$"
 
 SilphCo_5F_Text_Grunt1Intro::
     .string "I heard a kid was wandering\n"
@@ -80,3 +83,9 @@ SilphCo_5F_Text_RocketBossLookingForStrongMons::
     .string "strong POKéMON.\p"
     .string "I hope our PRESIDENT managed to\n"
     .string "avoid trouble…$"
+
+SilphCo_5F_Text_ScientistRocketsGone::
+    .string "The ROCKETS' BOSS wanted strong\n"
+    .string "POKéMON. I just want to study them.\p"
+    .string "It's so nice to do research without\n"
+    .string "a thug reading over my shoulder.$"

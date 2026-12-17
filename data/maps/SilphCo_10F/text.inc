@@ -28,6 +28,8 @@ SilphCo_10F_Text_WaaaImScared::
     .string "since Tuesday! Waaaaa!$"
 
 SilphCo_10F_Text_KeepMeCryingASecret::
+    .string "I finally found the restroom!\n"
+    .string "It was four teleporters away!\p"
     .string "About me crying…\n"
     .string "Please keep it a secret.$"
 

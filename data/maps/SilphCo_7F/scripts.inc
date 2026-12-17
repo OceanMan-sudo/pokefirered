@@ -119,7 +119,8 @@ SilphCo_7F_EventScript_LaprasGuy::
 	lock
 	faceplayer
 	goto_if_set FLAG_GOT_LAPRAS_FROM_SILPH, SilphCo_7F_EventScript_AlreadyGotLapras
-	msgbox SilphCo_7F_Text_HaveMonForSavingUs
+	call_if_lt VAR_MAP_SCENE_SILPH_CO_11F, 1, SilphCo_7F_EventScript_LaprasIntro
+	call_if_ge VAR_MAP_SCENE_SILPH_CO_11F, 1, SilphCo_7F_EventScript_LaprasIntroRocketsGone
 	setvar VAR_TEMP_1, SPECIES_LAPRAS
 	givemon SPECIES_LAPRAS, 35
 	goto_if_eq VAR_RESULT, 0, SilphCo_7F_EventScript_ReceiveLaprasParty
@@ -167,8 +168,22 @@ SilphCo_7F_EventScript_EndReceiveLapras::
 	release
 	end
 
+SilphCo_7F_EventScript_LaprasIntro::
+	msgbox SilphCo_7F_Text_HaveMonForSavingUs
+	return
+
+SilphCo_7F_EventScript_LaprasIntroRocketsGone::
+	msgbox SilphCo_7F_Text_HaveMonRocketsGone
+	return
+
 SilphCo_7F_EventScript_AlreadyGotLapras::
+	goto_if_ge VAR_MAP_SCENE_SILPH_CO_11F, 1, SilphCo_7F_EventScript_LaprasGuyRocketsGone
 	msgbox SilphCo_7F_Text_RocketBossWentToBoardroom
+	release
+	end
+
+SilphCo_7F_EventScript_LaprasGuyRocketsGone::
+	msgbox SilphCo_7F_Text_HowIsLapras
 	release
 	end
 
