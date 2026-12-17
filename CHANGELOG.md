@@ -10,6 +10,7 @@ Tables were generated from the game files, so they show the **net difference** f
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
 
+- **Saffron Gym ghosts (16 December, owner, [notes](docs/owner_notes/2026-12-15_saffron_gym.md)):** AMANDA's GASTLY and HAUNTER and STACY's HAUNTER know HYPNOSIS (replacing CONFUSE RAY / MEAN LOOK) to go with DREAM EATER. **Not yet tested.**
 - **Ability changer's house in Saffron (16 December, owner's plan, [notes](docs/owner_notes/2026-12-16_ability_changer.md)):** new two-floor house at (18, 14) with its own rooms; an OLD MAN switches a POKéMON to its other ABILITY for 1,000 COINS; sign outside. **Not yet tested.**
 - **Saffron TVs (16 December, owner's text, [notes](docs/owner_notes/2026-12-16_saffron_house2.md)):** the five readable TVs each have their own show or movie. **Not yet tested.**
 - **Saffron two-floor house and Battle House Lass (16 December, owner's plan, [notes](docs/owner_notes/2026-12-16_saffron_house2.md)):** new house at (36, 38) with an OLD MAN, BEAUTY and MAN downstairs and a LITTLE BOY upstairs (red and green words in his line); a LASS in the Battle House talks about BRIGHTPOWDER. **Not yet tested.**

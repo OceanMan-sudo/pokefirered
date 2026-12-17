@@ -4,7 +4,7 @@
 
 ## Gym trainers
 
-Level-up moves, no held items, same trainer settings as before.
+Level-up moves (except AMANDA's and STACY's, see the end), no held items, same trainer settings as before.
 
 | Room | Trainer | Team |
 |---|---|---|
@@ -30,8 +30,8 @@ Level-up moves, no held items, same trainer settings as before.
 
 The level cap with 5 badges went from 44 to 46 to match.
 
-## Still open
+## Settled afterwards and still open
 
-- The gym's dialogue: the owner planned to write it, not sent yet.
-- DREAM EATER: AMANDA's GASTLY and HAUNTER and STACY's HAUNTER have it by level-up but no HYPNOSIS, so it almost never works. Claude offered to swap another move for HYPNOSIS; not answered.
+- Dialogue: FireRed's lines stay (owner, 16 December).
+- HYPNOSIS (owner, 16 December; **not yet tested**): AMANDA's GASTLY has it instead of CONFUSE RAY, and AMANDA's and STACY's HAUNTERS instead of MEAN LOOK, so their DREAM EATER can work. Sets: GASTLY Hypnosis, Dream Eater, Destiny Bond, Shadow Ball; HAUNTER Shadow Punch, Hypnosis, Dream Eater, Destiny Bond.
 - BLAINE's best is also 46, so the cap does not rise after SABRINA until his team goes up (owner to decide).
