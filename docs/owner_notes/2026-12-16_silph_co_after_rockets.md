@@ -57,6 +57,25 @@ What Claude found:
 - Pool steps: GIOVANNI beaten here; `FLAG_SYS_GAME_CLEAR`; `FLAG_SYS_CAN_LINK_WITH_RS` (Sevii quest done); MEWTWO. `FLAG_FOUGHT_MEWTWO` is also set when MEWTWO is knocked out, and it never comes back, so needing a capture would lock some players out.
 - Suggested rules: same level as the deposited POKéMON, first-stage POKéMON only, no Generation 3, no EGGS, held item goes back to the BAG, next result fixed in advance so reloading doesn't reroll it.
 
+#### Discussed 17 December (second chat): still nothing built
+
+Owner's tiers (replace the "Pool steps" above; MEWTWO is no longer one):
+
+| Tier | Opens | Pool |
+|---|---|---|
+| 1 | Silph Co. saved (`VAR_MAP_SCENE_SILPH_CO_11F` ≥ 1) | Generations 1–2 |
+| 2 | Champion beaten (`FLAG_SYS_GAME_CLEAR`) | adds Generation 3 (so "no Generation 3" in the suggested rules no longer holds for this machine) |
+| 3 | Champion rematch beaten | better POKéMON: higher odds or a better pool, owner is open to either |
+
+Checked in the code:
+
+- **Nothing saved records the Champion rematch.** Its trainer flags are cleared after every League win (`EventScript_ResetEliteFour`, `data/scripts/hall_of_fame.inc`). Tier 3 needs a new flag (`FLAG_0x106` is next) set after the rematch battle in `PokemonLeague_ChampionsRoom`. The rematch itself needs `FLAG_SYS_CAN_LINK_WITH_RS` (Sevii quest).
+- `TradeBufferOTnameAndNicknames` reads the fixed trade table too, as well as `BufferInGameTradeMonName`; both need a wonder trade case.
+- National Dex is on from the start, so Generation 2–3 results register and evolve normally. `evolution.h` has no trade evolutions left. Obedience is 50 after ERIKA, 70 after SABRINA, no limit after the 8th badge, so a POKéMON at the deposited one's level obeys under the level cap.
+- A step recharge can copy `RunMassageCooldownStepCounter` (`src/field_specials.c`).
+
+Claude's suggestions, waiting for the owner: three groups (common, uncommon, rare) with odds by tier of 70/25/5, 50/35/15 and 25/45/30; a 1,000-step recharge; result fixed in advance; no legendaries; Claude drafts the pool for him to edit.
+
 ### DITTO for CHOICE SPECS, 6F: built 17 December, not yet tested
 
 Owner: a woman fascinated by DITTO asks if the player has one and could give it to her; then a DITTO sprite appears beside her and she gives the CHOICE SPECS. He approved Claude's lines and spot.

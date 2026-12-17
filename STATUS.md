@@ -22,7 +22,7 @@
 
 ## Waiting on the owner
 
-- **Silph Co. 7F wonder trade: discuss it with the owner in the next chat** (17 December). Assessed, nothing built. Open questions: recharge with steps or one trade per tier, and whether Claude drafts the POKéMON pool ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md#wonder-trade-7f-to-discuss-in-the-next-chat-owner-17-december-nothing-built)).
+- **Silph Co. 7F wonder trade** (17 December): owner set three tiers (Silph Co. saved: Generations 1–2; Champion: adds Generation 3; Champion rematch: better POKéMON). Nothing built. Open: the recharge, the odds, and whether Claude drafts the pool ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md#discussed-17-december-second-chat-still-nothing-built)).
 - **Silph Co. product lab (16 December):** Claude's idea of one new item after SABRINA, BLAINE, the last badge and the Champion; the owner didn't answer it ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: his best is 46, the same as SABRINA now, so the level cap does not rise after her badge. Raise him?
 - Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
