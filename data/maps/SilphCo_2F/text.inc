@@ -86,6 +86,6 @@ SilphCo_2F_Text_ScopeSeller::
     .string "I just sold a SILPH SCOPE to a man\n"
     .string "in LAVENDER who swears his house\l"
     .string "is haunted.\p"
-    .string "It's a GASTLY. It's been a GASTLY\n"
+    .string "It was a GASTLY. It's been a GASTLY\n"
     .string "the whole time. He's named it.\p"
     .string "Still a sale!$"

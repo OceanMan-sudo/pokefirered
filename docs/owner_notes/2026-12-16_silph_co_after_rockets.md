@@ -99,9 +99,9 @@ Built (not yet tested). All are hidden by `FLAG_HIDE_SAFFRON_CIVILIANS` until GI
 | Floor | New people (x, y) |
 |---|---|
 | Saffron City | WOMAN (31, 31) by the door: SILPH CO. is back to normal, something new inside |
-| 1F | WORKER music fan (9, 12), LITTLE GIRL at the fountain (17, 15), WONDER TRADE fan from CELADON (29, 12), job seeker (3, 15) |
+| 1F | WORKER music fan (19, 6, wanders), LITTLE GIRL at the fountain (17, 15), WOMAN WONDER TRADE fan from CELADON (29, 12), COOLTRAINER job seeker (3, 15, wanders) |
 | 2F SALES | salesman (19, 15), SILPH SCOPE seller (20, 5) |
-| 3F DESIGN | POKé BALL designer (4, 13), SCIENTIST planning a slide (24, 6) |
+| 3F DESIGN | POKé BALL designer (4, 13), SCIENTIST planning a slide (19, 4) |
 | 4F SHIPPING | backed-up shipper (28, 14), HOENN shipper (32, 18) |
 | 5F RESEARCH | REPORT reviewer (24, 11), evolution SCIENTIST (24, 15) |
 | 7F DEVELOPMENT | receptionist behind the counter (11, 5), talked to from (13, 5), points to the machine; worker worried about the sparks (5, 14) |
@@ -115,4 +115,6 @@ Built (not yet tested). All are hidden by `FLAG_HIDE_SAFFRON_CIVILIANS` until GI
 The owner moved the 1F receptionist to (5, 6) and the NURSE to (2, 7), and on 6F the SCIENTIST to (4, 12), the DITTO woman to (7, 4) and her DITTO to (8, 4) (17 December). Only the DITTO script needed a change: it now puts DITTO in front of her at (7, 5) when the player stands on her right.
 
 After version 1.0 (owner, 17 December): the virtual reality battle machine and a rooftop with PIKACHU, JIGGLYPUFF and SMASH BROS. references (both in [TODO.md](../../TODO.md)).
+
+Owner's edits, 17 December (late): line changes to the Saffron WOMAN, the music fan, the fountain girl, the job seeker, the SILPH SCOPE seller, the POKé BALL designer and the spark worrier (the owner's file had the extinguisher line on one line; Claude split it at "extinguisher." to fit the box). Moves and sprites in Porymap: 1F receptionist to (5, 5), music fan to (19, 6) wandering, WONDER TRADE fan WOMAN_2, job seeker COOLTRAINER_M wandering; 2F SILPH SCOPE seller wanders left and right; 3F slide SCIENTIST to (19, 4) looking down, left and right; 5F SCIENTIST to (3, 7) wandering left and right; 6F WorkerM3 now the BOY sprite; 7F WorkerM2 now the MAN sprite. Checked: no script depends on these positions or sprites, and none stand on a wall, teleporter or item.
 

@@ -288,6 +288,6 @@ SilphCo_7F_Text_Receptionist::
 SilphCo_7F_Text_SparkWorrier::
     .string "Is that machine really safe?\n"
     .string "It sparks every time it trades!\p"
-    .string "I've asked for a fire extinguisher\n"
-    .string "three times. They sent me a POTION.\p"
+    .string "I've asked for a fire extinguisher.\n"
+    .string "They sent me a POTION.\p"
     .string "…I'm keeping it close.$"

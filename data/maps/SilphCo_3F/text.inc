@@ -84,8 +84,7 @@ SilphCo_3F_Text_CardTraderAfter::
 SilphCo_3F_Text_BallDesigner::
     .string "I design POKé BALLS. My latest one\n"
     .string "has an exciting new feature.\p"
-    .string "It's round.\p"
-    .string "I know. Revolutionary.$"
+    .string "It's round.$"
 
 SilphCo_3F_Text_SlideScientist::
     .string "We're redesigning the building to\n"

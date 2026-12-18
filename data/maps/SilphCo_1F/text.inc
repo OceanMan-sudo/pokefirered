@@ -139,15 +139,13 @@ SilphCo_1F_Text_MusicFan::
     .string "played this creepy, rumbling tune\l"
     .string "all day long.\p"
     .string "Now it's back to our usual upbeat\n"
-    .string "song. I hum it at my desk.\p"
-    .string "My coworkers hate it.\n"
-    .string "I don't care!$"
+    .string "song. I hum it at my desk!$"
 
 SilphCo_1F_Text_FountainGirl::
     .string "I threw a coin in the fountain and\n"
     .string "wished for the bad men to go away.\p"
     .string "It worked! Now I'm wishing for\n"
-    .string "a PIKACHU.$"
+    .string "a million dollars!$"
 
 SilphCo_1F_Text_WonderTradeFan::
     .string "Have you tried the WONDER TRADE\n"
@@ -161,7 +159,7 @@ SilphCo_1F_Text_WonderTradeFan::
     .string "Incredible!$"
 
 SilphCo_1F_Text_JobSeeker::
-    .string "I'm here for a job interview.\p"
+    .string "I came here for a job interview.\p"
     .string "They asked if I had any experience\n"
     .string "with hostage situations.\p"
     .string "I said yes. I start Monday.$"
