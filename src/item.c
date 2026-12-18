@@ -759,3 +759,18 @@ u8 ItemId_GetSecondaryId(u16 itemId)
 {
     return gItems[SanitizeItemId(itemId)].secondaryId;
 }
+
+// Declared in the original game's item.h but never written; used by the boss battle (Cmd_datahpupdate) to see
+// whether the player has any POKé BALLS. `pocket` is a POCKET_* constant (1-based).
+bool8 IsBagPocketNonEmpty(u8 pocket)
+{
+    u16 i;
+
+    for (i = 0; i < gBagPockets[pocket - 1].capacity; i++)
+    {
+        if (gBagPockets[pocket - 1].itemSlots[i].itemId != ITEM_NONE
+         && GetBagItemQuantity(&gBagPockets[pocket - 1].itemSlots[i].quantity) != 0)
+            return TRUE;
+    }
+    return FALSE;
+}
