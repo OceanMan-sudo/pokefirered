@@ -60,3 +60,6 @@ The owner beat it first try and called it nearly flawless. Changed at his reques
 - Once worn down to 1 HP it can't be attacked any more: after "The wild ZAPDOS is exhausted!" / "It can't fight any longer!", the action menu is replaced by "Throw a POKé BALL at ZAPDOS?" YES opens the Bag on the POKé BALLS pocket, locked there (B goes back to the question); any ball catches it. NO: it flies off (EXP given, then "ZAPDOS fled into the stormy sky!" after the battle). No balls at all: as before, it flies off straight away.
 - Moves THUNDER, DRILL PECK, DETECT, CHARGE; holds a LUM BERRY.
 - The Bag being usable in this battle is fine (owner): it's a wild battle.
+
+## 18 December: boss music
+- Owner chose the Deoxys battle theme (`MUS_VS_DEOXYS`, otherwise only heard on Birth Island) for boss battles, and the music fading to silence when the boss is worn down. The encounter jingle before the battle (`MUS_ENCOUNTER_GYM_LEADER`) stays.

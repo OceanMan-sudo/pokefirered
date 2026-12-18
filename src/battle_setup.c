@@ -358,6 +358,8 @@ void StartLegendaryBattle(void)
     gMain.savedCallback = CB2_EndScriptedWildBattle;
     gBattleTypeFlags = BATTLE_TYPE_LEGENDARY | BATTLE_TYPE_LEGENDARY_FRLG;
     species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
+    if (FlagGet(FLAG_BOSS_BATTLE)) // boss battles (Power Plant ZAPDOS) use the Deoxys theme
+        species = SPECIES_DEOXYS;
     switch (species)
     {
     case SPECIES_MEWTWO:
