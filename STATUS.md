@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Power Plant** (started 17 December): plan agreed for ZAPDOS on a new rainy roof, reached by stairs and an elevator, as a boss fight (+2 to all five stats, no balls until it is worn down to 1 HP, then a guaranteed catch; respawns after the Hall of Fame until caught), then two ELECTRICIANs and three Oblivion-quoting police officers ([plan](docs/owner_notes/2026-12-17_power_plant_zapdos.md)). Saffron City is done (owner, 17 December). |
-| Next step | **Owner tests the reworked ZAPDOS boss battle** (worn down: only "Throw a POKé BALL?"; new moves and LUM BERRY; [steps](TODO.md#waiting-to-be-tested)). Then the officers and ELECTRICIANs. Still to test from Saffron: the pre-GIOVANNI Silph Co. check ([TODO.md](TODO.md#waiting-to-be-tested)). |
+| Next step | **ZAPDOS boss battle is done and tested** (owner, 18 December). Open: boss battle music (still the usual legendary theme `MUS_VS_LEGEND`; options offered: `MUS_VS_DEOXYS`, `MUS_RS_VS_GYM_LEADER`, `MUS_VS_MEWTWO`, or new music later). Then the officers and ELECTRICIANs. Still to test from Saffron: the pre-GIOVANNI Silph Co. check ([TODO.md](TODO.md#waiting-to-be-tested)). |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress
