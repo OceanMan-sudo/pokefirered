@@ -1,30 +1,28 @@
 PowerPlant_Roof_MapScripts::
-# 7 "data/maps/PowerPlant_Roof/scripts.pory"
+# 9 "data/maps/PowerPlant_Roof/scripts.pory"
 	map_script MAP_SCRIPT_ON_RESUME, PowerPlant_Roof_MapScripts_MAP_SCRIPT_ON_RESUME
-# 12 "data/maps/PowerPlant_Roof/scripts.pory"
+# 14 "data/maps/PowerPlant_Roof/scripts.pory"
 	map_script MAP_SCRIPT_ON_TRANSITION, PowerPlant_Roof_MapScripts_MAP_SCRIPT_ON_TRANSITION
 	.byte 0
 
 PowerPlant_Roof_MapScripts_MAP_SCRIPT_ON_RESUME:
-# 8 "data/maps/PowerPlant_Roof/scripts.pory"
+# 10 "data/maps/PowerPlant_Roof/scripts.pory"
 	goto_if_set FLAG_SYS_SPECIAL_WILD_BATTLE, PowerPlant_Roof_MapScripts_MAP_SCRIPT_ON_RESUME_1
 	return
 
 PowerPlant_Roof_MapScripts_MAP_SCRIPT_ON_RESUME_1:
-# 9 "data/maps/PowerPlant_Roof/scripts.pory"
+# 11 "data/maps/PowerPlant_Roof/scripts.pory"
 	call PowerPlant_EventScript_TryRemoveStaticMon
 	return
 
 PowerPlant_Roof_MapScripts_MAP_SCRIPT_ON_TRANSITION:
-# 13 "data/maps/PowerPlant_Roof/scripts.pory"
-	goto_if_set FLAG_FOUGHT_ZAPDOS, PowerPlant_Roof_MapScripts_MAP_SCRIPT_ON_TRANSITION_1
-# 16 "data/maps/PowerPlant_Roof/scripts.pory"
-	clearflag FLAG_HIDE_ZAPDOS
+# 15 "data/maps/PowerPlant_Roof/scripts.pory"
+	goto_if_unset FLAG_FOUGHT_ZAPDOS, PowerPlant_Roof_MapScripts_MAP_SCRIPT_ON_TRANSITION_1
 	return
 
 PowerPlant_Roof_MapScripts_MAP_SCRIPT_ON_TRANSITION_1:
-# 14 "data/maps/PowerPlant_Roof/scripts.pory"
-	setvar VAR_TEMP_1, 3
+# 16 "data/maps/PowerPlant_Roof/scripts.pory"
+	clearflag FLAG_HIDE_ZAPDOS
 	return
 
 
@@ -42,11 +40,11 @@ PowerPlant_Roof_EventScript_Thunderclap::
 # 27 "data/maps/PowerPlant_Roof/scripts.pory"
 	playse SE_THUNDER
 # 28 "data/maps/PowerPlant_Roof/scripts.pory"
-	fadescreenspeed FADE_TO_WHITE, 0
+	special DoScriptedThunderFlash
 # 29 "data/maps/PowerPlant_Roof/scripts.pory"
-	fadescreenspeed FADE_FROM_WHITE, 2
-# 30 "data/maps/PowerPlant_Roof/scripts.pory"
 	waitse
+# 30 "data/maps/PowerPlant_Roof/scripts.pory"
+	delay 20
 	return
 
 
@@ -60,7 +58,7 @@ PowerPlant_Roof_EventScript_Thunder1::
 # 38 "data/maps/PowerPlant_Roof/scripts.pory"
 	closemessage
 # 39 "data/maps/PowerPlant_Roof/scripts.pory"
-	setvar VAR_TEMP_1, 1
+	setvar VAR_POWER_PLANT_THUNDER, 1
 # 40 "data/maps/PowerPlant_Roof/scripts.pory"
 	releaseall
 	end
@@ -76,7 +74,7 @@ PowerPlant_Roof_EventScript_Thunder2::
 # 48 "data/maps/PowerPlant_Roof/scripts.pory"
 	closemessage
 # 49 "data/maps/PowerPlant_Roof/scripts.pory"
-	setvar VAR_TEMP_1, 2
+	setvar VAR_POWER_PLANT_THUNDER, 2
 # 50 "data/maps/PowerPlant_Roof/scripts.pory"
 	releaseall
 	end
@@ -104,77 +102,129 @@ PowerPlant_Roof_EventScript_Thunder3::
 # 64 "data/maps/PowerPlant_Roof/scripts.pory"
 	closemessage
 # 65 "data/maps/PowerPlant_Roof/scripts.pory"
-	setvar VAR_TEMP_1, 3
+	setvar VAR_POWER_PLANT_THUNDER, 3
 # 66 "data/maps/PowerPlant_Roof/scripts.pory"
 	releaseall
 	end
 
 
-PowerPlant_Roof_EventScript_Zapdos::
+PowerPlant_Roof_EventScript_Elevator::
 # 71 "data/maps/PowerPlant_Roof/scripts.pory"
-	goto_if_questlog EventScript_ReleaseEnd
+	lockall
 # 72 "data/maps/PowerPlant_Roof/scripts.pory"
-	special QuestLog_CutRecording
+	opendoor 29, 5
 # 73 "data/maps/PowerPlant_Roof/scripts.pory"
-	lock
+	waitdooranim
 # 74 "data/maps/PowerPlant_Roof/scripts.pory"
-	faceplayer
+	applymovement OBJ_EVENT_ID_PLAYER, PowerPlant_ElevatorRoom_Movement_StepIn
 # 75 "data/maps/PowerPlant_Roof/scripts.pory"
-	setwildbattle SPECIES_ZAPDOS, 50
+	waitmovement 0
 # 76 "data/maps/PowerPlant_Roof/scripts.pory"
-	waitse
+	closedoor 29, 5
 # 77 "data/maps/PowerPlant_Roof/scripts.pory"
-	playmoncry SPECIES_ZAPDOS, CRY_MODE_ENCOUNTER
+	waitdooranim
 # 78 "data/maps/PowerPlant_Roof/scripts.pory"
-	message Text_Gyaoo
+	msgbox PowerPlant_Roof_EventScript_Elevator_Text_0, MSGBOX_YESNO
 # 79 "data/maps/PowerPlant_Roof/scripts.pory"
-	waitmessage
-# 80 "data/maps/PowerPlant_Roof/scripts.pory"
-	waitmoncry
-# 81 "data/maps/PowerPlant_Roof/scripts.pory"
-	delay 10
-# 82 "data/maps/PowerPlant_Roof/scripts.pory"
-	playbgm MUS_ENCOUNTER_GYM_LEADER, 0
-# 83 "data/maps/PowerPlant_Roof/scripts.pory"
-	waitbuttonpress
-# 84 "data/maps/PowerPlant_Roof/scripts.pory"
-	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
-# 85 "data/maps/PowerPlant_Roof/scripts.pory"
-	special StartLegendaryBattle
-# 86 "data/maps/PowerPlant_Roof/scripts.pory"
+	compare VAR_RESULT, NO
+	goto_if_eq PowerPlant_Roof_EventScript_Elevator_2
+# 90 "data/maps/PowerPlant_Roof/scripts.pory"
+	closemessage
+# 91 "data/maps/PowerPlant_Roof/scripts.pory"
+	call PowerPlant_ElevatorRoom_EventScript_Ride
+# 92 "data/maps/PowerPlant_Roof/scripts.pory"
+	warp MAP_POWER_PLANT_ELEVATOR_ROOM, 1
+# 93 "data/maps/PowerPlant_Roof/scripts.pory"
 	waitstate
+# 94 "data/maps/PowerPlant_Roof/scripts.pory"
+	releaseall
+	end
+
+PowerPlant_Roof_EventScript_Elevator_2:
+# 80 "data/maps/PowerPlant_Roof/scripts.pory"
+	closemessage
+# 81 "data/maps/PowerPlant_Roof/scripts.pory"
+	opendoor 29, 5
+# 82 "data/maps/PowerPlant_Roof/scripts.pory"
+	waitdooranim
+# 83 "data/maps/PowerPlant_Roof/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, PowerPlant_ElevatorRoom_Movement_StepOut
+# 84 "data/maps/PowerPlant_Roof/scripts.pory"
+	waitmovement 0
+# 85 "data/maps/PowerPlant_Roof/scripts.pory"
+	closedoor 29, 5
+# 86 "data/maps/PowerPlant_Roof/scripts.pory"
+	waitdooranim
 # 87 "data/maps/PowerPlant_Roof/scripts.pory"
+	releaseall
+	end
+
+
+PowerPlant_Roof_EventScript_Zapdos::
+# 99 "data/maps/PowerPlant_Roof/scripts.pory"
+	goto_if_questlog EventScript_ReleaseEnd
+# 100 "data/maps/PowerPlant_Roof/scripts.pory"
+	special QuestLog_CutRecording
+# 101 "data/maps/PowerPlant_Roof/scripts.pory"
+	lock
+# 102 "data/maps/PowerPlant_Roof/scripts.pory"
+	faceplayer
+# 103 "data/maps/PowerPlant_Roof/scripts.pory"
+	setwildbattle SPECIES_ZAPDOS, 50
+# 104 "data/maps/PowerPlant_Roof/scripts.pory"
+	waitse
+# 105 "data/maps/PowerPlant_Roof/scripts.pory"
+	playmoncry SPECIES_ZAPDOS, CRY_MODE_ENCOUNTER
+# 106 "data/maps/PowerPlant_Roof/scripts.pory"
+	message Text_Gyaoo
+# 107 "data/maps/PowerPlant_Roof/scripts.pory"
+	waitmessage
+# 108 "data/maps/PowerPlant_Roof/scripts.pory"
+	waitmoncry
+# 109 "data/maps/PowerPlant_Roof/scripts.pory"
+	delay 10
+# 110 "data/maps/PowerPlant_Roof/scripts.pory"
+	playbgm MUS_ENCOUNTER_GYM_LEADER, 0
+# 111 "data/maps/PowerPlant_Roof/scripts.pory"
+	waitbuttonpress
+# 112 "data/maps/PowerPlant_Roof/scripts.pory"
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+# 113 "data/maps/PowerPlant_Roof/scripts.pory"
+	special StartLegendaryBattle
+# 114 "data/maps/PowerPlant_Roof/scripts.pory"
+	waitstate
+# 115 "data/maps/PowerPlant_Roof/scripts.pory"
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
-# 88 "data/maps/PowerPlant_Roof/scripts.pory"
+# 116 "data/maps/PowerPlant_Roof/scripts.pory"
 	specialvar VAR_RESULT, GetBattleOutcome
-# 89 "data/maps/PowerPlant_Roof/scripts.pory"
+# 117 "data/maps/PowerPlant_Roof/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq PowerPlant_Roof_EventScript_Zapdos_2
 PowerPlant_Roof_EventScript_Zapdos_1:
-# 93 "data/maps/PowerPlant_Roof/scripts.pory"
+# 121 "data/maps/PowerPlant_Roof/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_RAN
 	goto_if_eq PowerPlant_Roof_EventScript_Zapdos_5
-# 93 "data/maps/PowerPlant_Roof/scripts.pory"
+# 121 "data/maps/PowerPlant_Roof/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED
 	goto_if_eq PowerPlant_Roof_EventScript_Zapdos_5
 PowerPlant_Roof_EventScript_Zapdos_4:
-# 97 "data/maps/PowerPlant_Roof/scripts.pory"
+# 125 "data/maps/PowerPlant_Roof/scripts.pory"
 	setflag FLAG_FOUGHT_ZAPDOS
-# 98 "data/maps/PowerPlant_Roof/scripts.pory"
+# 126 "data/maps/PowerPlant_Roof/scripts.pory"
 	release
 	end
 
 PowerPlant_Roof_EventScript_Zapdos_2:
-# 90 "data/maps/PowerPlant_Roof/scripts.pory"
+# 118 "data/maps/PowerPlant_Roof/scripts.pory"
 	setflag FLAG_FOUGHT_ZAPDOS
-# 91 "data/maps/PowerPlant_Roof/scripts.pory"
+# 119 "data/maps/PowerPlant_Roof/scripts.pory"
 	goto EventScript_RemoveStaticMon
 	goto PowerPlant_Roof_EventScript_Zapdos_1
 
 PowerPlant_Roof_EventScript_Zapdos_5:
-# 94 "data/maps/PowerPlant_Roof/scripts.pory"
+# 122 "data/maps/PowerPlant_Roof/scripts.pory"
 	setvar VAR_0x8004, SPECIES_ZAPDOS
-# 95 "data/maps/PowerPlant_Roof/scripts.pory"
+# 123 "data/maps/PowerPlant_Roof/scripts.pory"
 	goto EventScript_MonFlewAway
 	goto PowerPlant_Roof_EventScript_Zapdos_4
 
@@ -199,3 +249,8 @@ PowerPlant_Roof_EventScript_Thunder3_Text_1:
 # 63 "data/maps/PowerPlant_Roof/scripts.pory"
 	.string "Something up ahead let out a\n"
 	.string "piercing cry!$"
+
+PowerPlant_Roof_EventScript_Elevator_Text_0:
+# 78 "data/maps/PowerPlant_Roof/scripts.pory"
+	.string "It's an elevator.\p"
+	.string "Go back down?$"

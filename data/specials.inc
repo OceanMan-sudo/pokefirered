@@ -503,4 +503,5 @@ gSpecials::
 	def_special WonderTrade_NewTier
 	def_special WonderTrade_CreateMon
 	def_special WonderTrade_Finish
+	def_special DoScriptedThunderFlash
 gSpecialsEnd::

@@ -202,7 +202,7 @@
 #define VAR_WONDER_TRADE_STEPS     0x4094 // was VAR_0x4094: Silph Co. 7F wonder trade, steps left before it can trade again (0 = ready)
 #define VAR_WONDER_TRADE_SEED      0x4095 // was VAR_0x4095: Silph Co. 7F wonder trade, decides the next result (changes only after a trade)
 #define VAR_WONDER_TRADE_TIER      0x4096 // was VAR_0x4096: Silph Co. 7F wonder trade, highest tier already announced
-#define VAR_0x4097                 0x4097
+#define VAR_POWER_PLANT_THUNDER    0x4097  // Power Plant roof thunderclaps done (0-3)
 #define VAR_0x4098                 0x4098
 #define VAR_0x4099                 0x4099
 #define VAR_0x409A                 0x409A

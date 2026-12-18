@@ -1145,3 +1145,12 @@ void SlightlyDarkenPalsInWeather(u16 *palbuf, u16 *unused, u32 size)
         break;
     }
 }
+
+// Special: a lightning flash for a script (Power Plant roof). Goes through the weather's own brightness fade, like the
+// thunderstorm's lightning, so the weather's palette is left as it should be (a fadescreen to white left it stuck bright).
+// If the weather is already flashing or fading, that flash stands in for this one.
+void DoScriptedThunderFlash(void)
+{
+    if (gWeatherPtr->palProcessingState == WEATHER_PAL_STATE_IDLE)
+        WeatherBeginGammaFade(19, 3, 5);
+}

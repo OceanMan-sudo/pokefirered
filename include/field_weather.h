@@ -156,6 +156,7 @@ void DroughtStateRun(void);
 void SetRainStrengthFromSoundEffect(u16 soundEffect);
 void WeatherShiftGammaIfPalStateIdle(s8 gammaIndex);
 void WeatherBeginGammaFade(u8 gammaIndex, u8 gammaTargetIndex, u8 gammaStepDelay);
+void DoScriptedThunderFlash(void);
 void ApplyWeatherGammaShiftToPal(u8 paletteIndex);
 void StartWeather(void);
 void ResumePausedWeather(void);

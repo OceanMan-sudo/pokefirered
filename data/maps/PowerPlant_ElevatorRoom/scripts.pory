@@ -26,6 +26,15 @@ script PowerPlant_ElevatorRoom_EventScript_Elevator {
         end
     }
     closemessage
+    call(PowerPlant_ElevatorRoom_EventScript_Ride)
+    warp(MAP_POWER_PLANT_ROOF, 0)
+    waitstate
+    releaseall
+    end
+}
+
+# The ride itself, shared with the roof's elevator
+script PowerPlant_ElevatorRoom_EventScript_Ride {
     delay(10)
     setvar(VAR_0x8004, 1)   # vertical pan
     setvar(VAR_0x8005, 0)   # horizontal pan
@@ -37,10 +46,7 @@ script PowerPlant_ElevatorRoom_EventScript_Elevator {
     waitse
     playse(SE_DING_DONG)
     waitse
-    warp(MAP_POWER_PLANT_ROOF, 0)
-    waitstate
-    releaseall
-    end
+    return
 }
 
 movement PowerPlant_ElevatorRoom_Movement_StepIn {

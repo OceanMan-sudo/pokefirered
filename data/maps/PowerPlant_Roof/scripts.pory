@@ -1,7 +1,9 @@
 # The Power Plant roof, reached by the elevator room (plan: docs/owner_notes/2026-12-17_power_plant_zapdos.md).
 # Its tiles are made by dev_scripts/power_plant/build.py. Thunderstorm weather, so battles here are in rain.
 # The elevator door is at the top right and ZAPDOS at the far left, in front of the middle block.
-# Three columns of step triggers (x 25, 20, 15) on the way each stop the player with a thunderclap (VAR_TEMP_1 counts them: 0 -> 3).
+# Three columns of step triggers (x 25, 20, 15) on the way each stop the player with a thunderclap, once ever
+# (VAR_POWER_PLANT_THUNDER counts them: 0 -> 3). The elevator door (29, 5) asks before going back down, like the one
+# downstairs (TryWalkIntoScriptedDoor in src/field_control_avatar.c).
 # The ZAPDOS battle is still the original one for now; the boss battle comes next.
 mapscripts PowerPlant_Roof_MapScripts {
     MAP_SCRIPT_ON_RESUME {
@@ -10,9 +12,7 @@ mapscripts PowerPlant_Roof_MapScripts {
         }
     }
     MAP_SCRIPT_ON_TRANSITION {
-        if (flag(FLAG_FOUGHT_ZAPDOS)) {
-            setvar(VAR_TEMP_1, 3)
-        } else {
+        if (!flag(FLAG_FOUGHT_ZAPDOS)) {
             clearflag(FLAG_HIDE_ZAPDOS)
         }
     }
@@ -25,9 +25,9 @@ script PowerPlant_Roof_EventScript_Thunderclap {
     setvar(VAR_0x8007, 2)   # delay between shakes
     special(ShakeScreen)
     playse(SE_THUNDER)
-    fadescreenspeed(FADE_TO_WHITE, 0)
-    fadescreenspeed(FADE_FROM_WHITE, 2)
+    special(DoScriptedThunderFlash)
     waitse
+    delay(20)
     return
 }
 
@@ -36,7 +36,7 @@ script PowerPlant_Roof_EventScript_Thunder1 {
     call(PowerPlant_Roof_EventScript_Thunderclap)
     msgbox(format("KRA-KOOM!\pLightning struck the roof!"))
     closemessage
-    setvar(VAR_TEMP_1, 1)
+    setvar(VAR_POWER_PLANT_THUNDER, 1)
     releaseall
     end
 }
@@ -46,7 +46,7 @@ script PowerPlant_Roof_EventScript_Thunder2 {
     call(PowerPlant_Roof_EventScript_Thunderclap)
     msgbox(format("CRACK!\pThe air is crackling with electricity... The bolts are getting closer!"))
     closemessage
-    setvar(VAR_TEMP_1, 2)
+    setvar(VAR_POWER_PLANT_THUNDER, 2)
     releaseall
     end
 }
@@ -62,7 +62,35 @@ script PowerPlant_Roof_EventScript_Thunder3 {
     waitmoncry
     msgbox(format("Something up ahead let out a piercing cry!"))
     closemessage
-    setvar(VAR_TEMP_1, 3)
+    setvar(VAR_POWER_PLANT_THUNDER, 3)
+    releaseall
+    end
+}
+
+script PowerPlant_Roof_EventScript_Elevator {
+    lockall
+    opendoor(29, 5)
+    waitdooranim
+    applymovement(OBJ_EVENT_ID_PLAYER, PowerPlant_ElevatorRoom_Movement_StepIn)
+    waitmovement(0)
+    closedoor(29, 5)
+    waitdooranim
+    msgbox(format("It's an elevator.\pGo back down?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        closemessage
+        opendoor(29, 5)
+        waitdooranim
+        applymovement(OBJ_EVENT_ID_PLAYER, PowerPlant_ElevatorRoom_Movement_StepOut)
+        waitmovement(0)
+        closedoor(29, 5)
+        waitdooranim
+        releaseall
+        end
+    }
+    closemessage
+    call(PowerPlant_ElevatorRoom_EventScript_Ride)
+    warp(MAP_POWER_PLANT_ELEVATOR_ROOM, 1)
+    waitstate
     releaseall
     end
 }

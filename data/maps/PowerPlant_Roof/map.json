@@ -45,7 +45,7 @@
       "x": 25,
       "y": 6,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "0",
       "script": "PowerPlant_Roof_EventScript_Thunder1"
     },
@@ -54,7 +54,7 @@
       "x": 25,
       "y": 7,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "0",
       "script": "PowerPlant_Roof_EventScript_Thunder1"
     },
@@ -63,7 +63,7 @@
       "x": 25,
       "y": 8,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "0",
       "script": "PowerPlant_Roof_EventScript_Thunder1"
     },
@@ -72,7 +72,7 @@
       "x": 25,
       "y": 9,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "0",
       "script": "PowerPlant_Roof_EventScript_Thunder1"
     },
@@ -81,7 +81,7 @@
       "x": 25,
       "y": 10,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "0",
       "script": "PowerPlant_Roof_EventScript_Thunder1"
     },
@@ -90,7 +90,7 @@
       "x": 25,
       "y": 11,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "0",
       "script": "PowerPlant_Roof_EventScript_Thunder1"
     },
@@ -99,7 +99,7 @@
       "x": 20,
       "y": 6,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "1",
       "script": "PowerPlant_Roof_EventScript_Thunder2"
     },
@@ -108,7 +108,7 @@
       "x": 20,
       "y": 7,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "1",
       "script": "PowerPlant_Roof_EventScript_Thunder2"
     },
@@ -117,7 +117,7 @@
       "x": 20,
       "y": 8,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "1",
       "script": "PowerPlant_Roof_EventScript_Thunder2"
     },
@@ -126,7 +126,7 @@
       "x": 20,
       "y": 9,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "1",
       "script": "PowerPlant_Roof_EventScript_Thunder2"
     },
@@ -135,7 +135,7 @@
       "x": 20,
       "y": 10,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "1",
       "script": "PowerPlant_Roof_EventScript_Thunder2"
     },
@@ -144,7 +144,7 @@
       "x": 20,
       "y": 11,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "1",
       "script": "PowerPlant_Roof_EventScript_Thunder2"
     },
@@ -153,7 +153,7 @@
       "x": 15,
       "y": 6,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "2",
       "script": "PowerPlant_Roof_EventScript_Thunder3"
     },
@@ -162,7 +162,7 @@
       "x": 15,
       "y": 7,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "2",
       "script": "PowerPlant_Roof_EventScript_Thunder3"
     },
@@ -171,7 +171,7 @@
       "x": 15,
       "y": 8,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "2",
       "script": "PowerPlant_Roof_EventScript_Thunder3"
     },
@@ -180,7 +180,7 @@
       "x": 15,
       "y": 9,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "2",
       "script": "PowerPlant_Roof_EventScript_Thunder3"
     },
@@ -189,7 +189,7 @@
       "x": 15,
       "y": 10,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "2",
       "script": "PowerPlant_Roof_EventScript_Thunder3"
     },
@@ -198,10 +198,19 @@
       "x": 15,
       "y": 11,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
+      "var": "VAR_POWER_PLANT_THUNDER",
       "var_value": "2",
       "script": "PowerPlant_Roof_EventScript_Thunder3"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 29,
+      "y": 5,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "PowerPlant_Roof_EventScript_Elevator"
+    }
+  ]
 }
