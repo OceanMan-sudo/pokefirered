@@ -22,9 +22,9 @@
 
 ## Waiting on the owner
 
-- **Silph Co. product lab (16 December):** Claude's idea of one new item after SABRINA, BLAINE, the last badge and the Champion; the owner didn't answer it ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
-- BLAINE: his best is 46, the same as SABRINA now, so the level cap does not rise after her badge. Raise him?
-- Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner has a special place planned for it.
+- **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
+- BLAINE: ARCANINE raised to 50 for now (owner, 17 December), so the cap after SABRINA is 50; BLAINE is redone at Cinnabar. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
+- Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner will pick its special place soon (17 December).
 
 ## Suggested and not yet answered
 

@@ -44,7 +44,7 @@ A save made before these settings existed starts with the cap on, trainer battle
 ### Level cap
 | Badges | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|
-| Cap | 14 | 23 | 27 | 34 | 43 | 46 | 46 | 50 | 63 |
+| Cap | 14 | 23 | 27 | 34 | 43 | 46 | 50 | 50 | 63 |
 
 - The cap counts badges, whatever order you got them in. The whole League uses 63.
 - It lifts after you first beat the Champion.
@@ -568,7 +568,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Erika | Jumpluff 33, Victreebel 33, Tangela 32 (Regenerator), Vileplume 34, each holding a pinch berry (8 December) | Changed |
 | Koga | Ariados 39 (BrightPowder), Muk 40 (Leftovers), Venomoth 42 (Salac Berry), Weezing 40 (Sitrus Berry), Crobat 43 (Poison Barb) (13 December) | Changed |
 | Sabrina | Mr. Mime 43, Espeon 42, Haunter 43, Girafarig 43, Alakazam 46 (TwistedSpoon) (15 December) | Changed |
-| Blaine | Magcargo 43, Rapidash 44, Magmar 45, Octillery 44, Arcanine 46 | Changed |
+| Blaine | Magcargo 43, Rapidash 44, Magmar 45, Octillery 44, Arcanine 50 (temporary, 17 December; redone at Cinnabar) | Changed |
 | Giovanni | Rhyhorn 45, Dugtrio 42, Nidoqueen 44, Nidoking 45, Rhyhorn 50 | Original |
 | Lorelei | Dewgong 52, Cloyster 51, Slowbro 52, Jynx 54, Lapras 54 | Original |
 | Bruno | Onix 51, Hitmonchan 53, Hitmonlee 53, Onix 54, Machamp 56 | Original |

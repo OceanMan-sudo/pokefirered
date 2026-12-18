@@ -5856,7 +5856,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderBlaine[] = {
     },
     {
         .iv = 0,
-        .lvl = 46,
+        .lvl = 50, // temporary, so the level cap rises after SABRINA (owner, 17 December); BLAINE is redone at Cinnabar
         .species = SPECIES_ARCANINE,
         .moves = {MOVE_MORNING_SUN, MOVE_EXTREME_SPEED, MOVE_OUTRAGE, MOVE_FIRE_BLAST},
     },
