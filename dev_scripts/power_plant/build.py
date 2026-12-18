@@ -1,13 +1,12 @@
 # Build the Power Plant's way up to ZAPDOS (plan: docs/owner_notes/2026-12-17_power_plant_zapdos.md).
-#  1. Stairs up in the Power Plant, in the west wall of ZAPDOS's old corner (1-3, 8-10). They are the Rocket Hideout /
+#  1. Stairs up in the Power Plant, in the top-left corner of the room north of ZAPDOS's old corner (1-3, 2-4). They are the Rocket Hideout /
 #     Silph Co. stairs (primary metatiles 0x252-0x264, which draw tiles of the Condominiums tileset), copied into the end of
 #     the power_plant tileset with their own palette (12, unused there) recoloured from lavender to steel blue, and drawn
 #     over the Power Plant's own wall and floor. The first 80 tiles and 153 metatiles stay as they are.
 #     tileset_rules.mk holds the tile count.
 #  2. The elevator room upstairs (LAYOUT_POWER_PLANT_ELEVATOR_ROOM, Rocket Hideout look: Building + SilphCo tilesets).
-#  3. The roof (LAYOUT_POWER_PLANT_ROOF, Trainer Tower roof pieces: elevator hut at the top, ZAPDOS in front of the middle
-#     block between the lightning rods, a rack of blue electrical cabinets at x 11-12 so the way from the elevator runs down the right side, along the
-#     bottom and back up the middle).
+#  3. The roof (LAYOUT_POWER_PLANT_ROOF, Trainer Tower roof pieces, widened: elevator door at the top right, ZAPDOS at the
+#     far left in front of the middle block, between the lightning rods).
 # Usage, from the project folder: python3 dev_scripts/power_plant/build.py
 # Warning: rewrites the elevator room's and roof's map.bin and the stairs' squares of the Power Plant's map.bin,
 # so Porymap edits to those are lost.
@@ -45,20 +44,18 @@ def copy_tile(e):
     return (e & 0xC00) | (12 << 12) | (640 + tilemap[n])
 L = layout("LAYOUT_POWER_PLANT")
 grid = read(L["blockdata_filepath"], "H")
-if any((grid[y * L["width"] + x] & 0x3FF) >= 640 + OLD_METAS for y in range(8, 11) for x in range(1, 4)):
-    raise SystemExit("The stairs are already in; restore data/layouts/PowerPlant/map.bin from git first.")
-# the warp square and the one below it stand on the grating floor (0x2c4), not on the wall
-BASE = {(3, 9): 0x2c4}
+SX, SY = 1, 2        # top-left square of the stairs
+# the Power Plant's own squares there (wall, wall, floor), so the script can be run again
+ORIGINAL = [[0x294, 0x2de, 0x295], [0x29c, 0x29d, 0x29d], [0x29b, 0x29f, 0x29f]]
 for r, row in enumerate(STAIRS):
     for c, s in enumerate(row):
-        x, y = 1 + c, 8 + r
-        cell = grid[y * L["width"] + x]
-        base = BASE.get((x, y), cell & 0x3FF) - 640
+        x, y = SX + c, SY + r
+        base = ORIGINAL[r][c] - 640
         under = metas[base * 8:base * 8 + 8]
         top = [copy_tile(prim[s * 8 + 4 + q]) if prim[s * 8 + 4 + q] & 0x3FF else under[4 + q] for q in range(4)]
         metas += under[:4] + top
         attrs.append(prim_attr[s] & 0xE00001FF)      # the stairs' behaviour (0x25c: up-left stair warp) and layer type
-        walk = (x == 3 and y >= 9)
+        walk = (c == 2 and r >= 1)
         grid[y * L["width"] + x] = block(640 + OLD_METAS + r * 3 + c, 0 if walk else 1, 3 if walk else 0)
 write(L["blockdata_filepath"], "H", grid)
 write(PP + "/metatiles.bin", "H", metas)
@@ -83,7 +80,7 @@ print("power_plant tiles:", count, "(the count in tileset_rules.mk)")
 # Each square: metatile, then W (walkable, elevation 3) or B (blocked).
 ROOM = """
 288B 289B 2a2B 2a3B 2a4B 289B 28aB 289B 289B 289B 28cB
-290B 291B 2aaB 2abW 2acB 292B 291B 255B 256B 257B 294B
+290B 291B 2aaB 2abB 2acB 292B 291B 255B 256B 257B 294B
 290B 282W 282W 282W 282W 282W 282W 25dW 25eB 25fB 294B
 290B 281W 281W 281W 281W 281W 281W 265W 266B 267B 294B
 290B 281W 281W 281W 281W 281W 281W 281W 287W 285W 294B
@@ -99,24 +96,46 @@ def build(text, lid):
     write(L["blockdata_filepath"], "H", out)
 build(ROOM, "LAYOUT_POWER_PLANT_ELEVATOR_ROOM")
 
-# ---------- 3. Roof (18 x 23), from the Trainer Tower roof ----------
+# ---------- 3. Roof (34 x 18), from the Trainer Tower roof, widened ----------
+# Columns: the Trainer Tower roof's left rim, left hut wall and middle block (with the two lightning rods; ZAPDOS stands
+# in front of it at the far left), then WIDEN plain columns of hut wall and floor, then its elevator door, right end
+# and right rim. Rows: the hut (0-7), three more floor rows, the bottom rim and the front of the building.
 T = layout("LAYOUT_TRAINER_TOWER_ROOF")
 tt = read(T["blockdata_filepath"], "H")
-W = T["width"]
-def ttrow(y):
-    return tt[y * W:(y + 1) * W]
-rows = [ttrow(y) for y in range(8)]
+TW = T["width"]
+WIDEN, EXTRA_FLOOR = 16, 2
+def tt_at(x, y):
+    return tt[y * TW + x]
+src_rows = list(range(8)) + [8] * (1 + EXTRA_FLOOR) + list(range(9, 16))
+rows = []
+for y in src_rows:
+    # the hut rows are widened between the middle block (x 11) and the door (x 12); the rim and the front of the
+    # building one column later, so the window at 11-12 stays whole, with more windows every six columns
+    split = 12 if y <= 8 else 13
+    row = [tt_at(x, y) for x in range(split)]
+    for k in range(WIDEN):
+        x = split + k
+        if y <= 3:   m = tt_at(13, 0)                # hut roof
+        elif y == 4: m = block(0x349, 1, 0)          # top of the hut wall
+        elif y == 5: m = block(0x351, 1, 0)          # hut wall
+        elif y == 6: m = block(0x315 if k == 0 else 0x319, 0, 3)   # floor in the wall's shadow
+        elif y == 7: m = block(0x318 if k == 0 else 0x313, 0, 3)
+        elif y == 8: m = block(0x313, 0, 3)
+        elif y >= 11 and (x - 5) % 6 < 2: m = tt_at(5 + (x - 5) % 6, y)   # window
+        else:        m = tt_at(13 + k % 2, y)        # floor by the rim, rim, front of the building
+        row.append(m)
+    row += [tt_at(x, y) for x in range(split, TW)]
+    rows.append(row)
 # left part of the hut: plain wall like the right part instead of the stairs down to 8F
 rows[5][2:6] = [block(m, 1, 0) for m in (0x352, 0x351, 0x351, 0x351)]
 rows[6][2:5] = [block(0x319, 0, 3)] * 3
 rows[7][2:5] = [block(0x313, 0, 3)] * 3
-floor = ttrow(8)
-floor[2:5] = [block(0x313, 0, 3)] * 3
-rows += [list(floor) for _ in range(8)]                       # rows 8-15
-rows += [ttrow(9), ttrow(10)] + [ttrow(y) for y in range(11, 16)]  # rim (16-17), front of the building (18-22)
-for y in range(6, 14):
-    rows[y][11:13] = [block(0x36b, 1, 0), block(0x36c, 1, 0)]
+for r in range(8, 9 + EXTRA_FLOOR):
+    rows[r][2:5] = [block(0x313, 0, 3)] * 3
+# the door's own column used to sit in the middle block's shadow
+rows[6][12 + WIDEN] = block(0x319, 0, 3)
+rows[7][12 + WIDEN] = block(0x313, 0, 3)
 out = [v for r in rows for v in r]
 L = layout("LAYOUT_POWER_PLANT_ROOF")
-assert (L["width"], L["height"]) == (W, len(rows))
+assert (L["width"], L["height"]) == (len(rows[0]), len(rows)), (len(rows[0]), len(rows))
 write(L["blockdata_filepath"], "H", out)

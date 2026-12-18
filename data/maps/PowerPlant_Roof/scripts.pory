@@ -1,7 +1,7 @@
 # The Power Plant roof, reached by the elevator room (plan: docs/owner_notes/2026-12-17_power_plant_zapdos.md).
 # Its tiles are made by dev_scripts/power_plant/build.py. Thunderstorm weather, so battles here are in rain.
-# The way from the elevator runs down the right side, along the bottom and up the middle to ZAPDOS.
-# Three lines of step triggers on the way each stop the player with a thunderclap (VAR_TEMP_1 counts them: 0 -> 3).
+# The elevator door is at the top right and ZAPDOS at the far left, in front of the middle block.
+# Three columns of step triggers (x 25, 20, 15) on the way each stop the player with a thunderclap (VAR_TEMP_1 counts them: 0 -> 3).
 # The ZAPDOS battle is still the original one for now; the boss battle comes next.
 mapscripts PowerPlant_Roof_MapScripts {
     MAP_SCRIPT_ON_RESUME {

@@ -1,14 +1,27 @@
-# The room up the new stairs in ZAPDOS's old corner of the Power Plant (plan: docs/owner_notes/2026-12-17_power_plant_zapdos.md).
-# Its tiles are made by dev_scripts/power_plant/build.py. Stepping into the elevator door (3, 1) asks about the roof.
+# The room up the new stairs in the Power Plant's north-west room (plan: docs/owner_notes/2026-12-17_power_plant_zapdos.md).
+# Its tiles are made by dev_scripts/power_plant/build.py. Walking into the elevator door (3, 1) asks about the roof.
 mapscripts PowerPlant_ElevatorRoom_MapScripts {}
 
+# Walking into the door (or pressing A at it) runs this instead of a warp (TryWalkIntoScriptedDoor in
+# src/field_control_avatar.c): the player steps in, then chooses. The door's warp (event 1) is only where the player
+# comes back out from the roof.
 script PowerPlant_ElevatorRoom_EventScript_Elevator {
     lockall
-    msgbox(format("It's an elevator. It looks like it only goes one way...\pGo up to the ROOF?"), MSGBOX_YESNO)
+    opendoor(3, 1)
+    waitdooranim
+    applymovement(OBJ_EVENT_ID_PLAYER, PowerPlant_ElevatorRoom_Movement_StepIn)
+    waitmovement(0)
+    closedoor(3, 1)
+    waitdooranim
+    msgbox(format("It's an elevator.\pGo up to the ROOF?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         closemessage
+        opendoor(3, 1)
+        waitdooranim
         applymovement(OBJ_EVENT_ID_PLAYER, PowerPlant_ElevatorRoom_Movement_StepOut)
         waitmovement(0)
+        closedoor(3, 1)
+        waitdooranim
         releaseall
         end
     }
@@ -30,6 +43,12 @@ script PowerPlant_ElevatorRoom_EventScript_Elevator {
     end
 }
 
+movement PowerPlant_ElevatorRoom_Movement_StepIn {
+    walk_up
+    set_invisible
+}
+
 movement PowerPlant_ElevatorRoom_Movement_StepOut {
+    set_visible
     walk_down
 }

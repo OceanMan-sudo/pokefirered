@@ -32,7 +32,7 @@
   ],
   "warp_events": [
     {
-      "x": 13,
+      "x": 29,
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_POWER_PLANT_ELEVATOR_ROOM",
@@ -42,7 +42,34 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 13,
+      "x": 25,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "PowerPlant_Roof_EventScript_Thunder1"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 7,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "PowerPlant_Roof_EventScript_Thunder1"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "PowerPlant_Roof_EventScript_Thunder1"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
       "y": 9,
       "elevation": 3,
       "var": "VAR_TEMP_1",
@@ -51,12 +78,102 @@
     },
     {
       "type": "trigger",
-      "x": 14,
-      "y": 9,
+      "x": 25,
+      "y": 10,
       "elevation": 3,
       "var": "VAR_TEMP_1",
       "var_value": "0",
       "script": "PowerPlant_Roof_EventScript_Thunder1"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 11,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "PowerPlant_Roof_EventScript_Thunder1"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "PowerPlant_Roof_EventScript_Thunder2"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 7,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "PowerPlant_Roof_EventScript_Thunder2"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "PowerPlant_Roof_EventScript_Thunder2"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "PowerPlant_Roof_EventScript_Thunder2"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 10,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "PowerPlant_Roof_EventScript_Thunder2"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 11,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "PowerPlant_Roof_EventScript_Thunder2"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "PowerPlant_Roof_EventScript_Thunder3"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 7,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "PowerPlant_Roof_EventScript_Thunder3"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "2",
+      "script": "PowerPlant_Roof_EventScript_Thunder3"
     },
     {
       "type": "trigger",
@@ -64,40 +181,13 @@
       "y": 9,
       "elevation": 3,
       "var": "VAR_TEMP_1",
-      "var_value": "0",
-      "script": "PowerPlant_Roof_EventScript_Thunder1"
+      "var_value": "2",
+      "script": "PowerPlant_Roof_EventScript_Thunder3"
     },
     {
       "type": "trigger",
-      "x": 12,
-      "y": 14,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "1",
-      "script": "PowerPlant_Roof_EventScript_Thunder2"
-    },
-    {
-      "type": "trigger",
-      "x": 12,
-      "y": 15,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "1",
-      "script": "PowerPlant_Roof_EventScript_Thunder2"
-    },
-    {
-      "type": "trigger",
-      "x": 12,
-      "y": 16,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "1",
-      "script": "PowerPlant_Roof_EventScript_Thunder2"
-    },
-    {
-      "type": "trigger",
-      "x": 2,
-      "y": 11,
+      "x": 15,
+      "y": 10,
       "elevation": 3,
       "var": "VAR_TEMP_1",
       "var_value": "2",
@@ -105,70 +195,7 @@
     },
     {
       "type": "trigger",
-      "x": 3,
-      "y": 11,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "2",
-      "script": "PowerPlant_Roof_EventScript_Thunder3"
-    },
-    {
-      "type": "trigger",
-      "x": 4,
-      "y": 11,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "2",
-      "script": "PowerPlant_Roof_EventScript_Thunder3"
-    },
-    {
-      "type": "trigger",
-      "x": 5,
-      "y": 11,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "2",
-      "script": "PowerPlant_Roof_EventScript_Thunder3"
-    },
-    {
-      "type": "trigger",
-      "x": 6,
-      "y": 11,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "2",
-      "script": "PowerPlant_Roof_EventScript_Thunder3"
-    },
-    {
-      "type": "trigger",
-      "x": 7,
-      "y": 11,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "2",
-      "script": "PowerPlant_Roof_EventScript_Thunder3"
-    },
-    {
-      "type": "trigger",
-      "x": 8,
-      "y": 11,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "2",
-      "script": "PowerPlant_Roof_EventScript_Thunder3"
-    },
-    {
-      "type": "trigger",
-      "x": 9,
-      "y": 11,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "2",
-      "script": "PowerPlant_Roof_EventScript_Thunder3"
-    },
-    {
-      "type": "trigger",
-      "x": 10,
+      "x": 15,
       "y": 11,
       "elevation": 3,
       "var": "VAR_TEMP_1",

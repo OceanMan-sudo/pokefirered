@@ -62,6 +62,7 @@ static void UpdateHappinessStepCounter(void);
 static bool8 UpdatePoisonStepCounter(void);
 static bool8 CheckStandardWildEncounter(u32 metatileAttributes);
 static bool8 TrySetUpWalkIntoSignpostScript(struct MapPosition * position, u16 metatileBehavior, u8 playerDirection);
+static bool8 TryWalkIntoScriptedDoor(struct MapPosition * position, u16 metatileBehavior, u8 playerDirection);
 static void SetUpWalkIntoSignScript(const u8 *script, u8 playerDirection);
 static u8 GetFacingSignpostType(u16 metatileBehvaior, u8 direction);
 static const u8 *GetSignpostScriptAtMapPosition(struct MapPosition * position);
@@ -267,6 +268,11 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     metatileBehavior = MapGridGetMetatileBehaviorAt(position.x, position.y);
     if (input->heldDirection && input->dpadDirection == playerDirection)
     {
+        if (TryWalkIntoScriptedDoor(&position, metatileBehavior, playerDirection) == TRUE)
+        {
+            gFieldInputRecord.heldDirection = TRUE;
+            return TRUE;
+        }
         if (TrySetUpWalkIntoSignpostScript(&position, metatileBehavior, playerDirection) == TRUE)
         {
             gFieldInputRecord.heldDirection = TRUE;
@@ -853,6 +859,22 @@ void RestartWildEncounterImmunitySteps(void)
 static bool8 CheckStandardWildEncounter(u32 metatileAttributes)
 {
     return TryStandardWildEncounter(metatileAttributes);
+}
+
+// A door with a sign event on it runs that script when walked into, instead of its warp (Power Plant elevator room).
+// The script plays the door animation itself. Ordinary doors have no sign event on them, so they are unaffected.
+static bool8 TryWalkIntoScriptedDoor(struct MapPosition * position, u16 metatileBehavior, u8 playerDirection)
+{
+    const struct BgEvent *bgEvent;
+
+    if (playerDirection != DIR_NORTH || MetatileBehavior_IsWarpDoor(metatileBehavior) != TRUE)
+        return FALSE;
+    bgEvent = GetBackgroundEventAtPosition(&gMapHeader, position->x - MAP_OFFSET, position->y - MAP_OFFSET, position->elevation);
+    if (bgEvent == NULL || bgEvent->kind > BG_EVENT_PLAYER_FACING_WEST || bgEvent->bgUnion.script == NULL)
+        return FALSE;
+    gSpecialVar_Facing = playerDirection;
+    ScriptContext_SetupScript(bgEvent->bgUnion.script);
+    return TRUE;
 }
 
 static bool8 TrySetUpWalkIntoSignpostScript(struct MapPosition * position, u16 metatileBehavior, u8 playerDirection)

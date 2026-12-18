@@ -4672,8 +4672,8 @@
     {
       "id": "LAYOUT_POWER_PLANT_ROOF",
       "name": "PowerPlant_Roof_Layout",
-      "width": 18,
-      "height": 23,
+      "width": 34,
+      "height": 18,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Building",

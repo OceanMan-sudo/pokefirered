@@ -25,22 +25,21 @@
     },
     {
       "x": 3,
-      "y": 2,
-      "elevation": 3,
+      "y": 1,
+      "elevation": 0,
       "dest_map": "MAP_POWER_PLANT_ROOF",
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [
+  "coord_events": [],
+  "bg_events": [
     {
-      "type": "trigger",
+      "type": "sign",
       "x": 3,
       "y": 1,
-      "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "0",
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "PowerPlant_ElevatorRoom_EventScript_Elevator"
     }
-  ],
-  "bg_events": []
+  ]
 }

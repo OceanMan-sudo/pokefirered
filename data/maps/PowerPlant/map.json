@@ -152,7 +152,7 @@
     },
     {
       "x": 3,
-      "y": 9,
+      "y": 3,
       "elevation": 3,
       "dest_map": "MAP_POWER_PLANT_ELEVATOR_ROOM",
       "dest_warp_id": "0"
