@@ -1,6 +1,6 @@
 # Silph Co. 7F wonder trade (17 December 2026)
 
-**State: rules decided by the owner; pool and lines are Claude's draft, waiting for his edits. Nothing built.** Earlier assessment and code findings: [Silph Co. after the Rockets](2026-12-16_silph_co_after_rockets.md#wonder-trade-7f-to-discuss-in-the-next-chat-owner-17-december-nothing-built).
+**State: rules, pool and lines approved by the owner 17 December (the evolution-stage rule is still Claude's proposal). Nothing built.** Earlier assessment and code findings: [Silph Co. after the Rockets](2026-12-16_silph_co_after_rockets.md#wonder-trade-7f-to-discuss-in-the-next-chat-owner-17-december-nothing-built).
 
 ## Owner's rules
 
@@ -36,15 +36,17 @@ The owner asked whether results must be first stages. Proposal: draw the family 
 
 Baby families give the middle stage (PIKACHU, not PICHU), except TYROGUE, which stands in for the three HITMON. Generation 3 entries (marked †) only from tier 2.
 
-**Common:** CATERPIE, WEEDLE, PIDGEY, RATTATA, SPEAROW, EKANS, SANDSHREW, NIDORAN♀, NIDORAN♂, ZUBAT, ODDISH, PARAS, VENONAT, DIGLETT, MEOWTH, PSYDUCK, MANKEY, POLIWAG, BELLSPROUT, TENTACOOL, GEODUDE, FARFETCH'D, DODUO, KRABBY, VOLTORB, DROWZEE, HORSEA, GOLDEEN, MAGIKARP, SENTRET, HOOTHOOT, LEDYBA, SPINARAK, NATU, MARILL, HOPPIP, SUNKERN, WOOPER, PINECO, DUNSPARCE, SLUGMA, SWINUB, REMORAID, DELIBIRD; † POOCHYENA, ZIGZAGOON, WURMPLE, LOTAD, SEEDOT, TAILLOW, WINGULL, SURSKIT, NINCADA, WHISMUR, SKITTY, ELECTRIKE, PLUSLE, MINUN, VOLBEAT, ILLUMISE, GULPIN, NUMEL, SPOINK, SPINDA, CACNEA, BARBOACH, CORPHISH, LUVDISC
+**Common:** CATERPIE, WEEDLE, PIDGEY, RATTATA, SPEAROW, EKANS, SANDSHREW, NIDORAN♀, NIDORAN♂, ZUBAT, ODDISH, PARAS, VENONAT, DIGLETT, MEOWTH, PSYDUCK, MANKEY, POLIWAG, BELLSPROUT, TENTACOOL, GEODUDE, FARFETCH'D, DODUO, KRABBY, VOLTORB, DROWZEE, HORSEA, GOLDEEN, MAGIKARP, SENTRET, HOOTHOOT, LEDYBA, SPINARAK, NATU, MARILL, HOPPIP, SUNKERN, WOOPER, PINECO, DUNSPARCE, SLUGMA, REMORAID, DELIBIRD; † POOCHYENA, ZIGZAGOON, WURMPLE, LOTAD, SEEDOT, TAILLOW, WINGULL, SURSKIT, NINCADA, WHISMUR, SKITTY, ELECTRIKE, PLUSLE, MINUN, VOLBEAT, ILLUMISE, GULPIN, NUMEL, SPOINK, SPINDA, CACNEA, BARBOACH, CORPHISH, LUVDISC
 
-**Uncommon:** PIKACHU, CLEFAIRY, VULPIX, JIGGLYPUFF, GROWLITHE, ABRA, MACHOP, PONYTA, SLOWPOKE, MAGNEMITE, SEEL, GRIMER, SHELLDER, GASTLY, ONIX, EXEGGCUTE, CUBONE, LICKITUNG, KOFFING, RHYHORN, TANGELA, KANGASKHAN, STARYU, JYNX, ELECTABUZZ, MAGMAR, PINSIR, TAUROS, DITTO, CHINCHOU, MAREEP, SUDOWOODO, AIPOM, YANMA, MURKROW, MISDREAVUS, WOBBUFFET, GIRAFARIG, GLIGAR, SNUBBULL, QWILFISH, SHUCKLE, SNEASEL, TEDDIURSA, CORSOLA, MANTINE, HOUNDOUR, PHANPY, STANTLER, SMEARGLE, TYROGUE, MILTANK, MR. MIME; † SHROOMISH, MAKUHITA, NOSEPASS, SABLEYE, MAWILE, ARON, MEDITITE, ROSELIA, CARVANHA, WAILMER, TORKOAL, SWABLU, ZANGOOSE, SEVIPER, LUNATONE, SOLROCK, BALTOY, CASTFORM, KECLEON, SHUPPET, DUSKULL, TROPIUS, CHIMECHO, SNORUNT, SPHEAL, CLAMPERL, RELICANTH
+**Uncommon:** PIKACHU, CLEFAIRY, VULPIX, JIGGLYPUFF, GROWLITHE, ABRA, MACHOP, PONYTA, SLOWPOKE, MAGNEMITE, SEEL, GRIMER, SHELLDER, GASTLY, ONIX, EXEGGCUTE, CUBONE, LICKITUNG, KOFFING, RHYHORN, TANGELA, KANGASKHAN, STARYU, JYNX, ELECTABUZZ, MAGMAR, PINSIR, TAUROS, DITTO, CHINCHOU, MAREEP, SUDOWOODO, AIPOM, YANMA, MURKROW, MISDREAVUS, WOBBUFFET, GIRAFARIG, GLIGAR, SNUBBULL, QWILFISH, SHUCKLE, SNEASEL, TEDDIURSA, SWINUB, CORSOLA, MANTINE, HOUNDOUR, PHANPY, STANTLER, SMEARGLE, TYROGUE, MILTANK, MR. MIME; † SHROOMISH, MAKUHITA, NOSEPASS, SABLEYE, MAWILE, ARON, MEDITITE, ROSELIA, CARVANHA, WAILMER, TORKOAL, SWABLU, ZANGOOSE, SEVIPER, LUNATONE, SOLROCK, BALTOY, CASTFORM, KECLEON, SHUPPET, DUSKULL, TROPIUS, CHIMECHO, SNORUNT, SPHEAL, CLAMPERL, RELICANTH
 
-**Rare:** SCYTHER, CHANSEY, LAPRAS, EEVEE, PORYGON, OMANYTE, KABUTO, AERODACTYL, SNORLAX, TOGEPI, HERACROSS, SKARMORY; † RALTS, SLAKOTH, TRAPINCH, FEEBAS, ABSOL, LILEEP, ANORITH
+**Rare:** SCYTHER, CHANSEY, LAPRAS, EEVEE, PORYGON, OMANYTE, KABUTO, AERODACTYL, SNORLAX, HERACROSS, SKARMORY; from tier 2: TOGEPI; † RALTS, SLAKOTH, TRAPINCH, ABSOL, LILEEP, ANORITH
 
-**Very rare (tier 3 only):** DRATINI, LARVITAR, BAGON†, BELDUM†
+**Very rare (tier 3 only):** DRATINI, LARVITAR, BAGON†, BELDUM†, FEEBAS†
 
-**Left out:** starters, legendaries and mythicals; UNOWN (letter forms); SHEDINJA (not a first stage). MR. MIME added to Uncommon (owner, 17 December). Questions for the owner: keep FEEBAS (the Fuchsia quest POKéMON) and TOGEPI (the Route 14 egg) in?
+**Left out:** starters, legendaries and mythicals; UNOWN (letter forms); SHEDINJA (not a first stage). MR. MIME added to Uncommon (owner, 17 December).
+
+Owner, 17 December: SWINUB moved to Uncommon; TOGEPI Rare from tier 2 only; FEEBAS only in tier 3, as Very rare. Babies are covered by their middle stage (AZURILL→MARILL, WYNAUT→WOBBUFFET, CLEFFA, IGGLYBUFF, PICHU, SMOOCHUM, ELEKID, MAGBY); a check against every family found nothing else missing.
 
 ## Draft lines
 
@@ -54,9 +56,9 @@ Machine at (2, 11), talked to from (2, 12); SCIENTIST at (3, 12). Sounds already
 
 - Before the rescue: "It's a strange machine covered in warning stickers. It's switched off."
 - Greeting (`SE_PC_ON`): "BEEP-BOOP-BOOP! I AM WONDER TRADE MACHINE. PLEASE INSERT POKé BALL." YES/NO: "INSERT POKéMON? BEEP?"
-- No: "BOOP-BOOP… GOOD-BYE, TRAINER. COME BACK SOON. BOOP."
+- No: "BOOP-BOOP… GOOD-BYE, HUMAN. COME BACK SOON. BOOP."
 - EGG chosen (`SE_FAILURE`): "BZZT! ERROR! EGG DETECTED. EGGS ARE NOT POKéMON. YET. BEEP."
-- Last POKéMON: "BZZT! ERROR! TRAINER WOULD HAVE ZERO POKéMON. THAT IS SAD. BOOP."
+- Last POKéMON: "BZZT! ERROR! HUMAN WOULD HAVE ZERO POKéMON. THAT IS SAD. BOOP."
 - Confirm: "BOOP. {POKéMON} SELECTED. TRADE IS FINAL. NO REFUNDS. CONFIRM?"
 - Trade: "{PLAYER} put the POKé BALL in the slot." (`SE_VEND`) "KA-CHUNK!" → "WHIRRR… CLUNK… BEEP-BOOP-BEEP-BOOP-BEEP…" (`SE_M_THUNDER_WAVE`) "Sparks fly out of the machine!" → "BEEP! TRADE PARTNER FOUND. INITIATING WONDER." → trade animation.
 - Held item: "BEEP. HELD ITEM DETECTED. RETURNING {ITEM} TO TRAINER." (clunk) "{PLAYER} put the {ITEM} in the BAG."
@@ -69,10 +71,13 @@ Machine at (2, 11), talked to from (2, 12); SCIENTIST at (3, 12). Sounds already
 
 - Tier 1: "Ah, a TRAINER! Behold SILPH's newest invention: the WONDER TRADE MACHINE! Put in any POKéMON, and it trades it with someone, somewhere, for something… wonderful. Usually." / "It's still in testing, so it only reaches trainers in KANTO and JOHTO. And they mostly send… well, CATERPIE." / "But it learns! Give it time and the trades get better. It needs about 1,000 steps to recharge between trades. The battery is a work in progress. So are the sparks. Don't touch the sparks."
 - Tier 2: "You're the CHAMPION now? Then you'll love this: I boosted the antenna! It's picking up trainers all the way from HOENN!"
-- Tier 3: "That network machine on ONE ISLAND linked us to HOENN properly! The signal's so strong now that rare POKéMON turn up far more often. I've never been prouder. Of a machine."
+- Tier 3: "That network machine on ONE ISLAND linked us to HOENN properly! The signal's so strong now that rare POKéMON turn up far more often. I've never been prouder. Of a machine. Isn't it wonderful?"
 
-## Open questions
+## Decided 17 December
 
-1. Who the new POKéMON comes from: one OT name (e.g. "WONDER"), or a random name from a short list.
-2. Keep FEEBAS and TOGEPI in the pool?
-3. The odds and pool above.
+- OT name of every result: WONDER (one fixed name).
+- Lines above are the owner's final version (he changed TRAINER to HUMAN in two machine lines and added "Isn't it wonderful?").
+
+## Open
+
+- Evolution-stage rule (above): waiting for the owner's yes.
