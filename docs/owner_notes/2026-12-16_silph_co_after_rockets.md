@@ -59,6 +59,8 @@ What Claude found:
 
 #### Discussed 17 December (second chat): still nothing built
 
+**Superseded by [the wonder trade notes](2026-12-17_wonder_trade.md)** (tier 3 now opens with the Sevii Ruby/Sapphire mission, so no new flag).
+
 Owner's tiers (replace the "Pool steps" above; MEWTWO is no longer one):
 
 | Tier | Opens | Pool |
