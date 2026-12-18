@@ -28,6 +28,7 @@
 #include "vs_seeker.h"
 #include "wild_encounter.h"
 #include "constants/songs.h"
+#include "trade_scene.h"
 #include "constants/event_bg.h"
 #include "constants/event_objects.h"
 #include "constants/maps.h"
@@ -226,6 +227,7 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
         RunMassageCooldownStepCounter();
         IncrementResortGorgeousStepCounter();
         IncrementBirthIslandRockStepCount();
+        WonderTrade_StepCounter();
         if (TryStartStepBasedScript(&position, metatileBehavior, playerDirection) == TRUE)
         {
             gFieldInputRecord.tookStep = TRUE;

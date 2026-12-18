@@ -531,7 +531,7 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_WonderTradeReady, DebugMenu_Text_HoennLink, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
@@ -545,6 +545,8 @@ EventScript_DebugProgress::
 	goto_if_eq VAR_RESULT, 10, EventScript_DebugTrialBest
 	goto_if_eq VAR_RESULT, 11, EventScript_DebugSafariDexDone
 	goto_if_eq VAR_RESULT, 12, EventScript_DebugSwapFossil
+	goto_if_eq VAR_RESULT, 13, EventScript_DebugWonderTradeReady
+	goto_if_eq VAR_RESULT, 14, EventScript_DebugHoennLink
 	goto EventScript_DebugMain
 
 EventScript_DebugBadges::
@@ -676,6 +678,18 @@ EventScript_DebugSwapToHelix::
 	setflag FLAG_GOT_HELIX_FOSSIL
 	msgbox DebugMenu_Text_NowHelixFossil
 	goto EventScript_DebugProgress
+
+@ Silph Co. 7F wonder trade: no recharge wait (the next trade can happen now)
+EventScript_DebugWonderTradeReady::
+	setvar VAR_WONDER_TRADE_STEPS, 0
+	goto EventScript_DebugProgressDone
+
+@ Champion beaten and the Sevii Islands Ruby/Sapphire mission done (opens wonder trade tier 3,
+@ and also the League rematch teams and everything else that follows that mission)
+EventScript_DebugHoennLink::
+	setflag FLAG_SYS_GAME_CLEAR
+	setflag FLAG_SYS_CAN_LINK_WITH_RS
+	goto EventScript_DebugProgressDone
 
 EventScript_DebugProgressDone::
 	msgbox DebugMenu_Text_ProgressDone
@@ -1216,6 +1230,12 @@ DebugMenu_Text_SafariDexDone::
 
 DebugMenu_Text_SwapFossil::
     .string "SWAP MT. MOON FOSSIL$"
+
+DebugMenu_Text_WonderTradeReady::
+    .string "WONDER TRADE READY$"
+
+DebugMenu_Text_HoennLink::
+    .string "SEVII HOENN LINK DONE$"
 
 DebugMenu_Text_NowDomeFossil::
     .string "You took the DOME FOSSIL.\n"

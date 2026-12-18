@@ -19,6 +19,7 @@
 #define INGAME_TRADE_ELECTRODE 6
 #define INGAME_TRADE_TANGELA   7
 #define INGAME_TRADE_SEEL      8
+#define INGAME_TRADE_WONDER    0xFF // Silph Co. 7F wonder trade: the POKeMON is made in gEnemyParty[0], not taken from sInGameTrades
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
 #define CAN_TRADE_MON              0

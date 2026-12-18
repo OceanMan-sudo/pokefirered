@@ -1,6 +1,6 @@
 # Silph Co. 7F wonder trade (17 December 2026)
 
-**State: rules, pool and lines approved by the owner 17 December (the evolution-stage rule is still Claude's proposal). Nothing built.** Earlier assessment and code findings: [Silph Co. after the Rockets](2026-12-16_silph_co_after_rockets.md#wonder-trade-7f-to-discuss-in-the-next-chat-owner-17-december-nothing-built).
+**State: built 17 December, not yet tested** (no GBA compiler in Claude's workspace, so the owner's `make` is the first real build). Where the code lives: the wonder trade row in [SYSTEMS.md](../../SYSTEMS.md). Earlier assessment and code findings: [Silph Co. after the Rockets](2026-12-16_silph_co_after_rockets.md#wonder-trade-7f-to-discuss-in-the-next-chat-owner-17-december-nothing-built).
 
 ## Owner's rules
 
@@ -20,7 +20,7 @@
 
 Result at the deposited POKéMON's level, EGGS refused, the player's last POKéMON refused, held item back to the BAG, next result fixed in advance so reloading doesn't reroll it.
 
-## Evolution stage (owner asked 17 December; Claude's proposal, waiting for his answer)
+## Evolution stage (approved by the owner 17 December)
 
 The owner asked whether results must be first stages. Proposal: draw the family first, then give the stage that fits the level, using the family's own level evolutions (DRATINI below 30, DRAGONAIR 30–54, DRAGONITE 55+). Families that evolve by stone, friendship or trade stay in their first stage, since the player can evolve those. TYROGUE at 20+ becomes one of the three HITMON at random.
 
@@ -36,11 +36,11 @@ The owner asked whether results must be first stages. Proposal: draw the family 
 
 Baby families give the middle stage (PIKACHU, not PICHU), except TYROGUE, which stands in for the three HITMON. Generation 3 entries (marked †) only from tier 2.
 
-**Common:** CATERPIE, WEEDLE, PIDGEY, RATTATA, SPEAROW, EKANS, SANDSHREW, NIDORAN♀, NIDORAN♂, ZUBAT, ODDISH, PARAS, VENONAT, DIGLETT, MEOWTH, PSYDUCK, MANKEY, POLIWAG, BELLSPROUT, TENTACOOL, GEODUDE, FARFETCH'D, DODUO, KRABBY, VOLTORB, DROWZEE, HORSEA, GOLDEEN, MAGIKARP, SENTRET, HOOTHOOT, LEDYBA, SPINARAK, NATU, MARILL, HOPPIP, SUNKERN, WOOPER, PINECO, DUNSPARCE, SLUGMA, REMORAID, DELIBIRD; † POOCHYENA, ZIGZAGOON, WURMPLE, LOTAD, SEEDOT, TAILLOW, WINGULL, SURSKIT, NINCADA, WHISMUR, SKITTY, ELECTRIKE, PLUSLE, MINUN, VOLBEAT, ILLUMISE, GULPIN, NUMEL, SPOINK, SPINDA, CACNEA, BARBOACH, CORPHISH, LUVDISC
+**Common:** CATERPIE, WEEDLE, PIDGEY, RATTATA, SPEAROW, EKANS, SANDSHREW, NIDORAN♀, NIDORAN♂, ZUBAT, ODDISH, PARAS, VENONAT, DIGLETT, MEOWTH, PSYDUCK, MANKEY, POLIWAG, BELLSPROUT, TENTACOOL, GEODUDE, FARFETCH'D, DODUO, KRABBY, VOLTORB, DROWZEE, HORSEA, GOLDEEN, MAGIKARP, SENTRET, HOOTHOOT, LEDYBA, SPINARAK, NATU, MARILL, HOPPIP, SUNKERN, WOOPER, PINECO, DUNSPARCE, SLUGMA, REMORAID, DELIBIRD, POOCHYENA†, ZIGZAGOON†, WURMPLE†, LOTAD†, SEEDOT†, TAILLOW†, WINGULL†, SURSKIT†, SHROOMISH†, NINCADA†, WHISMUR†, SKITTY†, ELECTRIKE†, PLUSLE†, MINUN†, VOLBEAT†, ILLUMISE†, GULPIN†, NUMEL†, SPOINK†, SPINDA†, CACNEA†, BARBOACH†, CORPHISH†, LUVDISC†
 
-**Uncommon:** PIKACHU, CLEFAIRY, VULPIX, JIGGLYPUFF, GROWLITHE, ABRA, MACHOP, PONYTA, SLOWPOKE, MAGNEMITE, SEEL, GRIMER, SHELLDER, GASTLY, ONIX, EXEGGCUTE, CUBONE, LICKITUNG, KOFFING, RHYHORN, TANGELA, KANGASKHAN, STARYU, JYNX, ELECTABUZZ, MAGMAR, PINSIR, TAUROS, DITTO, CHINCHOU, MAREEP, SUDOWOODO, AIPOM, YANMA, MURKROW, MISDREAVUS, WOBBUFFET, GIRAFARIG, GLIGAR, SNUBBULL, QWILFISH, SHUCKLE, SNEASEL, TEDDIURSA, SWINUB, CORSOLA, MANTINE, HOUNDOUR, PHANPY, STANTLER, SMEARGLE, TYROGUE, MILTANK, MR. MIME; † SHROOMISH, MAKUHITA, NOSEPASS, SABLEYE, MAWILE, ARON, MEDITITE, ROSELIA, CARVANHA, WAILMER, TORKOAL, SWABLU, ZANGOOSE, SEVIPER, LUNATONE, SOLROCK, BALTOY, CASTFORM, KECLEON, SHUPPET, DUSKULL, TROPIUS, CHIMECHO, SNORUNT, SPHEAL, CLAMPERL, RELICANTH
+**Uncommon:** PIKACHU, CLEFAIRY, VULPIX, JIGGLYPUFF, GROWLITHE, ABRA, MACHOP, PONYTA, SLOWPOKE, MAGNEMITE, SEEL, GRIMER, SHELLDER, GASTLY, ONIX, EXEGGCUTE, CUBONE, LICKITUNG, KOFFING, RHYHORN, TANGELA, KANGASKHAN, STARYU, MR. MIME, JYNX, ELECTABUZZ, MAGMAR, PINSIR, TAUROS, DITTO, CHINCHOU, MAREEP, SUDOWOODO, AIPOM, YANMA, MURKROW, MISDREAVUS, WOBBUFFET, GIRAFARIG, GLIGAR, SNUBBULL, QWILFISH, SNEASEL, TEDDIURSA, SWINUB, CORSOLA, MANTINE, HOUNDOUR, PHANPY, STANTLER, SMEARGLE, TYROGUE, MILTANK, RALTS†, SLAKOTH†, TRAPINCH†, MAKUHITA†, NOSEPASS†, SABLEYE†, MAWILE†, ARON†, MEDITITE†, ROSELIA†, CARVANHA†, WAILMER†, TORKOAL†, SWABLU†, ZANGOOSE†, SEVIPER†, LUNATONE†, SOLROCK†, BALTOY†, SHUPPET†, DUSKULL†, TROPIUS†, CHIMECHO†, SNORUNT†, SPHEAL†, CLAMPERL†
 
-**Rare:** SCYTHER, CHANSEY, LAPRAS, EEVEE, PORYGON, OMANYTE, KABUTO, AERODACTYL, SNORLAX, HERACROSS, SKARMORY; from tier 2: TOGEPI; † RALTS, SLAKOTH, TRAPINCH, ABSOL, LILEEP, ANORITH
+**Rare:** SCYTHER, CHANSEY, LAPRAS, EEVEE, PORYGON, OMANYTE, KABUTO, AERODACTYL, SNORLAX, HERACROSS, SKARMORY, SHUCKLE, TOGEPI (tier 2+), ABSOL†, LILEEP†, ANORITH†, CASTFORM†, KECLEON†, RELICANTH†
 
 **Very rare (tier 3 only):** DRATINI, LARVITAR, BAGON†, BELDUM†, FEEBAS†
 
@@ -78,6 +78,12 @@ Machine at (2, 11), talked to from (2, 12); SCIENTIST at (3, 12). Sounds already
 - OT name of every result: WONDER (one fixed name).
 - Lines above are the owner's final version (he changed TRAINER to HUMAN in two machine lines and added "Isn't it wonderful?").
 
-## Open
+## Built 17 December
 
-- Evolution-stage rule (above): waiting for the owner's yes.
+- Last group changes (owner): SHUCKLE, CASTFORM, KECLEON and RELICANTH to Rare; SLAKOTH, RALTS and TRAPINCH to Uncommon; SHROOMISH to Common. The lists above match the code (`src/data/wonder_trade_pool.h`); change both together.
+- Machine sounds: `SE_PC_ON` on waking, `SE_VEND` for the ka-chunk, `SE_M_THUNDER_WAVE` for the sparks, `SE_M_HAZE` for the puff of smoke, `SE_FAILURE` for errors.
+- Claude added one line the owner's list didn't cover: held MAIL, or no room in the BAG ("BZZT! ERROR! HELD ITEM WILL NOT FIT IN BAG. PLEASE REMOVE ITEM, HUMAN. BOOP.").
+- "Last POKéMON" counts non-EGG POKéMON, so a party of one POKéMON and EGGS is refused too.
+- The tier 2 and 3 machine lines play on the first trade at that tier (between the sparks and TRADE PARTNER FOUND). A player who first uses it at tier 3 sees only the tier 3 line.
+- Same seed gives the same family, nature, IVs and gender, whatever POKéMON is put in; only the stage depends on the level.
+- NINJASK can come from NINCADA at level 20+ in tier 2 and up (postgame, so it fits the Generation 3 plan).

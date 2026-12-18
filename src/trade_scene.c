@@ -28,6 +28,7 @@
 #include "load_save.h"
 #include "random.h"
 #include "trade_scene.h"
+#include "item.h"
 #include "constants/items.h"
 #include "constants/easy_chat.h"
 #include "constants/songs.h"
@@ -475,6 +476,7 @@ static const union AffineAnimCmd *const sAffineAnims_CrossingMonPics[] = {
 };
 
 #include "data/ingame_trades.h"
+#include "data/wonder_trade_pool.h"
 
 static const struct WindowTemplate sTradeMessageWindowTemplates[] = {
     {
@@ -1238,6 +1240,16 @@ static void TradeBufferOTnameAndNicknames(void)
         GetMonData(&gEnemyParty[gSelectedTradeMonPositions[TRADE_PARTNER] % PARTY_SIZE], MON_DATA_NICKNAME, nickname);
         StringCopy_Nickname(gStringVar3, nickname);
         GetMonData(&gPlayerParty[gSelectedTradeMonPositions[TRADE_PLAYER]], MON_DATA_NICKNAME, nickname);
+        StringCopy_Nickname(gStringVar2, nickname);
+    }
+    else if (gSpecialVar_0x8004 == INGAME_TRADE_WONDER)
+    {
+        // Silph Co. wonder trade: the new POKeMON is made in gEnemyParty[0], not taken from the table
+        GetMonData(&gEnemyParty[0], MON_DATA_OT_NAME, nickname);
+        StringCopy(gStringVar1, nickname);
+        GetMonData(&gEnemyParty[0], MON_DATA_NICKNAME, nickname);
+        StringCopy_Nickname(gStringVar3, nickname);
+        GetMonData(&gPlayerParty[gSpecialVar_0x8005], MON_DATA_NICKNAME, nickname);
         StringCopy_Nickname(gStringVar2, nickname);
     }
     else
@@ -2449,7 +2461,10 @@ static void BufferInGameTradeMonName(void)
     const struct InGameTrade * inGameTrade = &sInGameTrades[gSpecialVar_0x8004];
     GetMonData(&gPlayerParty[gSpecialVar_0x8005], MON_DATA_NICKNAME, nickname);
     StringCopy_Nickname(gStringVar1, nickname);
-    StringCopy(gStringVar2, gSpeciesNames[inGameTrade->species]);
+    if (gSpecialVar_0x8004 == INGAME_TRADE_WONDER)
+        StringCopy(gStringVar2, gSpeciesNames[GetMonData(&gEnemyParty[0], MON_DATA_SPECIES, NULL)]);
+    else
+        StringCopy(gStringVar2, gSpeciesNames[inGameTrade->species]);
 }
 
 static void CreateInGameTradePokemonInternal(u8 playerSlot, u8 inGameTradeIdx)
@@ -2879,4 +2894,196 @@ static void Task_CloseCenterWhiteColumn(u8 taskId)
         ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON);
         DestroyTask(taskId);
     }
+}
+
+// ---------------------------------------------------------------------------
+// SILPH CO. 7F WONDER TRADE (owner, 17 December 2026)
+// Notes: docs/owner_notes/2026-12-17_wonder_trade.md. Pool and odds: src/data/wonder_trade_pool.h.
+// The next result comes from VAR_WONDER_TRADE_SEED, which only changes after a trade, so
+// reloading a save made before a trade gives the same POKeMON again.
+// ---------------------------------------------------------------------------
+
+#define WONDER_TRADE_RECHARGE_STEPS 1000
+#define WONDER_TRADE_OT_ID          36109
+
+static const u8 sText_WonderTradeOT[] = _("WONDER");
+
+extern const struct Evolution gEvolutionTable[][EVOS_PER_MON];
+
+static u16 WonderTrade_NextRandom(u32 *state)
+{
+    *state = *state * 1103515245 + 24691;
+    return *state >> 16;
+}
+
+// 0 = not open yet, 1 = SILPH CO. saved, 2 = Champion beaten, 3 = Sevii Ruby/Sapphire mission done
+u16 WonderTrade_GetTier(void)
+{
+    if (FlagGet(FLAG_SYS_GAME_CLEAR) && FlagGet(FLAG_SYS_CAN_LINK_WITH_RS))
+        return 3;
+    if (FlagGet(FLAG_SYS_GAME_CLEAR))
+        return 2;
+    if (VarGet(VAR_MAP_SCENE_SILPH_CO_11F) >= 1)
+        return 1;
+    return 0;
+}
+
+// Steps left before the machine can trade again (0 = ready)
+u16 WonderTrade_GetStepsLeft(void)
+{
+    return VarGet(VAR_WONDER_TRADE_STEPS);
+}
+
+// Called on every step (src/field_control_avatar.c)
+void WonderTrade_StepCounter(void)
+{
+    u16 steps = VarGet(VAR_WONDER_TRADE_STEPS);
+
+    if (steps > WONDER_TRADE_RECHARGE_STEPS)
+        VarSet(VAR_WONDER_TRADE_STEPS, WONDER_TRADE_RECHARGE_STEPS);
+    else if (steps != 0)
+        VarSet(VAR_WONDER_TRADE_STEPS, steps - 1);
+}
+
+// Puts the held item of party slot VAR_0x8005 in the Bag; VAR_0x8006 = that item (or ITEM_NONE).
+// FALSE, and nothing happens, if it holds MAIL or the item doesn't fit.
+bool8 WonderTrade_TakeHeldItem(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8005];
+    u16 item = GetMonData(mon, MON_DATA_HELD_ITEM, NULL);
+    u16 none = ITEM_NONE;
+
+    gSpecialVar_0x8006 = item;
+    if (item == ITEM_NONE)
+        return TRUE;
+    if (ItemIsMail(item) || !AddBagItem(item, 1))
+        return FALSE;
+    SetMonData(mon, MON_DATA_HELD_ITEM, &none);
+    return TRUE;
+}
+
+// The tier (2 or 3) the first time the machine is used at it, so it can announce it; otherwise 0
+u16 WonderTrade_NewTier(void)
+{
+    u16 tier = WonderTrade_GetTier();
+
+    if (tier <= VarGet(VAR_WONDER_TRADE_TIER))
+        return 0;
+    VarSet(VAR_WONDER_TRADE_TIER, tier);
+    if (tier < 2)
+        return 0;
+    return tier;
+}
+
+static u16 WonderTrade_PickSpecies(u8 tier, u8 level, u32 *state)
+{
+    u16 candidates[EVOS_PER_MON];
+    u16 i, count, pick, total, species, roll;
+    u8 group;
+
+    // Group, by this tier's odds
+    roll = WonderTrade_NextRandom(state) % 100;
+    total = 0;
+    for (group = 0; group < WT_GROUP_COUNT - 1; group++)
+    {
+        total += sWonderTradeOdds[tier - 1][group];
+        if (roll < total)
+            break;
+    }
+
+    // Family, from that group
+    count = 0;
+    for (i = 0; i < ARRAY_COUNT(sWonderTradePool); i++)
+    {
+        if (sWonderTradePool[i].group == group && sWonderTradePool[i].tier <= tier)
+            count++;
+    }
+    if (count == 0)
+    {
+        group = WT_COMMON;
+        for (i = 0; i < ARRAY_COUNT(sWonderTradePool); i++)
+        {
+            if (sWonderTradePool[i].group == group && sWonderTradePool[i].tier <= tier)
+                count++;
+        }
+    }
+    pick = WonderTrade_NextRandom(state) % count;
+    species = SPECIES_CATERPIE;
+    for (i = 0; i < ARRAY_COUNT(sWonderTradePool); i++)
+    {
+        if (sWonderTradePool[i].group == group && sWonderTradePool[i].tier <= tier)
+        {
+            if (pick == 0)
+            {
+                species = sWonderTradePool[i].species;
+                break;
+            }
+            pick--;
+        }
+    }
+
+    // Stage: follow level evolutions the level has reached (stone, friendship and trade ones are skipped).
+    // Where there is a choice (TYROGUE, WURMPLE), take one at random.
+    do
+    {
+        count = 0;
+        for (i = 0; i < EVOS_PER_MON; i++)
+        {
+            switch (gEvolutionTable[species][i].method)
+            {
+            case EVO_LEVEL:
+            case EVO_LEVEL_ATK_GT_DEF:
+            case EVO_LEVEL_ATK_EQ_DEF:
+            case EVO_LEVEL_ATK_LT_DEF:
+            case EVO_LEVEL_SILCOON:
+            case EVO_LEVEL_CASCOON:
+            case EVO_LEVEL_NINJASK:
+                if (gEvolutionTable[species][i].param != 0 && gEvolutionTable[species][i].param <= level)
+                    candidates[count++] = gEvolutionTable[species][i].targetSpecies;
+                break;
+            }
+        }
+        if (count != 0)
+            species = candidates[WonderTrade_NextRandom(state) % count];
+    } while (count != 0);
+
+    return species;
+}
+
+// Makes the POKeMON the player gets for party slot VAR_0x8005, in gEnemyParty[0], at the same level.
+// Sets VAR_0x8004 to INGAME_TRADE_WONDER for DoInGameTradeScene.
+void WonderTrade_CreateMon(void)
+{
+    struct Pokemon *mon = &gEnemyParty[0];
+    u8 level = GetMonData(&gPlayerParty[gSpecialVar_0x8005], MON_DATA_LEVEL, NULL);
+    u8 tier = WonderTrade_GetTier();
+    u16 seed = VarGet(VAR_WONDER_TRADE_SEED);
+    u32 state = ((u32)seed << 16) | (seed ^ 0x5A5A);
+    u32 personality;
+    u16 species;
+    u8 i, iv, otGender = MALE, metLocation = METLOC_IN_GAME_TRADE;
+
+    if (tier == 0)
+        tier = 1;
+    species = WonderTrade_PickSpecies(tier, level, &state);
+    personality = WonderTrade_NextRandom(&state);
+    personality = (personality << 16) | WonderTrade_NextRandom(&state);
+    CreateMon(mon, species, level, USE_RANDOM_IVS, TRUE, personality, OT_ID_PRESET, WONDER_TRADE_OT_ID);
+    for (i = 0; i < NUM_STATS; i++)
+    {
+        iv = WonderTrade_NextRandom(&state) % (MAX_PER_STAT_IVS + 1);
+        SetMonData(mon, MON_DATA_HP_IV + i, &iv);
+    }
+    SetMonData(mon, MON_DATA_OT_NAME, sText_WonderTradeOT);
+    SetMonData(mon, MON_DATA_OT_GENDER, &otGender);
+    SetMonData(mon, MON_DATA_MET_LOCATION, &metLocation);
+    CalculateMonStats(mon);
+    gSpecialVar_0x8004 = INGAME_TRADE_WONDER;
+}
+
+// After a trade: start the recharge and choose the next result
+void WonderTrade_Finish(void)
+{
+    VarSet(VAR_WONDER_TRADE_STEPS, WONDER_TRADE_RECHARGE_STEPS);
+    VarSet(VAR_WONDER_TRADE_SEED, Random());
 }

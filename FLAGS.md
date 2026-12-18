@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x104` and up (check before using them); `VAR_0x4094`. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x106` and up (check before using them); `VAR_0x4097` and up. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -63,6 +63,9 @@ Free and checked (14 December 2026): `FLAG_0x104` and up (check before using the
 | 0x4091 | `VAR_TIME_TRIAL_STATE` (was `VAR_0x4091`, a variable) | Cycling Road time trial: 0 idle, 1 starting (countdown), 2 running, 3 finished (time not handed in) |
 | 0x4092 | `VAR_TIME_TRIAL_TIME` (was `VAR_0x4092`, a variable) | Cycling Road time trial: the current or finished run's time in frames |
 | 0x4093 | `VAR_TIME_TRIAL_BEST` (was `VAR_0x4093`, a variable) | Cycling Road time trial: best handed-in time in frames (0 = none) |
+| 0x4094 | `VAR_WONDER_TRADE_STEPS` (was `VAR_0x4094`, a variable) | Silph Co. 7F wonder trade: steps left before it can trade again (0 = ready; set to 1,000 after a trade) |
+| 0x4095 | `VAR_WONDER_TRADE_SEED` (was `VAR_0x4095`, a variable) | Silph Co. 7F wonder trade: decides the next result; changes only after a trade, so reloading doesn't reroll it |
+| 0x4096 | `VAR_WONDER_TRADE_TIER` (was `VAR_0x4096`, a variable) | Silph Co. 7F wonder trade: highest tier the machine has announced (its tier 2 and 3 lines play once) |
 | 0x180 | `FLAG_HIDE_ROUTE12_TM18` (was `FLAG_HIDE_ROUTE15_TM18`) | Route 12 item ball (18, 36), now TM18 RAIN DANCE (moved from Route 15, 12 December). The old Route 12 TM48 flag 0x17E is unused (left so a save that took TM48 still sees this ball) |
 | 0x256 | `FLAG_GOT_TM30_FROM_OAKS_AIDE` (was `FLAG_GOT_EXP_SHARE_FROM_OAKS_AIDE`) | Route 15 gatehouse 2F AIDE gave TM30 SHADOW BALL (was the EXP. SHARE until 12 December) |
 | 0x0CB | `FLAG_ROUTE8_MILTANK_CURED` (was `FLAG_0x0CB`) | Route 8 MOO MOO MEADOWS: the NURSE was given a SITRUS BERRY; the sick MILTANK is cured, the BEAUTY sells MOOMOO MILK |

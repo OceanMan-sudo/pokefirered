@@ -497,4 +497,10 @@ gSpecials::
 	def_special CountUncaughtSafariSpecies
 	def_special DebugMenu_SetSafariSpeciesCaught
 	def_special SafariDex_PushList
+	def_special WonderTrade_GetTier
+	def_special WonderTrade_GetStepsLeft
+	def_special WonderTrade_TakeHeldItem
+	def_special WonderTrade_NewTier
+	def_special WonderTrade_CreateMon
+	def_special WonderTrade_Finish
 gSpecialsEnd::

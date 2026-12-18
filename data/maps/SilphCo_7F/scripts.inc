@@ -14,10 +14,16 @@ SilphCo_7F_OnLoad::
 
 SilphCo_7F_OnTransition::
 	call_if_ge VAR_MAP_SCENE_SILPH_CO_11F, 1, SilphCo_7F_EventScript_SetObjRocketsGone
+	call_if_lt VAR_MAP_SCENE_SILPH_CO_11F, 1, SilphCo_7F_EventScript_HideWonderTradeScientist
 	end
 
 SilphCo_7F_EventScript_SetObjRocketsGone::
 	setobjectmovementtype LOCALID_WORKER_M2, MOVEMENT_TYPE_FACE_UP
+	return
+
+@ Wonder trade SCIENTIST: only after the rescue
+SilphCo_7F_EventScript_HideWonderTradeScientist::
+	setflag FLAG_TEMP_1
 	return
 
 SilphCo_7F_EventScript_RivalTriggerTop::
@@ -240,3 +246,129 @@ SilphCo_7F_EventScript_Grunt2::
 	msgbox SilphCo_7F_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE
 	end
 
+@ Wonder trade machine (2, 11) and its SCIENTIST (3, 12) (owner, 17 December 2026).
+@ Code in src/trade_scene.c (WonderTrade_*), pool in src/data/wonder_trade_pool.h,
+@ notes in docs/owner_notes/2026-12-17_wonder_trade.md
+SilphCo_7F_EventScript_WonderTradeMachine::
+	lockall
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	specialvar VAR_RESULT, WonderTrade_GetTier
+	goto_if_eq VAR_RESULT, 0, SilphCo_7F_EventScript_WonderTradeOff
+	playse SE_PC_ON
+	waitse
+	msgbox SilphCo_7F_Text_WonderTradeGreeting
+	specialvar VAR_RESULT, WonderTrade_GetStepsLeft
+	goto_if_ne VAR_RESULT, 0, SilphCo_7F_EventScript_WonderTradeRecharging
+	msgbox SilphCo_7F_Text_WonderTradeInsertBall
+	msgbox SilphCo_7F_Text_WonderTradeInsertMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SilphCo_7F_EventScript_WonderTradeBye
+	special ChoosePartyMon
+	waitstate
+	goto_if_ge VAR_0x8004, PARTY_SIZE, SilphCo_7F_EventScript_WonderTradeBye
+	copyvar VAR_0x8005, VAR_0x8004
+	specialvar VAR_RESULT, GetTradeSpecies
+	goto_if_eq VAR_RESULT, SPECIES_NONE, SilphCo_7F_EventScript_WonderTradeEgg
+	specialvar VAR_RESULT, CountPartyNonEggMons
+	goto_if_le VAR_RESULT, 1, SilphCo_7F_EventScript_WonderTradeLastMon
+	bufferpartymonnick STR_VAR_1, VAR_0x8005
+	msgbox SilphCo_7F_Text_WonderTradeConfirm, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SilphCo_7F_EventScript_WonderTradeBye
+	specialvar VAR_RESULT, WonderTrade_TakeHeldItem
+	goto_if_eq VAR_RESULT, FALSE, SilphCo_7F_EventScript_WonderTradeItemStuck
+	call_if_ne VAR_0x8006, ITEM_NONE, SilphCo_7F_EventScript_WonderTradeItemReturned
+	msgbox SilphCo_7F_Text_WonderTradePutBall
+	playse SE_VEND
+	msgbox SilphCo_7F_Text_WonderTradeKaChunk
+	waitse
+	msgbox SilphCo_7F_Text_WonderTradeWhirr
+	playse SE_M_THUNDER_WAVE
+	msgbox SilphCo_7F_Text_WonderTradeSparks
+	waitse
+	specialvar VAR_RESULT, WonderTrade_NewTier
+	call_if_eq VAR_RESULT, 2, SilphCo_7F_EventScript_WonderTradeTier2
+	call_if_eq VAR_RESULT, 3, SilphCo_7F_EventScript_WonderTradeTier3
+	msgbox SilphCo_7F_Text_WonderTradePartnerFound
+	closemessage
+	special WonderTrade_CreateMon
+	special DoInGameTradeScene
+	waitstate
+	lockall
+	special WonderTrade_Finish
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox SilphCo_7F_Text_WonderTradeComplete
+	releaseall
+	end
+
+SilphCo_7F_EventScript_WonderTradeOff::
+	msgbox SilphCo_7F_Text_WonderTradeOff
+	releaseall
+	end
+
+SilphCo_7F_EventScript_WonderTradeRecharging::
+	buffernumberstring STR_VAR_1, VAR_RESULT
+	msgbox SilphCo_7F_Text_WonderTradeRecharging
+	releaseall
+	end
+
+SilphCo_7F_EventScript_WonderTradeBye::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox SilphCo_7F_Text_WonderTradeBye
+	releaseall
+	end
+
+SilphCo_7F_EventScript_WonderTradeEgg::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playse SE_FAILURE
+	msgbox SilphCo_7F_Text_WonderTradeEgg
+	releaseall
+	end
+
+SilphCo_7F_EventScript_WonderTradeLastMon::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playse SE_FAILURE
+	msgbox SilphCo_7F_Text_WonderTradeLastMon
+	releaseall
+	end
+
+SilphCo_7F_EventScript_WonderTradeItemStuck::
+	playse SE_FAILURE
+	msgbox SilphCo_7F_Text_WonderTradeItemStuck
+	releaseall
+	end
+
+SilphCo_7F_EventScript_WonderTradeItemReturned::
+	bufferitemname STR_VAR_2, VAR_0x8006
+	msgbox SilphCo_7F_Text_WonderTradeItemReturned
+	return
+
+SilphCo_7F_EventScript_WonderTradeTier2::
+	msgbox SilphCo_7F_Text_WonderTradeTier2
+	return
+
+SilphCo_7F_EventScript_WonderTradeTier3::
+	msgbox SilphCo_7F_Text_WonderTradeTier3a
+	playse SE_M_HAZE
+	msgbox SilphCo_7F_Text_WonderTradeSmoke
+	waitse
+	msgbox SilphCo_7F_Text_WonderTradeTier3b
+	return
+
+SilphCo_7F_EventScript_WonderTradeScientist::
+	lock
+	faceplayer
+	specialvar VAR_RESULT, WonderTrade_GetTier
+	goto_if_eq VAR_RESULT, 3, SilphCo_7F_EventScript_WonderTradeScientistTier3
+	goto_if_eq VAR_RESULT, 2, SilphCo_7F_EventScript_WonderTradeScientistTier2
+	msgbox SilphCo_7F_Text_WonderTradeScientistTier1
+	release
+	end
+
+SilphCo_7F_EventScript_WonderTradeScientistTier2::
+	msgbox SilphCo_7F_Text_WonderTradeScientistTier2
+	release
+	end
+
+SilphCo_7F_EventScript_WonderTradeScientistTier3::
+	msgbox SilphCo_7F_Text_WonderTradeScientistTier3
+	release
+	end

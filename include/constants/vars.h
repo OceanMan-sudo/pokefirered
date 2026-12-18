@@ -199,9 +199,9 @@
 #define VAR_TIME_TRIAL_STATE       0x4091 // was VAR_0x4091: Cycling Road time trial (0 idle, 1 starting, 2 running, 3 finished, time not handed in)
 #define VAR_TIME_TRIAL_TIME        0x4092 // was VAR_0x4092: time of the current or finished run, in frames
 #define VAR_TIME_TRIAL_BEST        0x4093 // was VAR_0x4093: best handed-in time, in frames (0 = none yet)
-#define VAR_0x4094                 0x4094
-#define VAR_0x4095                 0x4095
-#define VAR_0x4096                 0x4096
+#define VAR_WONDER_TRADE_STEPS     0x4094 // was VAR_0x4094: Silph Co. 7F wonder trade, steps left before it can trade again (0 = ready)
+#define VAR_WONDER_TRADE_SEED      0x4095 // was VAR_0x4095: Silph Co. 7F wonder trade, decides the next result (changes only after a trade)
+#define VAR_WONDER_TRADE_TIER      0x4096 // was VAR_0x4096: Silph Co. 7F wonder trade, highest tier already announced
 #define VAR_0x4097                 0x4097
 #define VAR_0x4098                 0x4098
 #define VAR_0x4099                 0x4099

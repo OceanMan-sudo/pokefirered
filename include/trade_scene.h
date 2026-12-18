@@ -10,6 +10,13 @@ u16 GetTradeSpecies(void);
 void InitTradeSequenceBgGpuRegs(void);
 void LinkTradeDrawWindow(void);
 void LoadTradeAnimGfx(void);
+u16 WonderTrade_GetTier(void);
+u16 WonderTrade_GetStepsLeft(void);
+void WonderTrade_StepCounter(void);
+bool8 WonderTrade_TakeHeldItem(void);
+u16 WonderTrade_NewTier(void);
+void WonderTrade_CreateMon(void);
+void WonderTrade_Finish(void);
 
 extern const u16 gTradeOrHatchMonShadowTilemap[];
 extern const struct WindowTemplate gTradeEvolutionSceneYesNoWindowTemplate;
