@@ -1,6 +1,6 @@
 # Power Plant and the ZAPDOS boss fight (planned 17 December 2026)
 
-Step 1 (maps) is built, not yet tested. The boss battle is not built yet.
+Step 1 (maps) is built and tested by the owner (17 December). Step 2 (the boss battle) is built, not yet tested.
 
 ## Part 1: new people (after the ZAPDOS work)
 
@@ -44,3 +44,13 @@ First version tested by the owner 17 December: the roof scripts worked. Changed 
 - `dev_scripts/render_map.py` can now draw maps whose tileset borrows another's graphics (Silph Co., Rocket Hideout).
 - Second round of fixes 17 December (owner's test): elevator room corners and vents, the stuck lightning, thunderclaps only once ever, and the roof elevator asking before going down.
 - When ZAPDOS respawns after the Hall of Fame (step 2), decide whether the thunderclaps play again (reset `VAR_POWER_PLANT_THUNDER`).
+
+## Built 17 December: step 2, the boss battle
+How it works in the code: SYSTEMS.md, "Boss battles". In game:
+- Start: "The wild ZAPDOS is overflowing with power!", the stat-up animation, "Wild ZAPDOS's stats rose sharply!" (+2 ATTACK, DEFENSE, SPEED, SP. ATK, SP. DEF).
+- Throwing a ball (from the Bag or with the R button) before it's worn down: "It's no use! It's far too strong to catch. Wear it down first!" The ball isn't used.
+- Its HP stops at 1 (every kind of damage). Then "The wild ZAPDOS is exhausted!" and "Now's your chance! Throw a POKé BALL!"; on its turns "Wild ZAPDOS is too exhausted to move!"; any ball catches it (catching gives EXP, as everywhere in this hack).
+- No balls in the Bag when it's worn down: the EXP is given at once and the battle ends as a win; afterwards ZAPDOS cries, "ZAPDOS fled into the stormy sky!", and it's gone (`FLAG_FOUGHT_ZAPDOS`). Running after wearing it down does the same, but without EXP.
+- Running before wearing it down: "The ZAPDOS flew away!", it's back on re-entering. Losing: it stays.
+- Not caught: it comes back after every Hall of Fame (`FLAG_CAUGHT_ZAPDOS` stops that). The thunderclaps don't replay (open question).
+- Noted for the owner: at level 50 ZAPDOS knows RAIN DANCE, DETECT, ROOST and DRILL PECK (its level-up list), so no Electric moves. Asked whether to give the boss its own moves.

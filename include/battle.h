@@ -469,7 +469,9 @@ struct BattleStruct
     } multiBuffer;
     u8 quickEscapeFailed; // you lose your first turn
     u8 aiSwitchedWhenWalled; // stops a boss doing so two turns running
-    u8 padding_1E6[0x1A];
+    u8 bossIntroDone;   // boss battle (FLAG_BOSS_BATTLE): the +2 to every stat has been given
+    u8 bossExhausted;   // boss battle: the boss is down to 1 HP and can now be caught
+    u8 padding_1E6[0x18];
 }; // size == 0x200 bytes
 
 extern struct BattleStruct *gBattleStruct;

@@ -1846,6 +1846,13 @@ static void Cmd_waitanimation(void)
         gBattlescriptCurrInstr++;
 }
 
+// Boss battles: the boss can't drop below 1 HP (see IsBossBattle in src/battle_util.c)
+static void BossClampDamage(u8 battler)
+{
+    if (gBattleMoveDamage > 0 && IsBossBattler(battler) && gBattleMoveDamage >= gBattleMons[battler].hp)
+        gBattleMoveDamage = gBattleMons[battler].hp - 1;
+}
+
 static void Cmd_healthbarupdate(void)
 {
     if (gBattleControllerExecFlags)
@@ -1863,8 +1870,11 @@ static void Cmd_healthbarupdate(void)
         {
             s16 healthValue;
 
-            s32 currDmg = gBattleMoveDamage;
+            s32 currDmg;
             s32 maxPossibleDmgValue = 10000; // not present in R/S, ensures that huge damage values don't change sign
+
+            BossClampDamage(gActiveBattler);
+            currDmg = gBattleMoveDamage;
 
             if (currDmg <= maxPossibleDmgValue)
                 healthValue = currDmg;
@@ -1949,6 +1959,7 @@ static void Cmd_datahpupdate(void)
                         gTakenDmgByBattler[gActiveBattler] = gBattlerTarget;
                 }
 
+                BossClampDamage(gActiveBattler);
                 if (gBattleMons[gActiveBattler].hp > gBattleMoveDamage)
                 {
                     gBattleMons[gActiveBattler].hp -= gBattleMoveDamage;
@@ -2011,6 +2022,18 @@ static void Cmd_datahpupdate(void)
         gSpecialStatuses[gActiveBattler].sturdied = 0;
         BattleScriptPushCursor();
         gBattlescriptCurrInstr = BattleScript_SturdyActivates;
+    }
+    else if (IsBossBattler(gActiveBattler) && gBattleMons[gActiveBattler].hp == 1 && !gBattleStruct->bossExhausted)
+    {
+        // Boss battle: worn down. With a ball it can now be caught; with none, the player gets the EXP and the battle ends
+        gBattleStruct->bossExhausted = TRUE;
+        FlagSet(FLAG_BOSS_EXHAUSTED);
+        gBattleScripting.battler = gActiveBattler;
+        BattleScriptPushCursor();
+        if (IsBagPocketNonEmpty(POCKET_POKE_BALLS))
+            gBattlescriptCurrInstr = BattleScript_BossExhausted;
+        else
+            gBattlescriptCurrInstr = BattleScript_BossExhaustedNoBalls;
     }
 }
 
@@ -9852,6 +9875,9 @@ static void Cmd_handleballthrow(void)
                     gBattleResults.catchAttempts[gLastUsedItem - ITEM_ULTRA_BALL]++;
             }
         }
+
+        if (IsBossExhausted()) // boss battle: once worn down, any ball catches it
+            odds = 255;
 
         if (odds > 254) // mon caught
         {

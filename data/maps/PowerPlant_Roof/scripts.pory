@@ -95,6 +95,10 @@ script PowerPlant_Roof_EventScript_Elevator {
     end
 }
 
+# The boss battle (FLAG_BOSS_BATTLE, src/battle_util.c IsBossBattle): +2 to its five stats, no balls until it is worn
+# down to 1 HP, then any ball catches it. Worn down with no ball (or the player ran after wearing it down): it flies
+# off and FLAG_FOUGHT_ZAPDOS is set. Either way, until it is caught it comes back after every Hall of Fame
+# (EventScript_RespawnZapdos in data/scripts/hall_of_fame.inc). Ran away before wearing it down: it stays.
 script PowerPlant_Roof_EventScript_Zapdos {
     goto_if_questlog(EventScript_ReleaseEnd)
     special(QuestLog_CutRecording)
@@ -109,20 +113,30 @@ script PowerPlant_Roof_EventScript_Zapdos {
     delay(10)
     playbgm(MUS_ENCOUNTER_GYM_LEADER, 0)
     waitbuttonpress
+    clearflag(FLAG_BOSS_EXHAUSTED)
+    setflag(FLAG_BOSS_BATTLE)
     setflag(FLAG_SYS_SPECIAL_WILD_BATTLE)
     special(StartLegendaryBattle)
     waitstate
     clearflag(FLAG_SYS_SPECIAL_WILD_BATTLE)
+    clearflag(FLAG_BOSS_BATTLE)
     specialvar(VAR_RESULT, GetBattleOutcome)
-    if (var(VAR_RESULT) == B_OUTCOME_WON) {
+    if (var(VAR_RESULT) == B_OUTCOME_CAUGHT) {
+        clearflag(FLAG_BOSS_EXHAUSTED)
         setflag(FLAG_FOUGHT_ZAPDOS)
+        setflag(FLAG_CAUGHT_ZAPDOS)
+        release
+        end
+    }
+    if (flag(FLAG_BOSS_EXHAUSTED)) {
+        clearflag(FLAG_BOSS_EXHAUSTED)
+        setflag(FLAG_FOUGHT_ZAPDOS)
+        playmoncry(SPECIES_ZAPDOS, CRY_MODE_NORMAL)
+        waitmoncry
+        msgbox(format("ZAPDOS fled into the stormy sky!"))
+        closemessage
         goto(EventScript_RemoveStaticMon)
     }
-    if (var(VAR_RESULT) == B_OUTCOME_RAN || var(VAR_RESULT) == B_OUTCOME_PLAYER_TELEPORTED) {
-        setvar(VAR_0x8004, SPECIES_ZAPDOS)
-        goto(EventScript_MonFlewAway)
-    }
-    setflag(FLAG_FOUGHT_ZAPDOS)
-    release
-    end
+    setvar(VAR_0x8004, SPECIES_ZAPDOS)
+    goto(EventScript_MonFlewAway)
 }

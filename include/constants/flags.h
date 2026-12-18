@@ -277,9 +277,9 @@
 #define FLAG_HIDE_DOJO_HITMONTOP_BALL 0x103 // was FLAG_0x103: Saffron Fighting Dojo HITMONTOP prize ball (x 6, y 3)
 #define FLAG_TRADED_HITMONCHAN_CARD 0x104 // was FLAG_0x104: Silph Co. 3F SUPER_NERD traded his MEWTWO CARD
 #define FLAG_GAVE_SILPH_CO_DITTO 0x105 // was FLAG_0x105: Silph Co. 6F woman got a DITTO and gave the CHOICE SPECS
-#define FLAG_0x106               0x106
-#define FLAG_0x107               0x107
-#define FLAG_0x108               0x108
+#define FLAG_BOSS_BATTLE         0x106 // set by a map script just before a boss battle (src/battle_util.c IsBossBattle)
+#define FLAG_BOSS_EXHAUSTED      0x107 // the boss was worn down to 1 HP in the last boss battle
+#define FLAG_CAUGHT_ZAPDOS       0x108 // caught the Power Plant roof ZAPDOS (until then it comes back after each Hall of Fame)
 #define FLAG_0x109               0x109
 #define FLAG_0x10A               0x10A
 #define FLAG_0x10B               0x10B

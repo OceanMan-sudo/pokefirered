@@ -1300,6 +1300,7 @@ void TryClearRageStatuses(void)
 enum
 {
     CANCELLER_FLAGS,
+    CANCELLER_BOSS_EXHAUSTED,
     CANCELLER_ASLEEP,
     CANCELLER_FROZEN,
     CANCELLER_TRUANT,
@@ -1328,6 +1329,17 @@ u8 AtkCanceller_UnableToUseMove(void)
         case CANCELLER_FLAGS: // flags clear
             gBattleMons[gBattlerAttacker].status2 &= ~STATUS2_DESTINY_BOND;
             gStatuses3[gBattlerAttacker] &= ~STATUS3_GRUDGE;
+            gBattleStruct->atkCancellerTracker++;
+            break;
+        case CANCELLER_BOSS_EXHAUSTED: // boss battle: once worn down to 1 HP the boss can't do anything
+            if (IsBossExhausted() && GetBattlerSide(gBattlerAttacker) == B_SIDE_OPPONENT)
+            {
+                CancelMultiTurnMoves(gBattlerAttacker);
+                gHitMarker |= HITMARKER_UNABLE_TO_USE_MOVE;
+                gBattlescriptCurrInstr = BattleScript_BossTooExhausted;
+                gMoveResultFlags |= MOVE_RESULT_MISSED;
+                effect = 1;
+            }
             gBattleStruct->atkCancellerTracker++;
             break;
         case CANCELLER_ASLEEP: // check being asleep
@@ -3679,4 +3691,31 @@ u8 IsMonDisobedient(void)
             return 1;
         }
     }
+}
+
+// Boss battles (Power Plant ZAPDOS; plan: docs/owner_notes/2026-12-17_power_plant_zapdos.md).
+// A map script sets FLAG_BOSS_BATTLE before a wild battle. The wild Pokémon then gets +2 to its five stats at the
+// start (TryDoEventsBeforeFirstTurn), can't drop below 1 HP (Cmd_healthbarupdate / Cmd_datahpupdate), and can't be
+// caught until it is worn down to 1 HP ("exhausted"); then it stops attacking and any ball catches it.
+bool8 IsBossBattle(void)
+{
+    return FlagGet(FLAG_BOSS_BATTLE)
+        && !(gBattleTypeFlags & (BATTLE_TYPE_TRAINER | BATTLE_TYPE_LINK | BATTLE_TYPE_DOUBLE | BATTLE_TYPE_SAFARI
+                                 | BATTLE_TYPE_OLD_MAN_TUTORIAL | BATTLE_TYPE_POKEDUDE | BATTLE_TYPE_GHOST));
+}
+
+bool8 IsBossBattler(u8 battler)
+{
+    return IsBossBattle() && GetBattlerSide(battler) == B_SIDE_OPPONENT;
+}
+
+// Poké Balls can't be thrown at the boss until it is exhausted
+bool8 IsBossBallBlocked(void)
+{
+    return IsBossBattle() && !gBattleStruct->bossExhausted;
+}
+
+bool8 IsBossExhausted(void)
+{
+    return IsBossBattle() && gBattleStruct->bossExhausted;
 }

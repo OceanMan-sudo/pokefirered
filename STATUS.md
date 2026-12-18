@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Power Plant** (started 17 December): plan agreed for ZAPDOS on a new rainy roof, reached by stairs and an elevator, as a boss fight (+2 to all five stats, no balls until it is worn down to 1 HP, then a guaranteed catch; respawns after the Hall of Fame until caught), then two ELECTRICIANs and three Oblivion-quoting police officers ([plan](docs/owner_notes/2026-12-17_power_plant_zapdos.md)). Saffron City is done (owner, 17 December). |
-| Next step | **Owner tests the Power Plant stairs, elevator room and roof** ([steps](TODO.md#waiting-to-be-tested)); then the boss-battle code, then the officers and ELECTRICIANs. Still to test from Saffron: on a save before GIOVANNI, none of the 18 December Silph Co. people (or the WOMAN outside) are there and the staff keep their scared lines; with GIOVANNI beaten, the new people and the RICH BOY trainers drawn with the BOY sprite ([TODO.md](TODO.md#waiting-to-be-tested)). |
+| Next step | **Owner tests the ZAPDOS boss battle** ([steps](TODO.md#waiting-to-be-tested)); the stairs, elevators, roof and thunderclaps are tested and approved (17 December). Open: give the boss ZAPDOS its own moves? (at 50 it has RAIN DANCE, DETECT, ROOST, DRILL PECK). Then the officers and ELECTRICIANs. Still to test from Saffron: the pre-GIOVANNI Silph Co. check ([TODO.md](TODO.md#waiting-to-be-tested)). |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress

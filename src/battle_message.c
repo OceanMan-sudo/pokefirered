@@ -137,6 +137,11 @@ static const u8 sText_PkmnEnduredHitUsing[] = _("{B_DEF_NAME_WITH_PREFIX} endure
 static const u8 sText_PkmnLostHPToItem[] = _("{B_ATK_NAME_WITH_PREFIX} lost some\nof its HP!");
 static const u8 sText_PkmnHurtByItem[] = _("{B_ATK_NAME_WITH_PREFIX} was hurt\nby the {B_LAST_ITEM}!");
 static const u8 sText_ItemPreventsStatusMoves[] = _("The {B_LAST_ITEM} prevents\nstatus moves from being used!\p");
+static const u8 sText_BossIntro[] = _("The wild {B_OPPONENT_MON1_NAME} is\noverflowing with power!");
+static const u8 sText_BossStatsRose[] = _("{B_ATK_NAME_WITH_PREFIX}'s stats\nrose sharply!");
+static const u8 sText_BossExhausted[] = _("The wild {B_OPPONENT_MON1_NAME} is\nexhausted!");
+static const u8 sText_BossThrowBall[] = _("Now's your chance!\nThrow a POKé BALL!");
+static const u8 sText_BossTooExhausted[] = _("{B_ATK_NAME_WITH_PREFIX} is too\nexhausted to move!");
 static const u8 sText_PkmnUsedSafeguard[] = _("{B_DEF_NAME_WITH_PREFIX}'s party is protected\nby SAFEGUARD!");
 static const u8 sText_PkmnSafeguardExpired[] = _("{B_ATK_PREFIX3}'s party is no longer\nprotected by SAFEGUARD!");
 static const u8 sText_PkmnWentToSleep[] = _("{B_ATK_NAME_WITH_PREFIX} went\nto sleep!");
@@ -909,6 +914,11 @@ const u8 *const gBattleStringsTable[BATTLESTRINGS_COUNT - BATTLESTRINGS_TABLE_ST
     [STRINGID_PKMNLOSTHPTOITEM - BATTLESTRINGS_TABLE_START]              = sText_PkmnLostHPToItem,
     [STRINGID_PKMNHURTBYITEM - BATTLESTRINGS_TABLE_START]                = sText_PkmnHurtByItem,
     [STRINGID_ITEMPREVENTSSTATUSMOVES - BATTLESTRINGS_TABLE_START]       = sText_ItemPreventsStatusMoves,
+    [STRINGID_BOSSINTRO - BATTLESTRINGS_TABLE_START]                     = sText_BossIntro,
+    [STRINGID_BOSSSTATSROSE - BATTLESTRINGS_TABLE_START]                 = sText_BossStatsRose,
+    [STRINGID_BOSSEXHAUSTED - BATTLESTRINGS_TABLE_START]                 = sText_BossExhausted,
+    [STRINGID_BOSSTHROWBALL - BATTLESTRINGS_TABLE_START]                 = sText_BossThrowBall,
+    [STRINGID_BOSSTOOEXHAUSTED - BATTLESTRINGS_TABLE_START]              = sText_BossTooExhausted,
 };
 
 const u16 gMissStringIds[] =
@@ -1315,6 +1325,7 @@ const u8 gText_QuickEscapeGhost[] = _("Try to escape?");
 const u8 gText_LastBallThrowA[] = _("Throw a {B_BUFF1}?\nYou have {B_BUFF2} left.");
 const u8 gText_LastBallThrowAn[] = _("Throw an {B_BUFF1}?\nYou have {B_BUFF2} left.");
 const u8 gText_LastBallNoBalls[] = _("You don't have any\nPOKé BALLS!");
+const u8 gText_BossTooStrongToCatch[] = _("It's no use! It's far too strong\nto catch. Wear it down first!");
 const u8 gText_LastBallBoxFull[] = _("There's no room left for\nmore POKéMON!");
 const u8 gText_BattleSwitchWhich[] = _("{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}Switch\nwhich?");
 static const u8 sText_UnusedColors[] = _("{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}");

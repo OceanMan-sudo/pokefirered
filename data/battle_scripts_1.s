@@ -4454,6 +4454,38 @@ BattleScript_IgnoresAndUsesRandomMove::
 	printstring STRINGID_PKMNIGNOREDORDERS
 	waitmessage B_WAIT_TIME_LONG
 	jumptocalledmove 0
+@ Boss battles (FLAG_BOSS_BATTLE; IsBossBattle in src/battle_util.c)
+BattleScript_BossIntro::
+	printstring STRINGID_BOSSINTRO
+	waitmessage B_WAIT_TIME_LONG
+	setbyte sSTAT_ANIM_PLAYED, FALSE
+	playstatchangeanimation BS_ATTACKER, BIT_ATK | BIT_DEF | BIT_SPEED | BIT_SPATK | BIT_SPDEF, STAT_CHANGE_BY_TWO
+	printstring STRINGID_BOSSSTATSROSE
+	waitmessage B_WAIT_TIME_LONG
+	end3
+
+BattleScript_BossExhausted::
+	printstring STRINGID_BOSSEXHAUSTED
+	waitmessage B_WAIT_TIME_LONG
+	printstring STRINGID_BOSSTHROWBALL
+	waitmessage B_WAIT_TIME_LONG
+	return
+
+@ No POKé BALLS: the player gets the EXP and the battle ends as a win (the map script says it flew off)
+BattleScript_BossExhaustedNoBalls::
+	printstring STRINGID_BOSSEXHAUSTED
+	waitmessage B_WAIT_TIME_LONG
+	setbyte sGIVEEXP_STATE, 0
+	getexp BS_SCRIPTING
+	setbyte gBattleOutcome, B_OUTCOME_WON
+	return
+
+BattleScript_BossTooExhausted::
+	printstring STRINGID_BOSSTOOEXHAUSTED
+	waitmessage B_WAIT_TIME_LONG
+	moveendto MOVEEND_NEXT_TARGET
+	end
+
 BattleScript_MoveUsedLoafingAround::
 	printfromtable gInobedientStringIds
 	waitmessage B_WAIT_TIME_LONG

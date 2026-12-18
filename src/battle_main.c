@@ -3040,6 +3040,22 @@ static void TryDoEventsBeforeFirstTurn(void)
         gBattleStruct->overworldWeatherDone = TRUE;
         return;
     }
+    // Boss battle: +2 to the boss's five stats before the first turn
+    if (!gBattleStruct->bossIntroDone && IsBossBattle())
+    {
+        u8 boss = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
+
+        gBattleStruct->bossIntroDone = TRUE;
+        for (i = STAT_ATK; i <= STAT_SPDEF; i++)
+        {
+            gBattleMons[boss].statStages[i] += 2;
+            if (gBattleMons[boss].statStages[i] > MAX_STAT_STAGE)
+                gBattleMons[boss].statStages[i] = MAX_STAT_STAGE;
+        }
+        gBattlerAttacker = boss;
+        BattleScriptPushCursorAndCallback(BattleScript_BossIntro);
+        return;
+    }
     // Check all switch in abilities happening from the fastest mon to slowest.
     while (gBattleStruct->switchInAbilitiesCounter < gBattlersCount)
     {
@@ -4047,6 +4063,7 @@ static void FreeResetData_ReturnToOvOrDoEvolutions(void)
     if (!gPaletteFade.active)
     {
         ResetSpriteData();
+        FlagClear(FLAG_BOSS_BATTLE); // a boss battle lasts one battle, even if the player whites out
         // Catching also gives EXP in this hack, so check for evolutions after a catch too
         if (gLeveledUpInBattle == 0 || (gBattleOutcome != B_OUTCOME_WON && gBattleOutcome != B_OUTCOME_CAUGHT))
             gBattleMainFunc = ReturnFromBattleToOverworld;

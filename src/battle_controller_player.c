@@ -3127,7 +3127,11 @@ static void StartLastBallPrompt(void)
 
     sLastBallItem = ChooseLastBallToThrow();
     sLastBallAsk = FALSE;
-    if (sLastBallItem == ITEM_NONE)
+    if (IsBossBallBlocked())
+    {
+        BattleStringExpandPlaceholdersToDisplayedString(gText_BossTooStrongToCatch);
+    }
+    else if (sLastBallItem == ITEM_NONE)
     {
         BattleStringExpandPlaceholdersToDisplayedString(gText_LastBallNoBalls);
     }

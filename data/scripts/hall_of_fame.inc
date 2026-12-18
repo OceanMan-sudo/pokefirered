@@ -15,6 +15,12 @@ EventScript_ResetLegendaries::
 	clearflag FLAG_LUGIA_FLEW_AWAY
 	clearflag FLAG_HO_OH_FLEW_AWAY
 	clearflag FLAG_DEOXYS_FLEW_AWAY
+	call_if_unset FLAG_CAUGHT_ZAPDOS, EventScript_RespawnZapdos
+	return
+
+@ The Power Plant roof ZAPDOS comes back after every Hall of Fame until it is caught
+EventScript_RespawnZapdos::
+	clearflag FLAG_FOUGHT_ZAPDOS
 	return
 
 EventScript_ResetEliteFourEnd::

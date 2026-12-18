@@ -2,12 +2,15 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x106` and up (check before using them); `VAR_0x4098` and up. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x109` and up (check before using them); `VAR_0x4098` and up. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x106 | `FLAG_BOSS_BATTLE` (was `FLAG_0x106`) | Set by a map script just before a boss battle (Power Plant roof ZAPDOS); cleared after every battle in `FreeResetData_ReturnToOvOrDoEvolutions` |
+| 0x107 | `FLAG_BOSS_EXHAUSTED` (was `FLAG_0x107`) | The boss was worn down to 1 HP in the last boss battle (the map script reads it afterwards, then clears it) |
+| 0x108 | `FLAG_CAUGHT_ZAPDOS` (was `FLAG_0x108`) | Caught the Power Plant roof ZAPDOS; until then `EventScript_RespawnZapdos` clears `FLAG_FOUGHT_ZAPDOS` after every Hall of Fame |
 | 0x0B9 | `FLAG_GOT_NUZLOCKE_LOCKE` | Mr. NUZLOCKE gave LOCKE the NUZLEAF (Viridian, House of Nuzlocke) |
 | 0x0BA | `FLAG_GOT_SCHOOL_PRIZE` | Viridian Trainer school teacher gave the prize (SOOTHE BELL since 3 December; was the QUICK CLAW) |
 | 0x0BB | `FLAG_GOT_MUSEUM_CLAW_FOSSIL` (was `FLAG_0x0BB`) | Pewter Museum 1F Hoenn scientist: CLAW FOSSIL for showing a KABUTOPS |
