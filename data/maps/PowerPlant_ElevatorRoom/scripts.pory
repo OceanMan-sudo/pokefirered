@@ -1,0 +1,35 @@
+# The room up the new stairs in ZAPDOS's old corner of the Power Plant (plan: docs/owner_notes/2026-12-17_power_plant_zapdos.md).
+# Its tiles are made by dev_scripts/power_plant/build.py. Stepping into the elevator door (3, 1) asks about the roof.
+mapscripts PowerPlant_ElevatorRoom_MapScripts {}
+
+script PowerPlant_ElevatorRoom_EventScript_Elevator {
+    lockall
+    msgbox(format("It's an elevator. It looks like it only goes one way...\pGo up to the ROOF?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        closemessage
+        applymovement(OBJ_EVENT_ID_PLAYER, PowerPlant_ElevatorRoom_Movement_StepOut)
+        waitmovement(0)
+        releaseall
+        end
+    }
+    closemessage
+    delay(10)
+    setvar(VAR_0x8004, 1)   # vertical pan
+    setvar(VAR_0x8005, 0)   # horizontal pan
+    setvar(VAR_0x8006, 10)  # number of shakes
+    setvar(VAR_0x8007, 3)   # delay between shakes
+    special(ShakeScreen)
+    playse(SE_ELEVATOR)
+    delay(40)
+    waitse
+    playse(SE_DING_DONG)
+    waitse
+    warp(MAP_POWER_PLANT_ROOF, 0)
+    waitstate
+    releaseall
+    end
+}
+
+movement PowerPlant_ElevatorRoom_Movement_StepOut {
+    walk_down
+}

@@ -4656,6 +4656,30 @@
       "secondary_tileset": "gTileset_GenericBuilding1",
       "border_filepath": "data/layouts/SaffronCity_AbilityChangersHouse_2F/border.bin",
       "blockdata_filepath": "data/layouts/SaffronCity_AbilityChangersHouse_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POWER_PLANT_ELEVATOR_ROOM",
+      "name": "PowerPlant_ElevatorRoom_Layout",
+      "width": 11,
+      "height": 8,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SilphCo",
+      "border_filepath": "data/layouts/PowerPlant_ElevatorRoom/border.bin",
+      "blockdata_filepath": "data/layouts/PowerPlant_ElevatorRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_POWER_PLANT_ROOF",
+      "name": "PowerPlant_Roof_Layout",
+      "width": 18,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_TrainerTower",
+      "border_filepath": "data/layouts/PowerPlant_Roof/border.bin",
+      "blockdata_filepath": "data/layouts/PowerPlant_Roof/map.bin"
     }
   ]
 }

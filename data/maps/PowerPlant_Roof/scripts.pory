@@ -1,0 +1,100 @@
+# The Power Plant roof, reached by the elevator room (plan: docs/owner_notes/2026-12-17_power_plant_zapdos.md).
+# Its tiles are made by dev_scripts/power_plant/build.py. Thunderstorm weather, so battles here are in rain.
+# The way from the elevator runs down the right side, along the bottom and up the middle to ZAPDOS.
+# Three lines of step triggers on the way each stop the player with a thunderclap (VAR_TEMP_1 counts them: 0 -> 3).
+# The ZAPDOS battle is still the original one for now; the boss battle comes next.
+mapscripts PowerPlant_Roof_MapScripts {
+    MAP_SCRIPT_ON_RESUME {
+        if (flag(FLAG_SYS_SPECIAL_WILD_BATTLE)) {
+            call(PowerPlant_EventScript_TryRemoveStaticMon)
+        }
+    }
+    MAP_SCRIPT_ON_TRANSITION {
+        if (flag(FLAG_FOUGHT_ZAPDOS)) {
+            setvar(VAR_TEMP_1, 3)
+        } else {
+            clearflag(FLAG_HIDE_ZAPDOS)
+        }
+    }
+}
+
+script PowerPlant_Roof_EventScript_Thunderclap {
+    setvar(VAR_0x8004, 2)   # vertical pan
+    setvar(VAR_0x8005, 3)   # horizontal pan
+    setvar(VAR_0x8006, 6)   # number of shakes
+    setvar(VAR_0x8007, 2)   # delay between shakes
+    special(ShakeScreen)
+    playse(SE_THUNDER)
+    fadescreenspeed(FADE_TO_WHITE, 0)
+    fadescreenspeed(FADE_FROM_WHITE, 2)
+    waitse
+    return
+}
+
+script PowerPlant_Roof_EventScript_Thunder1 {
+    lockall
+    call(PowerPlant_Roof_EventScript_Thunderclap)
+    msgbox(format("KRA-KOOM!\pLightning struck the roof!"))
+    closemessage
+    setvar(VAR_TEMP_1, 1)
+    releaseall
+    end
+}
+
+script PowerPlant_Roof_EventScript_Thunder2 {
+    lockall
+    call(PowerPlant_Roof_EventScript_Thunderclap)
+    msgbox(format("CRACK!\pThe air is crackling with electricity... The bolts are getting closer!"))
+    closemessage
+    setvar(VAR_TEMP_1, 2)
+    releaseall
+    end
+}
+
+script PowerPlant_Roof_EventScript_Thunder3 {
+    lockall
+    call(PowerPlant_Roof_EventScript_Thunderclap)
+    delay(20)
+    call(PowerPlant_Roof_EventScript_Thunderclap)
+    msgbox(format("BOOOOM!"))
+    closemessage
+    playmoncry(SPECIES_ZAPDOS, CRY_MODE_ENCOUNTER)
+    waitmoncry
+    msgbox(format("Something up ahead let out a piercing cry!"))
+    closemessage
+    setvar(VAR_TEMP_1, 3)
+    releaseall
+    end
+}
+
+script PowerPlant_Roof_EventScript_Zapdos {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    special(QuestLog_CutRecording)
+    lock
+    faceplayer
+    setwildbattle(SPECIES_ZAPDOS, 50)
+    waitse
+    playmoncry(SPECIES_ZAPDOS, CRY_MODE_ENCOUNTER)
+    message(Text_Gyaoo)
+    waitmessage
+    waitmoncry
+    delay(10)
+    playbgm(MUS_ENCOUNTER_GYM_LEADER, 0)
+    waitbuttonpress
+    setflag(FLAG_SYS_SPECIAL_WILD_BATTLE)
+    special(StartLegendaryBattle)
+    waitstate
+    clearflag(FLAG_SYS_SPECIAL_WILD_BATTLE)
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) == B_OUTCOME_WON) {
+        setflag(FLAG_FOUGHT_ZAPDOS)
+        goto(EventScript_RemoveStaticMon)
+    }
+    if (var(VAR_RESULT) == B_OUTCOME_RAN || var(VAR_RESULT) == B_OUTCOME_PLAYER_TELEPORTED) {
+        setvar(VAR_0x8004, SPECIES_ZAPDOS)
+        goto(EventScript_MonFlewAway)
+    }
+    setflag(FLAG_FOUGHT_ZAPDOS)
+    release
+    end
+}

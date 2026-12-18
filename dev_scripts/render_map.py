@@ -15,18 +15,28 @@ def tsdir(name):
             p = f"{repo}/data/tilesets/{kind}/{name}"
             if os.path.isdir(p): return p
     raise SystemExit("no tileset dir for " + name)
+def gfxdir(name, d):
+    # Tilesets such as SilphCo borrow another tileset's tiles and palettes (see src/data/tilesets/headers.h)
+    import re
+    if os.path.exists(f"{d}/tiles.png"): return d
+    h = open(f"{repo}/src/data/tilesets/headers.h").read()
+    m = re.search(r"Tileset " + name + r" =.*?\.tiles = (\w+)", h, re.S)
+    g = open(f"{repo}/src/data/tilesets/graphics.h").read()
+    m = re.search(m.group(1) + r"\[\] = INCBIN_U32\(\"([^\"]*)/tiles\.", g)
+    return f"{repo}/{m.group(1)}"
 P, S = tsdir(L["primary_tileset"]), tsdir(L["secondary_tileset"])
+PG, SG = gfxdir(L["primary_tileset"], P), gfxdir(L["secondary_tileset"], S)
 def pal(f):
     l = open(f).read().split()[3:]
     return [tuple(int(v) for v in l[i:i+3]) for i in range(0, 48, 3)]
-pals = [pal(f"{P}/palettes/{i:02d}.pal") for i in range(7)] + [pal(f"{S}/palettes/{i:02d}.pal") for i in range(7, 13)]
+pals = [pal(f"{PG}/palettes/{i:02d}.pal") for i in range(7)] + [pal(f"{SG}/palettes/{i:02d}.pal") for i in range(7, 13)]
 def tiles(f):
     im = Image.open(f); w, h = im.size; px = im.load(); t = []
     for ty in range(h // 8):
         for tx in range(w // 8):
             t.append([[px[tx*8+x, ty*8+y] & 15 for x in range(8)] for y in range(8)])
     return t
-T = tiles(f"{P}/tiles.png"); T2 = tiles(f"{S}/tiles.png")
+T = tiles(f"{PG}/tiles.png"); T2 = tiles(f"{SG}/tiles.png")
 def mts(f):
     b = open(f, "rb").read(); return [struct.unpack("<8H", b[i:i+16]) for i in range(0, len(b), 16)]
 M = mts(f"{P}/metatiles.bin"); M2 = mts(f"{S}/metatiles.bin")

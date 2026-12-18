@@ -1435,3 +1435,8 @@ Text_TestMsg::
 
 	.include "data/maps/Route5_LocalCardShop/scripts.inc"
 	.include "data/maps/Route5_LocalCardShop/text.inc"
+
+	.include "data/maps/PowerPlant_ElevatorRoom/scripts.inc"
+	.include "data/maps/PowerPlant_ElevatorRoom/text.inc"
+	.include "data/maps/PowerPlant_Roof/scripts.inc"
+	.include "data/maps/PowerPlant_Roof/text.inc"
