@@ -389,6 +389,8 @@ void GoToBagMenu(u8 location, u8 pocket, MainCallback bagCallback)
             sBagMenuDisplay->pocketSwitchMode = 1;
         else if (location == ITEMMENULOCATION_OLD_MAN)
             sBagMenuDisplay->pocketSwitchMode = 2;
+        else if (location == ITEMMENULOCATION_BATTLE && IsBossExhausted())
+            sBagMenuDisplay->pocketSwitchMode = 3; // boss battle: locked to the POKé BALLS pocket, no arrows
         else
             sBagMenuDisplay->pocketSwitchMode = 0;
         for (i = 0; i < 4; i++)
@@ -410,7 +412,10 @@ void CB2_BagMenuFromStartMenu(void)
 
 void CB2_BagMenuFromBattle(void)
 {
-    GoToBagMenu(ITEMMENULOCATION_BATTLE, OPEN_BAG_LAST, SetCB2ToReshowScreenAfterMenu2);
+    if (IsBossExhausted()) // boss battle: only POKé BALLS can be chosen now
+        GoToBagMenu(ITEMMENULOCATION_BATTLE, OPEN_BAG_POKEBALLS, SetCB2ToReshowScreenAfterMenu2);
+    else
+        GoToBagMenu(ITEMMENULOCATION_BATTLE, OPEN_BAG_LAST, SetCB2ToReshowScreenAfterMenu2);
 }
 
 static void CB2_BagMenuRun(void)
@@ -837,6 +842,8 @@ static void CreatePocketScrollArrowPair(void)
 
 static void CreatePocketSwitchArrowPair(void)
 {
+    if (sBagMenuDisplay->pocketSwitchMode == 3)
+        return;
     if (sBagMenuDisplay->pocketSwitchMode == 1)
         sBagMenuDisplay->pocketSwitchArrowsTask = AddScrollIndicatorArrowPair(&sPocketSwitchArrowPairTemplate_Deposit, &gBagMenuState.pocket);
     else
@@ -1197,7 +1204,7 @@ static u8 ProcessPocketSwitchInput(u8 taskId, u8 pocketId)
 {
     u8 lrState;
     u8 lastPocket = POCKET_POKE_BALLS - 1;
-    if (sBagMenuDisplay->pocketSwitchMode == 2)
+    if (sBagMenuDisplay->pocketSwitchMode == 2 || sBagMenuDisplay->pocketSwitchMode == 3)
         return 0;
     if (sBagMenuDisplay->pocketSwitchMode == 1) // depositing in the PC
         lastPocket = POCKET_MEDICINE - 1;

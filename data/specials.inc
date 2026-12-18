@@ -504,4 +504,5 @@ gSpecials::
 	def_special WonderTrade_CreateMon
 	def_special WonderTrade_Finish
 	def_special DoScriptedThunderFlash
+	def_special SetWildMonMovesFromVars
 gSpecialsEnd::

@@ -104,7 +104,12 @@ script PowerPlant_Roof_EventScript_Zapdos {
     special(QuestLog_CutRecording)
     lock
     faceplayer
-    setwildbattle(SPECIES_ZAPDOS, 50)
+    setwildbattle(SPECIES_ZAPDOS, 50, ITEM_LUM_BERRY)
+    setvar(VAR_0x8004, MOVE_THUNDER)
+    setvar(VAR_0x8005, MOVE_DRILL_PECK)
+    setvar(VAR_0x8006, MOVE_DETECT)
+    setvar(VAR_0x8007, MOVE_CHARGE)
+    special(SetWildMonMovesFromVars)
     waitse
     playmoncry(SPECIES_ZAPDOS, CRY_MODE_ENCOUNTER)
     message(Text_Gyaoo)

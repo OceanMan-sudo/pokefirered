@@ -4480,6 +4480,13 @@ BattleScript_BossExhaustedNoBalls::
 	setbyte gBattleOutcome, B_OUTCOME_WON
 	return
 
+@ The player said NO to throwing a ball (B_ACTION_RUN while it is exhausted)
+BattleScript_BossFliesOff::
+	setbyte sGIVEEXP_STATE, 0
+	getexp BS_SCRIPTING
+	setbyte gBattleOutcome, B_OUTCOME_WON
+	end2
+
 BattleScript_BossTooExhausted::
 	printstring STRINGID_BOSSTOOEXHAUSTED
 	waitmessage B_WAIT_TIME_LONG

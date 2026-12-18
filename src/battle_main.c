@@ -3192,7 +3192,8 @@ u8 IsRunningFromBattleImpossible(void)
     gPotentialItemEffectBattler = gActiveBattler;
     if (holdEffect == HOLD_EFFECT_CAN_ALWAYS_RUN
      || (gBattleTypeFlags & BATTLE_TYPE_LINK)
-     || gBattleMons[gActiveBattler].ability == ABILITY_RUN_AWAY)
+     || gBattleMons[gActiveBattler].ability == ABILITY_RUN_AWAY
+     || IsBossExhausted()) // boss battle: "run" is the NO to throwing a ball, and is never blocked
         return BATTLE_RUN_SUCCESS;
     side = GetBattlerSide(gActiveBattler);
     for (i = 0; i < gBattlersCount; i++)
@@ -4510,7 +4511,14 @@ static void HandleAction_Run(void)
     }
     else
     {
-        if (GetBattlerSide(gBattlerAttacker) == B_SIDE_PLAYER)
+        if (GetBattlerSide(gBattlerAttacker) == B_SIDE_PLAYER && IsBossExhausted())
+        {
+            // Boss battle: the player chose not to throw a ball. The boss flies off: EXP, and the battle counts as won
+            gBattleScripting.battler = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
+            gBattlescriptCurrInstr = BattleScript_BossFliesOff;
+            gCurrentActionFuncId = B_ACTION_EXEC_SCRIPT;
+        }
+        else if (GetBattlerSide(gBattlerAttacker) == B_SIDE_PLAYER)
         {
             if (!TryRunFromBattle(gBattlerAttacker)) // failed to run away
             {

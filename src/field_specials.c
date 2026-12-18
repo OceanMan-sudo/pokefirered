@@ -2934,3 +2934,13 @@ void GlitchObjectEventPalette(void)
     CpuCopy16(colors, &gPlttBufferUnfaded[OBJ_PLTT_ID(PALSLOT_NPC_SPECIAL)], sizeof(colors));
     sprite->oam.paletteNum = PALSLOT_NPC_SPECIAL;
 }
+
+// Special: give the Pokémon made by setwildbattle the moves in VAR_0x8004-0x8007 (MOVE_NONE leaves a slot empty),
+// with full PP. Used for the Power Plant roof ZAPDOS boss.
+void SetWildMonMovesFromVars(void)
+{
+    SetMonMoveSlot(&gEnemyParty[0], gSpecialVar_0x8004, 0);
+    SetMonMoveSlot(&gEnemyParty[0], gSpecialVar_0x8005, 1);
+    SetMonMoveSlot(&gEnemyParty[0], gSpecialVar_0x8006, 2);
+    SetMonMoveSlot(&gEnemyParty[0], gSpecialVar_0x8007, 3);
+}

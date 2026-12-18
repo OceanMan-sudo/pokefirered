@@ -243,6 +243,7 @@ extern const u8 gText_LastBallThrowA[];
 extern const u8 gText_LastBallThrowAn[];
 extern const u8 gText_LastBallNoBalls[];
 extern const u8 gText_BossTooStrongToCatch[];
+extern const u8 gText_BossThrowBallPrompt[];
 extern const u8 gText_LastBallBoxFull[];
 extern const u8 gText_Poison[];
 extern const u8 gText_Burn[];

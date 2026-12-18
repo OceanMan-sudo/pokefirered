@@ -53,4 +53,10 @@ How it works in the code: SYSTEMS.md, "Boss battles". In game:
 - No balls in the Bag when it's worn down: the EXP is given at once and the battle ends as a win; afterwards ZAPDOS cries, "ZAPDOS fled into the stormy sky!", and it's gone (`FLAG_FOUGHT_ZAPDOS`). Running after wearing it down does the same, but without EXP.
 - Running before wearing it down: "The ZAPDOS flew away!", it's back on re-entering. Losing: it stays.
 - Not caught: it comes back after every Hall of Fame (`FLAG_CAUGHT_ZAPDOS` stops that). The thunderclaps don't replay (open question).
-- Noted for the owner: at level 50 ZAPDOS knows RAIN DANCE, DETECT, ROOST and DRILL PECK (its level-up list), so no Electric moves. Asked whether to give the boss its own moves.
+- Noted for the owner: at level 50 ZAPDOS knows RAIN DANCE, DETECT, ROOST and DRILL PECK (its level-up list), so no Electric moves. (Owner, 18 December: give it THUNDER, DRILL PECK, DETECT, CHARGE.)
+
+## 18 December: boss battle changes (owner's test)
+The owner beat it first try and called it nearly flawless. Changed at his request:
+- Once worn down to 1 HP it can't be attacked any more: after "The wild ZAPDOS is exhausted!" / "It can't fight any longer!", the action menu is replaced by "Throw a POKé BALL at ZAPDOS?" YES opens the Bag on the POKé BALLS pocket, locked there (B goes back to the question); any ball catches it. NO: it flies off (EXP given, then "ZAPDOS fled into the stormy sky!" after the battle). No balls at all: as before, it flies off straight away.
+- Moves THUNDER, DRILL PECK, DETECT, CHARGE; holds a LUM BERRY.
+- The Bag being usable in this battle is fine (owner): it's a wild battle.

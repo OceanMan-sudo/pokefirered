@@ -121,9 +121,11 @@ static EWRAM_DATA u8 sLastBallState = 0;
 static EWRAM_DATA u8 sLastBallCursor = 0;
 static EWRAM_DATA bool8 sLastBallAsk = FALSE;
 static EWRAM_DATA bool8 sThrowLastBall = FALSE;
+static EWRAM_DATA bool8 sBossBallPrompt = FALSE; // the last-ball prompt is the boss battle's "Throw a POKé BALL?"
 
 static void StartLastBallPrompt(void);
 static void HandleInputLastBallPrompt(void);
+static void StartBossBallPrompt(void);
 
 
 static void (*const sPlayerBufferCommands[CONTROLLER_CMDS_COUNT])(void) =
@@ -2496,6 +2498,9 @@ static void HandleChooseActionAfterDma3(void)
         gBattle_BG0_X = 0;
         gBattle_BG0_Y = 160;
         gBattlerControllerFuncs[gActiveBattler] = HandleInputChooseAction;
+        // Boss battle: once the boss is worn down, the only choice is whether to throw a ball
+        if (IsBossExhausted())
+            StartBossBallPrompt();
     }
 }
 
@@ -3156,6 +3161,20 @@ static void StartLastBallPrompt(void)
     gBattlerControllerFuncs[gActiveBattler] = HandleInputLastBallPrompt;
 }
 
+// Boss battle (IsBossExhausted): "Throw a POKé BALL?" in place of the action menu. YES opens the Bag, locked to the
+// POKé BALLS pocket (B there comes back to this question); NO sends B_ACTION_RUN, which ends the battle with the boss
+// flying off (HandleAction_Run). B does nothing here, so the choice can't be skipped by accident.
+static void StartBossBallPrompt(void)
+{
+    sBossBallPrompt = TRUE;
+    sLastBallAsk = TRUE;
+    BattleStringExpandPlaceholdersToDisplayedString(gText_BossThrowBallPrompt);
+    gBattle_BG0_Y = 0; // show the message box in place of the action menu
+    BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_MSG);
+    sLastBallState = 0;
+    gBattlerControllerFuncs[gActiveBattler] = HandleInputLastBallPrompt;
+}
+
 static void LeaveLastBallPrompt(void)
 {
     BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
@@ -3199,7 +3218,7 @@ static void HandleInputLastBallPrompt(void)
             sLastBallCursor = 1;
             LastBallCursor(TRUE);
         }
-        else if (JOY_NEW(A_BUTTON | B_BUTTON))
+        else if (JOY_NEW(A_BUTTON) || (JOY_NEW(B_BUTTON) && !sBossBallPrompt))
         {
             bool8 yes = JOY_NEW(A_BUTTON) && sLastBallCursor == 0;
 
@@ -3207,7 +3226,14 @@ static void HandleInputLastBallPrompt(void)
             LastBallCursor(FALSE);
             HandleBattleWindow(23, 8, 29, 13, WINDOW_CLEAR);
             CopyBgTilemapBufferToVram(0);
-            if (yes)
+            if (sBossBallPrompt)
+            {
+                sBossBallPrompt = FALSE;
+                BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
+                BtlController_EmitTwoReturnValues(1, yes ? B_ACTION_USE_ITEM : B_ACTION_RUN, 0);
+                PlayerBufferExecCompleted();
+            }
+            else if (yes)
             {
                 // The Bag would take the ball away; do the same here
                 RemoveBagItem(sLastBallItem, 1);

@@ -157,6 +157,7 @@ extern const u8 BattleScript_BossIntro[];
 extern const u8 BattleScript_BossExhausted[];
 extern const u8 BattleScript_BossExhaustedNoBalls[];
 extern const u8 BattleScript_BossTooExhausted[];
+extern const u8 BattleScript_BossFliesOff[];
 extern const u8 BattleScript_DampStopsExplosion[];
 extern const u8 BattleScript_MoveHPDrain_PPLoss[];
 extern const u8 BattleScript_MoveHPDrain[];
