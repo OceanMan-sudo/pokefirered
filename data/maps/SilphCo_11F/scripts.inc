@@ -372,3 +372,11 @@ SilphCo_11F_EventScript_Grunt1::
 	msgbox SilphCo_11F_Text_Grunt1PostBattle, MSGBOX_AUTOCLOSE
 	end
 
+@ Staff and visitors back after the rescue (owner's request, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SilphCo_11F_EventScript_RoofComplainer::
+	msgbox SilphCo_11F_Text_RoofComplainer, MSGBOX_NPC
+	end
+
+SilphCo_11F_EventScript_BoardMember::
+	msgbox SilphCo_11F_Text_BoardMember, MSGBOX_NPC
+	end

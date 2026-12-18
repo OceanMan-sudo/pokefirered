@@ -89,3 +89,30 @@ Owner: a woman fascinated by DITTO asks if the player has one and could give it 
 - Small lines Claude added for these cases: full BAG, wrong POKéMON, only POKéMON, held item that doesn't fit, and talking to DITTO.
 - DITTO can be caught on Route 15 (Lv 25, 5%).
 - Sprite: cut from the owner's Kanto sheet at cell (844, 1032) (`OBJ_EVENT_GFX_DITTO`, 183; palette tag 0x1133, own palette in `PALSLOT_NPC_SPECIAL`, so no other own-palette sprite on 6F).
+
+## More people (18 December)
+
+Owner, after testing everything on 17 December: add people so the floors feel alive (two more on any floor with fewer than three, a few in the lobby), a receptionist at any counter, two people talking about the WONDER TRADE MACHINE (one amazed, one worried about the sparks), a lobby worker glad the music is cheerful again, an 11F worker complaining about the SMASH BROS. on the roof, the 1F guide mentioning the WONDER TRADE (and no more MASTER BALL joke), and someone outside the door after the rescue.
+
+Built (not yet tested). All are hidden by `FLAG_HIDE_SAFFRON_CIVILIANS` until GIOVANNI is beaten, are added at the end of each map's object list (no renumbering), and use plain `MSGBOX_NPC` scripts at the end of each floor's `scripts.inc`.
+
+| Floor | New people (x, y) |
+|---|---|
+| Saffron City | WOMAN (31, 31) by the door: SILPH CO. is back to normal, something new inside |
+| 1F | WORKER music fan (9, 12), LITTLE GIRL at the fountain (17, 15), WONDER TRADE fan from CELADON (29, 12), job seeker (3, 15) |
+| 2F SALES | salesman (19, 15), SILPH SCOPE seller (20, 5) |
+| 3F DESIGN | POKé BALL designer (4, 13), SCIENTIST planning a slide (24, 6) |
+| 4F SHIPPING | backed-up shipper (28, 14), HOENN shipper (32, 18) |
+| 5F RESEARCH | REPORT reviewer (24, 11), evolution SCIENTIST (24, 15) |
+| 7F DEVELOPMENT | receptionist behind the counter (11, 5), talked to from (13, 5), points to the machine; worker worried about the sparks (5, 14) |
+| 8F MEDICINE | FULL RESTORE SCIENTIST (4, 8), POTION taster (25, 12) |
+| 9F LOUNGE | endless lunch break (9, 10), can't sleep (25, 10) |
+| 10F ACCOUNTING | balding man and the repair bill (2, 8), hot tub accountant (15, 15) |
+| 11F BOARDROOM | SMASH BROS. complainer (14, 5), board member and the slogan vote (6, 12) |
+
+1F and 7F are the only floors with a reception counter; 1F already had its receptionist. The PC sound the owner asked for at the WONDER TRADE MACHINE was already there (`SE_PC_ON`, the same as a POKéMON CENTER PC); see the wonder trade notes.
+
+The owner moved the 1F receptionist to (5, 6) and the NURSE to (2, 7), and on 6F the SCIENTIST to (4, 12), the DITTO woman to (7, 4) and her DITTO to (8, 4) (17 December). Only the DITTO script needed a change: it now puts DITTO in front of her at (7, 5) when the player stands on her right.
+
+After version 1.0 (owner, 17 December): the virtual reality battle machine and a rooftop with PIKACHU, JIGGLYPUFF and SMASH BROS. references (both in [TODO.md](../../TODO.md)).
+

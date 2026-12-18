@@ -1,6 +1,6 @@
 # Silph Co. 7F wonder trade (17 December 2026)
 
-**State: built 17 December, not yet tested** (no GBA compiler in Claude's workspace, so the owner's `make` is the first real build). Where the code lives: the wonder trade row in [SYSTEMS.md](../../SYSTEMS.md). Earlier assessment and code findings: [Silph Co. after the Rockets](2026-12-16_silph_co_after_rockets.md#wonder-trade-7f-to-discuss-in-the-next-chat-owner-17-december-nothing-built).
+**State: built and tested by the owner 17 December** (same POKéMON after a reload and evolved results both confirmed; the normal Route 18 trade still to check). Earlier state: built 17 December, not yet tested (no GBA compiler in Claude's workspace, so the owner's `make` is the first real build). Where the code lives: the wonder trade row in [SYSTEMS.md](../../SYSTEMS.md). Earlier assessment and code findings: [Silph Co. after the Rockets](2026-12-16_silph_co_after_rockets.md#wonder-trade-7f-to-discuss-in-the-next-chat-owner-17-december-nothing-built).
 
 ## Owner's rules
 
@@ -87,3 +87,8 @@ Machine at (2, 11), talked to from (2, 12); SCIENTIST at (3, 12). Sounds already
 - The tier 2 and 3 machine lines play on the first trade at that tier (between the sparks and TRADE PARTNER FOUND). A player who first uses it at tier 3 sees only the tier 3 line.
 - Same seed gives the same family, nature, IVs and gender, whatever POKéMON is put in; only the stage depends on the level.
 - NINJASK can come from NINCADA at level 20+ in tier 2 and up (postgame, so it fits the Generation 3 plan).
+
+## After testing (17 December)
+
+- The owner asked for the PC boot sound when the machine starts talking. It already plays `SE_PC_ON`, the same sound as a POKéMON CENTER PC (`EventScript_PC` in `data/scripts/pc.inc`); no change made, waiting for the owner.
+- The owner asked whether results are truly random. Answer: each result comes from the game's random number generator, saved as a seed in `VAR_WONDER_TRADE_SEED` and replaced with a new random one after every trade. There is no fixed list; the seed is only kept until the trade so reloading gives the same result.

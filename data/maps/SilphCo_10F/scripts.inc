@@ -32,3 +32,12 @@ SilphCo_10F_EventScript_Grunt::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_39, SilphCo_10F_Text_GruntIntro, SilphCo_10F_Text_GruntDefeat
 	msgbox SilphCo_10F_Text_GruntPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+@ Staff and visitors back after the rescue (owner's request, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SilphCo_10F_EventScript_HotTubAccountant::
+	msgbox SilphCo_10F_Text_HotTubAccountant, MSGBOX_NPC
+	end
+
+SilphCo_10F_EventScript_RepairBill::
+	msgbox SilphCo_10F_Text_RepairBill, MSGBOX_NPC
+	end

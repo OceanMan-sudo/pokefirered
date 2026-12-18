@@ -34,3 +34,12 @@ SilphCo_2F_EventScript_Grunt2::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_24, SilphCo_2F_Text_Grunt2Intro, SilphCo_2F_Text_Grunt2Defeat
 	msgbox SilphCo_2F_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE
 	end
+
+@ Staff and visitors back after the rescue (owner's request, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SilphCo_2F_EventScript_Salesman::
+	msgbox SilphCo_2F_Text_Salesman, MSGBOX_NPC
+	end
+
+SilphCo_2F_EventScript_ScopeSeller::
+	msgbox SilphCo_2F_Text_ScopeSeller, MSGBOX_NPC
+	end

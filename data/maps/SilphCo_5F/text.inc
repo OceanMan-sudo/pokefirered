@@ -89,3 +89,19 @@ SilphCo_5F_Text_ScientistRocketsGone::
     .string "POKéMON. I just want to study them.\p"
     .string "It's so nice to do research without\n"
     .string "a thug reading over my shoulder.$"
+
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_5F_Text_EvolutionScientist::
+    .string "I'm studying evolution.\p"
+    .string "Some POKéMON used to need a trade\n"
+    .string "to evolve. Now they just… don't.\p"
+    .string "I'd tell you why, but it's\n"
+    .string "classified.\p"
+    .string "Also, I don't know.$"
+
+SilphCo_5F_Text_ReportReviewer::
+    .string "Every POKéMON REPORT goes through\n"
+    .string "twelve reviews before it's printed.\p"
+    .string "By the time one comes out, it's\n"
+    .string "already out of date.\p"
+    .string "That's science!$"

@@ -50,3 +50,16 @@ SilphCo_9F_Text_FloorSign::
 SilphCo_9F_Text_ComeBackAnyTime::
     .string "Feeling better? Come back any time\n"
     .string "you need a rest!$"
+
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_9F_Text_LongLunch::
+    .string "I've been on my lunch break since\n"
+    .string "the ROCKETS left.\p"
+    .string "Nobody's noticed yet.\n"
+    .string "Please don't tell anyone.$"
+
+SilphCo_9F_Text_CantSleep::
+    .string "I came up here for a nap, but I\n"
+    .string "can't sleep.\p"
+    .string "Every time I close my eyes, I see\n"
+    .string "teleporter tiles.$"

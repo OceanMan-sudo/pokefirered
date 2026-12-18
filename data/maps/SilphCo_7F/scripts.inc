@@ -372,3 +372,12 @@ SilphCo_7F_EventScript_WonderTradeScientistTier3::
 	msgbox SilphCo_7F_Text_WonderTradeScientistTier3
 	release
 	end
+
+@ Staff and visitors back after the rescue (owner's request, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SilphCo_7F_EventScript_Receptionist::
+	msgbox SilphCo_7F_Text_Receptionist, MSGBOX_NPC
+	end
+
+SilphCo_7F_EventScript_SparkWorrier::
+	msgbox SilphCo_7F_Text_SparkWorrier, MSGBOX_NPC
+	end

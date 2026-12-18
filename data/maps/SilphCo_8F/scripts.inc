@@ -37,3 +37,12 @@ SilphCo_8F_EventScript_Grunt2::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_36, SilphCo_8F_Text_Grunt2Intro, SilphCo_8F_Text_Grunt2Defeat
 	msgbox SilphCo_8F_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE
 	end
+
+@ Staff and visitors back after the rescue (owner's request, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SilphCo_8F_EventScript_PotionTaster::
+	msgbox SilphCo_8F_Text_PotionTaster, MSGBOX_NPC
+	end
+
+SilphCo_8F_EventScript_FullRestoreScientist::
+	msgbox SilphCo_8F_Text_FullRestoreScientist, MSGBOX_NPC
+	end

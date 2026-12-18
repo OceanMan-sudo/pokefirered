@@ -43,3 +43,19 @@ SilphCo_4F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "4F$"
 
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_4F_Text_BackedUpShipper::
+    .string "Shipping got backed up while the\n"
+    .string "ROCKETS were here.\p"
+    .string "I'm still mailing last month's orders,\n"
+    .string "with an apology note and a free\l"
+    .string "POTION.$"
+
+SilphCo_4F_Text_HoennShipper::
+    .string "We ship POKé BALLS all over the\n"
+    .string "world.\p"
+    .string "Last week, a box went to HOENN by\n"
+    .string "mistake.\p"
+    .string "The customer wrote back to say\n"
+    .string "thanks. Now we have a HOENN\l"
+    .string "customer!$"

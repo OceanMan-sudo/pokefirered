@@ -117,3 +117,20 @@ SilphCo_1F_EventScript_PC::
 SilphCo_1F_EventScript_FloorSign::
 	msgbox SilphCo_1F_Text_FloorSign, MSGBOX_SIGN
 	end
+
+@ Staff and visitors back after the rescue (owner's request, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SilphCo_1F_EventScript_MusicFan::
+	msgbox SilphCo_1F_Text_MusicFan, MSGBOX_NPC
+	end
+
+SilphCo_1F_EventScript_FountainGirl::
+	msgbox SilphCo_1F_Text_FountainGirl, MSGBOX_NPC
+	end
+
+SilphCo_1F_EventScript_WonderTradeFan::
+	msgbox SilphCo_1F_Text_WonderTradeFan, MSGBOX_NPC
+	end
+
+SilphCo_1F_EventScript_JobSeeker::
+	msgbox SilphCo_1F_Text_JobSeeker, MSGBOX_NPC
+	end

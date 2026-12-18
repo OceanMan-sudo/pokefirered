@@ -113,3 +113,11 @@ SaffronCity_Text_HowCanClubNotRecognizeLance::
     .string "He's cool, and yet passionate!\l"
     .string "He's the greatest, LANCE!$"
 
+SaffronCity_Text_SilphCoBackToNormal::
+    .string "Did you hear? SILPH CO. is back\n"
+    .string "to normal!\p"
+    .string "Everyone's gone back to work, and\n"
+    .string "the lobby music is cheerful again.\p"
+    .string "I heard they've got something new\n"
+    .string "in there, too. You should check it\l"
+    .string "out!$"

@@ -57,3 +57,16 @@ SilphCo_8F_Text_ScientistRocketsGone::
     .string "We make medicine to help POKéMON.\n"
     .string "I've never been prouder to come to\l"
     .string "work.$"
+
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_8F_Text_PotionTaster::
+    .string "We're testing a new POTION flavor.\n"
+    .string "The POKéMON hate it.\p"
+    .string "The interns love it, though.\n"
+    .string "We have to lock the fridge now.$"
+
+SilphCo_8F_Text_FullRestoreScientist::
+    .string "The ROCKETS stole a whole crate of\n"
+    .string "FULL RESTORES.\p"
+    .string "I hope they read the label.\n"
+    .string "They're not meant to be drunk.$"

@@ -37,3 +37,16 @@ SilphCo_10F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "10F$"
 
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_10F_Text_HotTubAccountant::
+    .string "The ROCKETS charged everything to\n"
+    .string "SILPH's account.\p"
+    .string "Four hundred POTIONS. Thirty\n"
+    .string "pizzas. One hot tub.\p"
+    .string "We still haven't found the hot tub.$"
+
+SilphCo_10F_Text_RepairBill::
+    .string "Someone has to pay to fix the\n"
+    .string "teleporters.\p"
+    .string "I've run the numbers twice.\n"
+    .string "Both times, I fainted.$"

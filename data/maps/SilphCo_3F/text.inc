@@ -79,3 +79,18 @@ SilphCo_3F_Text_CardTraderAfter::
     .string "deck.\p"
     .string "Finally, I'll be able to win at\n"
     .string "locals!$"
+
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_3F_Text_BallDesigner::
+    .string "I design POKé BALLS. My latest one\n"
+    .string "has an exciting new feature.\p"
+    .string "It's round.\p"
+    .string "I know. Revolutionary.$"
+
+SilphCo_3F_Text_SlideScientist::
+    .string "We're redesigning the building to\n"
+    .string "make it safer.\p"
+    .string "The PRESIDENT wants a slide from\n"
+    .string "11F down to the LOBBY.\p"
+    .string "For emergencies.\n"
+    .string "And for Fridays.$"

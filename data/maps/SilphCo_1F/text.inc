@@ -80,8 +80,12 @@ SilphCo_1F_Text_Guide6F::
 
 SilphCo_1F_Text_Guide7F::
     .string "7F is DEVELOPMENT.\p"
-    .string "That's where the MASTER BALL was\n"
-    .string "made. Not that there ever was one.$"
+    .string "It's home to our newest invention:\n"
+    .string "the WONDER TRADE MACHINE!\p"
+    .string "It trades your POKéMON with\n"
+    .string "TRAINERS far away.\p"
+    .string "It also sparks a little.\n"
+    .string "That's normal. We think.$"
 
 SilphCo_1F_Text_Guide8F::
     .string "8F is the MEDICINE LAB.\p"
@@ -127,3 +131,37 @@ SilphCo_1F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "1F$"
 
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_1F_Text_MusicFan::
+    .string "Do you hear that? Music!\n"
+    .string "Real music!\p"
+    .string "While the ROCKETS were here, they\n"
+    .string "played this creepy, rumbling tune\l"
+    .string "all day long.\p"
+    .string "Now it's back to our usual upbeat\n"
+    .string "song. I hum it at my desk.\p"
+    .string "My coworkers hate it.\n"
+    .string "I don't care!$"
+
+SilphCo_1F_Text_FountainGirl::
+    .string "I threw a coin in the fountain and\n"
+    .string "wished for the bad men to go away.\p"
+    .string "It worked! Now I'm wishing for\n"
+    .string "a PIKACHU.$"
+
+SilphCo_1F_Text_WonderTradeFan::
+    .string "Have you tried the WONDER TRADE\n"
+    .string "MACHINE on 7F?\p"
+    .string "You put in a POKéMON, and BOOM!\n"
+    .string "A totally different one comes out!\p"
+    .string "I came all the way from CELADON.\n"
+    .string "I traded a RATTATA and got…\l"
+    .string "a RATTATA.\p"
+    .string "But it was a DIFFERENT RATTATA!\n"
+    .string "Incredible!$"
+
+SilphCo_1F_Text_JobSeeker::
+    .string "I'm here for a job interview.\p"
+    .string "They asked if I had any experience\n"
+    .string "with hostage situations.\p"
+    .string "I said yes. I start Monday.$"

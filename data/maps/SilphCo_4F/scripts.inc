@@ -38,3 +38,12 @@ SilphCo_4F_EventScript_Grunt2::
 	trainerbattle_single TRAINER_ROCKET_MANTIS_SILPH, SilphCo_4F_Text_Grunt2Intro, SilphCo_4F_Text_Grunt2Defeat
 	msgbox SilphCo_4F_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE
 	end
+
+@ Staff and visitors back after the rescue (owner's request, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SilphCo_4F_EventScript_BackedUpShipper::
+	msgbox SilphCo_4F_Text_BackedUpShipper, MSGBOX_NPC
+	end
+
+SilphCo_4F_EventScript_HoennShipper::
+	msgbox SilphCo_4F_Text_HoennShipper, MSGBOX_NPC
+	end

@@ -293,6 +293,17 @@ IronFist::
 	end
 
 
+# 156 "data/maps/SaffronCity/scripts.pory"
+
+# 157 "data/maps/SaffronCity/scripts.pory"
+@ Outside SILPH CO.'s door after the rescue (owner, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+# 158 "data/maps/SaffronCity/scripts.pory"
+SaffronCity_EventScript_SilphCoFan::
+# 159 "data/maps/SaffronCity/scripts.pory"
+	msgbox SaffronCity_Text_SilphCoBackToNormal, MSGBOX_NPC
+# 160 "data/maps/SaffronCity/scripts.pory"
+	end
+
 SaffronCity_EventScript_AbilityChangerSign_Text_0:
 # 137 "data/maps/SaffronCity/scripts.pory"
 	.string "POKéMON ABILITY CHANGER\p“If you've got COINS, you've got a\nnew ABILITY!”$"

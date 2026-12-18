@@ -74,3 +74,12 @@ SilphCo_3F_EventScript_CardTraderAfter::
 	msgbox SilphCo_3F_Text_CardTraderAfter
 	release
 	end
+
+@ Staff and visitors back after the rescue (owner's request, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SilphCo_3F_EventScript_BallDesigner::
+	msgbox SilphCo_3F_Text_BallDesigner, MSGBOX_NPC
+	end
+
+SilphCo_3F_EventScript_SlideScientist::
+	msgbox SilphCo_3F_Text_SlideScientist, MSGBOX_NPC
+	end

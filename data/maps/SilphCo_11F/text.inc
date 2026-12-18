@@ -172,3 +172,24 @@ SilphCo_11F_Text_SecretaryBackToBusiness::
     .string "story at every meeting.\p"
     .string "In the latest version, you fought\n"
     .string "off two hundred ROCKETS.$"
+
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_11F_Text_RoofComplainer::
+    .string "Do you hear that? Thumping.\n"
+    .string "Crashing. Someone yelling about\l"
+    .string "a FALCON.\p"
+    .string "The SMASH BROS. are making a racket\n"
+    .string "on the roof again!\p"
+    .string "Every week, they show up, knock\n"
+    .string "each other off the edge and leave\l"
+    .string "a mess.\p"
+    .string "And SECURITY says it's not their\n"
+    .string "department!$"
+
+SilphCo_11F_Text_BoardMember::
+    .string "The board is voting on a new\n"
+    .string "company slogan.\p"
+    .string "My idea: “SILPH CO.: Now 100%\n"
+    .string "ROCKET-free!”\p"
+    .string "It's losing to “SILPH CO.: Our\n"
+    .string "teleporters work. Mostly.”$"

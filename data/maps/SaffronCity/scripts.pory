@@ -152,3 +152,10 @@ script IronFist {
     release
     end
 }
+
+raw `
+@ Outside SILPH CO.'s door after the rescue (owner, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SaffronCity_EventScript_SilphCoFan::
+	msgbox SaffronCity_Text_SilphCoBackToNormal, MSGBOX_NPC
+	end
+`

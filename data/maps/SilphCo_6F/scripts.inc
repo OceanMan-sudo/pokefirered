@@ -135,8 +135,9 @@ SilphCo_6F_EventScript_DittoFan::
 	call_if_ne VAR_0x8005, ITEM_NONE, SilphCo_6F_EventScript_DittoHeldItemReturned
 	msgbox SilphCo_6F_Text_GaveDitto
 	closemessage
-	@ DITTO appears on her left, or in front of her if the player is standing there
-	call_if_eq VAR_FACING, DIR_EAST, SilphCo_6F_EventScript_MoveDittoSpot
+	@ DITTO appears on her right (8, 4), or in front of her (7, 5) if the player is standing there
+	@ (owner moved her from (9, 8) to (7, 4) on 17 December)
+	call_if_eq VAR_FACING, DIR_WEST, SilphCo_6F_EventScript_MoveDittoSpot
 	clearflag FLAG_TEMP_2
 	addobject LOCALID_DITTO
 	playmoncry SPECIES_DITTO, CRY_MODE_NORMAL
@@ -147,7 +148,7 @@ SilphCo_6F_EventScript_DittoFan::
 	end
 
 SilphCo_6F_EventScript_MoveDittoSpot::
-	setobjectxyperm LOCALID_DITTO, 9, 9
+	setobjectxyperm LOCALID_DITTO, 7, 5
 	return
 
 SilphCo_6F_EventScript_DittoHeldItemReturned::

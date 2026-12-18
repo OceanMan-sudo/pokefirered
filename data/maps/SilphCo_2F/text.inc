@@ -74,3 +74,18 @@ SilphCo_2F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "2F$"
 
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_2F_Text_Salesman::
+    .string "Sales are way up since the ROCKETS\n"
+    .string "left.\p"
+    .string "Turns out customers don't like being\n"
+    .string "held hostage by their POKé BALL\l"
+    .string "supplier. Who knew?$"
+
+SilphCo_2F_Text_ScopeSeller::
+    .string "I just sold a SILPH SCOPE to a man\n"
+    .string "in LAVENDER who swears his house\l"
+    .string "is haunted.\p"
+    .string "It's a GASTLY. It's been a GASTLY\n"
+    .string "the whole time. He's named it.\p"
+    .string "Still a sale!$"

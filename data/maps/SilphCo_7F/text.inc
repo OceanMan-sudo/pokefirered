@@ -273,3 +273,21 @@ SilphCo_7F_Text_WonderTradeScientistTier3::
     .string "I've never been prouder.\n"
     .string "Of a machine.\p"
     .string "Isn't it wonderful?$"
+
+@ Staff and visitors back after the rescue (18 December 2026)
+SilphCo_7F_Text_Receptionist::
+    .string "Welcome to 7F, DEVELOPMENT!\p"
+    .string "This is where SILPH's newest\n"
+    .string "products are born.\p"
+    .string "Our latest is the WONDER TRADE\n"
+    .string "MACHINE, in the room at the bottom\l"
+    .string "left of this floor.\p"
+    .string "Please give it a try!\n"
+    .string "Just don't touch the sparks.$"
+
+SilphCo_7F_Text_SparkWorrier::
+    .string "Is that machine really safe?\n"
+    .string "It sparks every time it trades!\p"
+    .string "I've asked for a fire extinguisher\n"
+    .string "three times. They sent me a POTION.\p"
+    .string "…I'm keeping it close.$"

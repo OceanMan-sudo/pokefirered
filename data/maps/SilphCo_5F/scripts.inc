@@ -56,3 +56,12 @@ SilphCo_5F_EventScript_Dalton::
 	trainerbattle_single TRAINER_JUGGLER_DALTON, SilphCo_5F_Text_DaltonIntro, SilphCo_5F_Text_DaltonDefeat
 	msgbox SilphCo_5F_Text_DaltonPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+@ Staff and visitors back after the rescue (owner's request, 18 December 2026); hidden by FLAG_HIDE_SAFFRON_CIVILIANS until then
+SilphCo_5F_EventScript_EvolutionScientist::
+	msgbox SilphCo_5F_Text_EvolutionScientist, MSGBOX_NPC
+	end
+
+SilphCo_5F_EventScript_ReportReviewer::
+	msgbox SilphCo_5F_Text_ReportReviewer, MSGBOX_NPC
+	end
