@@ -27,7 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Four Island Icefall Cave Back | Surfing | 30–45 | 1% |
+| Four Island Icefall Cave Back | Surfing | 30–45 | 5% |
 
 - Gift: Silph Co. 7F, level 35
 

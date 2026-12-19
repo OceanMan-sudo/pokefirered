@@ -32,7 +32,7 @@
 | Safari Zone East | Surfing | 28–31 | 10% |
 | Safari Zone North | Surfing | 28–31 | 10% |
 | Safari Zone West | Surfing | 28–31 | 10% |
-| Seafoam Resort | Surfing | 28–31 | 30% |
+| Seafoam Resort | Surfing | 28–31 | 20% |
 
 ## Level-up moves
 

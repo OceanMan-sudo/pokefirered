@@ -29,15 +29,15 @@
 |---|---|---|---|
 | Cerulean City | Surfing | 5–40 | 100% |
 | Cinnabar Island | Surfing | 5–40 | 100% |
-| Five Island | Surfing | 5–40 | 65% |
-| Five Island Meadow | Surfing | 5–40 | 65% |
-| Five Island Memorial Pillar | Surfing | 5–40 | 65% |
-| Five Island Resort Gorgeous | Surfing | 5–40 | 65% |
-| Five Island Water Labyrinth | Surfing | 5–40 | 65% |
-| Four Island Icefall Cave Back | Surfing | 5–45 | 95% |
-| One Island | Surfing | 5–40 | 95% |
-| One Island Kindle Road | Surfing | 5–40 | 95% |
-| One Island Treasure Beach | Surfing | 5–40 | 95% |
+| Five Island | Surfing | 5–40 | 60% |
+| Five Island Meadow | Surfing | 5–40 | 60% |
+| Five Island Memorial Pillar | Surfing | 5–40 | 60% |
+| Five Island Resort Gorgeous | Surfing | 5–40 | 60% |
+| Five Island Water Labyrinth | Surfing | 5–40 | 60% |
+| Four Island Icefall Cave Back | Surfing | 5–45 | 80% |
+| One Island | Surfing | 5–40 | 80% |
+| One Island Kindle Road | Surfing | 5–40 | 80% |
+| One Island Treasure Beach | Surfing | 5–40 | 80% |
 | Pallet Town | Surfing | 5–40 | 100% |
 | Route 10 | Surfing | 5–40 | 100% |
 | Route 11 | Surfing | 5–40 | 100% |
@@ -45,17 +45,17 @@
 | Route 13 | Surfing | 5–40 | 100% |
 | Route 19 | Surfing | 5–40 | 100% |
 | Route 20 | Surfing | 5–40 | 100% |
-| Route 21 North | Surfing | 5–40 | 100% |
-| Route 21 South | Surfing | 5–40 | 100% |
+| Route 21 North | Surfing | 25–40 | 40% |
+| Route 21 South | Surfing | 25–40 | 40% |
 | Route 24 | Surfing | 5–40 | 100% |
 | Route 4 | Surfing | 5–40 | 100% |
 | S.S. Anne Exterior | Surfing | 5–40 | 100% |
-| Seven Island Tanoby Ruins | Surfing | 5–40 | 95% |
-| Seven Island Trainer Tower | Surfing | 5–40 | 95% |
-| Six Island Green Path | Surfing | 5–40 | 95% |
-| Six Island Outcast Island | Surfing | 5–40 | 95% |
-| Six Island Water Path | Surfing | 5–40 | 95% |
-| Three Island Bond Bridge | Surfing | 5–40 | 95% |
+| Seven Island Tanoby Ruins | Surfing | 5–40 | 80% |
+| Seven Island Trainer Tower | Surfing | 5–40 | 80% |
+| Six Island Green Path | Surfing | 5–40 | 80% |
+| Six Island Outcast Island | Surfing | 5–40 | 80% |
+| Six Island Water Path | Surfing | 5–40 | 80% |
+| Three Island Bond Bridge | Surfing | 5–40 | 80% |
 | Vermilion City | Surfing | 5–40 | 100% |
 
 ## Level-up moves

@@ -27,8 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Surfing | 40–55 | 35% |
-| Cerulean Cave B1F | Surfing | 50–65 | 35% |
+| Cerulean Cave 1F | Surfing | 40–55 | 40% |
+| Cerulean Cave B1F | Surfing | 50–65 | 40% |
 | Route 12 | Grass | 26–30 | 20% |
 | Route 13 | Grass | 24–28 | 20% |
 | Route 6 | Grass | 19 | 1% |
@@ -36,8 +36,8 @@
 | Safari Zone East | Surfing | 28–31 | 10% |
 | Safari Zone North | Surfing | 28–31 | 10% |
 | Safari Zone West | Surfing | 28–31 | 10% |
-| Three Island Berry Forest | Surfing | 35–40 | 5% |
-| Two Island Cape Brink | Surfing | 35–40 | 5% |
+| Three Island Berry Forest | Surfing | 35–40 | 20% |
+| Two Island Cape Brink | Surfing | 35–40 | 20% |
 
 ## Level-up moves
 

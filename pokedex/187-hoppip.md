@@ -28,13 +28,13 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Five Island | Surfing | 5–15 | 30% |
+| Five Island | Surfing | 5–15 | 20% |
 | Five Island Meadow | Grass | 10–15 | 15% |
-| Five Island Meadow | Surfing | 5–15 | 30% |
+| Five Island Meadow | Surfing | 5–15 | 20% |
 | Five Island Memorial Pillar | Grass | 6–16 | 100% |
-| Five Island Memorial Pillar | Surfing | 5–15 | 30% |
-| Five Island Resort Gorgeous | Surfing | 5–15 | 30% |
-| Five Island Water Labyrinth | Surfing | 5–15 | 30% |
+| Five Island Memorial Pillar | Surfing | 5–15 | 20% |
+| Five Island Resort Gorgeous | Surfing | 5–15 | 20% |
+| Five Island Water Labyrinth | Surfing | 5–15 | 20% |
 | Route 2 | Grass | 6 | 10% |
 | Route 22 | Grass | 2 | 10% |
 | Route 7 | Grass | 18–20 | 20% |

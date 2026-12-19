@@ -31,12 +31,12 @@
 | Four Island Icefall Cave B1F | Grass | 45 | 10% |
 | Four Island Icefall Cave Back | Grass | 43–47 | 40% |
 | Four Island Icefall Cave Entrance | Grass | 43–47 | 40% |
-| Four Island Icefall Cave Entrance | Surfing | 5–35 | 60% |
+| Four Island Icefall Cave Entrance | Surfing | 5–35 | 40% |
 | Seafoam Islands 1F | Grass | 27–28 | 30% |
 | Seafoam Islands B1F | Grass | 27–28 | 30% |
 | Seafoam Islands B2F | Grass | 30 | 30% |
-| Seafoam Islands B3F | Surfing | 25–30 | 30% |
-| Seafoam Islands B4F | Surfing | 25–30 | 30% |
+| Seafoam Islands B3F | Surfing | 25–30 | 20% |
+| Seafoam Islands B4F | Surfing | 25–30 | 20% |
 
 - In-game trade for Marill
 - In-game trade for Ponyta

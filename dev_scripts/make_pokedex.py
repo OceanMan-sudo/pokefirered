@@ -247,7 +247,8 @@ def evo_method(kind, param):
 
 # ---------- locations ----------
 LAND = [20, 20, 10, 10, 10, 10, 5, 5, 4, 4, 1, 1]
-WATER = [60, 30, 5, 4, 1]
+WATER = [40, 20, 20, 15, 5]  # surfing (changed 19 December 2026)
+ROCK = [60, 30, 5, 4, 1]
 FISH = {"Old Rod": [70, 30], "Good Rod": [60, 20, 20], "Super Rod": [40, 40, 15, 4, 1]}
 
 
@@ -294,7 +295,7 @@ for grp in wild["wild_encounter_groups"]:
             for sp, label, lo, hi, pct in SAFARI_WATER:
                 add_loc(WILD, sp, place, label, lo, hi, pct)
         for field, rates, label in [("land_mons", LAND, "Grass"), ("water_mons", WATER, "Surfing"),
-                                    ("rock_smash_mons", WATER, "Rock Smash")]:
+                                    ("rock_smash_mons", ROCK, "Rock Smash")]:
             if field in enc:
                 for i, mon in enumerate(enc[field]["mons"]):
                     add_loc(WILD, mon["species"].replace("SPECIES_", ""), place, label,

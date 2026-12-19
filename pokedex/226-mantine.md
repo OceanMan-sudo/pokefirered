@@ -27,7 +27,9 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Seafoam Resort | Surfing | 21–55 | 10% |
+| Route 21 North | Surfing | 37–40 | 5% |
+| Route 21 South | Surfing | 37–40 | 5% |
+| Seafoam Resort | Surfing | 21–55 | 40% |
 
 ## Level-up moves
 

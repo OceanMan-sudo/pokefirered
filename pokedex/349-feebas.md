@@ -28,7 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Fuchsia City | Super Rod | 20 | 1% |
-| Fuchsia City | Surfing | 20 | 1% |
+| Fuchsia City | Surfing | 20 | 5% |
 
 ## Level-up moves
 

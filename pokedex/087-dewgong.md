@@ -29,9 +29,9 @@
 |---|---|---|---|
 | Four Island Icefall Cave Back | Grass | 49–53 | 20% |
 | Four Island Icefall Cave Entrance | Grass | 49–53 | 20% |
-| Four Island Icefall Cave Entrance | Surfing | 35–40 | 5% |
-| Seafoam Islands B3F | Surfing | 30–40 | 10% |
-| Seafoam Islands B4F | Surfing | 30–40 | 10% |
+| Four Island Icefall Cave Entrance | Surfing | 35–40 | 20% |
+| Seafoam Islands B3F | Surfing | 30–40 | 40% |
+| Seafoam Islands B4F | Surfing | 30–40 | 40% |
 
 ## Level-up moves
 

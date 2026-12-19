@@ -27,21 +27,23 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Five Island | Surfing | 35–40 | 5% |
-| Five Island Meadow | Surfing | 35–40 | 5% |
-| Five Island Memorial Pillar | Surfing | 35–40 | 5% |
-| Five Island Resort Gorgeous | Surfing | 35–40 | 5% |
-| Five Island Water Labyrinth | Surfing | 35–40 | 5% |
-| Four Island Icefall Cave Back | Surfing | 35–45 | 4% |
-| One Island | Surfing | 35–40 | 5% |
-| One Island Kindle Road | Surfing | 35–40 | 5% |
-| One Island Treasure Beach | Surfing | 35–40 | 5% |
-| Seven Island Tanoby Ruins | Surfing | 35–40 | 5% |
-| Seven Island Trainer Tower | Surfing | 35–40 | 5% |
-| Six Island Green Path | Surfing | 35–40 | 5% |
-| Six Island Outcast Island | Surfing | 35–40 | 5% |
-| Six Island Water Path | Surfing | 35–40 | 5% |
-| Three Island Bond Bridge | Surfing | 35–40 | 5% |
+| Five Island | Surfing | 35–40 | 20% |
+| Five Island Meadow | Surfing | 35–40 | 20% |
+| Five Island Memorial Pillar | Surfing | 35–40 | 20% |
+| Five Island Resort Gorgeous | Surfing | 35–40 | 20% |
+| Five Island Water Labyrinth | Surfing | 35–40 | 20% |
+| Four Island Icefall Cave Back | Surfing | 35–45 | 15% |
+| One Island | Surfing | 35–40 | 20% |
+| One Island Kindle Road | Surfing | 35–40 | 20% |
+| One Island Treasure Beach | Surfing | 35–40 | 20% |
+| Route 21 North | Surfing | 37–40 | 20% |
+| Route 21 South | Surfing | 37–40 | 20% |
+| Seven Island Tanoby Ruins | Surfing | 35–40 | 20% |
+| Seven Island Trainer Tower | Surfing | 35–40 | 20% |
+| Six Island Green Path | Surfing | 35–40 | 20% |
+| Six Island Outcast Island | Surfing | 35–40 | 20% |
+| Six Island Water Path | Surfing | 35–40 | 20% |
+| Three Island Bond Bridge | Surfing | 35–40 | 20% |
 
 ## Level-up moves
 

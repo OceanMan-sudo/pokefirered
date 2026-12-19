@@ -27,11 +27,11 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Surfing | 5–40 | 99% |
+| Celadon City | Surfing | 5–40 | 95% |
 | Cerulean Cave 1F | Super Rod | 15–35 | 5% |
-| Cerulean Cave 1F | Surfing | 30–50 | 65% |
+| Cerulean Cave 1F | Surfing | 30–50 | 60% |
 | Cerulean Cave B1F | Super Rod | 15–25 | 4% |
-| Cerulean Cave B1F | Surfing | 40–60 | 65% |
+| Cerulean Cave B1F | Surfing | 40–60 | 60% |
 | Cerulean City | Grass | 15–17 | 35% |
 | Cerulean City | Super Rod | 25–35 | 1% |
 | Cinnabar Island | Super Rod | 25–35 | 1% |
@@ -42,12 +42,12 @@
 | Five Island Resort Gorgeous | Super Rod | 25–35 | 1% |
 | Five Island Water Labyrinth | Super Rod | 25–35 | 1% |
 | Four Island | Super Rod | 15–35 | 5% |
-| Four Island | Surfing | 5–35 | 30% |
+| Four Island | Surfing | 5–35 | 20% |
 | Four Island Icefall Cave Back | Grass | 41 | 5% |
 | Four Island Icefall Cave Back | Super Rod | 25–35 | 1% |
 | Four Island Icefall Cave Entrance | Grass | 41 | 5% |
 | Four Island Icefall Cave Entrance | Super Rod | 15–35 | 5% |
-| Four Island Icefall Cave Entrance | Surfing | 5–35 | 30% |
+| Four Island Icefall Cave Entrance | Surfing | 5–35 | 20% |
 | One Island | Super Rod | 25–35 | 1% |
 | One Island Kindle Road | Super Rod | 25–35 | 1% |
 | One Island Treasure Beach | Super Rod | 25–35 | 1% |
@@ -89,10 +89,10 @@
 | Six Island Water Path | Grass | 41 | 5% |
 | Six Island Water Path | Super Rod | 25–35 | 1% |
 | Three Island Berry Forest | Super Rod | 15–35 | 5% |
-| Three Island Berry Forest | Surfing | 5–40 | 95% |
+| Three Island Berry Forest | Surfing | 5–40 | 80% |
 | Three Island Bond Bridge | Super Rod | 25–35 | 1% |
 | Two Island Cape Brink | Super Rod | 15–35 | 5% |
-| Two Island Cape Brink | Surfing | 5–40 | 95% |
+| Two Island Cape Brink | Surfing | 5–40 | 80% |
 | Vermilion City | Super Rod | 25–35 | 1% |
 | Viridian City | Super Rod | 15–35 | 5% |
 | Viridian City | Surfing | 20–40 | 100% |
