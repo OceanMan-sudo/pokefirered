@@ -232,7 +232,7 @@
 #define FLAG_BOUGHT_PRIZE_SHUCKLE 0x0D6 // was FLAG_0x0D6: Celadon Game Corner prize room: SHUCKLE bought
 #define FLAG_BOUGHT_PRIZE_WOBBUFFET 0x0D7 // was FLAG_0x0D7: Celadon Game Corner prize room: WOBBUFFET bought
 #define FLAG_BOUGHT_PRIZE_PORYGON 0x0D8 // was FLAG_0x0D8: Celadon Game Corner prize room: PORYGON bought
-#define FLAG_TUTOR_SHADOW_CLAW 0x0D9 // was FLAG_0x0D9: Shadow Claw tutor has taught it (tutor not placed yet); unlocks it at the Game Corner prize room
+#define FLAG_TUTOR_SHADOW_CLAW 0x0D9 // was FLAG_0x0D9: Shadow Claw tutor (Pokémon Tower 1F CHANNELER, 19 December) has taught it; unlocks it at the Game Corner prize room
 #define FLAG_JACKPOT_CARD_MATCH 0x0DA // was FLAG_0x0DA: Celadon Game Corner: CARD MATCH jackpot hit (gambler quest)
 #define FLAG_JACKPOT_HIGHER_OR_LOWER 0x0DB // was FLAG_0x0DB: Celadon Game Corner: HIGHER OR LOWER jackpot hit (gambler quest)
 #define FLAG_JACKPOT_LUCKY_NINE 0x0DC // was FLAG_0x0DC: Celadon Game Corner: LUCKY NINE jackpot hit (gambler quest)

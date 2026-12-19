@@ -181,7 +181,7 @@ TUTOR_PLACES = {
     "EXPLOSION": "Mt. Ember; Celadon Game Corner prize room (coins, after the tutor)", "BODY_SLAM": "Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor)", "SWORDS_DANCE": "Viridian City; Celadon Game Corner prize room (coins, after the tutor)",
     "FIRE_PUNCH": "Route 15, House of Elements", "ICE_PUNCH": "Route 15, House of Elements",
     "THUNDER_PUNCH": "Route 15, House of Elements",
-    "ICY_WIND": "Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor)", "SHADOW_CLAW": "Not implemented (Celadon Game Corner prize room once a tutor teaches it)",
+    "ICY_WIND": "Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor)", "SHADOW_CLAW": "Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor)",
     "WILD_CHARGE": "Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor)",
     "SEED_BOMB": "Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor)", "FOCUS_BLAST": "Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor)",
     "TAILWIND": "Route 14, ROOST CAFE (YOUNGSTER)",

@@ -88,7 +88,7 @@
 | Counter | Fighting | Physical | — | 100 | Not implemented |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
-| Shadow Claw | Ghost | Physical | 70 | 100 | Not implemented (Celadon Game Corner prize room once a tutor teaches it) |
+| Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

@@ -2,7 +2,7 @@
 
 Documentation only. Built from the game files on 5 December 2026, updated 6 December (Celadon Body Slam, Celadon Seed Bomb) and 8 December (Game Corner prize room; light check: tutor constants in `include/constants/party_menu.h`, tutor scripts in `data/scripts/move_tutors.inc` and the maps that use them). Rows follow the tutor numbers; the vanilla columns are FireRed's original tutors.
 
-**Repeat tutor (8 December):** the right cashier in the Celadon Game Corner prize room teaches a move again for COINS once its own tutor below has taught it: 300 Metronome, Mimic, Seismic Toss; 500 Mega Punch, Substitute; 1,000 Body Slam, Focus Blast, Icy Wind, Seed Bomb, Shadow Claw; 2,000 Double-Edge, Mega Kick, Rock Slide, Swords Dance, Wild Charge; 5,000 Explosion. Not there: the three punches (already repeatable), Thunder Wave (now TM20) and the Two Island starter moves. Shadow Claw appears once its future tutor sets `FLAG_TUTOR_SHADOW_CLAW`. Rows marked "+ prize room" below.
+**Repeat tutor (8 December):** the right cashier in the Celadon Game Corner prize room teaches a move again for COINS once its own tutor below has taught it: 300 Metronome, Mimic, Seismic Toss; 500 Mega Punch, Substitute; 1,000 Body Slam, Focus Blast, Icy Wind, Seed Bomb, Shadow Claw; 2,000 Double-Edge, Mega Kick, Rock Slide, Swords Dance, Wild Charge; 5,000 Explosion. Not there: the three punches (already repeatable), Thunder Wave (now TM20) and the Two Island starter moves. Shadow Claw appears once the Pokémon Tower CHANNELER has taught it (`FLAG_TUTOR_SHADOW_CLAW`). Rows marked "+ prize room" below.
 
 | Current Tutor Move | Current Location | Vanilla Tutor Move | Vanilla Location |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Substitute | Fuchsia City + prize room | Substitute | Fuchsia City |
 | Icy Wind | Route 25 (beat every trainer) + prize room | — | — |
 | Focus Blast | Route 13 BLACK BELT at (45, 13), beat the nine maze trainers (9 December; was the Saffron Dojo) + prize room | — | — |
-| Shadow Claw | Not implemented (Route 8 tutor removed 6 December; to be placed elsewhere; its tutor must set `FLAG_TUTOR_SHADOW_CLAW` for the prize room) | — | — |
+| Shadow Claw | Pokémon Tower 1F, the freed CHANNELER at (12, 2), after MR. FUJI is rescued, once (`FLAG_TUTOR_SHADOW_CLAW`; 19 December) + prize room | — | — |
 | Seed Bomb | Celadon City, old man behind the pond (was the Route 13 reward until 6 December; that NPC needs a new prize) + prize room | — | — |
 | Wild Charge | Route 8, OFFICER JENNY (beat her five POLICEMEN) + prize room | — | — |
 | Tailwind | Route 14, ROOST CAFE YOUNGSTER at (2, 2), once (`FLAG_TUTOR_TAILWIND`; 10 December). Not in the prize room yet | — | — |

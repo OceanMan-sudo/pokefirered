@@ -402,9 +402,10 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
   - Egg move tutor: teaches the egg moves of the Pokémon's first stage, through the relearner's menu.
 - **Route rewards:** an NPC rewards beating every trainer on a route. Each teaches its move once:
   - Route 25: a Cooltrainer at the west end, beside the bottom bush by the hedge, teaches Icy Wind.
-  - Route 8: OFFICER JENNY (with her GROWLITHE) near the Lavender end teaches Wild Charge once her five POLICEMEN on the route are beaten (other trainers do not count). She says how many are left. Shadow Claw has no tutor for now.
+  - Route 8: OFFICER JENNY (with her GROWLITHE) near the Lavender end teaches Wild Charge once her five POLICEMEN on the route are beaten (other trainers do not count). She says how many are left. Shadow Claw is now taught by the Pokémon Tower 1F CHANNELER (below).
   - Route 13: a Black Belt by the water (45, 13) teaches Focus Blast once the nine trainers of the fence maze are beaten (Sheila, Lola, Victor, Gwen, Perry, Jared, Robert, and Route 14's Mitch and Carter). He says how many are left; afterwards he fires Focus Blast at the sea and misses ("some call it FOCUS MISS").
   - Viridian Forest: a Bug Catcher in the north gatehouse (to Pewter), by the forest door, gives a SILVER POWDER (an item, not a move) once all five Bug Catchers in the forest are beaten. He says how many are left.
+- **Pokémon Tower 1F:** after MR. FUJI is rescued, a CHANNELER freed from the ghosts' possession stands against the back wall (12, 2) and teaches Shadow Claw once as a thank you (19 December).
 - **Route 15 House of Elements:** Ice Punch, Fire Punch and Thunder Punch tutors, unlimited use. Compatibility follows newer official games (89 Pokémon for Fire Punch, 104 for Ice Punch, 109 for Thunder Punch).
 
 ## Items and shops

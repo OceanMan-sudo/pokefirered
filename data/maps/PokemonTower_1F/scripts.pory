@@ -5,7 +5,14 @@ PokemonTower_1F_MapScripts::
 
 PokemonTower_1F_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_POKEMON_TOWER_1F
+	call_if_unset FLAG_RESCUED_MR_FUJI, PokemonTower_1F_EventScript_HideShadowClawTutor
 	end
+
+@ The freed CHANNELER (Shadow Claw tutor) only appears once MR. FUJI is rescued (19 December).
+@ FLAG_TEMP_1 is cleared on every map load, so set it here to hide her before that.
+PokemonTower_1F_EventScript_HideShadowClawTutor::
+	setflag FLAG_TEMP_1
+	return
 
 PokemonTower_1F_EventScript_Channeler::
 	msgbox PokemonTower_1F_Text_SenseSpiritsUpToMischief, MSGBOX_NPC
@@ -43,5 +50,31 @@ PokemonTower_1F_EventScript_OldMan::
 
 PokemonTower_1F_EventScript_WorkerF::
 	msgbox PokemonTower_1F_Text_ErectedInMemoryOfDeadMons, MSGBOX_NPC
+	end
+
+PokemonTower_1F_EventScript_ShadowClawTutor::
+	lock
+	faceplayer
+	goto_if_set FLAG_TUTOR_SHADOW_CLAW, PokemonTower_1F_EventScript_ShadowClawTaught
+	msgbox PokemonTower_1F_Text_ShadowClawTeach, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PokemonTower_1F_EventScript_ShadowClawDeclined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, PokemonTower_1F_EventScript_ShadowClawDeclined
+	msgbox PokemonTower_1F_Text_ShadowClawWhichMon
+	setvar VAR_0x8005, MOVETUTOR_SHADOW_CLAW
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, PokemonTower_1F_EventScript_ShadowClawDeclined
+	setflag FLAG_TUTOR_SHADOW_CLAW
+	goto PokemonTower_1F_EventScript_ShadowClawTaught
+	end
+
+PokemonTower_1F_EventScript_ShadowClawDeclined::
+	msgbox PokemonTower_1F_Text_ShadowClawDeclined
+	release
+	end
+
+PokemonTower_1F_EventScript_ShadowClawTaught::
+	msgbox PokemonTower_1F_Text_ShadowClawTaught
+	release
 	end
 `

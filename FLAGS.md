@@ -80,7 +80,7 @@ Free and checked (14 December 2026): `FLAG_0x10A` and up (check before using the
 | 0x0D6 | `FLAG_BOUGHT_PRIZE_SHUCKLE` (was `FLAG_0x0D6`) | Celadon Game Corner prize room: SHUCKLE bought |
 | 0x0D7 | `FLAG_BOUGHT_PRIZE_WOBBUFFET` (was `FLAG_0x0D7`) | Celadon Game Corner prize room: WOBBUFFET bought |
 | 0x0D8 | `FLAG_BOUGHT_PRIZE_PORYGON` (was `FLAG_0x0D8`) | Celadon Game Corner prize room: PORYGON bought |
-| 0x0D9 | `FLAG_TUTOR_SHADOW_CLAW` (was `FLAG_0x0D9`) | Set by the future Shadow Claw tutor (not placed yet); unlocks Shadow Claw at the Game Corner prize room tutor |
+| 0x0D9 | `FLAG_TUTOR_SHADOW_CLAW` (was `FLAG_0x0D9`) | Set by the Shadow Claw tutor (Pokémon Tower 1F CHANNELER, 19 December); unlocks Shadow Claw at the Game Corner prize room tutor |
 | 0x0DA | `FLAG_JACKPOT_CARD_MATCH` (was `FLAG_0x0DA`) | Celadon Game Corner: CARD MATCH jackpot hit (gambler quest) |
 | 0x0DB | `FLAG_JACKPOT_HIGHER_OR_LOWER` (was `FLAG_0x0DB`) | Celadon Game Corner: HIGHER OR LOWER jackpot hit (gambler quest) |
 | 0x0DC | `FLAG_JACKPOT_LUCKY_NINE` (was `FLAG_0x0DC`) | Celadon Game Corner: LUCKY NINE jackpot hit (gambler quest) |

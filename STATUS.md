@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Choosing the next area**: Route 21 (south of Pallet) or Routes 19–20 (south of Fuchsia), both on the way to Cinnabar. |
-| Next step | Owner picks the route (19 December). Quick retest: the boss music now keeps playing when ZAPDOS is worn down. Still to test from Saffron: the pre-GIOVANNI Silph Co. check ([TODO.md](TODO.md#waiting-to-be-tested)). |
+| Next step | Owner tests the **Shadow Claw tutor** (Pokémon Tower 1F, after MR. FUJI; [steps](TODO.md#waiting-to-be-tested)) and the boss music change, then picks the next route: Route 21 or Routes 19–20 (19 December). Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 
 ## Learnset progress
@@ -42,7 +42,7 @@
 - Passed 29 November: route rewards, Pikachu's Lightning Rod, both QoL rounds and their follow-ups, and the helper NPCs.
 - New 30 November: Pewter City grass levels, the Viridian school teacher on break and the playthrough fixes (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
 - New 1 December: EV berries, PREMIER BALL bonus, the R button last-ball throw, the POKéDEX START/SELECT buttons, and the 1 December afternoon batch (fossil evolution levels, PC order, Rapid Spin, Pewter picnicker and museum old man, HOPPIP line sprites) (QUICK BALL and BASE STATS passed) (steps in [TODO.md](TODO.md#waiting-to-be-tested)).
-- Passed 6 December: Route 8 trainers, OFFICER JENNY and the POLICEMAN VS SEEKER frame. Passed 6 December: the Route 8 farmhouse. Passed 6 December: MOO MOO MEADOWS. New 6 December: Route 7 and Route 8 grass tables, the MILTANK and TAUROS farm sprites and the MOO MOO MEADOWS follow-ups and OFFICER JENNY / GROWLITHE (steps in [TODO.md](TODO.md#waiting-to-be-tested)). Shadow Claw has no tutor until a new home is picked.
+- Passed 6 December: Route 8 trainers, OFFICER JENNY and the POLICEMAN VS SEEKER frame. Passed 6 December: the Route 8 farmhouse. Passed 6 December: MOO MOO MEADOWS. New 6 December: Route 7 and Route 8 grass tables, the MILTANK and TAUROS farm sprites and the MOO MOO MEADOWS follow-ups and OFFICER JENNY / GROWLITHE (steps in [TODO.md](TODO.md#waiting-to-be-tested)). Shadow Claw now has its tutor on Pokémon Tower 1F (19 December).
 - Passed 9 December: the Pokémon Tower rework. Passed 9 December: the 7F doppelganger, BUG-21, 7F follow-ups, MAROWAK TM45.
 - Passed 5 December: Lavender first changes (Pokémon Tower rival, basement gone) and the debug menu rival battles.
 - Passed 5 December: Routes 9 and 10 and Rock Tunnel. New: Rock Tunnel levels +1, KINDLERs JESSE and TILL, HIKER ROCK, BRENT's line, Route 9 Cut tree stays cut, Charmander line Fire Punch for Dragon Breath.
