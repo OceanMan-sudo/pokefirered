@@ -23057,9 +23057,9 @@
                 "species": "SPECIES_GOLDEEN"
               },
               {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_FEEBAS"
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_GOLDEEN"
               }
             ]
           },

@@ -47,7 +47,7 @@
 | Fuchsia City | Good Rod | 5–15 | 100% |
 | Fuchsia City | Old Rod | 5–10 | 100% |
 | Fuchsia City | Super Rod | 15–40 | 99% |
-| Fuchsia City | Surfing | 20–40 | 95% |
+| Fuchsia City | Surfing | 20–40 | 100% |
 | One Island | Old Rod | 5 | 70% |
 | One Island Kindle Road | Old Rod | 5 | 70% |
 | One Island Treasure Beach | Old Rod | 5 | 70% |

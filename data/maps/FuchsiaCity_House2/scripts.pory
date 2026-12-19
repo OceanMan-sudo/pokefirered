@@ -4,7 +4,7 @@ FuchsiaCity_House2_MapScripts::
 `
 
 # ---- Fishing guru (13 December 2026). The GOOD ROD now comes from Vermilion, so he hints at the rare
-# FEEBAS in the pond outside (Fuchsia water: 99% GOLDEEN, 1% FEEBAS) and gives 10 DIVE BALLS once one is caught.
+# FEEBAS in the pond outside (Fuchsia fishing: 1% FEEBAS with the SUPER ROD; not found by surfing since 19 December 2026) and gives 10 DIVE BALLS once one is caught.
 script FuchsiaCity_House2_EventScript_FishingGurusBrother {
     lock
     faceplayer
