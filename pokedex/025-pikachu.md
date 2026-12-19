@@ -28,7 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Power Plant | Grass | 24 | 10% |
+| Power Plant | Grass | 32–34 | 10% |
 | Viridian Forest | Grass | 3–5 | 5% |
 
 ## Level-up moves

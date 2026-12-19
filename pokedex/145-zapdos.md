@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-- Battle: Power Plant, level 50
+- Battle: Power Plant Roof, level 50
 
 ## Level-up moves
 

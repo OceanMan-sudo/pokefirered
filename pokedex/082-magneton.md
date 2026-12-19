@@ -30,7 +30,7 @@
 | Cerulean Cave 1F | Grass | 49 | 20% |
 | Cerulean Cave 2F | Grass | 52 | 10% |
 | Cerulean Cave B1F | Grass | 55 | 10% |
-| Power Plant | Grass | 31–34 | 10% |
+| Power Plant | Grass | 36–38 | 10% |
 
 ## Level-up moves
 

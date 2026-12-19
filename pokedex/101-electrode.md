@@ -31,7 +31,7 @@
 | Cerulean Cave 2F | Grass | 61 | 4% |
 | Cerulean Cave B1F | Grass | 64 | 4% |
 
-- Battle: Power Plant, level 34
+- Battle: Power Plant, level 40
 - In-game trade for Raichu
 
 ## Level-up moves

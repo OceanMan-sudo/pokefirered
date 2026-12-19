@@ -27,7 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Power Plant | Grass | 30–35 | 10% |
+| Power Plant | Grass | 36–38 | 10% |
 
 ## Level-up moves
 
