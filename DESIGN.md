@@ -620,7 +620,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Pokemon Tower 5F | **Grass/floor:** Gastly 16–19, Misdreavus 13–17, Noctowl 18, Haunter 20, Cubone 15–17 |
 | Pokemon Tower 6F | **Grass/floor:** Gastly 16–18, Misdreavus 14–19, Haunter 21–23, Cubone 17–19 |
 | Pokemon Tower 7F | **Grass/floor:** Gastly 16–18, Misdreavus 15–19, Haunter 23–25, Cubone 17–19 |
-| Power Plant | **Grass/floor:** Voltorb 22–25, Magnemite 22–25, Muk 29, Pikachu 24, Magneton 31–34, Electabuzz 30–35 |
+| Power Plant | **Grass/floor:** Voltorb 32–34, Magnemite 32–34, Pikachu 32–34, Muk 36–38, Magneton 36–38, Electabuzz 36–38 (19 December). ELECTRODE item balls: level 40 |
 | Mt Ember Exterior | **Grass/floor:** Numel 30–33, Meditite 30–34, Medicham 39, Trapinch 33, Vibrava 36, Camerupt 42<br>**Rock Smash:** Geodude 5–30, Graveler 25–40 |
 | Mt Ember Summit Path 1F | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39 |
 | Mt Ember Summit Path 2F | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39<br>**Rock Smash:** Geodude 5–30, Graveler 25–40 |
