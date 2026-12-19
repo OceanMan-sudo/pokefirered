@@ -2028,7 +2028,6 @@ static void Cmd_datahpupdate(void)
         // Boss battle: worn down. With a ball it can now be caught; with none, the player gets the EXP and the battle ends
         gBattleStruct->bossExhausted = TRUE;
         FlagSet(FLAG_BOSS_EXHAUSTED);
-        FadeOutBGM(4); // the music fades to silence for the "Throw a POKé BALL?" moment
         gBattleScripting.battler = gActiveBattler;
         BattleScriptPushCursor();
         if (IsBagPocketNonEmpty(POCKET_POKE_BALLS))

@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Power Plant**: the owner's five trainers (2 ENGINEERS, 3 Oblivion-quoting POLICEMEN), OFFICER JENNY on a now-rainy Route 10, FULL RESTORE in place of TM25 and TM25 THUNDER on the roof, wild levels raised to 32–38 with level 40 ELECTRODE, all built 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md#19-december-electricians-officers-and-items)). ZAPDOS roof and boss battle done and tested (17-18 December). |
-| Next step | **Owner tests the Power Plant trainers, JENNY, items and wild levels** and the boss battle music ([steps](TODO.md#waiting-to-be-tested)). Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
+| Next step | **Owner tests the Power Plant trainers, JENNY, items and wild levels** and the boss battle music, which now keeps playing when ZAPDOS is worn down ([steps](TODO.md#waiting-to-be-tested)). Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress

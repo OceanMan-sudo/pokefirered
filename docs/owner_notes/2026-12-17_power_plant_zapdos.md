@@ -81,3 +81,4 @@ The owner placed the people in Porymap and wrote all the lines; Claude made them
 - Route 10 weather is rain (owner), so the roof's storm isn't jarring. Rain on a map also means rain in every battle there; the owner wants it that way.
 - Items: the TM25 THUNDER ball (46, 37) is now a FULL RESTORE (same flag, renamed `FLAG_HIDE_POWER_PLANT_FULL_RESTORE`); TM25 is in a new ball at the roof's top-left corner (2, 6), `FLAG_HIDE_POWER_PLANT_ROOF_TM25`.
 - Wild encounters (owner, same night): same species and chances, encounter rate 7. VOLTORB 30%, MAGNEMITE 30%, PIKACHU 10% at levels 32–34; MUK 10%, MAGNETON 10%, ELECTABUZZ 10% at 36–38 (were 22–35). The two ELECTRODE item-ball battles are level 40 (were 34).
+- 19 December (owner): the music no longer fades when ZAPDOS is worn down; the Deoxys theme keeps playing through "Throw a POKé BALL?".
