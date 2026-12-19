@@ -34,7 +34,7 @@
 | Four Island | Super Rod | 20–30 | 40% |
 | Four Island Icefall Cave Entrance | Super Rod | 20–30 | 40% |
 | Route 12 | Grass | 24–28 | 10% |
-| Route 21 North | Grass | 22–28 | 29% |
+| Route 21 North | Grass | 34–37 | 20% |
 | Route 22 | Super Rod | 20–30 | 40% |
 | Route 23 | Super Rod | 20–30 | 40% |
 | Route 25 | Super Rod | 20–30 | 40% |

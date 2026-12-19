@@ -39,6 +39,7 @@
 | Four Island Icefall Cave Entrance | Super Rod | 15–25 | 40% |
 | Pallet Town | Old Rod | 5–10 | 70% |
 | Route 12 | Grass | 22–26 | 20% |
+| Route 21 North | Grass | 31–34 | 30% |
 | Route 22 | Good Rod | 5–15 | 60% |
 | Route 22 | Super Rod | 15–25 | 40% |
 | Route 23 | Good Rod | 5–15 | 60% |

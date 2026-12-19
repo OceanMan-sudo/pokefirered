@@ -27,7 +27,6 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Route 21 North | Grass | 25–28 | 1% |
 | Three Island Port | Grass | 5–35 | 2% |
 
 - In-game trade for Granbull

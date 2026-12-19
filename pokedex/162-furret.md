@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Sentret.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Route 21 North | Grass | 34–37 | 10% |
 
 ## Level-up moves
 

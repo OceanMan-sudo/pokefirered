@@ -28,6 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Route 21 North | Grass | 34–37 | 20% |
 | Route 7 | Grass | 21–24 | 10% |
 
 ## Level-up moves
