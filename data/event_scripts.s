@@ -1440,3 +1440,4 @@ Text_TestMsg::
 	.include "data/maps/PowerPlant_ElevatorRoom/text.inc"
 	.include "data/maps/PowerPlant_Roof/scripts.inc"
 	.include "data/maps/PowerPlant_Roof/text.inc"
+	.include "data/maps/PowerPlant/text.inc"

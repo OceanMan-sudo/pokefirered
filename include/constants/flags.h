@@ -280,7 +280,7 @@
 #define FLAG_BOSS_BATTLE         0x106 // set by a map script just before a boss battle (src/battle_util.c IsBossBattle)
 #define FLAG_BOSS_EXHAUSTED      0x107 // the boss was worn down to 1 HP in the last boss battle
 #define FLAG_CAUGHT_ZAPDOS       0x108 // caught the Power Plant roof ZAPDOS (until then it comes back after each Hall of Fame)
-#define FLAG_0x109               0x109
+#define FLAG_HIDE_POWER_PLANT_ROOF_TM25 0x109 // was FLAG_0x109: Power Plant roof TM25 THUNDER ball (19 December 2026)
 #define FLAG_0x10A               0x10A
 #define FLAG_0x10B               0x10B
 #define FLAG_0x10C               0x10C
@@ -429,7 +429,7 @@
 #define FLAG_HIDE_SILPH_CO_10F_RARE_CANDY                       0x199
 #define FLAG_HIDE_POWER_PLANT_MAX_POTION                        0x19A
 #define FLAG_HIDE_POWER_PLANT_TM17                              0x19B
-#define FLAG_HIDE_POWER_PLANT_TM25                              0x19C
+#define FLAG_HIDE_POWER_PLANT_FULL_RESTORE                      0x19C // was FLAG_HIDE_POWER_PLANT_TM25 (19 December 2026: the ball is now a FULL RESTORE)
 #define FLAG_HIDE_POWER_PLANT_THUNDER_STONE                     0x19D
 #define FLAG_HIDE_POWER_PLANT_ELIXIR                            0x19E
 #define FLAG_HIDE_POKEMON_MANSION_1F_CARBOS                     0x19F

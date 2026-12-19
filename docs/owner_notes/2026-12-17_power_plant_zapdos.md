@@ -63,3 +63,21 @@ The owner beat it first try and called it nearly flawless. Changed at his reques
 
 ## 18 December: boss music
 - Owner chose the Deoxys battle theme (`MUS_VS_DEOXYS`, otherwise only heard on Birth Island) for boss battles, and the music fading to silence when the boss is worn down. The encounter jingle before the battle (`MUS_ENCOUNTER_GYM_LEADER`) stays.
+
+## 19 December: electricians, officers and items
+The owner placed the people in Porymap and wrote all the lines; Claude made them battle.
+- Trainers (classes ENGINEER and POLICEMAN; the overworld sprites are ROCKER and POLICEMAN, the owner's choice):
+
+| Trainer | Place | Team | Lines (before / defeat / after) |
+|---|---|---|---|
+| ENGINEER VIRGIL | (3, 31), by the entrance | AMPHAROS 39, VOLTORB 39, MAGNETON 39 | Careful around the wires! / Zapped! / power surge, massive blackout |
+| POLICEMAN LEX | (9, 16), walks up and down | STANTLER 40, MACHOKE 40 | STOP RIGHT THERE, CRIMINAL SCUM! / Hruagh! Oh! / Nobody breaks the law on my watch! |
+| POLICEMAN ADAMUS | (25, 8) | NOCTOWL 40, HOUNDOOM 40 | mudcrabs / Man down! Man down! / killers and cutpurses |
+| POLICEMAN ULRICH | (46, 20), walks up and down | GROWLITHE 39, GROWLITHE 39, ARCANINE 39 | Oh, it's YOU. HI! (capitals on purpose: awkward Oblivion dialogue) / I am on your side! / You have my ear, citizen. |
+| ENGINEER RICHIE | (32, 4), faces down, sees 8 squares | RAICHU 42 | OFFICERS stepping on my cables / I'm frazzled! / enough to worry about |
+
+- The owner wanted FLAAFFY 39 changed to AMPHAROS. No VS SEEKER rematches (the original Power Plant has no trainers).
+- OFFICER JENNY on Route 10 (10, 41), outside the door: the maintenance, ELECTRICIANS and officers, "Try not to startle anyone!"
+- Route 10 weather is rain (owner), so the roof's storm isn't jarring. Rain on a map also means rain in every battle there; the owner wants it that way.
+- Items: the TM25 THUNDER ball (46, 37) is now a FULL RESTORE (same flag, renamed `FLAG_HIDE_POWER_PLANT_FULL_RESTORE`); TM25 is in a new ball at the roof's top-left corner (2, 6), `FLAG_HIDE_POWER_PLANT_ROOF_TM25`.
+- Wild encounters: next. The FireRed table is still at levels 22–35 (VOLTORB, MAGNEMITE, MUK, PIKACHU, MAGNETON, ELECTABUZZ), well below these trainers.

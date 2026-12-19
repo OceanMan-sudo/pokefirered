@@ -84,3 +84,16 @@ Route10_Text_RockTunnel::
 Route10_Text_PowerPlant::
     .string "POWER PLANT$"
 
+
+Route10_Text_OfficerJenny::
+    .string "The POWER PLANT is currently\n"
+    .string "undergoing some much-needed\l"
+    .string "maintenance.\p"
+    .string "You're welcome to look around,\n"
+    .string "but please be careful!\p"
+    .string "The ELECTRICIANS are hard at work,\n"
+    .string "and our officers are keeping a\l"
+    .string "close eye on things.\p"
+    .string "With all the electrical hazards\n"
+    .string "around here, everyone's a little\l"
+    .string "on edge. Try not to startle anyone!$"

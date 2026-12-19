@@ -96,7 +96,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM22 | SOLARBEAM | Pokemon Mansion B1F (item ball) |
 | TM23 | IRON TAIL | Rock Tunnel 1F (item ball) |
 | TM24 | THUNDERBOLT | **nowhere yet** |
-| TM25 | THUNDER | Power Plant (item ball) |
+| TM25 | THUNDER | Power Plant Roof (item ball) |
 | TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) |
 | TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) |

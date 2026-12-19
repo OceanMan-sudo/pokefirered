@@ -78,3 +78,28 @@ PowerPlant_EventScript_FoughtElectrode2::
 	setflag FLAG_FOUGHT_POWER_PLANT_ELECTRODE_2
 	goto EventScript_RemoveStaticMon
 	end
+
+PowerPlant_EventScript_Virgil::
+	trainerbattle_single TRAINER_ENGINEER_VIRGIL, PowerPlant_Text_VirgilIntro, PowerPlant_Text_VirgilDefeat
+	msgbox PowerPlant_Text_VirgilPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+PowerPlant_EventScript_Lex::
+	trainerbattle_single TRAINER_POLICEMAN_LEX, PowerPlant_Text_LexIntro, PowerPlant_Text_LexDefeat
+	msgbox PowerPlant_Text_LexPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+PowerPlant_EventScript_Adamus::
+	trainerbattle_single TRAINER_POLICEMAN_ADAMUS, PowerPlant_Text_AdamusIntro, PowerPlant_Text_AdamusDefeat
+	msgbox PowerPlant_Text_AdamusPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+PowerPlant_EventScript_Ulrich::
+	trainerbattle_single TRAINER_POLICEMAN_ULRICH, PowerPlant_Text_UlrichIntro, PowerPlant_Text_UlrichDefeat
+	msgbox PowerPlant_Text_UlrichPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+PowerPlant_EventScript_Richie::
+	trainerbattle_single TRAINER_ENGINEER_RICHIE, PowerPlant_Text_RichieIntro, PowerPlant_Text_RichieDefeat
+	msgbox PowerPlant_Text_RichiePostBattle, MSGBOX_AUTOCLOSE
+	end

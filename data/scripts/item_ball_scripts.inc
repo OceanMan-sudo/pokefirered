@@ -293,7 +293,11 @@ PowerPlant_EventScript_ItemTM17::
 	finditem ITEM_TM17
 	end
 
-PowerPlant_EventScript_ItemTM25::
+PowerPlant_EventScript_ItemFullRestore::
+	finditem ITEM_FULL_RESTORE
+	end
+
+PowerPlant_Roof_EventScript_ItemTM25::
 	finditem ITEM_TM25
 	end
 

@@ -1,13 +1,13 @@
 # STATUS.md — where things stand
 
-**Last updated:** 17 December 2026 (night). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 19 December 2026. Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Power Plant**: ZAPDOS on the new rainy roof (stairs, elevators, thunderclaps) and the ZAPDOS boss battle are done and tested (owner, 17-18 December); boss music added 18 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)). Saffron City is done (owner, 17 December). |
-| Next step | **Owner tests the boss battle music** (Deoxys theme, fades out when ZAPDOS is worn down; [steps](TODO.md#waiting-to-be-tested)). Then, **in a new chat, the Power Plant people:** two ELECTRICIAN trainers and three Oblivion-quoting police officers ([plan](docs/owner_notes/2026-12-17_power_plant_zapdos.md)). Still to test from Saffron: the pre-GIOVANNI Silph Co. check ([TODO.md](TODO.md#waiting-to-be-tested)). |
+| Current focus | **Power Plant**: the owner's five trainers (2 ENGINEERS, 3 Oblivion-quoting POLICEMEN), OFFICER JENNY on a now-rainy Route 10, FULL RESTORE in place of TM25 and TM25 THUNDER on the roof, all built 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md#19-december-electricians-officers-and-items)). ZAPDOS roof and boss battle done and tested (17-18 December). |
+| Next step | **Owner tests the Power Plant trainers, JENNY and items** and the boss battle music ([steps](TODO.md#waiting-to-be-tested)). Then the Power Plant wild encounters (the FireRed table is still at levels 22–35). Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Routes 16–18 and Cycling Road** (time trial, BUTCH & CASSIDY, bike gears, CYCLIST CHAD, Route 18 BIRD KEEPERS, DUNSPARCE trade): all tested by the owner 12 December ([Route 18 notes](docs/owner_notes/2026-12-12_route18.md)) |
 
 ## Learnset progress

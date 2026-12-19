@@ -28,7 +28,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM22 | SOLARBEAM | Pokemon Mansion B1F (item ball) | SOLARBEAM | Pokemon Mansion B1F (item ball) |
 | TM23 | IRON TAIL | Rock Tunnel 1F (item ball) | IRON TAIL | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM24 | THUNDERBOLT | **nowhere yet** | THUNDERBOLT | Celadon City Game Corner Prize Room (Game Corner prize) |
-| TM25 | THUNDER | Power Plant (item ball) | THUNDER | Power Plant (item ball) |
+| TM25 | THUNDER | Power Plant Roof (item ball) | THUNDER | Power Plant (item ball) |
 | TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) | EARTHQUAKE | Viridian City Gym (given or found (script)) |
 | TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) | RETURN | Route 12 North Entrance 2F (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) | DIG | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |

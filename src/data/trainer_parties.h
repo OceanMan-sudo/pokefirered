@@ -11094,3 +11094,73 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
         .species = SPECIES_MUK,
     },
 };
+
+static const struct TrainerMonNoItemDefaultMoves sParty_EngineerVirgil[] = {
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_AMPHAROS,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_VOLTORB,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_MAGNETON,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PolicemanLex[] = {
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_STANTLER,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_MACHOKE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PolicemanAdamus[] = {
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_NOCTOWL,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_HOUNDOOM,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PolicemanUlrich[] = {
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_GROWLITHE,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_GROWLITHE,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_ARCANINE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_EngineerRichie[] = {
+    {
+        .iv = 0,
+        .lvl = 42,
+        .species = SPECIES_RAICHU,
+    },
+};
