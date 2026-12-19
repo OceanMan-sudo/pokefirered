@@ -6,8 +6,8 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Choosing the next area**: Route 21 (south of Pallet) or Routes 19–20 (south of Fuchsia), both on the way to Cinnabar. |
-| Next step | Owner tests the **Shadow Claw tutor** (Pokémon Tower 1F, after MR. FUJI; [steps](TODO.md#waiting-to-be-tested)) and the boss music change, then picks the next route: Route 21 or Routes 19–20 (19 December). Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
+| Current focus | **Route 21** (south of Pallet), chosen 19 December. Encounters first: grass and surfing (fishing later). |
+| Next step | Owner tests the **Shadow Claw tutor** (Pokémon Tower 1F, after MR. FUJI; [steps](TODO.md#waiting-to-be-tested)) and the boss music change, Route 21 grass and surf tables are being proposed (19 December); nothing changed yet. Routes 19–20 after. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 
 ## Learnset progress
