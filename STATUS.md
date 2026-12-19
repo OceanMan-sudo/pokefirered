@@ -36,8 +36,8 @@
 ## Needs in-game testing
 
 Notes review (19 December): everything in the areas played through up to the Power Plant is marked tested or assumed passed. Still open ([TODO.md](TODO.md#waiting-to-be-tested), [CHANGELOG.md](CHANGELOG.md)):
-- **Recent:** Shadow Claw tutor, boss music without the fade, RICH BOY sprite, Silph Co. staff and visitors, 6F DITTO woman's new spot, VS SEEKER Fuchsia-tier rematches, OMINOUS WIND, AIR SLASH, BLAINE's ARCANINE (at Cinnabar).
-- **Battle mechanics and learnsets** (edge cases not yet seen in play): new moves and animations (Quiver Dance, Shell Smash, Aurora Veil, Tailwind, Bulldoze, Wild Charge, multi-hit odds), ability edge cases (Solar Power, weather abilities, Liquid Ooze, Soundproof, Trace), type items +20%, EV berries, trainer AI rows, the rebuilt learnset families, the move relearner past 20 moves, BUG-19.
+- **Recent:** Shadow Claw tutor, VS SEEKER Fuchsia-tier rematches, BLAINE's ARCANINE (at Cinnabar). (Owner, 19 December: RICH BOY sprite, boss music, all of Silph Co., OMINOUS WIND, AIR SLASH tested.)
+- **Battle mechanics** (edge cases not yet seen in play): Shell Smash, Aurora Veil, Wild Charge's animation, multi-hit odds, ability edge cases (Solar Power, weather abilities, Liquid Ooze, Soundproof, Trace), trainer AI rows, the move relearner past 20 moves, BUG-19. (Owner, 19 December: Quiver Dance, Tailwind, Bulldoze, type items +20%, EV berries and the rebuilt learnsets work.)
 
 ## Later
 

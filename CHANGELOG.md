@@ -13,12 +13,12 @@ Claude-assisted changes you have not yet reported as working.
 - **Shadow Claw tutor (19 December, owner's idea):** after MR. FUJI is rescued, a CHANNELER freed from the ghosts' possession stands against the back wall of Pokémon Tower 1F (12, 2) and teaches SHADOW CLAW once as a thank you (`FLAG_TUTOR_SHADOW_CLAW`, which also unlocks it at the Game Corner prize room). Hidden before that with `FLAG_TEMP_1`. *Not yet tested.*
 - **Power Plant wild levels (19 December, owner):** grass VOLTORB, MAGNEMITE and PIKACHU 32–34; MAGNETON, MUK and ELECTABUZZ 36–38 (were 22–35); same species and chances. The two ELECTRODE disguised as items are level 40 (were 34). **Tested (owner, 19 December).**
 - **Power Plant people and items (19 December, owner's NPCs and lines, [notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md#19-december-electricians-officers-and-items)):** five new trainers in the Power Plant (the owner placed them in Porymap): ENGINEER VIRGIL (3, 31) AMPHAROS/VOLTORB/MAGNETON 39; POLICEMAN LEX (9, 16) STANTLER/MACHOKE 40; POLICEMAN ADAMUS (25, 8) NOCTOWL/HOUNDOOM 40; POLICEMAN ULRICH (46, 20) GROWLITHE ×2/ARCANINE 39; ENGINEER RICHIE (32, 4, sees 8 squares down) RAICHU 42. The officers' lines are Oblivion guard quotes. OFFICER JENNY outside on Route 10 (10, 41) explains the maintenance. Route 10 now has rain (owner), which also means rain in every battle there. The TM25 THUNDER ball in the Power Plant (46, 37) is now a FULL RESTORE, and TM25 moved to a new ball in the roof's top-left corner (2, 6). New trainer numbers 743–747, flag `FLAG_HIDE_POWER_PLANT_ROOF_TM25`. **Tested (owner, 19 December).**
-- **Boss battle music (18 December, changed 19 December):** the ZAPDOS boss battle plays the Deoxys battle theme, and it keeps playing when ZAPDOS is worn down (the fade to silence was tested and removed at the owner's request, 19 December). Deoxys theme and fade **tested (owner, 19 December)**; the no-fade change is not yet tested.
+- **Boss battle music (18 December, changed 19 December):** the ZAPDOS boss battle plays the Deoxys battle theme, and it keeps playing when ZAPDOS is worn down (the fade to silence was tested and removed at the owner's request, 19 December). Deoxys theme and fade **tested (owner, 19 December)**; the no-fade change **Tested (owner, 19 December).**
 - **ZAPDOS boss battle (17 December, reworked 18 December, [notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md#18-december-boss-battle-changes-owners-test)):** +2 to its five stats at the start, no balls until it's worn down to 1 HP. Then the battle only asks "Throw a POKé BALL at ZAPDOS?": YES opens the Bag locked to POKé BALLS and any ball catches it; NO (or no balls) and it flies off, EXP given. Comes back after every Hall of Fame until caught. Moves THUNDER, DRILL PECK, DETECT, CHARGE, holding a LUM BERRY. New flags `FLAG_BOSS_BATTLE`, `FLAG_BOSS_EXHAUSTED`, `FLAG_CAUGHT_ZAPDOS`. First version tested 17 December (beaten first try). **Tested (owner, 18 December):** a tense win with a weaker team in the low 40s; both throwing a ball and saying no work, with EXP both ways.
 - **Power Plant stairs, elevator room and roof (17 December, [plan](docs/owner_notes/2026-12-17_power_plant_zapdos.md)):** ZAPDOS moved from its corner to a new rainy roof (thunderstorm weather). Steel-blue stairs in the top-left corner of the room north of ZAPDOS's old corner lead up to a new elevator room; walking into its elevator plays the door and walk-in, then asks about the roof (No: walk back out. Yes: shake, chime, roof). The roof is one wide open area: elevator at the top right, ZAPDOS at the far left between the lightning rods, three columns of thunderclaps on the way. The battle itself is still the original one; the boss battle comes next. Made by `dev_scripts/power_plant/build.py`. First version tested 17 December (roof scripts worked); stairs, elevator and roof redone the same night, then (second test) the elevator room's corners and vents, the stuck lightning, thunderclaps once ever (`VAR_POWER_PLANT_THUNDER`) and the roof elevator asking before going down. **Tested (owner, 17 December).**
 - **BLAINE's ARCANINE 46 → 50 (17 December, owner, temporary until Cinnabar):** the level cap with 6 badges is now 50, so it rises after SABRINA. *Not yet tested.*
-- **RICH BOY overworld sprite (17 December, owner):** the four RICH BOY people (trainers DAN, CHESTER and JUSTIN, and the Route 18 east gatehouse rich boy) now use the BOY sprite. *Not yet tested.*
-- **Silph Co. staff and visitors (18 December, owner's request, [notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md#more-people-18-december)):** after the rescue, 22 more people across the floors (four in the lobby, a 7F receptionist at the DEVELOPMENT counter, a worker relieved the lobby music is cheerful again, a WONDER TRADE fan and a worker worried about its sparks, an 11F worker fed up with the SMASH BROS. on the roof), a WOMAN outside the door pointing people inside, and the 1F guide's 7F entry now presents the WONDER TRADE MACHINE (replacing the MASTER BALL joke). 6F DITTO's spot follows the owner's move of the DITTO woman. *Not yet tested.*
+- **RICH BOY overworld sprite (17 December, owner):** the four RICH BOY people (trainers DAN, CHESTER and JUSTIN, and the Route 18 east gatehouse rich boy) now use the BOY sprite. **Tested (owner, 19 December).**
+- **Silph Co. staff and visitors (18 December, owner's request, [notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md#more-people-18-december)):** after the rescue, 22 more people across the floors (four in the lobby, a 7F receptionist at the DEVELOPMENT counter, a worker relieved the lobby music is cheerful again, a WONDER TRADE fan and a worker worried about its sparks, an 11F worker fed up with the SMASH BROS. on the roof), a WOMAN outside the door pointing people inside, and the 1F guide's 7F entry now presents the WONDER TRADE MACHINE (replacing the MASTER BALL joke). 6F DITTO's spot follows the owner's move of the DITTO woman. **Tested (owner, 19 December).**
 - **Silph Co. 7F wonder trade (17 December, owner's plan and lines, [notes](docs/owner_notes/2026-12-17_wonder_trade.md)):** after the rescue, a janky robot at (2, 11) trades a party POKéMON for a random one (same level, stage by level evolutions, OT WONDER, held item back to the BAG), then needs 1,000 steps; pools open at Silph Co. (Generations 1–2), the Champion (adds Generation 3, TOGEPI) and the Sevii Ruby/Sapphire mission (better odds, DRATINI, LARVITAR, BAGON, BELDUM, FEEBAS). SCIENTIST beside it. Two new debug PROGRESS options. **Tested by the owner 17 December** (normal trades checked too)
 - **Silph Co. 6F DITTO woman (17 December, owner, [notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)):** after GIOVANNI, she gives the CHOICE SPECS (no source before) for a DITTO, which then stays beside her; new DITTO overworld sprite. **Tested by the owner 17 December.**
 - **Silph Co. after the Rockets (16 December, owner, [notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)):** 3F SUPER_NERD trades the MEWTWO CARD for the HITMONCHAN CARD once GIOVANNI is beaten; 1F has a NURSE, a PC and a floor guide; the staff have new lines about being back at work; the 9F woman keeps healing. **Tested by the owner 17 December.**
@@ -33,8 +33,8 @@ Claude-assisted changes you have not yet reported as working.
 - **Silph Co. (15 December, owner's plan, [notes](docs/owner_notes/2026-12-15_silph_co.md)):** new teams (Lv 36–40) and lines on every floor, TAMERS RODNEY, BEAU, BILL and TRAVIS, TAYLOR no longer battles, JOSHUA and two grunts removed, GIOVANNI Lv 41–44 with held items, JESSIE & JAMES double battle on the way to GIOVANNI's door, TRICK tutor on 2F (was THUNDER WAVE), LAPRAS Lv 35, 6F X SPECIAL → SCOPE LENS, 5F TM01 → FULL RESTORE, 7F rival Lv 40–43 with an Eeveelution and items. **Tested by the owner 15 December**; the last tweaks (rival one level down, Saffron music after GIOVANNI, {HE_SHE} text code, 3F and 5F lines) **tested 17 December**.
 - **WOBBUFFET has IMMUNITY instead of SHADOW TAG (15 December, owner):** the whole species, so wild ones and the ROOST CAFE's too; WYNAUT keeps SHADOW TAG. **Not yet tested.**
 - **VS SEEKER rematches, Fuchsia tier (14 December, owner, [notes](docs/owner_notes/2026-12-14_rematches_after_koga.md)):** the 30 trainers on Routes 3–18, 24 and 25 with a team in this tier follow their new teams at Lv 39–43 (JACOB 42, was 47); CHAD is a {PKMN} BREEDER there; trainers use the newest unlocked rematch team without beating the older ones first; new rematch lines for EDDIE, DILLON, JASPER, DIRK, DARIAN, TIMMY and HIDEO. **Not yet tested.**
-- **OMINOUS WIND animation (14 December, owner):** purple wind streaks blow across the whole screen over the ghost background (was a WING ATTACK copy with two gusts). **Not yet tested.**
-- **New move AIR SLASH (14 December, owner, [list](LEARNSETS.md#air-slash-14-december-2026)):** Flying, special, 75 power, 95 accuracy, 15 PP, 30% flinch, own animation; replaces RAZOR WIND on 13 POKéMON and added to 14 official learners. **Not yet tested.**
+- **OMINOUS WIND animation (14 December, owner):** purple wind streaks blow across the whole screen over the ghost background (was a WING ATTACK copy with two gusts). ***Tested (owner, 19 December).***
+- **New move AIR SLASH (14 December, owner, [list](LEARNSETS.md#air-slash-14-december-2026)):** Flying, special, 75 power, 95 accuracy, 15 PP, 30% flinch, own animation; replaces RAZOR WIND on 13 POKéMON and added to 14 official learners. ***Tested (owner, 19 December).***
 - **Bag SORT menu (14 December, owner, [notes](docs/owner_notes/2026-12-14_bag_space.md)):** START in the Bag sorts the open pocket by NAME, TYPE or AMOUNT (Key Items: NAME or TYPE). MEDICINE opens the Key Items flap of the Bag picture. **Tested by the owner 14 December.**
 - **MEDICINE pocket and bigger Bag (14 December, owner, [notes](docs/owner_notes/2026-12-14_bag_space.md)):** fourth Bag pocket for medicine, vitamins and RARE CANDY (50 slots); Items 42 → 115, Key Items 30 → 60; every kind of item now fits. Old saves are converted when loaded. The PC's DEPOSIT ITEM can switch to MEDICINE. **Tested by the owner 14 December.**
 - **DEXNAV footer (14 December, owner):** outdoors (the Safari Zone) SELECT now says ALL AREAS / THIS AREA; caves and buildings still say FLOORS / FLOOR. ***Assumed passed** (owner's playthroughs; notes review 19 December)*
@@ -166,9 +166,9 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Eleven abilities added: Adaptability, Skill Link, Sniper, Tinted Lens, Sand Rush, Download, Sap Sipper, Moxie, Sheer Force, Multiscale and Regenerator. No Pokémon had them when they were added. Trainer AI updated to allow for them | Tested; trainer AI decisions not checked one by one |
 | Sturdy also leaves its Pokémon with 1 HP after a hit that would knock it out from full HP. Trainer AI updated to match | Tested; trainer AI decisions not checked one by one |
 | Magma Armor also takes in Water moves and heals from them, like Water Absorb. Trainer AI updated to match, and now allows for Water Absorb when choosing its next Pokémon | Tested; trainer AI decisions not checked one by one |
-| Treecko, Torchic and Mudkip families rebuilt; Cubone and Marowak have Battle Armor in place of Lightning Rod | Not yet tested |
-| Poochyena, Zigzagoon and Wurmple families rebuilt; Mightyena can have Moxie and Beautifly Tinted Lens | Not yet tested |
-| All remaining Generation 3 lists rebuilt (Lotad through Deoxys). Full lists for Ludicolo, Shiftry and Delcatty; Azurill's list extended; Ninjask gets Aerial Ace and X-Scissor; Breloom Seed Bomb and Drain Punch; Bagon line gets Dragon Rage and earlier Dragon Breath; Aron line Rock Tomb; new evolution moves for Pelipper, Masquerain, Claydol, Milotic, Vibrava, Flygon, Camerupt, Altaria, Dusclops, Slaking, Swalot, Exploud, Gardevoir, Shelgon, Salamence, Glalie, Ninjask and Breloom. No ability changes | Not yet tested |
+| Treecko, Torchic and Mudkip families rebuilt; Cubone and Marowak have Battle Armor in place of Lightning Rod | Tested (owner, 19 December) |
+| Poochyena, Zigzagoon and Wurmple families rebuilt; Mightyena can have Moxie and Beautifly Tinted Lens | Tested (owner, 19 December) |
+| All remaining Generation 3 lists rebuilt (Lotad through Deoxys). Full lists for Ludicolo, Shiftry and Delcatty; Azurill's list extended; Ninjask gets Aerial Ace and X-Scissor; Breloom Seed Bomb and Drain Punch; Bagon line gets Dragon Rage and earlier Dragon Breath; Aron line Rock Tomb; new evolution moves for Pelipper, Masquerain, Claydol, Milotic, Vibrava, Flygon, Camerupt, Altaria, Dusclops, Slaking, Swalot, Exploud, Gardevoir, Shelgon, Salamence, Glalie, Ninjask and Breloom. No ability changes | Tested (owner, 19 December) |
 | Lightning Rod works as in the newer games: Electric moves aimed at the holder do nothing and raise its Sp. Atk. It still draws Electric moves in double battles. Trainer AI updated to match | Tested |
 | Slugma and Magcargo no longer have Water Absorb; Magma Armor is their only ability. A species with one ability now always shows it, including Pokémon caught when it had two | Not yet tested |
 | Quick escape: hold B as a wild Pokémon slides in to be asked about escaping | Partly tested (all but the no-box cases) |
@@ -268,7 +268,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Celadon Gym (8 December, owner): trainers use their level-up moves (COOLTRAINER MARY no longer has set moves): LASS KAY CHIKORITA 28, BAYLEEF 28; BEAUTY BRIDGET GLOOM 28, WEEPINBELL 28; PICNICKER TINA BULBASAUR 28, IVYSAUR 28; BEAUTY TAMIA SKIPLOOM 28, SUNFLORA 28; COOLTRAINER MARY BELLSPROUT, ODDISH, WEEPINBELL, GLOOM, IVYSAUR all 26; BEAUTY LORI EXEGGCUTE 30; LASS LISA PARAS 28, BAYLEEF 28 (the mix of unevolved forms is on purpose). **ERIKA:** JUMPLUFF 33 (STARF BERRY; Sunny Day, Air Cutter, Giga Drain, Sleep Powder), VICTREEBEL 33 (APICOT BERRY; Poison Powder, Giga Drain, Poison Jab, Sunny Day), TANGELA 32 (Regenerator, SALAC BERRY; Sleep Powder, Giga Drain, Sunny Day, Shock Wave), VILEPLUME 34 (PETAYA BERRY; Giga Drain, Dazzle Gleam, Sunny Day, Sleep Powder); was VICTREEBEL 33, SUNFLORA 32, TANGELA 32, VILEPLUME 34. Level cap before ERIKA stays 34. TANGELA's second ability is now Regenerator (was none) | Assumed passed (19 December review) |
 | Saffron gate guards (8 December, owner): at all four gates (Routes 5, 6, 7, 8) the TEA scene has new lines ("Whoa, boy! I'm parched!…", "…I'll share this 8oz. cup of TEA with every other guard in the KANTO region… Road closure? What? Oh, I made that up. Go ahead."), and after the TEA the guards say "Hi! Thanks for that very small cup of TEA I had to share with, like, three other dudes!…" (before the TEA still "Hi, how's it going?") | Assumed passed (19 December review) |
 | Rocket Hideout follow-ups (8 December, after testing): B1F GRUNT 11 lines now "TEAM ROCKET's rockin'!!" / "Double trouble!" / "Walking trouble! Talking trouble! Double trouble!"; JESSIE's scene starts with a "!" and its sound over the player, who turns south before she walks in; her lines are in the female (red) text colour | **Tested 8 December** (the "?" was then dropped from the first line) |
-| Type-boosting held items 10% → 20% (8 December, owner): all 18 (SILK SCARF … FAIRY FEATHER; `holdEffectParam` in `items.json`). SEA INCENSE unchanged at 5% | Not yet tested |
+| Type-boosting held items 10% → 20% (8 December, owner): all 18 (SILK SCARF … FAIRY FEATHER; `holdEffectParam` in `items.json`). SEA INCENSE unchanged at 5% | Tested (owner, 19 December) |
 | Route 8 MOO MOO MEADOWS (6 December, [notes](docs/owner_notes/2026-12-06_route8.md)): MILTANK quest (give the NURSE a SITRUS BERRY to cure the sick MILTANK; flag `FLAG_ROUTE8_MILTANK_CURED`); afterwards the BEAUTY sells MOOMOO MILK (¥500, or ¥5000 for 12) and the farmhouse old man gives TM42 FACADE (moved from the Five Island Memorial Pillar, whose man now only thanks you for the LEMONADE). New lines for the farm LASS, NURSE, BEAUTY, sick MILTANK, two LASSES at (27, 4–5), the farmhouse OLD WOMAN and the boy (GYARADOS CARD for TAUROS CARD, `FLAG_TRADED_TAUROS_CARD`); GROWLITHE now asks "Pet the dog?"; farm sign at (43, 12); SILK SCARF item ball at (22, 13). Route 8 now has `scripts.pory` | Tested 6 December |
 | Route 8 MOO MOO MEADOWS follow-ups (6 December): GROWLITHE's line; the NURSE explains on the first visit even with a SITRUS BERRY in the BAG (`FLAG_ROUTE8_NURSE_MET`, 0x0CF) and says "Thank you for your assistance!" after the cure; dynamic multichoice menus (`src/script_menu.c`, `MultichoiceDynamic_MoveCursor`) no longer play the cursor sound when they open (the MOOMOO MILK menu and the Viridian school blackboard); LASS JULIA restored at (53, 6) after a merge dropped her | Assumed passed (19 December review) |
 | Route 8 OFFICER JENNY and GROWLITHE (6 December): JENNY always gives her request the first time she is spoken to, even if some or all POLICEMEN are already beaten, then says how many are left or offers WILD CHARGE (`FLAG_ROUTE8_JENNY_ASKED`, 0x0D0); petting GROWLITHE shows "PAT. PAT." while the POKéMON CENTER healing tune plays, then it cries and "GROWLITHE is a good boy!" | Assumed passed (19 December review) |
@@ -289,7 +289,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Mr. Fuji's house nature changer (owner, 9 December): OLD WOMAN at (7, 4), appears after MR. FUJI is rescued, changes a NATURE for a ¥9,800 donation (was ¥1,000 until 16 December) | Tested 16 December |
 | Route 13 (owner, 9 December): new teams and lines for all ten trainers (Lv 32–34), new classes (BREEDERS, PSYCHIC, BATTLE GIRL), VALERIE renamed VICTOR, three double battles, new VS SEEKER rematch teams and intros; the reward is now a BLACK BELT who teaches FOCUS BLAST for beating the nine maze trainers (two on Route 14). FOCUS BLAST is now 120 power, 70% accuracy. The Saffron Dojo FOCUS BLAST tutor is removed (`FLAG_DOJO_REWARD_FOCUS_BLAST` renamed `FLAG_ROUTE13_REWARD_FOCUS_BLAST`) | Tested 9 December |
 | Route 13 grass (owner, 9 December): STANTLER 26–29 30%, YANMA 25–29 20%, GOLDUCK 24–28 20%, TANGELA 25–30 20%, PINSIR 29–33 10% | Assumed passed (19 December review) |
-| PSYDUCK evolves at level 24 (was 33; owner, 9 December); GOLDUCK's evolution move AQUA JET placed at 24 | Not yet tested |
+| PSYDUCK evolves at level 24 (was 33; owner, 9 December); GOLDUCK's evolution move AQUA JET placed at 24 | Tested (owner, 19 December) |
 | Debug menu, Battle: new RIVAL option (5 December) after GYM LEADERS: pick one of his seven fights, then YOU CHOSE BULBASAUR / CHARMANDER / SQUIRTLE; like the other debug battles, a win does not count | Tested 5 December |
 | Playthrough to LT. SURGE (4 December, [notes](docs/owner_notes/2026-12-04_playthrough_to_surge.md)): AUTO RUN on for new games, room notice says so. TV shows: player's house (bar show, both genders), new two-floor house 1F (anchorman), rival's house (card duel), Pewter old-man house (western) and NIDORAN house (kung fu), Cerulean IGGLYBUFF trade house (horror) and hiker house (happy trees), Vermilion GOOD ROD house (sponge cartoon). NINTENDO in capitals; Pallet's BEAUTY and POLIWRATH always there (FLAG_TEMP_3 hiding removed) with a new line. Viridian school: TIMMY is a little boy; left notebook explains PHYSICAL/SPECIAL. Viridian Forest: the owner's ROCKER at (25, 23) looks for a rare PIDGEOTTO. Forest exit Bug Catcher: the one-left line also explains the challenge. Pewter fat man says "jabronis". Mt. Moon MIGUEL's PORYGON 14. FireRed grass +2 levels on Routes 4, 24 and 25. Cerulean BATTLE HOUSE prize is now the EXP. SHARE (GBA kid explains it; Route 15 still gives one; SHELL BELL now has no home). Cerulean Mart: an OLD MAN hints at the PREMIER BALL bonus. One-left lines fixed for the Route 5 card shop, Route 11 scientist and Route 6 fat man. Vermilion BERRY HOUSE sells CHERI BERRIES; sailor's line split. Rival on the S.S. ANNE: PIDGEOTTO 22, KADABRA 22 | Assumed passed (19 December review) |
 | Route 5 card shop people (owner's lines and places, 2 December): YOUNGSTER, WOMAN 2 with her FLAREON (new overworld sprite on the shared blue NPC palette; cries when talked to, counts as seen), COOLTRAINER F and M, LASS, SUPER NERD, BALDING MAN and FAT MAN; signs on the display case and the binders. The shop owner (the owner's own sprite, `OBJ_EVENT_GFX_CARD_SHOP_OWNER`) stands behind the counter at (8, 3) and starts the card trading quest: he gives the RATTATA CARD, and for the BASE SET CHARIZARD card he gives the MYSTIC TICKET (Navel Rock; the CHARIZARD card is kept). `VAR_CARD_SHOP_QUEST`. The SCIENTIST gives the WIDE LENS once every POKéMON on Route 5 is caught (new special `CountUncaughtWildSpecies`, usable for any area); until then he says how many are left. Every table now has four stools, all solid (two of the owner's were walkable) | Tested 2 December |
@@ -313,7 +313,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Viridian City: the Trainer school teacher stands outside the school door (x 25, y 19) until you have the POKéDEX, saying class is on break and to stop by later; hidden by `FLAG_SYS_POKEDEX_GET` like the Developer's Office scientist | Assumed passed (19 December review) |
 | Owner playthrough to Mt. Moon (30 November) changes: |  |
 | Player's room notice: explains holding B to run, AUTO RUN in OPTIONS and the R Button switch (it used to say press L or R for HELP, which those buttons no longer do) | Assumed passed (19 December review) |
-| Bulbasaur: SWEET SCENT at 3 (was 22), LEECH SEED at 9 (was 3), POISON POWDER at 12 with SLEEP POWDER (was 9), so the first rival fight isn't decided by LEECH SEED; level 22 left empty. Ivysaur learns SLUDGE at 22 (was 23). Venusaur unchanged | Not yet tested |
+| Bulbasaur: SWEET SCENT at 3 (was 22), LEECH SEED at 9 (was 3), POISON POWDER at 12 with SLEEP POWDER (was 9), so the first rival fight isn't decided by LEECH SEED; level 22 left empty. Ivysaur learns SLUDGE at 22 (was 23). Venusaur unchanged | Tested (owner, 19 December) |
 | Route 1 (FireRed): every wild Pokémon at level 2–3 again (PIDGEY 2–3, PICHU 2, RATTATA, SENTRET and EEVEE 3) | Assumed passed (19 December review) |
 | Viridian City: a gentleman stands outside the HOUSE OF NUZLOCKE door until you have the POKéDEX (hidden by `FLAG_SYS_POKEDEX_GET`); he says the house is closed to visitors but will re-open very soon | Assumed passed (19 December review) |
 | Summary screen: HIDDEN POWER shows its real type (from the Pokémon's IVs) instead of NORMAL (`GetMonHiddenPowerType` in `src/pokemon_summary_screen.c`) | Assumed passed (19 December review) |
@@ -324,7 +324,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 | Real icons for 8 of the new held items (LIFE ORB, CHOICE SPECS, CHOICE SCARF, EXPERT BELT, MUSCLE BAND, WISE GLASSES, WIDE LENS, ROCKY HELMET), cut from the owner-supplied Gen IV item sheet (ripped by redblueyellow, no credit needed). FOCUS SASH and ASSAULT VEST keep placeholders (not on the sheet / not found) | Tested |
 | ASSAULT VEST icon: the owner's own image, shrunk from 160x160 to 24x24 (15 colours). FOCUS SASH still uses Focus Band's icon | Tested |
 | FOCUS SASH icon: cell 386 of the owner's Gen IV sheet, so all 10 new held items now have real icons | Tested |
-| EV-lowering berries: POMEG (HP), KELPSY (ATTACK), QUALOT (DEFENSE), HONDEW (SP. ATK), GREPA (SP. DEF), TAMATO (SPEED) now lower that EV by 10 (not below 0) and raise friendship (+10/+5/+2), used from the BERRY POUCH like ORAN; message says the stat was lowered. Not sold anywhere yet (to be placed at Celadon) | Not yet tested |
+| EV-lowering berries: POMEG (HP), KELPSY (ATTACK), QUALOT (DEFENSE), HONDEW (SP. ATK), GREPA (SP. DEF), TAMATO (SPEED) now lower that EV by 10 (not below 0) and raise friendship (+10/+5/+2), used from the BERRY POUCH like ORAN; message says the stat was lowered. Not sold anywhere yet (to be placed at Celadon) | Tested (owner, 19 December) |
 | Celadon Vitamin House (6 December): the second seller (BLACKBELT at 11, 6) now sells the six EV-lowering berries at 300 each instead of MOOMOO MILK, LAVA COOKIE and BERRY JUICE; the six vitamins and PP UP cost 4800 (originally 9800) and PP MAX 9900 (originally 9800) everywhere | Assumed passed (19 December review) |
 | Celadon Vitamin House people (6 December): new HIKER (3, 7), YOUNGSTER (1, 6) and MACHOKE (2, 6) with lines; every line checked: EFFORT VALUES / INDIVIDUAL VALUES / ATTACK / SP. ATK in capitals, "it's"/"its" and "out of it" fixed, curly apostrophes made plain, the camper now praises the BERRIES (the drinks are gone), the scientist no longer says vitamins have no limit, PIDGEOT says "PIDGEOT: Pidgeo-o!" like other POKéMON | Assumed passed (19 December review) |
 | Celadon Poké Ball shop (6 December): sells the QUICK BALL (1000) after the ULTRA BALL; LUXURY BALL now 3000 (price on the item, so everywhere) and last in the list; new COOLTRAINER♀ line (`BallShopCooltrainer`) about the DEPT. STORE; lines tidied: "POKé BALL SHOP" / "POKé BALLS", "BUG-type", "the look of it", CLEFAIRY says "CLEFAIRY: Clef-fairy!" | Tested |
@@ -383,8 +383,8 @@ ree BERRY HOUSES (Pewter, Vermilion, Celadon): the door mat now has the row bene
 | Rock Slide flinch chance 30%→20%; Double Slap is Fairy | Tested |
 | Multi-hit moves use modern odds for 2, 3, 4 and 5 hits (35/35/15/15%); Pin Missile accuracy 95, Bone Rush and Rock Blast 90; Bullet Seed 25 power | Not yet tested (odds checked outside the game) |
 | New moves: Close Combat, Brave Bird, Wild Charge, Icicle Crash, Iron Head, Bug Buzz, Power Gem, Energy Ball, Bulldoze and Snarl with animations; new effects for Close Combat and Bulldoze; Bug Buzz and Snarl blocked by Soundproof | Tested, except the reworked Wild Charge animation and Bulldoze's latest change |
-| Bulldoze animation: no dirt mound under the user | Not yet tested |
-| New moves: Quiver Dance, Shell Smash, Aurora Veil and Tailwind with animations and trainer AI; four new effects; Brick Break removes Aurora Veil | Not yet tested |
+| Bulldoze animation: no dirt mound under the user | Tested (owner, 19 December) |
+| New moves: Quiver Dance, Shell Smash, Aurora Veil and Tailwind with animations and trainer AI; four new effects; Brick Break removes Aurora Veil | Quiver Dance and Tailwind tested (owner, 19 December); Shell Smash and Aurora Veil not yet tested |
 | Animations fixed or redrawn: Earth Power, X-Scissor, Poison Jab, Seed Bomb, Aqua Jet, Roost, Psycho Power, Dragon Pulse, Dark Pulse, Flash Cannon, Focus Blast, Shadow Claw, Shadow Sneak | Tested (Psycho Power and Shadow Claw after a second pass) |
 
 ### Items, TMs and field moves
@@ -403,57 +403,57 @@ ree BERRY HOUSES (Pewter, Vermilion, Celadon): the door mat now has the row bene
 | Egg moves updated from the same games; up to 32 per Pokémon (was 10) | Tested |
 | Level-up learnsets reset to the original FireRed lists, ahead of a rebuild | Tested |
 | Starter families (9 Pokémon) rebuilt from your old lists; Blastoise gains Aura Sphere at level 1 | Tested |
-| Caterpie, Weedle and Pidgey families rebuilt from your old lists | Not yet tested |
+| Caterpie, Weedle and Pidgey families rebuilt from your old lists | Tested (owner, 19 December) |
 | Evolution moves added (Butterfree: Confusion, Beedrill: Leech Life) | Tested |
 | Butterfree can have Tinted Lens and Beedrill Adaptability | Tested |
-| Rattata, Spearow and Ekans families rebuilt; Fearow gets Brave Bird and Sniper | Not yet tested |
-| Pikachu, Sandshrew and Nidoran♀ families rebuilt; Sandshrew family can have Sand Rush; Nidoqueen has Sheer Force | Not yet tested |
-| Nidoran♂, Clefairy and Vulpix families rebuilt; Nidoking has Sheer Force | Not yet tested |
-| Jigglypuff, Zubat and Oddish families rebuilt | Not yet tested |
-| Paras, Venonat and Diglett families rebuilt; Venonat family can have Tinted Lens | Not yet tested |
-| Meowth, Psyduck and Mankey families rebuilt; Primeape can have Moxie | Not yet tested |
-| Growlithe, Poliwag and Abra families rebuilt | Not yet tested |
-| Machop, Bellsprout and Tentacool families rebuilt; Machamp can have Iron Fist | Not yet tested |
-| Geodude, Ponyta and Slowpoke families rebuilt | Not yet tested |
-| Magnemite, Farfetch'd and Doduo families rebuilt, with five new TM users | Not yet tested |
-| Seel, Grimer and Shellder families rebuilt; Grimer and Muk can have Poison Point, Cloyster Skill Link | Not yet tested |
-| Gastly, Onix and Drowzee families rebuilt | Not yet tested |
-| Krabby, Voltorb and Exeggcute families rebuilt | Not yet tested |
-| Cubone, Tyrogue and Lickitung families rebuilt | Not yet tested |
-| Koffing, Rhyhorn and Chansey lines rebuilt | Not yet tested |
-| Tangela, Kangaskhan and Horsea families rebuilt; the Horsea line can have Sniper | Not yet tested |
-| Goldeen, Staryu and Mr. Mime families rebuilt | Not yet tested |
-| Scyther, Jynx and Electabuzz families rebuilt | Not yet tested |
-| Magmar, Pinsir and Tauros families rebuilt; Pinsir can have Moxie and Tauros Sheer Force | Not yet tested |
-| Magikarp, Lapras and Eevee families rebuilt; Eevee can have Adaptability | Not yet tested |
-| Porygon, Omanyte and Kabuto families rebuilt; the Porygon line can have Download | Not yet tested |
-| Aerodactyl, Snorlax and the legendary birds rebuilt | Not yet tested |
-| Dratini family, Mewtwo and Mew rebuilt; Dragonite can have Multiscale | Not yet tested |
-| Gap fixes for Electrode, Tentacruel, Golbat, Graveler, Golem, Exeggutor and Slowking | Not yet tested |
-| Shellder and Cloyster learn Clamp at 11 and Shell Smash at 43 | Not yet tested |
-| Pinsir learns Fury Cutter at 15, X-Scissor at 32 and Submission at 35 | Not yet tested |
-| Gastly learns Dark Pulse at 45 (Haunter and Gengar at 49); Venonat line Poison Fang at 19; Rhyhorn line Bulldoze at 15 | Not yet tested |
+| Rattata, Spearow and Ekans families rebuilt; Fearow gets Brave Bird and Sniper | Tested (owner, 19 December) |
+| Pikachu, Sandshrew and Nidoran♀ families rebuilt; Sandshrew family can have Sand Rush; Nidoqueen has Sheer Force | Tested (owner, 19 December) |
+| Nidoran♂, Clefairy and Vulpix families rebuilt; Nidoking has Sheer Force | Tested (owner, 19 December) |
+| Jigglypuff, Zubat and Oddish families rebuilt | Tested (owner, 19 December) |
+| Paras, Venonat and Diglett families rebuilt; Venonat family can have Tinted Lens | Tested (owner, 19 December) |
+| Meowth, Psyduck and Mankey families rebuilt; Primeape can have Moxie | Tested (owner, 19 December) |
+| Growlithe, Poliwag and Abra families rebuilt | Tested (owner, 19 December) |
+| Machop, Bellsprout and Tentacool families rebuilt; Machamp can have Iron Fist | Tested (owner, 19 December) |
+| Geodude, Ponyta and Slowpoke families rebuilt | Tested (owner, 19 December) |
+| Magnemite, Farfetch'd and Doduo families rebuilt, with five new TM users | Tested (owner, 19 December) |
+| Seel, Grimer and Shellder families rebuilt; Grimer and Muk can have Poison Point, Cloyster Skill Link | Tested (owner, 19 December) |
+| Gastly, Onix and Drowzee families rebuilt | Tested (owner, 19 December) |
+| Krabby, Voltorb and Exeggcute families rebuilt | Tested (owner, 19 December) |
+| Cubone, Tyrogue and Lickitung families rebuilt | Tested (owner, 19 December) |
+| Koffing, Rhyhorn and Chansey lines rebuilt | Tested (owner, 19 December) |
+| Tangela, Kangaskhan and Horsea families rebuilt; the Horsea line can have Sniper | Tested (owner, 19 December) |
+| Goldeen, Staryu and Mr. Mime families rebuilt | Tested (owner, 19 December) |
+| Scyther, Jynx and Electabuzz families rebuilt | Tested (owner, 19 December) |
+| Magmar, Pinsir and Tauros families rebuilt; Pinsir can have Moxie and Tauros Sheer Force | Tested (owner, 19 December) |
+| Magikarp, Lapras and Eevee families rebuilt; Eevee can have Adaptability | Tested (owner, 19 December) |
+| Porygon, Omanyte and Kabuto families rebuilt; the Porygon line can have Download | Tested (owner, 19 December) |
+| Aerodactyl, Snorlax and the legendary birds rebuilt | Tested (owner, 19 December) |
+| Dratini family, Mewtwo and Mew rebuilt; Dragonite can have Multiscale | Tested (owner, 19 December) |
+| Gap fixes for Electrode, Tentacruel, Golbat, Graveler, Golem, Exeggutor and Slowking | Tested (owner, 19 December) |
+| Shellder and Cloyster learn Clamp at 11 and Shell Smash at 43 | Tested (owner, 19 December) |
+| Pinsir learns Fury Cutter at 15, X-Scissor at 32 and Submission at 35 | Tested (owner, 19 December) |
+| Gastly learns Dark Pulse at 45 (Haunter and Gengar at 49); Venonat line Poison Fang at 19; Rhyhorn line Bulldoze at 15 | Tested (owner, 19 December) |
 | Slowking has Regenerator in place of Oblivious | Not yet tested |
 | Chikorita, Cyndaquil and Totodile families rebuilt; Meganium learns Petal Dance on evolving | Partly tested (Meganium's Petal Dance) |
-| Sentret, Hoothoot and Ledyba families rebuilt; Furret learns Agility and Noctowl Night Shade on evolving | Not yet tested |
-| No Pokémon learns moves one level apart: 17 small level shifts across the rebuilt lists | Not yet tested |
-| Spinarak, Chinchou and Togepi families rebuilt; Ariados learns Swords Dance and Togetic Air Cutter on evolving | Not yet tested |
+| Sentret, Hoothoot and Ledyba families rebuilt; Furret learns Agility and Noctowl Night Shade on evolving | Tested (owner, 19 December) |
+| No Pokémon learns moves one level apart: 17 small level shifts across the rebuilt lists | Tested (owner, 19 December) |
+| Spinarak, Chinchou and Togepi families rebuilt; Ariados learns Swords Dance and Togetic Air Cutter on evolving | Tested (owner, 19 December) |
 | Level-up lists can hold 25 moves (was 20), and the move relearner shows all of them | Not yet tested |
-| Natu, Mareep and Marill families rebuilt; Marill and Azumarill learn Play Rough at 25 | Not yet tested |
-| Sudowoodo, Hoppip family and Aipom rebuilt; the Hoppip family learns Tailwind at 30 | Not yet tested |
-| Sunkern, Yanma and Wooper families rebuilt; Sunflora learns Ember on evolving | Not yet tested |
-| Murkrow, Misdreavus and Wobbuffet families rebuilt; Murkrow can have Moxie | Not yet tested |
-| Girafarig, Pineco and Dunsparce families rebuilt; Girafarig can have Sap Sipper; Forretress learns Iron Head on evolving | Not yet tested |
-| Gligar, Snubbull and Qwilfish families rebuilt; Snubbull and Granbull learn Play Rough at 36; Granbull can have Sheer Force | Not yet tested |
-| Shuckle, Heracross and Sneasel rebuilt; Heracross has Moxie in place of Swarm; Sneasel learns Icicle Crash at 47 | Not yet tested |
-| Teddiursa, Slugma and Swinub families rebuilt; Piloswine learns Bulldoze on evolving | Not yet tested |
-| Corsola, Remoraid and Delibird families rebuilt; Remoraid and Octillery have Sniper; Delibird has a full list with Aurora Veil; Lapras learns Aurora Veil at 40 | Not yet tested |
-| Mantine, Skarmory and Houndour families rebuilt; Skarmory learns Brave Bird in place of Sky Attack; Butterfree learns Quiver Dance in place of Tail Glow | Not yet tested |
-| Venomoth learns Quiver Dance at 47 and Bellossom at 42 | Not yet tested |
-| Magcargo learns Scorch Sand on evolving | Not yet tested |
+| Natu, Mareep and Marill families rebuilt; Marill and Azumarill learn Play Rough at 25 | Tested (owner, 19 December) |
+| Sudowoodo, Hoppip family and Aipom rebuilt; the Hoppip family learns Tailwind at 30 | Tested (owner, 19 December) |
+| Sunkern, Yanma and Wooper families rebuilt; Sunflora learns Ember on evolving | Tested (owner, 19 December) |
+| Murkrow, Misdreavus and Wobbuffet families rebuilt; Murkrow can have Moxie | Tested (owner, 19 December) |
+| Girafarig, Pineco and Dunsparce families rebuilt; Girafarig can have Sap Sipper; Forretress learns Iron Head on evolving | Tested (owner, 19 December) |
+| Gligar, Snubbull and Qwilfish families rebuilt; Snubbull and Granbull learn Play Rough at 36; Granbull can have Sheer Force | Tested (owner, 19 December) |
+| Shuckle, Heracross and Sneasel rebuilt; Heracross has Moxie in place of Swarm; Sneasel learns Icicle Crash at 47 | Tested (owner, 19 December) |
+| Teddiursa, Slugma and Swinub families rebuilt; Piloswine learns Bulldoze on evolving | Tested (owner, 19 December) |
+| Corsola, Remoraid and Delibird families rebuilt; Remoraid and Octillery have Sniper; Delibird has a full list with Aurora Veil; Lapras learns Aurora Veil at 40 | Tested (owner, 19 December) |
+| Mantine, Skarmory and Houndour families rebuilt; Skarmory learns Brave Bird in place of Sky Attack; Butterfree learns Quiver Dance in place of Tail Glow | Tested (owner, 19 December) |
+| Venomoth learns Quiver Dance at 47 and Bellossom at 42 | Tested (owner, 19 December) |
+| Magcargo learns Scorch Sand on evolving | Tested (owner, 19 December) |
 | Phanpy, Stantler and Smeargle rebuilt; Phanpy can have Cute Charm, Donphan Sand Veil and Stantler Sap Sipper | Partly tested (Stantler's Sap Sipper) |
-| Miltank and the legendary beasts rebuilt; Miltank can have Sap Sipper; each beast knows its main attack of its own type when met at 50 | Not yet tested |
-| Larvitar family, Lugia, Ho-Oh and Celebi rebuilt (Generation 2 complete) | Not yet tested |
+| Miltank and the legendary beasts rebuilt; Miltank can have Sap Sipper; each beast knows its main attack of its own type when met at 50 | Tested (owner, 19 December) |
+| Larvitar family, Lugia, Ho-Oh and Celebi rebuilt (Generation 2 complete) | Tested (owner, 19 December) |
 
 ### Rules, options and screens
 | Change | In-game status |
