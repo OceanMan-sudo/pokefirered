@@ -419,7 +419,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterTyler[] = {
     {
         .iv = 0,
         .lvl = 19,
-        .species = SPECIES_MARILL,
+        .species = SPECIES_CHARMANDER,
     },
 };
 
