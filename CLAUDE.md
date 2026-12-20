@@ -20,6 +20,7 @@ These are the owner's standing instructions.
 10. **When a gym leader's levels change, change that badge's level cap to match** (`src/data/level_caps.h` and the table in DESIGN.md): the cap before each gym equals the leader's highest level (owner, 4 December).
 11. **When a move tutor's move or location changes, update [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md)** in the same commit (current vs original tutors; unplaced tutor moves are marked "Not implemented") (owner, 5 December).
 12. **Every new tutor move also goes in the Celadon Game Corner prize room** (right cashier, unlocked once its own tutor has taught it), unless that causes a problem; say so if it does (owner, 20 December). Script: `data/maps/CeladonCity_GameCorner_PrizeRoom/scripts.inc`.
+13. **When a trainer's team changes, update their VS SEEKER rematch teams to match** in the same change (the same swaps, at each rematch's levels), post-game rematches included. Rematch entries are in `src/vs_seeker.c`; many trainers reuse their first team, so check whether they have their own (owner, 20 December).
 
 ### Starting and finishing work
 

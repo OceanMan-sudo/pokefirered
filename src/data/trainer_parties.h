@@ -9114,7 +9114,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperJeff2[] = {
     {
         .iv = 0,
         .lvl = 25,
-        .species = SPECIES_RATICATE,
+        .species = SPECIES_URSARING,
     },
 };
 
@@ -9132,7 +9132,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperJeff3[] = {
     {
         .iv = 60,
         .lvl = 40,
-        .species = SPECIES_RATICATE,
+        .species = SPECIES_URSARING,
     },
 };
 
@@ -9145,7 +9145,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperJeff4[] = {
     {
         .iv = 120,
         .lvl = 54,
-        .species = SPECIES_RATICATE,
+        .species = SPECIES_URSARING,
     },
 };
 
