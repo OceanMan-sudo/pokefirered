@@ -7689,8 +7689,10 @@ Move_OMINOUS_WIND:
 	end
 
 Move_SCORCHED_SAND:
+	@ Sand Attack's dirt tinted orange-hot, with the flames starting as it lands on the target (one hit, not two moves in a row)
 	loadspritegfx ANIM_TAG_MUD_SAND
 	loadspritegfx ANIM_TAG_SMALL_EMBER
+	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_MUD_SAND, 0, 9, 9, RGB(31, 12, 0)
 	monbg ANIM_ATK_PARTNER
 	splitbgprio ANIM_ATTACKER
 	setalpha 12, 8
@@ -7704,15 +7706,17 @@ Move_SCORCHED_SAND:
 	call SandAttackDirt
 	call SandAttackDirt
 	call SandAttackDirt
-	waitforvisualfinish
+	delay 8
 	playsewithpan SE_M_FLAME_WHEEL, SOUND_PAN_TARGET
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 3, 0, 10, 1
+	createvisualtask AnimTask_BlendColorCycle, 2, F_PAL_TARGET, 2, 2, 0, 10, RGB(31, 12, 0)
 	call EmberFireHit
 	call EmberFireHit
 	call EmberFireHit
 	waitforvisualfinish
 	clearmonbg ANIM_ATK_PARTNER
 	blendoff
-	end	
+	end
 
 Move_NASTY_PLOT:
 	loadspritegfx ANIM_TAG_AMNESIA
