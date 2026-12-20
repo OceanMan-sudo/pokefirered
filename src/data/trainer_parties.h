@@ -291,6 +291,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterBen[] = {
         .lvl = 12,
         .species = SPECIES_EKANS,
     },
+    {
+        .iv = 0,
+        .lvl = 11,
+        .species = SPECIES_PIDGEY,
+    },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_GuitaristGale[] = {
@@ -501,6 +506,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterBen2[] = {
         .iv = 0,
         .lvl = 22,
         .species = SPECIES_ARBOK,
+    },
+    {
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_PIDGEOTTO,
     },
 };
 
@@ -727,6 +737,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassSally[] = {
         .iv = 0,
         .lvl = 11,
         .species = SPECIES_NIDORAN_F,
+    },
+    {
+        .iv = 0,
+        .lvl = 10,
+        .species = SPECIES_PIDGEY,
     },
 };
 
@@ -7185,6 +7200,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterBen3[] = {
         .lvl = 40,
         .species = SPECIES_ARBOK,
     },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_PIDGEOT,
+    },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterBen4[] = {
@@ -7197,6 +7217,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterBen4[] = {
         .iv = 120,
         .lvl = 48,
         .species = SPECIES_ARBOK,
+    },
+    {
+        .iv = 0,
+        .lvl = 48,
+        .species = SPECIES_PIDGEOT,
     },
 };
 
