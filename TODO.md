@@ -335,7 +335,7 @@ For each area:
 | Seafoam Islands | Wild tables changed 5/5, Lv 22–34 | ☐ | ☐ | — |
 | Cinnabar Island | Teams changed 1/8, Lv 34–46; wild tables changed 0/1; 1 new map; Battle House and a door (BUG-03, 09) | ☐ | ☐ | ☐ |
 | Pokémon Mansion | Teams changed 0/7, Lv 29–38; wild tables changed 4/4, Lv 28–42 | ☐ | ☐ | ☐ |
-| Route 21 | Teams changed 7/7 (19 December, Lv 30–41; CLAUDE and JACK removed); grass redone 19 December (North, Lv 31–37; South's unused grass table removed) and surfing redone (North and South, Lv 25–40) | ☐ | ☐ | ☐ |
+| Route 21 | Teams changed 7/7 (19 December, Lv 30–43; CLAUDE and JACK removed); grass redone 19 December (North, Lv 31–37; South's unused grass table removed) and surfing redone (North and South, Lv 25–40) | ☐ | ☐ | ☐ |
 
 #### Part 6: Sevii Islands 1–3 and Giovanni
 

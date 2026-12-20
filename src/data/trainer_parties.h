@@ -2363,6 +2363,16 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FishermanRonald[] = {
         .lvl = 38,
         .species = SPECIES_REMORAID,
     },
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_REMORAID,
+    },
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_GOLDEEN,
+    },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanClaude[] = {
@@ -2651,6 +2661,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleJerome[] = {
         .iv = 0,
         .lvl = 40,
         .species = SPECIES_CORSOLA,
+    },
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_GOLDUCK,
     },
 };
 
