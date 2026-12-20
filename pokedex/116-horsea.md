@@ -65,6 +65,7 @@
 | Route 19 | Surfing | 31–35 | 15% |
 | Route 20 | Good Rod | 5–15 | 60% |
 | Route 20 | Super Rod | 15–25 | 80% |
+| Route 20 | Surfing | 31–34 | 15% |
 | Route 21 North | Good Rod | 5–15 | 60% |
 | Route 21 North | Super Rod | 15–25 | 80% |
 | Route 21 South | Good Rod | 5–15 | 60% |

@@ -28,6 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Route 20 | Surfing | 31–34 | 5% |
 | Safari Zone Center | Super Rod | 15–25 | 10% |
 | Safari Zone Center | Surfing | 15–25 | 10% |
 | Safari Zone East | Super Rod | 15–25 | 10% |

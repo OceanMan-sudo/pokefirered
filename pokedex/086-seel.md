@@ -32,6 +32,7 @@
 | Four Island Icefall Cave Back | Grass | 43–47 | 40% |
 | Four Island Icefall Cave Entrance | Grass | 43–47 | 40% |
 | Four Island Icefall Cave Entrance | Surfing | 5–35 | 40% |
+| Route 20 | Surfing | 30–40 | 20% |
 | Seafoam Islands 1F | Grass | 27–28 | 30% |
 | Seafoam Islands B1F | Grass | 27–28 | 30% |
 | Seafoam Islands B2F | Grass | 30 | 30% |

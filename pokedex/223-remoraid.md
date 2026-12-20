@@ -49,6 +49,7 @@
 | Route 13 | Old Rod | 5 | 30% |
 | Route 19 | Old Rod | 5 | 30% |
 | Route 20 | Old Rod | 5 | 30% |
+| Route 20 | Surfing | 25–40 | 40% |
 | Route 21 North | Old Rod | 5 | 30% |
 | Route 21 North | Surfing | 34–38 | 20% |
 | Route 21 South | Old Rod | 5 | 30% |
