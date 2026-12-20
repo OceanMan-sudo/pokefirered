@@ -1288,7 +1288,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_KindlerTill[] = {
     {
         .iv = 0,
         .lvl = 24,
-        .species = SPECIES_MAGBY,
+        .species = SPECIES_SLUGMA,
     },
     {
         .iv = 0,
