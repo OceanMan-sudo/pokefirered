@@ -104,7 +104,7 @@ Not found in the wild in FireRed. Evolve Rhyhorn.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
-| Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route) |
+| Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

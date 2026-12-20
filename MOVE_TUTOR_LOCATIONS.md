@@ -2,7 +2,7 @@
 
 Documentation only. Built from the game files on 5 December 2026, updated 6 December (Celadon Body Slam, Celadon Seed Bomb) and 8 December (Game Corner prize room; light check: tutor constants in `include/constants/party_menu.h`, tutor scripts in `data/scripts/move_tutors.inc` and the maps that use them). Rows follow the tutor numbers; the vanilla columns are FireRed's original tutors.
 
-**Repeat tutor (8 December):** the right cashier in the Celadon Game Corner prize room teaches a move again for COINS once its own tutor below has taught it: 300 Metronome, Mimic, Seismic Toss; 500 Mega Punch, Substitute; 1,000 Body Slam, Focus Blast, Icy Wind, Seed Bomb, Shadow Claw; 2,000 Double-Edge, Mega Kick, Power Gem, Rock Slide, Swords Dance, Wild Charge; 5,000 Explosion. Not there: the three punches (already repeatable), Thunder Wave (now TM20) and the Two Island starter moves. Shadow Claw appears once the Pokémon Tower CHANNELER has taught it (`FLAG_TUTOR_SHADOW_CLAW`), Power Gem once the Strange Cave HIKER has (`FLAG_TUTOR_POWER_GEM`, 19 December). Rows marked "+ prize room" below.
+**Repeat tutor (8 December):** the right cashier in the Celadon Game Corner prize room teaches a move again for COINS once its own tutor below has taught it: 300 Metronome, Mimic, Seismic Toss; 500 Mega Punch, Substitute; 1,000 Body Slam, Focus Blast, Icy Wind, Seed Bomb, Shadow Claw; 2,000 Double-Edge, Mega Kick, Power Gem, Rock Slide, Scorch Sand, Swords Dance, Wild Charge; 5,000 Explosion. Not there: the three punches (already repeatable), Thunder Wave (now TM20) and the Two Island starter moves. Shadow Claw appears once the Pokémon Tower CHANNELER has taught it (`FLAG_TUTOR_SHADOW_CLAW`), Power Gem once the Strange Cave HIKER has (`FLAG_TUTOR_POWER_GEM`, 19 December), Scorch Sand once the Route 19 beach SWIMMER has (`FLAG_TUTOR_SCORCH_SAND`, 19 December). Rows marked "+ prize room" below.
 
 | Current Tutor Move | Current Location | Vanilla Tutor Move | Vanilla Location |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Wild Charge | Route 8, OFFICER JENNY (beat her five POLICEMEN) + prize room | — | — |
 | Tailwind | Route 14, ROOST CAFE YOUNGSTER at (2, 2), once (`FLAG_TUTOR_TAILWIND`; 10 December). Not in the prize room yet | — | — |
 | Power Gem | The Strange Cave HIKER, once (`FLAG_TUTOR_POWER_GEM`; 19 December): offered right after he is carried out of Strange Cave B4F (Route 21 South), then at the Cinnabar POKéMON CENTER if it wasn't taught + prize room (2,000 COINS) | — | — |
-| Scorch Sand | Route 19, beach SWIMMER at (9, 12): beat all seven Route 19 trainers, then she teaches it once (`FLAG_TUTOR_SCORCH_SAND`; 19 December). Not in the prize room yet | — | — |
+| Scorch Sand | Route 19, beach SWIMMER at (9, 12): beat all seven Route 19 trainers, then she teaches it once (`FLAG_TUTOR_SCORCH_SAND`; 19 December) + prize room (2,000 COINS) | — | — |
 | Frenzy Plant | Two Island, Cape Brink | Frenzy Plant | Two Island, Cape Brink |
 | Blast Burn | Two Island, Cape Brink | Blast Burn | Two Island, Cape Brink |
 | Hydro Cannon | Two Island, Cape Brink | Hydro Cannon | Two Island, Cape Brink |

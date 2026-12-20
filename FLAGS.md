@@ -11,7 +11,7 @@ Free and checked (14 December 2026): `FLAG_0x10F` and up (0x10A–0x10E taken 19
 | 0x10A | `FLAG_STRANGE_CAVE_HIKER_RESCUED` (was `FLAG_0x10A`) | Carried the HIKER out of Strange Cave B4F; hides him there (19 December) |
 | 0x10B | `FLAG_STRANGE_CAVE_HIKER_THANKED` (was `FLAG_0x10B`) | His thanks on Route 21 South are done; shows him at the Cinnabar POKéMON CENTER |
 | 0x10C | `FLAG_TUTOR_POWER_GEM` (was `FLAG_0x10C`) | The Strange Cave HIKER taught POWER GEM; unlocks it at the Game Corner prize room |
-| 0x10D | `FLAG_TUTOR_SCORCH_SAND` (was `FLAG_0x10D`) | The Route 19 beach SWIMMER taught SCORCH SAND |
+| 0x10D | `FLAG_TUTOR_SCORCH_SAND` (was `FLAG_0x10D`) | The Route 19 beach SWIMMER taught SCORCH SAND; unlocks it at the Game Corner prize room |
 | 0x10E | `FLAG_ROUTE19_SCORCH_SAND_INTRO` (was `FLAG_0x10E`) | The Route 19 SCORCH SAND tutor's first speech has been heard (later talks before the route is cleared get the short line) |
 | 0x106 | `FLAG_BOSS_BATTLE` (was `FLAG_0x106`) | Set by a map script just before a boss battle (Power Plant roof ZAPDOS); cleared after every battle in `FreeResetData_ReturnToOvOrDoEvolutions` |
 | 0x107 | `FLAG_BOSS_EXHAUSTED` (was `FLAG_0x107`) | The boss was worn down to 1 HP in the last boss battle (the map script reads it afterwards, then clears it) |

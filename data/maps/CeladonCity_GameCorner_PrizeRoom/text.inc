@@ -190,6 +190,9 @@ CeladonCity_GameCorner_PrizeRoom_Text_MenuRockSlide::
 CeladonCity_GameCorner_PrizeRoom_Text_MenuPowerGem::
     .string "POWER GEM{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
 
+CeladonCity_GameCorner_PrizeRoom_Text_MenuScorchSand::
+    .string "SCORCH SAND{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
+
 CeladonCity_GameCorner_PrizeRoom_Text_MenuSwordsDance::
     .string "SWORDS DANCE{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
 
