@@ -28,6 +28,7 @@ enum
     MENUITEM_LEVELCAP,
     MENUITEM_TRAINERITEMS,
     MENUITEM_AUTORUN,
+    MENUITEM_AUTOSURF,
     MENUITEM_CANCEL,
     MENUITEM_COUNT
 };
@@ -143,11 +144,12 @@ static const struct BgTemplate sOptionMenuBgTemplates[] =
 };
 
 static const u16 sOptionMenuPalette[] = INCBIN_U16("graphics/misc/option_menu.gbapal");
-static const u16 sOptionMenuItemCounts[MENUITEM_COUNT] = {4, 2, 2, 2, 2, 10, 2, 2, 2, 0};
+static const u16 sOptionMenuItemCounts[MENUITEM_COUNT] = {4, 2, 2, 2, 2, 10, 2, 2, 2, 2, 0};
 
 static const u8 sText_LevelCap[] = _("LEVEL CAP");
 static const u8 sText_TrainerItems[] = _("ITEMS VS TRAINERS");
 static const u8 sText_AutoRun[] = _("AUTO RUN");
+static const u8 sText_AutoSurf[] = _("AUTO FAST SURF");
 static const u8 sText_On[] = _("ON");
 static const u8 sText_Off[] = _("OFF");
 static const u8 sText_CapOnLevel[] = _("ON (Lv. ");
@@ -167,6 +169,7 @@ static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
     [MENUITEM_LEVELCAP]    = sText_LevelCap,
     [MENUITEM_TRAINERITEMS] = sText_TrainerItems,
     [MENUITEM_AUTORUN]     = sText_AutoRun,
+    [MENUITEM_AUTOSURF]    = sText_AutoSurf,
     [MENUITEM_CANCEL]      = gText_OptionMenuCancel,
 };
 
@@ -255,6 +258,7 @@ void CB2_OptionsMenuFromStartMenu(void)
     sOptionMenuPtr->option[MENUITEM_LEVELCAP] = gSaveBlock2Ptr->optionsLevelCapOff;
     sOptionMenuPtr->option[MENUITEM_TRAINERITEMS] = gSaveBlock2Ptr->optionsTrainerItemsOn;
     sOptionMenuPtr->option[MENUITEM_AUTORUN] = gSaveBlock2Ptr->optionsAutoRun;
+    sOptionMenuPtr->option[MENUITEM_AUTOSURF] = !gSaveBlock2Ptr->optionsAutoSurfOff;
     
     for (i = 0; i < MENUITEM_COUNT - 1; i++)
     {
@@ -570,6 +574,7 @@ static void BufferOptionMenuString(u8 selection)
         break;
     case MENUITEM_TRAINERITEMS:
     case MENUITEM_AUTORUN:
+    case MENUITEM_AUTOSURF:
         AddTextPrinterParameterized3(1, FONT_NORMAL, x, y, dst, -1, sOffOnOptions[sOptionMenuPtr->option[selection]]);
         break;
     default:
@@ -593,6 +598,7 @@ static void CloseAndSaveOptionMenu(u8 taskId)
     gSaveBlock2Ptr->optionsLevelCapOff = sOptionMenuPtr->option[MENUITEM_LEVELCAP];
     gSaveBlock2Ptr->optionsTrainerItemsOn = sOptionMenuPtr->option[MENUITEM_TRAINERITEMS];
     gSaveBlock2Ptr->optionsAutoRun = sOptionMenuPtr->option[MENUITEM_AUTORUN];
+    gSaveBlock2Ptr->optionsAutoSurfOff = !sOptionMenuPtr->option[MENUITEM_AUTOSURF];
     SetPokemonCryStereo(gSaveBlock2Ptr->optionsSound);
     FREE_AND_SET_NULL(sOptionMenuPtr);
     DestroyTask(taskId);

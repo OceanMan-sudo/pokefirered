@@ -508,8 +508,12 @@ static void PlayerNotOnBikeMoving(u8 direction, u16 heldKeys)
 
     if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_SURFING)
     {
-        // Same speed as running
-        PlayerWalkFast(direction);
+        // Fast surf works like running: with AUTO FAST SURF on (the default) you surf at bike speed
+        // and hold B for the normal surf speed (running speed); with it off, hold B to surf fast.
+        if (((heldKeys & B_BUTTON) != 0) == gSaveBlock2Ptr->optionsAutoSurfOff)
+            PlayerWalkFaster(direction);
+        else
+            PlayerWalkFast(direction);
         return;
     }
 

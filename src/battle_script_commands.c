@@ -19,6 +19,7 @@
 #include "party_menu.h"
 #include "trainer_pokemon_sprites.h"
 #include "field_specials.h"
+#include "field_player_avatar.h"
 #include "battle.h"
 #include "battle_message.h"
 #include "battle_anim.h"
@@ -9810,7 +9811,10 @@ static void Cmd_handleballthrow(void)
                     ballMultiplier = 10;
                 break;
             case ITEM_DIVE_BALL:
-                if (GetCurrentMapType() == MAP_TYPE_UNDERWATER)
+                // Hack: x3 on POKéMON met while the player is surfing (Kanto has no diving)
+                if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
+                    ballMultiplier = 30;
+                else if (GetCurrentMapType() == MAP_TYPE_UNDERWATER)
                     ballMultiplier = 35;
                 else
                     ballMultiplier = 10;

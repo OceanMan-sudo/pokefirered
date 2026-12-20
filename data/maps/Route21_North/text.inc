@@ -10,15 +10,16 @@ Route21_North_Text_RonaldPostBattle::
 	.string "Not one good POKéMON to be had!$"
 
 Route21_North_Text_WadeIntro::
-	.string "I got a big haul!\n"
-	.string "Wanna go for it?$"
+	.string "Ha! You absolute fool!\n"
+	.string "I am the legendary\l"
+	.string "MAGIKARP FISHERMAN!$"
 
 Route21_North_Text_WadeDefeat::
-	.string "Heheh, MAGIKARP just don't make\n"
-	.string "the grade, do they?$"
+	.string "Did I waste your time?$"
 
 Route21_North_Text_WadePostBattle::
-	.string "I seem to only catch MAGIKARP!$"
+	.string "Don't you just hate\n"
+	.string "running into me?$"
 
 Route21_North_Text_SpencerIntro::
 	.string "The sea cleanses my body and soul!$"

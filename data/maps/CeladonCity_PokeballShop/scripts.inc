@@ -117,10 +117,10 @@ PokeballGuy_Text_1:
 DiveBallGuy_Text_0:
 # 17 "data/maps/CeladonCity_PokeballShop/scripts.pory"
 	.string "They sell all sorts of POKé BALLS\n"
-	.string "here. They even sell the DIVE\l"
-	.string "BALL, even though there are no\l"
-	.string "diving spots in KANTO. I guess some\l"
-	.string "people just like the look of it?$"
+	.string "here. There are no diving spots in\l"
+	.string "KANTO, but the DIVE BALL still\l"
+	.string "works three times as well on\l"
+	.string "POKéMON you meet while SURFING!$"
 
 NetBallGuy_Text_0:
 # 25 "data/maps/CeladonCity_PokeballShop/scripts.pory"

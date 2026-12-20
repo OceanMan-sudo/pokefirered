@@ -38,8 +38,9 @@ The Options menu has a second page. Press **Down** past FRAME to reach it, and *
 | Level cap | Page 2 | **On** | Shows the current cap beside ON |
 | Items vs trainers | Page 2 | **Off** | Off: your Bag cannot be used in trainer battles (this includes the first rival battle). Wild battles and held items work normally |
 | Auto run | Page 2 | **On** (4 December) | On: you run without holding B, and holding B walks |
+| Auto fast surf | Page 2 | **On** (19 December) | On: you surf at bicycle speed, and holding B surfs at the normal speed (running speed). Off: normal surf speed, hold B to surf fast |
 
-A save made before these settings existed starts with the cap on, trainer battle items off and auto run off, and keeps the battle style it had.
+A save made before these settings existed starts with the cap on, trainer battle items off, auto run off and auto fast surf on, and keeps the battle style it had.
 
 ### Level cap
 | Badges | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
@@ -433,6 +434,7 @@ Where they are given out is decided area by area in the Kanto pass.
 
 - **EV-lowering berries** (POMEG, KELPSY, QUALOT, HONDEW, GREPA, TAMATO): lower one EV by 10 and raise friendship. Sold at the Celadon Vitamin House for 300 each (6 December).
 - **QUICK BALL**: 5x catch rate on the first turn of a battle, normal afterwards. 1000. Icon and throw sprite from the owner's sheets.
+- **DIVE BALL** (19 December): 3x catch rate on any POKéMON met while you are surfing (this includes fishing from the water, but not from the shore); 1x otherwise. Its description and the Celadon Poké Ball shop man say so.
 - **Free PREMIER BALL**: one for every 10 balls of any kind bought in one go.
 - Where held items and TMs can be found: [ITEMS.md](ITEMS.md).
 

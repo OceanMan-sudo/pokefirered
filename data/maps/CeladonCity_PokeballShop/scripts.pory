@@ -14,7 +14,7 @@ script PokeballGuy {
 script DiveBallGuy {
     lock
     faceplayer
-    msgbox(format("They sell all sorts of POKé BALLS here. They even sell the DIVE BALL, even though there are no diving spots in KANTO. I guess some people just like the look of it?"))
+    msgbox(format("They sell all sorts of POKé BALLS here. There are no diving spots in KANTO, but the DIVE BALL still works three times as well on POKéMON you meet while SURFING!"))
     release
     end
 }

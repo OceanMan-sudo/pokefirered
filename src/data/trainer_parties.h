@@ -2355,23 +2355,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FishermanElliot[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanRonald[] = {
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_SEAKING,
+        .lvl = 38,
+        .species = SPECIES_REMORAID,
     },
     {
         .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_GOLDEEN,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_SEAKING,
-    },
-    {
-        .iv = 0,
-        .lvl = 28,
-        .species = SPECIES_SEAKING,
+        .lvl = 38,
+        .species = SPECIES_REMORAID,
     },
 };
 
@@ -2391,32 +2381,32 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FishermanClaude[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanWade[] = {
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 30,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 30,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 30,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 30,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 30,
         .species = SPECIES_MAGIKARP,
     },
     {
         .iv = 0,
-        .lvl = 27,
+        .lvl = 30,
         .species = SPECIES_MAGIKARP,
     },
 };
@@ -2424,13 +2414,8 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FishermanWade[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_FishermanNolan[] = {
     {
         .iv = 0,
-        .lvl = 33,
+        .lvl = 41,
         .species = SPECIES_SEAKING,
-    },
-    {
-        .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_GOLDEEN,
     },
 };
 
@@ -2638,13 +2623,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleDarrin[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleSpencer[] = {
     {
         .iv = 0,
-        .lvl = 33,
+        .lvl = 40,
         .species = SPECIES_SEADRA,
     },
     {
         .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_TENTACRUEL,
+        .lvl = 40,
+        .species = SPECIES_DEWGONG,
     },
 };
 
@@ -2659,31 +2644,31 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleJack[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleJerome[] = {
     {
         .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_STARYU,
+        .lvl = 40,
+        .species = SPECIES_LANTURN,
     },
     {
         .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_WARTORTLE,
+        .lvl = 40,
+        .species = SPECIES_CORSOLA,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleRoland[] = {
     {
         .iv = 0,
-        .lvl = 32,
-        .species = SPECIES_POLIWHIRL,
+        .lvl = 40,
+        .species = SPECIES_POLIWAG,
     },
     {
         .iv = 0,
-        .lvl = 32,
-        .species = SPECIES_TENTACOOL,
+        .lvl = 40,
+        .species = SPECIES_POLIWRATH,
     },
     {
         .iv = 0,
-        .lvl = 32,
-        .species = SPECIES_SEADRA,
+        .lvl = 40,
+        .species = SPECIES_POLITOED,
     },
 };
 
@@ -7192,12 +7177,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SisAndBroLiaLuc[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_SisAndBroLilIan[] = {
     {
         .iv = 0,
-        .lvl = 33,
-        .species = SPECIES_SEADRA,
+        .lvl = 40,
+        .species = SPECIES_CLOYSTER,
     },
     {
         .iv = 0,
-        .lvl = 33,
+        .lvl = 40,
         .species = SPECIES_STARMIE,
     },
 };
@@ -10077,7 +10062,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SisAndBroLilIan2[] = {
     {
         .iv = 80,
         .lvl = 50,
-        .species = SPECIES_SEADRA,
+        .species = SPECIES_CLOYSTER,
     },
     {
         .iv = 80,
@@ -10090,7 +10075,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SisAndBroLilIan3[] = {
     {
         .iv = 120,
         .lvl = 55,
-        .species = SPECIES_SEADRA,
+        .species = SPECIES_CLOYSTER,
     },
     {
         .iv = 120,

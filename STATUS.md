@@ -6,8 +6,8 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Route 21** (south of Pallet), chosen 19 December. Encounters first: grass and surfing (fishing later). |
-| Next step | Owner tests the **Shadow Claw tutor** (Pokémon Tower 1F, after MR. FUJI; [steps](TODO.md#waiting-to-be-tested)) and the boss music change, Route 21 grass and surfing done (19 December; surfing chances are now 40/20/20/15/5 game-wide). Next: Route 21's trainers (all 9 still FireRed's, Lv 27–37). Routes 19–20 after. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
+| Current focus | **Route 21** (south of Pallet): encounters (fishing later), trainers, DIVE BALL and fast surf put in 19 December. |
+| Next step | Owner tests the **Shadow Claw tutor** (Pokémon Tower 1F, after MR. FUJI; [steps](TODO.md#waiting-to-be-tested)) and the boss music change, Route 21 encounters and trainers done, plus the DIVE BALL x3 when surfing and AUTO FAST SURF (19 December): owner builds and tests ([steps](TODO.md#waiting-to-be-tested)). Routes 19–20 after. Routes 19–20 after. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 
 ## Learnset progress
