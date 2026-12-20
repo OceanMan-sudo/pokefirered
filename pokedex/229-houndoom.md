@@ -87,6 +87,7 @@ Not found in the wild in FireRed. Evolve Houndour.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route) |
 
 ## Egg moves
 
@@ -97,3 +98,4 @@ See the first stage of its family.
 - **Abilities:** Early Bird or Flash Fire → Solar Power or Flash Fire
 - **Level-up moves:** rebuilt; added Dark Pulse, Snarl, Beat Up, Flame Wheel, Taunt, Nasty Plot, Destiny Bond
 - **TMs and HMs:** added TM18 Rain Dance, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
+- **Tutor moves:** added Scorch Sand

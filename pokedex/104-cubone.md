@@ -96,6 +96,7 @@
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
+| Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route) |
 
 ## Egg moves
 
@@ -120,4 +121,4 @@
 - **Abilities:** Rock Head or Lightningrod → Rock Head or Battle Armor
 - **Level-up moves:** rebuilt; added Endeavor
 - **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Icy Wind, Thunderpunch
+- **Tutor moves:** added Fire Punch, Icy Wind, Scorch Sand, Thunderpunch

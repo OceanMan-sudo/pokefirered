@@ -84,6 +84,7 @@
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
+| Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route) |
 
 ## Egg moves
 
@@ -94,4 +95,4 @@ See the first stage of its family.
 - **Stats:** Atk 80 → 100 (total 405 → 425)
 - **Level-up moves:** rebuilt; added Astonish, Sandstorm, Earth Power
 - **TMs and HMs:** added TM37 Sandstorm, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Shadow Claw
+- **Tutor moves:** added Scorch Sand, Shadow Claw

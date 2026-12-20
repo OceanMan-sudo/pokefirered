@@ -152,3 +152,50 @@ Route19_Text_LucNotEnoughMons::
     .string "LUC: I don't want to if I can't\n"
     .string "battle you with my big sis.\p"
     .string "Don't you have two POKéMON?$"
+
+Route19_Text_ScorchSandIntro::
+    .string "Ow! Ow! Hot! …Just kidding!\p"
+    .string "This sand gets hot enough to fry\n"
+    .string "an egg, but my feet don't even\l"
+    .string "feel it anymore.\p"
+    .string "With years on the beach days, I've\n"
+    .string "mastered the scorching sand!\p"
+    .string "I could teach your POKéMON to\n"
+    .string "use it, too.\p"
+    .string "But only a real beach regular\n"
+    .string "gets my secret.\p"
+    .string "Beat every SWIMMER on this route,\n"
+    .string "and then we'll talk!$"
+
+Route19_Text_ScorchSandStillSwimmers::
+    .string "There are still SWIMMERS splashing\n"
+    .string "around out there.\p"
+    .string "Come back when you've beaten\n"
+    .string "them all!$"
+
+Route19_Text_ScorchSandBeatEveryone::
+    .string "You beat every SWIMMER on\n"
+    .string "ROUTE 19!\l"
+    .string "That's real beach cred.\p"
+    .string "Okay, here's my secret. A POKéMON\n"
+    .string "can kick this hot sand right into\l"
+    .string "a foe's face, and it burns!\p"
+    .string "Want me to teach SCORCH SAND to\n"
+    .string "one of your POKéMON?$"
+
+Route19_Text_ScorchSandWhichMon::
+    .string "Which POKéMON should learn\n"
+    .string "SCORCH SAND?$"
+
+Route19_Text_ScorchSandDeclined::
+    .string "Your loss! The sand isn't going\n"
+    .string "anywhere.$"
+
+Route19_Text_ScorchSandTaught::
+    .string "Just don't try it barefoot.\n"
+    .string "It took me years to get here!$"
+
+Route19_Text_ScorchSandDone::
+    .string "Nothing beats lying on hot sand.\n"
+    .string "You should try it!\p"
+    .string "…Okay, maybe not.$"

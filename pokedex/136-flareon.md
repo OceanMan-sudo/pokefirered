@@ -87,6 +87,7 @@ Not found in the wild in FireRed. Evolve Eevee.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route) |
 
 ## Egg moves
 
@@ -96,3 +97,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Flame Wheel, Crunch, Wish, Flare Blitz; removed Leer
 - **TMs and HMs:** added HM04 Strength, HM06 Rock Smash, TM04 Calm Mind, TM22 Solarbeam, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Scorch Sand

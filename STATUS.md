@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Route 19** (south of Fuchsia), started 19 December: surf table done (owner's, [CHANGELOG](CHANGELOG.md#still-to-test)); fishing waits for the water pass. Route 19 has no items. New teams put in for its 7 remaining trainers (4 SWIMMERS removed). Next: a SCORCH SAND tutor (new SWIMMER on the beach, teaches after every Route 19 trainer is beaten): her dialogue and the learner list are waiting on the owner. |
+| Current focus | **Route 19** (south of Fuchsia), started 19 December: surf table done (owner's, [CHANGELOG](CHANGELOG.md#still-to-test)); fishing waits for the water pass. Route 19 has no items. New teams put in for its 7 remaining trainers (4 SWIMMERS removed). SCORCH SAND tutor (owner's beach SWIMMER) put in; owner tests Route 19 next. |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL and AUTO FAST SURF ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 
@@ -28,6 +28,8 @@
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).
 
 ## Suggested and not yet answered
+
+- SCORCH SAND in the Game Corner prize room (like POWER GEM, 2,000 COINS)? And MATTHEW's post-game rematch (still POLIWHIRL, POLIWRATH 49; his new team is CROCONAW, FERALIGATR 40). Asked 19 December.
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 - Pewter Museum: Steven Stone is a post-game reminder in TODO.md (the old helper-NPC home suggestion is out of date: the ability and nature changers have homes; only the egg move tutor is left, above).

@@ -92,6 +92,7 @@
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route) |
 
 ## Egg moves
 
@@ -102,3 +103,4 @@ See the first stage of its family.
 - **Stats:** HP 75 → 95 (total 510 → 530)
 - **Level-up moves:** rebuilt; added Mud Sport, Bide, Curse, Rock Tomb, Iron Head, Iron Defense, Fissure
 - **TMs and HMs:** added HM07 Waterfall, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Scorch Sand

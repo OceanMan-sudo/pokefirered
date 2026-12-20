@@ -83,6 +83,7 @@ Does not evolve.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route) |
 
 ## Egg moves
 
@@ -93,3 +94,4 @@ None.
 - **Abilities:** Pressure → Flash Fire
 - **Level-up moves:** rebuilt; added Eruption, Extrasensory, Sunny Day, Sacred Fire; removed Fire Spin, Swagger
 - **TMs and HMs:** added TM30 Shadow Ball, TM43 Bulldoze, TM45 Will-O-Wisp, TM50 Overheat; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
+- **Tutor moves:** added Scorch Sand

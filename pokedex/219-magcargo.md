@@ -90,6 +90,7 @@
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
+| Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route) |
 
 ## Egg moves
 
@@ -101,4 +102,4 @@ See the first stage of its family.
 - **Abilities:** Magma Armor or Flame Body → Magma Armor
 - **Level-up moves:** rebuilt; added Recover, Scorch Sand, Ancientpower, Power Gem, Earth Power, Overheat; removed Rock Slide
 - **TMs and HMs:** added TM22 Solarbeam, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Power Gem
+- **Tutor moves:** added Power Gem, Scorch Sand

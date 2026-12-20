@@ -284,8 +284,8 @@
 #define FLAG_STRANGE_CAVE_HIKER_RESCUED 0x10A // was FLAG_0x10A: carried the HIKER out of Strange Cave B4F (19 December 2026); hides him there
 #define FLAG_STRANGE_CAVE_HIKER_THANKED 0x10B // was FLAG_0x10B: the HIKER's thanks on Route 21 South are done; he is at the Cinnabar POKeMON CENTER from then on
 #define FLAG_TUTOR_POWER_GEM     0x10C // was FLAG_0x10C: the Strange Cave HIKER has taught POWER GEM; unlocks it at the Game Corner prize room
-#define FLAG_0x10D               0x10D
-#define FLAG_0x10E               0x10E
+#define FLAG_TUTOR_SCORCH_SAND   0x10D // was FLAG_0x10D: the Route 19 beach SWIMMER has taught SCORCH SAND (19 December 2026)
+#define FLAG_ROUTE19_SCORCH_SAND_INTRO 0x10E // was FLAG_0x10E: the Route 19 SCORCH SAND tutor's first speech has been heard (19 December 2026)
 #define FLAG_0x10F               0x10F
 #define FLAG_0x110               0x110
 #define FLAG_0x111               0x111
