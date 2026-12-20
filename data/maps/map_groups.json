@@ -176,12 +176,7 @@
     "SixIsland_PatternBush",
     "SixIsland_AlteringCave",
     "PowerPlant_ElevatorRoom",
-    "PowerPlant_Roof",
-    "StrangeCave_1F",
-    "StrangeCave_B1F",
-    "StrangeCave_B2F",
-    "StrangeCave_B3F",
-    "StrangeCave_B4F"
+    "PowerPlant_Roof"
   ],
   "gMapGroup_SpecialArea": [
     "NavelRock_Exterior",
@@ -243,7 +238,12 @@
     "BirthIsland_Exterior",
     "OneIsland_KindleRoad_EmberSpa",
     "BirthIsland_Harbor",
-    "NavelRock_Harbor"
+    "NavelRock_Harbor",
+    "StrangeCave_1F",
+    "StrangeCave_B1F",
+    "StrangeCave_B2F",
+    "StrangeCave_B3F",
+    "StrangeCave_B4F"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PalletTown",

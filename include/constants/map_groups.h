@@ -138,11 +138,6 @@
 #define MAP_SIX_ISLAND_ALTERING_CAVE             (122 | (1 << 8))
 #define MAP_POWER_PLANT_ELEVATOR_ROOM            (123 | (1 << 8))
 #define MAP_POWER_PLANT_ROOF                     (124 | (1 << 8))
-#define MAP_STRANGE_CAVE_1F                      (125 | (1 << 8))
-#define MAP_STRANGE_CAVE_B1F                     (126 | (1 << 8))
-#define MAP_STRANGE_CAVE_B2F                     (127 | (1 << 8))
-#define MAP_STRANGE_CAVE_B3F                     (128 | (1 << 8))
-#define MAP_STRANGE_CAVE_B4F                     (129 | (1 << 8))
 
 // gMapGroup_SpecialArea
 #define MAP_NAVEL_ROCK_EXTERIOR                       (0 | (2 << 8))
@@ -205,6 +200,11 @@
 #define MAP_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA          (57 | (2 << 8))
 #define MAP_BIRTH_ISLAND_HARBOR                       (58 | (2 << 8))
 #define MAP_NAVEL_ROCK_HARBOR                         (59 | (2 << 8))
+#define MAP_STRANGE_CAVE_1F                           (60 | (2 << 8))
+#define MAP_STRANGE_CAVE_B1F                          (61 | (2 << 8))
+#define MAP_STRANGE_CAVE_B2F                          (62 | (2 << 8))
+#define MAP_STRANGE_CAVE_B3F                          (63 | (2 << 8))
+#define MAP_STRANGE_CAVE_B4F                          (64 | (2 << 8))
 
 // gMapGroup_TownsAndRoutes
 #define MAP_PALLET_TOWN                          (0 | (3 << 8))
