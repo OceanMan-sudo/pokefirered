@@ -4621,12 +4621,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt26[] = {
     {
         .iv = 0,
         .lvl = 38,
-        .species = SPECIES_POLIWHIRL,
+        .species = SPECIES_PUPITAR,
     },
     {
         .iv = 0,
         .lvl = 38,
-        .species = SPECIES_POLITOED,
+        .species = SPECIES_FORRETRESS,
     },
 };
 
