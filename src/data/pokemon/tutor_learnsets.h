@@ -2051,7 +2051,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_EXPLOSION)
                       | TUTOR(MOVE_ROCK_SLIDE)
                       | TUTOR(MOVE_SUBSTITUTE)
-                      | TUTOR(MOVE_ICY_WIND),
+                      | TUTOR(MOVE_ICY_WIND)
+                      | TUTOR(MOVE_POWER_GEM),
 
     [SPECIES_REMORAID] = TUTOR(MOVE_DOUBLE_EDGE)
                        | TUTOR(MOVE_MIMIC)
@@ -2904,7 +2905,8 @@ static const u32 sTutorLearnsets[] =
                        | TUTOR(MOVE_EXPLOSION)
                        | TUTOR(MOVE_ROCK_SLIDE)
                        | TUTOR(MOVE_SUBSTITUTE)
-                       | TUTOR(MOVE_ICY_WIND),
+                       | TUTOR(MOVE_ICY_WIND)
+                       | TUTOR(MOVE_POWER_GEM),
 
     [SPECIES_SOLROCK] = TUTOR(MOVE_BODY_SLAM)
                       | TUTOR(MOVE_DOUBLE_EDGE)
