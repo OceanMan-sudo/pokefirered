@@ -28,7 +28,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 | Code base | Stay on the current code. Do not switch to the pokeemerald-expansion toolkit (artwork or ideas may still be borrowed, with credit) |
 | Audience | Only you |
 | Game version | FireRed first. A redone LeafGreen maybe later |
-| Pokémon | Focus on the original 386. **No Generation 3 before the Champion** (owner, 17 December); the NINJASK time-trial prize and the Fuchsia FEEBAS are deliberate exceptions. Generation 3, evolutionary relatives and more legends come [after 1.0](#after-version-10) |
+| Pokémon | Focus on the original 386. **No Generation 3 before the Champion** (owner, 17 December); the NINJASK time-trial prize, the Fuchsia FEEBAS and the Pewter Museum fossils (LILEEP, ANORITH) are deliberate exceptions. Generation 3, evolutionary relatives and more legends come [after 1.0](#after-version-10) |
 | Fairy type | Follow Generation 6, including the type chart |
 | Learnsets | Rebuilt for all three generations (see [LEARNSETS.md](LEARNSETS.md)). Move tutors are placed area by area (see [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md)) |
 | Trainers | Every trainer gets updated. AI stepped up by trainer type, not brutally hard: early trainers stay simple, stronger route trainers learn to go for knockouts, bosses keep their full logic with small tweaks |
@@ -51,6 +51,23 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 | Missing Pokémon | Give them sources during the Kanto pass |
 | Visual style | Stay consistent with FireRed: repurpose existing assets rather than a different art style |
 | Prize room tutors | Every tutor move is also sold in the Celadon Game Corner prize room once its tutor has taught it, unless that causes a problem (owner, 20 December). Trick and Tailwind added 20 December at 1,000 COINS |
+
+## Owner's reminders before 1.0 (20 December)
+
+Added by the owner as reminders; each needs its plan agreed before building.
+
+- [ ] **JESSIE & JAMES** first fight at Mt. Moon, another on the S.S. ANNE (today they're first fought at the Rocket Hideout B4F gate, then the ROOST CAFE and Silph Co. 11F)
+- [ ] **BUTCH and CASSIDY earlier:** BUTCH replaces the Nugget Bridge ROCKET (Route 24, `Route24_EventScript_Rocket`); CASSIDY replaces the ROCKET at the Cerulean dig house
+- [ ] **TVs:** give every TV in the region that hasn't been updated its own lines (Fuchsia and Saffron are done)
+- [ ] **Route 9:** add the anime's SANDSHREW character, as in Yellow
+- [ ] **Name rater** moves to Cerulean City (now in Lavender, `LavenderTown_House2`)
+- [ ] **Nature changer** moves into the name rater's old house (now the OLD WOMAN in MR. FUJI's house, ¥9,800)
+- [ ] **Johto starter gift NPC in Silph Co.** after the Rocket mission (today one Johto starter comes from the Celadon Hotel rescue or the ROOST CAFE: decide how the two fit together)
+- [ ] **Berry houses** (Pewter, Celadon, Vermilion) restyled like Emerald's berry shop north of Petalburg Woods
+- [ ] **Review the gatehouse east of Vermilion** (Route 11's east gatehouse, `Route11_EastEntrance`)
+- [ ] **New place for TM30 SHADOW BALL** (now PROF. OAK's AIDE in the Route 15 west gatehouse, for 50 species caught)
+- [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)
+- [ ] **SOFT SAND in Diglett's Cave** (today only a Game Corner prize)
 
 ## Open questions
 
@@ -299,7 +316,7 @@ A code check on 29 November found no way to get these (wild, gifts, set encounte
 - **Generations 1 and 2:** Mew, Celebi; Lugia and Ho-Oh only with event tickets nothing gives
 - **Generation 3:** Treecko, Grovyle, Sceptile, Torchic, Combusken, Blaziken, Mudkip, Marshtomp, Swampert, Nincada, Shedinja, Surskit, Masquerain, Wailmer, Wailord, Kecleon, Baltoy, Claydol, Nosepass, Sableye, Barboach, Whiscash, Luvdisc, Carvanha, Sharpedo, Spheal, Sealeo, Walrein, Cacnea, Cacturne, Snorunt, Glalie, Lunatone, Solrock, Mawile, Swablu, Altaria, Tropius, Whismur, Loudred, Exploud, Clamperl, Huntail, Gorebyss, Absol, Seviper, Zangoose, Relicanth, Beldum, Metang, Metagross, Regirock, Regice, Registeel, Kyogre, Groudon, Rayquaza, Latias, Latios, Jirachi, Deoxys
 
-Off the list since 29 November: Remoraid and Octillery (OLD ROD), Staryu and Starmie (Route 19 surfing, Safari Zone fishing), Chinchou and Lanturn (Safari Zone fishing), Mantine (Route 21 surfing), Ninjask (time-trial prize), Feebas and Milotic (Fuchsia SUPER ROD), one Johto starter line per save (the Celadon Hotel rescue reward or the ROOST CAFE, by your starter), Lileep, Cradily, Anorith and Armaldo (Pewter Museum fossils, revived in the Vermilion Fossil House; a Generation 3 source before the Champion, see BUGS.md "keep an eye on").
+Off the list since 29 November: Remoraid and Octillery (OLD ROD), Staryu and Starmie (Route 19 surfing, Safari Zone fishing), Chinchou and Lanturn (Safari Zone fishing), Mantine (Route 21 surfing), Ninjask (time-trial prize), Feebas and Milotic (Fuchsia SUPER ROD), one Johto starter line per save (the Celadon Hotel rescue reward or the ROOST CAFE, by your starter), Lileep, Cradily, Anorith and Armaldo (Pewter Museum fossils, revived in the Vermilion Fossil House; a Generation 3 exception before the Champion, fine by the owner, 20 December).
 
 Also note:
 - Lugia, Ho-Oh and Deoxys need event tickets nothing gives (Deoxys is on Birth Island).

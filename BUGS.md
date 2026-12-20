@@ -220,7 +220,7 @@ As found on 27 November:
 - **Old save files:** A new flag (`FLAG_0x900`) made the saved flag list longer. Saves made before that change are probably not compatible (**Assumption**). Every save change since keeps your current save working (Bag notes, 14 December).
 - **Memory:** EWRAM is nearly full by design (320 bytes free on 17 December); new features must allocate their memory while open (see CLAUDE.md).
 - **Maps:** a changed room (`map.bin`) alone doesn't rebuild the maps; run `touch data/layouts/layouts.json` before `make` (CLAUDE.md). A Makefile fix was offered on 2 December and is still unanswered (STATUS.md). No map may be number 127 in its group (Strange Cave, 19 December).
-- **Generation 3 before the Champion:** besides the NINJASK prize and the Fuchsia FEEBAS, LILEEP and ANORITH can be revived from the Pewter Museum fossils before the Champion. Not a bug; flagged against the "no Generation 3 before the Champion" rule (17 December).
+- **Generation 3 before the Champion:** LILEEP and ANORITH can be revived from the Pewter Museum fossils before the Champion. The owner is fine with it (20 December), like the NINJASK prize and the Fuchsia FEEBAS.
 - **Battle AI:** Opponents allow for some of the new abilities, but make few special decisions around the new abilities or moves.
 - **Removed Emerald trainer pictures:** Several Hoenn leader and Elite Four graphics were commented out to make room. Nothing found that still uses them (**Assumption** that this is safe).
 - **Automatic checks on GitHub:** `.github/workflows` came from the original project and checks for an exact copy of the original ROM, so it is expected to fail on a ROM hack (**Assumption**; I did not look at the results).
