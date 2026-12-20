@@ -22,15 +22,18 @@ const LOCALID_ROUTE21_SOUTH_HIKER = 7
 
 script Route21_South_EventScript_HikerThanks {
     lockall
+    textcolor(NPC_TEXT_COLOR_MALE)  # a map script has no selected NPC, so set the HIKER's blue text by hand
     turnobject(OBJ_EVENT_ID_PLAYER, DIR_WEST)
     turnobject(LOCALID_ROUTE21_SOUTH_HIKER, DIR_EAST)
-    msgbox(format("Fresh air… The sun… We're really out!\pThank you. I honestly thought I'd never see daylight again.\pThose MR. MIME… Every time I opened my eyes, one of them was standing a little closer. I never saw a single one move.\pI'm never traveling alone again."))
+    msgbox(format("Fresh air… The sun… We're really out!\pThank you. I honestly thought I'd never see daylight again.\pThose MR. MIME… Every time I opened my eyes, one of them was standing a little closer. I never saw a single one move.\pI'm never traveling alone again.", 200))
     setflag(FLAG_STRANGE_CAVE_HIKER_THANKED)
     setvar(VAR_TEMP_1, 2)
-    msgbox(format("Here, let me repay you. I've studied rocks and gems my whole life. I can teach one of your POKéMON POWER GEM!"))
+    msgbox(format("Here, let me repay you. I've studied rocks and gems my whole life. I can teach one of your POKéMON POWER GEM!", 200))
     call(EventScript_PowerGemTutor)
     lockall
-    msgbox(format("I'm going to rest my ankle right here. As far from those mimes as I can get…"))
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("I'm going to rest my ankle right here. As far from those mimes as I can get…", 200))
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
     releaseall
     end
 }
@@ -40,12 +43,12 @@ script Route21_South_EventScript_Hiker {
     lock
     faceplayer
     if (!flag(FLAG_TUTOR_POWER_GEM)) {
-        msgbox(format("Still want me to teach one of your POKéMON POWER GEM?"))
+        msgbox(format("Still want me to teach one of your POKéMON POWER GEM?", 200))
         call(EventScript_PowerGemTutor)
         lock
         faceplayer
     }
-    msgbox(format("I'm going to rest my ankle right here. As far from those mimes as I can get…"))
+    msgbox(format("I'm going to rest my ankle right here. As far from those mimes as I can get…", 200))
     release
     end
 }
@@ -55,15 +58,15 @@ script Route21_South_EventScript_Hiker {
 script EventScript_PowerGemTutor {
     call(EventScript_CanOnlyBeLearnedOnce)
     if (var(VAR_RESULT) == NO) {
-        msgbox(format("No? That's alright. Come find me if you change your mind."))
+        msgbox(format("No? That's alright. Come find me if you change your mind.", 200))
         return
     }
-    msgbox(format("Which POKéMON should learn POWER GEM?"))
+    msgbox(format("Which POKéMON should learn POWER GEM?", 200))
     setvar(VAR_0x8005, MOVETUTOR_POWER_GEM)
     special(ChooseMonForMoveTutor)
     waitstate
     if (var(VAR_RESULT) == FALSE) {
-        msgbox(format("No? That's alright. Come find me if you change your mind."))
+        msgbox(format("No? That's alright. Come find me if you change your mind.", 200))
         return
     }
     setflag(FLAG_TUTOR_POWER_GEM)

@@ -13,10 +13,10 @@ script StrangeCave_B4F_EventScript_Hiker {
     lock
     faceplayer
     if (!flag(FLAG_TEMP_2)) {
-        msgbox(format("Wh-who's there?! …Oh, thank goodness. A real person. Not one of… THEM.\pI don't even know where I am. I was walking along the coast, and the ground just gave way. I fell, and I landed here.\pI twisted my ankle in the fall. There's no way I can climb those ladders like this.\pAnd these MR. MIME… They haven't moved. Not once. They just stand there, pressing on walls that aren't there.\pPlease… if you had a strong POKéMON, it could carry me out of here."))
+        msgbox(format("Wh-who's there?! …Oh, thank goodness. A real person. Not one of… THEM.\pI don't even know where I am. I was walking along the coast, and the ground just gave way. I fell, and I landed here.\pI twisted my ankle in the fall. There's no way I can climb those ladders like this.\pAnd these MR. MIME… They haven't moved. Not once. They just stand there, pressing on walls that aren't there.\pPlease… if you had a strong POKéMON, it could carry me out of here.", 200))
         setflag(FLAG_TEMP_2)
     } else {
-        msgbox(format("Please… if you had a strong POKéMON, it could carry me out of here."))
+        msgbox(format("Please… if you had a strong POKéMON, it could carry me out of here.", 200))
     }
     if (!flag(FLAG_BADGE04_GET)) {
         goto(StrangeCave_B4F_EventScript_HikerNoStrength)
@@ -26,13 +26,13 @@ script StrangeCave_B4F_EventScript_Hiker {
         goto(StrangeCave_B4F_EventScript_HikerNoStrength)
     }
     bufferpartymonnick(STR_VAR_1, VAR_RESULT)
-    msgbox(format("Is that a POKéMON that can use STRENGTH? Could it carry me out of here? Please!"), MSGBOX_YESNO)
+    msgbox(format("Is that a POKéMON that can use STRENGTH? Could it carry me out of here? Please!", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
-        msgbox(format("You're just going to leave me here?! …Please… PLEASE change your mind!"))
+        msgbox(format("You're just going to leave me here?! …Please… PLEASE change your mind!", 200))
         release
         end
     }
-    msgbox(format("{STR_VAR_1} hoisted the HIKER onto its back!"))
+    msgbox(format("{STR_VAR_1} hoisted the HIKER onto its back!", 200))
     closemessage
     playse(SE_M_STRENGTH)
     waitse
@@ -43,7 +43,7 @@ script StrangeCave_B4F_EventScript_Hiker {
 }
 
 script StrangeCave_B4F_EventScript_HikerNoStrength {
-    msgbox(format("You don't have a POKéMON that can use STRENGTH? …Please, come back for me. Don't leave me down here with them!"))
+    msgbox(format("You don't have a POKéMON that can use STRENGTH? …Please, come back for me. Don't leave me down here with them!", 200))
     release
     end
 }
@@ -57,63 +57,63 @@ script StrangeCave_B4F_EventScript_MrMimeCry {
 
 script StrangeCave_B4F_EventScript_MrMime1 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME is pressing against an invisible wall."))
+    msgbox(format("MR. MIME is pressing against an invisible wall.", 200))
     release
     end
 }
 
 script StrangeCave_B4F_EventScript_MrMime2 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME stares at you without blinking."))
+    msgbox(format("MR. MIME stares at you without blinking.", 200))
     release
     end
 }
 
 script StrangeCave_B4F_EventScript_MrMime3 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME mimes climbing a ladder… upward."))
+    msgbox(format("MR. MIME mimes climbing a ladder… upward.", 200))
     release
     end
 }
 
 script StrangeCave_B4F_EventScript_MrMime4 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME slowly raises one finger to its lips."))
+    msgbox(format("MR. MIME slowly raises one finger to its lips.", 200))
     release
     end
 }
 
 script StrangeCave_B4F_EventScript_MrMime5 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME is miming a twisted ankle."))
+    msgbox(format("MR. MIME mimes a twisted ankle.", 200))
     release
     end
 }
 
 script StrangeCave_B4F_EventScript_MrMime6 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME mimes a hiker screaming."))
+    msgbox(format("MR. MIME mimes a hiker screaming.", 200))
     release
     end
 }
 
 script StrangeCave_B4F_EventScript_MrMime7 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME mimes pulling on a rope… You feel a tug."))
+    msgbox(format("MR. MIME mimes pulling on a rope… You feel a tug.", 200))
     release
     end
 }
 
 script StrangeCave_B4F_EventScript_MrMime8 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME is miming someone falling from very, very high up."))
+    msgbox(format("MR. MIME is miming someone falling from very, very high up.", 200))
     release
     end
 }
 
 script StrangeCave_B4F_EventScript_MrMime9 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME bows to you. Far too deeply."))
+    msgbox(format("MR. MIME bows to you. Far too deeply.", 200))
     release
     end
 }

@@ -33,122 +33,128 @@ Route21_South_EventScript_HikerThanks::
 # 24 "data/maps/Route21_South/scripts.pory"
 	lockall
 # 25 "data/maps/Route21_South/scripts.pory"
-	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
+	textcolor NPC_TEXT_COLOR_MALE
 # 26 "data/maps/Route21_South/scripts.pory"
-	turnobject 7, DIR_EAST
+	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
 # 27 "data/maps/Route21_South/scripts.pory"
-	msgbox Route21_South_EventScript_HikerThanks_Text_0
+	turnobject 7, DIR_EAST
 # 28 "data/maps/Route21_South/scripts.pory"
-	setflag FLAG_STRANGE_CAVE_HIKER_THANKED
+	msgbox Route21_South_EventScript_HikerThanks_Text_0
 # 29 "data/maps/Route21_South/scripts.pory"
-	setvar VAR_TEMP_1, 2
+	setflag FLAG_STRANGE_CAVE_HIKER_THANKED
 # 30 "data/maps/Route21_South/scripts.pory"
-	msgbox Route21_South_EventScript_HikerThanks_Text_1
+	setvar VAR_TEMP_1, 2
 # 31 "data/maps/Route21_South/scripts.pory"
-	call EventScript_PowerGemTutor
+	msgbox Route21_South_EventScript_HikerThanks_Text_1
 # 32 "data/maps/Route21_South/scripts.pory"
-	lockall
+	call EventScript_PowerGemTutor
 # 33 "data/maps/Route21_South/scripts.pory"
-	msgbox Route21_South_EventScript_HikerThanks_Text_2
+	lockall
 # 34 "data/maps/Route21_South/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 35 "data/maps/Route21_South/scripts.pory"
+	msgbox Route21_South_EventScript_HikerThanks_Text_2
+# 36 "data/maps/Route21_South/scripts.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 37 "data/maps/Route21_South/scripts.pory"
 	releaseall
 	end
 
 
 Route21_South_EventScript_Hiker::
-# 40 "data/maps/Route21_South/scripts.pory"
+# 43 "data/maps/Route21_South/scripts.pory"
 	lock
-# 41 "data/maps/Route21_South/scripts.pory"
+# 44 "data/maps/Route21_South/scripts.pory"
 	faceplayer
-# 42 "data/maps/Route21_South/scripts.pory"
+# 45 "data/maps/Route21_South/scripts.pory"
 	goto_if_unset FLAG_TUTOR_POWER_GEM, Route21_South_EventScript_Hiker_2
 Route21_South_EventScript_Hiker_1:
-# 48 "data/maps/Route21_South/scripts.pory"
+# 51 "data/maps/Route21_South/scripts.pory"
 	msgbox Route21_South_EventScript_HikerThanks_Text_2
-# 49 "data/maps/Route21_South/scripts.pory"
+# 52 "data/maps/Route21_South/scripts.pory"
 	release
 	end
 
 Route21_South_EventScript_Hiker_2:
-# 43 "data/maps/Route21_South/scripts.pory"
-	msgbox Route21_South_EventScript_Hiker_Text_0
-# 44 "data/maps/Route21_South/scripts.pory"
-	call EventScript_PowerGemTutor
-# 45 "data/maps/Route21_South/scripts.pory"
-	lock
 # 46 "data/maps/Route21_South/scripts.pory"
+	msgbox Route21_South_EventScript_Hiker_Text_0
+# 47 "data/maps/Route21_South/scripts.pory"
+	call EventScript_PowerGemTutor
+# 48 "data/maps/Route21_South/scripts.pory"
+	lock
+# 49 "data/maps/Route21_South/scripts.pory"
 	faceplayer
 	goto Route21_South_EventScript_Hiker_1
 
 
 EventScript_PowerGemTutor::
-# 56 "data/maps/Route21_South/scripts.pory"
+# 59 "data/maps/Route21_South/scripts.pory"
 	call EventScript_CanOnlyBeLearnedOnce
-# 57 "data/maps/Route21_South/scripts.pory"
+# 60 "data/maps/Route21_South/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq EventScript_PowerGemTutor_2
-# 61 "data/maps/Route21_South/scripts.pory"
-	msgbox EventScript_PowerGemTutor_Text_1
-# 62 "data/maps/Route21_South/scripts.pory"
-	setvar VAR_0x8005, MOVETUTOR_POWER_GEM
-# 63 "data/maps/Route21_South/scripts.pory"
-	special ChooseMonForMoveTutor
 # 64 "data/maps/Route21_South/scripts.pory"
-	waitstate
+	msgbox EventScript_PowerGemTutor_Text_1
 # 65 "data/maps/Route21_South/scripts.pory"
+	setvar VAR_0x8005, MOVETUTOR_POWER_GEM
+# 66 "data/maps/Route21_South/scripts.pory"
+	special ChooseMonForMoveTutor
+# 67 "data/maps/Route21_South/scripts.pory"
+	waitstate
+# 68 "data/maps/Route21_South/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq EventScript_PowerGemTutor_5
-# 69 "data/maps/Route21_South/scripts.pory"
+# 72 "data/maps/Route21_South/scripts.pory"
 	setflag FLAG_TUTOR_POWER_GEM
 	return
 
 EventScript_PowerGemTutor_2:
-# 58 "data/maps/Route21_South/scripts.pory"
+# 61 "data/maps/Route21_South/scripts.pory"
 	msgbox EventScript_PowerGemTutor_Text_0
 	return
 
 EventScript_PowerGemTutor_5:
-# 66 "data/maps/Route21_South/scripts.pory"
+# 69 "data/maps/Route21_South/scripts.pory"
 	msgbox EventScript_PowerGemTutor_Text_0
 	return
 
 
 Route21_South_EventScript_HikerThanks_Text_0:
-# 27 "data/maps/Route21_South/scripts.pory"
+# 28 "data/maps/Route21_South/scripts.pory"
 	.string "Fresh air… The sun… We're really\n"
 	.string "out!\p"
 	.string "Thank you. I honestly thought I'd\n"
 	.string "never see daylight again.\p"
-	.string "Those MR. MIME… Every time I opened\n"
-	.string "my eyes, one of them was standing a\l"
-	.string "little closer. I never saw a single\l"
-	.string "one move.\p"
+	.string "Those MR. MIME… Every time I\n"
+	.string "opened my eyes, one of them was\l"
+	.string "standing a little closer. I never\l"
+	.string "saw a single one move.\p"
 	.string "I'm never traveling alone again.$"
 
 Route21_South_EventScript_HikerThanks_Text_1:
-# 30 "data/maps/Route21_South/scripts.pory"
-	.string "Here, let me repay you. I've studied\n"
-	.string "rocks and gems my whole life. I can\l"
-	.string "teach one of your POKéMON POWER\l"
-	.string "GEM!$"
+# 31 "data/maps/Route21_South/scripts.pory"
+	.string "Here, let me repay you. I've\n"
+	.string "studied rocks and gems my whole\l"
+	.string "life. I can teach one of your\l"
+	.string "POKéMON POWER GEM!$"
 
 Route21_South_EventScript_HikerThanks_Text_2:
-# 33 "data/maps/Route21_South/scripts.pory"
+# 35 "data/maps/Route21_South/scripts.pory"
 	.string "I'm going to rest my ankle right\n"
-	.string "here. As far from those mimes as I\l"
-	.string "can get…$"
+	.string "here. As far from those mimes as\l"
+	.string "I can get…$"
 
 Route21_South_EventScript_Hiker_Text_0:
-# 43 "data/maps/Route21_South/scripts.pory"
+# 46 "data/maps/Route21_South/scripts.pory"
 	.string "Still want me to teach one of your\n"
 	.string "POKéMON POWER GEM?$"
 
 EventScript_PowerGemTutor_Text_0:
-# 58 "data/maps/Route21_South/scripts.pory"
+# 61 "data/maps/Route21_South/scripts.pory"
 	.string "No? That's alright. Come find me if\n"
 	.string "you change your mind.$"
 
 EventScript_PowerGemTutor_Text_1:
-# 61 "data/maps/Route21_South/scripts.pory"
+# 64 "data/maps/Route21_South/scripts.pory"
 	.string "Which POKéMON should learn POWER\n"
 	.string "GEM?$"

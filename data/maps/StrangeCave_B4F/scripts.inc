@@ -182,8 +182,9 @@ StrangeCave_B4F_EventScript_MrMime9::
 
 StrangeCave_B4F_EventScript_Hiker_Text_0:
 # 16 "data/maps/StrangeCave_B4F/scripts.pory"
-	.string "Wh-who's there?! …Oh, thank goodness.\n"
-	.string "A real person. Not one of… THEM.\p"
+	.string "Wh-who's there?! …Oh, thank\n"
+	.string "goodness. A real person. Not one\l"
+	.string "of… THEM.\p"
 	.string "I don't even know where I am. I was\n"
 	.string "walking along the coast, and the\l"
 	.string "ground just gave way. I fell, and\l"
@@ -193,26 +194,29 @@ StrangeCave_B4F_EventScript_Hiker_Text_0:
 	.string "ladders like this.\p"
 	.string "And these MR. MIME… They haven't\n"
 	.string "moved. Not once. They just stand\l"
-	.string "there, pressing on walls that aren't\l"
-	.string "there.\p"
-	.string "Please… if you had a strong POKéMON,\n"
-	.string "it could carry me out of here.$"
+	.string "there, pressing on walls that\l"
+	.string "aren't there.\p"
+	.string "Please… if you had a strong\n"
+	.string "POKéMON, it could carry me out of\l"
+	.string "here.$"
 
 StrangeCave_B4F_EventScript_Hiker_Text_1:
 # 19 "data/maps/StrangeCave_B4F/scripts.pory"
-	.string "Please… if you had a strong POKéMON,\n"
-	.string "it could carry me out of here.$"
+	.string "Please… if you had a strong\n"
+	.string "POKéMON, it could carry me out of\l"
+	.string "here.$"
 
 StrangeCave_B4F_EventScript_Hiker_Text_2:
 # 29 "data/maps/StrangeCave_B4F/scripts.pory"
 	.string "Is that a POKéMON that can use\n"
-	.string "STRENGTH? Could it carry me out of\l"
-	.string "here? Please!$"
+	.string "STRENGTH? Could it carry me out\l"
+	.string "of here? Please!$"
 
 StrangeCave_B4F_EventScript_Hiker_Text_3:
 # 31 "data/maps/StrangeCave_B4F/scripts.pory"
-	.string "You're just going to leave me here?!\n"
-	.string "…Please… PLEASE change your mind!$"
+	.string "You're just going to leave me\n"
+	.string "here?! …Please… PLEASE change\l"
+	.string "your mind!$"
 
 StrangeCave_B4F_EventScript_Hiker_Text_4:
 # 35 "data/maps/StrangeCave_B4F/scripts.pory"
@@ -248,7 +252,7 @@ StrangeCave_B4F_EventScript_MrMime4_Text_0:
 
 StrangeCave_B4F_EventScript_MrMime5_Text_0:
 # 88 "data/maps/StrangeCave_B4F/scripts.pory"
-	.string "MR. MIME is miming a twisted ankle.$"
+	.string "MR. MIME mimes a twisted ankle.$"
 
 StrangeCave_B4F_EventScript_MrMime6_Text_0:
 # 95 "data/maps/StrangeCave_B4F/scripts.pory"

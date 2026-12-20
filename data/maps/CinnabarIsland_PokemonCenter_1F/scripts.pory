@@ -153,12 +153,12 @@ script CinnabarIsland_PokemonCenter_1F_EventScript_Hiker {
     lock
     faceplayer
     if (!flag(FLAG_TUTOR_POWER_GEM)) {
-        msgbox(format("Oh! It's you! I'm resting my ankle here until I can walk properly again.\pStill want me to teach one of your POKéMON POWER GEM?"))
+        msgbox(format("Oh! It's you! I'm resting my ankle here until I can walk properly again.\pStill want me to teach one of your POKéMON POWER GEM?", 200))
         call(EventScript_PowerGemTutor)
         lock
         faceplayer
     }
-    msgbox(format("My ankle's healing up nicely. The NURSE says I'll be walking the coast again in no time.\pI know it's not real, but sometimes I feel like there is an invisible wall around me…"))
+    msgbox(format("My ankle's healing up nicely. The NURSE says I'll be walking the coast again in no time.", 200))
     release
     end
 }

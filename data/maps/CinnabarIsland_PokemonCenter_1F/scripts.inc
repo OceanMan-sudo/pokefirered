@@ -329,7 +329,4 @@ CinnabarIsland_PokemonCenter_1F_EventScript_Hiker_Text_1:
 # 161 "data/maps/CinnabarIsland_PokemonCenter_1F/scripts.pory"
 	.string "My ankle's healing up nicely. The\n"
 	.string "NURSE says I'll be walking the\l"
-	.string "coast again in no time.\p"
-	.string "I know it's not real, but sometimes I\n"
-	.string "feel like there is an invisible wall\l"
-	.string "around me…$"
+	.string "coast again in no time.$"
