@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Route 21** (south of Pallet): encounters (fishing later), trainers, DIVE BALL, fast surf and the Strange Cave put in 19 December. |
-| Next step | Owner builds and tests the 19 December Route 21 batch ([steps](TODO.md#waiting-to-be-tested)): encounters, trainers, DIVE BALL x3 when surfing, AUTO FAST SURF and the **Strange Cave** (Mr. Mime cave, HIKER and POWER GEM tutor; [notes](docs/owner_notes/2026-12-19_route21.md#mr-mime-cave)); also still the **Shadow Claw tutor** (Pokémon Tower 1F, after MR. FUJI) and the boss music change. Routes 19–20 after. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
+| Next step | Owner builds and tests the 19 December Route 21 batch ([steps](TODO.md#waiting-to-be-tested)): encounters, trainers, DIVE BALL x3 when surfing, AUTO FAST SURF and the **Strange Cave** (Mr. Mime cave, HIKER and POWER GEM tutor; [notes](docs/owner_notes/2026-12-19_route21.md#mr-mime-cave)); also still the **Shadow Claw tutor** (Pokémon Tower 1F, after MR. FUJI) and the boss music change. Proposed and waiting on the owner (19 December): move the Strange Cave island into a hidden rock-walled lagoon east of Route 21 South (map widened east) and return the original island to vanilla. Routes 19–20 after. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 
 ## Learnset progress
