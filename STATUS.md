@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Route 19** (south of Fuchsia), started 19 December: surf table done (owner's, [CHANGELOG](CHANGELOG.md#still-to-test)); fishing waits for the water pass. Route 19 has no items; its 11 trainers (10 SWIMMERS and SIS & BRO LIA & LUC, 27–30) are still FireRed's, shown to the owner for new teams and lines. |
+| Current focus | **Route 19** (south of Fuchsia), started 19 December: surf table done (owner's, [CHANGELOG](CHANGELOG.md#still-to-test)); fishing waits for the water pass. Route 19 has no items. New teams put in for its 7 remaining trainers (4 SWIMMERS removed). Next: a SCORCH SAND tutor (new SWIMMER on the beach, teaches after every Route 19 trainer is beaten): her dialogue and the learner list are waiting on the owner. |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL and AUTO FAST SURF ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 
