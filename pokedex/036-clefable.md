@@ -102,7 +102,7 @@ Not found in the wild in FireRed. Evolve Clefairy.
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Softboiled | Normal | Status | — | 100 | Not implemented |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F; Celadon Game Corner prize room (coins, after the tutor) |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |

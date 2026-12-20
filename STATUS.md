@@ -1,13 +1,13 @@
 # STATUS.md — where things stand
 
-**Last updated:** 20 December 2026 (TODO.md review). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 20 December 2026 (TODO.md and BUGS.md review; prize room TRICK and TAILWIND). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
 | Current focus | **Seafoam Islands** next (new chat). Routes 19 and 20 done and tested by the owner 20 December (TIFFANY's SEAKING raised to 41 after); details in [CHANGELOG](CHANGELOG.md). Fishing on both waits for the water pass. |
-| Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL and AUTO FAST SURF ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
+| Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL, AUTO FAST SURF and TRICK and TAILWIND in the prize room (20 December) ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 
 ## Learnset progress
@@ -26,6 +26,7 @@
 - BLAINE: ARCANINE raised to 50 for now (owner, 17 December), so the cap after SABRINA is 50; BLAINE is redone at Cinnabar. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
 - Homes still to pick: TM13 ICE BEAM, TM24 THUNDERBOLT, TM35 FLAMETHROWER (owner has an idea), and the egg move tutor.
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).
+- **Generation 3 before the Champion:** LILEEP and ANORITH can be revived from the Pewter Museum fossils before the Champion (found 20 December). Keep, or move behind the Champion?
 
 ## Suggested and not yet answered
 

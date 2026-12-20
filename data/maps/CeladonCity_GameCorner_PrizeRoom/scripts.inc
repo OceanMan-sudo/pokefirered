@@ -355,7 +355,8 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_BagFull::
 @ ---------------------------------------------------------------------------
 @ Right cashier: move tutor for COINS. A move is listed only once its one-time
 @ tutor (or route reward) has been used. Repeatable tutors (the three punches)
-@ and the Two Island starter moves are not here. Sorted by cost, then name.
+@ and the Two Island starter moves are not here. Every new tutor move is added
+@ here too unless that causes a problem (owner, 20 December 2026). Sorted by cost, then name.
 @ ---------------------------------------------------------------------------
 CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTutor::
 	lock
@@ -384,6 +385,8 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTutor::
 	case 7, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorIcyWind
 	case 8, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSeedBomb
 	case 9, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorShadowClaw
+	case 19, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorTailwind
+	case 20, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorTrick
 	case 10, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorDoubleEdge
 	case 11, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorMegaKick
 	case 12, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorRockSlide
@@ -471,6 +474,20 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedShadowClaw:
 	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipShadowClaw
 	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuShadowClaw, 9
 CeladonCity_GameCorner_PrizeRoom_EventScript_SkipShadowClaw:
+	goto_if_set FLAG_TUTOR_TAILWIND, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedTailwind
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipTailwind
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedTailwind:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipTailwind
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuTailwind, 19
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipTailwind:
+	goto_if_set FLAG_TUTOR_TRICK, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedTrick
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipTrick
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedTrick:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipTrick
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuTrick, 20
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipTrick:
 	goto_if_set FLAG_TUTOR_DOUBLE_EDGE, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedDoubleEdge
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipDoubleEdge
 CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedDoubleEdge:
@@ -646,6 +663,20 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_TutorWildCharge:
 	setvar VAR_0x8005, MOVETUTOR_WILD_CHARGE
 	setvar VAR_TEMP_3, MOVE_WILD_CHARGE
 	setvar VAR_TEMP_2, 2000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorTailwind:
+	setvar VAR_0x8005, MOVETUTOR_TAILWIND
+	setvar VAR_TEMP_3, MOVE_TAILWIND
+	setvar VAR_TEMP_2, 1000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorTrick:
+	setvar VAR_0x8005, MOVETUTOR_TRICK
+	setvar VAR_TEMP_3, MOVE_TRICK
+	setvar VAR_TEMP_2, 1000
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
 	end
 

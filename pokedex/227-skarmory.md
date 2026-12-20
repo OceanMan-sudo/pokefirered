@@ -87,7 +87,7 @@ Does not evolve.
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
-| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

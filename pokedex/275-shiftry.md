@@ -93,7 +93,7 @@ Not found in the wild in FireRed. Evolve Nuzleaf.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
-| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER) |
+| Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 

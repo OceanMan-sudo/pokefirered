@@ -1,10 +1,10 @@
 # TODO — roadmap and outstanding tasks
 
-Last updated: 20 December 2026 (full review: finished work moved out, stale rows fixed against the game files, post-game and after-1.0 plans gathered in one place). Scope set 27 November 2026. What was done and when is in [CHANGELOG.md](CHANGELOG.md); this file only lists what is still to do, plus the decisions that steer it.
+Last updated: 20 December 2026 (full review: finished work moved out, stale rows fixed against the game files; the owner set everything post-game and every expansion to after 1.0). Scope set 27 November 2026. What was done and when is in [CHANGELOG.md](CHANGELOG.md); this file only lists what is still to do, plus the decisions that steer it.
 
 ## Version 1 goal
 
-A quality-of-life upgrade and a new difficulty curve with fresh teams, across a freshened-up Kanto, with rules that suit Nuzlocke play. Bigger new adventures are a stretch goal.
+A quality-of-life upgrade and a new difficulty curve with fresh teams, across a freshened-up Kanto, with rules that suit Nuzlocke play. Bigger new adventures (expansions, new post-game features) come [after 1.0](#after-version-10).
 
 **Guiding rule for the Kanto pass (owner, 29 November):** FireRed should still feel like FireRed, and Kanto like Kanto, but spiced up with QoL and interesting new things (new graphics, NPCs and features are welcome where they fit).
 
@@ -28,7 +28,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 | Code base | Stay on the current code. Do not switch to the pokeemerald-expansion toolkit (artwork or ideas may still be borrowed, with credit) |
 | Audience | Only you |
 | Game version | FireRed first. A redone LeafGreen maybe later |
-| Pokémon | Focus on the original 386. **No Generation 3 before the Champion** (owner, 17 December); the NINJASK time-trial prize and the Fuchsia FEEBAS are deliberate exceptions. Generation 3 comes in the post-game. Evolutionary relatives, and maybe more legends, later |
+| Pokémon | Focus on the original 386. **No Generation 3 before the Champion** (owner, 17 December); the NINJASK time-trial prize and the Fuchsia FEEBAS are deliberate exceptions. Generation 3, evolutionary relatives and more legends come [after 1.0](#after-version-10) |
 | Fairy type | Follow Generation 6, including the type chart |
 | Learnsets | Rebuilt for all three generations (see [LEARNSETS.md](LEARNSETS.md)). Move tutors are placed area by area (see [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md)) |
 | Trainers | Every trainer gets updated. AI stepped up by trainer type, not brutally hard: early trainers stay simple, stronger route trainers learn to go for knockouts, bosses keep their full logic with small tweaks |
@@ -50,6 +50,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 | Egg moves without a parent, Gen 1–2-only TM entries | Drop them (owner, 29 November). List to be shown before removal |
 | Missing Pokémon | Give them sources during the Kanto pass |
 | Visual style | Stay consistent with FireRed: repurpose existing assets rather than a different art style |
+| Prize room tutors | Every tutor move is also sold in the Celadon Game Corner prize room once its tutor has taught it, unless that causes a problem (owner, 20 December). Trick and Tailwind added 20 December at 1,000 COINS |
 
 ## Open questions
 
@@ -57,24 +58,22 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 - **TM homes:** TM13 ICE BEAM, TM24 THUNDERBOLT and TM35 FLAMETHROWER are nowhere yet (owner has an idea, 17 December).
 - **Egg move tutor's home** (`EventScript_EggMoveTutor`; could join the post-game tutor house).
 - **Silph Co. product lab:** items, or move tutors instead? (owner unsure, 17 December; [notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
-- **Fuchsia:** the MOVE DELETER's house and BILL's family's house only had their TVs changed (13 December). Anything else wanted there?
 
 ### To discuss later
 - **A new early home for SWINUB** (owner, 3 December): it is only in Seafoam and Icefall Cave now.
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges, so taking on Koga before Erika means a cap of 34 against a team of up to level 43 (the cap can be switched off in Options meanwhile).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
 - **Trainer slots.** 20 numbers are unused (748–767), and about 130 existing entries (mostly Ruby/Sapphire leftovers) are not referred to by name anywhere, so could be reused after checking each. Going past 768 needs new save space for the extra "defeated" flags; simply raising `MAX_TRAINERS_COUNT` would shift the badge flags and break saves.
-- **Move tutor slots.** 29 of 32 tutor numbers are in use, and 3 of those (Counter, Soft-Boiled, Dream Eater) were removed and can be reused, so 6 are free for the post-game tutor moves below. TRICK and TAILWIND aren't in the Game Corner prize room yet. The Route 13 BEAUTY (Seed Bomb's old tutor) needs a new prize. The original Four Island (Body Slam) and Seven Island (Swords Dance) tutors need new roles when their islands come up.
+- **Move tutor slots.** 29 of 32 tutor numbers are in use, and 3 of those (Counter, Soft-Boiled, Dream Eater) were removed and can be reused, so 6 are free for the post-game tutor moves. The Route 13 BEAUTY (Seed Bomb's old tutor) needs a new prize. The original Four Island (Body Slam) and Seven Island (Swords Dance) tutors need new roles when their islands come up.
 - **Permanent Cut trees** (owner, 1 December): choose case by case which other "significant or in the way" trees stay cut, to save flags (45 trees in all; Cerulean's and Vermilion Gym's are done).
 - **Battle items to phase out** (owner, 1 December; useless with no Bag in trainer battles). Still in the game (checked 20 December): item balls on Victory Road 2F (GUARD SPEC.) and Mt. Ember (DIRE HIT); customers' tips in the Lavender and Cinnabar Marts. Swap each as its area comes up.
 - **Water encounter plans** (owner, 12 December): MANTINE on a water route (done: Route 21), GIRAFARIG in the Safari Zone (done), STARYU as an earlier fishing encounter.
 
 ## Phases 1–5 (done apart from these)
 
-Phases 1–4 (serious bugs, easy features, rules and battle features, Fairy type) are done and tested; Phase 5's learnset and ability rebuild is done (see [LEARNSETS.md](LEARNSETS.md) and [CHANGELOG.md](CHANGELOG.md)). Left over:
+Phases 1–4 (serious bugs, easy features, rules and battle features, Fairy type) are done and tested; Phase 5's learnset and ability rebuild is done (see [LEARNSETS.md](LEARNSETS.md) and [CHANGELOG.md](CHANGELOG.md)). The legendary beasts moved to [after 1.0](#after-version-10). Left over:
 - [ ] BUG-03 Cinnabar Battle House free CHOICE BAND (with the Cinnabar pass)
 - [ ] Drop egg moves that have no parent and the Generation 1–2-only TM entries (decided 29 November; show the list first)
-- [ ] Legendary beasts: stop them roaming and give them a proper encounter instead (owner, 28 November). See also the boss battles in the post-game list
 - [ ] Plan where each missing Pokémon will come from ([list](#pokémon-without-a-source))
 
 ### Level curve
@@ -134,7 +133,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Lavender Town | **Full revisit still to do** (Mart customer's battle-item tip too). Done so far: Pokémon Tower rival, basement removed, nature changer in MR. FUJI's house, Shadow Claw CHANNELER in the tower | ☐ | — | — |
 | Route 8 | | ✅ | ✅ | ✅ |
 | Route 7 | | ✅ | ✅ | — |
-| Celadon City | TM13, TM24 and TM35 homes (above); CELADON PARK is on hold | ✅ | ✅ | ✅ |
+| Celadon City | TM13, TM24 and TM35 homes (above); CELADON PARK is after 1.0 | ✅ | ✅ | ✅ |
 | Rocket Hideout | | ✅ | — | ✅ |
 
 ### Part 5: Koga, Sabrina and Blaine
@@ -149,7 +148,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Route 16 | | ✅ | ✅ | ✅ |
 | Route 17 | | ✅ | ✅ | ✅ |
 | Route 18 | | ✅ | ✅ | ✅ |
-| Fuchsia City | VS SEEKER Fuchsia-tier rematches still to test; MOVE DELETER and BILL's family's houses (question above) | ✅ | ✅ | ✅ |
+| Fuchsia City | VS SEEKER Fuchsia-tier rematches still to test (owner, 20 December: the rest of Fuchsia is good for now) | ✅ | ✅ | ✅ |
 | Safari Zone | | ✅ | ✅ | — |
 | Saffron City | Pre-GIOVANNI check of the new Silph Co. people on the next playthrough | ✅ | — | ✅ |
 | Silph Co. | | ✅ | — | ✅ |
@@ -202,50 +201,55 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 - [ ] Finish the unfinished areas: Seafoam Resort (BUG-08), name `NewMap1`, Cinnabar Battle House (BUG-03)
 - [ ] After-Champion VS SEEKER teams follow the new teams (owner, 19 December; 26 trainers, 29 teams; BEN, TIMMY, CHAD, KELSEY, RICKY, JEFF and ISABELLE still have FireRed's)
 - [ ] Check every NPC line, sign and hint against the changed game (includes BUG-07 and BUG-18); list first
-- [ ] Remaining bugs in [BUGS.md](BUGS.md): BUG-07, 08, 09, 14, 15, 16, 18 open; BUG-19 and BUG-21 fixed but not yet tested
+- [ ] Remaining bugs in [BUGS.md](BUGS.md) (rechecked 20 December): BUG-03, 08 and 09 come with Cinnabar and Seafoam; BUG-07 (Vermilion GOOD ROD hint) with the water sweep; BUG-15 to decide; small leftovers in BUG-14, 16 and 18; BUG-21 to test
 - [ ] Full playthrough to the Hall of Fame and the Sevii Islands quest
 - [ ] **Remove the debug menu** (you asked to be reminded; steps under [Removing the debug menu](#removing-the-debug-menu))
 - [ ] Remove test content ([table](#test-content-to-remove))
 - [ ] Decide when to merge `claude-edits` into `master`
 
-## Post-game (after the Champion)
+## After version 1.0
 
-Planned for after the Champion. Unless marked "after 1.0", these are open on whether they go into version 1 or later.
+**Owner, 20 December:** everything below waits until after version 1.0, and more will be added. Version 1 is the Kanto pass, the Sevii Islands pass and the finishing list above; the post-game areas that already exist (Part 8) still get their pass for version 1.
+
+### Expansions (new areas)
 
 | Plan | Notes |
 |---|---|
-| **Generation 3 Pokémon** | Owner, 17 December: they arrive in the post-game. The Silph Co. wonder trade already adds Generation 3 to its pool after the Champion |
-| **Hoenn Safari** | Owner's idea (13 December), post-game. Nothing designed yet |
-| **Post-game tutor house** | One house with an all-moves tutor (reusable, price to discuss), the egg move tutor, the move relearner's copy and a move deleter. Post-game-only tutor moves: ENERGY BALL, HEAT WAVE, EARTH POWER, DRACO METEOR, DRAGON PULSE, plus picks from IRON HEAD, FLASH CANNON, POISON JAB, SUPERPOWER, DRAIN PUNCH, PLAY ROUGH, KNOCK OFF (slots above) |
-| **Legendary boss battles** | Owner, 17 December: certain legendaries become boss/raid fights like the Power Plant ZAPDOS (built and tested), respawning after each Elite Four win until caught. Still to choose: which others. Open from the ZAPDOS notes: whether the thunderclaps play again when ZAPDOS respawns |
-| **Legendary beasts** | Stop roaming; give each a proper encounter (owner, 28 November) |
+| **Vermilion west expansion** | Owner, 3 December: a Surf route west of Vermilion to a small beach with a cave holding RAIKOU |
+| **Lavender: THE GRAVEYARD** | Owner, 9 December: a gatehouse between the Pokémon Tower and the Mart (Lavender widened 24 → 32) leads to a misty forest burial ground for people. Assessment and mockups: [plan](docs/owner_notes/2026-12-09_the_graveyard.md) |
+| **Cinnabar expansion** | Owner, 20 December: a beach with a volcano. Nothing designed yet |
+| **CELADON PARK** | Owner (named 8–9 December). The Celadon BEAUTY's what's-new menu gets a CELADON PARK entry when it exists. Nothing designed yet |
+| **Saffron Hoenn expansion** | Owner, 20 December: a Hoenn area reached from Saffron, including all the Hoenn legendaries. The Hoenn Safari idea (13 December) may belong here. Nothing designed yet |
+| **Silph Co. rooftop** | Owner, 17 December: PIKACHU and JIGGLYPUFF to talk to, lots of SMASH BROS. references (the 11F worker already complains about the noise) |
+| **Battle Island and secret boss** | From the original roadmap. Waiting on ideas |
+
+### Pokémon
+
+| Plan | Notes |
+|---|---|
+| **Generation 3 Pokémon** | Owner, 17 December: they arrive after the Champion. The Silph Co. wonder trade already adds Generation 3 to its pool after the Champion. The Saffron Hoenn expansion is a natural home |
+| **Legendary boss battles** | Owner, 17 December: certain legendaries become boss fights like the Power Plant ZAPDOS (built and tested in version 1), respawning after each Elite Four win until caught. Still to choose: which others. Open from the ZAPDOS notes: whether the thunderclaps play again when ZAPDOS respawns |
+| **Legendary beasts** | Stop roaming; give each a proper encounter (owner, 28 November). RAIKOU goes to the Vermilion west beach |
+| **Evolutionary relatives** | About 30 extra Pokédex entries should fit without changing the save layout, with one adjustment (read from code, untested): the 29 Generation 4 relatives plus Sylveon |
+| More legends, your own new Pokémon | After the 386; new Pokémon need original art and sounds |
+
+### Post-game features and characters
+
+| Plan | Notes |
+|---|---|
+| **Silph Co. virtual reality battle machine** | Owner, 17 December: non-canon, just-for-fun battles against unlockable out-there opponents (ASH KETCHUM, characters from other franchises) ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)) |
+| **Post-game tutor house** | An all-moves tutor (reusable, price to discuss), the egg move tutor, the move relearner's copy and a move deleter. Post-game-only tutor moves: ENERGY BALL, HEAT WAVE, EARTH POWER, DRACO METEOR, DRAGON PULSE, plus picks from IRON HEAD, FLASH CANNON, POISON JAB, SUPERPOWER, DRAIN PUNCH, PLAY ROUGH, KNOCK OFF (6 tutor slots free). Each also goes in the Game Corner prize room |
 | **Portable PC from BILL** | Owner, 1 December: a key item that opens BILL's PC (boxes only) from the Bag; BILL gives it at the Sea Cottage after the Champion; the GO-GOGGLES slot is freed for it. BILL already mentions working on it |
 | **Steven Stone in the Pewter Museum** | Remind the owner when post-game work starts (asked 1 December). Beside the HOENN fossil researcher on 1F; needs a new overworld sprite (Cynthia pattern in SYSTEMS.md) |
 | **CLAIR battle** | Owner, 9 December: CLAIR in the Route 12 north gatehouse 2F becomes battleable. Needs a battle picture and team (overworld sprite is in) |
 | **Fighting Dojo rematches** | Owner, 15 December: rematch the Dojo to win the other two of HITMONLEE, HITMONCHAN and HITMONTOP ([notes](docs/owner_notes/2026-12-15_fighting_dojo.md)) |
-| **Battle House rematches beyond the repeat prizes** | Cinnabar's house is redone with the Cinnabar pass; post-game teams for all three could be considered then |
-| **Callable pay phones** | Owner, 6 December, near the endgame or post-game: the pay phones (Celadon Dept. Store 1F and others) call NPCs |
-| **Area catch rewards** | Owner, 1 December: catching every Pokémon in an area's wild tables earns a reward (the Safari challenge's SHINY CHARM is the first one; the DEXNAV's CAUGHT count already tracks it) |
-| **Rework the post-game Sevii Islands** | Owner finds them boring (28 November); beyond version 1 |
-| **Silph Co. virtual reality battle machine** | **After 1.0** (owner, 17 December): non-canon, just-for-fun battles against unlockable out-there opponents (ASH KETCHUM, characters from other franchises) ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)) |
-| **Silph Co. rooftop** | **After 1.0** (owner, 17 December): PIKACHU and JIGGLYPUFF to talk to, lots of SMASH BROS. references (the 11F worker already complains about the noise) |
-| **RAIKOU beach west of Vermilion** | **After 1.0** (owner, 3 December): a Surf route west of Vermilion to a small beach with a cave holding RAIKOU |
-
-## Ideas on hold and stretch goals
-
-| Idea | Notes |
-|---|---|
-| **THE GRAVEYARD east of Lavender** | On hold (owner, 9 December). A gatehouse between the Pokémon Tower and the Mart (Lavender widened 24 → 32) leads to a misty forest burial ground. Assessment and mockups: [plan](docs/owner_notes/2026-12-09_the_graveyard.md) |
-| **CELADON PARK** and the **Vermilion expansion** | On hold with THE GRAVEYARD (9 December). The Celadon BEAUTY's menu gets a CELADON PARK entry when it exists |
-| **BUTCH & CASSIDY earlier in the game** | Owner, 12 December: add them to an earlier part of the game as well as Cycling Road |
-| **Overworld sprites** | EXPERT M/F (Emerald) for later; BREEDER needs a sheet from the owner (Emerald has none) |
-| New areas, legend areas | Easy for buildings, medium for routes and towns. Waiting on your ideas |
-| Battle Island and secret boss | Waiting on your ideas |
-| Evolutionary relatives | About 30 extra Pokédex entries should fit without changing the save layout, with one adjustment (read from code, untested): the 29 Generation 4 relatives plus Sylveon |
+| **Callable pay phones** | Owner, 6 December: the pay phones (Celadon Dept. Store 1F and others) call NPCs |
+| **Area catch rewards** | Owner, 1 December: catching every Pokémon in an area's wild tables earns a reward (the Safari challenge's SHINY CHARM is the first; the DEXNAV's CAUGHT count already tracks it) |
+| **Rework the post-game Sevii Islands** | Owner finds them boring (28 November). Includes the Four Island Day Care (shares storage with Route 5's) |
+| **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
+| **Overworld sprites** | EXPERT M/F (Emerald); BREEDER needs a sheet from the owner (Emerald has none) |
 | Day/night | Medium to hard. An in-game clock is simpler than real-world time |
 | Battle Frontier | Hard. Would have to be ported from Emerald |
-| Your own new Pokémon | Needs original art and sounds |
-| More legends | After the 386 |
 | LeafGreen | After FireRed |
 
 ## Waiting to be tested
@@ -259,6 +263,8 @@ Only untested items are listed; tested ones have been moved out (they are in [CH
 - [ ] AUTO FAST SURF (19 December): OPTIONS page 2 shows AUTO FAST SURF: ON on your current save. Surf: you move at bicycle speed; hold B for the old speed. Set it OFF: normal speed, hold B to go fast. Check encounters, trainers spotting you and stopping at the shore still work at the fast speed.
 - [ ] Shadow Claw tutor (19 December). Pokémon Tower 1F: before MR. FUJI is rescued there is no CHANNELER at the back wall; after, she stands at (12, 2) facing down. Talk: her freed-from-the-ghosts lines, then "shall I teach one of your POKéMON SHADOW CLAW?". NO: "I'll be right here". YES, then the "only once" question, then pick a POKéMON that can learn it (e.g. GENGAR, MAROWAK, SNEASEL, CHARIZARD) and teach it; afterwards she only says "May the spirits watch over you…". Then the Celadon Game Corner prize room's right cashier lists SHADOW CLAW for 1,000 COINS.
 - [ ] VS SEEKER Fuchsia-tier rematches (14 December, [list](docs/owner_notes/2026-12-14_rematches_after_koga.md)). Suggested team (cap 43, or 44 after KOGA): CHARIZARD 41, ELECTABUZZ 41, POLIWRATH 41, SNEASEL 40, PIDGEOT 40, BUTTERFREE 40. Check: on Route 3 BEN has RATICATE, ARBOK 40 straight away, even if his Lv 22 team was never beaten; CALVIN still has SPEAROW 14; CHAD (Route 25) is a {PKMN} BREEDER; RICH (Route 8) only uses METRONOME; GIA & JES (Route 12) and RON & MYA (Route 15) are double battles; JACOB (Route 18) is at 42; the new lines of EDDIE, DILLON, JASPER, DIRK, DARIAN (Route 11), TIMMY (Route 24) and HIDEO (Route 16) fit the text box.
+- [ ] TRICK and TAILWIND in the Celadon Game Corner prize room (20 December). With 1,000+ COINS, talk to the right cashier: once the Silph Co. 2F tutor has taught TRICK it's listed (1,000 COINS) after SHADOW CLAW, and once the ROOST CAFE YOUNGSTER has taught TAILWIND it's listed too (debug menu or a save past both). Teach each to a Pokémon that can learn it (TRICK: ALAKAZAM, SLOWBRO; TAILWIND: PIDGEOT, BUTTERFREE) and check the COINS go down by 1,000; the rest of the list and NO THANKS still work.
+- [ ] BUG-21 fix (9 December): catch a POKéMON whose catch EXP makes one of yours try to learn a move (e.g. a PIDGEOTTO one EXP short of 32 catching anything). After the move screen, the caught POKéMON and its ball are both gone from the battle screen.
 - [ ] Later (owner): try to catch every POKéMON in the Safari Zone (43) for the SHINY CHARM.
 
 ### Battle mechanics (edge cases not yet seen in play)
@@ -290,13 +296,13 @@ From the 27–29 November batches; check them when they come up naturally or wit
 
 A code check on 29 November found no way to get these (wild, gifts, set encounters, evolution, breeding and trades were considered; not tested in game). Rechecked 20 December for the species added since; the Generation 3 ones wait for the post-game on purpose.
 
-- **Generations 1 and 2:** Mew, Chikorita, Bayleef, Meganium, Cyndaquil, Quilava, Typhlosion, Totodile, Croconaw, Feraligatr, Lugia, Ho-Oh, Celebi
-- **Generation 3:** Treecko, Grovyle, Sceptile, Torchic, Combusken, Blaziken, Mudkip, Marshtomp, Swampert, Nincada, Shedinja, Surskit, Masquerain, Wailmer, Wailord, Kecleon, Baltoy, Claydol, Nosepass, Sableye, Barboach, Whiscash, Luvdisc, Carvanha, Sharpedo, Spheal, Sealeo, Walrein, Cacnea, Cacturne, Snorunt, Glalie, Lunatone, Solrock, Mawile, Swablu, Altaria, Tropius, Whismur, Loudred, Exploud, Clamperl, Huntail, Gorebyss, Absol, Seviper, Zangoose, Relicanth, Lileep, Cradily, Anorith, Armaldo, Beldum, Metang, Metagross, Regirock, Regice, Registeel, Kyogre, Groudon, Rayquaza, Latias, Latios, Jirachi, Deoxys
+- **Generations 1 and 2:** Mew, Celebi; Lugia and Ho-Oh only with event tickets nothing gives
+- **Generation 3:** Treecko, Grovyle, Sceptile, Torchic, Combusken, Blaziken, Mudkip, Marshtomp, Swampert, Nincada, Shedinja, Surskit, Masquerain, Wailmer, Wailord, Kecleon, Baltoy, Claydol, Nosepass, Sableye, Barboach, Whiscash, Luvdisc, Carvanha, Sharpedo, Spheal, Sealeo, Walrein, Cacnea, Cacturne, Snorunt, Glalie, Lunatone, Solrock, Mawile, Swablu, Altaria, Tropius, Whismur, Loudred, Exploud, Clamperl, Huntail, Gorebyss, Absol, Seviper, Zangoose, Relicanth, Beldum, Metang, Metagross, Regirock, Regice, Registeel, Kyogre, Groudon, Rayquaza, Latias, Latios, Jirachi, Deoxys
 
-Off the list since 29 November: Remoraid and Octillery (OLD ROD), Staryu and Starmie (Route 19 surfing, Safari Zone fishing), Chinchou and Lanturn (Safari Zone fishing), Mantine (Route 21 surfing), Ninjask (time-trial prize), Feebas and Milotic (Fuchsia SUPER ROD).
+Off the list since 29 November: Remoraid and Octillery (OLD ROD), Staryu and Starmie (Route 19 surfing, Safari Zone fishing), Chinchou and Lanturn (Safari Zone fishing), Mantine (Route 21 surfing), Ninjask (time-trial prize), Feebas and Milotic (Fuchsia SUPER ROD), one Johto starter line per save (the Celadon Hotel rescue reward or the ROOST CAFE, by your starter), Lileep, Cradily, Anorith and Armaldo (Pewter Museum fossils, revived in the Vermilion Fossil House; a Generation 3 source before the Champion, see BUGS.md "keep an eye on").
 
 Also note:
-- Lugia, Ho-Oh and Deoxys need event tickets nothing gives.
+- Lugia, Ho-Oh and Deoxys need event tickets nothing gives (Deoxys is on Birth Island).
 - Only one of Raikou, Entei and Suicune appears per save, and some others are one-time choices (starters, fossils), so a single save needs another source for the rest. The Silph Co. wonder trade covers some of these from the Champion on, but never starters or legendaries.
 - With the Pallet Town grass battles gone, the Bulbasaur line comes only from the starter choice.
 

@@ -19,6 +19,7 @@ These are the owner's standing instructions.
 9. **If something looks off (a level spike, an odd Pokémon), look for the reason before flagging it**, such as when the spot can first be reached (Surf, Cut, a story flag). Example: Route 4's Lass CRISSY at level 31 is only reachable after Surf (owner, 1 December).
 10. **When a gym leader's levels change, change that badge's level cap to match** (`src/data/level_caps.h` and the table in DESIGN.md): the cap before each gym equals the leader's highest level (owner, 4 December).
 11. **When a move tutor's move or location changes, update [MOVE_TUTOR_LOCATIONS.md](MOVE_TUTOR_LOCATIONS.md)** in the same commit (current vs original tutors; unplaced tutor moves are marked "Not implemented") (owner, 5 December).
+12. **Every new tutor move also goes in the Celadon Game Corner prize room** (right cashier, unlocked once its own tutor has taught it), unless that causes a problem; say so if it does (owner, 20 December). Script: `data/maps/CeladonCity_GameCorner_PrizeRoom/scripts.inc`.
 
 ### Starting and finishing work
 

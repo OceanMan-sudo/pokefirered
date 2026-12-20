@@ -178,6 +178,12 @@ CeladonCity_GameCorner_PrizeRoom_Text_MenuSeedBomb::
 CeladonCity_GameCorner_PrizeRoom_Text_MenuShadowClaw::
     .string "SHADOW CLAW{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
 
+CeladonCity_GameCorner_PrizeRoom_Text_MenuTailwind::
+    .string "TAILWIND{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
+
+CeladonCity_GameCorner_PrizeRoom_Text_MenuTrick::
+    .string "TRICK{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
+
 CeladonCity_GameCorner_PrizeRoom_Text_MenuDoubleEdge::
     .string "DOUBLE-EDGE{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
 

@@ -176,7 +176,7 @@ STARTER_TUTOR = {k: v for k, v in STARTER_TUTOR.items() if k in ("VENUSAUR", "CH
 TUTOR_PLACES = {
     "MEGA_PUNCH": "Route 4; Celadon Game Corner prize room (coins, after the tutor)", "MEGA_KICK": "Route 4; Celadon Game Corner prize room (coins, after the tutor)", 
     "SEISMIC_TOSS": "Pewter Museum; Celadon Game Corner prize room (coins, after the tutor)", "ROCK_SLIDE": "Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor)", "COUNTER": "Not implemented",
-    "SOFT_BOILED": "Not implemented", "MIMIC": "Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor)", "TRICK": "Silph Co. 2F",
+    "SOFT_BOILED": "Not implemented", "MIMIC": "Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor)", "TRICK": "Silph Co. 2F; Celadon Game Corner prize room (coins, after the tutor)",
     "SUBSTITUTE": "Fuchsia City; Celadon Game Corner prize room (coins, after the tutor)", "METRONOME": "Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor)", "DOUBLE_EDGE": "Victory Road; Celadon Game Corner prize room (coins, after the tutor)",
     "EXPLOSION": "Mt. Ember; Celadon Game Corner prize room (coins, after the tutor)", "BODY_SLAM": "Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor)", "SWORDS_DANCE": "Viridian City; Celadon Game Corner prize room (coins, after the tutor)",
     "FIRE_PUNCH": "Route 15, House of Elements", "ICE_PUNCH": "Route 15, House of Elements",
@@ -184,7 +184,7 @@ TUTOR_PLACES = {
     "ICY_WIND": "Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor)", "SHADOW_CLAW": "Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor)",
     "WILD_CHARGE": "Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor)",
     "SEED_BOMB": "Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor)", "FOCUS_BLAST": "Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor)",
-    "TAILWIND": "Route 14, ROOST CAFE (YOUNGSTER)",
+    "TAILWIND": "Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor)",
     "POWER_GEM": "Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor)",
     "SCORCH_SAND": "Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor)",
     "FRENZY_PLANT": "Two Island, Cape Brink", "BLAST_BURN": "Two Island, Cape Brink",

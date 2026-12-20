@@ -1,6 +1,6 @@
 # BUGS — inconsistencies, issues and bugs found
 
-Audit date: 2026-11-27. Code checked: branch `claude-edits` at commit `26b12e1`.
+Audit date: 2026-11-27. Code checked: branch `claude-edits` at commit `26b12e1`. **Full recheck: 20 December 2026** (every open bug checked against the current files; statuses below are from that check).
 
 The audit itself changed no game code or assets. Fixes made since then are marked in the Status column and under each bug. The descriptions show the problem as it was found.
 
@@ -20,23 +20,23 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 |---|---|---|---|---|
 | BUG-01 | High | Likely | Wild battles can start in Pallet Town before you own a Pokémon | Fixed, tested |
 | BUG-02 | High | Confirmed | Magneton's level-up list is out of order | Fixed, tested |
-| BUG-03 | High | Confirmed | Cinnabar Battle House is a copy of the Cerulean one and has no trainers | Deferred by you |
+| BUG-03 | High | Confirmed | Cinnabar Battle House has no trainers and gives a free CHOICE BAND | Open: with the Cinnabar pass |
 | BUG-04 | High | Confirmed | Only Mewtwo can learn the Route 15 elemental punches | Fixed, tested |
 | BUG-05 | Medium | Confirmed | Confusion and disobedience self-hits use the wrong damage rules | Fixed, tested |
 | BUG-06 | Medium | Confirmed | Victory music never plays after knocking out a wild Pokémon | Fixed, tested |
-| BUG-07 | Medium | Confirmed | NPC hints mention things that are not in the game yet | Open |
-| BUG-08 | Medium | Confirmed | Seafoam Resort cannot be reached and its exits are wrong | Open |
-| BUG-09 | Medium | Likely | Two doors lead to the wrong place (Route 5 fixed 2 December; Cinnabar Island still open) | Open |
+| BUG-07 | Medium | Confirmed | NPC hints mention things that are not in the game | Partly fixed: only the Vermilion GOOD ROD hint (CHINCHOU) is left, for the water sweep |
+| BUG-08 | Medium | Confirmed | Seafoam Resort cannot be reached and its exits are wrong | Open: unfinished area (version 1) |
+| BUG-09 | Medium | Likely | Two doors lead to the wrong place | Partly fixed: Route 5 done; the Cinnabar Island door at (8, 16) is left, for the Cinnabar pass |
 | BUG-10 | Medium | Confirmed | Build fails on case-sensitive computers (Seafoam folder name) | Fixed |
 | BUG-11 | Low | Confirmed | `poryscript` is not marked as runnable | Fixed |
 | BUG-12 | Low | Confirmed | Using a TM can read past the end of the item effect table | Fixed, tested |
 | BUG-13 | Low | Confirmed | Ariados and Donphan have one more move than the relearner can hold | Fixed (the limit is now 25) |
-| BUG-14 | Low | Confirmed | Mr. Nuzlocke rewards can be missed after beating the game | Open |
+| BUG-14 | Low | Confirmed | Mr. Nuzlocke rewards can be missed | Mostly fixed: each reward can now be collected in turn; only a full Items pocket can still lose the FOCUS BAND |
 | BUG-15 | Low | Confirmed | Early National Dex means two vanilla events behave differently | Open |
-| BUG-16 | Low | Confirmed | Rare Candy man and elemental tutors have small script faults | Open |
+| BUG-16 | Low | Confirmed | Small script faults | Mostly fixed: only the Route 15 punch tutors' shared decline line is left (cosmetic) |
 | BUG-17 | Low | Confirmed | Ice Body and Snow Cloak holders are not protected from hail by the ability itself | Fixed, tested (Snow Cloak) |
-| BUG-18 | Low | Confirmed | Typos and small code tidiness issues | Open |
-| BUG-19 | Low | Confirmed | In double battles the enemy can try to switch in a Pokémon already out (from the original game) | Fixed, awaiting test |
+| BUG-18 | Low | Confirmed | Typos and small code tidiness issues | Partly fixed: the text typos are gone; code tidiness, Growth's description and the root screenshots are left |
+| BUG-19 | Low | Confirmed | In double battles the enemy can try to switch in a Pokémon already out (from the original game) | Fixed (too rare to check in play) |
 | BUG-20 | Medium | Confirmed | Walking from Route 8 into Lavender Town shows Lavender's BOY and WORKER in MILTANK and TAUROS colours | Fixed, tested |
 | BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again | Fixed, not yet tested |
 | BUG-22 | Medium | Confirmed | After the Route 18 BUTCH & CASSIDY battle the player faces the wrong way, stops pedalling and ignores the slope until leaving the area | Fixed, tested |
@@ -63,7 +63,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 - **Possible fix:** Move the level 57 line to its correct place. (Learnset edits are on hold until you say so.)
 
 ### BUG-03: Cinnabar Battle House is a copy of the Cerulean one
-**Status (2026-11-27):** Deferred. You plan to change this room later.
+**Status (2026-12-20):** Open, planned for the Cinnabar pass (it gets trainers and the $100 fee like the other two houses, and the free CHOICE BAND goes). Was deferred on 27 November.
 
 - **1 December:** its clerk still checks the three **Cerulean** Battle House trainers (by trainer number). When those became SHELLY, KEVIN and GALE, the old names broke the build; the clerk now uses the new names, so it behaves exactly as before.
 - **15 December:** the room has the new Battle House design, with no fee until it has trainers. Entering the Cerulean house after winning its prize now clears those trainers' beaten flags, so the Cinnabar clerk gives the Choice Band only if you come after beating them without re-entering.
@@ -110,18 +110,25 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 - **Assumption:** The check was meant to tell catching apart from knocking out.
 
 ### BUG-07: NPC hints mention things that are not in the game yet
+**Status (2026-12-20):** Partly fixed. The Viridian OLD ROD line now matches the game (the OLD ROD has GOLDEEN and REMORAID in most spots, POLIWAG in Viridian and Pallet), and the ROOT and CLAW FOSSILS now come from the Pewter Museum's HOENN researcher (show him an OMASTAR or KABUTOPS) and are revived in the Vermilion Fossil House. **Left:** the Vermilion GOOD ROD giver says you might hook a CHINCHOU in Vermilion, but Vermilion's fishing table has none (CHINCHOU is only fished in the Safari Zone); fix it in the water sweep.
+
+As found on 27 November:
 - **Viridian City (Old Rod giver):** says the Old Rod usually nets **Goldeen or Remoraid**. In every FireRed encounter table the Old Rod only catches **Magikarp**, and Remoraid is not obtainable anywhere.
 - **Vermilion City (Good Rod giver):** says you might find **Electric Pokémon** in Vermilion waters. The Vermilion tables contain none.
 - **Vermilion Fossil House:** a worker suggests finding the **Root Fossil** and **Claw Fossil** "somewhere". I found no way to get either one, so Lileep and Anorith cannot be obtained.
 - **Assumption:** These may be changes you planned but have not made. If you remember making them in Porymap, check they were saved.
 
 ### BUG-08: Seafoam Resort cannot be reached
+**Status (2026-12-20):** Open; still exactly as below (rechecked). Part of version 1 (unfinished areas). MANTINE no longer depends on it: Route 21 has MANTINE when surfing.
+
 - **Where:** `data/maps/SeafoamResort/map.json`.
 - **Confirmed:** No door anywhere leads into it. Its exit at (14, 34) leads back to itself, and its exit at (14, 7) leads to the rival's house door in Pallet Town. All 7 people and Pokémon in it have no script.
-- **Effect:** Mantine, which only appears there, cannot be obtained.
+- **Effect (27 November):** Mantine, which only appeared there, could not be obtained.
 - **Assumption:** Unfinished area.
 
 ### BUG-09: Two doors lead to the wrong place
+**Status (2026-12-20):** Partly fixed. The Cinnabar door is still there (rechecked): fix it in the Cinnabar pass, either as a new building's door or by removing the warp.
+
 - **Route 5**, door at (23, 11): fixed 2 December; it now leads into the local card shop (the owner linked it).
 - **Cinnabar Island**, door at (8, 16): leads into the Gym, the same as the real Gym door.
 - **Assumption:** Placeholders. I did not check visually whether the Cinnabar one is on a visible door.
@@ -148,9 +155,13 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 The limit used by the move relearner is 20 (`MAX_LEVEL_UP_MOVES`). The 21st move (Ariados: Megahorn at 51; Donphan: Fissure at 68) can be learned by leveling but not relearned. Eevee also lists Tackle twice at level 1.
 
 ### BUG-14: Mr. Nuzlocke rewards can be missed
-After the game is cleared he only says "Good work dude". A player who had not collected the Hidden Power TM or Focus Band by then cannot get them. The TM and Focus Band are also marked as given even if the bag was too full.
+**Status (2026-12-20):** Mostly fixed. His script (`data/maps/ViridianCity_HouseOfNuzlocke/scripts.pory`) now gives TM10 on the first visit, the FOCUS BAND with eight badges and LOCKE the NUZLEAF after the Champion, one at a time, so nothing is skipped by clearing the game first. **Left:** the FOCUS BAND is marked as given even if the Items pocket is full (TM10 always fits in the TM CASE). Low priority.
+
+As found on 27 November: after the game is cleared he only says "Good work dude". A player who had not collected the Hidden Power TM or Focus Band by then cannot get them. The TM and Focus Band are also marked as given even if the bag was too full.
 
 ### BUG-15: Early National Dex changes two vanilla events
+**Status (2026-12-20):** Open, unchanged (rechecked). Neither blocks progress; decide whether to keep them as they are.
+
 The National Dex is switched on when you first receive the Pokédex. As a result:
 - Professor Oak's post-game National Dex scene never starts.
 - The Three Island Dunsparce Tunnel is already dug out, and the Nugget can be collected, on your first visit.
@@ -158,6 +169,9 @@ The National Dex is switched on when you first receive the Pokédex. As a result
 I found no progression blocker: the Celio quest and the roaming legendary Pokémon now depend on beating the game, as you set up. (**Confirmed** in scripts, not played through.)
 
 ### BUG-16: Small script faults
+**Status (2026-12-20):** Mostly fixed. Rare Candy man and Mr. Nuzlocke were rewritten in Poryscript (the comma and the missing `release` are gone); the Vermilion GOOD ROD giver now checks for room before setting the flag; the Vermilion Fossil House keeps the fossil when there is no room. The Route 15 punch tutors are meant to be unlimited (owner, 29 November: "it's fun"); the game's own tutor screen handles a Pokémon that already knows the move. **Left:** the three punch tutors share one decline line (cosmetic).
+
+As found on 27 November:
 - Rare Candy man: "Come back for more?" is missing a comma before its message-box setting, so the setting is ignored (no visible problem expected, **Assumption**).
 - Mr. Nuzlocke: the after-game-clear line ends without `release`, unlike his other lines. Nearby characters may stay frozen until you leave the room (**Assumption**).
 - Route 15 tutors: can be used over and over, do not check whether the Pokémon already knows the move, and share one "decline" message.
@@ -170,6 +184,9 @@ I found no progression blocker: the Celio quest and the roaming legendary Pokém
 In the main games these abilities protect from hail damage on their own. Here only Ice types are protected. Every current holder is an Ice type, so you will only notice if the ability is copied or swapped.
 
 ### BUG-18: Typos and tidiness
+**Status (2026-12-20):** Partly fixed. The text typos are gone (rechecked: no "Recieved", "a a CLAW FOSSIL", "SUNKIRN" or "responsibilites" anywhere). **Left:** Growth's description has a stray space and no full stop ("sharply raising \nSP. ATK" in `src/move_descriptions.c`); `FLAG_GOT_POTION_ON_ROUTE_1` is still defined twice; the DEEP SEA SCALE and DEEP SEA TOOTH effect names are still swapped; the Snow Cloak line in `Cmd_accuracycheck` still says "sand veil" and is indented one step too far (it works); `CalculateBaseDamage` indentation; the root now holds eight screenshots and save states (`pokefirered-0.png` to `-3.png`, `pokefirered.ss1` to `.ss4`), listed under test content in TODO.md. None affects play.
+
+As found on 27 November:
 - Text: "Recieved" (fossil scientist), "a a CLAW FOSSIL", "SUNKIRN" (Pewter Pokémon Center), "responsibilites" (Rare Candy man), a double space in Growth's description.
 - `include/constants/flags.h` defines `FLAG_GOT_POTION_ON_ROUTE_1` twice (same value, harmless).
 - The Deep Sea Scale and Deep Sea Tooth effect entries have swapped names in `src/data/pokemon/item_effects.h` (both do the same thing).
@@ -179,7 +196,7 @@ In the main games these abilities protect from hail damage on their own. Here on
 - Repository root contains screenshots and save states (`pokefirered-0.png` to `-3.png`, `pokefirered.ss1`, `.ss2`).
 
 ### BUG-19: Enemy switching slip in double battles
-**Status (2026-11-27):** Fixed. The search now keeps the attacking Pokémon in its own variable. The same random test situations no longer produce a bad pick. It is too rare to check reliably in game.
+**Status (2026-11-27):** Fixed. The search now keeps the attacking Pokémon in its own variable. The same random test situations no longer produce a bad pick. It is too rare to check reliably in game, so no in-game test is expected.
 
 - **Where:** `FindMonWithFlagsAndSuperEffective` in `src/battle_ai_switch_items.c`.
 - **Confirmed:** Part way through its search it reuses the variable that remembers which Pokémon is already out, so in a double battle it can pick that one as the "replacement". This comes from the original game. Found while testing the AI changes; it showed up 2 times in 200,000 random test situations.
@@ -192,7 +209,7 @@ In the main games these abilities protect from hail damage on their own. Here on
 - **Fix:** `src/event_object_movement.c` now tracks which palette each shared slot holds (`sSharedNpcSlotPaletteTags`, reset in `InitObjectEventPalettes`). Any sprite in a shared slot whose palette differs from what the slot holds loads its own, so the usual palettes come back when Lavender's NPCs appear. If sprites from both maps are on screen at the edge, the one that appeared last decides the colours.
 
 ### BUG-21: Caught POKéMON reappears after learning a move
-**Status (2026-12-09):** Fixed, not yet tested. Found by the owner on 9 December.
+**Status (2026-12-09):** Fixed, not yet tested (on the [test list](TODO.md#waiting-to-be-tested)). Found by the owner on 9 December.
 
 - **Seen:** catch a POKéMON; catch EXP levels up one of yours, which tries to learn a move; after the move-replace screen the caught POKéMON's sprite is back where its ball was.
 - **Cause:** leaving for the summary screen frees every sprite; `CB2_ReshowBattleScreenAfterMenu` (`src/reshow_battle_screen.c`) rebuilds each battler that still has HP, and a just-caught wild POKéMON still has HP (it is only given to the player later in the script). The ball was a sprite of the throw animation, so it was not rebuilt.
@@ -200,7 +217,10 @@ In the main games these abilities protect from hail damage on their own. Here on
 
 ## Things to keep an eye on (not bugs)
 
-- **Old save files:** A new flag (`FLAG_0x900`) made the saved flag list longer. Saves made before that change are probably not compatible (**Assumption**).
+- **Old save files:** A new flag (`FLAG_0x900`) made the saved flag list longer. Saves made before that change are probably not compatible (**Assumption**). Every save change since keeps your current save working (Bag notes, 14 December).
+- **Memory:** EWRAM is nearly full by design (320 bytes free on 17 December); new features must allocate their memory while open (see CLAUDE.md).
+- **Maps:** a changed room (`map.bin`) alone doesn't rebuild the maps; run `touch data/layouts/layouts.json` before `make` (CLAUDE.md). A Makefile fix was offered on 2 December and is still unanswered (STATUS.md). No map may be number 127 in its group (Strange Cave, 19 December).
+- **Generation 3 before the Champion:** besides the NINJASK prize and the Fuchsia FEEBAS, LILEEP and ANORITH can be revived from the Pewter Museum fossils before the Champion. Not a bug; flagged against the "no Generation 3 before the Champion" rule (17 December).
 - **Battle AI:** Opponents allow for some of the new abilities, but make few special decisions around the new abilities or moves.
 - **Removed Emerald trainer pictures:** Several Hoenn leader and Elite Four graphics were commented out to make room. Nothing found that still uses them (**Assumption** that this is safe).
 - **Automatic checks on GitHub:** `.github/workflows` came from the original project and checks for an exact copy of the original ROM, so it is expected to fail on a ROM hack (**Assumption**; I did not look at the results).

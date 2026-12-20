@@ -101,7 +101,7 @@ Not found in the wild in FireRed. Evolve Togepi.
 | Metronome | Normal | Status | — | — | Cinnabar Lab; Celadon Game Corner prize room (coins, after the tutor) |
 | Softboiled | Normal | Status | — | 100 | Not implemented |
 | Dream Eater | Dark | Special | 100 | 120 |  |
-| Trick | Psychic | Status | — | 100 | Silph Co. 2F |
+| Trick | Psychic | Status | — | 100 | Silph Co. 2F; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
