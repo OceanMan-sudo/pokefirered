@@ -2983,13 +2983,18 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerFemaleNora[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerFemaleMelissa[] = {
     {
         .iv = 0,
-        .lvl = 31,
-        .species = SPECIES_POLIWAG,
+        .lvl = 40,
+        .species = SPECIES_SEAKING,
     },
     {
         .iv = 0,
-        .lvl = 31,
-        .species = SPECIES_SEAKING,
+        .lvl = 40,
+        .species = SPECIES_STARMIE,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_SEADRA,
     },
 };
 
@@ -6871,13 +6876,23 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperFlint[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerMissy[] = {
     {
         .iv = 0,
-        .lvl = 31,
-        .species = SPECIES_GOLDEEN,
+        .lvl = 39,
+        .species = SPECIES_TOGETIC,
     },
     {
         .iv = 0,
-        .lvl = 31,
-        .species = SPECIES_SEAKING,
+        .lvl = 39,
+        .species = SPECIES_TANGELA,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_AIPOM,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_WIGGLYTUFF,
     },
 };
 
@@ -9925,50 +9940,60 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerFemaleAlice2[] = 
 
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleDarrin2[] = {
     {
-        .iv = 120,
-        .lvl = 52,
-        .species = SPECIES_SEADRA,
+        .iv = 0,
+        .lvl = 50,
+        .species = SPECIES_OCTILLERY,
     },
     {
-        .iv = 120,
+        .iv = 0,
         .lvl = 52,
-        .species = SPECIES_SEADRA,
-    },
-    {
-        .iv = 120,
-        .lvl = 52,
-        .species = SPECIES_SEADRA,
-    },
-    {
-        .iv = 120,
-        .lvl = 52,
-        .species = SPECIES_SEADRA,
+        .species = SPECIES_MANTINE,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerMissy2[] = {
     {
-        .iv = 80,
+        .iv = 0,
         .lvl = 49,
-        .species = SPECIES_SEAKING,
+        .species = SPECIES_TOGETIC,
     },
     {
-        .iv = 80,
+        .iv = 0,
         .lvl = 49,
-        .species = SPECIES_SEAKING,
+        .species = SPECIES_TANGELA,
+    },
+    {
+        .iv = 0,
+        .lvl = 49,
+        .species = SPECIES_AIPOM,
+    },
+    {
+        .iv = 0,
+        .lvl = 49,
+        .species = SPECIES_WIGGLYTUFF,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerMissy3[] = {
     {
-        .iv = 120,
+        .iv = 0,
         .lvl = 54,
-        .species = SPECIES_SEAKING,
+        .species = SPECIES_TOGETIC,
     },
     {
-        .iv = 120,
+        .iv = 0,
         .lvl = 54,
-        .species = SPECIES_SEAKING,
+        .species = SPECIES_TANGELA,
+    },
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_AIPOM,
+    },
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_WIGGLYTUFF,
     },
 };
 
@@ -10698,14 +10723,14 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherColton4[] = {
 
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleMatthew2[] = {
     {
-        .iv = 80,
+        .iv = 0,
         .lvl = 49,
-        .species = SPECIES_POLIWHIRL,
+        .species = SPECIES_FERALIGATR,
     },
     {
-        .iv = 80,
+        .iv = 0,
         .lvl = 49,
-        .species = SPECIES_POLIWRATH,
+        .species = SPECIES_FERALIGATR,
     },
 };
 
@@ -10724,14 +10749,19 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleTony2[] = {
 
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerFemaleMelissa2[] = {
     {
-        .iv = 80,
-        .lvl = 49,
-        .species = SPECIES_POLIWHIRL,
-    },
-    {
-        .iv = 80,
+        .iv = 0,
         .lvl = 49,
         .species = SPECIES_SEAKING,
+    },
+    {
+        .iv = 0,
+        .lvl = 49,
+        .species = SPECIES_STARMIE,
+    },
+    {
+        .iv = 0,
+        .lvl = 49,
+        .species = SPECIES_SEADRA,
     },
 };
 

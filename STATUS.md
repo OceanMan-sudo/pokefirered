@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Routes 19 and 20** (19 December). Route 19: surf table, seven new teams (four SWIMMERS removed) and the SCORCH SAND tutor done; SCORCH SAND animation tidied. Route 20: surf table, new teams (BARRY and ROGER removed), SEAGALLOP boat removed and its rocks restored (the west rock opening that skips Seafoam stays, owner's). Waiting on the owner: DEAN (remove, or SEAKING, STARMIE 40?) and whether MISSY and MELISSA change. Owner tests Routes 19 and 20 together after. Fishing on both waits for the water pass. |
+| Current focus | **Routes 19 and 20** (19 December). Route 19: surf table, seven new teams (four SWIMMERS removed) and the SCORCH SAND tutor done; SCORCH SAND animation tidied. Route 20: surf table, new teams and rematches (BARRY, ROGER and DEAN removed), SEAGALLOP boat removed and its rocks restored (the west rock opening that skips Seafoam stays, owner's). Owner tests Routes 19 and 20 together after. Fishing on both waits for the water pass. |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL and AUTO FAST SURF ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 
@@ -29,7 +29,7 @@
 
 ## Suggested and not yet answered
 
-- SCORCH SAND in the Game Corner prize room (like POWER GEM, 2,000 COINS)? And MATTHEW's post-game rematch (still POLIWHIRL, POLIWRATH 49; his new team is CROCONAW, FERALIGATR 40). Asked 19 December.
+- SCORCH SAND in the Game Corner prize room (like POWER GEM, 2,000 COINS)? Asked 19 December.
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 - Pewter Museum: Steven Stone is a post-game reminder in TODO.md (the old helper-NPC home suggestion is out of date: the ability and nature changers have homes; only the egg move tutor is left, above).
