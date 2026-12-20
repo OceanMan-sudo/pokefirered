@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Routes 19 and 20** (19 December). Route 19: surf table, seven new teams (four SWIMMERS removed) and the SCORCH SAND tutor done; SCORCH SAND animation tidied. Route 20: surf table, new teams and rematches (BARRY, ROGER and DEAN removed), SEAGALLOP boat removed and its rocks restored (the west rock opening that skips Seafoam stays, owner's). Owner testing Routes 19 and 20 now (19 December); SCORCH SAND also added to the Game Corner prize room (2,000 COINS). Fishing on both waits for the water pass. |
+| Current focus | **Seafoam Islands** next (new chat). Routes 19 and 20 done and tested by the owner 20 December (TIFFANY's SEAKING raised to 41 after); details in [CHANGELOG](CHANGELOG.md). Fishing on both waits for the water pass. |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL and AUTO FAST SURF ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 

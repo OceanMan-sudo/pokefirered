@@ -2962,7 +2962,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BeautySheila[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerFemaleTiffany[] = {
     {
         .iv = 0,
-        .lvl = 35,
+        .lvl = 41,
         .species = SPECIES_SEAKING,
     },
 };
