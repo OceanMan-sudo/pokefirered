@@ -24,7 +24,7 @@ script Route21_South_EventScript_HikerThanks {
     lockall
     turnobject(OBJ_EVENT_ID_PLAYER, DIR_WEST)
     turnobject(LOCALID_ROUTE21_SOUTH_HIKER, DIR_EAST)
-    msgbox(format("Fresh air… The sun… We're really out!\pThank you. I honestly thought I'd never see daylight again.\pThose MR. MIME… Every time I closed my eyes, I could hear them clapping in the dark. Slowly.\pI'm never traveling alone again."))
+    msgbox(format("Fresh air… The sun… We're really out!\pThank you. I honestly thought I'd never see daylight again.\pThose MR. MIME… Every time I opened my eyes, one of them was standing a little closer. I never saw a single one move.\pI'm never traveling alone again."))
     setflag(FLAG_STRANGE_CAVE_HIKER_THANKED)
     setvar(VAR_TEMP_1, 2)
     msgbox(format("Here, let me repay you. I've studied rocks and gems my whole life. I can teach one of your POKéMON POWER GEM!"))

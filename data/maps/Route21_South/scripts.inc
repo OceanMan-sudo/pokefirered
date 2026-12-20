@@ -119,9 +119,10 @@ Route21_South_EventScript_HikerThanks_Text_0:
 	.string "out!\p"
 	.string "Thank you. I honestly thought I'd\n"
 	.string "never see daylight again.\p"
-	.string "Those MR. MIME… Every time I closed\n"
-	.string "my eyes, I could hear them\l"
-	.string "clapping in the dark. Slowly.\p"
+	.string "Those MR. MIME… Every time I opened\n"
+	.string "my eyes, one of them was standing a\l"
+	.string "little closer. I never saw a single\l"
+	.string "one move.\p"
 	.string "I'm never traveling alone again.$"
 
 Route21_South_EventScript_HikerThanks_Text_1:

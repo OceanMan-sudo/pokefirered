@@ -158,7 +158,7 @@ script CinnabarIsland_PokemonCenter_1F_EventScript_Hiker {
         lock
         faceplayer
     }
-    msgbox(format("My ankle's healing up nicely. The NURSE says I'll be walking the coast again in no time.\p…I still can't sleep with the lights off, though. Whenever it's quiet, I hear it. Slow… clapping."))
+    msgbox(format("My ankle's healing up nicely. The NURSE says I'll be walking the coast again in no time.\pI know it's not real, but sometimes I feel like there is an invisible wall around me…"))
     release
     end
 }

@@ -85,6 +85,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
+| Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -95,4 +96,4 @@ None.
 - **Abilities:** Illuminate or Natural Cure → Rain Dish or Natural Cure
 - **Level-up moves:** rebuilt
 - **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Icy Wind; removed Thunder Wave
+- **Tutor moves:** added Icy Wind, Power Gem; removed Thunder Wave

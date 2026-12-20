@@ -764,7 +764,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_ICE_PUNCH)
                       | TUTOR(MOVE_SUBSTITUTE)
                       | TUTOR(MOVE_ICY_WIND)
-                      | TUTOR(MOVE_FOCUS_BLAST),
+                      | TUTOR(MOVE_FOCUS_BLAST)
+                      | TUTOR(MOVE_POWER_GEM),
 
     [SPECIES_MAGNEMITE] = TUTOR(MOVE_DOUBLE_EDGE)
                         | TUTOR(MOVE_MIMIC)
@@ -1125,7 +1126,8 @@ static const u32 sTutorLearnsets[] =
     [SPECIES_STARYU] = TUTOR(MOVE_DOUBLE_EDGE)
                      | TUTOR(MOVE_MIMIC)
                      | TUTOR(MOVE_SUBSTITUTE)
-                     | TUTOR(MOVE_ICY_WIND),
+                     | TUTOR(MOVE_ICY_WIND)
+                     | TUTOR(MOVE_POWER_GEM),
 
     [SPECIES_STARMIE] = TUTOR(MOVE_DOUBLE_EDGE)
                       | TUTOR(MOVE_MIMIC)
@@ -3509,7 +3511,8 @@ static const u32 sTutorLearnsets[] =
                       | TUTOR(MOVE_THUNDER_PUNCH)
                       | TUTOR(MOVE_SUBSTITUTE)
                       | TUTOR(MOVE_FOCUS_BLAST)
-                      | TUTOR(MOVE_SHADOW_CLAW),
+                      | TUTOR(MOVE_SHADOW_CLAW)
+                      | TUTOR(MOVE_POWER_GEM),
 
     [SPECIES_RAYQUAZA] = TUTOR(MOVE_BODY_SLAM)
                        | TUTOR(MOVE_DOUBLE_EDGE)

@@ -92,7 +92,7 @@ script StrangeCave_B4F_EventScript_MrMime5 {
 
 script StrangeCave_B4F_EventScript_MrMime6 {
     call(StrangeCave_B4F_EventScript_MrMimeCry)
-    msgbox(format("MR. MIME claps. Once."))
+    msgbox(format("MR. MIME mimes a hiker screaming."))
     release
     end
 }

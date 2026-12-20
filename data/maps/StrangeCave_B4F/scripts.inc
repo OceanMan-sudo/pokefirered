@@ -252,7 +252,7 @@ StrangeCave_B4F_EventScript_MrMime5_Text_0:
 
 StrangeCave_B4F_EventScript_MrMime6_Text_0:
 # 95 "data/maps/StrangeCave_B4F/scripts.pory"
-	.string "MR. MIME claps. Once.$"
+	.string "MR. MIME mimes a hiker screaming.$"
 
 StrangeCave_B4F_EventScript_MrMime7_Text_0:
 # 102 "data/maps/StrangeCave_B4F/scripts.pory"
