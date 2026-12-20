@@ -517,7 +517,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Cinnabar Battle House | Clerk only | Unfinished |
 | Route 15 House of Elements | Punch tutors | In use |
 | Seafoam Resort | 7 characters with no dialogue, surfing encounters | Unreachable, unfinished |
-| Strange Cave 1F–B4F (Route 21 South, 19 December) | Behind Rock Smash rocks in the owner's cave on the Route 21 South sand island. Four ladder rooms down to a dark B4F (Flash; B3F and B4F play the Pokémon Tower music) full of MR. MIME that turn to watch you, wild MR. MIME 38–43, and a HIKER who fell in. Carry him out with a POKéMON that can use STRENGTH: he thanks you outside and teaches POWER GEM once, then rests at the Cinnabar POKéMON CENTER. [Notes](docs/owner_notes/2026-12-19_route21.md#mr-mime-cave) | In use |
+| Strange Cave 1F–B4F (Route 21 South, 19 December) | Behind Rock Smash rocks in the owner's cave, on an island in a hidden rock-walled lagoon east of Route 21 South (in through a gap in the east rock barrier, about halfway down; the route is now 38 columns wide). Four ladder rooms down to a dark B4F (Flash; B3F and B4F play the Pokémon Tower music) full of MR. MIME that turn to watch you, wild MR. MIME 38–43, and a HIKER who fell in. Carry him out with a POKéMON that can use STRENGTH: he thanks you outside and teaches POWER GEM once, then rests at the Cinnabar POKéMON CENTER. [Notes](docs/owner_notes/2026-12-19_route21.md#mr-mime-cave) | In use |
 
 ## Trainers
 

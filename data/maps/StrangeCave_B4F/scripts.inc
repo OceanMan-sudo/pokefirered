@@ -42,7 +42,7 @@ StrangeCave_B4F_EventScript_Hiker_8:
 # 39 "data/maps/StrangeCave_B4F/scripts.pory"
 	setflag FLAG_STRANGE_CAVE_HIKER_RESCUED
 # 40 "data/maps/StrangeCave_B4F/scripts.pory"
-	warp MAP_ROUTE21_SOUTH, 7, 22
+	warp MAP_ROUTE21_SOUTH, 30, 24
 # 41 "data/maps/StrangeCave_B4F/scripts.pory"
 	waitstate
 	end

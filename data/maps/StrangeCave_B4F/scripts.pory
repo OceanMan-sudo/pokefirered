@@ -37,7 +37,7 @@ script StrangeCave_B4F_EventScript_Hiker {
     playse(SE_M_STRENGTH)
     waitse
     setflag(FLAG_STRANGE_CAVE_HIKER_RESCUED)
-    warp(MAP_ROUTE21_SOUTH, 7, 22)
+    warp(MAP_ROUTE21_SOUTH, 30, 24)
     waitstate
     end
 }

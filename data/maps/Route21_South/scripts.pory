@@ -1,7 +1,8 @@
 # Route 21 South (made a Poryscript file 19 December 2026 for the Strange Cave HIKER).
-# Strange Cave's door is the owner's cave at (9, 24), behind three Rock Smash rocks.
-# The HIKER (object 7, (6, 22)) shows only for his thanks: after he is carried out of Strange Cave B4F
-# (FLAG_STRANGE_CAVE_HIKER_RESCUED) the player lands at (7, 22) and the frame script plays his lines and the
+# Strange Cave's door is the owner's cave at (32, 26), on an island in a rock-walled lagoon east of the route
+# (map widened to 38 columns 19 December; the way in is a gap in the east rock barrier at (21-22, 26-27)),
+# behind three Rock Smash rocks. The HIKER (object 7, (29, 24)) shows only for his thanks: after he is carried out of Strange Cave B4F
+# (FLAG_STRANGE_CAVE_HIKER_RESCUED) the player lands at (30, 24) and the frame script plays his lines and the
 # POWER GEM lesson, then sets FLAG_STRANGE_CAVE_HIKER_THANKED (he is at the Cinnabar POKéMON CENTER from then on).
 # Owner's dialogue (19 December).
 mapscripts Route21_South_MapScripts {
