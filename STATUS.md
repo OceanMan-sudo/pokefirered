@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Route 21** (south of Pallet): encounters (fishing later), trainers, DIVE BALL and fast surf put in 19 December. |
-| Next step | Owner tests the **Shadow Claw tutor** (Pokémon Tower 1F, after MR. FUJI; [steps](TODO.md#waiting-to-be-tested)) and the boss music change, Route 21 encounters and trainers done, plus the DIVE BALL x3 when surfing and AUTO FAST SURF (19 December): owner builds and tests ([steps](TODO.md#waiting-to-be-tested)). Routes 19–20 after. Routes 19–20 after. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
+| Next step | Owner tests the **Shadow Claw tutor** (Pokémon Tower 1F, after MR. FUJI; [steps](TODO.md#waiting-to-be-tested)) and the boss music change, Route 21 encounters and trainers done, plus the DIVE BALL x3 when surfing and AUTO FAST SURF (19 December): owner builds and tests ([steps](TODO.md#waiting-to-be-tested)). Next: the **Mr. Mime cave** on Route 21 South (owner's idea, 19 December; [plan](docs/owner_notes/2026-12-19_route21.md#mr-mime-cave-planned)), waiting on the owner's answers. Routes 19–20 after. Next: the **Mr. Mime cave** on Route 21 South (owner's idea, 19 December; [plan](docs/owner_notes/2026-12-19_route21.md#mr-mime-cave-planned)), waiting on the owner's answers. Routes 19–20 after. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |
 
 ## Learnset progress
@@ -24,7 +24,7 @@
 
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: ARCANINE raised to 50 for now (owner, 17 December), so the cap after SABRINA is 50; BLAINE is redone at Cinnabar. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
-- Mr. Mime is no longer wild in FireRed (Route 15, 12 December); the owner will pick its special place soon (17 December).
+- Mr. Mime's special place is the new Route 21 South cave (19 December, planned).
 - Homes still to pick: TM13 ICE BEAM, TM24 THUNDERBOLT, TM35 FLAMETHROWER (owner has an idea), and the egg move tutor.
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).
 
