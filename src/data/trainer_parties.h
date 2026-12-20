@@ -1932,7 +1932,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BikerAlex[] = {
     {
         .iv = 0,
         .lvl = 34,
-        .species = SPECIES_GRAVELER,
+        .species = SPECIES_PUPITAR,
     },
     {
         .iv = 0,
@@ -3444,6 +3444,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperRobert[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperDonald[] = {
     {
         .iv = 0,
+        .lvl = 32,
+        .species = SPECIES_DODUO,
+    },
+    {
+        .iv = 0,
         .lvl = 35,
         .species = SPECIES_FARFETCHD,
     },
@@ -3600,7 +3605,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperCarter[] = {
     {
         .iv = 0,
         .lvl = 33,
-        .species = SPECIES_DELIBIRD,
+        .species = SPECIES_DODUO,
     },
     {
         .iv = 0,
