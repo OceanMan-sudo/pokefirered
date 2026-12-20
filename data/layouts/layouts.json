@@ -4680,6 +4680,66 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/PowerPlant_Roof/border.bin",
       "blockdata_filepath": "data/layouts/PowerPlant_Roof/map.bin"
+    },
+    {
+      "id": "LAYOUT_STRANGE_CAVE_1F",
+      "name": "StrangeCave_1F_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/StrangeCave_1F/border.bin",
+      "blockdata_filepath": "data/layouts/StrangeCave_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_STRANGE_CAVE_B1F",
+      "name": "StrangeCave_B1F_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/StrangeCave_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/StrangeCave_B1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_STRANGE_CAVE_B2F",
+      "name": "StrangeCave_B2F_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/StrangeCave_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/StrangeCave_B2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_STRANGE_CAVE_B3F",
+      "name": "StrangeCave_B3F_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/StrangeCave_B3F/border.bin",
+      "blockdata_filepath": "data/layouts/StrangeCave_B3F/map.bin"
+    },
+    {
+      "id": "LAYOUT_STRANGE_CAVE_B4F",
+      "name": "StrangeCave_B4F_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/StrangeCave_B4F/border.bin",
+      "blockdata_filepath": "data/layouts/StrangeCave_B4F/map.bin"
     }
   ]
 }

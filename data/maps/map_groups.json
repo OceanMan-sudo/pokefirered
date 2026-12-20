@@ -176,7 +176,12 @@
     "SixIsland_PatternBush",
     "SixIsland_AlteringCave",
     "PowerPlant_ElevatorRoom",
-    "PowerPlant_Roof"
+    "PowerPlant_Roof",
+    "StrangeCave_1F",
+    "StrangeCave_B1F",
+    "StrangeCave_B2F",
+    "StrangeCave_B3F",
+    "StrangeCave_B4F"
   ],
   "gMapGroup_SpecialArea": [
     "NavelRock_Exterior",

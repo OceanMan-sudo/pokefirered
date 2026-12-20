@@ -185,6 +185,7 @@ TUTOR_PLACES = {
     "WILD_CHARGE": "Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor)",
     "SEED_BOMB": "Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor)", "FOCUS_BLAST": "Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor)",
     "TAILWIND": "Route 14, ROOST CAFE (YOUNGSTER)",
+    "POWER_GEM": "Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor)",
     "FRENZY_PLANT": "Two Island, Cape Brink", "BLAST_BURN": "Two Island, Cape Brink",
     "HYDRO_CANNON": "Two Island, Cape Brink",
 }

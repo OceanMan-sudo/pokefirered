@@ -95,6 +95,7 @@ Not found in the wild in FireRed. Evolve Flaaffy.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
+| Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -105,4 +106,4 @@ See the first stage of its family.
 - **Stats:** Def 75 → 85 (total 500 → 510)
 - **Level-up moves:** rebuilt; added Fire Punch, Charge, Take Down, Shock Wave, Confuse Ray, Signal Beam, Zap Cannon, Dragon Pulse
 - **TMs and HMs:** added TM05 Roar, TM11 Sunny Day, TM20 Thunder Wave, TM28 Dig, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Thunderpunch, Wild Charge; removed Thunder Wave
+- **Tutor moves:** added Fire Punch, Focus Blast, Power Gem, Thunderpunch, Wild Charge; removed Thunder Wave

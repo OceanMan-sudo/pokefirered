@@ -281,9 +281,9 @@
 #define FLAG_BOSS_EXHAUSTED      0x107 // the boss was worn down to 1 HP in the last boss battle
 #define FLAG_CAUGHT_ZAPDOS       0x108 // caught the Power Plant roof ZAPDOS (until then it comes back after each Hall of Fame)
 #define FLAG_HIDE_POWER_PLANT_ROOF_TM25 0x109 // was FLAG_0x109: Power Plant roof TM25 THUNDER ball (19 December 2026)
-#define FLAG_0x10A               0x10A
-#define FLAG_0x10B               0x10B
-#define FLAG_0x10C               0x10C
+#define FLAG_STRANGE_CAVE_HIKER_RESCUED 0x10A // was FLAG_0x10A: carried the HIKER out of Strange Cave B4F (19 December 2026); hides him there
+#define FLAG_STRANGE_CAVE_HIKER_THANKED 0x10B // was FLAG_0x10B: the HIKER's thanks on Route 21 South are done; he is at the Cinnabar POKeMON CENTER from then on
+#define FLAG_TUTOR_POWER_GEM     0x10C // was FLAG_0x10C: the Strange Cave HIKER has taught POWER GEM; unlocks it at the Game Corner prize room
 #define FLAG_0x10D               0x10D
 #define FLAG_0x10E               0x10E
 #define FLAG_0x10F               0x10F

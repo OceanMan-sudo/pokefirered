@@ -155,6 +155,7 @@ static void MovementType_RaiseHandAndStop(struct Sprite *);
 static void MovementType_RaiseHandAndJump(struct Sprite *);
 static void MovementType_RaiseHandAndSwim(struct Sprite *);
 static void MovementType_WanderAroundSlower(struct Sprite *);
+static void MovementType_WatchPlayer(struct Sprite *);
 
 enum {
     MOVE_SPEED_NORMAL, // walking
@@ -312,6 +313,7 @@ static void (*const sMovementTypeCallbacks[MOVEMENT_TYPES_COUNT])(struct Sprite 
     [MOVEMENT_TYPE_RAISE_HAND_AND_JUMP]                   = MovementType_RaiseHandAndJump,
     [MOVEMENT_TYPE_RAISE_HAND_AND_SWIM]                   = MovementType_RaiseHandAndSwim,
     [MOVEMENT_TYPE_WANDER_AROUND_SLOWER]                  = MovementType_WanderAroundSlower,
+    [MOVEMENT_TYPE_WATCH_PLAYER]                          = MovementType_WatchPlayer,
 };
 
 static const bool8 gRangedMovementTypes[MOVEMENT_TYPES_COUNT] = {
@@ -441,6 +443,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
     [MOVEMENT_TYPE_RAISE_HAND_AND_JUMP] = DIR_SOUTH,
     [MOVEMENT_TYPE_RAISE_HAND_AND_SWIM] = DIR_SOUTH,
     [MOVEMENT_TYPE_WANDER_AROUND_SLOWER] = DIR_SOUTH,
+    [MOVEMENT_TYPE_WATCH_PLAYER] = DIR_SOUTH,
 };
 
 #define OBJ_EVENT_PAL_TAG_PLAYER_RED                  0x1100
@@ -3145,6 +3148,45 @@ static bool8 MovementType_LookAround_Step4(struct ObjectEvent *objectEvent, stru
     SetObjectEventDirection(objectEvent, direction);
     sprite->data[1] = 1;
     return TRUE;
+}
+
+// Hack (19 December 2026): turns to keep facing the player wherever they stand on the map
+movement_type_def(MovementType_WatchPlayer, gMovementTypeFuncs_WatchPlayer)
+
+static bool8 MovementType_WatchPlayer_Step0(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    ClearObjectEventMovement(objectEvent, sprite);
+    sprite->data[1] = 1;
+    return TRUE;
+}
+
+static bool8 MovementType_WatchPlayer_Step1(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    s16 dx = player->currentCoords.x - objectEvent->currentCoords.x;
+    s16 dy = player->currentCoords.y - objectEvent->currentCoords.y;
+    s16 absdx = dx < 0 ? -dx : dx;
+    s16 absdy = dy < 0 ? -dy : dy;
+    u8 direction;
+
+    if (dx == 0 && dy == 0)
+        return FALSE;
+    direction = GetVectorDirection(dx, dy, absdx, absdy);
+    if (direction == objectEvent->facingDirection)
+        return FALSE;
+    ObjectEventSetSingleMovement(objectEvent, sprite, GetFaceDirectionMovementAction(direction));
+    sprite->data[1] = 2;
+    return TRUE;
+}
+
+static bool8 MovementType_WatchPlayer_Step2(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    if (ObjectEventExecSingleMovementAction(objectEvent, sprite))
+    {
+        objectEvent->singleMovementActive = FALSE;
+        sprite->data[1] = 1;
+    }
+    return FALSE;
 }
 
 movement_type_def(MovementType_WanderUpAndDown, gMovementTypeFuncs_WanderUpAndDown)

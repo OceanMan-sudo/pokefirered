@@ -91,6 +91,7 @@ Does not evolve.
 | Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
+| Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -113,4 +114,4 @@ Does not evolve.
 - **Stats:** SpA 85 → 95, SpD 85 → 95, Spe 85 → 95 (total 435 → 465)
 - **Level-up moves:** rebuilt; added Ominous Wind, Magical Leaf, Shadow Ball, Power Gem, Destiny Bond
 - **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam, TM45 Will-O-Wisp, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
-- **Tutor moves:** added Icy Wind, Trick; removed Thunder Wave
+- **Tutor moves:** added Icy Wind, Power Gem, Trick; removed Thunder Wave

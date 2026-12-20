@@ -187,6 +187,9 @@ CeladonCity_GameCorner_PrizeRoom_Text_MenuMegaKick::
 CeladonCity_GameCorner_PrizeRoom_Text_MenuRockSlide::
     .string "ROCK SLIDE{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
 
+CeladonCity_GameCorner_PrizeRoom_Text_MenuPowerGem::
+    .string "POWER GEM{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
+
 CeladonCity_GameCorner_PrizeRoom_Text_MenuSwordsDance::
     .string "SWORDS DANCE{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
 

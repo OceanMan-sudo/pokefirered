@@ -25264,6 +25264,75 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_STRANGE_CAVE_B4F",
+          "base_label": "gStrangeCaveB4F",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 39,
+                "max_level": 41,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 40,
+                "max_level": 42,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 38,
+                "max_level": 43,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 39,
+                "max_level": 41,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 40,
+                "max_level": 42,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 38,
+                "max_level": 43,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_MR_MIME"
+              },
+              {
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_MR_MIME"
+              }
+            ]
+          }
         }
       ]
     }

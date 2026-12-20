@@ -97,6 +97,7 @@
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -108,4 +109,4 @@ See the first stage of its family.
 - **Abilities:** Limber → Limber or Technician
 - **Level-up moves:** rebuilt; added Night Slash, Taunt, Nasty Plot, Dark Pulse
 - **TMs and HMs:** added TM20 Thunder Wave, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
-- **Tutor moves:** added Icy Wind, Seed Bomb, Shadow Claw
+- **Tutor moves:** added Icy Wind, Power Gem, Seed Bomb, Shadow Claw

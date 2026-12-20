@@ -2,12 +2,15 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x10A` and up (check before using them); `VAR_0x4098` and up. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x10D` and up (0x10A–0x10C taken 19 December) (check before using them); `VAR_0x4098` and up. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x10A | `FLAG_STRANGE_CAVE_HIKER_RESCUED` (was `FLAG_0x10A`) | Carried the HIKER out of Strange Cave B4F; hides him there (19 December) |
+| 0x10B | `FLAG_STRANGE_CAVE_HIKER_THANKED` (was `FLAG_0x10B`) | His thanks on Route 21 South are done; shows him at the Cinnabar POKéMON CENTER |
+| 0x10C | `FLAG_TUTOR_POWER_GEM` (was `FLAG_0x10C`) | The Strange Cave HIKER taught POWER GEM; unlocks it at the Game Corner prize room |
 | 0x106 | `FLAG_BOSS_BATTLE` (was `FLAG_0x106`) | Set by a map script just before a boss battle (Power Plant roof ZAPDOS); cleared after every battle in `FreeResetData_ReturnToOvOrDoEvolutions` |
 | 0x107 | `FLAG_BOSS_EXHAUSTED` (was `FLAG_0x107`) | The boss was worn down to 1 HP in the last boss battle (the map script reads it afterwards, then clears it) |
 | 0x108 | `FLAG_CAUGHT_ZAPDOS` (was `FLAG_0x108`) | Caught the Power Plant roof ZAPDOS; until then `EventScript_RespawnZapdos` clears `FLAG_FOUGHT_ZAPDOS` after every Hall of Fame |

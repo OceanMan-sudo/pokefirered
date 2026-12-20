@@ -89,6 +89,7 @@ Not found in the wild in FireRed. Evolve Eevee.
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Trick | Psychic | Status | — | 100 | Silph Co. 2F |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -98,4 +99,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Bite, Signal Beam, Future Sight, Wish; removed Swift
 - **TMs and HMs:** added HM06 Rock Smash, TM05 Roar, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
-- **Tutor moves:** added Trick
+- **Tutor moves:** added Power Gem, Trick

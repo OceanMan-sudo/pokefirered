@@ -103,6 +103,7 @@ Not found in the wild in FireRed. Evolve Pupitar.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
+| Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -112,4 +113,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Giga Impact
 - **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Shadow Claw, Thunderpunch; removed Thunder Wave
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Power Gem, Shadow Claw, Thunderpunch; removed Thunder Wave

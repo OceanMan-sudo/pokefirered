@@ -82,6 +82,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
+| Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -104,4 +105,4 @@
 
 - **Level-up moves:** rebuilt; added Charge, Take Down, Shock Wave, Confuse Ray, Signal Beam
 - **TMs and HMs:** added TM11 Sunny Day, TM20 Thunder Wave, TM28 Dig, TM33 Reflect, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Wild Charge; removed Thunder Wave
+- **Tutor moves:** added Power Gem, Wild Charge; removed Thunder Wave

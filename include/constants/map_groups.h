@@ -138,6 +138,11 @@
 #define MAP_SIX_ISLAND_ALTERING_CAVE             (122 | (1 << 8))
 #define MAP_POWER_PLANT_ELEVATOR_ROOM            (123 | (1 << 8))
 #define MAP_POWER_PLANT_ROOF                     (124 | (1 << 8))
+#define MAP_STRANGE_CAVE_1F                      (125 | (1 << 8))
+#define MAP_STRANGE_CAVE_B1F                     (126 | (1 << 8))
+#define MAP_STRANGE_CAVE_B2F                     (127 | (1 << 8))
+#define MAP_STRANGE_CAVE_B3F                     (128 | (1 << 8))
+#define MAP_STRANGE_CAVE_B4F                     (129 | (1 << 8))
 
 // gMapGroup_SpecialArea
 #define MAP_NAVEL_ROCK_EXTERIOR                       (0 | (2 << 8))

@@ -170,6 +170,16 @@ u8 (*const gMovementTypeFuncs_WanderAround[])(struct ObjectEvent *, struct Sprit
     MovementType_WanderAround_Step6,
 };
 
+static bool8 MovementType_WatchPlayer_Step0(struct ObjectEvent *objectEvent, struct Sprite *sprite);
+static bool8 MovementType_WatchPlayer_Step1(struct ObjectEvent *objectEvent, struct Sprite *sprite);
+static bool8 MovementType_WatchPlayer_Step2(struct ObjectEvent *objectEvent, struct Sprite *sprite);
+
+u8 (*const gMovementTypeFuncs_WatchPlayer[])(struct ObjectEvent *, struct Sprite *) = {
+    MovementType_WatchPlayer_Step0,
+    MovementType_WatchPlayer_Step1,
+    MovementType_WatchPlayer_Step2,
+};
+
 u8 (*const gMovementTypeFuncs_WanderAroundSlower[])(struct ObjectEvent *, struct Sprite *) = {
     MovementType_WanderAround_Step0,
     MovementType_WanderAround_Step1,

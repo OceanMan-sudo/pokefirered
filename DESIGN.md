@@ -496,7 +496,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 - **Celadon prize rescue** (owner, 8 December): a WOMAN in the Celadon Hotel (15, 8) is sad that POKéMON are Game Corner prizes and asks the player to rescue them. With all five prize POKéMON bought she gives a level 5 Johto starter matching the player's starter (BULBASAUR → CHIKORITA, CHARMANDER → CYNDAQUIL, SQUIRTLE → TOTODILE). [Notes](docs/owner_notes/2026-12-08_prize_rescue_npc.md).
 - **Slot machine odds:** every slot machine plays the same. The machine number the script sets is never used; each play draws a random odds setting (`GetRandomSlotMachineId`, `src/field_specials.c`: setting 0 in 11 of 22 plays, 1 in 2, 2, 3 in 3 each, 4 in 2, 5 in 1).
 
-### 22 new maps
+### 27 new maps
 | Map | Contents | State |
 |---|---|---|
 | Pallet new home 1 (1F, 2F) | Residents | In use |
@@ -517,6 +517,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Cinnabar Battle House | Clerk only | Unfinished |
 | Route 15 House of Elements | Punch tutors | In use |
 | Seafoam Resort | 7 characters with no dialogue, surfing encounters | Unreachable, unfinished |
+| Strange Cave 1F–B4F (Route 21 South, 19 December) | Behind Rock Smash rocks in the owner's cave on the Route 21 South sand island. Four ladder rooms down to a dark B4F (Flash; B3F and B4F play the Pokémon Tower music) full of MR. MIME that turn to watch you, wild MR. MIME 38–43, and a HIKER who fell in. Carry him out with a POKéMON that can use STRENGTH: he thanks you outside and teaches POWER GEM once, then rests at the Cinnabar POKéMON CENTER. [Notes](docs/owner_notes/2026-12-19_route21.md#mr-mime-cave) | In use |
 
 ## Trainers
 

@@ -110,6 +110,7 @@
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
+| Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -119,4 +120,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Psycho Power, Water Gun, Bubblebeam, Aqua Jet, Hypnosis, Psybeam, Psychic; removed Fury Swipes
 - **TMs and HMs:** added TM12 Taunt, TM16 Light Screen, TM29 Psychic, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Shadow Claw
+- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Power Gem, Shadow Claw

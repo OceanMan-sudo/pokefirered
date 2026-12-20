@@ -1,0 +1,119 @@
+# Strange Cave B4F (Route 21 South, 19 December 2026; plan: docs/owner_notes/2026-12-19_route21.md#mr-mime-cave).
+# Dark (Flash), Pokémon Tower music, wild MR. MIME 38-43 only. Nine MR. MIME NPCs use MOVEMENT_TYPE_WATCH_PLAYER
+# (they turn to keep facing you). The HIKER in the top-left corner fell in from above; with a POKéMON that can use
+# STRENGTH (FLAG_BADGE04_GET and checkpartymove, the same rule as the boulders) he is carried out: FLAG_STRANGE_CAVE_HIKER_RESCUED
+# hides him here, and Route 21 South's map script plays his thanks and the POWER GEM lesson.
+# Owner's dialogue (19 December). Room tiles: dev_scripts/strange_cave/build.py.
+raw `
+StrangeCave_B4F_MapScripts::
+	.byte 0
+`
+
+script StrangeCave_B4F_EventScript_Hiker {
+    lock
+    faceplayer
+    if (!flag(FLAG_TEMP_2)) {
+        msgbox(format("Wh-who's there?! …Oh, thank goodness. A real person. Not one of… THEM.\pI don't even know where I am. I was walking along the coast, and the ground just gave way. I fell, and I landed here.\pI twisted my ankle in the fall. There's no way I can climb those ladders like this.\pAnd these MR. MIME… They haven't moved. Not once. They just stand there, pressing on walls that aren't there.\pPlease… if you had a strong POKéMON, it could carry me out of here."))
+        setflag(FLAG_TEMP_2)
+    } else {
+        msgbox(format("Please… if you had a strong POKéMON, it could carry me out of here."))
+    }
+    if (!flag(FLAG_BADGE04_GET)) {
+        goto(StrangeCave_B4F_EventScript_HikerNoStrength)
+    }
+    checkpartymove(MOVE_STRENGTH)
+    if (var(VAR_RESULT) == PARTY_SIZE) {
+        goto(StrangeCave_B4F_EventScript_HikerNoStrength)
+    }
+    bufferpartymonnick(STR_VAR_1, VAR_RESULT)
+    msgbox(format("Is that a POKéMON that can use STRENGTH? Could it carry me out of here? Please!"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("You're just going to leave me here?! …Please… PLEASE change your mind!"))
+        release
+        end
+    }
+    msgbox(format("{STR_VAR_1} hoisted the HIKER onto its back!"))
+    closemessage
+    playse(SE_M_STRENGTH)
+    waitse
+    setflag(FLAG_STRANGE_CAVE_HIKER_RESCUED)
+    warp(MAP_ROUTE21_SOUTH, 7, 22)
+    waitstate
+    end
+}
+
+script StrangeCave_B4F_EventScript_HikerNoStrength {
+    msgbox(format("You don't have a POKéMON that can use STRENGTH? …Please, come back for me. Don't leave me down here with them!"))
+    release
+    end
+}
+
+script StrangeCave_B4F_EventScript_MrMimeCry {
+    lock
+    playmoncry(SPECIES_MR_MIME, CRY_MODE_NORMAL)
+    waitmoncry
+    return
+}
+
+script StrangeCave_B4F_EventScript_MrMime1 {
+    call(StrangeCave_B4F_EventScript_MrMimeCry)
+    msgbox(format("MR. MIME is pressing against an invisible wall."))
+    release
+    end
+}
+
+script StrangeCave_B4F_EventScript_MrMime2 {
+    call(StrangeCave_B4F_EventScript_MrMimeCry)
+    msgbox(format("MR. MIME stares at you without blinking."))
+    release
+    end
+}
+
+script StrangeCave_B4F_EventScript_MrMime3 {
+    call(StrangeCave_B4F_EventScript_MrMimeCry)
+    msgbox(format("MR. MIME mimes climbing a ladder… upward."))
+    release
+    end
+}
+
+script StrangeCave_B4F_EventScript_MrMime4 {
+    call(StrangeCave_B4F_EventScript_MrMimeCry)
+    msgbox(format("MR. MIME slowly raises one finger to its lips."))
+    release
+    end
+}
+
+script StrangeCave_B4F_EventScript_MrMime5 {
+    call(StrangeCave_B4F_EventScript_MrMimeCry)
+    msgbox(format("MR. MIME is miming a twisted ankle."))
+    release
+    end
+}
+
+script StrangeCave_B4F_EventScript_MrMime6 {
+    call(StrangeCave_B4F_EventScript_MrMimeCry)
+    msgbox(format("MR. MIME claps. Once."))
+    release
+    end
+}
+
+script StrangeCave_B4F_EventScript_MrMime7 {
+    call(StrangeCave_B4F_EventScript_MrMimeCry)
+    msgbox(format("MR. MIME mimes pulling on a rope… You feel a tug."))
+    release
+    end
+}
+
+script StrangeCave_B4F_EventScript_MrMime8 {
+    call(StrangeCave_B4F_EventScript_MrMimeCry)
+    msgbox(format("MR. MIME is miming someone falling from very, very high up."))
+    release
+    end
+}
+
+script StrangeCave_B4F_EventScript_MrMime9 {
+    call(StrangeCave_B4F_EventScript_MrMimeCry)
+    msgbox(format("MR. MIME bows to you. Far too deeply."))
+    release
+    end
+}

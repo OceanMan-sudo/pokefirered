@@ -25,7 +25,9 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Strange Cave B4F | Grass | 38–43 | 100% |
 
 ## Level-up moves
 

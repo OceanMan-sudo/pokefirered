@@ -94,6 +94,7 @@ Not found in the wild in FireRed. Evolve Spoink.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -103,4 +104,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Power Gem
 - **TMs and HMs:** added TM20 Thunder Wave, TM28 Dig, TM31 Brick Break, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM48 Skill Swap, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Seed Bomb, Thunderpunch, Trick
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Power Gem, Seed Bomb, Thunderpunch, Trick
