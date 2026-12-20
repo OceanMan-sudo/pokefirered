@@ -707,8 +707,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherConner[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_LassJanice[] = {
     {
         .iv = 0,
-        .lvl = 13,
+        .lvl = 12,
         .species = SPECIES_VULPIX,
+    },
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_TEDDIURSA,
     },
 };
 
@@ -1125,7 +1130,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperJeff[] = {
     {
         .iv = 0,
         .lvl = 18,
-        .species = SPECIES_RATICATE,
+        .species = SPECIES_TEDDIURSA,
     },
 };
 
@@ -1927,7 +1932,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BikerAlex[] = {
     {
         .iv = 0,
         .lvl = 34,
-        .species = SPECIES_MACHOKE,
+        .species = SPECIES_GRAVELER,
     },
     {
         .iv = 0,
@@ -2741,7 +2746,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallZeek[] = {
     {
         .iv = 0,
         .lvl = 32,
-        .species = SPECIES_MACHOKE,
+        .species = SPECIES_QWILFISH,
     },
 };
 
@@ -2871,13 +2876,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_GamerStan[] = {
     {
         .iv = 0,
         .lvl = 26,
-        .species = SPECIES_KADABRA,
+        .species = SPECIES_ABRA,
         .moves = {MOVE_METRONOME, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
         .iv = 0,
         .lvl = 26,
-        .species = SPECIES_MACHOKE,
+        .species = SPECIES_KADABRA,
         .moves = {MOVE_METRONOME, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
@@ -7329,7 +7334,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassJanice2[] = {
     {
         .iv = 0,
         .lvl = 23,
-        .species = SPECIES_VULPIX,
+        .species = SPECIES_TEDDIURSA,
     },
 };
 
@@ -7342,7 +7347,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassJanice3[] = {
     {
         .iv = 60,
         .lvl = 40,
-        .species = SPECIES_NINETALES,
+        .species = SPECIES_URSARING,
     },
 };
 
@@ -11092,7 +11097,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PolicemanLex[] = {
     {
         .iv = 0,
         .lvl = 40,
-        .species = SPECIES_MACHOKE,
+        .species = SPECIES_NOCTOWL,
     },
 };
 
@@ -11100,7 +11105,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PolicemanAdamus[] = {
     {
         .iv = 0,
         .lvl = 40,
-        .species = SPECIES_NOCTOWL,
+        .species = SPECIES_KRABBY,
     },
     {
         .iv = 0,
