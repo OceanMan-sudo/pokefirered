@@ -43,7 +43,7 @@
 | Route 11 | Surfing | 5–40 | 100% |
 | Route 12 | Surfing | 5–40 | 100% |
 | Route 13 | Surfing | 5–40 | 100% |
-| Route 19 | Surfing | 5–40 | 100% |
+| Route 19 | Surfing | 25–40 | 40% |
 | Route 20 | Surfing | 5–40 | 100% |
 | Route 21 North | Surfing | 25–40 | 40% |
 | Route 21 South | Surfing | 25–40 | 40% |

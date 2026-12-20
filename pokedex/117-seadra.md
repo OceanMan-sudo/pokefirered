@@ -40,6 +40,7 @@
 | One Island Treasure Beach | Super Rod | 25–35 | 4% |
 | Pallet Town | Super Rod | 25–35 | 4% |
 | Route 19 | Super Rod | 25–35 | 4% |
+| Route 19 | Surfing | 41–43 | 5% |
 | Route 20 | Super Rod | 25–35 | 4% |
 | Route 21 North | Super Rod | 25–35 | 4% |
 | Route 21 South | Super Rod | 25–35 | 4% |
