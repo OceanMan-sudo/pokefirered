@@ -1,3 +1,4 @@
+.equ LOCALID_SEAFOAM_ARTICUNO, 3
 .equ NUM_BOULDERS_PRESENT, VAR_TEMP_2
 
 SeafoamIslands_B4F_MapScripts::
@@ -20,6 +21,7 @@ SeafoamIslands_B4F_EventScript_TryRemoveArticuno::
 
 SeafoamIslands_B4F_OnTransition::
 	call_if_unset FLAG_FOUGHT_ARTICUNO, SeafoamIslands_B4F_EventScript_ShowArticuno
+	call_if_unset FLAG_FOUGHT_ARTICUNO, SeafoamIslands_B4F_EventScript_TrySnow
 	call_if_unset FLAG_STOPPED_SEAFOAM_B4F_CURRENT, SeafoamIslands_B4F_EventScript_CheckStoppedCurrent
 	call_if_set FLAG_STOPPED_SEAFOAM_B4F_CURRENT, SeafoamIslands_B4F_EventScript_SetNoCurrentLayout
 	end
@@ -41,6 +43,12 @@ SeafoamIslands_B4F_EventScript_SetNoCurrentLayout::
 
 SeafoamIslands_B4F_EventScript_ShowArticuno::
 	clearflag FLAG_HIDE_ARTICUNO
+	return
+
+@ Once the freezing-air scene has played, it snows on B4F while ARTICUNO is here (snow weather, unused in FireRed)
+SeafoamIslands_B4F_EventScript_TrySnow::
+	goto_if_ne VAR_SEAFOAM_ARTICUNO_COLD, 1, EventScript_Return
+	setweather WEATHER_SNOW
 	return
 
 SeafoamIslands_B4F_OnLoad::
@@ -213,13 +221,35 @@ SeafoamIslands_B4F_EventScript_ArticunoFledExhausted::
 @ Coord events at (10-11, 3-4), the stairs up from the water onto ARTICUNO's platform: once ever
 SeafoamIslands_B4F_EventScript_FreezingAir::
 	lockall
+	setvar VAR_SEAFOAM_ARTICUNO_COLD, 1
 	playse SE_M_ICY_WIND
+	setvar VAR_0x8004, 2  @ Vertical pan
+	setvar VAR_0x8005, 2  @ Horizontal pan
+	setvar VAR_0x8006, 8  @ Num shakes
+	setvar VAR_0x8007, 3  @ Shake delay
+	special ShakeScreen
+	fadescreenspeed FADE_TO_WHITE, 0
+	fadescreenspeed FADE_FROM_WHITE, 2
+	setweather WEATHER_SNOW
+	doweather
 	waitse
+	delay 20
 	msgbox SeafoamIslands_B4F_Text_FreezingAir
 	closemessage
-	setvar VAR_SEAFOAM_ARTICUNO_COLD, 1
+	goto_if_set FLAG_FOUGHT_ARTICUNO, SeafoamIslands_B4F_EventScript_FreezingAirEnd
+	playmoncry SPECIES_ARTICUNO, CRY_MODE_ENCOUNTER
+	waitmoncry
+	applymovement LOCALID_SEAFOAM_ARTICUNO, SeafoamIslands_B4F_Movement_ArticunoHop
+	waitmovement 0
+	msgbox SeafoamIslands_B4F_Text_ArticunoCry
+	closemessage
+SeafoamIslands_B4F_EventScript_FreezingAirEnd::
 	releaseall
 	end
+
+SeafoamIslands_B4F_Movement_ArticunoHop::
+	jump_in_place_down
+	step_end
 
 SeafoamIslands_B4F_EventScript_BoulderHintSign::
 	msgbox SeafoamIslands_B4F_Text_BouldersMightChangeWaterFlow, MSGBOX_SIGN

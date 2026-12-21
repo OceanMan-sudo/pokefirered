@@ -35,3 +35,6 @@ SeafoamIslands_B4F_Text_FreezingAir::
 SeafoamIslands_B4F_Text_ArticunoFled::
     .string "ARTICUNO vanished into the\n"
     .string "swirling snow!$"
+
+SeafoamIslands_B4F_Text_ArticunoCry::
+    .string "ARTICUNO let out a piercing cry!$"
