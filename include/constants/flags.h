@@ -289,7 +289,7 @@
 #define FLAG_SEAFOAM_SUB_ZERO_INTRO  0x10F // was FLAG_0x10F: Seafoam 1F opening scene seen (21 December 2026)
 #define FLAG_GOT_TM14_FROM_SUB_ZERO  0x110 // was FLAG_0x110: GRANDMASTER SUB-ZERO gave TM14 BLIZZARD
 #define FLAG_CAUGHT_ARTICUNO     0x111 // was FLAG_0x111: caught the Seafoam B4F ARTICUNO boss (until then it comes back after each Hall of Fame)
-#define FLAG_0x112               0x112
+#define FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE 0x112 // was FLAG_0x112: Cinnabar Battle House prize (FLAME ORB) given (21 December 2026)
 #define FLAG_0x113               0x113
 #define FLAG_0x114               0x114
 #define FLAG_0x115               0x115

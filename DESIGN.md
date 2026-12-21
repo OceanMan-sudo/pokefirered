@@ -106,6 +106,7 @@ Steel no longer resists Ghost or Dark.
 | Hail | Ice types get 1.5× Defense. Blizzard never misses |
 | Rain | Routes 12 and 13 are now rainy |
 
+- A burn no longer halves FACADE's damage, as in newer games (21 December).
 - Weather from an ability (Drizzle, Drought, Sand Stream, Snow Warning) lasts **five turns**, like weather from a move. In the original it lasted the whole battle. The count includes the turn it starts, so sandstorm and hail deal damage four times and stop on the fifth turn without damage.
 - The ability works again each time its Pokémon is sent in. It does nothing if that weather is already up, and it replaces any other weather.
 - Weather on a route still lasts the whole battle unless something replaces it, and it does not come back afterwards.
@@ -471,7 +472,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Enigma Berry | A woman on Cinnabar Island |
 | Exp. Share | Cerulean Battle House prize (then a Sitrus Berry for each visit you beat everyone again) |
 | Bright Powder | Saffron Battle House prize (then a Fresh Water for each visit you beat everyone again) |
-| Flame Orb | Planned prize of the Cinnabar Battle House, once it has trainers |
+| Flame Orb | Cinnabar Battle House prize (then a Moomoo Milk for each visit you beat everyone again) |
 | Choice Band, Toxic Orb | Nowhere yet |
 
 ### Fossils
@@ -517,7 +518,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Saffron Battle House | 4 trainers, Bright Powder | In use |
 | Saffron ability changer's house (1F, 2F) | Ability changer for 1,000 coins (16 December) | In use |
 | Saffron two-floor house (1F, 2F) | Residents; same rooms as the Copycat's house (16 December) | In use |
-| Cinnabar Battle House | Clerk only | Unfinished |
+| Cinnabar Battle House | 4 trainers, Flame Orb | In use |
 | Cinnabar legends house (21 December) | Empty for now; will hold the legends quest | Unfinished |
 | Route 15 House of Elements | Punch tutors | In use |
 | Seafoam Resort | 7 characters with no dialogue, surfing encounters | Unreachable, unfinished |
@@ -586,9 +587,10 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); the S.S. ANNE fight's EEVEE is level 23 (3 December). Pokémon Tower (5 December): Pidgeotto 28, Element 1 27, Eevee 28, Kadabra 26, starter 29 (second form) with a Sitrus Berry, Pidgeotto with a Shell Bell; movesets in [CHANGELOG.md](CHANGELOG.md#trainers). **Element 1** is a fifth team member from the Pokémon Tower on, chosen by the player's starter: Bulbasaur → Krabby, Charmander → Exeggcute, Squirtle → Growlithe; it is fully evolved from Silph Co. on (15 December), where EEVEE is JOLTEON, FLAREON or VAPOREON (player chose Bulbasaur, Charmander, Squirtle). His later teams and the Champion are unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
 
 ### Other additions
-- **Battle Houses** (15 December, [notes](docs/owner_notes/2026-12-15_battle_houses.md)): ¥100 to enter on every visit; win the prize by beating everyone, then each visit allows a rematch with every trainer, and beating them all again earns a small prize (Fresh Water in Saffron, Sitrus Berry in Cerulean). Cinnabar's has only the new room so far.
+- **Battle Houses** (15 December, [notes](docs/owner_notes/2026-12-15_battle_houses.md)): ¥100 to enter on every visit; win the prize by beating everyone, then each visit allows a rematch with every trainer, and beating them all again earns a small prize (Fresh Water in Saffron, Sitrus Berry in Cerulean, Moomoo Milk in Cinnabar).
 - **Cerulean Battle House** (levels 15–16, double battles): School Kid Shelly (Shellder, Smoochum), Kindler Kevin (Houndour, Magby), Guitarist Gale (Pikachu, Elekid).
 - **Saffron Battle House** (levels 34–35, double battles, 16 December): Cooltrainers Aaron and Lindsay, Ninja Boy Mikey, Veteran Thomas.
+- **Cinnabar Battle House** (levels 42–43, double battles, 21 December): Beauty Coral, Bug Catcher Silas, Hiker Cliff, Cooltrainer Raina.
 - **Saffron Fighting Dojo** (15 December, [notes](docs/owner_notes/2026-12-15_fighting_dojo.md)): levels 34–37, all holding a Black Belt; Koichi has Hitmonlee, Hitmonchan and Hitmontop; the prize is one of those three at level 30, holding a Black Belt.
 - **Route 2:** Picnicker Sally (level 5).
 - **Route 3:** Bug Catchers Colton and Greg removed; James has Butterfree and Beedrill (level 10); Janice has one Vulpix 13; Sally Nidoran♂/♀ 11; Robin adds Igglybuff 10; Ben's Ekans is 12.

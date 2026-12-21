@@ -12,7 +12,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 
 1. **Test Routes 19 and 20** (owner testing now) and the Route 21 retests (POWER GEM learners, the quiet mimes, DIVE BALL, AUTO FAST SURF), plus the Shadow Claw tutor: steps under [Waiting to be tested](#waiting-to-be-tested).
 2. ~~**Seafoam Islands**~~ ✅ done and tested 21 December: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
-3. **Cinnabar Island**: redo BLAINE (his ARCANINE is at 50 only as a stop-gap; set the cap to his new highest level), the Battle House (BUG-03; same room as the other two, the free CHOICE BAND goes), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), the legends quest in the left house ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), the SEEL "SEELOR" trade for a PONYTA (adjust, since SAIGE's SEEL trade on Route 5 changed), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
+3. **Cinnabar Island**: redo BLAINE (**give him a RHYDON**: the Battle House HIKER CLIFF says he has one, owner 21 December; his ARCANINE is at 50 only as a stop-gap; set the cap to his new highest level), ~~the Battle House~~ (built 21 December, to test), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), the legends quest in the left house ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), the SEEL "SEELOR" trade for a PONYTA (adjust, since SAIGE's SEEL trade on Route 5 changed), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
 4. **Pokémon Mansion**: teams and encounters.
 5. **Sevii Islands 1–3** (One Island, Mt. Ember, Two Island, Three Island).
 6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 50, from FireRed's team).
@@ -68,6 +68,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [ ] **New place for TM30 SHADOW BALL** (now PROF. OAK's AIDE in the Route 15 west gatehouse, for 50 species caught)
 - [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)
 - [ ] **SOFT SAND in Diglett's Cave** (today only a Game Corner prize)
+- [ ] **TOXIC ORB in Fuchsia City** (owner, 21 December: "probably"; it has no home yet, item 91)
 
 ## Open questions
 
@@ -80,7 +81,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - **A new early home for SWINUB** (owner, 3 December): it is only in Seafoam and Icefall Cave now.
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges, so taking on Koga before Erika means a cap of 34 against a team of up to level 43 (the cap can be switched off in Options meanwhile).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
-- **Trainer slots.** 20 numbers are unused (748–767), and about 130 existing entries (mostly Ruby/Sapphire leftovers) are not referred to by name anywhere, so could be reused after checking each. Going past 768 needs new save space for the extra "defeated" flags; simply raising `MAX_TRAINERS_COUNT` would shift the badge flags and break saves.
+- **Trainer slots.** 7 numbers are unused (761–767; 748–752 belong to the dropped LIN KUEI battles and could be reused), and about 130 existing entries (mostly Ruby/Sapphire leftovers) are not referred to by name anywhere, so could be reused after checking each. Going past 768 needs new save space for the extra "defeated" flags; simply raising `MAX_TRAINERS_COUNT` would shift the badge flags and break saves.
 - **Move tutor slots.** 29 of 32 tutor numbers are in use, and 3 of those (Counter, Soft-Boiled, Dream Eater) were removed and can be reused, so 6 are free for the post-game tutor moves. The Route 13 BEAUTY (Seed Bomb's old tutor) needs a new prize. The original Four Island (Body Slam) and Seven Island (Swords Dance) tutors need new roles when their islands come up.
 - **Permanent Cut trees** (owner, 1 December): choose case by case which other "significant or in the way" trees stay cut, to save flags (45 trees in all; Cerulean's and Vermilion Gym's are done).
 - **Battle items to phase out** (owner, 1 December; useless with no Bag in trainer battles). Still in the game (checked 20 December): item balls on Victory Road 2F (GUARD SPEC.) and Mt. Ember (DIRE HIT); customers' tips in the Lavender and Cinnabar Marts. Swap each as its area comes up.
@@ -89,7 +90,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 ## Phases 1–5 (done apart from these)
 
 Phases 1–4 (serious bugs, easy features, rules and battle features, Fairy type) are done and tested; Phase 5's learnset and ability rebuild is done (see [LEARNSETS.md](LEARNSETS.md) and [CHANGELOG.md](CHANGELOG.md)). The legendary beasts moved to [after 1.0](#after-version-10). Left over:
-- [ ] BUG-03 Cinnabar Battle House: trainers still to come (free CHOICE BAND removed 21 December)
+- [x] BUG-03 Cinnabar Battle House (trainers, fee and FLAME ORB prize in 21 December, to test)
 - [ ] Drop egg moves that have no parent and the Generation 1–2-only TM entries (decided 29 November; show the list first)
 - [ ] Plan where each missing Pokémon will come from ([list](#pokémon-without-a-source))
 
@@ -274,6 +275,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] Cinnabar Battle House (21 December). Team for four double battles at 42–43 (cap 50): CHARIZARD 45, JOLTEON 45, LAPRAS 45, ALAKAZAM 44, SNORLAX 45, VENUSAUR 44. Check: the cashier asks ¥100 on entering (YES, NO and too little money); all four trainers battle as doubles; SILAS opens with KAKUNA and METAPOD, and his HERACROSS is burned by its FLAME ORB; RAINA's POLITOED starts the rain; YOUNGSTER and RATTATA talk; the prize clerk gives the FLAME ORB once all four are beaten; coming back asks ¥100 again, rematches work and earn one MOOMOO MILK. FACADE from a burned POKéMON hits about twice as hard as when healthy.
 - [ ] FLAME ORB and TOXIC ORB (21 December). Give both to yourself from the debug menu (items 90 and 91), hold them in a wild battle and use a harmless move. Check: the holder is burned / badly poisoned at the end of the first turn, with no damage until the end of the second; nothing happens to a FIRE type (FLAME ORB) or a POISON or STEEL type (TOXIC ORB), or if it already has a status; the orb stays held; MACHAMP or another GUTS user hits harder once burned. Team: MACHAMP 45 (GUTS), SNORLAX 45, ARCANINE 45, MUK 45.
 - [ ] Cinnabar houses (21 December). Run `touch data/layouts/layouts.json` before `make`. Check: both buildings look right; both doors swing open as you go in; the left house opens into an empty room and its mat brings you back to its own door; the Battle House still works; walking behind both roofs and past the planters looks right. No team needed.
 - [ ] Seafoam Islands (21 December): back to FireRed's original. Check: STRENGTH used once stays on after every ladder and fall inside Seafoam and turns off after leaving; ARTICUNO is back on B4F; the old Seafoam puzzle works as in FireRed.

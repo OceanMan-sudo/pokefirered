@@ -2,12 +2,13 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x112` and up (0x10A–0x10E taken 19 December, 0x10F–0x111 on 21 December) (check before using them); `VAR_0x4099` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x113` and up (0x10A–0x10E taken 19 December, 0x10F–0x111 on 21 December) (check before using them); `VAR_0x4099` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x112 | `FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE` (was `FLAG_0x112`) | Cinnabar Battle House prize given; opens rematches there (21 December) |
 | 0x10F | `FLAG_SEAFOAM_SUB_ZERO_INTRO` (was `FLAG_0x10F`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |
 | 0x110 | `FLAG_GOT_TM14_FROM_SUB_ZERO` (was `FLAG_0x110`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |
 | 0x111 | `FLAG_CAUGHT_ARTICUNO` (was `FLAG_0x111`) | Caught the Seafoam B4F ARTICUNO boss; until then `EventScript_RespawnArticuno` clears `FLAG_FOUGHT_ARTICUNO` after every Hall of Fame (21 December) |
@@ -143,7 +144,7 @@ Renamed, same number: 0x1C3 `FLAG_HIDE_ROCK_TUNNEL_1F_REPEL` is now `FLAG_HIDE_R
 | 0x0B4 | `FLAG_GOT_CERULEAN_BATTLE_HOUSE_PRIZE` (was `FLAG_0x0B4`) | Cerulean Battle House prize given; opens rematches there |
 | 0x0B5 | `FLAG_0x0B5` | Fuchsia City |
 | 0x0B7 | `FLAG_0x0B7` | Cinnabar Island |
-| 0x0B8 | `FLAG_0x0B8` | Cinnabar Battle House |
+| 0x0B8 | `FLAG_0x0B8` | **Unused since 21 December** (was the Cinnabar Battle House; may be set in the owner's save) |
 | 0x101 | `FLAG_MET_ROCKET_TRIO_SILPH` (was `FLAG_0x101`) | Silph Co. 11F: JESSIE, JAMES and MEOWTH have done their motto and stand on row 11 until beaten |
 | 0x102 | `FLAG_SILPH_CO_PEACEFUL_MUSIC` (was `FLAG_0x102`) | Set on entering Saffron City once GIOVANNI is beaten at Silph Co.; the building then plays the city's music |
 | 0x103 | `FLAG_HIDE_DOJO_HITMONTOP_BALL` (was `FLAG_0x103`) | Saffron Fighting Dojo: the HITMONTOP prize ball at (6, 3) was taken |

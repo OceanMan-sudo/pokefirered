@@ -1,11 +1,174 @@
-mapscripts CinnabarIsland_BattleHouse_MapScripts{}
+# The room, the fee and the rematch rules: docs/owner_notes/2026-12-15_battle_houses.md
+# (the fee itself is data/scripts/battle_house.pory, shared by the houses)
+mapscripts CinnabarIsland_BattleHouse_MapScripts {
+    # Once the prize is won, everyone is ready to battle again on each visit
+    MAP_SCRIPT_ON_TRANSITION {
+        if (flag(FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE)) {
+            cleartrainerflag(TRAINER_BEAUTY_CORAL)
+            cleartrainerflag(TRAINER_BUG_CATCHER_SILAS)
+            cleartrainerflag(TRAINER_HIKER_CLIFF)
+            cleartrainerflag(TRAINER_COOLTRAINER_RAINA)
+        }
+    }
+}
 
-# Unfinished: no prize until this house has its own trainers. The prize will be ITEM_FLAME_ORB
-# (docs/owner_notes/2026-12-15_battle_houses.md)
+script CinnabarIsland_BattleHouse_EventScript_EntranceTrigger {
+    lockall
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    applymovement(OBJ_EVENT_ID_PLAYER, BattleHouse_Movement_FaceCashier)
+    waitmovement(0)
+    msgbox(CinnabarIsland_BattleHouse_Text_Welcome)
+    goto(BattleHouse_EventScript_AskFeeAtTrigger)
+}
+
+# The step triggers ask for the fee, so she is only ever talked to after it is paid
+script CinnabarIsland_BattleHouse_EventScript_Cashier {
+    msgbox(BattleHouse_Text_AlreadyPaid, MSGBOX_NPC)
+    end
+}
+
+text CinnabarIsland_BattleHouse_Text_Welcome {
+    format("Welcome to the CINNABAR ISLAND BATTLE HOUSE! Defeat all four trainers and win a fabulous prize!\pEvery battle here is a double battle, so you will need at least two POKéMON. Fair warning: the trainers in here are tough!", 200)
+}
+
+# VAR_TEMP_2 is 1 once a prize has been handed over on this visit (it clears on entering the house),
+# so one visit never gives two prizes
 script CinnabarIslandBattleHouseClerk {
     lock
     faceplayer
-    msgbox(format("Welcome to the CINNABAR ISLAND BATTLE HOUSE! Defeat all three trainers and win a fabulous prize! Fair warning; the trainers in here are tough cookies!"))
+    if (var(VAR_TEMP_2) == 1) {
+        msgbox(format("Thank you for battling with us today! Come back any time for a rematch with our trainers!\pThere's a MOOMOO MILK for you each time you defeat all four of them!", 200))
+    } elif (flag(FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE) && defeated(TRAINER_BEAUTY_CORAL) && defeated(TRAINER_BUG_CATCHER_SILAS) && defeated(TRAINER_HIKER_CLIFF) && defeated(TRAINER_COOLTRAINER_RAINA)) {
+        msgbox(format("Congratulations! You defeated all four trainers again! Please accept this MOOMOO MILK as your prize!", 200))
+        checkitemspace(ITEM_MOOMOO_MILK, 1)
+        if (var(VAR_RESULT) == FALSE) {
+            msgbox(format("Oh, your BAG is full! Please make some room before you leave, or you'll have to defeat everyone again for your prize.", 200))
+            release
+            end
+        }
+        giveitem(ITEM_MOOMOO_MILK, 1)
+        setvar(VAR_TEMP_2, 1)
+        msgbox(format("We hope to see you again soon!", 200))
+    } elif (flag(FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE)) {
+        msgbox(format("Welcome back to the CINNABAR ISLAND BATTLE HOUSE! Our trainers are ready for a rematch!\pDefeat all four of them again, and I'll have a MOOMOO MILK for you!", 200))
+    } elif (defeated(TRAINER_BEAUTY_CORAL) && defeated(TRAINER_BUG_CATCHER_SILAS) && defeated(TRAINER_HIKER_CLIFF) && defeated(TRAINER_COOLTRAINER_RAINA)) {
+        msgbox(format("Congratulations on defeating every trainer in the CINNABAR ISLAND BATTLE HOUSE! Please accept this FLAME ORB as a reward for completing our challenge!", 200))
+        checkitemspace(ITEM_FLAME_ORB, 1)
+        if (var(VAR_RESULT) == FALSE) {
+            msgbox(format("Oh, your BAG is full! Please make some room and come back for your prize.", 200))
+            release
+            end
+        }
+        giveitem(ITEM_FLAME_ORB, 1)
+        setflag(FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE)
+        setvar(VAR_TEMP_2, 1)
+        msgbox(format("We do hope you enjoy your prize! Come back any time for a rematch with our trainers!\pThere's a MOOMOO MILK for you each time you defeat all four of them!", 200))
+    } else {
+        msgbox(format("This is the prize counter! Defeat all four trainers on the court, then come and see me for a fabulous prize!", 200))
+    }
+    release
+    end
+}
+
+script CinnabarIsland_BattleHouse_EventScript_Coral {
+    trainerbattle_double(TRAINER_BEAUTY_CORAL, CinnabarIsland_BattleHouse_Text_CoralIntro, CinnabarIsland_BattleHouse_Text_CoralDefeat, CinnabarIsland_BattleHouse_Text_CoralNotEnoughMons)
+    msgbox(CinnabarIsland_BattleHouse_Text_CoralPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+text CinnabarIsland_BattleHouse_Text_CoralIntro {
+    format("Sun, sand and the sound of the waves… CINNABAR's beach life is the best! Care for a battle before I work on my tan?", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_CoralDefeat {
+    format("Oh! That wave swept me right off my feet!", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_CoralPostBattle {
+    format("I came to CINNABAR for a weekend and never went home. My POKéMON soak up the sun, and I soak up the sea breeze. What more could you want?", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_CoralNotEnoughMons {
+    format("My POKéMON love the beach as a pair. Come back with two POKéMON that can battle!", 200)
+}
+
+script CinnabarIsland_BattleHouse_EventScript_Silas {
+    trainerbattle_double(TRAINER_BUG_CATCHER_SILAS, CinnabarIsland_BattleHouse_Text_SilasIntro, CinnabarIsland_BattleHouse_Text_SilasDefeat, CinnabarIsland_BattleHouse_Text_SilasNotEnoughMons)
+    msgbox(CinnabarIsland_BattleHouse_Text_SilasPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+text CinnabarIsland_BattleHouse_Text_SilasIntro {
+    format("Everyone asks when my KAKUNA and METAPOD are going to evolve. They're happy the way they are! Let us show you!", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_SilasDefeat {
+    format("We lost, but we lost as ourselves!", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_SilasPostBattle {
+    format("Sometimes a POKéMON just doesn't want to evolve. My KAKUNA and METAPOD could have grown wings ages ago, but they like who they are. So I never push them.", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_SilasNotEnoughMons {
+    format("My KAKUNA and METAPOD always battle side by side. You need two POKéMON that can battle, too!", 200)
+}
+
+script CinnabarIsland_BattleHouse_EventScript_Cliff {
+    trainerbattle_double(TRAINER_HIKER_CLIFF, CinnabarIsland_BattleHouse_Text_CliffIntro, CinnabarIsland_BattleHouse_Text_CliffDefeat, CinnabarIsland_BattleHouse_Text_CliffNotEnoughMons)
+    msgbox(CinnabarIsland_BattleHouse_Text_CliffPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+text CinnabarIsland_BattleHouse_Text_CliffIntro {
+    format("Say, have you battled BLAINE yet? They say he's as fiery as the volcano itself! Let's see if you can take the heat!", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_CliffDefeat {
+    format("Whoa! What a rockslide!", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_CliffPostBattle {
+    format("Folks think BLAINE only cares about fire, but he has a RHYDON of his own! I'd love to see how it measures up against mine.", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_CliffNotEnoughMons {
+    format("My boulders roll in pairs! Come back with two POKéMON that can battle!", 200)
+}
+
+script CinnabarIsland_BattleHouse_EventScript_Raina {
+    trainerbattle_double(TRAINER_COOLTRAINER_RAINA, CinnabarIsland_BattleHouse_Text_RainaIntro, CinnabarIsland_BattleHouse_Text_RainaDefeat, CinnabarIsland_BattleHouse_Text_RainaNotEnoughMons)
+    msgbox(CinnabarIsland_BattleHouse_Text_RainaPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+text CinnabarIsland_BattleHouse_Text_RainaIntro {
+    format("Do you feel that? Your heart pounding, the whole room watching… There's no thrill like competition! Let it rain!", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_RainaDefeat {
+    format("What a rush! You weathered my storm!", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_RainaPostBattle {
+    format("I love competing, but it wears on you. I lie awake replaying every wrong move, and everyone expects you to win again tomorrow… Don't forget to breathe, okay?", 200)
+}
+
+text CinnabarIsland_BattleHouse_Text_RainaNotEnoughMons {
+    format("The thrill is in the double battle! Come back with two POKéMON that can battle!", 200)
+}
+
+script CinnabarIsland_BattleHouse_EventScript_Youngster {
+    msgbox(format("This is the toughest BATTLE HOUSE around! The trainers here are on a whole other level.\pBut RATTATA and I are training every day. We're going to conquer this place someday, just you wait!", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarIsland_BattleHouse_EventScript_Rattata {
+    lock
+    faceplayer
+    playmoncry(SPECIES_RATTATA, CRY_MODE_NORMAL)
+    msgbox(format("RATTATA: Ratta! Rattat!\pIts eyes are burning with determination. However many times it falls, it gets right back up beside its trainer!", 200))
+    waitmoncry
     release
     end
 }

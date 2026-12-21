@@ -760,12 +760,16 @@
 #define TRAINER_COOLTRAINER_LARRY                754 // Seafoam Islands B1F (10, 17)
 #define TRAINER_COOLTRAINER_FROST                755 // Seafoam Islands B2F (12, 10)
 #define TRAINER_COOLTRAINER_HAN                  756 // Seafoam Islands B3F (6, 7)
+#define TRAINER_BEAUTY_CORAL                     757 // Cinnabar Battle House, added 21 December 2026
+#define TRAINER_BUG_CATCHER_SILAS                758 // Cinnabar Battle House
+#define TRAINER_HIKER_CLIFF                      759 // Cinnabar Battle House
+#define TRAINER_COOLTRAINER_RAINA                760 // Cinnabar Battle House
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is 
 //       only space for 20 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define NUM_TRAINERS                             757
+#define NUM_TRAINERS                             761
 #define MAX_TRAINERS_COUNT                       768
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

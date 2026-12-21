@@ -5483,6 +5483,107 @@ static const struct TrainerMonItemCustomMoves sParty_CooltrainerAaron[] = {
     },
 };
 
+static const struct TrainerMonItemCustomMoves sParty_BeautyCoral[] = {
+    {
+        .iv = 100,
+        .lvl = 43,
+        .species = SPECIES_BELLOSSOM,
+        .heldItem = ITEM_WHITE_HERB,
+        .moves = {MOVE_LEAF_STORM, MOVE_DRAIN_PUNCH, MOVE_SLEEP_POWDER, MOVE_QUIVER_DANCE},
+    },
+    {
+        .iv = 100,
+        .lvl = 43,
+        .species = SPECIES_JUMPLUFF,
+        .heldItem = ITEM_FOCUS_SASH,
+        .moves = {MOVE_TAILWIND, MOVE_SLEEP_POWDER, MOVE_DAZZLE_GLEAM, MOVE_GIGA_DRAIN},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_BugCatcherSilas[] = {
+    {
+        .iv = 100,
+        .lvl = 43,
+        .species = SPECIES_KAKUNA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_HARDEN, MOVE_POISON_STING, MOVE_STRING_SHOT, MOVE_IRON_DEFENSE},
+    },
+    {
+        .iv = 100,
+        .lvl = 43,
+        .species = SPECIES_METAPOD,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_HARDEN, MOVE_TACKLE, MOVE_STRING_SHOT, MOVE_IRON_DEFENSE},
+    },
+    {
+        .iv = 100,
+        .lvl = 43,
+        .species = SPECIES_HERACROSS,
+        .heldItem = ITEM_FLAME_ORB,
+        .secondAbility = TRUE,
+        .moves = {MOVE_PROTECT, MOVE_MEGAHORN, MOVE_REVERSAL, MOVE_COUNTER},
+    },
+    {
+        .iv = 100,
+        .lvl = 43,
+        .species = SPECIES_SHUCKLE,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_TOXIC, MOVE_PROTECT, MOVE_DIG, MOVE_ENCORE},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_HikerCliff[] = {
+    {
+        .iv = 100,
+        .lvl = 43,
+        .species = SPECIES_RHYDON,
+        .heldItem = ITEM_EXPERT_BELT,
+        .secondAbility = TRUE,
+        .moves = {MOVE_DOUBLE_EDGE, MOVE_ROCK_SLIDE, MOVE_FOCUS_PUNCH, MOVE_POISON_JAB},
+    },
+    {
+        .iv = 100,
+        .lvl = 43,
+        .species = SPECIES_GOLEM,
+        .heldItem = ITEM_CHESTO_BERRY,
+        .secondAbility = TRUE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_SPIKES, MOVE_ROAR, MOVE_REST},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_CooltrainerRaina[] = {
+    {
+        .iv = 100,
+        .lvl = 42,
+        .species = SPECIES_POLITOED,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .secondAbility = TRUE,
+        .moves = {MOVE_SURF, MOVE_ICY_WIND, MOVE_HYPER_VOICE, MOVE_PROTECT},
+    },
+    {
+        .iv = 100,
+        .lvl = 42,
+        .species = SPECIES_LANTURN,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDER, MOVE_SURF, MOVE_SIGNAL_BEAM, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 100,
+        .lvl = 42,
+        .species = SPECIES_MANTINE,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_SURF, MOVE_AIR_CUTTER, MOVE_CONFUSE_RAY, MOVE_HAZE},
+    },
+    {
+        .iv = 100,
+        .lvl = 42,
+        .species = SPECIES_QUAGSIRE,
+        .heldItem = ITEM_LEFTOVERS,
+        .secondAbility = TRUE,
+        .moves = {MOVE_WATERFALL, MOVE_DIG, MOVE_ICE_PUNCH, MOVE_YAWN},
+    },
+};
+
 static const struct TrainerMonItemCustomMoves sParty_CooltrainerLindsay[] = {
     {
         .iv = 100,

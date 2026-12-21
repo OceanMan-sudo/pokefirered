@@ -1,6 +1,6 @@
 # Battle Houses rework (15 December 2026)
 
-**In the game.** The owner opened the Saffron house and asked for three edits (counter and cashier down one row, fee asked one square earlier, wandering trainers), put in the same night. **Everything, with Saffron's new trainers and the repeat prizes, tested and working (owner, 16 December).** Cerulean and Saffron are complete; Cinnabar has the new room only. The owner will test Cerulean and Saffron.
+**In the game.** The owner opened the Saffron house and asked for three edits (counter and cashier down one row, fee asked one square earlier, wandering trainers), put in the same night. **Everything, with Saffron's new trainers and the repeat prizes, tested and working (owner, 16 December).** Cerulean and Saffron are complete; Cinnabar was finished 21 December. The owner will test Cerulean and Saffron.
 
 ## The room (all three houses)
 
@@ -45,7 +45,23 @@ They replace BRENDAN, MAY, DUKE and SYLVIA. All double battles; same trainer str
 
 The cashier's and prize giver's lines are adapted from the old clerk's.
 
+## Cinnabar's trainers (owner, 21 December)
+
+Built 21 December, to test. All double battles, same strength (`.iv = 100`) and AI as Saffron's. Teams for CORAL, SILAS and CLIFF are the owner's; he asked Claude to make the COOLTRAINER's from lesser-used POKéMON. Names and lines are Claude's, on the owner's themes.
+
+| Trainer | Team |
+|---|---|
+| BEAUTY CORAL (loves the beach life) | Bellossom 43 (White Herb): Leaf Storm, Drain Punch, Sleep Powder, Quiver Dance · Jumpluff 43 (Focus Sash): Tailwind, Sleep Powder, Dazzle Gleam, Giga Drain |
+| BUG CATCHER SILAS (some POKéMON don't want to evolve) | Kakuna 43 and Metapod 43 (their normal moves) · Heracross 43 (Guts, Flame Orb): Protect, Megahorn, Reversal, Counter · Shuckle 43 (BrightPowder): Toxic, Protect, Dig, Encore |
+| HIKER CLIFF (asks about BLAINE, who has a RHYDON of his own) | Rhydon 43 (Rock Head, Expert Belt): Double-Edge, Rock Slide, Focus Punch, Poison Jab · Golem 43 (Sturdy, Chesto Berry): Rock Slide, Spikes, Roar, Rest |
+| COOLTRAINER RAINA (thrill and stress of competition) | Rain team: Politoed 42 (Drizzle, Sitrus Berry): Surf, Icy Wind, Hyper Voice, Protect · Lanturn 42 (Volt Absorb, Magnet): Thunder, Surf, Signal Beam, Confuse Ray · Mantine 42 (Swift Swim, Mystic Water): Surf, Air Cutter, Confuse Ray, Haze · Quagsire 42 (Water Absorb, Leftovers): Waterfall, Dig, Ice Punch, Yawn |
+
+- Every move is learnable in this hack. GRASS is RAINA's weak spot; Icy Wind, Ice Punch, Air Cutter and Signal Beam are her answers.
+- Main prize FLAME ORB; repeat prize MOOMOO MILK (Claude's pick, the owner hasn't answered). ¥100 fee, cashier and rematches as in the other houses.
+- The prize flag is new (`FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE`, 0x112): the old 0x0B8 may be set in the owner's save from the old free CHOICE BAND.
+- A YOUNGSTER and his RATTATA watch from the corner and hope to conquer the house one day.
+
 ## Still to come
 
-- **Cinnabar, started 21 December:** the owner placed a HIKER (2, 4), BUG CATCHER (6, 8), COOLTRAINER♀ (7, 5), BEAUTY (3, 8), YOUNGSTER (2, 2) with a RATTATA (1, 2), and the cashier (12, 7). None has a script yet. **Main prize: FLAME ORB** (owner, 21 December; a new item, see DESIGN.md). The CHOICE BAND was too easy to get here; the owner wants it later or post-game (Claude's idea, not answered: VETERAN THOMAS as a post-Champion battle for winning all three houses). Until the trainers are in, the clerk only gives his welcome line and no prize. `FLAG_0x0B8` may already be set in the owner's save if he took the old CHOICE BAND; if so, clear it or use another flag so he can win the FLAME ORB. Waiting on the owner: who battles, names, teams, lines, the repeat prize, and whether finishing all three houses earns something (nothing about that was recorded before; he asked).
-- **Cinnabar before that:** when the Kanto pass gets there. It has the room and its old clerk at the prize counter, with no cashier and no fee, because it has no trainers (BUG-03).
+- **CHOICE BAND:** the owner wants it later or post-game. Claude's idea, not answered: VETERAN THOMAS here after the Champion, for winning all three houses.
+
