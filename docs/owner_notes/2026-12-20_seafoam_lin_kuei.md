@@ -40,7 +40,13 @@ Draft picture: [2026-12-20_seafoam_draft.png](2026-12-20_seafoam_draft.png), mad
 - The `SeafoamIslands_B3F/B4F_CurrentStopped` layouts and the boulder flags can be retired.
 - Five new trainers (four warriors, the GRANDMASTER) fit in the free trainer slots (748–767).
 
+## Later (after version 1.0)
+
+- Post-Champion rematch with GRANDMASTER SUB-ZERO in Seafoam at a higher level, with his own boss-battle mechanics (owner, 20 December; to discuss). His post-battle line hints at it.
+
 ## Still open
+
+- Dialogue: the owner wrote the GRANDMASTER's opening scene, the warriors' and pit warriors' lines and the GRANDMASTER's battle lines (20 December); Claude's cleaned-up version is waiting for his OK, then teams.
 
 - Owner's verdict on the draft floors.
 - Owner's look at the converted sprites.
