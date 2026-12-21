@@ -344,7 +344,7 @@ Removed on 27 November 2026: the Pallet Town Giovanni and chef, the nine warp do
 Before version 1 is finished. To only switch it off, set `DEBUG_MENU` to `FALSE` in `include/config.h` (the button combination stops working). To remove it completely:
 
 1. Delete `src/debug_menu.c`, `data/scripts/debug_menu.inc` and `include/constants/debug_menu.h`.
-2. Remove the `#if DEBUG_MENU` blocks in `src/field_control_avatar.c` and `src/field_player_avatar.c` (walk through walls), and the `DEBUG_MENU` lines in `include/config.h`.
+2. Remove the `#if DEBUG_MENU` blocks in `src/field_control_avatar.c` and `src/field_player_avatar.c` (walk through walls) and `src/wild_encounter.c` (wild encounters off), and the `DEBUG_MENU` lines in `include/config.h`.
 3. Remove the two `.include` / `#include` lines in `data/event_scripts.s`.
 4. Remove the thirteen `DebugMenu_` lines in `data/specials.inc`.
 5. Remove `EventScript_DebugMenu` from `include/event_scripts.h`.

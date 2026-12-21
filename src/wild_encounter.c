@@ -500,6 +500,10 @@ static bool8 DoGlobalWildEncounterDiceRoll(void)
     return TRUE;
 }
 
+#if DEBUG_MENU
+extern bool8 gDebugNoWildEncounters; // src/debug_menu.c
+#endif
+
 bool8 StandardWildEncounter(u32 currMetatileAttrs, u16 previousMetatileBehavior)
 {
     u16 headerId;
@@ -507,6 +511,10 @@ bool8 StandardWildEncounter(u32 currMetatileAttrs, u16 previousMetatileBehavior)
 
     if (sWildEncountersDisabled == TRUE)
         return FALSE;
+#if DEBUG_MENU
+    if (gDebugNoWildEncounters)
+        return FALSE;
+#endif
 
     headerId = GetCurrentMapWildMonHeaderId();
     if (headerId != HEADER_NONE)

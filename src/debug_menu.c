@@ -50,6 +50,8 @@ static void Task_DebugPickNumber(u8 taskId);
 
 // Read by CheckForPlayerAvatarCollision (src/field_player_avatar.c). Not saved, so a reset turns it off.
 EWRAM_DATA bool8 gDebugWalkThroughWalls = FALSE;
+// Read by StandardWildEncounter (src/wild_encounter.c): no wild POKéMON in grass, caves or water. Not saved.
+EWRAM_DATA bool8 gDebugNoWildEncounters = FALSE;
 static EWRAM_DATA u16 sDebugTrainerId = 0;
 static EWRAM_DATA bool8 sDebugTrainerWasBeaten = FALSE;
 
@@ -320,6 +322,13 @@ u16 DebugMenu_ToggleWalkThroughWalls(void)
 {
     gDebugWalkThroughWalls = !gDebugWalkThroughWalls;
     return gDebugWalkThroughWalls;
+}
+
+// Turns wild encounters off or on (21 December 2026). Returns TRUE if they are now OFF.
+u16 DebugMenu_ToggleWildEncounters(void)
+{
+    gDebugNoWildEncounters = !gDebugNoWildEncounters;
+    return gDebugNoWildEncounters;
 }
 
 // VAR_0x8005: National Pokedex number, VAR_0x8006: level. Use "dowildbattle" after it.

@@ -5,7 +5,7 @@ EventScript_DebugMenu::
 	lockall
 EventScript_DebugMain::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Warp, DebugMenu_Text_Pokemon, DebugMenu_Text_TeachMove, DebugMenu_Text_Ability, DebugMenu_Text_Items, DebugMenu_Text_Progress, DebugMenu_Text_Battle, DebugMenu_Text_Walls, DebugMenu_Text_Heal, DebugMenu_Text_PC, DebugMenu_Text_Exit
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Warp, DebugMenu_Text_Pokemon, DebugMenu_Text_TeachMove, DebugMenu_Text_Ability, DebugMenu_Text_Items, DebugMenu_Text_Progress, DebugMenu_Text_Battle, DebugMenu_Text_Walls, DebugMenu_Text_Encounters, DebugMenu_Text_Heal, DebugMenu_Text_PC, DebugMenu_Text_Exit
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugWarp
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugMon
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugTeach
@@ -14,8 +14,9 @@ EventScript_DebugMain::
 	goto_if_eq VAR_RESULT, 5, EventScript_DebugProgress
 	goto_if_eq VAR_RESULT, 6, EventScript_DebugBattle
 	goto_if_eq VAR_RESULT, 7, EventScript_DebugWalls
-	goto_if_eq VAR_RESULT, 8, EventScript_DebugHeal
-	goto_if_eq VAR_RESULT, 9, EventScript_DebugPC
+	goto_if_eq VAR_RESULT, 8, EventScript_DebugEncounters
+	goto_if_eq VAR_RESULT, 9, EventScript_DebugHeal
+	goto_if_eq VAR_RESULT, 10, EventScript_DebugPC
 	goto EventScript_DebugExit
 
 EventScript_DebugExit::
@@ -999,6 +1000,16 @@ EventScript_DebugWalls::
 	msgbox DebugMenu_Text_WallsOff
 	goto EventScript_DebugMain
 
+EventScript_DebugEncounters::
+	specialvar VAR_RESULT, DebugMenu_ToggleWildEncounters
+	goto_if_eq VAR_RESULT, TRUE, EventScript_DebugEncountersOff
+	msgbox DebugMenu_Text_EncountersOn
+	goto EventScript_DebugMain
+
+EventScript_DebugEncountersOff::
+	msgbox DebugMenu_Text_EncountersOff
+	goto EventScript_DebugMain
+
 EventScript_DebugWallsOn::
 	msgbox DebugMenu_Text_WallsOn
 	goto EventScript_DebugMain
@@ -1253,6 +1264,15 @@ DebugMenu_Text_Battle::
 
 DebugMenu_Text_Walls::
     .string "WALK THROUGH WALLS$"
+
+DebugMenu_Text_Encounters::
+    .string "WILD ENCOUNTERS ON/OFF$"
+
+DebugMenu_Text_EncountersOff::
+    .string "Wild encounters are OFF.\nThey come back when you reset.$"
+
+DebugMenu_Text_EncountersOn::
+    .string "Wild encounters are ON.$"
 
 DebugMenu_Text_BattleWild::
     .string "WILD POKéMON$"
