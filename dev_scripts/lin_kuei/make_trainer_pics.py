@@ -45,6 +45,25 @@ def make(src,dst):
     # light halo pixels with 3+ background neighbours go too
     nb=ndimage.convolve(bg.astype(int),np.ones((3,3),int),mode='constant',cval=1)
     bg|=(a.min(2)>=215)&(nb>=3)
+    # white specks (owner, 21 December): pockets of the white background caught inside the figure, e.g.
+    # between an arm and the body. A near-white patch ringed by dark colours is background; one ringed by
+    # light colours (SUB-ZERO's fur, crown highlights) or touching the POKe BALL's red is kept.
+    hsvred=(a[...,0]>a[...,1]+60)&(a[...,0]>a[...,2]+50)
+    nearball=ndimage.binary_dilation(hsvred,np.ones((3,3)),iterations=3)
+    lum=a.sum(2)/3
+    wl,n=ndimage.label((a.min(2)>=236)&~bg)
+    for k in range(1,n+1):
+        reg=wl==k
+        ring=ndimage.binary_dilation(reg,np.ones((3,3)))&~reg&~bg
+        ys=np.where(reg)[0]
+        if (reg&nearball).any() or ys.min()<22 or reg.sum()>8: continue   # ball, head and crown, fur
+        if lum[ring].mean()<165: a[reg]=np.median(a[ring],0)                 # filled with the colours round it
+    # lone light pixels on the outline (anti-aliasing left by the white background) take the darker neighbour
+    for y,x in zip(*np.where(~bg&(a.min(2)>=215))):
+        ys,xs=slice(max(0,y-1),y+2),slice(max(0,x-1),x+2)
+        nb_=~bg[ys,xs]
+        if bg[ys,xs].sum()>=1 and (lum[ys,xs][nb_]<120).sum()>=3:
+            c=a[ys,xs][nb_];a[y,x]=c[lum[ys,xs][nb_].argmin()]
     pal=palette(a[~bg])
     idx=np.zeros(a.shape[:2],np.uint8)
     dist=((a[:,:,None]-pal[None,None])**2).sum(3)

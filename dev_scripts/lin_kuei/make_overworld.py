@@ -5,7 +5,8 @@ SRC=np.array(Image.open('dev_scripts/lin_kuei/source/overworld_sheet.png').conve
 rows=[(200,440,[(320, 418), (446, 544), (616, 716), (739, 836), (902, 997), (1030, 1123), (1195, 1291), (1318, 1415)]),
       (500,740,[(315, 422), (441, 547), (609, 718), (738, 842), (894, 993), (1032, 1133), (1193, 1290), (1319, 1417)])]
 S=5.6
-def sample(y0,y1,x0,x1):
+TARGET={0:23,1:25}   # figure heights in pixels: FireRed's people are about 22 tall (owner, 21 December: too big)
+def sample(y0,y1,x0,x1,target=None):
     c=SRC[y0:y1,x0-8:x1+8]
     white=(c.min(2)>225)
     lab,_=ndimage.label(white)
@@ -14,7 +15,8 @@ def sample(y0,y1,x0,x1):
     fg=~bg
     ys=np.where(fg.any(1))[0];xs=np.where(fg.any(0))[0]
     c=c[ys[0]:ys[-1]+1,xs[0]:xs[-1]+1];bg=bg[ys[0]:ys[-1]+1,xs[0]:xs[-1]+1]
-    H=round(c.shape[0]/S);W=min(16,round(c.shape[1]/S))
+    s_=c.shape[0]/target if target else S
+    H=round(c.shape[0]/s_);W=min(16,round(c.shape[1]/s_))
     out=np.zeros((H,W,4),int)
     for j in range(H):
         for i in range(W):
@@ -31,7 +33,7 @@ def place(f):
     return a
 sprites={}
 for r,name in [(0,'warrior'),(1,'grandmaster')]:
-    y0,y1,xs=rows[r];fr=[place(sample(y0,y1,x0,x1)) for x0,x1 in xs]
+    y0,y1,xs=rows[r];fr=[place(sample(y0,y1,x0,x1,TARGET[r])) for x0,x1 in xs]
     M=lambda a:a[:,::-1]
     # side frames in the sheet face right; FireRed's face left
     def lift(a,left):
