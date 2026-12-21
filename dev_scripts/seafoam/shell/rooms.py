@@ -93,3 +93,45 @@ def b1_overlay(extra=()):
 ROOMS['B1F'] = dict(layout='LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_B1F', overlay=b1_overlay(B1_LUMPS),
                     start=(12, 3), goals=[(15, 16)],
                     objects={(21, 7): ('W.STONE', 'item'), (16, 15): ('WARRIOR', 'gate')})
+
+# ---- B2F ---------------------------------------------------------------
+# Thin ice (owner, 21 December: FireRed's own thin ice, a little trickier than
+# the first draft). Shell: Icefall Cave 1F (20x20), cut after column 11.
+# Arrive by the ladder top left, hop down the ledge, cross the thin ice:
+# exactly one safe route (13 steps, passing the REVIVE); stepping on a cracked
+# tile drops you to the pit room. The exit goes up past the warrior's gap to
+# the ladder down. Icefall's door to the back cave and the outside door are
+# walled over.
+b2 = {}
+b2.update(fill([(2, 6), (3, 6), (3, 5)], 0x68B))    # door to Icefall's back cave
+b2.update(fill([(2, 18), (3, 18), (4, 18)], 0x689)) # outside door's mat
+b2.update(fill(rect(2, 14, 4, 14), '.'))            # landing under the ledge
+B2_THIN_ROCKS = [(2, 15), (2, 17), (4, 15), (4, 17), (7, 15), (8, 16)]
+b2.update(fill(rect(2, 15, 9, 17), 'T'))
+b2.update(fill(B2_THIN_ROCKS, 'o'))
+b2[(8, 14)] = 'T'; b2[(9, 14)] = 'o'
+b2.update(fill([(8, 11), (9, 11), (8, 13), (9, 13)], '.'))
+b2[(9, 10)] = 'o'; b2.update(fill([(7, 9), (8, 9), (9, 9), (10, 9), (8, 10)], '.'))   # warrior's gap at (8, 10)
+b2.update(fill([(7, 8), (9, 8)], 'o')); b2.update(fill([(8, 8), (10, 8)], '.'))
+b2.update(fill([(7, 3), (8, 3), (9, 4), (9, 5), (10, 5)], '.'))
+b2[(8, 4)] = 'L'
+b2.update(fill([(11, 5), (10, 6), (11, 6)], 'o'))
+def b2_cut(g):
+    """Drop Icefall's two unreachable rooms on the right: the east wall face
+    (0x290) runs down column 12 beside the ladder room and column 11 beside the
+    ice, with the outside (0x291) beyond."""
+    out = []
+    for y, r in enumerate(g):
+        b = 12 if y < 10 else 11
+        row = r[:b] + [0x690] + [VOID] * 2
+        if y in (0, 1): row = r[:b] + [r[b], VOID, VOID]
+        if y == 18: row = r[:b] + [0x688, 0x756, VOID]
+        if y == 19: row = [VOID if x > b else v for x, v in enumerate(r[:b + 3])]
+        out.append(row + [VOID] * (15 - len(row)))
+    out[2][12] = 0x69C                       # top corner
+    out[10][12] = 0x688; out[10][13] = 0x756  # step in from column 12 to 11
+    return out
+ROOMS['B2F'] = dict(layout='LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_1F', overlay=overlay(b2),
+                    start=(2, 8), goals=[(8, 4)], post=b2_cut,
+                    one_way=set(rect(2, 14, 11, 17)) | set(rect(6, 3, 11, 13)),
+                    objects={(6, 16): ('REVIVE', 'item'), (8, 10): ('WARRIOR', 'gate')})

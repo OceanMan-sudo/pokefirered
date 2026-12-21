@@ -35,9 +35,10 @@ def build(room):
     g = A.load(room['layout']); H = len(g); W = len(g[0])
     want = {}
     for y0, x0, lines in room['overlay']:
-        for dy, line in enumerate(lines):
+        for dy, line in enumerate(lines if isinstance(lines, (list, tuple, str)) else []):
             for dx, c in enumerate(line):
                 if c != ' ': want[(x0 + dx, y0 + dy)] = c
+        if isinstance(lines, int): want[(x0, y0)] = lines
     def elev_near(x, y):
         for r in range(0, 4):
             for dy in range(-r, r + 1):
@@ -47,9 +48,11 @@ def build(room):
                         return g[Y][X] >> 12
         return 3
     E = {p: elev_near(*p) for p in want}
+    for (x, y), c in list(want.items()):
+        if isinstance(c, int): g[y][x] = c; del want[(x, y)]
     for (x, y), c in want.items():
         e = E[(x, y)]
-        g[y][x] = {'.': pack(FLOOR, 0, e), 'r': pack(0x2D9, 0, e), 'I': pack(ICE, 0, e), 'o': pack(LUMP_FLOOR, 1, 0),
+        g[y][x] = {'.': pack(FLOOR, 0, e), 'r': pack(0x2D9, 0, e), 'T': pack(0x359, 0, e), 'I': pack(ICE, 0, e), 'o': pack(LUMP_FLOOR, 1, 0),
                    'L': pack(LADDER_DOWN, 0, e), 'U': pack(LADDER_UP, 0, e)}[c]
     isice = lambda x, y: 0 <= x < W and 0 <= y < H and kind(g[y][x]) == 'I'
     for (x, y), c in want.items():
@@ -80,6 +83,9 @@ def solver(g, objects):
         return ea == eb or ea == 0 or eb == 0
     def move(p, d):
         n = (p[0] + d[0], p[1] + d[1])
+        if d == (0, 1) and 0 <= n[1] < H and A.beh(g[n[1]][n[0]] & 0x3ff) == MB['MB_JUMP_SOUTH']:
+            m = (n[0], n[1] + 1)                     # hop down the ledge
+            return m if kind(g[m[1]][m[0]]) != '#' and m not in objects else None
         if not ok(p, n): return None
         while kind(g[n[1]][n[0]]) == 'I':
             m = (n[0] + d[0], n[1] + d[1])
@@ -132,6 +138,7 @@ def check(name, room, g):
         if p in warps2: continue
         s3, _ = explore(g, blockers - gates, p)
         if start not in s3: stuck.append(p)
+    if room.get('one_way'): stuck = [p for p in stuck if p not in room['one_way']]
     print('  soft-locks:', sorted(stuck) or 'none')
 
 def search(room, lump_cells, krange, target, item_cell=None, tries=4000, seed=1):
