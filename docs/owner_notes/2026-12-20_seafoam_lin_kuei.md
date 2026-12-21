@@ -46,7 +46,7 @@ Draft picture: [2026-12-20_seafoam_draft.png](2026-12-20_seafoam_draft.png), mad
 
 ## Still open
 
-- Teams (owner to give).
+- Owner's OK on the toned-down warrior movesets (below).
 
 - Owner's verdict on the draft floors.
 - Owner's look at the converted sprites.
@@ -68,3 +68,17 @@ Draft picture: [2026-12-20_seafoam_draft.png](2026-12-20_seafoam_draft.png), mad
 - "Violence begets violence!" / "With your heart so cold!" / "Fall again, and we will be waiting."
 
 **GRANDMASTER SUB-ZERO**: "You defeated my LIN KUEI? / That is no small feat." / "You are persistent, child. / But now you test my patience." / (trainer battle music starts) / "I am SUB-ZERO… / And I will freeze your soul!" / battle. Defeat: "Defeated… by a child?" After: "…Hm. The cold did not / break you. Impressive." / "You have earned passage / beyond this hall." / "Take this as well. Let it / remind you of our kombat." / (TM14 BLIZZARD) / "The legend waits ahead. / Show it the same resolve." / "But know this, child. / Our battle is not yet ended." / "Return when you stand above / all others in this land." / "Then you will face the / GRANDMASTER at full strength." / freezes and fades.
+
+## Teams (20 December)
+
+The player should have **six badges** by Seafoam (cap 50); earlier is at their own risk (owner).
+
+**GRANDMASTER SUB-ZERO** (owner's teams): CLOYSTER 46 (Iron Defense, Blizzard, Spike Cannon, Surf; LEFTOVERS; Skill Link), DELIBIRD 45 (Aurora Veil, Blizzard, Brave Bird, Destiny Bond; QUICK CLAW; Vital Spirit), PILOSWINE 46 (Blizzard, Earthquake, Take Down, Curse; NEVERMELTICE; Thick Fat), DEWGONG 46 (Blizzard, Perish Song, Surf, Sing; WIDE LENS; Ice Body), SNEASEL 47 (Ice Punch, Night Slash, Brick Break, Blizzard; BRIGHTPOWDER; Snow Cloak). Permanent hail for the whole battle; **the player can't change the weather** (weather moves fail). Opening: hail animation, then "The air turns bitter cold… / SUB-ZERO has summoned a blizzard!"
+
+**Warriors** (owner's species and levels; moves Claude's, toned down at the owner's request; no held items):
+- B1F: CROBAT 45 (Inner Focus): Air Slash, Poison Fang, Bite, Haze
+- B2F: SCIZOR 45 (Swarm): Metal Claw, X-Scissor, Brick Break, Quick Attack
+- B3F: DEWGONG 44 (Thick Fat): Aurora Beam, Surf, Headbutt, Rest; JYNX 44 (Oblivious): Ice Punch, Psychic, Double Slap, Fake Tears
+- B4F: HITMONCHAN 44 (Iron Fist): Ice Punch, Thunder Punch, Mach Punch, Detect; HITMONLEE 44 (Limber): Jump Kick, Blaze Kick, Rolling Kick, Foresight
+- Pit under B2F: DEWGONG 44: Icy Wind, Aqua Jet, Headbutt, Rest; PILOSWINE 44: Ice Shard, Bulldoze, Take Down, Fury Attack
+- Pit under B4F: DELIBIRD 44 (Vital Spirit): Ice Punch, Drill Peck, Present, Ice Shard; CLOYSTER 44 (Shell Armor): Icicle Spear, Aurora Beam, Clamp, Withdraw
