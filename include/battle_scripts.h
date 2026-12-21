@@ -155,6 +155,7 @@ extern const u8 BattleScript_SturdyPreventsOHKO[];
 extern const u8 BattleScript_SturdyActivates[];
 extern const u8 BattleScript_BossIntro[];
 extern const u8 BattleScript_SubZeroHail[];
+extern const u8 BattleScript_ArticunoHail[];
 extern const u8 BattleScript_BossExhausted[];
 extern const u8 BattleScript_BossExhaustedNoBalls[];
 extern const u8 BattleScript_BossTooExhausted[];

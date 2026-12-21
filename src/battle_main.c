@@ -3042,14 +3042,17 @@ static void TryDoEventsBeforeFirstTurn(void)
         gBattleStruct->overworldWeatherDone = TRUE;
         return;
     }
-    // GRANDMASTER SUB-ZERO summons hail that lasts the whole battle (see IsWeatherLockedBattle)
+    // GRANDMASTER SUB-ZERO or the ARTICUNO boss summons hail that lasts the whole battle (see IsWeatherLockedBattle)
     if (IsWeatherLockedBattle() && !(gBattleWeather & B_WEATHER_HAIL_PERMANENT))
     {
         gBattleWeather = B_WEATHER_HAIL_TEMPORARY | B_WEATHER_HAIL_PERMANENT;
         gBattleScripting.animArg1 = B_ANIM_HAIL_CONTINUES;
         gBattlerAttacker = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
         gBattleScripting.battler = gBattlerAttacker;
-        BattleScriptPushCursorAndCallback(BattleScript_SubZeroHail);
+        if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+            BattleScriptPushCursorAndCallback(BattleScript_SubZeroHail);
+        else
+            BattleScriptPushCursorAndCallback(BattleScript_ArticunoHail);
         return;
     }
     // Boss battle: +2 to the boss's five stats before the first turn

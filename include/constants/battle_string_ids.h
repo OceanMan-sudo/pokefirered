@@ -400,8 +400,9 @@
 #define STRINGID_BOSSTHROWBALL              399
 #define STRINGID_BOSSTOOEXHAUSTED           400
 #define STRINGID_SUBZEROHAIL                401
+#define STRINGID_ARTICUNOHAIL               402
 
-#define BATTLESTRINGS_COUNT     402
+#define BATTLESTRINGS_COUNT     403
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,

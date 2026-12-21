@@ -129,6 +129,42 @@
       "var": "VAR_MAP_SCENE_SEAFOAM_ISLANDS_B4F",
       "var_value": "0",
       "script": "SeafoamIslands_B4F_EventScript_UpwardCurrent"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 4,
+      "elevation": 0,
+      "var": "VAR_SEAFOAM_ARTICUNO_COLD",
+      "var_value": "0",
+      "script": "SeafoamIslands_B4F_EventScript_FreezingAir"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 4,
+      "elevation": 0,
+      "var": "VAR_SEAFOAM_ARTICUNO_COLD",
+      "var_value": "0",
+      "script": "SeafoamIslands_B4F_EventScript_FreezingAir"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 3,
+      "elevation": 0,
+      "var": "VAR_SEAFOAM_ARTICUNO_COLD",
+      "var_value": "0",
+      "script": "SeafoamIslands_B4F_EventScript_FreezingAir"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 3,
+      "elevation": 0,
+      "var": "VAR_SEAFOAM_ARTICUNO_COLD",
+      "var_value": "0",
+      "script": "SeafoamIslands_B4F_EventScript_FreezingAir"
     }
   ],
   "bg_events": [

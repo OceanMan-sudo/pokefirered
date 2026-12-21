@@ -27,3 +27,11 @@ SeafoamIslands_B4F_Text_DangerFastCurrent::
     .string "DANGER\n"
     .string "Fast current!$"
 
+
+SeafoamIslands_B4F_Text_FreezingAir::
+    .string "Brrr… The air has suddenly turned\n"
+    .string "freezing cold!$"
+
+SeafoamIslands_B4F_Text_ArticunoFled::
+    .string "ARTICUNO vanished into the\n"
+    .string "swirling snow!$"

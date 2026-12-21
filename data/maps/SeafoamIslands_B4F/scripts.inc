@@ -151,12 +151,22 @@ SeafoamIslands_B4F_Movement_WalkUp::
 	walk_up
 	step_end
 
+@ The ARTICUNO boss battle (FLAG_BOSS_BATTLE, IsBossBattle in src/battle_util.c), like the Power Plant roof ZAPDOS:
+@ +2 to its five stats, hail all battle that can't be changed (IsWeatherLockedBattle), no balls until it is worn
+@ down to 1 HP, then any ball catches it. Worn down with no ball (or the player said no): it flies off and
+@ FLAG_FOUGHT_ARTICUNO is set. Until it is caught it comes back after every Hall of Fame
+@ (EventScript_RespawnArticuno in data/scripts/hall_of_fame.inc). Ran away before wearing it down: it stays.
 SeafoamIslands_B4F_EventScript_Articuno::
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	lock
 	faceplayer
-	setwildbattle SPECIES_ARTICUNO, 50
+	setwildbattle SPECIES_ARTICUNO, 50, ITEM_LUM_BERRY
+	setvar VAR_0x8004, MOVE_BLIZZARD
+	setvar VAR_0x8005, MOVE_AIR_SLASH
+	setvar VAR_0x8006, MOVE_MIST
+	setvar VAR_0x8007, MOVE_AGILITY
+	special SetWildMonMovesFromVars
 	waitse
 	playmoncry SPECIES_ARTICUNO, CRY_MODE_ENCOUNTER
 	message Text_Gyaoo
@@ -165,26 +175,48 @@ SeafoamIslands_B4F_EventScript_Articuno::
 	delay 10
 	playbgm MUS_ENCOUNTER_GYM_LEADER, 0
 	waitbuttonpress
+	clearflag FLAG_BOSS_EXHAUSTED
+	setflag FLAG_BOSS_BATTLE
 	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	special StartLegendaryBattle
 	waitstate
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	clearflag FLAG_BOSS_BATTLE
 	specialvar VAR_RESULT, GetBattleOutcome
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, SeafoamIslands_B4F_EventScript_DefeatedArticuno
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, SeafoamIslands_B4F_EventScript_RanFromArticuno
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SeafoamIslands_B4F_EventScript_RanFromArticuno
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, SeafoamIslands_B4F_EventScript_CaughtArticuno
+	goto_if_set FLAG_BOSS_EXHAUSTED, SeafoamIslands_B4F_EventScript_ArticunoFledExhausted
+	setvar VAR_0x8004, SPECIES_ARTICUNO
+	goto EventScript_MonFlewAway
+	end
+
+SeafoamIslands_B4F_EventScript_CaughtArticuno::
+	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_FOUGHT_ARTICUNO
+	setflag FLAG_CAUGHT_ARTICUNO
 	release
 	end
 
-SeafoamIslands_B4F_EventScript_DefeatedArticuno::
+SeafoamIslands_B4F_EventScript_ArticunoFledExhausted::
+	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_FOUGHT_ARTICUNO
+	playmoncry SPECIES_ARTICUNO, CRY_MODE_NORMAL
+	waitmoncry
+	msgbox SeafoamIslands_B4F_Text_ArticunoFled
+	closemessage
 	goto EventScript_RemoveStaticMon
 	end
 
-SeafoamIslands_B4F_EventScript_RanFromArticuno::
-	setvar VAR_0x8004, SPECIES_ARTICUNO
-	goto EventScript_MonFlewAway
+@ Coord events at (10-11, 3-4), the stairs up from the water onto ARTICUNO's platform: once ever
+SeafoamIslands_B4F_EventScript_FreezingAir::
+	lockall
+	playse SE_M_ICY_WIND
+	waitse
+	msgbox SeafoamIslands_B4F_Text_FreezingAir
+	closemessage
+	playse SE_M_ICY_WIND
+	waitse
+	setvar VAR_SEAFOAM_ARTICUNO_COLD, 1
+	releaseall
 	end
 
 SeafoamIslands_B4F_EventScript_BoulderHintSign::

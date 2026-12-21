@@ -3724,9 +3724,13 @@ bool8 IsBossExhausted(void)
 // GRANDMASTER SUB-ZERO (Seafoam Islands, 21 December 2026): he summons hail at the start of the battle
 // (TryDoEventsBeforeFirstTurn), it lasts the whole battle, and nothing can change the weather:
 // weather moves fail and Drizzle, Sand Stream and Drought do nothing.
+// Hail that lasts the whole battle and can't be replaced: GRANDMASTER SUB-ZERO (unused for now)
+// and the Seafoam ARTICUNO boss battle
 bool8 IsWeatherLockedBattle(void)
 {
-    return (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
-        && !(gBattleTypeFlags & BATTLE_TYPE_LINK)
-        && gTrainerBattleOpponent_A == TRAINER_GRANDMASTER_SUB_ZERO;
+    if (gBattleTypeFlags & BATTLE_TYPE_LINK)
+        return FALSE;
+    if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+        return gTrainerBattleOpponent_A == TRAINER_GRANDMASTER_SUB_ZERO;
+    return IsBossBattle() && GetMonData(&gEnemyParty[0], MON_DATA_SPECIES) == SPECIES_ARTICUNO;
 }

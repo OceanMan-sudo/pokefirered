@@ -4461,6 +4461,12 @@ BattleScript_SubZeroHail::
 	waitmessage B_WAIT_TIME_LONG
 	end3
 
+BattleScript_ArticunoHail::
+	playanimation_var BS_ATTACKER, sB_ANIM_ARG1
+	printstring STRINGID_ARTICUNOHAIL
+	waitmessage B_WAIT_TIME_LONG
+	end3
+
 BattleScript_BossIntro::
 	printstring STRINGID_BOSSINTRO
 	waitmessage B_WAIT_TIME_LONG

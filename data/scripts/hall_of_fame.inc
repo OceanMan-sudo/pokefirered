@@ -16,11 +16,17 @@ EventScript_ResetLegendaries::
 	clearflag FLAG_HO_OH_FLEW_AWAY
 	clearflag FLAG_DEOXYS_FLEW_AWAY
 	call_if_unset FLAG_CAUGHT_ZAPDOS, EventScript_RespawnZapdos
+	call_if_unset FLAG_CAUGHT_ARTICUNO, EventScript_RespawnArticuno
 	return
 
 @ The Power Plant roof ZAPDOS comes back after every Hall of Fame until it is caught
 EventScript_RespawnZapdos::
 	clearflag FLAG_FOUGHT_ZAPDOS
+	return
+
+@ The Seafoam B4F ARTICUNO comes back after every Hall of Fame until it is caught
+EventScript_RespawnArticuno::
+	clearflag FLAG_FOUGHT_ARTICUNO
 	return
 
 EventScript_ResetEliteFourEnd::
