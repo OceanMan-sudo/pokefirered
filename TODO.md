@@ -11,7 +11,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 ## Next up (version 1, in play order)
 
 1. **Test Routes 19 and 20** (owner testing now) and the Route 21 retests (POWER GEM learners, the quiet mimes, DIVE BALL, AUTO FAST SURF), plus the Shadow Claw tutor: steps under [Waiting to be tested](#waiting-to-be-tested).
-2. **Seafoam Islands**: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
+2. ~~**Seafoam Islands**~~ ✅ done and tested 21 December: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
 3. **Cinnabar Island**: redo BLAINE (his ARCANINE is at 50 only as a stop-gap; set the cap to his new highest level), the Battle House (BUG-03; same room as the other two, the free CHOICE BAND goes), the wrong door at (8, 16) (BUG-09), the SEEL "SEELOR" trade for a PONYTA (adjust, since SAIGE's SEEL trade on Route 5 changed), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
 4. **Pokémon Mansion**: teams and encounters.
 5. **Sevii Islands 1–3** (One Island, Mt. Ember, Two Island, Three Island).
