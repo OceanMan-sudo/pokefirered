@@ -10,9 +10,11 @@ Status: **idea agreed, draft floors shown 20 December, nothing built in the game
 - Each floor has a Lin Kuei warrior as a trial. No healer anywhere.
 - Cracked ice drops the player into a **pit room** with more LIN KUEI as punishment; its ladder leads back up to the floor they fell from.
 - Warriors vanish in smoke when beaten; the GRANDMASTER turns to ice and fades away.
-- Trainer class LIN KUEI; warriors named WARRIOR, the boss named GRANDMASTER (11 letters, fits the 11-letter limit; GRANDMASTER SUB-ZERO is the fallback). Dialogue and names after the owner sees the build.
+- Names (owner, 20 December): warriors are class LIN KUEI, name WARRIOR. The boss is shown as **GRANDMASTER SUB-ZERO**: a trainer name holds only 11 letters, so that is class GRANDMASTER (own class, 11 letters, under the 12-letter class limit) and name SUB-ZERO. Dialogue after the owner sees the build.
+- Pit-room LIN KUEI battle once only (owner). NEVERMELTICE stays in the Game Corner prize room too (owner).
 - Items (owner): ICE HEAL, WATER STONE, REVIVE, BIG PEARL, DIVE BALL, NEVERMELTICE in the dungeon, NUGGET in the east room. NEVERMELTICE is removed from Icefall Cave B1F (Four Island).
 - Sprites from the owner (20 December): 64x64 trainer pictures for the WARRIOR and GRANDMASTER (need cutting to 16 colours with a transparent background; a test cut holds up) and an overworld sheet with 2 frames per direction (needs rebuilding into 16x32 frames: stand plus two steps for down, up and one side).
+- Sprites converted 20 December (not wired into the game yet): `dev_scripts/lin_kuei/` (`make_overworld.py`, `make_trainer_pics.py`, sources in `source/`, results and previews in `out/`). Overworld: the owner's sheet has about 5.6 screen pixels per sprite pixel; each frame is sampled on that grid, squeezed to 16 wide, the sheet's right-facing side frames mirrored to face left, the up-walking steps made by lifting one leg (the sheet's up frames barely differ), ten frames in FireRed order (the 10th a copy of facing down), outer light pixels turned into outline. Both overworld sprites share one 16-colour palette (two skin tones kept, blues made a little more vivid), so they can share the special slot (ARTICUNO uses the pink slot). Trainer pictures: background removed by flood fill, 16 colours each.
 - Ice: slippery ice (slide until you hit something) **and cracked ice** (it breaks after being stepped on and drops you to the floor below). Both behaviours are already in Seafoam's tileset (`MB_ICE`, `MB_THIN_ICE`, `MB_CRACKED_ICE`; Icefall Cave uses the same `gTileset_SeafoamIslands`), so no new art is needed.
 - B3F: the water currents stay as a puzzle that pushes the player while surfing, if it can be made to work.
 - The GRANDMASTER gives the BLIZZARD TM (TM14) after his battle. TM14 is **removed** from the Pokémon Mansion B1F.
@@ -41,7 +43,6 @@ Draft picture: [2026-12-20_seafoam_draft.png](2026-12-20_seafoam_draft.png), mad
 ## Still open
 
 - Owner's verdict on the draft floors.
-- Do pit-room LIN KUEI fight every fall, or once?
-- Does NEVERMELTICE stay in the Game Corner prize room?
+- Owner's look at the converted sprites.
 - Warrior names, teams and dialogue; the GRANDMASTER's scenes.
 - ARTICUNO's level and moves.
