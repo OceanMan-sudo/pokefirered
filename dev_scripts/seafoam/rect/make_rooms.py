@@ -28,7 +28,8 @@ LUMP_ON_ICE = 0x373F
 
 OBJ = {'o': 'item', 'K': 'warrior', 'G': 'GRANDMASTER', 'A': 'ARTICUNO', 'S': 'landing', 'P': 'landing'}
 
-def paint(grid, door_xs=()):
+WATER_ROCK = (0x510, 0x511, 0x518, 0x519)   # 2x2 rock standing in water (Icefall Cave's back)
+def paint(grid, door_xs=(), north_xs=()):
     """grid: list of strings, the inside of the room. Returns the metatile map
     (2 squares of wall all round) and the objects found in the grid."""
     h = len(grid); w = max(len(r) for r in grid)
@@ -57,7 +58,12 @@ def paint(grid, door_xs=()):
             if c == 'X': c = '.'
             if c in 'ED': c = '.'
             m[y][x] = {'.': FLOOR, 'I': ICE, 'T': THIN, 'W': WATER, 'L': LADDER_DOWN, 'U': LADDER_UP,
-                       '#': LUMPS[(x + y) % 2], '~': WATER}.get(c, CUR.get(c, FLOOR))
+                       '#': LUMPS[(x + y) % 2], '~': WATER, 'R': WATER}.get(c, CUR.get(c, FLOOR))
+    for gy, row in enumerate(grid):            # 2x2 rocks in water: 'R' squares, paired from the top left
+        for gx, c in enumerate(row):
+            if c == 'R' and m[gy + y0][gx + x0] == WATER:
+                x, y = gx + x0, gy + y0
+                m[y][x], m[y][x + 1], m[y + 1][x], m[y + 1][x + 1] = WATER_ROCK
     # ladders up need a ladder top above them
     for gy, row in enumerate(grid):
         for gx, c in enumerate(row):
@@ -83,6 +89,11 @@ def paint(grid, door_xs=()):
             elif m[y][x] in LUMPS and (ice(x - 1, y) or ice(x + 1, y) or ice(x, y - 1) or ice(x, y + 1)):
                 m[y][x] = LUMP_ON_ICE
     doors = [(x, y + 1) for x, y in doors]
+    for dx in north_xs:                         # cave opening in the top wall (Icefall Cave 1F's)
+        x = dx + x0
+        m[y0 - 1][x - 1], m[y0 - 1][x], m[y0 - 1][x + 1] = 0x693, 0x3294, 0x68B
+        m[y0 - 2][x - 1], m[y0 - 2][x], m[y0 - 2][x + 1] = 0x68B, 0x68C, 0x69A
+        doors.append((x, y0 - 1))
     return m, objects, doors
 
 def walk(m, objects):
@@ -97,14 +108,16 @@ def walk(m, objects):
     def move(p, d):
         n = (p[0] + d[0], p[1] + d[1])
         if blocked(n): return None
-        for _ in range(200):
+        visited = {n}
+        for _ in range(400):
             b = beh(m[n[1]][n[0]])
             if b == MB['MB_ICE']: dd = d
             elif b in cur: dd = cur[b]
             else: break
             q = (n[0] + dd[0], n[1] + dd[1])
             if blocked(q): break
-            n = q
+            if q in visited: raise RuntimeError('endless current loop at %s' % (q,))
+            visited.add(q); n = q
         return n
     return move
 
@@ -134,7 +147,7 @@ def thin_routes(m, start_cells, exit_cell, item):
 def main(outdir):
     os.makedirs(outdir, exist_ok=True)
     for name, room in ROOMS.items():
-        m, objects, doors = paint(room['grid'], room.get('doors', ()))
+        m, objects, doors = paint(room['grid'], room.get('doors', ()), room.get('north', ()))
         blockers = {p for p, k in objects.items() if k not in ('landing',)}
         gates = {p for p, k in objects.items() if k == 'warrior'}
         start = room.get('start') or doors[0]
@@ -156,7 +169,19 @@ def main(outdir):
             print(f'  thin-ice routes: {len(r)}', ['->'.join(f'{x-2},{y-2}' for x, y in rt) for rt in r][:3])
         marks = {p: (k[:8].upper(), (255, 0, 0) if k == 'warrior' else (255, 160, 0)) for p, k in objects.items()}
         marks[start] = ('IN', (0, 160, 0))
-        draw.render(m, 2, marks).save(f'{outdir}/{name}.png')
+        if room.get('image') is not False:
+            img = draw.render(m, 2, marks)
+            from PIL import ImageDraw
+            d = ImageDraw.Draw(img); arrows = {v: k for k, v in CUR.items()}
+            for y, r in enumerate(m):              # arrows on currents, for the preview only
+                for x, v in enumerate(r):
+                    c = arrows.get(v)
+                    if c:
+                        cx, cy = x * 32 + 16, y * 32 + 16
+                        pts = {'>': [(cx - 6, cy - 6), (cx + 7, cy), (cx - 6, cy + 6)], '<': [(cx + 6, cy - 6), (cx - 7, cy), (cx + 6, cy + 6)],
+                               '^': [(cx - 6, cy + 6), (cx, cy - 7), (cx + 6, cy + 6)], 'v': [(cx - 6, cy - 6), (cx, cy + 7), (cx + 6, cy - 6)]}[c]
+                        d.polygon(pts, fill=(255, 255, 255))
+            img.save(f'{outdir}/{name}.png')
         room['map'] = m
 
 if __name__ == '__main__':
