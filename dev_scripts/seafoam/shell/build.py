@@ -63,6 +63,7 @@ def build(room):
             elif isice(x, y - 1): g[y][x] = pack(LUMP_BELOW_ICE, 1, e)
             elif isice(x + 1, y): g[y][x] = pack(LUMP_LEFT_OF_ICE, 1, e)
             elif isice(x - 1, y): g[y][x] = pack(LUMP_RIGHT_OF_ICE, 1, e)
+    if 'post' in room: g = room['post'](g)
     return g
 
 D4 = [(0, -1), (0, 1), (-1, 0), (1, 0)]
@@ -133,11 +134,34 @@ def check(name, room, g):
         if start not in s3: stuck.append(p)
     print('  soft-locks:', sorted(stuck) or 'none')
 
+def search(room, lump_cells, krange, target, item_cell=None, tries=4000, seed=1):
+    """Try random rock-lump sets on room's ice; keep layouts whose shortest route to
+    room['goals'] (or to the item when there is no goal) has a length in target."""
+    import random; random.seed(seed)
+    base = dict(room); found = []
+    for t in range(tries):
+        lumps = random.sample(lump_cells, random.randint(*krange))
+        r = dict(base); r['overlay'] = base['overlay'] + [(y, x, 'o') for x, y in lumps]
+        g = build(r); objs = set(room.get('objects', {}))
+        seen, warps = explore(g, objs, room['start'])
+        if room.get('goals'):
+            hit = [path(seen, t_) for t_ in room['goals'] if t_ in seen]
+        else:
+            hit = [path(seen, s) for s in seen if abs(s[0] - item_cell[0]) + abs(s[1] - item_cell[1]) == 1]
+        if not hit: continue
+        best = min(hit, key=len)
+        if not (target[0] <= len(best) <= target[1]): continue
+        if any(room['start'] not in explore(g, objs, p)[0] for p in seen if p not in warps): continue
+        found.append((len(best), sorted(lumps), best))
+    found.sort(key=lambda f: (-f[0], len(f[1])))
+    return found[:5]
+
 def main(outdir):
     from rooms import ROOMS
     os.makedirs(outdir, exist_ok=True)
     for name, room in ROOMS.items():
         g = build(room); check(name, room, g)
+        if room.get('image') is False: continue
         marks = {p: (lab, (255, 0, 0) if k == 'gate' else (255, 160, 0)) for p, (lab, k) in room.get('objects', {}).items()}
         marks[room['start']] = ('IN', (0, 160, 0))
         img = draw.render(g, 2, marks)
