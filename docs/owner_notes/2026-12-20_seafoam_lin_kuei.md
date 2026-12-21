@@ -1,13 +1,18 @@
 # Seafoam Islands rework: the Lin Kuei gauntlet (plan, 20 December 2026)
 
-Status: **idea agreed, nothing built yet.** The owner wants to see the plan before any change.
+Status: **idea agreed, draft floors shown 20 December, nothing built in the game yet.**
 
 ## Decided by the owner (20 December)
 
 - The Strength boulder puzzle goes completely. Seafoam is rebuilt from scratch as a five-floor gauntlet (1F to B4F) with ice-floor puzzles. It is optional: the west rock opening on Route 20 still lets players skip it.
-- One entrance only (the original has two on Route 20, at 1F (6, 21) and (32, 21)). Which one closes is still to pick.
+- Entrances (owner, 20 December): the **west** door (1F (6, 21)) is the dungeon. The **east** door (32, 21) leads to a separate one-floor room with its own ice-slide puzzle and a NUGGET at the end, so that entrance stays open.
 - Story: on entering, the GRANDMASTER of the LIN KUEI wonders what a child is doing there, works out that the player is after ARTICUNO, challenges them to face his clan "in Kombat", then walks off. Then the ice puzzles.
 - Each floor has a Lin Kuei warrior as a trial. No healer anywhere.
+- Cracked ice drops the player into a **pit room** with more LIN KUEI as punishment; its ladder leads back up to the floor they fell from.
+- Warriors vanish in smoke when beaten; the GRANDMASTER turns to ice and fades away.
+- Trainer class LIN KUEI; warriors named WARRIOR, the boss named GRANDMASTER (11 letters, fits the 11-letter limit; GRANDMASTER SUB-ZERO is the fallback). Dialogue and names after the owner sees the build.
+- Items (owner): ICE HEAL, WATER STONE, REVIVE, BIG PEARL, DIVE BALL, NEVERMELTICE in the dungeon, NUGGET in the east room. NEVERMELTICE is removed from Icefall Cave B1F (Four Island).
+- Sprites from the owner (20 December): 64x64 trainer pictures for the WARRIOR and GRANDMASTER (need cutting to 16 colours with a transparent background; a test cut holds up) and an overworld sheet with 2 frames per direction (needs rebuilding into 16x32 frames: stand plus two steps for down, up and one side).
 - Ice: slippery ice (slide until you hit something) **and cracked ice** (it breaks after being stepped on and drops you to the floor below). Both behaviours are already in Seafoam's tileset (`MB_ICE`, `MB_THIN_ICE`, `MB_CRACKED_ICE`; Icefall Cave uses the same `gTileset_SeafoamIslands`), so no new art is needed.
 - B3F: the water currents stay as a puzzle that pushes the player while surfing, if it can be made to work.
 - The GRANDMASTER gives the BLIZZARD TM (TM14) after his battle. TM14 is **removed** from the Pokémon Mansion B1F.
@@ -15,6 +20,8 @@ Status: **idea agreed, nothing built yet.** The owner wants to see the plan befo
 - The owner has the trainer sprites and a version of the overworld sprites.
 
 ## Proposed shape (not yet confirmed in detail)
+
+Draft picture: [2026-12-20_seafoam_draft.png](2026-12-20_seafoam_draft.png), made by `dev_scripts/seafoam/` (`make.py` generates and solver-checks the slide puzzles: every puzzle can always get back to its start, so no soft-locks; `render.py` draws it). Solutions: east room 9 moves, B1F 12 (WATER STONE 9), B4F 12 (NEVERMELTICE 12); B2F cracked ice has 3 routes across, all past the REVIVE. B3F currents are a concept only.
 
 | Floor | Idea |
 |---|---|
@@ -33,8 +40,8 @@ Status: **idea agreed, nothing built yet.** The owner wants to see the plan befo
 
 ## Still open
 
-- Which entrance stays.
+- Owner's verdict on the draft floors.
+- Do pit-room LIN KUEI fight every fall, or once?
+- Does NEVERMELTICE stay in the Game Corner prize room?
 - Warrior names, teams and dialogue; the GRANDMASTER's scenes.
-- Where the owner's sprites are (overworld 16x32, trainer pictures 64x64, 16 colours each).
 - ARTICUNO's level and moves.
-- Whether cracked ice drops to the floor below or to a separate pit room.
