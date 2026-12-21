@@ -72,20 +72,24 @@ ROOMS['1F'] = dict(layout='LAYOUT_SEAFOAM_ISLANDS_1F',
 ROOMS['1F_east'] = dict(ROOMS['1F'], start=(32, 21), goals=[], image=False)
 
 # ---- B1F ---------------------------------------------------------------
-# Arrive on the raised ledge (10, 6) -> its stairs drop onto the west rink ->
-# slide to the floor by the central stairs (WATER STONE optional, top left) ->
-# walk the raised floor north -> stairs down -> warrior in the gap -> ladder.
-# The right third is cut off; the unreachable pocket at the bottom is filled
-# with rocks.
-b1 = {}
-b1.update(fill(rect(3, 12, 10, 19) + rect(3, 3, 4, 11) + rect(5, 3, 13, 4), 'I'))
-b1.update(fill(rect(11, 17, 16, 19), '.'))          # floor beside the rink, to the stairs
-b1.update(fill([(21, 9), (22, 9), (24, 9), (25, 9)], 'o'))   # the warrior's gap
-b1[(23, 8)] = '.'; b1[(23, 11)] = 'L'; b1[(17, 9)] = 'r'   # old hole, old ladder
-b1.update(fill(rect(18, 17, 25, 19), 'o'))          # pocket nobody can reach
-B1_LUMPS = [(4, 5), (4, 10), (4, 12), (4, 14), (5, 4), (5, 18), (5, 19), (6, 12), (6, 13), (9, 4), (9, 17), (9, 19), (10, 15)]
+# Smaller room (owner, 21 December): the shell of Icefall Cave B1F (24x20), whose
+# rink already has FireRed's own ice edges. Arrive by the ladder top left, enter
+# the rink from the left, slide to the floor under it, past the warrior to the
+# ladder down. WATER STONE optional, in the rink's right-hand pocket. Rocks at
+# (12, 15) and (13, 15) close the walk from the arrival floor to the bottom.
+import autotile as _A
+_ice = _A.load('LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_B1F')
+B1_RINK = [(x, y) for y in range(2, 14) for x in range(14, 20)
+           if _A.beh(_ice[y][x] & 0x3ff) == _A.MB['MB_ICE'] and (x, y) not in [(15, 13), (16, 13)]]
+# (15, 13)-(16, 13) is the top of the big ice rock whose base is in row 14: kept
+b1 = fill(B1_RINK, 'I')
+b1[(12, 12)] = '.'; b1[(12, 11)] = '.'              # Icefall's second ladder and its top
+b1[(15, 16)] = 'L'; b1[(15, 15)] = 'o'              # ladder down (a hole, not Icefall's up-ladder)
+b1.update(fill([(12, 15), (13, 15)], 'o'))
+b1.update(fill([(17, 16), (18, 16)], 'o'))          # the warrior's gap at (16, 15)
+B1_LUMPS = [(14, 5), (14, 8), (14, 9), (14, 10), (15, 4), (15, 5), (16, 2), (16, 9), (17, 6), (18, 5), (18, 10), (18, 13), (19, 11)]
 def b1_overlay(extra=()):
     d = dict(b1); d.update(fill(list(extra), 'o')); return overlay(d)
-ROOMS['B1F'] = dict(layout='LAYOUT_SEAFOAM_ISLANDS_B1F', overlay=b1_overlay(B1_LUMPS),
-                    start=(10, 6), goals=[(23, 11)], post=cut_east(27, 'LAYOUT_SEAFOAM_ISLANDS_B1F'),
-                    objects={(3, 3): ('W.STONE', 'item'), (23, 9): ('WARRIOR', 'gate')})
+ROOMS['B1F'] = dict(layout='LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_B1F', overlay=b1_overlay(B1_LUMPS),
+                    start=(12, 3), goals=[(15, 16)],
+                    objects={(21, 7): ('W.STONE', 'item'), (16, 15): ('WARRIOR', 'gate')})
