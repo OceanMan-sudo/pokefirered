@@ -1,3 +1,4 @@
+raise SystemExit("Seafoam ice-gauntlet rebuild was dropped (21 December 2026); see docs/owner_notes/2026-12-20_seafoam_lin_kuei.md")
 """Write the rebuilt Seafoam rooms into the game (21 December 2026), so the owner
 can review and tidy them in Porymap.
 
