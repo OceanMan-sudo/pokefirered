@@ -89,7 +89,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 ## Phases 1–5 (done apart from these)
 
 Phases 1–4 (serious bugs, easy features, rules and battle features, Fairy type) are done and tested; Phase 5's learnset and ability rebuild is done (see [LEARNSETS.md](LEARNSETS.md) and [CHANGELOG.md](CHANGELOG.md)). The legendary beasts moved to [after 1.0](#after-version-10). Left over:
-- [ ] BUG-03 Cinnabar Battle House free CHOICE BAND (with the Cinnabar pass)
+- [ ] BUG-03 Cinnabar Battle House: trainers still to come (free CHOICE BAND removed 21 December)
 - [ ] Drop egg moves that have no parent and the Generation 1–2-only TM entries (decided 29 November; show the list first)
 - [ ] Plan where each missing Pokémon will come from ([list](#pokémon-without-a-source))
 
@@ -274,6 +274,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] FLAME ORB and TOXIC ORB (21 December). Give both to yourself from the debug menu (items 90 and 91), hold them in a wild battle and use a harmless move. Check: the holder is burned / badly poisoned at the end of the first turn, with no damage until the end of the second; nothing happens to a FIRE type (FLAME ORB) or a POISON or STEEL type (TOXIC ORB), or if it already has a status; the orb stays held; MACHAMP or another GUTS user hits harder once burned. Team: MACHAMP 45 (GUTS), SNORLAX 45, ARCANINE 45, MUK 45.
 - [ ] Cinnabar houses (21 December). Run `touch data/layouts/layouts.json` before `make`. Check: both buildings look right; both doors swing open as you go in; the left house opens into an empty room and its mat brings you back to its own door; the Battle House still works; walking behind both roofs and past the planters looks right. No team needed.
 - [ ] Seafoam Islands (21 December): back to FireRed's original. Check: STRENGTH used once stays on after every ladder and fall inside Seafoam and turns off after leaving; ARTICUNO is back on B4F; the old Seafoam puzzle works as in FireRed.
 - [ ] Routes 19 and 20 (19 December, owner testing now; [CHANGELOG](CHANGELOG.md#still-to-test)). Team around the level 46 cap (e.g. CHARIZARD 44, JOLTEON 44, LAPRAS 44, ALAKAZAM 43, SNORLAX 43, DUGTRIO 43). Route 19: the seven trainers' teams (up to level 40), TONY, DOUGLAS, AXLE and ALICE gone; the beach SWIMMER at (9, 12) gives her full speech, then her short line until every Route 19 trainer is beaten, then teaches SCORCH SAND once (try MAGCARGO, SANDSLASH, ARCANINE); SCORCH SAND's animation is one hot-sand burst with the target shaking; the prize room then lists SCORCH SAND for 2,000 COINS. Surfing: TENTACOOL 25–40, SHELLDER and STARYU 34–38, HORSEA 31–35, SEADRA 41–43. Route 20: the seven trainers' teams, BARRY, ROGER and DEAN gone, no SEAGALLOP boat (the rocks are back) and the west opening past Seafoam still open. Surfing: REMORAID 25–40, TENTACOOL and SEEL 30–40, HORSEA and DRATINI 31–34.

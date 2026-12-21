@@ -100,8 +100,8 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_ACAI_BOWL]      = {gItemIcon_AcaiBowl, gItemIconPalette_AcaiBowl},
     [ITEM_SMOOTHIE]       = {gItemIcon_Smoothie, gItemIconPalette_Smoothie},
     [ITEM_COLD_BREW]      = {gItemIcon_ColdBrew, gItemIconPalette_ColdBrew},
-    [ITEM_05A]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
-    [ITEM_05B]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
+    [ITEM_FLAME_ORB]       = {gItemIcon_FlameOrb, gItemIconPalette_FlameOrb},
+    [ITEM_TOXIC_ORB]       = {gItemIcon_ToxicOrb, gItemIconPalette_ToxicOrb},
     [ITEM_05C]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     // Evolution stones
     [ITEM_SUN_STONE]      = {gItemIcon_SunStone, gItemIconPalette_SunStone},

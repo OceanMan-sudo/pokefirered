@@ -136,6 +136,8 @@ static const u8 sText_PkmnAbilityRaisedSpAtk[] = _("{B_SCR_ACTIVE_NAME_WITH_PREF
 static const u8 sText_PkmnEnduredHitUsing[] = _("{B_DEF_NAME_WITH_PREFIX} endured\nthe hit using {B_DEF_ABILITY}!");
 static const u8 sText_PkmnLostHPToItem[] = _("{B_ATK_NAME_WITH_PREFIX} lost some\nof its HP!");
 static const u8 sText_PkmnHurtByItem[] = _("{B_ATK_NAME_WITH_PREFIX} was hurt\nby the {B_LAST_ITEM}!");
+static const u8 sText_PkmnBurnedByItem[] = _("{B_EFF_NAME_WITH_PREFIX} was burned\nby the {B_LAST_ITEM}!");
+static const u8 sText_PkmnPoisonedByItem[] = _("{B_EFF_NAME_WITH_PREFIX} was badly\npoisoned by the {B_LAST_ITEM}!");
 static const u8 sText_ItemPreventsStatusMoves[] = _("The {B_LAST_ITEM} prevents\nstatus moves from being used!\p");
 static const u8 sText_BossIntro[] = _("The wild {B_OPPONENT_MON1_NAME} is\noverflowing with power!");
 static const u8 sText_BossStatsRose[] = _("{B_ATK_NAME_WITH_PREFIX}'s stats\nrose sharply!");
@@ -916,6 +918,8 @@ const u8 *const gBattleStringsTable[BATTLESTRINGS_COUNT - BATTLESTRINGS_TABLE_ST
     [STRINGID_PKMNENDUREDHITUSING - BATTLESTRINGS_TABLE_START]           = sText_PkmnEnduredHitUsing,
     [STRINGID_PKMNLOSTHPTOITEM - BATTLESTRINGS_TABLE_START]              = sText_PkmnLostHPToItem,
     [STRINGID_PKMNHURTBYITEM - BATTLESTRINGS_TABLE_START]                = sText_PkmnHurtByItem,
+    [STRINGID_PKMNBURNEDBYITEM - BATTLESTRINGS_TABLE_START]              = sText_PkmnBurnedByItem,
+    [STRINGID_PKMNPOISONEDBYITEM - BATTLESTRINGS_TABLE_START]            = sText_PkmnPoisonedByItem,
     [STRINGID_ITEMPREVENTSSTATUSMOVES - BATTLESTRINGS_TABLE_START]       = sText_ItemPreventsStatusMoves,
     [STRINGID_BOSSINTRO - BATTLESTRINGS_TABLE_START]                     = sText_BossIntro,
     [STRINGID_BOSSSTATSROSE - BATTLESTRINGS_TABLE_START]                 = sText_BossStatsRose,

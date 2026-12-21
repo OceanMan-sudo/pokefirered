@@ -803,8 +803,49 @@ enum
     ENDTURN_TAUNT,
     ENDTURN_YAWN,
     ENDTURN_ITEMS2,
+    ENDTURN_STATUS_ORBS,
     ENDTURN_BATTLER_COUNT
 };
+
+// FLAME ORB and TOXIC ORB: give the holder a status at the very end of the turn, after poison and
+// burn damage, so the holder first takes damage on the next turn (as in the official games).
+// SAFEGUARD and SUBSTITUTE don't stop them; types, abilities and an existing status do.
+static bool8 TryActivateStatusOrb(u8 battler)
+{
+    u8 holdEffect = ItemId_GetHoldEffect(gBattleMons[battler].item);
+
+    if (gBattleMons[battler].hp == 0 || (gBattleMons[battler].status1 & STATUS1_ANY))
+        return FALSE;
+
+    if (holdEffect == HOLD_EFFECT_FLAME_ORB)
+    {
+        if (IS_BATTLER_OF_TYPE(battler, TYPE_FIRE) || gBattleMons[battler].ability == ABILITY_WATER_VEIL)
+            return FALSE;
+        gBattleMons[battler].status1 = STATUS1_BURN;
+    }
+    else if (holdEffect == HOLD_EFFECT_TOXIC_ORB)
+    {
+        if (IS_BATTLER_OF_TYPE(battler, TYPE_POISON) || IS_BATTLER_OF_TYPE(battler, TYPE_STEEL)
+         || gBattleMons[battler].ability == ABILITY_IMMUNITY)
+            return FALSE;
+        gBattleMons[battler].status1 = STATUS1_TOXIC_POISON;
+    }
+    else
+    {
+        return FALSE;
+    }
+
+    gLastUsedItem = gBattleMons[battler].item;
+    gBattleScripting.battler = gEffectBattler = gActiveBattler = battler;
+    RecordItemEffectBattle(battler, holdEffect);
+    BtlController_EmitSetMonData(BUFFER_A, REQUEST_STATUS_BATTLE, 0, sizeof(gBattleMons[battler].status1), &gBattleMons[battler].status1);
+    MarkBattlerForControllerExec(battler);
+    if (holdEffect == HOLD_EFFECT_FLAME_ORB)
+        BattleScriptExecute(BattleScript_FlameOrbActivates);
+    else
+        BattleScriptExecute(BattleScript_ToxicOrbActivates);
+    return TRUE;
+}
 
 u8 DoBattlerEndTurnEffects(void)
 {
@@ -848,6 +889,11 @@ u8 DoBattlerEndTurnEffects(void)
                 break;
             case ENDTURN_ITEMS2:  // item effects again
                 if (ItemBattleEffects(ITEMEFFECT_NORMAL, gActiveBattler, TRUE))
+                    effect++;
+                gBattleStruct->turnEffectsTracker++;
+                break;
+            case ENDTURN_STATUS_ORBS:  // Flame Orb and Toxic Orb
+                if (TryActivateStatusOrb(gActiveBattler))
                     effect++;
                 gBattleStruct->turnEffectsTracker++;
                 break;

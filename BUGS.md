@@ -20,7 +20,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 |---|---|---|---|---|
 | BUG-01 | High | Likely | Wild battles can start in Pallet Town before you own a Pokémon | Fixed, tested |
 | BUG-02 | High | Confirmed | Magneton's level-up list is out of order | Fixed, tested |
-| BUG-03 | High | Confirmed | Cinnabar Battle House has no trainers and gives a free CHOICE BAND | Open: with the Cinnabar pass |
+| BUG-03 | High | Confirmed | Cinnabar Battle House has no trainers and gave a free CHOICE BAND | Partly fixed 21 December: no more free prize; trainers to come |
 | BUG-04 | High | Confirmed | Only Mewtwo can learn the Route 15 elemental punches | Fixed, tested |
 | BUG-05 | Medium | Confirmed | Confusion and disobedience self-hits use the wrong damage rules | Fixed, tested |
 | BUG-06 | Medium | Confirmed | Victory music never plays after knocking out a wild Pokémon | Fixed, tested |
@@ -63,7 +63,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 - **Possible fix:** Move the level 57 line to its correct place. (Learnset edits are on hold until you say so.)
 
 ### BUG-03: Cinnabar Battle House is a copy of the Cerulean one
-**Status (2026-12-20):** Open, planned for the Cinnabar pass (it gets trainers and the $100 fee like the other two houses, and the free CHOICE BAND goes). Was deferred on 27 November.
+**Status (2026-12-21):** Partly fixed: the free CHOICE BAND is gone. Trainers and the $100 fee come next; the prize will be the FLAME ORB. Was deferred on 27 November.
 
 - **1 December:** its clerk still checks the three **Cerulean** Battle House trainers (by trainer number). When those became SHELLY, KEVIN and GALE, the old names broke the build; the clerk now uses the new names, so it behaves exactly as before.
 - **15 December:** the room has the new Battle House design, with no fee until it has trainers. Entering the Cerulean house after winning its prize now clears those trainers' beaten flags, so the Cinnabar clerk gives the Choice Band only if you come after beating them without re-entering.

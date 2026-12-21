@@ -23,7 +23,8 @@
 
 ## Waiting on the owner
 
-- **Cinnabar Battle House:** main prize (not the CHOICE BAND, which moves later or post-game), trainers, teams, repeat prize, and a possible prize for all three houses ([notes](docs/owner_notes/2026-12-15_battle_houses.md#still-to-come)).
+- **Cinnabar Battle House:** trainers, teams, repeat prize, and a possible prize for all three houses ([notes](docs/owner_notes/2026-12-15_battle_houses.md#still-to-come)).
+- Homes for the TOXIC ORB and the CHOICE BAND (no longer a Battle House prize); and should burned Pokémon using FACADE keep full ATTACK, as in newer games (today the burn halves it, which cancels FACADE's doubling)?
 - **Cinnabar legends quest:** which legends count, how the rewards are given, and what happens to the MEWTWO CARD trade ([notes](docs/owner_notes/2026-12-21_cinnabar.md#legends-quest-owners-idea-not-designed-yet)).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: ARCANINE raised to 50 for now (owner, 17 December), so the cap after SABRINA is 50; BLAINE is redone at Cinnabar. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
@@ -39,7 +40,7 @@
 ## Needs in-game testing
 
 Notes review (19 December): everything in the areas played through up to the Power Plant is marked tested or assumed passed. Still open ([TODO.md](TODO.md#waiting-to-be-tested), [CHANGELOG.md](CHANGELOG.md)):
-- **Recent:** Cinnabar's two new houses ([steps](TODO.md#waiting-to-be-tested)), Route 4 CRISSY at 40, trainer variety pass (STAN, LEX, ADAMUS, ZEEK, ALEX, JEFF, JANICE, S.S. ANNE TYLER, CARTER, DONALD, TILL, Route 3 SALLY and BEN, a Silph Co. 4F grunt), six post-Champion rematches matched to new teams, Shadow Claw tutor, VS SEEKER Fuchsia-tier rematches, BLAINE's ARCANINE (at Cinnabar). (Owner, 19 December: RICH BOY sprite, boss music, all of Silph Co., OMINOUS WIND, AIR SLASH tested.)
+- **Recent:** FLAME ORB and TOXIC ORB, Cinnabar's two new houses ([steps](TODO.md#waiting-to-be-tested)), Route 4 CRISSY at 40, trainer variety pass (STAN, LEX, ADAMUS, ZEEK, ALEX, JEFF, JANICE, S.S. ANNE TYLER, CARTER, DONALD, TILL, Route 3 SALLY and BEN, a Silph Co. 4F grunt), six post-Champion rematches matched to new teams, Shadow Claw tutor, VS SEEKER Fuchsia-tier rematches, BLAINE's ARCANINE (at Cinnabar). (Owner, 19 December: RICH BOY sprite, boss music, all of Silph Co., OMINOUS WIND, AIR SLASH tested.)
 - **Battle mechanics** (edge cases not yet seen in play): Shell Smash, Aurora Veil, Wild Charge's animation, multi-hit odds, ability edge cases (Solar Power, weather abilities, Liquid Ooze, Soundproof, Trace), trainer AI rows, the move relearner past 20 moves, BUG-19. (Owner, 19 December: Quiver Dance, Tailwind, Bulldoze, type items +20%, EV berries and the rebuilt learnsets work.)
 
 ## Later

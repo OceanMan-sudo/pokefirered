@@ -402,8 +402,10 @@
 #define STRINGID_SUBZEROHAIL                401
 #define STRINGID_ARTICUNOHAIL               402
 #define STRINGID_ZAPDOSRAIN                 403
+#define STRINGID_PKMNBURNEDBYITEM           404
+#define STRINGID_PKMNPOISONEDBYITEM         405
 
-#define BATTLESTRINGS_COUNT     404
+#define BATTLESTRINGS_COUNT     406
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,

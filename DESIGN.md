@@ -427,6 +427,8 @@ Item numbers 52–61 (the original game's unused slots `ITEM_034`–`ITEM_03D`),
 | WIDE LENS | 1000 | The holder's moves are 1.1x as accurate |
 | ROCKY HELMET | 1000 | An attacker that makes contact loses 1/6 of its max HP |
 | ASSAULT VEST | 2000 | 1.5x Sp. Def; the holder can't choose status moves |
+| FLAME ORB (21 December) | 2000 | Burns its holder at the very end of the turn, if it has no status; the damage starts next turn. No effect on FIRE types or WATER VEIL. Not used up |
+| TOXIC ORB (21 December) | 2000 | The same with bad poison. No effect on POISON or STEEL types or IMMUNITY |
 
 Where they are given out is decided area by area in the Kanto pass.
 
@@ -469,7 +471,8 @@ Apart from the new held items above, no items were created. These sources were a
 | Enigma Berry | A woman on Cinnabar Island |
 | Exp. Share | Cerulean Battle House prize (then a Sitrus Berry for each visit you beat everyone again) |
 | Bright Powder | Saffron Battle House prize (then a Fresh Water for each visit you beat everyone again) |
-| Choice Band | Cinnabar Battle House (faulty, see BUG-03) |
+| Flame Orb | Planned prize of the Cinnabar Battle House, once it has trainers |
+| Choice Band, Toxic Orb | Nowhere yet |
 
 ### Fossils
 The Vermilion Fossil House revives Helix, Dome, Old Amber, Root and Claw instantly, at level 20. The Root and Claw Fossils come from a HOENN researcher in the Pewter Museum (1F, by the KABUTOPS fossil): show him an OMASTAR for the Root Fossil or a KABUTOPS for the Claw Fossil.

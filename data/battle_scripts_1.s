@@ -4690,6 +4690,22 @@ BattleScript_LifeOrbHurts::
 	tryfaintmon BS_ATTACKER
 	return
 
+BattleScript_FlameOrbActivates::
+	statusanimation BS_EFFECT_BATTLER
+	printstring STRINGID_PKMNBURNEDBYITEM
+	waitmessage B_WAIT_TIME_LONG
+	updatestatusicon BS_EFFECT_BATTLER
+	waitstate
+	end2
+
+BattleScript_ToxicOrbActivates::
+	statusanimation BS_EFFECT_BATTLER
+	printstring STRINGID_PKMNPOISONEDBYITEM
+	waitmessage B_WAIT_TIME_LONG
+	updatestatusicon BS_EFFECT_BATTLER
+	waitstate
+	end2
+
 BattleScript_RockyHelmetHurts::
 	orword gHitMarker, HITMARKER_IGNORE_SUBSTITUTE | HITMARKER_PASSIVE_DAMAGE
 	healthbarupdate BS_ATTACKER

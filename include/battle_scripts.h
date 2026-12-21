@@ -224,6 +224,8 @@ extern const u8 BattleScript_SelectingNotAllowedMoveChoiceItem[];
 extern const u8 BattleScript_FocusBandActivates[];
 extern const u8 BattleScript_FocusSashActivates[];
 extern const u8 BattleScript_LifeOrbHurts[];
+extern const u8 BattleScript_FlameOrbActivates[];
+extern const u8 BattleScript_ToxicOrbActivates[];
 extern const u8 BattleScript_RockyHelmetHurts[];
 extern const u8 BattleScript_SelectingNotAllowedMoveAssaultVest[];
 extern const u8 BattleScript_MoveUsedIsBlockedByAssaultVest[];

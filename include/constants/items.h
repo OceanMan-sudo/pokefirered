@@ -97,8 +97,8 @@
 #define ITEM_ACAI_BOWL 87 // was ITEM_057 (unused): ROOST CAFE (Route 14), works like FULL HEAL
 #define ITEM_SMOOTHIE 88 // was ITEM_058 (unused): ROOST CAFE, works like MAX ETHER
 #define ITEM_COLD_BREW 89 // was ITEM_059 (unused): ROOST CAFE, works like MAX ELIXIR
-#define ITEM_05A 90
-#define ITEM_05B 91
+#define ITEM_FLAME_ORB 90 // was ITEM_05A (unused): burns its holder at the end of the turn
+#define ITEM_TOXIC_ORB 91 // was ITEM_05B (unused): badly poisons its holder at the end of the turn
 #define ITEM_05C 92
 #define ITEM_SUN_STONE 93
 #define ITEM_MOON_STONE 94
