@@ -40,6 +40,10 @@ Draft picture: [2026-12-20_seafoam_draft.png](2026-12-20_seafoam_draft.png), mad
 - The `SeafoamIslands_B3F/B4F_CurrentStopped` layouts and the boulder flags can be retired.
 - Five new trainers (four warriors, the GRANDMASTER) fit in the free trainer slots (748–767).
 
+## Build, step 1: floors in real tiles (20 December)
+
+Picture: [2026-12-20_seafoam_floors.png](2026-12-20_seafoam_floors.png). `dev_scripts/seafoam/designs.py` holds every room as a character grid; `autotile.py` paints them with Seafoam's tiles, choosing each wall and shore piece from how the original Seafoam and Icefall Cave rooms draw the same surroundings (lone rocks become rock lumps; floor at elevation 3 so nothing is blocked by an elevation change); `verify.py` checks that the exit, every item and warrior can be reached and that nothing soft-locks (sliding, currents and surfing modelled); `preview.py` draws them. Nothing written into the game's layouts yet; waiting for the owner's look. Falling: thin ice breaks to a hole and `VAR_TEMP_1` = 1 (`src/field_tasks.c`), the map's frame script then uses `setholewarp` + `warphole` to land at a fixed spot in the pit room.
+
 ## Later (after version 1.0)
 
 - Post-Champion rematch with GRANDMASTER SUB-ZERO in Seafoam at a higher level, with his own boss-battle mechanics (owner, 20 December; to discuss). His post-battle line hints at it.
