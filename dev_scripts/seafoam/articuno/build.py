@@ -46,13 +46,13 @@ with open(os.path.join(out, 'map.bin'), 'wb') as f:
 with open(os.path.join(out, 'border.bin'), 'wb') as f:
     f.write(open(os.path.join(ROOT, 'data/layouts/SeafoamIslands_B4F/border.bin'), 'rb').read())
 
-# B4F: ladder down two squares left of ARTICUNO's old spot (9, 2).
+# B4F: ladder down one square left of SUB-ZERO at (9, 2) (owner moved it right, 21 December).
 # Both B4F layouts (the game swaps to CurrentStopped once the current stops).
 LADDER_DOWN = 0x4285          # elevation 4, as the platform floor
 for name in ('SeafoamIslands_B4F', 'SeafoamIslands_B4F_CurrentStopped'):
     B4F = os.path.join(ROOT, 'data/layouts/%s/map.bin' % name)
     d = bytearray(open(B4F, 'rb').read())
-    struct.pack_into('<H', d, (2 * 38 + 7) * 2, LADDER_DOWN)
+    struct.pack_into('<H', d, (2 * 38 + 8) * 2, LADDER_DOWN)
     open(B4F, 'wb').write(d)
 
 print('B5F %dx%d, ladder at (9, %d); ARTICUNO at (9, 3)' % (W, H, ladder_y))
