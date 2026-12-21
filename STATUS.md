@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **Seafoam Islands rework** (20 December): Strength puzzle out, rebuilt as a five-floor LIN KUEI gauntlet with ice and cracked-ice puzzles, one entrance, BLIZZARD from the GRANDMASTER, ARTICUNO boss battle in hail. Planning only, nothing built: [plan](docs/owner_notes/2026-12-20_seafoam_lin_kuei.md). Routes 19 and 20 done and tested 20 December. |
+| Current focus | **Seafoam Islands rework** (20 December): LIN KUEI gauntlet. Story, dialogue, teams and sprites agreed; nothing built yet. Next: build the rooms **inside existing room walls** and send screenshots first. Everything, including the next steps, is in the [plan](docs/owner_notes/2026-12-20_seafoam_lin_kuei.md). |
 | Reminders | Owner's 12 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL, AUTO FAST SURF and TRICK and TAILWIND in the prize room (20 December) ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |

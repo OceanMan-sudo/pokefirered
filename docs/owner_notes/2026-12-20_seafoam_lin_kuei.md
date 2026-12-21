@@ -1,6 +1,13 @@
 # Seafoam Islands rework: the Lin Kuei gauntlet (plan, 20 December 2026)
 
-Status: **idea agreed, draft floors shown 20 December, nothing built in the game yet.**
+Status: **plan, story, dialogue, teams and sprites agreed; nothing built in the game yet.**
+
+## Next steps (for the next chat)
+
+1. **Build inside existing room walls** (owner, 20 December): never paint new walls by script. For each room pick an existing room with proper walls (current Seafoam 1F–B4F, Icefall Cave rooms, old B4F pool for ARTICUNO's island), copy it, and change only the inside (ice, thin ice, rock lumps, water, items). If a room truly needs a new shape, ask the owner to draw the shell in Porymap.
+2. Design each puzzle to fit that room's floor, check it with the solver (`dev_scripts/seafoam/verify.py`; thin-ice sections need a path touching every tile exactly once), and send the owner **real screenshots** (`dev_scripts/render_map.py`) before writing anything into the game.
+3. Rooms needed: 1F (west door, GRANDMASTER scene), B1F–B4F (four trials; B4F ends at the GRANDMASTER), a separate ARTICUNO room past him (island in water), the east-door room (NUGGET), two pit rooms.
+4. Then wire up: new maps and warps, items, the Sootopolis-style thin ice (count per section; all touched -> solid, way opens; cracked tile stepped on again -> fall to the pit via `setholewarp` + `warphole`), the old boulders/currents/flags retired, BLIZZARD out of the Mansion and NEVERMELTICE out of Icefall Cave, sprites (`dev_scripts/lin_kuei/out/`), classes LIN KUEI and GRANDMASTER, trainers, scenes (smoke vanish, ice fade), the hail-locked SUB-ZERO battle and the ARTICUNO boss battle in hail.
 
 ## Decided by the owner (20 December)
 
