@@ -425,7 +425,8 @@
     "CinnabarIsland_PokemonCenter_1F",
     "CinnabarIsland_PokemonCenter_2F",
     "CinnabarIsland_Mart",
-    "CinnabarIsland_BattleHouse"
+    "CinnabarIsland_BattleHouse",
+    "CinnabarIsland_LegendsHouse"
   ],
   "gMapGroup_IndoorIndigoPlateau": [
     "IndigoPlateau_PokemonCenter_1F",

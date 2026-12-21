@@ -1454,4 +1454,5 @@ Text_TestMsg::
 	.include "data/maps/StrangeCave_B3F/text.inc"
 	.include "data/maps/StrangeCave_B4F/scripts.inc"
 	.include "data/maps/StrangeCave_B4F/text.inc"
+	.include "data/maps/CinnabarIsland_LegendsHouse/scripts.inc"
 	.include "data/maps/PowerPlant/text.inc"

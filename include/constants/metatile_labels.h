@@ -30,7 +30,9 @@
 #define METATILE_CinnabarGym_Wall_RetractedBarrier  0x2D1
 
 // gTileset_CinnabarIsland
-#define METATILE_CinnabarIsland_LabDoor  0x2AD
+#define METATILE_CinnabarIsland_LabDoor          0x2AD
+#define METATILE_CinnabarIsland_HouseDoor        0x2C0
+#define METATILE_CinnabarIsland_BattleHouseDoor  0x2C1
 
 // gTileset_DepartmentStore
 #define METATILE_DepartmentStore_ElevatorDoor  0x28D

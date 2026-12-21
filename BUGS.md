@@ -26,7 +26,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-06 | Medium | Confirmed | Victory music never plays after knocking out a wild Pokémon | Fixed, tested |
 | BUG-07 | Medium | Confirmed | NPC hints mention things that are not in the game | Partly fixed: only the Vermilion GOOD ROD hint (CHINCHOU) is left, for the water sweep |
 | BUG-08 | Medium | Confirmed | Seafoam Resort cannot be reached and its exits are wrong | Open: unfinished area (version 1) |
-| BUG-09 | Medium | Likely | Two doors lead to the wrong place | Partly fixed: Route 5 done; the Cinnabar Island door at (8, 16) is left, for the Cinnabar pass |
+| BUG-09 | Medium | Likely | Two doors lead to the wrong place | Fixed 21 December (Cinnabar to test) |
 | BUG-10 | Medium | Confirmed | Build fails on case-sensitive computers (Seafoam folder name) | Fixed |
 | BUG-11 | Low | Confirmed | `poryscript` is not marked as runnable | Fixed |
 | BUG-12 | Low | Confirmed | Using a TM can read past the end of the item effect table | Fixed, tested |
@@ -127,11 +127,10 @@ As found on 27 November:
 - **Assumption:** Unfinished area.
 
 ### BUG-09: Two doors lead to the wrong place
-**Status (2026-12-20):** Partly fixed. The Cinnabar door is still there (rechecked): fix it in the Cinnabar pass, either as a new building's door or by removing the warp.
+**Status (2026-12-21):** Fixed, Cinnabar not yet tested in game.
 
 - **Route 5**, door at (23, 11): fixed 2 December; it now leads into the local card shop (the owner linked it).
-- **Cinnabar Island**, door at (8, 16): leads into the Gym, the same as the real Gym door.
-- **Assumption:** Placeholders. I did not check visually whether the Cinnabar one is on a visible door.
+- **Cinnabar Island**, door at (8, 16): led into the Gym, the same as the real Gym door. Fixed 21 December; it now leads into its own new house (`MAP_CINNABAR_ISLAND_LEGENDS_HOUSE`).
 
 ### BUG-10: Build fails on case-sensitive computers
 **Status (2026-11-28):** Fixed. Both folders are now `SeafoamResort`, matching the game files.
