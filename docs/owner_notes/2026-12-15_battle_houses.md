@@ -47,4 +47,5 @@ The cashier's and prize giver's lines are adapted from the old clerk's.
 
 ## Still to come
 
-- **Cinnabar:** when the Kanto pass gets there. It has the room and its old clerk at the prize counter, with no cashier and no fee, because it has no trainers (BUG-03).
+- **Cinnabar, started 21 December:** the owner placed a HIKER (2, 4), BUG CATCHER (6, 8), COOLTRAINER♀ (7, 5), BEAUTY (3, 8), YOUNGSTER (2, 2) with a RATTATA (1, 2), and the cashier (12, 7). None has a script yet. Main prize so far: CHOICE BAND. Waiting on the owner: who battles, names, teams, lines, the repeat prize, and whether finishing all three houses earns something (nothing about that was recorded before; he asked).
+- **Cinnabar before that:** when the Kanto pass gets there. It has the room and its old clerk at the prize counter, with no cashier and no fee, because it has no trainers (BUG-03).
