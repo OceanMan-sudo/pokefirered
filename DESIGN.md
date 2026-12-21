@@ -519,7 +519,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Saffron ability changer's house (1F, 2F) | Ability changer for 1,000 coins (16 December) | In use |
 | Saffron two-floor house (1F, 2F) | Residents; same rooms as the Copycat's house (16 December) | In use |
 | Cinnabar Battle House | 4 trainers, Flame Orb | In use |
-| Cinnabar legends house (21 December) | Empty for now; will hold the legends quest | Unfinished |
+| Cinnabar legends house (21 December) | A collector gives THUNDERBOLT, ICE BEAM and FLAMETHROWER for catching ZAPDOS, ARTICUNO and MOLTRES, then trades the CHARIZARD CARD for the MEWTWO CARD | To test |
 | Route 15 House of Elements | Punch tutors | In use |
 | Seafoam Resort | 7 characters with no dialogue, surfing encounters | Unreachable, unfinished |
 | Strange Cave 1F–B4F (Route 21 South, 19 December) | Behind Rock Smash rocks in the owner's cave, on an island in a hidden rock-walled lagoon east of Route 21 South (in through a gap in the east rock barrier, about halfway down; the route is now 38 columns wide). Four ladder rooms down to a dark B4F (Flash; B3F and B4F play the Pokémon Tower music) full of MR. MIME that turn to watch you, wild MR. MIME 38–43, and a HIKER who fell in. Carry him out with a POKéMON that can use STRENGTH: he thanks you outside and teaches POWER GEM once, then rests at the Cinnabar POKéMON CENTER. [Notes](docs/owner_notes/2026-12-19_route21.md#mr-mime-cave) | In use |

@@ -290,11 +290,11 @@
 #define FLAG_GOT_TM14_FROM_SUB_ZERO  0x110 // was FLAG_0x110: GRANDMASTER SUB-ZERO gave TM14 BLIZZARD
 #define FLAG_CAUGHT_ARTICUNO     0x111 // was FLAG_0x111: caught the Seafoam B4F ARTICUNO boss (until then it comes back after each Hall of Fame)
 #define FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE 0x112 // was FLAG_0x112: Cinnabar Battle House prize (FLAME ORB) given (21 December 2026)
-#define FLAG_0x113               0x113
-#define FLAG_0x114               0x114
-#define FLAG_0x115               0x115
-#define FLAG_0x116               0x116
-#define FLAG_0x117               0x117
+#define FLAG_MET_LEGENDS_COLLECTOR 0x113 // was FLAG_0x113: Cinnabar legends house collector, heard his introduction
+#define FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR 0x114 // was FLAG_0x114: Cinnabar legends house collector, THUNDERBOLT for a caught ZAPDOS
+#define FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR 0x115 // was FLAG_0x115: Cinnabar legends house collector, ICE BEAM for a caught ARTICUNO
+#define FLAG_GOT_TM35_FROM_LEGENDS_COLLECTOR 0x116 // was FLAG_0x116: Cinnabar legends house collector, FLAMETHROWER for a caught MOLTRES
+#define FLAG_TRADED_MEWTWO_CARD 0x117 // was FLAG_0x117: Cinnabar legends house collector, gave the CHARIZARD CARD for the MEWTWO CARD
 #define FLAG_0x118               0x118
 #define FLAG_0x119               0x119
 #define FLAG_0x11A               0x11A

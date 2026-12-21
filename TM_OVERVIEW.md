@@ -16,7 +16,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM10 | HIDDEN POWER | Viridian City House Of Nuzlocke (given or found (script)) | HIDDEN POWER | Pickup ability (rare find after battle) |
 | TM11 | SUNNY DAY | Cerulean City (item ball) | SUNNY DAY | Safari Zone East (item ball) |
 | TM12 | TAUNT | Rocket Hideout B2F (item ball) | TAUNT | Rocket Hideout B2F (item ball) |
-| TM13 | ICE BEAM | **nowhere yet** | ICE BEAM | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM13 | ICE BEAM | Cinnabar Island Legends House (given or found (script)) | ICE BEAM | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM14 | BLIZZARD | Seafoam Islands B4F (item ball) | BLIZZARD | Pokemon Mansion B1F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) | HYPER BEAM | Celadon City Department Store 2F (shop) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
@@ -27,7 +27,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM21 | POISON JAB | Rocket Hideout B3F (item ball) | FRUSTRATION | Rocket Hideout B3F (item ball) |
 | TM22 | SOLARBEAM | Pokemon Mansion B1F (item ball) | SOLARBEAM | Pokemon Mansion B1F (item ball) |
 | TM23 | IRON TAIL | Rock Tunnel 1F (item ball) | IRON TAIL | Celadon City Game Corner Prize Room (Game Corner prize) |
-| TM24 | THUNDERBOLT | **nowhere yet** | THUNDERBOLT | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM24 | THUNDERBOLT | Cinnabar Island Legends House (given or found (script)) | THUNDERBOLT | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM25 | THUNDER | Power Plant Roof (item ball) | THUNDER | Power Plant (item ball) |
 | TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) | EARTHQUAKE | Viridian City Gym (given or found (script)) |
 | TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) | RETURN | Route 12 North Entrance 2F (given or found (script)) |
@@ -38,7 +38,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | Celadon City Department Store Roof (given or found (script)) | REFLECT | Celadon City Department Store Roof (given or found (script)) |
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) | SHOCK WAVE | Vermilion City Gym (given or found (script)) |
-| TM35 | FLAMETHROWER | **nowhere yet** | FLAMETHROWER | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM35 | FLAMETHROWER | Cinnabar Island Legends House (given or found (script)) | FLAMETHROWER | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM36 | SLUDGE BOMB | Safari Zone East (item ball) | SLUDGE BOMB | Five Island Rocket Warehouse (item ball) |
 | TM37 | SANDSTORM | Rock Tunnel 1F (item ball); Victory Road 2F (item ball) | SANDSTORM | Victory Road 2F (item ball) |
 | TM38 | FIRE BLAST | Cinnabar Island Gym (given or found (script)) | FIRE BLAST | Cinnabar Island Gym (given or found (script)) |

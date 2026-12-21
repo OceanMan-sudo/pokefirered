@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Cinnabar legends quest (21 December, owner, [notes](docs/owner_notes/2026-12-21_cinnabar.md)):** the collector in the left house gives TM24 THUNDERBOLT, TM13 ICE BEAM and TM35 FLAMETHROWER for ZAPDOS, ARTICUNO and MOLTRES, then trades the CHARIZARD CARD for the MEWTWO CARD, which completes the card quest. New overworld sprite from the owner. *Not yet tested.*
 - **New held items FLAME ORB and TOXIC ORB (21 December, owner):** they burn or badly poison their own holder at the end of the turn. The FLAME ORB will be the Cinnabar Battle House prize; the TOXIC ORB has no home yet. The Cinnabar clerk no longer gives the free CHOICE BAND (BUG-03). *Tested and working (owner, 21 December).*
 - **Cinnabar Battle House (21 December, owner, [notes](docs/owner_notes/2026-12-15_battle_houses.md)):** four double battles at 42–43 (BEAUTY CORAL, BUG CATCHER SILAS, HIKER CLIFF, COOLTRAINER RAINA), the ¥100 cashier, FLAME ORB prize, MOOMOO MILK for rematches, and a YOUNGSTER with his RATTATA. *Tested and working (owner, 21 December).*
 - **FACADE (21 December, owner):** a burn no longer halves its damage. *Not yet tested.*

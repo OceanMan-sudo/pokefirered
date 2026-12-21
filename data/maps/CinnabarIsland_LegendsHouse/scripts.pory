@@ -1,2 +1,103 @@
-# Basic house for now. Planned: the legends quest (docs/owner_notes/2026-12-21_cinnabar.md)
+# Legends quest (owner's design, 21 December 2026): docs/owner_notes/2026-12-21_cinnabar.md
 mapscripts CinnabarIsland_LegendsHouse_MapScripts {}
+
+# The collector never asks for anything. Each legendary bird the POKeDEX has as caught earns its TM once;
+# after all three he trades the CHARIZARD CARD for the MEWTWO CARD (Route 5 card shop quest).
+# VAR_TEMP_1 is 1 if he has given a TM during this talk.
+script CinnabarIsland_LegendsHouse_EventScript_Collector {
+    lock
+    faceplayer
+    setvar(VAR_TEMP_1, 0)
+    if (flag(FLAG_TRADED_MEWTWO_CARD)) {
+        msgbox(format("I once believed that to own a thing was to understand it.\pYou have made me less certain.\pDo visit again.", 200))
+        release
+        end
+    }
+    if (!flag(FLAG_MET_LEGENDS_COLLECTOR)) {
+        msgbox(format("Ah, a visitor. Do come in. Few people find their way to my door.\pI am a collector. Not of trinkets, you understand.\pI collect things the world has only one of.", 200))
+        setflag(FLAG_MET_LEGENDS_COLLECTOR)
+    }
+    if (!flag(FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR)) {
+        setvar(VAR_0x8004, SPECIES_ZAPDOS)
+        specialvar(VAR_RESULT, IsSpeciesCaught)
+        if (var(VAR_RESULT) == TRUE) {
+            msgbox(format("Oh! You've captured ZAPDOS? The thunder itself, resting in your hands…\pAnd yet the sky has not fallen. How fascinating.\pTake this. A storm should have its voice.", 200))
+            checkitemspace(ITEM_TM24, 1)
+            if (var(VAR_RESULT) == FALSE) {
+                goto(CinnabarIsland_LegendsHouse_EventScript_BagFull)
+            }
+            giveitem(ITEM_TM24, 1)
+            setflag(FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR)
+            setvar(VAR_TEMP_1, 1)
+        }
+    }
+    if (!flag(FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR)) {
+        setvar(VAR_0x8004, SPECIES_ARTICUNO)
+        specialvar(VAR_RESULT, IsSpeciesCaught)
+        if (var(VAR_RESULT) == TRUE) {
+            msgbox(format("Oh! You've captured ARTICUNO? I felt the air grow still, but I never imagined…\pSuch elegance is wasted on those who only feel the cold.\pTake this. You have earned a piece of winter.", 200))
+            checkitemspace(ITEM_TM13, 1)
+            if (var(VAR_RESULT) == FALSE) {
+                goto(CinnabarIsland_LegendsHouse_EventScript_BagFull)
+            }
+            giveitem(ITEM_TM13, 1)
+            setflag(FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR)
+            setvar(VAR_TEMP_1, 1)
+        }
+    }
+    if (!flag(FLAG_GOT_TM35_FROM_LEGENDS_COLLECTOR)) {
+        setvar(VAR_0x8004, SPECIES_MOLTRES)
+        specialvar(VAR_RESULT, IsSpeciesCaught)
+        if (var(VAR_RESULT) == TRUE) {
+            msgbox(format("Oh! You've captured MOLTRES? So that is why the mountain has gone quiet.\pMost who reach for a flame are burned by it. You were not.\pTake this, and keep it burning.", 200))
+            checkitemspace(ITEM_TM35, 1)
+            if (var(VAR_RESULT) == FALSE) {
+                goto(CinnabarIsland_LegendsHouse_EventScript_BagFull)
+            }
+            giveitem(ITEM_TM35, 1)
+            setflag(FLAG_GOT_TM35_FROM_LEGENDS_COLLECTOR)
+            setvar(VAR_TEMP_1, 1)
+        }
+    }
+    if (flag(FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR) && flag(FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR) && flag(FLAG_GOT_TM35_FROM_LEGENDS_COLLECTOR)) {
+        goto(CinnabarIsland_LegendsHouse_EventScript_AllThree)
+    }
+    if (flag(FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR) || flag(FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR) || flag(FLAG_GOT_TM35_FROM_LEGENDS_COLLECTOR)) {
+        msgbox(format("Can you feel it? The scales have tipped.\pNature does not care for an unfinished set. Nor do I.", 200))
+    } else {
+        msgbox(format("Listen to this island. Fire sleeps beneath it. Ice drifts in the sea to the east. And beyond, thunder strikes.\pThree powers, each holding the others in place.\pTake one away, and what becomes of the other two? I often wonder.", 200))
+    }
+    release
+    end
+}
+
+script CinnabarIsland_LegendsHouse_EventScript_BagFull {
+    msgbox(format("Ah. Your BAG is full. Make room, and return to me.", 200))
+    release
+    end
+}
+
+# He says nothing about wanting a card unless the player is carrying the MEWTWO CARD
+script CinnabarIsland_LegendsHouse_EventScript_AllThree {
+    checkitem(ITEM_MEWTWO_CARD, 1)
+    copyvar(VAR_TEMP_2, VAR_RESULT)
+    if (var(VAR_TEMP_1) == 1 || var(VAR_TEMP_2) == FALSE) {
+        msgbox(format("Thunder, fire and ice, all with one TRAINER.\pI spent a lifetime and a fortune, and you simply walked out and met them.\pMy collection feels smaller today. How curious.", 200))
+    }
+    if (var(VAR_TEMP_2) == FALSE) {
+        release
+        end
+    }
+    msgbox(format("Wait. That card you carry… May I?\pMEWTWO. Not born of nature's balance, but made in defiance of it.\pIn all my years, I have never held one.\pI have something of greater rarity.\pIn honor of your achievements, I would consider parting with this card…\pWould you consider a trade?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Of course. I would not part with it either.", 200))
+        release
+        end
+    }
+    removeitem(ITEM_MEWTWO_CARD, 1)
+    giveitem(ITEM_CHARIZARD_CARD, 1)
+    setflag(FLAG_TRADED_MEWTWO_CARD)
+    msgbox(format("Then it is done. Treat it well.\pI have never parted with a piece of my collection before.", 200))
+    release
+    end
+}

@@ -2,12 +2,17 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x113` and up (0x10A–0x10E taken 19 December, 0x10F–0x111 on 21 December) (check before using them); `VAR_0x4099` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x118` and up (0x10A–0x10E taken 19 December, 0x10F–0x111 on 21 December) (check before using them); `VAR_0x4099` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x113 | `FLAG_MET_LEGENDS_COLLECTOR` (was `FLAG_0x113`) | Cinnabar legends house collector: introduction heard (21 December) |
+| 0x114 | `FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x114`) | Cinnabar legends house collector: gave THUNDERBOLT for ZAPDOS (21 December) |
+| 0x115 | `FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x115`) | Cinnabar legends house collector: gave ICE BEAM for ARTICUNO (21 December) |
+| 0x116 | `FLAG_GOT_TM35_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x116`) | Cinnabar legends house collector: gave FLAMETHROWER for MOLTRES (21 December) |
+| 0x117 | `FLAG_TRADED_MEWTWO_CARD` (was `FLAG_0x117`) | Cinnabar legends house collector: traded the CHARIZARD CARD for the MEWTWO CARD (21 December) |
 | 0x112 | `FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE` (was `FLAG_0x112`) | Cinnabar Battle House prize given; opens rematches there (21 December) |
 | 0x10F | `FLAG_SEAFOAM_SUB_ZERO_INTRO` (was `FLAG_0x10F`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |
 | 0x110 | `FLAG_GOT_TM14_FROM_SUB_ZERO` (was `FLAG_0x110`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |

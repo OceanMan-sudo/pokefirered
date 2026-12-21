@@ -86,7 +86,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM10 | HIDDEN POWER | Viridian City House Of Nuzlocke (given or found (script)) |
 | TM11 | SUNNY DAY | Cerulean City (item ball) |
 | TM12 | TAUNT | Rocket Hideout B2F (item ball) |
-| TM13 | ICE BEAM | **nowhere yet** |
+| TM13 | ICE BEAM | Cinnabar Island Legends House (given or found (script)) |
 | TM14 | BLIZZARD | Seafoam Islands B4F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
@@ -97,7 +97,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM21 | POISON JAB | Rocket Hideout B3F (item ball) |
 | TM22 | SOLARBEAM | Pokemon Mansion B1F (item ball) |
 | TM23 | IRON TAIL | Rock Tunnel 1F (item ball) |
-| TM24 | THUNDERBOLT | **nowhere yet** |
+| TM24 | THUNDERBOLT | Cinnabar Island Legends House (given or found (script)) |
 | TM25 | THUNDER | Power Plant Roof (item ball) |
 | TM26 | EARTHQUAKE | Viridian City Gym (given or found (script)) |
 | TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) |
@@ -108,7 +108,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | Celadon City Department Store Roof (given or found (script)) |
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) |
-| TM35 | FLAMETHROWER | **nowhere yet** |
+| TM35 | FLAMETHROWER | Cinnabar Island Legends House (given or found (script)) |
 | TM36 | SLUDGE BOMB | Safari Zone East (item ball) |
 | TM37 | SANDSTORM | Rock Tunnel 1F (item ball); Victory Road 2F (item ball) |
 | TM38 | FIRE BLAST | Cinnabar Island Gym (given or found (script)) |

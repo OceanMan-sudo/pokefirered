@@ -2142,3 +2142,16 @@ static const struct SpriteFrameImage sPicTable_Ditto[] = {
     overworld_frame(gObjectEventPic_Ditto, 4, 4, 7),
     overworld_frame(gObjectEventPic_Ditto, 4, 4, 8),
 };
+
+// Standing only: no walking frames (like LANCE)
+static const struct SpriteFrameImage sPicTable_LegendsCollector[] = {
+    overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 0),
+    overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 1),
+    overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 2),
+    overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 0),
+    overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 0),
+    overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 1),
+    overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 1),
+    overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 2),
+    overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 2),
+};
