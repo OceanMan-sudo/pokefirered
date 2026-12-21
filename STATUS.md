@@ -7,7 +7,7 @@
 | Item | State |
 |---|---|
 | Current focus | **Seafoam Islands done** (21 December, all tested by the owner: wild tables, items, ARTICUNO boss battle with locked hail and its platform scene, four trainers; ZAPDOS's rain locked too; [CHANGELOG](CHANGELOG.md#still-to-test)). **Now: Cinnabar Island**, new houses and the Battle House built 21 December, to test. Next there: BLAINE ([TODO](TODO.md#next-up-version-1-in-play-order)). |
-| Reminders | Owner's 12 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
+| Reminders | Owner's 13 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL, AUTO FAST SURF and TRICK and TAILWIND in the prize room (20 December) ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Seafoam Islands** (wild Pokémon, items, ARTICUNO boss, trainers): tested by the owner 21 December |
 
