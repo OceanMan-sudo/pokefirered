@@ -148,6 +148,18 @@ def main(outdir):
     os.makedirs(outdir, exist_ok=True)
     for name, room in ROOMS.items():
         m, objects, doors = paint(room['grid'], room.get('doors', ()), room.get('north', ()))
+        if 'paste' in room:                     # a block copied from an original map
+            lay, sx, sy, w, h, gx, gy = room['paste']; src = A.load(lay)
+            for dy in range(h):
+                for dx in range(w):
+                    v = src[sy + dy][sx + dx]
+                    m[gy + 2 + dy][gx + 2 + dx] = room.get('paste_map', {}).get(v, v)
+        if room.get('water_sides'):             # still water against the side walls gets its edge pieces
+            for y, r in enumerate(m):
+                if r[2] == WATER: r[2] = 0x112A
+                if r[-3] == WATER: r[-3] = 0x112C
+            for y, r in enumerate(m):
+                if r[-3] == 0x112B: r[-3] = 0x112C
         blockers = {p for p, k in objects.items() if k not in ('landing',)}
         gates = {p for p, k in objects.items() if k == 'warrior'}
         start = room.get('start') or doors[0]

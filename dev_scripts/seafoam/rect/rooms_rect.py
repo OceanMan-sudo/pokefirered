@@ -65,22 +65,25 @@ ROOMS['B2F'] = dict(grid=[
     'U.######',
 ], start=(0, 7), thin=([(1, 6)], (6, 2), (2, 4)))
 
-# B3F: river bands (owner, 21 December: the first version let you surf
-# anywhere). Every row of water is a current, alternating left and right, so
-# you only get control where a current stops you: at a wall, a rock, a still
-# eddy or land. Found by search: 16 moves to the island (warrior, ladder),
-# DIVE BALL and BIG PEARL on rocks in the bottom band (12 and 10 moves).
+# B3F: the owner's island puzzle (21 December): a 3x3 grid of islands joined
+# by one-way currents; the corners between islands are rocks in the water.
+#   START -> A -> B -> E -> C;  C -> A (back up), C -> D (item; D -> START),
+#   C -> G;  G -> F (item; F -> D);  G -> EXIT (warrior, ladder down).
+#   No way between E and EXIT.
 ROOMS['B3F'] = dict(grid=[
-    'U.<<<<<<<<<W<<<<',
-    '..>>>>>>>>>>W>>>',
-    '<<<<<<<<W<<<<<<<',
-    '>>>>>>>W>RR>>>>>',
-    '<<<W<<<<<RR<<<<<',
-    '>>>RR>>>>>>>W>>>',
-    '<<<RR<<<<<<<WW<<',
-    '>>>W>>>>>>>WK..>',
-    '<<<<<W<<<<<<..L<',
-    '>>>o>>W>>o>>>>>W',
+    'U...>>....>>....',
+    '....>>....>>....',
+    '....>>....>>....',
+    '^^^^RR^^^^RRvvvv',
+    '^^^^RR^^^^RRvvvv',
+    '....<<....<<....',
+    '.o..<<....<<....',
+    '....<<....<<....',
+    '^^^^RRvvvvRRRRRR',
+    '^^^^RRvvvvRRRRRR',
+    '....<<....>>....',
+    '.o..<<....>>.K..',
+    '....<<....>>...L',
 ], start=(0, 0))
 
 ROOMS['B4F'] = dict(grid=[
@@ -108,17 +111,25 @@ ROOMS['B5F'] = dict(grid=[
     '##.....##',
 ], doors=[4], north=[4])
 
-# B6F: ARTICUNO on an island surrounded by water; enter from the south.
+# B6F: ARTICUNO on a raised platform (owner, 21 December: elevated) in a
+# pool; the platform, its stairs and the brown-edged water round it are copied
+# from the original B4F, where ARTICUNO stood. Enter from the south and surf up.
 ROOMS['B6F'] = dict(grid=[
-    'WWWWWWWWWWW',
-    'WWWW...WWWW',
-    'WWW..A..WWW',
-    'WWWW...WWWW',
-    'WWWWWWWWWWW',
-    'WWWWWWWWWWW',
-    '...........',
-    '...........',
-], doors=[5])
+    'WWWWWWWWWWWWWWW',
+    'WWWWWWWAWWWWWWW',
+    'WWWWWWWWWWWWWWW',
+    'WWWWWWWWWWWWWWW',
+    'WWWWWWWWWWWWWWW',
+    'WWWWWWWWWWWWWWW',
+    'WWWWWWWWWWWWWWW',
+    '...............',
+    '...............',
+], doors=[7], paste=('LAYOUT_SEAFOAM_ISLANDS_B4F', 3, 1, 15, 5, 0, 0),
+   # the original's water there is current; swap in the same shapes of still water
+   # (the edge pieces of B4F's still pool): corners, top edge, sides, middle
+   paste_map={0x1310: 0x1120, 0x1311: 0x1123, 0x1312: 0x1121, 0x1313: 0x112A, 0x130C: 0x112B,
+              0x1314: 0x112C, 0x1315: 0x112B, 0x1317: 0x1123, 0x1316: 0x112B},
+   water_sides=True)
 
 ROOMS['PIT'] = dict(grid=[
     '........',
