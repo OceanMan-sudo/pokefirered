@@ -51,8 +51,10 @@
 | Pokémon Tower 3F | Grass | 15–20 | 20% |
 | Rock Tunnel 1F | Grass | 17–20 | 20% |
 | Rock Tunnel B1F | Grass | 17–20 | 20% |
-| Seafoam Islands 1F | Grass | 22–26 | 24% |
-| Seafoam Islands B1F | Grass | 22–26 | 24% |
+| Seafoam Islands 1F | Grass | 28–32 | 20% |
+| Seafoam Islands B1F | Grass | 28–32 | 20% |
+| Seafoam Islands B2F | Grass | 28–32 | 20% |
+| Seafoam Islands B3F | Grass | 28–32 | 20% |
 | Six Island Altering Cave | Grass | 6–16 | 100% |
 
 ## Level-up moves

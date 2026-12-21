@@ -27,9 +27,11 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Seafoam Islands B2F | Grass | 28–32 | 20% |
-| Seafoam Islands B3F | Grass | 24–32 | 50% |
-| Seafoam Islands B4F | Grass | 32 | 30% |
+| Seafoam Islands 1F | Grass | 34–38 | 10% |
+| Seafoam Islands B1F | Grass | 34–38 | 10% |
+| Seafoam Islands B2F | Grass | 34–38 | 10% |
+| Seafoam Islands B3F | Grass | 34–38 | 10% |
+| Seafoam Islands B4F | Grass | 34–38 | 30% |
 
 - In-game trade for Farfetch'd
 

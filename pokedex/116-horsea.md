@@ -80,10 +80,10 @@
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
 | Safari Zone West | Good Rod | 20–30 | 20% |
-| Seafoam Islands B3F | Good Rod | 5–15 | 60% |
-| Seafoam Islands B3F | Super Rod | 15–30 | 80% |
-| Seafoam Islands B4F | Good Rod | 5–15 | 60% |
-| Seafoam Islands B4F | Super Rod | 15–30 | 80% |
+| Seafoam Islands B3F | Good Rod | 20–25 | 20% |
+| Seafoam Islands B3F | Super Rod | 25–40 | 40% |
+| Seafoam Islands B4F | Good Rod | 20–25 | 20% |
+| Seafoam Islands B4F | Super Rod | 25–40 | 40% |
 | Seven Island Tanoby Ruins | Good Rod | 5–15 | 80% |
 | Seven Island Tanoby Ruins | Super Rod | 15–25 | 40% |
 | Seven Island Trainer Tower | Good Rod | 5–15 | 80% |

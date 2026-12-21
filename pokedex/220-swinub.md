@@ -29,9 +29,10 @@
 |---|---|---|---|
 | Four Island Icefall Cave 1F | Grass | 23–31 | 50% |
 | Four Island Icefall Cave B1F | Grass | 23–31 | 50% |
-| Seafoam Islands 1F | Grass | 29–31 | 30% |
-| Seafoam Islands B1F | Grass | 29–31 | 30% |
-| Seafoam Islands B2F | Grass | 29–32 | 30% |
+| Seafoam Islands 1F | Grass | 30–34 | 30% |
+| Seafoam Islands B1F | Grass | 30–34 | 30% |
+| Seafoam Islands B2F | Grass | 30–34 | 30% |
+| Seafoam Islands B3F | Grass | 30–34 | 30% |
 
 ## Level-up moves
 

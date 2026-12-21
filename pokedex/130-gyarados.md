@@ -58,8 +58,6 @@
 | Route 4 | Super Rod | 15–25 | 15% |
 | Route 6 | Super Rod | 15–25 | 15% |
 | S.S. Anne Exterior | Super Rod | 15–25 | 15% |
-| Seafoam Islands B3F | Super Rod | 15–35 | 16% |
-| Seafoam Islands B4F | Super Rod | 15–35 | 16% |
 | Seven Island Tanoby Ruins | Super Rod | 15–25 | 15% |
 | Seven Island Trainer Tower | Super Rod | 15–25 | 15% |
 | Six Island Green Path | Super Rod | 15–25 | 15% |

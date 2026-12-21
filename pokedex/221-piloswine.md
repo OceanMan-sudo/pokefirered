@@ -27,9 +27,10 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Seafoam Islands 1F | Grass | 30–33 | 5% |
-| Seafoam Islands B1F | Grass | 30–33 | 5% |
-| Seafoam Islands B3F | Grass | 30 | 20% |
+| Seafoam Islands 1F | Grass | 36–38 | 10% |
+| Seafoam Islands B1F | Grass | 36–38 | 10% |
+| Seafoam Islands B2F | Grass | 36–38 | 10% |
+| Seafoam Islands B3F | Grass | 36–38 | 10% |
 
 ## Level-up moves
 

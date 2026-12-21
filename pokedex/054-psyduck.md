@@ -77,8 +77,8 @@
 | Safari Zone East | Surfing | 20–30 | 20% |
 | Safari Zone North | Surfing | 20–30 | 20% |
 | Safari Zone West | Surfing | 20–30 | 20% |
-| Seafoam Islands B3F | Super Rod | 15–25 | 4% |
-| Seafoam Islands B4F | Super Rod | 15–25 | 4% |
+| Seafoam Islands B3F | Old Rod | 5–20 | 30% |
+| Seafoam Islands B4F | Old Rod | 5–20 | 30% |
 | Seven Island Sevault Canyon Entrance | Grass | 41 | 5% |
 | Seven Island Tanoby Ruins | Super Rod | 25–35 | 1% |
 | Seven Island Trainer Tower | Super Rod | 25–35 | 1% |

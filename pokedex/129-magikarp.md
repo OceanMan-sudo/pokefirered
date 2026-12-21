@@ -64,8 +64,6 @@
 | Safari Zone East | Old Rod | 5–15 | 100% |
 | Safari Zone North | Old Rod | 5–15 | 100% |
 | Safari Zone West | Old Rod | 5–15 | 100% |
-| Seafoam Islands B3F | Good Rod | 5–15 | 20% |
-| Seafoam Islands B4F | Good Rod | 5–15 | 20% |
 | Seven Island Tanoby Ruins | Good Rod | 5–15 | 20% |
 | Seven Island Trainer Tower | Good Rod | 5–15 | 20% |
 | Six Island Green Path | Good Rod | 5–15 | 20% |

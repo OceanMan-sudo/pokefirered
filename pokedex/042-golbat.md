@@ -49,8 +49,12 @@
 | Four Island Icefall Cave B1F | Grass | 45–48 | 25% |
 | Four Island Icefall Cave Back | Grass | 45–48 | 25% |
 | Four Island Icefall Cave Entrance | Grass | 45–48 | 25% |
-| Seafoam Islands 1F | Grass | 26–30 | 11% |
-| Seafoam Islands B1F | Grass | 26–30 | 11% |
+| Seafoam Islands 1F | Grass | 34–38 | 20% |
+| Seafoam Islands B1F | Grass | 34–38 | 20% |
+| Seafoam Islands B2F | Grass | 34–38 | 20% |
+| Seafoam Islands B3F | Grass | 34–38 | 20% |
+| Seafoam Islands B3F | Surfing | 34–38 | 20% |
+| Seafoam Islands B4F | Surfing | 34–38 | 20% |
 | Victory Road 1F | Grass | 38–44 | 15% |
 | Victory Road 2F | Grass | 38–44 | 15% |
 

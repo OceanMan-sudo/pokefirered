@@ -29,8 +29,7 @@ Does not evolve.
 |---|---|---|---|
 | Four Island Icefall Cave 1F | Grass | 30 | 5% |
 | Four Island Icefall Cave B1F | Grass | 30 | 5% |
-| Seafoam Islands B3F | Grass | 32 | 10% |
-| Seafoam Islands B4F | Grass | 24–32 | 50% |
+| Seafoam Islands B4F | Grass | 34–38 | 50% |
 
 - Celadon Game Corner prize: 500 coins, level 30 (one only)
 

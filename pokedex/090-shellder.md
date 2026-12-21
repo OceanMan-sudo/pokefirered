@@ -38,8 +38,12 @@
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
 | Safari Zone West | Good Rod | 20–30 | 20% |
-| Seafoam Islands B3F | Surfing | 25–35 | 40% |
-| Seafoam Islands B4F | Surfing | 25–35 | 40% |
+| Seafoam Islands B3F | Good Rod | 20–25 | 20% |
+| Seafoam Islands B3F | Super Rod | 25–40 | 40% |
+| Seafoam Islands B3F | Surfing | 30–37 | 20% |
+| Seafoam Islands B4F | Good Rod | 20–25 | 20% |
+| Seafoam Islands B4F | Super Rod | 25–40 | 40% |
+| Seafoam Islands B4F | Surfing | 30–37 | 20% |
 | Vermilion City | Super Rod | 15–25 | 40% |
 
 ## Level-up moves

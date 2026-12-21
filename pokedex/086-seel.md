@@ -33,11 +33,10 @@
 | Four Island Icefall Cave Entrance | Grass | 43–47 | 40% |
 | Four Island Icefall Cave Entrance | Surfing | 5–35 | 40% |
 | Route 20 | Surfing | 30–40 | 20% |
-| Seafoam Islands 1F | Grass | 27–28 | 30% |
-| Seafoam Islands B1F | Grass | 27–28 | 30% |
-| Seafoam Islands B2F | Grass | 30 | 30% |
-| Seafoam Islands B3F | Surfing | 25–30 | 20% |
-| Seafoam Islands B4F | Surfing | 25–30 | 20% |
+| Seafoam Islands B3F | Good Rod | 20–25 | 60% |
+| Seafoam Islands B3F | Surfing | 30–37 | 40% |
+| Seafoam Islands B4F | Good Rod | 20–25 | 60% |
+| Seafoam Islands B4F | Surfing | 30–37 | 40% |
 
 - In-game trade for Marill
 - In-game trade for Ponyta

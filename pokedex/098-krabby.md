@@ -41,8 +41,6 @@
 | Route 24 | Good Rod | 5–15 | 20% |
 | Route 4 | Good Rod | 5–15 | 20% |
 | S.S. Anne Exterior | Good Rod | 5–15 | 20% |
-| Seafoam Islands B3F | Good Rod | 5–15 | 20% |
-| Seafoam Islands B4F | Good Rod | 5–15 | 20% |
 | Vermilion City | Good Rod | 5–15 | 20% |
 
 ## Level-up moves

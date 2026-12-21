@@ -36,6 +36,8 @@
 | Safari Zone North | Surfing | 30–35 | 5% |
 | Safari Zone West | Super Rod | 30–35 | 5% |
 | Safari Zone West | Surfing | 30–35 | 5% |
+| Seafoam Islands B3F | Super Rod | 50 | 1% |
+| Seafoam Islands B4F | Super Rod | 50 | 1% |
 
 ## Level-up moves
 
