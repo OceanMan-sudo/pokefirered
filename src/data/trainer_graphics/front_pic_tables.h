@@ -154,6 +154,8 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     {.size = 8, .y_offset = 0}, // JESSIE_AND_JAMES
     {.size = 8, .y_offset = 0}, // BUTCH_AND_CASSIDY
     {.size = 8, .y_offset = 0}, // KUNOICHI_JANINE
+    {.size = 8, .y_offset = 0}, // LIN_KUEI
+    {.size = 8, .y_offset = 0}, // GRANDMASTER
 };
 
 const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
@@ -312,6 +314,8 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(JESSIE_AND_JAMES, gTrainerFrontPic_JessieAndJames, 0x800),
     TRAINER_SPRITE(BUTCH_AND_CASSIDY, gTrainerFrontPic_ButchAndCassidy, 0x800),
     TRAINER_SPRITE(KUNOICHI_JANINE, gTrainerFrontPic_KunoichiJanine, 0x800),
+    TRAINER_SPRITE(LIN_KUEI, gTrainerFrontPic_LinKuei, 0x800),
+    TRAINER_SPRITE(GRANDMASTER, gTrainerFrontPic_Grandmaster, 0x800),
 };
 
 const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
@@ -470,4 +474,6 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(JESSIE_AND_JAMES, gTrainerPalette_JessieAndJames),
     TRAINER_PAL(BUTCH_AND_CASSIDY, gTrainerPalette_ButchAndCassidy),
     TRAINER_PAL(KUNOICHI_JANINE, gTrainerPalette_KunoichiJanine),
+    TRAINER_PAL(LIN_KUEI, gTrainerPalette_LinKuei),
+    TRAINER_PAL(GRANDMASTER, gTrainerPalette_Grandmaster),
 };

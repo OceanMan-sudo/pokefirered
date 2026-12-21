@@ -141,6 +141,7 @@ static const u8 sText_BossIntro[] = _("The wild {B_OPPONENT_MON1_NAME} is\noverf
 static const u8 sText_BossStatsRose[] = _("{B_ATK_NAME_WITH_PREFIX}'s stats\nrose sharply!");
 static const u8 sText_BossExhausted[] = _("The wild {B_OPPONENT_MON1_NAME} is\nexhausted!");
 static const u8 sText_BossThrowBall[] = _("It can't fight any longer!");
+static const u8 sText_SubZeroHail[] = _("The air turns bitter cold…\pSUB-ZERO has summoned\na blizzard!");
 static const u8 sText_BossTooExhausted[] = _("{B_ATK_NAME_WITH_PREFIX} is too\nexhausted to move!");
 static const u8 sText_PkmnUsedSafeguard[] = _("{B_DEF_NAME_WITH_PREFIX}'s party is protected\nby SAFEGUARD!");
 static const u8 sText_PkmnSafeguardExpired[] = _("{B_ATK_PREFIX3}'s party is no longer\nprotected by SAFEGUARD!");
@@ -919,6 +920,7 @@ const u8 *const gBattleStringsTable[BATTLESTRINGS_COUNT - BATTLESTRINGS_TABLE_ST
     [STRINGID_BOSSEXHAUSTED - BATTLESTRINGS_TABLE_START]                 = sText_BossExhausted,
     [STRINGID_BOSSTHROWBALL - BATTLESTRINGS_TABLE_START]                 = sText_BossThrowBall,
     [STRINGID_BOSSTOOEXHAUSTED - BATTLESTRINGS_TABLE_START]              = sText_BossTooExhausted,
+    [STRINGID_SUBZEROHAIL - BATTLESTRINGS_TABLE_START]                   = sText_SubZeroHail,
 };
 
 const u16 gMissStringIds[] =

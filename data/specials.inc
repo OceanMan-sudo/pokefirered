@@ -505,4 +505,5 @@ gSpecials::
 	def_special WonderTrade_Finish
 	def_special DoScriptedThunderFlash
 	def_special SetWildMonMovesFromVars
+	def_special SpawnSmokeAtObject
 gSpecialsEnd::

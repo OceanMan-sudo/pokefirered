@@ -60,6 +60,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Janine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SafariNephew;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Girafarig;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_NinjaBoy;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LinKueiWarrior;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LinKueiGrandmaster;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ditto;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Octillery;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Flareon;
@@ -369,4 +371,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_GIRAFARIG]               = &gObjectEventGraphicsInfo_Girafarig,
     [OBJ_EVENT_GFX_NINJA_BOY]               = &gObjectEventGraphicsInfo_NinjaBoy,
     [OBJ_EVENT_GFX_DITTO]                   = &gObjectEventGraphicsInfo_Ditto,
+    [OBJ_EVENT_GFX_LIN_KUEI_WARRIOR]        = &gObjectEventGraphicsInfo_LinKueiWarrior,
+    [OBJ_EVENT_GFX_LIN_KUEI_GRANDMASTER]    = &gObjectEventGraphicsInfo_LinKueiGrandmaster,
 };

@@ -4455,6 +4455,12 @@ BattleScript_IgnoresAndUsesRandomMove::
 	waitmessage B_WAIT_TIME_LONG
 	jumptocalledmove 0
 @ Boss battles (FLAG_BOSS_BATTLE; IsBossBattle in src/battle_util.c)
+BattleScript_SubZeroHail::
+	playanimation_var BS_ATTACKER, sB_ANIM_ARG1
+	printstring STRINGID_SUBZEROHAIL
+	waitmessage B_WAIT_TIME_LONG
+	end3
+
 BattleScript_BossIntro::
 	printstring STRINGID_BOSSINTRO
 	waitmessage B_WAIT_TIME_LONG

@@ -107,4 +107,6 @@ const u8 gTrainerClassNames[][13] = {
     [TRAINER_CLASS_LADY]                = _("LADY"),
     [TRAINER_CLASS_PAINTER]             = _("PAINTER"),
     [TRAINER_CLASS_POLICEMAN]           = _("POLICEMAN"),
+    [TRAINER_CLASS_LIN_KUEI]            = _("LIN KUEI"),
+    [TRAINER_CLASS_GRANDMASTER]         = _("GRANDMASTER"),
 };

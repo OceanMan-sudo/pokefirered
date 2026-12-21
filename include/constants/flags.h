@@ -286,8 +286,8 @@
 #define FLAG_TUTOR_POWER_GEM     0x10C // was FLAG_0x10C: the Strange Cave HIKER has taught POWER GEM; unlocks it at the Game Corner prize room
 #define FLAG_TUTOR_SCORCH_SAND   0x10D // was FLAG_0x10D: the Route 19 beach SWIMMER has taught SCORCH SAND (19 December 2026)
 #define FLAG_ROUTE19_SCORCH_SAND_INTRO 0x10E // was FLAG_0x10E: the Route 19 SCORCH SAND tutor's first speech has been heard (19 December 2026)
-#define FLAG_0x10F               0x10F
-#define FLAG_0x110               0x110
+#define FLAG_SEAFOAM_SUB_ZERO_INTRO  0x10F // was FLAG_0x10F: Seafoam 1F opening scene seen (21 December 2026)
+#define FLAG_GOT_TM14_FROM_SUB_ZERO  0x110 // was FLAG_0x110: GRANDMASTER SUB-ZERO gave TM14 BLIZZARD
 #define FLAG_0x111               0x111
 #define FLAG_0x112               0x112
 #define FLAG_0x113               0x113

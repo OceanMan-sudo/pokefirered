@@ -2142,3 +2142,29 @@ static const struct SpriteFrameImage sPicTable_Ditto[] = {
     overworld_frame(gObjectEventPic_Ditto, 4, 4, 7),
     overworld_frame(gObjectEventPic_Ditto, 4, 4, 8),
 };
+
+static const struct SpriteFrameImage sPicTable_LinKueiWarrior[] = {
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 0),
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 1),
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 2),
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 3),
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 4),
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 5),
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 6),
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 7),
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 8),
+    overworld_frame(gObjectEventPic_LinKueiWarrior, 2, 4, 9),
+};
+
+static const struct SpriteFrameImage sPicTable_LinKueiGrandmaster[] = {
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 0),
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 1),
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 2),
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 3),
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 4),
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 5),
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 6),
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 7),
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 8),
+    overworld_frame(gObjectEventPic_LinKueiGrandmaster, 2, 4, 9),
+};

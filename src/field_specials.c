@@ -2944,3 +2944,24 @@ void SetWildMonMovesFromVars(void)
     SetMonMoveSlot(&gEnemyParty[0], gSpecialVar_0x8006, 2);
     SetMonMoveSlot(&gEnemyParty[0], gSpecialVar_0x8007, 3);
 }
+
+// A puff of dust on the object with local ID VAR_0x8004 and the squares either side of it (the LIN KUEI
+// warriors vanish in smoke, Seafoam Islands, 21 December 2026)
+void SpawnSmokeAtObject(void)
+{
+    u8 objectEventId;
+    s32 i;
+    struct ObjectEvent *object;
+
+    if (TryGetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId))
+        return;
+    object = &gObjectEvents[objectEventId];
+    for (i = -1; i <= 1; i++)
+    {
+        gFieldEffectArguments[0] = object->currentCoords.x + i;
+        gFieldEffectArguments[1] = object->currentCoords.y;
+        gFieldEffectArguments[2] = object->currentElevation;
+        gFieldEffectArguments[3] = gSprites[object->spriteId].oam.priority;
+        FieldEffectStart(FLDEFF_DUST);
+    }
+}

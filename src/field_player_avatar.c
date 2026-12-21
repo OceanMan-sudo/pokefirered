@@ -1,4 +1,5 @@
 #include "global.h"
+#include "constants/region_map_sections.h"
 #include "gflib.h"
 #include "bike.h"
 #include "event_data.h"
@@ -647,6 +648,10 @@ static bool8 TryPushBoulder(s16 x, s16 y, u8 direction)
         return FALSE;
 
     if (gObjectEvents[objectEventId].graphicsId != OBJ_EVENT_GFX_PUSHABLE_BOULDER)
+        return FALSE;
+
+    // Seafoam Islands (21 December 2026): only the LIN KUEI push the boulders in, when beaten
+    if (gMapHeader.regionMapSectionId == MAPSEC_SEAFOAM_ISLANDS)
         return FALSE;
 
     x = gObjectEvents[objectEventId].currentCoords.x;

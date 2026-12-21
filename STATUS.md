@@ -1,12 +1,12 @@
 # STATUS.md — where things stand
 
-**Last updated:** 21 December 2026 (Seafoam back to the original rooms; ARTICUNO's room). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 21 December 2026 (Seafoam LIN KUEI warriors and SUB-ZERO). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Seafoam Islands rework** (21 December): the ice-gauntlet rooms were dropped and Seafoam is FireRed's original rooms again; the LIN KUEI push the boulders in when beaten (four warriors, 1F-B3F), SUB-ZERO's opening plays at either entrance, he waits on ARTICUNO's old B4F platform beside a ladder down to ARTICUNO's new room (B5F). Rooms, ladder and ARTICUNO's move are in the game; **next: warriors, boulder pushes, SUB-ZERO's scenes and battle**, then the owner's item swaps. [Plan](docs/owner_notes/2026-12-20_seafoam_lin_kuei.md). |
+| Current focus | **Seafoam Islands rework** (21 December): FireRed's original rooms; four LIN KUEI warriors (1F-B3F) shove the boulders in when beaten, SUB-ZERO's opening plays at either door, his B4F battle has locked hail and gives TM14, and a ladder beside him leads to ARTICUNO's room (B5F). All in the game and builds cleanly; **next: the owner plays it** ([steps](TODO.md#waiting-to-be-tested)), then ARTICUNO's boss battle, the Mansion TM14's replacement and the item swaps. [Plan](docs/owner_notes/2026-12-20_seafoam_lin_kuei.md). |
 | Reminders | Owner's 12 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL, AUTO FAST SURF and TRICK and TAILWIND in the prize room (20 December) ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Power Plant** (ZAPDOS roof and boss battle, ENGINEERS and POLICEMEN, OFFICER JENNY, wild levels): tested by the owner 19 December ([notes](docs/owner_notes/2026-12-17_power_plant_zapdos.md)) |

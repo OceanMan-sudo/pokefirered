@@ -172,6 +172,8 @@
 #define TRAINER_PIC_JESSIE_AND_JAMES      151 // ROOST CAFE double battle (owner's picture, 10 December 2026)
 #define TRAINER_PIC_BUTCH_AND_CASSIDY     152 // Route 18 double battle (owner's two pictures combined, 12 December 2026)
 #define TRAINER_PIC_KUNOICHI_JANINE       153 // Fuchsia City (owner's picture by SacredGBC123, 13 December 2026)
+#define TRAINER_PIC_LIN_KUEI              154 // Seafoam Islands warriors (owner's picture, 21 December 2026)
+#define TRAINER_PIC_GRANDMASTER           155 // Seafoam Islands GRANDMASTER SUB-ZERO (owner's picture, 21 December 2026)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0
@@ -294,6 +296,8 @@
 #define TRAINER_CLASS_LADY                105
 #define TRAINER_CLASS_PAINTER             106
 #define TRAINER_CLASS_POLICEMAN           107
+#define TRAINER_CLASS_LIN_KUEI            108 // Seafoam Islands (21 December 2026)
+#define TRAINER_CLASS_GRANDMASTER         109 // Seafoam Islands SUB-ZERO
 
 #define FACILITY_CLASS_AQUA_LEADER_ARCHIE     0
 #define FACILITY_CLASS_AQUA_GRUNT_M           1

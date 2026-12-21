@@ -11189,3 +11189,94 @@ static const struct TrainerMonNoItemDefaultMoves sParty_EngineerRichie[] = {
         .species = SPECIES_RAICHU,
     },
 };
+
+// Seafoam Islands LIN KUEI (owner's species and levels, moves toned down; 21 December 2026)
+static const struct TrainerMonNoItemCustomMoves sParty_LinKuei1[] = {
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_CROBAT,
+        .moves = {MOVE_AIR_SLASH, MOVE_POISON_FANG, MOVE_BITE, MOVE_HAZE},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_LinKuei2[] = {
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_SCIZOR,
+        .moves = {MOVE_METAL_CLAW, MOVE_X_SCISSOR, MOVE_BRICK_BREAK, MOVE_QUICK_ATTACK},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_LinKuei3[] = {
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_DEWGONG,
+        .moves = {MOVE_AURORA_BEAM, MOVE_SURF, MOVE_HEADBUTT, MOVE_REST},
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_JYNX,
+        .moves = {MOVE_ICE_PUNCH, MOVE_PSYCHIC, MOVE_DOUBLE_SLAP, MOVE_FAKE_TEARS},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_LinKuei4[] = {
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_HITMONCHAN,
+        .moves = {MOVE_ICE_PUNCH, MOVE_THUNDER_PUNCH, MOVE_MACH_PUNCH, MOVE_DETECT},
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_HITMONLEE,
+        .moves = {MOVE_JUMP_KICK, MOVE_BLAZE_KICK, MOVE_ROLLING_KICK, MOVE_FORESIGHT},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_GrandmasterSubZero[] = {
+    {
+        .iv = 0,
+        .lvl = 46,
+        .secondAbility = TRUE,
+        .species = SPECIES_CLOYSTER,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_IRON_DEFENSE, MOVE_BLIZZARD, MOVE_SPIKE_CANNON, MOVE_SURF},
+    },
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_DELIBIRD,
+        .heldItem = ITEM_QUICK_CLAW,
+        .moves = {MOVE_AURORA_VEIL, MOVE_BLIZZARD, MOVE_BRAVE_BIRD, MOVE_DESTINY_BOND},
+    },
+    {
+        .iv = 0,
+        .lvl = 46,
+        .species = SPECIES_PILOSWINE,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_BLIZZARD, MOVE_EARTHQUAKE, MOVE_TAKE_DOWN, MOVE_CURSE},
+    },
+    {
+        .iv = 0,
+        .lvl = 46,
+        .secondAbility = TRUE,
+        .species = SPECIES_DEWGONG,
+        .heldItem = ITEM_WIDE_LENS,
+        .moves = {MOVE_BLIZZARD, MOVE_PERISH_SONG, MOVE_SURF, MOVE_SING},
+    },
+    {
+        .iv = 0,
+        .lvl = 47,
+        .secondAbility = TRUE,
+        .species = SPECIES_SNEASEL,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_ICE_PUNCH, MOVE_NIGHT_SLASH, MOVE_BRICK_BREAK, MOVE_BLIZZARD},
+    },
+};
+

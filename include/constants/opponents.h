@@ -751,12 +751,17 @@
 #define TRAINER_POLICEMAN_ADAMUS                 745 // Power Plant (25, 8)
 #define TRAINER_POLICEMAN_ULRICH                 746 // Power Plant (46, 20)
 #define TRAINER_ENGINEER_RICHIE                  747 // Power Plant (32, 4)
+#define TRAINER_LIN_KUEI_1                       748 // Seafoam Islands 1F, added 21 December 2026
+#define TRAINER_LIN_KUEI_2                       749 // Seafoam Islands B1F
+#define TRAINER_LIN_KUEI_3                       750 // Seafoam Islands B2F
+#define TRAINER_LIN_KUEI_4                       751 // Seafoam Islands B3F
+#define TRAINER_GRANDMASTER_SUB_ZERO             752 // Seafoam Islands B4F, ARTICUNO's old platform
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is 
 //       only space for 20 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define NUM_TRAINERS                             748
+#define NUM_TRAINERS                             753
 #define MAX_TRAINERS_COUNT                       768
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

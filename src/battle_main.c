@@ -515,6 +515,8 @@ const struct TrainerMoney gTrainerMoneyTable[] =
     {TRAINER_CLASS_LADY, 50},
     {TRAINER_CLASS_PAINTER, 4},
     {TRAINER_CLASS_POLICEMAN, 6},
+    {TRAINER_CLASS_LIN_KUEI, 8},
+    {TRAINER_CLASS_GRANDMASTER, 25},
     {TRAINER_CLASS_TWINS, 3},
     {TRAINER_CLASS_YOUNG_COUPLE, 7},
     {TRAINER_CLASS_SIS_AND_BRO, 1},
@@ -3040,6 +3042,16 @@ static void TryDoEventsBeforeFirstTurn(void)
         gBattleStruct->overworldWeatherDone = TRUE;
         return;
     }
+    // GRANDMASTER SUB-ZERO summons hail that lasts the whole battle (see IsWeatherLockedBattle)
+    if (IsWeatherLockedBattle() && !(gBattleWeather & B_WEATHER_HAIL_PERMANENT))
+    {
+        gBattleWeather = B_WEATHER_HAIL_TEMPORARY | B_WEATHER_HAIL_PERMANENT;
+        gBattleScripting.animArg1 = B_ANIM_HAIL_CONTINUES;
+        gBattlerAttacker = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
+        gBattleScripting.battler = gBattlerAttacker;
+        BattleScriptPushCursorAndCallback(BattleScript_SubZeroHail);
+        return;
+    }
     // Boss battle: +2 to the boss's five stats before the first turn
     if (!gBattleStruct->bossIntroDone && IsBossBattle())
     {
@@ -3948,6 +3960,7 @@ static void HandleEndTurn_BattleWon(void)
         {
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_CHAMPION:
+        case TRAINER_CLASS_GRANDMASTER:
             PlayBGM(MUS_VICTORY_GYM_LEADER);
             break;
         case TRAINER_CLASS_BOSS:

@@ -18,6 +18,7 @@
 #include "battle_ai_script_commands.h"
 #include "constants/battle.h"
 #include "constants/moves.h"
+#include "constants/opponents.h"
 #include "constants/items.h"
 #include "constants/weather.h"
 #include "constants/abilities.h"
@@ -1910,7 +1911,7 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
                 }
                 break;
             case ABILITY_DRIZZLE:
-                if (!(gBattleWeather & B_WEATHER_RAIN))
+                if (!(gBattleWeather & B_WEATHER_RAIN) && !IsWeatherLockedBattle())
                 {
                     gBattleWeather = B_WEATHER_RAIN_TEMPORARY;
                     gWishFutureKnock.weatherDuration = 5;
@@ -1920,7 +1921,7 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
                 }
                 break;
             case ABILITY_SAND_STREAM:
-                if (!(gBattleWeather & B_WEATHER_SANDSTORM))
+                if (!(gBattleWeather & B_WEATHER_SANDSTORM) && !IsWeatherLockedBattle())
                 {
                     gBattleWeather = B_WEATHER_SANDSTORM_TEMPORARY;
                     gWishFutureKnock.weatherDuration = 5;
@@ -1930,7 +1931,7 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
                 }
                 break;
             case ABILITY_DROUGHT:
-                if (!(gBattleWeather & B_WEATHER_SUN))
+                if (!(gBattleWeather & B_WEATHER_SUN) && !IsWeatherLockedBattle())
                 {
                     gBattleWeather = B_WEATHER_SUN_TEMPORARY;
                     gWishFutureKnock.weatherDuration = 5;
@@ -3718,4 +3719,14 @@ bool8 IsBossBallBlocked(void)
 bool8 IsBossExhausted(void)
 {
     return IsBossBattle() && gBattleStruct->bossExhausted;
+}
+
+// GRANDMASTER SUB-ZERO (Seafoam Islands, 21 December 2026): he summons hail at the start of the battle
+// (TryDoEventsBeforeFirstTurn), it lasts the whole battle, and nothing can change the weather:
+// weather moves fail and Drizzle, Sand Stream and Drought do nothing.
+bool8 IsWeatherLockedBattle(void)
+{
+    return (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+        && !(gBattleTypeFlags & BATTLE_TYPE_LINK)
+        && gTrainerBattleOpponent_A == TRAINER_GRANDMASTER_SUB_ZERO;
 }
