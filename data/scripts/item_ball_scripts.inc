@@ -329,8 +329,8 @@ PokemonMansion_3F_EventScript_ItemIron::
 	finditem ITEM_IRON
 	end
 
-PokemonMansion_B1F_EventScript_ItemTM14::
-	finditem ITEM_TM14
+PokemonMansion_B1F_EventScript_ItemUltraBall::
+	finditem ITEM_ULTRA_BALL
 	end
 
 PokemonMansion_B1F_EventScript_ItemFullRestore::
@@ -521,16 +521,16 @@ SeafoamIslands_B1F_EventScript_ItemWaterStone::
 	finditem ITEM_WATER_STONE
 	end
 
-SeafoamIslands_B1F_EventScript_ItemRevive::
-	finditem ITEM_REVIVE
+SeafoamIslands_B1F_EventScript_ItemDiveBall::
+	finditem ITEM_DIVE_BALL
 	end
 
 SeafoamIslands_B2F_EventScript_ItemBigPearl::
 	finditem ITEM_BIG_PEARL
 	end
 
-SeafoamIslands_B4F_EventScript_ItemUltraBall::
-	finditem ITEM_ULTRA_BALL
+SeafoamIslands_B4F_EventScript_ItemTM14::
+	finditem ITEM_TM14
 	end
 
 FourIsland_EventScript_ItemStarPiece::
