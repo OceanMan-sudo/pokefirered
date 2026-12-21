@@ -43,7 +43,8 @@ for r,name in [(0,'warrior'),(1,'grandmaster')]:
         b[bot-3:bot+1,cols]=0
         b[bot-4:bot,cols]=np.where(seg[...,3:]>0,seg,b[bot-4:bot,cols])
         return b
-    seq=[fr[0],fr[2],M(fr[4]),fr[1],M(fr[1]),lift(fr[2],True),lift(fr[2],False),M(fr[5]),M(fr[7]),fr[0]]
+    # side frames must face west: the game flips frame 2, 7 and 8 for east (owner, 21 December: they faced east)
+    seq=[fr[0],fr[2],fr[4],fr[1],M(fr[1]),lift(fr[2],True),lift(fr[2],False),fr[5],M(fr[7]),fr[0]]
     sprites[name]=seq
 # shared palette
 allpx=np.concatenate([f[f[...,3]>0][:,:3] for s in sprites.values() for f in s]).astype(int)
@@ -88,6 +89,31 @@ for name,idxs in res.items():
     im.info['transparency']=0;im.save(f'dev_scripts/lin_kuei/out/{name}.png',transparency=0)
 prev=Image.new('RGB',(160*6,32*6*2),(120,170,120))
 for k,name in enumerate(res):
+    im=Image.open(f'dev_scripts/lin_kuei/out/{name}.png').convert('RGBA').resize((960,192),Image.NEAREST)
+    prev.paste(im,(0,k*192),im)
+prev.save('dev_scripts/lin_kuei/out/overworld_preview.png')
+
+# ---- faces drawn by hand (owner, 21 December: the warrior's front eyes were a mess, SUB-ZERO's side had none)
+# palette indices: d skin, e dark skin, f outline, 4 mask blue, 8/9 hair dark, a/c outline
+FRONT = {19: (2, '9 8 8 d d d d d 8 8 a'), 20: (2, 'a 8 d f d d d f d 8 c'), 21: (3, '9 4 4 4 4 4 4 4 f')}
+def touch_up(name):
+    im = Image.open(f'dev_scripts/lin_kuei/out/{name}.png'); a = np.array(im)
+    if name == 'warrior':
+        for k, dx in ((0, 0), (3, 0), (4, 1), (9, 0)):          # front frames, walking frame 4 sits 1 right
+            for y, (x0, row) in FRONT.items():
+                for i, v in enumerate(row.split()): a[y, k * 16 + x0 + dx + i] = int(v, 16)
+    for k in (2, 7, 8):                                          # side frames face west: an eye behind the front skin
+        f = a[:, k * 16:k * 16 + 16]
+        for y in range(15, 23):
+            xs = [x for x in range(16) if f[y, x] in (13, 14)]
+            if xs:
+                x0 = min(xs)
+                f[y, x0] = 13; f[y, x0 + 1] = 15
+                break
+    im2 = Image.fromarray(a.astype(np.uint8), 'P'); im2.putpalette(im.getpalette()); im2.save(f'dev_scripts/lin_kuei/out/{name}.png', transparency=0)
+for name in ('warrior', 'grandmaster'): touch_up(name)
+prev=Image.new('RGB',(160*6,32*6*2),(120,170,120))
+for k,name in enumerate(('warrior','grandmaster')):
     im=Image.open(f'dev_scripts/lin_kuei/out/{name}.png').convert('RGBA').resize((960,192),Image.NEAREST)
     prev.paste(im,(0,k*192),im)
 prev.save('dev_scripts/lin_kuei/out/overworld_preview.png')
