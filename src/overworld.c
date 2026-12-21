@@ -784,13 +784,21 @@ void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
 static void LoadMapFromWarp(bool32 unused)
 {
     bool8 isOutdoors;
+    bool8 keepStrength;
 
     LoadCurrentMapData();
     LoadObjEventTemplatesFromHeader();
     isOutdoors = IsMapTypeOutdoors(gMapHeader.mapType);
 
+    // Seafoam Islands (owner, 21 December 2026): STRENGTH stays on from floor to floor, ladders and falls
+    // included, until you leave the islands
+    keepStrength = FlagGet(FLAG_SYS_USE_STRENGTH)
+                && gMapHeader.regionMapSectionId == MAPSEC_SEAFOAM_ISLANDS
+                && GetLastUsedWarpMapSectionId() == MAPSEC_SEAFOAM_ISLANDS;
     TrySetMapSaveWarpStatus();
     ClearTempFieldEventData();
+    if (keepStrength)
+        FlagSet(FLAG_SYS_USE_STRENGTH);
     ResetCyclingRoadChallengeData();
     RestartWildEncounterImmunitySteps();
     MapResetTrainerRematches(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum);

@@ -1172,8 +1172,9 @@ static void OpponentHandleTrainerSlide(void)
     gSprites[gBattlerSpriteIds[gActiveBattler]].x2 = 96;
     // The defeated trainer usually stands 32 pixels right of the intro spot; the wide JESSIE & JAMES
     // picture would touch the screen edge there, so it stays where it stood at the start (10 December)
-    if (trainerPicId == TRAINER_PIC_BUTCH_AND_CASSIDY || trainerPicId == TRAINER_PIC_KUNOICHI_JANINE)
-        gSprites[gBattlerSpriteIds[gActiveBattler]].x += 8; // centred over the platform (owner, 12 December; JANINE 13 December)
+    if (trainerPicId == TRAINER_PIC_BUTCH_AND_CASSIDY || trainerPicId == TRAINER_PIC_KUNOICHI_JANINE
+     || trainerPicId == TRAINER_PIC_LIN_KUEI || trainerPicId == TRAINER_PIC_GRANDMASTER)
+        gSprites[gBattlerSpriteIds[gActiveBattler]].x += 8; // centred over the platform (owner, 12 December; JANINE 13 December; LIN KUEI and SUB-ZERO 21 December)
     else if (trainerPicId != TRAINER_PIC_JESSIE_AND_JAMES)
         gSprites[gBattlerSpriteIds[gActiveBattler]].x += 32;
     gSprites[gBattlerSpriteIds[gActiveBattler]].data[0] = -2;

@@ -146,8 +146,9 @@ SeafoamIslands_B4F_EventScript_FastCurrentSign::
 	msgbox SeafoamIslands_B4F_Text_DangerFastCurrent, MSGBOX_SIGN
 	end
 
-@ GRANDMASTER SUB-ZERO stands on ARTICUNO's old platform (9, 2), beside the ladder down to ARTICUNO (8, 2).
-@ Stepping off the stairs (10-11, 3) starts his scene. Beaten but with no room for the TM, he waits there.
+@ GRANDMASTER SUB-ZERO stands on ARTICUNO's old platform at (11, 2) (moved there by the owner, 21 December), with
+@ the ladder down to ARTICUNO at (8, 2). Stepping off the stairs (10-11, 3) starts his scene: from (11, 3) the
+@ player looks up at him; from (10, 3) the player steps up beside him. If he moves again, these need changing. Beaten but with no room for the TM, he waits there.
 SeafoamIslands_B4F_EventScript_SetSubZero::
 	goto_if_set FLAG_GOT_TM14_FROM_SUB_ZERO, SeafoamIslands_B4F_EventScript_SubZeroGone
 	goto_if_defeated TRAINER_GRANDMASTER_SUB_ZERO, SeafoamIslands_B4F_EventScript_SubZeroWaiting
@@ -162,22 +163,22 @@ SeafoamIslands_B4F_EventScript_SubZeroWaiting::
 SeafoamIslands_B4F_EventScript_SubZeroTrigger::
 	lockall
 	getplayerxy VAR_0x8004, VAR_0x8005
-	call_if_eq VAR_0x8004, 11, SeafoamIslands_B4F_EventScript_ApproachFromRight
-	call_if_ne VAR_0x8004, 11, SeafoamIslands_B4F_EventScript_ApproachFromLeft
-	applymovement LOCALID_SUB_ZERO, SeafoamIslands_B4F_Movement_FaceRight
+	goto_if_eq VAR_0x8004, 11, SeafoamIslands_B4F_EventScript_ApproachBelow
+	applymovement OBJ_EVENT_ID_PLAYER, SeafoamIslands_B4F_Movement_UpFaceRight
+	waitmovement 0
+	applymovement LOCALID_SUB_ZERO, SeafoamIslands_B4F_Movement_FaceLeft
 	waitmovement 0
 	goto SeafoamIslands_B4F_EventScript_SubZeroChallenge
 	end
 
-SeafoamIslands_B4F_EventScript_ApproachFromRight::
-	applymovement OBJ_EVENT_ID_PLAYER, SeafoamIslands_B4F_Movement_UpLeft
+@ Stepping off the stairs right under him
+SeafoamIslands_B4F_EventScript_ApproachBelow::
+	applymovement OBJ_EVENT_ID_PLAYER, SeafoamIslands_B4F_Movement_FaceUp
 	waitmovement 0
-	return
-
-SeafoamIslands_B4F_EventScript_ApproachFromLeft::
-	applymovement OBJ_EVENT_ID_PLAYER, SeafoamIslands_B4F_Movement_UpFaceLeft
+	applymovement LOCALID_SUB_ZERO, SeafoamIslands_B4F_Movement_FaceDown
 	waitmovement 0
-	return
+	goto SeafoamIslands_B4F_EventScript_SubZeroChallenge
+	end
 
 SeafoamIslands_B4F_EventScript_SubZero::
 	lock
@@ -221,17 +222,19 @@ SeafoamIslands_B4F_EventScript_SubZeroNoRoom::
 	releaseall
 	end
 
-SeafoamIslands_B4F_Movement_FaceRight::
+SeafoamIslands_B4F_Movement_FaceLeft::
+	face_left
+	step_end
+
+SeafoamIslands_B4F_Movement_FaceDown::
+	face_down
+	step_end
+
+SeafoamIslands_B4F_Movement_FaceUp::
+	face_up
+	step_end
+
+SeafoamIslands_B4F_Movement_UpFaceRight::
+	walk_up
 	face_right
-	step_end
-
-SeafoamIslands_B4F_Movement_UpLeft::
-	walk_up
-	walk_left
-	face_left
-	step_end
-
-SeafoamIslands_B4F_Movement_UpFaceLeft::
-	walk_up
-	face_left
 	step_end
