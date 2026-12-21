@@ -46,9 +46,25 @@ Draft picture: [2026-12-20_seafoam_draft.png](2026-12-20_seafoam_draft.png), mad
 
 ## Still open
 
-- Dialogue: the owner wrote the GRANDMASTER's opening scene, the warriors' and pit warriors' lines and the GRANDMASTER's battle lines (20 December); Claude's cleaned-up version is waiting for his OK, then teams.
+- Teams (owner to give).
 
 - Owner's verdict on the draft floors.
 - Owner's look at the converted sprites.
 - Warrior names, teams and dialogue; the GRANDMASTER's scenes.
 - ARTICUNO's level and moves.
+
+## Dialogue (agreed 20 December; one block = one text box)
+
+**Opening scene** (1F, first entry): GRANDMASTER faces up, "!" over him, turns: "A kombatant approaches." / walks to the player, "?" / "No… not a kombatant. / A child." / "A child who seeks the power / sleeping within this island." / "The power of a legend / with the ability to freeze." / "Tell me, child. / Do you think yourself worthy?" / "Then prove it. / Challenge the LIN KUEI." / "Face my clan in MORTAL KOMBAT, / and seek me in the depths below." / freezes and fades.
+
+**Warriors** (before / defeat / after, then smoke):
+- B1F: "This fight will be your last!" / "Excellent." / "The trials have only begun."
+- B2F: "The ice cracks beneath you!" / "Impressive." / "Watch your step, child."
+- B3F: "Feel the chill of despair!" / "Well done." / "The GRANDMASTER awaits below."
+- B4F: "You cannot evade me!" / "Flawless victory." / "For the LIN KUEI!"
+
+**Pit warriors** (once only):
+- "I will shatter you!" / "Freezing vibrations!" / "Climb, child. The ice does not forgive twice."
+- "Violence begets violence!" / "With your heart so cold!" / "Fall again, and we will be waiting."
+
+**GRANDMASTER SUB-ZERO**: "You defeated my LIN KUEI? / That is no small feat." / "You are persistent, child. / But now you test my patience." / (trainer battle music starts) / "I am SUB-ZERO… / And I will freeze your soul!" / battle. Defeat: "Defeated… by a child?" After: "…Hm. The cold did not / break you. Impressive." / "You have earned passage / beyond this hall." / "Take this as well. Let it / remind you of our kombat." / (TM14 BLIZZARD) / "The legend waits ahead. / Show it the same resolve." / "But know this, child. / Our battle is not yet ended." / "Return when you stand above / all others in this land." / "Then you will face the / GRANDMASTER at full strength." / freezes and fades.
