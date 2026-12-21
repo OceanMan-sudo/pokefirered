@@ -24,7 +24,7 @@
 ## Waiting on the owner
 
 - **CHOICE BAND's new home** (later or post-game; idea: a prize for winning all three Battle Houses, [notes](docs/owner_notes/2026-12-15_battle_houses.md#still-to-come)).
-- **Cinnabar legends quest:** which legends count, how the rewards are given, and what happens to the MEWTWO CARD trade ([notes](docs/owner_notes/2026-12-21_cinnabar.md#legends-quest-owners-idea-not-designed-yet)).
+- **Cinnabar legends quest:** designed by the owner 21 December, not built. Waiting for: approval of the dialogue, the NPC's sprite, and that the last trade means the MEWTWO CARD ([notes](docs/owner_notes/2026-12-21_cinnabar.md#legends-quest-owners-design-21-december-not-built-dialogue-waiting-for-approval)).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: ARCANINE raised to 50 for now (owner, 17 December), so the cap after SABRINA is 50; BLAINE is redone at Cinnabar. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
 - Home still to pick: the egg move tutor. (TM13, TM24 and TM35 go to the Cinnabar legends quest, above.)
