@@ -756,12 +756,16 @@
 #define TRAINER_LIN_KUEI_3                       750 // Seafoam Islands B2F
 #define TRAINER_LIN_KUEI_4                       751 // Seafoam Islands B3F
 #define TRAINER_GRANDMASTER_SUB_ZERO             752 // Seafoam Islands B4F, ARTICUNO's old platform
+#define TRAINER_NINJA_BOY_THOMAS                 753 // Seafoam Islands 1F (23, 4), added 21 December 2026
+#define TRAINER_COOLTRAINER_LARRY                754 // Seafoam Islands B1F (10, 17)
+#define TRAINER_COOLTRAINER_FROST                755 // Seafoam Islands B2F (12, 10)
+#define TRAINER_COOLTRAINER_HAN                  756 // Seafoam Islands B3F (6, 7)
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is 
 //       only space for 20 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define NUM_TRAINERS                             753
+#define NUM_TRAINERS                             757
 #define MAX_TRAINERS_COUNT                       768
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

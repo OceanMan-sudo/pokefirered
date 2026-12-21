@@ -11280,3 +11280,50 @@ static const struct TrainerMonItemCustomMoves sParty_GrandmasterSubZero[] = {
     },
 };
 
+
+static const struct TrainerMonNoItemDefaultMoves sParty_NinjaBoyThomas[] = {
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_SCIZOR,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerLarry[] = {
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_DEWGONG,
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_PILOSWINE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerFrost[] = {
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_JYNX,
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_DELIBIRD,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerHan[] = {
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_CROBAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_SNEASEL,
+    },
+};

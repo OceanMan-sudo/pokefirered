@@ -1,2 +1,7 @@
 SeafoamIslands_B1F_MapScripts::
 	.byte 0
+
+SeafoamIslands_B1F_EventScript_Larry::
+	trainerbattle_single TRAINER_COOLTRAINER_LARRY, SeafoamIslands_B1F_Text_LarryIntro, SeafoamIslands_B1F_Text_LarryDefeat
+	msgbox SeafoamIslands_B1F_Text_LarryPostBattle, MSGBOX_AUTOCLOSE
+	end

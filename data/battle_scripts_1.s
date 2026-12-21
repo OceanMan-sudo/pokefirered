@@ -4467,6 +4467,12 @@ BattleScript_ArticunoHail::
 	waitmessage B_WAIT_TIME_LONG
 	end3
 
+BattleScript_ZapdosRain::
+	playanimation_var BS_ATTACKER, sB_ANIM_ARG1
+	printstring STRINGID_ZAPDOSRAIN
+	waitmessage B_WAIT_TIME_LONG
+	end3
+
 BattleScript_BossIntro::
 	printstring STRINGID_BOSSINTRO
 	waitmessage B_WAIT_TIME_LONG

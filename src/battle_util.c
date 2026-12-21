@@ -1941,7 +1941,7 @@ u8 AbilityBattleEffects(u8 caseID, u8 battler, u8 ability, u8 special, u16 moveA
                 }
                 break;
             case ABILITY_SNOW_WARNING:
-                if (!(gBattleWeather & B_WEATHER_HAIL))
+                if (!(gBattleWeather & B_WEATHER_HAIL) && !IsWeatherLockedBattle())
                 {
                     gBattleWeather = B_WEATHER_HAIL_TEMPORARY;
                     gWishFutureKnock.weatherDuration = 5;
@@ -3724,13 +3724,18 @@ bool8 IsBossExhausted(void)
 // GRANDMASTER SUB-ZERO (Seafoam Islands, 21 December 2026): he summons hail at the start of the battle
 // (TryDoEventsBeforeFirstTurn), it lasts the whole battle, and nothing can change the weather:
 // weather moves fail and Drizzle, Sand Stream and Drought do nothing.
-// Hail that lasts the whole battle and can't be replaced: GRANDMASTER SUB-ZERO (unused for now)
-// and the Seafoam ARTICUNO boss battle
+// Weather that lasts the whole battle and can't be replaced (set in TryDoEventsBeforeFirstTurn, src/battle_main.c):
+// hail for GRANDMASTER SUB-ZERO (unused for now) and the Seafoam ARTICUNO boss, rain for the Power Plant ZAPDOS boss
 bool8 IsWeatherLockedBattle(void)
 {
+    u16 species;
+
     if (gBattleTypeFlags & BATTLE_TYPE_LINK)
         return FALSE;
     if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
         return gTrainerBattleOpponent_A == TRAINER_GRANDMASTER_SUB_ZERO;
-    return IsBossBattle() && GetMonData(&gEnemyParty[0], MON_DATA_SPECIES) == SPECIES_ARTICUNO;
+    if (!IsBossBattle())
+        return FALSE;
+    species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
+    return species == SPECIES_ARTICUNO || species == SPECIES_ZAPDOS;
 }

@@ -93,3 +93,8 @@ SeafoamIslands_B3F_Movement_RideCurrentClose::
 	walk_fast_down
 	walk_fast_down
 	step_end
+
+SeafoamIslands_B3F_EventScript_Han::
+	trainerbattle_single TRAINER_COOLTRAINER_HAN, SeafoamIslands_B3F_Text_HanIntro, SeafoamIslands_B3F_Text_HanDefeat
+	msgbox SeafoamIslands_B3F_Text_HanPostBattle, MSGBOX_AUTOCLOSE
+	end

@@ -1,2 +1,7 @@
 SeafoamIslands_B2F_MapScripts::
 	.byte 0
+
+SeafoamIslands_B2F_EventScript_Frost::
+	trainerbattle_single TRAINER_COOLTRAINER_FROST, SeafoamIslands_B2F_Text_FrostIntro, SeafoamIslands_B2F_Text_FrostDefeat
+	msgbox SeafoamIslands_B2F_Text_FrostPostBattle, MSGBOX_AUTOCLOSE
+	end

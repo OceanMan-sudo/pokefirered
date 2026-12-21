@@ -3036,23 +3036,34 @@ static void TryDoEventsBeforeFirstTurn(void)
                 if (GetWhoStrikesFirst(gBattlerByTurnOrder[i], gBattlerByTurnOrder[j], TRUE) != 0)
                     SwapTurnOrder(i, j);
     }
+    // Weather that lasts the whole battle and can't be changed (see IsWeatherLockedBattle): GRANDMASTER SUB-ZERO and the
+    // ARTICUNO boss summon hail, the ZAPDOS boss a thunderstorm (rain). It takes the place of the map's own weather.
+    if (!gBattleStruct->overworldWeatherDone && IsWeatherLockedBattle())
+    {
+        gBattleStruct->overworldWeatherDone = TRUE;
+        gBattlerAttacker = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
+        gBattleScripting.battler = gBattlerAttacker;
+        if (!(gBattleTypeFlags & BATTLE_TYPE_TRAINER) && GetMonData(&gEnemyParty[0], MON_DATA_SPECIES) == SPECIES_ZAPDOS)
+        {
+            gBattleWeather = B_WEATHER_RAIN_TEMPORARY | B_WEATHER_RAIN_PERMANENT;
+            gBattleScripting.animArg1 = B_ANIM_RAIN_CONTINUES;
+            BattleScriptPushCursorAndCallback(BattleScript_ZapdosRain);
+        }
+        else
+        {
+            gBattleWeather = B_WEATHER_HAIL_TEMPORARY | B_WEATHER_HAIL_PERMANENT;
+            gBattleScripting.animArg1 = B_ANIM_HAIL_CONTINUES;
+            if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+                BattleScriptPushCursorAndCallback(BattleScript_SubZeroHail);
+            else
+                BattleScriptPushCursorAndCallback(BattleScript_ArticunoHail);
+        }
+        return;
+    }
     if (!gBattleStruct->overworldWeatherDone
         && AbilityBattleEffects(0, 0, 0, ABILITYEFFECT_SWITCH_IN_WEATHER, 0) != 0)
     {
         gBattleStruct->overworldWeatherDone = TRUE;
-        return;
-    }
-    // GRANDMASTER SUB-ZERO or the ARTICUNO boss summons hail that lasts the whole battle (see IsWeatherLockedBattle)
-    if (IsWeatherLockedBattle() && !(gBattleWeather & B_WEATHER_HAIL_PERMANENT))
-    {
-        gBattleWeather = B_WEATHER_HAIL_TEMPORARY | B_WEATHER_HAIL_PERMANENT;
-        gBattleScripting.animArg1 = B_ANIM_HAIL_CONTINUES;
-        gBattlerAttacker = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
-        gBattleScripting.battler = gBattlerAttacker;
-        if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
-            BattleScriptPushCursorAndCallback(BattleScript_SubZeroHail);
-        else
-            BattleScriptPushCursorAndCallback(BattleScript_ArticunoHail);
         return;
     }
     // Boss battle: +2 to the boss's five stats before the first turn

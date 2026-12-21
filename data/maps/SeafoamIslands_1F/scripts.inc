@@ -5,3 +5,8 @@ SeafoamIslands_1F_MapScripts::
 SeafoamIslands_1F_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_SEAFOAM_ISLANDS_1F
 	end
+
+SeafoamIslands_1F_EventScript_Thomas::
+	trainerbattle_single TRAINER_NINJA_BOY_THOMAS, SeafoamIslands_1F_Text_ThomasIntro, SeafoamIslands_1F_Text_ThomasDefeat
+	msgbox SeafoamIslands_1F_Text_ThomasPostBattle, MSGBOX_AUTOCLOSE
+	end

@@ -11,7 +11,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 ## Next up (version 1, in play order)
 
 1. **Test Routes 19 and 20** (owner testing now) and the Route 21 retests (POWER GEM learners, the quiet mimes, DIVE BALL, AUTO FAST SURF), plus the Shadow Claw tutor: steps under [Waiting to be tested](#waiting-to-be-tested).
-2. **Seafoam Islands**: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items done the same day (BLIZZARD TM on B4F, DIVE BALL on B1F); maybe trainers still to go. The west rock opening past Seafoam stays (owner, 19 December).
+2. **Seafoam Islands**: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
 3. **Cinnabar Island**: redo BLAINE (his ARCANINE is at 50 only as a stop-gap; set the cap to his new highest level), the Battle House (BUG-03; same room as the other two, the free CHOICE BAND goes), the wrong door at (8, 16) (BUG-09), the SEEL "SEELOR" trade for a PONYTA (adjust, since SAIGE's SEEL trade on Route 5 changed), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
 4. **Pokémon Mansion**: teams and encounters.
 5. **Sevii Islands 1–3** (One Island, Mt. Ember, Two Island, Three Island).
@@ -172,7 +172,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Power Plant | | ✅ | ✅ | — |
 | Route 19 | Reworked 19 December (7 trainers, 4 removed; surfing; SCORCH SAND tutor); **owner testing** | ✅ | ✅ | ✅ |
 | Route 20 | Reworked 19 December (7 trainers, 3 removed; surfing; SEAGALLOP boat removed, west rock opening kept); **owner testing** | ✅ | ✅ | ✅ |
-| Seafoam Islands | Wild tables redone 21 December (owner); items and maybe trainers next | ☐ | ✅ | — |
+| Seafoam Islands | Reworked 21 December (wild tables, items, ARTICUNO boss, 4 trainers); owner testing | ✅ | ✅ | ✅ |
 | Cinnabar Island | See "Next up" above (BLAINE, Battle House, door, SEEL trade); Mart customer's battle-item tip | ☐ | ☐ | ☐ |
 | Pokémon Mansion | Teams Lv 29–38 (unchanged); wild tables changed 4/4 in 2025, Lv 28–42 | ☐ | ☐ | ☐ |
 | Route 21 | Reworked 19 December (7 trainers; grass and surfing; STRANGE CAVE); retests waiting | ✅ | ✅ | ✅ |
@@ -274,6 +274,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] Seafoam trainers and ZAPDOS rain (21 December, [CHANGELOG](CHANGELOG.md#still-to-test)). Same team as for ARTICUNO. THOMAS (1F, 23, 4) spots you 2 squares below him; LARRY (B1F, 10, 17) up to 4 to his left and 2 below; FROST (B2F, 12, 10) 2 below; HAN (B3F, 6, 7) 3 in every direction as he looks around; each says his line after the battle. ZAPDOS (if it is still on the roof): the thunderstorm message opens the battle, and RAIN DANCE stays the only weather (try SUNNY DAY).
 - [ ] ARTICUNO boss battle (21 December, [CHANGELOG](CHANGELOG.md#still-to-test)). Needs a save where ARTICUNO hasn't been fought (if this save fought it during the LIN KUEI tests, use the debug menu to clear `FLAG_FOUGHT_ARTICUNO`, or an older save). Team around the 50 cap with balls in the Bag (e.g. CHARIZARD 50, JOLTEON 49, MAGNETON 48, LAPRAS 48, ALAKAZAM 48, SNORLAX 47). Check: stepping off the water onto ARTICUNO's platform plays ICY WIND, the cold message, ICY WIND again, and only the first time; the battle opens with the blizzard message and hail, then the boost; hail never stops and RAIN DANCE/SUNNY DAY fail; balls blocked until 1 HP, then the prompt; saying NO makes it vanish into the snow; running early leaves it there.
 - [ ] Seafoam wild Pokémon (21 December, [CHANGELOG](CHANGELOG.md#still-to-test)). Team around the level 46–50 cap (e.g. CHARIZARD 46, LAPRAS 45, JOLTEON 45, ALAKAZAM 45, SNORLAX 44, DUGTRIO 44) with a SUPER ROD. Check 1F–B3F land (SWINUB, ZUBAT, GOLBAT, JYNX, SNEASEL, PILOSWINE), B4F land at 34–38, surfing on B3F/B4F (GOLBAT and the 5% LAPRAS), and the three rods (SUPER ROD's 1% DRAGONAIR 50 can be above the cap if you come with five badges).
 - [ ] Seafoam Islands (21 December): back to FireRed's original. Check: STRENGTH used once stays on after every ladder and fall inside Seafoam and turns off after leaving; ARTICUNO is back on B4F; the old Seafoam puzzle works as in FireRed.
