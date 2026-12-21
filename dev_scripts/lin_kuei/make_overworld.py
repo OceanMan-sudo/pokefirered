@@ -5,7 +5,7 @@ SRC=np.array(Image.open('dev_scripts/lin_kuei/source/overworld_sheet.png').conve
 rows=[(200,440,[(320, 418), (446, 544), (616, 716), (739, 836), (902, 997), (1030, 1123), (1195, 1291), (1318, 1415)]),
       (500,740,[(315, 422), (441, 547), (609, 718), (738, 842), (894, 993), (1032, 1133), (1193, 1290), (1319, 1417)])]
 S=5.6
-TARGET={0:23,1:25}   # figure heights in pixels: FireRed's people are about 22 tall (owner, 21 December: too big)
+TARGET={0:20,1:21}   # figure heights in pixels: FireRed's people are about 22 tall (owner, 21 December: too big)
 def sample(y0,y1,x0,x1,target=None):
     c=SRC[y0:y1,x0-8:x1+8]
     white=(c.min(2)>225)

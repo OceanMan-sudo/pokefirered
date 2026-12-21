@@ -41,7 +41,11 @@ def make(src,dst):
     bg=np.isin(lab,list(border))
     # keep any gap the flood leaked through: close the silhouette and fill its holes
     fig=ndimage.binary_fill_holes(ndimage.binary_closing(~bg,np.ones((3,3)),border_value=0))
-    bg=~fig
+    # ...but pure white (250+) joined to the outside is background even in a narrow inlet, e.g. under the
+    # warrior's arm (owner, 21 December); the fur and crown are greyer than that
+    pure,_=ndimage.label(a.min(2)>=250)
+    edge=set(np.unique(np.concatenate([pure[0],pure[-1],pure[:,0],pure[:,-1]])))-{0}
+    bg=~fig|np.isin(pure,list(edge))
     # light halo pixels with 3+ background neighbours go too
     nb=ndimage.convolve(bg.astype(int),np.ones((3,3),int),mode='constant',cval=1)
     bg|=(a.min(2)>=215)&(nb>=3)
