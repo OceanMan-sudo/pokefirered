@@ -1,13 +1,14 @@
 # Seafoam Islands rework: the Lin Kuei gauntlet (plan, 20 December 2026)
 
-Status: **plan, story, dialogue, teams and sprites agreed; nothing built in the game yet.**
+Status: **plan, story, dialogue, teams and sprites agreed; 1F and B1F previews built inside the original walls (21 December), waiting for the owner's look. Nothing written into the game yet.**
 
 ## Next steps (for the next chat)
 
+0. **21 December: thin ice is plain FireRed thin ice** (owner): no Sootopolis-style code. Thin ice cracks once you step off it and a cracked tile drops you to the pit room, as the game already does; the thin-ice puzzle just has to be slightly trickier than the earlier B2F draft. **In-wall previews:** `dev_scripts/seafoam/shell/` (`rooms.py` holds the designs, `build.py` builds them on copies of the original layouts, checks them with its solver and draws [the previews](seafoam_shell/)). Ice on the raised floors replaces the floor and its white rim; it meets the rock walls directly, as in Icefall Cave B1F. Suggested: the east door's room is 1F's walled-off south-east corner (no new map; its old ladder removed).
 1. **Build inside existing room walls** (owner, 20 December): never paint new walls by script. For each room pick an existing room with proper walls (current Seafoam 1F–B4F, Icefall Cave rooms, old B4F pool for ARTICUNO's island), copy it, and change only the inside (ice, thin ice, rock lumps, water, items). If a room truly needs a new shape, ask the owner to draw the shell in Porymap.
 2. Design each puzzle to fit that room's floor, check it with the solver (`dev_scripts/seafoam/verify.py`; thin-ice sections need a path touching every tile exactly once), and send the owner **real screenshots** (`dev_scripts/render_map.py`) before writing anything into the game.
 3. Rooms needed: 1F (west door, GRANDMASTER scene), B1F–B4F (four trials; B4F ends at the GRANDMASTER), a separate ARTICUNO room past him (island in water), the east-door room (NUGGET), two pit rooms.
-4. Then wire up: new maps and warps, items, the Sootopolis-style thin ice (count per section; all touched -> solid, way opens; cracked tile stepped on again -> fall to the pit via `setholewarp` + `warphole`), the old boulders/currents/flags retired, BLIZZARD out of the Mansion and NEVERMELTICE out of Icefall Cave, sprites (`dev_scripts/lin_kuei/out/`), classes LIN KUEI and GRANDMASTER, trainers, scenes (smoke vanish, ice fade), the hail-locked SUB-ZERO battle and the ARTICUNO boss battle in hail.
+4. Then wire up: new maps and warps, items, the thin ice (FireRed's own: cracked tile stepped on again -> fall to the pit via `setholewarp` + `warphole`; no Sootopolis code, owner 21 December), the old boulders/currents/flags retired, BLIZZARD out of the Mansion and NEVERMELTICE out of Icefall Cave, sprites (`dev_scripts/lin_kuei/out/`), classes LIN KUEI and GRANDMASTER, trainers, scenes (smoke vanish, ice fade), the hail-locked SUB-ZERO battle and the ARTICUNO boss battle in hail.
 
 ## Decided by the owner (20 December)
 
@@ -50,7 +51,7 @@ Draft picture: [2026-12-20_seafoam_draft.png](2026-12-20_seafoam_draft.png), mad
 ## Owner's corrections to the first tile draft (20 December)
 
 - The script-painted walls and shores were a mess (pieces that don't join up): **rejected**. Walls must join like the original Seafoam and Icefall Cave rooms.
-- **Cracked ice works like Emerald's Sootopolis Gym:** the player must step on every thin-ice tile in a section once; when all are touched they turn solid and the way on opens. Stepping on a cracked tile again drops you to the pit room.
+- ~~Cracked ice works like Emerald's Sootopolis Gym~~ (dropped 21 December by the owner: plain FireRed thin ice, the puzzle a little trickier than the earlier draft).
 - **ARTICUNO is not on the GRANDMASTER's floor:** past SUB-ZERO the player walks on into a new room where ARTICUNO waits on an island surrounded by water.
 
 ## Build, step 1: floors in real tiles (20 December, rejected, see above)
