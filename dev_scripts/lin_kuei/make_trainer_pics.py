@@ -83,6 +83,10 @@ def make(src,dst):
             d2=dist.copy();d2[...,redj[0]]=1e12
             best[stray]=d2.argmin(2)[stray]
     idx[~bg]=best[~bg]+1
+    # a pixel with no neighbour above, below or to either side is a stray (owner, 21 December: one at the
+    # top of SUB-ZERO's crown)
+    op=idx>0;pad=np.pad(op,1)
+    idx[op&~(pad[:-2,1:-1]|pad[2:,1:-1]|pad[1:-1,:-2]|pad[1:-1,2:])]=0
     full=[(115,197,164)]+[tuple(map(int,p)) for p in pal]
     im=Image.new('P',(64,64));im.putpalette([v for c in full for v in c]+[0]*(768-48));im.putdata(idx.flatten().tolist())
     im.save(dst,transparency=0)
