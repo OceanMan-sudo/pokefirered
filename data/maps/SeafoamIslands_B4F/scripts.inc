@@ -185,8 +185,12 @@ SeafoamIslands_B4F_EventScript_Articuno::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, SeafoamIslands_B4F_EventScript_CaughtArticuno
 	goto_if_set FLAG_BOSS_EXHAUSTED, SeafoamIslands_B4F_EventScript_ArticunoFledExhausted
-	setvar VAR_0x8004, SPECIES_ARTICUNO
-	goto EventScript_MonFlewAway
+	@ Ran before wearing it down: it leaves for now (back on the next visit), with the same line as when it is worn down
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	msgbox SeafoamIslands_B4F_Text_ArticunoFled
+	release
 	end
 
 SeafoamIslands_B4F_EventScript_CaughtArticuno::
@@ -213,8 +217,6 @@ SeafoamIslands_B4F_EventScript_FreezingAir::
 	waitse
 	msgbox SeafoamIslands_B4F_Text_FreezingAir
 	closemessage
-	playse SE_M_ICY_WIND
-	waitse
 	setvar VAR_SEAFOAM_ARTICUNO_COLD, 1
 	releaseall
 	end
