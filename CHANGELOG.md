@@ -2,6 +2,7 @@
 
 Compared with the original decompilation at commit `539ed3616` (29 August 2024). Changes made by the original project after that date are not counted.
 
+- 21 December 2026: Seafoam back to FireRed's own Strength puzzle (boulders, currents, Route 20 reset, the player's Strength); the LIN KUEI are ordinary trainers that vanish in smoke (local ID from VAR_LAST_TALKED, movable in Porymap); SUB-ZERO pauses after his ! and ?.
 - **Your work** is on `master`: 163 commits, including 2 from RavePossum.
 - **Claude-assisted work** is on `claude-edits`: 222 commits (some are temporary test setups and their removal).
 

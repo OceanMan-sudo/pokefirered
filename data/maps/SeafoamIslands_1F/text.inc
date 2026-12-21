@@ -24,6 +24,3 @@ SeafoamIslands_1F_Text_WarriorDefeat::
 SeafoamIslands_1F_Text_WarriorAfter::
     .string "The trials have only begun.$"
 
-SeafoamIslands_Text_FrozenBoulder::
-    .string "The boulder is frozen solid to\n"
-    .string "the ground. It won't budge!$"

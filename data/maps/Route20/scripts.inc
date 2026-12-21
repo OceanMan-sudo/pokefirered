@@ -2,9 +2,9 @@ Route20_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, Route20_OnTransition
 	.byte 0
 
-@ The original game reset Seafoam's boulders here; since 21 December 2026 each Seafoam floor sets its own
-@ boulders from the LIN KUEI warriors' trainer flags, so the reset scripts below are unused.
 Route20_OnTransition::
+	call_if_unset FLAG_STOPPED_SEAFOAM_B3F_CURRENT, Route20_EventScript_ResetSeafoamBouldersForB3F
+	call_if_unset FLAG_STOPPED_SEAFOAM_B4F_CURRENT, Route20_EventScript_ResetSeafoamBouldersForB4F
 	end
 
 Route20_EventScript_ResetSeafoamBouldersForB3F::

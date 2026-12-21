@@ -10,7 +10,6 @@ SeafoamIslands_B4F_MapScripts::
 	.byte 0
 
 SeafoamIslands_B4F_OnTransition::
-	call SeafoamIslands_B4F_EventScript_SetBoulders
 	call SeafoamIslands_B4F_EventScript_SetSubZero
 	call_if_unset FLAG_STOPPED_SEAFOAM_B4F_CURRENT, SeafoamIslands_B4F_EventScript_CheckStoppedCurrent
 	call_if_set FLAG_STOPPED_SEAFOAM_B4F_CURRENT, SeafoamIslands_B4F_EventScript_SetNoCurrentLayout
@@ -146,14 +145,6 @@ SeafoamIslands_B4F_EventScript_BoulderHintSign::
 SeafoamIslands_B4F_EventScript_FastCurrentSign::
 	msgbox SeafoamIslands_B4F_Text_DangerFastCurrent, MSGBOX_SIGN
 	end
-
-SeafoamIslands_B4F_EventScript_SetBoulders::
-	setflag FLAG_HIDE_SEAFOAM_B4F_BOULDER_1
-	setflag FLAG_HIDE_SEAFOAM_B4F_BOULDER_2
-	goto_if_not_defeated TRAINER_LIN_KUEI_4, EventScript_Return
-	clearflag FLAG_HIDE_SEAFOAM_B4F_BOULDER_1
-	clearflag FLAG_HIDE_SEAFOAM_B4F_BOULDER_2
-	return
 
 @ GRANDMASTER SUB-ZERO stands on ARTICUNO's old platform (9, 2), beside the ladder down to ARTICUNO (8, 2).
 @ Stepping off the stairs (10-11, 3) starts his scene. Beaten but with no room for the TM, he waits there.
