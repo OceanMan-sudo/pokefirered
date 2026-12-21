@@ -1,16 +1,25 @@
 .equ NUM_BOULDERS_PRESENT, VAR_TEMP_2
-.equ LOCALID_SUB_ZERO, 3
-.equ SUB_ZERO_DONE, VAR_TEMP_4
 
 SeafoamIslands_B4F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, SeafoamIslands_B4F_OnTransition
+	map_script MAP_SCRIPT_ON_RESUME, SeafoamIslands_B4F_OnResume
 	map_script MAP_SCRIPT_ON_LOAD, SeafoamIslands_B4F_OnLoad
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, SeafoamIslands_B4F_OnWarp
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, SeafoamIslands_B4F_OnFrame
 	.byte 0
 
+SeafoamIslands_B4F_OnResume::
+	call_if_set FLAG_SYS_SPECIAL_WILD_BATTLE, SeafoamIslands_B4F_EventScript_TryRemoveArticuno
+	end
+
+SeafoamIslands_B4F_EventScript_TryRemoveArticuno::
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, EventScript_Return
+	removeobject VAR_LAST_TALKED
+	return
+
 SeafoamIslands_B4F_OnTransition::
-	call SeafoamIslands_B4F_EventScript_SetSubZero
+	call_if_unset FLAG_FOUGHT_ARTICUNO, SeafoamIslands_B4F_EventScript_ShowArticuno
 	call_if_unset FLAG_STOPPED_SEAFOAM_B4F_CURRENT, SeafoamIslands_B4F_EventScript_CheckStoppedCurrent
 	call_if_set FLAG_STOPPED_SEAFOAM_B4F_CURRENT, SeafoamIslands_B4F_EventScript_SetNoCurrentLayout
 	end
@@ -28,6 +37,10 @@ SeafoamIslands_B4F_EventScript_StoppedCurrent::
 
 SeafoamIslands_B4F_EventScript_SetNoCurrentLayout::
 	setmaplayoutindex LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED
+	return
+
+SeafoamIslands_B4F_EventScript_ShowArticuno::
+	clearflag FLAG_HIDE_ARTICUNO
 	return
 
 SeafoamIslands_B4F_OnLoad::
@@ -138,6 +151,42 @@ SeafoamIslands_B4F_Movement_WalkUp::
 	walk_up
 	step_end
 
+SeafoamIslands_B4F_EventScript_Articuno::
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	lock
+	faceplayer
+	setwildbattle SPECIES_ARTICUNO, 50
+	waitse
+	playmoncry SPECIES_ARTICUNO, CRY_MODE_ENCOUNTER
+	message Text_Gyaoo
+	waitmessage
+	waitmoncry
+	delay 10
+	playbgm MUS_ENCOUNTER_GYM_LEADER, 0
+	waitbuttonpress
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, SeafoamIslands_B4F_EventScript_DefeatedArticuno
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, SeafoamIslands_B4F_EventScript_RanFromArticuno
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SeafoamIslands_B4F_EventScript_RanFromArticuno
+	setflag FLAG_FOUGHT_ARTICUNO
+	release
+	end
+
+SeafoamIslands_B4F_EventScript_DefeatedArticuno::
+	setflag FLAG_FOUGHT_ARTICUNO
+	goto EventScript_RemoveStaticMon
+	end
+
+SeafoamIslands_B4F_EventScript_RanFromArticuno::
+	setvar VAR_0x8004, SPECIES_ARTICUNO
+	goto EventScript_MonFlewAway
+	end
+
 SeafoamIslands_B4F_EventScript_BoulderHintSign::
 	msgbox SeafoamIslands_B4F_Text_BouldersMightChangeWaterFlow, MSGBOX_SIGN
 	end
@@ -145,96 +194,3 @@ SeafoamIslands_B4F_EventScript_BoulderHintSign::
 SeafoamIslands_B4F_EventScript_FastCurrentSign::
 	msgbox SeafoamIslands_B4F_Text_DangerFastCurrent, MSGBOX_SIGN
 	end
-
-@ GRANDMASTER SUB-ZERO stands on ARTICUNO's old platform at (11, 2) (moved there by the owner, 21 December), with
-@ the ladder down to ARTICUNO at (8, 2). Stepping off the stairs (10-11, 3) starts his scene: from (11, 3) the
-@ player looks up at him; from (10, 3) the player steps up beside him. If he moves again, these need changing. Beaten but with no room for the TM, he waits there.
-SeafoamIslands_B4F_EventScript_SetSubZero::
-	goto_if_set FLAG_GOT_TM14_FROM_SUB_ZERO, SeafoamIslands_B4F_EventScript_SubZeroGone
-	goto_if_defeated TRAINER_GRANDMASTER_SUB_ZERO, SeafoamIslands_B4F_EventScript_SubZeroWaiting
-	return
-
-SeafoamIslands_B4F_EventScript_SubZeroGone::
-	setflag FLAG_TEMP_1
-SeafoamIslands_B4F_EventScript_SubZeroWaiting::
-	setvar SUB_ZERO_DONE, 1
-	return
-
-SeafoamIslands_B4F_EventScript_SubZeroTrigger::
-	lockall
-	getplayerxy VAR_0x8004, VAR_0x8005
-	goto_if_eq VAR_0x8004, 11, SeafoamIslands_B4F_EventScript_ApproachBelow
-	applymovement OBJ_EVENT_ID_PLAYER, SeafoamIslands_B4F_Movement_UpFaceRight
-	waitmovement 0
-	applymovement LOCALID_SUB_ZERO, SeafoamIslands_B4F_Movement_FaceLeft
-	waitmovement 0
-	goto SeafoamIslands_B4F_EventScript_SubZeroChallenge
-	end
-
-@ Stepping off the stairs right under him
-SeafoamIslands_B4F_EventScript_ApproachBelow::
-	applymovement OBJ_EVENT_ID_PLAYER, SeafoamIslands_B4F_Movement_FaceUp
-	waitmovement 0
-	applymovement LOCALID_SUB_ZERO, SeafoamIslands_B4F_Movement_FaceDown
-	waitmovement 0
-	goto SeafoamIslands_B4F_EventScript_SubZeroChallenge
-	end
-
-SeafoamIslands_B4F_EventScript_SubZero::
-	lock
-	faceplayer
-	goto_if_defeated TRAINER_GRANDMASTER_SUB_ZERO, SeafoamIslands_B4F_EventScript_SubZeroGiveTM
-	goto SeafoamIslands_B4F_EventScript_SubZeroChallenge
-	end
-
-SeafoamIslands_B4F_EventScript_SubZeroChallenge::
-	setvar SUB_ZERO_DONE, 1
-	textcolor NPC_TEXT_COLOR_MALE
-	msgbox SeafoamIslands_B4F_Text_SubZeroChallenge
-	closemessage
-	playbgm MUS_ENCOUNTER_GYM_LEADER, 0
-	trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT_NO_MUSIC, TRAINER_GRANDMASTER_SUB_ZERO, LOCALID_SUB_ZERO, SeafoamIslands_B4F_Text_SubZeroIntro, SeafoamIslands_B4F_Text_SubZeroDefeat, SeafoamIslands_B4F_EventScript_SubZeroDefeated
-	end
-
-SeafoamIslands_B4F_EventScript_SubZeroDefeated::
-	textcolor NPC_TEXT_COLOR_MALE
-	msgbox SeafoamIslands_B4F_Text_SubZeroPostBattle
-	goto SeafoamIslands_B4F_EventScript_SubZeroGiveTM
-	end
-
-SeafoamIslands_B4F_EventScript_SubZeroGiveTM::
-	textcolor NPC_TEXT_COLOR_MALE
-	checkitemspace ITEM_TM14
-	goto_if_eq VAR_RESULT, FALSE, SeafoamIslands_B4F_EventScript_SubZeroNoRoom
-	giveitem_msg SeafoamIslands_B4F_Text_ReceivedTM14, ITEM_TM14
-	setflag FLAG_GOT_TM14_FROM_SUB_ZERO
-	msgbox SeafoamIslands_B4F_Text_SubZeroFarewell
-	closemessage
-	setvar VAR_0x8004, LOCALID_SUB_ZERO
-	call SeafoamIslands_EventScript_SubZeroFreezeAndFade
-	textcolor NPC_TEXT_COLOR_DEFAULT
-	releaseall
-	end
-
-SeafoamIslands_B4F_EventScript_SubZeroNoRoom::
-	msgbox SeafoamIslands_B4F_Text_SubZeroNoRoom
-	textcolor NPC_TEXT_COLOR_DEFAULT
-	releaseall
-	end
-
-SeafoamIslands_B4F_Movement_FaceLeft::
-	face_left
-	step_end
-
-SeafoamIslands_B4F_Movement_FaceDown::
-	face_down
-	step_end
-
-SeafoamIslands_B4F_Movement_FaceUp::
-	face_up
-	step_end
-
-SeafoamIslands_B4F_Movement_UpFaceRight::
-	walk_up
-	face_right
-	step_end

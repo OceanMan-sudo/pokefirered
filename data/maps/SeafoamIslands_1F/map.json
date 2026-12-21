@@ -56,48 +56,6 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SeafoamIslands_1F_EventScript_ItemIceHeal",
       "flag": "FLAG_HIDE_SEAFOAM_ISLANDS_1F_ICE_HEAL"
-    },
-    {
-      "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_LIN_KUEI_WARRIOR",
-      "x": 23,
-      "y": 4,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "3",
-      "script": "SeafoamIslands_1F_EventScript_Warrior",
-      "flag": "FLAG_TEMP_1"
-    },
-    {
-      "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_LIN_KUEI_GRANDMASTER",
-      "x": 6,
-      "y": 17,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_UP",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "0x0",
-      "flag": "FLAG_TEMP_2"
-    },
-    {
-      "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_LIN_KUEI_GRANDMASTER",
-      "x": 32,
-      "y": 17,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_UP",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "0x0",
-      "flag": "FLAG_TEMP_2"
     }
   ],
   "warp_events": [

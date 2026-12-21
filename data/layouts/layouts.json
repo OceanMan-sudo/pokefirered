@@ -4740,18 +4740,6 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/StrangeCave_B4F/border.bin",
       "blockdata_filepath": "data/layouts/StrangeCave_B4F/map.bin"
-    },
-    {
-      "id": "LAYOUT_SEAFOAM_ISLANDS_B5F",
-      "name": "SeafoamIslands_B5F_Layout",
-      "width": 19,
-      "height": 18,
-      "border_width": 2,
-      "border_height": 2,
-      "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_SeafoamIslands",
-      "border_filepath": "data/layouts/SeafoamIslands_B5F/border.bin",
-      "blockdata_filepath": "data/layouts/SeafoamIslands_B5F/map.bin"
     }
   ]
 }

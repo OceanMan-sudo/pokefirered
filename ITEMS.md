@@ -85,7 +85,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM11 | SUNNY DAY | Cerulean City (item ball) |
 | TM12 | TAUNT | Rocket Hideout B2F (item ball) |
 | TM13 | ICE BEAM | **nowhere yet** |
-| TM14 | BLIZZARD | Pokemon Mansion B1F (item ball); Seafoam Islands B4F (given or found (script)) |
+| TM14 | BLIZZARD | Pokemon Mansion B1F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
 | TM17 | PROTECT | Power Plant (item ball) |

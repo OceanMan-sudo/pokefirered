@@ -8,8 +8,8 @@ Free and checked (14 December 2026): `FLAG_0x111` and up (0x10A–0x10E taken 19
 
 | Number | Name | Used by |
 |---|---|---|
-| 0x10F | `FLAG_SEAFOAM_SUB_ZERO_INTRO` (was `FLAG_0x10F`) | Seafoam 1F: GRANDMASTER SUB-ZERO's opening scene has played (21 December) |
-| 0x110 | `FLAG_GOT_TM14_FROM_SUB_ZERO` (was `FLAG_0x110`) | Seafoam B4F: SUB-ZERO gave TM14 BLIZZARD and is gone (21 December) |
+| 0x10F | `FLAG_SEAFOAM_SUB_ZERO_INTRO` (was `FLAG_0x10F`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |
+| 0x110 | `FLAG_GOT_TM14_FROM_SUB_ZERO` (was `FLAG_0x110`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |
 | 0x10A | `FLAG_STRANGE_CAVE_HIKER_RESCUED` (was `FLAG_0x10A`) | Carried the HIKER out of Strange Cave B4F; hides him there (19 December) |
 | 0x10B | `FLAG_STRANGE_CAVE_HIKER_THANKED` (was `FLAG_0x10B`) | His thanks on Route 21 South are done; shows him at the Cinnabar POKéMON CENTER |
 | 0x10C | `FLAG_TUTOR_POWER_GEM` (was `FLAG_0x10C`) | The Strange Cave HIKER taught POWER GEM; unlocks it at the Game Corner prize room |

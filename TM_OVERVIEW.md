@@ -17,7 +17,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM11 | SUNNY DAY | Cerulean City (item ball) | SUNNY DAY | Safari Zone East (item ball) |
 | TM12 | TAUNT | Rocket Hideout B2F (item ball) | TAUNT | Rocket Hideout B2F (item ball) |
 | TM13 | ICE BEAM | **nowhere yet** | ICE BEAM | Celadon City Game Corner Prize Room (Game Corner prize) |
-| TM14 | BLIZZARD | Pokemon Mansion B1F (item ball); Seafoam Islands B4F (given or found (script)) | BLIZZARD | Pokemon Mansion B1F (item ball) |
+| TM14 | BLIZZARD | Pokemon Mansion B1F (item ball) | BLIZZARD | Pokemon Mansion B1F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) | HYPER BEAM | Celadon City Department Store 2F (shop) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
 | TM17 | PROTECT | Power Plant (item ball) | PROTECT | Power Plant (item ball) |

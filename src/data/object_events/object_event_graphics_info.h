@@ -3579,44 +3579,4 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ditto = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
-// LIN KUEI WARRIOR (Seafoam Islands): owner's sheet, rebuilt by dev_scripts/lin_kuei/make_overworld.py;
-// both LIN KUEI sprites share lin_kuei.pal in the special NPC slot (21 December 2026)
-const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LinKueiWarrior = {
-    .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_LIN_KUEI,
-    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
-    .size = 256,
-    .width = 16,
-    .height = 32,
-    .paletteSlot = PALSLOT_NPC_SPECIAL,
-    .shadowSize = SHADOW_SIZE_M,
-    .inanimate = FALSE,
-    .disableReflectionPaletteLoad = FALSE,
-    .tracks = TRACKS_FOOT,
-    .oam = &gObjectEventBaseOam_16x32,
-    .subspriteTables = gObjectEventSpriteOamTables_16x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_LinKueiWarrior,
-    .affineAnims = gDummySpriteAffineAnimTable,
-};
 
-// GRANDMASTER SUB-ZERO (Seafoam Islands): owner's sheet, rebuilt by dev_scripts/lin_kuei/make_overworld.py;
-// both LIN KUEI sprites share lin_kuei.pal in the special NPC slot (21 December 2026)
-const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LinKueiGrandmaster = {
-    .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_LIN_KUEI,
-    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
-    .size = 256,
-    .width = 16,
-    .height = 32,
-    .paletteSlot = PALSLOT_NPC_SPECIAL,
-    .shadowSize = SHADOW_SIZE_M,
-    .inanimate = FALSE,
-    .disableReflectionPaletteLoad = FALSE,
-    .tracks = TRACKS_FOOT,
-    .oam = &gObjectEventBaseOam_16x32,
-    .subspriteTables = gObjectEventSpriteOamTables_16x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_LinKueiGrandmaster,
-    .affineAnims = gDummySpriteAffineAnimTable,
-};

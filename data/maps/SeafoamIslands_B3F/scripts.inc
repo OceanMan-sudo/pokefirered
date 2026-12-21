@@ -6,7 +6,6 @@ SeafoamIslands_B3F_MapScripts::
 	.byte 0
 
 SeafoamIslands_B3F_OnTransition::
-	call_if_defeated TRAINER_LIN_KUEI_4, SeafoamIslands_EventScript_HideWarrior
 	call_if_unset FLAG_STOPPED_SEAFOAM_B3F_CURRENT, SeafoamIslands_B3F_EventScript_CheckStoppedCurrent
 	call_if_set FLAG_STOPPED_SEAFOAM_B3F_CURRENT, SeafoamIslands_B3F_EventScript_SetNoCurrentLayout
 	end
@@ -94,21 +93,3 @@ SeafoamIslands_B3F_Movement_RideCurrentClose::
 	walk_fast_down
 	walk_fast_down
 	step_end
-
-SeafoamIslands_B3F_EventScript_Warrior::
-	trainerbattle_single TRAINER_LIN_KUEI_4, SeafoamIslands_B3F_Text_WarriorIntro, SeafoamIslands_B3F_Text_WarriorDefeat, SeafoamIslands_B3F_EventScript_WarriorDefeated
-	release
-	end
-
-@ Beaten: he vanishes in smoke and stays gone (hidden by FLAG_TEMP_1 on re-entry). His local ID comes
-@ from VAR_LAST_TALKED, so he can be moved or reordered in Porymap; keep his object's flag FLAG_TEMP_1.
-SeafoamIslands_B3F_EventScript_WarriorDefeated::
-	textcolor NPC_TEXT_COLOR_MALE
-	msgbox SeafoamIslands_B3F_Text_WarriorAfter
-	closemessage
-	copyvar VAR_0x8004, VAR_LAST_TALKED
-	call SeafoamIslands_EventScript_WarriorVanish
-	textcolor NPC_TEXT_COLOR_DEFAULT
-	release
-	end
-
