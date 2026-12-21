@@ -69,7 +69,8 @@ ROOMS['B2F'] = dict(grid=[
 # by one-way currents; the corners between islands are rocks in the water.
 #   START -> A -> B -> E -> C;  C -> A (back up), C -> D (item; D -> START),
 #   C -> G;  G -> F (item; F -> D);  G -> EXIT (warrior, ladder down).
-#   No way between E and EXIT.
+#   No way between E and EXIT. On EXIT two rocks and the warrior wall off
+#   the ladder: the only way to it is through the warrior's square (owner).
 ROOMS['B3F'] = dict(grid=[
     'U...>>....>>....',
     '....>>....>>....',
@@ -81,9 +82,9 @@ ROOMS['B3F'] = dict(grid=[
     '....<<....<<....',
     '^^^^RRvvvvRRRRRR',
     '^^^^RRvvvvRRRRRR',
-    '....<<....>>....',
-    '.o..<<....>>.K..',
-    '....<<....>>...L',
+    '....<<....>>..#L',
+    '.o..<<....>>..#.',
+    '....<<....>>..K.',
 ], start=(0, 0))
 
 ROOMS['B4F'] = dict(grid=[

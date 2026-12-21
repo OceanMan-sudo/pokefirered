@@ -243,7 +243,10 @@
     "StrangeCave_B1F",
     "StrangeCave_B2F",
     "StrangeCave_B3F",
-    "StrangeCave_B4F"
+    "StrangeCave_B4F",
+    "SeafoamIslands_B5F",
+    "SeafoamIslands_B6F",
+    "SeafoamIslands_Pit"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PalletTown",

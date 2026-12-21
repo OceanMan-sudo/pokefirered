@@ -1660,8 +1660,8 @@
     {
       "id": "LAYOUT_SEAFOAM_ISLANDS_1F",
       "name": "SeafoamIslands_1F_Layout",
-      "width": 38,
-      "height": 24,
+      "width": 32,
+      "height": 16,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
@@ -1672,8 +1672,8 @@
     {
       "id": "LAYOUT_SEAFOAM_ISLANDS_B1F",
       "name": "SeafoamIslands_B1F_Layout",
-      "width": 38,
-      "height": 23,
+      "width": 18,
+      "height": 15,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
@@ -1684,8 +1684,8 @@
     {
       "id": "LAYOUT_SEAFOAM_ISLANDS_B2F",
       "name": "SeafoamIslands_B2F_Layout",
-      "width": 38,
-      "height": 24,
+      "width": 12,
+      "height": 12,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
@@ -1696,8 +1696,8 @@
     {
       "id": "LAYOUT_SEAFOAM_ISLANDS_B3F",
       "name": "SeafoamIslands_B3F_Layout",
-      "width": 38,
-      "height": 24,
+      "width": 20,
+      "height": 17,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
@@ -1708,8 +1708,8 @@
     {
       "id": "LAYOUT_SEAFOAM_ISLANDS_B4F",
       "name": "SeafoamIslands_B4F_Layout",
-      "width": 38,
-      "height": 24,
+      "width": 20,
+      "height": 16,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
@@ -4740,6 +4740,42 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/StrangeCave_B4F/border.bin",
       "blockdata_filepath": "data/layouts/StrangeCave_B4F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B5F",
+      "name": "SeafoamIslands_B5F_Layout",
+      "width": 13,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_SeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_B5F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B5F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B6F",
+      "name": "SeafoamIslands_B6F_Layout",
+      "width": 19,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_SeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_B6F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B6F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_PIT",
+      "name": "SeafoamIslands_Pit_Layout",
+      "width": 12,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_SeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_Pit/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_Pit/map.bin"
     }
   ]
 }

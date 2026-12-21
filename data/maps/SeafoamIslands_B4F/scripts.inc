@@ -1,11 +1,8 @@
 .equ NUM_BOULDERS_PRESENT, VAR_TEMP_2
 
 SeafoamIslands_B4F_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, SeafoamIslands_B4F_OnTransition
-	map_script MAP_SCRIPT_ON_RESUME, SeafoamIslands_B4F_OnResume
-	map_script MAP_SCRIPT_ON_LOAD, SeafoamIslands_B4F_OnLoad
-	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, SeafoamIslands_B4F_OnWarp
-	map_script MAP_SCRIPT_ON_FRAME_TABLE, SeafoamIslands_B4F_OnFrame
+	@ Map scripts switched off for the Lin Kuei rebuild (21 December 2026): the old
+	@ current-stopped layouts, boulder checks and ARTICUNO no longer apply.
 	.byte 0
 
 SeafoamIslands_B4F_OnResume::
