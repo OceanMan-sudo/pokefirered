@@ -47,7 +47,7 @@ The cashier's and prize giver's lines are adapted from the old clerk's.
 
 ## Cinnabar's trainers (owner, 21 December)
 
-Built 21 December, to test. All double battles, same strength (`.iv = 100`) and AI as Saffron's. Teams for CORAL, SILAS and CLIFF are the owner's; he asked Claude to make the COOLTRAINER's from lesser-used POKéMON. Names and lines are Claude's, on the owner's themes.
+Built, tested and working (owner, 21 December). All double battles, same strength (`.iv = 100`) and AI as Saffron's. Teams for CORAL, SILAS and CLIFF are the owner's; he asked Claude to make the COOLTRAINER's from lesser-used POKéMON. Names and lines are Claude's, on the owner's themes.
 
 | Trainer | Team |
 |---|---|

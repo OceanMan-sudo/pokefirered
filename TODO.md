@@ -12,7 +12,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 
 1. **Test Routes 19 and 20** (owner testing now) and the Route 21 retests (POWER GEM learners, the quiet mimes, DIVE BALL, AUTO FAST SURF), plus the Shadow Claw tutor: steps under [Waiting to be tested](#waiting-to-be-tested).
 2. ~~**Seafoam Islands**~~ ✅ done and tested 21 December: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
-3. **Cinnabar Island**: redo BLAINE (his ARCANINE is at 50 only as a stop-gap; set the cap to his new highest level), ~~the Battle House~~ (built 21 December, to test), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), the legends quest in the left house ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), the SEEL "SEELOR" trade for a PONYTA (adjust, since SAIGE's SEEL trade on Route 5 changed), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
+3. **Cinnabar Island** (the legends house first; BLAINE and his gym last, once the rest of Cinnabar is done: owner, 21 December): redo BLAINE (his ARCANINE is at 50 only as a stop-gap; set the cap to his new highest level), ~~the Battle House~~ ✅ (tested 21 December), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), the legends quest in the left house ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), the SEEL "SEELOR" trade for a PONYTA (adjust, since SAIGE's SEEL trade on Route 5 changed), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
 4. **Pokémon Mansion**: teams and encounters.
 5. **Sevii Islands 1–3** (One Island, Mt. Ember, Two Island, Three Island).
 6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 50, from FireRed's team).
@@ -44,7 +44,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 | Running | Run from the start (no shoes needed), allowed everywhere. Auto-run switchable, off at first |
 | Wild battles | Hold B as the wild Pokémon slides in to get an escape prompt (usual escape checks; a failed escape costs the turn) |
 | All 386 obtainable | Not required for version 1; some can wait |
-| Unfinished areas | Seafoam Resort, `NewMap1` and the Cinnabar Battle House are part of version 1 |
+| Unfinished areas | Seafoam Resort and `NewMap1` are part of version 1 |
 | Friendship evolutions | Keep as they are (owner, 29 November) |
 | Move relearner | The FAT MAN in the Fuchsia SAFARI ZONE office, free and unlimited once a TAUROS is caught (13 December) |
 | Egg moves without a parent, Gen 1–2-only TM entries | Drop them (owner, 29 November). List to be shown before removal |
@@ -90,7 +90,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 ## Phases 1–5 (done apart from these)
 
 Phases 1–4 (serious bugs, easy features, rules and battle features, Fairy type) are done and tested; Phase 5's learnset and ability rebuild is done (see [LEARNSETS.md](LEARNSETS.md) and [CHANGELOG.md](CHANGELOG.md)). The legendary beasts moved to [after 1.0](#after-version-10). Left over:
-- [x] BUG-03 Cinnabar Battle House (trainers, fee and FLAME ORB prize in 21 December, to test)
+- [x] BUG-03 Cinnabar Battle House (done and tested 21 December)
 - [ ] Drop egg moves that have no parent and the Generation 1–2-only TM entries (decided 29 November; show the list first)
 - [ ] Plan where each missing Pokémon will come from ([list](#pokémon-without-a-source))
 
@@ -216,7 +216,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | `NewMap1` | Vermilion's SURGE hype house (3 December); needs a proper name | ✅ | — | — |
 
 ## Phase 7: finish version 1
-- [ ] Finish the unfinished areas: Seafoam Resort (BUG-08), name `NewMap1`, Cinnabar Battle House (BUG-03)
+- [ ] Finish the unfinished areas: Seafoam Resort (BUG-08), name `NewMap1`
 - [ ] After-Champion VS SEEKER teams follow the new teams (owner, 19 December; 26 trainers, 29 teams; BEN, TIMMY, CHAD, KELSEY, RICKY, JEFF and ISABELLE still have FireRed's)
 - [ ] Check every NPC line, sign and hint against the changed game (includes BUG-07 and BUG-18); list first
 - [ ] Remaining bugs in [BUGS.md](BUGS.md) (rechecked 20 December): BUG-03 and 08 come with Cinnabar and Seafoam (09 fixed 21 December); BUG-07 (Vermilion GOOD ROD hint) with the water sweep; BUG-15 to decide; small leftovers in BUG-14, 16 and 18; BUG-21 to test
@@ -275,8 +275,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
-- [ ] Cinnabar Battle House (21 December). Team for four double battles at 42–43 (cap 50): CHARIZARD 45, JOLTEON 45, LAPRAS 45, ALAKAZAM 44, SNORLAX 45, VENUSAUR 44. Check: the cashier asks ¥100 on entering (YES, NO and too little money); all four trainers battle as doubles; SILAS opens with KAKUNA and METAPOD, and his HERACROSS is burned by its FLAME ORB; RAINA's POLITOED starts the rain; YOUNGSTER and RATTATA talk; the prize clerk gives the FLAME ORB once all four are beaten; coming back asks ¥100 again, rematches work and earn one MOOMOO MILK. FACADE from a burned POKéMON hits about twice as hard as when healthy.
-- [ ] FLAME ORB and TOXIC ORB (21 December). Give both to yourself from the debug menu (items 90 and 91), hold them in a wild battle and use a harmless move. Check: the holder is burned / badly poisoned at the end of the first turn, with no damage until the end of the second; nothing happens to a FIRE type (FLAME ORB) or a POISON or STEEL type (TOXIC ORB), or if it already has a status; the orb stays held; MACHAMP or another GUTS user hits harder once burned. Team: MACHAMP 45 (GUTS), SNORLAX 45, ARCANINE 45, MUK 45.
+- [ ] FACADE from a burned POKéMON (21 December): hits about twice as hard as when healthy (the owner tested the rest of the Battle House).
 - [ ] Cinnabar houses (21 December). Run `touch data/layouts/layouts.json` before `make`. Check: both buildings look right; both doors swing open as you go in; the left house opens into an empty room and its mat brings you back to its own door; the Battle House still works; walking behind both roofs and past the planters looks right. No team needed.
 - [ ] Seafoam Islands (21 December): back to FireRed's original. Check: STRENGTH used once stays on after every ladder and fall inside Seafoam and turns off after leaving; ARTICUNO is back on B4F; the old Seafoam puzzle works as in FireRed.
 - [ ] Routes 19 and 20 (19 December, owner testing now; [CHANGELOG](CHANGELOG.md#still-to-test)). Team around the level 46 cap (e.g. CHARIZARD 44, JOLTEON 44, LAPRAS 44, ALAKAZAM 43, SNORLAX 43, DUGTRIO 43). Route 19: the seven trainers' teams (up to level 40), TONY, DOUGLAS, AXLE and ALICE gone; the beach SWIMMER at (9, 12) gives her full speech, then her short line until every Route 19 trainer is beaten, then teaches SCORCH SAND once (try MAGCARGO, SANDSLASH, ARCANINE); SCORCH SAND's animation is one hot-sand burst with the target shaking; the prize room then lists SCORCH SAND for 2,000 COINS. Surfing: TENTACOOL 25–40, SHELLDER and STARYU 34–38, HORSEA 31–35, SEADRA 41–43. Route 20: the seven trainers' teams, BARRY, ROGER and DEAN gone, no SEAGALLOP boat (the rocks are back) and the west opening past Seafoam still open. Surfing: REMORAID 25–40, TENTACOOL and SEEL 30–40, HORSEA and DRATINI 31–34.
