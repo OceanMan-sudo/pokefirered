@@ -102,6 +102,10 @@ def touch_up(name):
         for k, dx in ((0, 0), (3, 0), (4, 1), (9, 0)):          # front frames, walking frame 4 sits 1 right
             for y, (x0, row) in FRONT.items():
                 for i, v in enumerate(row.split()): a[y, k * 16 + x0 + dx + i] = int(v, 16)
+    if name == 'grandmaster':                                    # walking-down frames get the standing frame's eyes
+        for k, dx in ((3, -1), (4, 1)):                          # (owner, 21 December: they were blurred)
+            for y in (18, 19):
+                a[y, k * 16 + 3 + dx:k * 16 + 13 + dx] = a[y, 3:13]
     for k in (2, 7, 8):                                          # side frames face west: an eye behind the front skin
         f = a[:, k * 16:k * 16 + 16]
         for y in range(15, 23):
