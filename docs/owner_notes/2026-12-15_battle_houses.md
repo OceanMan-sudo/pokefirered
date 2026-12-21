@@ -53,7 +53,7 @@ Built 21 December, to test. All double battles, same strength (`.iv = 100`) and 
 |---|---|
 | BEAUTY CORAL (loves the beach life) | Bellossom 43 (White Herb): Leaf Storm, Drain Punch, Sleep Powder, Quiver Dance · Jumpluff 43 (Focus Sash): Tailwind, Sleep Powder, Dazzle Gleam, Giga Drain |
 | BUG CATCHER SILAS (some POKéMON don't want to evolve) | Kakuna 43 and Metapod 43 (their normal moves) · Heracross 43 (Guts, Flame Orb): Protect, Megahorn, Reversal, Counter · Shuckle 43 (BrightPowder): Toxic, Protect, Dig, Encore |
-| HIKER CLIFF (asks about BLAINE, who has a RHYDON of his own) | Rhydon 43 (Rock Head, Expert Belt): Double-Edge, Rock Slide, Focus Punch, Poison Jab · Golem 43 (Sturdy, Chesto Berry): Rock Slide, Spikes, Roar, Rest |
+| HIKER CLIFF (asks about BLAINE, who has a RHYDON of his own: an anime reference, **BLAINE's gym team does not get one**, owner) | Rhydon 43 (Rock Head, Expert Belt): Double-Edge, Rock Slide, Focus Punch, Poison Jab · Golem 43 (Sturdy, Chesto Berry): Rock Slide, Spikes, Roar, Rest |
 | COOLTRAINER RAINA (thrill and stress of competition) | Rain team: Politoed 42 (Drizzle, Sitrus Berry): Surf, Icy Wind, Hyper Voice, Protect · Lanturn 42 (Volt Absorb, Magnet): Thunder, Surf, Signal Beam, Confuse Ray · Mantine 42 (Swift Swim, Mystic Water): Surf, Air Cutter, Confuse Ray, Haze · Quagsire 42 (Water Absorb, Leftovers): Waterfall, Dig, Ice Punch, Yawn |
 
 - Every move is learnable in this hack. GRASS is RAINA's weak spot; Icy Wind, Ice Punch, Air Cutter and Signal Beam are her answers.
