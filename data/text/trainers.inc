@@ -73,8 +73,8 @@ Route6_Text_IsabelleRematchIntro::
 	.string "Well, okay. I'll play this once.$"
 
 Route6_Text_ElijahRematchIntro::
-	.string "Hey, long time!\n"
-	.string "Have you gotten better?$"
+	.string "My BUTTERFREE got even tougher!\n"
+	.string "Wanna see?$"
 
 Route8_Text_AidanRematchIntro::
 	.string "Cops and women don't mix.\n"
@@ -182,8 +182,8 @@ Route10_Text_CarolRematchIntro::
 	.string "I've been hiking for too long…$"
 
 Route11_Text_HugoRematchIntro::
-	.string "Win, lose, or draw!\n"
-	.string "Now for our rematch!$"
+	.string "Snake eyes last time...\n"
+	.string "Let's roll again!$"
 
 Route11_Text_JasperRematchIntro::
 	.string "This rematch is also brought to\n"
@@ -579,8 +579,10 @@ Route21_North_Text_RonaldRematchIntro::
 	.string "biting?$"
 
 Route21_North_Text_WadeRematchIntro::
-	.string "I got a big haul again!\n"
-	.string "Wanna go for it once more?$"
+	.string "You return to face the legendary\n"
+	.string "MAGIKARP FISHERMAN?! Fool!\p"
+	.string "My MAGIKARP have trained in\n"
+	.string "the deep!$"
 
 Route21_North_Text_SpencerRematchIntro::
 	.string "The sea cleanses my body and soul!$"

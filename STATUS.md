@@ -23,7 +23,6 @@
 
 ## Waiting on the owner
 
-- **Rematch intro lines (20 December):** four trainers have new first-battle lines but the original game's rematch line: GAMER HUGO (Route 11), FISHERMAN WADE (Route 21), BUG CATCHER ELIJAH (Route 6), CUE BALL LUKE (Route 16). Texts in `data/text/trainers.inc`. Waiting on the owner's choice of new lines.
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: ARCANINE raised to 50 for now (owner, 17 December), so the cap after SABRINA is 50; BLAINE is redone at Cinnabar. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
 - Homes still to pick: TM13 ICE BEAM, TM24 THUNDERBOLT, TM35 FLAMETHROWER (owner has an idea), and the egg move tutor.
