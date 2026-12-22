@@ -15,7 +15,7 @@ The owner hates the switch puzzle, so every sliding door is permanently open and
 ## Still open
 
 - OFFICER JENNY asking the player to beat the burglars (ARNIE, SIMON, LEWIS): the owner's earlier idea, maybe a small separate request later.
-- **Items:** started 21 December: B1F (23, 4) is now METAL POWDER (was an ULTRA BALL). The other items are unchanged so far.
+- **Items:** started 21 December: B1F (23, 4) is now METAL POWDER (was an ULTRA BALL). The owner kept the other items as they are (21 December): items done.
 
 ## Trainers
 
