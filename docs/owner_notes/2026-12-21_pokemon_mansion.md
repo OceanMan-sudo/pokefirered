@@ -15,8 +15,24 @@ The owner hates the switch puzzle, so every sliding door is permanently open and
 ## Still open
 
 - OFFICER JENNY asking the player to beat the burglars (ARNIE, SIMON, LEWIS): the owner's earlier idea, maybe a small separate request later.
-- **Two trainer lines no longer fit** (owner, 21 December: reword them when we go through the Mansion's trainers): 2F BURGLAR ARNIE after the battle, "The switches here open and close alternating sets of doors." and before it, "I can't get out! This old place is one big puzzle."; 3F SCIENTIST BRAYDON after the battle, "So, you're stuck? Try jumping off over there!" (the jump still works, it just isn't needed).
-- **Next chat (owner): trainers and items.** The seven trainers still have their old teams (Lv 29–38): TED and JOHNSON on 1F, ARNIE on 2F, SIMON and BRAYDON on 3F, LEWIS and IVAN on B1F.
+- **BURGLAR LEWIS's three lines:** still FireRed's. The owner's new ones quote a song, so Claude left them for him to type into `data/maps/PokemonMansion_B1F/text.inc`, or he picks other lines.
+- **Items:** next after the trainers.
+
+## Trainers
+
+Owner's teams and lines (21 December, to test). No held items; none has a VS SEEKER rematch team. JOHNSON keeps all his FireRed lines; ARNIE keeps his first two and BRAYDON his defeat line (owner).
+
+| Floor | Trainer | Team |
+|---|---|---|
+| 1F | SCIENTIST TED | MAGNETON 43, ELECTRODE 43, JYNX 43 |
+| 1F | YOUNGSTER JOHNSON | EXEGGCUTE, EKANS, CHARMANDER, RATICATE, all 42 |
+| 2F | BURGLAR ARNIE | PERSIAN 44, SNEASEL 44 |
+| 3F | BURGLAR SIMON | MUK 45 |
+| 3F | SCIENTIST BRAYDON | PORYGON 43, LICKITUNG 43, KADABRA 43 |
+| B1F | BURGLAR LEWIS | SMEARGLE 43 (TEETER DANCE, SING, MOONLIGHT, BEAT UP), MR. MIME 43, AIPOM 43 |
+| B1F | SCIENTIST IVAN | PORYGON2 45 |
+
+LEWIS's party uses custom moves for SMEARGLE, so MR. MIME and AIPOM have their normal level 43 moves written out; update them if their learnsets change.
 
 ## MR. FUJI's diaries (built 21 December, to test)
 

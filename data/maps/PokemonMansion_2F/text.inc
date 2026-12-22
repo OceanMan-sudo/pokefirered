@@ -11,6 +11,9 @@ PokemonMansion_1F_Text_ArnieDefeat::
     .string "My bag of loot!$"
 
 PokemonMansion_1F_Text_ArniePostBattle::
-    .string "The switches here open and close\n"
-    .string "alternating sets of doors.$"
+    .string "The switches here used to open and\n"
+    .string "close alternating sets of doors.\p"
+    .string "But they stopped working.\p"
+    .string "Doesn't make this place any less\n"
+    .string "confusing.$"
 

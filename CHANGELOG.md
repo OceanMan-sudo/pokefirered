@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Pokémon Mansion trainers (21 December, owner's teams and lines, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md#trainers)):** all seven have new teams at 42–45 (were 29–38), and TED, ARNIE, SIMON, BRAYDON and IVAN have new lines. LEWIS's lines are still FireRed's. *Not yet tested.*
 - **Pokémon Mansion wild Pokémon (21 December, owner's tables):** 1F to 3F: SLUGMA, GRIMER, KOFFING, RATICATE 20% each (35–40), MUK and WEEZING 10% each (41–42). B1F: the same four at 20% each, MAGMAR 10% (35), WOBBUFFET 5% (35–41), DITTO 5% (35–38). MAGCARGO and CASTFORM no longer appear here. *Not yet tested.*
 - **MR. FUJI's diaries (21 December, owner's design and dialogue, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)):** MR. FUJI meets the player at the Pokémon Mansion's front door and asks for the four diaries (new texts by the owner). Collecting all four earns TM30 SHADOW BALL; he goes home to Lavender, where the bookcase holds the diaries. PROF. OAK's AIDE on Route 15 gives the CHOICE BAND for 50 species instead of TM30. *Not yet tested by the owner.*
 - **Pokémon Mansion doors (21 December, owner, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)):** the switch puzzle is gone: every door is permanently open and the statues only say they are peculiar and appear to be out of order. *Not yet tested.*

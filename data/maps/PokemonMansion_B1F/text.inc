@@ -10,13 +10,18 @@ PokemonMansion_B1F_Text_LewisPostBattle::
     .string "The residents must've left them.$"
 
 PokemonMansion_B1F_Text_IvanIntro::
-    .string "This place is ideal for a lab.\n"
-    .string "Look at all this space.$"
+    .string "Who sent you?!\p"
+    .string "The POKéMON LAB? The POLICE? My\n"
+    .string "ex-wife?!\p"
+    .string "You'll never take me alive!$"
 
 PokemonMansion_B1F_Text_IvanDefeat::
-    .string "What was that for?$"
+    .string "I demand a peer review!$"
 
 PokemonMansion_B1F_Text_IvanPostBattle::
-    .string "I like it here.\n"
-    .string "It's conducive to my studies.$"
+    .string "My latest invention allows me to\n"
+    .string "communicate with ABRA\l"
+    .string "telepathically!\p"
+    .string "So far, it's only asked me to leave\n"
+    .string "it alone…$"
 
