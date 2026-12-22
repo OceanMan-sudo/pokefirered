@@ -16,7 +16,7 @@ The owner hates the switch puzzle, so every sliding door is permanently open and
 
 - OFFICER JENNY asking the player to beat the burglars (ARNIE, SIMON, LEWIS): the owner's earlier idea, maybe a small separate request later.
 - **Two trainer lines no longer fit** (owner, 21 December: reword them when we go through the Mansion's trainers): 2F BURGLAR ARNIE after the battle, "The switches here open and close alternating sets of doors." and before it, "I can't get out! This old place is one big puzzle."; 3F SCIENTIST BRAYDON after the battle, "So, you're stuck? Try jumping off over there!" (the jump still works, it just isn't needed).
-- **Next chat (owner): trainers and items.** The six trainers still have FireRed's teams (Lv 29–38).
+- **Next chat (owner): trainers and items.** The seven trainers still have their old teams (Lv 29–38): TED and JOHNSON on 1F, ARNIE on 2F, SIMON and BRAYDON on 3F, LEWIS and IVAN on B1F.
 
 ## MR. FUJI's diaries (built 21 December, to test)
 
