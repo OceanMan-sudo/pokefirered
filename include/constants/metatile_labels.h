@@ -166,6 +166,9 @@
 #define METATILE_PokemonMansion_Statue_RedEyes                           0x34D
 #define METATILE_PokemonMansion_Statue_RedEyes_Basement                  0x34F
 #define METATILE_PokemonMansion_Statue_RedEyes_Shade                     0x34E
+#define METATILE_PokemonMansion_Table_BottomLeft                        0x310
+#define METATILE_PokemonMansion_Table_BottomMid                         0x311
+#define METATILE_PokemonMansion_Table_BottomRight                       0x312
 #define METATILE_PokemonMansion_Wall_EndCap                              0x2B5
 #define METATILE_PokemonMansion_Wall_EndCap_Basement                     0x2B0
 #define METATILE_PokemonMansion_Wall_EndPost_Bottom                      0x2AD

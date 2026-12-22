@@ -61,9 +61,9 @@ Route15_WestEntrance_2F_EventScript_RightBinoculars::
 # 31 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 
 # 32 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-@ PROF. OAK's AIDE: gives TM30 SHADOW BALL for 50 species caught (was the EXP. SHARE until 12 December 2026;
+@ PROF. OAK's AIDE: gives the CHOICE BAND for 50 species caught (owner, 21 December 2026; was TM30 SHADOW BALL, which
 # 33 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-@ the owner may move this reward later).
+@ MR. FUJI gives now, and the EXP. SHARE before that). New flag, so a save that got TM30 here can still get it.
 # 34 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 Route15_WestEntrance_2F_EventScript_Aide::
 # 35 "data/maps/Route15_WestEntrance_2F/scripts.pory"
@@ -73,7 +73,7 @@ Route15_WestEntrance_2F_EventScript_Aide::
 # 37 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	call Route15_WestEntrance_2F_EventScript_GetAideRequestInfo
 # 38 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	goto_if_set FLAG_GOT_TM30_FROM_OAKS_AIDE, Route15_WestEntrance_2F_EventScript_AlreadyGotTM30
+	goto_if_set FLAG_GOT_CHOICE_BAND_FROM_OAKS_AIDE, Route15_WestEntrance_2F_EventScript_AlreadyGotChoiceBand
 # 39 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	msgbox Route15_WestEntrance_2F_Text_GiveItemIfCaughtEnough, MSGBOX_YESNO
 # 40 "data/maps/Route15_WestEntrance_2F/scripts.pory"
@@ -91,15 +91,15 @@ Route15_WestEntrance_2F_EventScript_Aide::
 # 46 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	msgbox Route15_WestEntrance_2F_Text_GreatHereYouGo
 # 47 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	checkitemspace ITEM_TM30
+	checkitemspace ITEM_CHOICE_BAND
 # 48 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	goto_if_eq VAR_RESULT, FALSE, Aide_EventScript_NoRoomForItem
 # 49 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	giveitem_msg Route15_WestEntrance_2F_Text_ReceivedItemFromAide, ITEM_TM30
+	giveitem_msg Route15_WestEntrance_2F_Text_ReceivedItemFromAide, ITEM_CHOICE_BAND
 # 50 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	setflag FLAG_GOT_TM30_FROM_OAKS_AIDE
+	setflag FLAG_GOT_CHOICE_BAND_FROM_OAKS_AIDE
 # 51 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	msgbox Route15_WestEntrance_2F_Text_ExplainTM30
+	msgbox Route15_WestEntrance_2F_Text_ExplainChoiceBand
 # 52 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	release
 # 53 "data/maps/Route15_WestEntrance_2F/scripts.pory"
@@ -107,9 +107,9 @@ Route15_WestEntrance_2F_EventScript_Aide::
 # 54 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 
 # 55 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-Route15_WestEntrance_2F_EventScript_AlreadyGotTM30::
+Route15_WestEntrance_2F_EventScript_AlreadyGotChoiceBand::
 # 56 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	msgbox Route15_WestEntrance_2F_Text_ExplainTM30
+	msgbox Route15_WestEntrance_2F_Text_ExplainChoiceBand
 # 57 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	release
 # 58 "data/maps/Route15_WestEntrance_2F/scripts.pory"
@@ -121,7 +121,7 @@ Route15_WestEntrance_2F_EventScript_GetAideRequestInfo::
 # 61 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	buffernumberstring STR_VAR_1, REQUIRED_CAUGHT_MONS
 # 62 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	bufferitemname STR_VAR_2, ITEM_TM30
+	bufferitemname STR_VAR_2, ITEM_CHOICE_BAND
 # 63 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	return
 # 64 "data/maps/Route15_WestEntrance_2F/scripts.pory"
@@ -350,11 +350,13 @@ Route15_WestEntrance_2F_Text_ResortConstruction::
 	.string "the SEAFOAM ISLANDS. It looks like\l"
 	.string "a huge resort is being built!$"
 
-Route15_WestEntrance_2F_Text_ExplainTM30::
+Route15_WestEntrance_2F_Text_ExplainChoiceBand::
 # 173 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	.string "TM30 contains SHADOW BALL. It's a\n"
-	.string "GHOST-type attack that may also\l"
-	.string "lower the target's SP. DEF.$"
+	.string "The CHOICE BAND powers up a\n"
+	.string "POKéMON's physical moves.\p"
+	.string "But the holder can only use the\n"
+	.string "first move it picks, so choose\l"
+	.string "wisely!$"
 
 Route15_WestEntrance_2F_Text_CoolTrainerIntro::
 # 177 "data/maps/Route15_WestEntrance_2F/scripts.pory"

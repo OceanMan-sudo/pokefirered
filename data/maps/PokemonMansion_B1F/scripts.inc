@@ -1,12 +1,14 @@
 PokemonMansion_B1F_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, PokemonMansion_B1F_OnLoad
 	.byte 0
+
+@ Collected diaries (data/scripts/fuji_diaries.pory) are gone from their tables
+PokemonMansion_B1F_OnLoad::
+	call_if_set FLAG_COLLECTED_DIARY_SEPT_1, FujiDiaries_EventScript_ClearSept1st
+	end
 
 PokemonMansion_B1F_EventScript_Statue::
 	msgbox PokemonMansion_Text_PeculiarStatue, MSGBOX_SIGN
-	end
-
-PokemonMansion_B1F_EventScript_DiarySep1st::
-	msgbox PokemonMansion_B1F_Text_MewtwoIsFarTooPowerful, MSGBOX_SIGN
 	end
 
 PokemonMansion_B1F_EventScript_Lewis::

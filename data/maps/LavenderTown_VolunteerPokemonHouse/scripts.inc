@@ -1,9 +1,11 @@
 LavenderTown_VolunteerPokemonHouse_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FujiDiaries_EventScript_LavenderOnTransition
 	.byte 0
 
 LavenderTown_VolunteerPokemonHouse_EventScript_MrFuji::
 	lock
 	faceplayer
+	goto_if_set FLAG_FUJI_DIARIES_DONE, LavenderTown_VolunteerPokemonHouse_EventScript_FujiDiariesDone
 	goto_if_set FLAG_GOT_POKE_FLUTE, LavenderTown_VolunteerPokemonHouse_EventScript_AlreadyHavePokeFlute
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_IdLikeYouToHaveThis
 	checkitemspace ITEM_POKE_FLUTE
@@ -11,6 +13,11 @@ LavenderTown_VolunteerPokemonHouse_EventScript_MrFuji::
 	setflag FLAG_GOT_POKE_FLUTE
 	giveitem_msg LavenderTown_VolunteerPokemonHouse_Text_ReceivedPokeFluteFromMrFuji, ITEM_POKE_FLUTE, 1, MUS_OBTAIN_KEY_ITEM
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_ExplainPokeFlute
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_FujiDiariesDone::
+	msgbox FujiDiaries_Text_LavenderFujiBack
 	release
 	end
 
@@ -45,7 +52,13 @@ LavenderTown_VolunteerPokemonHouse_EventScript_Youngster::
 	end
 
 LavenderTown_VolunteerPokemonHouse_EventScript_YoungsterFujiBack::
+	goto_if_set FLAG_TEMP_2, LavenderTown_VolunteerPokemonHouse_EventScript_YoungsterFujiAway
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiWasPrayingForCubonesMother
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_YoungsterFujiAway::
+	msgbox FujiDiaries_Text_LavenderFujiAway
 	release
 	end
 
@@ -76,12 +89,8 @@ LavenderTown_VolunteerPokemonHouse_EventScript_PokemonFanMagazine::
 	releaseall
 	end
 
-LavenderTown_VolunteerPokemonHouse_EventScript_Bookshelf::
-	msgbox LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf, MSGBOX_SIGN
-	end
-
 @ OLD WOMAN at (7, 4) (owner, 9 December): nature changer for a ¥9,800 donation; appears once MR. FUJI is
-@ rescued (shares FLAG_HIDE_POKEHOUSE_FUJI with him). Uses the shared nature specials (data/scripts/qol_npcs.inc).
+@ rescued (FLAG_HIDE_POKEHOUSE_FUJI). Uses the shared nature specials (data/scripts/qol_npcs.inc).
 LavenderTown_VolunteerPokemonHouse_EventScript_NatureChanger::
 	lock
 	faceplayer

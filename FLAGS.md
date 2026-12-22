@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x118` and up (0x10A–0x10E taken 19 December, 0x10F–0x111 on 21 December) (check before using them); `VAR_0x4099` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x120` and up (0x10A–0x10E taken 19 December, 0x10F–0x11F on 21 December) (check before using them); `VAR_0x4099` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -13,6 +13,15 @@ Free and checked (14 December 2026): `FLAG_0x118` and up (0x10A–0x10E taken 19
 | 0x115 | `FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x115`) | Cinnabar legends house collector: gave ICE BEAM for ARTICUNO (21 December) |
 | 0x116 | `FLAG_GOT_TM35_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x116`) | Cinnabar legends house collector: gave FLAMETHROWER for MOLTRES (21 December) |
 | 0x117 | `FLAG_TRADED_MEWTWO_CARD` (was `FLAG_0x117`) | Cinnabar legends house collector: traded the CHARIZARD CARD for the MEWTWO CARD (21 December) |
+| 0x118 | `FLAG_MET_FUJI_IN_MANSION` (was `FLAG_0x118`) | MR. FUJI has asked about his diaries in the Pokémon Mansion (either answer); he waits at (6, 30) from then on (21 December) |
+| 0x119 | `FLAG_FUJI_DIARIES_QUEST` (was `FLAG_0x119`) | agreed to find MR. FUJI's diaries; they can be collected from then on (21 December) |
+| 0x11A | `FLAG_COLLECTED_DIARY_JULY_5` (was `FLAG_0x11A`) | Pokémon Mansion 2F (25, 4) diary collected (21 December) |
+| 0x11B | `FLAG_COLLECTED_DIARY_JULY_10` (was `FLAG_0x11B`) | Pokémon Mansion 2F (6, 31) diary collected (21 December) |
+| 0x11C | `FLAG_COLLECTED_DIARY_FEB_6` (was `FLAG_0x11C`) | Pokémon Mansion 3F (8, 16) diary collected (21 December) |
+| 0x11D | `FLAG_COLLECTED_DIARY_SEPT_1` (was `FLAG_0x11D`) | Pokémon Mansion B1F (21, 27) diary collected (21 December) |
+| 0x11E | `FLAG_FUJI_DIARIES_DONE` (was `FLAG_0x11E`) | MR. FUJI has his diaries back and gave TM30 SHADOW BALL; he is home in Lavender (21 December) |
+| 0x11F | `FLAG_GOT_CHOICE_BAND_FROM_OAKS_AIDE` (was `FLAG_0x11F`) | Route 15 gatehouse aide gave the CHOICE BAND (50 species) (21 December) |
+| 0x26C | `FLAG_POKEMON_MANSION_SWITCH_STATE` | **Unused since 21 December** (Mansion doors always open); may be set in an old save |
 | 0x112 | `FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE` (was `FLAG_0x112`) | Cinnabar Battle House prize given; opens rematches there (21 December) |
 | 0x10F | `FLAG_SEAFOAM_SUB_ZERO_INTRO` (was `FLAG_0x10F`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |
 | 0x110 | `FLAG_GOT_TM14_FROM_SUB_ZERO` (was `FLAG_0x110`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |
@@ -88,7 +97,7 @@ Free and checked (14 December 2026): `FLAG_0x118` and up (0x10A–0x10E taken 19
 | 0x4097 | `VAR_POWER_PLANT_THUNDER` (was `VAR_0x4097`, a variable) | Power Plant roof thunderclaps: how many of the three have happened (0-3); each happens once ever |
 | 0x4096 | `VAR_WONDER_TRADE_TIER` (was `VAR_0x4096`, a variable) | Silph Co. 7F wonder trade: highest tier the machine has announced (its tier 2 and 3 lines play once) |
 | 0x180 | `FLAG_HIDE_ROUTE12_TM18` (was `FLAG_HIDE_ROUTE15_TM18`) | Route 12 item ball (18, 36), now TM18 RAIN DANCE (moved from Route 15, 12 December). The old Route 12 TM48 flag 0x17E is unused (left so a save that took TM48 still sees this ball) |
-| 0x256 | `FLAG_GOT_TM30_FROM_OAKS_AIDE` (was `FLAG_GOT_EXP_SHARE_FROM_OAKS_AIDE`) | Route 15 gatehouse 2F AIDE gave TM30 SHADOW BALL (was the EXP. SHARE until 12 December) |
+| 0x256 | `FLAG_GOT_TM30_FROM_OAKS_AIDE` (was `FLAG_GOT_EXP_SHARE_FROM_OAKS_AIDE`) | **No longer used since 21 December** (the AIDE gives the CHOICE BAND now, flag 0x11F). Was: Route 15 gatehouse 2F AIDE gave TM30 SHADOW BALL (was the EXP. SHARE until 12 December) |
 | 0x0CB | `FLAG_ROUTE8_MILTANK_CURED` (was `FLAG_0x0CB`) | Route 8 MOO MOO MEADOWS: the NURSE was given a SITRUS BERRY; the sick MILTANK is cured, the BEAUTY sells MOOMOO MILK |
 | 0x0D4 | `FLAG_BOUGHT_PRIZE_CLEFAIRY` (was `FLAG_0x0D4`) | Celadon Game Corner prize room: CLEFAIRY bought (one of the five prize POKéMON; all five set = sold out, checked by the coming Celadon reward NPC) |
 | 0x0D5 | `FLAG_BOUGHT_PRIZE_DELIBIRD` (was `FLAG_0x0D5`) | Celadon Game Corner prize room: DELIBIRD bought |

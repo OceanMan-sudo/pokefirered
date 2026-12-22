@@ -63,5 +63,5 @@ Built, tested and working (owner, 21 December). All double battles, same strengt
 
 ## Still to come
 
-- **CHOICE BAND:** decided 21 December: the Route 15 AIDE gives it for 50 species caught ([plan](2026-12-21_pokemon_mansion.md)).
+- **CHOICE BAND:** since 21 December the Route 15 AIDE gives it for 50 species caught ([plan](2026-12-21_pokemon_mansion.md)).
 

@@ -13,7 +13,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 1. **Test Routes 19 and 20** (owner testing now) and the Route 21 retests (POWER GEM learners, the quiet mimes, DIVE BALL, AUTO FAST SURF), plus the Shadow Claw tutor: steps under [Waiting to be tested](#waiting-to-be-tested).
 2. ~~**Seafoam Islands**~~ ✅ done and tested 21 December: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
 3. **Cinnabar Island** (the legends house first; BLAINE and his gym last, once the rest of Cinnabar is done: owner, 21 December): redo BLAINE (his ARCANINE is at 50 only as a stop-gap; set the cap to his new highest level), ~~the Battle House~~ ✅ (tested 21 December), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), the legends quest in the left house ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), the SEEL "SEELOR" trade for a PONYTA (adjust, since SAIGE's SEEL trade on Route 5 changed), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
-4. **Pokémon Mansion** (started 21 December, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)): ~~all doors open~~ (built, to test), a quest that makes the player explore, then teams and encounters.
+4. **Pokémon Mansion** (started 21 December, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)): ~~all doors open~~ and ~~MR. FUJI's diaries quest~~ (built, to test), then teams and encounters.
 5. **Sevii Islands 1–3** (One Island, Mt. Ember, Two Island, Three Island).
 6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 50, from FireRed's team).
 7. **Route 23, Victory Road, the League**: Elite Four, the second Route 22 rival fight and the Champion (all still FireRed's).
@@ -65,7 +65,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [ ] **Johto starter gift NPC in Silph Co.** after the Rocket mission (today one Johto starter comes from the Celadon Hotel rescue or the ROOST CAFE: decide how the two fit together)
 - [ ] **Berry houses** (Pewter, Celadon, Vermilion) restyled like Emerald's berry shop north of Petalburg Woods
 - [ ] **Review the gatehouse east of Vermilion** (Route 11's east gatehouse, `Route11_EastEntrance`)
-- [ ] **New place for TM30 SHADOW BALL:** decided 21 December, not built: MR. FUJI's diaries quest in the Pokémon Mansion; the Route 15 AIDE gives the CHOICE BAND instead ([plan](docs/owner_notes/2026-12-21_pokemon_mansion.md))
+- [x] ~~New place for TM30 SHADOW BALL~~: MR. FUJI's diaries quest in the Pokémon Mansion (21 December); the Route 15 AIDE gives the CHOICE BAND instead
 - [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)
 - [ ] **SOFT SAND in Diglett's Cave** (today only a Game Corner prize)
 - [ ] **TOXIC ORB in Fuchsia City** (owner, 21 December: "probably"; it has no home yet, item 91)
@@ -275,6 +275,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] MR. FUJI's diaries (21 December). First look in his Lavender house: he is away and the YOUNGSTER says so; the nature changer is still there. Enter the Mansion by the front door: the scene plays, answer NO and talk to him again, then YES. Talk again: "4 left". Collect the diaries (2F north-east table and south-west table, 3F west table, B1F centre table): each book vanishes and stays gone. Return: TM30, he walks out of the door. Lavender: his new line, and the bookcase lists the four diaries. Route 15 AIDE with 50 species: CHOICE BAND. For the Mansion's trainers on the way (still FireRed's, Lv 29-38), a team around 44-46, e.g. CHARIZARD 45, LAPRAS 44, JOLTEON 44, SNORLAX 44, ALAKAZAM 44, DUGTRIO 43.
 - [ ] Pokémon Mansion doors (21 December). Run `touch data/layouts/layouts.json` before `make`. Check: no closed doors on any floor; all five statues (1F, 2F, 3F, two in B1F) say they are out of order; from the 1F entrance you can walk to the basement stairs and the SECRET KEY without going upstairs. No team needed for the doors.
 - [ ] FACADE from a burned POKéMON (21 December): hits about twice as hard as when healthy (the owner tested the rest of the Battle House).
 - [ ] Cinnabar legends quest (21 December). Talk to the collector in the left house: introduction, then a TM for each bird already caught (ZAPDOS, ARTICUNO), then the "scales have tipped" line; talk again for that line alone. Once MOLTRES is caught (Mt. Ember): FLAMETHROWER, the "Thunder, fire and ice" line, and with the MEWTWO CARD the trade (try NO first), then show the CHARIZARD CARD at the Route 5 card shop. Talk to him from each side to see him turn. No team needed.

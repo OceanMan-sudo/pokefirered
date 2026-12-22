@@ -1,0 +1,188 @@
+# Pokémon Mansion 1F. MR. FUJI's diaries quest (owner, 21 December 2026; plan: docs/owner_notes/2026-12-21_pokemon_mansion.md).
+# The diaries themselves and everything in Lavender are in data/scripts/fuji_diaries.pory.
+raw `
+.equ LOCALID_MANSION_FUJI, 6
+
+PokemonMansion_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PokemonMansion_1F_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, PokemonMansion_1F_OnFrame
+	.byte 0
+
+PokemonMansion_1F_OnTransition::
+	setworldmapflag FLAG_WORLD_MAP_POKEMON_MANSION_1F
+	call_if_set FLAG_FUJI_DIARIES_DONE, PokemonMansion_1F_EventScript_HideFuji
+	call_if_unset FLAG_GOT_POKE_FLUTE, PokemonMansion_1F_EventScript_HideFuji
+	goto_if_set FLAG_TEMP_2, PokemonMansion_1F_EventScript_TransitionEnd
+	goto_if_set FLAG_MET_FUJI_IN_MANSION, PokemonMansion_1F_EventScript_FujiWaiting
+	@ His opening scene only plays when coming in by the front door, onto (8, 33)
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 8, PokemonMansion_1F_EventScript_TransitionEnd
+	goto_if_ne VAR_0x8005, 33, PokemonMansion_1F_EventScript_TransitionEnd
+	setvar VAR_TEMP_1, 1
+PokemonMansion_1F_EventScript_TransitionEnd::
+	end
+
+@ FLAG_TEMP_2 hides MR. FUJI: he is home (diaries returned), or not rescued yet
+PokemonMansion_1F_EventScript_HideFuji::
+	setflag FLAG_TEMP_2
+	return
+
+PokemonMansion_1F_EventScript_FujiWaiting::
+	setobjectxyperm LOCALID_MANSION_FUJI, 6, 30
+	setobjectmovementtype LOCALID_MANSION_FUJI, MOVEMENT_TYPE_FACE_RIGHT
+	end
+
+PokemonMansion_1F_OnFrame::
+	map_script_2 VAR_TEMP_1, 1, PokemonMansion_1F_EventScript_FujiScene
+	.2byte 0
+
+PokemonMansion_1F_EventScript_Statue::
+	msgbox PokemonMansion_Text_PeculiarStatue, MSGBOX_SIGN
+	end
+
+PokemonMansion_1F_EventScript_Ted::
+	trainerbattle_single TRAINER_SCIENTIST_TED, PokemonMansion_1F_Text_TedIntro, PokemonMansion_1F_Text_TedDefeat
+	msgbox PokemonMansion_1F_Text_TedPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+PokemonMansion_1F_EventScript_Johnson::
+	trainerbattle_single TRAINER_YOUNGSTER_JOHNSON, PokemonMansion_1F_Text_JohnsonIntro, PokemonMansion_1F_Text_JohnsonDefeat
+	msgbox PokemonMansion_1F_Text_JohnsonPostBattle, MSGBOX_AUTOCLOSE
+	end
+`
+
+# First time in by the front door: he hears the player, turns round, and the player walks up to him.
+script PokemonMansion_1F_EventScript_FujiScene {
+    lockall
+    setvar(VAR_TEMP_1, 2)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    delay(20)
+    playse(SE_PIN)
+    applymovement(LOCALID_MANSION_FUJI, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_MANSION_FUJI, Common_Movement_Delay48)
+    waitmovement(0)
+    applymovement(LOCALID_MANSION_FUJI, Common_Movement_WalkInPlaceFasterDown)
+    waitmovement(0)
+    applymovement(OBJ_EVENT_ID_PLAYER, PokemonMansion_1F_Movement_PlayerToFuji)
+    waitmovement(0)
+    call(PokemonMansion_1F_EventScript_FujiFirstTalk)
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+script PokemonMansion_1F_EventScript_MrFuji {
+    lock
+    faceplayer
+    if (!flag(FLAG_MET_FUJI_IN_MANSION)) {
+        call(PokemonMansion_1F_EventScript_FujiFirstTalk)
+        release
+        end
+    }
+    if (!flag(FLAG_FUJI_DIARIES_QUEST)) {
+        msgbox(format("Would you find them for me, {PLAYER}?", 200), MSGBOX_YESNO)
+        call(PokemonMansion_1F_EventScript_FujiAnswer)
+        release
+        end
+    }
+    call(FujiDiaries_EventScript_CountLeft)
+    if (var(VAR_0x8004) != 0) {
+        buffernumberstring(STR_VAR_1, VAR_0x8004)
+        msgbox(format("You still have {STR_VAR_1} left to find.\pPlease be careful. This house has never been kind to visitors.", 200))
+        release
+        end
+    }
+    goto(PokemonMansion_1F_EventScript_FujiAllFound)
+    end
+}
+
+script PokemonMansion_1F_EventScript_FujiFirstTalk {
+    msgbox(format("MR. FUJI: Oh! {PLAYER}! You startled me.\pI didn't expect to meet anyone I knew in this old place.\pI… left something behind here, a long time ago. A few pages from a diary.\pBut I'm having trouble remembering where they are.\pWould you find them for me, {PLAYER}?", 200), MSGBOX_YESNO)
+    setflag(FLAG_MET_FUJI_IN_MANSION)
+    call(PokemonMansion_1F_EventScript_FujiAnswer)
+    closemessage
+    # He steps off the carpet to (6, 30), unless the player is standing in the way (then he is there next time)
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    if (var(VAR_0x8004) != 7) {
+        applymovement(LOCALID_MANSION_FUJI, PokemonMansion_1F_Movement_FujiStepAside)
+        waitmovement(0)
+    }
+    setobjectxyperm(LOCALID_MANSION_FUJI, 6, 30)
+    setobjectmovementtype(LOCALID_MANSION_FUJI, MOVEMENT_TYPE_FACE_RIGHT)
+    return
+}
+
+script PokemonMansion_1F_EventScript_FujiAnswer {
+    if (var(VAR_RESULT) == YES) {
+        setflag(FLAG_FUJI_DIARIES_QUEST)
+        msgbox(format("Thank you. They must be scattered from the upper floors down to the basement.\pYou may read them, if you wish. Perhaps someone should.", 200))
+    } else {
+        msgbox(format("I understand. Some things are easier left alone.", 200))
+    }
+    return
+}
+
+script PokemonMansion_1F_EventScript_FujiAllFound {
+    msgbox(format("You found them all…\p…… ……\pThen you've read them. Perhaps you've already guessed who wrote them?\pThat POKéMON never asked to be born, {PLAYER}. It could not understand why it existed or where it belonged in this world.\pIt is still out there somewhere… Lost.\pOne day, I hope to find it and help it understand that the circumstances of one's birth are irrelevant; it is what you do with the gift of life that determines who you are.\pI cannot undo what has been done. But I can offer a home to the POKéMON that others have abandoned.\pThank you for listening to an old man's regrets.\pPlease, take this.", 200))
+    checkitemspace(ITEM_TM30, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Your BAG is full. I'll wait here while you make room.", 200))
+        release
+        end
+    }
+    giveitem(ITEM_TM30, 1)
+    setflag(FLAG_FUJI_DIARIES_DONE)
+    msgbox(format("That is SHADOW BALL. I've held on to it for far too long.\pI think I can go home now. Thank you, {PLAYER}.", 200))
+    closemessage
+    # Out by the front door, going round the player if they stand below him
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    if (var(VAR_0x8005) == 31) {
+        applymovement(LOCALID_MANSION_FUJI, PokemonMansion_1F_Movement_FujiExitRightFirst)
+        applymovement(OBJ_EVENT_ID_PLAYER, PokemonMansion_1F_Movement_WatchFujiRight)
+    } else {
+        applymovement(LOCALID_MANSION_FUJI, PokemonMansion_1F_Movement_FujiExitDownFirst)
+        applymovement(OBJ_EVENT_ID_PLAYER, PokemonMansion_1F_Movement_WatchFujiDown)
+    }
+    waitmovement(0)
+    waitmovement(LOCALID_MANSION_FUJI)
+    playse(SE_EXIT)
+    removeobject(LOCALID_MANSION_FUJI)
+    waitse
+    release
+    end
+}
+
+movement PokemonMansion_1F_Movement_PlayerToFuji {
+    walk_up * 2
+}
+
+movement PokemonMansion_1F_Movement_FujiStepAside {
+    walk_left * 2
+    face_right
+}
+
+movement PokemonMansion_1F_Movement_FujiExitDownFirst {
+    walk_down * 3
+    walk_right * 2
+    walk_in_place_faster_down
+    delay_8
+}
+
+movement PokemonMansion_1F_Movement_FujiExitRightFirst {
+    walk_right * 2
+    walk_down * 3
+    delay_8
+}
+
+movement PokemonMansion_1F_Movement_WatchFujiDown {
+    delay_16
+    walk_in_place_faster_down
+}
+
+movement PokemonMansion_1F_Movement_WatchFujiRight {
+    delay_16
+    walk_in_place_faster_right
+    delay_16 * 3
+    walk_in_place_faster_down
+}

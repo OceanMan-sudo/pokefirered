@@ -29,13 +29,13 @@ Route15_WestEntrance_2F_EventScript_RightBinoculars::
 	msgbox Route15_WestEntrance_2F_Text_SmallIslandOnHorizon, MSGBOX_SIGN
 	end
 
-@ PROF. OAK's AIDE: gives TM30 SHADOW BALL for 50 species caught (was the EXP. SHARE until 12 December 2026;
-@ the owner may move this reward later).
+@ PROF. OAK's AIDE: gives the CHOICE BAND for 50 species caught (owner, 21 December 2026; was TM30 SHADOW BALL, which
+@ MR. FUJI gives now, and the EXP. SHARE before that). New flag, so a save that got TM30 here can still get it.
 Route15_WestEntrance_2F_EventScript_Aide::
 	lock
 	faceplayer
 	call Route15_WestEntrance_2F_EventScript_GetAideRequestInfo
-	goto_if_set FLAG_GOT_TM30_FROM_OAKS_AIDE, Route15_WestEntrance_2F_EventScript_AlreadyGotTM30
+	goto_if_set FLAG_GOT_CHOICE_BAND_FROM_OAKS_AIDE, Route15_WestEntrance_2F_EventScript_AlreadyGotChoiceBand
 	msgbox Route15_WestEntrance_2F_Text_GiveItemIfCaughtEnough, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Aide_EventScript_DeclineCheckMons
 	setvar VAR_0x8004, 0
@@ -44,22 +44,22 @@ Route15_WestEntrance_2F_EventScript_Aide::
 	call Route15_WestEntrance_2F_EventScript_GetAideRequestInfo
 	goto_if_lt VAR_0x8006, REQUIRED_CAUGHT_MONS, Aide_EventScript_HaventCaughtEnough
 	msgbox Route15_WestEntrance_2F_Text_GreatHereYouGo
-	checkitemspace ITEM_TM30
+	checkitemspace ITEM_CHOICE_BAND
 	goto_if_eq VAR_RESULT, FALSE, Aide_EventScript_NoRoomForItem
-	giveitem_msg Route15_WestEntrance_2F_Text_ReceivedItemFromAide, ITEM_TM30
-	setflag FLAG_GOT_TM30_FROM_OAKS_AIDE
-	msgbox Route15_WestEntrance_2F_Text_ExplainTM30
+	giveitem_msg Route15_WestEntrance_2F_Text_ReceivedItemFromAide, ITEM_CHOICE_BAND
+	setflag FLAG_GOT_CHOICE_BAND_FROM_OAKS_AIDE
+	msgbox Route15_WestEntrance_2F_Text_ExplainChoiceBand
 	release
 	end
 
-Route15_WestEntrance_2F_EventScript_AlreadyGotTM30::
-	msgbox Route15_WestEntrance_2F_Text_ExplainTM30
+Route15_WestEntrance_2F_EventScript_AlreadyGotChoiceBand::
+	msgbox Route15_WestEntrance_2F_Text_ExplainChoiceBand
 	release
 	end
 
 Route15_WestEntrance_2F_EventScript_GetAideRequestInfo::
 	buffernumberstring STR_VAR_1, REQUIRED_CAUGHT_MONS
-	bufferitemname STR_VAR_2, ITEM_TM30
+	bufferitemname STR_VAR_2, ITEM_CHOICE_BAND
 	return
 
 @ COOLTRAINER sitting at (10, 6) (owner, 12 December 2026): gives the ASSAULT VEST once every trainer on Routes 12-15
@@ -170,8 +170,8 @@ text Route15_WestEntrance_2F_Text_ResortConstruction {
     format("Let's see what the binoculars have to show…\pCranes are at work on an island near the SEAFOAM ISLANDS. It looks like a huge resort is being built!")
 }
 
-text Route15_WestEntrance_2F_Text_ExplainTM30 {
-    format("TM30 contains SHADOW BALL. It's a GHOST-type attack that may also lower the target's SP. DEF.")
+text Route15_WestEntrance_2F_Text_ExplainChoiceBand {
+    format("The CHOICE BAND powers up a POKéMON's physical moves.\pBut the holder can only use the first move it picks, so choose wisely!", 200)
 }
 
 text Route15_WestEntrance_2F_Text_CoolTrainerIntro {

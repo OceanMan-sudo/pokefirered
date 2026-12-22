@@ -1415,6 +1415,7 @@ Text_TestMsg::
 	.include "data/maps/CeladonCity_PokeballShop/text.inc"
 
 	.include "data/scripts/battle_house.inc"
+	.include "data/scripts/fuji_diaries.inc"
 
 	.include "data/maps/SaffronCity_BattleHouse/scripts.inc"
 	.include "data/maps/SaffronCity_BattleHouse/text.inc"

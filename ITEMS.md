@@ -29,7 +29,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | QUICK CLAW | Safari Zone North (item ball) |
 | SOOTHE BELL | Viridian City School (given or found (script)) |
 | MENTAL HERB | Celadon City Department Store 5F (shop) |
-| CHOICE BAND | **nowhere yet** |
+| CHOICE BAND | Route 15 West Entrance 2F (given or found (script)) |
 | KING'S ROCK | Celadon City (given or found (script)); Celadon City Department Store 4F (shop); Seven Island Sevault Canyon (item ball) |
 | SILVERPOWDER | Celadon City Game Corner Prize Room (Game Corner prize); Route 2 Viridian Forest North Entrance (given or found (script)) |
 | AMULET COIN | Route 16 North Entrance 2F (given or found (script)) |
@@ -103,7 +103,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
-| TM30 | SHADOW BALL | Route 15 West Entrance 2F (given or found (script)) |
+| TM30 | SHADOW BALL | Pokemon Mansion 1F (given or found (script)) |
 | TM31 | BRICK BREAK | Route 11 (item ball) |
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | Celadon City Department Store Roof (given or found (script)) |

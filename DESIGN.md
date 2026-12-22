@@ -473,7 +473,8 @@ Apart from the new held items above, no items were created. These sources were a
 | Exp. Share | Cerulean Battle House prize (then a Sitrus Berry for each visit you beat everyone again) |
 | Bright Powder | Saffron Battle House prize (then a Fresh Water for each visit you beat everyone again) |
 | Flame Orb | Cinnabar Battle House prize (then a Moomoo Milk for each visit you beat everyone again) |
-| Choice Band, Toxic Orb | Nowhere yet |
+| Choice Band | Oak's aide in the Route 15 west gatehouse, for 50 species caught |
+| Toxic Orb | Nowhere yet |
 
 ### Fossils
 The Vermilion Fossil House revives Helix, Dome, Old Amber, Root and Claw instantly, at level 20. The Root and Claw Fossils come from a HOENN researcher in the Pewter Museum (1F, by the KABUTOPS fossil): show him an OMASTAR for the Root Fossil or a KABUTOPS for the Claw Fossil.

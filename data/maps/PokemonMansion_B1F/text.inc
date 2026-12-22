@@ -20,9 +20,3 @@ PokemonMansion_B1F_Text_IvanPostBattle::
     .string "I like it here.\n"
     .string "It's conducive to my studies.$"
 
-PokemonMansion_B1F_Text_MewtwoIsFarTooPowerful::
-    .string "Diary: Sept. 1\n"
-    .string "MEWTWO is far too powerful.\p"
-    .string "We have failed to curb its vicious\n"
-    .string "tendencies…$"
-

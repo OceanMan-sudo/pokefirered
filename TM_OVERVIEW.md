@@ -33,7 +33,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM27 | RETURN | Vermilion City Pokemon Fan Club (given or found (script)) | RETURN | Route 12 North Entrance 2F (given or found (script)) |
 | TM28 | DIG | Cerulean City (given or found (script)) | DIG | Celadon City Department Store 2F (shop); Cerulean City (given or found (script)) |
 | TM29 | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) | PSYCHIC | Saffron City Mr Psychics House (given or found (script)) |
-| TM30 | SHADOW BALL | Route 15 West Entrance 2F (given or found (script)) | SHADOW BALL | Celadon City Game Corner Prize Room (Game Corner prize) |
+| TM30 | SHADOW BALL | Pokemon Mansion 1F (given or found (script)) | SHADOW BALL | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM31 | BRICK BREAK | Route 11 (item ball) | BRICK BREAK | Celadon City Department Store 2F (shop); SSAnne 1F Room 2 (item ball) |
 | TM32 | DOUBLE TEAM | Safari Zone West (item ball) | DOUBLE TEAM | Safari Zone West (item ball) |
 | TM33 | REFLECT | Celadon City Department Store Roof (given or found (script)) | REFLECT | Celadon City Department Store Roof (given or found (script)) |

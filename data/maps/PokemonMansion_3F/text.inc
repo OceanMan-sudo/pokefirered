@@ -18,8 +18,3 @@ PokemonMansion_1F_Text_BraydonPostBattle::
     .string "So, you're stuck?\n"
     .string "Try jumping off over there!$"
 
-PokemonMansion_1F_Text_MewGaveBirthToMewtwo::
-    .string "Diary: Feb. 6\n"
-    .string "MEW gave birth.\p"
-    .string "We named the newborn MEWTWO.$"
-

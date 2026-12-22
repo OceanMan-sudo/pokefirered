@@ -1,0 +1,197 @@
+# MR. FUJI's diaries (owner, 21 December 2026; plan: docs/owner_notes/2026-12-21_pokemon_mansion.md).
+# The four diaries in the Pokémon Mansion (2F, 3F, B1F), the bookcase in MR. FUJI's Lavender house, and his lines there.
+# MR. FUJI's own scenes in the Mansion are in data/maps/PokemonMansion_1F/scripts.pory.
+# A diary can always be read, but is only collected once he has asked (FLAG_FUJI_DIARIES_QUEST). Collecting one sets
+# its flag and swaps the book on the table for a bare table (the OnLoad scripts do the same on later visits).
+
+script FujiDiaries_EventScript_July5th {
+    lockall
+    if (flag(FLAG_COLLECTED_DIARY_JULY_5)) {
+        releaseall
+        end
+    }
+    msgbox(FujiDiaries_Text_July5th)
+    if (flag(FLAG_FUJI_DIARIES_QUEST)) {
+        closemessage
+        setflag(FLAG_COLLECTED_DIARY_JULY_5)
+        call(FujiDiaries_EventScript_ClearJuly5th)
+        call(FujiDiaries_EventScript_Collected)
+    }
+    releaseall
+    end
+}
+
+script FujiDiaries_EventScript_July10th {
+    lockall
+    if (flag(FLAG_COLLECTED_DIARY_JULY_10)) {
+        releaseall
+        end
+    }
+    msgbox(FujiDiaries_Text_July10th)
+    if (flag(FLAG_FUJI_DIARIES_QUEST)) {
+        closemessage
+        setflag(FLAG_COLLECTED_DIARY_JULY_10)
+        call(FujiDiaries_EventScript_ClearJuly10th)
+        call(FujiDiaries_EventScript_Collected)
+    }
+    releaseall
+    end
+}
+
+script FujiDiaries_EventScript_Feb6th {
+    lockall
+    if (flag(FLAG_COLLECTED_DIARY_FEB_6)) {
+        releaseall
+        end
+    }
+    msgbox(FujiDiaries_Text_Feb6th)
+    if (flag(FLAG_FUJI_DIARIES_QUEST)) {
+        closemessage
+        setflag(FLAG_COLLECTED_DIARY_FEB_6)
+        call(FujiDiaries_EventScript_ClearFeb6th)
+        call(FujiDiaries_EventScript_Collected)
+    }
+    releaseall
+    end
+}
+
+script FujiDiaries_EventScript_Sept1st {
+    lockall
+    if (flag(FLAG_COLLECTED_DIARY_SEPT_1)) {
+        releaseall
+        end
+    }
+    msgbox(FujiDiaries_Text_Sept1st)
+    if (flag(FLAG_FUJI_DIARIES_QUEST)) {
+        closemessage
+        setflag(FLAG_COLLECTED_DIARY_SEPT_1)
+        call(FujiDiaries_EventScript_ClearSept1st)
+        call(FujiDiaries_EventScript_Collected)
+    }
+    releaseall
+    end
+}
+
+raw `
+@ Bare table in place of the book
+FujiDiaries_EventScript_ClearJuly5th::
+	setmetatile 25, 4, METATILE_PokemonMansion_Table_BottomLeft, 1
+	return
+
+FujiDiaries_EventScript_ClearJuly10th::
+	setmetatile 6, 31, METATILE_PokemonMansion_Table_BottomMid, 1
+	return
+
+FujiDiaries_EventScript_ClearFeb6th::
+	setmetatile 8, 16, METATILE_PokemonMansion_Table_BottomRight, 1
+	return
+
+FujiDiaries_EventScript_ClearSept1st::
+	setmetatile 21, 27, METATILE_PokemonMansion_Table_BottomMid, 1
+	return
+`
+
+script FujiDiaries_EventScript_Collected {
+    special(DrawWholeMapView)
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(format("{PLAYER} carefully tucked the diary entry away.", 200))
+    waitmessage
+    waitfanfare
+    call(FujiDiaries_EventScript_CountLeft)
+    if (var(VAR_0x8004) == 0) {
+        msgbox(format("That's all four entries! MR. FUJI is waiting on the first floor.", 200))
+    }
+    return
+}
+
+# VAR_0x8004 = diaries still to find
+script FujiDiaries_EventScript_CountLeft {
+    setvar(VAR_0x8004, 4)
+    if (flag(FLAG_COLLECTED_DIARY_JULY_5)) {
+        subvar(VAR_0x8004, 1)
+    }
+    if (flag(FLAG_COLLECTED_DIARY_JULY_10)) {
+        subvar(VAR_0x8004, 1)
+    }
+    if (flag(FLAG_COLLECTED_DIARY_FEB_6)) {
+        subvar(VAR_0x8004, 1)
+    }
+    if (flag(FLAG_COLLECTED_DIARY_SEPT_1)) {
+        subvar(VAR_0x8004, 1)
+    }
+    return
+}
+
+# Lavender house, on entering. FLAG_TEMP_2 hides MR. FUJI: before his rescue (as in FireRed), and from the player's
+# first arrival on Cinnabar until he has his diaries back. The nature changer keeps FLAG_HIDE_POKEHOUSE_FUJI.
+script FujiDiaries_EventScript_LavenderOnTransition {
+    if (flag(FLAG_HIDE_POKEHOUSE_FUJI)) {
+        setflag(FLAG_TEMP_2)
+    } elif (flag(FLAG_GOT_POKE_FLUTE) && flag(FLAG_WORLD_MAP_CINNABAR_ISLAND) && !flag(FLAG_FUJI_DIARIES_DONE)) {
+        setflag(FLAG_TEMP_2)
+    }
+    end
+}
+
+script FujiDiaries_EventScript_LavenderBookcase {
+    lockall
+    msgbox(LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf)
+    if (flag(FLAG_FUJI_DIARIES_DONE)) {
+        message(format("MR. FUJI's diaries are tucked in beside them.\pWhich one will you read?", 200))
+        waitmessage
+        goto(FujiDiaries_EventScript_BookcaseMenu)
+    }
+    releaseall
+    end
+}
+
+script FujiDiaries_EventScript_BookcaseMenu {
+    dynmultichoice(28, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, FujiDiaries_Text_MenuJuly5, FujiDiaries_Text_MenuJuly10, FujiDiaries_Text_MenuFeb6, FujiDiaries_Text_MenuSept1, FujiDiaries_Text_MenuExit)
+    switch (var(VAR_RESULT)) {
+        case 0:
+            msgbox(FujiDiaries_Text_July5th)
+        case 1:
+            msgbox(FujiDiaries_Text_July10th)
+        case 2:
+            msgbox(FujiDiaries_Text_Feb6th)
+        case 3:
+            msgbox(FujiDiaries_Text_Sept1st)
+        default:
+            releaseall
+            end
+    }
+    message(format("Which one will you read?", 200))
+    waitmessage
+    goto(FujiDiaries_EventScript_BookcaseMenu)
+    end
+}
+
+text FujiDiaries_Text_MenuJuly5 { "JULY 5" }
+text FujiDiaries_Text_MenuJuly10 { "JULY 10" }
+text FujiDiaries_Text_MenuFeb6 { "FEB. 6" }
+text FujiDiaries_Text_MenuSept1 { "SEPT. 1" }
+text FujiDiaries_Text_MenuExit { "EXIT" }
+
+text FujiDiaries_Text_July5th {
+    format("Diary: July 5\nGuyana, South America\pA new POKéMON was discovered deep in the jungle.\p…That's right, South America. You read that correctly.", 200)
+}
+
+text FujiDiaries_Text_July10th {
+    format("Diary: July 10\pWe christened the newly discovered POKéMON, MEW.", 200)
+}
+
+text FujiDiaries_Text_Feb6th {
+    format("February the 6th\pFrom the potential within MEW, we have managed to create an entirely new POKéMON: MEWTWO.", 200)
+}
+
+text FujiDiaries_Text_Sept1st {
+    format("Diary: Sept. 1\pThe POKéMON MEWTWO is far too powerful.\pIt's no use…\nI cannot control it!\pWe dreamed of creating the world's strongest POKéMON.\p…and we succeeded…", 200)
+}
+
+text FujiDiaries_Text_LavenderFujiAway {
+    format("MR. FUJI went to CINNABAR ISLAND.\pHe said there was something there he had to face.", 200)
+}
+
+text FujiDiaries_Text_LavenderFujiBack {
+    format("MR. FUJI: I've put the diaries on my bookshelf.\pI hid from them for years. I'd rather the truth be where anyone can read it.", 200)
+}

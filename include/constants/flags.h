@@ -295,14 +295,14 @@
 #define FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR 0x115 // was FLAG_0x115: Cinnabar legends house collector, ICE BEAM for a caught ARTICUNO
 #define FLAG_GOT_TM35_FROM_LEGENDS_COLLECTOR 0x116 // was FLAG_0x116: Cinnabar legends house collector, FLAMETHROWER for a caught MOLTRES
 #define FLAG_TRADED_MEWTWO_CARD 0x117 // was FLAG_0x117: Cinnabar legends house collector, gave the CHARIZARD CARD for the MEWTWO CARD
-#define FLAG_0x118               0x118
-#define FLAG_0x119               0x119
-#define FLAG_0x11A               0x11A
-#define FLAG_0x11B               0x11B
-#define FLAG_0x11C               0x11C
-#define FLAG_0x11D               0x11D
-#define FLAG_0x11E               0x11E
-#define FLAG_0x11F               0x11F
+#define FLAG_MET_FUJI_IN_MANSION 0x118 // was FLAG_0x118: MR. FUJI has asked about his diaries in the Pokemon Mansion (either answer); he waits at (6, 30) from then on (21 December 2026)
+#define FLAG_FUJI_DIARIES_QUEST 0x119 // was FLAG_0x119: agreed to find MR. FUJI's diaries; they can be collected from then on (21 December 2026)
+#define FLAG_COLLECTED_DIARY_JULY_5 0x11A // was FLAG_0x11A: Pokemon Mansion 2F (25, 4) diary collected (21 December 2026)
+#define FLAG_COLLECTED_DIARY_JULY_10 0x11B // was FLAG_0x11B: Pokemon Mansion 2F (6, 31) diary collected (21 December 2026)
+#define FLAG_COLLECTED_DIARY_FEB_6 0x11C // was FLAG_0x11C: Pokemon Mansion 3F (8, 16) diary collected (21 December 2026)
+#define FLAG_COLLECTED_DIARY_SEPT_1 0x11D // was FLAG_0x11D: Pokemon Mansion B1F (21, 27) diary collected (21 December 2026)
+#define FLAG_FUJI_DIARIES_DONE 0x11E // was FLAG_0x11E: MR. FUJI has his diaries back and gave TM30 SHADOW BALL; he is home in Lavender (21 December 2026)
+#define FLAG_GOT_CHOICE_BAND_FROM_OAKS_AIDE 0x11F // was FLAG_0x11F: Route 15 gatehouse aide gave the CHOICE BAND (50 species) (21 December 2026)
 #define FLAG_0x120               0x120
 #define FLAG_0x121               0x121
 #define FLAG_0x122               0x122
