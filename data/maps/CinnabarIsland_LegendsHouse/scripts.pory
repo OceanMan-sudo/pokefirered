@@ -9,7 +9,7 @@ script CinnabarIsland_LegendsHouse_EventScript_Collector {
     faceplayer
     setvar(VAR_TEMP_1, 0)
     if (flag(FLAG_TRADED_MEWTWO_CARD)) {
-        msgbox(format("I once believed that to own a thing was to understand it.\pYou have made me less certain.\pDo visit again.", 200))
+        msgbox(format("There is a peculiar pleasure in parting with something so precious.\pPerhaps there is more to collecting than mere possession.\pDo visit again.", 200))
         release
         end
     }
@@ -21,7 +21,7 @@ script CinnabarIsland_LegendsHouse_EventScript_Collector {
         setvar(VAR_0x8004, SPECIES_ZAPDOS)
         specialvar(VAR_RESULT, DoesPlayerPartyContainSpecies)
         if (var(VAR_RESULT) == TRUE) {
-            msgbox(format("Oh! You've captured ZAPDOS? The thunder itself, resting in your hands…\pAnd yet the sky has not fallen. How fascinating.\pTake this. A storm should have its voice.", 200))
+            msgbox(format("Well, well! ZAPDOS! The very embodiment of thunder…\pAnd yet the sky has not fallen. How fascinating.\pHere, a token of my admiration. I trust you'll put it to good use.", 200))
             checkitemspace(ITEM_TM24, 1)
             if (var(VAR_RESULT) == FALSE) {
                 goto(CinnabarIsland_LegendsHouse_EventScript_BagFull)
@@ -35,7 +35,7 @@ script CinnabarIsland_LegendsHouse_EventScript_Collector {
         setvar(VAR_0x8004, SPECIES_ARTICUNO)
         specialvar(VAR_RESULT, DoesPlayerPartyContainSpecies)
         if (var(VAR_RESULT) == TRUE) {
-            msgbox(format("Oh! You've captured ARTICUNO? I felt the air grow still, but I never imagined…\pSuch elegance is wasted on those who only feel the cold.\pTake this. You have earned a piece of winter.", 200))
+            msgbox(format("My word… ARTICUNO! What a magnificent specimen!\pMost would flee from such a bitter cold. I would consider it a privilege to behold.\pPlease, accept this gift. Consider it a tribute to your remarkable acquisition.", 200))
             checkitemspace(ITEM_TM13, 1)
             if (var(VAR_RESULT) == FALSE) {
                 goto(CinnabarIsland_LegendsHouse_EventScript_BagFull)
@@ -49,7 +49,7 @@ script CinnabarIsland_LegendsHouse_EventScript_Collector {
         setvar(VAR_0x8004, SPECIES_MOLTRES)
         specialvar(VAR_RESULT, DoesPlayerPartyContainSpecies)
         if (var(VAR_RESULT) == TRUE) {
-            msgbox(format("Oh! You've captured MOLTRES? So that is why the mountain has gone quiet.\pMost who reach for a flame are burned by it. You were not.\pTake this, and keep it burning.", 200))
+            msgbox(format("Ah, MOLTRES! So that is why the mountain has gone quiet.\pMany have sought to possess that flame. Few have lived to boast of it.\pAllow me to commemorate the occasion with a little something from my own collection.", 200))
             checkitemspace(ITEM_TM35, 1)
             if (var(VAR_RESULT) == FALSE) {
                 goto(CinnabarIsland_LegendsHouse_EventScript_BagFull)
@@ -82,13 +82,13 @@ script CinnabarIsland_LegendsHouse_EventScript_AllThree {
     checkitem(ITEM_MEWTWO_CARD, 1)
     copyvar(VAR_TEMP_2, VAR_RESULT)
     if (var(VAR_TEMP_1) == 1 || var(VAR_TEMP_2) == FALSE) {
-        msgbox(format("Thunder, fire and ice, all with one TRAINER.\pI spent a lifetime and a fortune, and you simply walked out and met them.\pMy collection feels smaller today. How curious.", 200))
+        msgbox(format("ZAPDOS, ARTICUNO and MOLTRES… All in the possession of a single TRAINER.\pDo you know how my collection began? With a single MEW CARD.\pIn time, my ambitions grew considerably.\pAnd yet, despite all my years of searching, I have never assembled a collection quite like yours…\pYou have my admiration. And, I must confess, my envy.", 200))
     }
     if (var(VAR_TEMP_2) == FALSE) {
         release
         end
     }
-    msgbox(format("Wait. That card you carry… May I?\pMEWTWO. Not born of nature's balance, but made in defiance of it.\pIn all my years, I have never held one.\pI have something of greater rarity.\pIn honor of your achievements, I would consider parting with this card…\pWould you consider a trade?", 200), MSGBOX_YESNO)
+    msgbox(format("Wait. That card you carry… May I?\pMEWTWO. Not born of nature's balance, but made in defiance of it.\pExtraordinary. In all my years, I have never acquired one.\pAs it happens, I possess a card of even greater rarity.\pOrdinarily, I would never entertain such a proposition, but…\pWould you consider a trade?", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Of course. I would not part with it either.", 200))
         release
@@ -97,7 +97,7 @@ script CinnabarIsland_LegendsHouse_EventScript_AllThree {
     removeitem(ITEM_MEWTWO_CARD, 1)
     giveitem(ITEM_CHARIZARD_CARD, 1)
     setflag(FLAG_TRADED_MEWTWO_CARD)
-    msgbox(format("Then it is done. Treat it well.\pI have never parted with a piece of my collection before.", 200))
+    msgbox(format("Then it is done. Treat it well.\pI have never parted with a card from my collection before.", 200))
     release
     end
 }

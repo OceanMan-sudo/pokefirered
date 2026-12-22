@@ -23,7 +23,6 @@
 
 ## Waiting on the owner
 
-- **Cinnabar collector's dialogue:** the owner wants to edit it (sent to him 21 December) ([notes](docs/owner_notes/2026-12-21_cinnabar.md)).
 - **IVAN's ABRA:** keep it with only TELEPORT (a joke), or give it real moves?
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).

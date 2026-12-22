@@ -230,9 +230,11 @@ CinnabarIsland_LegendsHouse_EventScript_AllThree_10:
 
 CinnabarIsland_LegendsHouse_EventScript_Collector_Text_0:
 # 12 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
-	.string "I once believed that to own a thing\n"
-	.string "was to understand it.\p"
-	.string "You have made me less certain.\p"
+	.string "There is a peculiar pleasure in\n"
+	.string "parting with something so\l"
+	.string "precious.\p"
+	.string "Perhaps there is more to collecting\n"
+	.string "than mere possession.\p"
 	.string "Do visit again.$"
 
 CinnabarIsland_LegendsHouse_EventScript_Collector_Text_1:
@@ -246,32 +248,34 @@ CinnabarIsland_LegendsHouse_EventScript_Collector_Text_1:
 
 CinnabarIsland_LegendsHouse_EventScript_Collector_Text_2:
 # 24 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
-	.string "Oh! You've captured ZAPDOS? The\n"
-	.string "thunder itself, resting in your\l"
-	.string "hands…\p"
+	.string "Well, well! ZAPDOS! The very\n"
+	.string "embodiment of thunder…\p"
 	.string "And yet the sky has not fallen. How\n"
 	.string "fascinating.\p"
-	.string "Take this. A storm should have its\n"
-	.string "voice.$"
+	.string "Here, a token of my admiration. I\n"
+	.string "trust you'll put it to good use.$"
 
 CinnabarIsland_LegendsHouse_EventScript_Collector_Text_3:
 # 38 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
-	.string "Oh! You've captured ARTICUNO? I\n"
-	.string "felt the air grow still, but I\l"
-	.string "never imagined…\p"
-	.string "Such elegance is wasted on those\n"
-	.string "who only feel the cold.\p"
-	.string "Take this. You have earned a piece\n"
-	.string "of winter.$"
+	.string "My word… ARTICUNO! What a\n"
+	.string "magnificent specimen!\p"
+	.string "Most would flee from such a bitter\n"
+	.string "cold. I would consider it a\l"
+	.string "privilege to behold.\p"
+	.string "Please, accept this gift. Consider\n"
+	.string "it a tribute to your remarkable\l"
+	.string "acquisition.$"
 
 CinnabarIsland_LegendsHouse_EventScript_Collector_Text_4:
 # 52 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
-	.string "Oh! You've captured MOLTRES? So\n"
-	.string "that is why the mountain has gone\l"
-	.string "quiet.\p"
-	.string "Most who reach for a flame are\n"
-	.string "burned by it. You were not.\p"
-	.string "Take this, and keep it burning.$"
+	.string "Ah, MOLTRES! So that is why the\n"
+	.string "mountain has gone quiet.\p"
+	.string "Many have sought to possess that\n"
+	.string "flame. Few have lived to boast of\l"
+	.string "it.\p"
+	.string "Allow me to commemorate the\n"
+	.string "occasion with a little something\l"
+	.string "from my own collection.$"
 
 CinnabarIsland_LegendsHouse_EventScript_Collector_Text_5:
 # 66 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
@@ -298,13 +302,18 @@ CinnabarIsland_LegendsHouse_EventScript_BagFull_Text_0:
 
 CinnabarIsland_LegendsHouse_EventScript_AllThree_Text_0:
 # 85 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
-	.string "Thunder, fire and ice, all with one\n"
+	.string "ZAPDOS, ARTICUNO and MOLTRES… All\n"
+	.string "in the possession of a single\l"
 	.string "TRAINER.\p"
-	.string "I spent a lifetime and a fortune,\n"
-	.string "and you simply walked out and met\l"
-	.string "them.\p"
-	.string "My collection feels smaller today.\n"
-	.string "How curious.$"
+	.string "Do you know how my collection\n"
+	.string "began? With a single MEW CARD.\p"
+	.string "In time, my ambitions grew\n"
+	.string "considerably.\p"
+	.string "And yet, despite all my years of\n"
+	.string "searching, I have never assembled\l"
+	.string "a collection quite like yours…\p"
+	.string "You have my admiration. And, I must\n"
+	.string "confess, my envy.$"
 
 CinnabarIsland_LegendsHouse_EventScript_AllThree_Text_1:
 # 91 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
@@ -312,13 +321,12 @@ CinnabarIsland_LegendsHouse_EventScript_AllThree_Text_1:
 	.string "MEWTWO. Not born of nature's\n"
 	.string "balance, but made in defiance of\l"
 	.string "it.\p"
-	.string "In all my years, I have never held\n"
-	.string "one.\p"
-	.string "I have something of greater\n"
-	.string "rarity.\p"
-	.string "In honor of your achievements, I\n"
-	.string "would consider parting with this\l"
-	.string "card…\p"
+	.string "Extraordinary. In all my years, I\n"
+	.string "have never acquired one.\p"
+	.string "As it happens, I possess a card of\n"
+	.string "even greater rarity.\p"
+	.string "Ordinarily, I would never entertain\n"
+	.string "such a proposition, but…\p"
 	.string "Would you consider a trade?$"
 
 CinnabarIsland_LegendsHouse_EventScript_AllThree_Text_2:
@@ -329,5 +337,5 @@ CinnabarIsland_LegendsHouse_EventScript_AllThree_Text_2:
 CinnabarIsland_LegendsHouse_EventScript_AllThree_Text_3:
 # 100 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
 	.string "Then it is done. Treat it well.\p"
-	.string "I have never parted with a piece of\n"
-	.string "my collection before.$"
+	.string "I have never parted with a card\n"
+	.string "from my collection before.$"
