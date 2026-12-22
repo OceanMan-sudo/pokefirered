@@ -23,6 +23,7 @@
 
 ## Waiting on the owner
 
+- **Cinnabar lab trades** (22 December, suggested, not decided): replace GARETT's SEEL (SAIGE already trades a SEEL) with the Kanto starter neither the player nor the rival took, for an EEVEE; the other two Kanto starter lines have no source in a save. CLIFTON's ELECTRODE and NORMA's TANGELA could become TYROGUE and PORYGON.
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: ARCANINE raised to 50 for now (owner, 17 December), so the cap after SABRINA is 50; BLAINE is redone at Cinnabar. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
