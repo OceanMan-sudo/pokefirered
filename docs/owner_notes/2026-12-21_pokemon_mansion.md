@@ -33,7 +33,7 @@ Owner's teams and lines (21 December, tested; he typed MIKEY's lines into the fi
 
 MIKEY's party uses custom moves for SMEARGLE, so MR. MIME and AIPOM have their normal level 43 moves written out; update them if their learnsets change.
 
-- ABRA's only level-up move is TELEPORT, which always fails against a trainer; left that way as a joke with IVAN's ABRA line unless the owner wants real moves.
+- ABRA's only level-up move is TELEPORT, which always fails against a trainer; kept that way on purpose as a joke with IVAN's ABRA line (owner, 21 December).
 - MIKEY walks left and right on row 25 (x 19 to 21) since the owner's fix; the diary at (21, 27) is read from (21, 26), which he never enters.
 
 ## MR. FUJI's diaries (built 21 December, tested)
