@@ -28,10 +28,6 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Mt. Ember Ruby Path B3F | Rock Smash | 25–45 | 10% |
-| Pokémon Mansion 1F | Grass | 36 | 10% |
-| Pokémon Mansion 2F | Grass | 36 | 10% |
-| Pokémon Mansion 3F | Grass | 36 | 10% |
-| Pokémon Mansion B1F | Grass | 36–42 | 15% |
 
 ## Level-up moves
 

@@ -30,6 +30,7 @@
 | Cerulean Cave 1F | Grass | 55 | 4% |
 | Cerulean Cave 2F | Grass | 58 | 5% |
 | Cerulean Cave B1F | Grass | 61 | 1% |
+| Pokémon Mansion B1F | Grass | 35–41 | 5% |
 | Six Island Ruin Valley | Grass | 25 | 5% |
 
 - Celadon Game Corner prize: 5500 coins, level 30 (one only)

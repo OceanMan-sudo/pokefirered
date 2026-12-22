@@ -2331,64 +2331,64 @@
             "encounter_rate": 7,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_SLUGMA"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_GRIMER"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_KOFFING"
-              },
-              {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_KOFFING"
               },
               {
                 "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_MAGMAR"
+                "max_level": 40,
+                "species": "SPECIES_KOFFING"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_MAGCARGO"
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_RATICATE"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GRIMER"
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_RATICATE"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
                 "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_MUK"
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SLUGMA"
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_MUK"
-              },
-              {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SLUGMA"
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_WEEZING"
               }
             ]
           }
@@ -2469,64 +2469,64 @@
             "encounter_rate": 7,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_SLUGMA"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_GRIMER"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_KOFFING"
-              },
-              {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_KOFFING"
               },
               {
                 "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_MAGMAR"
+                "max_level": 40,
+                "species": "SPECIES_KOFFING"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_MAGCARGO"
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_RATICATE"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GRIMER"
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_RATICATE"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
                 "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_MUK"
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SLUGMA"
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_MUK"
-              },
-              {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SLUGMA"
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_WEEZING"
               }
             ]
           }
@@ -2607,64 +2607,64 @@
             "encounter_rate": 7,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_SLUGMA"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_GRIMER"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_KOFFING"
-              },
-              {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_KOFFING"
               },
               {
                 "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_MAGMAR"
+                "max_level": 40,
+                "species": "SPECIES_KOFFING"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_MAGCARGO"
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_RATICATE"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GRIMER"
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_RATICATE"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_MUK"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
                 "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_MUK"
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SLUGMA"
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_MUK"
-              },
-              {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_CASTFORM"
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_WEEZING"
               }
             ]
           }
@@ -2745,24 +2745,34 @@
             "encounter_rate": 7,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_SLUGMA"
-              },
-              {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_GRIMER"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_SLUGMA"
+              },
+              {
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_KOFFING"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 35,
+                "max_level": 40,
                 "species": "SPECIES_KOFFING"
+              },
+              {
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 35,
+                "max_level": 40,
+                "species": "SPECIES_RATICATE"
               },
               {
                 "min_level": 35,
@@ -2770,39 +2780,29 @@
                 "species": "SPECIES_MAGMAR"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_MAGCARGO"
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_MAGMAR"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GRIMER"
+                "min_level": 35,
+                "max_level": 41,
+                "species": "SPECIES_WOBBUFFET"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_WEEZING"
+                "min_level": 35,
+                "max_level": 38,
+                "species": "SPECIES_DITTO"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_MUK"
+                "min_level": 35,
+                "max_level": 41,
+                "species": "SPECIES_WOBBUFFET"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_MAGCARGO"
-              },
-              {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_MUK"
-              },
-              {
-                "min_level": 42,
-                "max_level": 42,
-                "species": "SPECIES_MAGCARGO"
+                "min_level": 35,
+                "max_level": 38,
+                "species": "SPECIES_DITTO"
               }
             ]
           }

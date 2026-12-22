@@ -25,9 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Pokémon Mansion 3F | Grass | 30 | 1% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

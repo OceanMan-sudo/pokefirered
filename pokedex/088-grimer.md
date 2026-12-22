@@ -28,10 +28,10 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Celadon City | Super Rod | 30–40 | 1% |
-| Pokémon Mansion 1F | Grass | 28–32 | 25% |
-| Pokémon Mansion 2F | Grass | 28–32 | 25% |
-| Pokémon Mansion 3F | Grass | 28–32 | 25% |
-| Pokémon Mansion B1F | Grass | 28–32 | 25% |
+| Pokémon Mansion 1F | Grass | 35–40 | 20% |
+| Pokémon Mansion 2F | Grass | 35–40 | 20% |
+| Pokémon Mansion 3F | Grass | 35–40 | 20% |
+| Pokémon Mansion B1F | Grass | 35–40 | 20% |
 
 ## Level-up moves
 

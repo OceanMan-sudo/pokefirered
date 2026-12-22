@@ -30,6 +30,7 @@ Does not evolve.
 | Cerulean Cave 1F | Grass | 52–61 | 11% |
 | Cerulean Cave 2F | Grass | 55–64 | 11% |
 | Cerulean Cave B1F | Grass | 58–67 | 25% |
+| Pokémon Mansion B1F | Grass | 35–38 | 5% |
 | Route 15 | Grass | 25 | 5% |
 
 ## Level-up moves

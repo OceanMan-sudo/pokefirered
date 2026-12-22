@@ -27,6 +27,10 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Pokémon Mansion 1F | Grass | 35–40 | 20% |
+| Pokémon Mansion 2F | Grass | 35–40 | 20% |
+| Pokémon Mansion 3F | Grass | 35–40 | 20% |
+| Pokémon Mansion B1F | Grass | 35–40 | 20% |
 | Route 17 | Grass | 25–27 | 20% |
 | Route 18 | Grass | 25–29 | 25% |
 

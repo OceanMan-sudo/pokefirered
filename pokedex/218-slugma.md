@@ -37,10 +37,10 @@
 | Mt. Ember Summit Path 1F | Grass | 29–35 | 30% |
 | Mt. Ember Summit Path 2F | Grass | 29–35 | 30% |
 | Mt. Ember Summit Path 3F | Grass | 29–35 | 30% |
-| Pokémon Mansion 1F | Grass | 28–30 | 25% |
-| Pokémon Mansion 2F | Grass | 28–30 | 25% |
-| Pokémon Mansion 3F | Grass | 28–30 | 24% |
-| Pokémon Mansion B1F | Grass | 30 | 20% |
+| Pokémon Mansion 1F | Grass | 35–40 | 20% |
+| Pokémon Mansion 2F | Grass | 35–40 | 20% |
+| Pokémon Mansion 3F | Grass | 35–40 | 20% |
+| Pokémon Mansion B1F | Grass | 35–40 | 20% |
 
 ## Level-up moves
 

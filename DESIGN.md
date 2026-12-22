@@ -615,10 +615,10 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Victory Road 1F | **Grass/floor:** Rhyhorn 37, Graveler 38, Onix 40–46, Golbat 38–44, Golem 49, Ursaring 44–46, Tyrogue 44, Steelix 46 |
 | Victory Road 2F | **Grass/floor:** Donphan 37, Graveler 38, Marowak 40, Machoke 43–46, Golbat 38–44, Golem 49, Larvitar 33, Pupitar 49 |
 | Victory Road 3F | **Grass/floor:** Donphan 37, Graveler 38, Gligar 40–44, Ursaring 43, Onix 46–48, Golem 50, Bagon 33, Shelgon 49, Steelix 55 |
-| Pokemon Mansion 1F | **Grass/floor:** Slugma 28–30, Grimer 28–32, Koffing 30–34, Magmar 35, Magcargo 36, Weezing 32, Muk 32 |
-| Pokemon Mansion 2F | **Grass/floor:** Slugma 28–30, Grimer 28–32, Koffing 30–34, Magmar 35, Magcargo 36, Weezing 32, Muk 32 |
-| Pokemon Mansion 3F | **Grass/floor:** Slugma 28–30, Grimer 28–32, Koffing 30–34, Magmar 35, Magcargo 36, Weezing 32, Muk 32, Castform 30 |
-| Pokemon Mansion B1F | **Grass/floor:** Slugma 30, Grimer 28–32, Koffing 30–34, Magmar 35, Magcargo 36–42, Weezing 32, Muk 32 |
+| Pokemon Mansion 1F | **Grass/floor:** Slugma 35–40, Grimer 35–40, Koffing 35–40, Raticate 35–40, Muk 41–42, Weezing 41–42 |
+| Pokemon Mansion 2F | **Grass/floor:** Slugma 35–40, Grimer 35–40, Koffing 35–40, Raticate 35–40, Muk 41–42, Weezing 41–42 |
+| Pokemon Mansion 3F | **Grass/floor:** Slugma 35–40, Grimer 35–40, Koffing 35–40, Raticate 35–40, Muk 41–42, Weezing 41–42 |
+| Pokemon Mansion B1F | **Grass/floor:** Grimer 35–40, Slugma 35–40, Koffing 35–40, Raticate 35–40, Magmar 35, Wobbuffet 35–41, Ditto 35–38 |
 | Rock Tunnel 1F | **Grass/floor:** Zubat 17–20, Machop 19–21, Geodude 17–21, Slowpoke 20–21, Onix 21, Skarmory 23, Wooper 17–20 |
 | Rock Tunnel B1F | **Grass/floor:** Zubat 17–20, Machop 19–21, Geodude 17–21, Skarmory 21, Onix 21, Larvitar 15–16, Rhyhorn 17–21<br>**Rock Smash:** Geodude 5–30, Graveler 25–40 |
 | Seafoam Islands 1F | **Grass/floor:** Seel 27–28, Swinub 29–31, Zubat 22–26, Golbat 26–30, Piloswine 30–33 |

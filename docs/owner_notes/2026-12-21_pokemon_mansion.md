@@ -16,7 +16,7 @@ The owner hates the switch puzzle, so every sliding door is permanently open and
 
 - OFFICER JENNY asking the player to beat the burglars (ARNIE, SIMON, LEWIS): the owner's earlier idea, maybe a small separate request later.
 - **Two trainer lines no longer fit** (owner, 21 December: reword them when we go through the Mansion's trainers): 2F BURGLAR ARNIE after the battle, "The switches here open and close alternating sets of doors." and before it, "I can't get out! This old place is one big puzzle."; 3F SCIENTIST BRAYDON after the battle, "So, you're stuck? Try jumping off over there!" (the jump still works, it just isn't needed).
-- Trainer teams (Lv 29–38, FireRed's) and wild tables.
+- **Next chat (owner): trainers and items.** The six trainers still have FireRed's teams (Lv 29–38).
 
 ## MR. FUJI's diaries (built 21 December, to test)
 
@@ -32,3 +32,15 @@ Owner's design and dialogue. The lines are in the scripts: `data/maps/PokemonMan
 - The owner changed the diary texts (this replaces "keep the original text"). MR. FUJI's last speech now says MEWTWO is still out there and he hopes to find it: a possible post-game hook.
 - Claude played it in an emulator: the opening with both answers, the count of diaries left, collecting, the ending from two sides, the cleared tables on returning, and Lavender before and after. Not played: the AIDE handing over the CHOICE BAND.
 - Idea (Claude, not decided): a line for BLAINE about his old friend when his gym is redone.
+
+## Wild Pokémon
+
+Owner's tables (21 December, to test). Same encounter rate as before.
+
+| Floors | Pokémon |
+|---|---|
+| 1F, 2F, 3F | SLUGMA 20%, GRIMER 20%, KOFFING 20%, RATICATE 20% (all 35–40), MUK 10%, WEEZING 10% (both 41–42) |
+| B1F | GRIMER 20%, SLUGMA 20%, KOFFING 20%, RATICATE 20% (all 35–40), MAGMAR 10% (35), WOBBUFFET 5% (35–41), DITTO 5% (35–38) |
+
+- CASTFORM (Generation 3, before the Champion) is gone from 3F and is now not catchable anywhere.
+- MAGCARGO is gone from the Mansion; SLUGMA evolves at 33, so one caught here evolves at its next level. The B1F is now the only place with wild MAGMAR.

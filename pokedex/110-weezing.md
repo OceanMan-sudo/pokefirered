@@ -27,10 +27,9 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Pokémon Mansion 1F | Grass | 32 | 5% |
-| Pokémon Mansion 2F | Grass | 32 | 5% |
-| Pokémon Mansion 3F | Grass | 32 | 5% |
-| Pokémon Mansion B1F | Grass | 32 | 5% |
+| Pokémon Mansion 1F | Grass | 41–42 | 10% |
+| Pokémon Mansion 2F | Grass | 41–42 | 10% |
+| Pokémon Mansion 3F | Grass | 41–42 | 10% |
 
 ## Level-up moves
 
