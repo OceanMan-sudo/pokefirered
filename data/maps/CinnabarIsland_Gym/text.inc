@@ -52,15 +52,13 @@ CinnabarIsland_Gym_Text_ErikPostBattle::
     .string "Blah, blah, blah, blah…$"
 
 CinnabarIsland_Gym_Text_QuinnIntro::
-    .string "The front row is the hottest seat\n"
-    .string "in the house! Let's rock!$"
+    .string "I’m burning through the sky!$"
 
 CinnabarIsland_Gym_Text_QuinnDefeat::
-    .string "My encore went up in smoke!$"
+    .string "Like Lady Godiva!$"
 
 CinnabarIsland_Gym_Text_QuinnPostBattle::
-    .string "Some TRAINERS sing in the shower.\n"
-    .string "I sing in the volcano!$"
+    .string "Two hundred degrees, that's why they call me Mister Fahrenheit.$"
 
 CinnabarIsland_Gym_Text_AveryIntro::
     .string "I've studied POKéMON thoroughly.\n"
