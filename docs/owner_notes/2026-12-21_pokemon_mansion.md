@@ -15,12 +15,11 @@ The owner hates the switch puzzle, so every sliding door is permanently open and
 ## Still open
 
 - OFFICER JENNY asking the player to beat the burglars (ARNIE, SIMON, LEWIS): the owner's earlier idea, maybe a small separate request later.
-- **BURGLAR LEWIS's three lines:** still FireRed's. The owner's new ones quote a song, so Claude left them for him to type into `data/maps/PokemonMansion_B1F/text.inc`, or he picks other lines.
 - **Items:** next after the trainers.
 
 ## Trainers
 
-Owner's teams and lines (21 December, to test). No held items; none has a VS SEEKER rematch team. JOHNSON keeps all his FireRed lines; ARNIE keeps his first two and BRAYDON his defeat line (owner).
+Owner's teams and lines (21 December, to test; he typed LEWIS's lines into the file himself). No held items; none has a VS SEEKER rematch team. JOHNSON keeps all his FireRed lines; ARNIE keeps his first two and BRAYDON his defeat line (owner).
 
 | Floor | Trainer | Team |
 |---|---|---|
