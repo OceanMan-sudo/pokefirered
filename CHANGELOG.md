@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **RARE CANDY can't be sold (22 December, owner):** its price is 0 (was ¥4,800, selling for ¥2,400), because the House of Nuzlocke refills 99 for free. No shop sells it. *Not yet tested.*
 - **Cinnabar lab trade (22 December, owner):** GARETT trades STEELIX "THUMPER" for a SKARMORY, with his own lines (was SEEL "SEELOR" for a PONYTA). *Tested and working (owner, 22 December).*
 - **Cinnabar OLD WOMAN and follow-ups (22 December, owner, [notes](docs/owner_notes/2026-12-21_cinnabar.md#answered-by-the-owner-22-december-to-test)):** new lines and a RARE CANDY instead of the ENIGMA BERRY; the MT. MOON SUPER NERD gave his FOSSIL to the FUCHSIA zoo; the VERMILION lab worker's line matches the new revival levels; Cerulean's Battle House sign is a real sign. *Cinnabar parts tested (owner, 22 December).*
 - **Cinnabar clean-up (21 December, owner, [notes](docs/owner_notes/2026-12-21_cinnabar.md#clean-up-round-owners-lines-built-21-december-to-test)):** the lab HIKER trades the other Mt. Moon fossil for a DELIBIRD (new overworld sprite); the lab revives fossils at level 40 (was 5) and goes by the fossils in the BAG; five new people with the owner's lines (JIM in Mansion B1F, three in the lab, a SWIMMER outside); the Battle House sign is a real sign; PSYDUCK and its trainer tidied. *Tested and working (owner, 22 December).* A stray grey line in DELIBIRD's side frames was removed the same day.

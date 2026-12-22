@@ -39,7 +39,10 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 | VS SEEKER rematches | Follow vanilla (owner, 14 December): only trainers who get a new team at a stage in vanilla get one, unlock points stay vanilla, and rematch teams follow each trainer's new team. Trainers may skip older tiers |
 | Eggs | Hatch at level 1 (owner, 13 December) |
 | Shiny odds | 1/4096; the SHINY CHARM (Safari challenge) makes it about 3/4096 and affects every encounter |
-| Rare Candies | Keep the house that gives them |
+| Rare Candies | Keep the house that gives them. They can't be sold (owner, 22 December): a refilled batch of 99 was worth ¥237,600 |
+| Shiny SNORLAX jackpot quest | Stays hard: a CARD MATCH jackpot still needs a perfect game, about 1 in 105 (owner, 22 December) |
+| Saffron Battle House repeat prize | Stays a FRESH WATER, for flavour: the ¥100 fee buys rematches and EXP (owner, 22 December) |
+| Routes 19–21 trainer levels | Fine as they are (owner, 22 December) |
 | Repels | Infinite repels dropped. Prompt to use another when one runs out. Prices 10, 20, 30 |
 | Running | Run from the start (no shoes needed), allowed everywhere. Auto-run switchable, off at first |
 | Wild battles | Hold B as the wild Pokémon slides in to get an escape prompt (usual escape checks; a failed escape costs the turn) |
@@ -220,6 +223,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 - [ ] After-Champion VS SEEKER teams follow the new teams (owner, 19 December; 26 trainers, 29 teams; BEN, TIMMY, CHAD, KELSEY, RICKY, JEFF and ISABELLE still have FireRed's)
 - [ ] Check every NPC line, sign and hint against the changed game (includes BUG-07 and BUG-18); list first
 - [ ] Remaining bugs in [BUGS.md](BUGS.md) (rechecked 20 December): BUG-03 and 08 come with Cinnabar and Seafoam (09 fixed 21 December); BUG-07 (Vermilion GOOD ROD hint) with the water sweep; BUG-15 to decide; small leftovers in BUG-14, 16 and 18; BUG-21 to test
+- [ ] **Card quest ending** (owner, 22 December: revisit in the final cleanup before 1.0): the Route 5 card shop owner gives the MYSTIC TICKET and sends the player straight to the VERMILION ferry, but the ferry only offers NAVEL ROCK once the player has the RAINBOW PASS (after the Champion and the RUBY). Give him a line saying the ship sails later, or change when the ferry accepts the ticket (LUGIA and HO-OH there are level 70). Files: `data/maps/Route5_LocalCardShop/scripts.pory`, `data/maps/VermilionCity/scripts.pory`
 - [ ] Full playthrough to the Hall of Fame and the Sevii Islands quest
 - [ ] **Remove the debug menu** (you asked to be reminded; steps under [Removing the debug menu](#removing-the-debug-menu))
 - [ ] Remove test content ([table](#test-content-to-remove))
@@ -275,6 +279,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] RARE CANDY can't be sold (22 December): at any POKé MART choose SELL and pick a RARE CANDY; the clerk says he can't buy it. Using one from the BAG still works. No team needed.
 - [ ] Cinnabar follow-ups elsewhere (22 December): Cerulean's Battle House sign reads itself when you walk up into it; the VERMILION lab worker (3, 5) has his new line.
 - [ ] Cinnabar collector, later: MOLTRES, the "All in the possession of a single TRAINER" line and the card trade once Mt. Ember is reached.
 - [ ] TM17 PROTECT on Route 2 (17, 4), behind DIGLETT's CAVE: pick it up, leave and come back, it stays gone. On a save that hasn't collected them: HARD STONE in Rock Tunnel B1F (9, 2), MAGNET in the Power Plant (40, 22).

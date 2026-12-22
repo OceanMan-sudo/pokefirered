@@ -463,7 +463,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Miracle Seed, Mystic Water or Charcoal, matching your starter (a gift from Mom, replacing the Running Shoes) | Oak's aide in Pewter City |
 | Old Rod (catches GOLDEEN or REMORAID; POLIWAG or GOLDEEN in Viridian City and Pallet Town) | A fisherman by the east pond in Viridian City, if you say you love fishing |
 | Good Rod | Vermilion City house (replaces the original Old Rod there) |
-| 99 Rare Candies, refilled when you run out | Viridian City, House of Nuzlocke |
+| 99 Rare Candies, refilled when you run out (Rare Candies can't be sold, 22 December) | Viridian City, House of Nuzlocke |
 | TM10 Hidden Power, later a Focus Band after all 8 badges, then LOCKE the Nuzleaf after you become Champion (level 30, male, Brave, knows Memento, original trainer NUZLOCK) | Mr. Nuzlocke, same house |
 | Quick Claw, for beating all three students | The teacher in Viridian City's Trainer school |
 | Light Ball, for giving him a PIKACHU (caught for his daughter; she then keeps it beside her) | The balding man on Pewter Museum 2F |
