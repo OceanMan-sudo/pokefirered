@@ -4,8 +4,7 @@ RockTunnel_1F_Text_LennyIntro::
     .string "Let me show you what I found!$"
 
 RockTunnel_1F_Text_LennyDefeat::
-    .string "My UNOWN spelled out\n"
-    .string "L-O-S-S…$"
+    .string "Back to the dig site…$"
 
 RockTunnel_1F_Text_LennyPostBattle::
     .string "The walls of the RUINS OF ALPH\n"

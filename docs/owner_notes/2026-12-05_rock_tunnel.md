@@ -61,7 +61,7 @@ GRAVELER's Self-Destruct is swapped for Defense Curl (owner, 5 December). The ne
 New lines: ASHTON, LUCAS, ARIANA, WINSTON, KENNY, ALLEN and CHRIS as the owner wrote them. LENNY's (written by Claude, about the RUINS OF ALPH):
 
 - "I just got back from the RUINS OF ALPH, far away in JOHTO! Let me show you what I found!"
-- "My UNOWN spelled out L-O-S-S…"
+- "Back to the dig site…" (22 December, once he no longer had an UNOWN)
 - "The walls of the RUINS OF ALPH are covered in UNOWN. I keep digging in caves, hoping to find ruins like those here!"
 
 ## Items
