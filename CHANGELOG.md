@@ -12,7 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
-- **BILL and One Island (22 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** BILL is away from his Route 25 cottage from BLAINE's defeat until he returns from the first Sevii trip; the owner's new One Island YOUNGSTER has his lines. *Not yet tested.*
+- **BILL and One Island (22 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** BILL is away from his Route 25 cottage from BLAINE's defeat until he returns from the first Sevii trip; the owner's new One Island YOUNGSTER has his lines and stands at (10, 12); PC boxes are no longer turned off during the trip. *Not yet tested.*
 - **Cinnabar Gym touch-ups (22 December, owner, after testing, [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)):** QUINN is now FREDDY and RAMON is SASUKE; DEREK and SASUKE swapped rooms; quiz question 5 is FireRed's TM28/TOMBSTONY again; DEREK's story reworded; BLAINE's MAGMAR 48 (was 49) and ARCANINE 49 (was 50); level cap with 6 badges 49 (was 50). *Tested and working (owner, 22 December).*
 - **RUIN MANIAC LENNY (22 December, owner):** Rock Tunnel 1F, now OMANYTE 25 and KABUTO 25 (was SANDSHREW 24, GLIGAR 24, UNOWN 29), with a new defeat line. No trainer uses UNOWN now, on purpose. *Not yet tested.*
 - **Two SCIENTIST swaps (22 December, owner):** Pokémon Mansion 1F TED has an OMASTAR 43 (was JYNX), Silph Co. 2F JERRY a KABUTOPS 39 (was MAGNETON). *Not yet tested.*

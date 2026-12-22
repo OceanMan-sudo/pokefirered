@@ -5,21 +5,49 @@ Owner: the islands "suck" and he doesn't want to spend long on the first three. 
 ## Built 22 December (compiles; to test)
 
 - **BILL's cottage (Route 25):** BILL is not at home from BLAINE's defeat until he walks off on Cinnabar after the first Sevii trip (`VAR_MAP_SCENE_CINNABAR_ISLAND` 1–3), so he is never in two places. Set each time the cottage is entered, so it works on the owner's save. No new flag.
-- **One Island YOUNGSTER:** owner's lines ("Ah, the SEVII ISLANDS! Nobody's favorite part of the adventure…"). He stands at (25, 11), but One Island is only 24 squares wide (0–23), so he is really over Kindle Road's beach, at Kindle Road (1, 131). He only appears when coming from One Island, and his movement range of 0 means he can wander without limit. Left where the owner put him; asked whether to move him.
+- **One Island YOUNGSTER:** owner's lines ("Ah, the SEVII ISLANDS! Nobody's favorite part of the adventure…"). Moved from (25, 11), which was past the map's edge, to (10, 12) by the west house, wandering one square. People on a map only load once the player crosses onto it, so anyone in view of the east edge (columns 16 and up) or the south edge (rows 14 and down) pops in; this spot is out of view from both.
+- **PC boxes stay on for the whole Sevii trip** (owner: "no reason to disable it"): nothing sets or checks `FLAG_SYS_PC_STORAGE_DISABLED` any more (Three Island's port still clears it), so a save that already has it set works too.
 
 ## Quest order, as the scripts stand
 
-1. BLAINE beaten, BILL takes you to One Island: CELIO, METEORITE, TRI-PASS. PC boxes are off until you reach Three Island's port.
+1. BLAINE beaten, BILL takes you to One Island: CELIO, METEORITE, TRI-PASS. (FireRed turned PC boxes off here; removed 22 December.)
 2. Two Island, Joyful GAME CORNER: LOSTELLE is missing.
 3. Three Island: three BIKERS and CUE BALL PAXTON in a row, then Bond Bridge to Berry Forest, HYPNO 30, LOSTELLE rescued.
 4. Back at the GAME CORNER: METEORITE for a MOON STONE. One Island: BILL takes you back to Cinnabar; the Vermilion ferry then serves Islands 1–3.
 5. After the Champion: CELIO's RUBY (Mt. Ember's Ruby Path) and SAPPHIRE quests, RAINBOW PASS.
 
+## Decided 22 December
+
+- Wild tables on Islands 1–3 and Mt. Ember become Generation 1–2, levels in the high 30s and low 40s. Drafts below.
+- MOLTRES will be a boss battle (sun for the whole fight, all stats raised). Built when we reach the summit.
+
+## Drafts waiting for the owner's OK
+
+Wild tables (level range, chance):
+
+| Area | Draft |
+|---|---|
+| Treasure Beach | KRABBY 37–39 30%, EXEGGCUTE 37–39 20%, SANDSLASH 38–40 15%, PERSIAN 38–40 15%, KINGLER 40–41 14%, CHANSEY 40 6% |
+| Kindle Road | PONYTA 37–39 30%, FEAROW 38–40 20%, PRIMEAPE 38–40 20%, HOUNDOUR 37–39 15%, RAPIDASH 41–42 9%, HOUNDOOM 41–42 6% |
+| Mt. Ember outside | GRAVELER 38–40 30%, PONYTA 38–39 20%, FEAROW 39–41 15%, MAGMAR 39–41 15%, RAPIDASH 41–42 14%, SKARMORY 40–42 6% |
+| Mt. Ember caves (all floors) | SLUGMA 37–39 30%, GRAVELER 38–40 20%, MACHOKE 39–41 15%, MAGCARGO 40–42 15%, MAROWAK 39–41 14%, ONIX 40–42 6% |
+| Surfing (One Island, Treasure Beach, Kindle Road) | TENTACOOL 37–40 40%, STARYU 37–39 20%, CORSOLA 37–39 20%, TENTACRUEL 39–42 15%, LANTURN 40–42 5% |
+| Rock Smash (Kindle Road, Mt. Ember) | GRAVELER 37–40 60%, SLUGMA 37–40 30%, MAGCARGO 40–42 10% |
+
+Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANTO for trades until BILL helps.
+
+| Who | Draft |
+|---|---|
+| CELIO, first meeting | "It's running fine, but we're too remote out here. / The PCs reach your system, BILL, but my Network Machine can't link with KANTO for trades." |
+| Network Machine, before | "Network Machine / Link Level 0 / …Searching for a link with the KANTO region…" |
+| BILL, while you're out | "Did you see? We got the Network Machine working!" (rest unchanged) |
+| BILL, job done | "We got it done. The Network Machine is linked up with KANTO!" |
+| One Island OLD MAN, after | "She said we can now trade POKéMON with people in KANTO." |
+| One Island OLD MAN, HOENN linked | "She said we can finally trade POKéMON with people in HOENN." |
+| Three Island POKéMON CENTER ROCKER | "The Network Machine on ONE ISLAND can now link with KANTO. We can trade POKéMON with people there!" |
+
 ## Asked, not yet answered
 
-- Move the YOUNGSTER to One Island's own beach, e.g. (21, 12)?
-- **Generation 3 in the wild tables:** nearly every grass and cave table on Islands 1–3 and Mt. Ember is Generation 3, against the 17 December rule (none before the Champion).
-- MOLTRES (Mt. Ember summit, level 50) as a boss battle like ZAPDOS and ARTICUNO?
 - Trainers are 33–40 against a team at 47–48 (cap 50): new teams?
 - Three Island's BIKER sprites (owner dislikes them): CYCLISTS instead?
 - Two Island's MOVE MANIAC (mushrooms) duplicates the free Fuchsia relearner: make him the egg move tutor, who still has no home?

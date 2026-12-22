@@ -108,10 +108,6 @@ OneIsland_PokemonCenter_1F_Text_SorryForBeingPoorHost::
     .string "I'm also sorry for being such a \n"
     .string "poor host on your visit here.$"
 
-OneIsland_PokemonCenter_1F_Text_UsualPCServicesUnavailable::
-    .string "The usual PC services aren't\n"
-    .string "available…$"
-
 OneIsland_PokemonCenter_1F_Text_BillOhHeyPlayer::
     .string "BILL: Oh, hey!\n"
     .string "{PLAYER}!$"
