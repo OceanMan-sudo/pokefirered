@@ -157,5 +157,7 @@
       "script": "CinnabarIsland_BattleHouse_EventScript_EntranceTrigger"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+
+  ]
 }
