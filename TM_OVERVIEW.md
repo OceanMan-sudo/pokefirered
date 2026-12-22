@@ -20,7 +20,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM14 | BLIZZARD | Seafoam Islands B4F (item ball) | BLIZZARD | Pokemon Mansion B1F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) | HYPER BEAM | Celadon City Department Store 2F (shop) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
-| TM17 | PROTECT | Power Plant (item ball) | PROTECT | Power Plant (item ball) |
+| TM17 | PROTECT | Route 2 (item ball) | PROTECT | Power Plant (item ball) |
 | TM18 | RAIN DANCE | Route 12 (item ball) | RAIN DANCE | Route 15 (item ball) |
 | TM19 | GIGA DRAIN | Celadon City Gym (given or found (script)) | GIGA DRAIN | Celadon City Gym (given or found (script)) |
 | TM20 | THUNDER WAVE | Celadon City Department Store Roof (given or found (script)) | SAFEGUARD | Celadon City Department Store Roof (given or found (script)) |

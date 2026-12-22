@@ -8,6 +8,10 @@ Route2_EventScript_ItemNetBall::
 	finditem ITEM_NET_BALL
 	end
 
+Route2_EventScript_ItemTM17::
+	finditem ITEM_TM17
+	end
+
 ViridianForest_EventScript_ItemPokeBall::
 	finditem ITEM_POKE_BALL
 	end
@@ -289,8 +293,8 @@ PowerPlant_EventScript_ItemMaxPotion::
 	finditem ITEM_MAX_POTION
 	end
 
-PowerPlant_EventScript_ItemTM17::
-	finditem ITEM_TM17
+PowerPlant_EventScript_ItemMagnet::
+	finditem ITEM_MAGNET
 	end
 
 PowerPlant_EventScript_ItemFullRestore::
@@ -461,8 +465,8 @@ RockTunnel_B1F_EventScript_ItemRevive::
 	finditem ITEM_REVIVE
 	end
 
-RockTunnel_B1F_EventScript_ItemMaxEther::
-	finditem ITEM_MAX_ETHER
+RockTunnel_B1F_EventScript_ItemHardStone::
+	finditem ITEM_HARD_STONE
 	end
 
 SilphCo_8F_EventScript_ItemIron::

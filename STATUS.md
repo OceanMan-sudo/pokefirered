@@ -23,7 +23,6 @@
 
 ## Waiting on the owner
 
-- **HARD STONE in Rock Tunnel, MAGNET in the Power Plant** (owner, 21 December): he is choosing the spots or the items they replace.
 - **Pokémon Mansion:** items ([notes](docs/owner_notes/2026-12-21_pokemon_mansion.md#still-open)).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).

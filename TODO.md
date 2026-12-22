@@ -275,6 +275,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] TM17 PROTECT on Route 2 (17, 4), behind DIGLETT's CAVE: pick it up, leave and come back, it stays gone. On a save that hasn't collected them: HARD STONE in Rock Tunnel B1F (9, 2), MAGNET in the Power Plant (40, 22).
 - [ ] Pokémon Mansion B1F (23, 4): the ball is METAL POWDER (needs a save where that ball, once TM14 or ULTRA BALL, wasn't picked up).
 - [ ] Pokémon Mansion trainers (21 December, [teams](docs/owner_notes/2026-12-21_pokemon_mansion.md#trainers)): battle all seven (TED, JOHNSON, ARNIE, SIMON, BRAYDON, LEWIS, IVAN) and read each one's three lines. Team around 44-46, e.g. CHARIZARD 45, LAPRAS 44, JOLTEON 44, SNORLAX 44, ALAKAZAM 44, DUGTRIO 43.
 - [ ] Pokémon Mansion wild Pokémon (21 December, [tables](docs/owner_notes/2026-12-21_pokemon_mansion.md#wild-pokémon)): with a team around 44–46 (e.g. CHARIZARD 45, LAPRAS 44, JOLTEON 44, SNORLAX 44, ALAKAZAM 44, DUGTRIO 43), check they feel right on 1F to 3F and in the basement (MAGMAR, WOBBUFFET and DITTO are only there).

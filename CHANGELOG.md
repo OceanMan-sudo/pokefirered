@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **HARD STONE, MAGNET and TM17 PROTECT (21 December, owner):** Rock Tunnel B1F's ball at (9, 2) is now a HARD STONE (was a MAX ETHER); the Power Plant's ball at (40, 22) is now a MAGNET (was TM17 PROTECT); TM17 PROTECT is a new ball on Route 2 at (17, 4), behind DIGLETT's CAVE. The two swapped balls keep their flags, so one already picked up stays gone. HARD STONE and MAGNET are still Game Corner prizes too. *Not yet tested.*
 - **Pokémon Mansion B1F item (21 December, owner):** the ball at (23, 4) is now METAL POWDER (was an ULTRA BALL, first TM14 BLIZZARD). Same flag, so a ball already picked up stays gone. *Not yet tested.*
 - **Pokémon Mansion trainers (21 December, owner's teams and lines, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md#trainers)):** all seven have new teams at 42–45 (were 29–38), and TED, ARNIE, SIMON, BRAYDON, LEWIS and IVAN have new lines. *Not yet tested.*
 - **Pokémon Mansion wild Pokémon (21 December, owner's tables):** 1F to 3F: SLUGMA, GRIMER, KOFFING, RATICATE 20% each (35–40), MUK and WEEZING 10% each (41–42). B1F: the same four at 20% each, MAGMAR 10% (35), WOBBUFFET 5% (35–41), DITTO 5% (35–38). MAGCARGO and CASTFORM no longer appear here. *Not yet tested.*

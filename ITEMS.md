@@ -47,11 +47,11 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | DRAGON SCALE | Celadon City Department Store 4F (shop); Route 12 North Entrance 2F (given or found (script)); Six Island Water Path (item ball) |
 | LIGHT BALL | Pewter City Museum 2F (given or found (script)) |
 | SOFT SAND | Celadon City Game Corner Prize Room (Game Corner prize) |
-| HARD STONE | Celadon City Game Corner Prize Room (Game Corner prize) |
+| HARD STONE | Celadon City Game Corner Prize Room (Game Corner prize); Rock Tunnel B1F (item ball) |
 | MIRACLE SEED | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | BLACKGLASSES | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B3F (item ball) |
 | BLACK BELT | Celadon City Game Corner Prize Room (Game Corner prize); Saffron City Dojo (held by a gift POKéMON) |
-| MAGNET | Celadon City Game Corner Prize Room (Game Corner prize) |
+| MAGNET | Celadon City Game Corner Prize Room (Game Corner prize); Power Plant (item ball) |
 | MYSTIC WATER | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | SHARP BEAK | Celadon City Game Corner Prize Room (Game Corner prize); Route 14 (given or found (script)) |
 | POISON BARB | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B1F (item ball) |
@@ -90,7 +90,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM14 | BLIZZARD | Seafoam Islands B4F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
-| TM17 | PROTECT | Power Plant (item ball) |
+| TM17 | PROTECT | Route 2 (item ball) |
 | TM18 | RAIN DANCE | Route 12 (item ball) |
 | TM19 | GIGA DRAIN | Celadon City Gym (given or found (script)) |
 | TM20 | THUNDER WAVE | Celadon City Department Store Roof (given or found (script)) |
