@@ -10,7 +10,7 @@
 | Owner's team | Around **level 47–48** after Cinnabar (owner, 22 December). Use this for test teams and difficulty, and don't assume lower levels because he hasn't sent an update; ask if it matters |
 | Reminders | Owner's 13 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL, AUTO FAST SURF and TRICK and TAILWIND in the prize room (20 December) ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
-| Last finished | **Cinnabar Island**, with the gym and BILL's boat scene: tested by the owner 22 December (the gym's last touch-ups not yet reported on) |
+| Last finished | **Cinnabar Island**, with the gym and BILL's boat scene: tested by the owner 22 December |
 
 ## Learnset progress
 

@@ -1,6 +1,6 @@
 # Cinnabar Gym (22 December 2026)
 
-Owner's teams, lines and quiz. Tested by the owner 22 December; the touch-ups below (names, swap, question 5, BLAINE's levels, DEREK's wording) were played by Claude in an emulator and are to retest.
+Owner's teams, lines and quiz. Tested by the owner 22 December, touch-ups included.
 
 ## Trainers
 
