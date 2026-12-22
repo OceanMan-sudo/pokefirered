@@ -1809,18 +1809,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_HikerEric[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_RuinManiacLenny[] = {
     {
         .iv = 0,
-        .lvl = 24,
-        .species = SPECIES_SANDSHREW,
+        .lvl = 25,
+        .species = SPECIES_OMANYTE,
     },
     {
         .iv = 0,
-        .lvl = 24,
-        .species = SPECIES_GLIGAR,
-    },
-    {
-        .iv = 0,
-        .lvl = 29,
-        .species = SPECIES_UNOWN,
+        .lvl = 25,
+        .species = SPECIES_KABUTO,
     },
 };
 

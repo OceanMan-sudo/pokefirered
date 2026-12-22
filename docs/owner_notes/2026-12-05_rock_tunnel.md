@@ -35,7 +35,7 @@ B1F (Rock Smash unchanged; SNEASEL is gone, as the owner asked on 3 December):
 | Trainer | Team |
 |---|---|
 | POKéMANIAC ASHTON | SLOWPOKE 23, DITTO 23 |
-| RUIN MANIAC LENNY (was HIKER) | SANDSHREW 23, GLIGAR 23, UNOWN 28 |
+| RUIN MANIAC LENNY (was HIKER) | OMANYTE 25, KABUTO 25 (22 December, owner; was SANDSHREW, GLIGAR, UNOWN) |
 | HIKER LUCAS | SUDOWOODO 24 (Flail, Fake Out, Low Kick, Block), GRAVELER 24 (Magnitude, Rollout, Rock Blast, Defense Curl) |
 | PICNICKER LEAH | SKIPLOOM 24, FLAAFFY 24 |
 | PICNICKER ARIANA | BELLSPROUT 23, WEEPINBELL 23, NIDORINA 23 |
@@ -77,5 +77,5 @@ The original places (TM37 on Victory Road 2F, TM23 in the Game Corner) stay unti
 
 Passed with CHARMELEON, POLIWRATH, ELECTABUZZ and BUTTERFREE at 26. Follow-ups (owner):
 
-- Every floor Pokémon and every trainer's Pokémon is 1 level higher than in the tables above (floor Lv 15–23, trainers Lv 24–29, LENNY's UNOWN 29). Rock Smash unchanged.
+- Every floor Pokémon and every trainer's Pokémon is 1 level higher than in the tables above (floor Lv 15–23, trainers Lv 24–29). Rock Smash unchanged.
 - KINDLER KENNY is now JESSE (`TRAINER_KINDLER_JESSE`; briefly PHIL), KINDLER CHRIS is now TILL (`TRAINER_KINDLER_TILL`), HIKER LUCAS is now ROCK (`TRAINER_HIKER_ROCK`). Same trainer numbers, so beaten flags carry over.

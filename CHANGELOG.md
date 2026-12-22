@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **RUIN MANIAC LENNY (22 December, owner):** Rock Tunnel 1F, now OMANYTE 25 and KABUTO 25 (was SANDSHREW 24, GLIGAR 24, UNOWN 29). *Not yet tested.*
 - **Two SCIENTIST swaps (22 December, owner):** Pokémon Mansion 1F TED has an OMASTAR 43 (was JYNX), Silph Co. 2F JERRY a KABUTOPS 39 (was MAGNETON). *Not yet tested.*
 - **KINDLER AI (22 December, owner):** every KINDLER now goes for knockouts (level 2, was the simplest level): QUINN, RAMON and DUSTY in the Cinnabar Gym, KEVIN in the Cerulean Battle House, TILL and JESSE in Rock Tunnel B1F. *Not yet tested.*
 - **Cinnabar Gym and BLAINE (22 December, owner, [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)):** BURGLARs are now KINDLERs and SUPER NERDs are SCIENTISTs, with new teams at 43–47 (were 34–41) and new lines for QUINN, RAMON, DUSTY and ZAC; BLAINE at 47–50 with an EXPERT BELT MAGMAR and a SITRUS BERRY ARCANINE (level cap stays 50); six new quiz questions, one with no right answer. The Trainer Tower KINDLER uses the FAT MAN sprite like the others. *Not yet tested.*
