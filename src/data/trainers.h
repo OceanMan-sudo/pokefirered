@@ -2225,15 +2225,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_BurglarSimon),
     },
-    [TRAINER_BURGLAR_LEWIS] = {
+    [TRAINER_BURGLAR_MIKEY] = {
         .trainerClass = TRAINER_CLASS_BURGLAR,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
         .trainerPic = TRAINER_PIC_BURGLAR,
-        .trainerName = _("LEWIS"),
+        .trainerName = _("MIKEY"),
         .items = {},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_CUSTOM_MOVES(sParty_BurglarLewis),
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_BurglarMikey),
     },
     [TRAINER_ENGINEER_BAILY] = {
         .trainerClass = TRAINER_CLASS_ENGINEER,

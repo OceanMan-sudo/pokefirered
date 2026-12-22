@@ -57,7 +57,7 @@ CinnabarIsland_LegendsHouse_EventScript_Collector_8:
 # 21 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
 	setvar VAR_0x8004, SPECIES_ZAPDOS
 # 22 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
-	specialvar VAR_RESULT, IsSpeciesCaught
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
 # 23 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq CinnabarIsland_LegendsHouse_EventScript_Collector_13
@@ -67,7 +67,7 @@ CinnabarIsland_LegendsHouse_EventScript_Collector_11:
 # 35 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
 	setvar VAR_0x8004, SPECIES_ARTICUNO
 # 36 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
-	specialvar VAR_RESULT, IsSpeciesCaught
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
 # 37 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq CinnabarIsland_LegendsHouse_EventScript_Collector_18
@@ -94,7 +94,7 @@ CinnabarIsland_LegendsHouse_EventScript_Collector_16:
 # 49 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
 	setvar VAR_0x8004, SPECIES_MOLTRES
 # 50 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
-	specialvar VAR_RESULT, IsSpeciesCaught
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
 # 51 "data/maps/CinnabarIsland_LegendsHouse/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq CinnabarIsland_LegendsHouse_EventScript_Collector_30

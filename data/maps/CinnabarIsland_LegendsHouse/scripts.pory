@@ -1,7 +1,7 @@
 # Legends quest (owner's design, 21 December 2026): docs/owner_notes/2026-12-21_cinnabar.md
 mapscripts CinnabarIsland_LegendsHouse_MapScripts {}
 
-# The collector never asks for anything. Each legendary bird the POKeDEX has as caught earns its TM once;
+# The collector never asks for anything. Each legendary bird in the player's party (not an Egg) earns its TM once;
 # after all three he trades the CHARIZARD CARD for the MEWTWO CARD (Route 5 card shop quest).
 # VAR_TEMP_1 is 1 if he has given a TM during this talk.
 script CinnabarIsland_LegendsHouse_EventScript_Collector {
@@ -19,7 +19,7 @@ script CinnabarIsland_LegendsHouse_EventScript_Collector {
     }
     if (!flag(FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR)) {
         setvar(VAR_0x8004, SPECIES_ZAPDOS)
-        specialvar(VAR_RESULT, IsSpeciesCaught)
+        specialvar(VAR_RESULT, DoesPlayerPartyContainSpecies)
         if (var(VAR_RESULT) == TRUE) {
             msgbox(format("Oh! You've captured ZAPDOS? The thunder itself, resting in your hands…\pAnd yet the sky has not fallen. How fascinating.\pTake this. A storm should have its voice.", 200))
             checkitemspace(ITEM_TM24, 1)
@@ -33,7 +33,7 @@ script CinnabarIsland_LegendsHouse_EventScript_Collector {
     }
     if (!flag(FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR)) {
         setvar(VAR_0x8004, SPECIES_ARTICUNO)
-        specialvar(VAR_RESULT, IsSpeciesCaught)
+        specialvar(VAR_RESULT, DoesPlayerPartyContainSpecies)
         if (var(VAR_RESULT) == TRUE) {
             msgbox(format("Oh! You've captured ARTICUNO? I felt the air grow still, but I never imagined…\pSuch elegance is wasted on those who only feel the cold.\pTake this. You have earned a piece of winter.", 200))
             checkitemspace(ITEM_TM13, 1)
@@ -47,7 +47,7 @@ script CinnabarIsland_LegendsHouse_EventScript_Collector {
     }
     if (!flag(FLAG_GOT_TM35_FROM_LEGENDS_COLLECTOR)) {
         setvar(VAR_0x8004, SPECIES_MOLTRES)
-        specialvar(VAR_RESULT, IsSpeciesCaught)
+        specialvar(VAR_RESULT, DoesPlayerPartyContainSpecies)
         if (var(VAR_RESULT) == TRUE) {
             msgbox(format("Oh! You've captured MOLTRES? So that is why the mountain has gone quiet.\pMost who reach for a flame are burned by it. You were not.\pTake this, and keep it burning.", 200))
             checkitemspace(ITEM_TM35, 1)

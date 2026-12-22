@@ -93,10 +93,8 @@ FujiDiaries_EventScript_ClearSept1st::
 
 script FujiDiaries_EventScript_Collected {
     special(DrawWholeMapView)
-    playfanfare(MUS_OBTAIN_KEY_ITEM)
-    message(format("{PLAYER} carefully tucked the diary entry away.", 200))
-    waitmessage
-    waitfanfare
+    playse(SE_CARD_FLIP)
+    msgbox(format("{PLAYER} carefully tucked the diary entry away.", 200))
     call(FujiDiaries_EventScript_CountLeft)
     if (var(VAR_0x8004) == 0) {
         msgbox(format("That's all four entries! MR. FUJI is waiting on the first floor.", 200))

@@ -14,12 +14,12 @@ The owner hates the switch puzzle, so every sliding door is permanently open and
 
 ## Still open
 
-- OFFICER JENNY asking the player to beat the burglars (ARNIE, SIMON, LEWIS): the owner's earlier idea, maybe a small separate request later.
+- OFFICER JENNY asking the player to beat the burglars (ARNIE, SIMON, MIKEY): the owner's earlier idea, maybe a small separate request later.
 - **Items:** started 21 December: B1F (23, 4) is now METAL POWDER (was an ULTRA BALL). The owner kept the other items as they are (21 December): items done.
 
 ## Trainers
 
-Owner's teams and lines (21 December, to test; he typed LEWIS's lines into the file himself). No held items; none has a VS SEEKER rematch team. JOHNSON keeps all his FireRed lines; ARNIE keeps his first two and BRAYDON his defeat line (owner).
+Owner's teams and lines (21 December, tested; he typed MIKEY's lines into the file himself). No held items; none has a VS SEEKER rematch team. JOHNSON keeps all his FireRed lines; ARNIE keeps his first two and BRAYDON his defeat line (owner).
 
 | Floor | Trainer | Team |
 |---|---|---|
@@ -28,12 +28,15 @@ Owner's teams and lines (21 December, to test; he typed LEWIS's lines into the f
 | 2F | BURGLAR ARNIE | PERSIAN 44, SNEASEL 44 |
 | 3F | BURGLAR SIMON | MUK 45 |
 | 3F | SCIENTIST BRAYDON | PORYGON 43, LICKITUNG 43, KADABRA 43 |
-| B1F | BURGLAR LEWIS | SMEARGLE 43 (TEETER DANCE, SING, MOONLIGHT, BEAT UP), MR. MIME 43, AIPOM 43 |
-| B1F | SCIENTIST IVAN | PORYGON2 45 |
+| B1F | BURGLAR MIKEY (was LEWIS) | SMEARGLE 43 (TEETER DANCE, SING, MOONLIGHT, BEAT UP), MR. MIME 43, AIPOM 43 |
+| B1F | SCIENTIST IVAN | ABRA 45, PORYGON2 45 |
 
-LEWIS's party uses custom moves for SMEARGLE, so MR. MIME and AIPOM have their normal level 43 moves written out; update them if their learnsets change.
+MIKEY's party uses custom moves for SMEARGLE, so MR. MIME and AIPOM have their normal level 43 moves written out; update them if their learnsets change.
 
-## MR. FUJI's diaries (built 21 December, to test)
+- ABRA's only level-up move is TELEPORT, which always fails against a trainer; left that way as a joke with IVAN's ABRA line unless the owner wants real moves.
+- MIKEY walks left and right on row 25 (x 19 to 21) since the owner's fix; the diary at (21, 27) is read from (21, 26), which he never enters.
+
+## MR. FUJI's diaries (built 21 December, tested)
 
 Owner's design and dialogue. The lines are in the scripts: `data/maps/PokemonMansion_1F/scripts.pory` (MR. FUJI in the Mansion) and `data/scripts/fuji_diaries.pory` (diaries, Lavender house).
 

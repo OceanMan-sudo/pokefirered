@@ -11,9 +11,9 @@ PokemonMansion_B1F_EventScript_Statue::
 	msgbox PokemonMansion_Text_PeculiarStatue, MSGBOX_SIGN
 	end
 
-PokemonMansion_B1F_EventScript_Lewis::
-	trainerbattle_single TRAINER_BURGLAR_LEWIS, PokemonMansion_B1F_Text_LewisIntro, PokemonMansion_B1F_Text_LewisDefeat
-	msgbox PokemonMansion_B1F_Text_LewisPostBattle, MSGBOX_AUTOCLOSE
+PokemonMansion_B1F_EventScript_Mikey::
+	trainerbattle_single TRAINER_BURGLAR_MIKEY, PokemonMansion_B1F_Text_MikeyIntro, PokemonMansion_B1F_Text_MikeyDefeat
+	msgbox PokemonMansion_B1F_Text_MikeyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 PokemonMansion_B1F_EventScript_Ivan::

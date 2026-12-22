@@ -578,6 +578,25 @@ static const u8 *GetInteractedObjectEventScript(struct MapPosition *position, u8
     return script;
 }
 
+// MR. FUJI's diaries: once one is collected its table is bare, so pressing A there does nothing.
+extern const u8 FujiDiaries_EventScript_July5th[];
+extern const u8 FujiDiaries_EventScript_July10th[];
+extern const u8 FujiDiaries_EventScript_Feb6th[];
+extern const u8 FujiDiaries_EventScript_Sept1st[];
+
+static bool8 IsCollectedDiaryScript(const u8 *script)
+{
+    if (script == FujiDiaries_EventScript_July5th)
+        return FlagGet(FLAG_COLLECTED_DIARY_JULY_5);
+    if (script == FujiDiaries_EventScript_July10th)
+        return FlagGet(FLAG_COLLECTED_DIARY_JULY_10);
+    if (script == FujiDiaries_EventScript_Feb6th)
+        return FlagGet(FLAG_COLLECTED_DIARY_FEB_6);
+    if (script == FujiDiaries_EventScript_Sept1st)
+        return FlagGet(FLAG_COLLECTED_DIARY_SEPT_1);
+    return FALSE;
+}
+
 static const u8 *GetInteractedBackgroundEventScript(struct MapPosition *position, u8 metatileBehavior, u8 direction)
 {
     u8 signpostType;
@@ -587,6 +606,8 @@ static const u8 *GetInteractedBackgroundEventScript(struct MapPosition *position
         return NULL;
     if (bgEvent->bgUnion.script == NULL)
         return EventScript_TestSignpostMsg;
+    if (bgEvent->kind == BG_EVENT_PLAYER_FACING_ANY && IsCollectedDiaryScript(bgEvent->bgUnion.script))
+        return NULL;
 
     signpostType = GetFacingSignpostType(metatileBehavior, direction);
 

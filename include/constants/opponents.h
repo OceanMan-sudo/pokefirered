@@ -222,7 +222,7 @@
 #define TRAINER_BURGLAR_ARNIE                    216
 #define TRAINER_BURGLAR_4                        217
 #define TRAINER_BURGLAR_SIMON                    218
-#define TRAINER_BURGLAR_LEWIS                    219
+#define TRAINER_BURGLAR_MIKEY                    219
 #define TRAINER_ENGINEER_BAILY                   220
 #define TRAINER_ENGINEER_BRAXTON                 221
 #define TRAINER_ENGINEER_BERNIE                  222

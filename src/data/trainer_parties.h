@@ -2227,7 +2227,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BurglarSimon[] = {
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_BurglarLewis[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_BurglarMikey[] = {
     {
         .iv = 0,
         .lvl = 43,
@@ -4178,6 +4178,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ScientistBraydon[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_ScientistIvan[] = {
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_ABRA,
+    },
     {
         .iv = 0,
         .lvl = 45,
