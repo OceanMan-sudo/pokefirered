@@ -60,3 +60,9 @@ OneIsland_Text_IsntWarmClimateHereGreat::
     .string "Hi, sight-seeing, are you?\n"
     .string "Isn't the warm climate here great?$"
 
+OneIsland_Text_NobodysFavoritePart::
+    .string "Ah, the SEVII ISLANDS!\p"
+    .string "Nobody's favorite part of the\n"
+    .string "adventure, but here we are!\p"
+    .string "I hope you enjoy your stay.\n"
+    .string "One of us ought to!$"

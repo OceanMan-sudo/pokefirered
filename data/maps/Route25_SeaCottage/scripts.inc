@@ -11,7 +11,18 @@ Route25_SeaCottage_MapScripts::
 Route25_SeaCottage_OnTransition::
 	call_if_unset FLAG_HELPED_BILL_IN_SEA_COTTAGE, Route25_SeaCottage_EventScript_HideClefairyBill
 	call_if_set FLAG_GOT_SS_TICKET, Route25_SeaCottage_EventScript_SetReturnedAfterSSTicket
+	call_if_set FLAG_HELPED_BILL_IN_SEA_COTTAGE, Route25_SeaCottage_EventScript_SetBillHomeOrAway
 	end
+
+@ BILL is away from BLAINE's defeat (scene 1) until he walks off on Cinnabar after the first
+@ Sevii Islands trip (scene 4), so he is never here and on Cinnabar or One Island at once
+@ (owner, 22 December)
+Route25_SeaCottage_EventScript_SetBillHomeOrAway::
+	clearflag FLAG_HIDE_BILL_HUMAN_SEA_COTTAGE
+	goto_if_eq VAR_MAP_SCENE_CINNABAR_ISLAND, 0, EventScript_Return
+	goto_if_ge VAR_MAP_SCENE_CINNABAR_ISLAND, 4, EventScript_Return
+	setflag FLAG_HIDE_BILL_HUMAN_SEA_COTTAGE
+	return
 
 Route25_SeaCottage_EventScript_HideClefairyBill::
 	clearflag FLAG_HIDE_BILL_CLEFAIRY

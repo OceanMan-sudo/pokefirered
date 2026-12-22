@@ -99,6 +99,10 @@ OneIsland_EventScript_BaldingMan::
 	msgbox OneIsland_Text_IsntWarmClimateHereGreat, MSGBOX_NPC
 	end
 
+OneIsland_EventScript_Youngster::
+	msgbox OneIsland_Text_NobodysFavoritePart, MSGBOX_NPC
+	end
+
 OneIsland_EventScript_IslandSign::
 	msgbox OneIsland_Text_IslandSign, MSGBOX_SIGN
 	end
