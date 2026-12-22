@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Cinnabar Gym and BLAINE (22 December, owner, [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)):** BURGLARs are now KINDLERs and SUPER NERDs are SCIENTISTs, with new teams at 43–47 (were 34–41) and new lines for QUINN, RAMON, DUSTY and ZAC; BLAINE at 47–50 with an EXPERT BELT MAGMAR and a SITRUS BERRY ARCANINE (level cap stays 50); six new quiz questions, one with no right answer. The Trainer Tower KINDLER uses the FAT MAN sprite like the others. *Not yet tested.*
 - **RARE CANDY can't be sold (22 December, owner):** its price is 0 (was ¥4,800, selling for ¥2,400), because the House of Nuzlocke refills 99 for free. No shop sells it. *Not yet tested.*
 - **Cinnabar lab trade (22 December, owner):** GARETT trades STEELIX "THUMPER" for a SKARMORY, with his own lines (was SEEL "SEELOR" for a PONYTA). *Tested and working (owner, 22 December).*
 - **Cinnabar OLD WOMAN and follow-ups (22 December, owner, [notes](docs/owner_notes/2026-12-21_cinnabar.md#answered-by-the-owner-22-december-to-test)):** new lines and a RARE CANDY instead of the ENIGMA BERRY; the MT. MOON SUPER NERD gave his FOSSIL to the FUCHSIA zoo; the VERMILION lab worker's line matches the new revival levels; Cerulean's Battle House sign is a real sign. *Cinnabar parts tested (owner, 22 December).*

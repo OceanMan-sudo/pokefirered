@@ -1592,65 +1592,50 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerd3[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdErik[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_ScientistErik[] = {
     {
         .iv = 0,
-        .lvl = 36,
+        .lvl = 46,
         .species = SPECIES_VULPIX,
     },
     {
         .iv = 0,
-        .lvl = 36,
-        .species = SPECIES_VULPIX,
-    },
-    {
-        .iv = 0,
-        .lvl = 36,
+        .lvl = 46,
         .species = SPECIES_NINETALES,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdAvery[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_ScientistAvery[] = {
     {
         .iv = 0,
-        .lvl = 34,
-        .species = SPECIES_PONYTA,
+        .lvl = 44,
+        .species = SPECIES_SLUGMA,
     },
     {
         .iv = 0,
-        .lvl = 34,
-        .species = SPECIES_CHARMANDER,
+        .lvl = 44,
+        .species = SPECIES_SLUGMA,
     },
     {
         .iv = 0,
-        .lvl = 34,
-        .species = SPECIES_VULPIX,
-    },
-    {
-        .iv = 0,
-        .lvl = 34,
-        .species = SPECIES_GROWLITHE,
+        .lvl = 46,
+        .species = SPECIES_TYPHLOSION,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdDerek[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_ScientistDerek[] = {
     {
         .iv = 0,
-        .lvl = 41,
+        .lvl = 47,
         .species = SPECIES_RAPIDASH,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdZac[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_ScientistZac[] = {
     {
         .iv = 0,
-        .lvl = 37,
-        .species = SPECIES_GROWLITHE,
-    },
-    {
-        .iv = 0,
-        .lvl = 37,
-        .species = SPECIES_VULPIX,
+        .lvl = 47,
+        .species = SPECIES_FLAREON,
     },
 };
 
@@ -2154,42 +2139,57 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Burglar3[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_BurglarQuinn[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_KindlerQuinn[] = {
     {
         .iv = 0,
-        .lvl = 36,
+        .lvl = 45,
+        .species = SPECIES_CYNDAQUIL,
+    },
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_QUILAVA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_KindlerRamon[] = {
+    {
+        .iv = 0,
+        .lvl = 46,
+        .species = SPECIES_HOUNDOUR,
+    },
+    {
+        .iv = 0,
+        .lvl = 46,
+        .species = SPECIES_HOUNDOOM,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_KindlerDusty[] = {
+    {
+        .iv = 0,
+        .lvl = 43,
         .species = SPECIES_GROWLITHE,
     },
     {
         .iv = 0,
-        .lvl = 36,
+        .lvl = 43,
+        .species = SPECIES_MAGBY,
+    },
+    {
+        .iv = 0,
+        .lvl = 43,
         .species = SPECIES_VULPIX,
     },
     {
         .iv = 0,
-        .lvl = 36,
-        .species = SPECIES_NINETALES,
-    },
-};
-
-static const struct TrainerMonNoItemDefaultMoves sParty_BurglarRamon[] = {
-    {
-        .iv = 0,
-        .lvl = 41,
+        .lvl = 43,
         .species = SPECIES_PONYTA,
     },
-};
-
-static const struct TrainerMonNoItemDefaultMoves sParty_BurglarDusty[] = {
     {
         .iv = 0,
-        .lvl = 37,
-        .species = SPECIES_VULPIX,
-    },
-    {
-        .iv = 0,
-        .lvl = 37,
-        .species = SPECIES_GROWLITHE,
+        .lvl = 43,
+        .species = SPECIES_CHARMELEON,
     },
 };
 
@@ -5918,35 +5918,41 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderKoga[] = {
     },
 };
 
-static const struct TrainerMonNoItemCustomMoves sParty_LeaderBlaine[] = {
+static const struct TrainerMonItemCustomMoves sParty_LeaderBlaine[] = {
     {
         .iv = 0,
-        .lvl = 43,
+        .lvl = 47,
         .species = SPECIES_MAGCARGO,
+        .heldItem = ITEM_NONE,
         .moves = {MOVE_FIRE_BLAST, MOVE_YAWN, MOVE_ANCIENT_POWER, MOVE_AMNESIA},
     },
     {
         .iv = 0,
-        .lvl = 44,
+        .lvl = 48,
         .species = SPECIES_RAPIDASH,
-        .moves = {MOVE_FIRE_SPIN, MOVE_BOUNCE, MOVE_QUICK_ATTACK, MOVE_FIRE_BLAST},
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_LOW_KICK, MOVE_BOUNCE, MOVE_TAKE_DOWN, MOVE_FIRE_BLAST},
     },
     {
         .iv = 0,
-        .lvl = 45,
+        .lvl = 49,
         .species = SPECIES_MAGMAR,
+        .heldItem = ITEM_EXPERT_BELT,
         .moves = {MOVE_CROSS_CHOP, MOVE_THUNDER_PUNCH, MOVE_SLUDGE_BOMB, MOVE_FIRE_BLAST},
     },
     {
         .iv = 0,
-        .lvl = 44,
+        .lvl = 47,
+        .secondAbility = TRUE, // Sniper
         .species = SPECIES_OCTILLERY,
+        .heldItem = ITEM_NONE,
         .moves = {MOVE_BULLET_SEED, MOVE_ICE_BEAM, MOVE_OCTAZOOKA, MOVE_FIRE_BLAST},
     },
     {
         .iv = 0,
-        .lvl = 50, // temporary, so the level cap rises after SABRINA (owner, 17 December); BLAINE is redone at Cinnabar
+        .lvl = 50,
         .species = SPECIES_ARCANINE,
+        .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_MORNING_SUN, MOVE_EXTREME_SPEED, MOVE_OUTRAGE, MOVE_FIRE_BLAST},
     },
 };

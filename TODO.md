@@ -12,7 +12,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 
 1. **Test Routes 19 and 20** (owner testing now) and the Route 21 retests (POWER GEM learners, the quiet mimes, DIVE BALL, AUTO FAST SURF), plus the Shadow Claw tutor: steps under [Waiting to be tested](#waiting-to-be-tested).
 2. ~~**Seafoam Islands**~~ ✅ done and tested 21 December: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
-3. **Cinnabar Island** (the legends house first; BLAINE and his gym last, once the rest of Cinnabar is done: owner, 21 December): redo BLAINE (his ARCANINE is at 50 only as a stop-gap; set the cap to his new highest level), ~~the Battle House~~ ✅ (tested 21 December), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), ~~the legends quest in the left house~~ ✅ ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), ~~a POKéMON LAB NPC who mentions the collector looking for the birds~~ ✅ (21 December), ~~the SEEL "SEELOR" trade~~ ✅ (now STEELIX "THUMPER" for a SKARMORY, 22 December), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
+3. **Cinnabar Island** (the legends house first; BLAINE and his gym last, once the rest of Cinnabar is done: owner, 21 December): ~~redo BLAINE and his gym~~ (built 22 December, to test; [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)), ~~the Battle House~~ ✅ (tested 21 December), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), ~~the legends quest in the left house~~ ✅ ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), ~~a POKéMON LAB NPC who mentions the collector looking for the birds~~ ✅ (21 December), ~~the SEEL "SEELOR" trade~~ ✅ (now STEELIX "THUMPER" for a SKARMORY, 22 December), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
 4. **Pokémon Mansion** (started 21 December, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)): ~~all doors open~~ and ~~MR. FUJI's diaries quest~~ and ~~encounters~~, ~~trainers~~ and ~~items~~: ✅ done and tested 21 December (last touch-ups to retest).
 5. **Sevii Islands 1–3** (One Island, Mt. Ember, Two Island, Three Island).
 6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 50, from FireRed's team).
@@ -109,7 +109,7 @@ The cap goes by how many badges you have, so gym order does not matter to it. Th
 | 3 | Erika | 34 | |
 | 4 | Koga | 43 | |
 | 5 | Sabrina | 46 | |
-| 6 | Blaine | 50 | Stop-gap (ARCANINE raised to 50); set again when BLAINE is redone |
+| 6 | Blaine | 50 | BLAINE redone 22 December (ARCANINE 50) |
 | 7 | Giovanni | 50 | FireRed's team; set again when the Viridian Gym is redone |
 | 8 | Lorelei, Bruno, Agatha, Lance, Champion | 63 | FireRed's teams; one cap for the whole League |
 | Champion beaten | — | none | |
@@ -279,6 +279,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] Cinnabar Gym (22 December, [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)). Team at 47–48 (cap 50), e.g. CHARIZARD 48, LAPRAS 48, JOLTEON 47, ALAKAZAM 47, SNORLAX 47, DUGTRIO 47. Check: the seven trainers' teams, lines and KINDLER/SCIENTIST pictures; YES opens doors 1, 2, 4, 5 and 6; question 3 is wrong both ways ("That was also, somehow, wrong…" on the second answer) and RAMON's defeat opens its door; BLAINE's RAPIDASH gets faster each turn, MAGCARGO absorbs WATER moves, ARCANINE eats its SITRUS BERRY.
 - [ ] RARE CANDY can't be sold (22 December): at any POKé MART choose SELL and pick a RARE CANDY; the clerk says he can't buy it. Using one from the BAG still works. No team needed.
 - [ ] Cinnabar follow-ups elsewhere (22 December): Cerulean's Battle House sign reads itself when you walk up into it; the VERMILION lab worker (3, 5) has his new line.
 - [ ] Cinnabar collector, later: MOLTRES, the "All in the possession of a single TRAINER" line and the card trade once Mt. Ember is reached.

@@ -55,13 +55,13 @@ EventScript_SetSaffronGymTrainers::
 	return
 
 EventScript_SetCinnabarGymTrainers::
-	settrainerflag TRAINER_SUPER_NERD_ERIK
-	settrainerflag TRAINER_SUPER_NERD_AVERY
-	settrainerflag TRAINER_SUPER_NERD_DEREK
-	settrainerflag TRAINER_SUPER_NERD_ZAC
-	settrainerflag TRAINER_BURGLAR_QUINN
-	settrainerflag TRAINER_BURGLAR_RAMON
-	settrainerflag TRAINER_BURGLAR_DUSTY
+	settrainerflag TRAINER_SCIENTIST_ERIK
+	settrainerflag TRAINER_SCIENTIST_AVERY
+	settrainerflag TRAINER_SCIENTIST_DEREK
+	settrainerflag TRAINER_SCIENTIST_ZAC
+	settrainerflag TRAINER_KINDLER_QUINN
+	settrainerflag TRAINER_KINDLER_RAMON
+	settrainerflag TRAINER_KINDLER_DUSTY
 	return
 
 EventScript_SetViridianGymTrainers::
