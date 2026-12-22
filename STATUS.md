@@ -23,8 +23,7 @@
 
 ## Waiting on the owner
 
-- **Pokémon Mansion:** the exploring quest's idea, and new lines for ARNIE and BRAYDON, who still talk about the switches and being stuck ([notes](docs/owner_notes/2026-12-21_pokemon_mansion.md#still-open)).
-- **CHOICE BAND's new home** (later or post-game; idea: a prize for winning all three Battle Houses, [notes](docs/owner_notes/2026-12-15_battle_houses.md#still-to-come)).
+- **Pokémon Mansion:** the dialogue draft for MR. FUJI's diaries quest (SHADOW BALL; CHOICE BAND moves to the Route 15 AIDE; decided 21 December, not built), and new lines for ARNIE and BRAYDON, who still talk about the switches and being stuck ([notes](docs/owner_notes/2026-12-21_pokemon_mansion.md#still-open)).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: ARCANINE raised to 50 for now (owner, 17 December), so the cap after SABRINA is 50; BLAINE is redone at Cinnabar. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.

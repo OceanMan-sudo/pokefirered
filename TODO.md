@@ -65,7 +65,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [ ] **Johto starter gift NPC in Silph Co.** after the Rocket mission (today one Johto starter comes from the Celadon Hotel rescue or the ROOST CAFE: decide how the two fit together)
 - [ ] **Berry houses** (Pewter, Celadon, Vermilion) restyled like Emerald's berry shop north of Petalburg Woods
 - [ ] **Review the gatehouse east of Vermilion** (Route 11's east gatehouse, `Route11_EastEntrance`)
-- [ ] **New place for TM30 SHADOW BALL** (now PROF. OAK's AIDE in the Route 15 west gatehouse, for 50 species caught)
+- [ ] **New place for TM30 SHADOW BALL:** decided 21 December, not built: MR. FUJI's diaries quest in the Pokémon Mansion; the Route 15 AIDE gives the CHOICE BAND instead ([plan](docs/owner_notes/2026-12-21_pokemon_mansion.md))
 - [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)
 - [ ] **SOFT SAND in Diglett's Cave** (today only a Game Corner prize)
 - [ ] **TOXIC ORB in Fuchsia City** (owner, 21 December: "probably"; it has no home yet, item 91)

@@ -63,5 +63,5 @@ Built, tested and working (owner, 21 December). All double battles, same strengt
 
 ## Still to come
 
-- **CHOICE BAND:** the owner wants it later or post-game. Claude's idea, not answered: VETERAN THOMAS here after the Champion, for winning all three houses.
+- **CHOICE BAND:** decided 21 December: the Route 15 AIDE gives it for 50 species caught ([plan](2026-12-21_pokemon_mansion.md)).
 
