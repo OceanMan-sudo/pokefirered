@@ -52,13 +52,14 @@ CinnabarIsland_Gym_Text_ErikPostBattle::
     .string "Blah, blah, blah, blah…$"
 
 CinnabarIsland_Gym_Text_QuinnIntro::
-    .string "I’m burning through the sky!$"
+    .string "I'm burning through the sky!$"
 
 CinnabarIsland_Gym_Text_QuinnDefeat::
     .string "Like Lady Godiva!$"
 
 CinnabarIsland_Gym_Text_QuinnPostBattle::
-    .string "Two hundred degrees, that's why they call me Mister Fahrenheit.$"
+    .string "Two hundred degrees, that's why they\n"
+    .string "call me Mister Fahrenheit.$"
 
 CinnabarIsland_Gym_Text_AveryIntro::
     .string "I've studied POKéMON thoroughly.\n"

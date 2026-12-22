@@ -16,7 +16,7 @@ BURGLARs became KINDLERs (FAT MAN sprite, placed by the owner), SUPER NERDs beca
 | 5 | KINDLER DUSTY | Growlithe 43, Magby 43, Vulpix 43, Ponyta 43, Charmeleon 43 |
 | 6 | SCIENTIST ZAC | Flareon 47 |
 
-- QUINN's three lines are placeholders by Claude: the owner's version used real song lyrics, which Claude doesn't write in. The owner can type his own in `data/maps/CinnabarIsland_Gym/text.inc` (`QuinnIntro`, `QuinnDefeat`, `QuinnPostBattle`).
+- QUINN's three lines were written in by the owner (22 December); Claude only fixed the line break and apostrophe.
 - RAMON's line is spelled "Gôkakyû": the game's font has no ō or ū.
 
 ## BLAINE (lines unchanged; level cap stays 50)

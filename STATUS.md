@@ -26,7 +26,7 @@
 
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
-- KINDLER QUINN's lines in the Cinnabar Gym are placeholders the owner may want to replace. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
+- GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
 - Home still to pick: the egg move tutor. 
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).
 
