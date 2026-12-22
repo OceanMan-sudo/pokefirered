@@ -711,25 +711,21 @@ CinnabarIsland_EventScript_GymSign::
 # 356 "data/maps/CinnabarIsland/scripts.pory"
 	end
 
-CinnabarattleHouseSign::
+CinnabarIsland_EventScript_BattleHouseSign::
 # 360 "data/maps/CinnabarIsland/scripts.pory"
-	lock
-# 361 "data/maps/CinnabarIsland/scripts.pory"
-	msgbox CinnabarattleHouseSign_Text_0
-# 362 "data/maps/CinnabarIsland/scripts.pory"
-	release
+	msgbox CinnabarIsland_EventScript_BattleHouseSign_Text_0, MSGBOX_SIGN
+	end
+
+
+CinnabarIsland_EventScript_SwimmerF::
+# 365 "data/maps/CinnabarIsland/scripts.pory"
+	msgbox CinnabarIsland_EventScript_SwimmerF_Text_0, MSGBOX_NPC
 	end
 
 
 PsyduckTrainer::
-# 367 "data/maps/CinnabarIsland/scripts.pory"
-	lock
-# 368 "data/maps/CinnabarIsland/scripts.pory"
-	faceplayer
-# 369 "data/maps/CinnabarIsland/scripts.pory"
-	msgbox PsyduckTrainer_Text_0
 # 370 "data/maps/CinnabarIsland/scripts.pory"
-	release
+	msgbox PsyduckTrainer_Text_0, MSGBOX_NPC
 	end
 
 
@@ -741,9 +737,9 @@ CinnabarPsyduck::
 # 377 "data/maps/CinnabarIsland/scripts.pory"
 	playmoncry SPECIES_PSYDUCK, CRY_MODE_NORMAL
 # 378 "data/maps/CinnabarIsland/scripts.pory"
-	delay 40
-# 379 "data/maps/CinnabarIsland/scripts.pory"
 	msgbox CinnabarPsyduck_Text_0
+# 379 "data/maps/CinnabarIsland/scripts.pory"
+	waitmoncry
 # 380 "data/maps/CinnabarIsland/scripts.pory"
 	release
 	end
@@ -778,20 +774,29 @@ OldWomanMissing_1:
 	end
 
 
-CinnabarattleHouseSign_Text_0:
-# 361 "data/maps/CinnabarIsland/scripts.pory"
+CinnabarIsland_EventScript_BattleHouseSign_Text_0:
+# 360 "data/maps/CinnabarIsland/scripts.pory"
 	.string "CINNABAR ISLAND BATTLE HOUSE$"
 
+CinnabarIsland_EventScript_SwimmerF_Text_0:
+# 365 "data/maps/CinnabarIsland/scripts.pory"
+	.string "Have you seen the volcano nearby?\n"
+	.string "There's a lovely little beach at\l"
+	.string "its base!\p"
+	.string "I hope we'll be able to go swimming\n"
+	.string "there someday.$"
+
 PsyduckTrainer_Text_0:
-# 369 "data/maps/CinnabarIsland/scripts.pory"
-	.string "I love spending my time by the\n"
+# 370 "data/maps/CinnabarIsland/scripts.pory"
+	.string "I love spending my days by the\n"
 	.string "shore. It reminds me of my time as\l"
-	.string "a concierge. My PSYDUCK seems to\l"
-	.string "enjoy it as well.$"
+	.string "a concierge.\p"
+	.string "My PSYDUCK seems to enjoy it as\n"
+	.string "well!$"
 
 CinnabarPsyduck_Text_0:
-# 379 "data/maps/CinnabarIsland/scripts.pory"
-	.string "PSY YAI YAI!$"
+# 378 "data/maps/CinnabarIsland/scripts.pory"
+	.string "PSYDUCK: Psy yai yai!$"
 
 OldWomanMissing_Text_0:
 # 388 "data/maps/CinnabarIsland/scripts.pory"

@@ -39,41 +39,25 @@ CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_AlreadyTraded::
 	release
 	end
 
+@ Goes by the fossils in the BAG (21 December 2026; was the Mt. Moon and museum flags), because the HIKER in the
+@ entrance hall gives the second Mt. Moon fossil and VERMILION's lab can revive a fossil first
 CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_FossilScientist::
 	lock
 	faceplayer
+	goto_if_eq VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_REVIVE_STATE, 2, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_GiveRevivedMon
+	goto_if_eq VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_REVIVE_STATE, 1, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_FossilStillReviving
+	checkitem ITEM_HELIX_FOSSIL
+	goto_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossil
+	checkitem ITEM_DOME_FOSSIL
+	goto_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossil
+	checkitem ITEM_OLD_AMBER
+	goto_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossil
 	setvar VAR_RESULT, FALSE
 	call_if_set FLAG_REVIVED_AMBER, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckRevivedMtMoonFossil
 	goto_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_RevivedAllFossils
-	goto_if_eq VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_REVIVE_STATE, 2, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_GiveRevivedMon
-	goto_if_eq VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_REVIVE_STATE, 1, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_FossilStillReviving
-	call CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckAddHelixFossilToList
-	goto_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilHelix
-	call CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckAddDomeFossilToList
-	goto_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilDome
-	call CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckAddOldAmberToList
-	goto_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilAmber
 	msgbox CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe
 	goto CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
 	end
-
-CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckAddHelixFossilToList::
-	goto_if_unset FLAG_GOT_HELIX_FOSSIL, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_SetResultFalse
-	goto_if_set FLAG_REVIVED_HELIX, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_SetResultFalse
-	setvar VAR_RESULT, TRUE
-	return
-
-CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckAddDomeFossilToList::
-	goto_if_unset FLAG_GOT_DOME_FOSSIL, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_SetResultFalse
-	goto_if_set FLAG_REVIVED_DOME, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_SetResultFalse
-	setvar VAR_RESULT, TRUE
-	return
-
-CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckAddOldAmberToList::
-	goto_if_unset FLAG_GOT_OLD_AMBER, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_SetResultFalse
-	goto_if_set FLAG_REVIVED_AMBER, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_SetResultFalse
-	setvar VAR_RESULT, TRUE
-	return
 
 CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_SetResultFalse::
 	setvar VAR_RESULT, FALSE
@@ -84,57 +68,35 @@ CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil::
 	release
 	end
 
-CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilHelix::
+CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossil::
 	message CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe
 	waitmessage
-	call CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckAddOldAmberToList
-	goto_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilHelixAmber
-	multichoice 0, 0, MULTICHOICE_HELIX, FALSE
+	checkitem ITEM_HELIX_FOSSIL
+	call_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ListHelixFossil
+	checkitem ITEM_DOME_FOSSIL
+	call_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ListDomeFossil
+	checkitem ITEM_OLD_AMBER
+	call_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ListOldAmber
+	dynmultipush CinnabarIsland_PokemonLab_ExperimentRoom_Text_MenuExit, 4
+	dynmultistack 0, 0, FALSE, 4, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	switch VAR_RESULT
-	case 0, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowHelixFossil
-	case 1, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
-	case 127, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
+	case HELIX_FOSSIL, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowHelixFossil
+	case DOME_FOSSIL, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowDomeFossil
+	case OLD_AMBER, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowOldAmber
+	goto CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
 	end
 
-CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilDome::
-	message CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe
-	waitmessage
-	call CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckAddOldAmberToList
-	goto_if_eq VAR_RESULT, TRUE, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilDomeAmber
-	multichoice 0, 0, MULTICHOICE_DOME, FALSE
-	switch VAR_RESULT
-	case 0, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowDomeFossil
-	case 1, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
-	case 127, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
-	end
+CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ListHelixFossil::
+	dynmultipush CinnabarIsland_PokemonLab_ExperimentRoom_Text_MenuHelixFossil, HELIX_FOSSIL
+	return
 
-CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilAmber::
-	message CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe
-	waitmessage
-	multichoice 0, 0, MULTICHOICE_AMBER, FALSE
-	switch VAR_RESULT
-	case 0, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowOldAmber
-	case 1, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
-	case 127, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
-	end
+CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ListDomeFossil::
+	dynmultipush CinnabarIsland_PokemonLab_ExperimentRoom_Text_MenuDomeFossil, DOME_FOSSIL
+	return
 
-CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilHelixAmber::
-	multichoice 0, 0, MULTICHOICE_HELIX_AMBER, FALSE
-	switch VAR_RESULT
-	case 0, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowHelixFossil
-	case 1, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowOldAmber
-	case 2, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
-	case 127, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
-	end
-
-CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ChooseFossilDomeAmber::
-	multichoice 0, 0, MULTICHOICE_DOME_AMBER, FALSE
-	switch VAR_RESULT
-	case 0, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowDomeFossil
-	case 1, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowOldAmber
-	case 2, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
-	case 127, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_DontShowFossil
-	end
+CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ListOldAmber::
+	dynmultipush CinnabarIsland_PokemonLab_ExperimentRoom_Text_MenuOldAmber, OLD_AMBER
+	return
 
 CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowHelixFossil::
 	bufferspeciesname STR_VAR_1, SPECIES_OMANYTE
@@ -198,7 +160,7 @@ CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_GiveOmanyte::
 	setvar VAR_TEMP_1, SPECIES_OMANYTE
 	bufferspeciesname STR_VAR_1, SPECIES_OMANYTE
 	msgbox CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife
-	givemon SPECIES_OMANYTE, 5
+	givemon SPECIES_OMANYTE, 40
 	goto_if_eq VAR_RESULT, 2, EventScript_NoMoreRoomForPokemon
 	setflag FLAG_REVIVED_HELIX
 	goto_if_eq VAR_RESULT, 0, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_NicknameMonParty
@@ -209,7 +171,7 @@ CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_GiveKabuto::
 	setvar VAR_TEMP_1, SPECIES_KABUTO
 	bufferspeciesname STR_VAR_1, SPECIES_KABUTO
 	msgbox CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife
-	givemon SPECIES_KABUTO, 5
+	givemon SPECIES_KABUTO, 40
 	goto_if_eq VAR_RESULT, 2, EventScript_NoMoreRoomForPokemon
 	setflag FLAG_REVIVED_DOME
 	goto_if_eq VAR_RESULT, 0, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_NicknameMonParty
@@ -220,7 +182,7 @@ CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_GiveAerodactyl::
 	setvar VAR_TEMP_1, SPECIES_AERODACTYL
 	bufferspeciesname STR_VAR_1, SPECIES_AERODACTYL
 	msgbox CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife
-	givemon SPECIES_AERODACTYL, 5
+	givemon SPECIES_AERODACTYL, 40
 	goto_if_eq VAR_RESULT, 2, EventScript_NoMoreRoomForPokemon
 	setflag FLAG_REVIVED_AMBER
 	goto_if_eq VAR_RESULT, 0, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_NicknameMonParty
@@ -283,3 +245,20 @@ CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckRevivedDome::
 	goto_if_unset FLAG_REVIVED_DOME, CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_SetResultFalse
 	setvar VAR_RESULT, TRUE
 	return
+
+@ The SUPER NERD from Mt. Moon B2F
+CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_Miguel::
+	msgbox CinnabarIsland_PokemonLab_ExperimentRoom_Text_MiguelRememberMe, MSGBOX_NPC
+	end
+
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_MenuHelixFossil::
+	.string "HELIX FOSSIL$"
+
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_MenuDomeFossil::
+	.string "DOME FOSSIL$"
+
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_MenuOldAmber::
+	.string "OLD AMBER$"
+
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_MenuExit::
+	.string "EXIT$"

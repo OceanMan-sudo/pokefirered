@@ -20,3 +20,7 @@ PokemonMansion_B1F_EventScript_Ivan::
 	trainerbattle_single TRAINER_SCIENTIST_IVAN, PokemonMansion_B1F_Text_IvanIntro, PokemonMansion_B1F_Text_IvanDefeat
 	msgbox PokemonMansion_B1F_Text_IvanPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+PokemonMansion_B1F_EventScript_Jim::
+	msgbox PokemonMansion_B1F_Text_Jim, MSGBOX_NPC
+	end

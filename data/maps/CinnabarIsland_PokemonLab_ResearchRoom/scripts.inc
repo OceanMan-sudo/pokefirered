@@ -16,3 +16,12 @@ CinnabarIsland_PokemonLab_ResearchRoom_EventScript_Computer::
 CinnabarIsland_PokemonLab_ResearchRoom_EventScript_AmberPipe::
 	msgbox CinnabarIsland_PokemonLab_ResearchRoom_Text_AnAmberPipe, MSGBOX_SIGN
 	end
+
+CinnabarIsland_PokemonLab_ResearchRoom_EventScript_SuperNerd::
+	msgbox CinnabarIsland_PokemonLab_ResearchRoom_Text_VermilionLab, MSGBOX_NPC
+	end
+
+@ Hints at the collector in the left house (CinnabarIsland_LegendsHouse), who gives no hint himself (owner)
+CinnabarIsland_PokemonLab_ResearchRoom_EventScript_WorkerF::
+	msgbox CinnabarIsland_PokemonLab_ResearchRoom_Text_PeculiarCollector, MSGBOX_NPC
+	end

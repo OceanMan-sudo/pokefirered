@@ -25,3 +25,13 @@ PokemonMansion_B1F_Text_IvanPostBattle::
     .string "So far, it's only asked me to leave\n"
     .string "it alone…$"
 
+PokemonMansion_B1F_Text_Jim::
+    .string "Hi, I'm JIM. Ever wonder why there\n"
+    .string "are so many VITAMINS scattered\l"
+    .string "around this place?\p"
+    .string "Well, that's me. I spread them\n"
+    .string "around. I figured the critters in\l"
+    .string "here might need the nutrients.\p"
+    .string "Feel free to take any you find.\n"
+    .string "I've got plenty for the wild\l"
+    .string "POKéMON.$"

@@ -3579,6 +3579,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ditto = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// DELIBIRD (Cinnabar POKéMON LAB entrance, beside the HIKER): cut from the Johto overworld sheet by Dragoon (TSR) at cell (66, 1296)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Delibird = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_DELIBIRD,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Delibird,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // The collector in the Cinnabar legends house (21 December 2026): own palette, special NPC slot like CLAIR
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LegendsCollector = {
     .tileTag = TAG_NONE,

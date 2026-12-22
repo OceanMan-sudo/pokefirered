@@ -75,3 +75,17 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_YouComeAgain::
     .string "Aiyah!\n"
     .string "You come again!$"
 
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_MiguelRememberMe::
+    .string "Oh, it's you… Remember me? We had\n"
+    .string "a little disagreement over some\l"
+    .string "FOSSILS at MT. MOON.\p"
+    .string "Well, I donated my FOSSIL to the\n"
+    .string "laboratory in FUCHSIA CITY. All\l"
+    .string "in the interest of scientific\l"
+    .string "advancement, of course!\p"
+    .string "I'm sure you did something equally\n"
+    .string "magnanimous with yours.\p"
+    .string "You certainly didn't toss it into\n"
+    .string "your PC and forget about it for\l"
+    .string "the rest of your adventure…\p"
+    .string "Right?$"

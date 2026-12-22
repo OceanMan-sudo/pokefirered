@@ -356,27 +356,27 @@ CinnabarIsland_EventScript_GymSign::
 	end
 `
 
-script CinnabarattleHouseSign {
-    lock
-    msgbox(format("CINNABAR ISLAND BATTLE HOUSE"))
-    release
+script CinnabarIsland_EventScript_BattleHouseSign {
+    msgbox("CINNABAR ISLAND BATTLE HOUSE", MSGBOX_SIGN)
+    end
+}
+
+script CinnabarIsland_EventScript_SwimmerF {
+    msgbox(format("Have you seen the volcano nearby? There's a lovely little beach at its base!\pI hope we'll be able to go swimming there someday.", 200), MSGBOX_NPC)
     end
 }
 
 script PsyduckTrainer {
-    lock
-    faceplayer
-     msgbox(format("I love spending my time by the shore. It reminds me of my time as a concierge. My PSYDUCK seems to enjoy it as well."))
-     release
-     end
+    msgbox(format("I love spending my days by the shore. It reminds me of my time as a concierge.\pMy PSYDUCK seems to enjoy it as well!", 200), MSGBOX_NPC)
+    end
 }
 
 script CinnabarPsyduck {
     lock
     faceplayer
-	playmoncry(SPECIES_PSYDUCK, CRY_MODE_NORMAL)
-	delay(40)
-    msgbox("PSY YAI YAI!")
+    playmoncry(SPECIES_PSYDUCK, CRY_MODE_NORMAL)
+    msgbox("PSYDUCK: Psy yai yai!")
+    waitmoncry
     release
     end
 }

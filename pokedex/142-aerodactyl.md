@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-- Gift: Cinnabar Island Pokémon Lab Experiment Room, level 5
+- Gift: Cinnabar Island Pokémon Lab Experiment Room, level 40
 - Gift: Vermilion City Fossil House, level 20
 
 ## Level-up moves

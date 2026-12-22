@@ -1,9 +1,12 @@
+.set LOCALID_DELIBIRD, 3
+
 CinnabarIsland_PokemonLab_Entrance_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, CinnabarIsland_PokemonLab_Entrance_OnTransition
 	.byte 0
 
 CinnabarIsland_PokemonLab_Entrance_OnTransition::
 	call_if_eq VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_REVIVE_STATE, 1, CinnabarIsland_PokemonLab_Entrance_EventScript_ReadyFossil
+	call_if_unset FLAG_GAVE_CINNABAR_LAB_DELIBIRD, CinnabarIsland_PokemonLab_Entrance_EventScript_HideDelibird
 	end
 
 CinnabarIsland_PokemonLab_Entrance_EventScript_ReadyFossil::
@@ -28,4 +31,121 @@ CinnabarIsland_PokemonLab_Entrance_EventScript_RAndDRoomSign::
 
 CinnabarIsland_PokemonLab_Entrance_EventScript_TestingRoomSign::
 	msgbox CinnabarIsland_PokemonLab_Entrance_Text_TestingRoomSign, MSGBOX_SIGN
+	end
+
+@ The HIKER wants a DELIBIRD for the Mt. Moon fossil the player didn't pick (owner, 21 December 2026).
+@ Same steps as the DITTO fan (SilphCo_6F). FLAG_TEMP_2 hides his DELIBIRD until he has one.
+CinnabarIsland_PokemonLab_Entrance_EventScript_HideDelibird::
+	setflag FLAG_TEMP_2
+	return
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_Hiker::
+	lock
+	faceplayer
+	goto_if_set FLAG_GAVE_CINNABAR_LAB_DELIBIRD, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerAfter
+	setvar VAR_0x8005, SPECIES_DELIBIRD
+	specialvar VAR_RESULT, PartyHasSpecies
+	copyvar VAR_TEMP_1, VAR_RESULT
+	goto_if_set FLAG_MET_CINNABAR_LAB_HIKER, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerMetBefore
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerIntro
+	setflag FLAG_MET_CINNABAR_LAB_HIKER
+	goto_if_eq VAR_TEMP_1, TRUE, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerAsk
+	release
+	end
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerMetBefore::
+	goto_if_eq VAR_TEMP_1, TRUE, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerAsk
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerNoLuck
+	release
+	end
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerAsk::
+	@ VAR_TEMP_1 = the fossil he gives
+	setvar VAR_TEMP_1, ITEM_DOME_FOSSIL
+	call_if_set FLAG_GOT_DOME_FOSSIL, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerGivesHelix
+	bufferitemname STR_VAR_2, VAR_TEMP_1
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerDeclined
+	getpartysize
+	goto_if_eq VAR_RESULT, 1, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerOnlyMon
+	checkitemspace VAR_TEMP_1
+	goto_if_eq VAR_RESULT, FALSE, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerBagFull
+	special ChoosePartyMon
+	waitstate
+	goto_if_ge VAR_0x8004, PARTY_SIZE, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerDeclined
+	specialvar VAR_RESULT, GetPartyMonSpecies
+	goto_if_ne VAR_RESULT, SPECIES_DELIBIRD, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerWrongMon
+	@ Holds a place in the BAG for the fossil, in case DELIBIRD's held item takes the last one
+	additem VAR_TEMP_1
+	special GiveAwayPartyMon
+	goto_if_eq VAR_RESULT, FALSE, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerHeldItemStuck
+	removeitem VAR_TEMP_1
+	setflag FLAG_GAVE_CINNABAR_LAB_DELIBIRD
+	call_if_ne VAR_0x8005, ITEM_NONE, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerHeldItemReturned
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerGaveDelibird
+	closemessage
+	@ DELIBIRD appears on his left (5, 2), or in front of him (6, 3) if the player is standing there
+	call_if_eq VAR_FACING, DIR_EAST, CinnabarIsland_PokemonLab_Entrance_EventScript_HikerMoveDelibirdSpot
+	clearflag FLAG_TEMP_2
+	addobject LOCALID_DELIBIRD
+	playmoncry SPECIES_DELIBIRD, CRY_MODE_NORMAL
+	waitmoncry
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerThanks
+	giveitem VAR_TEMP_1
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerComeAlong
+	release
+	end
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerGivesHelix::
+	setvar VAR_TEMP_1, ITEM_HELIX_FOSSIL
+	return
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerMoveDelibirdSpot::
+	setobjectxyperm LOCALID_DELIBIRD, 6, 3
+	return
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerHeldItemReturned::
+	bufferitemname STR_VAR_1, VAR_0x8005
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerHeldItem
+	return
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerHeldItemStuck::
+	removeitem VAR_TEMP_1
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerHeldItemStuck
+	release
+	end
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerDeclined::
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerDeclined
+	release
+	end
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerOnlyMon::
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerOnlyMon
+	release
+	end
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerBagFull::
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerBagFull
+	release
+	end
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerWrongMon::
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerWrongMon
+	release
+	end
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_HikerAfter::
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_HikerAfter
+	release
+	end
+
+CinnabarIsland_PokemonLab_Entrance_EventScript_Delibird::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_DELIBIRD, CRY_MODE_NORMAL
+	msgbox CinnabarIsland_PokemonLab_Entrance_Text_Delibird
+	waitmoncry
+	release
 	end
