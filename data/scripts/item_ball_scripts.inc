@@ -329,8 +329,8 @@ PokemonMansion_3F_EventScript_ItemIron::
 	finditem ITEM_IRON
 	end
 
-PokemonMansion_B1F_EventScript_ItemUltraBall::
-	finditem ITEM_ULTRA_BALL
+PokemonMansion_B1F_EventScript_ItemMetalPowder::
+	finditem ITEM_METAL_POWDER
 	end
 
 PokemonMansion_B1F_EventScript_ItemFullRestore::

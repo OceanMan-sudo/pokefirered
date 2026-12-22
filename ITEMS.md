@@ -66,7 +66,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | SEA INCENSE | Five Island Lost Cave Room 12 (item ball) |
 | LAX INCENSE | Five Island Lost Cave Room 11 (item ball) |
 | LUCKY PUNCH | Seven Island Sevault Canyon House (item ball) |
-| METAL POWDER | **nowhere yet** |
+| METAL POWDER | Pokemon Mansion B1F (item ball) |
 | THICK CLUB | **nowhere yet** |
 | STICK | **nowhere yet** |
 
