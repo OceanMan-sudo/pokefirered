@@ -43,7 +43,7 @@ static const struct InGameTrade sInGameTrades[] = {
         .abilityNum = 0,
         .otId = 63184,
         .conditions = {5, 5, 5, 5, 30},
-        .personality = 0x482cac89,
+        .personality = 0x482cac8c, // male, Impish
         .heldItem = ITEM_TINY_MUSHROOM,
         .mailNum = 255,
         .otName = _("SAIGE"),
@@ -151,21 +151,21 @@ static const struct InGameTrade sInGameTrades[] = {
         .sheen = 10,
         .requestedSpecies = SPECIES_VENONAT
     },
-    [INGAME_TRADE_SEEL] = 
+    [INGAME_TRADE_STEELIX] = 
     {
-        .nickname = _("SEELOR"),
-        .species = SPECIES_SEEL,
+        .nickname = _("THUMPER"),
+        .species = SPECIES_STEELIX,
         .ivs = {24, 15, 22, 16, 23, 22},
         .abilityNum = 0,
         .otId = 9853,
         .conditions = {5, 5, 5, 5, 30},
-        .personality = 0x482cac89,
+        .personality = 0x482cac8c, // male, Impish
         .heldItem = ITEM_NONE,
         .mailNum = 255,
         .otName = _("GARETT"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_PONYTA
+        .requestedSpecies = SPECIES_SKARMORY
     }
 };
 

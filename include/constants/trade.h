@@ -18,7 +18,7 @@
 #define INGAME_TRADE_DUNSPARCE 5  // was INGAME_TRADE_LICKITUNG: HADEN's DUNSPARCE "DRILLER" for a GRANBULL (Route 18 gatehouse 2F)
 #define INGAME_TRADE_ELECTRODE 6
 #define INGAME_TRADE_TANGELA   7
-#define INGAME_TRADE_SEEL      8
+#define INGAME_TRADE_STEELIX   8  // was INGAME_TRADE_SEEL: GARETT's STEELIX "THUMPER" for a SKARMORY (Cinnabar lab experiment room)
 #define INGAME_TRADE_WONDER    0xFF // Silph Co. 7F wonder trade: the POKeMON is made in gEnemyParty[0], not taken from sInGameTrades
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon

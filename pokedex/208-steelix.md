@@ -30,6 +30,8 @@
 | Victory Road 1F | Grass | 46 | 1% |
 | Victory Road 3F | Grass | 55 | 1% |
 
+- In-game trade for Skarmory
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

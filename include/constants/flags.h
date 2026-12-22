@@ -653,7 +653,7 @@
 #define FLAG_GOT_HELIX_FOSSIL                            0x273
 #define FLAG_DID_ESPHERE_TRADE                           0x274
 #define FLAG_DID_TANGENY_TRADE                           0x275
-#define FLAG_DID_SEELOR_TRADE                            0x276
+#define FLAG_DID_THUMPER_TRADE                           0x276 // was FLAG_DID_SEELOR_TRADE
 #define FLAG_0x277                                       0x277
 #define FLAG_GOT_HITMON_FROM_DOJO                        0x278
 #define FLAG_0x279                                       0x279

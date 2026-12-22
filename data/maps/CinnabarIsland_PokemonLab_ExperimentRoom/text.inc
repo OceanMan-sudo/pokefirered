@@ -89,3 +89,35 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_MiguelRememberMe::
     .string "your PC and forget about it for\l"
     .string "the rest of your adventure…\p"
     .string "Right?$"
+
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettAsk::
+    .string "My STEELIX is the toughest POKéMON\n"
+    .string "on this island! Nothing gets\l"
+    .string "through him!\p"
+    .string "There's just one problem. He weighs\n"
+    .string "almost half a ton, and I live\l"
+    .string "upstairs.\p"
+    .string "What I need is a SKARMORY. All that\n"
+    .string "STEEL, and it stays off the floor!\p"
+    .string "Would you trade me one for my\n"
+    .string "STEELIX?$"
+
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettDeclined::
+    .string "Aww… I guess I'll keep apologizing\n"
+    .string "to the neighbors.$"
+
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettWrongMon::
+    .string "That's not a SKARMORY! Can it even\n"
+    .string "fly?$"
+
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettThanks::
+    .string "Wow, look at those wings! Take good\n"
+    .string "care of THUMPER, okay? And maybe\l"
+    .string "stay on the ground floor!$"
+
+CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettAfter::
+    .string "SKARMORY sleeps on the roof now.\n"
+    .string "The neighbors finally waved at\l"
+    .string "me!\p"
+    .string "How's THUMPER? Has he broken\n"
+    .string "anything yet?$"

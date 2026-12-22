@@ -39,7 +39,6 @@
 | Seafoam Islands B4F | Surfing | 30–37 | 40% |
 
 - In-game trade for Marill
-- In-game trade for Ponyta
 
 ## Level-up moves
 
