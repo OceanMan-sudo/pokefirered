@@ -1,7 +1,7 @@
-.set LOCALID_QUINN, 1
+.set LOCALID_FREDDY, 1
 .set LOCALID_AVERY, 3
-.set LOCALID_RAMON, 4
-.set LOCALID_DEREK, 5
+.set LOCALID_DEREK, 4
+.set LOCALID_SASUKE, 5
 .set LOCALID_DUSTY, 6
 .set LOCALID_ZAC,   7
 
@@ -105,13 +105,12 @@ CinnabarIsland_Gym_EventScript_Quiz2CompleteTrainer::
 	call CinnabarIsland_Gym_EventScript_Quiz2Complete
 	return
 
-CinnabarIsland_Gym_EventScript_Derek::
-	trainerbattle_single TRAINER_SCIENTIST_DEREK, CinnabarIsland_Gym_Text_DerekIntro, CinnabarIsland_Gym_Text_DerekDefeat, CinnabarIsland_Gym_EventScript_DefeatedDerek
-	famechecker FAMECHECKER_BLAINE, 2
-	msgbox CinnabarIsland_Gym_Text_DerekPostBattle, MSGBOX_AUTOCLOSE
+CinnabarIsland_Gym_EventScript_Sasuke::
+	trainerbattle_single TRAINER_KINDLER_SASUKE, CinnabarIsland_Gym_Text_SasukeIntro, CinnabarIsland_Gym_Text_SasukeDefeat, CinnabarIsland_Gym_EventScript_DefeatedSasuke
+	msgbox CinnabarIsland_Gym_Text_SasukePostBattle, MSGBOX_AUTOCLOSE
 	end
 
-CinnabarIsland_Gym_EventScript_DefeatedDerek::
+CinnabarIsland_Gym_EventScript_DefeatedSasuke::
 	call_if_unset FLAG_CINNABAR_GYM_QUIZ_4, CinnabarIsland_Gym_EventScript_Quiz4CompleteTrainer
 	release
 	end
@@ -134,12 +133,12 @@ CinnabarIsland_Gym_EventScript_Quiz6CompleteTrainer::
 	call CinnabarIsland_Gym_EventScript_Quiz6Complete
 	return
 
-CinnabarIsland_Gym_EventScript_Quinn::
-	trainerbattle_single TRAINER_KINDLER_QUINN, CinnabarIsland_Gym_Text_QuinnIntro, CinnabarIsland_Gym_Text_QuinnDefeat, CinnabarIsland_Gym_EventScript_DefeatedQuinn
-	msgbox CinnabarIsland_Gym_Text_QuinnPostBattle, MSGBOX_AUTOCLOSE
+CinnabarIsland_Gym_EventScript_Freddy::
+	trainerbattle_single TRAINER_KINDLER_FREDDY, CinnabarIsland_Gym_Text_FreddyIntro, CinnabarIsland_Gym_Text_FreddyDefeat, CinnabarIsland_Gym_EventScript_DefeatedFreddy
+	msgbox CinnabarIsland_Gym_Text_FreddyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-CinnabarIsland_Gym_EventScript_DefeatedQuinn::
+CinnabarIsland_Gym_EventScript_DefeatedFreddy::
 	call_if_unset FLAG_CINNABAR_GYM_QUIZ_1, CinnabarIsland_Gym_EventScript_Quiz1CompleteTrainer
 	release
 	end
@@ -148,12 +147,13 @@ CinnabarIsland_Gym_EventScript_Quiz1CompleteTrainer::
 	call CinnabarIsland_Gym_EventScript_Quiz1Complete
 	return
 
-CinnabarIsland_Gym_EventScript_Ramon::
-	trainerbattle_single TRAINER_KINDLER_RAMON, CinnabarIsland_Gym_Text_RamonIntro, CinnabarIsland_Gym_Text_RamonDefeat, CinnabarIsland_Gym_EventScript_DefeatedRamon
-	msgbox CinnabarIsland_Gym_Text_RamonPostBattle, MSGBOX_AUTOCLOSE
+CinnabarIsland_Gym_EventScript_Derek::
+	trainerbattle_single TRAINER_SCIENTIST_DEREK, CinnabarIsland_Gym_Text_DerekIntro, CinnabarIsland_Gym_Text_DerekDefeat, CinnabarIsland_Gym_EventScript_DefeatedDerek
+	famechecker FAMECHECKER_BLAINE, 2
+	msgbox CinnabarIsland_Gym_Text_DerekPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-CinnabarIsland_Gym_EventScript_DefeatedRamon::
+CinnabarIsland_Gym_EventScript_DefeatedDerek::
 	call_if_unset FLAG_CINNABAR_GYM_QUIZ_3, CinnabarIsland_Gym_EventScript_Quiz3CompleteTrainer
 	release
 	end
@@ -255,39 +255,39 @@ CinnabarIsland_Gym_EventScript_DoorAlreadyOpen::
 
 CinnabarIsland_Gym_EventScript_Quiz1Incorrect::
 	call CinnabarIsland_Gym_EventScript_IncorrectAnswer
-	goto_if_not_defeated TRAINER_KINDLER_QUINN, CinnabarIsland_Gym_EventScript_BattleQuinn
+	goto_if_not_defeated TRAINER_KINDLER_FREDDY, CinnabarIsland_Gym_EventScript_BattleFreddy
 	releaseall
 	end
 
-CinnabarIsland_Gym_EventScript_BattleQuinn::
-	call_if_eq VAR_TEMP_1, 0, CinnabarIsland_Gym_EventScript_QuinnApproachLeft
-	call_if_eq VAR_TEMP_1, 1, CinnabarIsland_Gym_EventScript_QuinnApproachRight
+CinnabarIsland_Gym_EventScript_BattleFreddy::
+	call_if_eq VAR_TEMP_1, 0, CinnabarIsland_Gym_EventScript_FreddyApproachLeft
+	call_if_eq VAR_TEMP_1, 1, CinnabarIsland_Gym_EventScript_FreddyApproachRight
 	textcolor NPC_TEXT_COLOR_MALE
-	msgbox CinnabarIsland_Gym_Text_QuinnIntro
-	trainerbattle_no_intro TRAINER_KINDLER_QUINN, CinnabarIsland_Gym_Text_QuinnDefeat
+	msgbox CinnabarIsland_Gym_Text_FreddyIntro
+	trainerbattle_no_intro TRAINER_KINDLER_FREDDY, CinnabarIsland_Gym_Text_FreddyDefeat
 	goto_if_set FLAG_CINNABAR_GYM_QUIZ_1, CinnabarIsland_Gym_EventScript_DoorAlreadyOpen
 	call CinnabarIsland_Gym_EventScript_Quiz1Complete
 	releaseall
 	end
 
-CinnabarIsland_Gym_EventScript_QuinnApproachLeft::
+CinnabarIsland_Gym_EventScript_FreddyApproachLeft::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	applymovement LOCALID_QUINN, CinnabarIsland_Gym_Movement_QuinnApproachLeft
+	applymovement LOCALID_FREDDY, CinnabarIsland_Gym_Movement_FreddyApproachLeft
 	waitmovement 0
 	return
 
-CinnabarIsland_Gym_EventScript_QuinnApproachRight::
+CinnabarIsland_Gym_EventScript_FreddyApproachRight::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	applymovement LOCALID_QUINN, CinnabarIsland_Gym_Movement_QuinnApproachRight
+	applymovement LOCALID_FREDDY, CinnabarIsland_Gym_Movement_FreddyApproachRight
 	waitmovement 0
 	return
 
-CinnabarIsland_Gym_Movement_QuinnApproachLeft::
+CinnabarIsland_Gym_Movement_FreddyApproachLeft::
 	walk_left
 	walk_left
 	step_end
 
-CinnabarIsland_Gym_Movement_QuinnApproachRight::
+CinnabarIsland_Gym_Movement_FreddyApproachRight::
 	walk_left
 	step_end
 
@@ -385,7 +385,7 @@ CinnabarIsland_Gym_EventScript_Quiz3Right::
 	end
 
 CinnabarIsland_Gym_EventScript_Quiz3::
-	@ Both answers are wrong (owner's joke), so this door only opens by beating RAMON.
+	@ Both answers are wrong (owner's joke), so this door only opens by beating DEREK.
 	@ VAR_TEMP_2: 0 not answered this visit, else the last answer (1 TRUE, 2 FALSE).
 	msgbox CinnabarIsland_Gym_Text_PokemonQuizRules
 	message CinnabarIsland_Gym_Text_QuizQuestion3
@@ -421,39 +421,39 @@ CinnabarIsland_Gym_EventScript_Quiz3Complete::
 
 CinnabarIsland_Gym_EventScript_Quiz3Incorrect::
 	call CinnabarIsland_Gym_EventScript_IncorrectAnswer
-	goto_if_not_defeated TRAINER_KINDLER_RAMON, CinnabarIsland_Gym_EventScript_BattleRamon
+	goto_if_not_defeated TRAINER_SCIENTIST_DEREK, CinnabarIsland_Gym_EventScript_BattleDerek
 	releaseall
 	end
 
-CinnabarIsland_Gym_EventScript_BattleRamon::
-	call_if_eq VAR_TEMP_1, 0, CinnabarIsland_Gym_EventScript_RamonApproachLeft
-	call_if_eq VAR_TEMP_1, 1, CinnabarIsland_Gym_EventScript_RamonApproachRight
+CinnabarIsland_Gym_EventScript_BattleDerek::
+	call_if_eq VAR_TEMP_1, 0, CinnabarIsland_Gym_EventScript_DerekApproachLeft
+	call_if_eq VAR_TEMP_1, 1, CinnabarIsland_Gym_EventScript_DerekApproachRight
 	textcolor NPC_TEXT_COLOR_MALE
-	msgbox CinnabarIsland_Gym_Text_RamonIntro
-	trainerbattle_no_intro TRAINER_KINDLER_RAMON, CinnabarIsland_Gym_Text_RamonDefeat
+	msgbox CinnabarIsland_Gym_Text_DerekIntro
+	trainerbattle_no_intro TRAINER_SCIENTIST_DEREK, CinnabarIsland_Gym_Text_DerekDefeat
 	goto_if_set FLAG_CINNABAR_GYM_QUIZ_3, CinnabarIsland_Gym_EventScript_DoorAlreadyOpen
 	call CinnabarIsland_Gym_EventScript_Quiz3Complete
 	releaseall
 	end
 
-CinnabarIsland_Gym_EventScript_RamonApproachLeft::
+CinnabarIsland_Gym_EventScript_DerekApproachLeft::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	applymovement LOCALID_RAMON, CinnabarIsland_Gym_Movement_RamonApproachLeft
+	applymovement LOCALID_DEREK, CinnabarIsland_Gym_Movement_DerekApproachLeft
 	waitmovement 0
 	return
 
-CinnabarIsland_Gym_EventScript_RamonApproachRight::
+CinnabarIsland_Gym_EventScript_DerekApproachRight::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	applymovement LOCALID_RAMON, CinnabarIsland_Gym_Movement_RamonApproachRight
+	applymovement LOCALID_DEREK, CinnabarIsland_Gym_Movement_DerekApproachRight
 	waitmovement 0
 	return
 
-CinnabarIsland_Gym_Movement_RamonApproachLeft::
+CinnabarIsland_Gym_Movement_DerekApproachLeft::
 	walk_left
 	walk_left
 	step_end
 
-CinnabarIsland_Gym_Movement_RamonApproachRight::
+CinnabarIsland_Gym_Movement_DerekApproachRight::
 	walk_left
 	step_end
 
@@ -493,39 +493,39 @@ CinnabarIsland_Gym_EventScript_Quiz4Complete::
 
 CinnabarIsland_Gym_EventScript_Quiz4Incorrect::
 	call CinnabarIsland_Gym_EventScript_IncorrectAnswer
-	goto_if_not_defeated TRAINER_SCIENTIST_DEREK, CinnabarIsland_Gym_EventScript_BattleDerek
+	goto_if_not_defeated TRAINER_KINDLER_SASUKE, CinnabarIsland_Gym_EventScript_BattleSasuke
 	releaseall
 	end
 
-CinnabarIsland_Gym_EventScript_BattleDerek::
-	call_if_eq VAR_TEMP_1, 0, CinnabarIsland_Gym_EventScript_DerekApproachLeft
-	call_if_eq VAR_TEMP_1, 1, CinnabarIsland_Gym_EventScript_DerekApproachRight
+CinnabarIsland_Gym_EventScript_BattleSasuke::
+	call_if_eq VAR_TEMP_1, 0, CinnabarIsland_Gym_EventScript_SasukeApproachLeft
+	call_if_eq VAR_TEMP_1, 1, CinnabarIsland_Gym_EventScript_SasukeApproachRight
 	textcolor NPC_TEXT_COLOR_MALE
-	msgbox CinnabarIsland_Gym_Text_DerekIntro
-	trainerbattle_no_intro TRAINER_SCIENTIST_DEREK, CinnabarIsland_Gym_Text_DerekDefeat
+	msgbox CinnabarIsland_Gym_Text_SasukeIntro
+	trainerbattle_no_intro TRAINER_KINDLER_SASUKE, CinnabarIsland_Gym_Text_SasukeDefeat
 	goto_if_set FLAG_CINNABAR_GYM_QUIZ_4, CinnabarIsland_Gym_EventScript_DoorAlreadyOpen
 	call CinnabarIsland_Gym_EventScript_Quiz4Complete
 	releaseall
 	end
 
-CinnabarIsland_Gym_EventScript_DerekApproachLeft::
+CinnabarIsland_Gym_EventScript_SasukeApproachLeft::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	applymovement LOCALID_DEREK, CinnabarIsland_Gym_Movement_DerekApproachLeft
+	applymovement LOCALID_SASUKE, CinnabarIsland_Gym_Movement_SasukeApproachLeft
 	waitmovement 0
 	return
 
-CinnabarIsland_Gym_EventScript_DerekApproachRight::
+CinnabarIsland_Gym_EventScript_SasukeApproachRight::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	applymovement LOCALID_DEREK, CinnabarIsland_Gym_Movement_DerekApproachRight
+	applymovement LOCALID_SASUKE, CinnabarIsland_Gym_Movement_SasukeApproachRight
 	waitmovement 0
 	return
 
-CinnabarIsland_Gym_Movement_DerekApproachLeft::
+CinnabarIsland_Gym_Movement_SasukeApproachLeft::
 	walk_left
 	walk_left
 	step_end
 
-CinnabarIsland_Gym_Movement_DerekApproachRight::
+CinnabarIsland_Gym_Movement_SasukeApproachRight::
 	walk_left
 	step_end
 
@@ -544,8 +544,8 @@ CinnabarIsland_Gym_EventScript_Quiz5Right::
 CinnabarIsland_Gym_EventScript_Quiz5::
 	msgbox CinnabarIsland_Gym_Text_PokemonQuizRules
 	msgbox CinnabarIsland_Gym_Text_QuizQuestion5, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, CinnabarIsland_Gym_EventScript_Quiz5Correct
-	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_EventScript_Quiz5Incorrect
+	goto_if_eq VAR_RESULT, YES, CinnabarIsland_Gym_EventScript_Quiz5Incorrect
+	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_EventScript_Quiz5Correct
 	end
 
 CinnabarIsland_Gym_EventScript_Quiz5Correct::

@@ -216,8 +216,8 @@
 #define TRAINER_BURGLAR_1                        210
 #define TRAINER_BURGLAR_2                        211
 #define TRAINER_BURGLAR_3                        212
-#define TRAINER_KINDLER_QUINN                    213 // was TRAINER_BURGLAR_QUINN (Cinnabar Gym, 22 December 2026)
-#define TRAINER_KINDLER_RAMON                    214 // was TRAINER_BURGLAR_RAMON (Cinnabar Gym, 22 December 2026)
+#define TRAINER_KINDLER_FREDDY                    213 // was TRAINER_BURGLAR_QUINN (Cinnabar Gym, 22 December 2026)
+#define TRAINER_KINDLER_SASUKE                    214 // was TRAINER_BURGLAR_RAMON (Cinnabar Gym, 22 December 2026)
 #define TRAINER_KINDLER_DUSTY                    215 // was TRAINER_BURGLAR_DUSTY (Cinnabar Gym, 22 December 2026)
 #define TRAINER_BURGLAR_ARNIE                    216
 #define TRAINER_BURGLAR_4                        217

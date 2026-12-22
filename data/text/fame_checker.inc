@@ -312,8 +312,8 @@ gFameCheckerFlavorText_Blaine1:: @ 0x81AE90A
 
 gFameCheckerFlavorText_Blaine2:: @ 0x81AE990
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Favorite kind of POKéMON?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Our LEADER, BLAINE, became lost\n"
-	.string "in the mountains but good.\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Our LEADER, BLAINE, once got\n"
+	.string "hopelessly lost in the mountains.\p"
 	.string "Night fell when a fiery bird\n"
 	.string "POKéMON appeared.\p"
 	.string "Its light allowed BLAINE to find\n"

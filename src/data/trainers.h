@@ -2165,25 +2165,25 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_Burglar3),
     },
-    [TRAINER_KINDLER_QUINN] = {
+    [TRAINER_KINDLER_FREDDY] = {
         .trainerClass = TRAINER_CLASS_KINDLER,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_HIKER,
         .trainerPic = TRAINER_PIC_KINDLER,
-        .trainerName = _("QUINN"),
+        .trainerName = _("FREDDY"),
         .items = {},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_KindlerQuinn),
+        .party = NO_ITEM_DEFAULT_MOVES(sParty_KindlerFreddy),
     },
-    [TRAINER_KINDLER_RAMON] = {
+    [TRAINER_KINDLER_SASUKE] = {
         .trainerClass = TRAINER_CLASS_KINDLER,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_HIKER,
         .trainerPic = TRAINER_PIC_KINDLER,
-        .trainerName = _("RAMON"),
+        .trainerName = _("SASUKE"),
         .items = {},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_KindlerRamon),
+        .party = NO_ITEM_DEFAULT_MOVES(sParty_KindlerSasuke),
     },
     [TRAINER_KINDLER_DUSTY] = {
         .trainerClass = TRAINER_CLASS_KINDLER,

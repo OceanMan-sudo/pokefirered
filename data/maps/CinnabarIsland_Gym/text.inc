@@ -51,15 +51,15 @@ CinnabarIsland_Gym_Text_ErikPostBattle::
     .string "…Oxygen in the air…\n"
     .string "Blah, blah, blah, blah…$"
 
-CinnabarIsland_Gym_Text_QuinnIntro::
+CinnabarIsland_Gym_Text_FreddyIntro::
     .string "I'm burning through the sky!$"
 
-CinnabarIsland_Gym_Text_QuinnDefeat::
+CinnabarIsland_Gym_Text_FreddyDefeat::
     .string "Like Lady Godiva!$"
 
-CinnabarIsland_Gym_Text_QuinnPostBattle::
+CinnabarIsland_Gym_Text_FreddyPostBattle::
     .string "Two hundred degrees, that's why they\n"
-    .string "call me Mister Fahrenheit.$"
+    .string "call me Mister Fahrenheit!$"
 
 CinnabarIsland_Gym_Text_AveryIntro::
     .string "I've studied POKéMON thoroughly.\n"
@@ -73,13 +73,13 @@ CinnabarIsland_Gym_Text_AveryPostBattle::
     .string "My theories are too complicated\n"
     .string "for you to understand.$"
 
-CinnabarIsland_Gym_Text_RamonIntro::
+CinnabarIsland_Gym_Text_SasukeIntro::
     .string "Katon: Gôkakyû no Jutsu!$"
 
-CinnabarIsland_Gym_Text_RamonDefeat::
+CinnabarIsland_Gym_Text_SasukeDefeat::
     .string "My Fire-Style!$"
 
-CinnabarIsland_Gym_Text_RamonPostBattle::
+CinnabarIsland_Gym_Text_SasukePostBattle::
     .string "Snake, ram, monkey, boar, horse,\n"
     .string "tiger…$"
 
@@ -91,8 +91,8 @@ CinnabarIsland_Gym_Text_DerekDefeat::
     .string "Ow!$"
 
 CinnabarIsland_Gym_Text_DerekPostBattle::
-    .string "Our LEADER, BLAINE, became lost\n"
-    .string "in the mountains but good.\p"
+    .string "Our LEADER, BLAINE, once got\n"
+    .string "hopelessly lost in the mountains.\p"
     .string "Night fell when a fiery bird\n"
     .string "POKéMON appeared.\p"
     .string "Its light allowed BLAINE to find\n"
@@ -169,8 +169,7 @@ CinnabarIsland_Gym_Text_QuizQuestion4::
     .string "Can a FIRE-type POKéMON be frozen?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion5::
-    .string "Is PICCOLO 8 years old at the start\n"
-    .string "of DBZ?$"
+    .string "TM28 contains TOMBSTONY?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion6::
     .string "Should you hope to have\n"

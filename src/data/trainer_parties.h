@@ -2134,7 +2134,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Burglar3[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_KindlerQuinn[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_KindlerFreddy[] = {
     {
         .iv = 0,
         .lvl = 45,
@@ -2147,7 +2147,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_KindlerQuinn[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_KindlerRamon[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_KindlerSasuke[] = {
     {
         .iv = 0,
         .lvl = 46,
@@ -5930,7 +5930,7 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderBlaine[] = {
     },
     {
         .iv = 0,
-        .lvl = 49,
+        .lvl = 48,
         .species = SPECIES_MAGMAR,
         .heldItem = ITEM_EXPERT_BELT,
         .moves = {MOVE_CROSS_CHOP, MOVE_THUNDER_PUNCH, MOVE_SLUDGE_BOMB, MOVE_FIRE_BLAST},
@@ -5945,7 +5945,7 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderBlaine[] = {
     },
     {
         .iv = 0,
-        .lvl = 50,
+        .lvl = 49,
         .species = SPECIES_ARCANINE,
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_MORNING_SUN, MOVE_EXTREME_SPEED, MOVE_OUTRAGE, MOVE_FIRE_BLAST},

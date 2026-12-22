@@ -59,8 +59,8 @@ EventScript_SetCinnabarGymTrainers::
 	settrainerflag TRAINER_SCIENTIST_AVERY
 	settrainerflag TRAINER_SCIENTIST_DEREK
 	settrainerflag TRAINER_SCIENTIST_ZAC
-	settrainerflag TRAINER_KINDLER_QUINN
-	settrainerflag TRAINER_KINDLER_RAMON
+	settrainerflag TRAINER_KINDLER_FREDDY
+	settrainerflag TRAINER_KINDLER_SASUKE
 	settrainerflag TRAINER_KINDLER_DUSTY
 	return
 
