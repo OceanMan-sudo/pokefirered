@@ -23,7 +23,7 @@ Owner's teams and lines (21 December, tested; he typed MIKEY's lines into the fi
 
 | Floor | Trainer | Team |
 |---|---|---|
-| 1F | SCIENTIST TED | MAGNETON 43, ELECTRODE 43, JYNX 43 |
+| 1F | SCIENTIST TED | MAGNETON 43, ELECTRODE 43, OMASTAR 43 (was JYNX; owner, 22 December) |
 | 1F | YOUNGSTER JOHNSON | EXEGGCUTE, EKANS, CHARMANDER, RATICATE, all 42 |
 | 2F | BURGLAR ARNIE | PERSIAN 44, SNEASEL 44 |
 | 3F | BURGLAR SIMON | MUK 45 |

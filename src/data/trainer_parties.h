@@ -3987,7 +3987,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ScientistTed[] = {
     {
         .iv = 0,
         .lvl = 43,
-        .species = SPECIES_JYNX,
+        .species = SPECIES_OMASTAR,
     },
 };
 
@@ -4020,7 +4020,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ScientistJerry[] = {
     {
         .iv = 0,
         .lvl = 39,
-        .species = SPECIES_MAGNETON,
+        .species = SPECIES_KABUTOPS,
     },
 };
 
