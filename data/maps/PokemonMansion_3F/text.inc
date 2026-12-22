@@ -1,13 +1,3 @@
-PokemonMansion_Text_PressSecretSwitchJP::
-    .string "ひみつの　スイッチが　ある！\p"
-    .string "おして　みますか？$"
-
-PokemonMansion_Text_LetsTryIt::
-    .string "おしてみよう！　‥ポチッとな$"
-
-PokemonMansion_Text_GaveUpOnPressingSwitch::
-    .string "おすのは　あきらめた$"
-
 PokemonMansion_1F_Text_SimonIntro::
     .string "This place is, like, huge!$"
 

@@ -1,12 +1,6 @@
-PokemonMansion_Text_PressSecretSwitch::
-    .string "A secret switch!\p"
-    .string "Press it?$"
-
-PokemonMansion_Text_WhoWouldnt::
-    .string "Who wouldn't?$"
-
-PokemonMansion_Text_NotQuiteYet::
-    .string "Not quite yet!$"
+PokemonMansion_Text_PeculiarStatue::
+    .string "It's a peculiar statue…\p"
+    .string "It appears to be out of order.$"
 
 PokemonMansion_1F_Text_ArnieIntro::
     .string "I can't get out!\n"

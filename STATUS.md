@@ -1,12 +1,12 @@
 # STATUS.md — where things stand
 
-**Last updated:** 21 December 2026 (Cinnabar Battle House done). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 21 December 2026 (Pokémon Mansion started). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Seafoam Islands done** (21 December, all tested by the owner: wild tables, items, ARTICUNO boss battle with locked hail and its platform scene, four trainers; ZAPDOS's rain locked too; [CHANGELOG](CHANGELOG.md#still-to-test)). **Now: Cinnabar Island**, Battle House, FLAME ORB and TOXIC ORB done and tested (21 December). **Legends quest in the left house built 21 December, owner to test**. **Next chat: the Pokémon Mansion** (owner, 21 December) ([notes](docs/owner_notes/2026-12-21_cinnabar.md)). BLAINE and his gym wait until the rest of Cinnabar is done (owner) ([TODO](TODO.md#next-up-version-1-in-play-order)). |
+| Current focus | **Seafoam Islands done** (21 December, all tested by the owner: wild tables, items, ARTICUNO boss battle with locked hail and its platform scene, four trainers; ZAPDOS's rain locked too; [CHANGELOG](CHANGELOG.md#still-to-test)). **Now: Cinnabar Island**, Battle House, FLAME ORB and TOXIC ORB done and tested (21 December). **Legends quest in the left house built 21 December, owner to test**. **Now: the Pokémon Mansion**: all doors open and statues out of order (21 December, owner to test); next, a quest that makes the player explore, then teams and encounters ([notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)). BLAINE and his gym wait until the rest of Cinnabar is done (owner) ([TODO](TODO.md#next-up-version-1-in-play-order)). |
 | Reminders | Owner's 13 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL, AUTO FAST SURF and TRICK and TAILWIND in the prize room (20 December) ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Seafoam Islands** (wild Pokémon, items, ARTICUNO boss, trainers): tested by the owner 21 December |
@@ -23,6 +23,7 @@
 
 ## Waiting on the owner
 
+- **Pokémon Mansion:** the exploring quest's idea, and new lines for ARNIE and BRAYDON, who still talk about the switches and being stuck ([notes](docs/owner_notes/2026-12-21_pokemon_mansion.md#still-open)).
 - **CHOICE BAND's new home** (later or post-game; idea: a prize for winning all three Battle Houses, [notes](docs/owner_notes/2026-12-15_battle_houses.md#still-to-come)).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).

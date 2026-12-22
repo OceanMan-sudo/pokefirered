@@ -13,7 +13,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 1. **Test Routes 19 and 20** (owner testing now) and the Route 21 retests (POWER GEM learners, the quiet mimes, DIVE BALL, AUTO FAST SURF), plus the Shadow Claw tutor: steps under [Waiting to be tested](#waiting-to-be-tested).
 2. ~~**Seafoam Islands**~~ ✅ done and tested 21 December: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
 3. **Cinnabar Island** (the legends house first; BLAINE and his gym last, once the rest of Cinnabar is done: owner, 21 December): redo BLAINE (his ARCANINE is at 50 only as a stop-gap; set the cap to his new highest level), ~~the Battle House~~ ✅ (tested 21 December), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), the legends quest in the left house ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), the SEEL "SEELOR" trade for a PONYTA (adjust, since SAIGE's SEEL trade on Route 5 changed), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
-4. **Pokémon Mansion**: teams and encounters.
+4. **Pokémon Mansion** (started 21 December, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)): ~~all doors open~~ (built, to test), a quest that makes the player explore, then teams and encounters.
 5. **Sevii Islands 1–3** (One Island, Mt. Ember, Two Island, Three Island).
 6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 50, from FireRed's team).
 7. **Route 23, Victory Road, the League**: Elite Four, the second Route 22 rival fight and the Champion (all still FireRed's).
@@ -275,6 +275,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] Pokémon Mansion doors (21 December). Run `touch data/layouts/layouts.json` before `make`. Check: no closed doors on any floor; all five statues (1F, 2F, 3F, two in B1F) say they are out of order; from the 1F entrance you can walk to the basement stairs and the SECRET KEY without going upstairs. No team needed for the doors.
 - [ ] FACADE from a burned POKéMON (21 December): hits about twice as hard as when healthy (the owner tested the rest of the Battle House).
 - [ ] Cinnabar legends quest (21 December). Talk to the collector in the left house: introduction, then a TM for each bird already caught (ZAPDOS, ARTICUNO), then the "scales have tipped" line; talk again for that line alone. Once MOLTRES is caught (Mt. Ember): FLAMETHROWER, the "Thunder, fire and ice" line, and with the MEWTWO CARD the trade (try NO first), then show the CHARIZARD CARD at the Route 5 card shop. Talk to him from each side to see him turn. No team needed.
 - [ ] Cinnabar houses (21 December). Run `touch data/layouts/layouts.json` before `make`. Check: both buildings look right; both doors swing open as you go in; the left house opens into the collector's room and its mat brings you back to its own door; the Battle House still works; walking behind both roofs and past the planters looks right. No team needed.

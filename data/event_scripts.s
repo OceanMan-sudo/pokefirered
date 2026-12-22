@@ -1182,7 +1182,6 @@ EventScript_ReleaseEnd::
 	release
 	end
 
-	.include "data/scripts/pokemon_mansion.inc"
 
 @ Unused
 EventScript_DelayedLookAround::
