@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Krabby.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| One Island Treasure Beach | Grass | 40–41 | 14% |
 
 ## Level-up moves
 

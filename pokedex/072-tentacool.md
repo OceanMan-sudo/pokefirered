@@ -35,9 +35,9 @@
 | Five Island Resort Gorgeous | Surfing | 5–40 | 60% |
 | Five Island Water Labyrinth | Surfing | 5–40 | 60% |
 | Four Island Icefall Cave Back | Surfing | 5–45 | 80% |
-| One Island | Surfing | 5–40 | 80% |
-| One Island Kindle Road | Surfing | 5–40 | 80% |
-| One Island Treasure Beach | Surfing | 5–40 | 80% |
+| One Island | Surfing | 37–40 | 40% |
+| One Island Kindle Road | Surfing | 37–40 | 40% |
+| One Island Treasure Beach | Surfing | 37–40 | 40% |
 | Pallet Town | Surfing | 5–40 | 100% |
 | Route 10 | Surfing | 5–40 | 100% |
 | Route 11 | Surfing | 5–40 | 100% |

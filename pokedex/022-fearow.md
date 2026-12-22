@@ -27,6 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Mt. Ember Exterior | Grass | 39–41 | 15% |
+| One Island Kindle Road | Grass | 38–40 | 20% |
 | Route 14 | Grass | 24–28 | 20% |
 | Route 17 | Grass | 25–27 | 20% |
 | Route 18 | Grass | 26–29 | 10% |

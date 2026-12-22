@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| One Island Treasure Beach | Grass | 31–33 | 25% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

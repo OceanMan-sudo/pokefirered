@@ -31,14 +31,25 @@
 | Cerulean Cave 1F | Rock Smash | 40–55 | 35% |
 | Cerulean Cave 2F | Rock Smash | 45–60 | 35% |
 | Cerulean Cave B1F | Rock Smash | 50–65 | 35% |
-| Mt. Ember Exterior | Rock Smash | 25–40 | 5% |
-| Mt. Ember Ruby Path 1F | Rock Smash | 30–50 | 35% |
-| Mt. Ember Ruby Path B1F | Rock Smash | 30–50 | 35% |
-| Mt. Ember Ruby Path B1F Stairs | Rock Smash | 30–50 | 35% |
-| Mt. Ember Ruby Path B2F | Rock Smash | 30–50 | 35% |
-| Mt. Ember Ruby Path B2F Stairs | Rock Smash | 30–50 | 35% |
-| Mt. Ember Summit Path 2F | Rock Smash | 25–40 | 5% |
-| One Island Kindle Road | Rock Smash | 25–40 | 5% |
+| Mt. Ember Exterior | Grass | 38–40 | 30% |
+| Mt. Ember Exterior | Rock Smash | 37–40 | 60% |
+| Mt. Ember Ruby Path 1F | Grass | 38–40 | 20% |
+| Mt. Ember Ruby Path 1F | Rock Smash | 37–40 | 60% |
+| Mt. Ember Ruby Path B1F | Grass | 38–40 | 20% |
+| Mt. Ember Ruby Path B1F | Rock Smash | 37–40 | 60% |
+| Mt. Ember Ruby Path B1F Stairs | Grass | 38–40 | 20% |
+| Mt. Ember Ruby Path B1F Stairs | Rock Smash | 37–40 | 60% |
+| Mt. Ember Ruby Path B2F | Grass | 38–40 | 20% |
+| Mt. Ember Ruby Path B2F | Rock Smash | 37–40 | 60% |
+| Mt. Ember Ruby Path B2F Stairs | Grass | 38–40 | 20% |
+| Mt. Ember Ruby Path B2F Stairs | Rock Smash | 37–40 | 60% |
+| Mt. Ember Ruby Path B3F | Grass | 38–40 | 20% |
+| Mt. Ember Ruby Path B3F | Rock Smash | 37–40 | 60% |
+| Mt. Ember Summit Path 1F | Grass | 38–40 | 20% |
+| Mt. Ember Summit Path 2F | Grass | 38–40 | 20% |
+| Mt. Ember Summit Path 2F | Rock Smash | 37–40 | 60% |
+| Mt. Ember Summit Path 3F | Grass | 38–40 | 20% |
+| One Island Kindle Road | Rock Smash | 37–40 | 60% |
 | Rock Tunnel B1F | Rock Smash | 25–40 | 5% |
 | Seven Island Sevault Canyon | Rock Smash | 30–50 | 35% |
 | Victory Road 1F | Grass | 38 | 20% |

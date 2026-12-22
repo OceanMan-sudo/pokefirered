@@ -25,17 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Mt. Ember Ruby Path 1F | Grass | 31–33 | 30% |
-| Mt. Ember Ruby Path B1F | Grass | 31–33 | 30% |
-| Mt. Ember Ruby Path B1F Stairs | Grass | 31–33 | 30% |
-| Mt. Ember Ruby Path B2F | Grass | 31–33 | 30% |
-| Mt. Ember Ruby Path B2F Stairs | Grass | 31–33 | 30% |
-| Mt. Ember Ruby Path B3F | Grass | 31–33 | 30% |
-| Mt. Ember Summit Path 1F | Grass | 31–33 | 30% |
-| Mt. Ember Summit Path 2F | Grass | 31–33 | 30% |
-| Mt. Ember Summit Path 3F | Grass | 31–33 | 30% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

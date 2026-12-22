@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Houndour.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| One Island Kindle Road | Grass | 41–42 | 6% |
 
 ## Level-up moves
 

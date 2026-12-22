@@ -634,19 +634,19 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Pokemon Tower 6F | **Grass/floor:** Gastly 16–18, Misdreavus 14–19, Haunter 21–23, Cubone 17–19 |
 | Pokemon Tower 7F | **Grass/floor:** Gastly 16–18, Misdreavus 15–19, Haunter 23–25, Cubone 17–19 |
 | Power Plant | **Grass/floor:** Voltorb 32–34, Magnemite 32–34, Pikachu 32–34, Muk 36–38, Magneton 36–38, Electabuzz 36–38 (19 December). ELECTRODE item balls: level 40 |
-| Mt Ember Exterior | **Grass/floor:** Numel 30–33, Meditite 30–34, Medicham 39, Trapinch 33, Vibrava 36, Camerupt 42<br>**Rock Smash:** Geodude 5–30, Graveler 25–40 |
-| Mt Ember Summit Path 1F | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39 |
-| Mt Ember Summit Path 2F | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39<br>**Rock Smash:** Geodude 5–30, Graveler 25–40 |
-| Mt Ember Summit Path 3F | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39 |
-| Mt Ember Ruby Path 1F | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39<br>**Rock Smash:** Geodude 25–40, Graveler 30–50 |
-| Mt Ember Ruby Path B1F | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39<br>**Rock Smash:** Geodude 25–40, Graveler 30–50 |
-| Mt Ember Ruby Path B2F | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39<br>**Rock Smash:** Geodude 25–40, Graveler 30–50 |
-| Mt Ember Ruby Path B3F | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39<br>**Rock Smash:** Slugma 15–35, Magcargo 25–45 |
-| Mt Ember Ruby Path B1F Stairs | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39<br>**Rock Smash:** Geodude 25–40, Graveler 30–50 |
-| Mt Ember Ruby Path B2F Stairs | **Grass/floor:** Makuhita 31–33, Slugma 29–35, Aron 31–33, Torkoal 35–37, Machoke 37–39<br>**Rock Smash:** Geodude 25–40, Graveler 30–50 |
+| Mt Ember Exterior | **Grass/floor:** Graveler 38–40, Ponyta 38–39, Rapidash 41–42, Fearow 39–41, Magmar 39–41, Skarmory 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42 |
+| Mt Ember Summit Path 1F | **Grass/floor:** Slugma 37–39, Graveler 38–40, Machoke 39–41, Magcargo 40–42, Marowak 39–41, Onix 40–42 |
+| Mt Ember Summit Path 2F | **Grass/floor:** Slugma 37–39, Graveler 38–40, Machoke 39–41, Magcargo 40–42, Marowak 39–41, Onix 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42 |
+| Mt Ember Summit Path 3F | **Grass/floor:** Slugma 37–39, Graveler 38–40, Machoke 39–41, Magcargo 40–42, Marowak 39–41, Onix 40–42 |
+| Mt Ember Ruby Path 1F | **Grass/floor:** Slugma 37–39, Graveler 38–40, Machoke 39–41, Magcargo 40–42, Marowak 39–41, Onix 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42 |
+| Mt Ember Ruby Path B1F | **Grass/floor:** Slugma 37–39, Graveler 38–40, Machoke 39–41, Magcargo 40–42, Marowak 39–41, Onix 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42 |
+| Mt Ember Ruby Path B2F | **Grass/floor:** Slugma 37–39, Graveler 38–40, Machoke 39–41, Magcargo 40–42, Marowak 39–41, Onix 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42 |
+| Mt Ember Ruby Path B3F | **Grass/floor:** Slugma 37–39, Graveler 38–40, Machoke 39–41, Magcargo 40–42, Marowak 39–41, Onix 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42 |
+| Mt Ember Ruby Path B1F Stairs | **Grass/floor:** Slugma 37–39, Graveler 38–40, Machoke 39–41, Magcargo 40–42, Marowak 39–41, Onix 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42 |
+| Mt Ember Ruby Path B2F Stairs | **Grass/floor:** Slugma 37–39, Graveler 38–40, Machoke 39–41, Magcargo 40–42, Marowak 39–41, Onix 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42 |
 | Three Island Berry Forest | **Grass/floor:** Wurmple 30–32, Silcoon 36, Cascoon 36, Slakoth 34, Vigoroth 38–39, Illumise 37, Volbeat 37, Hypno 44<br>**Surf:** Psyduck 5–40, Golduck 35–40<br>**Fishing:** Magikarp 5–15, Goldeen 5–25, Poliwag 5–15, Seaking 20–30, Gyarados 15–25, Psyduck 15–35 |
-| One Island Kindle Road | **Grass/floor:** Taillow 30–32, Numel 33–34, Swellow 27–40, Meditite 31–33, Spoink 32–33, Camerupt 40<br>**Surf:** Tentacool 5–40, Tentacruel 35–40<br>**Rock Smash:** Geodude 5–30, Graveler 25–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
-| One Island Treasure Beach | **Grass/floor:** Lotad 32, Skitty 33, Lombre 35, Corphish 35–36, Wingull 31–33, Pelipper 40<br>**Surf:** Tentacool 5–40, Tentacruel 35–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
+| One Island Kindle Road | **Grass/floor:** Ponyta 37–39, Fearow 38–40, Primeape 38–40, Houndour 37–39, Rapidash 41–42, Houndoom 41–42<br>**Surf:** Tentacool 37–40, Staryu 37–39, Corsola 37–39, Tentacruel 39–42, Lanturn 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
+| One Island Treasure Beach | **Grass/floor:** Krabby 37–39, Exeggcute 37–39, Meowth 38–40, Persian 38–40, Kingler 40–41, Corsola 40<br>**Surf:** Tentacool 37–40, Staryu 37–39, Corsola 37–39, Tentacruel 39–42, Lanturn 40–42<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
 | Two Island Cape Brink | **Grass/floor:** Taillow 31–33, Poochyena 30–32, Zigzagoon 31–33, Swellow 38, Mightyena 40, Linoone 37–40, Persian 37–40<br>**Surf:** Psyduck 5–40, Golduck 35–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Three Island Bond Bridge | **Grass/floor:** Electrike 29–32, Gulpin 31, Swalot 39, Minun 36, Plusle 36, Ralts 31–34, Kirlia 37–40, Manectric 40<br>**Surf:** Tentacool 5–40, Tentacruel 35–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
 | Three Island Port | **Grass/floor:** Spinda 10–30, Dunsparce 5–35 |

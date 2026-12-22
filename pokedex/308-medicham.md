@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Mt. Ember Exterior | Grass | 39 | 10% |
+Not found in the wild in FireRed. Evolve Meditite.
 
 ## Level-up moves
 

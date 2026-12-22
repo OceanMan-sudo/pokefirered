@@ -29,6 +29,7 @@
 |---|---|---|---|
 | Cerulean City | Good Rod | 5–15 | 20% |
 | Cinnabar Island | Good Rod | 5–15 | 20% |
+| One Island Treasure Beach | Grass | 37–39 | 30% |
 | Pallet Town | Good Rod | 5–15 | 20% |
 | Route 10 | Good Rod | 5–15 | 20% |
 | Route 11 | Good Rod | 5–15 | 20% |

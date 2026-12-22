@@ -36,8 +36,9 @@ OneIsland_PokemonCenter_1F_Text_BillBringMeUpToSpeed::
 OneIsland_PokemonCenter_1F_Text_CelioPCsCantLinkWithYours::
     .string "CELIO: It's running fine, but we're\n"
     .string "too remote out here.\p"
-    .string "The PCs on this island just can't\n"
-    .string "link with your PC, BILL.$"
+    .string "The PCs reach your system, BILL,\n"
+    .string "but my Network Machine can't link\l"
+    .string "with KANTO for trades.$"
 
 OneIsland_PokemonCenter_1F_Text_BillLetMeHelpYou::
     .string "BILL: Oh, yeah?\n"
@@ -96,7 +97,8 @@ OneIsland_PokemonCenter_1F_Text_HmmHowAboutLikeThis::
 OneIsland_PokemonCenter_1F_Text_GotPCWorkingStrollAWhileMore::
     .string "Oh, hey, {PLAYER}!\p"
     .string "Did you see?\n"
-    .string "We got the PC working!\p"
+    .string "We got the Network Machine\l"
+    .string "working!\p"
     .string "I've got a few things to show\n"
     .string "CELIO here.\p"
     .string "Can you go out on a stroll or\n"
@@ -116,7 +118,8 @@ OneIsland_PokemonCenter_1F_Text_BillWeGotItDone::
     .string "BILL: What kept you so long?\n"
     .string "Been out having a good time?\p"
     .string "We got it done.\n"
-    .string "The PCs are up and running!$"
+    .string "The Network Machine is linked up\l"
+    .string "with KANTO!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioJobWentQuick::
     .string "CELIO: The job went incredibly\n"
@@ -333,8 +336,8 @@ OneIsland_PokemonCenter_1F_Text_TradedWithFarAwayBoyfriend::
 OneIsland_PokemonCenter_1F_Text_MachineUnderAdjustment::
     .string "Network Machine\n"
     .string "Link Level 0\p"
-    .string "…POKéMON Storage System under\n"
-    .string "adjustment…$"
+    .string "…Searching for a link with the\n"
+    .string "KANTO region…$"
 
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKanto::
     .string "Network Machine\n"

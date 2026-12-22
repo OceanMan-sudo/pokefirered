@@ -25,7 +25,10 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Ponyta.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Mt. Ember Exterior | Grass | 41–42 | 14% |
+| One Island Kindle Road | Grass | 41–42 | 9% |
 
 ## Level-up moves
 

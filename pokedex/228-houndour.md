@@ -28,6 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Cerulean City | Grass | 16 | 20% |
+| One Island Kindle Road | Grass | 37–39 | 15% |
 | Route 24 | Grass | 12–16 | 10% |
 | Route 25 | Grass | 13–16 | 20% |
 | Safari Zone West | Grass | 26–29 | 10% |

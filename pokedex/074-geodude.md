@@ -31,16 +31,8 @@
 | Cerulean Cave 1F | Rock Smash | 30–50 | 65% |
 | Cerulean Cave 2F | Rock Smash | 35–55 | 65% |
 | Cerulean Cave B1F | Rock Smash | 40–60 | 65% |
-| Mt. Ember Exterior | Rock Smash | 5–30 | 95% |
-| Mt. Ember Ruby Path 1F | Rock Smash | 25–40 | 65% |
-| Mt. Ember Ruby Path B1F | Rock Smash | 25–40 | 65% |
-| Mt. Ember Ruby Path B1F Stairs | Rock Smash | 25–40 | 65% |
-| Mt. Ember Ruby Path B2F | Rock Smash | 25–40 | 65% |
-| Mt. Ember Ruby Path B2F Stairs | Rock Smash | 25–40 | 65% |
-| Mt. Ember Summit Path 2F | Rock Smash | 5–30 | 95% |
 | Mt. Moon 1F | Grass | 8–10 | 25% |
 | Mt. Moon B2F | Grass | 9–10 | 30% |
-| One Island Kindle Road | Rock Smash | 5–30 | 95% |
 | Rock Tunnel 1F | Grass | 17–21 | 20% |
 | Rock Tunnel B1F | Grass | 17–21 | 20% |
 | Rock Tunnel B1F | Rock Smash | 5–30 | 95% |

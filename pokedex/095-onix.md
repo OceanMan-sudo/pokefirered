@@ -27,6 +27,15 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Mt. Ember Ruby Path 1F | Grass | 40–42 | 6% |
+| Mt. Ember Ruby Path B1F | Grass | 40–42 | 6% |
+| Mt. Ember Ruby Path B1F Stairs | Grass | 40–42 | 6% |
+| Mt. Ember Ruby Path B2F | Grass | 40–42 | 6% |
+| Mt. Ember Ruby Path B2F Stairs | Grass | 40–42 | 6% |
+| Mt. Ember Ruby Path B3F | Grass | 40–42 | 6% |
+| Mt. Ember Summit Path 1F | Grass | 40–42 | 6% |
+| Mt. Ember Summit Path 2F | Grass | 40–42 | 6% |
+| Mt. Ember Summit Path 3F | Grass | 40–42 | 6% |
 | Rock Tunnel 1F | Grass | 21 | 10% |
 | Rock Tunnel B1F | Grass | 21 | 10% |
 | Seven Island Sevault Canyon | Grass | 54 | 5% |

@@ -27,7 +27,24 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Mt. Ember Ruby Path B3F | Rock Smash | 25–45 | 10% |
+| Mt. Ember Exterior | Rock Smash | 40–42 | 10% |
+| Mt. Ember Ruby Path 1F | Grass | 40–42 | 15% |
+| Mt. Ember Ruby Path 1F | Rock Smash | 40–42 | 10% |
+| Mt. Ember Ruby Path B1F | Grass | 40–42 | 15% |
+| Mt. Ember Ruby Path B1F | Rock Smash | 40–42 | 10% |
+| Mt. Ember Ruby Path B1F Stairs | Grass | 40–42 | 15% |
+| Mt. Ember Ruby Path B1F Stairs | Rock Smash | 40–42 | 10% |
+| Mt. Ember Ruby Path B2F | Grass | 40–42 | 15% |
+| Mt. Ember Ruby Path B2F | Rock Smash | 40–42 | 10% |
+| Mt. Ember Ruby Path B2F Stairs | Grass | 40–42 | 15% |
+| Mt. Ember Ruby Path B2F Stairs | Rock Smash | 40–42 | 10% |
+| Mt. Ember Ruby Path B3F | Grass | 40–42 | 15% |
+| Mt. Ember Ruby Path B3F | Rock Smash | 40–42 | 10% |
+| Mt. Ember Summit Path 1F | Grass | 40–42 | 15% |
+| Mt. Ember Summit Path 2F | Grass | 40–42 | 15% |
+| Mt. Ember Summit Path 2F | Rock Smash | 40–42 | 10% |
+| Mt. Ember Summit Path 3F | Grass | 40–42 | 15% |
+| One Island Kindle Road | Rock Smash | 40–42 | 10% |
 
 ## Level-up moves
 

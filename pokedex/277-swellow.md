@@ -27,7 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| One Island Kindle Road | Grass | 27–40 | 11% |
 | Two Island Cape Brink | Grass | 38 | 5% |
 
 ## Level-up moves

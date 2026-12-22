@@ -29,7 +29,7 @@ OneIsland_Text_LuckyToHaveCelioHere::
 OneIsland_Text_HavePCLinkageWithKanto::
     .string "My granddaughter was in a tizzy\n"
     .string "over a new breakthrough.\p"
-    .string "She said we now have PC linkage\n"
+    .string "She said we can now trade POKéMON\n"
     .string "with people in KANTO.\p"
     .string "I'm not sure what that means, but\n"
     .string "CELIO is quite the man!$"
@@ -37,8 +37,8 @@ OneIsland_Text_HavePCLinkageWithKanto::
 OneIsland_Text_HavePCLinkageWithHoenn::
     .string "My granddaughter was in a tizzy\n"
     .string "over a new breakthrough.\p"
-    .string "She said we finally have PC linkage\n"
-    .string "with people in HOENN.\p"
+    .string "She said we can finally trade\n"
+    .string "POKéMON with people in HOENN.\p"
     .string "I'm not sure what that means, but\n"
     .string "CELIO is quite the man.\p"
     .string "He would make a fine husband for\n"

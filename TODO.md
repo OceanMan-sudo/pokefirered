@@ -185,8 +185,8 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| One Island | Teams changed 0/13, Lv 33–39; wild tables changed 2/3, Lv 27–40 | ☐ | ☐ | ☐ |
-| Mt. Ember | Teams changed 0/5, Lv 35–40; wild tables changed 10/10, Lv 29–42; DIRE HIT ball | ☐ | ☐ | ☐ |
+| One Island | Teams changed 0/13, Lv 33–39; wild tables redone 22 December (Lv 37–42, to test; fishing waits for the water sweep) | ☐ | ✅ | ☐ |
+| Mt. Ember | Teams changed 0/5, Lv 35–40; wild tables redone 22 December (Lv 37–42, to test); MOLTRES boss battle to build; DIRE HIT ball | ☐ | ✅ | ☐ |
 | Two Island | Wild tables changed 1/1, Lv 30–40 | ☐ | ☐ | — |
 | Three Island | Teams changed 0/10, Lv 34–39; wild tables changed 3/3, Lv 5–44 | ☐ | ☐ | ☐ |
 | Viridian Gym | Teams changed 0/9, Lv 37–50; GIOVANNI's team is unchanged | ☐ | — | ☐ |

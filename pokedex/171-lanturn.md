@@ -25,7 +25,11 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Chinchou.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| One Island | Surfing | 40–42 | 5% |
+| One Island Kindle Road | Surfing | 40–42 | 5% |
+| One Island Treasure Beach | Surfing | 40–42 | 5% |
 
 ## Level-up moves
 

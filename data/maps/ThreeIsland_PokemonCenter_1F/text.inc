@@ -1,7 +1,9 @@
 ThreeIsland_PokemonCenter_1F_Text_PCNetworkCanLinkWithKanto::
     .string "Hey, did you hear the news?\p"
-    .string "The PC network here can now link\n"
-    .string "with PCs in KANTO.\p"
+    .string "The Network Machine on ONE ISLAND\n"
+    .string "can now link with KANTO.\p"
+    .string "We can trade POKéMON with people\n"
+    .string "there!\p"
     .string "I don't know how that came about,\n"
     .string "but it's fantastic!$"
 

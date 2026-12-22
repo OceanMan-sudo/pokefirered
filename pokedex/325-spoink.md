@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| One Island Kindle Road | Grass | 32–33 | 13% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

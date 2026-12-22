@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Mt. Ember Exterior | Grass | 39–41 | 15% |
 | Pokémon Mansion B1F | Grass | 35 | 10% |
 
 ## Level-up moves

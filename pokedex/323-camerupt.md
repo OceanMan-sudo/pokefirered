@@ -25,10 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Mt. Ember Exterior | Grass | 42 | 5% |
-| One Island Kindle Road | Grass | 40 | 1% |
+Not found in the wild in FireRed. Evolve Numel.
 
 ## Level-up moves
 

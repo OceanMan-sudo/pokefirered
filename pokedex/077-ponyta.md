@@ -27,6 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Mt. Ember Exterior | Grass | 38–39 | 20% |
+| One Island Kindle Road | Grass | 37–39 | 30% |
 | Route 17 | Grass | 24–26 | 20% |
 | Route 8 | Grass | 20–22 | 20% |
 | Safari Zone West | Grass | 26–29 | 20% |

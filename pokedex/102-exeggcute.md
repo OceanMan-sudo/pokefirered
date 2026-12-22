@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| One Island Treasure Beach | Grass | 37–39 | 20% |
 | Safari Zone Center | Grass | 27–29 | 20% |
 | Safari Zone North | Grass | 27–29 | 20% |
 

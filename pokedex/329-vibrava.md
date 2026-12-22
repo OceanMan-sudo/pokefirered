@@ -26,9 +26,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Mt. Ember Exterior | Grass | 36 | 5% |
+Not found in the wild in FireRed. Evolve Trapinch.
 
 ## Level-up moves
 

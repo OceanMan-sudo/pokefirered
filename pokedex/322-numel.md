@@ -25,10 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Mt. Ember Exterior | Grass | 30–33 | 40% |
-| One Island Kindle Road | Grass | 33–34 | 30% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

@@ -27,6 +27,9 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| One Island | Surfing | 37–39 | 20% |
+| One Island Kindle Road | Surfing | 37–39 | 20% |
+| One Island Treasure Beach | Surfing | 37–39 | 20% |
 | Route 19 | Surfing | 34–38 | 20% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |

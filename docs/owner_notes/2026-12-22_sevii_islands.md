@@ -18,25 +18,27 @@ Owner: the islands "suck" and he doesn't want to spend long on the first three. 
 
 ## Decided 22 December
 
-- Wild tables on Islands 1–3 and Mt. Ember become Generation 1–2, levels in the high 30s and low 40s. Drafts below.
+- Wild tables on Islands 1–3 and Mt. Ember become Generation 1–2, levels in the high 30s and low 40s. Islands 2 and 3 still to do.
 - MOLTRES will be a boss battle (sun for the whole fight, all stats raised). Built when we reach the summit.
 
-## Drafts waiting for the owner's OK
+## Wild tables and dialogue (approved and built 22 December, to test)
 
 Wild tables (level range, chance):
 
-| Area | Draft |
+| Area | Table |
 |---|---|
-| Treasure Beach | KRABBY 37–39 30%, EXEGGCUTE 37–39 20%, SANDSLASH 38–40 15%, PERSIAN 38–40 15%, KINGLER 40–41 14%, CHANSEY 40 6% |
+| Treasure Beach | KRABBY 37–39 30%, EXEGGCUTE 37–39 20%, MEOWTH 38–40 15%, PERSIAN 38–40 15%, KINGLER 40–41 14%, CORSOLA 40 6% (MEOWTH and CORSOLA are the owner's swaps) |
 | Kindle Road | PONYTA 37–39 30%, FEAROW 38–40 20%, PRIMEAPE 38–40 20%, HOUNDOUR 37–39 15%, RAPIDASH 41–42 9%, HOUNDOOM 41–42 6% |
 | Mt. Ember outside | GRAVELER 38–40 30%, PONYTA 38–39 20%, FEAROW 39–41 15%, MAGMAR 39–41 15%, RAPIDASH 41–42 14%, SKARMORY 40–42 6% |
 | Mt. Ember caves (all floors) | SLUGMA 37–39 30%, GRAVELER 38–40 20%, MACHOKE 39–41 15%, MAGCARGO 40–42 15%, MAROWAK 39–41 14%, ONIX 40–42 6% |
 | Surfing (One Island, Treasure Beach, Kindle Road) | TENTACOOL 37–40 40%, STARYU 37–39 20%, CORSOLA 37–39 20%, TENTACRUEL 39–42 15%, LANTURN 40–42 5% |
 | Rock Smash (Kindle Road, Mt. Ember) | GRAVELER 37–40 60%, SLUGMA 37–40 30%, MAGCARGO 40–42 10% |
 
+No wild spot left anywhere until Generation 3 returns after the Champion: ARON, CAMERUPT, CORPHISH, LOMBRE, LOTAD, MAKUHITA, MEDICHAM, MEDITITE, NUMEL, PELIPPER, SKITTY, SPOINK, TORKOAL, TRAPINCH, VIBRAVA, WINGULL. Fishing is unchanged (water sweep later).
+
 Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANTO for trades until BILL helps.
 
-| Who | Draft |
+| Who | Line |
 |---|---|
 | CELIO, first meeting | "It's running fine, but we're too remote out here. / The PCs reach your system, BILL, but my Network Machine can't link with KANTO for trades." |
 | Network Machine, before | "Network Machine / Link Level 0 / …Searching for a link with the KANTO region…" |

@@ -26,9 +26,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Mt. Ember Exterior | Grass | 33 | 10% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

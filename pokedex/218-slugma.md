@@ -27,16 +27,24 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Mt. Ember Ruby Path 1F | Grass | 29–35 | 30% |
-| Mt. Ember Ruby Path B1F | Grass | 29–35 | 30% |
-| Mt. Ember Ruby Path B1F Stairs | Grass | 29–35 | 30% |
-| Mt. Ember Ruby Path B2F | Grass | 29–35 | 30% |
-| Mt. Ember Ruby Path B2F Stairs | Grass | 29–35 | 30% |
-| Mt. Ember Ruby Path B3F | Grass | 29–35 | 30% |
-| Mt. Ember Ruby Path B3F | Rock Smash | 15–35 | 90% |
-| Mt. Ember Summit Path 1F | Grass | 29–35 | 30% |
-| Mt. Ember Summit Path 2F | Grass | 29–35 | 30% |
-| Mt. Ember Summit Path 3F | Grass | 29–35 | 30% |
+| Mt. Ember Exterior | Rock Smash | 37–40 | 30% |
+| Mt. Ember Ruby Path 1F | Grass | 37–39 | 30% |
+| Mt. Ember Ruby Path 1F | Rock Smash | 37–40 | 30% |
+| Mt. Ember Ruby Path B1F | Grass | 37–39 | 30% |
+| Mt. Ember Ruby Path B1F | Rock Smash | 37–40 | 30% |
+| Mt. Ember Ruby Path B1F Stairs | Grass | 37–39 | 30% |
+| Mt. Ember Ruby Path B1F Stairs | Rock Smash | 37–40 | 30% |
+| Mt. Ember Ruby Path B2F | Grass | 37–39 | 30% |
+| Mt. Ember Ruby Path B2F | Rock Smash | 37–40 | 30% |
+| Mt. Ember Ruby Path B2F Stairs | Grass | 37–39 | 30% |
+| Mt. Ember Ruby Path B2F Stairs | Rock Smash | 37–40 | 30% |
+| Mt. Ember Ruby Path B3F | Grass | 37–39 | 30% |
+| Mt. Ember Ruby Path B3F | Rock Smash | 37–40 | 30% |
+| Mt. Ember Summit Path 1F | Grass | 37–39 | 30% |
+| Mt. Ember Summit Path 2F | Grass | 37–39 | 30% |
+| Mt. Ember Summit Path 2F | Rock Smash | 37–40 | 30% |
+| Mt. Ember Summit Path 3F | Grass | 37–39 | 30% |
+| One Island Kindle Road | Rock Smash | 37–40 | 30% |
 | Pokémon Mansion 1F | Grass | 35–40 | 20% |
 | Pokémon Mansion 2F | Grass | 35–40 | 20% |
 | Pokémon Mansion 3F | Grass | 35–40 | 20% |
