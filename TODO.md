@@ -279,8 +279,6 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
-- [ ] Cinnabar Gym touch-ups (22 December, [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)): FREDDY and SASUKE's names, DEREK in the Suns question's room and SASUKE in the next, question 5 TM28/TOMBSTONY (NO), DEREK's new wording, BLAINE's MAGMAR 48 and ARCANINE 49, level cap 49 with 6 badges.
-- [ ] BILL's boat scene after beating BLAINE, outside: he walks off behind the new Battle House (owner: on the next run).
 - [ ] Team swaps (22 December): Silph Co. 2F JERRY (KABUTOPS), Rock Tunnel 1F LENNY (OMANYTE, KABUTO, new defeat line). Needs a save where they aren't beaten yet.
 - [ ] Cinnabar follow-ups elsewhere (22 December): Cerulean's Battle House sign reads itself when you walk up into it; the VERMILION lab worker (3, 5) has his new line.
 - [ ] TM17 PROTECT on Route 2 (17, 4), behind DIGLETT's CAVE: pick it up, leave and come back, it stays gone. On a save that hasn't collected them: HARD STONE in Rock Tunnel B1F (9, 2), MAGNET in the Power Plant (40, 22).

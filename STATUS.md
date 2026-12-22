@@ -1,16 +1,16 @@
 # STATUS.md — where things stand
 
-**Last updated:** 22 December 2026 (Cinnabar Gym tested). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 22 December 2026 (Cinnabar done, Sevii Islands next). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Cinnabar is done**: gym tested by the owner 22 December, small touch-ups to retest ([notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)) and BILL's boat scene on the owner's next run ([steps](TODO.md#waiting-to-be-tested)). Next: Sevii Islands 1–3. Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
+| Current focus | **Sevii Islands 1–3**, starting with One Island and Mt. Ember (waiting for the owner's plan). The owner's save is on One Island, after BLAINE (7 badges, cap 50). Cinnabar is finished: BILL's boat scene tested 22 December ([gym notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)). Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
 | Owner's team | Around **level 47–48** after Cinnabar (owner, 22 December). Use this for test teams and difficulty, and don't assume lower levels because he hasn't sent an update; ask if it matters |
 | Reminders | Owner's 13 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL, AUTO FAST SURF and TRICK and TAILWIND in the prize room (20 December) ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
-| Last finished | **Cinnabar Island** (Battle House, collector, Mansion, lab, clean-up): tested by the owner 22 December |
+| Last finished | **Cinnabar Island**, with the gym and BILL's boat scene: tested by the owner 22 December |
 
 ## Learnset progress
 
