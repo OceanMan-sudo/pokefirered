@@ -366,9 +366,7 @@ CeruleanCity_EventScript_GymSign::
 `
 
 script CeruleanBattleHouseSign {
-    lock
-    msgbox(format("CERULEAN CITY BATTLE HOUSE"))
-    release
+    msgbox("CERULEAN CITY BATTLE HOUSE", MSGBOX_SIGN)
     end
 }
 script CeruleanCity_EventScript_CityPlanningPicnicker {

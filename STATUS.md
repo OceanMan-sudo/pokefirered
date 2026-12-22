@@ -1,12 +1,12 @@
 # STATUS.md — where things stand
 
-**Last updated:** 21 December 2026 (Pokémon Mansion started). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 22 December 2026 (Cinnabar clean-up built). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **Seafoam Islands done** (21 December, all tested by the owner: wild tables, items, ARTICUNO boss battle with locked hail and its platform scene, four trainers; ZAPDOS's rain locked too; [CHANGELOG](CHANGELOG.md#still-to-test)). **Now: Cinnabar Island**, Battle House, FLAME ORB and TOXIC ORB done and tested (21 December). **Legends quest in the left house built 21 December, owner to test**. **Now: the Pokémon Mansion**: all doors open, statues out of order, MR. FUJI's diaries quest and new wild tables built (21 December; trainers and items finished the same night); **the Mansion is complete and tested, last touch-ups to retest**; **Cinnabar clean-up round built 21 December, owner to test** ([notes](docs/owner_notes/2026-12-21_cinnabar.md#clean-up-round-owners-lines-built-21-december-to-test)); still open: the ENIGMA BERRY lady's new lines, the SEEL "SEELOR" trade, then BLAINE and his gym ([notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)). BLAINE and his gym wait until the rest of Cinnabar is done (owner) ([TODO](TODO.md#next-up-version-1-in-play-order)). |
+| Current focus | **Seafoam Islands done** (21 December, all tested by the owner: wild tables, items, ARTICUNO boss battle with locked hail and its platform scene, four trainers; ZAPDOS's rain locked too; [CHANGELOG](CHANGELOG.md#still-to-test)). **Now: Cinnabar Island**, Battle House, FLAME ORB and TOXIC ORB done and tested (21 December). **Legends quest in the left house built 21 December, owner to test**. **Now: the Pokémon Mansion**: all doors open, statues out of order, MR. FUJI's diaries quest and new wild tables built (21 December; trainers and items finished the same night); **the Mansion is complete and tested, last touch-ups to retest**; **Cinnabar clean-up round built 21 December, owner to test** ([notes](docs/owner_notes/2026-12-21_cinnabar.md#clean-up-round-owners-lines-built-21-december-to-test)); still open: the SEEL "SEELOR" trade, then BLAINE and his gym ([notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)). BLAINE and his gym wait until the rest of Cinnabar is done (owner) ([TODO](TODO.md#next-up-version-1-in-play-order)). |
 | Reminders | Owner's 13 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Owner tested Route 21 and the Strange Cave (19 December): all good except POWER GEM, which had too few learners. Now 26 (Legends Z-A counts too, no regional forms), and the mimes no longer clap (owner's new lines). Owner retests POWER GEM and the new lines, plus DIVE BALL, AUTO FAST SURF and TRICK and TAILWIND in the prize room (20 December) ([steps](TODO.md#waiting-to-be-tested)); also still the Shadow Claw tutor and the boss music change. Still to test from Saffron: the pre-GIOVANNI Silph Co. check. |
 | Last finished | **Seafoam Islands** (wild Pokémon, items, ARTICUNO boss, trainers): tested by the owner 21 December |
@@ -23,8 +23,6 @@
 
 ## Waiting on the owner
 
-- **ENIGMA BERRY lady (Cinnabar):** new lines to agree, a subtle MISSINGNO. reference ([notes](docs/owner_notes/2026-12-21_cinnabar.md#waiting-on-the-owner)).
-- **VERMILION fossil worker:** his "much higher level" line is out of date now CINNABAR revives at 40 and VERMILION at 20.
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - BLAINE: ARCANINE raised to 50 for now (owner, 17 December), so the cap after SABRINA is 50; BLAINE is redone at Cinnabar. GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.

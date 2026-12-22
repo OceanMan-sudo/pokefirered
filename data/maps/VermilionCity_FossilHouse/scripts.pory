@@ -77,7 +77,7 @@ script FossilNerdVermilion {
 script FossilWorker {
     lock
     faceplayer
-    msgbox(format("While you can still restore your FOSSIL POKéMON on CINNABAR ISLAND, we here in VERMILION CITY are able to bring the POKéMON back at a much higher level! Now you can enjoy POKéMON like KABUTO or OMANYTE without needing to play catch-up! What's more, we've discovered ways to evolve these POKéMON at earlier levels. We hope you enjoy the results of our research!"))
+    msgbox(format("CINNABAR ISLAND may bring FOSSIL POKéMON back stronger, but we do it earlier! Now you can enjoy POKéMON like KABUTO or OMANYTE without needing to play catch-up! What's more, we've discovered ways to evolve these POKéMON at earlier levels. We hope you enjoy the results of our research!"))
     release
     end
 }

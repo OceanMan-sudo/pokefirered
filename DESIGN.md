@@ -469,7 +469,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Light Ball, for giving him a PIKACHU (caught for his daughter; she then keeps it beside her) | The balding man on Pewter Museum 2F |
 | Macho Brace | Celadon Vitamin House |
 | Nest Ball | Item ball in Fuchsia City |
-| Enigma Berry | A woman on Cinnabar Island |
+| Rare Candy (was an Enigma Berry until 22 December) | The old woman on the east shore of Cinnabar Island |
 | Exp. Share | Cerulean Battle House prize (then a Sitrus Berry for each visit you beat everyone again) |
 | Bright Powder | Saffron Battle House prize (then a Fresh Water for each visit you beat everyone again) |
 | Flame Orb | Cinnabar Battle House prize (then a Moomoo Milk for each visit you beat everyone again) |

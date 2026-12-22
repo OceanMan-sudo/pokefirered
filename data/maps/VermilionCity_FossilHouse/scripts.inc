@@ -254,18 +254,15 @@ FossilNerdVermilion_Text_0:
 
 FossilWorker_Text_0:
 # 80 "data/maps/VermilionCity_FossilHouse/scripts.pory"
-	.string "While you can still restore your\n"
-	.string "FOSSIL POKéMON on CINNABAR\l"
-	.string "ISLAND, we here in VERMILION CITY\l"
-	.string "are able to bring the POKéMON back\l"
-	.string "at a much higher level! Now you\l"
-	.string "can enjoy POKéMON like KABUTO or\l"
-	.string "OMANYTE without needing to play\l"
-	.string "catch-up! What's more, we've\l"
-	.string "discovered ways to evolve these\l"
-	.string "POKéMON at earlier levels. We hope\l"
-	.string "you enjoy the results of our\l"
-	.string "research!$"
+	.string "CINNABAR ISLAND may bring FOSSIL\n"
+	.string "POKéMON back stronger, but we do\l"
+	.string "it earlier! Now you can enjoy\l"
+	.string "POKéMON like KABUTO or OMANYTE\l"
+	.string "without needing to play catch-up!\l"
+	.string "What's more, we've discovered ways\l"
+	.string "to evolve these POKéMON at earlier\l"
+	.string "levels. We hope you enjoy the\l"
+	.string "results of our research!$"
 
 FossilerWorker2_Text_0:
 # 88 "data/maps/VermilionCity_FossilHouse/scripts.pory"

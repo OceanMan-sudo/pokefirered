@@ -381,20 +381,30 @@ script CinnabarPsyduck {
     end
 }
 
+# A quiet nod to MISSINGNO. and the item glitch (owner's lines, 21 December 2026). She looks out to sea until she
+# has finished her story. A new flag, so a save that already got her old ENIGMA BERRY sees the new scene.
 script OldWomanMissing {
     lock
-    if(!flag(FLAG_0x0B7))
-    {
-     msgbox(format("These shores hid a deep and powerful secret once upon a time. The younger folks won't know it, but... strange things used to happen when you ventured too closely. The sea itself seemed to remember something otherworldly, unnatural, like it wasn't meant to be seen. Some say it involved an old man, others said it involved infinity. But those who knew, knew there was something missing..."))
-         faceplayer
-        msgbox(format("Ah, excuse me! I've been rambling. Here, have this for listening to an old woman reminisce."))
-         giveitem(ITEM_ENIGMA_BERRY)
-	setflag(FLAG_0x0B7)
-         msgbox(format("A thing that doesn't change with time is the memory of younger days..."))
-         release
-         end}
-    else{
-         msgbox(format("Perhaps those missing numbers will return one day..."))
-     release
-     end}
+    if (flag(FLAG_GOT_CINNABAR_RARE_CANDY)) {
+        faceplayer
+        msgbox(format("The younger TRAINERS don't come looking anymore. I suppose the old stories have been forgotten.\pI do wonder, though, whether those things went missing from our world, or merely from our memory.", 200))
+        release
+        end
+    }
+    msgbox(format("When I was a little girl, there were peculiar things to be found along the eastern shore of CINNABAR.\pWord of them spread quietly among young TRAINERS. Some spoke of untold riches, others of POKéMON without names.\pI remember seeing something in those waters myself. Even then, I couldn't quite make sense of its shape.\pHow strange… I can picture that day so vividly, yet I cannot for the life of me remember its cry.", 200))
+    closemessage
+    faceplayer
+    delay(30)
+    msgbox(format("Ah, forgive me, dear. It's easy to get lost in memories at my age.\pHere, have this.", 200))
+    checkitemspace(ITEM_RARE_CANDY, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Oh, but your BAG is full. I'll hold on to it until you have room, dear.", 200))
+        release
+        end
+    }
+    giveitem(ITEM_RARE_CANDY)
+    setflag(FLAG_GOT_CINNABAR_RARE_CANDY)
+    msgbox(format("I've had these since that summer, you know. Somehow, I've never run out.", 200))
+    release
+    end
 }

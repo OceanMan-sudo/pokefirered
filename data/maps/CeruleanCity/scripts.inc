@@ -731,32 +731,28 @@ CeruleanCity_EventScript_GymSign::
 
 CeruleanBattleHouseSign::
 # 369 "data/maps/CeruleanCity/scripts.pory"
-	lock
-# 370 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanBattleHouseSign_Text_0
-# 371 "data/maps/CeruleanCity/scripts.pory"
-	release
+	msgbox CeruleanBattleHouseSign_Text_0, MSGBOX_SIGN
 	end
 
 
 CeruleanCity_EventScript_CityPlanningPicnicker::
-# 375 "data/maps/CeruleanCity/scripts.pory"
+# 373 "data/maps/CeruleanCity/scripts.pory"
 	msgbox CeruleanCity_EventScript_CityPlanningPicnicker_Text_0, MSGBOX_NPC
 	end
 
 
 CeruleanCity_EventScript_BerryCrushBoy::
-# 380 "data/maps/CeruleanCity/scripts.pory"
+# 378 "data/maps/CeruleanCity/scripts.pory"
 	msgbox CeruleanCity_EventScript_BerryCrushBoy_Text_0, MSGBOX_NPC
 	end
 
 
 CeruleanBattleHouseSign_Text_0:
-# 370 "data/maps/CeruleanCity/scripts.pory"
+# 369 "data/maps/CeruleanCity/scripts.pory"
 	.string "CERULEAN CITY BATTLE HOUSE$"
 
 CeruleanCity_EventScript_CityPlanningPicnicker_Text_0:
-# 375 "data/maps/CeruleanCity/scripts.pory"
+# 373 "data/maps/CeruleanCity/scripts.pory"
 	.string "It sure is strange that the only way\n"
 	.string "out of this town is by either\l"
 	.string "cutting that single bush over there\l"
@@ -765,7 +761,7 @@ CeruleanCity_EventScript_CityPlanningPicnicker_Text_0:
 	.string "have better city planning?$"
 
 CeruleanCity_EventScript_BerryCrushBoy_Text_0:
-# 380 "data/maps/CeruleanCity/scripts.pory"
+# 378 "data/maps/CeruleanCity/scripts.pory"
 	.string "They stopped BERRY CRUSHING for\n"
 	.string "good. I guess nobody was playing\l"
 	.string "it. The old man in that house still\l"

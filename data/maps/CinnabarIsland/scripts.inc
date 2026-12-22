@@ -746,30 +746,48 @@ CinnabarPsyduck::
 
 
 OldWomanMissing::
-# 385 "data/maps/CinnabarIsland/scripts.pory"
+# 387 "data/maps/CinnabarIsland/scripts.pory"
 	lock
-# 386 "data/maps/CinnabarIsland/scripts.pory"
-	goto_if_unset FLAG_0x0B7, OldWomanMissing_1
+# 388 "data/maps/CinnabarIsland/scripts.pory"
+	goto_if_set FLAG_GOT_CINNABAR_RARE_CANDY, OldWomanMissing_2
+# 394 "data/maps/CinnabarIsland/scripts.pory"
+	msgbox OldWomanMissing_Text_1
+# 395 "data/maps/CinnabarIsland/scripts.pory"
+	closemessage
+# 396 "data/maps/CinnabarIsland/scripts.pory"
+	faceplayer
 # 397 "data/maps/CinnabarIsland/scripts.pory"
-	msgbox OldWomanMissing_Text_3
+	delay 30
 # 398 "data/maps/CinnabarIsland/scripts.pory"
+	msgbox OldWomanMissing_Text_2
+# 399 "data/maps/CinnabarIsland/scripts.pory"
+	checkitemspace ITEM_RARE_CANDY, 1
+# 400 "data/maps/CinnabarIsland/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq OldWomanMissing_5
+# 405 "data/maps/CinnabarIsland/scripts.pory"
+	giveitem ITEM_RARE_CANDY
+# 406 "data/maps/CinnabarIsland/scripts.pory"
+	setflag FLAG_GOT_CINNABAR_RARE_CANDY
+# 407 "data/maps/CinnabarIsland/scripts.pory"
+	msgbox OldWomanMissing_Text_4
+# 408 "data/maps/CinnabarIsland/scripts.pory"
 	release
 	end
 
-OldWomanMissing_1:
-# 388 "data/maps/CinnabarIsland/scripts.pory"
-	msgbox OldWomanMissing_Text_0
+OldWomanMissing_2:
 # 389 "data/maps/CinnabarIsland/scripts.pory"
 	faceplayer
 # 390 "data/maps/CinnabarIsland/scripts.pory"
-	msgbox OldWomanMissing_Text_1
+	msgbox OldWomanMissing_Text_0
 # 391 "data/maps/CinnabarIsland/scripts.pory"
-	giveitem ITEM_ENIGMA_BERRY
-# 392 "data/maps/CinnabarIsland/scripts.pory"
-	setflag FLAG_0x0B7
-# 393 "data/maps/CinnabarIsland/scripts.pory"
-	msgbox OldWomanMissing_Text_2
-# 394 "data/maps/CinnabarIsland/scripts.pory"
+	release
+	end
+
+OldWomanMissing_5:
+# 401 "data/maps/CinnabarIsland/scripts.pory"
+	msgbox OldWomanMissing_Text_3
+# 402 "data/maps/CinnabarIsland/scripts.pory"
 	release
 	end
 
@@ -799,32 +817,44 @@ CinnabarPsyduck_Text_0:
 	.string "PSYDUCK: Psy yai yai!$"
 
 OldWomanMissing_Text_0:
-# 388 "data/maps/CinnabarIsland/scripts.pory"
-	.string "These shores hid a deep and powerful\n"
-	.string "secret once upon a time. The\l"
-	.string "younger folks won't know it, but...\l"
-	.string "strange things used to happen when\l"
-	.string "you ventured too closely. The sea\l"
-	.string "itself seemed to remember something\l"
-	.string "otherworldly, unnatural, like it\l"
-	.string "wasn't meant to be seen. Some say\l"
-	.string "it involved an old man, others said\l"
-	.string "it involved infinity. But those who\l"
-	.string "knew, knew there was something\l"
-	.string "missing...$"
+# 390 "data/maps/CinnabarIsland/scripts.pory"
+	.string "The younger TRAINERS don't come\n"
+	.string "looking anymore. I suppose the\l"
+	.string "old stories have been forgotten.\p"
+	.string "I do wonder, though, whether those\n"
+	.string "things went missing from our world,\l"
+	.string "or merely from our memory.$"
 
 OldWomanMissing_Text_1:
-# 390 "data/maps/CinnabarIsland/scripts.pory"
-	.string "Ah, excuse me! I've been rambling.\n"
-	.string "Here, have this for listening to an\l"
-	.string "old woman reminisce.$"
+# 394 "data/maps/CinnabarIsland/scripts.pory"
+	.string "When I was a little girl, there were\n"
+	.string "peculiar things to be found along\l"
+	.string "the eastern shore of CINNABAR.\p"
+	.string "Word of them spread quietly among\n"
+	.string "young TRAINERS. Some spoke of\l"
+	.string "untold riches, others of POKéMON\l"
+	.string "without names.\p"
+	.string "I remember seeing something in those\n"
+	.string "waters myself. Even then, I\l"
+	.string "couldn't quite make sense of its\l"
+	.string "shape.\p"
+	.string "How strange… I can picture that day\n"
+	.string "so vividly, yet I cannot for the\l"
+	.string "life of me remember its cry.$"
 
 OldWomanMissing_Text_2:
-# 393 "data/maps/CinnabarIsland/scripts.pory"
-	.string "A thing that doesn't change with time\n"
-	.string "is the memory of younger days...$"
+# 398 "data/maps/CinnabarIsland/scripts.pory"
+	.string "Ah, forgive me, dear. It's easy to\n"
+	.string "get lost in memories at my age.\p"
+	.string "Here, have this.$"
 
 OldWomanMissing_Text_3:
-# 397 "data/maps/CinnabarIsland/scripts.pory"
-	.string "Perhaps those missing numbers will\n"
-	.string "return one day...$"
+# 401 "data/maps/CinnabarIsland/scripts.pory"
+	.string "Oh, but your BAG is full. I'll hold\n"
+	.string "on to it until you have room, dear.$"
+
+OldWomanMissing_Text_4:
+# 407 "data/maps/CinnabarIsland/scripts.pory"
+	.string "I've had these since that summer,\n"
+	.string "you know. Somehow, I've never run\l"
+	.string "out.$"
