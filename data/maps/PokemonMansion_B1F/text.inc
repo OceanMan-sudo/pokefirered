@@ -1,13 +1,12 @@
 PokemonMansion_B1F_Text_LewisIntro::
-    .string "Uh-oh…\n"
-    .string "Where am I now?$"
+    .string ""You’ve been hit by…! You’ve been struck by…!$"
 
 PokemonMansion_B1F_Text_LewisDefeat::
-    .string "Awooh!$"
+    .string "A smooth criminal!$"
 
 PokemonMansion_B1F_Text_LewisPostBattle::
-    .string "You can find stuff lying around.\n"
-    .string "The residents must've left them.$"
+    .string "So [player] are you okay? Are you okay, [player]?$"
+$"
 
 PokemonMansion_B1F_Text_IvanIntro::
     .string "Who sent you?!\p"
