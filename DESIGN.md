@@ -535,7 +535,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Level | Who | Choosing moves | Sending out the next Pokémon |
 |---|---|---|---|
 | 1 Simple | Bug Catcher, Youngster, Lass, Camper, Picnicker, Twins, Tuber, Young Couple, Sis and Bro, Fisherman, Aroma Lady, Lady, Beauty, Painter, Pokémon Breeder, and any class not listed | Avoids moves that would do nothing, otherwise random | Team order |
-| 2 Knockout | Hiker, Super Nerd, Sailor, Biker, Cue Ball, Black Belt, Crush Girl, Crush Kin, Bird Keeper, Burglar, Channeler, Engineer, Gamer, Gentleman, Juggler, PokéManiac, Psychic, Rocker, Ruin Maniac, Scientist, Tamer, Team Rocket, Swimmers | Takes a knockout when it can and otherwise leans on its strongest attack. May still use status moves | Best matchup |
+| 2 Knockout | Hiker, Super Nerd, Sailor, Biker, Cue Ball, Black Belt, Crush Girl, Crush Kin, Bird Keeper, Burglar, Kindler, Channeler, Engineer, Gamer, Gentleman, Juggler, PokéManiac, Psychic, Rocker, Ruin Maniac, Scientist, Tamer, Team Rocket, Swimmers | Takes a knockout when it can and otherwise leans on its strongest attack. May still use status moves | Best matchup |
 | 3 Boss | Gym leaders, Elite Four, Champion, rival, Giovanni, Cooltrainer, Pokémon Ranger, Cool Couple | The above, plus weighing each move for the situation | Best matchup, with the last Pokémon in the team saved for last |
 
 - A trainer whose own settings in `trainers.h` are higher than the class keeps the higher level (two Team Rocket trainers are Level 3).

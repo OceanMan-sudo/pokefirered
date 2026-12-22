@@ -37,6 +37,8 @@ Every question's right answer is YES, except number 3, where both answers are wr
 
 Question 3 has a TRUE/FALSE menu (B does nothing). The first answer is always "Sorry! Bad call!" and a battle with RAMON, so that door only opens by beating him. Picking the other answer afterwards gives "That was also, somehow, wrong…". The last answer is kept in `VAR_TEMP_2`, so it is forgotten on leaving the gym.
 
-## KINDLER sprite
+## KINDLER AI and sprite
 
-Every KINDLER uses the FAT MAN sprite. KEVIN, TILL and JESSE already did; the Trainer Tower's KINDLER was changed from the ROCKER sprite (`src/trainer_tower.c`).
+KINDLERs battle at the knockout level (`src/data/trainer_ai_levels.h`), like the BURGLARs they replaced (owner, 22 December).
+
+Every KINDLER uses the FAT MAN sprite. KEVIN, TILL and JESSE already did; the Trainer Tower's KINDLER was changed from the ROCKER sprite (`src/trainer_tower.c`); the owner confirmed keeping it.
