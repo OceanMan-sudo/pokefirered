@@ -154,11 +154,12 @@ He walks in from the Bond Bridge side with his music, talks, gives a REVIVE and 
 - Claude played it in an emulator: all four squares, REVIVE received, no room for it, skipped after Route 22.
 - **Four Island after the Champion:** he acts surprised to see you in the SEVII ISLANDS. Owner will deal with it when we get there ([TODO](../../TODO.md#post-game-after-the-champion)).
 
-## Three Island houses (owner's ideas, 23 December: lines and poems waiting for his OK, not built)
+## Three Island houses (owner's ideas and OK, built 23 December, to test)
 
-- **The two locals stay** after LOSTELLE's rescue (they vanish today through `FLAG_RESCUED_LOSTELLE` in `ThreeIsland_OnTransition`; remove that and clear `FLAG_HIDE_THREE_ISLAND_ANTIBIKERS`). No conflict; the second one needs an after-rescue line. It also stops the FULL RESTORE being missed.
-- **House 5:** owner placed a CHANNELER at (7, 5), facing left (script still `NULL`). She says DROWZEE and HYPNO get a bad rap and hers wouldn't hurt a fly. A DROWZEE sits next to her at (7, 4), worried for LOSTELLE, happy after the rescue. New overworld sprite: it is on the Kanto sheet (project file `26794.png`), same pattern as DITTO.
-- **Bookcases:** a creepy HYPNO poem in LOSTELLE's house (0-1, 1), house 4 (1, 1) and house 5 (1, 1), the last two opening with "There's a faded poem here". Original poems, not the existing HYPNO's Lullaby text.
+- **The two locals stay** after LOSTELLE's rescue; the second says "You found LOSTELLE? Thank goodness! / First the BIKERS, and now this. / This island owes you a lot." Entering the town clears `FLAG_HIDE_THREE_ISLAND_ANTIBIKERS`.
+- **House 5:** the owner's CHANNELER (7, 5) and a new DROWZEE sprite (7, 4), worried before the rescue and happy after it.
+- **Bookcases** in LOSTELLE's house, house 4 and house 5 say "There's a faded poem here…". The owner types the rest himself at "(your lines here)" in each house's `text.inc` (`…_Text_Bookcase`). Claude doesn't write out those verses (an existing text by someone else).
+- Claude played it in an emulator: CHANNELER, DROWZEE (both versions), the second local, and house 5's bookcase with test lines.
 
 ## Asked, not yet answered
 

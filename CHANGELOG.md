@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Three Island houses (23 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** a CHANNELER and her DROWZEE (new sprite) in house 5, a faded poem in three bookcases (the owner adds the verses), and the two locals no longer vanish after LOSTELLE's rescue. *Not yet tested by the owner.*
 - **Rival on Three Island (23 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** after PAXTON he meets you on the way to Bond Bridge, talks about his SEVII detour, hints at the forest and gives a REVIVE; no battle. Also PAXTON's KOFFING (no EXPLOSION, SELF-DESTRUCT or DESTINY BOND) and JOY & MEG's BLISSEY have set moves. *Not yet tested by the owner.*
 - **Three Island (23 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** ten new teams at Lv 47–48 (were 34–39); Generation 1–2 wild tables on Bond Bridge, in Berry Forest and in the DUNSPARCE patch, whose encounter rate is 21 (was 1); LOSTELLE's HYPNO is Lv 50 with HEADBUTT, PSYCHIC, HYPNOSIS, DREAM EATER (was 30). *Not yet tested.*
 - **Kindle Road FISHERMAN and GIOVANNI's level (22 December, owner):** the FISHERMAN is back on his islet at (15, 25) as someone to talk to, not a trainer. GIOVANNI's ace RHYHORN is 55 (was 50) and the 7-badge cap 55, for testing until his gym is redone. CRUSH GIRL SHARON's speech no longer says "a long time ago" twice. *Not yet tested.*

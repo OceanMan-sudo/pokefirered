@@ -7,3 +7,8 @@ ThreeIsland_House1_Text_YoureAlwaysSoCool::
 ThreeIsland_House1_Text_RareRocksGemsDisplayed::
     .string "Rare rocks and gems are displayed.$"
 
+@ BOOKCASE: the owner's own lines go between the two .string lines below.
+ThreeIsland_House1_Text_Bookcase::
+    .string "There's a faded poem here…"
+@ (your lines here)
+    .string "$"

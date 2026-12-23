@@ -16,13 +16,9 @@ ThreeIsland_MapScripts::
 ThreeIsland_OnTransition::
 	setflag FLAG_TEMP_1 @ hides the rival until his scene
 	setworldmapflag FLAG_WORLD_MAP_THREE_ISLAND
-	call_if_set FLAG_RESCUED_LOSTELLE, ThreeIsland_EventScript_HideAntiBikers
+	clearflag FLAG_HIDE_THREE_ISLAND_ANTIBIKERS @ the two locals stay after the rescue (owner, 23 December 2026)
 	call_if_ge VAR_MAP_SCENE_THREE_ISLAND, 4, ThreeIsland_EventScript_SetAntiBikersMovementAfterBikers
 	end
-
-ThreeIsland_EventScript_HideAntiBikers::
-	setflag FLAG_HIDE_THREE_ISLAND_ANTIBIKERS
-	return
 
 ThreeIsland_EventScript_SetAntiBikersMovementAfterBikers::
 	setobjectmovementtype LOCALID_ANTIBIKER1, MOVEMENT_TYPE_LOOK_AROUND
@@ -140,7 +136,13 @@ ThreeIsland_EventScript_AntiBiker2::
 ThreeIsland_EventScript_AntiBiker2BikersGone::
 	applymovement LOCALID_ANTIBIKER2, Common_Movement_FacePlayer
 	waitmovement 0
+	goto_if_set FLAG_RESCUED_LOSTELLE, ThreeIsland_EventScript_AntiBiker2LostelleFound
 	msgbox ThreeIsland_Text_LostelleWentOffTowardsBondBridge
+	release
+	end
+
+ThreeIsland_EventScript_AntiBiker2LostelleFound::
+	msgbox ThreeIsland_Text_YouFoundLostelle
 	release
 	end
 

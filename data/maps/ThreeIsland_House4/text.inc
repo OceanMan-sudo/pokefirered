@@ -8,3 +8,8 @@ ThreeIsland_House4_Text_PapaKeepsLyingToMe::
     .string "Papa keeps lying to me, and won't\n"
     .string "let me go out and play!$"
 
+@ BOOKCASE: the owner's own lines go between the two .string lines below.
+ThreeIsland_House4_Text_Bookcase::
+    .string "There's a faded poem here…"
+@ (your lines here)
+    .string "$"

@@ -12,3 +12,7 @@ ThreeIsland_House1_EventScript_Lostelle::
 ThreeIsland_House1_EventScript_DisplayCase::
 	msgbox ThreeIsland_House1_Text_RareRocksGemsDisplayed, MSGBOX_SIGN
 	end
+
+ThreeIsland_House1_EventScript_Bookcase::
+	msgbox ThreeIsland_House1_Text_Bookcase, MSGBOX_SIGN
+	end

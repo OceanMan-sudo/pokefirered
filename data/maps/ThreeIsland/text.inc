@@ -201,3 +201,9 @@ ThreeIsland_Text_RivalNextStopLeague::
     .string "Well, I'm all warmed up.\p"
     .string "Next stop, the POKéMON LEAGUE!\n"
     .string "Smell ya!$"
+
+ThreeIsland_Text_YouFoundLostelle::
+    .string "You found LOSTELLE?\n"
+    .string "Thank goodness!\p"
+    .string "First the BIKERS, and now this.\p"
+    .string "This island owes you a lot.$"
