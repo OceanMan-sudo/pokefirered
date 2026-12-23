@@ -402,6 +402,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
   - Ability changer: switches a Pokémon to its other ability. Old man in his own house in Saffron City, 1,000 Game Corner coins (16 December).
   - Nature changer: asks which stat to raise and which to lower (the same stat twice gives a neutral nature). Only the nature changes; gender, shininess and ability stay.
   - Egg move tutor: teaches the egg moves of the Pokémon's first stage, through the relearner's menu. The EGG MOVE MANIAC (was the MOVE MANIAC) on Two Island, for 2 TINYMUSHROOMS or 1 BIG MUSHROOM (22 December).
+- **Cape Brink's OLD WOMAN** (Two Island) teaches FRENZY PLANT, BLAST BURN and HYDRO CANNON (power 200, were 150) any number of times to a max friendship VENUSAUR, CHARIZARD or BLASTOISE in the lead (22 December).
 - **Route rewards:** an NPC rewards beating every trainer on a route. Each teaches its move once:
   - Route 25: a Cooltrainer at the west end, beside the bottom bush by the hedge, teaches Icy Wind.
   - Route 8: OFFICER JENNY (with her GROWLITHE) near the Lavender end teaches Wild Charge once her five POLICEMEN on the route are beaten (other trainers do not count). She says how many are left. Shadow Claw is now taught by the Pokémon Tower 1F CHANNELER (below).

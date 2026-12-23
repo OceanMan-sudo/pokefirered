@@ -406,20 +406,17 @@ TwoIsland_CapeBrink_House_EventScript_StarterTutor::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
-	goto_if_set FLAG_LEARNED_ALL_MOVES_AT_CAPE_BRINK, CapeBrinkTutor_EventScript_TaughtAllMoves
-	goto_if_set FLAG_TEMP_2, CapeBrinkTutor_EventScript_MoveJustTaught
-	bufferleadmonspeciesname STR_VAR_1
-	msgbox Text_UltimateMoveThatMon
+	@ Repeatable: any max friendship starter in the lead that doesn't know its move yet
 	specialvar VAR_RESULT, CapeBrinkGetMoveToTeachLeadPokemon
 	goto_if_eq VAR_RESULT, FALSE, CapeBrinkTutor_EventScript_NoLeadStarter
 	copyvar VAR_0x8009, VAR_0x8005
+	bufferleadmonspeciesname STR_VAR_1
+	msgbox Text_UltimateMoveThatMon
 	call_if_eq VAR_FACING, DIR_NORTH, CapeBrinkTutor_EventScript_JumpInPlaceDown
 	call_if_eq VAR_FACING, DIR_SOUTH, CapeBrinkTutor_EventScript_JumpInPlaceUp
 	call_if_eq VAR_FACING, DIR_EAST, CapeBrinkTutor_EventScript_JumpInPlaceLeft
 	call_if_eq VAR_FACING, DIR_WEST, CapeBrinkTutor_EventScript_JumpInPlaceRight
 	msgbox Text_AllowMeToTeachMonUltimateMove, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CapeBrinkTutor_EventScript_DeclineMove
-	call EventScript_CanOnlyBeLearnedOnce
 	goto_if_eq VAR_RESULT, NO, CapeBrinkTutor_EventScript_DeclineMove
 	msgbox Text_LetMeConferUltimateMove
 	closemessage
@@ -445,7 +442,9 @@ CapeBrinkTutor_EventScript_TaughtAllMoves::
 CapeBrinkTutor_EventScript_TaughtMove::
 	copyvar VAR_0x8005, VAR_0x8009
 	specialvar VAR_RESULT, HasLearnedAllMovesFromCapeBrinkTutor
+	goto_if_set FLAG_LEARNED_ALL_MOVES_AT_CAPE_BRINK, CapeBrinkTutor_EventScript_TaughtMoveAgain
 	goto_if_eq VAR_RESULT, TRUE, CapeBrinkTutor_EventScript_LearnedAllMoves
+CapeBrinkTutor_EventScript_TaughtMoveAgain::
 	msgbox Text_TaughtMove
 	setflag FLAG_TEMP_2
 	release
@@ -454,6 +453,7 @@ CapeBrinkTutor_EventScript_TaughtMove::
 CapeBrinkTutor_EventScript_LearnedAllMoves::
 	msgbox Text_PassedOnEverythingIKnow
 	setflag FLAG_LEARNED_ALL_MOVES_AT_CAPE_BRINK
+	setflag FLAG_TEMP_2
 	release
 	end
 
@@ -489,6 +489,10 @@ CapeBrinkTutor_EventScript_DeclineMove::
 	end
 
 CapeBrinkTutor_EventScript_NoLeadStarter::
+	goto_if_set FLAG_TEMP_2, CapeBrinkTutor_EventScript_MoveJustTaught
+	goto_if_set FLAG_LEARNED_ALL_MOVES_AT_CAPE_BRINK, CapeBrinkTutor_EventScript_TaughtAllMoves
+	bufferleadmonspeciesname STR_VAR_1
+	msgbox Text_UltimateMoveThatMon
 	msgbox Text_JustMistaken
 	release
 	end

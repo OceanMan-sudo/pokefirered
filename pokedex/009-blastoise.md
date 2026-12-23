@@ -99,7 +99,7 @@ Not found in the wild in FireRed. Evolve Wartortle.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
-| Hydro Cannon | Water | Special | 150 | 90 | Two Island, Cape Brink |
+| Hydro Cannon | Water | Special | 200 | 90 | Two Island, Cape Brink |
 
 ## Egg moves
 

@@ -310,8 +310,8 @@ Made by `python3 dev_scripts/move_list.py` from `src/data/battle_moves.h`, the m
 | HYPER VOICE | Normal | 90 | 100 | The user lets loose a horribly loud shout with the power to damage. |
 | POISON FANG | Poison | 50 | 100 | The foe is bitten with toxic fangs. It may also badly poison the foe. (30% chance) |
 | CRUSH CLAW | Normal | 75 | 95 | The foe is attacked with sharp claws. It may also lower the foe's DEFENSE. (50% chance) |
-| BLAST BURN | Fire | 150 | 90 | The foe is hit with a huge explosion. The user can't move on the next turn. |
-| HYDRO CANNON | Water | 150 | 90 | The foe is hit with a watery cannon. The user can't move on the next turn. |
+| BLAST BURN | Fire | 200 | 90 | The foe is hit with a huge explosion. The user can't move on the next turn. |
+| HYDRO CANNON | Water | 200 | 90 | The foe is hit with a watery cannon. The user can't move on the next turn. |
 | METEOR MASH | Steel | 100 | 90 | The foe is hit with a hard, fast punch. It may also raise the user's ATTACK. (20% chance) |
 | ASTONISH | Ghost | 30 | 100 | An attack using a startling shout. It also may make the foe flinch. (30% chance) |
 | WEATHER BALL | Normal | 50 | 100 | An attack that varies in power and type depending on the weather. |
@@ -341,7 +341,7 @@ Made by `python3 dev_scripts/move_list.py` from `src/data/battle_moves.h`, the m
 | BLOCK | Normal | — | 100 | The user blocks the foe's way with arms spread wide to prevent escape. |
 | HOWL | Normal | — | — | The user howls to raise its spirit and boost its ATTACK stat. |
 | DRAGON CLAW | Dragon | 80 | 100 | Sharp, huge claws hook and slash the foe quickly and with great power. |
-| FRENZY PLANT | Grass | 150 | 90 | The foe is hit with an enormous branch. The user can't move on the next turn. |
+| FRENZY PLANT | Grass | 200 | 90 | The foe is hit with an enormous branch. The user can't move on the next turn. |
 | BULK UP | Fighting | — | — | The user bulks up its body to boost both its ATTACK and DEFENSE stats. |
 | BOUNCE | Flying | 85 | 85 | The user bounces on the foe on the 2nd turn. It may paralyze the foe. (30% chance) |
 | MUD SHOT | Ground | 55 | 95 | The user attacks by hurling mud. It also reduces the foe's SPEED. |
@@ -410,7 +410,7 @@ Made by `python3 dev_scripts/move_list.py` from `src/data/battle_moves.h`, the m
 
 Compared with the original FireRed (commit `539ed3616`, where the hack split from pret/pokefirered). Changes made only in battle code, without touching a move's data or description, don't show up here.
 
-### Changed moves (65)
+### Changed moves (68)
 
 | Move | Changes |
 |---|---|
@@ -473,10 +473,13 @@ Compared with the original FireRed (commit `539ed3616`, where the hack split fro
 | NATURE POWER | accuracy — → 95 |
 | SNATCH | now copied by MIRROR MOVE |
 | BLAZE KICK | power 85 → 95; accuracy 90 → 100 |
+| BLAST BURN | power 150 → 200 |
+| HYDRO CANNON | power 150 → 200 |
 | METEOR MASH | accuracy 85 → 90 |
 | SKY UPPERCUT | accuracy 90 → 95 |
 | BULLET SEED | power 10 → 25 |
 | ICICLE SPEAR | power 10 → 30 |
+| FRENZY PLANT | power 150 → 200 |
 | LEAF BLADE | power 70 → 90 |
 | ROCK BLAST | accuracy 80 → 90 |
 

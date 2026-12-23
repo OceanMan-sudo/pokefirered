@@ -106,6 +106,7 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 - **Cape Brink grass:** FURRET 37–39 30%, PARAS 38–40 20%, LEDIAN 37–39 20%, PARASECT 39–41 15%, JUMPLUFF 40–41 9%, SUDOWOODO 40–42 6%. PARAS and PARASECT can hold mushrooms for the tutor.
 - **Cape Brink surfing:** PSYDUCK 37–40 80%, GOLDUCK 39–42 20%. Fishing unchanged (water sweep later).
 - No wild spot left there until Generation 3 returns: POOCHYENA, MIGHTYENA, ZIGZAGOON, LINOONE, TAILLOW, SWELLOW.
+- **Cape Brink's OLD WOMAN** (owner): teaches FRENZY PLANT, BLAST BURN and HYDRO CANNON any number of times, free; still needs VENUSAUR, CHARIZARD or BLASTOISE in the lead at max friendship. The three moves are power 200 (were 150). Her "no regrets" line plays the first time all three have been taught.
 - **Market stall stays as it is** (owner: "kinda fun like that").
 - **Joyful GAME CORNER minigames:** owner wants to rework them later ([TODO](../../TODO.md#to-discuss-later)).
 
