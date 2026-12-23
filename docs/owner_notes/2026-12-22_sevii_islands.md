@@ -162,6 +162,16 @@ He walks in from the Bond Bridge side with his music, talks, gives a REVIVE and 
 - **Bookcases** in LOSTELLE's house, house 4 and house 5: "There's a faded poem here…" and then the owner's own lines, which he typed into each house's `text.inc` (`…_Text_Bookcase`); Claude only added the text box codes. Reading one plays the Lavender Town theme (`MUS_LAVENDER`), then the island music fades back in (owner, 23 December; checked in an emulator).
 - Claude played it in an emulator: CHANNELER, DROWZEE (both versions), the second local and all three bookcases.
 
+## Island music (owner approved, built 23 December)
+
+| Where | Song | Was |
+|---|---|---|
+| One, Two, Three Island towns, houses, harbors | `MUS_SEVII_45` | `MUS_SEVII_123` (an exact copy of Pewter City) |
+| Four, Five Island towns, houses, harbors, Resort Gorgeous house | `MUS_SEVII_67` (as Six and Seven) | `MUS_SEVII_45` |
+| Kindle Road, Treasure Beach, Cape Brink, Bond Bridge, Three Island Port | `MUS_SEVII_ROUTE` | `MUS_ROUTE3` |
+
+Unchanged: Mt. Ember, Berry Forest, Dunsparce Tunnel, Ember Spa, GAME CORNER, POKéMON CENTERS, MARTS. `MUS_SEVII_123` is now unused, so its slot is free for a custom song.
+
 ## Asked, not yet answered
 
 - What replaces the post-game Rockets (see TODO, post-game).

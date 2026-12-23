@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Sevii Islands music (23 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** One to Three Island play Sevii 45, Four and Five play Sevii 67, and the first three islands' routes play the Sevii route theme, instead of Kanto songs. *Not yet tested by the owner.*
 - **Three Island test fixes (23 December):** the three bookcase poems play the Lavender Town theme; FULL RESTORE man no longer repeats forever (BUG-23); BIKER GOONS and PAXTON one level lower (46–47); the two locals leave after the FULL RESTORE; prospector's first-meeting line. *Not yet retested by the owner.*
 - **Three Island houses (23 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** a CHANNELER and her DROWZEE (new sprite) in house 5, a faded poem in three bookcases (owner's lines), and the two locals no longer vanish after LOSTELLE's rescue. *Not yet tested by the owner.*
 - **Rival on Three Island (23 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** after PAXTON he meets you on the way to Bond Bridge, talks about his SEVII detour, hints at the forest and gives a REVIVE; no battle. Also PAXTON's KOFFING (no EXPLOSION, SELF-DESTRUCT or DESTINY BOND) and JOY & MEG's BLISSEY have set moves. *Not yet tested by the owner.*
