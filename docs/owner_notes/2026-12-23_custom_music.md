@@ -24,7 +24,7 @@ All eight MIDIs are in `dev_scripts/music/source/`. `dev_scripts/music/arrange.p
 | JANINE | HGSS Gym Battle Johto |
 | Battle Houses, as room music (Claude's suggestion; he said to try it) | HGSS Pokeathlon |
 
-Routes 16 to 18 stay as they are. Not picked: Cerulean Cave, Routes 9 and 10.
+The FireRed gym leader and Elite Four theme stays: he likes it (owner, 23 December). Routes 16 to 18 stay as they are. Not picked: Cerulean Cave, Routes 9 and 10.
 
 ## Ideas sent 23 December
 
