@@ -17,12 +17,14 @@
 #include "teachy_tv.h"
 #include "pokemon_storage_system.h"
 #include "party_menu.h"
+#include "pokemon_icon.h"
 #include "data.h"
 #include "scanline_effect.h"
 #include "strings.h"
 #include "menu_indicators.h"
 #include "constants/items.h"
 #include "constants/songs.h"
+#include "constants/species.h"
 #include "constants/quest_log.h"
 
 // Any item in the TM Case with nonzero importance is considered an HM
@@ -72,6 +74,14 @@ enum {
 
 #define TAG_DISC 400
 
+// The left panel holds the party's icons, in two rows of three, instead of the original case and disc.
+// Its background is made 4 tiles wider for them, which moves the list to the right.
+// The TEACHY TV's TM Case keeps the original layout.
+#define SHOW_PARTY_ICONS (sTMCaseStaticResources.menuType != TMCASE_POKEDUDE)
+#define PANEL_EXTRA_WIDTH 4
+#define PARTY_ICON_X 17
+#define PARTY_ICON_Y 46
+
 #define DISC_HIDDEN 0xFF // When no TM/HM is selected, hide the disc sprite
 
 enum {
@@ -103,7 +113,8 @@ static EWRAM_DATA struct {
     const u8 * menuActionIndices;
     u8 numMenuActions;
     s16 seqId;
-    u8 unused[8];
+    u8 partyIconSpriteIds[PARTY_SIZE];
+    u8 unused[2];
 } * sTMCaseDynamicResources = NULL;
 
 // Save the player's bag state when the Pokedude's bag is being shown
@@ -180,6 +191,9 @@ static void SetDiscSpritePosition(struct Sprite *sprite, u8 tmIdx);
 static void SwapDisc(u8 spriteId, u16 itemId);
 static void SpriteCB_SwapDisc(struct Sprite *sprite);
 static void LoadDiscTypePalettes(void);
+static void WidenLeftPanel(u16 *tilemap);
+static void CreatePartyIcons(void);
+static void UpdatePartyIcons(u16 itemId);
 
 static const struct BgTemplate sBGTemplates[] = {
     {
@@ -244,9 +258,9 @@ static const u8 sTextColors[][3] = {
 static const struct WindowTemplate sWindowTemplates[] = {
     [WIN_LIST] = {
         .bg = 0,
-        .tilemapLeft = 10,
+        .tilemapLeft = 10 + PANEL_EXTRA_WIDTH,
         .tilemapTop = 1,
-        .width = 19,
+        .width = 15,
         .height = 10,
         .paletteNum = 15,
         .baseBlock = 0x081
@@ -271,7 +285,7 @@ static const struct WindowTemplate sWindowTemplates[] = {
     },
     [WIN_TITLE] = {
         .bg = 0,
-        .tilemapLeft = 0,
+        .tilemapLeft = PANEL_EXTRA_WIDTH / 2,
         .tilemapTop = 1,
         .width = 10,
         .height = 2,
@@ -548,7 +562,15 @@ static bool8 DoSetUpTMCaseUI(void)
         gMain.state++;
         break;
     case 16:
-        sTMCaseDynamicResources->discSpriteId = CreateDiscSprite(BagGetItemIdByPocketPosition(POCKET_TM_CASE, sTMCaseStaticResources.scrollOffset + sTMCaseStaticResources.selectedRow));
+        if (SHOW_PARTY_ICONS)
+        {
+            CreatePartyIcons();
+            UpdatePartyIcons(BagGetItemIdByPocketPosition(POCKET_TM_CASE, sTMCaseStaticResources.scrollOffset + sTMCaseStaticResources.selectedRow));
+        }
+        else
+        {
+            sTMCaseDynamicResources->discSpriteId = CreateDiscSprite(BagGetItemIdByPocketPosition(POCKET_TM_CASE, sTMCaseStaticResources.scrollOffset + sTMCaseStaticResources.selectedRow));
+        }
         gMain.state++;
         break;
     case 17:
@@ -608,11 +630,17 @@ static bool8 HandleLoadTMCaseGraphicsAndPalettes(void)
         if (FreeTempTileDataBuffersIfPossible() != TRUE)
         {
             LZDecompressWram(gTMCaseMenu_Tilemap, sTilemapBuffer);
+            if (SHOW_PARTY_ICONS)
+                WidenLeftPanel(sTilemapBuffer);
             sTMCaseDynamicResources->seqId++;
         }
         break;
     case 2:
-        LZDecompressWram(gTMCase_Tilemap, GetBgTilemapBuffer(1));
+        // This tilemap is only the drawing of the case
+        if (SHOW_PARTY_ICONS)
+            memset(GetBgTilemapBuffer(1), 0, BG_SCREEN_SIZE);
+        else
+            LZDecompressWram(gTMCase_Tilemap, GetBgTilemapBuffer(1));
         sTMCaseDynamicResources->seqId++;
         break;
     case 3:
@@ -710,7 +738,10 @@ static void List_MoveCursorFunc(s32 itemIndex, bool8 onInit, struct ListMenu *li
     if (onInit != TRUE)
     {
         PlaySE(SE_SELECT);
-        SwapDisc(sTMCaseDynamicResources->discSpriteId, itemId);
+        if (SHOW_PARTY_ICONS)
+            UpdatePartyIcons(itemId);
+        else
+            SwapDisc(sTMCaseDynamicResources->discSpriteId, itemId);
     }
     PrintDescription(itemIndex);
     PrintMoveInfo(itemId);
@@ -767,7 +798,7 @@ static void PrintListCursorAtRow(u8 y, u8 colorIdx)
 static void CreateListScrollArrows(void)
 {
     sTMCaseDynamicResources->scrollArrowsTaskId = AddScrollIndicatorArrowPairParameterized(SCROLL_ARROW_UP,
-                                                                                           160, 8, 88,
+                                                                                           SHOW_PARTY_ICONS ? 172 : 160, 8, 88,
                                                                                            sTMCaseDynamicResources->numTMs - sTMCaseDynamicResources->maxTMsShown + 1,
                                                                                            TAG_SCROLL_ARROW, TAG_SCROLL_ARROW,
                                                                                            &sTMCaseStaticResources.scrollOffset);
@@ -846,6 +877,8 @@ static void TMCaseSetup_UpdateVisualMenuOffset(void)
 
 static void DestroyTMCaseBuffers(void)
 {
+    SetGpuReg(REG_OFFSET_BLDCNT, 0); // used by the see-through party icons
+    SetGpuReg(REG_OFFSET_BLDALPHA, 0);
     if (sTMCaseDynamicResources != NULL)
         Free(sTMCaseDynamicResources);
     if (sTilemapBuffer != NULL)
@@ -1451,6 +1484,11 @@ static void InitWindowTemplatesAndPals(void)
     ListMenuLoadStdPalAt(BG_PLTT_ID(12), 1);
     for (i = 0; i < ARRAY_COUNT(sWindowTemplates) - 1; i++)
         FillWindowPixelBuffer(i, 0x00);
+    if (!SHOW_PARTY_ICONS)
+    {
+        SetWindowAttribute(WIN_LIST, WINDOW_TILEMAP_LEFT, 10);
+        SetWindowAttribute(WIN_TITLE, WINDOW_TILEMAP_LEFT, 0);
+    }
     PutWindowTilemap(WIN_LIST);
     PutWindowTilemap(WIN_DESCRIPTION);
     PutWindowTilemap(WIN_TITLE);
@@ -1692,4 +1730,74 @@ static void LoadDiscTypePalettes(void)
     spritePalette.data = sTMSpritePaletteBuffer + NUM_DISC_COLORS;
     spritePalette.tag = TAG_DISC;
     LoadSpritePalette(&spritePalette);
+}
+
+// Repeats a column of the panel's background and slides everything to its right over
+static void WidenLeftPanel(u16 *tilemap)
+{
+    s32 x, y;
+
+    for (y = 0; y < 12; y++)
+    {
+        for (x = 28; x >= 5 + PANEL_EXTRA_WIDTH; x--) // column 29 is the right margin
+            tilemap[y * 32 + x] = tilemap[y * 32 + x - PANEL_EXTRA_WIDTH];
+        for (; x >= 5; x--)
+            tilemap[y * 32 + x] = tilemap[y * 32 + 4];
+    }
+}
+
+#define ICON_ANIM_BOUNCE 1
+#define ICON_ANIM_STILL  4
+
+static void CreatePartyIcons(void)
+{
+    u32 i;
+
+    LoadMonIconPalettes();
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (i < gPlayerPartyCount)
+            sTMCaseDynamicResources->partyIconSpriteIds[i] = CreateMonIcon(GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG),
+                                                                           SpriteCB_MonIcon,
+                                                                           PARTY_ICON_X + (i % 3) * 32,
+                                                                           PARTY_ICON_Y + (i / 3) * 31,
+                                                                           i,
+                                                                           GetMonData(&gPlayerParty[i], MON_DATA_PERSONALITY),
+                                                                           TRUE);
+        else
+            sTMCaseDynamicResources->partyIconSpriteIds[i] = MAX_SPRITES;
+    }
+    // Lets sprites in blend mode show the panel behind them
+    SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT2_BG2);
+    SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(6, 10));
+}
+
+// Shows who can learn the selected TM or HM: bouncing = can learn it,
+// solid but still = already knows it, see-through = can't learn it.
+static void UpdatePartyIcons(u16 itemId)
+{
+    u32 i;
+    u8 anim, objMode;
+    struct Sprite *sprite;
+    struct Pokemon *mon;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (sTMCaseDynamicResources->partyIconSpriteIds[i] == MAX_SPRITES)
+            continue;
+
+        mon = &gPlayerParty[i];
+        anim = ICON_ANIM_STILL;
+        objMode = ST_OAM_OBJ_NORMAL;
+        if (itemId != ITEM_NONE) // ITEM_NONE is CLOSE
+        {
+            if (GetMonData(mon, MON_DATA_IS_EGG) || !CanMonLearnTMHM(mon, itemId - ITEM_TM01))
+                objMode = ST_OAM_OBJ_BLEND;
+            else if (!MonKnowsMove(mon, ItemIdToBattleMoveId(itemId)))
+                anim = ICON_ANIM_BOUNCE;
+        }
+        sprite = &gSprites[sTMCaseDynamicResources->partyIconSpriteIds[i]];
+        sprite->oam.objMode = objMode;
+        SetPartyHPBarSprite(sprite, anim); // despite its name, sets a Pokémon icon's animation
+    }
 }
