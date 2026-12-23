@@ -30,8 +30,8 @@ ThreeIsland_House5_Text_DrowzeeHappy::
 
 ThreeIsland_House5_Text_Bookcase::
     .string "There's a faded poem here…"
-    .string "\pDo not wail and do not weep.\n"
-    .string "It is time for you to go to sleep.\p"
-    .string "Little children, you were not clever.\n"
-    .string "Now you will stay with me forever."
+    .string "\pOh, little children, please don't cry.\n"
+    .string "HYPNO wouldn't hurt a fly.\p"
+    .string "Be free to frolic, be free to play.\n"
+    .string "Come with me to my cave to stay!"
     .string "$"

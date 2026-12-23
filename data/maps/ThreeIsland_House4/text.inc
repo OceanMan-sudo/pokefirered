@@ -10,8 +10,8 @@ ThreeIsland_House4_Text_PapaKeepsLyingToMe::
 
 ThreeIsland_House4_Text_Bookcase::
     .string "There's a faded poem here…"
-    .string "\pOh, little children, please don't cry.\n"
-    .string "Hypno wouldn't hurt a fly.\p"
-    .string "Be free to frolic, be free to play.\n"
-    .string "Come with me to my cave to stay!"
+    .string "\pDo not wail and do not weep.\n"
+    .string "It is time for you to go to sleep.\p"
+    .string "Little children, you were not clever.\n"
+    .string "Now you will stay with me forever."
     .string "$"

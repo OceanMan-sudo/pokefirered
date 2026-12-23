@@ -12,5 +12,5 @@ ThreeIsland_House1_Text_Bookcase::
     .string "\pCome little children, come with me.\n"
     .string "Safe and happy, you will be.\p"
     .string "Away from home, now let us run.\n"
-    .string "With Hypno, you'll have so much fun!"
+    .string "With HYPNO, you'll have so much fun!"
     .string "$"
