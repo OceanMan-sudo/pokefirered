@@ -10,8 +10,8 @@ ThreeIsland_House1_Text_RareRocksGemsDisplayed::
 @ BOOKCASE: the owner's own lines go between the two .string lines below.
 ThreeIsland_House1_Text_Bookcase::
     .string "There's a faded poem here…"
-@ Do not wail and do not weep.
-It is time for you to go to sleep.
-Little children, you were not clever.
-Now you will stay with me forever.
+@ Come little children, come with me.
+Safe and happy, you will be.
+Away from home, now let us run.
+With Hypno, you'll have so much fun!
     .string "$"

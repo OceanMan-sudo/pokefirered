@@ -11,5 +11,8 @@ ThreeIsland_House4_Text_PapaKeepsLyingToMe::
 @ BOOKCASE: the owner's own lines go between the two .string lines below.
 ThreeIsland_House4_Text_Bookcase::
     .string "There's a faded poem here…"
-@ (your lines here)
+@ Oh, little children, please don't cry.
+Hypno wouldn't hurt a fly.
+Be free to frolic, be free to play.
+Come with me to my cave to stay!
     .string "$"
