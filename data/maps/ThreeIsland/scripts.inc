@@ -7,15 +7,17 @@
 .equ LOCALID_BIKER4, 6
 .equ LOCALID_BIKER5, 8
 .equ LOCALID_BIKER6, 14
+.equ LOCALID_RIVAL, 15
 
 ThreeIsland_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, ThreeIsland_OnTransition
 	.byte 0
 
 ThreeIsland_OnTransition::
+	setflag FLAG_TEMP_1 @ hides the rival until his scene
 	setworldmapflag FLAG_WORLD_MAP_THREE_ISLAND
 	call_if_set FLAG_RESCUED_LOSTELLE, ThreeIsland_EventScript_HideAntiBikers
-	call_if_eq VAR_MAP_SCENE_THREE_ISLAND, 4, ThreeIsland_EventScript_SetAntiBikersMovementAfterBikers
+	call_if_ge VAR_MAP_SCENE_THREE_ISLAND, 4, ThreeIsland_EventScript_SetAntiBikersMovementAfterBikers
 	end
 
 ThreeIsland_EventScript_HideAntiBikers::
@@ -37,7 +39,7 @@ ThreeIsland_EventScript_Biker::
 ThreeIsland_EventScript_AntiBiker1::
 	lock
 	goto_if_set FLAG_GOT_FULL_RESTORE_FROM_THREE_ISLAND_DEFENDER, ThreeIsland_EventScript_AntiBiker1GotFullRestore
-	goto_if_eq VAR_MAP_SCENE_THREE_ISLAND, 4, ThreeIsland_EventScript_GiveFullRestore
+	goto_if_ge VAR_MAP_SCENE_THREE_ISLAND, 4, ThreeIsland_EventScript_GiveFullRestore
 	setvar VAR_TEMP_1, 0
 	call ThreeIsland_EventScript_BikerArgumentScene
 	release
@@ -129,7 +131,7 @@ ThreeIsland_EventScript_PlayerFaceAntiBiker::
 
 ThreeIsland_EventScript_AntiBiker2::
 	lock
-	goto_if_eq VAR_MAP_SCENE_THREE_ISLAND, 4, ThreeIsland_EventScript_AntiBiker2BikersGone
+	goto_if_ge VAR_MAP_SCENE_THREE_ISLAND, 4, ThreeIsland_EventScript_AntiBiker2BikersGone
 	setvar VAR_TEMP_1, 1
 	call ThreeIsland_EventScript_BikerArgumentScene
 	release
@@ -394,3 +396,137 @@ ThreeIsland_EventScript_IslandSign::
 ThreeIsland_EventScript_Biker6::
 	msgbox ThreeIsland_Text_IslandBelongsToUs, MSGBOX_NPC
 	end
+
+@ The rival's detour (owner, 23 December 2026): once, on the way to Bond Bridge after PAXTON. No battle.
+@ VAR_MAP_SCENE_THREE_ISLAND: 4 = PAXTON beaten, 5 = scene done or skipped. Skipped after the late
+@ Route 22 battle or the Champion (the player can turn BILL down and come here later).
+ThreeIsland_EventScript_RivalTrigger1::
+	lockall
+	setvar VAR_TEMP_1, 1
+	goto ThreeIsland_EventScript_RivalScene
+	end
+
+ThreeIsland_EventScript_RivalTrigger2::
+	lockall
+	setvar VAR_TEMP_1, 2
+	setobjectxyperm LOCALID_RIVAL, 0, 11
+	goto ThreeIsland_EventScript_RivalScene
+	end
+
+ThreeIsland_EventScript_RivalTrigger3::
+	lockall
+	setvar VAR_TEMP_1, 3
+	setobjectxyperm LOCALID_RIVAL, 1, 11
+	goto ThreeIsland_EventScript_RivalScene
+	end
+
+ThreeIsland_EventScript_RivalTrigger4::
+	lockall
+	setvar VAR_TEMP_1, 4
+	setobjectxyperm LOCALID_RIVAL, 2, 11
+	goto ThreeIsland_EventScript_RivalScene
+	end
+
+ThreeIsland_EventScript_RivalScene::
+	goto_if_ge VAR_MAP_SCENE_ROUTE22, 4, ThreeIsland_EventScript_SkipRivalScene
+	goto_if_set FLAG_SYS_GAME_CLEAR, ThreeIsland_EventScript_SkipRivalScene
+	textcolor NPC_TEXT_COLOR_MALE
+	playbgm MUS_ENCOUNTER_RIVAL, 0
+	addobject LOCALID_RIVAL
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_RIVAL, ThreeIsland_Movement_RivalApproach
+	waitmovement 0
+	delay 6
+	msgbox ThreeIsland_Text_RivalIntro
+	checkitemspace ITEM_REVIVE
+	goto_if_eq VAR_RESULT, FALSE, ThreeIsland_EventScript_RivalNoRoomForRevive
+	giveitem ITEM_REVIVE
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox ThreeIsland_Text_RivalWhenYourMonsFaint
+	goto ThreeIsland_EventScript_RivalLeaves
+	end
+
+ThreeIsland_EventScript_RivalNoRoomForRevive::
+	msgbox ThreeIsland_Text_RivalYourBagIsFull
+	goto ThreeIsland_EventScript_RivalLeaves
+	end
+
+ThreeIsland_EventScript_RivalLeaves::
+	msgbox ThreeIsland_Text_RivalNextStopLeague
+	closemessage
+	delay 10
+	playbgm MUS_RIVAL_EXIT, 0
+	call_if_le VAR_TEMP_1, 3, ThreeIsland_EventScript_RivalExitRight
+	call_if_eq VAR_TEMP_1, 4, ThreeIsland_EventScript_RivalExitLeft
+	fadedefaultbgm
+	removeobject LOCALID_RIVAL
+	setvar VAR_MAP_SCENE_THREE_ISLAND, 5
+	releaseall
+	end
+
+ThreeIsland_EventScript_SkipRivalScene::
+	setvar VAR_MAP_SCENE_THREE_ISLAND, 5
+	releaseall
+	end
+
+ThreeIsland_EventScript_RivalExitRight::
+	applymovement LOCALID_RIVAL, ThreeIsland_Movement_RivalExitRight
+	applymovement OBJ_EVENT_ID_PLAYER, ThreeIsland_Movement_PlayerWatchRivalRight
+	waitmovement 0
+	return
+
+ThreeIsland_EventScript_RivalExitLeft::
+	applymovement LOCALID_RIVAL, ThreeIsland_Movement_RivalExitLeft
+	applymovement OBJ_EVENT_ID_PLAYER, ThreeIsland_Movement_PlayerWatchRivalLeft
+	waitmovement 0
+	return
+
+ThreeIsland_Movement_RivalApproach::
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_in_place_faster_down
+	step_end
+
+ThreeIsland_Movement_RivalExitRight::
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+ThreeIsland_Movement_RivalExitLeft::
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+ThreeIsland_Movement_PlayerWatchRivalRight::
+	delay_16
+	delay_16
+	walk_in_place_faster_right
+	delay_16
+	walk_in_place_faster_down
+	step_end
+
+ThreeIsland_Movement_PlayerWatchRivalLeft::
+	delay_16
+	delay_16
+	walk_in_place_faster_left
+	delay_16
+	walk_in_place_faster_down
+	step_end

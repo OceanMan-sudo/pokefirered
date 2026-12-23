@@ -189,7 +189,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, tested; post-Champion rematches wait); wild tables redone 22 December (Lv 37–42, tested; fishing waits for the water sweep) | ✅ | ✅ | ✅ |
 | Mt. Ember | Teams redone 22 December (Lv 47–48, tested; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, tested); MOLTRES boss battle built 22 December (tested); DIRE HIT ball became TM50 OVERHEAT (22 December, tested) | ✅ | ✅ | ✅ |
 | Two Island | Cape Brink wild table redone 22 December (Lv 37–42, tested; fishing waits for the water sweep); MOVE MANIAC became the egg move tutor (tested) | ✅ | ✅ | — |
-| Three Island | Teams redone 23 December (Lv 47–48, to test; post-Champion rematches wait); wild tables redone 23 December (Lv 37–42, to test; fishing waits for the water sweep); rival event drafted | ☐ | ✅ | ✅ |
+| Three Island | Teams redone 23 December (Lv 47–48, to test; post-Champion rematches wait); wild tables redone 23 December (Lv 37–42, to test; fishing waits for the water sweep); rival scene built, to test | ☐ | ✅ | ✅ |
 | Viridian Gym | Teams changed 0/9, Lv 37–50; GIOVANNI's team is unchanged | ☐ | — | ☐ |
 
 ### Part 7: the League
@@ -269,6 +269,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Callable pay phones** | Owner, 6 December: the pay phones (Celadon Dept. Store 1F and others) call NPCs |
 | **Area catch rewards** | Owner, 1 December: catching every Pokémon in an area's wild tables earns a reward (the Safari challenge's SHINY CHARM is the first; the DEXNAV's CAUGHT count already tracks it) |
 | **Rework the post-game Sevii Islands** | Owner finds them boring (28 November). Includes the Four Island Day Care (shares storage with Route 5's) |
+| **Four Island rival line** | He says "What are you doing here in the SEVII ISLANDS?" but now meets you on Three Island first (owner, 23 December: change it when we get there) |
 | **Replace the post-game Rocket quest** | Owner, 22 December: remove the Rockets from the post-game entirely; a different quest follows the same beats (story not chosen yet). Rockets are on Mt. Ember (RUBY), Icefall Cave, Five Island Meadow, the Rocket Warehouse and Outcast Island. The new quest must still give RUBY and SAPPHIRE, or whatever replaces them: CELIO's Hoenn link and the wonder trade's third tier depend on that mission |
 | **One Island and Mt. Ember rematch teams** | The post-Champion ones still use the old species ([list](docs/owner_notes/2026-12-22_sevii_islands.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |

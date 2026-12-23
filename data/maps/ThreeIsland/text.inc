@@ -165,3 +165,39 @@ ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
 ThreeIsland_Text_Doduo::
     .string "DODUO: Gigiih!$"
 
+ThreeIsland_Text_RivalIntro::
+    .string "{RIVAL}: Hey! {PLAYER}!\p"
+    .string "What are you doing all the way\n"
+    .string "out here?\p"
+    .string "Don't tell me you're copying me!\p"
+    .string "I was heading for the POKéMON\n"
+    .string "LEAGUE, but I figured the ELITE\l"
+    .string "FOUR could wait.\p"
+    .string "So I took a detour around the\n"
+    .string "SEVII ISLANDS to fill up my\l"
+    .string "POKéDEX!\p"
+    .string "I've caught so many POKéMON out\n"
+    .string "here, I've lost count!\p"
+    .string "How about you?\p"
+    .string "…That's it?\n"
+    .string "Wow. I almost feel bad for you.\p"
+    .string "Oh, and watch out in that forest.\n"
+    .string "Something in there kept staring\l"
+    .string "at me.\p"
+    .string "Not that I was scared or anything!\p"
+    .string "Actually, here.\n"
+    .string "You're going to need this.$"
+
+ThreeIsland_Text_RivalWhenYourMonsFaint::
+    .string "That's for when your POKéMON\n"
+    .string "faint.\p"
+    .string "Notice I said “when”!$"
+
+ThreeIsland_Text_RivalYourBagIsFull::
+    .string "Your BAG's full?\n"
+    .string "I can't even insult you properly!$"
+
+ThreeIsland_Text_RivalNextStopLeague::
+    .string "Well, I'm all warmed up.\p"
+    .string "Next stop, the POKéMON LEAGUE!\n"
+    .string "Smell ya!$"
