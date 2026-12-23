@@ -31,5 +31,8 @@ ThreeIsland_House5_Text_DrowzeeHappy::
 @ BOOKCASE: the owner's own lines go between the two .string lines below.
 ThreeIsland_House5_Text_Bookcase::
     .string "There's a faded poem here…"
-@ (your lines here)
+@ Do not wail and do not weep.
+It is time for you to go to sleep.
+Little children, you were not clever.
+Now you will stay with me forever.
     .string "$"
