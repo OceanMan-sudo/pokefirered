@@ -53,4 +53,4 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM47 | STEEL WING | Safari Zone North (item ball) | STEEL WING | Safari Zone North (item ball) |
 | TM48 | X SCISSOR | Route 15 (given or found (script)) | SKILL SWAP | Route 12 (item ball) |
 | TM49 | DARK PULSE | Rocket Hideout B4F (item ball) | SNATCH | Rocket Hideout B4F (item ball) |
-| TM50 | OVERHEAT | Victory Road 3F (item ball) | OVERHEAT | Victory Road 3F (item ball) |
+| TM50 | OVERHEAT | Mt Ember Exterior (item ball); Victory Road 3F (item ball) | OVERHEAT | Victory Road 3F (item ball) |

@@ -123,7 +123,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM47 | STEEL WING | Safari Zone North (item ball) |
 | TM48 | X SCISSOR | Route 15 (given or found (script)) |
 | TM49 | DARK PULSE | Rocket Hideout B4F (item ball) |
-| TM50 | OVERHEAT | Victory Road 3F (item ball) |
+| TM50 | OVERHEAT | Mt Ember Exterior (item ball); Victory Road 3F (item ball) |
 
 ## Planned (kept by hand)
 

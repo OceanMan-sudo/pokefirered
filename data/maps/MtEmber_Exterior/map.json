@@ -292,8 +292,8 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "MtEmber_Exterior_EventScript_ItemDireHit",
-      "flag": "FLAG_HIDE_MT_EMBER_EXTERIOR_DIRE_HIT"
+      "script": "MtEmber_Exterior_EventScript_ItemTM50",
+      "flag": "FLAG_HIDE_MT_EMBER_EXTERIOR_TM50"
     }
   ],
   "warp_events": [

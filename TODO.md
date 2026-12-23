@@ -87,7 +87,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - **Trainer slots.** 7 numbers are unused (761–767; 748–752 belong to the dropped LIN KUEI battles and could be reused), and about 130 existing entries (mostly Ruby/Sapphire leftovers) are not referred to by name anywhere, so could be reused after checking each. Going past 768 needs new save space for the extra "defeated" flags; simply raising `MAX_TRAINERS_COUNT` would shift the badge flags and break saves.
 - **Move tutor slots.** 29 of 32 tutor numbers are in use, and 3 of those (Counter, Soft-Boiled, Dream Eater) were removed and can be reused, so 6 are free for the post-game tutor moves. The Route 13 BEAUTY (Seed Bomb's old tutor) needs a new prize. The original Four Island (Body Slam) and Seven Island (Swords Dance) tutors need new roles when their islands come up.
 - **Permanent Cut trees** (owner, 1 December): choose case by case which other "significant or in the way" trees stay cut, to save flags (45 trees in all; Cerulean's and Vermilion Gym's are done).
-- **Battle items to phase out** (owner, 1 December; useless with no Bag in trainer battles). Still in the game (checked 20 December): item balls on Victory Road 2F (GUARD SPEC.) and Mt. Ember (DIRE HIT); customers' tips in the Lavender and Cinnabar Marts. Swap each as its area comes up.
+- **Battle items to phase out** (owner, 1 December; useless with no Bag in trainer battles). Still in the game (checked 20 December): item ball on Victory Road 2F (GUARD SPEC.; Mt. Ember's DIRE HIT became TM50 on 22 December); customers' tips in the Lavender and Cinnabar Marts. Swap each as its area comes up.
 - **Water encounter plans** (owner, 12 December): MANTINE on a water route (done: Route 21), GIRAFARIG in the Safari Zone (done), STARYU as an earlier fishing encounter.
 
 ## Phases 1–5 (done apart from these)
@@ -186,7 +186,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, to test; post-Champion rematches wait); wild tables redone 22 December (Lv 37–42, to test; fishing waits for the water sweep) | ☐ | ✅ | ☐ |
-| Mt. Ember | Teams redone 22 December (Lv 47–48, to test; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, to test); MOLTRES boss battle built 22 December (to test); DIRE HIT ball | ☐ | ✅ | ☐ |
+| Mt. Ember | Teams redone 22 December (Lv 47–48, to test; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, to test); MOLTRES boss battle built 22 December (to test); DIRE HIT ball became TM50 OVERHEAT (22 December, to test) | ☐ | ✅ | ☐ |
 | Two Island | Wild tables changed 1/1, Lv 30–40 | ☐ | ☐ | — |
 | Three Island | Teams changed 0/10, Lv 34–39; wild tables changed 3/3, Lv 5–44 | ☐ | ☐ | ☐ |
 | Viridian Gym | Teams changed 0/9, Lv 37–50; GIOVANNI's team is unchanged | ☐ | — | ☐ |
@@ -196,7 +196,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | Route 23 | Wild tables changed 1/1, Lv 32–44 | ☐ | ☐ | — |
-| Victory Road | Teams changed 0/12, Lv 40–48; wild tables changed 3/3, Lv 33–55; GUARD SPEC. ball on 2F | ☐ | ☐ | ☐ |
+| Victory Road | Teams changed 0/12, Lv 40–48; wild tables changed 3/3, Lv 33–55; GUARD SPEC. ball on 2F; **replace the TM50 OVERHEAT ball on 3F** (owner, 22 December: OVERHEAT is now on Mt. Ember) | ☐ | ☐ | ☐ |
 | Indigo Plateau and League | Teams changed 0/8, Lv 51–72 (includes rematch teams); Champion fight | ☐ | — | ☐ |
 
 ### Part 8: after the Champion

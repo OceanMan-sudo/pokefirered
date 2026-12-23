@@ -82,12 +82,14 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 - Claude played it in an emulator: scene, sun message, RAIN DANCE failing, worn down to 1 HP, caught, let go (NO), and running after a faint. Not played: coming back after the Hall of Fame (same script as the other two birds).
 - **Hits very hard:** SOLAR BEAM knocked out a level 47 NIDOKING and LAPRAS in one hit, took half of a level 47 ARCANINE (74 of 151) and 142 HP from a level 62 BLASTOISE. By the damage formula FLAMETHROWER in sun should do the same to anything that doesn't resist fire. Easy ways to tone it down: drop SOLAR BEAM, or lower the level.
 
-## Items (listed for the owner 22 December; no changes yet)
+## Items (listed for the owner 22 December)
+
+**Done:** Mt. Ember's DIRE HIT ball (48, 20) is now TM50 OVERHEAT (owner). Victory Road 3F still has its TM50 too, to be replaced when we get there.
 
 - Treasure Beach (all hidden, renewable): STARDUST x2, PEARL x2, ULTRA BALL x2, STAR PIECE, BIG PEARL.
 - Kindle Road: ETHER (15, 70), MAX REPEL (17, 103), CARBOS (18, 114). Ember Spa: HM06.
 - Mt. Ember: ULTRA BALL (13, 6), FIRE STONE (38, 10), DIRE HIT (48, 20); hidden FIRE STONE (18, 17), ULTRA BALL (8, 30).
-- Suggested: DIRE HIT becomes THICK CLUB (MAROWAK is now in the caves), MAX REPEL becomes STICK (SHEA's FARFETCH'D), the hidden FIRE STONE something else, since there are two.
+- Suggested, no answer yet: MAX REPEL becomes STICK (SHEA's FARFETCH'D), the hidden FIRE STONE a RARE CANDY or NUGGET, since there are two. THICK CLUB also still has no home (MAROWAK is in the caves).
 - Kindle Road and Mt. Ember are optional until CELIO's RUBY quest after the Champion.
 
 ## Asked, not yet answered

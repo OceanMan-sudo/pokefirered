@@ -625,8 +625,8 @@ MtEmber_Exterior_EventScript_ItemFireStone::
 	finditem ITEM_FIRE_STONE
 	end
 
-MtEmber_Exterior_EventScript_ItemDireHit::
-	finditem ITEM_DIRE_HIT
+MtEmber_Exterior_EventScript_ItemTM50::
+	finditem ITEM_TM50
 	end
 
 FourIsland_IcefallCave_1F_EventScript_ItemUltraBall::
