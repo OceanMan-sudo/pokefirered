@@ -23,7 +23,6 @@ PIANO, EP_LOW, EP_HIGH, GLOCK, XYLO, BELL, ORGAN = 1, 4, 5, 9, 13, 14, 17
 NYLON, OVERDRIVE, DIST_HIGH, FINGER_BASS, FRETLESS, SYNTH_BASS = 24, 29, 30, 33, 35, 38
 PIZZ, HARP, TIMPANI, STRINGS, CHOIR = 45, 46, 47, 48, 52
 TRUMPET, TUBA, HORN, DIST_LOW, OBOE, FLUTE = 56, 58, 60, 62, 68, 73
-SOFT_STRINGS, SOFT_HORN = 49, 61          # swell in instead of hitting at once
 SQUARE1, SQUARE2, WAVE = 80, 81, 87     # Game Boy channels: one note at a time each
 HAT_OPEN, HAT_CLOSED = 126, 127         # Game Boy noise channel
 KICK, SNARE, STICK, CRASH = 36, 38, 37, 49
@@ -55,19 +54,6 @@ SONGS = {
         ([3], SQUARE2, 52, 84, {'top': 1, 'after': 24}),
         ([12], GLOCK, 64, 40, {}),
         ('HATS', {5: {'*': CLOSED}, 6: {42: CLOSED, 44: CLOSED, 46: OPEN, 51: CLOSED}}, 90, 64),
-    ]),
-    'mus_bw_vs_legendary': ('BW_Legendary.mid', [
-        ([7], SOFT_HORN, 28, 80, {}),  # a quiet echo of the horn part below
-        ([2], SYNTH_BASS, 80, 64, {}),
-        ('KIT', {10: {24: KICK, 25: KICK, 27: SNARE, 43: 43, 45: 45, 51: CRASH, 52: 52, 20: CRASH, 21: CRASH, 22: CRASH},
-                 8: {54: STICK}}, 78, 64),
-        ([6], SOFT_HORN, 74, 52, {}),
-        ([0], SQUARE1, 58, 40, {'top': 1}),
-        ([1], SQUARE2, 58, 88, {'top': 1}),
-        ([3], CHOIR, 84, 64, {}),
-        ([5], SOFT_STRINGS, 64, 64, {}),
-        ([11], TIMPANI, 56, 72, {}),
-        ('HATS', {10: {26: CLOSED}}, 84, 64),
     ]),
     'mus_psmd_dark_matter': ('PMD_Sky_Second_Dark_Matter_Battle.mid', [
         ([0], STRINGS, 114, 64, {}),

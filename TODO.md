@@ -283,8 +283,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
-- [ ] Seven new songs (23 December). Battles with the debug menu (hold B, press SELECT; BATTLE > LEGENDARY): MEWTWO, LUGIA, HO-OH. JANINE in Fuchsia after the Champion. Rooms: Seafoam, Victory Road, Saffron, a Battle House (room music; its battles keep the trainer theme). Use a copy of the save: the option brings caught legendaries back.
-- [ ] Team Rocket battle music (23 December): fight any Rocket (or use the debug menu). The new theme plays, loops cleanly after about a minute, and move sounds and cries are still clear. A normal trainer still has the old theme.
+- [ ] LUGIA and HO-OH play MEWTWO's new song (23 December): debug menu, BATTLE > LEGENDARY.
 - [ ] Team swaps (22 December): Silph Co. 2F JERRY (KABUTOPS), Rock Tunnel 1F LENNY (OMANYTE, KABUTO, new defeat line). Needs a save where they aren't beaten yet.
 - [ ] Cinnabar follow-ups elsewhere (22 December): Cerulean's Battle House sign reads itself when you walk up into it; the VERMILION lab worker (3, 5) has his new line.
 - [ ] TM17 PROTECT on Route 2 (17, 4), behind DIGLETT's CAVE: pick it up, leave and come back, it stays gone. On a save that hasn't collected them: HARD STONE in Rock Tunnel B1F (9, 2), MAGNET in the Power Plant (40, 22).

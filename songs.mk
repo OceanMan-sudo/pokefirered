@@ -834,9 +834,6 @@ $(MID_SUBDIR)/mus_hg_vs_rocket.s: %.s: %.mid
 $(MID_SUBDIR)/mus_hg_vs_gym_leader_johto.s: %.s: %.mid
 	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V116
 
-$(MID_SUBDIR)/mus_bw_vs_legendary.s: %.s: %.mid
-	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V119
-
 $(MID_SUBDIR)/mus_psmd_dark_matter.s: %.s: %.mid
 	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V127
 

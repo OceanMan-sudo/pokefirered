@@ -356,12 +356,11 @@
 // Added songs (dev_scripts/music/arrange.py)
 #define MUS_HG_VS_ROCKET          347
 #define MUS_HG_VS_GYM_LEADER_JOHTO 348
-#define MUS_BW_VS_LEGENDARY       349
-#define MUS_PSMD_DARK_MATTER      350
-#define MUS_PMD_MT_FREEZE         351
-#define MUS_RSE_VICTORY_ROAD      352
-#define MUS_HG_GOLDENROD          353
-#define MUS_HG_POKEATHLON         354
+#define MUS_PSMD_DARK_MATTER      349
+#define MUS_PMD_MT_FREEZE         350
+#define MUS_RSE_VICTORY_ROAD      351
+#define MUS_HG_GOLDENROD          352
+#define MUS_HG_POKEATHLON         353
 
 #define MUS_NONE                    0xFFFF
 

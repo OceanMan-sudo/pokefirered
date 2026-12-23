@@ -363,6 +363,8 @@ void StartLegendaryBattle(void)
     switch (species)
     {
     case SPECIES_MEWTWO:
+    case SPECIES_LUGIA:
+    case SPECIES_HO_OH: // add new box legends here
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_PSMD_DARK_MATTER);
         break;
     case SPECIES_DEOXYS:
@@ -372,10 +374,6 @@ void StartLegendaryBattle(void)
     case SPECIES_ARTICUNO:
     case SPECIES_ZAPDOS:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_VS_LEGEND);
-        break;
-    case SPECIES_HO_OH:
-    case SPECIES_LUGIA: // add new box legends here
-        CreateBattleStartTask(B_TRANSITION_BLUR, MUS_BW_VS_LEGENDARY);
         break;
     default:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RS_VS_TRAINER);
