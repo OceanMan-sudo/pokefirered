@@ -12,3 +12,7 @@ OneIsland_KindleRoad_EventScript_EmberSpaSign::
 OneIsland_KindleRoad_EventScript_Man::
 	msgbox OneIsland_KindleRoad_Text_MyWeddingIsNextMonth, MSGBOX_NPC
 	end
+
+OneIsland_KindleRoad_EventScript_Fisherman::
+	msgbox OneIsland_KindleRoad_Text_QuietLittleIsland, MSGBOX_NPC
+	end

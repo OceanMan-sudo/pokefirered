@@ -8,6 +8,10 @@ Owner: the islands "suck" and he doesn't want to spend long on the first three. 
 - **One Island YOUNGSTER:** owner's lines ("Ah, the SEVII ISLANDS! Nobody's favorite part of the adventure…"). Moved from (25, 11), which was past the map's edge, to (10, 12) by the west house, wandering one square. People on a map only load once the player crosses onto it, so anyone in view of the east edge (columns 16 and up) or the south edge (rows 14 and down) pops in; this spot is out of view from both.
 - **PC boxes stay on for the whole Sevii trip** (owner: "no reason to disable it"): nothing sets or checks `FLAG_SYS_PC_STORAGE_DISABLED` any more (Three Island's port still clears it), so a save that already has it set works too.
 
+## Tested by the owner, 22 December
+
+Everything on One Island, Mt. Ember and Two Island below works (MOLTRES went down in one hit, so it isn't too strong). Still to see: the "linked with KANTO" lines (after LOSTELLE's rescue), BILL back in his cottage, and MOLTRES returning after the Hall of Fame.
+
 ## Quest order, as the scripts stand
 
 1. BLAINE beaten, BILL takes you to One Island: CELIO, METEORITE, TRI-PASS. (FireRed turned PC boxes off here; removed 22 December.)
@@ -68,7 +72,7 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 | CRUSH GIRL JOCELYN | MACHAMP 48 |
 | RANGER LOGAN | TAUROS 47 (REST, THRASH, TAKE DOWN, OUTRAGE), EXEGGUTOR 47 (PSYCHIC, GIGA DRAIN, EGG BOMB, HYPNOSIS) |
 
-- FISHERMAN TOMMY removed (map and VS SEEKER list; his script stays unused in `data/scripts/trainers.inc`). Fighting trainers keep BLACK BELT.
+- FISHERMAN TOMMY removed as a trainer (map and VS SEEKER list; his script stays unused in `data/scripts/trainers.inc`); back on his islet at (15, 25) as a plain FISHERMAN who enjoys the quiet (owner, lines by Claude). Fighting trainers keep BLACK BELT.
 - **Post-Champion rematch teams are not updated yet** (owner: post-game fights wait until after the Champion): FINN_2; SHARON, TANYA, SHEA, HUGH and MIK & KIA _2 and _3.
 - The two Mt. Ember Rockets are untouched (after the Champion only).
 
@@ -112,6 +116,7 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 
 ## Asked, not yet answered
 
+- SHARON says "a long time ago" twice. Suggested first line: "There used to be a kid who trained here before challenging the ELITE FOUR."
 - Trainers on Islands 2 and 3 are still 33–40: new teams when we get there.
 - What replaces the post-game Rockets (see TODO, post-game).
 - Three Island's BIKER sprites (owner dislikes them): CYCLISTS instead?

@@ -15,7 +15,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 3. **Cinnabar Island** (the legends house first; BLAINE and his gym last, once the rest of Cinnabar is done: owner, 21 December): ~~redo BLAINE and his gym~~ (tested 22 December; [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)), ~~the Battle House~~ ✅ (tested 21 December), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), ~~the legends quest in the left house~~ ✅ ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), ~~a POKéMON LAB NPC who mentions the collector looking for the birds~~ ✅ (21 December), ~~the SEEL "SEELOR" trade~~ ✅ (now STEELIX "THUMPER" for a SKARMORY, 22 December), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
 4. **Pokémon Mansion** (started 21 December, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)): ~~all doors open~~ and ~~MR. FUJI's diaries quest~~ and ~~encounters~~, ~~trainers~~ and ~~items~~: ✅ done and tested 21 December (last touch-ups to retest).
 5. **Sevii Islands 1–3** (One Island, Mt. Ember, Two Island, Three Island): started 22 December ([notes](docs/owner_notes/2026-12-22_sevii_islands.md)).
-6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 50, from FireRed's team).
+6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 55: his ace RHYHORN was raised from 50 on 22 December for testing only).
 7. **Route 23, Victory Road, the League**: Elite Four, the second Route 22 rival fight and the Champion (all still FireRed's).
 8. **Water sweep** (owner, 1 December): every GOOD ROD, SUPER ROD and surfing table in one pass, including MANTINE, GIRAFARIG and STARYU plans below. Surfing is already done for Routes 19–21 and the Fuchsia pond; fishing is still open everywhere except the OLD ROD.
 9. **Lavender Town full revisit** (planned after Route 8 and Celadon; only the first changes are done).
@@ -77,7 +77,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 
 ### Waiting on the owner
 - ~~**TM homes**~~ ✅ TM13, TM24 and TM35 come from the Cinnabar legends house (21 December).
-- ~~**Egg move tutor's home**~~ ✅ Two Island's MOVE MANIAC (owner, built 22 December, to test, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)).
+- ~~**Egg move tutor's home**~~ ✅ Two Island's MOVE MANIAC (owner, tested 22 December, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)).
 - **Silph Co. product lab:** items, or move tutors instead? (owner unsure, 17 December; [notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 
 ### To discuss later
@@ -186,9 +186,9 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, to test; post-Champion rematches wait); wild tables redone 22 December (Lv 37–42, to test; fishing waits for the water sweep) | ☐ | ✅ | ☐ |
-| Mt. Ember | Teams redone 22 December (Lv 47–48, to test; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, to test); MOLTRES boss battle built 22 December (to test); DIRE HIT ball became TM50 OVERHEAT (22 December, to test) | ☐ | ✅ | ☐ |
-| Two Island | Cape Brink wild table redone 22 December (Lv 37–42, to test; fishing waits for the water sweep); MOVE MANIAC became the egg move tutor (to test) | ☐ | ✅ | — |
+| One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, tested; post-Champion rematches wait); wild tables redone 22 December (Lv 37–42, tested; fishing waits for the water sweep) | ✅ | ✅ | ✅ |
+| Mt. Ember | Teams redone 22 December (Lv 47–48, tested; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, tested); MOLTRES boss battle built 22 December (tested); DIRE HIT ball became TM50 OVERHEAT (22 December, tested) | ✅ | ✅ | ✅ |
+| Two Island | Cape Brink wild table redone 22 December (Lv 37–42, tested; fishing waits for the water sweep); MOVE MANIAC became the egg move tutor (tested) | ✅ | ✅ | — |
 | Three Island | Teams changed 0/10, Lv 34–39; wild tables changed 3/3, Lv 5–44 | ☐ | ☐ | ☐ |
 | Viridian Gym | Teams changed 0/9, Lv 37–50; GIOVANNI's team is unchanged | ☐ | — | ☐ |
 

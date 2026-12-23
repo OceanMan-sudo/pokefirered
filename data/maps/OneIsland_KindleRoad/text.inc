@@ -189,3 +189,12 @@ OneIsland_KindleRoad_Text_MyWeddingIsNextMonth::
     .string "Anyway, I hope you're enjoying the\n"
     .string "adventure.\p"
     .string "I certainly enjoyed working on it!$"
+
+OneIsland_KindleRoad_Text_QuietLittleIsland::
+    .string "Shh… You'll scare the fish.\p"
+    .string "I used to fish off the docks in\n"
+    .string "VERMILION CITY. Way too noisy.\p"
+    .string "Out here, it's just me, my ROD, and\n"
+    .string "this quiet little island.\p"
+    .string "I haven't had a single bite all day.\p"
+    .string "…It's perfect.$"
