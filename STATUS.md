@@ -31,6 +31,7 @@
 
 ## Suggested and not yet answered
 
+- **QoL ideas** (23 December, he asked for some that keep FireRed's feel): swap a catch into a full party, faster EXP and HP bars, SELECT to reorder the party, item descriptions on first pickup, simpler fishing, FLY from the TOWN MAP, poison stops at 1 HP outside battle. Borderline: move effectiveness in the FIGHT menu.
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 - Pewter Museum: Steven Stone is a post-game reminder in TODO.md (the old helper-NPC home suggestion is out of date: the helpers all have homes now).
