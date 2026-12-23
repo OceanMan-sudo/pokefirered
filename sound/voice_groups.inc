@@ -8123,7 +8123,7 @@ voicegroup191:: @ for the added songs (dev_scripts/music/arrange.py)
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_harp, 255, 246, 0, 235 @ 46
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_timpani, 255, 246, 0, 226 @ 47
 	voice_keysplit voicegroup004, KeySplitTable2 @ 48
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_string_ensemble_60, 18, 240, 170, 200 @ 49: soft strings that swell in
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 85, 0, 154, 165 @ 52
@@ -8135,7 +8135,7 @@ voicegroup191:: @ for the added songs (dev_scripts/music/arrange.py)
 	voice_keysplit voicegroup006, KeySplitTable4 @ 58
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_keysplit voicegroup007, KeySplitTable5 @ 60
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_french_horn_60, 18, 240, 150, 200 @ 61: soft horn that swells in
 	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_distortion_guitar_low, 255, 0, 255, 127 @ 62
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
