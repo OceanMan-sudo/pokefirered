@@ -150,8 +150,8 @@ Owner: he appears as the player heads north to Bond Bridge, with his music, and 
 - **Where:** the gap at (7–10, 12), the only way to Bond Bridge. He comes from the west (Bond Bridge) and leaves south for the ferry.
 - **When:** once, after PAXTON (`VAR_MAP_SCENE_THREE_ISLAND` 4, then 5; the checks for exactly 4 in the town's scripts must become "4 or more").
 - **Skip it** if the late Route 22 fight (`VAR_MAP_SCENE_ROUTE22` 4) or the Champion is already done (owner).
-- **No battle** (owner, 23 December): he only talks, mentions Mt. Ember's legendary POKéMON (a different line if `FLAG_CAUGHT_MOLTRES` is set) and may give a REVIVE as a taunt. No trainer slots or team needed.
-- **Dialogue:** three versions (cocky, jealous of MOLTRES, busy with his POKéDEX) offered in chat 23 December; the owner picks or mixes, then it is written down here and built.
+- **No battle** (owner, 23 December): he only talks and gives a REVIVE as a taunt. No trainer slots or team needed.
+- **Dialogue:** owner likes version A (cocky), with everything about Mt. Ember and MOLTRES removed (23 December: it doesn't fit on Three Island). Draft, waiting for his OK: "{RIVAL}: Hey! {PLAYER}! / What are you doing all the way out here? Don't tell me you're copying me! / I was heading for the POKéMON LEAGUE, but I figured the ELITE FOUR could wait. / So I took a detour around the SEVII ISLANDS to fill up my POKéDEX! / I've caught so many POKéMON out here, I've lost count! How about you? / …That's it? Wow. I almost feel bad for you. / Actually, here. You're going to need this." (REVIVE) "That's for when your POKéMON faint. Notice I said \"when\"! / Well, I'm all warmed up. Next stop, the POKéMON LEAGUE! Smell ya!" Full Bag: "Your BAG's full? I can't even insult you properly!"
 - **Conflicts:** Silph Co. (he says he's off to the LEAGUE) is covered by the detour line. Four Island after the Champion ("What are you doing here in the SEVII ISLANDS? You should quit copying me") must change; suggested "You're back in the SEVII ISLANDS? You really should quit copying me!", not yet approved.
 - **Needs:** a hide flag; a full Bag must not lose the REVIVE.
 
