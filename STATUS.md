@@ -24,18 +24,18 @@
 
 ## Waiting on the owner
 
-- **Sevii Islands:** STICK and hidden FIRE STONE swaps, MOLTRES boss to test (is it too strong?), BIKER sprites, MOVE MANIAC ([notes](docs/owner_notes/2026-12-22_sevii_islands.md#asked-not-yet-answered)).
+- **Sevii Islands:** STICK and hidden FIRE STONE swaps, MOLTRES boss to test (is it too strong?), BIKER sprites ([notes](docs/owner_notes/2026-12-22_sevii_islands.md#asked-not-yet-answered)).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
-- Home still to pick: the egg move tutor. 
+- **Two Island:** approve the egg move tutor's lines (MOVE MANIAC) and Cape Brink's grass table; then build both with the new surf levels ([notes](docs/owner_notes/2026-12-22_sevii_islands.md)).
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).
 
 ## Suggested and not yet answered
 
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
-- Pewter Museum: Steven Stone is a post-game reminder in TODO.md (the old helper-NPC home suggestion is out of date: the ability and nature changers have homes; only the egg move tutor is left, above).
+- Pewter Museum: Steven Stone is a post-game reminder in TODO.md (the old helper-NPC home suggestion is out of date: the helpers all have homes now).
 
 ## Needs in-game testing
 

@@ -100,9 +100,16 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 - **SLOWPOKE, Ember Spa (19, 18):** cry, "SLOWPOKE: Slooow…", then "SLOWPOKE is enjoying its spa session."
 - **MAN, Kindle Road (16, 88):** "My wedding is next month. / I'm really excited, but, truthfully, all of the planning has been stressful. / Not to mention, I'm nervous about the day itself. / What if I mess something up? What if the guests don't have a good time? / What if my friends don't get along when they all meet? / This stuff has been weighing on me… / In the meantime, I've been working on this project. It's been calming. / And don't get me wrong, I can't wait for the wedding. I'm marrying the perfect girl! / Anyway, I hope you're enjoying the adventure. I certainly enjoyed working on it!"
 
+## Two Island (decided 22 December, not built yet)
+
+- **MOVE MANIAC becomes the egg move tutor** (owner). His lines are drafted in chat and wait for approval; Claude's draft keeps the price of 2 TINYMUSHROOMS or 1 BIG MUSHROOM.
+- **Cape Brink surfing:** same POKéMON, new levels only (owner). Proposed: PSYDUCK 37–40 80%, GOLDUCK 39–42 20%.
+- **Cape Brink grass, proposed, waiting for approval:** FURRET 37–39 30%, PARASECT 38–40 20% (can hold mushrooms for the tutor), LEDIAN 37–39 20%, PIDGEOT 39–41 15%, JUMPLUFF 40–41 9%, SUDOWOODO 40–42 6%.
+- **Market stall stays as it is** (owner: "kinda fun like that").
+- **Joyful GAME CORNER minigames:** owner wants to rework them later ([TODO](../../TODO.md#to-discuss-later)).
+
 ## Asked, not yet answered
 
 - Trainers on Islands 2 and 3 are still 33–40: new teams when we get there.
 - What replaces the post-game Rockets (see TODO, post-game).
 - Three Island's BIKER sprites (owner dislikes them): CYCLISTS instead?
-- Two Island's MOVE MANIAC (mushrooms) duplicates the free Fuchsia relearner: make him the egg move tutor, who still has no home?

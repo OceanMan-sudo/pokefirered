@@ -77,10 +77,11 @@ Added by the owner as reminders; each needs its plan agreed before building.
 
 ### Waiting on the owner
 - ~~**TM homes**~~ ✅ TM13, TM24 and TM35 come from the Cinnabar legends house (21 December).
-- **Egg move tutor's home** (`EventScript_EggMoveTutor`; could join the post-game tutor house).
+- ~~**Egg move tutor's home**~~ ✅ Two Island's MOVE MANIAC (owner, 22 December; not built yet, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)).
 - **Silph Co. product lab:** items, or move tutors instead? (owner unsure, 17 December; [notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 
 ### To discuss later
+- **Rework Two Island's Joyful GAME CORNER minigames** (owner, 22 December): after the Sevii Islands, or during the final Kanto pass-through. Today they are multiplayer only.
 - **A new early home for SWINUB** (owner, 3 December): it is only in Seafoam and Icefall Cave now.
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges, so taking on Koga before Erika means a cap of 34 against a team of up to level 43 (the cap can be switched off in Options meanwhile).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
