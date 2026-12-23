@@ -412,27 +412,28 @@ ThreeIsland_EventScript_Biker6::
 ThreeIsland_EventScript_RivalTrigger1::
 	lockall
 	setvar VAR_TEMP_1, 1
+	setobjectxyperm LOCALID_RIVAL, 7, 6 @ six squares above the player: just off the top of the screen
 	goto ThreeIsland_EventScript_RivalScene
 	end
 
 ThreeIsland_EventScript_RivalTrigger2::
 	lockall
 	setvar VAR_TEMP_1, 2
-	setobjectxyperm LOCALID_RIVAL, 0, 11
+	setobjectxyperm LOCALID_RIVAL, 8, 6 @ six squares above the player: just off the top of the screen
 	goto ThreeIsland_EventScript_RivalScene
 	end
 
 ThreeIsland_EventScript_RivalTrigger3::
 	lockall
 	setvar VAR_TEMP_1, 3
-	setobjectxyperm LOCALID_RIVAL, 1, 11
+	setobjectxyperm LOCALID_RIVAL, 9, 6 @ six squares above the player: just off the top of the screen
 	goto ThreeIsland_EventScript_RivalScene
 	end
 
 ThreeIsland_EventScript_RivalTrigger4::
 	lockall
 	setvar VAR_TEMP_1, 4
-	setobjectxyperm LOCALID_RIVAL, 2, 11
+	setobjectxyperm LOCALID_RIVAL, 10, 6 @ six squares above the player: just off the top of the screen
 	goto ThreeIsland_EventScript_RivalScene
 	end
 
@@ -490,15 +491,11 @@ ThreeIsland_EventScript_RivalExitLeft::
 	return
 
 ThreeIsland_Movement_RivalApproach::
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_in_place_faster_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
 	step_end
 
 ThreeIsland_Movement_RivalExitRight::

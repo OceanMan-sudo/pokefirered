@@ -145,9 +145,9 @@ The rest use level-up moves (owner, 23 December: no EXPLOSION, SELF-DESTRUCT or 
 
 ## Rival on Three Island (owner approved, built 23 December, to test)
 
-He walks in from the Bond Bridge side with his music, talks, gives a REVIVE and leaves south for the ferry. **No battle** (owner).
+He walks down from the top of the screen with his music, talks, gives a REVIVE and leaves south for the ferry. **No battle** (owner).
 
-- **Where:** triggers on the gap at (7–10, 12), the only way to Bond Bridge. He is object 15, starting eight squares left of the player on row 11 (x -1 to 2, so just off screen), hidden by `FLAG_TEMP_1`. No saved flag used.
+- **Where:** triggers on the gap at (7–10, 12), the only way to Bond Bridge. He is object 15, starting six squares above the player on row 6 (just off the top of the screen; a wall row, which scripted walking ignores), hidden by `FLAG_TEMP_1`. No saved flag used.
 - **When:** once, after PAXTON. `VAR_MAP_SCENE_THREE_ISLAND`: 4 = PAXTON beaten, 5 = scene done or skipped (the town's checks for exactly 4 are now "4 or more").
 - **Skipped** if the late Route 22 battle (`VAR_MAP_SCENE_ROUTE22` 4) or the Champion is already done.
 - **Lines:** `ThreeIsland_Text_Rival…` in `data/maps/ThreeIsland/text.inc` (cocky version, no Mt. Ember; the forest hint is LOSTELLE's HYPNO). Full Bag: he can't insult you properly, and no REVIVE.
