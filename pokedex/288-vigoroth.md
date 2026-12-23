@@ -26,9 +26,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Three Island Berry Forest | Grass | 38–39 | 10% |
+Not found in the wild in FireRed. Evolve Slakoth.
 
 ## Level-up moves
 

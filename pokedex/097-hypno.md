@@ -27,9 +27,9 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Three Island Berry Forest | Grass | 44 | 1% |
+| Three Island Berry Forest | Grass | 40–42 | 15% |
 
-- Battle: Three Island Berry Forest, level 30
+- Battle: Three Island Berry Forest, level 50
 
 ## Level-up moves
 

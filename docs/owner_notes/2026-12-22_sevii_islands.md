@@ -16,13 +16,13 @@ Everything on One Island, Mt. Ember and Two Island below works (MOLTRES went dow
 
 1. BLAINE beaten, BILL takes you to One Island: CELIO, METEORITE, TRI-PASS. (FireRed turned PC boxes off here; removed 22 December.)
 2. Two Island, Joyful GAME CORNER: LOSTELLE is missing.
-3. Three Island: three BIKERS and CUE BALL PAXTON in a row, then Bond Bridge to Berry Forest, HYPNO 30, LOSTELLE rescued.
+3. Three Island: three BIKERS and CUE BALL PAXTON in a row, then Bond Bridge to Berry Forest, HYPNO 50, LOSTELLE rescued.
 4. Back at the GAME CORNER: METEORITE for a MOON STONE. One Island: BILL takes you back to Cinnabar; the Vermilion ferry then serves Islands 1–3.
 5. After the Champion: CELIO's RUBY (Mt. Ember's Ruby Path) and SAPPHIRE quests, RAINBOW PASS.
 
 ## Decided 22 December
 
-- Wild tables on Islands 1–3 and Mt. Ember become Generation 1–2, levels in the high 30s and low 40s. Island 3 still to do.
+- Wild tables on Islands 1–3 and Mt. Ember become Generation 1–2, levels in the high 30s and low 40s. Island 3 done 23 December.
 - MOLTRES will be a boss battle (sun for the whole fight, all stats raised). Built when we reach the summit.
 
 ## Wild tables and dialogue (approved and built 22 December, to test)
@@ -114,8 +114,50 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 - **Market stall stays as it is** (owner: "kinda fun like that").
 - **Joyful GAME CORNER minigames:** owner wants to rework them later ([TODO](../../TODO.md#to-discuss-later)).
 
+## Three Island (owner approved, built 23 December, to test)
+
+| Trainer | Team |
+|---|---|
+| BIKER GOON 1 | QWILFISH 47, STEELIX 47 |
+| BIKER GOON 2 | MUK 48 |
+| BIKER GOON 3 | DUGTRIO 48 |
+| CUE BALL PAXTON | KOFFING 48, URSARING 48 |
+| AROMA LADY NIKKI | VILEPLUME 47, SUNFLORA 47, JUMPLUFF 47 |
+| AROMA LADY VIOLET | BULBASAUR 48, VENUSAUR 48 |
+| TUBER AMIRA | QUAGSIRE 48, AZUMARILL 48 |
+| TUBER ALEXIS | TOTODILE 48, KINGLER 48 |
+| SWIMMER♀ TISHA | SEAKING 47, GYARADOS 47 |
+| TWINS JOY & MEG | BLISSEY 48, BLISSEY 48 |
+
+All use level-up moves. The post-Champion rematches (AMIRA_2, JOY & MEG_2) still have the old species, like One Island's.
+
+| Area | Wild table |
+|---|---|
+| Bond Bridge | NIDORINO 37–39 20%, NIDORINA 37–39 20%, FLAAFFY 37–39 20%, GRANBULL 38–40 20%, MILTANK 39–41 10%, PERSIAN 39–41 10% |
+| Berry Forest | DROWZEE 37–39 30%, GLOOM 37–39 20%, WEEPINBELL 37–39 20%, HYPNO 40–42 15%, ARIADOS 39–41 9%, AIPOM 38–40 6% |
+| Dunsparce patch (Port) | DUNSPARCE 37–39 100%, encounter rate 21 (was 1) |
+| Surfing | Bond Bridge: One Island's table. Berry Forest: Cape Brink's |
+
+- **LOSTELLE's HYPNO** is level 50 with HEADBUTT, PSYCHIC, HYPNOSIS, DREAM EATER (was 30).
+- Fishing unchanged (water sweep later).
+- No wild spot left until Generation 3 returns: WURMPLE, SILCOON, CASCOON, SLAKOTH, VIGOROTH, ILLUMISE, VOLBEAT, ELECTRIKE, MANECTRIC, GULPIN, SWALOT, PLUSLE, MINUN, RALTS, KIRLIA, SPINDA.
+- There are no TVs on the island. Owner is adding NPCs to the houses himself.
+
+## Rival on Three Island (owner's idea, 23 December: DRAFT, not approved, nothing built)
+
+Owner: he appears as the player heads north to Bond Bridge, with his music, and walks over; he took a detour round the SEVII ISLANDS to catch POKéMON for his POKéDEX and is ready for the LEAGUE.
+
+- **Where:** the gap at (7–10, 12), the only way to Bond Bridge. He comes from the west (Bond Bridge) and leaves south for the ferry.
+- **When:** once, after PAXTON (`VAR_MAP_SCENE_THREE_ISLAND` 4, then 5; the checks for exactly 4 in the town's scripts must become "4 or more").
+- **Skip it** if the late Route 22 fight or the Champion is already done: the player can turn BILL down on Cinnabar and come here later.
+- **Intro:** "{RIVAL}: Hey! {PLAYER}! / What are you doing all the way out here? Don't tell me you're copying me! / I was heading for the POKéMON LEAGUE, but I figured the ELITE FOUR could wait. / So I took a detour around the SEVII ISLANDS to catch more POKéMON for my POKéDEX! / How's yours coming along? I bet it's still full of holes! / Anyway, I'm done here. I'm ready to take on the LEAGUE! / But first, let's see if you've been slacking off!"
+- **Defeat:** "Aww, come on! I was still in vacation mode!"
+- **After:** "Heh! Not bad, {PLAYER}. / Good thing I got that out of my system before the ELITE FOUR! / I'm catching the next ferry to KANTO. Next stop, the POKéMON LEAGUE! / Try to keep up! Smell ya!"
+- **Conflicts:** Silph Co. (he says he's off to the LEAGUE) is covered by the detour line. Four Island after the Champion ("What are you doing here in the SEVII ISLANDS? You should quit copying me") must change. Route 22's late team (45–53, GROWLITHE and EXEGGCUTE unevolved) would look weaker than this one: redo it with the League as planned.
+- **Needs:** three trainer slots (one per starter; spare RS dummies exist), a hide flag, a debug menu entry.
+- **To decide:** battle or talk only; his team (suggested 48–50); the wording.
+
 ## Asked, not yet answered
 
-- Trainers on Islands 2 and 3 are still 33–40: new teams when we get there.
 - What replaces the post-game Rockets (see TODO, post-game).
 - Three Island's BIKER sprites (owner dislikes them): CYCLISTS instead?

@@ -29,6 +29,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Safari Zone East | Grass | 33 | 10% |
+| Three Island Bond Bridge | Grass | 37–39 | 20% |
 
 - In-game trade for Nidorina
 

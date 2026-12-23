@@ -25,9 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Three Island Port | Grass | 10–30 | 98% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

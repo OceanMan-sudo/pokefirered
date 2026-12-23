@@ -189,7 +189,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, tested; post-Champion rematches wait); wild tables redone 22 December (Lv 37–42, tested; fishing waits for the water sweep) | ✅ | ✅ | ✅ |
 | Mt. Ember | Teams redone 22 December (Lv 47–48, tested; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, tested); MOLTRES boss battle built 22 December (tested); DIRE HIT ball became TM50 OVERHEAT (22 December, tested) | ✅ | ✅ | ✅ |
 | Two Island | Cape Brink wild table redone 22 December (Lv 37–42, tested; fishing waits for the water sweep); MOVE MANIAC became the egg move tutor (tested) | ✅ | ✅ | — |
-| Three Island | Teams changed 0/10, Lv 34–39; wild tables changed 3/3, Lv 5–44 | ☐ | ☐ | ☐ |
+| Three Island | Teams redone 23 December (Lv 47–48, to test; post-Champion rematches wait); wild tables redone 23 December (Lv 37–42, to test; fishing waits for the water sweep); rival event drafted | ☐ | ✅ | ✅ |
 | Viridian Gym | Teams changed 0/9, Lv 37–50; GIOVANNI's team is unchanged | ☐ | — | ☐ |
 
 ### Part 7: the League

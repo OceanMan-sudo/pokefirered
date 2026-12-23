@@ -26,9 +26,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Three Island Berry Forest | Grass | 34 | 20% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

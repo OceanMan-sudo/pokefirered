@@ -23,7 +23,12 @@ ThreeIsland_BerryForest_EventScript_Lostelle::
 	waitse
 	playmoncry SPECIES_HYPNO, CRY_MODE_ENCOUNTER
 	waitmoncry
-	setwildbattle SPECIES_HYPNO, 30
+	setwildbattle SPECIES_HYPNO, 50
+	setvar VAR_0x8004, MOVE_HEADBUTT
+	setvar VAR_0x8005, MOVE_PSYCHIC
+	setvar VAR_0x8006, MOVE_HYPNOSIS
+	setvar VAR_0x8007, MOVE_DREAM_EATER
+	special SetWildMonMovesFromVars
 	dowildbattle
 	special QuestLog_CutRecording
 	applymovement LOCALID_LOSTELLE, Common_Movement_FacePlayer

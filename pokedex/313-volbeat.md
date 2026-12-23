@@ -25,9 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Three Island Berry Forest | Grass | 37 | 4% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

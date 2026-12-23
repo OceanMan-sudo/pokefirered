@@ -89,7 +89,7 @@
 | Six Island Water Path | Grass | 41 | 5% |
 | Six Island Water Path | Super Rod | 25–35 | 1% |
 | Three Island Berry Forest | Super Rod | 15–35 | 5% |
-| Three Island Berry Forest | Surfing | 5–40 | 80% |
+| Three Island Berry Forest | Surfing | 37–40 | 80% |
 | Three Island Bond Bridge | Super Rod | 25–35 | 1% |
 | Two Island Cape Brink | Super Rod | 15–35 | 5% |
 | Two Island Cape Brink | Surfing | 37–40 | 80% |

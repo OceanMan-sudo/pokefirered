@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Three Island Bond Bridge | Grass | 39 | 10% |
+Not found in the wild in FireRed. Evolve Gulpin.
 
 ## Level-up moves
 

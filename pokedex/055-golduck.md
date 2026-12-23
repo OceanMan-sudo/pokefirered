@@ -36,7 +36,7 @@
 | Safari Zone East | Surfing | 28–31 | 10% |
 | Safari Zone North | Surfing | 28–31 | 10% |
 | Safari Zone West | Surfing | 28–31 | 10% |
-| Three Island Berry Forest | Surfing | 35–40 | 20% |
+| Three Island Berry Forest | Surfing | 39–42 | 20% |
 | Two Island Cape Brink | Surfing | 39–42 | 20% |
 
 ## Level-up moves

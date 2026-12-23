@@ -28,6 +28,7 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 8 | Grass | 19–20 | 10% |
+| Three Island Bond Bridge | Grass | 39–41 | 10% |
 
 ## Level-up moves
 

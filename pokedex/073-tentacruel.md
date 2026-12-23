@@ -43,7 +43,7 @@
 | Six Island Green Path | Surfing | 35–40 | 20% |
 | Six Island Outcast Island | Surfing | 35–40 | 20% |
 | Six Island Water Path | Surfing | 35–40 | 20% |
-| Three Island Bond Bridge | Surfing | 35–40 | 20% |
+| Three Island Bond Bridge | Surfing | 39–42 | 15% |
 
 ## Level-up moves
 

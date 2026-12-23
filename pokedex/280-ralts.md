@@ -26,9 +26,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Three Island Bond Bridge | Grass | 31–34 | 14% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

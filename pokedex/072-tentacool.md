@@ -55,7 +55,7 @@
 | Six Island Green Path | Surfing | 5–40 | 80% |
 | Six Island Outcast Island | Surfing | 5–40 | 80% |
 | Six Island Water Path | Surfing | 5–40 | 80% |
-| Three Island Bond Bridge | Surfing | 5–40 | 80% |
+| Three Island Bond Bridge | Surfing | 37–40 | 40% |
 | Vermilion City | Surfing | 5–40 | 100% |
 
 ## Level-up moves

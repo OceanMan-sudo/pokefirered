@@ -30,6 +30,7 @@
 | One Island | Surfing | 40–42 | 5% |
 | One Island Kindle Road | Surfing | 40–42 | 5% |
 | One Island Treasure Beach | Surfing | 40–42 | 5% |
+| Three Island Bond Bridge | Surfing | 40–42 | 5% |
 
 ## Level-up moves
 

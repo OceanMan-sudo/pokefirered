@@ -27,7 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Three Island Port | Grass | 5–35 | 2% |
+| Three Island Port | Grass | 37–39 | 100% |
 
 - In-game trade for Granbull
 

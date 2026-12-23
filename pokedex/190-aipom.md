@@ -32,6 +32,7 @@ Does not evolve.
 | Safari Zone Center | Grass | 26–29 | 20% |
 | Safari Zone North | Grass | 26–29 | 10% |
 | Six Island Altering Cave | Grass | 18–28 | 100% |
+| Three Island Berry Forest | Grass | 38–40 | 6% |
 
 ## Level-up moves
 

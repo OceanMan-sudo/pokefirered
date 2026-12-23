@@ -28,6 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 18 | Grass | 26–29 | 10% |
+| Three Island Berry Forest | Grass | 39–41 | 9% |
 
 ## Level-up moves
 

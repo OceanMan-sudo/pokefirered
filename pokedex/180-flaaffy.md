@@ -29,6 +29,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 25 | Grass | 15 | 1% |
+| Three Island Bond Bridge | Grass | 37–39 | 20% |
 
 ## Level-up moves
 

@@ -34,6 +34,7 @@
 | Seven Island Sevault Canyon Entrance | Grass | 47–50 | 5% |
 | Six Island Ruin Valley | Grass | 49–52 | 5% |
 | Six Island Water Path | Grass | 47–50 | 5% |
+| Three Island Bond Bridge | Grass | 39–41 | 10% |
 
 ## Level-up moves
 

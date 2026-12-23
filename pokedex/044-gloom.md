@@ -31,6 +31,7 @@
 |---|---|---|---|
 | Route 7 | Grass | 21–24 | 10% |
 | Six Island Water Path | Grass | 48 | 5% |
+| Three Island Berry Forest | Grass | 37–39 | 20% |
 
 ## Level-up moves
 

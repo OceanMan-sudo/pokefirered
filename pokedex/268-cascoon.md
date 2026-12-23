@@ -28,9 +28,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Three Island Berry Forest | Grass | 36 | 10% |
+Not found in the wild in FireRed. Evolve Wurmple.
 
 ## Level-up moves
 
