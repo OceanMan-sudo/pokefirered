@@ -8074,11 +8074,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerFemaleAbigail[] =
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleFinn[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_SwimmerMaleFinn[] = {
     {
         .iv = 0,
         .lvl = 48,
         .species = SPECIES_STARMIE,
+        .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_COSMIC_POWER, MOVE_LIGHT_SCREEN},
     },
 };
 
@@ -8186,11 +8187,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperBryce[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerClaire[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_PicnickerClaire[] = {
     {
         .iv = 0,
         .lvl = 47,
         .species = SPECIES_SNORLAX,
+        .moves = {MOVE_BODY_SLAM, MOVE_CRUNCH, MOVE_REST, MOVE_SLEEP_TALK},
     },
 };
 
@@ -8735,7 +8737,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerLogan[] = {
         .iv = 100,
         .lvl = 47,
         .species = SPECIES_EXEGGUTOR,
-        .moves = {MOVE_EGG_BOMB, MOVE_STOMP, MOVE_CONFUSION, MOVE_HYPNOSIS},
+        .moves = {MOVE_PSYCHIC, MOVE_GIGA_DRAIN, MOVE_EGG_BOMB, MOVE_HYPNOSIS},
     },
 };
 
