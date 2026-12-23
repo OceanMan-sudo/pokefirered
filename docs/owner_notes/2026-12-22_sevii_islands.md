@@ -151,6 +151,7 @@ He walks in from the Bond Bridge side with his music, talks, gives a REVIVE and 
 - **When:** once, after PAXTON. `VAR_MAP_SCENE_THREE_ISLAND`: 4 = PAXTON beaten, 5 = scene done or skipped (the town's checks for exactly 4 are now "4 or more").
 - **Skipped** if the late Route 22 battle (`VAR_MAP_SCENE_ROUTE22` 4) or the Champion is already done.
 - **Lines** (`ThreeIsland_Text_Rival…`): version A without Mt. Ember, plus "Oh, and watch out in that forest. Something in there kept staring at me. / Not that I was scared or anything!" (LOSTELLE's HYPNO). Full Bag: "Your BAG's full? I can't even insult you properly!" and no REVIVE.
+- **Owner's test, 23 December:** he vanished mid-walk and his music restarted; both fixed (the script waits for him, not the player, and his encounter music plays until he's off screen). His dialogue feels funky: owner is looking at the text again.
 - Claude played it in an emulator: all four squares, REVIVE received, no room for it, skipped after Route 22.
 - **Four Island after the Champion:** he acts surprised to see you in the SEVII ISLANDS. Owner will deal with it when we get there ([TODO](../../TODO.md#post-game-after-the-champion)).
 

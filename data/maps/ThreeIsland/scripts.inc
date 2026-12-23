@@ -464,11 +464,10 @@ ThreeIsland_EventScript_RivalLeaves::
 	msgbox ThreeIsland_Text_RivalNextStopLeague
 	closemessage
 	delay 10
-	playbgm MUS_RIVAL_EXIT, 0
 	call_if_le VAR_TEMP_1, 3, ThreeIsland_EventScript_RivalExitRight
 	call_if_eq VAR_TEMP_1, 4, ThreeIsland_EventScript_RivalExitLeft
-	fadedefaultbgm
 	removeobject LOCALID_RIVAL
+	fadedefaultbgm
 	setvar VAR_MAP_SCENE_THREE_ISLAND, 5
 	releaseall
 	end
@@ -481,13 +480,13 @@ ThreeIsland_EventScript_SkipRivalScene::
 ThreeIsland_EventScript_RivalExitRight::
 	applymovement LOCALID_RIVAL, ThreeIsland_Movement_RivalExitRight
 	applymovement OBJ_EVENT_ID_PLAYER, ThreeIsland_Movement_PlayerWatchRivalRight
-	waitmovement 0
+	waitmovement LOCALID_RIVAL
 	return
 
 ThreeIsland_EventScript_RivalExitLeft::
 	applymovement LOCALID_RIVAL, ThreeIsland_Movement_RivalExitLeft
 	applymovement OBJ_EVENT_ID_PLAYER, ThreeIsland_Movement_PlayerWatchRivalLeft
-	waitmovement 0
+	waitmovement LOCALID_RIVAL
 	return
 
 ThreeIsland_Movement_RivalApproach::
