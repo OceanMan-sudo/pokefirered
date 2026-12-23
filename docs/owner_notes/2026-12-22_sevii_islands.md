@@ -72,6 +72,14 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 - **Post-Champion rematch teams are not updated yet** (owner: post-game fights wait until after the Champion): FINN_2; SHARON, TANYA, SHEA, HUGH and MIK & KIA _2 and _3.
 - The two Mt. Ember Rockets are untouched (after the Champion only).
 
+## MOLTRES boss battle (proposed 22 December, waiting for the owner's OK)
+
+- Same rules as ZAPDOS and ARTICUNO: level 50, LUM BERRY, +2 to all five stats, balls blocked until 1 HP, comes back after each Hall of Fame until caught.
+- Sun locked for the whole fight (`IsWeatherLockedBattle`), with its own opening line.
+- Draft moves: FLAMETHROWER, AIR SLASH, SOLAR BEAM (no charge turn in sun), WILL-O-WISP.
+- Draft once-ever scene near the top of the summit: rumble and screen shake, red flash, falling ash if the unused weather works, cry and hop, then the fight. Message: "The air is scorching hot!"
+- Draft line when it leaves: "MOLTRES vanished into the blazing sky!"
+
 ## Asked, not yet answered
 
 - Trainers on Islands 2 and 3 are still 33–40: new teams when we get there.

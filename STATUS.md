@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **Sevii Islands:** BIKER sprites, MOVE MANIAC ([notes](docs/owner_notes/2026-12-22_sevii_islands.md#asked-not-yet-answered)).
+- **Sevii Islands:** OK on the MOLTRES boss plan, BIKER sprites, MOVE MANIAC ([notes](docs/owner_notes/2026-12-22_sevii_islands.md#asked-not-yet-answered)).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
