@@ -24,4 +24,4 @@ Source: [LibertyTwins' music pack](https://www.pokecommunity.com/threads/rom-hac
 | Routes 9 and 10 | Route 3 | RSE Route 120 |
 | Routes 16 to 18 | Route 3 | RSE Route 110 |
 
-The Route 3 song is on 16 routes: 3 to 10 and 16 to 22. Boss battles (the birds) use the Deoxys theme, the owner's choice, and stay.
+The Route 3 song is on 15 routes: 3 to 10 and 16 to 22. Boss battles (the birds) use the Deoxys theme, the owner's choice, and stay.
