@@ -186,7 +186,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, to test; post-Champion rematches wait); wild tables redone 22 December (Lv 37–42, to test; fishing waits for the water sweep) | ☐ | ✅ | ☐ |
-| Mt. Ember | Teams redone 22 December (Lv 47–48, to test; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, to test); MOLTRES boss battle to build; DIRE HIT ball | ☐ | ✅ | ☐ |
+| Mt. Ember | Teams redone 22 December (Lv 47–48, to test; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, to test); MOLTRES boss battle built 22 December (to test); DIRE HIT ball | ☐ | ✅ | ☐ |
 | Two Island | Wild tables changed 1/1, Lv 30–40 | ☐ | ☐ | — |
 | Three Island | Teams changed 0/10, Lv 34–39; wild tables changed 3/3, Lv 5–44 | ☐ | ☐ | ☐ |
 | Viridian Gym | Teams changed 0/9, Lv 37–50; GIOVANNI's team is unchanged | ☐ | — | ☐ |

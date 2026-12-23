@@ -72,13 +72,15 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 - **Post-Champion rematch teams are not updated yet** (owner: post-game fights wait until after the Champion): FINN_2; SHARON, TANYA, SHEA, HUGH and MIK & KIA _2 and _3.
 - The two Mt. Ember Rockets are untouched (after the Champion only).
 
-## MOLTRES boss battle (proposed 22 December, waiting for the owner's OK)
+## MOLTRES boss battle (approved and built 22 December, for the owner to test)
 
-- Same rules as ZAPDOS and ARTICUNO: level 50, LUM BERRY, +2 to all five stats, balls blocked until 1 HP, comes back after each Hall of Fame until caught.
-- Sun locked for the whole fight (`IsWeatherLockedBattle`), with its own opening line.
-- Draft moves: FLAMETHROWER, AIR SLASH, SOLAR BEAM (no charge turn in sun), WILL-O-WISP.
-- Draft once-ever scene near the top of the summit: rumble and screen shake, red flash, falling ash if the unused weather works, cry and hop, then the fight. Message: "The air is scorching hot!"
-- Draft line when it leaves: "MOLTRES vanished into the blazing sky!"
+- Same rules as ZAPDOS and ARTICUNO: level 50, LUM BERRY, +2 to all five stats, balls blocked until 1 HP, comes back after each Hall of Fame until caught (`FLAG_CAUGHT_MOLTRES`).
+- Moves: FLAMETHROWER, AIR SLASH, SOLAR BEAM (no charge turn in sun), WILL-O-WISP.
+- Opens with "The heat turns unbearable… MOLTRES has summoned a blazing sun!"; sun is locked for the whole fight.
+- Scene, once ever, on the gap at (9-10, 8): rumble and shake, red flash, falling ash (FireRed's unused weather, works), "The air is scorching hot!", cry, hop, "MOLTRES let out a fiery cry!". Ash keeps falling on the summit while MOLTRES is there.
+- Leaves with "MOLTRES vanished into the blazing sky!".
+- Claude played it in an emulator: scene, sun message, RAIN DANCE failing, worn down to 1 HP, caught, let go (NO), and running after a faint. Not played: coming back after the Hall of Fame (same script as the other two birds).
+- **Hits very hard:** SOLAR BEAM knocked out a level 47 NIDOKING and LAPRAS in one hit, took half of a level 47 ARCANINE (74 of 151) and 142 HP from a level 62 BLASTOISE. By the damage formula FLAMETHROWER in sun should do the same to anything that doesn't resist fire. Easy ways to tone it down: drop SOLAR BEAM, or lower the level.
 
 ## Asked, not yet answered
 

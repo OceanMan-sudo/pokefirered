@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x124` and up (0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 on 22 December) (check before using them); `VAR_0x4099` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x125` and up (0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409A` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -31,6 +31,8 @@ Free and checked (14 December 2026): `FLAG_0x124` and up (0x10A–0x10E taken 19
 | 0x110 | `FLAG_GOT_TM14_FROM_SUB_ZERO` (was `FLAG_0x110`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |
 | 0x111 | `FLAG_CAUGHT_ARTICUNO` (was `FLAG_0x111`) | Caught the Seafoam B4F ARTICUNO boss; until then `EventScript_RespawnArticuno` clears `FLAG_FOUGHT_ARTICUNO` after every Hall of Fame (21 December) |
 | 0x4098 | `VAR_SEAFOAM_ARTICUNO_COLD` (was `VAR_0x4098`, a variable) | Seafoam B4F: 1 once the freezing-air message on reaching ARTICUNO's platform has played (21 December) |
+| 0x124 | `FLAG_CAUGHT_MOLTRES` (was `FLAG_0x124`) | Caught the Mt. Ember summit MOLTRES boss; until then `EventScript_RespawnMoltres` clears `FLAG_FOUGHT_MOLTRES` after every Hall of Fame (22 December) |
+| 0x4099 | `VAR_MT_EMBER_MOLTRES_HEAT` (was `VAR_0x4099`, a variable) | Mt. Ember summit: 1 once the scorching-air scene has played (22 December) |
 | 0x10A | `FLAG_STRANGE_CAVE_HIKER_RESCUED` (was `FLAG_0x10A`) | Carried the HIKER out of Strange Cave B4F; hides him there (19 December) |
 | 0x10B | `FLAG_STRANGE_CAVE_HIKER_THANKED` (was `FLAG_0x10B`) | His thanks on Route 21 South are done; shows him at the Cinnabar POKéMON CENTER |
 | 0x10C | `FLAG_TUTOR_POWER_GEM` (was `FLAG_0x10C`) | The Strange Cave HIKER taught POWER GEM; unlocks it at the Game Corner prize room |

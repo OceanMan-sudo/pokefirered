@@ -507,4 +507,5 @@ gSpecials::
 	def_special DoScriptedThunderFlash
 	def_special SetWildMonMovesFromVars
 	def_special SpawnSmokeAtObject
+	def_special FlashScreenRed
 gSpecialsEnd::

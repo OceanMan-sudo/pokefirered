@@ -4473,6 +4473,12 @@ BattleScript_ZapdosRain::
 	waitmessage B_WAIT_TIME_LONG
 	end3
 
+BattleScript_MoltresSun::
+	playanimation_var BS_ATTACKER, sB_ANIM_ARG1
+	printstring STRINGID_MOLTRESSUN
+	waitmessage B_WAIT_TIME_LONG
+	end3
+
 BattleScript_BossIntro::
 	printstring STRINGID_BOSSINTRO
 	waitmessage B_WAIT_TIME_LONG

@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **MOLTRES boss battle (22 December, owner approved, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** level 50, LUM BERRY, FLAMETHROWER, AIR SLASH, SOLAR BEAM, WILL-O-WISP, boosted stats and a blazing sun that nothing can change; a once-ever summit scene (rumble, red flash, falling ash). *Played in an emulator by Claude; not yet tested by the owner.*
 - **One Island and Mt. Ember trainers (22 December, owner's teams, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** 15 new teams at Lv 46–48, FISHERMAN TOMMY removed, a new line for CRUSH GIRL SHARON. *Not yet tested.*
 - **One Island and Mt. Ember wild Pokémon (22 December, owner approved, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** Generation 1–2 only, Lv 37–42: grass, caves, surfing and Rock Smash. CELIO's story now says the PCs always worked and the Network Machine needed linking to KANTO for trades (seven lines). *Not yet tested.*
 - **BILL and One Island (22 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** BILL is away from his Route 25 cottage from BLAINE's defeat until he returns from the first Sevii trip; the owner's new One Island YOUNGSTER has his lines and stands at (10, 12); PC boxes are no longer turned off during the trip. *Not yet tested.*

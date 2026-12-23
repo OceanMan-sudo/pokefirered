@@ -3771,7 +3771,8 @@ bool8 IsBossExhausted(void)
 // (TryDoEventsBeforeFirstTurn), it lasts the whole battle, and nothing can change the weather:
 // weather moves fail and Drizzle, Sand Stream and Drought do nothing.
 // Weather that lasts the whole battle and can't be replaced (set in TryDoEventsBeforeFirstTurn, src/battle_main.c):
-// hail for GRANDMASTER SUB-ZERO (unused for now) and the Seafoam ARTICUNO boss, rain for the Power Plant ZAPDOS boss
+// hail for GRANDMASTER SUB-ZERO (unused for now) and the Seafoam ARTICUNO boss, rain for the Power Plant ZAPDOS boss,
+// sun for the Mt. Ember MOLTRES boss
 bool8 IsWeatherLockedBattle(void)
 {
     u16 species;
@@ -3783,5 +3784,5 @@ bool8 IsWeatherLockedBattle(void)
     if (!IsBossBattle())
         return FALSE;
     species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
-    return species == SPECIES_ARTICUNO || species == SPECIES_ZAPDOS;
+    return species == SPECIES_ARTICUNO || species == SPECIES_ZAPDOS || species == SPECIES_MOLTRES;
 }

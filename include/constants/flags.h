@@ -307,7 +307,7 @@
 #define FLAG_MET_CINNABAR_LAB_HIKER 0x121 // was FLAG_0x121: Cinnabar lab HIKER has asked for a DELIBIRD
 #define FLAG_GAVE_CINNABAR_LAB_DELIBIRD 0x122 // was FLAG_0x122: Cinnabar lab HIKER got a DELIBIRD and gave the other Mt. Moon fossil
 #define FLAG_GOT_CINNABAR_RARE_CANDY 0x123 // was FLAG_0x123: Cinnabar OLD WOMAN on the east shore gave her RARE CANDY
-#define FLAG_0x124               0x124
+#define FLAG_CAUGHT_MOLTRES      0x124 // was FLAG_0x124: caught the Mt. Ember summit MOLTRES boss (until then it comes back after each Hall of Fame)
 #define FLAG_0x125               0x125
 #define FLAG_0x126               0x126
 #define FLAG_0x127               0x127

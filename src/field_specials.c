@@ -2965,3 +2965,34 @@ void SpawnSmokeAtObject(void)
         FieldEffectStart(FLDEFF_DUST);
     }
 }
+
+#define tState data[0]
+
+// Fades the screen to a fiery red and back, then lets the waiting script go on (waitstate)
+static void Task_FlashScreenRed(u8 taskId)
+{
+    if (gPaletteFade.active)
+        return;
+    switch (gTasks[taskId].tState)
+    {
+    case 0:
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 12, RGB(31, 6, 0));
+        break;
+    case 1:
+        BeginNormalPaletteFade(PALETTES_ALL, 1, 12, 0, RGB(31, 6, 0));
+        break;
+    default:
+        DestroyTask(taskId);
+        ScriptContext_Enable();
+        return;
+    }
+    gTasks[taskId].tState++;
+}
+
+#undef tState
+
+// Special: a red flash over the whole screen (the MOLTRES scene on the Mt. Ember summit). Follow it with waitstate
+void FlashScreenRed(void)
+{
+    CreateTask(Task_FlashScreenRed, 8);
+}

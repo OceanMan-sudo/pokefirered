@@ -96,7 +96,24 @@
     }
   ],
   "coord_events": [
-
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 8,
+      "elevation": 0,
+      "var": "VAR_MT_EMBER_MOLTRES_HEAT",
+      "var_value": "0",
+      "script": "MtEmber_Summit_EventScript_ScorchingAir"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 8,
+      "elevation": 0,
+      "var": "VAR_MT_EMBER_MOLTRES_HEAT",
+      "var_value": "0",
+      "script": "MtEmber_Summit_EventScript_ScorchingAir"
+    }
   ],
   "bg_events": [
 
