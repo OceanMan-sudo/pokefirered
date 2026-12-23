@@ -118,10 +118,10 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 
 | Trainer | Team |
 |---|---|
-| BIKER GOON 1 | QWILFISH 47, STEELIX 47 |
-| BIKER GOON 2 | MUK 48 |
-| BIKER GOON 3 | DUGTRIO 48 |
-| CUE BALL PAXTON | KOFFING 48 (SLUDGE BOMB, FLAMETHROWER, THUNDERBOLT, SHADOW BALL), URSARING 48 |
+| BIKER GOON 1 | QWILFISH 46, STEELIX 46 |
+| BIKER GOON 2 | MUK 47 |
+| BIKER GOON 3 | DUGTRIO 47 |
+| CUE BALL PAXTON | KOFFING 47 (SLUDGE BOMB, FLAMETHROWER, THUNDERBOLT, SHADOW BALL), URSARING 47 |
 | AROMA LADY NIKKI | VILEPLUME 47, SUNFLORA 47, JUMPLUFF 47 |
 | AROMA LADY VIOLET | BULBASAUR 48, VENUSAUR 48 |
 | TUBER AMIRA | QUAGSIRE 48, AZUMARILL 48 |
@@ -156,7 +156,8 @@ He walks in from the Bond Bridge side with his music, talks, gives a REVIVE and 
 
 ## Three Island houses (owner's ideas and OK, built 23 December, to test)
 
-- **The two locals stay** after LOSTELLE's rescue; the second says "You found LOSTELLE? Thank goodness! / First the BIKERS, and now this. / This island owes you a lot." Entering the town clears `FLAG_HIDE_THREE_ISLAND_ANTIBIKERS`.
+- **The two locals** (the pair arguing with the bikers) stay after PAXTON so the FULL RESTORE can't be missed, then are gone the next time the town is entered once it's given (owner wanted them gone after the fight, 23 December). In the original they left after LOSTELLE's rescue. The second one's "You found LOSTELLE?" line only shows if the rescue is done before taking the FULL RESTORE.
+- **Owner's test, 23 December (up to PAXTON):** gang lowered by one level; FULL RESTORE loop fixed ([BUG-23](../../BUGS.md)); the Dunsparce Tunnel prospector's line now reads as a first meeting.
 - **House 5:** the owner's CHANNELER (7, 5) and a new DROWZEE sprite (7, 4), worried before the rescue and happy after it.
 - **Bookcases** in LOSTELLE's house, house 4 and house 5: "There's a faded poem here…" and then the owner's own lines, which he typed into each house's `text.inc` (`…_Text_Bookcase`); Claude only added the text box codes.
 - Claude played it in an emulator: CHANNELER, DROWZEE (both versions), the second local and all three bookcases.

@@ -1283,6 +1283,7 @@ Std_PutItemAway::
 EventScript_BufferPutAwayPocketName::
 	switch VAR_RESULT
 	case POCKET_ITEMS,       EventScript_BufferPutAwayPocketItems
+	case POCKET_MEDICINE,    EventScript_BufferPutAwayPocketMedicine
 	case POCKET_KEY_ITEMS,   EventScript_BufferPutAwayPocketKeyItems
 	case POCKET_POKE_BALLS,  EventScript_BufferPutAwayPocketPokeBalls
 	case POCKET_TM_CASE,     EventScript_BufferPutAwayPocketTMCase
@@ -1291,6 +1292,10 @@ EventScript_BufferPutAwayPocketName::
 
 EventScript_BufferPutAwayPocketItems::
 	bufferstdstring STR_VAR_3, STDSTRING_ITEMS_POCKET
+	return
+
+EventScript_BufferPutAwayPocketMedicine::
+	bufferstdstring STR_VAR_3, STDSTRING_MEDICINE_POCKET
 	return
 
 EventScript_BufferPutAwayPocketKeyItems::

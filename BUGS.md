@@ -40,6 +40,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-20 | Medium | Confirmed | Walking from Route 8 into Lavender Town shows Lavender's BOY and WORKER in MILTANK and TAUROS colours | Fixed, tested |
 | BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again | Fixed, not yet tested |
 | BUG-22 | Medium | Confirmed | After the Route 18 BUTCH & CASSIDY battle the player faces the wrong way, stops pedalling and ignores the slope until leaving the area | Fixed, tested |
+| BUG-23 | High | Confirmed | Three Island: the man who gives the FULL RESTORE repeats himself forever and never really gives it | Fixed, to retest |
 
 ---
 
@@ -213,6 +214,12 @@ As found on 27 November:
 - **Seen:** catch a POKéMON; catch EXP levels up one of yours, which tries to learn a move; after the move-replace screen the caught POKéMON's sprite is back where its ball was.
 - **Cause:** leaving for the summary screen frees every sprite; `CB2_ReshowBattleScreenAfterMenu` (`src/reshow_battle_screen.c`) rebuilds each battler that still has HP, and a just-caught wild POKéMON still has HP (it is only given to the player later in the script). The ball was a sprite of the throw animation, so it was not rebuilt.
 - **Fix:** `Cmd_handleballthrow` notes the caught battler in `gCaughtWildMonBattler` (battler + 1, reset in `BattleStartClearSetData`). On a rebuild, `HideCaughtMon` keeps that battler's sprite hidden. No ball is drawn: the throw animation fades the ball out after a catch (a first version put the ball back; the owner pointed out it should be gone, 9 December).
+
+### BUG-23: FULL RESTORE man repeats forever
+**Status (2026-12-23):** Fixed; checked in an emulator, waiting for the owner. Found by the owner on 23 December.
+
+- **Cause:** `EventScript_BufferPutAwayPocketName` (`data/event_scripts.s`) had no case for the MEDICINE pocket added on 14 December, so any `msgreceiveditem`, `giveitem_msg` or `putitemaway` of a medicine ended the whole script before the item was added and the flag set. This man is the only one who gives a medicine that way; `giveitem` and item balls were already right.
+- **Fix:** the MEDICINE case was added. A new Bag pocket needs a case there and in `EventScript_BufferPocketNameTryFanfare` (`data/scripts/obtain_item.inc`).
 
 ## Things to keep an eye on (not bugs)
 

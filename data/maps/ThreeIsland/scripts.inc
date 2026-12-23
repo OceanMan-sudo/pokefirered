@@ -16,9 +16,16 @@ ThreeIsland_MapScripts::
 ThreeIsland_OnTransition::
 	setflag FLAG_TEMP_1 @ hides the rival until his scene
 	setworldmapflag FLAG_WORLD_MAP_THREE_ISLAND
-	clearflag FLAG_HIDE_THREE_ISLAND_ANTIBIKERS @ the two locals stay after the rescue (owner, 23 December 2026)
+	@ The two locals stay after PAXTON until the FULL RESTORE is given, then are gone the next
+	@ time the town is entered (owner, 23 December 2026)
+	clearflag FLAG_HIDE_THREE_ISLAND_ANTIBIKERS
+	call_if_set FLAG_GOT_FULL_RESTORE_FROM_THREE_ISLAND_DEFENDER, ThreeIsland_EventScript_HideAntiBikers
 	call_if_ge VAR_MAP_SCENE_THREE_ISLAND, 4, ThreeIsland_EventScript_SetAntiBikersMovementAfterBikers
 	end
+
+ThreeIsland_EventScript_HideAntiBikers::
+	setflag FLAG_HIDE_THREE_ISLAND_ANTIBIKERS
+	return
 
 ThreeIsland_EventScript_SetAntiBikersMovementAfterBikers::
 	setobjectmovementtype LOCALID_ANTIBIKER1, MOVEMENT_TYPE_LOOK_AROUND
