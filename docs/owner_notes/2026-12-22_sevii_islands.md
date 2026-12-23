@@ -121,15 +121,15 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 | BIKER GOON 1 | QWILFISH 47, STEELIX 47 |
 | BIKER GOON 2 | MUK 48 |
 | BIKER GOON 3 | DUGTRIO 48 |
-| CUE BALL PAXTON | KOFFING 48, URSARING 48 |
+| CUE BALL PAXTON | KOFFING 48 (SLUDGE BOMB, FLAMETHROWER, THUNDERBOLT, SHADOW BALL), URSARING 48 |
 | AROMA LADY NIKKI | VILEPLUME 47, SUNFLORA 47, JUMPLUFF 47 |
 | AROMA LADY VIOLET | BULBASAUR 48, VENUSAUR 48 |
 | TUBER AMIRA | QUAGSIRE 48, AZUMARILL 48 |
 | TUBER ALEXIS | TOTODILE 48, KINGLER 48 |
 | SWIMMER♀ TISHA | SEAKING 47, GYARADOS 47 |
-| TWINS JOY & MEG | BLISSEY 48, BLISSEY 48 |
+| TWINS JOY & MEG | BLISSEY 48, BLISSEY 48 (both EGG BOMB, PRESENT, DOUBLE SLAP, SING: owner) |
 
-All use level-up moves. The post-Champion rematches (AMIRA_2, JOY & MEG_2) still have the old species, like One Island's.
+The rest use level-up moves (owner, 23 December: no EXPLOSION, SELF-DESTRUCT or DESTINY BOND on PAXTON's KOFFING). The post-Champion rematches (AMIRA_2, JOY & MEG_2) still have the old species, like One Island's.
 
 | Area | Wild table |
 |---|---|
@@ -149,15 +149,13 @@ Owner: he appears as the player heads north to Bond Bridge, with his music, and 
 
 - **Where:** the gap at (7–10, 12), the only way to Bond Bridge. He comes from the west (Bond Bridge) and leaves south for the ferry.
 - **When:** once, after PAXTON (`VAR_MAP_SCENE_THREE_ISLAND` 4, then 5; the checks for exactly 4 in the town's scripts must become "4 or more").
-- **Skip it** if the late Route 22 fight or the Champion is already done: the player can turn BILL down on Cinnabar and come here later.
-- **Intro:** "{RIVAL}: Hey! {PLAYER}! / What are you doing all the way out here? Don't tell me you're copying me! / I was heading for the POKéMON LEAGUE, but I figured the ELITE FOUR could wait. / So I took a detour around the SEVII ISLANDS to catch more POKéMON for my POKéDEX! / How's yours coming along? I bet it's still full of holes! / Anyway, I'm done here. I'm ready to take on the LEAGUE! / But first, let's see if you've been slacking off!"
-- **Defeat:** "Aww, come on! I was still in vacation mode!"
-- **After:** "Heh! Not bad, {PLAYER}. / Good thing I got that out of my system before the ELITE FOUR! / I'm catching the next ferry to KANTO. Next stop, the POKéMON LEAGUE! / Try to keep up! Smell ya!"
-- **Conflicts:** Silph Co. (he says he's off to the LEAGUE) is covered by the detour line. Four Island after the Champion ("What are you doing here in the SEVII ISLANDS? You should quit copying me") must change. Route 22's late team (45–53, GROWLITHE and EXEGGCUTE unevolved) would look weaker than this one: redo it with the League as planned.
-- **Needs:** three trainer slots (one per starter; spare RS dummies exist), a hide flag, a debug menu entry.
-- **To decide:** battle or talk only; his team (suggested 48–50); the wording.
+- **Skip it** if the late Route 22 fight (`VAR_MAP_SCENE_ROUTE22` 4) or the Champion is already done (owner).
+- **No battle** (owner, 23 December): he only talks, mentions Mt. Ember's legendary POKéMON (a different line if `FLAG_CAUGHT_MOLTRES` is set) and may give a REVIVE as a taunt. No trainer slots or team needed.
+- **Dialogue:** three versions (cocky, jealous of MOLTRES, busy with his POKéDEX) offered in chat 23 December; the owner picks or mixes, then it is written down here and built.
+- **Conflicts:** Silph Co. (he says he's off to the LEAGUE) is covered by the detour line. Four Island after the Champion ("What are you doing here in the SEVII ISLANDS? You should quit copying me") must change; suggested "You're back in the SEVII ISLANDS? You really should quit copying me!", not yet approved.
+- **Needs:** a hide flag; a full Bag must not lose the REVIVE.
 
 ## Asked, not yet answered
 
 - What replaces the post-game Rockets (see TODO, post-game).
-- Three Island's BIKER sprites (owner dislikes them): CYCLISTS instead?
+- ~~Three Island's BIKER sprites~~: they stay BIKERS (owner, 23 December: it suits the characters).

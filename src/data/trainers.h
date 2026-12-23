@@ -5653,7 +5653,7 @@ const struct Trainer gTrainers[] = {
         .items = {},
         .doubleBattle = TRUE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_TwinsJoyMeg),
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_TwinsJoyMeg),
     },
     [TRAINER_SWIMMER_FEMALE_TISHA] = {
         .trainerClass = TRAINER_CLASS_SWIMMER_F,
@@ -7473,7 +7473,7 @@ const struct Trainer gTrainers[] = {
         .items = {},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_CueBallPaxton),
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_CueBallPaxton),
     },
     [TRAINER_ENGINEER_VIRGIL] = {
         .trainerClass = TRAINER_CLASS_ENGINEER,

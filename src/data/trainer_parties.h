@@ -8234,16 +8234,18 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TuberAlexis[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TwinsJoyMeg[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TwinsJoyMeg[] = {
     {
         .iv = 0,
         .lvl = 48,
         .species = SPECIES_BLISSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
     },
     {
         .iv = 0,
         .lvl = 48,
         .species = SPECIES_BLISSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
     },
 };
 
@@ -11180,16 +11182,18 @@ static const struct TrainerMonItemCustomMoves sParty_ChampionRematchCharmander[]
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_CueBallPaxton[] = {
     {
         .iv = 50,
         .lvl = 48,
         .species = SPECIES_KOFFING,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT, MOVE_SHADOW_BALL},
     },
     {
         .iv = 50,
         .lvl = 48,
         .species = SPECIES_URSARING,
+        .moves = {MOVE_REST, MOVE_SNORE, MOVE_BODY_SLAM, MOVE_CROSS_CHOP},
     },
 };
 
