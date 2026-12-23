@@ -185,8 +185,8 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| One Island | Teams changed 0/13, Lv 33–39; wild tables redone 22 December (Lv 37–42, to test; fishing waits for the water sweep) | ☐ | ✅ | ☐ |
-| Mt. Ember | Teams changed 0/5, Lv 35–40; wild tables redone 22 December (Lv 37–42, to test); MOLTRES boss battle to build; DIRE HIT ball | ☐ | ✅ | ☐ |
+| One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, to test; post-Champion rematches wait); wild tables redone 22 December (Lv 37–42, to test; fishing waits for the water sweep) | ☐ | ✅ | ☐ |
+| Mt. Ember | Teams redone 22 December (Lv 47–48, to test; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, to test); MOLTRES boss battle to build; DIRE HIT ball | ☐ | ✅ | ☐ |
 | Two Island | Wild tables changed 1/1, Lv 30–40 | ☐ | ☐ | — |
 | Three Island | Teams changed 0/10, Lv 34–39; wild tables changed 3/3, Lv 5–44 | ☐ | ☐ | ☐ |
 | Viridian Gym | Teams changed 0/9, Lv 37–50; GIOVANNI's team is unchanged | ☐ | — | ☐ |
@@ -268,6 +268,8 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Callable pay phones** | Owner, 6 December: the pay phones (Celadon Dept. Store 1F and others) call NPCs |
 | **Area catch rewards** | Owner, 1 December: catching every Pokémon in an area's wild tables earns a reward (the Safari challenge's SHINY CHARM is the first; the DEXNAV's CAUGHT count already tracks it) |
 | **Rework the post-game Sevii Islands** | Owner finds them boring (28 November). Includes the Four Island Day Care (shares storage with Route 5's) |
+| **Replace the post-game Rocket quest** | Owner, 22 December: remove the Rockets from the post-game entirely; a different quest follows the same beats (story not chosen yet). Rockets are on Mt. Ember (RUBY), Icefall Cave, Five Island Meadow, the Rocket Warehouse and Outcast Island. The new quest must still give RUBY and SAPPHIRE, or whatever replaces them: CELIO's Hoenn link and the wonder trade's third tier depend on that mission |
+| **One Island and Mt. Ember rematch teams** | The post-Champion ones still use the old species ([list](docs/owner_notes/2026-12-22_sevii_islands.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
 | **Overworld sprites** | EXPERT M/F (Emerald); BREEDER needs a sheet from the owner (Emerald has none) |
 | Day/night | Medium to hard. An in-game clock is simpler than real-world time |

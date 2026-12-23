@@ -61,8 +61,12 @@ OneIsland_KindleRoad_Text_SharonDefeat::
     .string "You were a cut above me.$"
 
 OneIsland_KindleRoad_Text_SharonPostBattle::
-    .string "It's clear that you're skilled.\n"
-    .string "I like you!$"
+    .string "A long time ago, a kid trained\n"
+    .string "here before challenging the\l"
+    .string "ELITE FOUR.\p"
+    .string "We had dozens of battles before he\n"
+    .string "decided his team was ready.\p"
+    .string "But that was a long time ago.$"
 
 OneIsland_KindleRoad_Text_TanyaIntro::
     .string "There isn't a day in which we don't\n"

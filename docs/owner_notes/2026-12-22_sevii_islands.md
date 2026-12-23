@@ -48,8 +48,35 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 | One Island OLD MAN, HOENN linked | "She said we can finally trade POKéMON with people in HOENN." |
 | Three Island POKéMON CENTER ROCKER | "The Network Machine on ONE ISLAND can now link with KANTO. We can trade POKéMON with people there!" |
 
+## Trainers (owner's teams, built 22 December, to test)
+
+| Trainer | Team |
+|---|---|
+| SWIMMER♀ AMARA | AZUMARILL 46, DEWGONG 46 |
+| SWIMMER♀ ABIGAIL | CORSOLA 46, STARYU 46, SLOWBRO 46 |
+| PICNICKER CLAIRE | SNORLAX 47 |
+| CRUSH GIRL TANYA | HITMONLEE 46, HITMONCHAN 46 |
+| CAMPER BRYCE | LEDIAN 47, QUAGSIRE 47 |
+| SWIMMER♂ GARRETT | PSYDUCK 47, WARTORTLE 47, VAPOREON 47 |
+| CRUSH KIN MIK & KIA | MACHOKE 47, PRIMEAPE 47 |
+| BLACK BELT SHEA | FARFETCH'D 47, POLIWRATH 47 |
+| BLACK BELT HUGH | MACHOP 47, HERACROSS 47 |
+| CRUSH GIRL SHARON | MANKEY 47, PRIMEAPE 47 (new line after the battle) |
+| SWIMMER♂ FINN | STARMIE 48 |
+| SWIMMER♀ MARIA | SEADRA 47, KINGDRA 47 |
+| RANGER BETH | BELLOSSOM 47, MEGANIUM 47 |
+| CRUSH GIRL JOCELYN | MACHAMP 48 |
+| RANGER LOGAN | TAUROS 47 (REST, THRASH, TAKE DOWN, OUTRAGE), EXEGGUTOR 47 (EGG BOMB, STOMP, CONFUSION, HYPNOSIS) |
+
+- FISHERMAN TOMMY removed (map and VS SEEKER list; his script stays unused in `data/scripts/trainers.inc`). Fighting trainers keep BLACK BELT.
+- Level-up moves leave Claire's SNORLAX with SLEEP TALK, BLOCK, CRUNCH, COVET (no REST) and Finn's only POKéMON with HYDRO PUMP as its one attack. LOGAN's EXEGGUTOR keeps its original weak moves, as in the owner's list.
+- **Post-Champion rematch teams are not updated yet** (owner: post-game fights wait until after the Champion): FINN_2; SHARON, TANYA, SHEA, HUGH and MIK & KIA _2 and _3.
+- The two Mt. Ember Rockets are untouched (after the Champion only).
+
 ## Asked, not yet answered
 
-- Trainers are 33–40 against a team at 47–48 (cap 50): new teams?
+- Trainers on Islands 2 and 3 are still 33–40: new teams when we get there.
+- **Movesets worth a look:** SNORLAX (Claire), STARMIE (Finn) and EXEGGUTOR (Logan); see Trainers above.
+- What replaces the post-game Rockets (see TODO, post-game).
 - Three Island's BIKER sprites (owner dislikes them): CYCLISTS instead?
 - Two Island's MOVE MANIAC (mushrooms) duplicates the free Fuchsia relearner: make him the egg move tutor, who still has no home?

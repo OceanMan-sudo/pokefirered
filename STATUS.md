@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **Sevii Islands:** new teams for One Island and Mt. Ember (now 33–40), BIKER sprites, MOVE MANIAC ([notes](docs/owner_notes/2026-12-22_sevii_islands.md#asked-not-yet-answered)).
+- **Sevii Islands:** movesets for three trainers, BIKER sprites, MOVE MANIAC ([notes](docs/owner_notes/2026-12-22_sevii_islands.md#asked-not-yet-answered)).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - GIOVANNI's gym is still FireRed's (best 50), so the cap after BLAINE is also 50 until he is redone.
@@ -40,7 +40,7 @@
 ## Needs in-game testing
 
 Notes review (19 December): everything in the areas played through up to the Power Plant is marked tested or assumed passed. Still open ([TODO.md](TODO.md#waiting-to-be-tested), [CHANGELOG.md](CHANGELOG.md)):
-- **Recent:** BILL away from his cottage during the Sevii trip and One Island's YOUNGSTER, PC boxes on during the Sevii trip, One Island and Mt. Ember wild tables, Network Machine lines (22 December); Route 4 CRISSY at 40, trainer variety pass (STAN, LEX, ADAMUS, ZEEK, ALEX, JEFF, JANICE, S.S. ANNE TYLER, CARTER, DONALD, TILL, Route 3 SALLY and BEN, a Silph Co. 4F grunt), six post-Champion rematches matched to new teams, Shadow Claw tutor, VS SEEKER Fuchsia-tier rematches. (Owner, 19 December: RICH BOY sprite, boss music, all of Silph Co., OMINOUS WIND, AIR SLASH tested.)
+- **Recent:** BILL away from his cottage during the Sevii trip and One Island's YOUNGSTER, PC boxes on during the Sevii trip, One Island and Mt. Ember wild tables and trainers, Network Machine lines (22 December); Route 4 CRISSY at 40, trainer variety pass (STAN, LEX, ADAMUS, ZEEK, ALEX, JEFF, JANICE, S.S. ANNE TYLER, CARTER, DONALD, TILL, Route 3 SALLY and BEN, a Silph Co. 4F grunt), six post-Champion rematches matched to new teams, Shadow Claw tutor, VS SEEKER Fuchsia-tier rematches. (Owner, 19 December: RICH BOY sprite, boss music, all of Silph Co., OMINOUS WIND, AIR SLASH tested.)
 - **Battle mechanics** (edge cases not yet seen in play): Shell Smash, Aurora Veil, Wild Charge's animation, multi-hit odds, ability edge cases (Solar Power, weather abilities, Liquid Ooze, Soundproof, Trace), trainer AI rows, the move relearner past 20 moves, BUG-19. (Owner, 19 December: Quiver Dance, Tailwind, Bulldoze, type items +20%, EV berries and the rebuilt learnsets work.)
 
 ## Later
