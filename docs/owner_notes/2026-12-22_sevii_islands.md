@@ -114,7 +114,7 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 - **Market stall stays as it is** (owner: "kinda fun like that").
 - **Joyful GAME CORNER minigames:** owner wants to rework them later ([TODO](../../TODO.md#to-discuss-later)).
 
-## Three Island (owner approved, built 23 December, to test)
+## Three Island (owner approved, built and tested 23 December)
 
 | Trainer | Team |
 |---|---|
@@ -143,7 +143,7 @@ The rest use level-up moves (owner, 23 December: no EXPLOSION, SELF-DESTRUCT or 
 - No wild spot left until Generation 3 returns: WURMPLE, SILCOON, CASCOON, SLAKOTH, VIGOROTH, ILLUMISE, VOLBEAT, ELECTRIKE, MANECTRIC, GULPIN, SWALOT, PLUSLE, MINUN, RALTS, KIRLIA, SPINDA.
 - There are no TVs on the island. Owner is adding NPCs to the houses himself.
 
-## Rival on Three Island (owner approved, built 23 December, to test)
+## Rival on Three Island (owner approved, built and tested 23 December)
 
 He walks down from the top of the screen with his music, talks, gives a REVIVE and leaves south for the ferry. **No battle** (owner).
 
@@ -155,7 +155,7 @@ He walks down from the top of the screen with his music, talks, gives a REVIVE a
 - Claude played it in an emulator: all four squares, REVIVE received, no room for it, skipped after Route 22.
 - **Four Island after the Champion:** he acts surprised to see you in the SEVII ISLANDS. Owner will deal with it when we get there ([TODO](../../TODO.md#post-game-after-the-champion)).
 
-## Three Island houses (owner's ideas and OK, built 23 December, to test)
+## Three Island houses (owner's ideas and OK, built and tested 23 December)
 
 - **The two locals** (the pair arguing with the bikers) stay after PAXTON so the FULL RESTORE can't be missed, then are gone the next time the town is entered once it's given (owner wanted them gone after the fight, 23 December). In the original they left after LOSTELLE's rescue. The second one's "You found LOSTELLE?" line only shows if the rescue is done before taking the FULL RESTORE.
 - **Owner's test, 23 December (up to PAXTON):** gang lowered by one level; FULL RESTORE loop fixed ([BUG-23](../../BUGS.md)); the Dunsparce Tunnel prospector's line now reads as a first meeting.
@@ -163,7 +163,7 @@ He walks down from the top of the screen with his music, talks, gives a REVIVE a
 - **Bookcases** in LOSTELLE's house, house 4 and house 5: "There's a faded poem here…" and then the owner's own lines, which he typed into each house's `text.inc` (`…_Text_Bookcase`); Claude only added the text box codes. Reading one plays the Lavender Town theme (`MUS_LAVENDER`), then the island music fades back in (owner, 23 December; checked in an emulator).
 - Claude played it in an emulator: CHANNELER, DROWZEE (both versions), the second local and all three bookcases.
 
-## Island music (owner approved, built 23 December)
+## Island music (owner approved, built and tested 23 December)
 
 | Where | Song | Was |
 |---|---|---|
