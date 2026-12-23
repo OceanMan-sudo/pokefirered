@@ -61,7 +61,7 @@ OneIsland_KindleRoad_Text_SharonDefeat::
     .string "You were a cut above me.$"
 
 OneIsland_KindleRoad_Text_SharonPostBattle::
-    .string "A long time ago, a kid trained\n"
+    .string "There used to be a kid who trained\n"
     .string "here before challenging the\l"
     .string "ELITE FOUR.\p"
     .string "We had dozens of battles before he\n"

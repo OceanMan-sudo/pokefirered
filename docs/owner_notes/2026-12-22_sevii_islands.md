@@ -65,7 +65,7 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 | CRUSH KIN MIK & KIA | MACHOKE 47, PRIMEAPE 47 |
 | BLACK BELT SHEA | FARFETCH'D 47, POLIWRATH 47 |
 | BLACK BELT HUGH | MACHOP 47, HERACROSS 47 |
-| CRUSH GIRL SHARON | MANKEY 47, PRIMEAPE 47 (new line after the battle) |
+| CRUSH GIRL SHARON | MANKEY 47, PRIMEAPE 47 (new line after the battle, opening "There used to be a kid who trained here…") |
 | SWIMMER♂ FINN | STARMIE 48 (SURF, PSYCHIC, COSMIC POWER, LIGHT SCREEN: owner) |
 | SWIMMER♀ MARIA | SEADRA 47, KINGDRA 47 |
 | RANGER BETH | BELLOSSOM 47, MEGANIUM 47 |
@@ -93,7 +93,7 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 - Treasure Beach (all hidden, renewable): STARDUST x2, PEARL x2, ULTRA BALL x2, STAR PIECE, BIG PEARL.
 - Kindle Road: ETHER (15, 70), MAX REPEL (17, 103), CARBOS (18, 114). Ember Spa: HM06.
 - Mt. Ember: ULTRA BALL (13, 6), FIRE STONE (38, 10), DIRE HIT (48, 20); hidden FIRE STONE (18, 17), ULTRA BALL (8, 30).
-- Suggested, no answer yet: MAX REPEL becomes STICK (SHEA's FARFETCH'D), the hidden FIRE STONE a RARE CANDY or NUGGET, since there are two. THICK CLUB also still has no home (MAROWAK is in the caves).
+- Owner said no (22 December) to swapping Kindle Road's MAX REPEL for a STICK and Mt. Ember's hidden FIRE STONE for a RARE CANDY: both stay. THICK CLUB still has no home (MAROWAK is in the caves).
 - Kindle Road and Mt. Ember are optional until CELIO's RUBY quest after the Champion.
 
 ## New NPCs (owner placed them; lines approved and built 22 December, to test)
@@ -116,7 +116,6 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 
 ## Asked, not yet answered
 
-- SHARON says "a long time ago" twice. Suggested first line: "There used to be a kid who trained here before challenging the ELITE FOUR."
 - Trainers on Islands 2 and 3 are still 33–40: new teams when we get there.
 - What replaces the post-game Rockets (see TODO, post-game).
 - Three Island's BIKER sprites (owner dislikes them): CYCLISTS instead?

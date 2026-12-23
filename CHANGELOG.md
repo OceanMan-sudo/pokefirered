@@ -12,7 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
-- **Kindle Road FISHERMAN and GIOVANNI's level (22 December, owner):** the FISHERMAN is back on his islet at (15, 25) as someone to talk to, not a trainer. GIOVANNI's ace RHYHORN is 55 (was 50) and the 7-badge cap 55, for testing until his gym is redone. *Not yet tested.*
+- **Kindle Road FISHERMAN and GIOVANNI's level (22 December, owner):** the FISHERMAN is back on his islet at (15, 25) as someone to talk to, not a trainer. GIOVANNI's ace RHYHORN is 55 (was 50) and the 7-badge cap 55, for testing until his gym is redone. CRUSH GIRL SHARON's speech no longer says "a long time ago" twice. *Not yet tested.*
 - **Cape Brink's ultimate moves (22 December, owner):** the OLD WOMAN teaches FRENZY PLANT, BLAST BURN and HYDRO CANNON any number of times (max friendship still needed), and all three are power 200 (were 150). *Tested and working (owner, 22 December).*
 - **Two Island (22 December, owner approved, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** the MOVE MANIAC is now the EGG MOVE MANIAC and teaches egg moves for mushrooms; Cape Brink's grass is Generation 1–2 at Lv 37–42, and surfing keeps PSYDUCK and GOLDUCK at Lv 37–42. *Tested and working (owner, 22 December).*
 - **New One Island NPCs (22 December, owner's lines):** BEAUTY and SLOWPOKE in the EMBER SPA, and a MAN on Kindle Road (16, 88). *Tested and working (owner, 22 December).*
