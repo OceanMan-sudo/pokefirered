@@ -32,6 +32,7 @@
 | Cerulean Cave B1F | Grass | 55–64 | 14% |
 | Mt. Moon B1F | Grass | 10 | 1% |
 | Safari Zone West | Grass | 31–33 | 5% |
+| Two Island Cape Brink | Grass | 39–41 | 15% |
 
 ## Level-up moves
 

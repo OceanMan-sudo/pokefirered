@@ -34,7 +34,6 @@
 | Seven Island Sevault Canyon Entrance | Grass | 47–50 | 5% |
 | Six Island Ruin Valley | Grass | 49–52 | 5% |
 | Six Island Water Path | Grass | 47–50 | 5% |
-| Two Island Cape Brink | Grass | 37–40 | 5% |
 
 ## Level-up moves
 

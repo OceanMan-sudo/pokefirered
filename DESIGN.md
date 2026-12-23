@@ -401,7 +401,7 @@ Animations for thirteen of the new moves were fixed or redrawn with Claude (**Te
 - **Helpful NPCs** (tested; the Pallet Town test copies were removed on 29 November, and their real homes are chosen during the Kanto pass):
   - Ability changer: switches a Pokémon to its other ability. Old man in his own house in Saffron City, 1,000 Game Corner coins (16 December).
   - Nature changer: asks which stat to raise and which to lower (the same stat twice gives a neutral nature). Only the nature changes; gender, shininess and ability stay.
-  - Egg move tutor: teaches the egg moves of the Pokémon's first stage, through the relearner's menu.
+  - Egg move tutor: teaches the egg moves of the Pokémon's first stage, through the relearner's menu. The EGG MOVE MANIAC (was the MOVE MANIAC) on Two Island, for 2 TINYMUSHROOMS or 1 BIG MUSHROOM (22 December).
 - **Route rewards:** an NPC rewards beating every trainer on a route. Each teaches its move once:
   - Route 25: a Cooltrainer at the west end, beside the bottom bush by the hedge, teaches Icy Wind.
   - Route 8: OFFICER JENNY (with her GROWLITHE) near the Lavender end teaches Wild Charge once her five POLICEMEN on the route are beaten (other trainers do not count). She says how many are left. Shadow Claw is now taught by the Pokémon Tower 1F CHANNELER (below).
@@ -647,7 +647,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Three Island Berry Forest | **Grass/floor:** Wurmple 30–32, Silcoon 36, Cascoon 36, Slakoth 34, Vigoroth 38–39, Illumise 37, Volbeat 37, Hypno 44<br>**Surf:** Psyduck 5–40, Golduck 35–40<br>**Fishing:** Magikarp 5–15, Goldeen 5–25, Poliwag 5–15, Seaking 20–30, Gyarados 15–25, Psyduck 15–35 |
 | One Island Kindle Road | **Grass/floor:** Ponyta 37–39, Fearow 38–40, Primeape 38–40, Houndour 37–39, Rapidash 41–42, Houndoom 41–42<br>**Surf:** Tentacool 37–40, Staryu 37–39, Corsola 37–39, Tentacruel 39–42, Lanturn 40–42<br>**Rock Smash:** Graveler 37–40, Slugma 37–40, Magcargo 40–42<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
 | One Island Treasure Beach | **Grass/floor:** Krabby 37–39, Exeggcute 37–39, Meowth 38–40, Persian 38–40, Kingler 40–41, Corsola 40<br>**Surf:** Tentacool 37–40, Staryu 37–39, Corsola 37–39, Tentacruel 39–42, Lanturn 40–42<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
-| Two Island Cape Brink | **Grass/floor:** Taillow 31–33, Poochyena 30–32, Zigzagoon 31–33, Swellow 38, Mightyena 40, Linoone 37–40, Persian 37–40<br>**Surf:** Psyduck 5–40, Golduck 35–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
+| Two Island Cape Brink | **Grass/floor:** Furret 37–39, Paras 38–40, Ledian 37–39, Parasect 39–41, Jumpluff 40–41, Sudowoodo 40–42<br>**Surf:** Psyduck 37–40, Golduck 39–42<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Three Island Bond Bridge | **Grass/floor:** Electrike 29–32, Gulpin 31, Swalot 39, Minun 36, Plusle 36, Ralts 31–34, Kirlia 37–40, Manectric 40<br>**Surf:** Tentacool 5–40, Tentacruel 35–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
 | Three Island Port | **Grass/floor:** Spinda 10–30, Dunsparce 5–35 |
 | Route 1 | **Grass/floor:** Pidgey 2–3, Rattata 3–4, Pichu 2, Sentret 3–5, Eevee 3 |

@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Two Island Cape Brink | Grass | 30–32 | 30% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

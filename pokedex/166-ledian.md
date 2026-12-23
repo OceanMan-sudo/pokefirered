@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Ledyba.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Two Island Cape Brink | Grass | 37–39 | 20% |
 
 ## Level-up moves
 

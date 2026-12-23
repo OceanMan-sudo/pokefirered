@@ -92,7 +92,7 @@
 | Three Island Berry Forest | Surfing | 5–40 | 80% |
 | Three Island Bond Bridge | Super Rod | 25–35 | 1% |
 | Two Island Cape Brink | Super Rod | 15–35 | 5% |
-| Two Island Cape Brink | Surfing | 5–40 | 80% |
+| Two Island Cape Brink | Surfing | 37–40 | 80% |
 | Vermilion City | Super Rod | 25–35 | 1% |
 | Viridian City | Super Rod | 15–35 | 5% |
 | Viridian City | Surfing | 20–40 | 100% |

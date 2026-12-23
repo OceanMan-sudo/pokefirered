@@ -28,6 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 21 North | Grass | 34–37 | 10% |
+| Two Island Cape Brink | Grass | 37–39 | 30% |
 
 ## Level-up moves
 

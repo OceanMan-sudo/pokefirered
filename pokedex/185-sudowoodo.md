@@ -25,6 +25,10 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Two Island Cape Brink | Grass | 40–42 | 6% |
+
 - In-game trade for Sunkern
 
 ## Level-up moves

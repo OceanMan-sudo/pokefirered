@@ -26,7 +26,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Skiploom.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Two Island Cape Brink | Grass | 40–41 | 9% |
 
 ## Level-up moves
 

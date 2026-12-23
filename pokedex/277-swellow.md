@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Two Island Cape Brink | Grass | 38 | 5% |
+Not found in the wild in FireRed. Evolve Taillow.
 
 ## Level-up moves
 

@@ -6,6 +6,8 @@
 TwoIsland_House_MapScripts::
 	.byte 0
 
+@ The EGG MOVE MANIAC: the move relearner's menu, listing egg moves while
+@ egg move mode is on (StartEggMoveTutor). Every way out goes through EndTutorMove.
 TwoIsland_House_EventScript_MoveManiac::
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
@@ -43,6 +45,7 @@ TwoIsland_House_EventScript_CheckAlsoHasBigMushroom::
 TwoIsland_House_EventScript_AskTutorMon::
 	msgbox TwoIsland_House_Text_WantMeToTeachMove, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, TwoIsland_House_EventScript_EndTutorMove
+	special StartEggMoveTutor
 	goto TwoIsland_House_EventScript_ChooseMonToTutor
 	end
 
@@ -103,6 +106,7 @@ TwoIsland_House_EventScript_CantTutorEgg::
 	end
 
 TwoIsland_House_EventScript_EndTutorMove::
+	special EndEggMoveTutor
 	msgbox TwoIsland_House_Text_NeedMushroomOrTwoToLearnMove
 	release
 	end

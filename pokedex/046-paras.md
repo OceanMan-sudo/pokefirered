@@ -32,6 +32,7 @@
 | Mt. Moon B2F | Grass | 10–12 | 15% |
 | Safari Zone East | Grass | 26–29 | 20% |
 | Safari Zone North | Grass | 26–29 | 10% |
+| Two Island Cape Brink | Grass | 38–40 | 20% |
 
 ## Level-up moves
 
