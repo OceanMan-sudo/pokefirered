@@ -158,8 +158,8 @@ He walks in from the Bond Bridge side with his music, talks, gives a REVIVE and 
 
 - **The two locals stay** after LOSTELLE's rescue; the second says "You found LOSTELLE? Thank goodness! / First the BIKERS, and now this. / This island owes you a lot." Entering the town clears `FLAG_HIDE_THREE_ISLAND_ANTIBIKERS`.
 - **House 5:** the owner's CHANNELER (7, 5) and a new DROWZEE sprite (7, 4), worried before the rescue and happy after it.
-- **Bookcases** in LOSTELLE's house, house 4 and house 5 say "There's a faded poem here…". The owner types the rest himself at "(your lines here)" in each house's `text.inc` (`…_Text_Bookcase`). Claude doesn't write out those verses (an existing text by someone else).
-- Claude played it in an emulator: CHANNELER, DROWZEE (both versions), the second local, and house 5's bookcase with test lines.
+- **Bookcases** in LOSTELLE's house, house 4 and house 5: "There's a faded poem here…" and then the owner's own lines, which he typed into each house's `text.inc` (`…_Text_Bookcase`); Claude only added the text box codes.
+- Claude played it in an emulator: CHANNELER, DROWZEE (both versions), the second local and all three bookcases.
 
 ## Asked, not yet answered
 

@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **Three Island bookcases:** the owner is typing the poems into the three houses' `text.inc` himself ([notes](docs/owner_notes/2026-12-22_sevii_islands.md)).
+- **Three Island:** ready for the owner's full test (23 December, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - GIOVANNI's gym is still FireRed's, except his ace RHYHORN is 55 (was 50) so the cap after BLAINE is 55 while testing (owner, 22 December). Set both properly when he is redone.

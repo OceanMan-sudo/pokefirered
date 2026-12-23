@@ -8,11 +8,10 @@ ThreeIsland_House4_Text_PapaKeepsLyingToMe::
     .string "Papa keeps lying to me, and won't\n"
     .string "let me go out and play!$"
 
-@ BOOKCASE: the owner's own lines go between the two .string lines below.
 ThreeIsland_House4_Text_Bookcase::
     .string "There's a faded poem here…"
-@ Oh, little children, please don't cry.
-Hypno wouldn't hurt a fly.
-Be free to frolic, be free to play.
-Come with me to my cave to stay!
+    .string "\pOh, little children, please don't cry.\n"
+    .string "Hypno wouldn't hurt a fly.\p"
+    .string "Be free to frolic, be free to play.\n"
+    .string "Come with me to my cave to stay!"
     .string "$"

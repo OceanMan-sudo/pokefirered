@@ -28,11 +28,10 @@ ThreeIsland_House5_Text_DrowzeeHappy::
     .string "DROWZEE is swaying happily.\p"
     .string "It must know LOSTELLE is safe!$"
 
-@ BOOKCASE: the owner's own lines go between the two .string lines below.
 ThreeIsland_House5_Text_Bookcase::
     .string "There's a faded poem here…"
-@ Do not wail and do not weep.
-It is time for you to go to sleep.
-Little children, you were not clever.
-Now you will stay with me forever.
+    .string "\pDo not wail and do not weep.\n"
+    .string "It is time for you to go to sleep.\p"
+    .string "Little children, you were not clever.\n"
+    .string "Now you will stay with me forever."
     .string "$"
