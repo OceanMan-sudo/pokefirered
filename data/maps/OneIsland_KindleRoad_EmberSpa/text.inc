@@ -52,3 +52,16 @@ OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06::
     .string "That shatters boulders as if they\n"
     .string "were made of crackers.$"
 
+OneIsland_KindleRoad_EmberSpa_Text_FavoriteAmongVisitors::
+    .string "The EMBER SPA is a favorite among\n"
+    .string "visitors!\p"
+    .string "Even folks who aren't particularly\n"
+    .string "fond of the SEVII ISLANDS seem to\l"
+    .string "love it here.\p"
+    .string "I suppose everyone enjoys a good\n"
+    .string "soak in a hot spring!$"
+
+OneIsland_KindleRoad_EmberSpa_Text_Slowpoke::
+    .string "SLOWPOKE: Slooow…\p"
+    .string "SLOWPOKE is enjoying its spa\n"
+    .string "session.$"

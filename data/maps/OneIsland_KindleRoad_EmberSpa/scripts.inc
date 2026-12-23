@@ -50,3 +50,17 @@ OneIsland_KindleRoad_EmberSpa_EventScript_SpaHeal::
 	setvar VAR_TEMP_1, 1
 	releaseall
 	end
+
+OneIsland_KindleRoad_EmberSpa_EventScript_Beauty::
+	msgbox OneIsland_KindleRoad_EmberSpa_Text_FavoriteAmongVisitors, MSGBOX_NPC
+	end
+
+OneIsland_KindleRoad_EmberSpa_EventScript_Slowpoke::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SLOWPOKE, CRY_MODE_NORMAL
+	msgbox OneIsland_KindleRoad_EmberSpa_Text_Slowpoke
+	waitmoncry
+	release
+	end

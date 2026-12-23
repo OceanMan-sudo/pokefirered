@@ -92,7 +92,7 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 - Suggested, no answer yet: MAX REPEL becomes STICK (SHEA's FARFETCH'D), the hidden FIRE STONE a RARE CANDY or NUGGET, since there are two. THICK CLUB also still has no home (MAROWAK is in the caves).
 - Kindle Road and Mt. Ember are optional until CELIO's RUBY quest after the Champion.
 
-## New NPCs (owner placed them 22 December; lines waiting for his OK, no scripts yet)
+## New NPCs (owner placed them; lines approved and built 22 December, to test)
 
 EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears after the Champion (`FLAG_HIDE_POSTGAME_GOSSIPERS`).
 

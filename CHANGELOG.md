@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **New One Island NPCs (22 December, owner's lines):** BEAUTY and SLOWPOKE in the EMBER SPA, and a MAN on Kindle Road (16, 88). *Not yet tested.*
 - **TM50 OVERHEAT on Mt. Ember (22 December, owner):** replaces the DIRE HIT ball at (48, 20). Victory Road 3F's copy stays until we get there. *Not yet tested.*
 - **MOLTRES boss battle (22 December, owner approved, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** level 50, LUM BERRY, FLAMETHROWER, AIR SLASH, SOLAR BEAM, WILL-O-WISP, boosted stats and a blazing sun that nothing can change; a once-ever summit scene (rumble, red flash, falling ash). *Played in an emulator by Claude; not yet tested by the owner.*
 - **One Island and Mt. Ember trainers (22 December, owner's teams, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** 15 new teams at Lv 46–48, FISHERMAN TOMMY removed, a new line for CRUSH GIRL SHARON. *Not yet tested.*
