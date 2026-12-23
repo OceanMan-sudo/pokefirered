@@ -715,7 +715,7 @@ EventScript_DebugBattle::
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugNoBattleParty
 EventScript_DebugBattleKind::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_BattleWild, DebugMenu_Text_BattleGym, DebugMenu_Text_BattleRival, DebugMenu_Text_BattleE4, DebugMenu_Text_BattleE4Rematch, DebugMenu_Text_BattleChamp, DebugMenu_Text_BattleChampRematch, DebugMenu_Text_BattleRocket, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_BattleWild, DebugMenu_Text_BattleGym, DebugMenu_Text_BattleRival, DebugMenu_Text_BattleE4, DebugMenu_Text_BattleE4Rematch, DebugMenu_Text_BattleChamp, DebugMenu_Text_BattleChampRematch, DebugMenu_Text_BattleRocket, DebugMenu_Text_BattleLegend, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBattleWild
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugBattleGym
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugBattleRival
@@ -724,7 +724,83 @@ EventScript_DebugBattleKind::
 	goto_if_eq VAR_RESULT, 5, EventScript_DebugBattleChamp
 	goto_if_eq VAR_RESULT, 6, EventScript_DebugBattleChampRematch
 	goto_if_eq VAR_RESULT, 7, EventScript_DebugBattleRocket
+	goto_if_eq VAR_RESULT, 8, EventScript_DebugBattleLegend
 	goto EventScript_DebugMain
+
+@ Brings the legendary back (even if it was caught or beaten) and drops the player a few steps away,
+@ so its scene, battle and music play exactly as in the game
+EventScript_DebugBattleLegend::
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugLegendZapdos
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugLegendArticuno
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugLegendMoltres
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugLegendMewtwo
+	goto_if_eq VAR_RESULT, 4, EventScript_DebugLegendLugia
+	goto_if_eq VAR_RESULT, 5, EventScript_DebugLegendHoOh
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugLegendDeoxys
+	goto EventScript_DebugBattleKind
+
+EventScript_DebugLegendZapdos::
+	clearflag FLAG_FOUGHT_ZAPDOS
+	setvar VAR_POWER_PLANT_THUNDER, 2 @ the last thunderclap plays on the way
+	call EventScript_DebugBeforeWarp
+	warp MAP_POWER_PLANT_ROOF, 17, 8
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugLegendArticuno::
+	clearflag FLAG_FOUGHT_ARTICUNO
+	setvar VAR_SEAFOAM_ARTICUNO_COLD, 0
+	call EventScript_DebugBeforeWarp
+	warp MAP_SEAFOAM_ISLANDS_B4F, 11, 4
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugLegendMoltres::
+	clearflag FLAG_FOUGHT_MOLTRES
+	setvar VAR_MT_EMBER_MOLTRES_HEAT, 0
+	call EventScript_DebugBeforeWarp
+	warp MAP_MT_EMBER_SUMMIT, 9, 10
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugLegendMewtwo::
+	clearflag FLAG_FOUGHT_MEWTWO
+	call EventScript_DebugBeforeWarp
+	warp MAP_CERULEAN_CAVE_B1F, 7, 14
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugLegendLugia::
+	clearflag FLAG_FOUGHT_LUGIA
+	clearflag FLAG_LUGIA_FLEW_AWAY
+	call EventScript_DebugBeforeWarp
+	warp MAP_NAVEL_ROCK_BASE, 10, 18
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugLegendHoOh::
+	clearflag FLAG_FOUGHT_HO_OH
+	clearflag FLAG_HO_OH_FLEW_AWAY
+	call EventScript_DebugBeforeWarp
+	warp MAP_NAVEL_ROCK_SUMMIT, 9, 14
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugLegendDeoxys::
+	clearflag FLAG_FOUGHT_DEOXYS
+	clearflag FLAG_DEOXYS_FLEW_AWAY
+	call EventScript_DebugBeforeWarp
+	warp MAP_BIRTH_ISLAND_EXTERIOR, 15, 20
+	waitstate
+	releaseall
+	end
 
 EventScript_DebugNoBattleSafari::
 	msgbox DebugMenu_Text_NoBattleSafari
@@ -1324,6 +1400,30 @@ DebugMenu_Text_BattleChamp::
 
 DebugMenu_Text_BattleChampRematch::
     .string "CHAMPION REMATCH$"
+
+DebugMenu_Text_BattleLegend::
+    .string "LEGENDARY$"
+
+DebugMenu_Text_LegendZapdos::
+    .string "ZAPDOS$"
+
+DebugMenu_Text_LegendArticuno::
+    .string "ARTICUNO$"
+
+DebugMenu_Text_LegendMoltres::
+    .string "MOLTRES$"
+
+DebugMenu_Text_LegendMewtwo::
+    .string "MEWTWO$"
+
+DebugMenu_Text_LegendLugia::
+    .string "LUGIA$"
+
+DebugMenu_Text_LegendHoOh::
+    .string "HO-OH$"
+
+DebugMenu_Text_LegendDeoxys::
+    .string "DEOXYS$"
 
 DebugMenu_Text_BattleRocket::
     .string "GIOVANNI (ROCKET)$"

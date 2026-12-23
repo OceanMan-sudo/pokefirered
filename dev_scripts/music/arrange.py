@@ -9,7 +9,7 @@ sound/voice_groups.inc), drums go on the real drum kit, and the song is cut to t
 game can play. To change how a song sounds, edit its list below and run this again.
 
 A part is (source channels, instrument, volume, pan, options). Volume is 0-127, pan 0-127 (64 = middle).
-Options: up = semitones, top/low = keep only the highest/lowest note, keep = only these notes.
+Options: up = semitones, top/low = keep only the highest/lowest note, after = leave out everything before this beat.
 KIT and HATS parts instead give {source channel: {source note: drum note}}; "*" means any other note.
 """
 import os
@@ -47,11 +47,11 @@ SONGS = {
         ([0], TRUMPET, 98, 60, {}),
         ([2], SYNTH_BASS, 84, 64, {}),
         ('KIT', {4: {'*': KICK}, 6: {**GM_KIT, 47: SNARE}, 7: {'*': SNARE}, 8: {'*': CRASH}}, 80, 64),
-        ([13], SQUARE1, 64, 44, {'top': 1}),
+        ([13], SQUARE1, 64, 44, {'top': 1, 'after': 24}),
         ([1], HORN, 72, 80, {'top': 1}),
         ([10, 14], OVERDRIVE, 36, 88, {}),
         ([11], STRINGS, 72, 56, {}),
-        ([3], SQUARE2, 52, 84, {'top': 1}),
+        ([3], SQUARE2, 52, 84, {'top': 1, 'after': 24}),
         ([12], GLOCK, 64, 40, {}),
         ('HATS', {5: {'*': CLOSED}, 6: {42: CLOSED, 44: CLOSED, 46: OPEN, 51: CLOSED}}, 90, 64),
     ]),
@@ -117,9 +117,9 @@ SONGS = {
     ]),
 }
 
-# Songs in the game. The rest are arranged but wait for the owner's go-ahead: a new one also needs a line in
+# Songs in the game. A new one also needs a line in
 # include/constants/songs.h, sound/song_table.inc, songs.mk and ld_script.ld.
-INSTALLED = ['mus_hg_vs_rocket']
+INSTALLED = list(SONGS)
 
 
 def read(path):
@@ -219,7 +219,7 @@ def build(name, source, parts):
             mybends = []
         else:
             chans, program, volume, pan, opt = part
-            mine = [list(n) for n in notes if n[2] in chans]
+            mine = [list(n) for n in notes if n[2] in chans and n[0] >= opt.get('after', 0) * tpb]
             if 'top' in opt or 'low' in opt:
                 mine = one_voice(mine, 'top' in opt)
             for n in mine:

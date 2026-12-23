@@ -11,18 +11,18 @@ The owner may have MIDI songs to add. He was told it is possible and asked to se
 
 ## Owner's picks (23 December)
 
-All eight MIDIs are in `dev_scripts/music/source/`. `dev_scripts/music/arrange.py` turns them into game songs: it gives each part one of the game's own instruments (`voicegroup191`), puts drums on the real drum kit (the pack plays them on xylophone and timpani), cuts to 10 tracks and keeps the loops. **Only Team Rocket is in the game.** MP3 previews of all eight were sent on 23 December; add the rest once he has listened (`INSTALLED` in the script, plus the usual song files). Loudness was matched to FireRed's songs with these `-V` values in `songs.mk`: Rocket 127, Johto gym 116, BW Legendary 119, Dark Matter 127, Mt. Freeze 120, Victory Road 78, Goldenrod 127, Pokeathlon 86.
+All eight MIDIs are in `dev_scripts/music/source/`. `dev_scripts/music/arrange.py` turns them into game songs: it gives each part one of the game's own instruments (`voicegroup191`), puts drums on the real drum kit (the pack plays them on xylophone and timpani), cuts to 10 tracks and keeps the loops. **All eight are in the game** (23 December, owner approved after hearing previews; the intro echo in Gym Johto was removed at his request, `after` in the script). Loudness was matched to FireRed's songs with these `-V` values in `songs.mk`: Rocket 127, Johto gym 116, BW Legendary 119, Dark Matter 127, Mt. Freeze 120, Victory Road 78, Goldenrod 127, Pokeathlon 86.
 
 | Where | Song |
 |---|---|
-| Team Rocket battles (grunts, JESSIE & JAMES, BUTCH & CASSIDY, GIOVANNI except his gym) | HGSS Team Rocket Battle, **in the game** |
+| Team Rocket battles (grunts, JESSIE & JAMES, BUTCH & CASSIDY, GIOVANNI except his gym) | HGSS Team Rocket Battle |
 | Seafoam Islands | PMD Mt. Freeze |
 | Victory Road | RSE Victory Road |
 | Saffron City | HGSS Goldenrod City |
 | Box legends other than MEWTWO | Black/White Legendary |
 | MEWTWO | Second Dark Matter Battle (the pack lists it under Super Mystery Dungeon; he called it Sky) |
 | JANINE | HGSS Gym Battle Johto |
-| Battle Houses (he said "maybe"; not confirmed) | HGSS Pokeathlon |
+| Battle Houses, as room music (Claude's suggestion; he said to try it) | HGSS Pokeathlon |
 
 Routes 16 to 18 stay as they are. Not picked: Cerulean Cave, Routes 9 and 10.
 

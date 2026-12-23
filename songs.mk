@@ -830,3 +830,24 @@ $(MID_SUBDIR)/se_dex_search.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_hg_vs_rocket.s: %.s: %.mid
 	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V127
+
+$(MID_SUBDIR)/mus_hg_vs_gym_leader_johto.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V116
+
+$(MID_SUBDIR)/mus_bw_vs_legendary.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V119
+
+$(MID_SUBDIR)/mus_psmd_dark_matter.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V127
+
+$(MID_SUBDIR)/mus_pmd_mt_freeze.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V120
+
+$(MID_SUBDIR)/mus_rse_victory_road.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V078
+
+$(MID_SUBDIR)/mus_hg_goldenrod.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V127
+
+$(MID_SUBDIR)/mus_hg_pokeathlon.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V086

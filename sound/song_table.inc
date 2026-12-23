@@ -347,6 +347,13 @@ gSongTable::
 	song mus_slow_pallet, 0, 0
 	song mus_teachy_tv_menu, 0, 0
 	song mus_hg_vs_rocket, 0, 0
+	song mus_hg_vs_gym_leader_johto, 0, 0
+	song mus_bw_vs_legendary, 0, 0
+	song mus_psmd_dark_matter, 0, 0
+	song mus_pmd_mt_freeze, 0, 0
+	song mus_rse_victory_road, 0, 0
+	song mus_hg_goldenrod, 0, 0
+	song mus_hg_pokeathlon, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

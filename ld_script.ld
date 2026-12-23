@@ -980,6 +980,13 @@ SECTIONS {
         sound/songs/midi/mus_trainer_tower.o(.rodata);
         sound/songs/midi/mus_slow_pallet.o(.rodata);
         sound/songs/midi/mus_teachy_tv_menu.o(.rodata);
+        sound/songs/midi/mus_hg_vs_gym_leader_johto.o(.rodata);
+        sound/songs/midi/mus_bw_vs_legendary.o(.rodata);
+        sound/songs/midi/mus_psmd_dark_matter.o(.rodata);
+        sound/songs/midi/mus_pmd_mt_freeze.o(.rodata);
+        sound/songs/midi/mus_rse_victory_road.o(.rodata);
+        sound/songs/midi/mus_hg_goldenrod.o(.rodata);
+        sound/songs/midi/mus_hg_pokeathlon.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 

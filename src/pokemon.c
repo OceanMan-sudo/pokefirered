@@ -6174,6 +6174,8 @@ static u16 GetBattleBGM(void)
         return MUS_RS_VS_TRAINER;
     if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
     {
+        if (gTrainerBattleOpponent_A == TRAINER_KUNOICHI_JANINE)
+            return MUS_HG_VS_GYM_LEADER_JOHTO;
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
         case TRAINER_CLASS_CHAMPION:
