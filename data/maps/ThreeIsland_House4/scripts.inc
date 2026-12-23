@@ -10,5 +10,7 @@ ThreeIsland_House4_EventScript_LittleBoy::
 	end
 
 ThreeIsland_House4_EventScript_Bookcase::
+	playbgm MUS_LAVENDER, 0
 	msgbox ThreeIsland_House4_Text_Bookcase, MSGBOX_SIGN
+	fadedefaultbgm
 	end

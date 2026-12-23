@@ -12,7 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
-- **Three Island test fixes (23 December):** FULL RESTORE man no longer repeats forever (BUG-23); BIKER GOONS and PAXTON one level lower (46–47); the two locals leave after the FULL RESTORE; prospector's first-meeting line. *Not yet retested by the owner.*
+- **Three Island test fixes (23 December):** the three bookcase poems play the Lavender Town theme; FULL RESTORE man no longer repeats forever (BUG-23); BIKER GOONS and PAXTON one level lower (46–47); the two locals leave after the FULL RESTORE; prospector's first-meeting line. *Not yet retested by the owner.*
 - **Three Island houses (23 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** a CHANNELER and her DROWZEE (new sprite) in house 5, a faded poem in three bookcases (owner's lines), and the two locals no longer vanish after LOSTELLE's rescue. *Not yet tested by the owner.*
 - **Rival on Three Island (23 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** after PAXTON he meets you on the way to Bond Bridge, talks about his SEVII detour, hints at the forest and gives a REVIVE; no battle. Also PAXTON's KOFFING (no EXPLOSION, SELF-DESTRUCT or DESTINY BOND) and JOY & MEG's BLISSEY have set moves. *Not yet tested by the owner.*
 - **Three Island (23 December, owner, [notes](docs/owner_notes/2026-12-22_sevii_islands.md)):** ten new teams at Lv 47–48 (were 34–39); Generation 1–2 wild tables on Bond Bridge, in Berry Forest and in the DUNSPARCE patch, whose encounter rate is 21 (was 1); LOSTELLE's HYPNO is Lv 50 with HEADBUTT, PSYCHIC, HYPNOSIS, DREAM EATER (was 30). *Not yet tested.*

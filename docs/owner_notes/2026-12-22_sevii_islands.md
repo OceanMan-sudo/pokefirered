@@ -159,7 +159,7 @@ He walks in from the Bond Bridge side with his music, talks, gives a REVIVE and 
 - **The two locals** (the pair arguing with the bikers) stay after PAXTON so the FULL RESTORE can't be missed, then are gone the next time the town is entered once it's given (owner wanted them gone after the fight, 23 December). In the original they left after LOSTELLE's rescue. The second one's "You found LOSTELLE?" line only shows if the rescue is done before taking the FULL RESTORE.
 - **Owner's test, 23 December (up to PAXTON):** gang lowered by one level; FULL RESTORE loop fixed ([BUG-23](../../BUGS.md)); the Dunsparce Tunnel prospector's line now reads as a first meeting.
 - **House 5:** the owner's CHANNELER (7, 5) and a new DROWZEE sprite (7, 4), worried before the rescue and happy after it.
-- **Bookcases** in LOSTELLE's house, house 4 and house 5: "There's a faded poem here…" and then the owner's own lines, which he typed into each house's `text.inc` (`…_Text_Bookcase`); Claude only added the text box codes.
+- **Bookcases** in LOSTELLE's house, house 4 and house 5: "There's a faded poem here…" and then the owner's own lines, which he typed into each house's `text.inc` (`…_Text_Bookcase`); Claude only added the text box codes. Reading one plays the Lavender Town theme (`MUS_LAVENDER`), then the island music fades back in (owner, 23 December; checked in an emulator).
 - Claude played it in an emulator: CHANNELER, DROWZEE (both versions), the second local and all three bookcases.
 
 ## Asked, not yet answered

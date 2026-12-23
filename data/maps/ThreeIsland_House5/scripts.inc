@@ -15,7 +15,9 @@ ThreeIsland_House5_EventScript_LittleGirlLostelleFound::
 	end
 
 ThreeIsland_House5_EventScript_Bookcase::
+	playbgm MUS_LAVENDER, 0
 	msgbox ThreeIsland_House5_Text_Bookcase, MSGBOX_SIGN
+	fadedefaultbgm
 	end
 
 ThreeIsland_House5_EventScript_Channeler::
