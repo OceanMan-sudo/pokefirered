@@ -92,6 +92,29 @@ s32 GetAnimBgAttribute(u8 bgId, u8 attributeId)
     return 0;
 }
 
+// How many steps of the slide-in to play each frame: 2 with BATTLE INTRO: FAST, otherwise 1.
+// The background (below) and every sprite that slides in with it must use the same speed.
+// Link battles keep the normal speed so both games stay in step, and so does the
+// TEACHY TV, whose battles are scripted.
+u8 GetBattleIntroSpeed(void)
+{
+    if (gSaveBlock2Ptr->optionsBattleIntroNormal || (gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_POKEDUDE)))
+        return 1;
+    return 2;
+}
+
+// Plays two steps of the normal slide each frame. The last step (state 4) destroys the task,
+// so it is left for a frame of its own, as at the normal speed.
+static void BattleIntroSlideFast(u8 taskId)
+{
+    TaskFunc slideFunc = sBattleIntroSlideFuncs[gTasks[taskId].data[1]];
+    bool8 lastStep = (gTasks[taskId].data[0] == 4);
+
+    slideFunc(taskId);
+    if (!lastStep && gTasks[taskId].data[0] != 4)
+        slideFunc(taskId);
+}
+
 void HandleIntroSlide(u8 terrain)
 {
     u8 taskId;
@@ -116,6 +139,8 @@ void HandleIntroSlide(u8 terrain)
     gTasks[taskId].data[4] = 0;
     gTasks[taskId].data[5] = 0;
     gTasks[taskId].data[6] = 0;
+    if (GetBattleIntroSpeed() == 2)
+        gTasks[taskId].func = BattleIntroSlideFast;
 }
 
 void BattleIntroSlideEnd(u8 taskId)

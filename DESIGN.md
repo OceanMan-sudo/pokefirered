@@ -39,8 +39,9 @@ The Options menu has a second page. Press **Down** past FRAME to reach it, and *
 | Items vs trainers | Page 2 | **Off** | Off: your Bag cannot be used in trainer battles (this includes the first rival battle). Wild battles and held items work normally |
 | Auto run | Page 2 | **On** (4 December) | On: you run without holding B, and holding B walks |
 | Auto fast surf | Page 2 | **On** (19 December) | On: you surf at bicycle speed, and holding B surfs at the normal speed (running speed). Off: normal surf speed, hold B to surf fast |
+| Battle intro | Page 2 | **Fast** (23 December) | Fast: the curtain opening and the slide-in of Pokémon and trainers play at 2x (slide about 1 second instead of 2). Normal: FireRed's speed. Link battles and the TEACHY TV always use normal |
 
-A save made before these settings existed starts with the cap on, trainer battle items off, auto run off and auto fast surf on, and keeps the battle style it had.
+A save made before these settings existed starts with the cap on, trainer battle items off, auto run off, auto fast surf on and battle intro fast, and keeps the battle style it had.
 
 ### Level cap
 | Badges | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |

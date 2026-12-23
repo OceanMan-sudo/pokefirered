@@ -29,6 +29,7 @@ enum
     MENUITEM_TRAINERITEMS,
     MENUITEM_AUTORUN,
     MENUITEM_AUTOSURF,
+    MENUITEM_BATTLEINTRO,
     MENUITEM_CANCEL,
     MENUITEM_COUNT
 };
@@ -144,18 +145,21 @@ static const struct BgTemplate sOptionMenuBgTemplates[] =
 };
 
 static const u16 sOptionMenuPalette[] = INCBIN_U16("graphics/misc/option_menu.gbapal");
-static const u16 sOptionMenuItemCounts[MENUITEM_COUNT] = {4, 2, 2, 2, 2, 10, 2, 2, 2, 2, 0};
+static const u16 sOptionMenuItemCounts[MENUITEM_COUNT] = {4, 2, 2, 2, 2, 10, 2, 2, 2, 2, 2, 0};
 
 static const u8 sText_LevelCap[] = _("LEVEL CAP");
 static const u8 sText_TrainerItems[] = _("ITEMS VS TRAINERS");
 static const u8 sText_AutoRun[] = _("AUTO RUN");
 static const u8 sText_AutoSurf[] = _("AUTO FAST SURF");
+static const u8 sText_BattleIntro[] = _("BATTLE INTRO");
+static const u8 sText_Normal[] = _("NORMAL");
+static const u8 sText_Fast[] = _("FAST");
 static const u8 sText_On[] = _("ON");
 static const u8 sText_Off[] = _("OFF");
 static const u8 sText_CapOnLevel[] = _("ON (Lv. ");
 static const u8 sText_CapOnLevelEnd[] = _(")");
 static const u8 sText_CapOnNone[] = _("ON (NONE)");
-static const u8 sText_MoreBelow[] = _("DOWN: GAME RULES");
+static const u8 sText_MoreBelow[] = _("DOWN: MORE OPTIONS");
 static const u8 sText_MoreAbove[] = _("UP: MORE OPTIONS");
 
 static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
@@ -170,6 +174,7 @@ static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
     [MENUITEM_TRAINERITEMS] = sText_TrainerItems,
     [MENUITEM_AUTORUN]     = sText_AutoRun,
     [MENUITEM_AUTOSURF]    = sText_AutoSurf,
+    [MENUITEM_BATTLEINTRO] = sText_BattleIntro,
     [MENUITEM_CANCEL]      = gText_OptionMenuCancel,
 };
 
@@ -218,6 +223,12 @@ static const u8 *const sOffOnOptions[] =
     sText_On
 };
 
+static const u8 *const sBattleIntroOptions[] =
+{
+    sText_Normal,
+    sText_Fast
+};
+
 static const u8 sOptionMenuPickSwitchCancelTextColor[] = {TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY};
 static const u8 sOptionMenuTextColor[] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_LIGHT_RED, TEXT_COLOR_RED};
 
@@ -259,6 +270,7 @@ void CB2_OptionsMenuFromStartMenu(void)
     sOptionMenuPtr->option[MENUITEM_TRAINERITEMS] = gSaveBlock2Ptr->optionsTrainerItemsOn;
     sOptionMenuPtr->option[MENUITEM_AUTORUN] = gSaveBlock2Ptr->optionsAutoRun;
     sOptionMenuPtr->option[MENUITEM_AUTOSURF] = !gSaveBlock2Ptr->optionsAutoSurfOff;
+    sOptionMenuPtr->option[MENUITEM_BATTLEINTRO] = !gSaveBlock2Ptr->optionsBattleIntroNormal;
     
     for (i = 0; i < MENUITEM_COUNT - 1; i++)
     {
@@ -577,6 +589,9 @@ static void BufferOptionMenuString(u8 selection)
     case MENUITEM_AUTOSURF:
         AddTextPrinterParameterized3(1, FONT_NORMAL, x, y, dst, -1, sOffOnOptions[sOptionMenuPtr->option[selection]]);
         break;
+    case MENUITEM_BATTLEINTRO:
+        AddTextPrinterParameterized3(1, FONT_NORMAL, x, y, dst, -1, sBattleIntroOptions[sOptionMenuPtr->option[selection]]);
+        break;
     default:
         break;
     }
@@ -599,6 +614,7 @@ static void CloseAndSaveOptionMenu(u8 taskId)
     gSaveBlock2Ptr->optionsTrainerItemsOn = sOptionMenuPtr->option[MENUITEM_TRAINERITEMS];
     gSaveBlock2Ptr->optionsAutoRun = sOptionMenuPtr->option[MENUITEM_AUTORUN];
     gSaveBlock2Ptr->optionsAutoSurfOff = !sOptionMenuPtr->option[MENUITEM_AUTOSURF];
+    gSaveBlock2Ptr->optionsBattleIntroNormal = !sOptionMenuPtr->option[MENUITEM_BATTLEINTRO];
     SetPokemonCryStereo(gSaveBlock2Ptr->optionsSound);
     FREE_AND_SET_NULL(sOptionMenuPtr);
     DestroyTask(taskId);

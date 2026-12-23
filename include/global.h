@@ -341,6 +341,7 @@ struct SaveBlock2
               u16 optionsTrainerItemsOn:1; // 0 = no Bag in trainer battles
               u16 optionsAutoRun:1; // 1 = run without holding B
               u16 optionsAutoSurfOff:1; // 0 = AUTO FAST SURF on (surf fast without holding B); last spare bit of this u16
+    /*0x016*/ u16 optionsBattleIntroNormal:1; // 0 = BATTLE INTRO: FAST (2x slide-in); this u16 was empty padding, 15 bits spare
     /*0x018*/ struct Pokedex pokedex;
     /*0x090*/ u8 filler_90[0x8];
     /*0x098*/ struct Time localTimeOffset;
