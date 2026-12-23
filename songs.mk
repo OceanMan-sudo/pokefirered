@@ -843,8 +843,5 @@ $(MID_SUBDIR)/mus_pmd_mt_freeze.s: %.s: %.mid
 $(MID_SUBDIR)/mus_rse_victory_road.s: %.s: %.mid
 	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V078
 
-$(MID_SUBDIR)/mus_hg_goldenrod.s: %.s: %.mid
-	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V127
-
 $(MID_SUBDIR)/mus_hg_pokeathlon.s: %.s: %.mid
 	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V086

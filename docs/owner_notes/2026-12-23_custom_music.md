@@ -11,14 +11,13 @@ The owner may have MIDI songs to add. He was told it is possible and asked to se
 
 ## Owner's picks (23 December)
 
-All eight MIDIs are in `dev_scripts/music/source/`. `dev_scripts/music/arrange.py` turns them into game songs: it gives each part one of the game's own instruments (`voicegroup191`), puts drums on the real drum kit (the pack plays them on xylophone and timpani), cuts to 10 tracks and keeps the loops. **Seven of the eight are in the game, tested by the owner** (23 December, owner approved after hearing previews; the intro echo in Gym Johto was removed at his request, `after` in the script). Black/White Legendary was tried and dropped (it didn't sound good on the GBA's instruments, even softened); LUGIA, HO-OH and future box legends share MEWTWO's song, which he loves. Loudness was matched to FireRed's songs with these `-V` values in `songs.mk`: Rocket 127, Johto gym 116, Dark Matter 127, Mt. Freeze 120, Victory Road 78, Goldenrod 127, Pokeathlon 86.
+All eight MIDIs are in `dev_scripts/music/source/`. `dev_scripts/music/arrange.py` turns them into game songs: it gives each part one of the game's own instruments (`voicegroup191`), puts drums on the real drum kit (the pack plays them on xylophone and timpani), cuts to 10 tracks and keeps the loops. **Six of the eight are in the game, tested by the owner** (23 December, owner approved after hearing previews; the intro echo in Gym Johto was removed at his request, `after` in the script). Saffron had HGSS Goldenrod City for a day; the owner wasn't in love with it, so it plays Pewter's song again. Black/White Legendary was tried and dropped (it didn't sound good on the GBA's instruments, even softened); LUGIA, HO-OH and future box legends share MEWTWO's song, which he loves. Loudness was matched to FireRed's songs with these `-V` values in `songs.mk`: Rocket 127, Johto gym 116, Dark Matter 127, Mt. Freeze 120, Victory Road 78, Pokeathlon 86.
 
 | Where | Song |
 |---|---|
 | Team Rocket battles (grunts, JESSIE & JAMES, BUTCH & CASSIDY, GIOVANNI except his gym) | HGSS Team Rocket Battle |
 | Seafoam Islands | PMD Mt. Freeze |
 | Victory Road | RSE Victory Road |
-| Saffron City | HGSS Goldenrod City |
 | MEWTWO, LUGIA, HO-OH and later box legends | Second Dark Matter Battle (the pack lists it under Super Mystery Dungeon; he called it Sky) |
 | JANINE | HGSS Gym Battle Johto |
 | Battle Houses, as room music (Claude's suggestion; he said to try it) | HGSS Pokeathlon |

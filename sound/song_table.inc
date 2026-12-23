@@ -351,7 +351,6 @@ gSongTable::
 	song mus_psmd_dark_matter, 0, 0
 	song mus_pmd_mt_freeze, 0, 0
 	song mus_rse_victory_road, 0, 0
-	song mus_hg_goldenrod, 0, 0
 	song mus_hg_pokeathlon, 0, 0
 
 dummy_song_header:

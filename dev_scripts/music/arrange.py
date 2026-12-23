@@ -81,18 +81,6 @@ SONGS = {
         ([4], STRINGS, 46, 56, {}),
         ([7], BELL, 46, 88, {}),
     ]),
-    'mus_hg_goldenrod': ('HGSS_Goldenrod_City.mid', [
-        ([0], OBOE, 86, 64, {}),
-        ([1], FINGER_BASS, 84, 64, {}),
-        ('KIT', {4: {37: STICK, 57: CRASH}}, 84, 64),
-        ([3], PIANO, 68, 48, {}),
-        ([5], TRUMPET, 62, 80, {}),
-        ([7], EP_LOW, 72, 88, {}),
-        ([2], NYLON, 74, 36, {}),
-        ([6], GLOCK, 34, 72, {}),
-        ([10], STRINGS, 62, 64, {}),
-        ('HATS', {4: {67: CLOSED}}, 90, 64),
-    ]),
     'mus_hg_pokeathlon': ('HGSS_Pokeathlon.mid', [
         ([0], TRUMPET, 72, 64, {}),
         ([2], SYNTH_BASS, 84, 64, {}),

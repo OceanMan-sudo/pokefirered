@@ -2,7 +2,7 @@
   "id": "MAP_SAFFRON_CITY_ABILITY_CHANGERS_HOUSE_2F",
   "name": "SaffronCity_AbilityChangersHouse_2F",
   "layout": "LAYOUT_SAFFRON_CITY_ABILITY_CHANGERS_HOUSE_2F",
-  "music": "MUS_HG_GOLDENROD",
+  "music": "MUS_PEWTER",
   "region_map_section": "MAPSEC_SAFFRON_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
