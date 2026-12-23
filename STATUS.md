@@ -1,12 +1,12 @@
 # STATUS.md — where things stand
 
-**Last updated:** 23 December 2026 (QoL additions: BATTLE INTRO tested, TM Case party icons tested, music next). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 23 December 2026 (QoL additions: BATTLE INTRO tested, TM Case party icons tested, music under way). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **QoL additions** (owner, 23 December: under way, before GIOVANNI). **BATTLE INTRO** option done and tested. **TM Case party icons** done and tested. **Music**: six songs picked, waiting for the MIDI files ([list](docs/owner_notes/2026-12-23_custom_music.md#owners-picks-23-december)). He has more to discuss, one at a time, including custom music ([what to know about adding MIDIs](docs/owner_notes/2026-12-23_custom_music.md)). Then the **Viridian Gym**. The save is on the Sevii Islands, after LOSTELLE's rescue (7 badges, cap 55). Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
+| Current focus | **QoL additions** (owner, 23 December: under way, before GIOVANNI). **BATTLE INTRO** option done and tested. **TM Case party icons** done and tested. **Music**: Team Rocket theme in the game, to test; seven more arranged, waiting for him to approve the previews, and to say if Pokeathlon is for the Battle Houses ([list](docs/owner_notes/2026-12-23_custom_music.md#owners-picks-23-december)). He has more to discuss, one at a time, including custom music ([what to know about adding MIDIs](docs/owner_notes/2026-12-23_custom_music.md)). Then the **Viridian Gym**. The save is on the Sevii Islands, after LOSTELLE's rescue (7 badges, cap 55). Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
 | Owner's team | Around **level 47–48** after Cinnabar (owner, 22 December). Use this for test teams and difficulty, and don't assume lower levels because he hasn't sent an update; ask if it matters |
 | Reminders | Owner's 13 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Ask for his next QoL idea, say how big each idea is and what it conflicts with, and build only what he approves. Options page 2 is full: the next new option needs a third page. Older retests still open: POWER GEM learners and the quiet mimes, DIVE BALL, AUTO FAST SURF, TRICK and TAILWIND in the prize room, the Shadow Claw tutor ([steps](TODO.md#waiting-to-be-tested)), and the pre-GIOVANNI Silph Co. check. |

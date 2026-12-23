@@ -980,6 +980,7 @@ SECTIONS {
         sound/songs/midi/mus_trainer_tower.o(.rodata);
         sound/songs/midi/mus_slow_pallet.o(.rodata);
         sound/songs/midi/mus_teachy_tv_menu.o(.rodata);
+        sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 
     lib_rodata :

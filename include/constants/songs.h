@@ -353,6 +353,9 @@
 #define MUS_SLOW_PALLET           345 // MUS_SLOWMASARA
 #define MUS_TEACHY_TV_MENU        346 // MUS_TVNOIZE
 
+// Added songs (dev_scripts/music/arrange.py)
+#define MUS_HG_VS_ROCKET          347
+
 #define MUS_NONE                    0xFFFF
 
 #endif  // GUARD_CONSTANTS_SONGS_H
