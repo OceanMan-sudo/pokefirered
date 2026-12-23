@@ -92,6 +92,14 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 - Suggested, no answer yet: MAX REPEL becomes STICK (SHEA's FARFETCH'D), the hidden FIRE STONE a RARE CANDY or NUGGET, since there are two. THICK CLUB also still has no home (MAROWAK is in the caves).
 - Kindle Road and Mt. Ember are optional until CELIO's RUBY quest after the Champion.
 
+## New NPCs (owner placed them 22 December; lines waiting for his OK, no scripts yet)
+
+EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears after the Champion (`FLAG_HIDE_POSTGAME_GOSSIPERS`).
+
+- **BEAUTY, Ember Spa (18, 18):** "The EMBER SPA is a favorite among visitors! / Even folks who aren't particularly fond of the SEVII ISLANDS seem to love it here. / I suppose everyone enjoys a good soak in a hot spring!"
+- **SLOWPOKE, Ember Spa (19, 18):** cry, "SLOWPOKE: Slooow…", then "SLOWPOKE is enjoying its spa session."
+- **MAN, Kindle Road (16, 88):** "My wedding is next month. / I'm really excited, but, truthfully, all of the planning has been stressful. / Not to mention, I'm nervous about the day itself. / What if I mess something up? What if the guests don't have a good time? / What if my friends don't get along when they all meet? / This stuff has been weighing on me… / In the meantime, I've been working on this project. It's been calming. / And don't get me wrong, I can't wait for the wedding. I'm marrying the perfect girl! / Anyway, I hope you're enjoying the adventure. I certainly enjoyed working on it!"
+
 ## Asked, not yet answered
 
 - Trainers on Islands 2 and 3 are still 33–40: new teams when we get there.
