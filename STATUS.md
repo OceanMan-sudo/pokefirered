@@ -1,12 +1,12 @@
 # STATUS.md — where things stand
 
-**Last updated:** 23 December 2026 (QoL additions: BATTLE INTRO option built). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 23 December 2026 (QoL additions: BATTLE INTRO tested, TM Case party icons proposed). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **QoL additions** (owner, 23 December: under way, before GIOVANNI). Built, to test: **BATTLE INTRO** option ([steps](TODO.md#waiting-to-be-tested)). He has more to discuss, one at a time, including custom music ([what to know about adding MIDIs](docs/owner_notes/2026-12-23_custom_music.md)). Then the **Viridian Gym**. The save is on the Sevii Islands, after LOSTELLE's rescue (7 badges, cap 55). Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
+| Current focus | **QoL additions** (owner, 23 December: under way, before GIOVANNI). **BATTLE INTRO** option done and tested. **TM Case party icons**: waiting for his go-ahead (below). He has more to discuss, one at a time, including custom music ([what to know about adding MIDIs](docs/owner_notes/2026-12-23_custom_music.md)). Then the **Viridian Gym**. The save is on the Sevii Islands, after LOSTELLE's rescue (7 badges, cap 55). Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
 | Owner's team | Around **level 47–48** after Cinnabar (owner, 22 December). Use this for test teams and difficulty, and don't assume lower levels because he hasn't sent an update; ask if it matters |
 | Reminders | Owner's 13 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Ask for his next QoL idea, say how big each idea is and what it conflicts with, and build only what he approves. Options page 2 is full: the next new option needs a third page. Older retests still open: POWER GEM learners and the quiet mimes, DIVE BALL, AUTO FAST SURF, TRICK and TAILWIND in the prize room, the Shadow Claw tutor ([steps](TODO.md#waiting-to-be-tested)), and the pre-GIOVANNI Silph Co. check. |
@@ -24,6 +24,7 @@
 
 ## Waiting on the owner
 
+- **TM Case party icons** (23 December): idea from [LibertyTwins' patch](https://www.pokecommunity.com/threads/tm-menu-party-icons-for-fire-red.530785/) (binary IPS, can't be used here, so written from scratch). Prototype shown, not in the hack: six party icons in two columns right of the TM list; bouncing = can learn, colour but still = already knows it, gray = can't. Build only once he approves.
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - GIOVANNI's gym is still FireRed's, except his ace RHYHORN is 55 (was 50) so the cap after BLAINE is 55 while testing (owner, 22 December). Set both properly when he is redone.
