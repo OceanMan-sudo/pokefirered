@@ -30,7 +30,9 @@
 | Cinnabar Island | Good Rod | 25–30 | 20% |
 | Five Island | Super Rod | 15–25 | 40% |
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 40% |
-| One Island | Super Rod | 15–25 | 40% |
+| One Island | Good Rod | 30–35 | 20% |
+| One Island Kindle Road | Good Rod | 30–35 | 20% |
+| One Island Treasure Beach | Good Rod | 30–35 | 20% |
 | Route 10 | Good Rod | 22–26 | 20% |
 | Route 10 | Super Rod | 25–30 | 40% |
 | Route 12 | Good Rod | 22–26 | 20% |
@@ -52,6 +54,8 @@
 | Seafoam Islands B4F | Good Rod | 20–25 | 20% |
 | Seafoam Islands B4F | Super Rod | 25–40 | 40% |
 | Seafoam Islands B4F | Surfing | 30–37 | 20% |
+| Three Island Bond Bridge | Good Rod | 30–35 | 20% |
+| Two Island Cape Brink | Good Rod | 30–35 | 20% |
 
 ## Level-up moves
 

@@ -14,9 +14,10 @@ The owner wants nearby places to share one water table per region. One region at
 | Celadon's pond | Celadon City | **In the game 24 December** (not tested) |
 | Route 23 | Route 23 | **In the game 24 December** (not tested; surfing done 23 December) |
 | Cerulean Cave | 1F and B1F | Everything; waits until we get there (owner) |
-| Islands 1-3 | One, Two and Three Island areas | rods only |
+| Islands 1-3 | One Island, Kindle Road, Treasure Beach, Cape Brink, Bond Bridge | **In the game 24 December** (not tested) |
+| Berry Forest | Three Island | rods still vanilla; to be done separately (surfing done 22 December) |
 
-The owner (24 December) wants the rest of Kanto (Celadon's pond, Route 23 rods, Cerulean Cave) before the islands, and each of Islands 1-3 with its own table. Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to Viridian and Route 6 from Vermilion to Cerulean by the owner.
+The owner (24 December) wants the rest of Kanto (Celadon's pond, Route 23 rods, Cerulean Cave) before the islands, then one shared table for Islands 1-3, with dungeons and special areas done separately. Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to Viridian and Route 6 from Vermilion to Cerulean by the owner.
 
 ## Levels (agreed)
 
@@ -134,6 +135,16 @@ Cinnabar's surfing is the same as Route 21's. Routes 19-21 keep the surfing tabl
 | OLD | GOLDEEN 10-20 (70%), REMORAID 10-20 (30%) |
 | GOOD | MARILL 25-30 (60%), PSYDUCK 25-30 (20%), SLOWPOKE 25-30 (20%) |
 | SUPER | AZUMARILL 40-44 (40%), GOLDUCK 40-44 (40%), SLOWBRO 40-44 (20%) |
+
+### Islands 1-3 (owner, 24 December)
+
+Surfing keeps the 22 December tables, with MANTINE 40-42 in place of LANTURN in the 5% slot (One Island, Kindle Road, Treasure Beach, Bond Bridge). Cape Brink keeps its PSYDUCK and GOLDUCK surfing.
+
+| Rod | Pokémon |
+|---|---|
+| OLD | GOLDEEN 15-20 (70%), REMORAID 15-20 (30%) |
+| GOOD | HORSEA 28-33 (60%), STARYU 28-33 (20%), SHELLDER 30-35 (20%) |
+| SUPER | SEADRA 35-39 (40%), KINGLER 35-39 (40%), TENTACRUEL 37-41 (15%), GYARADOS 40-43 (4%), GYARADOS 50 (1%) |
 
 ## How fishing bites work
 

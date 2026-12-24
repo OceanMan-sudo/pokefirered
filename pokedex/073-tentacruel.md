@@ -35,8 +35,11 @@
 | Five Island Resort Gorgeous | Surfing | 35–40 | 20% |
 | Five Island Water Labyrinth | Surfing | 35–40 | 20% |
 | Four Island Icefall Cave Back | Surfing | 35–45 | 15% |
+| One Island | Super Rod | 37–41 | 15% |
 | One Island | Surfing | 39–42 | 15% |
+| One Island Kindle Road | Super Rod | 37–41 | 15% |
 | One Island Kindle Road | Surfing | 39–42 | 15% |
+| One Island Treasure Beach | Super Rod | 37–41 | 15% |
 | One Island Treasure Beach | Surfing | 39–42 | 15% |
 | Route 19 | Super Rod | 30–36 | 40% |
 | Route 20 | Super Rod | 30–36 | 40% |
@@ -49,7 +52,9 @@
 | Six Island Green Path | Surfing | 35–40 | 20% |
 | Six Island Outcast Island | Surfing | 35–40 | 20% |
 | Six Island Water Path | Surfing | 35–40 | 20% |
+| Three Island Bond Bridge | Super Rod | 37–41 | 15% |
 | Three Island Bond Bridge | Surfing | 39–42 | 15% |
+| Two Island Cape Brink | Super Rod | 37–41 | 15% |
 
 ## Level-up moves
 

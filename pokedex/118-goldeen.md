@@ -49,9 +49,9 @@
 | Fuchsia City | Old Rod | 5–10 | 100% |
 | Fuchsia City | Super Rod | 15–40 | 99% |
 | Fuchsia City | Surfing | 20–40 | 100% |
-| One Island | Old Rod | 5 | 70% |
-| One Island Kindle Road | Old Rod | 5 | 70% |
-| One Island Treasure Beach | Old Rod | 5 | 70% |
+| One Island | Old Rod | 15–20 | 70% |
+| One Island Kindle Road | Old Rod | 15–20 | 70% |
+| One Island Treasure Beach | Old Rod | 15–20 | 70% |
 | Pallet Town | Old Rod | 5–10 | 30% |
 | Route 10 | Old Rod | 10–15 | 30% |
 | Route 11 | Old Rod | 12–15 | 70% |
@@ -74,9 +74,8 @@
 | Three Island Berry Forest | Good Rod | 5–15 | 60% |
 | Three Island Berry Forest | Old Rod | 5 | 70% |
 | Three Island Berry Forest | Super Rod | 15–25 | 40% |
-| Three Island Bond Bridge | Old Rod | 5 | 70% |
-| Two Island Cape Brink | Good Rod | 5–15 | 20% |
-| Two Island Cape Brink | Old Rod | 5 | 70% |
+| Three Island Bond Bridge | Old Rod | 15–20 | 70% |
+| Two Island Cape Brink | Old Rod | 15–20 | 70% |
 | Vermilion City | Old Rod | 12–15 | 70% |
 | Viridian City | Old Rod | 5–10 | 30% |
 

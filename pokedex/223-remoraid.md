@@ -40,9 +40,9 @@
 | Four Island | Old Rod | 5 | 30% |
 | Four Island Icefall Cave Back | Old Rod | 5 | 30% |
 | Four Island Icefall Cave Entrance | Old Rod | 5 | 30% |
-| One Island | Old Rod | 5 | 30% |
-| One Island Kindle Road | Old Rod | 5 | 30% |
-| One Island Treasure Beach | Old Rod | 5 | 30% |
+| One Island | Old Rod | 15–20 | 30% |
+| One Island Kindle Road | Old Rod | 15–20 | 30% |
+| One Island Treasure Beach | Old Rod | 15–20 | 30% |
 | Pallet Town | Good Rod | 20–24 | 20% |
 | Route 11 | Old Rod | 12–17 | 30% |
 | Route 19 | Old Rod | 15–20 | 30% |
@@ -66,8 +66,8 @@
 | Six Island Ruin Valley | Old Rod | 5 | 30% |
 | Six Island Water Path | Old Rod | 5 | 30% |
 | Three Island Berry Forest | Old Rod | 5 | 30% |
-| Three Island Bond Bridge | Old Rod | 5 | 30% |
-| Two Island Cape Brink | Old Rod | 5 | 30% |
+| Three Island Bond Bridge | Old Rod | 15–20 | 30% |
+| Two Island Cape Brink | Old Rod | 15–20 | 30% |
 | Vermilion City | Old Rod | 12–17 | 30% |
 | Viridian City | Good Rod | 20–24 | 20% |
 

@@ -47,9 +47,6 @@
 | Four Island Icefall Cave Entrance | Grass | 41 | 5% |
 | Four Island Icefall Cave Entrance | Super Rod | 15–35 | 5% |
 | Four Island Icefall Cave Entrance | Surfing | 5–35 | 20% |
-| One Island | Super Rod | 25–35 | 1% |
-| One Island Kindle Road | Super Rod | 25–35 | 1% |
-| One Island Treasure Beach | Super Rod | 25–35 | 1% |
 | Route 23 | Good Rod | 25–30 | 20% |
 | Route 24 | Good Rod | 18–22 | 20% |
 | Route 24 | Surfing | 20–30 | 40% |
@@ -78,8 +75,6 @@
 | Six Island Water Path | Super Rod | 25–35 | 1% |
 | Three Island Berry Forest | Super Rod | 15–35 | 5% |
 | Three Island Berry Forest | Surfing | 37–40 | 80% |
-| Three Island Bond Bridge | Super Rod | 25–35 | 1% |
-| Two Island Cape Brink | Super Rod | 15–35 | 5% |
 | Two Island Cape Brink | Surfing | 37–40 | 80% |
 
 ## Level-up moves

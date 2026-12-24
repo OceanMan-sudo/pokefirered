@@ -38,9 +38,9 @@
 | Four Island | Super Rod | 15–25 | 15% |
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 15% |
 | Four Island Icefall Cave Entrance | Super Rod | 15–25 | 15% |
-| One Island | Super Rod | 15–25 | 15% |
-| One Island Kindle Road | Super Rod | 15–25 | 15% |
-| One Island Treasure Beach | Super Rod | 15–25 | 15% |
+| One Island | Super Rod | 40–50 | 5% |
+| One Island Kindle Road | Super Rod | 40–50 | 5% |
+| One Island Treasure Beach | Super Rod | 40–50 | 5% |
 | Route 10 | Super Rod | 38–50 | 5% |
 | Route 10 | Surfing | 37–40 | 5% |
 | Route 12 | Super Rod | 38–50 | 5% |
@@ -59,8 +59,8 @@
 | Six Island Ruin Valley | Super Rod | 15–25 | 15% |
 | Six Island Water Path | Super Rod | 15–25 | 15% |
 | Three Island Berry Forest | Super Rod | 15–25 | 15% |
-| Three Island Bond Bridge | Super Rod | 15–25 | 15% |
-| Two Island Cape Brink | Super Rod | 15–25 | 15% |
+| Three Island Bond Bridge | Super Rod | 40–50 | 5% |
+| Two Island Cape Brink | Super Rod | 40–50 | 5% |
 
 ## Level-up moves
 

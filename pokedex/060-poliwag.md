@@ -50,8 +50,6 @@
 | Six Island Ruin Valley | Good Rod | 5–15 | 60% |
 | Six Island Ruin Valley | Super Rod | 15–25 | 40% |
 | Three Island Berry Forest | Good Rod | 5–15 | 20% |
-| Two Island Cape Brink | Good Rod | 5–15 | 60% |
-| Two Island Cape Brink | Super Rod | 15–25 | 40% |
 | Viridian City | Old Rod | 5–10 | 70% |
 | Viridian City | Surfing | 20–25 | 40% |
 

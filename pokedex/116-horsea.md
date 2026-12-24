@@ -42,12 +42,9 @@
 | Five Island Water Labyrinth | Super Rod | 15–25 | 40% |
 | Four Island Icefall Cave Back | Good Rod | 5–15 | 80% |
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 40% |
-| One Island | Good Rod | 5–15 | 80% |
-| One Island | Super Rod | 15–25 | 40% |
-| One Island Kindle Road | Good Rod | 5–15 | 80% |
-| One Island Kindle Road | Super Rod | 15–25 | 80% |
-| One Island Treasure Beach | Good Rod | 5–15 | 80% |
-| One Island Treasure Beach | Super Rod | 15–25 | 80% |
+| One Island | Good Rod | 28–33 | 60% |
+| One Island Kindle Road | Good Rod | 28–33 | 60% |
+| One Island Treasure Beach | Good Rod | 28–33 | 60% |
 | Route 11 | Good Rod | 20–24 | 20% |
 | Route 11 | Surfing | 20–30 | 20% |
 | Route 19 | Good Rod | 25–30 | 60% |
@@ -80,8 +77,8 @@
 | Six Island Outcast Island | Super Rod | 15–25 | 40% |
 | Six Island Water Path | Good Rod | 5–15 | 80% |
 | Six Island Water Path | Super Rod | 15–25 | 40% |
-| Three Island Bond Bridge | Good Rod | 5–15 | 80% |
-| Three Island Bond Bridge | Super Rod | 15–25 | 80% |
+| Three Island Bond Bridge | Good Rod | 28–33 | 60% |
+| Two Island Cape Brink | Good Rod | 28–33 | 60% |
 | Vermilion City | Good Rod | 20–24 | 20% |
 | Vermilion City | Surfing | 20–30 | 20% |
 
