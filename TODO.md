@@ -73,6 +73,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [x] ~~New place for TM30 SHADOW BALL~~: MR. FUJI's diaries quest in the Pokémon Mansion (21 December); the Route 15 AIDE gives the CHOICE BAND instead
 - [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)
 - [ ] **SOFT SAND in Diglett's Cave** (today only a Game Corner prize)
+- [ ] **Notes by location** (owner, 23 December, during the final pass-through): organise the notes so each location has its own page listing everything changed there
 - [ ] **TOXIC ORB in Fuchsia City** (owner, 21 December: "probably"; it has no home yet, item 91)
 
 ## Open questions
@@ -275,7 +276,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Replace the post-game Rocket quest** | Owner, 22 December: remove the Rockets from the post-game entirely; a different quest follows the same beats (story not chosen yet). Rockets are on Mt. Ember (RUBY), Icefall Cave, Five Island Meadow, the Rocket Warehouse and Outcast Island. The new quest must still give RUBY and SAPPHIRE, or whatever replaces them: CELIO's Hoenn link and the wonder trade's third tier depend on that mission |
 | **One Island and Mt. Ember rematch teams** | The post-Champion ones still use the old species ([list](docs/owner_notes/2026-12-22_sevii_islands.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
-| **Overworld sprites** | EXPERT M/F (Emerald; Victory Road 2F's DAWSON and VINCENT use an old man until then); BREEDER needs a sheet from the owner (Emerald has none) |
+| **Overworld sprites** | EXPERT M/F (Emerald; not needed for Victory Road 2F's DAWSON and VINCENT, the owner likes the old man there); BREEDER needs a sheet from the owner (Emerald has none) |
 | Day/night | Moved into version 1: item 8 of [Next up](#next-up-version-1-in-play-order) ([notes](docs/owner_notes/2026-12-23_day_night.md)) |
 | Battle Frontier | Hard. Would have to be ported from Emerald |
 | LeafGreen | After FireRed |
