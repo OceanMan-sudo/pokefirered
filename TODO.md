@@ -135,7 +135,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Pallet Town | | ✅ | ✅ | ✅ |
 | Route 1 | | ✅ | ✅ | — |
 | Viridian City | Old Rod hint (BUG-07) | ✅ | ✅ | — |
-| Route 22 | Second rival fight redone 23 December (Lv 49–53, untested) | ✅ | ✅ | — |
+| Route 22 | Second rival fight redone 23 December (Lv 49–52) | ✅ | ✅ | — |
 | Route 2 | | ✅ | ✅ | ✅ |
 | Viridian Forest | | ✅ | ✅ | ✅ |
 | Pewter City | | ✅ | ✅ | ✅ |

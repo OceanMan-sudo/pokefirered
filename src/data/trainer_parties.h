@@ -6449,7 +6449,7 @@ static const struct TrainerMonItemCustomMoves sParty_RivalRoute22LateSquirtle[] 
     },
     {
         .iv = 250,
-        .lvl = 53,
+        .lvl = 52,
         .species = SPECIES_BLASTOISE,
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_SURF, MOVE_IRON_DEFENSE, MOVE_FLASH_CANNON, MOVE_BULLDOZE},
@@ -6494,7 +6494,7 @@ static const struct TrainerMonItemCustomMoves sParty_RivalRoute22LateBulbasaur[]
     },
     {
         .iv = 250,
-        .lvl = 53,
+        .lvl = 52,
         .species = SPECIES_VENUSAUR,
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER, MOVE_EARTHQUAKE},
@@ -6539,7 +6539,7 @@ static const struct TrainerMonItemCustomMoves sParty_RivalRoute22LateCharmander[
     },
     {
         .iv = 250,
-        .lvl = 53,
+        .lvl = 52,
         .species = SPECIES_CHARIZARD,
         .heldItem = ITEM_SITRUS_BERRY,
         .moves = {MOVE_FLAMETHROWER, MOVE_AIR_SLASH, MOVE_DRAGON_CLAW, MOVE_SLASH},
