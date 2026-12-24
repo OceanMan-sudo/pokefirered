@@ -275,7 +275,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **One Island and Mt. Ember rematch teams** | The post-Champion ones still use the old species ([list](docs/owner_notes/2026-12-22_sevii_islands.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
 | **Overworld sprites** | EXPERT M/F (Emerald); BREEDER needs a sheet from the owner (Emerald has none) |
-| Day/night | Medium to hard. An in-game clock is simpler than real-world time |
+| Day/night | Medium to hard. An in-game clock is simpler than real-world time ([assessment](docs/owner_notes/2026-12-23_day_night.md)) |
 | Battle Frontier | Hard. Would have to be ported from Emerald |
 | LeafGreen | After FireRed |
 
