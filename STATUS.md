@@ -24,6 +24,7 @@
 
 ## Waiting on the owner
 
+- **Route 23 and Victory Road wild tables:** draft sent 23 December for his review, not in the game yet ([draft](docs/owner_notes/2026-12-23_route23_victory_road.md)). Trainers and items come after.
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).
