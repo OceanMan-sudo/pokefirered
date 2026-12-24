@@ -183,7 +183,7 @@ It works in wild battles, including legendary and ghost battles. It does not app
 - **PC:** MOVE POKéMON is the first choice in the POKéMON STORAGE SYSTEM menu, above WITHDRAW and DEPOSIT.
 - **Using items from the Bag** (Potions, status heals, Rare Candy, vitamins, PP items and the like): the party screen stays open so you can use another on the same or a different Pokémon. B goes back to the Bag; after the last one it says "That was your last …". TMs, evolution stones and Sacred Ash work as before.
 - **Battle pace:** the pause after each battle message is half as long (32 frames instead of 64 for most). HP and EXP bars and animations are unchanged.
-- **Move info box** (23 December; replaces START's power and accuracy switch): in the FIGHT menu, START opens a box above it with the move's type, category, power, accuracy and description. It follows the cursor; START or B closes it. HIDDEN POWER shows its real type and power.
+- **Move info box** (23 December; replaces START's power and accuracy switch): in the FIGHT menu, START opens a box above it with the move's power, accuracy and description (the menu itself shows type and category). It follows the cursor; START or B closes it. HIDDEN POWER shows its real power.
 - **Party order:** on the party screen opened from the menu, SELECT on one POKéMON and then on another swaps them (A also confirms, B cancels). Not in battle or while using an item (23 December).
 - **Low HP warning** beeps three times, then stops.
 - **Saving** asks once; the "already a saved file" question only appears when saving over a different game.

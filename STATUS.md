@@ -24,7 +24,6 @@
 
 ## Waiting on the owner
 
-- **Move info box layout** (23 December): he asked for an example without type and category (the menu below shows both). Top line "POWER 95   ACCURACY 100%", description unchanged. Example sent; not in the hack until he says yes.
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - GIOVANNI's gym is still FireRed's, except his ace RHYHORN is 55 (was 50) so the cap after BLAINE is 55 while testing (owner, 22 December). Set both properly when he is redone.

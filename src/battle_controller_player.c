@@ -2978,8 +2978,8 @@ static void MoveSelectionDisplaySplitIcon(void){
 	CopyWindowToVram(B_WIN_PSS_ICON, 3);
 }
 
-// The move info box: START in the FIGHT menu shows the selected move's type, category, power, accuracy
-// and description in a box above the menu. It follows the cursor until START or B closes it.
+// The move info box: START in the FIGHT menu shows the selected move's power, accuracy and description
+// in a box above the menu (the menu itself shows the type and category). It follows the cursor until START or B closes it.
 #define MOVE_INFO_TOP   48 // the FIGHT menu shows rows 40 to 59 of BG 0
 #define MOVE_INFO_WIDTH 28
 #define MOVE_INFO_LINES 5
@@ -2995,18 +2995,8 @@ static const struct WindowTemplate sMoveInfoWindowTemplate = {
     .baseBlock = MOVE_INFO_TILES
 };
 
-static const u8 sText_MoveInfoPhysical[] = _("PHYSICAL");
-static const u8 sText_MoveInfoSpecial[] = _("SPECIAL");
-static const u8 sText_MoveInfoStatus[] = _("STATUS");
 static const u8 sText_MoveInfoPower[] = _("POWER ");
-static const u8 sText_MoveInfoAccuracy[] = _("ACC. ");
-
-static const u8 *const sMoveInfoCategoryNames[] =
-{
-    sText_MoveInfoPhysical,
-    sText_MoveInfoSpecial,
-    sText_MoveInfoStatus
-};
+static const u8 sText_MoveInfoAccuracy[] = _("ACCURACY ");
 
 static const u8 sMoveInfoTextColor[] = {14, 13, 15}; // as the move names
 
@@ -3050,7 +3040,6 @@ static void UpdateMoveInfoBox(void)
 {
     struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleBufferA[gActiveBattler][4]);
     u16 move = moveInfo->moves[gMoveSelectionCursor[gActiveBattler]];
-    u8 type = gBattleMoves[move].type;
     u8 power = gBattleMoves[move].power;
     u8 fontId = FONT_NORMAL;
     u8 *txtPtr;
@@ -3058,21 +3047,16 @@ static void UpdateMoveInfoBox(void)
     if (sMoveInfoWindow == 0 || move == MOVE_NONE)
         return;
     if (move == MOVE_HIDDEN_POWER)
-    {
-        type = GetHiddenPowerType(gActiveBattler);
         power = GetHiddenPowerPower(gActiveBattler);
-    }
 
     FillWindowPixelBuffer(sMoveInfoWindow - 1, PIXEL_FILL(14));
-    MoveInfoPrint(FONT_NORMAL, gTypeNames[type], 2, 0);
-    MoveInfoPrint(FONT_NORMAL, sMoveInfoCategoryNames[gBattleMoves[move].category], 56, 0);
 
     txtPtr = StringCopy(gDisplayedStringBattle, sText_MoveInfoPower);
     if (power <= 1)
         StringCopy(txtPtr, gText_MoveInterfaceNoValue);
     else
         ConvertIntToDecimalStringN(txtPtr, power, STR_CONV_MODE_LEFT_ALIGN, 3);
-    MoveInfoPrint(FONT_NORMAL, gDisplayedStringBattle, 111, 0);
+    MoveInfoPrint(FONT_NORMAL, gDisplayedStringBattle, 2, 0);
 
     txtPtr = StringCopy(gDisplayedStringBattle, sText_MoveInfoAccuracy);
     if (gBattleMoves[move].accuracy == 0)
@@ -3085,7 +3069,7 @@ static void UpdateMoveInfoBox(void)
         *txtPtr++ = CHAR_PERCENT;
         *txtPtr = EOS;
     }
-    MoveInfoPrint(FONT_NORMAL, gDisplayedStringBattle, 172, 0);
+    MoveInfoPrint(FONT_NORMAL, gDisplayedStringBattle, 82, 0);
 
     if (WrapMoveDescription(gDisplayedStringBattle, gMoveDescriptionPointers[move - 1], FONT_NORMAL) > 2)
     {
