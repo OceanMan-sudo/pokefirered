@@ -97,6 +97,7 @@ static const u8 sMultiscaleDescription[] = _("Halves damage at full HP.");
 static const u8 sRegeneratorDescription[] = _("Heals when switched out.");
 static const u8 sArmorTailDescription[] = _("Blocks foes' priority moves.");
 static const u8 sSolidRockDescription[] = _("Eases super effective hits.");
+static const u8 sNoGuardDescription[] = _("All moves to or from it hit.");
 
 
 
@@ -201,6 +202,7 @@ const u8 *const gAbilityDescriptionPointers[ABILITIES_COUNT] =
     [ABILITY_REGENERATOR] = sRegeneratorDescription,
     [ABILITY_ARMOR_TAIL] = sArmorTailDescription,
     [ABILITY_SOLID_ROCK] = sSolidRockDescription,
+    [ABILITY_NO_GUARD] = sNoGuardDescription,
 
 
 };
@@ -306,5 +308,6 @@ const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =
     [ABILITY_REGENERATOR] = _("REGENERATOR"),
     [ABILITY_ARMOR_TAIL] = _("ARMOR TAIL"),
     [ABILITY_SOLID_ROCK] = _("SOLID ROCK"),
+    [ABILITY_NO_GUARD] = _("NO GUARD"),
 
 };

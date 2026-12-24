@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **New ability NO GUARD (23 December, owner):** every move used by or on its holder hits, also during DIG, FLY and DIVE. Second ability of the PIDGEY and MACHOP families (MACHAMP's IRON FIST is gone). SLOWPOKE and SLOWBRO have REGENERATOR in place of OBLIVIOUS. Full game built; not played.
 - **Post-Champion rematches, JOY & MEG, TM swap (23 December, owner):** SHEA, HUGH, AMIRA, FINN and JOY & MEG's post-Champion teams match their new ones, and CHAD stays a {PKMN} BREEDER. JOY & MEG have four CHANSEY beside the BLISSEYS (48; 55 after the Champion). TMs: FOCUS PUNCH to Victory Road 2F, HAIL to Seafoam B1F (was a WATER STONE), PROTECT to the Celadon Dept. Store 2F clerk, Route 2's PROTECT ball removed.
 - **Prize room coin box (23 December, owner's screenshots):** the move tutor's menu was two tiles too wide and wiped the right side of the COINS box; prices now sit closer to the move names, like the POKéMON prize menu.
 - **Second Route 22 rival fight (23 December, owner, [notes](docs/owner_notes/2026-12-23_route22_rival.md)):** his Silph Co. team grown to 49–53 plus HERACROSS, with held items, and new lines.
@@ -631,7 +632,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Tropius | Grass/Flying | Grass/Dragon |
 
 ### Pokémon abilities
-131 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
+138 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
 
 | Pokémon | Original | Now |
 |---|---|---|
@@ -668,7 +669,9 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Persian | Limber | Limber/Technician |
 | Primeape | Vital Spirit | Vital Spirit/Moxie |
 | Poliwrath | Water Absorb/Damp | Water Absorb/Swift Swim |
-| Machamp | Guts | Guts/Iron Fist |
+| Pidgey, Pidgeotto, Pidgeot | Keen Eye | Keen Eye/No Guard (23 December) |
+| Machop, Machoke, Machamp | Guts | Guts/No Guard (23 December) |
+| Slowpoke, Slowbro | Oblivious/Own Tempo | Regenerator/Own Tempo (23 December) |
 | Rapidash | Run Away/Flash Fire | Speed Boost/Flash Fire |
 | Farfetch'd | Keen Eye/Inner Focus | Guts/Super Luck |
 | Dodrio | Run Away/Early Bird | Guts/Early Bird |

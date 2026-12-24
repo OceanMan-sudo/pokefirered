@@ -6,7 +6,7 @@
 |---|---|
 | Type | Fighting |
 | Ability 1 | Guts |
-| Ability 2 | — |
+| Ability 2 | No Guard |
 | Wild held item | — |
 | Gender | 25% female |
 | Egg groups | Human Like |
@@ -118,7 +118,7 @@
 
 ## Changed from FireRed
 
-- **Abilities:** Guts → Guts
+- **Abilities:** Guts → Guts or No Guard
 - **Level-up moves:** rebuilt
 - **TMs and HMs:** added TM15 Fae Voice, TM16 Light Screen, TM21 Poison Jab, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch

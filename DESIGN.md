@@ -119,7 +119,7 @@ Steel no longer resists Ghost or Dark.
 | Super Luck | Higher critical-hit chance (+1 stage) | Spearow, Fearow, Farfetch'd, Spinarak, Ariados, Murkrow |
 | Technician | 1.5× for moves with 60 power or less | Meowth, Persian, Mr. Mime, Scyther, Furret, Aipom, Scizor, Smeargle, Hitmontop |
 | Ice Body | Heals 1/16 HP each turn in hail, and hail does not hurt it | Seel, Dewgong |
-| Iron Fist | 1.2× for punching moves (the list also includes Poison Jab) | Machamp, Hitmonchan, Kangaskhan, Ledian |
+| Iron Fist | 1.2× for punching moves (the list also includes Poison Jab) | Hitmonchan, Kangaskhan, Ledian |
 | Reckless | 1.2× for recoil and jump-kick moves | Hitmonlee |
 | Snow Warning | Starts five turns of hail on entering | Jynx, Delibird |
 | Snow Cloak | Attacks against it are 20% less accurate in hail, and hail does not hurt it | Articuno, Sneasel, Swinub, Piloswine |
@@ -133,9 +133,10 @@ Steel no longer resists Ghost or Dark.
 | Moxie | +1 Attack each time its move knocks out a Pokémon. Spikes, Future Sight and end-of-turn damage do not count | Primeape, Pinsir, Murkrow, Heracross, Mightyena |
 | Sheer Force | 1.3× power for moves with an extra effect (flinch, status, confusion or stat change, including Fake Out), and that effect never happens. Those moves also get no King's Rock flinch or Shell Bell healing. Drawback moves such as Overheat, trapping moves, Thrash-style moves, Thief, Knock Off and Pay Day are unchanged | Nidoqueen, Nidoking, Tauros, Granbull |
 | Multiscale | Halves attack damage while at full HP. Fixed-damage moves such as Seismic Toss ignore it | Dragonite |
-| Regenerator | Heals 1/3 of max HP when it switches out, including by Baton Pass, Roar or Whirlwind | Slowking; Tangela (second ability, 8 December) |
+| Regenerator | Heals 1/3 of max HP when it switches out, including by Baton Pass, Roar or Whirlwind | Slowpoke, Slowbro (23 December), Slowking; Tangela (second ability, 8 December) |
 | Armor Tail | Foes' moves with raised priority (Quick Attack, Extreme Speed, Fake Out, Aqua Jet and so on) fail when aimed at it or its partner, with "…'s ARMOR TAIL blocks …!". Its own side's moves and self-targeting moves such as Protect are unaffected (13 December) | Girafarig (in place of Inner Focus) |
 | Solid Rock | Super effective hits do 3/4 of their damage (a hit that a second type cancels out is unchanged). Trainer AI damage estimates allow for it (23 December) | Rhyhorn, Rhydon (in place of Reckless) |
+| No Guard | Every move it uses or that targets it hits: accuracy, evasion and BrightPowder are ignored, and Dig, Fly and Dive don't dodge. One-hit KO moves always work if the user's level is not lower. Protect and type immunities still stop moves (23 December) | Pidgey, Pidgeotto, Pidgeot and Machop, Machoke, Machamp (second abilities) |
 
 Trainer Pokémon use their first ability unless their team entry asks for the second (`.secondAbility = TRUE` in `src/data/trainer_parties.h`). Only Brock's Geodude does, which gives it Sturdy.
 

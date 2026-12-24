@@ -6,7 +6,7 @@
 |---|---|
 | Type | Normal / Flying |
 | Ability 1 | Keen Eye |
-| Ability 2 | — |
+| Ability 2 | No Guard |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Flying |
@@ -85,6 +85,7 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Stats:** Atk 80 → 70, SpA 70 → 90, Spe 91 → 101 (total 469 → 489)
+- **Abilities:** Keen Eye → Keen Eye or No Guard
 - **Level-up moves:** rebuilt; added Ominous Wind, Mud-Slap, Twister, Air Cutter, Air Slash, Roost, Sky Attack, Boomburst
 - **TMs and HMs:** added TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind
