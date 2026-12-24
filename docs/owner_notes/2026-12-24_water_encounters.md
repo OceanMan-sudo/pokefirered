@@ -8,7 +8,7 @@ The owner wants nearby places to share one water table per region. One region at
 |---|---|---|
 | Viridian | Pallet Town, Viridian City, Route 22 | **In the game 24 December** (not tested) |
 | Cerulean | Cerulean City, Routes 4, 6, 24, 25 | **In the game 24 December** (not tested) |
-| Vermilion | Vermilion City, S.S. Anne exterior, Route 11 | surfing, GOOD and SUPER ROD |
+| Vermilion | Vermilion City, S.S. Anne exterior, Route 11 | **In the game 24 December** (not tested) |
 | East coast | Routes 10, 12, 13 | surfing, GOOD and SUPER ROD |
 | South sea | Cinnabar Island, Routes 19, 20, 21 | rods; Cinnabar's surfing (the routes' surfing is done) |
 | One-offs | Celadon's pond, Cerulean Cave, Route 23 | Route 23 rods only, the others everything |
@@ -66,3 +66,19 @@ Cerulean Cave and Route 23 go higher. OLD ROD tables were done earlier, but the 
 | OLD | GOLDEEN 10-13 (70%), REMORAID 10-15 (30%) |
 | GOOD | STARYU 18-21 (60%), PSYDUCK 18-22 (20%), HORSEA 20-24 (20%) |
 | SUPER | SEADRA 30-35 (40%), GOLDUCK 30-35 (40%), SEAKING 30-35 (15%), GYARADOS 34-38 (4%), GYARADOS 38-40 (1%) |
+
+### Vermilion region (owner, 24 December)
+
+| Chance | Surfing | Levels |
+|---|---|---|
+| 40% | CHINCHOU | 20-30 |
+| 20% | HORSEA | 20-30 |
+| 20% | TENTACOOL | 32-36 |
+| 15% | TENTACOOL | 34-38 |
+| 5% | LANTURN | 37-40 |
+
+| Rod | Pokémon |
+|---|---|
+| OLD | GOLDEEN 12-15 (70%), REMORAID 12-17 (30%) |
+| GOOD | CHINCHOU 18-21 (60%), KRABBY 18-22 (20%), HORSEA 20-24 (20%) |
+| SUPER | CHINCHOU 25-30 (40%), KRABBY 25-31 (40%), KINGLER 30-35 (15%), LANTURN 34-38 (4%), LANTURN 38-40 (1%) |

@@ -53,7 +53,6 @@
 | One Island Kindle Road | Super Rod | 25–35 | 1% |
 | One Island Treasure Beach | Super Rod | 25–35 | 1% |
 | Route 10 | Super Rod | 25–35 | 1% |
-| Route 11 | Super Rod | 25–35 | 1% |
 | Route 12 | Super Rod | 25–35 | 1% |
 | Route 13 | Super Rod | 25–35 | 1% |
 | Route 19 | Super Rod | 25–35 | 1% |
@@ -71,7 +70,6 @@
 | Route 6 | Good Rod | 18–22 | 20% |
 | Route 6 | Grass | 14–16 | 19% |
 | Route 6 | Surfing | 20–30 | 40% |
-| S.S. Anne Exterior | Super Rod | 25–35 | 1% |
 | Safari Zone Center | Surfing | 20–30 | 20% |
 | Safari Zone East | Surfing | 20–30 | 20% |
 | Safari Zone North | Surfing | 20–30 | 20% |
@@ -92,7 +90,6 @@
 | Three Island Bond Bridge | Super Rod | 25–35 | 1% |
 | Two Island Cape Brink | Super Rod | 15–35 | 5% |
 | Two Island Cape Brink | Surfing | 37–40 | 80% |
-| Vermilion City | Super Rod | 25–35 | 1% |
 
 ## Level-up moves
 

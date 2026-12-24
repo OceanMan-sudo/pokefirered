@@ -30,7 +30,13 @@
 | One Island | Surfing | 40–42 | 5% |
 | One Island Kindle Road | Surfing | 40–42 | 5% |
 | One Island Treasure Beach | Surfing | 40–42 | 5% |
+| Route 11 | Super Rod | 34–40 | 5% |
+| Route 11 | Surfing | 37–40 | 5% |
+| S.S. Anne Exterior | Super Rod | 34–40 | 5% |
+| S.S. Anne Exterior | Surfing | 37–40 | 5% |
 | Three Island Bond Bridge | Surfing | 40–42 | 5% |
+| Vermilion City | Super Rod | 34–40 | 5% |
+| Vermilion City | Surfing | 37–40 | 5% |
 
 ## Level-up moves
 

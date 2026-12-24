@@ -32,7 +32,6 @@
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 40% |
 | One Island | Super Rod | 15–25 | 40% |
 | Route 19 | Surfing | 34–38 | 20% |
-| S.S. Anne Exterior | Super Rod | 15–25 | 40% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
@@ -43,7 +42,6 @@
 | Seafoam Islands B4F | Good Rod | 20–25 | 20% |
 | Seafoam Islands B4F | Super Rod | 25–40 | 40% |
 | Seafoam Islands B4F | Surfing | 30–37 | 20% |
-| Vermilion City | Super Rod | 15–25 | 40% |
 
 ## Level-up moves
 

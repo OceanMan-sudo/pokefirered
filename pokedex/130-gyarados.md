@@ -43,7 +43,6 @@
 | One Island Kindle Road | Super Rod | 15–25 | 15% |
 | One Island Treasure Beach | Super Rod | 15–25 | 15% |
 | Route 10 | Super Rod | 15–25 | 15% |
-| Route 11 | Super Rod | 15–25 | 15% |
 | Route 12 | Super Rod | 15–25 | 15% |
 | Route 13 | Super Rod | 15–25 | 15% |
 | Route 19 | Super Rod | 15–25 | 15% |
@@ -56,7 +55,6 @@
 | Route 25 | Super Rod | 34–40 | 5% |
 | Route 4 | Super Rod | 34–40 | 5% |
 | Route 6 | Super Rod | 34–40 | 5% |
-| S.S. Anne Exterior | Super Rod | 15–25 | 15% |
 | Seven Island Tanoby Ruins | Super Rod | 15–25 | 15% |
 | Seven Island Trainer Tower | Super Rod | 15–25 | 15% |
 | Six Island Green Path | Super Rod | 15–25 | 15% |
@@ -66,7 +64,6 @@
 | Three Island Berry Forest | Super Rod | 15–25 | 15% |
 | Three Island Bond Bridge | Super Rod | 15–25 | 15% |
 | Two Island Cape Brink | Super Rod | 15–25 | 15% |
-| Vermilion City | Super Rod | 15–25 | 15% |
 
 ## Level-up moves
 

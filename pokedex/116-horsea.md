@@ -51,8 +51,8 @@
 | One Island Treasure Beach | Super Rod | 15–25 | 80% |
 | Route 10 | Good Rod | 5–15 | 60% |
 | Route 10 | Super Rod | 15–35 | 84% |
-| Route 11 | Good Rod | 5–15 | 60% |
-| Route 11 | Super Rod | 15–35 | 84% |
+| Route 11 | Good Rod | 20–24 | 20% |
+| Route 11 | Surfing | 20–30 | 20% |
 | Route 12 | Good Rod | 5–15 | 60% |
 | Route 12 | Super Rod | 15–35 | 84% |
 | Route 13 | Good Rod | 5–15 | 60% |
@@ -71,8 +71,8 @@
 | Route 25 | Good Rod | 20–24 | 20% |
 | Route 4 | Good Rod | 20–24 | 20% |
 | Route 6 | Good Rod | 20–24 | 20% |
-| S.S. Anne Exterior | Good Rod | 5–15 | 60% |
-| S.S. Anne Exterior | Super Rod | 15–35 | 44% |
+| S.S. Anne Exterior | Good Rod | 20–24 | 20% |
+| S.S. Anne Exterior | Surfing | 20–30 | 20% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
@@ -93,8 +93,8 @@
 | Six Island Water Path | Super Rod | 15–25 | 40% |
 | Three Island Bond Bridge | Good Rod | 5–15 | 80% |
 | Three Island Bond Bridge | Super Rod | 15–25 | 80% |
-| Vermilion City | Good Rod | 5–15 | 60% |
-| Vermilion City | Super Rod | 15–35 | 44% |
+| Vermilion City | Good Rod | 20–24 | 20% |
+| Vermilion City | Surfing | 20–30 | 20% |
 
 ## Level-up moves
 

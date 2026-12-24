@@ -45,7 +45,7 @@
 | One Island Treasure Beach | Old Rod | 5 | 30% |
 | Pallet Town | Good Rod | 20–24 | 20% |
 | Route 10 | Old Rod | 5 | 30% |
-| Route 11 | Old Rod | 5 | 30% |
+| Route 11 | Old Rod | 12–17 | 30% |
 | Route 12 | Old Rod | 5 | 30% |
 | Route 13 | Old Rod | 5 | 30% |
 | Route 19 | Old Rod | 5 | 30% |
@@ -62,7 +62,7 @@
 | Route 25 | Old Rod | 10–15 | 30% |
 | Route 4 | Old Rod | 10–15 | 30% |
 | Route 6 | Old Rod | 10–15 | 30% |
-| S.S. Anne Exterior | Old Rod | 5 | 30% |
+| S.S. Anne Exterior | Old Rod | 12–17 | 30% |
 | Seven Island Tanoby Ruins | Old Rod | 5 | 30% |
 | Seven Island Trainer Tower | Old Rod | 5 | 30% |
 | Six Island Green Path | Old Rod | 5 | 30% |
@@ -72,7 +72,7 @@
 | Three Island Berry Forest | Old Rod | 5 | 30% |
 | Three Island Bond Bridge | Old Rod | 5 | 30% |
 | Two Island Cape Brink | Old Rod | 5 | 30% |
-| Vermilion City | Old Rod | 5 | 30% |
+| Vermilion City | Old Rod | 12–17 | 30% |
 | Viridian City | Good Rod | 20–24 | 20% |
 
 ## Level-up moves

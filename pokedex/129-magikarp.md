@@ -44,7 +44,6 @@
 | One Island Kindle Road | Good Rod | 5–15 | 20% |
 | One Island Treasure Beach | Good Rod | 5–15 | 20% |
 | Route 10 | Good Rod | 5–15 | 20% |
-| Route 11 | Good Rod | 5–15 | 20% |
 | Route 12 | Good Rod | 5–15 | 20% |
 | Route 13 | Good Rod | 5–15 | 20% |
 | Route 19 | Good Rod | 5–15 | 20% |
@@ -52,7 +51,6 @@
 | Route 21 North | Good Rod | 5–15 | 20% |
 | Route 21 South | Good Rod | 5–15 | 20% |
 | Route 23 | Good Rod | 5–15 | 20% |
-| S.S. Anne Exterior | Good Rod | 5–15 | 20% |
 | Safari Zone Center | Old Rod | 5–15 | 100% |
 | Safari Zone East | Old Rod | 5–15 | 100% |
 | Safari Zone North | Old Rod | 5–15 | 100% |
@@ -66,7 +64,6 @@
 | Three Island Berry Forest | Good Rod | 5–15 | 20% |
 | Three Island Bond Bridge | Good Rod | 5–15 | 20% |
 | Two Island Cape Brink | Good Rod | 5–15 | 20% |
-| Vermilion City | Good Rod | 5–15 | 20% |
 
 - Gift: Route 4 Pokémon Center 1F, level 5
 

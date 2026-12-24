@@ -28,6 +28,9 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | One Island Treasure Beach | Grass | 40–41 | 14% |
+| Route 11 | Super Rod | 30–35 | 15% |
+| S.S. Anne Exterior | Super Rod | 30–35 | 15% |
+| Vermilion City | Super Rod | 30–35 | 15% |
 
 ## Level-up moves
 
