@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **Route 23 and Victory Road:** wild tables, items and all 12 trainers are in, moves toned down (owner: not a difficulty hack); he is testing them and will report his levels for the Elite Four ([notes](docs/owner_notes/2026-12-23_route23_victory_road.md)). Told him the second Route 22 rival fight (still FireRed's team, ace 53) comes before Route 23; he wants it redone first: team draft sent, waiting for his answer ([draft](docs/owner_notes/2026-12-23_route22_rival.md)). The League is next.
+- **Route 22 rival, Route 23 and Victory Road:** everything is in (rival 49–53 with HERACROSS and new lines, wild tables, items, 12 trainers); the owner is testing the whole way to the League and will decide the Elite Four's levels from it ([Victory Road](docs/owner_notes/2026-12-23_route23_victory_road.md), [rival](docs/owner_notes/2026-12-23_route22_rival.md)). The League is next.
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).

@@ -16,7 +16,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 4. **Pokémon Mansion** (started 21 December, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)): ~~all doors open~~ and ~~MR. FUJI's diaries quest~~ and ~~encounters~~, ~~trainers~~ and ~~items~~: ✅ done and tested 21 December (last touch-ups to retest).
 5. ~~**Sevii Islands 1–3**~~ ✅ done and tested 22–23 December ([notes](docs/owner_notes/2026-12-22_sevii_islands.md)). Next, before GIOVANNI: the owner's **QoL additions**, including custom music ([MIDI notes](docs/owner_notes/2026-12-23_custom_music.md)).
 6. ~~**Viridian Gym**~~ ✅ done and tested 23 December ([notes](docs/owner_notes/2026-12-23_viridian_gym.md)); 7-badge cap 52.
-7. **Route 23, Victory Road, the League**: Elite Four, the second Route 22 rival fight and the Champion (all still FireRed's).
+7. **Route 23, Victory Road, the League**: Route 22's second rival fight, Route 23 and Victory Road are in (23 December, owner testing); the Elite Four and the Champion are still FireRed's.
 8. **Day/night cycle** (owner, 23 December: after the League, as part of the final Kanto pass): prototype tested and liked, kept on branch `day-night` ([how to pick it up](docs/owner_notes/2026-12-23_day_night.md#prototype-built-23-december)). Left: all outdoor maps, windows town by town, an on/off option.
 9. **Water sweep** (owner, 1 December): every GOOD ROD, SUPER ROD and surfing table in one pass, including MANTINE, GIRAFARIG and STARYU plans below. Surfing is already done for Routes 19–21 and the Fuchsia pond; fishing is still open everywhere except the OLD ROD.
 10. **Lavender Town full revisit** (planned after Route 8 and Celadon; only the first changes are done).
@@ -135,7 +135,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Pallet Town | | ✅ | ✅ | ✅ |
 | Route 1 | | ✅ | ✅ | — |
 | Viridian City | Old Rod hint (BUG-07) | ✅ | ✅ | — |
-| Route 22 | Second rival fight (before the League) is still FireRed's: do it with the League | ✅ | ✅ | — |
+| Route 22 | Second rival fight redone 23 December (Lv 49–53, untested) | ✅ | ✅ | — |
 | Route 2 | | ✅ | ✅ | ✅ |
 | Viridian Forest | | ✅ | ✅ | ✅ |
 | Pewter City | | ✅ | ✅ | ✅ |
