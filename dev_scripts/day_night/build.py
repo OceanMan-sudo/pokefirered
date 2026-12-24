@@ -15,9 +15,13 @@ NUM_PRIMARY = 640
 LIGHTS = {
     "General": {2: (15, 15), 3: (8, 12)},
     "CeladonCity": {8: (13, 6), 10: (9, 10)},
+    "PalletTown": {9: (9, 9)},
+    "ViridianCity": {12: (13, 13)},
+    "PewterCity": {9: (9, 9), 11: (12, 12)},
+    "CeruleanCity": {8: (8, 4), 11: (15, 7)},
 }
 INSTEAD = {3: 9}                          # what other tiles use in place of the light colour
-TOWNS = ["CeladonCity", "CeruleanCity", "SeviiIslands123", "SeviiIslands45"]
+TOWNS = ["CeladonCity", "PalletTown", "ViridianCity", "PewterCity", "CeruleanCity", "SeviiIslands123", "SeviiIslands45"]
 # tile: (palette, colours that are glass, rows of the tile that hold glass)
 ALL = range(8)
 GLASS = {
@@ -38,6 +42,16 @@ GLASS = {
         # The Dept. Store's angled side panes (648, 660, 662, 676, 678, 687) stay dark: lit, they look jagged
         703: (8, (6, 7), ALL),                                              # Game Corner
         763: (3, (13,), ALL), 779: (3, (12,), ALL),                         # Dept. Store top floor
+    },
+    "PalletTown": {t: (9, (8, 9, 10), ALL) for t in (649, 665, 654, 655)},  # OAK's lab (its door is palette 10)
+    "ViridianCity": {t: (12, (12, 13, 14), ALL) for t in (684, 685, 695, 696)},  # Route 22's League gate
+    "PewterCity": {
+        **{t: (9, (8, 9, 10), ALL) for t in (662, 663, 678, 679)},          # houses
+        671: (11, (6, 12), ALL), 687: (11, (5,), ALL),                      # museum, both buildings
+    },
+    "CeruleanCity": {
+        693: (8, (4, 14, 15), range(1, 5)),                                 # Bike Shop, upper floor
+        711: (11, (7,), range(5, 8)), 727: (11, (7,), range(1)),            # cottages (BILL's, card shop): attic
     },
 }
 ALREADY_LIT = {384}
@@ -74,6 +88,11 @@ def words(t):
 def make(name, get, used, lo, hi):
     light = light_colours(name)
     lit = {}
+    if name != "General":                 # shared tiles that this town draws in one of its own palettes
+        own = {p: c for p, (c, _) in LIGHTS.get(name, {}).items()}
+        for i, ps in used.items():
+            if i < NUM_PRIMARY and any(own[p] in get(i) for p in ps & set(own)):
+                raise SystemExit(f"{name}: shared tile {i} uses a light colour")
     for i, (p, colours, rows) in GLASS.get(name, {}).items():
         if used.get(i) != {p}: raise SystemExit(f"{name} tile {i}: palettes {used.get(i)}, expected {p}")
         t = list(get(i))

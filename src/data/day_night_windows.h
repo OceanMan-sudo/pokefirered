@@ -2,6 +2,9 @@
 
 extern const struct Tileset gTileset_General;
 extern const struct Tileset gTileset_CeladonCity;
+extern const struct Tileset gTileset_PalletTown;
+extern const struct Tileset gTileset_ViridianCity;
+extern const struct Tileset gTileset_PewterCity;
 extern const struct Tileset gTileset_CeruleanCity;
 extern const struct Tileset gTileset_SeviiIslands123;
 extern const struct Tileset gTileset_SeviiIslands45;
@@ -92,21 +95,93 @@ static const u32 sWindowTiles_CeladonCity_Normal[][8] =
     {0x7CCCCCC7, 0x7CCCCCC7, 0x77777777, 0x22222222, 0x44444444, 0x77777777, 0x55555555, 0x55555555},
 };
 
-static const u16 sWindowTileIds_CeruleanCity[] = {680, 695, 696, 734};
+static const struct WindowLight sWindowLights_PalletTown[] = {{9, 9, 9}};
+
+static const u16 sWindowTileIds_PalletTown[] = {649, 654, 655, 665};
+
+static const u32 sWindowTiles_PalletTown_Lit[][8] =
+{
+    {0x55555555, 0x44444444, 0x11CECCCC, 0x7511EBBB, 0x9971CDFB, 0x99951EFB, 0x99971EFB, 0x99971EBB},
+    {0x7777777C, 0x9999997C, 0x9999997C, 0x9999997B, 0x9999997B, 0x9999997B, 0x9999997B, 0x9999997B},
+    {0x77777777, 0x99977999, 0x99977999, 0x99977999, 0x99977999, 0x99977999, 0x99977999, 0x99977999},
+    {0x99E51ECC, 0xEE71CDCC, 0x7511ECCC, 0x11CEBBBB, 0xEEDFFFFB, 0xBFFFFFFB, 0xBFFFFFFB, 0xBBBBBBBB},
+};
+
+static const u32 sWindowTiles_PalletTown_Normal[][8] =
+{
+    {0x55555555, 0x44444444, 0x11CECCCC, 0x7511EBBB, 0xAA71CDFB, 0x99951EFB, 0x99971EFB, 0x88871EBB},
+    {0x7777777C, 0xAAAAAA7C, 0xAAAAAA7C, 0xAAAAAA7B, 0x9999997B, 0x9999997B, 0x8888887B, 0x8888887B},
+    {0x77777777, 0xAAA77AAA, 0xAAA77AAA, 0xAAA77AAA, 0x99977999, 0x99977999, 0x88877888, 0x88877888},
+    {0x88E51ECC, 0xEE71CDCC, 0x7511ECCC, 0x11CEBBBB, 0xEEDFFFFB, 0xBFFFFFFB, 0xBFFFFFFB, 0xBBBBBBBB},
+};
+
+static const struct WindowLight sWindowLights_ViridianCity[] = {{12, 13, 13}};
+
+static const u16 sWindowTileIds_ViridianCity[] = {684, 685, 695, 696};
+
+static const u32 sWindowTiles_ViridianCity_Lit[][8] =
+{
+    {0xDDD69888, 0xDDD69888, 0xDDD69888, 0xDDD69888, 0x99969888, 0x77769888, 0x77779888, 0x88888888},
+    {0x88896DDD, 0x88896DDD, 0x88896DDD, 0x88896DDD, 0x88896999, 0x88898777, 0x88897777, 0x88888888},
+    {0x66666666, 0x99999999, 0x99999888, 0x66669888, 0xDDD69888, 0xDDD69888, 0xDDD69888, 0xDDD69888},
+    {0x66666666, 0x99999999, 0x88899999, 0x88896666, 0x88896DDD, 0x88896DDD, 0x88896DDD, 0x88896DDD},
+};
+
+static const u32 sWindowTiles_ViridianCity_Normal[][8] =
+{
+    {0xDDD69888, 0xDDD69888, 0xCCC69888, 0xCCC69888, 0x99969888, 0x77769888, 0x77779888, 0x88888888},
+    {0x88896DDD, 0x88896DDD, 0x88896CCC, 0x88896CCC, 0x88896999, 0x88898777, 0x88897777, 0x88888888},
+    {0x66666666, 0x99999999, 0x99999888, 0x66669888, 0xEEE69888, 0xEEE69888, 0xEEE69888, 0xDDD69888},
+    {0x66666666, 0x99999999, 0x88899999, 0x88896666, 0x88896EEE, 0x88896EEE, 0x88896EEE, 0x88896DDD},
+};
+
+static const struct WindowLight sWindowLights_PewterCity[] = {{9, 9, 9}, {11, 12, 12}};
+
+static const u16 sWindowTileIds_PewterCity[] = {662, 663, 671, 678, 679, 687};
+
+static const u32 sWindowTiles_PewterCity_Lit[][8] =
+{
+    {0xBBBBB522, 0x9999B522, 0x9999B533, 0x9999B522, 0xBBBBB522, 0x9999B522, 0x9999B533, 0x9999B522},
+    {0x25BBBBBB, 0x25B9999B, 0x35B9999B, 0x25B9999B, 0x25BBBBBB, 0x25B9999B, 0x35B9999B, 0x25B9999B},
+    {0x99999999, 0x77777777, 0x7CC7BCC7, 0x7CC7BCC7, 0x77777777, 0x7CC7BCC7, 0x7CC7BCC7, 0x77777777},
+    {0x9999B522, 0xBBBBB522, 0x55555533, 0x11111133, 0x33333333, 0x55555555, 0x77777777, 0x55555555},
+    {0x25B9999B, 0x25BBBBBB, 0x35555555, 0x31111111, 0x33333333, 0x55555555, 0x77777777, 0x55555555},
+    {0x7CC7BCC7, 0x7CC7BCC7, 0x7BBBBBB7, 0xDDDDDDDD, 0x22222222, 0x22222222, 0x77777777, 0x11111111},
+};
+
+static const u32 sWindowTiles_PewterCity_Normal[][8] =
+{
+    {0xBBBBB522, 0xAAAAB522, 0xAAAAB533, 0x9999B522, 0xBBBBB522, 0x9999B522, 0x9999B533, 0x8888B522},
+    {0x25BBBBBB, 0x25BAAAAB, 0x35BAAAAB, 0x25B9999B, 0x25BBBBBB, 0x25B9999B, 0x35B9999B, 0x25B8888B},
+    {0x99999999, 0x77777777, 0x7CC7BCC7, 0x7CC7BCC7, 0x77777777, 0x7667B667, 0x7667B667, 0x77777777},
+    {0x8888B522, 0xBBBBB522, 0x55555533, 0x11111133, 0x33333333, 0x55555555, 0x77777777, 0x55555555},
+    {0x25B8888B, 0x25BBBBBB, 0x35555555, 0x31111111, 0x33333333, 0x55555555, 0x77777777, 0x55555555},
+    {0x7557B557, 0x7557B557, 0x7BBBBBB7, 0xDDDDDDDD, 0x22222222, 0x22222222, 0x77777777, 0x11111111},
+};
+
+static const struct WindowLight sWindowLights_CeruleanCity[] = {{8, 8, 4}, {11, 15, 7}};
+
+static const u16 sWindowTileIds_CeruleanCity[] = {680, 693, 695, 696, 711, 727, 734};
 
 static const u32 sWindowTiles_CeruleanCity_Lit[][8] =
 {
     {0x00000007, 0x00000072, 0x00000073, 0x00000075, 0x77000077, 0x91707773, 0x9977AA72, 0x997ACC73},
+    {0xDDDDDDBB, 0x88888CBB, 0x88888CBB, 0x88888CBB, 0x88888CBB, 0xDDDDDCBB, 0xCCCCCCBB, 0xBBBBBBBB},
     {0x77000000, 0x73700000, 0x97570000, 0x09770000, 0x59670000, 0x97700000, 0x75550000, 0x50000000},
     {0x75AC7775, 0xD7C76777, 0xD7777799, 0x72275900, 0x73376955, 0x07707799, 0x55555577, 0x55555555},
+    {0xEEEEEEEE, 0xDDDDDDDD, 0x77777777, 0x55555555, 0x55555555, 0xFFFFFF99, 0xFFFFFF99, 0xFFFFFF55},
+    {0xFFFFFF99, 0x55555599, 0x88888855, 0x99999999, 0x99999999, 0x66666666, 0x44444447, 0x77777777},
     {0x00077777, 0x07777777, 0x767977D7, 0x7697DD77, 0x76907796, 0x07799977, 0x55577755, 0x00055555},
 };
 
 static const u32 sWindowTiles_CeruleanCity_Normal[][8] =
 {
     {0x00000007, 0x00000072, 0x00000073, 0x00000075, 0x77000077, 0x81707773, 0x8877AA72, 0x997ACC73},
+    {0xDDDDDDBB, 0xEEEEECBB, 0xEEEEECBB, 0x44444CBB, 0xFFFFFCBB, 0xDDDDDCBB, 0xCCCCCCBB, 0xBBBBBBBB},
     {0x77000000, 0x73700000, 0x97570000, 0x09770000, 0x58670000, 0x87700000, 0x75550000, 0x50000000},
     {0x75AC7775, 0xD7C76777, 0xD7777799, 0x72275900, 0x73376855, 0x07707788, 0x55555577, 0x55555555},
+    {0xEEEEEEEE, 0xDDDDDDDD, 0x77777777, 0x55555555, 0x55555555, 0x77777799, 0x77777799, 0x77777755},
+    {0x77777799, 0x55555599, 0x88888855, 0x99999999, 0x99999999, 0x66666666, 0x44444447, 0x77777777},
     {0x00077777, 0x07777777, 0x767977D7, 0x7697DD77, 0x76807786, 0x07788877, 0x55577755, 0x00055555},
 };
 
@@ -142,7 +217,10 @@ static const struct WindowTiles sWindowTiles[] =
 {
     {&gTileset_General, sWindowLights_General, sWindowTileIds_General, sWindowTiles_General_Lit, sWindowTiles_General_Normal, ARRAY_COUNT(sWindowTileIds_General), ARRAY_COUNT(sWindowLights_General)},
     {&gTileset_CeladonCity, sWindowLights_CeladonCity, sWindowTileIds_CeladonCity, sWindowTiles_CeladonCity_Lit, sWindowTiles_CeladonCity_Normal, ARRAY_COUNT(sWindowTileIds_CeladonCity), ARRAY_COUNT(sWindowLights_CeladonCity)},
-    {&gTileset_CeruleanCity, NULL, sWindowTileIds_CeruleanCity, sWindowTiles_CeruleanCity_Lit, sWindowTiles_CeruleanCity_Normal, ARRAY_COUNT(sWindowTileIds_CeruleanCity), 0},
+    {&gTileset_PalletTown, sWindowLights_PalletTown, sWindowTileIds_PalletTown, sWindowTiles_PalletTown_Lit, sWindowTiles_PalletTown_Normal, ARRAY_COUNT(sWindowTileIds_PalletTown), ARRAY_COUNT(sWindowLights_PalletTown)},
+    {&gTileset_ViridianCity, sWindowLights_ViridianCity, sWindowTileIds_ViridianCity, sWindowTiles_ViridianCity_Lit, sWindowTiles_ViridianCity_Normal, ARRAY_COUNT(sWindowTileIds_ViridianCity), ARRAY_COUNT(sWindowLights_ViridianCity)},
+    {&gTileset_PewterCity, sWindowLights_PewterCity, sWindowTileIds_PewterCity, sWindowTiles_PewterCity_Lit, sWindowTiles_PewterCity_Normal, ARRAY_COUNT(sWindowTileIds_PewterCity), ARRAY_COUNT(sWindowLights_PewterCity)},
+    {&gTileset_CeruleanCity, sWindowLights_CeruleanCity, sWindowTileIds_CeruleanCity, sWindowTiles_CeruleanCity_Lit, sWindowTiles_CeruleanCity_Normal, ARRAY_COUNT(sWindowTileIds_CeruleanCity), ARRAY_COUNT(sWindowLights_CeruleanCity)},
     {&gTileset_SeviiIslands123, NULL, sWindowTileIds_SeviiIslands123, sWindowTiles_SeviiIslands123_Lit, sWindowTiles_SeviiIslands123_Normal, ARRAY_COUNT(sWindowTileIds_SeviiIslands123), 0},
     {&gTileset_SeviiIslands45, NULL, sWindowTileIds_SeviiIslands45, sWindowTiles_SeviiIslands45_Lit, sWindowTiles_SeviiIslands45_Normal, ARRAY_COUNT(sWindowTileIds_SeviiIslands45), 0},
 };
