@@ -4,6 +4,7 @@
 #include "bg_regs.h"
 #include "cable_club.h"
 #include "credits.h"
+#include "day_night.h"
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "event_scripts.h"
@@ -1490,6 +1491,9 @@ static void OverworldBasic(void)
     UpdatePaletteFade();
     UpdateTilesetAnimations();
     DoScheduledBgTilemapCopiesToVram();
+    // Not if this frame has just switched to another screen
+    if (gMain.callback2 == CB2_Overworld || gMain.callback2 == CB2_OverworldBasic)
+        DayNight_Update(gMain.callback2 == CB2_Overworld);
 }
 
 // This CB2 is used when starting
@@ -1765,6 +1769,7 @@ static void VBlankCB_Field(void)
     FieldUpdateBgTilemapScroll();
     TransferPlttBuffer();
     TransferTilesetAnimsBuffer();
+    DayNight_TransferWindowTiles();
 }
 
 static void InitCurrentFlashLevelScanlineEffect(void)

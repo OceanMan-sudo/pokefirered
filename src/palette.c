@@ -1,6 +1,7 @@
 #include "global.h"
 #include "gflib.h"
 #include "util.h"
+#include "day_night.h"
 #include "decompress.h"
 #include "task.h"
 
@@ -80,6 +81,9 @@ static const u8 sRoundedDownGrayscaleMap[] =
 
 void LoadCompressedPalette(const u32 *src, u16 offset, u16 size)
 {
+    // The day/night tint keeps its colours in this buffer between frames (src/day_night.c)
+    if (gFieldTintState == FIELD_TINT_READY)
+        gFieldTintState = FIELD_TINT_STALE;
     LZDecompressWram(src, gPaletteDecompressionBuffer);
     CpuCopy16(gPaletteDecompressionBuffer, &gPlttBufferUnfaded[offset], size);
     CpuCopy16(gPaletteDecompressionBuffer, &gPlttBufferFaded[offset], size);
@@ -101,9 +105,10 @@ void TransferPlttBuffer(void)
 {
     if (!gPaletteFade.bufferTransferDisabled)
     {
-        void *src = gPlttBufferFaded;
+        void *src = (gFieldTintState == FIELD_TINT_READY) ? (void *)gPaletteDecompressionBuffer : gPlttBufferFaded;
         void *dest = (void *)PLTT;
-        DmaCopy16(3, src, dest, PLTT_SIZE);
+        if (gFieldTintState != FIELD_TINT_STALE)
+            DmaCopy16(3, src, dest, PLTT_SIZE);
         sPlttBufferTransferPending = FALSE;
         if (gPaletteFade.mode == HARDWARE_FADE && gPaletteFade.active)
             UpdateBlendRegisters();
@@ -180,7 +185,15 @@ bool8 BeginNormalPaletteFade(u32 selectedPalettes, s8 delay, u8 startY, u8 targe
         UpdatePaletteFade();
         temp = gPaletteFade.bufferTransferDisabled;
         gPaletteFade.bufferTransferDisabled = FALSE;
-        CpuCopy32(gPlttBufferFaded, (void *)PLTT, PLTT_SIZE);
+        if (gFieldTintState != FIELD_TINT_OFF)
+        {
+            DayNight_ApplyTint();
+            CpuCopy32(gPaletteDecompressionBuffer, (void *)PLTT, PLTT_SIZE);
+        }
+        else
+        {
+            CpuCopy32(gPlttBufferFaded, (void *)PLTT, PLTT_SIZE);
+        }
         sPlttBufferTransferPending = FALSE;
         if (gPaletteFade.mode == HARDWARE_FADE && gPaletteFade.active)
             UpdateBlendRegisters();

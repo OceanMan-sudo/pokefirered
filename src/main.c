@@ -1,5 +1,6 @@
 #include "global.h"
 #include "gflib.h"
+#include "day_night.h"
 #include "link.h"
 #include "link_rfu.h"
 #include "load_save.h"
@@ -232,6 +233,9 @@ void SetMainCallback2(MainCallback callback)
 {
     gMain.callback2 = callback;
     gMain.state = 0;
+    // Only the overworld is tinted (src/day_night.c); it turns this back on each frame
+    gFieldTintState = FIELD_TINT_OFF;
+    gDayNightJustLoaded = TRUE;
 }
 
 void StartTimer1(void)

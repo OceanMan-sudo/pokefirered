@@ -5,7 +5,7 @@ EventScript_DebugMenu::
 	lockall
 EventScript_DebugMain::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Warp, DebugMenu_Text_Pokemon, DebugMenu_Text_TeachMove, DebugMenu_Text_Ability, DebugMenu_Text_Items, DebugMenu_Text_Progress, DebugMenu_Text_Battle, DebugMenu_Text_Walls, DebugMenu_Text_Encounters, DebugMenu_Text_Heal, DebugMenu_Text_PC, DebugMenu_Text_Exit
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Warp, DebugMenu_Text_Pokemon, DebugMenu_Text_TeachMove, DebugMenu_Text_Ability, DebugMenu_Text_Items, DebugMenu_Text_Progress, DebugMenu_Text_Battle, DebugMenu_Text_Walls, DebugMenu_Text_Encounters, DebugMenu_Text_TimeOfDay, DebugMenu_Text_Heal, DebugMenu_Text_PC, DebugMenu_Text_Exit
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugWarp
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugMon
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugTeach
@@ -15,8 +15,9 @@ EventScript_DebugMain::
 	goto_if_eq VAR_RESULT, 6, EventScript_DebugBattle
 	goto_if_eq VAR_RESULT, 7, EventScript_DebugWalls
 	goto_if_eq VAR_RESULT, 8, EventScript_DebugEncounters
-	goto_if_eq VAR_RESULT, 9, EventScript_DebugHeal
-	goto_if_eq VAR_RESULT, 10, EventScript_DebugPC
+	goto_if_eq VAR_RESULT, 9, EventScript_DebugTimeOfDay
+	goto_if_eq VAR_RESULT, 10, EventScript_DebugHeal
+	goto_if_eq VAR_RESULT, 11, EventScript_DebugPC
 	goto EventScript_DebugExit
 
 EventScript_DebugExit::
@@ -1076,6 +1077,15 @@ EventScript_DebugWalls::
 	msgbox DebugMenu_Text_WallsOff
 	goto EventScript_DebugMain
 
+@ Day/night prototype: moves its clock (not the play time), then closes the menu so the change can be seen
+EventScript_DebugTimeOfDay::
+	closemessage
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_TimeDay, DebugMenu_Text_TimeEvening, DebugMenu_Text_TimeNight, DebugMenu_Text_TimeSunrise, DebugMenu_Text_TimeClock, DebugMenu_Text_Back
+	goto_if_ge VAR_RESULT, 5, EventScript_DebugMain
+	copyvar VAR_0x8004, VAR_RESULT
+	special DebugMenu_SetTimeOfDay
+	goto EventScript_DebugExit
+
 EventScript_DebugEncounters::
 	specialvar VAR_RESULT, DebugMenu_ToggleWildEncounters
 	goto_if_eq VAR_RESULT, TRUE, EventScript_DebugEncountersOff
@@ -1343,6 +1353,24 @@ DebugMenu_Text_Walls::
 
 DebugMenu_Text_Encounters::
     .string "WILD ENCOUNTERS ON/OFF$"
+
+DebugMenu_Text_TimeOfDay::
+    .string "TIME OF DAY$"
+
+DebugMenu_Text_TimeDay::
+    .string "DAY$"
+
+DebugMenu_Text_TimeEvening::
+    .string "EVENING$"
+
+DebugMenu_Text_TimeNight::
+    .string "NIGHT$"
+
+DebugMenu_Text_TimeSunrise::
+    .string "SUNRISE$"
+
+DebugMenu_Text_TimeClock::
+    .string "BACK TO THE CLOCK$"
 
 DebugMenu_Text_EncountersOff::
     .string "Wild encounters are OFF.\nThey come back when you reset.$"

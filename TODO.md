@@ -360,7 +360,7 @@ Before version 1 is finished. To only switch it off, set `DEBUG_MENU` to `FALSE`
 1. Delete `src/debug_menu.c`, `data/scripts/debug_menu.inc` and `include/constants/debug_menu.h`.
 2. Remove the `#if DEBUG_MENU` blocks in `src/field_control_avatar.c` and `src/field_player_avatar.c` (walk through walls) and `src/wild_encounter.c` (wild encounters off), and the `DEBUG_MENU` lines in `include/config.h`.
 3. Remove the two `.include` / `#include` lines in `data/event_scripts.s`.
-4. Remove the thirteen `DebugMenu_` lines in `data/specials.inc`.
+4. Remove the fourteen `DebugMenu_` lines in `data/specials.inc`, and `DebugMenu_SetTimeOfDay`, `sDebugSeconds` and the `DEBUG_TIME_` list in `src/day_night.c` and `include/day_night.h`.
 5. Remove `EventScript_DebugMenu` from `include/event_scripts.h`.
 6. Remove the two `debug_menu.o` lines in `ld_script.ld`.
 7. Remove the `#if DEBUG_MENU` blocks in `GetMonAbility` (`src/pokemon.c`) and `Cmd_get_ability` (`src/battle_ai_script_commands.c`), the `MON_DATA_DEBUG_ABILITY` cases and constant, and remove `debugAbility` from `include/pokemon.h`, **keeping `natureOverride`** (the nature changer uses it): replace the 8 bits with `unusedBits2:8`. Pokémon given an ability in the debug menu go back to their usual one.
