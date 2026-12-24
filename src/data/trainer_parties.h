@@ -6413,35 +6413,35 @@ static const struct TrainerMonItemCustomMoves sParty_RivalSilphCharmander[] = {
 
 static const struct TrainerMonItemCustomMoves sParty_RivalRoute22LateSquirtle[] = {
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 51,
         .species = SPECIES_PIDGEOT,
         .heldItem = ITEM_SHELL_BELL,
         .moves = {MOVE_AIR_SLASH, MOVE_QUICK_ATTACK, MOVE_STEEL_WING, MOVE_FEATHER_DANCE},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 50,
         .species = SPECIES_ALAKAZAM,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_SHOCK_WAVE, MOVE_RECOVER},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 49,
         .species = SPECIES_HERACROSS,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_AERIAL_ACE, MOVE_COUNTER},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 49,
         .species = SPECIES_EXEGGUTOR,
         .heldItem = ITEM_MIRACLE_SEED,
         .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_EXTRASENSORY, MOVE_EGG_BOMB},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 50,
         .species = SPECIES_FLAREON,
         .heldItem = ITEM_CHARCOAL,
@@ -6458,35 +6458,35 @@ static const struct TrainerMonItemCustomMoves sParty_RivalRoute22LateSquirtle[] 
 
 static const struct TrainerMonItemCustomMoves sParty_RivalRoute22LateBulbasaur[] = {
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 51,
         .species = SPECIES_PIDGEOT,
         .heldItem = ITEM_SHELL_BELL,
         .moves = {MOVE_AIR_SLASH, MOVE_QUICK_ATTACK, MOVE_STEEL_WING, MOVE_FEATHER_DANCE},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 50,
         .species = SPECIES_ALAKAZAM,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_SHOCK_WAVE, MOVE_RECOVER},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 49,
         .species = SPECIES_HERACROSS,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_AERIAL_ACE, MOVE_COUNTER},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 49,
         .species = SPECIES_ARCANINE,
         .heldItem = ITEM_CHARCOAL,
         .moves = {MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED, MOVE_CRUNCH, MOVE_MORNING_SUN},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 50,
         .species = SPECIES_VAPOREON,
         .heldItem = ITEM_MYSTIC_WATER,
@@ -6503,35 +6503,35 @@ static const struct TrainerMonItemCustomMoves sParty_RivalRoute22LateBulbasaur[]
 
 static const struct TrainerMonItemCustomMoves sParty_RivalRoute22LateCharmander[] = {
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 51,
         .species = SPECIES_PIDGEOT,
         .heldItem = ITEM_SHELL_BELL,
         .moves = {MOVE_AIR_SLASH, MOVE_QUICK_ATTACK, MOVE_STEEL_WING, MOVE_FEATHER_DANCE},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 50,
         .species = SPECIES_ALAKAZAM,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_SHOCK_WAVE, MOVE_RECOVER},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 49,
         .species = SPECIES_HERACROSS,
         .heldItem = ITEM_NONE,
         .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_AERIAL_ACE, MOVE_COUNTER},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 49,
         .species = SPECIES_KINGLER,
         .heldItem = ITEM_MYSTIC_WATER,
         .moves = {MOVE_CRABHAMMER, MOVE_METEOR_MASH, MOVE_MUD_SHOT, MOVE_STOMP},
     },
     {
-        .iv = 250,
+        .iv = 150,
         .lvl = 50,
         .species = SPECIES_JOLTEON,
         .heldItem = ITEM_MAGNET,
