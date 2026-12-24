@@ -35,7 +35,6 @@
 | Cerulean City | Good Rod | 18–22 | 20% |
 | Cerulean City | Grass | 15–17 | 35% |
 | Cerulean City | Surfing | 20–30 | 40% |
-| Cinnabar Island | Super Rod | 25–35 | 1% |
 | Five Island | Super Rod | 25–35 | 1% |
 | Five Island Meadow | Grass | 41 | 5% |
 | Five Island Meadow | Super Rod | 25–35 | 1% |
@@ -52,10 +51,6 @@
 | One Island | Super Rod | 25–35 | 1% |
 | One Island Kindle Road | Super Rod | 25–35 | 1% |
 | One Island Treasure Beach | Super Rod | 25–35 | 1% |
-| Route 19 | Super Rod | 25–35 | 1% |
-| Route 20 | Super Rod | 25–35 | 1% |
-| Route 21 North | Super Rod | 25–35 | 1% |
-| Route 21 South | Super Rod | 25–35 | 1% |
 | Route 23 | Super Rod | 15–35 | 5% |
 | Route 24 | Good Rod | 18–22 | 20% |
 | Route 24 | Surfing | 20–30 | 40% |

@@ -33,7 +33,6 @@
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave B1F | Old Rod | 5 | 70% |
 | Cerulean City | Old Rod | 10–13 | 70% |
-| Cinnabar Island | Old Rod | 5 | 70% |
 | Five Island | Old Rod | 5 | 70% |
 | Five Island Meadow | Old Rod | 5 | 70% |
 | Five Island Memorial Pillar | Old Rod | 5 | 70% |
@@ -56,10 +55,6 @@
 | Route 11 | Old Rod | 12–15 | 70% |
 | Route 12 | Old Rod | 10–15 | 30% |
 | Route 13 | Old Rod | 10–15 | 30% |
-| Route 19 | Old Rod | 5 | 70% |
-| Route 20 | Old Rod | 5 | 70% |
-| Route 21 North | Old Rod | 5 | 70% |
-| Route 21 South | Old Rod | 5 | 70% |
 | Route 22 | Old Rod | 5 | 70% |
 | Route 23 | Good Rod | 5–15 | 20% |
 | Route 23 | Old Rod | 5 | 70% |

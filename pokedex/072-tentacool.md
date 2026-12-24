@@ -27,7 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cinnabar Island | Surfing | 5–40 | 100% |
+| Cinnabar Island | Old Rod | 15–20 | 70% |
+| Cinnabar Island | Surfing | 25–40 | 40% |
 | Five Island | Surfing | 5–40 | 60% |
 | Five Island Meadow | Surfing | 5–40 | 60% |
 | Five Island Memorial Pillar | Surfing | 5–40 | 60% |
@@ -41,9 +42,13 @@
 | Route 11 | Surfing | 32–38 | 35% |
 | Route 12 | Surfing | 20–30 | 20% |
 | Route 13 | Surfing | 20–30 | 20% |
+| Route 19 | Old Rod | 15–20 | 70% |
 | Route 19 | Surfing | 25–40 | 40% |
+| Route 20 | Old Rod | 15–20 | 70% |
 | Route 20 | Surfing | 30–40 | 20% |
+| Route 21 North | Old Rod | 15–20 | 70% |
 | Route 21 North | Surfing | 25–40 | 40% |
+| Route 21 South | Old Rod | 15–20 | 70% |
 | Route 21 South | Surfing | 25–40 | 40% |
 | S.S. Anne Exterior | Surfing | 32–38 | 35% |
 | Seven Island Tanoby Ruins | Surfing | 5–40 | 80% |

@@ -28,7 +28,12 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Island | Super Rod | 38–42 | 4% |
+| Route 19 | Super Rod | 38–42 | 4% |
+| Route 20 | Super Rod | 38–42 | 4% |
 | Route 20 | Surfing | 31–34 | 5% |
+| Route 21 North | Super Rod | 38–42 | 4% |
+| Route 21 South | Super Rod | 38–42 | 4% |
 | Safari Zone Center | Super Rod | 15–25 | 10% |
 | Safari Zone Center | Surfing | 15–25 | 10% |
 | Safari Zone East | Super Rod | 15–25 | 10% |

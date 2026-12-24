@@ -27,7 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cinnabar Island | Super Rod | 15–25 | 40% |
+| Cinnabar Island | Good Rod | 25–30 | 20% |
 | Five Island | Super Rod | 15–25 | 40% |
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 40% |
 | One Island | Super Rod | 15–25 | 40% |
@@ -37,7 +37,11 @@
 | Route 12 | Super Rod | 25–30 | 40% |
 | Route 13 | Good Rod | 22–26 | 20% |
 | Route 13 | Super Rod | 25–30 | 40% |
+| Route 19 | Good Rod | 25–30 | 20% |
 | Route 19 | Surfing | 34–38 | 20% |
+| Route 20 | Good Rod | 25–30 | 20% |
+| Route 21 North | Good Rod | 25–30 | 20% |
+| Route 21 South | Good Rod | 25–30 | 20% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |

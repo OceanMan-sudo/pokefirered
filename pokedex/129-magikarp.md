@@ -31,7 +31,7 @@
 | Celadon City | Super Rod | 15–35 | 99% |
 | Cerulean Cave 1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
-| Cinnabar Island | Good Rod | 5–15 | 20% |
+| Cinnabar Island | Super Rod | 15–19 | 40% |
 | Five Island | Good Rod | 5–15 | 20% |
 | Five Island Meadow | Good Rod | 5–15 | 20% |
 | Five Island Memorial Pillar | Good Rod | 5–15 | 20% |
@@ -43,10 +43,10 @@
 | One Island | Good Rod | 5–15 | 20% |
 | One Island Kindle Road | Good Rod | 5–15 | 20% |
 | One Island Treasure Beach | Good Rod | 5–15 | 20% |
-| Route 19 | Good Rod | 5–15 | 20% |
-| Route 20 | Good Rod | 5–15 | 20% |
-| Route 21 North | Good Rod | 5–15 | 20% |
-| Route 21 South | Good Rod | 5–15 | 20% |
+| Route 19 | Super Rod | 15–19 | 40% |
+| Route 20 | Super Rod | 15–19 | 40% |
+| Route 21 North | Super Rod | 15–19 | 40% |
+| Route 21 South | Super Rod | 15–19 | 40% |
 | Route 23 | Good Rod | 5–15 | 20% |
 | Safari Zone Center | Old Rod | 5–15 | 100% |
 | Safari Zone East | Old Rod | 5–15 | 100% |

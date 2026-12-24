@@ -27,7 +27,13 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Island | Super Rod | 35–40 | 15% |
+| Cinnabar Island | Surfing | 37–40 | 5% |
+| Route 19 | Super Rod | 35–40 | 15% |
+| Route 20 | Super Rod | 35–40 | 15% |
+| Route 21 North | Super Rod | 35–40 | 15% |
 | Route 21 North | Surfing | 37–40 | 5% |
+| Route 21 South | Super Rod | 35–40 | 15% |
 | Route 21 South | Surfing | 37–40 | 5% |
 | Seafoam Resort | Surfing | 21–55 | 40% |
 

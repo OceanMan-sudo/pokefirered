@@ -27,6 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Island | Surfing | 34–38 | 15% |
 | Five Island Meadow | Super Rod | 15–25 | 40% |
 | Five Island Memorial Pillar | Super Rod | 15–25 | 40% |
 | Five Island Resort Gorgeous | Super Rod | 15–25 | 40% |

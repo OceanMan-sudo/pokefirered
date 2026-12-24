@@ -31,7 +31,8 @@
 | Cerulean Cave 1F | Old Rod | 5 | 30% |
 | Cerulean Cave B1F | Old Rod | 5 | 30% |
 | Cerulean City | Old Rod | 10–15 | 30% |
-| Cinnabar Island | Old Rod | 5 | 30% |
+| Cinnabar Island | Old Rod | 15–20 | 30% |
+| Cinnabar Island | Surfing | 34–38 | 20% |
 | Five Island | Old Rod | 5 | 30% |
 | Five Island Meadow | Old Rod | 5 | 30% |
 | Five Island Memorial Pillar | Old Rod | 5 | 30% |
@@ -45,12 +46,12 @@
 | One Island Treasure Beach | Old Rod | 5 | 30% |
 | Pallet Town | Good Rod | 20–24 | 20% |
 | Route 11 | Old Rod | 12–17 | 30% |
-| Route 19 | Old Rod | 5 | 30% |
-| Route 20 | Old Rod | 5 | 30% |
+| Route 19 | Old Rod | 15–20 | 30% |
+| Route 20 | Old Rod | 15–20 | 30% |
 | Route 20 | Surfing | 25–40 | 40% |
-| Route 21 North | Old Rod | 5 | 30% |
+| Route 21 North | Old Rod | 15–20 | 30% |
 | Route 21 North | Surfing | 34–38 | 20% |
-| Route 21 South | Old Rod | 5 | 30% |
+| Route 21 South | Old Rod | 15–20 | 30% |
 | Route 21 South | Surfing | 34–38 | 20% |
 | Route 22 | Good Rod | 20–24 | 20% |
 | Route 22 | Old Rod | 5 | 30% |

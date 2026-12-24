@@ -27,6 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Island | Super Rod | 30–36 | 40% |
+| Cinnabar Island | Surfing | 37–40 | 20% |
 | Five Island | Surfing | 35–40 | 20% |
 | Five Island Meadow | Surfing | 35–40 | 20% |
 | Five Island Memorial Pillar | Surfing | 35–40 | 20% |
@@ -36,7 +38,11 @@
 | One Island | Surfing | 39–42 | 15% |
 | One Island Kindle Road | Surfing | 39–42 | 15% |
 | One Island Treasure Beach | Surfing | 39–42 | 15% |
+| Route 19 | Super Rod | 30–36 | 40% |
+| Route 20 | Super Rod | 30–36 | 40% |
+| Route 21 North | Super Rod | 30–36 | 40% |
 | Route 21 North | Surfing | 37–40 | 20% |
+| Route 21 South | Super Rod | 30–36 | 40% |
 | Route 21 South | Surfing | 37–40 | 20% |
 | Seven Island Tanoby Ruins | Surfing | 35–40 | 20% |
 | Seven Island Trainer Tower | Surfing | 35–40 | 20% |

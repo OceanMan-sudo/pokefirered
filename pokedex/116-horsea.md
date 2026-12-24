@@ -29,8 +29,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Cerulean City | Good Rod | 20–24 | 20% |
-| Cinnabar Island | Good Rod | 5–15 | 60% |
-| Cinnabar Island | Super Rod | 15–25 | 40% |
+| Cinnabar Island | Good Rod | 25–30 | 60% |
 | Five Island | Good Rod | 5–15 | 80% |
 | Five Island | Super Rod | 15–25 | 40% |
 | Five Island Meadow | Good Rod | 5–15 | 80% |
@@ -51,16 +50,12 @@
 | One Island Treasure Beach | Super Rod | 15–25 | 80% |
 | Route 11 | Good Rod | 20–24 | 20% |
 | Route 11 | Surfing | 20–30 | 20% |
-| Route 19 | Good Rod | 5–15 | 60% |
-| Route 19 | Super Rod | 15–25 | 80% |
+| Route 19 | Good Rod | 25–30 | 60% |
 | Route 19 | Surfing | 31–35 | 15% |
-| Route 20 | Good Rod | 5–15 | 60% |
-| Route 20 | Super Rod | 15–25 | 80% |
+| Route 20 | Good Rod | 25–30 | 60% |
 | Route 20 | Surfing | 31–34 | 15% |
-| Route 21 North | Good Rod | 5–15 | 60% |
-| Route 21 North | Super Rod | 15–25 | 80% |
-| Route 21 South | Good Rod | 5–15 | 60% |
-| Route 21 South | Super Rod | 15–25 | 80% |
+| Route 21 North | Good Rod | 25–30 | 60% |
+| Route 21 South | Good Rod | 25–30 | 60% |
 | Route 24 | Good Rod | 20–24 | 20% |
 | Route 25 | Good Rod | 20–24 | 20% |
 | Route 4 | Good Rod | 20–24 | 20% |

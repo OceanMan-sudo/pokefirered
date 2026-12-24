@@ -29,7 +29,6 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Cerulean City | Super Rod | 30–35 | 40% |
-| Cinnabar Island | Super Rod | 25–35 | 4% |
 | Five Island | Super Rod | 25–35 | 4% |
 | Five Island Meadow | Super Rod | 25–35 | 4% |
 | Five Island Memorial Pillar | Super Rod | 25–35 | 4% |
@@ -39,11 +38,7 @@
 | One Island | Super Rod | 25–35 | 4% |
 | One Island Kindle Road | Super Rod | 25–35 | 4% |
 | One Island Treasure Beach | Super Rod | 25–35 | 4% |
-| Route 19 | Super Rod | 25–35 | 4% |
 | Route 19 | Surfing | 41–43 | 5% |
-| Route 20 | Super Rod | 25–35 | 4% |
-| Route 21 North | Super Rod | 25–35 | 4% |
-| Route 21 South | Super Rod | 25–35 | 4% |
 | Route 24 | Super Rod | 30–35 | 40% |
 | Route 25 | Super Rod | 30–35 | 40% |
 | Route 4 | Super Rod | 30–35 | 40% |

@@ -10,7 +10,7 @@ The owner wants nearby places to share one water table per region. One region at
 | Cerulean | Cerulean City, Routes 4, 6, 24, 25 | **In the game 24 December** (not tested) |
 | Vermilion | Vermilion City, S.S. Anne exterior, Route 11 | **In the game 24 December** (not tested) |
 | East coast | Routes 10, 12, 13 | **In the game 24 December** (not tested) |
-| South sea | Cinnabar Island, Routes 19, 20, 21 | rods; Cinnabar's surfing (the routes' surfing is done) |
+| South sea | Cinnabar Island, Routes 19, 20, 21 | **In the game 24 December** (not tested; the routes keep their own surfing tables) |
 | One-offs | Celadon's pond, Cerulean Cave, Route 23 | Route 23 rods only, the others everything |
 | Islands 1-3 | One, Two and Three Island areas | rods only |
 
@@ -99,6 +99,16 @@ Cerulean Cave and Route 23 go higher. OLD ROD tables were done earlier, but the 
 | GOOD | SLOWPOKE 20-24 (60%), QUAGSIRE 20-25 (20%), SHELLDER 22-26 (20%) |
 | SUPER | SHELLDER 25-30 (40%), STARYU 25-31 (40%), QWILFISH 30-35 (15%), GYARADOS 38-42 (4%), GYARADOS 50 (1%) |
 
-## Still open
+### South sea (owner, 24 December)
 
-- MAGIKARP is in none of the four finished regions (pointed out to the owner; not answered). If no later table has it, the Safari Zone's OLD ROD is its only fishing spot.
+Cinnabar's surfing is the same as Route 21's. Routes 19-21 keep the surfing tables of 19 December.
+
+| Rod | Pokémon |
+|---|---|
+| OLD | TENTACOOL 15-20 (70%), REMORAID 15-20 (30%) |
+| GOOD | HORSEA 25-30 (60%), SHELLDER 25-30 (20%), STARYU 25-30 (20%) |
+| SUPER | MAGIKARP 15-19 (40%), TENTACRUEL 30-36 (40%), MANTINE 35-40 (15%), DRATINI 38-42 (4%), DRAGONAIR 45 (1%) |
+
+## How fishing bites work
+
+Every bite check is a flat 50% on any map with a fishing table (`Fishing6` in `src/field_player_avatar.c`). The `encounter_rate` of `fishing_mons` (10, 20, 60 on Route 12) is never used by the game, so changing it does nothing. The owner was first told, wrongly, that Route 12 bites more often; corrected the same day.
