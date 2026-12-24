@@ -75,7 +75,11 @@ ViridianCity_EventScript_GymSign::
 	end
 
 ViridianCity_EventScript_GymDoor::
+	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR, 1, ViridianCity_EventScript_GymDoorOpen
 	msgbox ViridianCity_Text_GymDoorsAreLocked, MSGBOX_SIGN
+	end
+
+ViridianCity_EventScript_GymDoorOpen::
 	end
 
 ViridianCity_EventScript_Boy::

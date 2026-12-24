@@ -41,7 +41,8 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again | Fixed, not yet tested |
 | BUG-22 | Medium | Confirmed | After the Route 18 BUTCH & CASSIDY battle the player faces the wrong way, stops pedalling and ignores the slope until leaving the area | Fixed, tested |
 | BUG-23 | High | Confirmed | Three Island: the man who gives the FULL RESTORE repeats himself forever and never really gives it | Fixed, tested |
-| BUG-24 | Low | Confirmed | Bosses rarely switch when walled: their damage estimate comes out four times too high | Open: owner to decide |
+| BUG-24 | Low | Confirmed | Bosses rarely switch when walled: their damage estimate comes out four times too high | Fixed 23 December (owner approved), to test |
+| BUG-25 | High | Confirmed | Viridian Gym stays "locked" with seven badges | Fixed 23 December, checked in an emulator |
 
 ---
 
@@ -223,7 +224,14 @@ As found on 27 November:
 - **Fix:** the MEDICINE case was added. A new Bag pocket needs a case there and in `EventScript_BufferPocketNameTryFanfare` (`data/scripts/obtain_item.inc`).
 
 ### BUG-24: Bosses overestimate their damage when deciding whether they are walled
-Found 23 December by reading the code while adding Solid Rock. `EstimateMoveDamage` (`src/battle_ai_switch_items.c`) counts normal effectiveness as 40, but `ApplyTypeBonuses` divides by 10, so the estimate is 4x too high. The "20% of maximum HP" rule in DESIGN.md therefore acts like 5%, and Tinted Lens is only counted on double resistances there. Fix: divide by `EFFECTIVENESS_NORMAL` on that path. It would make bosses switch more often, so it needs the owner's yes and a playtest.
+Found 23 December by reading the code while adding Solid Rock. `EstimateMoveDamage` (`src/battle_ai_switch_items.c`) counts normal effectiveness as 40, but `ApplyTypeBonuses` divides by 10, so the estimate is 4x too high. The "20% of maximum HP" rule in DESIGN.md therefore acts like 5%, and Tinted Lens is only counted on double resistances there. **Fixed 23 December:** `ApplyTypeBonuses` is now told which scale its caller uses. Bosses should switch out more often when stuck.
+
+### BUG-25: Viridian Gym could not be entered
+Found by the owner 23 December: seven badges, the old man says the LEADER is back, but the door says it is locked. The flags were right (`VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR` was 1). The cause was `TryWalkIntoScriptedDoor` (`src/field_control_avatar.c`), added 17 December for the Power Plant elevators: walking into a door with a sign event on it ran the sign instead of the warp. FireRed's Viridian Gym door has such a sign ("doors are locked"). A scan of every map found no other ordinary door with one.
+
+**Fixed:** only a sign with `BG_EVENT_PLAYER_FACING_NORTH` takes over a door (the two elevator doors). The gym door's sign also says nothing once the gym is open. Checked in an emulator: old build blocked, new build lets the player in at seven badges, still locked at six, both elevators work.
+
+**Progression review, 23 December:** every story flag, variable, trigger and warp was compared with FireRed (`539ed3616`): no flag or variable number changed or clashes, no warp is broken, and Route 23's badge guards, the League scripts and the Champion's script are FireRed's (the Indigo Plateau Pokémon Center was deliberately changed). Played in an emulator: GIOVANNI's defeat (badge, `VAR_MAP_SCENE_ROUTE22` 3), the late Route 22 rival, and the first badge guard into Route 23.
 
 ## Things to keep an eye on (not bugs)
 

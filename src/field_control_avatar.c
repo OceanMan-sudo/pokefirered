@@ -884,8 +884,9 @@ static bool8 CheckStandardWildEncounter(u32 metatileAttributes)
     return TryStandardWildEncounter(metatileAttributes);
 }
 
-// A door with a sign event on it runs that script when walked into, instead of its warp (Power Plant elevator room).
-// The script plays the door animation itself. Ordinary doors have no sign event on them, so they are unaffected.
+// A door with a sign event read only from the south (BG_EVENT_PLAYER_FACING_NORTH) runs that script when walked into,
+// instead of its warp (Power Plant elevators). The script plays the door animation itself. A door whose sign can be read
+// from any side warps as usual: the Viridian Gym door has one ("doors are locked"), and it must still let the player in.
 static bool8 TryWalkIntoScriptedDoor(struct MapPosition * position, u16 metatileBehavior, u8 playerDirection)
 {
     const struct BgEvent *bgEvent;
@@ -893,7 +894,7 @@ static bool8 TryWalkIntoScriptedDoor(struct MapPosition * position, u16 metatile
     if (playerDirection != DIR_NORTH || MetatileBehavior_IsWarpDoor(metatileBehavior) != TRUE)
         return FALSE;
     bgEvent = GetBackgroundEventAtPosition(&gMapHeader, position->x - MAP_OFFSET, position->y - MAP_OFFSET, position->elevation);
-    if (bgEvent == NULL || bgEvent->kind > BG_EVENT_PLAYER_FACING_WEST || bgEvent->bgUnion.script == NULL)
+    if (bgEvent == NULL || bgEvent->kind != BG_EVENT_PLAYER_FACING_NORTH || bgEvent->bgUnion.script == NULL)
         return FALSE;
     gSpecialVar_Facing = playerDirection;
     ScriptContext_SetupScript(bgEvent->bgUnion.script);

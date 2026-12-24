@@ -1,4 +1,12 @@
 .set LOCALID_GIOVANNI, 8
+.set LOCALID_GYM_CASSIDY, 1
+.set LOCALID_GYM_ROCKET5, 2
+.set LOCALID_GYM_ROCKET2, 3
+.set LOCALID_GYM_ROCKET4, 4
+.set LOCALID_GYM_ROCKET1, 5
+.set LOCALID_GYM_ROCKET3, 6
+.set LOCALID_GYM_ROCKET6, 7
+.set LOCALID_GYM_BUTCH, 9
 
 ViridianCity_Gym_MapScripts::
 	.byte 0
@@ -11,6 +19,15 @@ ViridianCity_Gym_EventScript_Giovanni::
 	closemessage
 	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_GIOVANNI
+	@ His ROCKETs leave with him (FLAG_HIDE_MISC_KANTO_ROCKETS keeps them away afterwards)
+	removeobject LOCALID_GYM_CASSIDY
+	removeobject LOCALID_GYM_ROCKET5
+	removeobject LOCALID_GYM_ROCKET2
+	removeobject LOCALID_GYM_ROCKET4
+	removeobject LOCALID_GYM_ROCKET1
+	removeobject LOCALID_GYM_ROCKET3
+	removeobject LOCALID_GYM_ROCKET6
+	removeobject LOCALID_GYM_BUTCH
 	fadescreen FADE_FROM_BLACK
 	release
 	end

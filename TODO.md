@@ -285,6 +285,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] Bosses switching out when stuck (BUG-24, 23 December): watch GIOVANNI and the League.
 - [ ] SOLID ROCK on RHYHORN and RHYDON (23 December): super effective hits do 3/4 damage.
 - [ ] Viridian Gym (23 December): all eight ROCKETs, GIOVANNI, the gym guide before and after, and the ROCKETs gone after GIOVANNI.
 - [ ] LUGIA and HO-OH play MEWTWO's new song (23 December): debug menu, BATTLE > LEGENDARY.
