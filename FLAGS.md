@@ -24,7 +24,7 @@ Free and checked (14 December 2026): `FLAG_0x125` and up (0x10A–0x10E taken 19
 | 0x123 | `FLAG_GOT_CINNABAR_RARE_CANDY` (was `FLAG_0x123`) | Cinnabar OLD WOMAN on the east shore gave her RARE CANDY (22 December) |
 | 0x121 | `FLAG_MET_CINNABAR_LAB_HIKER` (was `FLAG_0x121`) | Cinnabar POKéMON LAB entrance HIKER has asked for a DELIBIRD (21 December) |
 | 0x122 | `FLAG_GAVE_CINNABAR_LAB_DELIBIRD` (was `FLAG_0x122`) | The HIKER got his DELIBIRD and gave the other Mt. Moon fossil; shows DELIBIRD beside him (21 December) |
-| 0x120 | `FLAG_HIDE_ROUTE2_TM17` (was `FLAG_0x120`) | Route 2 item ball (17, 4) behind DIGLETT's CAVE, TM17 PROTECT (21 December) |
+| 0x120 | `FLAG_0x120` | **Free again** since 23 December (was Route 2's TM17 ball, removed). It may still be set in the owner's save, so clear it first if it is reused |
 | 0x26C | `FLAG_POKEMON_MANSION_SWITCH_STATE` | **Unused since 21 December** (Mansion doors always open); may be set in an old save |
 | 0x112 | `FLAG_GOT_CINNABAR_BATTLE_HOUSE_PRIZE` (was `FLAG_0x112`) | Cinnabar Battle House prize given; opens rematches there (21 December) |
 | 0x10F | `FLAG_SEAFOAM_SUB_ZERO_INTRO` (was `FLAG_0x10F`) | **Unused since 21 December** (Seafoam LIN KUEI dropped; free to reuse) |
@@ -135,7 +135,7 @@ Free and checked (14 December 2026): `FLAG_0x125` and up (0x10A–0x10E taken 19
 | 0x0E5 | `FLAG_HIDE_TOWER_LIFE_ORB` (was `FLAG_0x0E5`) | Pokémon Tower 7F LIFE ORB item ball at (11, 4): set on entering until the event, cleared by it, set again when picked up |
 | 0x0D0 | `FLAG_ROUTE8_JENNY_ASKED` (was `FLAG_0x0D0`) | Route 8 OFFICER JENNY has given her request once (she gives it on the first talk even if officers are already beaten) |
 | 0x0CF | `FLAG_ROUTE8_NURSE_MET` (was `FLAG_0x0CF`) | Route 8 farm NURSE has given her first explanation (afterwards she asks for the SITRUS BERRY straight away) |
-| 0x0D1 | `FLAG_GOT_DEPT_STORE_TM01` (was `FLAG_0x0D1`) | Celadon Dept. Store 2F: the former TM clerk gave TM01 FOCUS PUNCH |
+| 0x0D1 | `FLAG_GOT_DEPT_STORE_TM17` (was `FLAG_0x0D1`) | Celadon Dept. Store 2F: the former TM clerk gave TM17 PROTECT (TM01 FOCUS PUNCH until 23 December) |
 | 0x2C7 | `FLAG_TUTOR_SOFT_BOILED` (original name kept) | Celadon City old man behind the pond taught SEED BOMB (6 December; Soft-Boiled is no longer a tutor move) |
 | 0x2CB | `FLAG_TUTOR_COUNTER` (original name kept) | Celadon Dept. Store 3F tutor taught BODY SLAM (6 December; COUNTER is no longer a tutor move). Four Island's Body Slam tutor still uses `FLAG_TUTOR_BODY_SLAM` until it gets a new role |
 
@@ -150,7 +150,7 @@ Variables (also saved):
 
 Changed meaning, same name: `FLAG_GOT_TM42_AT_MEMORIAL_PILLAR` now only means the LEMONADE was placed at the Five Island Memorial Pillar (the man no longer gives TM42; 6 December), and `FLAG_NO_ROOM_FOR_TM42_AT_MEMORIAL_PILLAR` is no longer set.
 
-Renamed, same number: 0x1C3 `FLAG_HIDE_ROCK_TUNNEL_1F_REPEL` is now `FLAG_HIDE_ROCK_TUNNEL_1F_TM37` (5 December).
+Renamed, same number: 0x1C3 `FLAG_HIDE_ROCK_TUNNEL_1F_REPEL` is now `FLAG_HIDE_ROCK_TUNNEL_1F_TM37` (5 December); Victory Road's `FLAG_HIDE_VICTORY_ROAD_2F_GUARD_SPEC`, `_2F_TM37` and `_3F_TM50` are now `_2F_THICK_CLUB`, `_2F_PP_MAX` and `_3F_NUGGET` (23 December); `FLAG_HIDE_VICTORY_ROAD_2F_TM07` is now `_2F_TM01` and `FLAG_HIDE_SEAFOAM_ISLANDS_B1F_WATER_STONE` is `_B1F_TM07` (23 December).
 
 ## The owner's own flags
 

@@ -27,6 +27,14 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Celadon City | Super Rod | 25–31 | 80% |
+| Cerulean City | Super Rod | 30–35 | 15% |
+| Pallet Town | Super Rod | 34–40 | 5% |
+| Route 22 | Super Rod | 34–40 | 5% |
+| Route 24 | Super Rod | 30–35 | 15% |
+| Route 25 | Super Rod | 30–35 | 15% |
+| Route 4 | Super Rod | 30–35 | 15% |
+| Route 6 | Super Rod | 30–35 | 15% |
 | Safari Zone Center | Super Rod | 25–35 | 40% |
 | Safari Zone Center | Surfing | 30–35 | 5% |
 | Safari Zone East | Super Rod | 25–35 | 40% |
@@ -35,7 +43,8 @@
 | Safari Zone North | Surfing | 30–35 | 5% |
 | Safari Zone West | Super Rod | 25–35 | 40% |
 | Safari Zone West | Surfing | 30–35 | 5% |
-| Three Island Berry Forest | Super Rod | 20–30 | 40% |
+| Two Island Cape Brink | Super Rod | 35–39 | 40% |
+| Viridian City | Super Rod | 34–40 | 5% |
 
 ## Level-up moves
 

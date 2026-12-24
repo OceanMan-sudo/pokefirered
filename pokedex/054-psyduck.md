@@ -27,14 +27,13 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Surfing | 5–40 | 95% |
 | Cerulean Cave 1F | Super Rod | 15–35 | 5% |
 | Cerulean Cave 1F | Surfing | 30–50 | 60% |
 | Cerulean Cave B1F | Super Rod | 15–25 | 4% |
 | Cerulean Cave B1F | Surfing | 40–60 | 60% |
+| Cerulean City | Good Rod | 18–22 | 20% |
 | Cerulean City | Grass | 15–17 | 35% |
-| Cerulean City | Super Rod | 25–35 | 1% |
-| Cinnabar Island | Super Rod | 25–35 | 1% |
+| Cerulean City | Surfing | 20–30 | 40% |
 | Five Island | Super Rod | 25–35 | 1% |
 | Five Island Meadow | Grass | 41 | 5% |
 | Five Island Meadow | Super Rod | 25–35 | 1% |
@@ -48,31 +47,17 @@
 | Four Island Icefall Cave Entrance | Grass | 41 | 5% |
 | Four Island Icefall Cave Entrance | Super Rod | 15–35 | 5% |
 | Four Island Icefall Cave Entrance | Surfing | 5–35 | 20% |
-| One Island | Super Rod | 25–35 | 1% |
-| One Island Kindle Road | Super Rod | 25–35 | 1% |
-| One Island Treasure Beach | Super Rod | 25–35 | 1% |
-| Pallet Town | Super Rod | 25–35 | 1% |
-| Route 10 | Super Rod | 25–35 | 1% |
-| Route 11 | Super Rod | 25–35 | 1% |
-| Route 12 | Super Rod | 25–35 | 1% |
-| Route 13 | Super Rod | 25–35 | 1% |
-| Route 19 | Super Rod | 25–35 | 1% |
-| Route 20 | Super Rod | 25–35 | 1% |
-| Route 21 North | Super Rod | 25–35 | 1% |
-| Route 21 South | Super Rod | 25–35 | 1% |
-| Route 22 | Super Rod | 15–35 | 5% |
-| Route 22 | Surfing | 20–40 | 100% |
-| Route 23 | Super Rod | 15–35 | 5% |
-| Route 23 | Surfing | 20–40 | 100% |
-| Route 24 | Super Rod | 25–35 | 1% |
-| Route 25 | Super Rod | 15–35 | 5% |
-| Route 25 | Surfing | 20–40 | 100% |
-| Route 4 | Super Rod | 25–35 | 1% |
+| Route 23 | Good Rod | 25–30 | 20% |
+| Route 24 | Good Rod | 18–22 | 20% |
+| Route 24 | Surfing | 20–30 | 40% |
+| Route 25 | Good Rod | 18–22 | 20% |
+| Route 25 | Surfing | 20–30 | 40% |
+| Route 4 | Good Rod | 18–22 | 20% |
+| Route 4 | Surfing | 20–30 | 40% |
 | Route 5 | Grass | 15–16 | 20% |
+| Route 6 | Good Rod | 18–22 | 20% |
 | Route 6 | Grass | 14–16 | 19% |
-| Route 6 | Super Rod | 15–35 | 5% |
-| Route 6 | Surfing | 20–40 | 100% |
-| S.S. Anne Exterior | Super Rod | 25–35 | 1% |
+| Route 6 | Surfing | 20–30 | 40% |
 | Safari Zone Center | Surfing | 20–30 | 20% |
 | Safari Zone East | Surfing | 20–30 | 20% |
 | Safari Zone North | Surfing | 20–30 | 20% |
@@ -88,14 +73,10 @@
 | Six Island Ruin Valley | Super Rod | 15–35 | 5% |
 | Six Island Water Path | Grass | 41 | 5% |
 | Six Island Water Path | Super Rod | 25–35 | 1% |
-| Three Island Berry Forest | Super Rod | 15–35 | 5% |
-| Three Island Berry Forest | Surfing | 37–40 | 80% |
-| Three Island Bond Bridge | Super Rod | 25–35 | 1% |
-| Two Island Cape Brink | Super Rod | 15–35 | 5% |
+| Three Island Berry Forest | Good Rod | 28–33 | 80% |
+| Three Island Berry Forest | Surfing | 20–30 | 40% |
+| Two Island Cape Brink | Good Rod | 30–35 | 20% |
 | Two Island Cape Brink | Surfing | 37–40 | 80% |
-| Vermilion City | Super Rod | 25–35 | 1% |
-| Viridian City | Super Rod | 15–35 | 5% |
-| Viridian City | Surfing | 20–40 | 100% |
 
 ## Level-up moves
 

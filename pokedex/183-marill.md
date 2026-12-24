@@ -29,8 +29,20 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Cerulean City | Grass | 15–16 | 30% |
+| Cerulean City | Surfing | 20–30 | 20% |
+| Pallet Town | Good Rod | 18–22 | 20% |
+| Pallet Town | Surfing | 20–30 | 35% |
 | Route 12 | Grass | 22–26 | 20% |
+| Route 22 | Good Rod | 18–22 | 20% |
+| Route 22 | Surfing | 20–30 | 35% |
+| Route 23 | Good Rod | 25–30 | 60% |
+| Route 24 | Surfing | 20–30 | 20% |
+| Route 25 | Surfing | 20–30 | 20% |
+| Route 4 | Surfing | 20–30 | 20% |
+| Route 6 | Surfing | 20–30 | 20% |
 | Route 9 | Grass | 16–18 | 20% |
+| Viridian City | Good Rod | 18–22 | 20% |
+| Viridian City | Surfing | 20–30 | 35% |
 
 ## Level-up moves
 

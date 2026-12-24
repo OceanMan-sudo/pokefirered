@@ -26,9 +26,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Victory Road 3F | Grass | 33 | 4% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

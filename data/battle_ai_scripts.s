@@ -2531,6 +2531,7 @@ AI_CV_ChangeSelfAbility_AbilitiesToEncourage::
 	.byte ABILITY_MOXIE
 	.byte ABILITY_SHEER_FORCE
 	.byte ABILITY_MULTISCALE
+	.byte ABILITY_SOLID_ROCK
 	.byte ABILITY_REGENERATOR
 	.byte -1
 

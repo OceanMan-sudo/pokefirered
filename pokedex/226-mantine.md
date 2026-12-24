@@ -27,9 +27,19 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Island | Super Rod | 35–40 | 15% |
+| Cinnabar Island | Surfing | 37–40 | 5% |
+| One Island | Surfing | 40–42 | 5% |
+| One Island Kindle Road | Surfing | 40–42 | 5% |
+| One Island Treasure Beach | Surfing | 40–42 | 5% |
+| Route 19 | Super Rod | 35–40 | 15% |
+| Route 20 | Super Rod | 35–40 | 15% |
+| Route 21 North | Super Rod | 35–40 | 15% |
 | Route 21 North | Surfing | 37–40 | 5% |
+| Route 21 South | Super Rod | 35–40 | 15% |
 | Route 21 South | Surfing | 37–40 | 5% |
 | Seafoam Resort | Surfing | 21–55 | 40% |
+| Three Island Bond Bridge | Surfing | 40–42 | 5% |
 
 ## Level-up moves
 

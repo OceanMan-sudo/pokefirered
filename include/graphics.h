@@ -2601,6 +2601,8 @@ extern const u32 gTrainerFrontPic_ButchAndCassidy[];
 extern const u32 gTrainerFrontPic_KunoichiJanine[];
 extern const u32 gTrainerFrontPic_LinKuei[];
 extern const u32 gTrainerFrontPic_Grandmaster[];
+extern const u32 gTrainerFrontPic_Butch[];
+extern const u32 gTrainerFrontPic_Cassidy[];
 
 extern const u32 gTrainerPalette_AquaLeaderArchie[];
 extern const u32 gTrainerPalette_AquaGruntM[];
@@ -2762,6 +2764,8 @@ extern const u32 gTrainerPalette_ButchAndCassidy[];
 extern const u32 gTrainerPalette_KunoichiJanine[];
 extern const u32 gTrainerPalette_LinKuei[];
 extern const u32 gTrainerPalette_Grandmaster[];
+extern const u32 gTrainerPalette_Butch[];
+extern const u32 gTrainerPalette_Cassidy[];
 
 extern const u8 gMenuInfoElements_Gfx[];
 extern const u16 gMenuInfoElements1_Pal[];

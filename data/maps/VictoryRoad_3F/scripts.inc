@@ -32,19 +32,19 @@ VictoryRoad_3F_EventScript_FloorSwitchAlreadyPressed::
 	releaseall
 	end
 
-VictoryRoad_3F_EventScript_George::
-	trainerbattle_single TRAINER_COOLTRAINER_GEORGE, VictoryRoad_3F_Text_GeorgeIntro, VictoryRoad_3F_Text_GeorgeDefeat
-	msgbox VictoryRoad_3F_Text_GeorgePostBattle, MSGBOX_AUTOCLOSE
+VictoryRoad_3F_EventScript_Corey::
+	trainerbattle_single TRAINER_COOLTRAINER_COREY, VictoryRoad_3F_Text_CoreyIntro, VictoryRoad_3F_Text_CoreyDefeat
+	msgbox VictoryRoad_3F_Text_CoreyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-VictoryRoad_3F_EventScript_Colby::
-	trainerbattle_single TRAINER_COOLTRAINER_COLBY, VictoryRoad_3F_Text_ColbyIntro, VictoryRoad_3F_Text_ColbyDefeat
-	msgbox VictoryRoad_3F_Text_ColbyPostBattle, MSGBOX_AUTOCLOSE
+VictoryRoad_3F_EventScript_Fergus::
+	trainerbattle_single TRAINER_COOLTRAINER_FERGUS, VictoryRoad_3F_Text_FergusIntro, VictoryRoad_3F_Text_FergusDefeat
+	msgbox VictoryRoad_3F_Text_FergusPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-VictoryRoad_3F_EventScript_Caroline::
-	trainerbattle_single TRAINER_COOLTRAINER_CAROLINE, VictoryRoad_3F_Text_CarolineIntro, VictoryRoad_3F_Text_CarolineDefeat
-	msgbox VictoryRoad_3F_Text_CarolinePostBattle, MSGBOX_AUTOCLOSE
+VictoryRoad_3F_EventScript_Neesha::
+	trainerbattle_single TRAINER_COOLTRAINER_NEESHA, VictoryRoad_3F_Text_NeeshaIntro, VictoryRoad_3F_Text_NeeshaDefeat
+	msgbox VictoryRoad_3F_Text_NeeshaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 VictoryRoad_3F_EventScript_Alexa::

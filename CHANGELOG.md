@@ -12,7 +12,32 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
-- **Day/night prototype (23 December, owner approved, branch `day-night` only, [notes](docs/owner_notes/2026-12-23_day_night.md)):** Celadon and Routes 7, 10 and 16 go through day (65 minutes), evening (15) and night (40, with lit windows and a sunrise in the last 3), by the play time. Look only. Debug menu: TIME OF DAY. Checked in an emulator. *Not yet tested.*
+- **Day/night prototype (23 December, owner approved, branch `day-night` only, [notes](docs/owner_notes/2026-12-23_day_night.md)):** Celadon and Routes 7, 10 and 16 go through day (65 minutes), evening (15) and night (40, with lit windows and a sunrise in the last 3), by the play time. Look only. Debug menu: TIME OF DAY. Checked in an emulator. *Prototype tested (owner, 23 December).*
+- **Water encounters, Cerulean region (24 December, owner, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** Cerulean City and Routes 4, 6, 24 and 25 share one surfing, OLD, GOOD and SUPER ROD table (STARYU from the GOOD ROD; Lv 10–40).
+- **Water encounters, Vermilion region (24 December, owner, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** Vermilion City, the S.S. Anne exterior and Route 11 share one surfing, OLD, GOOD and SUPER ROD table (CHINCHOU, KRABBY and HORSEA families; Lv 12–40).
+- **Water encounters, East coast (24 December, owner, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** Routes 10, 12 and 13 share one surfing, OLD, GOOD and SUPER ROD table (WOOPER, SLOWPOKE, SHELLDER, QWILFISH and a 1% level 50 GYARADOS; Lv 10–50).
+- **Water encounters, South sea (24 December, owner, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** Cinnabar and Routes 19–21 share one OLD, GOOD and SUPER ROD table (MAGIKARP, MANTINE, DRATINI, a 1% DRAGONAIR; Lv 15–45), and Cinnabar surfs like Route 21.
+- **Water encounters, Celadon's pond (24 December, owner, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** new surfing, OLD, GOOD and SUPER ROD tables (GOLDEEN and GRIMER families, HOPPIP, SKIPLOOM, KOFFING; Lv 15–40).
+- **Water encounters, Route 23 rods and Viridian's OLD ROD (24 December, owner, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** new OLD, GOOD and SUPER ROD tables on Route 23 (Lv 10–44); Pallet, Viridian City and Route 22 share one OLD ROD table (POLIWAG, GOLDEEN 5–10).
+- **Water encounters, Islands 1–3 (24 December, owner, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** One Island, Kindle Road, Treasure Beach and Bond Bridge share one OLD, GOOD and SUPER ROD table (Lv 15–50); MANTINE replaces LANTURN in the ocean surfing tables.
+- **Water encounters, Berry Forest (24 December, owner, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** new surfing (YANMA, PSYDUCK 20–30), OLD, GOOD and SUPER ROD tables (PSYDUCK and PINECO families; Lv 15–45).
+- **Water encounters, Cape Brink (24 December, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** its own freshwater OLD, GOOD and SUPER ROD table (POLIWAG, GOLDEEN and PSYDUCK families, GYARADOS; Lv 15–45).
+- **Water encounters, Viridian region (24 December, owner, [notes](docs/owner_notes/2026-12-24_water_encounters.md)):** Pallet Town, Viridian City and Route 22 share one surfing, GOOD ROD and SUPER ROD table (POLIWAG and MARILL families, REMORAID, OCTILLERY, SEAKING; Lv 18–40).
+- **Indigo Plateau Pokémon Center NPCs (24 December, owner):** he placed a COOLTRAINER (0, 11), YOUNGSTER (19, 15) and LASS (2, 12); all with his lines. The BLACK BELT, COOLTRAINER and LANCE's POKéMON JOURNAL (bookcase) are there from the start instead of after the Champion (FireRed hides them only because they fill in the FAME CHECKER). The other nine clue spots like them are open from the start too: Saffron BATTLE GIRL and Fan Club journal, Celadon Dept. Store 2F WOMAN, Lavender BALDING MAN, Ember Spa BLACK BELT, and the Cerulean, Cinnabar, Five and Seven Island journals. `FLAG_HIDE_POSTGAME_GOSSIPERS` no longer hides anything.
+- **Champion and League level cap (23 December, owner, [notes](docs/owner_notes/2026-12-23_elite_four.md)):** his Route 22 six at 57–60 with items and new moves, for all three starters; the level cap with 8 badges is 60 (was 63). *Tested (owner, 24 December).*
+- **Elite Four (23 December, owner, [notes](docs/owner_notes/2026-12-23_elite_four.md)):** new teams of five for LORELEI, BRUNO, AGATHA and LANCE (Lv 51–58), with items, abilities and moves. *Tested (owner, 24 December).*
+- **New ability NO GUARD (23 December, owner):** every move used by or on its holder hits, also during DIG, FLY and DIVE. Second ability of the PIDGEY and MACHOP families (MACHAMP's IRON FIST is gone). SLOWPOKE and SLOWBRO have REGENERATOR in place of OBLIVIOUS. Full game built; not played.
+- **Post-Champion rematches, JOY & MEG, TM swap (23 December, owner):** SHEA, HUGH, AMIRA, FINN and JOY & MEG's post-Champion teams match their new ones, and CHAD stays a {PKMN} BREEDER. JOY & MEG have four CHANSEY beside the BLISSEYS (48; 55 after the Champion). TMs: FOCUS PUNCH to Victory Road 2F, HAIL to Seafoam B1F (was a WATER STONE), PROTECT to the Celadon Dept. Store 2F clerk, Route 2's PROTECT ball removed.
+- **Prize room coin box (23 December, owner's screenshots):** the move tutor's menu was two tiles too wide and wiped the right side of the COINS box; prices now sit closer to the move names, like the POKéMON prize menu.
+- **Second Route 22 rival fight (23 December, owner, [notes](docs/owner_notes/2026-12-23_route22_rival.md)):** his Silph Co. team grown to 49–52 plus HERACROSS, with held items, and new lines.
+- **Victory Road trainers (23 December, owner, [notes](docs/owner_notes/2026-12-23_route23_victory_road.md)):** new teams for all 12 (Lv 49–53). EXPERTS DAWSON and VINCENT, PSYCHIC CHRIS (double battle) and RANGER NANCY replace four trainers on 2F; COREY, FERGUS and NEESHA replace three on 3F, all with new lines.
+- **Victory Road items (23 December, owner, [notes](docs/owner_notes/2026-12-23_route23_victory_road.md)):** 2F GUARD SPEC. is now a THICK CLUB (its first place in the game), 2F TM37 SANDSTORM a PP MAX, 3F TM50 OVERHEAT a NUGGET.
+- **Route 23 and Victory Road wild tables (23 December, owner, [notes](docs/owner_notes/2026-12-23_route23_victory_road.md)):** new grass and surf tables for Route 23 (Lv 42–48) and new tables for Victory Road 1F–3F (Lv 45–50); BAGON and SHELGON are gone. Rods unchanged.
+- **JANINE's and CLAIR's side views (23 December, owner):** their eyes are one pixel higher in the standing and walking side frames (JANINE: `janine_side_eye` in `dev_scripts/fuchsia/make_gfx.py`; CLAIR: end of `dev_scripts/clair/make_gfx.py`). *Not yet tested.*
+- **Beaten trainers' position and Viridian's old man (23 December, owner):** JESSIE & JAMES, BUTCH & CASSIDY, JANINE and the unused LIN KUEI and SUB-ZERO pictures now slide back in to FireRed's usual spot (32 px right) like every other trainer, instead of being centred. The old man by the Viridian Gym has the owner's new line once GIOVANNI is beaten. Checked in an emulator. *Not yet tested.*
+- **Viridian Gym door, ROCKETs leaving, bosses switching (23 December, owner):** the gym can be entered with seven badges again (BUG-25, caused by the 17 December elevator doors); the gym's ROCKETs vanish with GIOVANNI after the win; bosses switch out when no attack would do 20% of your HP, as intended (BUG-24, was about 5%). Door and ROCKETs checked in an emulator. *Tested and working (owner, 23 December).*
+- **New ability SOLID ROCK (23 December, owner):** super effective hits on it do 3/4 damage. RHYHORN and RHYDON have it in place of RECKLESS (ROCK HEAD stays their second ability), GIOVANNI's gym RHYDON included. Measured in an emulator: 36 damage became 27; normal and resisted hits unchanged. *Tested and working (owner, 23 December).*
+- **Viridian Gym (23 December, owner, [notes](docs/owner_notes/2026-12-23_viridian_gym.md)):** its eight trainers are now ROCKETs (Lv 45–48) with new teams and lines, including BUTCH and CASSIDY as solo fights with their own battle pictures; they leave once GIOVANNI is beaten. GIOVANNI has a new team (Lv 48–52, held items); 7-badge cap 52 (was 55). The gym guide jokes about the "mystery" leader. Checked in an emulator. *Tested and working (owner, 23 December).*
 - **Move info box and SELECT party swap (23 December, owner):** START in the FIGHT menu shows the move's power, accuracy and description (was: a switch between type/PP and power/accuracy). SELECT on the party screen picks up a POKéMON, and SELECT on another swaps them. Checked in an emulator, single and double battles. **Tested (owner, 23 December).**
 - **Five more songs (23 December, owner, [notes](docs/owner_notes/2026-12-23_custom_music.md)):** battles: MEWTWO, LUGIA and HO-OH (Second Dark Matter Battle; were MEWTWO's FireRed theme and the birds' original theme), JANINE (HGSS Johto gym leader, was the trainer theme). Places: Seafoam Islands (Mt. Freeze), Victory Road (Ruby/Sapphire/Emerald), the three Battle Houses (Pokeathlon, room music only). *Tested and working (owner, 23 December), except LUGIA and HO-OH, which had a Black/White song he didn't like.*
 - **Debug menu: BATTLE > LEGENDARY (23 December, owner):** drops you in front of ZAPDOS, ARTICUNO, MOLTRES, MEWTWO, LUGIA, HO-OH or DEOXYS and brings it back, even if caught or beaten, so the real scene and battle play. Temporary, goes with the debug menu. *Tested and working (owner, 23 December).*
@@ -621,7 +646,7 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Tropius | Grass/Flying | Grass/Dragon |
 
 ### Pokémon abilities
-131 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Machop, Machoke, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
+138 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
 
 | Pokémon | Original | Now |
 |---|---|---|
@@ -658,7 +683,9 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Persian | Limber | Limber/Technician |
 | Primeape | Vital Spirit | Vital Spirit/Moxie |
 | Poliwrath | Water Absorb/Damp | Water Absorb/Swift Swim |
-| Machamp | Guts | Guts/Iron Fist |
+| Pidgey, Pidgeotto, Pidgeot | Keen Eye | Keen Eye/No Guard (23 December) |
+| Machop, Machoke, Machamp | Guts | Guts/No Guard (23 December) |
+| Slowpoke, Slowbro | Oblivious/Own Tempo | Regenerator/Own Tempo (23 December) |
 | Rapidash | Run Away/Flash Fire | Speed Boost/Flash Fire |
 | Farfetch'd | Keen Eye/Inner Focus | Guts/Super Luck |
 | Dodrio | Run Away/Early Bird | Guts/Early Bird |
@@ -674,8 +701,8 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Hitmonlee | Limber | Limber/Reckless |
 | Hitmonchan | Keen Eye | Iron Fist/Inner Focus |
 | Lickitung | Own Tempo/Oblivious | Own Tempo/Thick Fat |
-| Rhyhorn | Lightning Rod/Rock Head | Reckless/Rock Head |
-| Rhydon | Lightning Rod/Rock Head | Reckless/Rock Head |
+| Rhyhorn | Lightning Rod/Rock Head | Solid Rock/Rock Head |
+| Rhydon | Lightning Rod/Rock Head | Solid Rock/Rock Head |
 | Kangaskhan | Early Bird | Iron Fist/Inner Focus |
 | Horsea | Swift Swim | Swift Swim/Sniper |
 | Seadra | Poison Point | Poison Point/Sniper |

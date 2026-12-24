@@ -1,16 +1,16 @@
 # STATUS.md — where things stand
 
-**Last updated:** 23 December 2026 (QoL additions: BATTLE INTRO tested, TM Case icons and six new songs, move info box and SELECT party swap tested; follower POKéMON assessed). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 24 December 2026 (League beaten: first full run done; final Kanto pass next). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 | Item | State |
 |---|---|
-| Current focus | **QoL additions** (owner, 23 December: under way, before GIOVANNI). **BATTLE INTRO** option done and tested. **TM Case party icons** done and tested. **Move info box** (START in the FIGHT menu) and **SELECT party swap** done and tested. **Day/night cycle**: prototype built 23 December on its own branch `day-night` (not on `claude-edits`), checked in an emulator, waiting for the owner's test ([plan](docs/owner_notes/2026-12-23_day_night.md)). **Follower POKéMON**: assessed and parked, not built ([notes](docs/owner_notes/2026-12-23_follower_pokemon.md)). **Music**: six new songs done and tested ([list](docs/owner_notes/2026-12-23_custom_music.md#owners-picks-23-december)). He has more to discuss, one at a time, including custom music ([what to know about adding MIDIs](docs/owner_notes/2026-12-23_custom_music.md)). Then the **Viridian Gym**. The save is on the Sevii Islands, after LOSTELLE's rescue (7 badges, cap 55). Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
-| Owner's team | Around **level 47–48** after Cinnabar (owner, 22 December). Use this for test teams and difficulty, and don't assume lower levels because he hasn't sent an update; ask if it matters |
+| Current focus | **The first full run is finished** (24 December): the owner beat the Champion and calls the League well balanced ([notes](docs/owner_notes/2026-12-23_elite_four.md)). Water encounters are in (24 December). Next is the **day/night cycle**, then the final Kanto pass. QoL round finished and tested 23 December (BATTLE INTRO, TM Case icons, move info box, SELECT party swap, six songs: [CHANGELOG](CHANGELOG.md)). **follower POKéMON** parked ([notes](docs/owner_notes/2026-12-23_follower_pokemon.md)). Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
+| Owner's team | All at **58** when he beat the Champion, 24 December (CHARIZARD, POLIWRATH, SNEASEL, KANGASKHAN, BUTTERFREE, ELECTABUZZ before the League). He plays by Nuzlocke rules |
 | Reminders | Owner's 13 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
-| Next step | **Owner tests the day/night prototype** (branch `day-night`; [test steps and open question](docs/owner_notes/2026-12-23_day_night.md#prototype-built-23-december)). If he likes it: merge `day-night` into `claude-edits`, then the "After the prototype" list in the plan. If not, leave the branch. After that, ask whether he has more QoL ideas or is ready for the Viridian Gym. For each new idea, say how big each idea is and what it conflicts with, and build only what he approves. Options page 2 is full: the next new option needs a third page. Older retests still open: POWER GEM learners and the quiet mimes, DIVE BALL, AUTO FAST SURF, TRICK and TAILWIND in the prize room, the Shadow Claw tutor ([steps](TODO.md#waiting-to-be-tested)), and the pre-GIOVANNI Silph Co. check. |
-| Last finished | **Sevii Islands 1–3**: Three Island tested by the owner 23 December ("all tested and work"), One and Two Island 22 December ([notes](docs/owner_notes/2026-12-22_sevii_islands.md)) |
+| Next step | Owner's order (24 December), in a new chat: **1. Water encounters:** in the game 24 December, one shared table per region, waiting for his test ([notes](docs/owner_notes/2026-12-24_water_encounters.md)); Cerulean Cave and Islands 4–7 wait for the postgame. **2. Day/night cycle: next, in a new chat** (owner, 24 December; branch `day-night`, [how to pick it up](docs/owner_notes/2026-12-23_day_night.md); merge `claude-edits` into that branch first: trial merge 24 December, only CHANGELOG.md conflicts). **3. Final pass through the first Kanto run**, adding his [reminders](TODO.md#owners-reminders-before-10-20-december) with one notes page per location as we go. Older retests still open: [steps](TODO.md#waiting-to-be-tested). Remind him to remove the debug menu before 1.0 |
+| Last finished | **The Pokémon League**, tested by the owner 24 December ([notes](docs/owner_notes/2026-12-23_elite_four.md)). Small offers still open: BUTCH's opening line mentions the BIKE PARTS, odd for a player who skipped that quest; postgame lines for the League's BLACK BELT (AGATHA's new team) and COOLTRAINER (LANCE's cousin CLAIR is on Route 12) |
 
 ## Learnset progress
 
@@ -24,9 +24,9 @@
 
 ## Waiting on the owner
 
+- **NO GUARD** (PIDGEOT and MACHAMP families, second ability) and REGENERATOR on SLOWPOKE and SLOWBRO are in and built, waiting for his test. He is working on the Elite Four (23 December).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
-- GIOVANNI's gym is still FireRed's, except his ace RHYHORN is 55 (was 50) so the cap after BLAINE is 55 while testing (owner, 22 December). Set both properly when he is redone.
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).
 
 ## Suggested and not yet answered
@@ -38,7 +38,7 @@
 ## Needs in-game testing
 
 Notes review (19 December): everything in the areas played through up to the Power Plant is marked tested or assumed passed. Still open ([TODO.md](TODO.md#waiting-to-be-tested), [CHANGELOG.md](CHANGELOG.md)):
-- **Recent:** Kindle Road FISHERMAN, SHARON's new opening line, the "linked with KANTO" lines after LOSTELLE's rescue, BILL back in his cottage after the Sevii trip (22 December); Route 4 CRISSY at 40, trainer variety pass (STAN, LEX, ADAMUS, ZEEK, ALEX, JEFF, JANICE, S.S. ANNE TYLER, CARTER, DONALD, TILL, Route 3 SALLY and BEN, a Silph Co. 4F grunt), six post-Champion rematches matched to new teams, Shadow Claw tutor, VS SEEKER Fuchsia-tier rematches. (Owner, 19 December: RICH BOY sprite, boss music, all of Silph Co., OMINOUS WIND, AIR SLASH tested.)
+- **Recent:** JANINE's and CLAIR's side views, beaten trainers' position and Viridian's old man (23 December); Kindle Road FISHERMAN, SHARON's new opening line, the "linked with KANTO" lines after LOSTELLE's rescue, BILL back in his cottage after the Sevii trip (22 December); Route 4 CRISSY at 40, trainer variety pass (STAN, LEX, ADAMUS, ZEEK, ALEX, JEFF, JANICE, S.S. ANNE TYLER, CARTER, DONALD, TILL, Route 3 SALLY and BEN, a Silph Co. 4F grunt), six post-Champion rematches matched to new teams, Shadow Claw tutor, VS SEEKER Fuchsia-tier rematches. (Owner, 19 December: RICH BOY sprite, boss music, all of Silph Co., OMINOUS WIND, AIR SLASH tested.)
 - **Battle mechanics** (edge cases not yet seen in play): Shell Smash, Aurora Veil, Wild Charge's animation, multi-hit odds, ability edge cases (Solar Power, weather abilities, Liquid Ooze, Soundproof, Trace), trainer AI rows, the move relearner past 20 moves, BUG-19. (Owner, 19 December: Quiver Dance, Tailwind, Bulldoze, type items +20%, EV berries and the rebuilt learnsets work.)
 
 ## Later

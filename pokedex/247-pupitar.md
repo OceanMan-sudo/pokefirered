@@ -28,7 +28,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Victory Road 2F | Grass | 49 | 1% |
+| Victory Road 2F | Grass | 46–49 | 5% |
+| Victory Road 3F | Grass | 48–49 | 5% |
 
 ## Level-up moves
 

@@ -75,7 +75,11 @@ ViridianCity_EventScript_GymSign::
 	end
 
 ViridianCity_EventScript_GymDoor::
+	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR, 1, ViridianCity_EventScript_GymDoorOpen
 	msgbox ViridianCity_Text_GymDoorsAreLocked, MSGBOX_SIGN
+	end
+
+ViridianCity_EventScript_GymDoorOpen::
 	end
 
 ViridianCity_EventScript_Boy::
@@ -86,6 +90,7 @@ ViridianCity_EventScript_Boy::
 ViridianCity_EventScript_OldMan::
 	lock
 	faceplayer
+	goto_if_set FLAG_DEFEATED_LEADER_GIOVANNI, ViridianCity_EventScript_OldManGymEmptyAgain
 	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR, 1, ViridianCity_EventScript_OldManGymLeaderReturned
 	msgbox ViridianCity_Text_GymClosedWonderWhoLeaderIs
 	closemessage
@@ -96,6 +101,11 @@ ViridianCity_EventScript_OldMan::
 
 ViridianCity_EventScript_OldManGymLeaderReturned::
 	msgbox ViridianCity_Text_ViridiansGymLeaderReturned
+	release
+	end
+
+ViridianCity_EventScript_OldManGymEmptyAgain::
+	msgbox ViridianCity_Text_GymEmptyAgain
 	release
 	end
 

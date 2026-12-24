@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Type | Water / Psychic |
-| Ability 1 | Oblivious |
+| Ability 1 | Regenerator |
 | Ability 2 | Own Tempo |
 | Wild held item | — |
 | Gender | 50% female |
@@ -26,7 +26,10 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Slowpoke.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Route 23 | Super Rod | 40–44 | 20% |
+| Route 23 | Surfing | 44–46 | 15% |
 
 ## Level-up moves
 
@@ -114,6 +117,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Oblivious or Own Tempo → Regenerator or Own Tempo
 - **Level-up moves:** rebuilt; added Water Pulse, Extrasensory, Slack Off, Rain Dance; removed Withdraw
 - **TMs and HMs:** added HM07 Waterfall, TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Power Gem, Trick; removed Thunder Wave

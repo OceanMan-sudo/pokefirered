@@ -65,12 +65,12 @@ EventScript_SetCinnabarGymTrainers::
 	return
 
 EventScript_SetViridianGymTrainers::
-	settrainerflag TRAINER_TAMER_JASON
-	settrainerflag TRAINER_TAMER_COLE
-	settrainerflag TRAINER_BLACK_BELT_ATSUSHI
-	settrainerflag TRAINER_BLACK_BELT_KIYO
-	settrainerflag TRAINER_BLACK_BELT_TAKASHI
-	settrainerflag TRAINER_COOLTRAINER_SAMUEL
-	settrainerflag TRAINER_COOLTRAINER_YUJI
-	settrainerflag TRAINER_COOLTRAINER_WARREN
+	settrainerflag TRAINER_VIRIDIAN_ROCKET_4
+	settrainerflag TRAINER_VIRIDIAN_ROCKET_1
+	settrainerflag TRAINER_VIRIDIAN_ROCKET_2
+	settrainerflag TRAINER_VIRIDIAN_ROCKET_3
+	settrainerflag TRAINER_VIRIDIAN_CASSIDY
+	settrainerflag TRAINER_VIRIDIAN_ROCKET_6
+	settrainerflag TRAINER_VIRIDIAN_ROCKET_5
+	settrainerflag TRAINER_VIRIDIAN_BUTCH
 	return

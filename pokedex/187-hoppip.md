@@ -28,6 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Celadon City | Surfing | 20–30 | 25% |
 | Five Island | Surfing | 5–15 | 20% |
 | Five Island Meadow | Grass | 10–15 | 15% |
 | Five Island Meadow | Surfing | 5–15 | 20% |

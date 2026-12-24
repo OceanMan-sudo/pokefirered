@@ -38,28 +38,20 @@
 | Four Island Icefall Cave Entrance | Good Rod | 5–15 | 60% |
 | Four Island Icefall Cave Entrance | Super Rod | 15–25 | 40% |
 | Pallet Town | Old Rod | 5–10 | 70% |
+| Pallet Town | Surfing | 20–25 | 40% |
 | Route 12 | Grass | 22–26 | 20% |
 | Route 21 North | Grass | 31–34 | 30% |
-| Route 22 | Good Rod | 5–15 | 60% |
-| Route 22 | Super Rod | 15–25 | 40% |
-| Route 23 | Good Rod | 5–15 | 60% |
-| Route 23 | Super Rod | 15–25 | 40% |
-| Route 25 | Good Rod | 5–15 | 60% |
-| Route 25 | Super Rod | 15–25 | 40% |
-| Route 6 | Good Rod | 5–15 | 60% |
-| Route 6 | Super Rod | 15–25 | 40% |
+| Route 22 | Old Rod | 5–10 | 70% |
+| Route 22 | Surfing | 20–25 | 40% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
 | Safari Zone West | Good Rod | 20–30 | 20% |
 | Six Island Ruin Valley | Good Rod | 5–15 | 60% |
 | Six Island Ruin Valley | Super Rod | 15–25 | 40% |
-| Three Island Berry Forest | Good Rod | 5–15 | 20% |
-| Two Island Cape Brink | Good Rod | 5–15 | 60% |
-| Two Island Cape Brink | Super Rod | 15–25 | 40% |
-| Viridian City | Good Rod | 5–15 | 60% |
-| Viridian City | Old Rod | 5 | 70% |
-| Viridian City | Super Rod | 15–25 | 40% |
+| Two Island Cape Brink | Old Rod | 15–20 | 30% |
+| Viridian City | Old Rod | 5–10 | 70% |
+| Viridian City | Surfing | 20–25 | 40% |
 
 ## Level-up moves
 

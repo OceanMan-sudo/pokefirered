@@ -27,12 +27,9 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Good Rod | 5–15 | 100% |
-| Celadon City | Super Rod | 15–35 | 99% |
 | Cerulean Cave 1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
-| Cerulean City | Good Rod | 5–15 | 20% |
-| Cinnabar Island | Good Rod | 5–15 | 20% |
+| Cinnabar Island | Super Rod | 15–19 | 40% |
 | Five Island | Good Rod | 5–15 | 20% |
 | Five Island Meadow | Good Rod | 5–15 | 20% |
 | Five Island Memorial Pillar | Good Rod | 5–15 | 20% |
@@ -41,25 +38,10 @@
 | Four Island | Good Rod | 5–15 | 20% |
 | Four Island Icefall Cave Back | Good Rod | 5–15 | 20% |
 | Four Island Icefall Cave Entrance | Good Rod | 5–15 | 20% |
-| One Island | Good Rod | 5–15 | 20% |
-| One Island Kindle Road | Good Rod | 5–15 | 20% |
-| One Island Treasure Beach | Good Rod | 5–15 | 20% |
-| Pallet Town | Good Rod | 5–15 | 20% |
-| Route 10 | Good Rod | 5–15 | 20% |
-| Route 11 | Good Rod | 5–15 | 20% |
-| Route 12 | Good Rod | 5–15 | 20% |
-| Route 13 | Good Rod | 5–15 | 20% |
-| Route 19 | Good Rod | 5–15 | 20% |
-| Route 20 | Good Rod | 5–15 | 20% |
-| Route 21 North | Good Rod | 5–15 | 20% |
-| Route 21 South | Good Rod | 5–15 | 20% |
-| Route 22 | Good Rod | 5–15 | 20% |
-| Route 23 | Good Rod | 5–15 | 20% |
-| Route 24 | Good Rod | 5–15 | 20% |
-| Route 25 | Good Rod | 5–15 | 20% |
-| Route 4 | Good Rod | 5–15 | 20% |
-| Route 6 | Good Rod | 5–15 | 20% |
-| S.S. Anne Exterior | Good Rod | 5–15 | 20% |
+| Route 19 | Super Rod | 15–19 | 40% |
+| Route 20 | Super Rod | 15–19 | 40% |
+| Route 21 North | Super Rod | 15–19 | 40% |
+| Route 21 South | Super Rod | 15–19 | 40% |
 | Safari Zone Center | Old Rod | 5–15 | 100% |
 | Safari Zone East | Old Rod | 5–15 | 100% |
 | Safari Zone North | Old Rod | 5–15 | 100% |
@@ -70,11 +52,6 @@
 | Six Island Outcast Island | Good Rod | 5–15 | 20% |
 | Six Island Ruin Valley | Good Rod | 5–15 | 20% |
 | Six Island Water Path | Good Rod | 5–15 | 20% |
-| Three Island Berry Forest | Good Rod | 5–15 | 20% |
-| Three Island Bond Bridge | Good Rod | 5–15 | 20% |
-| Two Island Cape Brink | Good Rod | 5–15 | 20% |
-| Vermilion City | Good Rod | 5–15 | 20% |
-| Viridian City | Good Rod | 5–15 | 20% |
 
 - Gift: Route 4 Pokémon Center 1F, level 5
 

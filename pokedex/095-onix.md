@@ -39,8 +39,8 @@
 | Rock Tunnel 1F | Grass | 21 | 10% |
 | Rock Tunnel B1F | Grass | 21 | 10% |
 | Seven Island Sevault Canyon | Grass | 54 | 5% |
-| Victory Road 1F | Grass | 40–46 | 30% |
-| Victory Road 3F | Grass | 46–48 | 20% |
+| Victory Road 1F | Grass | 45 | 20% |
+| Victory Road 3F | Grass | 47 | 20% |
 
 ## Level-up moves
 

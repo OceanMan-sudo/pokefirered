@@ -27,8 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean City | Surfing | 5–40 | 100% |
-| Cinnabar Island | Surfing | 5–40 | 100% |
+| Cinnabar Island | Old Rod | 15–20 | 70% |
+| Cinnabar Island | Surfing | 25–40 | 40% |
 | Five Island | Surfing | 5–40 | 60% |
 | Five Island Meadow | Surfing | 5–40 | 60% |
 | Five Island Memorial Pillar | Surfing | 5–40 | 60% |
@@ -38,25 +38,26 @@
 | One Island | Surfing | 37–40 | 40% |
 | One Island Kindle Road | Surfing | 37–40 | 40% |
 | One Island Treasure Beach | Surfing | 37–40 | 40% |
-| Pallet Town | Surfing | 5–40 | 100% |
-| Route 10 | Surfing | 5–40 | 100% |
-| Route 11 | Surfing | 5–40 | 100% |
-| Route 12 | Surfing | 5–40 | 100% |
-| Route 13 | Surfing | 5–40 | 100% |
+| Route 10 | Surfing | 20–30 | 20% |
+| Route 11 | Surfing | 32–38 | 35% |
+| Route 12 | Surfing | 20–30 | 20% |
+| Route 13 | Surfing | 20–30 | 20% |
+| Route 19 | Old Rod | 15–20 | 70% |
 | Route 19 | Surfing | 25–40 | 40% |
+| Route 20 | Old Rod | 15–20 | 70% |
 | Route 20 | Surfing | 30–40 | 20% |
+| Route 21 North | Old Rod | 15–20 | 70% |
 | Route 21 North | Surfing | 25–40 | 40% |
+| Route 21 South | Old Rod | 15–20 | 70% |
 | Route 21 South | Surfing | 25–40 | 40% |
-| Route 24 | Surfing | 5–40 | 100% |
-| Route 4 | Surfing | 5–40 | 100% |
-| S.S. Anne Exterior | Surfing | 5–40 | 100% |
+| S.S. Anne Exterior | Surfing | 32–38 | 35% |
 | Seven Island Tanoby Ruins | Surfing | 5–40 | 80% |
 | Seven Island Trainer Tower | Surfing | 5–40 | 80% |
 | Six Island Green Path | Surfing | 5–40 | 80% |
 | Six Island Outcast Island | Surfing | 5–40 | 80% |
 | Six Island Water Path | Surfing | 5–40 | 80% |
 | Three Island Bond Bridge | Surfing | 37–40 | 40% |
-| Vermilion City | Surfing | 5–40 | 100% |
+| Vermilion City | Surfing | 32–38 | 35% |
 
 ## Level-up moves
 

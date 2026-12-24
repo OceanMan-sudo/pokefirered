@@ -27,13 +27,14 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Old Rod | 5 | 70% |
+| Celadon City | Good Rod | 20–24 | 60% |
+| Celadon City | Old Rod | 15–18 | 70% |
+| Celadon City | Surfing | 20–30 | 40% |
 | Cerulean Cave 1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave 1F | Old Rod | 5 | 70% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave B1F | Old Rod | 5 | 70% |
-| Cerulean City | Old Rod | 5 | 70% |
-| Cinnabar Island | Old Rod | 5 | 70% |
+| Cerulean City | Old Rod | 10–13 | 70% |
 | Five Island | Old Rod | 5 | 70% |
 | Five Island Meadow | Old Rod | 5 | 70% |
 | Five Island Memorial Pillar | Old Rod | 5 | 70% |
@@ -48,29 +49,21 @@
 | Fuchsia City | Old Rod | 5–10 | 100% |
 | Fuchsia City | Super Rod | 15–40 | 99% |
 | Fuchsia City | Surfing | 20–40 | 100% |
-| One Island | Old Rod | 5 | 70% |
-| One Island Kindle Road | Old Rod | 5 | 70% |
-| One Island Treasure Beach | Old Rod | 5 | 70% |
+| One Island | Old Rod | 15–20 | 70% |
+| One Island Kindle Road | Old Rod | 15–20 | 70% |
+| One Island Treasure Beach | Old Rod | 15–20 | 70% |
 | Pallet Town | Old Rod | 5–10 | 30% |
-| Route 10 | Old Rod | 5 | 70% |
-| Route 11 | Old Rod | 5 | 70% |
-| Route 12 | Old Rod | 5 | 70% |
-| Route 13 | Old Rod | 5 | 70% |
-| Route 19 | Old Rod | 5 | 70% |
-| Route 20 | Old Rod | 5 | 70% |
-| Route 21 North | Old Rod | 5 | 70% |
-| Route 21 South | Old Rod | 5 | 70% |
-| Route 22 | Good Rod | 5–15 | 20% |
-| Route 22 | Old Rod | 5 | 70% |
-| Route 23 | Good Rod | 5–15 | 20% |
-| Route 23 | Old Rod | 5 | 70% |
-| Route 24 | Old Rod | 5 | 70% |
-| Route 25 | Good Rod | 5–15 | 20% |
-| Route 25 | Old Rod | 5 | 70% |
-| Route 4 | Old Rod | 5 | 70% |
-| Route 6 | Good Rod | 5–15 | 20% |
-| Route 6 | Old Rod | 5 | 70% |
-| S.S. Anne Exterior | Old Rod | 5 | 70% |
+| Route 10 | Old Rod | 10–15 | 30% |
+| Route 11 | Old Rod | 12–15 | 70% |
+| Route 12 | Old Rod | 10–15 | 30% |
+| Route 13 | Old Rod | 10–15 | 30% |
+| Route 22 | Old Rod | 5–10 | 30% |
+| Route 23 | Old Rod | 10–20 | 70% |
+| Route 24 | Old Rod | 10–13 | 70% |
+| Route 25 | Old Rod | 10–13 | 70% |
+| Route 4 | Old Rod | 10–13 | 70% |
+| Route 6 | Old Rod | 10–13 | 70% |
+| S.S. Anne Exterior | Old Rod | 12–15 | 70% |
 | Seven Island Tanoby Ruins | Old Rod | 5 | 70% |
 | Seven Island Trainer Tower | Old Rod | 5 | 70% |
 | Six Island Green Path | Old Rod | 5 | 70% |
@@ -78,15 +71,12 @@
 | Six Island Ruin Valley | Good Rod | 5–15 | 20% |
 | Six Island Ruin Valley | Old Rod | 5 | 70% |
 | Six Island Water Path | Old Rod | 5 | 70% |
-| Three Island Berry Forest | Good Rod | 5–15 | 60% |
-| Three Island Berry Forest | Old Rod | 5 | 70% |
-| Three Island Berry Forest | Super Rod | 15–25 | 40% |
-| Three Island Bond Bridge | Old Rod | 5 | 70% |
-| Two Island Cape Brink | Good Rod | 5–15 | 20% |
-| Two Island Cape Brink | Old Rod | 5 | 70% |
-| Vermilion City | Old Rod | 5 | 70% |
-| Viridian City | Good Rod | 5–15 | 20% |
-| Viridian City | Old Rod | 5 | 30% |
+| Three Island Berry Forest | Old Rod | 15–20 | 70% |
+| Three Island Bond Bridge | Old Rod | 15–20 | 70% |
+| Two Island Cape Brink | Good Rod | 28–33 | 20% |
+| Two Island Cape Brink | Old Rod | 15–20 | 70% |
+| Vermilion City | Old Rod | 12–15 | 70% |
+| Viridian City | Old Rod | 5–10 | 30% |
 
 ## Level-up moves
 

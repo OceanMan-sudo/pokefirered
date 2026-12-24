@@ -27,8 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Victory Road 1F | Grass | 46 | 1% |
-| Victory Road 3F | Grass | 55 | 1% |
+| Victory Road 1F | Grass | 48–50 | 2% |
+| Victory Road 3F | Grass | 48 | 5% |
 
 - In-game trade for Skarmory
 

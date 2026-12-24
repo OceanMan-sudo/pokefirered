@@ -27,8 +27,8 @@ CeladonCity_DepartmentStore_2F_Text_WeUsedToSellTMs::
     .string "lying around.\p"
     .string "Here, take this for stopping by!$"
 
-CeladonCity_DepartmentStore_2F_Text_HappyPunching::
-    .string "Happy punching!$"
+CeladonCity_DepartmentStore_2F_Text_StaySafe::
+    .string "Stay safe out there!$"
 
 CeladonCity_DepartmentStore_2F_Text_ReusableTMsBadForBusiness::
     .string "Reusable TMs are great for\n"

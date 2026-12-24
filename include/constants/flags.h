@@ -224,7 +224,7 @@
 #define FLAG_HIDE_ROUTE8_SILK_SCARF 0x0CE // was FLAG_0x0CE: Route 8 farmhouse SILK SCARF item ball (x 1, y 4)
 #define FLAG_ROUTE8_NURSE_MET    0x0CF // was FLAG_0x0CF: Route 8 farm NURSE has explained the sick MILTANK once
 #define FLAG_ROUTE8_JENNY_ASKED  0x0D0 // was FLAG_0x0D0: Route 8 OFFICER JENNY has given her request once
-#define FLAG_GOT_DEPT_STORE_TM01 0x0D1 // was FLAG_0x0D1: Celadon Dept. Store 2F former TM clerk gave TM01 FOCUS PUNCH
+#define FLAG_GOT_DEPT_STORE_TM17 0x0D1 // was FLAG_0x0D1: Celadon Dept. Store 2F former TM clerk gave TM17 PROTECT (TM01 FOCUS PUNCH until 23 December)
 #define FLAG_GOT_HOTEL_PP_MAX    0x0D2
 #define FLAG_GOT_RESTAURANT_TWISTEDSPOON 0x0D3
 #define FLAG_BOUGHT_PRIZE_CLEFAIRY 0x0D4 // was FLAG_0x0D4: Celadon Game Corner prize room: CLEFAIRY bought
@@ -303,7 +303,7 @@
 #define FLAG_COLLECTED_DIARY_SEPT_1 0x11D // was FLAG_0x11D: Pokemon Mansion B1F (21, 27) diary collected (21 December 2026)
 #define FLAG_FUJI_DIARIES_DONE 0x11E // was FLAG_0x11E: MR. FUJI has his diaries back and gave TM30 SHADOW BALL; he is home in Lavender (21 December 2026)
 #define FLAG_GOT_CHOICE_BAND_FROM_OAKS_AIDE 0x11F // was FLAG_0x11F: Route 15 gatehouse aide gave the CHOICE BAND (50 species) (21 December 2026)
-#define FLAG_HIDE_ROUTE2_TM17    0x120
+#define FLAG_0x120               0x120
 #define FLAG_MET_CINNABAR_LAB_HIKER 0x121 // was FLAG_0x121: Cinnabar lab HIKER has asked for a DELIBIRD
 #define FLAG_GAVE_CINNABAR_LAB_DELIBIRD 0x122 // was FLAG_0x122: Cinnabar lab HIKER got a DELIBIRD and gave the other Mt. Moon fossil
 #define FLAG_GOT_CINNABAR_RARE_CANDY 0x123 // was FLAG_0x123: Cinnabar OLD WOMAN on the east shore gave her RARE CANDY
@@ -444,12 +444,12 @@
 #define FLAG_HIDE_POKEMON_MANSION_B1F_SECRET_KEY                0x1A8
 #define FLAG_HIDE_VICTORY_ROAD_1F_RARE_CANDY                    0x1A9
 #define FLAG_HIDE_VICTORY_ROAD_1F_TM02                          0x1AA
-#define FLAG_HIDE_VICTORY_ROAD_2F_GUARD_SPEC                    0x1AB
-#define FLAG_HIDE_VICTORY_ROAD_2F_TM07                          0x1AC
+#define FLAG_HIDE_VICTORY_ROAD_2F_THICK_CLUB                    0x1AB
+#define FLAG_HIDE_VICTORY_ROAD_2F_TM01                          0x1AC
 #define FLAG_HIDE_VICTORY_ROAD_2F_FULL_HEAL                     0x1AD
-#define FLAG_HIDE_VICTORY_ROAD_2F_TM37                          0x1AE
+#define FLAG_HIDE_VICTORY_ROAD_2F_PP_MAX                          0x1AE
 #define FLAG_HIDE_VICTORY_ROAD_3F_MAX_REVIVE                    0x1AF
-#define FLAG_HIDE_VICTORY_ROAD_3F_TM50                          0x1B0
+#define FLAG_HIDE_VICTORY_ROAD_3F_NUGGET                          0x1B0
 #define FLAG_HIDE_CERULEAN_CAVE_1F_MAX_ELIXIR                   0x1B1
 #define FLAG_HIDE_CERULEAN_CAVE_1F_NUGGET                       0x1B2
 #define FLAG_HIDE_CERULEAN_CAVE_1F_FULL_RESTORE                 0x1B3
@@ -486,7 +486,7 @@
 #define FLAG_HIDE_ROCKET_HIDEOUT_B3F_BLACK_GLASSES              0x1D2
 #define FLAG_HIDE_SAFARI_ZONE_NORTH_QUICK_CLAW                  0x1D3
 #define FLAG_HIDE_SEAFOAM_ISLANDS_1F_ICE_HEAL                   0x1D4
-#define FLAG_HIDE_SEAFOAM_ISLANDS_B1F_WATER_STONE               0x1D5
+#define FLAG_HIDE_SEAFOAM_ISLANDS_B1F_TM07                      0x1D5
 #define FLAG_HIDE_SEAFOAM_ISLANDS_B1F_REVIVE                    0x1D6
 #define FLAG_HIDE_SEAFOAM_ISLANDS_B2F_BIG_PEARL                 0x1D7
 #define FLAG_HIDE_SEAFOAM_ISLANDS_B4F_ULTRA_BALL                0x1D8

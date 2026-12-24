@@ -28,11 +28,16 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Cerulean City | Grass | 18–19 | 5% |
+| Cerulean City | Surfing | 34–38 | 15% |
 | One Island | Surfing | 37–39 | 20% |
 | One Island Kindle Road | Surfing | 37–39 | 20% |
 | One Island Treasure Beach | Grass | 40 | 6% |
 | One Island Treasure Beach | Surfing | 37–39 | 20% |
+| Route 24 | Surfing | 34–38 | 15% |
+| Route 25 | Surfing | 34–38 | 15% |
 | Route 4 | Grass | 14 | 1% |
+| Route 4 | Surfing | 34–38 | 15% |
+| Route 6 | Surfing | 34–38 | 15% |
 | Three Island Bond Bridge | Surfing | 37–39 | 20% |
 
 ## Level-up moves

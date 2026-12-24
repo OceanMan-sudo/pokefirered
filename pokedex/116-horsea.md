@@ -28,10 +28,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean City | Good Rod | 5–15 | 60% |
-| Cerulean City | Super Rod | 15–35 | 84% |
-| Cinnabar Island | Good Rod | 5–15 | 60% |
-| Cinnabar Island | Super Rod | 15–25 | 40% |
+| Cerulean City | Good Rod | 20–24 | 20% |
+| Cinnabar Island | Good Rod | 25–30 | 60% |
 | Five Island | Good Rod | 5–15 | 80% |
 | Five Island | Super Rod | 15–25 | 40% |
 | Five Island Meadow | Good Rod | 5–15 | 80% |
@@ -44,38 +42,23 @@
 | Five Island Water Labyrinth | Super Rod | 15–25 | 40% |
 | Four Island Icefall Cave Back | Good Rod | 5–15 | 80% |
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 40% |
-| One Island | Good Rod | 5–15 | 80% |
-| One Island | Super Rod | 15–25 | 40% |
-| One Island Kindle Road | Good Rod | 5–15 | 80% |
-| One Island Kindle Road | Super Rod | 15–25 | 80% |
-| One Island Treasure Beach | Good Rod | 5–15 | 80% |
-| One Island Treasure Beach | Super Rod | 15–25 | 80% |
-| Pallet Town | Good Rod | 5–15 | 60% |
-| Pallet Town | Super Rod | 15–25 | 40% |
-| Route 10 | Good Rod | 5–15 | 60% |
-| Route 10 | Super Rod | 15–35 | 84% |
-| Route 11 | Good Rod | 5–15 | 60% |
-| Route 11 | Super Rod | 15–35 | 84% |
-| Route 12 | Good Rod | 5–15 | 60% |
-| Route 12 | Super Rod | 15–35 | 84% |
-| Route 13 | Good Rod | 5–15 | 60% |
-| Route 13 | Super Rod | 15–35 | 84% |
-| Route 19 | Good Rod | 5–15 | 60% |
-| Route 19 | Super Rod | 15–25 | 80% |
+| One Island | Good Rod | 28–33 | 60% |
+| One Island Kindle Road | Good Rod | 28–33 | 60% |
+| One Island Treasure Beach | Good Rod | 28–33 | 60% |
+| Route 11 | Good Rod | 20–24 | 20% |
+| Route 11 | Surfing | 20–30 | 20% |
+| Route 19 | Good Rod | 25–30 | 60% |
 | Route 19 | Surfing | 31–35 | 15% |
-| Route 20 | Good Rod | 5–15 | 60% |
-| Route 20 | Super Rod | 15–25 | 80% |
+| Route 20 | Good Rod | 25–30 | 60% |
 | Route 20 | Surfing | 31–34 | 15% |
-| Route 21 North | Good Rod | 5–15 | 60% |
-| Route 21 North | Super Rod | 15–25 | 80% |
-| Route 21 South | Good Rod | 5–15 | 60% |
-| Route 21 South | Super Rod | 15–25 | 80% |
-| Route 24 | Good Rod | 5–15 | 60% |
-| Route 24 | Super Rod | 15–35 | 84% |
-| Route 4 | Good Rod | 5–15 | 60% |
-| Route 4 | Super Rod | 15–35 | 84% |
-| S.S. Anne Exterior | Good Rod | 5–15 | 60% |
-| S.S. Anne Exterior | Super Rod | 15–35 | 44% |
+| Route 21 North | Good Rod | 25–30 | 60% |
+| Route 21 South | Good Rod | 25–30 | 60% |
+| Route 24 | Good Rod | 20–24 | 20% |
+| Route 25 | Good Rod | 20–24 | 20% |
+| Route 4 | Good Rod | 20–24 | 20% |
+| Route 6 | Good Rod | 20–24 | 20% |
+| S.S. Anne Exterior | Good Rod | 20–24 | 20% |
+| S.S. Anne Exterior | Surfing | 20–30 | 20% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
@@ -94,10 +77,9 @@
 | Six Island Outcast Island | Super Rod | 15–25 | 40% |
 | Six Island Water Path | Good Rod | 5–15 | 80% |
 | Six Island Water Path | Super Rod | 15–25 | 40% |
-| Three Island Bond Bridge | Good Rod | 5–15 | 80% |
-| Three Island Bond Bridge | Super Rod | 15–25 | 80% |
-| Vermilion City | Good Rod | 5–15 | 60% |
-| Vermilion City | Super Rod | 15–35 | 44% |
+| Three Island Bond Bridge | Good Rod | 28–33 | 60% |
+| Vermilion City | Good Rod | 20–24 | 20% |
+| Vermilion City | Surfing | 20–30 | 20% |
 
 ## Level-up moves
 

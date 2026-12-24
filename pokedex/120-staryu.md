@@ -27,14 +27,31 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean City | Good Rod | 18–21 | 60% |
+| Cinnabar Island | Good Rod | 25–30 | 20% |
+| One Island | Good Rod | 28–33 | 20% |
 | One Island | Surfing | 37–39 | 20% |
+| One Island Kindle Road | Good Rod | 28–33 | 20% |
 | One Island Kindle Road | Surfing | 37–39 | 20% |
+| One Island Treasure Beach | Good Rod | 28–33 | 20% |
 | One Island Treasure Beach | Surfing | 37–39 | 20% |
+| Route 10 | Super Rod | 25–31 | 40% |
+| Route 12 | Super Rod | 25–31 | 40% |
+| Route 13 | Super Rod | 25–31 | 40% |
+| Route 19 | Good Rod | 25–30 | 20% |
 | Route 19 | Surfing | 34–38 | 20% |
+| Route 20 | Good Rod | 25–30 | 20% |
+| Route 21 North | Good Rod | 25–30 | 20% |
+| Route 21 South | Good Rod | 25–30 | 20% |
+| Route 24 | Good Rod | 18–21 | 60% |
+| Route 25 | Good Rod | 18–21 | 60% |
+| Route 4 | Good Rod | 18–21 | 60% |
+| Route 6 | Good Rod | 18–21 | 60% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
 | Safari Zone West | Good Rod | 20–30 | 20% |
+| Three Island Bond Bridge | Good Rod | 28–33 | 20% |
 | Three Island Bond Bridge | Surfing | 37–39 | 20% |
 
 ## Level-up moves

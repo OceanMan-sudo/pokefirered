@@ -28,7 +28,7 @@ The BIKE PARTS are a story flag (the quest variable), not a bag item.
 ## Graphics and palettes
 
 - Overworld BUTCH (177) and CASSIDY (178) from the owner's 2× sheets, made by `python3 dev_scripts/butch_cassidy/make_gfx.py`. BUTCH has his own palette in the special slot; CASSIDY has her own palette patched into the shared **green** slot (`PALSLOT_NPC_3`), so **nothing green may share a map with her**. The Route 16 gatehouse 1F (POLICEMAN blue, OLD MAN pink, CLERK white) and Route 18 (ROCKERS blue) have none.
-- Battle picture: the owner's two 64×64 pictures combined by the same script: BUTCH in front on the left, CASSIDY behind on the right (owner's choice), 24 colours merged to 15 (white highlights merged into the light grey). When the defeated pair slides back in it stops 8 px right of the intro spot, centred over the platform (other trainers stop 32 px right; JESSIE & JAMES stay at the intro spot).
+- Battle picture: the owner's two 64×64 pictures combined by the same script: BUTCH in front on the left, CASSIDY behind on the right (owner's choice), 24 colours merged to 15 (white highlights merged into the light grey). When the defeated pair slides back in it stops 32 px right of the intro spot like every trainer (owner, 23 December; it was centred before).
 
 ## Debug
 

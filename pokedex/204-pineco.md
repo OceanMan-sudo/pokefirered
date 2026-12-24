@@ -28,6 +28,8 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Six Island Altering Cave | Grass | 19–29 | 100% |
+| Three Island Berry Forest | Good Rod | 30–35 | 20% |
+| Three Island Berry Forest | Super Rod | 37–41 | 15% |
 | Viridian Forest | Grass | 5 | 10% |
 
 ## Level-up moves

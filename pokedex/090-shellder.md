@@ -27,13 +27,23 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cinnabar Island | Super Rod | 15–25 | 40% |
+| Cinnabar Island | Good Rod | 25–30 | 20% |
 | Five Island | Super Rod | 15–25 | 40% |
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 40% |
-| One Island | Super Rod | 15–25 | 40% |
-| Pallet Town | Super Rod | 15–25 | 40% |
+| One Island | Good Rod | 30–35 | 20% |
+| One Island Kindle Road | Good Rod | 30–35 | 20% |
+| One Island Treasure Beach | Good Rod | 30–35 | 20% |
+| Route 10 | Good Rod | 22–26 | 20% |
+| Route 10 | Super Rod | 25–30 | 40% |
+| Route 12 | Good Rod | 22–26 | 20% |
+| Route 12 | Super Rod | 25–30 | 40% |
+| Route 13 | Good Rod | 22–26 | 20% |
+| Route 13 | Super Rod | 25–30 | 40% |
+| Route 19 | Good Rod | 25–30 | 20% |
 | Route 19 | Surfing | 34–38 | 20% |
-| S.S. Anne Exterior | Super Rod | 15–25 | 40% |
+| Route 20 | Good Rod | 25–30 | 20% |
+| Route 21 North | Good Rod | 25–30 | 20% |
+| Route 21 South | Good Rod | 25–30 | 20% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
@@ -44,7 +54,7 @@
 | Seafoam Islands B4F | Good Rod | 20–25 | 20% |
 | Seafoam Islands B4F | Super Rod | 25–40 | 40% |
 | Seafoam Islands B4F | Surfing | 30–37 | 20% |
-| Vermilion City | Super Rod | 15–25 | 40% |
+| Three Island Bond Bridge | Good Rod | 30–35 | 20% |
 
 ## Level-up moves
 

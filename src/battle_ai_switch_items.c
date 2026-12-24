@@ -523,7 +523,8 @@ static void GetPartyMonAsBattler(u8 partyId, struct BattlePokemon *dst)
 }
 
 // Applies the same-type bonus and type effectiveness to an estimated hit.
-static u32 ApplyTypeBonuses(u32 damage, struct BattlePokemon *attacker, u8 moveType, u8 effectiveness)
+// normal is the value the caller uses for normal effectiveness (10 or EFFECTIVENESS_NORMAL).
+static u32 ApplyTypeBonuses(u32 damage, struct BattlePokemon *attacker, u8 moveType, u8 effectiveness, u8 normal)
 {
     if (moveType == attacker->type1 || moveType == attacker->type2)
     {
@@ -532,8 +533,8 @@ static u32 ApplyTypeBonuses(u32 damage, struct BattlePokemon *attacker, u8 moveT
         else
             damage = damage * 15 / 10;
     }
-    damage = damage * effectiveness / 10;
-    if (attacker->ability == ABILITY_TINTED_LENS && effectiveness < 10)
+    damage = damage * effectiveness / normal;
+    if (attacker->ability == ABILITY_TINTED_LENS && effectiveness < normal)
         damage *= 2;
     return damage;
 }
@@ -577,7 +578,9 @@ static u32 GetBestMoveDamage(struct BattlePokemon *attacker, u8 defender)
             continue;
 
         damage = CalculateBaseDamage(attacker, &gBattleMons[defender], move, sideStatus, 0, 0, gActiveBattler, defender);
-        damage = ApplyTypeBonuses(damage, attacker, moveType, effectiveness);
+        damage = ApplyTypeBonuses(damage, attacker, moveType, effectiveness, 10);
+        if (gBattleMons[defender].ability == ABILITY_SOLID_ROCK && effectiveness > 10)
+            damage = damage * 75 / 100;
         if (bestDamage < damage)
             bestDamage = damage;
     }
@@ -754,7 +757,11 @@ static u32 EstimateMoveDamage(struct BattlePokemon *attacker, u16 move, u8 defen
     gCritMultiplier = savedCritMultiplier;
 
     if (effect != EFFECT_FUTURE_SIGHT)
-        damage = ApplyTypeBonuses(damage, attacker, moveType, effectiveness);
+    {
+        damage = ApplyTypeBonuses(damage, attacker, moveType, effectiveness, EFFECTIVENESS_NORMAL);
+        if (target->ability == ABILITY_SOLID_ROCK && effectiveness > EFFECTIVENESS_NORMAL)
+            damage = damage * 75 / 100;
+    }
     if (effect == EFFECT_FACADE
      && (attacker->status1 & (STATUS1_PSN_ANY | STATUS1_BURN | STATUS1_PARALYSIS)))
         damage *= 2;

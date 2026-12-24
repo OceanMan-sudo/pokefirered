@@ -6,7 +6,7 @@
 |---|---|
 | Type | Fighting |
 | Ability 1 | Guts |
-| Ability 2 | — |
+| Ability 2 | No Guard |
 | Wild held item | Focus Band (rare) |
 | Gender | 25% female |
 | Egg groups | Human Like |
@@ -40,7 +40,7 @@
 | Mt. Ember Summit Path 1F | Grass | 39–41 | 15% |
 | Mt. Ember Summit Path 2F | Grass | 39–41 | 15% |
 | Mt. Ember Summit Path 3F | Grass | 39–41 | 15% |
-| Victory Road 2F | Grass | 43–46 | 25% |
+| Victory Road 2F | Grass | 46 | 20% |
 
 ## Level-up moves
 
@@ -117,7 +117,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
-- **Abilities:** Guts → Guts
+- **Abilities:** Guts → Guts or No Guard
 - **Level-up moves:** rebuilt; added Bulk Up, Close Combat
 - **TMs and HMs:** added TM15 Fae Voice, TM16 Light Screen, TM21 Poison Jab, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch

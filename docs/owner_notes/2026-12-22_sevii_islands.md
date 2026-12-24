@@ -73,7 +73,7 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 | RANGER LOGAN | TAUROS 47 (REST, THRASH, TAKE DOWN, OUTRAGE), EXEGGUTOR 47 (PSYCHIC, GIGA DRAIN, EGG BOMB, HYPNOSIS) |
 
 - FISHERMAN TOMMY removed as a trainer (map and VS SEEKER list; his script stays unused in `data/scripts/trainers.inc`); back on his islet at (15, 25) as a plain FISHERMAN who enjoys the quiet (owner, lines by Claude). Fighting trainers keep BLACK BELT.
-- **Post-Champion rematch teams are not updated yet** (owner: post-game fights wait until after the Champion): FINN_2; SHARON, TANYA, SHEA, HUGH and MIK & KIA _2 and _3.
+- **Post-Champion rematch teams** match the new teams since 23 December (SHEA: FARFETCH'D and POLIWRATH; HUGH: MACHOKE/MACHAMP and HERACROSS; FINN has his set moves; 50, then 55).
 - The two Mt. Ember Rockets are untouched (after the Champion only).
 
 ## MOLTRES boss battle (approved and built 22 December, for the owner to test)
@@ -88,7 +88,7 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 
 ## Items (listed for the owner 22 December)
 
-**Done:** Mt. Ember's DIRE HIT ball (48, 20) is now TM50 OVERHEAT (owner). Victory Road 3F still has its TM50 too, to be replaced when we get there.
+**Done:** Mt. Ember's DIRE HIT ball (48, 20) is now TM50 OVERHEAT (owner). Victory Road 3F's TM50 became a NUGGET on 23 December.
 
 - Treasure Beach (all hidden, renewable): STARDUST x2, PEARL x2, ULTRA BALL x2, STAR PIECE, BIG PEARL.
 - Kindle Road: ETHER (15, 70), MAX REPEL (17, 103), CARBOS (18, 114). Ember Spa: HM06.
@@ -98,7 +98,7 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 
 ## New NPCs (owner placed them; lines approved and built 22 December, to test)
 
-EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears after the Champion (`FLAG_HIDE_POSTGAME_GOSSIPERS`).
+EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT is there from the start since 24 December (was after the Champion).
 
 - **BEAUTY, Ember Spa (18, 18):** "The EMBER SPA is a favorite among visitors! / Even folks who aren't particularly fond of the SEVII ISLANDS seem to love it here. / I suppose everyone enjoys a good soak in a hot spring!"
 - **SLOWPOKE, Ember Spa (19, 18):** cry, "SLOWPOKE: Slooow…", then "SLOWPOKE is enjoying its spa session."
@@ -129,7 +129,7 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 | SWIMMER♀ TISHA | SEAKING 47, GYARADOS 47 |
 | TWINS JOY & MEG | BLISSEY 48, BLISSEY 48 (both EGG BOMB, PRESENT, DOUBLE SLAP, SING: owner) |
 
-The rest use level-up moves (owner, 23 December: no EXPLOSION, SELF-DESTRUCT or DESTINY BOND on PAXTON's KOFFING). The post-Champion rematches (AMIRA_2, JOY & MEG_2) still have the old species, like One Island's.
+The rest use level-up moves (owner, 23 December: no EXPLOSION, SELF-DESTRUCT or DESTINY BOND on PAXTON's KOFFING). Post-Champion rematches matched 23 December: AMIRA QUAGSIRE and AZUMARILL 50. **JOY & MEG** (owner, 23 December: made for grinding) now have two BLISSEY and four CHANSEY, 48 before the Champion and 55 after; 15,732 EXP a fight before the Champion, split between whoever battles.
 
 | Area | Wild table |
 |---|---|

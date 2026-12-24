@@ -27,10 +27,22 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Route 10 | Surfing | 32–36 | 20% |
+| Route 11 | Good Rod | 18–21 | 60% |
+| Route 11 | Super Rod | 25–30 | 40% |
+| Route 11 | Surfing | 20–30 | 40% |
+| Route 12 | Surfing | 32–36 | 20% |
+| Route 13 | Surfing | 32–36 | 20% |
+| S.S. Anne Exterior | Good Rod | 18–21 | 60% |
+| S.S. Anne Exterior | Super Rod | 25–30 | 40% |
+| S.S. Anne Exterior | Surfing | 20–30 | 40% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
 | Safari Zone West | Good Rod | 20–30 | 20% |
+| Vermilion City | Good Rod | 18–21 | 60% |
+| Vermilion City | Super Rod | 25–30 | 40% |
+| Vermilion City | Surfing | 20–30 | 40% |
 
 ## Level-up moves
 

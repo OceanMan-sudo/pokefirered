@@ -25,7 +25,11 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Remoraid.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Pallet Town | Super Rod | 30–35 | 15% |
+| Route 22 | Super Rod | 30–35 | 15% |
+| Viridian City | Super Rod | 30–35 | 15% |
 
 ## Level-up moves
 

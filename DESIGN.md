@@ -46,9 +46,9 @@ A save made before these settings existed starts with the cap on, trainer battle
 ### Level cap
 | Badges | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|
-| Cap | 14 | 23 | 27 | 34 | 43 | 46 | 49 | 55 | 63 |
+| Cap | 14 | 23 | 27 | 34 | 43 | 46 | 49 | 52 | 60 |
 
-- The cap counts badges, whatever order you got them in. The whole League uses 63.
+- The cap counts badges, whatever order you got them in. The whole League uses 60, the Champion's best level (63 until 23 December).
 - It lifts after you first beat the Champion.
 - A Pokémon at or above the cap can still battle. It gains no EXP, and Rare Candies have no effect on it.
 - It still earns EVs, and its stats update after the battle.
@@ -119,8 +119,8 @@ Steel no longer resists Ghost or Dark.
 | Super Luck | Higher critical-hit chance (+1 stage) | Spearow, Fearow, Farfetch'd, Spinarak, Ariados, Murkrow |
 | Technician | 1.5× for moves with 60 power or less | Meowth, Persian, Mr. Mime, Scyther, Furret, Aipom, Scizor, Smeargle, Hitmontop |
 | Ice Body | Heals 1/16 HP each turn in hail, and hail does not hurt it | Seel, Dewgong |
-| Iron Fist | 1.2× for punching moves (the list also includes Poison Jab) | Machamp, Hitmonchan, Kangaskhan, Ledian |
-| Reckless | 1.2× for recoil and jump-kick moves | Hitmonlee, Rhyhorn, Rhydon |
+| Iron Fist | 1.2× for punching moves (the list also includes Poison Jab) | Hitmonchan, Kangaskhan, Ledian |
+| Reckless | 1.2× for recoil and jump-kick moves | Hitmonlee |
 | Snow Warning | Starts five turns of hail on entering | Jynx, Delibird |
 | Snow Cloak | Attacks against it are 20% less accurate in hail, and hail does not hurt it | Articuno, Sneasel, Swinub, Piloswine |
 | Adaptability | The same-type bonus is 2× instead of 1.5× | Beedrill, Eevee |
@@ -133,8 +133,10 @@ Steel no longer resists Ghost or Dark.
 | Moxie | +1 Attack each time its move knocks out a Pokémon. Spikes, Future Sight and end-of-turn damage do not count | Primeape, Pinsir, Murkrow, Heracross, Mightyena |
 | Sheer Force | 1.3× power for moves with an extra effect (flinch, status, confusion or stat change, including Fake Out), and that effect never happens. Those moves also get no King's Rock flinch or Shell Bell healing. Drawback moves such as Overheat, trapping moves, Thrash-style moves, Thief, Knock Off and Pay Day are unchanged | Nidoqueen, Nidoking, Tauros, Granbull |
 | Multiscale | Halves attack damage while at full HP. Fixed-damage moves such as Seismic Toss ignore it | Dragonite |
-| Regenerator | Heals 1/3 of max HP when it switches out, including by Baton Pass, Roar or Whirlwind | Slowking; Tangela (second ability, 8 December) |
+| Regenerator | Heals 1/3 of max HP when it switches out, including by Baton Pass, Roar or Whirlwind | Slowpoke, Slowbro (23 December), Slowking; Tangela (second ability, 8 December) |
 | Armor Tail | Foes' moves with raised priority (Quick Attack, Extreme Speed, Fake Out, Aqua Jet and so on) fail when aimed at it or its partner, with "…'s ARMOR TAIL blocks …!". Its own side's moves and self-targeting moves such as Protect are unaffected (13 December) | Girafarig (in place of Inner Focus) |
+| Solid Rock | Super effective hits do 3/4 of their damage (a hit that a second type cancels out is unchanged). Trainer AI damage estimates allow for it (23 December) | Rhyhorn, Rhydon (in place of Reckless) |
+| No Guard | Every move it uses or that targets it hits: accuracy, evasion and BrightPowder are ignored, and Dig, Fly and Dive don't dodge. One-hit KO moves always work if the user's level is not lower. Protect and type immunities still stop moves (23 December) | Pidgey, Pidgeotto, Pidgeot and Machop, Machoke, Machamp (second abilities) |
 
 Trainer Pokémon use their first ability unless their team entry asks for the second (`.secondAbility = TRUE` in `src/data/trainer_parties.h`). Only Brock's Geodude does, which gives it Sturdy.
 
@@ -584,13 +586,13 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Koga | Ariados 39 (BrightPowder), Muk 40 (Leftovers), Venomoth 42 (Salac Berry), Weezing 40 (Sitrus Berry), Crobat 43 (Poison Barb) (13 December) | Changed |
 | Sabrina | Mr. Mime 43, Espeon 42, Haunter 43, Girafarig 43, Alakazam 46 (TwistedSpoon) (15 December) | Changed |
 | Blaine | Magcargo 47, Rapidash 48, Magmar 48 (Expert Belt), Octillery 47 (Sniper), Arcanine 49 (Sitrus Berry) (22 December) | Changed |
-| Giovanni | Rhyhorn 45, Dugtrio 42, Nidoqueen 44, Nidoking 45, Rhyhorn 50 | Original |
-| Lorelei | Dewgong 52, Cloyster 51, Slowbro 52, Jynx 54, Lapras 54 | Original |
-| Bruno | Onix 51, Hitmonchan 53, Hitmonlee 53, Onix 54, Machamp 56 | Original |
-| Agatha | Gengar 54, Golbat 54, Haunter 53, Arbok 56, Gengar 58 | Original |
-| Lance | Gyarados 56, Dragonair 54, Dragonair 54, Aerodactyl 58, Dragonite 60 | Original |
+| Giovanni | Persian 50 (Scope Lens, Technician), Dugtrio 48 (Soft Sand, Arena Trap), Rhydon 51 (Muscle Band, Solid Rock), Kangaskhan 48 (Salac Berry), Nidoqueen 52 and Nidoking 52 (Sitrus Berry, Sheer Force) (23 December) | Changed |
+| Lorelei | Jynx 52, Dewgong 51, Cloyster 51, Slowbro 52, Lapras 53 (23 December) | Changed |
+| Bruno | Steelix 53, Hitmontop 52, Hitmonchan 52, Hitmonlee 52, Machamp 54 (23 December) | Changed |
+| Agatha | Gengar 54, Crobat 53, Arbok 53, Misdreavus 55, Gengar 56 (23 December) | Changed |
+| Lance | Gyarados 57, Aerodactyl 57, Dragonair 56, Kangaskhan 56, Dragonite 58 ([movesets](docs/owner_notes/2026-12-23_elite_four.md)) (23 December) | Changed |
 
-The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); the S.S. ANNE fight's EEVEE is level 23 (3 December). Pokémon Tower (5 December): Pidgeotto 28, Element 1 27, Eevee 28, Kadabra 26, starter 29 (second form) with a Sitrus Berry, Pidgeotto with a Shell Bell; movesets in [CHANGELOG.md](CHANGELOG.md#trainers). **Element 1** is a fifth team member from the Pokémon Tower on, chosen by the player's starter: Bulbasaur → Krabby, Charmander → Exeggcute, Squirtle → Growlithe; it is fully evolved from Silph Co. on (15 December), where EEVEE is JOLTEON, FLAREON or VAPOREON (player chose Bulbasaur, Charmander, Squirtle). His later teams and the Champion are unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
+The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); the S.S. ANNE fight's EEVEE is level 23 (3 December). Pokémon Tower (5 December): Pidgeotto 28, Element 1 27, Eevee 28, Kadabra 26, starter 29 (second form) with a Sitrus Berry, Pidgeotto with a Shell Bell; movesets in [CHANGELOG.md](CHANGELOG.md#trainers). **Element 1** is a fifth team member from the Pokémon Tower on, chosen by the player's starter: Bulbasaur → Krabby, Charmander → Exeggcute, Squirtle → Growlithe; it is fully evolved from Silph Co. on (15 December), where EEVEE is JOLTEON, FLAREON or VAPOREON (player chose Bulbasaur, Charmander, Squirtle). Second Route 22 fight (23 December): the Silph Co. team plus HERACROSS, 49–52 ([notes](docs/owner_notes/2026-12-23_route22_rival.md)). Champion (23 December): the same six at 57–60 ([movesets](docs/owner_notes/2026-12-23_elite_four.md)); his post-game rematch is unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
 
 ### Other additions
 - **Battle Houses** (15 December, [notes](docs/owner_notes/2026-12-15_battle_houses.md)): ¥100 to enter on every visit; win the prize by beating everyone, then each visit allows a rematch with every trainer, and beating them all again earns a small prize (Fresh Water in Saffron, Sitrus Berry in Cerulean, Moomoo Milk in Cinnabar).
@@ -617,9 +619,9 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Mt Moon B1F | **Grass/floor:** Paras 5–10, Parasect 10 |
 | Mt Moon B2F | **Grass/floor:** Zubat 9–11, Geodude 9–10, Teddiursa 11, Phanpy 11, Paras 10–12, Clefairy 10–12, Cleffa 11 |
 | Digletts Cave B1F | **Grass/floor:** Diglett 17–22, Phanpy 15–17, Swinub 16, Dugtrio 29–31 |
-| Victory Road 1F | **Grass/floor:** Rhyhorn 37, Graveler 38, Onix 40–46, Golbat 38–44, Golem 49, Ursaring 44–46, Tyrogue 44, Steelix 46 |
-| Victory Road 2F | **Grass/floor:** Donphan 37, Graveler 38, Marowak 40, Machoke 43–46, Golbat 38–44, Golem 49, Larvitar 33, Pupitar 49 |
-| Victory Road 3F | **Grass/floor:** Donphan 37, Graveler 38, Gligar 40–44, Ursaring 43, Onix 46–48, Golem 50, Bagon 33, Shelgon 49, Steelix 55 |
+| Victory Road 1F | **Grass/floor:** Onix 45, Graveler 45, Golbat 45–47, Rhyhorn 46–47, Marowak 46–48, Tyrogue 45, Ursaring 47, Steelix 48–50 |
+| Victory Road 2F | **Grass/floor:** Machoke 46, Golbat 46, Donphan 46–48, Marowak 47, Graveler 47–49, Skarmory 48–50, Pupitar 46–49, Misdreavus 47 |
+| Victory Road 3F | **Grass/floor:** Onix 47, Ursaring 47–49, Gligar 47–49, Rhydon 48, Graveler 48–50, Steelix 48, Pupitar 48–49 |
 | Pokemon Mansion 1F | **Grass/floor:** Slugma 35–40, Grimer 35–40, Koffing 35–40, Raticate 35–40, Muk 41–42, Weezing 41–42 |
 | Pokemon Mansion 2F | **Grass/floor:** Slugma 35–40, Grimer 35–40, Koffing 35–40, Raticate 35–40, Muk 41–42, Weezing 41–42 |
 | Pokemon Mansion 3F | **Grass/floor:** Slugma 35–40, Grimer 35–40, Koffing 35–40, Raticate 35–40, Muk 41–42, Weezing 41–42 |
@@ -674,7 +676,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Safari Zone | All four areas changed 14 December, Lv 22–35; the same surfing and fishing in each. Species, levels and chances: [notes](docs/owner_notes/2026-12-14_safari_zone.md) |
 | Route 21 North | **Grass/floor:** Poliwag 31–34, Poliwhirl 34–37, Tangela 34–37, Skiploom 34–37, Furret 34–37<br>**Surf:** Tentacool 25–40, Tentacruel 37–40, Remoraid 34–38, Qwilfish 34–38, Mantine 37–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Krabby 5–15, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
 | Route 22 | **Grass/floor:** Nidoran♀ 3, Nidoran♂ 3, Mankey 4, Hoppip 2, Spearow 2–5, Jigglypuff 5<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
-| Route 23 | **Grass/floor:** Primeape 38, Fearow 40, Arbok 41–44, Sandslash 41–44, Donphan 38–44, Larvitar 32, Tyrogue 33<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
+| Route 23 | **Grass/floor:** Arbok 44, Sandslash 44, Primeape 45–46, Fearow 45–47, Donphan 45–48, Tyrogue 44–48<br>**Surf:** Golduck 42–45, Poliwhirl 42–44, Azumarill 43–45, Slowbro 44–46, Gyarados 45–48<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Remoraid 5, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Route 24 | **Grass/floor:** Snubbull 9, Mareep 11, Bellsprout 11–14, Oddish 12–13, Abra 10, Houndour 10–14<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 25 | **Grass/floor:** Snubbull 12, Houndour 13, Bellsprout 11–13, Oddish 13–14, Abra 11, Mareep 9, Flaaffy 13<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Cerulean City | **Grass/floor:** Marill 15–16, Houndour 16, Psyduck 15–17, Snubbull 17, Corsola 18–19<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |

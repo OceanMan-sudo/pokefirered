@@ -1006,8 +1006,23 @@ static bool8 JumpIfMoveAffectedByProtect(u16 move)
     return affected;
 }
 
+// No Guard: every move used by or on a Pokémon with it hits, even during DIG,
+// FLY or DIVE. PROTECT, type immunities and the level rule of one-hit KO moves
+// still apply.
+static bool8 IsNoGuardActive(void)
+{
+    return gBattleMons[gBattlerAttacker].ability == ABILITY_NO_GUARD
+        || gBattleMons[gBattlerTarget].ability == ABILITY_NO_GUARD;
+}
+
 static bool8 AccuracyCalcHelper(u16 move)
 {
+    if (IsNoGuardActive())
+    {
+        JumpIfMoveFailed(7, move);
+        return TRUE;
+    }
+
     if (gStatuses3[gBattlerTarget] & STATUS3_ALWAYS_HITS && gDisableStructs[gBattlerTarget].battlerWithSureHit == gBattlerAttacker)
     {
         JumpIfMoveFailed(7, move);
@@ -1078,7 +1093,7 @@ static void Cmd_accuracycheck(void)
     {
         if (gStatuses3[gBattlerTarget] & STATUS3_ALWAYS_HITS && move == NO_ACC_CALC_CHECK_LOCK_ON && gDisableStructs[gBattlerTarget].battlerWithSureHit == gBattlerAttacker)
             gBattlescriptCurrInstr += 7;
-        else if (gStatuses3[gBattlerTarget] & (STATUS3_ON_AIR | STATUS3_UNDERGROUND | STATUS3_UNDERWATER))
+        else if (gStatuses3[gBattlerTarget] & (STATUS3_ON_AIR | STATUS3_UNDERGROUND | STATUS3_UNDERWATER) && !IsNoGuardActive())
             gBattlescriptCurrInstr = T1_READ_PTR(gBattlescriptCurrInstr + 1);
         else if (!JumpIfMoveAffectedByProtect(0))
             gBattlescriptCurrInstr += 7;
@@ -1337,6 +1352,21 @@ static void ModulateDmgByType(u8 multiplier)
     }
 }
 
+// Solid Rock: super effective hits (not cancelled out by a resisting second type)
+// do 3/4 of their damage. TypeCalc leaves this out because the trainer AI reads
+// its result as an exact type multiplier, so damage estimates call this themselves.
+void ApplySolidRock(u8 defender, u8 flags)
+{
+    if (gBattleMons[defender].ability == ABILITY_SOLID_ROCK
+     && (flags & MOVE_RESULT_SUPER_EFFECTIVE)
+     && !(flags & (MOVE_RESULT_NOT_VERY_EFFECTIVE | MOVE_RESULT_NO_EFFECT)))
+    {
+        gBattleMoveDamage = (gBattleMoveDamage * 75) / 100;
+        if (gBattleMoveDamage == 0)
+            gBattleMoveDamage = 1;
+    }
+}
+
 static void Cmd_typecalc(void)
 {
     s32 i = 0;
@@ -1418,6 +1448,7 @@ static void Cmd_typecalc(void)
      && (gMoveResultFlags & MOVE_RESULT_SUPER_EFFECTIVE)
      && !(gMoveResultFlags & (MOVE_RESULT_NOT_VERY_EFFECTIVE | MOVE_RESULT_NO_EFFECT)))
         gBattleMoveDamage = (gBattleMoveDamage * 120) / 100;
+    ApplySolidRock(gBattlerTarget, gMoveResultFlags);
     if (gMoveResultFlags & MOVE_RESULT_DOESNT_AFFECT_FOE)
         gProtectStructs[gBattlerAttacker].targetNotAffected = 1;
 
@@ -7396,7 +7427,11 @@ static void Cmd_tryKO(void)
     else
     {
         u16 chance;
-        if (!(gStatuses3[gBattlerTarget] & STATUS3_ALWAYS_HITS))
+        if (IsNoGuardActive())
+        {
+            chance = (gBattleMons[gBattlerAttacker].level >= gBattleMons[gBattlerTarget].level);
+        }
+        else if (!(gStatuses3[gBattlerTarget] & STATUS3_ALWAYS_HITS))
         {
             chance = gBattleMoves[gCurrentMove].accuracy + (gBattleMons[gBattlerAttacker].level - gBattleMons[gBattlerTarget].level);
             if (Random() % 100 + 1 < chance && gBattleMons[gBattlerAttacker].level >= gBattleMons[gBattlerTarget].level)

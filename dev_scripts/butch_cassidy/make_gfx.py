@@ -14,6 +14,10 @@ merging near shades (fixed groups below: skin, reds, greys, yellows), with
 the white highlights merged into the light grey. Writes
 graphics/trainers/front_pics/butch_and_cassidy_front_pic.png and
 palettes/butch_and_cassidy.pal.
+
+Solo battle pictures (Viridian Gym, 23 December 2026): the owner's pictures
+unchanged, written to front_pics/butch_front_pic.png, cassidy_front_pic.png and
+palettes/butch.pal, cassidy.pal.
 """
 import os
 from PIL import Image
@@ -124,7 +128,18 @@ def trainer():
     write_pal(os.path.join(ROOT, 'graphics/trainers/palettes/butch_and_cassidy.pal'), pal)
 
 
+def solo(name):
+    im = Image.open(os.path.join(HERE, 'source', name + '_trainer_owner.png'))
+    assert im.mode == 'P' and im.size == (64, 64) and max(im.getdata()) < 16
+    p = im.getpalette()
+    im.save(os.path.join(ROOT, 'graphics/trainers/front_pics/%s_front_pic.png' % name))
+    write_pal(os.path.join(ROOT, 'graphics/trainers/palettes/%s.pal' % name),
+              [tuple(p[i * 3:i * 3 + 3]) for i in range(16)])
+
+
 if __name__ == '__main__':
     overworld('butch')
     overworld('cassidy')
     trainer()
+    solo('butch')
+    solo('cassidy')

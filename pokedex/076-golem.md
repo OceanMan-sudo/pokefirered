@@ -26,11 +26,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Victory Road 1F | Grass | 49 | 5% |
-| Victory Road 2F | Grass | 49 | 5% |
-| Victory Road 3F | Grass | 50 | 5% |
+Not found in the wild in FireRed. Evolve Graveler.
 
 ## Level-up moves
 

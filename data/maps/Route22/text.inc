@@ -30,26 +30,27 @@ Route22_Text_RivalShouldCatchSomeMons::
 	.string "つかまえれば　いい　じゃん！$"
 
 Route22_Text_LateRivalIntro::
-	.string "{RIVAL}: What? {PLAYER}!\n"
-	.string "What a surprise to see you here!\p"
-	.string "So you're going to the POKéMON\n"
-	.string "LEAGUE?\p"
-	.string "You collected all the BADGES, too?\n"
-	.string "That's cool!\p"
-	.string "Then I'll whip you, {PLAYER}, as a\n"
-	.string "warm-up for the POKéMON LEAGUE!\p"
-	.string "Come on!$"
+	.string "{RIVAL}: Took you long enough,\n"
+	.string "{PLAYER}!\p"
+	.string "All eight BADGES, huh?\n"
+	.string "Same here.\p"
+	.string "The POKéMON LEAGUE is right up\n"
+	.string "this road, and only one of us gets\l"
+	.string "to be CHAMPION.\p"
+	.string "You're my last warm-up!$"
 
 Route22_Text_LateRivalDefeat::
 	.string "What!?\p"
-	.string "I was just careless, you!$"
+	.string "I was saving my best for the\n"
+	.string "LEAGUE!$"
 
 Route22_Text_LateRivalPostBattle::
-	.string "That loosened me up.\n"
-	.string "I'm ready for the POKéMON LEAGUE!\p"
-	.string "{PLAYER}, you need more practice.\p"
-	.string "But hey, you know that!\n"
-	.string "I'm out of here. Smell ya!$"
+	.string "{RIVAL}: Fine.\n"
+	.string "Enjoy that one, {PLAYER}.\p"
+	.string "VICTORY ROAD is next, and I'll be\n"
+	.string "through it before you are.\p"
+	.string "Don't keep me waiting at the top.\n"
+	.string "Smell ya!$"
 
 @ Translated in RB as "{RIVAL}: Hahaha! {PLAYER}! That's your best? You're nowhere near as good as me, pal! Go train some more! You loser!"
 Route22_Text_LateRivalVictory::

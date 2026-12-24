@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Type | Water / Psychic |
-| Ability 1 | Oblivious |
+| Ability 1 | Regenerator |
 | Ability 2 | Own Tempo |
 | Wild held item | — |
 | Gender | 50% female |
@@ -29,7 +29,11 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Rock Tunnel 1F | Grass | 20–21 | 10% |
+| Route 10 | Good Rod | 20–24 | 60% |
 | Route 10 | Grass | 17–20 | 20% |
+| Route 12 | Good Rod | 20–24 | 60% |
+| Route 13 | Good Rod | 20–24 | 60% |
+| Route 23 | Good Rod | 25–30 | 20% |
 | Route 9 | Grass | 17–20 | 20% |
 | Safari Zone Center | Surfing | 20–30 | 20% |
 | Safari Zone East | Surfing | 20–30 | 20% |
@@ -119,6 +123,7 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Oblivious or Own Tempo → Regenerator or Own Tempo
 - **Level-up moves:** rebuilt; added Water Pulse, Slack Off, Rain Dance
 - **TMs and HMs:** added HM07 Waterfall, TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect, TM43 Bulldoze; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
 - **Tutor moves:** added Icy Wind, Trick; removed Thunder Wave

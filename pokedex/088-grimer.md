@@ -27,7 +27,9 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Super Rod | 30–40 | 1% |
+| Celadon City | Good Rod | 20–26 | 40% |
+| Celadon City | Old Rod | 15–20 | 30% |
+| Celadon City | Super Rod | 30–35 | 15% |
 | Pokémon Mansion 1F | Grass | 35–40 | 20% |
 | Pokémon Mansion 2F | Grass | 35–40 | 20% |
 | Pokémon Mansion 3F | Grass | 35–40 | 20% |

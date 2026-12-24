@@ -27,7 +27,14 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| One Island | Super Rod | 35–39 | 40% |
+| One Island Kindle Road | Super Rod | 35–39 | 40% |
 | One Island Treasure Beach | Grass | 40–41 | 14% |
+| One Island Treasure Beach | Super Rod | 35–39 | 40% |
+| Route 11 | Super Rod | 30–35 | 15% |
+| S.S. Anne Exterior | Super Rod | 30–35 | 15% |
+| Three Island Bond Bridge | Super Rod | 35–39 | 40% |
+| Vermilion City | Super Rod | 30–35 | 15% |
 
 ## Level-up moves
 

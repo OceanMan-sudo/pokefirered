@@ -23,9 +23,9 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 013 | [Weedle](013-weedle.md) | Bug / Poison | Shield Dust | 195 |
 | 014 | [Kakuna](014-kakuna.md) | Bug / Poison | Shed Skin | 205 |
 | 015 | [Beedrill](015-beedrill.md) | Bug / Poison | Swarm or Adaptability | 395 |
-| 016 | [Pidgey](016-pidgey.md) | Normal / Flying | Keen Eye | 251 |
-| 017 | [Pidgeotto](017-pidgeotto.md) | Normal / Flying | Keen Eye | 349 |
-| 018 | [Pidgeot](018-pidgeot.md) | Normal / Flying | Keen Eye | 489 |
+| 016 | [Pidgey](016-pidgey.md) | Normal / Flying | Keen Eye or No Guard | 251 |
+| 017 | [Pidgeotto](017-pidgeotto.md) | Normal / Flying | Keen Eye or No Guard | 349 |
+| 018 | [Pidgeot](018-pidgeot.md) | Normal / Flying | Keen Eye or No Guard | 489 |
 | 019 | [Rattata](019-rattata.md) | Normal | Run Away or Guts | 253 |
 | 020 | [Raticate](020-raticate.md) | Normal | Run Away or Guts | 423 |
 | 021 | [Spearow](021-spearow.md) | Normal / Flying | Keen Eye or Super Luck | 262 |
@@ -73,9 +73,9 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 063 | [Abra](063-abra.md) | Psychic | Synchronize or Inner Focus | 310 |
 | 064 | [Kadabra](064-kadabra.md) | Psychic | Synchronize or Inner Focus | 400 |
 | 065 | [Alakazam](065-alakazam.md) | Psychic | Synchronize or Inner Focus | 500 |
-| 066 | [Machop](066-machop.md) | Fighting | Guts | 305 |
-| 067 | [Machoke](067-machoke.md) | Fighting | Guts | 405 |
-| 068 | [Machamp](068-machamp.md) | Fighting | Guts or Iron Fist | 505 |
+| 066 | [Machop](066-machop.md) | Fighting | Guts or No Guard | 305 |
+| 067 | [Machoke](067-machoke.md) | Fighting | Guts or No Guard | 405 |
+| 068 | [Machamp](068-machamp.md) | Fighting | Guts or No Guard | 505 |
 | 069 | [Bellsprout](069-bellsprout.md) | Grass / Poison | Chlorophyll | 300 |
 | 070 | [Weepinbell](070-weepinbell.md) | Grass / Poison | Chlorophyll | 390 |
 | 071 | [Victreebel](071-victreebel.md) | Grass / Poison | Chlorophyll | 490 |
@@ -86,8 +86,8 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 076 | [Golem](076-golem.md) | Rock / Ground | Rock Head or Sturdy | 495 |
 | 077 | [Ponyta](077-ponyta.md) | Fire | Run Away or Flash Fire | 410 |
 | 078 | [Rapidash](078-rapidash.md) | Fire | Speed Boost or Flash Fire | 510 |
-| 079 | [Slowpoke](079-slowpoke.md) | Water / Psychic | Oblivious or Own Tempo | 315 |
-| 080 | [Slowbro](080-slowbro.md) | Water / Psychic | Oblivious or Own Tempo | 490 |
+| 079 | [Slowpoke](079-slowpoke.md) | Water / Psychic | Regenerator or Own Tempo | 315 |
+| 080 | [Slowbro](080-slowbro.md) | Water / Psychic | Regenerator or Own Tempo | 490 |
 | 081 | [Magnemite](081-magnemite.md) | Electric / Steel | Magnet Pull or Sturdy | 325 |
 | 082 | [Magneton](082-magneton.md) | Electric / Steel | Magnet Pull or Sturdy | 485 |
 | 083 | [Farfetch'd](083-farfetch-d.md) | Fighting / Flying | Guts or Super Luck | 425 |
@@ -118,8 +118,8 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 108 | [Lickitung](108-lickitung.md) | Normal | Own Tempo or Thick Fat | 425 |
 | 109 | [Koffing](109-koffing.md) | Poison | Levitate | 340 |
 | 110 | [Weezing](110-weezing.md) | Poison | Levitate | 490 |
-| 111 | [Rhyhorn](111-rhyhorn.md) | Ground / Rock | Reckless or Rock Head | 345 |
-| 112 | [Rhydon](112-rhydon.md) | Ground / Rock | Reckless or Rock Head | 495 |
+| 111 | [Rhyhorn](111-rhyhorn.md) | Ground / Rock | Solid Rock or Rock Head | 345 |
+| 112 | [Rhydon](112-rhydon.md) | Ground / Rock | Solid Rock or Rock Head | 495 |
 | 113 | [Chansey](113-chansey.md) | Normal | Natural Cure or Serene Grace | 450 |
 | 114 | [Tangela](114-tangela.md) | Grass | Chlorophyll or Regenerator | 470 |
 | 115 | [Kangaskhan](115-kangaskhan.md) | Normal | Iron Fist or Inner Focus | 490 |

@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Pineco.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Three Island Berry Forest | Super Rod | 40–45 | 5% |
 
 ## Level-up moves
 

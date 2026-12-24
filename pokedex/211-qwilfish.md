@@ -27,10 +27,14 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Island | Surfing | 34–38 | 15% |
 | Five Island Meadow | Super Rod | 15–25 | 40% |
 | Five Island Memorial Pillar | Super Rod | 15–25 | 40% |
 | Five Island Resort Gorgeous | Super Rod | 15–25 | 40% |
 | Five Island Water Labyrinth | Super Rod | 15–25 | 40% |
+| Route 10 | Super Rod | 30–35 | 15% |
+| Route 12 | Super Rod | 30–35 | 15% |
+| Route 13 | Super Rod | 30–35 | 15% |
 | Route 21 North | Surfing | 34–38 | 15% |
 | Route 21 South | Surfing | 34–38 | 15% |
 | Safari Zone Center | Super Rod | 25–35 | 35% |

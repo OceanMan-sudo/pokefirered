@@ -28,7 +28,7 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 15 | Grass | 25–30 | 25% |
-| Victory Road 3F | Grass | 40–44 | 19% |
+| Victory Road 3F | Grass | 47–49 | 20% |
 
 ## Level-up moves
 

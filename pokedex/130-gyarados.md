@@ -29,8 +29,7 @@
 |---|---|---|---|
 | Cerulean Cave 1F | Super Rod | 15–25 | 15% |
 | Cerulean Cave B1F | Super Rod | 15–35 | 16% |
-| Cerulean City | Super Rod | 15–25 | 15% |
-| Cinnabar Island | Super Rod | 15–25 | 15% |
+| Cerulean City | Super Rod | 34–40 | 5% |
 | Five Island | Super Rod | 15–25 | 15% |
 | Five Island Meadow | Super Rod | 15–25 | 15% |
 | Five Island Memorial Pillar | Super Rod | 15–25 | 15% |
@@ -39,36 +38,28 @@
 | Four Island | Super Rod | 15–25 | 15% |
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 15% |
 | Four Island Icefall Cave Entrance | Super Rod | 15–25 | 15% |
-| One Island | Super Rod | 15–25 | 15% |
-| One Island Kindle Road | Super Rod | 15–25 | 15% |
-| One Island Treasure Beach | Super Rod | 15–25 | 15% |
-| Pallet Town | Super Rod | 15–25 | 15% |
-| Route 10 | Super Rod | 15–25 | 15% |
-| Route 11 | Super Rod | 15–25 | 15% |
-| Route 12 | Super Rod | 15–25 | 15% |
-| Route 13 | Super Rod | 15–25 | 15% |
-| Route 19 | Super Rod | 15–25 | 15% |
-| Route 20 | Super Rod | 15–25 | 15% |
-| Route 21 North | Super Rod | 15–25 | 15% |
-| Route 21 South | Super Rod | 15–25 | 15% |
-| Route 22 | Super Rod | 15–25 | 15% |
-| Route 23 | Super Rod | 15–25 | 15% |
-| Route 24 | Super Rod | 15–25 | 15% |
-| Route 25 | Super Rod | 15–25 | 15% |
-| Route 4 | Super Rod | 15–25 | 15% |
-| Route 6 | Super Rod | 15–25 | 15% |
-| S.S. Anne Exterior | Super Rod | 15–25 | 15% |
+| One Island | Super Rod | 40–50 | 5% |
+| One Island Kindle Road | Super Rod | 40–50 | 5% |
+| One Island Treasure Beach | Super Rod | 40–50 | 5% |
+| Route 10 | Super Rod | 38–50 | 5% |
+| Route 10 | Surfing | 37–40 | 5% |
+| Route 12 | Super Rod | 38–50 | 5% |
+| Route 12 | Surfing | 37–40 | 5% |
+| Route 13 | Super Rod | 38–50 | 5% |
+| Route 13 | Surfing | 37–40 | 5% |
+| Route 23 | Surfing | 45–48 | 5% |
+| Route 24 | Super Rod | 34–40 | 5% |
+| Route 25 | Super Rod | 34–40 | 5% |
+| Route 4 | Super Rod | 34–40 | 5% |
+| Route 6 | Super Rod | 34–40 | 5% |
 | Seven Island Tanoby Ruins | Super Rod | 15–25 | 15% |
 | Seven Island Trainer Tower | Super Rod | 15–25 | 15% |
 | Six Island Green Path | Super Rod | 15–25 | 15% |
 | Six Island Outcast Island | Super Rod | 15–25 | 15% |
 | Six Island Ruin Valley | Super Rod | 15–25 | 15% |
 | Six Island Water Path | Super Rod | 15–25 | 15% |
-| Three Island Berry Forest | Super Rod | 15–25 | 15% |
-| Three Island Bond Bridge | Super Rod | 15–25 | 15% |
-| Two Island Cape Brink | Super Rod | 15–25 | 15% |
-| Vermilion City | Super Rod | 15–25 | 15% |
-| Viridian City | Super Rod | 15–25 | 15% |
+| Three Island Bond Bridge | Super Rod | 40–50 | 5% |
+| Two Island Cape Brink | Super Rod | 40–45 | 5% |
 
 ## Level-up moves
 

@@ -32,6 +32,7 @@ Does not evolve.
 | Pokémon Tower 6F | Grass | 22–27 | 30% |
 | Pokémon Tower 7F | Grass | 22–27 | 30% |
 | Route 8 | Grass | 20–22 | 20% |
+| Victory Road 2F | Grass | 47 | 4% |
 
 ## Level-up moves
 

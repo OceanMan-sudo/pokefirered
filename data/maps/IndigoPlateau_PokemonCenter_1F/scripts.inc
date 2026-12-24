@@ -68,3 +68,15 @@ IndigoPlateau_PokemonCenter_1F_EventScript_Nurse::
 	call EventScript_PkmnCenterNurse
 	release
 	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_SeatedCooltrainer::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_SeatedCooltrainer, MSGBOX_NPC
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_Youngster::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_Youngster, MSGBOX_NPC
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_Lass::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_Lass, MSGBOX_NPC
+	end

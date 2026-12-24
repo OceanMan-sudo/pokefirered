@@ -1,4 +1,12 @@
 .set LOCALID_GIOVANNI, 8
+.set LOCALID_GYM_CASSIDY, 1
+.set LOCALID_GYM_ROCKET5, 2
+.set LOCALID_GYM_ROCKET2, 3
+.set LOCALID_GYM_ROCKET4, 4
+.set LOCALID_GYM_ROCKET1, 5
+.set LOCALID_GYM_ROCKET3, 6
+.set LOCALID_GYM_ROCKET6, 7
+.set LOCALID_GYM_BUTCH, 9
 
 ViridianCity_Gym_MapScripts::
 	.byte 0
@@ -11,6 +19,15 @@ ViridianCity_Gym_EventScript_Giovanni::
 	closemessage
 	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_GIOVANNI
+	@ His ROCKETs leave with him (FLAG_HIDE_MISC_KANTO_ROCKETS keeps them away afterwards)
+	removeobject LOCALID_GYM_CASSIDY
+	removeobject LOCALID_GYM_ROCKET5
+	removeobject LOCALID_GYM_ROCKET2
+	removeobject LOCALID_GYM_ROCKET4
+	removeobject LOCALID_GYM_ROCKET1
+	removeobject LOCALID_GYM_ROCKET3
+	removeobject LOCALID_GYM_ROCKET6
+	removeobject LOCALID_GYM_BUTCH
 	fadescreen FADE_FROM_BLACK
 	release
 	end
@@ -40,44 +57,44 @@ ViridianCity_Gym_EventScript_NoRoomForTM26::
 	release
 	end
 
-ViridianCity_Gym_EventScript_Jason::
-	trainerbattle_single TRAINER_TAMER_JASON, ViridianCity_Gym_Text_JasonIntro, ViridianCity_Gym_Text_JasonDefeat
-	msgbox ViridianCity_Gym_Text_JasonPostBattle, MSGBOX_AUTOCLOSE
+ViridianCity_Gym_EventScript_Rocket4::
+	trainerbattle_single TRAINER_VIRIDIAN_ROCKET_4, ViridianCity_Gym_Text_Rocket4Intro, ViridianCity_Gym_Text_Rocket4Defeat
+	msgbox ViridianCity_Gym_Text_Rocket4PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-ViridianCity_Gym_EventScript_Cole::
-	trainerbattle_single TRAINER_TAMER_COLE, ViridianCity_Gym_Text_ColeIntro, ViridianCity_Gym_Text_ColeDefeat
-	msgbox ViridianCity_Gym_Text_ColePostBattle, MSGBOX_AUTOCLOSE
+ViridianCity_Gym_EventScript_Rocket1::
+	trainerbattle_single TRAINER_VIRIDIAN_ROCKET_1, ViridianCity_Gym_Text_Rocket1Intro, ViridianCity_Gym_Text_Rocket1Defeat
+	msgbox ViridianCity_Gym_Text_Rocket1PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-ViridianCity_Gym_EventScript_Atsushi::
-	trainerbattle_single TRAINER_BLACK_BELT_ATSUSHI, ViridianCity_Gym_Text_AtsushiIntro, ViridianCity_Gym_Text_AtsushiDefeat
-	msgbox ViridianCity_Gym_Text_AtsushiPostBattle, MSGBOX_AUTOCLOSE
+ViridianCity_Gym_EventScript_Rocket2::
+	trainerbattle_single TRAINER_VIRIDIAN_ROCKET_2, ViridianCity_Gym_Text_Rocket2Intro, ViridianCity_Gym_Text_Rocket2Defeat
+	msgbox ViridianCity_Gym_Text_Rocket2PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-ViridianCity_Gym_EventScript_Kiyo::
-	trainerbattle_single TRAINER_BLACK_BELT_KIYO, ViridianCity_Gym_Text_KiyoIntro, ViridianCity_Gym_Text_KiyoDefeat
-	msgbox ViridianCity_Gym_Text_KiyoPostBattle, MSGBOX_AUTOCLOSE
+ViridianCity_Gym_EventScript_Rocket3::
+	trainerbattle_single TRAINER_VIRIDIAN_ROCKET_3, ViridianCity_Gym_Text_Rocket3Intro, ViridianCity_Gym_Text_Rocket3Defeat
+	msgbox ViridianCity_Gym_Text_Rocket3PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-ViridianCity_Gym_EventScript_Takashi::
-	trainerbattle_single TRAINER_BLACK_BELT_TAKASHI, ViridianCity_Gym_Text_TakashiIntro, ViridianCity_Gym_Text_TakashiDefeat
-	msgbox ViridianCity_Gym_Text_TakashiPostBattle, MSGBOX_AUTOCLOSE
+ViridianCity_Gym_EventScript_Cassidy::
+	trainerbattle_single TRAINER_VIRIDIAN_CASSIDY, ViridianCity_Gym_Text_CassidyIntro, ViridianCity_Gym_Text_CassidyDefeat
+	msgbox ViridianCity_Gym_Text_CassidyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-ViridianCity_Gym_EventScript_Samuel::
-	trainerbattle_single TRAINER_COOLTRAINER_SAMUEL, ViridianCity_Gym_Text_SamuelIntro, ViridianCity_Gym_Text_SamuelDefeat
-	msgbox ViridianCity_Gym_Text_SamuelPostBattle, MSGBOX_AUTOCLOSE
+ViridianCity_Gym_EventScript_Rocket6::
+	trainerbattle_single TRAINER_VIRIDIAN_ROCKET_6, ViridianCity_Gym_Text_Rocket6Intro, ViridianCity_Gym_Text_Rocket6Defeat
+	msgbox ViridianCity_Gym_Text_Rocket6PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-ViridianCity_Gym_EventScript_Yuji::
-	trainerbattle_single TRAINER_COOLTRAINER_YUJI, ViridianCity_Gym_Text_YujiIntro, ViridianCity_Gym_Text_YujiDefeat
-	msgbox ViridianCity_Gym_Text_YujiPostBattle, MSGBOX_AUTOCLOSE
+ViridianCity_Gym_EventScript_Rocket5::
+	trainerbattle_single TRAINER_VIRIDIAN_ROCKET_5, ViridianCity_Gym_Text_Rocket5Intro, ViridianCity_Gym_Text_Rocket5Defeat
+	msgbox ViridianCity_Gym_Text_Rocket5PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-ViridianCity_Gym_EventScript_Warren::
-	trainerbattle_single TRAINER_COOLTRAINER_WARREN, ViridianCity_Gym_Text_WarrenIntro, ViridianCity_Gym_Text_WarrenDefeat
-	msgbox ViridianCity_Gym_Text_WarrenPostBattle, MSGBOX_AUTOCLOSE
+ViridianCity_Gym_EventScript_Butch::
+	trainerbattle_single TRAINER_VIRIDIAN_BUTCH, ViridianCity_Gym_Text_ButchIntro, ViridianCity_Gym_Text_ButchDefeat
+	msgbox ViridianCity_Gym_Text_ButchPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 ViridianCity_Gym_EventScript_GymGuy::

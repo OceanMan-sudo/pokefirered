@@ -10,16 +10,19 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 
 ## Next up (version 1, in play order)
 
+**Order from here (owner, 24 December):** the water sweep (9) first, then the final pass through Kanto with his reminders and day/night (8).
+
 1. **Test Routes 19 and 20** (owner testing now) and the Route 21 retests (POWER GEM learners, the quiet mimes, DIVE BALL, AUTO FAST SURF), plus the Shadow Claw tutor: steps under [Waiting to be tested](#waiting-to-be-tested).
 2. ~~**Seafoam Islands**~~ ✅ done and tested 21 December: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
 3. **Cinnabar Island** (the legends house first; BLAINE and his gym last, once the rest of Cinnabar is done: owner, 21 December): ~~redo BLAINE and his gym~~ (tested 22 December; [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)), ~~the Battle House~~ ✅ (tested 21 December), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), ~~the legends quest in the left house~~ ✅ ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), ~~a POKéMON LAB NPC who mentions the collector looking for the birds~~ ✅ (21 December), ~~the SEEL "SEELOR" trade~~ ✅ (now STEELIX "THUMPER" for a SKARMORY, 22 December), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
 4. **Pokémon Mansion** (started 21 December, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)): ~~all doors open~~ and ~~MR. FUJI's diaries quest~~ and ~~encounters~~, ~~trainers~~ and ~~items~~: ✅ done and tested 21 December (last touch-ups to retest).
 5. ~~**Sevii Islands 1–3**~~ ✅ done and tested 22–23 December ([notes](docs/owner_notes/2026-12-22_sevii_islands.md)). Next, before GIOVANNI: the owner's **QoL additions**, including custom music ([MIDI notes](docs/owner_notes/2026-12-23_custom_music.md)).
-6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 55: his ace RHYHORN was raised from 50 on 22 December for testing only).
-7. **Route 23, Victory Road, the League**: Elite Four, the second Route 22 rival fight and the Champion (all still FireRed's).
-8. **Water sweep** (owner, 1 December): every GOOD ROD, SUPER ROD and surfing table in one pass, including MANTINE, GIRAFARIG and STARYU plans below. Surfing is already done for Routes 19–21 and the Fuchsia pond; fishing is still open everywhere except the OLD ROD.
-9. **Lavender Town full revisit** (planned after Route 8 and Celadon; only the first changes are done).
-10. **Finish version 1** (Phase 7 below).
+6. ~~**Viridian Gym**~~ ✅ done and tested 23 December ([notes](docs/owner_notes/2026-12-23_viridian_gym.md)); 7-badge cap 52.
+7. **Route 23, Victory Road, the League**: Route 22's second rival fight, Route 23 and Victory Road are in (23 December); the Elite Four and the Champion are in too. **All done and tested 24 December.**
+8. **Day/night cycle** (owner, 23 December: after the League, as part of the final Kanto pass): prototype tested and liked, kept on branch `day-night` ([how to pick it up](docs/owner_notes/2026-12-23_day_night.md#prototype-built-23-december)). Left: all outdoor maps, windows town by town, an on/off option.
+9. ~~**Water sweep**~~ in the game 24 December, to test ([notes](docs/owner_notes/2026-12-24_water_encounters.md)). Postgame: Cerulean Cave and Islands 4–7.
+10. **Lavender Town full revisit** (planned after Route 8 and Celadon; only the first changes are done).
+11. **Finish version 1** (Phase 7 below).
 
 ## Decisions
 
@@ -72,6 +75,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [x] ~~New place for TM30 SHADOW BALL~~: MR. FUJI's diaries quest in the Pokémon Mansion (21 December); the Route 15 AIDE gives the CHOICE BAND instead
 - [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)
 - [ ] **SOFT SAND in Diglett's Cave** (today only a Game Corner prize)
+- [ ] **Notes by location** (owner, 23 December, during the final pass-through): organise the notes so each location has its own page listing everything changed there
 - [ ] **TOXIC ORB in Fuchsia City** (owner, 21 December: "probably"; it has no home yet, item 91)
 
 ## Open questions
@@ -89,8 +93,8 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - **Trainer slots.** 7 numbers are unused (761–767; 748–752 belong to the dropped LIN KUEI battles and could be reused), and about 130 existing entries (mostly Ruby/Sapphire leftovers) are not referred to by name anywhere, so could be reused after checking each. Going past 768 needs new save space for the extra "defeated" flags; simply raising `MAX_TRAINERS_COUNT` would shift the badge flags and break saves.
 - **Move tutor slots.** 29 of 32 tutor numbers are in use, and 3 of those (Counter, Soft-Boiled, Dream Eater) were removed and can be reused, so 6 are free for the post-game tutor moves. The Route 13 BEAUTY (Seed Bomb's old tutor) needs a new prize. The original Four Island (Body Slam) and Seven Island (Swords Dance) tutors need new roles when their islands come up.
 - **Permanent Cut trees** (owner, 1 December): choose case by case which other "significant or in the way" trees stay cut, to save flags (45 trees in all; Cerulean's and Vermilion Gym's are done).
-- **Battle items to phase out** (owner, 1 December; useless with no Bag in trainer battles). Still in the game (checked 20 December): item ball on Victory Road 2F (GUARD SPEC.; Mt. Ember's DIRE HIT became TM50 on 22 December); customers' tips in the Lavender and Cinnabar Marts. Swap each as its area comes up.
-- **Water encounter plans** (owner, 12 December): MANTINE on a water route (done: Route 21), GIRAFARIG in the Safari Zone (done), STARYU as an earlier fishing encounter.
+- **Battle items to phase out** (owner, 1 December; useless with no Bag in trainer battles). Still in the game (checked 20 December): no item balls left (Mt. Ember's DIRE HIT became TM50 on 22 December, Victory Road 2F's GUARD SPEC. a THICK CLUB on 23 December); customers' tips in the Lavender and Cinnabar Marts. Swap each as its area comes up.
+- **Water encounter plans** (owner, 12 December): MANTINE on a water route (done: Route 21), GIRAFARIG in the Safari Zone (done), STARYU as an earlier fishing encounter (done: Cerulean region's GOOD ROD, 24 December).
 
 ## Phases 1–5 (done apart from these)
 
@@ -112,8 +116,8 @@ The cap goes by how many badges you have, so gym order does not matter to it. Th
 | 4 | Koga | 43 | |
 | 5 | Sabrina | 46 | |
 | 6 | Blaine | 49 | BLAINE redone 22 December (ARCANINE 49) |
-| 7 | Giovanni | 50 | FireRed's team; set again when the Viridian Gym is redone |
-| 8 | Lorelei, Bruno, Agatha, Lance, Champion | 63 | FireRed's teams; one cap for the whole League |
+| 7 | Giovanni | 52 | GIOVANNI redone 23 December (NIDOQUEEN and NIDOKING 52) |
+| 8 | Lorelei, Bruno, Agatha, Lance, Champion | 60 | All redone 23 December, tested 24 December; one cap for the whole League |
 | Champion beaten | — | none | |
 
 ## Phase 6: Kanto pass, town by town and route by route
@@ -133,7 +137,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Pallet Town | | ✅ | ✅ | ✅ |
 | Route 1 | | ✅ | ✅ | — |
 | Viridian City | Old Rod hint (BUG-07) | ✅ | ✅ | — |
-| Route 22 | Second rival fight (before the League) is still FireRed's: do it with the League | ✅ | ✅ | — |
+| Route 22 | Second rival fight redone 23 December (Lv 49–52) | ✅ | ✅ | — |
 | Route 2 | | ✅ | ✅ | ✅ |
 | Viridian Forest | | ✅ | ✅ | ✅ |
 | Pewter City | | ✅ | ✅ | ✅ |
@@ -187,25 +191,25 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, tested; post-Champion rematches wait); wild tables redone 22 December (Lv 37–42, tested; fishing waits for the water sweep) | ✅ | ✅ | ✅ |
+| One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, tested; post-Champion rematches matched 23 December); wild tables redone 22 December (Lv 37–42, tested; fishing waits for the water sweep) | ✅ | ✅ | ✅ |
 | Mt. Ember | Teams redone 22 December (Lv 47–48, tested; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, tested); MOLTRES boss battle built 22 December (tested); DIRE HIT ball became TM50 OVERHEAT (22 December, tested) | ✅ | ✅ | ✅ |
 | Two Island | Cape Brink wild table redone 22 December (Lv 37–42, tested; fishing waits for the water sweep); MOVE MANIAC became the egg move tutor (tested) | ✅ | ✅ | — |
-| Three Island | Teams (gang Lv 46–47, the rest 47–48; post-Champion rematches wait), wild tables (Lv 37–42; fishing waits for the water sweep), rival scene, houses and music: done and tested 23 December | ✅ | ✅ | ✅ |
-| Viridian Gym | Teams changed 0/9, Lv 37–50; GIOVANNI's team is unchanged | ☐ | — | ☐ |
+| Three Island | Teams (gang Lv 46–47, the rest 47–48; post-Champion rematches matched 23 December), wild tables (Lv 37–42; fishing waits for the water sweep), rival scene, houses and music: done and tested 23 December | ✅ | ✅ | ✅ |
+| Viridian Gym | Trainers are now ROCKETs with BUTCH and CASSIDY (Lv 45–48), GIOVANNI Lv 48–52 (23 December; [notes](docs/owner_notes/2026-12-23_viridian_gym.md)), tested | ✅ | — | ✅ |
 
 ### Part 7: the League
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| Route 23 | Wild tables changed 1/1, Lv 32–44 | ☐ | ☐ | — |
-| Victory Road | Teams changed 0/12, Lv 40–48; wild tables changed 3/3, Lv 33–55; GUARD SPEC. ball on 2F; **replace the TM50 OVERHEAT ball on 3F** (owner, 22 December: OVERHEAT is now on Mt. Ember) | ☐ | ☐ | ☐ |
-| Indigo Plateau and League | Teams changed 0/8, Lv 51–72 (includes rematch teams); Champion fight | ☐ | — | ☐ |
+| Route 23 | Wild tables redone 23 December (grass and surf), Lv 42–48 | ☐ | ☐ | — |
+| Victory Road | Teams redone 12/12 (23 December), Lv 49–53; wild tables redone 3/3 (23 December), Lv 45–50; items swapped 23 December (THICK CLUB, PP MAX, NUGGET) | ☐ | ☐ | ☐ |
+| Indigo Plateau and League | Elite Four done (Lv 51–58) and tested 24 December; Champion done (57–60, cap 60); rematch teams (post-game) still FireRed's | ☐ | — | ☐ |
 
 ### Part 8: after the Champion
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| Cerulean Cave | Wild tables changed 0/3, Lv 46–67 | ☐ | ☐ | — |
+| Cerulean Cave | Wild tables changed 0/3, Lv 46–67; surfing and rods also wait until then (owner, 24 December) | ☐ | ☐ | — |
 | Four Island | Teams changed 0/1, Lv 38; wild tables changed 0/5, Lv 23–53; the old Body Slam tutor needs a new role; the Day Care shares storage with Route 5's (revisit) | ☐ | ☐ | ☐ |
 | Five Island | Teams changed 0/23, Lv 46–55; wild tables changed 0/19, Lv 6–52 | ☐ | ☐ | ☐ |
 | Six Island | Teams changed 0/29, Lv 45–50; wild tables changed 0/14, Lv 3–52 | ☐ | ☐ | ☐ |
@@ -272,10 +276,9 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Rework the post-game Sevii Islands** | Owner finds them boring (28 November). Includes the Four Island Day Care (shares storage with Route 5's) |
 | **Four Island rival line** | He says "What are you doing here in the SEVII ISLANDS?" but now meets you on Three Island first (owner, 23 December: change it when we get there) |
 | **Replace the post-game Rocket quest** | Owner, 22 December: remove the Rockets from the post-game entirely; a different quest follows the same beats (story not chosen yet). Rockets are on Mt. Ember (RUBY), Icefall Cave, Five Island Meadow, the Rocket Warehouse and Outcast Island. The new quest must still give RUBY and SAPPHIRE, or whatever replaces them: CELIO's Hoenn link and the wonder trade's third tier depend on that mission |
-| **One Island and Mt. Ember rematch teams** | The post-Champion ones still use the old species ([list](docs/owner_notes/2026-12-22_sevii_islands.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
-| **Overworld sprites** | EXPERT M/F (Emerald); BREEDER needs a sheet from the owner (Emerald has none) |
-| Day/night | Medium to hard. An in-game clock is simpler than real-world time ([assessment](docs/owner_notes/2026-12-23_day_night.md)) |
+| **Overworld sprites** | EXPERT M/F (Emerald; not needed for Victory Road 2F's DAWSON and VINCENT, the owner likes the old man there); BREEDER needs a sheet from the owner (Emerald has none) |
+| Day/night | Moved into version 1: item 8 of [Next up](#next-up-version-1-in-play-order) ([notes](docs/owner_notes/2026-12-23_day_night.md)) |
 | Battle Frontier | Hard. Would have to be ported from Emerald |
 | LeafGreen | After FireRed |
 

@@ -170,7 +170,7 @@
 #define TRAINER_POKEMANIAC_COOPER                164
 #define TRAINER_POKEMANIAC_STEVE                 165
 #define TRAINER_POKEMANIAC_WINSTON               166
-#define TRAINER_POKEMANIAC_DAWSON                167
+#define TRAINER_EXPERT_DAWSON                    167
 #define TRAINER_POKEMANIAC_ASHTON                168
 #define TRAINER_SUPER_NERD_JOVAN                 169
 #define TRAINER_SUPER_NERD_MIGUEL                170
@@ -290,7 +290,7 @@
 #define TRAINER_ROCKER_RANDALL                   284
 #define TRAINER_ROCKER_LUCA                      285
 #define TRAINER_JUGGLER_DALTON                   286
-#define TRAINER_JUGGLER_NELSON                   287
+#define TRAINER_PKMN_RANGER_NANCY                287
 #define TRAINER_JUGGLER_KIRK                     288
 #define TRAINER_JUGGLER_SHAWN                    289
 #define TRAINER_JUGGLER_GREGORY                  290
@@ -299,9 +299,9 @@
 #define TRAINER_JUGGLER_NATE                     293
 #define TRAINER_TAMER_PHIL                       294
 #define TRAINER_TAMER_EDGAR                      295
-#define TRAINER_TAMER_JASON                      296
-#define TRAINER_TAMER_COLE                       297
-#define TRAINER_TAMER_VINCENT                    298
+#define TRAINER_VIRIDIAN_ROCKET_4                296 // Viridian Gym, was TRAINER_TAMER_JASON
+#define TRAINER_VIRIDIAN_ROCKET_1                297 // Viridian Gym, was TRAINER_TAMER_COLE
+#define TRAINER_EXPERT_VINCENT                   298
 #define TRAINER_TAMER_JOHN                       299
 #define TRAINER_BIRD_KEEPER_SEBASTIAN            300
 #define TRAINER_BIRD_KEEPER_PERRY                301
@@ -325,10 +325,10 @@
 #define TRAINER_BLACK_BELT_HIDEKI                319
 #define TRAINER_BLACK_BELT_AARON                 320
 #define TRAINER_BLACK_BELT_HITOSHI               321
-#define TRAINER_BLACK_BELT_ATSUSHI               322
-#define TRAINER_BLACK_BELT_KIYO                  323
-#define TRAINER_BLACK_BELT_TAKASHI               324
-#define TRAINER_BLACK_BELT_DAISUKE               325
+#define TRAINER_VIRIDIAN_ROCKET_2                322 // Viridian Gym, was TRAINER_BLACK_BELT_ATSUSHI
+#define TRAINER_VIRIDIAN_ROCKET_3                323 // Viridian Gym, was TRAINER_BLACK_BELT_KIYO
+#define TRAINER_VIRIDIAN_CASSIDY                 324 // Viridian Gym, was TRAINER_BLACK_BELT_TAKASHI
+#define TRAINER_PSYCHIC_CHRIS                    325
 #define TRAINER_RIVAL_OAKS_LAB_SQUIRTLE          326
 #define TRAINER_RIVAL_OAKS_LAB_BULBASAUR         327
 #define TRAINER_RIVAL_OAKS_LAB_CHARMANDER        328
@@ -395,18 +395,18 @@
 #define TRAINER_TEAM_ROCKET_GRUNT_39             389
 #define TRAINER_TEAM_ROCKET_GRUNT_40             390
 #define TRAINER_ROCKET_DUO_SILPH                 391 // was TRAINER_TEAM_ROCKET_GRUNT_41 (Silph Co., 15 December 2026)
-#define TRAINER_COOLTRAINER_SAMUEL               392
-#define TRAINER_COOLTRAINER_GEORGE               393
-#define TRAINER_COOLTRAINER_COLBY                394
+#define TRAINER_VIRIDIAN_ROCKET_6                392 // Viridian Gym, was TRAINER_COOLTRAINER_SAMUEL
+#define TRAINER_COOLTRAINER_COREY                393
+#define TRAINER_COOLTRAINER_FERGUS               394
 #define TRAINER_COOLTRAINER_PAUL                 395
 #define TRAINER_COOLTRAINER_ROLANDO              396
 #define TRAINER_COOLTRAINER_GILBERT              397
 #define TRAINER_COOLTRAINER_OWEN                 398
 #define TRAINER_COOLTRAINER_BERKE                399
-#define TRAINER_COOLTRAINER_YUJI                 400
-#define TRAINER_COOLTRAINER_WARREN               401
+#define TRAINER_VIRIDIAN_ROCKET_5                400 // Viridian Gym, was TRAINER_COOLTRAINER_YUJI
+#define TRAINER_VIRIDIAN_BUTCH                   401 // Viridian Gym, was TRAINER_COOLTRAINER_WARREN
 #define TRAINER_COOLTRAINER_MARY                 402
-#define TRAINER_COOLTRAINER_CAROLINE             403
+#define TRAINER_COOLTRAINER_NEESHA               403
 #define TRAINER_COOLTRAINER_ALEXA                404
 #define TRAINER_COOLTRAINER_SHANNON              405
 #define TRAINER_COOLTRAINER_NAOMI                406

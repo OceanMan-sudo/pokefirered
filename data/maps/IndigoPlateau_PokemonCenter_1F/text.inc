@@ -41,3 +41,17 @@ IndigoPlateau_PokemonCenter_1F_Text_LancesCousinGymLeaderFarAway::
     .string "a cousin who's a GYM LEADER\l"
     .string "somewhere far away.$"
 
+IndigoPlateau_PokemonCenter_1F_Text_SeatedCooltrainer::
+    .string "I didn't come all this way to die.\p"
+    .string "I came here to find out if I'm\n"
+    .string "really alive.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_Youngster::
+    .string "Listen to my story.\p"
+    .string "This may be our last chance…$"
+
+IndigoPlateau_PokemonCenter_1F_Text_Lass::
+    .string "So, you want to be a master of\n"
+    .string "POKéMON?\p"
+    .string "Do you have the skills to be\n"
+    .string "number one?$"

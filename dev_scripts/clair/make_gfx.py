@@ -54,3 +54,14 @@ def overworld():
 
 if __name__ == '__main__':
     overworld()
+
+# Side-view eye one pixel higher in the standing and walking left frames (owner, 23 December 2026)
+_path = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'graphics/object_events/pics/people/clair.png'))
+_im = Image.open(_path)
+for _f, _y in ((2, 20), (7, 21), (8, 21)):
+    _x = _f * 16 + 5
+    _eye, _under, _skin = _im.getpixel((_x, _y + 1)), _im.getpixel((_x, _y + 2)), _im.getpixel((_x - 1, _y + 1))
+    _im.putpixel((_x, _y), _eye)
+    _im.putpixel((_x, _y + 1), _under)
+    _im.putpixel((_x, _y + 2), _skin)
+_im.save(_path)

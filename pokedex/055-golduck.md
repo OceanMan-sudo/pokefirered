@@ -29,14 +29,27 @@
 |---|---|---|---|
 | Cerulean Cave 1F | Surfing | 40–55 | 40% |
 | Cerulean Cave B1F | Surfing | 50–65 | 40% |
+| Cerulean City | Super Rod | 30–35 | 40% |
+| Cerulean City | Surfing | 32–36 | 20% |
 | Route 12 | Grass | 26–30 | 20% |
 | Route 13 | Grass | 24–28 | 20% |
+| Route 23 | Super Rod | 40–44 | 40% |
+| Route 23 | Surfing | 42–45 | 40% |
+| Route 24 | Super Rod | 30–35 | 40% |
+| Route 24 | Surfing | 32–36 | 20% |
+| Route 25 | Super Rod | 30–35 | 40% |
+| Route 25 | Surfing | 32–36 | 20% |
+| Route 4 | Super Rod | 30–35 | 40% |
+| Route 4 | Surfing | 32–36 | 20% |
 | Route 6 | Grass | 19 | 1% |
+| Route 6 | Super Rod | 30–35 | 40% |
+| Route 6 | Surfing | 32–36 | 20% |
 | Safari Zone Center | Surfing | 28–31 | 10% |
 | Safari Zone East | Surfing | 28–31 | 10% |
 | Safari Zone North | Surfing | 28–31 | 10% |
 | Safari Zone West | Surfing | 28–31 | 10% |
-| Three Island Berry Forest | Surfing | 39–42 | 20% |
+| Three Island Berry Forest | Super Rod | 35–39 | 80% |
+| Two Island Cape Brink | Super Rod | 37–41 | 15% |
 | Two Island Cape Brink | Surfing | 39–42 | 20% |
 
 ## Level-up moves

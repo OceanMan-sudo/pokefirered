@@ -153,47 +153,47 @@ ViridianCity_EventScript_GymSign::
 # 77 "data/maps/ViridianCity/scripts.pory"
 ViridianCity_EventScript_GymDoor::
 # 78 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_GymDoorsAreLocked, MSGBOX_SIGN
+	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR, 1, ViridianCity_EventScript_GymDoorOpen
 # 79 "data/maps/ViridianCity/scripts.pory"
-	end
+	msgbox ViridianCity_Text_GymDoorsAreLocked, MSGBOX_SIGN
 # 80 "data/maps/ViridianCity/scripts.pory"
-
+	end
 # 81 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_Boy::
+
 # 82 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_CanCarryMonsAnywhere, MSGBOX_NPC
+ViridianCity_EventScript_GymDoorOpen::
 # 83 "data/maps/ViridianCity/scripts.pory"
 	end
 # 84 "data/maps/ViridianCity/scripts.pory"
 
 # 85 "data/maps/ViridianCity/scripts.pory"
-@ Other old man, not the tutorial old man
+ViridianCity_EventScript_Boy::
 # 86 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_OldMan::
+	msgbox ViridianCity_Text_CanCarryMonsAnywhere, MSGBOX_NPC
 # 87 "data/maps/ViridianCity/scripts.pory"
-	lock
-# 88 "data/maps/ViridianCity/scripts.pory"
-	faceplayer
-# 89 "data/maps/ViridianCity/scripts.pory"
-	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR, 1, ViridianCity_EventScript_OldManGymLeaderReturned
-# 90 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_GymClosedWonderWhoLeaderIs
-# 91 "data/maps/ViridianCity/scripts.pory"
-	closemessage
-# 92 "data/maps/ViridianCity/scripts.pory"
-	applymovement LOCALID_OLD_MAN, Common_Movement_FaceOriginalDirection
-# 93 "data/maps/ViridianCity/scripts.pory"
-	waitmovement 0
-# 94 "data/maps/ViridianCity/scripts.pory"
-	release
-# 95 "data/maps/ViridianCity/scripts.pory"
 	end
-# 96 "data/maps/ViridianCity/scripts.pory"
+# 88 "data/maps/ViridianCity/scripts.pory"
 
+# 89 "data/maps/ViridianCity/scripts.pory"
+@ Other old man, not the tutorial old man
+# 90 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_OldMan::
+# 91 "data/maps/ViridianCity/scripts.pory"
+	lock
+# 92 "data/maps/ViridianCity/scripts.pory"
+	faceplayer
+# 93 "data/maps/ViridianCity/scripts.pory"
+	goto_if_set FLAG_DEFEATED_LEADER_GIOVANNI, ViridianCity_EventScript_OldManGymEmptyAgain
+# 94 "data/maps/ViridianCity/scripts.pory"
+	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR, 1, ViridianCity_EventScript_OldManGymLeaderReturned
+# 95 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_Text_GymClosedWonderWhoLeaderIs
+# 96 "data/maps/ViridianCity/scripts.pory"
+	closemessage
 # 97 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_OldManGymLeaderReturned::
+	applymovement LOCALID_OLD_MAN, Common_Movement_FaceOriginalDirection
 # 98 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_ViridiansGymLeaderReturned
+	waitmovement 0
 # 99 "data/maps/ViridianCity/scripts.pory"
 	release
 # 100 "data/maps/ViridianCity/scripts.pory"
@@ -201,51 +201,51 @@ ViridianCity_EventScript_OldManGymLeaderReturned::
 # 101 "data/maps/ViridianCity/scripts.pory"
 
 # 102 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_TutorialOldMan::
+ViridianCity_EventScript_OldManGymLeaderReturned::
 # 103 "data/maps/ViridianCity/scripts.pory"
-	lock
+	msgbox ViridianCity_Text_ViridiansGymLeaderReturned
 # 104 "data/maps/ViridianCity/scripts.pory"
-	faceplayer
+	release
 # 105 "data/maps/ViridianCity/scripts.pory"
-	goto_if_set FLAG_BADGE01_GET, ViridianCity_EventScript_AskIfTeachyTVHelpful
+	end
 # 106 "data/maps/ViridianCity/scripts.pory"
-	goto_if_ge VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 2, ViridianCity_EventScript_TutorialCompleted
+
 # 107 "data/maps/ViridianCity/scripts.pory"
-	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 1, ViridianCity_EventScript_TutorialStart
+ViridianCity_EventScript_OldManGymEmptyAgain::
 # 108 "data/maps/ViridianCity/scripts.pory"
-	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 0, ViridianCity_EventScript_TutorialNotReady
+	msgbox ViridianCity_Text_GymEmptyAgain
 # 109 "data/maps/ViridianCity/scripts.pory"
-	end
+	release
 # 110 "data/maps/ViridianCity/scripts.pory"
-
+	end
 # 111 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_AskIfTeachyTVHelpful::
+
 # 112 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_HowsTeachyTVHelping, MSGBOX_YESNO
+ViridianCity_EventScript_TutorialOldMan::
 # 113 "data/maps/ViridianCity/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, ViridianCity_EventScript_TeachyTVNotHelpful
+	lock
 # 114 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_MyGrandsonOnTheShow
+	faceplayer
 # 115 "data/maps/ViridianCity/scripts.pory"
-	release
+	goto_if_set FLAG_BADGE01_GET, ViridianCity_EventScript_AskIfTeachyTVHelpful
 # 116 "data/maps/ViridianCity/scripts.pory"
-	end
+	goto_if_ge VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 2, ViridianCity_EventScript_TutorialCompleted
 # 117 "data/maps/ViridianCity/scripts.pory"
-
+	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 1, ViridianCity_EventScript_TutorialStart
 # 118 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_TeachyTVNotHelpful::
+	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 0, ViridianCity_EventScript_TutorialNotReady
 # 119 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_TooBusyForTeachyTV
-# 120 "data/maps/ViridianCity/scripts.pory"
-	release
-# 121 "data/maps/ViridianCity/scripts.pory"
 	end
-# 122 "data/maps/ViridianCity/scripts.pory"
+# 120 "data/maps/ViridianCity/scripts.pory"
 
+# 121 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_AskIfTeachyTVHelpful::
+# 122 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_Text_HowsTeachyTVHelping, MSGBOX_YESNO
 # 123 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_TutorialCompleted::
+	goto_if_eq VAR_RESULT, NO, ViridianCity_EventScript_TeachyTVNotHelpful
 # 124 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_WeakenMonsFirstToCatch
+	msgbox ViridianCity_Text_MyGrandsonOnTheShow
 # 125 "data/maps/ViridianCity/scripts.pory"
 	release
 # 126 "data/maps/ViridianCity/scripts.pory"
@@ -253,9 +253,9 @@ ViridianCity_EventScript_TutorialCompleted::
 # 127 "data/maps/ViridianCity/scripts.pory"
 
 # 128 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_TutorialStart::
+ViridianCity_EventScript_TeachyTVNotHelpful::
 # 129 "data/maps/ViridianCity/scripts.pory"
-	call ViridianCity_EventScript_DoTutorialBattle
+	msgbox ViridianCity_Text_TooBusyForTeachyTV
 # 130 "data/maps/ViridianCity/scripts.pory"
 	release
 # 131 "data/maps/ViridianCity/scripts.pory"
@@ -263,31 +263,31 @@ ViridianCity_EventScript_TutorialStart::
 # 132 "data/maps/ViridianCity/scripts.pory"
 
 # 133 "data/maps/ViridianCity/scripts.pory"
-@ Unused
+ViridianCity_EventScript_TutorialCompleted::
 # 134 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_WatchToLearnBasics::
+	msgbox ViridianCity_Text_WeakenMonsFirstToCatch
 # 135 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_WatchThatToLearnBasics
-# 136 "data/maps/ViridianCity/scripts.pory"
 	release
-# 137 "data/maps/ViridianCity/scripts.pory"
+# 136 "data/maps/ViridianCity/scripts.pory"
 	end
-# 138 "data/maps/ViridianCity/scripts.pory"
+# 137 "data/maps/ViridianCity/scripts.pory"
 
+# 138 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_TutorialStart::
 # 139 "data/maps/ViridianCity/scripts.pory"
-@ Unused. Starts battle after the post battle text, which is odd.
+	call ViridianCity_EventScript_DoTutorialBattle
 # 140 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_TutorialUnused::
+	release
 # 141 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_ThatWasEducationalTakeThis
+	end
 # 142 "data/maps/ViridianCity/scripts.pory"
-	goto_if_questlog EventScript_ReleaseEnd
+
 # 143 "data/maps/ViridianCity/scripts.pory"
-	special QuestLog_CutRecording
+@ Unused
 # 144 "data/maps/ViridianCity/scripts.pory"
-	special StartOldManTutorialBattle
+ViridianCity_EventScript_WatchToLearnBasics::
 # 145 "data/maps/ViridianCity/scripts.pory"
-	waitstate
+	msgbox ViridianCity_Text_WatchThatToLearnBasics
 # 146 "data/maps/ViridianCity/scripts.pory"
 	release
 # 147 "data/maps/ViridianCity/scripts.pory"
@@ -295,373 +295,393 @@ ViridianCity_EventScript_TutorialUnused::
 # 148 "data/maps/ViridianCity/scripts.pory"
 
 # 149 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_TutorialNotReady::
+@ Unused. Starts battle after the post battle text, which is odd.
 # 150 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_ThisIsPrivateProperty
+ViridianCity_EventScript_TutorialUnused::
 # 151 "data/maps/ViridianCity/scripts.pory"
-	closemessage
+	msgbox ViridianCity_Text_ThatWasEducationalTakeThis
 # 152 "data/maps/ViridianCity/scripts.pory"
-	release
+	goto_if_questlog EventScript_ReleaseEnd
 # 153 "data/maps/ViridianCity/scripts.pory"
-	end
+	special QuestLog_CutRecording
 # 154 "data/maps/ViridianCity/scripts.pory"
-
+	special StartOldManTutorialBattle
 # 155 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_Youngster::
+	waitstate
 # 156 "data/maps/ViridianCity/scripts.pory"
-	lock
+	release
 # 157 "data/maps/ViridianCity/scripts.pory"
-	faceplayer
+	end
 # 158 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_WantToKnowAboutCaterpillarMons, MSGBOX_YESNO
+
 # 159 "data/maps/ViridianCity/scripts.pory"
-	goto_if_eq VAR_RESULT, YES, ViridianCity_EventScript_YoungsterExplainCaterpillars
+ViridianCity_EventScript_TutorialNotReady::
 # 160 "data/maps/ViridianCity/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, ViridianCity_EventScript_YoungsterDeclineExplanation
+	msgbox ViridianCity_Text_ThisIsPrivateProperty
 # 161 "data/maps/ViridianCity/scripts.pory"
-	end
+	closemessage
 # 162 "data/maps/ViridianCity/scripts.pory"
-
+	release
 # 163 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_YoungsterExplainCaterpillars::
-# 164 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_ExplainCaterpieWeedle
-# 165 "data/maps/ViridianCity/scripts.pory"
-	release
-# 166 "data/maps/ViridianCity/scripts.pory"
 	end
-# 167 "data/maps/ViridianCity/scripts.pory"
+# 164 "data/maps/ViridianCity/scripts.pory"
 
+# 165 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_Youngster::
+# 166 "data/maps/ViridianCity/scripts.pory"
+	lock
+# 167 "data/maps/ViridianCity/scripts.pory"
+	faceplayer
 # 168 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_YoungsterDeclineExplanation::
+	msgbox ViridianCity_Text_WantToKnowAboutCaterpillarMons, MSGBOX_YESNO
 # 169 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_OhOkayThen
+	goto_if_eq VAR_RESULT, YES, ViridianCity_EventScript_YoungsterExplainCaterpillars
 # 170 "data/maps/ViridianCity/scripts.pory"
-	release
+	goto_if_eq VAR_RESULT, NO, ViridianCity_EventScript_YoungsterDeclineExplanation
 # 171 "data/maps/ViridianCity/scripts.pory"
 	end
 # 172 "data/maps/ViridianCity/scripts.pory"
 
 # 173 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_Woman::
+ViridianCity_EventScript_YoungsterExplainCaterpillars::
 # 174 "data/maps/ViridianCity/scripts.pory"
-	lock
+	msgbox ViridianCity_Text_ExplainCaterpieWeedle
 # 175 "data/maps/ViridianCity/scripts.pory"
-	faceplayer
+	release
 # 176 "data/maps/ViridianCity/scripts.pory"
-	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 0, ViridianCity_EventScript_WomanRoadBlocked
+	end
 # 177 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_GoShoppingInPewterOccasionally
+
 # 178 "data/maps/ViridianCity/scripts.pory"
-	release
+ViridianCity_EventScript_YoungsterDeclineExplanation::
 # 179 "data/maps/ViridianCity/scripts.pory"
-	end
+	msgbox ViridianCity_Text_OhOkayThen
 # 180 "data/maps/ViridianCity/scripts.pory"
-
-# 181 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_WomanRoadBlocked::
-# 182 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_GrandpaHasntHadCoffeeYet
-# 183 "data/maps/ViridianCity/scripts.pory"
-	closemessage
-# 184 "data/maps/ViridianCity/scripts.pory"
-	applymovement LOCALID_WOMAN, Common_Movement_FaceOriginalDirection
-# 185 "data/maps/ViridianCity/scripts.pory"
-	waitmovement 0
-# 186 "data/maps/ViridianCity/scripts.pory"
 	release
+# 181 "data/maps/ViridianCity/scripts.pory"
+	end
+# 182 "data/maps/ViridianCity/scripts.pory"
+
+# 183 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_Woman::
+# 184 "data/maps/ViridianCity/scripts.pory"
+	lock
+# 185 "data/maps/ViridianCity/scripts.pory"
+	faceplayer
+# 186 "data/maps/ViridianCity/scripts.pory"
+	goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 0, ViridianCity_EventScript_WomanRoadBlocked
 # 187 "data/maps/ViridianCity/scripts.pory"
-	end
+	msgbox ViridianCity_Text_GoShoppingInPewterOccasionally
 # 188 "data/maps/ViridianCity/scripts.pory"
-
+	release
 # 189 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_SwordsDanceTutor::
-# 190 "data/maps/ViridianCity/scripts.pory"
-	goto ViridianCity_EventScript_SwordsDanceTutorTalk
-# 191 "data/maps/ViridianCity/scripts.pory"
 	end
-# 192 "data/maps/ViridianCity/scripts.pory"
+# 190 "data/maps/ViridianCity/scripts.pory"
 
+# 191 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_WomanRoadBlocked::
+# 192 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_Text_GrandpaHasntHadCoffeeYet
 # 193 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_RoadBlocked::
-# 194 "data/maps/ViridianCity/scripts.pory"
-	lockall
-# 195 "data/maps/ViridianCity/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
-# 196 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_ThisIsPrivateProperty
-# 197 "data/maps/ViridianCity/scripts.pory"
 	closemessage
-# 198 "data/maps/ViridianCity/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, ViridianCity_Movement_WalkDown
-# 199 "data/maps/ViridianCity/scripts.pory"
+# 194 "data/maps/ViridianCity/scripts.pory"
+	applymovement LOCALID_WOMAN, Common_Movement_FaceOriginalDirection
+# 195 "data/maps/ViridianCity/scripts.pory"
 	waitmovement 0
+# 196 "data/maps/ViridianCity/scripts.pory"
+	release
+# 197 "data/maps/ViridianCity/scripts.pory"
+	end
+# 198 "data/maps/ViridianCity/scripts.pory"
+
+# 199 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_SwordsDanceTutor::
 # 200 "data/maps/ViridianCity/scripts.pory"
-	releaseall
+	goto ViridianCity_EventScript_SwordsDanceTutorTalk
 # 201 "data/maps/ViridianCity/scripts.pory"
 	end
 # 202 "data/maps/ViridianCity/scripts.pory"
 
 # 203 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_Movement_WalkDown::
+ViridianCity_EventScript_RoadBlocked::
 # 204 "data/maps/ViridianCity/scripts.pory"
-	walk_down
+	lockall
 # 205 "data/maps/ViridianCity/scripts.pory"
-	step_end
+	textcolor NPC_TEXT_COLOR_MALE
 # 206 "data/maps/ViridianCity/scripts.pory"
-
+	msgbox ViridianCity_Text_ThisIsPrivateProperty
 # 207 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_TutorialTriggerLeft::
-# 208 "data/maps/ViridianCity/scripts.pory"
-	lockall
-# 209 "data/maps/ViridianCity/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
-# 210 "data/maps/ViridianCity/scripts.pory"
-	applymovement LOCALID_TUTORIAL_MAN, Common_Movement_WalkInPlaceFasterLeft
-# 211 "data/maps/ViridianCity/scripts.pory"
-	waitmovement 0
-# 212 "data/maps/ViridianCity/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-# 213 "data/maps/ViridianCity/scripts.pory"
-	waitmovement 0
-# 214 "data/maps/ViridianCity/scripts.pory"
-	call ViridianCity_EventScript_DoTutorialBattle
-# 215 "data/maps/ViridianCity/scripts.pory"
-	release
-# 216 "data/maps/ViridianCity/scripts.pory"
-	end
-# 217 "data/maps/ViridianCity/scripts.pory"
-
-# 218 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_TutorialTriggerRight::
-# 219 "data/maps/ViridianCity/scripts.pory"
-	lockall
-# 220 "data/maps/ViridianCity/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
-# 221 "data/maps/ViridianCity/scripts.pory"
-	applymovement LOCALID_TUTORIAL_MAN, Common_Movement_WalkInPlaceFasterRight
-# 222 "data/maps/ViridianCity/scripts.pory"
-	waitmovement 0
-# 223 "data/maps/ViridianCity/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
-# 224 "data/maps/ViridianCity/scripts.pory"
-	waitmovement 0
-# 225 "data/maps/ViridianCity/scripts.pory"
-	call ViridianCity_EventScript_DoTutorialBattle
-# 226 "data/maps/ViridianCity/scripts.pory"
-	release
-# 227 "data/maps/ViridianCity/scripts.pory"
-	end
-# 228 "data/maps/ViridianCity/scripts.pory"
-
-# 229 "data/maps/ViridianCity/scripts.pory"
-ViridianCity_EventScript_DoTutorialBattle::
-# 230 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_ShowYouHowToCatchMons
-# 231 "data/maps/ViridianCity/scripts.pory"
 	closemessage
-# 232 "data/maps/ViridianCity/scripts.pory"
-	goto_if_questlog EventScript_ReleaseEnd
-# 233 "data/maps/ViridianCity/scripts.pory"
-	special QuestLog_CutRecording
-# 234 "data/maps/ViridianCity/scripts.pory"
-	special StartOldManTutorialBattle
-# 235 "data/maps/ViridianCity/scripts.pory"
-	waitstate
-# 236 "data/maps/ViridianCity/scripts.pory"
-	lock
-# 237 "data/maps/ViridianCity/scripts.pory"
-	faceplayer
-# 238 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_ThatWasEducationalTakeThis
-# 239 "data/maps/ViridianCity/scripts.pory"
-	setvar VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 2
-# 240 "data/maps/ViridianCity/scripts.pory"
-	giveitem ITEM_TEACHY_TV
-# 241 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_Text_WatchThatToLearnBasics
-# 242 "data/maps/ViridianCity/scripts.pory"
-	return
+# 208 "data/maps/ViridianCity/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, ViridianCity_Movement_WalkDown
+# 209 "data/maps/ViridianCity/scripts.pory"
+	waitmovement 0
+# 210 "data/maps/ViridianCity/scripts.pory"
+	releaseall
+# 211 "data/maps/ViridianCity/scripts.pory"
+	end
+# 212 "data/maps/ViridianCity/scripts.pory"
 
-ViridianCity_NuzlockeGirl::
+# 213 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_Movement_WalkDown::
+# 214 "data/maps/ViridianCity/scripts.pory"
+	walk_down
+# 215 "data/maps/ViridianCity/scripts.pory"
+	step_end
+# 216 "data/maps/ViridianCity/scripts.pory"
+
+# 217 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_TutorialTriggerLeft::
+# 218 "data/maps/ViridianCity/scripts.pory"
+	lockall
+# 219 "data/maps/ViridianCity/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 220 "data/maps/ViridianCity/scripts.pory"
+	applymovement LOCALID_TUTORIAL_MAN, Common_Movement_WalkInPlaceFasterLeft
+# 221 "data/maps/ViridianCity/scripts.pory"
+	waitmovement 0
+# 222 "data/maps/ViridianCity/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+# 223 "data/maps/ViridianCity/scripts.pory"
+	waitmovement 0
+# 224 "data/maps/ViridianCity/scripts.pory"
+	call ViridianCity_EventScript_DoTutorialBattle
+# 225 "data/maps/ViridianCity/scripts.pory"
+	release
+# 226 "data/maps/ViridianCity/scripts.pory"
+	end
+# 227 "data/maps/ViridianCity/scripts.pory"
+
+# 228 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_TutorialTriggerRight::
+# 229 "data/maps/ViridianCity/scripts.pory"
+	lockall
+# 230 "data/maps/ViridianCity/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 231 "data/maps/ViridianCity/scripts.pory"
+	applymovement LOCALID_TUTORIAL_MAN, Common_Movement_WalkInPlaceFasterRight
+# 232 "data/maps/ViridianCity/scripts.pory"
+	waitmovement 0
+# 233 "data/maps/ViridianCity/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+# 234 "data/maps/ViridianCity/scripts.pory"
+	waitmovement 0
+# 235 "data/maps/ViridianCity/scripts.pory"
+	call ViridianCity_EventScript_DoTutorialBattle
+# 236 "data/maps/ViridianCity/scripts.pory"
+	release
+# 237 "data/maps/ViridianCity/scripts.pory"
+	end
+# 238 "data/maps/ViridianCity/scripts.pory"
+
+# 239 "data/maps/ViridianCity/scripts.pory"
+ViridianCity_EventScript_DoTutorialBattle::
+# 240 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_Text_ShowYouHowToCatchMons
+# 241 "data/maps/ViridianCity/scripts.pory"
+	closemessage
+# 242 "data/maps/ViridianCity/scripts.pory"
+	goto_if_questlog EventScript_ReleaseEnd
+# 243 "data/maps/ViridianCity/scripts.pory"
+	special QuestLog_CutRecording
+# 244 "data/maps/ViridianCity/scripts.pory"
+	special StartOldManTutorialBattle
+# 245 "data/maps/ViridianCity/scripts.pory"
+	waitstate
 # 246 "data/maps/ViridianCity/scripts.pory"
 	lock
 # 247 "data/maps/ViridianCity/scripts.pory"
 	faceplayer
 # 248 "data/maps/ViridianCity/scripts.pory"
-	msgbox ViridianCity_NuzlockeGirl_Text_0
+	msgbox ViridianCity_Text_ThatWasEducationalTakeThis
 # 249 "data/maps/ViridianCity/scripts.pory"
+	setvar VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 2
+# 250 "data/maps/ViridianCity/scripts.pory"
+	giveitem ITEM_TEACHY_TV
+# 251 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_Text_WatchThatToLearnBasics
+# 252 "data/maps/ViridianCity/scripts.pory"
+	return
+
+ViridianCity_NuzlockeGirl::
+# 256 "data/maps/ViridianCity/scripts.pory"
+	lock
+# 257 "data/maps/ViridianCity/scripts.pory"
+	faceplayer
+# 258 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_NuzlockeGirl_Text_0
+# 259 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 
 ViridianCity_OldRod::
-# 254 "data/maps/ViridianCity/scripts.pory"
+# 264 "data/maps/ViridianCity/scripts.pory"
 	lock
-# 255 "data/maps/ViridianCity/scripts.pory"
+# 265 "data/maps/ViridianCity/scripts.pory"
 	faceplayer
-# 256 "data/maps/ViridianCity/scripts.pory"
+# 266 "data/maps/ViridianCity/scripts.pory"
 	goto_if_set FLAG_GOT_OLD_ROD, ViridianCity_OldRod_2
-# 261 "data/maps/ViridianCity/scripts.pory"
+# 271 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_OldRod_Text_1, MSGBOX_YESNO
-# 262 "data/maps/ViridianCity/scripts.pory"
+# 272 "data/maps/ViridianCity/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq ViridianCity_OldRod_5
-# 267 "data/maps/ViridianCity/scripts.pory"
+# 277 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_OldRod_Text_3
-# 268 "data/maps/ViridianCity/scripts.pory"
+# 278 "data/maps/ViridianCity/scripts.pory"
 	giveitem ITEM_OLD_ROD, 1
-# 269 "data/maps/ViridianCity/scripts.pory"
+# 279 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_OldRod_Text_4
-# 270 "data/maps/ViridianCity/scripts.pory"
+# 280 "data/maps/ViridianCity/scripts.pory"
 	setflag FLAG_GOT_OLD_ROD
-# 271 "data/maps/ViridianCity/scripts.pory"
+# 281 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 ViridianCity_OldRod_2:
-# 257 "data/maps/ViridianCity/scripts.pory"
+# 267 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_OldRod_Text_0
-# 258 "data/maps/ViridianCity/scripts.pory"
+# 268 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 ViridianCity_OldRod_5:
-# 263 "data/maps/ViridianCity/scripts.pory"
+# 273 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_OldRod_Text_2
-# 264 "data/maps/ViridianCity/scripts.pory"
+# 274 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 
 NuzlockeHouse::
-# 276 "data/maps/ViridianCity/scripts.pory"
+# 286 "data/maps/ViridianCity/scripts.pory"
 	msgbox NuzlockeHouse_Text_0, MSGBOX_SIGN
 	end
 
 
 ViridianCityPolice::
-# 281 "data/maps/ViridianCity/scripts.pory"
+# 291 "data/maps/ViridianCity/scripts.pory"
 	lock
-# 282 "data/maps/ViridianCity/scripts.pory"
+# 292 "data/maps/ViridianCity/scripts.pory"
 	faceplayer
-# 283 "data/maps/ViridianCity/scripts.pory"
+# 293 "data/maps/ViridianCity/scripts.pory"
 	goto_if_set FLAG_BADGE08_GET, ViridianCityPolice_2
-# 286 "data/maps/ViridianCity/scripts.pory"
+# 296 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCityPolice_Text_1
 ViridianCityPolice_1:
-# 288 "data/maps/ViridianCity/scripts.pory"
+# 298 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 ViridianCityPolice_2:
-# 284 "data/maps/ViridianCity/scripts.pory"
+# 294 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCityPolice_Text_0
 	goto ViridianCityPolice_1
 
 
 ViridianCity_EventScript_SwordsDanceTutorTalk::
-# 295 "data/maps/ViridianCity/scripts.pory"
+# 305 "data/maps/ViridianCity/scripts.pory"
 	lock
-# 296 "data/maps/ViridianCity/scripts.pory"
+# 306 "data/maps/ViridianCity/scripts.pory"
 	faceplayer
-# 297 "data/maps/ViridianCity/scripts.pory"
+# 307 "data/maps/ViridianCity/scripts.pory"
 	goto_if_set FLAG_TUTOR_SWORDS_DANCE, ViridianCity_EventScript_SwordsDanceTutorTalk_2
-# 302 "data/maps/ViridianCity/scripts.pory"
+# 312 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_1, MSGBOX_YESNO
-# 303 "data/maps/ViridianCity/scripts.pory"
+# 313 "data/maps/ViridianCity/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq ViridianCity_EventScript_SwordsDanceTutorTalk_5
-# 308 "data/maps/ViridianCity/scripts.pory"
+# 318 "data/maps/ViridianCity/scripts.pory"
 	call EventScript_CanOnlyBeLearnedOnce
-# 309 "data/maps/ViridianCity/scripts.pory"
+# 319 "data/maps/ViridianCity/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq ViridianCity_EventScript_SwordsDanceTutorTalk_8
-# 314 "data/maps/ViridianCity/scripts.pory"
+# 324 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_3
-# 315 "data/maps/ViridianCity/scripts.pory"
+# 325 "data/maps/ViridianCity/scripts.pory"
 	setvar VAR_0x8005, MOVETUTOR_SWORDS_DANCE
-# 316 "data/maps/ViridianCity/scripts.pory"
+# 326 "data/maps/ViridianCity/scripts.pory"
 	call EventScript_ChooseMoveTutorMon
-# 317 "data/maps/ViridianCity/scripts.pory"
+# 327 "data/maps/ViridianCity/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq ViridianCity_EventScript_SwordsDanceTutorTalk_11
-# 322 "data/maps/ViridianCity/scripts.pory"
+# 332 "data/maps/ViridianCity/scripts.pory"
 	setflag FLAG_TUTOR_SWORDS_DANCE
-# 323 "data/maps/ViridianCity/scripts.pory"
+# 333 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_0
-# 324 "data/maps/ViridianCity/scripts.pory"
+# 334 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 ViridianCity_EventScript_SwordsDanceTutorTalk_2:
-# 298 "data/maps/ViridianCity/scripts.pory"
+# 308 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_0
-# 299 "data/maps/ViridianCity/scripts.pory"
+# 309 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 ViridianCity_EventScript_SwordsDanceTutorTalk_5:
-# 304 "data/maps/ViridianCity/scripts.pory"
+# 314 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_2
-# 305 "data/maps/ViridianCity/scripts.pory"
+# 315 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 ViridianCity_EventScript_SwordsDanceTutorTalk_8:
-# 310 "data/maps/ViridianCity/scripts.pory"
+# 320 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_2
-# 311 "data/maps/ViridianCity/scripts.pory"
+# 321 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 ViridianCity_EventScript_SwordsDanceTutorTalk_11:
-# 318 "data/maps/ViridianCity/scripts.pory"
+# 328 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_SwordsDanceTutorTalk_Text_2
-# 319 "data/maps/ViridianCity/scripts.pory"
+# 329 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 
 ViridianCity_EventScript_SchoolSign::
-# 329 "data/maps/ViridianCity/scripts.pory"
+# 339 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_SchoolSign_Text_0, MSGBOX_SIGN
 	end
 
 
 ViridianCity_EventScript_SchoolTeacherOnBreak::
-# 336 "data/maps/ViridianCity/scripts.pory"
+# 346 "data/maps/ViridianCity/scripts.pory"
 	lock
-# 337 "data/maps/ViridianCity/scripts.pory"
+# 347 "data/maps/ViridianCity/scripts.pory"
 	faceplayer
-# 338 "data/maps/ViridianCity/scripts.pory"
+# 348 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_SchoolTeacherOnBreak_Text_0
-# 339 "data/maps/ViridianCity/scripts.pory"
+# 349 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 
 ViridianCity_EventScript_NuzlockeDoorman::
-# 345 "data/maps/ViridianCity/scripts.pory"
+# 355 "data/maps/ViridianCity/scripts.pory"
 	lock
-# 346 "data/maps/ViridianCity/scripts.pory"
+# 356 "data/maps/ViridianCity/scripts.pory"
 	faceplayer
-# 347 "data/maps/ViridianCity/scripts.pory"
+# 357 "data/maps/ViridianCity/scripts.pory"
 	msgbox ViridianCity_EventScript_NuzlockeDoorman_Text_0
-# 348 "data/maps/ViridianCity/scripts.pory"
+# 358 "data/maps/ViridianCity/scripts.pory"
 	release
 	end
 
 
 ViridianCity_NuzlockeGirl_Text_0:
-# 248 "data/maps/ViridianCity/scripts.pory"
+# 258 "data/maps/ViridianCity/scripts.pory"
 	.string "The people in that house play\n"
 	.string "POKéMON under Nuzlocke rules.\p"
 	.string "Me personally?\p"
 	.string "I can't imagine playing like that.$"
 
 ViridianCity_OldRod_Text_0:
-# 257 "data/maps/ViridianCity/scripts.pory"
+# 267 "data/maps/ViridianCity/scripts.pory"
 	.string "The OLD ROD usually nets you\n"
 	.string "GOLDEEN or REMORAID.\p"
 	.string "But the ponds around here are a\n"
@@ -671,20 +691,20 @@ ViridianCity_OldRod_Text_0:
 	.string "You never know what you'll find!$"
 
 ViridianCity_OldRod_Text_1:
-# 261 "data/maps/ViridianCity/scripts.pory"
+# 271 "data/maps/ViridianCity/scripts.pory"
 	.string "Ah, I can't think of anything better\n"
 	.string "than fishing on a beautiful day.\p"
 	.string "Wouldn't you agree, kid?$"
 
 ViridianCity_OldRod_Text_2:
-# 263 "data/maps/ViridianCity/scripts.pory"
+# 273 "data/maps/ViridianCity/scripts.pory"
 	.string "Oh? You don't know what you're\n"
 	.string "missing!\p"
 	.string "There's nothing more relaxing than\n"
 	.string "fishing for POKéMON.$"
 
 ViridianCity_OldRod_Text_3:
-# 267 "data/maps/ViridianCity/scripts.pory"
+# 277 "data/maps/ViridianCity/scripts.pory"
 	.string "Ha! I knew it!\p"
 	.string "There's nothing like casting a line\n"
 	.string "and waiting for that first nibble.\p"
@@ -692,20 +712,20 @@ ViridianCity_OldRod_Text_3:
 	.string "of fishing whenever you want.$"
 
 ViridianCity_OldRod_Text_4:
-# 269 "data/maps/ViridianCity/scripts.pory"
+# 279 "data/maps/ViridianCity/scripts.pory"
 	.string "Give it a try at any body of water\n"
 	.string "you see.\p"
 	.string "You never know what you're going to\n"
 	.string "catch!$"
 
 NuzlockeHouse_Text_0:
-# 276 "data/maps/ViridianCity/scripts.pory"
+# 286 "data/maps/ViridianCity/scripts.pory"
 	.string "{COLOR GREEN}{SHADOW LIGHT_GREEN}Welcome to the Illustrious HOUSE OF\n"
 	.string "NUZLOCKE, where we believe all of\l"
 	.string "this is happening for a reason!$"
 
 ViridianCityPolice_Text_0:
-# 284 "data/maps/ViridianCity/scripts.pory"
+# 294 "data/maps/ViridianCity/scripts.pory"
 	.string "Wait, GIOVANNI was the GYM LEADER\n"
 	.string "of VIRIDIAN CITY?\p"
 	.string "And he was operating in that GYM the\n"
@@ -715,7 +735,7 @@ ViridianCityPolice_Text_0:
 	.string "about this!$"
 
 ViridianCityPolice_Text_1:
-# 286 "data/maps/ViridianCity/scripts.pory"
+# 296 "data/maps/ViridianCity/scripts.pory"
 	.string "We have intel saying that TEAM\n"
 	.string "ROCKET is operating somewhere\l"
 	.string "within VIRIDIAN CITY.\p"
@@ -724,12 +744,12 @@ ViridianCityPolice_Text_1:
 	.string "Now where could they be...$"
 
 ViridianCity_EventScript_SwordsDanceTutorTalk_Text_0:
-# 298 "data/maps/ViridianCity/scripts.pory"
+# 308 "data/maps/ViridianCity/scripts.pory"
 	.string "…ZZZ…\n"
 	.string "Left… right… slash…$"
 
 ViridianCity_EventScript_SwordsDanceTutorTalk_Text_1:
-# 302 "data/maps/ViridianCity/scripts.pory"
+# 312 "data/maps/ViridianCity/scripts.pory"
 	.string "Yawn! I must have dozed off in the\n"
 	.string "sun.\p"
 	.string "I dreamed a SCYTHER was dancing with\n"
@@ -741,20 +761,20 @@ ViridianCity_EventScript_SwordsDanceTutorTalk_Text_1:
 	.string "can get some rest!$"
 
 ViridianCity_EventScript_SwordsDanceTutorTalk_Text_2:
-# 304 "data/maps/ViridianCity/scripts.pory"
+# 314 "data/maps/ViridianCity/scripts.pory"
 	.string "…Snore…$"
 
 ViridianCity_EventScript_SwordsDanceTutorTalk_Text_3:
-# 314 "data/maps/ViridianCity/scripts.pory"
+# 324 "data/maps/ViridianCity/scripts.pory"
 	.string "Which POKéMON wants to learn SWORDS\n"
 	.string "DANCE?$"
 
 ViridianCity_EventScript_SchoolSign_Text_0:
-# 329 "data/maps/ViridianCity/scripts.pory"
+# 339 "data/maps/ViridianCity/scripts.pory"
 	.string "VIRIDIAN CITY TRAINER SCHOOL$"
 
 ViridianCity_EventScript_SchoolTeacherOnBreak_Text_0:
-# 338 "data/maps/ViridianCity/scripts.pory"
+# 348 "data/maps/ViridianCity/scripts.pory"
 	.string "Oh, hello there! I'm the teacher at\n"
 	.string "this TRAINER SCHOOL.\p"
 	.string "Class is on break right now, but we'll\n"
@@ -762,7 +782,7 @@ ViridianCity_EventScript_SchoolTeacherOnBreak_Text_0:
 	.string "Stop by a little later and join us!$"
 
 ViridianCity_EventScript_NuzlockeDoorman_Text_0:
-# 347 "data/maps/ViridianCity/scripts.pory"
+# 357 "data/maps/ViridianCity/scripts.pory"
 	.string "Welcome to the HOUSE OF NUZLOCKE.\p"
 	.string "The house is closed to visitors right\n"
 	.string "now but will re-open very soon!$"
