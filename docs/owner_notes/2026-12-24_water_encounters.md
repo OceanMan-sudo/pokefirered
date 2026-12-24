@@ -7,7 +7,7 @@ The owner wants nearby places to share one water table per region. One region at
 | Region | Places | To do |
 |---|---|---|
 | Viridian | Pallet Town, Viridian City, Route 22 | **In the game 24 December** (not tested) |
-| Cerulean | Cerulean City, Routes 4, 6, 24, 25 | surfing, GOOD and SUPER ROD |
+| Cerulean | Cerulean City, Routes 4, 6, 24, 25 | **In the game 24 December** (not tested) |
 | Vermilion | Vermilion City, S.S. Anne exterior, Route 11 | surfing, GOOD and SUPER ROD |
 | East coast | Routes 10, 12, 13 | surfing, GOOD and SUPER ROD |
 | South sea | Cinnabar Island, Routes 19, 20, 21 | rods; Cinnabar's surfing (the routes' surfing is done) |
@@ -29,7 +29,9 @@ Cerulean Cave and Route 23 go higher. OLD ROD tables were done earlier, but the 
 ## Decisions
 
 - SUPER ROD chances stay 40/40/15/4/1 (owner).
-- STARYU as an early fishing encounter: proposed for Cerulean's GOOD ROD. Not confirmed yet. OCTILLERY is in the Viridian region's SUPER ROD table (owner).
+- STARYU as an early fishing encounter: done, Cerulean's GOOD ROD (owner).
+- Low surfing levels (20-30) for weaker Pokémon are fine (owner).
+- OCTILLERY is in the Viridian region's SUPER ROD table (owner).
 
 ## Tables
 
@@ -48,3 +50,19 @@ Cerulean Cave and Route 23 go higher. OLD ROD tables were done earlier, but the 
 | OLD (unchanged so far, asked the owner) | Pallet: POLIWAG 5-10 (70%), GOLDEEN 5-10 (30%). Viridian City: the same at 5. Route 22: GOLDEEN 5 (70%), REMORAID 5 (30%) |
 | GOOD | POLIWHIRL 18-21 (60%), MARILL 18-22 (20%), REMORAID 20-24 (20%) |
 | SUPER | POLIWHIRL 25-30 (40%), AZUMARILL 25-31 (40%), OCTILLERY 30-35 (15%), SEAKING 34-38 (4%), SEAKING 38-40 (1%) |
+
+### Cerulean region (owner, 24 December)
+
+| Chance | Surfing | Levels |
+|---|---|---|
+| 40% | PSYDUCK | 20-30 |
+| 20% | MARILL | 20-30 |
+| 20% | GOLDUCK | 32-36 |
+| 15% | CORSOLA | 34-38 |
+| 5% | AZUMARILL | 37-40 |
+
+| Rod | Pokémon |
+|---|---|
+| OLD | GOLDEEN 10-13 (70%), REMORAID 10-15 (30%) |
+| GOOD | STARYU 18-21 (60%), PSYDUCK 18-22 (20%), HORSEA 20-24 (20%) |
+| SUPER | SEADRA 30-35 (40%), GOLDUCK 30-35 (40%), SEAKING 30-35 (15%), GYARADOS 34-38 (4%), GYARADOS 38-40 (1%) |

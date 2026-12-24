@@ -31,7 +31,6 @@
 | Celadon City | Super Rod | 15–35 | 99% |
 | Cerulean Cave 1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
-| Cerulean City | Good Rod | 5–15 | 20% |
 | Cinnabar Island | Good Rod | 5–15 | 20% |
 | Five Island | Good Rod | 5–15 | 20% |
 | Five Island Meadow | Good Rod | 5–15 | 20% |
@@ -53,10 +52,6 @@
 | Route 21 North | Good Rod | 5–15 | 20% |
 | Route 21 South | Good Rod | 5–15 | 20% |
 | Route 23 | Good Rod | 5–15 | 20% |
-| Route 24 | Good Rod | 5–15 | 20% |
-| Route 25 | Good Rod | 5–15 | 20% |
-| Route 4 | Good Rod | 5–15 | 20% |
-| Route 6 | Good Rod | 5–15 | 20% |
 | S.S. Anne Exterior | Good Rod | 5–15 | 20% |
 | Safari Zone Center | Old Rod | 5–15 | 100% |
 | Safari Zone East | Old Rod | 5–15 | 100% |

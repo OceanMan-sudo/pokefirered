@@ -29,7 +29,7 @@
 |---|---|---|---|
 | Cerulean Cave 1F | Super Rod | 15–25 | 15% |
 | Cerulean Cave B1F | Super Rod | 15–35 | 16% |
-| Cerulean City | Super Rod | 15–25 | 15% |
+| Cerulean City | Super Rod | 34–40 | 5% |
 | Cinnabar Island | Super Rod | 15–25 | 15% |
 | Five Island | Super Rod | 15–25 | 15% |
 | Five Island Meadow | Super Rod | 15–25 | 15% |
@@ -52,10 +52,10 @@
 | Route 21 South | Super Rod | 15–25 | 15% |
 | Route 23 | Super Rod | 15–25 | 15% |
 | Route 23 | Surfing | 45–48 | 5% |
-| Route 24 | Super Rod | 15–25 | 15% |
-| Route 25 | Super Rod | 15–25 | 15% |
-| Route 4 | Super Rod | 15–25 | 15% |
-| Route 6 | Super Rod | 15–25 | 15% |
+| Route 24 | Super Rod | 34–40 | 5% |
+| Route 25 | Super Rod | 34–40 | 5% |
+| Route 4 | Super Rod | 34–40 | 5% |
+| Route 6 | Super Rod | 34–40 | 5% |
 | S.S. Anne Exterior | Super Rod | 15–25 | 15% |
 | Seven Island Tanoby Ruins | Super Rod | 15–25 | 15% |
 | Seven Island Trainer Tower | Super Rod | 15–25 | 15% |

@@ -27,10 +27,15 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean City | Good Rod | 18–21 | 60% |
 | One Island | Surfing | 37–39 | 20% |
 | One Island Kindle Road | Surfing | 37–39 | 20% |
 | One Island Treasure Beach | Surfing | 37–39 | 20% |
 | Route 19 | Surfing | 34–38 | 20% |
+| Route 24 | Good Rod | 18–21 | 60% |
+| Route 25 | Good Rod | 18–21 | 60% |
+| Route 4 | Good Rod | 18–21 | 60% |
+| Route 6 | Good Rod | 18–21 | 60% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |

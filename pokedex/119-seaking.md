@@ -27,8 +27,13 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean City | Super Rod | 30–35 | 15% |
 | Pallet Town | Super Rod | 34–40 | 5% |
 | Route 22 | Super Rod | 34–40 | 5% |
+| Route 24 | Super Rod | 30–35 | 15% |
+| Route 25 | Super Rod | 30–35 | 15% |
+| Route 4 | Super Rod | 30–35 | 15% |
+| Route 6 | Super Rod | 30–35 | 15% |
 | Safari Zone Center | Super Rod | 25–35 | 40% |
 | Safari Zone Center | Surfing | 30–35 | 5% |
 | Safari Zone East | Super Rod | 25–35 | 40% |

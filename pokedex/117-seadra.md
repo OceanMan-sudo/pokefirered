@@ -28,6 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean City | Super Rod | 30–35 | 40% |
 | Cinnabar Island | Super Rod | 25–35 | 4% |
 | Five Island | Super Rod | 25–35 | 4% |
 | Five Island Meadow | Super Rod | 25–35 | 4% |
@@ -43,6 +44,10 @@
 | Route 20 | Super Rod | 25–35 | 4% |
 | Route 21 North | Super Rod | 25–35 | 4% |
 | Route 21 South | Super Rod | 25–35 | 4% |
+| Route 24 | Super Rod | 30–35 | 40% |
+| Route 25 | Super Rod | 30–35 | 40% |
+| Route 4 | Super Rod | 30–35 | 40% |
+| Route 6 | Super Rod | 30–35 | 40% |
 | Safari Zone Center | Super Rod | 25–35 | 10% |
 | Safari Zone East | Super Rod | 25–35 | 10% |
 | Safari Zone North | Super Rod | 25–35 | 10% |

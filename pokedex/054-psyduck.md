@@ -32,8 +32,9 @@
 | Cerulean Cave 1F | Surfing | 30–50 | 60% |
 | Cerulean Cave B1F | Super Rod | 15–25 | 4% |
 | Cerulean Cave B1F | Surfing | 40–60 | 60% |
+| Cerulean City | Good Rod | 18–22 | 20% |
 | Cerulean City | Grass | 15–17 | 35% |
-| Cerulean City | Super Rod | 25–35 | 1% |
+| Cerulean City | Surfing | 20–30 | 40% |
 | Cinnabar Island | Super Rod | 25–35 | 1% |
 | Five Island | Super Rod | 25–35 | 1% |
 | Five Island Meadow | Grass | 41 | 5% |
@@ -60,14 +61,16 @@
 | Route 21 North | Super Rod | 25–35 | 1% |
 | Route 21 South | Super Rod | 25–35 | 1% |
 | Route 23 | Super Rod | 15–35 | 5% |
-| Route 24 | Super Rod | 25–35 | 1% |
-| Route 25 | Super Rod | 15–35 | 5% |
-| Route 25 | Surfing | 20–40 | 100% |
-| Route 4 | Super Rod | 25–35 | 1% |
+| Route 24 | Good Rod | 18–22 | 20% |
+| Route 24 | Surfing | 20–30 | 40% |
+| Route 25 | Good Rod | 18–22 | 20% |
+| Route 25 | Surfing | 20–30 | 40% |
+| Route 4 | Good Rod | 18–22 | 20% |
+| Route 4 | Surfing | 20–30 | 40% |
 | Route 5 | Grass | 15–16 | 20% |
+| Route 6 | Good Rod | 18–22 | 20% |
 | Route 6 | Grass | 14–16 | 19% |
-| Route 6 | Super Rod | 15–35 | 5% |
-| Route 6 | Surfing | 20–40 | 100% |
+| Route 6 | Surfing | 20–30 | 40% |
 | S.S. Anne Exterior | Super Rod | 25–35 | 1% |
 | Safari Zone Center | Surfing | 20–30 | 20% |
 | Safari Zone East | Surfing | 20–30 | 20% |

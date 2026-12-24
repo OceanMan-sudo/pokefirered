@@ -28,11 +28,16 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean City | Surfing | 37–40 | 5% |
 | Pallet Town | Super Rod | 25–31 | 40% |
 | Pallet Town | Surfing | 37–40 | 5% |
 | Route 22 | Super Rod | 25–31 | 40% |
 | Route 22 | Surfing | 37–40 | 5% |
 | Route 23 | Surfing | 43–45 | 20% |
+| Route 24 | Surfing | 37–40 | 5% |
+| Route 25 | Surfing | 37–40 | 5% |
+| Route 4 | Surfing | 37–40 | 5% |
+| Route 6 | Surfing | 37–40 | 5% |
 | Viridian City | Super Rod | 25–31 | 40% |
 | Viridian City | Surfing | 37–40 | 5% |
 

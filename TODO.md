@@ -94,7 +94,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - **Move tutor slots.** 29 of 32 tutor numbers are in use, and 3 of those (Counter, Soft-Boiled, Dream Eater) were removed and can be reused, so 6 are free for the post-game tutor moves. The Route 13 BEAUTY (Seed Bomb's old tutor) needs a new prize. The original Four Island (Body Slam) and Seven Island (Swords Dance) tutors need new roles when their islands come up.
 - **Permanent Cut trees** (owner, 1 December): choose case by case which other "significant or in the way" trees stay cut, to save flags (45 trees in all; Cerulean's and Vermilion Gym's are done).
 - **Battle items to phase out** (owner, 1 December; useless with no Bag in trainer battles). Still in the game (checked 20 December): no item balls left (Mt. Ember's DIRE HIT became TM50 on 22 December, Victory Road 2F's GUARD SPEC. a THICK CLUB on 23 December); customers' tips in the Lavender and Cinnabar Marts. Swap each as its area comes up.
-- **Water encounter plans** (owner, 12 December): MANTINE on a water route (done: Route 21), GIRAFARIG in the Safari Zone (done), STARYU as an earlier fishing encounter.
+- **Water encounter plans** (owner, 12 December): MANTINE on a water route (done: Route 21), GIRAFARIG in the Safari Zone (done), STARYU as an earlier fishing encounter (done: Cerulean region's GOOD ROD, 24 December).
 
 ## Phases 1–5 (done apart from these)
 

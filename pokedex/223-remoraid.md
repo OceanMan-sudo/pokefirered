@@ -30,7 +30,7 @@
 | Celadon City | Old Rod | 5 | 30% |
 | Cerulean Cave 1F | Old Rod | 5 | 30% |
 | Cerulean Cave B1F | Old Rod | 5 | 30% |
-| Cerulean City | Old Rod | 5 | 30% |
+| Cerulean City | Old Rod | 10–15 | 30% |
 | Cinnabar Island | Old Rod | 5 | 30% |
 | Five Island | Old Rod | 5 | 30% |
 | Five Island Meadow | Old Rod | 5 | 30% |
@@ -58,10 +58,10 @@
 | Route 22 | Good Rod | 20–24 | 20% |
 | Route 22 | Old Rod | 5 | 30% |
 | Route 23 | Old Rod | 5 | 30% |
-| Route 24 | Old Rod | 5 | 30% |
-| Route 25 | Old Rod | 5 | 30% |
-| Route 4 | Old Rod | 5 | 30% |
-| Route 6 | Old Rod | 5 | 30% |
+| Route 24 | Old Rod | 10–15 | 30% |
+| Route 25 | Old Rod | 10–15 | 30% |
+| Route 4 | Old Rod | 10–15 | 30% |
+| Route 6 | Old Rod | 10–15 | 30% |
 | S.S. Anne Exterior | Old Rod | 5 | 30% |
 | Seven Island Tanoby Ruins | Old Rod | 5 | 30% |
 | Seven Island Trainer Tower | Old Rod | 5 | 30% |

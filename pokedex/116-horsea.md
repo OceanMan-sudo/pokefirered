@@ -28,8 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean City | Good Rod | 5–15 | 60% |
-| Cerulean City | Super Rod | 15–35 | 84% |
+| Cerulean City | Good Rod | 20–24 | 20% |
 | Cinnabar Island | Good Rod | 5–15 | 60% |
 | Cinnabar Island | Super Rod | 15–25 | 40% |
 | Five Island | Good Rod | 5–15 | 80% |
@@ -68,10 +67,10 @@
 | Route 21 North | Super Rod | 15–25 | 80% |
 | Route 21 South | Good Rod | 5–15 | 60% |
 | Route 21 South | Super Rod | 15–25 | 80% |
-| Route 24 | Good Rod | 5–15 | 60% |
-| Route 24 | Super Rod | 15–35 | 84% |
-| Route 4 | Good Rod | 5–15 | 60% |
-| Route 4 | Super Rod | 15–35 | 84% |
+| Route 24 | Good Rod | 20–24 | 20% |
+| Route 25 | Good Rod | 20–24 | 20% |
+| Route 4 | Good Rod | 20–24 | 20% |
+| Route 6 | Good Rod | 20–24 | 20% |
 | S.S. Anne Exterior | Good Rod | 5–15 | 60% |
 | S.S. Anne Exterior | Super Rod | 15–35 | 44% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |

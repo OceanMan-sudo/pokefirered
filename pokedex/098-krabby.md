@@ -27,7 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean City | Good Rod | 5–15 | 20% |
 | Cinnabar Island | Good Rod | 5–15 | 20% |
 | One Island Treasure Beach | Grass | 37–39 | 30% |
 | Route 10 | Good Rod | 5–15 | 20% |
@@ -38,8 +37,6 @@
 | Route 20 | Good Rod | 5–15 | 20% |
 | Route 21 North | Good Rod | 5–15 | 20% |
 | Route 21 South | Good Rod | 5–15 | 20% |
-| Route 24 | Good Rod | 5–15 | 20% |
-| Route 4 | Good Rod | 5–15 | 20% |
 | S.S. Anne Exterior | Good Rod | 5–15 | 20% |
 | Vermilion City | Good Rod | 5–15 | 20% |
 

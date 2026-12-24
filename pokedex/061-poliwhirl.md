@@ -43,8 +43,6 @@
 | Route 22 | Surfing | 30–34 | 20% |
 | Route 23 | Super Rod | 20–30 | 40% |
 | Route 23 | Surfing | 42–44 | 20% |
-| Route 25 | Super Rod | 20–30 | 40% |
-| Route 6 | Super Rod | 20–30 | 40% |
 | Six Island Ruin Valley | Super Rod | 20–30 | 40% |
 | Two Island Cape Brink | Super Rod | 20–30 | 40% |
 | Viridian City | Good Rod | 18–21 | 60% |

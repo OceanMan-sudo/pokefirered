@@ -44,10 +44,6 @@
 | Route 22 | Surfing | 20–25 | 40% |
 | Route 23 | Good Rod | 5–15 | 60% |
 | Route 23 | Super Rod | 15–25 | 40% |
-| Route 25 | Good Rod | 5–15 | 60% |
-| Route 25 | Super Rod | 15–25 | 40% |
-| Route 6 | Good Rod | 5–15 | 60% |
-| Route 6 | Super Rod | 15–25 | 40% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |

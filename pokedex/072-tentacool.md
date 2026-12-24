@@ -27,7 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean City | Surfing | 5–40 | 100% |
 | Cinnabar Island | Surfing | 5–40 | 100% |
 | Five Island | Surfing | 5–40 | 60% |
 | Five Island Meadow | Surfing | 5–40 | 60% |
@@ -46,8 +45,6 @@
 | Route 20 | Surfing | 30–40 | 20% |
 | Route 21 North | Surfing | 25–40 | 40% |
 | Route 21 South | Surfing | 25–40 | 40% |
-| Route 24 | Surfing | 5–40 | 100% |
-| Route 4 | Surfing | 5–40 | 100% |
 | S.S. Anne Exterior | Surfing | 5–40 | 100% |
 | Seven Island Tanoby Ruins | Surfing | 5–40 | 80% |
 | Seven Island Trainer Tower | Surfing | 5–40 | 80% |
