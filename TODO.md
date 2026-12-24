@@ -17,9 +17,10 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 5. ~~**Sevii Islands 1–3**~~ ✅ done and tested 22–23 December ([notes](docs/owner_notes/2026-12-22_sevii_islands.md)). Next, before GIOVANNI: the owner's **QoL additions**, including custom music ([MIDI notes](docs/owner_notes/2026-12-23_custom_music.md)).
 6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 55: his ace RHYHORN was raised from 50 on 22 December for testing only).
 7. **Route 23, Victory Road, the League**: Elite Four, the second Route 22 rival fight and the Champion (all still FireRed's).
-8. **Water sweep** (owner, 1 December): every GOOD ROD, SUPER ROD and surfing table in one pass, including MANTINE, GIRAFARIG and STARYU plans below. Surfing is already done for Routes 19–21 and the Fuchsia pond; fishing is still open everywhere except the OLD ROD.
-9. **Lavender Town full revisit** (planned after Route 8 and Celadon; only the first changes are done).
-10. **Finish version 1** (Phase 7 below).
+8. **Day/night cycle** (owner, 23 December: after the League, as part of the final Kanto pass): prototype tested and liked, kept on branch `day-night` ([how to pick it up](docs/owner_notes/2026-12-23_day_night.md#prototype-built-23-december)). Left: all outdoor maps, windows town by town, an on/off option.
+9. **Water sweep** (owner, 1 December): every GOOD ROD, SUPER ROD and surfing table in one pass, including MANTINE, GIRAFARIG and STARYU plans below. Surfing is already done for Routes 19–21 and the Fuchsia pond; fishing is still open everywhere except the OLD ROD.
+10. **Lavender Town full revisit** (planned after Route 8 and Celadon; only the first changes are done).
+11. **Finish version 1** (Phase 7 below).
 
 ## Decisions
 
@@ -275,7 +276,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **One Island and Mt. Ember rematch teams** | The post-Champion ones still use the old species ([list](docs/owner_notes/2026-12-22_sevii_islands.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
 | **Overworld sprites** | EXPERT M/F (Emerald); BREEDER needs a sheet from the owner (Emerald has none) |
-| Day/night | Medium to hard. An in-game clock is simpler than real-world time ([assessment](docs/owner_notes/2026-12-23_day_night.md)) |
+| Day/night | Moved into version 1: item 8 of [Next up](#next-up-version-1-in-play-order) ([notes](docs/owner_notes/2026-12-23_day_night.md)) |
 | Battle Frontier | Hard. Would have to be ported from Emerald |
 | LeafGreen | After FireRed |
 
