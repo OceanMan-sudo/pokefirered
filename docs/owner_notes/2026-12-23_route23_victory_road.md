@@ -1,6 +1,6 @@
 # Route 23 and Victory Road
 
-Status: **wild tables approved with his changes and put in the game 23 December 2026; not tested yet.** Items swapped and trainers redone the same day (also untested).
+Status: **wild tables approved with his changes and put in the game 23 December 2026; played through by the owner 23 December ("Victory Road complete").** Items swapped and trainers redone the same day .
 
 Owner's rules: no Gen 3 Pokémon; no AMPHAROS, PIDGEOT, MACHAMP, CROBAT or DRAGONAIR here; GRAVELER instead of GOLEM; rod tables stay as they were.
 Slots are in `wild_encounters.json` order.
@@ -90,6 +90,8 @@ Slots are in `wild_encounters.json` order.
 | 2F (17, 6) | GUARD SPEC. | THICK CLUB |
 | 2F (14, 13) | TM37 SANDSTORM (also in Rock Tunnel) | PP MAX |
 | 3F (12, 9) | TM50 OVERHEAT (also on Mt. Ember) | NUGGET |
+
+Later the same night the 2F TM07 HAIL ball became TM01 FOCUS PUNCH (HAIL is in Seafoam B1F in place of its WATER STONE, PROTECT comes from the Celadon Dept. Store 2F clerk, Route 2's PROTECT ball is gone).
 
 The rest, and all hidden items, stay FireRed's. The balls keep their save flags (renamed).
 

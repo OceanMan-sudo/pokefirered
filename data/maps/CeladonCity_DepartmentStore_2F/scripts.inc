@@ -46,12 +46,12 @@ CeladonCity_DepartmentStore_2F_EventScript_ClerkTMs::
 	goto_if_questlog EventScript_ReleaseEnd
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_DEPT_STORE_TM01, CeladonCity_DepartmentStore_2F_EventScript_ClerkTMsAfter
+	goto_if_set FLAG_GOT_DEPT_STORE_TM17, CeladonCity_DepartmentStore_2F_EventScript_ClerkTMsAfter
 	msgbox CeladonCity_DepartmentStore_2F_Text_WeUsedToSellTMs
-	giveitem ITEM_TM01
+	giveitem ITEM_TM17
 	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
-	setflag FLAG_GOT_DEPT_STORE_TM01
-	msgbox CeladonCity_DepartmentStore_2F_Text_HappyPunching
+	setflag FLAG_GOT_DEPT_STORE_TM17
+	msgbox CeladonCity_DepartmentStore_2F_Text_StaySafe
 	release
 	end
 

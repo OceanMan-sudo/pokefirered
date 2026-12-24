@@ -4,13 +4,13 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 
 | TM Number | Current Move | Current Location(s) | Vanilla FireRed Move | Vanilla FireRed Location(s) |
 |---|---|---|---|---|
-| TM01 | FOCUS PUNCH | Celadon City Department Store 2F (given or found (script)) | FOCUS PUNCH | Silph Co 5F (item ball) |
+| TM01 | FOCUS PUNCH | Victory Road 2F (item ball) | FOCUS PUNCH | Silph Co 5F (item ball) |
 | TM02 | DRAGON CLAW | Victory Road 1F (item ball) | DRAGON CLAW | Victory Road 1F (item ball) |
 | TM03 | WATER PULSE | Cerulean City Gym (given or found (script)) | WATER PULSE | Cerulean City Gym (given or found (script)) |
 | TM04 | CALM MIND | Saffron City Gym (given or found (script)) | CALM MIND | Saffron City Gym (given or found (script)) |
 | TM05 | ROAR | Route 4 (item ball) | ROAR | Celadon City Department Store 2F (shop); Route 4 (item ball) |
 | TM06 | TOXIC | Fuchsia City Gym (given or found (script)) | TOXIC | Fuchsia City Gym (given or found (script)) |
-| TM07 | HAIL | Victory Road 2F (item ball) | HAIL | Victory Road 2F (item ball) |
+| TM07 | HAIL | Seafoam Islands B1F (item ball) | HAIL | Victory Road 2F (item ball) |
 | TM08 | BULK UP | Silph Co 7F (item ball) | BULK UP | Silph Co 7F (item ball) |
 | TM09 | BULLET SEED | Mt Moon 1F (item ball) | BULLET SEED | Mt Moon 1F (item ball) |
 | TM10 | HIDDEN POWER | Viridian City House Of Nuzlocke (given or found (script)) | HIDDEN POWER | Pickup ability (rare find after battle) |
@@ -20,7 +20,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM14 | BLIZZARD | Seafoam Islands B4F (item ball) | BLIZZARD | Pokemon Mansion B1F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) | HYPER BEAM | Celadon City Department Store 2F (shop) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
-| TM17 | PROTECT | Route 2 (item ball) | PROTECT | Power Plant (item ball) |
+| TM17 | PROTECT | Celadon City Department Store 2F (given or found (script)) | PROTECT | Power Plant (item ball) |
 | TM18 | RAIN DANCE | Route 12 (item ball) | RAIN DANCE | Route 15 (item ball) |
 | TM19 | GIGA DRAIN | Celadon City Gym (given or found (script)) | GIGA DRAIN | Celadon City Gym (given or found (script)) |
 | TM20 | THUNDER WAVE | Celadon City Department Store Roof (given or found (script)) | SAFEGUARD | Celadon City Department Store Roof (given or found (script)) |

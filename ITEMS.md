@@ -74,13 +74,13 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 
 | TM | Move | Where |
 |---|---|---|
-| TM01 | FOCUS PUNCH | Celadon City Department Store 2F (given or found (script)) |
+| TM01 | FOCUS PUNCH | Victory Road 2F (item ball) |
 | TM02 | DRAGON CLAW | Victory Road 1F (item ball) |
 | TM03 | WATER PULSE | Cerulean City Gym (given or found (script)) |
 | TM04 | CALM MIND | Saffron City Gym (given or found (script)) |
 | TM05 | ROAR | Route 4 (item ball) |
 | TM06 | TOXIC | Fuchsia City Gym (given or found (script)) |
-| TM07 | HAIL | Victory Road 2F (item ball) |
+| TM07 | HAIL | Seafoam Islands B1F (item ball) |
 | TM08 | BULK UP | Silph Co 7F (item ball) |
 | TM09 | BULLET SEED | Mt Moon 1F (item ball) |
 | TM10 | HIDDEN POWER | Viridian City House Of Nuzlocke (given or found (script)) |
@@ -90,7 +90,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM14 | BLIZZARD | Seafoam Islands B4F (item ball) |
 | TM15 | FAE VOICE | Route 24 (item ball) |
 | TM16 | LIGHT SCREEN | Celadon City Department Store Roof (given or found (script)) |
-| TM17 | PROTECT | Route 2 (item ball) |
+| TM17 | PROTECT | Celadon City Department Store 2F (given or found (script)) |
 | TM18 | RAIN DANCE | Route 12 (item ball) |
 | TM19 | GIGA DRAIN | Celadon City Gym (given or found (script)) |
 | TM20 | THUNDER WAVE | Celadon City Department Store Roof (given or found (script)) |
@@ -129,4 +129,5 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 
 Decisions about where items will go, made during the Kanto pass. Update by hand.
 
+- TM17 PROTECT, TM01 FOCUS PUNCH and TM07 HAIL swapped places on 23 December (owner).
 - TM37 SANDSTORM and TM23 IRON TAIL are now in Rock Tunnel 1F (5 December). Victory Road 2F's TM37 became a PP MAX on 23 December; the Game Corner's place changes when the Kanto pass reaches it (owner).

@@ -8,10 +8,6 @@ Route2_EventScript_ItemNetBall::
 	finditem ITEM_NET_BALL
 	end
 
-Route2_EventScript_ItemTM17::
-	finditem ITEM_TM17
-	end
-
 ViridianForest_EventScript_ItemPokeBall::
 	finditem ITEM_POKE_BALL
 	end
@@ -361,8 +357,8 @@ VictoryRoad_2F_EventScript_ItemThickClub::
 	finditem ITEM_THICK_CLUB
 	end
 
-VictoryRoad_2F_EventScript_ItemTM07::
-	finditem ITEM_TM07
+VictoryRoad_2F_EventScript_ItemTM01::
+	finditem ITEM_TM01
 	end
 
 VictoryRoad_2F_EventScript_ItemFullHeal::
@@ -521,8 +517,8 @@ SeafoamIslands_1F_EventScript_ItemIceHeal::
 	finditem ITEM_ICE_HEAL
 	end
 
-SeafoamIslands_B1F_EventScript_ItemWaterStone::
-	finditem ITEM_WATER_STONE
+SeafoamIslands_B1F_EventScript_ItemTM07::
+	finditem ITEM_TM07
 	end
 
 SeafoamIslands_B1F_EventScript_ItemDiveBall::

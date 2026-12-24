@@ -8261,6 +8261,18 @@ static const struct TrainerMonNoItemCustomMoves sParty_TwinsJoyMeg[] = {
         .species = SPECIES_BLISSEY,
         .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
     },
+    {
+        .iv = 0,
+        .lvl = 48,
+        .species = SPECIES_CHANSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
+    },
+    {
+        .iv = 0,
+        .lvl = 48,
+        .species = SPECIES_CHANSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
+    },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerFemaleTisha[] = {
@@ -10208,11 +10220,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SisAndBroLilIan3[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleFinn2[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_SwimmerMaleFinn2[] = {
     {
         .iv = 80,
         .lvl = 50,
         .species = SPECIES_STARMIE,
+        .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_COSMIC_POWER, MOVE_LIGHT_SCREEN},
     },
 };
 
@@ -10280,13 +10293,13 @@ static const struct TrainerMonItemDefaultMoves sParty_BlackBeltShea2[] = {
     {
         .iv = 180,
         .lvl = 50,
-        .species = SPECIES_MACHOKE,
+        .species = SPECIES_FARFETCHD,
         .heldItem = ITEM_BLACK_BELT,
     },
     {
         .iv = 180,
         .lvl = 50,
-        .species = SPECIES_MACHOKE,
+        .species = SPECIES_POLIWRATH,
         .heldItem = ITEM_BLACK_BELT,
     },
 };
@@ -10295,13 +10308,13 @@ static const struct TrainerMonItemDefaultMoves sParty_BlackBeltShea3[] = {
     {
         .iv = 220,
         .lvl = 55,
-        .species = SPECIES_MACHOKE,
+        .species = SPECIES_FARFETCHD,
         .heldItem = ITEM_BLACK_BELT,
     },
     {
         .iv = 220,
         .lvl = 55,
-        .species = SPECIES_MACHAMP,
+        .species = SPECIES_POLIWRATH,
         .heldItem = ITEM_BLACK_BELT,
     },
 };
@@ -10316,7 +10329,7 @@ static const struct TrainerMonItemDefaultMoves sParty_BlackBeltHugh2[] = {
     {
         .iv = 180,
         .lvl = 50,
-        .species = SPECIES_MACHOKE,
+        .species = SPECIES_HERACROSS,
         .heldItem = ITEM_BLACK_BELT,
     },
 };
@@ -10325,13 +10338,13 @@ static const struct TrainerMonItemDefaultMoves sParty_BlackBeltHugh3[] = {
     {
         .iv = 220,
         .lvl = 55,
-        .species = SPECIES_MACHOKE,
+        .species = SPECIES_MACHAMP,
         .heldItem = ITEM_BLACK_BELT,
     },
     {
         .iv = 220,
         .lvl = 55,
-        .species = SPECIES_MACHAMP,
+        .species = SPECIES_HERACROSS,
         .heldItem = ITEM_BLACK_BELT,
     },
 };
@@ -10369,31 +10382,40 @@ static const struct TrainerMonItemDefaultMoves sParty_CrushKinMikKia3[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_TuberAmira2[] = {
     {
         .iv = 80,
-        .lvl = 47,
-        .species = SPECIES_POLIWHIRL,
+        .lvl = 50,
+        .species = SPECIES_QUAGSIRE,
     },
     {
         .iv = 80,
-        .lvl = 47,
-        .species = SPECIES_POLIWHIRL,
-    },
-    {
-        .iv = 80,
-        .lvl = 47,
-        .species = SPECIES_POLIWHIRL,
+        .lvl = 50,
+        .species = SPECIES_AZUMARILL,
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TwinsJoyMeg2[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TwinsJoyMeg2[] = {
     {
-        .iv = 80,
-        .lvl = 49,
-        .species = SPECIES_CLEFAIRY,
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_BLISSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
     },
     {
-        .iv = 80,
-        .lvl = 49,
-        .species = SPECIES_CLEFAIRY,
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_BLISSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_CHANSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_CHANSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
     },
 };
 

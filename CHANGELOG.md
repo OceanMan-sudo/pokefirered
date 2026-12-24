@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Post-Champion rematches, JOY & MEG, TM swap (23 December, owner):** SHEA, HUGH, AMIRA, FINN and JOY & MEG's post-Champion teams match their new ones, and CHAD stays a {PKMN} BREEDER. JOY & MEG have two CHANSEY beside the BLISSEYS (48; 55 after the Champion). TMs: FOCUS PUNCH to Victory Road 2F, HAIL to Seafoam B1F (was a WATER STONE), PROTECT to the Celadon Dept. Store 2F clerk, Route 2's PROTECT ball removed.
 - **Prize room coin box (23 December, owner's screenshots):** the move tutor's menu was two tiles too wide and wiped the right side of the COINS box; prices now sit closer to the move names, like the POKéMON prize menu.
 - **Second Route 22 rival fight (23 December, owner, [notes](docs/owner_notes/2026-12-23_route22_rival.md)):** his Silph Co. team grown to 49–53 plus HERACROSS, with held items, and new lines.
 - **Victory Road trainers (23 December, owner, [notes](docs/owner_notes/2026-12-23_route23_victory_road.md)):** new teams for all 12 (Lv 49–53). EXPERTS DAWSON and VINCENT, PSYCHIC CHRIS (double battle) and RANGER NANCY replace four trainers on 2F; COREY, FERGUS and NEESHA replace three on 3F, all with new lines.

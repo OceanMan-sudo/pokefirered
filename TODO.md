@@ -189,10 +189,10 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, tested; post-Champion rematches wait); wild tables redone 22 December (Lv 37–42, tested; fishing waits for the water sweep) | ✅ | ✅ | ✅ |
+| One Island | Teams redone 22 December (Lv 46–48, TOMMY removed, tested; post-Champion rematches matched 23 December); wild tables redone 22 December (Lv 37–42, tested; fishing waits for the water sweep) | ✅ | ✅ | ✅ |
 | Mt. Ember | Teams redone 22 December (Lv 47–48, tested; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, tested); MOLTRES boss battle built 22 December (tested); DIRE HIT ball became TM50 OVERHEAT (22 December, tested) | ✅ | ✅ | ✅ |
 | Two Island | Cape Brink wild table redone 22 December (Lv 37–42, tested; fishing waits for the water sweep); MOVE MANIAC became the egg move tutor (tested) | ✅ | ✅ | — |
-| Three Island | Teams (gang Lv 46–47, the rest 47–48; post-Champion rematches wait), wild tables (Lv 37–42; fishing waits for the water sweep), rival scene, houses and music: done and tested 23 December | ✅ | ✅ | ✅ |
+| Three Island | Teams (gang Lv 46–47, the rest 47–48; post-Champion rematches matched 23 December), wild tables (Lv 37–42; fishing waits for the water sweep), rival scene, houses and music: done and tested 23 December | ✅ | ✅ | ✅ |
 | Viridian Gym | Trainers are now ROCKETs with BUTCH and CASSIDY (Lv 45–48), GIOVANNI Lv 48–52 (23 December; [notes](docs/owner_notes/2026-12-23_viridian_gym.md)), tested | ✅ | — | ✅ |
 
 ### Part 7: the League
@@ -274,7 +274,6 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Rework the post-game Sevii Islands** | Owner finds them boring (28 November). Includes the Four Island Day Care (shares storage with Route 5's) |
 | **Four Island rival line** | He says "What are you doing here in the SEVII ISLANDS?" but now meets you on Three Island first (owner, 23 December: change it when we get there) |
 | **Replace the post-game Rocket quest** | Owner, 22 December: remove the Rockets from the post-game entirely; a different quest follows the same beats (story not chosen yet). Rockets are on Mt. Ember (RUBY), Icefall Cave, Five Island Meadow, the Rocket Warehouse and Outcast Island. The new quest must still give RUBY and SAPPHIRE, or whatever replaces them: CELIO's Hoenn link and the wonder trade's third tier depend on that mission |
-| **One Island and Mt. Ember rematch teams** | The post-Champion ones still use the old species ([list](docs/owner_notes/2026-12-22_sevii_islands.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
 | **Overworld sprites** | EXPERT M/F (Emerald; not needed for Victory Road 2F's DAWSON and VINCENT, the owner likes the old man there); BREEDER needs a sheet from the owner (Emerald has none) |
 | Day/night | Moved into version 1: item 8 of [Next up](#next-up-version-1-in-play-order) ([notes](docs/owner_notes/2026-12-23_day_night.md)) |
