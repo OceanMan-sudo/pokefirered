@@ -170,6 +170,10 @@ Surfing unchanged (PSYDUCK 37-40, GOLDUCK 39-42).
 | GOOD | POLIWHIRL 28-33 (60%), GOLDEEN 28-33 (20%), PSYDUCK 30-35 (20%) |
 | SUPER | POLIWHIRL 35-39 (40%), SEAKING 35-39 (40%), GOLDUCK 37-41 (15%), GYARADOS 40-43 (4%), GYARADOS 45 (1%) |
 
+## Coverage check (24 December)
+
+Every map's water was scanned against the wild tables. All Kanto water with a wild table is done except Cerulean Cave (postgame). Routes 17 and 18 have reachable shore but no surfing or fishing table, as in the original game (land table only); the owner was asked whether he wants any. Routes 14 and 16 have water that can't be reached on foot and no table either. Cerulean Gym's pool has none on purpose.
+
 ## How fishing bites work
 
 Every bite check is a flat 50% on any map with a fishing table (`Fishing6` in `src/field_player_avatar.c`). The `encounter_rate` of `fishing_mons` (10, 20, 60 on Route 12) is never used by the game, so changing it does nothing. The owner was first told, wrongly, that Route 12 bites more often; corrected the same day.
