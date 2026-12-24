@@ -14,7 +14,7 @@ The owner wants nearby places to share one water table per region. One region at
 | One-offs | Celadon's pond, Cerulean Cave, Route 23 | Route 23 rods only, the others everything |
 | Islands 1-3 | One, Two and Three Island areas | rods only |
 
-Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to Viridian and Route 6 from Vermilion to Cerulean by the owner.
+The owner (24 December) wants the rest of Kanto (Celadon's pond, Route 23 rods, Cerulean Cave) before the islands, and each of Islands 1-3 with its own table. Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to Viridian and Route 6 from Vermilion to Cerulean by the owner.
 
 ## Levels (agreed)
 
