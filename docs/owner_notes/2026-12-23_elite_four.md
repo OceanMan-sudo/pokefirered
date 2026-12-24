@@ -1,6 +1,6 @@
 # Elite Four
 
-Status: **owner's teams, put in the game 23 December 2026; not tested yet.** His team is 52–53 after Victory Road; he plans to grind first. Bags are off for enemy trainers. The League rematch teams (post-game) are still FireRed's.
+Status: **owner's teams, in the game since 23 December 2026.** **Tested by the owner 24 December 2026:** won the whole League under Nuzlocke rules with everyone at 58 (ELECTABUZZ and KANGASKHAN left standing). "Really fun", "well balanced", no lucky breaks, an average team. Don't retune it. His team is 52–53 after Victory Road; he plans to grind first. Bags are off for enemy trainers. The League rematch teams (post-game) are still FireRed's.
 
 He took Multiscale, Outrage and the Dragon Fang off Lance's Dragonite after the review, and kept some weaker moves because they are thematic (Crobat's Shadow Ball, Kangaskhan's Hyper Beam): don't suggest those again.
 
@@ -27,7 +27,7 @@ He took Multiscale, Outrage and the Dragon Fang off Lance's Dragonite after the 
 |  | Kangaskhan 56 (Inner Focus) | Ice Punch, Outrage, Hyper Beam, Mega Punch |
 |  | Dragonite 58 (Inner Focus, Sitrus Berry) | Dragon Claw, Hyper Beam, Steel Wing, Thunder |
 
-## Champion (owner's edit of Claude's draft, in the game 23 December; not tested)
+## Champion (owner's edit of Claude's draft, in the game 23 December, tested 24 December)
 
 Always: Pidgeot 59 (No Guard) @ Shell Bell: Air Slash, Ominous Wind, Tailwind, Boomburst. Alakazam 58 @ Focus Sash: Psychic, Shadow Ball, Shock Wave, Calm Mind. Heracross 57 @ Black Belt: Megahorn, Brick Break, Aerial Ace, Counter.
 
