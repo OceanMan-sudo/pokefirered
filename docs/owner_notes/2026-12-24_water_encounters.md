@@ -172,7 +172,7 @@ Surfing unchanged (PSYDUCK 37-40, GOLDUCK 39-42).
 
 ## Coverage check (24 December)
 
-Every map's water was scanned against the wild tables. All Kanto water with a wild table is done except Cerulean Cave (postgame). Routes 17 and 18 have reachable shore but no surfing or fishing table, as in the original game (land table only); the owner was asked whether he wants any. Routes 14 and 16 have water that can't be reached on foot and no table either. Cerulean Gym's pool has none on purpose.
+Every map's water was scanned against the wild tables. All Kanto water with a wild table is done except Cerulean Cave (postgame). Routes 17 and 18 have reachable shore but no surfing or fishing table, as in the original game (land table only); the owner chose to leave them empty. Routes 14 and 16 have water that can't be reached on foot and no table either; left as in the original (Route 14's can be surfed into from Route 13). Cerulean Gym's pool has none on purpose.
 
 ## How fishing bites work
 
