@@ -27,12 +27,14 @@ He took Multiscale, Outrage and the Dragon Fang off Lance's Dragonite after the 
 |  | Kangaskhan 56 (Inner Focus) | Ice Punch, Outrage, Hyper Beam, Mega Punch |
 |  | Dragonite 58 (Inner Focus, Sitrus Berry) | Dragon Claw, Hyper Beam, Steel Wing, Thunder |
 
-## Champion (Claude's draft, waiting for the owner; not in the game)
+## Champion (owner's edit of Claude's draft, in the game 23 December; not tested)
 
-Always: PIDGEOT 58 (No Guard, Shell Bell): Air Slash, Ominous Wind, Quick Attack, Feather Dance. ALAKAZAM 58: Psychic, Shadow Ball, Shock Wave, Recover. HERACROSS 57: Megahorn, Brick Break, Aerial Ace, Counter. Level cap 63 → 60.
+Always: Pidgeot 59 (No Guard) @ Shell Bell: Air Slash, Ominous Wind, Tailwind, Boomburst. Alakazam 58 @ Focus Sash: Psychic, Shadow Ball, Shock Wave, Calm Mind. Heracross 57 @ Black Belt: Megahorn, Brick Break, Aerial Ace, Counter.
 
-| Player chose | Eeveelution 58 | Element 1, 57 | Starter 60 @ Sitrus Berry |
+Level cap for the whole League: 60 (was 63), his best level.
+
+| Player chose | Element 1 | Eeveelution | Starter |
 |---|---|---|---|
-| BULBASAUR | JOLTEON @ Magnet: Thunderbolt, Shadow Ball, Pin Missile, Thunder Wave | KINGLER @ Mystic Water: Crabhammer, Meteor Mash, Rock Tomb, Stomp | CHARIZARD: Flamethrower, Air Slash, Dragon Pulse, Will-o-Wisp |
-| CHARMANDER | FLAREON @ Charcoal: Flamethrower, Crunch, Quick Attack, Will-o-Wisp | EXEGGUTOR @ Miracle Seed: Giga Drain, Psychic, Egg Bomb, Sleep Powder | BLASTOISE: Surf, Flash Cannon, Ice Beam, Iron Defense |
-| SQUIRTLE | VAPOREON @ Mystic Water: Muddy Water, Aurora Beam, Shadow Ball, Haze | ARCANINE @ Charcoal: Flamethrower, Extreme Speed, Crunch, Morning Sun | VENUSAUR: Giga Drain, Sludge Bomb, Earthquake, Sleep Powder |
+| BULBASAUR | Kingler 57 @ Mystic Water: Crabhammer, Meteor Mash, Guillotine, Rock Tomb | Jolteon 59 @ Magnet: Thunderbolt, Shadow Ball, Pin Missile, Thunder Wave | Charizard 60 @ Sitrus Berry: Flamethrower, Air Slash, Dragon Pulse, Earthquake |
+| CHARMANDER | Exeggutor 57 @ Miracle Seed: Giga Drain, Psychic, Sludge Bomb, Sleep Powder | Flareon 59 @ Charcoal: Flare Blitz, Crunch, Quick Attack, Will O Wisp | Blastoise 60 @ Sitrus Berry: Surf, Flash Cannon, Ice Beam, Iron Defense |
+| SQUIRTLE | Arcanine 57 @ Charcoal: Flare Blitz, Extreme Speed, Wild Charge, Morning Sun | Vaporeon 59 @ Mystic Water: Muddy Water, Ice Beam, Shadow Ball, Haze | Venusaur 60 @ Sitrus Berry: Giga Drain, Sludge Bomb, Earthquake, Sleep Powder |

@@ -46,9 +46,9 @@ A save made before these settings existed starts with the cap on, trainer battle
 ### Level cap
 | Badges | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|
-| Cap | 14 | 23 | 27 | 34 | 43 | 46 | 49 | 52 | 63 |
+| Cap | 14 | 23 | 27 | 34 | 43 | 46 | 49 | 52 | 60 |
 
-- The cap counts badges, whatever order you got them in. The whole League uses 63.
+- The cap counts badges, whatever order you got them in. The whole League uses 60, the Champion's best level (63 until 23 December).
 - It lifts after you first beat the Champion.
 - A Pokémon at or above the cap can still battle. It gains no EXP, and Rare Candies have no effect on it.
 - It still earns EVs, and its stats update after the battle.
@@ -592,7 +592,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Agatha | Gengar 54, Crobat 53, Arbok 53, Misdreavus 55, Gengar 56 (23 December) | Changed |
 | Lance | Gyarados 57, Aerodactyl 57, Dragonair 56, Kangaskhan 56, Dragonite 58 ([movesets](docs/owner_notes/2026-12-23_elite_four.md)) (23 December) | Changed |
 
-The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); the S.S. ANNE fight's EEVEE is level 23 (3 December). Pokémon Tower (5 December): Pidgeotto 28, Element 1 27, Eevee 28, Kadabra 26, starter 29 (second form) with a Sitrus Berry, Pidgeotto with a Shell Bell; movesets in [CHANGELOG.md](CHANGELOG.md#trainers). **Element 1** is a fifth team member from the Pokémon Tower on, chosen by the player's starter: Bulbasaur → Krabby, Charmander → Exeggcute, Squirtle → Growlithe; it is fully evolved from Silph Co. on (15 December), where EEVEE is JOLTEON, FLAREON or VAPOREON (player chose Bulbasaur, Charmander, Squirtle). Second Route 22 fight (23 December): the Silph Co. team plus HERACROSS, 49–52 ([notes](docs/owner_notes/2026-12-23_route22_rival.md)). His Champion teams are unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
+The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); the S.S. ANNE fight's EEVEE is level 23 (3 December). Pokémon Tower (5 December): Pidgeotto 28, Element 1 27, Eevee 28, Kadabra 26, starter 29 (second form) with a Sitrus Berry, Pidgeotto with a Shell Bell; movesets in [CHANGELOG.md](CHANGELOG.md#trainers). **Element 1** is a fifth team member from the Pokémon Tower on, chosen by the player's starter: Bulbasaur → Krabby, Charmander → Exeggcute, Squirtle → Growlithe; it is fully evolved from Silph Co. on (15 December), where EEVEE is JOLTEON, FLAREON or VAPOREON (player chose Bulbasaur, Charmander, Squirtle). Second Route 22 fight (23 December): the Silph Co. team plus HERACROSS, 49–52 ([notes](docs/owner_notes/2026-12-23_route22_rival.md)). Champion (23 December): the same six at 57–60 ([movesets](docs/owner_notes/2026-12-23_elite_four.md)); his post-game rematch is unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
 
 ### Other additions
 - **Battle Houses** (15 December, [notes](docs/owner_notes/2026-12-15_battle_houses.md)): ¥100 to enter on every visit; win the prize by beating everyone, then each visit allows a rematch with every trainer, and beating them all again earns a small prize (Fresh Water in Saffron, Sitrus Berry in Cerulean, Moomoo Milk in Cinnabar).
