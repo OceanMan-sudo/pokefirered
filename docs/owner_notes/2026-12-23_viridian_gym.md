@@ -1,6 +1,6 @@
 # Viridian Gym (owner's plan, 23 December 2026)
 
-Built 23 December. The full game was built and the gym played in an emulator (ROCKETs 1, 3 and 6, BUTCH and CASSIDY to the end; GIOVANNI's first five Pokémon; the gym guide before and after; the empty gym). **Not yet tested by the owner.**
+Built 23 December. The full game was built and the gym played in an emulator (ROCKETs 1, 3 and 6, BUTCH and CASSIDY to the end; GIOVANNI's first five Pokémon; the gym guide before and after; the empty gym). **Tested by the owner 23 December** (levels are fine, DUGTRIO is the killer).
 
 - All eight trainers are now TEAM ROCKET, with BUTCH and CASSIDY as solo fights. They reuse the old trainers' numbers (`TRAINER_VIRIDIAN_ROCKET_1`–`6`, `TRAINER_VIRIDIAN_BUTCH`, `TRAINER_VIRIDIAN_CASSIDY`). None has a VS SEEKER rematch.
 - **They leave once GIOVANNI is beaten** (owner): `FLAG_HIDE_MISC_KANTO_ROCKETS`, the flag FireRed already sets then for Mt. Moon and the Rocket Hideout. They vanish with him in the blackout when you talk to him after the win; if you leave without that talk, they are gone when you come back.

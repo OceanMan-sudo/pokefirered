@@ -41,8 +41,8 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again | Fixed, not yet tested |
 | BUG-22 | Medium | Confirmed | After the Route 18 BUTCH & CASSIDY battle the player faces the wrong way, stops pedalling and ignores the slope until leaving the area | Fixed, tested |
 | BUG-23 | High | Confirmed | Three Island: the man who gives the FULL RESTORE repeats himself forever and never really gives it | Fixed, tested |
-| BUG-24 | Low | Confirmed | Bosses rarely switch when walled: their damage estimate comes out four times too high | Fixed 23 December (owner approved), to test |
-| BUG-25 | High | Confirmed | Viridian Gym stays "locked" with seven badges | Fixed 23 December, checked in an emulator |
+| BUG-24 | Low | Confirmed | Bosses rarely switch when walled: their damage estimate comes out four times too high | Fixed, tested 23 December |
+| BUG-25 | High | Confirmed | Viridian Gym stays "locked" with seven badges | Fixed, tested 23 December |
 
 ---
 

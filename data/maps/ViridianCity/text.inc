@@ -11,6 +11,10 @@ ViridianCity_Text_GymClosedWonderWhoLeaderIs::
 ViridianCity_Text_ViridiansGymLeaderReturned::
     .string "VIRIDIAN GYM's LEADER returned!$"
 
+ViridianCity_Text_GymEmptyAgain::
+    .string "Well that was fast.\p"
+    .string "Now the GYM is empty again!$"
+
 ViridianCity_Text_WantToKnowAboutCaterpillarMons::
     .string "You want to know about the two\n"
     .string "kinds of caterpillar POKéMON?$"
