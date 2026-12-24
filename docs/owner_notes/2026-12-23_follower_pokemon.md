@@ -1,6 +1,6 @@
 # Follower POKéMON: feasibility (23 December 2026)
 
-Status: **assessment only, nothing built.** The owner asked whether it can be done without colour, graphics or event problems. Waiting for his answer.
+Status: **assessment only, nothing built.** The owner asked whether it can be done without colour, graphics or event problems. **Parked (23 December):** he finds it a lot of trouble and worries about custom sprites interfering with each other. Don't build it unless he brings it back.
 
 ## Measured in this hack
 | Limit | Finding |
