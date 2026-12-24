@@ -209,7 +209,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| Cerulean Cave | Wild tables changed 0/3, Lv 46–67 | ☐ | ☐ | — |
+| Cerulean Cave | Wild tables changed 0/3, Lv 46–67; surfing and rods also wait until then (owner, 24 December) | ☐ | ☐ | — |
 | Four Island | Teams changed 0/1, Lv 38; wild tables changed 0/5, Lv 23–53; the old Body Slam tutor needs a new role; the Day Care shares storage with Route 5's (revisit) | ☐ | ☐ | ☐ |
 | Five Island | Teams changed 0/23, Lv 46–55; wild tables changed 0/19, Lv 6–52 | ☐ | ☐ | ☐ |
 | Six Island | Teams changed 0/29, Lv 45–50; wild tables changed 0/14, Lv 3–52 | ☐ | ☐ | ☐ |

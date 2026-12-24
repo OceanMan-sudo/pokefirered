@@ -41,9 +41,8 @@
 | Pallet Town | Surfing | 20–25 | 40% |
 | Route 12 | Grass | 22–26 | 20% |
 | Route 21 North | Grass | 31–34 | 30% |
+| Route 22 | Old Rod | 5–10 | 70% |
 | Route 22 | Surfing | 20–25 | 40% |
-| Route 23 | Good Rod | 5–15 | 60% |
-| Route 23 | Super Rod | 15–25 | 40% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
@@ -53,7 +52,7 @@
 | Three Island Berry Forest | Good Rod | 5–15 | 20% |
 | Two Island Cape Brink | Good Rod | 5–15 | 60% |
 | Two Island Cape Brink | Super Rod | 15–25 | 40% |
-| Viridian City | Old Rod | 5 | 70% |
+| Viridian City | Old Rod | 5–10 | 70% |
 | Viridian City | Surfing | 20–25 | 40% |
 
 ## Level-up moves

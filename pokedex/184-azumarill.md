@@ -33,6 +33,7 @@
 | Pallet Town | Surfing | 37–40 | 5% |
 | Route 22 | Super Rod | 25–31 | 40% |
 | Route 22 | Surfing | 37–40 | 5% |
+| Route 23 | Super Rod | 40–44 | 40% |
 | Route 23 | Surfing | 43–45 | 20% |
 | Route 24 | Surfing | 37–40 | 5% |
 | Route 25 | Surfing | 37–40 | 5% |

@@ -35,6 +35,7 @@
 | Route 12 | Grass | 22–26 | 20% |
 | Route 22 | Good Rod | 18–22 | 20% |
 | Route 22 | Surfing | 20–30 | 35% |
+| Route 23 | Good Rod | 25–30 | 60% |
 | Route 24 | Surfing | 20–30 | 20% |
 | Route 25 | Surfing | 20–30 | 20% |
 | Route 4 | Surfing | 20–30 | 20% |

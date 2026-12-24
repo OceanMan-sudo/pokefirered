@@ -47,7 +47,6 @@
 | Route 12 | Surfing | 37–40 | 5% |
 | Route 13 | Super Rod | 38–50 | 5% |
 | Route 13 | Surfing | 37–40 | 5% |
-| Route 23 | Super Rod | 15–25 | 15% |
 | Route 23 | Surfing | 45–48 | 5% |
 | Route 24 | Super Rod | 34–40 | 5% |
 | Route 25 | Super Rod | 34–40 | 5% |

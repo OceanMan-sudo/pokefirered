@@ -57,9 +57,8 @@
 | Route 11 | Old Rod | 12–15 | 70% |
 | Route 12 | Old Rod | 10–15 | 30% |
 | Route 13 | Old Rod | 10–15 | 30% |
-| Route 22 | Old Rod | 5 | 70% |
-| Route 23 | Good Rod | 5–15 | 20% |
-| Route 23 | Old Rod | 5 | 70% |
+| Route 22 | Old Rod | 5–10 | 30% |
+| Route 23 | Old Rod | 10–20 | 70% |
 | Route 24 | Old Rod | 10–13 | 70% |
 | Route 25 | Old Rod | 10–13 | 70% |
 | Route 4 | Old Rod | 10–13 | 70% |
@@ -79,7 +78,7 @@
 | Two Island Cape Brink | Good Rod | 5–15 | 20% |
 | Two Island Cape Brink | Old Rod | 5 | 70% |
 | Vermilion City | Old Rod | 12–15 | 70% |
-| Viridian City | Old Rod | 5 | 30% |
+| Viridian City | Old Rod | 5–10 | 30% |
 
 ## Level-up moves
 

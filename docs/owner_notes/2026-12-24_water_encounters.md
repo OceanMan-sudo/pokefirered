@@ -12,7 +12,8 @@ The owner wants nearby places to share one water table per region. One region at
 | East coast | Routes 10, 12, 13 | **In the game 24 December** (not tested) |
 | South sea | Cinnabar Island, Routes 19, 20, 21 | **In the game 24 December** (not tested; the routes keep their own surfing tables) |
 | Celadon's pond | Celadon City | **In the game 24 December** (not tested) |
-| One-offs | Route 23, Cerulean Cave | Route 23 rods only, the cave everything |
+| Route 23 | Route 23 | **In the game 24 December** (not tested; surfing done 23 December) |
+| Cerulean Cave | 1F and B1F | Everything; waits until we get there (owner) |
 | Islands 1-3 | One, Two and Three Island areas | rods only |
 
 The owner (24 December) wants the rest of Kanto (Celadon's pond, Route 23 rods, Cerulean Cave) before the islands, and each of Islands 1-3 with its own table. Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to Viridian and Route 6 from Vermilion to Cerulean by the owner.
@@ -48,7 +49,7 @@ Cerulean Cave and Route 23 go higher. OLD ROD tables were done earlier, but the 
 
 | Rod | Pokémon |
 |---|---|
-| OLD (unchanged so far, asked the owner) | Pallet: POLIWAG 5-10 (70%), GOLDEEN 5-10 (30%). Viridian City: the same at 5. Route 22: GOLDEEN 5 (70%), REMORAID 5 (30%) |
+| OLD | POLIWAG 5-10 (70%), GOLDEEN 5-10 (30%) in all three places |
 | GOOD | POLIWHIRL 18-21 (60%), MARILL 18-22 (20%), REMORAID 20-24 (20%) |
 | SUPER | POLIWHIRL 25-30 (40%), AZUMARILL 25-31 (40%), OCTILLERY 30-35 (15%), SEAKING 34-38 (4%), SEAKING 38-40 (1%) |
 
@@ -125,6 +126,14 @@ Cinnabar's surfing is the same as Route 21's. Routes 19-21 keep the surfing tabl
 | OLD | GOLDEEN 15-18 (70%), GRIMER 15-20 (30%) |
 | GOOD | GOLDEEN 20-24 (60%), GRIMER 20-25 (20%), GRIMER 22-26 (20%) |
 | SUPER | SEAKING 25-30 (40%), SEAKING 25-31 (40%), GRIMER 30-35 (15%), MUK 34-38 (4%), MUK 38-40 (1%) |
+
+### Route 23 rods (owner, 24 December)
+
+| Rod | Pokémon |
+|---|---|
+| OLD | GOLDEEN 10-20 (70%), REMORAID 10-20 (30%) |
+| GOOD | MARILL 25-30 (60%), PSYDUCK 25-30 (20%), SLOWPOKE 25-30 (20%) |
+| SUPER | AZUMARILL 40-44 (40%), GOLDUCK 40-44 (40%), SLOWBRO 40-44 (20%) |
 
 ## How fishing bites work
 

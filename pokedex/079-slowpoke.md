@@ -33,6 +33,7 @@
 | Route 10 | Grass | 17–20 | 20% |
 | Route 12 | Good Rod | 20–24 | 60% |
 | Route 13 | Good Rod | 20–24 | 60% |
+| Route 23 | Good Rod | 25–30 | 20% |
 | Route 9 | Grass | 17–20 | 20% |
 | Safari Zone Center | Surfing | 20–30 | 20% |
 | Safari Zone East | Surfing | 20–30 | 20% |

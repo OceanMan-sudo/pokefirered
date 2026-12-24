@@ -33,6 +33,7 @@
 | Cerulean City | Surfing | 32–36 | 20% |
 | Route 12 | Grass | 26–30 | 20% |
 | Route 13 | Grass | 24–28 | 20% |
+| Route 23 | Super Rod | 40–44 | 40% |
 | Route 23 | Surfing | 42–45 | 40% |
 | Route 24 | Super Rod | 30–35 | 40% |
 | Route 24 | Surfing | 32–36 | 20% |

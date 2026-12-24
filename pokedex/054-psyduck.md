@@ -50,7 +50,7 @@
 | One Island | Super Rod | 25–35 | 1% |
 | One Island Kindle Road | Super Rod | 25–35 | 1% |
 | One Island Treasure Beach | Super Rod | 25–35 | 1% |
-| Route 23 | Super Rod | 15–35 | 5% |
+| Route 23 | Good Rod | 25–30 | 20% |
 | Route 24 | Good Rod | 18–22 | 20% |
 | Route 24 | Surfing | 20–30 | 40% |
 | Route 25 | Good Rod | 18–22 | 20% |

@@ -53,8 +53,7 @@
 | Route 21 South | Old Rod | 15–20 | 30% |
 | Route 21 South | Surfing | 34–38 | 20% |
 | Route 22 | Good Rod | 20–24 | 20% |
-| Route 22 | Old Rod | 5 | 30% |
-| Route 23 | Old Rod | 5 | 30% |
+| Route 23 | Old Rod | 10–20 | 30% |
 | Route 24 | Old Rod | 10–15 | 30% |
 | Route 25 | Old Rod | 10–15 | 30% |
 | Route 4 | Old Rod | 10–15 | 30% |

@@ -28,6 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Route 23 | Super Rod | 40–44 | 20% |
 | Route 23 | Surfing | 44–46 | 15% |
 
 ## Level-up moves
