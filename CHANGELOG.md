@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **JANINE's side view (23 December, owner):** her eye is one pixel higher in the standing and walking side frames (`janine_side_eye` in `dev_scripts/fuchsia/make_gfx.py`). *Not yet tested.*
 - **Beaten trainers' position and Viridian's old man (23 December, owner):** JESSIE & JAMES, BUTCH & CASSIDY, JANINE and the unused LIN KUEI and SUB-ZERO pictures now slide back in to FireRed's usual spot (32 px right) like every other trainer, instead of being centred. The old man by the Viridian Gym has the owner's new line once GIOVANNI is beaten. Checked in an emulator. *Not yet tested.*
 - **Viridian Gym door, ROCKETs leaving, bosses switching (23 December, owner):** the gym can be entered with seven badges again (BUG-25, caused by the 17 December elevator doors); the gym's ROCKETs vanish with GIOVANNI after the win; bosses switch out when no attack would do 20% of your HP, as intended (BUG-24, was about 5%). Door and ROCKETs checked in an emulator. *Tested and working (owner, 23 December).*
 - **New ability SOLID ROCK (23 December, owner):** super effective hits on it do 3/4 damage. RHYHORN and RHYDON have it in place of RECKLESS (ROCK HEAD stays their second ability), GIOVANNI's gym RHYDON included. Measured in an emulator: 36 damage became 27; normal and resisted hits unchanged. *Tested and working (owner, 23 December).*

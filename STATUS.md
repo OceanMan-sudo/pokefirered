@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **JANINE side-view eye:** level with LEAF's, so left alone as he asked; offered moving it 1 px up (comparison sent 23 December).
+- **CLAIR side-view eye:** raise it 1 px like JANINE's (done 23 December)? Comparison sent; nothing changed yet.
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).

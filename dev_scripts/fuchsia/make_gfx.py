@@ -84,6 +84,24 @@ def person(src, name, merge=None, fw=16, fh=24):
     write_pal(os.path.join(ROOT, 'graphics/object_events/palettes/%s.pal' % name), pal)
 
 
+def janine_side_eye():
+    """JANINE's side-view eye one pixel higher (owner, 23 December 2026): the eye, the
+    brown pixel under it and the skin below move up in the standing and both walking
+    left frames (walking frames sit one pixel lower)."""
+    path = os.path.join(ROOT, 'graphics/object_events/pics/people/janine.png')
+    im = Image.open(path)
+    pal = im.getpalette()
+    index = lambda c: next(i for i in range(1, 16) if tuple(pal[i * 3:i * 3 + 3]) == c)
+    eye, under, skin = index((0, 0, 0)), index((120, 64, 64)), index((240, 192, 152))
+    for frame, y in ((2, 20), (7, 21), (8, 21)):
+        x = frame * 16 + 4
+        assert im.getpixel((x, y + 1)) == eye and im.getpixel((x, y + 2)) == under
+        im.putpixel((x, y), eye)
+        im.putpixel((x, y + 1), under)
+        im.putpixel((x, y + 2), skin)
+    im.save(path)
+
+
 # Girafarig colour -> npc_blue colour
 GIRAFARIG_MAP = {
     (0, 0, 0): (0, 0, 0),
@@ -187,6 +205,7 @@ if __name__ == '__main__':
     if 'janine' in steps:
         person('janine_overworld_2x.png', 'janine',
            {(247, 203, 177): (248, 216, 184), (109, 54, 54): (120, 64, 64)}, 14, 21)
+        janine_side_eye()
     person('safari_nephew_overworld_2x.png', 'safari_nephew')
     girafarig()
     shiny_charm()
