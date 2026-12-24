@@ -44,6 +44,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 | Saffron Battle House repeat prize | Stays a FRESH WATER, for flavour: the ¥100 fee buys rematches and EXP (owner, 22 December) |
 | Routes 19–21 trainer levels | Fine as they are (owner, 22 December) |
 | Repels | Infinite repels dropped. Prompt to use another when one runs out. Prices 10, 20, 30 |
+| QoL turned down | Faster EXP and HP bars (he likes the Gen 3 feel), swapping a catch into a full party (soft lock worry), item descriptions on pickup, simpler fishing, FLY from the TOWN MAP, poison stopping at 1 HP, move effectiveness in battle (owner, 23 December) |
 | Running | Run from the start (no shoes needed), allowed everywhere. Auto-run switchable, off at first |
 | Wild battles | Hold B as the wild Pokémon slides in to get an escape prompt (usual escape checks; a failed escape costs the turn) |
 | All 386 obtainable | Not required for version 1; some can wait |
@@ -283,6 +284,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] Move info box (23 December): in a battle's FIGHT menu press START; move the cursor; close with START or B; use a move with the box open. SELECT party swap: START menu > POKéMON, SELECT on one, SELECT on another.
 - [ ] LUGIA and HO-OH play MEWTWO's new song (23 December): debug menu, BATTLE > LEGENDARY.
 - [ ] Team swaps (22 December): Silph Co. 2F JERRY (KABUTOPS), Rock Tunnel 1F LENNY (OMANYTE, KABUTO, new defeat line). Needs a save where they aren't beaten yet.
 - [ ] Cinnabar follow-ups elsewhere (22 December): Cerulean's Battle House sign reads itself when you walk up into it; the VERMILION lab worker (3, 5) has his new line.

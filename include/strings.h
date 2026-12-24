@@ -229,7 +229,6 @@ extern const u8 gText_BattleSwitchWhich[];
 extern const u8 gText_MoveInterfaceDynamicColors[];
 extern const u8 gText_MoveInterfacePP[];
 extern const u8 gText_MoveInterfaceType[];
-extern const u8 gText_MoveInterfacePower[];
 extern const u8 gText_MoveInterfaceNoValue[];
 extern const u8 gText_LinkStandby[];
 extern const u8 gText_BattleMenu[];

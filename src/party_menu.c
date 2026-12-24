@@ -232,6 +232,7 @@ static s8 *GetCurrentPartySlotPtr(void);
 static u16 PartyMenuButtonHandler(s8 *slotPtr);
 static void HandleChooseMonSelection(u8 taskId, s8 *slotPtr);
 static void HandleChooseMonCancel(u8 taskId, s8 *slotPtr);
+static void HandleSwitchButton(u8 taskId, s8 *slotPtr);
 static void MoveCursorToConfirm(void);
 static bool8 IsSelectedMonNotEgg(u8 *slotPtr);
 static void TryTutorSelectedMon(u8 taskId);
@@ -1142,6 +1143,9 @@ void Task_HandleChooseMonInput(u8 taskId)
         case B_BUTTON: // also handles pressing A_BUTTON on Cancel
             HandleChooseMonCancel(taskId, slotPtr);
             break;
+        case SELECT_BUTTON: // SELECT on one Pokemon, then on another, swaps them
+            HandleSwitchButton(taskId, slotPtr);
+            break;
         case START_BUTTON:
             if (sPartyMenuInternal->chooseMultiple)
             {
@@ -1151,6 +1155,18 @@ void Task_HandleChooseMonInput(u8 taskId)
             break;
         }
     }
+}
+
+// Only where the usual SWITCH command is offered: the party screen opened from the field, not in battle,
+// while using or giving an item, or when a script asks for a Pokemon
+static void HandleSwitchButton(u8 taskId, s8 *slotPtr)
+{
+    if (gPartyMenu.menuType != PARTY_MENU_TYPE_FIELD || *slotPtr >= gPlayerPartyCount || gPlayerPartyCount < 2)
+        return;
+    if (gPartyMenu.action == PARTY_ACTION_SWITCH)
+        HandleChooseMonSelection(taskId, slotPtr);
+    else if (gPartyMenu.action == PARTY_ACTION_CHOOSE_MON)
+        CursorCB_Switch(taskId);
 }
 
 static s8 *GetCurrentPartySlotPtr(void)
@@ -1345,6 +1361,8 @@ static u16 PartyMenuButtonHandler(s8 *slotPtr)
     }
     if (JOY_NEW(START_BUTTON))
         return START_BUTTON;
+    if (JOY_NEW(SELECT_BUTTON))
+        return SELECT_BUTTON;
     if (movementDir)
     {
         UpdateCurrentPartySelection(slotPtr, movementDir);

@@ -7,6 +7,8 @@
 #include "link.h"
 #include "m4a.h"
 #include "party_menu.h"
+#include "pokemon_summary_screen.h"
+#include "menu.h"
 #include "pokeball.h"
 #include "strings.h"
 #include "pokemon_special_anim.h"
@@ -111,9 +113,12 @@ static void StartSendOutAnim(u8 battlerId, bool8 dontClearSubstituteBit);
 static void EndDrawPartyStatusSummary(void);
 
 static void MoveSelectionDisplaySplitIcon(void);
+static void OpenMoveInfoBox(void);
+static void UpdateMoveInfoBox(void);
+static void CloseMoveInfoBox(void);
 
 // START in the move menu switches the right-hand box between type and PP, and power and accuracy
-static EWRAM_DATA bool8 sShowMovePowerAccuracy = FALSE;
+static EWRAM_DATA u8 sMoveInfoWindow = 0; // the move info box's window ID + 1, or 0 while it is closed
 
 // R button on the action menu: throw the last ball used (wild battles only)
 static EWRAM_DATA u16 sLastBallItem = ITEM_NONE;
@@ -490,6 +495,7 @@ void HandleInputChooseMove(void)
         u8 moveTarget;
 
         PlaySE(SE_SELECT);
+        CloseMoveInfoBox();
         if (moveInfo->moves[gMoveSelectionCursor[gActiveBattler]] == MOVE_CURSE)
         {
             if (moveInfo->monType1 != TYPE_GHOST && moveInfo->monType2 != TYPE_GHOST)
@@ -545,6 +551,11 @@ void HandleInputChooseMove(void)
             gSprites[gBattlerSpriteIds[gMultiUsePlayerCursor]].callback = SpriteCB_ShowAsMoveTarget;
         }
     }
+    else if (JOY_NEW(B_BUTTON) && sMoveInfoWindow != 0)
+    {
+        PlaySE(SE_SELECT);
+        CloseMoveInfoBox();
+    }
     else if (JOY_NEW(B_BUTTON))
     {
         PlaySE(SE_SELECT);
@@ -563,6 +574,7 @@ void HandleInputChooseMove(void)
             MoveSelectionCreateCursorAt(gMoveSelectionCursor[gActiveBattler], 0);
             MoveSelectionDisplayPpNumber();
             MoveSelectionDisplayMoveType();
+            UpdateMoveInfoBox();
             BeginNormalPaletteFade(0xF0000, 0, 0, 0, RGB_WHITE);
         }
     }
@@ -577,6 +589,7 @@ void HandleInputChooseMove(void)
             MoveSelectionCreateCursorAt(gMoveSelectionCursor[gActiveBattler], 0);
             MoveSelectionDisplayPpNumber();
             MoveSelectionDisplayMoveType();
+            UpdateMoveInfoBox();
             BeginNormalPaletteFade(0xF0000, 0, 0, 0, RGB_WHITE);
         }
     }
@@ -590,6 +603,7 @@ void HandleInputChooseMove(void)
             MoveSelectionCreateCursorAt(gMoveSelectionCursor[gActiveBattler], 0);
             MoveSelectionDisplayPpNumber();
             MoveSelectionDisplayMoveType();
+            UpdateMoveInfoBox();
             BeginNormalPaletteFade(0xF0000, 0, 0, 0, RGB_WHITE);
         }
     }
@@ -604,20 +618,23 @@ void HandleInputChooseMove(void)
             MoveSelectionCreateCursorAt(gMoveSelectionCursor[gActiveBattler], 0);
             MoveSelectionDisplayPpNumber();
             MoveSelectionDisplayMoveType();
+            UpdateMoveInfoBox();
             BeginNormalPaletteFade(0xF0000, 0, 0, 0, RGB_WHITE);
         }
     }
     else if (JOY_NEW(START_BUTTON))
     {
         PlaySE(SE_SELECT);
-        sShowMovePowerAccuracy ^= TRUE;
-        MoveSelectionDisplayPpNumber();
-        MoveSelectionDisplayMoveType();
+        if (sMoveInfoWindow != 0)
+            CloseMoveInfoBox();
+        else
+            OpenMoveInfoBox();
     }
     else if (JOY_NEW(SELECT_BUTTON))
     {
         if (gNumberOfMovesToChoose > 1 && !(gBattleTypeFlags & BATTLE_TYPE_LINK))
         {
+            CloseMoveInfoBox();
             MoveSelectionCreateCursorAt(gMoveSelectionCursor[gActiveBattler], 29);
             if (gMoveSelectionCursor[gActiveBattler] != 0)
                 gMultiUsePlayerCursor = 0;
@@ -1444,25 +1461,6 @@ static void MoveSelectionDisplayPpNumber(void)
     if (gBattleBufferA[gActiveBattler][2] == TRUE) // check if we didn't want to display pp number
         return;
     moveInfo = (struct ChooseMoveStruct *)(&gBattleBufferA[gActiveBattler][4]);
-    if (sShowMovePowerAccuracy)
-    {
-        // Accuracy as a percentage, or --- for moves that never miss
-        u8 accuracy = gBattleMoves[moveInfo->moves[gMoveSelectionCursor[gActiveBattler]]].accuracy;
-
-        SetPpNumbersPaletteToFull();
-        if (accuracy == 0)
-        {
-            StringCopy(gDisplayedStringBattle, gText_MoveInterfaceNoValue);
-        }
-        else
-        {
-            txtPtr = ConvertIntToDecimalStringN(gDisplayedStringBattle, accuracy, STR_CONV_MODE_RIGHT_ALIGN, 3);
-            *txtPtr++ = CHAR_PERCENT;
-            *txtPtr = EOS;
-        }
-        BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_PP_REMAINING);
-        return;
-    }
     SetPpNumbersPaletteInMoveSelection();
     txtPtr = ConvertIntToDecimalStringN(gDisplayedStringBattle, moveInfo->currentPp[gMoveSelectionCursor[gActiveBattler]], STR_CONV_MODE_RIGHT_ALIGN, 2);
     *txtPtr = CHAR_SLASH;
@@ -1475,28 +1473,6 @@ static void MoveSelectionDisplayMoveType(void)
     u8 *txtPtr;
     struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleBufferA[gActiveBattler][4]);
 
-    if (sShowMovePowerAccuracy)
-    {
-        // Power, or --- for moves without a set power
-        u16 move = moveInfo->moves[gMoveSelectionCursor[gActiveBattler]];
-        u8 power = gBattleMoves[move].power;
-
-        if (move == MOVE_HIDDEN_POWER)
-            power = GetHiddenPowerPower(gActiveBattler);
-
-        txtPtr = StringCopy(gDisplayedStringBattle, gText_MoveInterfacePower);
-        *txtPtr++ = EXT_CTRL_CODE_BEGIN;
-        *txtPtr++ = 6;
-        *txtPtr++ = 1;
-        txtPtr = StringCopy(txtPtr, gText_MoveInterfaceDynamicColors);
-        if (power <= 1)
-            StringCopy(txtPtr, gText_MoveInterfaceNoValue);
-        else
-            ConvertIntToDecimalStringN(txtPtr, power, STR_CONV_MODE_LEFT_ALIGN, 3);
-        BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_MOVE_TYPE);
-        MoveSelectionDisplaySplitIcon();
-        return;
-    }
     txtPtr = StringCopy(gDisplayedStringBattle, gText_MoveInterfaceType);
     *txtPtr++ = EXT_CTRL_CODE_BEGIN;
     *txtPtr++ = 6;
@@ -2540,6 +2516,7 @@ static void PlayerHandleChooseMove(void)
 
 void InitMoveSelectionsVarsAndStrings(void)
 {
+    sMoveInfoWindow = 0;
     MoveSelectionDisplayMoveNames();
     gMultiUsePlayerCursor = 0xFF;
     MoveSelectionCreateCursorAt(gMoveSelectionCursor[gActiveBattler], 0);
@@ -2999,6 +2976,156 @@ static void MoveSelectionDisplaySplitIcon(void){
 	BlitBitmapToWindow(B_WIN_PSS_ICON, sSplitIcons_Gfx + 0x80 * moveCategory, 0, 0, 16, 16);
 	PutWindowTilemap(B_WIN_PSS_ICON);
 	CopyWindowToVram(B_WIN_PSS_ICON, 3);
+}
+
+// The move info box: START in the FIGHT menu shows the selected move's type, category, power, accuracy
+// and description in a box above the menu. It follows the cursor until START or B closes it.
+#define MOVE_INFO_TOP   48 // the FIGHT menu shows rows 40 to 59 of BG 0
+#define MOVE_INFO_WIDTH 28
+#define MOVE_INFO_LINES 5
+#define MOVE_INFO_TILES 0x090 // shared with B_WIN_MSG, which is off screen while choosing a move
+
+static const struct WindowTemplate sMoveInfoWindowTemplate = {
+    .bg = 0,
+    .tilemapLeft = 1,
+    .tilemapTop = MOVE_INFO_TOP,
+    .width = MOVE_INFO_WIDTH,
+    .height = MOVE_INFO_LINES,
+    .paletteNum = 5,
+    .baseBlock = MOVE_INFO_TILES
+};
+
+static const u8 sText_MoveInfoPhysical[] = _("PHYSICAL");
+static const u8 sText_MoveInfoSpecial[] = _("SPECIAL");
+static const u8 sText_MoveInfoStatus[] = _("STATUS");
+static const u8 sText_MoveInfoPower[] = _("POWER ");
+static const u8 sText_MoveInfoAccuracy[] = _("ACC. ");
+
+static const u8 *const sMoveInfoCategoryNames[] =
+{
+    sText_MoveInfoPhysical,
+    sText_MoveInfoSpecial,
+    sText_MoveInfoStatus
+};
+
+static const u8 sMoveInfoTextColor[] = {14, 13, 15}; // as the move names
+
+static void MoveInfoPrint(u8 fontId, const u8 *str, u8 x, u8 y)
+{
+    AddTextPrinterParameterized4(sMoveInfoWindow - 1, fontId, x, y, 0, 0, sMoveInfoTextColor, TEXT_SKIP_DRAW, str);
+}
+
+// Descriptions are broken into short lines for the summary screen. This breaks them again to fit the
+// box, and returns the number of lines.
+static u8 WrapMoveDescription(u8 *dest, const u8 *src, u8 fontId)
+{
+    u8 *lastSpace = NULL;
+    u8 *lineStart = dest;
+    u8 lines = 1;
+
+    while (1)
+    {
+        u8 c = *src++;
+
+        if (c == CHAR_NEWLINE)
+            c = CHAR_SPACE;
+        if (c == CHAR_SPACE || c == EOS)
+        {
+            *dest = EOS;
+            if (lastSpace != NULL && GetStringWidth(fontId, lineStart, 0) > MOVE_INFO_WIDTH * 8 - 3)
+            {
+                *lastSpace = CHAR_NEWLINE;
+                lineStart = lastSpace + 1;
+                lines++;
+            }
+            lastSpace = dest;
+        }
+        *dest++ = c;
+        if (c == EOS)
+            return lines;
+    }
+}
+
+static void UpdateMoveInfoBox(void)
+{
+    struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleBufferA[gActiveBattler][4]);
+    u16 move = moveInfo->moves[gMoveSelectionCursor[gActiveBattler]];
+    u8 type = gBattleMoves[move].type;
+    u8 power = gBattleMoves[move].power;
+    u8 fontId = FONT_NORMAL;
+    u8 *txtPtr;
+
+    if (sMoveInfoWindow == 0 || move == MOVE_NONE)
+        return;
+    if (move == MOVE_HIDDEN_POWER)
+    {
+        type = GetHiddenPowerType(gActiveBattler);
+        power = GetHiddenPowerPower(gActiveBattler);
+    }
+
+    FillWindowPixelBuffer(sMoveInfoWindow - 1, PIXEL_FILL(14));
+    MoveInfoPrint(FONT_NORMAL, gTypeNames[type], 2, 0);
+    MoveInfoPrint(FONT_NORMAL, sMoveInfoCategoryNames[gBattleMoves[move].category], 56, 0);
+
+    txtPtr = StringCopy(gDisplayedStringBattle, sText_MoveInfoPower);
+    if (power <= 1)
+        StringCopy(txtPtr, gText_MoveInterfaceNoValue);
+    else
+        ConvertIntToDecimalStringN(txtPtr, power, STR_CONV_MODE_LEFT_ALIGN, 3);
+    MoveInfoPrint(FONT_NORMAL, gDisplayedStringBattle, 111, 0);
+
+    txtPtr = StringCopy(gDisplayedStringBattle, sText_MoveInfoAccuracy);
+    if (gBattleMoves[move].accuracy == 0)
+    {
+        StringCopy(txtPtr, gText_MoveInterfaceNoValue);
+    }
+    else
+    {
+        txtPtr = ConvertIntToDecimalStringN(txtPtr, gBattleMoves[move].accuracy, STR_CONV_MODE_LEFT_ALIGN, 3);
+        *txtPtr++ = CHAR_PERCENT;
+        *txtPtr = EOS;
+    }
+    MoveInfoPrint(FONT_NORMAL, gDisplayedStringBattle, 172, 0);
+
+    if (WrapMoveDescription(gDisplayedStringBattle, gMoveDescriptionPointers[move - 1], FONT_NORMAL) > 2)
+    {
+        fontId = FONT_SMALL;
+        WrapMoveDescription(gDisplayedStringBattle, gMoveDescriptionPointers[move - 1], FONT_SMALL);
+    }
+    txtPtr = gDisplayedStringBattle;
+    while (*txtPtr != CHAR_NEWLINE && *txtPtr != EOS)
+        txtPtr++;
+    if (*txtPtr == CHAR_NEWLINE)
+    {
+        *txtPtr = EOS;
+        MoveInfoPrint(fontId, txtPtr + 1, 2, 26);
+    }
+    MoveInfoPrint(fontId, gDisplayedStringBattle, 2, 13);
+    CopyWindowToVram(sMoveInfoWindow - 1, COPYWIN_GFX);
+}
+
+static void OpenMoveInfoBox(void)
+{
+    u32 windowId = AddWindow(&sMoveInfoWindowTemplate);
+
+    if (windowId == WINDOW_NONE)
+        return;
+    sMoveInfoWindow = windowId + 1;
+    HandleBattleWindow(0, MOVE_INFO_TOP - 1, 29, MOVE_INFO_TOP + MOVE_INFO_LINES, 0);
+    UpdateMoveInfoBox();
+    PutWindowTilemap(windowId);
+    CopyBgTilemapBufferToVram(0);
+}
+
+static void CloseMoveInfoBox(void)
+{
+    if (sMoveInfoWindow == 0)
+        return;
+    HandleBattleWindow(0, MOVE_INFO_TOP - 1, 29, MOVE_INFO_TOP + MOVE_INFO_LINES, WINDOW_CLEAR);
+    CopyBgTilemapBufferToVram(0);
+    RemoveWindow(sMoveInfoWindow - 1);
+    sMoveInfoWindow = 0;
+    CopyWindowToVram(B_WIN_MSG, COPYWIN_GFX); // the box borrowed its tiles
 }
 
 static void PreviewDeterminativeMoveTargets(void)

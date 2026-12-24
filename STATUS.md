@@ -6,7 +6,7 @@
 
 | Item | State |
 |---|---|
-| Current focus | **QoL additions** (owner, 23 December: under way, before GIOVANNI). **BATTLE INTRO** option done and tested. **TM Case party icons** done and tested. **Music**: six new songs done and tested ([list](docs/owner_notes/2026-12-23_custom_music.md#owners-picks-23-december)). He has more to discuss, one at a time, including custom music ([what to know about adding MIDIs](docs/owner_notes/2026-12-23_custom_music.md)). Then the **Viridian Gym**. The save is on the Sevii Islands, after LOSTELLE's rescue (7 badges, cap 55). Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
+| Current focus | **QoL additions** (owner, 23 December: under way, before GIOVANNI). **BATTLE INTRO** option done and tested. **TM Case party icons** done and tested. **Move info box** (START in the FIGHT menu) and **SELECT party swap** built, to test ([steps](TODO.md#waiting-to-be-tested)). **Music**: six new songs done and tested ([list](docs/owner_notes/2026-12-23_custom_music.md#owners-picks-23-december)). He has more to discuss, one at a time, including custom music ([what to know about adding MIDIs](docs/owner_notes/2026-12-23_custom_music.md)). Then the **Viridian Gym**. The save is on the Sevii Islands, after LOSTELLE's rescue (7 badges, cap 55). Order of play: [TODO](TODO.md#next-up-version-1-in-play-order). |
 | Owner's team | Around **level 47–48** after Cinnabar (owner, 22 December). Use this for test teams and difficulty, and don't assume lower levels because he hasn't sent an update; ask if it matters |
 | Reminders | Owner's 13 reminders before 1.0 (Jessie & James at Mt. Moon and S.S. ANNE, Butch and Cassidy, TVs, name rater, berry houses and more): [TODO.md](TODO.md#owners-reminders-before-10-20-december) |
 | Next step | Ask for his next QoL idea, say how big each idea is and what it conflicts with, and build only what he approves. Options page 2 is full: the next new option needs a third page. Older retests still open: POWER GEM learners and the quiet mimes, DIVE BALL, AUTO FAST SURF, TRICK and TAILWIND in the prize room, the Shadow Claw tutor ([steps](TODO.md#waiting-to-be-tested)), and the pre-GIOVANNI Silph Co. check. |
@@ -31,7 +31,6 @@
 
 ## Suggested and not yet answered
 
-- **QoL ideas** (23 December, he asked for some that keep FireRed's feel): swap a catch into a full party, faster EXP and HP bars, SELECT to reorder the party, item descriptions on first pickup, simpler fishing, FLY from the TOWN MAP, poison stops at 1 HP outside battle. Borderline: move effectiveness in the FIGHT menu.
 
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 - Pewter Museum: Steven Stone is a post-game reminder in TODO.md (the old helper-NPC home suggestion is out of date: the helpers all have homes now).
