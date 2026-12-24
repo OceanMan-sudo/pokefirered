@@ -21,15 +21,21 @@ Text_DoubleEdgeTaught::
     .string "Take a run at them and knock 'em\n"
     .string "out!$"
 
-VictoryRoad_3F_Text_GeorgeIntro::
-    .string "I heard rumors of a child prodigy.$"
+VictoryRoad_3F_Text_CoreyIntro::
+    .string "I've battled in so many places to\n"
+    .string "stand here today.\p"
+    .string "VENUSAUR and I won't stop now!$"
 
-VictoryRoad_3F_Text_GeorgeDefeat::
-    .string "The rumors were true!$"
+VictoryRoad_3F_Text_CoreyDefeat::
+    .string "We gave it everything we had.$"
 
-VictoryRoad_3F_Text_GeorgePostBattle::
-    .string "So, it was you who beat GIOVANNI\n"
-    .string "of TEAM ROCKET?$"
+VictoryRoad_3F_Text_CoreyPostBattle::
+    .string "When I started out, all I wanted\n"
+    .string "was to be the best.\p"
+    .string "Now I think of the friends I made\n"
+    .string "along the way.\p"
+    .string "That's what I'll carry with me\n"
+    .string "into the LEAGUE.$"
 
 VictoryRoad_3F_Text_AlexaIntro::
     .string "TRAINERS live to seek stronger\n"
@@ -43,27 +49,35 @@ VictoryRoad_3F_Text_AlexaPostBattle::
     .string "By fighting tough battles, you get\n"
     .string "stronger.$"
 
-VictoryRoad_3F_Text_CarolineIntro::
-    .string "I'll show you just how good you\n"
-    .string "are. Not!$"
+VictoryRoad_3F_Text_NeeshaIntro::
+    .string "I can almost see the end of the\n"
+    .string "road from here.\p"
+    .string "Let's find out which of us is\n"
+    .string "ready to reach it!$"
 
-VictoryRoad_3F_Text_CarolineDefeat::
-    .string "I'm furious!$"
+VictoryRoad_3F_Text_NeeshaDefeat::
+    .string "You're ready. I can feel it.$"
 
-VictoryRoad_3F_Text_CarolinePostBattle::
-    .string "You showed me just how good\n"
-    .string "I was…$"
+VictoryRoad_3F_Text_NeeshaPostBattle::
+    .string "It feels like yesterday that I\n"
+    .string "met my very first POKéMON.\p"
+    .string "BLASTOISE was so small then. Now\n"
+    .string "we're at the LEAGUE's doorstep.\p"
+    .string "Go on. Finish your adventure.$"
 
-VictoryRoad_3F_Text_ColbyIntro::
-    .string "Only the chosen can pass here!$"
+VictoryRoad_3F_Text_FergusIntro::
+    .string "I once crossed a raging storm at\n"
+    .string "sea for the chance to battle.\p"
+    .string "This cave won't stop me, either!$"
 
-VictoryRoad_3F_Text_ColbyDefeat::
-    .string "I don't believe it!$"
+VictoryRoad_3F_Text_FergusDefeat::
+    .string "You're stronger than any storm!$"
 
-VictoryRoad_3F_Text_ColbyPostBattle::
-    .string "All TRAINERS here are headed to\n"
-    .string "the POKéMON LEAGUE.\p"
-    .string "Don't let down your guard.$"
+VictoryRoad_3F_Text_FergusPostBattle::
+    .string "My POKéMON and I have been through\n"
+    .string "rough waters together.\p"
+    .string "Whatever happens at the LEAGUE,\n"
+    .string "I'm glad we made it this far.$"
 
 VictoryRoad_3F_Text_RayIntro::
     .string "RAY: Together, the two of us are\n"

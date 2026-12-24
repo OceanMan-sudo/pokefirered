@@ -55,18 +55,18 @@ VictoryRoad_2F_EventScript_FloorSwitch2AlreadyPressed::
 	end
 
 VictoryRoad_2F_EventScript_Dawson::
-	trainerbattle_single TRAINER_POKEMANIAC_DAWSON, VictoryRoad_2F_Text_DawsonIntro, VictoryRoad_2F_Text_DawsonDefeat
+	trainerbattle_single TRAINER_EXPERT_DAWSON, VictoryRoad_2F_Text_DawsonIntro, VictoryRoad_2F_Text_DawsonDefeat
 	msgbox VictoryRoad_2F_Text_DawsonPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-VictoryRoad_2F_EventScript_Daisuke::
-	trainerbattle_single TRAINER_BLACK_BELT_DAISUKE, VictoryRoad_2F_Text_DaisukeIntro, VictoryRoad_2F_Text_DaisukeDefeat
-	msgbox VictoryRoad_2F_Text_DaisukePostBattle, MSGBOX_AUTOCLOSE
+VictoryRoad_2F_EventScript_Chris::
+	trainerbattle_double TRAINER_PSYCHIC_CHRIS, VictoryRoad_2F_Text_ChrisIntro, VictoryRoad_2F_Text_ChrisDefeat, VictoryRoad_2F_Text_ChrisNotEnoughMons
+	msgbox VictoryRoad_2F_Text_ChrisPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-VictoryRoad_2F_EventScript_Nelson::
-	trainerbattle_single TRAINER_JUGGLER_NELSON, VictoryRoad_2F_Text_NelsonIntro, VictoryRoad_2F_Text_NelsonDefeat
-	msgbox VictoryRoad_2F_Text_NelsonPostBattle, MSGBOX_AUTOCLOSE
+VictoryRoad_2F_EventScript_Nancy::
+	trainerbattle_single TRAINER_PKMN_RANGER_NANCY, VictoryRoad_2F_Text_NancyIntro, VictoryRoad_2F_Text_NancyDefeat
+	msgbox VictoryRoad_2F_Text_NancyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 VictoryRoad_2F_EventScript_Gregory::
@@ -75,6 +75,6 @@ VictoryRoad_2F_EventScript_Gregory::
 	end
 
 VictoryRoad_2F_EventScript_Vincent::
-	trainerbattle_single TRAINER_TAMER_VINCENT, VictoryRoad_2F_Text_VincentIntro, VictoryRoad_2F_Text_VincentDefeat
+	trainerbattle_single TRAINER_EXPERT_VINCENT, VictoryRoad_2F_Text_VincentIntro, VictoryRoad_2F_Text_VincentDefeat
 	msgbox VictoryRoad_2F_Text_VincentPostBattle, MSGBOX_AUTOCLOSE
 	end

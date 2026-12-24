@@ -1,6 +1,6 @@
 # Route 23 and Victory Road
 
-Status: **wild tables approved with his changes and put in the game 23 December 2026; not tested yet.** Items swapped the same day; trainers next.
+Status: **wild tables approved with his changes and put in the game 23 December 2026; not tested yet.** Items swapped and trainers redone the same day (also untested).
 
 Owner's rules: no Gen 3 Pokémon; no AMPHAROS, PIDGEOT, MACHAMP, CROBAT or DRAGONAIR here; GRAVELER instead of GOLEM; rod tables stay as they were.
 Slots are in `wild_encounters.json` order.
@@ -92,3 +92,49 @@ Slots are in `wild_encounters.json` order.
 | 3F (12, 9) | TM50 OVERHEAT (also on Mt. Ember) | NUGGET |
 
 The rest, and all hidden items, stay FireRed's. The balls keep their save flags (renamed).
+
+## Trainers
+
+Teams, names and classes are the owner's; moves and the new lines for the seven replaced or renamed trainers were written by Claude (his brief: reflective, nothing snarky or comic). COREY, FERGUS and NEESHA carry the teams of the first film's trainers. None has a VS SEEKER rematch. Overworld stand-ins: OLD_MAN_1 for the EXPERTs (no EXPERT sprite yet, see TODO), PICNICKER for NANCY and COOLTRAINER_M for CHRIS (as RANGERs and PSYCHICs elsewhere).
+
+| Trainer | Pokémon | Moves |
+|---|---|---|
+| 1F COOLTRAINER NAOMI, 1 HYPER POTION | Flareon 51 | Flamethrower, Crunch, Quick Attack, Will O Wisp |
+|  | Rapidash 51 | Flare Blitz, Megahorn, Bounce, Poison Jab |
+|  | Ninetales 51 (second ability) | Flamethrower, Solar Beam, Extrasensory, Confuse Ray |
+| 1F COOLTRAINER ROLANDO, 1 HYPER POTION | Croconaw 50 | Waterfall, Ice Punch, Crunch, Superpower |
+|  | Bayleef 50 | Giga Drain, Body Slam, Reflect, Poison Powder |
+|  | Quilava 50 | Flamethrower, Extrasensory, Swift, Will O Wisp |
+|  | Typhlosion 50 | Flamethrower, Earthquake, Thunder Punch, Extrasensory |
+| 2F EXPERT DAWSON (was POKéMANIAC) | Magcargo 50 | Flamethrower, Scorch Sand, Power Gem, Recover |
+|  | Dratini 50 | Dragon Pulse, Thunderbolt, Ice Beam, Thunder Wave |
+|  | Charmeleon 50 | Flamethrower, Slash, Dragon Claw, Smokescreen |
+|  | Misdreavus 50 | Shadow Ball, Power Gem, Confuse Ray, Pain Split |
+|  | Lickitung 50 | Body Slam, Knock Off, Earthquake, Amnesia |
+| 2F PSYCHIC CHRIS, double battle (was BLACK BELT DAISUKE) | Slowbro 51 | Psychic, Surf, Yawn, Slack Off |
+|  | Slowking 51 | Nasty Plot, Psychic, Ice Beam, Water Pulse |
+| 2F RANGER NANCY (was JUGGLER NELSON) | Espeon 51 | Psychic, Signal Beam, Dazzle Gleam, Calm Mind |
+|  | Umbreon 51 | Dark Pulse, Confuse Ray, Toxic, Wish |
+| 2F JUGGLER GREGORY | Mr Mime 52 | Psychic, Dazzle Gleam, Thunderbolt, Encore |
+| 2F EXPERT VINCENT (was TAMER) | Murkrow 51 | Drill Peck, Night Slash, Steel Wing, Taunt |
+|  | Scizor 51 (second ability) | Bullet Punch, X Scissor, Wing Attack, Swords Dance |
+| 3F COOLTRAINER COREY (was GEORGE), 1 HYPER POTION | Sandslash 49 | Earthquake, X Scissor, Night Slash, Rock Tomb |
+|  | Hitmonlee 49 (second ability) | Hi Jump Kick, Mega Kick, Poison Jab, Rock Tomb |
+|  | Scyther 49 (second ability) | X Scissor, Wing Attack, Quick Attack, Swords Dance |
+|  | Pidgeot 49 | Air Slash, Steel Wing, Quick Attack, Roost |
+|  | Venusaur 49 | Giga Drain, Sludge Bomb, Sleep Powder, Leech Seed |
+| 3F COOLTRAINER FERGUS (was COLBY), 1 HYPER POTION | Gyarados 49 | Waterfall, Crunch, Earthquake, Thunder Wave |
+|  | Seadra 49 (second ability) | Surf, Ice Beam, Dragon Breath, Focus Energy |
+|  | Nidoqueen 49 (second ability) | Earthquake, Poison Jab, Ice Beam, Crunch |
+|  | Golduck 49 | Surf, Psychic, Ice Beam, Hypnosis |
+|  | Vaporeon 49 | Muddy Water, Aurora Beam, Acid Armor, Wish |
+| 3F COOLTRAINER NEESHA (was CAROLINE), 1 HYPER POTION | Vileplume 49 | Giga Drain, Sludge Bomb, Stun Spore, Moonlight |
+|  | Dewgong 49 | Ice Beam, Surf, Signal Beam, Fake Out |
+|  | Wigglytuff 49 | Moonblast, Hyper Voice, Flamethrower, Sing |
+|  | Ninetales 49 | Flamethrower, Extrasensory, Shadow Ball, Confuse Ray |
+|  | Blastoise 49 | Surf, Ice Beam, Aura Sphere, Flash Cannon |
+| 3F COOLTRAINER ALEXA, 1 FULL RESTORE | Tentacruel 50 | Sludge Bomb, Muddy Water, Giga Drain, Barrier |
+|  | Rhydon 50 | Earthquake, Rock Slide, Poison Jab, Scary Face |
+|  | Steelix 50 | Iron Head, Earthquake, Rock Tomb, Curse |
+| 3F COOL COUPLE RAY & TYRA, double battle | Nidoqueen 53 (second ability) | Earth Power, Ice Beam, Sludge Bomb, Superpower |
+|  | Nidoking 53 (second ability) | Earth Power, Megahorn, Poison Jab, Thunderbolt |

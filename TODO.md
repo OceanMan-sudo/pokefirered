@@ -199,7 +199,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
 | Route 23 | Wild tables redone 23 December (grass and surf), Lv 42–48 | ☐ | ☐ | — |
-| Victory Road | Teams changed 0/12, Lv 40–48; wild tables redone 3/3 (23 December), Lv 45–50; items swapped 23 December (THICK CLUB, PP MAX, NUGGET) | ☐ | ☐ | ☐ |
+| Victory Road | Teams redone 12/12 (23 December), Lv 49–53; wild tables redone 3/3 (23 December), Lv 45–50; items swapped 23 December (THICK CLUB, PP MAX, NUGGET) | ☐ | ☐ | ☐ |
 | Indigo Plateau and League | Teams changed 0/8, Lv 51–72 (includes rematch teams); Champion fight | ☐ | — | ☐ |
 
 ### Part 8: after the Champion
@@ -275,7 +275,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Replace the post-game Rocket quest** | Owner, 22 December: remove the Rockets from the post-game entirely; a different quest follows the same beats (story not chosen yet). Rockets are on Mt. Ember (RUBY), Icefall Cave, Five Island Meadow, the Rocket Warehouse and Outcast Island. The new quest must still give RUBY and SAPPHIRE, or whatever replaces them: CELIO's Hoenn link and the wonder trade's third tier depend on that mission |
 | **One Island and Mt. Ember rematch teams** | The post-Champion ones still use the old species ([list](docs/owner_notes/2026-12-22_sevii_islands.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
-| **Overworld sprites** | EXPERT M/F (Emerald); BREEDER needs a sheet from the owner (Emerald has none) |
+| **Overworld sprites** | EXPERT M/F (Emerald; Victory Road 2F's DAWSON and VINCENT use an old man until then); BREEDER needs a sheet from the owner (Emerald has none) |
 | Day/night | Moved into version 1: item 8 of [Next up](#next-up-version-1-in-play-order) ([notes](docs/owner_notes/2026-12-23_day_night.md)) |
 | Battle Frontier | Hard. Would have to be ported from Emerald |
 | LeafGreen | After FireRed |
