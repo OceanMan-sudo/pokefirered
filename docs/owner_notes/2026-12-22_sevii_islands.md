@@ -98,7 +98,7 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 
 ## New NPCs (owner placed them; lines approved and built 22 December, to test)
 
-EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears after the Champion (`FLAG_HIDE_POSTGAME_GOSSIPERS`).
+EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT is there from the start since 24 December (was after the Champion).
 
 - **BEAUTY, Ember Spa (18, 18):** "The EMBER SPA is a favorite among visitors! / Even folks who aren't particularly fond of the SEVII ISLANDS seem to love it here. / I suppose everyone enjoys a good soak in a hot spring!"
 - **SLOWPOKE, Ember Spa (19, 18):** cry, "SLOWPOKE: Slooow…", then "SLOWPOKE is enjoying its spa session."
