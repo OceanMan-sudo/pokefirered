@@ -52,7 +52,6 @@
 | Six Island Outcast Island | Good Rod | 5–15 | 20% |
 | Six Island Ruin Valley | Good Rod | 5–15 | 20% |
 | Six Island Water Path | Good Rod | 5–15 | 20% |
-| Three Island Berry Forest | Good Rod | 5–15 | 20% |
 
 - Gift: Route 4 Pokémon Center 1F, level 5
 

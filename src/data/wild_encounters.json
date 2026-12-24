@@ -9168,29 +9168,29 @@
             "encounter_rate": 2,
             "mons": [
               {
-                "min_level": 37,
-                "max_level": 38,
+                "min_level": 20,
+                "max_level": 30,
+                "species": "SPECIES_YANMA"
+              },
+              {
+                "min_level": 20,
+                "max_level": 30,
+                "species": "SPECIES_YANMA"
+              },
+              {
+                "min_level": 20,
+                "max_level": 30,
                 "species": "SPECIES_PSYDUCK"
               },
               {
-                "min_level": 38,
-                "max_level": 39,
+                "min_level": 20,
+                "max_level": 30,
                 "species": "SPECIES_PSYDUCK"
               },
               {
-                "min_level": 39,
-                "max_level": 40,
+                "min_level": 20,
+                "max_level": 30,
                 "species": "SPECIES_PSYDUCK"
-              },
-              {
-                "min_level": 39,
-                "max_level": 41,
-                "species": "SPECIES_GOLDUCK"
-              },
-              {
-                "min_level": 42,
-                "max_level": 42,
-                "species": "SPECIES_GOLDUCK"
               }
             ]
           },
@@ -9198,54 +9198,54 @@
             "encounter_rate": 20,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 15,
+                "max_level": 20,
                 "species": "SPECIES_GOLDEEN"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 15,
+                "max_level": 20,
                 "species": "SPECIES_REMORAID"
               },
               {
-                "min_level": 5,
-                "max_level": 15,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 5,
-                "max_level": 15,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 5,
-                "max_level": 15,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 25,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 20,
-                "max_level": 30,
-                "species": "SPECIES_SEAKING"
-              },
-              {
-                "min_level": 15,
-                "max_level": 25,
-                "species": "SPECIES_GYARADOS"
-              },
-              {
-                "min_level": 15,
-                "max_level": 25,
+                "min_level": 28,
+                "max_level": 33,
                 "species": "SPECIES_PSYDUCK"
               },
               {
-                "min_level": 25,
+                "min_level": 28,
+                "max_level": 33,
+                "species": "SPECIES_PSYDUCK"
+              },
+              {
+                "min_level": 30,
                 "max_level": 35,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_PINECO"
+              },
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_GOLDUCK"
+              },
+              {
+                "min_level": 37,
+                "max_level": 41,
+                "species": "SPECIES_PINECO"
+              },
+              {
+                "min_level": 40,
+                "max_level": 43,
+                "species": "SPECIES_FORRETRESS"
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_FORRETRESS"
               }
             ]
           }

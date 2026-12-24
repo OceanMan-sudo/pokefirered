@@ -49,7 +49,6 @@
 | Safari Zone West | Good Rod | 20–30 | 20% |
 | Six Island Ruin Valley | Good Rod | 5–15 | 60% |
 | Six Island Ruin Valley | Super Rod | 15–25 | 40% |
-| Three Island Berry Forest | Good Rod | 5–15 | 20% |
 | Viridian City | Old Rod | 5–10 | 70% |
 | Viridian City | Surfing | 20–25 | 40% |
 

@@ -43,7 +43,6 @@
 | Safari Zone North | Surfing | 30–35 | 5% |
 | Safari Zone West | Super Rod | 25–35 | 40% |
 | Safari Zone West | Surfing | 30–35 | 5% |
-| Three Island Berry Forest | Super Rod | 20–30 | 40% |
 | Viridian City | Super Rod | 34–40 | 5% |
 
 ## Level-up moves

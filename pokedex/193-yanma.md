@@ -32,6 +32,7 @@ Does not evolve.
 | Route 13 | Grass | 25–29 | 20% |
 | Safari Zone Center | Grass | 31 | 5% |
 | Six Island Ruin Valley | Grass | 18 | 10% |
+| Three Island Berry Forest | Surfing | 20–30 | 60% |
 
 ## Level-up moves
 

@@ -65,7 +65,7 @@
 | Six Island Outcast Island | Old Rod | 5 | 30% |
 | Six Island Ruin Valley | Old Rod | 5 | 30% |
 | Six Island Water Path | Old Rod | 5 | 30% |
-| Three Island Berry Forest | Old Rod | 5 | 30% |
+| Three Island Berry Forest | Old Rod | 15–20 | 30% |
 | Three Island Bond Bridge | Old Rod | 15–20 | 30% |
 | Two Island Cape Brink | Old Rod | 15–20 | 30% |
 | Vermilion City | Old Rod | 12–17 | 30% |

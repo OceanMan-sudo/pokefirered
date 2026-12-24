@@ -71,9 +71,7 @@
 | Six Island Ruin Valley | Good Rod | 5–15 | 20% |
 | Six Island Ruin Valley | Old Rod | 5 | 70% |
 | Six Island Water Path | Old Rod | 5 | 70% |
-| Three Island Berry Forest | Good Rod | 5–15 | 60% |
-| Three Island Berry Forest | Old Rod | 5 | 70% |
-| Three Island Berry Forest | Super Rod | 15–25 | 40% |
+| Three Island Berry Forest | Old Rod | 15–20 | 70% |
 | Three Island Bond Bridge | Old Rod | 15–20 | 70% |
 | Two Island Cape Brink | Old Rod | 15–20 | 70% |
 | Vermilion City | Old Rod | 12–15 | 70% |
