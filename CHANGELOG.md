@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Victory Road items (23 December, owner, [notes](docs/owner_notes/2026-12-23_route23_victory_road.md)):** 2F GUARD SPEC. is now a THICK CLUB (its first place in the game), 2F TM37 SANDSTORM a PP MAX, 3F TM50 OVERHEAT a NUGGET.
 - **Route 23 and Victory Road wild tables (23 December, owner, [notes](docs/owner_notes/2026-12-23_route23_victory_road.md)):** new grass and surf tables for Route 23 (Lv 42–48) and new tables for Victory Road 1F–3F (Lv 45–50); BAGON and SHELGON are gone. Rods unchanged.
 - **JANINE's and CLAIR's side views (23 December, owner):** their eyes are one pixel higher in the standing and walking side frames (JANINE: `janine_side_eye` in `dev_scripts/fuchsia/make_gfx.py`; CLAIR: end of `dev_scripts/clair/make_gfx.py`). *Not yet tested.*
 - **Beaten trainers' position and Viridian's old man (23 December, owner):** JESSIE & JAMES, BUTCH & CASSIDY, JANINE and the unused LIN KUEI and SUB-ZERO pictures now slide back in to FireRed's usual spot (32 px right) like every other trainer, instead of being centred. The old man by the Viridian Gym has the owner's new line once GIOVANNI is beaten. Checked in an emulator. *Not yet tested.*

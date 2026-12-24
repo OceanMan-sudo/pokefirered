@@ -1,6 +1,6 @@
 # Route 23 and Victory Road
 
-Status: **wild tables approved with his changes and put in the game 23 December 2026; not tested yet.** Items next, then trainers.
+Status: **wild tables approved with his changes and put in the game 23 December 2026; not tested yet.** Items swapped the same day; trainers next.
 
 Owner's rules: no Gen 3 Pokémon; no AMPHAROS, PIDGEOT, MACHAMP, CROBAT or DRAGONAIR here; GRAVELER instead of GOLEM; rod tables stay as they were.
 Slots are in `wild_encounters.json` order.
@@ -82,3 +82,13 @@ Slots are in `wild_encounters.json` order.
 | 10 | 4% | GRAVELER 48 |
 | 11 | 1% | PUPITAR 49 |
 | 12 | 1% | GRAVELER 50 |
+
+## Items
+
+| Ball | Was | Now |
+|---|---|---|
+| 2F (17, 6) | GUARD SPEC. | THICK CLUB |
+| 2F (14, 13) | TM37 SANDSTORM (also in Rock Tunnel) | PP MAX |
+| 3F (12, 9) | TM50 OVERHEAT (also on Mt. Ember) | NUGGET |
+
+The rest, and all hidden items, stay FireRed's. The balls keep their save flags (renamed).

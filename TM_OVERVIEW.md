@@ -40,7 +40,7 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) | SHOCK WAVE | Vermilion City Gym (given or found (script)) |
 | TM35 | FLAMETHROWER | Cinnabar Island Legends House (given or found (script)) | FLAMETHROWER | Celadon City Game Corner Prize Room (Game Corner prize) |
 | TM36 | SLUDGE BOMB | Safari Zone East (item ball) | SLUDGE BOMB | Five Island Rocket Warehouse (item ball) |
-| TM37 | SANDSTORM | Rock Tunnel 1F (item ball); Victory Road 2F (item ball) | SANDSTORM | Victory Road 2F (item ball) |
+| TM37 | SANDSTORM | Rock Tunnel 1F (item ball) | SANDSTORM | Victory Road 2F (item ball) |
 | TM38 | FIRE BLAST | Cinnabar Island Gym (given or found (script)) | FIRE BLAST | Cinnabar Island Gym (given or found (script)) |
 | TM39 | ROCK TOMB | Pewter City Gym (given or found (script)) | ROCK TOMB | Pewter City Gym (given or found (script)) |
 | TM40 | AERIAL ACE | Route 9 (item ball) | AERIAL ACE | Route 9 (item ball) |
@@ -53,4 +53,4 @@ Made by `python3 dev_scripts/item_locations.py` together with ITEMS.md. Do not e
 | TM47 | STEEL WING | Safari Zone North (item ball) | STEEL WING | Safari Zone North (item ball) |
 | TM48 | X SCISSOR | Route 15 (given or found (script)) | SKILL SWAP | Route 12 (item ball) |
 | TM49 | DARK PULSE | Rocket Hideout B4F (item ball) | SNATCH | Rocket Hideout B4F (item ball) |
-| TM50 | OVERHEAT | Mt Ember Exterior (item ball); Victory Road 3F (item ball) | OVERHEAT | Victory Road 3F (item ball) |
+| TM50 | OVERHEAT | Mt Ember Exterior (item ball) | OVERHEAT | Victory Road 3F (item ball) |

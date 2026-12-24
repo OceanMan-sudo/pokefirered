@@ -357,8 +357,8 @@ VictoryRoad_1F_EventScript_ItemTM02::
 	finditem ITEM_TM02
 	end
 
-VictoryRoad_2F_EventScript_ItemGuardSpec::
-	finditem ITEM_GUARD_SPEC
+VictoryRoad_2F_EventScript_ItemThickClub::
+	finditem ITEM_THICK_CLUB
 	end
 
 VictoryRoad_2F_EventScript_ItemTM07::
@@ -369,16 +369,16 @@ VictoryRoad_2F_EventScript_ItemFullHeal::
 	finditem ITEM_FULL_HEAL
 	end
 
-VictoryRoad_2F_EventScript_ItemTM37::
-	finditem ITEM_TM37
+VictoryRoad_2F_EventScript_ItemPPMax::
+	finditem ITEM_PP_MAX
 	end
 
 VictoryRoad_3F_EventScript_ItemMaxRevive::
 	finditem ITEM_MAX_REVIVE
 	end
 
-VictoryRoad_3F_EventScript_ItemTM50::
-	finditem ITEM_TM50
+VictoryRoad_3F_EventScript_ItemNugget::
+	finditem ITEM_NUGGET
 	end
 
 CeruleanCave_1F_EventScript_ItemMaxElixir::

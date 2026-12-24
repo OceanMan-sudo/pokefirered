@@ -88,7 +88,7 @@ Dialogue: PCs always worked; it is CELIO's Network Machine that can't reach KANT
 
 ## Items (listed for the owner 22 December)
 
-**Done:** Mt. Ember's DIRE HIT ball (48, 20) is now TM50 OVERHEAT (owner). Victory Road 3F still has its TM50 too, to be replaced when we get there.
+**Done:** Mt. Ember's DIRE HIT ball (48, 20) is now TM50 OVERHEAT (owner). Victory Road 3F's TM50 became a NUGGET on 23 December.
 
 - Treasure Beach (all hidden, renewable): STARDUST x2, PEARL x2, ULTRA BALL x2, STAR PIECE, BIG PEARL.
 - Kindle Road: ETHER (15, 70), MAX REPEL (17, 103), CARBOS (18, 114). Ember Spa: HM06.

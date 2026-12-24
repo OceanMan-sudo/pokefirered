@@ -67,7 +67,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | LAX INCENSE | Five Island Lost Cave Room 11 (item ball) |
 | LUCKY PUNCH | Seven Island Sevault Canyon House (item ball) |
 | METAL POWDER | Pokemon Mansion B1F (item ball) |
-| THICK CLUB | **nowhere yet** |
+| THICK CLUB | Victory Road 2F (item ball) |
 | STICK | **nowhere yet** |
 
 ## TMs
@@ -110,7 +110,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM34 | SHOCK WAVE | Vermilion City Gym (given or found (script)) |
 | TM35 | FLAMETHROWER | Cinnabar Island Legends House (given or found (script)) |
 | TM36 | SLUDGE BOMB | Safari Zone East (item ball) |
-| TM37 | SANDSTORM | Rock Tunnel 1F (item ball); Victory Road 2F (item ball) |
+| TM37 | SANDSTORM | Rock Tunnel 1F (item ball) |
 | TM38 | FIRE BLAST | Cinnabar Island Gym (given or found (script)) |
 | TM39 | ROCK TOMB | Pewter City Gym (given or found (script)) |
 | TM40 | AERIAL ACE | Route 9 (item ball) |
@@ -123,10 +123,10 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TM47 | STEEL WING | Safari Zone North (item ball) |
 | TM48 | X SCISSOR | Route 15 (given or found (script)) |
 | TM49 | DARK PULSE | Rocket Hideout B4F (item ball) |
-| TM50 | OVERHEAT | Mt Ember Exterior (item ball); Victory Road 3F (item ball) |
+| TM50 | OVERHEAT | Mt Ember Exterior (item ball) |
 
 ## Planned (kept by hand)
 
 Decisions about where items will go, made during the Kanto pass. Update by hand.
 
-- TM37 SANDSTORM and TM23 IRON TAIL are now in Rock Tunnel 1F (5 December). Their original places (Victory Road 2F; the Game Corner) change when the Kanto pass reaches them (owner).
+- TM37 SANDSTORM and TM23 IRON TAIL are now in Rock Tunnel 1F (5 December). Victory Road 2F's TM37 became a PP MAX on 23 December; the Game Corner's place changes when the Kanto pass reaches it (owner).

@@ -150,7 +150,7 @@ Variables (also saved):
 
 Changed meaning, same name: `FLAG_GOT_TM42_AT_MEMORIAL_PILLAR` now only means the LEMONADE was placed at the Five Island Memorial Pillar (the man no longer gives TM42; 6 December), and `FLAG_NO_ROOM_FOR_TM42_AT_MEMORIAL_PILLAR` is no longer set.
 
-Renamed, same number: 0x1C3 `FLAG_HIDE_ROCK_TUNNEL_1F_REPEL` is now `FLAG_HIDE_ROCK_TUNNEL_1F_TM37` (5 December).
+Renamed, same number: 0x1C3 `FLAG_HIDE_ROCK_TUNNEL_1F_REPEL` is now `FLAG_HIDE_ROCK_TUNNEL_1F_TM37` (5 December); Victory Road's `FLAG_HIDE_VICTORY_ROAD_2F_GUARD_SPEC`, `_2F_TM37` and `_3F_TM50` are now `_2F_THICK_CLUB`, `_2F_PP_MAX` and `_3F_NUGGET` (23 December).
 
 ## The owner's own flags
 
