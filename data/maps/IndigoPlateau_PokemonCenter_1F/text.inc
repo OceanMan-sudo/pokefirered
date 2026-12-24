@@ -51,6 +51,4 @@ IndigoPlateau_PokemonCenter_1F_Text_Youngster::
     .string "This may be our last chance…$"
 
 IndigoPlateau_PokemonCenter_1F_Text_Lass::
-    .string "Everyone in this room dreams of\n"
-    .string "being the very top TRAINER.\p"
-    .string "Which one of us will it be?$"
+    .string "So, you want to be a master of POKéMON? Do you have the skills to be number one?$"
