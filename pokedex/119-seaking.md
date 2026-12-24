@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Celadon City | Super Rod | 25–31 | 80% |
 | Cerulean City | Super Rod | 30–35 | 15% |
 | Pallet Town | Super Rod | 34–40 | 5% |
 | Route 22 | Super Rod | 34–40 | 5% |

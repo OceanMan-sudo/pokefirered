@@ -27,7 +27,9 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Old Rod | 5 | 70% |
+| Celadon City | Good Rod | 20–24 | 60% |
+| Celadon City | Old Rod | 15–18 | 70% |
+| Celadon City | Surfing | 20–30 | 40% |
 | Cerulean Cave 1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave 1F | Old Rod | 5 | 70% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |

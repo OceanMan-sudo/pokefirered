@@ -27,7 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Old Rod | 5 | 30% |
 | Cerulean Cave 1F | Old Rod | 5 | 30% |
 | Cerulean Cave B1F | Old Rod | 5 | 30% |
 | Cerulean City | Old Rod | 10–15 | 30% |

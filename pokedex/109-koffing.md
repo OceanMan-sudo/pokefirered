@@ -27,7 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Surfing | 30–40 | 5% |
+| Celadon City | Surfing | 32–36 | 20% |
 | Pokémon Mansion 1F | Grass | 35–40 | 20% |
 | Pokémon Mansion 2F | Grass | 35–40 | 20% |
 | Pokémon Mansion 3F | Grass | 35–40 | 20% |

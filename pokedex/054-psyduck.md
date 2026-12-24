@@ -27,7 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Surfing | 5–40 | 95% |
 | Cerulean Cave 1F | Super Rod | 15–35 | 5% |
 | Cerulean Cave 1F | Surfing | 30–50 | 60% |
 | Cerulean Cave B1F | Super Rod | 15–25 | 4% |

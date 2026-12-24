@@ -11,7 +11,8 @@ The owner wants nearby places to share one water table per region. One region at
 | Vermilion | Vermilion City, S.S. Anne exterior, Route 11 | **In the game 24 December** (not tested) |
 | East coast | Routes 10, 12, 13 | **In the game 24 December** (not tested) |
 | South sea | Cinnabar Island, Routes 19, 20, 21 | **In the game 24 December** (not tested; the routes keep their own surfing tables) |
-| One-offs | Celadon's pond, Cerulean Cave, Route 23 | Route 23 rods only, the others everything |
+| Celadon's pond | Celadon City | **In the game 24 December** (not tested) |
+| One-offs | Route 23, Cerulean Cave | Route 23 rods only, the cave everything |
 | Islands 1-3 | One, Two and Three Island areas | rods only |
 
 The owner (24 December) wants the rest of Kanto (Celadon's pond, Route 23 rods, Cerulean Cave) before the islands, and each of Islands 1-3 with its own table. Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to Viridian and Route 6 from Vermilion to Cerulean by the owner.
@@ -108,6 +109,22 @@ Cinnabar's surfing is the same as Route 21's. Routes 19-21 keep the surfing tabl
 | OLD | TENTACOOL 15-20 (70%), REMORAID 15-20 (30%) |
 | GOOD | HORSEA 25-30 (60%), SHELLDER 25-30 (20%), STARYU 25-30 (20%) |
 | SUPER | MAGIKARP 15-19 (40%), TENTACRUEL 30-36 (40%), MANTINE 35-40 (15%), DRATINI 38-42 (4%), DRAGONAIR 45 (1%) |
+
+### Celadon's pond (owner, 24 December)
+
+| Chance | Surfing | Levels |
+|---|---|---|
+| 40% | GOLDEEN | 20-30 |
+| 20% | HOPPIP | 20-30 |
+| 20% | KOFFING | 32-36 |
+| 15% | SKIPLOOM | 34-38 |
+| 5% | HOPPIP | 20-30 |
+
+| Rod | Pokémon |
+|---|---|
+| OLD | GOLDEEN 15-18 (70%), GRIMER 15-20 (30%) |
+| GOOD | GOLDEEN 20-24 (60%), GRIMER 20-25 (20%), GRIMER 22-26 (20%) |
+| SUPER | SEAKING 25-30 (40%), SEAKING 25-31 (40%), GRIMER 30-35 (15%), MUK 34-38 (4%), MUK 38-40 (1%) |
 
 ## How fishing bites work
 

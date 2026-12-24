@@ -27,8 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Celadon City | Good Rod | 5–15 | 100% |
-| Celadon City | Super Rod | 15–35 | 99% |
 | Cerulean Cave 1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
 | Cinnabar Island | Super Rod | 15–19 | 40% |
