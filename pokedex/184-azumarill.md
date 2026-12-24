@@ -28,7 +28,13 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Pallet Town | Super Rod | 25–31 | 40% |
+| Pallet Town | Surfing | 37–40 | 5% |
+| Route 22 | Super Rod | 25–31 | 40% |
+| Route 22 | Surfing | 37–40 | 5% |
 | Route 23 | Surfing | 43–45 | 20% |
+| Viridian City | Super Rod | 25–31 | 40% |
+| Viridian City | Surfing | 37–40 | 5% |
 
 ## Level-up moves
 

@@ -51,7 +51,6 @@
 | One Island | Super Rod | 25–35 | 1% |
 | One Island Kindle Road | Super Rod | 25–35 | 1% |
 | One Island Treasure Beach | Super Rod | 25–35 | 1% |
-| Pallet Town | Super Rod | 25–35 | 1% |
 | Route 10 | Super Rod | 25–35 | 1% |
 | Route 11 | Super Rod | 25–35 | 1% |
 | Route 12 | Super Rod | 25–35 | 1% |
@@ -60,8 +59,6 @@
 | Route 20 | Super Rod | 25–35 | 1% |
 | Route 21 North | Super Rod | 25–35 | 1% |
 | Route 21 South | Super Rod | 25–35 | 1% |
-| Route 22 | Super Rod | 15–35 | 5% |
-| Route 22 | Surfing | 20–40 | 100% |
 | Route 23 | Super Rod | 15–35 | 5% |
 | Route 24 | Super Rod | 25–35 | 1% |
 | Route 25 | Super Rod | 15–35 | 5% |
@@ -93,8 +90,6 @@
 | Two Island Cape Brink | Super Rod | 15–35 | 5% |
 | Two Island Cape Brink | Surfing | 37–40 | 80% |
 | Vermilion City | Super Rod | 25–35 | 1% |
-| Viridian City | Super Rod | 15–35 | 5% |
-| Viridian City | Surfing | 20–40 | 100% |
 
 ## Level-up moves
 

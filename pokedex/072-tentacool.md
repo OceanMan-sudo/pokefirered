@@ -38,7 +38,6 @@
 | One Island | Surfing | 37–40 | 40% |
 | One Island Kindle Road | Surfing | 37–40 | 40% |
 | One Island Treasure Beach | Surfing | 37–40 | 40% |
-| Pallet Town | Surfing | 5–40 | 100% |
 | Route 10 | Surfing | 5–40 | 100% |
 | Route 11 | Surfing | 5–40 | 100% |
 | Route 12 | Surfing | 5–40 | 100% |

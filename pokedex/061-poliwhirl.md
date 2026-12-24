@@ -33,16 +33,23 @@
 | Cerulean Cave B1F | Super Rod | 20–30 | 40% |
 | Four Island | Super Rod | 20–30 | 40% |
 | Four Island Icefall Cave Entrance | Super Rod | 20–30 | 40% |
+| Pallet Town | Good Rod | 18–21 | 60% |
+| Pallet Town | Super Rod | 25–30 | 40% |
+| Pallet Town | Surfing | 30–34 | 20% |
 | Route 12 | Grass | 24–28 | 10% |
 | Route 21 North | Grass | 34–37 | 20% |
-| Route 22 | Super Rod | 20–30 | 40% |
+| Route 22 | Good Rod | 18–21 | 60% |
+| Route 22 | Super Rod | 25–30 | 40% |
+| Route 22 | Surfing | 30–34 | 20% |
 | Route 23 | Super Rod | 20–30 | 40% |
 | Route 23 | Surfing | 42–44 | 20% |
 | Route 25 | Super Rod | 20–30 | 40% |
 | Route 6 | Super Rod | 20–30 | 40% |
 | Six Island Ruin Valley | Super Rod | 20–30 | 40% |
 | Two Island Cape Brink | Super Rod | 20–30 | 40% |
-| Viridian City | Super Rod | 20–30 | 40% |
+| Viridian City | Good Rod | 18–21 | 60% |
+| Viridian City | Super Rod | 25–30 | 40% |
+| Viridian City | Surfing | 30–34 | 20% |
 
 ## Level-up moves
 

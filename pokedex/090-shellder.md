@@ -31,7 +31,6 @@
 | Five Island | Super Rod | 15–25 | 40% |
 | Four Island Icefall Cave Back | Super Rod | 15–25 | 40% |
 | One Island | Super Rod | 15–25 | 40% |
-| Pallet Town | Super Rod | 15–25 | 40% |
 | Route 19 | Surfing | 34–38 | 20% |
 | S.S. Anne Exterior | Super Rod | 15–25 | 40% |
 | Safari Zone Center | Good Rod | 20–30 | 20% |

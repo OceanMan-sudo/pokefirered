@@ -43,6 +43,7 @@
 | One Island | Old Rod | 5 | 30% |
 | One Island Kindle Road | Old Rod | 5 | 30% |
 | One Island Treasure Beach | Old Rod | 5 | 30% |
+| Pallet Town | Good Rod | 20–24 | 20% |
 | Route 10 | Old Rod | 5 | 30% |
 | Route 11 | Old Rod | 5 | 30% |
 | Route 12 | Old Rod | 5 | 30% |
@@ -54,6 +55,7 @@
 | Route 21 North | Surfing | 34–38 | 20% |
 | Route 21 South | Old Rod | 5 | 30% |
 | Route 21 South | Surfing | 34–38 | 20% |
+| Route 22 | Good Rod | 20–24 | 20% |
 | Route 22 | Old Rod | 5 | 30% |
 | Route 23 | Old Rod | 5 | 30% |
 | Route 24 | Old Rod | 5 | 30% |
@@ -71,6 +73,7 @@
 | Three Island Bond Bridge | Old Rod | 5 | 30% |
 | Two Island Cape Brink | Old Rod | 5 | 30% |
 | Vermilion City | Old Rod | 5 | 30% |
+| Viridian City | Good Rod | 20–24 | 20% |
 
 ## Level-up moves
 

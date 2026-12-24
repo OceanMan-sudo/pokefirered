@@ -6,15 +6,15 @@ The owner wants nearby places to share one water table per region. One region at
 
 | Region | Places | To do |
 |---|---|---|
-| Viridian | Pallet Town, Viridian City, Route 22 | surfing, GOOD and SUPER ROD |
-| Cerulean | Cerulean City, Routes 4, 24, 25 | surfing, GOOD and SUPER ROD |
-| Vermilion | Vermilion City, S.S. Anne exterior, Routes 6, 11 | surfing, GOOD and SUPER ROD |
+| Viridian | Pallet Town, Viridian City, Route 22 | **In the game 24 December** (not tested) |
+| Cerulean | Cerulean City, Routes 4, 6, 24, 25 | surfing, GOOD and SUPER ROD |
+| Vermilion | Vermilion City, S.S. Anne exterior, Route 11 | surfing, GOOD and SUPER ROD |
 | East coast | Routes 10, 12, 13 | surfing, GOOD and SUPER ROD |
 | South sea | Cinnabar Island, Routes 19, 20, 21 | rods; Cinnabar's surfing (the routes' surfing is done) |
 | One-offs | Celadon's pond, Cerulean Cave, Route 23 | Route 23 rods only, the others everything |
 | Islands 1-3 | One, Two and Three Island areas | rods only |
 
-Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to Viridian by the owner.
+Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to Viridian and Route 6 from Vermilion to Cerulean by the owner.
 
 ## Levels (agreed)
 
@@ -24,9 +24,27 @@ Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to 
 | SUPER ROD | 25-40 | from Route 12 (owner widened it from 25-32) |
 | Surfing | 30-40 | needs the fifth badge, level cap 46 |
 
-Cerulean Cave and Route 23 go higher. OLD ROD tables are done already.
+Cerulean Cave and Route 23 go higher. OLD ROD tables were done earlier, but the owner wants them included as we go through each region. The owner fills in the Pokémon himself from a blank table and may go outside the bands.
 
 ## Decisions
 
 - SUPER ROD chances stay 40/40/15/4/1 (owner).
-- STARYU as an early fishing encounter: proposed for Cerulean's GOOD ROD. OCTILLERY is in no wild table: proposed as a rare SUPER ROD catch around Vermilion. Neither confirmed yet.
+- STARYU as an early fishing encounter: proposed for Cerulean's GOOD ROD. Not confirmed yet. OCTILLERY is in the Viridian region's SUPER ROD table (owner).
+
+## Tables
+
+### Viridian region (owner, 24 December)
+
+| Chance | Surfing | Levels |
+|---|---|---|
+| 40% | POLIWAG | 20-25 |
+| 20% | POLIWHIRL | 30-34 |
+| 20% | MARILL | 20-25 |
+| 15% | MARILL | 25-30 |
+| 5% | AZUMARILL | 37-40 |
+
+| Rod | Pokémon |
+|---|---|
+| OLD (unchanged so far, asked the owner) | Pallet: POLIWAG 5-10 (70%), GOLDEEN 5-10 (30%). Viridian City: the same at 5. Route 22: GOLDEEN 5 (70%), REMORAID 5 (30%) |
+| GOOD | POLIWHIRL 18-21 (60%), MARILL 18-22 (20%), REMORAID 20-24 (20%) |
+| SUPER | POLIWHIRL 25-30 (40%), AZUMARILL 25-31 (40%), OCTILLERY 30-35 (15%), SEAKING 34-38 (4%), SEAKING 38-40 (1%) |
