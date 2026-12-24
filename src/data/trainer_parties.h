@@ -8273,6 +8273,18 @@ static const struct TrainerMonNoItemCustomMoves sParty_TwinsJoyMeg[] = {
         .species = SPECIES_CHANSEY,
         .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
     },
+    {
+        .iv = 0,
+        .lvl = 48,
+        .species = SPECIES_CHANSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
+    },
+    {
+        .iv = 0,
+        .lvl = 48,
+        .species = SPECIES_CHANSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
+    },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerFemaleTisha[] = {
@@ -10403,6 +10415,18 @@ static const struct TrainerMonNoItemCustomMoves sParty_TwinsJoyMeg2[] = {
         .iv = 0,
         .lvl = 55,
         .species = SPECIES_BLISSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_CHANSEY,
+        .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_CHANSEY,
         .moves = {MOVE_EGG_BOMB, MOVE_PRESENT, MOVE_DOUBLE_SLAP, MOVE_SING},
     },
     {

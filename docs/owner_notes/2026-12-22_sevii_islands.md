@@ -129,7 +129,7 @@ EMBER SPA's original dialogue stays (owner). The spa's BLACK BELT only appears a
 | SWIMMER♀ TISHA | SEAKING 47, GYARADOS 47 |
 | TWINS JOY & MEG | BLISSEY 48, BLISSEY 48 (both EGG BOMB, PRESENT, DOUBLE SLAP, SING: owner) |
 
-The rest use level-up moves (owner, 23 December: no EXPLOSION, SELF-DESTRUCT or DESTINY BOND on PAXTON's KOFFING). Post-Champion rematches matched 23 December: AMIRA QUAGSIRE and AZUMARILL 50. **JOY & MEG** (owner, 23 December: made for grinding) now have two BLISSEY and two CHANSEY, 48 before the Champion and 55 after; 10,488 EXP a fight before the Champion, split between whoever battles.
+The rest use level-up moves (owner, 23 December: no EXPLOSION, SELF-DESTRUCT or DESTINY BOND on PAXTON's KOFFING). Post-Champion rematches matched 23 December: AMIRA QUAGSIRE and AZUMARILL 50. **JOY & MEG** (owner, 23 December: made for grinding) now have two BLISSEY and four CHANSEY, 48 before the Champion and 55 after; 15,732 EXP a fight before the Champion, split between whoever battles.
 
 | Area | Wild table |
 |---|---|

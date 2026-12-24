@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **The League's levels:** the owner finished Victory Road 23 December with every trainer in the region beaten: CHARIZARD 52, POLIWRATH 53, SNEASEL "FEINT" 53, KANGASKHAN 52, BUTTERFREE 52, ELECTABUZZ 53. He is fine with grinding first (JOY & MEG on Bond Bridge now have two BLISSEY and two CHANSEY for it: 10,488 EXP a fight, about 40 fights for this team to reach 60). Suggested Elite Four 53–58, Champion and level cap 60; waiting for his choice (nothing changed yet).
+- **The League's levels:** the owner finished Victory Road 23 December with every trainer in the region beaten: CHARIZARD 52, POLIWRATH 53, SNEASEL "FEINT" 53, KANGASKHAN 52, BUTTERFREE 52, ELECTABUZZ 53. He is fine with grinding first (JOY & MEG on Bond Bridge now have two BLISSEY and four CHANSEY for it: 15,732 EXP a fight, about 27 fights for this team to reach 60). Suggested Elite Four 53–58, Champion and level cap 60; waiting for his choice (nothing changed yet).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).
