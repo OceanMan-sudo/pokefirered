@@ -10,6 +10,8 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 
 ## Next up (version 1, in play order)
 
+**Order from here (owner, 24 December):** the water sweep (9) first, then the final pass through Kanto with his reminders and day/night (8).
+
 1. **Test Routes 19 and 20** (owner testing now) and the Route 21 retests (POWER GEM learners, the quiet mimes, DIVE BALL, AUTO FAST SURF), plus the Shadow Claw tutor: steps under [Waiting to be tested](#waiting-to-be-tested).
 2. ~~**Seafoam Islands**~~ ✅ done and tested 21 December: wild tables done 21 December (owner's tables, Lv 28–42, fishing to 50); items (BLIZZARD TM on B4F, DIVE BALL on B1F), ARTICUNO boss battle and four trainers done the same day. The west rock opening past Seafoam stays (owner, 19 December).
 3. **Cinnabar Island** (the legends house first; BLAINE and his gym last, once the rest of Cinnabar is done: owner, 21 December): ~~redo BLAINE and his gym~~ (tested 22 December; [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)), ~~the Battle House~~ ✅ (tested 21 December), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), ~~the legends quest in the left house~~ ✅ ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), ~~a POKéMON LAB NPC who mentions the collector looking for the birds~~ ✅ (21 December), ~~the SEEL "SEELOR" trade~~ ✅ (now STEELIX "THUMPER" for a SKARMORY, 22 December), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
