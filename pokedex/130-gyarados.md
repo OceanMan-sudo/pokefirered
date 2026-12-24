@@ -53,6 +53,7 @@
 | Route 21 South | Super Rod | 15–25 | 15% |
 | Route 22 | Super Rod | 15–25 | 15% |
 | Route 23 | Super Rod | 15–25 | 15% |
+| Route 23 | Surfing | 45–48 | 5% |
 | Route 24 | Super Rod | 15–25 | 15% |
 | Route 25 | Super Rod | 15–25 | 15% |
 | Route 4 | Super Rod | 15–25 | 15% |

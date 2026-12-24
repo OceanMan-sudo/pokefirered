@@ -37,7 +37,8 @@
 | Mt. Ember Summit Path 2F | Grass | 39–41 | 14% |
 | Mt. Ember Summit Path 3F | Grass | 39–41 | 14% |
 | Seven Island Sevault Canyon | Grass | 52 | 10% |
-| Victory Road 2F | Grass | 40 | 10% |
+| Victory Road 1F | Grass | 46–48 | 10% |
+| Victory Road 2F | Grass | 47 | 10% |
 
 - Battle: Pokémon Tower 6F, level 35
 

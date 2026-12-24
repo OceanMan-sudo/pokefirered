@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Rhyhorn.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Victory Road 3F | Grass | 48 | 10% |
 
 ## Level-up moves
 

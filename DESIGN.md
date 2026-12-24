@@ -618,9 +618,9 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Mt Moon B1F | **Grass/floor:** Paras 5–10, Parasect 10 |
 | Mt Moon B2F | **Grass/floor:** Zubat 9–11, Geodude 9–10, Teddiursa 11, Phanpy 11, Paras 10–12, Clefairy 10–12, Cleffa 11 |
 | Digletts Cave B1F | **Grass/floor:** Diglett 17–22, Phanpy 15–17, Swinub 16, Dugtrio 29–31 |
-| Victory Road 1F | **Grass/floor:** Rhyhorn 37, Graveler 38, Onix 40–46, Golbat 38–44, Golem 49, Ursaring 44–46, Tyrogue 44, Steelix 46 |
-| Victory Road 2F | **Grass/floor:** Donphan 37, Graveler 38, Marowak 40, Machoke 43–46, Golbat 38–44, Golem 49, Larvitar 33, Pupitar 49 |
-| Victory Road 3F | **Grass/floor:** Donphan 37, Graveler 38, Gligar 40–44, Ursaring 43, Onix 46–48, Golem 50, Bagon 33, Shelgon 49, Steelix 55 |
+| Victory Road 1F | **Grass/floor:** Onix 45, Graveler 45, Golbat 45–47, Rhyhorn 46–47, Marowak 46–48, Tyrogue 45, Ursaring 47, Steelix 48–50 |
+| Victory Road 2F | **Grass/floor:** Machoke 46, Golbat 46, Donphan 46–48, Marowak 47, Graveler 47–49, Skarmory 48–50, Pupitar 46–49, Misdreavus 47 |
+| Victory Road 3F | **Grass/floor:** Onix 47, Ursaring 47–49, Gligar 47–49, Rhydon 48, Graveler 48–50, Steelix 48, Pupitar 48–49 |
 | Pokemon Mansion 1F | **Grass/floor:** Slugma 35–40, Grimer 35–40, Koffing 35–40, Raticate 35–40, Muk 41–42, Weezing 41–42 |
 | Pokemon Mansion 2F | **Grass/floor:** Slugma 35–40, Grimer 35–40, Koffing 35–40, Raticate 35–40, Muk 41–42, Weezing 41–42 |
 | Pokemon Mansion 3F | **Grass/floor:** Slugma 35–40, Grimer 35–40, Koffing 35–40, Raticate 35–40, Muk 41–42, Weezing 41–42 |
@@ -675,7 +675,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Safari Zone | All four areas changed 14 December, Lv 22–35; the same surfing and fishing in each. Species, levels and chances: [notes](docs/owner_notes/2026-12-14_safari_zone.md) |
 | Route 21 North | **Grass/floor:** Poliwag 31–34, Poliwhirl 34–37, Tangela 34–37, Skiploom 34–37, Furret 34–37<br>**Surf:** Tentacool 25–40, Tentacruel 37–40, Remoraid 34–38, Qwilfish 34–38, Mantine 37–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Krabby 5–15, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
 | Route 22 | **Grass/floor:** Nidoran♀ 3, Nidoran♂ 3, Mankey 4, Hoppip 2, Spearow 2–5, Jigglypuff 5<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
-| Route 23 | **Grass/floor:** Primeape 38, Fearow 40, Arbok 41–44, Sandslash 41–44, Donphan 38–44, Larvitar 32, Tyrogue 33<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Remoraid 5, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
+| Route 23 | **Grass/floor:** Arbok 44, Sandslash 44, Primeape 45–46, Fearow 45–47, Donphan 45–48, Tyrogue 44–48<br>**Surf:** Golduck 42–45, Poliwhirl 42–44, Azumarill 43–45, Slowbro 44–46, Gyarados 45–48<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Remoraid 5, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Route 24 | **Grass/floor:** Snubbull 9, Mareep 11, Bellsprout 11–14, Oddish 12–13, Abra 10, Houndour 10–14<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 25 | **Grass/floor:** Snubbull 12, Houndour 13, Bellsprout 11–13, Oddish 13–14, Abra 11, Mareep 9, Flaaffy 13<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Cerulean City | **Grass/floor:** Marill 15–16, Houndour 16, Psyduck 15–17, Snubbull 17, Corsola 18–19<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |

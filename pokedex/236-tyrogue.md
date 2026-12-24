@@ -29,8 +29,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Route 23 | Grass | 33 | 4% |
-| Victory Road 1F | Grass | 44 | 4% |
+| Route 23 | Grass | 44–48 | 10% |
+| Victory Road 1F | Grass | 45 | 4% |
 
 ## Level-up moves
 

@@ -28,8 +28,8 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Safari Zone West | Grass | 31–33 | 5% |
-| Victory Road 1F | Grass | 44–46 | 5% |
-| Victory Road 3F | Grass | 43 | 10% |
+| Victory Road 1F | Grass | 47 | 4% |
+| Victory Road 3F | Grass | 47–49 | 25% |
 
 ## Level-up moves
 

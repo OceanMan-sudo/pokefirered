@@ -37,6 +37,7 @@
 | Route 21 North | Grass | 34–37 | 20% |
 | Route 22 | Super Rod | 20–30 | 40% |
 | Route 23 | Super Rod | 20–30 | 40% |
+| Route 23 | Surfing | 42–44 | 20% |
 | Route 25 | Super Rod | 20–30 | 40% |
 | Route 6 | Super Rod | 20–30 | 40% |
 | Six Island Ruin Valley | Super Rod | 20–30 | 40% |

@@ -63,7 +63,6 @@
 | Route 22 | Super Rod | 15–35 | 5% |
 | Route 22 | Surfing | 20–40 | 100% |
 | Route 23 | Super Rod | 15–35 | 5% |
-| Route 23 | Surfing | 20–40 | 100% |
 | Route 24 | Super Rod | 25–35 | 1% |
 | Route 25 | Super Rod | 15–35 | 5% |
 | Route 25 | Surfing | 20–40 | 100% |

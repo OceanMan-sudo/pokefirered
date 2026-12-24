@@ -40,7 +40,7 @@
 | Mt. Ember Summit Path 1F | Grass | 39–41 | 15% |
 | Mt. Ember Summit Path 2F | Grass | 39–41 | 15% |
 | Mt. Ember Summit Path 3F | Grass | 39–41 | 15% |
-| Victory Road 2F | Grass | 43–46 | 25% |
+| Victory Road 2F | Grass | 46 | 20% |
 
 ## Level-up moves
 

@@ -55,8 +55,8 @@
 | Seafoam Islands B3F | Grass | 34–38 | 20% |
 | Seafoam Islands B3F | Surfing | 34–38 | 20% |
 | Seafoam Islands B4F | Surfing | 34–38 | 20% |
-| Victory Road 1F | Grass | 38–44 | 15% |
-| Victory Road 2F | Grass | 38–44 | 15% |
+| Victory Road 1F | Grass | 45–47 | 20% |
+| Victory Road 2F | Grass | 46 | 20% |
 
 ## Level-up moves
 

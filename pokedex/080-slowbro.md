@@ -26,7 +26,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Slowpoke.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Route 23 | Surfing | 44–46 | 15% |
 
 ## Level-up moves
 

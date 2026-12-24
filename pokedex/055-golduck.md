@@ -31,6 +31,7 @@
 | Cerulean Cave B1F | Surfing | 50–65 | 40% |
 | Route 12 | Grass | 26–30 | 20% |
 | Route 13 | Grass | 24–28 | 20% |
+| Route 23 | Surfing | 42–45 | 40% |
 | Route 6 | Grass | 19 | 1% |
 | Safari Zone Center | Surfing | 28–31 | 10% |
 | Safari Zone East | Surfing | 28–31 | 10% |

@@ -1,8 +1,8 @@
 # Route 23 and Victory Road
 
-Status: **wild table draft by Claude, 23 December 2026, waiting for the owner's review. Not in the game yet.**
+Status: **wild tables approved with his changes and put in the game 23 December 2026; not tested yet.** Items next, then trainers.
 
-Owner's rules: no Gen 3 Pokémon (BAGON and SHELGON go), rod tables stay as they are.
+Owner's rules: no Gen 3 Pokémon; no AMPHAROS, PIDGEOT, MACHAMP, CROBAT or DRAGONAIR here; GRAVELER instead of GOLEM; rod tables stay as they were.
 Slots are in `wild_encounters.json` order.
 
 ## Route 23 grass
@@ -16,11 +16,11 @@ Slots are in `wild_encounters.json` order.
 | 5 | 10% | FEAROW 45 |
 | 6 | 10% | DONPHAN 45 |
 | 7 | 5% | FEAROW 47 |
-| 8 | 5% | AMPHAROS 46 |
-| 9 | 4% | PIDGEOT 46 |
+| 8 | 5% | TYROGUE 46 |
+| 9 | 4% | DONPHAN 46 |
 | 10 | 4% | TYROGUE 44 |
-| 11 | 1% | AMPHAROS 48 |
-| 12 | 1% | PIDGEOT 48 |
+| 11 | 1% | TYROGUE 48 |
+| 12 | 1% | DONPHAN 48 |
 
 ## Route 23 surfing
 
@@ -37,11 +37,11 @@ Slots are in `wild_encounters.json` order.
 | Slot | Chance | Pokémon and level |
 |---|---|---|
 | 1 | 20% | ONIX 45 |
-| 2 | 20% | GOLEM 45 |
+| 2 | 20% | GRAVELER 45 |
 | 3 | 10% | GOLBAT 45 |
 | 4 | 10% | GOLBAT 47 |
-| 5 | 10% | RHYDON 46 |
-| 6 | 10% | RHYDON 47 |
+| 5 | 10% | RHYHORN 46 |
+| 6 | 10% | RHYHORN 47 |
 | 7 | 5% | MAROWAK 46 |
 | 8 | 5% | MAROWAK 48 |
 | 9 | 4% | TYROGUE 45 |
@@ -58,12 +58,12 @@ Slots are in `wild_encounters.json` order.
 | 3 | 10% | DONPHAN 46 |
 | 4 | 10% | DONPHAN 48 |
 | 5 | 10% | MAROWAK 47 |
-| 6 | 10% | GOLEM 47 |
-| 7 | 5% | MACHAMP 48 |
-| 8 | 5% | GOLEM 49 |
+| 6 | 10% | GRAVELER 47 |
+| 7 | 5% | SKARMORY 48 |
+| 8 | 5% | GRAVELER 49 |
 | 9 | 4% | PUPITAR 46 |
 | 10 | 4% | MISDREAVUS 47 |
-| 11 | 1% | MACHAMP 50 |
+| 11 | 1% | SKARMORY 50 |
 | 12 | 1% | PUPITAR 49 |
 
 ## Victory Road 3F
@@ -75,10 +75,10 @@ Slots are in `wild_encounters.json` order.
 | 3 | 10% | GLIGAR 47 |
 | 4 | 10% | GLIGAR 49 |
 | 5 | 10% | RHYDON 48 |
-| 6 | 10% | GOLEM 48 |
+| 6 | 10% | GRAVELER 48 |
 | 7 | 5% | URSARING 49 |
 | 8 | 5% | STEELIX 48 |
 | 9 | 4% | PUPITAR 48 |
-| 10 | 4% | DRAGONAIR 48 |
+| 10 | 4% | GRAVELER 48 |
 | 11 | 1% | PUPITAR 49 |
-| 12 | 1% | CROBAT 50 |
+| 12 | 1% | GRAVELER 50 |

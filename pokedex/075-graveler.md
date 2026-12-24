@@ -52,9 +52,9 @@
 | One Island Kindle Road | Rock Smash | 37–40 | 60% |
 | Rock Tunnel B1F | Rock Smash | 25–40 | 5% |
 | Seven Island Sevault Canyon | Rock Smash | 30–50 | 35% |
-| Victory Road 1F | Grass | 38 | 20% |
-| Victory Road 2F | Grass | 38 | 20% |
-| Victory Road 3F | Grass | 38 | 20% |
+| Victory Road 1F | Grass | 45 | 20% |
+| Victory Road 2F | Grass | 47–49 | 15% |
+| Victory Road 3F | Grass | 48–50 | 15% |
 
 ## Level-up moves
 

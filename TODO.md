@@ -198,8 +198,8 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| Route 23 | Wild tables changed 1/1, Lv 32–44 | ☐ | ☐ | — |
-| Victory Road | Teams changed 0/12, Lv 40–48; wild tables changed 3/3, Lv 33–55; GUARD SPEC. ball on 2F; **replace the TM50 OVERHEAT ball on 3F** (owner, 22 December: OVERHEAT is now on Mt. Ember) | ☐ | ☐ | ☐ |
+| Route 23 | Wild tables redone 23 December (grass and surf), Lv 42–48 | ☐ | ☐ | — |
+| Victory Road | Teams changed 0/12, Lv 40–48; wild tables redone 3/3 (23 December), Lv 45–50; GUARD SPEC. ball on 2F; **replace the TM50 OVERHEAT ball on 3F** (owner, 22 December: OVERHEAT is now on Mt. Ember) | ☐ | ☐ | ☐ |
 | Indigo Plateau and League | Teams changed 0/8, Lv 51–72 (includes rematch teams); Champion fight | ☐ | — | ☐ |
 
 ### Part 8: after the Champion

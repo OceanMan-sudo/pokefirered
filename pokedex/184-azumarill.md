@@ -26,7 +26,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Marill.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Route 23 | Surfing | 43–45 | 20% |
 
 ## Level-up moves
 

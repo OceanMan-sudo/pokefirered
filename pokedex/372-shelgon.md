@@ -26,9 +26,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Victory Road 3F | Grass | 49 | 1% |
+Not found in the wild in FireRed. Evolve Bagon.
 
 ## Level-up moves
 
