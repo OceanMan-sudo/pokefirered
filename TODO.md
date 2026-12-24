@@ -15,7 +15,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 3. **Cinnabar Island** (the legends house first; BLAINE and his gym last, once the rest of Cinnabar is done: owner, 21 December): ~~redo BLAINE and his gym~~ (tested 22 December; [notes](docs/owner_notes/2026-12-22_cinnabar_gym.md)), ~~the Battle House~~ ✅ (tested 21 December), ~~the wrong door at (8, 16)~~ (fixed 21 December with the two new houses), ~~the legends quest in the left house~~ ✅ ([notes](docs/owner_notes/2026-12-21_cinnabar.md)), ~~a POKéMON LAB NPC who mentions the collector looking for the birds~~ ✅ (21 December), ~~the SEEL "SEELOR" trade~~ ✅ (now STEELIX "THUMPER" for a SKARMORY, 22 December), teams and encounters. The POWER GEM HIKER already waits in the POKéMON CENTER.
 4. **Pokémon Mansion** (started 21 December, [notes](docs/owner_notes/2026-12-21_pokemon_mansion.md)): ~~all doors open~~ and ~~MR. FUJI's diaries quest~~ and ~~encounters~~, ~~trainers~~ and ~~items~~: ✅ done and tested 21 December (last touch-ups to retest).
 5. ~~**Sevii Islands 1–3**~~ ✅ done and tested 22–23 December ([notes](docs/owner_notes/2026-12-22_sevii_islands.md)). Next, before GIOVANNI: the owner's **QoL additions**, including custom music ([MIDI notes](docs/owner_notes/2026-12-23_custom_music.md)).
-6. **Viridian Gym**: redo GIOVANNI's gym and set the 7-badge cap (today 55: his ace RHYHORN was raised from 50 on 22 December for testing only).
+6. **Viridian Gym**: built 23 December ([notes](docs/owner_notes/2026-12-23_viridian_gym.md)), waiting for the owner's test; 7-badge cap 52.
 7. **Route 23, Victory Road, the League**: Elite Four, the second Route 22 rival fight and the Champion (all still FireRed's).
 8. **Day/night cycle** (owner, 23 December: after the League, as part of the final Kanto pass): prototype tested and liked, kept on branch `day-night` ([how to pick it up](docs/owner_notes/2026-12-23_day_night.md#prototype-built-23-december)). Left: all outdoor maps, windows town by town, an on/off option.
 9. **Water sweep** (owner, 1 December): every GOOD ROD, SUPER ROD and surfing table in one pass, including MANTINE, GIRAFARIG and STARYU plans below. Surfing is already done for Routes 19–21 and the Fuchsia pond; fishing is still open everywhere except the OLD ROD.
@@ -113,7 +113,7 @@ The cap goes by how many badges you have, so gym order does not matter to it. Th
 | 4 | Koga | 43 | |
 | 5 | Sabrina | 46 | |
 | 6 | Blaine | 49 | BLAINE redone 22 December (ARCANINE 49) |
-| 7 | Giovanni | 50 | FireRed's team; set again when the Viridian Gym is redone |
+| 7 | Giovanni | 52 | GIOVANNI redone 23 December (NIDOQUEEN and NIDOKING 52) |
 | 8 | Lorelei, Bruno, Agatha, Lance, Champion | 63 | FireRed's teams; one cap for the whole League |
 | Champion beaten | — | none | |
 
@@ -192,7 +192,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Mt. Ember | Teams redone 22 December (Lv 47–48, tested; the 2 Rockets are post-game); wild tables redone 22 December (Lv 37–42, tested); MOLTRES boss battle built 22 December (tested); DIRE HIT ball became TM50 OVERHEAT (22 December, tested) | ✅ | ✅ | ✅ |
 | Two Island | Cape Brink wild table redone 22 December (Lv 37–42, tested; fishing waits for the water sweep); MOVE MANIAC became the egg move tutor (tested) | ✅ | ✅ | — |
 | Three Island | Teams (gang Lv 46–47, the rest 47–48; post-Champion rematches wait), wild tables (Lv 37–42; fishing waits for the water sweep), rival scene, houses and music: done and tested 23 December | ✅ | ✅ | ✅ |
-| Viridian Gym | Teams changed 0/9, Lv 37–50; GIOVANNI's team is unchanged | ☐ | — | ☐ |
+| Viridian Gym | Trainers are now ROCKETs with BUTCH and CASSIDY (Lv 45–48), GIOVANNI Lv 48–52 (23 December; [notes](docs/owner_notes/2026-12-23_viridian_gym.md)); waiting for the owner's test | ✅ | — | ✅ |
 
 ### Part 7: the League
 
@@ -285,6 +285,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] Viridian Gym (23 December): all eight ROCKETs, GIOVANNI, the gym guide before and after, and the ROCKETs gone after GIOVANNI.
 - [ ] LUGIA and HO-OH play MEWTWO's new song (23 December): debug menu, BATTLE > LEGENDARY.
 - [ ] Team swaps (22 December): Silph Co. 2F JERRY (KABUTOPS), Rock Tunnel 1F LENNY (OMANYTE, KABUTO, new defeat line). Needs a save where they aren't beaten yet.
 - [ ] Cinnabar follow-ups elsewhere (22 December): Cerulean's Battle House sign reads itself when you walk up into it; the VERMILION lab worker (3, 5) has his new line.

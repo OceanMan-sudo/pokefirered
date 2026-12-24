@@ -459,6 +459,10 @@ const u32 gTrainerFrontPic_LinKuei[] = INCBIN_U32("graphics/trainers/front_pics/
 const u32 gTrainerPalette_LinKuei[] = INCBIN_U32("graphics/trainers/palettes/lin_kuei.gbapal.lz");
 const u32 gTrainerFrontPic_Grandmaster[] = INCBIN_U32("graphics/trainers/front_pics/grandmaster_front_pic.4bpp.lz");
 const u32 gTrainerPalette_Grandmaster[] = INCBIN_U32("graphics/trainers/palettes/grandmaster.gbapal.lz");
+const u32 gTrainerFrontPic_Butch[] = INCBIN_U32("graphics/trainers/front_pics/butch_front_pic.4bpp.lz");
+const u32 gTrainerPalette_Butch[] = INCBIN_U32("graphics/trainers/palettes/butch.gbapal.lz");
+const u32 gTrainerFrontPic_Cassidy[] = INCBIN_U32("graphics/trainers/front_pics/cassidy_front_pic.4bpp.lz");
+const u32 gTrainerPalette_Cassidy[] = INCBIN_U32("graphics/trainers/palettes/cassidy.gbapal.lz");
 
 const u8 gTrainerBackPic_Red[] = INCBIN_U8("graphics/trainers/back_pics/red_back_pic.4bpp");
 const u8 gTrainerBackPic_Leaf[] = INCBIN_U8("graphics/trainers/back_pics/leaf_back_pic.4bpp");

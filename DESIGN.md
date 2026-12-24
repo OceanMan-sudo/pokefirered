@@ -46,7 +46,7 @@ A save made before these settings existed starts with the cap on, trainer battle
 ### Level cap
 | Badges | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|
-| Cap | 14 | 23 | 27 | 34 | 43 | 46 | 49 | 55 | 63 |
+| Cap | 14 | 23 | 27 | 34 | 43 | 46 | 49 | 52 | 63 |
 
 - The cap counts badges, whatever order you got them in. The whole League uses 63.
 - It lifts after you first beat the Champion.
@@ -584,7 +584,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Koga | Ariados 39 (BrightPowder), Muk 40 (Leftovers), Venomoth 42 (Salac Berry), Weezing 40 (Sitrus Berry), Crobat 43 (Poison Barb) (13 December) | Changed |
 | Sabrina | Mr. Mime 43, Espeon 42, Haunter 43, Girafarig 43, Alakazam 46 (TwistedSpoon) (15 December) | Changed |
 | Blaine | Magcargo 47, Rapidash 48, Magmar 48 (Expert Belt), Octillery 47 (Sniper), Arcanine 49 (Sitrus Berry) (22 December) | Changed |
-| Giovanni | Rhyhorn 45, Dugtrio 42, Nidoqueen 44, Nidoking 45, Rhyhorn 50 | Original |
+| Giovanni | Persian 50 (Scope Lens, Technician), Dugtrio 48 (Soft Sand, Arena Trap), Rhydon 51 (Muscle Band, Rock Head), Kangaskhan 48 (Salac Berry), Nidoqueen 52 and Nidoking 52 (Sitrus Berry, Sheer Force) (23 December) | Changed |
 | Lorelei | Dewgong 52, Cloyster 51, Slowbro 52, Jynx 54, Lapras 54 | Original |
 | Bruno | Onix 51, Hitmonchan 53, Hitmonlee 53, Onix 54, Machamp 56 | Original |
 | Agatha | Gengar 54, Golbat 54, Haunter 53, Arbok 56, Gengar 58 | Original |

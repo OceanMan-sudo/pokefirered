@@ -52,110 +52,128 @@ ViridianCity_Gym_Text_ExplainTM26::
 ViridianCity_Gym_Text_YouDoNotHaveSpace::
     .string "You do not have space for this!$"
 
-ViridianCity_Gym_Text_YujiIntro::
-    .string "Heh!\n"
-    .string "You must be running out of steam\l"
-    .string "by now!$"
+ViridianCity_Gym_Text_Rocket5Intro::
+    .string "I'm replacing every boulder in\n"
+    .string "KANTO with a GRAVELER!\p"
+    .string "Nobody will ever use STRENGTH\n"
+    .string "again!$"
 
-ViridianCity_Gym_Text_YujiDefeat::
-    .string "I ran out of gas!$"
+ViridianCity_Gym_Text_Rocket5Defeat::
+    .string "My rocks! My beautiful rocks!$"
 
-ViridianCity_Gym_Text_YujiPostBattle::
-    .string "You'll need power to keep up with\n"
-    .string "our GYM LEADER.$"
+ViridianCity_Gym_Text_Rocket5PostBattle::
+    .string "Next time you push a boulder,\n"
+    .string "check it for arms.$"
 
-ViridianCity_Gym_Text_AtsushiIntro::
-    .string "Rrrroar!\n"
-    .string "I'm working myself into a rage!$"
+ViridianCity_Gym_Text_Rocket2Intro::
+    .string "Phase one: bury VIRIDIAN CITY in\n"
+    .string "sand.\p"
+    .string "Phase two: sell everyone shovels!$"
 
-ViridianCity_Gym_Text_AtsushiDefeat::
-    .string "Wargh!$"
+ViridianCity_Gym_Text_Rocket2Defeat::
+    .string "I've got sand in everything!$"
 
-ViridianCity_Gym_Text_AtsushiPostBattle::
-    .string "I'm still not worthy!$"
+ViridianCity_Gym_Text_Rocket2PostBattle::
+    .string "Phase three was a beach resort.\p"
+    .string "I really believed in phase three.$"
 
-ViridianCity_Gym_Text_JasonIntro::
-    .string "POKéMON and I, we make wonderful\n"
-    .string "music together!$"
+ViridianCity_Gym_Text_Rocket4Intro::
+    .string "We steal fossils, bring them back to\n"
+    .string "life, and open a park!\p"
+    .string "What could possibly go wrong?$"
 
-ViridianCity_Gym_Text_JasonDefeat::
-    .string "You are in perfect harmony!$"
+ViridianCity_Gym_Text_Rocket4Defeat::
+    .string "Something went wrong!$"
 
-ViridianCity_Gym_Text_JasonPostBattle::
-    .string "Do you know the identity of our\n"
-    .string "GYM LEADER?$"
+ViridianCity_Gym_Text_Rocket4PostBattle::
+    .string "We spared no expense!\p"
+    .string "Well, we stole it all. So there was\n"
+    .string "no expense.$"
 
-ViridianCity_Gym_Text_KiyoIntro::
-    .string "Karate is the ultimate form of\n"
-    .string "martial arts!$"
+ViridianCity_Gym_Text_Rocket3Intro::
+    .string "We're tunneling straight into the\n"
+    .string "POKéMON LEAGUE's vault!\p"
+    .string "STEELIX does the digging!$"
 
-ViridianCity_Gym_Text_KiyoDefeat::
-    .string "Aiyah!$"
+ViridianCity_Gym_Text_Rocket3Defeat::
+    .string "Cave-in!$"
 
-ViridianCity_Gym_Text_KiyoPostBattle::
-    .string "If my POKéMON were as good at\n"
-    .string "karate as I…$"
+ViridianCity_Gym_Text_Rocket3PostBattle::
+    .string "So far we've tunneled into DIGLETT's\n"
+    .string "CAVE.\p"
+    .string "Four times.$"
 
-ViridianCity_Gym_Text_WarrenIntro::
-    .string "The truly talented win with style.$"
+ViridianCity_Gym_Text_ButchIntro::
+    .string "You again! First our BIKE PARTS,\n"
+    .string "now the BOSS's GYM?\p"
+    .string "Remember the name, kid: it's BUTCH!$"
 
-ViridianCity_Gym_Text_WarrenDefeat::
-    .string "I lost my grip!$"
+ViridianCity_Gym_Text_ButchDefeat::
+    .string "Beaten again?!$"
 
-ViridianCity_Gym_Text_WarrenPostBattle::
-    .string "The LEADER will scold me for\n"
-    .string "losing this way…$"
+ViridianCity_Gym_Text_ButchPostBattle::
+    .string "When you tell people who you beat,\n"
+    .string "get it right.\p"
+    .string "BUTCH. B-U-T-C-H.\p"
+    .string "Not BOTCH!$"
 
-ViridianCity_Gym_Text_TakashiIntro::
-    .string "I'm the KARATE KING!\n"
-    .string "Your fate rests with me!$"
+ViridianCity_Gym_Text_CassidyIntro::
+    .string "Well, if it isn't the twerp!\p"
+    .string "The BOSS put his best agents on\n"
+    .string "guard.\p"
+    .string "And BOTCH.$"
 
-ViridianCity_Gym_Text_TakashiDefeat::
-    .string "Ayah!$"
+ViridianCity_Gym_Text_CassidyDefeat::
+    .string "Ugh! This is BOTCH's fault!$"
 
-ViridianCity_Gym_Text_TakashiPostBattle::
-    .string "The POKéMON LEAGUE?\n"
-    .string "You? Don't get cocky!$"
+ViridianCity_Gym_Text_CassidyPostBattle::
+    .string "Enjoy it, twerp. At least we're still\n"
+    .string "ahead of JESSIE and JAMES.$"
 
-ViridianCity_Gym_Text_ColeIntro::
-    .string "Your POKéMON will cower at the\n"
-    .string "crack of my whip!$"
+ViridianCity_Gym_Text_Rocket1Intro::
+    .string "Operation TAUROS STAMPEDE!\p"
+    .string "We let them loose in the POKéMON\n"
+    .string "MART and walk out with the\l"
+    .string "POTIONS!$"
 
-ViridianCity_Gym_Text_ColeDefeat::
-    .string "Yowch!\n"
-    .string "Whiplash!$"
+ViridianCity_Gym_Text_Rocket1Defeat::
+    .string "My stampede!$"
 
-ViridianCity_Gym_Text_ColePostBattle::
-    .string "Wait!\n"
-    .string "I was just careless!$"
+ViridianCity_Gym_Text_Rocket1PostBattle::
+    .string "We tried it once already. TAUROS\n"
+    .string "just stood in line.\p"
+    .string "He even had exact change.$"
 
-ViridianCity_Gym_Text_SamuelIntro::
-    .string "VIRIDIAN GYM was closed for a\n"
-    .string "long time.\p"
-    .string "But now, our LEADER is back!$"
+ViridianCity_Gym_Text_Rocket6Intro::
+    .string "Are you sitting down?\p"
+    .string "The GYM LEADER is… GIOVANNI! OUR\n"
+    .string "BOSS! The whole time!\p"
+    .string "What a twist!$"
 
-ViridianCity_Gym_Text_SamuelDefeat::
-    .string "I was beaten?$"
+ViridianCity_Gym_Text_Rocket6Defeat::
+    .string "I did NOT see that coming either!$"
 
-ViridianCity_Gym_Text_SamuelPostBattle::
-    .string "You can go on to the POKéMON\n"
-    .string "LEAGUE only by defeating our GYM\l"
-    .string "LEADER!$"
+ViridianCity_Gym_Text_Rocket6PostBattle::
+    .string "I've worked for him for nine years.\p"
+    .string "I'm in his GYM. In my uniform.\p"
+    .string "And I STILL gasped!$"
 
 ViridianCity_Gym_Text_GymGuyAdvice::
-    .string "Yo!\n"
-    .string "Champ in the making!\p"
-    .string "Even I don't know the VIRIDIAN\n"
-    .string "LEADER's identity.\p"
-    .string "But one thing's certain.\n"
-    .string "This will be the toughest of all\l"
-    .string "the GYM LEADERS.\p"
-    .string "Also, I heard that the TRAINERS\n"
-    .string "here like GROUND-type POKéMON.$"
+    .string "Yo! Champ in the making!\p"
+    .string "Even I don't know who the VIRIDIAN\n"
+    .string "LEADER is. It's a total mystery!\p"
+    .string "All I've got to go on is a GYM full\n"
+    .string "of TEAM ROCKET, a man in a very\l"
+    .string "nice suit, and PERSIAN hair all\l"
+    .string "over the doormat.\p"
+    .string "Oh, jeez… Who could it be?\p"
+    .string "Anyway, the TRAINERS here like\n"
+    .string "GROUND-type POKéMON!$"
 
 ViridianCity_Gym_Text_GymGuyPostVictory::
-    .string "Blow me away! GIOVANNI was the\n"
-    .string "GYM LEADER of VIRIDIAN?$"
+    .string "WHAT?! The LEADER was GIOVANNI?!\n"
+    .string "The BOSS of TEAM ROCKET?!\p"
+    .string "There were no signs! NONE!$"
 
 ViridianCity_Gym_Text_GymStatue::
     .string "VIRIDIAN POKéMON GYM\n"
