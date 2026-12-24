@@ -311,12 +311,34 @@ void DayNight_Update(bool32 canChange)
         DayNight_ApplyTint();
 }
 
+// The weathers whose own code fades the screen in (as in FadeScreen, src/field_weather.c)
+static bool32 WeatherFadesScreenIn(void)
+{
+    switch (gWeatherPtr->currWeather)
+    {
+    case WEATHER_RAIN:
+    case WEATHER_RAIN_THUNDERSTORM:
+    case WEATHER_DOWNPOUR:
+    case WEATHER_SNOW:
+    case WEATHER_FOG_HORIZONTAL:
+    case WEATHER_SHADE:
+    case WEATHER_DROUGHT:
+        return TRUE;
+    }
+    return FALSE;
+}
+
 // How much of the tint to use, out of 16. A fade to white should reach real white, as the next screen does.
 static u32 GetTintStrength(void)
 {
-    if (gWeatherPtr->palProcessingState == WEATHER_PAL_STATE_SCREEN_FADING_IN
-     && (gWeatherPtr->fadeDestColor & 0x7FFF) == RGB_WHITE && !gPaletteFade.active)
-        return min(gWeatherPtr->fadeScreenCounter, 16);
+    if (gWeatherPtr->palProcessingState == WEATHER_PAL_STATE_SCREEN_FADING_IN && !gPaletteFade.active)
+    {
+        // In other weather the fade is over by now, one frame before the state says so, and fadeScreenCounter
+        // is left over from an older fade (this showed one frame of daylight when leaving a cave)
+        if (WeatherFadesScreenIn() && (gWeatherPtr->fadeDestColor & 0x7FFF) == RGB_WHITE)
+            return min(gWeatherPtr->fadeScreenCounter, 16);
+        return 16;
+    }
     if ((gPaletteFade.active || gWeatherPtr->palProcessingState == WEATHER_PAL_STATE_SCREEN_FADING_OUT)
      && (gPaletteFade.blendColor & 0x7FFF) == RGB_WHITE)
         return 16 - min(gPaletteFade.y, 16);
