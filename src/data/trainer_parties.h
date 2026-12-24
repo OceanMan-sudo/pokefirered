@@ -4294,7 +4294,6 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderGiovanni[] = {
     {
         .iv = 0,
         .lvl = 51,
-        .secondAbility = TRUE, // Rock Head
         .species = SPECIES_RHYDON,
         .heldItem = ITEM_MUSCLE_BAND,
         .moves = {MOVE_EARTHQUAKE, MOVE_HORN_DRILL, MOVE_CURSE, MOVE_STRENGTH},

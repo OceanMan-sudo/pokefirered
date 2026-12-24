@@ -41,6 +41,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again | Fixed, not yet tested |
 | BUG-22 | Medium | Confirmed | After the Route 18 BUTCH & CASSIDY battle the player faces the wrong way, stops pedalling and ignores the slope until leaving the area | Fixed, tested |
 | BUG-23 | High | Confirmed | Three Island: the man who gives the FULL RESTORE repeats himself forever and never really gives it | Fixed, tested |
+| BUG-24 | Low | Confirmed | Bosses rarely switch when walled: their damage estimate comes out four times too high | Open: owner to decide |
 
 ---
 
@@ -220,6 +221,9 @@ As found on 27 November:
 
 - **Cause:** `EventScript_BufferPutAwayPocketName` (`data/event_scripts.s`) had no case for the MEDICINE pocket added on 14 December, so any `msgreceiveditem`, `giveitem_msg` or `putitemaway` of a medicine ended the whole script before the item was added and the flag set. This man is the only one who gives a medicine that way; `giveitem` and item balls were already right.
 - **Fix:** the MEDICINE case was added. A new Bag pocket needs a case there and in `EventScript_BufferPocketNameTryFanfare` (`data/scripts/obtain_item.inc`).
+
+### BUG-24: Bosses overestimate their damage when deciding whether they are walled
+Found 23 December by reading the code while adding Solid Rock. `EstimateMoveDamage` (`src/battle_ai_switch_items.c`) counts normal effectiveness as 40, but `ApplyTypeBonuses` divides by 10, so the estimate is 4x too high. The "20% of maximum HP" rule in DESIGN.md therefore acts like 5%, and Tinted Lens is only counted on double resistances there. Fix: divide by `EFFECTIVENESS_NORMAL` on that path. It would make bosses switch more often, so it needs the owner's yes and a playtest.
 
 ## Things to keep an eye on (not bugs)
 

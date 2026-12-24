@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **New ability SOLID ROCK (23 December, owner):** super effective hits on it do 3/4 damage. RHYHORN and RHYDON have it in place of RECKLESS (ROCK HEAD stays their second ability), GIOVANNI's gym RHYDON included. Measured in an emulator: 36 damage became 27; normal and resisted hits unchanged. *Not yet tested.*
 - **Viridian Gym (23 December, owner, [notes](docs/owner_notes/2026-12-23_viridian_gym.md)):** its eight trainers are now ROCKETs (Lv 45–48) with new teams and lines, including BUTCH and CASSIDY as solo fights with their own battle pictures; they leave once GIOVANNI is beaten. GIOVANNI has a new team (Lv 48–52, held items); 7-badge cap 52 (was 55). The gym guide jokes about the "mystery" leader. Checked in an emulator. *Not yet tested.*
 - **Move info box and SELECT party swap (23 December, owner):** START in the FIGHT menu shows the move's power, accuracy and description (was: a switch between type/PP and power/accuracy). SELECT on the party screen picks up a POKéMON, and SELECT on another swaps them. Checked in an emulator, single and double battles. **Tested (owner, 23 December).**
 - **Five more songs (23 December, owner, [notes](docs/owner_notes/2026-12-23_custom_music.md)):** battles: MEWTWO, LUGIA and HO-OH (Second Dark Matter Battle; were MEWTWO's FireRed theme and the birds' original theme), JANINE (HGSS Johto gym leader, was the trainer theme). Places: Seafoam Islands (Mt. Freeze), Victory Road (Ruby/Sapphire/Emerald), the three Battle Houses (Pokeathlon, room music only). *Tested and working (owner, 23 December), except LUGIA and HO-OH, which had a Black/White song he didn't like.*
@@ -674,8 +675,8 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Hitmonlee | Limber | Limber/Reckless |
 | Hitmonchan | Keen Eye | Iron Fist/Inner Focus |
 | Lickitung | Own Tempo/Oblivious | Own Tempo/Thick Fat |
-| Rhyhorn | Lightning Rod/Rock Head | Reckless/Rock Head |
-| Rhydon | Lightning Rod/Rock Head | Reckless/Rock Head |
+| Rhyhorn | Lightning Rod/Rock Head | Solid Rock/Rock Head |
+| Rhydon | Lightning Rod/Rock Head | Solid Rock/Rock Head |
 | Kangaskhan | Early Bird | Iron Fist/Inner Focus |
 | Horsea | Swift Swim | Swift Swim/Sniper |
 | Seadra | Poison Point | Poison Point/Sniper |

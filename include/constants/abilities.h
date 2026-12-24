@@ -99,7 +99,8 @@
 #define ABILITY_MULTISCALE 95
 #define ABILITY_REGENERATOR 96
 #define ABILITY_ARMOR_TAIL 97 // 13 December 2026: foes can't use priority moves on it or its partner
+#define ABILITY_SOLID_ROCK 98 // 23 December 2026: super effective hits on it do 3/4 damage
 
-#define ABILITIES_COUNT 98
+#define ABILITIES_COUNT 99
 
 #endif  // GUARD_CONSTANTS_ABILITIES_H

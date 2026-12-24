@@ -118,8 +118,8 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 108 | [Lickitung](108-lickitung.md) | Normal | Own Tempo or Thick Fat | 425 |
 | 109 | [Koffing](109-koffing.md) | Poison | Levitate | 340 |
 | 110 | [Weezing](110-weezing.md) | Poison | Levitate | 490 |
-| 111 | [Rhyhorn](111-rhyhorn.md) | Ground / Rock | Reckless or Rock Head | 345 |
-| 112 | [Rhydon](112-rhydon.md) | Ground / Rock | Reckless or Rock Head | 495 |
+| 111 | [Rhyhorn](111-rhyhorn.md) | Ground / Rock | Solid Rock or Rock Head | 345 |
+| 112 | [Rhydon](112-rhydon.md) | Ground / Rock | Solid Rock or Rock Head | 495 |
 | 113 | [Chansey](113-chansey.md) | Normal | Natural Cure or Serene Grace | 450 |
 | 114 | [Tangela](114-tangela.md) | Grass | Chlorophyll or Regenerator | 470 |
 | 115 | [Kangaskhan](115-kangaskhan.md) | Normal | Iron Fist or Inner Focus | 490 |

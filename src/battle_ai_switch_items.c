@@ -578,6 +578,8 @@ static u32 GetBestMoveDamage(struct BattlePokemon *attacker, u8 defender)
 
         damage = CalculateBaseDamage(attacker, &gBattleMons[defender], move, sideStatus, 0, 0, gActiveBattler, defender);
         damage = ApplyTypeBonuses(damage, attacker, moveType, effectiveness);
+        if (gBattleMons[defender].ability == ABILITY_SOLID_ROCK && effectiveness > 10)
+            damage = damage * 75 / 100;
         if (bestDamage < damage)
             bestDamage = damage;
     }
@@ -754,7 +756,11 @@ static u32 EstimateMoveDamage(struct BattlePokemon *attacker, u16 move, u8 defen
     gCritMultiplier = savedCritMultiplier;
 
     if (effect != EFFECT_FUTURE_SIGHT)
+    {
         damage = ApplyTypeBonuses(damage, attacker, moveType, effectiveness);
+        if (target->ability == ABILITY_SOLID_ROCK && effectiveness > EFFECTIVENESS_NORMAL)
+            damage = damage * 75 / 100;
+    }
     if (effect == EFFECT_FACADE
      && (attacker->status1 & (STATUS1_PSN_ANY | STATUS1_BURN | STATUS1_PARALYSIS)))
         damage *= 2;

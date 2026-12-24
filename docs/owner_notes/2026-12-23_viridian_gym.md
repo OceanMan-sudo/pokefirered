@@ -38,7 +38,7 @@ Built 23 December. The full game was built and the gym played in an emulator (RO
 |  | Tentacruel 48 | Sludge Bomb, Surf, Ice Beam, Barrier |
 | GIOVANNI (2, 2), 2 HYPER POTIONS, 1 FULL HEAL | Persian 50 (Technician; Scope Lens) | Slash, Night Slash, Aerial Ace, Fake Out |
 |  | Dugtrio 48 (Arena Trap; Soft Sand) | Earthquake, Slash, Shadow Claw, Bulldoze |
-|  | Rhydon 51 (Rock Head; Muscle Band) | Earthquake, Horn Drill, Curse, Strength |
+|  | Rhydon 51 (Solid Rock; Muscle Band) | Earthquake, Horn Drill, Curse, Strength |
 |  | Kangaskhan 48 (Iron Fist; Salac Berry) | Mega Punch, Ice Punch, Thunder Punch, Earthquake |
 |  | Nidoqueen 52 (Sheer Force; Sitrus Berry) | Earthquake, Sludge Bomb, Blizzard, Seismic Toss |
 |  | Nidoking 52 (Sheer Force; Sitrus Berry) | Earthquake, Poison Jab, Fire Blast, Thunder |

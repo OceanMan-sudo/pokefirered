@@ -120,7 +120,7 @@ Steel no longer resists Ghost or Dark.
 | Technician | 1.5× for moves with 60 power or less | Meowth, Persian, Mr. Mime, Scyther, Furret, Aipom, Scizor, Smeargle, Hitmontop |
 | Ice Body | Heals 1/16 HP each turn in hail, and hail does not hurt it | Seel, Dewgong |
 | Iron Fist | 1.2× for punching moves (the list also includes Poison Jab) | Machamp, Hitmonchan, Kangaskhan, Ledian |
-| Reckless | 1.2× for recoil and jump-kick moves | Hitmonlee, Rhyhorn, Rhydon |
+| Reckless | 1.2× for recoil and jump-kick moves | Hitmonlee |
 | Snow Warning | Starts five turns of hail on entering | Jynx, Delibird |
 | Snow Cloak | Attacks against it are 20% less accurate in hail, and hail does not hurt it | Articuno, Sneasel, Swinub, Piloswine |
 | Adaptability | The same-type bonus is 2× instead of 1.5× | Beedrill, Eevee |
@@ -135,6 +135,7 @@ Steel no longer resists Ghost or Dark.
 | Multiscale | Halves attack damage while at full HP. Fixed-damage moves such as Seismic Toss ignore it | Dragonite |
 | Regenerator | Heals 1/3 of max HP when it switches out, including by Baton Pass, Roar or Whirlwind | Slowking; Tangela (second ability, 8 December) |
 | Armor Tail | Foes' moves with raised priority (Quick Attack, Extreme Speed, Fake Out, Aqua Jet and so on) fail when aimed at it or its partner, with "…'s ARMOR TAIL blocks …!". Its own side's moves and self-targeting moves such as Protect are unaffected (13 December) | Girafarig (in place of Inner Focus) |
+| Solid Rock | Super effective hits do 3/4 of their damage (a hit that a second type cancels out is unchanged). Trainer AI damage estimates allow for it (23 December) | Rhyhorn, Rhydon (in place of Reckless) |
 
 Trainer Pokémon use their first ability unless their team entry asks for the second (`.secondAbility = TRUE` in `src/data/trainer_parties.h`). Only Brock's Geodude does, which gives it Sturdy.
 
@@ -584,7 +585,7 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Koga | Ariados 39 (BrightPowder), Muk 40 (Leftovers), Venomoth 42 (Salac Berry), Weezing 40 (Sitrus Berry), Crobat 43 (Poison Barb) (13 December) | Changed |
 | Sabrina | Mr. Mime 43, Espeon 42, Haunter 43, Girafarig 43, Alakazam 46 (TwistedSpoon) (15 December) | Changed |
 | Blaine | Magcargo 47, Rapidash 48, Magmar 48 (Expert Belt), Octillery 47 (Sniper), Arcanine 49 (Sitrus Berry) (22 December) | Changed |
-| Giovanni | Persian 50 (Scope Lens, Technician), Dugtrio 48 (Soft Sand, Arena Trap), Rhydon 51 (Muscle Band, Rock Head), Kangaskhan 48 (Salac Berry), Nidoqueen 52 and Nidoking 52 (Sitrus Berry, Sheer Force) (23 December) | Changed |
+| Giovanni | Persian 50 (Scope Lens, Technician), Dugtrio 48 (Soft Sand, Arena Trap), Rhydon 51 (Muscle Band, Solid Rock), Kangaskhan 48 (Salac Berry), Nidoqueen 52 and Nidoking 52 (Sitrus Berry, Sheer Force) (23 December) | Changed |
 | Lorelei | Dewgong 52, Cloyster 51, Slowbro 52, Jynx 54, Lapras 54 | Original |
 | Bruno | Onix 51, Hitmonchan 53, Hitmonlee 53, Onix 54, Machamp 56 | Original |
 | Agatha | Gengar 54, Golbat 54, Haunter 53, Arbok 56, Gengar 58 | Original |

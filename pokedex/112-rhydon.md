@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Type | Ground / Rock |
-| Ability 1 | Reckless |
+| Ability 1 | Solid Rock |
 | Ability 2 | Rock Head |
 | Wild held item | — |
 | Gender | 50% female |
@@ -113,7 +113,7 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Stats:** SpD 45 → 55 (total 485 → 495)
-- **Abilities:** Lightningrod or Rock Head → Reckless or Rock Head
+- **Abilities:** Lightningrod or Rock Head → Solid Rock or Rock Head
 - **Level-up moves:** rebuilt; added Flare Blitz, Poison Jab, Bulldoze, Curse, Rock Slide, Double-Edge
 - **TMs and HMs:** added TM21 Poison Jab, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Scorch Sand, Shadow Claw, Thunderpunch

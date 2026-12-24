@@ -1337,6 +1337,21 @@ static void ModulateDmgByType(u8 multiplier)
     }
 }
 
+// Solid Rock: super effective hits (not cancelled out by a resisting second type)
+// do 3/4 of their damage. TypeCalc leaves this out because the trainer AI reads
+// its result as an exact type multiplier, so damage estimates call this themselves.
+void ApplySolidRock(u8 defender, u8 flags)
+{
+    if (gBattleMons[defender].ability == ABILITY_SOLID_ROCK
+     && (flags & MOVE_RESULT_SUPER_EFFECTIVE)
+     && !(flags & (MOVE_RESULT_NOT_VERY_EFFECTIVE | MOVE_RESULT_NO_EFFECT)))
+    {
+        gBattleMoveDamage = (gBattleMoveDamage * 75) / 100;
+        if (gBattleMoveDamage == 0)
+            gBattleMoveDamage = 1;
+    }
+}
+
 static void Cmd_typecalc(void)
 {
     s32 i = 0;
@@ -1418,6 +1433,7 @@ static void Cmd_typecalc(void)
      && (gMoveResultFlags & MOVE_RESULT_SUPER_EFFECTIVE)
      && !(gMoveResultFlags & (MOVE_RESULT_NOT_VERY_EFFECTIVE | MOVE_RESULT_NO_EFFECT)))
         gBattleMoveDamage = (gBattleMoveDamage * 120) / 100;
+    ApplySolidRock(gBattlerTarget, gMoveResultFlags);
     if (gMoveResultFlags & MOVE_RESULT_DOESNT_AFFECT_FOE)
         gProtectStructs[gBattlerAttacker].targetNotAffected = 1;
 

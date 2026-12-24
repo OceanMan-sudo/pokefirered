@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Type | Ground / Rock |
-| Ability 1 | Reckless |
+| Ability 1 | Solid Rock |
 | Ability 2 | Rock Head |
 | Wild held item | — |
 | Gender | 50% female |
@@ -115,7 +115,7 @@
 
 ## Changed from FireRed
 
-- **Abilities:** Lightningrod or Rock Head → Reckless or Rock Head
+- **Abilities:** Lightningrod or Rock Head → Solid Rock or Rock Head
 - **Level-up moves:** rebuilt; added Bulldoze, Curse, Double-Edge
 - **TMs and HMs:** added TM21 Poison Jab, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Scorch Sand
