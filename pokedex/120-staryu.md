@@ -31,6 +31,9 @@
 | One Island | Surfing | 37–39 | 20% |
 | One Island Kindle Road | Surfing | 37–39 | 20% |
 | One Island Treasure Beach | Surfing | 37–39 | 20% |
+| Route 10 | Super Rod | 25–31 | 40% |
+| Route 12 | Super Rod | 25–31 | 40% |
+| Route 13 | Super Rod | 25–31 | 40% |
 | Route 19 | Surfing | 34–38 | 20% |
 | Route 24 | Good Rod | 18–21 | 60% |
 | Route 25 | Good Rod | 18–21 | 60% |

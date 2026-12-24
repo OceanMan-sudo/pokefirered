@@ -9,7 +9,7 @@ The owner wants nearby places to share one water table per region. One region at
 | Viridian | Pallet Town, Viridian City, Route 22 | **In the game 24 December** (not tested) |
 | Cerulean | Cerulean City, Routes 4, 6, 24, 25 | **In the game 24 December** (not tested) |
 | Vermilion | Vermilion City, S.S. Anne exterior, Route 11 | **In the game 24 December** (not tested) |
-| East coast | Routes 10, 12, 13 | surfing, GOOD and SUPER ROD |
+| East coast | Routes 10, 12, 13 | **In the game 24 December** (not tested) |
 | South sea | Cinnabar Island, Routes 19, 20, 21 | rods; Cinnabar's surfing (the routes' surfing is done) |
 | One-offs | Celadon's pond, Cerulean Cave, Route 23 | Route 23 rods only, the others everything |
 | Islands 1-3 | One, Two and Three Island areas | rods only |
@@ -82,3 +82,23 @@ Cerulean Cave and Route 23 go higher. OLD ROD tables were done earlier, but the 
 | OLD | GOLDEEN 12-15 (70%), REMORAID 12-17 (30%) |
 | GOOD | CHINCHOU 18-21 (60%), KRABBY 18-22 (20%), HORSEA 20-24 (20%) |
 | SUPER | CHINCHOU 25-30 (40%), KRABBY 25-31 (40%), KINGLER 30-35 (15%), LANTURN 34-38 (4%), LANTURN 38-40 (1%) |
+
+### East coast (owner, 24 December)
+
+| Chance | Surfing | Levels |
+|---|---|---|
+| 40% | WOOPER | 20-30 |
+| 20% | TENTACOOL | 20-30 |
+| 20% | CHINCHOU | 32-36 |
+| 15% | QUAGSIRE | 34-38 |
+| 5% | GYARADOS | 37-40 |
+
+| Rod | Pokémon |
+|---|---|
+| OLD | WOOPER 10-15 (70%), GOLDEEN 10-15 (30%) |
+| GOOD | SLOWPOKE 20-24 (60%), QUAGSIRE 20-25 (20%), SHELLDER 22-26 (20%) |
+| SUPER | SHELLDER 25-30 (40%), STARYU 25-31 (40%), QWILFISH 30-35 (15%), GYARADOS 38-42 (4%), GYARADOS 50 (1%) |
+
+## Still open
+
+- MAGIKARP is in none of the four finished regions (pointed out to the owner; not answered). If no later table has it, the Safari Zone's OLD ROD is its only fishing spot.

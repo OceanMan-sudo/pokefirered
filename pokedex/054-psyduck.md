@@ -52,9 +52,6 @@
 | One Island | Super Rod | 25–35 | 1% |
 | One Island Kindle Road | Super Rod | 25–35 | 1% |
 | One Island Treasure Beach | Super Rod | 25–35 | 1% |
-| Route 10 | Super Rod | 25–35 | 1% |
-| Route 12 | Super Rod | 25–35 | 1% |
-| Route 13 | Super Rod | 25–35 | 1% |
 | Route 19 | Super Rod | 25–35 | 1% |
 | Route 20 | Super Rod | 25–35 | 1% |
 | Route 21 North | Super Rod | 25–35 | 1% |

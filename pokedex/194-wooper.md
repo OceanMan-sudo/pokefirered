@@ -31,6 +31,12 @@
 | Four Island Icefall Cave Entrance | Surfing | 5–15 | 20% |
 | Rock Tunnel 1F | Grass | 17–20 | 15% |
 | Route 10 | Grass | 16–18 | 25% |
+| Route 10 | Old Rod | 10–15 | 70% |
+| Route 10 | Surfing | 20–30 | 40% |
+| Route 12 | Old Rod | 10–15 | 70% |
+| Route 12 | Surfing | 20–30 | 40% |
+| Route 13 | Old Rod | 10–15 | 70% |
+| Route 13 | Surfing | 20–30 | 40% |
 | Route 9 | Grass | 16–18 | 20% |
 | Safari Zone Center | Surfing | 20–30 | 20% |
 | Safari Zone East | Surfing | 20–30 | 20% |

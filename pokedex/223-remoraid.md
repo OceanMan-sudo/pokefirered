@@ -44,10 +44,7 @@
 | One Island Kindle Road | Old Rod | 5 | 30% |
 | One Island Treasure Beach | Old Rod | 5 | 30% |
 | Pallet Town | Good Rod | 20–24 | 20% |
-| Route 10 | Old Rod | 5 | 30% |
 | Route 11 | Old Rod | 12–17 | 30% |
-| Route 12 | Old Rod | 5 | 30% |
-| Route 13 | Old Rod | 5 | 30% |
 | Route 19 | Old Rod | 5 | 30% |
 | Route 20 | Old Rod | 5 | 30% |
 | Route 20 | Surfing | 25–40 | 40% |

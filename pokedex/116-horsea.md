@@ -49,14 +49,8 @@
 | One Island Kindle Road | Super Rod | 15–25 | 80% |
 | One Island Treasure Beach | Good Rod | 5–15 | 80% |
 | One Island Treasure Beach | Super Rod | 15–25 | 80% |
-| Route 10 | Good Rod | 5–15 | 60% |
-| Route 10 | Super Rod | 15–35 | 84% |
 | Route 11 | Good Rod | 20–24 | 20% |
 | Route 11 | Surfing | 20–30 | 20% |
-| Route 12 | Good Rod | 5–15 | 60% |
-| Route 12 | Super Rod | 15–35 | 84% |
-| Route 13 | Good Rod | 5–15 | 60% |
-| Route 13 | Super Rod | 15–35 | 84% |
 | Route 19 | Good Rod | 5–15 | 60% |
 | Route 19 | Super Rod | 15–25 | 80% |
 | Route 19 | Surfing | 31–35 | 15% |

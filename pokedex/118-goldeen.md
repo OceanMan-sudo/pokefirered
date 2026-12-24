@@ -52,10 +52,10 @@
 | One Island Kindle Road | Old Rod | 5 | 70% |
 | One Island Treasure Beach | Old Rod | 5 | 70% |
 | Pallet Town | Old Rod | 5–10 | 30% |
-| Route 10 | Old Rod | 5 | 70% |
+| Route 10 | Old Rod | 10–15 | 30% |
 | Route 11 | Old Rod | 12–15 | 70% |
-| Route 12 | Old Rod | 5 | 70% |
-| Route 13 | Old Rod | 5 | 70% |
+| Route 12 | Old Rod | 10–15 | 30% |
+| Route 13 | Old Rod | 10–15 | 30% |
 | Route 19 | Old Rod | 5 | 70% |
 | Route 20 | Old Rod | 5 | 70% |
 | Route 21 North | Old Rod | 5 | 70% |

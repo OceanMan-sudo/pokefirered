@@ -43,9 +43,6 @@
 | One Island | Good Rod | 5–15 | 20% |
 | One Island Kindle Road | Good Rod | 5–15 | 20% |
 | One Island Treasure Beach | Good Rod | 5–15 | 20% |
-| Route 10 | Good Rod | 5–15 | 20% |
-| Route 12 | Good Rod | 5–15 | 20% |
-| Route 13 | Good Rod | 5–15 | 20% |
 | Route 19 | Good Rod | 5–15 | 20% |
 | Route 20 | Good Rod | 5–15 | 20% |
 | Route 21 North | Good Rod | 5–15 | 20% |

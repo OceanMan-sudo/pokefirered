@@ -27,7 +27,13 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Route 10 | Good Rod | 20–25 | 20% |
 | Route 10 | Grass | 24 | 5% |
+| Route 10 | Surfing | 34–38 | 15% |
+| Route 12 | Good Rod | 20–25 | 20% |
+| Route 12 | Surfing | 34–38 | 15% |
+| Route 13 | Good Rod | 20–25 | 20% |
+| Route 13 | Surfing | 34–38 | 15% |
 | Safari Zone Center | Surfing | 28–31 | 10% |
 | Safari Zone East | Surfing | 28–31 | 10% |
 | Safari Zone North | Surfing | 28–31 | 10% |

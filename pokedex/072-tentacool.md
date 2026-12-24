@@ -37,10 +37,10 @@
 | One Island | Surfing | 37–40 | 40% |
 | One Island Kindle Road | Surfing | 37–40 | 40% |
 | One Island Treasure Beach | Surfing | 37–40 | 40% |
-| Route 10 | Surfing | 5–40 | 100% |
+| Route 10 | Surfing | 20–30 | 20% |
 | Route 11 | Surfing | 32–38 | 35% |
-| Route 12 | Surfing | 5–40 | 100% |
-| Route 13 | Surfing | 5–40 | 100% |
+| Route 12 | Surfing | 20–30 | 20% |
+| Route 13 | Surfing | 20–30 | 20% |
 | Route 19 | Surfing | 25–40 | 40% |
 | Route 20 | Surfing | 30–40 | 20% |
 | Route 21 North | Surfing | 25–40 | 40% |

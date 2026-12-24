@@ -29,7 +29,10 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Rock Tunnel 1F | Grass | 20–21 | 10% |
+| Route 10 | Good Rod | 20–24 | 60% |
 | Route 10 | Grass | 17–20 | 20% |
+| Route 12 | Good Rod | 20–24 | 60% |
+| Route 13 | Good Rod | 20–24 | 60% |
 | Route 9 | Grass | 17–20 | 20% |
 | Safari Zone Center | Surfing | 20–30 | 20% |
 | Safari Zone East | Surfing | 20–30 | 20% |
