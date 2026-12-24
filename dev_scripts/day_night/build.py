@@ -1,20 +1,27 @@
 # Day/night: writes src/data/day_night_windows.h, the lit and normal graphics of the window tiles.
 # Run from the project folder: python3 dev_scripts/day_night/build.py
-# Rerun after changing the General or Celadon tiles.png. To light another building, add its tiles to GLASS.
+# Rerun after changing the tiles.png or metatiles of General or of any tileset in TOWNS. To light another
+# building, add its tiles to GLASS (and its palette to LIGHTS if it has none yet).
 #
 # At night each palette below gives one colour to the lamp light, so the window tiles are swapped for
 # versions whose glass uses that colour. Any other tile that uses it is swapped too, to a similar colour,
-# so that nothing else lights up.
-import glob, struct
+# so that nothing else lights up. The light colours of General are in use on every outdoor map, so the script
+# looks at every outdoor tileset and stops if one of them has a problem and isn't in TOWNS.
+import glob, re, struct
 from PIL import Image
 
 NUM_PRIMARY = 640
-LIGHT = {2: 15, 3: 8, 8: 13, 10: 9}      # palette: colour number that becomes the light
-INSTEAD = {3: 9}                          # what other tiles use in place of that colour
+# tileset: {palette: (colour number that becomes the light, glass colour it starts from)}
+LIGHTS = {
+    "General": {2: (15, 15), 3: (8, 12)},
+    "CeladonCity": {8: (13, 6), 10: (9, 10)},
+}
+INSTEAD = {3: 9}                          # what other tiles use in place of the light colour
+TOWNS = ["CeladonCity", "CeruleanCity", "SeviiIslands123", "SeviiIslands45"]
 # tile: (palette, colours that are glass, rows of the tile that hold glass)
 ALL = range(8)
 GLASS = {
-    "general": {
+    "General": {
         196: (3, (10, 12, 13), ALL),                                        # gym
         385: (3, (11, 13), ALL),                                            # POKéMON CENTER (lower half)
         557: (3, (10, 11, 12), ALL), 558: (3, (10, 11, 12), ALL),           # blue-roofed houses
@@ -26,66 +33,111 @@ GLASS = {
         629: (3, (11, 12), ALL), 630: (3, (11, 12), ALL),
         # Tile 384 (POKéMON CENTER, upper half) already has colour 15 of palette 2 to itself
     },
-    "celadon_city": {
+    "CeladonCity": {
         **{t: (10, (10,), ALL) for t in (657, 658, 659, 661, 674, 675)},    # Dept. Store front
         # The Dept. Store's angled side panes (648, 660, 662, 676, 678, 687) stay dark: lit, they look jagged
         703: (8, (6, 7), ALL),                                              # Game Corner
         763: (3, (13,), ALL), 779: (3, (12,), ALL),                         # Dept. Store top floor
     },
 }
+ALREADY_LIT = {384}
+
+def folder(name):
+    kind = "primary" if name == "General" else "secondary"
+    return [d for d in glob.glob(f"data/tilesets/{kind}/*") if d.replace("\\", "/").split("/")[-1].replace("_", "") == name.lower()][0]
 
 def tiles(path):
     im = Image.open(path); w, h = im.size; px = im.load()
     return [[px[tx * 8 + x, ty * 8 + y] & 15 for y in range(8) for x in range(8)]
             for ty in range(h // 8) for tx in range(w // 8)]
 
-prim = tiles("data/tilesets/primary/general/tiles.png")
-cel = tiles("data/tilesets/secondary/celadon_city/tiles.png")
-def tile(i):
-    if i < NUM_PRIMARY: return prim[i]
-    return cel[i - NUM_PRIMARY] if i - NUM_PRIMARY < len(cel) else [0] * 64
-
-used = {}                                 # tile -> palettes it is drawn with
-for f in ("primary/general", "secondary/celadon_city"):
-    b = open(f"data/tilesets/{f}/metatiles.bin", "rb").read()
+def add_uses(name, used):                 # tile -> palettes it is drawn with
+    b = open(folder(name) + "/metatiles.bin", "rb").read()
     for (e,) in struct.iter_unpack("<H", b):
         used.setdefault(e & 0x3FF, set()).add(e >> 12)
+
+def light_colours(name):
+    return {p: c for n in ("General", name) for p, (c, _) in LIGHTS.get(n, {}).items()}
+
+prim = tiles(folder("General") + "/tiles.png")
 
 # Doors have tiles of their own, which must not use a light colour either
 for name, p in (("general", 2), ("sliding_single", 3), ("sliding_double", 3), ("dept_store", 3)):
     for f in glob.glob(f"graphics/door_anims/{name}.png"):
-        if any(LIGHT[p] in t for t in tiles(f)):
+        if any(light_colours("CeladonCity")[p] in t for t in tiles(f)):
             raise SystemExit(f"door {name} uses the light colour of palette {p}")
 
 out = []
 def words(t):
     return ["0x%08X" % sum(t[r * 8 + x] << (4 * x) for x in range(8)) for r in range(8)]
 
-for name, lo, hi in (("general", 0, NUM_PRIMARY), ("celadon_city", NUM_PRIMARY, 1024)):
+def make(name, get, used, lo, hi):
+    light = light_colours(name)
     lit = {}
-    for i, (p, colours, rows) in GLASS[name].items():
-        if used.get(i) != {p}: raise SystemExit(f"tile {i}: palettes {used.get(i)}, expected {p}")
-        t = list(tile(i))
+    for i, (p, colours, rows) in GLASS.get(name, {}).items():
+        if used.get(i) != {p}: raise SystemExit(f"{name} tile {i}: palettes {used.get(i)}, expected {p}")
+        t = list(get(i))
         for r in rows:
             for x in range(8):
-                c = tile(i)[r * 8 + x]
-                if c in colours: t[r * 8 + x] = LIGHT[p]
-                elif c == LIGHT[p]: t[r * 8 + x] = INSTEAD[p]
-        if LIGHT[p] not in t: raise SystemExit(f"tile {i}: no glass found")
+                c = get(i)[r * 8 + x]
+                if c in colours: t[r * 8 + x] = light[p]
+                elif c == light[p]: t[r * 8 + x] = INSTEAD[p]
+        if light[p] not in t: raise SystemExit(f"{name} tile {i}: no glass found")
         lit[i] = t
     for i, ps in used.items():
-        if not lo <= i < hi or i in lit or i == 384: continue
-        for p in ps & set(LIGHT):
-            if LIGHT[p] in tile(i):
-                if ps != {p}: raise SystemExit(f"tile {i} is drawn with palettes {ps}")
-                lit[i] = [INSTEAD[p] if c == LIGHT[p] else c for c in tile(i)]
+        if not lo <= i < hi or i in lit or i in ALREADY_LIT: continue
+        for p in ps & set(light):
+            if light[p] in get(i):
+                if ps != {p}: raise SystemExit(f"{name} tile {i} is drawn with palettes {ps}")
+                lit[i] = [INSTEAD[p] if c == light[p] else c for c in get(i)]
+    return lit
+
+def write(name, lit, get):
     ids = sorted(lit)
-    cname = {"general": "General", "celadon_city": "CeladonCity"}[name]
-    out.append(f"static const u16 sWindowTileIds_{cname}[] = {{{', '.join(map(str, ids))}}};\n")
-    for kind, get in (("Lit", lit.get), ("Normal", tile)):
-        out.append(f"static const u32 sWindowTiles_{cname}_{kind}[][8] =\n{{")
-        out += ["    {" + ", ".join(words(get(i))) + "}," for i in ids]
+    lights = LIGHTS.get(name, {})
+    if lights:
+        out.append(f"static const struct WindowLight sWindowLights_{name}[] = {{" + ", ".join(f"{{{p}, {c}, {g}}}" for p, (c, g) in lights.items()) + "};\n")
+    out.append(f"static const u16 sWindowTileIds_{name}[] = {{{', '.join(map(str, ids))}}};\n")
+    for kind, f in (("Lit", lit.get), ("Normal", get)):
+        out.append(f"static const u32 sWindowTiles_{name}_{kind}[][8] =\n{{")
+        out.extend("    {" + ", ".join(words(f(i))) + "}," for i in ids)
         out.append("};\n")
     print(name, ids)
+
+used = {}
+add_uses("General", used)
+add_uses("CeladonCity", used)
+write("General", make("General", lambda i: prim[i], used, 0, NUM_PRIMARY), lambda i: prim[i])
+
+outdoor = set()
+import json
+layouts = {l["id"]: l for l in json.load(open("data/layouts/layouts.json", encoding="utf-8"))["layouts"] if l}
+for f in glob.glob("data/maps/*/map.json"):
+    m = json.load(open(f, encoding="utf-8"))
+    l = layouts.get(m["layout"])
+    if m["map_type"] in ("MAP_TYPE_TOWN", "MAP_TYPE_ROUTE") and l["primary_tileset"] == "gTileset_General":
+        outdoor.add(l["secondary_tileset"].replace("gTileset_", ""))
+
+for name in TOWNS + sorted(outdoor - set(TOWNS)):
+    sec = tiles(folder(name) + "/tiles.png")
+    def get(i, sec=sec):
+        if i < NUM_PRIMARY: return prim[i]
+        return sec[i - NUM_PRIMARY] if i - NUM_PRIMARY < len(sec) else [0] * 64
+    used = {}
+    add_uses(name, used)
+    # A shared window drawn in another palette by a town would not light up, but show an odd colour
+    for i, (p, _, _) in GLASS["General"].items():
+        if used.get(i, {p}) != {p}: print(f"  note: {name} draws window tile {i} with palettes {used[i]}")
+    lit = make(name, get, used, NUM_PRIMARY, 1024)
+    if name in TOWNS: write(name, lit, get)
+    elif lit: raise SystemExit(f"{name}: tiles {sorted(lit)} use a light colour; add the tileset to TOWNS")
+
+out.append("static const struct WindowTiles sWindowTiles[] =\n{")
+for name in ["General"] + TOWNS:
+    has = name in LIGHTS
+    out.append(f"    {{&gTileset_{name}, {'sWindowLights_' + name if has else 'NULL'}, sWindowTileIds_{name}, sWindowTiles_{name}_Lit, "
+               f"sWindowTiles_{name}_Normal, ARRAY_COUNT(sWindowTileIds_{name}), {f'ARRAY_COUNT(sWindowLights_{name})' if has else '0'}}},")
+out.append("};\n")
+ext = "\n".join(f"extern const struct Tileset gTileset_{n};" for n in ["General"] + TOWNS) + "\n"
 open("src/data/day_night_windows.h", "w", newline="\n").write(
-    "// Made by dev_scripts/day_night/build.py: do not edit by hand.\n\n" + "\n".join(out))
+    "// Made by dev_scripts/day_night/build.py: do not edit by hand.\n\n" + ext + "\n" + "\n".join(out))

@@ -1,5 +1,13 @@
 // Made by dev_scripts/day_night/build.py: do not edit by hand.
 
+extern const struct Tileset gTileset_General;
+extern const struct Tileset gTileset_CeladonCity;
+extern const struct Tileset gTileset_CeruleanCity;
+extern const struct Tileset gTileset_SeviiIslands123;
+extern const struct Tileset gTileset_SeviiIslands45;
+
+static const struct WindowLight sWindowLights_General[] = {{2, 15, 15}, {3, 8, 12}};
+
 static const u16 sWindowTileIds_General[] = {196, 385, 552, 557, 558, 568, 583, 584, 599, 600, 611, 612, 613, 614, 627, 628, 629, 630};
 
 static const u32 sWindowTiles_General_Lit[][8] =
@@ -46,6 +54,8 @@ static const u32 sWindowTiles_General_Normal[][8] =
     {0x56CCBCCC, 0x56CCCCCC, 0x55555555, 0x59999999, 0x98888888, 0x00000000, 0x00000000, 0x00000000},
 };
 
+static const struct WindowLight sWindowLights_CeladonCity[] = {{8, 13, 6}, {10, 9, 10}};
+
 static const u16 sWindowTileIds_CeladonCity[] = {657, 658, 659, 661, 674, 675, 703, 760, 761, 763, 776, 777, 779};
 
 static const u32 sWindowTiles_CeladonCity_Lit[][8] =
@@ -80,4 +90,59 @@ static const u32 sWindowTiles_CeladonCity_Normal[][8] =
     {0x8875F717, 0x8875F717, 0x8875F717, 0x55551717, 0xFFFFF717, 0x77577117, 0x87571117, 0x57571117},
     {0x88888888, 0x88888888, 0x88888888, 0x55555555, 0xFFFFFFFF, 0x77775777, 0x88875788, 0x55575755},
     {0x7CCCCCC7, 0x7CCCCCC7, 0x77777777, 0x22222222, 0x44444444, 0x77777777, 0x55555555, 0x55555555},
+};
+
+static const u16 sWindowTileIds_CeruleanCity[] = {680, 695, 696, 734};
+
+static const u32 sWindowTiles_CeruleanCity_Lit[][8] =
+{
+    {0x00000007, 0x00000072, 0x00000073, 0x00000075, 0x77000077, 0x91707773, 0x9977AA72, 0x997ACC73},
+    {0x77000000, 0x73700000, 0x97570000, 0x09770000, 0x59670000, 0x97700000, 0x75550000, 0x50000000},
+    {0x75AC7775, 0xD7C76777, 0xD7777799, 0x72275900, 0x73376955, 0x07707799, 0x55555577, 0x55555555},
+    {0x00077777, 0x07777777, 0x767977D7, 0x7697DD77, 0x76907796, 0x07799977, 0x55577755, 0x00055555},
+};
+
+static const u32 sWindowTiles_CeruleanCity_Normal[][8] =
+{
+    {0x00000007, 0x00000072, 0x00000073, 0x00000075, 0x77000077, 0x81707773, 0x8877AA72, 0x997ACC73},
+    {0x77000000, 0x73700000, 0x97570000, 0x09770000, 0x58670000, 0x87700000, 0x75550000, 0x50000000},
+    {0x75AC7775, 0xD7C76777, 0xD7777799, 0x72275900, 0x73376855, 0x07707788, 0x55555577, 0x55555555},
+    {0x00077777, 0x07777777, 0x767977D7, 0x7697DD77, 0x76807786, 0x07788877, 0x55577755, 0x00055555},
+};
+
+static const u16 sWindowTileIds_SeviiIslands123[] = {744, 745};
+
+static const u32 sWindowTiles_SeviiIslands123_Lit[][8] =
+{
+    {0x00000000, 0x77777777, 0xAAAAAAA7, 0xDDDDDDA7, 0x999999A7, 0x999999A7, 0x999999A7, 0x999999A7},
+    {0x00000000, 0x07777777, 0x07AAAAAA, 0x07ADDDDD, 0x07A99999, 0x57A99999, 0x57A99999, 0x57A99999},
+};
+
+static const u32 sWindowTiles_SeviiIslands123_Normal[][8] =
+{
+    {0x00000000, 0x77777777, 0xAAAAAAA7, 0xDDDDDDA7, 0x888888A7, 0x999998A7, 0x999998A7, 0x999998A7},
+    {0x00000000, 0x07777777, 0x07AAAAAA, 0x07ADDDDD, 0x07A88888, 0x57A99999, 0x57A99999, 0x57A99999},
+};
+
+static const u16 sWindowTileIds_SeviiIslands45[] = {710, 726};
+
+static const u32 sWindowTiles_SeviiIslands45_Lit[][8] =
+{
+    {0x56999995, 0x56999995, 0x56999995, 0x56999995, 0x56999995, 0x56999995, 0x56999995, 0x56999995},
+    {0x56999995, 0x56999995, 0x56999995, 0x56999995, 0x56999995, 0x56999995, 0x77555557, 0x55777775},
+};
+
+static const u32 sWindowTiles_SeviiIslands45_Normal[][8] =
+{
+    {0x56999985, 0x56999985, 0x56999985, 0x56999985, 0x56999985, 0x56999985, 0x56999985, 0x56999985},
+    {0x56999985, 0x56999985, 0x56999985, 0x56999985, 0x56999985, 0x56999985, 0x77555557, 0x55777775},
+};
+
+static const struct WindowTiles sWindowTiles[] =
+{
+    {&gTileset_General, sWindowLights_General, sWindowTileIds_General, sWindowTiles_General_Lit, sWindowTiles_General_Normal, ARRAY_COUNT(sWindowTileIds_General), ARRAY_COUNT(sWindowLights_General)},
+    {&gTileset_CeladonCity, sWindowLights_CeladonCity, sWindowTileIds_CeladonCity, sWindowTiles_CeladonCity_Lit, sWindowTiles_CeladonCity_Normal, ARRAY_COUNT(sWindowTileIds_CeladonCity), ARRAY_COUNT(sWindowLights_CeladonCity)},
+    {&gTileset_CeruleanCity, NULL, sWindowTileIds_CeruleanCity, sWindowTiles_CeruleanCity_Lit, sWindowTiles_CeruleanCity_Normal, ARRAY_COUNT(sWindowTileIds_CeruleanCity), 0},
+    {&gTileset_SeviiIslands123, NULL, sWindowTileIds_SeviiIslands123, sWindowTiles_SeviiIslands123_Lit, sWindowTiles_SeviiIslands123_Normal, ARRAY_COUNT(sWindowTileIds_SeviiIslands123), 0},
+    {&gTileset_SeviiIslands45, NULL, sWindowTileIds_SeviiIslands45, sWindowTiles_SeviiIslands45_Lit, sWindowTiles_SeviiIslands45_Normal, ARRAY_COUNT(sWindowTileIds_SeviiIslands45), 0},
 };

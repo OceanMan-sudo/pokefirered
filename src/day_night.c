@@ -1,4 +1,4 @@
-// Day/night cycle (prototype, 23 December 2026). Plan: docs/owner_notes/2026-12-23_day_night.md
+// Day/night cycle (December 2026). Plan: docs/owner_notes/2026-12-23_day_night.md
 //
 // The tint is added at the very last step: each frame the finished field colours (fades, weather and
 // flashes included) are copied through it, and that copy is what goes to the screen. The game's own colour
@@ -13,12 +13,10 @@
 #include "quest_log.h"
 #include "script.h"
 #include "constants/field_effects.h"
+#include "constants/map_types.h"
 #include "constants/maps.h"
 #include "constants/quest_log.h"
 #include "constants/weather.h"
-#include "data/day_night_windows.h"
-
-extern const struct Tileset gTileset_CeladonCity;
 extern u8 gPaletteDecompressionBuffer[];
 
 #define CYCLE_SECONDS   (120 * 60)
@@ -53,8 +51,23 @@ static const u8 sTints[][3] =
     [TIME_SUNRISE]     = {61, 51, 55},
 };
 
-// Prototype area. For the whole game this becomes a check for MAP_TYPE_TOWN and MAP_TYPE_ROUTE.
-static const u16 sDayNightMaps[] = {MAP_CELADON_CITY, MAP_ROUTE7, MAP_ROUTE16, MAP_ROUTE10};
+// Towns and routes have day and night (by map type). These are the exceptions.
+static const u16 sNeverTintedMaps[] =
+{
+    MAP_VIRIDIAN_FOREST,           // the woods have a shade of their own
+    MAP_THREE_ISLAND_BERRY_FOREST,
+    MAP_BIRTH_ISLAND_EXTERIOR,     // boss scene, like ZAPDOS's roof and Mt. Ember's summit (left out by their type)
+};
+
+// Open air, but counted as indoor maps
+static const u16 sOpenAirMaps[] =
+{
+    MAP_CELADON_CITY_DEPARTMENT_STORE_ROOF,
+    MAP_CELADON_CITY_CONDOMINIUMS_ROOF,
+    MAP_SSANNE_EXTERIOR,
+    MAP_SSANNE_DECK,
+    MAP_TRAINER_TOWER_ROOF,
+};
 
 struct WindowLight
 {
@@ -63,15 +76,19 @@ struct WindowLight
     u8 glassColor; // the glass colour it starts from when the lights come on
 };
 
-// The first two belong to the shared outdoor tileset, the rest to Celadon's
-#define NUM_GENERAL_LIGHTS 2
-static const struct WindowLight sWindowLights[] =
+struct WindowTiles
 {
-    {2, 15, 15},
-    {3, 8, 12},
-    {8, 13, 6},
-    {10, 9, 10},
+    const struct Tileset *tileset;
+    const struct WindowLight *lights;
+    const u16 *ids;
+    const u32 (*lit)[8];
+    const u32 (*normal)[8];
+    u16 numIds;
+    u16 numLights;
 };
+
+// sWindowTiles: entry 0 is the shared outdoor tileset, then one entry for each town tileset that needs one
+#include "data/day_night_windows.h"
 
 EWRAM_DATA u8 gFieldTintState = FIELD_TINT_OFF;
 EWRAM_DATA bool8 gDayNightJustLoaded = FALSE; // set by SetMainCallback2: change at once, without a fade
@@ -108,24 +125,44 @@ static u32 GetTimeOfDay(void)
     return TIME_SUNRISE;
 }
 
-static bool32 IsDayNightMap(void)
+static bool32 IsMapInList(const u16 *maps, u32 count)
 {
     u32 i;
     u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
 
-    for (i = 0; i < ARRAY_COUNT(sDayNightMaps); i++)
+    for (i = 0; i < count; i++)
     {
-        if (sDayNightMaps[i] == map)
+        if (maps[i] == map)
             return TRUE;
     }
     return FALSE;
 }
 
-static u32 GetNumWindowLights(void)
+static bool32 IsDayNightMap(void)
 {
-    if (gMapHeader.mapLayout->secondaryTileset == &gTileset_CeladonCity)
-        return ARRAY_COUNT(sWindowLights);
-    return NUM_GENERAL_LIGHTS;
+    if (gSaveBlock2Ptr->optionsDayNightOff)
+        return FALSE;
+    if (gMapHeader.mapType == MAP_TYPE_TOWN || gMapHeader.mapType == MAP_TYPE_ROUTE)
+        return !IsMapInList(sNeverTintedMaps, ARRAY_COUNT(sNeverTintedMaps));
+    return IsMapInList(sOpenAirMaps, ARRAY_COUNT(sOpenAirMaps));
+}
+
+static bool32 HasWindowTiles(void)
+{
+    return gMapHeader.mapLayout->primaryTileset == sWindowTiles[0].tileset;
+}
+
+// The town's own window tiles, or NULL if it has none
+static const struct WindowTiles *GetTownWindowTiles(void)
+{
+    u32 i;
+
+    for (i = 1; i < ARRAY_COUNT(sWindowTiles); i++)
+    {
+        if (gMapHeader.mapLayout->secondaryTileset == sWindowTiles[i].tileset)
+            return &sWindowTiles[i];
+    }
+    return NULL;
 }
 
 static u32 TintColor(u32 color)
@@ -144,21 +181,20 @@ static s32 Mix(s32 from, s32 to, s32 step, s32 numSteps)
 
 // Puts the light colours in the game's own buffers, so fades and rain treat them like any other colour.
 // They are left out of the tint, so they get the tinted glass colour here while the lights come on.
-static void UpdateLightColors(void)
+static void UpdateTilesetLightColors(const struct WindowTiles *windows)
 {
     u32 i;
-    u32 numLights = GetNumWindowLights();
 
-    for (i = 0; i < numLights; i++)
+    for (i = 0; i < windows->numLights; i++)
     {
-        const struct WindowLight *light = &sWindowLights[i];
-        const struct Tileset *tileset = (i < NUM_GENERAL_LIGHTS) ? gMapHeader.mapLayout->primaryTileset : gMapHeader.mapLayout->secondaryTileset;
+        const struct WindowLight *light = &windows->lights[i];
+        const u16 *palette = windows->tileset->palettes[light->palette];
         u32 offset = BG_PLTT_ID(light->palette) + light->color;
         u32 color;
 
         if (sLightsOn)
         {
-            u32 glass = TintColor(tileset->palettes[light->palette][light->glassColor]);
+            u32 glass = TintColor(palette[light->glassColor]);
             u32 r = Mix(glass & 31, LIGHT_COLOR & 31, sLightLevel, LIGHT_STEPS);
             u32 g = Mix((glass >> 5) & 31, (LIGHT_COLOR >> 5) & 31, sLightLevel, LIGHT_STEPS);
             u32 b = Mix((glass >> 10) & 31, (LIGHT_COLOR >> 10) & 31, sLightLevel, LIGHT_STEPS);
@@ -166,7 +202,7 @@ static void UpdateLightColors(void)
         }
         else
         {
-            color = tileset->palettes[light->palette][light->color];
+            color = palette[light->color];
         }
 
         if (gPlttBufferUnfaded[offset] != color)
@@ -177,6 +213,17 @@ static void UpdateLightColors(void)
                 ApplyWeatherGammaShiftToPal(light->palette);
         }
     }
+}
+
+static void UpdateLightColors(void)
+{
+    const struct WindowTiles *town = GetTownWindowTiles();
+
+    if (!HasWindowTiles())
+        return;
+    UpdateTilesetLightColors(&sWindowTiles[0]);
+    if (town != NULL)
+        UpdateTilesetLightColors(town);
 }
 
 static void SetTime(u32 time)
@@ -207,7 +254,7 @@ void DayNight_Update(bool32 canChange)
     {
         if (IsDayNightMap())
             time = GetTimeOfDay();
-        wantLights = (time == TIME_NIGHT || time == TIME_FIRST_LIGHT) && gGlobalFieldTintMode == QL_TINT_NONE;
+        wantLights = (time == TIME_NIGHT || time == TIME_FIRST_LIGHT) && gGlobalFieldTintMode == QL_TINT_NONE && HasWindowTiles();
 
         if (gDayNightJustLoaded)
         {
@@ -288,6 +335,19 @@ static bool32 IsSpritePaletteTinted(u32 slot)
     return tag >= 0x1000 && tag < 0x1300 && tag != FLDEFF_PAL_TAG_POKEBALL_TRAIL;
 }
 
+// The lights are not tinted
+static void KeepLightColors(const struct WindowTiles *windows)
+{
+    u16 *dest = (u16 *)gPaletteDecompressionBuffer;
+    u32 i;
+
+    for (i = 0; i < windows->numLights; i++)
+    {
+        u32 offset = BG_PLTT_ID(windows->lights[i].palette) + windows->lights[i].color;
+        dest[offset] = gPlttBufferFaded[offset];
+    }
+}
+
 void DayNight_ApplyTint(void)
 {
     // On the stack, which is in fast memory
@@ -326,38 +386,41 @@ void DayNight_ApplyTint(void)
         }
     }
 
-    if (sLightsOn)
+    if (sLightsOn && HasWindowTiles())
     {
-        u32 numLights = GetNumWindowLights();
+        const struct WindowTiles *town = GetTownWindowTiles();
 
-        dest = (u16 *)gPaletteDecompressionBuffer;
-        for (i = 0; i < numLights; i++)
-        {
-            u32 offset = BG_PLTT_ID(sWindowLights[i].palette) + sWindowLights[i].color;
-            dest[offset] = gPlttBufferFaded[offset];
-        }
+        KeepLightColors(&sWindowTiles[0]);
+        if (town != NULL)
+            KeepLightColors(town);
     }
     gFieldTintState = FIELD_TINT_READY;
 }
 
-static void CopyWindowTiles(const u16 *ids, const u32 (*tiles)[8], u32 count)
+static void CopyWindowTiles(const struct WindowTiles *windows)
 {
+    const u32 (*tiles)[8] = sLightsOn ? windows->lit : windows->normal;
     u32 i;
 
-    for (i = 0; i < count; i++)
-        CpuFastCopy(tiles[i], (void *)(BG_VRAM + TILE_OFFSET_4BPP(ids[i])), TILE_SIZE_4BPP);
+    for (i = 0; i < windows->numIds; i++)
+        CpuFastCopy(tiles[i], (void *)(BG_VRAM + TILE_OFFSET_4BPP(windows->ids[i])), TILE_SIZE_4BPP);
 }
 
 // Runs at the screen refresh, together with the colours, so tiles and colours change in the same frame
 void DayNight_TransferWindowTiles(void)
 {
+    const struct WindowTiles *town;
+
     if (!sCopyWindows)
         return;
 
     sCopyWindows = FALSE;
-    CopyWindowTiles(sWindowTileIds_General, sLightsOn ? sWindowTiles_General_Lit : sWindowTiles_General_Normal, ARRAY_COUNT(sWindowTileIds_General));
-    if (GetNumWindowLights() != NUM_GENERAL_LIGHTS)
-        CopyWindowTiles(sWindowTileIds_CeladonCity, sLightsOn ? sWindowTiles_CeladonCity_Lit : sWindowTiles_CeladonCity_Normal, ARRAY_COUNT(sWindowTileIds_CeladonCity));
+    if (!HasWindowTiles())
+        return;
+    CopyWindowTiles(&sWindowTiles[0]);
+    town = GetTownWindowTiles();
+    if (town != NULL)
+        CopyWindowTiles(town);
 }
 
 // TEMPORARY, with the debug menu. Moves the day/night clock, which then runs on from there.

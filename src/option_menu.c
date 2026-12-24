@@ -30,12 +30,13 @@ enum
     MENUITEM_AUTORUN,
     MENUITEM_AUTOSURF,
     MENUITEM_BATTLEINTRO,
+    MENUITEM_DAYNIGHT,
     MENUITEM_CANCEL,
     MENUITEM_COUNT
 };
 
 #define MENUITEM_SECOND_PAGE MENUITEM_LEVELCAP
-#define PAGE_HINT_ROW        6 // bottom line of the window
+#define PAGE_HINT_ROW        6 // bottom line of the window (CANCEL is there on the second page, which is full)
 
 // Window Ids
 enum
@@ -145,13 +146,14 @@ static const struct BgTemplate sOptionMenuBgTemplates[] =
 };
 
 static const u16 sOptionMenuPalette[] = INCBIN_U16("graphics/misc/option_menu.gbapal");
-static const u16 sOptionMenuItemCounts[MENUITEM_COUNT] = {4, 2, 2, 2, 2, 10, 2, 2, 2, 2, 2, 0};
+static const u16 sOptionMenuItemCounts[MENUITEM_COUNT] = {4, 2, 2, 2, 2, 10, 2, 2, 2, 2, 2, 2, 0};
 
 static const u8 sText_LevelCap[] = _("LEVEL CAP");
 static const u8 sText_TrainerItems[] = _("ITEMS VS TRAINERS");
 static const u8 sText_AutoRun[] = _("AUTO RUN");
 static const u8 sText_AutoSurf[] = _("AUTO FAST SURF");
 static const u8 sText_BattleIntro[] = _("BATTLE INTRO");
+static const u8 sText_DayNight[] = _("DAY AND NIGHT");
 static const u8 sText_Normal[] = _("NORMAL");
 static const u8 sText_Fast[] = _("FAST");
 static const u8 sText_On[] = _("ON");
@@ -160,7 +162,6 @@ static const u8 sText_CapOnLevel[] = _("ON (Lv. ");
 static const u8 sText_CapOnLevelEnd[] = _(")");
 static const u8 sText_CapOnNone[] = _("ON (NONE)");
 static const u8 sText_MoreBelow[] = _("DOWN: MORE OPTIONS");
-static const u8 sText_MoreAbove[] = _("UP: MORE OPTIONS");
 
 static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
 {
@@ -175,6 +176,7 @@ static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
     [MENUITEM_AUTORUN]     = sText_AutoRun,
     [MENUITEM_AUTOSURF]    = sText_AutoSurf,
     [MENUITEM_BATTLEINTRO] = sText_BattleIntro,
+    [MENUITEM_DAYNIGHT]    = sText_DayNight,
     [MENUITEM_CANCEL]      = gText_OptionMenuCancel,
 };
 
@@ -271,6 +273,7 @@ void CB2_OptionsMenuFromStartMenu(void)
     sOptionMenuPtr->option[MENUITEM_AUTORUN] = gSaveBlock2Ptr->optionsAutoRun;
     sOptionMenuPtr->option[MENUITEM_AUTOSURF] = !gSaveBlock2Ptr->optionsAutoSurfOff;
     sOptionMenuPtr->option[MENUITEM_BATTLEINTRO] = !gSaveBlock2Ptr->optionsBattleIntroNormal;
+    sOptionMenuPtr->option[MENUITEM_DAYNIGHT] = !gSaveBlock2Ptr->optionsDayNightOff;
     
     for (i = 0; i < MENUITEM_COUNT - 1; i++)
     {
@@ -587,6 +590,7 @@ static void BufferOptionMenuString(u8 selection)
     case MENUITEM_TRAINERITEMS:
     case MENUITEM_AUTORUN:
     case MENUITEM_AUTOSURF:
+    case MENUITEM_DAYNIGHT:
         AddTextPrinterParameterized3(1, FONT_NORMAL, x, y, dst, -1, sOffOnOptions[sOptionMenuPtr->option[selection]]);
         break;
     case MENUITEM_BATTLEINTRO:
@@ -615,6 +619,7 @@ static void CloseAndSaveOptionMenu(u8 taskId)
     gSaveBlock2Ptr->optionsAutoRun = sOptionMenuPtr->option[MENUITEM_AUTORUN];
     gSaveBlock2Ptr->optionsAutoSurfOff = !sOptionMenuPtr->option[MENUITEM_AUTOSURF];
     gSaveBlock2Ptr->optionsBattleIntroNormal = !sOptionMenuPtr->option[MENUITEM_BATTLEINTRO];
+    gSaveBlock2Ptr->optionsDayNightOff = !sOptionMenuPtr->option[MENUITEM_DAYNIGHT];
     SetPokemonCryStereo(gSaveBlock2Ptr->optionsSound);
     FREE_AND_SET_NULL(sOptionMenuPtr);
     DestroyTask(taskId);
@@ -656,7 +661,6 @@ static void LoadOptionMenuItemNames(void)
 {
     u8 i;
     u8 row;
-    const u8 *hint;
     
     sOptionMenuPtr->shownPage = GetOptionMenuPage(sOptionMenuPtr->cursorPos);
     FillWindowPixelBuffer(1, PIXEL_FILL(1));
@@ -667,8 +671,8 @@ static void LoadOptionMenuItemNames(void)
         row = GetOptionMenuRow(i);
         AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, sOptionMenuItemsNames[i], 8, (u8)((row * (GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT))) + 2) - row, TEXT_SKIP_DRAW, NULL);
     }
-    hint = (sOptionMenuPtr->shownPage == 0) ? sText_MoreBelow : sText_MoreAbove;
-    AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, hint, 8, (u8)((PAGE_HINT_ROW * (GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT))) + 2) - PAGE_HINT_ROW, TEXT_SKIP_DRAW, NULL);
+    if (sOptionMenuPtr->shownPage == 0)
+        AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, sText_MoreBelow, 8, (u8)((PAGE_HINT_ROW * (GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT))) + 2) - PAGE_HINT_ROW, TEXT_SKIP_DRAW, NULL);
 }
 
 static u8 GetOptionMenuPage(u16 item)
