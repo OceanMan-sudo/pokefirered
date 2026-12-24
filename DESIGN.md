@@ -587,10 +587,10 @@ It then sends out the best of those teammates, every time. Boosting, healing, sc
 | Sabrina | Mr. Mime 43, Espeon 42, Haunter 43, Girafarig 43, Alakazam 46 (TwistedSpoon) (15 December) | Changed |
 | Blaine | Magcargo 47, Rapidash 48, Magmar 48 (Expert Belt), Octillery 47 (Sniper), Arcanine 49 (Sitrus Berry) (22 December) | Changed |
 | Giovanni | Persian 50 (Scope Lens, Technician), Dugtrio 48 (Soft Sand, Arena Trap), Rhydon 51 (Muscle Band, Solid Rock), Kangaskhan 48 (Salac Berry), Nidoqueen 52 and Nidoking 52 (Sitrus Berry, Sheer Force) (23 December) | Changed |
-| Lorelei | Dewgong 52, Cloyster 51, Slowbro 52, Jynx 54, Lapras 54 | Original |
-| Bruno | Onix 51, Hitmonchan 53, Hitmonlee 53, Onix 54, Machamp 56 | Original |
-| Agatha | Gengar 54, Golbat 54, Haunter 53, Arbok 56, Gengar 58 | Original |
-| Lance | Gyarados 56, Dragonair 54, Dragonair 54, Aerodactyl 58, Dragonite 60 | Original |
+| Lorelei | Jynx 52, Dewgong 51, Cloyster 51, Slowbro 52, Lapras 53 (23 December) | Changed |
+| Bruno | Steelix 53, Hitmontop 52, Hitmonchan 52, Hitmonlee 52, Machamp 54 (23 December) | Changed |
+| Agatha | Gengar 54, Crobat 53, Arbok 53, Misdreavus 55, Gengar 56 (23 December) | Changed |
+| Lance | Gyarados 57, Aerodactyl 57, Dragonair 56, Kangaskhan 56, Dragonite 58 ([movesets](docs/owner_notes/2026-12-23_elite_four.md)) (23 December) | Changed |
 
 The rival's first two fights were changed on 1 December (Route 22: Pidgey 9 and starter 9; Cerulean: Pidgeotto 18 with a Shell Bell, Abra 15, Eevee 17, starter 18 with an Oran Berry); the S.S. ANNE fight's EEVEE is level 23 (3 December). Pokémon Tower (5 December): Pidgeotto 28, Element 1 27, Eevee 28, Kadabra 26, starter 29 (second form) with a Sitrus Berry, Pidgeotto with a Shell Bell; movesets in [CHANGELOG.md](CHANGELOG.md#trainers). **Element 1** is a fifth team member from the Pokémon Tower on, chosen by the player's starter: Bulbasaur → Krabby, Charmander → Exeggcute, Squirtle → Growlithe; it is fully evolved from Silph Co. on (15 December), where EEVEE is JOLTEON, FLAREON or VAPOREON (player chose Bulbasaur, Charmander, Squirtle). Second Route 22 fight (23 December): the Silph Co. team plus HERACROSS, 49–52 ([notes](docs/owner_notes/2026-12-23_route22_rival.md)). His Champion teams are unchanged. Full movesets for changed trainers are in [CHANGELOG.md](CHANGELOG.md#trainers). Koga, Erika and Lt. Surge were committed with the note "UNTESTED".
 

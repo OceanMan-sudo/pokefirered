@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Elite Four (23 December, owner, [notes](docs/owner_notes/2026-12-23_elite_four.md)):** new teams of five for LORELEI, BRUNO, AGATHA and LANCE (Lv 51–58), with items, abilities and moves. Full game built; not played.
 - **New ability NO GUARD (23 December, owner):** every move used by or on its holder hits, also during DIG, FLY and DIVE. Second ability of the PIDGEY and MACHOP families (MACHAMP's IRON FIST is gone). SLOWPOKE and SLOWBRO have REGENERATOR in place of OBLIVIOUS. Full game built; not played.
 - **Post-Champion rematches, JOY & MEG, TM swap (23 December, owner):** SHEA, HUGH, AMIRA, FINN and JOY & MEG's post-Champion teams match their new ones, and CHAD stays a {PKMN} BREEDER. JOY & MEG have four CHANSEY beside the BLISSEYS (48; 55 after the Champion). TMs: FOCUS PUNCH to Victory Road 2F, HAIL to Seafoam B1F (was a WATER STONE), PROTECT to the Celadon Dept. Store 2F clerk, Route 2's PROTECT ball removed.
 - **Prize room coin box (23 December, owner's screenshots):** the move tutor's menu was two tiles too wide and wiped the right side of the COINS box; prices now sit closer to the move names, like the POKéMON prize menu.

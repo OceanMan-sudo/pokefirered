@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **Elite Four:** his draft teams are reviewed, suggestions sent 23 December, nothing in the game yet ([draft](docs/owner_notes/2026-12-23_elite_four.md)).
+- **Elite Four** is in, untested ([teams](docs/owner_notes/2026-12-23_elite_four.md)). **Champion draft** sent 23 December: the Route 22 team at 57–60, level cap to 60; waiting for his answer, nothing changed yet (cap still 63).
 - **NO GUARD** (PIDGEOT and MACHAMP families, second ability) and REGENERATOR on SLOWPOKE and SLOWBRO are in and built, waiting for his test. He is working on the Elite Four (23 December).
 - **The League's levels:** the owner finished Victory Road 23 December with every trainer in the region beaten: CHARIZARD 52, POLIWRATH 53, SNEASEL "FEINT" 53, KANGASKHAN 52, BUTTERFREE 52, ELECTABUZZ 53. He is fine with grinding first (JOY & MEG on Bond Bridge now have two BLISSEY and four CHANSEY for it: 15,732 EXP a fight, about 27 fights for this team to reach 60). Suggested Elite Four 53–58, Champion and level cap 60; waiting for his choice (nothing changed yet).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
