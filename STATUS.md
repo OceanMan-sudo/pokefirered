@@ -24,7 +24,9 @@
 
 ## Waiting on the owner
 
-- **Route 22 rival, Route 23 and Victory Road:** everything is in (rival 49–53 with HERACROSS and new lines, wild tables, items, 12 trainers); the owner is testing the whole way to the League and will decide the Elite Four's levels from it ([Victory Road](docs/owner_notes/2026-12-23_route23_victory_road.md), [rival](docs/owner_notes/2026-12-23_route22_rival.md)). The League is next.
+- **The League's levels:** the owner finished Victory Road 23 December with every trainer in the region beaten: CHARIZARD 52, POLIWRATH 53, SNEASEL "FEINT" 53, KANGASKHAN 52, BUTTERFREE 52, ELECTABUZZ 53. He is fine with grinding first (JOY & MEG's BLISSEYS on Bond Bridge were added for it: 5,244 EXP a fight, about 70 to 80 fights for this team to reach 60). Waiting for him to choose the Elite Four's levels.
+- **TM swap (proposed, not in):** FOCUS PUNCH to Victory Road 2F (HAIL's ball), HAIL to Seafoam, the Seafoam item to Route 2 (PROTECT's ball), PROTECT to the Celadon Dept. Store 2F clerk. Suggested Seafoam item: B1F's WATER STONE. Waiting for his yes.
+- **JOY & MEG after the Champion:** their rematch team is still two CLEFAIRY 49, so the BLISSEY grind ends there; suggested giving them BLISSEYS too.
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
 - Lavender Town's full revisit (planned after Route 8 and Celadon; only the first changes are done).

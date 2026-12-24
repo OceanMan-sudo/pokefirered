@@ -149,61 +149,61 @@ CeladonCity_GameCorner_PrizeRoom_Text_MenuFairyFeather::
     .string "FAIRY FEATHER$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuMetronome::
-    .string "METRONOME{CLEAR_TO 0x62}{FONT_SMALL} 300 COINS$"
+    .string "METRONOME{CLEAR_TO 0x55}{FONT_SMALL} 300 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuMimic::
-    .string "MIMIC{CLEAR_TO 0x62}{FONT_SMALL} 300 COINS$"
+    .string "MIMIC{CLEAR_TO 0x55}{FONT_SMALL} 300 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuSeismicToss::
-    .string "SEISMIC TOSS{CLEAR_TO 0x62}{FONT_SMALL} 300 COINS$"
+    .string "SEISMIC TOSS{CLEAR_TO 0x55}{FONT_SMALL} 300 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuMegaPunch::
-    .string "MEGA PUNCH{CLEAR_TO 0x62}{FONT_SMALL} 500 COINS$"
+    .string "MEGA PUNCH{CLEAR_TO 0x55}{FONT_SMALL} 500 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuSubstitute::
-    .string "SUBSTITUTE{CLEAR_TO 0x62}{FONT_SMALL} 500 COINS$"
+    .string "SUBSTITUTE{CLEAR_TO 0x55}{FONT_SMALL} 500 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuBodySlam::
-    .string "BODY SLAM{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
+    .string "BODY SLAM{CLEAR_TO 0x4B}{FONT_SMALL} 1,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuFocusBlast::
-    .string "FOCUS BLAST{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
+    .string "FOCUS BLAST{CLEAR_TO 0x4B}{FONT_SMALL} 1,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuIcyWind::
-    .string "ICY WIND{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
+    .string "ICY WIND{CLEAR_TO 0x4B}{FONT_SMALL} 1,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuSeedBomb::
-    .string "SEED BOMB{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
+    .string "SEED BOMB{CLEAR_TO 0x4B}{FONT_SMALL} 1,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuShadowClaw::
-    .string "SHADOW CLAW{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
+    .string "SHADOW CLAW{CLEAR_TO 0x4B}{FONT_SMALL} 1,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuTailwind::
-    .string "TAILWIND{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
+    .string "TAILWIND{CLEAR_TO 0x4B}{FONT_SMALL} 1,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuTrick::
-    .string "TRICK{CLEAR_TO 0x58}{FONT_SMALL} 1,000 COINS$"
+    .string "TRICK{CLEAR_TO 0x4B}{FONT_SMALL} 1,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuDoubleEdge::
-    .string "DOUBLE-EDGE{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
+    .string "DOUBLE-EDGE{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuMegaKick::
-    .string "MEGA KICK{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
+    .string "MEGA KICK{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuRockSlide::
-    .string "ROCK SLIDE{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
+    .string "ROCK SLIDE{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuPowerGem::
-    .string "POWER GEM{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
+    .string "POWER GEM{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuScorchSand::
-    .string "SCORCH SAND{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
+    .string "SCORCH SAND{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuSwordsDance::
-    .string "SWORDS DANCE{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
+    .string "SWORDS DANCE{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuWildCharge::
-    .string "WILD CHARGE{CLEAR_TO 0x58}{FONT_SMALL} 2,000 COINS$"
+    .string "WILD CHARGE{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_MenuExplosion::
-    .string "EXPLOSION{CLEAR_TO 0x58}{FONT_SMALL} 5,000 COINS$"
+    .string "EXPLOSION{CLEAR_TO 0x4B}{FONT_SMALL} 5,000 COINS$"

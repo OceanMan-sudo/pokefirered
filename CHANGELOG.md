@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Prize room coin box (23 December, owner's screenshots):** the move tutor's menu was two tiles too wide and wiped the right side of the COINS box; prices now sit closer to the move names, like the POKéMON prize menu.
 - **Second Route 22 rival fight (23 December, owner, [notes](docs/owner_notes/2026-12-23_route22_rival.md)):** his Silph Co. team grown to 49–53 plus HERACROSS, with held items, and new lines.
 - **Victory Road trainers (23 December, owner, [notes](docs/owner_notes/2026-12-23_route23_victory_road.md)):** new teams for all 12 (Lv 49–53). EXPERTS DAWSON and VINCENT, PSYCHIC CHRIS (double battle) and RANGER NANCY replace four trainers on 2F; COREY, FERGUS and NEESHA replace three on 3F, all with new lines.
 - **Victory Road items (23 December, owner, [notes](docs/owner_notes/2026-12-23_route23_victory_road.md)):** 2F GUARD SPEC. is now a THICK CLUB (its first place in the game), 2F TM37 SANDSTORM a PP MAX, 3F TM50 OVERHEAT a NUGGET.
