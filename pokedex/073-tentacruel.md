@@ -54,7 +54,6 @@
 | Six Island Water Path | Surfing | 35–40 | 20% |
 | Three Island Bond Bridge | Super Rod | 37–41 | 15% |
 | Three Island Bond Bridge | Surfing | 39–42 | 15% |
-| Two Island Cape Brink | Super Rod | 37–41 | 15% |
 
 ## Level-up moves
 

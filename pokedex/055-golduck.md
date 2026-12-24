@@ -49,6 +49,7 @@
 | Safari Zone North | Surfing | 28–31 | 10% |
 | Safari Zone West | Surfing | 28–31 | 10% |
 | Three Island Berry Forest | Super Rod | 35–39 | 80% |
+| Two Island Cape Brink | Super Rod | 37–41 | 15% |
 | Two Island Cape Brink | Surfing | 39–42 | 20% |
 
 ## Level-up moves

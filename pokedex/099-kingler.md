@@ -34,7 +34,6 @@
 | Route 11 | Super Rod | 30–35 | 15% |
 | S.S. Anne Exterior | Super Rod | 30–35 | 15% |
 | Three Island Bond Bridge | Super Rod | 35–39 | 40% |
-| Two Island Cape Brink | Super Rod | 35–39 | 40% |
 | Vermilion City | Super Rod | 30–35 | 15% |
 
 ## Level-up moves

@@ -55,7 +55,6 @@
 | Seafoam Islands B4F | Super Rod | 25–40 | 40% |
 | Seafoam Islands B4F | Surfing | 30–37 | 20% |
 | Three Island Bond Bridge | Good Rod | 30–35 | 20% |
-| Two Island Cape Brink | Good Rod | 30–35 | 20% |
 
 ## Level-up moves
 

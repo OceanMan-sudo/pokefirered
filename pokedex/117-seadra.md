@@ -55,7 +55,6 @@
 | Six Island Outcast Island | Super Rod | 25–35 | 4% |
 | Six Island Water Path | Super Rod | 25–35 | 4% |
 | Three Island Bond Bridge | Super Rod | 35–39 | 40% |
-| Two Island Cape Brink | Super Rod | 35–39 | 40% |
 
 ## Level-up moves
 

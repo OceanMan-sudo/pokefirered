@@ -14,9 +14,9 @@ The owner wants nearby places to share one water table per region. One region at
 | Celadon's pond | Celadon City | **In the game 24 December** (not tested) |
 | Route 23 | Route 23 | **In the game 24 December** (not tested; surfing done 23 December) |
 | Cerulean Cave | 1F and B1F | Everything; waits until we get there (owner) |
-| Islands 1-3 | One Island, Kindle Road, Treasure Beach, Cape Brink, Bond Bridge | **In the game 24 December** (not tested) |
+| Islands 1-3 | One Island, Kindle Road, Treasure Beach, Bond Bridge | **In the game 24 December** (not tested) |
 | Berry Forest | Three Island | **In the game 24 December** (not tested) |
-| Cape Brink | Two Island | has the Islands 1-3 rods for now; the owner wants its own table |
+| Cape Brink | Two Island | **In the game 24 December** (not tested) |
 
 The owner (24 December) wants the rest of Kanto (Celadon's pond, Route 23 rods, Cerulean Cave) before the islands, then one shared table for Islands 1-3, with dungeons and special areas done separately. Islands 4-7 were suggested for the postgame. Pallet was moved from South sea to Viridian and Route 6 from Vermilion to Cerulean by the owner.
 
@@ -159,6 +159,16 @@ Surfing keeps the 22 December tables, with MANTINE 40-42 in place of LANTURN in 
 | OLD | GOLDEEN 15-20 (70%), REMORAID 15-20 (30%) |
 | GOOD | PSYDUCK 28-33 (80%), PINECO 30-35 (20%) |
 | SUPER | GOLDUCK 35-39 (80%), PINECO 37-41 (15%), FORRETRESS 40-43 (4%), FORRETRESS 45 (1%) |
+
+### Cape Brink (24 December, chosen by Claude: the owner asked for nothing too exciting and nothing out of place)
+
+Surfing unchanged (PSYDUCK 37-40, GOLDUCK 39-42).
+
+| Rod | Pokémon |
+|---|---|
+| OLD | GOLDEEN 15-20 (70%), POLIWAG 15-20 (30%) |
+| GOOD | POLIWHIRL 28-33 (60%), GOLDEEN 28-33 (20%), PSYDUCK 30-35 (20%) |
+| SUPER | POLIWHIRL 35-39 (40%), SEAKING 35-39 (40%), GOLDUCK 37-41 (15%), GYARADOS 40-43 (4%), GYARADOS 45 (1%) |
 
 ## How fishing bites work
 

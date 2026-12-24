@@ -75,6 +75,7 @@
 | Six Island Water Path | Super Rod | 25–35 | 1% |
 | Three Island Berry Forest | Good Rod | 28–33 | 80% |
 | Three Island Berry Forest | Surfing | 20–30 | 40% |
+| Two Island Cape Brink | Good Rod | 30–35 | 20% |
 | Two Island Cape Brink | Surfing | 37–40 | 80% |
 
 ## Level-up moves

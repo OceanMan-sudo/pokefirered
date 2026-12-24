@@ -67,7 +67,6 @@
 | Six Island Water Path | Old Rod | 5 | 30% |
 | Three Island Berry Forest | Old Rod | 15–20 | 30% |
 | Three Island Bond Bridge | Old Rod | 15–20 | 30% |
-| Two Island Cape Brink | Old Rod | 15–20 | 30% |
 | Vermilion City | Old Rod | 12–17 | 30% |
 | Viridian City | Good Rod | 20–24 | 20% |
 

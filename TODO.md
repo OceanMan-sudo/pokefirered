@@ -20,7 +20,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 6. ~~**Viridian Gym**~~ ✅ done and tested 23 December ([notes](docs/owner_notes/2026-12-23_viridian_gym.md)); 7-badge cap 52.
 7. **Route 23, Victory Road, the League**: Route 22's second rival fight, Route 23 and Victory Road are in (23 December); the Elite Four and the Champion are in too. **All done and tested 24 December.**
 8. **Day/night cycle** (owner, 23 December: after the League, as part of the final Kanto pass): prototype tested and liked, kept on branch `day-night` ([how to pick it up](docs/owner_notes/2026-12-23_day_night.md#prototype-built-23-december)). Left: all outdoor maps, windows town by town, an on/off option.
-9. **Water sweep** (owner, 1 December): every GOOD ROD, SUPER ROD and surfing table in one pass, including MANTINE, GIRAFARIG and STARYU plans below. Surfing is already done for Routes 19–21 and the Fuchsia pond; fishing is still open everywhere except the OLD ROD.
+9. ~~**Water sweep**~~ in the game 24 December, to test ([notes](docs/owner_notes/2026-12-24_water_encounters.md)). Postgame: Cerulean Cave and Islands 4–7.
 10. **Lavender Town full revisit** (planned after Route 8 and Celadon; only the first changes are done).
 11. **Finish version 1** (Phase 7 below).
 

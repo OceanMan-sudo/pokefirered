@@ -43,6 +43,7 @@
 | Safari Zone North | Surfing | 30–35 | 5% |
 | Safari Zone West | Super Rod | 25–35 | 40% |
 | Safari Zone West | Surfing | 30–35 | 5% |
+| Two Island Cape Brink | Super Rod | 35–39 | 40% |
 | Viridian City | Super Rod | 34–40 | 5% |
 
 ## Level-up moves

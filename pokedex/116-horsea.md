@@ -78,7 +78,6 @@
 | Six Island Water Path | Good Rod | 5–15 | 80% |
 | Six Island Water Path | Super Rod | 15–25 | 40% |
 | Three Island Bond Bridge | Good Rod | 28–33 | 60% |
-| Two Island Cape Brink | Good Rod | 28–33 | 60% |
 | Vermilion City | Good Rod | 20–24 | 20% |
 | Vermilion City | Surfing | 20–30 | 20% |
 

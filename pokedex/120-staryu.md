@@ -53,7 +53,6 @@
 | Safari Zone West | Good Rod | 20–30 | 20% |
 | Three Island Bond Bridge | Good Rod | 28–33 | 20% |
 | Three Island Bond Bridge | Surfing | 37–39 | 20% |
-| Two Island Cape Brink | Good Rod | 28–33 | 20% |
 
 ## Level-up moves
 

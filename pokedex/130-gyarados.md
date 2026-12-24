@@ -59,7 +59,7 @@
 | Six Island Ruin Valley | Super Rod | 15–25 | 15% |
 | Six Island Water Path | Super Rod | 15–25 | 15% |
 | Three Island Bond Bridge | Super Rod | 40–50 | 5% |
-| Two Island Cape Brink | Super Rod | 40–50 | 5% |
+| Two Island Cape Brink | Super Rod | 40–45 | 5% |
 
 ## Level-up moves
 
