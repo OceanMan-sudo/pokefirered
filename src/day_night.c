@@ -9,6 +9,7 @@
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "field_weather.h"
+#include "lamp_light.h"
 #include "overworld.h"
 #include "quest_log.h"
 #include "script.h"
@@ -306,6 +307,9 @@ void DayNight_Update(bool32 canChange)
         }
     }
 
+    if (canChange)
+        LampLights_Update(sLightsOn ? sLightLevel : 0);
+
     if (!sLightsOn && sTint[0] == TINT_ONE && sTint[1] == TINT_ONE && sTint[2] == TINT_ONE)
         gFieldTintState = FIELD_TINT_OFF;
     else
@@ -417,6 +421,7 @@ void DayNight_ApplyTint(void)
         if (town != NULL)
             KeepLightColors(town);
     }
+    LampLights_KeepColors();
     gFieldTintState = FIELD_TINT_READY;
 }
 

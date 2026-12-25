@@ -1,0 +1,248 @@
+// Pools of light under street lamps at night. Notes: docs/owner_notes/2026-12-25_lamp_lights.md
+// Each lamp in view gets one 64x64 sprite whose colours are added to the ground under it (sprite blending).
+// The colours sit in the weather sprites' palette, in numbers that clear weather and rain don't use, so the
+// lights need no palette of their own. Other weather uses those numbers or the blending: no lights then.
+
+#include "global.h"
+#include "gflib.h"
+#include "event_object_movement.h"
+#include "field_weather.h"
+#include "fieldmap.h"
+#include "graphics.h"
+#include "lamp_light.h"
+#include "constants/weather.h"
+
+#define TAG_LAMP_LIGHT    0x1238
+#define FIRST_COLOR       4
+#define NUM_COLORS        11
+#define LEVELS            16
+#define SCREEN_MARGIN     104 // pixels around the screen after which a light is dropped; more than VIEW_MARGIN covers
+#define VIEW_MARGIN       4  // squares around the screen in which lamps are looked for
+#define VIEW_WIDTH        (15 + 2 * VIEW_MARGIN)
+#define VIEW_HEIGHT       (11 + 2 * VIEW_MARGIN)
+
+struct Lamp
+{
+    const struct Tileset *tileset;
+    u16 metatileId;
+    s8 x; // middle of the light, from the metatile's top left corner
+    s8 y;
+};
+
+extern const struct Tileset gTileset_CeladonCity;
+extern u8 gPaletteDecompressionBuffer[];
+
+static const struct Lamp sLamps[] =
+{
+    {&gTileset_CeladonCity, 0x324, 4, 18},  // Cycling Road, lamp to the right of its post
+    {&gTileset_CeladonCity, 0x32C, 12, 18}, // the same, to the left
+};
+
+static const u32 sLampLight_Gfx[] = INCBIN_U32("graphics/field_effects/pics/lamp_light.4bpp");
+static const struct SpriteSheet sLampLight_Sheet = {sLampLight_Gfx, sizeof(sLampLight_Gfx), TAG_LAMP_LIGHT};
+
+static const struct OamData sLampLight_Oam =
+{
+    .objMode = ST_OAM_OBJ_BLEND,
+    .shape = SPRITE_SHAPE(64x64),
+    .size = SPRITE_SIZE(64x64),
+    .priority = 2,
+};
+
+static void SpriteCB_LampLight(struct Sprite *sprite);
+
+static const struct SpriteTemplate sLampLight_Template =
+{
+    .tileTag = TAG_LAMP_LIGHT,
+    .paletteTag = 0x1200, // the weather sprites'
+    .oam = &sLampLight_Oam,
+    .anims = gDummySpriteAnimTable,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = SpriteCB_LampLight,
+};
+
+static EWRAM_DATA s16 sLastX = 0;
+static EWRAM_DATA s16 sLastY = 0;
+static EWRAM_DATA u8 sLampLevel = 0;  // 0: no lights
+static EWRAM_DATA u8 sColorLevel = 0; // the level the colours were made for
+
+static bool32 IsLightWeather(void)
+{
+    switch (gWeatherPtr->currWeather)
+    {
+    case WEATHER_NONE:
+    case WEATHER_SUNNY:
+    case WEATHER_RAIN:
+    case WEATHER_RAIN_THUNDERSTORM:
+    case WEATHER_DOWNPOUR:
+        return gWeatherPtr->nextWeather == gWeatherPtr->currWeather;
+    }
+    return FALSE;
+}
+
+static void SpriteCB_LampLight(struct Sprite *sprite)
+{
+    s32 x = sprite->x + gSpriteCoordOffsetX;
+    s32 y = sprite->y + gSpriteCoordOffsetY;
+
+    if (sLampLevel == 0 || x < -SCREEN_MARGIN || x > DISPLAY_WIDTH + SCREEN_MARGIN
+     || y < -SCREEN_MARGIN || y > DISPLAY_HEIGHT + SCREEN_MARGIN)
+    {
+        DestroySprite(sprite);
+        return;
+    }
+    // The hardware counts heights to 256 and starts again, so a light far above the screen would show at its bottom
+    sprite->invisible = (y < -48 || y > DISPLAY_HEIGHT + 48);
+}
+
+static void AddLight(s16 mapX, s16 mapY, const struct Lamp *lamp)
+{
+    u32 i;
+
+    SetSpritePosToOffsetMapCoords(&mapX, &mapY, lamp->x, lamp->y);
+    for (i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && gSprites[i].callback == SpriteCB_LampLight && gSprites[i].x == mapX && gSprites[i].y == mapY)
+            return;
+    }
+
+    // The lowest place among the sprites: people walk in front of the light
+    i = CreateSpriteAtEnd(&sLampLight_Template, mapX, mapY, 0xFF);
+    if (i != MAX_SPRITES)
+        gSprites[i].coordOffsetEnabled = TRUE;
+}
+
+// Looks for lamps in a part of the map around the player: x and y count from the top left of what can be in view
+static void FindLamps(u32 xStart, u32 xEnd, u32 yStart, u32 yEnd)
+{
+    s32 x, y;
+    u32 i;
+    const struct Tileset *tileset = gMapHeader.mapLayout->secondaryTileset;
+
+    for (y = gSaveBlock1Ptr->pos.y - VIEW_MARGIN + yStart; y < gSaveBlock1Ptr->pos.y - VIEW_MARGIN + (s32)yEnd; y++)
+    {
+        s32 left = gSaveBlock1Ptr->pos.x - VIEW_MARGIN + xStart;
+        s32 right = gSaveBlock1Ptr->pos.x - VIEW_MARGIN + xEnd;
+        const u16 *block;
+
+        if (y < 0 || y >= VMap.Ysize)
+            continue;
+        if (left < 0)
+            left = 0;
+        if (right > VMap.Xsize)
+            right = VMap.Xsize;
+        block = &VMap.map[y * VMap.Xsize + left];
+        for (x = left; x < right; x++)
+        {
+            u32 metatileId = *block++ & MAPGRID_METATILE_ID_MASK;
+
+            if (metatileId < NUM_METATILES_IN_PRIMARY)
+                continue;
+            for (i = 0; i < ARRAY_COUNT(sLamps); i++)
+            {
+                if (metatileId == sLamps[i].metatileId && tileset == sLamps[i].tileset)
+                    AddLight(x, y, &sLamps[i]);
+            }
+        }
+    }
+}
+
+static void UpdateLamps(bool32 lookEverywhere)
+{
+    s32 dx = gSaveBlock1Ptr->pos.x - sLastX;
+    s32 dy = gSaveBlock1Ptr->pos.y - sLastY;
+
+    if (dx == 0 && dy == 0 && !lookEverywhere)
+        return;
+    sLastX += dx;
+    sLastY += dy;
+
+    // One step brings one new row or column into view
+    if (lookEverywhere || dx * dx + dy * dy != 1)
+        FindLamps(0, VIEW_WIDTH, 0, VIEW_HEIGHT);
+    else if (dx > 0)
+        FindLamps(VIEW_WIDTH - 1, VIEW_WIDTH, 0, VIEW_HEIGHT);
+    else if (dx < 0)
+        FindLamps(0, 1, 0, VIEW_HEIGHT);
+    else if (dy > 0)
+        FindLamps(0, VIEW_WIDTH, VIEW_HEIGHT - 1, VIEW_HEIGHT);
+    else
+        FindLamps(0, VIEW_WIDTH, 0, 1);
+}
+
+static void SetLightColors(void)
+{
+    u32 i;
+    u32 palette = 16 + gWeatherPtr->weatherPicSpritePalIndex;
+
+    sColorLevel = sLampLevel;
+    for (i = 0; i < NUM_COLORS; i++)
+    {
+        u32 strength = (i + 1) * sLampLevel;
+        // What the light adds to the night colours in its middle: 15, 9 and 0
+        gPlttBufferUnfaded[palette * 16 + FIRST_COLOR + i] = RGB2(strength * 15 / (NUM_COLORS * LEVELS),
+                                                                  strength * 9 / (NUM_COLORS * LEVELS),
+                                                                  0);
+    }
+    if (!gPaletteFade.active && gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN)
+        CpuCopy16(&gPlttBufferUnfaded[palette * 16 + FIRST_COLOR], &gPlttBufferFaded[palette * 16 + FIRST_COLOR], NUM_COLORS * 2);
+}
+
+// level: 0 (day) to 16. Every frame of the overworld, before the night tint is put on.
+void LampLights_Update(u32 level)
+{
+    u32 i;
+    bool32 hasLamps = FALSE;
+
+    for (i = 0; i < ARRAY_COUNT(sLamps); i++)
+    {
+        if (sLamps[i].tileset == gMapHeader.mapLayout->secondaryTileset)
+            hasLamps = TRUE;
+    }
+
+    if (level == 0 || !hasLamps || !IsLightWeather())
+    {
+        if (sLampLevel != 0)
+        {
+            // Give the weather its colours and blending back
+            sLampLevel = 0;
+            sColorLevel = 0;
+            CpuCopy16(&gDefaultWeatherSpritePalette[FIRST_COLOR], &gPlttBufferUnfaded[(16 + gWeatherPtr->weatherPicSpritePalIndex) * 16 + FIRST_COLOR], NUM_COLORS * 2);
+            if (IsLightWeather())
+                Weather_SetBlendCoeffs(16, 0);
+        }
+        return;
+    }
+
+    sLampLevel = level;
+    if (gWeatherPtr->currBlendEVA != 16 || gWeatherPtr->currBlendEVB != 16)
+        Weather_SetBlendCoeffs(16, 16);
+
+    // The graphics are gone after every new map or screen, and the sprites and colours with them
+    if (GetSpriteTileStartByTag(TAG_LAMP_LIGHT) == 0xFFFF)
+    {
+        LoadSpriteSheet(&sLampLight_Sheet);
+        if (GetSpriteTileStartByTag(TAG_LAMP_LIGHT) == 0xFFFF)
+            return; // no room
+        SetLightColors();
+        UpdateLamps(TRUE);
+    }
+    else
+    {
+        if (sColorLevel == 0)
+            UpdateLamps(TRUE);
+        if (sColorLevel != level)
+            SetLightColors();
+        UpdateLamps(FALSE);
+    }
+}
+
+// The light's own colours are not tinted
+void LampLights_KeepColors(void)
+{
+    u32 offset = (16 + gWeatherPtr->weatherPicSpritePalIndex) * 16 + FIRST_COLOR;
+
+    if (sLampLevel != 0)
+        CpuCopy16(&gPlttBufferFaded[offset], (u16 *)gPaletteDecompressionBuffer + offset, NUM_COLORS * 2);
+}

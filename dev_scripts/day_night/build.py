@@ -15,7 +15,7 @@ NUM_PRIMARY = 640
 # tileset: {palette: (colour number that becomes the light, glass colour it starts from)}
 LIGHTS = {
     "General": {2: (15, 15), 3: (8, 12)},
-    "CeladonCity": {8: (9, 6), 10: (9, 10)},
+    "CeladonCity": {8: (9, 6), 10: (9, 10), 11: (9, 2)},
     "PalletTown": {8: (9, 9), 9: (9, 9), 10: (9, 9)},
     "ViridianCity": {12: (13, 13)},
     "PewterCity": {8: (9, 9), 9: (9, 9), 11: (12, 12)},
@@ -52,6 +52,7 @@ GLASS = {
     "CeladonCity": {
         **{t: (10, (10,), ALL) for t in (657, 658, 659, 661, 674, 675)},    # Dept. Store front
         # The Dept. Store's angled side panes (648, 660, 662, 676, 678, 687) stay dark: lit, they look jagged
+        823: (11, (1, 2, 3), range(2, 5)), 827: (11, (1, 2, 3), range(2, 5)),  # Cycling Road lamps
         703: (8, (6, 7), ALL),                                              # Game Corner
         **{t: (3, (10, 12, 13), ALL) for t in (782, 783, 798, 799)},        # Dept. Store door
         763: (3, (13,), ALL), 779: (3, (12,), ALL),                         # Dept. Store top floor

@@ -1,0 +1,28 @@
+# Lamp lights on Cycling Road (25 December 2026)
+
+**Status: test version on the branch `lamp-lights`, not in `claude-edits`.** The owner asked (25 December) whether the lamps can cast real light, whether it causes problems and whether it can spread to other routes. Waiting for his yes.
+
+![Day and night](2026-12-25_lamp_lights.png)
+
+## How it works
+- `src/lamp_light.c`: each lamp in view gets one 64x64 see-through sprite whose colours are added to the ground (`ST_OAM_OBJ_BLEND`, BLDALPHA 16/16). Night only; fades in and out with the windows' light level.
+- Lamps are found by map tile (`sLamps`: tileset, metatile, middle of the light). Only Route 17's 51 lamps are listed. A new kind of light is one line there.
+- Colours: numbers 4-14 of the weather sprites' palette, unused in clear weather and rain, so no palette slot is taken.
+- Bulbs glow through the lit-window list in `dev_scripts/day_night/build.py` (tiles 823 and 827).
+
+## Limits
+- People and POKéMON walk in front of the light and are not brightened by it.
+- Two lights that overlap don't add up (the hardware blends one sprite layer), so keep lamps about 4 squares apart or more.
+- No lights in fog, snow, sandstorm or shade: those use the same colours or blending. Rain is fine.
+- Lamp posts exist only on Route 17. Elsewhere lit doors or windows can be listed, or lamp posts drawn into that area's tileset.
+
+## Checked in an emulator
+- All of Route 17: 728 positions of lamps in view, none missing or doubled. At most 8 light sprites at once.
+- Speed equals the game without lights: bike 97 frames, running 225, for the same stretch.
+- Bag, party screen, START menu, sign and trainer text, wild and trainer battle, save and CONTINUE, time-trial timer box, crossing to Route 18, dusk and dawn.
+- Rain, with a temporary light on Route 10 (first version of the code).
+- **Not checked:** FLY, a real GBA, the lights beside follower POKéMON (parked).
+
+## Problems met
+- Searching the whole view for lamps at every step slowed the bike by a quarter: now only the row or column coming into view is searched.
+- Sprite heights wrap at 256, so lamps far above the screen drew again at its bottom: lights outside the view are now hidden.

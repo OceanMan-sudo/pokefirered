@@ -72,9 +72,9 @@ static const u32 sWindowTiles_General_Normal[][8] =
     {0x56CCBCCC, 0x56CCCCCC, 0x55555555, 0x59999999, 0x98888888, 0x00000000, 0x00000000, 0x00000000},
 };
 
-static const struct WindowLight sWindowLights_CeladonCity[] = {{8, 9, 6}, {10, 9, 10}};
+static const struct WindowLight sWindowLights_CeladonCity[] = {{8, 9, 6}, {10, 9, 10}, {11, 9, 2}};
 
-static const u16 sWindowTileIds_CeladonCity[] = {654, 655, 657, 658, 659, 661, 674, 675, 703, 760, 761, 763, 776, 777, 779, 782, 783, 798, 799};
+static const u16 sWindowTileIds_CeladonCity[] = {654, 655, 657, 658, 659, 661, 674, 675, 703, 760, 761, 763, 776, 777, 779, 782, 783, 798, 799, 823, 827};
 
 static const u32 sWindowTiles_CeladonCity_Lit[][8] =
 {
@@ -97,6 +97,8 @@ static const u32 sWindowTiles_CeladonCity_Lit[][8] =
     {0x78888887, 0x78888887, 0x78888887, 0x78888887, 0x78888887, 0x78888887, 0x78888887, 0x78888887},
     {0x78888887, 0x79999997, 0x78888887, 0x78888887, 0x77777777, 0x55555557, 0x55555555, 0x55555555},
     {0x78888887, 0x79999997, 0x78888887, 0x78888887, 0x77777777, 0x75555555, 0x55555555, 0x55555555},
+    {0x5DDDCCDD, 0x55DDDD55, 0x49555599, 0x04999990, 0x00444900, 0x00000000, 0x00000000, 0x00000000},
+    {0xDDCCDDD5, 0x55DDDD55, 0x99555594, 0x09999940, 0x00944400, 0x00000000, 0x00000000, 0x00000000},
 };
 
 static const u32 sWindowTiles_CeladonCity_Normal[][8] =
@@ -120,6 +122,8 @@ static const u32 sWindowTiles_CeladonCity_Normal[][8] =
     {0x7DDDDDD7, 0x7DDDDDD7, 0x7DDDDDD7, 0x7CCCCCC7, 0x7CCCCCC7, 0x7CCCCCC7, 0x7CCCCCC7, 0x7CCCCCC7},
     {0x7AAAAAA7, 0x7CCCCCC7, 0x7AAAAAA7, 0x7AAAAAA7, 0x77777777, 0x55555557, 0x55555555, 0x55555555},
     {0x7AAAAAA7, 0x7CCCCCC7, 0x7AAAAAA7, 0x7AAAAAA7, 0x77777777, 0x75555555, 0x55555555, 0x55555555},
+    {0x5DDDCCDD, 0x55DDDD55, 0x42555513, 0x04222130, 0x00444300, 0x00000000, 0x00000000, 0x00000000},
+    {0xDDCCDDD5, 0x55DDDD55, 0x31555524, 0x03122240, 0x00344400, 0x00000000, 0x00000000, 0x00000000},
 };
 
 static const struct WindowLight sWindowLights_PalletTown[] = {{8, 9, 9}, {9, 9, 9}, {10, 9, 9}};
