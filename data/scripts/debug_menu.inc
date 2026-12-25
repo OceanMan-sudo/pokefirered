@@ -93,14 +93,15 @@ EventScript_DebugWarp::
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugNoWarpParty
 EventScript_DebugWarpKind::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Towns, DebugMenu_Text_Gyms, DebugMenu_Text_TestSpots, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_Towns, DebugMenu_Text_Islands, DebugMenu_Text_Gyms, DebugMenu_Text_TestSpots, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugWarpTowns
-	goto_if_eq VAR_RESULT, 1, EventScript_DebugWarpGyms
-	goto_if_eq VAR_RESULT, 2, EventScript_DebugWarpSpots
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugWarpIslands
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugWarpGyms
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugWarpSpots
 	goto EventScript_DebugMain
 
 EventScript_DebugWarpTowns::
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_PalletTown, DebugMenu_Text_ViridianCity, DebugMenu_Text_PewterCity, DebugMenu_Text_CeruleanCity, DebugMenu_Text_VermilionCity, DebugMenu_Text_LavenderTown, DebugMenu_Text_CeladonCity, DebugMenu_Text_FuchsiaCity, DebugMenu_Text_SaffronCity, DebugMenu_Text_CinnabarIsland, DebugMenu_Text_IndigoPlateau, DebugMenu_Text_OneIsland, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_PalletTown, DebugMenu_Text_ViridianCity, DebugMenu_Text_PewterCity, DebugMenu_Text_CeruleanCity, DebugMenu_Text_VermilionCity, DebugMenu_Text_LavenderTown, DebugMenu_Text_CeladonCity, DebugMenu_Text_FuchsiaCity, DebugMenu_Text_SaffronCity, DebugMenu_Text_CinnabarIsland, DebugMenu_Text_IndigoPlateau, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugWarpTowns0
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugWarpTowns1
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugWarpTowns2
@@ -112,7 +113,6 @@ EventScript_DebugWarpTowns::
 	goto_if_eq VAR_RESULT, 8, EventScript_DebugWarpTowns8
 	goto_if_eq VAR_RESULT, 9, EventScript_DebugWarpTowns9
 	goto_if_eq VAR_RESULT, 10, EventScript_DebugWarpTowns10
-	goto_if_eq VAR_RESULT, 11, EventScript_DebugWarpTowns11
 	goto EventScript_DebugWarpKind
 
 EventScript_DebugWarpTowns0::
@@ -192,9 +192,79 @@ EventScript_DebugWarpTowns10::
 	releaseall
 	end
 
-EventScript_DebugWarpTowns11::
+@ All of the Sevii Islands. FOUR ISLAND lands by the harbor, because the rival's first-visit scene plays on arrival
+EventScript_DebugWarpIslands::
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_OneIsland, DebugMenu_Text_TwoIsland, DebugMenu_Text_ThreeIsland, DebugMenu_Text_FourIsland, DebugMenu_Text_FiveIsland, DebugMenu_Text_ResortGorgeous, DebugMenu_Text_SixIsland, DebugMenu_Text_SevenIsland, DebugMenu_Text_TrainerTower, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugWarpIslands0
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugWarpIslands1
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugWarpIslands2
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugWarpIslands3
+	goto_if_eq VAR_RESULT, 4, EventScript_DebugWarpIslands4
+	goto_if_eq VAR_RESULT, 5, EventScript_DebugWarpIslands5
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugWarpIslands6
+	goto_if_eq VAR_RESULT, 7, EventScript_DebugWarpIslands7
+	goto_if_eq VAR_RESULT, 8, EventScript_DebugWarpIslands8
+	goto EventScript_DebugWarpKind
+
+EventScript_DebugWarpIslands0::
 	call EventScript_DebugBeforeWarp
 	warp MAP_ONE_ISLAND, 14, 6
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugWarpIslands1::
+	call EventScript_DebugBeforeWarp
+	warp MAP_TWO_ISLAND, 21, 8
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugWarpIslands2::
+	call EventScript_DebugBeforeWarp
+	warp MAP_THREE_ISLAND, 14, 28
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugWarpIslands3::
+	call EventScript_DebugBeforeWarp
+	warp MAP_FOUR_ISLAND, 10, 28
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugWarpIslands4::
+	call EventScript_DebugBeforeWarp
+	warp MAP_FIVE_ISLAND, 18, 7
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugWarpIslands5::
+	call EventScript_DebugBeforeWarp
+	warp MAP_FIVE_ISLAND_RESORT_GORGEOUS, 39, 9
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugWarpIslands6::
+	call EventScript_DebugBeforeWarp
+	warp MAP_SIX_ISLAND, 11, 12
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugWarpIslands7::
+	call EventScript_DebugBeforeWarp
+	warp MAP_SEVEN_ISLAND, 12, 4
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugWarpIslands8::
+	call EventScript_DebugBeforeWarp
+	warp MAP_SEVEN_ISLAND_TRAINER_TOWER, 58, 8
 	waitstate
 	releaseall
 	end
@@ -1193,8 +1263,35 @@ DebugMenu_Text_CinnabarIsland::
 DebugMenu_Text_IndigoPlateau::
     .string "INDIGO PLATEAU$"
 
+DebugMenu_Text_Islands::
+    .string "ISLANDS$"
+
 DebugMenu_Text_OneIsland::
     .string "ONE ISLAND$"
+
+DebugMenu_Text_TwoIsland::
+    .string "TWO ISLAND$"
+
+DebugMenu_Text_ThreeIsland::
+    .string "THREE ISLAND$"
+
+DebugMenu_Text_FourIsland::
+    .string "FOUR ISLAND$"
+
+DebugMenu_Text_FiveIsland::
+    .string "FIVE ISLAND$"
+
+DebugMenu_Text_ResortGorgeous::
+    .string "RESORT GORGEOUS$"
+
+DebugMenu_Text_SixIsland::
+    .string "SIX ISLAND$"
+
+DebugMenu_Text_SevenIsland::
+    .string "SEVEN ISLAND$"
+
+DebugMenu_Text_TrainerTower::
+    .string "TRAINER TOWER$"
 
 DebugMenu_Text_PewterGym::
     .string "PEWTER GYM$"
