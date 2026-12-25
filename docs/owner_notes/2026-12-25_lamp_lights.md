@@ -1,6 +1,10 @@
 # Lamp lights on Cycling Road (25 December 2026)
 
+<<<<<<< HEAD
 **Status: test version on the branch `lamp-lights`, not in `claude-edits`.** The owner asked (25 December) whether the lamps can cast real light, whether it causes problems and whether it can spread to other routes. Waiting for his yes.
+=======
+**Status: test version on the branch `lamp-lights`, not in `claude-edits`.** The owner asked (25 December) whether the lamps can cast real light, whether it causes problems and whether it can spread to other routes. He tested it the same day: works, looks pretty good; the lights flickered between Routes 16 and 17 (fixed, [cause](2026-12-23_day_night.md#round-4-25-december)). Waiting for his retest and his yes to merge.
+>>>>>>> claude-edits
 
 ![Day and night](2026-12-25_lamp_lights.png)
 
