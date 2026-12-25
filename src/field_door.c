@@ -1,4 +1,5 @@
 #include "global.h"
+#include "day_night.h"
 #include "field_camera.h"
 #include "task.h"
 #include "fieldmap.h"
@@ -32,7 +33,7 @@ struct DoorGraphics
 };
 
 static void DrawClosedDoorTiles(const struct DoorGraphics *gfx, int x, int y);
-static void CopyDoorTilesToVram(const u8 *tiles);
+static void CopyDoorTilesToVram(u16 metatileId, const u8 *tiles);
 static void DrawCurrentDoorAnimFrame(const struct DoorGraphics *gfx, int x, int y, const u8 *paletteNums);
 static void BuildDoorTiles(u16 *tiles, u16 tileNum, const u8 *paletteNums);
 static bool32 AnimateDoorFrame(const struct DoorGraphics *gfx, const struct DoorAnimFrame *frames, s16 *data);
@@ -300,7 +301,7 @@ static void DrawDoor(const struct DoorGraphics *gfx, const struct DoorAnimFrame 
         DrawClosedDoorTiles(gfx, x, y);
     else
     {
-        CopyDoorTilesToVram(&gfx->tiles[frames->tileOffset]);
+        CopyDoorTilesToVram(gfx->metatileId, &gfx->tiles[frames->tileOffset]);
         DrawCurrentDoorAnimFrame(gfx, x, y, gfx->paletteNums);
     }
 }
@@ -322,9 +323,10 @@ static void DrawClosedDoorTiles(const struct DoorGraphics *gfx, int x, int y)
 //       animation is played, they will be overwritten.
 #define DOOR_TILE_START (NUM_TILES_TOTAL - 8)
 
-static void CopyDoorTilesToVram(const u8 *tiles)
+static void CopyDoorTilesToVram(u16 metatileId, const u8 *tiles)
 {
-    CpuFastCopy(tiles, (void *)(VRAM + TILE_OFFSET_4BPP(DOOR_TILE_START)), 8 * TILE_SIZE_4BPP);
+    if (!DayNight_CopyLitDoorTiles(metatileId, tiles, (void *)(VRAM + TILE_OFFSET_4BPP(DOOR_TILE_START))))
+        CpuFastCopy(tiles, (void *)(VRAM + TILE_OFFSET_4BPP(DOOR_TILE_START)), 8 * TILE_SIZE_4BPP);
 }
 
 static void DrawCurrentDoorAnimFrame(const struct DoorGraphics *gfx, int x, int y, const u8 *paletteNums)

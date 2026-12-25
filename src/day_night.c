@@ -15,6 +15,7 @@
 #include "constants/field_effects.h"
 #include "constants/map_types.h"
 #include "constants/maps.h"
+#include "constants/metatile_labels.h"
 #include "constants/quest_log.h"
 #include "constants/weather.h"
 extern u8 gPaletteDecompressionBuffer[];
@@ -443,6 +444,61 @@ void DayNight_TransferWindowTiles(void)
     town = GetTownWindowTiles();
     if (town != NULL)
         CopyWindowTiles(town);
+}
+
+// The doors whose glass is lit. Their closed graphics are window tiles like any other; this is for the frames of
+// the opening and closing animation, which are copied from src/field_door.c.
+struct DoorGlass
+{
+    u16 metatileId;
+    u16 glassColors; // one bit for each colour number
+    u32 light;       // the colour lit glass uses, as in sWindowLights
+};
+
+#define GLASS_3(a, b, c) ((1 << (a)) | (1 << (b)) | (1 << (c)))
+
+static const struct DoorGlass sDoorGlass[] =
+{
+    {METATILE_General_SlidingSingleDoor, GLASS_3(10, 12, 13), 8},
+    {METATILE_General_SlidingDoubleDoor, GLASS_3(10, 12, 13), 8},
+    {METATILE_CeladonCity_DeptStoreDoor, GLASS_3(10, 12, 13), 8},
+    {METATILE_PalletTown_Door,           GLASS_3(8, 9, 10),   9},
+    {METATILE_PalletTown_OaksLabDoor,    GLASS_3(8, 9, 10),   9},
+    {METATILE_PewterCity_Door,           GLASS_3(8, 9, 10),   9},
+};
+
+// Copies the 8 tiles of a door frame, with lit glass if the lights are on. FALSE: copy them as they are.
+bool32 DayNight_CopyLitDoorTiles(u16 metatileId, const u8 *tiles, void *dest)
+{
+    u32 lit[8 * TILE_SIZE_4BPP / sizeof(u32)];
+    const struct DoorGlass *glass = NULL;
+    u32 i, shift;
+
+    if (!sLightsOn || !HasWindowTiles())
+        return FALSE;
+
+    for (i = 0; i < ARRAY_COUNT(sDoorGlass); i++)
+    {
+        if (sDoorGlass[i].metatileId == metatileId)
+            glass = &sDoorGlass[i];
+    }
+    if (glass == NULL)
+        return FALSE;
+
+    CpuCopy32(tiles, lit, sizeof(lit));
+    for (i = 0; i < ARRAY_COUNT(lit); i++)
+    {
+        u32 row = lit[i];
+
+        for (shift = 0; shift < 32; shift += 4)
+        {
+            if ((glass->glassColors >> ((row >> shift) & 15)) & 1)
+                row = (row & ~(15 << shift)) | (glass->light << shift);
+        }
+        lit[i] = row;
+    }
+    CpuFastCopy(lit, dest, sizeof(lit));
+    return TRUE;
 }
 
 // TEMPORARY, with the debug menu. Moves the day/night clock, which then runs on from there.

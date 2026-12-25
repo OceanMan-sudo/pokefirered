@@ -25,6 +25,7 @@ extern bool8 gDayNightJustLoaded;
 void DayNight_Update(bool32 canChange);
 void DayNight_ApplyTint(void);
 void DayNight_TransferWindowTiles(void);
+bool32 DayNight_CopyLitDoorTiles(u16 metatileId, const u8 *tiles, void *dest);
 void DebugMenu_SetTimeOfDay(void);
 
 #endif // GUARD_DAY_NIGHT_H

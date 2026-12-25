@@ -1,7 +1,8 @@
 # Day/night: writes src/data/day_night_windows.h, the lit and normal graphics of the window tiles.
 # Run from the project folder: python3 dev_scripts/day_night/build.py
 # Rerun after changing the tiles.png or metatiles of General or of any tileset in TOWNS. To light another
-# building, add its tiles to GLASS (and its palette to LIGHTS if it has none yet).
+# building, add its tiles to GLASS (and its palette to LIGHTS if it has none yet). A lit door also needs a line in
+# sDoorGlass (src/day_night.c), for its opening and closing animation.
 #
 # At night each palette below gives one colour to the lamp light, so the window tiles are swapped for
 # versions whose glass uses that colour. Any other tile that uses it is swapped too, to a similar colour,
@@ -15,9 +16,9 @@ NUM_PRIMARY = 640
 LIGHTS = {
     "General": {2: (15, 15), 3: (8, 12)},
     "CeladonCity": {8: (13, 6), 10: (9, 10)},
-    "PalletTown": {9: (9, 9)},
+    "PalletTown": {8: (9, 9), 9: (9, 9), 10: (9, 9)},
     "ViridianCity": {12: (13, 13)},
-    "PewterCity": {9: (9, 9), 11: (12, 12)},
+    "PewterCity": {8: (9, 9), 9: (9, 9), 11: (12, 12)},
     "CeruleanCity": {8: (8, 4), 11: (15, 7)},
 }
 INSTEAD = {3: 9}                          # what other tiles use in place of the light colour
@@ -35,18 +36,26 @@ GLASS = {
         613: (3, (11, 12, 13), ALL), 614: (3, (11, 12, 13), ALL),
         627: (3, (11, 12), ALL), 628: (3, (11, 12), ALL),
         629: (3, (11, 12), ALL), 630: (3, (11, 12), ALL),
+        **{t: (3, (10, 12, 13), ALL) for t in (292, 293)},                  # glass door: POKéMON CENTER, POKé MART
+        **{t: (3, (10, 12, 13), ALL) for t in (269, 285)},                  # glass double door: gyms, Game Corner
         # Tile 384 (POKéMON CENTER, upper half) already has colour 15 of palette 2 to itself
     },
     "CeladonCity": {
         **{t: (10, (10,), ALL) for t in (657, 658, 659, 661, 674, 675)},    # Dept. Store front
         # The Dept. Store's angled side panes (648, 660, 662, 676, 678, 687) stay dark: lit, they look jagged
         703: (8, (6, 7), ALL),                                              # Game Corner
+        **{t: (3, (10, 12, 13), ALL) for t in (782, 783, 798, 799)},        # Dept. Store door
         763: (3, (13,), ALL), 779: (3, (12,), ALL),                         # Dept. Store top floor
     },
-    "PalletTown": {t: (9, (8, 9, 10), ALL) for t in (649, 665, 654, 655)},  # OAK's lab (its door is palette 10)
+    "PalletTown": {
+        **{t: (9, (8, 9, 10), ALL) for t in (649, 665, 654, 655)},          # OAK's lab
+        **{t: (10, (8, 9, 10), ALL) for t in (652, 653)},                   # its door
+        **{t: (8, (8, 9, 10), ALL) for t in (684, 685)},                    # house doors
+    },
     "ViridianCity": {t: (12, (12, 13, 14), ALL) for t in (684, 685, 695, 696)},  # Route 22's League gate
     "PewterCity": {
         **{t: (9, (8, 9, 10), ALL) for t in (662, 663, 678, 679)},          # houses
+        **{t: (8, (8, 9, 10), ALL) for t in (676, 677)},                    # house and museum side doors
         671: (11, (6, 12), ALL), 687: (11, (5,), ALL),                      # museum, both buildings
     },
     "CeruleanCity": {
