@@ -15,13 +15,13 @@ NUM_PRIMARY = 640
 # tileset: {palette: (colour number that becomes the light, glass colour it starts from)}
 LIGHTS = {
     "General": {2: (15, 15), 3: (8, 12)},
-    "CeladonCity": {8: (13, 6), 10: (9, 10)},
+    "CeladonCity": {8: (9, 6), 10: (9, 10)},
     "PalletTown": {8: (9, 9), 9: (9, 9), 10: (9, 9)},
     "ViridianCity": {12: (13, 13)},
     "PewterCity": {8: (9, 9), 9: (9, 9), 11: (12, 12)},
     "CeruleanCity": {8: (8, 4), 11: (15, 7)},
 }
-INSTEAD = {3: 9}                          # what other tiles use in place of the light colour
+INSTEAD = {3: 9, 8: 10}                    # what other tiles use in place of the light colour
 TOWNS = ["CeladonCity", "PalletTown", "ViridianCity", "PewterCity", "CeruleanCity", "SeviiIslands123", "SeviiIslands45"]
 # tile: (palette, colours that are glass, rows of the tile that hold glass)
 ALL = range(8)
@@ -94,6 +94,23 @@ out = []
 def words(t):
     return ["0x%08X" % sum(t[r * 8 + x] << (4 * x) for x in range(8)) for r in range(8)]
 
+# Moving scenery (src/tileset_anims.c): folder, first tile. Its frames can use colours that the still tile doesn't
+# (Celadon's fountain does), and they are copied over the window tiles, so they must not use a light colour.
+ANIMS = {
+    "General": [("flower", 508), ("water_current_landwatersedge", 416), ("sandwatersedge", 464)],
+    "CeladonCity": [("fountain", 744)],
+    "MtEmber": [("steam", 896)],
+}
+
+def check_anims(name, used):
+    light = light_colours(name)
+    for n in {"General", name}:
+        for d, first in ANIMS.get(n, []):
+            for f in glob.glob(f"{folder(n)}/anim/{d}/*.png"):
+                for i, t in enumerate(tiles(f)):
+                    for p in used.get(first + i, set()) & set(light):
+                        if light[p] in t: raise SystemExit(f"{name}: {f} tile {first + i} uses the light colour of palette {p}")
+
 def make(name, get, used, lo, hi):
     light = light_colours(name)
     lit = {}
@@ -156,6 +173,7 @@ for name in TOWNS + sorted(outdoor - set(TOWNS)):
     # A shared window drawn in another palette by a town would not light up, but show an odd colour
     for i, (p, _, _) in GLASS["General"].items():
         if used.get(i, {p}) != {p}: print(f"  note: {name} draws window tile {i} with palettes {used[i]}")
+    check_anims(name, used)
     lit = make(name, get, used, NUM_PRIMARY, 1024)
     if name in TOWNS: write(name, lit, get)
     elif lit: raise SystemExit(f"{name}: tiles {sorted(lit)} use a light colour; add the tileset to TOWNS")
