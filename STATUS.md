@@ -31,7 +31,7 @@
 
 ## Suggested and not yet answered
 
-- **Time of day in battles:** the owner wants to discuss it in the next chat (25 December). Today battles are never tinted. Discuss first, build nothing yet.
+- **Time of day in battles:** three options mocked up 25 December, waiting for the owner's choice (A: tint the backdrop like the map, POKéMON stay bright, Claude's suggestion; B: softer night; C: POKéMON dimmed too). Nothing built yet ([plan and pictures](docs/owner_notes/2026-12-25_battle_time_of_day.md)).
 - **More lights on the ground at night:** Cycling Road's lamps are in and tested (25 December). Which other places should get them? Claude's suggestions: light from POKéMON CENTER, MART and Game Corner doors (no new art), then lamp posts in Celadon, Saffron and Vermilion that he places in Porymap ([notes](docs/owner_notes/2026-12-25_lamp_lights.md)).
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
 - Pewter Museum: Steven Stone is a post-game reminder in TODO.md (the old helper-NPC home suggestion is out of date: the helpers all have homes now).
