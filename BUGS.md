@@ -43,6 +43,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-23 | High | Confirmed | Three Island: the man who gives the FULL RESTORE repeats himself forever and never really gives it | Fixed, tested |
 | BUG-24 | Low | Confirmed | Bosses rarely switch when walled: their damage estimate comes out four times too high | Fixed, tested 23 December |
 | BUG-25 | High | Confirmed | Viridian Gym stays "locked" with seven badges | Fixed, tested 23 December |
+| BUG-26 | Low | Not reproduced | Player "phased into" the Developer's Office in Pallet Town | Waiting for details from the owner (25 December) |
 
 ---
 
