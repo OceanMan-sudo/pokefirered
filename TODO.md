@@ -281,7 +281,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
 | **Overworld sprites** | EXPERT M/F (Emerald; not needed for Victory Road 2F's DAWSON and VINCENT, the owner likes the old man there); BREEDER needs a sheet from the owner (Emerald has none) |
 | Day/night | Moved into version 1: item 8 of [Next up](#next-up-version-1-in-play-order) ([notes](docs/owner_notes/2026-12-23_day_night.md)) |
-| Battle Frontier | Hard. Would have to be ported from Emerald |
+| Battle Frontier | Hard. Would have to be ported from Emerald. Owner wants to take it up before the final Kanto pass (25 December, [notes](docs/owner_notes/2026-12-25_battle_frontier.md)) |
 | LeafGreen | After FireRed |
 
 ## Waiting to be tested
