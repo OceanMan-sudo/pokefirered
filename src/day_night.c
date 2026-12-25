@@ -2,7 +2,8 @@
 //
 // The tint is added at the very last step: each frame the finished field colours (fades, weather and
 // flashes included) are copied through it, and that copy is what goes to the screen. The game's own colour
-// buffers are never tinted, so nothing can be tinted twice, and other screens and battles never see it.
+// buffers are never tinted, so nothing can be tinted twice, and other screens never see it.
+// Battles tint only their backdrop, when its colours are loaded (DayNight_TintBattleBackdrop).
 #include "global.h"
 #include "gflib.h"
 #include "day_night.h"
@@ -213,6 +214,22 @@ static u32 TintColor(u32 color)
     u32 b = (((color >> 10) & 31) * sTint[2]) / TINT_ONE;
 
     return RGB2(r, g, b);
+}
+
+// Battle backdrops (src/battle_bg.c). The tint is the one the map had when the battle began: it only moves on in
+// the overworld, and it is plain daylight on maps without day and night. Both buffers get the tinted colours, so
+// fades and flashes in battle come back to them.
+void DayNight_TintBattleBackdrop(u32 offset, u32 count)
+{
+    u32 i;
+
+    if (gSaveBlock2Ptr->optionsDayNightOff)
+        return;
+    for (i = offset; i < offset + count; i++)
+    {
+        gPlttBufferUnfaded[i] = TintColor(gPlttBufferUnfaded[i]);
+        gPlttBufferFaded[i] = gPlttBufferUnfaded[i];
+    }
 }
 
 static s32 Mix(s32 from, s32 to, s32 step, s32 numSteps)

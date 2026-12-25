@@ -3,6 +3,7 @@
 #include "battle.h"
 #include "battle_bg.h"
 #include "battle_message.h"
+#include "day_night.h"
 #include "decompress.h"
 #include "graphics.h"
 #include "link.h"
@@ -632,6 +633,15 @@ static u8 GetBattleTerrainByMapScene(u8 mapBattleScene)
     return BATTLE_TERRAIN_PLAIN;
 }
 
+// Outdoors, the backdrop gets the colours of the time of day. POKéMON, HP boxes and text keep their own.
+static void LoadBattleTerrainPalette(u16 terrain)
+{
+    LoadCompressedPalette(sBattleTerrainTable[terrain].palette, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
+    // Not in Teachy TV's demonstrations, nor in link and TRAINER TOWER battles
+    if (!(gBattleTypeFlags & (BATTLE_TYPE_POKEDUDE | BATTLE_TYPE_TRAINER_TOWER | BATTLE_TYPE_LINK | BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_EREADER_TRAINER)))
+        DayNight_TintBattleBackdrop(BG_PLTT_ID(2), 3 * 16);
+}
+
 static void LoadBattleTerrainGfx(u16 terrain)
 {
     if (terrain >= NELEMS(sBattleTerrainTable))
@@ -639,7 +649,7 @@ static void LoadBattleTerrainGfx(u16 terrain)
     // Copy to bg3
     LZDecompressVram(sBattleTerrainTable[terrain].tileset, (void *)BG_CHAR_ADDR(2));
     LZDecompressVram(sBattleTerrainTable[terrain].tilemap, (void *)BG_SCREEN_ADDR(26));
-    LoadCompressedPalette(sBattleTerrainTable[terrain].palette, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
+    LoadBattleTerrainPalette(terrain);
 }
 
 static void LoadBattleTerrainEntryGfx(u16 terrain)
@@ -1089,7 +1099,7 @@ bool8 LoadChosenBattleElement(u8 caseId)
         break;
     case 5:
         battleScene = GetBattleTerrainOverride();
-        LoadCompressedPalette(sBattleTerrainTable[battleScene].palette, BG_PLTT_ID(2), 3 * PLTT_SIZE_4BPP);
+        LoadBattleTerrainPalette(battleScene);
         break;
     case 6:
         LoadBattleMenuWindowGfx();

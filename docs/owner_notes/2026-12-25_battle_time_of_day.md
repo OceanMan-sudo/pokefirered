@@ -1,20 +1,24 @@
 # Time of day in battles (25 December 2026)
 
-**Status: proposed, waiting for the owner's choice. Nothing is built.** The owner finds it jarring to go from night into a bright daytime battle and asked for the battle to be tinted by the time of day.
+**Status: built 25 December, waiting for the owner's test.** The owner found it jarring to go from night into a bright daytime battle. He chose **option A**: the backdrop and platforms get the map's own tint; POKéMON, trainers, HP boxes and text stay normal.
 
+![From the game: evening and night](2026-12-25_battle_time_of_day_game.png)
+
+## How it works
+- `LoadBattleTerrainPalette` (`src/battle_bg.c`) loads the backdrop's three palettes (BG 2-4) and calls `DayNight_TintBattleBackdrop` (`src/day_night.c`). Both colour buffers get the tinted colours, so fades and flashes return to them.
+- It uses the tint the map had when the battle began (`sTint` only moves on in the overworld), so a battle never changes colour partway. Time that passes shows on coming out.
+- Only where the map is tinted: indoors, caves, Viridian Forest and the boss birds' places stay as they are, as does DAY AND NIGHT: OFF. Left out: Teachy TV's demonstrations, link and TRAINER TOWER battles.
+- Full-screen move backgrounds (PSYCHIC, SURF) keep their own colours; the tinted backdrop comes back after.
+- The evolution scene uses the same backdrop, so it matches too.
+- No new memory used and nothing added to the save.
+
+## Checked in an emulator
+- Every colour on screen compared with the daytime battle, at evening, night and sunrise: wild battles in grass, surfing and on a path, two trainer battles. Only the backdrop differs, by exactly the map's tint. Viridian Forest and Rock Tunnel: no change.
+- 18 moves with backgrounds, flashes or weather; Bag and party screen in battle; the clock passing into day during a battle, then running away; levelling up and evolving at night; the option off.
+- **Not checked:** fishing and Safari Zone battles, double battles, the BATTLE INTRO: NORMAL setting, Teachy TV.
+
+## Options he saw
 ![Night options](2026-12-25_battle_night_options.png)
 ![Backdrops, option A](2026-12-25_battle_night_backdrops.png)
 
-(Mockups drawn from the game's own graphics and tint numbers, not screenshots.)
-
-## Options for night
-- **A (Claude's suggestion):** backdrop and platforms get the map's own tint; POKéMON, trainers, HP boxes and text stay normal.
-- **B:** the same, with a softer night (44, 47, 58 out of 64).
-- **C:** A, with POKéMON and trainers dimmed a little too (52, 54, 60). More places to change and more risk: their colours are reloaded by TRANSFORM, CASTFORM, SUBSTITUTE and others.
-
-## Plan for A or B
-- Tint BG palettes 2-4 right after the backdrop's palette loads: `LoadBattleTerrainGfx` and case 5 of `LoadChosenBattleElement` (`src/battle_bg.c`). Both buffers get the tinted colours, so fades and flashes return to them.
-- Use the tint the map had when the battle began (`sTint`, `src/day_night.c`), so a battle never changes colour partway and matches the map even mid-sunset.
-- Only where the map is tinted: indoors, caves, Viridian Forest and the boss birds' places stay as they are, as does DAY AND NIGHT: OFF. Leave out Teachy TV's demonstration battles and link battles.
-- Full-screen move backgrounds (PSYCHIC and so on) keep their own colours; the tinted backdrop comes back after (`LoadDefaultBg`).
-- Test: wild, trainer, surfing and fishing battles, Bag and party screen mid-battle, moves with their own background, weather, evolution after a battle.
+(Mockups.) B was a softer night (44, 47, 58 out of 64); C also dimmed POKéMON and trainers (52, 54, 60), with more risk because TRANSFORM, CASTFORM and SUBSTITUTE reload their colours.
