@@ -49,3 +49,9 @@ Compared with pret/pokeemerald `d2e25d2`.
 
 ### Main dangers
 The owner's team (saved, swapped and restored each challenge), quitting or resetting mid-challenge, whiting out, Nuzlocke losses, new battle rules against the hack's own moves and abilities.
+
+## Owner's wish and Emerald's maps (25 December)
+- **Owner:** he was hoping for the full Emerald version as is, without link battles, multi battles "or any of that". Still nothing to be implemented until he directly says to.
+- **Maps, original art (Claude, read from code, untested):** the fixed 640/640/7 tileset split is used in few places: `src/fieldmap.c` and `src/field_camera.c` (loading, drawing, tile attributes), `src/shop.c`, `src/teachy_tv.c`, `src/lamp_light.c`. A per-layout "Emerald format" mark that picks 512/512/6 there would let Emerald's maps load unconverted, instead of redrawing them for FireRed's limits. Only marked layouts would take the new path. Tile attributes still need converting (Emerald 16-bit, FireRed 32-bit; a script can do it); 53 of the 55 tile behaviours with the same name have the same number. Porymap's settings hold one split per project, so he may not be able to edit those maps in it (not checked). An Emerald-format map must not connect directly to a FireRed one.
+- **Code:** can't be "read" the same way. Of Emerald's 311 `src/*.c` files, 207 share a name with FireRed's, but Frontier rules sit inside those shared files (battle, party, Bag, overworld, save), so each hook is merged by hand.
+- **Suggested first step if he approves:** a branch with only the island walkable, no battles; then Tower, Factory, Pike, Arena, Palace, Dome, Pyramid, each tested and merged on its own.
