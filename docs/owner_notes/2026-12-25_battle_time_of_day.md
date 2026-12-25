@@ -1,6 +1,6 @@
 # Time of day in battles (25 December 2026)
 
-**Status: built 25 December, waiting for the owner's test.** The owner found it jarring to go from night into a bright daytime battle. He chose **option A**: the backdrop and platforms get the map's own tint; POKéMON, trainers, HP boxes and text stay normal.
+**Status: tested by the owner and finished 25 December** ("all good"; he calls day and night done). The owner found it jarring to go from night into a bright daytime battle. He chose **option A**: the backdrop and platforms get the map's own tint; POKéMON, trainers, HP boxes and text stay normal.
 
 ![From the game: evening and night](2026-12-25_battle_time_of_day_game.png)
 

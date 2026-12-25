@@ -19,7 +19,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 5. ~~**Sevii Islands 1–3**~~ ✅ done and tested 22–23 December ([notes](docs/owner_notes/2026-12-22_sevii_islands.md)). Next, before GIOVANNI: the owner's **QoL additions**, including custom music ([MIDI notes](docs/owner_notes/2026-12-23_custom_music.md)).
 6. ~~**Viridian Gym**~~ ✅ done and tested 23 December ([notes](docs/owner_notes/2026-12-23_viridian_gym.md)); 7-badge cap 52.
 7. **Route 23, Victory Road, the League**: Route 22's second rival fight, Route 23 and Victory Road are in (23 December); the Elite Four and the Champion are in too. **All done and tested 24 December.**
-8. **Day/night cycle** (owner, 23 December: after the League, as part of the final Kanto pass): round 1 (colours on every outdoor map, on/off option) is done and tested (24 December). Round 2 (windows in Pallet, Viridian, Pewter, Cerulean, and lit glass doors) is done and tested (25 December). Round 3 is done and tested. Round 4 (Fuchsia, Cinnabar, Indigo Plateau), the last for Kanto, is done and tested (25 December); Sevii's windows come with the islands ([rounds](docs/owner_notes/2026-12-23_day_night.md#rounds-owner-approved-24-december)).
+8. ✅ **Finished and tested 25 December** (battle backdrops included). **Day/night cycle** (owner, 23 December: after the League, as part of the final Kanto pass): round 1 (colours on every outdoor map, on/off option) is done and tested (24 December). Round 2 (windows in Pallet, Viridian, Pewter, Cerulean, and lit glass doors) is done and tested (25 December). Round 3 is done and tested. Round 4 (Fuchsia, Cinnabar, Indigo Plateau), the last for Kanto, is done and tested (25 December); Sevii's windows come with the islands ([rounds](docs/owner_notes/2026-12-23_day_night.md#rounds-owner-approved-24-december)).
 9. ~~**Water sweep**~~ in the game 24 December, to test ([notes](docs/owner_notes/2026-12-24_water_encounters.md)). Postgame: Cerulean Cave and Islands 4–7.
 10. **Lavender Town full revisit** (planned after Route 8 and Celadon; only the first changes are done).
 11. **Finish version 1** (Phase 7 below).
@@ -289,7 +289,6 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
-- [ ] Time of day in battles (25 December): debug menu > TIME OF DAY > NIGHT, then a wild battle in grass, one while surfing and a trainer battle outside; EVENING too. A cave or VIRIDIAN FOREST battle should look as before ([notes](docs/owner_notes/2026-12-25_battle_time_of_day.md)).
 - [ ] LUGIA and HO-OH play MEWTWO's new song (23 December): debug menu, BATTLE > LEGENDARY.
 - [ ] Team swaps (22 December): Silph Co. 2F JERRY (KABUTOPS), Rock Tunnel 1F LENNY (OMANYTE, KABUTO, new defeat line). Needs a save where they aren't beaten yet.
 - [ ] Cinnabar follow-ups elsewhere (22 December): Cerulean's Battle House sign reads itself when you walk up into it; the VERMILION lab worker (3, 5) has his new line.
