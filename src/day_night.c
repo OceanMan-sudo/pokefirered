@@ -14,6 +14,7 @@
 #include "quest_log.h"
 #include "script.h"
 #include "constants/field_effects.h"
+#include "constants/layouts.h"
 #include "constants/map_types.h"
 #include "constants/maps.h"
 #include "constants/metatile_labels.h"
@@ -51,6 +52,36 @@ static const u8 sTints[][3] =
     [TIME_NIGHT]       = {32, 36, 55}, // .50 .56 .86
     [TIME_FIRST_LIGHT] = {47, 41, 51}, // .74 .64 .80
     [TIME_SUNRISE]     = {61, 51, 55},
+};
+
+// The rooms upstairs in the gatehouses: only a little dimmer, because their lamps are on
+static const u8 sGatehouseTints[][3] =
+{
+    [TIME_DAY]         = {64, 64, 64},
+    [TIME_EVENING]     = {58, 56, 57}, // .91 .88 .89
+    [TIME_NIGHT]       = {51, 49, 51}, // .80 .76 .80
+    [TIME_FIRST_LIGHT] = {55, 53, 55},
+    [TIME_SUNRISE]     = {58, 56, 57},
+};
+
+// Colours of the gatehouse windows and of the daylight they throw on the floor. At night the glass goes dark
+// and the daylight takes the colours of the floor around it. In tiles.png, only the daylight uses colour 11.
+#define GATEHOUSE_PAL 12
+
+struct GatehouseColor
+{
+    u8 color;
+    u8 floorColor; // 0: glass
+    u16 night;     // for glass
+};
+
+static const struct GatehouseColor sGatehouseColors[] =
+{
+    { 8, 0, RGB(3, 4, 9)},
+    { 9, 0, RGB(5, 6, 13)},
+    {10, 0, RGB(9, 11, 17)},
+    {11, 5, 0},
+    {15, 6, 0},
 };
 
 // Towns and routes have day and night (by map type). These are the exceptions.
@@ -140,10 +171,18 @@ static bool32 IsMapInList(const u16 *maps, u32 count)
     return FALSE;
 }
 
+// The five gatehouses with an upstairs (Routes 11, 12, 15, 16 and 18) share one room
+static bool32 IsGatehouseUpstairs(void)
+{
+    return gMapHeader.mapLayoutId == LAYOUT_ENTRANCE_2F;
+}
+
 static bool32 IsDayNightMap(void)
 {
     if (gSaveBlock2Ptr->optionsDayNightOff)
         return FALSE;
+    if (IsGatehouseUpstairs())
+        return TRUE;
     if (gMapHeader.mapType == MAP_TYPE_TOWN || gMapHeader.mapType == MAP_TYPE_ROUTE)
         return !IsMapInList(sNeverTintedMaps, ARRAY_COUNT(sNeverTintedMaps));
     return IsMapInList(sOpenAirMaps, ARRAY_COUNT(sOpenAirMaps));
@@ -181,6 +220,28 @@ static s32 Mix(s32 from, s32 to, s32 step, s32 numSteps)
     return from + ((to - from) * step) / numSteps;
 }
 
+static u32 MixColors(u32 from, u32 to, s32 step, s32 numSteps)
+{
+    u32 r = Mix(from & 31, to & 31, step, numSteps);
+    u32 g = Mix((from >> 5) & 31, (to >> 5) & 31, step, numSteps);
+    u32 b = Mix((from >> 10) & 31, (to >> 10) & 31, step, numSteps);
+
+    return RGB2(r, g, b);
+}
+
+static void SetFieldColor(u32 palette, u32 colorNum, u32 color)
+{
+    u32 offset = BG_PLTT_ID(palette) + colorNum;
+
+    if (gPlttBufferUnfaded[offset] != color)
+    {
+        gPlttBufferUnfaded[offset] = color;
+        // While the screen fades, the fade itself picks up the new colour
+        if (!gPaletteFade.active && gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN)
+            ApplyWeatherGammaShiftToPal(palette);
+    }
+}
+
 // Puts the light colours in the game's own buffers, so fades and rain treat them like any other colour.
 // They are left out of the tint, so they get the tinted glass colour here while the lights come on.
 static void UpdateTilesetLightColors(const struct WindowTiles *windows)
@@ -191,29 +252,30 @@ static void UpdateTilesetLightColors(const struct WindowTiles *windows)
     {
         const struct WindowLight *light = &windows->lights[i];
         const u16 *palette = windows->tileset->palettes[light->palette];
-        u32 offset = BG_PLTT_ID(light->palette) + light->color;
-        u32 color;
+        u32 color = palette[light->color];
+
+        if (sLightsOn)
+            color = MixColors(TintColor(palette[light->glassColor]), LIGHT_COLOR, sLightLevel, LIGHT_STEPS);
+        SetFieldColor(light->palette, light->color, color);
+    }
+}
+
+static void UpdateGatehouseColors(void)
+{
+    const u16 *palette = gMapHeader.mapLayout->secondaryTileset->palettes[GATEHOUSE_PAL];
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sGatehouseColors); i++)
+    {
+        const struct GatehouseColor *entry = &sGatehouseColors[i];
+        u32 color = palette[entry->color];
 
         if (sLightsOn)
         {
-            u32 glass = TintColor(palette[light->glassColor]);
-            u32 r = Mix(glass & 31, LIGHT_COLOR & 31, sLightLevel, LIGHT_STEPS);
-            u32 g = Mix((glass >> 5) & 31, (LIGHT_COLOR >> 5) & 31, sLightLevel, LIGHT_STEPS);
-            u32 b = Mix((glass >> 10) & 31, (LIGHT_COLOR >> 10) & 31, sLightLevel, LIGHT_STEPS);
-            color = RGB2(r, g, b);
+            u32 night = entry->floorColor != 0 ? TintColor(palette[entry->floorColor]) : entry->night;
+            color = MixColors(TintColor(color), night, sLightLevel, LIGHT_STEPS);
         }
-        else
-        {
-            color = palette[light->color];
-        }
-
-        if (gPlttBufferUnfaded[offset] != color)
-        {
-            gPlttBufferUnfaded[offset] = color;
-            // While the screen fades, the fade itself picks up the new colour
-            if (!gPaletteFade.active && gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN)
-                ApplyWeatherGammaShiftToPal(light->palette);
-        }
+        SetFieldColor(GATEHOUSE_PAL, entry->color, color);
     }
 }
 
@@ -221,6 +283,8 @@ static void UpdateLightColors(void)
 {
     const struct WindowTiles *town = GetTownWindowTiles();
 
+    if (IsGatehouseUpstairs())
+        UpdateGatehouseColors();
     if (!HasWindowTiles())
         return;
     UpdateTilesetLightColors(&sWindowTiles[0]);
@@ -244,6 +308,7 @@ void DayNight_Update(bool32 canChange)
     u32 i;
     u32 time = TIME_DAY;
     bool32 wantLights;
+    const u8 (*tints)[3] = IsGatehouseUpstairs() ? sGatehouseTints : sTints;
 
     // The recap of the last play session keeps its grey look
     if (gQuestLogState == QL_STATE_PLAYBACK)
@@ -256,7 +321,8 @@ void DayNight_Update(bool32 canChange)
     {
         if (IsDayNightMap())
             time = GetTimeOfDay();
-        wantLights = (time == TIME_NIGHT || time == TIME_FIRST_LIGHT) && gGlobalFieldTintMode == QL_TINT_NONE && HasWindowTiles();
+        wantLights = (time == TIME_NIGHT || time == TIME_FIRST_LIGHT) && gGlobalFieldTintMode == QL_TINT_NONE
+                  && (HasWindowTiles() || IsGatehouseUpstairs());
 
         if (gDayNightJustLoaded)
         {
@@ -265,7 +331,7 @@ void DayNight_Update(bool32 canChange)
             SetTime(time);
             sFadeStep = FADE_STEPS;
             for (i = 0; i < 3; i++)
-                sTint[i] = sTints[time][i];
+                sTint[i] = tints[time][i];
             sLightsOn = wantLights;
             sLightLevel = wantLights ? LIGHT_STEPS : 0;
             sCopyWindows = wantLights;
@@ -283,7 +349,7 @@ void DayNight_Update(bool32 canChange)
             {
                 sFadeStep++;
                 for (i = 0; i < 3; i++)
-                    sTint[i] = Mix(sFrom[i], sTints[sTime][i], sFadeStep, FADE_STEPS);
+                    sTint[i] = Mix(sFrom[i], tints[sTime][i], sFadeStep, FADE_STEPS);
             }
 
             if (wantLights && !sLightsOn)
@@ -420,6 +486,14 @@ void DayNight_ApplyTint(void)
         KeepLightColors(&sWindowTiles[0]);
         if (town != NULL)
             KeepLightColors(town);
+    }
+    if (sLightsOn && IsGatehouseUpstairs())
+    {
+        for (i = 0; i < ARRAY_COUNT(sGatehouseColors); i++)
+        {
+            u32 offset = BG_PLTT_ID(GATEHOUSE_PAL) + sGatehouseColors[i].color;
+            ((u16 *)gPaletteDecompressionBuffer)[offset] = gPlttBufferFaded[offset];
+        }
     }
     LampLights_KeepColors();
     gFieldTintState = FIELD_TINT_READY;

@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Upstairs gatehouses at night (25 December, owner approved, [notes](docs/owner_notes/2026-12-23_day_night.md#upstairs-gatehouses-25-december)):** the upstairs rooms on Routes 11, 12, 15, 16 and 18 dim with the time of day; at night the windows are dark and no daylight falls on the floor. Checked in an emulator.
 - **Lamp lights on Cycling Road (25 December, owner's request, [notes](docs/owner_notes/2026-12-25_lamp_lights.md)):** at night Route 17's lamps cast a pool of light on the ground and their bulbs glow. Lit windows and lamps no longer blink when walking onto a connected map. *Tested by the owner 25 December.*
 - **Route 8 farmhouse (25 December, owner's request):** you can walk behind the top of its roof, as with FireRed's own houses. Checked in an emulator. *Tested by the owner 25 December.*
 - **Lit windows, round 4 (25 December, owner approved, [notes](docs/owner_notes/2026-12-23_day_night.md#round-4-25-december)):** at night the windows of the Safari Zone buildings, Cinnabar's LAB and two houses, and Indigo Plateau are lit, with the panes in Fuchsia's doors; SILPH CO.'s windows are lit in full. Fixed after his first test: half-lit Safari Zone windows, and the LAB's door is dark again. Checked in an emulator. *Tested by the owner 25 December.*
