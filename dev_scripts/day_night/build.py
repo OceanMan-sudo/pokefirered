@@ -87,13 +87,11 @@ GLASS = {
     },
     "Route14": {t: (7, (5, 9, 12), ALL) for t in (939, 940, 941, 942, 947)},  # ROOST CAFE
     "FuchsiaCity": {
-        698: (10, (1,), range(1, 8)),                                       # Safari Zone buildings
+        697: (10, (1,), range(1, 8)), 698: (10, (1,), range(1, 8)),         # Safari Zone buildings (left and right half)
         701: (8, (10, 11, 12), ALL), 702: (8, (10, 11, 12), ALL),           # house doors
     },
     "CinnabarIsland": {                                                     # the POKéMON MANSION, a ruin, stays dark
-        752: (9, (9, 10), ALL), 753: (9, (9, 10), ALL),                     # POKéMON LAB
-        746: (3, (10, 12, 13), ALL), 747: (3, (10, 12, 13), ALL),           # its door
-        762: (3, (1, 10, 12), ALL), 763: (3, (1, 10, 12), ALL),
+        752: (9, (9, 10), ALL), 753: (9, (9, 10), ALL),                     # POKéMON LAB (its door is a solid slab: dark)
         796: (3, (11, 12, 13), ALL), 798: (3, (11, 12, 13), ALL),           # left house
         **{t: (10, (14, 15), ALL) for t in (819, 820, 821, 830, 832, 833)}, # Battle House
     },
@@ -105,7 +103,6 @@ STRIPES = {
     "General": {285: (12, 9)},
     "CeladonCity": {798: (12, 9), 799: (12, 9)},
     "SaffronCity": {t: (1, 9) for t in (668, 669, 684, 685)},
-    "CinnabarIsland": {762: (2, 9), 763: (2, 9)},
 }
 ALREADY_LIT = {384}
 
