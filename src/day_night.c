@@ -434,6 +434,25 @@ static void CopyWindowTiles(const struct WindowTiles *windows)
         CpuFastCopy(tiles[i], (void *)(BG_VRAM + TILE_OFFSET_4BPP(windows->ids[i])), TILE_SIZE_4BPP);
 }
 
+// Walking onto a connected map loads the town's tiles again, unlit. This lines the lit ones up right behind them,
+// so both arrive in the same screen refresh and the lights don't blink.
+void DayNight_KeepTilesLit(void)
+{
+    const struct WindowTiles *town = GetTownWindowTiles();
+    u32 i, count;
+
+    if (!sLightsOn || !HasWindowTiles() || town == NULL)
+        return;
+
+    for (i = 0; i < town->numIds; i += count)
+    {
+        // Neighbouring tiles go together
+        for (count = 1; i + count < town->numIds && town->ids[i + count] == town->ids[i] + count; count++)
+            ;
+        RequestDma3Copy(town->lit[i], (void *)(BG_VRAM + TILE_OFFSET_4BPP(town->ids[i])), count * TILE_SIZE_4BPP, DMA3_32BIT);
+    }
+}
+
 // Runs at the screen refresh, together with the colours, so tiles and colours change in the same frame
 void DayNight_TransferWindowTiles(void)
 {
