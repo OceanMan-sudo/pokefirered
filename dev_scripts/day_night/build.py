@@ -27,11 +27,14 @@ LIGHTS = {
     "FuchsiaCity": {8: (12, 12), 10: (4, 1)},
     "CinnabarIsland": {9: (9, 9), 10: (15, 15)},
     "IndigoPlateau": {10: (13, 13)},
+    "SeviiIslands123": {11: (9, 9)},
+    "SeviiIslands45": {9: (14, 14)},
+    "SeviiIslands67": {9: (15, 15)},
 }
 INSTEAD = {3: 9, 8: 10, 9: 15}             # what other tiles use in place of the light colour
 TOWNS = ["CeladonCity", "PalletTown", "ViridianCity", "PewterCity", "CeruleanCity", "VermilionCity",
          "LavenderTown", "SaffronCity", "Route14", "FuchsiaCity", "CinnabarIsland", "IndigoPlateau",
-         "SeviiIslands123", "SeviiIslands45"]
+         "SeviiIslands123", "SeviiIslands45", "SeviiIslands67"]
 # tile: (palette, colours that are glass, rows of the tile that hold glass)
 ALL = range(8)
 GLASS = {
@@ -97,6 +100,22 @@ GLASS = {
         **{t: (10, (14, 15), ALL) for t in (819, 820, 821, 830, 832, 833)}, # Battle House
     },
     "IndigoPlateau": {t: (10, (12, 13, 14), ALL) for t in (882, 883, 823, 824)},
+    # The Sevii Islands' houses all share one window (676, 677). Harbours have no glass; the ROCKET WAREHOUSE and the
+    # angled sides of TRAINER TOWER stay dark on purpose
+    "SeviiIslands123": {
+        **{t: (3, (11, 12, 13), ALL) for t in (676, 677)},                  # houses
+        **{t: (11, (1, 8, 9), range(1, 5)) for t in (747, 748, 749)},       # One Island's POKéMON CENTER
+        **{t: (3, (10, 11, 12, 13), ALL) for t in (794, 795, 810, 811)},    # its door
+        **{t: (3, (2, 12, 13), ALL) for t in (714, 715, 730, 731)},         # JOYFUL GAME CORNER's door
+    },
+    "SeviiIslands45": {
+        **{t: (3, (11, 12, 13), ALL) for t in (676, 677)},                  # houses, RESORT GORGEOUS
+        **{t: (9, (14, 15), ALL) for t in (682, 683, 698, 699)},            # Day Care
+    },
+    "SeviiIslands67": {
+        **{t: (3, (11, 12, 13), ALL) for t in (676, 677)},                  # houses
+        **{t: (9, (14, 15), ALL) for t in (653, 654, 655, 669, 670, 671)},  # TRAINER TOWER
+    },
 }
 # The stripes across the glass of double doors, which stay unlit so that the doors don't look flat (owner, 25
 # December). tile: (colour of the stripe, colour it gets at night). The opening frames: sDoorGlass, src/day_night.c
@@ -104,6 +123,7 @@ STRIPES = {
     "General": {285: (12, 9)},
     "CeladonCity": {798: (12, 9), 799: (12, 9)},
     "SaffronCity": {t: (1, 9) for t in (668, 669, 684, 685)},
+    "SeviiIslands123": {810: (11, 9), 811: (11, 9), 730: (3, 9), 731: (3, 9)},
 }
 ALREADY_LIT = {384}
 
@@ -134,7 +154,9 @@ for name, p, town in (("general", 2, "General"), ("sliding_single", 3, "General"
                       ("farmhouse", 7, "LavenderTown"), ("vermilion", 9, "VermilionCity"),
                       ("pokemon_fan_club", 9, "VermilionCity"),
                       ("safari_zone", 9, "FuchsiaCity"), ("cinnabar_lab", 3, "CinnabarIsland"),
-                      ("sevii_45", 5, "CinnabarIsland"), ("vermilion", 10, "CinnabarIsland")):
+                      ("sevii_45", 5, "CinnabarIsland"), ("vermilion", 10, "CinnabarIsland"),
+                      ("one_island_poke_center", 3, "SeviiIslands123"), ("joyful_game_corner", 3, "SeviiIslands123"),
+                      ("four_island_day_care", 3, "SeviiIslands45")):
     light = light_colours(town).get(p)
     if any(light in t for t in tiles(f"graphics/door_anims/{name}.png")):
         raise SystemExit(f"door {name} uses the light colour of palette {p}")

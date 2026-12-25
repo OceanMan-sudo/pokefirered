@@ -569,6 +569,8 @@ static const struct DoorGlass sDoorGlass[] =
     {METATILE_PalletTown_OaksLabDoor,    GLASS_3(8, 9, 10),   9},
     {METATILE_PewterCity_Door,           GLASS_3(8, 9, 10),   9},
     {METATILE_FuchsiaCity_Door,          GLASS_3(10, 11, 12), 12},
+    {METATILE_SeviiIslands123_PokeCenterDoor, GLASS_3(10, 12, 13) | (1 << 11), 8, 11, TRUE},
+    {METATILE_SeviiIslands123_GameCornerDoor, GLASS_3(2, 12, 13), 8, 3, TRUE},
 };
 
 // Copies the 8 tiles of a door frame, with lit glass if the lights are on. FALSE: copy them as they are.

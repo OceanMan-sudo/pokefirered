@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Lit windows, round 5: Sevii Islands (25 December, owner approved, [notes](docs/owner_notes/2026-12-23_day_night.md#round-5-sevii-islands-25-december)):** at night the island houses, One Island's POKéMON CENTER, the JOYFUL GAME CORNER's door, the Day Care, the RESORT GORGEOUS house and TRAINER TOWER are lit. Checked in an emulator.
 - **Upstairs gatehouses at night (25 December, owner approved, [notes](docs/owner_notes/2026-12-23_day_night.md#upstairs-gatehouses-25-december)):** the upstairs rooms on Routes 11, 12, 15, 16 and 18 dim with the time of day; at night the windows are dark and no daylight falls on the floor. *Tested by the owner 25 December.*
 - **Lamp lights on Cycling Road (25 December, owner's request, [notes](docs/owner_notes/2026-12-25_lamp_lights.md)):** at night Route 17's lamps cast a pool of light on the ground and their bulbs glow. Lit windows and lamps no longer blink when walking onto a connected map. *Tested by the owner 25 December.*
 - **Route 8 farmhouse (25 December, owner's request):** you can walk behind the top of its roof, as with FireRed's own houses. Checked in an emulator. *Tested by the owner 25 December.*
