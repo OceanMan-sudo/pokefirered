@@ -20,9 +20,14 @@ LIGHTS = {
     "ViridianCity": {12: (13, 13)},
     "PewterCity": {8: (9, 9), 9: (9, 9), 11: (12, 12)},
     "CeruleanCity": {8: (8, 4), 11: (15, 7)},
+    "VermilionCity": {9: (15, 15)},
+    "LavenderTown": {7: (10, 10), 11: (2, 15), 12: (6, 7)},
+    "SaffronCity": {9: (11, 13), 11: (9, 9), 12: (13, 13)},
+    "Route14": {7: (5, 9)},
 }
-INSTEAD = {3: 9, 8: 10}                    # what other tiles use in place of the light colour
-TOWNS = ["CeladonCity", "PalletTown", "ViridianCity", "PewterCity", "CeruleanCity", "SeviiIslands123", "SeviiIslands45"]
+INSTEAD = {3: 9, 8: 10, 9: 15}             # what other tiles use in place of the light colour
+TOWNS = ["CeladonCity", "PalletTown", "ViridianCity", "PewterCity", "CeruleanCity", "VermilionCity",
+         "LavenderTown", "SaffronCity", "Route14", "SeviiIslands123", "SeviiIslands45"]
 # tile: (palette, colours that are glass, rows of the tile that hold glass)
 ALL = range(8)
 GLASS = {
@@ -62,6 +67,28 @@ GLASS = {
         693: (8, (4, 14, 15), range(1, 5)),                                 # Bike Shop, upper floor
         711: (11, (7,), range(5, 8)), 727: (11, (7,), range(1)),            # cottages (BILL's, card shop): attic
     },
+    "VermilionCity": {t: (9, (14, 15), ALL) for t in (644, 645, 646, 660, 661, 662)},  # houses, FAN CLUB
+    "LavenderTown": {                                                       # POKéMON TOWER stays dark on purpose
+        668: (12, (7,), range(6)), 652: (12, (7,), range(7, 8)),            # houses
+        **{t: (11, (14, 15), ALL) for t in (828, 829, 844, 845, 860, 861, 876, 877)},  # POWER PLANT front
+        **{t: (7, (7, 10), ALL) for t in (924, 925, 926, 927, 928, 929, 930, 931, 932, 958, 961)},  # Route 8 farmhouse
+    },
+    "SaffronCity": {
+        **{t: (11, (9,), ALL) for t in (648, 649, 663, 664)},               # houses, top of the upper windows
+        **{t: (12, (13, 15), ALL) for t in (690, 706, 722)},                # houses and apartments
+        717: (9, (13,), ALL),                                               # SILPH CO. (its window frames stay unlit)
+        719: (9, (12, 13, 14), ALL), 735: (9, (12, 13, 14), ALL),           # beside its door
+        **{t: (3, (10,), ALL) for t in (668, 669, 684, 685)},               # its door
+        763: (3, (10, 11, 13), ALL), 764: (3, (10, 11, 13), ALL), 765: (3, (10, 11, 13), ALL),  # DOJO
+    },
+    "Route14": {t: (7, (5, 9, 12), ALL) for t in (939, 940, 941, 942, 947)},  # ROOST CAFE
+}
+# The stripes across the glass of double doors, which stay unlit so that the doors don't look flat (owner, 25
+# December). tile: (colour of the stripe, colour it gets at night). The opening frames: sDoorGlass, src/day_night.c
+STRIPES = {
+    "General": {285: (12, 9)},
+    "CeladonCity": {798: (12, 9), 799: (12, 9)},
+    "SaffronCity": {t: (1, 9) for t in (668, 669, 684, 685)},
 }
 ALREADY_LIT = {384}
 
@@ -85,10 +112,15 @@ def light_colours(name):
 prim = tiles(folder("General") + "/tiles.png")
 
 # Doors have tiles of their own, which must not use a light colour either
-for name, p in (("general", 2), ("sliding_single", 3), ("sliding_double", 3), ("dept_store", 3)):
-    for f in glob.glob(f"graphics/door_anims/{name}.png"):
-        if any(light_colours("CeladonCity")[p] in t for t in tiles(f)):
-            raise SystemExit(f"door {name} uses the light colour of palette {p}")
+# (except the doors in sDoorGlass, src/day_night.c, whose glass is lit while they open). One line for each door.
+for name, p, town in (("general", 2, "General"), ("sliding_single", 3, "General"), ("sliding_double", 3, "General"),
+                      ("dept_store", 3, "CeladonCity"), ("silph_co", 3, "SaffronCity"), ("saffron", 8, "SaffronCity"),
+                      ("cerulean", 12, "CeruleanCity"), ("viridian", 8, "ViridianCity"), ("lavender", 9, "LavenderTown"),
+                      ("farmhouse", 7, "LavenderTown"), ("vermilion", 9, "VermilionCity"),
+                      ("pokemon_fan_club", 9, "VermilionCity")):
+    light = light_colours(town).get(p)
+    if any(light in t for t in tiles(f"graphics/door_anims/{name}.png")):
+        raise SystemExit(f"door {name} uses the light colour of palette {p}")
 
 out = []
 def words(t):
@@ -125,7 +157,9 @@ def make(name, get, used, lo, hi):
         for r in rows:
             for x in range(8):
                 c = get(i)[r * 8 + x]
-                if c in colours: t[r * 8 + x] = light[p]
+                stripe = STRIPES.get(name, {}).get(i)
+                if stripe and c == stripe[0]: t[r * 8 + x] = stripe[1]
+                elif c in colours: t[r * 8 + x] = light[p]
                 elif c == light[p]: t[r * 8 + x] = INSTEAD[p]
         if light[p] not in t: raise SystemExit(f"{name} tile {i}: no glass found")
         lit[i] = t

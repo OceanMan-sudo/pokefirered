@@ -452,16 +452,21 @@ struct DoorGlass
 {
     u16 metatileId;
     u16 glassColors; // one bit for each colour number
-    u32 light;       // the colour lit glass uses, as in sWindowLights
+    u8 light;        // the colour lit glass uses, as in sWindowLights
+    u8 stripe;       // the colour of the stripe across the glass, which stays unlit (0: none)
+    bool8 lowerOnly; // the stripe is only in the lower half; higher up, that colour is glass
 };
+
+#define STRIPE_COLOR 9 // what the stripe looks like at night, as in STRIPES in build.py
 
 #define GLASS_3(a, b, c) ((1 << (a)) | (1 << (b)) | (1 << (c)))
 
 static const struct DoorGlass sDoorGlass[] =
 {
     {METATILE_General_SlidingSingleDoor, GLASS_3(10, 12, 13), 8},
-    {METATILE_General_SlidingDoubleDoor, GLASS_3(10, 12, 13), 8},
-    {METATILE_CeladonCity_DeptStoreDoor, GLASS_3(10, 12, 13), 8},
+    {METATILE_General_SlidingDoubleDoor, GLASS_3(10, 12, 13), 8, 12, TRUE},
+    {METATILE_CeladonCity_DeptStoreDoor, GLASS_3(10, 12, 13), 8, 12, TRUE},
+    {METATILE_SaffronCity_SilphCoDoor,   1 << 10,             8, 1},
     {METATILE_PalletTown_Door,           GLASS_3(8, 9, 10),   9},
     {METATILE_PalletTown_OaksLabDoor,    GLASS_3(8, 9, 10),   9},
     {METATILE_PewterCity_Door,           GLASS_3(8, 9, 10),   9},
@@ -489,10 +494,14 @@ bool32 DayNight_CopyLitDoorTiles(u16 metatileId, const u8 *tiles, void *dest)
     for (i = 0; i < ARRAY_COUNT(lit); i++)
     {
         u32 row = lit[i];
+        // Four tiles to a door: the last two are its lower half. Each has 8 rows
+        bool32 hasStripe = glass->stripe != 0 && (!glass->lowerOnly || (i / 8) % 4 >= 2);
 
         for (shift = 0; shift < 32; shift += 4)
         {
-            if ((glass->glassColors >> ((row >> shift) & 15)) & 1)
+            if (hasStripe && ((row >> shift) & 15) == glass->stripe)
+                row = (row & ~(15 << shift)) | (STRIPE_COLOR << shift);
+            else if ((glass->glassColors >> ((row >> shift) & 15)) & 1)
                 row = (row & ~(15 << shift)) | (glass->light << shift);
         }
         lit[i] = row;
