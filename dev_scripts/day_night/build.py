@@ -24,10 +24,14 @@ LIGHTS = {
     "LavenderTown": {7: (10, 10), 11: (2, 15), 12: (6, 7)},
     "SaffronCity": {9: (11, 13), 11: (9, 9), 12: (13, 13)},
     "Route14": {7: (5, 9)},
+    "FuchsiaCity": {8: (12, 12), 10: (4, 1)},
+    "CinnabarIsland": {9: (9, 9), 10: (15, 15)},
+    "IndigoPlateau": {10: (13, 13)},
 }
 INSTEAD = {3: 9, 8: 10, 9: 15}             # what other tiles use in place of the light colour
 TOWNS = ["CeladonCity", "PalletTown", "ViridianCity", "PewterCity", "CeruleanCity", "VermilionCity",
-         "LavenderTown", "SaffronCity", "Route14", "SeviiIslands123", "SeviiIslands45"]
+         "LavenderTown", "SaffronCity", "Route14", "FuchsiaCity", "CinnabarIsland", "IndigoPlateau",
+         "SeviiIslands123", "SeviiIslands45"]
 # tile: (palette, colours that are glass, rows of the tile that hold glass)
 ALL = range(8)
 GLASS = {
@@ -76,12 +80,24 @@ GLASS = {
     "SaffronCity": {
         **{t: (11, (9,), ALL) for t in (648, 649, 663, 664)},               # houses, top of the upper windows
         **{t: (12, (13, 15), ALL) for t in (690, 706, 722)},                # houses and apartments
-        717: (9, (13,), ALL),                                               # SILPH CO. (its window frames stay unlit)
+        **{t: (9, (13, 14), ALL) for t in (701, 717, 733)},                 # SILPH CO.
         719: (9, (12, 13, 14), ALL), 735: (9, (12, 13, 14), ALL),           # beside its door
         **{t: (3, (10,), ALL) for t in (668, 669, 684, 685)},               # its door
         763: (3, (10, 11, 13), ALL), 764: (3, (10, 11, 13), ALL), 765: (3, (10, 11, 13), ALL),  # DOJO
     },
     "Route14": {t: (7, (5, 9, 12), ALL) for t in (939, 940, 941, 942, 947)},  # ROOST CAFE
+    "FuchsiaCity": {
+        698: (10, (1,), range(1, 8)),                                       # Safari Zone buildings
+        701: (8, (10, 11, 12), ALL), 702: (8, (10, 11, 12), ALL),           # house doors
+    },
+    "CinnabarIsland": {                                                     # the POKéMON MANSION, a ruin, stays dark
+        752: (9, (9, 10), ALL), 753: (9, (9, 10), ALL),                     # POKéMON LAB
+        746: (3, (10, 12, 13), ALL), 747: (3, (10, 12, 13), ALL),           # its door
+        762: (3, (1, 10, 12), ALL), 763: (3, (1, 10, 12), ALL),
+        796: (3, (11, 12, 13), ALL), 798: (3, (11, 12, 13), ALL),           # left house
+        **{t: (10, (14, 15), ALL) for t in (819, 820, 821, 830, 832, 833)}, # Battle House
+    },
+    "IndigoPlateau": {t: (10, (12, 13, 14), ALL) for t in (882, 883, 823, 824)},
 }
 # The stripes across the glass of double doors, which stay unlit so that the doors don't look flat (owner, 25
 # December). tile: (colour of the stripe, colour it gets at night). The opening frames: sDoorGlass, src/day_night.c
@@ -89,6 +105,7 @@ STRIPES = {
     "General": {285: (12, 9)},
     "CeladonCity": {798: (12, 9), 799: (12, 9)},
     "SaffronCity": {t: (1, 9) for t in (668, 669, 684, 685)},
+    "CinnabarIsland": {762: (2, 9), 763: (2, 9)},
 }
 ALREADY_LIT = {384}
 
@@ -117,7 +134,9 @@ for name, p, town in (("general", 2, "General"), ("sliding_single", 3, "General"
                       ("dept_store", 3, "CeladonCity"), ("silph_co", 3, "SaffronCity"), ("saffron", 8, "SaffronCity"),
                       ("cerulean", 12, "CeruleanCity"), ("viridian", 8, "ViridianCity"), ("lavender", 9, "LavenderTown"),
                       ("farmhouse", 7, "LavenderTown"), ("vermilion", 9, "VermilionCity"),
-                      ("pokemon_fan_club", 9, "VermilionCity")):
+                      ("pokemon_fan_club", 9, "VermilionCity"),
+                      ("safari_zone", 9, "FuchsiaCity"), ("cinnabar_lab", 3, "CinnabarIsland"),
+                      ("sevii_45", 5, "CinnabarIsland"), ("vermilion", 10, "CinnabarIsland")):
     light = light_colours(town).get(p)
     if any(light in t for t in tiles(f"graphics/door_anims/{name}.png")):
         raise SystemExit(f"door {name} uses the light colour of palette {p}")

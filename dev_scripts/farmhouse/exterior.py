@@ -4,6 +4,7 @@
 # (graphics/door_anims/farmhouse.png) and places the house on Route 8 (data/layouts/Route8/map.bin).
 # Usage (from the repository folder): python3 dev_scripts/farmhouse/exterior.py
 # Rerunning rewrites the house's 7x6 cells on Route 8 (36-42, 8-13); the rest of the map is untouched.
+# The roof's top edge (BEHIND) can be walked behind, like FireRed's houses (owner, 25 December).
 # Safe to run again: it first cuts Lavender back to its original 256 tiles and 218 metatiles.
 # Art: the owner's farm sheet (6 December 2026), drawn at 2x; exterior_source.png is the house at game size.
 import os, struct, collections
@@ -21,6 +22,7 @@ OFFSET_X = 10                          # puts the door on a 16-pixel column
 DOOR, STEP = (3, 4), (3, 5)            # house cells (column, row); the step cell is left as plain grass (owner, 6 December)
 MB_WARP_DOOR = 0x69
 COVERED = 1 << 29                      # metatile layer type: both layers under sprites
+BEHIND = [(2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (0, 1), (1, 1)]   # walkable; the roof is drawn over sprites (type 0)
 
 # ---- art at game size, 15 colours
 src = Image.open(HERE + "/exterior_source.png").convert("RGBA")
@@ -111,13 +113,15 @@ for cy in range(6):
         mid = len(mt) // 16
         mt += struct.pack("<8H", *bottom, *[entry(q) for q in quads])
         beh = MB_WARP_DOOR if (cx, cy) == DOOR else 0
-        at += struct.pack("<I", beh | COVERED)
+        at += struct.pack("<I", beh | (0 if (cx, cy) in BEHIND else COVERED))
         if (cx, cy) == DOOR: door_id = 640 + mid
         walk = (cx, cy) == DOOR
         bits = (0 if walk else 1) << 10 | (o & 0xF000)
         cur = cell(x, y)
         if (cur & 0x3FF) >= 640 + BASE_METAS:   # already a house cell: keep the collision and elevation set on the map
             bits = cur & 0xFC00
+        if (cx, cy) in BEHIND: bits = 0x3000
+        if (cx, cy) == DOOR and (cur & 0x3FF) == 0x3D: continue   # the owner put a wooden door here: keep it
         struct.pack_into("<H", route, (y * ROUTE_W + x) * 2, (640 + mid) | bits)
 assert BASE_TILES + len(tiles) <= 384 and len(mt) // 16 <= 384
 

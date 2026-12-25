@@ -20,3 +20,6 @@ The owner's farm sheet (outside) and farmhouse interior sheet. Both are drawn at
 - Designed in `dev_scripts/farmhouse/assemble.py` (pieces named in `pieces.py`), made into the tileset and `map.bin` by `export.py`. `export.py` rewrites `map.bin`, so Porymap edits to the room are lost if it is run again.
 - Not used: the back-wall windows and green sofas (owner removed them); the Sawsbuck pieces (two antlered wall mounts, the grey statue) at the owner's request; red-X boxes (placeholders); the black fill behind some rugs; the grey-green square piece and its narrow partner (unclear what they are). Spare pieces for later: the desk with kettle, dresser, front-facing green sofa, grey chairs, the other stools, small rugs, jar table, small shelf, the yellow-flower basket, boots, the stone floor, the wall with stairs, the dark doorway, plates, books, food.
 - Art credit: unknown (owner's files; the sheet names look like DeviantArt downloads). Find the artist before release.
+
+## Walking behind the roof (owner, 25 December)
+The top edge of the roof, (38-42, 8) and (36-37, 9), can be walked on and is drawn over the player (layer type NORMAL instead of COVERED), like FireRed's houses. `BEHIND` in `dev_scripts/farmhouse/exterior.py`; the script now also keeps the wooden door the owner placed at (39, 12).
