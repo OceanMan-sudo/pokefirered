@@ -1,6 +1,6 @@
 # Battle Frontier (25 December 2026)
 
-**Status: assessed 25 December, waiting for the owner's choices. Nothing is decided or built.**
+**Status: on hold (owner, 25 December): left until the end, if he still wants to try it. Nothing is built.**
 
 **Owner, 25 December: implement nothing for the Battle Frontier until he directly says to.** Discussion and notes only. He then asked whether the whole Frontier could be ported as is: possible as a faithful rebuild, not as a straight copy (Claude's answer; no choice made yet). The owner asked (25 December) to tackle "another huge ask: the battle frontier" before the final Kanto pass, in a new chat. Start with a discussion and an assessment, as with followers and day/night; build only what he approves.
 
