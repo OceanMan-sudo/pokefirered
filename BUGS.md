@@ -233,6 +233,13 @@ Found by the owner 23 December: seven badges, the old man says the LEADER is bac
 
 **Progression review, 23 December:** every story flag, variable, trigger and warp was compared with FireRed (`539ed3616`): no flag or variable number changed or clashes, no warp is broken, and Route 23's badge guards, the League scripts and the Champion's script are FireRed's (the Indigo Plateau Pokémon Center was deliberately changed). Played in an emulator: GIOVANNI's defeat (badge, `VAR_MAP_SCENE_ROUTE22` 3), the late Route 22 rival, and the first badge guard into Route 23.
 
+### BUG-26: Player "phased into" the Developer's Office in Pallet Town
+**Status (2026-12-25):** Not reproduced; waiting for details from the owner. He reported it 25 December and says it has nothing to do with the lights.
+
+- **Checked in the current build:** the house's squares are all solid on the map, the door and both warps match the other Pallet houses, and the room inside has no wrong walls. In an emulator (POKéDEX already received, so the scientist is gone from the door): in and out frame by frame next to three other houses, walking at it from every side, and several hundred random walks on foot, running, on the bike and after crossing from Route 21. The player never ended up inside a wall.
+- **Possible cause:** the debug menu's WALK THROUGH WALLS was on.
+- **Ask him:** outside or inside the house, which side, on foot or bike, does it happen again, and whether WALK THROUGH WALLS was on.
+
 ## Things to keep an eye on (not bugs)
 
 - **Old save files:** A new flag (`FLAG_0x900`) made the saved flag list longer. Saves made before that change are probably not compatible (**Assumption**). Every save change since keeps your current save working (Bag notes, 14 December).
