@@ -388,12 +388,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterTimmy[] = {
     {
         .iv = 0,
         .lvl = 14,
-        .species = SPECIES_SANDSHREW,
+        .species = SPECIES_TOTODILE,
     },
     {
         .iv = 0,
         .lvl = 14,
-        .species = SPECIES_EKANS,
+        .species = SPECIES_TEDDIURSA,
     },
     {
         .iv = 0,
@@ -848,6 +848,16 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassIris[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_LassReli[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_NIDORAN_M,
+    },
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_NIDORAN_F,
+    },
     {
         .iv = 0,
         .lvl = 16,
@@ -7477,6 +7487,16 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterChad2[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_LassReli2[] = {
     {
         .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_NIDORINO,
+    },
+    {
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_NIDORINA,
+    },
+    {
+        .iv = 0,
         .lvl = 24,
         .species = SPECIES_NIDORINO,
     },
@@ -7488,6 +7508,16 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassReli2[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_LassReli3[] = {
+    {
+        .iv = 60,
+        .lvl = 38,
+        .species = SPECIES_NIDORINO,
+    },
+    {
+        .iv = 60,
+        .lvl = 38,
+        .species = SPECIES_NIDORINA,
+    },
     {
         .iv = 60,
         .lvl = 40,
@@ -7505,12 +7535,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterTimmy2[] = {
     {
         .iv = 0,
         .lvl = 23,
-        .species = SPECIES_SANDSLASH,
+        .species = SPECIES_CROCONAW,
     },
     {
         .iv = 0,
         .lvl = 23,
-        .species = SPECIES_ARBOK,
+        .species = SPECIES_TEDDIURSA,
     },
     {
         .iv = 0,
@@ -7523,12 +7553,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterTimmy3[] = {
     {
         .iv = 60,
         .lvl = 39,
-        .species = SPECIES_SANDSLASH,
+        .species = SPECIES_FERALIGATR,
     },
     {
         .iv = 60,
         .lvl = 39,
-        .species = SPECIES_ARBOK,
+        .species = SPECIES_URSARING,
     },
     {
         .iv = 60,
@@ -7541,12 +7571,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterTimmy4[] = {
     {
         .iv = 120,
         .lvl = 52,
-        .species = SPECIES_SANDSLASH,
+        .species = SPECIES_FERALIGATR,
     },
     {
         .iv = 120,
         .lvl = 52,
-        .species = SPECIES_ARBOK,
+        .species = SPECIES_URSARING,
     },
     {
         .iv = 120,
