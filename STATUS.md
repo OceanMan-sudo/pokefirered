@@ -24,6 +24,7 @@
 
 ## Waiting on the owner
 
+- **JESSIE & JAMES on the S.S. ANNE:** plan, three small issues and dialogue draft written 26 December, waiting for his approval; nothing built ([plan](docs/owner_notes/2026-12-26_ss_anne_jessie_james.md)).
 - **Champion lines:** Pallet, Viridian and the gym guy are done and tested (26 December); none for Pewter or Routes 24 and 25 (owner). Gym leaders' lines come together after this pass ([TODO](TODO.md#owners-reminders-before-10-20-december)).
 - **NO GUARD** (PIDGEOT and MACHAMP families, second ability) and REGENERATOR on SLOWPOKE and SLOWBRO are in and built, waiting for his test. He is working on the Elite Four (23 December).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
