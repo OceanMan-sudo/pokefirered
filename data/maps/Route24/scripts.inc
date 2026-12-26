@@ -1,12 +1,21 @@
 .equ LOCALID_ROCKET, 1
 
 Route24_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route24_OnTransition
 	.byte 0
+
+@ Saves that beat the old ROCKET here before he was BUTCH: he's already gone
+Route24_OnTransition::
+	call_if_eq VAR_MAP_SCENE_ROUTE24, 1, Route24_EventScript_HideButch
+	end
+
+Route24_EventScript_HideButch::
+	setflag FLAG_HIDE_NUGGET_BRIDGE_ROCKET
+	return
 
 Route24_EventScript_Rocket::
 	lock
 	faceplayer
-	goto_if_eq VAR_MAP_SCENE_ROUTE24, 1, Route24_EventScript_RocketPostBattle
 	msgbox Route24_Text_JustEarnedFabulousPrize
 	checkitemspace ITEM_NUGGET
 	goto_if_eq VAR_RESULT, FALSE, Route24_EventScript_NoRoomForNugget
@@ -16,11 +25,6 @@ Route24_EventScript_Rocket::
 
 Route24_EventScript_NoRoomForNugget::
 	msgbox Route24_Text_YouDontHaveAnyRoom
-	release
-	end
-
-Route24_EventScript_RocketPostBattle::
-	msgbox Route24_Text_YoudBecomeTopRocketLeader
 	release
 	end
 
@@ -56,10 +60,25 @@ Route24_EventScript_BattleRocket::
 	playbgm MUS_ENCOUNTER_ROCKET, 0
 	waitbuttonpress
 	setvar VAR_LAST_TALKED, LOCALID_ROCKET
-	trainerbattle_no_intro TRAINER_TEAM_ROCKET_GRUNT_6, Route24_Text_RocketDefeat
-	msgbox Route24_Text_YoudBecomeTopRocketLeader
+	trainerbattle_no_intro TRAINER_NUGGET_BRIDGE_BUTCH, Route24_Text_RocketDefeat
 	setvar VAR_MAP_SCENE_ROUTE24, 1
+	msgbox Route24_Text_ButchLeaves
+	closemessage
+	applymovement LOCALID_ROCKET, Route24_Movement_ButchRunsOff
+	waitmovement 0
+	removeobject LOCALID_ROCKET
+	setflag FLAG_HIDE_NUGGET_BRIDGE_ROCKET
 	return
+
+Route24_Movement_ButchRunsOff::
+	walk_faster_up
+	walk_faster_up
+	walk_faster_up
+	walk_faster_up
+	walk_faster_up
+	walk_faster_up
+	walk_faster_up
+	step_end
 
 Route24_EventScript_RocketApproachPlayer::
 	applymovement LOCALID_ROCKET, Route24_Movement_RocketApproachPlayer

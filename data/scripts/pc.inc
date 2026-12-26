@@ -92,3 +92,31 @@ EventScript_ExitOaksPC::
 	msgbox Text_ClosedLinkToProfOaksPC
 	goto EventScript_PCMainMenu
 	end
+
+@ BILL's PORTABLE PC (key item), started by ItemUseOnFieldCB_PortablePc: the boxes only
+EventScript_PortablePC::
+	lockall
+	playse SE_PC_ON
+	msgbox Text_PortablePCBootedUp
+EventScript_PortablePCOpenBoxes::
+	special ShowPokemonStorageSystemPC
+	waitstate
+	specialvar VAR_RESULT, IsSurfMonLeftInBoxOnRoute20
+	goto_if_eq VAR_RESULT, TRUE, EventScript_PortablePCNeedSurf
+	playse SE_PC_OFF
+	special SetHelpContextForMap
+	releaseall
+	end
+
+EventScript_PortablePCNeedSurf::
+	playse SE_FAILURE
+	msgbox Text_PortablePCNeedSurf
+	goto EventScript_PortablePCOpenBoxes
+	end
+
+Text_PortablePCBootedUp::
+	.string "{PLAYER} booted up the PORTABLE PC.$"
+
+Text_PortablePCNeedSurf::
+	.string "You'll need a POKéMON that can SURF\n"
+	.string "to leave here!$"

@@ -1,6 +1,6 @@
 # BILL's PORTABLE PC
 
-Status: **plan and dialogue shown to the owner 26 December 2026, waiting for his approval. Nothing built.**
+Status: **built 26 December 2026 (owner approved the plan and dialogue), checked in an emulator, waiting for his test.**
 
 Owner: BILL gives it after the Champion, once he is back in his cottage. It must not work while surfing or in caves, and must not allow a soft lock.
 
@@ -17,9 +17,15 @@ Owner: BILL gives it after the Champion, once he is back in his cottage. It must
 - Outdoors and in buildings the PC opens on any land square, so on any island a boxed SURF user can always be taken back out.
 - **Releasing it (owner's question, 26 December):** the hack already refuses to release the last POKéMON that can use SURF, counting the party and every box (`FindFieldMovesLostByRelease`, `src/pokemon_storage_system_data.c`). The PORTABLE PC opens the same boxes, so the same rule applies.
 - Every cave and building was walked in a simulation from its outdoor entrances without SURF, counting holes and falls (map data only, not played in the game). Only the Seafoam Islands have a trap: box the SURF user on Route 20, walk in, fall into the water on the lower floors (the game puts you on the water without a SURF user) and climb out on ARTICUNO's platform on B4F, or a small ledge on B3F once the currents are stopped. Only an ESCAPE ROPE, DIG or blacking out would get you off.
-- Proposed fix: on Route 20 only, the PORTABLE PC won't close while no party POKéMON can use SURF (`GetPartyMonForFieldMove`), if one could when it was opened.
+- Fix: on Route 20 only, the PORTABLE PC won't close while no party POKéMON can use SURF (`GetPartyMonForFieldMove`) but a boxed one can (`IsSurfMonLeftInBoxOnRoute20`, `src/field_specials.c`).
 
-## Dialogue (draft)
+## As built
+
+- `FieldUseFunc_PortablePc` (`src/item_use.c`) checks the place and starts `EventScript_PortablePC` (`data/scripts/pc.inc`). Gift in `data/maps/Route25_SeaCottage/scripts.inc`, `FLAG_GOT_PORTABLE_PC` (0x12A). Also refused in the Union Room.
+- **Played in an emulator:** BILL before the Champion, the gift, his later line; the PC from the Bag and from SELECT; indoors; refused in Seafoam, LORELEI's room and while surfing; on Route 20 boxing the only SURF user, the refusal, the release refusal ("Last user of SURF!"), taking it back out and leaving. **Not played:** the L button, on the BICYCLE, the other LEAGUE rooms.
+- A new cave that needs SURF to leave after a fall must be added to the Route 20 check.
+
+## Dialogue
 
 - First talk: "BILL: {PLAYER}! Or should I say, CHAMPION! I always knew you had it in you!" / "And your timing's perfect. Remember that PC I had in pieces all over the floor?" / "Well, I finally finished it! It only caught fire twice!" / "I want you to have the very first one. Go on, take it!"
 - "{PLAYER} received the PORTABLE PC from BILL."

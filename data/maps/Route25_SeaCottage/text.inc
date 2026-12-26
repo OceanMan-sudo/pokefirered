@@ -114,3 +114,38 @@ Route25_SeaCottage_Text_WorkingOnPortablePC::
     .string "It's still in pieces, though.\n"
     .string "Come visit me later and see how\l"
     .string "it's coming along!$"
+
+Route25_SeaCottage_Text_FinishedPortablePC::
+    .string "BILL: {PLAYER}!\n"
+    .string "Or should I say, CHAMPION!\p"
+    .string "I always knew you had it in you!\p"
+    .string "And your timing's perfect.\p"
+    .string "Remember that PC I had in pieces\n"
+    .string "all over the floor?\p"
+    .string "Well, I finally finished it!\n"
+    .string "It only caught fire twice!\p"
+    .string "I want you to have the very first\n"
+    .string "one. Go on, take it!$"
+
+Route25_SeaCottage_Text_ReceivedPortablePC::
+    .string "{PLAYER} received the PORTABLE PC\n"
+    .string "from BILL.$"
+
+Route25_SeaCottage_Text_ExplainPortablePC::
+    .string "BILL: It links right up to your\n"
+    .string "POKéMON boxes.\p"
+    .string "You can swap your team wherever\n"
+    .string "you are! Well, almost.\p"
+    .string "The signal can't get through solid\n"
+    .string "rock, so it won't work in caves.\p"
+    .string "And the POKéMON LEAGUE doesn't\n"
+    .string "allow it.\p"
+    .string "And please don't use it while\n"
+    .string "you're surfing.\p"
+    .string "I dropped the last one in the sea.$"
+
+Route25_SeaCottage_Text_HowsPortablePC::
+    .string "BILL: How's the PORTABLE PC\n"
+    .string "treating you?\p"
+    .string "If it starts smoking, just blow on\n"
+    .string "it. That's what I do!$"

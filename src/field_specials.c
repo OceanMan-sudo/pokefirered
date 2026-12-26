@@ -2559,6 +2559,29 @@ static void Task_WingFlapSound(u8 taskId)
         DestroyTask(taskId);
 }
 
+// PORTABLE PC: the Seafoam Islands are the one cave that can only be left with SURF
+// after a fall, and are only entered from Route 20. TRUE there if no party Pokemon
+// can use SURF but a boxed one can, so the PC stays open until it is taken out.
+bool8 IsSurfMonLeftInBoxOnRoute20(void)
+{
+    u8 boxId, pos;
+
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(ROUTE20) || gSaveBlock1Ptr->location.mapNum != MAP_NUM(ROUTE20))
+        return FALSE;
+    if (GetPartyMonForFieldMove(MOVE_SURF) != PARTY_SIZE)
+        return FALSE;
+
+    for (boxId = 0; boxId < TOTAL_BOXES_COUNT; boxId++)
+    {
+        for (pos = 0; pos < IN_BOX_COUNT; pos++)
+        {
+            if (BoxMonCanUseFieldMove(GetBoxedMonPtr(boxId, pos), MOVE_SURF))
+                return TRUE;
+        }
+    }
+    return FALSE;
+}
+
 // Route rewards: how many trainers on the current map the player has not beaten yet.
 // Hidden objects (flag set) and clone objects are not counted.
 u16 CountUnbeatenTrainersOnMap(void)

@@ -455,6 +455,7 @@ gSpecials::
 	def_special GetRepelToReuse
 	def_special UseRepelAgain
 	def_special CountUnbeatenTrainersOnMap
+	def_special IsSurfMonLeftInBoxOnRoute20
 	def_special IsBButtonHeld
 	def_special GiveLockeTheNuzleaf
 	def_special PartyHasSpecies

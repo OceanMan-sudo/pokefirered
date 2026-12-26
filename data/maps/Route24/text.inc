@@ -11,27 +11,25 @@ Route24_Text_YouDontHaveAnyRoom::
     .string "You don't have any room!$"
 
 Route24_Text_JoinTeamRocket::
-    .string "By the way, how would you like to\n"
-    .string "join TEAM ROCKET?\p"
-    .string "We're a group of professional\n"
-    .string "criminals specializing in POKéMON!\p"
-    .string "Want to join?\p"
-    .string "Are you sure?\p"
-    .string "Come on, join us!\p"
-    .string "I'm telling you to join!\p"
-    .string "…Okay, you need convincing!\p"
-    .string "I'll make you an offer you can't\n"
-    .string "refuse!$"
+    .string "Now for the real prize: a spot in\n"
+    .string "TEAM ROCKET!\p"
+    .string "The name's BUTCH, one of the BOSS's\n"
+    .string "best agents.\p"
+    .string "This contest is how I find new\n"
+    .string "talent. So, are you in?\p"
+    .string "…No?\p"
+    .string "Nobody says no to BUTCH!$"
 
 Route24_Text_RocketDefeat::
-    .string "Arrgh!\n"
-    .string "You are good!$"
+    .string "Beaten by a new recruit?!$"
 
-Route24_Text_YoudBecomeTopRocketLeader::
-    .string "With your ability, you'd become\n"
-    .string "a top leader in TEAM ROCKET.\p"
-    .string "Come on, think of the opportunity!\n"
-    .string "Don't let this chance go to waste.$"
+Route24_Text_ButchLeaves::
+    .string "You're no recruit!\n"
+    .string "You're a menace!\p"
+    .string "My partner can't hear about this.\n"
+    .string "She'll never let me live it down!\p"
+    .string "Remember the name, kid!\n"
+    .string "It's BUTCH! Not BOTCH! BUTCH!$"
 
 Route24_Text_ShaneIntro::
     .string "I saw your feat from the grass!$"

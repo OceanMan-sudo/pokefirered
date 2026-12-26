@@ -21,6 +21,8 @@
 #include "itemfinder.h"
 #include "mail.h"
 #include "event_object_lock.h"
+#include "event_scripts.h"
+#include "link.h"
 #include "metatile_behavior.h"
 #include "new_menu_helpers.h"
 #include "overworld.h"
@@ -71,6 +73,7 @@ static void UseFameCheckerFromBag(void);
 static void Task_UseFameCheckerFromField(u8 taskId);
 static void UseDexNavFromBag(void);
 static void Task_UseDexNavFromField(u8 taskId);
+static void ItemUseOnFieldCB_PortablePc(u8 taskId);
 static void Task_BattleUse_StatBooster_DelayAndPrint(u8 taskId);
 static void Task_BattleUse_StatBooster_WaitButton_ReturnToBattle(u8 taskId);
 
@@ -781,6 +784,53 @@ static void Task_UseDexNavFromField(u8 taskId)
         ShowDexNav(CB2_ReturnToField);
         DestroyTask(taskId);
     }
+}
+
+static bool8 IsPlayerInPokemonLeague(void)
+{
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(POKEMON_LEAGUE_LORELEIS_ROOM))
+        return FALSE;
+
+    switch (gSaveBlock1Ptr->location.mapNum)
+    {
+    case MAP_NUM(POKEMON_LEAGUE_LORELEIS_ROOM):
+    case MAP_NUM(POKEMON_LEAGUE_BRUNOS_ROOM):
+    case MAP_NUM(POKEMON_LEAGUE_AGATHAS_ROOM):
+    case MAP_NUM(POKEMON_LEAGUE_LANCES_ROOM):
+    case MAP_NUM(POKEMON_LEAGUE_CHAMPIONS_ROOM):
+    case MAP_NUM(POKEMON_LEAGUE_HALL_OF_FAME):
+        return TRUE;
+    }
+    return FALSE;
+}
+
+// PORTABLE PC from BILL: opens the Pokemon boxes anywhere but in caves, on the
+// water and in the POKeMON LEAGUE. The places where it works must include every
+// spot outside a cave that SURF is needed to leave, so a boxed Pokemon can
+// always be taken back out (Route 20 has its own check in EventScript_PortablePC).
+void FieldUseFunc_PortablePc(u8 taskId)
+{
+    bool8 inField = gTasks[taskId].data[3];
+
+    if (InUnionRoom() == TRUE)
+        PrintNotTheTimeToUseThat(taskId, inField);
+    else if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
+        DisplayItemMessageInCurrentContext(taskId, inField, FONT_NORMAL, gText_PortablePcSurfing);
+    else if (gMapHeader.mapType == MAP_TYPE_UNDERGROUND)
+        DisplayItemMessageInCurrentContext(taskId, inField, FONT_NORMAL, gText_PortablePcNoSignal);
+    else if (IsPlayerInPokemonLeague())
+        DisplayItemMessageInCurrentContext(taskId, inField, FONT_NORMAL, gText_PortablePcLeague);
+    else
+    {
+        sItemUseOnFieldCB = ItemUseOnFieldCB_PortablePc;
+        SetUpItemUseOnFieldCallback(taskId);
+    }
+}
+
+static void ItemUseOnFieldCB_PortablePc(u8 taskId)
+{
+    ScriptContext_SetupScript(EventScript_PortablePC);
+    DestroyTask(taskId);
 }
 
 void FieldUseFunc_VsSeeker(u8 taskId)

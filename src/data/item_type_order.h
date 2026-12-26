@@ -185,7 +185,7 @@ static const u16 sItemTypeOrder[] =
     ITEM_POKE_FLUTE,
     ITEM_SILPH_SCOPE,
     ITEM_DEVON_SCOPE,
-    ITEM_GO_GOGGLES,
+    ITEM_PORTABLE_PC,
     ITEM_SHINY_CHARM,
     // Key Items: cases and information
     ITEM_TM_CASE,

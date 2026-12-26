@@ -133,9 +133,31 @@ Route25_SeaCottage_EventScript_NoRoomForSSTicket::
 	release
 	end
 
+@ After the S.S. TICKET. Once the player is the CHAMPION and BILL is home from the first Sevii trip
+@ (scene 4) he gives the PORTABLE PC (owner, 26 December)
 Route25_SeaCottage_EventScript_BillGoLookAtPC::
+	goto_if_set FLAG_GOT_PORTABLE_PC, Route25_SeaCottage_EventScript_BillAfterPortablePC
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Route25_SeaCottage_EventScript_BillWorkingOnPortablePC
+	goto_if_ge VAR_MAP_SCENE_CINNABAR_ISLAND, 4, Route25_SeaCottage_EventScript_BillGivePortablePC
+Route25_SeaCottage_EventScript_BillWorkingOnPortablePC::
 	msgbox Route25_SeaCottage_Text_CheckOutRareMonsOnPC
 	msgbox Route25_SeaCottage_Text_WorkingOnPortablePC
+	release
+	end
+
+Route25_SeaCottage_EventScript_BillGivePortablePC::
+	msgbox Route25_SeaCottage_Text_FinishedPortablePC
+	checkitemspace ITEM_PORTABLE_PC
+	goto_if_eq VAR_RESULT, FALSE, Route25_SeaCottage_EventScript_NoRoomForSSTicket
+	giveitem_msg Route25_SeaCottage_Text_ReceivedPortablePC, ITEM_PORTABLE_PC, 1, MUS_OBTAIN_KEY_ITEM
+	setflag FLAG_GOT_PORTABLE_PC
+	msgbox Route25_SeaCottage_Text_ExplainPortablePC
+	release
+	end
+
+Route25_SeaCottage_EventScript_BillAfterPortablePC::
+	msgbox Route25_SeaCottage_Text_HowsPortablePC
+	msgbox Route25_SeaCottage_Text_CheckOutRareMonsOnPC
 	release
 	end
 

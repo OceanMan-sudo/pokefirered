@@ -4446,16 +4446,19 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt5[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt6[] = {
+// BUTCH on Nugget Bridge (26 December 2026; was ROCKET GRUNT 6 with GLIGAR 17 and DELIBIRD 18)
+static const struct TrainerMonNoItemCustomMoves sParty_NuggetBridgeButch[] = {
     {
         .iv = 0,
         .lvl = 17,
-        .species = SPECIES_GLIGAR,
+        .species = SPECIES_TYROGUE,
+        .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_KICK, MOVE_KARATE_CHOP, MOVE_TACKLE},
     },
     {
         .iv = 0,
         .lvl = 18,
-        .species = SPECIES_DELIBIRD,
+        .species = SPECIES_SHELLDER,
+        .moves = {MOVE_ICICLE_SPEAR, MOVE_CLAMP, MOVE_SUPERSONIC, MOVE_PROTECT},
     },
 };
 

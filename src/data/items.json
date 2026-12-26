@@ -4465,17 +4465,17 @@
       "secondaryId": 0
     },
     {
-      "english": "GO-GOGGLES",
-      "itemId": "ITEM_GO_GOGGLES",
+      "english": "PORTABLE PC",
+      "itemId": "ITEM_PORTABLE_PC",
       "price": 0,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "A pair of protective goggles.\\nThey enable a TRAINER to travel\\nthrough even desert sandstorms.",
+      "description_english": "A PC made by BILL to carry around.\\nIt opens your POKéMON boxes.\\nIt doesn't work in caves.",
       "importance": 1,
-      "registrability": 0,
+      "registrability": 1,
       "pocket": "POCKET_KEY_ITEMS",
-      "type": "ITEM_TYPE_BAG_MENU",
-      "fieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "type": "ITEM_TYPE_FIELD",
+      "fieldUseFunc": "FieldUseFunc_PortablePc",
       "battleUsage": 0,
       "battleUseFunc": "NULL",
       "secondaryId": 0
