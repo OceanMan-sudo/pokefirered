@@ -17,27 +17,30 @@ extern const u8 PokedexRating_Text_LessThan110[];
 extern const u8 PokedexRating_Text_LessThan120[];
 extern const u8 PokedexRating_Text_LessThan130[];
 extern const u8 PokedexRating_Text_LessThan140[];
-extern const u8 PokedexRating_Text_LessThan150[];
+extern const u8 PokedexRating_Text_LessThan200[];
+extern const u8 PokedexRating_Text_LessThan300[];
+extern const u8 PokedexRating_Text_300OrMore[];
 extern const u8 PokedexRating_Text_Complete[];
 
+// Seen and caught counts for Oak and his aides. Always the whole Pokédex (25 December 2026):
+// the original counted only Kanto unless gSpecialVar_0x8004 was set, which is now ignored.
 u16 GetPokedexCount(void)
 {
-    if (gSpecialVar_0x8004 == 0)
-    {
-        gSpecialVar_0x8005 = GetKantoPokedexCount(0);
-        gSpecialVar_0x8006 = GetKantoPokedexCount(1);
-    }
-    else
-    {
-        gSpecialVar_0x8005 = GetNationalPokedexCount(0);
-        gSpecialVar_0x8006 = GetNationalPokedexCount(1);
-    }
+    gSpecialVar_0x8005 = GetNationalPokedexCount(FLAG_GET_SEEN);
+    gSpecialVar_0x8006 = GetNationalPokedexCount(FLAG_GET_CAUGHT);
     return IsNationalPokedexEnabled();
 }
 
 static const u8 *GetProfOaksRatingMessageByCount(u16 count)
 {
     gSpecialVar_Result = FALSE;
+
+    // Leaves out the event Pokémon (Mew, Lugia, Ho-Oh, Celebi, Jirachi and Deoxys)
+    if (HasAllMons())
+    {
+        gSpecialVar_Result = TRUE;
+        return PokedexRating_Text_Complete;
+    }
 
     if (count < 10)
         return PokedexRating_Text_LessThan10;
@@ -81,26 +84,13 @@ static const u8 *GetProfOaksRatingMessageByCount(u16 count)
     if (count < 140)
         return PokedexRating_Text_LessThan140;
 
-    if (count < 150)
-        return PokedexRating_Text_LessThan150;
+    if (count < 200)
+        return PokedexRating_Text_LessThan200;
 
-    if (count == KANTO_DEX_COUNT - 1)
-    {
-        // Mew doesn't count for completing the pokedex
-        if (GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_MEW), 1))
-            return PokedexRating_Text_LessThan150;
+    if (count < 300)
+        return PokedexRating_Text_LessThan300;
 
-        gSpecialVar_Result = TRUE;
-        return PokedexRating_Text_Complete;
-    }
-
-    if (count == KANTO_DEX_COUNT)
-    {
-        gSpecialVar_Result = TRUE;
-        return PokedexRating_Text_Complete;
-    }
-
-    return PokedexRating_Text_LessThan10;
+    return PokedexRating_Text_300OrMore;
 }
 
 void GetProfOaksRatingMessage(void)

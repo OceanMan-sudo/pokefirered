@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **OAK and his AIDES counting the whole POKéDEX** (25 December): plan sent, waiting for his OK; nothing built ([TODO](TODO.md#owners-reminders-before-10-20-december)).
+- **OAK and his AIDES count the whole POKéDEX** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK's last starter** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **Champion lines** (25 December): a few NPCs per town acknowledge the CHAMPION, added as the final pass reaches each town. Pallet Town's six are in the game, waiting for his test; Viridian City is next ([TODO](TODO.md#owners-reminders-before-10-20-december)).
 - **NO GUARD** (PIDGEOT and MACHAMP families, second ability) and REGENERATOR on SLOWPOKE and SLOWBRO are in and built, waiting for his test. He is working on the Elite Four (23 December).

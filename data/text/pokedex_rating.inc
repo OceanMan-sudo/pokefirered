@@ -24,8 +24,8 @@ PokedexRating_Text_LessThan20::
 PokedexRating_Text_LessThan30::
 	.string "Your POKéDEX could use a bit more\n"
 	.string "volume still!\p"
-	.string "Try to catch other species of\n"
-	.string "POKéMON!$"
+	.string "I've given one of my AIDES an\n"
+	.string "AMULET COIN. Be sure to get it!$"
 
 PokedexRating_Text_LessThan40::
 	.string "Good, it's apparent that you're\n"
@@ -35,15 +35,13 @@ PokedexRating_Text_LessThan40::
 
 PokedexRating_Text_LessThan50::
 	.string "Your POKéDEX is coming along quite\n"
-	.string "well!\p"
-	.string "I've given one of my AIDES an\n"
-	.string "AMULET COIN. Be sure to get it!$"
+	.string "well!$"
 
 PokedexRating_Text_LessThan60::
 	.string "Ah, you've finally topped 50\n"
 	.string "species!\p"
-	.string "I've given one of my AIDES an EXP.\n"
-	.string "SHARE. Be sure to go get it!$"
+	.string "I've given one of my AIDES a CHOICE\n"
+	.string "BAND. Be sure to go get it!$"
 
 PokedexRating_Text_LessThan70::
 	.string "Hoho! This is turning into quite the\n"
@@ -78,19 +76,21 @@ PokedexRating_Text_LessThan140::
 	.string "Outstanding!\n"
 	.string "You've become a real pro at this!$"
 
-PokedexRating_Text_LessThan150::
+PokedexRating_Text_LessThan200::
+	.string "Outstanding! KANTO alone can't\n"
+	.string "contain your curiosity!$"
+
+PokedexRating_Text_LessThan300::
+	.string "Over 200 species! Even I haven't\n"
+	.string "seen some of these up close!$"
+
+PokedexRating_Text_300OrMore::
 	.string "I have nothing left to say!\n"
 	.string "You're the POKéMON PROFESSOR now!$"
 
 PokedexRating_Text_Complete::
 	.string "Your POKéDEX is entirely complete!\n"
 	.string "Congratulations!!$"
-
-PokedexRating_Text_NationalDexSeenXOwnedY::
-	.string "And counting every region, your\n"
-	.string "POKéDEX is:\p"
-	.string "{STR_VAR_1} POKéMON seen and\n"
-	.string "{STR_VAR_2} POKéMON owned.$"
 
 PokedexRating_Text_LookForwardToFilledNationalDex::
 	.string "I'll be looking forward to seeing\n"
