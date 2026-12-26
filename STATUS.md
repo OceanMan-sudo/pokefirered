@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **OAK clean-up** (25 December): removing his rare POKéMON scene with the rival, and a fix for his CHAMPION line outside the house, which never plays. Plan sent, waiting for his OK; nothing built ([TODO](TODO.md#owners-reminders-before-10-20-december)).
+- **OAK clean-up** (25 December): his rare POKéMON scene with the rival is gone, and his CHAMPION scene outside the house now plays after the next League win. Built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK and his AIDES count the whole POKéDEX** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK's last starter** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **Champion lines** (25 December): a few NPCs per town acknowledge the CHAMPION, added as the final pass reaches each town. Pallet Town's six are in the game, waiting for his test; Viridian City is next ([TODO](TODO.md#owners-reminders-before-10-20-december)).

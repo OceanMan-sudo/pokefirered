@@ -81,8 +81,8 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [ ] **Champion lines, town by town** (owner, 25 December: the postgame feels lifeless because hardly anyone acknowledges you're the CHAMPION): in each town of the final pass, give a few existing NPCs a line that changes after the Champion (`FLAG_SYS_GAME_CLEAR`, no new flags). Nothing big. Progress: **Pallet Town** is in (25 December: MOM, OAK, Cheri Berry kid, sign lady, head scientist, town sign), waiting for his test; Pallet is good for now (owner, 25 December), with two things for later: the rival by his door ([Part 8](#part-8-after-the-champion)) and OAK's FARAWAY ISLAND ticket ([Expansions](#expansions-new-areas)) and turned down a line for the lab's female aide ("a bit much"). Next: Viridian City
 - [x] **OAK's last starter** (owner, 25 December): built 25 December, waiting for his test ([CHANGELOG](CHANGELOG.md))
 - [x] **OAK and his AIDES count the whole POKéDEX** (owner, 25 December): built 25 December, waiting for his test ([CHANGELOG](CHANGELOG.md))
-- [ ] **Remove OAK's rare POKéMON scene** (owner, 25 December, after testing: the rival walks in at 60 caught and OAK "upgrades" the POKéDEX, which already holds everything). Checked, safe to remove: it only turns on the full POKéDEX (already on from the day OAK gives it) and moves the lab variable to 8, then 9, which nothing outside the lab reads; the post-game Sevii quest needs only the Champion flag. Plan sent 25 December, waiting for his OK: OAK goes straight to his rating after the Champion
-- [ ] **OAK's CHAMPION line never plays** (found 25 December): `hall_of_fame.inc` starts his scene outside the player's house only if the full POKéDEX is off, and this hack turns it on at the start. Proposed fix: start it when `VAR_MAP_SCENE_PALLET_TOWN_OAK` is 1, so it plays once after the next Hall of Fame; with 60 or more caught he invites the player to the lab for the last starter instead of "Follow me". Waiting for the owner's OK
+- [x] **Remove OAK's rare POKéMON scene** (owner, 25 December): done 25 December, waiting for his test ([CHANGELOG](CHANGELOG.md))
+- [x] **OAK's CHAMPION line never played** (found 25 December): fixed 25 December, plays once after the next Hall of Fame; waiting for the owner's test ([CHANGELOG](CHANGELOG.md))
 - [ ] **TOXIC ORB in Fuchsia City** (owner, 21 December: "probably"; it has no home yet, item 91)
 
 ## Open questions
@@ -225,7 +225,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Navel Rock and Birth Island | No trainers or wild Pokémon; LUGIA, HO-OH and DEOXYS need tickets nothing gives | ☐ | — | — |
 
 **Right after the post-game Sevii Islands:**
-- [ ] **Rival outside his house in Pallet Town** (owner, 25 December): he stands by his front door after the Champion and can be talked to. Dialogue not written yet: draft it for the owner first. Watch for OAK's one-time scene outside the player's house and the rival's part in OAK's rare POKéMON scene in the lab
+- [ ] **Rival outside his house in Pallet Town** (owner, 25 December): he stands by his front door after the Champion and can be talked to. Dialogue not written yet: draft it for the owner first. Watch for OAK's one-time scene outside the player's house
 
 ### Unfinished new areas
 

@@ -63,13 +63,14 @@ PalletTown_Text_CaughtXPuttingInHonestEffort::
     .string "When you manage to fill it some\n"
     .string "more, come show me, please.$"
 
-PalletTown_Text_CaughtXImpressiveFollowMe::
+PalletTown_Text_CaughtXImpressive::
     .string "You've caught… {STR_VAR_2}!?\n"
-    .string "Now, this is impressive!\p"
-    .string "There's something I wanted to ask\n"
-    .string "of you, {PLAYER}.\p"
-    .string "Come.\n"
-    .string "Follow me.$"
+    .string "Now, this is impressive!$"
+
+PalletTown_Text_OakComeSeeMeAtLab::
+    .string "Come and see me at my LAB.\p"
+    .string "There's something there I'd like\n"
+    .string "you to have.$"
 
 PalletTown_Text_OakYouEnjoyingTraveling::
     .string "OAK: Ah, {PLAYER}!\n"

@@ -2,12 +2,12 @@ EventScript_SetDefeatedEliteFourFlagsVars::
 	clearflag FLAG_HIDE_POSTGAME_GOSSIPERS
 	call EventScript_ResetEliteFour
 	special Script_UpdateTrainerFanClubGameClear
-	specialvar VAR_RESULT, IsNationalPokedexEnabled
-	call_if_eq VAR_RESULT, FALSE, EventScript_SetReadyTryGiveNationalDexScene
+	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_OAK, 1, EventScript_SetReadyOakCongratulatesScene
 	call EventScript_ResetLegendaries
 	return
 
-EventScript_SetReadyTryGiveNationalDexScene::
+@ Oak meets the player outside their house once (the variable is 3 afterwards)
+EventScript_SetReadyOakCongratulatesScene::
 	setvar VAR_MAP_SCENE_PALLET_TOWN_OAK, 2
 	return
 

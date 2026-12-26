@@ -87,7 +87,7 @@ PalletTown_OnFrame::
 # 44 "data/maps/PalletTown/scripts.pory"
 
 # 45 "data/maps/PalletTown/scripts.pory"
-@ Oak approaches player after exiting their house post Elite Four to check if they should receieve the National Dex
+@ Oak meets the player outside their house once, after a Hall of Fame, and calls them Champion
 # 46 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_OakRatingScene::
 # 47 "data/maps/PalletTown/scripts.pory"
@@ -121,89 +121,89 @@ PalletTown_EventScript_OakRatingScene::
 # 61 "data/maps/PalletTown/scripts.pory"
 	buffernumberstring STR_VAR_2, VAR_0x8009
 # 62 "data/maps/PalletTown/scripts.pory"
-	goto_if_lt VAR_0x8009, 60, PalletTown_EventScript_NotEnoughMonsForNationalDex
+	goto_if_lt VAR_0x8009, 60, PalletTown_EventScript_OakHonestEffort
 # 63 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_CaughtXImpressiveFollowMe
+	msgbox PalletTown_Text_CaughtXImpressive
 # 64 "data/maps/PalletTown/scripts.pory"
-	closemessage
+	goto_if_unset FLAG_HIDE_BULBASAUR_BALL, PalletTown_EventScript_OakInvitesPlayerToLab
 # 65 "data/maps/PalletTown/scripts.pory"
-	playbgm MUS_FOLLOW_ME, 0
+	goto_if_unset FLAG_HIDE_SQUIRTLE_BALL, PalletTown_EventScript_OakInvitesPlayerToLab
 # 66 "data/maps/PalletTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, PalletTown_Movement_PlayerWalkToLabFromHouse
+	goto_if_unset FLAG_HIDE_CHARMANDER_BALL, PalletTown_EventScript_OakInvitesPlayerToLab
 # 67 "data/maps/PalletTown/scripts.pory"
-	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakWalkToLabFromHouse
+	goto PalletTown_EventScript_EndOakRatingScene
 # 68 "data/maps/PalletTown/scripts.pory"
-	waitmovement 0
+	end
 # 69 "data/maps/PalletTown/scripts.pory"
-	opendoor 16, 13
+
 # 70 "data/maps/PalletTown/scripts.pory"
-	waitdooranim
+@ The last starter is still on his desk (see PalletTown_ProfessorOaksLab_EventScript_CheckLastStarter)
 # 71 "data/maps/PalletTown/scripts.pory"
-	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakEnterLab
+PalletTown_EventScript_OakInvitesPlayerToLab::
 # 72 "data/maps/PalletTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, PalletTown_Movement_PlayerEnterLab
+	msgbox PalletTown_Text_OakComeSeeMeAtLab
 # 73 "data/maps/PalletTown/scripts.pory"
-	waitmovement 0
+	goto PalletTown_EventScript_EndOakRatingScene
 # 74 "data/maps/PalletTown/scripts.pory"
-	closedoor 16, 13
+	end
 # 75 "data/maps/PalletTown/scripts.pory"
-	waitdooranim
+
 # 76 "data/maps/PalletTown/scripts.pory"
-	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 7
-# 77 "data/maps/PalletTown/scripts.pory"
-	setvar VAR_MAP_SCENE_PALLET_TOWN_OAK, 3
-# 78 "data/maps/PalletTown/scripts.pory"
-	setflag FLAG_HIDE_OAK_IN_PALLET_TOWN
-# 79 "data/maps/PalletTown/scripts.pory"
-	warp MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB, 6, 12
-# 80 "data/maps/PalletTown/scripts.pory"
-	waitstate
-# 81 "data/maps/PalletTown/scripts.pory"
-	releaseall
-# 82 "data/maps/PalletTown/scripts.pory"
-	end
-# 83 "data/maps/PalletTown/scripts.pory"
-
-# 84 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_EndOakRatingScene::
-# 85 "data/maps/PalletTown/scripts.pory"
+# 77 "data/maps/PalletTown/scripts.pory"
 	closemessage
-# 86 "data/maps/PalletTown/scripts.pory"
+# 78 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakExit
-# 87 "data/maps/PalletTown/scripts.pory"
+# 79 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 88 "data/maps/PalletTown/scripts.pory"
+# 80 "data/maps/PalletTown/scripts.pory"
 	removeobject LOCALID_PROF_OAK
-# 89 "data/maps/PalletTown/scripts.pory"
+# 81 "data/maps/PalletTown/scripts.pory"
 	setvar VAR_MAP_SCENE_PALLET_TOWN_OAK, 3
-# 90 "data/maps/PalletTown/scripts.pory"
+# 82 "data/maps/PalletTown/scripts.pory"
 	releaseall
-# 91 "data/maps/PalletTown/scripts.pory"
+# 83 "data/maps/PalletTown/scripts.pory"
 	end
-# 92 "data/maps/PalletTown/scripts.pory"
+# 84 "data/maps/PalletTown/scripts.pory"
 
-# 93 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_NotEnoughMonsForNationalDex::
-# 94 "data/maps/PalletTown/scripts.pory"
+# 85 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_OakHonestEffort::
+# 86 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_CaughtXPuttingInHonestEffort
-# 95 "data/maps/PalletTown/scripts.pory"
+# 87 "data/maps/PalletTown/scripts.pory"
 	goto PalletTown_EventScript_EndOakRatingScene
-# 96 "data/maps/PalletTown/scripts.pory"
+# 88 "data/maps/PalletTown/scripts.pory"
 	end
-# 97 "data/maps/PalletTown/scripts.pory"
+# 89 "data/maps/PalletTown/scripts.pory"
 
-# 98 "data/maps/PalletTown/scripts.pory"
+# 90 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_NotBeenToOneIslandYet::
-# 99 "data/maps/PalletTown/scripts.pory"
+# 91 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_OakYouEnjoyingTraveling
-# 100 "data/maps/PalletTown/scripts.pory"
+# 92 "data/maps/PalletTown/scripts.pory"
 	goto PalletTown_EventScript_EndOakRatingScene
-# 101 "data/maps/PalletTown/scripts.pory"
+# 93 "data/maps/PalletTown/scripts.pory"
 	end
-# 102 "data/maps/PalletTown/scripts.pory"
+# 94 "data/maps/PalletTown/scripts.pory"
 
-# 103 "data/maps/PalletTown/scripts.pory"
+# 95 "data/maps/PalletTown/scripts.pory"
 PalletTown_Movement_OakWalkToPlayersDoor::
+# 96 "data/maps/PalletTown/scripts.pory"
+	walk_left
+# 97 "data/maps/PalletTown/scripts.pory"
+	walk_left
+# 98 "data/maps/PalletTown/scripts.pory"
+	walk_left
+# 99 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 100 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 101 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 102 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 103 "data/maps/PalletTown/scripts.pory"
+	walk_up
 # 104 "data/maps/PalletTown/scripts.pory"
 	walk_left
 # 105 "data/maps/PalletTown/scripts.pory"
@@ -211,37 +211,37 @@ PalletTown_Movement_OakWalkToPlayersDoor::
 # 106 "data/maps/PalletTown/scripts.pory"
 	walk_left
 # 107 "data/maps/PalletTown/scripts.pory"
-	walk_up
+	walk_left
 # 108 "data/maps/PalletTown/scripts.pory"
-	walk_up
+	walk_left
 # 109 "data/maps/PalletTown/scripts.pory"
-	walk_up
-# 110 "data/maps/PalletTown/scripts.pory"
-	walk_up
-# 111 "data/maps/PalletTown/scripts.pory"
-	walk_up
-# 112 "data/maps/PalletTown/scripts.pory"
-	walk_left
-# 113 "data/maps/PalletTown/scripts.pory"
-	walk_left
-# 114 "data/maps/PalletTown/scripts.pory"
-	walk_left
-# 115 "data/maps/PalletTown/scripts.pory"
-	walk_left
-# 116 "data/maps/PalletTown/scripts.pory"
-	walk_left
-# 117 "data/maps/PalletTown/scripts.pory"
 	walk_in_place_faster_up
-# 118 "data/maps/PalletTown/scripts.pory"
+# 110 "data/maps/PalletTown/scripts.pory"
 	step_end
-# 119 "data/maps/PalletTown/scripts.pory"
+# 111 "data/maps/PalletTown/scripts.pory"
 
-# 120 "data/maps/PalletTown/scripts.pory"
+# 112 "data/maps/PalletTown/scripts.pory"
 PalletTown_Movement_OakExit::
+# 113 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 114 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 115 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 116 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 117 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 118 "data/maps/PalletTown/scripts.pory"
+	walk_down
+# 119 "data/maps/PalletTown/scripts.pory"
+	walk_down
+# 120 "data/maps/PalletTown/scripts.pory"
+	walk_down
 # 121 "data/maps/PalletTown/scripts.pory"
-	walk_right
+	walk_down
 # 122 "data/maps/PalletTown/scripts.pory"
-	walk_right
+	walk_down
 # 123 "data/maps/PalletTown/scripts.pory"
 	walk_right
 # 124 "data/maps/PalletTown/scripts.pory"
@@ -249,834 +249,744 @@ PalletTown_Movement_OakExit::
 # 125 "data/maps/PalletTown/scripts.pory"
 	walk_right
 # 126 "data/maps/PalletTown/scripts.pory"
-	walk_down
+	step_end
 # 127 "data/maps/PalletTown/scripts.pory"
-	walk_down
+
 # 128 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 129 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 130 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 131 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 132 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 133 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 134 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 135 "data/maps/PalletTown/scripts.pory"
-
-# 136 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_OakWalkToLabFromHouse::
-# 137 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 138 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 139 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 140 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 141 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 142 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 143 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 144 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 145 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 146 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 147 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 148 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 149 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 150 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 151 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 152 "data/maps/PalletTown/scripts.pory"
-	walk_in_place_faster_up
-# 153 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 154 "data/maps/PalletTown/scripts.pory"
-
-# 155 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_PlayerWalkToLabFromHouse::
-# 156 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 157 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 158 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 159 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 160 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 161 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 162 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 163 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 164 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 165 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 166 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 167 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 168 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 169 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 170 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 171 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 172 "data/maps/PalletTown/scripts.pory"
-
-# 173 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_OakTriggerLeft::
-# 174 "data/maps/PalletTown/scripts.pory"
+# 129 "data/maps/PalletTown/scripts.pory"
 	lockall
-# 175 "data/maps/PalletTown/scripts.pory"
+# 130 "data/maps/PalletTown/scripts.pory"
 	setvar VAR_TEMP_1, 0
-# 176 "data/maps/PalletTown/scripts.pory"
+# 131 "data/maps/PalletTown/scripts.pory"
 	goto PalletTown_EventScript_OakTrigger
-# 177 "data/maps/PalletTown/scripts.pory"
+# 132 "data/maps/PalletTown/scripts.pory"
 	end
-# 178 "data/maps/PalletTown/scripts.pory"
+# 133 "data/maps/PalletTown/scripts.pory"
 
-# 179 "data/maps/PalletTown/scripts.pory"
+# 134 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_OakTriggerRight::
-# 180 "data/maps/PalletTown/scripts.pory"
+# 135 "data/maps/PalletTown/scripts.pory"
 	lockall
-# 181 "data/maps/PalletTown/scripts.pory"
+# 136 "data/maps/PalletTown/scripts.pory"
 	setvar VAR_TEMP_1, 1
-# 182 "data/maps/PalletTown/scripts.pory"
+# 137 "data/maps/PalletTown/scripts.pory"
 	goto PalletTown_EventScript_OakTrigger
-# 183 "data/maps/PalletTown/scripts.pory"
+# 138 "data/maps/PalletTown/scripts.pory"
 	end
-# 184 "data/maps/PalletTown/scripts.pory"
+# 139 "data/maps/PalletTown/scripts.pory"
 
-# 185 "data/maps/PalletTown/scripts.pory"
+# 140 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_OakTrigger::
-# 186 "data/maps/PalletTown/scripts.pory"
+# 141 "data/maps/PalletTown/scripts.pory"
 	famechecker FAMECHECKER_OAK, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
-# 187 "data/maps/PalletTown/scripts.pory"
+# 142 "data/maps/PalletTown/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 188 "data/maps/PalletTown/scripts.pory"
+# 143 "data/maps/PalletTown/scripts.pory"
 	delay 30
-# 189 "data/maps/PalletTown/scripts.pory"
+# 144 "data/maps/PalletTown/scripts.pory"
 	playbgm MUS_OAK, 0
-# 190 "data/maps/PalletTown/scripts.pory"
+# 145 "data/maps/PalletTown/scripts.pory"
 	message PalletTown_Text_OakDontGoOut
-# 191 "data/maps/PalletTown/scripts.pory"
+# 146 "data/maps/PalletTown/scripts.pory"
 	waitmessage
-# 192 "data/maps/PalletTown/scripts.pory"
+# 147 "data/maps/PalletTown/scripts.pory"
 	delay 85
-# 193 "data/maps/PalletTown/scripts.pory"
+# 148 "data/maps/PalletTown/scripts.pory"
 	closemessage
-# 194 "data/maps/PalletTown/scripts.pory"
+# 149 "data/maps/PalletTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterDown
-# 195 "data/maps/PalletTown/scripts.pory"
+# 150 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 196 "data/maps/PalletTown/scripts.pory"
+# 151 "data/maps/PalletTown/scripts.pory"
 	playse SE_PIN
-# 197 "data/maps/PalletTown/scripts.pory"
+# 152 "data/maps/PalletTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
-# 198 "data/maps/PalletTown/scripts.pory"
+# 153 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 199 "data/maps/PalletTown/scripts.pory"
+# 154 "data/maps/PalletTown/scripts.pory"
 	delay 30
-# 200 "data/maps/PalletTown/scripts.pory"
+# 155 "data/maps/PalletTown/scripts.pory"
 	addobject LOCALID_PROF_OAK
-# 201 "data/maps/PalletTown/scripts.pory"
+# 156 "data/maps/PalletTown/scripts.pory"
 	call_if_eq VAR_TEMP_1, 0, PalletTown_EventScript_OakEnterLeft
-# 202 "data/maps/PalletTown/scripts.pory"
+# 157 "data/maps/PalletTown/scripts.pory"
 	call_if_eq VAR_TEMP_1, 1, PalletTown_EventScript_OakEnterRight
-# 203 "data/maps/PalletTown/scripts.pory"
+# 158 "data/maps/PalletTown/scripts.pory"
 	delay 30
-# 204 "data/maps/PalletTown/scripts.pory"
+# 159 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_OakGrassUnsafeNeedMon
-# 205 "data/maps/PalletTown/scripts.pory"
+# 160 "data/maps/PalletTown/scripts.pory"
 	closemessage
-# 206 "data/maps/PalletTown/scripts.pory"
+# 161 "data/maps/PalletTown/scripts.pory"
 	delay 30
-# 207 "data/maps/PalletTown/scripts.pory"
+# 162 "data/maps/PalletTown/scripts.pory"
 	call_if_eq VAR_TEMP_1, 0, PalletTown_EventScript_OakLeadPlayerToLabLeft
-# 208 "data/maps/PalletTown/scripts.pory"
+# 163 "data/maps/PalletTown/scripts.pory"
 	call_if_eq VAR_TEMP_1, 1, PalletTown_EventScript_OakLeadPlayerToLabRight
-# 209 "data/maps/PalletTown/scripts.pory"
+# 164 "data/maps/PalletTown/scripts.pory"
 	opendoor 16, 13
-# 210 "data/maps/PalletTown/scripts.pory"
+# 165 "data/maps/PalletTown/scripts.pory"
 	waitdooranim
-# 211 "data/maps/PalletTown/scripts.pory"
+# 166 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakEnterLab
-# 212 "data/maps/PalletTown/scripts.pory"
+# 167 "data/maps/PalletTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PalletTown_Movement_PlayerEnterLab
-# 213 "data/maps/PalletTown/scripts.pory"
+# 168 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 214 "data/maps/PalletTown/scripts.pory"
+# 169 "data/maps/PalletTown/scripts.pory"
 	closedoor 16, 13
-# 215 "data/maps/PalletTown/scripts.pory"
+# 170 "data/maps/PalletTown/scripts.pory"
 	waitdooranim
-# 216 "data/maps/PalletTown/scripts.pory"
+# 171 "data/maps/PalletTown/scripts.pory"
 	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1
-# 217 "data/maps/PalletTown/scripts.pory"
+# 172 "data/maps/PalletTown/scripts.pory"
 	clearflag FLAG_HIDE_OAK_IN_HIS_LAB
-# 218 "data/maps/PalletTown/scripts.pory"
+# 173 "data/maps/PalletTown/scripts.pory"
 	setvar VAR_MAP_SCENE_PALLET_TOWN_OAK, 1
-# 219 "data/maps/PalletTown/scripts.pory"
+# 174 "data/maps/PalletTown/scripts.pory"
 	setflag FLAG_HIDE_OAK_IN_PALLET_TOWN
-# 220 "data/maps/PalletTown/scripts.pory"
+# 175 "data/maps/PalletTown/scripts.pory"
 	setflag FLAG_DONT_TRANSITION_MUSIC
-# 221 "data/maps/PalletTown/scripts.pory"
+# 176 "data/maps/PalletTown/scripts.pory"
 	warp MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB, 6, 12
-# 222 "data/maps/PalletTown/scripts.pory"
+# 177 "data/maps/PalletTown/scripts.pory"
 	waitstate
-# 223 "data/maps/PalletTown/scripts.pory"
+# 178 "data/maps/PalletTown/scripts.pory"
 	releaseall
-# 224 "data/maps/PalletTown/scripts.pory"
+# 179 "data/maps/PalletTown/scripts.pory"
 	end
+# 180 "data/maps/PalletTown/scripts.pory"
+
+# 181 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_OakEnterLeft::
+# 182 "data/maps/PalletTown/scripts.pory"
+	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakEnterLeft
+# 183 "data/maps/PalletTown/scripts.pory"
+	waitmovement 0
+# 184 "data/maps/PalletTown/scripts.pory"
+	return
+# 185 "data/maps/PalletTown/scripts.pory"
+
+# 186 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_OakEnterRight::
+# 187 "data/maps/PalletTown/scripts.pory"
+	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakEnterRight
+# 188 "data/maps/PalletTown/scripts.pory"
+	waitmovement 0
+# 189 "data/maps/PalletTown/scripts.pory"
+	return
+# 190 "data/maps/PalletTown/scripts.pory"
+
+# 191 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_OakLeadPlayerToLabLeft::
+# 192 "data/maps/PalletTown/scripts.pory"
+	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakWalkToLabLeft
+# 193 "data/maps/PalletTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, PalletTown_Movement_PlayerWalkToLabLeft
+# 194 "data/maps/PalletTown/scripts.pory"
+	waitmovement 0
+# 195 "data/maps/PalletTown/scripts.pory"
+	return
+# 196 "data/maps/PalletTown/scripts.pory"
+
+# 197 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_OakLeadPlayerToLabRight::
+# 198 "data/maps/PalletTown/scripts.pory"
+	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakWalkToLabRight
+# 199 "data/maps/PalletTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, PalletTown_Movement_PlayerWalkToLabRight
+# 200 "data/maps/PalletTown/scripts.pory"
+	waitmovement 0
+# 201 "data/maps/PalletTown/scripts.pory"
+	return
+# 202 "data/maps/PalletTown/scripts.pory"
+
+# 203 "data/maps/PalletTown/scripts.pory"
+PalletTown_Movement_OakEnterLeft::
+# 204 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 205 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 206 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 207 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 208 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 209 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 210 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 211 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 212 "data/maps/PalletTown/scripts.pory"
+	step_end
+# 213 "data/maps/PalletTown/scripts.pory"
+
+# 214 "data/maps/PalletTown/scripts.pory"
+PalletTown_Movement_OakEnterRight::
+# 215 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 216 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 217 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 218 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 219 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 220 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 221 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 222 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 223 "data/maps/PalletTown/scripts.pory"
+	walk_up
+# 224 "data/maps/PalletTown/scripts.pory"
+	step_end
 # 225 "data/maps/PalletTown/scripts.pory"
 
 # 226 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_OakEnterLeft::
+	.macro walk_to_lab
 # 227 "data/maps/PalletTown/scripts.pory"
-	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakEnterLeft
+	walk_left
 # 228 "data/maps/PalletTown/scripts.pory"
-	waitmovement 0
+	walk_down
 # 229 "data/maps/PalletTown/scripts.pory"
-	return
+	walk_down
 # 230 "data/maps/PalletTown/scripts.pory"
-
+	walk_down
 # 231 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_OakEnterRight::
+	walk_down
 # 232 "data/maps/PalletTown/scripts.pory"
-	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakEnterRight
+	walk_down
 # 233 "data/maps/PalletTown/scripts.pory"
-	waitmovement 0
+	walk_down
 # 234 "data/maps/PalletTown/scripts.pory"
-	return
+	walk_down
 # 235 "data/maps/PalletTown/scripts.pory"
-
+	walk_down
 # 236 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_OakLeadPlayerToLabLeft::
+	walk_down
 # 237 "data/maps/PalletTown/scripts.pory"
-	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakWalkToLabLeft
+	walk_down
 # 238 "data/maps/PalletTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, PalletTown_Movement_PlayerWalkToLabLeft
+	walk_down
 # 239 "data/maps/PalletTown/scripts.pory"
-	waitmovement 0
+	walk_right
 # 240 "data/maps/PalletTown/scripts.pory"
-	return
+	walk_right
 # 241 "data/maps/PalletTown/scripts.pory"
-
+	walk_right
 # 242 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_OakLeadPlayerToLabRight::
+	walk_right
 # 243 "data/maps/PalletTown/scripts.pory"
-	applymovement LOCALID_PROF_OAK, PalletTown_Movement_OakWalkToLabRight
+	.endm
 # 244 "data/maps/PalletTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, PalletTown_Movement_PlayerWalkToLabRight
+
 # 245 "data/maps/PalletTown/scripts.pory"
-	waitmovement 0
+PalletTown_Movement_OakWalkToLabLeft::
 # 246 "data/maps/PalletTown/scripts.pory"
-	return
+	walk_down
 # 247 "data/maps/PalletTown/scripts.pory"
-
+	walk_to_lab
 # 248 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_OakEnterLeft::
+	walk_right
 # 249 "data/maps/PalletTown/scripts.pory"
-	walk_up
+	walk_in_place_faster_up
 # 250 "data/maps/PalletTown/scripts.pory"
-	walk_up
-# 251 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 252 "data/maps/PalletTown/scripts.pory"
-	walk_up
-# 253 "data/maps/PalletTown/scripts.pory"
-	walk_up
-# 254 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 255 "data/maps/PalletTown/scripts.pory"
-	walk_up
-# 256 "data/maps/PalletTown/scripts.pory"
-	walk_up
-# 257 "data/maps/PalletTown/scripts.pory"
 	step_end
-# 258 "data/maps/PalletTown/scripts.pory"
+# 251 "data/maps/PalletTown/scripts.pory"
 
-# 259 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_OakEnterRight::
-# 260 "data/maps/PalletTown/scripts.pory"
+# 252 "data/maps/PalletTown/scripts.pory"
+PalletTown_Movement_OakWalkToLabRight::
+# 253 "data/maps/PalletTown/scripts.pory"
+	walk_down
+# 254 "data/maps/PalletTown/scripts.pory"
+	walk_left
+# 255 "data/maps/PalletTown/scripts.pory"
+	walk_to_lab
+# 256 "data/maps/PalletTown/scripts.pory"
 	walk_right
+# 257 "data/maps/PalletTown/scripts.pory"
+	walk_in_place_faster_up
+# 258 "data/maps/PalletTown/scripts.pory"
+	step_end
+# 259 "data/maps/PalletTown/scripts.pory"
+
+# 260 "data/maps/PalletTown/scripts.pory"
+PalletTown_Movement_OakEnterLab::
 # 261 "data/maps/PalletTown/scripts.pory"
 	walk_up
 # 262 "data/maps/PalletTown/scripts.pory"
-	walk_up
+	set_invisible
 # 263 "data/maps/PalletTown/scripts.pory"
-	walk_right
+	step_end
 # 264 "data/maps/PalletTown/scripts.pory"
-	walk_up
+
 # 265 "data/maps/PalletTown/scripts.pory"
-	walk_up
+PalletTown_Movement_PlayerWalkToLabLeft::
 # 266 "data/maps/PalletTown/scripts.pory"
-	walk_right
+	walk_down
 # 267 "data/maps/PalletTown/scripts.pory"
-	walk_up
+	walk_down
 # 268 "data/maps/PalletTown/scripts.pory"
-	walk_up
+	walk_to_lab
 # 269 "data/maps/PalletTown/scripts.pory"
 	step_end
 # 270 "data/maps/PalletTown/scripts.pory"
 
 # 271 "data/maps/PalletTown/scripts.pory"
-	.macro walk_to_lab
+PalletTown_Movement_PlayerWalkToLabRight::
 # 272 "data/maps/PalletTown/scripts.pory"
-	walk_left
+	walk_down
 # 273 "data/maps/PalletTown/scripts.pory"
 	walk_down
 # 274 "data/maps/PalletTown/scripts.pory"
-	walk_down
+	walk_left
 # 275 "data/maps/PalletTown/scripts.pory"
-	walk_down
+	walk_to_lab
 # 276 "data/maps/PalletTown/scripts.pory"
-	walk_down
+	step_end
 # 277 "data/maps/PalletTown/scripts.pory"
-	walk_down
+
 # 278 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 279 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 280 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 281 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 282 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 283 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 284 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 285 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 286 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 287 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 288 "data/maps/PalletTown/scripts.pory"
-	.endm
-# 289 "data/maps/PalletTown/scripts.pory"
-
-# 290 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_OakWalkToLabLeft::
-# 291 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 292 "data/maps/PalletTown/scripts.pory"
-	walk_to_lab
-# 293 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 294 "data/maps/PalletTown/scripts.pory"
-	walk_in_place_faster_up
-# 295 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 296 "data/maps/PalletTown/scripts.pory"
-
-# 297 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_OakWalkToLabRight::
-# 298 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 299 "data/maps/PalletTown/scripts.pory"
-	walk_left
-# 300 "data/maps/PalletTown/scripts.pory"
-	walk_to_lab
-# 301 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 302 "data/maps/PalletTown/scripts.pory"
-	walk_in_place_faster_up
-# 303 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 304 "data/maps/PalletTown/scripts.pory"
-
-# 305 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_OakEnterLab::
-# 306 "data/maps/PalletTown/scripts.pory"
-	walk_up
-# 307 "data/maps/PalletTown/scripts.pory"
-	set_invisible
-# 308 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 309 "data/maps/PalletTown/scripts.pory"
-
-# 310 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_PlayerWalkToLabLeft::
-# 311 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 312 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 313 "data/maps/PalletTown/scripts.pory"
-	walk_to_lab
-# 314 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 315 "data/maps/PalletTown/scripts.pory"
-
-# 316 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_PlayerWalkToLabRight::
-# 317 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 318 "data/maps/PalletTown/scripts.pory"
-	walk_down
-# 319 "data/maps/PalletTown/scripts.pory"
-	walk_left
-# 320 "data/maps/PalletTown/scripts.pory"
-	walk_to_lab
-# 321 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 322 "data/maps/PalletTown/scripts.pory"
-
-# 323 "data/maps/PalletTown/scripts.pory"
 PalletTown_Movement_PlayerEnterLab::
-# 324 "data/maps/PalletTown/scripts.pory"
+# 279 "data/maps/PalletTown/scripts.pory"
 	walk_right
-# 325 "data/maps/PalletTown/scripts.pory"
+# 280 "data/maps/PalletTown/scripts.pory"
 	walk_up
-# 326 "data/maps/PalletTown/scripts.pory"
+# 281 "data/maps/PalletTown/scripts.pory"
 	set_invisible
-# 327 "data/maps/PalletTown/scripts.pory"
+# 282 "data/maps/PalletTown/scripts.pory"
 	step_end
-# 328 "data/maps/PalletTown/scripts.pory"
+# 283 "data/maps/PalletTown/scripts.pory"
 
-# 329 "data/maps/PalletTown/scripts.pory"
+# 284 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_SignLady::
-# 330 "data/maps/PalletTown/scripts.pory"
+# 285 "data/maps/PalletTown/scripts.pory"
 	lock
-# 331 "data/maps/PalletTown/scripts.pory"
+# 286 "data/maps/PalletTown/scripts.pory"
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 2, PalletTown_EventScript_SignLadyDone
-# 332 "data/maps/PalletTown/scripts.pory"
+# 287 "data/maps/PalletTown/scripts.pory"
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 1, PalletTown_EventScript_SignLadyJustShowedSign
-# 333 "data/maps/PalletTown/scripts.pory"
+# 288 "data/maps/PalletTown/scripts.pory"
 	goto_if_eq SIGN_LADY_READY, TRUE, PalletTown_EventScript_SignLadyStartShowSign
-# 334 "data/maps/PalletTown/scripts.pory"
+# 289 "data/maps/PalletTown/scripts.pory"
 	goto_if_set FLAG_TEMP_2, PalletTown_EventScript_SignLadyGoReadSign
-# 335 "data/maps/PalletTown/scripts.pory"
+# 290 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_HmmIsThatRight
-# 336 "data/maps/PalletTown/scripts.pory"
+# 291 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_SIGN_LADY, Common_Movement_FacePlayer
-# 337 "data/maps/PalletTown/scripts.pory"
+# 292 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 338 "data/maps/PalletTown/scripts.pory"
+# 293 "data/maps/PalletTown/scripts.pory"
 	playse SE_PIN
-# 339 "data/maps/PalletTown/scripts.pory"
+# 294 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_SIGN_LADY, Common_Movement_ExclamationMark
-# 340 "data/maps/PalletTown/scripts.pory"
+# 295 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 341 "data/maps/PalletTown/scripts.pory"
+# 296 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_SIGN_LADY, Common_Movement_Delay48
-# 342 "data/maps/PalletTown/scripts.pory"
+# 297 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 343 "data/maps/PalletTown/scripts.pory"
+# 298 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_OhLookLook
-# 344 "data/maps/PalletTown/scripts.pory"
+# 299 "data/maps/PalletTown/scripts.pory"
 	closemessage
-# 345 "data/maps/PalletTown/scripts.pory"
+# 300 "data/maps/PalletTown/scripts.pory"
 	call_if_eq VAR_FACING, DIR_EAST, PalletTown_EventScript_SignLadyMoveOutOfWayRight
-# 346 "data/maps/PalletTown/scripts.pory"
+# 301 "data/maps/PalletTown/scripts.pory"
 	call_if_ne VAR_FACING, DIR_EAST, PalletTown_EventScript_SignLadyMoveOutOfWayLeft
-# 347 "data/maps/PalletTown/scripts.pory"
+# 302 "data/maps/PalletTown/scripts.pory"
 	copyobjectxytoperm LOCALID_SIGN_LADY
-# 348 "data/maps/PalletTown/scripts.pory"
+# 303 "data/maps/PalletTown/scripts.pory"
 	setflag FLAG_TEMP_2
-# 349 "data/maps/PalletTown/scripts.pory"
+# 304 "data/maps/PalletTown/scripts.pory"
 	release
-# 350 "data/maps/PalletTown/scripts.pory"
+# 305 "data/maps/PalletTown/scripts.pory"
 	end
-# 351 "data/maps/PalletTown/scripts.pory"
+# 306 "data/maps/PalletTown/scripts.pory"
 
-# 352 "data/maps/PalletTown/scripts.pory"
+# 307 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_SignLadyMoveOutOfWayRight::
-# 353 "data/maps/PalletTown/scripts.pory"
+# 308 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_SIGN_LADY, PalletTown_Movement_SignLadyMoveOutOfWayRight
-# 354 "data/maps/PalletTown/scripts.pory"
+# 309 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 355 "data/maps/PalletTown/scripts.pory"
+# 310 "data/maps/PalletTown/scripts.pory"
 	return
-# 356 "data/maps/PalletTown/scripts.pory"
+# 311 "data/maps/PalletTown/scripts.pory"
 
-# 357 "data/maps/PalletTown/scripts.pory"
+# 312 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_SignLadyMoveOutOfWayLeft::
-# 358 "data/maps/PalletTown/scripts.pory"
+# 313 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_SIGN_LADY, PalletTown_Movement_SignLadyMoveOutOfWayLeft
-# 359 "data/maps/PalletTown/scripts.pory"
+# 314 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 360 "data/maps/PalletTown/scripts.pory"
+# 315 "data/maps/PalletTown/scripts.pory"
 	return
-# 361 "data/maps/PalletTown/scripts.pory"
+# 316 "data/maps/PalletTown/scripts.pory"
 
-# 362 "data/maps/PalletTown/scripts.pory"
+# 317 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_SignLadyDone::
-# 363 "data/maps/PalletTown/scripts.pory"
+# 318 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_SIGN_LADY, Common_Movement_FacePlayer
-# 364 "data/maps/PalletTown/scripts.pory"
+# 319 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 365 "data/maps/PalletTown/scripts.pory"
+# 320 "data/maps/PalletTown/scripts.pory"
 	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_EventScript_SignLadyChampion
-# 366 "data/maps/PalletTown/scripts.pory"
+# 321 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_RaisingMonsToo
-# 367 "data/maps/PalletTown/scripts.pory"
+# 322 "data/maps/PalletTown/scripts.pory"
 	release
-# 368 "data/maps/PalletTown/scripts.pory"
+# 323 "data/maps/PalletTown/scripts.pory"
 	end
-# 369 "data/maps/PalletTown/scripts.pory"
+# 324 "data/maps/PalletTown/scripts.pory"
 
-# 370 "data/maps/PalletTown/scripts.pory"
+# 325 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_SignLadyChampion::
-# 371 "data/maps/PalletTown/scripts.pory"
+# 326 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_ChampionLivesNextDoor
-# 372 "data/maps/PalletTown/scripts.pory"
+# 327 "data/maps/PalletTown/scripts.pory"
 	release
-# 373 "data/maps/PalletTown/scripts.pory"
+# 328 "data/maps/PalletTown/scripts.pory"
 	end
-# 374 "data/maps/PalletTown/scripts.pory"
+# 329 "data/maps/PalletTown/scripts.pory"
 
-# 375 "data/maps/PalletTown/scripts.pory"
+# 330 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_SignLadyGoReadSign::
-# 376 "data/maps/PalletTown/scripts.pory"
+# 331 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_SIGN_LADY, Common_Movement_FacePlayer
-# 377 "data/maps/PalletTown/scripts.pory"
+# 332 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 378 "data/maps/PalletTown/scripts.pory"
+# 333 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_ReadItReadIt
-# 379 "data/maps/PalletTown/scripts.pory"
+# 334 "data/maps/PalletTown/scripts.pory"
 	release
+# 335 "data/maps/PalletTown/scripts.pory"
+	end
+# 336 "data/maps/PalletTown/scripts.pory"
+
+# 337 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_SignLadyJustShowedSign::
+# 338 "data/maps/PalletTown/scripts.pory"
+	applymovement LOCALID_SIGN_LADY, Common_Movement_FacePlayer
+# 339 "data/maps/PalletTown/scripts.pory"
+	waitmovement 0
+# 340 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_SignsAreUsefulArentThey
+# 341 "data/maps/PalletTown/scripts.pory"
+	release
+# 342 "data/maps/PalletTown/scripts.pory"
+	end
+# 343 "data/maps/PalletTown/scripts.pory"
+
+# 344 "data/maps/PalletTown/scripts.pory"
+PalletTown_Movement_SignLadyMoveOutOfWayRight::
+# 345 "data/maps/PalletTown/scripts.pory"
+	walk_right
+# 346 "data/maps/PalletTown/scripts.pory"
+	walk_in_place_faster_left
+# 347 "data/maps/PalletTown/scripts.pory"
+	step_end
+# 348 "data/maps/PalletTown/scripts.pory"
+
+# 349 "data/maps/PalletTown/scripts.pory"
+PalletTown_Movement_SignLadyMoveOutOfWayLeft::
+# 350 "data/maps/PalletTown/scripts.pory"
+	walk_left
+# 351 "data/maps/PalletTown/scripts.pory"
+	walk_in_place_faster_right
+# 352 "data/maps/PalletTown/scripts.pory"
+	step_end
+# 353 "data/maps/PalletTown/scripts.pory"
+
+# 354 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_FatMan::
+# 355 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_CanStoreItemsAndMonsInPC, MSGBOX_NPC
+# 356 "data/maps/PalletTown/scripts.pory"
+	end
+# 357 "data/maps/PalletTown/scripts.pory"
+
+# 358 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_OaksLabSign::
+# 359 "data/maps/PalletTown/scripts.pory"
+	lockall
+# 360 "data/maps/PalletTown/scripts.pory"
+	famechecker FAMECHECKER_OAK, 0
+# 361 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_OakPokemonResearchLab
+# 362 "data/maps/PalletTown/scripts.pory"
+	releaseall
+# 363 "data/maps/PalletTown/scripts.pory"
+	end
+# 364 "data/maps/PalletTown/scripts.pory"
+
+# 365 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_PlayersHouseSign::
+# 366 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_PlayersHouse, MSGBOX_SIGN
+# 367 "data/maps/PalletTown/scripts.pory"
+	end
+# 368 "data/maps/PalletTown/scripts.pory"
+
+# 369 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_RivalsHouseSign::
+# 370 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_RivalsHouse, MSGBOX_SIGN
+# 371 "data/maps/PalletTown/scripts.pory"
+	end
+# 372 "data/maps/PalletTown/scripts.pory"
+
+# 373 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_TownSign::
+# 374 "data/maps/PalletTown/scripts.pory"
+	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_EventScript_TownSignChampion
+# 375 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_TownSign, MSGBOX_SIGN
+# 376 "data/maps/PalletTown/scripts.pory"
+	end
+# 377 "data/maps/PalletTown/scripts.pory"
+
+# 378 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_TownSignChampion::
+# 379 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_TownSignChampion, MSGBOX_SIGN
 # 380 "data/maps/PalletTown/scripts.pory"
 	end
 # 381 "data/maps/PalletTown/scripts.pory"
 
 # 382 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_SignLadyJustShowedSign::
+PalletTown_EventScript_TrainerTips::
 # 383 "data/maps/PalletTown/scripts.pory"
-	applymovement LOCALID_SIGN_LADY, Common_Movement_FacePlayer
+	lockall
 # 384 "data/maps/PalletTown/scripts.pory"
-	waitmovement 0
+	msgbox PalletTown_Text_PressStartToOpenMenu
 # 385 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_SignsAreUsefulArentThey
+	setvar VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 1
 # 386 "data/maps/PalletTown/scripts.pory"
-	release
+	releaseall
 # 387 "data/maps/PalletTown/scripts.pory"
 	end
 # 388 "data/maps/PalletTown/scripts.pory"
 
 # 389 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_SignLadyMoveOutOfWayRight::
+PalletTown_EventScript_SignLadyTrigger::
 # 390 "data/maps/PalletTown/scripts.pory"
-	walk_right
-# 391 "data/maps/PalletTown/scripts.pory"
-	walk_in_place_faster_left
-# 392 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 393 "data/maps/PalletTown/scripts.pory"
-
-# 394 "data/maps/PalletTown/scripts.pory"
-PalletTown_Movement_SignLadyMoveOutOfWayLeft::
-# 395 "data/maps/PalletTown/scripts.pory"
-	walk_left
-# 396 "data/maps/PalletTown/scripts.pory"
-	walk_in_place_faster_right
-# 397 "data/maps/PalletTown/scripts.pory"
-	step_end
-# 398 "data/maps/PalletTown/scripts.pory"
-
-# 399 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_FatMan::
-# 400 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_CanStoreItemsAndMonsInPC, MSGBOX_NPC
-# 401 "data/maps/PalletTown/scripts.pory"
-	end
-# 402 "data/maps/PalletTown/scripts.pory"
-
-# 403 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_OaksLabSign::
-# 404 "data/maps/PalletTown/scripts.pory"
 	lockall
-# 405 "data/maps/PalletTown/scripts.pory"
-	famechecker FAMECHECKER_OAK, 0
-# 406 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_OakPokemonResearchLab
-# 407 "data/maps/PalletTown/scripts.pory"
+# 391 "data/maps/PalletTown/scripts.pory"
+	applymovement LOCALID_SIGN_LADY, Common_Movement_WalkInPlaceFasterRight
+# 392 "data/maps/PalletTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+# 393 "data/maps/PalletTown/scripts.pory"
+	waitmovement 0
+# 394 "data/maps/PalletTown/scripts.pory"
+	call PalletTown_EventScript_SignLadyShowSign
+# 395 "data/maps/PalletTown/scripts.pory"
 	releaseall
-# 408 "data/maps/PalletTown/scripts.pory"
+# 396 "data/maps/PalletTown/scripts.pory"
 	end
-# 409 "data/maps/PalletTown/scripts.pory"
+# 397 "data/maps/PalletTown/scripts.pory"
 
+# 398 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_SignLadyShowSign::
+# 399 "data/maps/PalletTown/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 400 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_LookCopiedTrainerTipsSign
+# 401 "data/maps/PalletTown/scripts.pory"
+	closemessage
+# 402 "data/maps/PalletTown/scripts.pory"
+	delay 20
+# 403 "data/maps/PalletTown/scripts.pory"
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+# 404 "data/maps/PalletTown/scripts.pory"
+	setflag FLAG_OPENED_START_MENU
+# 405 "data/maps/PalletTown/scripts.pory"
+	setvar VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 1
+# 406 "data/maps/PalletTown/scripts.pory"
+	setvar SIGN_LADY_READY, FALSE
+# 407 "data/maps/PalletTown/scripts.pory"
+	special SetWalkingIntoSignVars
+# 408 "data/maps/PalletTown/scripts.pory"
+	special DisableMsgBoxWalkaway
+# 409 "data/maps/PalletTown/scripts.pory"
+	signmsg
 # 410 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_PlayersHouseSign::
+	msgbox PalletTown_Text_PressStartToOpenMenuCopy
 # 411 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_PlayersHouse, MSGBOX_SIGN
+	normalmsg
 # 412 "data/maps/PalletTown/scripts.pory"
-	end
+	return
 # 413 "data/maps/PalletTown/scripts.pory"
 
 # 414 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_RivalsHouseSign::
-# 415 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_RivalsHouse, MSGBOX_SIGN
-# 416 "data/maps/PalletTown/scripts.pory"
-	end
-# 417 "data/maps/PalletTown/scripts.pory"
-
-# 418 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_TownSign::
-# 419 "data/maps/PalletTown/scripts.pory"
-	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_EventScript_TownSignChampion
-# 420 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_TownSign, MSGBOX_SIGN
-# 421 "data/maps/PalletTown/scripts.pory"
-	end
-# 422 "data/maps/PalletTown/scripts.pory"
-
-# 423 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_TownSignChampion::
-# 424 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_TownSignChampion, MSGBOX_SIGN
-# 425 "data/maps/PalletTown/scripts.pory"
-	end
-# 426 "data/maps/PalletTown/scripts.pory"
-
-# 427 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_TrainerTips::
-# 428 "data/maps/PalletTown/scripts.pory"
-	lockall
-# 429 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_PressStartToOpenMenu
-# 430 "data/maps/PalletTown/scripts.pory"
-	setvar VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 1
-# 431 "data/maps/PalletTown/scripts.pory"
-	releaseall
-# 432 "data/maps/PalletTown/scripts.pory"
-	end
-# 433 "data/maps/PalletTown/scripts.pory"
-
-# 434 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_SignLadyTrigger::
-# 435 "data/maps/PalletTown/scripts.pory"
-	lockall
-# 436 "data/maps/PalletTown/scripts.pory"
-	applymovement LOCALID_SIGN_LADY, Common_Movement_WalkInPlaceFasterRight
-# 437 "data/maps/PalletTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
-# 438 "data/maps/PalletTown/scripts.pory"
-	waitmovement 0
-# 439 "data/maps/PalletTown/scripts.pory"
-	call PalletTown_EventScript_SignLadyShowSign
-# 440 "data/maps/PalletTown/scripts.pory"
-	releaseall
-# 441 "data/maps/PalletTown/scripts.pory"
-	end
-# 442 "data/maps/PalletTown/scripts.pory"
-
-# 443 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_SignLadyShowSign::
-# 444 "data/maps/PalletTown/scripts.pory"
-	textcolor NPC_TEXT_COLOR_FEMALE
-# 445 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_LookCopiedTrainerTipsSign
-# 446 "data/maps/PalletTown/scripts.pory"
-	closemessage
-# 447 "data/maps/PalletTown/scripts.pory"
-	delay 20
-# 448 "data/maps/PalletTown/scripts.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 449 "data/maps/PalletTown/scripts.pory"
-	setflag FLAG_OPENED_START_MENU
-# 450 "data/maps/PalletTown/scripts.pory"
-	setvar VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 1
-# 451 "data/maps/PalletTown/scripts.pory"
-	setvar SIGN_LADY_READY, FALSE
-# 452 "data/maps/PalletTown/scripts.pory"
-	special SetWalkingIntoSignVars
-# 453 "data/maps/PalletTown/scripts.pory"
-	special DisableMsgBoxWalkaway
-# 454 "data/maps/PalletTown/scripts.pory"
-	signmsg
-# 455 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_PressStartToOpenMenuCopy
-# 456 "data/maps/PalletTown/scripts.pory"
-	normalmsg
-# 457 "data/maps/PalletTown/scripts.pory"
-	return
-# 458 "data/maps/PalletTown/scripts.pory"
-
-# 459 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_SignLadyStartShowSign::
-# 460 "data/maps/PalletTown/scripts.pory"
+# 415 "data/maps/PalletTown/scripts.pory"
 	applymovement LOCALID_SIGN_LADY, Common_Movement_FacePlayer
-# 461 "data/maps/PalletTown/scripts.pory"
+# 416 "data/maps/PalletTown/scripts.pory"
 	waitmovement 0
-# 462 "data/maps/PalletTown/scripts.pory"
+# 417 "data/maps/PalletTown/scripts.pory"
 	call PalletTown_EventScript_SignLadyShowSign
-# 463 "data/maps/PalletTown/scripts.pory"
+# 418 "data/maps/PalletTown/scripts.pory"
 	release
-# 464 "data/maps/PalletTown/scripts.pory"
+# 419 "data/maps/PalletTown/scripts.pory"
 	end
 
 PalletTown_EventScript_HelloSign::
-# 469 "data/maps/PalletTown/scripts.pory"
+# 424 "data/maps/PalletTown/scripts.pory"
 	lock
-# 470 "data/maps/PalletTown/scripts.pory"
+# 425 "data/maps/PalletTown/scripts.pory"
 	faceplayer
-# 471 "data/maps/PalletTown/scripts.pory"
+# 426 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_EventScript_HelloSign_Text_0
-# 472 "data/maps/PalletTown/scripts.pory"
+# 427 "data/maps/PalletTown/scripts.pory"
 	release
 	end
 
 
 PalletTown_CheriBerryKid::
-# 478 "data/maps/PalletTown/scripts.pory"
+# 433 "data/maps/PalletTown/scripts.pory"
 	goto_if_unset FLAG_GOT_CHERI_BERRY_PALLET, PalletTown_CheriBerryKid_1
-# 488 "data/maps/PalletTown/scripts.pory"
+# 443 "data/maps/PalletTown/scripts.pory"
 	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_CheriBerryKid_2
-# 499 "data/maps/PalletTown/scripts.pory"
+# 454 "data/maps/PalletTown/scripts.pory"
 	faceplayer
-# 500 "data/maps/PalletTown/scripts.pory"
+# 455 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_CheriBerryKid_Text_2
-# 501 "data/maps/PalletTown/scripts.pory"
+# 456 "data/maps/PalletTown/scripts.pory"
 	release
 	end
 
 PalletTown_CheriBerryKid_1:
-# 481 "data/maps/PalletTown/scripts.pory"
+# 436 "data/maps/PalletTown/scripts.pory"
 	faceplayer
-# 482 "data/maps/PalletTown/scripts.pory"
+# 437 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_CheriBerryKid_Text_0
-# 483 "data/maps/PalletTown/scripts.pory"
+# 438 "data/maps/PalletTown/scripts.pory"
 	giveitem ITEM_CHERI_BERRY
-# 484 "data/maps/PalletTown/scripts.pory"
+# 439 "data/maps/PalletTown/scripts.pory"
 	setflag FLAG_GOT_CHERI_BERRY_PALLET
-# 485 "data/maps/PalletTown/scripts.pory"
+# 440 "data/maps/PalletTown/scripts.pory"
 	release
 	end
 
 PalletTown_CheriBerryKid_2:
-# 491 "data/maps/PalletTown/scripts.pory"
+# 446 "data/maps/PalletTown/scripts.pory"
 	faceplayer
-# 492 "data/maps/PalletTown/scripts.pory"
+# 447 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_CheriBerryKid_Text_1
-# 493 "data/maps/PalletTown/scripts.pory"
+# 448 "data/maps/PalletTown/scripts.pory"
 	release
 	end
 
 
 PalletTown_BeautyWithPoliwrath::
-# 507 "data/maps/PalletTown/scripts.pory"
+# 462 "data/maps/PalletTown/scripts.pory"
 	lock
-# 508 "data/maps/PalletTown/scripts.pory"
+# 463 "data/maps/PalletTown/scripts.pory"
 	faceplayer
-# 509 "data/maps/PalletTown/scripts.pory"
+# 464 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_BeautyWithPoliwrath_Text_0
-# 510 "data/maps/PalletTown/scripts.pory"
+# 465 "data/maps/PalletTown/scripts.pory"
 	release
 	end
 
 
 PalletTown_Poliwrath::
-# 515 "data/maps/PalletTown/scripts.pory"
+# 470 "data/maps/PalletTown/scripts.pory"
 	lock
-# 516 "data/maps/PalletTown/scripts.pory"
+# 471 "data/maps/PalletTown/scripts.pory"
 	faceplayer
-# 517 "data/maps/PalletTown/scripts.pory"
+# 472 "data/maps/PalletTown/scripts.pory"
 	playmoncry SPECIES_POLIWRATH, CRY_MODE_NORMAL
-# 518 "data/maps/PalletTown/scripts.pory"
+# 473 "data/maps/PalletTown/scripts.pory"
 	delay 40
-# 519 "data/maps/PalletTown/scripts.pory"
+# 474 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Poliwrath_Text_0
-# 520 "data/maps/PalletTown/scripts.pory"
+# 475 "data/maps/PalletTown/scripts.pory"
 	release
 	end
 
 
 PalletTownGirl::
-# 525 "data/maps/PalletTown/scripts.pory"
+# 480 "data/maps/PalletTown/scripts.pory"
 	lock
-# 526 "data/maps/PalletTown/scripts.pory"
+# 481 "data/maps/PalletTown/scripts.pory"
 	faceplayer
-# 527 "data/maps/PalletTown/scripts.pory"
+# 482 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTownGirl_Text_0
-# 528 "data/maps/PalletTown/scripts.pory"
+# 483 "data/maps/PalletTown/scripts.pory"
 	release
 	end
 
 
 PalletTown_EventScript_DevOfficeSign::
-# 533 "data/maps/PalletTown/scripts.pory"
+# 488 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_EventScript_DevOfficeSign_Text_0, MSGBOX_SIGN
 	end
 
 
 PalletTown_EventScript_DevOfficeScientist::
-# 539 "data/maps/PalletTown/scripts.pory"
+# 494 "data/maps/PalletTown/scripts.pory"
 	lock
-# 540 "data/maps/PalletTown/scripts.pory"
+# 495 "data/maps/PalletTown/scripts.pory"
 	faceplayer
-# 541 "data/maps/PalletTown/scripts.pory"
+# 496 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_EventScript_DevOfficeScientist_Text_0
-# 542 "data/maps/PalletTown/scripts.pory"
+# 497 "data/maps/PalletTown/scripts.pory"
 	release
 	end
 
 
 PalletTown_EventScript_NostalgicBoy::
-# 548 "data/maps/PalletTown/scripts.pory"
+# 503 "data/maps/PalletTown/scripts.pory"
 	lock
-# 549 "data/maps/PalletTown/scripts.pory"
+# 504 "data/maps/PalletTown/scripts.pory"
 	faceplayer
-# 550 "data/maps/PalletTown/scripts.pory"
+# 505 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_EventScript_NostalgicBoy_Text_0
-# 551 "data/maps/PalletTown/scripts.pory"
+# 506 "data/maps/PalletTown/scripts.pory"
 	release
 	end
 
 
 PalletTown_EventScript_HelloSign_Text_0:
-# 471 "data/maps/PalletTown/scripts.pory"
+# 426 "data/maps/PalletTown/scripts.pory"
 	.string "Welcome to the world of {COLOR RED}{SHADOW LIGHT_RED}Super\n"
 	.string "POKéMON FireRed II Turbo HD Remix!$"
 
 PalletTown_CheriBerryKid_Text_0:
-# 482 "data/maps/PalletTown/scripts.pory"
+# 437 "data/maps/PalletTown/scripts.pory"
 	.string "Have you heard? There are PICHU all\n"
 	.string "over ROUTE 1 now!\p"
 	.string "You better take this just in case.$"
 
 PalletTown_CheriBerryKid_Text_1:
-# 492 "data/maps/PalletTown/scripts.pory"
+# 447 "data/maps/PalletTown/scripts.pory"
 	.string "You beat the ELITE FOUR?! I can't\n"
 	.string "believe the CHAMPION is from my\l"
 	.string "town!$"
 
 PalletTown_CheriBerryKid_Text_2:
-# 500 "data/maps/PalletTown/scripts.pory"
+# 455 "data/maps/PalletTown/scripts.pory"
 	.string "Watch out for PICHU's electricity!$"
 
 PalletTown_BeautyWithPoliwrath_Text_0:
-# 509 "data/maps/PalletTown/scripts.pory"
+# 464 "data/maps/PalletTown/scripts.pory"
 	.string "Splash, splash, splash! POLIWRATH\n"
 	.string "loves playing in the puddles!$"
 
 PalletTown_Poliwrath_Text_0:
-# 519 "data/maps/PalletTown/scripts.pory"
+# 474 "data/maps/PalletTown/scripts.pory"
 	.string "POLI!$"
 
 PalletTownGirl_Text_0:
-# 527 "data/maps/PalletTown/scripts.pory"
+# 482 "data/maps/PalletTown/scripts.pory"
 	.string "This expansion didn't just happen\n"
 	.string "overnight. You should've seen the\l"
 	.string "construction! It felt like PALLET\l"
@@ -1084,17 +994,17 @@ PalletTownGirl_Text_0:
 	.string "for the region.$"
 
 PalletTown_EventScript_DevOfficeSign_Text_0:
-# 533 "data/maps/PalletTown/scripts.pory"
+# 488 "data/maps/PalletTown/scripts.pory"
 	.string "DEVELOPER'S OFFICE$"
 
 PalletTown_EventScript_DevOfficeScientist_Text_0:
-# 541 "data/maps/PalletTown/scripts.pory"
+# 496 "data/maps/PalletTown/scripts.pory"
 	.string "Hey kid, I'm on break.\p"
 	.string "Stop by later if you want to hear\n"
 	.string "about some of what we've worked on.$"
 
 PalletTown_EventScript_NostalgicBoy_Text_0:
-# 550 "data/maps/PalletTown/scripts.pory"
+# 505 "data/maps/PalletTown/scripts.pory"
 	.string "The flow of time can be cruel.\p"
 	.string "Its speed differs for us all, bringing\n"
 	.string "endless farewells.\p"
