@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **JESSIE & JAMES on the S.S. ANNE (26 December, owner approved, [notes](docs/owner_notes/2026-12-26_ss_anne_jessie_james.md)):** their second fight, in the hall just inside the ship: EKANS 20, KOFFING 20, MEOWTH 12, MAGIKARP 5 (only SPLASH), then they run out of the door. JESSIE at the Rocket Hideout now says "the same twerp three times!" Played in an emulator. *Not yet tested by the owner.*
 - **Route 11 PAINTERS (26 December, owner approved, [notes](docs/owner_notes/2026-12-02_route6_route11.md)):** a PAINTER gives a SMEARGLE (Lv 15) for catching every grass POKéMON, replacing the survey scientist; MONA and GEORGIA replace EDDIE and BERNIE; the gatehouse AIDE gives the LUCKY EGG for 30 species. Tested by the owner 26 December.
 - **Card shop owner and the RAINBOW PASS (26 December, owner approved):** if you get the MYSTIC TICKET before the RAINBOW PASS, he warns that the ferry won't take you to NAVEL ROCK yet and hints at the SEVII ISLANDS; his later line changes too. Played in an emulator.
 - **After his Route 11 test (26 December, owner):** the SMEARGLE painter and YOUNGSTER DILLON swapped spots; the Route 11 gatehouse trade is SLUGMA "CINDER" for a MAGBY; the Power Plant's ENGINEERS use the same overworld sprite as the others. Played in an emulator.

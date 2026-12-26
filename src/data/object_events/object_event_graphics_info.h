@@ -3334,6 +3334,26 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jessie = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// The same JESSIE in the shared green slot, for S.S. ANNE 1F (26 December 2026): the SAILOR there is pink
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_JessieGreenSlot = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_JESSIE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_3,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Jessie,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // KOFFING (Celadon City, chasing the LITTLE GIRL round the fountain, 8 December): shares
 // EXEGGCUTE's palette (tag and colours), because both are on Celadon City and the special
 // NPC palette slot holds one palette per map

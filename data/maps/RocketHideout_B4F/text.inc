@@ -50,7 +50,7 @@ RocketHideout_B4F_Text_JessieDefeat::
 
 RocketHideout_B4F_Text_JessiePostBattle::
     .string "Of all the indignities, losing to\n"
-    .string "the same twerp twice!\p"
+    .string "the same twerp three times!\p"
     .string "Fine! Go see the BOSS!\p"
     .string "Let's see how smug you are after\n"
     .string "he's through with you!$"

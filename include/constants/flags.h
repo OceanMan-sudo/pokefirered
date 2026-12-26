@@ -318,7 +318,7 @@
 #define FLAG_GOT_CELADON_CASTFORM 0x12C // was FLAG_0x12C
 #define FLAG_HIDE_DIGLETTS_CAVE_SOFT_SAND 0x12D // was FLAG_0x12D
 #define FLAG_DID_SLUGMA_TRADE    0x12E // was FLAG_0x12E
-#define FLAG_0x12F               0x12F
+#define FLAG_MET_ROCKET_TRIO_SS_ANNE 0x12F // was FLAG_0x12F: JESSIE, JAMES and MEOWTH have stopped the player in the entrance hall
 #define FLAG_0x130               0x130
 #define FLAG_0x131               0x131
 #define FLAG_0x132               0x132

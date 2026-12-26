@@ -4972,6 +4972,39 @@ static const struct TrainerMonItemCustomMoves sParty_RocketDuoMtMoon[] = {
     },
 };
 
+// JESSIE & JAMES in the S.S. ANNE's entrance hall (owner, 26 December 2026). MAGIKARP is last on purpose: the AI saves the
+// last one for the end, and the prize money goes by its level
+static const struct TrainerMonItemCustomMoves sParty_RocketDuoSSAnne[] = {
+    {
+        .iv = 0,
+        .lvl = 20,
+        .species = SPECIES_EKANS,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_BITE, MOVE_POISON_FANG, MOVE_WRAP, MOVE_GLARE},
+    },
+    {
+        .iv = 0,
+        .lvl = 20,
+        .species = SPECIES_KOFFING,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_SLUDGE, MOVE_SMOG, MOVE_TACKLE, MOVE_SMOKESCREEN},
+    },
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_MEOWTH,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_FAKE_OUT, MOVE_PAY_DAY, MOVE_SCRATCH, MOVE_GROWL},
+    },
+    {
+        .iv = 0,
+        .lvl = 5,
+        .species = SPECIES_MAGIKARP,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_SPLASH},
+    },
+};
+
 static const struct TrainerMonItemCustomMoves sParty_RocketDuoSilph[] = {
     {
         .iv = 0,
