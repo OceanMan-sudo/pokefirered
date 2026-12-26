@@ -4,6 +4,11 @@ mapscripts PalletTown_DevelopersOffice_MapScripts {}
 script PalletTown_DevelopersOffice_EventScript_Scientist {
     lock
     faceplayer
+    if (flag(FLAG_SYS_GAME_CLEAR)) {
+        msgbox(format("Well, if it isn't the CHAMPION!\pWe put a lot of work into this region, and you saw it through to the end.\pThank you for playing. There's still more out there to find!", 200))
+        release
+        end
+    }
     msgbox(format("Oh, it's you! Glad you stopped by.\pKANTO has changed a lot lately. New POKéMON, new places, new people...\pGet out there and see it all for yourself. Enjoy your journey!"))
     release
     end

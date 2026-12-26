@@ -25,12 +25,21 @@ PalletTown_PlayersHouse_1F_EventScript_MomOakLookingForYouFemale::
 	return
 
 PalletTown_PlayersHouse_1F_EventScript_MomHeal::
-	msgbox PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest
+	call_if_unset FLAG_SYS_GAME_CLEAR, PalletTown_PlayersHouse_1F_EventScript_MomQuickRest
+	call_if_set FLAG_SYS_GAME_CLEAR, PalletTown_PlayersHouse_1F_EventScript_MomChampion
 	closemessage
 	call EventScript_OutOfCenterPartyHeal
 	msgbox PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare
 	release
 	end
+
+PalletTown_PlayersHouse_1F_EventScript_MomQuickRest::
+	msgbox PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest
+	return
+
+PalletTown_PlayersHouse_1F_EventScript_MomChampion::
+	msgbox PalletTown_PlayersHouse_1F_Text_MyChildTheChampion
+	return
 
 @ Displays special text if interacted with from side or back (which are normally inaccessible)
 PalletTown_PlayersHouse_1F_EventScript_TV::

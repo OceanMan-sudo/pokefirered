@@ -8,106 +8,124 @@ PalletTown_DevelopersOffice_EventScript_Scientist::
 # 6 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	faceplayer
 # 7 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
-	msgbox PalletTown_DevelopersOffice_EventScript_Scientist_Text_0
+	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_DevelopersOffice_EventScript_Scientist_2
+# 12 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_Scientist_Text_1
+# 13 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	release
+	end
+
+PalletTown_DevelopersOffice_EventScript_Scientist_2:
 # 8 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_Scientist_Text_0
+# 9 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	release
 	end
 
 
 PalletTown_DevelopersOffice_EventScript_FairyResearcher::
-# 13 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 18 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	lock
-# 14 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 19 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	faceplayer
-# 15 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 20 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	msgbox PalletTown_DevelopersOffice_EventScript_FairyResearcher_Text_0
-# 16 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 21 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	release
 	end
 
 
 PalletTown_DevelopersOffice_EventScript_HelpfulTools::
-# 21 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 26 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	lock
-# 22 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 27 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	faceplayer
-# 23 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 28 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	msgbox PalletTown_DevelopersOffice_EventScript_HelpfulTools_Text_0
-# 24 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 29 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	release
 	end
 
 
 PalletTown_DevelopersOffice_EventScript_MoveCategories::
-# 29 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 34 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	lock
-# 30 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 35 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	faceplayer
-# 31 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 36 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	msgbox PalletTown_DevelopersOffice_EventScript_MoveCategories_Text_0
-# 32 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 37 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	release
 	end
 
 
 PalletTown_DevelopersOffice_EventScript_Sunflora::
-# 37 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 42 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	lock
-# 38 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 43 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	faceplayer
-# 39 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 44 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	msgbox PalletTown_DevelopersOffice_EventScript_Sunflora_Text_0
-# 40 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 45 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	release
 	end
 
 
 PalletTown_DevelopersOffice_EventScript_LittleThings::
-# 45 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 50 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	lock
-# 46 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 51 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	faceplayer
-# 47 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 52 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	msgbox PalletTown_DevelopersOffice_EventScript_LittleThings_Text_0
-# 48 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 53 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	release
 	end
 
 
 PalletTown_DevelopersOffice_EventScript_ClaudePorygon::
-# 54 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
-	lock
-# 55 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
-	faceplayer
-# 56 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
-	setvar VAR_0x8004, SPECIES_PORYGON
-# 57 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
-	special SetSeenMon
-# 58 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
-	playmoncry SPECIES_PORYGON, CRY_MODE_NORMAL
 # 59 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
-	msgbox PalletTown_DevelopersOffice_EventScript_ClaudePorygon_Text_0
+	lock
 # 60 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
-	waitmoncry
+	faceplayer
 # 61 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	setvar VAR_0x8004, SPECIES_PORYGON
+# 62 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	special SetSeenMon
+# 63 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	playmoncry SPECIES_PORYGON, CRY_MODE_NORMAL
+# 64 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	msgbox PalletTown_DevelopersOffice_EventScript_ClaudePorygon_Text_0
+# 65 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	waitmoncry
+# 66 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	release
 	end
 
 
 PalletTown_DevelopersOffice_EventScript_ClaudeIntro::
-# 66 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 71 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	lock
-# 67 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 72 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	faceplayer
-# 68 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 73 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	msgbox PalletTown_DevelopersOffice_EventScript_ClaudeIntro_Text_0
-# 69 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 74 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	release
 	end
 
 
 PalletTown_DevelopersOffice_EventScript_Scientist_Text_0:
-# 7 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 8 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+	.string "Well, if it isn't the CHAMPION!\p"
+	.string "We put a lot of work into this\n"
+	.string "region, and you saw it through to\l"
+	.string "the end.\p"
+	.string "Thank you for playing. There's still\n"
+	.string "more out there to find!$"
+
+PalletTown_DevelopersOffice_EventScript_Scientist_Text_1:
+# 12 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "Oh, it's you! Glad you stopped by.\p"
 	.string "KANTO has changed a lot lately. New\n"
 	.string "POKéMON, new places, new people...\p"
@@ -115,7 +133,7 @@ PalletTown_DevelopersOffice_EventScript_Scientist_Text_0:
 	.string "yourself. Enjoy your journey!$"
 
 PalletTown_DevelopersOffice_EventScript_FairyResearcher_Text_0:
-# 15 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 20 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "Have you heard of the FAIRY type?\p"
 	.string "FAIRY moves are super effective on\n"
 	.string "FIGHTING, DRAGON and DARK types,\l"
@@ -128,7 +146,7 @@ PalletTown_DevelopersOffice_EventScript_FairyResearcher_Text_0:
 	.string "GHOST and DARK moves anymore!$"
 
 PalletTown_DevelopersOffice_EventScript_HelpfulTools_Text_0:
-# 23 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 28 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "Reaching into your BAG every time\n"
 	.string "you need a REPEL is the worst.\p"
 	.string "Now when one wears off, you'll be\n"
@@ -140,7 +158,7 @@ PalletTown_DevelopersOffice_EventScript_HelpfulTools_Text_0:
 	.string "through your BAG every time!$"
 
 PalletTown_DevelopersOffice_EventScript_MoveCategories_Text_0:
-# 31 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 36 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "The PHYSICAL/SPECIAL split has been\n"
 	.string "implemented.\p"
 	.string "You won't be seeing an ALAKAZAM\n"
@@ -154,7 +172,7 @@ PalletTown_DevelopersOffice_EventScript_MoveCategories_Text_0:
 	.string "particularly proud of implementing!$"
 
 PalletTown_DevelopersOffice_EventScript_Sunflora_Text_0:
-# 39 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 44 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "Have you ever seen a SUNFLORA? It\n"
 	.string "soaks up so much sunlight that it's\l"
 	.string "started breathing fire!\p"
@@ -164,7 +182,7 @@ PalletTown_DevelopersOffice_EventScript_Sunflora_Text_0:
 	.string "remember!$"
 
 PalletTown_DevelopersOffice_EventScript_LittleThings_Text_0:
-# 47 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 52 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "We've made all sorts of little\n"
 	.string "adjustments to make your journey\l"
 	.string "smoother.\p"
@@ -174,11 +192,11 @@ PalletTown_DevelopersOffice_EventScript_LittleThings_Text_0:
 	.string "and discover them all for yourself.$"
 
 PalletTown_DevelopersOffice_EventScript_ClaudePorygon_Text_0:
-# 59 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 64 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "PORYY!$"
 
 PalletTown_DevelopersOffice_EventScript_ClaudeIntro_Text_0:
-# 68 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
+# 73 "data/maps/PalletTown_DevelopersOffice/scripts.pory"
 	.string "This is CLAUDE, the PORYGON.\p"
 	.string "CLAUDE is an artificial assistant that\n"
 	.string "helped in the developments you'll\l"

@@ -362,7 +362,13 @@ PalletTown_EventScript_SignLadyMoveOutOfWayLeft::
 PalletTown_EventScript_SignLadyDone::
 	applymovement LOCALID_SIGN_LADY, Common_Movement_FacePlayer
 	waitmovement 0
+	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_EventScript_SignLadyChampion
 	msgbox PalletTown_Text_RaisingMonsToo
+	release
+	end
+
+PalletTown_EventScript_SignLadyChampion::
+	msgbox PalletTown_Text_ChampionLivesNextDoor
 	release
 	end
 
@@ -410,7 +416,12 @@ PalletTown_EventScript_RivalsHouseSign::
 	end
 
 PalletTown_EventScript_TownSign::
+	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_EventScript_TownSignChampion
 	msgbox PalletTown_Text_TownSign, MSGBOX_SIGN
+	end
+
+PalletTown_EventScript_TownSignChampion::
+	msgbox PalletTown_Text_TownSignChampion, MSGBOX_SIGN
 	end
 
 PalletTown_EventScript_TrainerTips::
@@ -471,6 +482,14 @@ if(!flag(FLAG_GOT_CHERI_BERRY_PALLET))
     msgbox(format("Have you heard? There are PICHU all over ROUTE 1 now!\pYou better take this just in case."))
     giveitem(ITEM_CHERI_BERRY)
 	setflag(FLAG_GOT_CHERI_BERRY_PALLET)
+	release
+	end
+}
+elif(flag(FLAG_SYS_GAME_CLEAR))
+{
+  # lock
+    faceplayer
+    msgbox(format("You beat the ELITE FOUR?! I can't believe the CHAMPION is from my town!", 200))
 	release
 	end
 }

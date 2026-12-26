@@ -16,6 +16,13 @@ PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest::
     .string "MOM: {PLAYER}!\n"
     .string "You should take a quick rest.$"
 
+PalletTown_PlayersHouse_1F_Text_MyChildTheChampion::
+    .string "MOM: {PLAYER}!\n"
+    .string "My own child, the CHAMPION!\l"
+    .string "I always knew you had it in you.\p"
+    .string "Even CHAMPIONS need their rest,\n"
+    .string "though. Sit down for a bit.$"
+
 PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare::
     .string "MOM: Oh, good! You and your\n"
     .string "POKéMON are looking great.\l"

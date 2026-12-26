@@ -15,6 +15,12 @@ PalletTown_Text_RaisingMonsToo::
     .string "When they get strong, they can\n"
     .string "protect me.$"
 
+PalletTown_Text_ChampionLivesNextDoor::
+    .string "I've been raising my POKéMON to\n"
+    .string "protect me.\p"
+    .string "But with the CHAMPION living next\n"
+    .string "door, I've never felt safer!$"
+
 PalletTown_Text_CanStoreItemsAndMonsInPC::
     .string "Technology is incredible!\p"
     .string "Now you can actually go into the\n"
@@ -36,11 +42,17 @@ PalletTown_Text_TownSign::
     .string "PALLET TOWN\n"
     .string "Shades of your journey await!$"
 
+PalletTown_Text_TownSignChampion::
+    .string "PALLET TOWN\n"
+    .string "Home of CHAMPION {PLAYER}!$"
+
 PalletTown_Text_OakLetMeSeePokedex::
     .string "OAK: Ah, {PLAYER}!\n"
-    .string "You're back, are you?\p"
-    .string "How much have you filled in your\n"
-    .string "POKéDEX?\p"
+    .string "Or should I say, CHAMPION!\p"
+    .string "It feels like only yesterday you\n"
+    .string "were choosing your first POKéMON.\p"
+    .string "Now, how much have you filled in\n"
+    .string "your POKéDEX?\p"
     .string "May I see it?\p"
     .string "Let's see…$"
 
