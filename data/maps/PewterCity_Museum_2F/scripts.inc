@@ -1,5 +1,6 @@
 .equ LOCALID_MUSEUM_GIRL, 4
 .equ LOCALID_MUSEUM_PIKACHU, 6
+.equ LOCALID_MUSEUM_STEVEN, 7
 
 PewterCity_Museum_2F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, PewterCity_Museum_2F_OnTransition
@@ -9,7 +10,13 @@ PewterCity_Museum_2F_MapScripts::
 PewterCity_Museum_2F_OnTransition::
 	call_if_unset FLAG_MUSEUM_PIKACHU_GIVEN, PewterCity_Museum_2F_EventScript_HidePikachu
 	call_if_set FLAG_MUSEUM_PIKACHU_GIVEN, PewterCity_Museum_2F_EventScript_ShowPikachu
+	call_if_lt VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, PewterCity_Museum_2F_EventScript_HideSteven
 	end
+
+@ STEVEN comes once CELIO has given the RAINBOW PASS
+PewterCity_Museum_2F_EventScript_HideSteven::
+	setflag FLAG_TEMP_1
+	return
 
 PewterCity_Museum_2F_EventScript_HidePikachu::
 	setflag FLAG_HIDE_MUSEUM_PIKACHU
@@ -156,3 +163,176 @@ PewterCity_Museum_2F_EventScript_MoonStone::
 PewterCity_Museum_2F_Movement_GirlFaceLeft:
 	face_left
 	step_end
+
+@ STEVEN STONE (owner, 25 December 2026): battle, then the AURORATICKET; shown DEOXYS he gives a BELDUM and from
+@ then on changes DEOXYS's FORME (VAR_DEOXYS_FORM, read by GetDeoxysForm in src/pokemon.c).
+PewterCity_Museum_2F_EventScript_Steven::
+	lock
+	faceplayer
+	goto_if_set FLAG_SHOWED_STEVEN_DEOXYS, PewterCity_Museum_2F_EventScript_Steven_FormeService
+	goto_if_set FLAG_RECEIVED_AURORA_TICKET, PewterCity_Museum_2F_EventScript_Steven_CheckDeoxys
+	goto_if_defeated TRAINER_CHAMPION_STEVEN, PewterCity_Museum_2F_EventScript_Steven_GiveTicket
+	goto_if_set FLAG_MET_STEVEN, PewterCity_Museum_2F_EventScript_Steven_AskAgain
+	setflag FLAG_MET_STEVEN
+	msgbox PewterCity_Museum_2F_Text_StevenIntro, MSGBOX_YESNO
+	goto PewterCity_Museum_2F_EventScript_Steven_Answer
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_AskAgain::
+	msgbox PewterCity_Museum_2F_Text_StevenAskAgain, MSGBOX_YESNO
+PewterCity_Museum_2F_EventScript_Steven_Answer::
+	goto_if_eq VAR_RESULT, NO, PewterCity_Museum_2F_EventScript_Steven_NoHurry
+	msgbox PewterCity_Museum_2F_Text_StevenYes
+	closemessage
+	trainerbattle_no_intro TRAINER_CHAMPION_STEVEN, PewterCity_Museum_2F_Text_StevenDefeat
+PewterCity_Museum_2F_EventScript_Steven_GiveTicket::
+	msgbox PewterCity_Museum_2F_Text_StevenTrustEachOther
+	checkitemspace ITEM_AURORA_TICKET
+	goto_if_eq VAR_RESULT, FALSE, PewterCity_Museum_2F_EventScript_Steven_BagFull
+	giveitem ITEM_AURORA_TICKET
+	setflag FLAG_RECEIVED_AURORA_TICKET
+	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
+	msgbox PewterCity_Museum_2F_Text_StevenBirthIsland
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_NoHurry::
+	msgbox PewterCity_Museum_2F_Text_StevenNoHurry
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_BagFull::
+	msgbox PewterCity_Museum_2F_Text_StevenBagFull
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_CheckDeoxys::
+	setvar VAR_0x8005, SPECIES_DEOXYS
+	specialvar VAR_RESULT, PartyHasSpecies
+	goto_if_eq VAR_RESULT, TRUE, PewterCity_Museum_2F_EventScript_Steven_SeesDeoxys
+	msgbox PewterCity_Museum_2F_Text_StevenAnySign
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_SeesDeoxys::
+	playse SE_PIN
+	applymovement LOCALID_MUSEUM_STEVEN, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_MUSEUM_STEVEN, Common_Movement_Delay48
+	waitmovement 0
+	playmoncry SPECIES_DEOXYS, CRY_MODE_NORMAL
+	waitmoncry
+	msgbox PewterCity_Museum_2F_Text_StevenThatPokemon
+	setflag FLAG_SHOWED_STEVEN_DEOXYS
+	call PewterCity_Museum_2F_EventScript_Steven_TryGiveBeldum
+	msgbox PewterCity_Museum_2F_Text_StevenMeteorites
+	release
+	end
+
+@ Party, then PC; with both full he keeps it and tries again on the next visit
+PewterCity_Museum_2F_EventScript_Steven_TryGiveBeldum::
+	setvar VAR_TEMP_1, SPECIES_BELDUM
+	givemon SPECIES_BELDUM, 5
+	goto_if_eq VAR_RESULT, 2, PewterCity_Museum_2F_EventScript_Steven_NoRoom
+	copyvar VAR_TEMP_2, VAR_RESULT
+	setflag FLAG_GOT_BELDUM_FROM_STEVEN
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playfanfare MUS_LEVEL_UP
+	message PewterCity_Museum_2F_Text_ReceivedBeldum
+	waitmessage
+	waitfanfare
+	call EventScript_RestorePrevTextColor
+	bufferspeciesname STR_VAR_1, SPECIES_BELDUM
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_TEMP_2, 1, PewterCity_Museum_2F_EventScript_Steven_BeldumToPC
+	goto_if_eq VAR_RESULT, NO, PewterCity_Museum_2F_EventScript_Steven_BeldumGiven
+	call EventScript_GetGiftMonPartySlot
+	call EventScript_ChangePokemonNickname
+	lock
+	faceplayer
+	goto PewterCity_Museum_2F_EventScript_Steven_BeldumGiven
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_BeldumToPC::
+	call_if_eq VAR_RESULT, YES, EventScript_NameReceivedBoxMon
+	call EventScript_TransferredToPC
+PewterCity_Museum_2F_EventScript_Steven_BeldumGiven::
+	msgbox PewterCity_Museum_2F_Text_StevenGotBeldum
+	return
+
+PewterCity_Museum_2F_EventScript_Steven_NoRoom::
+	msgbox PewterCity_Museum_2F_Text_StevenNoRoom
+	return
+
+PewterCity_Museum_2F_EventScript_Steven_FormeService::
+	call_if_unset FLAG_GOT_BELDUM_FROM_STEVEN, PewterCity_Museum_2F_EventScript_Steven_StillHaveBeldum
+	setvar VAR_0x8005, SPECIES_DEOXYS
+	specialvar VAR_RESULT, PartyHasSpecies
+	goto_if_eq VAR_RESULT, FALSE, PewterCity_Museum_2F_EventScript_Steven_NoDeoxys
+	msgbox PewterCity_Museum_2F_Text_StevenShallI, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PewterCity_Museum_2F_EventScript_Steven_AnotherTime
+	message PewterCity_Museum_2F_Text_StevenWhichForme
+	waitmessage
+	dynmultichoice 18, 1, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, PewterCity_Museum_2F_Text_FormeNormal, PewterCity_Museum_2F_Text_FormeAttack, PewterCity_Museum_2F_Text_FormeDefense, PewterCity_Museum_2F_Text_FormeSpeed, PewterCity_Museum_2F_Text_FormeCancel
+	goto_if_ge VAR_RESULT, NUM_DEOXYS_FORMS, PewterCity_Museum_2F_EventScript_Steven_AnotherTime
+	goto_if_eq VAR_RESULT, VAR_DEOXYS_FORM, PewterCity_Museum_2F_EventScript_Steven_AlreadyForme
+	copyvar VAR_TEMP_1, VAR_RESULT
+	msgbox PewterCity_Museum_2F_Text_StevenHoldStill
+	closemessage
+	playse SE_M_MORNING_SUN
+	fadescreen FADE_TO_WHITE
+	copyvar VAR_DEOXYS_FORM, VAR_TEMP_1
+	waitse
+	fadescreen FADE_FROM_WHITE
+	playmoncry SPECIES_DEOXYS, CRY_MODE_NORMAL
+	waitmoncry
+	switch VAR_DEOXYS_FORM
+	case DEOXYS_FORM_NORMAL, PewterCity_Museum_2F_EventScript_Steven_BufferNormal
+	case DEOXYS_FORM_ATTACK, PewterCity_Museum_2F_EventScript_Steven_BufferAttack
+	case DEOXYS_FORM_DEFENSE, PewterCity_Museum_2F_EventScript_Steven_BufferDefense
+	bufferstring STR_VAR_1, PewterCity_Museum_2F_Text_FormeSpeed
+PewterCity_Museum_2F_EventScript_Steven_FormeChanged::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playfanfare MUS_LEVEL_UP
+	message PewterCity_Museum_2F_Text_StevenFormeChanged
+	waitmessage
+	waitfanfare
+	call EventScript_RestorePrevTextColor
+	msgbox PewterCity_Museum_2F_Text_StevenFascinating
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_BufferNormal::
+	bufferstring STR_VAR_1, PewterCity_Museum_2F_Text_FormeNormal
+	goto PewterCity_Museum_2F_EventScript_Steven_FormeChanged
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_BufferAttack::
+	bufferstring STR_VAR_1, PewterCity_Museum_2F_Text_FormeAttack
+	goto PewterCity_Museum_2F_EventScript_Steven_FormeChanged
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_BufferDefense::
+	bufferstring STR_VAR_1, PewterCity_Museum_2F_Text_FormeDefense
+	goto PewterCity_Museum_2F_EventScript_Steven_FormeChanged
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_StillHaveBeldum::
+	msgbox PewterCity_Museum_2F_Text_StevenStillHaveBeldum
+	call PewterCity_Museum_2F_EventScript_Steven_TryGiveBeldum
+	return
+
+PewterCity_Museum_2F_EventScript_Steven_AlreadyForme::
+	msgbox PewterCity_Museum_2F_Text_StevenAlreadyForme
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_AnotherTime::
+	msgbox PewterCity_Museum_2F_Text_StevenAnotherTime
+	release
+	end
+
+PewterCity_Museum_2F_EventScript_Steven_NoDeoxys::
+	msgbox PewterCity_Museum_2F_Text_StevenNoDeoxys
+	release
+	end

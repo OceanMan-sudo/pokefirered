@@ -1640,29 +1640,45 @@ static const u16 sHMMoves[] =
     MOVE_ROCK_SMASH, MOVE_WATERFALL, MOVE_DIVE, HM_MOVES_END
 };
 
-#if defined(FIRERED)
-// Attack forme
-static const u16 sDeoxysBaseStats[] = 
+static const u8 sDeoxysBaseStats[NUM_DEOXYS_FORMS][NUM_STATS] =
 {
-    [STAT_HP]    = 50,
-    [STAT_ATK]   = 180,
-    [STAT_DEF]   = 20,
-    [STAT_SPEED] = 150,
-    [STAT_SPATK] = 180,
-    [STAT_SPDEF] = 20,
+    [DEOXYS_FORM_NORMAL] =
+    {
+        [STAT_HP] = 50,
+        [STAT_ATK] = 150,
+        [STAT_DEF] = 50,
+        [STAT_SPEED] = 150,
+        [STAT_SPATK] = 150,
+        [STAT_SPDEF] = 50,
+    },
+    [DEOXYS_FORM_ATTACK] =
+    {
+        [STAT_HP] = 50,
+        [STAT_ATK] = 180,
+        [STAT_DEF] = 20,
+        [STAT_SPEED] = 150,
+        [STAT_SPATK] = 180,
+        [STAT_SPDEF] = 20,
+    },
+    [DEOXYS_FORM_DEFENSE] =
+    {
+        [STAT_HP] = 50,
+        [STAT_ATK] = 70,
+        [STAT_DEF] = 160,
+        [STAT_SPEED] = 90,
+        [STAT_SPATK] = 70,
+        [STAT_SPDEF] = 160,
+    },
+    [DEOXYS_FORM_SPEED] =
+    {
+        [STAT_HP] = 50,
+        [STAT_ATK] = 95,
+        [STAT_DEF] = 90,
+        [STAT_SPEED] = 180,
+        [STAT_SPATK] = 95,
+        [STAT_SPDEF] = 90,
+    },
 };
-#elif defined(LEAFGREEN)
-// Defense forme
-static const u16 sDeoxysBaseStats[] =
-{
-    [STAT_HP]    = 50,
-    [STAT_ATK]   = 70,
-    [STAT_DEF]   = 160,
-    [STAT_SPEED] = 90,
-    [STAT_SPATK] = 70,
-    [STAT_SPDEF] = 160,
-};
-#endif
 
 // The classes used by other players in the Union Room.
 // These should correspond with the overworld graphics in sUnionRoomObjGfxIds
@@ -6179,6 +6195,7 @@ static u16 GetBattleBGM(void)
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
         case TRAINER_CLASS_CHAMPION:
+        case TRAINER_CLASS_RS_CHAMPION: // STEVEN
             return MUS_VS_CHAMPION;
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_ELITE_FOUR:
@@ -6429,7 +6446,7 @@ u16 FacilityClassToPicIndex(u16 facilityClass)
     return gFacilityClassToPicIndex[facilityClass];
 }
 
-// If FALSE, should load this game's Deoxys form. If TRUE, should load normal Deoxys form
+// If FALSE, should load the Deoxys form in VAR_DEOXYS_FORM. If TRUE, should load normal Deoxys form
 bool8 ShouldIgnoreDeoxysForm(u8 caseId, u8 battlerId)
 {
     switch (caseId)
@@ -6486,6 +6503,17 @@ bool8 ShouldIgnoreDeoxysForm(u8 caseId, u8 battlerId)
     return TRUE;
 }
 
+// Every DEOXYS of the player's shares one FORME, kept in the save
+u8 GetDeoxysForm(void)
+{
+    u16 form = VarGet(VAR_DEOXYS_FORM);
+
+    if (form >= NUM_DEOXYS_FORMS)
+        return DEOXYS_FORM_NORMAL;
+    return form;
+}
+
+// Returns 0 when the stats stored in the Pokémon (NORMAL FORME) should be used
 static u16 GetDeoxysStat(struct Pokemon *mon, s32 statId)
 {
     s32 ivVal, evVal;
@@ -6494,10 +6522,12 @@ static u16 GetDeoxysStat(struct Pokemon *mon, s32 statId)
 
     if (gBattleTypeFlags & BATTLE_TYPE_LINK_IN_BATTLE || GetMonData(mon, MON_DATA_SPECIES, NULL) != SPECIES_DEOXYS)
         return 0;
+    if (mon >= &gEnemyParty[0] && mon < &gEnemyParty[PARTY_SIZE]) // opponents are always in NORMAL FORME, like their picture
+        return 0;
 
     ivVal = GetMonData(mon, MON_DATA_HP_IV + statId, NULL);
     evVal = GetMonData(mon, MON_DATA_HP_EV + statId, NULL);
-    statValue = ((sDeoxysBaseStats[statId] * 2 + ivVal + evVal / 4) * mon->level) / 100 + 5;
+    statValue = ((sDeoxysBaseStats[GetDeoxysForm()][statId] * 2 + ivVal + evVal / 4) * mon->level) / 100 + 5;
     nature = GetNature(mon);
     statValue = ModifyStatByNature(nature, statValue, (u8)statId);
     return statValue;

@@ -67,6 +67,8 @@ BirthIsland_Exterior_EventScript_NotSolved3::
 	release
 	end
 
+@ DEOXYS is a boss battle (owner, 25 December 2026), like ZAPDOS: FLAG_BOSS_BATTLE, IsBossBattle in src/battle_util.c.
+@ seteventmon, not setwildbattle: without its fateful-encounter mark a caught DEOXYS disobeys and can't be traded.
 BirthIsland_Exterior_EventScript_Deoxys::
 	addobject LOCALID_DEOXYS
 	waitse
@@ -83,20 +85,35 @@ BirthIsland_Exterior_EventScript_Deoxys::
 	delay 40
 	waitmoncry
 	setvar VAR_LAST_TALKED, LOCALID_DEOXYS
-	seteventmon SPECIES_DEOXYS, 30
+	seteventmon SPECIES_DEOXYS, 70, ITEM_WHITE_HERB
+	setvar VAR_0x8004, MOVE_PSYCHO_BOOST
+	setvar VAR_0x8005, MOVE_THUNDER_PUNCH
+	setvar VAR_0x8006, MOVE_ICE_PUNCH
+	setvar VAR_0x8007, MOVE_ROCK_SLIDE
+	special SetWildMonMovesFromVars
+	clearflag FLAG_BOSS_EXHAUSTED
+	setflag FLAG_BOSS_BATTLE
 	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	special StartLegendaryBattle
 	waitstate
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	clearflag FLAG_BOSS_BATTLE
 	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, BirthIsland_Exterior_EventScript_CaughtDeoxys
+	goto_if_set FLAG_BOSS_EXHAUSTED, BirthIsland_Exterior_EventScript_DefeatedDeoxys
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, BirthIsland_Exterior_EventScript_DefeatedDeoxys
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, BirthIsland_Exterior_EventScript_RanFromDeoxys
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, BirthIsland_Exterior_EventScript_RanFromDeoxys
+	goto BirthIsland_Exterior_EventScript_RanFromDeoxys
+	end
+
+BirthIsland_Exterior_EventScript_CaughtDeoxys::
+	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_FOUGHT_DEOXYS
 	release
 	end
 
+@ Worn down but not caught: it comes back after the next Hall of Fame (EventScript_ResetLegendaries)
 BirthIsland_Exterior_EventScript_DefeatedDeoxys::
+	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_DEOXYS_FLEW_AWAY
 	setvar VAR_0x8004, SPECIES_DEOXYS
 	goto EventScript_MonFlewAway

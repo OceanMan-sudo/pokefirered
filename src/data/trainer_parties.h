@@ -227,7 +227,52 @@ static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidM2[] = {  // OLI
         .moves = {MOVE_PECK, MOVE_LEER, MOVE_FOCUS_ENERGY, MOVE_NONE},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_RSChampion[] = {DUMMY_TRAINER_MON};
+// STEVEN STONE, Pewter Museum 2F (owner, 25 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_ChampionSteven[] = {
+    {
+        .iv = 255,
+        .lvl = 68,
+        .species = SPECIES_SKARMORY,
+        .heldItem = ITEM_ROCKY_HELMET,
+        .secondAbility = TRUE,
+        .moves = {MOVE_DRILL_PECK, MOVE_TOXIC, MOVE_SPIKES, MOVE_ROOST},
+    },
+    {
+        .iv = 255,
+        .lvl = 67,
+        .species = SPECIES_CLAYDOL,
+        .heldItem = ITEM_LUM_BERRY,
+        .moves = {MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_REFLECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 67,
+        .species = SPECIES_CRADILY,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_ANCIENT_POWER, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 255,
+        .lvl = 68,
+        .species = SPECIES_ARMALDO,
+        .heldItem = ITEM_LIFE_ORB,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_X_SCISSOR, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 68,
+        .species = SPECIES_AGGRON,
+        .heldItem = ITEM_CHOICE_BAND,
+        .moves = {MOVE_IRON_HEAD, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_THUNDER_PUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_SHADOW_CLAW},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSFisherman[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_CyclingTriathleteM[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_CyclingTriathleteF[] = {DUMMY_TRAINER_MON};

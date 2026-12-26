@@ -51,6 +51,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_James;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jessie;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Koffing;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Clair;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Steven;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CyclistM;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CyclistF;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RichBoy;
@@ -375,4 +376,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_LEGENDS_COLLECTOR]       = &gObjectEventGraphicsInfo_LegendsCollector,
     [OBJ_EVENT_GFX_DELIBIRD]                = &gObjectEventGraphicsInfo_Delibird,
     [OBJ_EVENT_GFX_DROWZEE]                 = &gObjectEventGraphicsInfo_Drowzee,
+    [OBJ_EVENT_GFX_STEVEN]                  = &gObjectEventGraphicsInfo_Steven,
 };

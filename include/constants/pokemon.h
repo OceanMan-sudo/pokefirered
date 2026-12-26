@@ -299,6 +299,13 @@
 #define MAX_MON_PIC_FRAMES 4
 
 // used by ShouldIgnoreDeoxysForm
+// Values of VAR_DEOXYS_FORM
+#define DEOXYS_FORM_NORMAL   0
+#define DEOXYS_FORM_ATTACK   1
+#define DEOXYS_FORM_DEFENSE  2
+#define DEOXYS_FORM_SPEED    3
+#define NUM_DEOXYS_FORMS     4
+
 #define DEOXYS_CHECK_BATTLE_SPRITE      1
 #define DEOXYS_CHECK_TRADE_MAIN         3
 #define DEOXYS_CHECK_BATTLE_ANIM        5

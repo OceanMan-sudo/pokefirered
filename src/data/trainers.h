@@ -375,15 +375,15 @@ const struct Trainer gTrainers[] = {
         .party = NO_ITEM_CUSTOM_MOVES(sParty_SchoolKidM2),
     },
 
-    [TRAINER_RS_CHAMPION] = {
+    [TRAINER_CHAMPION_STEVEN] = {
         .trainerClass = TRAINER_CLASS_RS_CHAMPION,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
         .trainerPic = TRAINER_PIC_CHAMPION_STEVEN,
-        .trainerName = _(""),
+        .trainerName = _("STEVEN"),
         .items = {},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_RSChampion),
+        .party = ITEM_CUSTOM_MOVES(sParty_ChampionSteven),
     },
     [TRAINER_RS_FISHERMAN] = {
         .trainerClass = TRAINER_CLASS_RS_FISHERMAN,

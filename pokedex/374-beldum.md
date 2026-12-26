@@ -26,7 +26,7 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Gift: Pewter Museum 2F, level 5 (STEVEN, for showing him a DEOXYS)
 
 ## Level-up moves
 

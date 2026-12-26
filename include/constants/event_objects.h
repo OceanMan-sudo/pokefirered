@@ -188,8 +188,9 @@
 #define OBJ_EVENT_GFX_LEGENDS_COLLECTOR 184
 #define OBJ_EVENT_GFX_DELIBIRD 185
 #define OBJ_EVENT_GFX_DROWZEE 186
+#define OBJ_EVENT_GFX_STEVEN 187
 
-#define NUM_OBJ_EVENT_GFX     187
+#define NUM_OBJ_EVENT_GFX     188
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

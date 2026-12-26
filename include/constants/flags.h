@@ -309,9 +309,9 @@
 #define FLAG_GOT_CINNABAR_RARE_CANDY 0x123 // was FLAG_0x123: Cinnabar OLD WOMAN on the east shore gave her RARE CANDY
 #define FLAG_CAUGHT_MOLTRES      0x124 // was FLAG_0x124: caught the Mt. Ember summit MOLTRES boss (until then it comes back after each Hall of Fame)
 #define FLAG_OAK_OFFERED_LAST_STARTER 0x125
-#define FLAG_0x126               0x126
-#define FLAG_0x127               0x127
-#define FLAG_0x128               0x128
+#define FLAG_MET_STEVEN 0x126 // was FLAG_0x126: Pewter Museum 2F STEVEN has introduced himself
+#define FLAG_SHOWED_STEVEN_DEOXYS 0x127 // was FLAG_0x127: STEVEN has seen DEOXYS; he now changes its FORME
+#define FLAG_GOT_BELDUM_FROM_STEVEN 0x128 // was FLAG_0x128: STEVEN gave the BELDUM
 #define FLAG_0x129               0x129
 #define FLAG_0x12A               0x12A
 #define FLAG_0x12B               0x12B

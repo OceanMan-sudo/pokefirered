@@ -1,12 +1,13 @@
 #include "global.h"
 #include "gflib.h"
 #include "decompress.h"
+#include "graphics.h"
 #include "pokemon.h"
 
 extern const struct CompressedSpriteSheet gMonFrontPicTable[];
 extern const struct CompressedSpriteSheet gMonBackPicTable[];
 
-static void DuplicateDeoxysTiles(void *pointer, s32 species);
+static void ApplyDeoxysForm(void *dest, s32 species, bool8 isFrontPic);
 
 void LZDecompressWram(const void *src, void *dest)
 {
@@ -66,7 +67,7 @@ void DecompressPicFromTable(const struct CompressedSpriteSheet *src, void *buffe
         LZ77UnCompWram(gMonFrontPicTable[0].data, buffer);
     else
         LZ77UnCompWram(src->data, buffer);
-    DuplicateDeoxysTiles(buffer, species);
+    ApplyDeoxysForm(buffer, species, src == &gMonFrontPicTable[species]);
 }
 
 void HandleLoadSpecialPokePic(const struct CompressedSpriteSheet *src, void *dest, s32 species, u32 personality)
@@ -101,14 +102,30 @@ void LoadSpecialPokePic(const struct CompressedSpriteSheet *src, void *dest, s32
     else
         LZ77UnCompWram(src->data, dest);
 
-    DuplicateDeoxysTiles(dest, species);
+    ApplyDeoxysForm(dest, species, isFrontPic);
     DrawSpindaSpots(species, personality, dest, isFrontPic);
 }
 
-static void DuplicateDeoxysTiles(void *pointer, s32 species)
+// The other FORMES are the second picture of these sheets, [form - 1][isFrontPic]
+static const u32 *const sDeoxysFormPics[NUM_DEOXYS_FORMS - 1][2] =
 {
-    if (species == SPECIES_DEOXYS)
-        CpuCopy32(pointer + 0x800, pointer, 0x800);
+    [DEOXYS_FORM_ATTACK - 1]  = {gMonBackPic_Deoxys, gMonFrontPic_Deoxys},
+    [DEOXYS_FORM_DEFENSE - 1] = {gMonBackPic_DeoxysDefense, gMonFrontPic_DeoxysDefense},
+    [DEOXYS_FORM_SPEED - 1]   = {gMonBackPic_DeoxysSpeed, gMonFrontPic_DeoxysSpeed},
+};
+
+// Swaps a decompressed DEOXYS picture (NORMAL FORME) for the one in VAR_DEOXYS_FORM
+static void ApplyDeoxysForm(void *dest, s32 species, bool8 isFrontPic)
+{
+    u8 form;
+
+    if (species != SPECIES_DEOXYS)
+        return;
+    form = GetDeoxysForm();
+    if (form == DEOXYS_FORM_NORMAL)
+        return;
+    LZ77UnCompWram(sDeoxysFormPics[form - 1][isFrontPic], dest);
+    CpuCopy32(dest + 0x800, dest, 0x800);
 }
 
 static void Unused_LZDecompressWramIndirect(const void **src, void *dest)

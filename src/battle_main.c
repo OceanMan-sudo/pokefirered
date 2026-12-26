@@ -3980,6 +3980,7 @@ static void HandleEndTurn_BattleWon(void)
         {
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_CHAMPION:
+        case TRAINER_CLASS_RS_CHAMPION: // STEVEN
         case TRAINER_CLASS_GRANDMASTER:
             PlayBGM(MUS_VICTORY_GYM_LEADER);
             break;

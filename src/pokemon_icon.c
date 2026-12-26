@@ -1109,7 +1109,7 @@ const u8 *GetMonIconTiles(u16 species, bool32 extra)
 {
     const u8 *iconSprite = gMonIconTable[species];
     if (species == SPECIES_DEOXYS && extra == TRUE)
-        iconSprite += 0x400;
+        iconSprite += 0x400 * GetDeoxysForm();
     return iconSprite;
 }
 

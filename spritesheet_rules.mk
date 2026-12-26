@@ -235,6 +235,9 @@ $(OBJEVENTGFXDIR)/pokemon/drowzee.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/clair.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/steven.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/legends_collector.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 

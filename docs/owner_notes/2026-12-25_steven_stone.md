@@ -1,6 +1,6 @@
 # Steven Stone in the Pewter Museum, DEOXYS and its FORMES
 
-Status: **dialogue approved with one line removed, team levels and DEOXYS boss decided (25 December 2026). Waiting for his go-ahead to build, and for whether DEOXYS starts in NORMAL FORME. Nothing is in the game.**
+Status: **built 25 December 2026, played through in an emulator by Claude, waiting for the owner's test.**
 
 ## Owner's plan (25 December)
 
@@ -36,11 +36,11 @@ Sprites: [the owner's image](steven_stone_sprites.png), 3x size. Battle picture 
 | SKARMORY 68 (STURDY, second ability) | ROCKY HELMET | DRILL PECK, TOXIC, SPIKES, ROOST |
 | CLAYDOL 67 | LUM BERRY | EARTHQUAKE, PSYCHIC, ICE BEAM, REFLECT |
 | CRADILY 67 | LEFTOVERS | GIGA DRAIN, SLUDGE BOMB, ANCIENT POWER, CONFUSE RAY |
-| ARMALDO 68 | MUSCLE BAND | SWORDS DANCE, X SCISSOR, ROCK SLIDE, EARTHQUAKE |
-| AGGRON 68 (STURDY) | LIFE ORB | IRON HEAD, ROCK SLIDE, EARTHQUAKE, THUNDER PUNCH |
+| ARMALDO 68 | LIFE ORB (owner) | SWORDS DANCE, X SCISSOR, ROCK SLIDE, EARTHQUAKE |
+| AGGRON 68 (STURDY) | CHOICE BAND (owner) | IRON HEAD, ROCK SLIDE, EARTHQUAKE, THUNDER PUNCH |
 | METAGROSS 70 | SITRUS BERRY | METEOR MASH, EARTHQUAKE, PSYCHIC, SHADOW CLAW |
 
-- **DEOXYS is a boss battle at level 70 with the +2 boosts**, like the birds. Claude's draft moves: PSYCHIC, THUNDERBOLT, ICE BEAM, RECOVER, holding a LUM BERRY.
+- **DEOXYS is a boss battle at level 70 with the +2 boosts**, like the birds. Owner's set: PSYCHO BOOST, THUNDER PUNCH, ICE PUNCH, ROCK SLIDE, holding a WHITE HERB. (The herb only restores stats below normal, so with the +2 start it is used after the second PSYCHO BOOST, not the first.)
 
 ## FORME changes: checked 25 December, possible
 
@@ -51,9 +51,14 @@ Sprites: [the owner's image](steven_stone_sprites.png), 3x size. Battle picture 
 - **Must do:** `setwildbattle` (what the bird bosses use) does not set the fateful-encounter mark. Without it a caught DEOXYS disobeys (`IsBattlerModernFatefulEncounter`) and can't be traded, so set it as `seteventmon` does.
 - A wild DEOXYS always shows its NORMAL picture (`battle_gfx_sfx_util.c`) but fights with ATTACK FORME's stats (20 DEFENSE and SP. DEF).
 
-## Open question
+## As built
 
-- **Start in NORMAL FORME?** Claude suggests yes: fought and caught as NORMAL (matches its picture and overworld sprite), with STEVEN unlocking the rest. ATTACK FORME's 20 defenses would likely fall in one hit even boosted. Then the saved setting is 0 = NORMAL.
+- DEOXYS starts in NORMAL FORME (`VAR_DEOXYS_FORM` 0). Opponents' DEOXYS are always NORMAL FORME.
+- STEVEN: Pewter Museum 2F (6, 5), facing the meteorite case, from the RAINBOW PASS on. No rematch.
+- Dialogue as drafted, with lines re-broken so they clear the text arrow. Added by Claude: "Which FORME should it take?", a full-BAG line and "By the way, I still have something to thank you with." (BELDUM on a later visit if there was no room).
+- DEOXYS worn down but not caught comes back after the next Hall of Fame; running earlier brings it back on the next visit.
+- Its level-up moves are the same in every FORME (FireRed's ATTACK list, not changed).
+- **Played in an emulator:** every line, the whole battle, the ticket, the ferry to BIRTH ISLAND, catching DEOXYS and refusing the ball, BELDUM to the party, to the PC and with no room, all four FORMES in the menu, party, summary and battle. **Not played:** the triangle puzzle itself (unchanged), trades, the return after a Hall of Fame.
 
 ## Dialogue draft
 

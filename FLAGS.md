@@ -2,12 +2,17 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x126` and up (0x125 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409A` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x129` and up (0x125–0x128 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409B` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x126 | `FLAG_MET_STEVEN` (was `FLAG_0x126`) | Pewter Museum 2F STEVEN has introduced himself (25 December) |
+| 0x127 | `FLAG_SHOWED_STEVEN_DEOXYS` (was `FLAG_0x127`) | STEVEN has seen DEOXYS; he changes its FORME from then on (25 December) |
+| 0x128 | `FLAG_GOT_BELDUM_FROM_STEVEN` (was `FLAG_0x128`) | STEVEN gave the BELDUM (25 December) |
+| 0x409A | `VAR_DEOXYS_FORM` (was `VAR_0x409A`, a variable) | FORME of every DEOXYS of the player's: 0 NORMAL, 1 ATTACK, 2 DEFENSE, 3 SPEED (25 December) |
+| 0x2A7 | `FLAG_RECEIVED_AURORA_TICKET` (original flag) | STEVEN gave the AURORATICKET; `FLAG_ENABLE_SHIP_BIRTH_ISLAND` is set with it (25 December) |
 | 0x113 | `FLAG_MET_LEGENDS_COLLECTOR` (was `FLAG_0x113`) | Cinnabar legends house collector: introduction heard (21 December) |
 | 0x114 | `FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x114`) | Cinnabar legends house collector: gave THUNDERBOLT for ZAPDOS (21 December) |
 | 0x115 | `FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x115`) | Cinnabar legends house collector: gave ICE BEAM for ARTICUNO (21 December) |

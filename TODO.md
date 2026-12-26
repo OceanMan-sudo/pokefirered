@@ -222,7 +222,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Six Island | Teams changed 0/29, Lv 45–50; wild tables changed 0/14, Lv 3–52 | ☐ | ☐ | ☐ |
 | Seven Island | Teams changed 0/18, Lv 47–52; wild tables changed 0/11, Lv 10–54; the old Swords Dance tutor needs a new role | ☐ | ☐ | ☐ |
 | Trainer Tower | No trainers or wild Pokémon | ☐ | — | — |
-| Navel Rock and Birth Island | No trainers or wild Pokémon; LUGIA, HO-OH and DEOXYS need tickets nothing gives | ☐ | — | — |
+| Navel Rock and Birth Island | No trainers or wild Pokémon; LUGIA and HO-OH: MYSTIC TICKET from the Route 5 card shop; DEOXYS: AURORATICKET from STEVEN | ☐ | — | — |
 
 **Right after the post-game Sevii Islands:**
 - [ ] **Rival outside his house in Pallet Town** (owner, 25 December): he stands by his front door after the Champion and can be talked to. Dialogue not written yet: draft it for the owner first. Watch for OAK's one-time scene outside the player's house
@@ -279,7 +279,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Silph Co. virtual reality battle machine** | Owner, 17 December: non-canon, just-for-fun battles against unlockable out-there opponents (ASH KETCHUM, characters from other franchises) ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)) |
 | **Post-game tutor house** | An all-moves tutor (reusable, price to discuss), the egg move tutor, the move relearner's copy and a move deleter. Post-game-only tutor moves: ENERGY BALL, HEAT WAVE, EARTH POWER, DRACO METEOR, DRAGON PULSE, plus picks from IRON HEAD, FLASH CANNON, POISON JAB, SUPERPOWER, DRAIN PUNCH, PLAY ROUGH, KNOCK OFF (6 tutor slots free). Each also goes in the Game Corner prize room |
 | **Portable PC from BILL** | Owner, 1 December: a key item that opens BILL's PC (boxes only) from the Bag; BILL gives it at the Sea Cottage after the Champion; the GO-GOGGLES slot is freed for it. BILL already mentions working on it |
-| **Steven Stone in the Pewter Museum** | Owner's plan, 25 December: battle after the RAINBOW PASS, AURORATICKET for winning, BELDUM for showing him DEOXYS, then he changes its FORME. Dialogue, team and boss decided, waiting for his go-ahead to build ([notes](docs/owner_notes/2026-12-25_steven_stone.md)) |
+| **Steven Stone in the Pewter Museum** | Owner's plan, 25 December: battle after the RAINBOW PASS, AURORATICKET for winning, BELDUM for showing him DEOXYS, then he changes its FORME. Built 25 December, waiting for his test ([notes](docs/owner_notes/2026-12-25_steven_stone.md)) |
 | **CLAIR battle** | Owner, 9 December: CLAIR in the Route 12 north gatehouse 2F becomes battleable. Needs a battle picture and team (overworld sprite is in) |
 | **Fighting Dojo rematches** | Owner, 15 December: rematch the Dojo to win the other two of HITMONLEE, HITMONCHAN and HITMONTOP ([notes](docs/owner_notes/2026-12-15_fighting_dojo.md)) |
 | **Callable pay phones** | Owner, 6 December: the pay phones (Celadon Dept. Store 1F and others) call NPCs |
@@ -348,7 +348,7 @@ A code check on 29 November found no way to get these (wild, gifts, set encounte
 Off the list since 29 November: Remoraid and Octillery (OLD ROD), Staryu and Starmie (Route 19 surfing, Safari Zone fishing), Chinchou and Lanturn (Safari Zone fishing), Mantine (Route 21 surfing), Ninjask (time-trial prize), Feebas and Milotic (Fuchsia SUPER ROD), one Johto starter line per save (the Celadon Hotel rescue reward or the ROOST CAFE, by your starter), Lileep, Cradily, Anorith and Armaldo (Pewter Museum fossils, revived in the Vermilion Fossil House; a Generation 3 exception before the Champion, fine by the owner, 20 December).
 
 Also note:
-- Lugia, Ho-Oh and Deoxys need event tickets nothing gives (Deoxys is on Birth Island).
+- Lugia and Ho-Oh need the MYSTIC TICKET (Route 5 card shop quest); Deoxys the AURORATICKET (STEVEN, Pewter Museum 2F).
 - Only one of Raikou, Entei and Suicune appears per save, and some others are one-time choices (starters, fossils), so a single save needs another source for the rest. The Silph Co. wonder trade covers some of these from the Champion on, but never starters or legendaries.
 - The Bulbasaur, Charmander and Squirtle lines come only from the starter choice and, after the Champion, OAK's last starter (25 December): two of the three per save.
 
