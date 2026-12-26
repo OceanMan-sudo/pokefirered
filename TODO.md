@@ -78,7 +78,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [ ] **Notes by location** (owner, 23 December, during the final pass-through): organise the notes so each location has its own page listing everything changed there
 - [ ] **Female PSYCHICS in the Saffron Gym** (owner, 25 December, during the final checkups): the picture `TRAINER_PIC_PSYCHIC_F` is only used on the Sevii Islands now; the gym's four PSYCHICS (JOHAN, CAMERON, PRESTON, TYRON) are all male
 - [ ] **Island trainer classes earlier in the game** (owner, 25 December, during the final checkups): sprinkle some of them into Kanto. Only on the islands now: AROMA LADY, PAINTER, LADY, TUBER, female PSYCHIC, male PKMN RANGER. One battle in Kanto: female PKMN RANGER (Victory Road), CRUSH GIRL (Route 14), CRUSH KIN (Route 15), COOL COUPLE (Victory Road). Which ones and where: agree with him first
-- [ ] **Champion lines, town by town** (owner, 25 December: the postgame feels lifeless because hardly anyone acknowledges you're the CHAMPION): in each town of the final pass, give a few existing NPCs a line that changes after the Champion (`FLAG_SYS_GAME_CLEAR`, no new flags). Nothing big. Progress: **Pallet Town** is in (25 December: MOM, OAK, Cheri Berry kid, sign lady, head scientist, town sign), waiting for his test; he has no other clean-up for Pallet and turned down a line for the lab's female aide ("a bit much"). Next: Viridian City
+- [ ] **Champion lines, town by town** (owner, 25 December: the postgame feels lifeless because hardly anyone acknowledges you're the CHAMPION): in each town of the final pass, give a few existing NPCs a line that changes after the Champion (`FLAG_SYS_GAME_CLEAR`, no new flags). Nothing big. Progress: **Pallet Town** is in (25 December: MOM, OAK, Cheri Berry kid, sign lady, head scientist, town sign), waiting for his test; Pallet is good for now (owner, 25 December), with two things for later: the rival by his door ([Part 8](#part-8-after-the-champion)) and OAK's FARAWAY ISLAND ticket ([Expansions](#expansions-new-areas)) and turned down a line for the lab's female aide ("a bit much"). Next: Viridian City
 - [x] **OAK's last starter** (owner, 25 December): built 25 December, waiting for his test ([CHANGELOG](CHANGELOG.md))
 - [ ] **TOXIC ORB in Fuchsia City** (owner, 21 December: "probably"; it has no home yet, item 91)
 
@@ -221,6 +221,9 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Trainer Tower | No trainers or wild Pokémon | ☐ | — | — |
 | Navel Rock and Birth Island | No trainers or wild Pokémon; LUGIA, HO-OH and DEOXYS need tickets nothing gives | ☐ | — | — |
 
+**Right after the post-game Sevii Islands:**
+- [ ] **Rival outside his house in Pallet Town** (owner, 25 December): he stands by his front door after the Champion and can be talked to. Dialogue not written yet: draft it for the owner first. Watch for OAK's one-time scene outside the player's house and the rival's part in OAK's rare POKéMON scene in the lab
+
 ### Unfinished new areas
 
 | Area | Now | Clean-up | Encounters | Teams |
@@ -252,6 +255,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Cinnabar expansion** | Owner, 20 December: a beach with a volcano. Nothing designed yet |
 | **CELADON PARK** | Owner (named 8–9 December). The Celadon BEAUTY's what's-new menu gets a CELADON PARK entry when it exists. Nothing designed yet |
 | **Saffron Hoenn expansion** | Owner, 20 December: a Hoenn area reached from Saffron, including all the Hoenn legendaries. The Hoenn Safari idea (13 December) may belong here. Nothing designed yet |
+| **FARAWAY ISLAND (MEW)** | Owner, 25 December: do this when new areas start. Once the player has caught the original 150 (MEW not counted), OAK either gives a ticket to FARAWAY ISLAND or offers another way to meet MEW; which one is still open. FireRed has no FARAWAY ISLAND map (it's from Emerald), so it would be a new area. Settle first: one save can only get two of the three KANTO starters without trading, so 150 can't be reached alone yet |
 | **Silph Co. rooftop** | Owner, 17 December: PIKACHU and JIGGLYPUFF to talk to, lots of SMASH BROS. references (the 11F worker already complains about the noise) |
 | **Battle Island and secret boss** | From the original roadmap. Waiting on ideas |
 
