@@ -2,7 +2,7 @@ Route11_EastEntrance_1F_MapScripts::
 	.byte 0
 
 Route11_EastEntrance_1F_EventScript_TopGuard::
-	msgbox Route11_EastEntrance_1F_Text_ManInLavenderRatesNames, MSGBOX_NPC
+	msgbox Route11_EastEntrance_1F_Text_ManInCeruleanRatesNames, MSGBOX_NPC
 	end
 
 Route11_EastEntrance_1F_EventScript_BottomGuard::

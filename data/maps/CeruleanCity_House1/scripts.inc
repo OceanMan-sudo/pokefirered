@@ -1,87 +1,63 @@
 CeruleanCity_House1_MapScripts::
 	.byte 0
 
-CeruleanCity_House1_EventScript_BadgeGuy::
+@ The NAME RATER, moved here from LavenderTown_House2 (owner, 26 December); the badge man is in the Battle House
+CeruleanCity_House1_EventScript_NameRater::
 	lock
 	faceplayer
-	msgbox CeruleanCity_House1_Text_BadgesHaveAmazingSecrets
-	message CeruleanCity_House1_Text_DescribeWhichBadge
-	waitmessage
-	setvar VAR_0x8004, LISTMENU_BADGES
-	special ListMenu
+	msgbox CeruleanCity_House1_Text_WantMeToRateNicknames, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, CeruleanCity_House1_EventScript_ChooseMon
+	goto_if_eq VAR_RESULT, NO, CeruleanCity_House1_EventScript_DontRateNickname
+	end
+
+CeruleanCity_House1_EventScript_ChooseMon::
+	msgbox CeruleanCity_House1_Text_CritiqueWhichMonsNickname
+	special ChoosePartyMon
 	waitstate
-	switch VAR_RESULT
-	case 0, CeruleanCity_House1_EventScript_DescribeBoulderBadge
-	case 1, CeruleanCity_House1_EventScript_DescribeCascadeBadge
-	case 2, CeruleanCity_House1_EventScript_DescribeThunderBadge
-	case 3, CeruleanCity_House1_EventScript_DescribeRainbowBadge
-	case 4, CeruleanCity_House1_EventScript_DescribeSoulBadge
-	case 5, CeruleanCity_House1_EventScript_DescribeMarshBadge
-	case 6, CeruleanCity_House1_EventScript_DescribeVolcanoBadge
-	case 7, CeruleanCity_House1_EventScript_DescribeEarthBadge
-	case 8, CeruleanCity_House1_EventScript_StopDescribingBadges
-	case 127, CeruleanCity_House1_EventScript_StopDescribingBadges
+	goto_if_lt VAR_0x8004, PARTY_SIZE, CeruleanCity_House1_EventScript_CheckCanRateMon
+	goto_if_ge VAR_0x8004, PARTY_SIZE, CeruleanCity_House1_EventScript_DontRateNickname
 	end
 
-CeruleanCity_House1_EventScript_DescribeAnotherBadge::
-	message CeruleanCity_House1_Text_DescribeWhichBadge
-	waitmessage
-	special ReturnToListMenu
-	waitstate
-	switch VAR_RESULT
-	case 0, CeruleanCity_House1_EventScript_DescribeBoulderBadge
-	case 1, CeruleanCity_House1_EventScript_DescribeCascadeBadge
-	case 2, CeruleanCity_House1_EventScript_DescribeThunderBadge
-	case 3, CeruleanCity_House1_EventScript_DescribeRainbowBadge
-	case 4, CeruleanCity_House1_EventScript_DescribeSoulBadge
-	case 5, CeruleanCity_House1_EventScript_DescribeMarshBadge
-	case 6, CeruleanCity_House1_EventScript_DescribeVolcanoBadge
-	case 7, CeruleanCity_House1_EventScript_DescribeEarthBadge
-	case 8, CeruleanCity_House1_EventScript_StopDescribingBadges
-	case 127, CeruleanCity_House1_EventScript_StopDescribingBadges
+CeruleanCity_House1_EventScript_DontRateNickname::
+	msgbox CeruleanCity_House1_Text_ISeeComeVisitAgain
+	release
 	end
 
-CeruleanCity_House1_EventScript_DescribeBoulderBadge::
-	msgbox CeruleanCity_House1_Text_AttackStatFlash
-	goto CeruleanCity_House1_EventScript_DescribeAnotherBadge
+CeruleanCity_House1_EventScript_CheckCanRateMon::
+	specialvar VAR_RESULT, GetPartyMonSpecies
+	goto_if_eq VAR_RESULT, SPECIES_EGG, CeruleanCity_House1_EventScript_CantNicknameEgg
+	special BufferMonNickname
+	special IsMonOTIDNotPlayers
+	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_House1_EventScript_CantNicknameTradeMon
+	specialvar VAR_RESULT, IsMonOTNameNotPlayers
+	special BufferMonNickname
+	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_House1_EventScript_CantNicknameTradeMon
+	msgbox CeruleanCity_House1_Text_GiveItANicerName, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, CeruleanCity_House1_EventScript_ChooseNewNickname
+	goto_if_eq VAR_RESULT, NO, CeruleanCity_House1_EventScript_DontRateNickname
 	end
 
-CeruleanCity_House1_EventScript_DescribeCascadeBadge::
-	msgbox CeruleanCity_House1_Text_ObeyLv30Cut
-	goto CeruleanCity_House1_EventScript_DescribeAnotherBadge
+CeruleanCity_House1_EventScript_CantNicknameEgg::
+	msgbox CeruleanCity_House1_Text_ThatIsMerelyAnEgg
+	release
 	end
 
-CeruleanCity_House1_EventScript_DescribeThunderBadge::
-	msgbox CeruleanCity_House1_Text_SpeedStatFly
-	goto CeruleanCity_House1_EventScript_DescribeAnotherBadge
+CeruleanCity_House1_EventScript_CantNicknameTradeMon::
+	msgbox CeruleanCity_House1_Text_TrulyImpeccableName
+	release
 	end
 
-CeruleanCity_House1_EventScript_DescribeRainbowBadge::
-	msgbox CeruleanCity_House1_Text_ObeyLv50Strength
-	goto CeruleanCity_House1_EventScript_DescribeAnotherBadge
+CeruleanCity_House1_EventScript_ChooseNewNickname::
+	msgbox CeruleanCity_House1_Text_WhatShallNewNicknameBe
+	call EventScript_ChangePokemonNickname
+	specialvar VAR_RESULT, NameRaterWasNicknameChanged
+	special BufferMonNickname
+	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_House1_EventScript_ChoseNewNickname
+	msgbox CeruleanCity_House1_Text_FromNowOnShallBeKnownAsSameName
+	release
 	end
 
-CeruleanCity_House1_EventScript_DescribeSoulBadge::
-	msgbox CeruleanCity_House1_Text_DefenseStatSurf
-	goto CeruleanCity_House1_EventScript_DescribeAnotherBadge
-	end
-
-CeruleanCity_House1_EventScript_DescribeMarshBadge::
-	msgbox CeruleanCity_House1_Text_ObeyLv70RockSmash
-	goto CeruleanCity_House1_EventScript_DescribeAnotherBadge
-	end
-
-CeruleanCity_House1_EventScript_DescribeVolcanoBadge::
-	msgbox CeruleanCity_House1_Text_SpStatsWaterfall
-	goto CeruleanCity_House1_EventScript_DescribeAnotherBadge
-	end
-
-CeruleanCity_House1_EventScript_DescribeEarthBadge::
-	msgbox CeruleanCity_House1_Text_AllMonsWillObeyYou
-	goto CeruleanCity_House1_EventScript_DescribeAnotherBadge
-	end
-
-CeruleanCity_House1_EventScript_StopDescribingBadges::
-	msgbox CeruleanCity_House1_Text_ComeVisitAnytime
+CeruleanCity_House1_EventScript_ChoseNewNickname::
+	msgbox CeruleanCity_House1_Text_FromNowOnShallBeKnownAsName
 	release
 	end

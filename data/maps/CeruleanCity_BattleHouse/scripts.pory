@@ -155,3 +155,91 @@ text GalePostBattle {
 text GaleNotEnoughMons {
     format("You'll need two POKéMON to jam with me in a double battle!")
 }
+
+# The man who explains the BADGES, moved from CeruleanCity_House1 with the same script (owner, 26 December); text in text.inc
+raw `
+CeruleanCity_BattleHouse_EventScript_BadgeGuy::
+	lock
+	faceplayer
+	msgbox CeruleanCity_BattleHouse_Text_BadgesHaveAmazingSecrets
+	message CeruleanCity_BattleHouse_Text_DescribeWhichBadge
+	waitmessage
+	setvar VAR_0x8004, LISTMENU_BADGES
+	special ListMenu
+	waitstate
+	switch VAR_RESULT
+	case 0, CeruleanCity_BattleHouse_EventScript_DescribeBoulderBadge
+	case 1, CeruleanCity_BattleHouse_EventScript_DescribeCascadeBadge
+	case 2, CeruleanCity_BattleHouse_EventScript_DescribeThunderBadge
+	case 3, CeruleanCity_BattleHouse_EventScript_DescribeRainbowBadge
+	case 4, CeruleanCity_BattleHouse_EventScript_DescribeSoulBadge
+	case 5, CeruleanCity_BattleHouse_EventScript_DescribeMarshBadge
+	case 6, CeruleanCity_BattleHouse_EventScript_DescribeVolcanoBadge
+	case 7, CeruleanCity_BattleHouse_EventScript_DescribeEarthBadge
+	case 8, CeruleanCity_BattleHouse_EventScript_StopDescribingBadges
+	case 127, CeruleanCity_BattleHouse_EventScript_StopDescribingBadges
+	end
+
+CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge::
+	message CeruleanCity_BattleHouse_Text_DescribeWhichBadge
+	waitmessage
+	special ReturnToListMenu
+	waitstate
+	switch VAR_RESULT
+	case 0, CeruleanCity_BattleHouse_EventScript_DescribeBoulderBadge
+	case 1, CeruleanCity_BattleHouse_EventScript_DescribeCascadeBadge
+	case 2, CeruleanCity_BattleHouse_EventScript_DescribeThunderBadge
+	case 3, CeruleanCity_BattleHouse_EventScript_DescribeRainbowBadge
+	case 4, CeruleanCity_BattleHouse_EventScript_DescribeSoulBadge
+	case 5, CeruleanCity_BattleHouse_EventScript_DescribeMarshBadge
+	case 6, CeruleanCity_BattleHouse_EventScript_DescribeVolcanoBadge
+	case 7, CeruleanCity_BattleHouse_EventScript_DescribeEarthBadge
+	case 8, CeruleanCity_BattleHouse_EventScript_StopDescribingBadges
+	case 127, CeruleanCity_BattleHouse_EventScript_StopDescribingBadges
+	end
+
+CeruleanCity_BattleHouse_EventScript_DescribeBoulderBadge::
+	msgbox CeruleanCity_BattleHouse_Text_AttackStatFlash
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+	end
+
+CeruleanCity_BattleHouse_EventScript_DescribeCascadeBadge::
+	msgbox CeruleanCity_BattleHouse_Text_ObeyLv30Cut
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+	end
+
+CeruleanCity_BattleHouse_EventScript_DescribeThunderBadge::
+	msgbox CeruleanCity_BattleHouse_Text_SpeedStatFly
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+	end
+
+CeruleanCity_BattleHouse_EventScript_DescribeRainbowBadge::
+	msgbox CeruleanCity_BattleHouse_Text_ObeyLv50Strength
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+	end
+
+CeruleanCity_BattleHouse_EventScript_DescribeSoulBadge::
+	msgbox CeruleanCity_BattleHouse_Text_DefenseStatSurf
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+	end
+
+CeruleanCity_BattleHouse_EventScript_DescribeMarshBadge::
+	msgbox CeruleanCity_BattleHouse_Text_ObeyLv70RockSmash
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+	end
+
+CeruleanCity_BattleHouse_EventScript_DescribeVolcanoBadge::
+	msgbox CeruleanCity_BattleHouse_Text_SpStatsWaterfall
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+	end
+
+CeruleanCity_BattleHouse_EventScript_DescribeEarthBadge::
+	msgbox CeruleanCity_BattleHouse_Text_AllMonsWillObeyYou
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+	end
+
+CeruleanCity_BattleHouse_EventScript_StopDescribingBadges::
+	msgbox CeruleanCity_BattleHouse_Text_ComeVisitAnytime
+	release
+	end
+`

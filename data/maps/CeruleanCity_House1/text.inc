@@ -1,72 +1,46 @@
-CeruleanCity_House1_Text_BadgesHaveAmazingSecrets::
-    .string "Only skilled TRAINERS can collect\n"
-    .string "POKéMON BADGES.\p"
-    .string "I see you have at least one.\p"
-    .string "Those BADGES have amazing secrets,\n"
-    .string "did you know?$"
+CeruleanCity_House1_Text_WantMeToRateNicknames::
+    .string "Hello, hello!\n"
+    .string "I am the official NAME RATER!\p"
+    .string "Want me to rate the nicknames of\n"
+    .string "your POKéMON?$"
 
-CeruleanCity_House1_Text_DescribeWhichBadge::
-    .string "Now then…\p"
-    .string "Which of the eight BADGES should\n"
-    .string "I describe?$"
+CeruleanCity_House1_Text_CritiqueWhichMonsNickname::
+    .string "Which POKéMON's nickname should\n"
+    .string "I critique?$"
 
-CeruleanCity_House1_Text_ComeVisitAnytime::
-    .string "Come visit me anytime you wish.$"
+CeruleanCity_House1_Text_GiveItANicerName::
+    .string "{STR_VAR_1}, is it?\n"
+    .string "That is a decent nickname!\p"
+    .string "But, would you like me to give it\n"
+    .string "a nicer name?\p"
+    .string "How about it?$"
 
-CeruleanCity_House1_Text_AttackStatFlash::
-    .string "The ATTACK stat of all your\n"
-    .string "POKéMON increases a little bit.\p"
-    .string "It also lets you use the move\n"
-    .string "FLASH outside of battle.$"
+CeruleanCity_House1_Text_WhatShallNewNicknameBe::
+    .string "Ah, good. Then, what shall the new\n"
+    .string "nickname be?$"
 
-CeruleanCity_House1_Text_ObeyLv30Cut::
-    .string "POKéMON up to Lv. 30 will obey\n"
-    .string "you.\p"
-    .string "That includes even outsiders you\n"
-    .string "obtain in trades.\p"
-    .string "POKéMON of higher levels will\n"
-    .string "be unruly in battle, however.\p"
-    .string "It also lets you use the move\n"
-    .string "CUT outside of battle.$"
+CeruleanCity_House1_Text_FromNowOnShallBeKnownAsName::
+    .string "Done! From now on, this POKéMON\n"
+    .string "shall be known as {STR_VAR_1}!\p"
+    .string "It is a better name than before!\n"
+    .string "How fortunate for you!$"
 
-CeruleanCity_House1_Text_SpeedStatFly::
-    .string "The SPEED stat of all your\n"
-    .string "POKéMON increases a little bit.\p"
-    .string "It also lets you use the move\n"
-    .string "FLY outside of battle.$"
+CeruleanCity_House1_Text_ISeeComeVisitAgain::
+    .string "I see.\n"
+    .string "Do come visit again.$"
 
-CeruleanCity_House1_Text_ObeyLv50Strength::
-    .string "POKéMON up to Lv. 50 will obey\n"
-    .string "you.\p"
-    .string "That includes even outsiders you\n"
-    .string "obtain in trades.\p"
-    .string "POKéMON of higher levels will\n"
-    .string "be unruly in battle, however.\p"
-    .string "It also lets you use the move\n"
-    .string "STRENGTH outside of battle.$"
+CeruleanCity_House1_Text_FromNowOnShallBeKnownAsSameName::
+    .string "Done! From now on, this POKéMON\n"
+    .string "shall be known as {STR_VAR_1}!\p"
+    .string "It looks no different from before,\n"
+    .string "and yet, this is vastly superior!\p"
+    .string "How fortunate for you!$"
 
-CeruleanCity_House1_Text_DefenseStatSurf::
-    .string "The DEFENSE stat of all your\n"
-    .string "POKéMON increases a little bit.\p"
-    .string "It also lets you use the move\n"
-    .string "SURF outside of battle.$"
+CeruleanCity_House1_Text_TrulyImpeccableName::
+    .string "{STR_VAR_1}, is it?\n"
+    .string "That is a truly impeccable name!\p"
+    .string "Take good care of {STR_VAR_1}!$"
 
-CeruleanCity_House1_Text_ObeyLv70RockSmash::
-    .string "POKéMON up to Lv. 70 will obey\n"
-    .string "you.\p"
-    .string "That includes even outsiders you\n"
-    .string "obtain in trades.\p"
-    .string "POKéMON of higher levels will\n"
-    .string "be unruly in battle, however.\p"
-    .string "It also lets you use the move\n"
-    .string "ROCK SMASH outside of battle.$"
-
-CeruleanCity_House1_Text_SpStatsWaterfall::
-    .string "The SP. ATK and SP. DEF stats of\n"
-    .string "all your POKéMON rise a little bit.\p"
-    .string "It also lets you use the move\n"
-    .string "WATERFALL outside of battle.$"
-
-CeruleanCity_House1_Text_AllMonsWillObeyYou::
-    .string "All POKéMON will obey you!$"
-
+CeruleanCity_House1_Text_ThatIsMerelyAnEgg::
+    .string "Now, now.\n"
+    .string "That is merely an EGG!$"

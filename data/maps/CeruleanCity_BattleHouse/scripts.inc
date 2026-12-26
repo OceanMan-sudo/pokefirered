@@ -207,6 +207,177 @@ CeruleanCity_BattleHouse_EventScript_Gale::
 	end
 
 
+# 160 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 161 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_BadgeGuy::
+# 162 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	lock
+# 163 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	faceplayer
+# 164 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_BadgesHaveAmazingSecrets
+# 165 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	message CeruleanCity_BattleHouse_Text_DescribeWhichBadge
+# 166 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	waitmessage
+# 167 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	setvar VAR_0x8004, LISTMENU_BADGES
+# 168 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	special ListMenu
+# 169 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	waitstate
+# 170 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	switch VAR_RESULT
+# 171 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 0, CeruleanCity_BattleHouse_EventScript_DescribeBoulderBadge
+# 172 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 1, CeruleanCity_BattleHouse_EventScript_DescribeCascadeBadge
+# 173 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 2, CeruleanCity_BattleHouse_EventScript_DescribeThunderBadge
+# 174 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 3, CeruleanCity_BattleHouse_EventScript_DescribeRainbowBadge
+# 175 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 4, CeruleanCity_BattleHouse_EventScript_DescribeSoulBadge
+# 176 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 5, CeruleanCity_BattleHouse_EventScript_DescribeMarshBadge
+# 177 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 6, CeruleanCity_BattleHouse_EventScript_DescribeVolcanoBadge
+# 178 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 7, CeruleanCity_BattleHouse_EventScript_DescribeEarthBadge
+# 179 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 8, CeruleanCity_BattleHouse_EventScript_StopDescribingBadges
+# 180 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 127, CeruleanCity_BattleHouse_EventScript_StopDescribingBadges
+# 181 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 182 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 183 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge::
+# 184 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	message CeruleanCity_BattleHouse_Text_DescribeWhichBadge
+# 185 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	waitmessage
+# 186 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	special ReturnToListMenu
+# 187 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	waitstate
+# 188 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	switch VAR_RESULT
+# 189 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 0, CeruleanCity_BattleHouse_EventScript_DescribeBoulderBadge
+# 190 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 1, CeruleanCity_BattleHouse_EventScript_DescribeCascadeBadge
+# 191 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 2, CeruleanCity_BattleHouse_EventScript_DescribeThunderBadge
+# 192 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 3, CeruleanCity_BattleHouse_EventScript_DescribeRainbowBadge
+# 193 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 4, CeruleanCity_BattleHouse_EventScript_DescribeSoulBadge
+# 194 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 5, CeruleanCity_BattleHouse_EventScript_DescribeMarshBadge
+# 195 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 6, CeruleanCity_BattleHouse_EventScript_DescribeVolcanoBadge
+# 196 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 7, CeruleanCity_BattleHouse_EventScript_DescribeEarthBadge
+# 197 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 8, CeruleanCity_BattleHouse_EventScript_StopDescribingBadges
+# 198 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	case 127, CeruleanCity_BattleHouse_EventScript_StopDescribingBadges
+# 199 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 200 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 201 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_DescribeBoulderBadge::
+# 202 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_AttackStatFlash
+# 203 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+# 204 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 205 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 206 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_DescribeCascadeBadge::
+# 207 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_ObeyLv30Cut
+# 208 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+# 209 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 210 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 211 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_DescribeThunderBadge::
+# 212 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_SpeedStatFly
+# 213 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+# 214 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 215 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 216 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_DescribeRainbowBadge::
+# 217 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_ObeyLv50Strength
+# 218 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+# 219 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 220 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 221 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_DescribeSoulBadge::
+# 222 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_DefenseStatSurf
+# 223 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+# 224 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 225 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 226 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_DescribeMarshBadge::
+# 227 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_ObeyLv70RockSmash
+# 228 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+# 229 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 230 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 231 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_DescribeVolcanoBadge::
+# 232 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_SpStatsWaterfall
+# 233 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+# 234 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 235 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 236 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_DescribeEarthBadge::
+# 237 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_AllMonsWillObeyYou
+# 238 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	goto CeruleanCity_BattleHouse_EventScript_DescribeAnotherBadge
+# 239 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+# 240 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+
+# 241 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+CeruleanCity_BattleHouse_EventScript_StopDescribingBadges::
+# 242 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	msgbox CeruleanCity_BattleHouse_Text_ComeVisitAnytime
+# 243 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	release
+# 244 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
+	end
+
 CeruleanCityBattleHouseClerk_Text_0:
 # 39 "data/maps/CeruleanCity_BattleHouse/scripts.pory"
 	.string "Thank you for battling with us today!\n"
