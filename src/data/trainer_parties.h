@@ -763,7 +763,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassJanice[] = {
     {
         .iv = 0,
         .lvl = 12,
-        .species = SPECIES_VULPIX,
+        .species = SPECIES_NIDORAN_F,
     },
     {
         .iv = 0,
@@ -835,6 +835,11 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassMiriam[] = {
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_LassIris[] = {
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_TEDDIURSA,
+    },
     {
         .iv = 0,
         .lvl = 14,
@@ -7547,7 +7552,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassJanice2[] = {
     {
         .iv = 0,
         .lvl = 23,
-        .species = SPECIES_VULPIX,
+        .species = SPECIES_NIDORINA,
     },
     {
         .iv = 0,
@@ -7560,7 +7565,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LassJanice3[] = {
     {
         .iv = 60,
         .lvl = 40,
-        .species = SPECIES_NINETALES,
+        .species = SPECIES_NIDOQUEEN,
     },
     {
         .iv = 60,

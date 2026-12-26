@@ -63,7 +63,7 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 
 Added by the owner as reminders; each needs its plan agreed before building.
 
-- [ ] **JESSIE & JAMES** first fight at Mt. Moon, another on the S.S. ANNE (today they're first fought at the Rocket Hideout B4F gate, then the ROOST CAFE and Silph Co. 11F)
+- [ ] **JESSIE & JAMES** first fight at Mt. Moon ([plan and dialogue](docs/owner_notes/2026-12-25_mt_moon_jessie_james.md), waiting for approval), another on the S.S. ANNE (today they're first fought at the Rocket Hideout B4F gate, then the ROOST CAFE and Silph Co. 11F)
 - [ ] **BUTCH and CASSIDY earlier:** BUTCH replaces the Nugget Bridge ROCKET (Route 24, `Route24_EventScript_Rocket`); CASSIDY replaces the ROCKET at the Cerulean dig house
 - [x] **TVs:** every TV that can be read in Kanto has its own lines (25 December; the last six were Viridian's SPEARY house, Vermilion's PIDGEY letter house, Lavender's three houses and the Route 16 FLY house). The Sevii Islands have no TVs, and upstairs TVs are blocked by their consoles. `CeladonCity_House1`'s TV keeps the stock line: the Rocket chief stands in front of it and never leaves (no flag, even after the Rockets are beaten), so the owner chose to skip it. **Format for every TV (owner, 25 December):** the scene, then "…It's a X!" as the last box, with the genre in lower case unless it has a proper noun. No "There's a show on TV." opener. The existing TVs were changed to this 25 December; exceptions (owner): the player's house and the Celadon Dept. Store games stay as they were, and the Cerulean horror movie ends "…Goodness! This is some sort of horror movie!"
 - [ ] **Route 9:** add the anime's SANDSHREW character, as in Yellow

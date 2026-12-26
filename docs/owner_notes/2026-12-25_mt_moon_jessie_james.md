@@ -1,0 +1,41 @@
+# JESSIE & JAMES's first fight (Mt. Moon 1F)
+
+Status: **plan and dialogue draft, waiting for the owner's approval (25 December 2026). Nothing is in the game.**
+
+Owner: triggers as the player enters Mt. Moon; same motto as before GIOVANNI (Silph Co. 11F); similar event: they walk up, talk, battle.
+
+## Scene
+
+1. The player enters at (18, 37). Step trigger on row 34, x 17-19 (the corridor is three wide).
+2. "!", then "Prepare for trouble!" / "And make it double!" and JESSIE and JAMES walk down the corridor from out of sight; the motto; MEOWTH joins. They block row 33.
+3. New lines, then a double battle. MEOWTH then leads them out past the player through the entrance.
+4. Fewer than two usable POKéMON: no battle, they stay and block; the player can leave to catch another (Route 4's POKéMON CENTER is outside). After losing, they're still there and talking starts the battle.
+5. Never plays on a save that has reached CERULEAN CITY (the owner's Champion save).
+
+## Files
+
+- Copy `RocketTrio...` in `data/maps/SilphCo_11F/scripts.inc` (`LOCALID_JESSIE` passed to the battle, BUG-22). The motto texts can be shared.
+- Mt. Moon 1F has no pink people, so JESSIE's palette is safe there; JAMES uses the one special slot; MEOWTH is blue.
+- One new trainer (761 of 768 used) with class ROCKET_DUO, one new flag for "met".
+
+## Team (Claude's draft)
+
+EKANS 14 (Bite, Poison Sting, Wrap, Glare), KOFFING 14 (Sludge, Smog, Tackle, Poison Gas), MEOWTH 12 (Fake Out, Pay Day, Scratch, Growl). No items. MEOWTH is 13 at Silph Co., 14 at the cafe and 15 after the Champion, so 12 keeps the joke.
+
+## Dialogue (after the motto)
+
+- JESSIE: Well, well. A little twerp, wandering in all alone.
+- JAMES: This cave is closed, kid! TEAM ROCKET is busy digging up fossils!
+- MEOWTH: JAMES! You ain't supposed to tell people that!
+- JAMES: …Oops.
+- JESSIE: Now you know too much, twerp. Hand over your POKéMON!
+- MEOWTH (battle starts): This'll be easy!
+- Defeat: We lost to a kid?!
+- JESSIE: Beaten by a twerp?! JAMES, this is all your fault!
+- JAMES: Why is it always MY fault?!
+- MEOWTH: Quit arguing and run!
+- Together: Looks like TEAM ROCKET's blasting off for the very first time!
+- Not enough POKéMON: JESSIE: Only one POKéMON? That's just sad. / JAMES: Come back with two, so we can steal them both!
+- Talking to them again: JESSIE: Back again, twerp? This cave is still closed!
+
+Later scenes need no changes: JAMES's "You again?!" (Game Corner) and JESSIE's "losing to the same twerp twice" (Rocket Hideout) now have a first meeting behind them.
