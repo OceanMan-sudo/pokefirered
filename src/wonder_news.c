@@ -29,11 +29,11 @@ void WonderNews_SetReward(u32 newsType)
         break;
     case WONDER_NEWS_RECV_FRIEND:
     case WONDER_NEWS_RECV_WIRELESS:
-        // Random berry between ITEM_RAZZ_BERRY and ITEM_NOMEL_BERRY
-        data->berry = (Random() % 15) + ITEM_TO_BERRY(ITEM_RAZZ_BERRY);
+        // Random berry between ITEM_YACHE_BERRY and ITEM_KASIB_BERRY
+        data->berry = (Random() % 15) + ITEM_TO_BERRY(ITEM_YACHE_BERRY);
         break;
     case WONDER_NEWS_SENT:
-        // Random berry between ITEM_CHERI_BERRY and ITEM_IAPAPA_BERRY
+        // Random berry between ITEM_CHERI_BERRY and ITEM_RINDO_BERRY
         data->berry = (Random() % 15) + ITEM_TO_BERRY(ITEM_CHERI_BERRY);
         break;
     }

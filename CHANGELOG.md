@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Type damage reduction berries (26 December, owner approved, [notes](docs/owner_notes/2026-12-26_resist_berries.md)):** 18 berries, one per type, each halving one super-effective hit (CHILAN: any NORMAL hit). They replace the 14 berries with no use and WIKI, MAGO, AGUAV and IAPAPA; the Vermilion Berry House no longer sells those four. *Not yet tested.*
 - **Champion lines in four towns (26 December, owner approved):** the Cerulean YOUNGSTER at (34, 22), the Saffron POKéMON CENTER YOUNGSTER, and the Fuchsia and Cinnabar POKéMON CENTER COOLTRAINERS♀ have a new line after the Champion. Played in an emulator. *Not yet tested.*
 - **TOXIC ORB in the Safari Zone (26 December, owner's request):** the item ball in the West area at (16, 27) holds it instead of a MAX POTION. A save that already picked up that ball can't get it. The owner trusts item spots without a test.
 - **BUTCH & CASSIDY rematch (26 December, owner's request, [notes](docs/owner_notes/2026-12-12_butch_cassidy.md#rematch-after-the-champion-owner-26-december-2026)):** after the Champion they are on the Route 18 gatehouse's second floor, plotting to rob the prize counter: double battle, six POKéMON at 57–59, again each time you leave and come back. Played in an emulator. *Not yet tested.*

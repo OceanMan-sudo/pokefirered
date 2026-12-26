@@ -31,8 +31,8 @@
 
 ## Suggested and not yet answered
 
-- **Type damage reduction berries: next, before the Joyful GAME CORNER** (owner's idea, 26 December). Plan proposed, three questions open, build nothing until he approves ([notes](docs/owner_notes/2026-12-26_resist_berries.md)).
-- **Joyful GAME CORNER** (Two Island): after the berries. The one-player proposal and prizes are not approved; talk it through with him first and build nothing before that ([notes](docs/owner_notes/2026-12-26_joyful_game_corner.md)).
+- **Type damage reduction berries:** built 26 December, to test. Still to plan with him: the house that sells them on the post-game islands, and later whether trainers hold them ([notes](docs/owner_notes/2026-12-26_resist_berries.md)).
+- **Joyful GAME CORNER** (Two Island): **next**, now the berries are in. The one-player proposal and prizes are not approved; talk it through with him first and build nothing before that ([notes](docs/owner_notes/2026-12-26_joyful_game_corner.md)).
 - **`.gitattributes`: add `*.pory text eol=lf`.** On 25 December five `.pory` files showed as locally changed on the owner's computer and blocked `git pull`, probably only line endings (`.pory` is the one script type without the rule). He was given a `git stash push` of those five files; if he had real edits, they are in that stash. Offered 25 December.
 - **More lights on the ground at night:** Cycling Road's lamps are in and tested (25 December). Which other places should get them? Claude's suggestions: light from POKéMON CENTER, MART and Game Corner doors (no new art), then lamp posts in Celadon, Saffron and Vermilion that he places in Porymap ([notes](docs/owner_notes/2026-12-25_lamp_lights.md)).
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.

@@ -1,22 +1,36 @@
 # Type damage reduction berries
 
-**State: owner's idea, 26 December 2026; the plan below is Claude's proposal and not approved. Nothing is built.** He wants these in before the [Joyful GAME CORNER](2026-12-26_joyful_game_corner.md), so its berry prizes are worth winning.
+**State: the berries are built (owner approved the swaps, 26 December 2026), not yet tested in a battle by him.** Still open: the house that sells them and whether trainers hold them.
 
-## Proposal
-- **18 berries**, one per type (FAIRY included): halve one super-effective hit of that type, then are used up. CHILAN (Normal) works on any Normal hit. No effect behind a SUBSTITUTE or on fixed damage.
-- **Slots, without enlarging the BERRY POUCH** (43 slots, all taken by the 43 berries):
-  - 14 with no use: RAZZ, BLUK, NANAB, WEPEAR, PINAP, CORNN, MAGOST, RABUTA, NOMEL, SPELON, PAMTRE, WATMEL, DURIN, BELUE.
-  - 4 near-duplicates: WIKI, MAGO, AGUAV, IAPAPA (same as FIGY: 1/8 HP, may confuse). FIGY stays.
-  - ENIGMA BERRY is left alone (special code throughout battles and trading).
-- **Old berries in his save** turn into the new berry in the same slot, bag or held.
-- **Icons:** all 18 exist in rh-hideout/pokeemerald-expansion (`graphics/items/icons/<name>_berry.png`, 24x24, 8-bit: convert to 4-bit). Credit in CREDITS.md.
+## Owner's decisions (26 December 2026)
+1. The 14 useless berries and the four FIGY copies are replaced (table below).
+2. **Sold in a new house on the post-game Sevii Islands**, not in Vermilion. Not designed yet: island, look, lines and price are open (Claude's price: 500 each, already set as the item price).
+3. **Trainers holding them: to be discussed later.** Give none until then.
 
-## Where the code goes
-- One new hold effect with the type as its parameter. Damage: next to `ApplySolidRock` in `Cmd_typecalc` (`src/battle_script_commands.c`), plus the other type/damage paths (`Cmd_typecalc2`). Eating and message: a script like `BattleScript_FocusSashActivates`.
-- Data: `items.json`, `src/berry.c`, `item_icon_table.h`, `item_type_order.h`.
-- References to the old berries: hidden items (Routes 4, 7, 10, 14, 25, Berry Forest, Five/Six/Seven Island), Berry Forest's IAPAPA gift, Vermilion Berry House, PICKUP's 1% items (`sPickupItems`), `battle_tower.c`, prizes in `dodrio_berry_picking.c` and `pokemon_jump.c`, `wonder_news.c`.
+## What they do
+Halve one super-effective hit of their type, then are used up; shown after "used MOVE!" and before the attack ("X's OCCA BERRY weakened the attack!"). CHILAN works on any NORMAL hit. No effect behind a SUBSTITUTE, on set damage (SEISMIC TOSS, SONICBOOM), or on STRUGGLE. Multi-hit moves: first hit only. The trainer AI doesn't take them into account.
 
-## Questions for the owner
-1. The 14 + 4 swap?
-2. Where sold and price (Claude: Vermilion Berry House, in place of the four removed, 500 each)?
-3. Should any trainers hold them (Claude: not in this round)?
+| Berry | Type | Was | | Berry | Type | Was |
+|---|---|---|---|---|---|---|
+| OCCA | Fire | WIKI | | PAYAPA | Psychic | CORNN |
+| PASSHO | Water | MAGO | | TANGA | Bug | MAGOST |
+| WACAN | Electric | AGUAV | | CHARTI | Rock | RABUTA |
+| RINDO | Grass | IAPAPA | | KASIB | Ghost | NOMEL |
+| YACHE | Ice | RAZZ | | HABAN | Dragon | SPELON |
+| CHOPLE | Fighting | BLUK | | COLBUR | Dark | PAMTRE |
+| KEBIA | Poison | NANAB | | BABIRI | Steel | WATMEL |
+| SHUCA | Ground | WEPEAR | | CHILAN | Normal | DURIN |
+| COBA | Flying | PINAP | | ROSELI | Fairy | BELUE |
+
+Same item numbers, so old berries in a save (bag or held) become the new ones.
+
+## Where they are now
+- **Hidden:** YACHE Route 4, CHOPLE Route 25, KEBIA Route 10, SHUCA Route 7, COBA Route 14; all five also in Berry Forest (they come back there) and on Islands 5-7. A spot already picked up in a save stays empty (except the ones that come back).
+- **PICKUP (1% each, last five):** HABAN, COLBUR, BABIRI, CHILAN, ROSELI.
+- **LOSTELLE's thank-you** in Berry Forest: PAYAPA (was IAPAPA; Claude's pick, since she was scared by a HYPNO).
+- **Not obtainable yet:** OCCA, PASSHO, WACAN, RINDO, TANGA, CHARTI, KASIB (only as prizes in the two Joyful GAME CORNER games, which can't be played alone yet).
+- Vermilion Berry House now sells CHERI, FIGY, ORAN; its girl's line says FIGY BERRY.
+- The unused Battle Tower item list uses FIGY in place of the four copies.
+
+## Checks (Claude, 26 December)
+The built ROM's own damage code was run for all 18 berries plus: neutral hit, other type, resisted by a second type, immune, SUBSTITUTE, STRUGGLE, 4x hit, 1 damage. All as described. The message and eating animation were not watched in a battle.

@@ -784,11 +784,11 @@ static const struct PickupItem sPickupItems[] =
     { ITEM_PP_UP, 85 },
     { ITEM_RARE_CANDY, 90 },
     { ITEM_NUGGET, 95 },
-    { ITEM_SPELON_BERRY, 96 },
-    { ITEM_PAMTRE_BERRY, 97 },
-    { ITEM_WATMEL_BERRY, 98 },
-    { ITEM_DURIN_BERRY, 99 },
-    { ITEM_BELUE_BERRY, 1 },
+    { ITEM_HABAN_BERRY, 96 },
+    { ITEM_COLBUR_BERRY, 97 },
+    { ITEM_BABIRI_BERRY, 98 },
+    { ITEM_CHILAN_BERRY, 99 },
+    { ITEM_ROSELI_BERRY, 1 },
 
 };
 
@@ -1747,9 +1747,34 @@ static bool8 ShouldHoldOnWithItem(u8 holdEffect, u8 param)
     return FALSE;
 }
 
+// Type damage reduction berries: halve one super effective hit of their type (CHILAN: any Normal hit).
+// Not used behind a substitute, by Struggle (no type) or by set damage (adjustsetdamage).
+static bool8 TryResistBerry(u8 holdEffect, u8 berryType)
+{
+    u8 moveType;
+
+    if (holdEffect != HOLD_EFFECT_RESIST_BERRY
+     || gCurrentMove == MOVE_STRUGGLE
+     || (gMoveResultFlags & MOVE_RESULT_NO_EFFECT)
+     || (gBattleMons[gBattlerTarget].status2 & STATUS2_SUBSTITUTE))
+        return FALSE;
+
+    GET_MOVE_TYPE(gCurrentMove, moveType);
+    if (moveType != berryType)
+        return FALSE;
+    if (moveType != TYPE_NORMAL && !(gMoveResultFlags & MOVE_RESULT_SUPER_EFFECTIVE))
+        return FALSE;
+
+    gBattleMoveDamage /= 2;
+    if (gBattleMoveDamage == 0)
+        gBattleMoveDamage = 1;
+    return TRUE;
+}
+
 static void Cmd_adjustnormaldamage(void)
 {
     u8 holdEffect, param;
+    bool8 ateResistBerry;
 
     ApplyRandomDmgMultiplier();
 
@@ -1765,6 +1790,7 @@ static void Cmd_adjustnormaldamage(void)
     }
 
     gPotentialItemEffectBattler = gBattlerTarget;
+    ateResistBerry = TryResistBerry(holdEffect, param);
 
     if (!TryActivateSturdy() && ShouldHoldOnWithItem(holdEffect, param))
     {
@@ -1787,6 +1813,14 @@ static void Cmd_adjustnormaldamage(void)
         }
     }
     gBattlescriptCurrInstr++;
+
+    if (ateResistBerry)
+    {
+        gLastUsedItem = gBattleMons[gBattlerTarget].item;
+        RecordItemEffectBattle(gBattlerTarget, holdEffect);
+        BattleScriptPushCursor();
+        gBattlescriptCurrInstr = BattleScript_ResistBerryActivates;
+    }
 }
 
 // The same as adjustnormaldamage except it doesn't check for false swipe move effect.

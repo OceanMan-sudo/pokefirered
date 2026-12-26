@@ -81,6 +81,7 @@
 #define HOLD_EFFECT_FAIRY_POWER    77
 #define HOLD_EFFECT_FLAME_ORB      78
 #define HOLD_EFFECT_TOXIC_ORB      79
+#define HOLD_EFFECT_RESIST_BERRY   80 // param: the type it weakens
 
 #define IS_CHOICE_HOLD_EFFECT(holdEffect) ((holdEffect) == HOLD_EFFECT_CHOICE_BAND || (holdEffect) == HOLD_EFFECT_CHOICE_SPECS || (holdEffect) == HOLD_EFFECT_CHOICE_SCARF)
 

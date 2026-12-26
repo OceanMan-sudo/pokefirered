@@ -4687,6 +4687,14 @@ BattleScript_FocusSashActivates::
 	removeitem BS_TARGET
 	return
 
+@ Type damage reduction berries: eaten after "used MOVE!" and before the attack animation
+BattleScript_ResistBerryActivates::
+	playanimation BS_TARGET, B_ANIM_HELD_ITEM_EFFECT
+	printstring STRINGID_BERRYWEAKENEDATTACK
+	waitmessage B_WAIT_TIME_LONG
+	removeitem BS_TARGET
+	return
+
 BattleScript_LifeOrbHurts::
 	orword gHitMarker, HITMARKER_IGNORE_SUBSTITUTE | HITMARKER_PASSIVE_DAMAGE
 	healthbarupdate BS_ATTACKER

@@ -71,42 +71,34 @@ VermillionBerryHouse_Mart::
 # 44 "data/maps/VermillionCity_BerryHouse/scripts.pory"
     .2byte ITEM_FIGY_BERRY
 # 45 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_WIKI_BERRY
-# 46 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_MAGO_BERRY
-# 47 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_AGUAV_BERRY
-# 48 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-    .2byte ITEM_IAPAPA_BERRY
-# 49 "data/maps/VermillionCity_BerryHouse/scripts.pory"
     .2byte ITEM_ORAN_BERRY
-# 50 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 46 "data/maps/VermillionCity_BerryHouse/scripts.pory"
     .2byte ITEM_NONE
-# 51 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 47 "data/maps/VermillionCity_BerryHouse/scripts.pory"
     release
-# 52 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 48 "data/maps/VermillionCity_BerryHouse/scripts.pory"
     end
 
 VermillionBerryHouse_Skiploom::
-# 57 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 53 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	lock
-# 58 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 54 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	faceplayer
-# 59 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 55 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	playmoncry SPECIES_SKIPLOOM, CRY_MODE_NORMAL
-# 60 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 56 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	msgbox VermillionBerryHouse_Skiploom_Text_0
-# 61 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 57 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	waitmoncry
-# 62 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 58 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	release
 	end
 
 
 VermillionBerryHouse_LittleGirl_Text_0:
 # 6 "data/maps/VermillionCity_BerryHouse/scripts.pory"
-	.string "I gave my POKéMON an IAPAPA BERRY\n"
-	.string "to hold, but it ended up getting\l"
+	.string "I gave my POKéMON a FIGY BERRY to\n"
+	.string "hold, but it ended up getting\l"
 	.string "confused after eating the berry!$"
 
 VermillionBerryHouse_Nidoran_Text_0:
@@ -130,5 +122,5 @@ VermillionBerrySister_Text_1:
 	.string "Please come again!$"
 
 VermillionBerryHouse_Skiploom_Text_0:
-# 60 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+# 56 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	.string "SKIPLOOM: Skip-loom!$"

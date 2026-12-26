@@ -3,7 +3,7 @@ mapscripts VermillionCity_BerryHouse_MapScripts{}
 script VermillionBerryHouse_LittleGirl {
     lock
     faceplayer
-    msgbox(format("I gave my POKéMON an IAPAPA BERRY to hold, but it ended up getting confused after eating the berry!"))
+    msgbox(format("I gave my POKéMON a FIGY BERRY to hold, but it ended up getting confused after eating the berry!"))
     release
     end
 }
@@ -42,10 +42,6 @@ raw `
 VermillionBerryHouse_Mart::
     .2byte ITEM_CHERI_BERRY
     .2byte ITEM_FIGY_BERRY
-    .2byte ITEM_WIKI_BERRY
-    .2byte ITEM_MAGO_BERRY
-    .2byte ITEM_AGUAV_BERRY
-    .2byte ITEM_IAPAPA_BERRY
     .2byte ITEM_ORAN_BERRY
     .2byte ITEM_NONE
     release

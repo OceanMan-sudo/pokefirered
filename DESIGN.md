@@ -158,7 +158,7 @@ Pokémon with Sturdy as their first ability: Sudowoodo, Pineco, Forretress, Shuc
 - Enemy trainers never use items, including gym leaders and the League.
 - By default you cannot use your Bag in trainer battles either (see [Rules and settings](#rules-and-settings)).
 - **Quick escape** (below).
-- **Berries work as soon as HP drops** (8 December): ORAN, SITRUS, the FIGY-type berries (FIGY, WIKI, MAGO, AGUAV, IAPAPA) and the pinch berries (LIECHI, GANLON, SALAC, PETAYA, APICOT, LANSAT, STARF) are eaten right after the move that brings HP low enough, as in later games, instead of waiting for the end of the turn. They still work at the end of the turn for HP lost other ways (poison, weather, Leech Seed). After a move that misses or has no effect, the healing berries wait for the end of the turn.
+- **Berries work as soon as HP drops** (8 December): ORAN, SITRUS, FIGY and the pinch berries (LIECHI, GANLON, SALAC, PETAYA, APICOT, LANSAT, STARF) are eaten right after the move that brings HP low enough, as in later games, instead of waiting for the end of the turn. They still work at the end of the turn for HP lost other ways (poison, weather, Leech Seed). After a move that misses or has no effect, the healing berries wait for the end of the turn.
 
 ### Quick escape
 Hold **B** as a wild Pokémon slides in. "Wild ___ appeared!" shows with **Try to escape?** and a Yes/No box that starts on **Yes**. Pressing B again, or choosing No, starts the battle normally.
@@ -441,6 +441,7 @@ Where they are given out is decided area by area in the Kanto pass.
 
 ### Other item changes (1 December 2026)
 
+- **Type damage reduction berries** (26 December): 18 berries, one per type, each halving one super-effective hit of its type (CHILAN: any NORMAL hit), then used up ([list and places](docs/owner_notes/2026-12-26_resist_berries.md)).
 - **EV-lowering berries** (POMEG, KELPSY, QUALOT, HONDEW, GREPA, TAMATO): lower one EV by 10 and raise friendship. Sold at the Celadon Vitamin House for 300 each (6 December).
 - **QUICK BALL**: 5x catch rate on the first turn of a battle, normal afterwards. 1000. Icon and throw sprite from the owner's sheets.
 - **DIVE BALL** (19 December): 3x catch rate on any POKéMON met while you are surfing (this includes fishing from the water, but not from the shore); 1x otherwise. Its description and the Celadon Poké Ball shop man say so.
@@ -458,7 +459,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Celadon Vitamin House, second seller (11, 6) | Pomeg, Kelpsy, Qualot, Hondew, Grepa, Tamato Berries (300 each; from the start) |
 | Celadon Poké Ball shop | Poké, Great, Ultra, Quick (1000, 6 December), Nest, Net, Dive, Timer, Repeat and Luxury (3000, last; 6 December) Balls |
 | Pewter Berry House | Cheri, Chesto, Pecha, Rawst, Aspear, Leppa, Oran, Persim Berries |
-| Vermilion Berry House | Figy, Wiki, Mago, Aguav, Iapapa, Oran Berries |
+| Vermilion Berry House | Cheri, Figy, Oran Berries |
 | Celadon Berry House | Sitrus, Lum, Leppa Berries; Liechi, Ganlon, Salac, Petaya, Apicot, Lansat, Starf Berries (2000 each, 6 December) |
 | Route 8, MOO MOO MEADOWS BEAUTY | MooMoo Milk: ¥500 each or a dozen for ¥5000 (after the MILTANK quest) |
 

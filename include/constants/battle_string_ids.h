@@ -406,7 +406,9 @@
 #define STRINGID_PKMNPOISONEDBYITEM         405
 #define STRINGID_MOLTRESSUN                 406
 
-#define BATTLESTRINGS_COUNT     407
+#define STRINGID_BERRYWEAKENEDATTACK 407
+
+#define BATTLESTRINGS_COUNT     408
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,

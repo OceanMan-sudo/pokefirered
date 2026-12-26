@@ -25,24 +25,24 @@ static const u8 sBerryDescriptionPart1_Sitrus[] = _("オレンとは きょう�
 static const u8 sBerryDescriptionPart2_Sitrus[] = _("おおきくて あじも ととのっている.");
 static const u8 sBerryDescriptionPart1_Figy[] = _("たべられた あとのような かたちの なかには");
 static const u8 sBerryDescriptionPart2_Figy[] = _("からい せいぶんが つまっている.");
-static const u8 sBerryDescriptionPart1_Wiki[] = _("まわりに ついている イボイボは ポケモンが");
-static const u8 sBerryDescriptionPart2_Wiki[] = _("もちやすいように できたと いわれている.");
-static const u8 sBerryDescriptionPart1_Mago[] = _("おおきく なれば なるほど みが まがる.");
-static const u8 sBerryDescriptionPart2_Mago[] = _("まがるほど あまくて おいしい.");
-static const u8 sBerryDescriptionPart1_Aguav[] = _("ちいさい サイズの はなで しかも ひかりを");
-static const u8 sBerryDescriptionPart2_Aguav[] = _("ひつようと しない めずらしい きのみ.");
-static const u8 sBerryDescriptionPart1_Iapapa[] = _("とても おおきな すっぱい きのみ.");
-static const u8 sBerryDescriptionPart2_Iapapa[] = _("そだてるには みじかくても 1にち かかる.");
-static const u8 sBerryDescriptionPart1_Razz[] = _("あかい みは たべると ちょっぴり からい.");
-static const u8 sBerryDescriptionPart2_Razz[] = _("そだつのが はやく 4じかんで みを つける");
-static const u8 sBerryDescriptionPart1_Bluk[] = _("そとがわは あおいいろだが たべると");
-static const u8 sBerryDescriptionPart2_Bluk[] = _("くちの なかが まっくろに なる.");
-static const u8 sBerryDescriptionPart1_Nanab[] = _("せかいで 7ばんめに はっけん されたので");
-static const u8 sBerryDescriptionPart2_Nanab[] = _("ナナという せつが ゆうりょく. あまい.");
-static const u8 sBerryDescriptionPart1_Wepear[] = _("ちいさな しろい はなが さく. にがさと");
-static const u8 sBerryDescriptionPart2_Wepear[] = _("すっぱさが まざりあった びみょうな あじ.");
-static const u8 sBerryDescriptionPart1_Pinap[] = _("かぜに よわく さむさにも よわい.");
-static const u8 sBerryDescriptionPart2_Pinap[] = _("みの なかが からく そとがわが すっぱい.");
+static const u8 sBerryDescriptionPart1_Occa[] = _("まわりに ついている イボイボは ポケモンが");
+static const u8 sBerryDescriptionPart2_Occa[] = _("もちやすいように できたと いわれている.");
+static const u8 sBerryDescriptionPart1_Passho[] = _("おおきく なれば なるほど みが まがる.");
+static const u8 sBerryDescriptionPart2_Passho[] = _("まがるほど あまくて おいしい.");
+static const u8 sBerryDescriptionPart1_Wacan[] = _("ちいさい サイズの はなで しかも ひかりを");
+static const u8 sBerryDescriptionPart2_Wacan[] = _("ひつようと しない めずらしい きのみ.");
+static const u8 sBerryDescriptionPart1_Rindo[] = _("とても おおきな すっぱい きのみ.");
+static const u8 sBerryDescriptionPart2_Rindo[] = _("そだてるには みじかくても 1にち かかる.");
+static const u8 sBerryDescriptionPart1_Yache[] = _("あかい みは たべると ちょっぴり からい.");
+static const u8 sBerryDescriptionPart2_Yache[] = _("そだつのが はやく 4じかんで みを つける");
+static const u8 sBerryDescriptionPart1_Chople[] = _("そとがわは あおいいろだが たべると");
+static const u8 sBerryDescriptionPart2_Chople[] = _("くちの なかが まっくろに なる.");
+static const u8 sBerryDescriptionPart1_Kebia[] = _("せかいで 7ばんめに はっけん されたので");
+static const u8 sBerryDescriptionPart2_Kebia[] = _("ナナという せつが ゆうりょく. あまい.");
+static const u8 sBerryDescriptionPart1_Shuca[] = _("ちいさな しろい はなが さく. にがさと");
+static const u8 sBerryDescriptionPart2_Shuca[] = _("すっぱさが まざりあった びみょうな あじ.");
+static const u8 sBerryDescriptionPart1_Coba[] = _("かぜに よわく さむさにも よわい.");
+static const u8 sBerryDescriptionPart2_Coba[] = _("みの なかが からく そとがわが すっぱい.");
 static const u8 sBerryDescriptionPart1_Pomeg[] = _("どんなに みずを あげても えいようが");
 static const u8 sBerryDescriptionPart2_Pomeg[] = _("あっても 6つの み しか つけない.");
 static const u8 sBerryDescriptionPart1_Kelpsy[] = _("ねっこの ような かたちの めずらしい");
@@ -55,24 +55,24 @@ static const u8 sBerryDescriptionPart1_Grepa[] = _("やわらかさと まるい
 static const u8 sBerryDescriptionPart2_Grepa[] = _("そうぞうが できないほど すっぱい.");
 static const u8 sBerryDescriptionPart1_Tamato[] = _("くちびるが まがって しまうほど からい.");
 static const u8 sBerryDescriptionPart2_Tamato[] = _("そだてるにも じかんが かかる.");
-static const u8 sBerryDescriptionPart1_Cornn[] = _("おおむかしから はえていた. たくさん");
-static const u8 sBerryDescriptionPart2_Cornn[] = _("うえないと みが つかないときも ある.");
-static const u8 sBerryDescriptionPart1_Magost[] = _("とても あじの バランスが よいと");
-static const u8 sBerryDescriptionPart2_Magost[] = _("ひょうばんの きのみ.");
-static const u8 sBerryDescriptionPart1_Rabuta[] = _("たくさんの けが はえている めずらしい");
-static const u8 sBerryDescriptionPart2_Rabuta[] = _("しゅるい. かなり にがい.");
-static const u8 sBerryDescriptionPart1_Nomel[] = _("かなり すっぱい. 1くち たべると");
-static const u8 sBerryDescriptionPart2_Nomel[] = _("3にちかん ほかの あじが しなくなる.");
-static const u8 sBerryDescriptionPart1_Spelon[] = _("まっかになった みは とてつもなく からい.");
-static const u8 sBerryDescriptionPart2_Spelon[] = _("イボからも からい せいぶんが でている.");
-static const u8 sBerryDescriptionPart1_Pamtre[] = _("どこからともなく うみを ただよってくる.");
-static const u8 sBerryDescriptionPart2_Pamtre[] = _("せかいの どこかで そだっている らしい.");
-static const u8 sBerryDescriptionPart1_Watmel[] = _("とても おおきく 50センチを こえるものも");
-static const u8 sBerryDescriptionPart2_Watmel[] = _("はっけん された. ものすごく あまい.");
-static const u8 sBerryDescriptionPart1_Durin[] = _("みただけで にがい. あまりにも にがいので");
-static const u8 sBerryDescriptionPart2_Durin[] = _("そのままで たべたひとは だれもいない.");
-static const u8 sBerryDescriptionPart1_Belue[] = _("つるつるとして おいしそうだが とてつもなく");
-static const u8 sBerryDescriptionPart2_Belue[] = _("すっぱい. そだてるにも じかんが かかる.");
+static const u8 sBerryDescriptionPart1_Payapa[] = _("おおむかしから はえていた. たくさん");
+static const u8 sBerryDescriptionPart2_Payapa[] = _("うえないと みが つかないときも ある.");
+static const u8 sBerryDescriptionPart1_Tanga[] = _("とても あじの バランスが よいと");
+static const u8 sBerryDescriptionPart2_Tanga[] = _("ひょうばんの きのみ.");
+static const u8 sBerryDescriptionPart1_Charti[] = _("たくさんの けが はえている めずらしい");
+static const u8 sBerryDescriptionPart2_Charti[] = _("しゅるい. かなり にがい.");
+static const u8 sBerryDescriptionPart1_Kasib[] = _("かなり すっぱい. 1くち たべると");
+static const u8 sBerryDescriptionPart2_Kasib[] = _("3にちかん ほかの あじが しなくなる.");
+static const u8 sBerryDescriptionPart1_Haban[] = _("まっかになった みは とてつもなく からい.");
+static const u8 sBerryDescriptionPart2_Haban[] = _("イボからも からい せいぶんが でている.");
+static const u8 sBerryDescriptionPart1_Colbur[] = _("どこからともなく うみを ただよってくる.");
+static const u8 sBerryDescriptionPart2_Colbur[] = _("せかいの どこかで そだっている らしい.");
+static const u8 sBerryDescriptionPart1_Babiri[] = _("とても おおきく 50センチを こえるものも");
+static const u8 sBerryDescriptionPart2_Babiri[] = _("はっけん された. ものすごく あまい.");
+static const u8 sBerryDescriptionPart1_Chilan[] = _("みただけで にがい. あまりにも にがいので");
+static const u8 sBerryDescriptionPart2_Chilan[] = _("そのままで たべたひとは だれもいない.");
+static const u8 sBerryDescriptionPart1_Roseli[] = _("つるつるとして おいしそうだが とてつもなく");
+static const u8 sBerryDescriptionPart2_Roseli[] = _("すっぱい. そだてるにも じかんが かかる.");
 static const u8 sBerryDescriptionPart1_Liechi[] = _("なぞのタネ. チイラのみには うみの");
 static const u8 sBerryDescriptionPart2_Liechi[] = _("ちからが やどるという うわさが ある.");
 static const u8 sBerryDescriptionPart1_Ganlon[] = _("なぞのタネ. リュガのみには りくの");
@@ -289,15 +289,15 @@ const struct Berry gBerries[] = {
             .smoothness = 25
         },
 
-    [ITEM_WIKI_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_OCCA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("WIKI"),
+            .name = _("OCCA"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 115,
             .maxYield = 3,
             .minYield = 2,
-            .description1 = sBerryDescriptionPart1_Wiki,
-            .description2 = sBerryDescriptionPart2_Wiki,
+            .description1 = sBerryDescriptionPart1_Occa,
+            .description2 = sBerryDescriptionPart2_Occa,
             .stageDuration = 6,
             .spicy = 0,
             .dry = 10,
@@ -307,15 +307,15 @@ const struct Berry gBerries[] = {
             .smoothness = 25
         },
 
-    [ITEM_MAGO_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_PASSHO_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("MAGO"),
+            .name = _("PASSHO"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 126,
             .maxYield = 3,
             .minYield = 2,
-            .description1 = sBerryDescriptionPart1_Mago,
-            .description2 = sBerryDescriptionPart2_Mago,
+            .description1 = sBerryDescriptionPart1_Passho,
+            .description2 = sBerryDescriptionPart2_Passho,
             .stageDuration = 6,
             .spicy = 0,
             .dry = 0,
@@ -325,15 +325,15 @@ const struct Berry gBerries[] = {
             .smoothness = 25
         },
 
-    [ITEM_AGUAV_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_WACAN_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("AGUAV"),
+            .name = _("WACAN"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 64,
             .maxYield = 3,
             .minYield = 2,
-            .description1 = sBerryDescriptionPart1_Aguav,
-            .description2 = sBerryDescriptionPart2_Aguav,
+            .description1 = sBerryDescriptionPart1_Wacan,
+            .description2 = sBerryDescriptionPart2_Wacan,
             .stageDuration = 6,
             .spicy = 0,
             .dry = 0,
@@ -343,15 +343,15 @@ const struct Berry gBerries[] = {
             .smoothness = 25
         },
 
-    [ITEM_IAPAPA_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_RINDO_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("IAPAPA"),
+            .name = _("RINDO"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 223,
             .maxYield = 3,
             .minYield = 2,
-            .description1 = sBerryDescriptionPart1_Iapapa,
-            .description2 = sBerryDescriptionPart2_Iapapa,
+            .description1 = sBerryDescriptionPart1_Rindo,
+            .description2 = sBerryDescriptionPart2_Rindo,
             .stageDuration = 6,
             .spicy = 0,
             .dry = 0,
@@ -361,15 +361,15 @@ const struct Berry gBerries[] = {
             .smoothness = 25
         },
 
-    [ITEM_RAZZ_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_YACHE_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("RAZZ"),
+            .name = _("YACHE"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .size = 120,
             .maxYield = 6,
             .minYield = 3,
-            .description1 = sBerryDescriptionPart1_Razz,
-            .description2 = sBerryDescriptionPart2_Razz,
+            .description1 = sBerryDescriptionPart1_Yache,
+            .description2 = sBerryDescriptionPart2_Yache,
             .stageDuration = 1,
             .spicy = 10,
             .dry = 10,
@@ -379,15 +379,15 @@ const struct Berry gBerries[] = {
             .smoothness = 20
         },
 
-    [ITEM_BLUK_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_CHOPLE_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("BLUK"),
+            .name = _("CHOPLE"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 108,
             .maxYield = 6,
             .minYield = 3,
-            .description1 = sBerryDescriptionPart1_Bluk,
-            .description2 = sBerryDescriptionPart2_Bluk,
+            .description1 = sBerryDescriptionPart1_Chople,
+            .description2 = sBerryDescriptionPart2_Chople,
             .stageDuration = 1,
             .spicy = 0,
             .dry = 10,
@@ -397,15 +397,15 @@ const struct Berry gBerries[] = {
             .smoothness = 20
         },
 
-    [ITEM_NANAB_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_KEBIA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("NANAB"),
+            .name = _("KEBIA"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .size = 77,
             .maxYield = 6,
             .minYield = 3,
-            .description1 = sBerryDescriptionPart1_Nanab,
-            .description2 = sBerryDescriptionPart2_Nanab,
+            .description1 = sBerryDescriptionPart1_Kebia,
+            .description2 = sBerryDescriptionPart2_Kebia,
             .stageDuration = 1,
             .spicy = 0,
             .dry = 0,
@@ -415,15 +415,15 @@ const struct Berry gBerries[] = {
             .smoothness = 20
         },
 
-    [ITEM_WEPEAR_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_SHUCA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("WEPEAR"),
+            .name = _("SHUCA"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 74,
             .maxYield = 6,
             .minYield = 3,
-            .description1 = sBerryDescriptionPart1_Wepear,
-            .description2 = sBerryDescriptionPart2_Wepear,
+            .description1 = sBerryDescriptionPart1_Shuca,
+            .description2 = sBerryDescriptionPart2_Shuca,
             .stageDuration = 1,
             .spicy = 0,
             .dry = 0,
@@ -433,15 +433,15 @@ const struct Berry gBerries[] = {
             .smoothness = 20
         },
 
-    [ITEM_PINAP_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_COBA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("PINAP"),
+            .name = _("COBA"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 80,
             .maxYield = 6,
             .minYield = 3,
-            .description1 = sBerryDescriptionPart1_Pinap,
-            .description2 = sBerryDescriptionPart2_Pinap,
+            .description1 = sBerryDescriptionPart1_Coba,
+            .description2 = sBerryDescriptionPart2_Coba,
             .stageDuration = 1,
             .spicy = 10,
             .dry = 0,
@@ -559,15 +559,15 @@ const struct Berry gBerries[] = {
             .smoothness = 30
         },
 
-    [ITEM_CORNN_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_PAYAPA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("CORNN"),
+            .name = _("PAYAPA"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 75,
             .maxYield = 4,
             .minYield = 2,
-            .description1 = sBerryDescriptionPart1_Cornn,
-            .description2 = sBerryDescriptionPart2_Cornn,
+            .description1 = sBerryDescriptionPart1_Payapa,
+            .description2 = sBerryDescriptionPart2_Payapa,
             .stageDuration = 6,
             .spicy = 0,
             .dry = 20,
@@ -577,15 +577,15 @@ const struct Berry gBerries[] = {
             .smoothness = 30
         },
 
-    [ITEM_MAGOST_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_TANGA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("MAGOST"),
+            .name = _("TANGA"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 140,
             .maxYield = 4,
             .minYield = 2,
-            .description1 = sBerryDescriptionPart1_Magost,
-            .description2 = sBerryDescriptionPart2_Magost,
+            .description1 = sBerryDescriptionPart1_Tanga,
+            .description2 = sBerryDescriptionPart2_Tanga,
             .stageDuration = 6,
             .spicy = 0,
             .dry = 0,
@@ -595,15 +595,15 @@ const struct Berry gBerries[] = {
             .smoothness = 30
         },
 
-    [ITEM_RABUTA_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_CHARTI_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("RABUTA"),
+            .name = _("CHARTI"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 226,
             .maxYield = 4,
             .minYield = 2,
-            .description1 = sBerryDescriptionPart1_Rabuta,
-            .description2 = sBerryDescriptionPart2_Rabuta,
+            .description1 = sBerryDescriptionPart1_Charti,
+            .description2 = sBerryDescriptionPart2_Charti,
             .stageDuration = 6,
             .spicy = 0,
             .dry = 0,
@@ -613,15 +613,15 @@ const struct Berry gBerries[] = {
             .smoothness = 30
         },
 
-    [ITEM_NOMEL_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_KASIB_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("NOMEL"),
+            .name = _("KASIB"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 285,
             .maxYield = 4,
             .minYield = 2,
-            .description1 = sBerryDescriptionPart1_Nomel,
-            .description2 = sBerryDescriptionPart2_Nomel,
+            .description1 = sBerryDescriptionPart1_Kasib,
+            .description2 = sBerryDescriptionPart2_Kasib,
             .stageDuration = 6,
             .spicy = 10,
             .dry = 0,
@@ -631,15 +631,15 @@ const struct Berry gBerries[] = {
             .smoothness = 30
         },
 
-    [ITEM_SPELON_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_HABAN_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("SPELON"),
+            .name = _("HABAN"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 133,
             .maxYield = 2,
             .minYield = 1,
-            .description1 = sBerryDescriptionPart1_Spelon,
-            .description2 = sBerryDescriptionPart2_Spelon,
+            .description1 = sBerryDescriptionPart1_Haban,
+            .description2 = sBerryDescriptionPart2_Haban,
             .stageDuration = 18,
             .spicy = 40,
             .dry = 10,
@@ -649,15 +649,15 @@ const struct Berry gBerries[] = {
             .smoothness = 70
         },
 
-    [ITEM_PAMTRE_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_COLBUR_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("PAMTRE"),
+            .name = _("COLBUR"),
             .firmness = BERRY_FIRMNESS_VERY_SOFT,
             .size = 244,
             .maxYield = 2,
             .minYield = 1,
-            .description1 = sBerryDescriptionPart1_Pamtre,
-            .description2 = sBerryDescriptionPart2_Pamtre,
+            .description1 = sBerryDescriptionPart1_Colbur,
+            .description2 = sBerryDescriptionPart2_Colbur,
             .stageDuration = 18,
             .spicy = 0,
             .dry = 40,
@@ -667,15 +667,15 @@ const struct Berry gBerries[] = {
             .smoothness = 70
         },
 
-    [ITEM_WATMEL_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_BABIRI_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("WATMEL"),
+            .name = _("BABIRI"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 250,
             .maxYield = 2,
             .minYield = 1,
-            .description1 = sBerryDescriptionPart1_Watmel,
-            .description2 = sBerryDescriptionPart2_Watmel,
+            .description1 = sBerryDescriptionPart1_Babiri,
+            .description2 = sBerryDescriptionPart2_Babiri,
             .stageDuration = 18,
             .spicy = 0,
             .dry = 0,
@@ -685,15 +685,15 @@ const struct Berry gBerries[] = {
             .smoothness = 70
         },
 
-    [ITEM_DURIN_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_CHILAN_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("DURIN"),
+            .name = _("CHILAN"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 280,
             .maxYield = 2,
             .minYield = 1,
-            .description1 = sBerryDescriptionPart1_Durin,
-            .description2 = sBerryDescriptionPart2_Durin,
+            .description1 = sBerryDescriptionPart1_Chilan,
+            .description2 = sBerryDescriptionPart2_Chilan,
             .stageDuration = 18,
             .spicy = 0,
             .dry = 0,
@@ -703,15 +703,15 @@ const struct Berry gBerries[] = {
             .smoothness = 70
         },
 
-    [ITEM_BELUE_BERRY - FIRST_BERRY_INDEX] =
+    [ITEM_ROSELI_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("BELUE"),
+            .name = _("ROSELI"),
             .firmness = BERRY_FIRMNESS_VERY_SOFT,
             .size = 300,
             .maxYield = 2,
             .minYield = 1,
-            .description1 = sBerryDescriptionPart1_Belue,
-            .description2 = sBerryDescriptionPart2_Belue,
+            .description1 = sBerryDescriptionPart1_Roseli,
+            .description2 = sBerryDescriptionPart2_Roseli,
             .stageDuration = 18,
             .spicy = 10,
             .dry = 0,
@@ -879,30 +879,30 @@ const struct BerryCrushStats gBerryCrush_BerryData[] = {
     [ITEM_LUM_BERRY    - FIRST_BERRY_INDEX] = { 50,  30},
     [ITEM_SITRUS_BERRY - FIRST_BERRY_INDEX] = { 50,  30},
     [ITEM_FIGY_BERRY   - FIRST_BERRY_INDEX] = { 60,  50},
-    [ITEM_WIKI_BERRY   - FIRST_BERRY_INDEX] = { 60,  50},
-    [ITEM_MAGO_BERRY   - FIRST_BERRY_INDEX] = { 60,  50},
-    [ITEM_AGUAV_BERRY  - FIRST_BERRY_INDEX] = { 60,  50},
-    [ITEM_IAPAPA_BERRY - FIRST_BERRY_INDEX] = { 60,  50},
-    [ITEM_RAZZ_BERRY   - FIRST_BERRY_INDEX] = { 80,  70},
-    [ITEM_BLUK_BERRY   - FIRST_BERRY_INDEX] = { 80,  70},
-    [ITEM_NANAB_BERRY  - FIRST_BERRY_INDEX] = { 80,  70},
-    [ITEM_WEPEAR_BERRY - FIRST_BERRY_INDEX] = { 80,  70},
-    [ITEM_PINAP_BERRY  - FIRST_BERRY_INDEX] = { 80,  70},
+    [ITEM_OCCA_BERRY   - FIRST_BERRY_INDEX] = { 60,  50},
+    [ITEM_PASSHO_BERRY   - FIRST_BERRY_INDEX] = { 60,  50},
+    [ITEM_WACAN_BERRY  - FIRST_BERRY_INDEX] = { 60,  50},
+    [ITEM_RINDO_BERRY - FIRST_BERRY_INDEX] = { 60,  50},
+    [ITEM_YACHE_BERRY   - FIRST_BERRY_INDEX] = { 80,  70},
+    [ITEM_CHOPLE_BERRY   - FIRST_BERRY_INDEX] = { 80,  70},
+    [ITEM_KEBIA_BERRY  - FIRST_BERRY_INDEX] = { 80,  70},
+    [ITEM_SHUCA_BERRY - FIRST_BERRY_INDEX] = { 80,  70},
+    [ITEM_COBA_BERRY  - FIRST_BERRY_INDEX] = { 80,  70},
     [ITEM_POMEG_BERRY  - FIRST_BERRY_INDEX] = {100, 100},
     [ITEM_KELPSY_BERRY - FIRST_BERRY_INDEX] = {100, 100},
     [ITEM_QUALOT_BERRY - FIRST_BERRY_INDEX] = {100, 100},
     [ITEM_HONDEW_BERRY - FIRST_BERRY_INDEX] = {100, 100},
     [ITEM_GREPA_BERRY  - FIRST_BERRY_INDEX] = {100, 100},
     [ITEM_TAMATO_BERRY - FIRST_BERRY_INDEX] = {130, 150},
-    [ITEM_CORNN_BERRY  - FIRST_BERRY_INDEX] = {130, 150},
-    [ITEM_MAGOST_BERRY - FIRST_BERRY_INDEX] = {130, 150},
-    [ITEM_RABUTA_BERRY - FIRST_BERRY_INDEX] = {130, 150},
-    [ITEM_NOMEL_BERRY  - FIRST_BERRY_INDEX] = {130, 150},
-    [ITEM_SPELON_BERRY - FIRST_BERRY_INDEX] = {160, 250},
-    [ITEM_PAMTRE_BERRY - FIRST_BERRY_INDEX] = {160, 250},
-    [ITEM_WATMEL_BERRY - FIRST_BERRY_INDEX] = {160, 250},
-    [ITEM_DURIN_BERRY  - FIRST_BERRY_INDEX] = {160, 250},
-    [ITEM_BELUE_BERRY  - FIRST_BERRY_INDEX] = {160, 250},
+    [ITEM_PAYAPA_BERRY  - FIRST_BERRY_INDEX] = {130, 150},
+    [ITEM_TANGA_BERRY - FIRST_BERRY_INDEX] = {130, 150},
+    [ITEM_CHARTI_BERRY - FIRST_BERRY_INDEX] = {130, 150},
+    [ITEM_KASIB_BERRY  - FIRST_BERRY_INDEX] = {130, 150},
+    [ITEM_HABAN_BERRY - FIRST_BERRY_INDEX] = {160, 250},
+    [ITEM_COLBUR_BERRY - FIRST_BERRY_INDEX] = {160, 250},
+    [ITEM_BABIRI_BERRY - FIRST_BERRY_INDEX] = {160, 250},
+    [ITEM_CHILAN_BERRY  - FIRST_BERRY_INDEX] = {160, 250},
+    [ITEM_ROSELI_BERRY  - FIRST_BERRY_INDEX] = {160, 250},
     [ITEM_LIECHI_BERRY - FIRST_BERRY_INDEX] = {180, 500},
     [ITEM_GANLON_BERRY - FIRST_BERRY_INDEX] = {180, 500},
     [ITEM_SALAC_BERRY  - FIRST_BERRY_INDEX] = {180, 500},

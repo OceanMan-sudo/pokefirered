@@ -224,6 +224,7 @@ extern const u8 BattleScript_ItemHealHP_Ret[];
 extern const u8 BattleScript_SelectingNotAllowedMoveChoiceItem[];
 extern const u8 BattleScript_FocusBandActivates[];
 extern const u8 BattleScript_FocusSashActivates[];
+extern const u8 BattleScript_ResistBerryActivates[];
 extern const u8 BattleScript_LifeOrbHurts[];
 extern const u8 BattleScript_FlameOrbActivates[];
 extern const u8 BattleScript_ToxicOrbActivates[];
