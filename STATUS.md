@@ -24,6 +24,7 @@
 
 ## Waiting on the owner
 
+- **Route 9 ITEMFINDER scene** (his idea, 26 December): DAISY delivers it from Mom; plan and dialogue draft shown, waiting for his OK, nothing built ([plan](docs/owner_notes/2026-12-04_route9.md#itemfinder-from-mom-owners-idea-26-december-plan-waiting-for-his-approval-nothing-built)).
 - **Champion lines:** Pallet, Viridian and the gym guy are done and tested (26 December); none for Pewter or Routes 24 and 25 (owner). Gym leaders' lines come together after this pass ([TODO](TODO.md#owners-reminders-before-10-20-december)).
 - **NO GUARD** (PIDGEOT and MACHAMP families, second ability) and REGENERATOR on SLOWPOKE and SLOWBRO are in and built, waiting for his test. He is working on the Elite Four (23 December).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
