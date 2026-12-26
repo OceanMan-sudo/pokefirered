@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x12A` and up (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409B` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x12B` and up (0x12A taken 26 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409B` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
