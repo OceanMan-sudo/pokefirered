@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Champion lines in four towns (26 December, owner approved):** the Cerulean YOUNGSTER at (34, 22), the Saffron POKéMON CENTER YOUNGSTER, and the Fuchsia and Cinnabar POKéMON CENTER COOLTRAINERS♀ have a new line after the Champion. Played in an emulator. *Not yet tested.*
 - **TOXIC ORB in the Safari Zone (26 December, owner's request):** the item ball in the West area at (16, 27) holds it instead of a MAX POTION. A save that already picked up that ball can't get it. The owner trusts item spots without a test.
 - **BUTCH & CASSIDY rematch (26 December, owner's request, [notes](docs/owner_notes/2026-12-12_butch_cassidy.md#rematch-after-the-champion-owner-26-december-2026)):** after the Champion they are on the Route 18 gatehouse's second floor, plotting to rob the prize counter: double battle, six POKéMON at 57–59, again each time you leave and come back. Played in an emulator. *Not yet tested.*
 - **Route 20 PKMN RANGERS (26 December, owner's request):** PICNICKERS MISSY and IRENE are PKMN RANGERS (same trainer numbers 472, 473, 684 and 685, teams, levels and overworld sprite, which all female RANGERS use), rematches included. IRENE is on patrol instead of on vacation (first battle and rematch lines); MISSY's lines are unchanged. The class battles smarter (`AI_LEVEL_BOSS`, was simple) and pays more. Played in an emulator. *Not yet tested.*

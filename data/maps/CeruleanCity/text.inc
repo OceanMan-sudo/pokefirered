@@ -182,3 +182,7 @@ CeruleanCity_Text_GymSign::
     .string "LEADER: MISTY\l"
     .string "The Tomboyish Mermaid!$"
 
+CeruleanCity_Text_TrainerLifePaidOff::
+    .string "A TRAINER's life is tough, isn't it?\p"
+    .string "…Wait, you're the CHAMPION?!\p"
+    .string "I guess it paid off for one of us!$"

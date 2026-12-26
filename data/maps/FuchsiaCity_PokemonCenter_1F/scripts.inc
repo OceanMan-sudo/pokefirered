@@ -19,7 +19,12 @@ FuchsiaCity_PokemonCenter_1F_EventScript_Man::
 	end
 
 FuchsiaCity_PokemonCenter_1F_EventScript_CooltrainerF::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FuchsiaCity_PokemonCenter_1F_EventScript_CooltrainerFChampion
 	msgbox FuchsiaCity_PokemonCenter_1F_Text_PokemonLeagueWestOfViridian, MSGBOX_NPC
+	end
+
+FuchsiaCity_PokemonCenter_1F_EventScript_CooltrainerFChampion::
+	msgbox FuchsiaCity_PokemonCenter_1F_Text_ChampionKnowsTheWay, MSGBOX_NPC
 	end
 
 FuchsiaCity_PokemonCenter_1F_EventScript_Youngster::

@@ -23,11 +23,16 @@ SaffronCity_PokemonCenter_1F_EventScript_Woman::
 	end
 
 SaffronCity_PokemonCenter_1F_EventScript_Youngster::
+	goto_if_set FLAG_SYS_GAME_CLEAR, SaffronCity_PokemonCenter_1F_EventScript_YoungsterChampion
 	lock
 	faceplayer
 	goto_if_eq VAR_MAP_SCENE_SILPH_CO_11F, 1, SaffronCity_PokemonCenter_1F_EventScript_YoungsterRocketsGone
 	msgbox SaffronCity_PokemonCenter_1F_Text_GreatIfEliteFourCameBeatRockets
 	release
+	end
+
+SaffronCity_PokemonCenter_1F_EventScript_YoungsterChampion::
+	msgbox SaffronCity_PokemonCenter_1F_Text_YouStompedEliteFour, MSGBOX_NPC
 	end
 
 SaffronCity_PokemonCenter_1F_EventScript_YoungsterRocketsGone::

@@ -18,3 +18,9 @@ SaffronCity_PokemonCenter_1F_Text_TeamRocketTookOff::
     .string "We can go out safely again!\l"
     .string "That's great!$"
 
+SaffronCity_PokemonCenter_1F_Text_YouStompedEliteFour::
+    .string "I used to wish the ELITE FOUR\n"
+    .string "would come and stomp TEAM ROCKET.\p"
+    .string "But you stomped TEAM ROCKET, and\n"
+    .string "then you stomped the ELITE FOUR!\p"
+    .string "That's way better!$"

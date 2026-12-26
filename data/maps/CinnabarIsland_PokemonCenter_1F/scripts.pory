@@ -28,7 +28,12 @@ CinnabarIsland_PokemonCenter_1F_EventScript_Gentleman::
 	end
 
 CinnabarIsland_PokemonCenter_1F_EventScript_CooltrainerF::
+	goto_if_set FLAG_SYS_GAME_CLEAR, CinnabarIsland_PokemonCenter_1F_EventScript_CooltrainerFChampion
 	msgbox CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked, MSGBOX_NPC
+	end
+
+CinnabarIsland_PokemonCenter_1F_EventScript_CooltrainerFChampion::
+	msgbox CinnabarIsland_PokemonCenter_1F_Text_ChampionBeatQuiz, MSGBOX_NPC
 	end
 
 CinnabarIsland_PokemonCenter_1F_EventScript_Youngster::

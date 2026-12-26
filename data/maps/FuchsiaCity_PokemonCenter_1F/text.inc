@@ -16,3 +16,9 @@ FuchsiaCity_PokemonCenter_1F_Text_VisitSafariZoneForPokedex::
     .string "All sorts of rare POKéMON breed\n"
     .string "there.$"
 
+FuchsiaCity_PokemonCenter_1F_Text_ChampionKnowsTheWay::
+    .string "There's a narrow trail west of\n"
+    .string "VIRIDIAN CITY.\p"
+    .string "It goes to the POKéMON LEAGUE HQ…\p"
+    .string "Oh! You're the CHAMPION!\p"
+    .string "I guess you know the way.$"

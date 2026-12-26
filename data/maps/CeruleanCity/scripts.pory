@@ -258,7 +258,12 @@ CeruleanCity_EventScript_BaldingMan::
 	end
 
 CeruleanCity_EventScript_Youngster::
+	goto_if_set FLAG_SYS_GAME_CLEAR, CeruleanCity_EventScript_YoungsterChampion
 	msgbox CeruleanCity_Text_TrainerLifeIsToughIsntIt, MSGBOX_NPC
+	end
+
+CeruleanCity_EventScript_YoungsterChampion::
+	msgbox CeruleanCity_Text_TrainerLifePaidOff, MSGBOX_NPC
 	end
 
 CeruleanCity_EventScript_CeruleanCaveGuard::

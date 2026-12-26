@@ -519,250 +519,260 @@ CeruleanCity_EventScript_BaldingMan::
 # 260 "data/maps/CeruleanCity/scripts.pory"
 CeruleanCity_EventScript_Youngster::
 # 261 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_TrainerLifeIsToughIsntIt, MSGBOX_NPC
+	goto_if_set FLAG_SYS_GAME_CLEAR, CeruleanCity_EventScript_YoungsterChampion
 # 262 "data/maps/CeruleanCity/scripts.pory"
-	end
+	msgbox CeruleanCity_Text_TrainerLifeIsToughIsntIt, MSGBOX_NPC
 # 263 "data/maps/CeruleanCity/scripts.pory"
-
+	end
 # 264 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_CeruleanCaveGuard::
+
 # 265 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_ThisIsCeruleanCave, MSGBOX_NPC
+CeruleanCity_EventScript_YoungsterChampion::
 # 266 "data/maps/CeruleanCity/scripts.pory"
-	end
+	msgbox CeruleanCity_Text_TrainerLifePaidOff, MSGBOX_NPC
 # 267 "data/maps/CeruleanCity/scripts.pory"
-
+	end
 # 268 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_Woman::
+
 # 269 "data/maps/CeruleanCity/scripts.pory"
-	lock
+CeruleanCity_EventScript_CeruleanCaveGuard::
 # 270 "data/maps/CeruleanCity/scripts.pory"
-	faceplayer
+	msgbox CeruleanCity_Text_ThisIsCeruleanCave, MSGBOX_NPC
 # 271 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_WantBrightRedBicycle
+	end
 # 272 "data/maps/CeruleanCity/scripts.pory"
-	closemessage
+
 # 273 "data/maps/CeruleanCity/scripts.pory"
-	applymovement LOCALID_WOMAN, Common_Movement_FaceOriginalDirection
+CeruleanCity_EventScript_Woman::
 # 274 "data/maps/CeruleanCity/scripts.pory"
-	waitmovement 0
+	lock
 # 275 "data/maps/CeruleanCity/scripts.pory"
-	release
+	faceplayer
 # 276 "data/maps/CeruleanCity/scripts.pory"
-	end
+	msgbox CeruleanCity_Text_WantBrightRedBicycle
 # 277 "data/maps/CeruleanCity/scripts.pory"
-
+	closemessage
 # 278 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_Lass::
+	applymovement LOCALID_WOMAN, Common_Movement_FaceOriginalDirection
 # 279 "data/maps/CeruleanCity/scripts.pory"
-	lock
-# 280 "data/maps/CeruleanCity/scripts.pory"
-	random 3
-# 281 "data/maps/CeruleanCity/scripts.pory"
-	copyvar VAR_0x8008, VAR_RESULT
-# 282 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 0, CeruleanCity_EventScript_SlowbroCommand1
-# 283 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 1, CeruleanCity_EventScript_SlowbroCommand2
-# 284 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 2, CeruleanCity_EventScript_SlowbroCommand3
-# 285 "data/maps/CeruleanCity/scripts.pory"
-	waitmessage
-# 286 "data/maps/CeruleanCity/scripts.pory"
-	delay 40
-# 287 "data/maps/CeruleanCity/scripts.pory"
-	playse SE_PIN
-# 288 "data/maps/CeruleanCity/scripts.pory"
-	applymovement LOCALID_SLOWBRO, Common_Movement_QuestionMark
-# 289 "data/maps/CeruleanCity/scripts.pory"
 	waitmovement 0
-# 290 "data/maps/CeruleanCity/scripts.pory"
-	delay 30
-# 291 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 0, CeruleanCity_EventScript_SlowbroFailed1
-# 292 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 1, CeruleanCity_EventScript_SlowbroFailed2
-# 293 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 2, CeruleanCity_EventScript_SlowbroFailed3
-# 294 "data/maps/CeruleanCity/scripts.pory"
+# 280 "data/maps/CeruleanCity/scripts.pory"
 	release
-# 295 "data/maps/CeruleanCity/scripts.pory"
+# 281 "data/maps/CeruleanCity/scripts.pory"
 	end
-# 296 "data/maps/CeruleanCity/scripts.pory"
+# 282 "data/maps/CeruleanCity/scripts.pory"
 
-# 297 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroCommand1::
-# 298 "data/maps/CeruleanCity/scripts.pory"
-	message CeruleanCity_Text_SlowbroUseSonicboom
-# 299 "data/maps/CeruleanCity/scripts.pory"
-	return
-# 300 "data/maps/CeruleanCity/scripts.pory"
-
-# 301 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroCommand2::
-# 302 "data/maps/CeruleanCity/scripts.pory"
-	message CeruleanCity_Text_SlowbroPunch
-# 303 "data/maps/CeruleanCity/scripts.pory"
-	return
-# 304 "data/maps/CeruleanCity/scripts.pory"
-
-# 305 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroCommand3::
-# 306 "data/maps/CeruleanCity/scripts.pory"
-	message CeruleanCity_Text_SlowbroWithdraw
-# 307 "data/maps/CeruleanCity/scripts.pory"
-	return
-# 308 "data/maps/CeruleanCity/scripts.pory"
-
-# 309 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroFailed1::
-# 310 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_SlowbroPayAttention
-# 311 "data/maps/CeruleanCity/scripts.pory"
-	return
-# 312 "data/maps/CeruleanCity/scripts.pory"
-
-# 313 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroFailed2::
-# 314 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_NoYouBlewItAgain
-# 315 "data/maps/CeruleanCity/scripts.pory"
-	return
-# 316 "data/maps/CeruleanCity/scripts.pory"
-
-# 317 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroFailed3::
-# 318 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_HardToControlMonsObedience
-# 319 "data/maps/CeruleanCity/scripts.pory"
-	return
-# 320 "data/maps/CeruleanCity/scripts.pory"
-
-# 321 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_Slowbro::
-# 322 "data/maps/CeruleanCity/scripts.pory"
+# 283 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_Lass::
+# 284 "data/maps/CeruleanCity/scripts.pory"
 	lock
-# 323 "data/maps/CeruleanCity/scripts.pory"
-	random 4
-# 324 "data/maps/CeruleanCity/scripts.pory"
+# 285 "data/maps/CeruleanCity/scripts.pory"
+	random 3
+# 286 "data/maps/CeruleanCity/scripts.pory"
 	copyvar VAR_0x8008, VAR_RESULT
-# 325 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 0, CeruleanCity_EventScript_SlowbroText1
-# 326 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 1, CeruleanCity_EventScript_SlowbroText2
-# 327 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 2, CeruleanCity_EventScript_SlowbroText3
-# 328 "data/maps/CeruleanCity/scripts.pory"
-	call_if_eq VAR_0x8008, 3, CeruleanCity_EventScript_SlowbroText4
-# 329 "data/maps/CeruleanCity/scripts.pory"
+# 287 "data/maps/CeruleanCity/scripts.pory"
+	call_if_eq VAR_0x8008, 0, CeruleanCity_EventScript_SlowbroCommand1
+# 288 "data/maps/CeruleanCity/scripts.pory"
+	call_if_eq VAR_0x8008, 1, CeruleanCity_EventScript_SlowbroCommand2
+# 289 "data/maps/CeruleanCity/scripts.pory"
+	call_if_eq VAR_0x8008, 2, CeruleanCity_EventScript_SlowbroCommand3
+# 290 "data/maps/CeruleanCity/scripts.pory"
+	waitmessage
+# 291 "data/maps/CeruleanCity/scripts.pory"
+	delay 40
+# 292 "data/maps/CeruleanCity/scripts.pory"
+	playse SE_PIN
+# 293 "data/maps/CeruleanCity/scripts.pory"
+	applymovement LOCALID_SLOWBRO, Common_Movement_QuestionMark
+# 294 "data/maps/CeruleanCity/scripts.pory"
+	waitmovement 0
+# 295 "data/maps/CeruleanCity/scripts.pory"
+	delay 30
+# 296 "data/maps/CeruleanCity/scripts.pory"
+	call_if_eq VAR_0x8008, 0, CeruleanCity_EventScript_SlowbroFailed1
+# 297 "data/maps/CeruleanCity/scripts.pory"
+	call_if_eq VAR_0x8008, 1, CeruleanCity_EventScript_SlowbroFailed2
+# 298 "data/maps/CeruleanCity/scripts.pory"
+	call_if_eq VAR_0x8008, 2, CeruleanCity_EventScript_SlowbroFailed3
+# 299 "data/maps/CeruleanCity/scripts.pory"
 	release
+# 300 "data/maps/CeruleanCity/scripts.pory"
+	end
+# 301 "data/maps/CeruleanCity/scripts.pory"
+
+# 302 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_SlowbroCommand1::
+# 303 "data/maps/CeruleanCity/scripts.pory"
+	message CeruleanCity_Text_SlowbroUseSonicboom
+# 304 "data/maps/CeruleanCity/scripts.pory"
+	return
+# 305 "data/maps/CeruleanCity/scripts.pory"
+
+# 306 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_SlowbroCommand2::
+# 307 "data/maps/CeruleanCity/scripts.pory"
+	message CeruleanCity_Text_SlowbroPunch
+# 308 "data/maps/CeruleanCity/scripts.pory"
+	return
+# 309 "data/maps/CeruleanCity/scripts.pory"
+
+# 310 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_SlowbroCommand3::
+# 311 "data/maps/CeruleanCity/scripts.pory"
+	message CeruleanCity_Text_SlowbroWithdraw
+# 312 "data/maps/CeruleanCity/scripts.pory"
+	return
+# 313 "data/maps/CeruleanCity/scripts.pory"
+
+# 314 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_SlowbroFailed1::
+# 315 "data/maps/CeruleanCity/scripts.pory"
+	msgbox CeruleanCity_Text_SlowbroPayAttention
+# 316 "data/maps/CeruleanCity/scripts.pory"
+	return
+# 317 "data/maps/CeruleanCity/scripts.pory"
+
+# 318 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_SlowbroFailed2::
+# 319 "data/maps/CeruleanCity/scripts.pory"
+	msgbox CeruleanCity_Text_NoYouBlewItAgain
+# 320 "data/maps/CeruleanCity/scripts.pory"
+	return
+# 321 "data/maps/CeruleanCity/scripts.pory"
+
+# 322 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_SlowbroFailed3::
+# 323 "data/maps/CeruleanCity/scripts.pory"
+	msgbox CeruleanCity_Text_HardToControlMonsObedience
+# 324 "data/maps/CeruleanCity/scripts.pory"
+	return
+# 325 "data/maps/CeruleanCity/scripts.pory"
+
+# 326 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_Slowbro::
+# 327 "data/maps/CeruleanCity/scripts.pory"
+	lock
+# 328 "data/maps/CeruleanCity/scripts.pory"
+	random 4
+# 329 "data/maps/CeruleanCity/scripts.pory"
+	copyvar VAR_0x8008, VAR_RESULT
 # 330 "data/maps/CeruleanCity/scripts.pory"
-	end
+	call_if_eq VAR_0x8008, 0, CeruleanCity_EventScript_SlowbroText1
 # 331 "data/maps/CeruleanCity/scripts.pory"
-
+	call_if_eq VAR_0x8008, 1, CeruleanCity_EventScript_SlowbroText2
 # 332 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroText1::
+	call_if_eq VAR_0x8008, 2, CeruleanCity_EventScript_SlowbroText3
 # 333 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_SlowbroTookSnooze
+	call_if_eq VAR_0x8008, 3, CeruleanCity_EventScript_SlowbroText4
 # 334 "data/maps/CeruleanCity/scripts.pory"
-	return
+	release
 # 335 "data/maps/CeruleanCity/scripts.pory"
-
+	end
 # 336 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroText2::
+
 # 337 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_SlowbroLoafingAround
+CeruleanCity_EventScript_SlowbroText1::
 # 338 "data/maps/CeruleanCity/scripts.pory"
-	return
+	msgbox CeruleanCity_Text_SlowbroTookSnooze
 # 339 "data/maps/CeruleanCity/scripts.pory"
-
+	return
 # 340 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroText3::
+
 # 341 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_SlowbroTurnedAway
+CeruleanCity_EventScript_SlowbroText2::
 # 342 "data/maps/CeruleanCity/scripts.pory"
-	return
+	msgbox CeruleanCity_Text_SlowbroLoafingAround
 # 343 "data/maps/CeruleanCity/scripts.pory"
-
-# 344 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_SlowbroText4::
-# 345 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_SlowbroIgnoredOrders
-# 346 "data/maps/CeruleanCity/scripts.pory"
 	return
+# 344 "data/maps/CeruleanCity/scripts.pory"
+
+# 345 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_SlowbroText3::
+# 346 "data/maps/CeruleanCity/scripts.pory"
+	msgbox CeruleanCity_Text_SlowbroTurnedAway
 # 347 "data/maps/CeruleanCity/scripts.pory"
-
+	return
 # 348 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_CitySign::
+
 # 349 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_CitySign, MSGBOX_SIGN
+CeruleanCity_EventScript_SlowbroText4::
 # 350 "data/maps/CeruleanCity/scripts.pory"
-	end
+	msgbox CeruleanCity_Text_SlowbroIgnoredOrders
 # 351 "data/maps/CeruleanCity/scripts.pory"
-
+	return
 # 352 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_TrainerTips::
+
 # 353 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_TrainerTipsHeldItems, MSGBOX_SIGN
+CeruleanCity_EventScript_CitySign::
 # 354 "data/maps/CeruleanCity/scripts.pory"
-	end
+	msgbox CeruleanCity_Text_CitySign, MSGBOX_SIGN
 # 355 "data/maps/CeruleanCity/scripts.pory"
-
-# 356 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_BikeShopSign::
-# 357 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_BikeShopSign, MSGBOX_SIGN
-# 358 "data/maps/CeruleanCity/scripts.pory"
 	end
-# 359 "data/maps/CeruleanCity/scripts.pory"
+# 356 "data/maps/CeruleanCity/scripts.pory"
 
+# 357 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_TrainerTips::
+# 358 "data/maps/CeruleanCity/scripts.pory"
+	msgbox CeruleanCity_Text_TrainerTipsHeldItems, MSGBOX_SIGN
+# 359 "data/maps/CeruleanCity/scripts.pory"
+	end
 # 360 "data/maps/CeruleanCity/scripts.pory"
-CeruleanCity_EventScript_GymSign::
+
 # 361 "data/maps/CeruleanCity/scripts.pory"
-	lockall
+CeruleanCity_EventScript_BikeShopSign::
 # 362 "data/maps/CeruleanCity/scripts.pory"
-	famechecker FAMECHECKER_MISTY, 0
+	msgbox CeruleanCity_Text_BikeShopSign, MSGBOX_SIGN
 # 363 "data/maps/CeruleanCity/scripts.pory"
-	msgbox CeruleanCity_Text_GymSign
+	end
 # 364 "data/maps/CeruleanCity/scripts.pory"
-	releaseall
+
 # 365 "data/maps/CeruleanCity/scripts.pory"
+CeruleanCity_EventScript_GymSign::
+# 366 "data/maps/CeruleanCity/scripts.pory"
+	lockall
+# 367 "data/maps/CeruleanCity/scripts.pory"
+	famechecker FAMECHECKER_MISTY, 0
+# 368 "data/maps/CeruleanCity/scripts.pory"
+	msgbox CeruleanCity_Text_GymSign
+# 369 "data/maps/CeruleanCity/scripts.pory"
+	releaseall
+# 370 "data/maps/CeruleanCity/scripts.pory"
 	end
 
 CeruleanBattleHouseSign::
-# 369 "data/maps/CeruleanCity/scripts.pory"
+# 374 "data/maps/CeruleanCity/scripts.pory"
 	msgbox CeruleanBattleHouseSign_Text_0, MSGBOX_SIGN
 	end
 
 
 CeruleanCity_EventScript_NameRaterSign::
-# 373 "data/maps/CeruleanCity/scripts.pory"
+# 378 "data/maps/CeruleanCity/scripts.pory"
 	msgbox CeruleanCity_EventScript_NameRaterSign_Text_0, MSGBOX_SIGN
 	end
 
 
 CeruleanCity_EventScript_CityPlanningPicnicker::
-# 377 "data/maps/CeruleanCity/scripts.pory"
+# 382 "data/maps/CeruleanCity/scripts.pory"
 	msgbox CeruleanCity_EventScript_CityPlanningPicnicker_Text_0, MSGBOX_NPC
 	end
 
 
 CeruleanCity_EventScript_BerryCrushBoy::
-# 382 "data/maps/CeruleanCity/scripts.pory"
+# 387 "data/maps/CeruleanCity/scripts.pory"
 	msgbox CeruleanCity_EventScript_BerryCrushBoy_Text_0, MSGBOX_NPC
 	end
 
 
 CeruleanBattleHouseSign_Text_0:
-# 369 "data/maps/CeruleanCity/scripts.pory"
+# 374 "data/maps/CeruleanCity/scripts.pory"
 	.string "CERULEAN CITY BATTLE HOUSE$"
 
 CeruleanCity_EventScript_NameRaterSign_Text_0:
-# 373 "data/maps/CeruleanCity/scripts.pory"
+# 378 "data/maps/CeruleanCity/scripts.pory"
 	.string "NAME RATER'S HOUSE$"
 
 CeruleanCity_EventScript_CityPlanningPicnicker_Text_0:
-# 377 "data/maps/CeruleanCity/scripts.pory"
+# 382 "data/maps/CeruleanCity/scripts.pory"
 	.string "It sure is strange that the only way\n"
 	.string "out of this town is by either\l"
 	.string "cutting that single bush over there\l"
@@ -771,7 +781,7 @@ CeruleanCity_EventScript_CityPlanningPicnicker_Text_0:
 	.string "have better city planning?$"
 
 CeruleanCity_EventScript_BerryCrushBoy_Text_0:
-# 382 "data/maps/CeruleanCity/scripts.pory"
+# 387 "data/maps/CeruleanCity/scripts.pory"
 	.string "They stopped BERRY CRUSHING for\n"
 	.string "good. I guess nobody was playing\l"
 	.string "it. The old man in that house still\l"

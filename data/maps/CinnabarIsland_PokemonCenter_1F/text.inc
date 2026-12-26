@@ -36,3 +36,10 @@ CinnabarIsland_PokemonCenter_1F_Text_LetsGo::
     .string "Well, that's it.\n"
     .string "Let's go!$"
 
+CinnabarIsland_PokemonCenter_1F_Text_ChampionBeatQuiz::
+    .string "I finally got into the CINNABAR\n"
+    .string "GYM, but BLAINE's quiz stumped me.\p"
+    .string "He said the new CHAMPION got\n"
+    .string "through it.\p"
+    .string "…Wait.\p"
+    .string "That's you, isn't it?$"
