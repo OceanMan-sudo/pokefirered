@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **JESSIE & JAMES at Mt. Moon** (25 December): plan, team and dialogue wait for his approval ([notes](docs/owner_notes/2026-12-25_mt_moon_jessie_james.md)).
+- **JESSIE & JAMES at Mt. Moon** (25 December): built, waiting for his test ([notes](docs/owner_notes/2026-12-25_mt_moon_jessie_james.md)).
 - **OAK clean-up** (25 December): his rare POKéMON scene with the rival is gone, and his CHAMPION scene outside the house now plays after the next League win. Built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK and his AIDES count the whole POKéDEX** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK's last starter** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).

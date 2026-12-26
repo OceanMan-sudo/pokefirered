@@ -764,12 +764,13 @@
 #define TRAINER_BUG_CATCHER_SILAS                758 // Cinnabar Battle House
 #define TRAINER_HIKER_CLIFF                      759 // Cinnabar Battle House
 #define TRAINER_COOLTRAINER_RAINA                760 // Cinnabar Battle House
+#define TRAINER_ROCKET_DUO_MT_MOON               761 // Mt. Moon 1F entrance, added 25 December 2026
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is 
 //       only space for 20 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define NUM_TRAINERS                             761
+#define NUM_TRAINERS                             762
 #define MAX_TRAINERS_COUNT                       768
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

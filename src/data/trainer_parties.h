@@ -4931,6 +4931,30 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt40[] = {
 };
 
 // JESSIE & JAMES at GIOVANNI's door, Silph Co. 11F, double battle (owner's team, 15 December 2026); was ROCKET GRUNT 41
+static const struct TrainerMonItemCustomMoves sParty_RocketDuoMtMoon[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_EKANS,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_BITE, MOVE_POISON_STING, MOVE_WRAP, MOVE_GLARE},
+    },
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_KOFFING,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_SLUDGE, MOVE_SMOG, MOVE_TACKLE, MOVE_POISON_GAS},
+    },
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_MEOWTH,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_FAKE_OUT, MOVE_PAY_DAY, MOVE_SCRATCH, MOVE_GROWL},
+    },
+};
+
 static const struct TrainerMonItemCustomMoves sParty_RocketDuoSilph[] = {
     {
         .iv = 0,

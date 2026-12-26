@@ -312,7 +312,7 @@
 #define FLAG_MET_STEVEN 0x126 // was FLAG_0x126: Pewter Museum 2F STEVEN has introduced himself
 #define FLAG_SHOWED_STEVEN_DEOXYS 0x127 // was FLAG_0x127: STEVEN has seen DEOXYS; he now changes its FORME
 #define FLAG_GOT_BELDUM_FROM_STEVEN 0x128 // was FLAG_0x128: STEVEN gave the BELDUM
-#define FLAG_0x129               0x129
+#define FLAG_MET_ROCKET_TRIO_MT_MOON 0x129 // was FLAG_0x129: JESSIE, JAMES and MEOWTH have stopped the player at the entrance
 #define FLAG_0x12A               0x12A
 #define FLAG_0x12B               0x12B
 #define FLAG_0x12C               0x12C

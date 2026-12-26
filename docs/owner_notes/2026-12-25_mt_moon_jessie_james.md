@@ -1,6 +1,6 @@
 # JESSIE & JAMES's first fight (Mt. Moon 1F)
 
-Status: **plan and dialogue draft, waiting for the owner's approval (25 December 2026). Nothing is in the game.**
+Status: **approved and built 25 December 2026, played through in an emulator by Claude, waiting for the owner's test.**
 
 Owner: triggers as the player enters Mt. Moon; same motto as before GIOVANNI (Silph Co. 11F); similar event: they walk up, talk, battle.
 
@@ -39,3 +39,9 @@ EKANS 14 (Bite, Poison Sting, Wrap, Glare), KOFFING 14 (Sludge, Smog, Tackle, Po
 - Talking to them again: JESSIE: Back again, twerp? This cave is still closed!
 
 Later scenes need no changes: JAMES's "You again?!" (Game Corner) and JESSIE's "losing to the same twerp twice" (Rocket Hideout) now have a first meeting behind them.
+
+## As built
+
+Trainer `TRAINER_ROCKET_DUO_MT_MOON` (761; 6 slots left), flag `FLAG_MET_ROCKET_TRIO_MT_MOON` (0x129), objects 15-17 on Mt. Moon 1F, state in `VAR_TEMP_2`. The trio come down from row 28 to row 33. The motto texts are Silph Co. 11F's.
+
+**Played in an emulator:** the trigger in all three columns, every line, one POKéMON only, coming back and talking to them, the battle won, all three ways they run out, returning afterwards, no scene on a save that has reached CERULEAN CITY. **Not played:** losing (they stay, as with one POKéMON).

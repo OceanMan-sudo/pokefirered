@@ -98,3 +98,57 @@ MtMoon_1F_Text_BrockHelpsExcavateFossils::
     .string "under MT. MOON.\p"
     .string "Sometimes, BROCK of PEWTER GYM\n"
     .string "lends me a hand.$"
+
+@ JESSIE, JAMES and MEOWTH at the entrance (owner approved 25 December 2026). Their motto is in SilphCo_11F/text.inc
+MtMoon_1F_Text_RocketTrioTwerp::
+    .string "JESSIE: Well, well. A little\n"
+    .string "twerp, wandering in all alone.$"
+
+MtMoon_1F_Text_RocketTrioFossils::
+    .string "JAMES: This cave is closed, kid!\n"
+    .string "TEAM ROCKET is busy digging up\l"
+    .string "fossils!$"
+
+MtMoon_1F_Text_RocketTrioShush::
+    .string "MEOWTH: JAMES! You ain't supposed\n"
+    .string "to tell people that!$"
+
+MtMoon_1F_Text_RocketTrioOops::
+    .string "JAMES: …Oops.$"
+
+MtMoon_1F_Text_RocketTrioHandOver::
+    .string "JESSIE: Now you know too much,\n"
+    .string "twerp. Hand over your POKéMON!$"
+
+MtMoon_1F_Text_RocketTrioIntro::
+    .string "MEOWTH: This'll be easy!$"
+
+MtMoon_1F_Text_RocketTrioDefeat::
+    .string "We lost to a kid?!$"
+
+MtMoon_1F_Text_RocketTrioFault::
+    .string "JESSIE: Beaten by a twerp?!\n"
+    .string "JAMES, this is all your fault!$"
+
+MtMoon_1F_Text_RocketTrioMyFault::
+    .string "JAMES: Why is it always MY\n"
+    .string "fault?!$"
+
+MtMoon_1F_Text_RocketTrioRun::
+    .string "MEOWTH: Quit arguing and run!$"
+
+MtMoon_1F_Text_RocketTrioBlastOff::
+    .string "Looks like TEAM ROCKET's blasting\n"
+    .string "off for the very first time!$"
+
+MtMoon_1F_Text_RocketTrioNotEnough1::
+    .string "JESSIE: Only one POKéMON? That's\n"
+    .string "just sad.$"
+
+MtMoon_1F_Text_RocketTrioNotEnough2::
+    .string "JAMES: Come back with two, so we\n"
+    .string "can steal them both!$"
+
+MtMoon_1F_Text_RocketTrioAgain::
+    .string "JESSIE: Back again, twerp? This\n"
+    .string "cave is still closed!$"
