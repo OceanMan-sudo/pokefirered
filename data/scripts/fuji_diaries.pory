@@ -121,7 +121,7 @@ script FujiDiaries_EventScript_CountLeft {
 }
 
 # Lavender house, on entering. FLAG_TEMP_2 hides MR. FUJI: before his rescue (as in FireRed), and from the player's
-# first arrival on Cinnabar until he has his diaries back. The nature changer keeps FLAG_HIDE_POKEHOUSE_FUJI.
+# first arrival on Cinnabar until he has his diaries back. The nature changer (LavenderTown_House2) uses FLAG_HIDE_POKEHOUSE_FUJI.
 script FujiDiaries_EventScript_LavenderOnTransition {
     if (flag(FLAG_HIDE_POKEHOUSE_FUJI)) {
         setflag(FLAG_TEMP_2)

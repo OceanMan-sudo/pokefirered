@@ -45,3 +45,7 @@ LavenderTown_EventScript_VolunteerHouseSign::
 LavenderTown_EventScript_PokemonTowerSign::
 	msgbox LavenderTown_Text_PokemonTowerSign, MSGBOX_SIGN
 	end
+
+LavenderTown_EventScript_NatureChangerSign::
+	msgbox LavenderTown_Text_NatureChangerSign, MSGBOX_SIGN
+	end

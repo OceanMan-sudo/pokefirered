@@ -43,7 +43,7 @@ Owner's design and dialogue. The lines are in the scripts: `data/maps/PokemonMan
 1. **First time in by the front door:** MR. FUJI (owner placed him at (8, 30)) starts with a "!", turns round, and the player walks up to him. After YES or NO he steps aside to (6, 30) and faces right, and waits there from then on. After NO, talking to him asks again. Coming down from another floor doesn't start the scene; talking to him does.
 2. **Diaries:** 2F (25, 4) July 5, 2F (6, 31) July 10, 3F (8, 16) February 6, B1F (21, 27) Sept. 1. Always readable; collected only after YES. A collected book leaves its table for good; there is no Bag item. The fourth says MR. FUJI is waiting.
 3. **Ending:** he gives TM30 SHADOW BALL, walks out of the front door and is home in Lavender.
-4. **Lavender house:** MR. FUJI is away from the first arrival on Cinnabar until the quest is finished (the YOUNGSTER says where he went; the nature changer stays). Afterwards he has a new line, and the green bookcase lets the player read the four diaries by date.
+4. **Lavender house:** MR. FUJI is away from the first arrival on Cinnabar until the quest is finished (the YOUNGSTER says where he went; the nature changer has her own house since 26 December). Afterwards he has a new line, and the green bookcase lets the player read the four diaries by date.
 5. **PROF. OAK's AIDE (Route 15)** gives the CHOICE BAND for 50 species instead of TM30, with a new flag so a save that already got TM30 can still get it.
 
 - Flags 0x118 to 0x11F ([FLAGS.md](../../FLAGS.md)). `FLAG_TEMP_2`, worked out on entering, hides MR. FUJI in the Mansion and in Lavender.

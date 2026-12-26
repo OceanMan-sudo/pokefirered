@@ -38,3 +38,6 @@ LavenderTown_Text_PokemonTowerSign::
     .string "POKéMON TOWER\n"
     .string "Becalm the Spirits of POKéMON$"
 
+LavenderTown_Text_NatureChangerSign::
+    .string "SECOND NATURE\n"
+    .string "A gentle home for stubborn POKéMON$"

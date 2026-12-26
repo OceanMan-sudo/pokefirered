@@ -136,7 +136,7 @@ Free and checked (14 December 2026): `FLAG_0x12B` and up (0x12A taken 26 Decembe
 | 0x0E7 | `FLAG_GOT_CLAIR_DRAGON_SCALE` (was `FLAG_0x0E7`) | Route 12 north gatehouse 2F: CLAIR at (9, 2) gave the DRAGON SCALE |
 | 0x25B | `FLAG_GOT_ROUTE12_LAVA_COOKIE` (was `FLAG_GOT_TM27`; same flag, renamed) | Route 12 north gatehouse 2F LASS gave a LAVA COOKIE (she gave TM27 in FireRed; the Vermilion fan club gives TM27 now) |
 | 0x0E8 | `FLAG_TRADED_STARMIE_CARD` (was `FLAG_0x0E8`) | Route 12 SWIMMER at (19, 49) traded her TAUROS CARD for the STARMIE CARD |
-| 0x0E9 | `FLAG_MET_LAVENDER_NATURE_CHANGER` (was `FLAG_0x0E9`) | Mr. Fuji's house OLD WOMAN (nature changer) has given her first speech |
+| 0x0E9 | `FLAG_MET_LAVENDER_NATURE_CHANGER` (was `FLAG_0x0E9`) | Lavender's nature changer (OLD WOMAN, `LavenderTown_House2`) has given her first speech |
 | 0x0E3 | `FLAG_TOWER_DOPPELGANGER_DONE` (was `FLAG_0x0E3`) | Pokémon Tower 7F: the doppelganger event has happened (no copy, no trigger) |
 | 0x0E4 | `FLAG_HIDE_TOWER_DOPPELGANGER` (was `FLAG_0x0E4`) | Pokémon Tower 7F: hides the player's copy at (11, 4); set or cleared on entering |
 | 0x0E5 | `FLAG_HIDE_TOWER_LIFE_ORB` (was `FLAG_0x0E5`) | Pokémon Tower 7F LIFE ORB item ball at (11, 4): set on entering until the event, cleared by it, set again when picked up |

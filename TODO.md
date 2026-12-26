@@ -68,7 +68,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [x] **TVs:** every TV that can be read in Kanto has its own lines (25 December; the last six were Viridian's SPEARY house, Vermilion's PIDGEY letter house, Lavender's three houses and the Route 16 FLY house). The Sevii Islands have no TVs, and upstairs TVs are blocked by their consoles. `CeladonCity_House1`'s TV keeps the stock line: the Rocket chief stands in front of it and never leaves (no flag, even after the Rockets are beaten), so the owner chose to skip it. **Format for every TV (owner, 25 December):** the scene, then "…It's a X!" as the last box, with the genre in lower case unless it has a proper noun. No "There's a show on TV." opener. The existing TVs were changed to this 25 December; exceptions (owner): the player's house and the Celadon Dept. Store games stay as they were, and the Cerulean horror movie ends "…Goodness! This is some sort of horror movie!"
 - [ ] **Route 9:** add the anime's SANDSHREW character, as in Yellow
 - [x] **Name rater** moved to Cerulean City (`CeruleanCity_House1`, 26 December), waiting for the owner's test ([CHANGELOG](CHANGELOG.md))
-- [ ] **Nature changer** moves into the name rater's old house (`LavenderTown_House2`, empty since 26 December) (now the OLD WOMAN in MR. FUJI's house, ¥9,800)
+- [x] **Nature changer** moved into the name rater's old house (`LavenderTown_House2`, 26 December), waiting for the owner's test and his pick of the sign's wording ([CHANGELOG](CHANGELOG.md))
 - [ ] **Johto starter gift NPC in Silph Co.** after the Rocket mission (today one Johto starter comes from the Celadon Hotel rescue or the ROOST CAFE: decide how the two fit together)
 - [x] **Berry houses** (Pewter, Celadon, Vermilion) restyled as Emerald's Pretty Petal Flower Shop, built and tested 25 December ([CHANGELOG](CHANGELOG.md))
 - [ ] **Review the gatehouse east of Vermilion** (Route 11's east gatehouse, `Route11_EastEntrance`)
@@ -164,7 +164,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Route 9 | | ✅ | ✅ | ✅ |
 | Route 10 | | ✅ | ✅ | ✅ |
 | Rock Tunnel | | ✅ | ✅ | ✅ |
-| Lavender Town | **Full revisit still to do** (Mart customer's battle-item tip too). Done so far: Pokémon Tower rival, basement removed, nature changer in MR. FUJI's house, Shadow Claw CHANNELER in the tower | ☐ | — | — |
+| Lavender Town | **Full revisit still to do** (Mart customer's battle-item tip too). Done so far: Pokémon Tower rival, basement removed, nature changer (in her own house since 26 December), Shadow Claw CHANNELER in the tower | ☐ | — | — |
 | Route 8 | | ✅ | ✅ | ✅ |
 | Route 7 | | ✅ | ✅ | — |
 | Celadon City | TM13, TM24 and TM35 homes (above); CELADON PARK is after 1.0 | ✅ | ✅ | ✅ |

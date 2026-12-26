@@ -248,7 +248,7 @@
 #define FLAG_GOT_ROUTE12_EXPERT_BELT      0x0E6 // was FLAG_0x0E6; Route 12 BATTLE GIRL gave the EXPERT BELT
 #define FLAG_GOT_CLAIR_DRAGON_SCALE       0x0E7 // was FLAG_0x0E7; CLAIR in the Route 12 north gatehouse 2F gave the DRAGON SCALE
 #define FLAG_TRADED_STARMIE_CARD          0x0E8 // was FLAG_0x0E8; Route 12 SWIMMER at (19, 49) traded her TAUROS CARD for the STARMIE CARD
-#define FLAG_MET_LAVENDER_NATURE_CHANGER  0x0E9 // was FLAG_0x0E9; Mr. Fuji's house OLD WOMAN has given her first speech
+#define FLAG_MET_LAVENDER_NATURE_CHANGER  0x0E9 // was FLAG_0x0E9; Lavender's nature changer (OLD WOMAN, LavenderTown_House2) has given her first speech
 #define FLAG_ITEM_ROUTE14_SHARP_BEAK 0x0EA  // was FLAG_0x0EA
 #define FLAG_GOT_ROOST_CAFE_EGG     0x0EB // was FLAG_0x0EB; ROOST CAFE SCIENTIST gave the TOGEPI EGG
 #define FLAG_GOT_ROOST_CAFE_STARTER 0x0EC // was FLAG_0x0EC; ROOST CAFE SCIENTIST gave the Johto starter for showing a TOGEPI
