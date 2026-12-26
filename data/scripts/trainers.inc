@@ -1757,26 +1757,26 @@ Route20_EventScript_RogerRematch::
 	end
 
 Route20_EventScript_Missy::
-	trainerbattle_single TRAINER_PICNICKER_MISSY, Route20_Text_MissyIntro, Route20_Text_MissyDefeat
+	trainerbattle_single TRAINER_PKMN_RANGER_MISSY, Route20_Text_MissyIntro, Route20_Text_MissyDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route20_EventScript_MissyRematch
 	msgbox Route20_Text_MissyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route20_EventScript_MissyRematch::
-	trainerbattle_rematch TRAINER_PICNICKER_MISSY, Route20_Text_MissyRematchIntro, Route20_Text_MissyDefeat
+	trainerbattle_rematch TRAINER_PKMN_RANGER_MISSY, Route20_Text_MissyRematchIntro, Route20_Text_MissyDefeat
 	msgbox Route20_Text_MissyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route20_EventScript_Irene::
-	trainerbattle_single TRAINER_PICNICKER_IRENE, Route20_Text_IreneIntro, Route20_Text_IreneDefeat
+	trainerbattle_single TRAINER_PKMN_RANGER_IRENE, Route20_Text_IreneIntro, Route20_Text_IreneDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route20_EventScript_IreneRematch
 	msgbox Route20_Text_IrenePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route20_EventScript_IreneRematch::
-	trainerbattle_rematch TRAINER_PICNICKER_IRENE, Route20_Text_IreneRematchIntro, Route20_Text_IreneDefeat
+	trainerbattle_rematch TRAINER_PKMN_RANGER_IRENE, Route20_Text_IreneRematchIntro, Route20_Text_IreneDefeat
 	msgbox Route20_Text_IrenePostBattle, MSGBOX_AUTOCLOSE
 	end
 

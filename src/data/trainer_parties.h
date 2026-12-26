@@ -7214,7 +7214,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperFlint[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerMissy[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_PkmnRangerMissy[] = {
     {
         .iv = 0,
         .lvl = 39,
@@ -7237,7 +7237,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerMissy[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerIrene[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_PkmnRangerIrene[] = {
     {
         .iv = 0,
         .lvl = 40,
@@ -10321,7 +10321,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SwimmerMaleDarrin2[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerMissy2[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_PkmnRangerMissy2[] = {
     {
         .iv = 0,
         .lvl = 49,
@@ -10344,7 +10344,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerMissy2[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerMissy3[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_PkmnRangerMissy3[] = {
     {
         .iv = 0,
         .lvl = 54,

@@ -547,7 +547,9 @@ Route20_Text_TiffanyRematchIntro::
 	.string "here among the waves.$"
 
 Route20_Text_IreneRematchIntro::
-	.string "Were you on vacation, too?$"
+	.string "I'm still on patrol, looking after\n"
+	.string "the wild POKéMON.\p"
+	.string "How are yours doing?$"
 
 Route20_Text_DeanRematchIntro::
 	.string "Check out my physique!\p"

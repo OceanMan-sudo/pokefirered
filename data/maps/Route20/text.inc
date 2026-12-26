@@ -31,7 +31,9 @@ Route20_Text_TiffanyPostBattle::
     .string "Want to float with me?$"
 
 Route20_Text_IreneIntro::
-    .string "Are you on vacation, too?$"
+    .string "I'm on patrol, looking after the\n"
+    .string "wild POKéMON around SEAFOAM.\p"
+    .string "Let me see how you treat yours!$"
 
 Route20_Text_IreneDefeat::
     .string "No mercy at all!$"
