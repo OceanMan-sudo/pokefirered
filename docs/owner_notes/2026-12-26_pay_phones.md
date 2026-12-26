@@ -1,6 +1,6 @@
 # Celadon Dept. Store pay phones
 
-**State: draft, waiting for the owner's approval. Nothing is in the game yet.**
+**State: second draft. Nothing is in the game yet.** Owner, 26 December: OAK, the rival, DAISY's after line and the plan are approved. MOM should be less overbearing, more homely, loving and wholesome; DAISY shouldn't say she's rooting for you (not her character). MOM's lines and DAISY's before line were rewritten and wait for his OK.
 
 Owner, 26 December: the 1F phones become usable. A $50 call reaches Mom, OAK, DAISY or the rival, with lines for before and after the Champion. OAK gives his usual POKéDEX check.
 
@@ -15,13 +15,13 @@ Owner, 26 December: the 1F phones become usable. A $50 call reaches Mom, OAK, DA
 
 **Phone:** It's a pay phone. A call costs $50. / Would you like to call someone? — No money: You don't have enough money… — End: Click!
 
-**MOM, before:** MOM: Hello? …{PLAYER}! / You're calling from a pay phone? I didn't know they still had those! / Are you eating well? Are you changing your underwear? / …Don't you groan at me! / Come home for a rest any time. I love you, dear!
+**MOM, before:** MOM: Hello? …Oh, {PLAYER}! What a nice surprise! / I was just making dinner. The whole house smells wonderful. / I hope you and your POKéMON are taking good care of each other. / Your room is just how you left it, so come home whenever you like. / I love you, sweetie!
 
-**MOM, after:** MOM: Hello, you've reached the home of the POKéMON CHAMPION! / …Oh, {PLAYER}! It's you! / I answer every call that way now. The man selling windows was very impressed. / CHAMPION or not, call your mother more often!
+**MOM, after:** MOM: Hello? …{PLAYER}! I was just thinking about you! / You've come so far since the day you left home. I'm so proud of you. / But CHAMPION or not, you'll always be my {PLAYER}. / Come by soon, and I'll make your favorite for dinner!
 
 **OAK, both:** OAK: Hello, OAK speaking! / Ah, {PLAYER}! You're calling about your POKéDEX? Let's see… (then his usual check)
 
-**DAISY, before:** DAISY: Hello? Oh, hi, {PLAYER}! / It's so nice of you to call. {RIVAL} never does. / If you run into him, tell him his sister worries about him. / And don't tell him I said so, but I'm rooting for you, too!
+**DAISY, before:** DAISY: Hello? Oh, hi, {PLAYER}! / It's so nice of you to call. {RIVAL} never does. / Are your POKéMON doing well? Remember to let them rest when they get tired. / And if you run into {RIVAL}, please tell him to call home!
 
 **DAISY, after:** DAISY: {PLAYER}! Or should I say, CHAMPION? / Grandpa tells everyone who visits the LAB about you. / {RIVAL} acts like he doesn't care, but he's been training harder than ever. / I think losing to you was good for him. Stop by for tea sometime!
 
