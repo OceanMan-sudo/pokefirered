@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x12B` and up (0x12A taken 26 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409B` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x12C` and up (0x12A and 0x12B taken 26 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409B` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -72,7 +72,8 @@ Free and checked (14 December 2026): `FLAG_0x12B` and up (0x12A taken 26 Decembe
 | 0x0C1 | `FLAG_GOT_ROUTE5_WIDE_LENS` (was `FLAG_0x0C1`) | Card shop scientist gave the WIDE LENS for catching every Route 5 POKéMON |
 | 0x0C2 | `FLAG_GOT_ROUTE6_TM44` (was `FLAG_0x0C2`) | Route 6 napping FAT MAN gave TM44 for beating every Route 6 trainer |
 | 0x0C3 | `FLAG_ROUTE6_FAT_MAN_ASKED` (was `FLAG_0x0C3`) | The FAT MAN has asked the player to quiet the trainers (changes his lines) |
-| 0x0C4 | `FLAG_GOT_LUCKY_EGG` (was `FLAG_0x0C4`) | Route 11 survey nurse gave the LUCKY EGG for catching every Route 11 grass POKéMON |
+| 0x0C4 | `FLAG_GOT_LUCKY_EGG` (was `FLAG_0x0C4`) | Has the LUCKY EGG: from the Route 11 gatehouse AIDE (30 species caught) since 26 December, before that from the Route 11 survey |
+| 0x12B | `FLAG_GOT_ROUTE11_SMEARGLE` (was `FLAG_0x12B`) | Route 11 PAINTER gave her SMEARGLE for catching every Route 11 grass POKéMON |
 | 0x0C5 | `FLAG_GOT_DIGLETTS_CAVE_SMOKE_BALL` (was `FLAG_0x0C5`) | Diglett's Cave (Vermilion side) OLD MAN gave the SMOKE BALL |
 | 0x0C6 | `FLAG_GOT_FAN_CLUB_TM27` (was `FLAG_0x0C6`) | Vermilion fan club BEAUTY gave TM27 for a fully friendly POKéMON |
 | 0x0C7 | `FLAG_CUT_TREE_VERMILION` (was `FLAG_0x0C7`) | Vermilion City Cut tree by the GYM stays cut once cut |

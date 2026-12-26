@@ -189,10 +189,9 @@ Route11_Text_JasperRematchIntro::
 	.string "This rematch is also brought to\n"
 	.string "you by DRAFTKINGS!$"
 
-Route11_Text_EddieRematchIntro::
-	.string "This grass is STILL itchy!\n"
-	.string "Let's battle so I can stop\l"
-	.string "scratching!$"
+Route11_Text_MonaRematchIntro::
+	.string "Hold that pose!\n"
+	.string "I'll get it right this time!$"
 
 Route11_Text_BraxtonRematchIntro::
 	.string "Hi, there!\p"
@@ -213,8 +212,9 @@ Route11_Text_DarianRematchIntro::
 	.string "One leg left on the parlay!\n"
 	.string "Daddy needs this one!$"
 
-Route11_Text_BernieRematchIntro::
-	.string "Keep your eyes out for live wires!$"
+Route11_Text_GeorgiaRematchIntro::
+	.string "I've touched up my colors since\n"
+	.string "last time!$"
 
 Route12_Text_NedRematchIntro::
 	.string "You came back for more?\n"

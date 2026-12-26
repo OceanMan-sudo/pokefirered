@@ -473,21 +473,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterTyler[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterEddie[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_PainterMona[] = {
     {
         .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_GROWLITHE,
-    },
-    {
-        .iv = 0,
-        .lvl = 19,
-        .species = SPECIES_MARILL,
-    },
-    {
-        .iv = 0,
-        .lvl = 20,
-        .species = SPECIES_FURRET,
+        .lvl = 21,
+        .species = SPECIES_SMEARGLE,
+        .moves = {MOVE_EMBER, MOVE_VINE_WHIP, MOVE_WATER_GUN, MOVE_THUNDER_SHOCK},
     },
 };
 
@@ -2345,16 +2336,21 @@ static const struct TrainerMonNoItemDefaultMoves sParty_EngineerBraxton[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_EngineerBernie[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_PainterGeorgia[] = {
     {
         .iv = 0,
         .lvl = 19,
-        .species = SPECIES_MAGNEMITE,
+        .species = SPECIES_MAGBY,
     },
     {
         .iv = 0,
         .lvl = 19,
-        .species = SPECIES_MAGNETON,
+        .species = SPECIES_MARILL,
+    },
+    {
+        .iv = 0,
+        .lvl = 19,
+        .species = SPECIES_ELEKID,
     },
 };
 
@@ -9528,16 +9524,21 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterYasu3[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_EngineerBernie2[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_PainterGeorgia2[] = {
     {
         .iv = 60,
         .lvl = 41,
-        .species = SPECIES_MAGNETON,
+        .species = SPECIES_MAGMAR,
     },
     {
         .iv = 60,
         .lvl = 41,
-        .species = SPECIES_MAGNETON,
+        .species = SPECIES_AZUMARILL,
+    },
+    {
+        .iv = 60,
+        .lvl = 41,
+        .species = SPECIES_ELECTABUZZ,
     },
 };
 

@@ -71,7 +71,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [x] **Nature changer** moved into the name rater's old house (`LavenderTown_House2`), tested 26 December ([CHANGELOG](CHANGELOG.md))
 - [ ] **Johto starter gift NPC in Silph Co.** after the Rocket mission (today one Johto starter comes from the Celadon Hotel rescue or the ROOST CAFE: decide how the two fit together)
 - [x] **Berry houses** (Pewter, Celadon, Vermilion) restyled as Emerald's Pretty Petal Flower Shop, built and tested 25 December ([CHANGELOG](CHANGELOG.md))
-- [ ] **Review the gatehouse east of Vermilion** (Route 11's east gatehouse, `Route11_EastEntrance`), and rework its upstairs AIDE: he gives nothing since DAISY brings the ITEMFINDER (26 December)
+- [ ] **Review the gatehouse east of Vermilion** (Route 11's east gatehouse, `Route11_EastEntrance`), (its upstairs AIDE gives the LUCKY EGG since 26 December)
 - [x] ~~New place for TM30 SHADOW BALL~~: MR. FUJI's diaries quest in the Pokémon Mansion (21 December); the Route 15 AIDE gives the CHOICE BAND instead
 - [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)
 - [ ] **SOFT SAND in Diglett's Cave** (today only a Game Corner prize)

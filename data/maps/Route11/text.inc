@@ -21,19 +21,16 @@ Route11_Text_JasperPostBattle::
     .string "phone than there are stars in\l"
     .string "the LEO CLUSTER.$"
 
-Route11_Text_EddieIntro::
-    .string "Boy, this grass is itchy!$"
+Route11_Text_MonaIntro::
+    .string "Hold that pose!$"
 
-Route11_Text_EddieDefeat::
-    .string "Huh?\n"
-    .string "That's not right!$"
+Route11_Text_MonaDefeat::
+    .string "You smudged it!$"
 
-Route11_Text_EddiePostBattle::
-    .string "There sure are a lot of old\n"
-    .string "gamblers on this ROUTE.\p"
-    .string "Not really sure why. We're pretty\n"
-    .string "far from the GAME CORNER in\l"
-    .string "CELADON.$"
+Route11_Text_MonaPostBattle::
+    .string "I came here to paint nature, but\n"
+    .string "all I've got are portraits of old\l"
+    .string "gamblers.$"
 
 Route11_Text_BraxtonIntro::
     .string "Careful!\n"
@@ -80,15 +77,17 @@ Route11_Text_DarianPostBattle::
     .string "…and Saturn to exit the Solar\n"
     .string "System and I win ¥34!$"
 
-Route11_Text_BernieIntro::
-    .string "Watch out for live wires!$"
+Route11_Text_GeorgiaIntro::
+    .string "All you need are the primary\n"
+    .string "colors!$"
 
-Route11_Text_BernieDefeat::
-    .string "Whoa!\n"
-    .string "You spark plug!$"
+Route11_Text_GeorgiaDefeat::
+    .string "I've been painted into a corner!$"
 
-Route11_Text_BerniePostBattle::
-    .string "Well, better get back to work.$"
+Route11_Text_GeorgiaPostBattle::
+    .string "Red, blue and yellow.\p"
+    .string "You can mix anything from those\n"
+    .string "three!$"
 
 Route11_Text_DiglettsCave::
     .string "DIGLETT'S CAVE$"

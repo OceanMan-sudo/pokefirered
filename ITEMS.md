@@ -40,7 +40,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | SMOKE BALL | Digletts Cave South Entrance (given or found (script)) |
 | EVERSTONE | Route 10 Pokemon Center 1F (given or found (script)) |
 | FOCUS BAND | Celadon City Department Store 5F (shop); Viridian City House Of Nuzlocke (given or found (script)) |
-| LUCKY EGG | Route 11 (given or found (script)) |
+| LUCKY EGG | Route 11 East Entrance 2F (given or found (script)) |
 | SCOPE LENS | Silph Co 6F (item ball) |
 | METAL COAT | Celadon City Department Store 4F (shop); Celadon City Game Corner Prize Room (Game Corner prize); Five Island Memorial Pillar (item ball) |
 | LEFTOVERS | Route 12 (hidden); Route 16 (hidden) |

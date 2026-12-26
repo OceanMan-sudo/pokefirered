@@ -1,3 +1,5 @@
+.equ REQUIRED_CAUGHT_MONS, 30
+
 Route11_EastEntrance_2F_MapScripts::
 	.byte 0
 
@@ -51,11 +53,34 @@ Route11_EastEntrance_2F_EventScript_AlreadyTraded::
 	release
 	end
 
-@ Gives nothing for now: DAISY brings the ITEMFINDER on Route 9 (owner, 26 December).
-@ To be reworked when the final pass reaches Route 11.
+@ Gave the ITEMFINDER until 26 December (now DAISY, on Route 9)
 Route11_EastEntrance_2F_EventScript_Aide::
 	lock
 	faceplayer
-	msgbox Route11_EastEntrance_2F_Text_HiddenItems
+	call Route11_EastEntrance_2F_EventScript_GetAideRequestInfo
+	goto_if_set FLAG_GOT_LUCKY_EGG, Route11_EastEntrance_2F_EventScript_AlreadyGotLuckyEgg
+	msgbox Route11_EastEntrance_2F_Text_GiveLuckyEggIfCaught30, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Aide_EventScript_DeclineCheckMons
+	setvar VAR_0x8004, 0
+	specialvar VAR_RESULT, GetPokedexCount
+	buffernumberstring STR_VAR_3, VAR_0x8006
+	call Route11_EastEntrance_2F_EventScript_GetAideRequestInfo
+	goto_if_lt VAR_0x8006, REQUIRED_CAUGHT_MONS, Aide_EventScript_HaventCaughtEnough
+	msgbox Route11_EastEntrance_2F_Text_GreatHereYouGo
+	checkitemspace ITEM_LUCKY_EGG
+	goto_if_eq VAR_RESULT, FALSE, Aide_EventScript_NoRoomForItem
+	giveitem_msg Route11_EastEntrance_2F_Text_ReceivedLuckyEggFromAide, ITEM_LUCKY_EGG
+	setflag FLAG_GOT_LUCKY_EGG
+	msgbox Route11_EastEntrance_2F_Text_ExplainLuckyEgg
 	release
 	end
+
+Route11_EastEntrance_2F_EventScript_AlreadyGotLuckyEgg::
+	msgbox Route11_EastEntrance_2F_Text_ExplainLuckyEgg
+	release
+	end
+
+Route11_EastEntrance_2F_EventScript_GetAideRequestInfo::
+	buffernumberstring STR_VAR_1, REQUIRED_CAUGHT_MONS
+	bufferitemname STR_VAR_2, ITEM_LUCKY_EGG
+	return

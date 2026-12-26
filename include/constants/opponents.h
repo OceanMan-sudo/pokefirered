@@ -100,7 +100,7 @@
 #define TRAINER_RICH_BOY_DAN                      94
 #define TRAINER_PKMN_BREEDER_CHAD                 95
 #define TRAINER_YOUNGSTER_TYLER                   96
-#define TRAINER_YOUNGSTER_EDDIE                   97
+#define TRAINER_PAINTER_MONA                      97
 #define TRAINER_YOUNGSTER_DILLON                  98
 #define TRAINER_YOUNGSTER_YASU                    99
 #define TRAINER_YOUNGSTER_DAVE                   100
@@ -225,7 +225,7 @@
 #define TRAINER_BURGLAR_MIKEY                    219
 #define TRAINER_ENGINEER_BAILY                   220
 #define TRAINER_ENGINEER_BRAXTON                 221
-#define TRAINER_ENGINEER_BERNIE                  222
+#define TRAINER_PAINTER_GEORGIA                  222
 #define TRAINER_FISHERMAN_DALE                   223
 #define TRAINER_FISHERMAN_BARNY                  224
 #define TRAINER_FISHERMAN_NED                    225
@@ -638,7 +638,7 @@
 #define TRAINER_PICNICKER_ISABELLE_4             632
 #define TRAINER_YOUNGSTER_YASU_2                 633
 #define TRAINER_YOUNGSTER_YASU_3                 634
-#define TRAINER_ENGINEER_BERNIE_2                635
+#define TRAINER_PAINTER_GEORGIA_2                635
 #define TRAINER_GAMER_DARIAN_2                   636
 #define TRAINER_YOUNGSTER_AJ_2                   637
 #define TRAINER_YOUNGSTER_AJ_3                   638

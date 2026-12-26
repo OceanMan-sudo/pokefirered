@@ -358,16 +358,16 @@ Route6_EventScript_IsabelleRematch::
 	msgbox Route6_Text_IsabellePostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route11_EventScript_Eddie::
-	trainerbattle_single TRAINER_YOUNGSTER_EDDIE, Route11_Text_EddieIntro, Route11_Text_EddieDefeat
+Route11_EventScript_Mona::
+	trainerbattle_single TRAINER_PAINTER_MONA, Route11_Text_MonaIntro, Route11_Text_MonaDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route11_EventScript_EddieRematch
-	msgbox Route11_Text_EddiePostBattle, MSGBOX_AUTOCLOSE
+	goto_if_eq VAR_RESULT, TRUE, Route11_EventScript_MonaRematch
+	msgbox Route11_Text_MonaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route11_EventScript_EddieRematch::
-	trainerbattle_rematch TRAINER_YOUNGSTER_EDDIE, Route11_Text_EddieRematchIntro, Route11_Text_EddieDefeat
-	msgbox Route11_Text_EddiePostBattle, MSGBOX_AUTOCLOSE
+Route11_EventScript_MonaRematch::
+	trainerbattle_rematch TRAINER_PAINTER_MONA, Route11_Text_MonaRematchIntro, Route11_Text_MonaDefeat
+	msgbox Route11_Text_MonaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route11_EventScript_Dillon::
@@ -394,16 +394,16 @@ Route11_EventScript_BraxtonRematch::
 	msgbox Route11_Text_BraxtonPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route11_EventScript_Bernie::
-	trainerbattle_single TRAINER_ENGINEER_BERNIE, Route11_Text_BernieIntro, Route11_Text_BernieDefeat
+Route11_EventScript_Georgia::
+	trainerbattle_single TRAINER_PAINTER_GEORGIA, Route11_Text_GeorgiaIntro, Route11_Text_GeorgiaDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route11_EventScript_BernieRematch
-	msgbox Route11_Text_BerniePostBattle, MSGBOX_AUTOCLOSE
+	goto_if_eq VAR_RESULT, TRUE, Route11_EventScript_GeorgiaRematch
+	msgbox Route11_Text_GeorgiaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route11_EventScript_BernieRematch::
-	trainerbattle_rematch TRAINER_ENGINEER_BERNIE, Route11_Text_BernieRematchIntro, Route11_Text_BernieDefeat
-	msgbox Route11_Text_BerniePostBattle, MSGBOX_AUTOCLOSE
+Route11_EventScript_GeorgiaRematch::
+	trainerbattle_rematch TRAINER_PAINTER_GEORGIA, Route11_Text_GeorgiaRematchIntro, Route11_Text_GeorgiaDefeat
+	msgbox Route11_Text_GeorgiaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route11_EventScript_Hugo::
