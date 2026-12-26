@@ -271,7 +271,7 @@ script ViridianCity_OldRod {
     faceplayer
     if (flag(FLAG_GOT_OLD_ROD)) {
         if (flag(FLAG_SYS_GAME_CLEAR)) {
-            msgbox(format("Hey, champ! How's the fishing?\pAll of KANTO knows your name now, but the POLIWAG in this pond still won't bite any faster!", 200))
+            msgbox(format("Hey, champ! How's the fishing?\pYou might be the best trainer in the region, but that won't make the POLIWAG in this pond bite any faster!", 200))
             release
             end
         }

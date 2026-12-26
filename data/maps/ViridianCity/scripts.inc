@@ -704,9 +704,10 @@ ViridianCity_NuzlockeGirl_Text_0:
 ViridianCity_OldRod_Text_0:
 # 274 "data/maps/ViridianCity/scripts.pory"
 	.string "Hey, champ! How's the fishing?\p"
-	.string "All of KANTO knows your name now,\n"
-	.string "but the POLIWAG in this pond still\l"
-	.string "won't bite any faster!$"
+	.string "You might be the best trainer in the\n"
+	.string "region, but that won't make the\l"
+	.string "POLIWAG in this pond bite any\l"
+	.string "faster!$"
 
 ViridianCity_OldRod_Text_1:
 # 278 "data/maps/ViridianCity/scripts.pory"

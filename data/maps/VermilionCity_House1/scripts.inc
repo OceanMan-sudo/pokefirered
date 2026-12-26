@@ -133,10 +133,7 @@ VermilionCity_House1_EventScript_TV::
 VermillionCity_GoodRod_Text_0:
 # 42 "data/maps/VermilionCity_House1/scripts.pory"
 	.string "Well, if it isn't the CHAMPION! Reel\n"
-	.string "in anything good lately?\p"
-	.string "You landed the biggest catch in all\n"
-	.string "of KANTO. Mine's still that\l"
-	.string "CHINCHOU!$"
+	.string "in anything good lately?$"
 
 VermillionCity_GoodRod_Text_1:
 # 46 "data/maps/VermilionCity_House1/scripts.pory"

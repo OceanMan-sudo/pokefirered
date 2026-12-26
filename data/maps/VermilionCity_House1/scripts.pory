@@ -39,7 +39,7 @@ script VermillionCity_GoodRod {
     faceplayer
     if (flag(FLAG_GOT_GOOD_ROD)) {
         if (flag(FLAG_SYS_GAME_CLEAR)) {
-            msgbox(format("Well, if it isn't the CHAMPION! Reel in anything good lately?\pYou landed the biggest catch in all of KANTO. Mine's still that CHINCHOU!", 200))
+            msgbox(format("Well, if it isn't the CHAMPION! Reel in anything good lately?", 200))
             release
             end
         }
