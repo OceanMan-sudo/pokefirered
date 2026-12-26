@@ -17,7 +17,7 @@ Owner: BILL gives it after the Champion, once he is back in his cottage. It must
 - Outdoors and in buildings the PC opens on any land square, so on any island a boxed SURF user can always be taken back out.
 - **Releasing it (owner's question, 26 December):** the hack already refuses to release the last POKéMON that can use SURF, counting the party and every box (`FindFieldMovesLostByRelease`, `src/pokemon_storage_system_data.c`). The PORTABLE PC opens the same boxes, so the same rule applies.
 - Every cave and building was walked in a simulation from its outdoor entrances without SURF, counting holes and falls (map data only, not played in the game). Only the Seafoam Islands have a trap: box the SURF user on Route 20, walk in, fall into the water on the lower floors (the game puts you on the water without a SURF user) and climb out on ARTICUNO's platform on B4F, or a small ledge on B3F once the currents are stopped. Only an ESCAPE ROPE, DIG or blacking out would get you off.
-- Proposed fix: on Route 20 only, the PORTABLE PC won't close while no party POKéMON knows SURF, if one did when it was opened.
+- Proposed fix: on Route 20 only, the PORTABLE PC won't close while no party POKéMON can use SURF (`GetPartyMonForFieldMove`), if one could when it was opened.
 
 ## Dialogue (draft)
 
@@ -28,4 +28,4 @@ Owner: BILL gives it after the Champion, once he is back in his cottage. It must
 - Used in a cave: "There's no signal here…"
 - Used in a POKéMON LEAGUE room: "PCs aren't allowed in here!"
 - Used while surfing: "Better not. It might fall in the water!"
-- Route 20 without SURF: "You'll need a POKéMON that knows SURF to leave here!"
+- Route 20 without SURF: "You'll need a POKéMON that can SURF to leave here!"
