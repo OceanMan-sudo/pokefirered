@@ -66,7 +66,7 @@ The owner beat it first try and called it nearly flawless. Changed at his reques
 
 ## 19 December: electricians, officers and items
 The owner placed the people in Porymap and wrote all the lines; Claude made them battle.
-- Trainers (classes ENGINEER and POLICEMAN; the overworld sprites are ROCKER and POLICEMAN, the owner's choice):
+- Trainers (classes ENGINEER and POLICEMAN; the overworld sprites are BALDING_MAN (ROCKER until 26 December) and POLICEMAN, the owner's choice):
 
 | Trainer | Place | Team | Lines (before / defeat / after) |
 |---|---|---|---|

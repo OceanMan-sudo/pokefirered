@@ -69,11 +69,10 @@ static const struct InGameTrade sInGameTrades[] = {
         .sheen = 10,
         .requestedSpecies = SPECIES_FARFETCHD
     }, 
-    [INGAME_TRADE_NIDORINOA] = 
+    [INGAME_TRADE_SLUGMA] =
     {
-#if defined(FIRERED)
-        .nickname = _("NINA"),
-        .species = SPECIES_NIDORINA,
+        .nickname = _("CINDER"),
+        .species = SPECIES_SLUGMA,
         .ivs = {22, 25, 18, 19, 22, 15},
         .abilityNum = 0,
         .otId = 13637,
@@ -84,22 +83,7 @@ static const struct InGameTrade sInGameTrades[] = {
         .otName = _("TURNER"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_NIDORINO
-#elif defined(LEAFGREEN)
-        .nickname = _("NINO"),
-        .species = SPECIES_NIDORINO,
-        .ivs = {19, 18, 25, 22, 15, 22},
-        .abilityNum = 0,
-        .otId = 13637,
-        .conditions = {5, 5, 5, 5, 30},
-        .personality = 0x00eeca19,
-        .heldItem = ITEM_NONE,
-        .mailNum = 255,
-        .otName = _("TURNER"),
-        .otGender = MALE,
-        .sheen = 10,
-        .requestedSpecies = SPECIES_NIDORINA
-#endif
+        .requestedSpecies = SPECIES_MAGBY
     }, 
     // Route 18 gatehouse 2F, HADEN: his DUNSPARCE "DRILLER" for your GRANBULL
     // (owner, 12 December; was LICKITUNG "MARC" for a GOLDUCK / SLOWBRO). Same in both versions.

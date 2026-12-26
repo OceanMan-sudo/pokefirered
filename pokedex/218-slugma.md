@@ -50,6 +50,8 @@
 | Pokémon Mansion 3F | Grass | 35–40 | 20% |
 | Pokémon Mansion B1F | Grass | 35–40 | 20% |
 
+- In-game trade for Magby
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

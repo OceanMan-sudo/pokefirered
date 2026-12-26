@@ -6,7 +6,7 @@ Route11_EventScript_DiglettsCaveSign::
 	end
 `
 
-# By DIGLETT'S CAVE: a PAINTER who can't capture the scene. Catch every Route 11 grass POKéMON
+# In the middle of the route (31, 11): a PAINTER who can't capture the scene. Catch every Route 11 grass POKéMON
 # (CountUncaughtGrassSpecies) and she gives her SMEARGLE, Lv 15 (owner, 26 December). Before that a
 # scientist gave the LUCKY EGG here (now the gatehouse AIDE's).
 script Route11_EventScript_SmearglePainter {

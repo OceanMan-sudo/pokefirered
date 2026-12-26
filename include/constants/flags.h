@@ -317,7 +317,7 @@
 #define FLAG_GOT_ROUTE11_SMEARGLE 0x12B // was FLAG_0x12B
 #define FLAG_GOT_CELADON_CASTFORM 0x12C // was FLAG_0x12C
 #define FLAG_HIDE_DIGLETTS_CAVE_SOFT_SAND 0x12D // was FLAG_0x12D
-#define FLAG_0x12E               0x12E
+#define FLAG_DID_SLUGMA_TRADE    0x12E // was FLAG_0x12E
 #define FLAG_0x12F               0x12F
 #define FLAG_0x130               0x130
 #define FLAG_0x131               0x131

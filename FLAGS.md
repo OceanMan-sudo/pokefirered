@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x12E` and up (0x12A to 0x12D taken 26 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409B` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x12F` and up (0x12A to 0x12E taken 26 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409B` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -74,6 +74,7 @@ Free and checked (14 December 2026): `FLAG_0x12E` and up (0x12A to 0x12D taken 2
 | 0x0C3 | `FLAG_ROUTE6_FAT_MAN_ASKED` (was `FLAG_0x0C3`) | The FAT MAN has asked the player to quiet the trainers (changes his lines) |
 | 0x0C4 | `FLAG_GOT_LUCKY_EGG` (was `FLAG_0x0C4`) | Has the LUCKY EGG: from the Route 11 gatehouse AIDE (30 species caught) since 26 December, before that from the Route 11 survey |
 | 0x12C | `FLAG_GOT_CELADON_CASTFORM` (was `FLAG_0x12C`) | Celadon Condominiums roof room: took the CASTFORM (after the Champion) |
+| 0x12E | `FLAG_DID_SLUGMA_TRADE` (was `FLAG_0x12E`) | Route 11 gatehouse 2F: TURNER traded his SLUGMA for a MAGBY. `FLAG_DID_NINA_TRADE` (his old NIDORINA trade) is no longer used |
 | 0x12D | `FLAG_HIDE_DIGLETTS_CAVE_SOFT_SAND` (was `FLAG_0x12D`) | DIGLETT's CAVE SOFT SAND ball taken |
 | 0x12B | `FLAG_GOT_ROUTE11_SMEARGLE` (was `FLAG_0x12B`) | Route 11 PAINTER gave her SMEARGLE for catching every Route 11 grass POKéMON |
 | 0x0C5 | `FLAG_GOT_DIGLETTS_CAVE_SMOKE_BALL` (was `FLAG_0x0C5`) | Diglett's Cave (Vermilion side) OLD MAN gave the SMOKE BALL |
