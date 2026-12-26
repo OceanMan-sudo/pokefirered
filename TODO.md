@@ -70,7 +70,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [ ] **Name rater** moves to Cerulean City (now in Lavender, `LavenderTown_House2`)
 - [ ] **Nature changer** moves into the name rater's old house (now the OLD WOMAN in MR. FUJI's house, ¥9,800)
 - [ ] **Johto starter gift NPC in Silph Co.** after the Rocket mission (today one Johto starter comes from the Celadon Hotel rescue or the ROOST CAFE: decide how the two fit together)
-- [ ] **Berry houses** (Pewter, Celadon, Vermilion) restyled like Emerald's berry shop north of Petalburg Woods
+- [ ] **Berry houses** (Pewter, Celadon, Vermilion) restyled like Emerald's berry shop north of Petalburg Woods. Owner sent the Pretty Petal Flower Shop room 25 December; mockup of all three sent back the same night, waiting for his OK. It fits: Emerald's 15x9 room uses 53 metatiles, 105 tiles and 3 palettes (source: pret/pokeemerald, `pretty_petal_flower_shop` plus Emerald's `building`), as one new shared tileset. Planned places: sister (0, 3) behind the counter facing right, her POKéMON on the stool (6, 3), door mat (2–3, 8); Pewter PICNICKER (4, 4), WORKER (10, 5); Vermilion SAILOR (4, 4), NIDORAN♀ (9, 6), girl (10, 6); Celadon LASS (4, 4), SWIMMER♀ (9, 4), COOLTRAINER♀ (11, 6)
 - [ ] **Review the gatehouse east of Vermilion** (Route 11's east gatehouse, `Route11_EastEntrance`)
 - [x] ~~New place for TM30 SHADOW BALL~~: MR. FUJI's diaries quest in the Pokémon Mansion (21 December); the Route 15 AIDE gives the CHOICE BAND instead
 - [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)
