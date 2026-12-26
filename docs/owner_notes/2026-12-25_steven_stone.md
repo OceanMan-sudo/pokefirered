@@ -58,7 +58,7 @@ Sprites: [the owner's image](steven_stone_sprites.png), 3x size. Battle picture 
 - Dialogue as drafted, with lines re-broken so they clear the text arrow. Added by Claude: "Which FORME should it take?", a full-BAG line and "By the way, I still have something to thank you with." (BELDUM on a later visit if there was no room).
 - DEOXYS worn down but not caught comes back after the next Hall of Fame; running earlier brings it back on the next visit.
 - Its level-up moves are the same in every FORME (FireRed's ATTACK list, not changed).
-- **Played in an emulator:** every line, the whole battle, the ticket, the ferry to BIRTH ISLAND, catching DEOXYS and refusing the ball, BELDUM to the party, to the PC and with no room, all four FORMES in the menu, party, summary and battle. **Not played:** the triangle puzzle itself (unchanged), trades, the return after a Hall of Fame.
+- **Played in an emulator:** every line, the whole battle, the ticket, the ferry to BIRTH ISLAND, catching DEOXYS and refusing the ball, BELDUM to the party, to the PC and with no room, all four FORMES in the menu, party, summary and battle. The triangle puzzle too: from just below the triangle press A, then (A after each) down 1 left 3; up 5 right 3 face up; down 5 right 3; up 3 left 5; right 4; down 3 left 1; left 4; right 6; left 3 face down; up 3. **Not played:** trades, the return after a Hall of Fame.
 
 ## Dialogue draft
 
