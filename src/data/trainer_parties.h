@@ -886,17 +886,17 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Lass2[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_PkmnBreederHaley[] = {
-    {
-        .iv = 0,
-        .lvl = 18,
-        .species = SPECIES_TOGEPI,
-    },
+static const struct TrainerMonNoItemDefaultMoves sParty_AromaLadyHaley[] = {
     {
         .iv = 0,
         .lvl = 18,
         .species = SPECIES_SUNFLORA,
     },
+    {
+        .iv = 0,
+        .lvl = 18,
+        .species = SPECIES_TANGELA,
+    }
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_LassAnn[] = {
@@ -1766,12 +1766,17 @@ static const struct TrainerMonNoItemCustomMoves sParty_HikerNob[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_HikerWayne[] = {
+static const struct TrainerMonNoItemDefaultMoves sParty_AromaLadyIvy[] = {
     {
         .iv = 0,
         .lvl = 17,
-        .species = SPECIES_ONIX,
+        .species = SPECIES_CHIKORITA,
     },
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_EXEGGCUTE,
+    }
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_HikerAlan[] = {

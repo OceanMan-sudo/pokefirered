@@ -642,8 +642,8 @@ Route25_Text_ChadRematchIntro::
 	.string "Let's see how they do now!$"
 
 Route25_Text_HaleyRematchIntro::
-	.string "My POKéMON have grown up so\n"
-	.string "nicely! Let me show you!$"
+    .string "The flowers are in full bloom\n"
+    .string "again, and so are my POKéMON!$"
 
 Route25_Text_FranklinRematchIntro::
 	.string "I just trained up on MT. MOON,\n"
@@ -653,9 +653,10 @@ Route25_Text_NobRematchIntro::
 	.string "A POKéMANIAC lives on the cape.\n"
 	.string "Have you seen his collection?$"
 
-Route25_Text_WayneRematchIntro::
-	.string "You're going to see BILL again?\n"
-	.string "First, we battle!$"
+Route25_Text_IvyRematchIntro::
+    .string "That sweet scent brought you back,\n"
+    .string "didn't it?\p"
+    .string "Let's battle!$"
 
 Route24_Text_ShaneRematchIntro::
 	.string "I saw your feat from the grass!$"

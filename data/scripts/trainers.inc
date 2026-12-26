@@ -227,14 +227,14 @@ Route25_EventScript_KelseyRematch::
 	end
 
 Route25_EventScript_Haley::
-	trainerbattle_single TRAINER_PKMN_BREEDER_HALEY, Route25_Text_HaleyIntro, Route25_Text_HaleyDefeat
+	trainerbattle_single TRAINER_AROMA_LADY_HALEY, Route25_Text_HaleyIntro, Route25_Text_HaleyDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route25_EventScript_HaleyRematch
 	msgbox Route25_Text_HaleyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route25_EventScript_HaleyRematch::
-	trainerbattle_rematch TRAINER_PKMN_BREEDER_HALEY, Route25_Text_HaleyRematchIntro, Route25_Text_HaleyDefeat
+	trainerbattle_rematch TRAINER_AROMA_LADY_HALEY, Route25_Text_HaleyRematchIntro, Route25_Text_HaleyDefeat
 	msgbox Route25_Text_HaleyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -262,16 +262,16 @@ Route25_EventScript_NobRematch::
 	msgbox Route25_Text_NobPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route25_EventScript_Wayne::
-	trainerbattle_single TRAINER_HIKER_WAYNE, Route25_Text_WayneIntro, Route25_Text_WayneDefeat
+Route25_EventScript_Ivy::
+	trainerbattle_single TRAINER_AROMA_LADY_IVY, Route25_Text_IvyIntro, Route25_Text_IvyDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route25_EventScript_WayneRematch
-	msgbox Route25_Text_WaynePostBattle, MSGBOX_AUTOCLOSE
+	goto_if_eq VAR_RESULT, TRUE, Route25_EventScript_IvyRematch
+	msgbox Route25_Text_IvyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route25_EventScript_WayneRematch::
-	trainerbattle_rematch TRAINER_HIKER_WAYNE, Route25_Text_WayneRematchIntro, Route25_Text_WayneDefeat
-	msgbox Route25_Text_WaynePostBattle, MSGBOX_AUTOCLOSE
+Route25_EventScript_IvyRematch::
+	trainerbattle_rematch TRAINER_AROMA_LADY_IVY, Route25_Text_IvyRematchIntro, Route25_Text_IvyDefeat
+	msgbox Route25_Text_IvyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route25_EventScript_Flint::

@@ -66,20 +66,19 @@ Route25_Text_ChadPostBattle::
     .string "find an EGG!$"
 
 Route25_Text_HaleyIntro::
-    .string "Raising POKéMON from the moment\n"
-    .string "they hatch is so rewarding!\p"
-    .string "Want to see how strong mine have\n"
-    .string "grown?$"
+    .string "Stop and breathe in for a moment.\n"
+    .string "Aren't these flowers lovely?\p"
+    .string "My POKéMON smell even sweeter!$"
 
 Route25_Text_HaleyDefeat::
-    .string "Oh my! You've raised yours well,\n"
-    .string "too.$"
+    .string "Oh! We've wilted…$"
 
 Route25_Text_HaleyPostBattle::
-    .string "Watching a POKéMON hatch and grow\n"
-    .string "up is the most rewarding feeling.\p"
-    .string "You should try breeding POKéMON\n"
-    .string "yourself someday!$"
+    .string "I come here every day to tend the\n"
+    .string "flowers.\p"
+    .string "BILL never notices them. He's\n"
+    .string "always shut inside with that\l"
+    .string "machine of his.$"
 
 Route25_Text_FranklinIntro::
     .string "I just got down from MT. MOON,\n"
@@ -106,16 +105,20 @@ Route25_Text_NobPostBattle::
     .string "His collection includes many rare\n"
     .string "species of POKéMON.$"
 
-Route25_Text_WayneIntro::
-    .string "You're going to see BILL?\n"
-    .string "First, we battle!$"
+Route25_Text_IvyIntro::
+    .string "Do you smell that?\n"
+    .string "It's my CHIKORITA's leaf!\p"
+    .string "Come closer and I'll show you!$"
 
-Route25_Text_WayneDefeat::
-    .string "You're something.$"
+Route25_Text_IvyDefeat::
+    .string "You came up smelling like\n"
+    .string "roses!$"
 
-Route25_Text_WaynePostBattle::
+Route25_Text_IvyPostBattle::
     .string "The trail below is a shortcut to\n"
-    .string "CERULEAN CITY.$"
+    .string "CERULEAN CITY.\p"
+    .string "Just follow the scent of the\n"
+    .string "grass!$"
 
 Route25_Text_SeaCottageSign::
     .string "SEA COTTAGE\n"

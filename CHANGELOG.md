@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **AROMA LADIES on Route 25 (25 December, owner approved):** BREEDER HALEY is AROMA LADY HALEY (SUNFLORA 18, TANGELA 18) and HIKER WAYNE is AROMA LADY IVY (CHIKORITA 17, EXEGGCUTE 17; WOMAN_2 sprite), both with new lines; same trainer numbers (125, 184), so a save that beat the old ones counts these as beaten. VS SEEKER rematches use the same teams, as before. Builds; not yet tested by the owner.
 - **JESSIE & JAMES at Mt. Moon (25 December, owner approved, [notes](docs/owner_notes/2026-12-25_mt_moon_jessie_james.md)):** their first fight. JESSIE, JAMES and MEOWTH stop you just inside Mt. Moon with the motto and a double battle (EKANS 12, KOFFING 12, MEOWTH 10; 2 levels lower since his test), then run out of the entrance. It doesn't play on saves that have reached CERULEAN CITY. *Tested by the owner 25 December.*
 - **Route 3 and Mt. Moon trainers (25 December, owner):** LASS JANICE has NIDORAN♀ 12 in place of VULPIX (rematches: NIDORINA 23 and NIDOQUEEN 40 in place of VULPIX and NINETALES); LASS IRIS has TEDDIURSA 12 before her CLEFAIRY 14. Not yet tested by the owner.
 - **Debug menu: PROGRESS > RAINBOW PASS (25 December, owner's request):** gives the RAINBOW PASS as if CELIO had been given the RUBY (skips that quest), so STEVEN and all seven Sevii Islands can be tested. *Tested by the owner 25 December.* Goes with the debug menu before 1.0.

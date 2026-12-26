@@ -128,7 +128,7 @@
 #define TRAINER_LASS_RELI                        122
 #define TRAINER_LASS_ALI                         123
 #define TRAINER_LASS_2                           124
-#define TRAINER_PKMN_BREEDER_HALEY               125
+#define TRAINER_AROMA_LADY_HALEY                 125
 #define TRAINER_LASS_ANN                         126
 #define TRAINER_LASS_DAWN                        127
 #define TRAINER_LASS_PAIGE                       128
@@ -187,7 +187,7 @@
 #define TRAINER_HIKER_MARCOS                     181
 #define TRAINER_HIKER_FRANKLIN                   182
 #define TRAINER_HIKER_NOB                        183
-#define TRAINER_HIKER_WAYNE                      184
+#define TRAINER_AROMA_LADY_IVY                   184
 #define TRAINER_HIKER_ALAN                       185
 #define TRAINER_HIKER_BRICE                      186
 #define TRAINER_HIKER_CLARK                      187
