@@ -16,3 +16,9 @@ ViridianCity_PokemonCenter_1F_Text_PokeCentersHealMons::
     .string "They make all POKéMON completely\n"
     .string "healthy.$"
 
+ViridianCity_PokemonCenter_1F_Text_WatchSunRiseAndSet::
+    .string "Isn't it wonderful?\p"
+    .string "You can finally watch the sun rise\n"
+    .string "and set in KANTO!\p"
+    .string "It makes the world feel a little\n"
+    .string "more alive, don't you think?$"
