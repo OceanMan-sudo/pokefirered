@@ -137,3 +137,17 @@ VermilionCity_PokemonFanClub_Text_MonNotFriendlyYet::
 VermilionCity_PokemonFanClub_Text_Teddiursa::
     .string "It's a TEDDIURSA.\n"
     .string "It loves its TRAINER!$"
+
+VermilionCity_PokemonFanClub_Text_ChairmanChampion::
+    .string "{PLAYER}!\n"
+    .string "Our CHAMPION returns!\p"
+    .string "I've been telling everyone that\n"
+    .string "you're our most famous member!\p"
+    .string "…What? You never joined?\p"
+    .string "But I already had the plaque\n"
+    .string "engraved!\p"
+    .string "Well, since you're here, surely you\n"
+    .string "have time to hear about my\l"
+    .string "RAPIDASH!\p"
+    .string "No?\n"
+    .string "Too bad!$"

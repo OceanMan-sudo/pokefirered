@@ -18,7 +18,13 @@ VermilionCity_PokemonFanClub_EventScript_Chairman::
 	end
 
 VermilionCity_PokemonFanClub_EventScript_AlreadyHeardStory::
+	goto_if_set FLAG_SYS_GAME_CLEAR, VermilionCity_PokemonFanClub_EventScript_ChairmanChampion
 	msgbox VermilionCity_PokemonFanClub_Text_DidntComeToSeeAboutMonsAgain
+	release
+	end
+
+VermilionCity_PokemonFanClub_EventScript_ChairmanChampion::
+	msgbox VermilionCity_PokemonFanClub_Text_ChairmanChampion
 	release
 	end
 
