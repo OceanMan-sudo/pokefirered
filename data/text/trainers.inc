@@ -121,9 +121,9 @@ Route9_Text_AliciaRematchIntro::
 	.string "We're to battle again?\n"
 	.string "This time, you're mine!$"
 
-Route9_Text_ChrisRematchIntro::
-	.string "I haven't forgotten you were with\n"
-	.string "those good-looking POKéMON.$"
+Route9_Text_AJRematchIntro::
+	.string "I'm on a new winning streak, and\n"
+	.string "this time you won't break it!$"
 
 Route9_Text_DrewRematchIntro::
 	.string "I'm taking ROCK TUNNEL to go to\n"

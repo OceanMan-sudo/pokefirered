@@ -467,6 +467,7 @@ Apart from the new held items above, no items were created. These sources were a
 |---|---|
 | Cheri Berry | A boy in Pallet Town |
 | Miracle Seed, Mystic Water or Charcoal, matching your starter (a gift from Mom, replacing the Running Shoes) | Oak's aide in Pewter City |
+| Itemfinder, with a note from Mom (was the Route 11 aide's, for 30 species caught) | Daisy, just past the Cut tree on Route 9 |
 | Old Rod (catches GOLDEEN or REMORAID; POLIWAG or GOLDEEN in Viridian City and Pallet Town) | A fisherman by the east pond in Viridian City, if you say you love fishing |
 | Good Rod | Vermilion City house (replaces the original Old Rod there) |
 | 99 Rare Candies, refilled when you run out (Rare Candies can't be sold, 22 December) | Viridian City, House of Nuzlocke |

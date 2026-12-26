@@ -478,16 +478,16 @@ Route9_EventScript_ConnerRematch::
 	msgbox Route9_Text_ConnerPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route9_EventScript_Chris::
-	trainerbattle_single TRAINER_CAMPER_CHRIS, Route9_Text_ChrisIntro, Route9_Text_ChrisDefeat
+Route9_EventScript_AJ::
+	trainerbattle_single TRAINER_YOUNGSTER_AJ, Route9_Text_AJIntro, Route9_Text_AJDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route9_EventScript_ChrisRematch
-	msgbox Route9_Text_ChrisPostBattle, MSGBOX_AUTOCLOSE
+	goto_if_eq VAR_RESULT, TRUE, Route9_EventScript_AJRematch
+	msgbox Route9_Text_AJPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route9_EventScript_ChrisRematch::
-	trainerbattle_rematch TRAINER_CAMPER_CHRIS, Route9_Text_ChrisRematchIntro, Route9_Text_ChrisDefeat
-	msgbox Route9_Text_ChrisPostBattle, MSGBOX_AUTOCLOSE
+Route9_EventScript_AJRematch::
+	trainerbattle_rematch TRAINER_YOUNGSTER_AJ, Route9_Text_AJRematchIntro, Route9_Text_AJDefeat
+	msgbox Route9_Text_AJPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route9_EventScript_Drew::

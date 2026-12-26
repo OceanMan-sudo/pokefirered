@@ -11,15 +11,20 @@ Route9_Text_AliciaPostBattle::
     .string "You'll need FLASH to get through\n"
     .string "there.$"
 
-Route9_Text_ChrisIntro::
-    .string "Who's that walking there with those\n"
-    .string "good-looking POKéMON?$"
+Route9_Text_AJIntro::
+    .string "I'm A.J.! SANDSHREW and I have won\n"
+    .string "ninety-nine battles in a row!\p"
+    .string "You'll be number one hundred!$"
 
-Route9_Text_ChrisDefeat::
-    .string "Out like a light!$"
+Route9_Text_AJDefeat::
+    .string "No way!\n"
+    .string "Our winning streak!$"
 
-Route9_Text_ChrisPostBattle::
-    .string "Keep walking!$"
+Route9_Text_AJPostBattle::
+    .string "Evolve? SANDSHREW and I are going\n"
+    .string "to the top just like this.\p"
+    .string "We'll start over and win one\n"
+    .string "hundred in a row!$"
 
 Route9_Text_DrewIntro::
     .string "I'm taking the ROCK TUNNEL to\n"
@@ -106,3 +111,40 @@ Route9_Text_RouteSign::
 
 Route9_Text_Beedrill::
     .string "BEEDRILL: Bzzzz!$"
+
+Route9_Text_DaisyWaitUp::
+    .string "DAISY: {PLAYER}! Wait up!$"
+
+Route9_Text_DaisyFromYourMom::
+    .string "DAISY: Phew…\n"
+    .string "You're a hard one to catch!\p"
+    .string "I was having tea with your mom,\n"
+    .string "and she asked me to bring you this.$"
+
+Route9_Text_ReceivedItemfinderFromDaisy::
+    .string "{PLAYER} received the ITEMFINDER\n"
+    .string "from DAISY.$"
+
+Route9_Text_DaisyExplainItemfinder::
+    .string "DAISY: It tells you when there's an\n"
+    .string "item hidden nearby.\p"
+    .string "Try it out around here!\p"
+    .string "There's a note from her, too.\p"
+    .string "I didn't peek, I promise!\n"
+    .string "Giggle…\p"
+    .string "Take care, {PLAYER}!\n"
+    .string "And be nice to my brother!$"
+
+Route9_Text_NoteFromMom::
+    .string "There's a note attached…\p"
+    .string "Dear {PLAYER},\p"
+    .string "I found this while I was cleaning\n"
+    .string "your room.\p"
+    .string "You were always losing things,\n"
+    .string "so I thought this might help!\p"
+    .string "The world is full of little\n"
+    .string "treasures.\l"
+    .string "Don't rush past them all.\p"
+    .string "And if you ever feel lost yourself,\n"
+    .string "you can always find your way home.\p"
+    .string "Love, Mom$"

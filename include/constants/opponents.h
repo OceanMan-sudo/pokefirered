@@ -151,7 +151,7 @@
 #define TRAINER_CAMPER_RICKY                     145
 #define TRAINER_CAMPER_JEFF                      146
 #define TRAINER_CAMPER_2                         147
-#define TRAINER_CAMPER_CHRIS                     148
+#define TRAINER_YOUNGSTER_AJ                     148
 #define TRAINER_CAMPER_DREW                      149
 #define TRAINER_PICNICKER_DIANA                  150
 #define TRAINER_PICNICKER_NANCY                  151
@@ -640,9 +640,9 @@
 #define TRAINER_YOUNGSTER_YASU_3                 634
 #define TRAINER_ENGINEER_BERNIE_2                635
 #define TRAINER_GAMER_DARIAN_2                   636
-#define TRAINER_CAMPER_CHRIS_2                   637
-#define TRAINER_CAMPER_CHRIS_3                   638
-#define TRAINER_CAMPER_CHRIS_4                   639
+#define TRAINER_YOUNGSTER_AJ_2                   637
+#define TRAINER_YOUNGSTER_AJ_3                   638
+#define TRAINER_YOUNGSTER_AJ_4                   639
 #define TRAINER_PICNICKER_ALICIA_2               640
 #define TRAINER_PICNICKER_ALICIA_3               641
 #define TRAINER_PICNICKER_ALICIA_4               642

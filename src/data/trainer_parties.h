@@ -1201,16 +1201,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperJeff[] = {
 
 static const struct TrainerMonNoItemDefaultMoves sParty_Camper2[] = {DUMMY_TRAINER_MON};
 
-static const struct TrainerMonNoItemDefaultMoves sParty_CamperChris[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_YoungsterAJ[] = {
     {
         .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_MANKEY,
-    },
-    {
-        .iv = 0,
-        .lvl = 23,
-        .species = SPECIES_QUAGSIRE,
+        .lvl = 25,
+        .species = SPECIES_SANDSHREW,
+        .moves = {MOVE_DIG, MOVE_SLASH, MOVE_ROLLOUT, MOVE_SAND_TOMB},
     },
 };
 
@@ -1231,12 +1227,12 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperDrew[] = {
     {
         .iv = 0,
         .lvl = 23,
-        .species = SPECIES_FURRET,
+        .species = SPECIES_PHANPY,
     },
     {
         .iv = 0,
         .lvl = 23,
-        .species = SPECIES_FURRET,
+        .species = SPECIES_QUAGSIRE,
     },
 };
 
@@ -9528,42 +9524,30 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GamerDarian2[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_CamperChris2[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_YoungsterAJ2[] = {
     {
         .iv = 40,
-        .lvl = 26,
-        .species = SPECIES_MANKEY,
-    },
-    {
-        .iv = 40,
-        .lvl = 26,
-        .species = SPECIES_QUAGSIRE,
+        .lvl = 28,
+        .species = SPECIES_SANDSHREW,
+        .moves = {MOVE_DIG, MOVE_SLASH, MOVE_ROLLOUT, MOVE_SAND_TOMB},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_CamperChris3[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_YoungsterAJ3[] = {
     {
         .iv = 60,
-        .lvl = 41,
-        .species = SPECIES_PRIMEAPE,
-    },
-    {
-        .iv = 60,
-        .lvl = 41,
-        .species = SPECIES_QUAGSIRE,
+        .lvl = 43,
+        .species = SPECIES_SANDSHREW,
+        .moves = {MOVE_DIG, MOVE_SLASH, MOVE_ROLLOUT, MOVE_SAND_TOMB},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_CamperChris4[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_YoungsterAJ4[] = {
     {
         .iv = 120,
-        .lvl = 54,
-        .species = SPECIES_PRIMEAPE,
-    },
-    {
-        .iv = 120,
-        .lvl = 54,
-        .species = SPECIES_QUAGSIRE,
+        .lvl = 56,
+        .species = SPECIES_SANDSHREW,
+        .moves = {MOVE_DIG, MOVE_SLASH, MOVE_ROLLOUT, MOVE_SAND_TOMB},
     },
 };
 
