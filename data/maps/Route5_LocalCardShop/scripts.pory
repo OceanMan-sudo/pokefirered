@@ -7,6 +7,12 @@ script Route5_LocalCardShop_EventScript_Owner {
     lock
     faceplayer
     if (var(VAR_CARD_SHOP_QUEST) == 2) {
+        # No RAINBOW PASS yet: the ferry can't take the MYSTIC TICKET (owner, 26 December)
+        if (var(VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F) < 5) {
+            msgbox(format("I still can't believe I got to see a real BASE SET CHARIZARD!\pAny luck finding a RAINBOW PASS?\pNAVEL ROCK isn't going anywhere, so take your time!", 200))
+            release
+            end
+        }
         msgbox(format("I still can't believe I got to see a real BASE SET CHARIZARD!\pEnjoy your trip to NAVEL ROCK. Tell me what you find there!"))
         release
         end
@@ -39,6 +45,11 @@ script Route5_LocalCardShop_EventScript_OwnerSeesCharizard {
     giveitem_msg(Route5_LocalCardShop_Text_ReceivedMysticTicket, ITEM_MYSTIC_TICKET)
     setflag(FLAG_ENABLE_SHIP_NAVEL_ROCK)
     setvar(VAR_CARD_SHOP_QUEST, 2)
+    if (var(VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F) < 5) {
+        msgbox(format("Show the MYSTIC TICKET at the SEAGALLOP FERRY in VERMILION CITY's port…\p…Although, they won't take you that far without a RAINBOW PASS.\pI hear someone in the SEVII ISLANDS hands them out.\pHang on to that ticket. A TRAINER like you is bound to get a pass someday!\pAnd keep that CHARIZARD safe. It belongs in your collection!", 200))
+        release
+        end
+    }
     msgbox(format("Show the MYSTIC TICKET at the SEAGALLOP FERRY in VERMILION CITY's port.\pAnd keep that CHARIZARD safe. It belongs in your collection!"))
     release
     end
