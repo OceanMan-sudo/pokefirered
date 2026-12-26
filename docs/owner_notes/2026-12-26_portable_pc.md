@@ -19,6 +19,12 @@ Owner: BILL gives it after the Champion, once he is back in his cottage. It must
 - Every cave and building was walked in a simulation from its outdoor entrances without SURF, counting holes and falls (map data only, not played in the game). Only the Seafoam Islands have a trap: box the SURF user on Route 20, walk in, fall into the water on the lower floors (the game puts you on the water without a SURF user) and climb out on ARTICUNO's platform on B4F, or a small ledge on B3F once the currents are stopped. Only an ESCAPE ROPE, DIG or blacking out would get you off.
 - Fix: on Route 20 only, the PORTABLE PC won't close while no party POKéMON can use SURF (`GetPartyMonForFieldMove`) but a boxed one can (`IsSurfMonLeftInBoxOnRoute20`, `src/field_specials.c`).
 
+## Owner's test (26 December)
+
+- Got the PORTABLE PC from BILL and used it on RESORT GORGEOUS. **Not tested yet:** in a cave, on the water, the new trainers (HALEY, IVY, BUTCH, CASSIDY).
+- He could release every POKéMON he thought could SURF. Cause: the rule counts every species that can learn HM03, even if it doesn't know it, and these are easy to miss: PIKACHU, RAICHU, NIDOQUEEN, NIDOKING, LICKITUNG, RHYDON, KANGASKHAN, TAUROS, SNORLAX, the DRATINI line, MEWTWO, MEW, FURRET, SNEASEL, MILTANK, TYRANITAR, LUGIA. FLY plays no part. Replayed there in an emulator with a FLY user in the party: LAPRAS could go while SNORLAX was left, SNORLAX was refused.
+- BILL's lines changed at his request: no more "check out my PC" after the gift, and an everyday line once the RUBY and SAPPHIRE quest is done. If the planned new postgame quest replaces that one, point `FLAG_SYS_CAN_LINK_WITH_RS` in the Sea Cottage script at it.
+
 ## As built
 
 - `FieldUseFunc_PortablePc` (`src/item_use.c`) checks the place and starts `EventScript_PortablePC` (`data/scripts/pc.inc`). Gift in `data/maps/Route25_SeaCottage/scripts.inc`, `FLAG_GOT_PORTABLE_PC` (0x12A). Also refused in the Union Room.
@@ -30,7 +36,7 @@ Owner: BILL gives it after the Champion, once he is back in his cottage. It must
 - First talk: "BILL: {PLAYER}! Or should I say, CHAMPION! I always knew you had it in you!" / "And your timing's perfect. Remember that PC I had in pieces all over the floor?" / "Well, I finally finished it! It only caught fire twice!" / "I want you to have the very first one. Go on, take it!"
 - "{PLAYER} received the PORTABLE PC from BILL."
 - "It links right up to your POKéMON boxes. You can swap your team wherever you are!" / "Well, almost. The signal can't get through solid rock, so it won't work in caves. And the POKéMON LEAGUE doesn't allow it." / "And please don't use it while you're surfing. I dropped the last one in the sea."
-- Later talks: "BILL: How's the PORTABLE PC treating you? If it starts smoking, just blow on it. That's what I do!", then his usual line about his rare POKéMON.
+- Later talks: "BILL: How's the PORTABLE PC treating you? If it starts smoking, just blow on it. That's what I do!", until the RUBY and SAPPHIRE quest is done; then "{PLAYER}! Thanks for visiting! It gets quiet out here." / "Isn't technology amazing? Put a POKéMON in a PC here, and it comes out half a world away! I helped build it, and I still can't believe it works!"
 - Used in a cave: "There's no signal here…"
 - Used in a POKéMON LEAGUE room: "PCs aren't allowed in here!"
 - Used while surfing: "Better not. It might fall in the water!"

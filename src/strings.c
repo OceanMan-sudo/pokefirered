@@ -146,7 +146,6 @@ const u8 gOtherText_SortName[] = _("NAME");
 const u8 gOtherText_SortType[] = _("TYPE");
 const u8 gOtherText_SortAmount[] = _("AMOUNT");
 const u8 gOtherText_RegisterL[] = _("L BUTTON");
-const u8 gText_RegisteredL[] = _("L");
 const u8 gText_RegisterToWhichButton[] = _("Register to which\nbutton?");
 const u8 gText_PokeSum_DexNoUnknown[] = _("???");
 const u8 gText_FiveMarks[] = _("?????");

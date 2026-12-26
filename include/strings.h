@@ -163,7 +163,6 @@ extern const u8 gOtherText_SortName[];
 extern const u8 gOtherText_SortType[];
 extern const u8 gOtherText_SortAmount[];
 extern const u8 gOtherText_RegisterL[];
-extern const u8 gText_RegisteredL[];
 extern const u8 gText_RegisterToWhichButton[];
 extern const u8 gOtherText_WhereShouldTheStrVar1BePlaced[];
 extern const u8 gOtherText_Powder[];

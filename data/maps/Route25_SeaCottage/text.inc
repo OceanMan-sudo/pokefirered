@@ -149,3 +149,12 @@ Route25_SeaCottage_Text_HowsPortablePC::
     .string "treating you?\p"
     .string "If it starts smoking, just blow on\n"
     .string "it. That's what I do!$"
+
+Route25_SeaCottage_Text_ThanksForVisiting::
+    .string "BILL: {PLAYER}! Thanks for visiting!\n"
+    .string "It gets quiet out here.\p"
+    .string "Isn't technology amazing?\p"
+    .string "Put a POKéMON in a PC here, and it\n"
+    .string "comes out half a world away!\p"
+    .string "I helped build it, and I still can't\n"
+    .string "believe it works!$"

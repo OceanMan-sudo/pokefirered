@@ -360,6 +360,7 @@ static const struct ScrollArrowsTemplate sPocketSwitchArrowPairTemplate_Deposit 
 };
 
 static const u8 sBlit_SelectButton[] = INCBIN_U8("graphics/interface/select_button.4bpp");
+static const u8 sBlit_LButton[] = INCBIN_U8("graphics/interface/l_button.4bpp");
 
 #define tSwitchDir     data[11]
 #define tSwitchCounter data[12]
@@ -787,7 +788,7 @@ static void BagListMenuItemPrintFunc(u8 windowId, u32 itemId, u8 y)
         }
         else if (gSaveBlock1Ptr->registeredItemL != ITEM_NONE && gSaveBlock1Ptr->registeredItemL == bagItemId)
         {
-            BagPrintTextOnWindow(windowId, FONT_SMALL, gText_RegisteredL, 0x72, y, 0, 0, 0xFF, 1);
+            BlitBitmapToWindow(windowId, sBlit_LButton, 0x70, y, 0x18, 0x10);
         }
     }
 }

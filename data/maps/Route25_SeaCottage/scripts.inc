@@ -155,9 +155,15 @@ Route25_SeaCottage_EventScript_BillGivePortablePC::
 	release
 	end
 
+@ Until the RUBY and SAPPHIRE quest is done he asks about the PORTABLE PC; after it, his everyday line (owner, 26 December)
 Route25_SeaCottage_EventScript_BillAfterPortablePC::
+	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, Route25_SeaCottage_EventScript_BillEveryday
 	msgbox Route25_SeaCottage_Text_HowsPortablePC
-	msgbox Route25_SeaCottage_Text_CheckOutRareMonsOnPC
+	release
+	end
+
+Route25_SeaCottage_EventScript_BillEveryday::
+	msgbox Route25_SeaCottage_Text_ThanksForVisiting
 	release
 	end
 
