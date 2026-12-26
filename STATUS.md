@@ -32,6 +32,7 @@
 
 ## Suggested and not yet answered
 
+- **Celadon Dept. Store pay phones:** plan and dialogue drafted 26 December, waiting for the owner's OK; nothing built ([notes](docs/owner_notes/2026-12-26_pay_phones.md)).
 - **`.gitattributes`: add `*.pory text eol=lf`.** On 25 December five `.pory` files showed as locally changed on the owner's computer and blocked `git pull`, probably only line endings (`.pory` is the one script type without the rule). He was given a `git stash push` of those five files; if he had real edits, they are in that stash. Offered 25 December.
 - **More lights on the ground at night:** Cycling Road's lamps are in and tested (25 December). Which other places should get them? Claude's suggestions: light from POKéMON CENTER, MART and Game Corner doors (no new art), then lamp posts in Celadon, Saffron and Vermilion that he places in Porymap ([notes](docs/owner_notes/2026-12-25_lamp_lights.md)).
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
