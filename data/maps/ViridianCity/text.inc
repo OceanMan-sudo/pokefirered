@@ -91,6 +91,15 @@ ViridianCity_Text_HowsTeachyTVHelping::
     .string "Incidentally, is my old TEACHY TV\n"
     .string "helping you?$"
 
+ViridianCity_Text_WhoTaughtTheChampion::
+    .string "Well, now, I've had my coffee,\n"
+    .string "and… Hm?\p"
+    .string "You're the CHAMPION?\p"
+    .string "And who taught you how to catch\n"
+    .string "a POKéMON?\p"
+    .string "Me! Wahaha!\p"
+    .string "You're welcome.$"
+
 ViridianCity_Text_MyGrandsonOnTheShow::
     .string "Wahaha!\n"
     .string "It's my grandson on the show!\p"
