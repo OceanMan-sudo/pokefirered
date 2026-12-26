@@ -1,57 +1,71 @@
-.set LOCALID_EEVEE_POKEBALL, 2
+.set LOCALID_CASTFORM_POKEBALL, 2
 
 CeladonCity_Condominiums_RoofRoom_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CeladonCity_Condominiums_RoofRoom_OnTransition
 	.byte 0
+
+@ CASTFORM's ball is on the table once the player is CHAMPION; before that, a note (owner, 26 December)
+CeladonCity_Condominiums_RoofRoom_OnTransition::
+	setflag FLAG_TEMP_2
+	goto_if_unset FLAG_SYS_GAME_CLEAR, CeladonCity_Condominiums_RoofRoom_EventScript_NoBall
+	goto_if_set FLAG_GOT_CELADON_CASTFORM, CeladonCity_Condominiums_RoofRoom_EventScript_NoBall
+	clearflag FLAG_TEMP_2
+CeladonCity_Condominiums_RoofRoom_EventScript_NoBall::
+	end
+
+CeladonCity_Condominiums_RoofRoom_EventScript_CastformNote::
+	msgbox CeladonCity_Condominiums_RoofRoom_Text_CastformNote, MSGBOX_SIGN
+	end
 
 CeladonCity_Condominiums_RoofRoom_EventScript_BlackBelt::
 	msgbox CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow, MSGBOX_NPC
 	end
 
-CeladonCity_Condominiums_RoofRoom_EventScript_EeveeBall::
+CeladonCity_Condominiums_RoofRoom_EventScript_CastformBall::
 	lock
 	faceplayer
-	setvar VAR_TEMP_1, SPECIES_SMEARGLE
-	givemon SPECIES_SMEARGLE, 25
-	goto_if_eq VAR_RESULT, 0, CeladonCity_Condominiums_RoofRoom_EventScript_GetEeveeParty
-	goto_if_eq VAR_RESULT, 1, CeladonCity_Condominiums_RoofRoom_EventScript_GetEeveePC
+	setvar VAR_TEMP_1, SPECIES_CASTFORM
+	givemon SPECIES_CASTFORM, 25
+	goto_if_eq VAR_RESULT, 0, CeladonCity_Condominiums_RoofRoom_EventScript_GetCastformParty
+	goto_if_eq VAR_RESULT, 1, CeladonCity_Condominiums_RoofRoom_EventScript_GetCastformPC
 	goto_if_eq VAR_RESULT, 2, EventScript_NoMoreRoomForPokemon
 	release
 	end
 
-CeladonCity_Condominiums_RoofRoom_EventScript_GetEeveeParty::
-	removeobject LOCALID_EEVEE_POKEBALL
+CeladonCity_Condominiums_RoofRoom_EventScript_GetCastformParty::
+	removeobject LOCALID_CASTFORM_POKEBALL
 	playfanfare MUS_LEVEL_UP
-	message CeladonCity_Condominiums_RoofRoom_Text_ObtainedASmeargle
+	message CeladonCity_Condominiums_RoofRoom_Text_ObtainedACastform
 	waitmessage
 	waitfanfare
-	bufferspeciesname STR_VAR_1, SPECIES_SMEARGLE
+	bufferspeciesname STR_VAR_1, SPECIES_CASTFORM
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CeladonCity_Condominiums_RoofRoom_EventScript_SetGotEevee
+	goto_if_eq VAR_RESULT, NO, CeladonCity_Condominiums_RoofRoom_EventScript_SetGotCastform
 	call EventScript_GetGiftMonPartySlot
 	call EventScript_ChangePokemonNickname
-	goto CeladonCity_Condominiums_RoofRoom_EventScript_SetGotEevee
+	goto CeladonCity_Condominiums_RoofRoom_EventScript_SetGotCastform
 	end
 
-CeladonCity_Condominiums_RoofRoom_EventScript_GetEeveePC::
-	removeobject LOCALID_EEVEE_POKEBALL
+CeladonCity_Condominiums_RoofRoom_EventScript_GetCastformPC::
+	removeobject LOCALID_CASTFORM_POKEBALL
 	playfanfare MUS_LEVEL_UP
-	message CeladonCity_Condominiums_RoofRoom_Text_ObtainedASmeargle
+	message CeladonCity_Condominiums_RoofRoom_Text_ObtainedACastform
 	waitmessage
 	waitfanfare
-	bufferspeciesname STR_VAR_1, SPECIES_SMEARGLE
+	bufferspeciesname STR_VAR_1, SPECIES_CASTFORM
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CeladonCity_Condominiums_RoofRoom_EventScript_TransferEeveeToPC
+	goto_if_eq VAR_RESULT, NO, CeladonCity_Condominiums_RoofRoom_EventScript_TransferCastformToPC
 	call EventScript_NameReceivedBoxMon
-	goto CeladonCity_Condominiums_RoofRoom_EventScript_TransferEeveeToPC
+	goto CeladonCity_Condominiums_RoofRoom_EventScript_TransferCastformToPC
 	end
 
-CeladonCity_Condominiums_RoofRoom_EventScript_TransferEeveeToPC::
+CeladonCity_Condominiums_RoofRoom_EventScript_TransferCastformToPC::
 	call EventScript_TransferredToPC
-	goto CeladonCity_Condominiums_RoofRoom_EventScript_SetGotEevee
+	goto CeladonCity_Condominiums_RoofRoom_EventScript_SetGotCastform
 	end
 
-CeladonCity_Condominiums_RoofRoom_EventScript_SetGotEevee::
-	setflag FLAG_GOT_EEVEE
+CeladonCity_Condominiums_RoofRoom_EventScript_SetGotCastform::
+	setflag FLAG_GOT_CELADON_CASTFORM
 	release
 	end
 

@@ -315,8 +315,8 @@
 #define FLAG_MET_ROCKET_TRIO_MT_MOON 0x129 // was FLAG_0x129: JESSIE, JAMES and MEOWTH have stopped the player at the entrance
 #define FLAG_GOT_PORTABLE_PC      0x12A // was FLAG_0x12A: BILL gave the PORTABLE PC (after the Champion)
 #define FLAG_GOT_ROUTE11_SMEARGLE 0x12B // was FLAG_0x12B
-#define FLAG_0x12C               0x12C
-#define FLAG_0x12D               0x12D
+#define FLAG_GOT_CELADON_CASTFORM 0x12C // was FLAG_0x12C
+#define FLAG_HIDE_DIGLETTS_CAVE_SOFT_SAND 0x12D // was FLAG_0x12D
 #define FLAG_0x12E               0x12E
 #define FLAG_0x12F               0x12F
 #define FLAG_0x130               0x130

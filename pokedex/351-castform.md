@@ -27,6 +27,8 @@ Does not evolve.
 
 Not found in the wild in FireRed.
 
+- Gift: Celadon City Condominiums Roof Room, level 25
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

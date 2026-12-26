@@ -73,8 +73,8 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [x] **Berry houses** (Pewter, Celadon, Vermilion) restyled as Emerald's Pretty Petal Flower Shop, built and tested 25 December ([CHANGELOG](CHANGELOG.md))
 - [ ] **Review the gatehouse east of Vermilion** (Route 11's east gatehouse, `Route11_EastEntrance`), (its upstairs AIDE gives the LUCKY EGG since 26 December)
 - [x] ~~New place for TM30 SHADOW BALL~~: MR. FUJI's diaries quest in the Pokémon Mansion (21 December); the Route 15 AIDE gives the CHOICE BAND instead
-- [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)
-- [ ] **SOFT SAND in Diglett's Cave** (today only a Game Corner prize)
+- [x] **HARD STONE in Rock Tunnel:** B1F (9, 2) since 21 December (was a MAX ETHER)
+- [x] **SOFT SAND in Diglett's Cave:** (45, 40) since 26 December
 - [ ] **Notes by location** (owner, 23 December, during the final pass-through): organise the notes so each location has its own page listing everything changed there
 - [ ] **Female PSYCHICS in the Saffron Gym** (owner, 25 December, during the final checkups): the picture `TRAINER_PIC_PSYCHIC_F` is only used on the Sevii Islands now; the gym's four PSYCHICS (JOHAN, CAMERON, PRESTON, TYRON) are all male
 - [ ] **Island trainer classes earlier in the game** (owner, 25 December, during the final checkups): sprinkle some of them into Kanto. Only on the islands now: AROMA LADY, PAINTER, LADY, TUBER, female PSYCHIC, male PKMN RANGER. One battle in Kanto: female PKMN RANGER (Victory Road), CRUSH GIRL (Route 14), CRUSH KIN (Route 15), COOL COUPLE (Victory Road). Which ones and where: agree with him first. **Decided 25 December, Route 25:** BREEDER HALEY becomes an AROMA LADY (SUNFLORA, TANGELA 18) and HIKER WAYNE an AROMA LADY with a matching team; everyone else there stays. PAINTER goes on **Route 11, east of Vermilion** (owner, 26 December); {PKMN} RANGER doesn't fit Route 25 (owner). **Built 25 December** (WAYNE is now IVY), tested 26 December ([CHANGELOG](CHANGELOG.md))

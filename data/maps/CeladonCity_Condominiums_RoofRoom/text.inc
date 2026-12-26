@@ -4,8 +4,16 @@ CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow::
     .string "game.\p"
     .string "Who knows? Maybe it'll work.$"
 
-CeladonCity_Condominiums_RoofRoom_Text_ObtainedASmeargle::
-    .string "{PLAYER} obtained a SMEARGLE!$"
+CeladonCity_Condominiums_RoofRoom_Text_ObtainedACastform::
+    .string "{PLAYER} obtained a CASTFORM!$"
+
+CeladonCity_Condominiums_RoofRoom_Text_CastformNote::
+    .string "It's a note.\p"
+    .string "“I'm out chasing a POKéMON that\n"
+    .string "changes with the weather.\p"
+    .string "If you ever become the CHAMPION,\n"
+    .string "come back here.\p"
+    .string "I'll have one waiting for you!”$"
 
 CeladonCity_Condominiums_RoofRoom_Text_BoxIsFull::
     .string "ポケモンが　いっぱいだ\n"

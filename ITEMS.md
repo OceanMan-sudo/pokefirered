@@ -46,7 +46,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | LEFTOVERS | Route 12 (hidden); Route 16 (hidden) |
 | DRAGON SCALE | Celadon City Department Store 4F (shop); Route 12 North Entrance 2F (given or found (script)); Six Island Water Path (item ball) |
 | LIGHT BALL | Pewter City Museum 2F (given or found (script)) |
-| SOFT SAND | Celadon City Game Corner Prize Room (Game Corner prize) |
+| SOFT SAND | Celadon City Game Corner Prize Room (Game Corner prize); Digletts Cave B1F (item ball) |
 | HARD STONE | Celadon City Game Corner Prize Room (Game Corner prize); Rock Tunnel B1F (item ball) |
 | MIRACLE SEED | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | BLACKGLASSES | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B3F (item ball) |

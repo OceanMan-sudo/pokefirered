@@ -2936,29 +2936,33 @@ static const struct TrainerMonNoItemCustomMoves sParty_GamerJasper[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_GamerDirk[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_GamerDirk[] = {
     {
         .iv = 0,
         .lvl = 19,
         .species = SPECIES_AIPOM,
+        .moves = {MOVE_METRONOME, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
         .iv = 0,
         .lvl = 19,
         .species = SPECIES_AIPOM,
+        .moves = {MOVE_METRONOME, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_GamerDarian[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_GamerDarian[] = {
     {
         .iv = 0,
         .lvl = 20,
-        .species = SPECIES_FARFETCHD,
+        .species = SPECIES_MACHOP,
+        .moves = {MOVE_METRONOME, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
         .iv = 0,
         .lvl = 20,
-        .species = SPECIES_MURKROW,
+        .species = SPECIES_TOGETIC,
+        .moves = {MOVE_METRONOME, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
 };
 
@@ -9542,16 +9546,18 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PainterGeorgia2[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_GamerDarian2[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_GamerDarian2[] = {
     {
         .iv = 60,
         .lvl = 41,
-        .species = SPECIES_FARFETCHD,
+        .species = SPECIES_MACHOP,
+        .moves = {MOVE_METRONOME, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
     {
         .iv = 60,
         .lvl = 41,
-        .species = SPECIES_MURKROW,
+        .species = SPECIES_TOGETIC,
+        .moves = {MOVE_METRONOME, MOVE_NONE, MOVE_NONE, MOVE_NONE},
     },
 };
 
