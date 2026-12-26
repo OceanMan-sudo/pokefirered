@@ -1172,6 +1172,7 @@ EventScript_GetElevatorFloor::
 	return
 
 	.include "data/scripts/aide.inc"
+	.include "data/scripts/gym_guy.inc"
 
 EventScript_CancelMessageBox::
 	special DoPicboxCancel

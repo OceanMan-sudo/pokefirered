@@ -73,6 +73,7 @@ SaffronCity_Gym_EventScript_Tasha::
 SaffronCity_Gym_EventScript_GymGuy::
 	lock
 	faceplayer
+	goto_if_set FLAG_SYS_GAME_CLEAR, GymGuy_EventScript_Champion
 	goto_if_set FLAG_DEFEATED_SABRINA, SaffronCity_Gym_EventScript_GymGuyPostVictory
 	msgbox SaffronCity_Gym_Text_GymGuyAdvice
 	release

@@ -67,6 +67,7 @@ FuchsiaCity_Gym_EventScript_Nate::
 FuchsiaCity_Gym_EventScript_GymGuy::
 	lock
 	faceplayer
+	goto_if_set FLAG_SYS_GAME_CLEAR, GymGuy_EventScript_Champion
 	goto_if_set FLAG_DEFEATED_KOGA, FuchsiaCity_Gym_EventScript_GymGuyPostVictory
 	msgbox FuchsiaCity_Gym_Text_GymGuyAdvice
 	release

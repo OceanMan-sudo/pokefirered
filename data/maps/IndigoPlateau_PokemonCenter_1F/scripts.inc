@@ -35,7 +35,11 @@ IndigoPlateau_PokemonCenter_1F_EventScript_SeviiIslandComplete::
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_GymGuy::
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_GymGuyAdvice, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_SYS_GAME_CLEAR, GymGuy_EventScript_Champion
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_GymGuyAdvice
+	release
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_Clerk::
