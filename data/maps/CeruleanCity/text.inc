@@ -50,26 +50,28 @@ CeruleanCity_Text_RivalVictory::
 CeruleanCity_Text_GruntIntro::
     .string "Hey! Stay out!\n"
     .string "It's not your yard!\p"
-    .string "…Huh?\n"
-    .string "Me?\p"
-    .string "I'm an innocent bystander!\n"
-    .string "Don't you believe me?{PLAY_BGM}{MUS_ENCOUNTER_ROCKET}$"
+    .string "…Huh? Me?\n"
+    .string "I'm an innocent bystander!\p"
+    .string "Don't you believe me?{PLAY_BGM}{MUS_ENCOUNTER_ROCKET}\p"
+    .string "Wait… You're that kid from the\n"
+    .string "bridge! BOTCH told me about you!\p"
+    .string "I'm CASSIDY of TEAM ROCKET, and\n"
+    .string "I won't be as easy as he was!$"
 
 CeruleanCity_Text_GruntDefeat::
-    .string "GRUNT: Stop! I give up!\n"
-    .string "I'll leave quietly!$"
+    .string "No wonder BOTCH lost to you!$"
 
 CeruleanCity_Text_OkayIllReturnStolenTM::
-    .string "…Okay.\n"
-    .string "I'll return the TM I stole.$"
+    .string "Ugh, fine!\n"
+    .string "Take your precious TM!$"
 
 CeruleanCity_Text_RecoveredTM28FromGrunt::
     .string "{PLAYER} recovered TM28 from\n"
-    .string "the TEAM ROCKET GRUNT.$"
+    .string "CASSIDY.$"
 
 CeruleanCity_Text_BetterGetMovingBye::
-    .string "I better get moving!\n"
-    .string "Bye!$"
+    .string "If you see my partner again, you\n"
+    .string "never saw me. Got it, twerp?$"
 
 CeruleanCity_Text_MakeRoomForThisCantRun::
     .string "Make room for this!\n"

@@ -3516,6 +3516,27 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cassidy = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// The same CASSIDY in the shared pink slot, for Cerulean City (26 December 2026): the boy, the Cut trees and others there are
+// green, and the only pink one (SLOWBRO, (36, 24)) is never loaded together with her at (33, 6)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CassidyPinkSlot = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_CASSIDY,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Cassidy,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // JANINE (postgame, Fuchsia City (40, 6), in place of the gossiping LASS): owner's sheet, halved by
 // dev_scripts/fuchsia/make_gfx.py; own palette in the special NPC palette slot (13 December 2026)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Janine = {

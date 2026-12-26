@@ -345,7 +345,7 @@ CeruleanCity_EventScript_Grunt::
 # 173 "data/maps/CeruleanCity/scripts.pory"
 	faceplayer
 # 174 "data/maps/CeruleanCity/scripts.pory"
-	goto_if_defeated TRAINER_TEAM_ROCKET_GRUNT_5, CeruleanCity_EventScript_GruntDefeated
+	goto_if_defeated TRAINER_CERULEAN_CASSIDY, CeruleanCity_EventScript_GruntDefeated
 # 175 "data/maps/CeruleanCity/scripts.pory"
 	message CeruleanCity_Text_GruntIntro
 # 176 "data/maps/CeruleanCity/scripts.pory"
@@ -355,7 +355,7 @@ CeruleanCity_EventScript_Grunt::
 # 178 "data/maps/CeruleanCity/scripts.pory"
 	waitbuttonpress
 # 179 "data/maps/CeruleanCity/scripts.pory"
-	trainerbattle_no_intro TRAINER_TEAM_ROCKET_GRUNT_5, CeruleanCity_Text_GruntDefeat
+	trainerbattle_no_intro TRAINER_CERULEAN_CASSIDY, CeruleanCity_Text_GruntDefeat
 # 180 "data/maps/CeruleanCity/scripts.pory"
 	setvar VAR_MAP_SCENE_CERULEAN_CITY_ROCKET, 1
 # 181 "data/maps/CeruleanCity/scripts.pory"
@@ -395,7 +395,7 @@ CeruleanCity_EventScript_GruntDefeated::
 # 198 "data/maps/CeruleanCity/scripts.pory"
 CeruleanCity_EventScript_NoRoomForTM28::
 # 199 "data/maps/CeruleanCity/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
+	textcolor NPC_TEXT_COLOR_FEMALE
 # 200 "data/maps/CeruleanCity/scripts.pory"
 	msgbox CeruleanCity_Text_MakeRoomForThisCantRun
 # 201 "data/maps/CeruleanCity/scripts.pory"
@@ -447,13 +447,13 @@ CeruleanCity_EventScript_GruntTriggerBottom::
 # 224 "data/maps/CeruleanCity/scripts.pory"
 CeruleanCity_EventScript_GruntTrigger::
 # 225 "data/maps/CeruleanCity/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
+	textcolor NPC_TEXT_COLOR_FEMALE
 # 226 "data/maps/CeruleanCity/scripts.pory"
 	msgbox CeruleanCity_Text_GruntIntro
 # 227 "data/maps/CeruleanCity/scripts.pory"
 	setvar VAR_LAST_TALKED, LOCALID_GRUNT
 # 228 "data/maps/CeruleanCity/scripts.pory"
-	trainerbattle_no_intro TRAINER_TEAM_ROCKET_GRUNT_5, CeruleanCity_Text_GruntDefeat
+	trainerbattle_no_intro TRAINER_CERULEAN_CASSIDY, CeruleanCity_Text_GruntDefeat
 # 229 "data/maps/CeruleanCity/scripts.pory"
 	setvar VAR_MAP_SCENE_CERULEAN_CITY_ROCKET, 1
 # 230 "data/maps/CeruleanCity/scripts.pory"

@@ -189,8 +189,9 @@
 #define OBJ_EVENT_GFX_DELIBIRD 185
 #define OBJ_EVENT_GFX_DROWZEE 186
 #define OBJ_EVENT_GFX_STEVEN 187
+#define OBJ_EVENT_GFX_CASSIDY_PINK_SLOT 188 // CASSIDY for maps with green sprites but no pink ones near her (Cerulean City)
 
-#define NUM_OBJ_EVENT_GFX     188
+#define NUM_OBJ_EVENT_GFX     189
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

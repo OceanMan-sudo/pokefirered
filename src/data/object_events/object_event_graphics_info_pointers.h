@@ -57,6 +57,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CyclistF;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RichBoy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Butch;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cassidy;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CassidyPinkSlot;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Janine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SafariNephew;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Girafarig;
@@ -377,4 +378,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DELIBIRD]                = &gObjectEventGraphicsInfo_Delibird,
     [OBJ_EVENT_GFX_DROWZEE]                 = &gObjectEventGraphicsInfo_Drowzee,
     [OBJ_EVENT_GFX_STEVEN]                  = &gObjectEventGraphicsInfo_Steven,
+    [OBJ_EVENT_GFX_CASSIDY_PINK_SLOT]       = &gObjectEventGraphicsInfo_CassidyPinkSlot,
 };

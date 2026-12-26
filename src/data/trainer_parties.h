@@ -4433,16 +4433,19 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt4[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt5[] = {
+// CASSIDY at the Cerulean dig house (26 December 2026; was ROCKET GRUNT 5 with MACHOP 20 and DROWZEE 20)
+static const struct TrainerMonNoItemCustomMoves sParty_CeruleanCassidy[] = {
     {
         .iv = 0,
         .lvl = 20,
-        .species = SPECIES_MACHOP,
+        .species = SPECIES_HOUNDOUR,
+        .moves = {MOVE_EMBER, MOVE_BITE, MOVE_SMOG, MOVE_LEER},
     },
     {
         .iv = 0,
         .lvl = 20,
-        .species = SPECIES_DROWZEE,
+        .species = SPECIES_RATICATE,
+        .moves = {MOVE_HYPER_FANG, MOVE_QUICK_ATTACK, MOVE_BITE, MOVE_TAIL_WHIP},
     },
 };
 
