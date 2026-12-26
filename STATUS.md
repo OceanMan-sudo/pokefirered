@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **STEVEN STONE in the Pewter Museum** (25 December): plan, dialogue draft and three questions (team, DEOXYS as a boss, SPEED FORME art) wait for his review. Nothing built yet ([notes](docs/owner_notes/2026-12-25_steven_stone.md)).
+- **STEVEN STONE in the Pewter Museum** (25 December): dialogue, team (67–70) and DEOXYS boss (level 70) decided; FORME changes checked and possible. Waiting for his go-ahead to build and whether DEOXYS starts in NORMAL FORME ([notes](docs/owner_notes/2026-12-25_steven_stone.md)).
 - **OAK clean-up** (25 December): his rare POKéMON scene with the rival is gone, and his CHAMPION scene outside the house now plays after the next League win. Built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK and his AIDES count the whole POKéDEX** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK's last starter** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).

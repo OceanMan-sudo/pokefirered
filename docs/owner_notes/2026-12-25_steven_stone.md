@@ -1,6 +1,6 @@
 # Steven Stone in the Pewter Museum, DEOXYS and its FORMES
 
-Status: **plan and first dialogue draft, waiting for the owner's review (25 December 2026). Nothing is in the game.**
+Status: **dialogue approved with one line removed, team levels and DEOXYS boss decided (25 December 2026). Waiting for his go-ahead to build, and for whether DEOXYS starts in NORMAL FORME. Nothing is in the game.**
 
 ## Owner's plan (25 December)
 
@@ -9,7 +9,7 @@ Status: **plan and first dialogue draft, waiting for the owner's review (25 Dece
 3. Coming back with DEOXYS: STEVEN gives a level 5 BELDUM.
 4. He then has something (Claude to choose) that changes DEOXYS's form, whenever the player asks.
 
-Sprites: [the owner's image](steven_stone_sprites.png), 3x size. Battle picture is 34x62 with 15 colours (fits 64x64). Overworld: nine frames, 11 colours, so he can walk. Source unknown: ask, for CREDITS.md.
+Sprites: [the owner's image](steven_stone_sprites.png), 3x size. Battle picture is 34x62 with 15 colours (fits 64x64). Overworld: nine frames, 11 colours, so he can walk. Source: the owner found it online, artist unknown (add to CREDITS.md that way when built).
 
 ## What the files say
 
@@ -19,29 +19,41 @@ Sprites: [the owner's image](steven_stone_sprites.png), 3x size. Battle picture 
 - Overworld sprite: own palette, `PALSLOT_NPC_SPECIAL` (no other such sprite on either museum floor).
 - DEOXYS on BIRTH ISLAND is level 30, an ordinary legendary battle. If beaten, it comes back after the next Hall of Fame.
 - FireRed's DEOXYS is always ATTACK FORME: stats in `sDeoxysBaseStats` (`src/pokemon.c`), pictures are the lower half of a two-form sheet (`DuplicateDeoxysTiles`, `src/decompress.c`), icon in `GetMonIconTiles`. NORMAL and DEFENSE pictures, icons, stats and DEFENSE's move list are in the project. **SPEED's pictures and icon are not**: take them from pret/pokeemerald (as the Berry Houses' room was).
-- Form storage (proposal): one saved variable (`VAR_0x409A`), shared by every DEOXYS in the save, since only one can be caught. 0 = ATTACK, so nothing changes until STEVEN does it.
+- Form storage (proposal): one saved variable (`VAR_0x409A`), shared by every DEOXYS in the save, since only one can be caught. See the open question for the starting FORME.
 - New flags needed: met, got BELDUM (`FLAG_0x126` and up are free). Beating him uses his trainer flag.
 
 ## Claude's suggestions
 
 - **Place:** 2F, beside the MT. MOON meteorite case (not 1F by the fossils, the older idea in TODO.md).
 - **The "something":** STEVEN's own set of four METEORITES from HOENN. He keeps them and holds one up to DEOXYS, so there is no new Bag item (and no clash with the METEORITE in LOSTELLE's quest).
-- **Team, 62–65** (League rematch is 66–75; the owner was at 58 on 24 December):
 
-| Pokémon | Moves |
-|---|---|
-| SKARMORY 63 (STURDY) | DRILL PECK, STEEL WING, SPIKES, ROOST |
-| CLAYDOL 62 | EARTHQUAKE, PSYCHIC, ANCIENT POWER, REFLECT |
-| CRADILY 62 | GIGA DRAIN, SLUDGE BOMB, ANCIENT POWER, CONFUSE RAY |
-| ARMALDO 63 | X SCISSOR, ROCK SLIDE, SHADOW CLAW, AERIAL ACE |
-| AGGRON 63 (STURDY) | IRON HEAD, ROCK SLIDE, EARTHQUAKE, THUNDER PUNCH |
-| METAGROSS 65 @ SITRUS BERRY | METEOR MASH, PSYCHIC, EARTHQUAKE, SHADOW BALL |
+## Decided (owner, 25 December)
 
-## Open questions
+- **STEVEN's team:** Claude's draft with every level raised by 5, and "tough, so feel free to make it challenging". Moves and items below were toughened by Claude on that basis:
 
-1. Team: his own or the draft above?
-2. DEOXYS: ordinary level 30 battle, or a boss battle like the birds (Claude suggests a boss at 60)?
-3. SPEED FORME: fine to take its art from Emerald?
+| Pokémon | Item | Moves |
+|---|---|---|
+| SKARMORY 68 (STURDY, second ability) | ROCKY HELMET | DRILL PECK, TOXIC, SPIKES, ROOST |
+| CLAYDOL 67 | LUM BERRY | EARTHQUAKE, PSYCHIC, ICE BEAM, REFLECT |
+| CRADILY 67 | LEFTOVERS | GIGA DRAIN, SLUDGE BOMB, ANCIENT POWER, CONFUSE RAY |
+| ARMALDO 68 | MUSCLE BAND | SWORDS DANCE, X SCISSOR, ROCK SLIDE, EARTHQUAKE |
+| AGGRON 68 (STURDY) | LIFE ORB | IRON HEAD, ROCK SLIDE, EARTHQUAKE, THUNDER PUNCH |
+| METAGROSS 70 | SITRUS BERRY | METEOR MASH, EARTHQUAKE, PSYCHIC, SHADOW CLAW |
+
+- **DEOXYS is a boss battle at level 70 with the +2 boosts**, like the birds. Claude's draft moves: PSYCHIC, THUNDERBOLT, ICE BEAM, RECOVER, holding a LUM BERRY.
+
+## FORME changes: checked 25 December, possible
+
+- Every picture goes through `DuplicateDeoxysTiles` and every icon through `GetMonIconTiles`; stats through `GetDeoxysStat`. No separate species, so the POKéDEX and save layout don't change.
+- Emerald's SPEED pictures use the same colour slots as this project's DEOXYS palettes: drawn with them, normal and shiny both look right (checked as pictures, not in the game).
+- HP is 50 in every FORME, so changing never touches its HP.
+- FORMES share one saved setting, so two DEOXYS in one save (only by trade or the debug menu) would always match. In link battles DEOXYS counts as NORMAL, as in the original.
+- **Must do:** `setwildbattle` (what the bird bosses use) does not set the fateful-encounter mark. Without it a caught DEOXYS disobeys (`IsBattlerModernFatefulEncounter`) and can't be traded, so set it as `seteventmon` does.
+- A wild DEOXYS always shows its NORMAL picture (`battle_gfx_sfx_util.c`) but fights with ATTACK FORME's stats (20 DEFENSE and SP. DEF).
+
+## Open question
+
+- **Start in NORMAL FORME?** Claude suggests yes: fought and caught as NORMAL (matches its picture and overworld sprite), with STEVEN unlocking the rest. ATTACK FORME's 20 defenses would likely fall in one hit even boosted. Then the saved setting is 0 = NORMAL.
 
 ## Dialogue draft
 
@@ -88,7 +100,6 @@ meet. Would you care for a battle?
 
 ```
 Of course. There's no hurry.
-Stones have taught me patience.
 ```
 ```
 Ah, {PLAYER}. Have you changed your
