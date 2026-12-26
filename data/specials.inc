@@ -510,4 +510,5 @@ gSpecials::
 	def_special SetWildMonMovesFromVars
 	def_special SpawnSmokeAtObject
 	def_special FlashScreenRed
+	def_special IsNightForEvents
 gSpecialsEnd::

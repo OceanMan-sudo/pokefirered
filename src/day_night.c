@@ -628,6 +628,20 @@ bool32 DayNight_CopyLitDoorTiles(u16 metatileId, const u8 *tiles, void *dest)
     return TRUE;
 }
 
+// For scripts (specialvar): is it dark out, for events that only happen at night? Night lasts until the windows go
+// dark at sunrise. Always TRUE when the player can never see a night: with DAY AND NIGHT off, or once the play time
+// has stopped at 999:59, so that no event is lost.
+bool8 IsNightForEvents(void)
+{
+    u32 time = GetTimeOfDay();
+
+    if (gSaveBlock2Ptr->optionsDayNightOff)
+        return TRUE;
+    if (gSaveBlock2Ptr->playTimeHours >= 999 && gSaveBlock2Ptr->playTimeMinutes == 59)
+        return TRUE;
+    return time == TIME_NIGHT || time == TIME_FIRST_LIGHT;
+}
+
 // TEMPORARY, with the debug menu. Moves the day/night clock, which then runs on from there.
 // The play time itself is not touched, and a reset brings the usual clock back.
 void DebugMenu_SetTimeOfDay(void)

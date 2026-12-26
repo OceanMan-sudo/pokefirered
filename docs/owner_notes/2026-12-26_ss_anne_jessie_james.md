@@ -1,6 +1,6 @@
 # JESSIE & JAMES on the S.S. ANNE (1F corridor)
 
-Status: **approved and built 26 December 2026, played in an emulator; waiting for the owner's test.** He changed one line ("alert the whole ship!") and liked the rest.
+Status: **approved and built 26 December 2026, played in an emulator, tested by the owner the same day.** He changed one line ("alert the whole ship!") and liked the rest.
 
 Owner: right at the start of the ship. After a few steps you see them blocking the path, "!" over them, the event triggers. They talk about stealing the POKéMON aboard. Team: level-appropriate EKANS and KOFFING, MEOWTH 12, MAGIKARP 5 with only SPLASH (anime reference). Asked for issues and a dialogue draft first.
 

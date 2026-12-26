@@ -12,7 +12,7 @@ PokemonTower_7F_MapScripts::
 	.byte 0
 
 @ Doppelganger event (9 December): after MR. FUJI is rescued, a copy of the player
-@ stands at (11, 4). Triggers on row 10 (x 9-13) use VAR_TEMP_1: 0 = armed.
+@ stands at (11, 4), only if it is night when the player comes up (owner, 26 December). Triggers on row 10 (x 9-13) use VAR_TEMP_1: 0 = armed.
 PokemonTower_7F_OnTransition::
 	call_if_set FLAG_RESCUED_MR_FUJI, PokemonTower_7F_EventScript_LavenderMusic
 	checkplayergender
@@ -20,6 +20,8 @@ PokemonTower_7F_OnTransition::
 	call_if_eq VAR_RESULT, FEMALE, PokemonTower_7F_EventScript_DoppelgangerLooksLikeLeaf
 	goto_if_set FLAG_TOWER_DOPPELGANGER_DONE, PokemonTower_7F_EventScript_DoppelgangerGone
 	goto_if_unset FLAG_RESCUED_MR_FUJI, PokemonTower_7F_EventScript_DoppelgangerNotYet
+	specialvar VAR_RESULT, IsNightForEvents
+	goto_if_eq VAR_RESULT, FALSE, PokemonTower_7F_EventScript_DoppelgangerNotYet
 	clearflag FLAG_HIDE_TOWER_DOPPELGANGER
 	setflag FLAG_HIDE_TOWER_LIFE_ORB
 	end

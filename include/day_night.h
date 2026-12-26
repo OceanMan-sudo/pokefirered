@@ -28,6 +28,7 @@ void DayNight_TransferWindowTiles(void);
 void DayNight_KeepTilesLit(void);
 bool32 DayNight_CopyLitDoorTiles(u16 metatileId, const u8 *tiles, void *dest);
 void DayNight_TintBattleBackdrop(u32 offset, u32 count);
+bool8 IsNightForEvents(void);
 void DebugMenu_SetTimeOfDay(void);
 
 #endif // GUARD_DAY_NIGHT_H
