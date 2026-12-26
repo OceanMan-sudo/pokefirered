@@ -49,8 +49,8 @@ PalletTown_NewHome1_1F_Man_Text_0:
 
 PalletTown_NewHome1_1F_EventScript_TV_Text_0:
 # 21 "data/maps/PalletTown_NewHome1_1F/scripts.pory"
-	.string "There's a movie on TV.\p"
 	.string "An anchorman with really great hair\n"
 	.string "is delivering the news.\p"
 	.string "He's beloved by everyone in San\n"
-	.string "Diego!$"
+	.string "Diego!\p"
+	.string "…It's a comedy!$"

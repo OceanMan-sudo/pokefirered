@@ -53,11 +53,10 @@ SaffronCity_House2_1F_EventScript_Man_Text_0:
 
 SaffronCity_House2_1F_EventScript_TV_Text_0:
 # 20 "data/maps/SaffronCity_House2_1F/scripts.pory"
-	.string "There's a movie on TV.\p"
 	.string "A king leads his army to the gates of\n"
 	.string "a besieged city.\p"
 	.string "The king sits tall upon his mount and,\n"
 	.string "with a thunderous voice, commands\l"
 	.string "his men to ride now, ride for ruin\l"
 	.string "and the world's ending…\p"
-	.string "It's the greatest movie ever made!$"
+	.string "…It's the greatest movie ever made!$"

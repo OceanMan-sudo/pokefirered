@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Uniform TV lines (25 December, owner approved):** 16 of the custom TVs in Pallet, Pewter, Cerulean, Vermilion, Fuchsia and Saffron now open on the scene and end with "…It's a X!" in lower case. Format and exceptions: [TODO.md](TODO.md#owners-reminders-before-10-20-december). Not yet tested.
 - **Time of day in battles (25 December, owner's choice, [notes](docs/owner_notes/2026-12-25_battle_time_of_day.md)):** outdoors, the battle backdrop and platforms take the map's evening, night or sunrise colours; POKéMON, trainers, HP boxes and text don't change. The evolution scene's backdrop matches too. Off with DAY AND NIGHT: OFF. *Tested by the owner 25 December.*
 - **Debug menu: WARP > ISLANDS (25 December, owner's request):** warps to all seven Sevii Islands, RESORT GORGEOUS and TRAINER TOWER (ONE ISLAND moved there from TOWNS). *Tested by the owner 25 December.* Goes with the debug menu before 1.0.
 - **Lit windows, round 5: Sevii Islands (25 December, owner approved, [notes](docs/owner_notes/2026-12-23_day_night.md#round-5-sevii-islands-25-december)):** at night the island houses, One Island's POKéMON CENTER, the JOYFUL GAME CORNER's door, the Day Care, the RESORT GORGEOUS house and TRAINER TOWER are lit. *Tested by the owner 25 December.*

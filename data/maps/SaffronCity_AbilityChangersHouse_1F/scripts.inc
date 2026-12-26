@@ -241,7 +241,6 @@ SaffronCity_AbilityChangersHouse_1F_EventScript_Youngster_Text_0:
 
 SaffronCity_AbilityChangersHouse_1F_EventScript_TV_Text_0:
 # 102 "data/maps/SaffronCity_AbilityChangersHouse_1F/scripts.pory"
-	.string "There's a show on TV.\p"
 	.string "Two bounty hunters aboard a\n"
 	.string "spaceship are having a tense\l"
 	.string "conversation.\p"
@@ -250,7 +249,7 @@ SaffronCity_AbilityChangersHouse_1F_EventScript_TV_Text_0:
 	.string "He tells her that he's not going\n"
 	.string "there to die. He's going to find out\l"
 	.string "if he's really alive…\p"
-	.string "It's a sci-fi anime!$"
+	.string "…It's a sci-fi anime!$"
 
 SaffronCity_AbilityChangersHouse_1F_Text_Intro::
 # 88 "data/maps/SaffronCity_AbilityChangersHouse_1F/scripts.pory"

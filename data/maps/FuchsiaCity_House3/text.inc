@@ -35,7 +35,6 @@ FuchsiaCity_House3_Text_NoEggShouldKnowMoves::
 
 
 FuchsiaCity_House3_Text_TV::
-    .string "There's something on TV.\p"
     .string "A sorcerer with ashen skin mocks\n"
     .string "his hired assassin by calling him\l"
     .string "a ninja.\p"
@@ -45,4 +44,4 @@ FuchsiaCity_House3_Text_TV::
     .string "The sorcerer gives him a smug\n"
     .string "smile.\p"
     .string "“Ninja!” he repeats gleefully.\p"
-    .string "It's a VIDEO GAME CUTSCENE!$"
+    .string "…It's a video game cutscene!$"

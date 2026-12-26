@@ -99,6 +99,6 @@ script SaffronCity_AbilityChangersHouse_1F_EventScript_Youngster {
 }
 
 script SaffronCity_AbilityChangersHouse_1F_EventScript_TV {
-    msgbox(format("There's a show on TV.\pTwo bounty hunters aboard a spaceship are having a tense conversation.\pThe woman doesn't want the man to leave, fearing for his life.\pHe tells her that he's not going there to die. He's going to find out if he's really alive…\pIt's a sci-fi anime!"), MSGBOX_SIGN)
+    msgbox(format("Two bounty hunters aboard a spaceship are having a tense conversation.\pThe woman doesn't want the man to leave, fearing for his life.\pHe tells her that he's not going there to die. He's going to find out if he's really alive…\p…It's a sci-fi anime!"), MSGBOX_SIGN)
     end
 }

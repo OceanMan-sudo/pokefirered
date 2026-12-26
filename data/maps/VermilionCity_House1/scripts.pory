@@ -60,6 +60,6 @@ script VermillionCity_GoodRod {
 }
 
 script VermilionCity_House1_EventScript_TV {
-	msgbox(format("There's a show on TV.\pA talking sponge is cooking a burger for a very large and very ugly bass.\pHopefully the sponge doesn't forget the pickles this time.\p…It's a cartoon!"), MSGBOX_SIGN)
+	msgbox(format("A talking sponge is cooking a burger for a very large and very ugly bass.\pHopefully the sponge doesn't forget the pickles this time.\p…It's a cartoon!"), MSGBOX_SIGN)
 	end
 }

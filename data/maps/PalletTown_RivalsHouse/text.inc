@@ -126,7 +126,6 @@ PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy::
 
 
 PalletTown_RivalsHouse_Text_TV::
-    .string "There's a show on TV.\p"
     .string "A billionaire teenage CEO is telling\n"
     .string "his opponent to draw his last\l"
     .string "pathetic card.\p"
@@ -134,4 +133,5 @@ PalletTown_RivalsHouse_Text_TV::
     .string "spiky hair, is using his grandpa's\l"
     .string "deck, which has no pathetic cards.\p"
     .string "But it does contain the unstoppable\n"
-    .string "EXODIA! That's not possible!$"
+    .string "EXODIA! That's not possible!\p"
+    .string "…It's an anime!$"

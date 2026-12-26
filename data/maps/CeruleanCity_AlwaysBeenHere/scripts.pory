@@ -13,6 +13,6 @@ script CeruleanCity_AlwaysBeenHere_EventScript_JustAHouse {
 }
 
 script CeruleanCity_AlwaysBeenHere_EventScript_TV {
-	msgbox(format("There's a show on TV.\pA nice man with a perm haircut is painting a few happy trees.\pHe's smacking the devil out of that brush!"), MSGBOX_SIGN)
+	msgbox(format("A nice man with a perm haircut is painting a few happy trees.\pHe's smacking the devil out of that brush!\p…It's a painting show!"), MSGBOX_SIGN)
 	end
 }

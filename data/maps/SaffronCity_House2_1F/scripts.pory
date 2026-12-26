@@ -17,6 +17,6 @@ script SaffronCity_House2_1F_EventScript_Man {
 }
 
 script SaffronCity_House2_1F_EventScript_TV {
-    msgbox(format("There's a movie on TV.\pA king leads his army to the gates of a besieged city.\pThe king sits tall upon his mount and, with a thunderous voice, commands his men to ride now, ride for ruin and the world's ending…\pIt's the greatest movie ever made!"), MSGBOX_SIGN)
+    msgbox(format("A king leads his army to the gates of a besieged city.\pThe king sits tall upon his mount and, with a thunderous voice, commands his men to ride now, ride for ruin and the world's ending…\p…It's the greatest movie ever made!"), MSGBOX_SIGN)
     end
 }

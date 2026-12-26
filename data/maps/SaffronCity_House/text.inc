@@ -19,10 +19,9 @@ SaffronCity_House_Text_ExplainPPUp::
     .string "with only a few PP.$"
 
 SaffronCity_House_Text_TV::
-    .string "There's a movie on TV.\p"
     .string "A man and his companions wash ashore\n"
     .string "after their boat catches fire.\p"
     .string "The other passengers have made it to\n"
     .string "safety, but it seems they're on the\l"
     .string "wrong side of the river…\p"
-    .string "It's an action movie!$"
+    .string "…It's an action movie!$"

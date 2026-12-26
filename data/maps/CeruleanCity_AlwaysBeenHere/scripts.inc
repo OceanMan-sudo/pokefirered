@@ -46,8 +46,8 @@ CeruleanCity_AlwaysBeenHere_EventScript_JustAHouse_Text_0:
 
 CeruleanCity_AlwaysBeenHere_EventScript_TV_Text_0:
 # 16 "data/maps/CeruleanCity_AlwaysBeenHere/scripts.pory"
-	.string "There's a show on TV.\p"
 	.string "A nice man with a perm haircut is\n"
 	.string "painting a few happy trees.\p"
 	.string "He's smacking the devil out of that\n"
-	.string "brush!$"
+	.string "brush!\p"
+	.string "…It's a painting show!$"

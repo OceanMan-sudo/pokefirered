@@ -14,9 +14,8 @@ PewterCity_House2_Text_MonsEasierCatchIfStatused::
 
 
 PewterCity_House2_Text_TV::
-    .string "There's a movie on TV.\p"
     .string "A trigger-happy U.S. Marshal has\n"
     .string "been hired by a 14-year-old to\l"
     .string "bring an outlaw to justice.\p"
     .string "“Stand up, TOM CHANEY!”\p"
-    .string "It's a western!$"
+    .string "…It's a western!$"

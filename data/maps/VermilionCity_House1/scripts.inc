@@ -158,7 +158,6 @@ VermillionCity_GoodRod_Text_4:
 
 VermilionCity_House1_EventScript_TV_Text_0:
 # 63 "data/maps/VermilionCity_House1/scripts.pory"
-	.string "There's a show on TV.\p"
 	.string "A talking sponge is cooking a burger\n"
 	.string "for a very large and very ugly\l"
 	.string "bass.\p"
