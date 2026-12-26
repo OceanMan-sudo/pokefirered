@@ -24,6 +24,7 @@
 
 ## Waiting on the owner
 
+- **STEVEN STONE in the Pewter Museum** (25 December): plan, dialogue draft and three questions (team, DEOXYS as a boss, SPEED FORME art) wait for his review. Nothing built yet ([notes](docs/owner_notes/2026-12-25_steven_stone.md)).
 - **OAK clean-up** (25 December): his rare POKéMON scene with the rival is gone, and his CHAMPION scene outside the house now plays after the next League win. Built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK and his AIDES count the whole POKéDEX** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK's last starter** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
@@ -38,7 +39,6 @@
 - **`.gitattributes`: add `*.pory text eol=lf`.** On 25 December five `.pory` files showed as locally changed on the owner's computer and blocked `git pull`, probably only line endings (`.pory` is the one script type without the rule). He was given a `git stash push` of those five files; if he had real edits, they are in that stash. Offered 25 December.
 - **More lights on the ground at night:** Cycling Road's lamps are in and tested (25 December). Which other places should get them? Claude's suggestions: light from POKéMON CENTER, MART and Game Corner doors (no new art), then lamp posts in Celadon, Saffron and Vermilion that he places in Porymap ([notes](docs/owner_notes/2026-12-25_lamp_lights.md)).
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
-- Pewter Museum: Steven Stone is a post-game reminder in TODO.md (the old helper-NPC home suggestion is out of date: the helpers all have homes now).
 
 ## Needs in-game testing
 
