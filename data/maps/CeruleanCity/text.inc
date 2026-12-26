@@ -70,8 +70,8 @@ CeruleanCity_Text_RecoveredTM28FromGrunt::
     .string "CASSIDY.$"
 
 CeruleanCity_Text_BetterGetMovingBye::
-    .string "If you see my partner again, you\n"
-    .string "never saw me. Got it, twerp?$"
+    .string "This isn't over, twerp!\n"
+    .string "Next time, you won't be so lucky!$"
 
 CeruleanCity_Text_MakeRoomForThisCantRun::
     .string "Make room for this!\n"
