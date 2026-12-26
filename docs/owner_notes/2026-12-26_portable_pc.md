@@ -1,6 +1,6 @@
 # BILL's PORTABLE PC
 
-Status: **built 26 December 2026 (owner approved the plan and dialogue), checked in an emulator, waiting for his test.**
+Status: **built 26 December 2026 (owner approved the plan and dialogue), tested by the owner the same day.**
 
 Owner: BILL gives it after the Champion, once he is back in his cottage. It must not work while surfing or in caves, and must not allow a soft lock.
 
@@ -21,7 +21,7 @@ Owner: BILL gives it after the Champion, once he is back in his cottage. It must
 
 ## Owner's test (26 December)
 
-- Got the PORTABLE PC from BILL and used it on RESORT GORGEOUS. **Not tested yet:** in a cave, on the water, the new trainers (HALEY, IVY, BUTCH, CASSIDY).
+- Got the PORTABLE PC from BILL and used it on RESORT GORGEOUS. Later the same day: all tested and works.
 - He could release every POKéMON he thought could SURF. Cause: the rule counts every species that can learn HM03, even if it doesn't know it, and these are easy to miss: PIKACHU, RAICHU, NIDOQUEEN, NIDOKING, LICKITUNG, RHYDON, KANGASKHAN, TAUROS, SNORLAX, the DRATINI line, MEWTWO, MEW, FURRET, SNEASEL, MILTANK, TYRANITAR, LUGIA. FLY plays no part. Replayed there in an emulator with a FLY user in the party: LAPRAS could go while SNORLAX was left, SNORLAX was refused.
 - BILL's lines changed at his request: no more "check out my PC" after the gift, and an everyday line once the RUBY and SAPPHIRE quest is done. If the planned new postgame quest replaces that one, point `FLAG_SYS_CAN_LINK_WITH_RS` in the Sea Cottage script at it.
 
