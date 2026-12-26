@@ -603,7 +603,7 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_WonderTradeReady, DebugMenu_Text_HoennLink, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_WonderTradeReady, DebugMenu_Text_HoennLink, DebugMenu_Text_RainbowPass, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
@@ -619,7 +619,23 @@ EventScript_DebugProgress::
 	goto_if_eq VAR_RESULT, 12, EventScript_DebugSwapFossil
 	goto_if_eq VAR_RESULT, 13, EventScript_DebugWonderTradeReady
 	goto_if_eq VAR_RESULT, 14, EventScript_DebugHoennLink
+	goto_if_eq VAR_RESULT, 15, EventScript_DebugRainbowPass
 	goto EventScript_DebugMain
+
+@ RAINBOW PASS as if CELIO had just been given the RUBY (skips that quest): all seven Sevii Islands by ferry, and
+@ STEVEN in the Pewter Museum. A save already past that point is left where it is.
+EventScript_DebugRainbowPass::
+	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, EventScript_DebugRainbowPassItem
+	setvar VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5
+EventScript_DebugRainbowPassItem::
+	removeitem ITEM_RUBY
+	removeitem ITEM_TRI_PASS
+	setflag FLAG_SYS_SEVII_MAP_123
+	setflag FLAG_SYS_SEVII_MAP_4567
+	checkitem ITEM_RAINBOW_PASS
+	goto_if_eq VAR_RESULT, TRUE, EventScript_DebugProgressDone
+	additem ITEM_RAINBOW_PASS
+	goto EventScript_DebugProgressDone
 
 EventScript_DebugBadges::
 	call EventScript_DebugSetBadges
@@ -1438,6 +1454,9 @@ DebugMenu_Text_NowDomeFossil::
 DebugMenu_Text_NowHelixFossil::
     .string "You took the HELIX FOSSIL.\n"
     .string "Fuchsia shows KABUTO.$"
+
+DebugMenu_Text_RainbowPass::
+    .string "RAINBOW PASS$"
 
 DebugMenu_Text_ProgressDone::
     .string "Done!$"
