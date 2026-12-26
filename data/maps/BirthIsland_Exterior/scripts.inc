@@ -85,7 +85,7 @@ BirthIsland_Exterior_EventScript_Deoxys::
 	delay 40
 	waitmoncry
 	setvar VAR_LAST_TALKED, LOCALID_DEOXYS
-	seteventmon SPECIES_DEOXYS, 70, ITEM_WHITE_HERB
+	seteventmon SPECIES_DEOXYS, 70, ITEM_LUM_BERRY
 	setvar VAR_0x8004, MOVE_PSYCHO_BOOST
 	setvar VAR_0x8005, MOVE_THUNDER_PUNCH
 	setvar VAR_0x8006, MOVE_ICE_PUNCH

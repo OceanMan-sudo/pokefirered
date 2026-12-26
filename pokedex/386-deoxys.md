@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-- Battle: Birth Island, level 70, boss battle, holding a White Herb (AURORATICKET from STEVEN, Pewter Museum 2F)
+- Battle: Birth Island, level 70, boss battle, holding a Lum Berry (AURORATICKET from STEVEN, Pewter Museum 2F)
 
 ## Level-up moves
 

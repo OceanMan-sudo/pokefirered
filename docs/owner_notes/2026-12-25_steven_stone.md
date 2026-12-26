@@ -1,6 +1,6 @@
 # Steven Stone in the Pewter Museum, DEOXYS and its FORMES
 
-Status: **built 25 December 2026, played through in an emulator by Claude, waiting for the owner's test.**
+Status: **built and tested by the owner 25 December 2026 ("All works! Nice."). DEOXYS's item changed to a LUM BERRY afterwards.**
 
 ## Owner's plan (25 December)
 
@@ -40,7 +40,7 @@ Sprites: [the owner's image](steven_stone_sprites.png), 3x size. Battle picture 
 | AGGRON 68 (STURDY) | CHOICE BAND (owner) | IRON HEAD, ROCK SLIDE, EARTHQUAKE, THUNDER PUNCH |
 | METAGROSS 70 | SITRUS BERRY | METEOR MASH, EARTHQUAKE, PSYCHIC, SHADOW CLAW |
 
-- **DEOXYS is a boss battle at level 70 with the +2 boosts**, like the birds. Owner's set: PSYCHO BOOST, THUNDER PUNCH, ICE PUNCH, ROCK SLIDE, holding a WHITE HERB. (The herb only restores stats below normal, so with the +2 start it is used after the second PSYCHO BOOST, not the first.)
+- **DEOXYS is a boss battle at level 70 with the +2 boosts**, like the birds. Owner's set: PSYCHO BOOST, THUNDER PUNCH, ICE PUNCH, ROCK SLIDE, holding a LUM BERRY (his change after testing; first a WHITE HERB).
 
 ## FORME changes: checked 25 December, possible
 
