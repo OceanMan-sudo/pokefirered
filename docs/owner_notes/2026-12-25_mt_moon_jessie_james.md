@@ -1,6 +1,6 @@
 # JESSIE & JAMES's first fight (Mt. Moon 1F)
 
-Status: **approved and built 25 December 2026, played through in an emulator by Claude, waiting for the owner's test.**
+Status: **built and tested by the owner 25 December 2026 ("Works perfectly though they're a bit tough"); team lowered by 2 levels afterwards.**
 
 Owner: triggers as the player enters Mt. Moon; same motto as before GIOVANNI (Silph Co. 11F); similar event: they walk up, talk, battle.
 
@@ -18,9 +18,9 @@ Owner: triggers as the player enters Mt. Moon; same motto as before GIOVANNI (Si
 - Mt. Moon 1F has no pink people, so JESSIE's palette is safe there; JAMES uses the one special slot; MEOWTH is blue.
 - One new trainer (761 of 768 used) with class ROCKET_DUO, one new flag for "met".
 
-## Team (Claude's draft)
+## Team
 
-EKANS 14 (Bite, Poison Sting, Wrap, Glare), KOFFING 14 (Sludge, Smog, Tackle, Poison Gas), MEOWTH 12 (Fake Out, Pay Day, Scratch, Growl). No items. MEOWTH is 13 at Silph Co., 14 at the cafe and 15 after the Champion, so 12 keeps the joke.
+EKANS 12 (Bite, Poison Sting, Wrap, Glare), KOFFING 12 (Sludge, Smog, Tackle, Poison Gas), MEOWTH 10 (Fake Out, Pay Day, Scratch, Growl). No items. MEOWTH is 13 at Silph Co., 14 at the cafe and 15 after the Champion, so 10 keeps the joke. (First 14, 14 and 12; the owner found EKANS's moves and INTIMIDATE strong for an early double battle.)
 
 ## Dialogue (after the motto)
 
