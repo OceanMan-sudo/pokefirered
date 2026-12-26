@@ -29,3 +29,4 @@ Credit these in the hack's release notes. Add a line whenever outside art or cod
 | SHINY CHARM item icon (`shiny_charm.png`, from the owner's `shiny-charm-x2.png`) | SHINY CHARM | Owner-supplied; artist unknown: confirm before release |
 | JANINE battle sprite (`kunoichi_janine_front_pic.png`) | KUNOICHI JANINE, Fuchsia City | SacredGBC123 (owner-supplied, "gba formatted janine battle sprite by sacredgbc123"); check their terms before release |
 | LIN KUEI WARRIOR and GRANDMASTER SUB-ZERO battle pictures and overworld sheet (21 December 2026) | Seafoam Islands trainers | Owner-supplied images; artist unknown: confirm before release. SUB-ZERO and the LIN KUEI are from MORTAL KOMBAT (Warner Bros.) |
+| Pretty Petal Flower Shop room and tiles (`data/tilesets/secondary/berry_house`, 25 December 2026) | Pewter, Vermilion and Celadon Berry Houses | Pokémon Emerald (Game Freak), taken from pret/pokeemerald |

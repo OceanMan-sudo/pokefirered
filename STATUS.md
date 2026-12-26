@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **Berry Houses** (25 December): new room copied from Emerald's flower shop for all three; mockup sent, waiting for his OK, nothing built ([TODO](TODO.md)).
+- **Berry Houses** (25 December): all three now have Emerald's flower shop room. Built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK clean-up** (25 December): his rare POKéMON scene with the rival is gone, and his CHAMPION scene outside the house now plays after the next League win. Built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK and his AIDES count the whole POKéDEX** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).
 - **OAK's last starter** (25 December): built, waiting for his test ([CHANGELOG](CHANGELOG.md)).

@@ -792,3 +792,15 @@ const struct Tileset gTileset_Route14 =
     .metatileAttributes = gMetatileAttributes_Route14,
     .callback = NULL,
 };
+
+// Berry Houses: Emerald's Pretty Petal Flower Shop (dev_scripts/berry_house/build.py)
+const struct Tileset gTileset_BerryHouse =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_BerryHouse,
+    .palettes = gTilesetPalettes_BerryHouse,
+    .metatiles = gMetatiles_BerryHouse,
+    .metatileAttributes = gMetatileAttributes_BerryHouse,
+    .callback = NULL,
+};

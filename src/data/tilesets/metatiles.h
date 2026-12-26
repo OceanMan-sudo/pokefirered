@@ -213,3 +213,6 @@ const u32 gMetatileAttributes_BattleHouse[] = INCBIN_U32("data/tilesets/secondar
 
 const u16 gMetatiles_Route14[] = INCBIN_U16("data/tilesets/secondary/route14/metatiles.bin");
 const u32 gMetatileAttributes_Route14[] = INCBIN_U32("data/tilesets/secondary/route14/metatile_attributes.bin");
+
+const u16 gMetatiles_BerryHouse[] = INCBIN_U16("data/tilesets/secondary/berry_house/metatiles.bin");
+const u32 gMetatileAttributes_BerryHouse[] = INCBIN_U32("data/tilesets/secondary/berry_house/metatile_attributes.bin");

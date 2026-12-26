@@ -1487,3 +1487,26 @@ const u16 gTilesetPalettes_Route14[][16] =
 	INCBIN_U16("data/tilesets/secondary/route14/palettes/14.gbapal"),
 	INCBIN_U16("data/tilesets/secondary/route14/palettes/15.gbapal"),
 };
+
+// Berry Houses: Emerald's Pretty Petal Flower Shop (dev_scripts/berry_house/build.py)
+const u16 gTilesetPalettes_BerryHouse[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/berry_house/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_BerryHouse[] = INCBIN_U32("data/tilesets/secondary/berry_house/tiles.4bpp.lz");
