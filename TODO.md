@@ -92,6 +92,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - ~~**Silph Co. product lab**~~ scrapped (owner, 26 December): nothing useful for it to give.
 
 ### To discuss later
+- **Type damage reduction berries** (owner, 26 December: before the Joyful GAME CORNER): [proposal](docs/owner_notes/2026-12-26_resist_berries.md), not approved yet.
 - **Rework Two Island's Joyful GAME CORNER minigames** (owner, 26 December: before the post-game Sevii Islands): [proposal](docs/owner_notes/2026-12-26_joyful_game_corner.md), **to be discussed with him in the next chat** (owner, 26 December); build nothing before that.
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges, so taking on Koga before Erika means a cap of 34 against a team of up to level 43 (the cap can be switched off in Options meanwhile).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
