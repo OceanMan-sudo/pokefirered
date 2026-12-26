@@ -239,6 +239,27 @@ PalletTown_ProfessorOaksLab_Text_ThoseArePokeBalls::
 PalletTown_ProfessorOaksLab_Text_OaksLastMon::
     .string "That's PROF. OAK's last POKéMON.$"
 
+PalletTown_ProfessorOaksLab_Text_OakOfferLastStarter::
+    .string "OAK: Ah, {PLAYER}! Let me have a\n"
+    .string "look at your POKéDEX.\p"
+    .string "…You've caught {STR_VAR_1} kinds of\n"
+    .string "POKéMON! Splendid!\p"
+    .string "Do you see that POKé BALL on my\n"
+    .string "desk?\p"
+    .string "It's been there since the day you\n"
+    .string "and {RIVAL} set out.\p"
+    .string "I can't think of a better TRAINER\n"
+    .string "for it than the CHAMPION.\p"
+    .string "Go on, it's yours!$"
+
+PalletTown_ProfessorOaksLab_Text_OakLastStarterStillWaiting::
+    .string "OAK: Go on, {PLAYER}. That\n"
+    .string "POKéMON has waited long enough!$"
+
+PalletTown_ProfessorOaksLab_Text_TakeLastStarter::
+    .string "The POKé BALL contains\n"
+    .string "{STR_VAR_1}. Will you take it?$"
+
 PalletTown_ProfessorOaksLab_Text_PressStartToOpenMenu::
     .string "Press START to open the MENU!$"
 

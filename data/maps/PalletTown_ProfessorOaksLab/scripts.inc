@@ -575,6 +575,7 @@ PalletTown_ProfessorOaksLab_EventScript_RivalChoseStarter::
 PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
+	call_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_CheckLastStarter
 	goto_if_set SHOWED_OAK_COMPLETE_DEX, PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 8, PalletTown_ProfessorOaksLab_EventScript_MonsAroundWorldWait
@@ -587,6 +588,31 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	msgbox PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose
 	release
 	end
+
+@ After the Champion, with 60 or more species caught (Kanto or not), Oak offers the starter left on his desk
+PalletTown_ProfessorOaksLab_EventScript_CheckLastStarter::
+	goto_if_set FLAG_OAK_OFFERED_LAST_STARTER, PalletTown_ProfessorOaksLab_EventScript_RemindLastStarter
+	setvar VAR_0x8004, 1
+	specialvar VAR_RESULT, GetPokedexCount
+	goto_if_lt VAR_0x8006, 60, EventScript_Return
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	buffernumberstring STR_VAR_1, VAR_0x8006
+	msgbox PalletTown_ProfessorOaksLab_Text_OakOfferLastStarter
+	setflag FLAG_OAK_OFFERED_LAST_STARTER
+	release
+	end
+
+@ Each ball's own flag is set once it is gone, so all three set means the last one was taken
+PalletTown_ProfessorOaksLab_EventScript_RemindLastStarter::
+	goto_if_unset FLAG_HIDE_BULBASAUR_BALL, PalletTown_ProfessorOaksLab_EventScript_LastStarterStillWaiting
+	goto_if_unset FLAG_HIDE_SQUIRTLE_BALL, PalletTown_ProfessorOaksLab_EventScript_LastStarterStillWaiting
+	goto_if_unset FLAG_HIDE_CHARMANDER_BALL, PalletTown_ProfessorOaksLab_EventScript_LastStarterStillWaiting
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_LastStarterStillWaiting::
+	msgbox PalletTown_ProfessorOaksLab_Text_OakLastStarterStillWaiting
+	return
 
 PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex::
 	msgbox PokedexRating_Text_ThankYouMadeDreamReality
@@ -1245,7 +1271,53 @@ PalletTown_ProfessorOaksLab_EventScript_CharmanderBall::
 	end
 
 PalletTown_ProfessorOaksLab_EventScript_LastPokeBall::
+	goto_if_set FLAG_OAK_OFFERED_LAST_STARTER, PalletTown_ProfessorOaksLab_EventScript_TakeLastStarter
 	msgbox PalletTown_ProfessorOaksLab_Text_OaksLastMon
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_TakeLastStarter::
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	showmonpic PLAYER_STARTER_SPECIES, 10, 3
+	bufferspeciesname STR_VAR_1, PLAYER_STARTER_SPECIES
+	msgbox PalletTown_ProfessorOaksLab_Text_TakeLastStarter, MSGBOX_YESNO
+	hidemonpic
+	goto_if_eq VAR_RESULT, NO, PalletTown_ProfessorOaksLab_EventScript_EndLastStarter
+	givemon PLAYER_STARTER_SPECIES, 5
+	goto_if_eq VAR_RESULT, 0, PalletTown_ProfessorOaksLab_EventScript_LastStarterToParty
+	goto_if_eq VAR_RESULT, 1, PalletTown_ProfessorOaksLab_EventScript_LastStarterToPC
+	goto_if_eq VAR_RESULT, 2, EventScript_NoMoreRoomForPokemon
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_LastStarterToParty::
+	call PalletTown_ProfessorOaksLab_EventScript_ReceiveLastStarter
+	goto_if_eq VAR_RESULT, NO, PalletTown_ProfessorOaksLab_EventScript_EndLastStarter
+	call EventScript_GetGiftMonPartySlot
+	call EventScript_ChangePokemonNickname
+	goto PalletTown_ProfessorOaksLab_EventScript_EndLastStarter
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_LastStarterToPC::
+	call PalletTown_ProfessorOaksLab_EventScript_ReceiveLastStarter
+	call_if_eq VAR_RESULT, YES, EventScript_NameReceivedBoxMon
+	copyvar VAR_TEMP_1, PLAYER_STARTER_SPECIES @ EventScript_TransferredToPC names the species in VAR_TEMP_1
+	call EventScript_TransferredToPC
+	goto PalletTown_ProfessorOaksLab_EventScript_EndLastStarter
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_ReceiveLastStarter::
+	removeobject VAR_LAST_TALKED
+	bufferspeciesname STR_VAR_1, PLAYER_STARTER_SPECIES
+	message PalletTown_ProfessorOaksLab_Text_ReceivedMonFromOak
+	waitmessage
+	playfanfare MUS_OBTAIN_KEY_ITEM
+	waitfanfare
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_EndLastStarter::
 	release
 	end
 

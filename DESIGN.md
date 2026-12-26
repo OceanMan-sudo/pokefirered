@@ -695,6 +695,6 @@ I checked wild tables, gifts, set encounters, evolution, and breeding and in-gam
 
 Also limited:
 - **Lugia, Ho-Oh and Deoxys** need event tickets, and I found nothing in the game that gives them.
-- **Bulbasaur, Charmander and Squirtle** come only as the starter choice.
+- **Bulbasaur, Charmander and Squirtle:** two of the three per save. One is the starter choice; the one your rival didn't take can be picked up from OAK's desk (level 5) after the Champion, once you've caught 60 or more species and talked to OAK (25 December).
 - **Raikou, Entei and Suicune** roam after the Sevii Islands quest, as in the original (one per save).
 - **Generation 3** Pokémon were not checked for completeness.

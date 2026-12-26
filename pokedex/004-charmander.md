@@ -26,7 +26,7 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Gift: Oak's Lab, level 5: your starter choice, or the last one on his desk after the Champion with 60 or more species caught, if you chose Squirtle
 
 ## Level-up moves
 

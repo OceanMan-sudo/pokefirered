@@ -79,7 +79,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [ ] **Female PSYCHICS in the Saffron Gym** (owner, 25 December, during the final checkups): the picture `TRAINER_PIC_PSYCHIC_F` is only used on the Sevii Islands now; the gym's four PSYCHICS (JOHAN, CAMERON, PRESTON, TYRON) are all male
 - [ ] **Island trainer classes earlier in the game** (owner, 25 December, during the final checkups): sprinkle some of them into Kanto. Only on the islands now: AROMA LADY, PAINTER, LADY, TUBER, female PSYCHIC, male PKMN RANGER. One battle in Kanto: female PKMN RANGER (Victory Road), CRUSH GIRL (Route 14), CRUSH KIN (Route 15), COOL COUPLE (Victory Road). Which ones and where: agree with him first
 - [ ] **Champion lines, town by town** (owner, 25 December: the postgame feels lifeless because hardly anyone acknowledges you're the CHAMPION): in each town of the final pass, give a few existing NPCs a line that changes after the Champion (`FLAG_SYS_GAME_CLEAR`, no new flags). Nothing big. Progress: **Pallet Town** is in (25 December: MOM, OAK, Cheri Berry kid, sign lady, head scientist, town sign), waiting for his test; he has no other clean-up for Pallet and turned down a line for the lab's female aide ("a bit much"). Next: Viridian City
-- [ ] **OAK's last starter** (owner, 25 December): once Champion with over 60 POKéMON caught, talking to OAK lets the player take the starter ball left on his desk. Draft sent 25 December, waiting for his OK (dialogue, level 5, 60 or more counting every caught species, not only Kanto's). Plan: one new flag for "OAK has offered it" (`FLAG_0x125` is free), checked first in `PalletTown_ProfessorOaksLab_EventScript_ProfOak`; the ball's own hide flag marks it taken
+- [x] **OAK's last starter** (owner, 25 December): built 25 December, waiting for his test ([CHANGELOG](CHANGELOG.md))
 - [ ] **TOXIC ORB in Fuchsia City** (owner, 21 December: "probably"; it has no home yet, item 91)
 
 ## Open questions
@@ -343,7 +343,7 @@ Off the list since 29 November: Remoraid and Octillery (OLD ROD), Staryu and Sta
 Also note:
 - Lugia, Ho-Oh and Deoxys need event tickets nothing gives (Deoxys is on Birth Island).
 - Only one of Raikou, Entei and Suicune appears per save, and some others are one-time choices (starters, fossils), so a single save needs another source for the rest. The Silph Co. wonder trade covers some of these from the Champion on, but never starters or legendaries.
-- With the Pallet Town grass battles gone, the Bulbasaur line comes only from the starter choice.
+- The Bulbasaur, Charmander and Squirtle lines come only from the starter choice and, after the Champion, OAK's last starter (25 December): two of the three per save.
 
 ## Useful items the game never hands out (rechecked 20 December)
 

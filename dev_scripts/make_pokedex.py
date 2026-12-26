@@ -337,6 +337,8 @@ for sp, price in prices.items():
 for sp in ("HITMONLEE", "HITMONCHAN", "HITMONTOP"):
     OTHER.setdefault(sp, set()).add("Gift: Saffron Fighting Dojo, level 30, holding a Black Belt (choose one of the three after beating the KARATE MASTER)")
 OTHER.setdefault("SNORLAX", set()).add("Gift: Celadon Game Corner, level 35, shiny (the gambler, for a JACKPOT on all four new games)")
+for sp, starter in (("BULBASAUR", "CHARMANDER"), ("SQUIRTLE", "BULBASAUR"), ("CHARMANDER", "SQUIRTLE")):
+    OTHER.setdefault(sp, set()).add("Gift: Oak's Lab, level 5: your starter choice, or the last one on his desk after the Champion with 60 or more species caught, if you chose %s" % SPECIES_NAMES.get(starter, starter.title()))
 for sp, starter in (("CHIKORITA", "BULBASAUR"), ("CYNDAQUIL", "CHARMANDER"), ("TOTODILE", "SQUIRTLE")):
     OTHER.setdefault(sp, set()).add("Gift: Celadon Hotel, level 5, if you chose %s (for buying all five Game Corner prize POKéMON)" % SPECIES_NAMES.get(starter, starter.title()))
 for m in re.finditer(r"\.species\s*=\s*SPECIES_(\w+),.*?\.requestedSpecies\s*=\s*SPECIES_(\w+)", read("src/data/ingame_trades.h"), re.S):
