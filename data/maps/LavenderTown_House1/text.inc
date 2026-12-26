@@ -14,3 +14,11 @@ LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
     .string "Someone must have soothed its\n"
     .string "restless spirit!$"
 
+LavenderTown_House1_Text_TV::
+    .string "A young girl struggles to breathe in\n"
+    .string "the back seat of a speeding car.\p"
+    .string "Desperate for air, she sticks her\n"
+    .string "head out the window as her\l"
+    .string "brother races down a dark country\l"
+    .string "road.\p"
+    .string "…It's a horror movie!$"

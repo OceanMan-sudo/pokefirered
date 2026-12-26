@@ -112,3 +112,13 @@ LavenderTown_VolunteerPokemonHouse_Text_NatureChangerNoMoney::
     .string "enough money.\p"
     .string "Don't worry about it.\n"
     .string "You're always welcome here.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_TV::
+    .string "A group of men at an Antarctic\n"
+    .string "research station nervously watch\l"
+    .string "as a bearded man presses a heated\l"
+    .string "wire into samples of their blood.\p"
+    .string "One of them isn't what he appears\n"
+    .string "to be.\p"
+    .string "…It's a science fiction horror\n"
+    .string "movie!$"

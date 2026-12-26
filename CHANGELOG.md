@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Six new TV shows (25 December, owner's text, tidied by Claude):** Viridian SPEARY house (pro wrestling), Vermilion PIDGEY letter house (medieval fantasy), Lavender CUBONE house (horror), name rater's (found-footage horror), MR. FUJI's (science fiction horror) and Route 16 FLY house (animated fantasy). Each is a sign event at (5, 1). Not yet tested.
 - **Uniform TV lines (25 December, owner approved):** 16 of the custom TVs in Pallet, Pewter, Cerulean, Vermilion, Fuchsia and Saffron now open on the scene and end with "…It's a X!" in lower case. Format and exceptions: [TODO.md](TODO.md#owners-reminders-before-10-20-december). Not yet tested.
 - **Time of day in battles (25 December, owner's choice, [notes](docs/owner_notes/2026-12-25_battle_time_of_day.md)):** outdoors, the battle backdrop and platforms take the map's evening, night or sunrise colours; POKéMON, trainers, HP boxes and text don't change. The evolution scene's backdrop matches too. Off with DAY AND NIGHT: OFF. *Tested by the owner 25 December.*
 - **Debug menu: WARP > ISLANDS (25 December, owner's request):** warps to all seven Sevii Islands, RESORT GORGEOUS and TRAINER TOWER (ONE ISLAND moved there from TOWNS). *Tested by the owner 25 December.* Goes with the debug menu before 1.0.

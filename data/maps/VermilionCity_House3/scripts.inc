@@ -22,3 +22,7 @@ VermilionCity_House3_EventScript_Pidgey::
 VermilionCity_House3_EventScript_Letter::
 	msgbox VermilionCity_House3_Text_DearPippiLetter, MSGBOX_SIGN
 	end
+
+VermilionCity_House3_EventScript_TV::
+	msgbox VermilionCity_House3_Text_TV, MSGBOX_SIGN
+	end

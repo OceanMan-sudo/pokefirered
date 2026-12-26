@@ -154,3 +154,7 @@ LavenderTown_VolunteerPokemonHouse_EventScript_NatureChangerNoMoney::
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_NatureChangerNoMoney
 	release
 	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_TV::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_TV, MSGBOX_SIGN
+	end

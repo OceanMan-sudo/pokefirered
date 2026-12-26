@@ -23,3 +23,7 @@ LavenderTown_House1_EventScript_Cubone::
 	waitmoncry
 	release
 	end
+
+LavenderTown_House1_EventScript_TV::
+	msgbox LavenderTown_House1_Text_TV, MSGBOX_SIGN
+	end

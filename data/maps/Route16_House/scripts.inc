@@ -33,3 +33,7 @@ Route16_House_EventScript_Fearow::
 	waitmoncry
 	release
 	end
+
+Route16_House_EventScript_TV::
+	msgbox Route16_House_Text_TV, MSGBOX_SIGN
+	end

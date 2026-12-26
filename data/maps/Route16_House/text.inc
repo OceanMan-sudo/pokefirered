@@ -19,3 +19,11 @@ Route16_House_Text_DontHaveAnyRoomForThis::
 Route16_House_Text_Fearow::
     .string "FEAROW: Kyueen!$"
 
+Route16_House_Text_TV::
+    .string "A young woman watches as a boy\n"
+    .string "gives his heart to a falling star.\p"
+    .string "As the two are bound by a magical\n"
+    .string "pact, she calls out to them,\l"
+    .string "promising to find them in the\l"
+    .string "future!\p"
+    .string "…It's an animated fantasy movie!$"

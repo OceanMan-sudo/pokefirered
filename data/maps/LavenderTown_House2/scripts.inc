@@ -60,3 +60,7 @@ LavenderTown_House2_EventScript_ChoseNewNickname::
 	msgbox LavenderTown_House2_Text_FromNowOnShallBeKnownAsName
 	release
 	end
+
+LavenderTown_House2_EventScript_TV::
+	msgbox LavenderTown_House2_Text_TV, MSGBOX_SIGN
+	end

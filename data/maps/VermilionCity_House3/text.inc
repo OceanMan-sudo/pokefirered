@@ -18,3 +18,11 @@ VermilionCity_House3_Text_SendMyPidgeyToUnionRoom::
     .string "I send my PIDGEY to a UNION ROOM\n"
     .string "to exchange MAIL for me.$"
 
+VermilionCity_House3_Text_TV::
+    .string "A young knight kneels before a\n"
+    .string "towering green figure.\p"
+    .string "Having accepted his fate, he awaits\n"
+    .string "the swing of an axe.\p"
+    .string "The Green Knight smiles.\p"
+    .string "“Well done, my brave sir knight.”\p"
+    .string "…It's a medieval fantasy movie!$"

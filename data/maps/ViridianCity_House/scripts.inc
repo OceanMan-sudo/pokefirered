@@ -22,3 +22,7 @@ ViridianCity_House_EventScript_Speary::
 ViridianCity_House_EventScript_NicknameSign::
 	msgbox ViridianCity_House_Text_SpearowNameSpeary, MSGBOX_SIGN
 	end
+
+ViridianCity_House_EventScript_TV::
+	msgbox ViridianCity_House_Text_TV, MSGBOX_SIGN
+	end

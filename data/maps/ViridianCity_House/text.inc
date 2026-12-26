@@ -14,3 +14,11 @@ ViridianCity_House_Text_SpearowNameSpeary::
     .string "SPEAROW\n"
     .string "Name: SPEARY$"
 
+ViridianCity_House_Text_TV::
+    .string "A professional wrestler is trapped\n"
+    .string "in the devastating Sharpshooter\l"
+    .string "submission hold.\p"
+    .string "He refuses to give up, eventually\n"
+    .string "passing out from the pain.\p"
+    .string "His courage wins over the crowd!\p"
+    .string "…It's a pro wrestling show!$"
