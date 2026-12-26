@@ -32,15 +32,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_CUSTOM_MOVES(sParty_RocketDuoBikeParts),
     },
-    [TRAINER_RS_AROMA_LADY] = {
-        .trainerClass = TRAINER_CLASS_RS_AROMA_LADY,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-        .trainerPic = TRAINER_PIC_RS_AROMA_LADY,
-        .trainerName = _(""),
+    [TRAINER_ROCKET_DUO_GATEHOUSE] = {
+        .trainerClass = TRAINER_CLASS_ROCKET_DUO_BC,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_AQUA,
+        .trainerPic = TRAINER_PIC_BUTCH_AND_CASSIDY,
+        .trainerName = _("CASSIDY"),
         .items = {},
-        .doubleBattle = FALSE,
+        .doubleBattle = TRUE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_RSAromaLady),
+        .party = ITEM_CUSTOM_MOVES(sParty_RocketDuoGatehouse),
     },
     [TRAINER_RS_RUIN_MANIAC] = {
         .trainerClass = TRAINER_CLASS_RS_RUIN_MANIAC,

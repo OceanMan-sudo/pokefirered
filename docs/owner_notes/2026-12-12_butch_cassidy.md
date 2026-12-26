@@ -41,3 +41,20 @@ The cycling theme plays on Routes 16, 17 and 18 while `FLAG_SYS_ON_CYCLING_ROAD`
 ## Speed
 
 Emerald's MACH BIKE top speed is `PlayerWalkFaster` (pokeemerald `sMachBikeSpeedCallbacks`), the same move the fast gear and Cycling Road's downhill already use, so no change was needed. The normal gear (`PlayerRideWaterCurrent`) is FireRed's usual bike speed, between Emerald's MACH BIKE second and top speeds.
+
+## Rematch after the Champion (owner, 26 December 2026)
+
+**Built 26 December, played in an emulator; waiting for the owner's test.** Route 18 gatehouse 2F, above the time trial's prize counter: BUTCH (4, 8) and CASSIDY (5, 8) whisper to each other about robbing it. There only after the Champion (`FLAG_SYS_GAME_CLEAR`; `FLAG_TEMP_1` hides them before). YES/NO, then a double battle; `FLAG_TEMP_2` = beaten this visit (two short lines), so leaving the floor brings the rematch back, as with JANINE and the ROOST CAFE trio. Lines and team by Claude, at the owner's request ("a team in the late 50s"); the lines are in `data/maps/Route18_EastEntrance_2F/text.inc`.
+
+`TRAINER_ROCKET_DUO_GATEHOUSE` (4, was the RS dummy `TRAINER_RS_AROMA_LADY`), prize ¥9,440:
+
+| POKéMON | Item | Moves |
+|---|---|---|
+| Raticate 57 (Guts) | Silk Scarf | Super Fang, Hyper Fang, Crunch, Quick Attack |
+| Hitmontop 57 (Technician) | Lum Berry | Fake Out, Mach Punch, Triple Kick, Detect |
+| Cloyster 58 (Skill Link) | Never-Melt Ice | Icicle Spear, Rock Blast, Surf, Protect |
+| Tentacruel 58 | Sitrus Berry | Sludge Bomb, Surf, Ice Beam, Barrier |
+| Primeape 58 | Black Belt | Cross Chop, Thrash, Rock Tomb, Shadow Claw |
+| Houndoom 59 | Charcoal | Flamethrower, Dark Pulse, Will-O-Wisp, Taunt |
+
+CASSIDY uses `OBJ_EVENT_GFX_CASSIDY_PINK_SLOT` here because the two BOYS are green: nothing pink may be put on this floor.

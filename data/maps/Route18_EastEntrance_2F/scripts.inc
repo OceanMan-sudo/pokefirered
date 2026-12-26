@@ -1,5 +1,19 @@
+@ BUTCH & CASSIDY (owner, 26 December 2026) are here after the Champion. FLAG_TEMP_1 hides them before that.
+@ FLAG_TEMP_2 means they have been beaten on this visit; leaving the floor clears it, so the rematch comes back.
+.set LOCALID_GATEHOUSE_BUTCH,   5
+.set LOCALID_GATEHOUSE_CASSIDY, 6
+
 Route18_EastEntrance_2F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route18_EastEntrance_2F_OnTransition
 	.byte 0
+
+Route18_EastEntrance_2F_OnTransition::
+	call_if_unset FLAG_SYS_GAME_CLEAR, Route18_EastEntrance_2F_EventScript_HideButchAndCassidy
+	end
+
+Route18_EastEntrance_2F_EventScript_HideButchAndCassidy::
+	setflag FLAG_TEMP_1
+	return
 
 Route18_EastEntrance_2F_EventScript_LeftBinoculars::
 	msgbox Route18_EastEntrance_2F_Text_PalletTownInWest, MSGBOX_SIGN
@@ -56,3 +70,95 @@ Route18_EastEntrance_2F_EventScript_Lass::
 Route18_EastEntrance_2F_EventScript_Youngster::
 	msgbox Route18_EastEntrance_2F_Text_Youngster, MSGBOX_NPC
 	end
+
+Route18_EastEntrance_2F_EventScript_ButchAndCassidy::
+	lock
+	goto_if_set FLAG_TEMP_2, Route18_EastEntrance_2F_EventScript_ButchAndCassidyBeatenTalk
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route18_EastEntrance_2F_Text_CassidyPlan
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route18_EastEntrance_2F_Text_ButchPlan
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route18_EastEntrance_2F_Text_CassidyBotch
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route18_EastEntrance_2F_Text_ButchName
+	playse SE_SELECT
+	closemessage
+	playse SE_PIN
+	applymovement LOCALID_GATEHOUSE_BUTCH, Common_Movement_ExclamationMark
+	applymovement LOCALID_GATEHOUSE_CASSIDY, Common_Movement_ExclamationMark
+	waitmovement 0
+	call Route18_EastEntrance_2F_EventScript_ButchAndCassidyFacePlayer
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route18_EastEntrance_2F_Text_ButchKid
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route18_EastEntrance_2F_Text_CassidyChampion
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route18_EastEntrance_2F_Text_ButchNewLeaders
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route18_EastEntrance_2F_Text_CassidyChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route18_EastEntrance_2F_EventScript_ButchAndCassidyDeclined
+	cleartrainerflag TRAINER_ROCKET_DUO_GATEHOUSE
+	trainerbattle_double TRAINER_ROCKET_DUO_GATEHOUSE, Route18_EastEntrance_2F_Text_CassidyIntro, Route18_EastEntrance_2F_Text_ButchAndCassidyDefeat, Route18_EastEntrance_2F_Text_CassidyNotEnough, Route18_EastEntrance_2F_EventScript_ButchAndCassidyBeaten
+	@ Fewer than two POKéMON able to battle
+	closemessage
+	goto Route18_EastEntrance_2F_EventScript_ButchAndCassidyDone
+	end
+
+Route18_EastEntrance_2F_EventScript_ButchAndCassidyDeclined::
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route18_EastEntrance_2F_Text_CassidyDeclined
+	closemessage
+	goto Route18_EastEntrance_2F_EventScript_ButchAndCassidyDone
+	end
+
+Route18_EastEntrance_2F_EventScript_ButchAndCassidyBeaten::
+	setflag FLAG_TEMP_2
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route18_EastEntrance_2F_Text_CassidyBeaten
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route18_EastEntrance_2F_Text_ButchBeaten
+	closemessage
+	goto Route18_EastEntrance_2F_EventScript_ButchAndCassidyDone
+	end
+
+Route18_EastEntrance_2F_EventScript_ButchAndCassidyBeatenTalk::
+	call Route18_EastEntrance_2F_EventScript_ButchAndCassidyFacePlayer
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route18_EastEntrance_2F_Text_ButchAfter
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route18_EastEntrance_2F_Text_CassidyAfter
+	closemessage
+	goto Route18_EastEntrance_2F_EventScript_ButchAndCassidyDone
+	end
+
+@ Back to whispering to each other (a battle changes the talked-to one's original direction, so it is given here)
+Route18_EastEntrance_2F_EventScript_ButchAndCassidyDone::
+	applymovement LOCALID_GATEHOUSE_BUTCH, Route18_EastEntrance_2F_Movement_FaceRight
+	applymovement LOCALID_GATEHOUSE_CASSIDY, Route18_EastEntrance_2F_Movement_FaceLeft
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_DEFAULT
+	release
+	end
+
+Route18_EastEntrance_2F_EventScript_ButchAndCassidyFacePlayer::
+	applymovement LOCALID_GATEHOUSE_BUTCH, Common_Movement_FacePlayer
+	applymovement LOCALID_GATEHOUSE_CASSIDY, Common_Movement_FacePlayer
+	waitmovement 0
+	return
+
+Route18_EastEntrance_2F_Movement_FaceRight::
+	face_right
+	step_end
+
+Route18_EastEntrance_2F_Movement_FaceLeft::
+	face_left
+	step_end

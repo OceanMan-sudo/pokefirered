@@ -171,7 +171,54 @@ static const struct TrainerMonNoItemCustomMoves sParty_RocketDuoBikeParts[] = {
         .moves = {MOVE_ACID, MOVE_BUBBLE_BEAM, MOVE_BARRIER, MOVE_SUPERSONIC},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_RSAromaLady[] = {DUMMY_TRAINER_MON};
+// BUTCH & CASSIDY after the Champion: everything they have used so far
+static const struct TrainerMonItemCustomMoves sParty_RocketDuoGatehouse[] = {
+    {
+        .iv = 255,
+        .lvl = 57,
+        .secondAbility = TRUE, // Guts
+        .species = SPECIES_RATICATE,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_SUPER_FANG, MOVE_HYPER_FANG, MOVE_CRUNCH, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 57,
+        .secondAbility = TRUE, // Technician
+        .species = SPECIES_HITMONTOP,
+        .heldItem = ITEM_LUM_BERRY,
+        .moves = {MOVE_FAKE_OUT, MOVE_MACH_PUNCH, MOVE_TRIPLE_KICK, MOVE_DETECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 58,
+        .secondAbility = TRUE, // Skill Link
+        .species = SPECIES_CLOYSTER,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_ICICLE_SPEAR, MOVE_ROCK_BLAST, MOVE_SURF, MOVE_PROTECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 58,
+        .species = SPECIES_TENTACRUEL,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_SURF, MOVE_ICE_BEAM, MOVE_BARRIER},
+    },
+    {
+        .iv = 255,
+        .lvl = 58,
+        .species = SPECIES_PRIMEAPE,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_CROSS_CHOP, MOVE_THRASH, MOVE_ROCK_TOMB, MOVE_SHADOW_CLAW},
+    },
+    {
+        .iv = 255,
+        .lvl = 59,
+        .species = SPECIES_HOUNDOOM,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_FLAMETHROWER, MOVE_DARK_PULSE, MOVE_WILL_O_WISP, MOVE_TAUNT},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSRuinManiac[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_Interviewer[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSTuberF[] = {DUMMY_TRAINER_STARMIE};

@@ -6,7 +6,7 @@
 #define TRAINER_ROCKET_DUO_CAFE                    1 // was TRAINER_AQUA_LEADER (RS dummy): JESSIE & JAMES at the ROOST CAFE after the 8th badge
 #define TRAINER_ROCKET_DUO_CAFE_CHAMPION           2 // was TRAINER_AQUA_GRUNT_M (RS dummy): JESSIE & JAMES at the ROOST CAFE after the Champion
 #define TRAINER_ROCKET_DUO_BIKE_PARTS              3 // was TRAINER_AQUA_GRUNT_F (RS dummy): BUTCH & CASSIDY on Route 18 (bike parts quest)
-#define TRAINER_RS_AROMA_LADY                      4
+#define TRAINER_ROCKET_DUO_GATEHOUSE               4 // was TRAINER_RS_AROMA_LADY (RS dummy): BUTCH & CASSIDY on the Route 18 gatehouse 2F after the Champion, rematch on re-entering (26 December 2026)
 #define TRAINER_RS_RUIN_MANIAC                     5
 #define TRAINER_KUNOICHI_JANINE                    6 // was TRAINER_INTERVIEWER (RS dummy): JANINE in Fuchsia City after the Champion, rematch on re-entering (13 December 2026)
 #define TRAINER_RS_TUBER_F                         7
