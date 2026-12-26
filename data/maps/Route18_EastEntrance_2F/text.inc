@@ -22,8 +22,10 @@ Route18_EastEntrance_2F_Text_Lass::
 Route18_EastEntrance_2F_Text_Youngster::
     .string "My best time on CYCLING ROAD is\n"
     .string "just under 24 seconds!\p"
-    .string "I hear there's an amazing prize if\n"
-    .string "you beat 19 seconds!$"
+    .string "I hear that if you beat 19 seconds,\n"
+    .string "you win a PONYTA…\p"
+    .string "And its flames are a special color!\p"
+    .string "I'd give anything to see it!$"
 
 Route18_EastEntrance_2F_Text_TakingCareOfGranbull::
     .string "I'm taking good care of the\n"

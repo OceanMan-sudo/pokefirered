@@ -27,6 +27,7 @@
 ## Where to find it (FireRed)
 
 - Gift: Celadon Hotel, level 5, if you chose Bulbasaur (for buying all five Game Corner prize POKéMON)
+- Gift: Silph Co. 4F, level 5, if you chose Squirtle (for saving the building)
 
 ## Level-up moves
 

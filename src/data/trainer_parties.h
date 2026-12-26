@@ -3774,6 +3774,55 @@ static const struct TrainerMonItemCustomMoves sParty_BlackBeltKoichi[] = {
     },
 };
 
+// KOICHI after the Champion, for the second and third prize (owner, 26 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_BlackBeltKoichiRematch1[] = {
+    {
+        .iv = 200,
+        .lvl = 55,
+        .species = SPECIES_HITMONLEE,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_HI_JUMP_KICK, MOVE_MEGA_KICK, MOVE_ROCK_SLIDE, MOVE_BULK_UP},
+    },
+    {
+        .iv = 200,
+        .lvl = 55,
+        .species = SPECIES_HITMONCHAN,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_SKY_UPPERCUT, MOVE_ICE_PUNCH, MOVE_THUNDER_PUNCH, MOVE_BULLET_PUNCH},
+    },
+    {
+        .iv = 200,
+        .lvl = 55,
+        .species = SPECIES_HITMONTOP,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_TRIPLE_KICK, MOVE_FAKE_OUT, MOVE_ROCK_SLIDE, MOVE_MACH_PUNCH},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_BlackBeltKoichiRematch2[] = {
+    {
+        .iv = 200,
+        .lvl = 60,
+        .species = SPECIES_HITMONLEE,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_HI_JUMP_KICK, MOVE_MEGA_KICK, MOVE_ROCK_SLIDE, MOVE_BULK_UP},
+    },
+    {
+        .iv = 200,
+        .lvl = 60,
+        .species = SPECIES_HITMONCHAN,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_SKY_UPPERCUT, MOVE_ICE_PUNCH, MOVE_THUNDER_PUNCH, MOVE_BULLET_PUNCH},
+    },
+    {
+        .iv = 200,
+        .lvl = 60,
+        .species = SPECIES_HITMONTOP,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_TRIPLE_KICK, MOVE_FAKE_OUT, MOVE_ROCK_SLIDE, MOVE_MACH_PUNCH},
+    },
+};
+
 static const struct TrainerMonItemDefaultMoves sParty_BlackBeltMike[] = {
     {
         .iv = 100,
@@ -7026,14 +7075,14 @@ static const struct TrainerMonNoItemCustomMoves sParty_ChannelerAmanda[] = {
     {
         .iv = 0,
         .lvl = 39,
-        .species = SPECIES_GASTLY,
-        .moves = {MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_DESTINY_BOND, MOVE_SHADOW_BALL},
+        .species = SPECIES_SMOOCHUM,
+        .moves = {MOVE_LOVELY_KISS, MOVE_ICE_PUNCH, MOVE_PSYBEAM, MOVE_BODY_SLAM},
     },
     {
         .iv = 0,
         .lvl = 39,
-        .species = SPECIES_HAUNTER,
-        .moves = {MOVE_SHADOW_PUNCH, MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_DESTINY_BOND},
+        .species = SPECIES_JYNX,
+        .moves = {MOVE_LOVELY_KISS, MOVE_ICE_PUNCH, MOVE_PSYBEAM, MOVE_BODY_SLAM},
     },
 };
 
@@ -7041,8 +7090,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_ChannelerStacy[] = {
     {
         .iv = 0,
         .lvl = 40,
-        .species = SPECIES_HAUNTER,
-        .moves = {MOVE_SHADOW_PUNCH, MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_DESTINY_BOND},
+        .species = SPECIES_VENOMOTH,
+        .moves = {MOVE_PSYBEAM, MOVE_SIGNAL_BEAM, MOVE_SLEEP_POWDER, MOVE_AIR_SLASH},
     },
 };
 
@@ -7050,7 +7099,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ChannelerTasha[] = {
     {
         .iv = 0,
         .lvl = 40,
-        .species = SPECIES_MISDREAVUS,
+        .species = SPECIES_WOBBUFFET,
     },
 };
 

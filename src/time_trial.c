@@ -39,9 +39,9 @@ static const u16 sTierFlags[NUM_TIME_TRIAL_TIERS] = {
     FLAG_GOT_TIME_TRIAL_PRIZE_SALAC,       // 1: SALAC BERRY, under 0:40.00
     FLAG_GOT_TIME_TRIAL_PRIZE_QUICK_BALLS, // 2: 10 QUICK BALLS, under 0:28.00
     FLAG_GOT_TIME_TRIAL_PRIZE_HELMET,      // 3: ROCKY HELMET, under 0:25.00
-    FLAG_GOT_TIME_TRIAL_PRIZE_NINJASK,     // 4: NINJASK, under 0:23.00
+    FLAG_GOT_TIME_TRIAL_PRIZE_SLUGMA,     // 4: SLUGMA, under 0:23.00
     FLAG_GOT_TIME_TRIAL_PRIZE_SCARF,       // 5: CHOICE SCARF, under 0:21.00
-    FLAG_GOT_TIME_TRIAL_PRIZE_MASTER_BALL, // 6: MASTER BALL, under 0:19.00
+    FLAG_GOT_TIME_TRIAL_PRIZE_PONYTA, // 6: shiny PONYTA, under 0:19.00
 };
 
 // Timer box: top right, framed like the Safari Zone box. Its tiles (0x2A0 on) are past every

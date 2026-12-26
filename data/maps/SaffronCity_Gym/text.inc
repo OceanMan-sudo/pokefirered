@@ -43,8 +43,8 @@ SaffronCity_Gym_Text_BagFullOfOtherItems::
     .string "Your BAG is full of other items.$"
 
 SaffronCity_Gym_Text_AmandaIntro::
-    .string "SABRINA is far younger than I,\n"
-    .string "but she has earned my respect.$"
+    .string "SABRINA is younger than I am, but\n"
+    .string "I would follow her anywhere.$"
 
 SaffronCity_Gym_Text_AmandaDefeat::
     .string "Not good enough!$"
@@ -91,15 +91,16 @@ SaffronCity_Gym_Text_TyronPostBattle::
     .string "MASTER next door.$"
 
 SaffronCity_Gym_Text_TashaIntro::
-    .string "You and I, our POKéMON shall\n"
-    .string "battle!$"
+    .string "Go ahead, make your move.\p"
+    .string "I already know what it is!$"
 
 SaffronCity_Gym_Text_TashaDefeat::
-    .string "I lost after all!$"
+    .string "I didn't see that coming!$"
 
 SaffronCity_Gym_Text_TashaPostBattle::
-    .string "I knew that this was going to take\n"
-    .string "place.$"
+    .string "WOBBUFFET never attacks first.\p"
+    .string "We just wait, and let the future\n"
+    .string "come to us.$"
 
 SaffronCity_Gym_Text_CameronIntro::
     .string "SABRINA is young, but she's also\n"

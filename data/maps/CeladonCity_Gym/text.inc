@@ -109,6 +109,9 @@ CeladonCity_Gym_Text_LisaDefeat::
     .string "You!$"
 
 CeladonCity_Gym_Text_LisaPostBattle::
+    .string "PARAS doesn't count!\p"
+    .string "It's a GRASS type that just\n"
+    .string "happens to be a bug!\p"
     .string "Our LEADER ERIKA might be quiet,\n"
     .string "but she's famous around here.$"
 

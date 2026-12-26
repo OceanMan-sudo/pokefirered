@@ -15,6 +15,7 @@ Free and checked (14 December 2026): `FLAG_0x12F` and up (0x12A to 0x12E taken 2
 | 0x2A7 | `FLAG_RECEIVED_AURORA_TICKET` (original flag) | STEVEN gave the AURORATICKET; `FLAG_ENABLE_SHIP_BIRTH_ISLAND` is set with it (25 December) |
 | 0x129 | `FLAG_MET_ROCKET_TRIO_MT_MOON` (was `FLAG_0x129`) | JESSIE, JAMES and MEOWTH have stopped the player at Mt. Moon's entrance; they block it until beaten (25 December) |
 | 0x12F | `FLAG_MET_ROCKET_TRIO_SS_ANNE` (was `FLAG_0x12F`) | JESSIE, JAMES and MEOWTH have stopped the player in the S.S. ANNE's entrance hall; they block it until beaten (26 December) |
+| 0x130 | `FLAG_GOT_SILPH_CO_STARTER` (was `FLAG_0x130`) | Silph Co. 4F WORKER gave the third Johto starter for saving the building (26 December) |
 | 0x113 | `FLAG_MET_LEGENDS_COLLECTOR` (was `FLAG_0x113`) | Cinnabar legends house collector: introduction heard (21 December) |
 | 0x114 | `FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x114`) | Cinnabar legends house collector: gave THUNDERBOLT for ZAPDOS (21 December) |
 | 0x115 | `FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x115`) | Cinnabar legends house collector: gave ICE BEAM for ARTICUNO (21 December) |
@@ -75,7 +76,7 @@ Free and checked (14 December 2026): `FLAG_0x12F` and up (0x12A to 0x12E taken 2
 | 0x0C3 | `FLAG_ROUTE6_FAT_MAN_ASKED` (was `FLAG_0x0C3`) | The FAT MAN has asked the player to quiet the trainers (changes his lines) |
 | 0x0C4 | `FLAG_GOT_LUCKY_EGG` (was `FLAG_0x0C4`) | Has the LUCKY EGG: from the Route 11 gatehouse AIDE (30 species caught) since 26 December, before that from the Route 11 survey |
 | 0x12C | `FLAG_GOT_CELADON_CASTFORM` (was `FLAG_0x12C`) | Celadon Condominiums roof room: took the CASTFORM (after the Champion) |
-| 0x12E | `FLAG_DID_SLUGMA_TRADE` (was `FLAG_0x12E`) | Route 11 gatehouse 2F: TURNER traded his SLUGMA for a MAGBY. `FLAG_DID_NINA_TRADE` (his old NIDORINA trade) is no longer used |
+| 0x12E | `FLAG_DID_SWINUB_TRADE` (was `FLAG_0x12E`) | Route 11 gatehouse 2F: TURNER traded his SLUGMA for a MAGBY. `FLAG_DID_NINA_TRADE` (his old NIDORINA trade) is no longer used |
 | 0x12D | `FLAG_HIDE_DIGLETTS_CAVE_SOFT_SAND` (was `FLAG_0x12D`) | DIGLETT's CAVE SOFT SAND ball taken |
 | 0x12B | `FLAG_GOT_ROUTE11_SMEARGLE` (was `FLAG_0x12B`) | Route 11 PAINTER gave her SMEARGLE for catching every Route 11 grass POKéMON |
 | 0x0C5 | `FLAG_GOT_DIGLETTS_CAVE_SMOKE_BALL` (was `FLAG_0x0C5`) | Diglett's Cave (Vermilion side) OLD MAN gave the SMOKE BALL |
@@ -102,11 +103,11 @@ Free and checked (14 December 2026): `FLAG_0x12F` and up (0x12A to 0x12E taken 2
 | 0x0F2 | `FLAG_BIKE_FAST_GEAR` (was `FLAG_0x0F2`) | The BICYCLE is in its fast gear (only used once `VAR_BIKE_PARTS_QUEST` is 3) |
 | 0x4090 | `VAR_BIKE_PARTS_QUEST` (was `VAR_0x4090`, a variable) | BUTCH & CASSIDY bike parts: 0 not started, 1 fled the Route 16 gatehouse, 2 beaten on Route 18, 3 parts returned (gears) |
 | 0x0F3 | `FLAG_GOT_TIME_TRIAL_PRIZE_HELMET` (was `FLAG_0x0F3`, then `_PRIZE_1`) | Cycling Road time trial: the Route 18 gatehouse clerk gave the ROCKY HELMET (best time under 0:25.00 since the six tiers, 12 December) |
-| 0x0F4 | `FLAG_GOT_TIME_TRIAL_PRIZE_NINJASK` (was `FLAG_0x0F4`, then `_PRIZE_2`) | Cycling Road time trial: gave the level 30 NINJASK (under 0:23.00) |
+| 0x0F4 | `FLAG_GOT_TIME_TRIAL_PRIZE_SLUGMA` (was `FLAG_0x0F4`, `_PRIZE_2`, then `_NINJASK`) | Cycling Road time trial: gave the level 30 SLUGMA (under 0:23.00; NINJASK until 26 December) |
 | 0x0F5 | `FLAG_GOT_TIME_TRIAL_PRIZE_SCARF` (was `FLAG_0x0F5`, then `_PRIZE_3`) | Cycling Road time trial: gave the CHOICE SCARF (under 0:21.00) |
 | 0x0F6 | `FLAG_GOT_TIME_TRIAL_PRIZE_SALAC` (was `FLAG_0x0F6`) | Cycling Road time trial: gave the SALAC BERRY (under 0:40.00) |
 | 0x0F7 | `FLAG_GOT_TIME_TRIAL_PRIZE_QUICK_BALLS` (was `FLAG_0x0F7`) | Cycling Road time trial: gave the 10 QUICK BALLS (under 0:28.00) |
-| 0x0F8 | `FLAG_GOT_TIME_TRIAL_PRIZE_MASTER_BALL` (was `FLAG_0x0F8`) | Cycling Road time trial: gave the MASTER BALL (under 0:19.00) |
+| 0x0F8 | `FLAG_GOT_TIME_TRIAL_PRIZE_PONYTA` (was `FLAG_0x0F8`, then `_MASTER_BALL`) | Cycling Road time trial: gave the shiny level 30 PONYTA (under 0:19.00; MASTER BALL until 26 December) |
 | 0x4091 | `VAR_TIME_TRIAL_STATE` (was `VAR_0x4091`, a variable) | Cycling Road time trial: 0 idle, 1 starting (countdown), 2 running, 3 finished (time not handed in) |
 | 0x4092 | `VAR_TIME_TRIAL_TIME` (was `VAR_0x4092`, a variable) | Cycling Road time trial: the current or finished run's time in frames |
 | 0x4093 | `VAR_TIME_TRIAL_BEST` (was `VAR_0x4093`, a variable) | Cycling Road time trial: best handed-in time in frames (0 = none) |

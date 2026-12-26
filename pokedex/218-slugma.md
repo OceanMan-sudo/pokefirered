@@ -50,7 +50,7 @@
 | Pokémon Mansion 3F | Grass | 35–40 | 20% |
 | Pokémon Mansion B1F | Grass | 35–40 | 20% |
 
-- In-game trade for Magby
+- Gift: Route 18 East Entrance 1F, level 30
 
 ## Level-up moves
 

@@ -77,18 +77,18 @@ Route18_EastEntrance_1F_Text_TimeClerkPrizeHelmet::
     .string "Here, you've earned this\n"
     .string "ROCKY HELMET!$"
 
-Route18_EastEntrance_1F_Text_TimeClerkPrizeNinjask::
+Route18_EastEntrance_1F_Text_TimeClerkPrizeSlugma::
     .string "Under 0:23.00! Now that's real\n"
     .string "speed!\p"
-    .string "A cyclist from the faraway HOENN\n"
-    .string "region left this POKéMON with me.\p"
+    .string "A cyclist from the SEVII ISLANDS\n"
+    .string "left this POKéMON with me.\p"
     .string "He asked me to give it to a fast\n"
-    .string "rider. It's a NINJASK.\p"
-    .string "You'll hardly ever see one in\n"
-    .string "KANTO…\p"
-    .string "They say it moves so fast that\n"
-    .string "you hear its buzzing before you\l"
-    .string "ever see it!$"
+    .string "rider. It's a SLUGMA.\p"
+    .string "…I know. It's not exactly fast.\p"
+    .string "But if it ever stops moving, its\n"
+    .string "body cools down and hardens!\p"
+    .string "I figure a rider like you knows\n"
+    .string "just how that feels!$"
 
 Route18_EastEntrance_1F_Text_TimeClerkTakeCare::
     .string "Take good care of it!$"
@@ -98,13 +98,17 @@ Route18_EastEntrance_1F_Text_TimeClerkPrizeScarf::
     .string "flying!\p"
     .string "You've earned this CHOICE SCARF!$"
 
-Route18_EastEntrance_1F_Text_TimeClerkPrizeMasterBall::
+Route18_EastEntrance_1F_Text_TimeClerkPrizePonyta::
     .string "Under 0:19.00?! That's the fastest\n"
     .string "I've ever clocked!\p"
     .string "I've been saving this for a rider\n"
     .string "like you.\p"
-    .string "We received it from SILPH CO.\n"
-    .string "It's a MASTER BALL!$"
+    .string "It's a PONYTA, but not like any\n"
+    .string "you've seen before.\p"
+    .string "Just look at the color of those\n"
+    .string "flames!\p"
+    .string "Nobody on CYCLING ROAD could ever\n"
+    .string "keep up with it… until now!$"
 
 Route18_EastEntrance_1F_Text_TimeClerkConsolation::
     .string "No new prize this time, but every\n"

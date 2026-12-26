@@ -47,3 +47,73 @@ SilphCo_4F_EventScript_BackedUpShipper::
 SilphCo_4F_EventScript_HoennShipper::
 	msgbox SilphCo_4F_Text_HoennShipper, MSGBOX_NPC
 	end
+
+@ The third Johto starter (owner, 26 December 2026): a thank-you for saving SILPH CO., level 5, the one strong against the
+@ player's starter (VAR_STARTER_MON 0 BULBASAUR, 1 SQUIRTLE, 2 CHARMANDER). The Celadon Hotel gives the same type and the
+@ ROOST CAFE the weak one, so a save can have all three.
+SilphCo_4F_EventScript_StarterGift::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_SILPH_CO_STARTER, SilphCo_4F_EventScript_StarterGiftAfter
+	msgbox SilphCo_4F_Text_StarterGift
+	@ VAR_TEMP_1 = species (EventScript_TransferredToPC names VAR_TEMP_1)
+	setvar VAR_TEMP_1, SPECIES_CYNDAQUIL
+	call_if_eq VAR_STARTER_MON, 1, SilphCo_4F_EventScript_StarterGiftChikorita
+	call_if_eq VAR_STARTER_MON, 2, SilphCo_4F_EventScript_StarterGiftTotodile
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	givemon VAR_TEMP_1, 5
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, SilphCo_4F_EventScript_StarterGiftParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, SilphCo_4F_EventScript_StarterGiftPC
+	msgbox Text_NoMoreRoomForPokemon
+	release
+	end
+
+SilphCo_4F_EventScript_StarterGiftChikorita::
+	setvar VAR_TEMP_1, SPECIES_CHIKORITA
+	return
+
+SilphCo_4F_EventScript_StarterGiftTotodile::
+	setvar VAR_TEMP_1, SPECIES_TOTODILE
+	return
+
+SilphCo_4F_EventScript_StarterGiftParty::
+	setflag FLAG_GOT_SILPH_CO_STARTER
+	call SilphCo_4F_EventScript_StarterGiftObtained
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SilphCo_4F_EventScript_StarterGiftTakeCare
+	getpartysize
+	subvar VAR_RESULT, 1
+	copyvar VAR_0x8004, VAR_RESULT
+	call EventScript_ChangePokemonNickname
+	goto SilphCo_4F_EventScript_StarterGiftTakeCare
+	end
+
+SilphCo_4F_EventScript_StarterGiftPC::
+	setflag FLAG_GOT_SILPH_CO_STARTER
+	call SilphCo_4F_EventScript_StarterGiftObtained
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SilphCo_4F_EventScript_StarterGiftSentToPC
+	call EventScript_NameReceivedBoxMon
+SilphCo_4F_EventScript_StarterGiftSentToPC::
+	call EventScript_TransferredToPC
+	goto SilphCo_4F_EventScript_StarterGiftTakeCare
+	end
+
+SilphCo_4F_EventScript_StarterGiftObtained::
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	playfanfare MUS_LEVEL_UP
+	message Text_PlayerObtainedTheMon
+	waitmessage
+	waitfanfare
+	return
+
+SilphCo_4F_EventScript_StarterGiftTakeCare::
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox SilphCo_4F_Text_StarterGiftTakeCare
+	release
+	end
+
+SilphCo_4F_EventScript_StarterGiftAfter::
+	msgbox SilphCo_4F_Text_StarterGiftAfter
+	release
+	end

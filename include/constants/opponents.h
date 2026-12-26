@@ -766,12 +766,14 @@
 #define TRAINER_COOLTRAINER_RAINA                760 // Cinnabar Battle House
 #define TRAINER_ROCKET_DUO_MT_MOON               761 // Mt. Moon 1F entrance, added 25 December 2026
 #define TRAINER_ROCKET_DUO_SS_ANNE               762 // S.S. ANNE 1F corridor, added 26 December 2026
+#define TRAINER_BLACK_BELT_KOICHI_REMATCH_1      763 // Fighting Dojo, after the Champion, added 26 December 2026
+#define TRAINER_BLACK_BELT_KOICHI_REMATCH_2      764
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is 
 //       only space for 20 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define NUM_TRAINERS                             763
+#define NUM_TRAINERS                             765
 #define MAX_TRAINERS_COUNT                       768
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

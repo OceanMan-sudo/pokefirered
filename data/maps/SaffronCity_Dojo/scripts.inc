@@ -1,5 +1,11 @@
 .equ LOCALID_KARATE_MASTER, 5
 
+@ Prizes (owner, 26 December 2026): each win over KOICHI opens one more prize ball. After the Champion he can be fought
+@ again at 55 and then 60. The hide flags of the three balls say how many were taken, so nothing else is saved.
+.set KOICHI_WINS,      VAR_TEMP_2
+.set PRIZES_TAKEN,     VAR_TEMP_3
+.set TOOK_PRIZE_NOW,   FLAG_TEMP_2 @ the next bout waits until the player has left and come back
+
 SaffronCity_Dojo_MapScripts::
 	.byte 0
 
@@ -22,7 +28,8 @@ SaffronCity_Dojo_EventScript_TriggerMasterBattleRight::
 SaffronCity_Dojo_EventScript_HitmonleeBall::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_HITMON_FROM_DOJO, SaffronCity_Dojo_EventScript_AlreadyGotHitmon
+	call SaffronCity_Dojo_EventScript_CountWinsAndPrizes
+	goto_if_ge PRIZES_TAKEN, KOICHI_WINS, SaffronCity_Dojo_EventScript_AlreadyGotHitmon
 	showmonpic SPECIES_HITMONLEE, 10, 3
 	setvar VAR_TEMP_1, SPECIES_HITMONLEE
 	applymovement LOCALID_KARATE_MASTER, Common_Movement_WalkInPlaceFasterUp
@@ -43,7 +50,8 @@ SaffronCity_Dojo_EventScript_AlreadyGotHitmon::
 SaffronCity_Dojo_EventScript_HitmonchanBall::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_HITMON_FROM_DOJO, SaffronCity_Dojo_EventScript_AlreadyGotHitmon
+	call SaffronCity_Dojo_EventScript_CountWinsAndPrizes
+	goto_if_ge PRIZES_TAKEN, KOICHI_WINS, SaffronCity_Dojo_EventScript_AlreadyGotHitmon
 	showmonpic SPECIES_HITMONCHAN, 10, 3
 	setvar VAR_TEMP_1, SPECIES_HITMONCHAN
 	applymovement LOCALID_KARATE_MASTER, Common_Movement_WalkInPlaceFasterUp
@@ -59,7 +67,8 @@ SaffronCity_Dojo_EventScript_HitmonchanBall::
 SaffronCity_Dojo_EventScript_HitmontopBall::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_HITMON_FROM_DOJO, SaffronCity_Dojo_EventScript_AlreadyGotHitmon
+	call SaffronCity_Dojo_EventScript_CountWinsAndPrizes
+	goto_if_ge PRIZES_TAKEN, KOICHI_WINS, SaffronCity_Dojo_EventScript_AlreadyGotHitmon
 	showmonpic SPECIES_HITMONTOP, 10, 3
 	setvar VAR_TEMP_1, SPECIES_HITMONTOP
 	applymovement LOCALID_KARATE_MASTER, Common_Movement_WalkInPlaceFasterUp
@@ -74,7 +83,9 @@ SaffronCity_Dojo_EventScript_HitmontopBall::
 
 SaffronCity_Dojo_EventScript_GiveHitmon::
 	hidemonpic
-	givemon VAR_TEMP_1, 30, ITEM_BLACK_BELT
+	call_if_eq PRIZES_TAKEN, 0, SaffronCity_Dojo_EventScript_GiveFirstPrize
+	call_if_ge PRIZES_TAKEN, 1, SaffronCity_Dojo_EventScript_GiveRematchPrize
+	copyvar VAR_RESULT, VAR_0x8006
 	goto_if_eq VAR_RESULT, 0, SaffronCity_Dojo_EventScript_ReceivedHitmonParty
 	goto_if_eq VAR_RESULT, 1, SaffronCity_Dojo_EventScript_ReceivedHitmonPC
 	goto_if_eq VAR_RESULT, 2, EventScript_NoMoreRoomForPokemon
@@ -89,6 +100,7 @@ SaffronCity_Dojo_EventScript_ReceivedHitmonParty::
 	waitmessage
 	waitfanfare
 	setflag FLAG_GOT_HITMON_FROM_DOJO
+	setflag TOOK_PRIZE_NOW
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SaffronCity_Dojo_EventScript_EndGiveMon
 	call EventScript_GetGiftMonPartySlot
@@ -104,6 +116,7 @@ SaffronCity_Dojo_EventScript_ReceivedHitmonPC::
 	waitmessage
 	waitfanfare
 	setflag FLAG_GOT_HITMON_FROM_DOJO
+	setflag TOOK_PRIZE_NOW
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SaffronCity_Dojo_EventScript_TransferredHitmonToPC
 	call EventScript_NameReceivedBoxMon
@@ -153,14 +166,89 @@ SaffronCity_Dojo_EventScript_Mike::
 
 SaffronCity_Dojo_EventScript_MasterKoichi::
 	trainerbattle_single TRAINER_BLACK_BELT_KOICHI, SaffronCity_Dojo_Text_MasterKoichiIntro, SaffronCity_Dojo_Text_MasterKoichiDefeat, SaffronCity_Dojo_EventScript_DefeatedMasterKoichi
-	goto_if_set FLAG_GOT_HITMON_FROM_DOJO, SaffronCity_Dojo_EventScript_MasterKoichiAlreadyGotHitmon
-	msgbox SaffronCity_Dojo_Text_ChoosePrizedFightingMon, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	call SaffronCity_Dojo_EventScript_CountWinsAndPrizes
+	goto_if_lt PRIZES_TAKEN, KOICHI_WINS, SaffronCity_Dojo_EventScript_MasterKoichiChoosePrize
+	goto_if_unset FLAG_SYS_GAME_CLEAR, SaffronCity_Dojo_EventScript_MasterKoichiStayAndTrain
+	goto_if_ge KOICHI_WINS, 3, SaffronCity_Dojo_EventScript_MasterKoichiNothingLeftToTeach
+	goto_if_set TOOK_PRIZE_NOW, SaffronCity_Dojo_EventScript_MasterKoichiNextBoutLater
+	playbgm MUS_ENCOUNTER_BOY, 0
+	goto_if_eq KOICHI_WINS, 2, SaffronCity_Dojo_EventScript_MasterKoichiRematch2
+	msgbox SaffronCity_Dojo_Text_MasterKoichiRematch1Intro
+	trainerbattle_no_intro TRAINER_BLACK_BELT_KOICHI_REMATCH_1, SaffronCity_Dojo_Text_MasterKoichiRematch1Defeat
+	msgbox SaffronCity_Dojo_Text_MasterKoichiChooseAnother
+	release
 	end
 
-SaffronCity_Dojo_EventScript_MasterKoichiAlreadyGotHitmon::
+SaffronCity_Dojo_EventScript_MasterKoichiRematch2::
+	msgbox SaffronCity_Dojo_Text_MasterKoichiRematch2Intro
+	trainerbattle_no_intro TRAINER_BLACK_BELT_KOICHI_REMATCH_2, SaffronCity_Dojo_Text_MasterKoichiRematch2Defeat
+	msgbox SaffronCity_Dojo_Text_MasterKoichiTakeLastOne
+	release
+	end
+
+SaffronCity_Dojo_EventScript_MasterKoichiChoosePrize::
+	goto_if_eq KOICHI_WINS, 2, SaffronCity_Dojo_EventScript_MasterKoichiChooseAnother
+	goto_if_eq KOICHI_WINS, 3, SaffronCity_Dojo_EventScript_MasterKoichiTakeLastOne
+	msgbox SaffronCity_Dojo_Text_ChoosePrizedFightingMon
+	release
+	end
+
+SaffronCity_Dojo_EventScript_MasterKoichiChooseAnother::
+	msgbox SaffronCity_Dojo_Text_MasterKoichiChooseAnother
+	release
+	end
+
+SaffronCity_Dojo_EventScript_MasterKoichiTakeLastOne::
+	msgbox SaffronCity_Dojo_Text_MasterKoichiTakeLastOne
+	release
+	end
+
+SaffronCity_Dojo_EventScript_MasterKoichiStayAndTrain::
 	msgbox SaffronCity_Dojo_Text_StayAndTrainWithUs
 	release
 	end
+
+SaffronCity_Dojo_EventScript_MasterKoichiNextBoutLater::
+	msgbox SaffronCity_Dojo_Text_MasterKoichiNextBoutLater
+	release
+	end
+
+SaffronCity_Dojo_EventScript_MasterKoichiNothingLeftToTeach::
+	msgbox SaffronCity_Dojo_Text_MasterKoichiNothingLeftToTeach
+	release
+	end
+
+SaffronCity_Dojo_EventScript_CountWinsAndPrizes::
+	setvar KOICHI_WINS, 0
+	setvar PRIZES_TAKEN, 0
+	call_if_defeated TRAINER_BLACK_BELT_KOICHI, SaffronCity_Dojo_EventScript_CountWin
+	call_if_defeated TRAINER_BLACK_BELT_KOICHI_REMATCH_1, SaffronCity_Dojo_EventScript_CountWin
+	call_if_defeated TRAINER_BLACK_BELT_KOICHI_REMATCH_2, SaffronCity_Dojo_EventScript_CountWin
+	call_if_set FLAG_HIDE_DOJO_HITMONLEE_BALL, SaffronCity_Dojo_EventScript_CountPrize
+	call_if_set FLAG_HIDE_DOJO_HITMONCHAN_BALL, SaffronCity_Dojo_EventScript_CountPrize
+	call_if_set FLAG_HIDE_DOJO_HITMONTOP_BALL, SaffronCity_Dojo_EventScript_CountPrize
+	return
+
+SaffronCity_Dojo_EventScript_CountWin::
+	addvar KOICHI_WINS, 1
+	return
+
+SaffronCity_Dojo_EventScript_CountPrize::
+	addvar PRIZES_TAKEN, 1
+	return
+
+@ call_if would overwrite VAR_RESULT for the second check, so the result goes through VAR_0x8006
+SaffronCity_Dojo_EventScript_GiveFirstPrize::
+	givemon VAR_TEMP_1, 30, ITEM_BLACK_BELT
+	copyvar VAR_0x8006, VAR_RESULT
+	return
+
+SaffronCity_Dojo_EventScript_GiveRematchPrize::
+	givemon VAR_TEMP_1, 50, ITEM_BLACK_BELT
+	copyvar VAR_0x8006, VAR_RESULT
+	return
 
 SaffronCity_Dojo_EventScript_DefeatedMasterKoichi::
 	setvar VAR_MAP_SCENE_SAFFRON_CITY_DOJO, 1

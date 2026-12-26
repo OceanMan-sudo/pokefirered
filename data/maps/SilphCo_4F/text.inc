@@ -59,3 +59,25 @@ SilphCo_4F_Text_HoennShipper::
     .string "The customer wrote back to say\n"
     .string "thanks. Now we have a HOENN\l"
     .string "customer!$"
+
+SilphCo_4F_Text_StarterGift::
+    .string "You're {PLAYER}, aren't you?\p"
+    .string "You saved all of us at SILPH CO.\n"
+    .string "from TEAM ROCKET!\p"
+    .string "Everyone in SHIPPING wanted to\n"
+    .string "thank you, so we got you a gift.\p"
+    .string "PROF. ELM in JOHTO is one of our\n"
+    .string "best customers.\p"
+    .string "When he heard what you did, he\n"
+    .string "sent us this POKéMON for you!$"
+
+SilphCo_4F_Text_StarterGiftTakeCare::
+    .string "Take good care of it!\p"
+    .string "If it weren't for you, we'd still\n"
+    .string "be working for TEAM ROCKET!$"
+
+SilphCo_4F_Text_StarterGiftAfter::
+    .string "Thanks again for saving SILPH CO.!\p"
+    .string "PROF. ELM calls every day to ask\n"
+    .string "how that POKéMON is doing.\p"
+    .string "Every. Single. Day.$"

@@ -69,10 +69,10 @@ static const struct InGameTrade sInGameTrades[] = {
         .sheen = 10,
         .requestedSpecies = SPECIES_FARFETCHD
     }, 
-    [INGAME_TRADE_SLUGMA] =
+    [INGAME_TRADE_SWINUB] =
     {
-        .nickname = _("CINDER"),
-        .species = SPECIES_SLUGMA,
+        .nickname = _("TUNDRA"),
+        .species = SPECIES_SWINUB,
         .ivs = {22, 25, 18, 19, 22, 15},
         .abilityNum = 0,
         .otId = 13637,

@@ -25,8 +25,6 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
-
 - Gift: Celadon City Condominiums Roof Room, level 25
 
 ## Level-up moves

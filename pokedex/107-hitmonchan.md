@@ -27,7 +27,7 @@
 
 ## Where to find it (FireRed)
 
-- Gift: Saffron Fighting Dojo, level 30, holding a Black Belt (choose one of the three after beating the KARATE MASTER)
+- Gift: Saffron Fighting Dojo, level 30, holding a Black Belt (choose one of the three after beating the KARATE MASTER; the other two, at level 50, for beating him again after the Champion)
 
 ## Level-up moves
 

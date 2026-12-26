@@ -335,7 +335,10 @@ for sp, price in prices.items():
     OTHER.setdefault(sp, set()).add("Celadon Game Corner prize: %s coins, level %s (one only)" % (price, prize_level.group(1) if prize_level else "?"))
 # Gifts given through a variable or a special (8 December 2026)
 for sp in ("HITMONLEE", "HITMONCHAN", "HITMONTOP"):
-    OTHER.setdefault(sp, set()).add("Gift: Saffron Fighting Dojo, level 30, holding a Black Belt (choose one of the three after beating the KARATE MASTER)")
+    OTHER.setdefault(sp, set()).add("Gift: Saffron Fighting Dojo, level 30, holding a Black Belt (choose one of the three after beating the KARATE MASTER; the other two, at level 50, for beating him again after the Champion)")
+OTHER.setdefault("PONYTA", set()).add("Gift: Route 18 gatehouse, level 30, shiny (Cycling Road time trial under 0:19)")
+for sp, starter in (("CYNDAQUIL", "BULBASAUR"), ("CHIKORITA", "SQUIRTLE"), ("TOTODILE", "CHARMANDER")):
+    OTHER.setdefault(sp, set()).add("Gift: Silph Co. 4F, level 5, if you chose %s (for saving the building)" % SPECIES_NAMES.get(starter, starter.title()))
 OTHER["BELDUM"] = {"Gift: Pewter Museum 2F, level 5 (STEVEN, for showing him a DEOXYS)"}
 OTHER.setdefault("DEOXYS", set()).add("Battle: Birth Island, level 70, boss battle, holding a Lum Berry (AURORATICKET from STEVEN, Pewter Museum 2F)")
 OTHER.setdefault("SNORLAX", set()).add("Gift: Celadon Game Corner, level 35, shiny (the gambler, for a JACKPOT on all four new games)")

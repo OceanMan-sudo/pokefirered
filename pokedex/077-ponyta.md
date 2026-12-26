@@ -33,6 +33,8 @@
 | Route 8 | Grass | 20–22 | 20% |
 | Safari Zone West | Grass | 26–29 | 20% |
 
+- Gift: Route 18 gatehouse, level 30, shiny (Cycling Road time trial under 0:19)
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

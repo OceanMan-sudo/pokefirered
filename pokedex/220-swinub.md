@@ -34,6 +34,8 @@
 | Seafoam Islands B2F | Grass | 30–34 | 30% |
 | Seafoam Islands B3F | Grass | 30–34 | 30% |
 
+- In-game trade for Magby
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

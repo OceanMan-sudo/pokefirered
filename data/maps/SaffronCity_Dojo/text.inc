@@ -100,4 +100,47 @@ SaffronCity_Dojo_Text_GoesAroundComesAround::
 SaffronCity_Dojo_Text_FightingDojo::
     .string "FIGHTING DOJO$"
 
+SaffronCity_Dojo_Text_MasterKoichiRematch1Intro::
+    .string "Grunt! The CHAMPION returns to\n"
+    .string "our DOJO!\p"
+    .string "I have trained day and night since\n"
+    .string "our last bout!\p"
+    .string "Defeat me again, and another prized\n"
+    .string "POKéMON is yours!\p"
+    .string "Fwaaa!$"
 
+SaffronCity_Dojo_Text_MasterKoichiRematch1Defeat::
+    .string "Hwa!\n"
+    .string "Beaten again!$"
+
+SaffronCity_Dojo_Text_MasterKoichiChooseAnother::
+    .string "A promise is a promise.\p"
+    .string "Choose another prized FIGHTING\n"
+    .string "POKéMON!$"
+
+SaffronCity_Dojo_Text_MasterKoichiNextBoutLater::
+    .string "Grunt!\p"
+    .string "Return when you are ready for our\n"
+    .string "next bout!$"
+
+SaffronCity_Dojo_Text_MasterKoichiRematch2Intro::
+    .string "Grunt! Only one prize remains, and\n"
+    .string "I will not part with it easily!\p"
+    .string "Face everything I have!\p"
+    .string "Fwaaa!$"
+
+SaffronCity_Dojo_Text_MasterKoichiRematch2Defeat::
+    .string "Arrgh!\n"
+    .string "Magnificent!$"
+
+SaffronCity_Dojo_Text_MasterKoichiTakeLastOne::
+    .string "You have earned it.\n"
+    .string "Take the last one!$"
+
+SaffronCity_Dojo_Text_MasterKoichiNothingLeftToTeach::
+    .string "Grunt! I have nothing left to\n"
+    .string "teach you, CHAMPION.\p"
+    .string "Your fighting spirit surpasses\n"
+    .string "even my own!\p"
+    .string "Our DOJO's doors are always open\n"
+    .string "to you!$"

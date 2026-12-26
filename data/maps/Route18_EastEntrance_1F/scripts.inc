@@ -115,7 +115,7 @@ Route18_EastEntrance_1F_Movement_WalkRight::
 @ VAR_TIME_TRIAL_STATE 3 = a finished time waiting to be handed in. Clock: src/time_trial.c.
 @ VAR_TEMP_2 is set once a prize has been given during this talk; VAR_TEMP_3 when a time was handed in.
 @ Six tiers (owner, 12 December), in the order of sTierLimits: SALAC BERRY, 10 QUICK BALLS,
-@ ROCKY HELMET, NINJASK, CHOICE SCARF, MASTER BALL. A handed-in run that earns none gets a TIMER BALL.
+@ ROCKY HELMET, SLUGMA, CHOICE SCARF, shiny PONYTA (owner, 26 December; were NINJASK and MASTER BALL). A handed-in run that earns none gets a TIMER BALL.
 Route18_EastEntrance_1F_EventScript_TimeClerk::
 	lock
 	faceplayer
@@ -167,9 +167,9 @@ Route18_EastEntrance_1F_EventScript_TimeClerkPrizes::
 	goto_if_eq VAR_RESULT, 1, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeSalac
 	goto_if_eq VAR_RESULT, 2, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeQuickBalls
 	goto_if_eq VAR_RESULT, 3, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeHelmet
-	goto_if_eq VAR_RESULT, 4, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeNinjask
+	goto_if_eq VAR_RESULT, 4, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeSlugma
 	goto_if_eq VAR_RESULT, 5, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeScarf
-	goto_if_eq VAR_RESULT, 6, Route18_EastEntrance_1F_EventScript_TimeClerkPrizeMasterBall
+	goto_if_eq VAR_RESULT, 6, Route18_EastEntrance_1F_EventScript_TimeClerkPrizePonyta
 	goto_if_eq VAR_TEMP_2, 1, Route18_EastEntrance_1F_EventScript_TimeClerkNiceJob
 	goto_if_eq VAR_TEMP_3, 1, Route18_EastEntrance_1F_EventScript_TimeClerkConsolation
 Route18_EastEntrance_1F_EventScript_TimeClerkStatus::
@@ -244,35 +244,38 @@ Route18_EastEntrance_1F_EventScript_TimeClerkPrizeScarf::
 	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
 	end
 
-Route18_EastEntrance_1F_EventScript_TimeClerkPrizeMasterBall::
-	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizeMasterBall
-	checkitemspace ITEM_MASTER_BALL
-	goto_if_eq VAR_RESULT, FALSE, Route18_EastEntrance_1F_EventScript_TimeClerkBagFull
-	giveitem ITEM_MASTER_BALL
-	setflag FLAG_GOT_TIME_TRIAL_PRIZE_MASTER_BALL
-	setvar VAR_TEMP_2, 1
-	goto Route18_EastEntrance_1F_EventScript_TimeClerkPrizes
-	end
-
 Route18_EastEntrance_1F_EventScript_TimeClerkBagFull::
 	msgbox Route18_EastEntrance_1F_Text_TimeClerkBagFull
 	release
 	end
 
-Route18_EastEntrance_1F_EventScript_TimeClerkPrizeNinjask::
-	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizeNinjask
+@ VAR_TEMP_4 = the POKéMON given. VAR_TEMP_1 belongs to the gate's step triggers, so it is only borrowed for
+@ EventScript_TransferredToPC, which reads the species from it.
+Route18_EastEntrance_1F_EventScript_TimeClerkPrizeSlugma::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizeSlugma
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-	givemon SPECIES_NINJASK, 30
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskParty
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskPC
+	setvar VAR_TEMP_4, SPECIES_SLUGMA
+	givemon SPECIES_SLUGMA, 30
+	goto Route18_EastEntrance_1F_EventScript_TimeClerkMonGiven
+	end
+
+Route18_EastEntrance_1F_EventScript_TimeClerkPrizePonyta::
+	msgbox Route18_EastEntrance_1F_Text_TimeClerkPrizePonyta
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	setvar VAR_TEMP_4, SPECIES_PONYTA
+	setvar VAR_0x8004, SPECIES_PONYTA
+	setvar VAR_0x8005, 30
+	special GiveShinyGiftMon
+Route18_EastEntrance_1F_EventScript_TimeClerkMonGiven::
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Route18_EastEntrance_1F_EventScript_TimeClerkMonParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Route18_EastEntrance_1F_EventScript_TimeClerkMonPC
 	call EventScript_RestorePrevTextColor
 	msgbox Route18_EastEntrance_1F_Text_TimeClerkNoRoomForMon
 	release
 	end
 
-Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskParty::
-	setflag FLAG_GOT_TIME_TRIAL_PRIZE_NINJASK
-	call Route18_EastEntrance_1F_EventScript_TimeClerkObtainedNinjask
+Route18_EastEntrance_1F_EventScript_TimeClerkMonParty::
+	call Route18_EastEntrance_1F_EventScript_TimeClerkObtainedMon
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare
 	getpartysize
@@ -282,23 +285,35 @@ Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskParty::
 	goto Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare
 	end
 
-Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskPC::
-	setflag FLAG_GOT_TIME_TRIAL_PRIZE_NINJASK
-	call Route18_EastEntrance_1F_EventScript_TimeClerkObtainedNinjask
+Route18_EastEntrance_1F_EventScript_TimeClerkMonPC::
+	call Route18_EastEntrance_1F_EventScript_TimeClerkObtainedMon
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskSentToPC
+	goto_if_eq VAR_RESULT, NO, Route18_EastEntrance_1F_EventScript_TimeClerkMonSentToPC
 	call EventScript_NameReceivedBoxMon
-Route18_EastEntrance_1F_EventScript_TimeClerkNinjaskSentToPC::
+Route18_EastEntrance_1F_EventScript_TimeClerkMonSentToPC::
+	copyvar VAR_TEMP_5, VAR_TEMP_1
+	copyvar VAR_TEMP_1, VAR_TEMP_4
 	call EventScript_TransferredToPC
+	copyvar VAR_TEMP_1, VAR_TEMP_5
 	goto Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare
 	end
 
-Route18_EastEntrance_1F_EventScript_TimeClerkObtainedNinjask::
-	bufferspeciesname STR_VAR_1, SPECIES_NINJASK
+Route18_EastEntrance_1F_EventScript_TimeClerkObtainedMon::
+	call_if_eq VAR_TEMP_4, SPECIES_SLUGMA, Route18_EastEntrance_1F_EventScript_TimeClerkGotSlugma
+	call_if_eq VAR_TEMP_4, SPECIES_PONYTA, Route18_EastEntrance_1F_EventScript_TimeClerkGotPonyta
+	bufferspeciesname STR_VAR_1, VAR_TEMP_4
 	playfanfare MUS_LEVEL_UP
 	message Text_PlayerObtainedTheMon
 	waitmessage
 	waitfanfare
+	return
+
+Route18_EastEntrance_1F_EventScript_TimeClerkGotSlugma::
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_SLUGMA
+	return
+
+Route18_EastEntrance_1F_EventScript_TimeClerkGotPonyta::
+	setflag FLAG_GOT_TIME_TRIAL_PRIZE_PONYTA
 	return
 
 Route18_EastEntrance_1F_EventScript_TimeClerkTakeCare::

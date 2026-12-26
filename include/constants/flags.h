@@ -259,11 +259,11 @@
 #define FLAG_GOT_ASSAULT_VEST       0x0F1 // was FLAG_0x0F1; Route 15 gatehouse COOLTRAINER gave the ASSAULT VEST
 #define FLAG_BIKE_FAST_GEAR      0x0F2 // was FLAG_0x0F2; the BICYCLE is in its fast gear (B switches once VAR_BIKE_PARTS_QUEST is 3)
 #define FLAG_GOT_TIME_TRIAL_PRIZE_HELMET 0x0F3 // was FLAG_0x0F3: Cycling Road time trial ROCKY HELMET
-#define FLAG_GOT_TIME_TRIAL_PRIZE_NINJASK 0x0F4 // was FLAG_0x0F4: Cycling Road time trial NINJASK
+#define FLAG_GOT_TIME_TRIAL_PRIZE_SLUGMA 0x0F4 // was FLAG_0x0F4: Cycling Road time trial SLUGMA (NINJASK until 26 December)
 #define FLAG_GOT_TIME_TRIAL_PRIZE_SCARF 0x0F5 // was FLAG_0x0F5: Cycling Road time trial CHOICE SCARF
 #define FLAG_GOT_TIME_TRIAL_PRIZE_SALAC 0x0F6 // was FLAG_0x0F6: Cycling Road time trial SALAC BERRY
 #define FLAG_GOT_TIME_TRIAL_PRIZE_QUICK_BALLS 0x0F7 // was FLAG_0x0F7: Cycling Road time trial 10 QUICK BALLS
-#define FLAG_GOT_TIME_TRIAL_PRIZE_MASTER_BALL 0x0F8 // was FLAG_0x0F8: Cycling Road time trial MASTER BALL
+#define FLAG_GOT_TIME_TRIAL_PRIZE_PONYTA 0x0F8 // was FLAG_0x0F8: Cycling Road time trial shiny PONYTA (MASTER BALL until 26 December)
 #define FLAG_SAFARI_RELEARNER_UNLOCKED 0x0F9 // was FLAG_0x0F9; Safari office FAT MAN saw a caught TAUROS: free move relearning (13 December 2026)
 #define FLAG_ZOO_GIRAFARIG_DONATED 0x0FA // was FLAG_0x0FA; Fuchsia zoo GENTLEMAN (37, 17) was given a GIRAFARIG (10 LUXURY BALLS) (13 December 2026)
 #define FLAG_HIDE_ZOO_GIRAFARIG 0x0FB // was FLAG_0x0FB; Fuchsia zoo pen GIRAFARIG, hidden until donated (set on entering) (13 December 2026)
@@ -317,9 +317,9 @@
 #define FLAG_GOT_ROUTE11_SMEARGLE 0x12B // was FLAG_0x12B
 #define FLAG_GOT_CELADON_CASTFORM 0x12C // was FLAG_0x12C
 #define FLAG_HIDE_DIGLETTS_CAVE_SOFT_SAND 0x12D // was FLAG_0x12D
-#define FLAG_DID_SLUGMA_TRADE    0x12E // was FLAG_0x12E
+#define FLAG_DID_SWINUB_TRADE    0x12E // was FLAG_0x12E
 #define FLAG_MET_ROCKET_TRIO_SS_ANNE 0x12F // was FLAG_0x12F: JESSIE, JAMES and MEOWTH have stopped the player in the entrance hall
-#define FLAG_0x130               0x130
+#define FLAG_GOT_SILPH_CO_STARTER 0x130 // was FLAG_0x130: Silph Co. 4F WORKER gave the Johto starter for saving the building
 #define FLAG_0x131               0x131
 #define FLAG_0x132               0x132
 #define FLAG_0x133               0x133
