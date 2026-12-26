@@ -511,4 +511,6 @@ gSpecials::
 	def_special SpawnSmokeAtObject
 	def_special FlashScreenRed
 	def_special IsNightForEvents
+	def_special PlaySoloPokemonJump
+	def_special PlaySoloDodrioBerryPicking
 gSpecialsEnd::

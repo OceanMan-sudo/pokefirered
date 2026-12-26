@@ -6,5 +6,6 @@
 void ResetPokemonJumpRecords(void);
 bool32 IsSpeciesAllowedInPokemonJump(u16 species);
 void StartPokemonJump(u16 species, MainCallback callback);
+void PlaySoloPokemonJump(void);
 
 #endif // GUARD_POKEMON_JUMP_H

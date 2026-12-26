@@ -8,6 +8,8 @@
 #include "link_rfu.h"
 #include "m4a.h"
 #include "menu.h"
+#include "overworld.h"
+#include "quest_log.h"
 #include "minigame_countdown.h"
 #include "new_menu_helpers.h"
 #include "random.h"
@@ -133,6 +135,7 @@ enum {
 #define GFXTAG_BERRIES   2
 #define GFXTAG_CLOUD     5
 #define GFXTAG_COUNTDOWN 7
+#define GFXTAG_TYPE_BERRIES 9
 
 #define PALTAG_DODRIO_NORMAL 0
 #define PALTAG_DODRIO_SHINY  1
@@ -140,6 +143,14 @@ enum {
 #define PALTAG_BERRIES       3
 #define PALTAG_CLOUD         6
 #define PALTAG_COUNTDOWN     8
+#define PALTAG_TYPE_BERRIES  10 // 9 palettes, two berries each
+
+// The falling berries show the 18 type berries: 6 for each of BERRY_BLUE (slow),
+// BERRY_GREEN and BERRY_GOLD (fast). Made by dev_scripts/joyful_game_corner/berries.py
+#define BERRIES_PER_CLASS    6
+#define NUM_TYPE_BERRIES     (BERRIES_PER_CLASS * 3)
+#define NUM_BERRY_FRAMES     (NUM_TYPE_BERRIES + 4) // then 3 squished and 1 eaten
+#define BERRY_FRAME_SIZE     0x200
 
 #define NUM_CLOUDS 2
 
@@ -233,6 +244,8 @@ struct DodrioGame
     /*0x31A0*/ struct DodrioGame_Player players[MAX_RFU_PLAYERS];
     /*0x32CC*/ struct DodrioGame_Player player;
     /*0x3308*/ struct DodrioGame_ScoreResults scoreResults[MAX_RFU_PLAYERS];
+    bool8 solo; // One player, no link (Two Island, 26 December 2026)
+    u8 berryLook[NUM_BERRY_COLUMNS]; // Which of its class's 6 type berries a falling berry shows
 }; // size = 0x3330
 
 static EWRAM_DATA struct DodrioGame * sGame = NULL;
@@ -244,6 +257,11 @@ static EWRAM_DATA struct StatusBar * sStatusBar = NULL;
 static EWRAM_DATA struct DodrioGame_Gfx * sGfx = NULL;
 
 static bool32 sExitingGame;
+
+static u8 GetMyPlayerId(void)
+{
+    return sGame->solo ? 0 : GetMultiplayerId();
+}
 
 static void ResetTasksAndSprites(void);
 static void InitDodrioGame(struct DodrioGame *);
@@ -353,7 +371,8 @@ static void InitStatusBarPos(void);
 static bool32 DoStatusBarIntro(void);
 static void StartDodrioMissedAnim(u8);
 static void SetBerryInvisibility(u8, bool8);
-static void SetBerryAnim(u16, u8);
+static void SetBerryAnim(u16, u8, u8);
+static void SetBerryFrame(struct Sprite *, u8);
 static void SetBerryYPos(u8, u8);
 static void SetDodrioAnim(u8, u8);
 static void UpdateStatusBarAnim(u8);
@@ -550,8 +569,8 @@ static const u8 sDodrioHeadToColumnMap[MAX_RFU_PLAYERS][MAX_RFU_PLAYERS][3] =
 // {L, M, R}, where M is the player in question, L is their neighbor to the left, and R is their neighbor to the right
 static const u8 sDodrioNeighborMap[MAX_RFU_PLAYERS][MAX_RFU_PLAYERS][3] =
 {
-    { // 1 player (never used)
-        {1, 0, 1},
+    { // 1 player
+        {0, 0, 0},
     },
     { // 2 players (never used)
         {1, 0, 1},
@@ -584,7 +603,7 @@ static const u8 sDodrioNeighborMap[MAX_RFU_PLAYERS][MAX_RFU_PLAYERS][3] =
 ALIGNED(4)
 static const u8 sPlayerIdAtColumn[MAX_RFU_PLAYERS][NUM_BERRY_COLUMNS] =
 {
-    {x, x, x, x, 1, 1, 1, x, x, x, x}, // 1 player
+    {x, x, x, x, 0, 0, 0, x, x, x, x}, // 1 player
     {x, x, x, 0, 0, 1, 1, 0, x, x, x}, // 2 players
     {x, x, 2, 2, 0, 0, 1, 1, 1, x, x}, // 3 players
     {x, 3, 3, 0, 0, 1, 1, 2, 2, 3, x}, // 4 players
@@ -720,17 +739,20 @@ static void (*const sMemberFuncs[])(void) =
     [FUNC_WAIT_END_GAME]  = WaitEndGame_Member
 };
 
-void StartDodrioBerryPicking(u16 partyId, MainCallback exitCallback)
+static void OpenDodrioBerryPicking(u16 partyId, MainCallback exitCallback, bool8 solo)
 {
     sExitingGame = FALSE;
 
-    if (gReceivedRemoteLinkPlayers && (sGame = AllocZeroed(sizeof(*sGame))))
+    if ((solo || gReceivedRemoteLinkPlayers) && (sGame = AllocZeroed(sizeof(*sGame))))
     {
+        sGame->solo = solo;
         ResetTasksAndSprites();
         InitDodrioGame(sGame);
         sGame->exitCallback = exitCallback;
-        sGame->multiplayerId = GetMultiplayerId();
+        sGame->multiplayerId = GetMyPlayerId();
         sGame->player = sGame->players[sGame->multiplayerId];
+        if (solo)
+            StringCopy(sGame->players[0].name, gSaveBlock2Ptr->playerName);
         InitMonInfo(&sGame->monInfo[sGame->multiplayerId], &gPlayerParty[partyId]);
         CreateTask(Task_StartDodrioGame, 1);
         SetMainCallback2(CB2_DodrioGame);
@@ -743,8 +765,20 @@ void StartDodrioBerryPicking(u16 partyId, MainCallback exitCallback)
     {
         // Exit - Alloc failed, or players not connected
         SetMainCallback2(exitCallback);
-        return;
     }
+}
+
+void StartDodrioBerryPicking(u16 partyId, MainCallback exitCallback)
+{
+    OpenDodrioBerryPicking(partyId, exitCallback, FALSE);
+}
+
+// Special for the Joyful Game Corner: one player, with the party Pokémon in VAR_0x8004
+void PlaySoloDodrioBerryPicking(void)
+{
+    QuestLog_CutRecording();
+    CleanupOverworldWindowsAndTilemaps();
+    OpenDodrioBerryPicking(gSpecialVar_0x8004, CB2_ReturnToFieldContinueScriptPlayMapMusic, TRUE);
 }
 
 static void ResetTasksAndSprites(void)
@@ -795,9 +829,9 @@ static void InitDodrioGame(struct DodrioGame * game)
         game->playersAttemptingPick[i][1] = PLAYER_NONE;
     }
 
-    game->isLeader = GetMultiplayerId() == 0 ? TRUE : FALSE;
-    game->numPlayers = GetLinkPlayerCount();
-    game->posToPlayerId[0] = GetMultiplayerId();
+    game->isLeader = GetMyPlayerId() == 0 ? TRUE : FALSE;
+    game->numPlayers = game->solo ? 1 : GetLinkPlayerCount();
+    game->posToPlayerId[0] = GetMyPlayerId();
     for (i = 1; i < game->numPlayers; i++)
     {
         game->posToPlayerId[i] = game->posToPlayerId[i - 1] + 1;
@@ -814,7 +848,8 @@ static void Task_StartDodrioGame(u8 taskId)
     {
     case 0:
         SetVBlankCallback(NULL);
-        CreateTask_(Task_CommunicateMonInfo, 4);
+        if (!sGame->solo)
+            CreateTask_(Task_CommunicateMonInfo, 4);
         sGame->startState++;
         break;
     case 1:
@@ -827,14 +862,15 @@ static void Task_StartDodrioGame(u8 taskId)
     case 2:
         if (!IsGfxFuncActive())
         {
-            Rfu_SetLinkStandbyCallback();
+            if (!sGame->solo)
+                Rfu_SetLinkStandbyCallback();
             sGame->startState++;
         }
         break;
     case 3:
-        if (IsLinkTaskFinished())
+        if (sGame->solo || IsLinkTaskFinished())
         {
-            if (gReceivedRemoteLinkPlayers)
+            if (!sGame->solo && gReceivedRemoteLinkPlayers)
             {
                 LoadWirelessStatusIndicatorSpriteGfx();
                 CreateWirelessStatusIndicatorSprite(0, 0);
@@ -933,22 +969,24 @@ static void DoCountdown(void)
         sGame->state++;
         break;
     case 1:
-        Rfu_SetLinkStandbyCallback();
+        if (!sGame->solo)
+            Rfu_SetLinkStandbyCallback();
         sGame->state++;
         break;
     case 2:
-        if (IsLinkTaskFinished())
+        if (sGame->solo || IsLinkTaskFinished())
             sGame->state++;
         break;
     case 3:
         if (!IsMinigameCountdownRunning())
         {
-            Rfu_SetLinkStandbyCallback();
+            if (!sGame->solo)
+                Rfu_SetLinkStandbyCallback();
             sGame->state++;
         }
         break;
     case 4:
-        if (IsLinkTaskFinished())
+        if (sGame->solo || IsLinkTaskFinished())
             SetGameFunc(FUNC_WAIT_START);
         break;
     }
@@ -1083,6 +1121,11 @@ static void InitResults_Leader(void)
     switch (sGame->state)
     {
     case 0:
+        if (sGame->solo)
+        {
+            sGame->state = 3;
+            break;
+        }
         SendBlock(0, sGame->berryResults, sizeof(sGame->berryResults));
         sGame->playersReceived = 0;
         sGame->state++;
@@ -1179,6 +1222,11 @@ static void DoResults(void)
     case 1:
         if (!IsGfxFuncActive())
         {
+            if (sGame->solo)
+            {
+                SetGameFunc(FUNC_ASK_PLAY_AGAIN);
+                break;
+            }
             playAgainState = PLAY_AGAIN_YES;
             SetGfxFuncById(GFXFUNC_MSG_COMM_STANDBY);
             playAgainState = GetPlayAgainState();
@@ -1229,7 +1277,8 @@ static void AskPlayAgain(void)
     switch (sGame->state)
     {
     case 0:
-        if (GetHighestScore() >= PRIZE_SCORE)
+        // One player: nobody to clone berries with, so saving is left to the player
+        if (!sGame->solo && GetHighestScore() >= PRIZE_SCORE)
             SetGfxFuncById(GFXFUNC_MSG_SAVING);
         sGame->state++;
         break;
@@ -1252,6 +1301,13 @@ static void AskPlayAgain(void)
     case 4:
         if (!IsGfxFuncActive())
         {
+            if (sGame->solo)
+            {
+                sGame->playAgainStates[0] = GetPlayAgainState();
+                ResetPickState();
+                sGame->state = 7;
+                break;
+            }
             SetGfxFuncById(GFXFUNC_MSG_COMM_STANDBY);
             playAgainState = GetPlayAgainState();
             SendBlock(0, &playAgainState, sizeof(playAgainState));
@@ -1312,6 +1368,11 @@ static void EndLink(void)
     switch (sGame->state)
     {
     case 0:
+        if (sGame->solo)
+        {
+            SetGameFunc(FUNC_EXIT);
+            break;
+        }
         SetCloseLinkCallback();
         SetGfxFuncById(GFXFUNC_MSG_PLAYER_DROPPED);
         sGame->state++;
@@ -1495,7 +1556,10 @@ static void RecvLinkData_Gameplay(void)
     u8 i;
     u8 numPlayers = sGame->numPlayers;
 
-    sGame->players[0].receivedGameStatePacket = RecvPacket_GameState(0,
+    if (sGame->solo)
+        sGame->players[0].berries = sGame->player.berries;
+    else
+        sGame->players[0].receivedGameStatePacket = RecvPacket_GameState(0,
                                                     &sGame->players[0],
                                                     &sGame->players[0].comm,
                                                     &sGame->players[1].comm,
@@ -1515,7 +1579,7 @@ static void RecvLinkData_Gameplay(void)
             sGame->clearRecvCmds = FALSE;
         }
     }
-    if (++sGame->clearRecvCmdTimer >= 60)
+    if (!sGame->solo && ++sGame->clearRecvCmdTimer >= 60)
     {
         if (sGame->clearRecvCmds)
         {
@@ -1571,7 +1635,10 @@ static void RecvLinkData_ReadyToEnd(void)
     u8 i;
     u8 numPlayers = sGame->numPlayers;
 
-    sGame->players[0].receivedGameStatePacket = RecvPacket_GameState(0,
+    if (sGame->solo)
+        sGame->players[0].berries = sGame->player.berries;
+    else
+        sGame->players[0].receivedGameStatePacket = RecvPacket_GameState(0,
                                                     &sGame->players[0],
                                                     &sGame->players[0].comm,
                                                     &sGame->players[1].comm,
@@ -1591,7 +1658,7 @@ static void RecvLinkData_ReadyToEnd(void)
             sGame->clearRecvCmds = FALSE;
         }
     }
-    if (++sGame->clearRecvCmdTimer >= 60)
+    if (!sGame->solo && ++sGame->clearRecvCmdTimer >= 60)
     {
         if (sGame->clearRecvCmds)
         {
@@ -1628,6 +1695,9 @@ static void RecvLinkData_Leader(void)
 
 static void SendLinkData_Leader(void)
 {
+    if (sGame->solo)
+        return;
+
     switch (sGame->funcId)
     {
     case FUNC_PLAY_GAME:
@@ -1881,6 +1951,7 @@ static void InitFirstWaveOfBerries(void)
         struct DodrioGame_Berries * berries = &sGame->player.berries;
         berries->fallDist[i] = (i % 2 == 0) ? 1 : 0;
         berries->ids[i] = BERRY_BLUE;
+        sGame->berryLook[i] = Random() % BERRIES_PER_CLASS;
     }
 }
 
@@ -1990,10 +2061,8 @@ static void HandlePickBerries(void)
                 sGame->players[playerIdPicked].comm.ateBerry = TRUE;
 
 
-#ifdef UBFIX
                 if (playerIdMissed != PLAYER_NONE)
-#endif
-                    sGame->players[playerIdMissed].comm.missedBerry = TRUE; // UB: playerIdMissed can be PLAYER_NONE here, which is out of bounds
+                    sGame->players[playerIdMissed].comm.missedBerry = TRUE;
 
                 sGame->berriesEaten[playerIdPicked]++;
                 IncrementBerryResult(0, column, playerIdPicked);
@@ -2069,6 +2138,10 @@ static void UpdateFallingBerries(void)
     u8 otherBerryMissed = 0;
     u8 i;
 
+    // With more players the last column is the first one again. One player's last column is a real one
+    if (sGame->solo)
+        berryEnd++;
+
     sGame->berriesFalling = FALSE;
 
     for (i = berryStart; i < berryEnd - 1; i++)
@@ -2127,6 +2200,7 @@ static void UpdateFallingBerries(void)
                 sGame->berryState[i] = BERRYSTATE_NONE;
                 game->player.berries.fallDist[i] = 1;
                 game->player.berries.ids[i] = GetNewBerryId(GetPlayerIdAtColumn(i), i);
+                sGame->berryLook[i] = (sGame->berryLook[i] + 1 + Random() % (BERRIES_PER_CLASS - 1)) % BERRIES_PER_CLASS;
             }
         }
         else if (sGame->berryState[i] == BERRYSTATE_SQUISHED)
@@ -2142,6 +2216,7 @@ static void UpdateFallingBerries(void)
                     game->player.berries.fallDist[i] = 1;
                     sGame->prevBerryIds[i] = game->player.berries.ids[i];
                     game->player.berries.ids[i] = GetNewBerryId(GetPlayerIdAtColumn(i), i);
+                    sGame->berryLook[i] = (sGame->berryLook[i] + 1 + Random() % (BERRIES_PER_CLASS - 1)) % BERRIES_PER_CLASS;
                 }
             }
         }
@@ -2167,20 +2242,20 @@ static void UpdateBerrySprites(void)
         if (player->berries.fallDist[column] >= MAX_FALL_DIST)
         {
             // Berry was missed, set squished anim
-            SetBerryAnim(i, player->berries.ids[column] + BERRY_MISSED);
+            SetBerryAnim(i, player->berries.ids[column] + BERRY_MISSED, 0);
             SetBerryYPos(i, player->berries.fallDist[column] * 2 - 1);
         }
         else if (player->berries.ids[column] == 3)
         {
             // Berry was picked, set eaten anim
             player->berries.fallDist[column] = EAT_FALL_DIST;
-            SetBerryAnim(i, ANIM_EATEN);
+            SetBerryAnim(i, ANIM_EATEN, 0);
             SetBerryYPos(i, player->berries.fallDist[column] * 2 - 1);
         }
         else
         {
             // Berry is still falling
-            SetBerryAnim(i, player->berries.ids[column]);
+            SetBerryAnim(i, player->berries.ids[column], sGame->berryLook[column]);
             SetBerryYPos(i, player->berries.fallDist[column] * 2);
         }
     }
@@ -2325,7 +2400,7 @@ static bool32 ReadyToEndGame_Member(void)
 
 static void TryIncrementDifficulty(u8 playerId)
 {
-    u8 threshold = sDifficultyThresholds[sGame->difficulty[playerId] % NUM_DIFFICULTIES] + (sGame->difficulty[playerId] / NUM_DIFFICULTIES) * 100;
+    u16 threshold = sDifficultyThresholds[sGame->difficulty[playerId] % NUM_DIFFICULTIES] + (sGame->difficulty[playerId] / NUM_DIFFICULTIES) * 100;
     if (sGame->berriesEaten[playerId] >= threshold)
         sGame->difficulty[playerId]++;
 }
@@ -2536,6 +2611,9 @@ static void IncrementBerryResult(u8 berryIdArg, u8 column, u8 playerId)
                 break;
             }
             break;
+        case 1:
+            sGame->berryResults[0][BERRY_MISSED]++;
+            break;
         }
         break;
     }
@@ -2544,8 +2622,8 @@ static void IncrementBerryResult(u8 berryIdArg, u8 column, u8 playerId)
 static void UpdateBerriesPickedInRow(bool32 picked)
 {
     // The 'berries picked in row' stat is only
-    // counted for games with all 5 players
-    if (sGame->numPlayers != MAX_RFU_PLAYERS)
+    // counted alone or for games with all 5 players
+    if (!sGame->solo && sGame->numPlayers != MAX_RFU_PLAYERS)
         return;
 
     if (picked == TRUE)
@@ -2607,9 +2685,24 @@ static const s16 sBerryScoreMultipliers[] =
 };
 
 
+// One player's prizes: all 18 type berries, then the EV-lowering ones
+static const u16 sSoloPrizes[] =
+{
+    ITEM_OCCA_BERRY,   ITEM_PASSHO_BERRY, ITEM_WACAN_BERRY,  ITEM_RINDO_BERRY,  ITEM_YACHE_BERRY,  ITEM_CHOPLE_BERRY,
+    ITEM_KEBIA_BERRY,  ITEM_SHUCA_BERRY,  ITEM_COBA_BERRY,   ITEM_PAYAPA_BERRY, ITEM_TANGA_BERRY,  ITEM_CHARTI_BERRY,
+    ITEM_KASIB_BERRY,  ITEM_HABAN_BERRY,  ITEM_COLBUR_BERRY, ITEM_BABIRI_BERRY, ITEM_CHILAN_BERRY, ITEM_ROSELI_BERRY,
+    ITEM_POMEG_BERRY,  ITEM_KELPSY_BERRY, ITEM_QUALOT_BERRY, ITEM_HONDEW_BERRY, ITEM_GREPA_BERRY,  ITEM_TAMATO_BERRY,
+};
+
 static void SetRandomPrize(void)
 {
     u8 i, prizeSet = 0, prizeIdx = 0;
+
+    if (sGame->solo)
+    {
+        sGame->berryResults[0][BERRY_PRIZE] = sSoloPrizes[Random() % ARRAY_COUNT(sSoloPrizes)] - FIRST_BERRY_INDEX;
+        return;
+    }
 
     switch (sGame->numPlayers)
     {
@@ -2708,7 +2801,7 @@ static u8 GetNumPlayers(void)
 
 static u8 *GetPlayerName(u8 id)
 {
-    if (gReceivedRemoteLinkPlayers)
+    if (!sGame->solo && gReceivedRemoteLinkPlayers)
         return gLinkPlayers[id].name;
     else
         return sGame->players[id].name;
@@ -2938,17 +3031,17 @@ static const struct WindowTemplate sWindowTemplates_Records =
     .tilemapLeft = 1,
     .tilemapTop = 1,
     .width = 28,
-    .height = 11,
+    .height = 9,
     .paletteNum = 15,
     .baseBlock = 1,
 };
 
-static const u8 *const sRecordsTexts[NUM_RECORD_TYPES + 1] = {gText_BerryPickingRecords, gText_BerriesPicked, gText_BestScore, gText_BerriesInRowFivePlayers};
+static const u8 *const sRecordsTexts[NUM_RECORD_TYPES + 1] = {gText_BerryPickingRecords, gText_BerriesPicked, gText_BestScore, gText_BerriesInRow};
 static const u8 sRecordNumMaxDigits[NUM_RECORD_TYPES] = {4, 7, 4};
 
 ALIGNED(4)
 static const u8 sRecordTextYCoords[NUM_RECORD_TYPES][2] = {{24}, {40}, {56}};
-static const u8 sRecordNumYCoords[NUM_RECORD_TYPES][2] = {{24}, {40}, {70}};
+static const u8 sRecordNumYCoords[NUM_RECORD_TYPES][2] = {{24}, {40}, {56}};
 
 #define tState    data[0]
 #define tWindowId data[1]
@@ -3326,7 +3419,19 @@ static const u16 sDodrioNormal_Pal[]        = INCBIN_U16("graphics/dodrio_berry_
 static const u16 sDodrioShiny_Pal[]         = INCBIN_U16("graphics/dodrio_berry_picking/shiny.gbapal");
 static const u16 sStatus_Pal[]              = INCBIN_U16("graphics/dodrio_berry_picking/status.gbapal");
 static const u16 sBerries_Pal[]             = INCBIN_U16("graphics/dodrio_berry_picking/berries.gbapal");
-static const u32 sBerries_Gfx[]             = INCBIN_U32("graphics/dodrio_berry_picking/berries.4bpp.lz");
+static const u32 sTypeBerries_Gfx[]         = INCBIN_U32("graphics/dodrio_berry_picking/type_berries.4bpp.lz");
+static const u16 sTypeBerries_Pals[][16]    =
+{
+    INCBIN_U16("graphics/dodrio_berry_picking/type_berries_0.gbapal"),
+    INCBIN_U16("graphics/dodrio_berry_picking/type_berries_1.gbapal"),
+    INCBIN_U16("graphics/dodrio_berry_picking/type_berries_2.gbapal"),
+    INCBIN_U16("graphics/dodrio_berry_picking/type_berries_3.gbapal"),
+    INCBIN_U16("graphics/dodrio_berry_picking/type_berries_4.gbapal"),
+    INCBIN_U16("graphics/dodrio_berry_picking/type_berries_5.gbapal"),
+    INCBIN_U16("graphics/dodrio_berry_picking/type_berries_6.gbapal"),
+    INCBIN_U16("graphics/dodrio_berry_picking/type_berries_7.gbapal"),
+    INCBIN_U16("graphics/dodrio_berry_picking/type_berries_8.gbapal"),
+};
 static const u16 sCloud_Pal[]               = INCBIN_U16("graphics/dodrio_berry_picking/cloud.gbapal");
 static const u32 sBg_Gfx[]                  = INCBIN_U32("graphics/dodrio_berry_picking/bg.4bpp.lz");
 static const u32 sTreeBorder_Gfx[]          = INCBIN_U32("graphics/dodrio_berry_picking/tree_border.4bpp.lz");
@@ -3354,7 +3459,7 @@ static const struct OamData sOamData_Dodrio =
     .affineParam = 0
 };
 
-// Used by the status bar and the results screen berry icons
+// Used by the status bar
 static const struct OamData sOamData_16x16_Priority0 =
 {
     .y = 0,
@@ -3379,12 +3484,29 @@ static const struct OamData sOamData_Berry =
     .objMode = ST_OAM_OBJ_NORMAL,
     .mosaic = FALSE,
     .bpp = ST_OAM_4BPP,
-    .shape = SPRITE_SHAPE(16x16),
+    .shape = SPRITE_SHAPE(32x32),
     .x = 0,
     .matrixNum = 0,
-    .size = SPRITE_SIZE(16x16),
+    .size = SPRITE_SIZE(32x32),
     .tileNum = 0,
     .priority = 2,
+    .paletteNum = 0,
+    .affineParam = 0
+};
+
+static const struct OamData sOamData_BerryIcon =
+{
+    .y = 0,
+    .affineMode = ST_OAM_AFFINE_OFF,
+    .objMode = ST_OAM_OBJ_NORMAL,
+    .mosaic = FALSE,
+    .bpp = ST_OAM_4BPP,
+    .shape = SPRITE_SHAPE(32x32),
+    .x = 0,
+    .matrixNum = 0,
+    .size = SPRITE_SIZE(32x32),
+    .tileNum = 0,
+    .priority = 0,
     .paletteNum = 0,
     .affineParam = 0
 };
@@ -3471,74 +3593,54 @@ static const union AnimCmd *const sAnims_StatusBar[] =
     [STATUS_RED]    = sAnims_StatusBar_Red
 };
 
-static const union AnimCmd sAnim_Berry_Blue[] =
+// One frame each: 18 type berries, then blue, green and gold squished, then eaten
+static const union AnimCmd sAnim_BerryFrame0[] = {ANIMCMD_FRAME(0, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame1[] = {ANIMCMD_FRAME(16, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame2[] = {ANIMCMD_FRAME(32, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame3[] = {ANIMCMD_FRAME(48, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame4[] = {ANIMCMD_FRAME(64, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame5[] = {ANIMCMD_FRAME(80, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame6[] = {ANIMCMD_FRAME(96, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame7[] = {ANIMCMD_FRAME(112, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame8[] = {ANIMCMD_FRAME(128, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame9[] = {ANIMCMD_FRAME(144, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame10[] = {ANIMCMD_FRAME(160, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame11[] = {ANIMCMD_FRAME(176, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame12[] = {ANIMCMD_FRAME(192, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame13[] = {ANIMCMD_FRAME(208, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame14[] = {ANIMCMD_FRAME(224, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame15[] = {ANIMCMD_FRAME(240, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame16[] = {ANIMCMD_FRAME(256, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame17[] = {ANIMCMD_FRAME(272, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame18[] = {ANIMCMD_FRAME(288, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame19[] = {ANIMCMD_FRAME(304, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame20[] = {ANIMCMD_FRAME(320, 20), ANIMCMD_JUMP(0)};
+static const union AnimCmd sAnim_BerryFrame21[] = {ANIMCMD_FRAME(336, 20), ANIMCMD_JUMP(0)};
+
+static const union AnimCmd *const sAnims_Berry[NUM_BERRY_FRAMES] =
 {
-    ANIMCMD_FRAME(0, 20),
-    ANIMCMD_JUMP(0)
-};
-
-static const union AnimCmd sAnim_Berry_Green[] =
-{
-    ANIMCMD_FRAME(4, 20),
-    ANIMCMD_JUMP(0)
-};
-
-static const union AnimCmd sAnim_Berry_Gold[] =
-{
-    ANIMCMD_FRAME(8, 20),
-    ANIMCMD_JUMP(0)
-};
-
-static const union AnimCmd sAnim_Berry_BlueSquished[] =
-{
-    ANIMCMD_FRAME(12, 20),
-    ANIMCMD_JUMP(0)
-};
-
-static const union AnimCmd sAnim_Berry_GreenSquished[] =
-{
-    ANIMCMD_FRAME(16, 20),
-    ANIMCMD_JUMP(0)
-};
-
-static const union AnimCmd sAnim_Berry_GoldSquished[] =
-{
-    ANIMCMD_FRAME(20, 20),
-    ANIMCMD_JUMP(0)
-};
-
-static const union AnimCmd sAnim_Berry_Eaten[] =
-{
-    ANIMCMD_FRAME(24, 20),
-    ANIMCMD_JUMP(0)
-};
-
-static const union AnimCmd sAnim_Berry_Empty1[] =
-{
-    ANIMCMD_FRAME(28, 20),
-    ANIMCMD_JUMP(0)
-};
-
-static const union AnimCmd sAnim_Berry_Empty2[] =
-{
-    ANIMCMD_FRAME(32, 20),
-    ANIMCMD_JUMP(0)
-};
-
-static const union AnimCmd *const sAnims_Berry[] =
-{
-    [BERRY_BLUE]  = sAnim_Berry_Blue,
-    [BERRY_GREEN] = sAnim_Berry_Green,
-    [BERRY_GOLD]  = sAnim_Berry_Gold,
-
-    [BERRY_BLUE + BERRY_MISSED]  = sAnim_Berry_BlueSquished,
-    [BERRY_GREEN + BERRY_MISSED] = sAnim_Berry_GreenSquished,
-    [BERRY_GOLD + BERRY_MISSED]  = sAnim_Berry_GoldSquished,
-
-    [ANIM_EATEN]  = sAnim_Berry_Eaten,
-
-    sAnim_Berry_Empty1,
-    sAnim_Berry_Empty2
+    sAnim_BerryFrame0,
+    sAnim_BerryFrame1,
+    sAnim_BerryFrame2,
+    sAnim_BerryFrame3,
+    sAnim_BerryFrame4,
+    sAnim_BerryFrame5,
+    sAnim_BerryFrame6,
+    sAnim_BerryFrame7,
+    sAnim_BerryFrame8,
+    sAnim_BerryFrame9,
+    sAnim_BerryFrame10,
+    sAnim_BerryFrame11,
+    sAnim_BerryFrame12,
+    sAnim_BerryFrame13,
+    sAnim_BerryFrame14,
+    sAnim_BerryFrame15,
+    sAnim_BerryFrame16,
+    sAnim_BerryFrame17,
+    sAnim_BerryFrame18,
+    sAnim_BerryFrame19,
+    sAnim_BerryFrame20,
+    sAnim_BerryFrame21,
 };
 
 static const union AnimCmd sAnim_Cloud[] =
@@ -3610,7 +3712,7 @@ static void SpriteCB_Dodrio(struct Sprite *sprite)
 
 static void StartDodrioMissedAnim(u8 unused)
 {
-    struct Sprite *sprite = &gSprites[*sDodrioSpriteIds[GetMultiplayerId()]];
+    struct Sprite *sprite = &gSprites[*sDodrioSpriteIds[GetMyPlayerId()]];
     sprite->sState = 1;
     sprite->sTimer = 0;
     sprite->sUnused1 = 0;
@@ -3620,7 +3722,7 @@ static void StartDodrioMissedAnim(u8 unused)
 
 static void StartDodrioIntroAnim(u8 unused)
 {
-    struct Sprite *sprite = &gSprites[*sDodrioSpriteIds[GetMultiplayerId()]];
+    struct Sprite *sprite = &gSprites[*sDodrioSpriteIds[GetMyPlayerId()]];
     sprite->sState = 2;
     sprite->sTimer = 0;
     sprite->sUnused1 = 0;
@@ -3677,7 +3779,7 @@ static u32 DoDodrioIntroAnim(struct Sprite *sprite)
         sprite->sState = 0;
         pickState = PICK_NONE;
     }
-    SetDodrioAnim(GetMultiplayerId(), pickState);
+    SetDodrioAnim(GetMyPlayerId(), pickState);
     return 0;
 }
 
@@ -3695,9 +3797,7 @@ static void FreeDodrioSprites(u8 numPlayers)
         struct Sprite *sprite = &gSprites[*sDodrioSpriteIds[i]];
         if (sprite)
             DestroySpriteAndFreeResources(sprite);
-#ifdef BUGFIX
-        FREE_AND_SET_NULL(sDodrioSpriteIds[i]); // Memory should be freed here but is not.
-#endif
+        FREE_AND_SET_NULL(sDodrioSpriteIds[i]);
     }
 }
 
@@ -3879,18 +3979,51 @@ static const u8 sUnusedSounds[] = {
 
 static void LoadBerryGfx(void)
 {
-    void *ptr = AllocZeroed(0x480);
+    u8 i;
+    void *ptr = AllocZeroed(NUM_BERRY_FRAMES * BERRY_FRAME_SIZE);
     struct SpritePalette pal = {sBerries_Pal, PALTAG_BERRIES};
 
-    LZ77UnCompWram(sBerries_Gfx, ptr);
     if (ptr)
     {
-        struct SpriteSheet sheet = {ptr, 0x480, GFXTAG_BERRIES};
+        struct SpriteSheet sheet = {ptr, NUM_BERRY_FRAMES * BERRY_FRAME_SIZE, GFXTAG_TYPE_BERRIES};
+        LZ77UnCompWram(sTypeBerries_Gfx, ptr);
         LoadSpriteSheet(&sheet);
+        Free(ptr);
     }
 
     LoadSpritePalette(&pal);
-    Free(ptr);
+    for (i = 0; i < ARRAY_COUNT(sTypeBerries_Pals); i++)
+    {
+        pal.data = sTypeBerries_Pals[i];
+        pal.tag = PALTAG_TYPE_BERRIES + i;
+        LoadSpritePalette(&pal);
+    }
+}
+
+// Shows a frame of the berry sheet in its own palette
+static void SetBerryFrame(struct Sprite *sprite, u8 frame)
+{
+    u16 tag = frame < NUM_TYPE_BERRIES ? PALTAG_TYPE_BERRIES + frame / 2 : PALTAG_BERRIES;
+
+    StartSpriteAnim(sprite, frame);
+    sprite->oam.paletteNum = IndexOfSpritePaletteTag(tag);
+}
+
+#define sClass data[0]
+#define sLook  data[1]
+#define sTimer data[2]
+
+// The results screen goes through each class's 6 berries
+static void SpriteCB_BerryIcon(struct Sprite *sprite)
+{
+    if (sprite->sClass == BERRY_MISSED || sprite->invisible)
+        return;
+    if (++sprite->sTimer >= 40)
+    {
+        sprite->sTimer = 0;
+        sprite->sLook = (sprite->sLook + 1) % BERRIES_PER_CLASS;
+        SetBerryFrame(sprite, sprite->sClass * BERRIES_PER_CLASS + sprite->sLook);
+    }
 }
 
 static const s16 sBerryIconXCoords[] = {88, 128, 168, 208};
@@ -3902,7 +4035,7 @@ static void CreateBerrySprites(void)
 
     struct SpriteTemplate berry =
     {
-        .tileTag = GFXTAG_BERRIES,
+        .tileTag = GFXTAG_TYPE_BERRIES,
         .paletteTag = PALTAG_BERRIES,
         .oam = &sOamData_Berry,
         .anims = sAnims_Berry,
@@ -3912,13 +4045,13 @@ static void CreateBerrySprites(void)
     };
     struct SpriteTemplate berryIcon =
     {
-        .tileTag = GFXTAG_BERRIES,
+        .tileTag = GFXTAG_TYPE_BERRIES,
         .paletteTag = PALTAG_BERRIES,
-        .oam = &sOamData_16x16_Priority0,
+        .oam = &sOamData_BerryIcon,
         .anims = sAnims_Berry,
         .images = NULL,
         .affineAnims = gDummySpriteAffineAnimTable,
-        .callback = SpriteCallbackDummy,
+        .callback = SpriteCB_BerryIcon,
     };
 
     // Create berry sprites that fall during gameplay
@@ -3937,11 +4070,16 @@ static void CreateBerrySprites(void)
         if (i == BERRY_MISSED)
             *sBerryIconSpriteIds[i] = CreateSprite(&berryIcon, sBerryIconXCoords[i], 57, 0);
         else
-            *sBerryIconSpriteIds[i] = CreateSprite(&berryIcon, sBerryIconXCoords[i], 60, 0);
-        StartSpriteAnim(&gSprites[*sBerryIconSpriteIds[i]], i);
+            *sBerryIconSpriteIds[i] = CreateSprite(&berryIcon, sBerryIconXCoords[i], 56, 0);
+        gSprites[*sBerryIconSpriteIds[i]].sClass = i;
+        SetBerryFrame(&gSprites[*sBerryIconSpriteIds[i]], i * BERRIES_PER_CLASS);
     }
     SetBerryIconsInvisibility(TRUE);
 }
+
+#undef sClass
+#undef sLook
+#undef sTimer
 
 static void FreeBerrySprites(void)
 {
@@ -3981,9 +4119,16 @@ static void SetBerryYPos(u8 id, u8 y)
     gSprites[*sBerrySpriteIds[id]].y = y * 8;
 }
 
-static void SetBerryAnim(u16 id, u8 animNum)
+// animNum: a berry class, that class squished (+ BERRY_MISSED), or ANIM_EATEN
+static void SetBerryAnim(u16 id, u8 animNum, u8 look)
 {
-    StartSpriteAnim(&gSprites[*sBerrySpriteIds[id]], animNum);
+    u8 frame;
+
+    if (animNum < BERRY_MISSED)
+        frame = animNum * BERRIES_PER_CLASS + look;
+    else
+        frame = NUM_TYPE_BERRIES + animNum - BERRY_MISSED;
+    SetBerryFrame(&gSprites[*sBerrySpriteIds[id]], frame);
 }
 
 // Unused
@@ -4377,7 +4522,7 @@ static void ShowNames(void)
             sGfx->windowIds[i] = AddWindow(&window);
             ClearWindowTilemap(sGfx->windowIds[i]);
             FillWindowPixelBuffer(sGfx->windowIds[i], PIXEL_FILL(1));
-            if (playerId == GetMultiplayerId())
+            if (playerId == GetMyPlayerId())
                 colorsId = COLORID_BLUE;
             name = GetPlayerName(playerId);
             AddTextPrinterParameterized3(sGfx->windowIds[i], FONT_SMALL, left, 1, sTextColorTable[colorsId], TEXT_SKIP_DRAW, name);
@@ -4465,7 +4610,7 @@ static void PrintRankedScores(u8 numPlayers_)
         u32 points = scoreResults[playerId].score;
 
         AddTextPrinterParameterized(sGfx->windowIds[1], FONT_SMALL, sRankingTexts[scoreResults[playerId].ranking], 8, sRankingYCoords[i], TEXT_SKIP_DRAW, NULL);
-        if (playerId == GetMultiplayerId())
+        if (playerId == GetMyPlayerId())
             colorsId =COLORID_BLUE;
         name = GetPlayerName(playerId);
         AddTextPrinterParameterized3(sGfx->windowIds[1], FONT_SMALL, 28, sRankingYCoords[i], sTextColorTable[colorsId], TEXT_SKIP_DRAW, name);
@@ -4510,7 +4655,7 @@ static void ShowResults(void)
         for (i = 0; i < numPlayers; i++)
         {
             u8 colorsId = COLORID_GRAY;
-            if (i == GetMultiplayerId())
+            if (i == GetMyPlayerId())
                 colorsId = COLORID_BLUE;
 
             name = GetPlayerName(i);
@@ -4551,7 +4696,10 @@ static void ShowResults(void)
             sGfx->timer = 0;
             PlaySE(SE_SELECT);
             SetBerryIconsInvisibility(TRUE);
-            sGfx->state++;
+            if (sGame->solo)
+                sGfx->state = 8; // No rankings
+            else
+                sGfx->state++;
         }
         break;
     case 5:
@@ -4578,10 +4726,11 @@ static void ShowResults(void)
         sGfx->state++;
         break;
     case 8:
-        if (++sGfx->timer >= 30 && JOY_NEW(A_BUTTON))
+        if (sGame->solo || (++sGfx->timer >= 30 && JOY_NEW(A_BUTTON)))
         {
             sGfx->timer = 0;
-            PlaySE(SE_SELECT);
+            if (!sGame->solo)
+                PlaySE(SE_SELECT);
             if (GetHighestScore() < 3000)
             {
                 sGfx->state = 127; // Skip to end, past giving prize
@@ -4609,7 +4758,7 @@ static void ShowResults(void)
         DynamicPlaceholderTextUtil_Reset();
         CopyItemName(GetPrizeItemId(), strBuff_Small);
         DynamicPlaceholderTextUtil_SetPlaceholderPtr(0, strBuff_Small);
-        DynamicPlaceholderTextUtil_ExpandPlaceholders(strBuff_Large, gText_FirstPlacePrize);
+        DynamicPlaceholderTextUtil_ExpandPlaceholders(strBuff_Large, sGame->solo ? gText_SoloPrize : gText_FirstPlacePrize);
         AddTextPrinterParameterized(sGfx->windowIds[1], FONT_SMALL, strBuff_Large, 8, 2, TEXT_SKIP_DRAW, NULL);
         prizeState = TryGivePrize();
         if (prizeState != PRIZE_RECEIVED && prizeState != NO_PRIZE)

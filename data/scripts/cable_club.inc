@@ -1151,28 +1151,22 @@ CableClub_EventScript_MinigameInfoExit::
 	release
 	end
 
+@ One player since 26 December 2026: no adapter, link or saving
 JoyfulGameCorner_EventScript_MinigameAttendant::
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	lock
 	faceplayer
-	message Text_WelcomeCanYouWait
-	waitmessage
-	specialvar VAR_RESULT, IsWirelessAdapterConnected
-	goto_if_eq VAR_RESULT, FALSE, CableClub_EventScript_AdapterNotConnectedMinigame
-	delay 60
-	special HelpSystem_Disable
-	message Text_PlayWhichGame
+	message Text_WelcomePlayWhichGame
 	waitmessage
 	multichoice 0, 0, MULTICHOICE_POKEJUMP_DODRIO, FALSE
 	switch VAR_RESULT
-	case 0, CableClub_EventScript_PlayPokemonJump
-	case 1, CableClub_EventScript_PlayDodrioBerryPicking
-	case 2, CableClub_EventScript_AbortMinigame
-	case SCR_MENU_CANCEL, CableClub_EventScript_AbortMinigame
+	case 0, JoyfulGameCorner_EventScript_PlayPokemonJump
+	case 1, JoyfulGameCorner_EventScript_PlayDodrioBerryPicking
+	goto JoyfulGameCorner_EventScript_ComeAgain
 	end
 
-CableClub_EventScript_PlayPokemonJump::
+JoyfulGameCorner_EventScript_PlayPokemonJump::
 	setvar VAR_0x8005, 0
 	special IsPokemonJumpSpeciesInParty
 	goto_if_eq VAR_RESULT, FALSE, CableClub_EventScript_NoEligiblePkmn
@@ -1180,26 +1174,39 @@ CableClub_EventScript_PlayPokemonJump::
 	setvar VAR_0x8005, 0
 	special ChooseMonForWirelessMinigame
 	waitstate
-	goto_if_ge VAR_0x8004, PARTY_SIZE, CableClub_EventScript_AbortMinigame
-	call EventScript_AskSaveGame
-	goto_if_eq VAR_RESULT, 0, CableClub_EventScript_AbortMinigame
-	setvar VAR_0x8004, LINK_GROUP_POKEMON_JUMP
-	goto CableClub_EventScript_ChooseLinkLeaderMinigame
+	goto_if_ge VAR_0x8004, PARTY_SIZE, JoyfulGameCorner_EventScript_ComeAgain
+	msgbox Text_AllGoodToGo
+	closemessage
+	special HelpSystem_Disable
+	fadescreen FADE_TO_BLACK
+	special PlaySoloPokemonJump
+	waitstate
+	special HelpSystem_Enable
+	goto JoyfulGameCorner_EventScript_ComeAgain
 	end
 
-CableClub_EventScript_PlayDodrioBerryPicking::
+JoyfulGameCorner_EventScript_PlayDodrioBerryPicking::
 	setvar VAR_0x8005, 1
 	special IsDodrioInParty
-	goto_if_eq VAR_RESULT, 0, CableClub_EventScript_NoEligiblePkmn
+	goto_if_eq VAR_RESULT, FALSE, CableClub_EventScript_NoEligiblePkmn
 	msgbox Text_EnterWhichPokemon
 	setvar VAR_0x8005, 1
 	special ChooseMonForWirelessMinigame
 	waitstate
-	goto_if_ge VAR_0x8004, PARTY_SIZE, CableClub_EventScript_AbortMinigame
-	call EventScript_AskSaveGame
-	goto_if_eq VAR_RESULT, 0, CableClub_EventScript_AbortMinigame
-	setvar VAR_0x8004, LINK_GROUP_BERRY_PICKING
-	goto CableClub_EventScript_ChooseLinkLeaderMinigame
+	goto_if_ge VAR_0x8004, PARTY_SIZE, JoyfulGameCorner_EventScript_ComeAgain
+	msgbox Text_AllGoodToGo
+	closemessage
+	special HelpSystem_Disable
+	fadescreen FADE_TO_BLACK
+	special PlaySoloDodrioBerryPicking
+	waitstate
+	special HelpSystem_Enable
+	goto JoyfulGameCorner_EventScript_ComeAgain
+	end
+
+JoyfulGameCorner_EventScript_ComeAgain::
+	msgbox CableClub_Text_ComeAgain
+	release
 	end
 
 CableClub_EventScript_ChooseLinkLeaderMinigame::
@@ -1258,10 +1265,10 @@ CableClub_EventScript_AdapterNotConnectedMinigame::
 
 CableClub_EventScript_NoEligiblePkmn::
 	msgbox EventScript_ExplainPokemonJumpRequirements, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CableClub_EventScript_AbortMinigame
+	goto_if_eq VAR_RESULT, NO, JoyfulGameCorner_EventScript_ComeAgain
 	call_if_eq VAR_0x8005, 0, CableClub_EventScript_ExplainPokemonJumpRequirements
 	call_if_eq VAR_0x8005, 1, CableClub_EventScript_ExplainDodrioBerryPickingRequirements
-	goto CableClub_EventScript_AbortMinigame
+	goto JoyfulGameCorner_EventScript_ComeAgain
 	end
 
 CableClub_EventScript_ExplainPokemonJumpRequirements::
@@ -1529,8 +1536,8 @@ Text_PokemonJumpInfo::
 	.string "fly are not good at jumping.\p"
 	.string "As a result, those POKéMON may not\n"
 	.string "participate.\p"
-	.string "Good things happen if everyone\n"
-	.string "jumps in time.$"
+	.string "The closer the rope passes to the\n"
+	.string "top of a jump, the more points!$"
 
 Text_DodrioBerryPickingInfo::
 	.string "“DODRIO BERRY-PICKING”\p"
@@ -1545,11 +1552,9 @@ Text_TalkToManToPlay::
 	.string "If you want to play a game,\n"
 	.string "please tell the man beside me.$"
 
-Text_WelcomeCanYouWait::
+Text_WelcomePlayWhichGame::
 	.string "Hi, welcome!\n"
-	.string "You can play games over the\l"
-	.string "Wireless Communication System.\p"
-	.string "Can you wait just a little bit?$"
+	.string "Which game would you like to play?$"
 
 CableClub_Text_ComeAgain::
 	.string "All right, come again!$"
@@ -1569,7 +1574,7 @@ Text_EnterWhichPokemon::
 
 Text_AllGoodToGo::
 	.string "Okay, you're all good to go.\n"
-	.string "Don't let the others beat you!$"
+	.string "Go for a new record!$"
 
 @ Unused, translated in Emerald
 Text_LeavingDoComeAgain::

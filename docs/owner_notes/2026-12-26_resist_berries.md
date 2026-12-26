@@ -4,7 +4,7 @@
 
 ## Owner's decisions (26 December 2026)
 1. The 14 useless berries and the four FIGY copies are replaced (table below).
-2. **Sold in a new house on the post-game Sevii Islands**, not in Vermilion. Not designed yet: island, look, lines and price are open (Claude's price: 500 each, already set as the item price).
+2. **Sold in a new house on the post-game Sevii Islands**, not in Vermilion. Which island: decided when we reach those islands (owner, 26 December). Not designed yet: island, look, lines and price are open (Claude's price: 500 each, already set as the item price).
 3. **Trainers holding them: to be discussed later.** Give none until then.
 
 ## What they do
@@ -28,7 +28,7 @@ Same item numbers, so old berries in a save (bag or held) become the new ones.
 - **Hidden:** YACHE Route 4, CHOPLE Route 25, KEBIA Route 10, SHUCA Route 7, COBA Route 14; all five also in Berry Forest (they come back there) and on Islands 5-7. A spot already picked up in a save stays empty (except the ones that come back).
 - **PICKUP (1% each, last five):** HABAN, COLBUR, BABIRI, CHILAN, ROSELI.
 - **LOSTELLE's thank-you** in Berry Forest: PAYAPA (was IAPAPA; Claude's pick, since she was scared by a HYPNO).
-- **Not obtainable yet:** OCCA, PASSHO, WACAN, RINDO, TANGA, CHARTI, KASIB (only as prizes in the two Joyful GAME CORNER games, which can't be played alone yet).
+- **Joyful GAME CORNER prizes:** all 18, in both games (one player since 26 December). OCCA, PASSHO, WACAN, RINDO, TANGA, CHARTI and KASIB come only from there for now.
 - Vermilion Berry House now sells CHERI, FIGY, ORAN; its girl's line says FIGY BERRY.
 - The unused Battle Tower item list uses FIGY in place of the four copies.
 

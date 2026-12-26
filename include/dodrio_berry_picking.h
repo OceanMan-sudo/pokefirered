@@ -31,6 +31,7 @@ struct DodrioGame_Player
 
 // dodrio_berry_picking.c
 void StartDodrioBerryPicking(u16 partyId, MainCallback exitCallback);
+void PlaySoloDodrioBerryPicking(void);
 void ShowDodrioBerryPickingRecords(void);
 void IsDodrioInParty(void);
 

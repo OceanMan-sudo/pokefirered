@@ -93,7 +93,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 
 ### To discuss later
 - [ ] **House selling the type damage reduction berries** on the post-game Sevii Islands (owner, 26 December; the berries are built): island, look, lines and prices to be planned; trainers holding them to be discussed later ([notes](docs/owner_notes/2026-12-26_resist_berries.md))
-- **Rework Two Island's Joyful GAME CORNER minigames** (owner, 26 December: before the post-game Sevii Islands): [proposal](docs/owner_notes/2026-12-26_joyful_game_corner.md), **to be discussed with him in the next chat** (owner, 26 December); build nothing before that.
+- **Two Island's Joyful GAME CORNER:** both minigames are one-player (built 26 December, to test); lending a POKéMON and one-time prizes not decided ([notes](docs/owner_notes/2026-12-26_joyful_game_corner.md))
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges, so taking on Koga before Erika means a cap of 34 against a team of up to level 43 (the cap can be switched off in Options meanwhile).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
 - **Trainer slots.** 3 numbers are unused (765–767; 748–752 belong to the dropped LIN KUEI battles and could be reused), and about 130 existing entries (mostly Ruby/Sapphire leftovers) are not referred to by name anywhere, so could be reused after checking each. Going past 768 needs new save space for the extra "defeated" flags; simply raising `MAX_TRAINERS_COUNT` would shift the badge flags and break saves.
