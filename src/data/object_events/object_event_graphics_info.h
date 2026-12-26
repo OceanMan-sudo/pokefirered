@@ -112,6 +112,27 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RSBrendan = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// BRENDAN in his Emerald colours (S.S. ANNE 2F Room 6, 26 December 2026): own palette, special NPC slot like CLAIR.
+// RS_BRENDAN above stays as it is, because link play uses it
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanEmerald = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_BRENDAN_EMERALD,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_BrendanEmerald,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RSMay = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_NPC_WHITE,

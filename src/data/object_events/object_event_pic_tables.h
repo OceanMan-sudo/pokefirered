@@ -153,6 +153,19 @@ static const struct SpriteFrameImage sPicTable_RSBrendan[] = {
     overworld_frame(gObjectEventPic_RSMay, 2, 4, 0),
 };
 
+static const struct SpriteFrameImage sPicTable_BrendanEmerald[] = {
+    overworld_frame(gObjectEventPic_BrendanEmerald, 2, 4, 0),
+    overworld_frame(gObjectEventPic_BrendanEmerald, 2, 4, 1),
+    overworld_frame(gObjectEventPic_BrendanEmerald, 2, 4, 2),
+    overworld_frame(gObjectEventPic_BrendanEmerald, 2, 4, 3),
+    overworld_frame(gObjectEventPic_BrendanEmerald, 2, 4, 4),
+    overworld_frame(gObjectEventPic_BrendanEmerald, 2, 4, 5),
+    overworld_frame(gObjectEventPic_BrendanEmerald, 2, 4, 6),
+    overworld_frame(gObjectEventPic_BrendanEmerald, 2, 4, 7),
+    overworld_frame(gObjectEventPic_BrendanEmerald, 2, 4, 8),
+    overworld_frame(gObjectEventPic_RSMay, 2, 4, 0),
+};
+
 static const struct SpriteFrameImage sPicTable_RSMay[] = {
     overworld_frame(gObjectEventPic_RSMay, 2, 4, 0),
     overworld_frame(gObjectEventPic_RSMay, 2, 4, 1),

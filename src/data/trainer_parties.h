@@ -7337,7 +7337,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GentlemanLamar[] = {
     {
         .iv = 0,
         .lvl = 20,
-        .species = SPECIES_FEAROW,
+        .species = SPECIES_CHANSEY,
     },
 };
 

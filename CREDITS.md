@@ -32,3 +32,4 @@ Credit these in the hack's release notes. Add a line whenever outside art or cod
 | STEVEN battle picture and overworld sprite (`champion_steven_front_pic.png`, `steven.png`, 25 December 2026) | Pewter Museum 2F STEVEN | Found online by the owner; artist unknown: confirm before release |
 | DEOXYS SPEED FORME pictures and icon (`front_speed.png`, `back_speed.png`, `icon_speed.png`, 25 December 2026) | DEOXYS's FORME changes | Pokémon Emerald (Game Freak), taken from pret/pokeemerald |
 | Pretty Petal Flower Shop room and tiles (`data/tilesets/secondary/berry_house`, 25 December 2026) | Pewter, Vermilion and Celadon Berry Houses | Pokémon Emerald (Game Freak), taken from pret/pokeemerald |
+| BRENDAN overworld sprite in Emerald colours (`brendan_emerald.png`, 26 December 2026) | S.S. ANNE 2F Room 6 | Pokémon Emerald (Game Freak), taken from pret/pokeemerald. No credit needed (owner), but not our own work: never claim it as ours |
