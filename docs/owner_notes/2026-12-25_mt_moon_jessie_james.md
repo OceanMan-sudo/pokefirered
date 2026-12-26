@@ -7,7 +7,7 @@ Owner: triggers as the player enters Mt. Moon; same motto as before GIOVANNI (Si
 ## Scene
 
 1. The player enters at (18, 37). Step trigger on row 34, x 17-19 (the corridor is three wide).
-2. "!", then "Prepare for trouble!" / "And make it double!" and JESSIE and JAMES walk down the corridor from out of sight; the motto; MEOWTH joins. They block row 33.
+2. "!", then "Prepare for trouble!" / "Make it double!" and JESSIE and JAMES walk down the corridor from out of sight; the motto; MEOWTH joins. They block row 33.
 3. New lines, then a double battle. MEOWTH then leads them out past the player through the entrance.
 4. Fewer than two usable POKéMON: no battle, they stay and block; the player can leave to catch another (Route 4's POKéMON CENTER is outside). After losing, they're still there and talking starts the battle.
 5. Never plays on a save that has reached CERULEAN CITY (the owner's Champion save).
