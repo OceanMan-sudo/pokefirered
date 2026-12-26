@@ -78,6 +78,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [ ] **Notes by location** (owner, 23 December, during the final pass-through): organise the notes so each location has its own page listing everything changed there
 - [ ] **Female PSYCHICS in the Saffron Gym** (owner, 25 December, during the final checkups): the picture `TRAINER_PIC_PSYCHIC_F` is only used on the Sevii Islands now; the gym's four PSYCHICS (JOHAN, CAMERON, PRESTON, TYRON) are all male
 - [ ] **Island trainer classes earlier in the game** (owner, 25 December, during the final checkups): sprinkle some of them into Kanto. Only on the islands now: AROMA LADY, PAINTER, LADY, TUBER, female PSYCHIC, male PKMN RANGER. One battle in Kanto: female PKMN RANGER (Victory Road), CRUSH GIRL (Route 14), CRUSH KIN (Route 15), COOL COUPLE (Victory Road). Which ones and where: agree with him first
+- [ ] **Champion lines, town by town** (owner, 25 December: the postgame feels lifeless because hardly anyone acknowledges you're the CHAMPION): in each town of the final pass, give a few existing NPCs a line that changes after the Champion (`FLAG_SYS_GAME_CLEAR`, no new flags). Nothing big. Progress: Pallet Town drafts sent to the owner 25 December, waiting for his OK; he has no other clean-up for Pallet
 - [ ] **TOXIC ORB in Fuchsia City** (owner, 21 December: "probably"; it has no home yet, item 91)
 
 ## Open questions

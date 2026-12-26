@@ -24,6 +24,7 @@
 
 ## Waiting on the owner
 
+- **Champion lines** (25 December): a few NPCs per town acknowledge the CHAMPION, added as the final pass reaches each town. Pallet Town drafts are waiting for his OK; nothing is in the game yet ([TODO](TODO.md#owners-reminders-before-10-20-december)).
 - **NO GUARD** (PIDGEOT and MACHAMP families, second ability) and REGENERATOR on SLOWPOKE and SLOWBRO are in and built, waiting for his test. He is working on the Elite Four (23 December).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).
 - **Silph Co. product lab:** owner (17 December) isn't sure about items (he has an idea for the remaining TMs); maybe the lab offers move tutors instead. Later ([notes](docs/owner_notes/2026-12-16_silph_co_after_rockets.md)).
