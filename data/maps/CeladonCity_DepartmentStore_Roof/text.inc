@@ -80,3 +80,10 @@ CeladonCity_DepartmentStore_Roof_Text_NoMoreRoomForStuff::
 CeladonCity_DepartmentStore_Roof_Text_NotThirsty::
     .string "Not thirsty!$"
 
+CeladonCity_DepartmentStore_Roof_Text_HaveTodayOff::
+    .string "Sigh…\p"
+    .string "I have today off from work, but\n"
+    .string "it's like…\p"
+    .string "Just thinking about going back\n"
+    .string "tomorrow is dragging me down.\p"
+    .string "I feel so unmotivated.$"

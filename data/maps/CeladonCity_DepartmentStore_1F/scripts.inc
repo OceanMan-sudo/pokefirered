@@ -12,3 +12,107 @@ CeladonCity_DepartmentStore_1F_EventScript_LayoutSign::
 CeladonCity_DepartmentStore_1F_EventScript_FloorSign::
 	msgbox CeladonCity_DepartmentStore_1F_Text_ServiceCounter, MSGBOX_SIGN
 	end
+
+@ Pay phones (owner, 26 December): $50 a call, taken once someone is picked. Lines change after the Champion.
+CeladonCity_DepartmentStore_1F_EventScript_PayPhone::
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	lockall
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	showmoneybox 0, 0
+	message CeladonCity_DepartmentStore_1F_Text_PayPhone
+	waitmessage
+	dynmultichoice 28, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, CeladonCity_DepartmentStore_1F_Text_PhoneMom, CeladonCity_DepartmentStore_1F_Text_PhoneOak, CeladonCity_DepartmentStore_1F_Text_PhoneDaisy, CeladonCity_DepartmentStore_1F_Text_PhoneRival, CeladonCity_DepartmentStore_1F_Text_PhoneHangUp
+	copyvar VAR_TEMP_1, VAR_RESULT
+	goto_if_ge VAR_TEMP_1, 4, CeladonCity_DepartmentStore_1F_EventScript_PhoneExit
+	checkmoney 50
+	goto_if_eq VAR_RESULT, FALSE, CeladonCity_DepartmentStore_1F_EventScript_PhoneNoMoney
+	playse SE_SHOP
+	removemoney 50
+	updatemoneybox
+	waitse
+	delay 20
+	closemessage
+	hidemoneybox
+	call CeladonCity_DepartmentStore_1F_EventScript_PhoneRing
+	switch VAR_TEMP_1
+	case 0, CeladonCity_DepartmentStore_1F_EventScript_CallMom
+	case 1, CeladonCity_DepartmentStore_1F_EventScript_CallOak
+	case 2, CeladonCity_DepartmentStore_1F_EventScript_CallDaisy
+	case 3, CeladonCity_DepartmentStore_1F_EventScript_CallRival
+	goto CeladonCity_DepartmentStore_1F_EventScript_PhoneHangUp
+	end
+
+CeladonCity_DepartmentStore_1F_EventScript_PhoneRing::
+	playse SE_PIN
+	delay 12
+	playse SE_PIN
+	delay 45
+	playse SE_PIN
+	delay 12
+	playse SE_PIN
+	delay 45
+	playse SE_CLICK
+	waitse
+	return
+
+CeladonCity_DepartmentStore_1F_EventScript_PhoneNoMoney::
+	msgbox CeladonCity_DepartmentStore_1F_Text_PhoneNoMoney
+CeladonCity_DepartmentStore_1F_EventScript_PhoneExit::
+	closemessage
+	hidemoneybox
+	textcolor NPC_TEXT_COLOR_DEFAULT
+	releaseall
+	end
+
+CeladonCity_DepartmentStore_1F_EventScript_PhoneHangUp::
+	closemessage
+	playse SE_CLICK
+	waitse
+	textcolor NPC_TEXT_COLOR_DEFAULT
+	releaseall
+	end
+
+@ The same check as in his lab. The leftover starter offer stays there.
+CeladonCity_DepartmentStore_1F_EventScript_CallOak::
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox CeladonCity_DepartmentStore_1F_Text_OakPhone
+	call PokedexRating_EventScript_Rate
+	goto CeladonCity_DepartmentStore_1F_EventScript_PhoneHangUp
+	end
+
+CeladonCity_DepartmentStore_1F_EventScript_CallMom::
+	textcolor NPC_TEXT_COLOR_FEMALE
+	goto_if_set FLAG_SYS_GAME_CLEAR, CeladonCity_DepartmentStore_1F_EventScript_CallMomChampion
+	msgbox CeladonCity_DepartmentStore_1F_Text_MomPhone
+	goto CeladonCity_DepartmentStore_1F_EventScript_PhoneHangUp
+	end
+
+CeladonCity_DepartmentStore_1F_EventScript_CallMomChampion::
+	msgbox CeladonCity_DepartmentStore_1F_Text_MomPhoneChampion
+	goto CeladonCity_DepartmentStore_1F_EventScript_PhoneHangUp
+	end
+
+CeladonCity_DepartmentStore_1F_EventScript_CallDaisy::
+	textcolor NPC_TEXT_COLOR_FEMALE
+	goto_if_set FLAG_SYS_GAME_CLEAR, CeladonCity_DepartmentStore_1F_EventScript_CallDaisyChampion
+	msgbox CeladonCity_DepartmentStore_1F_Text_DaisyPhone
+	goto CeladonCity_DepartmentStore_1F_EventScript_PhoneHangUp
+	end
+
+CeladonCity_DepartmentStore_1F_EventScript_CallDaisyChampion::
+	msgbox CeladonCity_DepartmentStore_1F_Text_DaisyPhoneChampion
+	goto CeladonCity_DepartmentStore_1F_EventScript_PhoneHangUp
+	end
+
+CeladonCity_DepartmentStore_1F_EventScript_CallRival::
+	textcolor NPC_TEXT_COLOR_MALE
+	goto_if_set FLAG_SYS_GAME_CLEAR, CeladonCity_DepartmentStore_1F_EventScript_CallRivalChampion
+	msgbox CeladonCity_DepartmentStore_1F_Text_RivalPhone
+	goto CeladonCity_DepartmentStore_1F_EventScript_PhoneHangUp
+	end
+
+CeladonCity_DepartmentStore_1F_EventScript_CallRivalChampion::
+	msgbox CeladonCity_DepartmentStore_1F_Text_RivalPhoneChampion
+	goto CeladonCity_DepartmentStore_1F_EventScript_PhoneHangUp
+	end

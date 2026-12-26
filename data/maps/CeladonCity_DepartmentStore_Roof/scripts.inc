@@ -281,3 +281,14 @@ CeladonCity_DepartmentStore_Roof_EventScript_ExitVendingMachine::
 	hidemoneybox
 	releaseall
 	end
+
+@ Turns back to the view after talking
+CeladonCity_DepartmentStore_Roof_EventScript_ClerkDayOff::
+	lock
+	faceplayer
+	msgbox CeladonCity_DepartmentStore_Roof_Text_HaveTodayOff
+	closemessage
+	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	release
+	end

@@ -280,7 +280,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Steven Stone in the Pewter Museum** | Owner's plan, 25 December: battle after the RAINBOW PASS, AURORATICKET for winning, BELDUM for showing him DEOXYS, then he changes its FORME. ✅ Built and tested by the owner 25 December ([notes](docs/owner_notes/2026-12-25_steven_stone.md)) |
 | **CLAIR battle** | Owner, 9 December: CLAIR in the Route 12 north gatehouse 2F becomes battleable. Needs a battle picture and team (overworld sprite is in) |
 | **Fighting Dojo rematches** | ✅ Built 26 December ([notes](docs/owner_notes/2026-12-26_celadon_saffron.md)). Owner, 15 December: rematch the Dojo to win the other two of HITMONLEE, HITMONCHAN and HITMONTOP ([notes](docs/owner_notes/2026-12-15_fighting_dojo.md)) |
-| **Callable pay phones** | Owner, 6 December: the pay phones (Celadon Dept. Store 1F and others) call NPCs. Celadon's are drafted, 26 December ([notes](docs/owner_notes/2026-12-26_pay_phones.md)) |
+| **Callable pay phones** | Owner, 6 December: the pay phones (Celadon Dept. Store 1F and others) call NPCs. Celadon's are built, 26 December ([notes](docs/owner_notes/2026-12-26_pay_phones.md)) |
 | **Area catch rewards** | Owner, 1 December: catching every Pokémon in an area's wild tables earns a reward (the Safari challenge's SHINY CHARM is the first; the DEXNAV's CAUGHT count already tracks it) |
 | **Rework the post-game Sevii Islands** | Owner finds them boring (28 November). Includes the Four Island Day Care (shares storage with Route 5's) |
 | **Four Island rival line** | He says "What are you doing here in the SEVII ISLANDS?" but now meets you on Three Island first (owner, 23 December: change it when we get there) |
