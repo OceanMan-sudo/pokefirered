@@ -11,9 +11,11 @@ CeladonCity_Condominiums_RoofRoom_Text_CastformNote::
     .string "It's a note.\p"
     .string "“I'm out chasing a POKéMON that\n"
     .string "changes with the weather.\p"
-    .string "If you ever become the CHAMPION,\n"
-    .string "come back here.\p"
-    .string "I'll have one waiting for you!”$"
+    .string "This could take me a while.\p"
+    .string "If you pass through again someday,\n"
+    .string "check this table.\p"
+    .string "There just might be one waiting\n"
+    .string "for you!”$"
 
 CeladonCity_Condominiums_RoofRoom_Text_BoxIsFull::
     .string "ポケモンが　いっぱいだ\n"

@@ -38,6 +38,11 @@ script VermillionCity_GoodRod {
     lock
     faceplayer
     if (flag(FLAG_GOT_GOOD_ROD)) {
+        if (flag(FLAG_SYS_GAME_CLEAR)) {
+            msgbox(format("Well, if it isn't the CHAMPION! Reel in anything good lately?\pYou landed the biggest catch in all of KANTO. Mine's still that CHINCHOU!", 200))
+            release
+            end
+        }
         msgbox(format("The GOOD ROD will net you rarer POKéMON than the OLD ROD would.\pTry fishing right here in VERMILION CITY. You might even hook a CHINCHOU!"))
         release
         end
