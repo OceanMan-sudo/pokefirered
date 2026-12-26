@@ -24,7 +24,7 @@
 
 ## Waiting on the owner
 
-- **JESSIE & JAMES on the S.S. ANNE:** built 26 December, waiting for his test, from a save before the ship sails ([notes](docs/owner_notes/2026-12-26_ss_anne_jessie_james.md)). He is going through the rest of the ship before testing: LADY ANN and RICH BOY TYLER suggested, waiting for his answer ([notes](docs/owner_notes/2026-12-03_ss_anne.md#lady-and-rich-boy-owner-26-december-2026)).
+- **JESSIE & JAMES on the S.S. ANNE:** built 26 December, waiting for his test, from a save before the ship sails ([notes](docs/owner_notes/2026-12-26_ss_anne_jessie_james.md)). He is going through the rest of the ship before testing: LADY ANN and RICH BOY TYLER are built; a second LADY in place of GENTLEMAN LAMAR suggested, waiting for his answer ([notes](docs/owner_notes/2026-12-03_ss_anne.md#lady-and-rich-boy-owner-26-december-2026)).
 - **Champion lines:** Pallet, Viridian and the gym guy are done and tested (26 December); none for Pewter or Routes 24 and 25 (owner). Gym leaders' lines come together after this pass ([TODO](TODO.md#owners-reminders-before-10-20-december)).
 - **NO GUARD** (PIDGEOT and MACHAMP families, second ability) and REGENERATOR on SLOWPOKE and SLOWBRO are in and built, waiting for his test. He is working on the Elite Four (23 December).
 - **Cinnabar collector sprite:** where the image came from, for [CREDITS.md](CREDITS.md).

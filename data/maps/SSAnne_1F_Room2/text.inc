@@ -1,16 +1,15 @@
 SSAnne_1F_Room2_Text_TylerIntro::
-    .string "I love POKéMON!\n"
-    .string "Do you?$"
+    .string "I get a new POKéMON at every port!\n"
+    .string "Want to see?$"
 
 SSAnne_1F_Room2_Text_TylerDefeat::
-    .string "Wow! \n"
-    .string "You're great!$"
+    .string "But these were expensive!$"
 
 SSAnne_1F_Room2_Text_TylerPostBattle::
-    .string "Listen, listen!\n"
-    .string "Let me be your friend, okay?\p"
-    .string "Then we can trade POKéMON and\n"
-    .string "do stuff.$"
+    .string "How much for yours?\n"
+    .string "Name your price!\p"
+    .string "…Not for sale?\n"
+    .string "That's never happened before.$"
 
 SSAnne_1F_Room2_Text_AnnIntro::
     .string "I collected these POKéMON\n"
