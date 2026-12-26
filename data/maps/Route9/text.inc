@@ -92,8 +92,16 @@ Route9_Text_AlanDefeat::
     .string "You beat me fair!$"
 
 Route9_Text_AlanPostBattle::
-    .string "Hahahaha!\n"
-    .string "Us hearty guys always laugh!$"
+    .string "Hahahaha! See that ledge?\n"
+    .string "Looks innocent, doesn't it?\p"
+    .string "Well, over a decade ago, it gave a\n"
+    .string "whole lot of people grief!\p"
+    .string "Thousands of them, all shouting\n"
+    .string "directions at the same time!\p"
+    .string "Right! Right! DOWN! Right!\n"
+    .string "And off the ledge they'd go!\p"
+    .string "It took them hours to walk past it.\n"
+    .string "Hahahaha!$"
 
 Route9_Text_ConnerIntro::
     .string "Go, my super BUG POKéMON!$"
