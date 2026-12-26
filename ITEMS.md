@@ -21,7 +21,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | ASSAULT VEST | Route 15 West Entrance 2F (given or found (script)) |
 | FAIRY FEATHER | Celadon City Game Corner Prize Room (Game Corner prize) |
 | FLAME ORB | Cinnabar Island Battle House (given or found (script)) |
-| TOXIC ORB | **nowhere yet** |
+| TOXIC ORB | Safari Zone West (item ball) |
 | BRIGHTPOWDER | Saffron City Battle House (given or found (script)) |
 | WHITE HERB | Celadon City Department Store 5F (shop) |
 | MACHO BRACE | Celadon City Vitamin House (given or found (script)); Viridian City Gym (hidden) |

@@ -221,8 +221,8 @@ SafariZone_West_EventScript_ItemGoldTeeth::
 	finditem ITEM_GOLD_TEETH
 	end
 
-SafariZone_West_EventScript_ItemMaxPotion::
-	finditem ITEM_MAX_POTION
+SafariZone_West_EventScript_ItemToxicOrb::
+	finditem ITEM_TOXIC_ORB
 	end
 
 SafariZone_West_EventScript_ItemMaxRevive::

@@ -30,7 +30,7 @@ All item balls stay as they were. The north PROTEIN was briefly a FOCUS SASH; th
 - **Center:** NUGGET (24, 15); hidden LEAF STONE (27, 15)
 - **East:** MAX POTION (13, 12), FULL RESTORE (37, 15), TM36 SLUDGE BOMB (31, 18), LEAF STONE (36, 17)
 - **North:** PROTEIN (33, 5), TM47 STEEL WING (28, 9), QUICK CLAW (29, 17)
-- **West:** GOLD TEETH (28, 14), TM32 DOUBLE TEAM (17, 13), MAX POTION (16, 27), MAX REVIVE (27, 24); hidden REVIVE (13, 11)
+- **West:** GOLD TEETH (28, 14), TM32 DOUBLE TEAM (17, 13), TOXIC ORB (16, 27; was a MAX POTION until 26 December), MAX REVIVE (27, 24); hidden REVIVE (13, 11)
 
 ## Rest houses (owner's dialogue, tested 14 December)
 Text in `data/maps/SafariZone_*_RestHouse/text.inc`.
