@@ -70,7 +70,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [ ] **Name rater** moves to Cerulean City (now in Lavender, `LavenderTown_House2`)
 - [ ] **Nature changer** moves into the name rater's old house (now the OLD WOMAN in MR. FUJI's house, ¥9,800)
 - [ ] **Johto starter gift NPC in Silph Co.** after the Rocket mission (today one Johto starter comes from the Celadon Hotel rescue or the ROOST CAFE: decide how the two fit together)
-- [x] **Berry houses** (Pewter, Celadon, Vermilion) restyled as Emerald's Pretty Petal Flower Shop, built 25 December, waiting for the owner's test ([CHANGELOG](CHANGELOG.md))
+- [x] **Berry houses** (Pewter, Celadon, Vermilion) restyled as Emerald's Pretty Petal Flower Shop, built and tested 25 December ([CHANGELOG](CHANGELOG.md))
 - [ ] **Review the gatehouse east of Vermilion** (Route 11's east gatehouse, `Route11_EastEntrance`)
 - [x] ~~New place for TM30 SHADOW BALL~~: MR. FUJI's diaries quest in the Pokémon Mansion (21 December); the Route 15 AIDE gives the CHOICE BAND instead
 - [ ] **HARD STONE in Rock Tunnel** (today only a Game Corner prize)

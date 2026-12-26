@@ -101,6 +101,12 @@ CeladonBerryHouse_Jumpluff::
 # 62 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	waitmoncry
 # 63 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	closemessage
+# 64 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+# 65 "data/maps/CeladonCity_BerryHouse/scripts.pory"
+	waitmovement 0
+# 66 "data/maps/CeladonCity_BerryHouse/scripts.pory"
 	release
 	end
 

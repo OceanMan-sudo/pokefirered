@@ -59,6 +59,9 @@ script VermillionBerryHouse_Skiploom {
     playmoncry(SPECIES_SKIPLOOM, CRY_MODE_NORMAL)
     msgbox(format("SKIPLOOM: Skip-loom!"))
     waitmoncry
+    closemessage
+    applymovement(VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection)
+    waitmovement(0)
     release
     end
 }

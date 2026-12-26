@@ -81,6 +81,12 @@ PewterBerryHouse_Hoppip::
 # 49 "data/maps/PewterCity_BerryHouse/scripts.pory"
 	waitmoncry
 # 50 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	closemessage
+# 51 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+# 52 "data/maps/PewterCity_BerryHouse/scripts.pory"
+	waitmovement 0
+# 53 "data/maps/PewterCity_BerryHouse/scripts.pory"
 	release
 	end
 

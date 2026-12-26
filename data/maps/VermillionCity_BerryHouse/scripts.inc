@@ -99,6 +99,12 @@ VermillionBerryHouse_Skiploom::
 # 61 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	waitmoncry
 # 62 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	closemessage
+# 63 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+# 64 "data/maps/VermillionCity_BerryHouse/scripts.pory"
+	waitmovement 0
+# 65 "data/maps/VermillionCity_BerryHouse/scripts.pory"
 	release
 	end
 

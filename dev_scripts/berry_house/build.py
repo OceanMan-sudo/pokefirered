@@ -27,6 +27,7 @@ pm, sm = u16(PRIMARY + "metatiles.bin"), u16(SHOP + "metatiles.bin")
 pa, sa = u16(PRIMARY + "metatile_attributes.bin"), u16(SHOP + "metatile_attributes.bin")
 metas = [sm[i * 8:i * 8 + 8] for i in range(len(sa))] + [pm[m * 8:m * 8 + 8] for m in MAT]
 attrs = sa + [pa[m] for m in MAT]
+attrs[0x46] |= 0x80                         # the counter below the POKeMON: talk across it from below
 
 new, number, out = [], {}, []
 for m in metas:
