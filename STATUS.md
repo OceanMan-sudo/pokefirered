@@ -24,6 +24,7 @@
 
 ## Waiting on the owner
 
+- **Full test under way:** list by save in [the test list](docs/owner_notes/2026-12-26_test_list.md) (26 December).
 - **Tests saved up (26 December):** KOICHI's two rematches and both level 50 prizes (Champion save, team 56–58); Silph Co. 4F starter gift; SLUGMA and shiny PONYTA prizes (PROGRESS > TRIAL RESET in the debug menu if the save has the old ones); whether TASHA's WOBBUFFET is fun (team 41–43); the Fan Club CHAIRMAN as Champion; the Dept. Store pay phones and rooftop clerk; Route 20's RANGERS MISSY and IRENE (team 45–47); BUTCH & CASSIDY on the Route 18 gatehouse 2F (Champion save, team 56–59); Champion lines in Cerulean and the Saffron, Fuchsia and Cinnabar POKéMON CENTERS. He needs `git pull`, `touch data/layouts/layouts.json`, `make`. Teams and item spots need no test (owner).
 - **Champion lines:** Pallet, Viridian and the gym guy are done and tested (26 December); none for Pewter or Routes 24 and 25 (owner). Cerulean, Saffron, Fuchsia and Cinnabar are in (26 December, to test). Rival and gym leader rematches, new lines and new places wait until the postgame is done (owner, 26 December; gym leaders' lines were planned for after this pass; [TODO](TODO.md#owners-reminders-before-10-20-december)).
 - **NO GUARD** (PIDGEOT and MACHAMP families, second ability) and REGENERATOR on SLOWPOKE and SLOWBRO are in and built, waiting for his test. He is working on the Elite Four (23 December).
@@ -32,7 +33,7 @@
 ## Suggested and not yet answered
 
 - **Type damage reduction berries:** built 26 December, to test. Still to plan with him: the house that sells them on the post-game islands, and later whether trainers hold them ([notes](docs/owner_notes/2026-12-26_resist_berries.md)).
-- **Joyful GAME CORNER** (Two Island): both games are one-player and built 26 December, **to test**. Open: lending a POKéMON, one-time high-score prizes ([notes](docs/owner_notes/2026-12-26_joyful_game_corner.md)).
+- **Joyful GAME CORNER** (Two Island): both games are one-player and built 26 December, **to test**. Lending a POKéMON and one-time high-score prizes: to be discussed later (owner) ([notes](docs/owner_notes/2026-12-26_joyful_game_corner.md)).
 - **`.gitattributes`: add `*.pory text eol=lf`.** On 25 December five `.pory` files showed as locally changed on the owner's computer and blocked `git pull`, probably only line endings (`.pory` is the one script type without the rule). He was given a `git stash push` of those five files; if he had real edits, they are in that stash. Offered 25 December.
 - **More lights on the ground at night:** Cycling Road's lamps are in and tested (25 December). Which other places should get them? Claude's suggestions: light from POKéMON CENTER, MART and Game Corner doors (no new art), then lamp posts in Celadon, Saffron and Vermilion that he places in Porymap ([notes](docs/owner_notes/2026-12-25_lamp_lights.md)).
 - Makefile: make `maps.o` depend on every layout's `map.bin`, so a room edit alone rebuilds the maps (today the fix is `touch data/layouts/layouts.json`; see CLAUDE.md). Offered 2 December.
