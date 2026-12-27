@@ -26,7 +26,7 @@
 | Island | What it's about | Small jobs |
 |---|---|---|
 | Four | Icefall Cave: LORELEI against the Rockets; Day Care | Rival's line (he now meets you on Three Island first); old BODY SLAM tutor needs a role; Day Care shares storage with Route 5's |
-| Five | LOST CAVE (SELPHY), Meadow, Memorial Pillar, ROCKET WAREHOUSE (finished after Six) | |
+| Five | LOST CAVE (SELPHY), Meadow, Memorial Pillar, ROCKET WAREHOUSE (finished after Six) | Quests planned: [notes](2026-12-27_five_island.md) |
 | Six | PATTERN BUSH, RUIN VALLEY and the DOTTED HOLE (SAPPHIRE, stolen by GIDEON) | |
 | Seven | SEVAULT CANYON, TANOBY RUINS (UNOWN), TRAINER TOWER | Old SWORDS DANCE tutor needs a role |
 | Any | | House selling the type damage reduction berries: island to be chosen |
