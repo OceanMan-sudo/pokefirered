@@ -8143,16 +8143,18 @@ static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt44[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt45[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt45[] = {
     {
         .iv = 0,
         .lvl = 55,
         .species = SPECIES_PILOSWINE,
+        .moves = {MOVE_ICICLE_CRASH, MOVE_BLIZZARD, MOVE_EARTHQUAKE, MOVE_AMNESIA},
     },
     {
         .iv = 0,
         .lvl = 55,
         .species = SPECIES_GLALIE,
+        .moves = {MOVE_ICE_BEAM, MOVE_HAIL, MOVE_CRUNCH, MOVE_BLIZZARD},
     },
 };
 

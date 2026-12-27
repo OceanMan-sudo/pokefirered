@@ -1,6 +1,6 @@
 # ICEFALL CAVE (Four Island), as it is today (27 December 2026)
 
-Status: **the Rocket has the owner's new team (built 27 December); the wild tables below are Claude's draft, waiting for his OK.** The rest is FireRed's original.
+Status: **the Rocket has the owner's new team (built 27 December); the owner didn't like Claude's wild table draft and fills in blank ones himself (sent 27 December, with Four Island's town).** The rest is FireRed's original.
 
 ## Route (coordinates checked with a search of the ice puzzle)
 1. **Entrance:** from (17, 30) SURF to the ledge and door (10, 21). The waterfall needs WATERFALL.
@@ -13,9 +13,9 @@ Status: **the Rocket has the owner's new team (built 27 December); the wild tabl
 8. **Back:** LORELEI and three Rockets (scene at row 18). One battle, GRUNT 45. The Rockets name the ROCKET WAREHOUSE on Five Island and leave; LORELEI is then in her house. Sets `VAR_MAP_SCENE_ICEFALL_CAVE_BACK` 1.
 
 ## Trainer
-`TRAINER_TEAM_ROCKET_GRUNT_45` (owner, 27 December): PILOSWINE 55 (ICICLE CRASH, BLIZZARD, EARTHQUAKE, AMNESIA) and GLALIE 55 (ICE BEAM, HAIL, ICICLE CRASH, BLIZZARD), level-up moves, no items. Was ZUBAT 38, ZUBAT 38, GOLBAT 38. CRUNCH for GLALIE's ICE BEAM offered.
+`TRAINER_TEAM_ROCKET_GRUNT_45` (owner, 27 December): PILOSWINE 55 (ICICLE CRASH, BLIZZARD, EARTHQUAKE, AMNESIA) and GLALIE 55 (ICE BEAM, HAIL, CRUNCH, BLIZZARD; CRUNCH instead of ICICLE CRASH, owner), no items. Was ZUBAT 38, ZUBAT 38, GOLBAT 38.
 
-## Wild tables: draft (27 December, NOT approved, not in the game)
+## Wild tables: Claude's draft (REJECTED by the owner 27 December, not in the game; blank tables sent)
 | Way | 1F and B1F | Entrance and back |
 |---|---|---|
 | Walking | SNORUNT 45-47 30%, SPHEAL 45-47 20%, SWINUB 45-47 20%, SNEASEL 46-48 10%, SEALEO 47-49 10%, GLALIE 48-50 5%, DELIBIRD 46-48 5% | SPHEAL 45-47 30%, SEALEO 47-49 20%, SNORUNT 45-47 20%, SEEL 45-47 10%, DEWGONG 48-50 10%, GLALIE 48-50 5%, WALREIN 50 5% |
