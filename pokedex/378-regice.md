@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-- Battle: Four Island Icefall Cave Regice Room, level 55
+- Battle: Four Island Icefall Cave Regice Room, level 60
 
 ## Level-up moves
 

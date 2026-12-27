@@ -27,6 +27,6 @@ Status: **the Rocket has the owner's new team (built 27 December); so are the ow
 Owner, 27 December: REGICE behind a new door above the waterfall, an ordinary catch (no boss battle) with HOENN legendary music, a ROCKET GRUNT blocking the door until LORELEI's scene. Built the same day; waiting for his test.
 - Door on the Entrance map at (19, 5). The guard (19, 6) shares `FLAG_HIDE_ICEFALL_CAVE_ROCKETS` with the back room's Rockets, so he leaves with them (a save past the scene never sees him).
 - New map `FourIsland_IcefallCave_RegiceRoom` (15x15, last in `gMapGroup_SpecialArea`), no wild POKeMON; edit it freely in Porymap. The ice slides you straight up to REGICE at (7, 4).
-- Claude's choices: Lv 55 (ANCIENTPOWER, AMNESIA, ICE BEAM, ZAP CANNON). Running leaves it there. If it faints it is gone until the next Hall of Fame, like the birds (`EventScript_RespawnRegice`). Flags 0x137-0x139.
+- Lv 60 (owner; AMNESIA, ICE BEAM, ZAP CANNON, LOCK-ON). If you run (owner; "REGICE vanished into the ice!") or it faints, it is gone until the next Hall of Fame, like the birds (`EventScript_RespawnRegice`). Flags 0x137-0x139.
 - Music: Emerald's `mus_vs_regi` as `MUS_RSE_VS_REGI` (354) with `voicegroup193`; `StartLegendaryBattle` already plays it for REGIROCK and REGISTEEL too.
 - Debug menu: LEGENDS list > REGICE warps there and brings it back.

@@ -1,5 +1,5 @@
 @ REGICE (owner, 27 December 2026): an ordinary catch, no boss battle, with Emerald's Regi battle song.
-@ It stays if the player runs. If it faints it is gone until the next Hall of Fame (data/scripts/hall_of_fame.inc).
+@ If the player runs or it faints, it is gone until the next Hall of Fame (data/scripts/hall_of_fame.inc).
 FourIsland_IcefallCave_RegiceRoom_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, FourIsland_IcefallCave_RegiceRoom_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, FourIsland_IcefallCave_RegiceRoom_OnTransition
@@ -35,13 +35,15 @@ FourIsland_IcefallCave_RegiceRoom_EventScript_Regice::
 	waitmoncry
 	delay 20
 	waitbuttonpress
-	setwildbattle SPECIES_REGICE, 55
+	setwildbattle SPECIES_REGICE, 60
 	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	special StartLegendaryBattle
 	waitstate
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, FourIsland_IcefallCave_RegiceRoom_EventScript_DefeatedRegice
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, FourIsland_IcefallCave_RegiceRoom_EventScript_RanFromRegice
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, FourIsland_IcefallCave_RegiceRoom_EventScript_RanFromRegice
 	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, FourIsland_IcefallCave_RegiceRoom_EventScript_CaughtRegice
 	release
 	end
@@ -49,6 +51,17 @@ FourIsland_IcefallCave_RegiceRoom_EventScript_Regice::
 FourIsland_IcefallCave_RegiceRoom_EventScript_DefeatedRegice::
 	setflag FLAG_FOUGHT_REGICE
 	goto EventScript_RemoveStaticMon
+	end
+
+FourIsland_IcefallCave_RegiceRoom_EventScript_RanFromRegice::
+	setflag FLAG_FOUGHT_REGICE
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox FourIsland_IcefallCave_RegiceRoom_Text_RegiceVanished
+	call EventScript_RestorePrevTextColor
+	release
 	end
 
 FourIsland_IcefallCave_RegiceRoom_EventScript_CaughtRegice::
