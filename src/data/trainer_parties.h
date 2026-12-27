@@ -238,7 +238,37 @@ static const struct TrainerMonNoItemDefaultMoves sParty_RSCamper[] = {DUMMY_TRAI
 static const struct TrainerMonNoItemDefaultMoves sParty_BugManiac[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSPsychicM[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSPsychicF[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_RSGentleman[] = {DUMMY_TRAINER_MON};
+// SELPHY's butler SEBASTIAN, RESORT GORGEOUS (owner, 27 December 2026: butler-like, mid 50s, no GARDEVOIR)
+static const struct TrainerMonItemCustomMoves sParty_GentlemanSebastian[] = {
+    {
+        .iv = 150,
+        .lvl = 54,
+        .species = SPECIES_DELCATTY,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_BODY_SLAM, MOVE_FAINT_ATTACK, MOVE_SHADOW_BALL, MOVE_SING},
+    },
+    {
+        .iv = 150,
+        .lvl = 54,
+        .species = SPECIES_PELIPPER,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_SURF, MOVE_AIR_SLASH, MOVE_ICE_BEAM, MOVE_PROTECT},
+    },
+    {
+        .iv = 150,
+        .lvl = 55,
+        .species = SPECIES_MIGHTYENA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_CRUNCH, MOVE_BODY_SLAM, MOVE_SWAGGER, MOVE_ROAR},
+    },
+    {
+        .iv = 150,
+        .lvl = 56,
+        .species = SPECIES_SLOWKING,
+        .heldItem = ITEM_KINGS_ROCK,
+        .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_YAWN, MOVE_SLACK_OFF},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_EliteFourSidney[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_EliteFourPhoebe[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_LeaderRoxanne[] = {DUMMY_TRAINER_MON};

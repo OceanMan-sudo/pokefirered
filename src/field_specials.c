@@ -715,10 +715,16 @@ static u16 SampleResortGorgeousMon(void)
 
 static u16 SampleResortGorgeousReward(void)
 {
-    if ((Random() % 100) >= 30)
-        return ITEM_LUXURY_BALL;
-    else
+    // Owner, 27 December 2026: MASTER BALL 1%, BIG MUSHROOM 25%, treasures 34%, LUXURY BALL 40% (was treasures 30%, LUXURY BALL 70%)
+    u16 rand = Random() % 100;
+
+    if (rand < 1)
+        return ITEM_MASTER_BALL;
+    if (rand < 26)
+        return ITEM_BIG_MUSHROOM;
+    if (rand < 60)
         return sResortGorgeousDeluxeRewards[Random() % NELEMS(sResortGorgeousDeluxeRewards)];
+    return ITEM_LUXURY_BALL;
 }
 
 bool8 CheckAddCoins(void)
@@ -2748,6 +2754,26 @@ bool8 PartyHasSpecies(void)
     {
         if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG, NULL) == gSpecialVar_0x8005)
             return TRUE;
+    }
+    return FALSE;
+}
+
+// TRUE if a party Pokémon (not an Egg) has the POKéDEX body colour in VAR_0x8005; its name goes to STR_VAR_1.
+// Used by the RESORT GORGEOUS PAINTERS.
+bool8 PartyHasBodyColor(void)
+{
+    u8 i;
+    u16 species;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG, NULL);
+        if (species != SPECIES_NONE && species != SPECIES_EGG && gSpeciesInfo[species].bodyColor == gSpecialVar_0x8005)
+        {
+            gSpecialVar_0x8006 = species;
+            StringCopy(gStringVar1, gSpeciesNames[species]);
+            return TRUE;
+        }
     }
     return FALSE;
 }

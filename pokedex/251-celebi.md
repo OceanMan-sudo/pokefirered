@@ -86,6 +86,7 @@ Not found in the wild in FireRed.
 | Trick | Psychic | Status | — | 100 | Silph Co. 2F; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -95,4 +96,4 @@ None.
 
 - **Level-up moves:** rebuilt; added Magical Leaf, Energy Ball, Psychic, Leaf Storm
 - **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM48 Skill Swap
-- **Tutor moves:** added Seed Bomb, Trick
+- **Tutor moves:** added Earth Power, Seed Bomb, Trick

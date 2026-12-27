@@ -1422,6 +1422,7 @@ Text_TestMsg::
 
 	.include "data/scripts/battle_house.inc"
 	.include "data/scripts/fuji_diaries.inc"
+	.include "data/scripts/lost_cave_quest.inc"
 
 	.include "data/maps/SaffronCity_BattleHouse/scripts.inc"
 	.include "data/maps/SaffronCity_BattleHouse/text.inc"
@@ -1462,5 +1463,7 @@ Text_TestMsg::
 	.include "data/maps/StrangeCave_B4F/text.inc"
 	.include "data/maps/FourIsland_IcefallCave_RegiceRoom/scripts.inc"
 	.include "data/maps/FourIsland_IcefallCave_RegiceRoom/text.inc"
+	.include "data/maps/FiveIsland_LostCave_Room15/scripts.inc"
+	.include "data/maps/FiveIsland_LostCave_Room15/text.inc"
 	.include "data/maps/CinnabarIsland_LegendsHouse/scripts.inc"
 	.include "data/maps/PowerPlant/text.inc"

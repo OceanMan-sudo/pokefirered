@@ -84,6 +84,7 @@ Not found in the wild in FireRed.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -94,4 +95,4 @@ None.
 - **Stats:** HP 70 → 90 (total 440 → 460)
 - **Level-up moves:** rebuilt; added Power Gem, Moonblast
 - **TMs and HMs:** added TM07 Hail, TM14 Blizzard, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM48 Skill Swap
-- **Tutor moves:** added Icy Wind, Iron Head, Power Gem
+- **Tutor moves:** added Earth Power, Icy Wind, Iron Head, Power Gem

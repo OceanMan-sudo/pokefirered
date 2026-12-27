@@ -83,6 +83,7 @@ Not found in the wild in FireRed.
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -92,4 +93,4 @@ None.
 
 - **Level-up moves:** rebuilt; added Scorch Sand
 - **TMs and HMs:** added TM04 Calm Mind, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM48 Skill Swap
-- **Tutor moves:** added Trick
+- **Tutor moves:** added Earth Power, Trick

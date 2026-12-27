@@ -4764,6 +4764,18 @@
       "secondary_tileset": "gTileset_SeafoamIslands",
       "border_filepath": "data/layouts/FourIsland_IcefallCave_RegiceRoom/border.bin",
       "blockdata_filepath": "data/layouts/FourIsland_IcefallCave_RegiceRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM15",
+      "name": "FiveIsland_LostCave_Room15_Layout",
+      "width": 11,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/FiveIsland_LostCave_Room15/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room15/map.bin"
     }
   ]
 }

@@ -109,6 +109,7 @@ Not found in the wild in FireRed. Evolve Lairon.
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -118,4 +119,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Rock Tomb, Iron Head, Rock Slide
 - **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Iron Head, Shadow Claw, Thunderpunch; removed Thunder Wave
+- **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Ice Punch, Icy Wind, Iron Head, Shadow Claw, Thunderpunch; removed Thunder Wave

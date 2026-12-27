@@ -93,6 +93,7 @@ Does not evolve.
 | Trick | Psychic | Status | — | 100 | Silph Co. 2F; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -118,4 +119,4 @@ Does not evolve.
 - **Abilities:** Intimidate → Intimidate or Sap Sipper
 - **Level-up moves:** rebuilt; added Disable, Extrasensory, Jump Kick, Psycho Power, Megahorn, Double-Edge
 - **TMs and HMs:** added TM20 Thunder Wave, TM28 Dig, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
-- **Tutor moves:** added Trick, Wild Charge; removed Thunder Wave
+- **Tutor moves:** added Earth Power, Trick, Wild Charge; removed Thunder Wave

@@ -74,6 +74,7 @@
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -93,4 +94,4 @@
 
 - **Level-up moves:** rebuilt; added Mega Drain, Giga Drain
 - **TMs and HMs:** added HM05 Flash, TM39 Rock Tomb; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Seed Bomb
+- **Tutor moves:** added Earth Power, Seed Bomb

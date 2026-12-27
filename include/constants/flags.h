@@ -329,22 +329,22 @@
 #define FLAG_HIDE_REGICE         0x137 // was FLAG_0x137: the REGICE object in its ICEFALL CAVE room (27 December 2026)
 #define FLAG_FOUGHT_REGICE       0x138 // was FLAG_0x138: REGICE was caught or defeated
 #define FLAG_CAUGHT_REGICE       0x139 // was FLAG_0x139: REGICE was caught (until then it comes back after each Hall of Fame)
-#define FLAG_0x13A               0x13A
-#define FLAG_0x13B               0x13B
-#define FLAG_0x13C               0x13C
-#define FLAG_0x13D               0x13D
-#define FLAG_0x13E               0x13E
-#define FLAG_0x13F               0x13F
-#define FLAG_0x140               0x140
-#define FLAG_0x141               0x141
-#define FLAG_0x142               0x142
-#define FLAG_0x143               0x143
-#define FLAG_0x144               0x144
-#define FLAG_0x145               0x145
-#define FLAG_0x146               0x146
-#define FLAG_0x147               0x147
-#define FLAG_0x148               0x148
-#define FLAG_0x149               0x149
+#define FLAG_TUTOR_EARTH_POWER 0x13A // was FLAG_0x13A: the Memorial Pillar man has taught EARTH POWER; unlocks it at the Game Corner prize room (27 December 2026)
+#define FLAG_FOUND_LOST_POCKET_WATCH 0x13B // was FLAG_0x13B: LOST CAVE Room 11: the pocket watch was picked up (hides it) (27 December 2026)
+#define FLAG_FOUND_LOST_BUG_NET 0x13C // was FLAG_0x13C: LOST CAVE Room 12: the bug net was picked up (hides it) (27 December 2026)
+#define FLAG_FOUND_LOST_PHOTO 0x13D // was FLAG_0x13D: LOST CAVE Room 13: the old photo was picked up (hides it) (27 December 2026)
+#define FLAG_FOUND_LOST_RECIPE_BOOK 0x13E // was FLAG_0x13E: LOST CAVE Room 14: the recipe book was picked up (hides it) (27 December 2026)
+#define FLAG_RETURNED_LOST_POCKET_WATCH 0x13F // was FLAG_0x13F: Five Island OLD WOMAN has the pocket watch back (27 December 2026)
+#define FLAG_RETURNED_LOST_BUG_NET 0x140 // was FLAG_0x140: Five Island LITTLE BOY has the bug net back (27 December 2026)
+#define FLAG_RETURNED_LOST_PHOTO 0x141 // was FLAG_0x141: RESORT GORGEOUS BALDING MAN has the old photo back (27 December 2026)
+#define FLAG_RETURNED_LOST_RECIPE_BOOK 0x142 // was FLAG_0x142: Five Island POKeMON CENTER assistant has the recipe book back (27 December 2026)
+#define FLAG_HIDE_LOST_CAVE_DUSCLOPS 0x143 // was FLAG_0x143: LOST CAVE Room 15 DUSCLOPS was beaten, caught or run from (27 December 2026)
+#define FLAG_EVIOLITE_LEFT_IN_LOST_CAVE 0x144 // was FLAG_0x144: the EVIOLITE did not fit in the Bag and lies in LOST CAVE Room 15 (27 December 2026)
+#define FLAG_GOT_BIRD_BROTHERS_STICK 0x145 // was FLAG_0x145: the BIRD BROTHERS gave the STICK (27 December 2026)
+#define FLAG_PAINTER_DAISY_SAW_RED 0x146 // was FLAG_0x146: PAINTER DAISY was shown a red POKeMON (27 December 2026)
+#define FLAG_PAINTER_CELINA_SAW_WHITE 0x147 // was FLAG_0x147: PAINTER CELINA was shown a white POKeMON (27 December 2026)
+#define FLAG_PAINTER_RAYNA_SAW_BLUE 0x148 // was FLAG_0x148: PAINTER RAYNA was shown a blue POKeMON (27 December 2026)
+#define FLAG_GOT_PAINTERS_KECLEON 0x149 // was FLAG_0x149: the PAINTERS gave the KECLEON (27 December 2026)
 #define FLAG_0x14A               0x14A
 #define FLAG_0x14B               0x14B
 #define FLAG_0x14C               0x14C

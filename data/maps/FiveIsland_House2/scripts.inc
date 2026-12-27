@@ -2,5 +2,40 @@ FiveIsland_House2_MapScripts::
 	.byte 0
 
 FiveIsland_House2_EventScript_OldMan::
-	msgbox FiveIsland_House2_Text_MeadowBelongedToFamily, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HIDE_FIVE_ISLAND_ROCKETS, FiveIsland_House2_EventScript_OldManRocketsGone
+	msgbox FiveIsland_House2_Text_MeadowBelongedToFamily
+	release
+	end
+
+FiveIsland_House2_EventScript_OldManRocketsGone::
+	msgbox FiveIsland_House2_Text_ThugsClearedOut
+	release
+	end
+
+@ LOST CAVE's lost belongings (data/scripts/lost_cave_quest.inc)
+FiveIsland_House2_EventScript_OldWoman::
+	lock
+	faceplayer
+	goto_if_set FLAG_RETURNED_LOST_POCKET_WATCH, FiveIsland_House2_EventScript_OldWomanLater
+	msgbox FiveIsland_House2_Text_OldWomanLost
+	goto_if_set FLAG_FOUND_LOST_POCKET_WATCH, FiveIsland_House2_EventScript_OldWomanGiveBack
+	release
+	end
+
+FiveIsland_House2_EventScript_OldWomanGiveBack::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playse SE_PIN
+	msgbox LostCaveQuest_Text_GaveBackPocketWatch
+	call EventScript_RestorePrevTextColor
+	setflag FLAG_RETURNED_LOST_POCKET_WATCH
+	msgbox FiveIsland_House2_Text_OldWomanThanks
+	call LostCaveQuest_EventScript_CheckAllReturned
+	release
+	end
+
+FiveIsland_House2_EventScript_OldWomanLater::
+	msgbox FiveIsland_House2_Text_OldWomanLater
+	release
 	end

@@ -1,6 +1,7 @@
 .set LOCALID_SELPHY, 1
 
 FiveIsland_LostCave_Room10_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, FiveIsland_LostCave_Room10_OnLoad
 	map_script MAP_SCRIPT_ON_RESUME, FiveIsland_LostCave_Room10_OnResume
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, FiveIsland_LostCave_Room10_OnFrame
 	.byte 0
@@ -63,3 +64,20 @@ FiveIsland_LostCave_Room10_Movement_SelphyApproach::
 	walk_down
 	walk_down
 	step_end
+
+@ The opening to Room 15 (DUSCLOPS), once every lost belonging is returned and SELPHY is home. Tiles as in Room 9.
+FiveIsland_LostCave_Room10_OnLoad::
+	goto_if_not_defeated TRAINER_LADY_SELPHY, FiveIsland_LostCave_Room10_EventScript_NoOpening
+	goto_if_unset FLAG_RETURNED_LOST_POCKET_WATCH, FiveIsland_LostCave_Room10_EventScript_NoOpening
+	goto_if_unset FLAG_RETURNED_LOST_BUG_NET, FiveIsland_LostCave_Room10_EventScript_NoOpening
+	goto_if_unset FLAG_RETURNED_LOST_PHOTO, FiveIsland_LostCave_Room10_EventScript_NoOpening
+	goto_if_unset FLAG_RETURNED_LOST_RECIPE_BOOK, FiveIsland_LostCave_Room10_EventScript_NoOpening
+	setmetatile 4, 0, 0x28B, 1
+	setmetatile 5, 0, 0x28C, 1
+	setmetatile 6, 0, 0x28D, 1
+	setmetatile 5, 1, 0x294, 0
+	setmetatile 6, 1, 0x295, 1
+	end
+
+FiveIsland_LostCave_Room10_EventScript_NoOpening::
+	end

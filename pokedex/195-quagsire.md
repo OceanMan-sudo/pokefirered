@@ -108,6 +108,7 @@
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -117,4 +118,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Mud Sport, Mud-Slap, Waterfall, Curse, Muddy Water
 - **TMs and HMs:** added TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind
+- **Tutor moves:** added Earth Power, Focus Blast, Ice Punch, Icy Wind

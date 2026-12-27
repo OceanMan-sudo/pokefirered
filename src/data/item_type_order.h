@@ -55,6 +55,7 @@ static const u16 sItemTypeOrder[] =
     ITEM_ROCKY_HELMET,
     ITEM_FLAME_ORB,
     ITEM_TOXIC_ORB,
+    ITEM_EVIOLITE,
     ITEM_FOCUS_SASH,
     ITEM_FOCUS_BAND,
     ITEM_SCOPE_LENS,

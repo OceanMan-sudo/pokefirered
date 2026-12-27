@@ -99,7 +99,7 @@
 #define ITEM_COLD_BREW 89 // was ITEM_059 (unused): ROOST CAFE, works like MAX ELIXIR
 #define ITEM_FLAME_ORB 90 // was ITEM_05A (unused): burns its holder at the end of the turn
 #define ITEM_TOXIC_ORB 91 // was ITEM_05B (unused): badly poisons its holder at the end of the turn
-#define ITEM_05C 92
+#define ITEM_EVIOLITE 92 // was ITEM_05C (unused): raises DEF and SP. DEF if the holder can still evolve
 #define ITEM_SUN_STONE 93
 #define ITEM_MOON_STONE 94
 #define ITEM_FIRE_STONE 95

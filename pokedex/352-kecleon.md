@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Gift: Five Island Resort Gorgeous, level 45
 
 ## Level-up moves
 

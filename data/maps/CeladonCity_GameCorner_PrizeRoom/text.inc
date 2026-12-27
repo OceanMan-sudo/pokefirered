@@ -196,6 +196,9 @@ CeladonCity_GameCorner_PrizeRoom_Text_MenuRockSlide::
 CeladonCity_GameCorner_PrizeRoom_Text_MenuIronHead::
     .string "IRON HEAD{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
 
+CeladonCity_GameCorner_PrizeRoom_Text_MenuEarthPower::
+    .string "EARTH POWER{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
+
 CeladonCity_GameCorner_PrizeRoom_Text_MenuPowerGem::
     .string "POWER GEM{CLEAR_TO 0x4B}{FONT_SMALL} 2,000 COINS$"
 

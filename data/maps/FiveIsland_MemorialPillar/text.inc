@@ -64,13 +64,14 @@ FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade::
     .string "in front of the grave.$"
 
 FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis::
-    .string "Th-thank you…\p"
-    .string "That was my TECTONIX's favorite\n"
-    .string "drink…\p"
-    .string "I don't even know you, but your\n"
-    .string "act of kindness…\p"
-    .string "It's uplifted me a little.\p"
-    .string "Thank you.$"
+    .string "That was TECTONIX's favorite drink…\p"
+    .string "You didn't even know him, and you\n"
+    .string "did that. Thank you.\p"
+    .string "He had a favorite move, too. He'd\n"
+    .string "shake the whole island with it!\p"
+    .string "I'd like it to live on.\p"
+    .string "May I teach EARTH POWER to one of\n"
+    .string "your POKéMON?$"
 
 FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo::
     .string "Please be good to your POKéMON,\n"
@@ -96,3 +97,32 @@ FiveIsland_MemorialPillar_Text_HereLiesTectonix::
     .string "“Here lies TECTONIX” is engraved\n"
     .string "on a boulder.$"
 
+FiveIsland_MemorialPillar_Text_OfferEarthPowerAgain::
+    .string "Oh, it's you.\p"
+    .string "May I teach TECTONIX's EARTH POWER\n"
+    .string "to one of your POKéMON?$"
+
+FiveIsland_MemorialPillar_Text_EarthPowerWhichMon::
+    .string "Which POKéMON will carry on for\n"
+    .string "TECTONIX?$"
+
+FiveIsland_MemorialPillar_Text_EarthPowerDeclined::
+    .string "That's all right. We'll be here,\n"
+    .string "TECTONIX and me.$"
+
+FiveIsland_MemorialPillar_Text_TectonixRumbling::
+    .string "Somewhere, TECTONIX is rumbling\n"
+    .string "with joy.$"
+
+FiveIsland_MemorialPillar_Text_BirdBrothersStickIntro::
+    .string "You beat all three of us. Then it's\n"
+    .string "time.\p"
+    .string "Our grandfather gave this to our\n"
+    .string "father. Our father gave it to us.\p"
+    .string "Wars were fought over it!\p"
+    .string "Well, arguments.\p"
+    .string "Please… take it.$"
+
+FiveIsland_MemorialPillar_Text_BirdBrothersStickAfter::
+    .string "…It's a stick.\p"
+    .string "Take good care of it.$"

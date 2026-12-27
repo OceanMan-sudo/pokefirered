@@ -437,6 +437,7 @@ Item numbers 52–61 (the original game's unused slots `ITEM_034`–`ITEM_03D`),
 | ASSAULT VEST | 2000 | 1.5x Sp. Def; the holder can't choose status moves |
 | FLAME ORB (21 December) | 2000 | Burns its holder at the very end of the turn, if it has no status; the damage starts next turn. No effect on FIRE types or WATER VEIL. Not used up |
 | TOXIC ORB (21 December) | 2000 | The same with bad poison. No effect on POISON or STEEL types or IMMUNITY |
+| EVIOLITE (27 December) | 2000 | DEFENSE and SP. DEF x1.5 if the holder can still evolve in this game (so not DUSCLOPS). One, from LOST CAVE's DUSCLOPS |
 
 Where they are given out is decided area by area in the Kanto pass.
 

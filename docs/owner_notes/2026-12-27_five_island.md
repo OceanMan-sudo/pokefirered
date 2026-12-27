@@ -1,6 +1,6 @@
 # Five Island (27 December 2026)
 
-Status: **planning; nothing built.** The island is still FireRed's (trainers and wild tables included). The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
+Status: **all quests built 27 December and played in an emulator; waiting for the owner's test.** Wild tables and trainer teams (except SEBASTIAN) are still FireRed's. The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
 
 ## Owner's decisions (27 December)
 - **Memorial Pillar:** leaving a LEMONADE on TECTONIX's grave alerts the man, who is thankful and offers to teach TECTONIX's favourite move, **EARTH POWER** (new tutor move). It goes in the Celadon Game Corner prize room once he has taught it.
@@ -22,7 +22,9 @@ Status: **planning; nothing built.** The island is still FireRed's (trainers and
 - **Third round (27 December):** the designs and lines below look good to him, except: the lost items must not replace existing NPCs' lines (so new NPCs), no GARDEVOIR for the butler ("too good a pokemon to give him"), and LOST CAVE keeps its music (no custom tune).
 - **EVIOLITE:** a short script gives it when DUSCLOPS is beaten, and also if the player runs.
 
-## Design (approved except the new NPCs, waiting for his go to build)
+- **Fourth round:** the owner approved everything, new NPCs included, and asked for follow-up lines for them and a DUSCLOPS that runs up to the player.
+
+## Design (approved and built)
 - **Belongings:** one each in LOST CAVE rooms 11-14, beside the item already there; collected like the Mansion diaries. All four returned and SELPHY rescued: a passage opens at the back of room 10 to a new small room.
 - **DUSCLOPS, Lv 55:** an ordinary wild battle, not the legendary boss system (there the POKéMON can't be knocked out). Beaten or run from: it fades away and a script gives the EVIOLITE. Caught: it is holding it. Gone for good in all three cases, so only one EVIOLITE; losing the battle leaves it there. If the Bag is full the EVIOLITE stays on the floor.
 - **SELPHY's odds:** LUXURY BALL 40%, BIG MUSHROOM 25%, today's treasures 34%, MASTER BALL 1%.
@@ -30,7 +32,7 @@ Status: **planning; nothing built.** The island is still FireRed's (trainers and
 - **SEBASTIAN:** outside SELPHY's house until she is rescued, asking for help finding her. Afterwards he is in the house and battles once. Team: DELCATTY 54, PELIPPER 54, MIGHTYENA 55, SLOWKING 56. He must still be able to walk in for SELPHY's reward scene, which hides and shows him today.
 - **PAINTERS:** after their battles, DAISY asks to see a red POKéMON, CELINA a white one, RAYNA a blue one (in the party); the last one satisfied gives a KECLEON, Lv 45. Colours come from each species' POKéDEX body colour.
 
-## Dialogue drafts (Claude's, waiting for the owner's edits)
+## Dialogue drafts (approved; the wording in the game is in the maps' `text.inc`)
 - **TECTONIX's man, after the LEMONADE:** "That was TECTONIX's favorite drink… You didn't even know him, and you did that. Thank you. / He had a favorite move, too. He'd shake the whole island with it! / I'd like it to live on. May I teach EARTH POWER to one of your POKéMON?" After: "Somewhere, TECTONIX is rumbling with joy."
 - **SEBASTIAN, outside:** "Pardon me. I am SEBASTIAN, butler to Lady SELPHY. / She declared herself bored and strolled off to LOST CAVE. That was hours ago. / I have gone in after her three times. Each time, I walked right back out the entrance. / I beg you, please find her!"
 - **SEBASTIAN, battle:** "You brought Lady SELPHY home. I am in your debt. / But a butler must know who keeps his lady's company. Shall we?" Defeat: "Impeccable." After: "Dinner is at seven. You would be most welcome."
@@ -44,6 +46,18 @@ Status: **planning; nothing built.** The island is still FireRed's (trainers and
 - **PAINTERS:** DAISY "I need red! Fiery, furious red! Show me a red POKéMON!" CELINA "A blank canvas scares me. Show me a white POKéMON, so I can make friends with it." RAYNA "The sea won't hold still. Show me a blue POKéMON that will." Last one: "Red, white and blue… We used up every color we had! / This little one kept changing to match our paint. It should go with you."
 - **After the Rockets:** BUG CATCHER "The creeps are gone! The MEADOW's all mine again!" Old man "Those thugs cleared out! Now, about that mansion…" Fisherman "It's quiet again. Even the fish came back."
 
+## Built (27 December)
+- **EARTH POWER** is tutor number 27 (Two Island's starter moves moved to 28-30); one free number is left, plus the three retired ones. 86 learners (Showdown data, same rule as IRON HEAD), with ONIX added on purpose for TECTONIX. 2,000 COINS at the prize room after he has taught it. Saying no keeps the offer open.
+- **Belongings:** `data/scripts/lost_cave_quest.inc`. They can be picked up before meeting the owner. NPCs: OLD WOMAN House 2 (3, 3), LITTLE BOY town (9, 8), BALDING MAN Resort (66, 14), assistant POKéMON CENTER (12, 8); each has lost, thanks and later lines.
+- **Opening:** Room 10's OnLoad puts Room 9's doorway at (5, 1). The SILK SCARF ball stands in front of it until taken.
+- **DUSCLOPS:** `FiveIsland_LostCave_Room15` (last in `gMapGroup_SpecialArea`; free to edit in Porymap). The player walks up two squares, it turns, cries and charges. Sprite from the owner's Gen 3 sheet, cell (65, 1032).
+- **EVIOLITE:** item 92 (was `ITEM_05C`), DEFENSE and SP. DEF x1.5 if the species has an entry in `gEvolutionTable` (`CanSpeciesEvolve`, `src/pokemon.c`). Icon drawn by Claude.
+- **SEBASTIAN:** `TRAINER_GENTLEMAN_SEBASTIAN` (24, was an unused RS trainer). DELCATTY 54, PELIPPER 54, MIGHTYENA 55, SLOWKING 56 (KING'S ROCK), one FULL RESTORE. Outside at (40, 9) until SELPHY is beaten; then always in her house.
+- **PAINTERS and BIRD BROTHERS:** also hooked into their VS SEEKER rematch scripts, so the quests work after a rematch. Any of the three brothers gives the STICK.
+- **Debug menu:** BATTLE > LEGENDARY > DUSCLOPS brings it back and warps there.
+- **Seen working in an emulator:** TECTONIX and teaching, STICK, KECLEON, all four belongings and later lines, the opening, DUSCLOPS beaten, run from and caught (holding its item), SEBASTIAN's battle, the boy's line after the Rockets.
+- **Not played:** the WYNAUT EGG being handed over (max friendship), SELPHY's new odds, EVIOLITE's effect on damage, EARTH POWER in the prize room menu, a full Bag at DUSCLOPS, SELPHY's reward scene with SEBASTIAN already in the room.
+
 ## Open questions
-- The four new NPCs and their lines.
 - Wild tables (45-50, like Ruby Path) and trainer teams: who drafts them?
+- The emptied WAREHOUSE's new use (later).

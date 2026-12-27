@@ -817,7 +817,7 @@ EventScript_DebugBattleKind::
 @ Brings the legendary back (even if it was caught or beaten) and drops the player a few steps away,
 @ so its scene, battle and music play exactly as in the game
 EventScript_DebugBattleLegend::
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugLegendZapdos
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugLegendArticuno
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugLegendMoltres
@@ -826,6 +826,7 @@ EventScript_DebugBattleLegend::
 	goto_if_eq VAR_RESULT, 5, EventScript_DebugLegendHoOh
 	goto_if_eq VAR_RESULT, 6, EventScript_DebugLegendDeoxys
 	goto_if_eq VAR_RESULT, 7, EventScript_DebugLegendRegice
+	goto_if_eq VAR_RESULT, 8, EventScript_DebugLegendDusclops
 	goto EventScript_DebugBattleKind
 
 EventScript_DebugLegendZapdos::
@@ -859,6 +860,14 @@ EventScript_DebugLegendRegice::
 	clearflag FLAG_FOUGHT_REGICE
 	call EventScript_DebugBeforeWarp
 	warp MAP_FOUR_ISLAND_ICEFALL_CAVE_REGICE_ROOM, 6, 11
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugLegendDusclops::
+	clearflag FLAG_HIDE_LOST_CAVE_DUSCLOPS
+	call EventScript_DebugBeforeWarp
+	warp MAP_FIVE_ISLAND_LOST_CAVE_ROOM15, 5, 8
 	waitstate
 	releaseall
 	end
@@ -1571,6 +1580,9 @@ DebugMenu_Text_LegendMewtwo::
 
 DebugMenu_Text_LegendRegice::
     .string "REGICE$"
+
+DebugMenu_Text_LegendDusclops::
+    .string "DUSCLOPS$"
 
 DebugMenu_Text_LegendLugia::
     .string "LUGIA$"

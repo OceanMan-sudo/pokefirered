@@ -87,6 +87,7 @@
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -112,4 +113,4 @@
 
 - **Level-up moves:** rebuilt; added Scorch Sand
 - **TMs and HMs:** added TM05 Roar, TM18 Rain Dance, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Iron Head, Scorch Sand
+- **Tutor moves:** added Earth Power, Iron Head, Scorch Sand

@@ -198,7 +198,9 @@
 #define OBJ_EVENT_GFX_SKITTY 194 // BIRCH's yard, Four Island: own palette in the shared green slot
 #define OBJ_EVENT_GFX_REGICE 195 // ICEFALL CAVE, its own room
 
-#define NUM_OBJ_EVENT_GFX     196
+#define OBJ_EVENT_GFX_DUSCLOPS 196 // LOST CAVE, its own room
+
+#define NUM_OBJ_EVENT_GFX     197
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

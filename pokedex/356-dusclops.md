@@ -25,7 +25,7 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Duskull.
+- Battle: Five Island Lost Cave Room 15, level 55
 
 ## Level-up moves
 

@@ -18,6 +18,7 @@ void DebugMenu_SetSafariSpeciesCaught(void);
 bool16 IsSpeciesCaught(void);
 bool8 IsBButtonHeld(void);
 bool8 PartyHasSpecies(void);
+bool8 PartyHasBodyColor(void);
 void GiveAwayPartyMon(void);
 u16 GetAbilityChangeInfo(void);
 void ChangeMonAbility(void);

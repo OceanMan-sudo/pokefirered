@@ -4,7 +4,16 @@
 .equ SHOWN_REQUESTED_MON, FLAG_TEMP_2
 
 FiveIsland_ResortGorgeous_House_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FiveIsland_ResortGorgeous_House_OnTransition
 	.byte 0
+
+FiveIsland_ResortGorgeous_House_OnTransition::
+	call_if_defeated TRAINER_LADY_SELPHY, FiveIsland_ResortGorgeous_House_EventScript_ShowButler
+	end
+
+FiveIsland_ResortGorgeous_House_EventScript_ShowButler::
+	clearflag FLAG_HIDE_SELPHYS_BUTLER
+	return
 
 FiveIsland_ResortGorgeous_House_EventScript_Selphy::
 	goto_if_questlog EventScript_ReleaseEnd
@@ -142,5 +151,19 @@ FiveIsland_ResortGorgeous_House_Movement_ButlerEnter::
 
 @ Addressed as "Sebastian" but speaks only as "Butler"
 FiveIsland_ResortGorgeous_House_EventScript_Butler::
-	msgbox FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_GENTLEMAN_SEBASTIAN, FiveIsland_ResortGorgeous_House_EventScript_ButlerBeaten
+	msgbox FiveIsland_ResortGorgeous_House_Text_ButlerShallWe, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FiveIsland_ResortGorgeous_House_EventScript_ButlerNotNow
+	closemessage
+	trainerbattle_no_intro TRAINER_GENTLEMAN_SEBASTIAN, FiveIsland_ResortGorgeous_House_Text_ButlerDefeat
+FiveIsland_ResortGorgeous_House_EventScript_ButlerBeaten::
+	msgbox FiveIsland_ResortGorgeous_House_Text_ButlerPostBattle
+	release
+	end
+
+FiveIsland_ResortGorgeous_House_EventScript_ButlerNotNow::
+	msgbox FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun
+	release
 	end

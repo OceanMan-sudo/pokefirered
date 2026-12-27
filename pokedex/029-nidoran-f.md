@@ -90,6 +90,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -114,4 +115,4 @@
 - **Abilities:** Poison Point → Poison Point or Hustle
 - **Level-up moves:** rebuilt; added Toxic, Poison Jab, Earth Power
 - **TMs and HMs:** added TM21 Poison Jab, TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Shadow Claw
+- **Tutor moves:** added Earth Power, Shadow Claw

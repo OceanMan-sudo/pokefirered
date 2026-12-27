@@ -35,7 +35,7 @@ FiveIsland_WaterLabyrinth_Text_YouveComeBackForTheEgg::
 
 FiveIsland_WaterLabyrinth_Text_GladIMetSomeoneLikeYou::
     .string "I received that EGG while I was\n"
-    .string "traveling.\p"
+    .string "traveling in HOENN.\p"
     .string "I'm glad I met someone like you.$"
 
 FiveIsland_WaterLabyrinth_Text_CuteMonRemindsMeOfDaisy::

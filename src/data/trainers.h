@@ -232,15 +232,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_RSPsychicF),
     },
-    [TRAINER_RS_GENTLEMAN] = {
-        .trainerClass = TRAINER_CLASS_RS_GENTLEMAN,
+    [TRAINER_GENTLEMAN_SEBASTIAN] = {
+        .trainerClass = TRAINER_CLASS_GENTLEMAN,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_RICH,
-        .trainerPic = TRAINER_PIC_RS_GENTLEMAN,
-        .trainerName = _(""),
-        .items = {},
+        .trainerPic = TRAINER_PIC_GENTLEMAN,
+        .trainerName = _("SEBASTIAN"),
+        .items = {ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_RSGentleman),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_GentlemanSebastian),
     },
     [TRAINER_ELITE_FOUR_SIDNEY] = {
         .trainerClass = TRAINER_CLASS_RS_ELITE_FOUR,

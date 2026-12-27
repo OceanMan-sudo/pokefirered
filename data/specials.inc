@@ -513,4 +513,5 @@ gSpecials::
 	def_special IsNightForEvents
 	def_special PlaySoloPokemonJump
 	def_special PlaySoloDodrioBerryPicking
+	def_special PartyHasBodyColor
 gSpecialsEnd::

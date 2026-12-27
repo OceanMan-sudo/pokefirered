@@ -97,6 +97,7 @@ Not found in the wild in FireRed.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -106,4 +107,4 @@ None.
 
 - **Level-up moves:** rebuilt; added Sky Attack; removed Future Sight
 - **TMs and HMs:** added HM05 Flash, TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM48 Skill Swap
-- **Tutor moves:** added Icy Wind, Iron Head, Tailwind, Trick; removed Thunder Wave
+- **Tutor moves:** added Earth Power, Icy Wind, Iron Head, Tailwind, Trick; removed Thunder Wave

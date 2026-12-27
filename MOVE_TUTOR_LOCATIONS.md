@@ -33,6 +33,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Power Gem | The Strange Cave HIKER, once (`FLAG_TUTOR_POWER_GEM`; 19 December): offered right after he is carried out of Strange Cave B4F (Route 21 South), then at the Cinnabar POKéMON CENTER if it wasn't taught + prize room (2,000 COINS) | — | — |
 | Scorch Sand | Route 19, beach SWIMMER at (9, 12): beat all seven Route 19 trainers, then she teaches it once (`FLAG_TUTOR_SCORCH_SAND`; 19 December) + prize room (2,000 COINS) | — | — |
 | Iron Head | Four Island, House 1 FAT MAN at (8, 3): show the two a WALREIN, then he teaches it once (`FLAG_TUTOR_IRON_HEAD`; 27 December) + prize room (2,000 COINS) | — | — |
+| Earth Power | Five Island, Memorial Pillar man at (8, 44): leave a LEMONADE on TECTONIX's grave, then he teaches it once (`FLAG_TUTOR_EARTH_POWER`; 27 December) + prize room (2,000 COINS) | — | — |
 | Frenzy Plant | Two Island, Cape Brink, any number of times (22 December; VENUSAUR in the lead at max friendship) | Frenzy Plant | Two Island, Cape Brink |
 | Blast Burn | Two Island, Cape Brink, any number of times (22 December; CHARIZARD in the lead at max friendship) | Blast Burn | Two Island, Cape Brink |
 | Hydro Cannon | Two Island, Cape Brink, any number of times (22 December; BLASTOISE in the lead at max friendship) | Hydro Cannon | Two Island, Cape Brink |

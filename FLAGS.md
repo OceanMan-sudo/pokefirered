@@ -2,12 +2,28 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x13A` and up (0x135 to 0x139 taken 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409C` and up (0x409B is `VAR_BIRCH_STARTER` since 27 December). 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x14A` and up (0x135 to 0x149 taken 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409C` and up (0x409B is `VAR_BIRCH_STARTER` since 27 December). 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x13A | `FLAG_TUTOR_EARTH_POWER` (was `FLAG_0x13A`) | the Memorial Pillar man has taught EARTH POWER; unlocks it at the Game Corner prize room (27 December) |
+| 0x13B | `FLAG_FOUND_LOST_POCKET_WATCH` (was `FLAG_0x13B`) | LOST CAVE Room 11: the pocket watch was picked up (hides it) (27 December) |
+| 0x13C | `FLAG_FOUND_LOST_BUG_NET` (was `FLAG_0x13C`) | LOST CAVE Room 12: the bug net was picked up (hides it) (27 December) |
+| 0x13D | `FLAG_FOUND_LOST_PHOTO` (was `FLAG_0x13D`) | LOST CAVE Room 13: the old photo was picked up (hides it) (27 December) |
+| 0x13E | `FLAG_FOUND_LOST_RECIPE_BOOK` (was `FLAG_0x13E`) | LOST CAVE Room 14: the recipe book was picked up (hides it) (27 December) |
+| 0x13F | `FLAG_RETURNED_LOST_POCKET_WATCH` (was `FLAG_0x13F`) | Five Island OLD WOMAN has the pocket watch back (27 December) |
+| 0x140 | `FLAG_RETURNED_LOST_BUG_NET` (was `FLAG_0x140`) | Five Island LITTLE BOY has the bug net back (27 December) |
+| 0x141 | `FLAG_RETURNED_LOST_PHOTO` (was `FLAG_0x141`) | RESORT GORGEOUS BALDING MAN has the old photo back (27 December) |
+| 0x142 | `FLAG_RETURNED_LOST_RECIPE_BOOK` (was `FLAG_0x142`) | Five Island POKeMON CENTER assistant has the recipe book back (27 December) |
+| 0x143 | `FLAG_HIDE_LOST_CAVE_DUSCLOPS` (was `FLAG_0x143`) | LOST CAVE Room 15 DUSCLOPS was beaten, caught or run from (27 December) |
+| 0x144 | `FLAG_EVIOLITE_LEFT_IN_LOST_CAVE` (was `FLAG_0x144`) | the EVIOLITE did not fit in the Bag and lies in LOST CAVE Room 15 (27 December) |
+| 0x145 | `FLAG_GOT_BIRD_BROTHERS_STICK` (was `FLAG_0x145`) | the BIRD BROTHERS gave the STICK (27 December) |
+| 0x146 | `FLAG_PAINTER_DAISY_SAW_RED` (was `FLAG_0x146`) | PAINTER DAISY was shown a red POKeMON (27 December) |
+| 0x147 | `FLAG_PAINTER_CELINA_SAW_WHITE` (was `FLAG_0x147`) | PAINTER CELINA was shown a white POKeMON (27 December) |
+| 0x148 | `FLAG_PAINTER_RAYNA_SAW_BLUE` (was `FLAG_0x148`) | PAINTER RAYNA was shown a blue POKeMON (27 December) |
+| 0x149 | `FLAG_GOT_PAINTERS_KECLEON` (was `FLAG_0x149`) | the PAINTERS gave the KECLEON (27 December) |
 | 0x126 | `FLAG_MET_STEVEN` (was `FLAG_0x126`) | Pewter Museum 2F STEVEN has introduced himself (25 December) |
 | 0x127 | `FLAG_SHOWED_STEVEN_DEOXYS` (was `FLAG_0x127`) | STEVEN has seen DEOXYS; he changes its FORME from then on (25 December) |
 | 0x128 | `FLAG_GOT_BELDUM_FROM_STEVEN` (was `FLAG_0x128`) | STEVEN gave the BELDUM (25 December) |

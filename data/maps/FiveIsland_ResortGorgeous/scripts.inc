@@ -1,6 +1,7 @@
 .equ LOCALID_SELPHY, 8
 
 FiveIsland_ResortGorgeous_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FiveIsland_ResortGorgeous_OnTransition
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, FiveIsland_ResortGorgeous_OnWarp
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, FiveIsland_ResortGorgeous_OnFrame
 	.byte 0
@@ -43,4 +44,161 @@ FiveIsland_ResortGorgeous_Movement_SelphyEnterHome::
 
 FiveIsland_ResortGorgeous_EventScript_SelphysHouseSign::
 	msgbox FiveIsland_ResortGorgeous_Text_SelphysHouse, MSGBOX_SIGN
+	end
+
+@ LOST CAVE's lost belongings (data/scripts/lost_cave_quest.inc)
+FiveIsland_ResortGorgeous_EventScript_BaldingMan::
+	lock
+	faceplayer
+	goto_if_set FLAG_RETURNED_LOST_PHOTO, FiveIsland_ResortGorgeous_EventScript_BaldingManLater
+	msgbox FiveIsland_ResortGorgeous_Text_BaldingManLost
+	goto_if_set FLAG_FOUND_LOST_PHOTO, FiveIsland_ResortGorgeous_EventScript_BaldingManGiveBack
+	release
+	end
+
+FiveIsland_ResortGorgeous_EventScript_BaldingManGiveBack::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playse SE_PIN
+	msgbox LostCaveQuest_Text_GaveBackPhoto
+	call EventScript_RestorePrevTextColor
+	setflag FLAG_RETURNED_LOST_PHOTO
+	msgbox FiveIsland_ResortGorgeous_Text_BaldingManThanks
+	call LostCaveQuest_EventScript_CheckAllReturned
+	release
+	end
+
+FiveIsland_ResortGorgeous_EventScript_BaldingManLater::
+	msgbox FiveIsland_ResortGorgeous_Text_BaldingManLater
+	release
+	end
+
+@ The PAINTERS each want to see a POKeMON of one colour (owner, 27 December 2026); the last one satisfied gives a KECLEON.
+@ Reached from their scripts in data/scripts/trainers.inc, once beaten.
+FiveIsland_ResortGorgeous_EventScript_DaisyPaint::
+	goto_if_set FLAG_PAINTER_DAISY_SAW_RED, FiveIsland_ResortGorgeous_EventScript_DaisyAlreadySaw
+	msgbox FiveIsland_ResortGorgeous_Text_DaisyWantsColor
+	setvar VAR_0x8005, BODY_COLOR_RED
+	specialvar VAR_RESULT, PartyHasBodyColor
+	goto_if_eq VAR_RESULT, FALSE, FiveIsland_ResortGorgeous_EventScript_PaintEnd
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox FiveIsland_ResortGorgeous_Text_ShowedPainterMon
+	closemessage
+	playmoncry VAR_0x8006, CRY_MODE_NORMAL
+	waitmoncry
+	call EventScript_RestorePrevTextColor
+	setflag FLAG_PAINTER_DAISY_SAW_RED
+	msgbox FiveIsland_ResortGorgeous_Text_DaisySawColor
+	call FiveIsland_ResortGorgeous_EventScript_TryGiveKecleon
+	release
+	end
+
+FiveIsland_ResortGorgeous_EventScript_DaisyAlreadySaw::
+	call FiveIsland_ResortGorgeous_EventScript_TryGiveKecleon
+	goto_if_set FLAG_GOT_PAINTERS_KECLEON, FiveIsland_ResortGorgeous_EventScript_PaintEnd
+	msgbox FiveIsland_ResortGorgeous_Text_DaisyPostBattle
+	release
+	end
+
+FiveIsland_ResortGorgeous_EventScript_CelinaPaint::
+	goto_if_set FLAG_PAINTER_CELINA_SAW_WHITE, FiveIsland_ResortGorgeous_EventScript_CelinaAlreadySaw
+	msgbox FiveIsland_ResortGorgeous_Text_CelinaWantsColor
+	setvar VAR_0x8005, BODY_COLOR_WHITE
+	specialvar VAR_RESULT, PartyHasBodyColor
+	goto_if_eq VAR_RESULT, FALSE, FiveIsland_ResortGorgeous_EventScript_PaintEnd
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox FiveIsland_ResortGorgeous_Text_ShowedPainterMon
+	closemessage
+	playmoncry VAR_0x8006, CRY_MODE_NORMAL
+	waitmoncry
+	call EventScript_RestorePrevTextColor
+	setflag FLAG_PAINTER_CELINA_SAW_WHITE
+	msgbox FiveIsland_ResortGorgeous_Text_CelinaSawColor
+	call FiveIsland_ResortGorgeous_EventScript_TryGiveKecleon
+	release
+	end
+
+FiveIsland_ResortGorgeous_EventScript_CelinaAlreadySaw::
+	call FiveIsland_ResortGorgeous_EventScript_TryGiveKecleon
+	goto_if_set FLAG_GOT_PAINTERS_KECLEON, FiveIsland_ResortGorgeous_EventScript_PaintEnd
+	msgbox FiveIsland_ResortGorgeous_Text_CelinaPostBattle
+	release
+	end
+
+FiveIsland_ResortGorgeous_EventScript_RaynaPaint::
+	goto_if_set FLAG_PAINTER_RAYNA_SAW_BLUE, FiveIsland_ResortGorgeous_EventScript_RaynaAlreadySaw
+	msgbox FiveIsland_ResortGorgeous_Text_RaynaWantsColor
+	setvar VAR_0x8005, BODY_COLOR_BLUE
+	specialvar VAR_RESULT, PartyHasBodyColor
+	goto_if_eq VAR_RESULT, FALSE, FiveIsland_ResortGorgeous_EventScript_PaintEnd
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox FiveIsland_ResortGorgeous_Text_ShowedPainterMon
+	closemessage
+	playmoncry VAR_0x8006, CRY_MODE_NORMAL
+	waitmoncry
+	call EventScript_RestorePrevTextColor
+	setflag FLAG_PAINTER_RAYNA_SAW_BLUE
+	msgbox FiveIsland_ResortGorgeous_Text_RaynaSawColor
+	call FiveIsland_ResortGorgeous_EventScript_TryGiveKecleon
+	release
+	end
+
+FiveIsland_ResortGorgeous_EventScript_RaynaAlreadySaw::
+	call FiveIsland_ResortGorgeous_EventScript_TryGiveKecleon
+	goto_if_set FLAG_GOT_PAINTERS_KECLEON, FiveIsland_ResortGorgeous_EventScript_PaintEnd
+	msgbox FiveIsland_ResortGorgeous_Text_RaynaPostBattle
+	release
+	end
+
+FiveIsland_ResortGorgeous_EventScript_PaintEnd::
+	release
+	end
+
+FiveIsland_ResortGorgeous_EventScript_TryGiveKecleon::
+	goto_if_unset FLAG_PAINTER_DAISY_SAW_RED, EventScript_Return
+	goto_if_unset FLAG_PAINTER_CELINA_SAW_WHITE, EventScript_Return
+	goto_if_unset FLAG_PAINTER_RAYNA_SAW_BLUE, EventScript_Return
+	msgbox FiveIsland_ResortGorgeous_Text_UsedEveryColor
+	setvar VAR_TEMP_1, SPECIES_KECLEON
+	givemon SPECIES_KECLEON, 45
+	goto_if_eq VAR_RESULT, 0, FiveIsland_ResortGorgeous_EventScript_KecleonToParty
+	goto_if_eq VAR_RESULT, 1, FiveIsland_ResortGorgeous_EventScript_KecleonToPC
+	goto EventScript_NoMoreRoomForPokemon
+	end
+
+FiveIsland_ResortGorgeous_EventScript_KecleonToParty::
+	call FiveIsland_ResortGorgeous_EventScript_ReceiveKecleon
+	goto_if_eq VAR_RESULT, NO, EventScript_Return
+	call EventScript_GetGiftMonPartySlot
+	call EventScript_ChangePokemonNickname
+	return
+
+FiveIsland_ResortGorgeous_EventScript_KecleonToPC::
+	call FiveIsland_ResortGorgeous_EventScript_ReceiveKecleon
+	call_if_eq VAR_RESULT, YES, EventScript_NameReceivedBoxMon
+	call EventScript_TransferredToPC @ names the species in VAR_TEMP_1
+	return
+
+FiveIsland_ResortGorgeous_EventScript_ReceiveKecleon::
+	setflag FLAG_GOT_PAINTERS_KECLEON
+	bufferspeciesname STR_VAR_1, SPECIES_KECLEON @ for the nickname question
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	message FiveIsland_ResortGorgeous_Text_ReceivedKecleon
+	waitmessage
+	playfanfare MUS_OBTAIN_KEY_ITEM
+	waitfanfare
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	return
+
+@ SELPHY's butler asks for help until she is rescued; afterwards he is in the house
+FiveIsland_ResortGorgeous_OnTransition::
+	call_if_defeated TRAINER_LADY_SELPHY, FiveIsland_ResortGorgeous_EventScript_ButlerInside
+	end
+
+FiveIsland_ResortGorgeous_EventScript_ButlerInside::
+	setflag FLAG_TEMP_1
+	clearflag FLAG_HIDE_SELPHYS_BUTLER
+	return
+
+FiveIsland_ResortGorgeous_EventScript_Butler::
+	msgbox FiveIsland_ResortGorgeous_Text_ButlerFindSelphy, MSGBOX_NPC
 	end

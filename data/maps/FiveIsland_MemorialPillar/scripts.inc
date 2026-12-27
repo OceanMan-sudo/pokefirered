@@ -20,8 +20,43 @@ FiveIsland_MemorialPillar_EventScript_MemorialMan::
 	end
 
 FiveIsland_MemorialPillar_EventScript_AlreadyGotTM42::
+	goto_if_set FLAG_TUTOR_EARTH_POWER, FiveIsland_MemorialPillar_EventScript_EarthPowerDone
 	msgbox FiveIsland_MemorialPillar_Text_ScrubScrubTectonix
+	closemessage
+	applymovement LOCALID_MEMORIAL_MAN, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox FiveIsland_MemorialPillar_Text_OfferEarthPowerAgain, MSGBOX_YESNO
+	goto FiveIsland_MemorialPillar_EventScript_ChooseEarthPower
+	end
+
+FiveIsland_MemorialPillar_EventScript_EarthPowerDone::
+	msgbox FiveIsland_MemorialPillar_Text_ScrubScrubTectonix
+	msgbox FiveIsland_MemorialPillar_Text_TectonixRumbling
 	release
+	end
+
+@ EARTH POWER, TECTONIX's favourite move (owner, 27 December 2026). Taught once, then sold at the Game Corner.
+FiveIsland_MemorialPillar_EventScript_ChooseEarthPower::
+	goto_if_eq VAR_RESULT, NO, FiveIsland_MemorialPillar_EventScript_EarthPowerDeclined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, FiveIsland_MemorialPillar_EventScript_EarthPowerDeclined
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox FiveIsland_MemorialPillar_Text_EarthPowerWhichMon
+	setvar VAR_0x8005, MOVETUTOR_EARTH_POWER
+	special ChooseMonForMoveTutor @ not EventScript_ChooseMoveTutorMon: from the grave nobody is selected, so its faceplayer would turn the wrong person
+	waitstate
+	lockall
+	goto_if_eq VAR_RESULT, FALSE, FiveIsland_MemorialPillar_EventScript_EarthPowerDeclined
+	setflag FLAG_TUTOR_EARTH_POWER
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox FiveIsland_MemorialPillar_Text_TectonixRumbling
+	releaseall
+	end
+
+FiveIsland_MemorialPillar_EventScript_EarthPowerDeclined::
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox FiveIsland_MemorialPillar_Text_EarthPowerDeclined
+	releaseall
 	end
 
 @ TM42 FACADE moved to the Route 8 farmhouse (6 December): the man no longer gives a reward. A save that
@@ -53,25 +88,37 @@ FiveIsland_MemorialPillar_EventScript_PlaceLemonade::
 	removeitem ITEM_LEMONADE
 	msgbox FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade
 	closemessage
+	playse SE_PIN
+	applymovement LOCALID_MEMORIAL_MAN, Common_Movement_ExclamationMark
+	waitmovement 0
+	delay 30
 	applymovement LOCALID_MEMORIAL_MAN, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
-	delay 45
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
+	setflag FLAG_GOT_TM42_AT_MEMORIAL_PILLAR @ now means: the LEMONADE was placed
 	textcolor NPC_TEXT_COLOR_MALE
-	msgbox FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis
-	call FiveIsland_MemorialPillar_EventScript_ReceivedTM42
-	releaseall
+	msgbox FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis, MSGBOX_YESNO
+	goto FiveIsland_MemorialPillar_EventScript_ChooseEarthPower
 	end
-
-FiveIsland_MemorialPillar_EventScript_ReceivedTM42::
-	msgbox FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo
-	applymovement LOCALID_MEMORIAL_MAN, Common_Movement_WalkInPlaceFasterUp
-	waitmovement 0
-	setflag FLAG_GOT_TM42_AT_MEMORIAL_PILLAR
-	return
 
 FiveIsland_MemorialPillar_EventScript_MemorialLemonadeAlreadyPlaced::
 	msgbox FiveIsland_MemorialPillar_Text_HereLiesTectonix
 	releaseall
 	end
+
+@ The BIRD BROTHERS' family treasure (owner, 27 December 2026): any of the three gives it once all are beaten.
+@ Called from their scripts in data/scripts/trainers.inc.
+FiveIsland_MemorialPillar_EventScript_TryGiveStick::
+	goto_if_set FLAG_GOT_BIRD_BROTHERS_STICK, EventScript_Return
+	goto_if_not_defeated TRAINER_BIRD_KEEPER_MILO, EventScript_Return
+	goto_if_not_defeated TRAINER_BIRD_KEEPER_CHAZ, EventScript_Return
+	goto_if_not_defeated TRAINER_BIRD_KEEPER_HAROLD, EventScript_Return
+	msgbox FiveIsland_MemorialPillar_Text_BirdBrothersStickIntro
+	giveitem ITEM_STICK
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_BIRD_BROTHERS_STICK
+	closemessage
+	delay 60
+	msgbox FiveIsland_MemorialPillar_Text_BirdBrothersStickAfter
+	return

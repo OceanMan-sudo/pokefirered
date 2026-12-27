@@ -82,6 +82,7 @@ Not found in the wild in FireRed. Evolve Trapinch.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -91,4 +92,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Scorch Sand
 - **TMs and HMs:** added TM02 Dragon Claw, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Scorch Sand, Tailwind
+- **Tutor moves:** added Earth Power, Scorch Sand, Tailwind

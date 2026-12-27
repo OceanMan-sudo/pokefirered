@@ -88,6 +88,7 @@ Not found in the wild in FireRed. Evolve Ivysaur.
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 | Frenzy Plant | Grass | Special | 200 | 90 | Two Island, Cape Brink |
 
 ## Egg moves
@@ -99,4 +100,4 @@ See the first stage of its family.
 - **Abilities:** Overgrow → Overgrow or Chlorophyll
 - **Level-up moves:** rebuilt; added Magical Leaf, Sludge, Giga Drain, Sunny Day, Weather Ball, Sludge Bomb, Leaf Storm
 - **TMs and HMs:** added TM16 Light Screen, TM21 Poison Jab, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Seed Bomb
+- **Tutor moves:** added Earth Power, Seed Bomb

@@ -97,6 +97,7 @@
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -108,4 +109,4 @@ See the first stage of its family.
 - **Abilities:** Oblivious → Thick Fat or Snow Cloak
 - **Level-up moves:** rebuilt; added Tackle, Earth Power, Curse, Mud Sport, Mud-Slap, Ice Shard, Bulldoze, Ice Ball, Thrash, Icicle Crash, Earthquake; removed Fury Attack, Horn Attack
 - **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind
+- **Tutor moves:** added Earth Power, Icy Wind

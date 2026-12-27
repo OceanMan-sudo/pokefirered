@@ -21,3 +21,29 @@ FiveIsland_PokemonCenter_1F_EventScript_Chef::
 FiveIsland_PokemonCenter_1F_EventScript_CooltrainerF::
 	msgbox FiveIsland_PokemonCenter_1F_Text_YoureOnQuestToCatchEveryMon, MSGBOX_NPC
 	end
+
+@ LOST CAVE's lost belongings (data/scripts/lost_cave_quest.inc)
+FiveIsland_PokemonCenter_1F_EventScript_Assistant::
+	lock
+	faceplayer
+	goto_if_set FLAG_RETURNED_LOST_RECIPE_BOOK, FiveIsland_PokemonCenter_1F_EventScript_AssistantLater
+	msgbox FiveIsland_PokemonCenter_1F_Text_AssistantLost
+	goto_if_set FLAG_FOUND_LOST_RECIPE_BOOK, FiveIsland_PokemonCenter_1F_EventScript_AssistantGiveBack
+	release
+	end
+
+FiveIsland_PokemonCenter_1F_EventScript_AssistantGiveBack::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playse SE_PIN
+	msgbox LostCaveQuest_Text_GaveBackRecipeBook
+	call EventScript_RestorePrevTextColor
+	setflag FLAG_RETURNED_LOST_RECIPE_BOOK
+	msgbox FiveIsland_PokemonCenter_1F_Text_AssistantThanks
+	call LostCaveQuest_EventScript_CheckAllReturned
+	release
+	end
+
+FiveIsland_PokemonCenter_1F_EventScript_AssistantLater::
+	msgbox FiveIsland_PokemonCenter_1F_Text_AssistantLater
+	release
+	end

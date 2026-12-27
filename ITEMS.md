@@ -22,6 +22,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | FAIRY FEATHER | Celadon City Game Corner Prize Room (Game Corner prize) |
 | FLAME ORB | Cinnabar Island Battle House (given or found (script)) |
 | TOXIC ORB | Safari Zone West (item ball) |
+| EVIOLITE | Five Island Lost Cave Room 15 (given or found (script)) |
 | BRIGHTPOWDER | Saffron City Battle House (given or found (script)) |
 | WHITE HERB | Celadon City Department Store 5F (shop) |
 | MACHO BRACE | Celadon City Vitamin House (given or found (script)); Viridian City Gym (hidden) |
@@ -68,7 +69,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | LUCKY PUNCH | Seven Island Sevault Canyon House (item ball) |
 | METAL POWDER | Pokemon Mansion B1F (item ball) |
 | THICK CLUB | Victory Road 2F (item ball) |
-| STICK | **nowhere yet** |
+| STICK | Five Island Memorial Pillar (given or found (script)) |
 
 ## TMs
 

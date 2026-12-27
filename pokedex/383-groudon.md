@@ -102,6 +102,7 @@ Not found in the wild in FireRed.
 | Power Gem | Rock | Special | 80 | 100 | Route 21 South, Strange Cave HIKER (after his rescue; later at the Cinnabar POKéMON CENTER); Celadon Game Corner prize room (coins, after the tutor) |
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -111,4 +112,4 @@ None.
 
 - **Level-up moves:** rebuilt; added Scorch Sand
 - **TMs and HMs:** added TM01 Focus Punch, TM20 Thunder Wave, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Fire Punch, Focus Blast, Iron Head, Power Gem, Scorch Sand, Shadow Claw, Thunderpunch; removed Thunder Wave
+- **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Iron Head, Power Gem, Scorch Sand, Shadow Claw, Thunderpunch; removed Thunder Wave

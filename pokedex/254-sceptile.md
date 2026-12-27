@@ -95,6 +95,7 @@ Not found in the wild in FireRed. Evolve Grovyle.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -106,4 +107,4 @@ See the first stage of its family.
 - **Abilities:** Overgrow → Overgrow or Lightningrod
 - **Level-up moves:** rebuilt; added Dragon Pulse, Leaf Storm
 - **TMs and HMs:** added TM43 Bulldoze, TM46 Thief, TM48 X Scissor; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Focus Blast, Seed Bomb, Thunderpunch
+- **Tutor moves:** added Earth Power, Focus Blast, Seed Bomb, Thunderpunch

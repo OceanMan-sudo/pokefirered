@@ -66,3 +66,16 @@ FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun::
     .string "Please, I beg you to bring joy\n"
     .string "to Lady SELPHY.$"
 
+FiveIsland_ResortGorgeous_House_Text_ButlerShallWe::
+    .string "You brought Lady SELPHY home. I am\n"
+    .string "in your debt.\p"
+    .string "But a butler must know who keeps\n"
+    .string "his lady's company.\p"
+    .string "Shall we?$"
+
+FiveIsland_ResortGorgeous_House_Text_ButlerDefeat::
+    .string "Impeccable.$"
+
+FiveIsland_ResortGorgeous_House_Text_ButlerPostBattle::
+    .string "Dinner is at seven.\p"
+    .string "You would be most welcome.$"

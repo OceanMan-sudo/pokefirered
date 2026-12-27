@@ -26,7 +26,7 @@
 #define TRAINER_BUG_MANIAC                        21
 #define TRAINER_RS_PSYCHIC_M                      22
 #define TRAINER_RS_PSYCHIC_F                      23
-#define TRAINER_RS_GENTLEMAN                      24
+#define TRAINER_GENTLEMAN_SEBASTIAN               24 // SELPHY's butler, RESORT GORGEOUS, 27 December 2026 (was the unused TRAINER_RS_GENTLEMAN)
 #define TRAINER_ELITE_FOUR_SIDNEY                 25
 #define TRAINER_ELITE_FOUR_PHOEBE                 26
 #define TRAINER_LEADER_ROXANNE                    27

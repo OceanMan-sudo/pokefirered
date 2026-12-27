@@ -2522,6 +2522,19 @@ bool8 IsBoostedBySheerForce(u8 ability, u16 move)
     return FALSE;
 }
 
+// Whether the species has an evolution in this game (for the EVIOLITE)
+static bool8 CanSpeciesEvolve(u16 species)
+{
+    s32 i;
+
+    for (i = 0; i < EVOS_PER_MON; i++)
+    {
+        if (gEvolutionTable[species][i].method != 0)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *defender, u32 move, u16 sideStatus, u16 powerOverride, u8 typeOverride, u8 battlerIdAtk, u8 battlerIdDef)
 {
     u32 i;
@@ -2643,6 +2656,11 @@ for (i = 0; i < ARRAY_COUNT(sHoldEffectToType); i++)
         spAttack = (150 * spAttack) / 100;
     if (defenderHoldEffect == HOLD_EFFECT_ASSAULT_VEST)
         spDefense = (150 * spDefense) / 100;
+    if (defenderHoldEffect == HOLD_EFFECT_EVIOLITE && CanSpeciesEvolve(defender->species))
+    {
+        defense = (150 * defense) / 100;
+        spDefense = (150 * spDefense) / 100;
+    }
     if (attackerHoldEffect == HOLD_EFFECT_LIFE_ORB)
         gBattleMovePower = (130 * gBattleMovePower) / 100;
     if (attackerHoldEffect == HOLD_EFFECT_MUSCLE_BAND && IS_MOVE_PHYSICAL(move))

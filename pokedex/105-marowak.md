@@ -109,6 +109,7 @@
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -121,4 +122,4 @@ See the first stage of its family.
 - **Abilities:** Rock Head or Lightningrod → Rock Head or Battle Armor
 - **Level-up moves:** rebuilt; added Outrage, Shadow Punch, Endeavor, Shadow Ball
 - **TMs and HMs:** added TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Icy Wind, Iron Head, Scorch Sand, Thunderpunch
+- **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Icy Wind, Iron Head, Scorch Sand, Thunderpunch

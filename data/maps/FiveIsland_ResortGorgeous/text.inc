@@ -91,3 +91,69 @@ FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
 FiveIsland_ResortGorgeous_Text_SelphysHouse::
     .string "SELPHY'S HOUSE$"
 
+FiveIsland_ResortGorgeous_Text_BaldingManLost::
+    .string "I proposed to my wife in LOST CAVE.\p"
+    .string "We got lost for six hours. She\n"
+    .string "still said yes!\p"
+    .string "But I dropped our photo in there.$"
+
+FiveIsland_ResortGorgeous_Text_BaldingManThanks::
+    .string "Look how young we were!\p"
+    .string "…Who's that standing behind us?$"
+
+FiveIsland_ResortGorgeous_Text_BaldingManLater::
+    .string "My wife says we were alone in that\n"
+    .string "cave.\p"
+    .string "We hung the photo in the hallway.\n"
+    .string "It's facing the wall.$"
+
+FiveIsland_ResortGorgeous_Text_DaisyWantsColor::
+    .string "I need red! Fiery, furious red!\p"
+    .string "Show me a red POKéMON!$"
+
+FiveIsland_ResortGorgeous_Text_DaisySawColor::
+    .string "YES! THAT red!\p"
+    .string "Hold still! …All right, you can\n"
+    .string "breathe.$"
+
+FiveIsland_ResortGorgeous_Text_CelinaWantsColor::
+    .string "A blank canvas scares me.\p"
+    .string "Show me a white POKéMON, so I can\n"
+    .string "make friends with it.$"
+
+FiveIsland_ResortGorgeous_Text_CelinaSawColor::
+    .string "So white, and so calm…\p"
+    .string "The canvas doesn't scare me\n"
+    .string "anymore.$"
+
+FiveIsland_ResortGorgeous_Text_RaynaWantsColor::
+    .string "The sea won't hold still.\p"
+    .string "Show me a blue POKéMON that will.$"
+
+FiveIsland_ResortGorgeous_Text_RaynaSawColor::
+    .string "Blue, and it holds a pose!\p"
+    .string "The sea could learn from this one.$"
+
+FiveIsland_ResortGorgeous_Text_ShowedPainterMon::
+    .string "{PLAYER} showed her {STR_VAR_1}.$"
+
+FiveIsland_ResortGorgeous_Text_UsedEveryColor::
+    .string "Red, white and blue… We used up\n"
+    .string "every color we had!\p"
+    .string "This little one kept changing to\n"
+    .string "match our paint.\p"
+    .string "It should go with you.$"
+
+FiveIsland_ResortGorgeous_Text_ReceivedKecleon::
+    .string "{PLAYER} received KECLEON!$"
+
+FiveIsland_ResortGorgeous_Text_ButlerFindSelphy::
+    .string "Pardon me. I am SEBASTIAN, butler\n"
+    .string "to Lady SELPHY.\p"
+    .string "She declared herself bored and\n"
+    .string "strolled off to LOST CAVE.\p"
+    .string "That was hours ago.\p"
+    .string "I have gone in after her three\n"
+    .string "times. Each time, I walked right\l"
+    .string "back out the entrance.\p"
+    .string "I beg you, please find her!$"

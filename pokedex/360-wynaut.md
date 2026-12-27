@@ -25,7 +25,7 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Egg gift: Five Island Water Labyrinth
 
 ## Level-up moves
 
