@@ -8,7 +8,7 @@
 
 - **One island at a time** (owner, 27 December). **Start here, in a new chat: examine the ONE ISLAND event together**, before Four Island. Claude's reading: the event after the Champion, where CELIO asks for the RUBY (Mt. Ember's Ruby Path, two Rockets) and later the SAPPHIRE, which gives the RAINBOW PASS and opens Islands 4-7. Walk him through it step by step first (scenes, lines, trainers, what it unlocks); change nothing until he decides.
 - **One Island is built** (27 December, [notes](2026-12-27_one_island_postgame.md)). His levels there: Rockets 49 (late 40s, so they don't overshadow the ELITE FOUR), wild 45-50. That replaces Claude's 56-62 trainer proposal below as the guide until he says otherwise.
-- **Four Island is next, in a new chat, with a bigger change than the rest so far** (owner; idea not told yet).
+- **Four Island is next, in a new chat, with a bigger change than the rest so far** (owner): the Day Care becomes PROFESSOR BIRCH's remote lab ([plan](2026-12-27_four_island_birch.md), not built).
 - Levels, HOENN themes and who drafts the teams are still unanswered.
 
 ## Order
