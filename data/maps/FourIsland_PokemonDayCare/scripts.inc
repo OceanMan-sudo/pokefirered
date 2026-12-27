@@ -258,9 +258,7 @@ FourIsland_PokemonDayCare_Text_OldMan::
 	.string "PROF. BIRCH needed room for a lab,\n"
 	.string "so now we help him look after the\l"
 	.string "POKéMON he studies.\p"
-	.string "Old habits, eh?\p"
-	.string "If you left any POKéMON with us,\n"
-	.string "the DAY CARE on ROUTE 5 has them.$"
+	.string "Old habits, eh?$"
 
 FourIsland_PokemonDayCare_Text_OldWoman::
 	.string "The little ones in the yard came\n"

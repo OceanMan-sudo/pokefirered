@@ -20,7 +20,7 @@ Status: **all built 27 December, waiting for the owner's test.** BRENDAN and MAY
 ## Lab (approved and built 27 December, checked in an emulator)
 - Same map as the old Day Care (`FourIsland_PokemonDayCare`: the name stays), now 11x11 with OAK's lab tiles and OAK's lab music. Edit it freely in Porymap.
 - BIRCH (6, 3) offers TREECKO, TORCHIC or MUDKIP at level 5 from the table; goes to the PC if the party is full. `VAR_BIRCH_STARTER` (0x409B): 0 not offered, 1 offered, 2 TREECKO, 3 TORCHIC, 4 MUDKIP. **Use it for BRENDAN's and MAY's teams.** The other two balls stay on the table.
-- The Day Care couple lives in the lab (owner's idea) and helps with the POKéMON; the old man says POKéMON left with them are at the ROUTE 5 DAY CARE.
+- The Day Care couple lives in the lab (owner's idea) and helps with the POKéMON. They stand together facing down (owner); the old man's line about ROUTE 5 was removed (owner, 27 December).
 - Computer and two posters have short lines (Claude's).
 - Four Island POKéMON CENTER: "He set up a remote lab where the DAY CARE used to be."
 
