@@ -6,6 +6,9 @@
 - **Seafoam Resort:** leave it alone for now.
 - **Outdated hints and other loose ends:** a full audit of the game later, not now.
 
+- **One island at a time** (owner, 27 December). **Start here, in a new chat: examine the ONE ISLAND event together**, before Four Island. Claude's reading: the event after the Champion, where CELIO asks for the RUBY (Mt. Ember's Ruby Path, two Rockets) and later the SAPPHIRE, which gives the RAINBOW PASS and opens Islands 4-7. Walk him through it step by step first (scenes, lines, trainers, what it unlocks); change nothing until he decides.
+- Levels, HOENN themes and who drafts the teams are still unanswered.
+
 ## Order
 1. Islands 4-7 clean-up (this page).
 2. Every POKéMON available in a single playthrough.
