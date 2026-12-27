@@ -1,6 +1,6 @@
 # Four Island: PROFESSOR BIRCH's remote lab (27 December 2026)
 
-Status: **yard, sign and rival's lines built (27 December, waiting for the owner's test). Lab room and BIRCH's lines are drafts waiting for his approval.**
+Status: **all built 27 December, waiting for the owner's test.** BRENDAN and MAY come later.
 
 ## Owner's decisions
 - The Four Island Day Care goes; BIRCH's remote lab replaces it, in the same building. BIRCH explains that he visits the SEVII ISLANDS to study POKéMON and that his assistants are out assisting.
@@ -15,15 +15,16 @@ Status: **yard, sign and rival's lines built (27 December, waiting for the owner
 - The DAY-CARE MAN is gone, so the gate (16, 12-13) is open and the yard can be walked. POKéMON and EGGS left there are collected at Route 5 (same storage).
 - Colours: no clash. Each has its own exact palette: ZIGZAGOON special slot, LOTAD blue slot, SKITTY green slot. The only other green sprite on the map is the rival (8, 25), never on screen with the yard. **Don't add blue or green sprites near the yard.** No reflections in the ponds, like EXEGGCUTE.
 - Rival: new lines (`FourIsland_Text_RivalVisitedBirch`); he keeps the LORELEI hint. He is object 8 now (`LOCALID_RIVAL`).
-- BIRCH's overworld sprite is in (`OBJ_EVENT_GFX_PROF_BIRCH`, special slot), not placed yet.
+- BIRCH's overworld sprite is in (`OBJ_EVENT_GFX_PROF_BIRCH`, special slot).
 
-## Still to do once approved
-- Lab room: draft picture `dev_scripts/birch_lab/draft.png`, tiles `draft_11x11.bin` (11x11, gTileset_Building + gTileset_Lab, door mat at (5-7, 9)). The inside is still the old Day Care until then.
-- BIRCH and the starter gift (level 5 is Claude's proposal, like OAK's and STEVEN's gifts); save the choice in a variable for BRENDAN and MAY.
-- Four Island POKéMON CENTER 1F: replace the line about the DAY-CARE people finding EGGS.
-- DESIGN.md: Day Care only on Route 5.
+## Lab (approved and built 27 December, checked in an emulator)
+- Same map as the old Day Care (`FourIsland_PokemonDayCare`: the name stays), now 11x11 with OAK's lab tiles and OAK's lab music. Edit it freely in Porymap.
+- BIRCH (6, 3) offers TREECKO, TORCHIC or MUDKIP at level 5 from the table; goes to the PC if the party is full. `VAR_BIRCH_STARTER` (0x409B): 0 not offered, 1 offered, 2 TREECKO, 3 TORCHIC, 4 MUDKIP. **Use it for BRENDAN's and MAY's teams.** The other two balls stay on the table.
+- The Day Care couple lives in the lab (owner's idea) and helps with the POKéMON; the old man says POKéMON left with them are at the ROUTE 5 DAY CARE.
+- Computer and two posters have short lines (Claude's).
+- Four Island POKéMON CENTER: "He set up a remote lab where the DAY CARE used to be."
 
-## BIRCH's lines (second draft, 27 December, not approved)
+## BIRCH's lines (approved 27 December; the wording in the game is in the map's `scripts.inc`)
 Owner's changes to the first draft: a little more talk before the offer; don't say his assistants are raising the other two; say many HOENN trainers start their journey with these POKéMON.
 1. First talk: "Oh, hello there! Sorry about the mess. / I'm PROFESSOR BIRCH, from the HOENN region. / I come out to the SEVII ISLANDS now and then to study the POKéMON here. / Fieldwork beats sitting at a desk! / My assistants are out there right now, giving me a hand. / …Hold on. You're {PLAYER}, aren't you? / PROF. OAK told me all about you! The new CHAMPION, and still working on that POKéDEX! / He says you've got a real way with POKéMON. Coming from him, that's high praise! / You know, HOENN has all sorts of POKéMON you won't find in KANTO. / I brought a few of them along with me. See those three on the table? / Lots of trainers in HOENN start their journey with one of them. / I'd like you to have one, too. Go on, take your pick!"
 2. Choosing: "So, you like TREECKO, the GRASS-type POKéMON?" (TORCHIC FIRE, MUDKIP WATER) yes/no

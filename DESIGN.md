@@ -54,7 +54,7 @@ A save made before these settings existed starts with the cap on, trainer battle
 - A Pokémon at or above the cap can still battle. It gains no EXP, and Rare Candies have no effect on it.
 - It still earns EVs, and its stats update after the battle.
 - The Day Care stops at the cap in force when you pick the Pokémon up.
-- Breeding starts at the Route 5 Day Care: the man inside takes two Pokémon and the Day-Care Lady outside hands over Eggs. It shares its storage with the Four Island Day Care (post-game to be revisited).
+- Breeding starts at the Route 5 Day Care: the man inside takes two Pokémon and the Day-Care Lady outside hands over Eggs. The Four Island Day Care shared its storage and is now PROF. BIRCH's lab (27 December), so anything left there is collected at Route 5.
 - To change the numbers, edit `src/data/level_caps.h`.
 
 ## Battle mechanics

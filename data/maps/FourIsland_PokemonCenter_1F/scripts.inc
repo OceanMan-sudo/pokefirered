@@ -19,7 +19,7 @@ FourIsland_PokemonCenter_1F_EventScript_Man::
 	end
 
 FourIsland_PokemonCenter_1F_EventScript_Woman::
-	msgbox FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore, MSGBOX_NPC
+	msgbox FourIsland_PokemonCenter_1F_Text_BirchSetUpLab, MSGBOX_NPC
 	end
 
 FourIsland_PokemonCenter_1F_EventScript_Gentleman::

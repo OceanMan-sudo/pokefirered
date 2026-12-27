@@ -26,7 +26,7 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Gift: PROF. BIRCH's lab on Four Island, level 5 (choose one of the three)
 
 ## Level-up moves
 

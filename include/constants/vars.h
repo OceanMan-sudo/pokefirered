@@ -206,7 +206,7 @@
 #define VAR_SEAFOAM_ARTICUNO_COLD  0x4098  // Seafoam B4F: the freezing-air message on reaching ARTICUNO's platform has played (0-1)
 #define VAR_MT_EMBER_MOLTRES_HEAT  0x4099  // was VAR_0x4099: Mt. Ember summit, the scorching-air scene on reaching MOLTRES has played (0-1)
 #define VAR_DEOXYS_FORM            0x409A // was VAR_0x409A: DEOXYS_FORM_* of every DEOXYS in this save (STEVEN changes it)
-#define VAR_0x409B                 0x409B
+#define VAR_BIRCH_STARTER          0x409B // was VAR_0x409B: 0 not offered, 1 offered, 2 TREECKO, 3 TORCHIC, 4 MUDKIP (sets BRENDAN and MAY's teams later)
 #define VAR_0x409C                 0x409C
 #define VAR_0x409D                 0x409D
 #define VAR_0x409E                 0x409E

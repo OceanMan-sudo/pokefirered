@@ -30,13 +30,12 @@ FourIsland_PokemonCenter_1F_Text_RareIceMonsInCave::
     .string "We get a lot of visitors hoping to\n"
     .string "see that POKéMON.$"
 
-FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore::
-    .string "Oh? A POKéMON EGG?\n"
-    .string "…I have no idea.\p"
-    .string "…Oh, wait. The DAY-CARE people\n"
-    .string "in town were saying something.\p"
-    .string "They said that they'd found EGGS\n"
-    .string "before on their property.$"
+FourIsland_PokemonCenter_1F_Text_BirchSetUpLab::
+    .string "Have you met PROF. BIRCH?\p"
+    .string "He set up a remote lab where the\n"
+    .string "DAY CARE used to be.\p"
+    .string "He's always chasing POKéMON around\n"
+    .string "the yard!$"
 
 FourIsland_PokemonCenter_1F_Text_NewPokemonJournalHasntArrived::
     .string "What's this?\p"
