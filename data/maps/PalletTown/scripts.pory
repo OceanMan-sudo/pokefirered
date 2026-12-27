@@ -64,12 +64,29 @@ PalletTown_EventScript_OakRatingScene::
 	goto_if_unset FLAG_HIDE_BULBASAUR_BALL, PalletTown_EventScript_OakInvitesPlayerToLab
 	goto_if_unset FLAG_HIDE_SQUIRTLE_BALL, PalletTown_EventScript_OakInvitesPlayerToLab
 	goto_if_unset FLAG_HIDE_CHARMANDER_BALL, PalletTown_EventScript_OakInvitesPlayerToLab
-	goto PalletTown_EventScript_EndOakRatingScene
+	goto PalletTown_EventScript_OakMentionsCelio
 	end
 
 @ The last starter is still on his desk (see PalletTown_ProfessorOaksLab_EventScript_CheckLastStarter)
 PalletTown_EventScript_OakInvitesPlayerToLab::
 	msgbox PalletTown_Text_OakComeSeeMeAtLab
+	goto PalletTown_EventScript_OakMentionsCelio
+	end
+
+@ CELIO only until he asks for the gem; BILL only while he is home and still has the PORTABLE PC to give
+PalletTown_EventScript_OakMentionsCelio::
+	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 4, PalletTown_EventScript_OakMentionsOnlyBill
+	msgbox PalletTown_Text_OakCelioCalled
+	goto_if_lt VAR_MAP_SCENE_CINNABAR_ISLAND, 4, PalletTown_EventScript_EndOakRatingScene
+	goto_if_set FLAG_GOT_PORTABLE_PC, PalletTown_EventScript_EndOakRatingScene
+	msgbox PalletTown_Text_OakAndVisitBill
+	goto PalletTown_EventScript_EndOakRatingScene
+	end
+
+PalletTown_EventScript_OakMentionsOnlyBill::
+	goto_if_lt VAR_MAP_SCENE_CINNABAR_ISLAND, 4, PalletTown_EventScript_EndOakRatingScene
+	goto_if_set FLAG_GOT_PORTABLE_PC, PalletTown_EventScript_EndOakRatingScene
+	msgbox PalletTown_Text_OakVisitBill
 	goto PalletTown_EventScript_EndOakRatingScene
 	end
 
@@ -84,7 +101,7 @@ PalletTown_EventScript_EndOakRatingScene::
 
 PalletTown_EventScript_OakHonestEffort::
 	msgbox PalletTown_Text_CaughtXPuttingInHonestEffort
-	goto PalletTown_EventScript_EndOakRatingScene
+	goto PalletTown_EventScript_OakMentionsCelio
 	end
 
 PalletTown_EventScript_NotBeenToOneIslandYet::

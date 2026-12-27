@@ -1,8 +1,8 @@
 # OAK outside your house after the Champion
 
-Status: **idea approved by the owner 27 December 2026; wording below is a draft waiting for his OK. Not built.**
+Status: **approved and built 27 December 2026. The game compiles; not played yet, waiting for the owner's test.**
 
-Today: `PalletTown_EventScript_OakRatingScene` (`data/maps/PalletTown/scripts.pory`, text in `text.inc`), once per save after a Hall of Fame. It never mentions CELIO, and the version for a player who has not been to ONE ISLAND doesn't say CHAMPION.
+Before this: `PalletTown_EventScript_OakRatingScene` (`data/maps/PalletTown/scripts.pory`, text in `text.inc`), once per save after a Hall of Fame. It never mentions CELIO, and the version for a player who has not been to ONE ISLAND doesn't say CHAMPION.
 
 ## Plan
 - After the POKéDEX check (and the lab invitation, if it plays), OAK mentions CELIO, then BILL (owner's addition: visit BILL at his cottage, he may have something for you: the PORTABLE PC).
@@ -10,7 +10,9 @@ Today: `PalletTown_EventScript_OakRatingScene` (`data/maps/PalletTown/scripts.po
 - Not been to ONE ISLAND: only the CHAMPION greeting is added. No CELIO (not met yet) and no BILL (he is still waiting on CINNABAR).
 - A save that has already seen the scene won't replay it.
 
-## Draft lines
+- If CELIO has already asked for the gem, BILL's part opens with "Oh, and one more thing!" instead of "And".
+
+## Lines
 - CELIO: "Oh, and one more thing! / I had a call from CELIO, over on ONE ISLAND. / He was asking after you. Do drop in on him when you can."
 - BILL: "And pay BILL a visit at his cottage, north of CERULEAN CITY. / I hear he may have something for you!"
 - Not been to ONE ISLAND, opening: "OAK: Ah, {PLAYER}! Or should I say, CHAMPION! / You seem to be enjoying traveling." The rest is unchanged.

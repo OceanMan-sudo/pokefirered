@@ -72,8 +72,29 @@ PalletTown_Text_OakComeSeeMeAtLab::
     .string "There's something there I'd like\n"
     .string "you to have.$"
 
+PalletTown_Text_OakCelioCalled::
+    .string "Oh, and one more thing!\p"
+    .string "I had a call from CELIO, over on\n"
+    .string "ONE ISLAND.\p"
+    .string "He was asking after you.\n"
+    .string "Do drop in on him when you can.$"
+
+PalletTown_Text_OakAndVisitBill::
+    .string "And pay BILL a visit at his\n"
+    .string "cottage, north of CERULEAN CITY.\p"
+    .string "I hear he may have something\n"
+    .string "for you!$"
+
+PalletTown_Text_OakVisitBill::
+    .string "Oh, and one more thing!\p"
+    .string "Pay BILL a visit at his cottage,\n"
+    .string "north of CERULEAN CITY.\p"
+    .string "I hear he may have something\n"
+    .string "for you!$"
+
 PalletTown_Text_OakYouEnjoyingTraveling::
     .string "OAK: Ah, {PLAYER}!\n"
+    .string "Or should I say, CHAMPION!\p"
     .string "You seem to be enjoying traveling.\p"
     .string "Knowing you, {PLAYER}, I can easily\n"
     .string "imagine you going out to even more\l"
