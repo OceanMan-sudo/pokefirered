@@ -102,10 +102,9 @@ FiveIsland_ResortGorgeous_Text_BaldingManThanks::
     .string "…Who's that standing behind us?$"
 
 FiveIsland_ResortGorgeous_Text_BaldingManLater::
-    .string "My wife says we were alone in that\n"
-    .string "cave.\p"
-    .string "We hung the photo in the hallway.\n"
-    .string "It's facing the wall.$"
+    .string "I'm so glad to have our photo back!\p"
+    .string "I still can't tell what that thing\n"
+    .string "behind us is, though.$"
 
 FiveIsland_ResortGorgeous_Text_DaisyWantsColor::
     .string "I need red! Fiery, furious red!\p"

@@ -19,11 +19,10 @@ FiveIsland_House2_Text_OldWomanThanks::
     .string "it's right on time.$"
 
 FiveIsland_House2_Text_OldWomanLater::
-    .string "My husband says his watch has never\n"
-    .string "kept better time.\p"
-    .string "Sometimes I hear it ticking\n"
-    .string "backward. I haven't told him that,\l"
-    .string "either.$"
+    .string "My husband is so glad to have his\n"
+    .string "watch back!\p"
+    .string "It does run backward from time to\n"
+    .string "time, but he doesn't mind.$"
 
 FiveIsland_House2_Text_ThugsClearedOut::
     .string "Those thugs cleared out!\p"

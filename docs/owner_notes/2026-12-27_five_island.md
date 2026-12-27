@@ -48,7 +48,7 @@ Status: **all quests built 27 December and played in an emulator; waiting for th
 
 ## Built (27 December)
 - **EARTH POWER** is tutor number 27 (Two Island's starter moves moved to 28-30); one free number is left, plus the three retired ones. 86 learners (Showdown data, same rule as IRON HEAD), with ONIX added on purpose for TECTONIX. 2,000 COINS at the prize room after he has taught it. Saying no keeps the offer open.
-- **Belongings:** `data/scripts/lost_cave_quest.inc`. They can be picked up before meeting the owner. NPCs: OLD WOMAN House 2 (3, 3), LITTLE BOY town (9, 8), BALDING MAN Resort (66, 14), assistant POKéMON CENTER (12, 8); each has lost, thanks and later lines.
+- **Belongings:** `data/scripts/lost_cave_quest.inc`. They can be picked up before meeting the owner. NPCs: OLD WOMAN House 2 (3, 3), LITTLE BOY town (9, 8), BALDING MAN Resort (66, 14), assistant POKéMON CENTER (12, 8); each has lost, thanks and later lines. The old woman's and balding man's later lines were made plainer (owner, 27 December).
 - **Opening:** Room 10's OnLoad puts Room 9's doorway at (5, 1). The SILK SCARF ball stands in front of it until taken.
 - **DUSCLOPS:** `FiveIsland_LostCave_Room15` (last in `gMapGroup_SpecialArea`; free to edit in Porymap). The player walks up two squares, it turns, cries and charges. Sprite from the owner's Gen 3 sheet, cell (65, 1032).
 - **EVIOLITE:** item 92 (was `ITEM_05C`), DEFENSE and SP. DEF x1.5 if the species has an entry in `gEvolutionTable` (`CanSpeciesEvolve`, `src/pokemon.c`). Icon drawn by Claude.
