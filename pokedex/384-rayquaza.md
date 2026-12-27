@@ -88,7 +88,7 @@ Not found in the wild in FireRed.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
@@ -98,6 +98,7 @@ Not found in the wild in FireRed.
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
+| Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -106,4 +107,4 @@ None.
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM20 Thunder Wave, TM39 Rock Tomb, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Focus Blast, Icy Wind, Shadow Claw, Tailwind, Wild Charge; removed Thunder Wave
+- **Tutor moves:** added Focus Blast, Icy Wind, Iron Head, Shadow Claw, Tailwind, Wild Charge; removed Thunder Wave

@@ -100,7 +100,7 @@ Not found in the wild in FireRed. Evolve Dragonair.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Ice Punch | Ice | Physical | 75 | 100 | Route 15, House of Elements |
@@ -110,6 +110,7 @@ Not found in the wild in FireRed. Evolve Dragonair.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
+| Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -120,4 +121,4 @@ See the first stage of its family.
 - **Abilities:** Inner Focus → Inner Focus or Multiscale
 - **Level-up moves:** rebuilt; added Draco Meteor, Roost, Waterfall, Dragon Pulse, Dragon Claw, Dragon Dance
 - **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Tailwind, Thunderpunch; removed Thunder Wave
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Iron Head, Tailwind, Thunderpunch; removed Thunder Wave

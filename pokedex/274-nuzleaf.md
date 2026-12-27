@@ -78,7 +78,7 @@ Not found in the wild in FireRed. Evolve Seedot.
 |---|---|---|---|---|---|
 | Swords Dance | Normal | Status | — | — | Viridian City; Celadon Game Corner prize room (coins, after the tutor) |
 | Mega Kick | Normal | Physical | 110 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |

@@ -76,7 +76,7 @@ Not found in the wild in FireRed.
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
 | Mega Kick | Normal | Physical | 110 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Counter | Fighting | Physical | — | 100 | Not implemented |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
@@ -88,6 +88,7 @@ Not found in the wild in FireRed.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
+| Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -97,4 +98,4 @@ None.
 
 - **Level-up moves:** rebuilt; added Iron Head
 - **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Focus Blast, Ice Punch, Shadow Claw, Thunderpunch; removed Thunder Wave
+- **Tutor moves:** added Focus Blast, Ice Punch, Iron Head, Shadow Claw, Thunderpunch; removed Thunder Wave

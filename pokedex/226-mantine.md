@@ -92,12 +92,13 @@ Does not evolve.
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -122,4 +123,4 @@ Does not evolve.
 - **Stats:** HP 65 → 85 (total 465 → 485)
 - **Level-up moves:** rebuilt; added Psybeam, Bullet Seed, Bounce, Air Cutter, Haze, Signal Beam, Air Slash, Hydro Pump
 - **TMs and HMs:** added TM09 Bullet Seed, TM39 Rock Tomb, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind, Seed Bomb
+- **Tutor moves:** added Icy Wind, Iron Head, Seed Bomb

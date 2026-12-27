@@ -85,7 +85,7 @@
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
 | Mega Kick | Normal | Physical | 110 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Counter | Fighting | Physical | — | 100 | Not implemented |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |

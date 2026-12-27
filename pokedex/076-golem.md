@@ -78,7 +78,7 @@ Not found in the wild in FireRed. Evolve Graveler.
 |---|---|---|---|---|---|
 | Mega Punch | Normal | Physical | 80 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
 | Mega Kick | Normal | Physical | 110 | 85 | Route 4; Celadon Game Corner prize room (coins, after the tutor) |
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Counter | Fighting | Physical | — | 100 | Not implemented |
 | Seismic Toss | Fighting | Physical | — | 100 | Pewter Museum; Celadon Game Corner prize room (coins, after the tutor) |
@@ -90,6 +90,7 @@ Not found in the wild in FireRed. Evolve Graveler.
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -100,4 +101,4 @@ See the first stage of its family.
 - **Stats:** Atk 110 → 120 (total 485 → 495)
 - **Level-up moves:** rebuilt; added Bulldoze, Spikes, Rock Slide
 - **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Iron Head, Thunderpunch

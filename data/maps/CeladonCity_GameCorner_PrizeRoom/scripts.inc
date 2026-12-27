@@ -395,6 +395,7 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTutor::
 	case 15, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorExplosion
 	case 17, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorPowerGem
 	case 18, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorScorchSand
+	case 21, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorIronHead
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
@@ -509,6 +510,13 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedRockSlide:
 	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipRockSlide
 	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuRockSlide, 12
 CeladonCity_GameCorner_PrizeRoom_EventScript_SkipRockSlide:
+	goto_if_set FLAG_TUTOR_IRON_HEAD, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedIronHead
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipIronHead
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedIronHead:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipIronHead
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuIronHead, 21
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipIronHead:
 	goto_if_set FLAG_TUTOR_POWER_GEM, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedPowerGem
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipPowerGem
 CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedPowerGem:
@@ -607,6 +615,13 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSeedBomb:
 	setvar VAR_0x8005, MOVETUTOR_SEED_BOMB
 	setvar VAR_TEMP_3, MOVE_SEED_BOMB
 	setvar VAR_TEMP_2, 1000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorIronHead:
+	setvar VAR_0x8005, MOVETUTOR_IRON_HEAD
+	setvar VAR_TEMP_3, MOVE_IRON_HEAD
+	setvar VAR_TEMP_2, 2000
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
 	end
 

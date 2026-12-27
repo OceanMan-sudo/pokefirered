@@ -84,12 +84,13 @@
 
 | Move | Type | Category | Power | Accuracy | Taught at |
 |---|---|---|---|---|---|
-| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Four Island; Celadon Game Corner prize room (coins, after the tutor) |
+| Body Slam | Normal | Physical | 85 | 100 | Celadon Dept. Store 3F; Celadon Game Corner prize room (coins, after the tutor) |
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Explosion | Normal | Physical | 250 | 100 | Mt. Ember; Celadon Game Corner prize room (coins, after the tutor) |
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -108,3 +109,4 @@
 - **Stats:** Atk 45 → 70 (total 385 → 410)
 - **Level-up moves:** rebuilt; added Mud Sport, Curse, Rock Tomb, Bide
 - **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Iron Head

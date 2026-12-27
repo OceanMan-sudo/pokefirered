@@ -324,8 +324,8 @@
 #define FLAG_HIDE_MT_EMBER_RUBY_PATH_B2F_LAVA_COOKIE 0x132 // was FLAG_0x132: Mt. Ember Ruby Path B2F item ball (13, 1)
 #define FLAG_HIDE_MT_EMBER_RUBY_PATH_B3F_MAX_REVIVE 0x133 // was FLAG_0x133: Mt. Ember Ruby Path B3F item ball (17, 2)
 #define FLAG_HIDE_MT_EMBER_RUBY_PATH_B3F_PP_MAX 0x134 // was FLAG_0x134: Mt. Ember Ruby Path B3F item ball (3, 18)
-#define FLAG_0x135               0x135
-#define FLAG_0x136               0x136
+#define FLAG_TUTOR_IRON_HEAD         0x135 // was FLAG_0x135: the Four Island FAT MAN has taught IRON HEAD; unlocks it at the Game Corner prize room (27 December 2026)
+#define FLAG_SHOWED_FAT_MEN_WALREIN  0x136 // was FLAG_0x136: the Four Island FAT MEN have seen a WALREIN (27 December 2026)
 #define FLAG_0x137               0x137
 #define FLAG_0x138               0x138
 #define FLAG_0x139               0x139

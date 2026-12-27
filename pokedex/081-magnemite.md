@@ -76,6 +76,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
+| Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -87,4 +88,4 @@
 
 - **Level-up moves:** rebuilt
 - **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM37 Sandstorm; removed TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Wild Charge; removed Thunder Wave
+- **Tutor moves:** added Iron Head, Wild Charge; removed Thunder Wave

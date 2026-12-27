@@ -86,6 +86,7 @@ Does not evolve.
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
+| Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -106,4 +107,4 @@ Does not evolve.
 - **Abilities:** Rock Head or Pressure → Rock Head or Levitate
 - **Level-up moves:** rebuilt; added Rock Blast, Crunch, Dragon Claw, Rock Slide, Giga Impact
 - **TMs and HMs:** added TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Tailwind
+- **Tutor moves:** added Iron Head, Tailwind

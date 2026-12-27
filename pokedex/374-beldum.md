@@ -40,7 +40,9 @@ None.
 
 ## Tutor moves
 
-None.
+| Move | Type | Category | Power | Accuracy | Taught at |
+|---|---|---|---|---|---|
+| Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -48,4 +50,4 @@ None.
 
 ## Changed from FireRed
 
-- Nothing.
+- **Tutor moves:** added Iron Head

@@ -9,7 +9,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Mega Punch | Route 4 + prize room | Mega Punch | Route 4 |
 | Swords Dance | Viridian City; Seven Island (original tutor still there) + prize room | Swords Dance | Seven Island |
 | Mega Kick | Route 4 + prize room | Mega Kick | Route 4 |
-| Body Slam | Celadon Dept. Store 3F; Four Island (original tutor still there until its new role) + prize room | Body Slam | Four Island |
+| Body Slam | Celadon Dept. Store 3F + prize room | Body Slam | Four Island |
 | Double-Edge | Victory Road 2F + prize room | Double-Edge | Victory Road 2F |
 | Counter | Not implemented (removed as a tutor move; the Celadon tutor teaches Body Slam since 6 December) | Counter | Celadon Dept. Store 3F |
 | Seismic Toss | Pewter Museum 1F + prize room | Seismic Toss | Pewter Museum 1F |

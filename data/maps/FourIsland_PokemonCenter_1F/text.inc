@@ -1,29 +1,3 @@
-@ The 5 texts below are supposed to be in FourIsland_House1
-Text_BodySlamTeach::
-    .string "Ready?\n"
-    .string "Boing!\p"
-    .string "We're having a BODY SLAM match\n"
-    .string "to see who wimps out first.\p"
-    .string "If you were to join us, you'd be\n"
-    .string "squashed like a bug, though…\p"
-    .string "How about I teach BODY SLAM to\n"
-    .string "a POKéMON of yours instead?$"
-
-Text_BodySlamDeclined::
-    .string "Come again!\n"
-    .string "Boing!$"
-
-Text_BodySlamWhichMon::
-    .string "Which POKéMON wants to learn how\n"
-    .string "to BODY SLAM?$"
-
-Text_BodySlamTaught::
-    .string "Boioing!$"
-
-FourIsland_House1_Text_FatMan::
-    .string "それ　ぼよーん！\n"
-    .string "おまえ　おもいなあー！$"
-
 FourIsland_PokemonCenter_1F_Text_RareIceMonsInCave::
     .string "There's a rare kind of ICE POKéMON\n"
     .string "that lives in the cave.\p"

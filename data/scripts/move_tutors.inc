@@ -373,32 +373,6 @@ EventScript_MimicTaughtFemale::
 	msgbox Text_MimicTaughtFemale
 	return
 
-FourIsland_House1_EventScript_BodySlamTutor::
-	lock
-	faceplayer
-	goto_if_set FLAG_TUTOR_BODY_SLAM, EventScript_BodySlamTaught
-	msgbox Text_BodySlamTeach, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, EventScript_BodySlamDeclined
-	call EventScript_CanOnlyBeLearnedOnce
-	goto_if_eq VAR_RESULT, NO, EventScript_BodySlamDeclined
-	msgbox Text_BodySlamWhichMon
-	setvar VAR_0x8005, MOVETUTOR_BODY_SLAM
-	call EventScript_ChooseMoveTutorMon
-	goto_if_eq VAR_RESULT, FALSE, EventScript_BodySlamDeclined
-	setflag FLAG_TUTOR_BODY_SLAM
-	goto EventScript_BodySlamTaught
-	end
-
-EventScript_BodySlamDeclined::
-	msgbox Text_BodySlamDeclined
-	release
-	end
-
-EventScript_BodySlamTaught::
-	msgbox Text_BodySlamTaught
-	release
-	end
-
 .set LOCALID_CAPE_BRINK_TUTOR, 1
 
 TwoIsland_CapeBrink_House_EventScript_StarterTutor::
