@@ -244,7 +244,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 - [ ] Remaining bugs in [BUGS.md](BUGS.md) (rechecked 20 December): BUG-03 and 08 come with Cinnabar and Seafoam (09 fixed 21 December); BUG-07 (Vermilion GOOD ROD hint) with the water sweep; BUG-15 to decide; small leftovers in BUG-14, 16 and 18; BUG-21 to test
 - [x] **Card quest ending** (owner, 22 December: revisit in the final cleanup before 1.0): the Route 5 card shop owner gives the MYSTIC TICKET and sends the player straight to the VERMILION ferry, but the ferry only offers NAVEL ROCK once the player has the RAINBOW PASS (after the Champion and the RUBY). Give him a line saying the ship sails later, or change when the ferry accepts the ticket (LUGIA and HO-OH there are level 70). Files: `data/maps/Route5_LocalCardShop/scripts.pory`, `data/maps/VermilionCity/scripts.pory` **Done 26 December:** without the RAINBOW PASS the owner says the ferry won't go that far yet and that someone in the SEVII ISLANDS hands passes out; talking to him again asks about the pass. With it, his lines are unchanged. Getting the ticket early breaks nothing (played with no pass, TRI-PASS and RAINBOW PASS, then sailed to NAVEL ROCK).
 - [ ] Full playthrough to the Hall of Fame and the Sevii Islands quest
-- [ ] **Remove the debug menu** (you asked to be reminded; steps under [Removing the debug menu](#removing-the-debug-menu))
+- [ ] **Remove the debug menu** (only when the owner says so, no reminders, 27 December; steps under [Removing the debug menu](#removing-the-debug-menu))
 - [ ] Remove test content ([table](#test-content-to-remove))
 - [ ] Decide when to merge `claude-edits` into `master`
 
