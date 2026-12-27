@@ -360,6 +360,7 @@
 #define MUS_PMD_MT_FREEZE         350
 #define MUS_RSE_VICTORY_ROAD      351
 #define MUS_HG_POKEATHLON         352
+#define MUS_RSE_BIRCH_LAB         353 // Emerald's own song and instruments (not from arrange.py)
 
 #define MUS_NONE                    0xFFFF
 

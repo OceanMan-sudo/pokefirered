@@ -31,5 +31,5 @@ Owner's changes to the first draft: a little more talk before the offer; don't s
 3. After: "An excellent choice! / Many great journeys in HOENN began with that very POKéMON. / Take good care of it, {PLAYER}!"
 4. Later talks: "How's your {starter} doing? / If you see my assistants out there, tell them not to skip lunch!"
 
-## Lab music (owner asked 27 December, waiting for his yes)
-Claude's recommendation: Emerald's own `mus_birch_lab.mid` (pret/pokeemerald, with its `birch_lab` voicegroup as the guide to instruments). The LibertyTwins pack has no BIRCH's lab song (only Elm's Lab, HGSS and a GSC remake). Now playing: `MUS_OAK_LAB`.
+## Lab music (27 December, owner approved)
+Emerald's `mus_birch_lab`, unchanged, as `MUS_RSE_BIRCH_LAB` (353), with `voicegroup192`, a copy of Emerald's `birch_lab` instruments made from samples this game already has. Checked in an emulator. Waiting for his ears.

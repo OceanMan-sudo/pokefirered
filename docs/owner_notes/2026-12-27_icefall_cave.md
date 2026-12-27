@@ -1,6 +1,6 @@
 # ICEFALL CAVE (Four Island), as it is today (27 December 2026)
 
-Status: **listed for the owner; nothing changed yet, waiting for what he wants.** All FireRed's original.
+Status: **the Rocket has the owner's new team (built 27 December); the wild tables below are Claude's draft, waiting for his OK.** The rest is FireRed's original.
 
 ## Route (coordinates checked with a search of the ice puzzle)
 1. **Entrance:** from (17, 30) SURF to the ledge and door (10, 21). The waterfall needs WATERFALL.
@@ -13,7 +13,16 @@ Status: **listed for the owner; nothing changed yet, waiting for what he wants.*
 8. **Back:** LORELEI and three Rockets (scene at row 18). One battle, GRUNT 45. The Rockets name the ROCKET WAREHOUSE on Five Island and leave; LORELEI is then in her house. Sets `VAR_MAP_SCENE_ICEFALL_CAVE_BACK` 1.
 
 ## Trainer
-Only `TRAINER_TEAM_ROCKET_GRUNT_45`: ZUBAT 38, ZUBAT 38, GOLBAT 38.
+`TRAINER_TEAM_ROCKET_GRUNT_45` (owner, 27 December): PILOSWINE 55 (ICICLE CRASH, BLIZZARD, EARTHQUAKE, AMNESIA) and GLALIE 55 (ICE BEAM, HAIL, ICICLE CRASH, BLIZZARD), level-up moves, no items. Was ZUBAT 38, ZUBAT 38, GOLBAT 38. CRUNCH for GLALIE's ICE BEAM offered.
 
-## Ideas offered (not approved)
-Rockets at 49 like Mt. Ember's; wild 45-50 with HOENN ice POKéMON (SNORUNT, SPHEAL, SEALEO, GLALIE).
+## Wild tables: draft (27 December, NOT approved, not in the game)
+| Way | 1F and B1F | Entrance and back |
+|---|---|---|
+| Walking | SNORUNT 45-47 30%, SPHEAL 45-47 20%, SWINUB 45-47 20%, SNEASEL 46-48 10%, SEALEO 47-49 10%, GLALIE 48-50 5%, DELIBIRD 46-48 5% | SPHEAL 45-47 30%, SEALEO 47-49 20%, SNORUNT 45-47 20%, SEEL 45-47 10%, DEWGONG 48-50 10%, GLALIE 48-50 5%, WALREIN 50 5% |
+
+| Water | Entrance | Back (sea) | Four Island (town) |
+|---|---|---|---|
+| Surfing | SPHEAL 45-47 40%, SEEL 45-47 20%, SEALEO 47-49 20%, DEWGONG 48-50 15%, WALREIN 50 5% | WAILMER 45-47 40%, SPHEAL 45-47 20%, TENTACRUEL 47-49 20%, SEALEO 47-49 15%, LAPRAS 48-50 5% | LOTAD 45-47 40%, WINGULL 45-47 20%, LOMBRE 47-49 20%, PELIPPER 47-49 15%, QUAGSIRE 48-50 5% |
+| OLD ROD (15-20) | MAGIKARP 70%, BARBOACH 30% | MAGIKARP 70%, TENTACOOL 30% | as Entrance |
+| GOOD ROD (30-35) | BARBOACH 60%, CORPHISH 20%, GOLDEEN 20% | CLAMPERL 60%, LUVDISC 20%, SHELLDER 20% | as Entrance |
+| SUPER ROD (45-50) | WHISCASH 40%, CRAWDAUNT 40%, GYARADOS 15%, DEWGONG 4%, WALREIN 1% | CLAMPERL 40%, LUVDISC 40%, SHARPEDO 15%, CLOYSTER 4%, WAILORD 1% | as Entrance |

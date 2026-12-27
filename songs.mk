@@ -845,3 +845,6 @@ $(MID_SUBDIR)/mus_rse_victory_road.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_hg_pokeathlon.s: %.s: %.mid
 	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V086
+
+$(MID_SUBDIR)/mus_rse_birch_lab.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G192 -V080

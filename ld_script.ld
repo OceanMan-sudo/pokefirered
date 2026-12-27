@@ -989,6 +989,7 @@ SECTIONS {
         sound/songs/midi/mus_pmd_mt_freeze.o(.rodata);
         sound/songs/midi/mus_rse_victory_road.o(.rodata);
         sound/songs/midi/mus_hg_pokeathlon.o(.rodata);
+        sound/songs/midi/mus_rse_birch_lab.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 
