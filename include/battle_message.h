@@ -238,8 +238,6 @@ extern const u16 gTrappingMoves[];
 extern const u8 gText_Sleep[];
 extern const u8 gText_QuickEscapeWild[];
 extern const u8 gText_QuickEscapeGhost[];
-extern const u8 gText_LastBallThrowA[];
-extern const u8 gText_LastBallThrowAn[];
 extern const u8 gText_LastBallNoBalls[];
 extern const u8 gText_BossTooStrongToCatch[];
 extern const u8 gText_BossThrowBallPrompt[];

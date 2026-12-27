@@ -301,6 +301,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
+- [ ] Ball menu (27 December): in a wild battle press R, change balls with left and right, throw one with A, close it with B or R. B on the battle menu no longer jumps to RUN; holding B as the battle starts still offers the escape.
 - [ ] LUGIA and HO-OH play MEWTWO's new song (23 December): debug menu, BATTLE > LEGENDARY.
 - [ ] Team swaps (22 December): Silph Co. 2F JERRY (KABUTOPS), Rock Tunnel 1F LENNY (OMANYTE, KABUTO, new defeat line). Needs a save where they aren't beaten yet.
 - [ ] Cinnabar follow-ups elsewhere (22 December): Cerulean's Battle House sign reads itself when you walk up into it; the VERMILION lab worker (3, 5) has his new line.

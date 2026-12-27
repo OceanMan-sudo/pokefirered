@@ -154,7 +154,8 @@ Pokémon with Sturdy as their first ability: Sudowoodo, Pineco, Forretress, Shuc
 
 ### Battle conveniences
 - You gain EXP when you catch a Pokémon, and level-up evolutions happen after a catch (**Tested**).
-- In wild battles, pressing **B** on the action menu jumps the cursor to **RUN**.
+- In wild battles, **R** on the action menu opens the **ball menu**: a small box above the dialogue box with one kind of ball at a time (sprite, name, how many are left). Left and right change it in Bag order, **A** throws it at once, **B** or **R** closes it. It opens on the last ball thrown, or on the first ball that isn't a MASTER BALL if none is left (27 December, owner).
+- **B** on the action menu does nothing in single battles (its jump to RUN was removed 27 December, owner); in double battles it still goes back to the first Pokémon.
 - Enemy trainers never use items, including gym leaders and the League.
 - By default you cannot use your Bag in trainer battles either (see [Rules and settings](#rules-and-settings)).
 - **Quick escape** (below).

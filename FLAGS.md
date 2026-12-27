@@ -166,7 +166,7 @@ Variables (also saved):
 | Number | Name | Used by |
 |---|---|---|
 | 0x408C | `VAR_LAST_REPEL_USED` | Repel reuse prompt |
-| 0x408D | `VAR_LAST_BALL_THROWN` (was `VAR_0x408D`) | R button "throw the last ball" in wild battles; set in `Cmd_handleballthrow` |
+| 0x408D | `VAR_LAST_BALL_THROWN` (was `VAR_0x408D`) | The ball the R button's ball menu opens on in wild battles; set in `Cmd_handleballthrow` |
 | 0x408E | `VAR_CARD_SHOP_QUEST` (was `VAR_0x408E`) | Route 5 card shop quest: 0 not started, 1 got the RATTATA CARD, 2 got the MYSTIC TICKET |
 | 0x408F | `VAR_VERMILION_GYM_SWITCH2` (was `VAR_0x408F`) | Vermilion Gym trash cans: 0 until the first switch is found, then the can hiding the second (keeps the first lock open) |
 

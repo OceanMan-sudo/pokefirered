@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Ball menu and B button in battle (27 December, owner):** in wild battles R opens a small box above the dialogue box to pick a ball (sprite, name, how many are left) and A throws it, replacing "Throw a GREAT BALL?"; B on the battle menu no longer jumps to RUN (holding B at the start still offers the escape). Played in an emulator. *Not yet tested.*
 - **REGICE's room and ICEFALL CAVE music (27 December, owner):** the room is symmetrical with whole pillars and a three-slide ice puzzle; the cave plays Emerald's Mt. Pyre / Shoal Cave song and the room the Regi caves' song. Puzzle and music checked in an emulator. *Tested and working (owner, 27 December).*
 - **REGICE in ICEFALL CAVE (27 December, owner, [notes](docs/owner_notes/2026-12-27_icefall_cave.md#regice)):** a door above the waterfall, blocked by a ROCKET until LORELEI's scene, leads to a new ice room; REGICE Lv 60, ordinary catch, gone until the next Hall of Fame if you run or it faints, Emerald's Regi battle song. Emulator: guard, door, slide, battle, catch and running work. *Tested and working (owner, 27 December).*
 - **Four Island (27 December, owner):** surfing in town is now LOTAD, LOMBRE and SPHEAL; the FAT MEN say "Crack!". *Tested and working (owner, 27 December).*
@@ -264,7 +265,7 @@ Step-by-step checks are in [TODO.md](TODO.md#waiting-to-be-tested).
 - Damage formula edits: type items, Thick Fat, weather and Flash Fire (see [DESIGN.md](DESIGN.md#battle-mechanics)).
 - Removed Sky Attack's high critical-hit rate.
 - EXP when catching; display fix for the Pokédex page after a catch.
-- B moves the cursor to RUN in wild battles.
+- B moves the cursor to RUN in wild battles (removed 27 December, owner).
 - Victory music condition changed (was faulty; fixed on `claude-edits`, BUG-06).
 - EV limit per stat 255 → 252; vitamin limit 100 → 252.
 - TMs made reusable.
