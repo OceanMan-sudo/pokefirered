@@ -353,6 +353,7 @@ gSongTable::
 	song mus_rse_victory_road, 0, 0
 	song mus_hg_pokeathlon, 0, 0
 	song mus_rse_birch_lab, 0, 0
+	song mus_rse_vs_regi, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

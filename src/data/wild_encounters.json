@@ -23573,27 +23573,27 @@
               {
                 "min_level": 45,
                 "max_level": 47,
-                "species": "SPECIES_WINGULL"
+                "species": "SPECIES_LOTAD"
               },
               {
                 "min_level": 45,
                 "max_level": 47,
-                "species": "SPECIES_WINGULL"
+                "species": "SPECIES_SPHEAL"
               },
               {
                 "min_level": 46,
                 "max_level": 48,
-                "species": "SPECIES_WINGULL"
+                "species": "SPECIES_LOMBRE"
               },
               {
                 "min_level": 47,
                 "max_level": 49,
-                "species": "SPECIES_WINGULL"
+                "species": "SPECIES_LOMBRE"
               },
               {
                 "min_level": 48,
                 "max_level": 50,
-                "species": "SPECIES_PELIPPER"
+                "species": "SPECIES_SPHEAL"
               }
             ]
           },

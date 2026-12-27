@@ -243,7 +243,8 @@
     "StrangeCave_B1F",
     "StrangeCave_B2F",
     "StrangeCave_B3F",
-    "StrangeCave_B4F"
+    "StrangeCave_B4F",
+    "FourIsland_IcefallCave_RegiceRoom"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PalletTown",

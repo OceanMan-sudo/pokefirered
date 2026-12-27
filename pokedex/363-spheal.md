@@ -29,6 +29,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Four Island | Good Rod | 30–35 | 20% |
+| Four Island | Surfing | 45–50 | 25% |
 | Four Island Icefall Cave 1F | Grass | 45–48 | 30% |
 | Four Island Icefall Cave B1F | Grass | 45–48 | 30% |
 | Four Island Icefall Cave Back | Good Rod | 30–35 | 60% |

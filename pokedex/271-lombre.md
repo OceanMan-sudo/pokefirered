@@ -29,6 +29,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Four Island | Good Rod | 30–35 | 20% |
+| Four Island | Surfing | 46–49 | 35% |
 
 ## Level-up moves
 

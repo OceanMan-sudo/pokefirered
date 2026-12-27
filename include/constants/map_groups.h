@@ -205,6 +205,7 @@
 #define MAP_STRANGE_CAVE_B2F                          (62 | (2 << 8))
 #define MAP_STRANGE_CAVE_B3F                          (63 | (2 << 8))
 #define MAP_STRANGE_CAVE_B4F                          (64 | (2 << 8))
+#define MAP_FOUR_ISLAND_ICEFALL_CAVE_REGICE_ROOM      (65 | (2 << 8))
 
 // gMapGroup_TownsAndRoutes
 #define MAP_PALLET_TOWN                          (0 | (3 << 8))

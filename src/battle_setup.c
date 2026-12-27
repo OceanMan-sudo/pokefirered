@@ -375,6 +375,11 @@ void StartLegendaryBattle(void)
     case SPECIES_ZAPDOS:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_VS_LEGEND);
         break;
+    case SPECIES_REGIROCK:
+    case SPECIES_REGICE:
+    case SPECIES_REGISTEEL:
+        CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RSE_VS_REGI);
+        break;
     default:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RS_VS_TRAINER);
         break;

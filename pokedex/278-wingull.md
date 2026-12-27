@@ -25,9 +25,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Four Island | Surfing | 45–49 | 95% |
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

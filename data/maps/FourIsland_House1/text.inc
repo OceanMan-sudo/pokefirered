@@ -1,6 +1,6 @@
 @ The BODY SLAM tutor texts were replaced by the WALREIN quest (27 December 2026)
 FourIsland_House1_Text_BringUsWalrein::
-    .string "Boing! We've been at this for\n"
+    .string "Crack! We've been at this for\n"
     .string "hours, and neither of us will budge!\p"
     .string "What we need is a real heavyweight\n"
     .string "to show us how it's done.\p"
@@ -8,7 +8,7 @@ FourIsland_House1_Text_BringUsWalrein::
     .string "huge tusks that can smash through\l"
     .string "ten tons of ice!\p"
     .string "Bring us a WALREIN, and I'll teach\n"
-    .string "you something good. Boing!$"
+    .string "you something good. Crack!$"
 
 FourIsland_House1_Text_LookAtTheSizeOfIt::
     .string "Whoa! Look at the size of it!\p"
@@ -16,13 +16,13 @@ FourIsland_House1_Text_LookAtTheSizeOfIt::
     .string "It's… it's beautiful!$"
 
 FourIsland_House1_Text_NotWorthy::
-    .string "BOIOING! We're not worthy!\p"
+    .string "CRACK! We're not worthy!\p"
     .string "A deal's a deal.\p"
     .string "Want me to teach IRON HEAD to one\n"
     .string "of your POKéMON?$"
 
 FourIsland_House1_Text_TeachIronHead::
-    .string "Boing! Our deal still stands.\p"
+    .string "Crack! Our deal still stands.\p"
     .string "Want me to teach IRON HEAD to one\n"
     .string "of your POKéMON?$"
 
@@ -32,14 +32,14 @@ FourIsland_House1_Text_IronHeadWhichMon::
 
 FourIsland_House1_Text_IronHeadDeclined::
     .string "Come again!\n"
-    .string "Boing!$"
+    .string "Crack!$"
 
 FourIsland_House1_Text_IronHeadTaught::
-    .string "Boioing!\n"
+    .string "Crack!\n"
     .string "Use your head out there!$"
 
 FourIsland_House1_Text_YoureAwfullyHeavy::
-    .string "There! Boing!\n"
+    .string "There! Crack!\n"
     .string "You're awfully heavy!$"
 
 FourIsland_House1_Text_StartingDiet::

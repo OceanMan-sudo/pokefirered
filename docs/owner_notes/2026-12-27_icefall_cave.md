@@ -18,7 +18,15 @@ Status: **the Rocket has the owner's new team (built 27 December); so are the ow
 ## Wild tables: the owner's (in the game 27 December, waiting for his test)
 - **Walking, whole cave:** SNORUNT 45-48 30%, SPHEAL 45-48 30%, SWINUB 45-47 20%, SEALEO 47-49 10%, PILOSWINE 48-50 10% (slots 20/20/10/10/10/10/5/5/4/4/1/1: SNORUNT 45-47, SPHEAL 45-47, SWINUB 45-47 x2, SNORUNT 46-48, SPHEAL 46-48, SEALEO 47-49 x2, PILOSWINE 48-50 x2, PILOSWINE 50 x2).
 - **Surfing, whole cave:** SPHEAL 45-47 40%, SEALEO 45-47 20%, SEEL 46-48 20%, DEWGONG 47-49 15%, LAPRAS 48-50 5% (it lives there in LORELEI's story).
-- **Surfing, town:** WINGULL 45-47 40%, 45-47 20%, 46-48 20%, 47-49 15%, PELIPPER 48-50 5%.
+- **Surfing, town** (owner's change, later on 27 December; was WINGULL and PELIPPER): LOTAD 45-47 40%, SPHEAL 45-47 20%, LOMBRE 46-49 35%, SPHEAL 48-50 5%.
 - **OLD ROD everywhere (15-20):** GOLDEEN 70%, REMORAID 30%.
 - **GOOD ROD (30-35):** whole cave SPHEAL 60%, SEEL 40%; town LOTAD 60%, LOMBRE 20%, SPHEAL 20%.
 - **SUPER ROD everywhere (45-50):** SEALEO 40%, DEWGONG 40%, LUVDISC 15%+4%+1%.
+
+## REGICE
+Owner, 27 December: REGICE behind a new door above the waterfall, an ordinary catch (no boss battle) with HOENN legendary music, a ROCKET GRUNT blocking the door until LORELEI's scene. Built the same day; waiting for his test.
+- Door on the Entrance map at (19, 5). The guard (19, 6) shares `FLAG_HIDE_ICEFALL_CAVE_ROCKETS` with the back room's Rockets, so he leaves with them (a save past the scene never sees him).
+- New map `FourIsland_IcefallCave_RegiceRoom` (15x15, last in `gMapGroup_SpecialArea`), no wild POKeMON; edit it freely in Porymap. The ice slides you straight up to REGICE at (7, 4).
+- Claude's choices: Lv 55 (ANCIENTPOWER, AMNESIA, ICE BEAM, ZAP CANNON). Running leaves it there. If it faints it is gone until the next Hall of Fame, like the birds (`EventScript_RespawnRegice`). Flags 0x137-0x139.
+- Music: Emerald's `mus_vs_regi` as `MUS_RSE_VS_REGI` (354) with `voicegroup193`; `StartLegendaryBattle` already plays it for REGIROCK and REGISTEEL too.
+- Debug menu: LEGENDS list > REGICE warps there and brings it back.

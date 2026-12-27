@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x137` and up (0x135 and 0x136 taken 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409C` and up (0x409B is `VAR_BIRCH_STARTER` since 27 December). 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x13A` and up (0x135 to 0x139 taken 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409C` and up (0x409B is `VAR_BIRCH_STARTER` since 27 December). 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -22,6 +22,9 @@ Free and checked (14 December 2026): `FLAG_0x137` and up (0x135 and 0x136 taken 
 | 0x134 | `FLAG_HIDE_MT_EMBER_RUBY_PATH_B3F_PP_MAX` (was `FLAG_0x134`) | Mt. Ember Ruby Path B3F item ball (3, 18), PP MAX (27 December) |
 | 0x135 | `FLAG_TUTOR_IRON_HEAD` (was `FLAG_0x135`) | Four Island House 1 FAT MAN taught IRON HEAD; unlocks it at the Game Corner prize room (27 December) |
 | 0x136 | `FLAG_SHOWED_FAT_MEN_WALREIN` (was `FLAG_0x136`) | Four Island House 1: the FAT MEN have seen a WALREIN, so the offer stays open and the friend talks about his diet (27 December) |
+| 0x137 | `FLAG_HIDE_REGICE` (was `FLAG_0x137`) | ICEFALL CAVE: the REGICE object (27 December) |
+| 0x138 | `FLAG_FOUGHT_REGICE` (was `FLAG_0x138`) | REGICE caught or defeated; cleared by the Hall of Fame until it is caught (27 December) |
+| 0x139 | `FLAG_CAUGHT_REGICE` (was `FLAG_0x139`) | REGICE caught (27 December) |
 | 0x113 | `FLAG_MET_LEGENDS_COLLECTOR` (was `FLAG_0x113`) | Cinnabar legends house collector: introduction heard (21 December) |
 | 0x114 | `FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x114`) | Cinnabar legends house collector: gave THUNDERBOLT for ZAPDOS (21 December) |
 | 0x115 | `FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x115`) | Cinnabar legends house collector: gave ICE BEAM for ARTICUNO (21 December) |
