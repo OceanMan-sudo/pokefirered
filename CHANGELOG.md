@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Time trial box past the Route 18 gatehouse (27 December, owner's report):** a finished time that wasn't handed in stayed on screen on the Fuchsia side; now it shows only up to the gatehouse. The time is still kept for the clerk. Checked in an emulator. *Not yet tested.*
 - **Joyful GAME CORNER for one player (26 December, owner's request, [notes](docs/owner_notes/2026-12-26_joyful_game_corner.md)):** POKéMON JUMP and DODRIO BERRY-PICKING start straight from LOSTELLE's daddy, alone. All 18 type berries fall in DODRIO BERRY-PICKING and are prizes in both games; JUMP's bonus is for timing. Played in an emulator. Tested by the owner 27 December.
 - **Type damage reduction berries (26 December, owner approved, [notes](docs/owner_notes/2026-12-26_resist_berries.md)):** 18 berries, one per type, each halving one super-effective hit (CHILAN: any NORMAL hit). They replace the 14 berries with no use and WIKI, MAGO, AGUAV and IAPAPA; the Vermilion Berry House no longer sells those four. Tested by the owner 27 December.
 - **Champion lines in four towns (26 December, owner approved):** the Cerulean YOUNGSTER at (34, 22), the Saffron POKéMON CENTER YOUNGSTER, and the Fuchsia and Cinnabar POKéMON CENTER COOLTRAINERS♀ have a new line after the Champion. Played in an emulator. Tested by the owner 27 December.

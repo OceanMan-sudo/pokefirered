@@ -8,6 +8,10 @@ A quality-of-life upgrade and a new difficulty curve with fresh teams, across a 
 
 **Guiding rule for the Kanto pass (owner, 29 November):** FireRed should still feel like FireRed, and Kanto like Kanto, but spiced up with QoL and interesting new things (new graphics, NPCs and features are welcome where they fit).
 
+## Postgame order (owner, 27 December)
+
+Islands 4-7, every POKéMON in one playthrough, legendary encounters and areas, gym leader and Elite Four quests, Cerulean Cave, HOENN SAFARI ZONE, Battle Frontier if we can: [plan](docs/owner_notes/2026-12-27_postgame_plan.md). This replaces older lines below that put these after 1.0. Seafoam Resort is on hold.
+
 ## Next up (version 1, in play order)
 
 **Order from here (owner, 24 December):** the water sweep (9) first, then the final pass through Kanto with his reminders and day/night (8).
@@ -234,7 +238,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | `NewMap1` | Vermilion's SURGE hype house (3 December); needs a proper name | ✅ | — | — |
 
 ## Phase 7: finish version 1
-- [ ] Finish the unfinished areas: Seafoam Resort (BUG-08), name `NewMap1`
+- [ ] Finish the unfinished areas: Seafoam Resort (BUG-08; left alone for now, owner, 27 December), name `NewMap1`
 - [x] After-Champion VS SEEKER teams follow the new teams (done 20–23 December; BEN, TIMMY, CHAD, KELSEY, RICKY, JEFF and ISABELLE rechecked in the files 26 December)
 - [ ] Check every NPC line, sign and hint against the changed game (includes BUG-07 and BUG-18); list first
 - [ ] Remaining bugs in [BUGS.md](BUGS.md) (rechecked 20 December): BUG-03 and 08 come with Cinnabar and Seafoam (09 fixed 21 December); BUG-07 (Vermilion GOOD ROD hint) with the water sweep; BUG-15 to decide; small leftovers in BUG-14, 16 and 18; BUG-21 to test
@@ -285,7 +289,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Area catch rewards** | Owner, 1 December: catching every Pokémon in an area's wild tables earns a reward (the Safari challenge's SHINY CHARM is the first; the DEXNAV's CAUGHT count already tracks it) |
 | **Rework the post-game Sevii Islands** | Owner finds them boring (28 November). Includes the Four Island Day Care (shares storage with Route 5's) |
 | **Four Island rival line** | He says "What are you doing here in the SEVII ISLANDS?" but now meets you on Three Island first (owner, 23 December: change it when we get there) |
-| **Replace the post-game Rocket quest** | Owner, 22 December: remove the Rockets from the post-game entirely; a different quest follows the same beats (story not chosen yet). Rockets are on Mt. Ember (RUBY), Icefall Cave, Five Island Meadow, the Rocket Warehouse and Outcast Island. The new quest must still give RUBY and SAPPHIRE, or whatever replaces them: CELIO's Hoenn link and the wonder trade's third tier depend on that mission |
+| ~~**Replace the post-game Rocket quest**~~ | Dropped (owner, 27 December): the Rockets and their quest stay ([plan](docs/owner_notes/2026-12-27_postgame_plan.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
 | **Overworld sprites** | EXPERT M/F (Emerald; not needed for Victory Road 2F's DAWSON and VINCENT, the owner likes the old man there); BREEDER needs a sheet from the owner (Emerald has none) |
 | Day/night | Moved into version 1: item 8 of [Next up](#next-up-version-1-in-play-order) ([notes](docs/owner_notes/2026-12-23_day_night.md)) |

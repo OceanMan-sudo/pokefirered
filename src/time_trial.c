@@ -28,6 +28,7 @@ enum {
 };
 
 #define TIME_TRIAL_FINISH_Y  159    // Route 17's last row (the map is 160 rows tall)
+#define ROUTE18_GATEHOUSE_X  41     // Its west door. East of it is the Fuchsia side
 #define TIME_TRIAL_MAX_CS    59999  // 9:59.99
 #define TIME_TRIAL_MAX_FRAMES 35837 // frames that show as 9:59.99 (59.73 frames a second)
 #define NUM_TIME_TRIAL_TIERS 6
@@ -121,7 +122,9 @@ bool8 TimeTrial_ShouldShowHud(void)
     case TIME_TRIAL_RUNNING:
         return ON_MAP(ROUTE16) || ON_MAP(ROUTE17);
     case TIME_TRIAL_FINISHED:
-        return ON_MAP(ROUTE17) || ON_MAP(ROUTE18);
+        // Past the Route 18 gatehouse the box goes away, but the time is kept until the clerk takes it
+        // (owner, 27 December 2026).
+        return ON_MAP(ROUTE17) || (ON_MAP(ROUTE18) && gSaveBlock1Ptr->pos.x <= ROUTE18_GATEHOUSE_X);
     }
     return FALSE;
 }
