@@ -46,5 +46,5 @@ CeladonCity_DepartmentStore_3F_EventScript_FloorSign::
 	end
 
 CeladonCity_DepartmentStore_3F_EventScript_Poster::
-	msgbox CeladonCity_DepartmentStore_3F_Text_RedGreenBothArePokemon, MSGBOX_SIGN
+	msgbox CeladonCity_DepartmentStore_3F_Text_RedGreenWhereItAllBegan, MSGBOX_SIGN
 	end

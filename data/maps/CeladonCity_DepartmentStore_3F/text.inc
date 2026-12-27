@@ -54,9 +54,9 @@ CeladonCity_DepartmentStore_3F_Text_KirbySuperStar::
 CeladonCity_DepartmentStore_3F_Text_RetroGames::
     .string "3F: RETRO GAMES$"
 
-CeladonCity_DepartmentStore_3F_Text_RedGreenBothArePokemon::
-    .string "Red and Green!\n"
-    .string "Both are POKéMON!$"
+CeladonCity_DepartmentStore_3F_Text_RedGreenWhereItAllBegan::
+    .string "POKéMON RED and GREEN.\n"
+    .string "Where it all began!$"
 
 Text_CeladonBodySlamTeach::
     .string "Oh, hi!\n"

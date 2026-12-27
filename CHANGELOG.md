@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Celadon Dept. Store 3F poster (27 December, owner):** now reads "POKéMON RED and GREEN. Where it all began!" *Not yet tested.*
 - **Four Island, BIRCH's yard (27 December, [notes](docs/owner_notes/2026-12-27_four_island_birch.md)):** LOTAD, ZIGZAGOON and SKITTY replace the Kanto POKéMON, a dirt patch, a lab sign, the DAY-CARE MAN gone and the gate open, and the rival's new lines about PROF. BIRCH. Inside, BIRCH gives a level 5 TREECKO, TORCHIC or MUDKIP, and the Day Care couple helps him. Checked in an emulator (rival's scene, yard, choosing TORCHIC, leaving and coming back). *Not yet tested.*
 - **Time trial box past the Route 18 gatehouse (27 December, owner's report):** a finished time that wasn't handed in stayed on screen on the Fuchsia side; now it shows only up to the gatehouse. The time is still kept for the clerk. Checked in an emulator. *Not yet tested.*
 - **Joyful GAME CORNER for one player (26 December, owner's request, [notes](docs/owner_notes/2026-12-26_joyful_game_corner.md)):** POKéMON JUMP and DODRIO BERRY-PICKING start straight from LOSTELLE's daddy, alone. All 18 type berries fall in DODRIO BERRY-PICKING and are prizes in both games; JUMP's bonus is for timing. Played in an emulator. Tested by the owner 27 December.
