@@ -1,6 +1,6 @@
 # Four Island: PROFESSOR BIRCH's remote lab (27 December 2026)
 
-Status: **all built 27 December, waiting for the owner's test.** BRENDAN and MAY come later.
+Status: **all built and tested by the owner 27 December** ("the event played out well"). Fixed after it: the yard's three POKéMON count as seen in the POKéDEX. BRENDAN and MAY come later.
 
 ## Owner's decisions
 - The Four Island Day Care goes; BIRCH's remote lab replaces it, in the same building. BIRCH explains that he visits the SEVII ISLANDS to study POKéMON and that his assistants are out assisting.
@@ -30,3 +30,6 @@ Owner's changes to the first draft: a little more talk before the offer; don't s
 2. Choosing: "So, you like TREECKO, the GRASS-type POKéMON?" (TORCHIC FIRE, MUDKIP WATER) yes/no
 3. After: "An excellent choice! / Many great journeys in HOENN began with that very POKéMON. / Take good care of it, {PLAYER}!"
 4. Later talks: "How's your {starter} doing? / If you see my assistants out there, tell them not to skip lunch!"
+
+## Lab music (owner asked 27 December, waiting for his yes)
+Claude's recommendation: Emerald's own `mus_birch_lab.mid` (pret/pokeemerald, with its `birch_lab` voicegroup as the guide to instruments). The LibertyTwins pack has no BIRCH's lab song (only Elm's Lab, HGSS and a GSC remake). Now playing: `MUS_OAK_LAB`.
