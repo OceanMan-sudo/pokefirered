@@ -28,18 +28,6 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Mt. Ember Exterior | Rock Smash | 37–40 | 30% |
-| Mt. Ember Ruby Path 1F | Grass | 37–39 | 30% |
-| Mt. Ember Ruby Path 1F | Rock Smash | 37–40 | 30% |
-| Mt. Ember Ruby Path B1F | Grass | 37–39 | 30% |
-| Mt. Ember Ruby Path B1F | Rock Smash | 37–40 | 30% |
-| Mt. Ember Ruby Path B1F Stairs | Grass | 37–39 | 30% |
-| Mt. Ember Ruby Path B1F Stairs | Rock Smash | 37–40 | 30% |
-| Mt. Ember Ruby Path B2F | Grass | 37–39 | 30% |
-| Mt. Ember Ruby Path B2F | Rock Smash | 37–40 | 30% |
-| Mt. Ember Ruby Path B2F Stairs | Grass | 37–39 | 30% |
-| Mt. Ember Ruby Path B2F Stairs | Rock Smash | 37–40 | 30% |
-| Mt. Ember Ruby Path B3F | Grass | 37–39 | 30% |
-| Mt. Ember Ruby Path B3F | Rock Smash | 37–40 | 30% |
 | Mt. Ember Summit Path 1F | Grass | 37–39 | 30% |
 | Mt. Ember Summit Path 2F | Grass | 37–39 | 30% |
 | Mt. Ember Summit Path 2F | Rock Smash | 37–40 | 30% |

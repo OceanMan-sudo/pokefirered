@@ -26,7 +26,20 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Aron.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Mt. Ember Ruby Path 1F | Grass | 48–50 | 10% |
+| Mt. Ember Ruby Path 1F | Rock Smash | 48–50 | 10% |
+| Mt. Ember Ruby Path B1F | Grass | 48–50 | 10% |
+| Mt. Ember Ruby Path B1F | Rock Smash | 48–50 | 10% |
+| Mt. Ember Ruby Path B1F Stairs | Grass | 48–50 | 10% |
+| Mt. Ember Ruby Path B1F Stairs | Rock Smash | 48–50 | 10% |
+| Mt. Ember Ruby Path B2F | Grass | 48–50 | 10% |
+| Mt. Ember Ruby Path B2F | Rock Smash | 48–50 | 10% |
+| Mt. Ember Ruby Path B2F Stairs | Grass | 48–50 | 10% |
+| Mt. Ember Ruby Path B2F Stairs | Rock Smash | 48–50 | 10% |
+| Mt. Ember Ruby Path B3F | Grass | 48–50 | 10% |
+| Mt. Ember Ruby Path B3F | Rock Smash | 48–50 | 10% |
 
 ## Level-up moves
 

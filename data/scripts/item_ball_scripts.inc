@@ -625,6 +625,22 @@ MtEmber_Exterior_EventScript_ItemTM50::
 	finditem ITEM_TM50
 	end
 
+MtEmber_RubyPath_1F_EventScript_ItemMaxElixir::
+	finditem ITEM_MAX_ELIXIR
+	end
+
+MtEmber_RubyPath_B2F_EventScript_ItemLavaCookie::
+	finditem ITEM_LAVA_COOKIE
+	end
+
+MtEmber_RubyPath_B3F_EventScript_ItemMaxRevive::
+	finditem ITEM_MAX_REVIVE
+	end
+
+MtEmber_RubyPath_B3F_EventScript_ItemPPMax::
+	finditem ITEM_PP_MAX
+	end
+
 FourIsland_IcefallCave_1F_EventScript_ItemUltraBall::
 	finditem ITEM_ULTRA_BALL
 	end

@@ -25,7 +25,14 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Numel.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Mt. Ember Ruby Path 1F | Grass | 48–50 | 5% |
+| Mt. Ember Ruby Path B1F | Grass | 48–50 | 5% |
+| Mt. Ember Ruby Path B1F Stairs | Grass | 48–50 | 5% |
+| Mt. Ember Ruby Path B2F | Grass | 48–50 | 5% |
+| Mt. Ember Ruby Path B2F Stairs | Grass | 48–50 | 5% |
+| Mt. Ember Ruby Path B3F | Grass | 48–50 | 5% |
 
 ## Level-up moves
 

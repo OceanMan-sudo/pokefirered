@@ -25,7 +25,14 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Mt. Ember Ruby Path 1F | Rock Smash | 46–49 | 30% |
+| Mt. Ember Ruby Path B1F | Rock Smash | 46–49 | 30% |
+| Mt. Ember Ruby Path B1F Stairs | Rock Smash | 46–49 | 30% |
+| Mt. Ember Ruby Path B2F | Rock Smash | 46–49 | 30% |
+| Mt. Ember Ruby Path B2F Stairs | Rock Smash | 46–49 | 30% |
+| Mt. Ember Ruby Path B3F | Rock Smash | 46–49 | 30% |
 
 ## Level-up moves
 

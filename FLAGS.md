@@ -2,7 +2,7 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): `FLAG_0x12F` and up (0x12A to 0x12E taken 26 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409B` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): `FLAG_0x135` and up (0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409B` and up. 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
@@ -16,6 +16,10 @@ Free and checked (14 December 2026): `FLAG_0x12F` and up (0x12A to 0x12E taken 2
 | 0x129 | `FLAG_MET_ROCKET_TRIO_MT_MOON` (was `FLAG_0x129`) | JESSIE, JAMES and MEOWTH have stopped the player at Mt. Moon's entrance; they block it until beaten (25 December) |
 | 0x12F | `FLAG_MET_ROCKET_TRIO_SS_ANNE` (was `FLAG_0x12F`) | JESSIE, JAMES and MEOWTH have stopped the player in the S.S. ANNE's entrance hall; they block it until beaten (26 December) |
 | 0x130 | `FLAG_GOT_SILPH_CO_STARTER` (was `FLAG_0x130`) | Silph Co. 4F WORKER gave the third Johto starter for saving the building (26 December) |
+| 0x131 | `FLAG_HIDE_MT_EMBER_RUBY_PATH_1F_MAX_ELIXIR` (was `FLAG_0x131`) | Mt. Ember Ruby Path 1F item ball (25, 9), MAX ELIXIR (27 December) |
+| 0x132 | `FLAG_HIDE_MT_EMBER_RUBY_PATH_B2F_LAVA_COOKIE` (was `FLAG_0x132`) | Mt. Ember Ruby Path B2F item ball (13, 1), LAVA COOKIE (27 December) |
+| 0x133 | `FLAG_HIDE_MT_EMBER_RUBY_PATH_B3F_MAX_REVIVE` (was `FLAG_0x133`) | Mt. Ember Ruby Path B3F item ball (17, 2), MAX REVIVE (27 December) |
+| 0x134 | `FLAG_HIDE_MT_EMBER_RUBY_PATH_B3F_PP_MAX` (was `FLAG_0x134`) | Mt. Ember Ruby Path B3F item ball (3, 18), PP MAX (27 December) |
 | 0x113 | `FLAG_MET_LEGENDS_COLLECTOR` (was `FLAG_0x113`) | Cinnabar legends house collector: introduction heard (21 December) |
 | 0x114 | `FLAG_GOT_TM24_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x114`) | Cinnabar legends house collector: gave THUNDERBOLT for ZAPDOS (21 December) |
 | 0x115 | `FLAG_GOT_TM13_FROM_LEGENDS_COLLECTOR` (was `FLAG_0x115`) | Cinnabar legends house collector: gave ICE BEAM for ARTICUNO (21 December) |

@@ -31,12 +31,6 @@
 | Cerulean Cave 1F | Grass | 46 | 10% |
 | Cerulean Cave 2F | Grass | 49 | 20% |
 | Cerulean Cave B1F | Grass | 52 | 10% |
-| Mt. Ember Ruby Path 1F | Grass | 39–41 | 15% |
-| Mt. Ember Ruby Path B1F | Grass | 39–41 | 15% |
-| Mt. Ember Ruby Path B1F Stairs | Grass | 39–41 | 15% |
-| Mt. Ember Ruby Path B2F | Grass | 39–41 | 15% |
-| Mt. Ember Ruby Path B2F Stairs | Grass | 39–41 | 15% |
-| Mt. Ember Ruby Path B3F | Grass | 39–41 | 15% |
 | Mt. Ember Summit Path 1F | Grass | 39–41 | 15% |
 | Mt. Ember Summit Path 2F | Grass | 39–41 | 15% |
 | Mt. Ember Summit Path 3F | Grass | 39–41 | 15% |

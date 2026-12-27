@@ -173,7 +173,11 @@ OneIsland_PokemonCenter_1F_Text_YoullBeTradingFromTrainersFarAway::
     .string "trades over long distances.\p"
     .string "When I get finished, you'll be\n"
     .string "trading for exotic POKéMON from\l"
-    .string "TRAINERS far away.$"
+    .string "TRAINERS far away.\p"
+    .string "Of course, I don't actually know\n"
+    .string "anyone far away…\p"
+    .string "But it's about the journey, not\n"
+    .string "the destination! Right?$"
 
 OneIsland_PokemonCenter_1F_Text_NeedsSpecialGemstone::
     .string "But, there is a slight catch.\p"
@@ -270,7 +274,9 @@ OneIsland_PokemonCenter_1F_Text_ManagedToLinkWithHoennThankYou::
     .string "fully operational!\p"
     .string "{PLAYER}, I owe it all to you!\p"
     .string "Thanks to you, my dream came\n"
-    .string "true…$"
+    .string "true…\p"
+    .string "What will we use it for?\p"
+    .string "…I hadn't thought that far ahead.$"
 
 OneIsland_PokemonCenter_1F_Text_WishYouBestOfLuck::
     .string "I…\n"

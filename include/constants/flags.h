@@ -320,10 +320,10 @@
 #define FLAG_DID_SWINUB_TRADE    0x12E // was FLAG_0x12E
 #define FLAG_MET_ROCKET_TRIO_SS_ANNE 0x12F // was FLAG_0x12F: JESSIE, JAMES and MEOWTH have stopped the player in the entrance hall
 #define FLAG_GOT_SILPH_CO_STARTER 0x130 // was FLAG_0x130: Silph Co. 4F WORKER gave the Johto starter for saving the building
-#define FLAG_0x131               0x131
-#define FLAG_0x132               0x132
-#define FLAG_0x133               0x133
-#define FLAG_0x134               0x134
+#define FLAG_HIDE_MT_EMBER_RUBY_PATH_1F_MAX_ELIXIR 0x131 // was FLAG_0x131: Mt. Ember Ruby Path 1F item ball (25, 9)
+#define FLAG_HIDE_MT_EMBER_RUBY_PATH_B2F_LAVA_COOKIE 0x132 // was FLAG_0x132: Mt. Ember Ruby Path B2F item ball (13, 1)
+#define FLAG_HIDE_MT_EMBER_RUBY_PATH_B3F_MAX_REVIVE 0x133 // was FLAG_0x133: Mt. Ember Ruby Path B3F item ball (17, 2)
+#define FLAG_HIDE_MT_EMBER_RUBY_PATH_B3F_PP_MAX 0x134 // was FLAG_0x134: Mt. Ember Ruby Path B3F item ball (3, 18)
 #define FLAG_0x135               0x135
 #define FLAG_0x136               0x136
 #define FLAG_0x137               0x137
