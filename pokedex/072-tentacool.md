@@ -34,7 +34,6 @@
 | Five Island Memorial Pillar | Surfing | 5–40 | 60% |
 | Five Island Resort Gorgeous | Surfing | 5–40 | 60% |
 | Five Island Water Labyrinth | Surfing | 5–40 | 60% |
-| Four Island Icefall Cave Back | Surfing | 5–45 | 80% |
 | One Island | Surfing | 37–40 | 40% |
 | One Island Kindle Road | Surfing | 37–40 | 40% |
 | One Island Treasure Beach | Surfing | 37–40 | 40% |

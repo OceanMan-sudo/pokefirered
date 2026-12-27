@@ -25,7 +25,11 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Four Island | Super Rod | 45–50 | 20% |
+| Four Island Icefall Cave Back | Super Rod | 45–50 | 20% |
+| Four Island Icefall Cave Entrance | Super Rod | 45–50 | 20% |
 
 ## Level-up moves
 

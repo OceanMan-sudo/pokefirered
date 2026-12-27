@@ -40,8 +40,6 @@
 | Five Island Resort Gorgeous | Super Rod | 15–25 | 40% |
 | Five Island Water Labyrinth | Good Rod | 5–15 | 80% |
 | Five Island Water Labyrinth | Super Rod | 15–25 | 40% |
-| Four Island Icefall Cave Back | Good Rod | 5–15 | 80% |
-| Four Island Icefall Cave Back | Super Rod | 15–25 | 40% |
 | One Island | Good Rod | 28–33 | 60% |
 | One Island Kindle Road | Good Rod | 28–33 | 60% |
 | One Island Treasure Beach | Good Rod | 28–33 | 60% |

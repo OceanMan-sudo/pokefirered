@@ -31,8 +31,6 @@
 |---|---|---|---|
 | Cerulean Cave 1F | Super Rod | 20–30 | 40% |
 | Cerulean Cave B1F | Super Rod | 20–30 | 40% |
-| Four Island | Super Rod | 20–30 | 40% |
-| Four Island Icefall Cave Entrance | Super Rod | 20–30 | 40% |
 | Pallet Town | Good Rod | 18–21 | 60% |
 | Pallet Town | Super Rod | 25–30 | 40% |
 | Pallet Town | Surfing | 30–34 | 20% |

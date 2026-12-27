@@ -40,11 +40,9 @@
 | Five Island Memorial Pillar | Old Rod | 5 | 70% |
 | Five Island Resort Gorgeous | Old Rod | 5 | 70% |
 | Five Island Water Labyrinth | Old Rod | 5 | 70% |
-| Four Island | Good Rod | 5–15 | 20% |
-| Four Island | Old Rod | 5 | 70% |
-| Four Island Icefall Cave Back | Old Rod | 5 | 70% |
-| Four Island Icefall Cave Entrance | Good Rod | 5–15 | 20% |
-| Four Island Icefall Cave Entrance | Old Rod | 5 | 70% |
+| Four Island | Old Rod | 15–20 | 70% |
+| Four Island Icefall Cave Back | Old Rod | 15–20 | 70% |
+| Four Island Icefall Cave Entrance | Old Rod | 15–20 | 70% |
 | Fuchsia City | Good Rod | 5–15 | 100% |
 | Fuchsia City | Old Rod | 5–10 | 100% |
 | Fuchsia City | Super Rod | 15–40 | 99% |

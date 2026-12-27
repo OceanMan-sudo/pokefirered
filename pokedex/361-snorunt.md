@@ -25,7 +25,12 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Four Island Icefall Cave 1F | Grass | 45–48 | 30% |
+| Four Island Icefall Cave B1F | Grass | 45–48 | 30% |
+| Four Island Icefall Cave Back | Grass | 45–48 | 30% |
+| Four Island Icefall Cave Entrance | Grass | 45–48 | 30% |
 
 ## Level-up moves
 

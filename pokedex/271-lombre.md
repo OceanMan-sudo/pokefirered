@@ -26,7 +26,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Lotad.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Four Island | Good Rod | 30–35 | 20% |
 
 ## Level-up moves
 

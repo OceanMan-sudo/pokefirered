@@ -37,9 +37,9 @@
 | Five Island Memorial Pillar | Old Rod | 5 | 30% |
 | Five Island Resort Gorgeous | Old Rod | 5 | 30% |
 | Five Island Water Labyrinth | Old Rod | 5 | 30% |
-| Four Island | Old Rod | 5 | 30% |
-| Four Island Icefall Cave Back | Old Rod | 5 | 30% |
-| Four Island Icefall Cave Entrance | Old Rod | 5 | 30% |
+| Four Island | Old Rod | 15–20 | 30% |
+| Four Island Icefall Cave Back | Old Rod | 15–20 | 30% |
+| Four Island Icefall Cave Entrance | Old Rod | 15–20 | 30% |
 | One Island | Old Rod | 15–20 | 30% |
 | One Island Kindle Road | Old Rod | 15–20 | 30% |
 | One Island Treasure Beach | Old Rod | 15–20 | 30% |

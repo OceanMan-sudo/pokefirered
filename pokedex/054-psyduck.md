@@ -40,13 +40,6 @@
 | Five Island Memorial Pillar | Super Rod | 25–35 | 1% |
 | Five Island Resort Gorgeous | Super Rod | 25–35 | 1% |
 | Five Island Water Labyrinth | Super Rod | 25–35 | 1% |
-| Four Island | Super Rod | 15–35 | 5% |
-| Four Island | Surfing | 5–35 | 20% |
-| Four Island Icefall Cave Back | Grass | 41 | 5% |
-| Four Island Icefall Cave Back | Super Rod | 25–35 | 1% |
-| Four Island Icefall Cave Entrance | Grass | 41 | 5% |
-| Four Island Icefall Cave Entrance | Super Rod | 15–35 | 5% |
-| Four Island Icefall Cave Entrance | Surfing | 5–35 | 20% |
 | Route 23 | Good Rod | 25–30 | 20% |
 | Route 24 | Good Rod | 18–22 | 20% |
 | Route 24 | Surfing | 20–30 | 40% |

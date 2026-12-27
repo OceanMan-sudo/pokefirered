@@ -34,7 +34,6 @@
 | Five Island Memorial Pillar | Super Rod | 25–35 | 4% |
 | Five Island Resort Gorgeous | Super Rod | 25–35 | 4% |
 | Five Island Water Labyrinth | Super Rod | 25–35 | 4% |
-| Four Island Icefall Cave Back | Super Rod | 25–35 | 4% |
 | One Island | Super Rod | 35–39 | 40% |
 | One Island Kindle Road | Super Rod | 35–39 | 40% |
 | One Island Treasure Beach | Super Rod | 35–39 | 40% |

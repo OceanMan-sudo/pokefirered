@@ -27,8 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Four Island | Surfing | 5–25 | 80% |
-| Four Island Icefall Cave Entrance | Surfing | 5–15 | 20% |
 | Rock Tunnel 1F | Grass | 17–20 | 15% |
 | Route 10 | Grass | 16–18 | 25% |
 | Route 10 | Old Rod | 10–15 | 70% |

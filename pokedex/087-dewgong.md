@@ -27,9 +27,11 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Four Island Icefall Cave Back | Grass | 49–53 | 20% |
-| Four Island Icefall Cave Entrance | Grass | 49–53 | 20% |
-| Four Island Icefall Cave Entrance | Surfing | 35–40 | 20% |
+| Four Island | Super Rod | 45–50 | 40% |
+| Four Island Icefall Cave Back | Super Rod | 45–50 | 40% |
+| Four Island Icefall Cave Back | Surfing | 47–49 | 15% |
+| Four Island Icefall Cave Entrance | Super Rod | 45–50 | 40% |
+| Four Island Icefall Cave Entrance | Surfing | 47–49 | 15% |
 | Seafoam Islands B3F | Surfing | 35–39 | 15% |
 | Seafoam Islands B4F | Surfing | 35–39 | 15% |
 

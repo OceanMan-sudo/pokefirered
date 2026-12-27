@@ -27,11 +27,10 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Four Island Icefall Cave 1F | Grass | 45 | 10% |
-| Four Island Icefall Cave B1F | Grass | 45 | 10% |
-| Four Island Icefall Cave Back | Grass | 43–47 | 40% |
-| Four Island Icefall Cave Entrance | Grass | 43–47 | 40% |
-| Four Island Icefall Cave Entrance | Surfing | 5–35 | 40% |
+| Four Island Icefall Cave Back | Good Rod | 30–35 | 40% |
+| Four Island Icefall Cave Back | Surfing | 46–48 | 20% |
+| Four Island Icefall Cave Entrance | Good Rod | 30–35 | 40% |
+| Four Island Icefall Cave Entrance | Surfing | 46–48 | 20% |
 | Route 20 | Surfing | 30–40 | 20% |
 | Seafoam Islands B3F | Good Rod | 20–25 | 60% |
 | Seafoam Islands B3F | Surfing | 30–37 | 40% |

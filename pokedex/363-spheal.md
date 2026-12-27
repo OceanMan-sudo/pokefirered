@@ -26,7 +26,17 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Four Island | Good Rod | 30–35 | 20% |
+| Four Island Icefall Cave 1F | Grass | 45–48 | 30% |
+| Four Island Icefall Cave B1F | Grass | 45–48 | 30% |
+| Four Island Icefall Cave Back | Good Rod | 30–35 | 60% |
+| Four Island Icefall Cave Back | Grass | 45–48 | 30% |
+| Four Island Icefall Cave Back | Surfing | 45–47 | 40% |
+| Four Island Icefall Cave Entrance | Good Rod | 30–35 | 60% |
+| Four Island Icefall Cave Entrance | Grass | 45–48 | 30% |
+| Four Island Icefall Cave Entrance | Surfing | 45–47 | 40% |
 
 ## Level-up moves
 

@@ -29,7 +29,6 @@
 |---|---|---|---|
 | Cinnabar Island | Good Rod | 25–30 | 20% |
 | Five Island | Super Rod | 15–25 | 40% |
-| Four Island Icefall Cave Back | Super Rod | 15–25 | 40% |
 | One Island | Good Rod | 30–35 | 20% |
 | One Island Kindle Road | Good Rod | 30–35 | 20% |
 | One Island Treasure Beach | Good Rod | 30–35 | 20% |

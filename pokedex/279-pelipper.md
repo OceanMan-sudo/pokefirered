@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Wingull.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Four Island | Surfing | 48–50 | 5% |
 
 ## Level-up moves
 

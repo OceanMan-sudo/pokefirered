@@ -42,10 +42,6 @@
 | Five Island Lost Cave Room 7 | Grass | 37 | 20% |
 | Five Island Lost Cave Room 8 | Grass | 37 | 20% |
 | Five Island Lost Cave Room 9 | Grass | 37 | 20% |
-| Four Island Icefall Cave 1F | Grass | 40 | 10% |
-| Four Island Icefall Cave B1F | Grass | 40 | 10% |
-| Four Island Icefall Cave Back | Grass | 40 | 10% |
-| Four Island Icefall Cave Entrance | Grass | 40 | 10% |
 | Mt. Moon 1F | Grass | 8–10 | 40% |
 | Mt. Moon B2F | Grass | 9–11 | 24% |
 | Pokémon Tower 3F | Grass | 15–20 | 20% |

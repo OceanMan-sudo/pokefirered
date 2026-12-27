@@ -35,9 +35,6 @@
 | Five Island Memorial Pillar | Good Rod | 5–15 | 20% |
 | Five Island Resort Gorgeous | Good Rod | 5–15 | 20% |
 | Five Island Water Labyrinth | Good Rod | 5–15 | 20% |
-| Four Island | Good Rod | 5–15 | 20% |
-| Four Island Icefall Cave Back | Good Rod | 5–15 | 20% |
-| Four Island Icefall Cave Entrance | Good Rod | 5–15 | 20% |
 | Route 19 | Super Rod | 15–19 | 40% |
 | Route 20 | Super Rod | 15–19 | 40% |
 | Route 21 North | Super Rod | 15–19 | 40% |

@@ -34,7 +34,6 @@
 | Five Island Memorial Pillar | Surfing | 35–40 | 20% |
 | Five Island Resort Gorgeous | Surfing | 35–40 | 20% |
 | Five Island Water Labyrinth | Surfing | 35–40 | 20% |
-| Four Island Icefall Cave Back | Surfing | 35–45 | 15% |
 | One Island | Super Rod | 37–41 | 15% |
 | One Island | Surfing | 39–42 | 15% |
 | One Island Kindle Road | Super Rod | 37–41 | 15% |

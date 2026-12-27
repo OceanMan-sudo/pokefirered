@@ -45,10 +45,6 @@
 | Five Island Lost Cave Room 7 | Grass | 41–43 | 20% |
 | Five Island Lost Cave Room 8 | Grass | 41–43 | 20% |
 | Five Island Lost Cave Room 9 | Grass | 41–43 | 20% |
-| Four Island Icefall Cave 1F | Grass | 45–48 | 25% |
-| Four Island Icefall Cave B1F | Grass | 45–48 | 25% |
-| Four Island Icefall Cave Back | Grass | 45–48 | 25% |
-| Four Island Icefall Cave Entrance | Grass | 45–48 | 25% |
 | Seafoam Islands 1F | Grass | 34–38 | 20% |
 | Seafoam Islands B1F | Grass | 34–38 | 20% |
 | Seafoam Islands B2F | Grass | 34–38 | 20% |

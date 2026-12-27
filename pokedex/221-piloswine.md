@@ -27,6 +27,10 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Four Island Icefall Cave 1F | Grass | 48–50 | 10% |
+| Four Island Icefall Cave B1F | Grass | 48–50 | 10% |
+| Four Island Icefall Cave Back | Grass | 48–50 | 10% |
+| Four Island Icefall Cave Entrance | Grass | 48–50 | 10% |
 | Seafoam Islands 1F | Grass | 36–38 | 10% |
 | Seafoam Islands B1F | Grass | 36–38 | 10% |
 | Seafoam Islands B2F | Grass | 36–38 | 10% |

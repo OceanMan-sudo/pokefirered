@@ -26,7 +26,17 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Spheal.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Four Island | Super Rod | 45–50 | 40% |
+| Four Island Icefall Cave 1F | Grass | 47–49 | 10% |
+| Four Island Icefall Cave B1F | Grass | 47–49 | 10% |
+| Four Island Icefall Cave Back | Grass | 47–49 | 10% |
+| Four Island Icefall Cave Back | Super Rod | 45–50 | 40% |
+| Four Island Icefall Cave Back | Surfing | 45–47 | 20% |
+| Four Island Icefall Cave Entrance | Grass | 47–49 | 10% |
+| Four Island Icefall Cave Entrance | Super Rod | 45–50 | 40% |
+| Four Island Icefall Cave Entrance | Surfing | 45–47 | 20% |
 
 ## Level-up moves
 

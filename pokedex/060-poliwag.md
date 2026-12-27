@@ -33,10 +33,6 @@
 | Cerulean Cave 1F | Super Rod | 15–25 | 40% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 60% |
 | Cerulean Cave B1F | Super Rod | 15–25 | 40% |
-| Four Island | Good Rod | 5–15 | 60% |
-| Four Island | Super Rod | 15–25 | 40% |
-| Four Island Icefall Cave Entrance | Good Rod | 5–15 | 60% |
-| Four Island Icefall Cave Entrance | Super Rod | 15–25 | 40% |
 | Pallet Town | Old Rod | 5–10 | 70% |
 | Pallet Town | Surfing | 20–25 | 40% |
 | Route 12 | Grass | 22–26 | 20% |
