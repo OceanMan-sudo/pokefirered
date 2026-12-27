@@ -12,7 +12,7 @@ These are the owner's standing instructions.
 2. **Learnset work is under way.** Follow [LEARNSETS.md](LEARNSETS.md), and change a learnset only once the owner has approved it.
 3. Work on the `claude-edits` branch. Leave `master` untouched.
 4. The owner is new to the terminal. Give copy-and-paste commands and plain explanations.
-5. **Remind the owner to remove the debug menu** before version 1 is finished. Steps are in [TODO.md](TODO.md) under "Removing the debug menu".
+5. **Leave the debug menu in until the owner says to remove it, and don't remind him** (owner, 27 December). Steps for when he asks are in [TODO.md](TODO.md) under "Removing the debug menu".
 6. **Any chat must be able to carry on.** Follow the steps below.
 7. **When asking the owner to test trainers or wild Pokémon, suggest a test team** (species and levels) that fits that point in the game, so difficulty is checked against a realistic party.
 8. **When describing an area's wild Pokémon, always give their levels** along with the species and chances.
