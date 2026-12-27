@@ -26,3 +26,12 @@ Status: **the Rocket has the owner's new team (built 27 December); the owner did
 | OLD ROD (15-20) | MAGIKARP 70%, BARBOACH 30% | MAGIKARP 70%, TENTACOOL 30% | as Entrance |
 | GOOD ROD (30-35) | BARBOACH 60%, CORPHISH 20%, GOLDEEN 20% | CLAMPERL 60%, LUVDISC 20%, SHELLDER 20% | as Entrance |
 | SUPER ROD (45-50) | WHISCASH 40%, CRAWDAUNT 40%, GYARADOS 15%, DEWGONG 4%, WALREIN 1% | CLAMPERL 40%, LUVDISC 40%, SHARPEDO 15%, CLOYSTER 4%, WAILORD 1% | as Entrance |
+
+## Wild tables: the owner's (27 December, not in the game yet; two questions open)
+- **Walking, whole cave:** SNORUNT 45-48 30%, SPHEAL 45-48 30%, SWINUB 45-47 20%, SEALEO 47-49 10%, PILOSWINE 48-50 10% (slots 20/20/10/10/10/10/5/5/4/4/1/1: SNORUNT 45-47, SPHEAL 45-47, SWINUB 45-47 x2, SNORUNT 46-48, SPHEAL 46-48, SEALEO 47-49 x2, PILOSWINE 48-50 x2, PILOSWINE 50 x2).
+- **Surfing, whole cave:** SPHEAL 45-47 40%, SEALEO 45-47 20%, SEEL 46-48 20%, DEWGONG 47-49 15%, DEWGONG 48-50 5%.
+- **Surfing, town:** WINGULL 45-47 40%, 45-47 20%, 46-48 20%, 47-49 15%, PELIPPER 48-50 5%.
+- **OLD ROD everywhere (15-20):** GOLDEEN 70%, REMORAID 30%.
+- **GOOD ROD (30-35):** back room SPHEAL 60%, SEEL 20%+20%; "entrance and town" LOTAD 60%, LOMBRE 20%, SPHEAL 20%.
+- **SUPER ROD everywhere (45-50):** SEALEO 40%, DEWGONG 40%, LUVDISC 15%+4%+1%.
+- **Asked:** (1) LAPRAS in the last surfing slot (5%) in place of DEWGONG, because LORELEI's story and the POKéMON CENTER man say it lives there; (2) does the cave entrance use the back room's GOOD ROD, leaving LOTAD to the town (Claude's suggestion, since he wants entrance and back the same)?
