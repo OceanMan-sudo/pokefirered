@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Four Island's FAT MEN (27 December, owner, [notes](docs/owner_notes/2026-12-27_four_island_fat_men.md)):** show them a WALREIN and one teaches IRON HEAD, once (67 POKéMON can learn it); then also 2,000 COINS at the Game Corner prize room. Quest played through in an emulator. *Not yet tested.*
 - **Four Island and ICEFALL CAVE wild POKéMON (27 December, owner's tables, [notes](docs/owner_notes/2026-12-27_icefall_cave.md)):** SNORUNT, SPHEAL, SWINUB, SEALEO and PILOSWINE at 45-50 in the whole cave, LAPRAS 5% when surfing there, WINGULL and PELIPPER around the town. *Not yet tested.*
 - **BIRCH's lab music (27 December, owner):** Emerald's own lab theme (`MUS_RSE_BIRCH_LAB`). Played and recorded in an emulator. *Not yet tested.*
 - **ICEFALL CAVE Rocket (27 December, owner's team):** PILOSWINE 55 and GLALIE 55 in place of two ZUBAT and a GOLBAT. *Not yet tested.*
