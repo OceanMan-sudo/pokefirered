@@ -23,8 +23,9 @@ Status: **yard, sign and rival's lines built (27 December, waiting for the owner
 - Four Island POKéMON CENTER 1F: replace the line about the DAY-CARE people finding EGGS.
 - DESIGN.md: Day Care only on Route 5.
 
-## BIRCH's lines (draft, not approved)
-1. First talk: "Oh, hello there! Sorry about the mess. / I'm PROFESSOR BIRCH, from the HOENN region. / I come out to the SEVII ISLANDS now and then to study the POKéMON here. / Fieldwork beats sitting at a desk! / My assistants are out there right now, giving me a hand. / …Hold on. You're {PLAYER}, aren't you? / PROF. OAK told me all about you! The new CHAMPION, and still working on that POKéDEX! / I'd like you to have a HOENN POKéMON. Go on, pick one from the table!"
+## BIRCH's lines (second draft, 27 December, not approved)
+Owner's changes to the first draft: a little more talk before the offer; don't say his assistants are raising the other two; say many HOENN trainers start their journey with these POKéMON.
+1. First talk: "Oh, hello there! Sorry about the mess. / I'm PROFESSOR BIRCH, from the HOENN region. / I come out to the SEVII ISLANDS now and then to study the POKéMON here. / Fieldwork beats sitting at a desk! / My assistants are out there right now, giving me a hand. / …Hold on. You're {PLAYER}, aren't you? / PROF. OAK told me all about you! The new CHAMPION, and still working on that POKéDEX! / He says you've got a real way with POKéMON. Coming from him, that's high praise! / You know, HOENN has all sorts of POKéMON you won't find in KANTO. / I brought a few of them along with me. See those three on the table? / Lots of trainers in HOENN start their journey with one of them. / I'd like you to have one, too. Go on, take your pick!"
 2. Choosing: "So, you like TREECKO, the GRASS-type POKéMON?" (TORCHIC FIRE, MUDKIP WATER) yes/no
-3. After: "An excellent choice! Take good care of it. / My assistants will be raising the other two. / If you run into them, say hello for me!"
+3. After: "An excellent choice! / Many great journeys in HOENN began with that very POKéMON. / Take good care of it, {PLAYER}!"
 4. Later talks: "How's your {starter} doing? / If you see my assistants out there, tell them not to skip lunch!"
