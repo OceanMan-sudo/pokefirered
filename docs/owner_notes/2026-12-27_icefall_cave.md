@@ -24,9 +24,11 @@ Status: **the Rocket has the owner's new team (built 27 December); so are the ow
 - **SUPER ROD everywhere (45-50):** SEALEO 40%, DEWGONG 40%, LUVDISC 15%+4%+1%.
 
 ## REGICE
-Owner, 27 December: REGICE behind a new door above the waterfall, an ordinary catch (no boss battle) with HOENN legendary music, a ROCKET GRUNT blocking the door until LORELEI's scene. Built the same day; waiting for his test.
+Owner, 27 December: REGICE behind a new door above the waterfall, an ordinary catch (no boss battle) with HOENN legendary music, a ROCKET GRUNT blocking the door until LORELEI's scene. Built the same day; **tested by the owner ("works perfectly"), and so is the rest of the cave.** The room was then redone (below), to test.
 - Door on the Entrance map at (19, 5). The guard (19, 6) shares `FLAG_HIDE_ICEFALL_CAVE_ROCKETS` with the back room's Rockets, so he leaves with them (a save past the scene never sees him).
-- New map `FourIsland_IcefallCave_RegiceRoom` (15x15, last in `gMapGroup_SpecialArea`), no wild POKeMON; edit it freely in Porymap. The ice slides you straight up to REGICE at (7, 4).
+- New map `FourIsland_IcefallCave_RegiceRoom` (13x15, last in `gMapGroup_SpecialArea`), no wild POKeMON; edit it freely in Porymap. REGICE at (6, 3).
+- **Room redone (owner, 27 December):** symmetrical, crystal pillars with both halves (tile 0x29F above 0x2A7), and a small ice puzzle: seven rocks at (3, 6), (4, 9), (5, 7), (6, 10), (7, 9), (8, 5), (9, 8). Solution: from the door 2 right, slide up, left, up. Checked with a search: every column is blocked, and you can always get back out and always reach REGICE.
 - Lv 60 (owner; AMNESIA, ICE BEAM, ZAP CANNON, LOCK-ON). If you run (owner; "REGICE vanished into the ice!") or it faints, it is gone until the next Hall of Fame, like the birds (`EventScript_RespawnRegice`). Flags 0x137-0x139.
 - Music: Emerald's `mus_vs_regi` as `MUS_RSE_VS_REGI` (354) with `voicegroup193`; `StartLegendaryBattle` already plays it for REGIROCK and REGISTEEL too.
+- **Cave music (owner asked for Emerald's):** ICEFALL CAVE plays Emerald's Mt. Pyre song (`MUS_RSE_MT_PYRE`), which Emerald also uses for its own ice cave, Shoal Cave; REGICE's room plays the Regi caves' song (`MUS_RSE_SEALED_CHAMBER`). Waiting for his ears.
 - Debug menu: LEGENDS list > REGICE warps there and brings it back.

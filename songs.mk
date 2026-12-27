@@ -851,3 +851,9 @@ $(MID_SUBDIR)/mus_rse_birch_lab.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_rse_vs_regi.s: %.s: %.mid
 	$(MID) $< $@ -E -R$(STD_REVERB) -G193 -V080
+
+$(MID_SUBDIR)/mus_rse_mt_pyre.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G194 -V088
+
+$(MID_SUBDIR)/mus_rse_sealed_chamber.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G195 -V100

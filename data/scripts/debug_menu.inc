@@ -858,7 +858,7 @@ EventScript_DebugLegendMoltres::
 EventScript_DebugLegendRegice::
 	clearflag FLAG_FOUGHT_REGICE
 	call EventScript_DebugBeforeWarp
-	warp MAP_FOUR_ISLAND_ICEFALL_CAVE_REGICE_ROOM, 7, 11
+	warp MAP_FOUR_ISLAND_ICEFALL_CAVE_REGICE_ROOM, 6, 11
 	waitstate
 	releaseall
 	end

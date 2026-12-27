@@ -362,6 +362,8 @@
 #define MUS_HG_POKEATHLON         352
 #define MUS_RSE_BIRCH_LAB         353 // Emerald's own song and instruments (not from arrange.py)
 #define MUS_RSE_VS_REGI           354 // Emerald's REGIROCK, REGICE and REGISTEEL battle song
+#define MUS_RSE_MT_PYRE           355 // Emerald's Mt. Pyre and Shoal Cave song: ICEFALL CAVE
+#define MUS_RSE_SEALED_CHAMBER    356 // Emerald's song for the Regi caves: REGICE's room
 
 #define MUS_NONE                    0xFFFF
 

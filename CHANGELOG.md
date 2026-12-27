@@ -12,12 +12,13 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
-- **REGICE in ICEFALL CAVE (27 December, owner, [notes](docs/owner_notes/2026-12-27_icefall_cave.md#regice)):** a door above the waterfall, blocked by a ROCKET until LORELEI's scene, leads to a new ice room; REGICE Lv 60, ordinary catch, gone until the next Hall of Fame if you run or it faints, Emerald's Regi battle song. Emulator: guard, door, slide, battle, catch and running work. *Not yet tested.*
+- **REGICE's room and ICEFALL CAVE music (27 December, owner):** the room is symmetrical with whole pillars and a three-slide ice puzzle; the cave plays Emerald's Mt. Pyre / Shoal Cave song and the room the Regi caves' song. Puzzle and music checked in an emulator. *Not yet tested.*
+- **REGICE in ICEFALL CAVE (27 December, owner, [notes](docs/owner_notes/2026-12-27_icefall_cave.md#regice)):** a door above the waterfall, blocked by a ROCKET until LORELEI's scene, leads to a new ice room; REGICE Lv 60, ordinary catch, gone until the next Hall of Fame if you run or it faints, Emerald's Regi battle song. Emulator: guard, door, slide, battle, catch and running work. *Tested and working (owner, 27 December).*
 - **Four Island (27 December, owner):** surfing in town is now LOTAD, LOMBRE and SPHEAL; the FAT MEN say "Crack!". *Not yet tested.*
 - **Four Island's FAT MEN (27 December, owner, [notes](docs/owner_notes/2026-12-27_four_island_fat_men.md)):** show them a WALREIN and one teaches IRON HEAD, once (67 POKéMON can learn it); then also 2,000 COINS at the Game Corner prize room. Quest played through in an emulator. *Not yet tested.*
-- **Four Island and ICEFALL CAVE wild POKéMON (27 December, owner's tables, [notes](docs/owner_notes/2026-12-27_icefall_cave.md)):** SNORUNT, SPHEAL, SWINUB, SEALEO and PILOSWINE at 45-50 in the whole cave, LAPRAS 5% when surfing there, WINGULL and PELIPPER around the town. *Not yet tested.*
+- **Four Island and ICEFALL CAVE wild POKéMON (27 December, owner's tables, [notes](docs/owner_notes/2026-12-27_icefall_cave.md)):** SNORUNT, SPHEAL, SWINUB, SEALEO and PILOSWINE at 45-50 in the whole cave, LAPRAS 5% when surfing there, WINGULL and PELIPPER around the town. *Tested and working (owner, 27 December).*
 - **BIRCH's lab music (27 December, owner):** Emerald's own lab theme (`MUS_RSE_BIRCH_LAB`). Played and recorded in an emulator. *Not yet tested.*
-- **ICEFALL CAVE Rocket (27 December, owner's team):** PILOSWINE 55 and GLALIE 55 in place of two ZUBAT and a GOLBAT. *Not yet tested.*
+- **ICEFALL CAVE Rocket (27 December, owner's team):** PILOSWINE 55 and GLALIE 55 in place of two ZUBAT and a GOLBAT. *Tested and working (owner, 27 December).*
 - **STRENGTH stays on in every dungeon (27 December, owner):** use it once and it lasts from floor to floor until you leave: Mt. Ember (outside, summit and Ruby Path), Victory Road and Seafoam. *Not yet tested.*
 - **Celadon Dept. Store 3F poster (27 December, owner):** now reads "POKéMON RED and GREEN. Where it all began!" *Not yet tested.*
 - **Overworld POKéMON seen in the POKéDEX (27 December, owner's report):** LOTAD, ZIGZAGOON and SKITTY (Four Island) and Celadon's KOFFING were missing from the list; talking to them now counts. *Not yet tested.*
