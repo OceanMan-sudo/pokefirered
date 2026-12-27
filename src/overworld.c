@@ -792,11 +792,14 @@ static void LoadMapFromWarp(bool32 unused)
     LoadObjEventTemplatesFromHeader();
     isOutdoors = IsMapTypeOutdoors(gMapHeader.mapType);
 
-    // Seafoam Islands (owner, 21 December 2026): STRENGTH stays on from floor to floor, ladders and falls
-    // included, until you leave the islands
+    // Every dungeon (owner, 27 December 2026; Seafoam only since 21 December): STRENGTH stays on from floor to
+    // floor, ladders and falls included, until you leave the area. Mt. Ember's outside counts as part of it.
+    // Towns and buildings are left out
     keepStrength = FlagGet(FLAG_SYS_USE_STRENGTH)
-                && gMapHeader.regionMapSectionId == MAPSEC_SEAFOAM_ISLANDS
-                && GetLastUsedWarpMapSectionId() == MAPSEC_SEAFOAM_ISLANDS;
+                && gMapHeader.regionMapSectionId == GetLastUsedWarpMapSectionId()
+                && gMapHeader.mapType != MAP_TYPE_TOWN
+                && gMapHeader.mapType != MAP_TYPE_CITY
+                && gMapHeader.mapType != MAP_TYPE_INDOOR;
     TrySetMapSaveWarpStatus();
     ClearTempFieldEventData();
     if (keepStrength)

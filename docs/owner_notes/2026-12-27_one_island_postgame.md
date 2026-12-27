@@ -1,6 +1,6 @@
 # One Island after the Champion (27 December 2026)
 
-Status: **walked through from the scripts; see the owner's decisions below.**
+Status: **built; the RUBY quest is tested and good (owner, 27 December).** His one wish, STRENGTH staying on between floors, now applies in every dungeon.
 
 ## How it works today (FireRed's quest, opened by `FLAG_SYS_GAME_CLEAR`)
 | Step | What happens | State (`VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F`) |
@@ -16,7 +16,7 @@ Status: **walked through from the scripts; see the owner's decisions below.**
 
 ## Owner's decisions (27 December)
 - **Rockets stay in the late 40s** so they don't overshadow the ELITE FOUR. Built: GRUNT 43 has MAROWAK and SANDSLASH, GRUNT 44 has SNEASEL and MURKROW, all 49, level-up moves.
-- **Ruby Path tables, CELIO's lines and four items:** approved with his changes (MAX REVIVE instead of SCOPE LENS, LAIRON 10%, CAMERUPT 5%). Built; to test.
+- **Ruby Path tables, CELIO's lines and four items:** approved with his changes (MAX REVIVE instead of SCOPE LENS, LAIRON 10%, CAMERUPT 5%). Built.
 
 ## As built
 | Way | Table (all six floors with wild POKéMON) |
