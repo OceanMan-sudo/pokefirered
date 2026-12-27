@@ -24,7 +24,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-04 | High | Confirmed | Only Mewtwo can learn the Route 15 elemental punches | Fixed, tested |
 | BUG-05 | Medium | Confirmed | Confusion and disobedience self-hits use the wrong damage rules | Fixed, tested |
 | BUG-06 | Medium | Confirmed | Victory music never plays after knocking out a wild Pokémon | Fixed, tested |
-| BUG-07 | Medium | Confirmed | NPC hints mention things that are not in the game | Partly fixed: only the Vermilion GOOD ROD hint (CHINCHOU) is left, for the water sweep |
+| BUG-07 | Medium | Confirmed | NPC hints mention things that are not in the game | Fixed: CHINCHOU bites on the GOOD ROD in Vermilion since the water sweep (24 December) |
 | BUG-08 | Medium | Confirmed | Seafoam Resort cannot be reached and its exits are wrong | Open: unfinished area (version 1) |
 | BUG-09 | Medium | Likely | Two doors lead to the wrong place | Fixed 21 December (Cinnabar to test) |
 | BUG-10 | Medium | Confirmed | Build fails on case-sensitive computers (Seafoam folder name) | Fixed |
@@ -38,7 +38,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-18 | Low | Confirmed | Typos and small code tidiness issues | Partly fixed: the text typos are gone; code tidiness, Growth's description and the root screenshots are left |
 | BUG-19 | Low | Confirmed | In double battles the enemy can try to switch in a Pokémon already out (from the original game) | Fixed (too rare to check in play) |
 | BUG-20 | Medium | Confirmed | Walking from Route 8 into Lavender Town shows Lavender's BOY and WORKER in MILTANK and TAUROS colours | Fixed, tested |
-| BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again | Fixed, not yet tested |
+| BUG-21 | Low | Confirmed | After a catch, if catch EXP opens the move-learning screen, the caught POKéMON is drawn again | Fixed, tested 27 December |
 | BUG-22 | Medium | Confirmed | After the Route 18 BUTCH & CASSIDY battle the player faces the wrong way, stops pedalling and ignores the slope until leaving the area | Fixed, tested |
 | BUG-23 | High | Confirmed | Three Island: the man who gives the FULL RESTORE repeats himself forever and never really gives it | Fixed, tested |
 | BUG-24 | Low | Confirmed | Bosses rarely switch when walled: their damage estimate comes out four times too high | Fixed, tested 23 December |
