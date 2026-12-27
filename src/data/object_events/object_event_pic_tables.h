@@ -2192,6 +2192,54 @@ static const struct SpriteFrameImage sPicTable_Drowzee[] = {
     overworld_frame(gObjectEventPic_Drowzee, 4, 4, 8),
 };
 
+static const struct SpriteFrameImage sPicTable_ProfBirch[] = {
+    overworld_frame(gObjectEventPic_ProfBirch, 2, 4, 0),
+    overworld_frame(gObjectEventPic_ProfBirch, 2, 4, 1),
+    overworld_frame(gObjectEventPic_ProfBirch, 2, 4, 2),
+    overworld_frame(gObjectEventPic_ProfBirch, 2, 4, 3),
+    overworld_frame(gObjectEventPic_ProfBirch, 2, 4, 4),
+    overworld_frame(gObjectEventPic_ProfBirch, 2, 4, 5),
+    overworld_frame(gObjectEventPic_ProfBirch, 2, 4, 6),
+    overworld_frame(gObjectEventPic_ProfBirch, 2, 4, 7),
+    overworld_frame(gObjectEventPic_ProfBirch, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Lotad[] = {
+    overworld_frame(gObjectEventPic_Lotad, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Lotad, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Lotad, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Lotad, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Lotad, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Lotad, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Lotad, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Lotad, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Lotad, 4, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Zigzagoon[] = {
+    overworld_frame(gObjectEventPic_Zigzagoon, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Zigzagoon, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Zigzagoon, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Zigzagoon, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Zigzagoon, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Zigzagoon, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Zigzagoon, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Zigzagoon, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Zigzagoon, 4, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Skitty[] = {
+    overworld_frame(gObjectEventPic_Skitty, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Skitty, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Skitty, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Skitty, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Skitty, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Skitty, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Skitty, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Skitty, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Skitty, 4, 4, 8),
+};
+
 // Standing only: no walking frames (like LANCE)
 static const struct SpriteFrameImage sPicTable_LegendsCollector[] = {
     overworld_frame(gObjectEventPic_LegendsCollector, 2, 4, 0),

@@ -502,6 +502,10 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_DROWZEE                        0x1136
 #define OBJ_EVENT_PAL_TAG_STEVEN                         0x1137
 #define OBJ_EVENT_PAL_TAG_BRENDAN_EMERALD                0x1138
+#define OBJ_EVENT_PAL_TAG_PROF_BIRCH                     0x1139
+#define OBJ_EVENT_PAL_TAG_LOTAD                          0x113A
+#define OBJ_EVENT_PAL_TAG_ZIGZAGOON                      0x113B
+#define OBJ_EVENT_PAL_TAG_SKITTY                         0x113C
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -561,6 +565,10 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Drowzee,                 OBJ_EVENT_PAL_TAG_DROWZEE},
     {gObjectEventPal_Steven,                  OBJ_EVENT_PAL_TAG_STEVEN},
     {gObjectEventPal_BrendanEmerald,          OBJ_EVENT_PAL_TAG_BRENDAN_EMERALD},
+    {gObjectEventPal_ProfBirch,               OBJ_EVENT_PAL_TAG_PROF_BIRCH},
+    {gObjectEventPal_Lotad,                   OBJ_EVENT_PAL_TAG_LOTAD},
+    {gObjectEventPal_Zigzagoon,               OBJ_EVENT_PAL_TAG_ZIGZAGOON},
+    {gObjectEventPal_Skitty,                  OBJ_EVENT_PAL_TAG_SKITTY},
     {},
 };
 
@@ -8206,7 +8214,9 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
 
     // Sprites with no reflection: EXEGGCUTE's showed glitched in the Celadon City pond (6 December);
     // KOFFING shares its palette and floats near the Celadon fountain (8 December)
-    if (objEvent->graphicsId == OBJ_EVENT_GFX_EXEGGCUTE || objEvent->graphicsId == OBJ_EVENT_GFX_KOFFING)
+    // LOTAD, ZIGZAGOON and SKITTY stand by the ponds in BIRCH's yard with no reflection palettes of their own (27 December)
+    if (objEvent->graphicsId == OBJ_EVENT_GFX_EXEGGCUTE || objEvent->graphicsId == OBJ_EVENT_GFX_KOFFING
+     || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_SKITTY))
     {
         objEvent->hasReflection = 0;
         return;

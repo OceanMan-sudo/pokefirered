@@ -1,31 +1,30 @@
 # Four Island: PROFESSOR BIRCH's remote lab (27 December 2026)
 
-Status: **owner's idea, reviewed; nothing built. Waiting for his answers to the open questions.**
+Status: **yard, sign and rival's lines built (27 December, waiting for the owner's test). Lab room and BIRCH's lines are drafts waiting for his approval.**
 
 ## Owner's decisions
-- The Four Island Day Care goes (no longer needed). BIRCH's remote lab replaces it.
-- Interior becomes a lab with BIRCH in it. He explains that he comes to the SEVII ISLANDS at times to study POKéMON, and that his assistants are out assisting.
-- He has heard of the player from OAK and gives one of the three HOENN starters (player chooses). The choice also sets BRENDAN's and MAY's teams.
-- BRENDAN and MAY are boss battles, met after getting the RUBY and SAPPHIRE.
-- Exterior: small changes only, mainly the backyard.
-- Rival's Four Island scene: no Day Care or EGG talk; he has been visiting BIRCH, and is heading back to PALLET TOWN for now to keep training. His permanent place around Pallet comes later.
+- The Four Island Day Care goes; BIRCH's remote lab replaces it, in the same building. BIRCH explains that he visits the SEVII ISLANDS to study POKéMON and that his assistants are out assisting.
+- He has heard of the player from OAK and gives one of the three HOENN starters. The choice also sets BRENDAN's and MAY's teams later.
+- **BRENDAN and MAY's battles wait** until the RUBY/SAPPHIRE quest is finished: where, when, levels and teams are decided then. Don't build them now.
+- **The rival's Six Island scene stays as it is**, including his leaving for home. On Four Island he only says he visited BIRCH (no going home, no EGGS).
+- Yard: LOTAD, ZIGZAGOON and SKITTY from the owner's Gen 3 sheet (project file `26828.png`), small changes only.
+- His place around PALLET comes later.
 
-## Found in the files
-- S.S. ANNE 2F Room 6 already sets this up: BRENDAN says they are going to the SEVII ISLANDS to help PROFESSOR BIRCH.
-- **Rival's Six Island POKéMON CENTER scene conflicts:** he is still in the islands and says there that he is leaving for home. Drop it if he leaves from Four Island. It also sets `VAR_MAP_SCENE_FOUR_ISLAND` to 1.
-- His Four Island line "I saw someone we both know on this island" is the hint for LORELEI at ICEFALL CAVE: keep it in some form.
-- Day Care storage is shared with Route 5, so POKéMON and EGGS left there can be collected at Route 5 (and its DAY-CARE LADY).
-- Four Island POKéMON CENTER 1F: an NPC talks about the DAY-CARE people finding EGGS; needs a new line.
-- Reuse: `gTileset_Lab`; TRAINER_BRENDAN / TRAINER_MAY entries (3 each, dummy parties) with battle pictures; overworlds BRENDAN_EMERALD (190) and RS_MAY. Missing: BIRCH's overworld sprite (Emerald has one).
-- The yard's DODUO, NIDORANs and PSYDUCK are plain objects without scripts. The DAY-CARE MAN is object 1 and the rival is 10 (`LOCALID_RIVAL`): renumber if objects are removed.
+## Built
+- Yard: the three HOENN POKéMON replace DODUO, the NIDORANs and PSYDUCK; each has a cry and a short line. LOTAD in the right pond (18, 9), ZIGZAGOON on a new dirt patch (20-22, 8-9), SKITTY by the left pond (12, 9). Flowers moved. Sign (10, 14): "PROF. BIRCH'S REMOTE LAB".
+- The DAY-CARE MAN is gone, so the gate (16, 12-13) is open and the yard can be walked. POKéMON and EGGS left there are collected at Route 5 (same storage).
+- Colours: no clash. Each has its own exact palette: ZIGZAGOON special slot, LOTAD blue slot, SKITTY green slot. The only other green sprite on the map is the rival (8, 25), never on screen with the yard. **Don't add blue or green sprites near the yard.** No reflections in the ponds, like EXEGGCUTE.
+- Rival: new lines (`FourIsland_Text_RivalVisitedBirch`); he keeps the LORELEI hint. He is object 8 now (`LOCALID_RIVAL`).
+- BIRCH's overworld sprite is in (`OBJ_EVENT_GFX_PROF_BIRCH`, special slot), not placed yet.
 
-## Claude's proposal (not approved)
-- Starter at level 5, like OAK's and STEVEN's gifts.
-- BRENDAN has the starter that beats the player's, MAY the remaining one, fully evolved.
-- Battles in the lab's yard after CELIO gets the SAPPHIRE, levels 62-65 (League 51-60, STEVEN 67-70).
-- Yard: HOENN POKéMON from Emerald's overworld sprites instead of the Kanto ones, plus a little research equipment.
+## Still to do once approved
+- Lab room: draft picture `dev_scripts/birch_lab/draft.png`, tiles `draft_11x11.bin` (11x11, gTileset_Building + gTileset_Lab, door mat at (5-7, 9)). The inside is still the old Day Care until then.
+- BIRCH and the starter gift (level 5 is Claude's proposal, like OAK's and STEVEN's gifts); save the choice in a variable for BRENDAN and MAY.
+- Four Island POKéMON CENTER 1F: replace the line about the DAY-CARE people finding EGGS.
+- DESIGN.md: Day Care only on Route 5.
 
-## Open questions
-1. Drop the rival's Six Island scene?
-2. Where and when BRENDAN and MAY are fought, and their levels.
-3. Who gets which starter.
+## BIRCH's lines (draft, not approved)
+1. First talk: "Oh, hello there! Sorry about the mess. / I'm PROFESSOR BIRCH, from the HOENN region. / I come out to the SEVII ISLANDS now and then to study the POKéMON here. / Fieldwork beats sitting at a desk! / My assistants are out there right now, giving me a hand. / …Hold on. You're {PLAYER}, aren't you? / PROF. OAK told me all about you! The new CHAMPION, and still working on that POKéDEX! / I'd like you to have a HOENN POKéMON. Go on, pick one from the table!"
+2. Choosing: "So, you like TREECKO, the GRASS-type POKéMON?" (TORCHIC FIRE, MUDKIP WATER) yes/no
+3. After: "An excellent choice! Take good care of it. / My assistants will be raising the other two. / If you run into them, say hello for me!"
+4. Later talks: "How's your {starter} doing? / If you see my assistants out there, tell them not to skip lunch!"

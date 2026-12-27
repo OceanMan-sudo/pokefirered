@@ -192,8 +192,12 @@
 #define OBJ_EVENT_GFX_CASSIDY_PINK_SLOT 188 // CASSIDY for maps with green sprites but no pink ones near her (Cerulean City)
 #define OBJ_EVENT_GFX_JESSIE_GREEN_SLOT 189 // JESSIE for maps with pink sprites but no green ones near her (S.S. ANNE 1F)
 #define OBJ_EVENT_GFX_BRENDAN_EMERALD 190 // BRENDAN in his Emerald colours (S.S. ANNE 2F Room 6)
+#define OBJ_EVENT_GFX_PROF_BIRCH 191 // PROFESSOR BIRCH, for his Four Island lab
+#define OBJ_EVENT_GFX_LOTAD 192 // BIRCH's yard, Four Island: own palette in the shared blue slot
+#define OBJ_EVENT_GFX_ZIGZAGOON 193 // BIRCH's yard, Four Island
+#define OBJ_EVENT_GFX_SKITTY 194 // BIRCH's yard, Four Island: own palette in the shared green slot
 
-#define NUM_OBJ_EVENT_GFX     191
+#define NUM_OBJ_EVENT_GFX     195
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

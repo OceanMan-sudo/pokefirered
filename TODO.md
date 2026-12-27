@@ -288,7 +288,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Callable pay phones** | Owner, 6 December: the pay phones (Celadon Dept. Store 1F and others) call NPCs. Celadon's are built, 26 December ([notes](docs/owner_notes/2026-12-26_pay_phones.md)) |
 | **Area catch rewards** | Owner, 1 December: catching every Pokémon in an area's wild tables earns a reward (the Safari challenge's SHINY CHARM is the first; the DEXNAV's CAUGHT count already tracks it) |
 | **Rework the post-game Sevii Islands** | Owner finds them boring (28 November). Includes the Four Island Day Care (shares storage with Route 5's) |
-| **Four Island rival line** | He says "What are you doing here in the SEVII ISLANDS?" but now meets you on Three Island first (owner, 23 December: change it when we get there) |
+| **Four Island rival line** | Done 27 December: he now talks about visiting PROF. BIRCH ([notes](docs/owner_notes/2026-12-27_four_island_birch.md)) |
 | ~~**Replace the post-game Rocket quest**~~ | Dropped (owner, 27 December): the Rockets and their quest stay ([plan](docs/owner_notes/2026-12-27_postgame_plan.md)) |
 | **BUTCH & CASSIDY earlier in the game** | Owner, 12 December |
 | **Overworld sprites** | EXPERT M/F (Emerald; not needed for Victory Road 2F's DAWSON and VINCENT, the owner likes the old man there); BREEDER needs a sheet from the owner (Emerald has none) |

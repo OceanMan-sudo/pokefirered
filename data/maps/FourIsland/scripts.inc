@@ -1,5 +1,4 @@
-.equ LOCALID_DAYCARE_MAN, 1
-.equ LOCALID_RIVAL, 10
+.equ LOCALID_RIVAL, 8
 
 FourIsland_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, FourIsland_OnTransition
@@ -9,17 +8,10 @@ FourIsland_MapScripts::
 FourIsland_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_FOUR_ISLAND
 	call_if_eq VAR_MAP_SCENE_FOUR_ISLAND, 0, FourIsland_EventScript_ShowRival
-	call FourIsland_EventScript_TrySetDayCareManPos
 	end
 
 FourIsland_EventScript_ShowRival::
 	clearflag FLAG_HIDE_FOUR_ISLAND_RIVAL
-	return
-
-FourIsland_EventScript_TrySetDayCareManPos::
-	goto_if_unset FLAG_PENDING_DAYCARE_EGG, FourIsland_EventScript_EndSetDayCareManPos
-	setobjectxyperm LOCALID_DAYCARE_MAN, 16, 14
-FourIsland_EventScript_EndSetDayCareManPos::
 	return
 
 FourIsland_OnFrame::
@@ -39,7 +31,7 @@ FourIsland_EventScript_RivalScene::
 	delay 25
 	applymovement LOCALID_RIVAL, FourIsland_Movement_RivalApproach
 	waitmovement 0
-	msgbox FourIsland_Text_RivalAlreadyGotEggBeSmellingYa
+	msgbox FourIsland_Text_RivalVisitedBirch
 	closemessage
 	applymovement OBJ_EVENT_ID_PLAYER, FourIsland_Movement_PlayerWatchRivalExit
 	applymovement LOCALID_RIVAL, FourIsland_Movement_RivalExit
@@ -70,64 +62,33 @@ FourIsland_Movement_PlayerWatchRivalExit::
 	walk_in_place_faster_right
 	step_end
 
-FourIsland_EventScript_DaycareMan::
-	goto_if_questlog EventScript_ReleaseEnd
-	special QuestLog_CutRecording
+FourIsland_EventScript_Lotad::
 	lock
 	faceplayer
-	special GetDaycareMonNicknames
-	specialvar VAR_RESULT, GetDaycareState
-	goto_if_eq VAR_RESULT, DAYCARE_EGG_WAITING, FourIsland_EventScript_DaycareEggWaiting
-	goto_if_eq VAR_RESULT, DAYCARE_ONE_MON, FourIsland_EventScript_CheckOnOneMon
-	goto_if_eq VAR_RESULT, DAYCARE_TWO_MONS, FourIsland_EventScript_CheckOnTwoMons
-	msgbox DayCare_Text_ImDaycareManSpeakToMyWife
+	waitse
+	playmoncry SPECIES_LOTAD, CRY_MODE_NORMAL
+	msgbox FourIsland_Text_Lotad
+	waitmoncry
 	release
 	end
 
-FourIsland_EventScript_DaycareEggWaiting::
-	msgbox DayCare_Text_DoYouWantEgg, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, FourIsland_EventScript_DaycareAcceptEgg
-	msgbox DayCare_Text_IWillKeepDoYouWantIt, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, FourIsland_EventScript_DaycareAcceptEgg
-	msgbox DayCare_Text_IllKeepIt
-	clearflag FLAG_PENDING_DAYCARE_EGG
-	special RejectEggFromDayCare
+FourIsland_EventScript_Zigzagoon::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_ZIGZAGOON, CRY_MODE_NORMAL
+	msgbox FourIsland_Text_Zigzagoon
+	waitmoncry
 	release
 	end
 
-FourIsland_EventScript_DaycareAcceptEgg::
-	specialvar VAR_RESULT, CalculatePlayerPartyCount
-	goto_if_ne VAR_RESULT, PARTY_SIZE, FourIsland_EventScript_DaycareReceivedEgg
-	msgbox DayCare_Text_YouHaveNoRoomForIt
-	release
-	end
-
-FourIsland_EventScript_DaycareReceivedEgg::
-	textcolor NPC_TEXT_COLOR_NEUTRAL
-	message DayCare_Text_ReceivedEgg
-	call EventScript_RestorePrevTextColor
-	playfanfare MUS_LEVEL_UP
-	waitfanfare
-	waitbuttonpress
-	msgbox DayCare_Text_TakeGoodCareOfIt
-	special GiveEggFromDaycare
-	clearflag FLAG_PENDING_DAYCARE_EGG
-	release
-	end
-
-FourIsland_EventScript_CheckOnOneMon::
-	special GetDaycareMonNicknames
-	msgbox DayCare_Text_YourMonIsDoingFine
-	release
-	end
-
-FourIsland_EventScript_CheckOnTwoMons::
-	special GetDaycareMonNicknames
-	msgbox DayCare_Text_YourMonsAreDoingFine
-	special SetDaycareCompatibilityString
-	special ShowFieldMessageStringVar4
-	waitmessage
-	waitbuttonpress
+FourIsland_EventScript_Skitty::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SKITTY, CRY_MODE_NORMAL
+	msgbox FourIsland_Text_Skitty
+	waitmoncry
 	release
 	end
 
@@ -163,4 +124,8 @@ FourIsland_EventScript_IslandSign::
 
 FourIsland_EventScript_LoreleisHouseSign::
 	msgbox FourIsland_Text_LoreleisHouse, MSGBOX_SIGN
+	end
+
+FourIsland_EventScript_BirchLabSign::
+	msgbox FourIsland_Text_BirchLabSign, MSGBOX_SIGN
 	end

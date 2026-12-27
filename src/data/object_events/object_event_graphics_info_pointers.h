@@ -60,6 +60,10 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cassidy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CassidyPinkSlot;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_JessieGreenSlot;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanEmerald;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ProfBirch;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lotad;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Zigzagoon;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Skitty;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Janine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SafariNephew;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Girafarig;
@@ -383,4 +387,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CASSIDY_PINK_SLOT]       = &gObjectEventGraphicsInfo_CassidyPinkSlot,
     [OBJ_EVENT_GFX_JESSIE_GREEN_SLOT]       = &gObjectEventGraphicsInfo_JessieGreenSlot,
     [OBJ_EVENT_GFX_BRENDAN_EMERALD]         = &gObjectEventGraphicsInfo_BrendanEmerald,
+    [OBJ_EVENT_GFX_PROF_BIRCH]              = &gObjectEventGraphicsInfo_ProfBirch,
+    [OBJ_EVENT_GFX_LOTAD]                   = &gObjectEventGraphicsInfo_Lotad,
+    [OBJ_EVENT_GFX_ZIGZAGOON]               = &gObjectEventGraphicsInfo_Zigzagoon,
+    [OBJ_EVENT_GFX_SKITTY]                  = &gObjectEventGraphicsInfo_Skitty,
 };
