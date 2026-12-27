@@ -8120,36 +8120,26 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BikerJaren[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt43[] = {
     {
         .iv = 0,
-        .lvl = 37,
-        .species = SPECIES_CUBONE,
+        .lvl = 49,
+        .species = SPECIES_MAROWAK,
     },
     {
         .iv = 0,
-        .lvl = 37,
-        .species = SPECIES_MAROWAK,
+        .lvl = 49,
+        .species = SPECIES_SANDSLASH,
     },
 };
 
 static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt44[] = {
     {
         .iv = 0,
-        .lvl = 35,
-        .species = SPECIES_RATTATA,
+        .lvl = 49,
+        .species = SPECIES_SNEASEL,
     },
     {
         .iv = 0,
-        .lvl = 35,
-        .species = SPECIES_RATICATE,
-    },
-    {
-        .iv = 0,
-        .lvl = 35,
-        .species = SPECIES_SANDSHREW,
-    },
-    {
-        .iv = 0,
-        .lvl = 35,
-        .species = SPECIES_SANDSLASH,
+        .lvl = 49,
+        .species = SPECIES_MURKROW,
     },
 };
 
