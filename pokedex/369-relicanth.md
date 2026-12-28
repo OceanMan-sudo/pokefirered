@@ -25,7 +25,11 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Six Island Green Path | Super Rod | 45–50 | 5% |
+| Six Island Outcast Island | Super Rod | 45–50 | 5% |
+| Six Island Water Path | Super Rod | 45–50 | 5% |
 
 ## Level-up moves
 

@@ -30,7 +30,6 @@
 |---|---|---|---|
 | Route 24 | Grass | 12–15 | 20% |
 | Route 25 | Grass | 12–15 | 9% |
-| Six Island Altering Cave | Grass | 3–13 | 100% |
 
 ## Level-up moves
 

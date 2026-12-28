@@ -30,6 +30,15 @@ Does not evolve.
 | Four Island | Super Rod | 45–50 | 20% |
 | Four Island Icefall Cave Back | Super Rod | 45–50 | 20% |
 | Four Island Icefall Cave Entrance | Super Rod | 45–50 | 20% |
+| Six Island Green Path | Good Rod | 30–35 | 40% |
+| Six Island Green Path | Super Rod | 45–50 | 40% |
+| Six Island Green Path | Surfing | 45–47 | 20% |
+| Six Island Outcast Island | Good Rod | 30–35 | 40% |
+| Six Island Outcast Island | Super Rod | 45–50 | 40% |
+| Six Island Outcast Island | Surfing | 45–47 | 20% |
+| Six Island Water Path | Good Rod | 30–35 | 40% |
+| Six Island Water Path | Super Rod | 45–50 | 40% |
+| Six Island Water Path | Surfing | 45–47 | 20% |
 
 ## Level-up moves
 

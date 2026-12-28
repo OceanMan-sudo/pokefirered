@@ -61,10 +61,10 @@
 | S.S. Anne Exterior | Old Rod | 12–17 | 30% |
 | Seven Island Tanoby Ruins | Old Rod | 5 | 30% |
 | Seven Island Trainer Tower | Old Rod | 5 | 30% |
-| Six Island Green Path | Old Rod | 5 | 30% |
-| Six Island Outcast Island | Old Rod | 5 | 30% |
-| Six Island Ruin Valley | Old Rod | 5 | 30% |
-| Six Island Water Path | Old Rod | 5 | 30% |
+| Six Island Green Path | Old Rod | 15–20 | 30% |
+| Six Island Outcast Island | Old Rod | 15–20 | 30% |
+| Six Island Ruin Valley | Old Rod | 15–20 | 30% |
+| Six Island Water Path | Old Rod | 15–20 | 30% |
 | Three Island Berry Forest | Old Rod | 15–20 | 30% |
 | Three Island Bond Bridge | Old Rod | 15–20 | 30% |
 | Vermilion City | Old Rod | 12–17 | 30% |

@@ -54,10 +54,6 @@
 | Seven Island Sevault Canyon Entrance | Grass | 41 | 5% |
 | Seven Island Tanoby Ruins | Super Rod | 25–35 | 1% |
 | Seven Island Trainer Tower | Super Rod | 25–35 | 1% |
-| Six Island Green Path | Super Rod | 25–35 | 1% |
-| Six Island Outcast Island | Super Rod | 25–35 | 1% |
-| Six Island Ruin Valley | Super Rod | 15–35 | 5% |
-| Six Island Water Path | Super Rod | 25–35 | 1% |
 | Three Island Berry Forest | Good Rod | 28–33 | 80% |
 | Three Island Berry Forest | Surfing | 20–30 | 40% |
 | Two Island Cape Brink | Good Rod | 30–35 | 20% |

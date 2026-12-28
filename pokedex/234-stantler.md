@@ -28,7 +28,6 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Route 13 | Grass | 26–29 | 30% |
-| Six Island Altering Cave | Grass | 18–28 | 100% |
 
 ## Level-up moves
 

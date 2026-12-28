@@ -34,5 +34,5 @@
 ## Claude's proposal (not approved)
 - **Levels:** trainers Four 56-57, Five 57-59, Six 58-60, Seven 60-62, ADMINS and GIDEON a little above their grunts; wild 45-55. Fits a level 58-60 team and leads up to STEVEN (67-70).
 - **HOENN themes:** Four: SNORUNT, GLALIE, SPHEAL, SEALEO. Five: DUSKULL, SHUPPET, SABLEYE, MAWILE in LOST CAVE; ROSELIA, SWABLU, ZANGOOSE, SEVIPER in the Meadow. Six: WURMPLE's family, SURSKIT, NINCADA, SHROOMISH, VOLBEAT, ILLUMISE in PATTERN BUSH; BALTOY, LUNATONE, SOLROCK in RUIN VALLEY. Seven: NUMEL, TRAPINCH, CACNEA, ARON in SEVAULT CANYON; UNOWN stays at TANOBY. Sea: WINGULL, WAILMER, CARVANHA, LUVDISC, CLAMPERL.
-- **Saved for the HOENN SAFARI:** KECLEON, TROPIUS, ABSOL, RELICANTH and the like, so it has something of its own.
+- **Saved for the HOENN SAFARI:** KECLEON, TROPIUS, ABSOL and the like (RELICANTH went to Six Island, 27 December), so it has something of its own.
 - **Working order:** one island at a time: wild tables, trainers, small jobs, then his test. Four first.

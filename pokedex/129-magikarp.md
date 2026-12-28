@@ -40,10 +40,6 @@
 | Safari Zone West | Old Rod | 5–15 | 100% |
 | Seven Island Tanoby Ruins | Good Rod | 5–15 | 20% |
 | Seven Island Trainer Tower | Good Rod | 5–15 | 20% |
-| Six Island Green Path | Good Rod | 5–15 | 20% |
-| Six Island Outcast Island | Good Rod | 5–15 | 20% |
-| Six Island Ruin Valley | Good Rod | 5–15 | 20% |
-| Six Island Water Path | Good Rod | 5–15 | 20% |
 
 - Gift: Route 4 Pokémon Center 1F, level 5
 

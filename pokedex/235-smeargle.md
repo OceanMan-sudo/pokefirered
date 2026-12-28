@@ -25,10 +25,6 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Six Island Altering Cave | Grass | 18–28 | 100% |
-
 - Gift: Route 11, level 15
 
 ## Level-up moves

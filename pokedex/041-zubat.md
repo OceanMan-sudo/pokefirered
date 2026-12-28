@@ -37,7 +37,6 @@
 | Seafoam Islands B1F | Grass | 28–32 | 20% |
 | Seafoam Islands B2F | Grass | 28–32 | 20% |
 | Seafoam Islands B3F | Grass | 28–32 | 20% |
-| Six Island Altering Cave | Grass | 6–16 | 100% |
 
 ## Level-up moves
 

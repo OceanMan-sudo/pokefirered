@@ -32,6 +32,7 @@
 | Five Island Memorial Pillar | Super Rod | 45–50 | 40% |
 | Five Island Resort Gorgeous | Super Rod | 45–50 | 40% |
 | Five Island Water Labyrinth | Super Rod | 45–50 | 40% |
+| Six Island Ruin Valley | Super Rod | 45–50 | 40% |
 
 ## Level-up moves
 

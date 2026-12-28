@@ -59,12 +59,6 @@
 | Seven Island Tanoby Ruins | Super Rod | 15–25 | 40% |
 | Seven Island Trainer Tower | Good Rod | 5–15 | 80% |
 | Seven Island Trainer Tower | Super Rod | 15–25 | 40% |
-| Six Island Green Path | Good Rod | 5–15 | 80% |
-| Six Island Green Path | Super Rod | 15–25 | 40% |
-| Six Island Outcast Island | Good Rod | 5–15 | 80% |
-| Six Island Outcast Island | Super Rod | 15–25 | 40% |
-| Six Island Water Path | Good Rod | 5–15 | 80% |
-| Six Island Water Path | Super Rod | 15–25 | 40% |
 | Three Island Bond Bridge | Good Rod | 28–33 | 60% |
 | Vermilion City | Good Rod | 20–24 | 20% |
 | Vermilion City | Surfing | 20–30 | 20% |

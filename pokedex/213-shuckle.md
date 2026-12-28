@@ -25,10 +25,6 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Six Island Altering Cave | Grass | 18–28 | 100% |
-
 - Celadon Game Corner prize: 1200 coins, level 30 (one only)
 
 ## Level-up moves

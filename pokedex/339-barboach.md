@@ -25,7 +25,11 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Six Island Ruin Valley | Good Rod | 30–35 | 60% |
+| Six Island Ruin Valley | Super Rod | 45–50 | 15% |
+| Six Island Ruin Valley | Surfing | 45–48 | 40% |
 
 ## Level-up moves
 

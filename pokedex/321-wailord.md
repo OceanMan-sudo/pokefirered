@@ -32,6 +32,12 @@
 | Five Island Memorial Pillar | Super Rod | 45–50 | 1% |
 | Five Island Resort Gorgeous | Super Rod | 45–50 | 1% |
 | Five Island Water Labyrinth | Super Rod | 45–50 | 1% |
+| Six Island Green Path | Super Rod | 45–50 | 15% |
+| Six Island Green Path | Surfing | 48–50 | 5% |
+| Six Island Outcast Island | Super Rod | 45–50 | 15% |
+| Six Island Outcast Island | Surfing | 48–50 | 5% |
+| Six Island Water Path | Super Rod | 45–50 | 15% |
+| Six Island Water Path | Surfing | 48–50 | 5% |
 
 ## Level-up moves
 

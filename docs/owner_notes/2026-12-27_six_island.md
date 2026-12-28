@@ -1,6 +1,6 @@
 # Six Island (started 27 December 2026)
 
-Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and the old man's hint are built, waiting for the owner's test. ALTERING CAVE and the water tables are drafts waiting for his answer.** The rival's POKéMON CENTER scene stays as it is.
+Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and the old man's hint are built, waiting for the owner's test. So are ALTERING CAVE and the water tables. The rival's lines are being reworked with him.**
 
 ## Owner's decisions (27 December)
 - Wild tables and levels below approved. Claude drafts the trainer teams, with a focus on HOENN.
@@ -34,16 +34,20 @@ Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and
 - Rematches 4 levels higher once CELIO has the SAPPHIRE, as on Five Island. PATTERN BUSH and the ROCKET have none (FireRed).
 - Cut: ROSE, SAMIR, DENISE, TYLOR, MYMO, NICOLE, BETHANY, ALLISON, JONAH, VANCE, NASH, DALIA, RILEY, MARCY, STANLY, DARYL, HECTOR. Four of their numbers (579, 711, 713, 716) are now rematch teams; the other numbers are free.
 
-## Drafts waiting for the owner
-### ALTERING CAVE
-One of nine each visit, equal chances, Lv 46-48: WHISMUR, POOCHYENA, SKITTY, SEEDOT, SLAKOTH, SPOINK, CHIMECHO, RALTS, BAGON. None is wild anywhere yet. Uses the nine tables and `VAR_ALTERING_CAVE_WILD_SET`, picked on entering.
+## ALTERING CAVE and water (approved and built 27 December)
+- **ALTERING CAVE:** one of nine each visit, never the same twice in a row, Lv 46-48: WHISMUR, POOCHYENA, SKITTY, SEEDOT, SLAKOTH, SPOINK, CHIMECHO, RALTS, BAGON. Picked in the map's OnTransition (`VAR_ALTERING_CAVE_WILD_SET`, 0-8, the order of its tables). Walked in and out nine times in an emulator: a new one each time.
+- **Water** (owner: HUNTAIL and GOREBYSS out, RELICANTH in at 5%):
 
-### Water
 | Way | Sea (WATER PATH, GREEN PATH, OUTCAST ISLAND) | RUIN VALLEY pond |
 |---|---|---|
 | Surfing, 45-50 | WAILMER 40%, LUVDISC 20%, PELIPPER 20%, SHARPEDO 15%, WAILORD 5% | SURSKIT 40%, BARBOACH 40%, WHISCASH 15%, MASQUERAIN 5% |
 | OLD ROD, 15-20 | GOLDEEN 70%, REMORAID 30% | the same |
 | GOOD ROD, 30-35 | WAILMER 60%, LUVDISC 40% | BARBOACH 60%, CORPHISH 40% |
-| SUPER ROD, 45-50 | LUVDISC 40%, SHARPEDO 40%, WAILORD 15%, HUNTAIL 4%, GOREBYSS 1% | WHISCASH 40%, CRAWDAUNT 40%, BARBOACH 15%, FEEBAS 5% |
+| SUPER ROD, 45-50 | LUVDISC 40%, SHARPEDO 40%, WAILORD 15%, RELICANTH 5% | WHISCASH 40%, CRAWDAUNT 40%, BARBOACH 15%, FEEBAS 5% |
+
+- RELICANTH is no longer saved for the HOENN SAFARI (it was on Claude's list in the postgame plan).
+
+## Rival in the POKéMON CENTER (being reworked with the owner, 27 December)
+He wants new lines in which the rival talks about returning to PALLET (replaces "stays as it is"). Claude's draft is with him; the game still has FireRed's text.
 
 - Also noted: OUTCAST ISLAND's ROCKET (9, 24) leaves with the WAREHOUSE Rockets.

@@ -45,9 +45,6 @@
 | Seafoam Islands B4F | Super Rod | 45 | 15% |
 | Seven Island Tanoby Ruins | Super Rod | 25–35 | 4% |
 | Seven Island Trainer Tower | Super Rod | 25–35 | 4% |
-| Six Island Green Path | Super Rod | 25–35 | 4% |
-| Six Island Outcast Island | Super Rod | 25–35 | 4% |
-| Six Island Water Path | Super Rod | 25–35 | 4% |
 | Three Island Bond Bridge | Super Rod | 35–39 | 40% |
 
 ## Level-up moves

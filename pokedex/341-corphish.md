@@ -32,6 +32,7 @@
 | Five Island Memorial Pillar | Good Rod | 30–35 | 60% |
 | Five Island Resort Gorgeous | Good Rod | 30–35 | 60% |
 | Five Island Water Labyrinth | Good Rod | 30–35 | 60% |
+| Six Island Ruin Valley | Good Rod | 30–35 | 40% |
 
 ## Level-up moves
 

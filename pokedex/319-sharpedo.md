@@ -37,6 +37,12 @@
 | Five Island Resort Gorgeous | Surfing | 48–50 | 5% |
 | Five Island Water Labyrinth | Super Rod | 45–50 | 4% |
 | Five Island Water Labyrinth | Surfing | 48–50 | 5% |
+| Six Island Green Path | Super Rod | 45–50 | 40% |
+| Six Island Green Path | Surfing | 47–49 | 15% |
+| Six Island Outcast Island | Super Rod | 45–50 | 40% |
+| Six Island Outcast Island | Surfing | 47–49 | 15% |
+| Six Island Water Path | Super Rod | 45–50 | 40% |
+| Six Island Water Path | Surfing | 47–49 | 15% |
 
 ## Level-up moves
 

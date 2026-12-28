@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Six Island Altering Cave | Grass | 46–48 | 100% |
 
 ## Level-up moves
 

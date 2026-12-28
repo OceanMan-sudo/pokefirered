@@ -39,9 +39,6 @@ Does not evolve.
 | Safari Zone West | Super Rod | 25–35 | 35% |
 | Seven Island Tanoby Ruins | Super Rod | 15–25 | 40% |
 | Seven Island Trainer Tower | Super Rod | 15–25 | 40% |
-| Six Island Green Path | Super Rod | 15–25 | 40% |
-| Six Island Outcast Island | Super Rod | 15–25 | 40% |
-| Six Island Water Path | Super Rod | 15–25 | 40% |
 
 ## Level-up moves
 

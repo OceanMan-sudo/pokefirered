@@ -25,7 +25,10 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Barboach.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Six Island Ruin Valley | Super Rod | 45–50 | 40% |
+| Six Island Ruin Valley | Surfing | 47–49 | 15% |
 
 ## Level-up moves
 

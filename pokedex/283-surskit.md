@@ -28,6 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Six Island Pattern Bush | Grass | 46–48 | 20% |
+| Six Island Ruin Valley | Surfing | 45–47 | 40% |
 
 ## Level-up moves
 

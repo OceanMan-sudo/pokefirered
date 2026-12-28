@@ -28,6 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Fuchsia City | Super Rod | 20 | 1% |
+| Six Island Ruin Valley | Super Rod | 45–50 | 5% |
 
 ## Level-up moves
 
