@@ -57,4 +57,4 @@ FiveIsland_Meadow_Text_MasaoPostBattle::
 
 FiveIsland_Meadow_Text_MasaoRocketsGone::
     .string "You took down the ROCKETS yourself?\p"
-    .string "Hmph! I loosened that door for you.$"
+    .string "Hmph! Well done!$"

@@ -1,6 +1,6 @@
 # Five Island (27 December 2026)
 
-Status: **all quests built, tested and working (owner, 27 December).** He is reworking the new NPCs' lines and moving them in Porymap. Wild tables and trainer teams (except SEBASTIAN) are still FireRed's. The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
+Status: **all quests built, tested and working (owner, 27 December).** The new NPCs' lines and places are settled. **Next, in a new chat: trainers, encounters and items.** Wild tables and trainer teams (except SEBASTIAN) are still FireRed's. The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
 
 ## Owner's decisions (27 December)
 - **Memorial Pillar:** leaving a LEMONADE on TECTONIX's grave alerts the man, who is thankful and offers to teach TECTONIX's favourite move, **EARTH POWER** (new tutor move). It goes in the Celadon Game Corner prize room once he has taught it.
@@ -28,7 +28,7 @@ Status: **all quests built, tested and working (owner, 27 December).** He is rew
 - **Belongings:** one each in LOST CAVE rooms 11-14, beside the item already there; collected like the Mansion diaries. All four returned and SELPHY rescued: a passage opens at the back of room 10 to a new small room.
 - **DUSCLOPS, Lv 55:** an ordinary wild battle, not the legendary boss system (there the POKéMON can't be knocked out). Beaten or run from: it fades away and a script gives the EVIOLITE. Caught: it is holding it. Gone for good in all three cases, so only one EVIOLITE; losing the battle leaves it there. If the Bag is full the EVIOLITE stays on the floor.
 - **SELPHY's odds:** LUXURY BALL 40%, BIG MUSHROOM 25%, today's treasures 34%, MASTER BALL 1%.
-- **New NPCs for the belongings (existing sprites):** old woman in House 2, beside the old man (pocket watch; since moved outside); little boy on the town beach (bug net); balding man on the sand outside LOST CAVE (old photo); woman in the POKéMON CENTER, the CHEF's assistant (recipe book). Nobody's existing lines change except after the Rockets leave.
+- **New NPCs for the belongings (existing sprites):** old woman in House 2, beside the old man (pocket watch); little boy on the town beach (bug net); balding man on the sand outside LOST CAVE (old photo); woman in the POKéMON CENTER, the CHEF's assistant (recipe book). Nobody's existing lines change except after the Rockets leave.
 - **SEBASTIAN:** outside SELPHY's house until she is rescued, asking for help finding her. Afterwards he is in the house and battles once. Team: DELCATTY 54, PELIPPER 54, MIGHTYENA 55, SLOWKING 56. He must still be able to walk in for SELPHY's reward scene, which hides and shows him today.
 - **PAINTERS:** after their battles, DAISY asks to see a red POKéMON, CELINA a white one, RAYNA a blue one (in the party); the last one satisfied gives a KECLEON, Lv 45. Colours come from each species' POKéDEX body colour.
 
@@ -48,7 +48,7 @@ Status: **all quests built, tested and working (owner, 27 December).** He is rew
 
 ## Built (27 December)
 - **EARTH POWER** is tutor number 27 (Two Island's starter moves moved to 28-30); one free number is left, plus the three retired ones. 86 learners (Showdown data, same rule as IRON HEAD), with ONIX added on purpose for TECTONIX. 2,000 COINS at the prize room after he has taught it. Saying no keeps the offer open.
-- **Belongings:** `data/scripts/lost_cave_quest.inc`. They can be picked up before meeting the owner. NPCs: OLD WOMAN outside House 2, town (19, 10) (moved out of the house 27 December, owner), LITTLE BOY town (9, 8), BALDING MAN Resort (66, 14), assistant POKéMON CENTER (12, 8); each has lost, thanks and later lines. The old woman's and balding man's later lines were made plainer (owner, 27 December).
+- **Belongings:** `data/scripts/lost_cave_quest.inc`. They can be picked up before meeting the owner. NPCs: OLD WOMAN House 2, on the right-hand chair (7, 4) facing left, LITTLE BOY town (14, 10), BALDING MAN Resort (66, 14), assistant POKéMON CENTER (12, 5); each has lost, thanks and later lines. The old woman's and balding man's later lines were made plainer (owner, 27 December).
 - **Opening:** Room 10's OnLoad puts Room 9's doorway at (5, 1). The SILK SCARF ball stands in front of it until taken.
 - **DUSCLOPS:** `FiveIsland_LostCave_Room15` (last in `gMapGroup_SpecialArea`; free to edit in Porymap). The player walks up two squares, it turns, cries and charges. Sprite from the owner's Gen 3 sheet, cell (65, 1032).
 - **EVIOLITE:** item 92 (was `ITEM_05C`), DEFENSE and SP. DEF x1.5 if the species has an entry in `gEvolutionTable` (`CanHolderStillEvolve`, `src/pokemon.c`; while transformed, the real species counts). Icon drawn by Claude.
@@ -74,6 +74,12 @@ Status: **all quests built, tested and working (owner, 27 December).** He is rew
 
 - **New lines in (27 December):** the owner rewrote the old woman, little boy, balding man and CHEF's assistant (all three stages each, put in word for word, seen in an emulator). Each PAINTER's request now ends "Help all three of us PAINTERS, and we'll have a special gift for you!" (Claude's line, at his request). SEBASTIAN, WENDELL and MASAO keep their lines unless he sends new ones.
 
-## Open questions
-- Wild tables (45-50, like Ruby Path) and trainer teams: who drafts them?
-- The emptied WAREHOUSE's new use (later).
+- **Owner's Porymap edits (27 December):** little boy and assistant moved; 17 squares of tall grass removed in the MEADOW. MASAO's line after the ROCKETS leave is now "Hmph! Well done!".
+
+## Next: trainers, encounters and items
+- **Trainers still FireRed's (14):** BIRD BROTHERS MILO, CHAZ, HAROLD; PAINTERS DAISY, CELINA, RAYNA; LADIES JACKI, GILLIAN; YOUNGSTER DESTIN; SWIMMER TOBY; BREEDER ALIZE; RUIN MANIAC LAWSON; PSYCHIC LAURA; LADY SELPHY (47-50). When teams change, update their VS SEEKER rematches too. Done: WENDELL, MASAO, SEBASTIAN.
+- **Wild tables, all FireRed's:** MEADOW, MEMORIAL PILLAR, LOST CAVE (main rooms 1-10, item rooms 11-14), and surfing and fishing. Claude's suggestion: 45-50 with Hoenn POKéMON, like Ruby Path, with DUSKULL in LOST CAVE (so a missed DUSCLOPS can still be had).
+- **Items, FireRed's so far:** MEADOW MAX POTION and PP UP; MEMORIAL PILLAR METAL COAT; LOST CAVE SILK SCARF, LAX INCENSE, SEA INCENSE, MAX REVIVE, RARE CANDY; hidden items there and at the RESORT.
+- Blank tables for the owner to fill in, or a draft from Claude: not answered yet.
+- Later: the ROCKET WAREHOUSE (after Six Island) and its new use.
+- Offered, not answered: the town BUG CATCHER repeats WENDELL's complaint; new line "My friend WENDELL went to the MEADOW to catch bugs. I'm staying here. Those ROCKETS are scary!"

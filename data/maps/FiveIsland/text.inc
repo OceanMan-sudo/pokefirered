@@ -40,25 +40,3 @@ FiveIsland_Text_MeadowIsMineAgain::
 FiveIsland_Text_QuietAgain::
     .string "It's quiet again.\p"
     .string "Even the fish came back.$"
-
-FiveIsland_Text_OldWomanLost::
-    .string "My husband lent me his pocket watch\n"
-    .string "before I went exploring in LOST\l"
-    .string "CAVE.\p"
-    .string "Somewhere along the way, I must\n"
-    .string "have dropped it.\p"
-    .string "Oh, he'll be terribly upset with\n"
-    .string "me…$"
-
-FiveIsland_Text_OldWomanThanks::
-    .string "Oh, thank goodness!\p"
-    .string "My husband has had this watch for\n"
-    .string "nearly forty years.\p"
-    .string "I don't know how I would've\n"
-    .string "explained losing it to him!$"
-
-FiveIsland_Text_OldWomanLater::
-    .string "My husband was delighted to have\n"
-    .string "his watch back.\p"
-    .string "I think I'll leave the exploring to\n"
-    .string "you youngsters from now on!$"
