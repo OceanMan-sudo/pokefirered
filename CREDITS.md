@@ -20,6 +20,7 @@ Credit these in the hack's release notes. Add a line whenever outside art or cod
 | BIRCH's lab theme (`mus_rse_birch_lab.mid`, 27 December 2026) | Four Island, BIRCH's lab | Pokémon Emerald (Game Freak), taken from pret/pokeemerald. Not our own work: never claim it as ours |
 | Regi battle theme (`mus_rse_vs_regi.mid`, 27 December 2026) | REGICE, ICEFALL CAVE | Pokémon Emerald (Game Freak), taken from pret/pokeemerald. Not our own work: never claim it as ours |
 | Mt. Pyre and Sealed Chamber themes (`mus_rse_mt_pyre.mid`, `mus_rse_sealed_chamber.mid`, 27 December 2026) | ICEFALL CAVE and REGICE's room | Pokémon Emerald (Game Freak), taken from pret/pokeemerald. Not our own work: never claim it as ours |
+| Team Aqua and Magma hideout theme and drum kit (`mus_rse_aqua_magma_hideout.mid`, 28 December 2026) | ROCKET WAREHOUSE, Five Island | Pokémon Emerald (Game Freak), taken from pret/pokeemerald. Not our own work: never claim it as ours |
 | Dynamic multichoice (`sbird_multichoice` branch) | Script menus | RavePossum |
 | POLICEMAN battle picture (`policeman_front_pic.png`, from `Spr_DP_Officer.png`) | Route 8 POLICEMEN | Pokémon Diamond and Pearl (Game Freak); sprite rip from the owner's files, ripper unknown: find before release |
 | JAMES overworld sprite (`james.png`, from the owner's `Anime_James.png`, a 2× sheet) and battle picture (`james_front_pic.png`, from the owner's `James.png`) | Celadon Game Corner JAMES | Owner-supplied; artists unknown: confirm before release |

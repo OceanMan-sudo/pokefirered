@@ -1009,6 +1009,10 @@ static u16 GetLocationMusic(struct WarpData * warp)
     if (FlagGet(FLAG_SILPH_CO_PEACEFUL_MUSIC)
      && Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->regionMapSectionId == MAPSEC_SILPH_CO)
         return Overworld_GetMapHeaderByGroupAndId(MAP_GROUP(SAFFRON_CITY), MAP_NUM(SAFFRON_CITY))->music;
+    // Once the Rockets are gone, their WAREHOUSE plays Five Island's music (owner, 28 December 2026)
+    if (FlagGet(FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE)
+     && warp->mapGroup == MAP_GROUP(FIVE_ISLAND_ROCKET_WAREHOUSE) && warp->mapNum == MAP_NUM(FIVE_ISLAND_ROCKET_WAREHOUSE))
+        return Overworld_GetMapHeaderByGroupAndId(MAP_GROUP(FIVE_ISLAND), MAP_NUM(FIVE_ISLAND))->music;
     return Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
 }
 

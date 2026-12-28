@@ -221,7 +221,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 |---|---|---|---|---|
 | Cerulean Cave | Wild tables changed 0/3, Lv 46–67; surfing and rods also wait until then (owner, 24 December) | ☐ | ☐ | — |
 | Four Island | Rocket Lv 55 and all wild tables in 27 December, to test; the old Body Slam tutor teaches Iron Head for a WALREIN (27 December); Day Care replaced by BIRCH's lab 27 December | ☐ | ☐ | ☐ |
-| Five Island | Quests tested; trainers (50-56), wild tables (45-51) and items built and tested 27 December; ROCKET WAREHOUSE teams (52-56), police and REGISTEEL built 28 December, to test | ☐ | ☐ | ☐ |
+| Five Island | Quests tested; trainers (50-56), wild tables (45-51) and items built and tested 27 December; ROCKET WAREHOUSE teams (57-61), police, music and REGISTEEL built 28 December, his fixes in, to test again | ☐ | ☐ | ☐ |
 | Six Island | Grass tables (46–51), 12 trainers (17 cut, Lv 51–54), REGIROCK, the HERACROSS prizes, ALTERING CAVE and water tables built 27 December, tested 28 December, the rival's new lines and the BERRY HOUSE (28 December) ([notes](docs/owner_notes/2026-12-27_six_island.md)) | ✅ | ✅ | ✅ |
 | Seven Island | 14 trainers (52-54, 4 cut), wild tables (46-51) and the Superpower tutor built 28 December, to test; BRENDAN and MAY's battles and BRAWLY to come ([notes](docs/owner_notes/2026-12-28_seven_island.md)) | ☐ | ☐ | ☐ |
 | Trainer Tower | On hold until the Battle Frontier question is settled; may become a standard Battle Tower (owner, 28 December). No trainers or wild Pokémon | ☐ | — | — |

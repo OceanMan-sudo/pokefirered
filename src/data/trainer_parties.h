@@ -7942,13 +7942,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PlayerLeaf[] = {DUMMY_TR
 static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt42[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_MAWILE,
         .moves = {MOVE_PLAY_ROUGH, MOVE_CRUNCH, MOVE_IRON_HEAD, MOVE_FAKE_TEARS},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_SABLEYE,
         .moves = {MOVE_SHADOW_CLAW, MOVE_NIGHT_SLASH, MOVE_POWER_GEM, MOVE_CONFUSE_RAY},
     },
@@ -8317,13 +8317,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt46[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt47[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_HARIYAMA,
         .moves = {MOVE_CLOSE_COMBAT, MOVE_KNOCK_OFF, MOVE_ROCK_TOMB, MOVE_FAKE_OUT},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_CRAWDAUNT,
         .moves = {MOVE_CRABHAMMER, MOVE_NIGHT_SLASH, MOVE_VICE_GRIP, MOVE_PROTECT},
     },
@@ -8332,13 +8332,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt47[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt48[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_GRUMPIG,
         .moves = {MOVE_PSYCHIC, MOVE_POWER_GEM, MOVE_CONFUSE_RAY, MOVE_BOUNCE},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_SHIFTRY,
         .moves = {MOVE_RAZOR_LEAF, MOVE_NIGHT_SLASH, MOVE_EXTRASENSORY, MOVE_FAKE_OUT},
     },
@@ -8347,19 +8347,19 @@ static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt48[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketAdmin[] = {
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_SEVIPER,
         .moves = {MOVE_POISON_JAB, MOVE_NIGHT_SLASH, MOVE_CRUNCH, MOVE_GLARE},
     },
     {
         .iv = 100,
-        .lvl = 54,
+        .lvl = 59,
         .species = SPECIES_BANETTE,
         .moves = {MOVE_SHADOW_CLAW, MOVE_FAINT_ATTACK, MOVE_WILL_O_WISP, MOVE_SCREECH},
     },
     {
         .iv = 100,
-        .lvl = 55,
+        .lvl = 60,
         .species = SPECIES_CAMERUPT,
         .moves = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_AMNESIA},
     },
@@ -8368,19 +8368,19 @@ static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketAdmin[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketAdmin2[] = {
     {
         .iv = 100,
-        .lvl = 54,
+        .lvl = 59,
         .species = SPECIES_SHARPEDO,
         .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_SLASH, MOVE_TAUNT},
     },
     {
         .iv = 100,
-        .lvl = 55,
+        .lvl = 60,
         .species = SPECIES_ABSOL,
         .moves = {MOVE_NIGHT_SLASH, MOVE_SLASH, MOVE_AERIAL_ACE, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_HOUNDOOM,
         .moves = {MOVE_FLAMETHROWER, MOVE_DARK_PULSE, MOVE_SLUDGE_BOMB, MOVE_WILL_O_WISP},
     },
@@ -8389,25 +8389,25 @@ static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketAdmin2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_ScientistGideon[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_CASTFORM,
         .moves = {MOVE_WEATHER_BALL, MOVE_SUNNY_DAY, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_MANECTRIC,
         .moves = {MOVE_THUNDERBOLT, MOVE_BITE, MOVE_THUNDER_WAVE, MOVE_QUICK_ATTACK},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_METANG,
         .moves = {MOVE_METEOR_MASH, MOVE_PSYCHIC, MOVE_PURSUIT, MOVE_IRON_DEFENSE},
     },
     {
         .iv = 100,
-        .lvl = 54,
+        .lvl = 59,
         .species = SPECIES_PORYGON2,
         .moves = {MOVE_TRI_ATTACK, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_THUNDER_WAVE},
     },

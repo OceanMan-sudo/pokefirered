@@ -3,7 +3,7 @@
 .equ LOCALID_GRUNT3, 2
 .equ LOCALID_ADMIN1, 3
 .equ LOCALID_ADMIN2, 4
-.equ LOCALID_STAIRS_GUARD, 11
+.equ LOCALID_GIDEON, 6
 
 .equ PLAYER_X_POS, VAR_0x8004
 .equ PLAYER_Y_POS, VAR_0x8005
@@ -16,11 +16,17 @@ FiveIsland_RocketWarehouse_MapScripts::
 FiveIsland_RocketWarehouse_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_FIVE_ISLAND_ROCKET_WAREHOUSE
 	call_if_unset FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, FiveIsland_RocketWarehouse_EventScript_HidePolice
+	call_if_set FLAG_RECOVERED_SAPPHIRE, FiveIsland_RocketWarehouse_EventScript_HideGideon
 	end
 
 @ JENNY and three officers are here from the next visit after ADMIN 2 is beaten (28 December 2026)
 FiveIsland_RocketWarehouse_EventScript_HidePolice::
 	setflag FLAG_TEMP_2
+	return
+
+@ GIDEON leaves once he is beaten (28 December 2026)
+FiveIsland_RocketWarehouse_EventScript_HideGideon::
+	setflag FLAG_TEMP_3
 	return
 
 FiveIsland_RocketWarehouse_OnLoad::
@@ -52,25 +58,25 @@ FiveIsland_RocketWarehouse_EventScript_Admin2Trigger::
 	lockall
 	applymovement LOCALID_ADMIN2, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
-	setvar VAR_MAP_SCENE_ROCKET_WAREHOUSE, 1
+	@ the variable is set only once he is beaten, so he still turns around after the player loses to him
 	releaseall
 	end
 
 FiveIsland_RocketWarehouse_EventScript_Gideon::
 	trainerbattle_single TRAINER_SCIENTIST_GIDEON, FiveIsland_RocketWarehouse_Text_GideonIntro, FiveIsland_RocketWarehouse_Text_GideonDefeat, FiveIsland_RocketWarehouse_EventScript_DefeatedGideon
-	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, FiveIsland_RocketWarehouse_EventScript_MentionGiovannisKid
 	msgbox FiveIsland_RocketWarehouse_Text_GetLostLeaveMeBe, MSGBOX_AUTOCLOSE
-	end
-
-FiveIsland_RocketWarehouse_EventScript_MentionGiovannisKid::
-	famechecker FAMECHECKER_GIOVANNI, 5
-	msgbox FiveIsland_RocketWarehouse_Text_GiovannisKidHasRedHair, MSGBOX_AUTOCLOSE
 	end
 
 FiveIsland_RocketWarehouse_EventScript_DefeatedGideon::
 	msgbox FiveIsland_RocketWarehouse_Text_GideonPostBattle
 	setflag FLAG_RECOVERED_SAPPHIRE
 	giveitem ITEM_SAPPHIRE
+	famechecker FAMECHECKER_GIOVANNI, 5
+	msgbox FiveIsland_RocketWarehouse_Text_GiovannisKidHasRedHair
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_GIDEON
+	fadescreen FADE_FROM_BLACK
 	release
 	end
 
@@ -93,7 +99,6 @@ FiveIsland_RocketWarehouse_EventScript_DefeatedAdmin2::
 	getplayerxy PLAYER_X_POS, PLAYER_Y_POS
 	call_if_le PLAYER_X_POS, 24, FiveIsland_RocketWarehouse_EventScript_PlayerFaceAdmin2
 	msgbox FiveIsland_RocketWarehouse_Text_Admin2Abandon
-	msgbox FiveIsland_RocketWarehouse_Text_GuardWhatAboutDownstairs
 	msgbox FiveIsland_RocketWarehouse_Text_Admin2PostBattle
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -101,7 +106,6 @@ FiveIsland_RocketWarehouse_EventScript_DefeatedAdmin2::
 	removeobject LOCALID_GRUNT3
 	removeobject LOCALID_ADMIN2
 	removeobject LOCALID_ADMIN1
-	removeobject LOCALID_STAIRS_GUARD
 	setflag FLAG_HIDE_FIVE_ISLAND_ROCKETS
 	fadescreen FADE_FROM_BLACK
 	setvar VAR_MAP_SCENE_ROCKET_WAREHOUSE, 1
@@ -187,10 +191,6 @@ FiveIsland_RocketWarehouse_Movement_AdminWalkToSwitch::
 	walk_right
 	walk_in_place_faster_up
 	step_end
-
-FiveIsland_RocketWarehouse_EventScript_StairsGuard::
-	msgbox FiveIsland_RocketWarehouse_Text_StairsGuard, MSGBOX_NPC
-	end
 
 FiveIsland_RocketWarehouse_EventScript_OfficerJenny::
 	msgbox FiveIsland_RocketWarehouse_Text_OfficerJenny, MSGBOX_NPC

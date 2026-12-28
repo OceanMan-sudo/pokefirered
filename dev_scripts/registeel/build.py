@@ -7,7 +7,7 @@ ROOM = ["....#...#....",   # y 2; the stairs are drawn over the right end
         "....##.##....",
         ".S..L.S.R..S.",
         ".##D.LUR.D##.",
-        "#....DSD....#",
+        "#....D.D....#",
         "###SRSUSLS###"]
 TILE = {'.': 0x3281, 'U': 0x32a0, 'L': 0x32a1, 'D': 0x32a8, 'R': 0x32a9, 'S': 0x328f}
 # steel wall by its neighbours (north, east, south, west), as in the ROCKET HIDEOUT

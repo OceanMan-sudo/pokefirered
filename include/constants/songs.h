@@ -364,6 +364,7 @@
 #define MUS_RSE_VS_REGI           354 // Emerald's REGIROCK, REGICE and REGISTEEL battle song
 #define MUS_RSE_MT_PYRE           355 // Emerald's Mt. Pyre and Shoal Cave song: ICEFALL CAVE
 #define MUS_RSE_SEALED_CHAMBER    356 // Emerald's song for the Regi caves: REGICE's room
+#define MUS_RSE_AQUA_MAGMA_HIDEOUT 357 // Emerald's Team Aqua and Team Magma hideout song: ROCKET WAREHOUSE
 
 #define MUS_NONE                    0xFFFF
 

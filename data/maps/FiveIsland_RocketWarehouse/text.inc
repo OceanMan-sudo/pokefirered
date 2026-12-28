@@ -90,8 +90,6 @@ FiveIsland_RocketWarehouse_Text_Admin2Defeat::
     .string "TEAM ROCKET really has disbanded?$"
 
 FiveIsland_RocketWarehouse_Text_Admin2PostBattle::
-    .string "Leave it! It never obeyed us,\n"
-    .string "and it never will.\p"
     .string "But don't think this is over.\n"
     .string "I won't let this be the end.\p"
     .string "I will find GIOVANNI.\n"
@@ -128,25 +126,17 @@ FiveIsland_RocketWarehouse_Text_GetLostLeaveMeBe::
     .string "Go on, get lost, leave me be.$"
 
 FiveIsland_RocketWarehouse_Text_GiovannisKidHasRedHair::
-    .string "What, you again?\p"
     .string "You… You're not GIOVANNI's kid,\n"
     .string "are you?\p"
     .string "No, that can't be right!\n"
-    .string "GIOVANNI's kid has red hair.\p"
-    .string "You don't have any reasons for\n"
-    .string "bugging me. Leave me alone!$"
+    .string "GIOVANNI's kid has red hair.$"
 
 FiveIsland_RocketWarehouse_Text_Admin2Abandon::
-    .string "We will abandon this WAREHOUSE…$"
-
-FiveIsland_RocketWarehouse_Text_GuardWhatAboutDownstairs::
-    .string "GRUNT: B-but what about the thing\n"
-    .string "downstairs?!\p"
-    .string "We spent months digging down to it!$"
-
-FiveIsland_RocketWarehouse_Text_StairsGuard::
-    .string "Nobody goes downstairs.\n"
-    .string "ADMIN's orders!$"
+    .string "We will abandon this WAREHOUSE…\p"
+    .string "Even the POKéMON we found deep in\n"
+    .string "the basement.\p"
+    .string "We tried everything, but not one of\n"
+    .string "us could control it.$"
 
 FiveIsland_RocketWarehouse_Text_OfficerJenny::
     .string "{PLAYER}, isn't it?\n"
