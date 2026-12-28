@@ -1,6 +1,6 @@
 # Six Island (started 27 December 2026)
 
-Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and the old man's hint are built, waiting for the owner's test. So are ALTERING CAVE and the water tables. The rival's lines are being reworked with him.**
+Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and the old man's hint are built, waiting for the owner's test. So are ALTERING CAVE and the water tables. The rival's new lines too.**
 
 ## Owner's decisions (27 December)
 - Wild tables and levels below approved. Claude drafts the trainer teams, with a focus on HOENN.
@@ -47,7 +47,10 @@ Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and
 
 - RELICANTH is no longer saved for the HOENN SAFARI (it was on Claude's list in the postgame plan).
 
-## Rival in the POKéMON CENTER (being reworked with the owner, 27 December)
-He wants new lines in which the rival talks about returning to PALLET (replaces "stays as it is"). Claude's draft is with him; the game still has FireRed's text.
+## Rival in the POKéMON CENTER (approved and built 27 December)
+New lines (`SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHere`): the HOENN POKéMON on these islands, his five minutes as CHAMPION, heading back to PALLET for a while (OAK and DAISY), "So come find me in PALLET sometime." The owner kept that line knowing he isn't there yet: **he must be placed outside his house in PALLET** ([TODO](../../TODO.md)). Same scene and movements.
+
+## Berry house (owner asked, 27 December: this island, another one, or Kanto?)
+Claude's suggestion, waiting for his answer: here, in WATER PATH House 2 (the 67-inch man next to the HERACROSS lady).
 
 - Also noted: OUTCAST ISLAND's ROCKET (9, 24) leaves with the WAREHOUSE Rockets.
