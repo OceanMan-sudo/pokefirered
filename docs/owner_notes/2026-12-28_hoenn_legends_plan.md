@@ -90,3 +90,14 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - Debug menu: LEGENDARY > GROUDON.
 - **Played in an emulator (28 December):** wall closed before MAY, opening, ladders both ways, scene, battle start, caught (met at MAGMA CAVERN), said no to the ball, ran, lost, back on the next visit or after the respawn.
 - **Next:** KYOGRE (ALTERING CAVE), then RAYQUAZA; BIRCH's, BRENDAN's and MAY's lines after the catches.
+
+## KYOGRE: start here (28 December, nothing decided or built)
+**Ask the owner first:** (1) should the cave mirror Emerald's MARINE CAVE, KYOGRE's room only, as for GROUDON? (2) The same fight, Lv 70, double omniboost, LUM BERRY, with permanent rain? Which four moves? Claude's idea: WATER SPOUT, THUNDER (never misses in rain), ICE BEAM and SHEER COLD (the mirror of GROUDON's FISSURE). (3) The place's name. (4) What opens the way: beating BRENDAN (`VAR_BRENDAN_SCENE` >= 2; his hint already points to ALTERING CAVE).
+
+**Checked by Claude:**
+- Place agreed as an idea only: ALTERING CAVE (`SixIsland_AlteringCave`), its raised, empty east platform (22-30, 9-14). Its wild HOENN POKeMON stay.
+- `MarineCave_End` is 27x30: KYOGRE (9, 22), step trigger (9, 26), way in (20, 4), `WEATHER_FOG_HORIZONTAL`, the same song as MAGMA CAVERN (`MUS_RSE_PETALBURG_WOODS`). Its scene is GROUDON's with other coordinates.
+- 47 metatiles, 92 tiles. Unlike TERRA CAVE it also uses 3 metatiles and 8 tiles of Emerald's primary tileset (palette 4, probably the water), so `dev_scripts/magma_cavern/build.py` can be the pattern but its "no primary tiles" checks have to be handled, and Emerald's water animates from the primary tileset.
+- **Copy from GROUDON:** the MAGMA CAVERN row in [SYSTEMS.md](../../SYSTEMS.md) and commits `1892480` and `0c25ba0` show every file involved. The battle song is in (`MUS_RSE_VS_KYOGRE_GROUDON`), and so are the walk-out animation table and the step shaking. KYOGRE needs: a map name, its sprite and palette (next numbers 202 and 0x1144, `NUM_OBJ_EVENT_GFX`), a case in `StartLegendaryBattle`, rain in `IsWeatherLockedBattle` and `TryDoEventsBeforeFirstTurn` with its own text, the Hall of Fame respawn, the debug menu entry, and two flags (0x021, 0x022 are free).
+- After both are caught: BIRCH's, BRENDAN's and MAY's lines (drafts above).
+- **How the emulator tests were done:** `apt-get install binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev libmgba-dev`, agbcc into `tools/agbcc`, then a small C library around libmgba driven from Python: press buttons, call game functions (`FlagSet`, `VarSet`, `CreateMon`) by their address in `pokefirered.elf`, warp with a short script, and save screenshots.
