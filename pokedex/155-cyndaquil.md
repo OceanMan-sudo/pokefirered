@@ -27,6 +27,7 @@
 ## Where to find it (FireRed)
 
 - Gift: Celadon Hotel, level 5, if you chose Charmander (for buying all five Game Corner prize POKéMON)
+- Gift: Route 14 ROOST CAFE, level 5, if you chose Squirtle (for showing OAK's aide the hatched TOGEPI)
 - Gift: Silph Co. 4F, level 5, if you chose Bulbasaur (for saving the building)
 
 ## Level-up moves

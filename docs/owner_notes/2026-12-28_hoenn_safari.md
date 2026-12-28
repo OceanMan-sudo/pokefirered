@@ -9,13 +9,13 @@ Read from `pokedex/`, the gift scripts and the wonder trade pool on 28 December;
 |---|---|
 | MEW, CELEBI, JIRACHI, LATIAS, LATIOS | No source at all |
 | One of the three KANTO starter lines | You get your own and OAK's last one; the rival has the third |
-| One of the three JOHTO starter lines | The Celadon Hotel and Silph Co. 4F give two of three, by your starter |
 | Two of RAIKOU, ENTEI and SUICUNE | Only one roams, by your starter |
 | TROPIUS, ABSOL | Only by luck from the Silph Co. wonder trade (after the Champion) |
 
 - **The other Mt. Moon fossil line** (OMANYTE or KABUTO) also comes only from the wonder trade.
 - **One of a kind but fine:** KECLEON, CASTFORM, BELDUM, LILEEP and ANORITH are gifts and can be bred. FEEBAS is rare (SUPER ROD, 1-5%).
 - **With tickets, all obtainable:** LUGIA and HO-OH (MYSTIC TICKET, Route 5 card shop), DEOXYS (AURORATICKET, STEVEN).
+- **All three JOHTO starters** come in one save (owner's correction, 28 December): the Celadon Hotel (your starter's type), Silph Co. 4F (strong against it) and the ROOST CAFE's aide for a hatched TOGEPI (weak to it).
 - **All three HOENN starters** come from BIRCH, BRENDAN and MAY; the HOENN weather trio and the REGIS are in.
 
 So a Safari with only HOENN grass POKéMON closes TROPIUS and ABSOL. The starters, the beasts and the five mythicals and LATIS each need their own answer.

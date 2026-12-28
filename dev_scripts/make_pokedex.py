@@ -351,6 +351,8 @@ for sp, starter in (("BULBASAUR", "CHARMANDER"), ("SQUIRTLE", "BULBASAUR"), ("CH
     OTHER.setdefault(sp, set()).add("Gift: Oak's Lab, level 5: your starter choice, or the last one on his desk after the Champion with 60 or more species caught, if you chose %s" % SPECIES_NAMES.get(starter, starter.title()))
 for sp, starter in (("CHIKORITA", "BULBASAUR"), ("CYNDAQUIL", "CHARMANDER"), ("TOTODILE", "SQUIRTLE")):
     OTHER.setdefault(sp, set()).add("Gift: Celadon Hotel, level 5, if you chose %s (for buying all five Game Corner prize POKéMON)" % SPECIES_NAMES.get(starter, starter.title()))
+for sp, starter in (("CHIKORITA", "CHARMANDER"), ("CYNDAQUIL", "SQUIRTLE"), ("TOTODILE", "BULBASAUR")):
+    OTHER.setdefault(sp, set()).add("Gift: Route 14 ROOST CAFE, level 5, if you chose %s (for showing OAK's aide the hatched TOGEPI)" % SPECIES_NAMES.get(starter, starter.title()))
 for m in re.finditer(r"\.species\s*=\s*SPECIES_(\w+),.*?\.requestedSpecies\s*=\s*SPECIES_(\w+)", read("src/data/ingame_trades.h"), re.S):
     OTHER.setdefault(m.group(1), set()).add("In-game trade for %s" % SPECIES_NAMES.get(m.group(2), m.group(2)))
 for sp in re.findall(r"SPECIES_(RAIKOU|ENTEI|SUICUNE)", read("src/roamer.c")):
