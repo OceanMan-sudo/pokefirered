@@ -92,6 +92,9 @@
 #define METATILE_MtEmber_CaveMouth_Top    0x28C
 #define METATILE_MtEmber_CaveMouth_Bottom 0x294
 
+// gTileset_RockTunnel
+#define METATILE_RockTunnel_LadderDown 0x285
+
 // gTileset_PalletTown
 #define METATILE_PalletTown_Door         0x2A3
 #define METATILE_PalletTown_OaksLabDoor  0x2AC

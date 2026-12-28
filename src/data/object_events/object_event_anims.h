@@ -970,7 +970,7 @@ static const union AnimCmd sAnim_HookedPokemonEast[] = {
     ANIMCMD_JUMP(0),
 };
 
-// GROUDON walking out of the lava (MAGMA CAVERN)
+// GROUDON walking out of the lava (MAGMA CAVERN), KYOGRE coming over the water (MARINE CAVERN)
 static const union AffineAnimCmd sAffineAnim_KyogreGroudon_GoSouthStart[] = {
     AFFINEANIMCMD_FRAME(0, 0, 1, 1),
     AFFINEANIMCMD_FRAME(0, 0, 0, 1),

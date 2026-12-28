@@ -410,7 +410,9 @@
 
 #define STRINGID_GROUDONSUN                 408
 
-#define BATTLESTRINGS_COUNT     409
+#define STRINGID_KYOGRERAIN                 409
+
+#define BATTLESTRINGS_COUNT     410
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,

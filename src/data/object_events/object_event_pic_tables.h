@@ -2313,6 +2313,18 @@ static const struct SpriteFrameImage sPicTable_Groudon[] = {
     overworld_frame(gObjectEventPic_Groudon, 4, 4, 1),
 };
 
+static const struct SpriteFrameImage sPicTable_Kyogre[] = {
+    overworld_frame(gObjectEventPic_Kyogre, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Kyogre, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Kyogre, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Kyogre, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Kyogre, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Kyogre, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Kyogre, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Kyogre, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Kyogre, 4, 4, 1),
+};
+
 static const struct SpriteFrameImage sPicTable_Registeel[] = {
     overworld_frame(gObjectEventPic_Registeel, 4, 4, 0),
     overworld_frame(gObjectEventPic_Registeel, 4, 4, 1),

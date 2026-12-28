@@ -1533,3 +1533,26 @@ const u16 gTilesetPalettes_MagmaCavern[][16] =
 };
 
 const u32 gTilesetTiles_MagmaCavern[] = INCBIN_U32("data/tilesets/secondary/magma_cavern/tiles.4bpp.lz");
+
+// MARINE CAVERN: Emerald's MARINE CAVE (dev_scripts/marine_cavern/build.py)
+const u16 gTilesetPalettes_MarineCavern[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/marine_cavern/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_MarineCavern[] = INCBIN_U32("data/tilesets/secondary/marine_cavern/tiles.4bpp.lz");

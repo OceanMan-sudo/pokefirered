@@ -1,6 +1,6 @@
 # BRENDAN and MAY, then GROUDON, KYOGRE and RAYQUAZA (plan, 28 December 2026)
 
-Status: **BRENDAN and MAY are built and tested by the owner (28 December: "everything looks good", trainers "solid"); BRENDAN's trigger and MAY's new spot, changed after that test, need no further test (owner). CELIO's "I'm not crying" is the original game's line and stays.** GROUDON is built (28 December, last section); KYOGRE and RAYQUAZA are only planned.
+Status: **BRENDAN and MAY are built and tested by the owner (28 December: "everything looks good", trainers "solid"); BRENDAN's trigger and MAY's new spot, changed after that test, need no further test (owner). CELIO's "I'm not crying" is the original game's line and stays.** GROUDON is built and tested, KYOGRE is built (28 December, last two sections); RAYQUAZA is only planned.
 
 ## Owner's idea (28 December)
 1. Return the RUBY and SAPPHIRE to CELIO. He then says BIRCH is looking for the player on Four Island.
@@ -55,7 +55,7 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - **BRENDAN** faces the sea from the beach's north shore (48, 26; owner: facing up along the coast); the scene starts at (46-49, 29), one step above the sign, so the "!" is on screen (owner). **MAY** is past all the canyon's trainers (owner, 28 December): she faces the left wall at (13, 70) on the ledge with the sign, whose grass is gone. The scene starts from the north stairs (13-14, 69) or from TANOBY RUINS (15-16, 73). Talking to them starts it too. Any order.
 - "!", their Emerald theme, they walk over, talk, battle (`mus_rse_vs_rival`), gift, hint, and walk back. After a loss it runs again. Once beaten they can't be battled again (owner).
 - With no room in the party and PC they keep the gift until the player talks to them again.
-- **Hints:** BRENDAN points to ALTERING CAVE (KYOGRE), MAY to MT. EMBER (GROUDON). GROUDON is there (28 December); KYOGRE isn't yet.
+- **Hints:** BRENDAN points to ALTERING CAVE (KYOGRE), MAY to MT. EMBER (GROUDON). Both are there (28 December).
 
 | BIRCH's starter | BRENDAN has and gives | MAY has and gives |
 |---|---|---|
@@ -89,15 +89,16 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - Wild bosses pick moves at random. FISSURE hits about 30% plus the level difference, never a higher-level target, a FLYING type, LEVITATE or STURDY.
 - Debug menu: LEGENDARY > GROUDON.
 - **Played in an emulator (28 December):** wall closed before MAY, opening, ladders both ways, scene, battle start, caught (met at MAGMA CAVERN), said no to the ball, ran, lost, back on the next visit or after the respawn.
-- **Next:** KYOGRE (ALTERING CAVE), then RAYQUAZA; BIRCH's, BRENDAN's and MAY's lines after the catches.
 
-## KYOGRE: start here (28 December, nothing decided or built)
-**Ask the owner first:** (1) should the cave mirror Emerald's MARINE CAVE, KYOGRE's room only, as for GROUDON? (2) The same fight, Lv 70, double omniboost, LUM BERRY, with permanent rain? Which four moves? Claude's idea: WATER SPOUT, THUNDER (never misses in rain), ICE BEAM and SHEER COLD (the mirror of GROUDON's FISSURE). (3) The place's name. (4) What opens the way: beating BRENDAN (`VAR_BRENDAN_SCENE` >= 2; his hint already points to ALTERING CAVE).
+## KYOGRE and MARINE CAVERN (built 28 December, waiting for the owner's test)
+**The owner's decisions (28 December):** Emerald's MARINE CAVE, KYOGRE's room only, named MARINE CAVERN; the same boss setup as GROUDON (Lv 70, double omniboost, LUM BERRY, permanent rain, the same song); WATER SPOUT, THUNDER, ICE BEAM and HYDRO PUMP (chosen over SHEER COLD or CALM MIND); a rumble, then a hole with a ladder, in ALTERING CAVE after BRENDAN.
 
-**Checked by Claude:**
-- Place agreed as an idea only: ALTERING CAVE (`SixIsland_AlteringCave`), its raised, empty east platform (22-30, 9-14). Its wild HOENN POKeMON stay.
-- `MarineCave_End` is 27x30: KYOGRE (9, 22), step trigger (9, 26), way in (20, 4), `WEATHER_FOG_HORIZONTAL`, the same song as MAGMA CAVERN (`MUS_RSE_PETALBURG_WOODS`). Its scene is GROUDON's with other coordinates.
-- 47 metatiles, 92 tiles. Unlike TERRA CAVE it also uses 3 metatiles and 8 tiles of Emerald's primary tileset (palette 4, probably the water), so `dev_scripts/magma_cavern/build.py` can be the pattern but its "no primary tiles" checks have to be handled, and Emerald's water animates from the primary tileset.
-- **Copy from GROUDON:** the MAGMA CAVERN row in [SYSTEMS.md](../../SYSTEMS.md) and commits `1892480` and `0c25ba0` show every file involved. The battle song is in (`MUS_RSE_VS_KYOGRE_GROUDON`), and so are the walk-out animation table and the step shaking. KYOGRE needs: a map name, its sprite and palette (next numbers 202 and 0x1144, `NUM_OBJ_EVENT_GFX`), a case in `StartLegendaryBattle`, rain in `IsWeatherLockedBattle` and `TryDoEventsBeforeFirstTurn` with its own text, the Hall of Fame respawn, the debug menu entry, and two flags (0x021, 0x022 are free).
-- After both are caught: BIRCH's, BRENDAN's and MAY's lines (drafts above).
+- **The way in:** `SixIsland_AlteringCave`, the raised floor on the east side, (26, 11). Once BRENDAN is beaten (`VAR_BRENDAN_SCENE` >= 2) the next visit plays a rumble with the camera there, and the hole opens for good (`VAR_MARINE_CAVERN_OPEN`). The cave's changing wild HOENN POKeMON are untouched. No ladder room in between.
+- **`MarineCavern`** (27x30, own map name `MAPSEC_MARINE_CAVERN`, so it is the catch location): made by `python3 dev_scripts/marine_cavern/build.py <pokeemerald folder>`, tileset `gTileset_MarineCavern` with Emerald's moving water. Only change: a ladder up at (20, 2) in place of the cave mouth at (20, 4). The water can't be surfed on, as in Emerald. Same fog as MAGMA CAVERN.
+- **Scene:** Emerald's, with the shaking and text of the owner's GROUDON scene, from the step at (9, 26).
+- **Claude's own lines, for the owner to check:** "The sea begins to roar... KYOGRE has summoned a torrential downpour!" and, when it leaves, "KYOGRE dived back into the depths!"
+- THUNDER never misses in rain. WATER SPOUT weakens as its HP drops, HYDRO PUMP doesn't. WATER ABSORB blocks two of its four moves; LANTURN is the natural counter.
+- Debug menu: LEGENDARY > KYOGRE.
+- **Played in an emulator (28 December):** hole closed before BRENDAN, opening, ladder both ways, scene, battle start (moves, level, item, boosts, rain, song), caught (met at MARINE CAVERN), said no to the ball, ran, lost, back on the next visit or after the respawn, debug entry. The difficulty itself is untested.
+- **Next:** the owner's test; BIRCH's, BRENDAN's and MAY's lines after both catches (drafts above), then RAYQUAZA.
 - **How the emulator tests were done:** `apt-get install binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev libmgba-dev`, agbcc into `tools/agbcc`, then a small C library around libmgba driven from Python: press buttons, call game functions (`FlagSet`, `VarSet`, `CreateMon`) by their address in `pokefirered.elf`, warp with a short script, and save screenshots.

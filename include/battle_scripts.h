@@ -159,6 +159,7 @@ extern const u8 BattleScript_ArticunoHail[];
 extern const u8 BattleScript_ZapdosRain[];
 extern const u8 BattleScript_MoltresSun[];
 extern const u8 BattleScript_GroudonSun[];
+extern const u8 BattleScript_KyogreRain[];
 extern const u8 BattleScript_BossExhausted[];
 extern const u8 BattleScript_BossExhaustedNoBalls[];
 extern const u8 BattleScript_BossTooExhausted[];

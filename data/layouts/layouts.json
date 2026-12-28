@@ -4836,6 +4836,18 @@
       "secondary_tileset": "gTileset_MagmaCavern",
       "border_filepath": "data/layouts/MagmaCavern/border.bin",
       "blockdata_filepath": "data/layouts/MagmaCavern/map.bin"
+    },
+    {
+      "id": "LAYOUT_MARINE_CAVERN",
+      "name": "MarineCavern_Layout",
+      "width": 27,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MarineCavern",
+      "border_filepath": "data/layouts/MarineCavern/border.bin",
+      "blockdata_filepath": "data/layouts/MarineCavern/map.bin"
     }
   ]
 }

@@ -219,3 +219,6 @@ const u32 gMetatileAttributes_BerryHouse[] = INCBIN_U32("data/tilesets/secondary
 
 const u16 gMetatiles_MagmaCavern[] = INCBIN_U16("data/tilesets/secondary/magma_cavern/metatiles.bin");
 const u32 gMetatileAttributes_MagmaCavern[] = INCBIN_U32("data/tilesets/secondary/magma_cavern/metatile_attributes.bin");
+
+const u16 gMetatiles_MarineCavern[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/metatiles.bin");
+const u32 gMetatileAttributes_MarineCavern[] = INCBIN_U32("data/tilesets/secondary/marine_cavern/metatile_attributes.bin");

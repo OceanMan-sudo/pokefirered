@@ -128,6 +128,27 @@ static const u16 *const sTilesetAnims_MagmaCavern_Lava[] = {
     sTilesetAnims_MagmaCavern_Lava_Frame3
 };
 
+// Emerald's sea water
+static const u16 sTilesetAnims_MarineCavern_Water_Frame0[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/0.4bpp");
+static const u16 sTilesetAnims_MarineCavern_Water_Frame1[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/1.4bpp");
+static const u16 sTilesetAnims_MarineCavern_Water_Frame2[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/2.4bpp");
+static const u16 sTilesetAnims_MarineCavern_Water_Frame3[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/3.4bpp");
+static const u16 sTilesetAnims_MarineCavern_Water_Frame4[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/4.4bpp");
+static const u16 sTilesetAnims_MarineCavern_Water_Frame5[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/5.4bpp");
+static const u16 sTilesetAnims_MarineCavern_Water_Frame6[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/6.4bpp");
+static const u16 sTilesetAnims_MarineCavern_Water_Frame7[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/7.4bpp");
+
+static const u16 *const sTilesetAnims_MarineCavern_Water[] = {
+    sTilesetAnims_MarineCavern_Water_Frame0,
+    sTilesetAnims_MarineCavern_Water_Frame1,
+    sTilesetAnims_MarineCavern_Water_Frame2,
+    sTilesetAnims_MarineCavern_Water_Frame3,
+    sTilesetAnims_MarineCavern_Water_Frame4,
+    sTilesetAnims_MarineCavern_Water_Frame5,
+    sTilesetAnims_MarineCavern_Water_Frame6,
+    sTilesetAnims_MarineCavern_Water_Frame7
+};
+
 static const u16 sTilesetAnims_VermilionGym_MotorizedDoor_Frame0[] = INCBIN_U16("data/tilesets/secondary/vermilion_gym/anim/motorizeddoor/0.4bpp");
 static const u16 sTilesetAnims_VermilionGym_MotorizedDoor_Frame1[] = INCBIN_U16("data/tilesets/secondary/vermilion_gym/anim/motorizeddoor/1.4bpp");
 
@@ -316,6 +337,20 @@ void InitTilesetAnim_MagmaCavern(void)
     sSecondaryTilesetAnimCounter = 0;
     sSecondaryTilesetAnimCounterMax = 256;
     sSecondaryTilesetAnimCallback = TilesetAnim_MagmaCavern;
+}
+
+// The water's eight tiles are the first of the tileset (dev_scripts/marine_cavern/build.py)
+static void TilesetAnim_MarineCavern(u16 timer)
+{
+    if (timer % 16 == 1)
+        AppendTilesetAnimToBuffer(sTilesetAnims_MarineCavern_Water[(timer / 16) % ARRAY_COUNT(sTilesetAnims_MarineCavern_Water)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(640)), 8 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_MarineCavern(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 256;
+    sSecondaryTilesetAnimCallback = TilesetAnim_MarineCavern;
 }
 
 static void QueueAnimTiles_VermilionGym_MotorizedDoor(u16 timer)

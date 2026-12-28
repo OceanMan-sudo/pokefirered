@@ -22,6 +22,7 @@ EventScript_ResetLegendaries::
 	call_if_unset FLAG_CAUGHT_REGIROCK, EventScript_RespawnRegirock
 	call_if_unset FLAG_CAUGHT_REGISTEEL, EventScript_RespawnRegisteel
 	call_if_unset FLAG_CAUGHT_GROUDON, EventScript_RespawnGroudon
+	call_if_unset FLAG_CAUGHT_KYOGRE, EventScript_RespawnKyogre
 	return
 
 @ The Power Plant roof ZAPDOS comes back after every Hall of Fame until it is caught
@@ -57,6 +58,11 @@ EventScript_RespawnRegisteel::
 @ The MAGMA CAVERN GROUDON comes back after every Hall of Fame until it is caught
 EventScript_RespawnGroudon::
 	clearflag FLAG_FOUGHT_GROUDON
+	return
+
+@ The MARINE CAVERN KYOGRE too
+EventScript_RespawnKyogre::
+	clearflag FLAG_FOUGHT_KYOGRE
 	return
 
 EventScript_ResetEliteFourEnd::

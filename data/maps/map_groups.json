@@ -249,7 +249,8 @@
     "SixIsland_DottedHole_RegirockRoom",
     "FiveIsland_RocketWarehouse_RegisteelRoom",
     "MtEmber_MagmaCavernEntrance",
-    "MagmaCavern"
+    "MagmaCavern",
+    "MarineCavern"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PalletTown",

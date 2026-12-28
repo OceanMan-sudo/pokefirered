@@ -816,3 +816,15 @@ const struct Tileset gTileset_MagmaCavern =
     .metatileAttributes = gMetatileAttributes_MagmaCavern,
     .callback = InitTilesetAnim_MagmaCavern,
 };
+
+// MARINE CAVERN: Emerald's MARINE CAVE (dev_scripts/marine_cavern/build.py)
+const struct Tileset gTileset_MarineCavern =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_MarineCavern,
+    .palettes = gTilesetPalettes_MarineCavern,
+    .metatiles = gMetatiles_MarineCavern,
+    .metatileAttributes = gMetatileAttributes_MarineCavern,
+    .callback = InitTilesetAnim_MarineCavern,
+};

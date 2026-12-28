@@ -210,7 +210,7 @@
 #define VAR_BRENDAN_SCENE          0x409C // was VAR_0x409C: BRENDAN on Seven Island: 0 not there, 1 waiting (sent by BIRCH), 2 beaten, 3 gave his gift
 #define VAR_MAY_SCENE              0x409D // was VAR_0x409D: MAY on Seven Island, same values
 #define VAR_MAGMA_CAVERN_OPEN      0x409E // was VAR_0x409E: 1 once the wall in the RUBY's room has opened (after MAY)
-#define VAR_0x409F                 0x409F
+#define VAR_MARINE_CAVERN_OPEN     0x409F // was VAR_0x409F: 1 once the hole in ALTERING CAVE has opened (after BRENDAN)
 #define VAR_0x40A0                 0x40A0
 #define VAR_0x40A1                 0x40A1
 #define VAR_0x40A2                 0x40A2

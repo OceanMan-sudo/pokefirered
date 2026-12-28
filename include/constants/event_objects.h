@@ -209,7 +209,9 @@
 #define OBJ_EVENT_GFX_GROUDON 201 // MAGMA CAVERN, Emerald's own sprite
 #define OBJ_EVENT_GFX_MAY_RUBY 200 // MAY in her Ruby and Sapphire colours (Seven Island, S.S. ANNE 2F Room 6), own palette in the shared pink slot
 
-#define NUM_OBJ_EVENT_GFX     202
+#define OBJ_EVENT_GFX_KYOGRE 202 // MARINE CAVERN, Emerald's own sprite
+
+#define NUM_OBJ_EVENT_GFX     203
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

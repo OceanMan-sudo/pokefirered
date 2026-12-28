@@ -70,6 +70,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dusclops;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Regirock;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Roselia;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Groudon;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Kyogre;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Registeel;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Janine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SafariNephew;
@@ -405,4 +406,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_REGISTEEL]                  = &gObjectEventGraphicsInfo_Registeel,
     [OBJ_EVENT_GFX_MAY_RUBY]                = &gObjectEventGraphicsInfo_MayRuby,
     [OBJ_EVENT_GFX_GROUDON]                 = &gObjectEventGraphicsInfo_Groudon,
+    [OBJ_EVENT_GFX_KYOGRE]                 = &gObjectEventGraphicsInfo_Kyogre,
 };

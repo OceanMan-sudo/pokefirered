@@ -346,6 +346,10 @@ bool8 MapHasPreviewScreen(u8 mapsec, u8 type)
     if (mapsec == MAPSEC_MT_EMBER
      && (gMapHeader.regionMapSectionId == MAPSEC_MAGMA_CAVERN || GetLastUsedWarpMapSectionId() == MAPSEC_MAGMA_CAVERN))
         return FALSE;
+    // Nor from MARINE CAVERN at ALTERING CAVE
+    if (mapsec == MAPSEC_ALTERING_CAVE
+     && (gMapHeader.regionMapSectionId == MAPSEC_MARINE_CAVERN || GetLastUsedWarpMapSectionId() == MAPSEC_MARINE_CAVERN))
+        return FALSE;
 
     idx = GetMapPreviewScreenIdx(mapsec);
     if (idx != MPS_COUNT)

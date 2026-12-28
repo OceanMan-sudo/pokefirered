@@ -147,6 +147,7 @@ static const u8 sText_SubZeroHail[] = _("The air turns bitter cold…\pSUB-ZERO 
 static const u8 sText_ZapdosRain[] = _("Thunder rumbles overhead…\pZAPDOS has summoned\na thunderstorm!");
 static const u8 sText_MoltresSun[] = _("The heat turns unbearable…\pMOLTRES has summoned\na blazing sun!");
 static const u8 sText_GroudonSun[] = _("The ground trembles…\pGROUDON has summoned\na blazing sun!");
+static const u8 sText_KyogreRain[] = _("The sea begins to roar…\pKYOGRE has summoned\na torrential downpour!");
 static const u8 sText_ArticunoHail[] = _("The air turns bitter cold…\pARTICUNO has summoned\na blizzard!");
 static const u8 sText_BossTooExhausted[] = _("{B_ATK_NAME_WITH_PREFIX} is too\nexhausted to move!");
 static const u8 sText_PkmnUsedSafeguard[] = _("{B_DEF_NAME_WITH_PREFIX}'s party is protected\nby SAFEGUARD!");
@@ -935,6 +936,7 @@ const u8 *const gBattleStringsTable[BATTLESTRINGS_COUNT - BATTLESTRINGS_TABLE_ST
     [STRINGID_ZAPDOSRAIN - BATTLESTRINGS_TABLE_START]                    = sText_ZapdosRain,
     [STRINGID_MOLTRESSUN - BATTLESTRINGS_TABLE_START]                    = sText_MoltresSun,
     [STRINGID_GROUDONSUN - BATTLESTRINGS_TABLE_START]                    = sText_GroudonSun,
+    [STRINGID_KYOGRERAIN - BATTLESTRINGS_TABLE_START]                    = sText_KyogreRain,
 };
 
 const u16 gMissStringIds[] =

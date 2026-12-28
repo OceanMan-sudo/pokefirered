@@ -44,8 +44,8 @@
 #define TEMP_FLAGS_END   FLAG_TEMP_1F
 
 #define FLAG_CAUGHT_GROUDON      0x020 // was FLAG_0x020: GROUDON caught in MAGMA CAVERN
-#define FLAG_0x021               0x021
-#define FLAG_0x022               0x022
+#define FLAG_CAUGHT_KYOGRE       0x021 // was FLAG_0x021: KYOGRE caught in MARINE CAVERN
+#define FLAG_FOUGHT_KYOGRE       0x022 // was FLAG_0x022: KYOGRE caught or left; cleared by the Hall of Fame until it is caught
 #define FLAG_0x023               0x023
 #define FLAG_0x024               0x024
 #define FLAG_0x025               0x025

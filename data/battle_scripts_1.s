@@ -4485,6 +4485,12 @@ BattleScript_GroudonSun::
 	waitmessage B_WAIT_TIME_LONG
 	end3
 
+BattleScript_KyogreRain::
+	playanimation_var BS_ATTACKER, sB_ANIM_ARG1
+	printstring STRINGID_KYOGRERAIN
+	waitmessage B_WAIT_TIME_LONG
+	end3
+
 BattleScript_BossIntro::
 	printstring STRINGID_BOSSINTRO
 	waitmessage B_WAIT_TIME_LONG
