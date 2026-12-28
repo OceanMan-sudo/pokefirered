@@ -2,6 +2,21 @@
 
 **Owner, 28 December: this is next.** The HOENN SAFARI ZONE is meant to help make every POKéMON available in one playthrough. Nothing is designed or built yet: **ask for his idea first, then plan, and change nothing until he approves.**
 
+## The owner's idea (28 December): nothing built, waiting for his answers
+- Opens with the RAINBOW PASS. The nephew in Fuchsia's Safari office mentions the new HOENN SAFARI and challenges the player to catch every POKéMON in it.
+- From then on the entrance clerk asks: normal or HOENN Safari. HOENN only swaps the wild tables; maps, balls, steps and the rest stay the same unless something seriously conflicts.
+
+**Claude's check (code read, not played): doable, no serious conflict.** This answers questions 1-3 below. To handle when building:
+- One saved variable for the kind of visit (0x40A1 is free) and one for the challenge (0x40A2). RAINBOW PASS check: `VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F` >= 5.
+- Second set of grass tables for the four areas, picked in `GetCurrentMapWildMonHeaderId`; second set of surfing and fishing lists beside `safari_water_encounters.h`.
+- `CountUncaughtSafariSpecies`, `GetSafariZoneSpeciesList` (bookshelf) and the debug SAFARI DEX DONE read every table on the Safari maps, so they must tell the two sets apart or the SHINY CHARM challenge would suddenly need the HOENN ones too.
+- DEXNAV counts only the first table of a map it isn't standing on (`DexNav_BuildArea`): its ALL AREAS view must use the visit's set.
+- The nephew sends anyone without the GIRAFARIG donation to his uncle; the HOENN lines must come before that check, or be gated by it (his choice).
+- Every HOENN species has a Safari flee rate of 0, which the game treats as 10% a turn (TAUROS and CHANSEY 25%, KANGASKHAN and SCYTHER 45%). Rare ones need rates of their own to feel like Safari catches.
+- The areas' item balls are shared, so a HOENN visit has no new items.
+
+**Asked 28 December:** levels and who drafts the tables; the prize; whether the nephew's HOENN challenge needs the first one finished.
+
 ## What a single save can't get today
 Read from `pokedex/`, every gift, item and trade script and the wonder trade pool on 28 December; not played.
 
