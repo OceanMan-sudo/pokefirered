@@ -19,6 +19,7 @@ EventScript_ResetLegendaries::
 	call_if_unset FLAG_CAUGHT_ARTICUNO, EventScript_RespawnArticuno
 	call_if_unset FLAG_CAUGHT_MOLTRES, EventScript_RespawnMoltres
 	call_if_unset FLAG_CAUGHT_REGICE, EventScript_RespawnRegice
+	call_if_unset FLAG_CAUGHT_REGIROCK, EventScript_RespawnRegirock
 	return
 
 @ The Power Plant roof ZAPDOS comes back after every Hall of Fame until it is caught
@@ -39,6 +40,11 @@ EventScript_RespawnMoltres::
 @ The ICEFALL CAVE REGICE comes back after every Hall of Fame until it is caught
 EventScript_RespawnRegice::
 	clearflag FLAG_FOUGHT_REGICE
+	return
+
+@ The DOTTED HOLE REGIROCK comes back after every Hall of Fame until it is caught
+EventScript_RespawnRegirock::
+	clearflag FLAG_FOUGHT_REGIROCK
 	return
 
 EventScript_ResetEliteFourEnd::

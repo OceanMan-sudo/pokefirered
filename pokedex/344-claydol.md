@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Baltoy.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Six Island Ruin Valley | Grass | 49–51 | 10% |
 
 ## Level-up moves
 

@@ -245,7 +245,8 @@
     "StrangeCave_B3F",
     "StrangeCave_B4F",
     "FourIsland_IcefallCave_RegiceRoom",
-    "FiveIsland_LostCave_Room15"
+    "FiveIsland_LostCave_Room15",
+    "SixIsland_DottedHole_RegirockRoom"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PalletTown",

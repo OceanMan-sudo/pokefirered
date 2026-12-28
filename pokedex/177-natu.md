@@ -29,7 +29,6 @@
 |---|---|---|---|
 | Route 11 | Grass | 14–16 | 20% |
 | Route 6 | Grass | 13–15 | 20% |
-| Six Island Ruin Valley | Grass | 15–20 | 25% |
 
 ## Level-up moves
 

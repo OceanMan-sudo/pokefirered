@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Six Island Water Path | Grass | 46–49 | 30% |
 
 ## Level-up moves
 

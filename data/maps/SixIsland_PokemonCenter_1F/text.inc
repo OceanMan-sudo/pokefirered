@@ -7,11 +7,13 @@ SixIsland_PokemonCenter_1F_Text_SomethingHiddenOnThisIsland::
 
 SixIsland_PokemonCenter_1F_Text_SomeMonsEvolveByTradingWithHeldItem::
     .string "You know of POKéMON that evolve\n"
-    .string "only upon trading, yes?\p"
+    .string "when they touch a stone, yes?\p"
     .string "But did you know that there are\n"
     .string "still others?\p"
-    .string "Some POKéMON evolve only when\n"
-    .string "traded while holding specific items.$"
+    .string "Some POKéMON evolve when you use\n"
+    .string "a very specific item on them.\p"
+    .string "Try a METAL COAT on an ONIX.\n"
+    .string "You'll see what I mean!$"
 
 SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHere::
     .string "{RIVAL}: Hey, {PLAYER}!\n"

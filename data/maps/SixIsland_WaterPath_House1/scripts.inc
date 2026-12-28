@@ -37,35 +37,58 @@ SixIsland_WaterPath_House1_EventScript_ShownNonHeracross::
 	release
 	end
 
+@ 27 December 2026: PP MAX for the first HERACROSS, LIFE ORB for one of 65.0 inches or more (about one in four).
+@ VAR_HERACROSS_SIZE_RECORD holds the biggest one's size number; 47810 is the first that shows as 65.0.
+.equ HERACROSS_65_INCHES, 47810
+
 SixIsland_WaterPath_House1_EventScript_ShownSmallHeracross::
 	goto_if_unset FLAG_GOT_NEST_BALL_FROM_WATER_PATH_HOUSE_1, SixIsland_WaterPath_House1_EventScript_ShownBigHeracross
 	msgbox SixIsland_WaterPath_House1_Text_ItsXInchesYInchesWasBiggest
-	release
-	end
+	goto SixIsland_WaterPath_House1_EventScript_CheckUltimateHorn
 
 SixIsland_WaterPath_House1_EventScript_ShownTiedHeracross::
 	goto_if_unset FLAG_GOT_NEST_BALL_FROM_WATER_PATH_HOUSE_1, SixIsland_WaterPath_House1_EventScript_ShownBigHeracross
 	msgbox SixIsland_WaterPath_House1_Text_ItsXInchesSameAsBefore
-	release
-	end
+	goto SixIsland_WaterPath_House1_EventScript_CheckUltimateHorn
 
 SixIsland_WaterPath_House1_EventScript_ShownBigHeracross::
-	setflag FLAG_GOT_NEST_BALL_FROM_WATER_PATH_HOUSE_1
 	msgbox SixIsland_WaterPath_House1_Text_ItsXInchesDeserveReward
-	giveitem ITEM_NEST_BALL
-	goto_if_eq VAR_RESULT, FALSE, SixIsland_WaterPath_House1_EventScript_NoRoomForNestBall
+	goto_if_set FLAG_GOT_NEST_BALL_FROM_WATER_PATH_HOUSE_1, SixIsland_WaterPath_House1_EventScript_CheckUltimateHorn
+	giveitem ITEM_PP_MAX
+	goto_if_eq VAR_RESULT, FALSE, SixIsland_WaterPath_House1_EventScript_NoRoomForReward
+	setflag FLAG_GOT_NEST_BALL_FROM_WATER_PATH_HOUSE_1
+	goto SixIsland_WaterPath_House1_EventScript_CheckUltimateHorn
+
+SixIsland_WaterPath_House1_EventScript_CheckUltimateHorn::
+	goto_if_set FLAG_GOT_LIFE_ORB_FROM_WATER_PATH_HOUSE_1, SixIsland_WaterPath_House1_EventScript_AlreadySawUltimateHorn
+	goto_if_ge VAR_HERACROSS_SIZE_RECORD, HERACROSS_65_INCHES, SixIsland_WaterPath_House1_EventScript_UltimateHorn
 	msgbox SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne
 	release
 	end
 
-SixIsland_WaterPath_House1_EventScript_NoRoomForNestBall::
+SixIsland_WaterPath_House1_EventScript_UltimateHorn::
+	special GetHeracrossSizeRecordInfo
+	msgbox SixIsland_WaterPath_House1_Text_UltimateHorn
+	giveitem ITEM_LIFE_ORB
+	goto_if_eq VAR_RESULT, FALSE, SixIsland_WaterPath_House1_EventScript_NoRoomForReward
+	setflag FLAG_GOT_LIFE_ORB_FROM_WATER_PATH_HOUSE_1
+	msgbox SixIsland_WaterPath_House1_Text_AlreadySawUltimateHorn
+	release
+	end
+
+SixIsland_WaterPath_House1_EventScript_AlreadySawUltimateHorn::
+	msgbox SixIsland_WaterPath_House1_Text_AlreadySawUltimateHorn
+	release
+	end
+
+SixIsland_WaterPath_House1_EventScript_NoRoomForReward::
 	msgbox SixIsland_WaterPath_House1_Text_YourBagIsFull
 	release
 	end
 
 SixIsland_WaterPath_House1_EventScript_SizeRecord::
 	lockall
-	goto_if_set FLAG_GOT_NEST_BALL_FROM_WATER_PATH_HOUSE_1, SixIsland_WaterPath_House1_EventScript_SizeRecordNonEmpty
+	goto_if_ne VAR_HERACROSS_SIZE_RECORD, 0, SixIsland_WaterPath_House1_EventScript_SizeRecordNonEmpty
 	msgbox SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort
 	releaseall
 	end

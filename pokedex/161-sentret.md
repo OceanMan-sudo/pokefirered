@@ -29,7 +29,6 @@
 |---|---|---|---|
 | Route 1 | Grass | 3 | 10% |
 | Seven Island Sevault Canyon Entrance | Grass | 10–15 | 30% |
-| Six Island Water Path | Grass | 10–15 | 30% |
 
 ## Level-up moves
 

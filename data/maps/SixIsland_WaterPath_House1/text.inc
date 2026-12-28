@@ -11,14 +11,28 @@ SixIsland_WaterPath_House1_Text_MayIMeasureHeracross::
 
 SixIsland_WaterPath_House1_Text_ItsXInchesDeserveReward::
     .string "Eeeek, it's {STR_VAR_2} inches!\n"
-    .string "I've never seen anything like this!\l"
-    .string "You deserve a reward!$"
+    .string "I've never seen anything like this!$"
 
 SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne::
-    .string "I want to see a much, much bigger\n"
-    .string "HERACROSS than that one.\p"
-    .string "Oh, how I adore them, big\n"
-    .string "HERACROSS!$"
+    .string "But somewhere out there is the\n"
+    .string "Ultimate Horn!\p"
+    .string "A HERACROSS that's 65 inches or\n"
+    .string "more! Oh, just imagine!\p"
+    .string "Show me one, and I'll give you\n"
+    .string "my greatest treasure!$"
+
+SixIsland_WaterPath_House1_Text_UltimateHorn::
+    .string "{STR_VAR_3} inches! That's it!\n"
+    .string "That's the Ultimate Horn!\p"
+    .string "Hera, hera, HERACROSS!\n"
+    .string "You've made my dream come true!\p"
+    .string "Take this! It's my greatest\n"
+    .string "treasure!$"
+
+SixIsland_WaterPath_House1_Text_AlreadySawUltimateHorn::
+    .string "Imagine that lovely horn with my\n"
+    .string "LIFE ORB behind it!\p"
+    .string "Oh, how macho!$"
 
 SixIsland_WaterPath_House1_Text_ItsXInchesSameAsBefore::
     .string "Huh? This {STR_VAR_2}-inch measurement…\n"

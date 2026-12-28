@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Electrike.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Six Island Water Path | Grass | 49–51 | 10% |
 
 ## Level-up moves
 

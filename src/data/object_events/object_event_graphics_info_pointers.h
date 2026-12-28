@@ -66,6 +66,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Zigzagoon;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Skitty;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Regice;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dusclops;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Regirock;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Janine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SafariNephew;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Girafarig;
@@ -395,4 +396,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SKITTY]                  = &gObjectEventGraphicsInfo_Skitty,
     [OBJ_EVENT_GFX_REGICE]                  = &gObjectEventGraphicsInfo_Regice,
     [OBJ_EVENT_GFX_DUSCLOPS]                  = &gObjectEventGraphicsInfo_Dusclops,
+    [OBJ_EVENT_GFX_REGIROCK]                  = &gObjectEventGraphicsInfo_Regirock,
 };

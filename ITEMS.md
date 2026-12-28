@@ -9,7 +9,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | Item | Where |
 |---|---|
 | BERRY JUICE | Route 14 Cafe (shop) |
-| LIFE ORB | Pokemon Tower 7F (given or found (script)) |
+| LIFE ORB | Pokemon Tower 7F (given or found (script)); Six Island Water Path House 1 (given or found (script)) |
 | CHOICE SPECS | Silph Co 6F (given or found (script)) |
 | CHOICE SCARF | Route 18 East Entrance 1F (given or found (script)) |
 | FOCUS SASH | Safari Zone East Rest House (given or found (script)) |

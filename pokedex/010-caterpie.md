@@ -28,7 +28,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Six Island Pattern Bush | Grass | 6 | 10% |
 | Viridian Forest | Grass | 4–5 | 30% |
 
 ## Level-up moves

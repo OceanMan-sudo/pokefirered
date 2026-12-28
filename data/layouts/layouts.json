@@ -4776,6 +4776,18 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room15/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room15/map.bin"
+    },
+    {
+      "id": "LAYOUT_SIX_ISLAND_DOTTED_HOLE_REGIROCK_ROOM",
+      "name": "SixIsland_DottedHole_RegirockRoom_Layout",
+      "width": 13,
+      "height": 14,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_NavelRock",
+      "border_filepath": "data/layouts/SixIsland_DottedHole_RegirockRoom/border.bin",
+      "blockdata_filepath": "data/layouts/SixIsland_DottedHole_RegirockRoom/map.bin"
     }
   ]
 }

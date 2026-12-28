@@ -29,7 +29,7 @@ Does not evolve.
 |---|---|---|---|
 | Route 11 | Grass | 16 | 5% |
 | Safari Zone East | Grass | 33 | 5% |
-| Six Island Pattern Bush | Grass | 15–30 | 20% |
+| Six Island Pattern Bush | Grass | 47–51 | 10% |
 
 ## Level-up moves
 

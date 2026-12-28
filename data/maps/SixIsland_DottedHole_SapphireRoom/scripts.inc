@@ -2,7 +2,18 @@
 .equ LOCALID_THIEF,    2
 
 SixIsland_DottedHole_SapphireRoom_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, SixIsland_DottedHole_SapphireRoom_OnLoad
 	.byte 0
+
+@ The thief's fall breaks open the way to REGIROCK (27 December 2026)
+SixIsland_DottedHole_SapphireRoom_OnLoad::
+	call_if_set FLAG_LEARNED_YES_NAH_CHANSEY, SixIsland_DottedHole_SapphireRoom_EventScript_BreakWall
+	end
+
+SixIsland_DottedHole_SapphireRoom_EventScript_BreakWall::
+	setmetatile 9, 1, METATILE_NavelRock_BrokenWall_Top, 1
+	setmetatile 9, 2, METATILE_NavelRock_BrokenWall_Bottom, 0
+	return
 
 SixIsland_DottedHole_SapphireRoom_EventScript_Sapphire::
 	lock
@@ -55,8 +66,45 @@ SixIsland_DottedHole_SapphireRoom_EventScript_Sapphire::
 	delay 35
 	removeobject LOCALID_THIEF
 	setflag FLAG_LEARNED_YES_NAH_CHANSEY
+	delay 40
+	playse SE_M_STRENGTH
+	setvar VAR_0x8004, 2
+	setvar VAR_0x8005, 2
+	setvar VAR_0x8006, 10
+	setvar VAR_0x8007, 4
+	special ShakeScreen
+	waitstate
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox SixIsland_DottedHole_SapphireRoom_Text_RuinsAreShaking
+	closemessage
+	special SpawnCameraObject
+	applymovement OBJ_EVENT_ID_CAMERA, SixIsland_DottedHole_SapphireRoom_Movement_CameraToWall
+	waitmovement 0
+	delay 20
+	playse SE_M_ROCK_THROW
+	call SixIsland_DottedHole_SapphireRoom_EventScript_BreakWall
+	special DrawWholeMapView
+	delay 60
+	msgbox SixIsland_DottedHole_SapphireRoom_Text_WallBrokeOpen
+	closemessage
+	applymovement OBJ_EVENT_ID_CAMERA, SixIsland_DottedHole_SapphireRoom_Movement_CameraBack
+	waitmovement 0
+	special RemoveCameraObject
+	call EventScript_RestorePrevTextColor
 	release
 	end
+
+SixIsland_DottedHole_SapphireRoom_Movement_CameraToWall::
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+SixIsland_DottedHole_SapphireRoom_Movement_CameraBack::
+	walk_down
+	walk_down
+	walk_down
+	step_end
 
 @ Lots of redundant scripts below
 SixIsland_DottedHole_SapphireRoom_EventScript_PlayerFaceThiefLeft2::

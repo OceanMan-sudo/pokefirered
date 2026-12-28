@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Six Island Pattern Bush | Grass | 46–49 | 20% |
 
 ## Level-up moves
 

@@ -35,8 +35,6 @@
 | Route 23 | Grass | 45–47 | 15% |
 | Seven Island Sevault Canyon | Grass | 50 | 10% |
 | Seven Island Sevault Canyon Entrance | Grass | 48–50 | 15% |
-| Six Island Ruin Valley | Grass | 49 | 10% |
-| Six Island Water Path | Grass | 48–50 | 15% |
 
 ## Level-up moves
 

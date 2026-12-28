@@ -41,7 +41,6 @@
 | Safari Zone North | Surfing | 20–30 | 20% |
 | Safari Zone West | Surfing | 20–30 | 20% |
 | Seafoam Resort | Surfing | 23–24 | 40% |
-| Six Island Ruin Valley | Grass | 15 | 10% |
 | Six Island Ruin Valley | Surfing | 5–25 | 100% |
 
 ## Level-up moves

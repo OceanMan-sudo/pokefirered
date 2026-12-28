@@ -22,3 +22,9 @@ SixIsland_DottedHole_SapphireRoom_Text_SellToTeamRocketTellPassword::
     .string "I'm done.\n"
     .string "Don't think badly of me!$"
 
+
+SixIsland_DottedHole_SapphireRoom_Text_RuinsAreShaking::
+    .string "The ruins are shaking…$"
+
+SixIsland_DottedHole_SapphireRoom_Text_WallBrokeOpen::
+    .string "Part of the wall broke open!$"

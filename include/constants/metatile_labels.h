@@ -193,6 +193,10 @@
 #define METATILE_SeaCottage_Teleporter_Light_Red         0x2B6
 #define METATILE_SeaCottage_Teleporter_Light_Yellow      0x2B5
 
+// gTileset_NavelRock
+#define METATILE_NavelRock_BrokenWall_Top     0x28C
+#define METATILE_NavelRock_BrokenWall_Bottom  0x294
+
 // gTileset_SeafoamIslands
 #define METATILE_SeafoamIslands_CrackedIce    0x35A
 #define METATILE_SeafoamIslands_IceHole       0x35B

@@ -346,10 +346,10 @@
 #define FLAG_PAINTER_RAYNA_SAW_BLUE 0x148 // was FLAG_0x148: PAINTER RAYNA was shown a blue POKeMON (27 December 2026)
 #define FLAG_GOT_PAINTERS_KECLEON 0x149 // was FLAG_0x149: the PAINTERS gave the KECLEON (27 December 2026)
 #define FLAG_CHANNELER_LET_YOU_KEEP_EVIOLITE 0x14A // was FLAG_0x14A: the Five Island CHANNELER said to keep her EVIOLITE (27 December 2026)
-#define FLAG_0x14B               0x14B
-#define FLAG_0x14C               0x14C
-#define FLAG_0x14D               0x14D
-#define FLAG_0x14E               0x14E
+#define FLAG_HIDE_REGIROCK 0x14B // was FLAG_0x14B: the REGIROCK object in its DOTTED HOLE room (27 December 2026)
+#define FLAG_FOUGHT_REGIROCK 0x14C // was FLAG_0x14C: REGIROCK was caught or defeated (27 December 2026)
+#define FLAG_CAUGHT_REGIROCK 0x14D // was FLAG_0x14D: REGIROCK was caught (until then it comes back after each Hall of Fame) (27 December 2026)
+#define FLAG_GOT_LIFE_ORB_FROM_WATER_PATH_HOUSE_1 0x14E // was FLAG_0x14E: the HERACROSS lady gave the LIFE ORB for a HERACROSS of 65 inches or more (27 December 2026)
 #define FLAG_0x14F               0x14F
 #define FLAG_0x150               0x150
 #define FLAG_0x151               0x151

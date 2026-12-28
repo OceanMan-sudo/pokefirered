@@ -1465,5 +1465,7 @@ Text_TestMsg::
 	.include "data/maps/FourIsland_IcefallCave_RegiceRoom/text.inc"
 	.include "data/maps/FiveIsland_LostCave_Room15/scripts.inc"
 	.include "data/maps/FiveIsland_LostCave_Room15/text.inc"
+	.include "data/maps/SixIsland_DottedHole_RegirockRoom/scripts.inc"
+	.include "data/maps/SixIsland_DottedHole_RegirockRoom/text.inc"
 	.include "data/maps/CinnabarIsland_LegendsHouse/scripts.inc"
 	.include "data/maps/PowerPlant/text.inc"

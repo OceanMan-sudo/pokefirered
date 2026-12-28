@@ -200,7 +200,9 @@
 
 #define OBJ_EVENT_GFX_DUSCLOPS 196 // LOST CAVE, its own room
 
-#define NUM_OBJ_EVENT_GFX     197
+#define OBJ_EVENT_GFX_REGIROCK 197 // DOTTED HOLE, its own room
+
+#define NUM_OBJ_EVENT_GFX     198
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
