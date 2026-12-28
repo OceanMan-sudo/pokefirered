@@ -310,7 +310,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAY_RUBY",
       "x": 13,
-      "y": 71,
+      "y": 70,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,

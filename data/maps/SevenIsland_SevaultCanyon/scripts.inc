@@ -223,21 +223,19 @@ SevenIsland_SevaultCanyon_EventScript_MaySpeciesName::
 	return
 
 SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk1::
-	walk_up
+	walk_in_place_faster_up
 	step_end
 
 SevenIsland_SevaultCanyon_EventScript_May_Movement_Back1::
-	walk_down
 	walk_in_place_faster_left
 	step_end
 
 SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk2::
 	walk_right
-	walk_up
+	walk_in_place_faster_up
 	step_end
 
 SevenIsland_SevaultCanyon_EventScript_May_Movement_Back2::
-	walk_down
 	walk_left
 	walk_in_place_faster_left
 	step_end
@@ -246,9 +244,11 @@ SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk3::
 	walk_right
 	walk_right
 	walk_down
+	walk_down
 	step_end
 
 SevenIsland_SevaultCanyon_EventScript_May_Movement_Back3::
+	walk_up
 	walk_up
 	walk_left
 	walk_left
@@ -259,12 +259,14 @@ SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk4::
 	walk_right
 	walk_right
 	walk_down
+	walk_down
 	walk_right
 	walk_in_place_faster_down
 	step_end
 
 SevenIsland_SevaultCanyon_EventScript_May_Movement_Back4::
 	walk_left
+	walk_up
 	walk_up
 	walk_left
 	walk_left

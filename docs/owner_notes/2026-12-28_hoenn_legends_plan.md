@@ -1,6 +1,6 @@
 # BRENDAN and MAY, then GROUDON, KYOGRE and RAYQUAZA (plan, 28 December 2026)
 
-Status: **BRENDAN and MAY are built and tested by the owner (28 December: "everything looks good", trainers "solid"); BRENDAN's trigger and MAY's new spot, changed after that test, are still to test.** The legends are only planned: levels and battles are settled next.
+Status: **BRENDAN and MAY are built and tested by the owner (28 December: "everything looks good", trainers "solid"); BRENDAN's trigger and MAY's new spot, changed after that test, need no further test (owner). CELIO's "I'm not crying" is the original game's line and stays.** The legends are only planned: levels and battles are settled next.
 
 ## Owner's idea (28 December)
 1. Return the RUBY and SAPPHIRE to CELIO. He then says BIRCH is looking for the player on Four Island.
@@ -52,7 +52,7 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - **CELIO:** once the SAPPHIRE is delivered, he sends the player to BIRCH every time, with or without a starter, until BIRCH has told him about the assistants. The delivery scene itself ends with it, after his "best of luck" lines (owner, 28 December), and every talk after that repeats it. Then his normal lines (BILL facts) are back.
 - **BIRCH:** starter talk first if none was taken; right after the gift he goes on with "Oh, and there's one more thing!", the player walks over to him, and he tells him about the assistants. Asked again, he says where whoever is left is. After both are beaten he talks about their findings and HOENN's legend. To revisit once GROUDON and KYOGRE are caught (owner).
 - **The balls** (owner, changed 28 December after his test): only the chosen one leaves at once. The other two go once the SAPPHIRE is delivered and a starter is taken, but only after the player has left the lab: BRENDAN and MAY give those.
-- **BRENDAN** faces the sea from the beach's north shore (48, 26; owner: facing up along the coast); the scene starts at (46-49, 29), one step above the sign, so the "!" is on screen (owner). **MAY** is past all the canyon's trainers (owner, 28 December): she faces the left wall at (13, 71) on the ledge with the sign, whose grass is gone. The scene starts from the north stairs (13-14, 69) or from TANOBY RUINS (15-16, 73). Talking to them starts it too. Any order.
+- **BRENDAN** faces the sea from the beach's north shore (48, 26; owner: facing up along the coast); the scene starts at (46-49, 29), one step above the sign, so the "!" is on screen (owner). **MAY** is past all the canyon's trainers (owner, 28 December): she faces the left wall at (13, 70) on the ledge with the sign, whose grass is gone. The scene starts from the north stairs (13-14, 69) or from TANOBY RUINS (15-16, 73). Talking to them starts it too. Any order.
 - "!", their Emerald theme, they walk over, talk, battle (`mus_rse_vs_rival`), gift, hint, and walk back. After a loss it runs again. Once beaten they can't be battled again (owner).
 - With no room in the party and PC they keep the gift until the player talks to them again.
 - **Hints:** BRENDAN points to ALTERING CAVE (KYOGRE), MAY to MT. EMBER (GROUDON). **Nothing is there yet.**
