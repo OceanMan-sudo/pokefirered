@@ -15,7 +15,35 @@
 - Every HOENN species has a Safari flee rate of 0, which the game treats as 10% a turn (TAUROS and CHANSEY 25%, KANGASKHAN and SCYTHER 45%). Rare ones need rates of their own to feel like Safari catches.
 - The areas' item balls are shared, so a HOENN visit has no new items.
 
-**Asked 28 December:** levels and who drafts the tables; the prize; whether the nephew's HOENN challenge needs the first one finished.
+### Owner's answers (28 December, second round)
+- Levels 35-50: weaker POKéMON lower, rarer ones higher.
+- Claude drafts the tables. TROPIUS and ABSOL in the rare slots, Claude's call for the other two; AZURILL must be catchable.
+- **Prize: LATIAS.** After every HOENN Safari POKéMON is caught, the nephew challenges the player to the ultimate catching contest: catch the roaming LATIAS (level 50, ordinary catchable encounter, HOENN legend music), available only from then on.
+- **The legendary beasts no longer roam at any point.** They need encounters of their own.
+- Nephew: nothing before the GIRAFARIG quest. The HOENN challenge doesn't need the first one finished, but the first comes first in his dialogue (all caught and RAINBOW PASS in hand: SHINY CHARM scene, then the HOENN opening).
+
+### Claude's draft tables (waiting for his approval)
+| Where | POKéMON |
+|---|---|
+| Center | AZURILL 20% (Lv 35-37), SKITTY 20% (Lv 35-38), PLUSLE 10% (Lv 38-40), MINUN 10% (Lv 38-40), ROSELIA 10% (Lv 39-41), SPOINK 10% (Lv 38-40), GRUMPIG 5% (Lv 44-45), DELCATTY 5% (Lv 44-45), MANECTRIC 5% (Lv 47), KECLEON 5% (Lv 50) |
+| East | POOCHYENA 20% (Lv 35-38), TRAPINCH 20% (Lv 36-39), CACNEA 10% (Lv 38-40), ELECTRIKE 10% (Lv 38-40), SPINDA 10% (Lv 38-40), MAKUHITA 10% (Lv 38-40), MIGHTYENA 5% (Lv 44-45), HARIYAMA 5% (Lv 44-45), ZANGOOSE 5% (Lv 47), ABSOL 5% (Lv 50) |
+| North | SHROOMISH 20% (Lv 35-38), SEEDOT 20% (Lv 35-38), SLAKOTH 10% (Lv 37-39), TAILLOW 10% (Lv 37-39), VOLBEAT 10% (Lv 39-41), ILLUMISE 10% (Lv 39-41), NUZLEAF 5% (Lv 44-45), BRELOOM 5% (Lv 44-45), VIGOROTH 5% (Lv 47), TROPIUS 5% (Lv 50) |
+| West | GULPIN 20% (Lv 35-38), RALTS 20% (Lv 35-38), WYNAUT 10% (Lv 35-37), SWABLU 10% (Lv 38-40), MEDITITE 10% (Lv 38-40), CHIMECHO 10% (Lv 41-43), KIRLIA 5% (Lv 44-45), SEVIPER 5% (Lv 44-45), BAGON 5% (Lv 47), CASTFORM 5% (Lv 50) |
+| Surfing | LOTAD 25% (Lv 35-38), SURSKIT 25% (Lv 35-38), WINGULL 20% (Lv 35-38), LOMBRE 10% (Lv 42-44), MASQUERAIN 10% (Lv 42-44), PELIPPER 10% (Lv 42-44) |
+| OLD ROD | BARBOACH 100% (Lv 35-37) |
+| GOOD ROD | BARBOACH 40% (Lv 35-38), CORPHISH 30% (Lv 36-39), CARVANHA 30% (Lv 36-39) |
+| SUPER ROD | WHISCASH 35% (Lv 42-44), CRAWDAUNT 35% (Lv 42-44), SHARPEDO 20% (Lv 45-47), FEEBAS 10% (Lv 40) |
+
+53 species (the first challenge has 43); water is the same in all four areas. Not wild anywhere else today: ABSOL, AZURILL, CASTFORM, GRUMPIG, HARIYAMA, KECLEON, KIRLIA, MIGHTYENA, TROPIUS, WYNAUT. Safari flee rates: 75 (25% a turn, like TAUROS and CHANSEY) for KECLEON, ABSOL, TROPIUS and CASTFORM, the rest stay at 10%.
+
+### LATIAS: found in the code
+- The one roamer slot (`gSaveBlock1Ptr->roamer`) can hold LATIAS with no save change. CELIO's scene (`InitRoamer`, One Island POKéMON CENTER) starts the beast today; the owner's save may have SUICUNE roaming, so a beast in that slot must be switched off on load.
+- The original game's bugs are live here (`BUGFIX` is only set for modern builds): a roamer keeps only its HP IV and part of its Attack IV, the rest become 0 (`SetBoxMonData`, `MON_DATA_IVS`). Fix for LATIAS.
+- A roamer that faints is gone for good. Claude suggests it returns after the next Hall of Fame until caught, like RAYQUAZA.
+- `GetRoamerPokedexAreaMarkers` (`src/wild_pokemon_area.c`) is keyed to beast and starter; change to LATIAS. Music: `StartRoamerBattle` uses `MUS_VS_LEGEND`; change to `MUS_RSE_VS_KYOGRE_GROUDON`.
+- Until the beasts get encounters, no save can catch one. LATIOS still has no source.
+
+**Asked:** approve the tables; LATIAS returning if beaten; the clerk offering HOENN only once the nephew has announced it.
 
 ## What a single save can't get today
 Read from `pokedex/`, every gift, item and trade script and the wonder trade pool on 28 December; not played.
