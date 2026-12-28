@@ -4,9 +4,9 @@
 
 ## As built (28 December)
 - **Clerk:** with the RAINBOW PASS (`VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F` >= 5) he asks SAFARI ZONE, HOENN SAFARI or EXIT after you agree to play; no other condition (owner). Only the wild POKéMON change: same maps, item balls, ¥500, 30 balls and 600 steps.
-- **Nephew (Safari office):** nothing until the GIRAFARIG is donated. The first challenge's lines come first, then the HOENN ones; neither needs the other. `VAR_HOENN_SAFARI_CHALLENGE`: 1 given, 2 LATIAS is out, 3 told him it is caught, 4 LATIOS is out, 5 told him it is caught.
+- **Nephew (Safari office):** nothing until the GIRAFARIG is donated. The first challenge's lines come first, then the HOENN ones; neither needs the other. `VAR_HOENN_SAFARI_CHALLENGE`: 1 given, 2 LATIAS is out, 3 told him it is caught, 4 LATIOS is out, 5 told him it is caught, 6 got the SOUL DEW.
 - **LATIAS:** starts roaming KANTO's routes once all 40 are caught and he is told. Level 50, ordinary encounter that flees on its first turn, Emerald's song for it (which is Emerald's ordinary wild battle song). Beaten: back after the next Hall of Fame (owner), keeps its HP while roaming.
-- **LATIOS (owner, 28 December):** telling him about LATIAS leads straight to his final challenge: LATIOS roams KANTO, same rules, level and song. Only one roams at a time.
+- **LATIOS (owner, 28 December):** telling him about LATIAS leads straight to his final challenge: LATIOS roams KANTO, same rules, level and song. Only one roams at a time. Telling him LATIOS is caught earns a SOUL DEW (owner); with a full Bag he keeps it for the next talk.
 - **RAIKOU, ENTEI and SUICUNE never roam** (owner); one already roaming in a save is removed on loading. No save can catch one until they get encounters of their own.
 - **Office bookshelf** asks which record to read; the DEXNAV shows the visit's SAFARI.
 - **Debug menu:** PROGRESS > HOENN SAFARI DONE; BATTLE > legendaries > LATIAS (THIS ROUTE) and LATIOS (THIS ROUTE).

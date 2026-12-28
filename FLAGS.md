@@ -15,7 +15,7 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x027 | `FLAG_CAUGHT_RAYQUAZA` (was `FLAG_0x027`) | RAYQUAZA was caught (until then it comes back after each Hall of Fame) (28 December) |
 | 0x40A0 | `VAR_RAYQUAZA_QUEST` (was `VAR_0x40A0`, a variable) | 0 before, 1 BIRCH gave the SKY PASS, 2 BIRCH gave the MASTER BALL (28 December). Next free variable: 0x40A3 |
 | 0x40A1 | `VAR_HOENN_SAFARI_VISIT` (was `VAR_0x40A1`, a variable) | Which SAFARI the last visit was for: 0 the clerk has not mentioned the HOENN SAFARI, 1 normal, 2 HOENN (28 December) |
-| 0x40A2 | `VAR_HOENN_SAFARI_CHALLENGE` (was `VAR_0x40A2`, a variable) | Safari nephew: 1 HOENN challenge given, 2 LATIAS roams, 3 told him it is caught, 4 LATIOS roams, 5 told him it is caught (28 December) |
+| 0x40A2 | `VAR_HOENN_SAFARI_CHALLENGE` (was `VAR_0x40A2`, a variable) | Safari nephew: 1 HOENN challenge given, 2 LATIAS roams, 3 told him it is caught, 4 LATIOS roams, 5 told him it is caught, 6 got the SOUL DEW (28 December) |
 | 0x021 | `FLAG_CAUGHT_KYOGRE` (was `FLAG_0x021`) | KYOGRE was caught (until then it comes back after each Hall of Fame) (28 December) |
 | 0x022 | `FLAG_FOUGHT_KYOGRE` (was `FLAG_0x022`) | KYOGRE was caught or worn down and left (28 December). It is hidden with `FLAG_TEMP_2`, no saved flag |
 | 0x020 | `FLAG_CAUGHT_GROUDON` (was `FLAG_0x020`) | GROUDON was caught (until then it comes back after each Hall of Fame) (28 December) |

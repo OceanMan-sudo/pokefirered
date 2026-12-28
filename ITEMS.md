@@ -35,7 +35,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | SILVERPOWDER | Celadon City Game Corner Prize Room (Game Corner prize); Route 2 Viridian Forest North Entrance (given or found (script)) |
 | AMULET COIN | Route 16 North Entrance 2F (given or found (script)) |
 | CLEANSE TAG | Pokemon Tower 5F (item ball) |
-| SOUL DEW | **nowhere yet** |
+| SOUL DEW | Fuchsia City Safari Zone Office (given or found (script)) |
 | DEEPSEATOOTH | Celadon City Department Store 4F (shop) |
 | DEEPSEASCALE | Celadon City Department Store 4F (shop) |
 | SMOKE BALL | Digletts Cave South Entrance (given or found (script)) |

@@ -52,7 +52,7 @@ script FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner {
 #    for the SHINY CHARM (13 December 2026).
 # 2. With the RAINBOW PASS: the same in the HOENN SAFARI, then LATIAS starts roaming KANTO (28 December 2026).
 # 3. After LATIAS is caught, the same with LATIOS, his final challenge (28 December 2026).
-#    VAR_HOENN_SAFARI_CHALLENGE: 1 given, 2 LATIAS is out, 3 told him it is caught, 4 LATIOS is out, 5 told him it is caught.
+#    VAR_HOENN_SAFARI_CHALLENGE: 1 given, 2 LATIAS is out, 3 told him it is caught, 4 LATIOS is out, 5 told him it is caught, 6 got the SOUL DEW.
 # The first challenge always comes first in his lines, but neither needs the other.
 script FuchsiaCity_SafariZone_Office_EventScript_SafariNephew {
     lock
@@ -138,7 +138,8 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
             specialvar(VAR_RESULT, IsSpeciesCaught)
             if (var(VAR_RESULT) == TRUE) {
                 setvar(VAR_HOENN_SAFARI_CHALLENGE, 5)
-                msgbox(format("LATIOS! You really did it! LATIAS and LATIOS, together again!\pWhen we first met, I asked you to catch some POKéMON in the SAFARI ZONE. And now look at you!\pI could never come up with a greater challenge than this one, {PLAYER}.\pThank you for letting me be part of it. This has been the greatest SAFARI of my life!", 200))
+                msgbox(format("LATIOS! You really did it! LATIAS and LATIOS, together again!\pWhen we first met, I asked you to catch some POKéMON in the SAFARI ZONE. And now look at you!\pI could never come up with a greater challenge than this one, {PLAYER}.", 200))
+                call(FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew)
                 return
             }
             specialvar(VAR_RESULT, IsRoamerActive)
@@ -147,6 +148,8 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
             } else {
                 msgbox(format("LATIOS fainted? Don't worry! It won't leave KANTO without meeting LATIAS.\pGo and win at the POKéMON LEAGUE again. I'm sure you'll see that streak of blue in the sky once more!", 200))
             }
+        case 5: // the Bag was full when he offered the SOUL DEW
+            call(FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew)
         default:
             msgbox(format("There isn't a SAFARI in the world that could challenge you now, {PLAYER}!\pMe? I'll keep coming back. You never quite know what's waiting in the tall grass!", 200))
     }
@@ -164,6 +167,17 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge {
     msgbox(format("But our hunt isn't over yet! While I was out chasing LATIAS, something else streaked across the sky. Something blue!\pI'd know that shape anywhere. It was LATIOS!\pLATIAS and LATIOS belong together. I think it's come to KANTO to search for LATIAS!\pSo here it is, {PLAYER}. My final challenge! Catch LATIOS, and reunite the two of them!\pI won't race you this time. This one's all yours!", 200))
     setvar(VAR_HOENN_SAFARI_CHALLENGE, 4)
     special(InitRoamer)
+    return
+}
+
+script FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew {
+    msgbox(format("I want you to have this. I've been saving it for a TRAINER who could bring those two together!", 200))
+    giveitem(ITEM_SOUL_DEW)
+    if (var(VAR_RESULT) == FALSE) {
+        return
+    }
+    setvar(VAR_HOENN_SAFARI_CHALLENGE, 6)
+    msgbox(format("That's a SOUL DEW! Let LATIAS or LATIOS hold it, and its SP. ATK and SP. DEF will soar!\pThank you for letting me be part of this, {PLAYER}. It's been the greatest SAFARI of my life!", 200))
     return
 }
 
