@@ -256,3 +256,10 @@ Found by the owner 23 December: seven badges, the old man says the LEADER is bac
 - **Seen by the owner (28 December):** MAY's MILOTIC was burned by its own FLAME ORB as soon as it was switched in.
 - **Cause (from the code, not reproduced):** Generation 3's order. A fainted POKéMON is replaced during the turn (`HandleFaintedMonActions` after each action, `src/battle_main.c`), and `DoBattlerEndTurnEffects` runs afterwards, so the newcomer gets LEFTOVERS, weather damage, the orbs and so on in the turn it arrives. Later games replace it after the end-of-turn effects.
 - **Options:** a small fix that only makes the orbs skip a POKéMON that came in this turn, or moving replacements to the end of the turn as in later games (a bigger change that touches every battle).
+
+### BUG-28: CELIO's RUBY quest could start before BILL's trip was finished
+**Status (2026-12-28):** Fixed, checked in an emulator.
+- **How:** turn BILL down on Cinnabar, beat the Champion, then go with him. CELIO asked for the RUBY at once (FireRed waits for the National POKeDEX, which could only be had after the trip; the hack dropped that check). Finishing LOSTELLE's rescue later set `VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F` back from 4-7 to 2: the ferry lost Islands 4-7, BIRCH's quest paused, and CELIO took the gems a second time.
+- **Fix:** CELIO asks only once that variable is 3 (LOSTELLE home, back from the trip).
+
+**Sevii Islands review, 28 December (owner's request):** every changed island script read against FireRed (`539ed3616`); every gift checked for a full Bag, party or PC; every flag, trigger, warp, clone and shared item flag checked; a walk-through of all maps by script (every door, person and item reachable in FireRed still is, except the ones closed on purpose, and no place without a way out). Only BUG-28 was found. Difficulty, and the main Kanto story beyond those map and flag checks (reviewed 23 December), were not replayed.
