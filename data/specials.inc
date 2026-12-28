@@ -514,4 +514,5 @@ gSpecials::
 	def_special PlaySoloPokemonJump
 	def_special PlaySoloDodrioBerryPicking
 	def_special PartyHasBodyColor
+	def_special GetDirectionToSelectedNpc
 gSpecialsEnd::

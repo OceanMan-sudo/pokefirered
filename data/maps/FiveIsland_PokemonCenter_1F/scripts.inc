@@ -47,3 +47,26 @@ FiveIsland_PokemonCenter_1F_EventScript_AssistantLater::
 	msgbox FiveIsland_PokemonCenter_1F_Text_AssistantLater
 	release
 	end
+
+@ She lost the EVIOLITE that LOST CAVE's DUSCLOPS guards (owner, 27 December 2026). Once DUSCLOPS was beaten, caught or run
+@ from, she notices it and lets the player keep it. Not while the EVIOLITE still lies in the cave (Bag was full).
+FiveIsland_PokemonCenter_1F_EventScript_Channeler::
+	lock
+	faceplayer
+	goto_if_set FLAG_CHANNELER_LET_YOU_KEEP_EVIOLITE, FiveIsland_PokemonCenter_1F_EventScript_ChannelerLater
+	goto_if_unset FLAG_HIDE_LOST_CAVE_DUSCLOPS, FiveIsland_PokemonCenter_1F_EventScript_ChannelerLost
+	goto_if_set FLAG_EVIOLITE_LEFT_IN_LOST_CAVE, FiveIsland_PokemonCenter_1F_EventScript_ChannelerLost
+	msgbox FiveIsland_PokemonCenter_1F_Text_ChannelerFound
+	setflag FLAG_CHANNELER_LET_YOU_KEEP_EVIOLITE
+	release
+	end
+
+FiveIsland_PokemonCenter_1F_EventScript_ChannelerLost::
+	msgbox FiveIsland_PokemonCenter_1F_Text_ChannelerLost
+	release
+	end
+
+FiveIsland_PokemonCenter_1F_EventScript_ChannelerLater::
+	msgbox FiveIsland_PokemonCenter_1F_Text_ChannelerLater
+	release
+	end

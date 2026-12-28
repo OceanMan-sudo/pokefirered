@@ -2758,6 +2758,21 @@ bool8 PartyHasSpecies(void)
     return FALSE;
 }
 
+// The direction the player must face to look at the selected NPC (after a battle the player may be facing elsewhere)
+u8 GetDirectionToSelectedNpc(void)
+{
+    struct ObjectEvent *npc = &gObjectEvents[gSelectedObjectEvent];
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+
+    if (npc->currentCoords.x < player->currentCoords.x)
+        return DIR_WEST;
+    if (npc->currentCoords.x > player->currentCoords.x)
+        return DIR_EAST;
+    if (npc->currentCoords.y < player->currentCoords.y)
+        return DIR_NORTH;
+    return DIR_SOUTH;
+}
+
 // TRUE if a party Pokémon (not an Egg) has the POKéDEX body colour in VAR_0x8005; its name goes to STR_VAR_1.
 // Used by the RESORT GORGEOUS PAINTERS.
 bool8 PartyHasBodyColor(void)

@@ -345,7 +345,7 @@
 #define FLAG_PAINTER_CELINA_SAW_WHITE 0x147 // was FLAG_0x147: PAINTER CELINA was shown a white POKeMON (27 December 2026)
 #define FLAG_PAINTER_RAYNA_SAW_BLUE 0x148 // was FLAG_0x148: PAINTER RAYNA was shown a blue POKeMON (27 December 2026)
 #define FLAG_GOT_PAINTERS_KECLEON 0x149 // was FLAG_0x149: the PAINTERS gave the KECLEON (27 December 2026)
-#define FLAG_0x14A               0x14A
+#define FLAG_CHANNELER_LET_YOU_KEEP_EVIOLITE 0x14A // was FLAG_0x14A: the Five Island CHANNELER said to keep her EVIOLITE (27 December 2026)
 #define FLAG_0x14B               0x14B
 #define FLAG_0x14C               0x14C
 #define FLAG_0x14D               0x14D

@@ -19,6 +19,7 @@ bool16 IsSpeciesCaught(void);
 bool8 IsBButtonHeld(void);
 bool8 PartyHasSpecies(void);
 bool8 PartyHasBodyColor(void);
+u8 GetDirectionToSelectedNpc(void);
 void GiveAwayPartyMon(void);
 u16 GetAbilityChangeInfo(void);
 void ChangeMonAbility(void);

@@ -206,18 +206,45 @@ FiveIsland_ResortGorgeous_EventScript_Butler::
 @ Each PAINTER asks for her colour as soon as her battle ends (owner, 27 December 2026)
 FiveIsland_ResortGorgeous_EventScript_DaisyBeaten::
 	lock
-	faceplayer
+	call FiveIsland_ResortGorgeous_EventScript_FaceEachOther
 	goto FiveIsland_ResortGorgeous_EventScript_DaisyPaint
 	end
 
 FiveIsland_ResortGorgeous_EventScript_CelinaBeaten::
 	lock
-	faceplayer
+	call FiveIsland_ResortGorgeous_EventScript_FaceEachOther
 	goto FiveIsland_ResortGorgeous_EventScript_CelinaPaint
 	end
 
 FiveIsland_ResortGorgeous_EventScript_RaynaBeaten::
 	lock
-	faceplayer
+	call FiveIsland_ResortGorgeous_EventScript_FaceEachOther
 	goto FiveIsland_ResortGorgeous_EventScript_RaynaPaint
 	end
+
+@ After a battle the player can be facing away from the trainer, and faceplayer only mirrors the player's direction
+FiveIsland_ResortGorgeous_EventScript_FaceEachOther::
+	specialvar VAR_RESULT, GetDirectionToSelectedNpc
+	call_if_eq VAR_RESULT, DIR_NORTH, FiveIsland_ResortGorgeous_EventScript_PlayerFaceUp
+	call_if_eq VAR_RESULT, DIR_SOUTH, FiveIsland_ResortGorgeous_EventScript_PlayerFaceDown
+	call_if_eq VAR_RESULT, DIR_WEST, FiveIsland_ResortGorgeous_EventScript_PlayerFaceLeft
+	call_if_eq VAR_RESULT, DIR_EAST, FiveIsland_ResortGorgeous_EventScript_PlayerFaceRight
+	waitmovement 0
+	faceplayer
+	return
+
+FiveIsland_ResortGorgeous_EventScript_PlayerFaceUp::
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	return
+
+FiveIsland_ResortGorgeous_EventScript_PlayerFaceDown::
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	return
+
+FiveIsland_ResortGorgeous_EventScript_PlayerFaceLeft::
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	return
+
+FiveIsland_ResortGorgeous_EventScript_PlayerFaceRight::
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	return

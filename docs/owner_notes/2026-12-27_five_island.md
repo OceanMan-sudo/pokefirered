@@ -99,3 +99,7 @@ Checked by reading the teams back out of the built game; not played.
 - **Items:** MEADOW MAX POTION is now FULL RESTORE; LOST CAVE Room 10 SILK SCARF is now PP MAX (a ball must stay there: it hides the doorway). The rest is unchanged. SEA and LAX INCENSE are the only two breeding uses (AZURILL, WYNAUT) and are found only here.
 - Later: the ROCKET WAREHOUSE (after Six Island) and its new use.
 - Offered, not answered: the town BUG CATCHER repeats WENDELL's complaint; new line "My friend WENDELL went to the MEADOW to catch bugs. I'm staying here. Those ROCKETS are scary!"
+
+## CHANNELER and PAINTERS' facing (owner, 27 December; played in an emulator, to test)
+- **CHANNELER** in the POKéMON CENTER, on the yellow chair (14, 6): she lost her EVIOLITE in LOST CAVE. Once DUSCLOPS is gone (beaten, caught or run from) she notices the player has it, wonders about the DUSCLOPS and says to keep it; then a last line (`FLAG_CHANNELER_LET_YOU_KEEP_EVIOLITE` 0x14A). After blacking out, or with the EVIOLITE left on the cave floor, she still says it's lost. Lines are Claude's.
+- **Fixed:** after a PAINTER's battle she and the player could look the same way or past each other. `faceplayer` only mirrors the player's direction, so the player is now turned to her first (`GetDirectionToSelectedNpc`, `src/field_specials.c`; `FiveIsland_ResortGorgeous_EventScript_FaceEachOther`). Use the same for other scripts that go on after a battle.

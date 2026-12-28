@@ -29,3 +29,27 @@ FiveIsland_PokemonCenter_1F_Text_AssistantLater::
     .string "ever prepared!\p"
     .string "Whoever made those corrections must\n"
     .string "be quite the cook.$"
+
+FiveIsland_PokemonCenter_1F_Text_ChannelerLost::
+    .string "I was training in LOST CAVE when I\n"
+    .string "lost my EVIOLITE.\p"
+    .string "I went back to look for it, but I\n"
+    .string "felt something watching me…\p"
+    .string "I'm sorry to say I ran all the way\n"
+    .string "here.$"
+
+FiveIsland_PokemonCenter_1F_Text_ChannelerFound::
+    .string "Oh! You found my EVIOLITE!\p"
+    .string "So it was a DUSCLOPS watching me in\n"
+    .string "LOST CAVE?\p"
+    .string "I wonder what it was doing there,\n"
+    .string "all alone with those lost things…\p"
+    .string "Please, keep the EVIOLITE. You were\n"
+    .string "braver than I was.$"
+
+FiveIsland_PokemonCenter_1F_Text_ChannelerLater::
+    .string "I still wonder about that DUSCLOPS\n"
+    .string "in LOST CAVE.\p"
+    .string "Take good care of the EVIOLITE. It\n"
+    .string "protects POKéMON that can still\l"
+    .string "evolve.$"
