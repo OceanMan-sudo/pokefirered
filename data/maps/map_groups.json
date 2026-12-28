@@ -247,7 +247,9 @@
     "FourIsland_IcefallCave_RegiceRoom",
     "FiveIsland_LostCave_Room15",
     "SixIsland_DottedHole_RegirockRoom",
-    "FiveIsland_RocketWarehouse_RegisteelRoom"
+    "FiveIsland_RocketWarehouse_RegisteelRoom",
+    "MtEmber_MagmaCavernEntrance",
+    "MagmaCavern"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PalletTown",

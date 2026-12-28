@@ -43,7 +43,7 @@
 #define FLAG_TEMP_1F     (TEMP_FLAGS_START + 0x1F)
 #define TEMP_FLAGS_END   FLAG_TEMP_1F
 
-#define FLAG_0x020               0x020
+#define FLAG_CAUGHT_GROUDON      0x020 // was FLAG_0x020: GROUDON caught in MAGMA CAVERN
 #define FLAG_0x021               0x021
 #define FLAG_0x022               0x022
 #define FLAG_0x023               0x023
@@ -354,7 +354,7 @@
 #define FLAG_FOUGHT_REGISTEEL 0x150 // was FLAG_0x150: REGISTEEL was caught or defeated (28 December 2026)
 #define FLAG_CAUGHT_REGISTEEL 0x151 // was FLAG_0x151: REGISTEEL was caught (until then it comes back after each Hall of Fame) (28 December 2026)
 #define FLAG_TUTOR_SUPERPOWER    0x152 // was FLAG_0x152: the Seven Island man has taught SUPERPOWER; unlocks it at the Game Corner prize room (28 December 2026)
-#define FLAG_0x153               0x153
+#define FLAG_FOUGHT_GROUDON      0x153 // was FLAG_0x153: GROUDON caught or left; cleared by the Hall of Fame until it is caught
 
 // Item ball hide/show
 #define FLAG_HIDE_ROUTE2_ETHER                                  0x154

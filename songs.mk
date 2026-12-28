@@ -869,3 +869,9 @@ $(MID_SUBDIR)/mus_rse_encounter_brendan.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_rse_encounter_may.s: %.s: %.mid
 	$(MID) $< $@ -E -R$(STD_REVERB) -G200 -V078
+
+$(MID_SUBDIR)/mus_rse_petalburg_woods.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G201 -V080
+
+$(MID_SUBDIR)/mus_rse_vs_kyogre_groudon.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G202 -V080 -P1

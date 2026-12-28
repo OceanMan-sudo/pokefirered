@@ -804,3 +804,15 @@ const struct Tileset gTileset_BerryHouse =
     .metatileAttributes = gMetatileAttributes_BerryHouse,
     .callback = NULL,
 };
+
+// MAGMA CAVERN: Emerald's TERRA CAVE (dev_scripts/magma_cavern/build.py)
+const struct Tileset gTileset_MagmaCavern =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_MagmaCavern,
+    .palettes = gTilesetPalettes_MagmaCavern,
+    .metatiles = gMetatiles_MagmaCavern,
+    .metatileAttributes = gMetatileAttributes_MagmaCavern,
+    .callback = InitTilesetAnim_MagmaCavern,
+};

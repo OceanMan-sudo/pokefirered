@@ -1,6 +1,6 @@
 # BRENDAN and MAY, then GROUDON, KYOGRE and RAYQUAZA (plan, 28 December 2026)
 
-Status: **BRENDAN and MAY are built and tested by the owner (28 December: "everything looks good", trainers "solid"); BRENDAN's trigger and MAY's new spot, changed after that test, need no further test (owner). CELIO's "I'm not crying" is the original game's line and stays.** The legends are only planned: levels and battles are settled next.
+Status: **BRENDAN and MAY are built and tested by the owner (28 December: "everything looks good", trainers "solid"); BRENDAN's trigger and MAY's new spot, changed after that test, need no further test (owner). CELIO's "I'm not crying" is the original game's line and stays.** GROUDON is built (28 December, last section); KYOGRE and RAYQUAZA are only planned.
 
 ## Owner's idea (28 December)
 1. Return the RUBY and SAPPHIRE to CELIO. He then says BIRCH is looking for the player on Four Island.
@@ -55,7 +55,7 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - **BRENDAN** faces the sea from the beach's north shore (48, 26; owner: facing up along the coast); the scene starts at (46-49, 29), one step above the sign, so the "!" is on screen (owner). **MAY** is past all the canyon's trainers (owner, 28 December): she faces the left wall at (13, 70) on the ledge with the sign, whose grass is gone. The scene starts from the north stairs (13-14, 69) or from TANOBY RUINS (15-16, 73). Talking to them starts it too. Any order.
 - "!", their Emerald theme, they walk over, talk, battle (`mus_rse_vs_rival`), gift, hint, and walk back. After a loss it runs again. Once beaten they can't be battled again (owner).
 - With no room in the party and PC they keep the gift until the player talks to them again.
-- **Hints:** BRENDAN points to ALTERING CAVE (KYOGRE), MAY to MT. EMBER (GROUDON). **Nothing is there yet.**
+- **Hints:** BRENDAN points to ALTERING CAVE (KYOGRE), MAY to MT. EMBER (GROUDON). GROUDON is there (28 December); KYOGRE isn't yet.
 
 | BIRCH's starter | BRENDAN has and gives | MAY has and gives |
 |---|---|---|
@@ -75,17 +75,16 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - **SKY PILLAR fits:** island, two floors and summit use 165 different tiles in all (384 fit in one tileset) and 6 palettes. Emerald's cracked-floor bike puzzle has no counterpart in FireRed, so it would be new code; Claude suggests leaving it out.
 - `IsWeatherLockedBattle` (`src/battle_util.c`) needs GROUDON (sun) and KYOGRE (rain) added, or the player's weather moves could replace theirs.
 
-## GROUDON: the owner's decisions (28 December, nothing built yet)
-- The way in is in the RUBY's room (`MtEmber_RubyPath_B5F`) and opens only after MAY is beaten (`VAR_MAY_SCENE` >= 2). It leads to a new room with a ladder down to a new area, **MAGMA CAVERN**, which is also GROUDON's catch location.
-- MAGMA CAVERN mirrors Emerald's TERRA CAVE as exactly as possible (tiles, script) and plays its music.
-- Boss fight: **Lv 70**, double omniboost, permanent sun, LUM BERRY; SOLAR BEAM, EARTHQUAKE, ERUPTION, FISSURE. Emerald's GROUDON battle music if it has its own.
+## GROUDON and MAGMA CAVERN (built 28 December, waiting for the owner's test)
+**The owner's decisions:** MAGMA CAVERN is Emerald's TERRA CAVE, only its lava room (the empty first room is left out); Lv 70, double omniboost, permanent sun, LUM BERRY; SOLAR BEAM, EARTHQUAKE, ERUPTION, FISSURE (kept to see how it plays; Claude had suggested ROCK SLIDE, since a FLYING type is immune to two of the four).
 
-**Checked by Claude:**
-- TERRA CAVE is two rooms: `TerraCave_Entrance` (20x20, an empty passage) and `TerraCave_End` (27x30, lava and GROUDON, `WEATHER_FOG_HORIZONTAL`). Together 55 metatiles, 109 tiles, 4 palettes, so they fit in one new secondary tileset. FireRed's own `gTileset_Cave` lacks the lava; the lava animation (`QueueAnimTiles_Cave_Lava`) must be ported too. The walk-out movement (`walk_down_affine`) and the fog already exist here.
-- Emerald's rooms join by cave mouths, not ladders, so the arrival spot needs a ladder.
-- Music: cave `mus_petalburg_woods`; battle `mus_vs_kyogre_groudon` (shared with KYOGRE). Neither is in the hack yet.
-- `StartLegendaryBattle` gives every boss the DEOXYS theme, so GROUDON needs an exception; add GROUDON to `IsWeatherLockedBattle` with its own sun text.
-- Wild bosses pick moves at random (`OpponentHandleChooseMove`). FISSURE hits about 30% plus the level difference, and never a higher-level target, a FLYING type, LEVITATE or STURDY.
-- Flags: only 0x153 is free in the checked block; find the rest before building.
-
-**Waiting on the owner:** FISSURE or ROCK SLIDE (Claude suggests ROCK SLIDE); both TERRA CAVE rooms or only the lava one (Claude suggests both); go-ahead to build.
+- **The way in:** the RUBY's room (`MtEmber_RubyPath_B5F`), wall at (8, 1-2) right of the braille plate. Once MAY is beaten (`VAR_MAY_SCENE` >= 2) the next visit plays a rumble with the camera on the wall, and it opens for good (`VAR_MAGMA_CAVERN_OPEN`).
+- **Ladder room:** `MtEmber_MagmaCavernEntrance` (9x9, Mt. Ember's rock, MT. EMBER on the name sign).
+- **`MagmaCavern`** (27x30, own map name `MAPSEC_MAGMA_CAVERN`, so it is the catch location): made with the ladder room by `python3 dev_scripts/magma_cavern/build.py <pokeemerald folder>`, tileset `gTileset_MagmaCavern` with the moving lava. Compared with Emerald in an emulator: the same picture, fog included. Only change: a ladder up at (5, 4) in place of the cave mouth. The fog is as thick as Emerald's; `"weather"` in its `map.json` is the place to change it if the owner wants it clearer.
+- **Scene:** Emerald's, from the step at (17, 26): GROUDON walks out of the lava, cry, battle.
+- **Battle:** boss rules as for ZAPDOS, ARTICUNO and MOLTRES. Emerald's KYOGRE and GROUDON song instead of the DEOXYS one (`StartLegendaryBattle`). KYOGRE can use the same song.
+- **Claude's own lines, for the owner to check:** "The ground trembles... GROUDON has summoned a blazing sun!" and, when it leaves, "GROUDON sank back into the lava!"
+- Wild bosses pick moves at random. FISSURE hits about 30% plus the level difference, never a higher-level target, a FLYING type, LEVITATE or STURDY.
+- Debug menu: LEGENDARY > GROUDON.
+- **Played in an emulator (28 December):** wall closed before MAY, opening, ladders both ways, scene, battle start, caught (met at MAGMA CAVERN), said no to the ball, ran, lost, back on the next visit or after the respawn. HP was set by hand to reach the endings, so the difficulty is untested.
+- **Next:** KYOGRE (ALTERING CAVE), then RAYQUAZA; BIRCH's, BRENDAN's and MAY's lines after the catches.

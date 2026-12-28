@@ -3238,6 +3238,7 @@ static void GetPlayerPositionOnRegionMap_HandleOverrides(void)
         sMapCursor->y = 6;
         break;
     case MAPSEC_MT_EMBER:
+    case MAPSEC_MAGMA_CAVERN:
         sMapCursor->x = 2;
         sMapCursor->y = 3;
         break;

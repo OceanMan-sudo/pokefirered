@@ -358,7 +358,7 @@ void StartLegendaryBattle(void)
     gMain.savedCallback = CB2_EndScriptedWildBattle;
     gBattleTypeFlags = BATTLE_TYPE_LEGENDARY | BATTLE_TYPE_LEGENDARY_FRLG;
     species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
-    if (FlagGet(FLAG_BOSS_BATTLE)) // boss battles (Power Plant ZAPDOS) use the Deoxys theme
+    if (FlagGet(FLAG_BOSS_BATTLE) && species != SPECIES_GROUDON) // boss battles (Power Plant ZAPDOS) use the Deoxys theme
         species = SPECIES_DEOXYS;
     switch (species)
     {
@@ -374,6 +374,9 @@ void StartLegendaryBattle(void)
     case SPECIES_ARTICUNO:
     case SPECIES_ZAPDOS:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_VS_LEGEND);
+        break;
+    case SPECIES_GROUDON:
+        CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RSE_VS_KYOGRE_GROUDON);
         break;
     case SPECIES_REGIROCK:
     case SPECIES_REGICE:

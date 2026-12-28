@@ -4812,6 +4812,30 @@
       "secondary_tileset": "gTileset_SilphCo",
       "border_filepath": "data/layouts/FiveIsland_RocketWarehouse_RegisteelRoom/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_RocketWarehouse_RegisteelRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_EMBER_MAGMA_CAVERN_ENTRANCE",
+      "name": "MtEmber_MagmaCavernEntrance_Layout",
+      "width": 9,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MtEmber",
+      "border_filepath": "data/layouts/MtEmber_MagmaCavernEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/MtEmber_MagmaCavernEntrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_MAGMA_CAVERN",
+      "name": "MagmaCavern_Layout",
+      "width": 27,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MagmaCavern",
+      "border_filepath": "data/layouts/MagmaCavern/border.bin",
+      "blockdata_filepath": "data/layouts/MagmaCavern/map.bin"
     }
   ]
 }

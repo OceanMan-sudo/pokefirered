@@ -970,7 +970,7 @@ static const union AnimCmd sAnim_HookedPokemonEast[] = {
     ANIMCMD_JUMP(0),
 };
 
-// Unused
+// GROUDON walking out of the lava (MAGMA CAVERN)
 static const union AffineAnimCmd sAffineAnim_KyogreGroudon_GoSouthStart[] = {
     AFFINEANIMCMD_FRAME(0, 0, 1, 1),
     AFFINEANIMCMD_FRAME(0, 0, 0, 1),
@@ -980,7 +980,6 @@ static const union AffineAnimCmd sAffineAnim_KyogreGroudon_GoSouthStart[] = {
     AFFINEANIMCMD_JUMP(0),
 };
 
-// Unused
 static const union AffineAnimCmd sAffineAnim_KyogreGroudon_GoSouth[] = {
     AFFINEANIMCMD_FRAME(0, 0, -1, 1),
     AFFINEANIMCMD_FRAME(0, 0, 0, 1),
@@ -989,6 +988,11 @@ static const union AffineAnimCmd sAffineAnim_KyogreGroudon_GoSouth[] = {
     AFFINEANIMCMD_FRAME(0, 0, 0, 1),
     AFFINEANIMCMD_LOOP(15),
     AFFINEANIMCMD_JUMP(0),
+};
+
+static const union AffineAnimCmd *const sAffineAnimTable_KyogreGroudon[] = {
+    sAffineAnim_KyogreGroudon_GoSouthStart,
+    sAffineAnim_KyogreGroudon_GoSouth,
 };
 
 static const union AnimCmd *const sAnimTable_Inanimate[] = {

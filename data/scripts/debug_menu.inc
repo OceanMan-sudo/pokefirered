@@ -817,7 +817,7 @@ EventScript_DebugBattleKind::
 @ Brings the legendary back (even if it was caught or beaten) and drops the player a few steps away,
 @ so its scene, battle and music play exactly as in the game
 EventScript_DebugBattleLegend::
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugLegendZapdos
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugLegendArticuno
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugLegendMoltres
@@ -829,6 +829,7 @@ EventScript_DebugBattleLegend::
 	goto_if_eq VAR_RESULT, 8, EventScript_DebugLegendDusclops
 	goto_if_eq VAR_RESULT, 9, EventScript_DebugLegendRegirock
 	goto_if_eq VAR_RESULT, 10, EventScript_DebugLegendRegisteel
+	goto_if_eq VAR_RESULT, 11, EventScript_DebugLegendGroudon
 	goto EventScript_DebugBattleKind
 
 EventScript_DebugLegendZapdos::
@@ -870,6 +871,14 @@ EventScript_DebugLegendRegisteel::
 	clearflag FLAG_FOUGHT_REGISTEEL
 	call EventScript_DebugBeforeWarp
 	warp MAP_FIVE_ISLAND_ROCKET_WAREHOUSE_REGISTEEL_ROOM, 10, 3
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugLegendGroudon::
+	clearflag FLAG_FOUGHT_GROUDON
+	call EventScript_DebugBeforeWarp
+	warp MAP_MAGMA_CAVERN, 12, 26
 	waitstate
 	releaseall
 	end
@@ -1601,6 +1610,9 @@ DebugMenu_Text_LegendRegice::
 
 DebugMenu_Text_LegendRegisteel::
     .string "REGISTEEL$"
+
+DebugMenu_Text_LegendGroudon::
+    .string "GROUDON$"
 
 DebugMenu_Text_LegendRegirock::
     .string "REGIROCK$"

@@ -1469,5 +1469,8 @@ Text_TestMsg::
 	.include "data/maps/SixIsland_DottedHole_RegirockRoom/text.inc"
 	.include "data/maps/FiveIsland_RocketWarehouse_RegisteelRoom/scripts.inc"
 	.include "data/maps/FiveIsland_RocketWarehouse_RegisteelRoom/text.inc"
+	.include "data/maps/MtEmber_MagmaCavernEntrance/scripts.inc"
+	.include "data/maps/MagmaCavern/scripts.inc"
+	.include "data/maps/MagmaCavern/text.inc"
 	.include "data/maps/CinnabarIsland_LegendsHouse/scripts.inc"
 	.include "data/maps/PowerPlant/text.inc"

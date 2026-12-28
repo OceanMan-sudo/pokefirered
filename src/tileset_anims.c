@@ -115,6 +115,19 @@ static const u16 *const sTilesetAnims_MtEmber_Steam[] = {
     sTilesetAnims_MtEmber_Steam_Frame3
 };
 
+// Emerald's cave lava
+static const u16 sTilesetAnims_MagmaCavern_Lava_Frame0[] = INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lava/0.4bpp");
+static const u16 sTilesetAnims_MagmaCavern_Lava_Frame1[] = INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lava/1.4bpp");
+static const u16 sTilesetAnims_MagmaCavern_Lava_Frame2[] = INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lava/2.4bpp");
+static const u16 sTilesetAnims_MagmaCavern_Lava_Frame3[] = INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lava/3.4bpp");
+
+static const u16 *const sTilesetAnims_MagmaCavern_Lava[] = {
+    sTilesetAnims_MagmaCavern_Lava_Frame0,
+    sTilesetAnims_MagmaCavern_Lava_Frame1,
+    sTilesetAnims_MagmaCavern_Lava_Frame2,
+    sTilesetAnims_MagmaCavern_Lava_Frame3
+};
+
 static const u16 sTilesetAnims_VermilionGym_MotorizedDoor_Frame0[] = INCBIN_U16("data/tilesets/secondary/vermilion_gym/anim/motorizeddoor/0.4bpp");
 static const u16 sTilesetAnims_VermilionGym_MotorizedDoor_Frame1[] = INCBIN_U16("data/tilesets/secondary/vermilion_gym/anim/motorizeddoor/1.4bpp");
 
@@ -289,6 +302,20 @@ void InitTilesetAnim_MtEmber(void)
     sSecondaryTilesetAnimCounter = 0;
     sSecondaryTilesetAnimCounterMax = 256;
     sSecondaryTilesetAnimCallback = TilesetAnim_MtEmber;
+}
+
+// The lava's four tiles are the first of the tileset (dev_scripts/magma_cavern/build.py)
+static void TilesetAnim_MagmaCavern(u16 timer)
+{
+    if (timer % 16 == 1)
+        AppendTilesetAnimToBuffer(sTilesetAnims_MagmaCavern_Lava[(timer / 16) % ARRAY_COUNT(sTilesetAnims_MagmaCavern_Lava)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(640)), 4 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_MagmaCavern(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 256;
+    sSecondaryTilesetAnimCallback = TilesetAnim_MagmaCavern;
 }
 
 static void QueueAnimTiles_VermilionGym_MotorizedDoor(u16 timer)

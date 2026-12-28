@@ -342,6 +342,11 @@ bool8 MapHasPreviewScreen(u8 mapsec, u8 type)
 {
     u8 idx;
 
+    // Climbing back up from MAGMA CAVERN isn't arriving at MT. EMBER
+    if (mapsec == MAPSEC_MT_EMBER
+     && (gMapHeader.regionMapSectionId == MAPSEC_MAGMA_CAVERN || GetLastUsedWarpMapSectionId() == MAPSEC_MAGMA_CAVERN))
+        return FALSE;
+
     idx = GetMapPreviewScreenIdx(mapsec);
     if (idx != MPS_COUNT)
     {

@@ -209,6 +209,8 @@
 #define MAP_FIVE_ISLAND_LOST_CAVE_ROOM15                (66 | (2 << 8))
 #define MAP_SIX_ISLAND_DOTTED_HOLE_REGIROCK_ROOM        (67 | (2 << 8))
 #define MAP_FIVE_ISLAND_ROCKET_WAREHOUSE_REGISTEEL_ROOM (68 | (2 << 8))
+#define MAP_MT_EMBER_MAGMA_CAVERN_ENTRANCE              (69 | (2 << 8))
+#define MAP_MAGMA_CAVERN                                (70 | (2 << 8))
 
 // gMapGroup_TownsAndRoutes
 #define MAP_PALLET_TOWN                          (0 | (3 << 8))

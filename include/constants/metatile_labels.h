@@ -89,6 +89,8 @@
 
 // gTileset_MtEmber
 #define METATILE_MtEmber_CaveEntrance  0x346
+#define METATILE_MtEmber_CaveMouth_Top    0x28C
+#define METATILE_MtEmber_CaveMouth_Bottom 0x294
 
 // gTileset_PalletTown
 #define METATILE_PalletTown_Door         0x2A3

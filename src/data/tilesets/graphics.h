@@ -1510,3 +1510,26 @@ const u16 gTilesetPalettes_BerryHouse[][16] =
 };
 
 const u32 gTilesetTiles_BerryHouse[] = INCBIN_U32("data/tilesets/secondary/berry_house/tiles.4bpp.lz");
+
+// MAGMA CAVERN: Emerald's TERRA CAVE (dev_scripts/magma_cavern/build.py)
+const u16 gTilesetPalettes_MagmaCavern[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/magma_cavern/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_MagmaCavern[] = INCBIN_U32("data/tilesets/secondary/magma_cavern/tiles.4bpp.lz");

@@ -997,6 +997,8 @@ SECTIONS {
         sound/songs/midi/mus_rse_vs_rival.o(.rodata);
         sound/songs/midi/mus_rse_encounter_brendan.o(.rodata);
         sound/songs/midi/mus_rse_encounter_may.o(.rodata);
+        sound/songs/midi/mus_rse_petalburg_woods.o(.rodata);
+        sound/songs/midi/mus_rse_vs_kyogre_groudon.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 

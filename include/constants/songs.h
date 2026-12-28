@@ -368,6 +368,8 @@
 #define MUS_RSE_VS_RIVAL          358 // Emerald's rival battle song: BRENDAN and MAY
 #define MUS_RSE_ENCOUNTER_BRENDAN 359
 #define MUS_RSE_ENCOUNTER_MAY     360
+#define MUS_RSE_PETALBURG_WOODS   361 // Emerald's Petalburg Woods and Terra Cave song: MAGMA CAVERN
+#define MUS_RSE_VS_KYOGRE_GROUDON 362 // Emerald's KYOGRE and GROUDON battle song
 
 #define MUS_NONE                    0xFFFF
 

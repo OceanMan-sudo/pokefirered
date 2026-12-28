@@ -21,6 +21,7 @@ EventScript_ResetLegendaries::
 	call_if_unset FLAG_CAUGHT_REGICE, EventScript_RespawnRegice
 	call_if_unset FLAG_CAUGHT_REGIROCK, EventScript_RespawnRegirock
 	call_if_unset FLAG_CAUGHT_REGISTEEL, EventScript_RespawnRegisteel
+	call_if_unset FLAG_CAUGHT_GROUDON, EventScript_RespawnGroudon
 	return
 
 @ The Power Plant roof ZAPDOS comes back after every Hall of Fame until it is caught
@@ -51,6 +52,11 @@ EventScript_RespawnRegirock::
 @ The ROCKET WAREHOUSE REGISTEEL comes back after every Hall of Fame until it is caught
 EventScript_RespawnRegisteel::
 	clearflag FLAG_FOUGHT_REGISTEEL
+	return
+
+@ The MAGMA CAVERN GROUDON comes back after every Hall of Fame until it is caught
+EventScript_RespawnGroudon::
+	clearflag FLAG_FOUGHT_GROUDON
 	return
 
 EventScript_ResetEliteFourEnd::

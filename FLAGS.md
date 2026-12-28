@@ -2,12 +2,14 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): only `FLAG_0x153` in this block (0x14F to 0x152 taken 28 December, 0x135 to 0x14E 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409E` and up (0x409B is `VAR_BIRCH_STARTER` since 27 December, 0x409C `VAR_BRENDAN_SCENE` and 0x409D `VAR_MAY_SCENE` since 28 December). 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 December by GROUDON; next free: 0x021 to 0x027, 0x077, 0x078 and 0x07F, used nowhere, checked 28 December; 0x14F to 0x152 taken 28 December, 0x135 to 0x14E 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x409F` and up (0x409E is `VAR_MAGMA_CAVERN_OPEN` since 28 December; 0x409B is `VAR_BIRCH_STARTER` since 27 December, 0x409C `VAR_BRENDAN_SCENE` and 0x409D `VAR_MAY_SCENE` since 28 December). 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x020 | `FLAG_CAUGHT_GROUDON` (was `FLAG_0x020`) | GROUDON was caught (until then it comes back after each Hall of Fame) (28 December) |
+| 0x153 | `FLAG_FOUGHT_GROUDON` (was `FLAG_0x153`) | GROUDON was caught or worn down and left (28 December). It is hidden with `FLAG_TEMP_2`, no saved flag |
 | 0x152 | `FLAG_TUTOR_SUPERPOWER` (was `FLAG_0x152`) | the Seven Island man has taught SUPERPOWER; unlocks it at the Game Corner prize room (28 December) |
 | 0x14B | `FLAG_HIDE_REGIROCK` (was `FLAG_0x14B`) | DOTTED HOLE: the REGIROCK object (27 December) |
 | 0x14C | `FLAG_FOUGHT_REGIROCK` (was `FLAG_0x14C`) | REGIROCK caught or defeated; cleared by the Hall of Fame until it is caught (27 December) |

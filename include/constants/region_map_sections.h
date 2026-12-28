@@ -205,9 +205,10 @@
 #define MAPSEC_EMBER_SPA                    0xC3
 #define MAPSEC_SEAFOAM_RESORT               0xC4
 #define MAPSEC_STRANGE_CAVE                 0xC5
-#define MAPSEC_SPECIAL_AREA                 0xC6
-#define MAPSEC_NONE                         0xC7
-#define MAPSEC_COUNT                        0xC8
+#define MAPSEC_MAGMA_CAVERN                 0xC6
+#define MAPSEC_SPECIAL_AREA                 0xC7
+#define MAPSEC_NONE                         0xC8
+#define MAPSEC_COUNT                        0xC9
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE

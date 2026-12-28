@@ -3037,7 +3037,7 @@ static void TryDoEventsBeforeFirstTurn(void)
                     SwapTurnOrder(i, j);
     }
     // Weather that lasts the whole battle and can't be changed (see IsWeatherLockedBattle): GRANDMASTER SUB-ZERO and the
-    // ARTICUNO boss summon hail, the ZAPDOS boss a thunderstorm (rain), the MOLTRES boss a blazing sun. It takes the place of the map's own weather.
+    // ARTICUNO boss summon hail, the ZAPDOS boss a thunderstorm (rain), the MOLTRES and GROUDON bosses a blazing sun. It takes the place of the map's own weather.
     if (!gBattleStruct->overworldWeatherDone && IsWeatherLockedBattle())
     {
         gBattleStruct->overworldWeatherDone = TRUE;
@@ -3054,6 +3054,12 @@ static void TryDoEventsBeforeFirstTurn(void)
             gBattleWeather = B_WEATHER_SUN;
             gBattleScripting.animArg1 = B_ANIM_SUN_CONTINUES;
             BattleScriptPushCursorAndCallback(BattleScript_MoltresSun);
+        }
+        else if (!(gBattleTypeFlags & BATTLE_TYPE_TRAINER) && GetMonData(&gEnemyParty[0], MON_DATA_SPECIES) == SPECIES_GROUDON)
+        {
+            gBattleWeather = B_WEATHER_SUN;
+            gBattleScripting.animArg1 = B_ANIM_SUN_CONTINUES;
+            BattleScriptPushCursorAndCallback(BattleScript_GroudonSun);
         }
         else
         {

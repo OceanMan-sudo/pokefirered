@@ -512,6 +512,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_ROSELIA                          0x1140
 #define OBJ_EVENT_PAL_TAG_REGISTEEL                        0x1141
 #define OBJ_EVENT_PAL_TAG_MAY_RUBY                       0x1142
+#define OBJ_EVENT_PAL_TAG_GROUDON                        0x1143
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -581,6 +582,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Roselia,                   OBJ_EVENT_PAL_TAG_ROSELIA},
     {gObjectEventPal_Registeel,                 OBJ_EVENT_PAL_TAG_REGISTEEL},
     {gObjectEventPal_MayRuby,                 OBJ_EVENT_PAL_TAG_MAY_RUBY},
+    {gObjectEventPal_Groudon,                 OBJ_EVENT_PAL_TAG_GROUDON},
     {},
 };
 
@@ -8228,6 +8230,7 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
     // KOFFING shares its palette and floats near the Celadon fountain (8 December)
     // LOTAD, ZIGZAGOON and SKITTY (BIRCH's yard) REGICE (by the ice) DUSCLOPS (LOST CAVE), REGIROCK (DOTTED HOLE), ROSELIA (Berry House) and REGISTEEL (ROCKET WAREHOUSE) have no reflection palettes of their own (27 December)
     if (objEvent->graphicsId == OBJ_EVENT_GFX_EXEGGCUTE || objEvent->graphicsId == OBJ_EVENT_GFX_KOFFING
+     || objEvent->graphicsId == OBJ_EVENT_GFX_GROUDON // MAGMA CAVERN, same reason
      || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_REGISTEEL))
     {
         objEvent->hasReflection = 0;

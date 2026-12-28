@@ -360,6 +360,8 @@ gSongTable::
 	song mus_rse_vs_rival, 0, 0
 	song mus_rse_encounter_brendan, 0, 0
 	song mus_rse_encounter_may, 0, 0
+	song mus_rse_petalburg_woods, 0, 0
+	song mus_rse_vs_kyogre_groudon, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0
