@@ -1,6 +1,6 @@
 # Five Island (27 December 2026)
 
-Status: **all quests built, tested and working (owner, 27 December).** The new NPCs' lines and places are settled. **Trainers, encounters and items are built (27 December), waiting for his test.** The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
+Status: **all quests built, tested and working (owner, 27 December).** The new NPCs' lines and places are settled. **Trainers, encounters, items, the CHANNELER and the PAINTERS' facing are tested too (27 December): the island is finished.** The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
 
 ## Owner's decisions (27 December)
 - **Memorial Pillar:** leaving a LEMONADE on TECTONIX's grave alerts the man, who is thankful and offers to teach TECTONIX's favourite move, **EARTH POWER** (new tutor move). It goes in the Celadon Game Corner prize room once he has taught it.
@@ -58,7 +58,7 @@ Status: **all quests built, tested and working (owner, 27 December).** The new N
 - **Seen working in an emulator:** TECTONIX and teaching, STICK, KECLEON, all four belongings and later lines, the opening, DUSCLOPS beaten, run from and caught (holding its item), SEBASTIAN's battle, the boy's line after the Rockets.
 - **Not played:** the WYNAUT EGG being handed over (max friendship), SELPHY's new odds, EVIOLITE's effect on damage, EARTH POWER in the prize room menu, a full Bag at DUSCLOPS, SELPHY's reward scene with SEBASTIAN already in the room.
 
-## MEADOW trainers (owner, 27 December; built, both battles played in an emulator, to test)
+## MEADOW trainers (owner, 27 December; tested)
 - The three ROCKETS on the way to the WAREHOUSE became two trainers; the ROCKET at (18, 18) is gone. They stay after the ROCKETS leave, with new lines then. No VS SEEKER rematch.
 - **BUG CATCHER WENDELL** (17, 5), `TRAINER_BUG_CATCHER_WENDELL` 73: WURMPLE 50, SILCOON 51, CASCOON 51, BEAUTIFLY 52, DUSTOX 52. Wants to play in the MEADOW.
 - **EXPERT MASAO** (11, 27), `TRAINER_EXPERT_MASAO` 35: SHELGON 54, METANG 55, SLAKING 56. Wants to beat the ROCKETS but can't get in.
@@ -76,7 +76,7 @@ Status: **all quests built, tested and working (owner, 27 December).** The new N
 
 - **Owner's Porymap edits (27 December):** little boy and assistant moved; 17 squares of tall grass removed in the MEADOW. MASAO's line after the ROCKETS leave is now "Hmph! Well done!".
 
-## Trainers, encounters and items (owner, 27 December; built, waiting for his test)
+## Trainers, encounters and items (owner, 27 December; tested)
 Checked by reading the teams back out of the built game; not played.
 - **BIRD BROTHERS** (MILO's and CHAZ's teams swapped to match their beak and wings lines): MILO WINGULL 52, WINGULL 52, PELIPPER 53; CHAZ TAILLOW 52, SWELLOW 53; HAROLD SWABLU 52, ALTARIA 53.
 - **PAINTERS** (each partner is the colour she asks for): DAISY SMEARGLE 51, CRAWDAUNT 52; CELINA SMEARGLE 51, ZANGOOSE 52; RAYNA SMEARGLE 51, WAILORD 52.
@@ -100,6 +100,6 @@ Checked by reading the teams back out of the built game; not played.
 - Later: the ROCKET WAREHOUSE (after Six Island) and its new use.
 - Offered, not answered: the town BUG CATCHER repeats WENDELL's complaint; new line "My friend WENDELL went to the MEADOW to catch bugs. I'm staying here. Those ROCKETS are scary!"
 
-## CHANNELER and PAINTERS' facing (owner, 27 December; played in an emulator, to test)
+## CHANNELER and PAINTERS' facing (owner, 27 December; tested)
 - **CHANNELER** in the POKéMON CENTER, on the yellow chair (14, 6): she lost her EVIOLITE in LOST CAVE. Once DUSCLOPS is gone (beaten, caught or run from) she notices the player has it, wonders about the DUSCLOPS and says to keep it; then a last line (`FLAG_CHANNELER_LET_YOU_KEEP_EVIOLITE` 0x14A). After blacking out, or with the EVIOLITE left on the cave floor, she still says it's lost. Lines are Claude's.
 - **Fixed:** after a PAINTER's battle she and the player could look the same way or past each other. `faceplayer` only mirrors the player's direction, so the player is now turned to her first (`GetDirectionToSelectedNpc`, `src/field_specials.c`; `FiveIsland_ResortGorgeous_EventScript_FaceEachOther`). Use the same for other scripts that go on after a battle.
