@@ -25,7 +25,18 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Five Island | Good Rod | 30–35 | 40% |
+| Five Island | Surfing | 45–47 | 20% |
+| Five Island Meadow | Good Rod | 30–35 | 40% |
+| Five Island Meadow | Surfing | 45–47 | 20% |
+| Five Island Memorial Pillar | Good Rod | 30–35 | 40% |
+| Five Island Memorial Pillar | Surfing | 45–47 | 20% |
+| Five Island Resort Gorgeous | Good Rod | 30–35 | 40% |
+| Five Island Resort Gorgeous | Surfing | 45–47 | 20% |
+| Five Island Water Labyrinth | Good Rod | 30–35 | 40% |
+| Five Island Water Labyrinth | Surfing | 45–47 | 20% |
 
 ## Level-up moves
 

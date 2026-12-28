@@ -28,20 +28,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Five Island Lost Cave Room 1 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 10 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 11 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 12 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 13 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 14 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 2 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 3 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 4 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 5 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 6 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 7 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 8 | Grass | 44–52 | 30% |
-| Five Island Lost Cave Room 9 | Grass | 44–52 | 30% |
 | Pokémon Tower 6F | Grass | 26–28 | 10% |
 | Pokémon Tower 7F | Grass | 22–26 | 30% |
 

@@ -28,7 +28,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Five Island Meadow | Grass | 48–50 | 15% |
 | Route 14 | Grass | 24–28 | 20% |
 | Route 15 | Grass | 25–30 | 20% |
 | Route 16 | Grass | 18–23 | 10% |

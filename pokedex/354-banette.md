@@ -25,7 +25,22 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Shuppet.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Five Island Lost Cave Room 1 | Grass | 48–50 | 10% |
+| Five Island Lost Cave Room 10 | Grass | 48–50 | 10% |
+| Five Island Lost Cave Room 11 | Grass | 48–50 | 20% |
+| Five Island Lost Cave Room 12 | Grass | 48–50 | 20% |
+| Five Island Lost Cave Room 13 | Grass | 48–50 | 20% |
+| Five Island Lost Cave Room 14 | Grass | 48–50 | 20% |
+| Five Island Lost Cave Room 2 | Grass | 48–50 | 10% |
+| Five Island Lost Cave Room 3 | Grass | 48–50 | 10% |
+| Five Island Lost Cave Room 4 | Grass | 48–50 | 10% |
+| Five Island Lost Cave Room 5 | Grass | 48–50 | 10% |
+| Five Island Lost Cave Room 6 | Grass | 48–50 | 10% |
+| Five Island Lost Cave Room 7 | Grass | 48–50 | 10% |
+| Five Island Lost Cave Room 8 | Grass | 48–50 | 10% |
+| Five Island Lost Cave Room 9 | Grass | 48–50 | 10% |
 
 ## Level-up moves
 

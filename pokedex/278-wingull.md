@@ -25,7 +25,14 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Five Island | Surfing | 45–47 | 40% |
+| Five Island Meadow | Surfing | 45–47 | 40% |
+| Five Island Memorial Pillar | Grass | 45–47 | 20% |
+| Five Island Memorial Pillar | Surfing | 45–47 | 40% |
+| Five Island Resort Gorgeous | Surfing | 45–47 | 40% |
+| Five Island Water Labyrinth | Surfing | 45–47 | 40% |
 
 ## Level-up moves
 

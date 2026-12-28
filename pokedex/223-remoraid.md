@@ -32,11 +32,11 @@
 | Cerulean City | Old Rod | 10–15 | 30% |
 | Cinnabar Island | Old Rod | 15–20 | 30% |
 | Cinnabar Island | Surfing | 34–38 | 20% |
-| Five Island | Old Rod | 5 | 30% |
-| Five Island Meadow | Old Rod | 5 | 30% |
-| Five Island Memorial Pillar | Old Rod | 5 | 30% |
-| Five Island Resort Gorgeous | Old Rod | 5 | 30% |
-| Five Island Water Labyrinth | Old Rod | 5 | 30% |
+| Five Island | Old Rod | 15–20 | 30% |
+| Five Island Meadow | Old Rod | 15–20 | 30% |
+| Five Island Memorial Pillar | Old Rod | 15–20 | 30% |
+| Five Island Resort Gorgeous | Old Rod | 15–20 | 30% |
+| Five Island Water Labyrinth | Old Rod | 15–20 | 30% |
 | Four Island | Old Rod | 15–20 | 30% |
 | Four Island Icefall Cave Back | Old Rod | 15–20 | 30% |
 | Four Island Icefall Cave Entrance | Old Rod | 15–20 | 30% |

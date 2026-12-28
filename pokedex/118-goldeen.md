@@ -35,11 +35,11 @@
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave B1F | Old Rod | 5 | 70% |
 | Cerulean City | Old Rod | 10–13 | 70% |
-| Five Island | Old Rod | 5 | 70% |
-| Five Island Meadow | Old Rod | 5 | 70% |
-| Five Island Memorial Pillar | Old Rod | 5 | 70% |
-| Five Island Resort Gorgeous | Old Rod | 5 | 70% |
-| Five Island Water Labyrinth | Old Rod | 5 | 70% |
+| Five Island | Old Rod | 15–20 | 70% |
+| Five Island Meadow | Old Rod | 15–20 | 70% |
+| Five Island Memorial Pillar | Old Rod | 15–20 | 70% |
+| Five Island Resort Gorgeous | Old Rod | 15–20 | 70% |
+| Five Island Water Labyrinth | Old Rod | 15–20 | 70% |
 | Four Island | Old Rod | 15–20 | 70% |
 | Four Island Icefall Cave Back | Old Rod | 15–20 | 70% |
 | Four Island Icefall Cave Entrance | Old Rod | 15–20 | 70% |

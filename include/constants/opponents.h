@@ -14,11 +14,11 @@
 #define TRAINER_RS_COOLTRAINER_M                   9
 #define TRAINER_RS_COOLTRAINER_F                  10
 #define TRAINER_HEX_MANIAC                        11
-#define TRAINER_RS_LADY                           12
-#define TRAINER_RS_BEAUTY                         13
+#define TRAINER_LADY_JACKI_2                       12 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_RS_LADY)
+#define TRAINER_LADY_GILLIAN_2                     13 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_RS_BEAUTY)
 #define TRAINER_RICH_BOY                          14
 #define TRAINER_RS_POKEMANIAC                     15
-#define TRAINER_RS_SWIMMER_M                      16
+#define TRAINER_SWIMMER_MALE_TOBY_2                16 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_RS_SWIMMER_M)
 #define TRAINER_RS_BLACK_BELT                     17
 #define TRAINER_GUITARIST                         18
 #define TRAINER_KINDLER                           19
@@ -52,14 +52,14 @@
 #define TRAINER_RS_BIRD_KEEPER                    47
 #define TRAINER_NINJA_BOY                         48
 #define TRAINER_BATTLE_GIRL                       49
-#define TRAINER_PARASOL_LADY                      50
+#define TRAINER_PAINTER_DAISY_2                    50 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_PARASOL_LADY)
 #define TRAINER_RS_SWIMMER_F                      51
 #define TRAINER_RS_PICNICKER                      52
 #define TRAINER_RS_TWINS                          53
 #define TRAINER_RS_SAILOR                         54
 #define TRAINER_BOARDER_M                         55
 #define TRAINER_BOARDER_F                         56
-#define TRAINER_COLLECTOR                         57
+#define TRAINER_PAINTER_CELINA_2                   57 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_COLLECTOR)
 #define TRAINER_WALLY                             58
 #define TRAINER_BRENDAN                           59
 #define TRAINER_BRENDAN_2                         60

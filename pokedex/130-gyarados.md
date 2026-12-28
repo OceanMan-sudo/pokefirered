@@ -30,11 +30,6 @@
 | Cerulean Cave 1F | Super Rod | 15–25 | 15% |
 | Cerulean Cave B1F | Super Rod | 15–35 | 16% |
 | Cerulean City | Super Rod | 34–40 | 5% |
-| Five Island | Super Rod | 15–25 | 15% |
-| Five Island Meadow | Super Rod | 15–25 | 15% |
-| Five Island Memorial Pillar | Super Rod | 15–25 | 15% |
-| Five Island Resort Gorgeous | Super Rod | 15–25 | 15% |
-| Five Island Water Labyrinth | Super Rod | 15–25 | 15% |
 | One Island | Super Rod | 40–50 | 5% |
 | One Island Kindle Road | Super Rod | 40–50 | 5% |
 | One Island Treasure Beach | Super Rod | 40–50 | 5% |

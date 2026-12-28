@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Taillow.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Five Island Memorial Pillar | Grass | 49–51 | 10% |
 
 ## Level-up moves
 

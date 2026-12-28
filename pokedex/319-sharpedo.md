@@ -25,7 +25,18 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Carvanha.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Five Island | Super Rod | 45–50 | 4% |
+| Five Island | Surfing | 48–50 | 5% |
+| Five Island Meadow | Super Rod | 45–50 | 4% |
+| Five Island Meadow | Surfing | 48–50 | 5% |
+| Five Island Memorial Pillar | Super Rod | 45–50 | 4% |
+| Five Island Memorial Pillar | Surfing | 48–50 | 5% |
+| Five Island Resort Gorgeous | Super Rod | 45–50 | 4% |
+| Five Island Resort Gorgeous | Surfing | 48–50 | 5% |
+| Five Island Water Labyrinth | Super Rod | 45–50 | 4% |
+| Five Island Water Labyrinth | Surfing | 48–50 | 5% |
 
 ## Level-up moves
 

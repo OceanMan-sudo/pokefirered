@@ -30,16 +30,6 @@
 |---|---|---|---|
 | Cerulean City | Good Rod | 20–24 | 20% |
 | Cinnabar Island | Good Rod | 25–30 | 60% |
-| Five Island | Good Rod | 5–15 | 80% |
-| Five Island | Super Rod | 15–25 | 40% |
-| Five Island Meadow | Good Rod | 5–15 | 80% |
-| Five Island Meadow | Super Rod | 15–25 | 40% |
-| Five Island Memorial Pillar | Good Rod | 5–15 | 80% |
-| Five Island Memorial Pillar | Super Rod | 15–25 | 40% |
-| Five Island Resort Gorgeous | Good Rod | 5–15 | 80% |
-| Five Island Resort Gorgeous | Super Rod | 15–25 | 40% |
-| Five Island Water Labyrinth | Good Rod | 5–15 | 80% |
-| Five Island Water Labyrinth | Super Rod | 15–25 | 40% |
 | One Island | Good Rod | 28–33 | 60% |
 | One Island Kindle Road | Good Rod | 28–33 | 60% |
 | One Island Treasure Beach | Good Rod | 28–33 | 60% |

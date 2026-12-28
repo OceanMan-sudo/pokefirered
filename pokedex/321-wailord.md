@@ -25,7 +25,13 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Wailmer.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Five Island | Super Rod | 45–50 | 1% |
+| Five Island Meadow | Super Rod | 45–50 | 1% |
+| Five Island Memorial Pillar | Super Rod | 45–50 | 1% |
+| Five Island Resort Gorgeous | Super Rod | 45–50 | 1% |
+| Five Island Water Labyrinth | Super Rod | 45–50 | 1% |
 
 ## Level-up moves
 

@@ -25,7 +25,9 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Five Island Meadow | Grass | 46–48 | 15% |
 
 ## Level-up moves
 

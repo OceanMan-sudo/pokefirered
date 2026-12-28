@@ -34,12 +34,6 @@
 | Cerulean City | Good Rod | 18–22 | 20% |
 | Cerulean City | Grass | 15–17 | 35% |
 | Cerulean City | Surfing | 20–30 | 40% |
-| Five Island | Super Rod | 25–35 | 1% |
-| Five Island Meadow | Grass | 41 | 5% |
-| Five Island Meadow | Super Rod | 25–35 | 1% |
-| Five Island Memorial Pillar | Super Rod | 25–35 | 1% |
-| Five Island Resort Gorgeous | Super Rod | 25–35 | 1% |
-| Five Island Water Labyrinth | Super Rod | 25–35 | 1% |
 | Route 23 | Good Rod | 25–30 | 20% |
 | Route 24 | Good Rod | 18–22 | 20% |
 | Route 24 | Surfing | 20–30 | 40% |

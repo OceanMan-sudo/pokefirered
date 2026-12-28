@@ -554,7 +554,7 @@ OneIsland_KindleRoad_EventScript_ItemCarbos::
 	end
 
 FiveIsland_Meadow_EventScript_ItemMaxPotion::
-	finditem ITEM_MAX_POTION
+	finditem ITEM_FULL_RESTORE
 	end
 
 FiveIsland_Meadow_EventScript_ItemPPUp::
@@ -674,7 +674,7 @@ FiveIsland_RocketWarehouse_EventScript_ItemUpGrade::
 	end
 
 FiveIsland_LostCave_Room10_EventScript_ItemSilkScarf::
-	finditem ITEM_SILK_SCARF
+	finditem ITEM_PP_MAX
 	end
 
 FiveIsland_LostCave_Room11_EventScript_ItemLaxIncense::

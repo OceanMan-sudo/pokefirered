@@ -1,6 +1,6 @@
 # Five Island (27 December 2026)
 
-Status: **all quests built, tested and working (owner, 27 December).** The new NPCs' lines and places are settled. **Next, in a new chat: trainers, encounters and items.** Wild tables and trainer teams (except SEBASTIAN) are still FireRed's. The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
+Status: **all quests built, tested and working (owner, 27 December).** The new NPCs' lines and places are settled. **Trainers, encounters and items are built (27 December), waiting for his test.** The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
 
 ## Owner's decisions (27 December)
 - **Memorial Pillar:** leaving a LEMONADE on TECTONIX's grave alerts the man, who is thankful and offers to teach TECTONIX's favourite move, **EARTH POWER** (new tutor move). It goes in the Celadon Game Corner prize room once he has taught it.
@@ -76,26 +76,26 @@ Status: **all quests built, tested and working (owner, 27 December).** The new N
 
 - **Owner's Porymap edits (27 December):** little boy and assistant moved; 17 squares of tall grass removed in the MEADOW. MASAO's line after the ROCKETS leave is now "Hmph! Well done!".
 
-## Next: trainers, encounters and items
-- **Trainers still FireRed's (14):** BIRD BROTHERS MILO, CHAZ, HAROLD; PAINTERS DAISY, CELINA, RAYNA; LADIES JACKI, GILLIAN; YOUNGSTER DESTIN; SWIMMER TOBY; BREEDER ALIZE; RUIN MANIAC LAWSON; PSYCHIC LAURA; LADY SELPHY (47-50). When teams change, update their VS SEEKER rematches too. Done: WENDELL, MASAO, SEBASTIAN.
-- **Wild tables, all FireRed's:** MEADOW, MEMORIAL PILLAR, LOST CAVE (main rooms 1-10, item rooms 11-14), and surfing and fishing. Claude's suggestion: 45-50 with Hoenn POKéMON, like Ruby Path, with DUSKULL in LOST CAVE (so a missed DUSCLOPS can still be had).
-- **Items, FireRed's so far:** MEADOW MAX POTION and PP UP; MEMORIAL PILLAR METAL COAT; LOST CAVE SILK SCARF, LAX INCENSE, SEA INCENSE, MAX REVIVE, RARE CANDY; hidden items there and at the RESORT.
-- Claude drafted everything (below), waiting for the owner's answer.
+## Trainers, encounters and items (owner, 27 December; built, waiting for his test)
+Checked by reading the teams back out of the built game; not played.
+- **BIRD BROTHERS** (MILO's and CHAZ's teams swapped to match their beak and wings lines): MILO WINGULL 52, WINGULL 52, PELIPPER 53; CHAZ TAILLOW 52, SWELLOW 53; HAROLD SWABLU 52, ALTARIA 53.
+- **PAINTERS** (each partner is the colour she asks for): DAISY SMEARGLE 51, CRAWDAUNT 52; CELINA SMEARGLE 51, ZANGOOSE 52; RAYNA SMEARGLE 51, WAILORD 52.
+- JACKI LUVDISC 51, ROSELIA 52; GILLIAN CASTFORM 51, LUDICOLO 52; DESTIN LINOONE 51, MANECTRIC 52; TOBY WAILMER 51, SHARPEDO 52; ALIZE PLUSLE 51, MINUN 51, AZUMARILL 52.
+- LAWSON NOSEPASS 51, SABLEYE 51, MAWILE 52; LAURA GRUMPIG 51, CHIMECHO 52; SELPHY PERSIAN 53, GARDEVOIR 54 (NUGGETs).
+- **VS SEEKER:** same teams 4 levels higher (TAILLOW, WINGULL, SWABLU evolved), unlocked once CELIO has the SAPPHIRE; before that, the first team again. DAISY, CELINA, JACKI, GILLIAN and TOBY had no rematch team in FireRed, so they took spare trainer numbers 50, 57, 12, 13, 16. LAWSON, LAURA and SELPHY have no rematch.
+- No WATER SPOUT on WAILMER and WAILORD on purpose (owner doesn't want killers).
+
+| Way | Table |
+|---|---|
+| MEADOW | ZIGZAGOON 45-47 30%, ROSELIA 45-47 20%, SPINDA 45-47 20%, SEVIPER 46-48 15%, ZANGOOSE 46-48 15% |
+| MEMORIAL PILLAR | TAILLOW 45-47 40%, SWABLU 45-47 30%, WINGULL 45-47 20%, SWELLOW 49-51 10% |
+| LOST CAVE rooms 1-10 | DUSKULL 45-47 30%, SHUPPET 45-47 30%, SABLEYE 46-48 20%, MAWILE 46-48 10%, BANETTE 48-50 10% |
+| LOST CAVE rooms 11-14 | the same five and levels, 20% each |
+| Surfing, whole island | WINGULL 45-47 40%, CARVANHA 45-47 20%, WAILMER 46-48 20%, PELIPPER 47-49 15%, SHARPEDO 48-50 5% |
+| OLD ROD (15-20) | GOLDEEN 70%, REMORAID 30% |
+| GOOD ROD (30-35) | CORPHISH 60%, CARVANHA 40% |
+| SUPER ROD (45-50) | CLAMPERL 40%, CRAWDAUNT 40%, WAILMER 15%, SHARPEDO 4%, WAILORD 1% |
+
+- **Items:** MEADOW MAX POTION is now FULL RESTORE; LOST CAVE Room 10 SILK SCARF is now PP MAX (a ball must stay there: it hides the doorway). The rest is unchanged. SEA and LAX INCENSE are the only two breeding uses (AZURILL, WYNAUT) and are found only here.
 - Later: the ROCKET WAREHOUSE (after Six Island) and its new use.
 - Offered, not answered: the town BUG CATCHER repeats WENDELL's complaint; new line "My friend WENDELL went to the MEADOW to catch bugs. I'm staying here. Those ROCKETS are scary!"
-
-## Claude's draft for trainers, encounters and items (27 December; nothing built yet)
-Trainers: **the owner's version (27 December); build not yet confirmed.** VS SEEKER rematch (Claude's proposal): same team 4 levels higher, TAILLOW, WINGULL and SWABLU evolved; LAWSON, LAURA and SELPHY have none.
-- MILO TAILLOW 52, SWELLOW 53; CHAZ WINGULL 52, WINGULL 52, PELIPPER 53; HAROLD SWABLU 52, ALTARIA 53. Asked: swap MILO's and CHAZ's teams? MILO's line is about the beak (PELIPPER), CHAZ's about the wings (SWELLOW).
-- DAISY SMEARGLE 51, CRAWDAUNT 52; CELINA SMEARGLE 51, ZANGOOSE 52; RAYNA SMEARGLE 51, WAILORD 52 (each matches the colour she asks for).
-- JACKI LUVDISC 51, ROSELIA 52; GILLIAN CASTFORM 51, LUDICOLO 52; DESTIN LINOONE 51, MANECTRIC 52; TOBY WAILMER 51, SHARPEDO 52; ALIZE PLUSLE 51, MINUN 51, AZUMARILL 52.
-- LAWSON NOSEPASS 51, SABLEYE 51, MAWILE 52; LAURA GRUMPIG 51, CHIMECHO 52; SELPHY PERSIAN 53, GARDEVOIR 54 (NUGGETs kept, unless he says no).
-
-Wild and items: **the owner's version (27 December, second message); he asked if anything was off, build not yet confirmed.**
-- MEADOW (levels Claude's): ZIGZAGOON 45-47 30%, ROSELIA 45-47 20%, SPINDA 45-47 20%, SEVIPER 46-48 15%, ZANGOOSE 46-48 15%.
-- MEMORIAL PILLAR (SWABLU and WINGULL levels Claude's): TAILLOW 45-47 40%, SWABLU 45-47 30%, WINGULL 45-47 20%, SWELLOW 49-51 10%.
-- LOST CAVE rooms 1-10: DUSKULL 45-47 30%, SHUPPET 45-47 30%, SABLEYE 46-48 20%, MAWILE 46-48 10%, BANETTE 48-50 10%. Item rooms 11-14: the same five and levels, 20% each.
-- Surfing, whole island: WINGULL 45-47 40%, CARVANHA 45-47 20%, WAILMER 46-48 20%, PELIPPER 47-49 15%, SHARPEDO 48-50 5%.
-- OLD ROD 15-20 GOLDEEN 70%, REMORAID 30%. GOOD ROD 30-35 CORPHISH 60%, CARVANHA 40%. SUPER ROD 45-50 CLAMPERL 40%, CRAWDAUNT 40%, WAILMER 15%, SHARPEDO 4%, WAILORD 1%.
-- Items: MEADOW MAX POTION becomes FULL RESTORE, PP UP stays; MEMORIAL PILLAR keeps METAL COAT; LOST CAVE Room 10 SILK SCARF becomes PP MAX (a ball must stay there, it hides the doorway); LAX INCENSE, SEA INCENSE, MAX REVIVE, RARE CANDY stay.
-- Incenses (checked in `src/daycare.c`): SEA (AZURILL) and LAX (WYNAUT) are the only two that breeding uses, and LOST CAVE is the only place for both, so keep them.

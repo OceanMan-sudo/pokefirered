@@ -29,11 +29,6 @@
 |---|---|---|---|
 | Cinnabar Island | Super Rod | 30–36 | 40% |
 | Cinnabar Island | Surfing | 37–40 | 20% |
-| Five Island | Surfing | 35–40 | 20% |
-| Five Island Meadow | Surfing | 35–40 | 20% |
-| Five Island Memorial Pillar | Surfing | 35–40 | 20% |
-| Five Island Resort Gorgeous | Surfing | 35–40 | 20% |
-| Five Island Water Labyrinth | Surfing | 35–40 | 20% |
 | One Island | Super Rod | 37–41 | 15% |
 | One Island | Surfing | 39–42 | 15% |
 | One Island Kindle Road | Super Rod | 37–41 | 15% |

@@ -25,7 +25,13 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Five Island | Good Rod | 30–35 | 60% |
+| Five Island Meadow | Good Rod | 30–35 | 60% |
+| Five Island Memorial Pillar | Good Rod | 30–35 | 60% |
+| Five Island Resort Gorgeous | Good Rod | 30–35 | 60% |
+| Five Island Water Labyrinth | Good Rod | 30–35 | 60% |
 
 ## Level-up moves
 

@@ -25,7 +25,13 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Wingull.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Five Island | Surfing | 47–49 | 15% |
+| Five Island Meadow | Surfing | 47–49 | 15% |
+| Five Island Memorial Pillar | Surfing | 47–49 | 15% |
+| Five Island Resort Gorgeous | Surfing | 47–49 | 15% |
+| Five Island Water Labyrinth | Surfing | 47–49 | 15% |
 
 ## Level-up moves
 

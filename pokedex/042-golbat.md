@@ -31,20 +31,6 @@
 | Cerulean Cave 1F | Grass | 46–55 | 14% |
 | Cerulean Cave 2F | Grass | 49–58 | 25% |
 | Cerulean Cave B1F | Grass | 52–61 | 11% |
-| Five Island Lost Cave Room 1 | Grass | 41–43 | 20% |
-| Five Island Lost Cave Room 10 | Grass | 41–43 | 20% |
-| Five Island Lost Cave Room 11 | Grass | 41 | 10% |
-| Five Island Lost Cave Room 12 | Grass | 41 | 10% |
-| Five Island Lost Cave Room 13 | Grass | 41 | 10% |
-| Five Island Lost Cave Room 14 | Grass | 41 | 10% |
-| Five Island Lost Cave Room 2 | Grass | 41–43 | 20% |
-| Five Island Lost Cave Room 3 | Grass | 41–43 | 20% |
-| Five Island Lost Cave Room 4 | Grass | 41–43 | 20% |
-| Five Island Lost Cave Room 5 | Grass | 41–43 | 20% |
-| Five Island Lost Cave Room 6 | Grass | 41–43 | 20% |
-| Five Island Lost Cave Room 7 | Grass | 41–43 | 20% |
-| Five Island Lost Cave Room 8 | Grass | 41–43 | 20% |
-| Five Island Lost Cave Room 9 | Grass | 41–43 | 20% |
 | Seafoam Islands 1F | Grass | 34–38 | 20% |
 | Seafoam Islands B1F | Grass | 34–38 | 20% |
 | Seafoam Islands B2F | Grass | 34–38 | 20% |

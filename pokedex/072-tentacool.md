@@ -29,11 +29,6 @@
 |---|---|---|---|
 | Cinnabar Island | Old Rod | 15–20 | 70% |
 | Cinnabar Island | Surfing | 25–40 | 40% |
-| Five Island | Surfing | 5–40 | 60% |
-| Five Island Meadow | Surfing | 5–40 | 60% |
-| Five Island Memorial Pillar | Surfing | 5–40 | 60% |
-| Five Island Resort Gorgeous | Surfing | 5–40 | 60% |
-| Five Island Water Labyrinth | Surfing | 5–40 | 60% |
 | One Island | Surfing | 37–40 | 40% |
 | One Island Kindle Road | Surfing | 37–40 | 40% |
 | One Island Treasure Beach | Surfing | 37–40 | 40% |
