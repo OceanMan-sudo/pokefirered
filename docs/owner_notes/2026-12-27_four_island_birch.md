@@ -35,4 +35,4 @@ Owner's changes to the first draft: a little more talk before the offer; don't s
 Emerald's `mus_birch_lab`, unchanged, as `MUS_RSE_BIRCH_LAB` (353), with `voicegroup192`, a copy of Emerald's `birch_lab` instruments made from samples this game already has. Checked in an emulator. Waiting for his ears.
 
 ## The old couple is outside (owner, 28 December)
-They left the lab for the right side of its door, (14, 14) and (15, 14); the yard's gate at (16, 13) stays free. Same lines, now in `data/maps/FourIsland/`. The owner moves BRENDAN and MAY inside the lab himself (Porymap); no script depends on where they stand.
+They left the lab for the right side of its door, (14, 14) and (15, 14); the yard's gate at (16, 13) stays free. Same lines, now in `data/maps/FourIsland/`. The owner placed BRENDAN at (3, 6) and MAY at (4, 6) himself (Porymap); no script depends on where they stand.

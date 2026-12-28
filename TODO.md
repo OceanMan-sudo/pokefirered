@@ -343,17 +343,7 @@ From the 27–29 November batches; check them when they come up naturally or wit
 
 ## Pokémon without a source
 
-A code check on 29 November found no way to get these (wild, gifts, set encounters, evolution, breeding and trades were considered; not tested in game). Rechecked 20 December for the species added since; the Generation 3 ones wait for the post-game on purpose.
-
-- **Generations 1 and 2:** Mew, Celebi; Lugia and Ho-Oh only with event tickets nothing gives
-- **Generation 3:** Treecko, Grovyle, Sceptile, Torchic, Combusken, Blaziken, Mudkip, Marshtomp, Swampert, Nincada, Shedinja, Surskit, Masquerain, Wailmer, Wailord, Kecleon, Baltoy, Claydol, Nosepass, Sableye, Barboach, Whiscash, Luvdisc, Carvanha, Sharpedo, Spheal, Sealeo, Walrein, Cacnea, Cacturne, Snorunt, Glalie, Lunatone, Solrock, Mawile, Swablu, Altaria, Tropius, Whismur, Loudred, Exploud, Clamperl, Huntail, Gorebyss, Absol, Seviper, Zangoose, Relicanth, Beldum, Metang, Metagross, Regirock, Regice, Registeel, Kyogre, Groudon, Rayquaza, Latias, Latios, Jirachi, Deoxys
-
-Off the list since 29 November: Remoraid and Octillery (OLD ROD), Staryu and Starmie (Route 19 surfing, Safari Zone fishing), Chinchou and Lanturn (Safari Zone fishing), Mantine (Route 21 surfing), Feebas and Milotic (Fuchsia SUPER ROD), one Johto starter line per save (the Celadon Hotel rescue reward or the ROOST CAFE, by your starter), Lileep, Cradily, Anorith and Armaldo (Pewter Museum fossils, revived in the Vermilion Fossil House; a Generation 3 exception before the Champion, fine by the owner, 20 December).
-
-Also note:
-- Lugia and Ho-Oh need the MYSTIC TICKET (Route 5 card shop quest); Deoxys the AURORATICKET (STEVEN, Pewter Museum 2F).
-- Only one of Raikou, Entei and Suicune appears per save, and some others are one-time choices (starters, fossils), so a single save needs another source for the rest. The Silph Co. wonder trade covers some of these from the Champion on, but never starters or legendaries.
-- The Bulbasaur, Charmander and Squirtle lines come only from the starter choice and, after the Champion, OAK's last starter (25 December): two of the three per save.
+Moved and rechecked 28 December: [what a single save can't get](docs/owner_notes/2026-12-28_hoenn_safari.md#what-a-single-save-cant-get-today).
 
 ## Useful items the game never hands out (rechecked 20 December)
 

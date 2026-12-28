@@ -12,6 +12,8 @@
 - Levels, HOENN themes and who drafts the teams are still unanswered.
 
 ## Order
+**Owner, 28 December: item 6 (HOENN SAFARI ZONE) comes now, together with item 2** ([notes](2026-12-28_hoenn_safari.md)).
+
 1. Islands 4-7 clean-up (this page).
 2. Every POKéMON available in a single playthrough.
 3. Legendary encounters, with new areas for certain legends.

@@ -51,7 +51,7 @@ Status: **everything tested and working (owner, 28 December).** After that test 
 New lines (`SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHere`): the HOENN POKéMON on these islands, his five minutes as CHAMPION, heading back to PALLET for a while (OAK and DAISY), "So come find me in PALLET sometime." The owner kept that line knowing he isn't there yet: **he must be placed outside his house in PALLET** ([TODO](../../TODO.md)). Same scene and movements.
 
 ## ROCKER in the POKéMON CENTER (owner's line, built 28 December)
-`SixIsland_PokemonCenter_1F`, (10, 5): the islands are boring, but maybe something is worthwhile once your quest is done.
+`SixIsland_PokemonCenter_1F`, (14, 7), moved there by the owner: the islands are boring, but maybe something is worthwhile once your quest is done.
 
 ## SEVII ISLANDS BERRY HOUSE (owner, built 28 December)
 - **In the town itself** (owner, 28 December, after his test; it was first built on the WATER PATH): map `SixIsland_House`, door (16, 17), with its own copy of the Berry House room (`LAYOUT_SIX_ISLAND_BERRY_HOUSE`, free to edit in Porymap). Sign at (14, 17), beside the door.
