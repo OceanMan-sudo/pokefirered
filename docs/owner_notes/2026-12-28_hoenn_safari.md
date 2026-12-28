@@ -1,14 +1,15 @@
 # HOENN SAFARI ZONE and every POKéMON in one playthrough
 
-**The HOENN SAFARI and the LATIAS contest are built (28 December), checked in an emulator, waiting for the owner's test.** Next: the POKéMON a single save still can't get (table below).
+**The HOENN SAFARI, the LATIAS contest and the LATIOS final challenge are built (28 December), checked in an emulator, waiting for the owner's test.** Next: the POKéMON a single save still can't get (table below).
 
 ## As built (28 December)
 - **Clerk:** with the RAINBOW PASS (`VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F` >= 5) he asks SAFARI ZONE, HOENN SAFARI or EXIT after you agree to play; no other condition (owner). Only the wild POKéMON change: same maps, item balls, ¥500, 30 balls and 600 steps.
-- **Nephew (Safari office):** nothing until the GIRAFARIG is donated. The first challenge's lines come first, then the HOENN ones; neither needs the other. `VAR_HOENN_SAFARI_CHALLENGE`: 1 given, 2 LATIAS is out, 3 told him it is caught.
+- **Nephew (Safari office):** nothing until the GIRAFARIG is donated. The first challenge's lines come first, then the HOENN ones; neither needs the other. `VAR_HOENN_SAFARI_CHALLENGE`: 1 given, 2 LATIAS is out, 3 told him it is caught, 4 LATIOS is out, 5 told him it is caught.
 - **LATIAS:** starts roaming KANTO's routes once all 40 are caught and he is told. Level 50, ordinary encounter that flees on its first turn, Emerald's song for it (which is Emerald's ordinary wild battle song). Beaten: back after the next Hall of Fame (owner), keeps its HP while roaming.
+- **LATIOS (owner, 28 December):** telling him about LATIAS leads straight to his final challenge: LATIOS roams KANTO, same rules, level and song. Only one roams at a time.
 - **RAIKOU, ENTEI and SUICUNE never roam** (owner); one already roaming in a save is removed on loading. No save can catch one until they get encounters of their own.
 - **Office bookshelf** asks which record to read; the DEXNAV shows the visit's SAFARI.
-- **Debug menu:** PROGRESS > HOENN SAFARI DONE; BATTLE > legendaries > LATIAS (THIS ROUTE).
+- **Debug menu:** PROGRESS > HOENN SAFARI DONE; BATTLE > legendaries > LATIAS (THIS ROUTE) and LATIOS (THIS ROUTE).
 - KECLEON, ABSOL, TROPIUS and CASTFORM flee 25% of the time each turn (like TAUROS and CHANSEY), the rest 10%.
 - The original game's bug that wiped most of a roaming POKéMON's IVs is fixed.
 
@@ -28,17 +29,17 @@
 - Levels 35-50, rarer ones higher; TROPIUS and ABSOL rare; AZURILL catchable; about 40 species, no FEEBAS.
 - Prize: the contest for a roaming LATIAS, with the music it has in Emerald. The beasts don't roam at any point.
 - The clerk offers the HOENN SAFARI from the RAINBOW PASS on; the challenge needs the GIRAFARIG quest too.
-- The dialogue is Claude's draft; the owner may edit it.
+- The owner rewrote the clerk's first-time line and the nephew's opening; the rest is Claude's draft, which he approved, except the LATIOS lines (new, he hasn't commented yet).
 
 ### Checked in an emulator (28 December)
-Clerk's three choices, grass in all four areas on both kinds of visit, SUPER ROD, DEXNAV, bookshelf, all of the nephew's scenes, LATIAS (song, IVs, fleeing, caught with a MASTER BALL, returning after a Hall of Fame), an old save's SUICUNE. Not played: surfing encounters, a real League win.
+Clerk's three choices, grass in all four areas on both kinds of visit, SUPER ROD, DEXNAV, bookshelf, all of the nephew's scenes, LATIAS (song, IVs, fleeing, caught with a MASTER BALL, returning after a Hall of Fame), an old save's SUICUNE, every LATIOS scene, a LATIOS encounter and its return. Not played: surfing encounters, a real League win.
 
 ## What a single save can't get today
 Read from `pokedex/`, every gift, item and trade script and the wonder trade pool on 28 December; not played.
 
 | Missing | Why |
 |---|---|
-| MEW, CELEBI, JIRACHI, LATIOS | No source at all |
+| MEW, CELEBI, JIRACHI | No source at all |
 | One of the three KANTO starter lines | You get your own and OAK's last one; the rival has the third |
 | RAIKOU, ENTEI and SUICUNE | No longer roam (28 December); encounters still to be made |
 
@@ -48,7 +49,7 @@ Read from `pokedex/`, every gift, item and trade script and the wonder trade poo
 - **All three JOHTO starters** come in one save (owner's correction, 28 December): the Celadon Hotel (your starter's type), Silph Co. 4F (strong against it) and the ROOST CAFE's aide for a hatched TOGEPI (weak to it).
 - **All three HOENN starters** come from BIRCH, BRENDAN and MAY; the HOENN weather trio and the REGIS are in.
 
-The third KANTO starter, the beasts, LATIOS and the mythicals each need their own answer.
+The third KANTO starter, the beasts and the mythicals each need their own answer.
 
 ## What he has said before
 - 13 December: the Safari challenge's nephew (Fuchsia office) hints at more Safari additions, meaning the HOENN SAFARI ([notes](2026-12-13_fuchsia_plan.md)).
@@ -58,5 +59,5 @@ The third KANTO starter, the beasts, LATIOS and the mythicals each need their ow
 - 27 December: the postgame is full of HOENN POKéMON; KECLEON, TROPIUS and ABSOL were kept for the Safari (KECLEON has since become the PAINTERS' gift).
 
 ## Still open
-- How should the third KANTO starter, the beasts, LATIOS, MEW, CELEBI and JIRACHI come: quests of their own? (MEW: his FARAWAY ISLAND idea needs the starter first.)
+- How should the third KANTO starter, the beasts, MEW, CELEBI and JIRACHI come: quests of their own? (MEW: his FARAWAY ISLAND idea needs the starter first.)
 - Free save flags are few: 0x077, 0x078 and 0x07F ([FLAGS](../../FLAGS.md)); variables from 0x40A3.

@@ -501,7 +501,7 @@ gSpecials::
 	def_special CountUncaughtHoennSafariSpecies
 	def_special IsRoamerActive
 	def_special RespawnRoamer
-	def_special DebugMenu_LatiasHere
+	def_special DebugMenu_RoamerHere
 	def_special DebugMenu_SetSafariSpeciesCaught
 	def_special SafariDex_PushList
 	def_special WonderTrade_GetTier

@@ -9,7 +9,7 @@ void InitRoamer(void);
 bool16 IsRoamerActive(void);
 void RespawnRoamer(void);
 void StopRoamingBeast(void);
-void DebugMenu_LatiasHere(void);
+void DebugMenu_RoamerHere(void);
 void UpdateLocationHistoryForRoamer(void);
 void RoamerMoveToOtherLocationSet(void);
 void RoamerMove(void);

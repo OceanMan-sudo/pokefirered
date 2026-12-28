@@ -371,7 +371,7 @@
 #define MUS_RSE_PETALBURG_WOODS   361 // Emerald's Petalburg Woods and Terra Cave song: MAGMA CAVERN
 #define MUS_RSE_VS_KYOGRE_GROUDON 362 // Emerald's KYOGRE and GROUDON battle song
 #define MUS_RSE_MT_CHIMNEY        363 // Emerald's Mt. Chimney and SKY PILLAR song: SKY PILLAR
-#define MUS_RSE_VS_WILD           364 // Emerald's wild battle song, which LATIAS has there: roaming LATIAS
+#define MUS_RSE_VS_WILD           364 // Emerald's wild battle song, which LATIAS and LATIOS have there: both when roaming
 
 #define MUS_NONE                    0xFFFF
 

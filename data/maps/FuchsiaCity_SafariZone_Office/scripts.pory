@@ -51,7 +51,8 @@ script FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner {
 # 1. Catch every POKéMON in the four SAFARI ZONE areas (CountUncaughtSafariSpecies, follows the wild tables)
 #    for the SHINY CHARM (13 December 2026).
 # 2. With the RAINBOW PASS: the same in the HOENN SAFARI, then LATIAS starts roaming KANTO (28 December 2026).
-#    VAR_HOENN_SAFARI_CHALLENGE: 1 given, 2 LATIAS is out, 3 told him it is caught.
+# 3. After LATIAS is caught, the same with LATIOS, his final challenge (28 December 2026).
+#    VAR_HOENN_SAFARI_CHALLENGE: 1 given, 2 LATIAS is out, 3 told him it is caught, 4 LATIOS is out, 5 told him it is caught.
 # The first challenge always comes first in his lines, but neither needs the other.
 script FuchsiaCity_SafariZone_Office_EventScript_SafariNephew {
     lock
@@ -101,7 +102,7 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge {
 script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
     switch (var(VAR_HOENN_SAFARI_CHALLENGE)) {
         case 0:
-            msgbox(format("Say, have you heard the big news? The SAFARI ZONE's expansion is finished! The HOENN SAFARI is open!\pThey've brought in POKéMON from all over the HOENN region!\pTROPIUS munching on fruit, ABSOL lurking in the tall grass... Oh, my heart's racing just thinking about it!\pYou'll need a RAINBOW PASS to get in, but I see you've already got one!\pYou know what that means, don't you? It's time for a new challenge!\pCatch EVERY POKéMON in the HOENN SAFARI!\pDo that, and I'll let you in on a secret I've never told anyone. It's about a very rare POKéMON...", 200))
+            msgbox(format("Say, have you heard the big news? The SAFARI ZONE's expansion is finished! The HOENN SAFARI is open!\pThey've brought in POKéMON from all over the HOENN region!\pTROPIUS munching on fruit, ABSOL lurking in the tall grass... Oh, my heart's racing just thinking about it!\pSo many POKéMON to catch! You know what that means, don't you? It's time for a new challenge!\pCatch EVERY POKéMON in the HOENN SAFARI!\pDo that, and I'll let you in on a secret. It's about a very rare POKéMON...", 200))
             setvar(VAR_HOENN_SAFARI_CHALLENGE, 1)
             specialvar(VAR_RESULT, CountUncaughtHoennSafariSpecies)
             if (var(VAR_RESULT) == 0) {
@@ -120,7 +121,8 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
             specialvar(VAR_RESULT, IsSpeciesCaught)
             if (var(VAR_RESULT) == TRUE) {
                 setvar(VAR_HOENN_SAFARI_CHALLENGE, 3)
-                msgbox(format("Wait... Is that... You caught LATIAS!\pI searched every route in KANTO, and all I ever found was a single red feather!\pYou win, {PLAYER}, fair and square! You're the greatest catcher I've ever met!\pThank you. That was the most fun I've ever had chasing a POKéMON I couldn't catch!", 200))
+                msgbox(format("Wait... Is that... You caught LATIAS!\pI searched every route in KANTO, and all I ever found was a single red feather!\pYou win, {PLAYER}, fair and square! You're the greatest catcher I've ever met!", 200))
+                call(FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge)
                 return
             }
             specialvar(VAR_RESULT, IsRoamerActive)
@@ -128,6 +130,22 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
                 msgbox(format("No, I haven't caught LATIAS yet! I saw a flash of red in the sky, and then it was gone!\pIt roams the routes of KANTO, and it moves whenever you do.\pOnce you've seen it, your POKéDEX can show you where it is. The contest is still on, {PLAYER}!", 200))
             } else {
                 msgbox(format("What? You battled LATIAS, and it fainted?\pDon't lose heart! The contest isn't over. A POKéMON like that won't stay away for long.\pGo and take on the POKéMON LEAGUE again. I bet LATIAS will be back in KANTO's skies by the time you've won!", 200))
+            }
+        case 3: // a save that told him about LATIAS before LATIOS was added
+            call(FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge)
+        case 4:
+            setvar(VAR_0x8004, SPECIES_LATIOS)
+            specialvar(VAR_RESULT, IsSpeciesCaught)
+            if (var(VAR_RESULT) == TRUE) {
+                setvar(VAR_HOENN_SAFARI_CHALLENGE, 5)
+                msgbox(format("LATIOS! You really did it! LATIAS and LATIOS, together again!\pWhen we first met, I asked you to catch some POKéMON in the SAFARI ZONE. And now look at you!\pI could never come up with a greater challenge than this one, {PLAYER}.\pThank you for letting me be part of it. This has been the greatest SAFARI of my life!", 200))
+                return
+            }
+            specialvar(VAR_RESULT, IsRoamerActive)
+            if (var(VAR_RESULT) == TRUE) {
+                msgbox(format("Any sign of LATIOS? Keep your eyes on the sky, {PLAYER}!\pIt roams the routes of KANTO, just like LATIAS did. Once you've seen it, your POKéDEX can show you where it is.\pI'm rooting for you!", 200))
+            } else {
+                msgbox(format("LATIOS fainted? Don't worry! It won't leave KANTO without meeting LATIAS.\pGo and win at the POKéMON LEAGUE again. I'm sure you'll see that streak of blue in the sky once more!", 200))
             }
         default:
             msgbox(format("There isn't a SAFARI in the world that could challenge you now, {PLAYER}!\pMe? I'll keep coming back. You never quite know what's waiting in the tall grass!", 200))
@@ -139,6 +157,13 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest {
     msgbox(format("Let's have a look at your POKéDEX...\pUnbelievable! You've caught every single POKéMON in the HOENN SAFARI!\pThen a promise is a promise. Here's my secret.\pThere's a POKéMON from HOENN that no SAFARI could ever hold. It flies faster than a jet, and it never stays in one place.\pIts name is LATIAS. And it's been spotted right here in KANTO!\p{PLAYER}, I challenge you to the ultimate catching contest! You against me!\pNo SAFARI BALLS! No time limit! All of KANTO is our SAFARI ZONE!\pThe first one to catch LATIAS wins!", 200))
     special(InitRoamer)
     setvar(VAR_HOENN_SAFARI_CHALLENGE, 2)
+    return
+}
+
+script FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge {
+    msgbox(format("But our hunt isn't over yet! While I was out chasing LATIAS, something else streaked across the sky. Something blue!\pI'd know that shape anywhere. It was LATIOS!\pLATIAS and LATIOS belong together. I think it's come to KANTO to search for LATIAS!\pSo here it is, {PLAYER}. My final challenge! Catch LATIOS, and reunite the two of them!\pI won't race you this time. This one's all yours!", 200))
+    setvar(VAR_HOENN_SAFARI_CHALLENGE, 4)
+    special(InitRoamer)
     return
 }
 

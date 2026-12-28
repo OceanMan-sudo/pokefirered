@@ -23,6 +23,7 @@ These are the owner's standing instructions.
 13. **When a trainer's team changes, update their VS SEEKER rematch teams to match** in the same change (the same swaps, at each rematch's levels), post-game rematches included. Rematch entries are in `src/vs_seeker.c`; many trainers reuse their first team, so check whether they have their own (owner, 20 December).
 
 14. **When reviewing an area's items, replace only what really needs it, and don't hand out PP MAXES freely** (owner, 28 December).
+15. **Never write the owner's real name** in replies, notes, sample dialogue or tests: "the owner" in notes, `{PLAYER}` in dialogue (owner, 28 December).
 
 ### Starting and finishing work
 

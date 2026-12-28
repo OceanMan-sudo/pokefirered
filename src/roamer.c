@@ -1,14 +1,15 @@
 #include "global.h"
 #include "random.h"
 #include "overworld.h"
+#include "event_data.h"
 #include "field_specials.h"
 #include "pokedex.h"
 #include "pokemon.h"
 #include "constants/maps.h"
 #include "constants/region_map_sections.h"
 
-// LATIAS is the only roaming Pokémon (owner, 28 December 2026): it starts when the Safari nephew sets
-// the player loose on it (VAR_HOENN_SAFARI_CHALLENGE 2). RAIKOU, ENTEI and SUICUNE never roam.
+// LATIAS, then LATIOS, are the only roaming Pokémon, one at a time (owner, 28 December 2026): each starts when the
+// Safari nephew sets the player loose on it (VAR_HOENN_SAFARI_CHALLENGE 2 and 4). RAIKOU, ENTEI and SUICUNE never roam.
 
 // Despite having a variable to track it, the roamer is
 // hard-coded to only ever be in map group 3
@@ -84,10 +85,16 @@ void ClearRoamerData(void)
     }
 }
 
-void CreateInitialRoamerMon(void)
+static u16 GetRoamerSpecies(void)
+{
+    if (VarGet(VAR_HOENN_SAFARI_CHALLENGE) >= 3)
+        return SPECIES_LATIOS;
+    return SPECIES_LATIAS;
+}
+
+static void CreateInitialRoamerMon(u16 species)
 {
     struct Pokemon * mon = &gEnemyParty[0];
-    u16 species = SPECIES_LATIAS;
     CreateMon(mon, species, 50, USE_RANDOM_IVS, FALSE, 0, OT_ID_PLAYER_ID, 0);
     ROAMER->species = species;
     ROAMER->level = 50;
@@ -108,7 +115,7 @@ void CreateInitialRoamerMon(void)
 void InitRoamer(void)
 {
     ClearRoamerData();
-    CreateInitialRoamerMon();
+    CreateInitialRoamerMon(GetRoamerSpecies());
 }
 
 bool16 IsRoamerActive(void)
@@ -116,26 +123,27 @@ bool16 IsRoamerActive(void)
     return ROAMER->active ? TRUE : FALSE;
 }
 
-// After every Hall of Fame: a LATIAS that was beaten roams again. One still roaming keeps its HP.
+// After every Hall of Fame: a LATIAS or LATIOS that was beaten roams again. One still roaming keeps its HP.
 void RespawnRoamer(void)
 {
-    if (!ROAMER->active && !GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_LATIAS), FLAG_GET_CAUGHT))
+    if (!ROAMER->active && !GetSetPokedexFlag(SpeciesToNationalPokedexNum(GetRoamerSpecies()), FLAG_GET_CAUGHT))
         InitRoamer();
 }
 
 // On loading a save: a beast from before 28 December 2026 stops roaming
 void StopRoamingBeast(void)
 {
-    if (ROAMER->species != SPECIES_NONE && ROAMER->species != SPECIES_LATIAS)
+    if (ROAMER->species != SPECIES_NONE && ROAMER->species != SPECIES_LATIAS && ROAMER->species != SPECIES_LATIOS)
         ClearRoamerData();
 }
 
-// Debug menu: LATIAS roams (again) and is on the map the player is on, if that is one it can visit
-void DebugMenu_LatiasHere(void)
+// Debug menu: species VAR_0x8004 (LATIAS or LATIOS) roams (again) and is on the map the player is on, if that is one it can visit
+void DebugMenu_RoamerHere(void)
 {
     u32 i;
 
-    InitRoamer();
+    ClearRoamerData();
+    CreateInitialRoamerMon(gSpecialVar_0x8004);
     for (i = 0; i < NUM_LOCATION_SETS; i++)
     {
         if (gSaveBlock1Ptr->location.mapGroup == ROAMER_MAP_GROUP && gSaveBlock1Ptr->location.mapNum == sRoamerLocations[i][0])

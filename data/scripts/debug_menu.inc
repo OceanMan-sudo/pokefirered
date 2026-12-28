@@ -825,7 +825,7 @@ EventScript_DebugBattleKind::
 @ Brings the legendary back (even if it was caught or beaten) and drops the player a few steps away,
 @ so its scene, battle and music play exactly as in the game
 EventScript_DebugBattleLegend::
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_LegendLatios, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugLegendZapdos
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugLegendArticuno
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugLegendMoltres
@@ -841,12 +841,19 @@ EventScript_DebugBattleLegend::
 	goto_if_eq VAR_RESULT, 12, EventScript_DebugLegendKyogre
 	goto_if_eq VAR_RESULT, 13, EventScript_DebugLegendRayquaza
 	goto_if_eq VAR_RESULT, 14, EventScript_DebugLegendLatias
+	goto_if_eq VAR_RESULT, 15, EventScript_DebugLegendLatios
 	goto EventScript_DebugBattleKind
 
-@ No warp: LATIAS (a fresh one) roams, and is on this route if the player stands on a KANTO route
+@ No warp: a fresh LATIAS or LATIOS roams, and is on this route if the player stands on a KANTO route
+EventScript_DebugLegendLatios::
+	setvar VAR_0x8004, SPECIES_LATIOS
+	goto EventScript_DebugRoamerHere
+
 EventScript_DebugLegendLatias::
-	special DebugMenu_LatiasHere
-	msgbox DebugMenu_Text_LatiasHere
+	setvar VAR_0x8004, SPECIES_LATIAS
+EventScript_DebugRoamerHere::
+	special DebugMenu_RoamerHere
+	msgbox DebugMenu_Text_RoamerHere
 	releaseall
 	end
 
@@ -1654,11 +1661,14 @@ DebugMenu_Text_LegendGroudon::
 DebugMenu_Text_LegendKyogre::
     .string "KYOGRE$"
 
+DebugMenu_Text_LegendLatios::
+    .string "LATIOS (THIS ROUTE)$"
+
 DebugMenu_Text_LegendLatias::
     .string "LATIAS (THIS ROUTE)$"
 
-DebugMenu_Text_LatiasHere::
-    .string "LATIAS is roaming KANTO.\nOn a route, it is on this one: walk\lin the grass here.$"
+DebugMenu_Text_RoamerHere::
+    .string "It is roaming KANTO.\nOn a route, it is on this one: walk\lin the grass here.$"
 
 DebugMenu_Text_LegendRayquaza::
     .string "RAYQUAZA$"

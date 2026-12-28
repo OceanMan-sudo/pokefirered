@@ -159,8 +159,12 @@ s32 GetSpeciesPokedexAreaMarkers(u16 species, struct Subsprite * subsprites)
     s32 alteringCaveNum;
     s32 i;
 
-    if (species == SPECIES_LATIAS)
+    if (species == SPECIES_LATIAS || species == SPECIES_LATIOS)
+    {
+        if (gSaveBlock1Ptr->roamer.species != species) // only one of them roams at a time
+            return 0;
         return GetRoamerPokedexAreaMarkers(subsprites);
+    }
 
     seviiAreas = GetUnlockedSeviiAreas();
     alteringCaveCount = 0;

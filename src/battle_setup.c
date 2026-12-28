@@ -264,7 +264,7 @@ void StartRoamerBattle(void)
     StopPlayerAvatar();
     gMain.savedCallback = CB2_EndWildBattle;
     gBattleTypeFlags = BATTLE_TYPE_ROAMER;
-    CreateBattleStartTask(GetWildBattleTransition(), MUS_RSE_VS_WILD); // LATIAS: the song it has in Emerald
+    CreateBattleStartTask(GetWildBattleTransition(), MUS_RSE_VS_WILD); // LATIAS and LATIOS: the song they have in Emerald
     IncrementGameStat(GAME_STAT_TOTAL_BATTLES);
     IncrementGameStat(GAME_STAT_WILD_BATTLES);
 }
