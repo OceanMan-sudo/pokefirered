@@ -151,16 +151,16 @@ FiveIsland_RocketWarehouse_Text_StairsGuard::
 FiveIsland_RocketWarehouse_Text_OfficerJenny::
     .string "{PLAYER}, isn't it?\n"
     .string "LORELEI told us about you.\p"
-    .string "We'd been searching for this place\n"
-    .string "for months.\p"
+    .string "Thank you for clearing this place\n"
+    .string "out.\p"
     .string "TEAM ROCKET won't be using it\n"
-    .string "again. Thank you.$"
+    .string "again!$"
 
 FiveIsland_RocketWarehouse_Text_OfficerPens::
     .string "The POKéMON kept in these pens\n"
     .string "were all stolen.\p"
     .string "They ran off when the pens opened,\n"
-    .string "but we've found most of them.\p"
+    .string "but we've found them all.\p"
     .string "They're going home to their\n"
     .string "TRAINERS.$"
 
