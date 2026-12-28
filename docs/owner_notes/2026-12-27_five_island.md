@@ -84,18 +84,18 @@ Status: **all quests built, tested and working (owner, 27 December).** The new N
 - Later: the ROCKET WAREHOUSE (after Six Island) and its new use.
 - Offered, not answered: the town BUG CATCHER repeats WENDELL's complaint; new line "My friend WENDELL went to the MEADOW to catch bugs. I'm staying here. Those ROCKETS are scary!"
 
-## Claude's draft for trainers, encounters and items (27 December; NOT approved, nothing built)
+## Claude's draft for trainers, encounters and items (27 December; nothing built yet)
 Trainers (now → VS SEEKER rematch: same team, everyone 4 levels higher; LAWSON, LAURA and SELPHY have none):
 - MILO FEAROW 51, SKARMORY 52; CHAZ TAILLOW 50 (SWELLOW in the rematch), SWELLOW 52; HAROLD SWABLU 50 (ALTARIA in the rematch), ALTARIA 52.
 - DAISY SMEARGLE 51, CRAWDAUNT 52; CELINA SMEARGLE 51, ZANGOOSE 52; RAYNA SMEARGLE 51, WAILORD 52 (each matches the colour she asks for).
 - JACKI LUVDISC 51, ROSELIA 52; GILLIAN CASTFORM 51, LUDICOLO 52; DESTIN LINOONE 51, MANECTRIC 52; TOBY WAILMER 51, SHARPEDO 52; ALIZE PLUSLE 51, MINUN 51, AZUMARILL 52.
 - LAWSON NOSEPASS 51, SABLEYE 51, MAWILE 52; LAURA GRUMPIG 51, CHIMECHO 52; SELPHY PERSIAN 53 (NUGGET), MILOTIC 54 (NUGGET).
 
-Wild:
-- MEADOW: ROSELIA 45-47 30%, SWABLU 45-47 20%, ZANGOOSE 46-48 15%, SEVIPER 46-48 15%, SPINDA 45-47 10%, ALTARIA 48-50 10%.
-- MEMORIAL PILLAR: TAILLOW 45-47 40%, SWELLOW 47-49 30%, WINGULL 45-47 20%, PELIPPER 48-50 10%.
-- LOST CAVE rooms 1-10: DUSKULL 45-47 30%, SHUPPET 45-47 30%, SABLEYE 46-48 20%, MAWILE 46-48 10%, BANETTE 48-50 10%. Item rooms 11-14: DUSKULL 20%, SHUPPET 20%, SABLEYE 20%, MAWILE 20%, BANETTE 20% (same levels).
+Wild and items: **the owner's version (27 December, second message); he asked if anything was off, build not yet confirmed. Trainers above: no answer yet.**
+- MEADOW (levels Claude's): ZIGZAGOON 45-47 30%, ROSELIA 45-47 20%, SPINDA 45-47 20%, SEVIPER 46-48 15%, ZANGOOSE 46-48 15%.
+- MEMORIAL PILLAR (SWABLU and WINGULL levels Claude's): TAILLOW 45-47 40%, SWABLU 45-47 30%, WINGULL 45-47 20%, SWELLOW 49-51 10%.
+- LOST CAVE rooms 1-10: DUSKULL 45-47 30%, SHUPPET 45-47 30%, SABLEYE 46-48 20%, MAWILE 46-48 10%, BANETTE 48-50 10%. Item rooms 11-14: the same five and levels, 20% each.
 - Surfing, whole island: WINGULL 45-47 40%, CARVANHA 45-47 20%, WAILMER 46-48 20%, PELIPPER 47-49 15%, SHARPEDO 48-50 5%.
 - OLD ROD 15-20 GOLDEEN 70%, REMORAID 30%. GOOD ROD 30-35 CORPHISH 60%, CARVANHA 40%. SUPER ROD 45-50 CLAMPERL 40%, CRAWDAUNT 40%, WAILMER 15%, SHARPEDO 4%, WAILORD 1%.
-
-Items: MEADOW MAX POTION → FULL RESTORE; MEMORIAL PILLAR METAL COAT → RARE CANDY (sold in Celadon); LOST CAVE Room 10 SILK SCARF → PP MAX (second copy; a ball must stay there, it hides the doorway). The rest stays.
+- Items: MEADOW MAX POTION becomes FULL RESTORE, PP UP stays; MEMORIAL PILLAR keeps METAL COAT; LOST CAVE Room 10 SILK SCARF becomes PP MAX (a ball must stay there, it hides the doorway); LAX INCENSE, SEA INCENSE, MAX REVIVE, RARE CANDY stay.
+- Incenses (checked in `src/daycare.c`): SEA (AZURILL) and LAX (WYNAUT) are the only two that breeding uses, and LOST CAVE is the only place for both, so keep them.
