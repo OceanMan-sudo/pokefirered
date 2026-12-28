@@ -2522,10 +2522,20 @@ bool8 IsBoostedBySheerForce(u8 ability, u16 move)
     return FALSE;
 }
 
-// Whether the species has an evolution in this game (for the EVIOLITE)
-static bool8 CanSpeciesEvolve(u16 species)
+// Whether the EVIOLITE works for this battler: its species has an evolution in this game.
+// While transformed, the species it really is counts, not the one it copied.
+static bool8 CanHolderStillEvolve(struct BattlePokemon *mon, u8 battlerId)
 {
     s32 i;
+    u16 species = mon->species;
+
+    if (mon->status2 & STATUS2_TRANSFORMED)
+    {
+        if (GET_BATTLER_SIDE(battlerId) == B_SIDE_PLAYER)
+            species = GetMonData(&gPlayerParty[gBattlerPartyIndexes[battlerId]], MON_DATA_SPECIES, NULL);
+        else
+            species = GetMonData(&gEnemyParty[gBattlerPartyIndexes[battlerId]], MON_DATA_SPECIES, NULL);
+    }
 
     for (i = 0; i < EVOS_PER_MON; i++)
     {
@@ -2656,7 +2666,7 @@ for (i = 0; i < ARRAY_COUNT(sHoldEffectToType); i++)
         spAttack = (150 * spAttack) / 100;
     if (defenderHoldEffect == HOLD_EFFECT_ASSAULT_VEST)
         spDefense = (150 * spDefense) / 100;
-    if (defenderHoldEffect == HOLD_EFFECT_EVIOLITE && CanSpeciesEvolve(defender->species))
+    if (defenderHoldEffect == HOLD_EFFECT_EVIOLITE && CanHolderStillEvolve(defender, battlerIdDef))
     {
         defense = (150 * defense) / 100;
         spDefense = (150 * spDefense) / 100;

@@ -202,3 +202,22 @@ FiveIsland_ResortGorgeous_EventScript_ButlerInside::
 FiveIsland_ResortGorgeous_EventScript_Butler::
 	msgbox FiveIsland_ResortGorgeous_Text_ButlerFindSelphy, MSGBOX_NPC
 	end
+
+@ Each PAINTER asks for her colour as soon as her battle ends (owner, 27 December 2026)
+FiveIsland_ResortGorgeous_EventScript_DaisyBeaten::
+	lock
+	faceplayer
+	goto FiveIsland_ResortGorgeous_EventScript_DaisyPaint
+	end
+
+FiveIsland_ResortGorgeous_EventScript_CelinaBeaten::
+	lock
+	faceplayer
+	goto FiveIsland_ResortGorgeous_EventScript_CelinaPaint
+	end
+
+FiveIsland_ResortGorgeous_EventScript_RaynaBeaten::
+	lock
+	faceplayer
+	goto FiveIsland_ResortGorgeous_EventScript_RaynaPaint
+	end
