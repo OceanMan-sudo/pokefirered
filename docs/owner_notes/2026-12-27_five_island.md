@@ -85,13 +85,13 @@ Status: **all quests built, tested and working (owner, 27 December).** The new N
 - Offered, not answered: the town BUG CATCHER repeats WENDELL's complaint; new line "My friend WENDELL went to the MEADOW to catch bugs. I'm staying here. Those ROCKETS are scary!"
 
 ## Claude's draft for trainers, encounters and items (27 December; nothing built yet)
-Trainers (now → VS SEEKER rematch: same team, everyone 4 levels higher; LAWSON, LAURA and SELPHY have none):
-- MILO FEAROW 51, SKARMORY 52; CHAZ TAILLOW 50 (SWELLOW in the rematch), SWELLOW 52; HAROLD SWABLU 50 (ALTARIA in the rematch), ALTARIA 52.
+Trainers: **the owner's version (27 December); build not yet confirmed.** VS SEEKER rematch (Claude's proposal): same team 4 levels higher, TAILLOW, WINGULL and SWABLU evolved; LAWSON, LAURA and SELPHY have none.
+- MILO TAILLOW 52, SWELLOW 53; CHAZ WINGULL 52, WINGULL 52, PELIPPER 53; HAROLD SWABLU 52, ALTARIA 53. Asked: swap MILO's and CHAZ's teams? MILO's line is about the beak (PELIPPER), CHAZ's about the wings (SWELLOW).
 - DAISY SMEARGLE 51, CRAWDAUNT 52; CELINA SMEARGLE 51, ZANGOOSE 52; RAYNA SMEARGLE 51, WAILORD 52 (each matches the colour she asks for).
 - JACKI LUVDISC 51, ROSELIA 52; GILLIAN CASTFORM 51, LUDICOLO 52; DESTIN LINOONE 51, MANECTRIC 52; TOBY WAILMER 51, SHARPEDO 52; ALIZE PLUSLE 51, MINUN 51, AZUMARILL 52.
-- LAWSON NOSEPASS 51, SABLEYE 51, MAWILE 52; LAURA GRUMPIG 51, CHIMECHO 52; SELPHY PERSIAN 53 (NUGGET), MILOTIC 54 (NUGGET).
+- LAWSON NOSEPASS 51, SABLEYE 51, MAWILE 52; LAURA GRUMPIG 51, CHIMECHO 52; SELPHY PERSIAN 53, GARDEVOIR 54 (NUGGETs kept, unless he says no).
 
-Wild and items: **the owner's version (27 December, second message); he asked if anything was off, build not yet confirmed. Trainers above: no answer yet.**
+Wild and items: **the owner's version (27 December, second message); he asked if anything was off, build not yet confirmed.**
 - MEADOW (levels Claude's): ZIGZAGOON 45-47 30%, ROSELIA 45-47 20%, SPINDA 45-47 20%, SEVIPER 46-48 15%, ZANGOOSE 46-48 15%.
 - MEMORIAL PILLAR (SWABLU and WINGULL levels Claude's): TAILLOW 45-47 40%, SWABLU 45-47 30%, WINGULL 45-47 20%, SWELLOW 49-51 10%.
 - LOST CAVE rooms 1-10: DUSKULL 45-47 30%, SHUPPET 45-47 30%, SABLEYE 46-48 20%, MAWILE 46-48 10%, BANETTE 48-50 10%. Item rooms 11-14: the same five and levels, 20% each.
