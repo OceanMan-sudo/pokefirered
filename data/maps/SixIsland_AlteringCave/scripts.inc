@@ -56,23 +56,24 @@ SixIsland_AlteringCave_EventScript_FloorOpens::
 	releaseall
 	end
 
+@ Straight up, then straight right, and back the same way (owner, 28 December 2026: zigzagging looked comical)
 SixIsland_AlteringCave_Movement_CameraToHole::
 	walk_fast_up
 	walk_fast_up
 	walk_fast_up
 	walk_fast_up
-	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
 	walk_fast_up
 	walk_fast_right
-	walk_fast_up
 	walk_fast_right
-	walk_fast_up
 	walk_fast_right
-	walk_fast_up
 	walk_fast_right
-	walk_fast_up
 	walk_fast_right
-	walk_fast_up
+	walk_fast_right
 	walk_fast_right
 	walk_fast_right
 	step_end
@@ -80,18 +81,18 @@ SixIsland_AlteringCave_Movement_CameraToHole::
 SixIsland_AlteringCave_Movement_CameraBack::
 	walk_fast_left
 	walk_fast_left
-	walk_fast_down
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
 	walk_fast_left
 	walk_fast_down
-	walk_fast_left
 	walk_fast_down
-	walk_fast_left
 	walk_fast_down
-	walk_fast_left
 	walk_fast_down
-	walk_fast_left
 	walk_fast_down
-	walk_fast_left
+	walk_fast_down
 	walk_fast_down
 	walk_fast_down
 	walk_fast_down

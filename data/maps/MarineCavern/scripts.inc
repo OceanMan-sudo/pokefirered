@@ -54,7 +54,7 @@ MarineCavern_EventScript_Kyogre::
 	waitbuttonpress
 	textcolor NPC_TEXT_COLOR_DEFAULT
 	setwildbattle SPECIES_KYOGRE, 70, ITEM_LUM_BERRY
-	setvar VAR_0x8004, MOVE_WATER_SPOUT
+	setvar VAR_0x8004, MOVE_SHEER_COLD
 	setvar VAR_0x8005, MOVE_THUNDER
 	setvar VAR_0x8006, MOVE_ICE_BEAM
 	setvar VAR_0x8007, MOVE_HYDRO_PUMP

@@ -91,14 +91,32 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - **Played in an emulator (28 December):** wall closed before MAY, opening, ladders both ways, scene, battle start, caught (met at MAGMA CAVERN), said no to the ball, ran, lost, back on the next visit or after the respawn.
 
 ## KYOGRE and MARINE CAVERN (built 28 December, waiting for the owner's test)
-**The owner's decisions (28 December):** Emerald's MARINE CAVE, KYOGRE's room only, named MARINE CAVERN; the same boss setup as GROUDON (Lv 70, double omniboost, LUM BERRY, permanent rain, the same song); WATER SPOUT, THUNDER, ICE BEAM and HYDRO PUMP (chosen over SHEER COLD or CALM MIND); a rumble, then a hole with a ladder, in ALTERING CAVE after BRENDAN.
+**The owner's decisions (28 December):** Emerald's MARINE CAVE, KYOGRE's room only, named MARINE CAVERN; the same boss setup as GROUDON (Lv 70, double omniboost, LUM BERRY, permanent rain, the same song); SHEER COLD, THUNDER, ICE BEAM and HYDRO PUMP (after his first look he replaced WATER SPOUT: "nuts"); a rumble, then a hole with a ladder, in ALTERING CAVE after BRENDAN.
 
-- **The way in:** `SixIsland_AlteringCave`, the raised floor on the east side, (26, 11). Once BRENDAN is beaten (`VAR_BRENDAN_SCENE` >= 2) the next visit plays a rumble with the camera there, and the hole opens for good (`VAR_MARINE_CAVERN_OPEN`). The cave's changing wild HOENN POKeMON are untouched. No ladder room in between.
+- **The way in:** `SixIsland_AlteringCave`, the raised floor on the east side, (26, 11). Once BRENDAN is beaten (`VAR_BRENDAN_SCENE` >= 2) the next visit plays a rumble with the camera there (straight up, then straight right, owner), and the hole opens for good (`VAR_MARINE_CAVERN_OPEN`). The cave's changing wild HOENN POKeMON are untouched. No ladder room in between.
 - **`MarineCavern`** (27x30, own map name `MAPSEC_MARINE_CAVERN`, so it is the catch location): made by `python3 dev_scripts/marine_cavern/build.py <pokeemerald folder>`, tileset `gTileset_MarineCavern` with Emerald's moving water. Only change: a ladder up at (20, 2) in place of the cave mouth at (20, 4). The water can't be surfed on, as in Emerald. Same fog as MAGMA CAVERN.
 - **Scene:** Emerald's, with the shaking and text of the owner's GROUDON scene, from the step at (9, 26).
 - **Claude's own lines, for the owner to check:** "The sea begins to roar... KYOGRE has summoned a torrential downpour!" and, when it leaves, "KYOGRE dived back into the depths!"
-- THUNDER never misses in rain. WATER SPOUT weakens as its HP drops, HYDRO PUMP doesn't. WATER ABSORB blocks two of its four moves; LANTURN is the natural counter.
+- THUNDER never misses in rain. SHEER COLD hits about 30% plus the level difference, never a higher-level target or STURDY. LANTURN is the natural counter.
 - Debug menu: LEGENDARY > KYOGRE.
 - **Played in an emulator (28 December):** hole closed before BRENDAN, opening, ladder both ways, scene, battle start (moves, level, item, boosts, rain, song), caught (met at MARINE CAVERN), said no to the ball, ran, lost, back on the next visit or after the respawn, debug entry. The difficulty itself is untested.
 - **Next:** the owner's test; BIRCH's, BRENDAN's and MAY's lines after both catches (drafts above), then RAYQUAZA.
 - **How the emulator tests were done:** `apt-get install binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev libmgba-dev`, agbcc into `tools/agbcc`, then a small C library around libmgba driven from Python: press buttons, call game functions (`FlagSet`, `VarSet`, `CreateMon`) by their address in `pokefirered.elf`, warp with a short script, and save screenshots.
+
+## RAYQUAZA and SKY PILLAR (owner's plan, 28 December; nothing built, waiting for his answers)
+**What he asked for:**
+- After KYOGRE and/or GROUDON are met, BRENDAN and MAY leave Seven Island for BIRCH's lab on Four Island (outside if it causes no graphical problems), with lines for each stage: one legend met and the other assistant still needing help; both met, BIRCH is looking for the player; a fearsome encounter at SKY PILLAR; RAYQUAZA met, before BIRCH is told; and after the quest.
+- After both are met in any way (ran, worn down, caught), BIRCH gives a ticket to SKY PILLAR, usable at every ferry. The ferry menu becomes one scrolling list instead of "MORE". The sailor waits outside SKY PILLAR and sails anywhere.
+- SKY PILLAR near one to one, without cracked floors or anything that needs the bike; Emerald's wild table at the low 50s; no FLY or TELEPORT anywhere there, DIG and ESCAPE ROPE work.
+- RAYQUAZA: Lv 80, omniboost, SAFEGUARD and MIST all battle, DRAGON FANG; OUTRAGE, EXTREMESPEED, FLAMETHROWER, SURF. Overtuned on purpose, a "secret boss".
+- FLY to more SEVII places: Claude lists, he says yes or no.
+
+**Checked by Claude:**
+- Running from GROUDON or KYOGRE is not saved today (`FLAG_FOUGHT_*` is only set when worn down or caught, and the Hall of Fame clears it), so each needs a new lasting "met" flag. Already caught or worn down should count.
+- BRENDAN and MAY may still hold their gift (`VAR_*_SCENE` 2, no room); it must move to Four Island with them.
+- Outside the lab every sprite colour slot is taken: BRENDAN shares ZIGZAGOON's, MAY the pink one of the OLD WOMAN and LITTLE GIRL, and the white one is the item ball's and rock's. In the lab BRENDAN clashes with BIRCH (special slot) and needs a copy in another slot; MAY is fine. Suggested: the lab.
+- Emerald's `_CLEAN` floors have no bike puzzle, except 4F: a few cracked tiles drop you to 3F to reach the middle stairs. Those go, and the rocks need a gap to the last stairs.
+- SKY PILLAR's outside map has no dock, and its door to the south leads to a small cave to the sea (`SkyPillar_Entrance`).
+- OUTRAGE's confusion ignores SAFEGUARD (`ENDTURN_THRASH`). FAIRY is immune to OUTRAGE. HAZE clears any boss's boosts. RAYQUAZA has AIR LOCK.
+- Room for the ticket: 57 of 60 key item places used.
+- The map holds 25 FLY icons (`flyIcons`), 20 used. More needs a bigger list.
