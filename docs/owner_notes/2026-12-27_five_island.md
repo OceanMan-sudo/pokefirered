@@ -1,6 +1,6 @@
 # Five Island (27 December 2026)
 
-Status: **all quests built 27 December and played in an emulator; waiting for the owner's test.** Wild tables and trainer teams (except SEBASTIAN) are still FireRed's. The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
+Status: **all quests built, tested and working (owner, 27 December).** He is reworking the new NPCs' lines and moving them in Porymap. Wild tables and trainer teams (except SEBASTIAN) are still FireRed's. The ROCKET WAREHOUSE waits until after Six Island (its second password is in the DOTTED HOLE).
 
 ## Owner's decisions (27 December)
 - **Memorial Pillar:** leaving a LEMONADE on TECTONIX's grave alerts the man, who is thankful and offers to teach TECTONIX's favourite move, **EARTH POWER** (new tutor move). It goes in the Celadon Game Corner prize room once he has taught it.
@@ -51,7 +51,7 @@ Status: **all quests built 27 December and played in an emulator; waiting for th
 - **Belongings:** `data/scripts/lost_cave_quest.inc`. They can be picked up before meeting the owner. NPCs: OLD WOMAN House 2 (3, 3), LITTLE BOY town (9, 8), BALDING MAN Resort (66, 14), assistant POKéMON CENTER (12, 8); each has lost, thanks and later lines. The old woman's and balding man's later lines were made plainer (owner, 27 December).
 - **Opening:** Room 10's OnLoad puts Room 9's doorway at (5, 1). The SILK SCARF ball stands in front of it until taken.
 - **DUSCLOPS:** `FiveIsland_LostCave_Room15` (last in `gMapGroup_SpecialArea`; free to edit in Porymap). The player walks up two squares, it turns, cries and charges. Sprite from the owner's Gen 3 sheet, cell (65, 1032).
-- **EVIOLITE:** item 92 (was `ITEM_05C`), DEFENSE and SP. DEF x1.5 if the species has an entry in `gEvolutionTable` (`CanSpeciesEvolve`, `src/pokemon.c`). Icon drawn by Claude.
+- **EVIOLITE:** item 92 (was `ITEM_05C`), DEFENSE and SP. DEF x1.5 if the species has an entry in `gEvolutionTable` (`CanHolderStillEvolve`, `src/pokemon.c`; while transformed, the real species counts). Icon drawn by Claude.
 - **SEBASTIAN:** `TRAINER_GENTLEMAN_SEBASTIAN` (24, was an unused RS trainer). DELCATTY 54, PELIPPER 54, MIGHTYENA 55, SLOWKING 56 (KING'S ROCK), one FULL RESTORE. Outside at (40, 9) until SELPHY is beaten; then always in her house.
 - **PAINTERS and BIRD BROTHERS:** also hooked into their VS SEEKER rematch scripts, so the quests work after a rematch. Any of the three brothers gives the STICK.
 - **Debug menu:** BATTLE > LEGENDARY > DUSCLOPS brings it back and warps there.
@@ -64,6 +64,13 @@ Status: **all quests built 27 December and played in an emulator; waiting for th
 - **EXPERT MASAO** (11, 27), `TRAINER_EXPERT_MASAO` 35: SHELGON 54, METANG 55, SLAKING 56. Wants to beat the ROCKETS but can't get in.
 - Species and levels are the owner's; names, moves and lines are Claude's.
 - The town's BUG CATCHER (16, 10) makes the same complaint as WENDELL: offered to change his line.
+
+## After the owner's test (27 December)
+- Everything but the EVIOLITE tested by him and working. He finds the new NPCs' dialogue and placement off: **he rewrites the lines and moves them himself in Porymap.** SEBASTIAN inside SELPHY's house must stay at (6, 2): the reward scene walks him from there.
+- The PAINTERS now ask for their colour as soon as their battle ends (`..._EventScript_DaisyBeaten` etc.). Whether their lines should hint at a gift is part of his rewrite.
+- **EVIOLITE checked in an emulator (Claude):** all 386 species (172 boosted, 214 not); the damage formula for all 401 moves with crits, stat stages and screens (4,812 cases, all equal to DEFENSE and SP. DEF x1.5, BLISSEY never boosted); every move used in a real battle with the same luck (251 did damage: 235 reduced by exactly the right amount). Not reduced, as intended: SEISMIC TOSS, DRAGON RAGE, SONIC BOOM, PSYWAVE, SUPER FANG, one-hit KO moves, COUNTER, MIRROR COAT, poison, burn, weather, LEECH SEED. Also right: FUTURE SIGHT, KNOCK OFF, the player as holder.
+- Fixed on the way: a transformed DITTO or MEW was judged by the species it copied.
+- As in the original game's rules: BEAT UP uses the target's base DEFENSE and ignores all items; confusion self-hits do count the holder's item.
 
 ## Open questions
 - Wild tables (45-50, like Ruby Path) and trainer teams: who drafts them?
