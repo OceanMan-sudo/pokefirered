@@ -44,8 +44,10 @@ Not found in the wild in FireRed. Evolve Bayleef.
 | 29 | Body Slam | Normal | Physical | 85 | 100 |
 | Evolve | Petal Dance | Grass | Special | 120 | 100 |
 | 36 | Light Screen | Psychic | Status | — | — |
+| 36 | Dazzle Gleam | Fairy | Special | 80 | 100 |
 | 40 | Giga Drain | Grass | Special | 75 | 100 |
 | 45 | Safeguard | Normal | Status | — | — |
+| 48 | Moonblast | Fairy | Special | 95 | 100 |
 | 53 | Solarbeam | Grass | Special | 120 | 100 |
 | 60 | Leaf Storm | Grass | Special | 140 | 90 |
 
@@ -99,6 +101,6 @@ See the first stage of its family.
 
 - **Type:** Grass → Grass / Fairy
 - **Abilities:** Overgrow → Overgrow or Marvel Scale
-- **Level-up moves:** rebuilt; added Sweet Scent, Aromatherapy, Magical Leaf, Petal Dance, Giga Drain, Leaf Storm
+- **Level-up moves:** rebuilt; added Sweet Scent, Aromatherapy, Magical Leaf, Petal Dance, Dazzle Gleam, Giga Drain, Moonblast, Leaf Storm
 - **TMs and HMs:** added TM15 Fae Voice, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Earth Power, Seed Bomb
