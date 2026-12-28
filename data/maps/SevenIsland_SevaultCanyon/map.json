@@ -309,10 +309,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAY_RUBY",
-      "x": 12,
-      "y": 4,
+      "x": 13,
+      "y": 71,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -340,8 +340,8 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 9,
-      "y": 5,
+      "x": 13,
+      "y": 69,
       "elevation": 3,
       "var": "VAR_MAY_SCENE",
       "var_value": "1",
@@ -349,12 +349,30 @@
     },
     {
       "type": "trigger",
-      "x": 10,
-      "y": 5,
+      "x": 14,
+      "y": 69,
       "elevation": 3,
       "var": "VAR_MAY_SCENE",
       "var_value": "1",
       "script": "SevenIsland_SevaultCanyon_EventScript_MayTrigger2"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 73,
+      "elevation": 3,
+      "var": "VAR_MAY_SCENE",
+      "var_value": "1",
+      "script": "SevenIsland_SevaultCanyon_EventScript_MayTrigger3"
+    },
+    {
+      "type": "trigger",
+      "x": 16,
+      "y": 73,
+      "elevation": 3,
+      "var": "VAR_MAY_SCENE",
+      "var_value": "1",
+      "script": "SevenIsland_SevaultCanyon_EventScript_MayTrigger4"
     }
   ],
   "bg_events": [

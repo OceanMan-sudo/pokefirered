@@ -63,7 +63,7 @@
     {
       "type": "trigger",
       "x": 46,
-      "y": 30,
+      "y": 29,
       "elevation": 3,
       "var": "VAR_BRENDAN_SCENE",
       "var_value": "1",
@@ -72,7 +72,7 @@
     {
       "type": "trigger",
       "x": 47,
-      "y": 30,
+      "y": 29,
       "elevation": 3,
       "var": "VAR_BRENDAN_SCENE",
       "var_value": "1",
@@ -81,7 +81,7 @@
     {
       "type": "trigger",
       "x": 48,
-      "y": 30,
+      "y": 29,
       "elevation": 3,
       "var": "VAR_BRENDAN_SCENE",
       "var_value": "1",
@@ -90,7 +90,7 @@
     {
       "type": "trigger",
       "x": 49,
-      "y": 30,
+      "y": 29,
       "elevation": 3,
       "var": "VAR_BRENDAN_SCENE",
       "var_value": "1",

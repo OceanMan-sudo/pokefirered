@@ -44,6 +44,7 @@ I could not run the game or build the full ROM here, so there may be bugs that o
 | BUG-24 | Low | Confirmed | Bosses rarely switch when walled: their damage estimate comes out four times too high | Fixed, tested 23 December |
 | BUG-25 | High | Confirmed | Viridian Gym stays "locked" with seven badges | Fixed, tested 23 December |
 | BUG-26 | Low | Not reproduced | Player "phased into" the Developer's Office in Pallet Town | Parked: the owner is fine leaving it (25 December) |
+| BUG-27 | Low | Reported by the owner | A POKéMON sent in after a faint gets that turn's end effects at once (BRENDAN and MAY test: MILOTIC's FLAME ORB burned it as it came in) | Open: to be addressed later (owner, 28 December) |
 
 ---
 
@@ -250,3 +251,8 @@ Found by the owner 23 December: seven badges, the old man says the LEADER is bac
 - **Battle AI:** Opponents allow for some of the new abilities, but make few special decisions around the new abilities or moves.
 - **Removed Emerald trainer pictures:** Several Hoenn leader and Elite Four graphics were commented out to make room. Nothing found that still uses them (**Assumption** that this is safe).
 - **Automatic checks on GitHub:** `.github/workflows` came from the original project and checks for an exact copy of the original ROM, so it is expected to fail on a ROM hack (**Assumption**; I did not look at the results).
+
+### BUG-27: End-of-turn effects hit a POKéMON that has just come in
+- **Seen by the owner (28 December):** MAY's MILOTIC was burned by its own FLAME ORB as soon as it was switched in.
+- **Cause (from the code, not reproduced):** Generation 3's order. A fainted POKéMON is replaced during the turn (`HandleFaintedMonActions` after each action, `src/battle_main.c`), and `DoBattlerEndTurnEffects` runs afterwards, so the newcomer gets LEFTOVERS, weather damage, the orbs and so on in the turn it arrives. Later games replace it after the end-of-turn effects.
+- **Options:** a small fix that only makes the orbs skip a POKéMON that came in this turn, or moving replacements to the end of the turn as in later games (a bigger change that touches every battle).

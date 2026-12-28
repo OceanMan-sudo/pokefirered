@@ -1,6 +1,6 @@
 # Seven Island (started 28 December 2026)
 
-Status: **first round built 28 December, waiting for the owner's test.** Still to come: BRENDAN and MAY (he drafts their teams in the morning), then BRAWLY. He sees more being added to this island.
+Status: **trainers (57-59) tested 28 December: "solid" (owner).** All 14 have IVs of 12 in every stat (`.iv = 100`); BRENDAN and MAY 31. BRENDAN and MAY are built ([notes](2026-12-28_hoenn_legends_plan.md)). Still to come: BRAWLY. He sees more being added to this island.
 
 ## Owner's decisions (28 December)
 - **TRAINER TOWER is up in the air** until we work out whether the Battle Frontier is feasible; it may be reworked into a standard Battle Tower. Leave it alone for now. (Build nothing for the Frontier until he directly says to.) The town house's hidden battle room, which only works with e-Reader trainers, is parked with it (Claude).

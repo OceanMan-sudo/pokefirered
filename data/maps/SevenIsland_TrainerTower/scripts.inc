@@ -214,7 +214,6 @@ SevenIsland_TrainerTower_EventScript_Brendan_Movement_FaceDown::
 SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk1::
 	walk_down
 	walk_down
-	walk_down
 	walk_left
 	walk_left
 	walk_in_place_faster_down
@@ -225,11 +224,9 @@ SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back1::
 	walk_right
 	walk_up
 	walk_up
-	walk_up
 	step_end
 
 SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk2::
-	walk_down
 	walk_down
 	walk_down
 	walk_left
@@ -240,11 +237,9 @@ SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back2::
 	walk_right
 	walk_up
 	walk_up
-	walk_up
 	step_end
 
 SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk3::
-	walk_down
 	walk_down
 	walk_down
 	walk_in_place_faster_down
@@ -253,11 +248,9 @@ SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk3::
 SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back3::
 	walk_up
 	walk_up
-	walk_up
 	step_end
 
 SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk4::
-	walk_down
 	walk_down
 	walk_down
 	walk_right
@@ -266,7 +259,6 @@ SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk4::
 
 SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back4::
 	walk_left
-	walk_up
 	walk_up
 	walk_up
 	step_end

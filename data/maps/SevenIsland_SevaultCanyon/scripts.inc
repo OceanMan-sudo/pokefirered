@@ -11,7 +11,7 @@ SevenIsland_SevaultCanyon_EventScript_RouteSign::
 	end
 
 @ MAY (owner, 28 December 2026; docs/owner_notes/2026-12-28_hoenn_legends_plan.md). VAR_MAY_SCENE: 0 not there, 1 waiting, 2 beaten, 3 gave the gift.
-@ Starts from the triggers (VAR_TEMP_3 = which one, 1 or 2) or by talking (VAR_TEMP_3 = 0). VAR_TEMP_1 = the gift's species
+@ Starts from the triggers (VAR_TEMP_3 = which one: 1 and 2 from the north stairs, 3 and 4 from TANOBY RUINS) or by talking (VAR_TEMP_3 = 0). VAR_TEMP_1 = the gift's species
 SevenIsland_SevaultCanyon_EventScript_HideMay::
 	setflag FLAG_TEMP_2
 	return
@@ -22,27 +22,57 @@ SevenIsland_SevaultCanyon_EventScript_MayTrigger1::
 
 SevenIsland_SevaultCanyon_EventScript_MayTrigger2::
 	setvar VAR_TEMP_3, 2
+	goto SevenIsland_SevaultCanyon_EventScript_MaySceneFromTrigger
+
+SevenIsland_SevaultCanyon_EventScript_MayTrigger3::
+	setvar VAR_TEMP_3, 3
+	goto SevenIsland_SevaultCanyon_EventScript_MaySceneFromTrigger
+
+SevenIsland_SevaultCanyon_EventScript_MayTrigger4::
+	setvar VAR_TEMP_3, 4
 SevenIsland_SevaultCanyon_EventScript_MaySceneFromTrigger::
 	lockall
 	setvar VAR_LAST_TALKED, 21
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox SevenIsland_SevaultCanyon_Text_MayAlone
 	closemessage
-	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_FaceLeft
-	waitmovement 0
+	call_if_lt VAR_TEMP_3, 3, SevenIsland_SevaultCanyon_EventScript_MayLooksNorth
+	call_if_ge VAR_TEMP_3, 3, SevenIsland_SevaultCanyon_EventScript_MayLooksEast
 	playse SE_PIN
 	applymovement 21, Common_Movement_ExclamationMark
 	waitmovement 0
 	applymovement 21, Common_Movement_Delay48
 	waitmovement 0
 	playbgm MUS_RSE_ENCOUNTER_MAY, 0
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	waitmovement 0
+	call_if_lt VAR_TEMP_3, 3, SevenIsland_SevaultCanyon_EventScript_MayPlayerFacesSouth
+	call_if_ge VAR_TEMP_3, 3, SevenIsland_SevaultCanyon_EventScript_MayPlayerFacesNorth
 	msgbox SevenIsland_SevaultCanyon_Text_MayNotices
 	closemessage
 	call_if_eq VAR_TEMP_3, 1, SevenIsland_SevaultCanyon_EventScript_MayWalk1
 	call_if_eq VAR_TEMP_3, 2, SevenIsland_SevaultCanyon_EventScript_MayWalk2
+	call_if_eq VAR_TEMP_3, 3, SevenIsland_SevaultCanyon_EventScript_MayWalk3
+	call_if_eq VAR_TEMP_3, 4, SevenIsland_SevaultCanyon_EventScript_MayWalk4
 	goto SevenIsland_SevaultCanyon_EventScript_MayChallenge
+
+SevenIsland_SevaultCanyon_EventScript_MayLooksNorth::
+	applymovement 21, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayLooksEast::
+	applymovement 21, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayPlayerFacesSouth::
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayPlayerFacesNorth::
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	return
 
 SevenIsland_SevaultCanyon_EventScript_MayWalk1::
 	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk1
@@ -51,6 +81,16 @@ SevenIsland_SevaultCanyon_EventScript_MayWalk1::
 
 SevenIsland_SevaultCanyon_EventScript_MayWalk2::
 	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk2
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayWalk3::
+	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk3
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayWalk4::
+	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk4
 	waitmovement 0
 	return
 
@@ -133,6 +173,8 @@ SevenIsland_SevaultCanyon_EventScript_MayFindings::
 	closemessage
 	call_if_eq VAR_TEMP_3, 1, SevenIsland_SevaultCanyon_EventScript_MayBack1
 	call_if_eq VAR_TEMP_3, 2, SevenIsland_SevaultCanyon_EventScript_MayBack2
+	call_if_eq VAR_TEMP_3, 3, SevenIsland_SevaultCanyon_EventScript_MayBack3
+	call_if_eq VAR_TEMP_3, 4, SevenIsland_SevaultCanyon_EventScript_MayBack4
 	releaseall
 	end
 
@@ -143,6 +185,16 @@ SevenIsland_SevaultCanyon_EventScript_MayBack1::
 
 SevenIsland_SevaultCanyon_EventScript_MayBack2::
 	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Back2
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayBack3::
+	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Back3
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayBack4::
+	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Back4
 	waitmovement 0
 	return
 
@@ -170,32 +222,51 @@ SevenIsland_SevaultCanyon_EventScript_MaySpeciesName::
 	bufferspeciesname STR_VAR_1, VAR_TEMP_1
 	return
 
-SevenIsland_SevaultCanyon_EventScript_May_Movement_FaceLeft::
-	walk_in_place_faster_left
-	step_end
-
 SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk1::
-	walk_left
-	walk_left
-	walk_down
-	walk_in_place_faster_left
+	walk_up
 	step_end
 
 SevenIsland_SevaultCanyon_EventScript_May_Movement_Back1::
-	walk_up
-	walk_right
-	walk_right
-	walk_in_place_faster_up
-	step_end
-
-SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk2::
-	walk_left
 	walk_down
 	walk_in_place_faster_left
 	step_end
 
-SevenIsland_SevaultCanyon_EventScript_May_Movement_Back2::
-	walk_up
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk2::
 	walk_right
-	walk_in_place_faster_up
+	walk_up
+	step_end
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Back2::
+	walk_down
+	walk_left
+	walk_in_place_faster_left
+	step_end
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk3::
+	walk_right
+	walk_right
+	walk_down
+	step_end
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Back3::
+	walk_up
+	walk_left
+	walk_left
+	walk_in_place_faster_left
+	step_end
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk4::
+	walk_right
+	walk_right
+	walk_down
+	walk_right
+	walk_in_place_faster_down
+	step_end
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Back4::
+	walk_left
+	walk_up
+	walk_left
+	walk_left
+	walk_in_place_faster_left
 	step_end
