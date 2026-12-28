@@ -32,8 +32,16 @@
 - The clerk offers the HOENN SAFARI from the RAINBOW PASS on; the challenge needs the GIRAFARIG quest too.
 - The owner rewrote the clerk's first-time line and the nephew's opening; the rest is Claude's draft, which he approved, except the LATIOS lines (new, he hasn't commented yet).
 
-### Checked in an emulator (28 December)
-Clerk's three choices, grass in all four areas on both kinds of visit, SUPER ROD, DEXNAV, bookshelf, all of the nephew's scenes, LATIAS (song, IVs, fleeing, caught with a MASTER BALL, returning after a Hall of Fame), an old save's SUICUNE, every LATIOS scene, a LATIOS encounter and its return. Not played: surfing encounters, a real League win.
+### Review of the whole chain (owner asked, 28 December)
+Code read again and played in an emulator. No way found to break or block the chain. **Fixed:**
+- The cry turned the music down and could have left it quiet if a menu was opened meanwhile; it no longer touches the music.
+- The cry could have played after LATIAS or LATIOS had already been met and fled; it checks again first.
+- With a full Bag the nephew said nothing after "I want you to have this" (SOUL DEW, SHINY CHARM); he now says the BAG is full and keeps the prize.
+- Guard: a roaming POKéMON with no HP left always stops roaming.
+
+**Played:** clerk's three choices; grass, surfing and SUPER ROD; last ball thrown on a HOENN visit, running out of steps, then a normal visit; every nephew scene; both roamers met on foot and LATIAS while surfing; fleeing, trapping (SHADOW TAG, MEAN LOOK), knocked out, losing to it, caught; the script that runs after a League win in every state; saving, resetting and continuing (LATIOS unchanged; an old save's SUICUNE removed); POKéDEX AREA, DEXNAV and bookshelf; full Bag; a build from a fresh copy. **Not played:** a real League run, real hardware, LeafGreen.
+
+**Trapping them:** WOBBUFFET has IMMUNITY in this hack, so it can't. WYNAUT (SHADOW TAG, wild in this SAFARI's West area) or a fast MEAN LOOK user such as CROBAT can. ARENA TRAP doesn't work (LEVITATE).
 
 ## What a single save can't get today
 Read from `pokedex/`, every gift, item and trade script and the wonder trade pool on 28 December; not played.

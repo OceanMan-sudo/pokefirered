@@ -148,14 +148,14 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_1:
 # 90 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_8
-# 93 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setflag FLAG_GOT_SHINY_CHARM
 # 94 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	setflag FLAG_GOT_SHINY_CHARM
+# 95 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_HOENN_SAFARI_CHALLENGE, 0
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_13
 FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_12:
-# 97 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_4
+# 98 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_5
 FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_10:
 	return
 
@@ -174,290 +174,294 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_5:
 	return
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_8:
+# 91 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_3
 	return
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_11:
-# 95 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_3
+# 96 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_4
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_10
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_13:
-# 94 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 95 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5
 	goto_if_lt FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_11
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_12
 
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge::
-# 103 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	switch VAR_HOENN_SAFARI_CHALLENGE
 # 104 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	switch VAR_HOENN_SAFARI_CHALLENGE
+# 105 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	case 0, FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_3
-# 111 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 112 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	case 1, FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_4
-# 119 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 120 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	case 2, FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_5
-# 136 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 137 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	case 3, FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_6
-# 138 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 139 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	case 4, FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_7
-# 155 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 156 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	case 5, FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_8
-# 158 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 159 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_8
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1:
 	return
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_3:
-# 105 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_0
 # 106 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_HOENN_SAFARI_CHALLENGE, 1
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_0
 # 107 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	specialvar VAR_RESULT, CountUncaughtHoennSafariSpecies
+	setvar VAR_HOENN_SAFARI_CHALLENGE, 1
 # 108 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	specialvar VAR_RESULT, CountUncaughtHoennSafariSpecies
+# 109 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_10
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_4:
-# 112 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	specialvar VAR_RESULT, CountUncaughtHoennSafariSpecies
 # 113 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	specialvar VAR_RESULT, CountUncaughtHoennSafariSpecies
+# 114 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_12
-# 116 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	buffernumberstring STR_VAR_1, VAR_RESULT
 # 117 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	buffernumberstring STR_VAR_1, VAR_RESULT
+# 118 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_1
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_5:
-# 120 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_0x8004, SPECIES_LATIAS
 # 121 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	specialvar VAR_RESULT, IsSpeciesCaught
+	setvar VAR_0x8004, SPECIES_LATIAS
 # 122 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	specialvar VAR_RESULT, IsSpeciesCaught
+# 123 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_16
-# 128 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	specialvar VAR_RESULT, IsRoamerActive
 # 129 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	specialvar VAR_RESULT, IsRoamerActive
+# 130 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_21
-# 134 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 135 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_4
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_6:
-# 137 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 138 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	call FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_7:
-# 139 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_0x8004, SPECIES_LATIOS
 # 140 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	specialvar VAR_RESULT, IsSpeciesCaught
+	setvar VAR_0x8004, SPECIES_LATIOS
 # 141 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	specialvar VAR_RESULT, IsSpeciesCaught
+# 142 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_19
-# 147 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	specialvar VAR_RESULT, IsRoamerActive
 # 148 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	specialvar VAR_RESULT, IsRoamerActive
+# 149 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_24
-# 153 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 154 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_7
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_8:
-# 156 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 157 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	call FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_10:
-# 109 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 110 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	call FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_12:
-# 114 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 115 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	call FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_16:
-# 123 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_HOENN_SAFARI_CHALLENGE, 3
 # 124 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_2
+	setvar VAR_HOENN_SAFARI_CHALLENGE, 3
 # 125 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_2
+# 126 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	call FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge
 	return
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_19:
-# 142 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_HOENN_SAFARI_CHALLENGE, 5
 # 143 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_5
+	setvar VAR_HOENN_SAFARI_CHALLENGE, 5
 # 144 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_5
+# 145 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	call FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew
 	return
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_21:
-# 130 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_0x8004, SPECIES_LATIAS
 # 131 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	special SetSeenMon
+	setvar VAR_0x8004, SPECIES_LATIAS
 # 132 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	special SetSeenMon
+# 133 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_3
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_24:
-# 149 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_0x8004, SPECIES_LATIOS
 # 150 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	special SetSeenMon
+	setvar VAR_0x8004, SPECIES_LATIOS
 # 151 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	special SetSeenMon
+# 152 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_6
 	goto FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_1
 
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest::
-# 164 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_0
 # 165 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_0x8004, SPECIES_LATIAS
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_0
 # 166 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	special SetSeenMon
+	setvar VAR_0x8004, SPECIES_LATIAS
 # 167 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	showmonpic SPECIES_LATIAS, 10, 3
+	special SetSeenMon
 # 168 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	playmoncry SPECIES_LATIAS, CRY_MODE_NORMAL
+	showmonpic SPECIES_LATIAS, 10, 3
 # 169 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_1
+	playmoncry SPECIES_LATIAS, CRY_MODE_NORMAL
 # 170 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	waitmoncry
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_1
 # 171 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	hidemonpic
+	waitmoncry
 # 172 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_2
+	hidemonpic
 # 173 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	special InitRoamer
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_2
 # 174 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	special InitRoamer
+# 175 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	setvar VAR_HOENN_SAFARI_CHALLENGE, 2
 	return
 
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge::
-# 179 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_0
 # 180 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_0x8004, SPECIES_LATIOS
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_0
 # 181 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	special SetSeenMon
+	setvar VAR_0x8004, SPECIES_LATIOS
 # 182 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	showmonpic SPECIES_LATIOS, 10, 3
+	special SetSeenMon
 # 183 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	playmoncry SPECIES_LATIOS, CRY_MODE_NORMAL
+	showmonpic SPECIES_LATIOS, 10, 3
 # 184 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_1
+	playmoncry SPECIES_LATIOS, CRY_MODE_NORMAL
 # 185 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	waitmoncry
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_1
 # 186 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	hidemonpic
+	waitmoncry
 # 187 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_2
+	hidemonpic
 # 188 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_HOENN_SAFARI_CHALLENGE, 4
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_2
 # 189 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	setvar VAR_HOENN_SAFARI_CHALLENGE, 4
+# 190 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	special InitRoamer
 	return
 
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew::
-# 194 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew_Text_0
 # 195 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	giveitem ITEM_SOUL_DEW
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew_Text_0
 # 196 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	giveitem ITEM_SOUL_DEW
+# 197 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew_2
-# 199 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 201 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	setvar VAR_HOENN_SAFARI_CHALLENGE, 6
-# 200 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 202 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew_Text_1
 	return
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew_2:
+# 198 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_3
 	return
 
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf::
-# 208 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	lockall
-# 209 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_0x8004, 1
 # 210 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	lockall
+# 211 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	setvar VAR_0x8004, 1
+# 212 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5
 	goto_if_ge FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_2
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_1:
-# 224 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 226 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	special SafariDex_PushList
-# 225 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 227 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_0x8004, 2
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_5
-# 228 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 230 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	message FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_Text_2
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_4:
-# 230 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	waitmessage
-# 231 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	dynmultistack 1, 1, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_SAFARI_DEX
 # 232 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	closemessage
+	waitmessage
 # 233 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	dynmultistack 1, 1, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_SAFARI_DEX
+# 234 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	closemessage
+# 235 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	releaseall
 	end
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_2:
-# 211 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	message FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_Text_0
-# 212 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	waitmessage
 # 213 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	dynmultichoice 28, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, Safari_Text_MenuKanto, Safari_Text_MenuHoenn, Safari_Text_MenuExit
+	message FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_Text_0
 # 214 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	waitmessage
+# 215 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	dynmultichoice 28, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, Safari_Text_MenuKanto, Safari_Text_MenuHoenn, Safari_Text_MenuExit
+# 216 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_ne FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_10
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_8:
-# 219 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 221 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	setvar VAR_0x8004, 1
-# 220 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 222 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_13
 	goto FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_1
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_5:
-# 226 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 228 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	message FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_Text_1
 	goto FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_4
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_9:
-# 215 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 217 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	closemessage
-# 216 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 218 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	releaseall
 	end
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_10:
-# 214 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 216 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_ne FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_9
 	goto FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_8
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_13:
-# 221 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 223 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	setvar VAR_0x8004, 2
 	goto FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_1
 
@@ -573,7 +577,13 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_2:
 	.string "Here! I'd like you to have this!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_3:
-# 95 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 91 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+	.string "Oh! Your BAG is full! Make some\n"
+	.string "room and come back. I'll keep it\l"
+	.string "safe for you!$"
+
+FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_4:
+# 96 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "That's a SHINY CHARM! It'll improve\n"
 	.string "your chances of finding POKéMON\l"
 	.string "with unusual colors.\p"
@@ -586,8 +596,8 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_3:
 	.string "Exciting, isn't it? Our catching days\n"
 	.string "are far from over!$"
 
-FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_4:
-# 97 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_5:
+# 98 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "That's a SHINY CHARM! It'll improve\n"
 	.string "your chances of finding POKéMON\l"
 	.string "with unusual colors.\p"
@@ -596,7 +606,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge_Text_4:
 	.string "discovered!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_0:
-# 105 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 106 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Say, have you heard the big news?\n"
 	.string "The SAFARI ZONE's expansion is\l"
 	.string "finished! The HOENN SAFARI is\l"
@@ -617,7 +627,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_0:
 	.string "POKéMON...$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_1:
-# 117 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 118 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "So, how's the HOENN SAFARI treating\n"
 	.string "you? Let's have a look at your\l"
 	.string "POKéDEX...\p"
@@ -627,7 +637,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_1:
 	.string "the ones that make you wait!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_2:
-# 124 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 125 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Wait... Is that... You caught\n"
 	.string "LATIAS!\p"
 	.string "I searched every route in KANTO,\n"
@@ -638,7 +648,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_2:
 	.string "catcher I've ever met!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_3:
-# 132 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 133 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "No, I haven't caught LATIAS yet! I\n"
 	.string "saw a flash of red in the sky, and\l"
 	.string "then it was gone!\p"
@@ -649,7 +659,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_3:
 	.string "still on, {PLAYER}!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_4:
-# 134 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 135 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "What? You battled LATIAS, and it\n"
 	.string "fainted?\p"
 	.string "Don't lose heart! The contest isn't\n"
@@ -661,7 +671,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_4:
 	.string "you've won!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_5:
-# 143 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 144 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "LATIOS! You really did it! LATIAS\n"
 	.string "and LATIOS, together again!\p"
 	.string "When we first met, I asked you to\n"
@@ -672,7 +682,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_5:
 	.string "{PLAYER}.$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_6:
-# 151 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 152 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Any sign of LATIOS? Keep your eyes\n"
 	.string "on the sky, {PLAYER}!\p"
 	.string "It roams the routes of KANTO, just\n"
@@ -682,7 +692,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_6:
 	.string "I'm rooting for you!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_7:
-# 153 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 154 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "LATIOS fainted? Don't worry! It\n"
 	.string "won't leave KANTO without meeting\l"
 	.string "LATIAS.\p"
@@ -692,7 +702,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_7:
 	.string "more!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_8:
-# 158 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 159 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "There isn't a SAFARI in the world\n"
 	.string "that could challenge you now,\l"
 	.string "{PLAYER}!\p"
@@ -701,7 +711,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge_Text_8:
 	.string "the tall grass!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_0:
-# 164 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 165 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "Let's have a look at your\n"
 	.string "POKéDEX...\p"
 	.string "Unbelievable! You've caught every\n"
@@ -718,13 +728,13 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_0:
 	.string "Look! I even have a picture of it!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_1:
-# 169 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 170 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "There, I've shared it with your\n"
 	.string "POKéDEX. Now your POKéDEX and\l"
 	.string "DEXNAV can track where it is!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_2:
-# 172 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 173 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "{PLAYER}, I challenge you to the\n"
 	.string "ultimate catching contest! You\l"
 	.string "against me!\p"
@@ -733,7 +743,7 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest_Text_2:
 	.string "The first one to catch LATIAS wins!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_0:
-# 179 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 180 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "But our hunt isn't over yet! While I\n"
 	.string "was out chasing LATIAS, something\l"
 	.string "else streaked across the sky.\l"
@@ -744,13 +754,13 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_0:
 	.string "ready!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_1:
-# 184 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 185 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "There, I've shared this one with\n"
 	.string "your POKéDEX, too. Your DEXNAV\l"
 	.string "can track it, just like LATIAS!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_2:
-# 187 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 188 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "LATIAS and LATIOS belong together.\n"
 	.string "I think it's come to KANTO to\l"
 	.string "search for LATIAS!\p"
@@ -761,13 +771,13 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge_Text_2:
 	.string "one's all yours!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew_Text_0:
-# 194 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 195 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "I want you to have this. I've been\n"
 	.string "saving it for a TRAINER who could\l"
 	.string "bring those two together!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew_Text_1:
-# 200 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 202 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "That's a SOUL DEW! Let LATIAS or\n"
 	.string "LATIOS hold it, and its SP. ATK\l"
 	.string "and SP. DEF will soar!\p"
@@ -776,13 +786,13 @@ FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew_Text_1:
 	.string "greatest SAFARI of my life!$"
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_Text_0:
-# 211 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 213 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "There are two SAFARI records here.\nWhich one do you want to read?$"
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_Text_1:
-# 226 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 228 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "HOENN SAFARI POKéMON RECORD\nCaught: {STR_VAR_1} of {STR_VAR_2}$"
 
 FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf_Text_2:
-# 228 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
+# 230 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	.string "SAFARI ZONE POKéMON RECORD\nCaught: {STR_VAR_1} of {STR_VAR_2}$"

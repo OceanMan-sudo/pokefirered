@@ -88,6 +88,7 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge {
     msgbox(format("Ah! Let's have a look at your POKéDEX...\pIncredible! You've caught every kind of POKéMON in the SAFARI ZONE!\pAll those hours wandering through the tall grass, all those POKéMON that got away... It was worth it, wasn't it?\pIt's a pleasure to meet someone who appreciates the art of catching POKéMON as much as I do.\pHere! I'd like you to have this!"))
     giveitem(ITEM_SHINY_CHARM)
     if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Oh! Your BAG is full! Make some room and come back. I'll keep it safe for you!", 200))
         return
     }
     setflag(FLAG_GOT_SHINY_CHARM)
@@ -194,6 +195,7 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew {
     msgbox(format("I want you to have this. I've been saving it for a TRAINER who could bring those two together!", 200))
     giveitem(ITEM_SOUL_DEW)
     if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Oh! Your BAG is full! Make some room and come back. I'll keep it safe for you!", 200))
         return
     }
     setvar(VAR_HOENN_SAFARI_CHALLENGE, 6)

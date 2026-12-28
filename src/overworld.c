@@ -1197,8 +1197,10 @@ void UpdateAmbientCry(s16 *state, u16 *delayCounter)
 
     if (sRoamerCryDelay != 0)
     {
-        if (--sRoamerCryDelay == 0)
-            PlayCry_Normal(gSaveBlock1Ptr->roamer.species, 0);
+        // It may have been met and fled in the meantime. No ducking: opening a menu during the cry would
+        // delete the task that turns the music back up
+        if (--sRoamerCryDelay == 0 && IsRoamerAt(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum))
+            PlayCry_NormalNoDucking(gSaveBlock1Ptr->roamer.species, 0, CRY_VOLUME, CRY_PRIORITY_NORMAL);
         return;
     }
 

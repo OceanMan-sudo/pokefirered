@@ -4189,7 +4189,8 @@ static void ReturnFromBattleToOverworld(void)
         {
             UpdateRoamerHPStatus(&gEnemyParty[0]);
             // Not when a move like ROAR ends the battle (the original game's bug, fixed)
-            if (gBattleOutcome == B_OUTCOME_WON || gBattleOutcome == B_OUTCOME_DREW || gBattleOutcome == B_OUTCOME_CAUGHT)
+            if (gBattleOutcome == B_OUTCOME_WON || gBattleOutcome == B_OUTCOME_DREW || gBattleOutcome == B_OUTCOME_CAUGHT
+             || GetMonData(&gEnemyParty[0], MON_DATA_HP) == 0) // never let it roam with no HP
                 SetRoamerInactive();
         }
         m4aSongNumStop(SE_LOW_HEALTH);
