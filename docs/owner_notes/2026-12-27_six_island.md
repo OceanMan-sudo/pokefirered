@@ -21,15 +21,15 @@ Status: **everything tested and working (owner, 28 December).** After that test 
 - **Old man:** some POKéMON evolve when a certain item is used on them, such as METAL COAT on ONIX.
 
 ## Trainers (cut from 29 to 12, owner, 27 December)
-29 battles felt like "a trainer battle rush", and he doesn't want to put much into this island. The 17 are gone from the maps, scripts and VS SEEKER list. Teams, moves (Claude's) and rematches were read back out of the built game; not played.
+**Raised on 28 December to Seven Island's range, 57-59 (owner);** rematches 61-63. Not yet played. 29 battles felt like "a trainer battle rush", and he doesn't want to put much into this island. The 17 are gone from the maps, scripts and VS SEEKER list. Teams, moves (Claude's) and rematches were read back out of the built game; not played.
 
 | Place | Kept, with new teams |
 |---|---|
-| WATER PATH | JUGGLER EDWARD: GRUMPIG 52, KECLEON 53. TWINS MIU & MIA: PLUSLE 52, MINUN 52. HIKER EARL: NOSEPASS 52, HARIYAMA 53 |
-| GREEN PATH | PSYCHIC JACLYN: CHIMECHO 51, MEDICHAM 52, KIRLIA 53 (knows TELEPORT, on purpose) |
-| OUTCAST ISLAND | ROCKET: MIGHTYENA 52, SWALOT 52, SEVIPER 53. SIS AND BRO AVA & GEB: HUNTAIL 53, GOREBYSS 53 |
-| PATTERN BUSH | BUG CATCHER GARRET: HERACROSS 54. YOUNGSTER CORDELL: CACNEA 51, CACTURNE 53. LASS JOANA: NINJASK 52, SHEDINJA 52. RUIN MANIAC LAYTON: TRAPINCH 51, VIBRAVA 53 |
-| RUIN VALLEY | RUIN MANIAC FOSTER: AGGRON 54. RUIN MANIAC LARRY: LUNATONE 52, SOLROCK 52 |
+| WATER PATH | JUGGLER EDWARD: GRUMPIG 57, KECLEON 58. TWINS MIU & MIA: PLUSLE 57, MINUN 57. HIKER EARL: NOSEPASS 57, HARIYAMA 58 |
+| GREEN PATH | PSYCHIC JACLYN: CHIMECHO 57, MEDICHAM 57, KIRLIA 58 (knows TELEPORT, on purpose) |
+| OUTCAST ISLAND | ROCKET: MIGHTYENA 57, SWALOT 57, SEVIPER 58. SIS AND BRO AVA & GEB: HUNTAIL 58, GOREBYSS 58 |
+| PATTERN BUSH | BUG CATCHER GARRET: HERACROSS 59. YOUNGSTER CORDELL: CACNEA 57, CACTURNE 58. LASS JOANA: NINJASK 57, SHEDINJA 57. RUIN MANIAC LAYTON: TRAPINCH 57, VIBRAVA 58 |
+| RUIN VALLEY | RUIN MANIAC FOSTER: AGGRON 59. RUIN MANIAC LARRY: LUNATONE 57, SOLROCK 57 |
 
 - Rematches 4 levels higher once CELIO has the SAPPHIRE, as on Five Island. PATTERN BUSH and the ROCKET have none (FireRed).
 - Cut: ROSE, SAMIR, DENISE, TYLOR, MYMO, NICOLE, BETHANY, ALLISON, JONAH, VANCE, NASH, DALIA, RILEY, MARCY, STANLY, DARYL, HECTOR. Four of their numbers (579, 711, 713, 716) are now rematch teams; the other numbers are free.

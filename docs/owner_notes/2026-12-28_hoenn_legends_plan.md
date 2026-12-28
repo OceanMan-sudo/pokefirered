@@ -103,7 +103,8 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - **Next:** the owner's test; BIRCH's, BRENDAN's and MAY's lines after both catches (drafts above), then RAYQUAZA.
 - **How the emulator tests were done:** `apt-get install binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev libmgba-dev`, agbcc into `tools/agbcc`, then a small C library around libmgba driven from Python: press buttons, call game functions (`FlagSet`, `VarSet`, `CreateMon`) by their address in `pokefirered.elf`, warp with a short script, and save screenshots.
 
-## RAYQUAZA and SKY PILLAR (built 28 December, waiting for the owner's test)
+## RAYQUAZA and SKY PILLAR (built and tested, 28 December)
+**The owner (28 December): "an awesome boss battle"; he is too weak to beat it for now and that is fine. "This works like a charm."** After his test the sea there can't be surfed any more: FireRed's fast water, "The current is much too fast!", as at Four Island.
 Built to his plan and answers (next section), with his edited dialogue.
 
 - **BRENDAN and MAY** go back to BIRCH's lab separately (`FLAG_MET_KYOGRE`, `FLAG_MET_GROUDON`, set just before each battle; an older save's caught or worn-down legend counts, one only run from does not and must be met once more). Whoever still holds the starter gift stays on Seven Island. In the lab: BRENDAN (4, 5), MAY (8, 6).
@@ -115,7 +116,7 @@ Built to his plan and answers (next section), with his edited dialogue.
 - **Claude's own lines, for the owner to check:** "RAYQUAZA has awakened!", "RAYQUAZA flew back into the sky!", "SAFEGUARD and MIST protect RAYQUAZA!", BIRCH's MASTER BALL lines, and the drafts the owner left as they were.
 - **NAVEL ROCK and BIRTH ISLAND** are now in VERMILION's one list, for whoever could already go (before, a separate first menu).
 - Debug menu: LEGENDARY > RAYQUAZA (the summit).
-- **Played in an emulator (28 December):** who stands where at each stage and their lines, the pass and the reward, the ferry list and sailing, the whole climb, FLY and TELEPORT blocked, ESCAPE ROPE from 1F and the summit, wild POKeMON on 1F, 3F and 5F and none on 2F and 4F, the scene, the battle's setup, MIST and SAFEGUARD after nine turns, caught (met at SKY PILLAR), said no to the ball, ran, lost, back after running or the Hall of Fame. The difficulty itself is untested.
+- **Played in an emulator (28 December):** who stands where at each stage and their lines, the pass and the reward, the ferry list and sailing, the whole climb, FLY and TELEPORT blocked, ESCAPE ROPE from 1F and the summit, wild POKeMON on 1F, 3F and 5F and none on 2F and 4F, the scene, the battle's setup, MIST and SAFEGUARD after nine turns, caught (met at SKY PILLAR), said no to the ball, ran, lost, back after running or the Hall of Fame. Also with no balls, with a full party (goes to the PC), and with party and PC full ("The BOX is full."; answer No and it flies off); BIRCH's MASTER BALL after losing, running, wearing it down and catching it.
 
 ## RAYQUAZA and SKY PILLAR: the owner's plan and answers (28 December)
 **What he asked for:**

@@ -42,7 +42,7 @@ def conv(e):
         where[i] = len(out); out.append(TILES[i])
     return 640 + where[i] | (e & 0xC00) | PAL[p] << 12
 
-BEH = {0x60, 0x65, 0x15, 0x21, 0x0C}    # doors, exit mat, sea, sand, mountain: the same numbers in FireRed
+BEH = {0x60, 0x65, 0x11, 0x21, 0x0C}    # doors, exit mat, fast water, sand, mountain: the same numbers in FireRed
 FLOOR = {0x2BD, 0x2BE}                  # the tower's floor: wild POKeMON, on the floors that have a table
 metas, attrs, ids = [], [], {}
 def meta(m):
@@ -50,6 +50,8 @@ def meta(m):
         ids[m] = 640 + len(attrs)
         metas.extend(conv(e) for e in M[m * 8:m * 8 + 8])
         beh = A[m] & 0xFF
+        if beh == 0x15:
+            beh = 0x11              # fast water: no SURF, "The current is much too fast!" (owner, 28 December)
         attrs.append((beh if beh in BEH else 0x08 if m in FLOOR else 0) | (A[m] >> 12) << 29 | (m in FLOOR) << 24)
     return ids[m]
 
