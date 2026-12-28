@@ -539,6 +539,7 @@ static const u8 sSeviiMapsecs[3][30] = {
         MAPSEC_BERRY_FOREST,
         MAPSEC_THREE_ISLE_PATH,
         MAPSEC_EMBER_SPA,
+        MAPSEC_MAGMA_CAVERN,
         MAPSEC_NONE
     }, 
     [REGIONMAP_SEVII45 - 1] =
@@ -589,6 +590,7 @@ static const u8 sSeviiMapsecs[3][30] = {
         MAPSEC_SCUFIB_CHAMBER,
         MAPSEC_RIXY_CHAMBER,
         MAPSEC_VIAPOIS_CHAMBER,
+        MAPSEC_MARINE_CAVERN,
         MAPSEC_NONE
     }
 };
@@ -1033,7 +1035,9 @@ static void InitRegionMapType(void)
     if (gMapHeader.regionMapSectionId >= MAPSECS_SEVII_123)
     {
         // Mapsec is in Sevii Islands, determine which map to use
-        while (region == REGIONMAP_KANTO)
+        // Every new name for a place in the SEVII ISLANDS must be in sSeviiMapsecs. Without the second check, one that
+        // wasn't froze the game (BUG-29). STRANGE CAVE isn't in the list: it is in KANTO, like any other place not found
+        while (region == REGIONMAP_KANTO && j < ARRAY_COUNT(sSeviiMapsecs))
         {
             for (i = 0; sSeviiMapsecs[j][i] != MAPSEC_NONE; i++)
             {
@@ -3228,6 +3232,14 @@ static void GetPlayerPositionOnRegionMap_HandleOverrides(void)
         break;
     case MAPSEC_BIRTH_ISLAND:
         sMapCursor->x = 18;
+        sMapCursor->y = 13;
+        break;
+    case MAPSEC_MARINE_CAVERN: // as ALTERING CAVE
+        sMapCursor->x = 15;
+        sMapCursor->y = 0;
+        break;
+    case MAPSEC_STRANGE_CAVE: // as ROUTE 21's south half
+        sMapCursor->x = 4;
         sMapCursor->y = 13;
         break;
     case MAPSEC_SKY_PILLAR_2: // open sea on the map of Islands 4 and 5
