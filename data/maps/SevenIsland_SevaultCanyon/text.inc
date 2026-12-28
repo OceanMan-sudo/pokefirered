@@ -159,9 +159,7 @@ SevenIsland_SevaultCanyon_Text_MayGift::
     .string "battle could be!\p"
     .string "Oh, I have something for you!\p"
     .string "It's a {STR_VAR_1}. My very first\n"
-    .string "POKéMON was one, too.\p"
-    .string "We've been through so much\n"
-    .string "together!$"
+    .string "POKéMON was one, too.$"
 
 SevenIsland_SevaultCanyon_Text_MayReceivedStarter::
     .string "{PLAYER} received the {STR_VAR_1} from\n"
@@ -172,6 +170,8 @@ SevenIsland_SevaultCanyon_Text_MayStillHasGift::
     .string "now?$"
 
 SevenIsland_SevaultCanyon_Text_MayFindings::
+    .string "My {STR_VAR_2} and I have been\n"
+    .string "through so much together!\p"
     .string "I hope you two have some wonderful\n"
     .string "adventures of your own.\p"
     .string "Now, about my research…\p"

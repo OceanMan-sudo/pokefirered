@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **MAY's line after her gift (28 December, owner):** "My SWAMPERT (SCEPTILE, BLAZIKEN) and I have been through so much together!", in place of "We've been through so much together!" before it.
 - **Map freeze (28 December, owner):** the map opens again in MAGMA CAVERN, MARINE CAVERN and STRANGE CAVE ([BUG-29](BUGS.md)). *Not yet tested by the owner.*
 - **Two Seven Island teams (28 December, owner):** PKMN RANGER MADELINE has RELICANTH (59) instead of MILOTIC, TAMER EVAN has DONPHAN (58) instead of ABSOL; rematches too (63 and 62). *Not yet tested.*
 - **CELIO's RUBY quest (28 December):** waits until BILL's trip is finished, also for a player who beats the Champion first ([BUG-28](BUGS.md)). Checked in an emulator. *Not yet tested by the owner.*
