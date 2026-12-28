@@ -29,7 +29,7 @@
 | Five | LOST CAVE (SELPHY), Meadow, Memorial Pillar, ROCKET WAREHOUSE (finished after Six) | Quests planned: [notes](2026-12-27_five_island.md) |
 | Six | PATTERN BUSH, RUIN VALLEY and the DOTTED HOLE (SAPPHIRE, stolen by GIDEON) | |
 | Seven | SEVAULT CANYON, TANOBY RUINS (UNOWN), TRAINER TOWER | Old SWORDS DANCE tutor needs a role |
-| Any | | House selling the type damage reduction berries: island to be chosen |
+| Any | | House selling the type damage reduction berries: built on Six Island (28 December) |
 
 ## Claude's proposal (not approved)
 - **Levels:** trainers Four 56-57, Five 57-59, Six 58-60, Seven 60-62, ADMINS and GIDEON a little above their grunts; wild 45-55. Fits a level 58-60 team and leads up to STEVEN (67-70).

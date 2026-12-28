@@ -61,3 +61,6 @@ SixIsland_WaterPath_Text_WantedUltimateHorn::
 SixIsland_WaterPath_Text_RouteSign::
     .string "WATER PATH\n"
     .string "Leads to RUIN VALLEY$"
+
+SixIsland_WaterPath_Text_BerryHouseSign::
+    .string "SEVII ISLANDS BERRY HOUSE$"

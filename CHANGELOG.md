@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **SEVII ISLANDS BERRY HOUSE (28 December, owner, [notes](docs/owner_notes/2026-12-27_six_island.md)):** on Six Island's WATER PATH, selling the 18 type damage reduction berries, with ROSELIA beside the lady and two customers; the 67-inch man moved in with the HERACROSS lady. Played in an emulator. *Not yet tested by the owner.*
 - **Six Island rival (27 December, owner, [notes](docs/owner_notes/2026-12-27_six_island.md)):** new lines about HOENN and going home to PALLET. *Not yet tested by the owner.*
 - **Six Island water and ALTERING CAVE (27 December, owner, [notes](docs/owner_notes/2026-12-27_six_island.md)):** HOENN surfing and fishing tables (RELICANTH 5% on the SUPER ROD); ALTERING CAVE holds a different HOENN POKéMON each visit. Cave checked in an emulator. *Not yet tested by the owner.*
 - **Six Island trainers (27 December, owner, [notes](docs/owner_notes/2026-12-27_six_island.md)):** 17 of the 29 removed; the 12 left have HOENN teams (51-54) and rematches 4 levels higher. Read back from the built game. *Not yet tested by the owner.*

@@ -1,6 +1,6 @@
 # Type damage reduction berries
 
-**State: the berries are built (owner approved the swaps, 26 December 2026), not yet tested in a battle by him.** Still open: the house that sells them and whether trainers hold them.
+**State: the berries are built (owner approved the swaps, 26 December 2026), not yet tested in a battle by him.** Sold since 28 December in the [SEVII ISLANDS BERRY HOUSE](2026-12-27_six_island.md) on Six Island. Still open: whether trainers hold them.
 
 ## Owner's decisions (26 December 2026)
 1. The 14 useless berries and the four FIGY copies are replaced (table below).
@@ -28,7 +28,7 @@ Same item numbers, so old berries in a save (bag or held) become the new ones.
 - **Hidden:** YACHE Route 4, CHOPLE Route 25, KEBIA Route 10, SHUCA Route 7, COBA Route 14; all five also in Berry Forest (they come back there) and on Islands 5-7. A spot already picked up in a save stays empty (except the ones that come back).
 - **PICKUP (1% each, last five):** HABAN, COLBUR, BABIRI, CHILAN, ROSELI.
 - **LOSTELLE's thank-you** in Berry Forest: PAYAPA (was IAPAPA; Claude's pick, since she was scared by a HYPNO).
-- **Joyful GAME CORNER prizes:** all 18, in both games (one player since 26 December). OCCA, PASSHO, WACAN, RINDO, TANGA, CHARTI and KASIB come only from there for now.
+- **Joyful GAME CORNER prizes:** all 18, in both games (one player since 26 December). OCCA, PASSHO, WACAN, RINDO, TANGA, CHARTI and KASIB came only from there until the Six Island BERRY HOUSE (28 December), which sells all 18.
 - Vermilion Berry House now sells CHERI, FIGY, ORAN; its girl's line says FIGY BERRY.
 - The unused Battle Tower item list uses FIGY in place of the four copies.
 

@@ -63,3 +63,8 @@ SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort::
     .string "It has spaces for writing in\n"
     .string "records of some kind.$"
 
+SixIsland_WaterPath_House1_Text_MyNeighborMeasuredMe::
+    .string "My height is 67.0 inches on the\n"
+    .string "button.\p"
+    .string "I know it is this precisely because\n"
+    .string "my neighbor measured me.$"

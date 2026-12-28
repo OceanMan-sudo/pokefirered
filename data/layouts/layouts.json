@@ -4788,6 +4788,18 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/SixIsland_DottedHole_RegirockRoom/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_DottedHole_RegirockRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_SIX_ISLAND_BERRY_HOUSE",
+      "name": "SixIsland_BerryHouse_Layout",
+      "width": 15,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_BerryHouse",
+      "border_filepath": "data/layouts/SixIsland_BerryHouse/border.bin",
+      "blockdata_filepath": "data/layouts/SixIsland_BerryHouse/map.bin"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Six Island (started 27 December 2026)
 
-Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and the old man's hint are built, waiting for the owner's test. So are ALTERING CAVE and the water tables. The rival's new lines too.**
+Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and the old man's hint are built, waiting for the owner's test. So are ALTERING CAVE and the water tables. The rival's new lines and the BERRY HOUSE too.**
 
 ## Owner's decisions (27 December)
 - Wild tables and levels below approved. Claude drafts the trainer teams, with a focus on HOENN.
@@ -50,7 +50,12 @@ Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and
 ## Rival in the POKéMON CENTER (approved and built 27 December)
 New lines (`SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHere`): the HOENN POKéMON on these islands, his five minutes as CHAMPION, heading back to PALLET for a while (OAK and DAISY), "So come find me in PALLET sometime." The owner kept that line knowing he isn't there yet: **he must be placed outside his house in PALLET** ([TODO](../../TODO.md)). Same scene and movements.
 
-## Berry house (owner asked, 27 December: this island, another one, or Kanto?)
-Claude's suggestion, waiting for his answer: here, in WATER PATH House 2 (the 67-inch man next to the HERACROSS lady).
+## SEVII ISLANDS BERRY HOUSE (owner, built 28 December)
+- In WATER PATH House 2 (map name kept: `SixIsland_WaterPath_House2`), with its own copy of the Berry House room (`LAYOUT_SIX_ISLAND_BERRY_HOUSE`, free to edit in Porymap). Sign outside at (14, 20).
+- Sells all 18 type damage reduction berries at 500 each. ROSELIA stands beside the lady, like HOPPIP, SKIPLOOM and JUMPLUFF (the owner said ROSERADE, which is Generation 4 and not in the game).
+- SCIENTIST: what the berries do. FISHERMAN: gives his WHISCASH a RINDO BERRY to soften GRASS moves (owner's idea). Lines are Claude's.
+- The 67-inch man moved into the HERACROSS lady's house (8, 4), same line.
+- Both houses now play the island song (they still had Fuchsia's).
+- Sign, shop, ROSELIA and all lines seen in an emulator.
 
 - Also noted: OUTCAST ISLAND's ROCKET (9, 24) leaves with the WAREHOUSE Rockets.

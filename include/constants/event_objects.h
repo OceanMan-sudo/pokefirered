@@ -202,7 +202,9 @@
 
 #define OBJ_EVENT_GFX_REGIROCK 197 // DOTTED HOLE, its own room
 
-#define NUM_OBJ_EVENT_GFX     198
+#define OBJ_EVENT_GFX_ROSELIA 198 // Six Island Berry House
+
+#define NUM_OBJ_EVENT_GFX     199
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

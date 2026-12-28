@@ -509,6 +509,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_REGICE                         0x113D
 #define OBJ_EVENT_PAL_TAG_DUSCLOPS                         0x113E
 #define OBJ_EVENT_PAL_TAG_REGIROCK                         0x113F
+#define OBJ_EVENT_PAL_TAG_ROSELIA                          0x1140
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -575,6 +576,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Regice,                  OBJ_EVENT_PAL_TAG_REGICE},
     {gObjectEventPal_Dusclops,                  OBJ_EVENT_PAL_TAG_DUSCLOPS},
     {gObjectEventPal_Regirock,                  OBJ_EVENT_PAL_TAG_REGIROCK},
+    {gObjectEventPal_Roselia,                   OBJ_EVENT_PAL_TAG_ROSELIA},
     {},
 };
 
@@ -8220,9 +8222,9 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
 
     // Sprites with no reflection: EXEGGCUTE's showed glitched in the Celadon City pond (6 December);
     // KOFFING shares its palette and floats near the Celadon fountain (8 December)
-    // LOTAD, ZIGZAGOON and SKITTY (BIRCH's yard) REGICE (by the ice) DUSCLOPS (LOST CAVE) and REGIROCK (DOTTED HOLE) have no reflection palettes of their own (27 December)
+    // LOTAD, ZIGZAGOON and SKITTY (BIRCH's yard) REGICE (by the ice) DUSCLOPS (LOST CAVE), REGIROCK (DOTTED HOLE) and ROSELIA (Berry House) have no reflection palettes of their own (27 December)
     if (objEvent->graphicsId == OBJ_EVENT_GFX_EXEGGCUTE || objEvent->graphicsId == OBJ_EVENT_GFX_KOFFING
-     || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_REGIROCK))
+     || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_ROSELIA))
     {
         objEvent->hasReflection = 0;
         return;
