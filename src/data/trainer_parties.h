@@ -7939,16 +7939,18 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PlayerMay[] = {DUMMY_TRA
 static const struct TrainerMonNoItemDefaultMoves sParty_PlayerRed[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_PlayerLeaf[] = {DUMMY_TRAINER_MON};
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt42[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt42[] = {
     {
-        .iv = 0,
-        .lvl = 49,
-        .species = SPECIES_HOUNDOUR,
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_MAWILE,
+        .moves = {MOVE_PLAY_ROUGH, MOVE_CRUNCH, MOVE_IRON_HEAD, MOVE_FAKE_TEARS},
     },
     {
-        .iv = 0,
-        .lvl = 49,
-        .species = SPECIES_HOUNDOUR,
+        .iv = 100,
+        .lvl = 53,
+        .species = SPECIES_SABLEYE,
+        .moves = {MOVE_SHADOW_CLAW, MOVE_NIGHT_SLASH, MOVE_POWER_GEM, MOVE_CONFUSE_RAY},
     },
 };
 
@@ -8318,109 +8320,102 @@ static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt46[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt47[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt47[] = {
     {
-        .iv = 0,
-        .lvl = 48,
-        .species = SPECIES_MACHOP,
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_HARIYAMA,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_KNOCK_OFF, MOVE_ROCK_TOMB, MOVE_FAKE_OUT},
     },
     {
-        .iv = 0,
-        .lvl = 48,
-        .species = SPECIES_MACHOP,
-    },
-    {
-        .iv = 0,
-        .lvl = 48,
-        .species = SPECIES_MACHOKE,
+        .iv = 100,
+        .lvl = 53,
+        .species = SPECIES_CRAWDAUNT,
+        .moves = {MOVE_CRABHAMMER, MOVE_NIGHT_SLASH, MOVE_VICE_GRIP, MOVE_PROTECT},
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_TeamRocketGrunt48[] = {
+static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketGrunt48[] = {
     {
-        .iv = 0,
-        .lvl = 49,
-        .species = SPECIES_HYPNO,
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_GRUMPIG,
+        .moves = {MOVE_PSYCHIC, MOVE_POWER_GEM, MOVE_CONFUSE_RAY, MOVE_BOUNCE},
     },
     {
-        .iv = 0,
-        .lvl = 49,
-        .species = SPECIES_HYPNO,
+        .iv = 100,
+        .lvl = 53,
+        .species = SPECIES_SHIFTRY,
+        .moves = {MOVE_RAZOR_LEAF, MOVE_NIGHT_SLASH, MOVE_EXTRASENSORY, MOVE_FAKE_OUT},
     },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketAdmin[] = {
     {
-        .iv = 150,
-        .lvl = 52,
-        .species = SPECIES_MUK,
-        .moves = {MOVE_SLUDGE_BOMB, MOVE_SCREECH, MOVE_MINIMIZE, MOVE_ROCK_TOMB},
-    },
-    {
-        .iv = 150,
+        .iv = 100,
         .lvl = 53,
-        .species = SPECIES_ARBOK,
-        .moves = {MOVE_SLUDGE_BOMB, MOVE_BITE, MOVE_EARTHQUAKE, MOVE_IRON_TAIL},
+        .species = SPECIES_SEVIPER,
+        .moves = {MOVE_POISON_JAB, MOVE_NIGHT_SLASH, MOVE_CRUNCH, MOVE_GLARE},
     },
     {
-        .iv = 150,
+        .iv = 100,
         .lvl = 54,
-        .species = SPECIES_VILEPLUME,
-        .moves = {MOVE_SLUDGE_BOMB, MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_STUN_SPORE},
+        .species = SPECIES_BANETTE,
+        .moves = {MOVE_SHADOW_CLAW, MOVE_FAINT_ATTACK, MOVE_WILL_O_WISP, MOVE_SCREECH},
+    },
+    {
+        .iv = 100,
+        .lvl = 55,
+        .species = SPECIES_CAMERUPT,
+        .moves = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_AMNESIA},
     },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_TeamRocketAdmin2[] = {
     {
-        .iv = 200,
-        .lvl = 53,
-        .species = SPECIES_GOLBAT,
-        .moves = {MOVE_CONFUSE_RAY, MOVE_SLUDGE_BOMB, MOVE_AIR_CUTTER, MOVE_SHADOW_BALL},
-    },
-    {
-        .iv = 200,
+        .iv = 100,
         .lvl = 54,
-        .species = SPECIES_WEEZING,
-        .moves = {MOVE_SLUDGE_BOMB, MOVE_THUNDERBOLT, MOVE_EXPLOSION, MOVE_SHADOW_BALL},
+        .species = SPECIES_SHARPEDO,
+        .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_SLASH, MOVE_TAUNT},
     },
     {
-        .iv = 200,
+        .iv = 100,
         .lvl = 55,
+        .species = SPECIES_ABSOL,
+        .moves = {MOVE_NIGHT_SLASH, MOVE_SLASH, MOVE_AERIAL_ACE, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 100,
+        .lvl = 56,
         .species = SPECIES_HOUNDOOM,
-        .moves = {MOVE_FLAMETHROWER, MOVE_CRUNCH, MOVE_IRON_TAIL, MOVE_SHADOW_BALL},
+        .moves = {MOVE_FLAMETHROWER, MOVE_DARK_PULSE, MOVE_SLUDGE_BOMB, MOVE_WILL_O_WISP},
     },
 };
 
 static const struct TrainerMonNoItemCustomMoves sParty_ScientistGideon[] = {
     {
-        .iv = 0,
-        .lvl = 46,
-        .species = SPECIES_VOLTORB,
-        .moves = {MOVE_SWIFT, MOVE_SCREECH, MOVE_SPARK, MOVE_SONIC_BOOM},
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_CASTFORM,
+        .moves = {MOVE_WEATHER_BALL, MOVE_SUNNY_DAY, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT},
     },
     {
-        .iv = 0,
-        .lvl = 46,
-        .species = SPECIES_ELECTRODE,
-        .moves = {MOVE_SPARK, MOVE_SONIC_BOOM, MOVE_SCREECH, MOVE_CHARGE},
+        .iv = 100,
+        .lvl = 53,
+        .species = SPECIES_MANECTRIC,
+        .moves = {MOVE_THUNDERBOLT, MOVE_BITE, MOVE_THUNDER_WAVE, MOVE_QUICK_ATTACK},
     },
     {
-        .iv = 0,
-        .lvl = 46,
-        .species = SPECIES_MAGNEMITE,
-        .moves = {MOVE_SCREECH, MOVE_SWIFT, MOVE_SPARK, MOVE_THUNDER_WAVE},
+        .iv = 100,
+        .lvl = 53,
+        .species = SPECIES_METANG,
+        .moves = {MOVE_METEOR_MASH, MOVE_PSYCHIC, MOVE_PURSUIT, MOVE_IRON_DEFENSE},
     },
     {
-        .iv = 0,
-        .lvl = 46,
-        .species = SPECIES_MAGNETON,
-        .moves = {MOVE_TRI_ATTACK, MOVE_SPARK, MOVE_THUNDER_WAVE, MOVE_SONIC_BOOM},
-    },
-    {
-        .iv = 0,
-        .lvl = 46,
-        .species = SPECIES_PORYGON,
-        .moves = {MOVE_TRI_ATTACK, MOVE_CONVERSION, MOVE_RECOVER, MOVE_PSYBEAM},
+        .iv = 100,
+        .lvl = 54,
+        .species = SPECIES_PORYGON2,
+        .moves = {MOVE_TRI_ATTACK, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_THUNDER_WAVE},
     },
 };
 

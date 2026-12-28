@@ -22,6 +22,8 @@ These are the owner's standing instructions.
 12. **Every new tutor move also goes in the Celadon Game Corner prize room** (right cashier, unlocked once its own tutor has taught it), unless that causes a problem; say so if it does (owner, 20 December). Script: `data/maps/CeladonCity_GameCorner_PrizeRoom/scripts.inc`.
 13. **When a trainer's team changes, update their VS SEEKER rematch teams to match** in the same change (the same swaps, at each rematch's levels), post-game rematches included. Rematch entries are in `src/vs_seeker.c`; many trainers reuse their first team, so check whether they have their own (owner, 20 December).
 
+14. **When reviewing an area's items, replace only what really needs it, and don't hand out PP MAXES freely** (owner, 28 December).
+
 ### Starting and finishing work
 
 - **At the start of a chat:** get the latest `claude-edits`, then read [STATUS.md](STATUS.md). Read other files when the task calls for them.

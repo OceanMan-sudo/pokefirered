@@ -665,8 +665,8 @@ FiveIsland_RocketWarehouse_EventScript_ItemPPUp::
 	finditem ITEM_PP_UP
 	end
 
-FiveIsland_RocketWarehouse_EventScript_ItemPearl::
-	finditem ITEM_PEARL
+FiveIsland_RocketWarehouse_EventScript_ItemMaxRevive::
+	finditem ITEM_MAX_REVIVE
 	end
 
 FiveIsland_RocketWarehouse_EventScript_ItemUpGrade::
