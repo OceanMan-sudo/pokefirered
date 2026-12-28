@@ -243,16 +243,11 @@ OneIsland_PokemonCenter_1F_EventScript_BillFact2::
 	release
 	end
 
+@ Until the player leaves the POKéMON CENTER; after that CelioBirchLooking says it (VAR 7)
 OneIsland_PokemonCenter_1F_EventScript_CelioJustGivenSapphire::
-	msgbox OneIsland_PokemonCenter_1F_Text_WishYouBestOfLuck
-	call_if_eq VAR_BRENDAN_SCENE, 0, OneIsland_PokemonCenter_1F_EventScript_CelioBirchToo
+	msgbox OneIsland_PokemonCenter_1F_Text_CelioBirchReminder
 	release
 	end
-
-@ Before the player has left the POKéMON CENTER; afterwards CelioBirchLooking says it
-OneIsland_PokemonCenter_1F_EventScript_CelioBirchToo::
-	msgbox OneIsland_PokemonCenter_1F_Text_CelioBirchToo
-	return
 
 OneIsland_PokemonCenter_1F_EventScript_GiveCelioSapphire::
 	textcolor NPC_TEXT_COLOR_NEUTRAL
@@ -285,6 +280,8 @@ OneIsland_PokemonCenter_1F_EventScript_GiveCelioSapphire::
 	applymovement LOCALID_CELIO, Common_Movement_FacePlayer
 	waitmovement 0
 	msgbox OneIsland_PokemonCenter_1F_Text_ManagedToLinkWithHoennThankYou
+	msgbox OneIsland_PokemonCenter_1F_Text_WishYouBestOfLuck
+	msgbox OneIsland_PokemonCenter_1F_Text_CelioBirchToo
 	special SetPostgameFlags
 	setflag FLAG_SYS_CAN_LINK_WITH_RS
 	setflag FLAG_HIDE_CERULEAN_CAVE_GUARD
