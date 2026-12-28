@@ -103,7 +103,7 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - **Next:** the owner's test; BIRCH's, BRENDAN's and MAY's lines after both catches (drafts above), then RAYQUAZA.
 - **How the emulator tests were done:** `apt-get install binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev libmgba-dev`, agbcc into `tools/agbcc`, then a small C library around libmgba driven from Python: press buttons, call game functions (`FlagSet`, `VarSet`, `CreateMon`) by their address in `pokefirered.elf`, warp with a short script, and save screenshots.
 
-## RAYQUAZA and SKY PILLAR (owner's plan, 28 December; nothing built, waiting for his answers)
+## RAYQUAZA and SKY PILLAR (owner's plan and answers, 28 December; nothing built yet)
 **What he asked for:**
 - After KYOGRE and/or GROUDON are met, BRENDAN and MAY leave Seven Island for BIRCH's lab on Four Island (outside if it causes no graphical problems), with lines for each stage: one legend met and the other assistant still needing help; both met, BIRCH is looking for the player; a fearsome encounter at SKY PILLAR; RAYQUAZA met, before BIRCH is told; and after the quest.
 - After both are met in any way (ran, worn down, caught), BIRCH gives a ticket to SKY PILLAR, usable at every ferry. The ferry menu becomes one scrolling list instead of "MORE". The sailor waits outside SKY PILLAR and sails anywhere.
@@ -120,3 +120,11 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - OUTRAGE's confusion ignores SAFEGUARD (`ENDTURN_THRASH`). FAIRY is immune to OUTRAGE. HAZE clears any boss's boosts. RAYQUAZA has AIR LOCK.
 - Room for the ticket: 57 of 60 key item places used.
 - The map holds 25 FLY icons (`flyIcons`), 20 used. More needs a bigger list.
+
+**The owner's answers (28 December):**
+- BRENDAN goes back after KYOGRE is met, MAY after GROUDON, separately. Anyone who still holds the starter gift stays on Seven Island, and BIRCH's ticket (so the RAYQUAZA event) waits until both are back.
+- In the lab, as long as BRENDAN doesn't look different: he won't, the copy keeps his picture and colours and only uses another colour slot.
+- OUTRAGE still confuses RAYQUAZA. The summit scene is approved: coiled asleep, wakes, roars with the screen shaking as in Emerald, then attacks instead of flying off. It returns after each Hall of Fame until caught.
+- DIG and ESCAPE ROPE lead to the sailor, from the summit too. The ticket is called SKY PASS.
+- More FLY spots are skipped: the icons are limited and he may need them later.
+- Next: he edits the draft lines for BIRCH, BRENDAN and MAY (given in chat), then everything is built.
