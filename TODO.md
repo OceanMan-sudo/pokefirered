@@ -223,7 +223,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Four Island | Rocket Lv 55 and all wild tables in 27 December, to test; the old Body Slam tutor teaches Iron Head for a WALREIN (27 December); Day Care replaced by BIRCH's lab 27 December | ☐ | ☐ | ☐ |
 | Five Island | Quests tested; trainers (50-56), wild tables (45-51) and items built and tested 27 December; ROCKET WAREHOUSE teams (57-61), police, music and REGISTEEL built 28 December, his fixes in, tested 28 December | ☐ | ☐ | ☐ |
 | Six Island | Grass tables (46–51), 12 trainers (17 cut, Lv 51–54), REGIROCK, the HERACROSS prizes, ALTERING CAVE and water tables built 27 December, tested 28 December, the rival's new lines and the BERRY HOUSE (28 December) ([notes](docs/owner_notes/2026-12-27_six_island.md)) | ✅ | ✅ | ✅ |
-| Seven Island | 14 trainers (52-54, 4 cut), wild tables (46-51) and the Superpower tutor built 28 December, to test; BRENDAN and MAY's battles and BRAWLY to come ([notes](docs/owner_notes/2026-12-28_seven_island.md)) | ☐ | ☐ | ☐ |
+| Seven Island | 14 trainers (52-54, 4 cut), wild tables (46-51) and the Superpower tutor built 28 December, to test; BRENDAN and MAY built 28 December, to test ([notes](docs/owner_notes/2026-12-28_hoenn_legends_plan.md)); BRAWLY to come ([notes](docs/owner_notes/2026-12-28_seven_island.md)) | ☐ | ☐ | ☐ |
 | Trainer Tower | On hold until the Battle Frontier question is settled; may become a standard Battle Tower (owner, 28 December). No trainers or wild Pokémon | ☐ | — | — |
 | Navel Rock and Birth Island | No trainers or wild Pokémon; LUGIA and HO-OH: MYSTIC TICKET from the Route 5 card shop; DEOXYS: AURORATICKET from STEVEN | ☐ | — | — |
 

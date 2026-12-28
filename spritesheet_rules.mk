@@ -241,6 +241,9 @@ $(OBJEVENTGFXDIR)/people/steven.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/brendan_emerald.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/may_ruby.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/legends_collector.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 

@@ -994,6 +994,9 @@ SECTIONS {
         sound/songs/midi/mus_rse_mt_pyre.o(.rodata);
         sound/songs/midi/mus_rse_sealed_chamber.o(.rodata);
         sound/songs/midi/mus_rse_aqua_magma_hideout.o(.rodata);
+        sound/songs/midi/mus_rse_vs_rival.o(.rodata);
+        sound/songs/midi/mus_rse_encounter_brendan.o(.rodata);
+        sound/songs/midi/mus_rse_encounter_may.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 

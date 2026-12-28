@@ -3,6 +3,7 @@ SevenIsland_TrainerTower_MapScripts::
 	.byte 0
 
 SevenIsland_TrainerTower_OnTransition::
+	call_if_eq VAR_BRENDAN_SCENE, 0, SevenIsland_TrainerTower_EventScript_HideBrendan
 	setvar VAR_MAP_SCENE_TRAINER_TOWER, 0
 	end
 
@@ -13,3 +14,203 @@ SevenIsland_TrainerTower_EventScript_TrainerTowerSign::
 SevenIsland_TrainerTower_EventScript_TrainerTowerAheadSign::
 	msgbox SevenIsland_TrainerTower_Text_TrainerTowerAhead, MSGBOX_SIGN
 	end
+
+@ BRENDAN (owner, 28 December 2026; docs/owner_notes/2026-12-28_hoenn_legends_plan.md). VAR_BRENDAN_SCENE: 0 not there, 1 waiting, 2 beaten, 3 gave the gift.
+@ Starts from the triggers (VAR_TEMP_3 = which one, 1 or 2) or by talking (VAR_TEMP_3 = 0). VAR_TEMP_1 = the gift's species
+SevenIsland_TrainerTower_EventScript_HideBrendan::
+	setflag FLAG_TEMP_2
+	return
+
+SevenIsland_TrainerTower_EventScript_BrendanTrigger1::
+	setvar VAR_TEMP_3, 1
+	goto SevenIsland_TrainerTower_EventScript_BrendanSceneFromTrigger
+
+SevenIsland_TrainerTower_EventScript_BrendanTrigger2::
+	setvar VAR_TEMP_3, 2
+SevenIsland_TrainerTower_EventScript_BrendanSceneFromTrigger::
+	lockall
+	setvar VAR_LAST_TALKED, 2
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox SevenIsland_TrainerTower_Text_BrendanAlone
+	closemessage
+	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_FaceDown
+	waitmovement 0
+	playse SE_PIN
+	applymovement 2, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement 2, Common_Movement_Delay48
+	waitmovement 0
+	playbgm MUS_RSE_ENCOUNTER_BRENDAN, 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox SevenIsland_TrainerTower_Text_BrendanNotices
+	closemessage
+	call_if_eq VAR_TEMP_3, 1, SevenIsland_TrainerTower_EventScript_BrendanWalk1
+	call_if_eq VAR_TEMP_3, 2, SevenIsland_TrainerTower_EventScript_BrendanWalk2
+	goto SevenIsland_TrainerTower_EventScript_BrendanChallenge
+
+SevenIsland_TrainerTower_EventScript_BrendanWalk1::
+	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk1
+	waitmovement 0
+	return
+
+SevenIsland_TrainerTower_EventScript_BrendanWalk2::
+	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk2
+	waitmovement 0
+	return
+
+SevenIsland_TrainerTower_EventScript_Brendan::
+	goto_if_eq VAR_BRENDAN_SCENE, 3, SevenIsland_TrainerTower_EventScript_BrendanAgain
+	lock
+	setvar VAR_TEMP_3, 0
+	goto_if_eq VAR_BRENDAN_SCENE, 2, SevenIsland_TrainerTower_EventScript_BrendanStillHasGift
+	msgbox SevenIsland_TrainerTower_Text_BrendanAlone
+	closemessage
+	faceplayer
+	playse SE_PIN
+	applymovement 2, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement 2, Common_Movement_Delay48
+	waitmovement 0
+	playbgm MUS_RSE_ENCOUNTER_BRENDAN, 0
+	msgbox SevenIsland_TrainerTower_Text_BrendanNotices
+SevenIsland_TrainerTower_EventScript_BrendanChallenge::
+	msgbox SevenIsland_TrainerTower_Text_BrendanChallenge
+	closemessage
+	goto_if_eq VAR_BIRCH_STARTER, 3, SevenIsland_TrainerTower_EventScript_BrendanBattle2
+	goto_if_eq VAR_BIRCH_STARTER, 4, SevenIsland_TrainerTower_EventScript_BrendanBattle3
+	trainerbattle_no_intro TRAINER_BRENDAN, SevenIsland_TrainerTower_Text_BrendanDefeat
+	goto SevenIsland_TrainerTower_EventScript_BrendanBeaten
+
+SevenIsland_TrainerTower_EventScript_BrendanBattle2::
+	trainerbattle_no_intro TRAINER_BRENDAN_2, SevenIsland_TrainerTower_Text_BrendanDefeat
+	goto SevenIsland_TrainerTower_EventScript_BrendanBeaten
+
+SevenIsland_TrainerTower_EventScript_BrendanBattle3::
+	trainerbattle_no_intro TRAINER_BRENDAN_3, SevenIsland_TrainerTower_Text_BrendanDefeat
+SevenIsland_TrainerTower_EventScript_BrendanBeaten::
+	setvar VAR_BRENDAN_SCENE, 2
+	textcolor NPC_TEXT_COLOR_MALE
+	call SevenIsland_TrainerTower_EventScript_BrendanSetSpecies
+	msgbox SevenIsland_TrainerTower_Text_BrendanGift
+	goto SevenIsland_TrainerTower_EventScript_BrendanGive
+
+@ No room last time
+SevenIsland_TrainerTower_EventScript_BrendanStillHasGift::
+	faceplayer
+	call SevenIsland_TrainerTower_EventScript_BrendanSetSpecies
+	msgbox SevenIsland_TrainerTower_Text_BrendanStillHasGift
+SevenIsland_TrainerTower_EventScript_BrendanGive::
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	givemon VAR_TEMP_1, 5
+	goto_if_eq VAR_RESULT, 0, SevenIsland_TrainerTower_EventScript_BrendanToParty
+	goto_if_eq VAR_RESULT, 1, SevenIsland_TrainerTower_EventScript_BrendanToPC
+	goto EventScript_NoMoreRoomForPokemon
+
+SevenIsland_TrainerTower_EventScript_BrendanToParty::
+	call SevenIsland_TrainerTower_EventScript_BrendanReceive
+	goto_if_eq VAR_RESULT, NO, SevenIsland_TrainerTower_EventScript_BrendanFindings
+	call EventScript_GetGiftMonPartySlot
+	call EventScript_ChangePokemonNickname
+	goto SevenIsland_TrainerTower_EventScript_BrendanFindings
+
+SevenIsland_TrainerTower_EventScript_BrendanToPC::
+	call SevenIsland_TrainerTower_EventScript_BrendanReceive
+	call_if_eq VAR_RESULT, YES, EventScript_NameReceivedBoxMon
+	call EventScript_TransferredToPC @ names the species in VAR_TEMP_1
+	goto SevenIsland_TrainerTower_EventScript_BrendanFindings
+
+SevenIsland_TrainerTower_EventScript_BrendanReceive::
+	setvar VAR_BRENDAN_SCENE, 3
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	message SevenIsland_TrainerTower_Text_BrendanReceivedStarter
+	waitmessage
+	playfanfare MUS_OBTAIN_KEY_ITEM
+	waitfanfare
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	return
+
+SevenIsland_TrainerTower_EventScript_BrendanFindings::
+	textcolor NPC_TEXT_COLOR_MALE
+	call SevenIsland_TrainerTower_EventScript_BrendanSetSpecies
+	msgbox SevenIsland_TrainerTower_Text_BrendanFindings
+	closemessage
+	call_if_eq VAR_TEMP_3, 1, SevenIsland_TrainerTower_EventScript_BrendanBack1
+	call_if_eq VAR_TEMP_3, 2, SevenIsland_TrainerTower_EventScript_BrendanBack2
+	releaseall
+	end
+
+SevenIsland_TrainerTower_EventScript_BrendanBack1::
+	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back1
+	waitmovement 0
+	return
+
+SevenIsland_TrainerTower_EventScript_BrendanBack2::
+	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back2
+	waitmovement 0
+	return
+
+SevenIsland_TrainerTower_EventScript_BrendanAgain::
+	msgbox SevenIsland_TrainerTower_Text_BrendanAgain, MSGBOX_NPC
+	end
+
+@ STR_VAR_1 the gift, STR_VAR_2 its final stage
+SevenIsland_TrainerTower_EventScript_BrendanSetSpecies::
+	goto_if_eq VAR_BIRCH_STARTER, 3, SevenIsland_TrainerTower_EventScript_BrendanSpecies2
+	goto_if_eq VAR_BIRCH_STARTER, 4, SevenIsland_TrainerTower_EventScript_BrendanSpecies3
+	setvar VAR_TEMP_1, SPECIES_TORCHIC
+	bufferspeciesname STR_VAR_2, SPECIES_BLAZIKEN
+	goto SevenIsland_TrainerTower_EventScript_BrendanSpeciesName
+
+SevenIsland_TrainerTower_EventScript_BrendanSpecies2::
+	setvar VAR_TEMP_1, SPECIES_MUDKIP
+	bufferspeciesname STR_VAR_2, SPECIES_SWAMPERT
+	goto SevenIsland_TrainerTower_EventScript_BrendanSpeciesName
+
+SevenIsland_TrainerTower_EventScript_BrendanSpecies3::
+	setvar VAR_TEMP_1, SPECIES_TREECKO
+	bufferspeciesname STR_VAR_2, SPECIES_SCEPTILE
+SevenIsland_TrainerTower_EventScript_BrendanSpeciesName::
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	return
+
+SevenIsland_TrainerTower_EventScript_Brendan_Movement_FaceDown::
+	walk_in_place_faster_down
+	step_end
+
+SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk1::
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	step_end
+
+SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back1::
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_up
+	walk_in_place_faster_left
+	step_end
+
+SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk2::
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	step_end
+
+SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back2::
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_in_place_faster_left
+	step_end

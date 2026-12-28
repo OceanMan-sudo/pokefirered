@@ -133,6 +133,27 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanEmerald = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// MAY in her Ruby and Sapphire colours (28 December 2026): own palette in the shared pink slot, so nothing pink may share a map with her.
+// RS_MAY below stays as it is, because link play uses it
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayRuby = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_MAY_RUBY,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_MayRuby,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RSMay = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_NPC_WHITE,

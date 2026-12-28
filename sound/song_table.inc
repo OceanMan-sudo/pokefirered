@@ -357,6 +357,9 @@ gSongTable::
 	song mus_rse_mt_pyre, 0, 0
 	song mus_rse_sealed_chamber, 0, 0
 	song mus_rse_aqua_magma_hideout, 0, 0
+	song mus_rse_vs_rival, 0, 0
+	song mus_rse_encounter_brendan, 0, 0
+	song mus_rse_encounter_may, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

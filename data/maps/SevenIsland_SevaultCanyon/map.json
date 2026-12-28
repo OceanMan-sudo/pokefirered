@@ -305,6 +305,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SevenIsland_SevaultCanyon_EventScript_BlackBelt",
       "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_MAY_RUBY",
+      "x": 12,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SevenIsland_SevaultCanyon_EventScript_May",
+      "flag": "FLAG_TEMP_2"
     }
   ],
   "warp_events": [
@@ -324,7 +338,24 @@
     }
   ],
   "coord_events": [
-
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 5,
+      "elevation": 3,
+      "var": "VAR_MAY_SCENE",
+      "var_value": "1",
+      "script": "SevenIsland_SevaultCanyon_EventScript_MayTrigger1"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 5,
+      "elevation": 3,
+      "var": "VAR_MAY_SCENE",
+      "var_value": "1",
+      "script": "SevenIsland_SevaultCanyon_EventScript_MayTrigger2"
+    }
   ],
   "bg_events": [
     {

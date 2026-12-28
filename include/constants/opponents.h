@@ -61,12 +61,12 @@
 #define TRAINER_BOARDER_F                         56
 #define TRAINER_PAINTER_CELINA_2                   57 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_COLLECTOR)
 #define TRAINER_WALLY                             58
-#define TRAINER_BRENDAN                           59
-#define TRAINER_BRENDAN_2                         60
-#define TRAINER_BRENDAN_3                         61
-#define TRAINER_MAY                               62
-#define TRAINER_MAY_2                             63
-#define TRAINER_MAY_3                             64
+#define TRAINER_BRENDAN                           59 // Seven Island, when BIRCH gave you TREECKO: has BLAZIKEN
+#define TRAINER_BRENDAN_2                         60 // Seven Island, when BIRCH gave you TORCHIC: has SWAMPERT
+#define TRAINER_BRENDAN_3                         61 // Seven Island, when BIRCH gave you MUDKIP: has SCEPTILE
+#define TRAINER_MAY                               62 // Seven Island, when BIRCH gave you TREECKO: has SWAMPERT
+#define TRAINER_MAY_2                             63 // Seven Island, when BIRCH gave you TORCHIC: has SCEPTILE
+#define TRAINER_MAY_3                             64 // Seven Island, when BIRCH gave you MUDKIP: has BLAZIKEN
 #define TRAINER_RS_PKMN_BREEDER_M                 65
 #define TRAINER_RS_PKMN_BREEDER_F                 66
 #define TRAINER_RS_PKMN_RANGER_M                  67

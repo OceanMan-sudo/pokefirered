@@ -207,8 +207,8 @@
 #define VAR_MT_EMBER_MOLTRES_HEAT  0x4099  // was VAR_0x4099: Mt. Ember summit, the scorching-air scene on reaching MOLTRES has played (0-1)
 #define VAR_DEOXYS_FORM            0x409A // was VAR_0x409A: DEOXYS_FORM_* of every DEOXYS in this save (STEVEN changes it)
 #define VAR_BIRCH_STARTER          0x409B // was VAR_0x409B: 0 not offered, 1 offered, 2 TREECKO, 3 TORCHIC, 4 MUDKIP (sets BRENDAN and MAY's teams later)
-#define VAR_0x409C                 0x409C
-#define VAR_0x409D                 0x409D
+#define VAR_BRENDAN_SCENE          0x409C // was VAR_0x409C: BRENDAN on Seven Island: 0 not there, 1 waiting (sent by BIRCH), 2 beaten, 3 gave his gift
+#define VAR_MAY_SCENE              0x409D // was VAR_0x409D: MAY on Seven Island, same values
 #define VAR_0x409E                 0x409E
 #define VAR_0x409F                 0x409F
 #define VAR_0x40A0                 0x40A0

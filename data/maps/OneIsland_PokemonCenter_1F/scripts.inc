@@ -216,12 +216,18 @@ OneIsland_PokemonCenter_1F_EventScript_Celio::
 	end
 
 OneIsland_PokemonCenter_1F_EventScript_CelioGiveBillFact::
+	goto_if_eq VAR_BRENDAN_SCENE, 0, OneIsland_PokemonCenter_1F_EventScript_CelioBirchLooking @ until BIRCH has talked about BRENDAN and MAY
 	msgbox OneIsland_PokemonCenter_1F_Text_CelioHearingRumorsAboutYou
 	random 3
 	goto_if_eq VAR_RESULT, 0, OneIsland_PokemonCenter_1F_EventScript_BillFact1
 	goto_if_eq VAR_RESULT, 1, OneIsland_PokemonCenter_1F_EventScript_BillFact2
 	famechecker FAMECHECKER_BILL, 5
 	msgbox OneIsland_PokemonCenter_1F_Text_BillCantStomachMilk
+	release
+	end
+
+OneIsland_PokemonCenter_1F_EventScript_CelioBirchLooking::
+	msgbox OneIsland_PokemonCenter_1F_Text_CelioBirchLooking
 	release
 	end
 

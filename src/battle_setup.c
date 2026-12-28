@@ -1019,6 +1019,10 @@ void PlayTrainerEncounterMusic(void)
 {
     u16 music;
 
+    // BRENDAN's and MAY's scenes already play their own themes (Seven Island, 28 December 2026)
+    if (gTrainerBattleOpponent_A >= TRAINER_BRENDAN && gTrainerBattleOpponent_A <= TRAINER_MAY_3)
+        return;
+
     if (!QL_IS_PLAYBACK_STATE
      && sTrainerBattleMode != TRAINER_BATTLE_CONTINUE_SCRIPT_NO_MUSIC
      && sTrainerBattleMode != TRAINER_BATTLE_CONTINUE_SCRIPT_DOUBLE_NO_MUSIC)

@@ -60,6 +60,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cassidy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CassidyPinkSlot;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_JessieGreenSlot;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanEmerald;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayRuby;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ProfBirch;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lotad;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Zigzagoon;
@@ -401,4 +402,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_REGIROCK]                  = &gObjectEventGraphicsInfo_Regirock,
     [OBJ_EVENT_GFX_ROSELIA]                  = &gObjectEventGraphicsInfo_Roselia,
     [OBJ_EVENT_GFX_REGISTEEL]                  = &gObjectEventGraphicsInfo_Registeel,
+    [OBJ_EVENT_GFX_MAY_RUBY]                = &gObjectEventGraphicsInfo_MayRuby,
 };

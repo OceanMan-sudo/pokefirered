@@ -343,7 +343,7 @@ OTHER.setdefault("PONYTA", set()).add("Gift: Route 18 gatehouse, level 30, shiny
 for sp, starter in (("CYNDAQUIL", "BULBASAUR"), ("CHIKORITA", "SQUIRTLE"), ("TOTODILE", "CHARMANDER")):
     OTHER.setdefault(sp, set()).add("Gift: Silph Co. 4F, level 5, if you chose %s (for saving the building)" % SPECIES_NAMES.get(starter, starter.title()))
 for sp in ("TREECKO", "TORCHIC", "MUDKIP"):
-    OTHER[sp] = {"Gift: PROF. BIRCH's lab on Four Island, level 5 (choose one of the three)"}
+    OTHER[sp] = {"Gift: PROF. BIRCH's lab on Four Island, level 5 (choose one of the three)", "Gift: Seven Island, level 5, from BRENDAN (beach north of town) or MAY (SEVAULT CANYON) for beating them, if it is not the one you chose from BIRCH (needs the SAPPHIRE delivered to CELIO)"}
 OTHER["BELDUM"] = {"Gift: Pewter Museum 2F, level 5 (STEVEN, for showing him a DEOXYS)"}
 OTHER.setdefault("DEOXYS", set()).add("Battle: Birth Island, level 70, boss battle, holding a Lum Berry (AURORATICKET from STEVEN, Pewter Museum 2F)")
 OTHER.setdefault("SNORLAX", set()).add("Gift: Celadon Game Corner, level 35, shiny (the gambler, for a JACKPOT on all four new games)")

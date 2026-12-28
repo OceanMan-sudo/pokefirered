@@ -360,3 +360,10 @@ OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKantoAndHoenn::
 OneIsland_PokemonCenter_1F_Text_ObtainedTriPass::
     .string "Obtained the TRI-PASS!$"
 
+OneIsland_PokemonCenter_1F_Text_CelioBirchLooking::
+    .string "Oh, {PLAYER}! There you are.\p"
+    .string "PROF. BIRCH has been trying to\n"
+    .string "reach you.\p"
+    .string "He's in his lab on FOUR ISLAND.\p"
+    .string "It's something about his\n"
+    .string "assistants.$"

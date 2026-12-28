@@ -128,3 +128,70 @@ SevenIsland_SevaultCanyon_Text_BrunoTrainedWithBrawly::
     .string "Even BRUNO…\n"
     .string "He trained with a fellow by the\l"
     .string "name of BRAWLY before.$"
+
+SevenIsland_SevaultCanyon_Text_MayAlone::
+    .string "This rock is unusually warm… And it\n"
+    .string "hasn't even been in the sun.$"
+
+SevenIsland_SevaultCanyon_Text_MayNotices::
+    .string "Oh! Sorry, I didn't hear you\n"
+    .string "coming!$"
+
+SevenIsland_SevaultCanyon_Text_MayChallenge::
+    .string "You're {PLAYER}, right? I'm MAY,\n"
+    .string "PROF. BIRCH's other assistant.\p"
+    .string "Have we met somewhere before? You\n"
+    .string "look awfully familiar…\p"
+    .string "Anyway, PROF. BIRCH asked me to\n"
+    .string "share my findings with you.\p"
+    .string "But I've spent the better part of a\n"
+    .string "week studying rocks, and I'm itching\l"
+    .string "for a POKéMON battle!\p"
+    .string "What do you say? Research can wait\n"
+    .string "a little longer!$"
+
+SevenIsland_SevaultCanyon_Text_MayDefeat::
+    .string "Aww! I really thought I had you!$"
+
+SevenIsland_SevaultCanyon_Text_MayGift::
+    .string "That was so much fun! I'd almost\n"
+    .string "forgotten how exciting a POKéMON\l"
+    .string "battle could be!\p"
+    .string "Oh, I have something for you!\p"
+    .string "It's a {STR_VAR_1}. My very first\n"
+    .string "POKéMON was one, too.\p"
+    .string "We've been through so much\n"
+    .string "together!$"
+
+SevenIsland_SevaultCanyon_Text_MayReceivedStarter::
+    .string "{PLAYER} received the {STR_VAR_1} from\n"
+    .string "MAY.$"
+
+SevenIsland_SevaultCanyon_Text_MayStillHasGift::
+    .string "Do you have room for this {STR_VAR_1}\n"
+    .string "now?$"
+
+SevenIsland_SevaultCanyon_Text_MayFindings::
+    .string "I hope you two have some wonderful\n"
+    .string "adventures of your own.\p"
+    .string "Now, about my research…\p"
+    .string "I've been studying the unusual heat\n"
+    .string "coming from beneath these islands.\p"
+    .string "After visiting nearly every island,\n"
+    .string "I've found that it's strongest at MT.\l"
+    .string "EMBER, near the spot where the\l"
+    .string "RUBY was discovered.\p"
+    .string "I have a feeling there's more to it\n"
+    .string "than ordinary volcanic activity.\p"
+    .string "It's almost as if something deep\n"
+    .string "underground is beginning to wake up…\p"
+    .string "I'd love to know what's down there,\n"
+    .string "but you may be better suited for\l"
+    .string "the job.\p"
+    .string "If you decide to investigate,\n"
+    .string "promise me you'll be careful, okay,\l"
+    .string "{PLAYER}?$"
+
+SevenIsland_SevaultCanyon_Text_MayAgain::
+    .string "The rocks are still warm.\p"
+    .string "Have you been down into MT. EMBER?$"

@@ -1,6 +1,9 @@
 @ PROFESSOR BIRCH's remote lab (27 December 2026). It was the Four Island Day Care, and the map keeps that name.
 @ VAR_BIRCH_STARTER: 0 not offered yet, 1 offered, 2 TREECKO, 3 TORCHIC, 4 MUDKIP taken
 .equ LOCALID_BIRCH, 1
+.equ LOCALID_TREECKO_BALL, 2
+.equ LOCALID_TORCHIC_BALL, 3
+.equ LOCALID_MUDKIP_BALL, 4
 .equ STARTER_CHOICE, VAR_TEMP_2 @ the value VAR_BIRCH_STARTER gets; VAR_TEMP_1 holds the species
 
 FourIsland_PokemonDayCare_MapScripts::
@@ -8,20 +11,13 @@ FourIsland_PokemonDayCare_MapScripts::
 	.byte 0
 
 FourIsland_PokemonDayCare_OnTransition::
-	call_if_eq VAR_BIRCH_STARTER, 2, FourIsland_PokemonDayCare_EventScript_HideTreeckoBall
-	call_if_eq VAR_BIRCH_STARTER, 3, FourIsland_PokemonDayCare_EventScript_HideTorchicBall
-	call_if_eq VAR_BIRCH_STARTER, 4, FourIsland_PokemonDayCare_EventScript_HideMudkipBall
+	call_if_ge VAR_BIRCH_STARTER, 2, FourIsland_PokemonDayCare_EventScript_HideBalls
 	end
 
-FourIsland_PokemonDayCare_EventScript_HideTreeckoBall::
+@ All three leave the table once one is taken: BRENDAN and MAY give the player the other two (owner, 28 December 2026)
+FourIsland_PokemonDayCare_EventScript_HideBalls::
 	setflag FLAG_TEMP_2
-	return
-
-FourIsland_PokemonDayCare_EventScript_HideTorchicBall::
 	setflag FLAG_TEMP_3
-	return
-
-FourIsland_PokemonDayCare_EventScript_HideMudkipBall::
 	setflag FLAG_TEMP_4
 	return
 
@@ -29,7 +25,7 @@ FourIsland_PokemonDayCare_EventScript_Birch::
 	lock
 	faceplayer
 	goto_if_eq VAR_BIRCH_STARTER, 1, FourIsland_PokemonDayCare_EventScript_BirchTakeYourPick
-	goto_if_ge VAR_BIRCH_STARTER, 2, FourIsland_PokemonDayCare_EventScript_BirchHowIsStarter
+	goto_if_ge VAR_BIRCH_STARTER, 2, FourIsland_PokemonDayCare_EventScript_BirchAfterStarter
 	msgbox FourIsland_PokemonDayCare_Text_BirchIntro
 	setvar VAR_BIRCH_STARTER, 1
 	release
@@ -37,6 +33,40 @@ FourIsland_PokemonDayCare_EventScript_Birch::
 
 FourIsland_PokemonDayCare_EventScript_BirchTakeYourPick::
 	msgbox FourIsland_PokemonDayCare_Text_BirchTakeYourPick
+	release
+	end
+
+@ BRENDAN and MAY (owner, 28 December 2026): once CELIO has the SAPPHIRE, BIRCH sends the player to them
+FourIsland_PokemonDayCare_EventScript_BirchAfterStarter::
+	goto_if_lt VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 6, FourIsland_PokemonDayCare_EventScript_BirchHowIsStarter
+	goto_if_eq VAR_BRENDAN_SCENE, 0, FourIsland_PokemonDayCare_EventScript_BirchAssistants
+	goto_if_eq VAR_BRENDAN_SCENE, 1, FourIsland_PokemonDayCare_EventScript_BirchBrendanWaiting
+	goto_if_eq VAR_MAY_SCENE, 1, FourIsland_PokemonDayCare_EventScript_BirchMayWaiting
+	msgbox FourIsland_PokemonDayCare_Text_BirchFindings
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchBrendanWaiting::
+	goto_if_ge VAR_MAY_SCENE, 2, FourIsland_PokemonDayCare_EventScript_BirchOnlyBrendanWaiting
+	msgbox FourIsland_PokemonDayCare_Text_BirchBothWaiting
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchOnlyBrendanWaiting::
+	msgbox FourIsland_PokemonDayCare_Text_BirchBrendanWaiting
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchMayWaiting::
+	msgbox FourIsland_PokemonDayCare_Text_BirchMayWaiting
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchAssistants::
+	msgbox FourIsland_PokemonDayCare_Text_BirchMeaningToTalk
+	msgbox FourIsland_PokemonDayCare_Text_BirchAssistants
+	setvar VAR_BRENDAN_SCENE, 1
+	setvar VAR_MAY_SCENE, 1
 	release
 	end
 
@@ -63,7 +93,6 @@ FourIsland_PokemonDayCare_EventScript_TreeckoBall::
 	setvar VAR_TEMP_1, SPECIES_TREECKO
 	setvar STARTER_CHOICE, 2
 	goto_if_eq VAR_BIRCH_STARTER, 0, FourIsland_PokemonDayCare_EventScript_BallsNotOffered
-	goto_if_ne VAR_BIRCH_STARTER, 1, FourIsland_PokemonDayCare_EventScript_BallsAlreadyChose
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	applymovement LOCALID_BIRCH, Common_Movement_FaceRight
@@ -80,7 +109,6 @@ FourIsland_PokemonDayCare_EventScript_TorchicBall::
 	setvar VAR_TEMP_1, SPECIES_TORCHIC
 	setvar STARTER_CHOICE, 3
 	goto_if_eq VAR_BIRCH_STARTER, 0, FourIsland_PokemonDayCare_EventScript_BallsNotOffered
-	goto_if_ne VAR_BIRCH_STARTER, 1, FourIsland_PokemonDayCare_EventScript_BallsAlreadyChose
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	applymovement LOCALID_BIRCH, Common_Movement_FaceRight
@@ -97,7 +125,6 @@ FourIsland_PokemonDayCare_EventScript_MudkipBall::
 	setvar VAR_TEMP_1, SPECIES_MUDKIP
 	setvar STARTER_CHOICE, 4
 	goto_if_eq VAR_BIRCH_STARTER, 0, FourIsland_PokemonDayCare_EventScript_BallsNotOffered
-	goto_if_ne VAR_BIRCH_STARTER, 1, FourIsland_PokemonDayCare_EventScript_BallsAlreadyChose
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	applymovement LOCALID_BIRCH, Common_Movement_FaceRight
@@ -110,11 +137,6 @@ FourIsland_PokemonDayCare_EventScript_MudkipBall::
 
 FourIsland_PokemonDayCare_EventScript_BallsNotOffered::
 	msgbox FourIsland_PokemonDayCare_Text_BallsNotOffered
-	release
-	end
-
-FourIsland_PokemonDayCare_EventScript_BallsAlreadyChose::
-	msgbox FourIsland_PokemonDayCare_Text_BallsAlreadyChose
 	release
 	end
 
@@ -148,7 +170,9 @@ FourIsland_PokemonDayCare_EventScript_StarterToPC::
 	end
 
 FourIsland_PokemonDayCare_EventScript_ReceiveStarter::
-	removeobject VAR_LAST_TALKED
+	removeobject LOCALID_TREECKO_BALL
+	removeobject LOCALID_TORCHIC_BALL
+	removeobject LOCALID_MUDKIP_BALL
 	copyvar VAR_BIRCH_STARTER, STARTER_CHOICE
 	bufferspeciesname STR_VAR_1, VAR_TEMP_1
 	message FourIsland_PokemonDayCare_Text_ReceivedStarter
@@ -161,6 +185,16 @@ FourIsland_PokemonDayCare_EventScript_ReceiveStarter::
 FourIsland_PokemonDayCare_EventScript_BirchExcellentChoice::
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox FourIsland_PokemonDayCare_Text_BirchExcellentChoice
+	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 6, FourIsland_PokemonDayCare_EventScript_BirchOneMoreThing
+	call EventScript_RestorePrevTextColor
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchOneMoreThing::
+	msgbox FourIsland_PokemonDayCare_Text_BirchOneMoreThing
+	msgbox FourIsland_PokemonDayCare_Text_BirchAssistants
+	setvar VAR_BRENDAN_SCENE, 1
+	setvar VAR_MAY_SCENE, 1
 	call EventScript_RestorePrevTextColor
 	release
 	end
@@ -249,8 +283,72 @@ FourIsland_PokemonDayCare_Text_BallsNotOffered::
 	.string "Those are POKé BALLS.\p"
 	.string "They must belong to the professor.$"
 
-FourIsland_PokemonDayCare_Text_BallsAlreadyChose::
-	.string "It's one of PROF. BIRCH's POKéMON.$"
+FourIsland_PokemonDayCare_Text_BirchMeaningToTalk::
+	.string "Ah, {PLAYER}! I've been meaning to\n"
+	.string "talk to you!$"
+
+FourIsland_PokemonDayCare_Text_BirchOneMoreThing::
+	.string "Oh, and there's one more thing!$"
+
+FourIsland_PokemonDayCare_Text_BirchAssistants::
+	.string "Ever since CELIO installed the RUBY\n"
+	.string "and SAPPHIRE in his machine, I've\l"
+	.string "been picking up some rather unusual\l"
+	.string "readings from across the SEVII\l"
+	.string "ISLANDS.\p"
+	.string "The islands are growing hotter, and\n"
+	.string "the ocean currents are behaving\l"
+	.string "strangely.\p"
+	.string "I've sent my two research\n"
+	.string "assistants, BRENDAN and MAY, to\l"
+	.string "SEVEN ISLAND to investigate.\p"
+	.string "They're both excellent TRAINERS,\n"
+	.string "you know!\p"
+	.string "When I told them about the\n"
+	.string "CHAMPION of KANTO, they were quite\l"
+	.string "eager to meet you!\p"
+	.string "Would you mind paying them a visit?\p"
+	.string "By now, they should have some\n"
+	.string "interesting findings to share with\l"
+	.string "you.$"
+
+FourIsland_PokemonDayCare_Text_BirchBothWaiting::
+	.string "BRENDAN is on the beach north of\n"
+	.string "town on SEVEN ISLAND.\p"
+	.string "MAY is south of town, in SEVAULT\n"
+	.string "CANYON.\p"
+	.string "They should have some interesting\n"
+	.string "findings to share with you!$"
+
+FourIsland_PokemonDayCare_Text_BirchBrendanWaiting::
+	.string "So you've met MAY! She was very\n"
+	.string "impressed.\p"
+	.string "BRENDAN is still on the beach north\n"
+	.string "of town on SEVEN ISLAND.$"
+
+FourIsland_PokemonDayCare_Text_BirchMayWaiting::
+	.string "So you've met BRENDAN! He was very\n"
+	.string "impressed.\p"
+	.string "MAY is still south of town on SEVEN\n"
+	.string "ISLAND, in SEVAULT CANYON.$"
+
+FourIsland_PokemonDayCare_Text_BirchFindings::
+	.string "{PLAYER}! BRENDAN and MAY told me\n"
+	.string "everything!\p"
+	.string "Something enormous beneath\n"
+	.string "ALTERING CAVE, and heat rising from\l"
+	.string "deep under MT. EMBER…\p"
+	.string "And all of it started with the RUBY\n"
+	.string "and SAPPHIRE. That can't be a\l"
+	.string "coincidence.\p"
+	.string "HOENN has an ancient legend about\n"
+	.string "two POKéMON. One expanded the\l"
+	.string "land, and the other deepened the\l"
+	.string "sea.\p"
+	.string "I never imagined I'd be thinking of\n"
+	.string "it all the way out here!\p"
+	.string "If you're going to investigate,\n"
+	.string "please be careful, {PLAYER}.$"
 
 FourIsland_PokemonDayCare_Text_OldMan::
 	.string "My wife and I used to run a\n"

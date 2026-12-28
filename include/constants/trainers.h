@@ -176,6 +176,7 @@
 #define TRAINER_PIC_GRANDMASTER           155 // Seafoam Islands GRANDMASTER SUB-ZERO (owner's picture, 21 December 2026)
 #define TRAINER_PIC_BUTCH                 156 // Viridian Gym (owner's picture, 23 December 2026)
 #define TRAINER_PIC_CASSIDY               157 // Viridian Gym (owner's picture, 23 December 2026)
+#define TRAINER_PIC_BRENDAN_EMERALD       158 // Seven Island (Emerald's own picture, 28 December 2026)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

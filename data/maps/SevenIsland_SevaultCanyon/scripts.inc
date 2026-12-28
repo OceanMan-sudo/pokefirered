@@ -1,6 +1,201 @@
 SevenIsland_SevaultCanyon_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SevenIsland_SevaultCanyon_OnTransition
 	.byte 0
+
+SevenIsland_SevaultCanyon_OnTransition::
+	call_if_eq VAR_MAY_SCENE, 0, SevenIsland_SevaultCanyon_EventScript_HideMay
+	end
 
 SevenIsland_SevaultCanyon_EventScript_RouteSign::
 	msgbox SevenIsland_SevaultCanyon_Text_RouteSign, MSGBOX_SIGN
 	end
+
+@ MAY (owner, 28 December 2026; docs/owner_notes/2026-12-28_hoenn_legends_plan.md). VAR_MAY_SCENE: 0 not there, 1 waiting, 2 beaten, 3 gave the gift.
+@ Starts from the triggers (VAR_TEMP_3 = which one, 1 or 2) or by talking (VAR_TEMP_3 = 0). VAR_TEMP_1 = the gift's species
+SevenIsland_SevaultCanyon_EventScript_HideMay::
+	setflag FLAG_TEMP_2
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayTrigger1::
+	setvar VAR_TEMP_3, 1
+	goto SevenIsland_SevaultCanyon_EventScript_MaySceneFromTrigger
+
+SevenIsland_SevaultCanyon_EventScript_MayTrigger2::
+	setvar VAR_TEMP_3, 2
+SevenIsland_SevaultCanyon_EventScript_MaySceneFromTrigger::
+	lockall
+	setvar VAR_LAST_TALKED, 21
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox SevenIsland_SevaultCanyon_Text_MayAlone
+	closemessage
+	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_FaceLeft
+	waitmovement 0
+	playse SE_PIN
+	applymovement 21, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement 21, Common_Movement_Delay48
+	waitmovement 0
+	playbgm MUS_RSE_ENCOUNTER_MAY, 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	msgbox SevenIsland_SevaultCanyon_Text_MayNotices
+	closemessage
+	call_if_eq VAR_TEMP_3, 1, SevenIsland_SevaultCanyon_EventScript_MayWalk1
+	call_if_eq VAR_TEMP_3, 2, SevenIsland_SevaultCanyon_EventScript_MayWalk2
+	goto SevenIsland_SevaultCanyon_EventScript_MayChallenge
+
+SevenIsland_SevaultCanyon_EventScript_MayWalk1::
+	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk1
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayWalk2::
+	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk2
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_May::
+	goto_if_eq VAR_MAY_SCENE, 3, SevenIsland_SevaultCanyon_EventScript_MayAgain
+	lock
+	setvar VAR_TEMP_3, 0
+	goto_if_eq VAR_MAY_SCENE, 2, SevenIsland_SevaultCanyon_EventScript_MayStillHasGift
+	msgbox SevenIsland_SevaultCanyon_Text_MayAlone
+	closemessage
+	faceplayer
+	playse SE_PIN
+	applymovement 21, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement 21, Common_Movement_Delay48
+	waitmovement 0
+	playbgm MUS_RSE_ENCOUNTER_MAY, 0
+	msgbox SevenIsland_SevaultCanyon_Text_MayNotices
+SevenIsland_SevaultCanyon_EventScript_MayChallenge::
+	msgbox SevenIsland_SevaultCanyon_Text_MayChallenge
+	closemessage
+	goto_if_eq VAR_BIRCH_STARTER, 3, SevenIsland_SevaultCanyon_EventScript_MayBattle2
+	goto_if_eq VAR_BIRCH_STARTER, 4, SevenIsland_SevaultCanyon_EventScript_MayBattle3
+	trainerbattle_no_intro TRAINER_MAY, SevenIsland_SevaultCanyon_Text_MayDefeat
+	goto SevenIsland_SevaultCanyon_EventScript_MayBeaten
+
+SevenIsland_SevaultCanyon_EventScript_MayBattle2::
+	trainerbattle_no_intro TRAINER_MAY_2, SevenIsland_SevaultCanyon_Text_MayDefeat
+	goto SevenIsland_SevaultCanyon_EventScript_MayBeaten
+
+SevenIsland_SevaultCanyon_EventScript_MayBattle3::
+	trainerbattle_no_intro TRAINER_MAY_3, SevenIsland_SevaultCanyon_Text_MayDefeat
+SevenIsland_SevaultCanyon_EventScript_MayBeaten::
+	setvar VAR_MAY_SCENE, 2
+	textcolor NPC_TEXT_COLOR_FEMALE
+	call SevenIsland_SevaultCanyon_EventScript_MaySetSpecies
+	msgbox SevenIsland_SevaultCanyon_Text_MayGift
+	goto SevenIsland_SevaultCanyon_EventScript_MayGive
+
+@ No room last time
+SevenIsland_SevaultCanyon_EventScript_MayStillHasGift::
+	faceplayer
+	call SevenIsland_SevaultCanyon_EventScript_MaySetSpecies
+	msgbox SevenIsland_SevaultCanyon_Text_MayStillHasGift
+SevenIsland_SevaultCanyon_EventScript_MayGive::
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	givemon VAR_TEMP_1, 5
+	goto_if_eq VAR_RESULT, 0, SevenIsland_SevaultCanyon_EventScript_MayToParty
+	goto_if_eq VAR_RESULT, 1, SevenIsland_SevaultCanyon_EventScript_MayToPC
+	goto EventScript_NoMoreRoomForPokemon
+
+SevenIsland_SevaultCanyon_EventScript_MayToParty::
+	call SevenIsland_SevaultCanyon_EventScript_MayReceive
+	goto_if_eq VAR_RESULT, NO, SevenIsland_SevaultCanyon_EventScript_MayFindings
+	call EventScript_GetGiftMonPartySlot
+	call EventScript_ChangePokemonNickname
+	goto SevenIsland_SevaultCanyon_EventScript_MayFindings
+
+SevenIsland_SevaultCanyon_EventScript_MayToPC::
+	call SevenIsland_SevaultCanyon_EventScript_MayReceive
+	call_if_eq VAR_RESULT, YES, EventScript_NameReceivedBoxMon
+	call EventScript_TransferredToPC @ names the species in VAR_TEMP_1
+	goto SevenIsland_SevaultCanyon_EventScript_MayFindings
+
+SevenIsland_SevaultCanyon_EventScript_MayReceive::
+	setvar VAR_MAY_SCENE, 3
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	message SevenIsland_SevaultCanyon_Text_MayReceivedStarter
+	waitmessage
+	playfanfare MUS_OBTAIN_KEY_ITEM
+	waitfanfare
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayFindings::
+	textcolor NPC_TEXT_COLOR_FEMALE
+	call SevenIsland_SevaultCanyon_EventScript_MaySetSpecies
+	msgbox SevenIsland_SevaultCanyon_Text_MayFindings
+	closemessage
+	call_if_eq VAR_TEMP_3, 1, SevenIsland_SevaultCanyon_EventScript_MayBack1
+	call_if_eq VAR_TEMP_3, 2, SevenIsland_SevaultCanyon_EventScript_MayBack2
+	releaseall
+	end
+
+SevenIsland_SevaultCanyon_EventScript_MayBack1::
+	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Back1
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayBack2::
+	applymovement 21, SevenIsland_SevaultCanyon_EventScript_May_Movement_Back2
+	waitmovement 0
+	return
+
+SevenIsland_SevaultCanyon_EventScript_MayAgain::
+	msgbox SevenIsland_SevaultCanyon_Text_MayAgain, MSGBOX_NPC
+	end
+
+@ STR_VAR_1 the gift, STR_VAR_2 its final stage
+SevenIsland_SevaultCanyon_EventScript_MaySetSpecies::
+	goto_if_eq VAR_BIRCH_STARTER, 3, SevenIsland_SevaultCanyon_EventScript_MaySpecies2
+	goto_if_eq VAR_BIRCH_STARTER, 4, SevenIsland_SevaultCanyon_EventScript_MaySpecies3
+	setvar VAR_TEMP_1, SPECIES_MUDKIP
+	bufferspeciesname STR_VAR_2, SPECIES_SWAMPERT
+	goto SevenIsland_SevaultCanyon_EventScript_MaySpeciesName
+
+SevenIsland_SevaultCanyon_EventScript_MaySpecies2::
+	setvar VAR_TEMP_1, SPECIES_TREECKO
+	bufferspeciesname STR_VAR_2, SPECIES_SCEPTILE
+	goto SevenIsland_SevaultCanyon_EventScript_MaySpeciesName
+
+SevenIsland_SevaultCanyon_EventScript_MaySpecies3::
+	setvar VAR_TEMP_1, SPECIES_TORCHIC
+	bufferspeciesname STR_VAR_2, SPECIES_BLAZIKEN
+SevenIsland_SevaultCanyon_EventScript_MaySpeciesName::
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	return
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_FaceLeft::
+	walk_in_place_faster_left
+	step_end
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk1::
+	walk_left
+	walk_left
+	walk_down
+	walk_in_place_faster_left
+	step_end
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Back1::
+	walk_up
+	walk_right
+	walk_right
+	walk_in_place_faster_up
+	step_end
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Walk2::
+	walk_left
+	walk_down
+	walk_in_place_faster_left
+	step_end
+
+SevenIsland_SevaultCanyon_EventScript_May_Movement_Back2::
+	walk_up
+	walk_right
+	walk_in_place_faster_up
+	step_end

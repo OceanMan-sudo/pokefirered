@@ -1,6 +1,6 @@
 # BRENDAN and MAY, then GROUDON, KYOGRE and RAYQUAZA (plan, 28 December 2026)
 
-Status: **being planned. Nothing built.** The owner gave BRENDAN's and MAY's teams 28 December; moves, items and abilities below are Claude's, approved the same day. Legend levels and battles are settled after these two.
+Status: **BRENDAN and MAY are built (28 December), waiting for the owner's test.** The legends are only planned: levels and battles are settled next.
 
 ## Owner's idea (28 December)
 1. Return the RUBY and SAPPHIRE to CELIO. He then says BIRCH is looking for the player on Four Island.
@@ -22,60 +22,55 @@ Six each: the FIRE, WATER or GRASS one of the starter's own type stays home. BRE
 
 | BRENDAN | Item | Ability | Moves |
 |---|---|---|---|
-| SWELLOW 63 | FLAME ORB | GUTS | FACADE, BRAVE BIRD, STEEL WING, QUICK ATTACK |
-| SLAKING 64 | LEFTOVERS | TRUANT | GIGA IMPACT, EARTHQUAKE, SHADOW CLAW, SLACK OFF |
-| FLYGON 64 | LIFE ORB | LEVITATE | DRAGON CLAW, EARTHQUAKE, FIRE PUNCH, ROCK SLIDE |
-| CAMERUPT 62 | QUICK CLAW | SOLID ROCK | ERUPTION, FLAMETHROWER, EARTH POWER, WILL-O-WISP |
-| BRELOOM 62 | FOCUS SASH | TECHNICIAN | SWORDS DANCE, SEED BOMB, DRAIN PUNCH, MACH PUNCH |
-| WAILORD 62 | MYSTIC WATER | WATER VEIL | WATER SPOUT, SURF, ICE BEAM, AMNESIA |
+| SWELLOW 65 | FLAME ORB | GUTS | FACADE, BRAVE BIRD, STEEL WING, QUICK ATTACK |
+| SLAKING 66 | LEFTOVERS | TRUANT | GIGA IMPACT, EARTHQUAKE, SHADOW CLAW, SLACK OFF |
+| FLYGON 66 | LIFE ORB | LEVITATE | DRAGON CLAW, EARTHQUAKE, FIRE PUNCH, ROCK SLIDE |
+| CAMERUPT 64 | QUICK CLAW | SOLID ROCK | ERUPTION, FLAMETHROWER, EARTH POWER, WILL-O-WISP |
+| BRELOOM 64 | FOCUS SASH | TECHNICIAN | SWORDS DANCE, SEED BOMB, DRAIN PUNCH, MACH PUNCH |
+| WAILORD 64 | MYSTIC WATER | WATER VEIL | WATER SPOUT, SURF, ICE BEAM, AMNESIA |
 
 | MAY | Item | Ability | Moves |
 |---|---|---|---|
-| BEAUTIFLY 63 | FOCUS SASH | TINTED LENS | QUIVER DANCE, BUG BUZZ, GIGA DRAIN, PSYCHIC |
-| SNORLAX 64 | LEFTOVERS | THICK FAT | BODY SLAM, EARTHQUAKE, CRUNCH, YAWN |
-| ALTARIA 64 | LUM BERRY | NATURAL CURE | DRAGON DANCE, DRAGON CLAW, EARTHQUAKE, AERIAL ACE |
-| ROSELIA 62 | LIFE ORB | POISON POINT | GIGA DRAIN, SLUDGE BOMB, SHADOW BALL, STUN SPORE |
-| TORKOAL 62 | ROCKY HELMET | WHITE SMOKE | FLAMETHROWER, EARTH POWER, WILL-O-WISP, IRON DEFENSE |
-| MILOTIC 62 | FLAME ORB | MARVEL SCALE | SURF, ICE BEAM, RECOVER, LIGHT SCREEN |
+| BEAUTIFLY 65 | FOCUS SASH | TINTED LENS | QUIVER DANCE, BUG BUZZ, GIGA DRAIN, PSYCHIC |
+| SNORLAX 66 | LEFTOVERS | THICK FAT | BODY SLAM, EARTHQUAKE, CRUNCH, YAWN |
+| ALTARIA 66 | LUM BERRY | NATURAL CURE | DRAGON DANCE, DRAGON CLAW, EARTHQUAKE, AERIAL ACE |
+| ROSELIA 64 | LIFE ORB | POISON POINT | GIGA DRAIN, SLUDGE BOMB, SHADOW BALL, STUN SPORE |
+| TORKOAL 64 | ROCKY HELMET | WHITE SMOKE | FLAMETHROWER, EARTH POWER, WILL-O-WISP, IRON DEFENSE |
+| MILOTIC 64 | FLAME ORB | MARVEL SCALE | SURF, ICE BEAM, RECOVER, LIGHT SCREEN |
 
-| Starter 65 | Item | Ability | Moves |
+| Starter 67 | Item | Ability | Moves |
 |---|---|---|---|
 | SCEPTILE | SITRUS BERRY | OVERGROW | LEAF STORM, GIGA DRAIN, DRAGON PULSE, FOCUS BLAST |
 | BLAZIKEN | SITRUS BERRY | SPEED BOOST | FLARE BLITZ, SKY UPPERCUT, ROCK SLIDE, SWORDS DANCE |
 | SWAMPERT | SITRUS BERRY | TORRENT | WATERFALL, EARTHQUAKE, ICE PUNCH, ROCK SLIDE |
 
-- All moves checked against the hack's own learnsets. No Bag items, like STEVEN (67-70).
+- All moves checked against the hack's own learnsets. No Bag items, like STEVEN (67-70). Levels raised by 2 from the first plan (owner, 28 December).
 - **Teams, moves and items approved (owner, 28 December).** CAMERUPT and BRELOOM got SOLID ROCK and TECHNICIAN as second abilities the same day, for the player too.
 
-## Event, music and dialogue (Claude's drafts, 28 December, not approved)
-- **Swap suggested:** BRENDAN (beach) opens KYOGRE, MAY (canyon) opens GROUDON, to fit what each is studying.
-- **Event:** coming near starts a scene: "!", their theme, they walk over, talk, battle, gift, hint. After a loss they are back in place and it runs again. They appear only after BIRCH sends the player. With no room in the party or PC, they hold the gift until the player comes back.
-- **Music, all Emerald's:** `mus_encounter_brendan` and `mus_encounter_may` when they walk over, `mus_vs_rival` for both battles. Every instrument is already in this game.
+## The event as built (28 December)
+The dialogue is the owner's final text; it lives in the maps' own files (`FourIsland_PokemonDayCare/scripts.inc`, `SevenIsland_TrainerTower/text.inc`, `SevenIsland_SevaultCanyon/text.inc`).
+- **CELIO:** once the SAPPHIRE is delivered, he sends the player to BIRCH every time, until BIRCH has told him about the assistants. Then his normal lines are back.
+- **BIRCH:** starter talk first if none was taken; right after the gift he goes on with "Oh, and there's one more thing!" and the assistants. Asked again, he says where whoever is left is. After both are beaten he talks about their findings and HOENN's legend. To revisit once GROUDON and KYOGRE are caught (owner).
+- **The three balls** all leave BIRCH's table once one is taken: BRENDAN and MAY give the other two (owner).
+- **BRENDAN** stands at the water on the beach (48, 29); the scene starts at (51, 32-33). **MAY** faces the cliff in SEVAULT CANYON (12, 4); the scene starts at (9-10, 5). Talking to them starts it too. Any order.
+- "!", their Emerald theme, they walk over, talk, battle (`mus_rse_vs_rival`), gift, hint, and walk back. After a loss it runs again. Once beaten they can't be battled again (owner).
+- With no room in the party and PC they keep the gift until the player talks to them again.
+- **Hints:** BRENDAN points to ALTERING CAVE (KYOGRE), MAY to MT. EMBER (GROUDON). **Nothing is there yet.**
 
-**CELIO** (once, after the SAPPHIRE): "Oh, {PLAYER}! There you are. / PROF. BIRCH has been trying to reach you. / He's in his lab on FOUR ISLAND. It's something about his assistants."
+| BIRCH's starter | BRENDAN has and gives | MAY has and gives |
+|---|---|---|
+| TREECKO | BLAZIKEN / TORCHIC | SWAMPERT / MUDKIP |
+| TORCHIC | SWAMPERT / MUDKIP | SCEPTILE / TREECKO |
+| MUDKIP | SCEPTILE / TREECKO | BLAZIKEN / TORCHIC |
 
-**BIRCH** (gives his starter first if he hasn't): "{PLAYER}! CELIO found you! / Ever since the RUBY and SAPPHIRE went into his machine, I've had strange readings from all over the SEVII ISLANDS. / The ground is too warm, and the sea won't settle down. / So I sent my assistants, BRENDAN and MAY, to SEVEN ISLAND to look into it. / They're both excellent TRAINERS. When they heard there was a CHAMPION around, they wouldn't stop asking about you! / Would you go and see them? They'll tell you what they've found."
-Again: "BRENDAN is on the beach north of town on SEVEN ISLAND. MAY is south of town, in SEVAULT CANYON."
-After both: "So you've met BRENDAN and MAY! They haven't stopped talking about it. / As for what they found… I've only read about POKeMON like that in old HOENN legends. / Please be careful, {PLAYER}."
-
-**BRENDAN:** "…The tide's gone out again. That's three times today. / Hm? / Hey, you're {PLAYER}, the CHAMPION! / I'm BRENDAN. PROF. BIRCH said you might come by. / I've battled all over HOENN, but never against KANTO's CHAMPION. / So don't hold back. I won't!"
-Beaten: "Wow… So that's what a CHAMPION can do!"
-After: "That's the best battle I've had since I left home. / Here, I want you to have this {STARTER}. / It's the same kind of POKeMON I started out with."
-Hint: "About the sea… I've been following the currents. / They all pull toward ALTERING CAVE, out past SIX ISLAND. / Something under that cave is moving the water. Something huge. / If anyone can handle it, it's you."
-Again: "Have you been to ALTERING CAVE yet? The tide's still acting up."
-KYOGRE caught: "The sea's finally calm. / That was KYOGRE?! Back in HOENN, that's a story people tell their kids!"
-
-**MAY:** "This wall is warm… But it's in the shade. / Oh! Sorry, I was talking to a rock. / You're {PLAYER}, right? I'm MAY, PROF. BIRCH's other assistant. / Have we met before? You look so familiar… / Anyway! I'm supposed to show you my notes. / But I've had nobody but rocks for company all week. Battle me first?"
-Beaten: "Aww! I really thought I had you!"
-After: "That was so much fun! / Here, this {STARTER} is for you. My very first POKeMON was one, too. / Take good care of it, okay?"
-Hint: "Now, my notes. The heat is coming from deep underground. / I've checked island after island, and it's strongest at MT. EMBER, right where the RUBY was found. / I think something's waking up down there. / Be careful, {PLAYER}!"
-Again: "The rocks are still warm. Have you been down into MT. EMBER?"
-GROUDON caught: "The rocks have cooled off! / So it was GROUDON all along… I'm going to need a bigger notebook!"
+- **Claude's own lines, for the owner to check:** BIRCH's "one more thing", his reminders and his findings talk; MAY's "Aww! I really thought I had you!"; "Do you have room for this ... now?"; and BRENDAN's "Have you been to ALTERING CAVE yet? The tide's still acting up." and MAY's "The rocks are still warm. Have you been down into MT. EMBER?"
+- **Drafts for after the catches (not in the game):** BRENDAN: "The sea's finally calm. / That was KYOGRE?! Back in HOENN, that's a story people tell their kids!" MAY: "The rocks have cooled off! / So it was GROUDON all along… I'm going to need a bigger notebook!"
+- **Played in an emulator (28 December):** both scenes from both triggers, talking directly, winning, losing and trying again, the gift to the party and to the PC, BIRCH's and CELIO's lines. The battles themselves were ended by hand, so their difficulty is untested.
 
 ## Checked (28 December)
 - CELIO's scene variable is 7 once the SAPPHIRE is delivered, so his new line also works on a save that is already past it.
 - BRENDAN and MAY on the S.S. ANNE already say they are heading to the SEVII ISLANDS to help BIRCH.
-- BRENDAN has Emerald colours on the map; MAY's map sprite and both battle pictures are Ruby/Sapphire's. Emerald has matching ones.
+- BRENDAN has Emerald's map sprite and, since 28 December, its battle picture. MAY has her Ruby/Sapphire sprite in its real colours (owner's choice; also on the S.S. ANNE) and Ruby/Sapphire battle picture.
 - Emerald has map sprites for all three legends. 40 map sprite numbers are free here.
 - **SKY PILLAR fits:** island, two floors and summit use 165 different tiles in all (384 fit in one tileset) and 6 palettes. Emerald's cracked-floor bike puzzle has no counterpart in FireRed, so it would be new code; Claude suggests leaving it out.
 - `IsWeatherLockedBattle` (`src/battle_util.c`) needs GROUDON (sun) and KYOGRE (rain) added, or the player's weather moves could replace theirs.

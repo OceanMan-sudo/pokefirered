@@ -511,6 +511,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_REGIROCK                         0x113F
 #define OBJ_EVENT_PAL_TAG_ROSELIA                          0x1140
 #define OBJ_EVENT_PAL_TAG_REGISTEEL                        0x1141
+#define OBJ_EVENT_PAL_TAG_MAY_RUBY                       0x1142
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -579,6 +580,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Regirock,                  OBJ_EVENT_PAL_TAG_REGIROCK},
     {gObjectEventPal_Roselia,                   OBJ_EVENT_PAL_TAG_ROSELIA},
     {gObjectEventPal_Registeel,                 OBJ_EVENT_PAL_TAG_REGISTEEL},
+    {gObjectEventPal_MayRuby,                 OBJ_EVENT_PAL_TAG_MAY_RUBY},
     {},
 };
 

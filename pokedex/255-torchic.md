@@ -27,6 +27,7 @@
 ## Where to find it (FireRed)
 
 - Gift: PROF. BIRCH's lab on Four Island, level 5 (choose one of the three)
+- Gift: Seven Island, level 5, from BRENDAN (beach north of town) or MAY (SEVAULT CANYON) for beating them, if it is not the one you chose from BIRCH (needs the SAPPHIRE delivered to CELIO)
 
 ## Level-up moves
 

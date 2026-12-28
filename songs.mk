@@ -860,3 +860,12 @@ $(MID_SUBDIR)/mus_rse_sealed_chamber.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_rse_aqua_magma_hideout.s: %.s: %.mid
 	$(MID) $< $@ -E -R$(STD_REVERB) -G196 -V084
+
+$(MID_SUBDIR)/mus_rse_vs_rival.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G198 -V080
+
+$(MID_SUBDIR)/mus_rse_encounter_brendan.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G199 -V078
+
+$(MID_SUBDIR)/mus_rse_encounter_may.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G200 -V078
