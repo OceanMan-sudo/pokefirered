@@ -36,3 +36,11 @@
 - **HOENN themes:** Four: SNORUNT, GLALIE, SPHEAL, SEALEO. Five: DUSKULL, SHUPPET, SABLEYE, MAWILE in LOST CAVE; ROSELIA, SWABLU, ZANGOOSE, SEVIPER in the Meadow. Six: WURMPLE's family, SURSKIT, NINCADA, SHROOMISH, VOLBEAT, ILLUMISE in PATTERN BUSH; BALTOY, LUNATONE, SOLROCK in RUIN VALLEY. Seven: NUMEL, TRAPINCH, CACNEA, ARON in SEVAULT CANYON; UNOWN stays at TANOBY. Sea: WINGULL, WAILMER, CARVANHA, LUVDISC, CLAMPERL.
 - **Saved for the HOENN SAFARI:** KECLEON, TROPIUS, ABSOL and the like (RELICANTH went to Six Island, 27 December), so it has something of its own.
 - **Working order:** one island at a time: wild tables, trainers, small jobs, then his test. Four first.
+
+## Seven Island: start here
+Nothing decided or built yet (28 December). Walk him through the island first (people, trainers with classes, wild tables with levels, items), with drafts, and change nothing until he answers.
+- **What he wanted on Six Island, likely to apply:** far fewer trainers (29 became 12: "a trainer battle rush"), HOENN teams at about 51-54, rematches 4 levels higher, HOENN wild tables at 46-51, items replaced only where needed and few PP MAXES, lines that aren't all quippy.
+- **HOENN species already wild elsewhere:** Ruby Path, Four, Five and Six Island. NUMEL and ARON went to the Ruby Path, so SEVAULT CANYON needs others. Not wild anywhere yet: TRAPINCH, CACNEA. Kept for the HOENN SAFARI: KECLEON, TROPIUS, ABSOL. UNOWN stays at TANOBY.
+- **Open small jobs:** the old SWORDS DANCE tutor needs a new role. TRAINER TOWER: no trainers or wild POKeMON of its own on our list.
+- **REGIS are done:** REGICE Four, REGIROCK Six, REGISTEEL Five.
+- **Flags:** only 0x152 and 0x153 are free in the block used so far; look for more before planning anything that needs several (FLAGS.md).
