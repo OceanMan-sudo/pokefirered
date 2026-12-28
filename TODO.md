@@ -224,7 +224,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Five Island | Quests tested; trainers (50-56), wild tables (45-51) and items built and tested 27 December; ROCKET WAREHOUSE teams (52-56), police and REGISTEEL built 28 December, to test | ☐ | ☐ | ☐ |
 | Six Island | Grass tables (46–51), 12 trainers (17 cut, Lv 51–54), REGIROCK, the HERACROSS prizes, ALTERING CAVE and water tables built 27 December, tested 28 December, the rival's new lines and the BERRY HOUSE (28 December) ([notes](docs/owner_notes/2026-12-27_six_island.md)) | ✅ | ✅ | ✅ |
 | Seven Island | Teams changed 0/18, Lv 47–52; wild tables changed 0/11, Lv 10–54; the old Swords Dance tutor needs a new role | ☐ | ☐ | ☐ |
-| Trainer Tower | No trainers or wild Pokémon | ☐ | — | — |
+| Trainer Tower | On hold until the Battle Frontier question is settled; may become a standard Battle Tower (owner, 28 December). No trainers or wild Pokémon | ☐ | — | — |
 | Navel Rock and Birth Island | No trainers or wild Pokémon; LUGIA and HO-OH: MYSTIC TICKET from the Route 5 card shop; DEOXYS: AURORATICKET from STEVEN | ☐ | — | — |
 
 **Right after the post-game Sevii Islands:**
