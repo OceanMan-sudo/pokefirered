@@ -21,18 +21,6 @@ SixIsland_RuinValley_Text_SeveralDotsOnTheDoor::
 SixIsland_RuinValley_Text_DoorIsOpen::
     .string "The door is open.$"
 
-SixIsland_RuinValley_Text_StanlyIntro::
-    .string "There appear to be many secrets\n"
-    .string "still unsolved in this world.$"
-
-SixIsland_RuinValley_Text_StanlyDefeat::
-    .string "Hmm…$"
-
-SixIsland_RuinValley_Text_StanlyPostBattle::
-    .string "I suggest to you that you, too,\n"
-    .string "give a thought to the secrets and\l"
-    .string "mysteries of our world once a day.$"
-
 SixIsland_RuinValley_Text_FosterIntro::
     .string "I'm curious, what compelled you to\n"
     .string "come here?$"
@@ -60,28 +48,3 @@ SixIsland_RuinValley_Text_LarryPostBattle::
     .string "Those ruins over there…\p"
     .string "I haven't had any luck in finding\n"
     .string "how I can get inside.$"
-
-SixIsland_RuinValley_Text_DarylIntro::
-    .string "A battle with you, so high up!$"
-
-SixIsland_RuinValley_Text_DarylDefeat::
-    .string "Oh, the heartbreak of losing so\n"
-    .string "easily to you!$"
-
-SixIsland_RuinValley_Text_DarylPostBattle::
-    .string "Experience the joy of climbing!$"
-
-SixIsland_RuinValley_Text_HectorIntro::
-    .string "I'm pretty familiar with the land\n"
-    .string "around these parts.$"
-
-SixIsland_RuinValley_Text_HectorDefeat::
-    .string "You don't need to be so pushy.\n"
-    .string "I'll be happy to tell you.$"
-
-SixIsland_RuinValley_Text_HectorPostBattle::
-    .string "The door to the ruins…\n"
-    .string "It has these strange patterns\l"
-    .string "engraved on the outside.\p"
-    .string "I don't know what they mean,\n"
-    .string "though.$"

@@ -827,19 +827,6 @@ FiveIsland_MemorialPillar_Text_HaroldRematchIntro::
 	.string "I love birds for their down.\n"
 	.string "I didn't think I'd see you again!$"
 
-SixIsland_OutcastIsland_Text_TylorRematchIntro::
-	.string "I'm still having no luck at all.\n"
-	.string "A battle'd be a change of pace!$"
-
-SixIsland_OutcastIsland_Text_MymoRematchIntro::
-	.string "Gasp… Gasp…\p"
-	.string "I swam here from SIX ISLAND's port\n"
-	.string "in one go again.$"
-
-SixIsland_OutcastIsland_Text_NicoleRematchIntro::
-	.string "You always come along while I'm\n"
-	.string "swimming.$"
-
 SixIsland_OutcastIsland_Text_AvaRematchIntro::
 	.string "AVA: Let's have another\n"
 	.string "two-on-two marine battle today!$"
@@ -853,23 +840,9 @@ SixIsland_GreenPath_Text_JaclynRematchIntro::
 	.string "I envision my house, but TELEPORT\n"
 	.string "always brings me here!$"
 
-SixIsland_WaterPath_Text_RoseRematchIntro::
-	.string "Oh, hello.\n"
-	.string "A pleasant breeze is blowing again.$"
-
 SixIsland_WaterPath_Text_EdwardRematchIntro::
 	.string "Hehehe, I'm practicing in secret\n"
 	.string "again.$"
-
-SixIsland_WaterPath_Text_SamirRematchIntro::
-	.string "What, you're sick of seeing\n"
-	.string "SWIMMERS like me?\p"
-	.string "Aww, don't be hatin'!\n"
-	.string "Battle with me again.$"
-
-SixIsland_WaterPath_Text_DeniseRematchIntro::
-	.string "Sigh…\n"
-	.string "My boyfriend's busy again…$"
 
 SixIsland_WaterPath_Text_EarlRematchIntro::
 	.string "Come on, tell me, where are the\n"
@@ -883,10 +856,6 @@ SixIsland_WaterPath_Text_MiaRematchIntro::
 	.string "MIA: Hello, POKéMON!\n"
 	.string "It's time to battle again!$"
 
-SixIsland_RuinValley_Text_StanlyRematchIntro::
-	.string "There appear to be many secrets\n"
-	.string "still unsolved in this world.$"
-
 SixIsland_RuinValley_Text_FosterRematchIntro::
 	.string "Hi, didn't we meet before?\n"
 	.string "What compelled you to come back?$"
@@ -896,13 +865,6 @@ SixIsland_RuinValley_Text_LarryRematchIntro::
 	.string "mysterious stones on this island.\p"
 	.string "Have you discovered anything since\n"
 	.string "we last met?$"
-
-SixIsland_RuinValley_Text_DarylRematchIntro::
-	.string "A rematch with you, so high up!$"
-
-SixIsland_RuinValley_Text_HectorRematchIntro::
-	.string "I'm pretty familiar with the land\n"
-	.string "around these parts.$"
 
 SevenIsland_TrainerTower_Text_DarioRematchIntro::
 	.string "I sensed your approach.$"

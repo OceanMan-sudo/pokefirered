@@ -1,6 +1,6 @@
 # Six Island (started 27 December 2026)
 
-Status: **wild grass tables, REGIROCK, the HERACROSS lady's prizes and the old man's hint are built, waiting for the owner's test. Trainer teams, ALTERING CAVE and the water tables are drafts waiting for his answer.** The rival's POKéMON CENTER scene stays as it is.
+Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and the old man's hint are built, waiting for the owner's test. ALTERING CAVE and the water tables are drafts waiting for his answer.** The rival's POKéMON CENTER scene stays as it is.
 
 ## Owner's decisions (27 December)
 - Wild tables and levels below approved. Claude drafts the trainer teams, with a focus on HOENN.
@@ -20,17 +20,21 @@ Status: **wild grass tables, REGIROCK, the HERACROSS lady's prizes and the old m
 - **HERACROSS lady:** PP MAX for the first HERACROSS measured, LIFE ORB for one of 65.0 inches or more (about 27% of them). She tells you the size she wants. Flag 0x14E; the old NEST BALL flag now marks the PP MAX.
 - **Old man:** some POKéMON evolve when a certain item is used on them, such as METAL COAT on ONIX.
 
-## Drafts waiting for the owner
-### Trainers, 51-54 (rematches 4 levels higher, as on Five Island)
-**Owner, 27 December: 29 battles is far too many ("a trainer battle rush"), and he does not want to put much into this island.** Claude's suggestion, waiting for his answer: cut 17 and keep 12: EDWARD, MIU & MIA, EARL; JACLYN; the ROCKET, AVA & GEB; GARRET, CORDELL, JOANA, LAYTON; FOSTER, LARRY. Cut trainers are removed from the maps and from the VS SEEKER list.
-| Place | Teams |
-|---|---|
-| WATER PATH | ROSE: BRELOOM 52, ROSELIA 53. EDWARD: GRUMPIG 52, KECLEON 53. SAMIR: WHISCASH 52, CRAWDAUNT 53. DENISE: LUVDISC 52, MILOTIC 53. MIU & MIA: PLUSLE 52, MINUN 52. EARL: NOSEPASS 52, HARIYAMA 53 |
-| GREEN PATH | JACLYN: CHIMECHO 51, MEDICHAM 52, KIRLIA 53 |
-| OUTCAST ISLAND | ROCKET: MIGHTYENA 52, SWALOT 52, SEVIPER 53. TYLOR: FEEBAS 51, FEEBAS 51, WHISCASH 53. MYMO: PELIPPER 52, SHARPEDO 53. NICOLE: WALREIN 54. AVA & GEB: HUNTAIL 53, GOREBYSS 53 |
-| PATTERN BUSH | BETHANY: DELCATTY 52, ALTARIA 53. ALLISON: NUZLEAF 51, LINOONE 52, BRELOOM 53. GARRET: HERACROSS 54. JONAH: MASQUERAIN 52, BEAUTIFLY 52, DUSTOX 52. VANCE: VOLBEAT 52, ILLUMISE 52. NASH: SPINDA 52, SPINDA 52. CORDELL: CACNEA 51, CACTURNE 53. DALIA: CASTFORM 51, TROPIUS 53. JOANA: NINJASK 52, SHEDINJA 52. RILEY: MIGHTYENA 52, DUSCLOPS 52. MARCY: SWELLOW 52, VIGOROTH 53. LAYTON: TRAPINCH 51, VIBRAVA 53 |
-| RUIN VALLEY | STANLY: BALTOY 51, CLAYDOL 53. FOSTER: AGGRON 54. LARRY: LUNATONE 52, SOLROCK 52. DARYL: TORKOAL 52, CAMERUPT 53. HECTOR: SHELGON 52, EXPLOUD 53 |
+## Trainers (cut from 29 to 12, owner, 27 December)
+29 battles felt like "a trainer battle rush", and he doesn't want to put much into this island. The 17 are gone from the maps, scripts and VS SEEKER list. Teams, moves (Claude's) and rematches were read back out of the built game; not played.
 
+| Place | Kept, with new teams |
+|---|---|
+| WATER PATH | JUGGLER EDWARD: GRUMPIG 52, KECLEON 53. TWINS MIU & MIA: PLUSLE 52, MINUN 52. HIKER EARL: NOSEPASS 52, HARIYAMA 53 |
+| GREEN PATH | PSYCHIC JACLYN: CHIMECHO 51, MEDICHAM 52, KIRLIA 53 (knows TELEPORT, on purpose) |
+| OUTCAST ISLAND | ROCKET: MIGHTYENA 52, SWALOT 52, SEVIPER 53. SIS AND BRO AVA & GEB: HUNTAIL 53, GOREBYSS 53 |
+| PATTERN BUSH | BUG CATCHER GARRET: HERACROSS 54. YOUNGSTER CORDELL: CACNEA 51, CACTURNE 53. LASS JOANA: NINJASK 52, SHEDINJA 52. RUIN MANIAC LAYTON: TRAPINCH 51, VIBRAVA 53 |
+| RUIN VALLEY | RUIN MANIAC FOSTER: AGGRON 54. RUIN MANIAC LARRY: LUNATONE 52, SOLROCK 52 |
+
+- Rematches 4 levels higher once CELIO has the SAPPHIRE, as on Five Island. PATTERN BUSH and the ROCKET have none (FireRed).
+- Cut: ROSE, SAMIR, DENISE, TYLOR, MYMO, NICOLE, BETHANY, ALLISON, JONAH, VANCE, NASH, DALIA, RILEY, MARCY, STANLY, DARYL, HECTOR. Four of their numbers (579, 711, 713, 716) are now rematch teams; the other numbers are free.
+
+## Drafts waiting for the owner
 ### ALTERING CAVE
 One of nine each visit, equal chances, Lv 46-48: WHISMUR, POOCHYENA, SKITTY, SEEDOT, SLAKOTH, SPOINK, CHIMECHO, RALTS, BAGON. None is wild anywhere yet. Uses the nine tables and `VAR_ALTERING_CAVE_WILD_SET`, picked on entering.
 

@@ -582,7 +582,7 @@
 #define TRAINER_SIS_AND_BRO_AVA_GEB              576
 #define TRAINER_AROMA_LADY_ROSE                  577
 #define TRAINER_SWIMMER_MALE_SAMIR               578
-#define TRAINER_SWIMMER_FEMALE_DENISE            579
+#define TRAINER_RUIN_MANIAC_FOSTER_2             579 // Six Island VS SEEKER rematch, 27 December 2026 (was SWIMMER FEMALE DENISE)
 #define TRAINER_TWINS_MIU_MIA                    580
 #define TRAINER_HIKER_EARL                       581
 #define TRAINER_RUIN_MANIAC_FOSTER               582
@@ -714,12 +714,12 @@
 #define TRAINER_BIRD_KEEPER_MILO_2               708
 #define TRAINER_BIRD_KEEPER_CHAZ_2               709
 #define TRAINER_BIRD_KEEPER_HAROLD_2             710
-#define TRAINER_SWIMMER_FEMALE_NICOLE_2          711
+#define TRAINER_SIS_AND_BRO_AVA_GEB_2            711 // Six Island VS SEEKER rematch, 27 December 2026 (was SWIMMER FEMALE NICOLE 2)
 #define TRAINER_PSYCHIC_JACLYN_2                 712
-#define TRAINER_SWIMMER_MALE_SAMIR_2             713
+#define TRAINER_JUGGLER_EDWARD_2                 713 // Six Island VS SEEKER rematch, 27 December 2026 (was SWIMMER MALE SAMIR 2)
 #define TRAINER_HIKER_EARL_2                     714
 #define TRAINER_RUIN_MANIAC_LARRY_2              715
-#define TRAINER_POKEMANIAC_HECTOR_2              716
+#define TRAINER_TWINS_MIU_MIA_2                  716 // Six Island VS SEEKER rematch, 27 December 2026 (was POKEMANIAC HECTOR 2)
 #define TRAINER_PSYCHIC_DARIO_2                  717
 #define TRAINER_PSYCHIC_RODETTE_2                718
 #define TRAINER_JUGGLER_MASON_2                  719
