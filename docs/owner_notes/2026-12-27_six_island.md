@@ -1,6 +1,6 @@
 # Six Island (started 27 December 2026)
 
-Status: **everything tested and working (owner, 28 December).** After that test the BERRY HOUSE changed places with the town's house (below; walked through in an emulator). Open: three item swaps suggested (end of page).
+Status: **everything tested and working (owner, 28 December).** After that test the BERRY HOUSE changed places with the town's house (below; walked through in an emulator). Items stay as they are (owner, 28 December).
 
 ## Owner's decisions (27 December)
 - Wild tables and levels below approved. Claude drafts the trainer teams, with a focus on HOENN.
@@ -60,7 +60,7 @@ New lines (`SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHer
 
 - Also noted: OUTCAST ISLAND's ROCKET (9, 24) leaves with the WAREHOUSE Rockets.
 
-## Items (reviewed 28 December at his request; suggestions wait for his answer)
+## Items (reviewed 28 December; the owner keeps them all as they are, the suggestions below are dropped)
 | Place | Now | Claude's suggestion |
 |---|---|---|
 | WATER PATH (17, 87) | DRAGON SCALE (sold in Celadon) | RARE CANDY |
