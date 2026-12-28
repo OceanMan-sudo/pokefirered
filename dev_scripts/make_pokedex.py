@@ -281,12 +281,12 @@ def add_loc(table, sp, place, method, lo, hi, pct):
 
 
 # The Safari Zone's own surfing and fishing lists, used instead of its tables in wild_encounters.json
-SAFARI_WATER = []
+SAFARI_WATER = {"sSafari": [], "sHoennSafari": []}
 _saf = read("src/data/safari_water_encounters.h")
-for name, label in (("Surf", "Surfing"), ("OldRod", "Old Rod"), ("GoodRod", "Good Rod"), ("SuperRod", "Super Rod")):
-    mons = re.findall(r"\{ (\d+), (\d+), SPECIES_(\w+) \}", re.search(r"sSafari%sMons\[\] =(.*?)\};" % name, _saf, re.S).group(1))
-    chances = re.search(r"sSafari%sChances\[.*?\] = \{(.*?)\}" % name, _saf).group(1).split(",")
-    SAFARI_WATER += [(sp, label, int(lo), int(hi), int(c)) for (lo, hi, sp), c in zip(mons, chances)]
+for prefix, name, label in [(p, n, l) for p in SAFARI_WATER for n, l in (("Surf", "Surfing"), ("OldRod", "Old Rod"), ("GoodRod", "Good Rod"), ("SuperRod", "Super Rod"))]:
+    mons = re.findall(r"\{ (\d+), (\d+), SPECIES_(\w+) \}", re.search(r"%s%sMons\[\] =(.*?)\};" % (prefix, name), _saf, re.S).group(1))
+    chances = re.search(r"%s%sChances\[.*?\] = \{(.*?)\}" % (prefix, name), _saf).group(1).split(",")
+    SAFARI_WATER[prefix] += [(sp, label, int(lo), int(hi), int(c)) for (lo, hi, sp), c in zip(mons, chances)]
 
 WILD = {}
 wild = json.loads(read("src/data/wild_encounters.json"))
@@ -297,7 +297,10 @@ for grp in wild["wild_encounter_groups"]:
         place = map_name(enc["map"])
         if enc["map"].startswith("MAP_SAFARI_ZONE_"):
             enc = {k: v for k, v in enc.items() if k not in ("water_mons", "fishing_mons")}
-            for sp, label, lo, hi, pct in SAFARI_WATER:
+            hoenn = "Hoenn" in enc["base_label"]
+            if hoenn:
+                place += " (Hoenn Safari)"
+            for sp, label, lo, hi, pct in SAFARI_WATER["sHoennSafari" if hoenn else "sSafari"]:
                 add_loc(WILD, sp, place, label, lo, hi, pct)
         for field, rates, label in [("land_mons", LAND, "Grass"), ("water_mons", WATER, "Surfing"),
                                     ("rock_smash_mons", ROCK, "Rock Smash")]:
@@ -355,8 +358,7 @@ for sp, starter in (("CHIKORITA", "CHARMANDER"), ("CYNDAQUIL", "SQUIRTLE"), ("TO
     OTHER.setdefault(sp, set()).add("Gift: Route 14 ROOST CAFE, level 5, if you chose %s (for showing OAK's aide the hatched TOGEPI)" % SPECIES_NAMES.get(starter, starter.title()))
 for m in re.finditer(r"\.species\s*=\s*SPECIES_(\w+),.*?\.requestedSpecies\s*=\s*SPECIES_(\w+)", read("src/data/ingame_trades.h"), re.S):
     OTHER.setdefault(m.group(1), set()).add("In-game trade for %s" % SPECIES_NAMES.get(m.group(2), m.group(2)))
-for sp in re.findall(r"SPECIES_(RAIKOU|ENTEI|SUICUNE)", read("src/roamer.c")):
-    OTHER.setdefault(sp, set()).add("Roams Kanto after the post-game National Dex (depends on your starter)")
+OTHER.setdefault("LATIAS", set()).add("Roams Kanto at level 50 once every Hoenn Safari Pokémon is caught (Safari office nephew); if beaten, back after the next Hall of Fame")
 
 
 # ---------- page helpers ----------

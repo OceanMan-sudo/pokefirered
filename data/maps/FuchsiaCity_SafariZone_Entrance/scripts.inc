@@ -109,10 +109,40 @@ FuchsiaCity_SafariZone_Entrance_EventScript_AskEnterSafariZone::
 	goto FuchsiaCity_SafariZone_Entrance_EventScript_ForcePlayerBack
 	end
 
+@ With the RAINBOW PASS he also offers the HOENN SAFARI, which only swaps the wild POKeMON (28 December 2026).
+@ VAR_HOENN_SAFARI_VISIT holds the choice (SAFARI_SET_*: 1 normal, 2 HOENN; 0 before he first mentions it)
 FuchsiaCity_SafariZone_Entrance_EventScript_TryEnterSafariZone::
 	call FuchsiaCity_SafariZone_Entrance_EventScript_CheckSpaceForMons
 	checkmoney 500
 	goto_if_eq VAR_RESULT, FALSE, FuchsiaCity_SafariZone_Entrance_EventScript_NotEnoughMoney
+	goto_if_lt VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, FuchsiaCity_SafariZone_Entrance_EventScript_PayAndEnter
+	call_if_eq VAR_HOENN_SAFARI_VISIT, 0, FuchsiaCity_SafariZone_Entrance_EventScript_IntroduceHoennSafari
+	message FuchsiaCity_SafariZone_Entrance_Text_WhichSafari
+	waitmessage
+	dynmultichoice 28, 0, FALSE, 3, 0, DYN_MULTICHOICE_CB_NONE, Safari_Text_MenuKanto, Safari_Text_MenuHoenn, Safari_Text_MenuExit
+	switch VAR_RESULT
+	case 0, FuchsiaCity_SafariZone_Entrance_EventScript_ChoseNormalSafari
+	case 1, FuchsiaCity_SafariZone_Entrance_EventScript_ChoseHoennSafari
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_OkayPleaseComeAgain
+	goto FuchsiaCity_SafariZone_Entrance_EventScript_ForcePlayerBack
+	end
+
+FuchsiaCity_SafariZone_Entrance_EventScript_IntroduceHoennSafari::
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_HoennSafariOpen
+	setvar VAR_HOENN_SAFARI_VISIT, 1
+	return
+
+FuchsiaCity_SafariZone_Entrance_EventScript_ChoseNormalSafari::
+	setvar VAR_HOENN_SAFARI_VISIT, 1
+	goto FuchsiaCity_SafariZone_Entrance_EventScript_PayAndEnter
+	end
+
+FuchsiaCity_SafariZone_Entrance_EventScript_ChoseHoennSafari::
+	setvar VAR_HOENN_SAFARI_VISIT, 2
+	goto FuchsiaCity_SafariZone_Entrance_EventScript_PayAndEnter
+	end
+
+FuchsiaCity_SafariZone_Entrance_EventScript_PayAndEnter::
 	removemoney 500
 	updatemoneybox
 	msgbox FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls
@@ -202,5 +232,10 @@ FuchsiaCity_SafariZone_Entrance_EventScript_InfoAttendant::
 
 FuchsiaCity_SafariZone_Entrance_EventScript_ExplainSafariZone::
 	msgbox FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone
+	call_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, FuchsiaCity_SafariZone_Entrance_EventScript_ExplainHoennSafari
 	release
 	end
+
+FuchsiaCity_SafariZone_Entrance_EventScript_ExplainHoennSafari::
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_ExplainHoennSafari
+	return

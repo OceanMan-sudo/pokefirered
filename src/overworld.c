@@ -344,6 +344,7 @@ static void Overworld_ResetStateOnContinue(void)
     FlagClear(FLAG_SYS_SAFARI_MODE);
     VarSet(VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 0);
     ChooseAmbientCrySpecies();
+    StopRoamingBeast();
     UpdateLocationHistoryForRoamer();
     RoamerMoveToOtherLocationSet();
 }

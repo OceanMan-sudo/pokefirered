@@ -2815,8 +2815,8 @@ void GiveAwayPartyMon(void)
 // VAR_0x8005 = map number. Each species is counted once. Used by "catch every POKeMON in an area"
 // rewards: CountUncaughtWildSpecies checks grass, water, Rock Smash and fishing (the Route 5 card
 // shop scientist); CountUncaughtGrassSpecies checks only the grass (the Route 11 survey nurse).
-// safari: count over all four Safari Zone areas together (VAR_0x8004/5 ignored)
-static u16 CountUncaughtSpeciesInTables(bool8 grassOnly, bool8 safari)
+// safariSet: SAFARI_SET_KANTO or SAFARI_SET_HOENN counts over that SAFARI's four areas together (VAR_0x8004/5 ignored)
+static u16 CountUncaughtSpeciesInTables(bool8 grassOnly, u8 safariSet)
 {
     u16 checked[4 * (LAND_WILD_COUNT + WATER_WILD_COUNT + ROCK_WILD_COUNT + FISH_WILD_COUNT)];
     const struct WildPokemon *mons;
@@ -2827,9 +2827,9 @@ static u16 CountUncaughtSpeciesInTables(bool8 grassOnly, bool8 safari)
 
     for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
     {
-        if (safari)
+        if (safariSet != SAFARI_SET_NONE)
         {
-            if (!IsSafariZoneWildArea(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum))
+            if (GetSafariSetOfHeader(&gWildMonHeaders[i]) != safariSet)
                 continue;
         }
         else if (gWildMonHeaders[i].mapGroup != gSpecialVar_0x8004 || gWildMonHeaders[i].mapNum != gSpecialVar_0x8005)
@@ -2862,23 +2862,29 @@ static u16 CountUncaughtSpeciesInTables(bool8 grassOnly, bool8 safari)
 
 u16 CountUncaughtWildSpecies(void)
 {
-    return CountUncaughtSpeciesInTables(FALSE, FALSE);
+    return CountUncaughtSpeciesInTables(FALSE, SAFARI_SET_NONE);
 }
 
 u16 CountUncaughtGrassSpecies(void)
 {
-    return CountUncaughtSpeciesInTables(TRUE, FALSE);
+    return CountUncaughtSpeciesInTables(TRUE, SAFARI_SET_NONE);
 }
 
 // Safari Zone challenge (Safari office nephew, 13 December 2026): species in all four Safari areas
 // (grass, surfing and fishing) not yet caught, each counted once.
 u16 CountUncaughtSafariSpecies(void)
 {
-    return CountUncaughtSpeciesInTables(FALSE, TRUE);
+    return CountUncaughtSpeciesInTables(FALSE, SAFARI_SET_KANTO);
 }
 
-// Every species in the four Safari areas' tables, each once, in national POKeDEX order; returns how many.
-u16 GetSafariZoneSpeciesList(u16 *out, u16 max)
+// The nephew's second challenge: the HOENN SAFARI (28 December 2026)
+u16 CountUncaughtHoennSafariSpecies(void)
+{
+    return CountUncaughtSpeciesInTables(FALSE, SAFARI_SET_HOENN);
+}
+
+// Every species in the four areas of one SAFARI (SAFARI_SET_*), each once, in national POKeDEX order; returns how many.
+u16 GetSafariZoneSpeciesList(u16 *out, u16 max, u8 safariSet)
 {
     const struct WildPokemon *mons;
     const u8 *chances;
@@ -2887,7 +2893,7 @@ u16 GetSafariZoneSpeciesList(u16 *out, u16 max)
 
     for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
     {
-        if (!IsSafariZoneWildArea(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum))
+        if (GetSafariSetOfHeader(&gWildMonHeaders[i]) != safariSet)
             continue;
         for (j = 0; j < WILD_TABLE_COUNT; j++)
         {
@@ -2922,6 +2928,7 @@ u16 GetSafariZoneSpeciesList(u16 *out, u16 max)
 
 // Debug menu PROGRESS > SAFARI DEX DONE (13 December 2026): every species in the four Safari areas'
 // tables (grass, surf, Rock Smash, fishing) is marked as seen and caught in the POKeDEX.
+// VAR_0x8004 = SAFARI_SET_KANTO or SAFARI_SET_HOENN
 void DebugMenu_SetSafariSpeciesCaught(void)
 {
     const struct WildPokemon *mons;
@@ -2931,7 +2938,7 @@ void DebugMenu_SetSafariSpeciesCaught(void)
 
     for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(UNDEFINED); i++)
     {
-        if (!IsSafariZoneWildArea(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum))
+        if (GetSafariSetOfHeader(&gWildMonHeaders[i]) != gSpecialVar_0x8004)
             continue;
         for (j = 0; j < WILD_TABLE_COUNT; j++)
         {

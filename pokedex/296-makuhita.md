@@ -33,6 +33,7 @@
 | Mt. Ember Ruby Path B2F | Grass | 45–47 | 20% |
 | Mt. Ember Ruby Path B2F Stairs | Grass | 45–47 | 20% |
 | Mt. Ember Ruby Path B3F | Grass | 45–47 | 20% |
+| Safari Zone East (Hoenn Safari) | Grass | 38–40 | 20% |
 
 ## Level-up moves
 

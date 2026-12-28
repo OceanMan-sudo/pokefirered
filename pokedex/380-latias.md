@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Roams Kanto at level 50 once every Hoenn Safari Pokémon is caught (Safari office nephew); if beaten, back after the next Hall of Fame
 
 ## Level-up moves
 

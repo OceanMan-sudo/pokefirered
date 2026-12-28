@@ -27,6 +27,10 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Safari Zone Center (Hoenn Safari) | Super Rod | 42–44 | 50% |
+| Safari Zone East (Hoenn Safari) | Super Rod | 42–44 | 50% |
+| Safari Zone North (Hoenn Safari) | Super Rod | 42–44 | 50% |
+| Safari Zone West (Hoenn Safari) | Super Rod | 42–44 | 50% |
 | Six Island Ruin Valley | Super Rod | 45–50 | 40% |
 | Six Island Ruin Valley | Surfing | 47–49 | 15% |
 

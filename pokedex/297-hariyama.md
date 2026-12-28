@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Makuhita.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Safari Zone East (Hoenn Safari) | Grass | 42–44 | 10% |
 
 ## Level-up moves
 

@@ -45,3 +45,33 @@ static const struct WildPokemon sSafariSuperRodMons[] =
     { 30, 35, SPECIES_DRAGONAIR },
 };
 static const u8 sSafariSuperRodChances[ARRAY_COUNT(sSafariSuperRodMons)] = { 40, 35, 10, 10, 5 };
+
+// The HOENN SAFARI's own lists (owner, 28 December 2026), used on a HOENN visit
+static const struct WildPokemon sHoennSafariSurfMons[] =
+{
+    { 35, 38, SPECIES_LOTAD },
+    { 35, 38, SPECIES_SURSKIT },
+    { 42, 44, SPECIES_LOMBRE },
+    { 42, 44, SPECIES_MASQUERAIN },
+};
+static const u8 sHoennSafariSurfChances[ARRAY_COUNT(sHoennSafariSurfMons)] = { 35, 35, 15, 15 };
+
+static const struct WildPokemon sHoennSafariOldRodMons[] =
+{
+    { 35, 37, SPECIES_BARBOACH },
+};
+static const u8 sHoennSafariOldRodChances[ARRAY_COUNT(sHoennSafariOldRodMons)] = { 100 };
+
+static const struct WildPokemon sHoennSafariGoodRodMons[] =
+{
+    { 35, 38, SPECIES_BARBOACH },
+    { 36, 39, SPECIES_CORPHISH },
+};
+static const u8 sHoennSafariGoodRodChances[ARRAY_COUNT(sHoennSafariGoodRodMons)] = { 50, 50 };
+
+static const struct WildPokemon sHoennSafariSuperRodMons[] =
+{
+    { 42, 44, SPECIES_WHISCASH },
+    { 42, 44, SPECIES_CRAWDAUNT },
+};
+static const u8 sHoennSafariSuperRodChances[ARRAY_COUNT(sHoennSafariSuperRodMons)] = { 50, 50 };

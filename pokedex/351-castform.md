@@ -25,6 +25,10 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Safari Zone West (Hoenn Safari) | Grass | 50 | 5% |
+
 - Gift: Celadon City Condominiums Roof Room, level 25
 
 ## Level-up moves

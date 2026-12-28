@@ -498,6 +498,10 @@ gSpecials::
 	def_special TimeTrial_DebugReset
 	def_special TimeTrial_DebugSetBest
 	def_special CountUncaughtSafariSpecies
+	def_special CountUncaughtHoennSafariSpecies
+	def_special IsRoamerActive
+	def_special RespawnRoamer
+	def_special DebugMenu_LatiasHere
 	def_special DebugMenu_SetSafariSpeciesCaught
 	def_special SafariDex_PushList
 	def_special WonderTrade_GetTier

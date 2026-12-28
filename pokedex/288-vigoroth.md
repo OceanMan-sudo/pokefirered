@@ -28,6 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Safari Zone North (Hoenn Safari) | Grass | 47 | 5% |
 | Seven Island Sevault Canyon Entrance | Grass | 46–49 | 20% |
 
 ## Level-up moves

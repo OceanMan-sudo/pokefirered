@@ -27,6 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Safari Zone Center (Hoenn Safari) | Grass | 38–40 | 10% |
 | Six Island Water Path | Grass | 46–49 | 15% |
 
 ## Level-up moves

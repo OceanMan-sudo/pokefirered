@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Safari Zone West (Hoenn Safari) | Grass | 35–38 | 20% |
 | Six Island Water Path | Grass | 46–49 | 30% |
 
 ## Level-up moves

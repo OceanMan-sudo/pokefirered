@@ -679,6 +679,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Route 17 | **Grass/floor:** Doduo 24–26, Ponyta 24–26, Raticate 25–27, Fearow 25–27, Koffing 24–26 (12 December) |
 | Route 18 | **Grass/floor:** Koffing 20–22, Doduo 24–26, Raticate 25–29, Fearow 25, Ariados 26–28, Dodrio 27–29, Weezing 29 |
 | Safari Zone | All four areas changed 14 December, Lv 22–35; the same surfing and fishing in each. Species, levels and chances: [notes](docs/owner_notes/2026-12-14_safari_zone.md) |
+| Hoenn Safari | The same four areas on a Hoenn visit (RAINBOW PASS, asked by the entrance clerk): 40 Hoenn species, Lv 35–50. Tables: [notes](docs/owner_notes/2026-12-28_hoenn_safari.md) (28 December) |
 | Route 21 North | **Grass/floor:** Poliwag 31–34, Poliwhirl 34–37, Tangela 34–37, Skiploom 34–37, Furret 34–37<br>**Surf:** Tentacool 25–40, Tentacruel 37–40, Remoraid 34–38, Qwilfish 34–38, Mantine 37–40<br>**Fishing:** Magikarp 5–15, Horsea 5–25, Krabby 5–15, Gyarados 15–25, Seadra 25–35, Psyduck 25–35 |
 | Route 22 | **Grass/floor:** Nidoran♀ 3, Nidoran♂ 3, Mankey 4, Hoppip 2, Spearow 2–5, Jigglypuff 5<br>**Surf:** Psyduck 20–40<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
 | Route 23 | **Grass/floor:** Arbok 44, Sandslash 44, Primeape 45–46, Fearow 45–47, Donphan 45–48, Tyrogue 44–48<br>**Surf:** Golduck 42–45, Poliwhirl 42–44, Azumarill 43–45, Slowbro 44–46, Gyarados 45–48<br>**Fishing:** Magikarp 5–15, Poliwag 5–25, Goldeen 5–15, Remoraid 5, Poliwhirl 20–30, Gyarados 15–25, Psyduck 15–35 |
@@ -700,5 +701,6 @@ I checked wild tables, gifts, set encounters, evolution, and breeding and in-gam
 Also limited:
 - **Lugia and Ho-Oh** need the MYSTIC TICKET (Route 5 card shop quest), and **Deoxys** the AURORATICKET (STEVEN, Pewter Museum 2F).
 - **Bulbasaur, Charmander and Squirtle:** two of the three per save. One is the starter choice; the one your rival didn't take can be picked up from OAK's desk (level 5) after the Champion, once you've caught 60 or more species and talked to OAK (25 December).
-- **Raikou, Entei and Suicune** roam after the Sevii Islands quest, as in the original (one per save).
+- **Raikou, Entei and Suicune** can't be caught for now: they no longer roam (28 December) and get encounters of their own later.
+- **Latias** (level 50) roams Kanto once every Hoenn Safari Pokémon is caught and the Safari nephew is told (28 December).
 - **Generation 3** Pokémon were not checked for completeness.

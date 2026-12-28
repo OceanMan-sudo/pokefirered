@@ -30,6 +30,10 @@
 |---|---|---|---|
 | Four Island | Good Rod | 30–35 | 60% |
 | Four Island | Surfing | 45–47 | 40% |
+| Safari Zone Center (Hoenn Safari) | Surfing | 35–38 | 35% |
+| Safari Zone East (Hoenn Safari) | Surfing | 35–38 | 35% |
+| Safari Zone North (Hoenn Safari) | Surfing | 35–38 | 35% |
+| Safari Zone West (Hoenn Safari) | Surfing | 35–38 | 35% |
 
 ## Level-up moves
 

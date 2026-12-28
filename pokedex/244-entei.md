@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-- Roams Kanto after the post-game National Dex (depends on your starter)
+Not found in the wild in FireRed.
 
 ## Level-up moves
 

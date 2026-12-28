@@ -28,6 +28,7 @@ Does not evolve.
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Five Island Meadow | Grass | 46–48 | 15% |
+| Safari Zone East (Hoenn Safari) | Grass | 47 | 5% |
 
 ## Level-up moves
 

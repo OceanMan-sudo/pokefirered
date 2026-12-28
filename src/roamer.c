@@ -2,8 +2,13 @@
 #include "random.h"
 #include "overworld.h"
 #include "field_specials.h"
+#include "pokedex.h"
+#include "pokemon.h"
 #include "constants/maps.h"
 #include "constants/region_map_sections.h"
+
+// LATIAS is the only roaming Pokémon (owner, 28 December 2026): it starts when the Safari nephew sets
+// the player loose on it (VAR_HOENN_SAFARI_CHALLENGE 2). RAIKOU, ENTEI and SUICUNE never roam.
 
 // Despite having a variable to track it, the roamer is
 // hard-coded to only ever be in map group 3
@@ -79,27 +84,10 @@ void ClearRoamerData(void)
     }
 }
 
-#define GetRoamerSpecies() ({\
-    u16 a;\
-    switch (GetStarterSpecies())\
-    {\
-    default:\
-        a = SPECIES_RAIKOU;\
-        break;\
-    case SPECIES_BULBASAUR:\
-        a = SPECIES_ENTEI;\
-        break;\
-    case SPECIES_CHARMANDER:\
-        a = SPECIES_SUICUNE;\
-        break;\
-    }\
-    a;\
-})
-
 void CreateInitialRoamerMon(void)
 {
     struct Pokemon * mon = &gEnemyParty[0];
-    u16 species = GetRoamerSpecies();
+    u16 species = SPECIES_LATIAS;
     CreateMon(mon, species, 50, USE_RANDOM_IVS, FALSE, 0, OT_ID_PLAYER_ID, 0);
     ROAMER->species = species;
     ROAMER->level = 50;
@@ -121,6 +109,38 @@ void InitRoamer(void)
 {
     ClearRoamerData();
     CreateInitialRoamerMon();
+}
+
+bool16 IsRoamerActive(void)
+{
+    return ROAMER->active ? TRUE : FALSE;
+}
+
+// After every Hall of Fame: a LATIAS that was beaten roams again. One still roaming keeps its HP.
+void RespawnRoamer(void)
+{
+    if (!ROAMER->active && !GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_LATIAS), FLAG_GET_CAUGHT))
+        InitRoamer();
+}
+
+// On loading a save: a beast from before 28 December 2026 stops roaming
+void StopRoamingBeast(void)
+{
+    if (ROAMER->species != SPECIES_NONE && ROAMER->species != SPECIES_LATIAS)
+        ClearRoamerData();
+}
+
+// Debug menu: LATIAS roams (again) and is on the map the player is on, if that is one it can visit
+void DebugMenu_LatiasHere(void)
+{
+    u32 i;
+
+    InitRoamer();
+    for (i = 0; i < NUM_LOCATION_SETS; i++)
+    {
+        if (gSaveBlock1Ptr->location.mapGroup == ROAMER_MAP_GROUP && gSaveBlock1Ptr->location.mapNum == sRoamerLocations[i][0])
+            sRoamerLocation[MAP_NUM] = sRoamerLocations[i][0];
+    }
 }
 
 void UpdateLocationHistoryForRoamer(void)
@@ -209,14 +229,9 @@ void CreateRoamerMonInstance(void)
     struct Pokemon *mon = &gEnemyParty[0];
     ZeroEnemyPartyMons();
     CreateMonWithIVsPersonality(mon, ROAMER->species, ROAMER->level, ROAMER->ivs, ROAMER->personality);
-// The roamer's status field is u8, but SetMonData expects status to be u32, so will set the roamer's status
-// using the status field and the following 3 bytes (cool, beauty, and cute).
-#ifdef BUGFIX
+    // The roamer's status field is u8, but SetMonData expects a u32 (the original game's bug, fixed)
     status = ROAMER->status;
     SetMonData(mon, MON_DATA_STATUS, &status);
-#else
-    SetMonData(mon, MON_DATA_STATUS, &ROAMER->status);
-#endif
     SetMonData(mon, MON_DATA_HP, &ROAMER->hp);
     SetMonData(mon, MON_DATA_COOL, &ROAMER->cool);
     SetMonData(mon, MON_DATA_BEAUTY, &ROAMER->beauty);

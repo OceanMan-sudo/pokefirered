@@ -25,6 +25,10 @@
 
 ## Where to find it (FireRed)
 
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Safari Zone West (Hoenn Safari) | Grass | 35–37 | 10% |
+
 - Egg gift: Five Island Water Labyrinth
 
 ## Level-up moves

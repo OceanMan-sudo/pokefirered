@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Safari Zone West (Hoenn Safari) | Grass | 38–40 | 10% |
 | Six Island Ruin Valley | Grass | 46–49 | 30% |
 
 ## Level-up moves

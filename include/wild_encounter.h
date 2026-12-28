@@ -22,6 +22,14 @@ enum
     WILD_TABLE_COUNT
 };
 
+// The Safari Zone's two sets of tables; also the values of VAR_HOENN_SAFARI_VISIT
+enum
+{
+    SAFARI_SET_NONE,
+    SAFARI_SET_KANTO,
+    SAFARI_SET_HOENN,
+};
+
 struct WildPokemon
 {
     u8 minLevel;
@@ -49,6 +57,8 @@ extern const struct WildPokemonHeader gWildMonHeaders[];
 
 void DisableWildEncounters(bool8 disabled);
 bool8 IsSafariZoneWildArea(u8 mapGroup, u8 mapNum);
+u8 GetSafariSetOfHeader(const struct WildPokemonHeader *header);
+u8 GetCurrentSafariSet(void);
 const struct WildPokemon *GetWildMonTable(const struct WildPokemonHeader *header, u8 table, const u8 **chances, u8 *count);
 bool8 StandardWildEncounter(u32 currMetatileAttrs, u16 previousMetaTileBehavior);
 bool8 SweetScentWildEncounter(void);

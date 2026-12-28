@@ -115,7 +115,7 @@ static void SafariDex_PrintRow(u8 windowId, u32 species, u8 y)
         FillWindowPixelRect(windowId, PIXEL_FILL(1), SAFARI_DEX_BALL_X, y + 4, 8, 8);
 }
 
-// Special: puts every SAFARI ZONE species (POKeDEX order) on the dynamic multichoice stack, for
+// Special: puts every species of the SAFARI in VAR_0x8004 (SAFARI_SET_KANTO or SAFARI_SET_HOENN; POKeDEX order) on the dynamic multichoice stack, for
 // `dynmultistack ... DYN_MULTICHOICE_CB_SAFARI_DEX`. STR_VAR_1 = how many are caught, STR_VAR_2 = how many there are.
 void SafariDex_PushList(void)
 {
@@ -124,7 +124,7 @@ void SafariDex_PushList(void)
     struct ListMenuItem item;
     u8 *label;
 
-    count = GetSafariZoneSpeciesList(species, ARRAY_COUNT(species));
+    count = GetSafariZoneSpeciesList(species, ARRAY_COUNT(species), gSpecialVar_0x8004);
     for (i = 0; i < count; i++)
     {
         label = Alloc(POKEMON_NAME_LENGTH + 1);

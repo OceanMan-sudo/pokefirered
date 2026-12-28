@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Safari Zone Center (Hoenn Safari) | Grass | 38–40 | 20% |
 | Six Island Altering Cave | Grass | 46–48 | 100% |
 
 ## Level-up moves

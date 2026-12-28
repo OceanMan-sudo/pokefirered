@@ -27,6 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Safari Zone North (Hoenn Safari) | Grass | 39–41 | 10% |
 | Six Island Pattern Bush | Grass | 46–48 | 10% |
 
 ## Level-up moves

@@ -9,7 +9,7 @@ Status: **built; the RUBY quest is tested and good (owner, 27 December).** His o
 | 2 | Mt. Ember (37-39, 43): two Rockets dig open a cave, one gives away the first WAREHOUSE password ("GOLDEEN need log"). Fight both, they leave | 4 |
 | 3 | Ruby Path: 1F to B5F, ROCK SMASH and STRENGTH, braille on B4F and B5F, RUBY on B5F. No trainers or item balls | `FLAG_GOT_RUBY` |
 | 4 | CELIO takes the RUBY and the TRI-PASS, gives the RAINBOW PASS: Islands 4-7 | 5 |
-| 5 | Later, SAPPHIRE to CELIO: link with HOENN, a beast starts roaming, the CERULEAN CAVE guard leaves, LORELEI is home | 6, then 7 |
+| 5 | Later, SAPPHIRE to CELIO: link with HOENN (no beast roams since 28 December), the CERULEAN CAVE guard leaves, LORELEI is home | 6, then 7 |
 
 - Rockets: new teams, below.
 - Ruby Path wild table: same as the other Mt. Ember caves, 37-42. The path can only be entered after CELIO asks, so it can be postgame-only.

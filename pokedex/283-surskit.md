@@ -27,6 +27,10 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Safari Zone Center (Hoenn Safari) | Surfing | 35–38 | 35% |
+| Safari Zone East (Hoenn Safari) | Surfing | 35–38 | 35% |
+| Safari Zone North (Hoenn Safari) | Surfing | 35–38 | 35% |
+| Safari Zone West (Hoenn Safari) | Surfing | 35–38 | 35% |
 | Six Island Pattern Bush | Grass | 46–48 | 20% |
 | Six Island Ruin Valley | Surfing | 45–47 | 40% |
 

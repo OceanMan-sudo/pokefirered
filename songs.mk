@@ -878,3 +878,6 @@ $(MID_SUBDIR)/mus_rse_vs_kyogre_groudon.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_rse_mt_chimney.s: %.s: %.mid
 	$(MID) $< $@ -E -R$(STD_REVERB) -G203 -V078
+
+$(MID_SUBDIR)/mus_rse_vs_wild.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G204 -V080 -P1

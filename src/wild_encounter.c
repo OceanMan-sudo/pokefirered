@@ -184,28 +184,66 @@ bool8 IsSafariZoneWildArea(u8 mapGroup, u8 mapNum)
          || mapNum == MAP_NUM(SAFARI_ZONE_NORTH) || mapNum == MAP_NUM(SAFARI_ZONE_WEST));
 }
 
+// The Safari Zone's maps have two tables each in wild_encounters.json: the normal SAFARI, then the HOENN SAFARI.
+// SAFARI_SET_NONE for any other map (28 December 2026)
+u8 GetSafariSetOfHeader(const struct WildPokemonHeader *header)
+{
+    const struct WildPokemonHeader *other;
+
+    if (!IsSafariZoneWildArea(header->mapGroup, header->mapNum))
+        return SAFARI_SET_NONE;
+    for (other = gWildMonHeaders; other < header; other++)
+    {
+        if (other->mapGroup == header->mapGroup && other->mapNum == header->mapNum)
+            return SAFARI_SET_HOENN;
+    }
+    return SAFARI_SET_KANTO;
+}
+
+// Which SAFARI this visit is for, chosen at the entrance counter
+u8 GetCurrentSafariSet(void)
+{
+    if (VarGet(VAR_HOENN_SAFARI_VISIT) == SAFARI_SET_HOENN)
+        return SAFARI_SET_HOENN;
+    return SAFARI_SET_KANTO;
+}
+
+#define SAFARI_WATER_TABLE(name)             \
+{                                            \
+    *chances = name##Chances;                \
+    *count = ARRAY_COUNT(name##Mons);        \
+    return name##Mons;                       \
+}
+
 // The Safari Zone's own surfing and fishing lists (src/data/safari_water_encounters.h).
 // NULL for grass and Rock Smash, which use the normal tables.
-static const struct WildPokemon *GetSafariWaterTable(u8 table, const u8 **chances, u8 *count)
+static const struct WildPokemon *GetSafariWaterTable(u8 set, u8 table, const u8 **chances, u8 *count)
 {
+    if (set == SAFARI_SET_HOENN)
+    {
+        switch (table)
+        {
+        case WILD_TABLE_WATER:
+            SAFARI_WATER_TABLE(sHoennSafariSurf)
+        case WILD_TABLE_OLD_ROD:
+            SAFARI_WATER_TABLE(sHoennSafariOldRod)
+        case WILD_TABLE_GOOD_ROD:
+            SAFARI_WATER_TABLE(sHoennSafariGoodRod)
+        case WILD_TABLE_SUPER_ROD:
+            SAFARI_WATER_TABLE(sHoennSafariSuperRod)
+        }
+        return NULL;
+    }
     switch (table)
     {
     case WILD_TABLE_WATER:
-        *chances = sSafariSurfChances;
-        *count = ARRAY_COUNT(sSafariSurfMons);
-        return sSafariSurfMons;
+        SAFARI_WATER_TABLE(sSafariSurf)
     case WILD_TABLE_OLD_ROD:
-        *chances = sSafariOldRodChances;
-        *count = ARRAY_COUNT(sSafariOldRodMons);
-        return sSafariOldRodMons;
+        SAFARI_WATER_TABLE(sSafariOldRod)
     case WILD_TABLE_GOOD_ROD:
-        *chances = sSafariGoodRodChances;
-        *count = ARRAY_COUNT(sSafariGoodRodMons);
-        return sSafariGoodRodMons;
+        SAFARI_WATER_TABLE(sSafariGoodRod)
     case WILD_TABLE_SUPER_ROD:
-        *chances = sSafariSuperRodChances;
-        *count = ARRAY_COUNT(sSafariSuperRodMons);
-        return sSafariSuperRodMons;
+        SAFARI_WATER_TABLE(sSafariSuperRod)
     }
     return NULL;
 }
@@ -260,7 +298,7 @@ const struct WildPokemon *GetWildMonTable(const struct WildPokemonHeader *header
         return NULL;
     }
     if (table != WILD_TABLE_LAND && table != WILD_TABLE_ROCK_SMASH && IsSafariZoneWildArea(header->mapGroup, header->mapNum))
-        return GetSafariWaterTable(table, chances, count);
+        return GetSafariWaterTable(GetSafariSetOfHeader(header), table, chances, count);
     if (table >= WILD_TABLE_OLD_ROD)
         *chances = &sFishSlotChances[first];
     return &info->wildPokemon[first];
@@ -270,7 +308,7 @@ static const struct WildPokemon *ChooseSafariWaterMon(u8 table)
 {
     const u8 *chances;
     u8 count, i;
-    const struct WildPokemon *mons = GetSafariWaterTable(table, &chances, &count);
+    const struct WildPokemon *mons = GetSafariWaterTable(GetCurrentSafariSet(), table, &chances, &count);
     u8 rand = Random() % 100;
 
     for (i = 0; i < count - 1; i++)
@@ -340,6 +378,9 @@ u16 GetCurrentMapWildMonHeaderId(void)
 
                 i += alteringCaveId;
             }
+
+            if (GetSafariSetOfHeader(wildHeader) == SAFARI_SET_KANTO && GetCurrentSafariSet() == SAFARI_SET_HOENN)
+                continue; // the HOENN SAFARI's table comes later in the list
 
             if (!UnlockedTanobyOrAreNotInTanoby())
                 break;

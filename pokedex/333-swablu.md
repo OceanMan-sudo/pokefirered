@@ -28,6 +28,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Five Island Memorial Pillar | Grass | 45–47 | 30% |
+| Safari Zone West (Hoenn Safari) | Grass | 38–40 | 20% |
 
 ## Level-up moves
 

@@ -447,7 +447,7 @@ static void DexNav_BuildArea(u16 currentHeaderId)
     u16 i, k;
     u8 mapsec = gMapHeader.regionMapSectionId;
     const struct MapHeader *mapHeader;
-    bool8 seenMap;
+    bool8 seenMap, isSafari;
 
     memset(&sDexNav->area, 0, sizeof(sDexNav->area));
     sDexNav->hasOtherFloors = FALSE;
@@ -459,10 +459,15 @@ static void DexNav_BuildArea(u16 currentHeaderId)
         if (mapHeader->regionMapSectionId != mapsec)
             continue;
 
+        // The Safari Zone: only the tables of this visit's SAFARI (normal or HOENN)
+        isSafari = (GetSafariSetOfHeader(header) != SAFARI_SET_NONE);
+        if (isSafari && GetSafariSetOfHeader(header) != GetCurrentSafariSet())
+            continue;
+
         // A map with several tables (Altering Cave) counts once: the table in use here,
         // otherwise its first one
         seenMap = FALSE;
-        for (k = 0; k < i; k++)
+        for (k = 0; k < i && !isSafari; k++)
         {
             if (gWildMonHeaders[k].mapGroup == header->mapGroup && gWildMonHeaders[k].mapNum == header->mapNum)
             {

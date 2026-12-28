@@ -24,6 +24,7 @@ EventScript_ResetLegendaries::
 	call_if_unset FLAG_CAUGHT_GROUDON, EventScript_RespawnGroudon
 	call_if_unset FLAG_CAUGHT_KYOGRE, EventScript_RespawnKyogre
 	call_if_unset FLAG_CAUGHT_RAYQUAZA, EventScript_RespawnRayquaza
+	call_if_eq VAR_HOENN_SAFARI_CHALLENGE, 2, EventScript_RespawnLatias
 	return
 
 @ The Power Plant roof ZAPDOS comes back after every Hall of Fame until it is caught
@@ -69,6 +70,11 @@ EventScript_RespawnKyogre::
 @ The SKY PILLAR RAYQUAZA too
 EventScript_RespawnRayquaza::
 	clearflag FLAG_FOUGHT_RAYQUAZA
+	return
+
+@ LATIAS roams KANTO again after every Hall of Fame until it is caught
+EventScript_RespawnLatias::
+	special RespawnRoamer
 	return
 
 EventScript_ResetEliteFourEnd::

@@ -71,3 +71,29 @@ FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone::
 FuchsiaCity_SafariZone_Entrance_Text_SorryYoureARegularHere::
     .string "Sorry, you're a regular here!$"
 
+
+FuchsiaCity_SafariZone_Entrance_Text_HoennSafariOpen::
+    .string "Oh! Is that a RAINBOW PASS?\p"
+    .string "Then you're welcome in our new\n"
+    .string "HOENN SAFARI, too!\p"
+    .string "It's home to POKéMON brought in\n"
+    .string "from the faraway HOENN region!$"
+
+FuchsiaCity_SafariZone_Entrance_Text_WhichSafari::
+    .string "Which SAFARI would you like to\n"
+    .string "visit today?$"
+
+FuchsiaCity_SafariZone_Entrance_Text_ExplainHoennSafari::
+    .string "The HOENN SAFARI has the same\n"
+    .string "four zones and the same rules.\p"
+    .string "Only the POKéMON are different.\n"
+    .string "They all come from HOENN!$"
+
+Safari_Text_MenuKanto::
+    .string "SAFARI ZONE$"
+
+Safari_Text_MenuHoenn::
+    .string "HOENN SAFARI$"
+
+Safari_Text_MenuExit::
+    .string "EXIT$"

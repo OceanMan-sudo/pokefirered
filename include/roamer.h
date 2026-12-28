@@ -6,6 +6,10 @@
 void ClearRoamerData(void);
 void ClearRoamerLocationData(void);
 void InitRoamer(void);
+bool16 IsRoamerActive(void);
+void RespawnRoamer(void);
+void StopRoamingBeast(void);
+void DebugMenu_LatiasHere(void);
 void UpdateLocationHistoryForRoamer(void);
 void RoamerMoveToOtherLocationSet(void);
 void RoamerMove(void);

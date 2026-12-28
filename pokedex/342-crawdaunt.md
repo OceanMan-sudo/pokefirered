@@ -32,6 +32,10 @@
 | Five Island Memorial Pillar | Super Rod | 45–50 | 40% |
 | Five Island Resort Gorgeous | Super Rod | 45–50 | 40% |
 | Five Island Water Labyrinth | Super Rod | 45–50 | 40% |
+| Safari Zone Center (Hoenn Safari) | Super Rod | 42–44 | 50% |
+| Safari Zone East (Hoenn Safari) | Super Rod | 42–44 | 50% |
+| Safari Zone North (Hoenn Safari) | Super Rod | 42–44 | 50% |
+| Safari Zone West (Hoenn Safari) | Super Rod | 42–44 | 50% |
 | Six Island Ruin Valley | Super Rod | 45–50 | 40% |
 
 ## Level-up moves

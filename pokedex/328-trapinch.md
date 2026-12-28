@@ -28,6 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Safari Zone East (Hoenn Safari) | Grass | 36–39 | 20% |
 | Seven Island Sevault Canyon | Grass | 46–49 | 30% |
 
 ## Level-up moves
