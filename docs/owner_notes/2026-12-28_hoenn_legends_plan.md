@@ -103,7 +103,21 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - **Next:** the owner's test; BIRCH's, BRENDAN's and MAY's lines after both catches (drafts above), then RAYQUAZA.
 - **How the emulator tests were done:** `apt-get install binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev libmgba-dev`, agbcc into `tools/agbcc`, then a small C library around libmgba driven from Python: press buttons, call game functions (`FlagSet`, `VarSet`, `CreateMon`) by their address in `pokefirered.elf`, warp with a short script, and save screenshots.
 
-## RAYQUAZA and SKY PILLAR (owner's plan and answers, 28 December; nothing built yet)
+## RAYQUAZA and SKY PILLAR (built 28 December, waiting for the owner's test)
+Built to his plan and answers (next section), with his edited dialogue.
+
+- **BRENDAN and MAY** go back to BIRCH's lab separately (`FLAG_MET_KYOGRE`, `FLAG_MET_GROUDON`, set just before each battle; an older save's caught or worn-down legend counts, one only run from does not and must be met once more). Whoever still holds the starter gift stays on Seven Island. In the lab: BRENDAN (4, 5), MAY (8, 6).
+- **SKY PASS:** from BIRCH once both are back. Every ferry then lists SKY PILLAR.
+- **MASTER BALL:** BIRCH's thanks once RAYQUAZA has been met and he is told (owner offered "second MASTER BALL or something simpler"; Claude chose the MASTER BALL). With a full BAG he keeps it.
+- **SKY PILLAR:** Emerald's island, five floors and summit. Left out: the small cave between the beach and the tower (its two mouths lead straight to each other), all cracked floors, and one rock on 4F, (1, 4). The tower door is always open. The sailor (16, 22) sails anywhere.
+- **Wild POKeMON (1F, 3F and 5F only, as in Emerald):** SABLEYE 50-51 (30%), GOLBAT 51 (30%), CLAYDOL 52-54 (25%; 19% on 5F), BANETTE 53-54 (15%), ALTARIA 54 (6%, 5F only).
+- **RAYQUAZA:** Lv 80, DRAGON FANG, +2 in every stat, MIST and SAFEGUARD never wear off. OUTRAGE, EXTREMESPEED, FLAMETHROWER, SURF. OUTRAGE's confusion still works on it. FAIRY types are immune to OUTRAGE, ICE hits it four times as hard, HAZE clears its boosts.
+- **Claude's own lines, for the owner to check:** "RAYQUAZA has awakened!", "RAYQUAZA flew back into the sky!", "SAFEGUARD and MIST protect RAYQUAZA!", BIRCH's MASTER BALL lines, and the drafts the owner left as they were.
+- **NAVEL ROCK and BIRTH ISLAND** are now in VERMILION's one list, for whoever could already go (before, a separate first menu).
+- Debug menu: LEGENDARY > RAYQUAZA (the summit).
+- **Played in an emulator (28 December):** who stands where at each stage and their lines, the pass and the reward, the ferry list and sailing, the whole climb, FLY and TELEPORT blocked, ESCAPE ROPE from 1F and the summit, wild POKeMON on 1F, 3F and 5F and none on 2F and 4F, the scene, the battle's setup, MIST and SAFEGUARD after nine turns, caught (met at SKY PILLAR), said no to the ball, ran, lost, back after running or the Hall of Fame. The difficulty itself is untested.
+
+## RAYQUAZA and SKY PILLAR: the owner's plan and answers (28 December)
 **What he asked for:**
 - After KYOGRE and/or GROUDON are met, BRENDAN and MAY leave Seven Island for BIRCH's lab on Four Island (outside if it causes no graphical problems), with lines for each stage: one legend met and the other assistant still needing help; both met, BIRCH is looking for the player; a fearsome encounter at SKY PILLAR; RAYQUAZA met, before BIRCH is told; and after the quest.
 - After both are met in any way (ran, worn down, caught), BIRCH gives a ticket to SKY PILLAR, usable at every ferry. The ferry menu becomes one scrolling list instead of "MORE". The sailor waits outside SKY PILLAR and sails anywhere.
@@ -127,4 +141,3 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - OUTRAGE still confuses RAYQUAZA. The summit scene is approved: coiled asleep, wakes, roars with the screen shaking as in Emerald, then attacks instead of flying off. It returns after each Hall of Fame until caught.
 - DIG and ESCAPE ROPE lead to the sailor, from the summit too. The ticket is called SKY PASS.
 - More FLY spots are skipped: the icons are limited and he may need them later.
-- Next: he edits the draft lines for BIRCH, BRENDAN and MAY (given in chat), then everything is built.

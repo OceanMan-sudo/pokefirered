@@ -211,7 +211,7 @@
 #define VAR_MAY_SCENE              0x409D // was VAR_0x409D: MAY on Seven Island, same values
 #define VAR_MAGMA_CAVERN_OPEN      0x409E // was VAR_0x409E: 1 once the wall in the RUBY's room has opened (after MAY)
 #define VAR_MARINE_CAVERN_OPEN     0x409F // was VAR_0x409F: 1 once the hole in ALTERING CAVE has opened (after BRENDAN)
-#define VAR_0x40A0                 0x40A0
+#define VAR_RAYQUAZA_QUEST         0x40A0 // was VAR_0x40A0: 1 once BIRCH gave the SKY PASS, 2 once he gave the MASTER BALL
 #define VAR_0x40A1                 0x40A1
 #define VAR_0x40A2                 0x40A2
 #define VAR_0x40A3                 0x40A3

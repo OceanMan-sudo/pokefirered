@@ -207,9 +207,10 @@
 #define MAPSEC_STRANGE_CAVE                 0xC5
 #define MAPSEC_MAGMA_CAVERN                 0xC6
 #define MAPSEC_MARINE_CAVERN                0xC7
-#define MAPSEC_SPECIAL_AREA                 0xC8
-#define MAPSEC_NONE                         0xC9
-#define MAPSEC_COUNT                        0xCA
+#define MAPSEC_SKY_PILLAR_2                 0xC8 // MAPSEC_SKY_PILLAR is the unused Hoenn one
+#define MAPSEC_SPECIAL_AREA                 0xC9
+#define MAPSEC_NONE                         0xCA
+#define MAPSEC_COUNT                        0xCB
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE

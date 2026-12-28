@@ -514,6 +514,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_MAY_RUBY                       0x1142
 #define OBJ_EVENT_PAL_TAG_GROUDON                        0x1143
 #define OBJ_EVENT_PAL_TAG_KYOGRE                         0x1144
+#define OBJ_EVENT_PAL_TAG_RAYQUAZA                       0x1145
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -585,6 +586,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_MayRuby,                 OBJ_EVENT_PAL_TAG_MAY_RUBY},
     {gObjectEventPal_Groudon,                 OBJ_EVENT_PAL_TAG_GROUDON},
     {gObjectEventPal_Kyogre,                  OBJ_EVENT_PAL_TAG_KYOGRE},
+    {gObjectEventPal_Rayquaza,                OBJ_EVENT_PAL_TAG_RAYQUAZA},
     {},
 };
 
@@ -8234,6 +8236,7 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
     if (objEvent->graphicsId == OBJ_EVENT_GFX_EXEGGCUTE || objEvent->graphicsId == OBJ_EVENT_GFX_KOFFING
      || objEvent->graphicsId == OBJ_EVENT_GFX_GROUDON // MAGMA CAVERN, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_KYOGRE // MARINE CAVERN, same reason
+     || objEvent->graphicsId == OBJ_EVENT_GFX_RAYQUAZA // SKY PILLAR, same reason
      || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_REGISTEEL))
     {
         objEvent->hasReflection = 0;

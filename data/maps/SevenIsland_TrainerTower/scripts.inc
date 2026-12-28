@@ -4,6 +4,8 @@ SevenIsland_TrainerTower_MapScripts::
 
 SevenIsland_TrainerTower_OnTransition::
 	call_if_eq VAR_BRENDAN_SCENE, 0, SevenIsland_TrainerTower_EventScript_HideBrendan
+	call EventScript_CheckBrendanIsBack
+	call_if_eq VAR_RESULT, TRUE, SevenIsland_TrainerTower_EventScript_HideBrendan
 	setvar VAR_MAP_SCENE_TRAINER_TOWER, 0
 	end
 

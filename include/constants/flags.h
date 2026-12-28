@@ -46,11 +46,11 @@
 #define FLAG_CAUGHT_GROUDON      0x020 // was FLAG_0x020: GROUDON caught in MAGMA CAVERN
 #define FLAG_CAUGHT_KYOGRE       0x021 // was FLAG_0x021: KYOGRE caught in MARINE CAVERN
 #define FLAG_FOUGHT_KYOGRE       0x022 // was FLAG_0x022: KYOGRE caught or left; cleared by the Hall of Fame until it is caught
-#define FLAG_0x023               0x023
-#define FLAG_0x024               0x024
-#define FLAG_0x025               0x025
-#define FLAG_0x026               0x026
-#define FLAG_0x027               0x027
+#define FLAG_MET_GROUDON         0x023 // was FLAG_0x023: GROUDON met in any way: MAY goes back to the lab
+#define FLAG_MET_KYOGRE          0x024 // was FLAG_0x024: KYOGRE met in any way: BRENDAN goes back to the lab
+#define FLAG_MET_RAYQUAZA        0x025 // was FLAG_0x025: RAYQUAZA met in any way
+#define FLAG_FOUGHT_RAYQUAZA     0x026 // was FLAG_0x026: RAYQUAZA caught or left; cleared by the Hall of Fame until it is caught
+#define FLAG_CAUGHT_RAYQUAZA     0x027 // was FLAG_0x027: RAYQUAZA caught at SKY PILLAR
 
 // Hide/show flags
 #define FLAG_HIDE_BULBASAUR_BALL                           0x028

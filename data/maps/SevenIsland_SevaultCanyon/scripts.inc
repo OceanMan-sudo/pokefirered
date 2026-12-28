@@ -4,6 +4,8 @@ SevenIsland_SevaultCanyon_MapScripts::
 
 SevenIsland_SevaultCanyon_OnTransition::
 	call_if_eq VAR_MAY_SCENE, 0, SevenIsland_SevaultCanyon_EventScript_HideMay
+	call EventScript_CheckMayIsBack
+	call_if_eq VAR_RESULT, TRUE, SevenIsland_SevaultCanyon_EventScript_HideMay
 	end
 
 SevenIsland_SevaultCanyon_EventScript_RouteSign::

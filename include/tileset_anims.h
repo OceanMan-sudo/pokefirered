@@ -14,5 +14,6 @@ void InitTilesetAnim_SilphCo(void);
 void InitTilesetAnim_MtEmber(void);
 void InitTilesetAnim_MagmaCavern(void);
 void InitTilesetAnim_MarineCavern(void);
+void InitTilesetAnim_SkyPillar(void);
 
 #endif // GUARD_TILESET_ANIMS_H

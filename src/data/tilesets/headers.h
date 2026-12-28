@@ -828,3 +828,15 @@ const struct Tileset gTileset_MarineCavern =
     .metatileAttributes = gMetatileAttributes_MarineCavern,
     .callback = InitTilesetAnim_MarineCavern,
 };
+
+// SKY PILLAR: Emerald's own (dev_scripts/sky_pillar/build.py)
+const struct Tileset gTileset_SkyPillar =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SkyPillar,
+    .palettes = gTilesetPalettes_SkyPillar,
+    .metatiles = gMetatiles_SkyPillar,
+    .metatileAttributes = gMetatileAttributes_SkyPillar,
+    .callback = InitTilesetAnim_SkyPillar,
+};

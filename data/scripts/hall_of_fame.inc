@@ -23,6 +23,7 @@ EventScript_ResetLegendaries::
 	call_if_unset FLAG_CAUGHT_REGISTEEL, EventScript_RespawnRegisteel
 	call_if_unset FLAG_CAUGHT_GROUDON, EventScript_RespawnGroudon
 	call_if_unset FLAG_CAUGHT_KYOGRE, EventScript_RespawnKyogre
+	call_if_unset FLAG_CAUGHT_RAYQUAZA, EventScript_RespawnRayquaza
 	return
 
 @ The Power Plant roof ZAPDOS comes back after every Hall of Fame until it is caught
@@ -63,6 +64,11 @@ EventScript_RespawnGroudon::
 @ The MARINE CAVERN KYOGRE too
 EventScript_RespawnKyogre::
 	clearflag FLAG_FOUGHT_KYOGRE
+	return
+
+@ The SKY PILLAR RAYQUAZA too
+EventScript_RespawnRayquaza::
+	clearflag FLAG_FOUGHT_RAYQUAZA
 	return
 
 EventScript_ResetEliteFourEnd::

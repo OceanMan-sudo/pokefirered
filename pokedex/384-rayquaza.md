@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Battle: Sky Pillar Top, level 80
 
 ## Level-up moves
 

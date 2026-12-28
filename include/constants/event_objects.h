@@ -211,7 +211,11 @@
 
 #define OBJ_EVENT_GFX_KYOGRE 202 // MARINE CAVERN, Emerald's own sprite
 
-#define NUM_OBJ_EVENT_GFX     203
+#define OBJ_EVENT_GFX_RAYQUAZA 203 // SKY PILLAR's summit, Emerald's own sprite
+#define OBJ_EVENT_GFX_BRENDAN_BLUE_SLOT 204 // the same BRENDAN as 190 for BIRCH's lab, where BIRCH has the special slot
+#define OBJ_EVENT_GFX_MAY_GREEN_SLOT 205 // the same MAY as 200 for BIRCH's lab, where the old couple is pink
+
+#define NUM_OBJ_EVENT_GFX     206
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

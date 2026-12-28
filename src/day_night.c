@@ -101,6 +101,7 @@ static const u16 sOpenAirMaps[] =
     MAP_SSANNE_EXTERIOR,
     MAP_SSANNE_DECK,
     MAP_TRAINER_TOWER_ROOF,
+    MAP_SKY_PILLAR_TOP,
 };
 
 struct WindowLight

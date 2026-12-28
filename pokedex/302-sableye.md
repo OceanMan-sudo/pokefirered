@@ -41,6 +41,9 @@ Does not evolve.
 | Five Island Lost Cave Room 7 | Grass | 46–48 | 20% |
 | Five Island Lost Cave Room 8 | Grass | 46–48 | 20% |
 | Five Island Lost Cave Room 9 | Grass | 46–48 | 20% |
+| Sky Pillar 1F | Grass | 50–51 | 30% |
+| Sky Pillar 3F | Grass | 50–51 | 30% |
+| Sky Pillar 5F | Grass | 50–51 | 30% |
 
 ## Level-up moves
 

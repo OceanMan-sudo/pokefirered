@@ -598,7 +598,9 @@ u8 DoFieldEndTurnEffects(void)
             {
                 side = gBattleStruct->turnSideTracker;
                 gActiveBattler = gBattlerAttacker = gSideTimers[side].mistBattlerId;
-                if (gSideTimers[side].mistTimer != 0 && --gSideTimers[side].mistTimer == 0)
+                if (side == B_SIDE_OPPONENT && IsRayquazaBoss())
+                    ; // never wears off
+                else if (gSideTimers[side].mistTimer != 0 && --gSideTimers[side].mistTimer == 0)
                 {
                     gSideStatuses[side] &= ~SIDE_STATUS_MIST;
                     BattleScriptExecute(BattleScript_SideStatusWoreOff);
@@ -621,7 +623,7 @@ u8 DoFieldEndTurnEffects(void)
             {
                 side = gBattleStruct->turnSideTracker;
                 gActiveBattler = gBattlerAttacker = gSideTimers[side].safeguardBattlerId;
-                if (gSideStatuses[side] & SIDE_STATUS_SAFEGUARD)
+                if (gSideStatuses[side] & SIDE_STATUS_SAFEGUARD && !(side == B_SIDE_OPPONENT && IsRayquazaBoss()))
                 {
                     if (--gSideTimers[side].safeguardTimer == 0)
                     {
@@ -3765,6 +3767,12 @@ bool8 IsBossBallBlocked(void)
 bool8 IsBossExhausted(void)
 {
     return IsBossBattle() && gBattleStruct->bossExhausted;
+}
+
+// SKY PILLAR (28 December 2026): SAFEGUARD and MIST never wear off
+bool8 IsRayquazaBoss(void)
+{
+    return IsBossBattle() && GetMonData(&gEnemyParty[0], MON_DATA_SPECIES) == SPECIES_RAYQUAZA;
 }
 
 // GRANDMASTER SUB-ZERO (Seafoam Islands, 21 December 2026): he summons hail at the start of the battle

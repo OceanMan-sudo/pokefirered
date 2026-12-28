@@ -212,6 +212,13 @@
 #define MAP_MT_EMBER_MAGMA_CAVERN_ENTRANCE              (69 | (2 << 8))
 #define MAP_MAGMA_CAVERN                                (70 | (2 << 8))
 #define MAP_MARINE_CAVERN                               (71 | (2 << 8))
+#define MAP_SKY_PILLAR_OUTSIDE                          (72 | (2 << 8))
+#define MAP_SKY_PILLAR_1F                               (73 | (2 << 8))
+#define MAP_SKY_PILLAR_2F                               (74 | (2 << 8))
+#define MAP_SKY_PILLAR_3F                               (75 | (2 << 8))
+#define MAP_SKY_PILLAR_4F                               (76 | (2 << 8))
+#define MAP_SKY_PILLAR_5F                               (77 | (2 << 8))
+#define MAP_SKY_PILLAR_TOP                              (78 | (2 << 8))
 
 // gMapGroup_TownsAndRoutes
 #define MAP_PALLET_TOWN                          (0 | (3 << 8))

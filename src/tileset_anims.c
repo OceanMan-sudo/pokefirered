@@ -149,6 +149,27 @@ static const u16 *const sTilesetAnims_MarineCavern_Water[] = {
     sTilesetAnims_MarineCavern_Water_Frame7
 };
 
+// Emerald's sea water
+static const u16 sTilesetAnims_SkyPillar_Water_Frame0[] = INCBIN_U16("data/tilesets/secondary/sky_pillar/anim/water/0.4bpp");
+static const u16 sTilesetAnims_SkyPillar_Water_Frame1[] = INCBIN_U16("data/tilesets/secondary/sky_pillar/anim/water/1.4bpp");
+static const u16 sTilesetAnims_SkyPillar_Water_Frame2[] = INCBIN_U16("data/tilesets/secondary/sky_pillar/anim/water/2.4bpp");
+static const u16 sTilesetAnims_SkyPillar_Water_Frame3[] = INCBIN_U16("data/tilesets/secondary/sky_pillar/anim/water/3.4bpp");
+static const u16 sTilesetAnims_SkyPillar_Water_Frame4[] = INCBIN_U16("data/tilesets/secondary/sky_pillar/anim/water/4.4bpp");
+static const u16 sTilesetAnims_SkyPillar_Water_Frame5[] = INCBIN_U16("data/tilesets/secondary/sky_pillar/anim/water/5.4bpp");
+static const u16 sTilesetAnims_SkyPillar_Water_Frame6[] = INCBIN_U16("data/tilesets/secondary/sky_pillar/anim/water/6.4bpp");
+static const u16 sTilesetAnims_SkyPillar_Water_Frame7[] = INCBIN_U16("data/tilesets/secondary/sky_pillar/anim/water/7.4bpp");
+
+static const u16 *const sTilesetAnims_SkyPillar_Water[] = {
+    sTilesetAnims_SkyPillar_Water_Frame0,
+    sTilesetAnims_SkyPillar_Water_Frame1,
+    sTilesetAnims_SkyPillar_Water_Frame2,
+    sTilesetAnims_SkyPillar_Water_Frame3,
+    sTilesetAnims_SkyPillar_Water_Frame4,
+    sTilesetAnims_SkyPillar_Water_Frame5,
+    sTilesetAnims_SkyPillar_Water_Frame6,
+    sTilesetAnims_SkyPillar_Water_Frame7
+};
+
 static const u16 sTilesetAnims_VermilionGym_MotorizedDoor_Frame0[] = INCBIN_U16("data/tilesets/secondary/vermilion_gym/anim/motorizeddoor/0.4bpp");
 static const u16 sTilesetAnims_VermilionGym_MotorizedDoor_Frame1[] = INCBIN_U16("data/tilesets/secondary/vermilion_gym/anim/motorizeddoor/1.4bpp");
 
@@ -351,6 +372,20 @@ void InitTilesetAnim_MarineCavern(void)
     sSecondaryTilesetAnimCounter = 0;
     sSecondaryTilesetAnimCounterMax = 256;
     sSecondaryTilesetAnimCallback = TilesetAnim_MarineCavern;
+}
+
+// The 30 water tiles are the first of the tileset (dev_scripts/sky_pillar/build.py)
+static void TilesetAnim_SkyPillar(u16 timer)
+{
+    if (timer % 16 == 1)
+        AppendTilesetAnimToBuffer(sTilesetAnims_SkyPillar_Water[(timer / 16) % ARRAY_COUNT(sTilesetAnims_SkyPillar_Water)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(640)), 30 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_SkyPillar(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 256;
+    sSecondaryTilesetAnimCallback = TilesetAnim_SkyPillar;
 }
 
 static void QueueAnimTiles_VermilionGym_MotorizedDoor(u16 timer)

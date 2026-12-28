@@ -10,12 +10,114 @@ FourIsland_PokemonDayCare_MapScripts::
 @ The chosen ball leaves at once. The other two stay until CELIO has the SAPPHIRE and the player has left the lab
 @ with his choice: BRENDAN and MAY give the player those two (owner, 28 December 2026)
 FourIsland_PokemonDayCare_OnTransition::
+	setflag FLAG_TEMP_5
+	setflag FLAG_TEMP_6
+	call EventScript_CheckBrendanIsBack
+	call_if_eq VAR_RESULT, TRUE, FourIsland_PokemonDayCare_EventScript_ShowBrendan
+	call EventScript_CheckMayIsBack
+	call_if_eq VAR_RESULT, TRUE, FourIsland_PokemonDayCare_EventScript_ShowMay
 	goto_if_lt VAR_BIRCH_STARTER, 2, FourIsland_PokemonDayCare_EventScript_KeepBalls
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 6, FourIsland_PokemonDayCare_EventScript_HideAllBalls
 	call_if_eq VAR_BIRCH_STARTER, 2, FourIsland_PokemonDayCare_EventScript_HideTreeckoBall
 	call_if_eq VAR_BIRCH_STARTER, 3, FourIsland_PokemonDayCare_EventScript_HideTorchicBall
 	call_if_eq VAR_BIRCH_STARTER, 4, FourIsland_PokemonDayCare_EventScript_HideMudkipBall
 FourIsland_PokemonDayCare_EventScript_KeepBalls::
+	end
+
+@ BRENDAN and MAY come back from SEVEN ISLAND once the player has met KYOGRE (BRENDAN) or GROUDON (MAY), unless they still hold
+@ his starter (owner, 28 December 2026). VAR_RAYQUAZA_QUEST: 0, 1 has the SKY PASS, 2 done. Also used by the Seven Island maps.
+EventScript_CheckBrendanIsBack::
+	call_if_set FLAG_FOUGHT_KYOGRE, EventScript_SetMetKyogre @ a save from before the "met" flags
+	call_if_set FLAG_CAUGHT_KYOGRE, EventScript_SetMetKyogre
+	goto_if_ne VAR_BRENDAN_SCENE, 3, EventScript_SetResultFalse
+	goto_if_unset FLAG_MET_KYOGRE, EventScript_SetResultFalse
+	goto EventScript_SetResultTrue
+
+EventScript_CheckMayIsBack::
+	call_if_set FLAG_FOUGHT_GROUDON, EventScript_SetMetGroudon
+	call_if_set FLAG_CAUGHT_GROUDON, EventScript_SetMetGroudon
+	goto_if_ne VAR_MAY_SCENE, 3, EventScript_SetResultFalse
+	goto_if_unset FLAG_MET_GROUDON, EventScript_SetResultFalse
+	goto EventScript_SetResultTrue
+
+EventScript_SetMetKyogre::
+	setflag FLAG_MET_KYOGRE
+	return
+
+EventScript_SetMetGroudon::
+	setflag FLAG_MET_GROUDON
+	return
+
+FourIsland_PokemonDayCare_EventScript_ShowBrendan::
+	clearflag FLAG_TEMP_5
+	return
+
+FourIsland_PokemonDayCare_EventScript_ShowMay::
+	clearflag FLAG_TEMP_6
+	return
+
+FourIsland_PokemonDayCare_EventScript_Brendan::
+	lock
+	faceplayer
+	goto_if_eq VAR_RAYQUAZA_QUEST, 2, FourIsland_PokemonDayCare_EventScript_BrendanAfterQuest
+	goto_if_eq VAR_RAYQUAZA_QUEST, 1, FourIsland_PokemonDayCare_EventScript_BrendanSkyPass
+	call EventScript_CheckMayIsBack
+	goto_if_eq VAR_RESULT, TRUE, FourIsland_PokemonDayCare_EventScript_BrendanBothBack
+	msgbox FourIsland_PokemonDayCare_Text_BrendanOneMet
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BrendanBothBack::
+	msgbox FourIsland_PokemonDayCare_Text_BrendanBothBack
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BrendanSkyPass::
+	goto_if_set FLAG_MET_RAYQUAZA, FourIsland_PokemonDayCare_EventScript_BrendanRayquazaMet
+	msgbox FourIsland_PokemonDayCare_Text_BrendanSkyPass
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BrendanRayquazaMet::
+	msgbox FourIsland_PokemonDayCare_Text_BrendanRayquazaMet
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BrendanAfterQuest::
+	msgbox FourIsland_PokemonDayCare_Text_BrendanAfterQuest
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_May::
+	lock
+	faceplayer
+	goto_if_eq VAR_RAYQUAZA_QUEST, 2, FourIsland_PokemonDayCare_EventScript_MayAfterQuest
+	goto_if_eq VAR_RAYQUAZA_QUEST, 1, FourIsland_PokemonDayCare_EventScript_MaySkyPass
+	call EventScript_CheckBrendanIsBack
+	goto_if_eq VAR_RESULT, TRUE, FourIsland_PokemonDayCare_EventScript_MayBothBack
+	msgbox FourIsland_PokemonDayCare_Text_MayOneMet
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_MayBothBack::
+	msgbox FourIsland_PokemonDayCare_Text_MayBothBack
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_MaySkyPass::
+	goto_if_set FLAG_MET_RAYQUAZA, FourIsland_PokemonDayCare_EventScript_MayRayquazaMet
+	msgbox FourIsland_PokemonDayCare_Text_MaySkyPass
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_MayRayquazaMet::
+	msgbox FourIsland_PokemonDayCare_Text_MayRayquazaMet
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_MayAfterQuest::
+	msgbox FourIsland_PokemonDayCare_Text_MayAfterQuest
+	release
 	end
 
 FourIsland_PokemonDayCare_EventScript_HideAllBalls::
@@ -55,6 +157,89 @@ FourIsland_PokemonDayCare_EventScript_BirchTakeYourPick::
 FourIsland_PokemonDayCare_EventScript_BirchAfterStarter::
 	goto_if_lt VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 6, FourIsland_PokemonDayCare_EventScript_BirchHowIsStarter
 	goto_if_eq VAR_BRENDAN_SCENE, 0, FourIsland_PokemonDayCare_EventScript_BirchAssistants
+	goto_if_eq VAR_RAYQUAZA_QUEST, 2, FourIsland_PokemonDayCare_EventScript_BirchAfterQuest
+	goto_if_eq VAR_RAYQUAZA_QUEST, 1, FourIsland_PokemonDayCare_EventScript_BirchHasSkyPass
+	call EventScript_CheckBrendanIsBack
+	copyvar VAR_TEMP_7, VAR_RESULT
+	call EventScript_CheckMayIsBack
+	goto_if_eq VAR_TEMP_7, FALSE, FourIsland_PokemonDayCare_EventScript_BirchBrendanNotBack
+	goto_if_eq VAR_RESULT, TRUE, FourIsland_PokemonDayCare_EventScript_BirchGivesSkyPass
+	@ BRENDAN is back, MAY isn't
+	goto_if_set FLAG_MET_GROUDON, FourIsland_PokemonDayCare_EventScript_BirchMayHasGift
+	msgbox FourIsland_PokemonDayCare_Text_BirchKyogreMet
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchBrendanNotBack::
+	goto_if_eq VAR_RESULT, TRUE, FourIsland_PokemonDayCare_EventScript_BirchOnlyMayBack
+	goto_if_eq VAR_BRENDAN_SCENE, 2, FourIsland_PokemonDayCare_EventScript_BirchCheckBrendanGift
+	goto_if_eq VAR_MAY_SCENE, 2, FourIsland_PokemonDayCare_EventScript_BirchCheckMayGift
+	goto FourIsland_PokemonDayCare_EventScript_BirchFindBoth
+
+FourIsland_PokemonDayCare_EventScript_BirchOnlyMayBack::
+	goto_if_set FLAG_MET_KYOGRE, FourIsland_PokemonDayCare_EventScript_BirchBrendanHasGift
+	msgbox FourIsland_PokemonDayCare_Text_BirchGroudonMet
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchCheckBrendanGift::
+	goto_if_set FLAG_MET_KYOGRE, FourIsland_PokemonDayCare_EventScript_BirchBrendanHasGift
+	goto_if_eq VAR_MAY_SCENE, 2, FourIsland_PokemonDayCare_EventScript_BirchCheckMayGift
+	goto FourIsland_PokemonDayCare_EventScript_BirchFindBoth
+
+FourIsland_PokemonDayCare_EventScript_BirchCheckMayGift::
+	goto_if_set FLAG_MET_GROUDON, FourIsland_PokemonDayCare_EventScript_BirchMayHasGift
+	goto FourIsland_PokemonDayCare_EventScript_BirchFindBoth
+
+@ Met the legend, but BRENDAN or MAY still holds the starter: BIRCH waits until both are back (owner, 28 December 2026)
+FourIsland_PokemonDayCare_EventScript_BirchBrendanHasGift::
+	msgbox FourIsland_PokemonDayCare_Text_BirchBrendanHasGift
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchMayHasGift::
+	msgbox FourIsland_PokemonDayCare_Text_BirchMayHasGift
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchGivesSkyPass::
+	msgbox FourIsland_PokemonDayCare_Text_BirchBothMet
+	checkitemspace ITEM_SKY_PASS
+	goto_if_eq VAR_RESULT, FALSE, FourIsland_PokemonDayCare_EventScript_BirchBagFull
+	giveitem ITEM_SKY_PASS
+	setvar VAR_RAYQUAZA_QUEST, 1
+	msgbox FourIsland_PokemonDayCare_Text_BirchSkyPassHow
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchBagFull::
+	msgbox FourIsland_PokemonDayCare_Text_BirchBagFull
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchHasSkyPass::
+	goto_if_set FLAG_MET_RAYQUAZA, FourIsland_PokemonDayCare_EventScript_BirchThanks
+	msgbox FourIsland_PokemonDayCare_Text_BirchGoToSkyPillar
+	release
+	end
+
+@ The MASTER BALL is the owner's idea (28 December 2026)
+FourIsland_PokemonDayCare_EventScript_BirchThanks::
+	msgbox FourIsland_PokemonDayCare_Text_BirchThanks
+	checkitemspace ITEM_MASTER_BALL
+	goto_if_eq VAR_RESULT, FALSE, FourIsland_PokemonDayCare_EventScript_BirchBagFull
+	giveitem ITEM_MASTER_BALL
+	setvar VAR_RAYQUAZA_QUEST, 2
+	msgbox FourIsland_PokemonDayCare_Text_BirchMasterBall
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchAfterQuest::
+	msgbox FourIsland_PokemonDayCare_Text_BirchAfterQuest
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BirchFindBoth::
 	goto_if_eq VAR_BRENDAN_SCENE, 1, FourIsland_PokemonDayCare_EventScript_BirchBrendanWaiting
 	goto_if_eq VAR_MAY_SCENE, 1, FourIsland_PokemonDayCare_EventScript_BirchMayWaiting
 	msgbox FourIsland_PokemonDayCare_Text_BirchFindings
@@ -521,3 +706,173 @@ FourIsland_PokemonDayCare_Text_LeftPoster::
 
 FourIsland_PokemonDayCare_Text_RightPoster::
 	.string "“Fieldwork first, paperwork later!”$"
+
+@ GROUDON, KYOGRE and RAYQUAZA (owner, 28 December 2026)
+FourIsland_PokemonDayCare_Text_BirchKyogreMet::
+	.string "KYOGRE, here in the SEVII\n"
+	.string "ISLANDS!\p"
+	.string "Then the heat under MT. EMBER must\n"
+	.string "be…\p"
+	.string "Please, go and see MAY in SEVAULT\n"
+	.string "CANYON.$"
+
+FourIsland_PokemonDayCare_Text_BirchGroudonMet::
+	.string "GROUDON, here in the SEVII\n"
+	.string "ISLANDS!\p"
+	.string "Then those currents must be…\p"
+	.string "Please, go and see BRENDAN on the\n"
+	.string "beach on SEVEN ISLAND.$"
+
+FourIsland_PokemonDayCare_Text_BirchBrendanHasGift::
+	.string "BRENDAN is still on SEVEN ISLAND,\n"
+	.string "with a POKéMON meant for you!\p"
+	.string "Make some room and pay him a visit.$"
+
+FourIsland_PokemonDayCare_Text_BirchMayHasGift::
+	.string "MAY is still on SEVEN ISLAND, with\n"
+	.string "a POKéMON meant for you!\p"
+	.string "Make some room and pay her a visit.$"
+
+FourIsland_PokemonDayCare_Text_BirchBothMet::
+	.string "{PLAYER}! I've heard the news!\p"
+	.string "KYOGRE and GROUDON… Both have\n"
+	.string "awakened.\p"
+	.string "Are you familiar with the legends\n"
+	.string "of HOENN?\p"
+	.string "Long ago, KYOGRE and GROUDON fought\n"
+	.string "a tremendous battle for dominion\l"
+	.string "over the land and sea.\p"
+	.string "As their battle threatened to tear\n"
+	.string "the world apart, a third POKéMON\l"
+	.string "descended from the heavens and\l"
+	.string "quelled their fighting.\p"
+	.string "Far out at sea stands an ancient\n"
+	.string "tower known as SKY PILLAR.\p"
+	.string "It is said that this POKéMON rests\n"
+	.string "at its summit.\p"
+	.string "Ever since KYOGRE and GROUDON\n"
+	.string "awoke, my instruments have been\l"
+	.string "detecting tremendous surges of\l"
+	.string "energy around the tower.\p"
+	.string "It would seem their awakening\n"
+	.string "hasn't gone unnoticed…\p"
+	.string "Here, I'd like you to take this.$"
+
+FourIsland_PokemonDayCare_Text_BirchSkyPassHow::
+	.string "Show it to the captain of any\n"
+	.string "SEAGALLOP ferry, and he'll take you\l"
+	.string "to SKY PILLAR.\p"
+	.string "You've already proven yourself\n"
+	.string "capable of facing two of HOENN's\l"
+	.string "most powerful POKéMON.\p"
+	.string "But the one that awaits you at SKY\n"
+	.string "PILLAR is said to possess the power\l"
+	.string "to subdue them both.\p"
+	.string "Please keep that in mind, and be\n"
+	.string "careful!$"
+
+FourIsland_PokemonDayCare_Text_BirchBagFull::
+	.string "Oh, your BAG is full!\p"
+	.string "Make some room and come see me\n"
+	.string "again.$"
+
+FourIsland_PokemonDayCare_Text_BirchGoToSkyPillar::
+	.string "Any SEAGALLOP ferry will take you\n"
+	.string "to SKY PILLAR.\p"
+	.string "Rest your POKéMON before you climb\n"
+	.string "it!$"
+
+FourIsland_PokemonDayCare_Text_BirchThanks::
+	.string "What an extraordinary turn of\n"
+	.string "events!\p"
+	.string "To think that the legendary POKéMON\n"
+	.string "of HOENN would be connected to the\l"
+	.string "SEVII ISLANDS.\p"
+	.string "Our research has raised almost as\n"
+	.string "many questions as it has answered!\p"
+	.string "I suppose that's what makes\n"
+	.string "studying POKéMON so rewarding.\p"
+	.string "Thank you for your help!\p"
+	.string "Please, take this as a small token\n"
+	.string "of my appreciation.$"
+
+FourIsland_PokemonDayCare_Text_BirchMasterBall::
+	.string "It's a MASTER BALL!\p"
+	.string "With a talent like yours, I'm sure\n"
+	.string "you'll find the right POKéMON for\l"
+	.string "it.$"
+
+FourIsland_PokemonDayCare_Text_BirchAfterQuest::
+	.string "I came here to study little ones\n"
+	.string "like LOTAD and SKITTY.\p"
+	.string "Now I'll be writing about this for\n"
+	.string "years!$"
+
+FourIsland_PokemonDayCare_Text_BrendanOneMet::
+	.string "The tides are back to normal!\p"
+	.string "So KYOGRE was under ALTERING\n"
+	.string "CAVE…\p"
+	.string "Something like this happened in\n"
+	.string "HOENN not long ago.\p"
+	.string "By the way, MAY's still out in the\n"
+	.string "field.\p"
+	.string "I bet she could use your help.$"
+
+FourIsland_PokemonDayCare_Text_BrendanBothBack::
+	.string "You faced them both?!\p"
+	.string "The professor's been looking for\n"
+	.string "you.\p"
+	.string "I've never seen him pace this much.$"
+
+FourIsland_PokemonDayCare_Text_BrendanSkyPass::
+	.string "So you're heading to SKY PILLAR?\p"
+	.string "The POKéMON at its summit is in a\n"
+	.string "league of its own.\p"
+	.string "Give it everything you've got!$"
+
+FourIsland_PokemonDayCare_Text_BrendanRayquazaMet::
+	.string "You're back! We heard that roar all\n"
+	.string "the way out here!\p"
+	.string "Go on, tell the professor!$"
+
+FourIsland_PokemonDayCare_Text_BrendanAfterQuest::
+	.string "So you've faced all three legendary\n"
+	.string "POKéMON!\p"
+	.string "That's incredible!\p"
+	.string "I'll tell everyone in LITTLEROOT\n"
+	.string "TOWN about this!$"
+
+FourIsland_PokemonDayCare_Text_MayOneMet::
+	.string "The ground's finally cooling off!\p"
+	.string "So it was GROUDON all along…\p"
+	.string "Something like this happened in\n"
+	.string "HOENN not long ago.\p"
+	.string "By the way, BRENDAN's still\n"
+	.string "watching the tides.\p"
+	.string "Could you give him a hand?$"
+
+FourIsland_PokemonDayCare_Text_MayBothBack::
+	.string "There you are! PROF. BIRCH has been\n"
+	.string "asking for you.\p"
+	.string "Something's got him worried.$"
+
+FourIsland_PokemonDayCare_Text_MaySkyPass::
+	.string "PROF. BIRCH will probably have a\n"
+	.string "hundred questions for you when you\l"
+	.string "return from SKY PILLAR.\p"
+	.string "I'd start taking notes now!$"
+
+FourIsland_PokemonDayCare_Text_MayRayquazaMet::
+	.string "You saw it, didn't you? It's\n"
+	.string "written all over your face!\p"
+	.string "Tell PROF. BIRCH first. Then tell\n"
+	.string "me everything!$"
+
+FourIsland_PokemonDayCare_Text_MayAfterQuest::
+	.string "Who would've thought our research\n"
+	.string "would bring us all the way to SKY\l"
+	.string "PILLAR?\p"
+	.string "I'm almost disappointed our work\n"
+	.string "here is finished. It's been fun!\p"
+	.string "Come visit us in HOENN sometime,\n"
+	.string "okay?$"

@@ -290,7 +290,7 @@
 #define ITEM_ACRO_BIKE 272
 #define ITEM_MEWTWO_CARD 273 // was ITEM_POKEBLOCK_CASE (unused Hoenn key item): Route 5 card shop quest
 #define ITEM_CHARIZARD_CARD 274 // was ITEM_LETTER (unused Hoenn key item): Route 5 card shop quest
-#define ITEM_EON_TICKET 275
+#define ITEM_SKY_PASS 275 // was ITEM_EON_TICKET (unused Hoenn key item): PROF. BIRCH's pass for SKY PILLAR
 #define ITEM_RED_ORB 276
 #define ITEM_BLUE_ORB 277
 #define ITEM_SCANNER 278

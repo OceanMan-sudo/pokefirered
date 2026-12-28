@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Swablu.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Sky Pillar 5F | Grass | 54 | 6% |
 
 ## Level-up moves
 

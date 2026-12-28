@@ -2,12 +2,18 @@
 
 A running list of every flag the hack uses beyond the original game. **Before taking a "spare" flag**, search all of `data/` (maps' `scripts.pory`, `scripts.inc`, `map.json`, and `data/scripts/`) and `src/` for its name and number, then add it here in the same commit and give it a real name in `include/constants/flags.h`.
 
-Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 December by GROUDON; 0x021 and 0x022 by KYOGRE; next free: 0x023 to 0x027, 0x077, 0x078 and 0x07F, used nowhere, checked 28 December; 0x14F to 0x152 taken 28 December, 0x135 to 0x14E 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x40A0` and up (0x409F is `VAR_MARINE_CAVERN_OPEN` and 0x409E `VAR_MAGMA_CAVERN_OPEN` since 28 December; 0x409B is `VAR_BIRCH_STARTER` since 27 December, 0x409C `VAR_BRENDAN_SCENE` and 0x409D `VAR_MAY_SCENE` since 28 December). 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
+Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 December by GROUDON; 0x021 and 0x022 by KYOGRE, 0x023 to 0x027 by RAYQUAZA's quest; next free: 0x077, 0x078 and 0x07F, used nowhere, checked 28 December; 0x14F to 0x152 taken 28 December, 0x135 to 0x14E 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x40A0` and up (0x409F is `VAR_MARINE_CAVERN_OPEN` and 0x409E `VAR_MAGMA_CAVERN_OPEN` since 28 December; 0x409B is `VAR_BIRCH_STARTER` since 27 December, 0x409C `VAR_BRENDAN_SCENE` and 0x409D `VAR_MAY_SCENE` since 28 December). 0x10F and 0x110 are free again but were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
 ## Added during the Claude-assisted work
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x023 | `FLAG_MET_GROUDON` (was `FLAG_0x023`) | GROUDON was met, however the battle ended; MAY goes back to BIRCH's lab. Never cleared (28 December) |
+| 0x024 | `FLAG_MET_KYOGRE` (was `FLAG_0x024`) | KYOGRE was met, however the battle ended; BRENDAN goes back to BIRCH's lab. Never cleared (28 December) |
+| 0x025 | `FLAG_MET_RAYQUAZA` (was `FLAG_0x025`) | RAYQUAZA was met, however the battle ended; BIRCH's reward. Never cleared (28 December) |
+| 0x026 | `FLAG_FOUGHT_RAYQUAZA` (was `FLAG_0x026`) | RAYQUAZA was caught or worn down and left (28 December). It is hidden with a temporary flag, no saved one |
+| 0x027 | `FLAG_CAUGHT_RAYQUAZA` (was `FLAG_0x027`) | RAYQUAZA was caught (until then it comes back after each Hall of Fame) (28 December) |
+| 0x40A0 | `VAR_RAYQUAZA_QUEST` (was `VAR_0x40A0`, a variable) | 0 before, 1 BIRCH gave the SKY PASS, 2 BIRCH gave the MASTER BALL (28 December). Next free variable: 0x40A1 |
 | 0x021 | `FLAG_CAUGHT_KYOGRE` (was `FLAG_0x021`) | KYOGRE was caught (until then it comes back after each Hall of Fame) (28 December) |
 | 0x022 | `FLAG_FOUGHT_KYOGRE` (was `FLAG_0x022`) | KYOGRE was caught or worn down and left (28 December). It is hidden with `FLAG_TEMP_2`, no saved flag |
 | 0x020 | `FLAG_CAUGHT_GROUDON` (was `FLAG_0x020`) | GROUDON was caught (until then it comes back after each Hall of Fame) (28 December) |

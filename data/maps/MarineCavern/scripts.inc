@@ -59,6 +59,7 @@ MarineCavern_EventScript_Kyogre::
 	setvar VAR_0x8006, MOVE_ICE_BEAM
 	setvar VAR_0x8007, MOVE_HYDRO_PUMP
 	special SetWildMonMovesFromVars
+	setflag FLAG_MET_KYOGRE @ BRENDAN, MAY and BIRCH talk about it, however the battle ends
 	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_BOSS_BATTLE
 	setflag FLAG_SYS_SPECIAL_WILD_BATTLE

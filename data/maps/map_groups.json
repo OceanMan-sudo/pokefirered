@@ -250,7 +250,14 @@
     "FiveIsland_RocketWarehouse_RegisteelRoom",
     "MtEmber_MagmaCavernEntrance",
     "MagmaCavern",
-    "MarineCavern"
+    "MarineCavern",
+    "SkyPillar_Outside",
+    "SkyPillar_1F",
+    "SkyPillar_2F",
+    "SkyPillar_3F",
+    "SkyPillar_4F",
+    "SkyPillar_5F",
+    "SkyPillar_Top"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PalletTown",

@@ -41,6 +41,9 @@
 | Five Island Lost Cave Room 7 | Grass | 48–50 | 10% |
 | Five Island Lost Cave Room 8 | Grass | 48–50 | 10% |
 | Five Island Lost Cave Room 9 | Grass | 48–50 | 10% |
+| Sky Pillar 1F | Grass | 53–54 | 15% |
+| Sky Pillar 3F | Grass | 53–54 | 15% |
+| Sky Pillar 5F | Grass | 53–54 | 15% |
 
 ## Level-up moves
 

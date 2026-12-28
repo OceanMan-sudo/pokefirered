@@ -4401,12 +4401,12 @@
       "secondaryId": 0
     },
     {
-      "english": "EON TICKET",
-      "itemId": "ITEM_EON_TICKET",
+      "english": "SKY PASS",
+      "itemId": "ITEM_SKY_PASS",
       "price": 0,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "The ticket required for sailing on a\\nferry to a distant southern island.\\nIt features a drawing of an island.",
+      "description_english": "A pass from PROF. BIRCH.\\nIt lets you board any SEAGALLOP\\nferry to SKY PILLAR.",
       "importance": 1,
       "registrability": 0,
       "pocket": "POCKET_KEY_ITEMS",

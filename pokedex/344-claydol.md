@@ -28,6 +28,9 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Six Island Ruin Valley | Grass | 49–51 | 10% |
+| Sky Pillar 1F | Grass | 52–54 | 25% |
+| Sky Pillar 3F | Grass | 52–54 | 25% |
+| Sky Pillar 5F | Grass | 52–53 | 19% |
 
 ## Level-up moves
 

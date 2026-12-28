@@ -28,6 +28,7 @@
 #include "battle_controllers.h"
 #include "constants/battle_setup.h"
 #include "constants/items.h"
+#include "constants/layouts.h"
 #include "constants/moves.h"
 #include "constants/maps.h"
 #include "constants/songs.h"
@@ -358,7 +359,7 @@ void StartLegendaryBattle(void)
     gMain.savedCallback = CB2_EndScriptedWildBattle;
     gBattleTypeFlags = BATTLE_TYPE_LEGENDARY | BATTLE_TYPE_LEGENDARY_FRLG;
     species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
-    if (FlagGet(FLAG_BOSS_BATTLE) && species != SPECIES_GROUDON && species != SPECIES_KYOGRE) // boss battles (Power Plant ZAPDOS) use the Deoxys theme
+    if (FlagGet(FLAG_BOSS_BATTLE) && species != SPECIES_GROUDON && species != SPECIES_KYOGRE && species != SPECIES_RAYQUAZA) // boss battles (Power Plant ZAPDOS) use the Deoxys theme
         species = SPECIES_DEOXYS;
     switch (species)
     {
@@ -377,6 +378,7 @@ void StartLegendaryBattle(void)
         break;
     case SPECIES_GROUDON:
     case SPECIES_KYOGRE:
+    case SPECIES_RAYQUAZA: // Emerald's RAYQUAZA song is the same one
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RSE_VS_KYOGRE_GROUDON);
         break;
     case SPECIES_REGIROCK:
@@ -502,6 +504,8 @@ u8 BattleSetup_GetTerrainId(void)
             return BATTLE_TERRAIN_BUILDING;
         if (MetatileBehavior_IsSurfable(tileBehavior))
             return BATTLE_TERRAIN_POND;
+        if (gMapHeader.mapLayoutId == LAYOUT_SKY_PILLAR_TOP) // under the open sky
+            return BATTLE_TERRAIN_MOUNTAIN;
         return BATTLE_TERRAIN_CAVE;
     case MAP_TYPE_INDOOR:
     case MAP_TYPE_SECRET_BASE:

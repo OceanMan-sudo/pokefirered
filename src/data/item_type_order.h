@@ -201,7 +201,7 @@ static const u16 sItemTypeOrder[] =
     ITEM_RAINBOW_PASS,
     ITEM_MYSTIC_TICKET,
     ITEM_AURORA_TICKET,
-    ITEM_EON_TICKET,
+    ITEM_SKY_PASS,
     ITEM_BIKE_VOUCHER,
     // Key Items: keys
     ITEM_CARD_KEY,

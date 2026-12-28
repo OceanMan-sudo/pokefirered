@@ -59,6 +59,7 @@ MagmaCavern_EventScript_Groudon::
 	setvar VAR_0x8006, MOVE_ERUPTION
 	setvar VAR_0x8007, MOVE_FISSURE
 	special SetWildMonMovesFromVars
+	setflag FLAG_MET_GROUDON @ BRENDAN, MAY and BIRCH talk about it, however the battle ends
 	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_BOSS_BATTLE
 	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
