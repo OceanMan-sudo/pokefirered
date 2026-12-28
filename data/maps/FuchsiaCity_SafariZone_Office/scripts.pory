@@ -127,7 +127,9 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
             }
             specialvar(VAR_RESULT, IsRoamerActive)
             if (var(VAR_RESULT) == TRUE) {
-                msgbox(format("No, I haven't caught LATIAS yet! I saw a flash of red in the sky, and then it was gone!\pIt roams the routes of KANTO, and it moves whenever you do.\pOnce you've seen it, your POKéDEX can show you where it is. The contest is still on, {PLAYER}!", 200))
+                setvar(VAR_0x8004, SPECIES_LATIAS) // for saves from before he shared the picture
+                special(SetSeenMon)
+                msgbox(format("No, I haven't caught LATIAS yet! I saw a flash of red in the sky, and then it was gone!\pIt roams the routes of KANTO, and it moves whenever you do.\pCheck your DEXNAV or POKéDEX to see where it is. The contest is still on, {PLAYER}!", 200))
             } else {
                 msgbox(format("What? You battled LATIAS, and it fainted?\pDon't lose heart! The contest isn't over. A POKéMON like that won't stay away for long.\pGo and take on the POKéMON LEAGUE again. I bet LATIAS will be back in KANTO's skies by the time you've won!", 200))
             }
@@ -144,7 +146,9 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
             }
             specialvar(VAR_RESULT, IsRoamerActive)
             if (var(VAR_RESULT) == TRUE) {
-                msgbox(format("Any sign of LATIOS? Keep your eyes on the sky, {PLAYER}!\pIt roams the routes of KANTO, just like LATIAS did. Once you've seen it, your POKéDEX can show you where it is.\pI'm rooting for you!", 200))
+                setvar(VAR_0x8004, SPECIES_LATIOS) // for saves from before he shared the picture
+                special(SetSeenMon)
+                msgbox(format("Any sign of LATIOS? Keep your eyes on the sky, {PLAYER}!\pIt roams the routes of KANTO, just like LATIAS did. Check your DEXNAV or POKéDEX to see where it is.\pI'm rooting for you!", 200))
             } else {
                 msgbox(format("LATIOS fainted? Don't worry! It won't leave KANTO without meeting LATIAS.\pGo and win at the POKéMON LEAGUE again. I'm sure you'll see that streak of blue in the sky once more!", 200))
             }
@@ -157,14 +161,30 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
 }
 
 script FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest {
-    msgbox(format("Let's have a look at your POKéDEX...\pUnbelievable! You've caught every single POKéMON in the HOENN SAFARI!\pThen a promise is a promise. Here's my secret.\pThere's a POKéMON from HOENN that no SAFARI could ever hold. It flies faster than a jet, and it never stays in one place.\pIts name is LATIAS. And it's been spotted right here in KANTO!\p{PLAYER}, I challenge you to the ultimate catching contest! You against me!\pNo SAFARI BALLS! No time limit! All of KANTO is our SAFARI ZONE!\pThe first one to catch LATIAS wins!", 200))
+    msgbox(format("Let's have a look at your POKéDEX...\pUnbelievable! You've caught every single POKéMON in the HOENN SAFARI!\pThen a promise is a promise. Here's my secret.\pThere's a POKéMON from HOENN that no SAFARI could ever hold. It flies faster than a jet, and it never stays in one place.\pIts name is LATIAS. And it's been spotted right here in KANTO!\pLook! I even have a picture of it!", 200))
+    setvar(VAR_0x8004, SPECIES_LATIAS)
+    special(SetSeenMon)
+    showmonpic(SPECIES_LATIAS, 10, 3)
+    playmoncry(SPECIES_LATIAS, CRY_MODE_NORMAL)
+    msgbox(format("There, I've shared it with your POKéDEX. Now your POKéDEX and DEXNAV can track where it is!", 200))
+    waitmoncry
+    hidemonpic
+    msgbox(format("{PLAYER}, I challenge you to the ultimate catching contest! You against me!\pNo SAFARI BALLS! No time limit! All of KANTO is our SAFARI ZONE!\pThe first one to catch LATIAS wins!", 200))
     special(InitRoamer)
     setvar(VAR_HOENN_SAFARI_CHALLENGE, 2)
     return
 }
 
 script FuchsiaCity_SafariZone_Office_EventScript_NephewFinalChallenge {
-    msgbox(format("But our hunt isn't over yet! While I was out chasing LATIAS, something else streaked across the sky. Something blue!\pI'd know that shape anywhere. It was LATIOS!\pLATIAS and LATIOS belong together. I think it's come to KANTO to search for LATIAS!\pSo here it is, {PLAYER}. My final challenge! Catch LATIOS, and reunite the two of them!\pI won't race you this time. This one's all yours!", 200))
+    msgbox(format("But our hunt isn't over yet! While I was out chasing LATIAS, something else streaked across the sky. Something blue!\pI'd know that shape anywhere. It was LATIOS!\pAnd this time, I had my camera ready!", 200))
+    setvar(VAR_0x8004, SPECIES_LATIOS)
+    special(SetSeenMon)
+    showmonpic(SPECIES_LATIOS, 10, 3)
+    playmoncry(SPECIES_LATIOS, CRY_MODE_NORMAL)
+    msgbox(format("There, I've shared this one with your POKéDEX, too. Your DEXNAV can track it, just like LATIAS!", 200))
+    waitmoncry
+    hidemonpic
+    msgbox(format("LATIAS and LATIOS belong together. I think it's come to KANTO to search for LATIAS!\pSo here it is, {PLAYER}. My final challenge! Catch LATIOS, and reunite the two of them!\pI won't race you this time. This one's all yours!", 200))
     setvar(VAR_HOENN_SAFARI_CHALLENGE, 4)
     special(InitRoamer)
     return

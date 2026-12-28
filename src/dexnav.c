@@ -18,6 +18,7 @@
 #include "wild_encounter.h"
 #include "field_player_avatar.h"
 #include "pokemon_icon.h"
+#include "roamer.h"
 #include "graphics.h"
 #include "dexnav.h"
 #include "constants/songs.h"
@@ -85,6 +86,7 @@ static void VBlankCB_DexNav(void);
 static void Task_DexNav(u8 taskId);
 static void DexNav_BuildEntries(void);
 static void DexNav_PrintAll(void);
+static u8 DexNav_GetNumRows(void);
 
 static const u8 sText_Grass[] = _("GRASS");
 static const u8 sText_Cave[] = _("CAVE");
@@ -103,6 +105,8 @@ static const u8 sText_SelectThisFloor[] = _("SELECT: THIS FLOOR");
 static const u8 sText_SelectAllAreas[] = _("SELECT: ALL AREAS"); // outdoors (the Safari Zone)
 static const u8 sText_SelectThisArea[] = _("SELECT: THIS AREA");
 static const u8 sText_AllFloorsTitle[] = _(" (ALL)");
+
+static const u8 sText_RoamerHere[] = _("HERE!");
 
 static const u8 sText_Floor_1F[] = _("1F");
 static const u8 sText_Floor_B1F[] = _("B1F");
@@ -561,10 +565,10 @@ static const u8 *DexNav_GetMethodName(u8 method)
     }
 }
 
-static const u8 *DexNav_GetFloorLabel(void)
+static const u8 *DexNav_GetFloorLabel(u8 mapGroup, u8 mapNum)
 {
     u16 i;
-    u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    u16 map = (mapGroup << 8) | mapNum;
 
     for (i = 0; i < ARRAY_COUNT(sFloorLabels); i++)
     {
@@ -588,7 +592,7 @@ static void DexNav_PrintTitle(void)
     }
     else
     {
-        label = DexNav_GetFloorLabel();
+        label = DexNav_GetFloorLabel(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum);
         if (label != NULL)
         {
             *str++ = CHAR_SPACE;
@@ -631,6 +635,36 @@ static void DexNav_CreateIcon(u8 row, u16 species)
     sDexNav->iconSpriteIds[row] = spriteId;
 }
 
+// While LATIAS or LATIOS roams, the last row shows where it is, so the list has one row less (28 December 2026)
+static u8 DexNav_GetNumRows(void)
+{
+    return IsRoamerActive() ? DEXNAV_ROWS - 1 : DEXNAV_ROWS;
+}
+
+static void DexNav_PrintRoamerRow(void)
+{
+    u8 mapGroup, mapNum;
+    u8 *str;
+    const u8 *label;
+    u16 species = gSaveBlock1Ptr->roamer.species;
+    u8 y = 4 + (DEXNAV_ROWS - 1) * DEXNAV_ROW_HEIGHT;
+
+    GetRoamerLocation(&mapGroup, &mapNum);
+    FillWindowPixelRect(WIN_LIST, PIXEL_FILL(TEXT_COLOR_LIGHT_GRAY), 0, y - 3, 240, 1);
+    DexNav_CreateIcon(DEXNAV_ROWS - 1, species);
+    AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 36, y, sColors_Normal, TEXT_SKIP_DRAW, gSpeciesNames[species]);
+    str = GetMapName(gStringVar4, GetRoamerLocationMapSectionId(), 0);
+    label = DexNav_GetFloorLabel(mapGroup, mapNum);
+    if (label != NULL)
+    {
+        *str++ = CHAR_SPACE;
+        StringCopy(str, label);
+    }
+    AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 100, y, sColors_Normal, TEXT_SKIP_DRAW, gStringVar4);
+    if (IsRoamerAt(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum))
+        AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 204, y, sColors_Own, TEXT_SKIP_DRAW, sText_RoamerHere);
+}
+
 static void DexNav_PrintList(void)
 {
     u8 i, row, y;
@@ -649,7 +683,7 @@ static void DexNav_PrintList(void)
     }
     else
     {
-        for (row = 0; row < DEXNAV_ROWS; row++)
+        for (row = 0; row < DexNav_GetNumRows(); row++)
         {
             i = sDexNav->scroll + row;
             if (i >= list->numEntries[method])
@@ -693,6 +727,8 @@ static void DexNav_PrintList(void)
                 AddTextPrinterParameterized3(WIN_LIST, FONT_NORMAL, 212, y, sColors_Seen, TEXT_SKIP_DRAW, sText_Seen);
         }
     }
+    if (IsRoamerActive())
+        DexNav_PrintRoamerRow();
     PutWindowTilemap(WIN_LIST);
     CopyWindowToVram(WIN_LIST, COPYWIN_FULL);
 }
@@ -711,12 +747,12 @@ static void DexNav_PrintFooter(void)
         *str++ = CHAR_SLASH;
         str = ConvertIntToDecimalStringN(str, list->total, STR_CONV_MODE_LEFT_ALIGN, 3);
         // Arrows when the list is longer than the window
-        if (sDexNav->scroll > 0 || sDexNav->scroll + DEXNAV_ROWS < list->numEntries[sDexNav->method])
+        if (sDexNav->scroll > 0 || sDexNav->scroll + DexNav_GetNumRows() < list->numEntries[sDexNav->method])
         {
             *str++ = CHAR_SPACE;
             *str++ = CHAR_SPACE;
             *str++ = (sDexNav->scroll > 0) ? CHAR_UP_ARROW : CHAR_SPACE;
-            *str++ = (sDexNav->scroll + DEXNAV_ROWS < list->numEntries[sDexNav->method]) ? CHAR_DOWN_ARROW : CHAR_SPACE;
+            *str++ = (sDexNav->scroll + DexNav_GetNumRows() < list->numEntries[sDexNav->method]) ? CHAR_DOWN_ARROW : CHAR_SPACE;
             *str = EOS;
         }
         AddTextPrinterParameterized3(WIN_FOOTER, FONT_NORMAL, 8, 1, sColors_Footer, TEXT_SKIP_DRAW, gStringVar4);
@@ -841,7 +877,7 @@ static void Task_DexNav(u8 taskId)
         }
         else if (sDexNav->hasAny && (gMain.newAndRepeatedKeys & DPAD_DOWN))
         {
-            if (sDexNav->scroll + DEXNAV_ROWS < list->numEntries[sDexNav->method])
+            if (sDexNav->scroll + DexNav_GetNumRows() < list->numEntries[sDexNav->method])
             {
                 sDexNav->scroll++;
                 PlaySE(SE_SELECT);

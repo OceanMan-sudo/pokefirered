@@ -100,6 +100,7 @@ static EWRAM_DATA struct InitialPlayerAvatarState sInitialPlayerAvatarState = {}
 EWRAM_DATA bool8 gDisableMapMusicChangeOnMapLoad = MUSIC_DISABLE_OFF;
 static EWRAM_DATA u16 sAmbientCrySpecies = SPECIES_NONE;
 static EWRAM_DATA bool8 sIsAmbientCryWaterMon = FALSE;
+static EWRAM_DATA u8 sRoamerCryDelay = 0; // frames until the roaming LATIAS or LATIOS is heard, 0 for not at all
 
 ALIGNED(4) EWRAM_DATA bool8 gExitStairsMovementDisabled = FALSE;
 static EWRAM_DATA const struct CreditsOverworldCmd *sCreditsOverworld_Script = NULL;
@@ -131,6 +132,7 @@ static u16 GetCenterScreenMetatileBehavior(void);
 static void SetDefaultFlashLevel(void);
 static void Overworld_TryMapConnectionMusicTransition(void);
 static void ChooseAmbientCrySpecies(void);
+static void PrepareRoamerCry(void);
 
 static void CB2_Overworld(void);
 static void CB2_LoadMap2(void);
@@ -347,6 +349,7 @@ static void Overworld_ResetStateOnContinue(void)
     StopRoamingBeast();
     UpdateLocationHistoryForRoamer();
     RoamerMoveToOtherLocationSet();
+    PrepareRoamerCry();
 }
 
 // Routines related to game stats
@@ -776,6 +779,7 @@ void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
     InitSecondaryTilesetAnimation();
     UpdateLocationHistoryForRoamer();
     RoamerMove();
+    PrepareRoamerCry();
     QL_ResetDefeatedWildMonRecord();
     DoCurrentWeather();
     ResetFieldTasksArgs();
@@ -818,6 +822,7 @@ static void LoadMapFromWarp(bool32 unused)
     TryRegenerateRenewableHiddenItems();
     UpdateLocationHistoryForRoamer();
     RoamerMoveToOtherLocationSet();
+    PrepareRoamerCry();
     QL_ResetDefeatedWildMonRecord();
     InitMap();
 }
@@ -1156,6 +1161,12 @@ void Overworld_FadeOutMapMusic(void)
     FadeOutMapMusic(4);
 }
 
+// LATIAS or LATIOS calls once when the player comes to the map it is on (28 December 2026)
+static void PrepareRoamerCry(void)
+{
+    sRoamerCryDelay = IsRoamerAt(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum) ? 90 : 0;
+}
+
 static void PlayAmbientCry(void)
 {
     s16 x, y;
@@ -1183,6 +1194,13 @@ static void PlayAmbientCry(void)
 void UpdateAmbientCry(s16 *state, u16 *delayCounter)
 {
     u8 i, monsCount, divBy;
+
+    if (sRoamerCryDelay != 0)
+    {
+        if (--sRoamerCryDelay == 0)
+            PlayCry_Normal(gSaveBlock1Ptr->roamer.species, 0);
+        return;
+    }
 
     switch (*state)
     {

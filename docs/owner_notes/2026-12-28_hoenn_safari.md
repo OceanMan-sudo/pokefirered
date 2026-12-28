@@ -7,6 +7,7 @@
 - **Nephew (Safari office):** nothing until the GIRAFARIG is donated. The first challenge's lines come first, then the HOENN ones; neither needs the other. `VAR_HOENN_SAFARI_CHALLENGE`: 1 given, 2 LATIAS is out, 3 told him it is caught, 4 LATIOS is out, 5 told him it is caught, 6 got the SOUL DEW.
 - **LATIAS:** starts roaming KANTO's routes once all 40 are caught and he is told. Level 50, ordinary encounter that flees on its first turn, Emerald's song for it (which is Emerald's ordinary wild battle song). Beaten: back after the next Hall of Fame (owner), keeps its HP while roaming.
 - **LATIOS (owner, 28 December):** telling him about LATIAS leads straight to his final challenge: LATIOS roams KANTO, same rules, level and song. Only one roams at a time. Telling him LATIOS is caught earns a SOUL DEW (owner); with a full Bag he keeps it for the next talk.
+- **Tracking (owner chose all three, 28 December):** the nephew shows a picture of each, which marks it as seen, so the POKéDEX's AREA page works at once; while one roams, the DEXNAV's last row shows where it is on every map, with HERE! on its route; its cry plays once, about a second and a half after you arrive on its route. Checked in an emulator.
 - **RAIKOU, ENTEI and SUICUNE never roam** (owner); one already roaming in a save is removed on loading. No save can catch one until they get encounters of their own.
 - **Office bookshelf** asks which record to read; the DEXNAV shows the visit's SAFARI.
 - **Debug menu:** PROGRESS > HOENN SAFARI DONE; BATTLE > legendaries > LATIAS (THIS ROUTE) and LATIOS (THIS ROUTE).
@@ -59,6 +60,5 @@ The third KANTO starter, the beasts and the mythicals each need their own answer
 - 27 December: the postgame is full of HOENN POKéMON; KECLEON, TROPIUS and ABSOL were kept for the Safari (KECLEON has since become the PAINTERS' gift).
 
 ## Still open
-- **Tracking LATIAS and LATIOS** (owner asked for ideas, 28 December; nothing built, waiting for his pick). Today the POKéDEX's AREA page shows the route once it has been seen. Claude's suggestions: (1) the nephew marks it as seen when he announces it, so the AREA page works at once; (2) the DEXNAV names the route it is on; (3) its cry plays when you enter its route. Recommended: 1 and 2.
 - How should the third KANTO starter, the beasts, MEW, CELEBI and JIRACHI come: quests of their own? (MEW: his FARAWAY ISLAND idea needs the starter first.)
 - Free save flags are few: 0x077, 0x078 and 0x07F ([FLAGS](../../FLAGS.md)); variables from 0x40A3.
