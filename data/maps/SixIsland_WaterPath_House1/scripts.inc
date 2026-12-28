@@ -98,8 +98,3 @@ SixIsland_WaterPath_House1_EventScript_SizeRecordNonEmpty::
 	msgbox SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXInches
 	releaseall
 	end
-
-@ The 67-inch man, moved here from the house that is now the Berry House (28 December 2026)
-SixIsland_WaterPath_House1_EventScript_Man::
-	msgbox SixIsland_WaterPath_House1_Text_MyNeighborMeasuredMe, MSGBOX_NPC
-	end

@@ -1,6 +1,6 @@
 # Six Island (started 27 December 2026)
 
-Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and the old man's hint are built, waiting for the owner's test. So are ALTERING CAVE and the water tables. The rival's new lines and the BERRY HOUSE too.**
+Status: **everything tested and working (owner, 28 December).** After that test the BERRY HOUSE changed places with the town's house (below; walked through in an emulator). Open: three item swaps suggested (end of page).
 
 ## Owner's decisions (27 December)
 - Wild tables and levels below approved. Claude drafts the trainer teams, with a focus on HOENN.
@@ -51,11 +51,22 @@ Status: **wild grass tables, trainers, REGIROCK, the HERACROSS lady's prizes and
 New lines (`SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHere`): the HOENN POKéMON on these islands, his five minutes as CHAMPION, heading back to PALLET for a while (OAK and DAISY), "So come find me in PALLET sometime." The owner kept that line knowing he isn't there yet: **he must be placed outside his house in PALLET** ([TODO](../../TODO.md)). Same scene and movements.
 
 ## SEVII ISLANDS BERRY HOUSE (owner, built 28 December)
-- In WATER PATH House 2 (map name kept: `SixIsland_WaterPath_House2`), with its own copy of the Berry House room (`LAYOUT_SIX_ISLAND_BERRY_HOUSE`, free to edit in Porymap). Sign outside at (14, 20).
+- **In the town itself** (owner, 28 December, after his test; it was first built on the WATER PATH): map `SixIsland_House`, door (16, 17), with its own copy of the Berry House room (`LAYOUT_SIX_ISLAND_BERRY_HOUSE`, free to edit in Porymap). Sign at (14, 17), beside the door.
 - Sells all 18 type damage reduction berries at 500 each. ROSELIA stands beside the lady, like HOPPIP, SKIPLOOM and JUMPLUFF (the owner said ROSERADE, which is Generation 4 and not in the game).
 - SCIENTIST: what the berries do. FISHERMAN: gives his WHISCASH a RINDO BERRY to soften GRASS moves (owner's idea). Lines are Claude's.
-- The 67-inch man moved into the HERACROSS lady's house (8, 4), same line.
-- Both houses now play the island song (they still had Fuchsia's).
+- The town's old man now lives in WATER PATH House 2 with the 67-inch man, across the table from each other (owner, 28 December). Same lines.
+- Both WATER PATH houses now play the island song (they still had Fuchsia's).
 - Sign, shop, ROSELIA and all lines seen in an emulator.
 
 - Also noted: OUTCAST ISLAND's ROCKET (9, 24) leaves with the WAREHOUSE Rockets.
+
+## Items (reviewed 28 December at his request; suggestions wait for his answer)
+| Place | Now | Claude's suggestion |
+|---|---|---|
+| WATER PATH (17, 87) | DRAGON SCALE (sold in Celadon) | RARE CANDY |
+| RUIN VALLEY (43, 32), behind STRENGTH boulders | SUN STONE (sold in Celadon) | PP MAX |
+| WATER PATH (17, 19) | ELIXIR | MAX ELIXIR |
+| RUIN VALLEY | FULL RESTORE (19, 11), HP UP (5, 33) | keep |
+| OUTCAST ISLAND | PP UP (11, 16) | keep |
+| Hidden | LEPPA, ULTRA BALL, STAR PIECE, NET BALL, ASPEAR, ORAN, COBA | keep |
+| MART | ULTRA BALL, FULL RESTORE, MAX POTION, REVIVE, FULL HEAL, ESCAPE ROPE, MAX REPEL, DREAM MAIL | keep |

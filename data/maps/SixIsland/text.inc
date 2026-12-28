@@ -12,3 +12,5 @@ SixIsland_Text_SkyAtNightIsFantastic::
     .string "When you're this far away from the\n"
     .string "city, the sky at night is fantastic.$"
 
+SixIsland_Text_BerryHouseSign::
+    .string "SEVII ISLANDS BERRY HOUSE$"
