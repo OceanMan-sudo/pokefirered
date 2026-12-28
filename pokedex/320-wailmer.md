@@ -37,6 +37,10 @@
 | Five Island Resort Gorgeous | Surfing | 46–48 | 20% |
 | Five Island Water Labyrinth | Super Rod | 45–50 | 15% |
 | Five Island Water Labyrinth | Surfing | 46–48 | 20% |
+| Seven Island Tanoby Ruins | Good Rod | 30–35 | 60% |
+| Seven Island Tanoby Ruins | Surfing | 45–47 | 40% |
+| Seven Island Trainer Tower | Good Rod | 30–35 | 60% |
+| Seven Island Trainer Tower | Surfing | 45–47 | 40% |
 | Six Island Green Path | Good Rod | 30–35 | 60% |
 | Six Island Green Path | Surfing | 45–47 | 40% |
 | Six Island Outcast Island | Good Rod | 30–35 | 60% |

@@ -32,6 +32,8 @@
 | Five Island Memorial Pillar | Surfing | 47–49 | 15% |
 | Five Island Resort Gorgeous | Surfing | 47–49 | 15% |
 | Five Island Water Labyrinth | Surfing | 47–49 | 15% |
+| Seven Island Tanoby Ruins | Surfing | 46–48 | 20% |
+| Seven Island Trainer Tower | Surfing | 46–48 | 20% |
 | Six Island Green Path | Surfing | 46–48 | 20% |
 | Six Island Outcast Island | Surfing | 46–48 | 20% |
 | Six Island Water Path | Surfing | 46–48 | 20% |

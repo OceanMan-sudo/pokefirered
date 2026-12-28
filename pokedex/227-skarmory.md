@@ -30,7 +30,6 @@ Does not evolve.
 | Mt. Ember Exterior | Grass | 40–42 | 6% |
 | Rock Tunnel 1F | Grass | 23 | 5% |
 | Rock Tunnel B1F | Grass | 21 | 10% |
-| Seven Island Sevault Canyon | Grass | 30 | 5% |
 | Victory Road 2F | Grass | 48–50 | 6% |
 
 ## Level-up moves

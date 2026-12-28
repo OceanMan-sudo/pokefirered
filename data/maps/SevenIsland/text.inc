@@ -1,19 +1,19 @@
-Text_SwordsDanceTeach::
+Text_SuperpowerTeach::
     .string "Not many people come out here.\p"
     .string "If I train here, I'm convinced that\n"
     .string "I'll get stronger and stronger.\p"
     .string "Yep, stronger and stronger…\p"
     .string "How would you like to learn a move\n"
-    .string "like that? It's SWORDS DANCE.$"
+    .string "like that? It's SUPERPOWER.$"
 
-Text_SwordsDanceDeclined::
+Text_SuperpowerDeclined::
     .string "Well, that's fine, too.$"
 
-Text_SwordsDanceWhichMon::
+Text_SuperpowerWhichMon::
     .string "All right, pick which POKéMON\n"
     .string "I should teach it to.$"
 
-Text_SwordsDanceTaught::
+Text_SuperpowerTaught::
     .string "If only we could keep getting\n"
     .string "stronger and stronger, eh?$"
 

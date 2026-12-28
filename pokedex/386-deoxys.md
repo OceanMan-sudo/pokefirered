@@ -103,6 +103,7 @@ Does not evolve.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -111,4 +112,4 @@ None.
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM20 Thunder Wave, TM21 Poison Jab, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM48 Skill Swap, TM49 Snatch
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Thunderpunch, Trick; removed Thunder Wave
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Superpower, Thunderpunch, Trick; removed Thunder Wave

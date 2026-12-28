@@ -45,8 +45,6 @@
 | Route 21 South | Old Rod | 15–20 | 70% |
 | Route 21 South | Surfing | 25–40 | 40% |
 | S.S. Anne Exterior | Surfing | 32–38 | 35% |
-| Seven Island Tanoby Ruins | Surfing | 5–40 | 80% |
-| Seven Island Trainer Tower | Surfing | 5–40 | 80% |
 | Three Island Bond Bridge | Surfing | 37–40 | 40% |
 | Vermilion City | Surfing | 32–38 | 35% |
 

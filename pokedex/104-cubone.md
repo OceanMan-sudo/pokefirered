@@ -30,7 +30,6 @@
 | Pokémon Tower 4F | Grass | 18–22 | 20% |
 | Pokémon Tower 5F | Grass | 18–22 | 20% |
 | Pokémon Tower 6F | Grass | 20–22 | 20% |
-| Seven Island Sevault Canyon | Grass | 46 | 10% |
 
 ## Level-up moves
 

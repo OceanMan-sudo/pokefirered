@@ -91,6 +91,7 @@
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -101,4 +102,4 @@ See the first stage of its family.
 - **Abilities:** Limber → Limber or Reckless
 - **Level-up moves:** rebuilt; added Blaze Kick
 - **TMs and HMs:** added TM12 Taunt, TM15 Fae Voice, TM21 Poison Jab, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Focus Blast
+- **Tutor moves:** added Focus Blast, Superpower

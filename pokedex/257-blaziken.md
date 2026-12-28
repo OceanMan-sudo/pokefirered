@@ -102,6 +102,7 @@ Not found in the wild in FireRed. Evolve Combusken.
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -112,4 +113,4 @@ See the first stage of its family.
 - **Abilities:** Blaze → Blaze or Speed Boost
 - **Level-up moves:** rebuilt; added Flame Wheel, Flare Blitz
 - **TMs and HMs:** added TM21 Poison Jab, TM22 Solarbeam, TM43 Bulldoze, TM45 Will-O-Wisp, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Scorch Sand, Shadow Claw, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Scorch Sand, Shadow Claw, Superpower, Thunderpunch

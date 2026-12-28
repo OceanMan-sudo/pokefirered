@@ -99,6 +99,7 @@
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -119,4 +120,4 @@
 
 - **Level-up moves:** rebuilt; added Close Combat
 - **TMs and HMs:** added TM12 Taunt, TM15 Fae Voice, TM21 Poison Jab, TM43 Bulldoze, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Superpower, Thunderpunch

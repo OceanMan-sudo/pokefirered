@@ -44,8 +44,6 @@
 | Route 25 | Super Rod | 34–40 | 5% |
 | Route 4 | Super Rod | 34–40 | 5% |
 | Route 6 | Super Rod | 34–40 | 5% |
-| Seven Island Tanoby Ruins | Super Rod | 15–25 | 15% |
-| Seven Island Trainer Tower | Super Rod | 15–25 | 15% |
 | Three Island Bond Bridge | Super Rod | 40–50 | 5% |
 | Two Island Cape Brink | Super Rod | 40–45 | 5% |
 

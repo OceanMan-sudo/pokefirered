@@ -98,6 +98,7 @@
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -118,4 +119,4 @@
 
 - **Level-up moves:** rebuilt; added Rock Tomb
 - **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Earth Power, Iron Head, Shadow Claw
+- **Tutor moves:** added Earth Power, Iron Head, Shadow Claw, Superpower

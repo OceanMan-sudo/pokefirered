@@ -189,6 +189,7 @@ TUTOR_PLACES = {
     "SCORCH_SAND": "Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor)",
     "IRON_HEAD": "Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor)",
     "EARTH_POWER": "Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor)",
+    "SUPERPOWER": "Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor)",
     "FRENZY_PLANT": "Two Island, Cape Brink", "BLAST_BURN": "Two Island, Cape Brink",
     "HYDRO_CANNON": "Two Island, Cape Brink",
 }

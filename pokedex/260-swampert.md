@@ -96,6 +96,7 @@ Not found in the wild in FireRed. Evolve Marshtomp.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -106,4 +107,4 @@ See the first stage of its family.
 - **Abilities:** Torrent → Torrent or Damp
 - **Level-up moves:** rebuilt; added Waterfall
 - **TMs and HMs:** added TM08 Bulk Up, TM21 Poison Jab, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Earth Power, Focus Blast, Ice Punch, Icy Wind
+- **Tutor moves:** added Earth Power, Focus Blast, Ice Punch, Icy Wind, Superpower

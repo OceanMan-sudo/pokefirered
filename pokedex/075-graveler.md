@@ -39,7 +39,6 @@
 | Mt. Ember Summit Path 3F | Grass | 38–40 | 20% |
 | One Island Kindle Road | Rock Smash | 37–40 | 60% |
 | Rock Tunnel B1F | Rock Smash | 25–40 | 5% |
-| Seven Island Sevault Canyon | Rock Smash | 30–50 | 35% |
 | Victory Road 1F | Grass | 45 | 20% |
 | Victory Road 2F | Grass | 47–49 | 15% |
 | Victory Road 3F | Grass | 48–50 | 15% |
@@ -108,6 +107,7 @@
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -117,4 +117,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Bulldoze, Spikes, Rock Slide
 - **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Iron Head, Thunderpunch
+- **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Iron Head, Superpower, Thunderpunch

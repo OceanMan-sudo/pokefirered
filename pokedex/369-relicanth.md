@@ -27,6 +27,8 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Seven Island Tanoby Ruins | Super Rod | 45–50 | 5% |
+| Seven Island Trainer Tower | Super Rod | 45–50 | 5% |
 | Six Island Green Path | Super Rod | 45–50 | 5% |
 | Six Island Outcast Island | Super Rod | 45–50 | 5% |
 | Six Island Water Path | Super Rod | 45–50 | 5% |

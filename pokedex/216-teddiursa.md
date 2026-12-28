@@ -94,6 +94,7 @@
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -120,4 +121,4 @@
 
 - **Level-up moves:** rebuilt
 - **TMs and HMs:** added TM39 Rock Tomb, TM43 Bulldoze; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Ice Punch, Seed Bomb, Shadow Claw, Thunderpunch
+- **Tutor moves:** added Fire Punch, Ice Punch, Seed Bomb, Shadow Claw, Superpower, Thunderpunch

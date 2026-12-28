@@ -31,8 +31,6 @@
 | Route 16 | Grass | 18–20 | 25% |
 | Route 5 | Grass | 12–15 | 30% |
 | Route 6 | Grass | 13–15 | 20% |
-| Seven Island Sevault Canyon | Grass | 43 | 10% |
-| Seven Island Sevault Canyon Entrance | Grass | 41 | 10% |
 
 ## Level-up moves
 

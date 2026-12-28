@@ -93,6 +93,7 @@ Not found in the wild in FireRed. Evolve Makuhita.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -102,4 +103,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Close Combat
 - **TMs and HMs:** added TM12 Taunt, TM15 Fae Voice, TM21 Poison Jab, TM43 Bulldoze, TM46 Thief; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Iron Head, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Iron Head, Superpower, Thunderpunch

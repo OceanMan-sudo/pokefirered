@@ -55,10 +55,6 @@
 | Seafoam Islands B3F | Super Rod | 25–40 | 40% |
 | Seafoam Islands B4F | Good Rod | 20–25 | 20% |
 | Seafoam Islands B4F | Super Rod | 25–40 | 40% |
-| Seven Island Tanoby Ruins | Good Rod | 5–15 | 80% |
-| Seven Island Tanoby Ruins | Super Rod | 15–25 | 40% |
-| Seven Island Trainer Tower | Good Rod | 5–15 | 80% |
-| Seven Island Trainer Tower | Super Rod | 15–25 | 40% |
 | Three Island Bond Bridge | Good Rod | 28–33 | 60% |
 | Vermilion City | Good Rod | 20–24 | 20% |
 | Vermilion City | Surfing | 20–30 | 20% |

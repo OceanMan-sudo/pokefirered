@@ -866,9 +866,6 @@ SixIsland_RuinValley_Text_LarryRematchIntro::
 	.string "Have you discovered anything since\n"
 	.string "we last met?$"
 
-SevenIsland_TrainerTower_Text_DarioRematchIntro::
-	.string "I sensed your approach.$"
-
 SevenIsland_TrainerTower_Text_RodetteRematchIntro::
 	.string "Somewhere on this island, peculiar\n"
 	.string "POKéMON are sleeping.$"
@@ -934,18 +931,7 @@ SevenIsland_SevaultCanyon_Text_NyaRematchIntro::
 	.string "NYA: I won't drag down my mentor\n"
 	.string "LEX! We're going to win!$"
 
-SevenIsland_TanobyRuins_Text_BrandonRematchIntro::
-	.string "Have you discovered anything about\n"
-	.string "this stone chamber?$"
-
 SevenIsland_TanobyRuins_Text_BenjaminRematchIntro::
 	.string "A mystic POKéMON is said to sleep\n"
 	.string "inside here.$"
 
-SevenIsland_TanobyRuins_Text_EdnaRematchIntro::
-	.string "My teacher is showing me how to\n"
-	.string "paint some more.$"
-
-SevenIsland_TanobyRuins_Text_CliffordRematchIntro::
-	.string "Today, in addition to our lesson,\n"
-	.string "we came to see the chamber again.$"

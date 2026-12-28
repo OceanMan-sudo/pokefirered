@@ -92,6 +92,7 @@ Not found in the wild in FireRed. Evolve Graveler.
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -102,4 +103,4 @@ See the first stage of its family.
 - **Stats:** Atk 110 → 120 (total 485 → 495)
 - **Level-up moves:** rebuilt; added Bulldoze, Spikes, Rock Slide
 - **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Iron Head, Thunderpunch
+- **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Iron Head, Superpower, Thunderpunch

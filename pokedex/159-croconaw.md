@@ -96,6 +96,7 @@ Not found in the wild in FireRed. Evolve Totodile.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -106,4 +107,4 @@ See the first stage of its family.
 - **Abilities:** Torrent → Torrent or Intimidate
 - **Level-up moves:** rebuilt; added Flail, Aqua Jet, Crunch, Ice Punch, Superpower
 - **TMs and HMs:** added TM02 Dragon Claw, TM39 Rock Tomb, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Ice Punch, Icy Wind, Shadow Claw
+- **Tutor moves:** added Ice Punch, Icy Wind, Shadow Claw, Superpower

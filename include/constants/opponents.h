@@ -589,7 +589,7 @@
 #define TRAINER_RUIN_MANIAC_LARRY                583
 #define TRAINER_HIKER_DARYL                      584
 #define TRAINER_POKEMANIAC_HECTOR                585
-#define TRAINER_PSYCHIC_DARIO                    586
+#define TRAINER_AROMA_LADY_MIAH_2                586 // Seven Island VS SEEKER rematch, 28 December 2026 (was PSYCHIC DARIO)
 #define TRAINER_PSYCHIC_RODETTE                  587
 #define TRAINER_AROMA_LADY_MIAH                  588
 #define TRAINER_YOUNG_COUPLE_EVE_JON             589
@@ -605,7 +605,7 @@
 #define TRAINER_COOLTRAINER_LEROY                599
 #define TRAINER_COOLTRAINER_MICHELLE             600
 #define TRAINER_COOL_COUPLE_LEX_NYA              601
-#define TRAINER_RUIN_MANIAC_BRANDON              602
+#define TRAINER_RUIN_MANIAC_BENJAMIN_2           602 // Seven Island VS SEEKER rematch, 28 December 2026 (was RUIN MANIAC BRANDON)
 #define TRAINER_RUIN_MANIAC_BENJAMIN             603
 #define TRAINER_PAINTER_EDNA                     604
 #define TRAINER_GENTLEMAN_CLIFFORD               605
@@ -720,7 +720,7 @@
 #define TRAINER_HIKER_EARL_2                     714
 #define TRAINER_RUIN_MANIAC_LARRY_2              715
 #define TRAINER_TWINS_MIU_MIA_2                  716 // Six Island VS SEEKER rematch, 27 December 2026 (was POKEMANIAC HECTOR 2)
-#define TRAINER_PSYCHIC_DARIO_2                  717
+#define TRAINER_YOUNG_COUPLE_EVE_JON_2           717 // Seven Island VS SEEKER rematch, 28 December 2026 (was PSYCHIC DARIO 2)
 #define TRAINER_PSYCHIC_RODETTE_2                718
 #define TRAINER_JUGGLER_MASON_2                  719
 #define TRAINER_PKMN_RANGER_NICOLAS_2            720

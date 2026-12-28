@@ -1,34 +1,36 @@
 # Seven Island (started 28 December 2026)
 
-Status: **walkthrough and drafts given to the owner; nothing approved or built.**
+Status: **first round built 28 December, waiting for the owner's test.** Still to come: BRENDAN and MAY (he drafts their teams in the morning), then BRAWLY. He sees more being added to this island.
 
 ## Owner's decisions (28 December)
-- **TRAINER TOWER is up in the air** until we work out whether the Battle Frontier is feasible. Depending on that, it may be reworked into a standard Battle Tower. Leave it alone for now. (The Frontier rule stands: build nothing until he directly says to.)
+- **TRAINER TOWER is up in the air** until we work out whether the Battle Frontier is feasible; it may be reworked into a standard Battle Tower. Leave it alone for now. (Build nothing for the Frontier until he directly says to.) The town house's hidden battle room, which only works with e-Reader trainers, is parked with it (Claude).
+- **Nobody is cut from the canyon** (entrance included): the ones Claude had cut there stay with new teams.
+- **UNOWN stay at their original level (25).**
+- SUPERPOWER for the old SWORDS DANCE tutor.
+- **BRAWLY: yes, to be talked about later.** The canyon BLACK BELT (8, 26) says BRUNO trained with him. His battle picture is in the game; an overworld sprite is needed.
+- **BRENDAN and MAY's battles are needed.** The owner drafts the teams; then settle the places together.
+- The rest of Claude's drafts approved (items all stay).
 
-## Claude's drafts (not approved)
-**Trainers, 18 battles to 9**, rematches 4 levels higher once CELIO has the SAPPHIRE:
+## Built (28 December)
+**Trainers, 14 battles** (were 18); rematches with the same teams 4 levels higher once CELIO has the SAPPHIRE. Moves are Claude's; the five teams marked * are Claude's drafts the owner hasn't seen before.
 
-| Place | Keep, with new teams |
+| Place | Teams |
 |---|---|
-| Canyon entrance | AROMA LADY MIAH: ROSELIA 52, TROPIUS 53. JUGGLER MASON (the singer): SPINDA 52, EXPLOUD 53. YOUNG COUPLE EVE & JON: ILLUMISE 52, VOLBEAT 52 |
-| SEVAULT CANYON | CRUSH GIRL CYNDY: BRELOOM 54. TAMER EVAN: VIGOROTH 52, ABSOL 53. COOLTRAINER LEROY: WHISCASH 53, SHIFTRY 53, WALREIN 54. COOL COUPLE LEX & NYA: FLYGON 54, CAMERUPT 54 |
+| Canyon entrance | AROMA LADY MIAH: ROSELIA 52, TROPIUS 53. JUGGLER MASON: SPINDA 52, EXPLOUD 53. YOUNG COUPLE EVE & JON: ILLUMISE 52, VOLBEAT 52. PKMN RANGER NICOLAS*: TORKOAL 52, SWELLOW 53. PKMN RANGER MADELINE*: MILOTIC 54 (it evolves by friendship here, and she talks about kindness) |
+| SEVAULT CANYON | CRUSH GIRL CYNDY: BRELOOM 54. TAMER EVAN: VIGOROTH 52, ABSOL 53. PKMN RANGER JACKSON*: MASQUERAIN 52, CACTURNE 53. PKMN RANGER KATELYN*: DELCATTY 52, LINOONE 53. COOLTRAINER LEROY: WHISCASH 53, SHIFTRY 53, WALREIN 54. COOLTRAINER MICHELLE*: GLALIE 52, GRUMPIG 53, SALAMENCE 54. COOL COUPLE LEX & NYA: FLYGON 54, CAMERUPT 54 |
 | TANOBY RUINS | RUIN MANIAC BENJAMIN: ARMALDO 53, CRADILY 53 |
 | Path to the Tower | PSYCHIC RODETTE: CLAYDOL 53, BANETTE 53 |
 
-Cut: NICOLAS, MADELINE, JACKSON, KATELYN, MICHELLE, BRANDON, EDNA, CLIFFORD, DARIO.
+- Gone: BRANDON, EDNA, CLIFFORD (Ruins), DARIO (Tower path). Numbers 586, 602 and 717 are now rematch teams for MIAH, BENJAMIN and EVE & JON; 604 and 605 are free.
 
-**Wild, Lv 46-51:**
-
-| Place | Table |
+| Way | Table |
 |---|---|
-| Canyon entrance | NUZLEAF 30%, LINOONE 30%, VIGOROTH 20%, BRELOOM 10%, DELCATTY 10% |
-| SEVAULT CANYON | TRAPINCH 30%, CACNEA 30%, LOUDRED 20%, VIBRAVA 10%, CACTURNE 10% |
-| Canyon ROCK SMASH | NOSEPASS 60%, LAIRON 40% |
-| TANOBY RUINS chambers | UNOWN only, Lv 25 to 45 |
-| Sea (Ruins and Tower path) | the same tables as Six Island's sea |
+| Canyon entrance grass, 46-51 | NUZLEAF 30%, LINOONE 30%, VIGOROTH 20%, DELCATTY 10%, BRELOOM 10% |
+| SEVAULT CANYON grass, 46-51 | TRAPINCH 30%, CACNEA 30%, LOUDRED 20%, VIBRAVA 10%, CACTURNE 10% |
+| SEVAULT CANYON ROCK SMASH, 46-51 | NOSEPASS 60%, LAIRON 40% |
+| Sea (TANOBY RUINS, Tower path) | Six Island's sea tables ([notes](2026-12-27_six_island.md)) |
 
-- None of the grass species above is wild anywhere else yet. Everything they replace is still wild elsewhere.
-- **SWORDS DANCE tutor (7, 18):** SUPERPOWER instead (his lines are about getting "stronger and stronger"); DRAGON DANCE is the alternative. One free tutor number is left, plus three retired ones.
-- **BRAWLY (optional):** the canyon BLACK BELT (8, 26) says BRUNO trained with him. BRAWLY could train beside him and battle. His battle picture is in the game; an overworld sprite is needed.
-- **Items:** keep all (KING'S ROCK, MAX ELIXIR, NUGGET, LUCKY PUNCH, hidden HEART SCALES and pearls).
-- **Town house:** the old woman's hidden battle room only works with e-Reader trainers, so it does nothing now. Park it with the TRAINER TOWER question.
+- **SUPERPOWER** (tutor number 28; Two Island's starter moves moved to 29-31): taught once by the man at (7, 18), `FLAG_TUTOR_SUPERPOWER` 0x152, then 2,000 COINS at the Game Corner prize room. Same lines, only the move's name changed.
+- **61 learners:** every Generation 1-3 POKéMON that got it by level-up, TM, TR or tutor in Generations 3-9 (Showdown data). The IRON HEAD rule (newest games first) would leave only 27, because SUPERPOWER stopped being a TM in Generation 9.
+- **All 32 tutor numbers are now used.** The next new tutor move must reuse a retired one (COUNTER, SOFT-BOILED, DREAM EATER).
+- **Checked:** all 28 teams read back from the built game. In an emulator: SUPERPOWER taught to a MACHAMP, its prize room entry, the LEX & NYA battle and MIAH's rematch team. Not played: the other battles, wild encounters, VS SEEKER, paying for SUPERPOWER.

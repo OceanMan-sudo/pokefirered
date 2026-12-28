@@ -26,7 +26,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Whismur.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Seven Island Sevault Canyon | Grass | 46–49 | 20% |
 
 ## Level-up moves
 

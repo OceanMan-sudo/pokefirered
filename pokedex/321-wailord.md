@@ -32,6 +32,10 @@
 | Five Island Memorial Pillar | Super Rod | 45–50 | 1% |
 | Five Island Resort Gorgeous | Super Rod | 45–50 | 1% |
 | Five Island Water Labyrinth | Super Rod | 45–50 | 1% |
+| Seven Island Tanoby Ruins | Super Rod | 45–50 | 15% |
+| Seven Island Tanoby Ruins | Surfing | 48–50 | 5% |
+| Seven Island Trainer Tower | Super Rod | 45–50 | 15% |
+| Seven Island Trainer Tower | Surfing | 48–50 | 5% |
 | Six Island Green Path | Super Rod | 45–50 | 15% |
 | Six Island Green Path | Surfing | 48–50 | 5% |
 | Six Island Outcast Island | Super Rod | 45–50 | 15% |

@@ -88,6 +88,7 @@ Does not evolve.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -97,4 +98,4 @@ None.
 
 - **Level-up moves:** rebuilt; added Ice Beam
 - **TMs and HMs:** added TM20 Thunder Wave, TM39 Rock Tomb, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Iron Head, Thunderpunch; removed Thunder Wave
+- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Iron Head, Superpower, Thunderpunch; removed Thunder Wave

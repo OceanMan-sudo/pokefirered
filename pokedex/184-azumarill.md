@@ -107,6 +107,7 @@
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -118,4 +119,4 @@ See the first stage of its family.
 - **Type:** Water → Water / Fairy
 - **Level-up moves:** rebuilt; added Perish Song, Bubble, Water Sport, Helping Hand, Play Rough, Aqua Jet, Superpower, Waterfall
 - **TMs and HMs:** added TM15 Fae Voice, TM16 Light Screen, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind
+- **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Superpower

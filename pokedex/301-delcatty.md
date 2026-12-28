@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Skitty.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Seven Island Sevault Canyon Entrance | Grass | 47–49 | 10% |
 
 ## Level-up moves
 

@@ -31,7 +31,6 @@
 | Route 22 | Grass | 2–5 | 29% |
 | Route 3 | Grass | 8–10 | 25% |
 | Route 4 | Grass | 12–15 | 14% |
-| Seven Island Sevault Canyon Entrance | Grass | 44 | 20% |
 
 ## Level-up moves
 

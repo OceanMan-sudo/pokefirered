@@ -353,7 +353,7 @@
 #define FLAG_HIDE_REGISTEEL 0x14F // was FLAG_0x14F: the REGISTEEL object under the ROCKET WAREHOUSE (28 December 2026)
 #define FLAG_FOUGHT_REGISTEEL 0x150 // was FLAG_0x150: REGISTEEL was caught or defeated (28 December 2026)
 #define FLAG_CAUGHT_REGISTEEL 0x151 // was FLAG_0x151: REGISTEEL was caught (until then it comes back after each Hall of Fame) (28 December 2026)
-#define FLAG_0x152               0x152
+#define FLAG_TUTOR_SUPERPOWER    0x152 // was FLAG_0x152: the Seven Island man has taught SUPERPOWER; unlocks it at the Game Corner prize room (28 December 2026)
 #define FLAG_0x153               0x153
 
 // Item ball hide/show

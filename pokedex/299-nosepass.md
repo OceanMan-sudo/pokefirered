@@ -33,6 +33,7 @@ Does not evolve.
 | Mt. Ember Ruby Path B2F | Rock Smash | 46–49 | 30% |
 | Mt. Ember Ruby Path B2F Stairs | Rock Smash | 46–49 | 30% |
 | Mt. Ember Ruby Path B3F | Rock Smash | 46–49 | 30% |
+| Seven Island Sevault Canyon | Rock Smash | 46–48 | 60% |
 
 ## Level-up moves
 

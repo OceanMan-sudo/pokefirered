@@ -62,8 +62,8 @@
 | Route 4 | Old Rod | 10–13 | 70% |
 | Route 6 | Old Rod | 10–13 | 70% |
 | S.S. Anne Exterior | Old Rod | 12–15 | 70% |
-| Seven Island Tanoby Ruins | Old Rod | 5 | 70% |
-| Seven Island Trainer Tower | Old Rod | 5 | 70% |
+| Seven Island Tanoby Ruins | Old Rod | 15–20 | 70% |
+| Seven Island Trainer Tower | Old Rod | 15–20 | 70% |
 | Six Island Green Path | Old Rod | 15–20 | 70% |
 | Six Island Outcast Island | Old Rod | 15–20 | 70% |
 | Six Island Ruin Valley | Old Rod | 15–20 | 70% |

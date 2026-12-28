@@ -91,6 +91,7 @@ Not found in the wild in FireRed. Evolve Growlithe.
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -100,4 +101,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Close Combat, Wild Charge, Double-Edge, Leer, Helping Hand, Flame Wheel, Reversal, Snarl, Crunch, Take Down, Morning Sun, Flamethrower, Outrage, Flare Blitz
 - **TMs and HMs:** added TM22 Solarbeam, TM33 Reflect, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Iron Head, Scorch Sand, Wild Charge
+- **Tutor moves:** added Iron Head, Scorch Sand, Superpower, Wild Charge

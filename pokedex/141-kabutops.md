@@ -94,6 +94,7 @@ Not found in the wild in FireRed. Evolve Kabuto.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -103,4 +104,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Swords Dance, X Scissor, Mud-Slap, Aqua Jet, Night Slash; removed Fury Cutter, Sand-Attack
 - **TMs and HMs:** added TM33 Reflect, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Earth Power, Icy Wind
+- **Tutor moves:** added Earth Power, Icy Wind, Superpower

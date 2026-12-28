@@ -111,6 +111,7 @@ Not found in the wild in FireRed. Evolve Dragonair.
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -121,4 +122,4 @@ See the first stage of its family.
 - **Abilities:** Inner Focus → Inner Focus or Multiscale
 - **Level-up moves:** rebuilt; added Draco Meteor, Roost, Waterfall, Dragon Pulse, Dragon Claw, Dragon Dance
 - **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Iron Head, Tailwind, Thunderpunch; removed Thunder Wave
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Iron Head, Superpower, Tailwind, Thunderpunch; removed Thunder Wave

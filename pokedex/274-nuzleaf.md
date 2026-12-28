@@ -26,7 +26,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Seedot.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Seven Island Sevault Canyon Entrance | Grass | 46–49 | 30% |
 
 ## Level-up moves
 

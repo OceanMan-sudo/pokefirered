@@ -111,6 +111,7 @@ Not found in the wild in FireRed. Evolve Nidorina.
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -122,4 +123,4 @@ See the first stage of its family.
 - **Abilities:** Poison Point → Poison Point or Sheer Force
 - **Level-up moves:** rebuilt; added Growl, Fury Swipes, Bite, Helping Hand, Poison Jab, Toxic, Flatter, Crunch, Earth Power, Earthquake, Fissure; removed Body Slam
 - **TMs and HMs:** added TM21 Poison Jab, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Ice Punch, Icy Wind, Shadow Claw, Thunderpunch
+- **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Ice Punch, Icy Wind, Shadow Claw, Superpower, Thunderpunch

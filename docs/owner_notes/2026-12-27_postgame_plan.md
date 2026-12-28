@@ -38,7 +38,7 @@
 - **Working order:** one island at a time: wild tables, trainers, small jobs, then his test. Four first.
 
 ## Seven Island: start here
-**Under way: [notes and drafts](2026-12-28_seven_island.md).** Nothing built yet (28 December). Walk him through the island first (people, trainers with classes, wild tables with levels, items), with drafts, and change nothing until he answers.
+**Under way: [notes and drafts](2026-12-28_seven_island.md).** First round built 28 December. Walk him through the island first (people, trainers with classes, wild tables with levels, items), with drafts, and change nothing until he answers.
 - **What he wanted on Six Island, likely to apply:** far fewer trainers (29 became 12: "a trainer battle rush"), HOENN teams at about 51-54, rematches 4 levels higher, HOENN wild tables at 46-51, items replaced only where needed and few PP MAXES, lines that aren't all quippy.
 - **HOENN species already wild elsewhere:** Ruby Path, Four, Five and Six Island. NUMEL and ARON went to the Ruby Path, so SEVAULT CANYON needs others. Not wild anywhere yet: TRAPINCH, CACNEA. Kept for the HOENN SAFARI: KECLEON, TROPIUS, ABSOL. UNOWN stays at TANOBY.
 - **Open small jobs:** the old SWORDS DANCE tutor needs a new role. TRAINER TOWER: no trainers or wild POKeMON of its own on our list.

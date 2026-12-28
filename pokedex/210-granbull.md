@@ -108,6 +108,7 @@
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -119,4 +120,4 @@ See the first stage of its family.
 - **Abilities:** Intimidate → Intimidate or Sheer Force
 - **Level-up moves:** rebuilt; added Headbutt, Play Rough, Superpower
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM33 Reflect, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Thunderpunch, Wild Charge; removed Thunder Wave
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Superpower, Thunderpunch, Wild Charge; removed Thunder Wave

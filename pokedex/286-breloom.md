@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Shroomish.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Seven Island Sevault Canyon Entrance | Grass | 49–51 | 10% |
 
 ## Level-up moves
 
@@ -95,6 +97,7 @@ Not found in the wild in FireRed. Evolve Shroomish.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -104,4 +107,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Seed Bomb, Drain Punch
 - **TMs and HMs:** added TM15 Fae Voice, TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM39 Rock Tomb, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
-- **Tutor moves:** added Focus Blast, Seed Bomb, Thunderpunch
+- **Tutor moves:** added Focus Blast, Seed Bomb, Superpower, Thunderpunch

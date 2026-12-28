@@ -43,8 +43,6 @@
 | Safari Zone West | Super Rod | 25–35 | 10% |
 | Seafoam Islands B3F | Super Rod | 45 | 15% |
 | Seafoam Islands B4F | Super Rod | 45 | 15% |
-| Seven Island Tanoby Ruins | Super Rod | 25–35 | 4% |
-| Seven Island Trainer Tower | Super Rod | 25–35 | 4% |
 | Three Island Bond Bridge | Super Rod | 35–39 | 40% |
 
 ## Level-up moves

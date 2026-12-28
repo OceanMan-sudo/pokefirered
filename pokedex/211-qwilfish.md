@@ -37,8 +37,6 @@ Does not evolve.
 | Safari Zone East | Super Rod | 25–35 | 35% |
 | Safari Zone North | Super Rod | 25–35 | 35% |
 | Safari Zone West | Super Rod | 25–35 | 35% |
-| Seven Island Tanoby Ruins | Super Rod | 15–25 | 40% |
-| Seven Island Trainer Tower | Super Rod | 15–25 | 40% |
 
 ## Level-up moves
 

@@ -109,6 +109,7 @@ Does not evolve.
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -129,4 +130,4 @@ Does not evolve.
 
 - **Level-up moves:** rebuilt; added Lick, Crunch, Giga Impact
 - **TMs and HMs:** added HM06 Rock Smash, TM28 Dig, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Iron Head, Seed Bomb, Thunderpunch, Wild Charge
+- **Tutor moves:** added Fire Punch, Focus Blast, Ice Punch, Icy Wind, Iron Head, Seed Bomb, Superpower, Thunderpunch, Wild Charge

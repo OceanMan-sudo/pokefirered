@@ -41,8 +41,6 @@
 | Route 21 North | Surfing | 37–40 | 20% |
 | Route 21 South | Super Rod | 30–36 | 40% |
 | Route 21 South | Surfing | 37–40 | 20% |
-| Seven Island Tanoby Ruins | Surfing | 35–40 | 20% |
-| Seven Island Trainer Tower | Surfing | 35–40 | 20% |
 | Three Island Bond Bridge | Super Rod | 37–41 | 15% |
 | Three Island Bond Bridge | Surfing | 39–42 | 15% |
 

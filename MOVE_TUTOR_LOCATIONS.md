@@ -2,12 +2,12 @@
 
 Documentation only. Built from the game files on 5 December 2026, updated 6 December (Celadon Body Slam, Celadon Seed Bomb), 8 December and 20 December (Game Corner prize room; light check: tutor constants in `include/constants/party_menu.h`, tutor scripts in `data/scripts/move_tutors.inc` and the maps that use them). Rows follow the tutor numbers; the vanilla columns are FireRed's original tutors.
 
-**Repeat tutor (8 December):** the right cashier in the Celadon Game Corner prize room teaches a move again for COINS once its own tutor below has taught it: 300 Metronome, Mimic, Seismic Toss; 500 Mega Punch, Substitute; 1,000 Body Slam, Focus Blast, Icy Wind, Seed Bomb, Shadow Claw, Tailwind, Trick; 2,000 Double-Edge, Iron Head, Mega Kick, Power Gem, Rock Slide, Scorch Sand, Swords Dance, Wild Charge; 5,000 Explosion. Not there: the three punches (already repeatable), Thunder Wave (now TM20) and the Two Island starter moves. Shadow Claw appears once the Pokémon Tower CHANNELER has taught it (`FLAG_TUTOR_SHADOW_CLAW`), Power Gem once the Strange Cave HIKER has (`FLAG_TUTOR_POWER_GEM`, 19 December), Scorch Sand once the Route 19 beach SWIMMER has (`FLAG_TUTOR_SCORCH_SAND`, 19 December), Tailwind and Trick once their tutors have (20 December). **Rule (owner, 20 December): every new tutor move is added to the prize room too, unless that causes a problem.** Rows marked "+ prize room" below.
+**Repeat tutor (8 December):** the right cashier in the Celadon Game Corner prize room teaches a move again for COINS once its own tutor below has taught it: 300 Metronome, Mimic, Seismic Toss; 500 Mega Punch, Substitute; 1,000 Body Slam, Focus Blast, Icy Wind, Seed Bomb, Shadow Claw, Tailwind, Trick; 2,000 Double-Edge, Iron Head, Mega Kick, Power Gem, Rock Slide, Scorch Sand, Superpower, Swords Dance, Wild Charge; 5,000 Explosion. Not there: the three punches (already repeatable), Thunder Wave (now TM20) and the Two Island starter moves. Shadow Claw appears once the Pokémon Tower CHANNELER has taught it (`FLAG_TUTOR_SHADOW_CLAW`), Power Gem once the Strange Cave HIKER has (`FLAG_TUTOR_POWER_GEM`, 19 December), Scorch Sand once the Route 19 beach SWIMMER has (`FLAG_TUTOR_SCORCH_SAND`, 19 December), Tailwind and Trick once their tutors have (20 December). **Rule (owner, 20 December): every new tutor move is added to the prize room too, unless that causes a problem.** Rows marked "+ prize room" below.
 
 | Current Tutor Move | Current Location | Vanilla Tutor Move | Vanilla Location |
 |---|---|---|---|
 | Mega Punch | Route 4 + prize room | Mega Punch | Route 4 |
-| Swords Dance | Viridian City; Seven Island (original tutor still there) + prize room | Swords Dance | Seven Island |
+| Swords Dance | Viridian City + prize room | Swords Dance | Seven Island |
 | Mega Kick | Route 4 + prize room | Mega Kick | Route 4 |
 | Body Slam | Celadon Dept. Store 3F + prize room | Body Slam | Four Island |
 | Double-Edge | Victory Road 2F + prize room | Double-Edge | Victory Road 2F |
@@ -34,6 +34,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Scorch Sand | Route 19, beach SWIMMER at (9, 12): beat all seven Route 19 trainers, then she teaches it once (`FLAG_TUTOR_SCORCH_SAND`; 19 December) + prize room (2,000 COINS) | — | — |
 | Iron Head | Four Island, House 1 FAT MAN at (8, 3): show the two a WALREIN, then he teaches it once (`FLAG_TUTOR_IRON_HEAD`; 27 December) + prize room (2,000 COINS) | — | — |
 | Earth Power | Five Island, Memorial Pillar man at (8, 44): leave a LEMONADE on TECTONIX's grave, then he teaches it once (`FLAG_TUTOR_EARTH_POWER`; 27 December) + prize room (2,000 COINS) | — | — |
+| Superpower | Seven Island, man at (7, 18), once (`FLAG_TUTOR_SUPERPOWER`; 28 December) + prize room (2,000 COINS) | — | — |
 | Frenzy Plant | Two Island, Cape Brink, any number of times (22 December; VENUSAUR in the lead at max friendship) | Frenzy Plant | Two Island, Cape Brink |
 | Blast Burn | Two Island, Cape Brink, any number of times (22 December; CHARIZARD in the lead at max friendship) | Blast Burn | Two Island, Cape Brink |
 | Hydro Cannon | Two Island, Cape Brink, any number of times (22 December; BLASTOISE in the lead at max friendship) | Hydro Cannon | Two Island, Cape Brink |

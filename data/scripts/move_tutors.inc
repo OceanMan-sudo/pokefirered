@@ -232,29 +232,29 @@ EventScript_SubstituteTaught::
 	release
 	end
 
-SevenIsland_EventScript_SwordsDanceTutor::
+SevenIsland_EventScript_SuperpowerTutor::
 	lock
 	faceplayer
-	goto_if_set FLAG_TUTOR_SWORDS_DANCE, EventScript_SwordsDanceTaught
-	msgbox Text_SwordsDanceTeach, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, EventScript_SwordsDanceDeclined
+	goto_if_set FLAG_TUTOR_SUPERPOWER, EventScript_SuperpowerTaught
+	msgbox Text_SuperpowerTeach, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_SuperpowerDeclined
 	call EventScript_CanOnlyBeLearnedOnce
-	goto_if_eq VAR_RESULT, NO, EventScript_SwordsDanceDeclined
-	msgbox Text_SwordsDanceWhichMon
-	setvar VAR_0x8005, MOVETUTOR_SWORDS_DANCE
+	goto_if_eq VAR_RESULT, NO, EventScript_SuperpowerDeclined
+	msgbox Text_SuperpowerWhichMon
+	setvar VAR_0x8005, MOVETUTOR_SUPERPOWER
 	call EventScript_ChooseMoveTutorMon
-	goto_if_eq VAR_RESULT, FALSE, EventScript_SwordsDanceDeclined
-	setflag FLAG_TUTOR_SWORDS_DANCE
-	goto EventScript_SwordsDanceTaught
+	goto_if_eq VAR_RESULT, FALSE, EventScript_SuperpowerDeclined
+	setflag FLAG_TUTOR_SUPERPOWER
+	goto EventScript_SuperpowerTaught
 	end
 
-EventScript_SwordsDanceDeclined::
-	msgbox Text_SwordsDanceDeclined
+EventScript_SuperpowerDeclined::
+	msgbox Text_SuperpowerDeclined
 	release
 	end
 
-EventScript_SwordsDanceTaught::
-	msgbox Text_SwordsDanceTaught
+EventScript_SuperpowerTaught::
+	msgbox Text_SuperpowerTaught
 	release
 	end
 

@@ -36,8 +36,6 @@
 | Rock Tunnel 1F | Grass | 17–21 | 20% |
 | Rock Tunnel B1F | Grass | 17–21 | 20% |
 | Rock Tunnel B1F | Rock Smash | 5–30 | 95% |
-| Seven Island Sevault Canyon | Grass | 46 | 20% |
-| Seven Island Sevault Canyon | Rock Smash | 25–40 | 65% |
 
 ## Level-up moves
 
@@ -98,6 +96,7 @@
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -116,4 +115,4 @@
 
 - **Level-up moves:** rebuilt; added Spikes, Rock Slide
 - **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Earth Power, Fire Punch, Thunderpunch
+- **Tutor moves:** added Earth Power, Fire Punch, Superpower, Thunderpunch

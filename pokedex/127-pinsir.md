@@ -89,6 +89,7 @@ Does not evolve.
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
+| Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -108,4 +109,4 @@ Does not evolve.
 - **Abilities:** Hyper Cutter → Hyper Cutter or Moxie
 - **Level-up moves:** rebuilt; added Fury Cutter, Vital Throw, X Scissor, Thrash, Close Combat; removed Revenge
 - **TMs and HMs:** added TM43 Bulldoze, TM48 X Scissor; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Focus Blast
+- **Tutor moves:** added Focus Blast, Superpower
