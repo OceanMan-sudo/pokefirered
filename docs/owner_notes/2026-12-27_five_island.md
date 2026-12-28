@@ -80,6 +80,22 @@ Status: **all quests built, tested and working (owner, 27 December).** The new N
 - **Trainers still FireRed's (14):** BIRD BROTHERS MILO, CHAZ, HAROLD; PAINTERS DAISY, CELINA, RAYNA; LADIES JACKI, GILLIAN; YOUNGSTER DESTIN; SWIMMER TOBY; BREEDER ALIZE; RUIN MANIAC LAWSON; PSYCHIC LAURA; LADY SELPHY (47-50). When teams change, update their VS SEEKER rematches too. Done: WENDELL, MASAO, SEBASTIAN.
 - **Wild tables, all FireRed's:** MEADOW, MEMORIAL PILLAR, LOST CAVE (main rooms 1-10, item rooms 11-14), and surfing and fishing. Claude's suggestion: 45-50 with Hoenn POKéMON, like Ruby Path, with DUSKULL in LOST CAVE (so a missed DUSCLOPS can still be had).
 - **Items, FireRed's so far:** MEADOW MAX POTION and PP UP; MEMORIAL PILLAR METAL COAT; LOST CAVE SILK SCARF, LAX INCENSE, SEA INCENSE, MAX REVIVE, RARE CANDY; hidden items there and at the RESORT.
-- Blank tables for the owner to fill in, or a draft from Claude: not answered yet.
+- Claude drafted everything (below), waiting for the owner's answer.
 - Later: the ROCKET WAREHOUSE (after Six Island) and its new use.
 - Offered, not answered: the town BUG CATCHER repeats WENDELL's complaint; new line "My friend WENDELL went to the MEADOW to catch bugs. I'm staying here. Those ROCKETS are scary!"
+
+## Claude's draft for trainers, encounters and items (27 December; NOT approved, nothing built)
+Trainers (now → VS SEEKER rematch: same team, everyone 4 levels higher; LAWSON, LAURA and SELPHY have none):
+- MILO FEAROW 51, SKARMORY 52; CHAZ TAILLOW 50 (SWELLOW in the rematch), SWELLOW 52; HAROLD SWABLU 50 (ALTARIA in the rematch), ALTARIA 52.
+- DAISY SMEARGLE 51, CRAWDAUNT 52; CELINA SMEARGLE 51, ZANGOOSE 52; RAYNA SMEARGLE 51, WAILORD 52 (each matches the colour she asks for).
+- JACKI LUVDISC 51, ROSELIA 52; GILLIAN CASTFORM 51, LUDICOLO 52; DESTIN LINOONE 51, MANECTRIC 52; TOBY WAILMER 51, SHARPEDO 52; ALIZE PLUSLE 51, MINUN 51, AZUMARILL 52.
+- LAWSON NOSEPASS 51, SABLEYE 51, MAWILE 52; LAURA GRUMPIG 51, CHIMECHO 52; SELPHY PERSIAN 53 (NUGGET), MILOTIC 54 (NUGGET).
+
+Wild:
+- MEADOW: ROSELIA 45-47 30%, SWABLU 45-47 20%, ZANGOOSE 46-48 15%, SEVIPER 46-48 15%, SPINDA 45-47 10%, ALTARIA 48-50 10%.
+- MEMORIAL PILLAR: TAILLOW 45-47 40%, SWELLOW 47-49 30%, WINGULL 45-47 20%, PELIPPER 48-50 10%.
+- LOST CAVE rooms 1-10: DUSKULL 45-47 30%, SHUPPET 45-47 30%, SABLEYE 46-48 20%, MAWILE 46-48 10%, BANETTE 48-50 10%. Item rooms 11-14: DUSKULL 20%, SHUPPET 20%, SABLEYE 20%, MAWILE 20%, BANETTE 20% (same levels).
+- Surfing, whole island: WINGULL 45-47 40%, CARVANHA 45-47 20%, WAILMER 46-48 20%, PELIPPER 47-49 15%, SHARPEDO 48-50 5%.
+- OLD ROD 15-20 GOLDEEN 70%, REMORAID 30%. GOOD ROD 30-35 CORPHISH 60%, CARVANHA 40%. SUPER ROD 45-50 CLAMPERL 40%, CRAWDAUNT 40%, WAILMER 15%, SHARPEDO 4%, WAILORD 1%.
+
+Items: MEADOW MAX POTION → FULL RESTORE; MEMORIAL PILLAR METAL COAT → RARE CANDY (sold in Celadon); LOST CAVE Room 10 SILK SCARF → PP MAX (second copy; a ball must stay there, it hides the doorway). The rest stays.
