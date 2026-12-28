@@ -58,6 +58,13 @@ Status: **all quests built 27 December and played in an emulator; waiting for th
 - **Seen working in an emulator:** TECTONIX and teaching, STICK, KECLEON, all four belongings and later lines, the opening, DUSCLOPS beaten, run from and caught (holding its item), SEBASTIAN's battle, the boy's line after the Rockets.
 - **Not played:** the WYNAUT EGG being handed over (max friendship), SELPHY's new odds, EVIOLITE's effect on damage, EARTH POWER in the prize room menu, a full Bag at DUSCLOPS, SELPHY's reward scene with SEBASTIAN already in the room.
 
+## MEADOW trainers (owner, 27 December; built, both battles played in an emulator, to test)
+- The three ROCKETS on the way to the WAREHOUSE became two trainers; the ROCKET at (18, 18) is gone. They stay after the ROCKETS leave, with new lines then. No VS SEEKER rematch.
+- **BUG CATCHER WENDELL** (17, 5), `TRAINER_BUG_CATCHER_WENDELL` 73: WURMPLE 50, SILCOON 51, CASCOON 51, BEAUTIFLY 52, DUSTOX 52. Wants to play in the MEADOW.
+- **EXPERT MASAO** (11, 27), `TRAINER_EXPERT_MASAO` 35: SHELGON 54, METANG 55, SLAKING 56. Wants to beat the ROCKETS but can't get in.
+- Species and levels are the owner's; names, moves and lines are Claude's.
+- The town's BUG CATCHER (16, 10) makes the same complaint as WENDELL: offered to change his line.
+
 ## Open questions
 - Wild tables (45-50, like Ruby Path) and trainer teams: who drafts them?
 - The emptied WAREHOUSE's new use (later).

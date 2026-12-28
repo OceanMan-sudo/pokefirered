@@ -35,17 +35,23 @@ FiveIsland_Meadow_EventScript_SetWarehouseDoorUnlocked::
 	setmetatile 12, 21, METATILE_SeviiIslands45_RocketWarehouseDoor_Unlocked, 1
 	return
 
-FiveIsland_Meadow_EventScript_Rocket1::
-	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_49, FiveIsland_Meadow_Text_Rocket1Intro, FiveIsland_Meadow_Text_Rocket1Defeat
-	msgbox FiveIsland_Meadow_Text_Rocket1PostBattle, MSGBOX_AUTOCLOSE
+@ These two replaced three ROCKETS on the path (owner, 27 December 2026); they stay after the ROCKETS leave the WAREHOUSE
+FiveIsland_Meadow_EventScript_Wendell::
+	trainerbattle_single TRAINER_BUG_CATCHER_WENDELL, FiveIsland_Meadow_Text_WendellIntro, FiveIsland_Meadow_Text_WendellDefeat
+	goto_if_set FLAG_HIDE_FIVE_ISLAND_ROCKETS, FiveIsland_Meadow_EventScript_WendellRocketsGone
+	msgbox FiveIsland_Meadow_Text_WendellPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-FiveIsland_Meadow_EventScript_Rocket2::
-	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_50, FiveIsland_Meadow_Text_Rocket2Intro, FiveIsland_Meadow_Text_Rocket2Defeat
-	msgbox FiveIsland_Meadow_Text_Rocket2PostBattle, MSGBOX_AUTOCLOSE
+FiveIsland_Meadow_EventScript_WendellRocketsGone::
+	msgbox FiveIsland_Meadow_Text_WendellRocketsGone, MSGBOX_AUTOCLOSE
 	end
 
-FiveIsland_Meadow_EventScript_Rocket3::
-	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_51, FiveIsland_Meadow_Text_Rocket3Intro, FiveIsland_Meadow_Text_Rocket3Defeat
-	msgbox FiveIsland_Meadow_Text_Rocket3PostBattle, MSGBOX_AUTOCLOSE
+FiveIsland_Meadow_EventScript_Masao::
+	trainerbattle_single TRAINER_EXPERT_MASAO, FiveIsland_Meadow_Text_MasaoIntro, FiveIsland_Meadow_Text_MasaoDefeat
+	goto_if_set FLAG_HIDE_FIVE_ISLAND_ROCKETS, FiveIsland_Meadow_EventScript_MasaoRocketsGone
+	msgbox FiveIsland_Meadow_Text_MasaoPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+FiveIsland_Meadow_EventScript_MasaoRocketsGone::
+	msgbox FiveIsland_Meadow_Text_MasaoRocketsGone, MSGBOX_AUTOCLOSE
 	end

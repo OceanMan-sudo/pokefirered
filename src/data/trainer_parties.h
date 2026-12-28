@@ -294,7 +294,26 @@ static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidF[] = {   // SAL
 static const struct TrainerMonNoItemDefaultMoves sParty_SrAndJr[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_PokefanM[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_PokefanF[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_ExpertM[] = {DUMMY_TRAINER_MON};
+static const struct TrainerMonNoItemCustomMoves sParty_ExpertMasao[] = {
+    {
+        .iv = 150,
+        .lvl = 54,
+        .species = SPECIES_SHELGON,
+        .moves = {MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_BODY_SLAM, MOVE_PROTECT},
+    },
+    {
+        .iv = 150,
+        .lvl = 55,
+        .species = SPECIES_METANG,
+        .moves = {MOVE_METEOR_MASH, MOVE_PSYCHIC, MOVE_PURSUIT, MOVE_IRON_DEFENSE},
+    },
+    {
+        .iv = 150,
+        .lvl = 56,
+        .species = SPECIES_SLAKING,
+        .moves = {MOVE_BODY_SLAM, MOVE_FAINT_ATTACK, MOVE_YAWN, MOVE_SLACK_OFF},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_ExpertF[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidM2[] = {  // OLIVER: stat changes
     {
@@ -384,7 +403,38 @@ static const struct TrainerMonNoItemDefaultMoves sParty_MagmaLeader[] = {DUMMY_T
 static const struct TrainerMonNoItemDefaultMoves sParty_MagmaGruntM[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_MagmaGruntF[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSLass[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_RSBugCatcher[] = {DUMMY_TRAINER_MON};
+static const struct TrainerMonNoItemCustomMoves sParty_BugCatcherWendell[] = {
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_WURMPLE,
+        .moves = {MOVE_TACKLE, MOVE_POISON_STING, MOVE_STRING_SHOT, MOVE_NONE},
+    },
+    {
+        .iv = 100,
+        .lvl = 51,
+        .species = SPECIES_SILCOON,
+        .moves = {MOVE_TACKLE, MOVE_POISON_STING, MOVE_STRING_SHOT, MOVE_HARDEN},
+    },
+    {
+        .iv = 100,
+        .lvl = 51,
+        .species = SPECIES_CASCOON,
+        .moves = {MOVE_TACKLE, MOVE_POISON_STING, MOVE_STRING_SHOT, MOVE_HARDEN},
+    },
+    {
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_BEAUTIFLY,
+        .moves = {MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN, MOVE_STUN_SPORE, MOVE_QUIVER_DANCE},
+    },
+    {
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_DUSTOX,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_PSYBEAM, MOVE_SILVER_WIND, MOVE_MOONLIGHT},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSHiker[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSYoungCouple[] = {DUMMY_TRAINER_MON, DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_OldCouple[] = {DUMMY_TRAINER_MON};

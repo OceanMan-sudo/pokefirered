@@ -37,7 +37,7 @@
 #define TRAINER_SR_AND_JR                         32
 #define TRAINER_POKEFAN_M                         33
 #define TRAINER_POKEFAN_F                         34
-#define TRAINER_EXPERT_M                          35
+#define TRAINER_EXPERT_MASAO                      35 // Five Island MEADOW, 27 December 2026 (was the unused TRAINER_EXPERT_M)
 #define TRAINER_EXPERT_F                          36
 #define TRAINER_SCHOOL_KID_M2                     37 // Viridian Trainer school (was the unused RS Youngster)
 #define TRAINER_CHAMPION_STEVEN                   38 // Pewter Museum 2F, 25 December 2026 (was the unused TRAINER_RS_CHAMPION)
@@ -75,7 +75,7 @@
 #define TRAINER_MAGMA_GRUNT_M                     70
 #define TRAINER_MAMGA_GRUNT_F                     71
 #define TRAINER_RS_LASS                           72
-#define TRAINER_RS_BUG_CATCHER                    73
+#define TRAINER_BUG_CATCHER_WENDELL               73 // Five Island MEADOW, 27 December 2026 (was the unused TRAINER_RS_BUG_CATCHER)
 #define TRAINER_RS_HIKER                          74
 #define TRAINER_RS_YOUNG_COUPLE                   75
 #define TRAINER_OLD_COUPLE                        76

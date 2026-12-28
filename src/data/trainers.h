@@ -344,15 +344,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_PokefanF),
     },
-    [TRAINER_EXPERT_M] = {
+    [TRAINER_EXPERT_MASAO] = {
         .trainerClass = TRAINER_CLASS_EXPERT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_EXPERT_M,
-        .trainerName = _(""),
+        .trainerName = _("MASAO"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_ExpertM),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_ExpertMasao),
     },
     [TRAINER_EXPERT_F] = {
         .trainerClass = TRAINER_CLASS_EXPERT,
@@ -725,15 +725,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_RSLass),
     },
-    [TRAINER_RS_BUG_CATCHER] = {
-        .trainerClass = TRAINER_CLASS_RS_BUG_CATCHER,
+    [TRAINER_BUG_CATCHER_WENDELL] = {
+        .trainerClass = TRAINER_CLASS_BUG_CATCHER,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
-        .trainerPic = TRAINER_PIC_RS_BUG_CATCHER,
-        .trainerName = _(""),
+        .trainerPic = TRAINER_PIC_BUG_CATCHER,
+        .trainerName = _("WENDELL"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_RSBugCatcher),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = NO_ITEM_CUSTOM_MOVES(sParty_BugCatcherWendell),
     },
     [TRAINER_RS_HIKER] = {
         .trainerClass = TRAINER_CLASS_RS_HIKER,
