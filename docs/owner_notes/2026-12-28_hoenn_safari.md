@@ -59,5 +59,6 @@ The third KANTO starter, the beasts and the mythicals each need their own answer
 - 27 December: the postgame is full of HOENN POKéMON; KECLEON, TROPIUS and ABSOL were kept for the Safari (KECLEON has since become the PAINTERS' gift).
 
 ## Still open
+- **Tracking LATIAS and LATIOS** (owner asked for ideas, 28 December; nothing built, waiting for his pick). Today the POKéDEX's AREA page shows the route once it has been seen. Claude's suggestions: (1) the nephew marks it as seen when he announces it, so the AREA page works at once; (2) the DEXNAV names the route it is on; (3) its cry plays when you enter its route. Recommended: 1 and 2.
 - How should the third KANTO starter, the beasts, MEW, CELEBI and JIRACHI come: quests of their own? (MEW: his FARAWAY ISLAND idea needs the starter first.)
 - Free save flags are few: 0x077, 0x078 and 0x07F ([FLAGS](../../FLAGS.md)); variables from 0x40A3.
