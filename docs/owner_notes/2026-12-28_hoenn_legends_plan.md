@@ -74,3 +74,18 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - Emerald has map sprites for all three legends. 40 map sprite numbers are free here.
 - **SKY PILLAR fits:** island, two floors and summit use 165 different tiles in all (384 fit in one tileset) and 6 palettes. Emerald's cracked-floor bike puzzle has no counterpart in FireRed, so it would be new code; Claude suggests leaving it out.
 - `IsWeatherLockedBattle` (`src/battle_util.c`) needs GROUDON (sun) and KYOGRE (rain) added, or the player's weather moves could replace theirs.
+
+## GROUDON: the owner's decisions (28 December, nothing built yet)
+- The way in is in the RUBY's room (`MtEmber_RubyPath_B5F`) and opens only after MAY is beaten (`VAR_MAY_SCENE` >= 2). It leads to a new room with a ladder down to a new area, **MAGMA CAVERN**, which is also GROUDON's catch location.
+- MAGMA CAVERN mirrors Emerald's TERRA CAVE as exactly as possible (tiles, script) and plays its music.
+- Boss fight: **Lv 70**, double omniboost, permanent sun, LUM BERRY; SOLAR BEAM, EARTHQUAKE, ERUPTION, FISSURE. Emerald's GROUDON battle music if it has its own.
+
+**Checked by Claude:**
+- TERRA CAVE is two rooms: `TerraCave_Entrance` (20x20, an empty passage) and `TerraCave_End` (27x30, lava and GROUDON, `WEATHER_FOG_HORIZONTAL`). Together 55 metatiles, 109 tiles, 4 palettes, so they fit in one new secondary tileset. FireRed's own `gTileset_Cave` lacks the lava; the lava animation (`QueueAnimTiles_Cave_Lava`) must be ported too. The walk-out movement (`walk_down_affine`) and the fog already exist here.
+- Emerald's rooms join by cave mouths, not ladders, so the arrival spot needs a ladder.
+- Music: cave `mus_petalburg_woods`; battle `mus_vs_kyogre_groudon` (shared with KYOGRE). Neither is in the hack yet.
+- `StartLegendaryBattle` gives every boss the DEOXYS theme, so GROUDON needs an exception; add GROUDON to `IsWeatherLockedBattle` with its own sun text.
+- Wild bosses pick moves at random (`OpponentHandleChooseMove`). FISSURE hits about 30% plus the level difference, and never a higher-level target, a FLYING type, LEVITATE or STURDY.
+- Flags: only 0x153 is free in the checked block; find the rest before building.
+
+**Waiting on the owner:** FISSURE or ROCK SLIDE (Claude suggests ROCK SLIDE); both TERRA CAVE rooms or only the lava one (Claude suggests both); go-ahead to build.
