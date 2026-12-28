@@ -245,8 +245,14 @@ OneIsland_PokemonCenter_1F_EventScript_BillFact2::
 
 OneIsland_PokemonCenter_1F_EventScript_CelioJustGivenSapphire::
 	msgbox OneIsland_PokemonCenter_1F_Text_WishYouBestOfLuck
+	call_if_eq VAR_BRENDAN_SCENE, 0, OneIsland_PokemonCenter_1F_EventScript_CelioBirchToo
 	release
 	end
+
+@ Before the player has left the POKéMON CENTER; afterwards CelioBirchLooking says it
+OneIsland_PokemonCenter_1F_EventScript_CelioBirchToo::
+	msgbox OneIsland_PokemonCenter_1F_Text_CelioBirchToo
+	return
 
 OneIsland_PokemonCenter_1F_EventScript_GiveCelioSapphire::
 	textcolor NPC_TEXT_COLOR_NEUTRAL

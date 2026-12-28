@@ -49,10 +49,10 @@ Six each: the FIRE, WATER or GRASS one of the starter's own type stays home. BRE
 
 ## The event as built (28 December)
 The dialogue is the owner's final text; it lives in the maps' own files (`FourIsland_PokemonDayCare/scripts.inc`, `SevenIsland_TrainerTower/text.inc`, `SevenIsland_SevaultCanyon/text.inc`).
-- **CELIO:** once the SAPPHIRE is delivered, he sends the player to BIRCH every time, until BIRCH has told him about the assistants. Then his normal lines are back.
-- **BIRCH:** starter talk first if none was taken; right after the gift he goes on with "Oh, and there's one more thing!" and the assistants. Asked again, he says where whoever is left is. After both are beaten he talks about their findings and HOENN's legend. To revisit once GROUDON and KYOGRE are caught (owner).
-- **The three balls** all leave BIRCH's table once one is taken: BRENDAN and MAY give the other two (owner).
-- **BRENDAN** stands at the water on the beach (48, 29); the scene starts at (51, 32-33). **MAY** faces the cliff in SEVAULT CANYON (12, 4); the scene starts at (9-10, 5). Talking to them starts it too. Any order.
+- **CELIO:** once the SAPPHIRE is delivered, he sends the player to BIRCH every time, with or without a starter, until BIRCH has told him about the assistants. Before the player has left the POKeMON CENTER he says it after his "best of luck" lines. Then his normal lines are back.
+- **BIRCH:** starter talk first if none was taken; right after the gift he goes on with "Oh, and there's one more thing!", the player walks over to him, and he tells him about the assistants. Asked again, he says where whoever is left is. After both are beaten he talks about their findings and HOENN's legend. To revisit once GROUDON and KYOGRE are caught (owner).
+- **The balls** (owner, changed 28 December after his test): only the chosen one leaves at once. The other two go once the SAPPHIRE is delivered and a starter is taken, but only after the player has left the lab: BRENDAN and MAY give those.
+- **BRENDAN** faces the sea from the beach's north shore (48, 26; owner: facing up along the coast); the scene starts at (46-49, 30), level with the sign. **MAY** faces the cliff in SEVAULT CANYON (12, 4); the scene starts at (9-10, 5). Talking to them starts it too. Any order.
 - "!", their Emerald theme, they walk over, talk, battle (`mus_rse_vs_rival`), gift, hint, and walk back. After a loss it runs again. Once beaten they can't be battled again (owner).
 - With no room in the party and PC they keep the gift until the player talks to them again.
 - **Hints:** BRENDAN points to ALTERING CAVE (KYOGRE), MAY to MT. EMBER (GROUDON). **Nothing is there yet.**

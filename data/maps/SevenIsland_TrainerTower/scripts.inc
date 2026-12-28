@@ -16,7 +16,7 @@ SevenIsland_TrainerTower_EventScript_TrainerTowerAheadSign::
 	end
 
 @ BRENDAN (owner, 28 December 2026; docs/owner_notes/2026-12-28_hoenn_legends_plan.md). VAR_BRENDAN_SCENE: 0 not there, 1 waiting, 2 beaten, 3 gave the gift.
-@ Starts from the triggers (VAR_TEMP_3 = which one, 1 or 2) or by talking (VAR_TEMP_3 = 0). VAR_TEMP_1 = the gift's species
+@ Starts from the triggers (VAR_TEMP_3 = which one, 1 to 4, for x 46 to 49) or by talking (VAR_TEMP_3 = 0). VAR_TEMP_1 = the gift's species
 SevenIsland_TrainerTower_EventScript_HideBrendan::
 	setflag FLAG_TEMP_2
 	return
@@ -27,6 +27,14 @@ SevenIsland_TrainerTower_EventScript_BrendanTrigger1::
 
 SevenIsland_TrainerTower_EventScript_BrendanTrigger2::
 	setvar VAR_TEMP_3, 2
+	goto SevenIsland_TrainerTower_EventScript_BrendanSceneFromTrigger
+
+SevenIsland_TrainerTower_EventScript_BrendanTrigger3::
+	setvar VAR_TEMP_3, 3
+	goto SevenIsland_TrainerTower_EventScript_BrendanSceneFromTrigger
+
+SevenIsland_TrainerTower_EventScript_BrendanTrigger4::
+	setvar VAR_TEMP_3, 4
 SevenIsland_TrainerTower_EventScript_BrendanSceneFromTrigger::
 	lockall
 	setvar VAR_LAST_TALKED, 2
@@ -41,12 +49,14 @@ SevenIsland_TrainerTower_EventScript_BrendanSceneFromTrigger::
 	applymovement 2, Common_Movement_Delay48
 	waitmovement 0
 	playbgm MUS_RSE_ENCOUNTER_BRENDAN, 0
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
 	msgbox SevenIsland_TrainerTower_Text_BrendanNotices
 	closemessage
 	call_if_eq VAR_TEMP_3, 1, SevenIsland_TrainerTower_EventScript_BrendanWalk1
 	call_if_eq VAR_TEMP_3, 2, SevenIsland_TrainerTower_EventScript_BrendanWalk2
+	call_if_eq VAR_TEMP_3, 3, SevenIsland_TrainerTower_EventScript_BrendanWalk3
+	call_if_eq VAR_TEMP_3, 4, SevenIsland_TrainerTower_EventScript_BrendanWalk4
 	goto SevenIsland_TrainerTower_EventScript_BrendanChallenge
 
 SevenIsland_TrainerTower_EventScript_BrendanWalk1::
@@ -56,6 +66,16 @@ SevenIsland_TrainerTower_EventScript_BrendanWalk1::
 
 SevenIsland_TrainerTower_EventScript_BrendanWalk2::
 	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk2
+	waitmovement 0
+	return
+
+SevenIsland_TrainerTower_EventScript_BrendanWalk3::
+	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk3
+	waitmovement 0
+	return
+
+SevenIsland_TrainerTower_EventScript_BrendanWalk4::
+	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk4
 	waitmovement 0
 	return
 
@@ -138,6 +158,8 @@ SevenIsland_TrainerTower_EventScript_BrendanFindings::
 	closemessage
 	call_if_eq VAR_TEMP_3, 1, SevenIsland_TrainerTower_EventScript_BrendanBack1
 	call_if_eq VAR_TEMP_3, 2, SevenIsland_TrainerTower_EventScript_BrendanBack2
+	call_if_eq VAR_TEMP_3, 3, SevenIsland_TrainerTower_EventScript_BrendanBack3
+	call_if_eq VAR_TEMP_3, 4, SevenIsland_TrainerTower_EventScript_BrendanBack4
 	releaseall
 	end
 
@@ -148,6 +170,16 @@ SevenIsland_TrainerTower_EventScript_BrendanBack1::
 
 SevenIsland_TrainerTower_EventScript_BrendanBack2::
 	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back2
+	waitmovement 0
+	return
+
+SevenIsland_TrainerTower_EventScript_BrendanBack3::
+	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back3
+	waitmovement 0
+	return
+
+SevenIsland_TrainerTower_EventScript_BrendanBack4::
+	applymovement 2, SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back4
 	waitmovement 0
 	return
 
@@ -183,34 +215,58 @@ SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk1::
 	walk_down
 	walk_down
 	walk_down
-	walk_right
-	walk_right
+	walk_left
+	walk_left
+	walk_in_place_faster_down
 	step_end
 
 SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back1::
-	walk_left
-	walk_left
+	walk_right
+	walk_right
 	walk_up
 	walk_up
 	walk_up
-	walk_in_place_faster_left
 	step_end
 
 SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk2::
 	walk_down
 	walk_down
 	walk_down
-	walk_down
-	walk_right
-	walk_right
+	walk_left
+	walk_in_place_faster_down
 	step_end
 
 SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back2::
+	walk_right
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk3::
+	walk_down
+	walk_down
+	walk_down
+	walk_in_place_faster_down
+	step_end
+
+SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back3::
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+SevenIsland_TrainerTower_EventScript_Brendan_Movement_Walk4::
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_in_place_faster_down
+	step_end
+
+SevenIsland_TrainerTower_EventScript_Brendan_Movement_Back4::
 	walk_left
-	walk_left
 	walk_up
 	walk_up
 	walk_up
-	walk_up
-	walk_in_place_faster_left
 	step_end

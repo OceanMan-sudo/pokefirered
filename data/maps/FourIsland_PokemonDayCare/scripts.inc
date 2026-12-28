@@ -1,23 +1,38 @@
 @ PROFESSOR BIRCH's remote lab (27 December 2026). It was the Four Island Day Care, and the map keeps that name.
 @ VAR_BIRCH_STARTER: 0 not offered yet, 1 offered, 2 TREECKO, 3 TORCHIC, 4 MUDKIP taken
 .equ LOCALID_BIRCH, 1
-.equ LOCALID_TREECKO_BALL, 2
-.equ LOCALID_TORCHIC_BALL, 3
-.equ LOCALID_MUDKIP_BALL, 4
 .equ STARTER_CHOICE, VAR_TEMP_2 @ the value VAR_BIRCH_STARTER gets; VAR_TEMP_1 holds the species
 
 FourIsland_PokemonDayCare_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, FourIsland_PokemonDayCare_OnTransition
 	.byte 0
 
+@ The chosen ball leaves at once. The other two stay until CELIO has the SAPPHIRE and the player has left the lab
+@ with his choice: BRENDAN and MAY give the player those two (owner, 28 December 2026)
 FourIsland_PokemonDayCare_OnTransition::
-	call_if_ge VAR_BIRCH_STARTER, 2, FourIsland_PokemonDayCare_EventScript_HideBalls
+	goto_if_lt VAR_BIRCH_STARTER, 2, FourIsland_PokemonDayCare_EventScript_KeepBalls
+	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 6, FourIsland_PokemonDayCare_EventScript_HideAllBalls
+	call_if_eq VAR_BIRCH_STARTER, 2, FourIsland_PokemonDayCare_EventScript_HideTreeckoBall
+	call_if_eq VAR_BIRCH_STARTER, 3, FourIsland_PokemonDayCare_EventScript_HideTorchicBall
+	call_if_eq VAR_BIRCH_STARTER, 4, FourIsland_PokemonDayCare_EventScript_HideMudkipBall
+FourIsland_PokemonDayCare_EventScript_KeepBalls::
 	end
 
-@ All three leave the table once one is taken: BRENDAN and MAY give the player the other two (owner, 28 December 2026)
-FourIsland_PokemonDayCare_EventScript_HideBalls::
+FourIsland_PokemonDayCare_EventScript_HideAllBalls::
+	call FourIsland_PokemonDayCare_EventScript_HideTreeckoBall
+	call FourIsland_PokemonDayCare_EventScript_HideTorchicBall
+	call FourIsland_PokemonDayCare_EventScript_HideMudkipBall
+	end
+
+FourIsland_PokemonDayCare_EventScript_HideTreeckoBall::
 	setflag FLAG_TEMP_2
+	return
+
+FourIsland_PokemonDayCare_EventScript_HideTorchicBall::
 	setflag FLAG_TEMP_3
+	return
+
+FourIsland_PokemonDayCare_EventScript_HideMudkipBall::
 	setflag FLAG_TEMP_4
 	return
 
@@ -93,6 +108,7 @@ FourIsland_PokemonDayCare_EventScript_TreeckoBall::
 	setvar VAR_TEMP_1, SPECIES_TREECKO
 	setvar STARTER_CHOICE, 2
 	goto_if_eq VAR_BIRCH_STARTER, 0, FourIsland_PokemonDayCare_EventScript_BallsNotOffered
+	goto_if_ne VAR_BIRCH_STARTER, 1, FourIsland_PokemonDayCare_EventScript_BallsAlreadyChose
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	applymovement LOCALID_BIRCH, Common_Movement_FaceRight
@@ -109,6 +125,7 @@ FourIsland_PokemonDayCare_EventScript_TorchicBall::
 	setvar VAR_TEMP_1, SPECIES_TORCHIC
 	setvar STARTER_CHOICE, 3
 	goto_if_eq VAR_BIRCH_STARTER, 0, FourIsland_PokemonDayCare_EventScript_BallsNotOffered
+	goto_if_ne VAR_BIRCH_STARTER, 1, FourIsland_PokemonDayCare_EventScript_BallsAlreadyChose
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	applymovement LOCALID_BIRCH, Common_Movement_FaceRight
@@ -125,6 +142,7 @@ FourIsland_PokemonDayCare_EventScript_MudkipBall::
 	setvar VAR_TEMP_1, SPECIES_MUDKIP
 	setvar STARTER_CHOICE, 4
 	goto_if_eq VAR_BIRCH_STARTER, 0, FourIsland_PokemonDayCare_EventScript_BallsNotOffered
+	goto_if_ne VAR_BIRCH_STARTER, 1, FourIsland_PokemonDayCare_EventScript_BallsAlreadyChose
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	applymovement LOCALID_BIRCH, Common_Movement_FaceRight
@@ -137,6 +155,11 @@ FourIsland_PokemonDayCare_EventScript_MudkipBall::
 
 FourIsland_PokemonDayCare_EventScript_BallsNotOffered::
 	msgbox FourIsland_PokemonDayCare_Text_BallsNotOffered
+	release
+	end
+
+FourIsland_PokemonDayCare_EventScript_BallsAlreadyChose::
+	msgbox FourIsland_PokemonDayCare_Text_BallsAlreadyChose
 	release
 	end
 
@@ -170,9 +193,7 @@ FourIsland_PokemonDayCare_EventScript_StarterToPC::
 	end
 
 FourIsland_PokemonDayCare_EventScript_ReceiveStarter::
-	removeobject LOCALID_TREECKO_BALL
-	removeobject LOCALID_TORCHIC_BALL
-	removeobject LOCALID_MUDKIP_BALL
+	removeobject VAR_LAST_TALKED
 	copyvar VAR_BIRCH_STARTER, STARTER_CHOICE
 	bufferspeciesname STR_VAR_1, VAR_TEMP_1
 	message FourIsland_PokemonDayCare_Text_ReceivedStarter
@@ -192,12 +213,132 @@ FourIsland_PokemonDayCare_EventScript_BirchExcellentChoice::
 
 FourIsland_PokemonDayCare_EventScript_BirchOneMoreThing::
 	msgbox FourIsland_PokemonDayCare_Text_BirchOneMoreThing
+	closemessage
+	call FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch
 	msgbox FourIsland_PokemonDayCare_Text_BirchAssistants
 	setvar VAR_BRENDAN_SCENE, 1
 	setvar VAR_MAY_SCENE, 1
 	call EventScript_RestorePrevTextColor
 	release
 	end
+
+@ BIRCH is at (6, 3). A ball can be taken from below the table (7-9, 5), above it (7-9, 3), or from its sides (6, 4) and (10, 4)
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch::
+	getplayerxy VAR_TEMP_3, VAR_TEMP_4
+	goto_if_eq VAR_TEMP_4, 3, FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Above
+	goto_if_eq VAR_TEMP_4, 4, FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Side
+	goto_if_eq VAR_TEMP_3, 7, FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Below7
+	goto_if_eq VAR_TEMP_3, 8, FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Below8
+	goto FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Below9
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Side::
+	goto_if_eq VAR_TEMP_3, 6, FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Beside
+	goto FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Right
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Above::
+	goto_if_eq VAR_TEMP_3, 7, FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Above7
+	goto_if_eq VAR_TEMP_3, 8, FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Above8
+	goto FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Above9
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Below7::
+	applymovement OBJ_EVENT_ID_PLAYER, FourIsland_PokemonDayCare_Movement_ToBelow7
+	waitmovement 0
+	applymovement LOCALID_BIRCH, Common_Movement_FaceDown
+	waitmovement 0
+	return
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Below8::
+	applymovement OBJ_EVENT_ID_PLAYER, FourIsland_PokemonDayCare_Movement_ToBelow8
+	waitmovement 0
+	applymovement LOCALID_BIRCH, Common_Movement_FaceDown
+	waitmovement 0
+	return
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Below9::
+	applymovement OBJ_EVENT_ID_PLAYER, FourIsland_PokemonDayCare_Movement_ToBelow9
+	waitmovement 0
+	applymovement LOCALID_BIRCH, Common_Movement_FaceDown
+	waitmovement 0
+	return
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Beside::
+	applymovement OBJ_EVENT_ID_PLAYER, FourIsland_PokemonDayCare_Movement_ToBeside
+	waitmovement 0
+	applymovement LOCALID_BIRCH, Common_Movement_FaceDown
+	waitmovement 0
+	return
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Right::
+	applymovement OBJ_EVENT_ID_PLAYER, FourIsland_PokemonDayCare_Movement_ToRight
+	waitmovement 0
+	applymovement LOCALID_BIRCH, Common_Movement_FaceDown
+	waitmovement 0
+	return
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Above7::
+	applymovement OBJ_EVENT_ID_PLAYER, FourIsland_PokemonDayCare_Movement_ToAbove7
+	waitmovement 0
+	applymovement LOCALID_BIRCH, Common_Movement_FaceRight
+	waitmovement 0
+	return
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Above8::
+	applymovement OBJ_EVENT_ID_PLAYER, FourIsland_PokemonDayCare_Movement_ToAbove8
+	waitmovement 0
+	applymovement LOCALID_BIRCH, Common_Movement_FaceRight
+	waitmovement 0
+	return
+
+FourIsland_PokemonDayCare_EventScript_PlayerWalksToBirch_Above9::
+	applymovement OBJ_EVENT_ID_PLAYER, FourIsland_PokemonDayCare_Movement_ToAbove9
+	waitmovement 0
+	applymovement LOCALID_BIRCH, Common_Movement_FaceRight
+	waitmovement 0
+	return
+
+FourIsland_PokemonDayCare_Movement_ToBelow7::
+	walk_left
+	walk_up
+	step_end
+
+FourIsland_PokemonDayCare_Movement_ToBelow8::
+	walk_left
+	walk_left
+	walk_up
+	step_end
+
+FourIsland_PokemonDayCare_Movement_ToBelow9::
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	step_end
+
+FourIsland_PokemonDayCare_Movement_ToBeside::
+	walk_in_place_faster_up
+	step_end
+
+FourIsland_PokemonDayCare_Movement_ToRight::
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	step_end
+
+FourIsland_PokemonDayCare_Movement_ToAbove7::
+	walk_in_place_faster_left
+	step_end
+
+FourIsland_PokemonDayCare_Movement_ToAbove8::
+	walk_left
+	step_end
+
+FourIsland_PokemonDayCare_Movement_ToAbove9::
+	walk_left
+	walk_left
+	step_end
 
 FourIsland_PokemonDayCare_EventScript_OldMan::
 	msgbox FourIsland_PokemonDayCare_Text_OldMan, MSGBOX_NPC
@@ -282,6 +423,9 @@ FourIsland_PokemonDayCare_Text_BirchExcellentChoice::
 FourIsland_PokemonDayCare_Text_BallsNotOffered::
 	.string "Those are POKé BALLS.\p"
 	.string "They must belong to the professor.$"
+
+FourIsland_PokemonDayCare_Text_BallsAlreadyChose::
+	.string "It's one of PROF. BIRCH's POKéMON.$"
 
 FourIsland_PokemonDayCare_Text_BirchMeaningToTalk::
 	.string "Ah, {PLAYER}! I've been meaning to\n"

@@ -39,9 +39,9 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BRENDAN_EMERALD",
       "x": 48,
-      "y": 29,
+      "y": 26,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -62,8 +62,8 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 51,
-      "y": 32,
+      "x": 46,
+      "y": 30,
       "elevation": 3,
       "var": "VAR_BRENDAN_SCENE",
       "var_value": "1",
@@ -71,12 +71,30 @@
     },
     {
       "type": "trigger",
-      "x": 51,
-      "y": 33,
+      "x": 47,
+      "y": 30,
       "elevation": 3,
       "var": "VAR_BRENDAN_SCENE",
       "var_value": "1",
       "script": "SevenIsland_TrainerTower_EventScript_BrendanTrigger2"
+    },
+    {
+      "type": "trigger",
+      "x": 48,
+      "y": 30,
+      "elevation": 3,
+      "var": "VAR_BRENDAN_SCENE",
+      "var_value": "1",
+      "script": "SevenIsland_TrainerTower_EventScript_BrendanTrigger3"
+    },
+    {
+      "type": "trigger",
+      "x": 49,
+      "y": 30,
+      "elevation": 3,
+      "var": "VAR_BRENDAN_SCENE",
+      "var_value": "1",
+      "script": "SevenIsland_TrainerTower_EventScript_BrendanTrigger4"
     }
   ],
   "bg_events": [

@@ -367,3 +367,10 @@ OneIsland_PokemonCenter_1F_Text_CelioBirchLooking::
     .string "He's in his lab on FOUR ISLAND.\p"
     .string "It's something about his\n"
     .string "assistants.$"
+
+OneIsland_PokemonCenter_1F_Text_CelioBirchToo::
+    .string "Oh, and PROF. BIRCH has been trying\n"
+    .string "to reach you.\p"
+    .string "He's in his lab on FOUR ISLAND.\p"
+    .string "It's something about his\n"
+    .string "assistants.$"

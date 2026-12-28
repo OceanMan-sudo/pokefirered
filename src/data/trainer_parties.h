@@ -8296,13 +8296,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PkmnBreederAlize[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerNicolas[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_TORKOAL,
         .moves = {MOVE_FLAMETHROWER, MOVE_BODY_SLAM, MOVE_IRON_DEFENSE, MOVE_SMOKESCREEN},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_SWELLOW,
         .moves = {MOVE_AERIAL_ACE, MOVE_FACADE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK},
     },
@@ -8311,7 +8311,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerNicolas[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerMadeline[] = {
     {
         .iv = 100,
-        .lvl = 54,
+        .lvl = 59,
         .species = SPECIES_MILOTIC,
         .moves = {MOVE_SURF, MOVE_ICY_WIND, MOVE_RECOVER, MOVE_ATTRACT},
     },
@@ -9272,13 +9272,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacHector[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_AromaLadyMiah2[] = {
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_ROSELIA,
         .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_STUN_SPORE, MOVE_LEECH_SEED},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_TROPIUS,
         .moves = {MOVE_AIR_SLASH, MOVE_MAGICAL_LEAF, MOVE_BODY_SLAM, MOVE_SYNTHESIS},
     },
@@ -9287,13 +9287,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_AromaLadyMiah2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PsychicRodette[] = {
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_CLAYDOL,
         .moves = {MOVE_PSYCHIC, MOVE_EARTH_POWER, MOVE_ANCIENT_POWER, MOVE_COSMIC_POWER},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_BANETTE,
         .moves = {MOVE_SHADOW_BALL, MOVE_FAINT_ATTACK, MOVE_WILL_O_WISP, MOVE_SCREECH},
     },
@@ -9302,13 +9302,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_PsychicRodette[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_AromaLadyMiah[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_ROSELIA,
         .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_STUN_SPORE, MOVE_LEECH_SEED},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_TROPIUS,
         .moves = {MOVE_AIR_SLASH, MOVE_MAGICAL_LEAF, MOVE_BODY_SLAM, MOVE_SYNTHESIS},
     },
@@ -9317,13 +9317,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_AromaLadyMiah[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_YoungCoupleEveJon[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_ILLUMISE,
         .moves = {MOVE_BUG_BUZZ, MOVE_CHARM, MOVE_MOONLIGHT, MOVE_HELPING_HAND},
     },
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_VOLBEAT,
         .moves = {MOVE_X_SCISSOR, MOVE_SHOCK_WAVE, MOVE_CONFUSE_RAY, MOVE_HELPING_HAND},
     },
@@ -9332,13 +9332,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_YoungCoupleEveJon[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_JugglerMason[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_SPINDA,
         .moves = {MOVE_DIZZY_PUNCH, MOVE_TEETER_DANCE, MOVE_PSYBEAM, MOVE_UPROAR},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_EXPLOUD,
         .moves = {MOVE_HYPER_VOICE, MOVE_STOMP, MOVE_SHOCK_WAVE, MOVE_SCREECH},
     },
@@ -9347,7 +9347,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_JugglerMason[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_CrushGirlCyndy[] = {
     {
         .iv = 100,
-        .lvl = 54,
+        .lvl = 59,
         .species = SPECIES_BRELOOM,
         .moves = {MOVE_DRAIN_PUNCH, MOVE_SEED_BOMB, MOVE_MACH_PUNCH, MOVE_STUN_SPORE},
     },
@@ -9365,13 +9365,13 @@ static const struct TrainerMonItemDefaultMoves sParty_CrushGirlJocelyn[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_TamerEvan[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_VIGOROTH,
         .moves = {MOVE_SLASH, MOVE_SHADOW_CLAW, MOVE_FOCUS_PUNCH, MOVE_ENCORE},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_ABSOL,
         .moves = {MOVE_NIGHT_SLASH, MOVE_SLASH, MOVE_QUICK_ATTACK, MOVE_FUTURE_SIGHT},
     },
@@ -9408,13 +9408,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerLogan[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerJackson[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_MASQUERAIN,
         .moves = {MOVE_AIR_SLASH, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN, MOVE_STUN_SPORE},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_CACTURNE,
         .moves = {MOVE_NEEDLE_ARM, MOVE_NIGHT_SLASH, MOVE_PIN_MISSILE, MOVE_SPIKES},
     },
@@ -9436,13 +9436,13 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PkmnRangerBeth[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerKatelyn[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_DELCATTY,
         .moves = {MOVE_BODY_SLAM, MOVE_IRON_TAIL, MOVE_SING, MOVE_CHARM},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_LINOONE,
         .moves = {MOVE_SLASH, MOVE_EXTREME_SPEED, MOVE_SHADOW_CLAW, MOVE_SEED_BOMB},
     },
@@ -9451,19 +9451,19 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerKatelyn[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerLeroy[] = {
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_WHISCASH,
         .moves = {MOVE_EARTHQUAKE, MOVE_WATERFALL, MOVE_ROCK_SLIDE, MOVE_AMNESIA},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_SHIFTRY,
         .moves = {MOVE_LEAF_BLADE, MOVE_NIGHT_SLASH, MOVE_EXTRASENSORY, MOVE_FAKE_OUT},
     },
     {
         .iv = 100,
-        .lvl = 54,
+        .lvl = 59,
         .species = SPECIES_WALREIN,
         .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_BODY_SLAM, MOVE_ENCORE},
     },
@@ -9472,19 +9472,19 @@ static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerLeroy[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerMichelle[] = {
     {
         .iv = 100,
-        .lvl = 52,
+        .lvl = 57,
         .species = SPECIES_GLALIE,
         .moves = {MOVE_ICE_BEAM, MOVE_CRUNCH, MOVE_HEADBUTT, MOVE_PROTECT},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_GRUMPIG,
         .moves = {MOVE_PSYCHIC, MOVE_POWER_GEM, MOVE_SHOCK_WAVE, MOVE_CONFUSE_RAY},
     },
     {
         .iv = 100,
-        .lvl = 54,
+        .lvl = 59,
         .species = SPECIES_SALAMENCE,
         .moves = {MOVE_FLY, MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_SCARY_FACE},
     },
@@ -9493,13 +9493,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerMichelle[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_CoolCoupleLexNya[] = {
     {
         .iv = 100,
-        .lvl = 54,
+        .lvl = 59,
         .species = SPECIES_FLYGON,
         .moves = {MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_FIRE_PUNCH, MOVE_SCREECH},
     },
     {
         .iv = 100,
-        .lvl = 54,
+        .lvl = 59,
         .species = SPECIES_CAMERUPT,
         .moves = {MOVE_EARTHQUAKE, MOVE_FLAMETHROWER, MOVE_ROCK_SLIDE, MOVE_AMNESIA},
     },
@@ -9508,13 +9508,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_CoolCoupleLexNya[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_RuinManiacBenjamin2[] = {
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_ARMALDO,
         .moves = {MOVE_X_SCISSOR, MOVE_ROCK_SLIDE, MOVE_METAL_CLAW, MOVE_PROTECT},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_CRADILY,
         .moves = {MOVE_GIGA_DRAIN, MOVE_ANCIENT_POWER, MOVE_CONFUSE_RAY, MOVE_INGRAIN},
     },
@@ -9523,13 +9523,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_RuinManiacBenjamin2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_RuinManiacBenjamin[] = {
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_ARMALDO,
         .moves = {MOVE_X_SCISSOR, MOVE_ROCK_SLIDE, MOVE_METAL_CLAW, MOVE_PROTECT},
     },
     {
         .iv = 100,
-        .lvl = 53,
+        .lvl = 58,
         .species = SPECIES_CRADILY,
         .moves = {MOVE_GIGA_DRAIN, MOVE_ANCIENT_POWER, MOVE_CONFUSE_RAY, MOVE_INGRAIN},
     },
@@ -11275,13 +11275,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_TwinsMiuMia2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_YoungCoupleEveJon2[] = {
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_ILLUMISE,
         .moves = {MOVE_BUG_BUZZ, MOVE_CHARM, MOVE_MOONLIGHT, MOVE_HELPING_HAND},
     },
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_VOLBEAT,
         .moves = {MOVE_X_SCISSOR, MOVE_SHOCK_WAVE, MOVE_CONFUSE_RAY, MOVE_HELPING_HAND},
     },
@@ -11290,13 +11290,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_YoungCoupleEveJon2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PsychicRodette2[] = {
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_CLAYDOL,
         .moves = {MOVE_PSYCHIC, MOVE_EARTH_POWER, MOVE_ANCIENT_POWER, MOVE_COSMIC_POWER},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_BANETTE,
         .moves = {MOVE_SHADOW_BALL, MOVE_FAINT_ATTACK, MOVE_WILL_O_WISP, MOVE_SCREECH},
     },
@@ -11305,13 +11305,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_PsychicRodette2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_JugglerMason2[] = {
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_SPINDA,
         .moves = {MOVE_DIZZY_PUNCH, MOVE_TEETER_DANCE, MOVE_PSYBEAM, MOVE_UPROAR},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_EXPLOUD,
         .moves = {MOVE_HYPER_VOICE, MOVE_STOMP, MOVE_SHOCK_WAVE, MOVE_SCREECH},
     },
@@ -11320,13 +11320,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_JugglerMason2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerNicolas2[] = {
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_TORKOAL,
         .moves = {MOVE_FLAMETHROWER, MOVE_BODY_SLAM, MOVE_IRON_DEFENSE, MOVE_SMOKESCREEN},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_SWELLOW,
         .moves = {MOVE_AERIAL_ACE, MOVE_FACADE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK},
     },
@@ -11335,7 +11335,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerNicolas2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerMadeline2[] = {
     {
         .iv = 100,
-        .lvl = 58,
+        .lvl = 63,
         .species = SPECIES_MILOTIC,
         .moves = {MOVE_SURF, MOVE_ICY_WIND, MOVE_RECOVER, MOVE_ATTRACT},
     },
@@ -11344,7 +11344,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerMadeline2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_CrushGirlCyndy2[] = {
     {
         .iv = 100,
-        .lvl = 58,
+        .lvl = 63,
         .species = SPECIES_BRELOOM,
         .moves = {MOVE_DRAIN_PUNCH, MOVE_SEED_BOMB, MOVE_MACH_PUNCH, MOVE_STUN_SPORE},
     },
@@ -11353,13 +11353,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_CrushGirlCyndy2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_TamerEvan2[] = {
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_VIGOROTH,
         .moves = {MOVE_SLASH, MOVE_SHADOW_CLAW, MOVE_FOCUS_PUNCH, MOVE_ENCORE},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_ABSOL,
         .moves = {MOVE_NIGHT_SLASH, MOVE_SLASH, MOVE_QUICK_ATTACK, MOVE_FUTURE_SIGHT},
     },
@@ -11368,13 +11368,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_TamerEvan2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerJackson2[] = {
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_MASQUERAIN,
         .moves = {MOVE_AIR_SLASH, MOVE_BUG_BUZZ, MOVE_GIGA_DRAIN, MOVE_STUN_SPORE},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_CACTURNE,
         .moves = {MOVE_NEEDLE_ARM, MOVE_NIGHT_SLASH, MOVE_PIN_MISSILE, MOVE_SPIKES},
     },
@@ -11383,13 +11383,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerJackson2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerKatelyn2[] = {
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_DELCATTY,
         .moves = {MOVE_BODY_SLAM, MOVE_IRON_TAIL, MOVE_SING, MOVE_CHARM},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_LINOONE,
         .moves = {MOVE_SLASH, MOVE_EXTREME_SPEED, MOVE_SHADOW_CLAW, MOVE_SEED_BOMB},
     },
@@ -11398,19 +11398,19 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerKatelyn2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerLeroy2[] = {
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_WHISCASH,
         .moves = {MOVE_EARTHQUAKE, MOVE_WATERFALL, MOVE_ROCK_SLIDE, MOVE_AMNESIA},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_SHIFTRY,
         .moves = {MOVE_LEAF_BLADE, MOVE_NIGHT_SLASH, MOVE_EXTRASENSORY, MOVE_FAKE_OUT},
     },
     {
         .iv = 100,
-        .lvl = 58,
+        .lvl = 63,
         .species = SPECIES_WALREIN,
         .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_BODY_SLAM, MOVE_ENCORE},
     },
@@ -11419,19 +11419,19 @@ static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerLeroy2[] = {
 static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerMichelle2[] = {
     {
         .iv = 100,
-        .lvl = 56,
+        .lvl = 61,
         .species = SPECIES_GLALIE,
         .moves = {MOVE_ICE_BEAM, MOVE_CRUNCH, MOVE_HEADBUTT, MOVE_PROTECT},
     },
     {
         .iv = 100,
-        .lvl = 57,
+        .lvl = 62,
         .species = SPECIES_GRUMPIG,
         .moves = {MOVE_PSYCHIC, MOVE_POWER_GEM, MOVE_SHOCK_WAVE, MOVE_CONFUSE_RAY},
     },
     {
         .iv = 100,
-        .lvl = 58,
+        .lvl = 63,
         .species = SPECIES_SALAMENCE,
         .moves = {MOVE_FLY, MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_SCARY_FACE},
     },
@@ -11440,13 +11440,13 @@ static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerMichelle2[] = 
 static const struct TrainerMonNoItemCustomMoves sParty_CoolCoupleLexNya2[] = {
     {
         .iv = 100,
-        .lvl = 58,
+        .lvl = 63,
         .species = SPECIES_FLYGON,
         .moves = {MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_FIRE_PUNCH, MOVE_SCREECH},
     },
     {
         .iv = 100,
-        .lvl = 58,
+        .lvl = 63,
         .species = SPECIES_CAMERUPT,
         .moves = {MOVE_EARTHQUAKE, MOVE_FLAMETHROWER, MOVE_ROCK_SLIDE, MOVE_AMNESIA},
     },

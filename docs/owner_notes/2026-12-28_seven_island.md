@@ -12,14 +12,14 @@ Status: **first round built 28 December, waiting for the owner's test.** Still t
 - The rest of Claude's drafts approved (items all stay).
 
 ## Built (28 December)
-**Trainers, 14 battles** (were 18); rematches with the same teams 4 levels higher once CELIO has the SAPPHIRE. Moves are Claude's; the five teams marked * are Claude's drafts the owner hasn't seen before.
+**Trainers, 14 battles** (were 18); rematches with the same teams 4 levels higher (61-63) once CELIO has the SAPPHIRE. **All raised by 5 on 28 December (owner: late 50s, "so they put up more of a fight").** Moves are Claude's; the five teams marked * are Claude's drafts the owner hasn't seen before.
 
 | Place | Teams |
 |---|---|
-| Canyon entrance | AROMA LADY MIAH: ROSELIA 52, TROPIUS 53. JUGGLER MASON: SPINDA 52, EXPLOUD 53. YOUNG COUPLE EVE & JON: ILLUMISE 52, VOLBEAT 52. PKMN RANGER NICOLAS*: TORKOAL 52, SWELLOW 53. PKMN RANGER MADELINE*: MILOTIC 54 (it evolves by friendship here, and she talks about kindness) |
-| SEVAULT CANYON | CRUSH GIRL CYNDY: BRELOOM 54. TAMER EVAN: VIGOROTH 52, ABSOL 53. PKMN RANGER JACKSON*: MASQUERAIN 52, CACTURNE 53. PKMN RANGER KATELYN*: DELCATTY 52, LINOONE 53. COOLTRAINER LEROY: WHISCASH 53, SHIFTRY 53, WALREIN 54. COOLTRAINER MICHELLE*: GLALIE 52, GRUMPIG 53, SALAMENCE 54. COOL COUPLE LEX & NYA: FLYGON 54, CAMERUPT 54 |
-| TANOBY RUINS | RUIN MANIAC BENJAMIN: ARMALDO 53, CRADILY 53 |
-| Path to the Tower | PSYCHIC RODETTE: CLAYDOL 53, BANETTE 53 |
+| Canyon entrance | AROMA LADY MIAH: ROSELIA 57, TROPIUS 58. JUGGLER MASON: SPINDA 57, EXPLOUD 58. YOUNG COUPLE EVE & JON: ILLUMISE 57, VOLBEAT 57. PKMN RANGER NICOLAS*: TORKOAL 57, SWELLOW 58. PKMN RANGER MADELINE*: MILOTIC 59 (it evolves by friendship here, and she talks about kindness) |
+| SEVAULT CANYON | CRUSH GIRL CYNDY: BRELOOM 59. TAMER EVAN: VIGOROTH 57, ABSOL 58. PKMN RANGER JACKSON*: MASQUERAIN 57, CACTURNE 58. PKMN RANGER KATELYN*: DELCATTY 57, LINOONE 58. COOLTRAINER LEROY: WHISCASH 58, SHIFTRY 58, WALREIN 59. COOLTRAINER MICHELLE*: GLALIE 57, GRUMPIG 58, SALAMENCE 59. COOL COUPLE LEX & NYA: FLYGON 59, CAMERUPT 59 |
+| TANOBY RUINS | RUIN MANIAC BENJAMIN: ARMALDO 58, CRADILY 58 |
+| Path to the Tower | PSYCHIC RODETTE: CLAYDOL 58, BANETTE 58 |
 
 - Gone: BRANDON, EDNA, CLIFFORD (Ruins), DARIO (Tower path). Numbers 586, 602 and 717 are now rematch teams for MIAH, BENJAMIN and EVE & JON; 604 and 605 are free.
 
