@@ -3,7 +3,7 @@
 **Owner, 28 December: this is next.** The HOENN SAFARI ZONE is meant to help make every POKéMON available in one playthrough. Nothing is designed or built yet: **ask for his idea first, then plan, and change nothing until he approves.**
 
 ## What a single save can't get today
-Read from `pokedex/`, the gift scripts and the wonder trade pool on 28 December; not played.
+Read from `pokedex/`, every gift, item and trade script and the wonder trade pool on 28 December; not played.
 
 | Missing | Why |
 |---|---|
@@ -12,7 +12,7 @@ Read from `pokedex/`, the gift scripts and the wonder trade pool on 28 December;
 | Two of RAIKOU, ENTEI and SUICUNE | Only one roams, by your starter |
 | TROPIUS, ABSOL | Only by luck from the Silph Co. wonder trade (after the Champion) |
 
-- **The other Mt. Moon fossil line** (OMANYTE or KABUTO) also comes only from the wonder trade.
+- **Both Mt. Moon fossils** can be had (owner's correction, 28 December): the HIKER in the Cinnabar Lab entrance gives the one you didn't pick for a DELIBIRD (Seafoam B4F grass, or 500 COINS), and either lab revives it.
 - **One of a kind but fine:** KECLEON, CASTFORM, BELDUM, LILEEP and ANORITH are gifts and can be bred. FEEBAS is rare (SUPER ROD, 1-5%).
 - **With tickets, all obtainable:** LUGIA and HO-OH (MYSTIC TICKET, Route 5 card shop), DEOXYS (AURORATICKET, STEVEN).
 - **All three JOHTO starters** come in one save (owner's correction, 28 December): the Celadon Hotel (your starter's type), Silph Co. 4F (strong against it) and the ROOST CAFE's aide for a hatched TOGEPI (weak to it).
