@@ -1,4 +1,4 @@
-@ The way to MAGMA CAVERN (owner, 28 December 2026): the wall at (8, 1-2) opens once MAY is beaten (VAR_MAY_SCENE >= 2),
+@ The way to MAGMA CAVERN (owner, 28 December 2026): the wall at (7, 1-2) opens once MAY is beaten (VAR_MAY_SCENE >= 2),
 @ with a rumble on the first visit after that (VAR_MAGMA_CAVERN_OPEN)
 MtEmber_RubyPath_B5F_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, MtEmber_RubyPath_B5F_OnLoad
@@ -11,8 +11,8 @@ MtEmber_RubyPath_B5F_OnLoad::
 	end
 
 MtEmber_RubyPath_B5F_EventScript_SetOpening::
-	setmetatile 8, 1, METATILE_MtEmber_CaveMouth_Top, 1
-	setmetatile 8, 2, METATILE_MtEmber_CaveMouth_Bottom, 0
+	setmetatile 7, 1, METATILE_MtEmber_CaveMouth_Top, 1
+	setmetatile 7, 2, METATILE_MtEmber_CaveMouth_Bottom, 0
 	return
 
 MtEmber_RubyPath_B5F_OnTransition::
@@ -61,27 +61,16 @@ MtEmber_RubyPath_B5F_Movement_CameraToWall::
 	walk_up
 	walk_left
 	walk_left
+	walk_left
+	walk_left
 	step_end
 
 MtEmber_RubyPath_B5F_Movement_CameraBack::
 	walk_right
 	walk_right
+	walk_right
+	walk_right
 	walk_down
 	walk_down
 	walk_down
 	step_end
-
-MtEmber_RubyPath_B5F_EventScript_BrailleMessage::
-	lockall
-	setvar VAR_0x8005, 130
-	braillemessage_wait Braille_Text_Everything
-	braillemessage_wait Braille_Text_HasMeaning1
-	braillemessage_wait Braille_Text_Existence
-	braillemessage_wait Braille_Text_HasMeaning2
-	braillemessage_wait Braille_Text_BeingAlive
-	braillemessage_wait Braille_Text_HasMeaning3
-	braillemessage_wait Braille_Text_HaveDreams
-	braillemessage Braille_Text_UsePower
-	waitbuttonpress
-	releaseall
-	end

@@ -60,7 +60,7 @@
       "dest_warp_id": "3"
     },
     {
-      "x": 9,
+      "x": 7,
       "y": 2,
       "elevation": 0,
       "dest_map": "MAP_SIX_ISLAND_DOTTED_HOLE_REGIROCK_ROOM",
@@ -68,14 +68,5 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [
-    {
-      "type": "sign",
-      "x": 7,
-      "y": 2,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "SixIsland_DottedHole_SapphireRoom_EventScript_BrailleMessage"
-    }
-  ]
+  "bg_events": []
 }

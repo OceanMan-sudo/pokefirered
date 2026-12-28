@@ -14,7 +14,7 @@ Status: **everything tested and working (owner, 28 December).** After that test 
 | RUIN VALLEY | BALTOY 30%, MEDITITE 30%, LUNATONE 15%, SOLROCK 15%, CLAYDOL 10% |
 | WATER PATH | ELECTRIKE 30%, GULPIN 30%, PLUSLE 15%, MINUN 15%, MANECTRIC 10% |
 
-- **REGIROCK, Lv 60** (IRON DEFENSE, ROCK SLIDE, ZAP CANNON, LOCK-ON): once the thief has gone with the SAPPHIRE, the ruins shake and the wall right of the Braille tablet breaks open (9, 2). On a save already past the scene the hole is simply there (`FLAG_LEARNED_YES_NAH_CHANSEY`).
+- **REGIROCK, Lv 60** (IRON DEFENSE, ROCK SLIDE, ZAP CANNON, LOCK-ON): once the thief has gone with the SAPPHIRE, the ruins shake and the middle of the back wall breaks open (7, 2; since 28 December, when the Braille tablet there was removed). On a save already past the scene the hole is simply there (`FLAG_LEARNED_YES_NAH_CHANSEY`).
 - New map `SixIsland_DottedHole_RegirockRoom` (13x14, last in `gMapGroup_SpecialArea`), made by `python3 dev_scripts/regirock/build.py` (rerunning it loses Porymap edits). Ordinary catch, Regi battle song and Sealed Chamber room music. Run or knock it out and it is gone until the next Hall of Fame. Flags 0x14B-0x14D. Debug menu: LEGENDARY > REGIROCK.
 - **STRENGTH puzzle:** push the lower left boulder left, then the upper left one right three times, and walk up through the gap (the right side mirrors it). A search of every position found none that traps the player; leaving resets it.
 - **HERACROSS lady:** PP MAX for the first HERACROSS measured, LIFE ORB for one of 65.0 inches or more (about 27% of them). She tells you the size she wants. Flag 0x14E; the old NEST BALL flag now marks the PP MAX.

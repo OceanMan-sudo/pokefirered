@@ -30,18 +30,29 @@ MagmaCavern_EventScript_ShowGroudon::
 	setvar VAR_TEMP_1, 1
 	return
 
-@ Step trigger at (17, 26), as in Emerald
+@ Step trigger at (17, 26), as in Emerald; the shaking and the text are the owner's
 MagmaCavern_EventScript_Groudon::
 	lockall
 	applymovement OBJ_EVENT_ID_PLAYER, MagmaCavern_Movement_FaceUp
 	waitmovement 0
-	applymovement LOCALID_MAGMA_CAVERN_GROUDON, MagmaCavern_Movement_GroudonApproach
+	setvar VAR_LAST_TALKED, LOCALID_MAGMA_CAVERN_GROUDON
+	applymovement LOCALID_MAGMA_CAVERN_GROUDON, MagmaCavern_Movement_GroudonFirstStep
 	waitmovement 0
+	call MagmaCavern_EventScript_StepShake
+	applymovement LOCALID_MAGMA_CAVERN_GROUDON, MagmaCavern_Movement_GroudonStep
+	waitmovement 0
+	call MagmaCavern_EventScript_StepShake
+	applymovement LOCALID_MAGMA_CAVERN_GROUDON, MagmaCavern_Movement_GroudonStep
+	waitmovement 0
+	call MagmaCavern_EventScript_StepShake
 	waitse
 	playmoncry SPECIES_GROUDON, CRY_MODE_ENCOUNTER
-	delay 40
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	message MagmaCavern_Text_GroudonApproaches
+	waitmessage
 	waitmoncry
-	setvar VAR_LAST_TALKED, LOCALID_MAGMA_CAVERN_GROUDON
+	waitbuttonpress
+	textcolor NPC_TEXT_COLOR_DEFAULT
 	setwildbattle SPECIES_GROUDON, 70, ITEM_LUM_BERRY
 	setvar VAR_0x8004, MOVE_SOLAR_BEAM
 	setvar VAR_0x8005, MOVE_EARTHQUAKE
@@ -70,6 +81,18 @@ MagmaCavern_EventScript_Groudon::
 	releaseall
 	end
 
+@ Every step GROUDON takes shakes the screen (owner, 28 December 2026)
+MagmaCavern_EventScript_StepShake::
+	playse SE_M_STRENGTH
+	setvar VAR_0x8004, 3  @ Vertical pan
+	setvar VAR_0x8005, 0  @ Horizontal pan
+	setvar VAR_0x8006, 6  @ Num shakes
+	setvar VAR_0x8007, 3  @ Shake delay
+	special ShakeScreen
+	waitstate
+	delay 16
+	return
+
 MagmaCavern_EventScript_SetFought::
 	setflag FLAG_FOUGHT_GROUDON
 	return
@@ -85,13 +108,11 @@ MagmaCavern_Movement_FaceUp::
 	face_up
 	step_end
 
-MagmaCavern_Movement_GroudonApproach::
+MagmaCavern_Movement_GroudonFirstStep::
 	init_affine_anim
 	walk_down_start_affine
-	delay_16
-	delay_16
-	walk_down_affine
-	delay_16
-	delay_16
+	step_end
+
+MagmaCavern_Movement_GroudonStep::
 	walk_down_affine
 	step_end

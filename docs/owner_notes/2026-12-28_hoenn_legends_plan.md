@@ -75,16 +75,18 @@ The dialogue is the owner's final text; it lives in the maps' own files (`FourIs
 - **SKY PILLAR fits:** island, two floors and summit use 165 different tiles in all (384 fit in one tileset) and 6 palettes. Emerald's cracked-floor bike puzzle has no counterpart in FireRed, so it would be new code; Claude suggests leaving it out.
 - `IsWeatherLockedBattle` (`src/battle_util.c`) needs GROUDON (sun) and KYOGRE (rain) added, or the player's weather moves could replace theirs.
 
-## GROUDON and MAGMA CAVERN (built 28 December, waiting for the owner's test)
+## GROUDON and MAGMA CAVERN (built and tested, 28 December)
+**Tested by the owner (28 December): "worked extremely well", before and after BIRCH and MAY. CHARIZARD can solo GROUDON and that stays: it is strong enough to deserve a counter.** Two touch-ups after his test, played in an emulator, not yet seen by him: the door in the middle (tablet gone, below), and a screen shake with every step GROUDON takes, then "GROUDON approaches!" with its cry.
+
 **The owner's decisions:** MAGMA CAVERN is Emerald's TERRA CAVE, only its lava room (the empty first room is left out); Lv 70, double omniboost, permanent sun, LUM BERRY; SOLAR BEAM, EARTHQUAKE, ERUPTION, FISSURE (kept to see how it plays; Claude had suggested ROCK SLIDE, since a FLYING type is immune to two of the four).
 
-- **The way in:** the RUBY's room (`MtEmber_RubyPath_B5F`), wall at (8, 1-2) right of the braille plate. Once MAY is beaten (`VAR_MAY_SCENE` >= 2) the next visit plays a rumble with the camera on the wall, and it opens for good (`VAR_MAGMA_CAVERN_OPEN`).
+- **The way in:** the RUBY's room (`MtEmber_RubyPath_B5F`), wall at (7, 1-2), the middle, where the braille tablet was. The tablets of the RUBY's and SAPPHIRE's rooms are gone from the game (owner: they offered nothing), and REGIROCK's opening in the SAPPHIRE's room is in the middle too (was 9). Once MAY is beaten (`VAR_MAY_SCENE` >= 2) the next visit plays a rumble with the camera on the wall, and it opens for good (`VAR_MAGMA_CAVERN_OPEN`).
 - **Ladder room:** `MtEmber_MagmaCavernEntrance` (9x9, Mt. Ember's rock, MT. EMBER on the name sign).
 - **`MagmaCavern`** (27x30, own map name `MAPSEC_MAGMA_CAVERN`, so it is the catch location): made with the ladder room by `python3 dev_scripts/magma_cavern/build.py <pokeemerald folder>`, tileset `gTileset_MagmaCavern` with the moving lava. Compared with Emerald in an emulator: the same picture, fog included. Only change: a ladder up at (5, 4) in place of the cave mouth. The fog is as thick as Emerald's; `"weather"` in its `map.json` is the place to change it if the owner wants it clearer.
-- **Scene:** Emerald's, from the step at (17, 26): GROUDON walks out of the lava, cry, battle.
+- **Scene:** Emerald's with the owner's shaking and text, from the step at (17, 26): GROUDON walks out of the lava, cry, battle.
 - **Battle:** boss rules as for ZAPDOS, ARTICUNO and MOLTRES. Emerald's KYOGRE and GROUDON song instead of the DEOXYS one (`StartLegendaryBattle`). KYOGRE can use the same song.
 - **Claude's own lines, for the owner to check:** "The ground trembles... GROUDON has summoned a blazing sun!" and, when it leaves, "GROUDON sank back into the lava!"
 - Wild bosses pick moves at random. FISSURE hits about 30% plus the level difference, never a higher-level target, a FLYING type, LEVITATE or STURDY.
 - Debug menu: LEGENDARY > GROUDON.
-- **Played in an emulator (28 December):** wall closed before MAY, opening, ladders both ways, scene, battle start, caught (met at MAGMA CAVERN), said no to the ball, ran, lost, back on the next visit or after the respawn. HP was set by hand to reach the endings, so the difficulty is untested.
+- **Played in an emulator (28 December):** wall closed before MAY, opening, ladders both ways, scene, battle start, caught (met at MAGMA CAVERN), said no to the ball, ran, lost, back on the next visit or after the respawn.
 - **Next:** KYOGRE (ALTERING CAVE), then RAYQUAZA; BIRCH's, BRENDAN's and MAY's lines after the catches.
