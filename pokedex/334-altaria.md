@@ -6,7 +6,7 @@
 |---|---|
 | Type | Dragon / Flying |
 | Ability 1 | Natural Cure |
-| Ability 2 | — |
+| Ability 2 | Cloud Nine |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Flying / Dragon |
@@ -96,6 +96,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Natural Cure → Natural Cure or Cloud Nine
 - **Level-up moves:** rebuilt; added Dragon Claw
 - **TMs and HMs:** added TM15 Fae Voice, TM41 Dazzle Gleam, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind

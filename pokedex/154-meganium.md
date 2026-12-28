@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Type | Grass |
+| Type | Grass / Fairy |
 | Ability 1 | Overgrow |
 | Ability 2 | Marvel Scale |
 | Wild held item | — |
@@ -59,6 +59,7 @@ Not found in the wild in FireRed. Evolve Bayleef.
 | TM09 | Bullet Seed | Grass | Physical | 25 | 100 |
 | TM10 | Hidden Power | Normal | Special | — | 100 |
 | TM11 | Sunny Day | Fire | Status | — | — |
+| TM15 | Fae Voice | Fairy | Special | 40 | — |
 | TM16 | Light Screen | Psychic | Status | — | — |
 | TM17 | Protect | Normal | Status | — | — |
 | TM19 | Giga Drain | Grass | Special | 75 | 100 |
@@ -68,6 +69,7 @@ Not found in the wild in FireRed. Evolve Bayleef.
 | TM27 | Return | Normal | Physical | — | 100 |
 | TM32 | Double Team | Normal | Status | — | — |
 | TM33 | Reflect | Psychic | Status | — | — |
+| TM41 | Dazzle Gleam | Fairy | Special | 80 | 100 |
 | TM42 | Facade | Normal | Physical | 70 | 100 |
 | TM43 | Bulldoze | Ground | Physical | 60 | 100 |
 | TM44 | Rest | Psychic | Status | — | — |
@@ -95,7 +97,8 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Type:** Grass → Grass / Fairy
 - **Abilities:** Overgrow → Overgrow or Marvel Scale
 - **Level-up moves:** rebuilt; added Sweet Scent, Aromatherapy, Magical Leaf, Petal Dance, Giga Drain, Leaf Storm
-- **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM15 Fae Voice, TM41 Dazzle Gleam, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Earth Power, Seed Bomb

@@ -92,7 +92,7 @@ Steel no longer resists Ghost or Dark.
 - Damaging Fairy moves: [Fairy Wind, Drain Kiss, Dazzle Gleam, Fae Voice, Moonblast and Play Rough](#46-new-moves). Fairy Wind, Drain Kiss, Moonblast and Play Rough are on level-up lists; Fae Voice and Dazzle Gleam are TMs.
 - Hidden Power cannot be Fairy.
 
-**Other type changes:** Shellder is Water/Ice like Cloyster (owner, 1 December).
+**Other type changes:** Meganium is Grass/Fairy, like its Mega Evolution in Legends: Z-A (owner, 28 December). Shellder is Water/Ice like Cloyster (owner, 1 December).
 - No held item boosts Fairy moves.
 
 ### Damage rules that differ from the original
@@ -116,10 +116,10 @@ Steel no longer resists Ghost or Dark.
 ### New abilities
 | Ability | What it does here | Pokémon with it |
 |---|---|---|
-| Solar Power | 1.5× special damage in sun, but loses 1/8 of max HP at the end of each turn in sun | Charmander, Charmeleon, Charizard, Sunkern, Sunflora, Houndoom |
-| Super Luck | Higher critical-hit chance (+1 stage) | Spearow, Fearow, Farfetch'd, Spinarak, Ariados, Murkrow |
-| Technician | 1.5× for moves with 60 power or less | Meowth, Persian, Mr. Mime, Scyther, Furret, Aipom, Scizor, Smeargle, Hitmontop |
-| Ice Body | Heals 1/16 HP each turn in hail, and hail does not hurt it | Seel, Dewgong |
+| Solar Power | 1.5× special damage in sun, but loses 1/8 of max HP at the end of each turn in sun | Charmander, Charmeleon, Charizard, Sunkern, Sunflora, Houndoom, Tropius (28 December) |
+| Super Luck | Higher critical-hit chance (+1 stage) | Spearow, Fearow, Farfetch'd, Spinarak, Ariados, Murkrow, Absol (28 December) |
+| Technician | 1.5× for moves with 60 power or less | Meowth, Persian, Mr. Mime, Scyther, Furret, Aipom, Scizor, Smeargle, Hitmontop, Breloom (28 December) |
+| Ice Body | Heals 1/16 HP each turn in hail, and hail does not hurt it | Seel, Dewgong, Snorunt, Glalie, Spheal, Sealeo, Walrein, Regice (28 December) |
 | Iron Fist | 1.2× for punching moves (the list also includes Poison Jab) | Hitmonchan, Kangaskhan, Ledian |
 | Reckless | 1.2× for recoil and jump-kick moves | Hitmonlee |
 | Snow Warning | Starts five turns of hail on entering | Jynx, Delibird |
@@ -127,16 +127,16 @@ Steel no longer resists Ghost or Dark.
 | Adaptability | The same-type bonus is 2× instead of 1.5× | Beedrill, Eevee |
 | Skill Link | Moves that hit 2 to 5 times always hit 5 times. Triple Kick and two-hit moves are unchanged | Cloyster |
 | Sniper | Critical hits do 3× damage instead of 2× | Fearow, Horsea, Seadra, Kingdra, Remoraid, Octillery |
-| Tinted Lens | "Not very effective" attacks do double their usual damage | Butterfree, Venonat, Venomoth, Beautifly |
+| Tinted Lens | "Not very effective" attacks do double their usual damage | Butterfree, Venonat, Venomoth, Beautifly, Illumise (28 December) |
 | Sand Rush | Double Speed in a sandstorm, and the sandstorm does not hurt it | Sandshrew, Sandslash |
 | Download | On entering: +1 Attack if the opponent's Defense is lower than its Sp. Def, otherwise +1 Sp. Atk. In double battles the two opponents are added together | Porygon, Porygon2 |
 | Sap Sipper | Grass moves, including status moves, do nothing to it and raise its Attack. Solar Beam is stopped when it fires, not while charging | Girafarig, Stantler, Miltank |
-| Moxie | +1 Attack each time its move knocks out a Pokémon. Spikes, Future Sight and end-of-turn damage do not count | Primeape, Pinsir, Murkrow, Heracross, Mightyena |
-| Sheer Force | 1.3× power for moves with an extra effect (flinch, status, confusion or stat change, including Fake Out), and that effect never happens. Those moves also get no King's Rock flinch or Shell Bell healing. Drawback moves such as Overheat, trapping moves, Thrash-style moves, Thief, Knock Off and Pay Day are unchanged | Nidoqueen, Nidoking, Tauros, Granbull |
+| Moxie | +1 Attack each time its move knocks out a Pokémon. Spikes, Future Sight and end-of-turn damage do not count | Primeape, Pinsir, Murkrow, Heracross, Mightyena, Salamence (28 December) |
+| Sheer Force | 1.3× power for moves with an extra effect (flinch, status, confusion or stat change, including Fake Out), and that effect never happens. Those moves also get no King's Rock flinch or Shell Bell healing. Drawback moves such as Overheat, trapping moves, Thrash-style moves, Thief, Knock Off and Pay Day are unchanged | Nidoqueen, Nidoking, Tauros, Granbull, Bagon (28 December) |
 | Multiscale | Halves attack damage while at full HP. Fixed-damage moves such as Seismic Toss ignore it | Dragonite |
 | Regenerator | Heals 1/3 of max HP when it switches out, including by Baton Pass, Roar or Whirlwind | Slowpoke, Slowbro (23 December), Slowking; Tangela (second ability, 8 December) |
 | Armor Tail | Foes' moves with raised priority (Quick Attack, Extreme Speed, Fake Out, Aqua Jet and so on) fail when aimed at it or its partner, with "…'s ARMOR TAIL blocks …!". Its own side's moves and self-targeting moves such as Protect are unaffected (13 December) | Girafarig (in place of Inner Focus) |
-| Solid Rock | Super effective hits do 3/4 of their damage (a hit that a second type cancels out is unchanged). Trainer AI damage estimates allow for it (23 December) | Rhyhorn, Rhydon (in place of Reckless) |
+| Solid Rock | Super effective hits do 3/4 of their damage (a hit that a second type cancels out is unchanged). Trainer AI damage estimates allow for it (23 December) | Rhyhorn, Rhydon (in place of Reckless), Camerupt (28 December) |
 | No Guard | Every move it uses or that targets it hits: accuracy, evasion and BrightPowder are ignored, and Dig, Fly and Dive don't dodge. One-hit KO moves always work if the user's level is not lower. Protect and type immunities still stop moves (23 December) | Pidgey, Pidgeotto, Pidgeot and Machop, Machoke, Machamp (second abilities) |
 
 Trainer Pokémon use their first ability unless their team entry asks for the second (`.secondAbility = TRUE` in `src/data/trainer_parties.h`). Only Brock's Geodude does, which gives it Sturdy.
@@ -150,7 +150,7 @@ Trainer Pokémon use their first ability unless their team entry asks for the se
 
 Pokémon with Sturdy as their first ability: Sudowoodo, Pineco, Forretress, Shuckle, Donphan, Nosepass and the Aron line; as their second: the Geodude line, Onix, Steelix, Magnemite, Magneton and Skarmory. Pokémon with Magma Armor: Slugma, Magcargo and Camerupt. It is the only ability of all three.
 
-130 Pokémon have had their abilities changed. See the table in [CHANGELOG.md](CHANGELOG.md#pokémon-abilities).
+175 Pokémon have had their abilities changed. See the table in [CHANGELOG.md](CHANGELOG.md#pokémon-abilities).
 
 ### Battle conveniences
 - You gain EXP when you catch a Pokémon, and level-up evolutions happen after a catch (**Tested**).

@@ -6,7 +6,7 @@
 |---|---|
 | Type | Water |
 | Ability 1 | Marvel Scale |
-| Ability 2 | — |
+| Ability 2 | Cute Charm |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Water 1 / Dragon |
@@ -86,6 +86,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Marvel Scale → Marvel Scale or Cute Charm
 - **Level-up moves:** rebuilt
 - **TMs and HMs:** added TM15 Fae Voice, TM16 Light Screen, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Iron Head

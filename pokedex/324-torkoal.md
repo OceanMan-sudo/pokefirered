@@ -6,7 +6,7 @@
 |---|---|
 | Type | Fire |
 | Ability 1 | White Smoke |
-| Ability 2 | — |
+| Ability 2 | Drought |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Field |
@@ -108,5 +108,6 @@ Does not evolve.
 
 ## Changed from FireRed
 
+- **Abilities:** White Smoke → White Smoke or Drought
 - **TMs and HMs:** added TM22 Solarbeam, TM26 Earthquake, TM37 Sandstorm, TM39 Rock Tomb, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Earth Power, Scorch Sand, Superpower

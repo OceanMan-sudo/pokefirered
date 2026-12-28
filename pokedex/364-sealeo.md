@@ -6,7 +6,7 @@
 |---|---|
 | Type | Ice / Water |
 | Ability 1 | Thick Fat |
-| Ability 2 | — |
+| Ability 2 | Ice Body |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Water 1 / Field |
@@ -101,6 +101,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Thick Fat → Thick Fat or Ice Body
 - **Level-up moves:** rebuilt; added Water Pulse
 - **TMs and HMs:** added TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

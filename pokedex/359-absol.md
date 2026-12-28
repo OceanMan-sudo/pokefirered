@@ -6,7 +6,7 @@
 |---|---|
 | Type | Dark |
 | Ability 1 | Pressure |
-| Ability 2 | — |
+| Ability 2 | Super Luck |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Field |
@@ -117,6 +117,7 @@ Not found in the wild in FireRed.
 
 ## Changed from FireRed
 
+- **Abilities:** Pressure → Pressure or Super Luck
 - **Level-up moves:** rebuilt; added Night Slash
 - **TMs and HMs:** added TM20 Thunder Wave, TM39 Rock Tomb, TM45 Will-O-Wisp, TM48 X Scissor, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Icy Wind, Shadow Claw, Superpower; removed Thunder Wave

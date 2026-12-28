@@ -6,7 +6,7 @@
 |---|---|
 | Type | Ice |
 | Ability 1 | Inner Focus |
-| Ability 2 | — |
+| Ability 2 | Ice Body |
 | Wild held item | Nevermeltice (rare) |
 | Gender | 50% female |
 | Egg groups | Fairy / Mineral |
@@ -90,6 +90,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Inner Focus → Inner Focus or Ice Body
 - **Level-up moves:** rebuilt; added Icicle Crash
 - **TMs and HMs:** added TM15 Fae Voice, TM43 Bulldoze, TM49 Dark Pulse; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Iron Head

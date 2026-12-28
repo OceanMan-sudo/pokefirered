@@ -92,6 +92,7 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Effect Spore → Effect Spore
 - **Level-up moves:** rebuilt
 - **TMs and HMs:** added TM01 Focus Punch, TM15 Fae Voice, TM18 Rain Dance; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Seed Bomb

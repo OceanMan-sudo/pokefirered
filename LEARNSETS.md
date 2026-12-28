@@ -119,6 +119,8 @@ Check `src/data/battle_moves.h` before describing any move.
 - The 46 added moves are numbers 355 to 400. **Not yet on any level-up list:** Dazzle Gleam and Fae Voice (both TMs). Energy Ball is only on Celebi's list and is still a move tutor candidate.
 - **Sap Sipper:** Girafarig, Stantler and Miltank (second abilities).
 - **Lightning Rod** now absorbs Electric moves and raises Sp. Atk (owner, 28 November). Holders: Electrike, Manectric, and Sceptile as a second ability. Cubone and Marowak have Battle Armor in its place, since as Ground types they are immune to Electric anyway.
+- **Meganium (owner, 28 December): Grass/Fairy**, TM15 and TM41 added. Level-up suggestion shown, not approved: Dazzle Gleam at 36 (beside Light Screen) and Moonblast at 48; the rest unchanged.
+- **Hoenn second abilities (owner, 28 December):** official ones filled in where a species had one ability and this game has the code. Left alone: species with two abilities already, and those whose official ones aren't in this game (Scrappy, Storm Drain, Protean, Toxic Boost, Prankster, Poison Heal and others).
 - **Fae Voice** (TM15) is this game's Disarming Voice. Every Fairy type and every Pokémon in the Fairy egg group can learn it (the last 11 egg-group members, Hoppip line, Shroomish, Breloom, Roselia, Plusle, Minun, Snorunt, Glalie and Castform, added 1 December at the owner's request); the Human-Like egg group can learn it too (23 species added 4 December at the owner's request; plus the No Eggs babies SMOOCHUM, ELEKID, MAGBY and TYROGUE, so families match); the other users follow the newer games.
 
 ## Making a change

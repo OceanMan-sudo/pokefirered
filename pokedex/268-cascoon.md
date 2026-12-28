@@ -52,4 +52,5 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Shed Skin → Shed Skin
 - **Level-up moves:** rebuilt

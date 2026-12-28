@@ -166,7 +166,7 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 |---|---|---|---|---|
 | 152 | [Chikorita](152-chikorita.md) | Grass | Overgrow or Marvel Scale | 318 |
 | 153 | [Bayleef](153-bayleef.md) | Grass | Overgrow or Marvel Scale | 405 |
-| 154 | [Meganium](154-meganium.md) | Grass | Overgrow or Marvel Scale | 525 |
+| 154 | [Meganium](154-meganium.md) | Grass / Fairy | Overgrow or Marvel Scale | 525 |
 | 155 | [Cyndaquil](155-cyndaquil.md) | Fire | Blaze or Flash Fire | 309 |
 | 156 | [Quilava](156-quilava.md) | Fire | Blaze or Flash Fire | 405 |
 | 157 | [Typhlosion](157-typhlosion.md) | Fire | Blaze or Flash Fire | 534 |
@@ -272,11 +272,11 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 252 | [Treecko](252-treecko.md) | Grass | Overgrow | 310 |
 | 253 | [Grovyle](253-grovyle.md) | Grass | Overgrow | 405 |
 | 254 | [Sceptile](254-sceptile.md) | Grass / Dragon | Overgrow or Lightningrod | 530 |
-| 255 | [Torchic](255-torchic.md) | Fire | Blaze | 310 |
-| 256 | [Combusken](256-combusken.md) | Fire / Fighting | Blaze | 405 |
+| 255 | [Torchic](255-torchic.md) | Fire | Blaze or Speed Boost | 310 |
+| 256 | [Combusken](256-combusken.md) | Fire / Fighting | Blaze or Speed Boost | 405 |
 | 257 | [Blaziken](257-blaziken.md) | Fire / Fighting | Blaze or Speed Boost | 530 |
-| 258 | [Mudkip](258-mudkip.md) | Water | Torrent | 310 |
-| 259 | [Marshtomp](259-marshtomp.md) | Water / Ground | Torrent | 405 |
+| 258 | [Mudkip](258-mudkip.md) | Water | Torrent or Damp | 310 |
+| 259 | [Marshtomp](259-marshtomp.md) | Water / Ground | Torrent or Damp | 405 |
 | 260 | [Swampert](260-swampert.md) | Water / Ground | Torrent or Damp | 535 |
 | 261 | [Poochyena](261-poochyena.md) | Dark | Run Away | 220 |
 | 262 | [Mightyena](262-mightyena.md) | Dark | Intimidate or Moxie | 420 |
@@ -286,7 +286,7 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 266 | [Silcoon](266-silcoon.md) | Bug | Shed Skin | 205 |
 | 267 | [Beautifly](267-beautifly.md) | Bug / Flying | Swarm or Tinted Lens | 395 |
 | 268 | [Cascoon](268-cascoon.md) | Bug | Shed Skin | 205 |
-| 269 | [Dustox](269-dustox.md) | Bug / Poison | Shield Dust | 385 |
+| 269 | [Dustox](269-dustox.md) | Bug / Poison | Shield Dust or Compoundeyes | 385 |
 | 270 | [Lotad](270-lotad.md) | Water / Grass | Swift Swim or Rain Dish | 220 |
 | 271 | [Lombre](271-lombre.md) | Water / Grass | Swift Swim or Rain Dish | 340 |
 | 272 | [Ludicolo](272-ludicolo.md) | Water / Grass | Swift Swim or Rain Dish | 480 |
@@ -295,15 +295,15 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 275 | [Shiftry](275-shiftry.md) | Grass / Dark | Chlorophyll or Early Bird | 480 |
 | 276 | [Taillow](276-taillow.md) | Normal / Flying | Guts | 270 |
 | 277 | [Swellow](277-swellow.md) | Normal / Flying | Guts | 455 |
-| 278 | [Wingull](278-wingull.md) | Water / Flying | Keen Eye | 270 |
-| 279 | [Pelipper](279-pelipper.md) | Water / Flying | Keen Eye | 440 |
+| 278 | [Wingull](278-wingull.md) | Water / Flying | Keen Eye or Rain Dish | 270 |
+| 279 | [Pelipper](279-pelipper.md) | Water / Flying | Keen Eye or Drizzle | 440 |
 | 280 | [Ralts](280-ralts.md) | Psychic / Fairy | Synchronize or Trace | 198 |
 | 281 | [Kirlia](281-kirlia.md) | Psychic / Fairy | Synchronize or Trace | 278 |
 | 282 | [Gardevoir](282-gardevoir.md) | Psychic / Fairy | Synchronize or Trace | 518 |
-| 283 | [Surskit](283-surskit.md) | Bug / Water | Swift Swim | 269 |
+| 283 | [Surskit](283-surskit.md) | Bug / Water | Swift Swim or Rain Dish | 269 |
 | 284 | [Masquerain](284-masquerain.md) | Bug / Flying | Intimidate | 454 |
 | 285 | [Shroomish](285-shroomish.md) | Grass | Effect Spore | 295 |
-| 286 | [Breloom](286-breloom.md) | Grass / Fighting | Effect Spore | 460 |
+| 286 | [Breloom](286-breloom.md) | Grass / Fighting | Effect Spore or Technician | 460 |
 | 287 | [Slakoth](287-slakoth.md) | Normal | Truant | 280 |
 | 288 | [Vigoroth](288-vigoroth.md) | Normal | Vital Spirit | 440 |
 | 289 | [Slaking](289-slaking.md) | Normal | Truant | 670 |
@@ -328,30 +328,30 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 308 | [Medicham](308-medicham.md) | Fighting / Psychic | Pure Power | 410 |
 | 309 | [Electrike](309-electrike.md) | Electric | Static or Lightningrod | 295 |
 | 310 | [Manectric](310-manectric.md) | Electric | Static or Lightningrod | 475 |
-| 311 | [Plusle](311-plusle.md) | Electric | Plus | 405 |
-| 312 | [Minun](312-minun.md) | Electric | Minus | 405 |
+| 311 | [Plusle](311-plusle.md) | Electric | Plus or Lightningrod | 405 |
+| 312 | [Minun](312-minun.md) | Electric | Minus or Volt Absorb | 405 |
 | 313 | [Volbeat](313-volbeat.md) | Bug | Illuminate or Swarm | 430 |
-| 314 | [Illumise](314-illumise.md) | Bug | Oblivious | 430 |
+| 314 | [Illumise](314-illumise.md) | Bug | Oblivious or Tinted Lens | 430 |
 | 315 | [Roselia](315-roselia.md) | Grass / Poison | Natural Cure or Poison Point | 400 |
 | 316 | [Gulpin](316-gulpin.md) | Poison | Liquid Ooze or Sticky Hold | 302 |
 | 317 | [Swalot](317-swalot.md) | Poison | Liquid Ooze or Sticky Hold | 467 |
-| 318 | [Carvanha](318-carvanha.md) | Water / Dark | Rough Skin | 305 |
-| 319 | [Sharpedo](319-sharpedo.md) | Water / Dark | Rough Skin | 460 |
+| 318 | [Carvanha](318-carvanha.md) | Water / Dark | Rough Skin or Speed Boost | 305 |
+| 319 | [Sharpedo](319-sharpedo.md) | Water / Dark | Rough Skin or Speed Boost | 460 |
 | 320 | [Wailmer](320-wailmer.md) | Water | Water Veil or Oblivious | 400 |
 | 321 | [Wailord](321-wailord.md) | Water | Water Veil or Oblivious | 500 |
-| 322 | [Numel](322-numel.md) | Fire / Ground | Oblivious | 305 |
-| 323 | [Camerupt](323-camerupt.md) | Fire / Ground | Magma Armor | 460 |
-| 324 | [Torkoal](324-torkoal.md) | Fire | White Smoke | 470 |
+| 322 | [Numel](322-numel.md) | Fire / Ground | Oblivious or Own Tempo | 305 |
+| 323 | [Camerupt](323-camerupt.md) | Fire / Ground | Magma Armor or Solid Rock | 460 |
+| 324 | [Torkoal](324-torkoal.md) | Fire | White Smoke or Drought | 470 |
 | 325 | [Spoink](325-spoink.md) | Psychic | Thick Fat or Own Tempo | 330 |
 | 326 | [Grumpig](326-grumpig.md) | Psychic | Thick Fat or Own Tempo | 470 |
 | 327 | [Spinda](327-spinda.md) | Normal | Own Tempo | 360 |
 | 328 | [Trapinch](328-trapinch.md) | Ground | Hyper Cutter or Arena Trap | 290 |
 | 329 | [Vibrava](329-vibrava.md) | Ground / Dragon | Levitate | 340 |
 | 330 | [Flygon](330-flygon.md) | Ground / Dragon | Levitate | 520 |
-| 331 | [Cacnea](331-cacnea.md) | Grass | Sand Veil | 335 |
-| 332 | [Cacturne](332-cacturne.md) | Grass / Dark | Sand Veil | 475 |
-| 333 | [Swablu](333-swablu.md) | Normal / Flying | Natural Cure | 310 |
-| 334 | [Altaria](334-altaria.md) | Dragon / Flying | Natural Cure | 490 |
+| 331 | [Cacnea](331-cacnea.md) | Grass | Sand Veil or Water Absorb | 335 |
+| 332 | [Cacturne](332-cacturne.md) | Grass / Dark | Sand Veil or Water Absorb | 475 |
+| 333 | [Swablu](333-swablu.md) | Normal / Flying | Natural Cure or Cloud Nine | 310 |
+| 334 | [Altaria](334-altaria.md) | Dragon / Flying | Natural Cure or Cloud Nine | 490 |
 | 335 | [Zangoose](335-zangoose.md) | Normal | Immunity | 458 |
 | 336 | [Seviper](336-seviper.md) | Poison | Shed Skin | 458 |
 | 337 | [Lunatone](337-lunatone.md) | Rock / Psychic | Levitate | 460 |
@@ -364,38 +364,38 @@ Locations are for FireRed. Tutor places for moves that are still being moved are
 | 344 | [Claydol](344-claydol.md) | Ground / Psychic | Levitate | 500 |
 | 345 | [Lileep](345-lileep.md) | Rock / Grass | Suction Cups | 355 |
 | 346 | [Cradily](346-cradily.md) | Rock / Grass | Suction Cups | 495 |
-| 347 | [Anorith](347-anorith.md) | Rock / Bug | Battle Armor | 355 |
-| 348 | [Armaldo](348-armaldo.md) | Rock / Bug | Battle Armor | 495 |
-| 349 | [Feebas](349-feebas.md) | Water | Swift Swim | 200 |
-| 350 | [Milotic](350-milotic.md) | Water | Marvel Scale | 540 |
+| 347 | [Anorith](347-anorith.md) | Rock / Bug | Battle Armor or Swift Swim | 355 |
+| 348 | [Armaldo](348-armaldo.md) | Rock / Bug | Battle Armor or Swift Swim | 495 |
+| 349 | [Feebas](349-feebas.md) | Water | Swift Swim or Oblivious | 200 |
+| 350 | [Milotic](350-milotic.md) | Water | Marvel Scale or Cute Charm | 540 |
 | 351 | [Castform](351-castform.md) | Normal | Forecast | 420 |
 | 352 | [Kecleon](352-kecleon.md) | Normal | Color Change | 440 |
 | 353 | [Shuppet](353-shuppet.md) | Ghost | Insomnia | 295 |
 | 354 | [Banette](354-banette.md) | Ghost | Insomnia | 455 |
 | 355 | [Duskull](355-duskull.md) | Ghost | Levitate | 295 |
 | 356 | [Dusclops](356-dusclops.md) | Ghost | Pressure | 455 |
-| 357 | [Tropius](357-tropius.md) | Grass / Dragon | Chlorophyll | 460 |
+| 357 | [Tropius](357-tropius.md) | Grass / Dragon | Chlorophyll or Solar Power | 460 |
 | 358 | [Chimecho](358-chimecho.md) | Psychic | Levitate | 455 |
-| 359 | [Absol](359-absol.md) | Dark | Pressure | 465 |
+| 359 | [Absol](359-absol.md) | Dark | Pressure or Super Luck | 465 |
 | 360 | [Wynaut](360-wynaut.md) | Psychic | Shadow Tag | 260 |
-| 361 | [Snorunt](361-snorunt.md) | Ice | Inner Focus | 300 |
-| 362 | [Glalie](362-glalie.md) | Ice | Inner Focus | 480 |
-| 363 | [Spheal](363-spheal.md) | Ice / Water | Thick Fat | 290 |
-| 364 | [Sealeo](364-sealeo.md) | Ice / Water | Thick Fat | 410 |
-| 365 | [Walrein](365-walrein.md) | Ice / Water | Thick Fat | 530 |
+| 361 | [Snorunt](361-snorunt.md) | Ice | Inner Focus or Ice Body | 300 |
+| 362 | [Glalie](362-glalie.md) | Ice | Inner Focus or Ice Body | 480 |
+| 363 | [Spheal](363-spheal.md) | Ice / Water | Thick Fat or Ice Body | 290 |
+| 364 | [Sealeo](364-sealeo.md) | Ice / Water | Thick Fat or Ice Body | 410 |
+| 365 | [Walrein](365-walrein.md) | Ice / Water | Thick Fat or Ice Body | 530 |
 | 366 | [Clamperl](366-clamperl.md) | Water | Shell Armor | 345 |
-| 367 | [Huntail](367-huntail.md) | Water | Swift Swim | 485 |
+| 367 | [Huntail](367-huntail.md) | Water | Swift Swim or Water Veil | 485 |
 | 368 | [Gorebyss](368-gorebyss.md) | Water | Swift Swim | 485 |
 | 369 | [Relicanth](369-relicanth.md) | Water / Rock | Swift Swim or Rock Head | 485 |
 | 370 | [Luvdisc](370-luvdisc.md) | Water | Swift Swim | 330 |
-| 371 | [Bagon](371-bagon.md) | Dragon | Rock Head | 300 |
+| 371 | [Bagon](371-bagon.md) | Dragon | Rock Head or Sheer Force | 300 |
 | 372 | [Shelgon](372-shelgon.md) | Dragon | Rock Head | 420 |
-| 373 | [Salamence](373-salamence.md) | Dragon / Flying | Intimidate | 600 |
+| 373 | [Salamence](373-salamence.md) | Dragon / Flying | Intimidate or Moxie | 600 |
 | 374 | [Beldum](374-beldum.md) | Steel / Psychic | Clear Body | 300 |
 | 375 | [Metang](375-metang.md) | Steel / Psychic | Clear Body | 420 |
 | 376 | [Metagross](376-metagross.md) | Steel / Psychic | Clear Body | 600 |
-| 377 | [Regirock](377-regirock.md) | Rock | Clear Body | 580 |
-| 378 | [Regice](378-regice.md) | Ice | Clear Body | 580 |
+| 377 | [Regirock](377-regirock.md) | Rock | Clear Body or Sturdy | 580 |
+| 378 | [Regice](378-regice.md) | Ice | Clear Body or Ice Body | 580 |
 | 379 | [Registeel](379-registeel.md) | Steel | Clear Body | 580 |
 | 380 | [Latias](380-latias.md) | Dragon / Psychic | Levitate | 600 |
 | 381 | [Latios](381-latios.md) | Dragon / Psychic | Levitate | 600 |

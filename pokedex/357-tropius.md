@@ -6,7 +6,7 @@
 |---|---|
 | Type | Grass / Dragon |
 | Ability 1 | Chlorophyll |
-| Ability 2 | — |
+| Ability 2 | Solar Power |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Monster / Grass |
@@ -50,6 +50,7 @@ Not found in the wild in FireRed.
 
 | TM | Move | Type | Category | Power | Accuracy |
 |---|---|---|---|---|---|
+| TM02 | Dragon Claw | Dragon | Physical | 80 | 100 |
 | TM04 | Calm Mind | Psychic | Status | — | — |
 | TM05 | Roar | Normal | Status | — | 100 |
 | TM06 | Toxic | Poison | Status | — | 85 |
@@ -105,6 +106,7 @@ Not found in the wild in FireRed.
 ## Changed from FireRed
 
 - **Type:** Grass / Flying → Grass / Dragon
+- **Abilities:** Chlorophyll → Chlorophyll or Solar Power
 - **Level-up moves:** rebuilt; added Dragonbreath, Air Slash, Dragon Pulse
-- **TMs and HMs:** added TM04 Calm Mind, TM18 Rain Dance, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **TMs and HMs:** added TM02 Dragon Claw, TM04 Calm Mind, TM18 Rain Dance, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb, Tailwind

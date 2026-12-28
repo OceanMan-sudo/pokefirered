@@ -6,7 +6,7 @@
 |---|---|
 | Type | Bug |
 | Ability 1 | Oblivious |
-| Ability 2 | — |
+| Ability 2 | Tinted Lens |
 | Wild held item | — |
 | Gender | Female only |
 | Egg groups | Bug / Human Like |
@@ -112,6 +112,7 @@ Does not evolve.
 ## Changed from FireRed
 
 - **Stats:** Def 55 → 75, SpD 75 → 85 (total 400 → 430)
+- **Abilities:** Oblivious → Oblivious or Tinted Lens
 - **Level-up moves:** rebuilt; added Signal Beam, Bug Buzz
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Ice Punch, Tailwind, Thunderpunch, Trick; removed Thunder Wave

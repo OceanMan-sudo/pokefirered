@@ -6,7 +6,7 @@
 |---|---|
 | Type | Ice |
 | Ability 1 | Inner Focus |
-| Ability 2 | — |
+| Ability 2 | Ice Body |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Fairy / Mineral |
@@ -94,5 +94,6 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Inner Focus → Inner Focus or Ice Body
 - **TMs and HMs:** added TM15 Fae Voice; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

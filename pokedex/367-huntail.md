@@ -6,7 +6,7 @@
 |---|---|
 | Type | Water |
 | Ability 1 | Swift Swim |
-| Ability 2 | — |
+| Ability 2 | Water Veil |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Water 1 |
@@ -79,6 +79,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Swift Swim → Swift Swim or Water Veil
 - **Level-up moves:** rebuilt; added Waterfall
 - **TMs and HMs:** removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Icy Wind

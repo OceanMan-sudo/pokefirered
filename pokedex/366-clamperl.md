@@ -89,5 +89,6 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Shell Armor → Shell Armor
 - **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

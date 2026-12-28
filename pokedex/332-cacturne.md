@@ -6,7 +6,7 @@
 |---|---|
 | Type | Grass / Dark |
 | Ability 1 | Sand Veil |
-| Ability 2 | — |
+| Ability 2 | Water Absorb |
 | Wild held item | Poison Barb (rare) |
 | Gender | 50% female |
 | Egg groups | Grass / Human Like |
@@ -106,6 +106,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Sand Veil → Sand Veil or Water Absorb
 - **Level-up moves:** rebuilt; added Seed Bomb, Night Slash
 - **TMs and HMs:** added TM12 Taunt, TM15 Fae Voice, TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM30 Shadow Ball, TM31 Brick Break, TM43 Bulldoze, TM46 Thief, TM49 Dark Pulse; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Focus Blast, Seed Bomb, Superpower, Thunderpunch

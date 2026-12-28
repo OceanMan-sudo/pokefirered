@@ -6,7 +6,7 @@
 |---|---|
 | Type | Water / Flying |
 | Ability 1 | Keen Eye |
-| Ability 2 | — |
+| Ability 2 | Drizzle |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Water 1 / Flying |
@@ -101,6 +101,7 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Stats:** SpA 85 → 95 (total 430 → 440)
+- **Abilities:** Keen Eye → Keen Eye or Drizzle
 - **Level-up moves:** rebuilt; added Water Pulse, Air Cutter, Air Slash
 - **TMs and HMs:** added HM07 Waterfall; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Seed Bomb, Tailwind

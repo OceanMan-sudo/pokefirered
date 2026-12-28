@@ -90,6 +90,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Rock Head → Rock Head
 - **Level-up moves:** rebuilt; added Dragon Rage
 - **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Iron Head, Shadow Claw

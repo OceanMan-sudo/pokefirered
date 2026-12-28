@@ -6,7 +6,7 @@
 |---|---|
 | Type | Normal / Flying |
 | Ability 1 | Natural Cure |
-| Ability 2 | — |
+| Ability 2 | Cloud Nine |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Flying / Dragon |
@@ -96,5 +96,6 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Natural Cure → Natural Cure or Cloud Nine
 - **TMs and HMs:** added TM15 Fae Voice, TM41 Dazzle Gleam; removed TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Tailwind

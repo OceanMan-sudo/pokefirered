@@ -6,7 +6,7 @@
 |---|---|
 | Type | Dragon / Flying |
 | Ability 1 | Intimidate |
-| Ability 2 | — |
+| Ability 2 | Moxie |
 | Wild held item | Dragon Scale (rare) |
 | Gender | 50% female |
 | Egg groups | Dragon |
@@ -98,6 +98,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Intimidate → Intimidate or Moxie
 - **Level-up moves:** rebuilt; added Dragon Rage, Outrage
 - **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Iron Head, Shadow Claw, Tailwind

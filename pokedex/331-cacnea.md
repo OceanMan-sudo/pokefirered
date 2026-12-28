@@ -6,7 +6,7 @@
 |---|---|
 | Type | Grass |
 | Ability 1 | Sand Veil |
-| Ability 2 | — |
+| Ability 2 | Water Absorb |
 | Wild held item | Poison Barb (rare) |
 | Gender | 50% female |
 | Egg groups | Grass / Human Like |
@@ -110,5 +110,6 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Sand Veil → Sand Veil or Water Absorb
 - **TMs and HMs:** added TM15 Fae Voice, TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM31 Brick Break, TM43 Bulldoze, TM46 Thief, TM49 Dark Pulse; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Seed Bomb, Thunderpunch

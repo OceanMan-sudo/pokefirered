@@ -6,7 +6,7 @@
 |---|---|
 | Type | Ice |
 | Ability 1 | Clear Body |
-| Ability 2 | — |
+| Ability 2 | Ice Body |
 | Wild held item | — |
 | Gender | Genderless |
 | Egg groups | Undiscovered |
@@ -96,6 +96,7 @@ None.
 
 ## Changed from FireRed
 
+- **Abilities:** Clear Body → Clear Body or Ice Body
 - **Level-up moves:** rebuilt; added Ice Beam
 - **TMs and HMs:** added TM20 Thunder Wave, TM39 Rock Tomb, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Focus Blast, Ice Punch, Icy Wind, Iron Head, Superpower, Thunderpunch; removed Thunder Wave

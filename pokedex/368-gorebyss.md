@@ -80,6 +80,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Swift Swim → Swift Swim
 - **Level-up moves:** rebuilt; added Drain Kiss
 - **TMs and HMs:** removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

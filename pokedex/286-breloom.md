@@ -6,7 +6,7 @@
 |---|---|
 | Type | Grass / Fighting |
 | Ability 1 | Effect Spore |
-| Ability 2 | — |
+| Ability 2 | Technician |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Fairy / Grass |
@@ -105,6 +105,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Effect Spore → Effect Spore or Technician
 - **Level-up moves:** rebuilt; added Seed Bomb, Drain Punch
 - **TMs and HMs:** added TM15 Fae Voice, TM18 Rain Dance, TM21 Poison Jab, TM28 Dig, TM39 Rock Tomb, TM40 Aerial Ace, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM49 Snatch
 - **Tutor moves:** added Focus Blast, Seed Bomb, Superpower, Thunderpunch

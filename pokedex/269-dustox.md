@@ -6,7 +6,7 @@
 |---|---|
 | Type | Bug / Poison |
 | Ability 1 | Shield Dust |
-| Ability 2 | — |
+| Ability 2 | Compoundeyes |
 | Wild held item | Silverpowder (rare) |
 | Gender | 50% female |
 | Egg groups | Bug |
@@ -85,5 +85,6 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Shield Dust → Shield Dust or Compoundeyes
 - **Level-up moves:** rebuilt; added Sludge, Sludge Bomb, Quiver Dance
 - **TMs and HMs:** removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract

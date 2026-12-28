@@ -6,7 +6,7 @@
 |---|---|
 | Type | Fire / Ground |
 | Ability 1 | Oblivious |
-| Ability 2 | — |
+| Ability 2 | Own Tempo |
 | Wild held item | Rawst Berry (always) |
 | Gender | 50% female |
 | Egg groups | Field |
@@ -111,6 +111,7 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Oblivious → Oblivious or Own Tempo
 - **Level-up moves:** rebuilt; added Scorch Sand
 - **TMs and HMs:** added TM05 Roar, TM18 Rain Dance, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Earth Power, Iron Head, Scorch Sand

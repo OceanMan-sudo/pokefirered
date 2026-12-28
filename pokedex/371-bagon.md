@@ -6,7 +6,7 @@
 |---|---|
 | Type | Dragon |
 | Ability 1 | Rock Head |
-| Ability 2 | — |
+| Ability 2 | Sheer Force |
 | Wild held item | Dragon Scale (rare) |
 | Gender | 50% female |
 | Egg groups | Dragon |
@@ -99,6 +99,7 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Rock Head → Rock Head or Sheer Force
 - **Level-up moves:** rebuilt; added Dragon Rage
 - **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Iron Head, Shadow Claw

@@ -6,7 +6,7 @@
 |---|---|
 | Type | Rock |
 | Ability 1 | Clear Body |
-| Ability 2 | — |
+| Ability 2 | Sturdy |
 | Wild held item | — |
 | Gender | Genderless |
 | Egg groups | Undiscovered |
@@ -97,6 +97,7 @@ None.
 
 ## Changed from FireRed
 
+- **Abilities:** Clear Body → Clear Body or Sturdy
 - **Level-up moves:** rebuilt; added Rock Slide
 - **TMs and HMs:** added TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Earth Power, Fire Punch, Focus Blast, Ice Punch, Iron Head, Power Gem, Superpower, Thunderpunch; removed Thunder Wave

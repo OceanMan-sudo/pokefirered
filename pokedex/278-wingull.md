@@ -6,7 +6,7 @@
 |---|---|
 | Type | Water / Flying |
 | Ability 1 | Keen Eye |
-| Ability 2 | — |
+| Ability 2 | Rain Dish |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Water 1 / Flying |
@@ -100,6 +100,7 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Keen Eye → Keen Eye or Rain Dish
 - **Level-up moves:** rebuilt; added Water Pulse, Air Cutter, Air Slash
 - **TMs and HMs:** added HM03 Surf, HM07 Waterfall; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Tailwind

@@ -6,7 +6,7 @@
 |---|---|
 | Type | Fire / Fighting |
 | Ability 1 | Blaze |
-| Ability 2 | — |
+| Ability 2 | Speed Boost |
 | Wild held item | — |
 | Gender | 12.5% female |
 | Egg groups | Field |
@@ -101,7 +101,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
-- **Abilities:** Blaze → Blaze
+- **Abilities:** Blaze → Blaze or Speed Boost
 - **Level-up moves:** rebuilt; added Flame Wheel
 - **TMs and HMs:** added TM21 Poison Jab, TM45 Will-O-Wisp, TM46 Thief; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch

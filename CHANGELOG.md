@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **HOENN second abilities (28 December, owner):** 37 HOENN POKéMON that had only one ability got their official second one from the newer games, where this game has it (table under "Pokémon abilities"). **MEGANIUM is GRASS/FAIRY** and learns TM15 FAE VOICE and TM41 DAZZLE GLEAM; TROPIUS (already GRASS/DRAGON) learns TM02 DRAGON CLAW. Full game built; not played.
 - **Seven Island, first round (28 December, owner, [notes](docs/owner_notes/2026-12-28_seven_island.md)):** HOENN teams (52-54) and rematches 4 levels higher for 14 trainers, four outside the canyon removed; HOENN grass, ROCK SMASH, surfing and fishing tables (UNOWN unchanged); the old SWORDS DANCE tutor teaches SUPERPOWER (61 learners, also in the prize room afterwards).
 - **ROCKET WAREHOUSE (28 December, owner, [notes](docs/owner_notes/2026-12-28_rocket_warehouse.md)):** Emerald's Aqua and Magma hideout music, then Five Island's once the Rockets leave; HOENN teams (57-61) for the three grunts, both ADMINS and GIDEON; a PEARL became a MAX REVIVE. Afterwards OFFICER JENNY and three officers take over, and stairs in ADMIN 2's room lead to REGISTEEL Lv 60 behind a spin tile puzzle. Scene, stairs, puzzle and REGISTEEL played in an emulator. *Tested and working (owner, 28 December).*
 - **SEVII ISLANDS BERRY HOUSE (28 December, owner, [notes](docs/owner_notes/2026-12-27_six_island.md)):** in Six Island's town (moved there from the WATER PATH after his test), selling the 18 type damage reduction berries, with ROSELIA beside the lady and two customers; the old man and the 67-inch man share the WATER PATH house. Played in an emulator. *Tested and working (owner, 28 December).*
@@ -719,13 +720,14 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Sceptile | Grass | Grass/Dragon |
 | Ralts | Psychic | Psychic/Fairy |
 | Kirlia | Psychic | Psychic/Fairy |
+| Meganium | Grass | Grass/Fairy (28 December) |
 | Gardevoir | Psychic | Psychic/Fairy |
 | Azurill | Normal | Normal/Fairy |
 | Mawile | Steel | Steel/Fairy |
 | Tropius | Grass/Flying | Grass/Dragon |
 
 ### Pokémon abilities
-138 Pokémon. Caterpie, Weedle, Metapod, Kakuna, Mankey, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
+175 Pokémon. Cascoon, Masquerain, Shroomish, Clamperl, Gorebyss, Shelgon, Caterpie, Weedle, Metapod, Kakuna, Mankey, Shellder, Dratini and Dragonair also have their one ability entered in both slots (nothing changes for them), so that a wild one can evolve into either of Butterfree's, Beedrill's, Primeape's, Machamp's, Cloyster's or Dragonite's abilities.
 
 | Pokémon | Original | Now |
 |---|---|---|
@@ -862,6 +864,43 @@ Apart from the TM/HM compatibility and egg move updates, the Claude-assisted cha
 | Swampert | Torrent | Torrent/Damp |
 | Mightyena | Intimidate | Intimidate/Moxie |
 | Beautifly | Swarm | Swarm/Tinted Lens |
+| Dustox | Shield Dust | Shield Dust/Compound Eyes |
+| Torchic | Blaze | Blaze/Speed Boost |
+| Combusken | Blaze | Blaze/Speed Boost |
+| Mudkip | Torrent | Torrent/Damp |
+| Marshtomp | Torrent | Torrent/Damp |
+| Wingull | Keen Eye | Keen Eye/Rain Dish |
+| Pelipper | Keen Eye | Keen Eye/Drizzle |
+| Surskit | Swift Swim | Swift Swim/Rain Dish |
+| Breloom | Effect Spore | Effect Spore/Technician |
+| Plusle | Plus | Plus/Lightning Rod |
+| Minun | Minus | Minus/Volt Absorb |
+| Illumise | Oblivious | Oblivious/Tinted Lens |
+| Carvanha | Rough Skin | Rough Skin/Speed Boost |
+| Sharpedo | Rough Skin | Rough Skin/Speed Boost |
+| Numel | Oblivious | Oblivious/Own Tempo |
+| Camerupt | Magma Armor | Magma Armor/Solid Rock |
+| Torkoal | White Smoke | White Smoke/Drought |
+| Cacnea | Sand Veil | Sand Veil/Water Absorb |
+| Cacturne | Sand Veil | Sand Veil/Water Absorb |
+| Swablu | Natural Cure | Natural Cure/Cloud Nine |
+| Altaria | Natural Cure | Natural Cure/Cloud Nine |
+| Anorith | Battle Armor | Battle Armor/Swift Swim |
+| Armaldo | Battle Armor | Battle Armor/Swift Swim |
+| Feebas | Swift Swim | Swift Swim/Oblivious |
+| Milotic | Marvel Scale | Marvel Scale/Cute Charm |
+| Tropius | Chlorophyll | Chlorophyll/Solar Power |
+| Absol | Pressure | Pressure/Super Luck |
+| Snorunt | Inner Focus | Inner Focus/Ice Body |
+| Glalie | Inner Focus | Inner Focus/Ice Body |
+| Spheal | Thick Fat | Thick Fat/Ice Body |
+| Sealeo | Thick Fat | Thick Fat/Ice Body |
+| Walrein | Thick Fat | Thick Fat/Ice Body |
+| Huntail | Swift Swim | Swift Swim/Water Veil |
+| Bagon | Rock Head | Rock Head/Sheer Force |
+| Salamence | Intimidate | Intimidate/Moxie |
+| Regirock | Clear Body | Clear Body/Sturdy |
+| Regice | Clear Body | Clear Body/Ice Body |
 
 ### Pokémon base stats
 41 Pokémon.

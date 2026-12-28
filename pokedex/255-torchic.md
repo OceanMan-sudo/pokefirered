@@ -6,7 +6,7 @@
 |---|---|
 | Type | Fire |
 | Ability 1 | Blaze |
-| Ability 2 | — |
+| Ability 2 | Speed Boost |
 | Wild held item | — |
 | Gender | 12.5% female |
 | Egg groups | Field |
@@ -104,6 +104,6 @@
 
 ## Changed from FireRed
 
-- **Abilities:** Blaze → Blaze
+- **Abilities:** Blaze → Blaze or Speed Boost
 - **TMs and HMs:** added TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Shadow Claw

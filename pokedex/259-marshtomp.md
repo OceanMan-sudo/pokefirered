@@ -6,7 +6,7 @@
 |---|---|
 | Type | Water / Ground |
 | Ability 1 | Torrent |
-| Ability 2 | — |
+| Ability 2 | Damp |
 | Wild held item | — |
 | Gender | 12.5% female |
 | Egg groups | Monster / Water 1 |
@@ -102,7 +102,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
-- **Abilities:** Torrent → Torrent
+- **Abilities:** Torrent → Torrent or Damp
 - **Level-up moves:** rebuilt
 - **TMs and HMs:** added TM01 Focus Punch, TM05 Roar, TM31 Brick Break, TM43 Bulldoze; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Earth Power, Ice Punch, Icy Wind, Superpower

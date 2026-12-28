@@ -6,7 +6,7 @@
 |---|---|
 | Type | Water |
 | Ability 1 | Swift Swim |
-| Ability 2 | — |
+| Ability 2 | Oblivious |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Water 1 / Dragon |
@@ -87,5 +87,6 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Swift Swim → Swift Swim or Oblivious
 - **TMs and HMs:** added TM16 Light Screen, TM23 Iron Tail; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

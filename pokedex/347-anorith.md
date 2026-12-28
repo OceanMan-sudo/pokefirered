@@ -6,7 +6,7 @@
 |---|---|
 | Type | Rock / Bug |
 | Ability 1 | Battle Armor |
-| Ability 2 | — |
+| Ability 2 | Swift Swim |
 | Wild held item | — |
 | Gender | 12.5% female |
 | Egg groups | Water 3 |
@@ -95,6 +95,7 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Battle Armor → Battle Armor or Swift Swim
 - **Level-up moves:** rebuilt; added Rock Tomb, X Scissor
 - **TMs and HMs:** added TM48 X Scissor; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Earth Power

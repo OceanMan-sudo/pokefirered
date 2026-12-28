@@ -6,7 +6,7 @@
 |---|---|
 | Type | Fire / Ground |
 | Ability 1 | Magma Armor |
-| Ability 2 | — |
+| Ability 2 | Solid Rock |
 | Wild held item | Rawst Berry (always) |
 | Gender | 50% female |
 | Egg groups | Field |
@@ -101,6 +101,7 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
+- **Abilities:** Magma Armor → Magma Armor or Solid Rock
 - **Level-up moves:** rebuilt; added Scorch Sand, Flamethrower
 - **TMs and HMs:** added TM18 Rain Dance, TM22 Solarbeam, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Earth Power, Iron Head, Scorch Sand

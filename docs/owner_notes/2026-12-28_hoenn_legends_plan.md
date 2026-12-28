@@ -1,6 +1,6 @@
 # BRENDAN and MAY, then GROUDON, KYOGRE and RAYQUAZA (plan, 28 December 2026)
 
-Status: **being planned. Nothing built.** The owner gave BRENDAN's and MAY's teams 28 December; moves, items and abilities below are Claude's draft, not approved. Legend levels and battles are settled after these two.
+Status: **being planned. Nothing built.** The owner gave BRENDAN's and MAY's teams 28 December; moves, items and abilities below are Claude's, approved the same day. Legend levels and battles are settled after these two.
 
 ## Owner's idea (28 December)
 1. Return the RUBY and SAPPHIRE to CELIO. He then says BIRCH is looking for the player on Four Island.
@@ -9,14 +9,15 @@ Status: **being planned. Nothing built.** The owner gave BRENDAN's and MAY's tea
 4. Open: where BRENDAN and MAY stand (other islands are fine; he suggested ALTERING CAVE, which is empty); where GROUDON and KYOGRE go (he suggested rooms opening deep in MT. EMBER and somewhere else); RAYQUAZA perhaps at SKY PILLAR, sailed to after catching GROUDON and KYOGRE, with parts rebuilt from Emerald's data.
 
 ## Claude's suggestions (not approved)
-- **MAY** in SEVAULT CANYON, **BRENDAN** at the TANOBY RUINS. Each opens one legend: BRENDAN GROUDON, MAY KYOGRE.
+- **Places (his question, 28 December):** the TANOBY RUINS are only reached through SEVAULT CANYON, so MAY would come before BRENDAN. New suggestion: BRENDAN on the beach north of town (TRAINER TOWER map, about (51, 31), no SURF needed), MAY in SEVAULT CANYON to the south: opposite sides, any order. Not decided.
+- First idea: **MAY** in SEVAULT CANYON, **BRENDAN** at the TANOBY RUINS. Each opens one legend: BRENDAN GROUDON, MAY KYOGRE.
 - **Starters:** BRENDAN has the one that beats the player's BIRCH starter, MAY the remaining one, so all three families are obtained (`VAR_BIRCH_STARTER`). BIRCH must give his starter before he sends the player to them.
 - **GROUDON:** the altar room where the RUBY was (`MtEmber_RubyPath_B5F`); a way down opens to a new lava chamber in MT. EMBER's own tiles.
 - **KYOGRE:** ALTERING CAVE; its raised, empty east platform (22-30, 9-14) gets a way down to a flooded chamber. Its changing wild HOENN POKeMON stay.
 - **RAYQUAZA:** SKY PILLAR, by ferry once both are caught: island, one or two floors, summit.
 - **Levels:** GROUDON and KYOGRE 65, RAYQUAZA 70 (the REGIS are 60, DEOXYS 70); boss fights that return after each Hall of Fame until caught, like the others.
 
-## BRENDAN's and MAY's teams (species and levels: owner, 28 December; the rest: Claude's draft)
+## BRENDAN's and MAY's teams (species and levels: owner, 28 December; the rest: Claude's, approved)
 Six each: the FIRE, WATER or GRASS one of the starter's own type stays home. BRENDAN's starter is the one strong against the player's, MAY's the one weak against it. "These guys can be challenging since this is postgame."
 
 | BRENDAN | Item | Ability | Moves |
@@ -24,8 +25,8 @@ Six each: the FIRE, WATER or GRASS one of the starter's own type stays home. BRE
 | SWELLOW 63 | FLAME ORB | GUTS | FACADE, BRAVE BIRD, STEEL WING, QUICK ATTACK |
 | SLAKING 64 | LEFTOVERS | TRUANT | GIGA IMPACT, EARTHQUAKE, SHADOW CLAW, SLACK OFF |
 | FLYGON 64 | LIFE ORB | LEVITATE | DRAGON CLAW, EARTHQUAKE, FIRE PUNCH, ROCK SLIDE |
-| CAMERUPT 62 | QUICK CLAW | MAGMA ARMOR | ERUPTION, FLAMETHROWER, EARTH POWER, WILL-O-WISP |
-| BRELOOM 62 | FOCUS SASH | EFFECT SPORE | SWORDS DANCE, SEED BOMB, DRAIN PUNCH, MACH PUNCH |
+| CAMERUPT 62 | QUICK CLAW | SOLID ROCK | ERUPTION, FLAMETHROWER, EARTH POWER, WILL-O-WISP |
+| BRELOOM 62 | FOCUS SASH | TECHNICIAN | SWORDS DANCE, SEED BOMB, DRAIN PUNCH, MACH PUNCH |
 | WAILORD 62 | MYSTIC WATER | WATER VEIL | WATER SPOUT, SURF, ICE BEAM, AMNESIA |
 
 | MAY | Item | Ability | Moves |
@@ -44,7 +45,7 @@ Six each: the FIRE, WATER or GRASS one of the starter's own type stays home. BRE
 | SWAMPERT | SITRUS BERRY | TORRENT | WATERFALL, EARTHQUAKE, ICE PUNCH, ROCK SLIDE |
 
 - All moves checked against the hack's own learnsets. No Bag items, like STEVEN (67-70).
-- Offered: new second abilities, SOLID ROCK for CAMERUPT and TECHNICIAN for BRELOOM (their official ones; they would also apply to the player's).
+- **Teams, moves and items approved (owner, 28 December).** CAMERUPT and BRELOOM got SOLID ROCK and TECHNICIAN as second abilities the same day, for the player too.
 
 ## Checked (28 December)
 - CELIO's scene variable is 7 once the SAPPHIRE is delivered, so his new line also works on a save that is already past it.

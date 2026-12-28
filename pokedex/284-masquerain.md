@@ -92,6 +92,7 @@ See the first stage of its family.
 ## Changed from FireRed
 
 - **Stats:** SpA 80 → 100, Spe 60 → 80 (total 414 → 454)
+- **Abilities:** Intimidate → Intimidate
 - **Level-up moves:** rebuilt; added Signal Beam, Air Cutter, Air Slash, Bug Buzz, Quiver Dance
 - **TMs and HMs:** added HM03 Surf, HM07 Waterfall; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind, Tailwind

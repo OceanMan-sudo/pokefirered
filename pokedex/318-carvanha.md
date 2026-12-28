@@ -6,7 +6,7 @@
 |---|---|
 | Type | Water / Dark |
 | Ability 1 | Rough Skin |
-| Ability 2 | — |
+| Ability 2 | Speed Boost |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Water 2 |
@@ -100,6 +100,7 @@
 
 ## Changed from FireRed
 
+- **Abilities:** Rough Skin → Rough Skin or Speed Boost
 - **Level-up moves:** rebuilt; added Aqua Jet
 - **TMs and HMs:** added TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Icy Wind

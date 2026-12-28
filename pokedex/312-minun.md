@@ -6,7 +6,7 @@
 |---|---|
 | Type | Electric |
 | Ability 1 | Minus |
-| Ability 2 | — |
+| Ability 2 | Volt Absorb |
 | Wild held item | — |
 | Gender | 50% female |
 | Egg groups | Fairy |
@@ -97,6 +97,7 @@ Does not evolve.
 
 ## Changed from FireRed
 
+- **Abilities:** Minus → Minus or Volt Absorb
 - **Level-up moves:** rebuilt; added Shock Wave, Thunderbolt
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Thunderpunch, Wild Charge; removed Thunder Wave
