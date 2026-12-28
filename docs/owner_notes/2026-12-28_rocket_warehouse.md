@@ -1,6 +1,6 @@
 # ROCKET WAREHOUSE, Five Island (started 28 December 2026)
 
-Status: **all built 28 December, waiting for the owner's test:** teams, one item, the police afterwards, REGISTEEL. Played in an emulator except most trainer battles. Six trainers, all FireRed's. Both passwords come from Mt. Ember and the DOTTED HOLE. GIDEON holds the SAPPHIRE; beating ADMIN 2 clears the Rockets from Islands 5 and 6.
+Status: **finished: tested by the owner 28 December, his five fixes included ("tested and works, looks good").** teams, one item, the police afterwards, REGISTEEL. Played in an emulator except most trainer battles. Six trainers, all FireRed's. Both passwords come from Mt. Ember and the DOTTED HOLE. GIDEON holds the SAPPHIRE; beating ADMIN 2 clears the Rockets from Islands 5 and 6.
 
 ## Fixes after his first test (owner, 28 December)
 - **Music:** the WAREHOUSE plays Emerald's Team Aqua and Magma hideout song (`MUS_RSE_AQUA_MAGMA_HIDEOUT`, 357; `voicegroup196`, drums `voicegroup197`). Once the Rockets are gone it plays Five Island's town music (`GetLocationMusic`, `src/overworld.c`), from the next visit or the next battle. REGISTEEL's room keeps its own song.

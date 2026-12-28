@@ -1,6 +1,6 @@
 # BRENDAN and MAY, then GROUDON, KYOGRE and RAYQUAZA (plan, 28 December 2026)
 
-Status: **being planned. Nothing built.** The owner drafts BRENDAN's and MAY's teams.
+Status: **being planned. Nothing built.** The owner gave BRENDAN's and MAY's teams 28 December; moves, items and abilities below are Claude's draft, not approved. Legend levels and battles are settled after these two.
 
 ## Owner's idea (28 December)
 1. Return the RUBY and SAPPHIRE to CELIO. He then says BIRCH is looking for the player on Four Island.
@@ -15,6 +15,36 @@ Status: **being planned. Nothing built.** The owner drafts BRENDAN's and MAY's t
 - **KYOGRE:** ALTERING CAVE; its raised, empty east platform (22-30, 9-14) gets a way down to a flooded chamber. Its changing wild HOENN POKeMON stay.
 - **RAYQUAZA:** SKY PILLAR, by ferry once both are caught: island, one or two floors, summit.
 - **Levels:** GROUDON and KYOGRE 65, RAYQUAZA 70 (the REGIS are 60, DEOXYS 70); boss fights that return after each Hall of Fame until caught, like the others.
+
+## BRENDAN's and MAY's teams (species and levels: owner, 28 December; the rest: Claude's draft)
+Six each: the FIRE, WATER or GRASS one of the starter's own type stays home. BRENDAN's starter is the one strong against the player's, MAY's the one weak against it. "These guys can be challenging since this is postgame."
+
+| BRENDAN | Item | Ability | Moves |
+|---|---|---|---|
+| SWELLOW 63 | FLAME ORB | GUTS | FACADE, BRAVE BIRD, STEEL WING, QUICK ATTACK |
+| SLAKING 64 | LEFTOVERS | TRUANT | GIGA IMPACT, EARTHQUAKE, SHADOW CLAW, SLACK OFF |
+| FLYGON 64 | LIFE ORB | LEVITATE | DRAGON CLAW, EARTHQUAKE, FIRE PUNCH, ROCK SLIDE |
+| CAMERUPT 62 | QUICK CLAW | MAGMA ARMOR | ERUPTION, FLAMETHROWER, EARTH POWER, WILL-O-WISP |
+| BRELOOM 62 | FOCUS SASH | EFFECT SPORE | SWORDS DANCE, SEED BOMB, DRAIN PUNCH, MACH PUNCH |
+| WAILORD 62 | MYSTIC WATER | WATER VEIL | WATER SPOUT, SURF, ICE BEAM, AMNESIA |
+
+| MAY | Item | Ability | Moves |
+|---|---|---|---|
+| BEAUTIFLY 63 | FOCUS SASH | TINTED LENS | QUIVER DANCE, BUG BUZZ, GIGA DRAIN, PSYCHIC |
+| SNORLAX 64 | LEFTOVERS | THICK FAT | BODY SLAM, EARTHQUAKE, CRUNCH, YAWN |
+| ALTARIA 64 | LUM BERRY | NATURAL CURE | DRAGON DANCE, DRAGON CLAW, EARTHQUAKE, AERIAL ACE |
+| ROSELIA 62 | LIFE ORB | POISON POINT | GIGA DRAIN, SLUDGE BOMB, SHADOW BALL, STUN SPORE |
+| TORKOAL 62 | ROCKY HELMET | WHITE SMOKE | FLAMETHROWER, EARTH POWER, WILL-O-WISP, IRON DEFENSE |
+| MILOTIC 62 | FLAME ORB | MARVEL SCALE | SURF, ICE BEAM, FAE VOICE, RECOVER |
+
+| Starter 65 | Item | Ability | Moves |
+|---|---|---|---|
+| SCEPTILE | SITRUS BERRY | OVERGROW | LEAF STORM, GIGA DRAIN, DRAGON PULSE, FOCUS BLAST |
+| BLAZIKEN | SITRUS BERRY | SPEED BOOST | FLARE BLITZ, SKY UPPERCUT, ROCK SLIDE, SWORDS DANCE |
+| SWAMPERT | SITRUS BERRY | TORRENT | WATERFALL, EARTHQUAKE, ICE PUNCH, ROCK SLIDE |
+
+- All moves checked against the hack's own learnsets. No Bag items, like STEVEN (67-70).
+- Offered: new second abilities, SOLID ROCK for CAMERUPT and TECHNICIAN for BRELOOM (their official ones; they would also apply to the player's).
 
 ## Checked (28 December)
 - CELIO's scene variable is 7 once the SAPPHIRE is delivered, so his new line also works on a save that is already past it.
