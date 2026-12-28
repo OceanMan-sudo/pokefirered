@@ -72,6 +72,8 @@ Status: **all quests built, tested and working (owner, 27 December).** He is rew
 - Fixed on the way: a transformed DITTO or MEW was judged by the species it copied.
 - As in the original game's rules: BEAT UP uses the target's base DEFENSE and ignores all items; confusion self-hits do count the holder's item.
 
+- **New lines in (27 December):** the owner rewrote the old woman, little boy, balding man and CHEF's assistant (all three stages each, put in word for word, seen in an emulator). Each PAINTER's request now ends "Help all three of us PAINTERS, and we'll have a special gift for you!" (Claude's line, at his request). SEBASTIAN, WENDELL and MASAO keep their lines unless he sends new ones.
+
 ## Open questions
 - Wild tables (45-50, like Ruby Path) and trainer teams: who drafts them?
 - The emptied WAREHOUSE's new use (later).

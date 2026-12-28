@@ -92,23 +92,31 @@ FiveIsland_ResortGorgeous_Text_SelphysHouse::
     .string "SELPHY'S HOUSE$"
 
 FiveIsland_ResortGorgeous_Text_BaldingManLost::
-    .string "I proposed to my wife in LOST CAVE.\p"
-    .string "We got lost for six hours. She\n"
-    .string "still said yes!\p"
-    .string "But I dropped our photo in there.$"
+    .string "Believe it or not, I proposed to my\n"
+    .string "wife in LOST CAVE!\p"
+    .string "I went back recently to revisit the\n"
+    .string "spot, but I lost an old photograph\l"
+    .string "of us while I was down there.\p"
+    .string "It means a great deal to me.$"
 
 FiveIsland_ResortGorgeous_Text_BaldingManThanks::
+    .string "That's the one!\p"
     .string "Look how young we were!\p"
-    .string "…Who's that standing behind us?$"
+    .string "…Huh? I don't remember anyone\n"
+    .string "standing behind us.$"
 
 FiveIsland_ResortGorgeous_Text_BaldingManLater::
-    .string "I'm so glad to have our photo back!\p"
-    .string "I still can't tell what that thing\n"
-    .string "behind us is, though.$"
+    .string "My wife insists there was nobody\n"
+    .string "else in the cave that day.\p"
+    .string "She's probably right.\p"
+    .string "She's always had a better memory\n"
+    .string "than me.$"
 
 FiveIsland_ResortGorgeous_Text_DaisyWantsColor::
     .string "I need red! Fiery, furious red!\p"
-    .string "Show me a red POKéMON!$"
+    .string "Show me a red POKéMON!\p"
+    .string "Help all three of us PAINTERS, and\n"
+    .string "we'll have a special gift for you!$"
 
 FiveIsland_ResortGorgeous_Text_DaisySawColor::
     .string "YES! THAT red!\p"
@@ -118,7 +126,9 @@ FiveIsland_ResortGorgeous_Text_DaisySawColor::
 FiveIsland_ResortGorgeous_Text_CelinaWantsColor::
     .string "A blank canvas scares me.\p"
     .string "Show me a white POKéMON, so I can\n"
-    .string "make friends with it.$"
+    .string "make friends with it.\p"
+    .string "Help all three of us PAINTERS, and\n"
+    .string "we'll have a special gift for you!$"
 
 FiveIsland_ResortGorgeous_Text_CelinaSawColor::
     .string "So white, and so calm…\p"
@@ -127,7 +137,9 @@ FiveIsland_ResortGorgeous_Text_CelinaSawColor::
 
 FiveIsland_ResortGorgeous_Text_RaynaWantsColor::
     .string "The sea won't hold still.\p"
-    .string "Show me a blue POKéMON that will.$"
+    .string "Show me a blue POKéMON that will.\p"
+    .string "Help all three of us PAINTERS, and\n"
+    .string "we'll have a special gift for you!$"
 
 FiveIsland_ResortGorgeous_Text_RaynaSawColor::
     .string "Blue, and it holds a pose!\p"

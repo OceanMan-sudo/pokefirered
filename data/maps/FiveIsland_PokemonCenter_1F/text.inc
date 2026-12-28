@@ -9,18 +9,23 @@ FiveIsland_PokemonCenter_1F_Text_YoureOnQuestToCatchEveryMon::
     .string "you catch a strong one!$"
 
 FiveIsland_PokemonCenter_1F_Text_AssistantLost::
-    .string "I lost the CHEF's recipe book in\n"
-    .string "LOST CAVE.\p"
-    .string "He's about to cook for someone\n"
-    .string "important!\p"
-    .string "Without it, all he can make is\n"
-    .string "toast.$"
+    .string "I took the CHEF's recipe book with\n"
+    .string "me into LOST CAVE while looking for\l"
+    .string "some rare ingredients.\p"
+    .string "Now I can't find it anywhere!\p"
+    .string "The CHEF is going to have my head!$"
 
 FiveIsland_PokemonCenter_1F_Text_AssistantThanks::
-    .string "You saved dinner!\p"
-    .string "…Someone wrote in it. “Needs salt.”$"
+    .string "The recipe book! You've saved my\n"
+    .string "job!\p"
+    .string "Wait a minute…\p"
+    .string "Someone's been making corrections\n"
+    .string "to the recipes!$"
 
 FiveIsland_PokemonCenter_1F_Text_AssistantLater::
-    .string "We added salt. It's the best thing\n"
-    .string "the CHEF has ever made!\p"
-    .string "We still don't know who wrote that.$"
+    .string "The CHEF tried one of the revised\n"
+    .string "recipes.\p"
+    .string "He says it's the finest dish he's\n"
+    .string "ever prepared!\p"
+    .string "Whoever made those corrections must\n"
+    .string "be quite the cook.$"

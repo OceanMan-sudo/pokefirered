@@ -7,22 +7,26 @@ FiveIsland_House2_Text_MeadowBelongedToFamily::
     .string "those thugs run wild on it!$"
 
 FiveIsland_House2_Text_OldWomanLost::
-    .string "My husband's pocket watch is gone.\p"
-    .string "I only took it into LOST CAVE for a\n"
-    .string "minute!\p"
-    .string "At least, I think it was a minute…\p"
-    .string "Please don't tell him.$"
+    .string "My husband lent me his pocket watch\n"
+    .string "before I went exploring in LOST\l"
+    .string "CAVE.\p"
+    .string "Somewhere along the way, I must\n"
+    .string "have dropped it.\p"
+    .string "Oh, he'll be terribly upset with\n"
+    .string "me…$"
 
 FiveIsland_House2_Text_OldWomanThanks::
-    .string "His watch!\p"
-    .string "…How odd. It's still ticking, and\n"
-    .string "it's right on time.$"
+    .string "Oh, thank goodness!\p"
+    .string "My husband has had this watch for\n"
+    .string "nearly forty years.\p"
+    .string "I don't know how I would've\n"
+    .string "explained losing it to him!$"
 
 FiveIsland_House2_Text_OldWomanLater::
-    .string "My husband is so glad to have his\n"
-    .string "watch back!\p"
-    .string "It does run backward from time to\n"
-    .string "time, but he doesn't mind.$"
+    .string "My husband was delighted to have\n"
+    .string "his watch back.\p"
+    .string "I think I'll leave the exploring to\n"
+    .string "you youngsters from now on!$"
 
 FiveIsland_House2_Text_ThugsClearedOut::
     .string "Those thugs cleared out!\p"

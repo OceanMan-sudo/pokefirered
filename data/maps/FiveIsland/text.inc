@@ -15,20 +15,23 @@ FiveIsland_Text_BeenGettingBusierAroundHere::
     .string "fish lately, either.$"
 
 FiveIsland_Text_LittleBoyLost::
-    .string "I borrowed my big brother's bug net\n"
-    .string "and dropped it in LOST CAVE.\p"
-    .string "He doesn't know yet…$"
+    .string "My big brother lent me his bug net.\p"
+    .string "I thought I'd find some really rare\n"
+    .string "bugs in LOST CAVE, but I got scared\l"
+    .string "and ran out!\p"
+    .string "I left his net behind…$"
 
 FiveIsland_Text_LittleBoyThanks::
-    .string "The net!\p"
-    .string "Did you see a big, round shadow in\n"
-    .string "there? With one red eye?$"
+    .string "You found it!\p"
+    .string "You're really brave, you know that?\p"
+    .string "I could've sworn something was\n"
+    .string "following me in there!$"
 
 FiveIsland_Text_LittleBoyLater::
-    .string "My brother says his net smells like\n"
-    .string "a cave now.\p"
-    .string "I told him that's what adventure\n"
-    .string "smells like!$"
+    .string "My brother says I'm not allowed to\n"
+    .string "borrow his net anymore.\p"
+    .string "Guess I'll have to save up for my\n"
+    .string "own!$"
 
 FiveIsland_Text_MeadowIsMineAgain::
     .string "The creeps are gone!\p"
