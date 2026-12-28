@@ -90,7 +90,8 @@ FiveIsland_RocketWarehouse_Text_Admin2Defeat::
     .string "TEAM ROCKET really has disbanded?$"
 
 FiveIsland_RocketWarehouse_Text_Admin2PostBattle::
-    .string "We will abandon this WAREHOUSE…\p"
+    .string "Leave it! It never obeyed us,\n"
+    .string "and it never will.\p"
     .string "But don't think this is over.\n"
     .string "I won't let this be the end.\p"
     .string "I will find GIOVANNI.\n"
@@ -135,3 +136,44 @@ FiveIsland_RocketWarehouse_Text_GiovannisKidHasRedHair::
     .string "You don't have any reasons for\n"
     .string "bugging me. Leave me alone!$"
 
+FiveIsland_RocketWarehouse_Text_Admin2Abandon::
+    .string "We will abandon this WAREHOUSE…$"
+
+FiveIsland_RocketWarehouse_Text_GuardWhatAboutDownstairs::
+    .string "GRUNT: B-but what about the thing\n"
+    .string "downstairs?!\p"
+    .string "We spent months digging down to it!$"
+
+FiveIsland_RocketWarehouse_Text_StairsGuard::
+    .string "Nobody goes downstairs.\n"
+    .string "ADMIN's orders!$"
+
+FiveIsland_RocketWarehouse_Text_OfficerJenny::
+    .string "{PLAYER}, isn't it?\n"
+    .string "LORELEI told us about you.\p"
+    .string "We'd been searching for this place\n"
+    .string "for months.\p"
+    .string "TEAM ROCKET won't be using it\n"
+    .string "again. Thank you.$"
+
+FiveIsland_RocketWarehouse_Text_OfficerPens::
+    .string "The POKéMON kept in these pens\n"
+    .string "were all stolen.\p"
+    .string "They ran off when the pens opened,\n"
+    .string "but we've found most of them.\p"
+    .string "They're going home to their\n"
+    .string "TRAINERS.$"
+
+FiveIsland_RocketWarehouse_Text_OfficerCrates::
+    .string "Everything in these crates was\n"
+    .string "stolen, too.\p"
+    .string "We have to open every last one and\n"
+    .string "find out who it belongs to.$"
+
+FiveIsland_RocketWarehouse_Text_OfficerStairs::
+    .string "TEAM ROCKET found something under\n"
+    .string "this building and dug down to it.\p"
+    .string "We haven't sent anyone past the\n"
+    .string "bottom of the stairs yet.\p"
+    .string "If you're going down there, take\n"
+    .string "strong POKéMON with you.$"

@@ -12,7 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
-- **ROCKET WAREHOUSE (28 December, owner, [notes](docs/owner_notes/2026-12-28_rocket_warehouse.md)):** HOENN teams (52-56) for the three grunts, both ADMINS and GIDEON; a PEARL became a MAX REVIVE. *Not yet tested by the owner.*
+- **ROCKET WAREHOUSE (28 December, owner, [notes](docs/owner_notes/2026-12-28_rocket_warehouse.md)):** HOENN teams (52-56) for the three grunts, both ADMINS and GIDEON; a PEARL became a MAX REVIVE. Afterwards OFFICER JENNY and three officers take over, and stairs a GRUNT was blocking lead to REGISTEEL Lv 60 behind a spin tile puzzle. Scene, stairs, puzzle and REGISTEEL played in an emulator. *Not yet tested by the owner.*
 - **SEVII ISLANDS BERRY HOUSE (28 December, owner, [notes](docs/owner_notes/2026-12-27_six_island.md)):** in Six Island's town (moved there from the WATER PATH after his test), selling the 18 type damage reduction berries, with ROSELIA beside the lady and two customers; the old man and the 67-inch man share the WATER PATH house. Played in an emulator. *Tested and working (owner, 28 December).*
 - **Six Island rival (27 December, owner, [notes](docs/owner_notes/2026-12-27_six_island.md)):** new lines about HOENN and going home to PALLET. *Tested and working (owner, 28 December).*
 - **Six Island water and ALTERING CAVE (27 December, owner, [notes](docs/owner_notes/2026-12-27_six_island.md)):** HOENN surfing and fishing tables (RELICANTH 5% on the SUPER ROD); ALTERING CAVE holds a different HOENN POKéMON each visit. Cave checked in an emulator. *Tested and working (owner, 28 December).*

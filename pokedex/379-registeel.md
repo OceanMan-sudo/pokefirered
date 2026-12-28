@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Battle: Five Island Rocket Warehouse Registeel Room, level 60
 
 ## Level-up moves
 

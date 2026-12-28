@@ -350,9 +350,9 @@
 #define FLAG_FOUGHT_REGIROCK 0x14C // was FLAG_0x14C: REGIROCK was caught or defeated (27 December 2026)
 #define FLAG_CAUGHT_REGIROCK 0x14D // was FLAG_0x14D: REGIROCK was caught (until then it comes back after each Hall of Fame) (27 December 2026)
 #define FLAG_GOT_LIFE_ORB_FROM_WATER_PATH_HOUSE_1 0x14E // was FLAG_0x14E: the HERACROSS lady gave the LIFE ORB for a HERACROSS of 65 inches or more (27 December 2026)
-#define FLAG_0x14F               0x14F
-#define FLAG_0x150               0x150
-#define FLAG_0x151               0x151
+#define FLAG_HIDE_REGISTEEL 0x14F // was FLAG_0x14F: the REGISTEEL object under the ROCKET WAREHOUSE (28 December 2026)
+#define FLAG_FOUGHT_REGISTEEL 0x150 // was FLAG_0x150: REGISTEEL was caught or defeated (28 December 2026)
+#define FLAG_CAUGHT_REGISTEEL 0x151 // was FLAG_0x151: REGISTEEL was caught (until then it comes back after each Hall of Fame) (28 December 2026)
 #define FLAG_0x152               0x152
 #define FLAG_0x153               0x153
 

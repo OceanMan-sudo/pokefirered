@@ -204,7 +204,9 @@
 
 #define OBJ_EVENT_GFX_ROSELIA 198 // Six Island Berry House
 
-#define NUM_OBJ_EVENT_GFX     199
+#define OBJ_EVENT_GFX_REGISTEEL 199 // under the ROCKET WAREHOUSE
+
+#define NUM_OBJ_EVENT_GFX     200
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

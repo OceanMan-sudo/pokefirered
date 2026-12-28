@@ -1,0 +1,71 @@
+@ REGISTEEL (owner, 28 December 2026): an ordinary catch, no boss battle, with Emerald's Regi battle song.
+@ If the player runs or it faints, it is gone until the next Hall of Fame (data/scripts/hall_of_fame.inc).
+FiveIsland_RocketWarehouse_RegisteelRoom_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, FiveIsland_RocketWarehouse_RegisteelRoom_OnResume
+	map_script MAP_SCRIPT_ON_TRANSITION, FiveIsland_RocketWarehouse_RegisteelRoom_OnTransition
+	.byte 0
+
+FiveIsland_RocketWarehouse_RegisteelRoom_OnResume::
+	call_if_set FLAG_SYS_SPECIAL_WILD_BATTLE, FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_TryRemoveRegisteel
+	end
+
+FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_TryRemoveRegisteel::
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, EventScript_Return
+	removeobject VAR_LAST_TALKED
+	return
+
+FiveIsland_RocketWarehouse_RegisteelRoom_OnTransition::
+	call_if_unset FLAG_FOUGHT_REGISTEEL, FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_ShowRegisteel
+	end
+
+FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_ShowRegisteel::
+	clearflag FLAG_HIDE_REGISTEEL
+	return
+
+FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_Registeel::
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_REGISTEEL, CRY_MODE_ENCOUNTER
+	message FiveIsland_RocketWarehouse_RegisteelRoom_Text_Registeel
+	waitmessage
+	waitmoncry
+	delay 20
+	waitbuttonpress
+	setwildbattle SPECIES_REGISTEEL, 60
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_DefeatedRegisteel
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_RanFromRegisteel
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_RanFromRegisteel
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_CaughtRegisteel
+	release
+	end
+
+FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_DefeatedRegisteel::
+	setflag FLAG_FOUGHT_REGISTEEL
+	goto EventScript_RemoveStaticMon
+	end
+
+FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_RanFromRegisteel::
+	setflag FLAG_FOUGHT_REGISTEEL
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox FiveIsland_RocketWarehouse_RegisteelRoom_Text_RegisteelVanished
+	call EventScript_RestorePrevTextColor
+	release
+	end
+
+FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_CaughtRegisteel::
+	setflag FLAG_FOUGHT_REGISTEEL
+	setflag FLAG_CAUGHT_REGISTEEL
+	release
+	end

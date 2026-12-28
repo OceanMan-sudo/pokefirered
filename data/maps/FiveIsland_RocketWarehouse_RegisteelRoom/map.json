@@ -1,0 +1,44 @@
+{
+  "id": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE_REGISTEEL_ROOM",
+  "name": "FiveIsland_RocketWarehouse_RegisteelRoom",
+  "layout": "LAYOUT_FIVE_ISLAND_ROCKET_WAREHOUSE_REGISTEEL_ROOM",
+  "music": "MUS_RSE_SEALED_CHAMBER",
+  "region_map_section": "MAPSEC_ROCKET_WAREHOUSE",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": true,
+  "allow_running": false,
+  "show_map_name": false,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_INDOOR_2",
+  "connections": null,
+  "object_events": [
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_REGISTEEL",
+      "x": 7,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "FiveIsland_RocketWarehouse_RegisteelRoom_EventScript_Registeel",
+      "flag": "FLAG_HIDE_REGISTEEL"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 11,
+      "y": 2,
+      "elevation": 3,
+      "dest_map": "MAP_FIVE_ISLAND_ROCKET_WAREHOUSE",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

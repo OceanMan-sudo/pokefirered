@@ -3,6 +3,7 @@
 .equ LOCALID_GRUNT3, 2
 .equ LOCALID_ADMIN1, 3
 .equ LOCALID_ADMIN2, 4
+.equ LOCALID_STAIRS_GUARD, 11
 
 .equ PLAYER_X_POS, VAR_0x8004
 .equ PLAYER_Y_POS, VAR_0x8005
@@ -14,7 +15,13 @@ FiveIsland_RocketWarehouse_MapScripts::
 
 FiveIsland_RocketWarehouse_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_FIVE_ISLAND_ROCKET_WAREHOUSE
+	call_if_unset FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, FiveIsland_RocketWarehouse_EventScript_HidePolice
 	end
+
+@ JENNY and three officers are here from the next visit after ADMIN 2 is beaten (28 December 2026)
+FiveIsland_RocketWarehouse_EventScript_HidePolice::
+	setflag FLAG_TEMP_2
+	return
 
 FiveIsland_RocketWarehouse_OnLoad::
 	call_if_defeated TRAINER_TEAM_ROCKET_ADMIN, FiveIsland_RocketWarehouse_EventScript_SetArrowsForReEntry
@@ -85,6 +92,8 @@ FiveIsland_RocketWarehouse_EventScript_Admin2::
 FiveIsland_RocketWarehouse_EventScript_DefeatedAdmin2::
 	getplayerxy PLAYER_X_POS, PLAYER_Y_POS
 	call_if_le PLAYER_X_POS, 24, FiveIsland_RocketWarehouse_EventScript_PlayerFaceAdmin2
+	msgbox FiveIsland_RocketWarehouse_Text_Admin2Abandon
+	msgbox FiveIsland_RocketWarehouse_Text_GuardWhatAboutDownstairs
 	msgbox FiveIsland_RocketWarehouse_Text_Admin2PostBattle
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -92,6 +101,7 @@ FiveIsland_RocketWarehouse_EventScript_DefeatedAdmin2::
 	removeobject LOCALID_GRUNT3
 	removeobject LOCALID_ADMIN2
 	removeobject LOCALID_ADMIN1
+	removeobject LOCALID_STAIRS_GUARD
 	setflag FLAG_HIDE_FIVE_ISLAND_ROCKETS
 	fadescreen FADE_FROM_BLACK
 	setvar VAR_MAP_SCENE_ROCKET_WAREHOUSE, 1
@@ -177,3 +187,23 @@ FiveIsland_RocketWarehouse_Movement_AdminWalkToSwitch::
 	walk_right
 	walk_in_place_faster_up
 	step_end
+
+FiveIsland_RocketWarehouse_EventScript_StairsGuard::
+	msgbox FiveIsland_RocketWarehouse_Text_StairsGuard, MSGBOX_NPC
+	end
+
+FiveIsland_RocketWarehouse_EventScript_OfficerJenny::
+	msgbox FiveIsland_RocketWarehouse_Text_OfficerJenny, MSGBOX_NPC
+	end
+
+FiveIsland_RocketWarehouse_EventScript_OfficerPens::
+	msgbox FiveIsland_RocketWarehouse_Text_OfficerPens, MSGBOX_NPC
+	end
+
+FiveIsland_RocketWarehouse_EventScript_OfficerCrates::
+	msgbox FiveIsland_RocketWarehouse_Text_OfficerCrates, MSGBOX_NPC
+	end
+
+FiveIsland_RocketWarehouse_EventScript_OfficerStairs::
+	msgbox FiveIsland_RocketWarehouse_Text_OfficerStairs, MSGBOX_NPC
+	end

@@ -68,6 +68,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Regice;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dusclops;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Regirock;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Roselia;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Registeel;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Janine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SafariNephew;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Girafarig;
@@ -399,4 +400,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DUSCLOPS]                  = &gObjectEventGraphicsInfo_Dusclops,
     [OBJ_EVENT_GFX_REGIROCK]                  = &gObjectEventGraphicsInfo_Regirock,
     [OBJ_EVENT_GFX_ROSELIA]                  = &gObjectEventGraphicsInfo_Roselia,
+    [OBJ_EVENT_GFX_REGISTEEL]                  = &gObjectEventGraphicsInfo_Registeel,
 };

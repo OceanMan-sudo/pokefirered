@@ -4800,6 +4800,18 @@
       "secondary_tileset": "gTileset_BerryHouse",
       "border_filepath": "data/layouts/SixIsland_BerryHouse/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_BerryHouse/map.bin"
+    },
+    {
+      "id": "LAYOUT_FIVE_ISLAND_ROCKET_WAREHOUSE_REGISTEEL_ROOM",
+      "name": "FiveIsland_RocketWarehouse_RegisteelRoom_Layout",
+      "width": 15,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SilphCo",
+      "border_filepath": "data/layouts/FiveIsland_RocketWarehouse_RegisteelRoom/border.bin",
+      "blockdata_filepath": "data/layouts/FiveIsland_RocketWarehouse_RegisteelRoom/map.bin"
     }
   ]
 }
