@@ -63,7 +63,7 @@ Status: **all quests built, tested and working (owner, 27 December).** The new N
 - **BUG CATCHER WENDELL** (17, 5), `TRAINER_BUG_CATCHER_WENDELL` 73: WURMPLE 50, SILCOON 51, CASCOON 51, BEAUTIFLY 52, DUSTOX 52. Wants to play in the MEADOW.
 - **EXPERT MASAO** (11, 27), `TRAINER_EXPERT_MASAO` 35: SHELGON 54, METANG 55, SLAKING 56. Wants to beat the ROCKETS but can't get in.
 - Species and levels are the owner's; names, moves and lines are Claude's.
-- The town's BUG CATCHER (16, 10) makes the same complaint as WENDELL: offered to change his line.
+- The town's BUG CATCHER (16, 10) makes the same complaint as WENDELL; left alone (owner, 27 December).
 
 ## After the owner's test (27 December)
 - Everything but the EVIOLITE tested by him and working. He finds the new NPCs' dialogue and placement off: **he rewrites the lines and moves them himself in Porymap.** SEBASTIAN inside SELPHY's house must stay at (6, 2): the reward scene walks him from there.
@@ -98,7 +98,7 @@ Checked by reading the teams back out of the built game; not played.
 
 - **Items:** MEADOW MAX POTION is now FULL RESTORE; LOST CAVE Room 10 SILK SCARF is now PP MAX (a ball must stay there: it hides the doorway). The rest is unchanged. SEA and LAX INCENSE are the only two breeding uses (AZURILL, WYNAUT) and are found only here.
 - Later: the ROCKET WAREHOUSE (after Six Island) and its new use.
-- Offered, not answered: the town BUG CATCHER repeats WENDELL's complaint; new line "My friend WENDELL went to the MEADOW to catch bugs. I'm staying here. Those ROCKETS are scary!"
+- **Town BUG CATCHER:** his line stays as it is, even though it repeats WENDELL's complaint (owner, 27 December).
 
 ## CHANNELER and PAINTERS' facing (owner, 27 December; tested)
 - **CHANNELER** in the POKéMON CENTER, on the yellow chair (14, 6): she lost her EVIOLITE in LOST CAVE. Once DUSCLOPS is gone (beaten, caught or run from) she notices the player has it, wonders about the DUSCLOPS and says to keep it; then a last line (`FLAG_CHANNELER_LET_YOU_KEEP_EVIOLITE` 0x14A). After blacking out, or with the EVIOLITE left on the cave floor, she still says it's lost. Lines are Claude's.
