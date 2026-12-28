@@ -22,6 +22,7 @@ Status: **wild grass tables, REGIROCK, the HERACROSS lady's prizes and the old m
 
 ## Drafts waiting for the owner
 ### Trainers, 51-54 (rematches 4 levels higher, as on Five Island)
+**Owner, 27 December: 29 battles is far too many ("a trainer battle rush"), and he does not want to put much into this island.** Claude's suggestion, waiting for his answer: cut 17 and keep 12: EDWARD, MIU & MIA, EARL; JACLYN; the ROCKET, AVA & GEB; GARRET, CORDELL, JOANA, LAYTON; FOSTER, LARRY. Cut trainers are removed from the maps and from the VS SEEKER list.
 | Place | Teams |
 |---|---|
 | WATER PATH | ROSE: BRELOOM 52, ROSELIA 53. EDWARD: GRUMPIG 52, KECLEON 53. SAMIR: WHISCASH 52, CRAWDAUNT 53. DENISE: LUVDISC 52, MILOTIC 53. MIU & MIA: PLUSLE 52, MINUN 52. EARL: NOSEPASS 52, HARIYAMA 53 |
