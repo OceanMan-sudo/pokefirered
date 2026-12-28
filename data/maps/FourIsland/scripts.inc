@@ -129,3 +129,12 @@ FourIsland_EventScript_LoreleisHouseSign::
 FourIsland_EventScript_BirchLabSign::
 	msgbox FourIsland_Text_BirchLabSign, MSGBOX_SIGN
 	end
+
+@ They ran the DAY CARE that is now BIRCH's lab; outside since 28 December 2026 (owner). The yard's gate (16, 13) stays free
+FourIsland_EventScript_DayCareMan::
+	msgbox FourIsland_Text_DayCareMan, MSGBOX_NPC
+	end
+
+FourIsland_EventScript_DayCareWoman::
+	msgbox FourIsland_Text_DayCareWoman, MSGBOX_NPC
+	end

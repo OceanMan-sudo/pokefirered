@@ -62,3 +62,20 @@ FourIsland_Text_Zigzagoon::
 
 FourIsland_Text_Skitty::
     .string "SKITTY: Mrrow!$"
+
+FourIsland_Text_DayCareMan::
+    .string "My wife and I used to run a\n"
+    .string "DAY CARE right here.\p"
+    .string "PROF. BIRCH needed room for a lab,\n"
+    .string "so now we help him look after the\l"
+    .string "POKéMON he studies.\p"
+    .string "Old habits, eh?$"
+
+FourIsland_Text_DayCareWoman::
+    .string "The little ones in the yard came\n"
+    .string "all the way from HOENN.\p"
+    .string "Aren't they darling?\p"
+    .string "That SKITTY chases its own tail\n"
+    .string "all day long.\p"
+    .string "Come to think of it, so does the\n"
+    .string "professor.$"

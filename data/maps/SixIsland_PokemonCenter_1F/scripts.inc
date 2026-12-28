@@ -78,3 +78,8 @@ SixIsland_PokemonCenter_1F_EventScript_Hiker::
 SixIsland_PokemonCenter_1F_EventScript_OldMan::
 	msgbox SixIsland_PokemonCenter_1F_Text_SomeMonsEvolveByTradingWithHeldItem, MSGBOX_NPC
 	end
+
+@ Owner, 28 December 2026
+SixIsland_PokemonCenter_1F_EventScript_Rocker::
+	msgbox SixIsland_PokemonCenter_1F_Text_ReallyTried, MSGBOX_NPC
+	end

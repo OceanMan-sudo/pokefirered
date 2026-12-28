@@ -40,3 +40,10 @@ SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHere::
     .string "sometime. You know where I live!\p"
     .string "Smell ya later, CHAMP!$"
 
+SixIsland_PokemonCenter_1F_Text_ReallyTried::
+    .string "Look, we really tried to make these\n"
+    .string "islands interesting.\p"
+    .string "But they're just so boring!\p"
+    .string "Maybe there's something worthwhile\n"
+    .string "after you're done with your quest\l"
+    .string "here…$"

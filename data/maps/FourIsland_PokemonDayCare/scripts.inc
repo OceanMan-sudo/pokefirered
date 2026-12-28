@@ -525,14 +525,6 @@ FourIsland_PokemonDayCare_Movement_ToAbove9::
 	walk_left
 	step_end
 
-FourIsland_PokemonDayCare_EventScript_OldMan::
-	msgbox FourIsland_PokemonDayCare_Text_OldMan, MSGBOX_NPC
-	end
-
-FourIsland_PokemonDayCare_EventScript_OldWoman::
-	msgbox FourIsland_PokemonDayCare_Text_OldWoman, MSGBOX_NPC
-	end
-
 FourIsland_PokemonDayCare_EventScript_Computer::
 	msgbox FourIsland_PokemonDayCare_Text_Computer, MSGBOX_SIGN
 	end
@@ -678,23 +670,6 @@ FourIsland_PokemonDayCare_Text_BirchFindings::
 	.string "it all the way out here!\p"
 	.string "If you're going to investigate,\n"
 	.string "please be careful, {PLAYER}.$"
-
-FourIsland_PokemonDayCare_Text_OldMan::
-	.string "My wife and I used to run a\n"
-	.string "DAY CARE right here.\p"
-	.string "PROF. BIRCH needed room for a lab,\n"
-	.string "so now we help him look after the\l"
-	.string "POKéMON he studies.\p"
-	.string "Old habits, eh?$"
-
-FourIsland_PokemonDayCare_Text_OldWoman::
-	.string "The little ones in the yard came\n"
-	.string "all the way from HOENN.\p"
-	.string "Aren't they darling?\p"
-	.string "That SKITTY chases its own tail\n"
-	.string "all day long.\p"
-	.string "Come to think of it, so does the\n"
-	.string "professor.$"
 
 FourIsland_PokemonDayCare_Text_Computer::
 	.string "It's full of field notes.\p"

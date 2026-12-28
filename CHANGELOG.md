@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **NPCs (28 December, owner):** the old DAY CARE couple stands outside BIRCH's lab, (14, 14) and (15, 14) on Four Island, same lines; a ROCKER in Six Island's POKéMON CENTER says the islands are boring until your quest is done (owner's line). Seen in an emulator. *Not yet tested by the owner.*
 - **Six Island trainers (28 December, owner):** raised from 51–54 to 57–59, Seven Island's range; rematches 61–63. *Not yet tested.*
 - **SKY PILLAR's sea (28 December, owner):** SURF is refused with "The current is much too fast!". Checked in an emulator. *Not yet tested by the owner.*
 - **MAY's line after her gift (28 December, owner):** "My SWAMPERT (SCEPTILE, BLAZIKEN) and I have been through so much together!", in place of "We've been through so much together!" before it.
