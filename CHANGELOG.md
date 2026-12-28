@@ -12,6 +12,7 @@ Tables were generated from the game files, so they show the **net difference** f
 
 ## Still to test
 Claude-assisted changes you have not yet reported as working.
+- **Two Seven Island teams (28 December, owner):** PKMN RANGER MADELINE has RELICANTH (59) instead of MILOTIC, TAMER EVAN has DONPHAN (58) instead of ABSOL; rematches too (63 and 62). *Not yet tested.*
 - **CELIO's RUBY quest (28 December):** waits until BILL's trip is finished, also for a player who beats the Champion first ([BUG-28](BUGS.md)). Checked in an emulator. *Not yet tested by the owner.*
 - **RAYQUAZA at SKY PILLAR (28 December, owner, [notes](docs/owner_notes/2026-12-28_hoenn_legends_plan.md)):** BRENDAN goes back to BIRCH's lab once KYOGRE is met and MAY once GROUDON is met; with both back BIRCH gives the SKY PASS, and every ferry sails to SKY PILLAR, Emerald's tower without the cracked floors (wild Lv 50–54 on 1F, 3F and 5F). RAYQUAZA Lv 80 is a boss battle with MIST and SAFEGUARD all battle long. BIRCH then gives a MASTER BALL. Played in an emulator. *Not yet tested by the owner.*
 - **Ferry menu (28 December, owner):** one scrolling list at every harbour instead of "OTHER" pages; in VERMILION it also holds NAVEL ROCK and BIRTH ISLAND, which had their own menu. *Not yet tested by the owner.*

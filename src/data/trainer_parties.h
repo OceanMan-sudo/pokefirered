@@ -8312,8 +8312,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerMadeline[] = {
     {
         .iv = 100,
         .lvl = 59,
-        .species = SPECIES_MILOTIC,
-        .moves = {MOVE_SURF, MOVE_ICY_WIND, MOVE_RECOVER, MOVE_ATTRACT},
+        .species = SPECIES_RELICANTH,
+        .moves = {MOVE_WATERFALL, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_YAWN},
     },
 };
 
@@ -9372,8 +9372,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_TamerEvan[] = {
     {
         .iv = 100,
         .lvl = 58,
-        .species = SPECIES_ABSOL,
-        .moves = {MOVE_NIGHT_SLASH, MOVE_SLASH, MOVE_QUICK_ATTACK, MOVE_FUTURE_SIGHT},
+        .species = SPECIES_DONPHAN,
+        .moves = {MOVE_EARTHQUAKE, MOVE_KNOCK_OFF, MOVE_POISON_JAB, MOVE_DOUBLE_EDGE},
     },
 };
 
@@ -11336,8 +11336,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_PkmnRangerMadeline2[] = {
     {
         .iv = 100,
         .lvl = 63,
-        .species = SPECIES_MILOTIC,
-        .moves = {MOVE_SURF, MOVE_ICY_WIND, MOVE_RECOVER, MOVE_ATTRACT},
+        .species = SPECIES_RELICANTH,
+        .moves = {MOVE_WATERFALL, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_YAWN},
     },
 };
 
@@ -11360,8 +11360,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_TamerEvan2[] = {
     {
         .iv = 100,
         .lvl = 62,
-        .species = SPECIES_ABSOL,
-        .moves = {MOVE_NIGHT_SLASH, MOVE_SLASH, MOVE_QUICK_ATTACK, MOVE_FUTURE_SIGHT},
+        .species = SPECIES_DONPHAN,
+        .moves = {MOVE_EARTHQUAKE, MOVE_KNOCK_OFF, MOVE_POISON_JAB, MOVE_DOUBLE_EDGE},
     },
 };
 
