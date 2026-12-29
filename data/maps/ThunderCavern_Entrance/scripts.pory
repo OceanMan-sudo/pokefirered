@@ -6,6 +6,7 @@ const LOCALID_RAIKOU = 1
 
 mapscripts ThunderCavern_Entrance_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_VISITED_SEASIDE_CAVERN) # Town Map
         setflag(FLAG_TEMP_2)
     }
 }

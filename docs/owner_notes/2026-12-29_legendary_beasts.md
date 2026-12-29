@@ -32,8 +32,8 @@
 - **The lock (owner, 29 December):** three ROCK SMASH rocks in front of the cave, like STRANGE CAVE; the beach itself is open to anyone with SURF. This replaced sea rocks that vanished with a badge, and the dock SAILOR's lightning line. HM06 comes from the Ember Spa, so in practice the cave opens after BLAINE (level cap 52).
 - The front room's scene (owner, 29 December): RAIKOU doesn't walk through the door; it vanishes in the last flash, then "It disappeared further into the cave!"
 - Wild (both rooms, not on RAIKOU's platform): GOLBAT 44-46 (40%), ELECTRODE 45-47 (30%), MAGNETON 45-47 (20%), RAICHU 47-48 (10%).
-- **Name and Town Map (owner, 29 December):** SEASIDE CAVERN (Claude had first called it THUNDER CAVERN; the files and constants still say `ThunderCavern`). The beach and cave have their own square one step west of VERMILION on the Town Map, showing VERMILION SEAPATH with SEASIDE CAVERN under it; the cave's guide page (A) opens once RAIKOU has been seen.
+- **Name and Town Map (owner, 29 December):** SEASIDE CAVERN (Claude had first called it THUNDER CAVERN; the files and constants still say `ThunderCavern`). The beach and cave have their own square one step west of VERMILION on the Town Map, showing VERMILION SEAPATH with SEASIDE CAVERN under it; the cave's guide page (A) opens once the cave has been entered, like other dungeons (fixed 29 December: it needed RAIKOU's scene at first).
 - Claude's choices: LUM BERRY, a RARE CANDY in the back room's top-left corner, no weather of its own.
 - Checked in an emulator: the scene, wild battles, the safe platform, the boss caught, let go, run from, its return after a Hall of Fame, the item, the exits and the Town Map.
 - **RAIKOU's overworld sprite** (29 December): from the owner's Johto sheet (project file `26795.png`), 32x32 with running frames. ENTEI and SUICUNE are on the same sheet, so use those for their areas.
-- Told the owner, not answered: RAIKOU (Lv 55) is now above the level cap of 52 that applies between BLAINE and GIOVANNI.
+- RAIKOU stays at Lv 55, above the level cap of 52 that applies between BLAINE and GIOVANNI ("55 is fine", owner, 29 December).
