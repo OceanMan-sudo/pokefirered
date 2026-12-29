@@ -11,8 +11,49 @@
 - **Obedience:** MEW only obeys if made with `seteventmon`, which Emerald's script uses.
 - **Emerald's battle:** Lv 30, its own song (`MUS_VS_MEW`, not in the hack), a normal catchable battle. Knocked out: back after the next Hall of Fame. Run from: back on the next visit.
 
-## Waiting for the owner
-1. Level: Emerald's 30, or higher for the postgame?
-2. Emerald's MEW song brought over?
-3. Sail from VERMILION only (like NAVEL ROCK and BIRTH ISLAND) or from every ferry (like SKY PILLAR)?
-4. OAK's lines (draft first) and the go-ahead to build.
+## The owner's answers (28 December)
+- MEW stays at Lv 30.
+- Bring over Emerald's MEW battle song.
+- Sails from VERMILION only.
+- Claude drafts the dialogue, the owner edits it (below). **Don't build until he has sent it back.**
+
+## Dialogue: Claude's draft, waiting for the owner's edits
+**1. OAK, first talk with 150 caught** (before the usual rating)
+> OAK: {PLAYER}! Quickly, let me see your POKéDEX!
+> …148… 149… 150!
+> You've caught all 150! Every POKéMON on my KANTO list!
+> I've waited most of my life to see this. Thank you, {PLAYER}.
+> …Hm. There is one more thing.
+> Sailors used to tell stories about a POKéMON on an island far from here.
+> No two of them ever described it the same way.
+> I took it for a tall tale. But I could never bring myself to throw this away.
+
+{PLAYER} received the OLD SEA MAP from OAK!
+
+> That island isn't on any chart I know. Show the map to the sailor in VERMILION CITY.
+> What will you find there? I honestly don't know!
+> But if you feel like you're being watched… Look closely at the grass.
+
+**2. OAK, until MEW is caught** (then the usual rating)
+> OAK: Have you shown that OLD SEA MAP to the sailor in VERMILION CITY?
+> I've been wondering about that island for forty years. A few more days won't hurt me!
+
+**3. OAK, once, after MEW is caught**
+> OAK: {PLAYER}, what's that in your POKéDEX?
+> …No. It can't be. MEW?!
+> So the sailors were telling the truth!
+> 151… All these years, and my list was one short.
+> I'm glad it was you who found it.
+
+**4. No room in the BAG**
+> OAK: I have something for you, but your BAG is full. Come back when you've made some room!
+
+**5. VERMILION sailor, first time**
+> Oh! What's that? An OLD SEA MAP?
+> I've never seen this island before… But I can read the course.
+> We'll be happy to take you to FARAWAY ISLAND anytime.
+
+**6. OLD SEA MAP in the BAG**
+> A faded sea chart from PROF. OAK. It shows the way to a faraway island.
+
+**Kept from Emerald:** the island's weathered sign, MEW's cry line and "the feeling of being watched faded" when the grass is cut. The sailor on the island uses BIRTH ISLAND's lines.
