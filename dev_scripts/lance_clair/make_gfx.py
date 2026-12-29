@@ -1,7 +1,7 @@
-"""CLAIR battle picture and the shared LANCE and CLAIR one (28 December 2026). Run from the repository root.
+"""CLAIR battle picture (28 December 2026). Run from the repository root.
 
 Reads the owner's enlarged CLAIR image, recovers its pixels, shrinks her from 75 to 62 pixels tall
-and writes both pictures here. Not in the game yet: copy them to graphics/trainers when the battle is built.
+and writes the picture here. Not in the game yet: copy it to graphics/trainers when the battle is built.
 """
 from PIL import Image
 import numpy as np
@@ -74,55 +74,18 @@ def box(ix,h,w,dark=1.6):
 idx=np.where(bg,0,snap(a))
 for y,x in[(14,27),(14,28),(14,29),(15,27),(15,30),(15,31),(16,27)]: idx[y-4,x]=10
 P=np.vstack([[(115,197,164)],PAL])
-A=cut(idx,13,0,3);solo=cut(A,5,1,4);nar=cut(A,9,1,3)
-l=np.array(Image.open('graphics/trainers/front_pics/elite_four_lance_front_pic.png'))
-lp=Image.open('graphics/trainers/front_pics/elite_four_lance_front_pic.png').getpalette()[:48]
-LP=np.array(lp).reshape(16,3)
-# Lance without the part of his cape that blows to the right (keeps arm and fist)
-def lance(trim):
-  m=l.copy()
-  if trim:
-    for y in range(20,48):
-      for x in range(38,64):
-        arm = (y<=33 and x<=51 and not(y>=26 and x<41)) if y>=24 else False
-        shoulder = y<24 and x<=51
-        if shoulder or arm: continue
-        if y>=34 and x<=40+ (y-34)*0.55: continue
-        m[y,x]=0
-    # cape-coloured leftovers around the fist
-    m[(m==4)&(np.arange(64)[None]>=42)]=0
-  return m
-DP=np.array([(115,197,164),(0,0,0),(44,44,68),(57,57,90),(90,90,131),(106,74,74),(172,74,65),(197,90,74),(238,122,104),(255,230,205),(230,189,148),(160,112,98),(32,72,112),(32,112,144),(72,144,200),(72,192,216)])
-def tod(rgb):
-  return ((((rgb[...,None,:]-DP[1:])**2)*np.array([2,4,3])).sum(-1)).argmin(-1)+1
-cm={0:0,1:1,2:2,3:3,4:5,5:5,6:12,7:13,8:14,9:15,10:9,11:10,12:11,13:9,14:9}
-def compose(c,cx,cy,lx,trim,front='L'):
-  o=np.zeros((64,64),int)
-  C=np.vectorize(cm.get)(c)
-  cl=np.zeros((64,64),int);h,w=c.shape
-  for y in range(h):
-    for x in range(w):
-      if C[y,x] and 0<=y+cy<64 and 0<=x+cx<64: cl[y+cy,x+cx]=C[y,x]
-  m=lance(trim);ll=np.zeros((64,64),int)
-  for y in range(64):
-    for x in range(64):
-      if m[y,x] and 0<=x+lx<64: ll[y,x+lx]=4 if m[y,x]==13 else tod(LP[m[y,x]].astype(int))
-  a_,b_=(cl,ll) if front=='L' else (ll,cl)
-  return np.where(b_>0,b_,a_)
-_old=lance
-def lance(trim):
-  m=_old(trim)
-  if trim: 
-    m[27:33,42:49]=np.where(l[27:33,42:49]>0,l[27:33,42:49],0)
-    m[27:33,42:49][(l[27:33,42:49]==4)&(np.arange(42,49)[None]<43)]=0
-  return m
-def thin(c,cols): return np.delete(c,cols,1)
-t=cut(nar[:,:18],5,1,2); n2=np.hstack([t,nar[:,18:]])
-f=compose(n2[:,::-1],25,1,-3,True)
-
-def save(ix,pal,name):
-  im=Image.fromarray(ix.astype('uint8'),'P');im.putpalette([int(c) for r in pal for c in r]);im.save('dev_scripts/lance_clair/'+name+'_front_pic.png',bits=4)
-  with open('dev_scripts/lance_clair/'+name+'.pal','w',newline='\r\n') as h:h.write('JASC-PAL\n0100\n16\n'+''.join('%d %d %d\n'%tuple(c) for c in pal))
-one=np.pad(solo,((1,1),(8,56-solo.shape[1])))
+# Repairs: eye white, a stray white pixel by the earring, and the parts the image cut off
+# (ponytail tip on the left, boot tip on the right)
+idx[14,29]=idx[15,29]=14
+idx[20,33]=idx[21,34]=idx[22,32]=2
+idx=np.pad(idx,((0,0),(3,3)))
+for y,t in {1:'..2',2:'.27',3:'.28',4:'.28',5:'.28',6:'.28',7:'.27',8:'..2'}.items():
+  for x,c in enumerate(t):
+    if c!='.': idx[y,x]=int(c)
+for y,t in {72:[8,2,0],73:[8,8,2],74:[1,1,1]}.items(): idx[y,56:59]=t
+solo=cut(cut(idx,13,0,3),4,1,4)
+w=solo.shape[1];one=np.pad(solo,((1,1),((64-w)//2,64-w-(64-w)//2)))
 P=np.vstack([P,np.zeros((16-len(P),3),int)])
-save(one,P,'clair');save(f,DP,'lance_and_clair')
+im=Image.fromarray(one.astype('uint8'),'P');im.putpalette([int(c) for r in P for c in r]);im.save('dev_scripts/lance_clair/clair_front_pic.png',bits=4)
+with open('dev_scripts/lance_clair/clair.pal','w',newline='\r\n') as h:h.write('JASC-PAL\n0100\n16\n'+''.join('%d %d %d\n'%tuple(c) for c in P))
+print('width',w)

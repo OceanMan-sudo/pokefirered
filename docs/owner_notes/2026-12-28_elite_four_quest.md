@@ -8,13 +8,16 @@ Status: **the owner's idea, 28 December 2026. Nothing is in the game yet.** Firs
 - Levels look about right: first defences 66-72, challengers 72-75; final 76-82, challengers 82-85.
 - He supplied CLAIR's battle picture and asked for it to be fitted and combined with LANCE's, like BUTCH & CASSIDY.
 
-## Sprites
-- `dev_scripts/lance_clair/` holds CLAIR's picture and the shared LANCE & CLAIR one (64x64, 16 colours, made by `make_gfx.py`), sent to him for his opinion. **Not in the game yet.** Add to CREDITS.md when used (owner-supplied, artist unknown; LANCE is FireRed's).
-- BRAWLY's overworld sprite: Emerald's `gym_leaders/brawly.png` (three standing frames, no walking; its NPC colours make his hair grey, so recolour it to match his blue-haired battle picture).
-- GENGAR's overworld sprite: from the owner's Kanto sheet (Dragoon, TSR; `dev_scripts/cut_overworld_kanto.py`), which is not in the repository.
+## Sprites (not in the game yet; add to CREDITS.md when used)
+- **CLAIR's battle picture:** `dev_scripts/lance_clair/clair_front_pic.png` (`make_gfx.py`). Fixed after his first look: white of the eye, stray white pixel, ponytail tip and boot redrawn where his image was cut off.
+- **LANCE & CLAIR in one picture: dropped** (owner: "super smooshed", CLAIR should be in front). Proposed instead, waiting for his yes: two full pictures side by side, CLAIR in front on the left (sprite centres about x 144 and 198 instead of one at 176). Needs a second sprite in `OpponentHandleDrawTrainerPic`, `OpponentHandleTrainerSlide` and the slide-out and free code (`src/battle_controller_opponent.c`), as Emerald does for two opponents. Not written or tested; check free palettes and tiles, above all at the defeat scene.
+- **BRAWLY's overworld sprite:** `dev_scripts/elite_four_quest/brawly.png` (`brawly.py`: Emerald's, recoloured blue and orange to match his battle picture; three standing frames, no walking).
+- **GENGAR's overworld sprite:** `dev_scripts/elite_four_quest/gengar.png`, cut from the project's Kanto sheet (`26794.png` in the claude.ai Project's files, Dragoon, TSR). Needs its `sOverworldMonSpecies` row.
 
-## Waiting on him for the visits
-1. The sprites: good as they are? 2. The Kanto sheet, for GENGAR. 3. Teams for BRAWLY and LANCE & CLAIR (Claude suggested BRAWLY 64-66, LANCE & CLAIR 66-68, three each). 4. Who learns DRACO METEOR (Claude's proposal: every DRAGON-type that can use tutors, except AERODACTYL and SCEPTILE). 5. Whether Claude drafts the dialogue for him to edit.
+## Dialogue and teams
+- Claude's drafts of all five visits, the door guard, BRAWLY's team (61-63) and LANCE & CLAIR's (64-66) are in the Claude doc "Elite Four visits: dialogue and teams" (https://claude.ai/artifact/41KLrUC66azteBAGSKUUr2). **The owner revises them there; read the doc again before building.** He asked for BRAWLY in the lower 60s and LANCE & CLAIR in the mid 60s.
+- DRACO METEOR learners approved (28 December): DRATINI, DRAGONAIR, DRAGONITE, KINGDRA, VIBRAVA, FLYGON, ALTARIA, TROPIUS, BAGON, SHELGON, SALAMENCE, LATIAS, LATIOS, RAYQUAZA (not AERODACTYL or SCEPTILE).
+- Drafted so that LORELEI clears on the first talk after the ROCKET WAREHOUSE: CELIO's machine would no longer be needed for the League (tell him; not approved yet).
 
 ## Owner's idea
 Finding all five people opens the League again (today: finishing CELIO's machine).
