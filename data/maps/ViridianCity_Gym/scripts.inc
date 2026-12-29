@@ -146,7 +146,14 @@ ViridianCity_Gym_EventScript_GymGuy::
 
 ViridianCity_Gym_EventScript_GymGuyPostVictory::
 	famechecker FAMECHECKER_GIOVANNI, 4
+	goto_if_unset FLAG_TEMP_2, ViridianCity_Gym_EventScript_GymGuyAgatha
 	msgbox ViridianCity_Gym_Text_GymGuyPostVictory
+	release
+	end
+
+@ AGATHA and GENGAR are here (FLAG_TEMP_2 hides them)
+ViridianCity_Gym_EventScript_GymGuyAgatha::
+	msgbox ViridianCity_Gym_Text_GymGuyAgatha
 	release
 	end
 

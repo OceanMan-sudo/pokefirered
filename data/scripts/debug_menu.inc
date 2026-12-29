@@ -603,7 +603,7 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_WonderTradeReady, DebugMenu_Text_HoennLink, DebugMenu_Text_RainbowPass, DebugMenu_Text_HoennSafariDexDone, DebugMenu_Text_SafariHiScore, DebugMenu_Text_HallOfFame, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_WonderTradeReady, DebugMenu_Text_HoennLink, DebugMenu_Text_RainbowPass, DebugMenu_Text_HoennSafariDexDone, DebugMenu_Text_SafariHiScore, DebugMenu_Text_HallOfFame, DebugMenu_Text_Kanto150, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
@@ -623,6 +623,7 @@ EventScript_DebugProgress::
 	goto_if_eq VAR_RESULT, 16, EventScript_DebugHoennSafariDexDone
 	goto_if_eq VAR_RESULT, 17, EventScript_DebugSafariHiScore
 	goto_if_eq VAR_RESULT, 18, EventScript_DebugHallOfFame
+	goto_if_eq VAR_RESULT, 19, EventScript_DebugKanto150
 	goto EventScript_DebugMain
 
 @ RAINBOW PASS as if CELIO had just been given the RUBY (skips that quest): all seven Sevii Islands by ferry, and
@@ -776,6 +777,12 @@ EventScript_DebugHoennSafariDexDone::
 	goto EventScript_DebugProgressDone
 
 @ Every POKeMON in the SAFARI ZONE's wild tables is seen and caught (the Safari office nephew's SHINY CHARM challenge)
+EventScript_DebugKanto150::
+	setflag FLAG_SYS_POKEDEX_GET
+	special EnableNationalPokedex
+	special DebugMenu_SetKantoSpeciesCaught
+	goto EventScript_DebugProgressDone
+
 EventScript_DebugSafariDexDone::
 	setvar VAR_0x8004, 1
 	special DebugMenu_SetSafariSpeciesCaught
@@ -846,7 +853,7 @@ EventScript_DebugBattleKind::
 @ Brings the legendary back (even if it was caught or beaten) and drops the player a few steps away,
 @ so its scene, battle and music play exactly as in the game
 EventScript_DebugBattleLegend::
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_LegendLatios, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_LegendLatios, DebugMenu_Text_LegendMew, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugLegendZapdos
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugLegendArticuno
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugLegendMoltres
@@ -863,6 +870,7 @@ EventScript_DebugBattleLegend::
 	goto_if_eq VAR_RESULT, 13, EventScript_DebugLegendRayquaza
 	goto_if_eq VAR_RESULT, 14, EventScript_DebugLegendLatias
 	goto_if_eq VAR_RESULT, 15, EventScript_DebugLegendLatios
+	goto_if_eq VAR_RESULT, 16, EventScript_DebugLegendMew
 	goto EventScript_DebugBattleKind
 
 @ No warp: a fresh LATIAS or LATIOS roams, and is on this route if the player stands on a KANTO route
@@ -941,6 +949,16 @@ EventScript_DebugLegendRayquaza::
 	clearflag FLAG_FOUGHT_RAYQUAZA
 	call EventScript_DebugBeforeWarp
 	warp MAP_SKY_PILLAR_TOP, 14, 12
+	waitstate
+	releaseall
+	end
+
+@ As if the VERMILION sailor had just sailed there
+EventScript_DebugLegendMew::
+	clearflag FLAG_FOUGHT_MEW
+	setvar VAR_MEW_QUEST, 2
+	call EventScript_DebugBeforeWarp
+	warp MAP_FARAWAY_ISLAND_INTERIOR, 12, 18
 	waitstate
 	releaseall
 	end
@@ -1700,6 +1718,12 @@ DebugMenu_Text_LegendLatias::
 
 DebugMenu_Text_RoamerHere::
     .string "It is roaming KANTO.\nOn a route, it is on this one: walk\lin the grass here.$"
+
+DebugMenu_Text_LegendMew::
+    .string "MEW$"
+
+DebugMenu_Text_Kanto150::
+    .string "KANTO 150 DONE$"
 
 DebugMenu_Text_LegendRayquaza::
     .string "RAYQUAZA$"

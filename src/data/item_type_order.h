@@ -221,7 +221,7 @@ static const u16 sItemTypeOrder[] =
     ITEM_SAPPHIRE,
     ITEM_RED_ORB,
     ITEM_BLUE_ORB,
-    ITEM_SCANNER,
+    ITEM_OLD_SEA_MAP,
     // Key Items: fossils
     ITEM_HELIX_FOSSIL,
     ITEM_DOME_FOSSIL,

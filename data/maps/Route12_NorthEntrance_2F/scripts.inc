@@ -13,6 +13,10 @@ Route12_NorthEntrance_2F_OnTransition::
 	goto_if_unset FLAG_GOT_CLAIR_DRAGON_SCALE, Route12_NorthEntrance_2F_EventScript_OnTransitionEnd
 	clearflag FLAG_TEMP_2
 	setobjectmovementtype LOCALID_CLAIR, MOVEMENT_TYPE_FACE_RIGHT
+	goto_if_not_defeated TRAINER_LANCE_AND_CLAIR, Route12_NorthEntrance_2F_EventScript_OnTransitionEnd
+	@ Beaten: no longer arguing, both look into the room
+	setobjectmovementtype LOCALID_CLAIR, MOVEMENT_TYPE_FACE_DOWN
+	setobjectmovementtype LOCALID_LANCE, MOVEMENT_TYPE_FACE_DOWN
 Route12_NorthEntrance_2F_EventScript_OnTransitionEnd:
 	end
 
@@ -139,9 +143,18 @@ Route12_NorthEntrance_2F_EventScript_LanceNotEnough::
 	goto Route12_NorthEntrance_2F_EventScript_LanceAndClairDone
 	end
 
+@ Both turn down together, whichever was talked to; if the player stands to their left, both look left
 Route12_NorthEntrance_2F_EventScript_LanceAndClairFacePlayer::
-	applymovement LOCALID_CLAIR, Common_Movement_FacePlayer
-	applymovement LOCALID_LANCE, Common_Movement_FacePlayer
+	getplayerxy VAR_TEMP_1, VAR_TEMP_2
+	goto_if_eq VAR_TEMP_2, 2, Route12_NorthEntrance_2F_EventScript_LanceAndClairFaceLeft
+	applymovement LOCALID_CLAIR, Common_Movement_WalkInPlaceFasterDown
+	applymovement LOCALID_LANCE, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	return
+
+Route12_NorthEntrance_2F_EventScript_LanceAndClairFaceLeft::
+	applymovement LOCALID_CLAIR, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_LANCE, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	return
 
@@ -199,9 +212,23 @@ Route12_NorthEntrance_2F_EventScript_DracoMeteorDeclined::
 @ Back to each other (a battle changes the talked-to one's original direction, so it is given here)
 Route12_NorthEntrance_2F_EventScript_LanceAndClairDone::
 	closemessage
+	goto_if_defeated TRAINER_LANCE_AND_CLAIR, Route12_NorthEntrance_2F_EventScript_LanceAndClairDoneArguing
 	applymovement LOCALID_CLAIR, Common_Movement_WalkInPlaceFasterRight
 	applymovement LOCALID_LANCE, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	textcolor NPC_TEXT_COLOR_DEFAULT
 	releaseall
 	end
+
+@ Beaten: both face down from now on
+Route12_NorthEntrance_2F_EventScript_LanceAndClairDoneArguing::
+	applymovement LOCALID_CLAIR, Route12_NorthEntrance_2F_Movement_FaceDown
+	applymovement LOCALID_LANCE, Route12_NorthEntrance_2F_Movement_FaceDown
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_DEFAULT
+	releaseall
+	end
+
+Route12_NorthEntrance_2F_Movement_FaceDown::
+	face_down
+	step_end

@@ -293,107 +293,107 @@ VermilionCity_EventScript_ChooseSeagallopDestRainbowPass::
 # 147 "data/maps/VermilionCity/scripts.pory"
 	special QuestLog_CutRecording
 # 148 "data/maps/VermilionCity/scripts.pory"
-	call VermilionCity_EventScript_CheckHasMysticTicket
+	call_if_eq VAR_MEW_QUEST, 1, VermilionCity_EventScript_ShowOldSeaMap
 # 149 "data/maps/VermilionCity/scripts.pory"
-	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasMysticTicket
+	call VermilionCity_EventScript_CheckHasMysticTicket
 # 150 "data/maps/VermilionCity/scripts.pory"
-	call VermilionCity_EventScript_CheckHasAuroraTicket
+	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasMysticTicket
 # 151 "data/maps/VermilionCity/scripts.pory"
-	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasAuroraTicket
-# 152 "data/maps/VermilionCity/scripts.pory"
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-# 153 "data/maps/VermilionCity/scripts.pory"
-	message VermilionCity_Text_BoardSeagallopRainbowPass
-# 154 "data/maps/VermilionCity/scripts.pory"
-	waitmessage
-# 155 "data/maps/VermilionCity/scripts.pory"
-	goto EventScript_SeviiDestinations
-# 156 "data/maps/VermilionCity/scripts.pory"
-	end
-# 157 "data/maps/VermilionCity/scripts.pory"
-
-# 158 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_HasMysticTicket::
-# 159 "data/maps/VermilionCity/scripts.pory"
-	call_if_unset FLAG_SHOWN_MYSTIC_TICKET, VermilionCity_EventScript_ShowMysticTicket
-# 160 "data/maps/VermilionCity/scripts.pory"
 	call VermilionCity_EventScript_CheckHasAuroraTicket
-# 161 "data/maps/VermilionCity/scripts.pory"
+# 152 "data/maps/VermilionCity/scripts.pory"
 	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasAuroraTicket
-# 162 "data/maps/VermilionCity/scripts.pory"
-	goto VermilionCity_EventScript_ChooseFromList
-# 163 "data/maps/VermilionCity/scripts.pory"
+# 153 "data/maps/VermilionCity/scripts.pory"
+	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
+# 154 "data/maps/VermilionCity/scripts.pory"
+	message VermilionCity_Text_BoardSeagallopRainbowPass
+# 155 "data/maps/VermilionCity/scripts.pory"
+	waitmessage
+# 156 "data/maps/VermilionCity/scripts.pory"
+	goto EventScript_SeviiDestinations
+# 157 "data/maps/VermilionCity/scripts.pory"
 	end
+# 158 "data/maps/VermilionCity/scripts.pory"
+
+# 159 "data/maps/VermilionCity/scripts.pory"
+@ PROF. OAK's OLD SEA MAP (owner, 28 December 2026): FARAWAY ISLAND joins the list
+# 160 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_ShowOldSeaMap::
+# 161 "data/maps/VermilionCity/scripts.pory"
+	setvar VAR_MEW_QUEST, 2
+# 162 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_OldSeaMapFarawayIsland
+# 163 "data/maps/VermilionCity/scripts.pory"
+	return
 # 164 "data/maps/VermilionCity/scripts.pory"
 
 # 165 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_ShowMysticTicket::
+VermilionCity_EventScript_HasMysticTicket::
 # 166 "data/maps/VermilionCity/scripts.pory"
-	setflag FLAG_SHOWN_MYSTIC_TICKET
+	call_if_unset FLAG_SHOWN_MYSTIC_TICKET, VermilionCity_EventScript_ShowMysticTicket
 # 167 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_OhMysticTicketTakeYouToNavelRock
+	call VermilionCity_EventScript_CheckHasAuroraTicket
 # 168 "data/maps/VermilionCity/scripts.pory"
-	return
+	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasAuroraTicket
 # 169 "data/maps/VermilionCity/scripts.pory"
-
-# 170 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_HasAuroraTicket::
-# 171 "data/maps/VermilionCity/scripts.pory"
-	call_if_unset FLAG_SHOWN_AURORA_TICKET, VermilionCity_EventScript_ShowAuroraTicket
-# 172 "data/maps/VermilionCity/scripts.pory"
 	goto VermilionCity_EventScript_ChooseFromList
+# 170 "data/maps/VermilionCity/scripts.pory"
+	end
+# 171 "data/maps/VermilionCity/scripts.pory"
+
+# 172 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_ShowMysticTicket::
 # 173 "data/maps/VermilionCity/scripts.pory"
-	end
+	setflag FLAG_SHOWN_MYSTIC_TICKET
 # 174 "data/maps/VermilionCity/scripts.pory"
-
+	msgbox VermilionCity_Text_OhMysticTicketTakeYouToNavelRock
 # 175 "data/maps/VermilionCity/scripts.pory"
-@ All the destinations are in one list now (data/scripts/seagallop.inc)
-# 176 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_ChooseFromList::
-# 177 "data/maps/VermilionCity/scripts.pory"
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-# 178 "data/maps/VermilionCity/scripts.pory"
-	message VermilionCity_Text_BoardSeagallopFerry
-# 179 "data/maps/VermilionCity/scripts.pory"
-	waitmessage
-# 180 "data/maps/VermilionCity/scripts.pory"
-	goto EventScript_SeviiDestinations
-# 181 "data/maps/VermilionCity/scripts.pory"
-	end
-# 182 "data/maps/VermilionCity/scripts.pory"
-
-# 183 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_ShowAuroraTicket::
-# 184 "data/maps/VermilionCity/scripts.pory"
-	setflag FLAG_SHOWN_AURORA_TICKET
-# 185 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_OhAuroraTicketTakeYouToBirthIsland
-# 186 "data/maps/VermilionCity/scripts.pory"
 	return
-# 187 "data/maps/VermilionCity/scripts.pory"
+# 176 "data/maps/VermilionCity/scripts.pory"
 
-# 188 "data/maps/VermilionCity/scripts.pory"
-EventScript_SailToNavelRock::
-# 189 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_Seagallop10Departing
-# 190 "data/maps/VermilionCity/scripts.pory"
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-# 191 "data/maps/VermilionCity/scripts.pory"
-	setvar VAR_0x8006, SEAGALLOP_NAVEL_ROCK
-# 192 "data/maps/VermilionCity/scripts.pory"
-	goto EventScript_SetSail
-# 193 "data/maps/VermilionCity/scripts.pory"
+# 177 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_HasAuroraTicket::
+# 178 "data/maps/VermilionCity/scripts.pory"
+	call_if_unset FLAG_SHOWN_AURORA_TICKET, VermilionCity_EventScript_ShowAuroraTicket
+# 179 "data/maps/VermilionCity/scripts.pory"
+	goto VermilionCity_EventScript_ChooseFromList
+# 180 "data/maps/VermilionCity/scripts.pory"
 	end
+# 181 "data/maps/VermilionCity/scripts.pory"
+
+# 182 "data/maps/VermilionCity/scripts.pory"
+@ All the destinations are in one list now (data/scripts/seagallop.inc)
+# 183 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_ChooseFromList::
+# 184 "data/maps/VermilionCity/scripts.pory"
+	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
+# 185 "data/maps/VermilionCity/scripts.pory"
+	message VermilionCity_Text_BoardSeagallopFerry
+# 186 "data/maps/VermilionCity/scripts.pory"
+	waitmessage
+# 187 "data/maps/VermilionCity/scripts.pory"
+	goto EventScript_SeviiDestinations
+# 188 "data/maps/VermilionCity/scripts.pory"
+	end
+# 189 "data/maps/VermilionCity/scripts.pory"
+
+# 190 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_ShowAuroraTicket::
+# 191 "data/maps/VermilionCity/scripts.pory"
+	setflag FLAG_SHOWN_AURORA_TICKET
+# 192 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_OhAuroraTicketTakeYouToBirthIsland
+# 193 "data/maps/VermilionCity/scripts.pory"
+	return
 # 194 "data/maps/VermilionCity/scripts.pory"
 
 # 195 "data/maps/VermilionCity/scripts.pory"
-EventScript_SailToBirthIsland::
+EventScript_SailToNavelRock::
 # 196 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_Seagallop12Departing
+	msgbox VermilionCity_Text_Seagallop10Departing
 # 197 "data/maps/VermilionCity/scripts.pory"
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 # 198 "data/maps/VermilionCity/scripts.pory"
-	setvar VAR_0x8006, SEAGALLOP_BIRTH_ISLAND
+	setvar VAR_0x8006, SEAGALLOP_NAVEL_ROCK
 # 199 "data/maps/VermilionCity/scripts.pory"
 	goto EventScript_SetSail
 # 200 "data/maps/VermilionCity/scripts.pory"
@@ -401,314 +401,342 @@ EventScript_SailToBirthIsland::
 # 201 "data/maps/VermilionCity/scripts.pory"
 
 # 202 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_ChooseSeagallopDestTriPass::
+EventScript_SailToBirthIsland::
 # 203 "data/maps/VermilionCity/scripts.pory"
-	message VermilionCity_Text_BoardSeagallopTriPass
+	msgbox VermilionCity_Text_Seagallop12Departing
 # 204 "data/maps/VermilionCity/scripts.pory"
-	waitmessage
+	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 # 205 "data/maps/VermilionCity/scripts.pory"
-	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
+	setvar VAR_0x8006, SEAGALLOP_BIRTH_ISLAND
 # 206 "data/maps/VermilionCity/scripts.pory"
-	multichoice 19, 5, MULTICHOICE_SEAGALLOP_123, FALSE
+	goto EventScript_SetSail
 # 207 "data/maps/VermilionCity/scripts.pory"
-	switch VAR_RESULT
+	end
 # 208 "data/maps/VermilionCity/scripts.pory"
-	case 0, EventScript_SailToOneIsland2
+
 # 209 "data/maps/VermilionCity/scripts.pory"
-	case 1, EventScript_SailToTwoIsland2
+EventScript_SailToFarawayIsland::
 # 210 "data/maps/VermilionCity/scripts.pory"
-	case 2, EventScript_SailToThreeIsland2
+	msgbox VermilionCity_Text_Seagallop12Departing
 # 211 "data/maps/VermilionCity/scripts.pory"
-	case 3, EventScript_CancelSail
-# 212 "data/maps/VermilionCity/scripts.pory"
-	case 127, EventScript_CancelSail
-# 213 "data/maps/VermilionCity/scripts.pory"
-	end
-# 214 "data/maps/VermilionCity/scripts.pory"
-
-# 215 "data/maps/VermilionCity/scripts.pory"
-@ Unreachable
-# 216 "data/maps/VermilionCity/scripts.pory"
-Vermilion_EventScript_Unused::
-# 217 "data/maps/VermilionCity/scripts.pory"
-	release
-# 218 "data/maps/VermilionCity/scripts.pory"
-	end
-# 219 "data/maps/VermilionCity/scripts.pory"
-
-# 220 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_CheckTicketLeft::
-# 221 "data/maps/VermilionCity/scripts.pory"
-	lockall
-# 222 "data/maps/VermilionCity/scripts.pory"
-	goto VermilionCity_EventScript_CheckTicket
-# 223 "data/maps/VermilionCity/scripts.pory"
-	end
-# 224 "data/maps/VermilionCity/scripts.pory"
-
-# 225 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_CheckTicketRight::
-# 226 "data/maps/VermilionCity/scripts.pory"
-	lockall
-# 227 "data/maps/VermilionCity/scripts.pory"
-	goto VermilionCity_EventScript_CheckTicket
-# 228 "data/maps/VermilionCity/scripts.pory"
-	end
-# 229 "data/maps/VermilionCity/scripts.pory"
-
-# 230 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_ExitedTicketCheck::
-# 231 "data/maps/VermilionCity/scripts.pory"
-	lockall
-# 232 "data/maps/VermilionCity/scripts.pory"
-	setvar VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER, 0
-# 233 "data/maps/VermilionCity/scripts.pory"
-	releaseall
-# 234 "data/maps/VermilionCity/scripts.pory"
-	end
-# 235 "data/maps/VermilionCity/scripts.pory"
-
-# 236 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_CheckTicket::
-# 237 "data/maps/VermilionCity/scripts.pory"
-	goto_if_eq VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_CheckSeagallopPresentTrigger
-# 238 "data/maps/VermilionCity/scripts.pory"
-	call VermilionCity_EventScript_SailorFacesPlayer
-# 239 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_DoYouHaveATicket
-# 240 "data/maps/VermilionCity/scripts.pory"
-	goto_if_unset FLAG_GOT_SS_TICKET, VermilionCity_EventScript_DontHaveSSTicket
-# 241 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_FlashedSSTicket
-# 242 "data/maps/VermilionCity/scripts.pory"
-	setvar VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER, 1
-# 243 "data/maps/VermilionCity/scripts.pory"
-	releaseall
-# 244 "data/maps/VermilionCity/scripts.pory"
-	end
-# 245 "data/maps/VermilionCity/scripts.pory"
-
-# 246 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_DontHaveSSTicket::
-# 247 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_DontHaveNeededSSTicket
-# 248 "data/maps/VermilionCity/scripts.pory"
-	closemessage
-# 249 "data/maps/VermilionCity/scripts.pory"
-	goto VermilionCity_EventScript_WalkUpPier
-# 250 "data/maps/VermilionCity/scripts.pory"
-	end
-# 251 "data/maps/VermilionCity/scripts.pory"
-
-# 252 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_SailorFacesPlayer::
-# 253 "data/maps/VermilionCity/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
-# 254 "data/maps/VermilionCity/scripts.pory"
-	applymovement LOCALID_FERRY_SAILOR, Common_Movement_WalkInPlaceFasterLeft
-# 255 "data/maps/VermilionCity/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-# 256 "data/maps/VermilionCity/scripts.pory"
-	waitmovement 0
-# 257 "data/maps/VermilionCity/scripts.pory"
-	return
-# 258 "data/maps/VermilionCity/scripts.pory"
-
-# 259 "data/maps/VermilionCity/scripts.pory"
-@ After the S.S. ANNE has left: with no SEAGALLOP pass the player simply walks through to the dock;
-# 260 "data/maps/VermilionCity/scripts.pory"
-@ with one the sailor offers the ferry, and cancelling also lets the player through (EventScript_CancelSail)
-# 261 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_CheckSeagallopPresentTrigger::
-# 262 "data/maps/VermilionCity/scripts.pory"
-	goto_if_lt VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_DockOpenWalkThrough
-# 263 "data/maps/VermilionCity/scripts.pory"
-	call VermilionCity_EventScript_SailorFacesPlayer
-# 264 "data/maps/VermilionCity/scripts.pory"
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
-# 265 "data/maps/VermilionCity/scripts.pory"
-	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
-# 266 "data/maps/VermilionCity/scripts.pory"
-	goto VermilionCity_EventScript_ChooseSeagallopDestTriPass
-# 267 "data/maps/VermilionCity/scripts.pory"
+# 212 "data/maps/VermilionCity/scripts.pory"
+	setvar VAR_0x8006, SEAGALLOP_FARAWAY_ISLAND
+# 213 "data/maps/VermilionCity/scripts.pory"
+	goto EventScript_SetSail
+# 214 "data/maps/VermilionCity/scripts.pory"
 	end
-# 268 "data/maps/VermilionCity/scripts.pory"
+# 215 "data/maps/VermilionCity/scripts.pory"
 
-# 269 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_DockOpenWalkThrough::
-# 270 "data/maps/VermilionCity/scripts.pory"
-	setvar VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER, 1
-# 271 "data/maps/VermilionCity/scripts.pory"
-	releaseall
-# 272 "data/maps/VermilionCity/scripts.pory"
+# 216 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_ChooseSeagallopDestTriPass::
+# 217 "data/maps/VermilionCity/scripts.pory"
+	message VermilionCity_Text_BoardSeagallopTriPass
+# 218 "data/maps/VermilionCity/scripts.pory"
+	waitmessage
+# 219 "data/maps/VermilionCity/scripts.pory"
+	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
+# 220 "data/maps/VermilionCity/scripts.pory"
+	multichoice 19, 5, MULTICHOICE_SEAGALLOP_123, FALSE
+# 221 "data/maps/VermilionCity/scripts.pory"
+	switch VAR_RESULT
+# 222 "data/maps/VermilionCity/scripts.pory"
+	case 0, EventScript_SailToOneIsland2
+# 223 "data/maps/VermilionCity/scripts.pory"
+	case 1, EventScript_SailToTwoIsland2
+# 224 "data/maps/VermilionCity/scripts.pory"
+	case 2, EventScript_SailToThreeIsland2
+# 225 "data/maps/VermilionCity/scripts.pory"
+	case 3, EventScript_CancelSail
+# 226 "data/maps/VermilionCity/scripts.pory"
+	case 127, EventScript_CancelSail
+# 227 "data/maps/VermilionCity/scripts.pory"
 	end
-# 273 "data/maps/VermilionCity/scripts.pory"
+# 228 "data/maps/VermilionCity/scripts.pory"
 
-# 274 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_Sailor::
-# 275 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_SSAnneVisitsOnceAYear, MSGBOX_NPC
-# 276 "data/maps/VermilionCity/scripts.pory"
-	end
-# 277 "data/maps/VermilionCity/scripts.pory"
-
-# 278 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_OaksAide::
-# 279 "data/maps/VermilionCity/scripts.pory"
-	lock
-# 280 "data/maps/VermilionCity/scripts.pory"
-	faceplayer
-# 281 "data/maps/VermilionCity/scripts.pory"
-	setflag FLAG_TALKED_TO_OAKS_AIDE_IN_VERMILION
-# 282 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_Route2AideHasPackageForYou
-# 283 "data/maps/VermilionCity/scripts.pory"
+# 229 "data/maps/VermilionCity/scripts.pory"
+@ Unreachable
+# 230 "data/maps/VermilionCity/scripts.pory"
+Vermilion_EventScript_Unused::
+# 231 "data/maps/VermilionCity/scripts.pory"
 	release
-# 284 "data/maps/VermilionCity/scripts.pory"
+# 232 "data/maps/VermilionCity/scripts.pory"
 	end
-# 285 "data/maps/VermilionCity/scripts.pory"
+# 233 "data/maps/VermilionCity/scripts.pory"
 
-# 286 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_OldMan2::
-# 287 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_BuildingOnThisLand, MSGBOX_NPC
-# 288 "data/maps/VermilionCity/scripts.pory"
-	end
-# 289 "data/maps/VermilionCity/scripts.pory"
-
-# 290 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_Machop::
-# 291 "data/maps/VermilionCity/scripts.pory"
-	lock
-# 292 "data/maps/VermilionCity/scripts.pory"
-	faceplayer
-# 293 "data/maps/VermilionCity/scripts.pory"
-	waitse
-# 294 "data/maps/VermilionCity/scripts.pory"
-	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
-# 295 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_Machop
-# 296 "data/maps/VermilionCity/scripts.pory"
-	waitmoncry
-# 297 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_MachopStompingLandFlat
-# 298 "data/maps/VermilionCity/scripts.pory"
-	release
-# 299 "data/maps/VermilionCity/scripts.pory"
-	end
-# 300 "data/maps/VermilionCity/scripts.pory"
-
-# 301 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_CitySign::
-# 302 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_CitySign, MSGBOX_SIGN
-# 303 "data/maps/VermilionCity/scripts.pory"
-	end
-# 304 "data/maps/VermilionCity/scripts.pory"
-
-# 305 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_SnorlaxNotice::
-# 306 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_SnorlaxBlockingRoute12, MSGBOX_SIGN
-# 307 "data/maps/VermilionCity/scripts.pory"
-	end
-# 308 "data/maps/VermilionCity/scripts.pory"
-
-# 309 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_PokemonFanClubSign::
-# 310 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_PokemonFanClubSign, MSGBOX_SIGN
-# 311 "data/maps/VermilionCity/scripts.pory"
-	end
-# 312 "data/maps/VermilionCity/scripts.pory"
-
-# 313 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_GymSign::
-# 314 "data/maps/VermilionCity/scripts.pory"
+# 234 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_CheckTicketLeft::
+# 235 "data/maps/VermilionCity/scripts.pory"
 	lockall
-# 315 "data/maps/VermilionCity/scripts.pory"
-	famechecker FAMECHECKER_LTSURGE, 0
-# 316 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_GymSign
-# 317 "data/maps/VermilionCity/scripts.pory"
-	releaseall
-# 318 "data/maps/VermilionCity/scripts.pory"
+# 236 "data/maps/VermilionCity/scripts.pory"
+	goto VermilionCity_EventScript_CheckTicket
+# 237 "data/maps/VermilionCity/scripts.pory"
 	end
-# 319 "data/maps/VermilionCity/scripts.pory"
+# 238 "data/maps/VermilionCity/scripts.pory"
 
+# 239 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_CheckTicketRight::
+# 240 "data/maps/VermilionCity/scripts.pory"
+	lockall
+# 241 "data/maps/VermilionCity/scripts.pory"
+	goto VermilionCity_EventScript_CheckTicket
+# 242 "data/maps/VermilionCity/scripts.pory"
+	end
+# 243 "data/maps/VermilionCity/scripts.pory"
+
+# 244 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_ExitedTicketCheck::
+# 245 "data/maps/VermilionCity/scripts.pory"
+	lockall
+# 246 "data/maps/VermilionCity/scripts.pory"
+	setvar VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER, 0
+# 247 "data/maps/VermilionCity/scripts.pory"
+	releaseall
+# 248 "data/maps/VermilionCity/scripts.pory"
+	end
+# 249 "data/maps/VermilionCity/scripts.pory"
+
+# 250 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_CheckTicket::
+# 251 "data/maps/VermilionCity/scripts.pory"
+	goto_if_eq VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_CheckSeagallopPresentTrigger
+# 252 "data/maps/VermilionCity/scripts.pory"
+	call VermilionCity_EventScript_SailorFacesPlayer
+# 253 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_DoYouHaveATicket
+# 254 "data/maps/VermilionCity/scripts.pory"
+	goto_if_unset FLAG_GOT_SS_TICKET, VermilionCity_EventScript_DontHaveSSTicket
+# 255 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_FlashedSSTicket
+# 256 "data/maps/VermilionCity/scripts.pory"
+	setvar VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER, 1
+# 257 "data/maps/VermilionCity/scripts.pory"
+	releaseall
+# 258 "data/maps/VermilionCity/scripts.pory"
+	end
+# 259 "data/maps/VermilionCity/scripts.pory"
+
+# 260 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_DontHaveSSTicket::
+# 261 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_DontHaveNeededSSTicket
+# 262 "data/maps/VermilionCity/scripts.pory"
+	closemessage
+# 263 "data/maps/VermilionCity/scripts.pory"
+	goto VermilionCity_EventScript_WalkUpPier
+# 264 "data/maps/VermilionCity/scripts.pory"
+	end
+# 265 "data/maps/VermilionCity/scripts.pory"
+
+# 266 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_SailorFacesPlayer::
+# 267 "data/maps/VermilionCity/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 268 "data/maps/VermilionCity/scripts.pory"
+	applymovement LOCALID_FERRY_SAILOR, Common_Movement_WalkInPlaceFasterLeft
+# 269 "data/maps/VermilionCity/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+# 270 "data/maps/VermilionCity/scripts.pory"
+	waitmovement 0
+# 271 "data/maps/VermilionCity/scripts.pory"
+	return
+# 272 "data/maps/VermilionCity/scripts.pory"
+
+# 273 "data/maps/VermilionCity/scripts.pory"
+@ After the S.S. ANNE has left: with no SEAGALLOP pass the player simply walks through to the dock;
+# 274 "data/maps/VermilionCity/scripts.pory"
+@ with one the sailor offers the ferry, and cancelling also lets the player through (EventScript_CancelSail)
+# 275 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_CheckSeagallopPresentTrigger::
+# 276 "data/maps/VermilionCity/scripts.pory"
+	goto_if_lt VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_DockOpenWalkThrough
+# 277 "data/maps/VermilionCity/scripts.pory"
+	call VermilionCity_EventScript_SailorFacesPlayer
+# 278 "data/maps/VermilionCity/scripts.pory"
+	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
+# 279 "data/maps/VermilionCity/scripts.pory"
+	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
+# 280 "data/maps/VermilionCity/scripts.pory"
+	goto VermilionCity_EventScript_ChooseSeagallopDestTriPass
+# 281 "data/maps/VermilionCity/scripts.pory"
+	end
+# 282 "data/maps/VermilionCity/scripts.pory"
+
+# 283 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_DockOpenWalkThrough::
+# 284 "data/maps/VermilionCity/scripts.pory"
+	setvar VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER, 1
+# 285 "data/maps/VermilionCity/scripts.pory"
+	releaseall
+# 286 "data/maps/VermilionCity/scripts.pory"
+	end
+# 287 "data/maps/VermilionCity/scripts.pory"
+
+# 288 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_Sailor::
+# 289 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_SSAnneVisitsOnceAYear, MSGBOX_NPC
+# 290 "data/maps/VermilionCity/scripts.pory"
+	end
+# 291 "data/maps/VermilionCity/scripts.pory"
+
+# 292 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_OaksAide::
+# 293 "data/maps/VermilionCity/scripts.pory"
+	lock
+# 294 "data/maps/VermilionCity/scripts.pory"
+	faceplayer
+# 295 "data/maps/VermilionCity/scripts.pory"
+	setflag FLAG_TALKED_TO_OAKS_AIDE_IN_VERMILION
+# 296 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_Route2AideHasPackageForYou
+# 297 "data/maps/VermilionCity/scripts.pory"
+	release
+# 298 "data/maps/VermilionCity/scripts.pory"
+	end
+# 299 "data/maps/VermilionCity/scripts.pory"
+
+# 300 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_OldMan2::
+# 301 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_BuildingOnThisLand, MSGBOX_NPC
+# 302 "data/maps/VermilionCity/scripts.pory"
+	end
+# 303 "data/maps/VermilionCity/scripts.pory"
+
+# 304 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_Machop::
+# 305 "data/maps/VermilionCity/scripts.pory"
+	lock
+# 306 "data/maps/VermilionCity/scripts.pory"
+	faceplayer
+# 307 "data/maps/VermilionCity/scripts.pory"
+	waitse
+# 308 "data/maps/VermilionCity/scripts.pory"
+	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
+# 309 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_Machop
+# 310 "data/maps/VermilionCity/scripts.pory"
+	waitmoncry
+# 311 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_MachopStompingLandFlat
+# 312 "data/maps/VermilionCity/scripts.pory"
+	release
+# 313 "data/maps/VermilionCity/scripts.pory"
+	end
+# 314 "data/maps/VermilionCity/scripts.pory"
+
+# 315 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_CitySign::
+# 316 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_CitySign, MSGBOX_SIGN
+# 317 "data/maps/VermilionCity/scripts.pory"
+	end
+# 318 "data/maps/VermilionCity/scripts.pory"
+
+# 319 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_SnorlaxNotice::
 # 320 "data/maps/VermilionCity/scripts.pory"
-VermilionCity_EventScript_HarborSign::
+	msgbox VermilionCity_Text_SnorlaxBlockingRoute12, MSGBOX_SIGN
 # 321 "data/maps/VermilionCity/scripts.pory"
-	msgbox VermilionCity_Text_VermilionHarbor, MSGBOX_SIGN
+	end
 # 322 "data/maps/VermilionCity/scripts.pory"
+
+# 323 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_PokemonFanClubSign::
+# 324 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_PokemonFanClubSign, MSGBOX_SIGN
+# 325 "data/maps/VermilionCity/scripts.pory"
+	end
+# 326 "data/maps/VermilionCity/scripts.pory"
+
+# 327 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_GymSign::
+# 328 "data/maps/VermilionCity/scripts.pory"
+	lockall
+# 329 "data/maps/VermilionCity/scripts.pory"
+	famechecker FAMECHECKER_LTSURGE, 0
+# 330 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_GymSign
+# 331 "data/maps/VermilionCity/scripts.pory"
+	releaseall
+# 332 "data/maps/VermilionCity/scripts.pory"
+	end
+# 333 "data/maps/VermilionCity/scripts.pory"
+
+# 334 "data/maps/VermilionCity/scripts.pory"
+VermilionCity_EventScript_HarborSign::
+# 335 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_Text_VermilionHarbor, MSGBOX_SIGN
+# 336 "data/maps/VermilionCity/scripts.pory"
 	end
 
 VermillionCity_FossilNerd::
-# 325 "data/maps/VermilionCity/scripts.pory"
+# 339 "data/maps/VermilionCity/scripts.pory"
 	lock
-# 326 "data/maps/VermilionCity/scripts.pory"
+# 340 "data/maps/VermilionCity/scripts.pory"
 	faceplayer
-# 327 "data/maps/VermilionCity/scripts.pory"
+# 341 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermillionCity_FossilNerd_Text_0
-# 328 "data/maps/VermilionCity/scripts.pory"
+# 342 "data/maps/VermilionCity/scripts.pory"
 	release
 	end
 
 
 VermillionCity_BerryHouseSign::
-# 333 "data/maps/VermilionCity/scripts.pory"
+# 347 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermillionCity_BerryHouseSign_Text_0, MSGBOX_SIGN
 	end
 
 
 VermillionCity_MachopOwner::
-# 338 "data/maps/VermilionCity/scripts.pory"
+# 352 "data/maps/VermilionCity/scripts.pory"
 	lock
-# 339 "data/maps/VermilionCity/scripts.pory"
+# 353 "data/maps/VermilionCity/scripts.pory"
 	faceplayer
-# 340 "data/maps/VermilionCity/scripts.pory"
+# 354 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermillionCity_MachopOwner_Text_0
-# 341 "data/maps/VermilionCity/scripts.pory"
+# 355 "data/maps/VermilionCity/scripts.pory"
 	release
 	end
 
 
 VermillionCity_Machop::
-# 346 "data/maps/VermilionCity/scripts.pory"
+# 360 "data/maps/VermilionCity/scripts.pory"
 	lock
-# 347 "data/maps/VermilionCity/scripts.pory"
+# 361 "data/maps/VermilionCity/scripts.pory"
 	faceplayer
-# 348 "data/maps/VermilionCity/scripts.pory"
+# 362 "data/maps/VermilionCity/scripts.pory"
 	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
-# 349 "data/maps/VermilionCity/scripts.pory"
+# 363 "data/maps/VermilionCity/scripts.pory"
 	delay 40
-# 350 "data/maps/VermilionCity/scripts.pory"
+# 364 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermillionCity_Machop_Text_0
-# 351 "data/maps/VermilionCity/scripts.pory"
+# 365 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermillionCity_Machop_Text_1
-# 352 "data/maps/VermilionCity/scripts.pory"
+# 366 "data/maps/VermilionCity/scripts.pory"
 	release
 	end
 
 
 VermilionCity_Lab::
-# 356 "data/maps/VermilionCity/scripts.pory"
+# 370 "data/maps/VermilionCity/scripts.pory"
 	lock
-# 357 "data/maps/VermilionCity/scripts.pory"
+# 371 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermilionCity_Lab_Text_0
-# 358 "data/maps/VermilionCity/scripts.pory"
+# 372 "data/maps/VermilionCity/scripts.pory"
 	release
 	end
 
 
 VermilionCity_EventScript_BattleGirl::
-# 363 "data/maps/VermilionCity/scripts.pory"
+# 377 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermilionCity_EventScript_BattleGirl_Text_0, MSGBOX_NPC
 	end
 
 
 VermillionCity_FossilNerd_Text_0:
-# 327 "data/maps/VermilionCity/scripts.pory"
+# 341 "data/maps/VermilionCity/scripts.pory"
 	.string "The researchers in that lab up there\n"
 	.string "will resurrect any FOSSIL POKéMON\l"
 	.string "you may have. Now you don't have\l"
@@ -716,29 +744,29 @@ VermillionCity_FossilNerd_Text_0:
 	.string "get your mediocre ROCK monster!$"
 
 VermillionCity_BerryHouseSign_Text_0:
-# 333 "data/maps/VermilionCity/scripts.pory"
+# 347 "data/maps/VermilionCity/scripts.pory"
 	.string "VERMILION CITY BERRY HOUSE$"
 
 VermillionCity_MachopOwner_Text_0:
-# 340 "data/maps/VermilionCity/scripts.pory"
+# 354 "data/maps/VermilionCity/scripts.pory"
 	.string "MACHOP helped lay the foundation for\n"
 	.string "the BERRY HOUSE! I'm very proud of\l"
 	.string "it.$"
 
 VermillionCity_Machop_Text_0:
-# 350 "data/maps/VermilionCity/scripts.pory"
+# 364 "data/maps/VermilionCity/scripts.pory"
 	.string "MAACH!$"
 
 VermillionCity_Machop_Text_1:
-# 351 "data/maps/VermilionCity/scripts.pory"
+# 365 "data/maps/VermilionCity/scripts.pory"
 	.string "This POKéMON is proud of its work!$"
 
 VermilionCity_Lab_Text_0:
-# 357 "data/maps/VermilionCity/scripts.pory"
+# 371 "data/maps/VermilionCity/scripts.pory"
 	.string "VERMILION CITY RESEARCH LAB$"
 
 VermilionCity_EventScript_BattleGirl_Text_0:
-# 363 "data/maps/VermilionCity/scripts.pory"
+# 377 "data/maps/VermilionCity/scripts.pory"
 	.string "This town reminds me of a place\n"
 	.string "called YOKOHAMA. The weather, the\l"
 	.string "dock, the wide-open sea… It's all\l"

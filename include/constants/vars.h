@@ -23,6 +23,8 @@
 #define VAR_TEMP_F                 (TEMP_VARS_START + 0xF)
 #define TEMP_VARS_END              VAR_TEMP_F
 
+#define VAR_FARAWAY_ISLAND_STEP_COUNTER VAR_TEMP_F // MEW's hiding place, reset on entering (src/faraway_island.c)
+
 // Object event graphics IDs which can be changed by
 // script commands.
 #define VAR_OBJ_GFX_ID_0                    0x4010
@@ -225,7 +227,7 @@
 #define VAR_QLBAK_TRAINER_REMATCHES 0x40AA // array of 4
 #define VAR_QLBAK_MAP_LAYOUT        0x40AE
 
-#define VAR_0x40AF                 0x40AF
+#define VAR_MEW_QUEST              0x40AF // was VAR_0x40AF: 1 OAK gave the OLD SEA MAP, 2 VERMILION sailor saw it, 3 MEW caught, 4 OAK was told
 #define VAR_0x40B0                 0x40B0
 #define VAR_0x40B1                 0x40B1
 #define VAR_0x40B2                 0x40B2

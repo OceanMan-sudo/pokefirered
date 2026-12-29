@@ -257,7 +257,9 @@
     "SkyPillar_3F",
     "SkyPillar_4F",
     "SkyPillar_5F",
-    "SkyPillar_Top"
+    "SkyPillar_Top",
+    "FarawayIsland_Entrance",
+    "FarawayIsland_Interior"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PalletTown",

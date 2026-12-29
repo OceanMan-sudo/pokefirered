@@ -559,6 +559,7 @@ static const u8 sSeviiMapsecs[3][30] = {
         MAPSEC_ROCKET_WAREHOUSE,
         MAPSEC_LOST_CAVE,
         MAPSEC_SKY_PILLAR_2,
+        MAPSEC_FARAWAY_ISLAND,
         MAPSEC_NONE
     }, 
     [REGIONMAP_SEVII67 - 1] = 
@@ -3245,6 +3246,10 @@ static void GetPlayerPositionOnRegionMap_HandleOverrides(void)
     case MAPSEC_SKY_PILLAR_2: // open sea on the map of Islands 4 and 5
         sMapCursor->x = 3;
         sMapCursor->y = 12;
+        break;
+    case MAPSEC_FARAWAY_ISLAND: // open sea, the far corner of the same map
+        sMapCursor->x = 19;
+        sMapCursor->y = 2;
         break;
     case MAPSEC_NAVEL_ROCK:
         sMapCursor->x = 10;

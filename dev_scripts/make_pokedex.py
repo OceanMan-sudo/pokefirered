@@ -352,6 +352,7 @@ for sp in ("TREECKO", "TORCHIC", "MUDKIP"):
     OTHER[sp] = {"Gift: PROF. BIRCH's lab on Four Island, level 5 (choose one of the three)", "Gift: Seven Island, level 5, from BRENDAN (beach north of town) or MAY (SEVAULT CANYON) for beating them, if it is not the one you chose from BIRCH (needs the SAPPHIRE delivered to CELIO)"}
 OTHER["BELDUM"] = {"Gift: Pewter Museum 2F, level 5 (STEVEN, for showing him a DEOXYS)"}
 OTHER.setdefault("DEOXYS", set()).add("Battle: Birth Island, level 70, boss battle, holding a Lum Berry (AURORATICKET from STEVEN, Pewter Museum 2F)")
+OTHER.setdefault("MEW", set()).add("Battle: Faraway Island, level 30 (OLD SEA MAP from PROF. OAK for catching the first 150, then the sailor in Vermilion City)")
 OTHER.setdefault("SNORLAX", set()).add("Gift: Celadon Game Corner, level 35, shiny (the gambler, for a JACKPOT on all four new games)")
 for sp, starter in (("BULBASAUR", "CHARMANDER"), ("SQUIRTLE", "BULBASAUR"), ("CHARMANDER", "SQUIRTLE")):
     OTHER.setdefault(sp, set()).add("Gift: Oak's Lab, level 5: your starter choice, or the last one on his desk after the Champion with 60 or more species caught, if you chose %s" % SPECIES_NAMES.get(starter, starter.title()))

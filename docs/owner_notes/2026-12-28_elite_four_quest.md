@@ -1,6 +1,6 @@
 # Elite Four rematch quest and title defences
 
-Status: **the five visits and the door guard are built (28 December 2026) and wait for the owner's test.** Next: the League itself (Elite Four teams and dialogue, the empty CHAMPION's room, challengers, the last level rise).
+Status: **the five visits and the door guard are built and tested by the owner (28 December 2026: "It's all good I think", the League opened after everything).** His nine follow-up notes are built the same day (below) and wait for his look. The difficulty of BRAWLY and LANCE & CLAIR is fine (owner). Later, not next (owner): the League itself (Elite Four teams and dialogue, the empty CHAMPION's room, challengers, the last level rise).
 
 ## Built (28 December)
 - Dialogue: the owner's edited version of the [Claude doc](https://claude.ai/artifact/41KLrUC66azteBAGSKUUr2). Lines Claude had to add: the guard's "until CELIO on ONE ISLAND gets his NETWORK MACHINE linked up with HOENN", CLAIR's "Well? Shall I teach DRACO METEOR to one of your dragons?" and "Which dragon will it be?", "Take the CHARMANDER?" for the rival's gift, and Four Island's old woman now says LORELEI "spends more time at home these days" (was "has gone back").
@@ -10,6 +10,21 @@ Status: **the five visits and the door guard are built (28 December 2026) and wa
 - GYARADOS had no moves of its own in the doc (FLYGON's were left there): Claude gave WATERFALL, CRUNCH, IRON HEAD, DRAGON DANCE. MEDICHAM already learns PSYCHO POWER by level, so no new tutor was made.
 - BRAWLY and LANCE & CLAIR carry one FULL RESTORE and use the gym leader battle song (Claude's choice). DRACO METEOR costs 5,000 COINS in the prize room (Claude's choice, like EXPLOSION).
 - Played in an emulator from start to finish: all five visits, both battles, the lesson (taught, refused, wrong Pokémon), the starter (party, PC, refused), the guard with people missing, without the machine and open, and all three places before the Champion.
+
+## His nine notes after the test (built 28 December)
+1. CLAIR and LANCE both turn down when either is talked to (both look left if the player stands beside CLAIR).
+2. Once beaten, both face down for good.
+3. AGATHA is at (2, 3) and GENGAR at (1, 3): swapped, one step down.
+4. His edits in the Claude doc are in: AGATHA's "an old woman and her GENGAR", the rival's "Same people.", "nobody gets lucky THAT many times" and "Raise it right."
+5. Viridian's old man (34, 11): the scary old lady and her GENGAR, ending "What's next?" (same conditions as AGATHA being there; before that, his old "empty again" line).
+6. The VIRIDIAN GYM's guide is scared of them while AGATHA is there, in place of his GIOVANNI line. The FAME CHECKER entry still comes either way.
+7. BRUNO (44, 5) and BRAWLY (45, 5) face each other at the top of the island. They can't be talked to from the water; there is sand to land on at both sides.
+8. Once BRAWLY is beaten and the player has left the area, both are on the grass at the TANOBY RUINS' entrance, just before the water: BRUNO (65, 4), BRAWLY (66, 4), with the same lines as after the battle. SEVAULT CANYON has clones of both so they don't pop in. (The owner took back BRUNO's visit to the SAFFRON DOJO and BRAWLY's own lines the same night.)
+9. The rival's starter can't be turned down. With the party and all boxes full he keeps it and offers it again when talked to.
+
+Claude's wording, for him to change: the old man, the gym guide, and the rival's "What's the matter? No room for another POKéMON?".
+
+**Check for dead ends (28 December, emulator), all passed:** BRAWLY won and lost; LANCE & CLAIR won, lost and with one usable Pokémon; the starter to the party, to the PC and with everything full (then again with one free slot); walking between SEVAULT CANYON and the ruins before and after; the guard opening the door; a whole League rematch to the HALL OF FAME and credits. Not played: what follows the credits (the League should stay open), a full Bag, and saves made inside the changed maps. A rematch win still plays the first win's ending (OAK's "new CHAMPION", scolding the rival): to be replaced with the League rework. A full Bag only delays CLAIR's DRAGON SCALE and GIOVANNI's TM26, both can be fetched later.
 
 ## Owner's answers (28 December)
 - **Five challengers to start: rival, STEVEN, CLAIR, BRENDAN, MAY.** No OAK: he dislikes OAK as a battler in hacks. WALLACE and KAREN not for now.

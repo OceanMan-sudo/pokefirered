@@ -381,6 +381,9 @@ void StartLegendaryBattle(void)
     case SPECIES_RAYQUAZA: // Emerald's RAYQUAZA song is the same one
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RSE_VS_KYOGRE_GROUDON);
         break;
+    case SPECIES_MEW: // FARAWAY ISLAND: Emerald's own song and transition
+        CreateBattleStartTask(B_TRANSITION_GRID_SQUARES, MUS_RSE_VS_MEW);
+        break;
     case SPECIES_REGIROCK:
     case SPECIES_REGICE:
     case SPECIES_REGISTEEL:

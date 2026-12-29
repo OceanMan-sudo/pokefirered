@@ -293,7 +293,7 @@
 #define ITEM_SKY_PASS 275 // was ITEM_EON_TICKET (unused Hoenn key item): PROF. BIRCH's pass for SKY PILLAR
 #define ITEM_RED_ORB 276
 #define ITEM_BLUE_ORB 277
-#define ITEM_SCANNER 278
+#define ITEM_OLD_SEA_MAP 278 // was ITEM_SCANNER (unused Hoenn key item): PROF. OAK's map to FARAWAY ISLAND
 #define ITEM_PORTABLE_PC 279 // was ITEM_GO_GOGGLES (unused Hoenn key item): BILL's gift after the Champion
 #define ITEM_METEORITE 280
 #define ITEM_ROOM_1_KEY 281

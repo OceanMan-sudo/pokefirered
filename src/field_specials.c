@@ -2926,6 +2926,18 @@ u16 GetSafariZoneSpeciesList(u16 *out, u16 max, u8 safariSet)
     return count;
 }
 
+// Debug menu PROGRESS > KANTO 150 DONE (28 December 2026): BULBASAUR to MEWTWO, for PROF. OAK's OLD SEA MAP
+void DebugMenu_SetKantoSpeciesCaught(void)
+{
+    u16 i;
+
+    for (i = 1; i < KANTO_DEX_COUNT; i++)
+    {
+        GetSetPokedexFlag(i, FLAG_SET_SEEN);
+        GetSetPokedexFlag(i, FLAG_SET_CAUGHT);
+    }
+}
+
 // Debug menu PROGRESS > SAFARI DEX DONE (13 December 2026): every species in the four Safari areas'
 // tables (grass, surf, Rock Smash, fishing) is marked as seen and caught in the POKeDEX.
 // VAR_0x8004 = SAFARI_SET_KANTO or SAFARI_SET_HOENN

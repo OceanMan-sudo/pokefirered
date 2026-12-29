@@ -419,6 +419,7 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
 	call_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_CheckLastStarter
+	call_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_CheckMew
 	goto_if_set SHOWED_OAK_COMPLETE_DEX, PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex
 	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
 	goto_if_eq VAR_MAP_SCENE_CERULEAN_CITY_RIVAL, 1, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
@@ -427,6 +428,42 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 4, PalletTown_ProfessorOaksLab_EventScript_OakBattleMonForItToGrow
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 3, PalletTown_ProfessorOaksLab_EventScript_OakCanReachNextTownWithMon
 	msgbox PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose
+	release
+	end
+
+@ MEW (owner, 28 December 2026): with the first 150 caught, OAK gives the OLD SEA MAP to FARAWAY ISLAND.
+@ VAR_MEW_QUEST: 1 he gave it, 2 the VERMILION sailor saw it, 3 MEW caught, 4 he was told
+PalletTown_ProfessorOaksLab_EventScript_CheckMew::
+	goto_if_eq VAR_MEW_QUEST, 1, PalletTown_ProfessorOaksLab_EventScript_RemindOldSeaMap
+	goto_if_eq VAR_MEW_QUEST, 2, PalletTown_ProfessorOaksLab_EventScript_RemindOldSeaMap
+	goto_if_eq VAR_MEW_QUEST, 3, PalletTown_ProfessorOaksLab_EventScript_SeesMew
+	goto_if_ge VAR_MEW_QUEST, 4, EventScript_Return
+	specialvar VAR_RESULT, HasAllKantoMons
+	goto_if_eq VAR_RESULT, FALSE, EventScript_Return
+	checkitemspace ITEM_OLD_SEA_MAP
+	goto_if_eq VAR_RESULT, FALSE, PalletTown_ProfessorOaksLab_EventScript_NoRoomForOldSeaMap
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	msgbox PalletTown_ProfessorOaksLab_Text_OakAll150Caught
+	giveitem_msg PalletTown_ProfessorOaksLab_Text_ReceivedOldSeaMapFromOak, ITEM_OLD_SEA_MAP, 1, MUS_OBTAIN_KEY_ITEM
+	setvar VAR_MEW_QUEST, 1
+	msgbox PalletTown_ProfessorOaksLab_Text_OakAboutOldSeaMap
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_NoRoomForOldSeaMap::
+	msgbox PalletTown_ProfessorOaksLab_Text_OakBagFullOldSeaMap
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_RemindOldSeaMap::
+	msgbox PalletTown_ProfessorOaksLab_Text_OakInvestigatedOldSeaMap
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_SeesMew::
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	msgbox PalletTown_ProfessorOaksLab_Text_OakSeesMew
+	setvar VAR_MEW_QUEST, 4
 	release
 	end
 

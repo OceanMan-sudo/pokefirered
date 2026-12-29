@@ -519,4 +519,9 @@ gSpecials::
 	def_special PlaySoloDodrioBerryPicking
 	def_special PartyHasBodyColor
 	def_special GetDirectionToSelectedNpc
+	def_special SetMewAboveGrass
+	def_special DestroyMewEmergingGrassSprite
+	def_special SavePalettesBeforeFade
+	def_special RestorePalettesAfterFade
+	def_special DebugMenu_SetKantoSpeciesCaught
 gSpecialsEnd::

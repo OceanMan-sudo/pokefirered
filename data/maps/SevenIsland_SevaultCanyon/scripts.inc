@@ -3,10 +3,16 @@ SevenIsland_SevaultCanyon_MapScripts::
 	.byte 0
 
 SevenIsland_SevaultCanyon_OnTransition::
+	call_if_not_defeated TRAINER_LEADER_BRAWLY, SevenIsland_SevaultCanyon_EventScript_HideBrunoAndBrawly
 	call_if_eq VAR_MAY_SCENE, 0, SevenIsland_SevaultCanyon_EventScript_HideMay
 	call EventScript_CheckMayIsBack
 	call_if_eq VAR_RESULT, TRUE, SevenIsland_SevaultCanyon_EventScript_HideMay
 	end
+
+@ BRUNO and BRAWLY by the water in TANOBY RUINS, seen from here (clones); there once BRAWLY is beaten
+SevenIsland_SevaultCanyon_EventScript_HideBrunoAndBrawly::
+	setflag FLAG_TEMP_3
+	return
 
 SevenIsland_SevaultCanyon_EventScript_RouteSign::
 	msgbox SevenIsland_SevaultCanyon_Text_RouteSign, MSGBOX_SIGN

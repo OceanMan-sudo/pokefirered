@@ -106,6 +106,7 @@ SECTIONS {
         src/script.o(.text);
         src/scrcmd.o(.text);
         src/field_control_avatar.o(.text);
+        src/faraway_island.o(.text);
         src/event_data.o(.text);
         src/coord_event_weather.o(.text);
         src/field_tasks.o(.text);
@@ -532,6 +533,7 @@ SECTIONS {
         src/battle_message.o(.rodata);
         src/save.o(.rodata);
         src/field_effect_helpers.o(.rodata);
+        src/faraway_island.o(.rodata);
         src/battle_controller_safari.o(.rodata);
         src/battle_anim_effects_3.o(.rodata);
         src/learn_move.o(.rodata);
@@ -1001,6 +1003,8 @@ SECTIONS {
         sound/songs/midi/mus_rse_vs_kyogre_groudon.o(.rodata);
         sound/songs/midi/mus_rse_mt_chimney.o(.rodata);
         sound/songs/midi/mus_rse_vs_wild.o(.rodata);
+        sound/songs/midi/mus_rse_vs_mew.o(.rodata);
+        sound/songs/midi/mus_rse_abandoned_ship.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 

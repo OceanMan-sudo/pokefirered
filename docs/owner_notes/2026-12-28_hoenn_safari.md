@@ -56,8 +56,8 @@ Read from `pokedex/`, every gift, item and trade script and the wonder trade poo
 
 | Missing | Why |
 |---|---|
-| MEW, CELEBI, JIRACHI | No source at all |
-| One of the three KANTO starter lines | You get your own and OAK's last one; the rival has the third |
+| CELEBI, JIRACHI | No source at all (MEW: [FARAWAY ISLAND](2026-12-28_mew_faraway_island.md), built 28 December) |
+| ~~One of the three KANTO starter lines~~ | Solved 28 December: the rival gives the third in PALLET ([notes](2026-12-28_elite_four_quest.md)) |
 | RAIKOU, ENTEI and SUICUNE | No longer roam (28 December); encounters still to be made |
 
 - **Both Mt. Moon fossils** can be had (owner's correction, 28 December): the HIKER in the Cinnabar Lab entrance gives the one you didn't pick for a DELIBIRD (Seafoam B4F grass, or 500 COINS), and either lab revives it.
@@ -66,7 +66,7 @@ Read from `pokedex/`, every gift, item and trade script and the wonder trade poo
 - **All three JOHTO starters** come in one save (owner's correction, 28 December): the Celadon Hotel (your starter's type), Silph Co. 4F (strong against it) and the ROOST CAFE's aide for a hatched TOGEPI (weak to it).
 - **All three HOENN starters** come from BIRCH, BRENDAN and MAY; the HOENN weather trio and the REGIS are in.
 
-The third KANTO starter, the beasts and the mythicals each need their own answer.
+The beasts and the mythicals each need their own answer.
 
 ## What he has said before
 - 13 December: the Safari challenge's nephew (Fuchsia office) hints at more Safari additions, meaning the HOENN SAFARI ([notes](2026-12-13_fuchsia_plan.md)).
@@ -76,5 +76,5 @@ The third KANTO starter, the beasts and the mythicals each need their own answer
 - 27 December: the postgame is full of HOENN POKéMON; KECLEON, TROPIUS and ABSOL were kept for the Safari (KECLEON has since become the PAINTERS' gift).
 
 ## Still open
-- How should the third KANTO starter, the beasts, MEW, CELEBI and JIRACHI come: quests of their own? (MEW: his FARAWAY ISLAND idea needs the starter first.)
+- How should the beasts, CELEBI and JIRACHI come: quests of their own? (MEW: [FARAWAY ISLAND](2026-12-28_mew_faraway_island.md).)
 - Free save flags are few: 0x078 and 0x07F ([FLAGS](../../FLAGS.md)); variables from 0x40A5.

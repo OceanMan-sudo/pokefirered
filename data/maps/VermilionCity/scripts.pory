@@ -145,6 +145,7 @@ VermilionCity_EventScript_CheckSeagallopPresent::
 VermilionCity_EventScript_ChooseSeagallopDestRainbowPass::
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
+	call_if_eq VAR_MEW_QUEST, 1, VermilionCity_EventScript_ShowOldSeaMap
 	call VermilionCity_EventScript_CheckHasMysticTicket
 	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_HasMysticTicket
 	call VermilionCity_EventScript_CheckHasAuroraTicket
@@ -154,6 +155,12 @@ VermilionCity_EventScript_ChooseSeagallopDestRainbowPass::
 	waitmessage
 	goto EventScript_SeviiDestinations
 	end
+
+@ PROF. OAK's OLD SEA MAP (owner, 28 December 2026): FARAWAY ISLAND joins the list
+VermilionCity_EventScript_ShowOldSeaMap::
+	setvar VAR_MEW_QUEST, 2
+	msgbox VermilionCity_Text_OldSeaMapFarawayIsland
+	return
 
 VermilionCity_EventScript_HasMysticTicket::
 	call_if_unset FLAG_SHOWN_MYSTIC_TICKET, VermilionCity_EventScript_ShowMysticTicket
@@ -196,6 +203,13 @@ EventScript_SailToBirthIsland::
 	msgbox VermilionCity_Text_Seagallop12Departing
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 	setvar VAR_0x8006, SEAGALLOP_BIRTH_ISLAND
+	goto EventScript_SetSail
+	end
+
+EventScript_SailToFarawayIsland::
+	msgbox VermilionCity_Text_Seagallop12Departing
+	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
+	setvar VAR_0x8006, SEAGALLOP_FARAWAY_ISLAND
 	goto EventScript_SetSail
 	end
 

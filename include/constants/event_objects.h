@@ -269,4 +269,6 @@
 #define LOCALID_UNION_ROOM_PLAYER_2 8
 #define LOCALID_UNION_ROOM_PLAYER_1 9
 
+#define LOCALID_FARAWAY_ISLAND_MEW 1 // FarawayIsland_Interior's only object, also used by src/faraway_island.c
+
 #endif // GUARD_CONSTANTS_EVENT_OBJECTS_H

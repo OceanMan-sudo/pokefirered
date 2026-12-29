@@ -840,3 +840,15 @@ const struct Tileset gTileset_SkyPillar =
     .metatileAttributes = gMetatileAttributes_SkyPillar,
     .callback = InitTilesetAnim_SkyPillar,
 };
+
+// FARAWAY ISLAND: Emerald's own (dev_scripts/faraway_island/build.py)
+const struct Tileset gTileset_FarawayIsland =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FarawayIsland,
+    .palettes = gTilesetPalettes_FarawayIsland,
+    .metatiles = gMetatiles_FarawayIsland,
+    .metatileAttributes = gMetatileAttributes_FarawayIsland,
+    .callback = InitTilesetAnim_FarawayIsland,
+};
