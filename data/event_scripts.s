@@ -1487,5 +1487,7 @@ Text_TestMsg::
 	.include "data/maps/FarawayIsland_Interior/scripts.inc"
 	.include "data/maps/FarawayIsland_Interior/text.inc"
 	.include "data/maps/VermilionSeapath/scripts.inc"
+	.include "data/maps/ThunderCavern_Entrance/scripts.inc"
+	.include "data/maps/ThunderCavern/scripts.inc"
 	.include "data/maps/CinnabarIsland_LegendsHouse/scripts.inc"
 	.include "data/maps/PowerPlant/text.inc"

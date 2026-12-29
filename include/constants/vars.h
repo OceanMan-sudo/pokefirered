@@ -228,7 +228,7 @@
 #define VAR_QLBAK_MAP_LAYOUT        0x40AE
 
 #define VAR_MEW_QUEST              0x40AF // was VAR_0x40AF: 1 OAK gave the OLD SEA MAP, 2 VERMILION sailor saw it, 3 MEW caught, 4 OAK was told
-#define VAR_0x40B0                 0x40B0
+#define VAR_RAIKOU                 0x40B0 // was VAR_0x40B0: 1 it ran into the back room, 2 beaten and gone, 3 caught (29 December 2026)
 #define VAR_0x40B1                 0x40B1
 #define VAR_0x40B2                 0x40B2
 #define VAR_0x40B3                 0x40B3

@@ -1152,5 +1152,5 @@ void SlightlyDarkenPalsInWeather(u16 *palbuf, u16 *unused, u32 size)
 void DoScriptedThunderFlash(void)
 {
     if (gWeatherPtr->palProcessingState == WEATHER_PAL_STATE_IDLE)
-        WeatherBeginGammaFade(19, 3, 5);
+        WeatherBeginGammaFade(19, gWeatherPtr->gammaTargetIndex, 5); // 3 in rain, 0 (normal light) in THUNDER CAVERN
 }

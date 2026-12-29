@@ -26,7 +26,10 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Pikachu.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Thunder Cavern | Grass | 43–44 | 10% |
+| Thunder Cavern Entrance | Grass | 43–44 | 10% |
 
 ## Level-up moves
 

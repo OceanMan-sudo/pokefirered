@@ -3239,6 +3239,10 @@ static void GetPlayerPositionOnRegionMap_HandleOverrides(void)
         sMapCursor->x = 15;
         sMapCursor->y = 0;
         break;
+    case MAPSEC_THUNDER_CAVERN: // as the VERMILION SEAPATH
+        sMapCursor->x = 13;
+        sMapCursor->y = 9;
+        break;
     case MAPSEC_STRANGE_CAVE: // as ROUTE 21's south half
         sMapCursor->x = 4;
         sMapCursor->y = 13;

@@ -853,7 +853,7 @@ EventScript_DebugBattleKind::
 @ Brings the legendary back (even if it was caught or beaten) and drops the player a few steps away,
 @ so its scene, battle and music play exactly as in the game
 EventScript_DebugBattleLegend::
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_LegendLatios, DebugMenu_Text_LegendMew, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_LegendLatios, DebugMenu_Text_LegendMew, DebugMenu_Text_LegendRaikou, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugLegendZapdos
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugLegendArticuno
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugLegendMoltres
@@ -871,6 +871,7 @@ EventScript_DebugBattleLegend::
 	goto_if_eq VAR_RESULT, 14, EventScript_DebugLegendLatias
 	goto_if_eq VAR_RESULT, 15, EventScript_DebugLegendLatios
 	goto_if_eq VAR_RESULT, 16, EventScript_DebugLegendMew
+	goto_if_eq VAR_RESULT, 17, EventScript_DebugLegendRaikou
 	goto EventScript_DebugBattleKind
 
 @ No warp: a fresh LATIAS or LATIOS roams, and is on this route if the player stands on a KANTO route
@@ -959,6 +960,15 @@ EventScript_DebugLegendMew::
 	setvar VAR_MEW_QUEST, 2
 	call EventScript_DebugBeforeWarp
 	warp MAP_FARAWAY_ISLAND_INTERIOR, 12, 18
+	waitstate
+	releaseall
+	end
+
+@ From the entrance, so the whole scene plays
+EventScript_DebugLegendRaikou::
+	setvar VAR_RAIKOU, 0
+	call EventScript_DebugBeforeWarp
+	warp MAP_THUNDER_CAVERN_ENTRANCE, 7, 11
 	waitstate
 	releaseall
 	end
@@ -1721,6 +1731,9 @@ DebugMenu_Text_RoamerHere::
 
 DebugMenu_Text_LegendMew::
     .string "MEW$"
+
+DebugMenu_Text_LegendRaikou::
+    .string "RAIKOU$"
 
 DebugMenu_Text_Kanto150::
     .string "KANTO 150 DONE$"

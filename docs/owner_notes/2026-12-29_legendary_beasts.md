@@ -17,11 +17,18 @@
 ## The owner's plan (29 December)
 - One beast at a time, RAIKOU first. Show a picture of each new area before building it.
 - **RAIKOU:** west of Vermilion. **ENTEI:** a new volcano west of Cinnabar, hinted at by an NPC there. **SUICUNE:** a forest with water, maybe near Viridian.
-- Suggested by Claude, not settled: 2-3 dark cave rooms with lightning for RAIKOU, a climb to a crater for ENTEI, a misty forest off Viridian's eastern lake for SUICUNE; whether they are boss fights like ZAPDOS.
+- Suggested by Claude, not settled: a climb to a crater for ENTEI, a misty forest off Viridian's eastern lake for SUICUNE.
 
 ## VERMILION SEAPATH (built 29 December, waiting for the owner's test)
 - He approved the picture, then asked for: a BATTLE GIRL who talks about training, the way opening with the **7th badge** (the sailor says lightning destroyed the rocks), no gap in the rocks at the join, and its own name sign.
 - 34x24. SAILOR (14, 14), TUBER (16, 15), BATTLE GIRL (7, 15). The Vermilion dock SAILOR has the lightning line from the 7th badge on, instead of the S.S. ANNE one. Lines are Claude's drafts.
 - Claude's choices: Vermilion's water table (nearby places share one), the sea routes' music, ordinary day and night.
-- **The cave is closed:** "Sparks leap across the mouth of the cave!" until its rooms exist.
 - Checked in an emulator: closed before the badge (all four rows), open after it, the name sign, every line, night, the Town Map.
+
+## THUNDER CAVERN and RAIKOU (built 29 December, waiting for the owner's test)
+- His idea: a simple cave where RAIKOU appears and runs off deeper; an entrance room, then a second room that isn't just a hallway; NAVEL ROCK's tileset; a few wild POKeMON; a **boss battle at Lv 50** with CALM MIND, THUNDERBOLT, EXTREMESPEED and SHADOW BALL. He approved the picture and may make the rooms bigger himself in Porymap.
+- Open from the 7th badge, like the beach.
+- Wild (both rooms, not on RAIKOU's platform): GOLBAT 40-42 (40%), ELECTRODE 41-43 (30%), MAGNETON 41-43 (20%), RAICHU 43-44 (10%).
+- Claude's choices: the name THUNDER CAVERN, LUM BERRY, a RARE CANDY in the back room's top-left corner, no weather of its own.
+- Checked in an emulator: the scene, wild battles, the safe platform, the boss caught, let go, run from, its return after a Hall of Fame, the item, the exits and the Town Map.
+- **Next: a RAIKOU overworld sprite of our own** (owner). FireRed's is 16x16 with a single pose. He has reference sprites in a "context folder" that the chat of 29 December couldn't see: ask him to attach them.

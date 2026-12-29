@@ -704,3 +704,7 @@ SilphCo_4F_EventScript_ItemTM41::
 DiglettsCave_B1F_EventScript_ItemSoftSand::
 	finditem ITEM_SOFT_SAND
 	end
+
+ThunderCavern_EventScript_ItemRareCandy::
+	finditem ITEM_RARE_CANDY
+	end

@@ -30,6 +30,8 @@
 | Cerulean Cave 1F | Grass | 58 | 5% |
 | Cerulean Cave 2F | Grass | 61 | 4% |
 | Cerulean Cave B1F | Grass | 64 | 4% |
+| Thunder Cavern | Grass | 41–43 | 30% |
+| Thunder Cavern Entrance | Grass | 41–43 | 30% |
 
 - Battle: Power Plant, level 40
 - In-game trade for Raichu

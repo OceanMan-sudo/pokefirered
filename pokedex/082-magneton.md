@@ -31,6 +31,8 @@
 | Cerulean Cave 2F | Grass | 52 | 10% |
 | Cerulean Cave B1F | Grass | 55 | 10% |
 | Power Plant | Grass | 36–38 | 10% |
+| Thunder Cavern | Grass | 41–43 | 20% |
+| Thunder Cavern Entrance | Grass | 41–43 | 20% |
 
 ## Level-up moves
 

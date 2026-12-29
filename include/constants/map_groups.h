@@ -221,6 +221,8 @@
 #define MAP_SKY_PILLAR_TOP                              (78 | (2 << 8))
 #define MAP_FARAWAY_ISLAND_ENTRANCE                     (79 | (2 << 8))
 #define MAP_FARAWAY_ISLAND_INTERIOR                     (80 | (2 << 8))
+#define MAP_THUNDER_CAVERN_ENTRANCE                     (81 | (2 << 8))
+#define MAP_THUNDER_CAVERN                              (82 | (2 << 8))
 
 // gMapGroup_TownsAndRoutes
 #define MAP_PALLET_TOWN                          (0 | (3 << 8))

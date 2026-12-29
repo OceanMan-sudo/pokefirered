@@ -211,8 +211,9 @@
 #define MAPSEC_FARAWAY_ISLAND               0xC9
 #define MAPSEC_SPECIAL_AREA                 0xCA
 #define MAPSEC_VERMILION_SEAPATH            0xCB // new names go here, last, so POKeMON keep their "met at" place
-#define MAPSEC_NONE                         0xCC
-#define MAPSEC_COUNT                        0xCD
+#define MAPSEC_THUNDER_CAVERN               0xCC
+#define MAPSEC_NONE                         0xCD
+#define MAPSEC_COUNT                        0xCE
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE

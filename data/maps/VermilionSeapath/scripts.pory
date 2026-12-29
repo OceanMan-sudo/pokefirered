@@ -1,7 +1,6 @@
 # VERMILION SEAPATH: RAIKOU's beach, west of Vermilion City (owner, 29 December 2026). Reached by SURF once the
 # 7th badge has cleared the rocks (VermilionCity_OnLoad). Drawn by dev_scripts/vermilion_seapath/build.py.
-# The cave has no rooms yet: its door (11, 12) is solid and only shows a message. When it is built, clear the
-# door's collision and put a warp there in place of the CaveMouth sign.
+# The cave door leads to THUNDER CAVERN.
 mapscripts VermilionSeapath_MapScripts {}
 
 script VermilionSeapath_EventScript_Sailor {
@@ -16,10 +15,5 @@ script VermilionSeapath_EventScript_Tuber {
 
 script VermilionSeapath_EventScript_BattleGirl {
     msgbox(format("I come out here to train. Kicking in deep sand makes your legs twice as strong!\pLately all my hair stands on end when I get close to that cave.\pThat has to be my fighting spirit! …Right?", 200), MSGBOX_NPC)
-    end
-}
-
-script VermilionSeapath_EventScript_CaveMouth {
-    msgbox(format("Sparks leap across the mouth of the cave! It's too dangerous to go in now.", 200), MSGBOX_SIGN)
     end
 }

@@ -25,6 +25,7 @@ EventScript_ResetLegendaries::
 	call_if_unset FLAG_CAUGHT_GROUDON, EventScript_RespawnGroudon
 	call_if_unset FLAG_CAUGHT_KYOGRE, EventScript_RespawnKyogre
 	call_if_unset FLAG_CAUGHT_RAYQUAZA, EventScript_RespawnRayquaza
+	call_if_eq VAR_RAIKOU, 2, EventScript_RespawnRaikou
 	call_if_eq VAR_HOENN_SAFARI_CHALLENGE, 2, EventScript_RespawnRoamer
 	call_if_eq VAR_HOENN_SAFARI_CHALLENGE, 4, EventScript_RespawnRoamer
 	return
@@ -72,6 +73,11 @@ EventScript_RespawnKyogre::
 @ The SKY PILLAR RAYQUAZA too
 EventScript_RespawnRayquaza::
 	clearflag FLAG_FOUGHT_RAYQUAZA
+	return
+
+@ The THUNDER CAVERN RAIKOU too (it waits in the back room; the entrance scene plays only once)
+EventScript_RespawnRaikou::
+	setvar VAR_RAIKOU, 1
 	return
 
 @ LATIAS or LATIOS roams KANTO again after every Hall of Fame until it is caught
