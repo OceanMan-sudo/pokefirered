@@ -63,7 +63,9 @@
 - **Next: SUICUNE.** His first idea: a forest with water, maybe near Viridian. Ask for his plan, then mockups before building.
 
 ## SUICUNE (plan settled 29 December; pictures wait for the owner's answer, nothing built)
-- **Location (owner):** a forest east of Viridian, by SURF across the pond on the city's east side (46-59, 18-22). That pond is closed at the map's edge today (column 59 is bank), so open it: 423 to 422, 431 to 430. Town Map square (5, 8) is free.
+- **Location (owner):** a forest east of Viridian. Town Map square (5, 8) is free.
+- **His notes on the first pictures (29 December):** no water leading into or out of an area; forest-style trees all the way to the left edge; shores plain, not jagged; CRYSTALMERE's entrance on the lake's middle line. He places the item balls himself. **Build nothing until he approves the second pictures.**
+- **Second pictures:** you walk in from Viridian's grass south of the pond (Viridian rows 23-26; two rows of its border trees, 58-59, go). The forest's river fills the way across, so SURF is still needed for SUICUNE; the first clearing is open from the start of the game.
 - **No lock (owner):** no ROCK SMASH rocks. SURF is enough; SUICUNE may be fought early, "they gotta fight for it".
 - **Names:** SERENE WOODS (owner) for the forest; CRYSTALMERE (owner's suggestion, instead of CRYSTAL LAKE) for the lake.
 - **Mood (owner):** quiet, eerie, misty. **Scene (approved):** the mist thins, SUICUNE stands on the water, looks at you, then runs off across the surface: "It vanished toward the lake!"
@@ -72,7 +74,7 @@
 - **Wild POKeMON, SURF only (owner):** POLIWAG, POLIWHIRL, MISDREAVUS, SKIPLOOM, and MURKROW if there is room (there is: five slots). Suggested, not answered: POLIWAG 40% (30-33), POLIWHIRL 20% (34-37), MISDREAVUS 20% (34-37), SKIPLOOM 15% (33-36), MURKROW 5% (35-38). No long grass; rods share Viridian's table unless he says otherwise.
 - **CELEBI (owner):** this would be a great place for it later. He asked for a shrine if it looks good. It is drawn (original art, `shrine()` in the script) on the lake's north shore; only scenery until CELEBI's quest.
 - **Pictures:** [SERENE WOODS](serene_woods.png) ([mist](serene_woods_mist.png)), [CRYSTALMERE](crystalmere.png) ([mist](crystalmere_mist.png)), drawn by `dev_scripts/serene_woods/mockup.py`.
-- **For the build:** the woods need their own tileset: Viridian City's tiles first and unchanged, then Viridian Forest's trees, the shrine and two new water corners (`BL`, `BR`). The first eight columns must use General tiles only, and Viridian's house at (51-55, 24-28) must still draw right from the woods. Woods row y is Viridian's row y+6.
+- **For the build:** one new tileset for SERENE WOODS, CRYSTALMERE **and Viridian City**: Viridian City's tiles first and unchanged, then Viridian Forest's trees (35 tiles, palette 8 there; Viridian leaves 7 and 11 free), the shrine and two new water corners (`BL`, `BR`; only the lake needs them). Then both sides of the border draw right. Woods row y is Viridian's row y+4; the woods' top opening is columns 24-29, the lake's bottom one 15-20.
 - SUICUNE's sprite is on his sheet (project file 26795.png); facing down is cell (650, 1489).
 - Save space: variable 0x40B2, flags from 0x204.
 
