@@ -48,9 +48,12 @@ script CinnabarVolcano_Crater_EventScript_Entei {
         release
         end
     }
-    # Let go, or the player ran (owner, 29 December): it leaves and comes back after the next Hall of Fame
-    clearflag(FLAG_BOSS_EXHAUSTED)
-    setvar(VAR_ENTEI, 2)
+    # As the birds (owner, 29 December): worn down and let go, it comes back after the next Hall of Fame. If the player ran
+    # before that, it leaves too, but is back on the next visit.
+    if (flag(FLAG_BOSS_EXHAUSTED)) {
+        clearflag(FLAG_BOSS_EXHAUSTED)
+        setvar(VAR_ENTEI, 2)
+    }
     playmoncry(SPECIES_ENTEI, CRY_MODE_NORMAL)
     waitmoncry
     copyvar(VAR_0x8004, VAR_LAST_TALKED)

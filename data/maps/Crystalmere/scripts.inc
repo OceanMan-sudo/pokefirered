@@ -89,37 +89,36 @@ Crystalmere_EventScript_Suicune::
 # 47 "data/maps/Crystalmere/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_CAUGHT
 	goto_if_eq Crystalmere_EventScript_Suicune_2
-# 54 "data/maps/Crystalmere/scripts.pory"
-	clearflag FLAG_BOSS_EXHAUSTED
 # 55 "data/maps/Crystalmere/scripts.pory"
-	setvar VAR_SUICUNE, 2
-# 56 "data/maps/Crystalmere/scripts.pory"
-	playmoncry SPECIES_SUICUNE, CRY_MODE_NORMAL
-# 57 "data/maps/Crystalmere/scripts.pory"
-	waitmoncry
-# 59 "data/maps/Crystalmere/scripts.pory"
-	playse SE_M_WATERFALL
-# 60 "data/maps/Crystalmere/scripts.pory"
-	compare VAR_FACING, DIR_NORTH
-	goto_if_eq Crystalmere_EventScript_Suicune_5
-# 62 "data/maps/Crystalmere/scripts.pory"
-	compare VAR_FACING, DIR_SOUTH
-	goto_if_eq Crystalmere_EventScript_Suicune_6
-# 64 "data/maps/Crystalmere/scripts.pory"
-	compare VAR_FACING, DIR_WEST
-	goto_if_eq Crystalmere_EventScript_Suicune_7
-# 67 "data/maps/Crystalmere/scripts.pory"
-	applymovement VAR_LAST_TALKED, Crystalmere_Movement_RunRight
+	goto_if_set FLAG_BOSS_EXHAUSTED, Crystalmere_EventScript_Suicune_5
 Crystalmere_EventScript_Suicune_4:
-# 69 "data/maps/Crystalmere/scripts.pory"
-	waitmovement 0
+# 59 "data/maps/Crystalmere/scripts.pory"
+	playmoncry SPECIES_SUICUNE, CRY_MODE_NORMAL
+# 60 "data/maps/Crystalmere/scripts.pory"
+	waitmoncry
+# 62 "data/maps/Crystalmere/scripts.pory"
+	playse SE_M_WATERFALL
+# 63 "data/maps/Crystalmere/scripts.pory"
+	compare VAR_FACING, DIR_NORTH
+	goto_if_eq Crystalmere_EventScript_Suicune_8
+# 65 "data/maps/Crystalmere/scripts.pory"
+	compare VAR_FACING, DIR_SOUTH
+	goto_if_eq Crystalmere_EventScript_Suicune_9
+# 67 "data/maps/Crystalmere/scripts.pory"
+	compare VAR_FACING, DIR_WEST
+	goto_if_eq Crystalmere_EventScript_Suicune_10
 # 70 "data/maps/Crystalmere/scripts.pory"
-	removeobject VAR_LAST_TALKED
-# 71 "data/maps/Crystalmere/scripts.pory"
-	msgbox Crystalmere_EventScript_Suicune_Text_0
+	applymovement VAR_LAST_TALKED, Crystalmere_Movement_RunRight
+Crystalmere_EventScript_Suicune_7:
 # 72 "data/maps/Crystalmere/scripts.pory"
-	closemessage
+	waitmovement 0
 # 73 "data/maps/Crystalmere/scripts.pory"
+	removeobject VAR_LAST_TALKED
+# 74 "data/maps/Crystalmere/scripts.pory"
+	msgbox Crystalmere_EventScript_Suicune_Text_0
+# 75 "data/maps/Crystalmere/scripts.pory"
+	closemessage
+# 76 "data/maps/Crystalmere/scripts.pory"
 	release
 	end
 
@@ -133,105 +132,112 @@ Crystalmere_EventScript_Suicune_2:
 	end
 
 Crystalmere_EventScript_Suicune_5:
-# 61 "data/maps/Crystalmere/scripts.pory"
+# 56 "data/maps/Crystalmere/scripts.pory"
+	clearflag FLAG_BOSS_EXHAUSTED
+# 57 "data/maps/Crystalmere/scripts.pory"
+	setvar VAR_SUICUNE, 2
+	goto Crystalmere_EventScript_Suicune_4
+
+Crystalmere_EventScript_Suicune_8:
+# 64 "data/maps/Crystalmere/scripts.pory"
 	applymovement VAR_LAST_TALKED, Crystalmere_Movement_RunUp
-	goto Crystalmere_EventScript_Suicune_4
+	goto Crystalmere_EventScript_Suicune_7
 
-Crystalmere_EventScript_Suicune_6:
-# 63 "data/maps/Crystalmere/scripts.pory"
+Crystalmere_EventScript_Suicune_9:
+# 66 "data/maps/Crystalmere/scripts.pory"
 	applymovement VAR_LAST_TALKED, Crystalmere_Movement_RunDown
-	goto Crystalmere_EventScript_Suicune_4
+	goto Crystalmere_EventScript_Suicune_7
 
-Crystalmere_EventScript_Suicune_7:
-# 65 "data/maps/Crystalmere/scripts.pory"
+Crystalmere_EventScript_Suicune_10:
+# 68 "data/maps/Crystalmere/scripts.pory"
 	applymovement VAR_LAST_TALKED, Crystalmere_Movement_RunLeft
-	goto Crystalmere_EventScript_Suicune_4
+	goto Crystalmere_EventScript_Suicune_7
 
 
-# 81 "data/maps/Crystalmere/scripts.pory"
+# 84 "data/maps/Crystalmere/scripts.pory"
 Crystalmere_Movement_RunUp:
-# 82 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_up
-# 82 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_up
-# 82 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_up
-# 82 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_up
-# 82 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_up
-# 82 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_up
-# 82 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_up
-	step_end
-
 # 85 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_up
+# 85 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_up
+# 85 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_up
+# 85 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_up
+# 85 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_up
+# 85 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_up
+# 85 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_up
+	step_end
+
+# 88 "data/maps/Crystalmere/scripts.pory"
 Crystalmere_Movement_RunDown:
-# 86 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_down
-# 86 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_down
-# 86 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_down
-# 86 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_down
-# 86 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_down
-# 86 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_down
-# 86 "data/maps/Crystalmere/scripts.pory"
-	walk_faster_down
-	step_end
-
 # 89 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_down
+# 89 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_down
+# 89 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_down
+# 89 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_down
+# 89 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_down
+# 89 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_down
+# 89 "data/maps/Crystalmere/scripts.pory"
+	walk_faster_down
+	step_end
+
+# 92 "data/maps/Crystalmere/scripts.pory"
 Crystalmere_Movement_RunLeft:
-# 90 "data/maps/Crystalmere/scripts.pory"
+# 93 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_left
-# 90 "data/maps/Crystalmere/scripts.pory"
+# 93 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_left
-# 90 "data/maps/Crystalmere/scripts.pory"
+# 93 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_left
-# 90 "data/maps/Crystalmere/scripts.pory"
+# 93 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_left
-# 90 "data/maps/Crystalmere/scripts.pory"
+# 93 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_left
-# 90 "data/maps/Crystalmere/scripts.pory"
+# 93 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_left
-# 90 "data/maps/Crystalmere/scripts.pory"
+# 93 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_left
-# 90 "data/maps/Crystalmere/scripts.pory"
+# 93 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_left
-# 90 "data/maps/Crystalmere/scripts.pory"
+# 93 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_left
 	step_end
 
-# 93 "data/maps/Crystalmere/scripts.pory"
+# 96 "data/maps/Crystalmere/scripts.pory"
 Crystalmere_Movement_RunRight:
-# 94 "data/maps/Crystalmere/scripts.pory"
+# 97 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_right
-# 94 "data/maps/Crystalmere/scripts.pory"
+# 97 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_right
-# 94 "data/maps/Crystalmere/scripts.pory"
+# 97 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_right
-# 94 "data/maps/Crystalmere/scripts.pory"
+# 97 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_right
-# 94 "data/maps/Crystalmere/scripts.pory"
+# 97 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_right
-# 94 "data/maps/Crystalmere/scripts.pory"
+# 97 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_right
-# 94 "data/maps/Crystalmere/scripts.pory"
+# 97 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_right
-# 94 "data/maps/Crystalmere/scripts.pory"
+# 97 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_right
-# 94 "data/maps/Crystalmere/scripts.pory"
+# 97 "data/maps/Crystalmere/scripts.pory"
 	walk_faster_right
 	step_end
 
 Crystalmere_EventScript_Suicune_Text_0:
-# 71 "data/maps/Crystalmere/scripts.pory"
+# 74 "data/maps/Crystalmere/scripts.pory"
 	.string "SUICUNE vanished into the mist!$"
 
 Crystalmere_Text_SuicuneCry::
-# 77 "data/maps/Crystalmere/scripts.pory"
+# 80 "data/maps/Crystalmere/scripts.pory"
 	.string "Suuuiii…$"

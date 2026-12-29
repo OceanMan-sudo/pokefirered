@@ -86,7 +86,7 @@
 
 ## Second round after his test (29 December, all in and checked in an emulator)
 - "Music sounds great in all areas" (owner): Eterna Forest, Burned Tower and the beasts' battle song stay.
-- **Running from RAIKOU, ENTEI or SUICUNE** (owner): it leaves with the same line as when it is let go, and comes back after the next Hall of Fame. It used to stay. (The three birds differ: run before they are worn down and they fly off, but are back on the next visit. Told to him, not answered.) Losing the battle still leaves the beast in place.
+- **Running from RAIKOU, ENTEI or SUICUNE** (owner): exactly as the three birds. Run before it is worn down: it leaves with its usual line and is back on the next visit. Worn down and let go: it comes back after the next Hall of Fame. Losing the battle leaves it in place.
 - **Cinnabar's SWIMMER popped in** when coming back from the beach: solved with clones, not by moving the border. The beach shows a copy of her (Cinnabar's object 8), Cinnabar a copy of the beach's man in the water (the beach's object 10). If objects before them are ever removed, fix `target_local_id`.
 - **ZAPDOS, ARTICUNO and MOLTRES** have new overworld sprites from his Kanto sheet (project file `26794.png`), with all directions.
 - VERMILION SEAPATH: new lines for the SAILOR, a CHERI BERRY behind the mountain (14, 6). Vermilion's ROCKER (14, 10, placed by him) has the owner's line about the SEAPATH.

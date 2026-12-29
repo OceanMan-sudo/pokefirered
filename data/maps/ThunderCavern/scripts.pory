@@ -49,9 +49,12 @@ script ThunderCavern_EventScript_Raikou {
         release
         end
     }
-    # Let go, or the player ran (owner, 29 December): it leaves and comes back after the next Hall of Fame
-    clearflag(FLAG_BOSS_EXHAUSTED)
-    setvar(VAR_RAIKOU, 2)
+    # As the birds (owner, 29 December): worn down and let go, it comes back after the next Hall of Fame. If the player ran
+    # before that, it leaves too, but is back on the next visit.
+    if (flag(FLAG_BOSS_EXHAUSTED)) {
+        clearflag(FLAG_BOSS_EXHAUSTED)
+        setvar(VAR_RAIKOU, 2)
+    }
     playmoncry(SPECIES_RAIKOU, CRY_MODE_NORMAL)
     waitmoncry
     msgbox(format("RAIKOU vanished in a flash of lightning!", 200))
