@@ -27,6 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Beach | Surfing | 34–38 | 15% |
 | Cinnabar Island | Surfing | 34–38 | 15% |
 | Route 10 | Super Rod | 30–35 | 15% |
 | Route 12 | Super Rod | 30–35 | 15% |

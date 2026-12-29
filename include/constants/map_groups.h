@@ -223,6 +223,9 @@
 #define MAP_FARAWAY_ISLAND_INTERIOR                     (80 | (2 << 8))
 #define MAP_THUNDER_CAVERN_ENTRANCE                     (81 | (2 << 8))
 #define MAP_THUNDER_CAVERN                              (82 | (2 << 8))
+#define MAP_CINNABAR_VOLCANO_1F                         (83 | (2 << 8))
+#define MAP_CINNABAR_VOLCANO_2F                         (84 | (2 << 8))
+#define MAP_CINNABAR_VOLCANO_CRATER                     (85 | (2 << 8))
 
 // gMapGroup_TownsAndRoutes
 #define MAP_PALLET_TOWN                          (0 | (3 << 8))
@@ -293,6 +296,7 @@
 #define MAP_SEVEN_ISLAND_TANOBY_RUINS            (65 | (3 << 8))
 #define MAP_SEAFOAM_RESORT                       (66 | (3 << 8))
 #define MAP_VERMILION_SEAPATH                    (67 | (3 << 8))
+#define MAP_CINNABAR_BEACH                       (68 | (3 << 8))
 
 // gMapGroup_IndoorPallet
 #define MAP_PALLET_TOWN_PLAYERS_HOUSE_1F   (0 | (4 << 8))
@@ -407,6 +411,7 @@
 #define MAP_CINNABAR_ISLAND_MART                        (7 | (12 << 8))
 #define MAP_CINNABAR_ISLAND_BATTLE_HOUSE                (8 | (12 << 8))
 #define MAP_CINNABAR_ISLAND_LEGENDS_HOUSE               (9 | (12 << 8))
+#define MAP_CINNABAR_BEACH_HOUSE                        (10 | (12 << 8))
 
 // gMapGroup_IndoorIndigoPlateau
 #define MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F (0 | (13 << 8))

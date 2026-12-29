@@ -708,3 +708,11 @@ DiglettsCave_B1F_EventScript_ItemSoftSand::
 ThunderCavern_EventScript_ItemThunderStone::
 	finditem ITEM_THUNDER_STONE
 	end
+
+CinnabarVolcano_1F_EventScript_ItemFireStone::
+	finditem ITEM_FIRE_STONE
+	end
+
+CinnabarVolcano_2F_EventScript_ItemCharcoal::
+	finditem ITEM_CHARCOAL
+	end

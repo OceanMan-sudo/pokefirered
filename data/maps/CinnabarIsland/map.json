@@ -23,6 +23,11 @@
       "map": "MAP_ROUTE20",
       "offset": 0,
       "direction": "right"
+    },
+    {
+      "map": "MAP_CINNABAR_BEACH",
+      "offset": -4,
+      "direction": "left"
     }
   ],
   "object_events": [

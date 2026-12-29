@@ -1,0 +1,29 @@
+{
+  "id": "MAP_CINNABAR_BEACH_HOUSE",
+  "name": "CinnabarBeach_House",
+  "layout": "LAYOUT_CINNABAR_BEACH_HOUSE",
+  "music": "MUS_CINNABAR",
+  "region_map_section": "MAPSEC_CINNABAR_BEACH",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": 0,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 4,
+      "y": 7,
+      "elevation": 3,
+      "dest_map": "MAP_CINNABAR_BEACH",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

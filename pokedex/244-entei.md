@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Battle: Cinnabar Volcano Crater, level 55
 
 ## Level-up moves
 

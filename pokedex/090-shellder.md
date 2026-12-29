@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Beach | Good Rod | 25–30 | 20% |
 | Cinnabar Island | Good Rod | 25–30 | 20% |
 | One Island | Good Rod | 30–35 | 20% |
 | One Island Kindle Road | Good Rod | 30–35 | 20% |

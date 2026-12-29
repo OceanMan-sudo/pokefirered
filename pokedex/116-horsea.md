@@ -29,6 +29,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Cerulean City | Good Rod | 20–24 | 20% |
+| Cinnabar Beach | Good Rod | 25–30 | 60% |
 | Cinnabar Island | Good Rod | 25–30 | 60% |
 | One Island | Good Rod | 28–33 | 60% |
 | One Island Kindle Road | Good Rod | 28–33 | 60% |

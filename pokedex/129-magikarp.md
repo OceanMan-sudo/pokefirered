@@ -29,6 +29,7 @@
 |---|---|---|---|
 | Cerulean Cave 1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
+| Cinnabar Beach | Super Rod | 15–19 | 40% |
 | Cinnabar Island | Super Rod | 15–19 | 40% |
 | Route 19 | Super Rod | 15–19 | 40% |
 | Route 20 | Super Rod | 15–19 | 40% |

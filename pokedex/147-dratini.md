@@ -28,6 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Beach | Super Rod | 38–42 | 4% |
 | Cinnabar Island | Super Rod | 38–42 | 4% |
 | Route 19 | Super Rod | 38–42 | 4% |
 | Route 20 | Super Rod | 38–42 | 4% |

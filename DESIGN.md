@@ -701,6 +701,6 @@ I checked wild tables, gifts, set encounters, evolution, and breeding and in-gam
 Also limited:
 - **Lugia and Ho-Oh** need the MYSTIC TICKET (Route 5 card shop quest), and **Deoxys** the AURORATICKET (STEVEN, Pewter Museum 2F).
 - **Bulbasaur, Charmander and Squirtle:** two of the three per save. One is the starter choice; the one your rival didn't take can be picked up from OAK's desk (level 5) after the Champion, once you've caught 60 or more species and talked to OAK (25 December).
-- **Raikou, Entei and Suicune** can't be caught for now: they no longer roam (28 December) and get encounters of their own later.
+- **Raikou, Entei and Suicune** no longer roam (28 December). RAIKOU is a boss in SEASIDE CAVERN and ENTEI in CINNABAR VOLCANO (both Lv 55, 29 December); SUICUNE gets its own place later.
 - **Latias** (level 50) roams Kanto once every Hoenn Safari Pokémon is caught and the Safari nephew is told; **Latios** (level 50) once he hears Latias is caught (28 December).
 - **Generation 3** Pokémon were not checked for completeness.

@@ -1,0 +1,95 @@
+# CINNABAR VOLCANO, foot of the volcano (owner, 29 December 2026). Coming up the first stairs onto (4, 7), ENTEI appears
+# in a burst of fire on the ledge above, roars, and leaps up the volcano. VAR_ENTEI: 0 not seen, 1 it waits in the crater,
+# 2 beaten and gone until the next Hall of Fame, 3 caught.
+# If the room is changed in Porymap, keep the step trigger across the whole way to the ladder.
+const LOCALID_ENTEI = 1
+
+mapscripts CinnabarVolcano_1F_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_VISITED_CINNABAR_VOLCANO) # Town Map
+        setflag(FLAG_TEMP_2)
+    }
+}
+
+script CinnabarVolcano_EventScript_Rumble {
+    playse(SE_M_EARTHQUAKE)
+    setvar(VAR_0x8004, 2)   # vertical pan
+    setvar(VAR_0x8005, 1)   # horizontal pan
+    setvar(VAR_0x8006, 10)  # number of shakes
+    setvar(VAR_0x8007, 4)   # delay between shakes
+    special(ShakeScreen)
+    return
+}
+
+script CinnabarVolcano_1F_EventScript_EnteiAppears {
+    lockall
+    setvar(VAR_ENTEI, 1)
+    applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp)
+    waitmovement(0)
+    call(CinnabarVolcano_EventScript_Rumble)
+    waitstate
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, CinnabarVolcano_1F_Movement_CameraUp)
+    waitmovement(0)
+    delay(20)
+    clearflag(FLAG_TEMP_2)
+    addobject(LOCALID_ENTEI)
+    setvar(VAR_0x8004, LOCALID_ENTEI)
+    playse(SE_M_FLAME_WHEEL2)
+    special(DoFireBurst)
+    waitstate
+    delay(20)
+    playmoncry(SPECIES_ENTEI, CRY_MODE_ENCOUNTER)
+    applymovement(LOCALID_ENTEI, CinnabarVolcano_1F_Movement_EnteiHop)
+    waitmovement(0)
+    call(CinnabarVolcano_EventScript_Rumble)
+    waitstate
+    waitmoncry
+    delay(30)
+    # It crouches, then leaps up the wall in a second burst of fire
+    applymovement(LOCALID_ENTEI, CinnabarVolcano_1F_Movement_EnteiTurn)
+    waitmovement(0)
+    setvar(VAR_0x8004, LOCALID_ENTEI)
+    playse(SE_M_FLAME_WHEEL2)
+    special(DoFireBurst)
+    applymovement(LOCALID_ENTEI, CinnabarVolcano_1F_Movement_EnteiLeap)
+    waitstate
+    waitmovement(0)
+    removeobject(LOCALID_ENTEI)
+    delay(20)
+    applymovement(OBJ_EVENT_ID_CAMERA, CinnabarVolcano_1F_Movement_CameraBack)
+    waitmovement(0)
+    special(RemoveCameraObject)
+    call(CinnabarVolcano_EventScript_Rumble)
+    waitstate
+    delay(10)
+    msgbox(format("It leapt up toward the crater!", 200))
+    closemessage
+    releaseall
+    end
+}
+
+movement CinnabarVolcano_1F_Movement_CameraUp {
+    walk_up * 3
+    walk_right * 3
+}
+
+movement CinnabarVolcano_1F_Movement_CameraBack {
+    walk_fast_left * 3
+    walk_fast_down * 3
+}
+
+movement CinnabarVolcano_1F_Movement_EnteiHop {
+    jump_in_place_down
+}
+
+movement CinnabarVolcano_1F_Movement_EnteiTurn {
+    face_up
+    delay_16
+}
+
+movement CinnabarVolcano_1F_Movement_EnteiLeap {
+    jump_2_up
+    jump_2_up
+    jump_2_up
+}

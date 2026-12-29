@@ -1,4 +1,22 @@
-from lib import *
+"""CINNABAR BEACH (29 December 2026): the sea map west of Cinnabar Island with the volcano's outside, on Cinnabar's
+own tileset. Run once: python3 dev_scripts/cinnabar_beach/build.py
+Writes data/layouts/CinnabarBeach (map.bin, border.bin) and, on Cinnabar Island, only the three western columns
+(two of its sea rocks go, the water is redrawn). Porymap edits to the beach are lost if it is run again.
+Water rule: see docs/owner_notes/2026-12-29_legendary_beasts.md."""
+import json,struct,os
+from collections import Counter,defaultdict
+ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))+'/'
+def raw(lid):
+    L=[x for x in json.load(open(ROOT+'data/layouts/layouts.json'))['layouts'] if x.get('id')==lid][0]
+    b=open(ROOT+L['blockdata_filepath'],'rb').read();v=struct.unpack('<%dH'%(len(b)//2),b);w=L['width']
+    return [list(v[y*w:y*w+w]) for y in range(L['height'])]
+def load(lid): return raw(lid)
+# collision and height of each tile: what FireRed's own maps use most
+SEEN=defaultdict(Counter)
+for n in 'VERMILION_SEAPATH ROUTE4 ROUTE3 ROUTE21_SOUTH ROUTE20 PALLET_TOWN ROUTE2 ROUTE10 ROUTE19 CINNABAR_ISLAND'.split():
+    for r in raw('LAYOUT_'+n):
+        for v in r: SEEN[v&1023][v&0xFC00]+=1
+full=lambda t:t|SEEN[t].most_common(1)[0][0]
 import random
 W,H,OY=44,34,4
 N8=[(i,j) for i in(-1,0,1) for j in(-1,0,1) if i or j]
@@ -68,63 +86,65 @@ def rock(G,x,y):
     for j in(0,1):
         for i in(0,1):
             if 0<=x+i<len(G[0]) and 0<=y+j<len(G): G[y+j][x+i]=k[j][i]
-for p in [(32,4),(34,6),(36,7),(38,9),(40,10),(42,12),(42,18),(40,20),(38,21),(36,23),(34,24),(32,25),(30,26),(28,27),(26,28),(24,29),(22,29),(20,29),(39,15)]: rock(m,*p)
+for p in [(32,4),(34,6),(36,7),(38,9),(40,10),(42,12),(42,18),(40,20),(38,21),(36,23),(34,24),(32,25),(30,26),(28,27),(26,28),(24,29),(22,29),(20,29),(39,17)]: rock(m,*p)
 for x,y in [(30,6),(31,6),(17,29),(18,29),(19,29),(23,26),(29,8),(33,20)]: m[y][x]=175
 for x,y in [(8,15),(15,12)]: m[y][x]=183
-m[14][17]=3 and m[14][17]
 for x,y in [(19,10),(19,11),(20,14),(26,13),(26,14),(25,15),(10,19),(11,20),(16,17),(18,17)]: m[y][x]=4
 m[13][15]=2;m[13][20]=3
-cin=[[v&1023 for v in r] for r in load('LAYOUT_CINNABAR_ISLAND')]
+
+CIN=raw('LAYOUT_CINNABAR_ISLAND')
+if CIN[13][7]&1023!=706: raise SystemExit("Cinnabar's left house has moved")
+HOUSE=[r[7:12] for r in CIN[13:17]]
+cin=[[v&1023 for v in r] for r in CIN]
 for y in range(10,14):
     for x in range(3): cin[y][x]=SEA
-# dark water
-rocks={t for k in RK for r in k for t in r};water={299,473,464,466,480,482}
+rocks={t for k in RK for r in k for t in r};water={299,473,464,466,480,482};shore={268,269,270,276,278,284,285,286,293,294,301,302}
+N21=raw('LAYOUT_ROUTE21_SOUTH')
 G={(x,y):m[y][x] for y in range(H) for x in range(W)}
 G.update({(W+x,y+OY):cin[y][x] for y in range(26) for x in range(24)})
+G.update({(W+x,OY-1-y):N21[-1-y][x]&1023 for y in range(4) for x in range(24)})
 todo,ins=[(43,15)],set()
 while todo:
     x,y=todo.pop()
-    if (x,y) in ins or G.get((x,y),0) not in water: continue
+    if (x,y) in ins or G.get((x,y),0) not in water or y<OY and x>=W: continue
     ins.add((x,y));todo+=[(x+1,y),(x-1,y),(x,y+1),(x,y-1)]
-bad=[c for c in ins if c[0]<W and c[1] in(0,H-1)];print('leaks',bad[:5])
+assert not [c for c in ins if c[0]<W and c[1] in(0,H-1)],'the rocks have a gap'
 def dark(x,y):
     if (x,y) not in G:return True
-    return G[x,y] in water and (x,y) not in ins and not any(G.get((x+i,y+j),0) in rocks for i,j in N8) and not any(G.get((x+i,y+j),0) in(268,269,270,276,278,284,285,286) for i,j in N8)
+    if y<OY and x>=W: return G[x,y] in water-{299}
+    return G[x,y] in water and (x,y) not in ins and not any(G.get((x+i,y+j),0) in rocks|shore for i,j in N8)
 deep={(x,y) for x in range(-4,W+4) for y in range(-4,H+4) if dark(x,y)};kept=set()
 for x,y in deep:
     for a,b in((3,2),(2,3)):
         bl={(x+i,y+j) for i in range(a) for j in range(b)}
         if bl<=deep: kept|=bl
-for y in range(H):
-    for x in range(W):
-        if (x,y) in kept:
-            t=DEEP
-            for i,j,c in((-1,-1,464),(1,-1,466),(-1,1,480),(1,1,482)):
-                if (x,y+j) not in kept and (x+i,y) not in kept:t=c
-            m[y][x]=t
-ts=TS('cinnabar_island')
-im=Image.new('RGB',((W+24)*16,H*16),(49,98,180))
-im.paste(Image.merge('RGB',ts.mt(473).split()),(0,0))
-for y in range(H):
-    for x in range(W,W+24): im.paste(ts.mt(473),(x*16,y*16))
-im.paste(ts.draw(m),(0,0));im.paste(ts.draw(cin),(W*16,OY*16))
-import glob
-def spr(name,x,y,f=0,flip=False,w=16,h=32):
-    p=[q for q in glob.glob(R_+'/graphics/object_events/pics/*/'+name+'.png')][0]
-    s=Image.open(p);h=min(h,s.height)
-    s=s.crop((f*w,0,f*w+w,h));mask=Image.frombytes('L',s.size,bytes(255 if v else 0 for v in s.tobytes()));s=s.convert('RGB')
-    if flip: s=s.transpose(0);mask=mask.transpose(0)
-    im.paste(s,(x*16+(16-w)//2,y*16+16-h),mask)
-R_=R
+for (x,y),t in G.items():
+    if t not in water or x>=W+3 or (x>=W and y<OY): continue
+    t=SEA
+    if (x,y) in kept:
+        t=DEEP
+        for i,j,c in((-1,-1,464),(1,-1,466),(-1,1,480),(1,1,482)):
+            if (x,y+j) not in kept and (x+i,y) not in kept:t=c
+    if x<W: m[y][x]=t
+    elif cin[y-OY][x-W] in water: cin[y-OY][x-W]=t
+out=[[full(t) if t<640 else 0 for t in r] for r in m]
+for j,r in enumerate(HOUSE):
+    for i,v in enumerate(r): out[9+j][21+i]=v
+for y in range(26):
+    for x in range(3): CIN[y][x]=full(cin[y][x])
+# everything on foot or by SURF from Cinnabar: the door, the house, and never the map's open edges
+walk,todo=set(),[(43,15)]
+while todo:
+    x,y=todo.pop()
+    if (x,y) in walk or not(0<=x<W and 0<=y<H) or out[y][x]&0xC00: continue
+    walk.add((x,y));todo+=[(x+1,y),(x-1,y),(x,y+1),(x,y-1)]
+assert DOOR in walk and (22,13) in walk
+assert min(y for x,y in walk)>=6 and max(y for x,y in walk)<=H-6 and min(x for x,y in walk if x<40)>=7,'an edge of the map can be seen'
+def write(p,g):
+    os.makedirs(os.path.dirname(ROOT+p),exist_ok=True)
+    with open(ROOT+p,'wb') as f:
+        for r in g: f.write(struct.pack('<%dH'%len(r),*r))
 if __name__=='__main__':
-    sh=[q for q in glob.glob(R_+'/graphics/object_events/pics/misc/rock_smash*.png')];print(sh)
-    for x,y in [(11,12),(13,12),(12,13)]:
-        s=Image.open(sh[0]).crop((0,0,16,16));s.putpalette([v for c in pal(R_+'/graphics/object_events/palettes/npc_white.pal') for v in c]);k=Image.frombytes('L',s.size,bytes(255 if v else 0 for v in s.tobytes()));im.paste(s.convert('RGB'),(x*16,y*16),k)
-    for a in [('hiker',14,15,0),('swimmer_f_land',29,15,0),('swimmer_m_land',31,16,0),('tuber_f',27,20,0),('tuber_m_land',29,21,2),('fat_man',31,12,0),('sailor',22,22,0),('beauty',24,15,0),('swimmer_m_water',37,19,2),('swimmer_f_water',37,13,0)]:
-        try: spr(*a)
-        except Exception as e: print(a,e)
-    im.save('beach_raw.png')
-    b=im.resize((im.width*2,im.height*2),0);d=ImageDraw.Draw(b);f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',22)
-    for x,y,t in [(20,20,'VOLCANO (runs off the top and left edges)'),(270,524,'ROCK SMASH rocks'),(1130,556,'SURF passage'),(700,770,'CINNABAR BEACH'),(1590,60,'CINNABAR ISLAND (as it is now)')]:
-        q=d.textbbox((x,y),t,font=f);d.rectangle((q[0]-6,q[1]-5,q[2]+6,q[3]+5),fill=(20,20,30));d.text((x,y),t,font=f,fill='white')
-    b.save('cinnabar_beach.png')
+    write('data/layouts/CinnabarBeach/map.bin',out);write('data/layouts/CinnabarBeach/border.bin',[[473]*4])
+    write('data/layouts/CinnabarIsland/map.bin',CIN)
+    print(W,'x',H,'reachable squares',len(walk))

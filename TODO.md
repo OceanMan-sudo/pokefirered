@@ -258,7 +258,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 |---|---|
 | **Vermilion west expansion** | Owner, 3 December: a Surf route west of Vermilion to a small beach with a cave holding RAIKOU. **Built 29 December (VERMILION SEAPATH, SEASIDE CAVERN, RAIKOU's sprite)** ([notes](docs/owner_notes/2026-12-29_legendary_beasts.md)) |
 | **Lavender: THE GRAVEYARD** | Owner, 9 December: a gatehouse between the Pokémon Tower and the Mart (Lavender widened 24 → 32) leads to a misty forest burial ground for people. Assessment and mockups: [plan](docs/owner_notes/2026-12-09_the_graveyard.md) |
-| **Cinnabar expansion** | Owner, 20 December: a beach with a volcano. Nothing designed yet |
+| **Cinnabar expansion** | Owner, 20 December: a beach with a volcano. **Built 29 December (CINNABAR BEACH, CINNABAR VOLCANO)** ([notes](docs/owner_notes/2026-12-29_legendary_beasts.md)) |
 | **CELADON PARK** | Owner (named 8–9 December). The Celadon BEAUTY's what's-new menu gets a CELADON PARK entry when it exists. Nothing designed yet |
 | **Saffron Hoenn expansion** | Owner, 20 December: a Hoenn area reached from Saffron, including all the Hoenn legendaries. The Hoenn Safari idea (13 December) may belong here. Nothing designed yet |
 | **FARAWAY ISLAND (MEW)** | **Built 28 December, tested by the owner 29 December.** Owner, 25 December: do this when new areas start. Once the player has caught the original 150 (MEW not counted), OAK either gives a ticket to FARAWAY ISLAND or offers another way to meet MEW; which one is still open. FireRed has no FARAWAY ISLAND map (it's from Emerald), so it would be a new area. Settled 28 December: OAK gives a ticket, and 150 can be reached on one save since the rival gives the third KANTO starter ([notes](docs/owner_notes/2026-12-28_mew_faraway_island.md)) |
@@ -271,7 +271,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 |---|---|
 | **Generation 3 Pokémon** | Owner, 17 December: they arrive after the Champion. The Silph Co. wonder trade already adds Generation 3 to its pool after the Champion. The Saffron Hoenn expansion is a natural home |
 | **Legendary boss battles** | Owner, 17 December: certain legendaries become boss fights like the Power Plant ZAPDOS (built and tested in version 1), respawning after each Elite Four win until caught. Still to choose: which others. Open from the ZAPDOS notes: whether the thunderclaps play again when ZAPDOS respawns |
-| **Legendary beasts** | **Next (29 December, [notes](docs/owner_notes/2026-12-29_legendary_beasts.md)).** They no longer roam (28 December), so none can be caught until each gets a proper encounter (owner, 28 November). RAIKOU goes to the Vermilion west beach |
+| **Legendary beasts** | **Next (29 December, [notes](docs/owner_notes/2026-12-29_legendary_beasts.md)).** They no longer roam (28 December), so none can be caught until each gets a proper encounter (owner, 28 November). RAIKOU is done; ENTEI (CINNABAR VOLCANO) is built 29 December and waits for the owner's test; who lives in the beach house is his to decide; SUICUNE is next |
 | **Evolutionary relatives** | About 30 extra Pokédex entries should fit without changing the save layout, with one adjustment (read from code, untested): the 29 Generation 4 relatives plus Sylveon |
 | More legends, your own new Pokémon | After the 386; new Pokémon need original art and sounds |
 

@@ -27,6 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Beach | Super Rod | 30–36 | 40% |
+| Cinnabar Beach | Surfing | 37–40 | 20% |
 | Cinnabar Island | Super Rod | 30–36 | 40% |
 | Cinnabar Island | Surfing | 37–40 | 20% |
 | One Island | Super Rod | 37–41 | 15% |

@@ -27,6 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Beach | Old Rod | 15–20 | 70% |
+| Cinnabar Beach | Surfing | 25–40 | 40% |
 | Cinnabar Island | Old Rod | 15–20 | 70% |
 | Cinnabar Island | Surfing | 25–40 | 40% |
 | One Island | Surfing | 37–40 | 40% |

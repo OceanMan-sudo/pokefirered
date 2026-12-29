@@ -4992,6 +4992,66 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/ThunderCavern/border.bin",
       "blockdata_filepath": "data/layouts/ThunderCavern/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_BEACH",
+      "name": "CinnabarBeach_Layout",
+      "width": 44,
+      "height": 34,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_CinnabarIsland",
+      "border_filepath": "data/layouts/CinnabarBeach/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarBeach/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_VOLCANO_1F",
+      "name": "CinnabarVolcano_1F_Layout",
+      "width": 20,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MagmaCavern",
+      "border_filepath": "data/layouts/CinnabarVolcano_1F/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarVolcano_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_VOLCANO_2F",
+      "name": "CinnabarVolcano_2F_Layout",
+      "width": 22,
+      "height": 19,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MagmaCavern",
+      "border_filepath": "data/layouts/CinnabarVolcano_2F/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarVolcano_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_VOLCANO_CRATER",
+      "name": "CinnabarVolcano_Crater_Layout",
+      "width": 23,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MagmaCavern",
+      "border_filepath": "data/layouts/CinnabarVolcano_Crater/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarVolcano_Crater/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_BEACH_HOUSE",
+      "name": "CinnabarBeach_House_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding2",
+      "border_filepath": "data/layouts/CinnabarBeach_House/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarBeach_House/map.bin"
     }
   ]
 }

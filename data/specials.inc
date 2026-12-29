@@ -524,4 +524,5 @@ gSpecials::
 	def_special SavePalettesBeforeFade
 	def_special RestorePalettesAfterFade
 	def_special DebugMenu_SetKantoSpeciesCaught
+	def_special DoFireBurst
 gSpecialsEnd::

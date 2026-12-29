@@ -38,6 +38,9 @@
 #include "pokemon_summary_screen.h"
 #include "dynamic_placeholder_text_util.h"
 #include "new_menu_helpers.h"
+#include "decompress.h"
+#include "graphics.h"
+#include "trig.h"
 #include "constants/songs.h"
 #include "constants/items.h"
 #include "constants/maps.h"
@@ -3078,4 +3081,95 @@ static void Task_FlashScreenRed(u8 taskId)
 void FlashScreenRed(void)
 {
     CreateTask(Task_FlashScreenRed, 8);
+}
+
+// ENTEI's burst of fire (CINNABAR VOLCANO): flames fly out in a ring from the object whose local ID is in VAR_0x8004,
+// with a red flash. The flames are EMBER's battle graphics, loaded only while they burn.
+#define TAG_FIRE_BURST 0x2712
+#define NUM_FIRE_BURST_FLAMES 10
+
+#define sFlameX     data[0]
+#define sFlameY     data[1]
+#define sFlameAngle data[2]
+#define sFlameTimer data[3]
+
+static const union AnimCmd sAnim_FireBurst[] =
+{
+    ANIMCMD_FRAME(16, 4),
+    ANIMCMD_FRAME(32, 4),
+    ANIMCMD_FRAME(48, 4),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnims_FireBurst[] =
+{
+    sAnim_FireBurst,
+};
+
+static const struct OamData sOam_FireBurst =
+{
+    .shape = SPRITE_SHAPE(32x32),
+    .size = SPRITE_SIZE(32x32),
+    .priority = 1,
+};
+
+static void SpriteCB_FireBurst(struct Sprite *sprite)
+{
+    s16 radius = sprite->sFlameTimer * 2;
+
+    sprite->x2 = Cos(sprite->sFlameAngle, radius);
+    sprite->y2 = Sin(sprite->sFlameAngle, radius) - sprite->sFlameTimer / 2;
+    if (sprite->sFlameTimer > 16)
+        sprite->invisible = sprite->sFlameTimer & 1;
+    if (++sprite->sFlameTimer > 26)
+        DestroySprite(sprite);
+}
+
+static const struct SpriteTemplate sSpriteTemplate_FireBurst =
+{
+    .tileTag = TAG_FIRE_BURST,
+    .paletteTag = TAG_FIRE_BURST,
+    .oam = &sOam_FireBurst,
+    .anims = sAnims_FireBurst,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = SpriteCB_FireBurst,
+};
+
+static const struct CompressedSpriteSheet sSpriteSheet_FireBurst = {gBattleAnimSpriteGfx_SmallEmber, 0xA00, TAG_FIRE_BURST};
+static const struct CompressedSpritePalette sSpritePalette_FireBurst = {gBattleAnimSpritePal_SmallEmber, TAG_FIRE_BURST};
+
+static void Task_FireBurst(u8 taskId)
+{
+    if (++gTasks[taskId].data[0] <= 28 || gPaletteFade.active)
+        return;
+    FreeSpriteTilesByTag(TAG_FIRE_BURST);
+    FreeSpritePaletteByTag(TAG_FIRE_BURST);
+    DestroyTask(taskId);
+    ScriptContext_Enable();
+}
+
+// Special: follow it with waitstate
+void DoFireBurst(void)
+{
+    u8 objectEventId, spriteId, i;
+    struct Sprite *source;
+
+    CreateTask(Task_FireBurst, 8);
+    LoadCompressedSpriteSheet(&sSpriteSheet_FireBurst);
+    LoadCompressedSpritePalette(&sSpritePalette_FireBurst);
+    BeginNormalPaletteFade(PALETTES_ALL, 1, 12, 0, RGB(31, 6, 0));
+    if (IndexOfSpritePaletteTag(TAG_FIRE_BURST) == 0xFF
+     || TryGetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId))
+        return;
+    source = &gSprites[gObjectEvents[objectEventId].spriteId];
+    for (i = 0; i < NUM_FIRE_BURST_FLAMES; i++)
+    {
+        spriteId = CreateSprite(&sSpriteTemplate_FireBurst, source->x, source->y, 0);
+        if (spriteId == MAX_SPRITES)
+            break;
+        gSprites[spriteId].coordOffsetEnabled = source->coordOffsetEnabled;
+        gSprites[spriteId].sFlameAngle = i * 256 / NUM_FIRE_BURST_FLAMES;
+        StartSpriteAnim(&gSprites[spriteId], 0);
+    }
 }

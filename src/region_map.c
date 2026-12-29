@@ -691,6 +691,10 @@ static const struct DungeonMapInfo sDungeonInfo[] = {
         .name = sMapsecName_SEASIDECAVERN,
         .desc = gText_RegionMap_AreaDesc_SeasideCavern
     }, {
+        .id = MAPSEC_CINNABAR_VOLCANO, // its picture is MT. EMBER's (InitDungeonMapPreview)
+        .name = sMapsecName_CINNABARVOLCANO,
+        .desc = gText_RegionMap_AreaDesc_CinnabarVolcano
+    }, {
         .id = MAPSEC_MT_EMBER,
         .name = sMapsecName_MTEMBER,
         .desc = gText_RegionMap_AreaDesc_MtEmber
@@ -1955,6 +1959,8 @@ static void InitDungeonMapPreview(u8 unused, u8 taskId, TaskFunc taskFunc)
     mapsec = GetDungeonMapsecUnderCursor();
     if (mapsec == MAPSEC_TANOBY_CHAMBERS)
         mapsec = MAPSEC_MONEAN_CHAMBER;
+    if (mapsec == MAPSEC_CINNABAR_VOLCANO)
+        mapsec = MAPSEC_MT_EMBER;
     sDungeonMapPreview->mapPreviewInfo = GetDungeonMapPreviewScreenInfo(mapsec);
     if (sDungeonMapPreview->mapPreviewInfo == NULL)
         sDungeonMapPreview->mapPreviewInfo = GetDungeonMapPreviewScreenInfo(MAPSEC_ROCK_TUNNEL);
@@ -3054,6 +3060,8 @@ static u8 GetDungeonMapsecType(u8 mapsec)
         return FlagGet(FLAG_WORLD_MAP_POWER_PLANT) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_THUNDER_CAVERN: // SEASIDE CAVERN
         return (FlagGet(FLAG_VISITED_SEASIDE_CAVERN) || VarGet(VAR_RAIKOU) != 0) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
+    case MAPSEC_CINNABAR_VOLCANO:
+        return FlagGet(FLAG_VISITED_CINNABAR_VOLCANO) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_NAVEL_ROCK:
         return FlagGet(FLAG_WORLD_MAP_NAVEL_ROCK_EXTERIOR) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_MT_EMBER:
@@ -3248,6 +3256,10 @@ static void GetPlayerPositionOnRegionMap_HandleOverrides(void)
     case MAPSEC_THUNDER_CAVERN: // SEASIDE CAVERN, as the VERMILION SEAPATH
         sMapCursor->x = 13;
         sMapCursor->y = 9;
+        break;
+    case MAPSEC_CINNABAR_VOLCANO: // as CINNABAR BEACH
+        sMapCursor->x = 3;
+        sMapCursor->y = 14;
         break;
     case MAPSEC_STRANGE_CAVE: // as ROUTE 21's south half
         sMapCursor->x = 4;

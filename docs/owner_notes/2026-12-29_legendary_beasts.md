@@ -38,16 +38,14 @@
 - **RAIKOU's overworld sprite** (29 December): from the owner's Johto sheet (project file `26795.png`), 32x32 with running frames. ENTEI and SUICUNE are on the same sheet, so use those for their areas.
 - RAIKOU stays at Lv 55, above the level cap of 52 that applies between BLAINE and GIOVANNI ("55 is fine", owner, 29 December).
 
-## ENTEI (next)
-- Known: a new volcano west of Cinnabar, reached by a small water passage with a beach, hinted at by an NPC on Cinnabar. Cinnabar Island had no map joined on its west side when checked on 29 December.
-- Not decided (ask him): the volcano's rooms, the lock, ENTEI's scene, level, moves and item, whether there are wild POKeMON, the names. Claude's idea, not answered: a short climb to the crater, with ENTEI's own version of RAIKOU's chase.
-- **What worked for RAIKOU:** a picture first, made from the game's own tiles; a small sea map on the town's tileset, then two small rooms; ROCK SMASH rocks as the lock (STRANGE CAVE's layout); the beast appears, vanishes in a flash and waits in the next room; boss rules as ZAPDOS, no weather; a flavour item; no wild POKeMON.
-- **Get right from the start:** the water rule above (`dark_water` in `dev_scripts/vermilion_seapath/build.py`); no gaps in the rocks at the join; its own name and Town Map square, with "visited" set on **entering** the cave; new map names last in `region_map_sections`; the sprite from the Johto sheet, cell (585, 1425).
-- Save space: `VAR_RAIKOU` (0x40B0) holds all of RAIKOU's stages in one variable; 0x40B1 is next.
-
-### The owner's idea and the first mockups (29 December, waiting for his answer; nothing built)
-- **His idea:** CINNABAR BEACH west or south of Cinnabar, whichever is easier for the Town Map: a nice beach with people relaxing and maybe a house like Cinnabar's. The volcano is a big mountain like MT. MOON's that runs off the left edge, its entrance blocked by ROCK SMASH rocks as at RAIKOU's cave. Inside, a climb to the top with MAGMA CAVERN's kind of tiles and flowing lava. Mockups before anything is built.
-- **West, not south:** Cinnabar is on the Town Map's bottom row, so there is no square below it; the one to the west is free.
-- **Pictures:** [beach](cinnabar_beach.png), [volcano](volcano_inside.png), drawn by `dev_scripts/cinnabar_beach_mockup/` from the game's tiles. Beach 44x34 on Cinnabar's tileset (joined with offset 4), two sea rocks on Cinnabar's west side removed, (0, 10) and (1, 12). Three rooms: foot (20x16), climb (22x19), crater (23x17).
-- New art needed: the lava falls and one mirrored wall corner (MAGMA CAVERN's tileset has neither).
-- **Claude's suggestions, not answered:** ENTEI appears by the first ladder, roars and leaps up the volcano, then waits in the crater; Lv 55 boss with the usual rules; the volcano's name; who lives in the house; the two items; no wild POKeMON, as for RAIKOU.
+## CINNABAR BEACH, CINNABAR VOLCANO and ENTEI (built 29 December, waiting for the owner's test)
+- **His idea:** a nice beach west or south of Cinnabar (whichever suits the Town Map) with people relaxing and a house like Cinnabar's; a big MT. MOON-like volcano running off the left edge, closed by ROCK SMASH rocks; inside, a climb to the top with MAGMA CAVERN's tiles and flowing lava. West it is: Cinnabar is on the Town Map's bottom row.
+- **He approved the pictures** ([beach](cinnabar_beach.png), [volcano](volcano_inside.png)) and chose: the name CINNABAR VOLCANO; ENTEI faces down in its scene; Lv 55 boss with FLAMETHROWER, EXTREMESPEED, CRUNCH, CALM MIND and a LUM BERRY; FIRE STONE and CHARCOAL as the items; no wild POKeMON inside.
+- **The house is empty on purpose:** he wants to see the area before deciding who lives there. Its room is a copy of Cinnabar's left house (`CinnabarBeach_House`, own layout, free to edit in Porymap).
+- **ENTEI's scene:** on coming up the first stairs (the only way to the ladder) the ground shakes, the camera pans up, ENTEI appears in a burst of fire, roars, turns and leaps up the wall. "It leapt up toward the crater!"
+- **Claude's choices, open to change:** all the beach lines are drafts; Cinnabar's music and water table on the beach; MT. EMBER's cave music inside and its picture on the Town Map guide page; one loose rock moved out of the SURF passage since the picture.
+- CHARCOAL can also be had from the Pewter AIDE (free) and in the Celadon Game Corner prize room (1,000 COINS, no limit).
+- Not done, to ask: the NPC on Cinnabar who hints at the volcano (part of his first plan).
+- Checked in an emulator: SURF from Cinnabar, the rocks, the house, both signs' map, the scene, the climb, both items, the boss caught, let go and run from, its return after a Hall of Fame, evening and night, the Town Map.
+- **Never rerun** `dev_scripts/cinnabar_beach/build.py` or `cinnabar_volcano/build.py` once he has edited the maps in Porymap.
+- Save space used: `VAR_ENTEI` (0x40B1), flags 0x200 to 0x202. SUICUNE: 0x40B2 and flag 0x203 on; its sprite is at cell (650, 1425).

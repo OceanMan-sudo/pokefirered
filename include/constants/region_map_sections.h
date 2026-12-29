@@ -212,8 +212,10 @@
 #define MAPSEC_SPECIAL_AREA                 0xCA
 #define MAPSEC_VERMILION_SEAPATH            0xCB // new names go here, last, so POKeMON keep their "met at" place
 #define MAPSEC_THUNDER_CAVERN               0xCC // shown as SEASIDE CAVERN (renamed 29 December 2026)
-#define MAPSEC_NONE                         0xCD
-#define MAPSEC_COUNT                        0xCE
+#define MAPSEC_CINNABAR_BEACH               0xCD
+#define MAPSEC_CINNABAR_VOLCANO             0xCE
+#define MAPSEC_NONE                         0xCF
+#define MAPSEC_COUNT                        0xD0
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE

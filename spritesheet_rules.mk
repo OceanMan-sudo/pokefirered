@@ -223,6 +223,9 @@ $(OBJEVENTGFXDIR)/people/safari_nephew.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/pokemon/raikou.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 
+$(OBJEVENTGFXDIR)/pokemon/entei.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
 $(OBJEVENTGFXDIR)/pokemon/girafarig.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 

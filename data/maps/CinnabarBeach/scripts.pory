@@ -1,0 +1,65 @@
+# CINNABAR BEACH: ENTEI's beach, west of Cinnabar Island (owner, 29 December 2026). Reached by SURF.
+# Drawn by dev_scripts/cinnabar_beach/build.py. The cave door leads to CINNABAR VOLCANO; three ROCK SMASH rocks close it
+# off, as at STRANGE CAVE: the square before the door stays free, so the way out works when they have come back.
+# The house (CinnabarBeach_House) is empty until the owner decides who lives there.
+mapscripts CinnabarBeach_MapScripts {}
+
+script CinnabarBeach_EventScript_Hiker {
+    msgbox(format("I've climbed MT. MOON and MT. EMBER, but this mountain scares me.\pEvery time it rumbles, I hear something roar back from the crater!", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_Beauty {
+    msgbox(format("Flowers grow so well next to a volcano. The ash is good for the soil!", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_SwimmerF {
+    msgbox(format("The sand here is always warm, even at night. The volcano heats it from below!", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_SwimmerM {
+    msgbox(format("I was going to swim to Cinnabar and back today.\pThen I sat down. That was this morning.", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_FatMan {
+    msgbox(format("Sun, sand and a sea breeze! Who needs the SEVII ISLANDS?", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_TuberF {
+    msgbox(format("I'm building a sand volcano! It's just like the real one, but mine doesn't growl.", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_TuberM {
+    msgbox(format("My big sister says a giant POKéMON jumped right over the mountain!\pNobody believes her…", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_Sailor {
+    msgbox(format("Sailors say a volcano is born wherever a certain POKéMON lets out its roar.\pMakes you wonder about this one, doesn't it?", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_SwimmerFWater {
+    msgbox(format("Even the water is warm! It's like swimming in a bath.", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_SwimmerMWater {
+    msgbox(format("I'm not lost. I'm floating with a purpose.", 200), MSGBOX_NPC)
+    end
+}
+
+script CinnabarBeach_EventScript_VolcanoSign {
+    msgbox(format("CINNABAR VOLCANO\nDANGER! Falling rocks and hot lava!", 200), MSGBOX_SIGN)
+    end
+}
+
+script CinnabarBeach_EventScript_BeachSign {
+    msgbox(format("CINNABAR BEACH\nThe warmest sand in KANTO!", 200), MSGBOX_SIGN)
+    end
+}

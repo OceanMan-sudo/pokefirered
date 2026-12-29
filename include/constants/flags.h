@@ -531,9 +531,9 @@
 
 // Unused?
 #define FLAG_0x1FF               0x1FF
-#define FLAG_0x200               0x200
-#define FLAG_0x201               0x201
-#define FLAG_0x202               0x202
+#define FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE 0x200 // was FLAG_0x200: CINNABAR VOLCANO, first room (29 December 2026)
+#define FLAG_HIDE_CINNABAR_VOLCANO_CHARCOAL 0x201 // was FLAG_0x201: CINNABAR VOLCANO, second room (29 December 2026)
+#define FLAG_VISITED_CINNABAR_VOLCANO 0x202 // was FLAG_0x202: Town Map, set on entering (29 December 2026)
 #define FLAG_0x203               0x203
 #define FLAG_0x204               0x204
 #define FLAG_0x205               0x205

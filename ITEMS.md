@@ -59,7 +59,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | NEVERMELTICE | Celadon City Game Corner Prize Room (Game Corner prize); Four Island Icefall Cave B1F (item ball) |
 | SPELL TAG | Celadon City Game Corner Prize Room (Game Corner prize); Pokemon Tower 6F (item ball) |
 | TWISTEDSPOON | Celadon City Game Corner Prize Room (Game Corner prize); Celadon City Restaurant (given or found (script)) |
-| CHARCOAL | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
+| CHARCOAL | Celadon City Game Corner Prize Room (Game Corner prize); Cinnabar Volcano 2F (item ball); Pewter City (given or found (script)) |
 | DRAGON FANG | Celadon City Game Corner Prize Room (Game Corner prize); Route 12 (item ball) |
 | SILK SCARF | Celadon City Game Corner Prize Room (Game Corner prize); Route 8 Farmhouse (item ball) |
 | UP-GRADE | Celadon City Department Store 4F (shop); Five Island Rocket Warehouse (item ball) |

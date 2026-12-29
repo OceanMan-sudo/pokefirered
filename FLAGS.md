@@ -8,6 +8,10 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x40B1 | `VAR_ENTEI` (was `VAR_0x40B1`, a variable) | ENTEI: 0 not seen, 1 waits in the crater, 2 beaten and gone until the next Hall of Fame, 3 caught (29 December). Next free variable: 0x40B2 |
+| 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x203 to 0x22F are free too |
+| 0x201 | `FLAG_HIDE_CINNABAR_VOLCANO_CHARCOAL` (was `FLAG_0x201`) | CINNABAR VOLCANO, second room's item ball (29 December) |
+| 0x202 | `FLAG_VISITED_CINNABAR_VOLCANO` (was `FLAG_0x202`) | Town Map: set on entering (29 December) |
 | 0x40B0 | `VAR_RAIKOU` (was `VAR_0x40B0`, a variable) | RAIKOU: 0 not seen, 1 waits in the back room, 2 beaten and gone until the next Hall of Fame, 3 caught (29 December) |
 | 0x07F | `FLAG_HIDE_THUNDER_CAVERN_THUNDER_STONE` (was `FLAG_0x07F`) | SEASIDE CAVERN item ball (29 December) |
 | 0x023 | `FLAG_MET_GROUDON` (was `FLAG_0x023`) | GROUDON was met, however the battle ended; MAY goes back to BIRCH's lab. Never cleared (28 December) |
@@ -15,7 +19,7 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x025 | `FLAG_MET_RAYQUAZA` (was `FLAG_0x025`) | RAYQUAZA was met, however the battle ended; BIRCH's reward. Never cleared (28 December) |
 | 0x026 | `FLAG_FOUGHT_RAYQUAZA` (was `FLAG_0x026`) | RAYQUAZA was caught or worn down and left (28 December). It is hidden with a temporary flag, no saved one |
 | 0x027 | `FLAG_CAUGHT_RAYQUAZA` (was `FLAG_0x027`) | RAYQUAZA was caught (until then it comes back after each Hall of Fame) (28 December) |
-| 0x40A0 | `VAR_RAYQUAZA_QUEST` (was `VAR_0x40A0`, a variable) | 0 before, 1 BIRCH gave the SKY PASS, 2 BIRCH gave the MASTER BALL (28 December). Next free variable: 0x40B1 (0x40AF taken 28 December by MEW, 0x40A5 to 0x40A9 taken 28 December by the Elite Four quest, 0x40AA to 0x40AE are the quest log's) |
+| 0x40A0 | `VAR_RAYQUAZA_QUEST` (was `VAR_0x40A0`, a variable) | 0 before, 1 BIRCH gave the SKY PASS, 2 BIRCH gave the MASTER BALL (28 December). Next free variable: see the top row (0x40AF taken 28 December by MEW, 0x40A5 to 0x40A9 taken 28 December by the Elite Four quest, 0x40AA to 0x40AE are the quest log's) |
 | 0x40AF | `VAR_MEW_QUEST` (was `VAR_0x40AF`, a variable) | 1 OAK gave the OLD SEA MAP, 2 the VERMILION sailor saw it, 3 MEW caught, 4 OAK was told (28 December) |
 | 0x078 | `FLAG_FOUGHT_MEW` (was `FLAG_0x078`) | MEW knocked out at FARAWAY ISLAND; cleared by the Hall of Fame (28 December) |
 | 0x40A5 | `VAR_LORELEI_QUEST` (was `VAR_0x40A5`, a variable) | LORELEI at home: 1 thanked the player after the ROCKET WAREHOUSE (found), 2 beaten at the League since (28 December) |
