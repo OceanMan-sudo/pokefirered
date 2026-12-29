@@ -62,21 +62,19 @@
 - **Idea for later, undecided (owner):** a quest after ENTEI is defeated in which you stop the volcano from erupting, a nod to the eruption in Gold and Silver. Don't build it until he brings it up.
 - **Next: SUICUNE.** His first idea: a forest with water, maybe near Viridian. Ask for his plan, then mockups before building.
 
-## SUICUNE (plan settled 29 December; pictures wait for the owner's answer, nothing built)
-- **The owner's plan (29 December, third round; replaces the east-edge idea, which was Claude's misreading):** a bit of land **north of the pond he added in Viridian** (46-59, 18-22) leads into the woods through an entrance like Six Island's Green Path / PATTERN BUSH. The woods are a winding, misty path with water to cross and an eerie forest look; the shrine moves here from the lake, to its own secluded spot off the path. SUICUNE stands on water along the path, its scene plays and it leaves. Then on to CRYSTALMERE, which "looks pretty fine as is".
-- **His earlier notes still hold:** no water leading into or out of an area; forest-style trees throughout; plain shores; the lake's entrance on its middle line; he places the item balls himself. **Build nothing until he approves the pictures.**
-- **Pictures now:** [Viridian](viridian_entrance.png) (land at 48-57, 14-17; dark gap in the trees, a warp, at 52-53, 13, using tiles 768-787 of `sevii_islands_67`), the woods (42x44, in at the bottom left, out at the top right, two waters that must be crossed, the shrine's glade reached by a one-tile passage at the lower right) and the lake without the shrine. SURF is needed to reach any of it. No item balls drawn.
-- **No lock (owner):** no ROCK SMASH rocks. SURF is enough; SUICUNE may be fought early, "they gotta fight for it".
-- **Names:** SERENE WOODS (owner) for the forest; CRYSTALMERE (owner's suggestion, instead of CRYSTAL LAKE) for the lake.
-- **Mood (owner):** quiet, eerie, misty. **Scene (approved):** the mist thins, SUICUNE stands on the water, looks at you, then runs off across the surface: "It vanished toward the lake!"
-- **Boss (approved):** Lv 55, LUM BERRY, SURF, ICE BEAM, EXTREMESPEED, CALM MIND, and **mist shrouds it** (owner). Claude's reading: MIST stays up all battle, as for RAYQUAZA (`IsRayquazaBoss`), with a line when the battle starts. Told to him, not answered.
-- **Items (owner):** MYSTIC WATER and WATER STONE (no MIRACLE SEED).
-- **Wild POKeMON, SURF only (owner):** POLIWAG, POLIWHIRL, MISDREAVUS, SKIPLOOM, and MURKROW if there is room (there is: five slots). Suggested, not answered: POLIWAG 40% (30-33), POLIWHIRL 20% (34-37), MISDREAVUS 20% (34-37), SKIPLOOM 15% (33-36), MURKROW 5% (35-38). No long grass; rods share Viridian's table unless he says otherwise.
-- **CELEBI (owner):** this would be a great place for it later. The shrine (original art, `shrine()` in the script) is only scenery until CELEBI's quest.
-- **Pictures:** [SERENE WOODS](serene_woods.png) ([mist](serene_woods_mist.png)), [CRYSTALMERE](crystalmere.png) ([mist](crystalmere_mist.png)), drawn by `dev_scripts/serene_woods/mockup.py`.
-- **For the build:** the entrance is a warp, so Viridian City keeps its own tileset plus the forest gap's tiles, and the woods and lake share a new one: Viridian Forest's plus the shrine and two water corners (`BL`, `BR`; only the lake needs them). Woods to lake is a connection: the woods' top opening is columns 33-38, the lake's bottom one 15-20.
-- SUICUNE's sprite is on his sheet (project file 26795.png); facing down is cell (650, 1489).
-- Save space: variable 0x40B2, flags from 0x204.
+## SERENE WOODS, CRYSTALMERE and SUICUNE (built 29 December, waits for the owner's test)
+- **His plan:** SURF across the pond he added in Viridian to a bit of land on its north side, then an entrance like Green Path's into PATTERN BUSH. A winding, misty, eerie forest with water to cross; a shrine in its own secluded spot; SUICUNE stands on the water along the path and leaves; then the lake, CRYSTALMERE (his name). He approved the pictures ([Viridian](viridian_entrance.png), [woods](serene_woods.png), [lake](crystalmere.png)): "way better, let's go for it".
+- **No lock but SURF (owner):** SUICUNE may be fought early, "they gotta fight for it".
+- **Viridian:** land at (48-57, 14-17), the gap at (52-53, 13), a sign (50, 15). The trees right of the HOUSE OF NUZLOCKE now reach the pond (owner); their tops use Green Path's own pieces. The OLD ROD FISHERMAN stood there, so he moved two squares left, (56, 23).
+- **Scene:** coming to the second water, the camera glides over it, the mist thins, SUICUNE looks round, cries, and runs off over the water leaving ripples ([in the game](serene_woods_scene_game.png)). "It vanished toward the lake!"
+- **Boss:** Lv 55, LUM BERRY, CALM MIND, SURF, EXTREMESPEED, ICE BEAM; MIST stays up the whole battle. ENTEI's rules otherwise (caught, let go, back after a Hall of Fame).
+- **Wild (SURF only, both maps):** POLIWAG 40% (30-33), POLIWHIRL 20% (34-37), MISDREAVUS 20% (34-37), SKIPLOOM 15% (33-36), MURKROW 5% (35-38); species his, levels and chances Claude's. Rods share Viridian's table.
+- **Items:** WATER STONE (woods, 10, 12), MYSTIC WATER (lake, 20, 6). He will move the item balls himself.
+- **The shrine** (original art) is only scenery, kept for CELEBI later (owner's idea).
+- **Claude's choices, open to change:** the sign's and the shrine's lines; Viridian Forest's music in both; a thinner mist than the game's usual fog, to match the picture; day and night on ([night](serene_woods_night_game.png)); VIRIDIAN FOREST's picture on CRYSTALMERE's Town Map guide page; square (5, 8) on the Town Map; trees added at the edges so the map's border never shows.
+- **Checked in an emulator:** the entrance both ways, the scene by day and night, walking between the maps, SURF, the battle (MIST through seven turns, exhausted, let go, caught, the player fainting), its return after a Hall of Fame, the three item balls (MAGNET too), the Town Map, evening and night. Not played: a wild battle (the table was read from the built game), fishing, the debug menu entry.
+- **Never rerun** `dev_scripts/serene_woods/build.py` once he has edited the maps in Porymap. In Porymap, keep the step triggers (column 16) across the whole way to the second water.
+- Save space used: `VAR_SUICUNE` (0x40B2), flags 0x204 to 0x206. Next free: variable 0x40B3, flag 0x207.
 
 ### MAGNET (owner, 29 December; built, not tested by him)
 - MAGNET is now also in SEASIDE CAVERN's back room, top right (18, 3), opposite the THUNDER STONE. Its old Power Plant ball (40, 22) is a PARALYZE HEAL. A save that already took the Power Plant's ball keeps that MAGNET and can find a second one.

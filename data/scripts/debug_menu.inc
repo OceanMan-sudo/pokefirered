@@ -853,7 +853,7 @@ EventScript_DebugBattleKind::
 @ Brings the legendary back (even if it was caught or beaten) and drops the player a few steps away,
 @ so its scene, battle and music play exactly as in the game
 EventScript_DebugBattleLegend::
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_LegendLatios, DebugMenu_Text_LegendMew, DebugMenu_Text_LegendRaikou, DebugMenu_Text_LegendEntei, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_LegendLatios, DebugMenu_Text_LegendMew, DebugMenu_Text_LegendRaikou, DebugMenu_Text_LegendEntei, DebugMenu_Text_LegendSuicune, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugLegendZapdos
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugLegendArticuno
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugLegendMoltres
@@ -873,6 +873,7 @@ EventScript_DebugBattleLegend::
 	goto_if_eq VAR_RESULT, 16, EventScript_DebugLegendMew
 	goto_if_eq VAR_RESULT, 17, EventScript_DebugLegendRaikou
 	goto_if_eq VAR_RESULT, 18, EventScript_DebugLegendEntei
+	goto_if_eq VAR_RESULT, 19, EventScript_DebugLegendSuicune
 	goto EventScript_DebugBattleKind
 
 @ No warp: a fresh LATIAS or LATIOS roams, and is on this route if the player stands on a KANTO route
@@ -979,6 +980,15 @@ EventScript_DebugLegendEntei::
 	setvar VAR_ENTEI, 0
 	call EventScript_DebugBeforeWarp
 	warp MAP_CINNABAR_VOLCANO_1F, 7, 14
+	waitstate
+	releaseall
+	end
+
+@ In SERENE WOODS, after the first water, so the scene plays (SURF is needed for the rest)
+EventScript_DebugLegendSuicune::
+	setvar VAR_SUICUNE, 0
+	call EventScript_DebugBeforeWarp
+	warp MAP_SERENE_WOODS, 11, 22
 	waitstate
 	releaseall
 	end
@@ -1747,6 +1757,9 @@ DebugMenu_Text_LegendRaikou::
 
 DebugMenu_Text_LegendEntei::
     .string "ENTEI$"
+
+DebugMenu_Text_LegendSuicune::
+    .string "SUICUNE$"
 
 DebugMenu_Text_Kanto150::
     .string "KANTO 150 DONE$"

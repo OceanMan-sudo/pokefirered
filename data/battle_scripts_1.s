@@ -4511,6 +4511,18 @@ BattleScript_RayquazaIntro::
 	waitmessage B_WAIT_TIME_LONG
 	end3
 
+BattleScript_SuicuneIntro::
+	printstring STRINGID_BOSSINTRO
+	waitmessage B_WAIT_TIME_LONG
+	setbyte sSTAT_ANIM_PLAYED, FALSE
+	playstatchangeanimation BS_ATTACKER, BIT_ATK | BIT_DEF | BIT_SPEED | BIT_SPATK | BIT_SPDEF, STAT_CHANGE_BY_TWO
+	printstring STRINGID_BOSSSTATSROSE
+	waitmessage B_WAIT_TIME_LONG
+	printstring STRINGID_SUICUNEMIST
+	waitmessage B_WAIT_TIME_LONG
+	playanimation BS_ATTACKER, B_ANIM_SUICUNE_MIST
+	end3
+
 BattleScript_BossExhausted::
 	printstring STRINGID_BOSSEXHAUSTED
 	waitmessage B_WAIT_TIME_LONG

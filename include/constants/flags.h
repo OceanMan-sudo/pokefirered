@@ -535,9 +535,9 @@
 #define FLAG_HIDE_CINNABAR_VOLCANO_CHARCOAL 0x201 // was FLAG_0x201: CINNABAR VOLCANO, second room (29 December 2026)
 #define FLAG_VISITED_CINNABAR_VOLCANO 0x202 // was FLAG_0x202: Town Map, set on entering (29 December 2026)
 #define FLAG_HIDE_THUNDER_CAVERN_MAGNET 0x203 // was FLAG_0x203: SEASIDE CAVERN, second item ball (29 December 2026)
-#define FLAG_0x204               0x204
-#define FLAG_0x205               0x205
-#define FLAG_0x206               0x206
+#define FLAG_VISITED_CRYSTALMERE 0x204 // was FLAG_0x204: Town Map, set on entering (29 December 2026)
+#define FLAG_HIDE_SERENE_WOODS_WATER_STONE 0x205 // was FLAG_0x205 (29 December 2026)
+#define FLAG_HIDE_CRYSTALMERE_MYSTIC_WATER 0x206 // was FLAG_0x206 (29 December 2026)
 #define FLAG_0x207               0x207
 #define FLAG_0x208               0x208
 #define FLAG_0x209               0x209

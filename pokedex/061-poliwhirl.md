@@ -31,6 +31,9 @@
 |---|---|---|---|
 | Cerulean Cave 1F | Super Rod | 20–30 | 40% |
 | Cerulean Cave B1F | Super Rod | 20–30 | 40% |
+| Crystalmere | Good Rod | 18–21 | 60% |
+| Crystalmere | Super Rod | 25–30 | 40% |
+| Crystalmere | Surfing | 34–37 | 20% |
 | Pallet Town | Good Rod | 18–21 | 60% |
 | Pallet Town | Super Rod | 25–30 | 40% |
 | Pallet Town | Surfing | 30–34 | 20% |
@@ -40,6 +43,9 @@
 | Route 22 | Super Rod | 25–30 | 40% |
 | Route 22 | Surfing | 30–34 | 20% |
 | Route 23 | Surfing | 42–44 | 20% |
+| Serene Woods | Good Rod | 18–21 | 60% |
+| Serene Woods | Super Rod | 25–30 | 40% |
+| Serene Woods | Surfing | 34–37 | 20% |
 | Two Island Cape Brink | Good Rod | 28–33 | 60% |
 | Two Island Cape Brink | Super Rod | 35–39 | 40% |
 | Viridian City | Good Rod | 18–21 | 60% |

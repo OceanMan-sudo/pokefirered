@@ -27,6 +27,7 @@ EventScript_ResetLegendaries::
 	call_if_unset FLAG_CAUGHT_RAYQUAZA, EventScript_RespawnRayquaza
 	call_if_eq VAR_RAIKOU, 2, EventScript_RespawnRaikou
 	call_if_eq VAR_ENTEI, 2, EventScript_RespawnEntei
+	call_if_eq VAR_SUICUNE, 2, EventScript_RespawnSuicune
 	call_if_eq VAR_HOENN_SAFARI_CHALLENGE, 2, EventScript_RespawnRoamer
 	call_if_eq VAR_HOENN_SAFARI_CHALLENGE, 4, EventScript_RespawnRoamer
 	return
@@ -84,6 +85,11 @@ EventScript_RespawnRaikou::
 @ The CINNABAR VOLCANO ENTEI too (it waits in the crater; the first scene plays only once)
 EventScript_RespawnEntei::
 	setvar VAR_ENTEI, 1
+	return
+
+@ CRYSTALMERE's SUICUNE too
+EventScript_RespawnSuicune::
+	setvar VAR_SUICUNE, 1
 	return
 
 @ LATIAS or LATIOS roams KANTO again after every Hall of Fame until it is caught

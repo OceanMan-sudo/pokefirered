@@ -413,8 +413,10 @@
 #define STRINGID_KYOGRERAIN                 409
 
 #define STRINGID_RAYQUAZAVEIL               410
+// CRYSTALMERE's SUICUNE
+#define STRINGID_SUICUNEMIST                411
 
-#define BATTLESTRINGS_COUNT     411
+#define BATTLESTRINGS_COUNT     412
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,

@@ -30,6 +30,7 @@
 |---|---|---|---|
 | Cerulean City | Grass | 15–16 | 30% |
 | Cerulean City | Surfing | 20–30 | 20% |
+| Crystalmere | Good Rod | 18–22 | 20% |
 | Pallet Town | Good Rod | 18–22 | 20% |
 | Pallet Town | Surfing | 20–30 | 35% |
 | Route 12 | Grass | 22–26 | 20% |
@@ -41,6 +42,7 @@
 | Route 4 | Surfing | 20–30 | 20% |
 | Route 6 | Surfing | 20–30 | 20% |
 | Route 9 | Grass | 16–18 | 20% |
+| Serene Woods | Good Rod | 18–22 | 20% |
 | Viridian City | Good Rod | 18–22 | 20% |
 | Viridian City | Surfing | 20–30 | 35% |
 

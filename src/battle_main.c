@@ -3108,6 +3108,15 @@ static void TryDoEventsBeforeFirstTurn(void)
             BattleScriptPushCursorAndCallback(BattleScript_RayquazaIntro);
             return;
         }
+        // CRYSTALMERE's SUICUNE has MIST for the whole battle (see ENDTURN_MIST)
+        if (IsSuicuneBoss())
+        {
+            gSideStatuses[B_SIDE_OPPONENT] |= SIDE_STATUS_MIST;
+            gSideTimers[B_SIDE_OPPONENT].mistTimer = 5;
+            gSideTimers[B_SIDE_OPPONENT].mistBattlerId = boss;
+            BattleScriptPushCursorAndCallback(BattleScript_SuicuneIntro);
+            return;
+        }
         BattleScriptPushCursorAndCallback(BattleScript_BossIntro);
         return;
     }

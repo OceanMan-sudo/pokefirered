@@ -1602,3 +1602,26 @@ const u16 gTilesetPalettes_FarawayIsland[][16] =
 };
 
 const u32 gTilesetTiles_FarawayIsland[] = INCBIN_U32("data/tilesets/secondary/faraway_island/tiles.4bpp.lz");
+
+// SERENE WOODS and CRYSTALMERE: Viridian Forest's plus the shrine (dev_scripts/serene_woods/build.py)
+const u16 gTilesetPalettes_SereneWoods[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/serene_woods/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_SereneWoods[] = INCBIN_U32("data/tilesets/secondary/serene_woods/tiles.4bpp.lz");

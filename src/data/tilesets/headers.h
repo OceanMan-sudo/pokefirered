@@ -852,3 +852,15 @@ const struct Tileset gTileset_FarawayIsland =
     .metatileAttributes = gMetatileAttributes_FarawayIsland,
     .callback = InitTilesetAnim_FarawayIsland,
 };
+
+// SERENE WOODS and CRYSTALMERE (dev_scripts/serene_woods/build.py)
+const struct Tileset gTileset_SereneWoods =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SereneWoods,
+    .palettes = gTilesetPalettes_SereneWoods,
+    .metatiles = gMetatiles_SereneWoods,
+    .metatileAttributes = gMetatileAttributes_SereneWoods,
+    .callback = NULL,
+};

@@ -377,3 +377,8 @@ script ViridianCity_EventScript_NuzlockeDoorman {
     release
     end
 }
+
+script ViridianCity_EventScript_SereneWoodsSign {
+    msgbox(format("SERENE WOODS\pThe mist never lifts here. Mind your step.", 200), MSGBOX_SIGN)
+    end
+}

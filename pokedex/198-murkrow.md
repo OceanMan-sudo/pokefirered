@@ -27,7 +27,9 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Crystalmere | Surfing | 35–38 | 5% |
 | Route 8 | Grass | 20–22 | 20% |
+| Serene Woods | Surfing | 35–38 | 5% |
 
 ## Level-up moves
 

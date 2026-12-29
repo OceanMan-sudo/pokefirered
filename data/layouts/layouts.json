@@ -5052,6 +5052,30 @@
       "secondary_tileset": "gTileset_GenericBuilding2",
       "border_filepath": "data/layouts/CinnabarBeach_House/border.bin",
       "blockdata_filepath": "data/layouts/CinnabarBeach_House/map.bin"
+    },
+    {
+      "id": "LAYOUT_SERENE_WOODS",
+      "name": "SereneWoods_Layout",
+      "width": 51,
+      "height": 46,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_SereneWoods",
+      "border_filepath": "data/layouts/SereneWoods/border.bin",
+      "blockdata_filepath": "data/layouts/SereneWoods/map.bin"
+    },
+    {
+      "id": "LAYOUT_CRYSTALMERE",
+      "name": "Crystalmere_Layout",
+      "width": 42,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_SereneWoods",
+      "border_filepath": "data/layouts/Crystalmere/border.bin",
+      "blockdata_filepath": "data/layouts/Crystalmere/map.bin"
     }
   ]
 }

@@ -6,6 +6,7 @@
 #include "field_weather_effects.h"
 #include "random.h"
 #include "script.h"
+#include "constants/region_map_sections.h"
 #include "constants/weather.h"
 #include "constants/songs.h"
 #include "task.h"
@@ -1339,7 +1340,11 @@ void FogHorizontal_Main(void)
     {
     case 0:
         CreateFogHorizontalSprites();
-        if (gWeatherPtr->currWeather == WEATHER_FOG_HORIZONTAL)
+        // SERENE WOODS and CRYSTALMERE have a thinner mist, so the trees and the water keep their colours (29 December 2026)
+        if (gWeatherPtr->currWeather == WEATHER_FOG_HORIZONTAL
+         && (gMapHeader.regionMapSectionId == MAPSEC_SERENE_WOODS || gMapHeader.regionMapSectionId == MAPSEC_CRYSTALMERE))
+            Weather_SetTargetBlendCoeffs(8, 12, 3);
+        else if (gWeatherPtr->currWeather == WEATHER_FOG_HORIZONTAL)
             Weather_SetTargetBlendCoeffs(12, 8, 3);
         else
             Weather_SetTargetBlendCoeffs(4, 16, 0);

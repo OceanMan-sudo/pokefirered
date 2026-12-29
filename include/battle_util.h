@@ -100,5 +100,6 @@ bool8 IsBossBattler(u8 battler);
 bool8 IsBossBallBlocked(void);
 bool8 IsBossExhausted(void);
 bool8 IsRayquazaBoss(void);
+bool8 IsSuicuneBoss(void);
 
 #endif // GUARD_BATTLE_UTIL_H

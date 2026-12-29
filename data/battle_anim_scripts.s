@@ -471,6 +471,7 @@ gBattleAnims_General::
 	.4byte General_SilphScoped              @ B_ANIM_SILPH_SCOPED
 	.4byte General_SafariRockThrow          @ B_ANIM_ROCK_THROW
 	.4byte General_SafariReaction           @ B_ANIM_SAFARI_REACTION
+	.4byte Move_MIST                        @ B_ANIM_SUICUNE_MIST
 
 	.align 2
 gBattleAnims_Special::

@@ -230,7 +230,7 @@
 #define VAR_MEW_QUEST              0x40AF // was VAR_0x40AF: 1 OAK gave the OLD SEA MAP, 2 VERMILION sailor saw it, 3 MEW caught, 4 OAK was told
 #define VAR_RAIKOU                 0x40B0 // was VAR_0x40B0: 1 it ran into the back room, 2 beaten and gone, 3 caught (29 December 2026)
 #define VAR_ENTEI                  0x40B1 // was VAR_0x40B1: 1 it leapt up to the crater, 2 beaten and gone, 3 caught (29 December 2026)
-#define VAR_0x40B2                 0x40B2
+#define VAR_SUICUNE                0x40B2 // was VAR_0x40B2: 1 it ran to CRYSTALMERE, 2 beaten and gone, 3 caught (29 December 2026)
 #define VAR_0x40B3                 0x40B3
 #define VAR_PORTHOLE               0x40B4
 #define VAR_EVENT_PICHU_SLOT       0x40B5

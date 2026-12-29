@@ -720,3 +720,11 @@ CinnabarVolcano_1F_EventScript_ItemFireStone::
 CinnabarVolcano_2F_EventScript_ItemCharcoal::
 	finditem ITEM_CHARCOAL
 	end
+
+SereneWoods_EventScript_ItemWaterStone::
+	finditem ITEM_WATER_STONE
+	end
+
+Crystalmere_EventScript_ItemMysticWater::
+	finditem ITEM_MYSTIC_WATER
+	end

@@ -1,0 +1,72 @@
+# SERENE WOODS (owner, 29 December 2026): the misty path from Viridian's pond to CRYSTALMERE. Coming to the second water the
+# first time (steps on column 16), the mist thins: SUICUNE stands on the water, looks at the player, and runs off over it.
+# VAR_SUICUNE: 0 not seen, 1 it waits on the lake, 2 beaten and gone until the next Hall of Fame, 3 caught.
+# If the map is changed in Porymap, keep the step triggers across the whole way to the second water.
+const LOCALID_SUICUNE = 1
+
+mapscripts SereneWoods_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_TEMP_2)
+    }
+}
+
+script SereneWoods_EventScript_SuicuneAppears {
+    lockall
+    setvar(VAR_SUICUNE, 1)
+    applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight)
+    waitmovement(0)
+    delay(30)
+    clearflag(FLAG_TEMP_2)
+    addobject(LOCALID_SUICUNE)
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, SereneWoods_Movement_CameraToWater)
+    waitmovement(0)
+    # The mist thins
+    setweather(WEATHER_NONE)
+    doweather
+    delay(100)
+    applymovement(LOCALID_SUICUNE, SereneWoods_Movement_SuicuneLook)
+    waitmovement(0)
+    playmoncry(SPECIES_SUICUNE, CRY_MODE_ENCOUNTER)
+    waitmoncry
+    delay(50)
+    playse(SE_M_BUBBLE)
+    applymovement(LOCALID_SUICUNE, SereneWoods_Movement_SuicuneRun)
+    waitmovement(0)
+    removeobject(LOCALID_SUICUNE)
+    delay(20)
+    setweather(WEATHER_FOG_HORIZONTAL)
+    doweather
+    delay(40)
+    applymovement(OBJ_EVENT_ID_CAMERA, SereneWoods_Movement_CameraBack)
+    waitmovement(0)
+    special(RemoveCameraObject)
+    msgbox(format("It vanished toward the lake!", 200))
+    closemessage
+    releaseall
+    end
+}
+
+movement SereneWoods_Movement_CameraToWater {
+    walk_right * 8
+}
+
+movement SereneWoods_Movement_CameraBack {
+    walk_fast_left * 8
+}
+
+movement SereneWoods_Movement_SuicuneLook {
+    face_left
+    delay_16 * 3
+}
+
+movement SereneWoods_Movement_SuicuneRun {
+    face_right
+    delay_16
+    walk_faster_right * 10
+}
+
+script SereneWoods_EventScript_Shrine {
+    msgbox(format("It's a small old shrine. The air is very still around it.", 200), MSGBOX_SIGN)
+    end
+}

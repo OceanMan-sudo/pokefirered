@@ -33,6 +33,8 @@
 | Cerulean Cave 1F | Super Rod | 15–25 | 40% |
 | Cerulean Cave B1F | Good Rod | 5–15 | 60% |
 | Cerulean Cave B1F | Super Rod | 15–25 | 40% |
+| Crystalmere | Old Rod | 5–10 | 70% |
+| Crystalmere | Surfing | 30–33 | 40% |
 | Pallet Town | Old Rod | 5–10 | 70% |
 | Pallet Town | Surfing | 20–25 | 40% |
 | Route 12 | Grass | 22–26 | 20% |
@@ -43,6 +45,8 @@
 | Safari Zone East | Good Rod | 20–30 | 20% |
 | Safari Zone North | Good Rod | 20–30 | 20% |
 | Safari Zone West | Good Rod | 20–30 | 20% |
+| Serene Woods | Old Rod | 5–10 | 70% |
+| Serene Woods | Surfing | 30–33 | 40% |
 | Two Island Cape Brink | Old Rod | 15–20 | 30% |
 | Viridian City | Old Rod | 5–10 | 70% |
 | Viridian City | Surfing | 20–25 | 40% |

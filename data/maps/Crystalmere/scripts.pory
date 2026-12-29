@@ -1,0 +1,98 @@
+# CRYSTALMERE: the SUICUNE boss battle on the lake (owner, 29 December 2026), with ZAPDOS's rules (see PowerPlant_Roof) and MIST for
+# the whole battle (IsSuicuneBoss, src/battle_util.c). VAR_SUICUNE is described in SereneWoods/scripts.pory.
+mapscripts Crystalmere_MapScripts {
+    MAP_SCRIPT_ON_RESUME {
+        if (flag(FLAG_SYS_SPECIAL_WILD_BATTLE)) {
+            call(PowerPlant_EventScript_TryRemoveStaticMon)
+        }
+    }
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_VISITED_CRYSTALMERE) # Town Map
+        if (var(VAR_SUICUNE) <= 1) {
+            clearflag(FLAG_TEMP_2)
+        } else {
+            setflag(FLAG_TEMP_2)
+        }
+    }
+}
+
+script Crystalmere_EventScript_Suicune {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    special(QuestLog_CutRecording)
+    lock
+    faceplayer
+    setwildbattle(SPECIES_SUICUNE, 55, ITEM_LUM_BERRY)
+    setvar(VAR_0x8004, MOVE_CALM_MIND)
+    setvar(VAR_0x8005, MOVE_SURF)
+    setvar(VAR_0x8006, MOVE_EXTREME_SPEED)
+    setvar(VAR_0x8007, MOVE_ICE_BEAM)
+    special(SetWildMonMovesFromVars)
+    waitse
+    playmoncry(SPECIES_SUICUNE, CRY_MODE_ENCOUNTER)
+    message(Crystalmere_Text_SuicuneCry)
+    waitmessage
+    waitmoncry
+    delay(10)
+    playbgm(MUS_ENCOUNTER_GYM_LEADER, 0)
+    waitbuttonpress
+    clearflag(FLAG_BOSS_EXHAUSTED)
+    setflag(FLAG_BOSS_BATTLE)
+    setflag(FLAG_SYS_SPECIAL_WILD_BATTLE)
+    special(StartLegendaryBattle)
+    waitstate
+    clearflag(FLAG_SYS_SPECIAL_WILD_BATTLE)
+    clearflag(FLAG_BOSS_BATTLE)
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) == B_OUTCOME_CAUGHT) {
+        clearflag(FLAG_BOSS_EXHAUSTED)
+        setvar(VAR_SUICUNE, 3)
+        release
+        end
+    }
+    if (flag(FLAG_BOSS_EXHAUSTED)) {
+        clearflag(FLAG_BOSS_EXHAUSTED)
+        setvar(VAR_SUICUNE, 2)
+        playmoncry(SPECIES_SUICUNE, CRY_MODE_NORMAL)
+        waitmoncry
+        # It runs off over the water, away from the player
+        playse(SE_M_BUBBLE)
+        if (var(VAR_FACING) == DIR_NORTH) {
+            applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunUp)
+        } elif (var(VAR_FACING) == DIR_SOUTH) {
+            applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunDown)
+        } elif (var(VAR_FACING) == DIR_WEST) {
+            applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunLeft)
+        } else {
+            applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunRight)
+        }
+        waitmovement(0)
+        removeobject(VAR_LAST_TALKED)
+        msgbox(format("SUICUNE vanished into the mist!", 200))
+        closemessage
+        release
+        end
+    }
+    # The player ran: it stays
+    release
+    end
+}
+
+text Crystalmere_Text_SuicuneCry {
+    "Suuuiii…"
+}
+
+movement Crystalmere_Movement_RunUp {
+    walk_faster_up * 7
+}
+
+movement Crystalmere_Movement_RunDown {
+    walk_faster_down * 7
+}
+
+movement Crystalmere_Movement_RunLeft {
+    walk_faster_left * 9
+}
+
+movement Crystalmere_Movement_RunRight {
+    walk_faster_right * 9
+}

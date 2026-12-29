@@ -710,6 +710,12 @@ ViridianCity_EventScript_NuzlockeDoorman::
 	end
 
 
+ViridianCity_EventScript_SereneWoodsSign::
+# 382 "data/maps/ViridianCity/scripts.pory"
+	msgbox ViridianCity_EventScript_SereneWoodsSign_Text_0, MSGBOX_SIGN
+	end
+
+
 ViridianCity_NuzlockeGirl_Text_0:
 # 272 "data/maps/ViridianCity/scripts.pory"
 	.string "The people in that house play\n"
@@ -831,3 +837,9 @@ ViridianCity_EventScript_NuzlockeDoorman_Text_0:
 	.string "Welcome to the HOUSE OF NUZLOCKE.\p"
 	.string "The house is closed to visitors right\n"
 	.string "now but will re-open very soon!$"
+
+ViridianCity_EventScript_SereneWoodsSign_Text_0:
+# 382 "data/maps/ViridianCity/scripts.pory"
+	.string "SERENE WOODS\p"
+	.string "The mist never lifts here. Mind your\n"
+	.string "step.$"

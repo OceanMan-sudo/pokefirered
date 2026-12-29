@@ -35,6 +35,7 @@
 | Cerulean Cave B1F | Good Rod | 5–15 | 20% |
 | Cerulean Cave B1F | Old Rod | 5 | 70% |
 | Cerulean City | Old Rod | 10–13 | 70% |
+| Crystalmere | Old Rod | 5–10 | 30% |
 | Five Island | Old Rod | 15–20 | 70% |
 | Five Island Meadow | Old Rod | 15–20 | 70% |
 | Five Island Memorial Pillar | Old Rod | 15–20 | 70% |
@@ -62,6 +63,7 @@
 | Route 4 | Old Rod | 10–13 | 70% |
 | Route 6 | Old Rod | 10–13 | 70% |
 | S.S. Anne Exterior | Old Rod | 12–15 | 70% |
+| Serene Woods | Old Rod | 5–10 | 30% |
 | Seven Island Tanoby Ruins | Old Rod | 15–20 | 70% |
 | Seven Island Trainer Tower | Old Rod | 15–20 | 70% |
 | Six Island Green Path | Old Rod | 15–20 | 70% |

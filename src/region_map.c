@@ -695,6 +695,10 @@ static const struct DungeonMapInfo sDungeonInfo[] = {
         .name = sMapsecName_CINNABARVOLCANO,
         .desc = gText_RegionMap_AreaDesc_CinnabarVolcano
     }, {
+        .id = MAPSEC_CRYSTALMERE, // its picture is VIRIDIAN FOREST's (InitDungeonMapPreview)
+        .name = sMapsecName_CRYSTALMERE,
+        .desc = gText_RegionMap_AreaDesc_Crystalmere
+    }, {
         .id = MAPSEC_MT_EMBER,
         .name = sMapsecName_MTEMBER,
         .desc = gText_RegionMap_AreaDesc_MtEmber
@@ -1961,6 +1965,8 @@ static void InitDungeonMapPreview(u8 unused, u8 taskId, TaskFunc taskFunc)
         mapsec = MAPSEC_MONEAN_CHAMBER;
     if (mapsec == MAPSEC_CINNABAR_VOLCANO)
         mapsec = MAPSEC_MT_EMBER;
+    if (mapsec == MAPSEC_CRYSTALMERE)
+        mapsec = MAPSEC_VIRIDIAN_FOREST;
     sDungeonMapPreview->mapPreviewInfo = GetDungeonMapPreviewScreenInfo(mapsec);
     if (sDungeonMapPreview->mapPreviewInfo == NULL)
         sDungeonMapPreview->mapPreviewInfo = GetDungeonMapPreviewScreenInfo(MAPSEC_ROCK_TUNNEL);
@@ -3062,6 +3068,8 @@ static u8 GetDungeonMapsecType(u8 mapsec)
         return (FlagGet(FLAG_VISITED_SEASIDE_CAVERN) || VarGet(VAR_RAIKOU) != 0) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_CINNABAR_VOLCANO:
         return FlagGet(FLAG_VISITED_CINNABAR_VOLCANO) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
+    case MAPSEC_CRYSTALMERE:
+        return FlagGet(FLAG_VISITED_CRYSTALMERE) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_NAVEL_ROCK:
         return FlagGet(FLAG_WORLD_MAP_NAVEL_ROCK_EXTERIOR) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_MT_EMBER:

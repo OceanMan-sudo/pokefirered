@@ -520,6 +520,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_GENGAR                         0x1147
 #define OBJ_EVENT_PAL_TAG_RAIKOU                         0x1148
 #define OBJ_EVENT_PAL_TAG_ENTEI                          0x1149
+#define OBJ_EVENT_PAL_TAG_SUICUNE                        0x114A
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -590,6 +591,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Registeel,                 OBJ_EVENT_PAL_TAG_REGISTEEL},
     {gObjectEventPal_Raikou,                    OBJ_EVENT_PAL_TAG_RAIKOU},
     {gObjectEventPal_Entei,                     OBJ_EVENT_PAL_TAG_ENTEI},
+    {gObjectEventPal_Suicune,                   OBJ_EVENT_PAL_TAG_SUICUNE},
     {gObjectEventPal_MayRuby,                 OBJ_EVENT_PAL_TAG_MAY_RUBY},
     {gObjectEventPal_Groudon,                 OBJ_EVENT_PAL_TAG_GROUDON},
     {gObjectEventPal_Kyogre,                  OBJ_EVENT_PAL_TAG_KYOGRE},
@@ -8260,6 +8262,7 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
      || objEvent->graphicsId == OBJ_EVENT_GFX_GENGAR // VIRIDIAN GYM, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_RAIKOU // SEASIDE CAVERN, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_ENTEI // CINNABAR VOLCANO, same reason
+     || objEvent->graphicsId == OBJ_EVENT_GFX_SUICUNE // SERENE WOODS, same reason
      || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_REGISTEEL))
     {
         objEvent->hasReflection = 0;

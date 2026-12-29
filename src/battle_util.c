@@ -598,7 +598,7 @@ u8 DoFieldEndTurnEffects(void)
             {
                 side = gBattleStruct->turnSideTracker;
                 gActiveBattler = gBattlerAttacker = gSideTimers[side].mistBattlerId;
-                if (side == B_SIDE_OPPONENT && IsRayquazaBoss())
+                if (side == B_SIDE_OPPONENT && (IsRayquazaBoss() || IsSuicuneBoss()))
                     ; // never wears off
                 else if (gSideTimers[side].mistTimer != 0 && --gSideTimers[side].mistTimer == 0)
                 {
@@ -3773,6 +3773,12 @@ bool8 IsBossExhausted(void)
 bool8 IsRayquazaBoss(void)
 {
     return IsBossBattle() && GetMonData(&gEnemyParty[0], MON_DATA_SPECIES) == SPECIES_RAYQUAZA;
+}
+
+// CRYSTALMERE (29 December 2026): MIST never wears off
+bool8 IsSuicuneBoss(void)
+{
+    return IsBossBattle() && GetMonData(&gEnemyParty[0], MON_DATA_SPECIES) == SPECIES_SUICUNE;
 }
 
 // GRANDMASTER SUB-ZERO (Seafoam Islands, 21 December 2026): he summons hail at the start of the battle

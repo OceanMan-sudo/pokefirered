@@ -955,6 +955,22 @@
       "y": 0,
       "width": 1,
       "height": 1
+    },
+    {
+      "map_section": "MAPSEC_SERENE_WOODS",
+      "name": "SERENE WOODS",
+      "x": 5,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "map_section": "MAPSEC_CRYSTALMERE",
+      "name": "CRYSTALMERE",
+      "x": 5,
+      "y": 8,
+      "width": 1,
+      "height": 1
     }
   ]
 }

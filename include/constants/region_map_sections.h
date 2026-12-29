@@ -214,8 +214,10 @@
 #define MAPSEC_THUNDER_CAVERN               0xCC // shown as SEASIDE CAVERN (renamed 29 December 2026)
 #define MAPSEC_CINNABAR_BEACH               0xCD
 #define MAPSEC_CINNABAR_VOLCANO             0xCE
-#define MAPSEC_NONE                         0xCF
-#define MAPSEC_COUNT                        0xD0
+#define MAPSEC_SERENE_WOODS                 0xCF
+#define MAPSEC_CRYSTALMERE                  0xD0
+#define MAPSEC_NONE                         0xD1
+#define MAPSEC_COUNT                        0xD2
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE

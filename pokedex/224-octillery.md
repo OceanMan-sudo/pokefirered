@@ -27,8 +27,10 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Crystalmere | Super Rod | 30–35 | 15% |
 | Pallet Town | Super Rod | 30–35 | 15% |
 | Route 22 | Super Rod | 30–35 | 15% |
+| Serene Woods | Super Rod | 30–35 | 15% |
 | Viridian City | Super Rod | 30–35 | 15% |
 
 ## Level-up moves

@@ -34,6 +34,7 @@
 | Cinnabar Beach | Surfing | 34–38 | 20% |
 | Cinnabar Island | Old Rod | 15–20 | 30% |
 | Cinnabar Island | Surfing | 34–38 | 20% |
+| Crystalmere | Good Rod | 20–24 | 20% |
 | Five Island | Old Rod | 15–20 | 30% |
 | Five Island Meadow | Old Rod | 15–20 | 30% |
 | Five Island Memorial Pillar | Old Rod | 15–20 | 30% |
@@ -61,6 +62,7 @@
 | Route 4 | Old Rod | 10–15 | 30% |
 | Route 6 | Old Rod | 10–15 | 30% |
 | S.S. Anne Exterior | Old Rod | 12–17 | 30% |
+| Serene Woods | Good Rod | 20–24 | 20% |
 | Seven Island Tanoby Ruins | Old Rod | 15–20 | 30% |
 | Seven Island Trainer Tower | Old Rod | 15–20 | 30% |
 | Six Island Green Path | Old Rod | 15–20 | 30% |
