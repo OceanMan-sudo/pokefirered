@@ -1,4 +1,4 @@
-# THUNDER CAVERN, back room: the RAIKOU boss battle (owner, 29 December 2026), with ZAPDOS's rules (see
+# SEASIDE CAVERN, back room: the RAIKOU boss battle (owner, 29 December 2026), with ZAPDOS's rules (see
 # PowerPlant_Roof) but no weather of its own. VAR_RAIKOU is described in ThunderCavern_Entrance/scripts.pory.
 # Its platform is made of floor tiles without wild POKeMON (860 on; see dev_scripts/thunder_cavern/build.py).
 mapscripts ThunderCavern_MapScripts {

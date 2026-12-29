@@ -28,8 +28,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Thunder Cavern | Grass | 43–44 | 10% |
-| Thunder Cavern Entrance | Grass | 43–44 | 10% |
+| Seaside Cavern | Grass | 43–44 | 10% |
+| Seaside Cavern Entrance | Grass | 43–44 | 10% |
 
 ## Level-up moves
 

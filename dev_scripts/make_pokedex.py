@@ -265,7 +265,7 @@ def map_name(c):
     n = re.sub(r"\bSilph Co\b", "Silph Co.", n)
     n = re.sub(r"\bRoom(\d)", r"Room \1", n)
     n = n.replace("Ssanne", "S.S. Anne").replace("Digletts", "Diglett's")
-    for a, b in [("Ss Anne", "S.S. Anne"), ("Mt ", "Mt. "), ("Pokemon", "Pokémon"), ("1f", "1F"), ("2f", "2F"),
+    for a, b in [("Thunder Cavern", "Seaside Cavern"), ("Ss Anne", "S.S. Anne"), ("Mt ", "Mt. "), ("Pokemon", "Pokémon"), ("1f", "1F"), ("2f", "2F"),
                  ("3f", "3F"), ("4f", "4F"), ("5f", "5F"), ("6f", "6F"), ("7f", "7F"), ("B1f", "B1F"),
                  ("B2f", "B2F"), ("B3f", "B3F"), ("B4f", "B4F")]:
         n = n.replace(a, b)

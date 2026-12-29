@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-- Battle: Thunder Cavern, level 50
+- Battle: Seaside Cavern, level 50
 
 ## Level-up moves
 

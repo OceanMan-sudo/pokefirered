@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THUNDER CAVERN, RAIKOU's cave in the VERMILION SEAPATH (29 December 2026): writes both rooms' map.bin and border.bin
+"""SEASIDE CAVERN, RAIKOU's cave in the VERMILION SEAPATH (29 December 2026): writes both rooms' map.bin and border.bin
 from NAVEL ROCK's tiles. Made once: the owner edits the rooms in Porymap, and running it again loses that.
 
 RAIKOU's platform has no wild POKeMON: PLATFORM below lists the floor metatiles that get a copy without encounters at

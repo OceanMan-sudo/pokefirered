@@ -75,7 +75,7 @@ EventScript_RespawnRayquaza::
 	clearflag FLAG_FOUGHT_RAYQUAZA
 	return
 
-@ The THUNDER CAVERN RAIKOU too (it waits in the back room; the entrance scene plays only once)
+@ The SEASIDE CAVERN RAIKOU too (it waits in the back room; the entrance scene plays only once)
 EventScript_RespawnRaikou::
 	setvar VAR_RAIKOU, 1
 	return

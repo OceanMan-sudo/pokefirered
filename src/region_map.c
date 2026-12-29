@@ -687,6 +687,10 @@ static const struct DungeonMapInfo sDungeonInfo[] = {
         .name = sMapsecName_POWERPLANT,
         .desc = gText_RegionMap_AreaDesc_PowerPlant
     }, {
+        .id = MAPSEC_THUNDER_CAVERN, // its picture is ROCK TUNNEL's (InitDungeonMapPreview)
+        .name = sMapsecName_SEASIDECAVERN,
+        .desc = gText_RegionMap_AreaDesc_SeasideCavern
+    }, {
         .id = MAPSEC_MT_EMBER,
         .name = sMapsecName_MTEMBER,
         .desc = gText_RegionMap_AreaDesc_MtEmber
@@ -3048,6 +3052,8 @@ static u8 GetDungeonMapsecType(u8 mapsec)
         return FlagGet(FLAG_WORLD_MAP_CERULEAN_CAVE_1F) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_POWER_PLANT:
         return FlagGet(FLAG_WORLD_MAP_POWER_PLANT) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
+    case MAPSEC_THUNDER_CAVERN: // SEASIDE CAVERN
+        return VarGet(VAR_RAIKOU) != 0 ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_NAVEL_ROCK:
         return FlagGet(FLAG_WORLD_MAP_NAVEL_ROCK_EXTERIOR) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_MT_EMBER:
@@ -3239,7 +3245,7 @@ static void GetPlayerPositionOnRegionMap_HandleOverrides(void)
         sMapCursor->x = 15;
         sMapCursor->y = 0;
         break;
-    case MAPSEC_THUNDER_CAVERN: // as the VERMILION SEAPATH
+    case MAPSEC_THUNDER_CAVERN: // SEASIDE CAVERN, as the VERMILION SEAPATH
         sMapCursor->x = 13;
         sMapCursor->y = 9;
         break;
@@ -3383,6 +3389,9 @@ static u8 GetSelectedMapSection(u8 whichMap, u8 layer, s16 y, s16 x)
     switch (whichMap)
     {
     case REGIONMAP_KANTO:
+        // The VERMILION SEAPATH and SEASIDE CAVERN share a square, unmarked until the 8th badge opens the way
+        if (sRegionMapSections_Kanto[LAYER_MAP][y][x] == MAPSEC_VERMILION_SEAPATH && !FlagGet(FLAG_BADGE08_GET))
+            return MAPSEC_NONE;
         return sRegionMapSections_Kanto[layer][y][x];
     case REGIONMAP_SEVII123:
         return sRegionMapSections_Sevii123[layer][y][x];

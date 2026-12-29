@@ -1,4 +1,4 @@
-# THUNDER CAVERN, front room (owner, 29 December 2026). Stepping onto row 5 the first time, RAIKOU appears in a flash
+# SEASIDE CAVERN, front room (owner, 29 December 2026). Stepping onto row 5 the first time, RAIKOU appears in a flash
 # of lightning, and is gone in the next flash. VAR_RAIKOU: 0 not seen, 1 it waits in the back room,
 # 2 beaten and gone until the next Hall of Fame, 3 caught.
 # If the room is made bigger in Porymap, keep the step triggers across the whole way in.

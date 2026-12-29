@@ -2743,7 +2743,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Entei = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
-// RAIKOU (THUNDER CAVERN): cut from the Johto overworld sheet by Dragoon (TSR) at cell (520, 1425)
+// RAIKOU (SEASIDE CAVERN): cut from the Johto overworld sheet by Dragoon (TSR) at cell (520, 1425)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Raikou = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_RAIKOU,

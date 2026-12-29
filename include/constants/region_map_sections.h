@@ -211,7 +211,7 @@
 #define MAPSEC_FARAWAY_ISLAND               0xC9
 #define MAPSEC_SPECIAL_AREA                 0xCA
 #define MAPSEC_VERMILION_SEAPATH            0xCB // new names go here, last, so POKeMON keep their "met at" place
-#define MAPSEC_THUNDER_CAVERN               0xCC
+#define MAPSEC_THUNDER_CAVERN               0xCC // shown as SEASIDE CAVERN (renamed 29 December 2026)
 #define MAPSEC_NONE                         0xCD
 #define MAPSEC_COUNT                        0xCE
 

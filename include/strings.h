@@ -1078,6 +1078,7 @@ extern const u8 gText_RegionMap_AreaDesc_SeafoamIslands[];
 extern const u8 gText_RegionMap_AreaDesc_PokemonTower[];
 extern const u8 gText_RegionMap_AreaDesc_CeruleanCave[];
 extern const u8 gText_RegionMap_AreaDesc_PowerPlant[];
+extern const u8 gText_RegionMap_AreaDesc_SeasideCavern[];
 extern const u8 gText_RegionMap_AreaDesc_MtEmber[];
 extern const u8 gText_RegionMap_AreaDesc_BerryForest[];
 extern const u8 gText_RegionMap_AreaDesc_IcefallCave[];

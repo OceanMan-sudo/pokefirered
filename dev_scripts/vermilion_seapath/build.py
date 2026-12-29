@@ -76,7 +76,7 @@ def seapath():
         for i, t in enumerate(map(int, row.split())):
             if t:
                 m[MOUND_Y + j][MOUND_X + i] = t | SOLID
-    m[12][11] = 169 | SAND  # the cave door leads to THUNDER CAVERN
+    m[12][11] = 169 | SAND  # the cave door leads to SEASIDE CAVERN
     wall = set()
     for x, y in RING:
         rock(m, x, y, 1 if (x, y) == (33, 9) else rnd.randrange(2))

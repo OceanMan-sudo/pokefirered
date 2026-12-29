@@ -8256,7 +8256,7 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
      || objEvent->graphicsId == OBJ_EVENT_GFX_RAYQUAZA // SKY PILLAR, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_BRAWLY // TANOBY RUINS, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_GENGAR // VIRIDIAN GYM, same reason
-     || objEvent->graphicsId == OBJ_EVENT_GFX_RAIKOU // THUNDER CAVERN, same reason
+     || objEvent->graphicsId == OBJ_EVENT_GFX_RAIKOU // SEASIDE CAVERN, same reason
      || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_REGISTEEL))
     {
         objEvent->hasReflection = 0;
