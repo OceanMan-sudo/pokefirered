@@ -82,7 +82,7 @@
   - **Music (owner's picks from LibertyTwins' pack, on trial: "see how we like it"):** DPPt Eterna Forest in SERENE WOODS and CRYSTALMERE, HGSS Burned Tower in every room of SEASIDE CAVERN and CINNABAR VOLCANO. The two beaches keep theirs. Instruments chosen by Claude in `dev_scripts/music/arrange.py`; Emerald's MT. PYRE song stays in the game unused. Eterna Forest's opening was "harsh", a loud dragging note (owner, same day): the opening notes are now the game's real piano, quieter. Electric piano was tried first and sounded weird to him: never play that sample three octaves up. The piano version is approved ("really good", owner, 29 December); he is testing the whole area now.
   - **RAIKOU, ENTEI and SUICUNE's battle song:** Crystal's beast battle in the GBA version that lies unused in Emerald. He was also told that HGSS has a separate theme for each beast; he would send the MIDIs.
 - `dev_scripts/serene_woods/build.py` now writes only the tileset; with the word `maps` it also rewrites the maps, **which would lose his Porymap edits**. In Porymap, keep the step triggers (column 18) across the whole way to the second water.
-- Save space used: `VAR_SUICUNE` (0x40B2), flags 0x204 to 0x206. Next free: variable 0x40B3, flag 0x207.
+- Save space used: `VAR_SUICUNE` (0x40B2), flags 0x204 to 0x206. Next free: variable 0x40B3, flag 0x208.
 
 ## Second round after his test (29 December, all in and checked in an emulator)
 - "Music sounds great in all areas" (owner): Eterna Forest, Burned Tower and the beasts' battle song stay.
@@ -93,3 +93,11 @@
 
 ### MAGNET (owner, 29 December; built, not tested by him)
 - MAGNET is now also in SEASIDE CAVERN's back room, top right (18, 3), opposite the THUNDER STONE. Its old Power Plant ball (40, 22) is a PARALYZE HEAL. A save that already took the Power Plant's ball keeps that MAGNET and can find a second one.
+
+## Full review (29 December, asked for by the owner after "I think we're good")
+- **Fixed:** the POKeDEX's AREA screen didn't know the five new places. They now share the marker of the city they are reached from (`sDexAreas_Kanto`, `src/wild_pokemon_area.c`). STRANGE CAVE, SEAFOAM RESORT and SKY PILLAR are missing there too (not changed).
+- **Waiting for the owner:** on CINNABAR BEACH the rock at (31, 6) is gone (his tidy-up), so from the cove one can land behind the FAT MAN (31, 7), SURF from the sand strip and reach the map's top edge. Nobody gets stuck. Putting the rock back closes it completely.
+- **Checked by script:** warps, connections, objects, flags, variables; no scene can be walked or SURFed round; no person can wall off a way; caves closed without ROCK SMASH.
+- **Played in an emulator:** each scene from every trigger square (SUICUNE's on the bike too), no replay in states 1-3; every beast there in state 1 and gone in 2 and 3; SUICUNE's battle with no balls, with every box full, and lost while surfing (all boss flags cleared, field free); cave doors, escape warp, rock rings; save and continue in the woods and the cavern; wild battles in the woods, rods and SWEET SCENT on the lake, DEXNAV, the stall.
+- **Getting out of the rock rings:** ROCK SMASH, FLY or the PORTABLE PC (works outdoors on foot, not in caves or on water). Forgetting the move is no trap: the HM and a POKeMON that can learn it are enough.
+- **Not played:** a complete League run (its reset script was run by hand).
