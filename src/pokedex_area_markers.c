@@ -187,6 +187,7 @@ static const s8 sAreaMarkers[][4] = {
     [DEX_AREA_CINNABAR_VOLCANO] = { MARKER_CIRCULAR,  48,  62 },
     [DEX_AREA_SERENE_WOODS]     = { MARKER_CIRCULAR,  59,  28 },
     [DEX_AREA_CRYSTALMERE]      = { MARKER_CIRCULAR,  59,  28 },
+    [DEX_AREA_STRANGE_CAVE]     = { MARKER_CIRCULAR,  57,  56 }, // east of ROUTE 21's south half
 };
 
 static void Task_ShowAreaMarkers(u8 taskId)
