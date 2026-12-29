@@ -20,7 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '../../sound/songs/midi')
 
 # Slots of voicegroup191
-PIANO, EP_LOW, EP_HIGH, GLOCK, XYLO, BELL, ORGAN = 1, 4, 5, 9, 13, 14, 17
+PIANO, EP_LOW, EP_HIGH, CHIME, GLOCK, XYLO, BELL, ORGAN = 1, 4, 5, 6, 9, 13, 14, 17  # CHIME: EP_HIGH, softer and fading
 NYLON, OVERDRIVE, DIST_HIGH, FINGER_BASS, FRETLESS, SYNTH_BASS = 24, 29, 30, 33, 35, 38
 PIZZ, HARP, TIMPANI, STRINGS, CHOIR = 45, 46, 47, 48, 52
 TRUMPET, TUBA, HORN, DIST_LOW, OBOE, FLUTE = 56, 58, 60, 62, 68, 73
@@ -93,13 +93,14 @@ SONGS = {
     ]),
     # Five sampled notes at once is the limit: the bass and the echoes are on Game Boy channels
     'mus_dp_eterna_forest': ('DPPT_Eterna_Forest.mid', [
-        ([0], FLUTE, 92, 60, {'change': {104: STRINGS, 128: EP_HIGH, 143: FLUTE}}),
-        ([6], WAVE, 84, 64, {}),
-        ([2], EP_HIGH, 58, 44, {'top': 1, 'change': {152: HARP, 160: EP_HIGH}}),
-        ([3], EP_HIGH, 54, 64, {'change': {152: HARP, 160: EP_HIGH}}),
-        ([4], EP_HIGH, 54, 84, {'change': {144: STRINGS, 152: HARP, 160: EP_HIGH}}),
-        ([5], GLOCK, 42, 88, {'change': {120: EP_HIGH, 132: HARP, 177: GLOCK}}),
-        ([1], SQUARE1, 26, 96, {}),
+        ([0], FLUTE, 84, 60, {'change': {104: STRINGS, 128: CHIME, 143: FLUTE}}),
+        # The bass: it starts and ends as the lowest of the four opening chimes
+        ([6], CHIME, 60, 64, {'change': {40: WAVE, 160: CHIME}}),
+        ([2], CHIME, 38, 44, {'top': 1, 'change': {152: HARP, 160: CHIME}}),
+        ([3], CHIME, 42, 64, {'change': {152: HARP, 160: CHIME}}),
+        ([4], CHIME, 46, 84, {'change': {144: STRINGS, 152: HARP, 160: CHIME}}),
+        ([5], GLOCK, 34, 88, {'change': {120: CHIME, 132: HARP, 177: GLOCK}}),
+        ([1], SQUARE1, 22, 96, {}),
         ('KIT', {7: {36: KICK, 37: STICK}}, 58, 64),
         ('HATS', {7: {42: CLOSED, 44: CLOSED}}, 52, 64),
     ]),
