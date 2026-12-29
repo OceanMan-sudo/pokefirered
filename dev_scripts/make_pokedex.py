@@ -359,6 +359,7 @@ for sp, starter in (("CHIKORITA", "CHARMANDER"), ("CYNDAQUIL", "SQUIRTLE"), ("TO
 for m in re.finditer(r"\.species\s*=\s*SPECIES_(\w+),.*?\.requestedSpecies\s*=\s*SPECIES_(\w+)", read("src/data/ingame_trades.h"), re.S):
     OTHER.setdefault(m.group(1), set()).add("In-game trade for %s" % SPECIES_NAMES.get(m.group(2), m.group(2)))
 OTHER.setdefault("LATIAS", set()).add("Roams Kanto at level 50 once every Hoenn Safari Pokémon is caught (Safari office nephew); if beaten, back after the next Hall of Fame")
+OTHER.setdefault("DRATINI", set()).add("Safari office, shiny at level 20 for a hi-score of 15 in one Safari game (one time)")
 OTHER.setdefault("LATIOS", set()).add("Roams Kanto at level 50 once Latias is caught and the Safari office nephew is told; if beaten, back after the next Hall of Fame")
 
 

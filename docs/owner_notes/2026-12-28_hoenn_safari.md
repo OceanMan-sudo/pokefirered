@@ -32,6 +32,14 @@
 - The clerk offers the HOENN SAFARI from the RAINBOW PASS on; the challenge needs the GIRAFARIG quest too.
 - The owner rewrote the clerk's first-time line and the nephew's opening; the rest is Claude's draft, which he approved, except the LATIOS lines (new, he hasn't commented yet).
 
+### Owner's test, first round (28 December): works up to LATIAS knocked out; cry and DEXNAV liked
+Built from his notes, checked in an emulator, waiting for his test:
+- **Nephew:** one matter per talk (SHINY CHARM, then the HOENN opening or prize on the next talk) and one "more POKéMON to catch" line for both challenges, no numbers, pointing at the left bookshelf.
+- **Hi-score:** right bookshelf (4-5, 1) shows the most caught in one game, normal or HOENN (`VAR_SAFARI_HI_SCORE`; `CountSafariCatch`, `src/safari_zone.c`). The WORKER by the right wall gives a shiny DRATINI, level 20, once (`FLAG_GOT_SAFARI_DRATINI`), before or after the Champion.
+- **Goal set to 15, not his 30, for him to decide:** 30 SAFARI BALLS, and a ball works at most 50% of the time, so 30 is practically impossible. Simulated games: 11-15 on average playing well, 15 or more in about a third of them, 20 in about 1 in 100. One number to change: `SAFARI_GOAL` in the office's `scripts.pory` (and the debug option's 15).
+- **MAN (10, 8)** greets the Champion; before that he keeps the SECRET HOUSE hint. The WORKER's old line about the WARDEN's speech is gone.
+- **Debug > PROGRESS:** SAFARI HI-SCORE 15 and ENTER HALL OF FAME (the real scene, saves the game). Played through the credits and the save reloaded: LATIAS roams again.
+
 ### Review of the whole chain (owner asked, 28 December)
 Code read again and played in an emulator. No way found to break or block the chain. **Fixed:**
 - The cry turned the music down and could have left it quiet if a menu was opened meanwhile; it no longer touches the music.
@@ -69,4 +77,4 @@ The third KANTO starter, the beasts and the mythicals each need their own answer
 
 ## Still open
 - How should the third KANTO starter, the beasts, MEW, CELEBI and JIRACHI come: quests of their own? (MEW: his FARAWAY ISLAND idea needs the starter first.)
-- Free save flags are few: 0x077, 0x078 and 0x07F ([FLAGS](../../FLAGS.md)); variables from 0x40A3.
+- Free save flags are few: 0x078 and 0x07F ([FLAGS](../../FLAGS.md)); variables from 0x40A5.

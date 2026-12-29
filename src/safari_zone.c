@@ -30,6 +30,7 @@ void EnterSafariMode(void)
     SetSafariZoneFlag();
     gNumSafariBalls = 30;
     gSafariZoneStepCounter = 600;
+    VarSet(VAR_SAFARI_CATCHES, 0);
 }
 
 void ExitSafariMode(void)
@@ -57,8 +58,21 @@ void SafariZoneRetirePrompt(void)
     ScriptContext_SetupScript(SafariZone_EventScript_RetirePrompt);
 }
 
+// Hi-score kept in the Safari office (28 December 2026), normal and HOENN visits alike
+static void CountSafariCatch(void)
+{
+    u16 catches = VarGet(VAR_SAFARI_CATCHES) + 1;
+
+    VarSet(VAR_SAFARI_CATCHES, catches);
+    if (catches > VarGet(VAR_SAFARI_HI_SCORE))
+        VarSet(VAR_SAFARI_HI_SCORE, catches);
+}
+
 void CB2_EndSafariBattle(void)
 {
+    if (gBattleOutcome == B_OUTCOME_CAUGHT)
+        CountSafariCatch();
+
     if (gNumSafariBalls != 0)
     {
         SetMainCallback2(CB2_ReturnToField);

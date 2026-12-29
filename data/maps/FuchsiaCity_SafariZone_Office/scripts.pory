@@ -11,14 +11,80 @@ FuchsiaCity_SafariZone_Office_EventScript_Worker2::
 	msgbox FuchsiaCity_SafariZone_Office_Text_WardenIsVeryKnowledgeable, MSGBOX_NPC
 	end
 
-FuchsiaCity_SafariZone_Office_EventScript_Worker3::
-	msgbox FuchsiaCity_SafariZone_Office_Text_CouldntUnderstandWarden, MSGBOX_NPC
-	end
-
 FuchsiaCity_SafariZone_Office_EventScript_Worker4::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FuchsiaCity_SafariZone_Office_EventScript_Worker4Champion
 	msgbox FuchsiaCity_SafariZone_Office_Text_PrizeInSafariZone, MSGBOX_NPC
 	end
+
+FuchsiaCity_SafariZone_Office_EventScript_Worker4Champion::
+	msgbox FuchsiaCity_SafariZone_Office_Text_HeyChamp, MSGBOX_NPC
+	end
 `
+
+# ---- SAFARI hi-score (28 December 2026): VAR_SAFARI_HI_SCORE is the most POKéMON caught in one game, normal or HOENN
+# (CB2_EndSafariBattle, src/safari_zone.c). Right bookshelf (4-5, 1) shows it; the WORKER by the right wall gives a shiny
+# DRATINI, level 20, for SAFARI_GOAL or more. A game has 30 balls and a ball works at most half the time.
+const SAFARI_GOAL = 15
+
+script FuchsiaCity_SafariZone_Office_EventScript_HiScoreBookshelf {
+    lockall
+    buffernumberstring(STR_VAR_1, VAR_SAFARI_HI_SCORE)
+    msgbox("SAFARI ZONE HI-SCORE\nMost POKéMON caught in one game: {STR_VAR_1}$")
+    releaseall
+    end
+}
+
+script FuchsiaCity_SafariZone_Office_EventScript_Worker3 {
+    lock
+    faceplayer
+    setvar(VAR_0x8009, SAFARI_GOAL)
+    buffernumberstring(STR_VAR_2, VAR_0x8009)
+    buffernumberstring(STR_VAR_1, VAR_SAFARI_HI_SCORE)
+    if (flag(FLAG_GOT_SAFARI_DRATINI)) {
+        msgbox(format("Your hi-score is {STR_VAR_1}! It's still the talk of the office!\pThink you can beat it? How's that DRATINI doing, by the way?", 200))
+        release
+        end
+    }
+    if (var(VAR_SAFARI_HI_SCORE) < SAFARI_GOAL) {
+        msgbox(format("Think you're good at the SAFARI GAME? You can check your hi-score in the bookshelf over there, the one on the right.\pNo one has ever managed to catch {STR_VAR_2} POKéMON in one go!\pIf you do, come see me. I might have something special for you!", 200))
+        release
+        end
+    }
+    msgbox(format("Wait, is that your hi-score? {STR_VAR_1} POKéMON in one go?! No one's ever done that!\pI said I might have something special for you, and I meant it. Here! I've never seen another one like it!", 200))
+    setvar(VAR_0x8004, SPECIES_DRATINI)
+    setvar(VAR_0x8005, 20)
+    special(GiveShinyGiftMon)
+    if (var(VAR_RESULT) == MON_CANT_GIVE) {
+        msgbox(format("Oh, you've got no room for another POKéMON! Make some space and come back. It'll be waiting for you!", 200))
+        release
+        end
+    }
+    setflag(FLAG_GOT_SAFARI_DRATINI)
+    copyvar(VAR_0x8009, VAR_RESULT)
+    playfanfare(MUS_LEVEL_UP)
+    message("{PLAYER} received a DRATINI!$")
+    waitmessage
+    waitfanfare
+    bufferspeciesname(STR_VAR_1, SPECIES_DRATINI)
+    msgbox(Text_GiveNicknameToThisMon, MSGBOX_YESNO)
+    if (var(VAR_0x8009) == MON_GIVEN_TO_PARTY) {
+        if (var(VAR_RESULT) == YES) {
+            getpartysize
+            subvar(VAR_RESULT, 1)
+            copyvar(VAR_0x8004, VAR_RESULT)
+            call(EventScript_ChangePokemonNickname)
+        }
+    } else {
+        if (var(VAR_RESULT) == YES) {
+            call(EventScript_NameReceivedBoxMon)
+        }
+        setvar(VAR_TEMP_1, SPECIES_DRATINI)
+        call(EventScript_TransferredToPC)
+    }
+    msgbox(format("Look at that color! It's not every day you see a DRATINI like that.\pTake good care of it, will you?", 200))
+    release
+    end
+}
 
 # ---- FAT MAN (17, 8): the move relearner, moved here from the move deleter's house (13 December 2026).
 # Free and unlimited once the player has caught a TAUROS (FLAG_SAFARI_RELEARNER_UNLOCKED).
@@ -53,38 +119,47 @@ script FuchsiaCity_SafariZone_Office_EventScript_MoveRelearner {
 # 2. With the RAINBOW PASS: the same in the HOENN SAFARI, then LATIAS starts roaming KANTO (28 December 2026).
 # 3. After LATIAS is caught, the same with LATIOS, his final challenge (28 December 2026).
 #    VAR_HOENN_SAFARI_CHALLENGE: 1 given, 2 LATIAS is out, 3 told him it is caught, 4 LATIOS is out, 5 told him it is caught, 6 got the SOUL DEW.
-# The first challenge always comes first in his lines, but neither needs the other.
+# He settles one matter per talk (owner, 28 December): the SHINY CHARM first, then the HOENN SAFARI. While something
+# is still to catch he gives no numbers; the left bookshelf has the records.
 script FuchsiaCity_SafariZone_Office_EventScript_SafariNephew {
     lock
     faceplayer
     if (!flag(FLAG_ZOO_GIRAFARIG_DONATED)) {
         msgbox(format("My uncle helps out with the zoo here in FUCHSIA CITY. He's been trying to get a GIRAFARIG for ages!\pIf you ever find one, he's the GENTLEMAN standing by the empty pen."))
-        release
-        end
-    }
-    if (!flag(FLAG_GOT_SHINY_CHARM)) {
-        call(FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge)
-    } elif (var(VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F) < 5) {
-        msgbox(format("You know, I've been coming to the SAFARI ZONE for years, and I've never grown tired of it.\pEven when you've caught every kind of POKéMON, you never quite know what you'll find on your next visit!\pI wonder what POKéMON they'll bring in when they expand the SAFARI ZONE...\pI may have another challenge for you once the expansion is complete."))
-    }
-    if (var(VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F) >= 5) {
-        call(FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge)
+    } elif (!flag(FLAG_SAFARI_CHALLENGE_GIVEN)) {
+        msgbox(format("Oh, you're the TRAINER my uncle told me about! I hear you've got a knack for the SAFARI GAME!\pIsn't the SAFARI ZONE wonderful?\pJust you, a handful of SAFARI BALLS, and the wild!\pThere's nothing like the thrill of spotting a rare POKéMON in the tall grass.\pWhy, my heart still races whenever I see a CHANSEY!\pSay, have you ever considered catching EVERY POKéMON in the SAFARI ZONE?\pI'm being serious!\pIt's the ultimate SAFARI challenge!\pIt's no easy feat, but I've got a special, shiny prize for the first trainer that can do it!\pCome see me if you ever complete the challenge!"))
+        setflag(FLAG_SAFARI_CHALLENGE_GIVEN)
+    } else {
+        call(FuchsiaCity_SafariZone_Office_EventScript_NephewChallenges)
     }
     release
     end
 }
 
-script FuchsiaCity_SafariZone_Office_EventScript_NephewFirstChallenge {
-    if (!flag(FLAG_SAFARI_CHALLENGE_GIVEN)) {
-        msgbox(format("Oh, you're the TRAINER my uncle told me about! I hear you've got a knack for the SAFARI GAME!\pIsn't the SAFARI ZONE wonderful?\pJust you, a handful of SAFARI BALLS, and the wild!\pThere's nothing like the thrill of spotting a rare POKéMON in the tall grass.\pWhy, my heart still races whenever I see a CHANSEY!\pSay, have you ever considered catching EVERY POKéMON in the SAFARI ZONE?\pI'm being serious!\pIt's the ultimate SAFARI challenge!\pIt's no easy feat, but I've got a special, shiny prize for the first trainer that can do it!\pCome see me if you ever complete the challenge!"))
-        setflag(FLAG_SAFARI_CHALLENGE_GIVEN)
+script FuchsiaCity_SafariZone_Office_EventScript_NephewChallenges {
+    if (!flag(FLAG_GOT_SHINY_CHARM)) {
+        specialvar(VAR_RESULT, CountUncaughtSafariSpecies)
+        if (var(VAR_RESULT) == 0) {
+            call(FuchsiaCity_SafariZone_Office_EventScript_NephewShinyCharm)
+            return
+        }
     }
-    specialvar(VAR_RESULT, CountUncaughtSafariSpecies)
-    if (var(VAR_RESULT) != 0) {
-        buffernumberstring(STR_VAR_1, VAR_RESULT)
-        msgbox(format("Ah! How goes the hunt? Let's have a look at your POKéDEX...\pYou've still got {STR_VAR_1} kinds of POKéMON left to catch!\pDon't get discouraged! The harder a POKéMON is to catch, the sweeter the feeling when you finally catch it!"))
-        return
+    if (var(VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F) >= 5) {
+        call(FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge)
+    } elif (flag(FLAG_GOT_SHINY_CHARM)) {
+        msgbox(format("You know, I've been coming to the SAFARI ZONE for years, and I've never grown tired of it.\pEven when you've caught every kind of POKéMON, you never quite know what you'll find on your next visit!\pI wonder what POKéMON they'll bring in when they expand the SAFARI ZONE...\pI may have another challenge for you once the expansion is complete."))
+    } else {
+        call(FuchsiaCity_SafariZone_Office_EventScript_NephewMoreToCatch)
     }
+    return
+}
+
+script FuchsiaCity_SafariZone_Office_EventScript_NephewMoreToCatch {
+    msgbox(format("Ah! How goes the hunt? Let's have a look at your POKéDEX...\pYou've still got more POKéMON to catch!\pIf you've lost track, the record book on the top left bookshelf shows which ones you've caught.\pDon't get discouraged! The harder a POKéMON is to catch, the sweeter the feeling when you finally catch it!", 200))
+    return
+}
+
+script FuchsiaCity_SafariZone_Office_EventScript_NephewShinyCharm {
     msgbox(format("Ah! Let's have a look at your POKéDEX...\pIncredible! You've caught every kind of POKéMON in the SAFARI ZONE!\pAll those hours wandering through the tall grass, all those POKéMON that got away... It was worth it, wasn't it?\pIt's a pleasure to meet someone who appreciates the art of catching POKéMON as much as I do.\pHere! I'd like you to have this!"))
     giveitem(ITEM_SHINY_CHARM)
     if (var(VAR_RESULT) == FALSE) {
@@ -105,17 +180,12 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
         case 0:
             msgbox(format("Say, have you heard the big news? The SAFARI ZONE's expansion is finished! The HOENN SAFARI is open!\pThey've brought in POKéMON from all over the HOENN region!\pTROPIUS munching on fruit, ABSOL lurking in the tall grass... Oh, my heart's racing just thinking about it!\pSo many POKéMON to catch! You know what that means, don't you? It's time for a new challenge!\pCatch EVERY POKéMON in the HOENN SAFARI!\pDo that, and I'll let you in on a secret. It's about a very rare POKéMON...", 200))
             setvar(VAR_HOENN_SAFARI_CHALLENGE, 1)
-            specialvar(VAR_RESULT, CountUncaughtHoennSafariSpecies)
-            if (var(VAR_RESULT) == 0) {
-                call(FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest)
-            }
         case 1:
             specialvar(VAR_RESULT, CountUncaughtHoennSafariSpecies)
             if (var(VAR_RESULT) == 0) {
                 call(FuchsiaCity_SafariZone_Office_EventScript_NephewLatiasContest)
             } else {
-                buffernumberstring(STR_VAR_1, VAR_RESULT)
-                msgbox(format("So, how's the HOENN SAFARI treating you? Let's have a look at your POKéDEX...\pThat leaves {STR_VAR_1} more to catch in the HOENN SAFARI!\pKeep at it! The best catches are the ones that make you wait!", 200))
+                call(FuchsiaCity_SafariZone_Office_EventScript_NephewMoreToCatch)
             }
         case 2:
             setvar(VAR_0x8004, SPECIES_LATIAS)
@@ -156,7 +226,11 @@ script FuchsiaCity_SafariZone_Office_EventScript_NephewHoennChallenge {
         case 5: // the Bag was full when he offered the SOUL DEW
             call(FuchsiaCity_SafariZone_Office_EventScript_NephewSoulDew)
         default:
-            msgbox(format("There isn't a SAFARI in the world that could challenge you now, {PLAYER}!\pMe? I'll keep coming back. You never quite know what's waiting in the tall grass!", 200))
+            if (flag(FLAG_GOT_SHINY_CHARM)) {
+                msgbox(format("There isn't a SAFARI in the world that could challenge you now, {PLAYER}!\pMe? I'll keep coming back. You never quite know what's waiting in the tall grass!", 200))
+            } else {
+                call(FuchsiaCity_SafariZone_Office_EventScript_NephewMoreToCatch)
+            }
     }
     return
 }

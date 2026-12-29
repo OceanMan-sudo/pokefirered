@@ -603,7 +603,7 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_WonderTradeReady, DebugMenu_Text_HoennLink, DebugMenu_Text_RainbowPass, DebugMenu_Text_HoennSafariDexDone, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_WonderTradeReady, DebugMenu_Text_HoennLink, DebugMenu_Text_RainbowPass, DebugMenu_Text_HoennSafariDexDone, DebugMenu_Text_SafariHiScore, DebugMenu_Text_HallOfFame, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
@@ -621,6 +621,8 @@ EventScript_DebugProgress::
 	goto_if_eq VAR_RESULT, 14, EventScript_DebugHoennLink
 	goto_if_eq VAR_RESULT, 15, EventScript_DebugRainbowPass
 	goto_if_eq VAR_RESULT, 16, EventScript_DebugHoennSafariDexDone
+	goto_if_eq VAR_RESULT, 17, EventScript_DebugSafariHiScore
+	goto_if_eq VAR_RESULT, 18, EventScript_DebugHallOfFame
 	goto EventScript_DebugMain
 
 @ RAINBOW PASS as if CELIO had just been given the RUBY (skips that quest): all seven Sevii Islands by ferry, and
@@ -747,6 +749,25 @@ EventScript_DebugTrialBest::
 	setvar VAR_0x8004, 1800
 	special TimeTrial_DebugSetBest
 	goto EventScript_DebugProgressDone
+
+@ SAFARI hi-score 15, enough for the shiny DRATINI (28 December)
+EventScript_DebugSafariHiScore::
+	setvar VAR_SAFARI_HI_SCORE, 15
+	goto EventScript_DebugProgressDone
+
+@ The real HALL OF FAME scene, as after beating the Champion: record, credits, everything that comes back after a
+@ League win (28 December). It saves the game.
+EventScript_DebugHallOfFame::
+	goto_if_set FLAG_SYS_SAFARI_MODE, EventScript_DebugNoWarpSafari
+	getpartysize
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugNoWarpParty
+	msgbox DebugMenu_Text_ConfirmHallOfFame, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_DebugProgress
+	closemessage
+	warp MAP_POKEMON_LEAGUE_HALL_OF_FAME, 5, 12
+	waitstate
+	releaseall
+	end
 
 @ Every HOENN SAFARI POKeMON caught, for the nephew's LATIAS contest (28 December)
 EventScript_DebugHoennSafariDexDone::
@@ -1520,6 +1541,16 @@ DebugMenu_Text_TrialBest::
 
 DebugMenu_Text_CyclingRoadTrainers::
     .string "BEAT RTE 16-17 TRAINERS$"
+
+DebugMenu_Text_SafariHiScore::
+    .string "SAFARI HI-SCORE 15$"
+
+DebugMenu_Text_HallOfFame::
+    .string "ENTER HALL OF FAME$"
+
+DebugMenu_Text_ConfirmHallOfFame::
+    .string "Enter the HALL OF FAME now?\n"
+    .string "This will save your game.$"
 
 DebugMenu_Text_HoennSafariDexDone::
     .string "HOENN SAFARI DONE$"

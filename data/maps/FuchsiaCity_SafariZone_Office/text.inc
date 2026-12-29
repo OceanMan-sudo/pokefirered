@@ -10,10 +10,9 @@ FuchsiaCity_SafariZone_Office_Text_WardenIsVeryKnowledgeable::
     .string "He even has some fossils of rare,\n"
     .string "extinct POKéMON.$"
 
-FuchsiaCity_SafariZone_Office_Text_CouldntUnderstandWarden::
-    .string "WARDEN SLOWPOKE came in, but\n"
-    .string "I couldn't understand him.\p"
-    .string "I think he's got a speech problem!$"
+FuchsiaCity_SafariZone_Office_Text_HeyChamp::
+    .string "Hey, CHAMP!\n"
+    .string "How's the SAFARI treating ya?$"
 
 FuchsiaCity_SafariZone_Office_Text_PrizeInSafariZone::
     .string "WARDEN SLOWPOKE is running a\n"

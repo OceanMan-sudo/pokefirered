@@ -45,6 +45,8 @@
 | Seafoam Islands B3F | Super Rod | 25–35 | 4% |
 | Seafoam Islands B4F | Super Rod | 25–35 | 4% |
 
+- Safari office, shiny at level 20 for a hi-score of 15 in one Safari game (one time)
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

@@ -142,6 +142,22 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "FuchsiaCity_SafariZone_Office_EventScript_SafariBookshelf"
+    },
+    {
+      "type": "sign",
+      "x": 4,
+      "y": 1,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "FuchsiaCity_SafariZone_Office_EventScript_HiScoreBookshelf"
+    },
+    {
+      "type": "sign",
+      "x": 5,
+      "y": 1,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "FuchsiaCity_SafariZone_Office_EventScript_HiScoreBookshelf"
     }
   ]
 }

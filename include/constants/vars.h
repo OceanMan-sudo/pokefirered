@@ -214,8 +214,8 @@
 #define VAR_RAYQUAZA_QUEST         0x40A0 // was VAR_0x40A0: 1 once BIRCH gave the SKY PASS, 2 once he gave the MASTER BALL
 #define VAR_HOENN_SAFARI_VISIT     0x40A1 // was VAR_0x40A1: which SAFARI the last visit was for (0 the clerk has not mentioned the HOENN SAFARI yet, 1 normal, 2 HOENN: SAFARI_SET_*)
 #define VAR_HOENN_SAFARI_CHALLENGE 0x40A2 // was VAR_0x40A2: Safari nephew: 1 HOENN SAFARI challenge given, 2 LATIAS roams KANTO, 3 told him LATIAS is caught, 4 LATIOS roams KANTO, 5 told him LATIOS is caught, 6 got the SOUL DEW
-#define VAR_0x40A3                 0x40A3
-#define VAR_0x40A4                 0x40A4
+#define VAR_SAFARI_CATCHES         0x40A3 // was VAR_0x40A3: POKeMON caught in the current or last SAFARI game
+#define VAR_SAFARI_HI_SCORE        0x40A4 // was VAR_0x40A4: the most caught in one SAFARI game
 #define VAR_0x40A5                 0x40A5
 #define VAR_0x40A6                 0x40A6
 #define VAR_0x40A7                 0x40A7
