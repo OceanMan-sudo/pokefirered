@@ -36,9 +36,9 @@
 Built from his notes, checked in an emulator, waiting for his test:
 - **Nephew:** one matter per talk (SHINY CHARM, then the HOENN opening or prize on the next talk) and one "more POKéMON to catch" line for both challenges, no numbers, pointing at the left bookshelf.
 - **Hi-score:** right bookshelf (4-5, 1) shows the most caught in one game, normal or HOENN (`VAR_SAFARI_HI_SCORE`; `CountSafariCatch`, `src/safari_zone.c`). The WORKER by the right wall gives a shiny DRATINI, level 20, once (`FLAG_GOT_SAFARI_DRATINI`), before or after the Champion.
-- **Goal set to 15, not his 30, for him to decide:** 30 SAFARI BALLS, and a ball works at most 50% of the time, so 30 is practically impossible. Simulated games: 11-15 on average playing well, 15 or more in about a third of them, 20 in about 1 in 100. One number to change: `SAFARI_GOAL` in the office's `scripts.pory` (and the debug option's 15).
+- **Goal: 18 in one game (owner, 28 December)**, down from his first idea of 30: with 30 SAFARI BALLS and at most a 50% chance per ball, 30 is practically impossible. Simulated, playing well: 18 in about 1 game in 15 (best area of the normal SAFARI 1 in 13, HOENN West 1 in 6 or 7). One number to change: `SAFARI_GOAL` in the office's `scripts.pory` (and the debug option's 18).
 - **MAN (10, 8)** greets the Champion; before that he keeps the SECRET HOUSE hint. The WORKER's old line about the WARDEN's speech is gone.
-- **Debug > PROGRESS:** SAFARI HI-SCORE 15 and ENTER HALL OF FAME (the real scene, saves the game). Played through the credits and the save reloaded: LATIAS roams again.
+- **Debug > PROGRESS:** SAFARI HI-SCORE 18 and ENTER HALL OF FAME (the real scene, saves the game). Played through the credits and the save reloaded: LATIAS roams again.
 
 ### Review of the whole chain (owner asked, 28 December)
 Code read again and played in an emulator. No way found to break or block the chain. **Fixed:**

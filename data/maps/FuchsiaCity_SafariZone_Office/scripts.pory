@@ -24,7 +24,7 @@ FuchsiaCity_SafariZone_Office_EventScript_Worker4Champion::
 # ---- SAFARI hi-score (28 December 2026): VAR_SAFARI_HI_SCORE is the most POKéMON caught in one game, normal or HOENN
 # (CB2_EndSafariBattle, src/safari_zone.c). Right bookshelf (4-5, 1) shows it; the WORKER by the right wall gives a shiny
 # DRATINI, level 20, for SAFARI_GOAL or more. A game has 30 balls and a ball works at most half the time.
-const SAFARI_GOAL = 15
+const SAFARI_GOAL = 18
 
 script FuchsiaCity_SafariZone_Office_EventScript_HiScoreBookshelf {
     lockall

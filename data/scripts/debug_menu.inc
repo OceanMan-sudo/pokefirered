@@ -750,9 +750,9 @@ EventScript_DebugTrialBest::
 	special TimeTrial_DebugSetBest
 	goto EventScript_DebugProgressDone
 
-@ SAFARI hi-score 15, enough for the shiny DRATINI (28 December)
+@ SAFARI hi-score 18, enough for the shiny DRATINI (28 December)
 EventScript_DebugSafariHiScore::
-	setvar VAR_SAFARI_HI_SCORE, 15
+	setvar VAR_SAFARI_HI_SCORE, 18
 	goto EventScript_DebugProgressDone
 
 @ The real HALL OF FAME scene, as after beating the Champion: record, credits, everything that comes back after a
@@ -1543,7 +1543,7 @@ DebugMenu_Text_CyclingRoadTrainers::
     .string "BEAT RTE 16-17 TRAINERS$"
 
 DebugMenu_Text_SafariHiScore::
-    .string "SAFARI HI-SCORE 15$"
+    .string "SAFARI HI-SCORE 18$"
 
 DebugMenu_Text_HallOfFame::
     .string "ENTER HALL OF FAME$"

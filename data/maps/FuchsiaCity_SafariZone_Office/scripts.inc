@@ -59,7 +59,7 @@ FuchsiaCity_SafariZone_Office_EventScript_Worker3::
 # 39 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	faceplayer
 # 40 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	setvar VAR_0x8009, 15
+	setvar VAR_0x8009, 18
 # 41 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	buffernumberstring STR_VAR_2, VAR_0x8009
 # 42 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
@@ -67,7 +67,7 @@ FuchsiaCity_SafariZone_Office_EventScript_Worker3::
 # 43 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	goto_if_set FLAG_GOT_SAFARI_DRATINI, FuchsiaCity_SafariZone_Office_EventScript_Worker3_2
 # 48 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
-	compare VAR_SAFARI_HI_SCORE, 15
+	compare VAR_SAFARI_HI_SCORE, 18
 	goto_if_lt FuchsiaCity_SafariZone_Office_EventScript_Worker3_5
 # 53 "data/maps/FuchsiaCity_SafariZone_Office/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Office_EventScript_Worker3_Text_2
