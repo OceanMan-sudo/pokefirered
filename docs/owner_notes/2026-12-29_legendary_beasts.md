@@ -55,7 +55,17 @@
 - **Edges redone** after his screenshots, following Emerald's TERRA CAVE (rules at the top of `dev_scripts/cinnabar_volcano/build.py`): rounded pool corners one square in from the rim, ENTEI's island with rounded cliffs over lava (Emerald's cliffs made for water), brown ledges only against straight purple wall.
 - **Lava falls removed** (he didn't love them): plain MAGMA CAVERN lava.
 - **Wild POKeMON** in the first two rooms, his species and chances, levels by Claude (MT. EMBER's range): SLUGMA 30% (36-38), MAGMAR 20% (39-41), HOUNDOUR 20% (37-39), RHYHORN 20% (38-40), MAGCARGO 10% (41-43). None in the crater.
-- **Drink stall** with Two Island's awning (his idea): FRESH WATER, LAVA COOKIE, RAWST BERRY. Drawn by `dev_scripts/cinnabar_beach/stall.py`; the vendor's line is Claude's draft.
+- **Drink stall** with Two Island's awning (his idea): FRESH WATER, CASTELIACONE, RAWST BERRY, ¥200 each. The CASTELIACONE (UNOVA's ice cream, his idea in place of LAVA COOKIE) is a new item that cures any status problem. Drawn by `dev_scripts/cinnabar_beach/stall.py`; the vendor's last line is the owner's.
 - Cinnabar's SWIMMER already hinted at the volcano; her last line is gone (you can get there now).
 - **CHARCOAL, MYSTIC WATER and MIRACLE SEED:** don't count the Game Corner as a source of any item (owner: it is a failsafe). Besides OAK's AIDE they are not to be had, so they are good items for new areas. CHARCOAL stays in the volcano; MYSTIC WATER and MIRACLE SEED suggested for SUICUNE's forest (not answered).
-- The house is still undecided.
+- **Finished for now** ("this is incredible", 29 December). The house stays empty as a place to come back to.
+- **Idea for later, undecided (owner):** a quest after ENTEI is defeated in which you stop the volcano from erupting, a nod to the eruption in Gold and Silver. Don't build it until he brings it up.
+- **Next: SUICUNE.** His first idea: a forest with water, maybe near Viridian. Ask for his plan, then mockups before building.
+
+## SUICUNE (next, in a new chat; nothing built or decided)
+- The owner's first idea: a forest with water, maybe near Viridian. Mockups before anything is built.
+- **Claude's suggestion, not answered:** a forest east of Viridian. The pond on Viridian's east side (46-59, 18-22) already runs off the map's right edge, so you could SURF across it into the forest; the Town Map square east of the city, (5, 8), is free.
+- **Questions put to him, all open:** the location; what blocks the way (ROCK SMASH rocks as before, CUT trees or a WATERFALL); the mood (misty, quiet, ending at a clear lake with SUICUNE on the water, or brighter); the scene (the mist parts and SUICUNE runs across the lake, leaving ripples); the name (MISTY WOODS or CRYSTAL LAKE suggested); MYSTIC WATER and MIRACLE SEED as the items.
+- Assume a Lv 55 boss with a LUM BERRY like the other two, but ask for level and moves. Its overworld sprite is on his sheet (project file 26795.png) at cell (650, 1425).
+- Save space: variable 0x40B2, flags from 0x203.
+- For map drawing, see `dev_scripts/cinnabar_beach/build.py` (mountains, shores, dark water). Check in the emulator with `dev_scripts/emulator/`.

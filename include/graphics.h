@@ -3133,6 +3133,8 @@ extern const u32 gItemIcon_FairyFeather[];
 extern const u32 gItemIconPalette_FairyFeather[];
 extern const u32 gItemIcon_AcaiBowl[];
 extern const u32 gItemIconPalette_AcaiBowl[];
+extern const u32 gItemIcon_Casteliacone[];
+extern const u32 gItemIconPalette_Casteliacone[];
 extern const u32 gItemIcon_Smoothie[];
 extern const u32 gItemIconPalette_Smoothie[];
 extern const u32 gItemIcon_ColdBrew[];

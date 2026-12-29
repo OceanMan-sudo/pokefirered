@@ -781,3 +781,6 @@ const u32 gItemIcon_CharizardCard[] = INCBIN_U32("graphics/items/icons/charizard
 const u32 gItemIconPalette_CharizardCard[] = INCBIN_U32("graphics/items/icon_palettes/charizard_card.gbapal.lz");
 const u32 gItemIcon_QuickBall[] = INCBIN_U32("graphics/items/icons/quick_ball.4bpp.lz");
 const u32 gItemIconPalette_QuickBall[] = INCBIN_U32("graphics/items/icon_palettes/quick_ball.gbapal.lz");
+
+const u32 gItemIcon_Casteliacone[] = INCBIN_U32("graphics/items/icons/casteliacone.4bpp.lz");
+const u32 gItemIconPalette_Casteliacone[] = INCBIN_U32("graphics/items/icon_palettes/casteliacone.gbapal.lz");
