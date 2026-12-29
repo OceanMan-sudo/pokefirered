@@ -51,6 +51,7 @@
 - Save space used: `VAR_ENTEI` (0x40B1), flags 0x200 to 0x202. SUICUNE: 0x40B2 and flag 0x203 on; its sprite is at cell (650, 1425).
 
 ### After his first test (29 December)
+- **Cinnabar's southern water (29 December):** he fixed the collision himself, then asked for a clean-up without widening anything. The rocks along the bottom are now one unbroken row (y 24-25, x 2-23). Beyond a map's edge the game always draws dark water; it looks right against a rock, whose own water is dark, and wrong against plain light water. So at a map's open edge use rocks or dark water, never light water.
 - ENTEI's scene is "jaw-dropping good"; he likes all the beach dialogue. He moved the beach people in Porymap and took some out; only the TUBER girl was an accident, so she is back.
 - **Edges redone** after his screenshots, following Emerald's TERRA CAVE (rules at the top of `dev_scripts/cinnabar_volcano/build.py`): rounded pool corners one square in from the rim, ENTEI's island with rounded cliffs over lava (Emerald's cliffs made for water), brown ledges only against straight purple wall.
 - **Lava falls removed** (he didn't love them): plain MAGMA CAVERN lava.
