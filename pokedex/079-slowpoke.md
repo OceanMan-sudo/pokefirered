@@ -41,6 +41,8 @@
 | Safari Zone West | Surfing | 20–30 | 20% |
 | Seafoam Islands B3F | Old Rod | 5–20 | 70% |
 | Seafoam Islands B4F | Old Rod | 5–20 | 70% |
+| Seaside Cavern | Grass | 36–38 | 30% |
+| Seaside Cavern Entrance | Grass | 36–38 | 30% |
 
 ## Level-up moves
 

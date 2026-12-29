@@ -28,6 +28,8 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Power Plant | Grass | 36–38 | 10% |
+| Seaside Cavern | Grass | 39–41 | 20% |
+| Seaside Cavern Entrance | Grass | 39–41 | 20% |
 
 ## Level-up moves
 

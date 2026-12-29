@@ -180,6 +180,13 @@ static const s8 sAreaMarkers[][4] = {
     [DEX_AREA_PATTERN_BUSH]     = { MARKER_CIRCULAR,  76,  77 },
     [DEX_AREA_DOTTED_HOLE]      = { MARKER_CIRCULAR,  73,  95 },
     [DEX_AREA_TANOBY_CHAMBER]   = { MARKER_MED_H,     96,  90 },
+    // The legendary beasts' places, on their Town Map squares (4 pixels a square)
+    [DEX_AREA_VERMILION_SEAPATH] = { MARKER_CIRCULAR, 87,  36 },
+    [DEX_AREA_SEASIDE_CAVERN]   = { MARKER_CIRCULAR,  87,  36 },
+    [DEX_AREA_CINNABAR_BEACH]   = { MARKER_CIRCULAR,  48,  62 },
+    [DEX_AREA_CINNABAR_VOLCANO] = { MARKER_CIRCULAR,  48,  62 },
+    [DEX_AREA_SERENE_WOODS]     = { MARKER_CIRCULAR,  59,  28 },
+    [DEX_AREA_CRYSTALMERE]      = { MARKER_CIRCULAR,  59,  28 },
 };
 
 static void Task_ShowAreaMarkers(u8 taskId)

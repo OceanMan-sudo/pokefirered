@@ -26336,6 +26336,144 @@
           }
         },
         {
+          "map": "MAP_THUNDER_CAVERN_ENTRANCE",
+          "base_label": "sThunderCavernEntrance",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 39,
+                "max_level": 41,
+                "species": "SPECIES_ELECTABUZZ"
+              },
+              {
+                "min_level": 37,
+                "max_level": 39,
+                "species": "SPECIES_PIKACHU"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_VOLTORB"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_VOLTORB"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_VOLTORB"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MAGNETON"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_THUNDER_CAVERN",
+          "base_label": "sThunderCavern",
+          "land_mons": {
+            "encounter_rate": 7,
+            "mons": [
+              {
+                "min_level": 39,
+                "max_level": 41,
+                "species": "SPECIES_ELECTABUZZ"
+              },
+              {
+                "min_level": 37,
+                "max_level": 39,
+                "species": "SPECIES_PIKACHU"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_VOLTORB"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_VOLTORB"
+              },
+              {
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_VOLTORB"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MAGNETON"
+              },
+              {
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MAGNETON"
+              }
+            ]
+          }
+        },
+        {
           "map": "MAP_CINNABAR_VOLCANO_1F",
           "base_label": "sCinnabarVolcano1F",
           "land_mons": {

@@ -8,7 +8,8 @@ Compared with the original decompilation at commit `539ed3616` (29 August 2024).
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
 ## Reference files
-- **POKeDEX AREA screen (29 December):** wild POKeMON of VERMILION SEAPATH, CINNABAR BEACH, CINNABAR VOLCANO, SERENE WOODS and CRYSTALMERE now show on the map, at the city each is reached from.
+- **POKeDEX AREA screen (29 December):** wild POKeMON of VERMILION SEAPATH, CINNABAR BEACH, CINNABAR VOLCANO, SEASIDE CAVERN, SERENE WOODS and CRYSTALMERE now show on the map, each with its own marker.
+- **SEASIDE CAVERN (29 December):** wild SLOWPOKE, ELECTABUZZ, PIKACHU, VOLTORB and MAGNETON, levels 36-43.
 - **MOVES.md (20 December, owner):** the move table now shows each move's type, and the end of the file lists every move changed from FireRed (65 changed, 55 in a different physical/special category, 47 new). Made by `dev_scripts/move_list.py`, which now compares with commit `539ed3616` and stops without writing if that commit isn't in the local history.
 
 ## Still to test

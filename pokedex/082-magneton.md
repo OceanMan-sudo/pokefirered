@@ -31,6 +31,8 @@
 | Cerulean Cave 2F | Grass | 52 | 10% |
 | Cerulean Cave B1F | Grass | 55 | 10% |
 | Power Plant | Grass | 36–38 | 10% |
+| Seaside Cavern | Grass | 41–43 | 10% |
+| Seaside Cavern Entrance | Grass | 41–43 | 10% |
 
 ## Level-up moves
 

@@ -29,6 +29,8 @@
 |---|---|---|---|
 | Power Plant | Grass | 32–34 | 30% |
 | Route 10 | Grass | 16–18 | 20% |
+| Seaside Cavern | Grass | 36–38 | 20% |
+| Seaside Cavern Entrance | Grass | 36–38 | 20% |
 
 ## Level-up moves
 
