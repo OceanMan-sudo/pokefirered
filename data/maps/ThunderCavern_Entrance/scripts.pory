@@ -1,8 +1,7 @@
 # THUNDER CAVERN, front room (owner, 29 December 2026). Stepping onto row 5 the first time, RAIKOU appears in a flash
-# of lightning, then runs through the door at the back. VAR_RAIKOU: 0 not seen, 1 it waits in the back room,
+# of lightning, and is gone in the next flash. VAR_RAIKOU: 0 not seen, 1 it waits in the back room,
 # 2 beaten and gone until the next Hall of Fame, 3 caught.
-# If the room is made bigger in Porymap, keep the step triggers across the whole way in and RAIKOU in line with the door
-# (its steps up are in the movement below).
+# If the room is made bigger in Porymap, keep the step triggers across the whole way in.
 const LOCALID_RAIKOU = 1
 
 mapscripts ThunderCavern_Entrance_MapScripts {
@@ -39,13 +38,11 @@ script ThunderCavern_Entrance_EventScript_RaikouAppears {
     waitmoncry
     delay(30)
     call(ThunderCavern_Entrance_EventScript_Lightning)
-    delay(24) # the run shows as the flash clears
-    applymovement(LOCALID_RAIKOU, ThunderCavern_Entrance_Movement_RaikouRun)
-    waitmovement(0)
+    delay(3) # gone while the screen is still white
     removeobject(LOCALID_RAIKOU)
     waitse
     delay(20)
-    msgbox(format("It bolted deeper into the cave!", 200))
+    msgbox(format("It disappeared further into the cave!", 200))
     closemessage
     releaseall
     end
@@ -53,8 +50,4 @@ script ThunderCavern_Entrance_EventScript_RaikouAppears {
 
 movement ThunderCavern_Entrance_Movement_RaikouHop {
     jump_in_place_down
-}
-
-movement ThunderCavern_Entrance_Movement_RaikouRun {
-    walk_fast_up * 2
 }

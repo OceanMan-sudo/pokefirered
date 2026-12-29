@@ -13,9 +13,9 @@ VermilionCity_MapScripts::
 @ player can reach the truck there (owner, 4 December). The harbour blanks its own warp onto the
 @ ship once it has gone. The SEAGALLOP ferry is boarded by the sailor's menu and arrives at (23, 32).
 @ The rocks west of town, on the way to the VERMILION SEAPATH, are gone in the map itself, so they also look right
-@ from the SEAPATH. Before the 7th badge they are put back here (owner, 29 December).
+@ from the SEAPATH. Before the 8th badge they are put back here (owner, 29 December).
 VermilionCity_OnLoad::
-	call_if_unset FLAG_BADGE07_GET, VermilionCity_EventScript_BlockSeapath
+	call_if_unset FLAG_BADGE08_GET, VermilionCity_EventScript_BlockSeapath
 	end
 
 VermilionCity_EventScript_BlockSeapath::
@@ -304,7 +304,7 @@ VermilionCity_EventScript_DockOpenWalkThrough::
 	end
 
 VermilionCity_EventScript_Sailor::
-	goto_if_set FLAG_BADGE07_GET, VermilionCity_EventScript_SailorRocksGone
+	goto_if_set FLAG_BADGE08_GET, VermilionCity_EventScript_SailorRocksGone
 	msgbox VermilionCity_Text_SSAnneVisitsOnceAYear, MSGBOX_NPC
 	end
 

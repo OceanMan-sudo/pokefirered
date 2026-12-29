@@ -29,11 +29,11 @@ VermilionCity_MapScripts::
 # 15 "data/maps/VermilionCity/scripts.pory"
 @ The rocks west of town, on the way to the VERMILION SEAPATH, are gone in the map itself, so they also look right
 # 16 "data/maps/VermilionCity/scripts.pory"
-@ from the SEAPATH. Before the 7th badge they are put back here (owner, 29 December).
+@ from the SEAPATH. Before the 8th badge they are put back here (owner, 29 December).
 # 17 "data/maps/VermilionCity/scripts.pory"
 VermilionCity_OnLoad::
 # 18 "data/maps/VermilionCity/scripts.pory"
-	call_if_unset FLAG_BADGE07_GET, VermilionCity_EventScript_BlockSeapath
+	call_if_unset FLAG_BADGE08_GET, VermilionCity_EventScript_BlockSeapath
 # 19 "data/maps/VermilionCity/scripts.pory"
 	end
 # 20 "data/maps/VermilionCity/scripts.pory"
@@ -611,7 +611,7 @@ VermilionCity_EventScript_DockOpenWalkThrough::
 # 306 "data/maps/VermilionCity/scripts.pory"
 VermilionCity_EventScript_Sailor::
 # 307 "data/maps/VermilionCity/scripts.pory"
-	goto_if_set FLAG_BADGE07_GET, VermilionCity_EventScript_SailorRocksGone
+	goto_if_set FLAG_BADGE08_GET, VermilionCity_EventScript_SailorRocksGone
 # 308 "data/maps/VermilionCity/scripts.pory"
 	msgbox VermilionCity_Text_SSAnneVisitsOnceAYear, MSGBOX_NPC
 # 309 "data/maps/VermilionCity/scripts.pory"

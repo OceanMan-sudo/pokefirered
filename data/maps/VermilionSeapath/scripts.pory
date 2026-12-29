@@ -1,5 +1,5 @@
 # VERMILION SEAPATH: RAIKOU's beach, west of Vermilion City (owner, 29 December 2026). Reached by SURF once the
-# 7th badge has cleared the rocks (VermilionCity_OnLoad). Drawn by dev_scripts/vermilion_seapath/build.py.
+# 8th badge has cleared the rocks (VermilionCity_OnLoad). Drawn by dev_scripts/vermilion_seapath/build.py.
 # The cave door leads to THUNDER CAVERN.
 mapscripts VermilionSeapath_MapScripts {}
 

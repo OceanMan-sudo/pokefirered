@@ -20,14 +20,15 @@
 - Suggested by Claude, not settled: a climb to a crater for ENTEI, a misty forest off Viridian's eastern lake for SUICUNE.
 
 ## VERMILION SEAPATH (built 29 December, waiting for the owner's test)
-- He approved the picture, then asked for: a BATTLE GIRL who talks about training, the way opening with the **7th badge** (the sailor says lightning destroyed the rocks), no gap in the rocks at the join, and its own name sign.
-- 34x24. SAILOR (14, 14), TUBER (16, 15), BATTLE GIRL (7, 15). The Vermilion dock SAILOR has the lightning line from the 7th badge on, instead of the S.S. ANNE one. Lines are Claude's drafts.
+- He approved the picture, then asked for: a BATTLE GIRL who talks about training, the way opening with the **8th badge** (first the 7th, changed the same day; the sailor says lightning destroyed the rocks), no gap in the rocks at the join, and its own name sign.
+- 34x24. SAILOR (14, 14), TUBER (16, 15), BATTLE GIRL (7, 15). The Vermilion dock SAILOR has the lightning line from the 8th badge on, instead of the S.S. ANNE one. Lines are Claude's drafts.
 - Claude's choices: Vermilion's water table (nearby places share one), the sea routes' music, ordinary day and night.
 - Checked in an emulator: closed before the badge (all four rows), open after it, the name sign, every line, night, the Town Map.
 
 ## THUNDER CAVERN and RAIKOU (built 29 December, waiting for the owner's test)
 - His idea: a simple cave where RAIKOU appears and runs off deeper; an entrance room, then a second room that isn't just a hallway; NAVEL ROCK's tileset; a few wild POKeMON; a **boss battle at Lv 50** with CALM MIND, THUNDERBOLT, EXTREMESPEED and SHADOW BALL. He approved the picture and may make the rooms bigger himself in Porymap.
-- Open from the 7th badge, like the beach.
+- Open from the 8th badge, like the beach.
+- The front room's scene (owner, 29 December): RAIKOU doesn't walk through the door; it vanishes in the last flash, then "It disappeared further into the cave!"
 - Wild (both rooms, not on RAIKOU's platform): GOLBAT 40-42 (40%), ELECTRODE 41-43 (30%), MAGNETON 41-43 (20%), RAICHU 43-44 (10%).
 - Claude's choices: the name THUNDER CAVERN, LUM BERRY, a RARE CANDY in the back room's top-left corner, no weather of its own.
 - Checked in an emulator: the scene, wild battles, the safe platform, the boss caught, let go, run from, its return after a Hall of Fame, the item, the exits and the Town Map.
