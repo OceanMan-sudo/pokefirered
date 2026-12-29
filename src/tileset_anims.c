@@ -170,6 +170,38 @@ static const u16 *const sTilesetAnims_SkyPillar_Water[] = {
     sTilesetAnims_SkyPillar_Water_Frame7
 };
 
+// Emerald's sea water and flowers
+static const u16 sTilesetAnims_FarawayIsland_Water_Frame0[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/water/0.4bpp");
+static const u16 sTilesetAnims_FarawayIsland_Water_Frame1[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/water/1.4bpp");
+static const u16 sTilesetAnims_FarawayIsland_Water_Frame2[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/water/2.4bpp");
+static const u16 sTilesetAnims_FarawayIsland_Water_Frame3[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/water/3.4bpp");
+static const u16 sTilesetAnims_FarawayIsland_Water_Frame4[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/water/4.4bpp");
+static const u16 sTilesetAnims_FarawayIsland_Water_Frame5[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/water/5.4bpp");
+static const u16 sTilesetAnims_FarawayIsland_Water_Frame6[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/water/6.4bpp");
+static const u16 sTilesetAnims_FarawayIsland_Water_Frame7[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/water/7.4bpp");
+
+static const u16 *const sTilesetAnims_FarawayIsland_Water[] = {
+    sTilesetAnims_FarawayIsland_Water_Frame0,
+    sTilesetAnims_FarawayIsland_Water_Frame1,
+    sTilesetAnims_FarawayIsland_Water_Frame2,
+    sTilesetAnims_FarawayIsland_Water_Frame3,
+    sTilesetAnims_FarawayIsland_Water_Frame4,
+    sTilesetAnims_FarawayIsland_Water_Frame5,
+    sTilesetAnims_FarawayIsland_Water_Frame6,
+    sTilesetAnims_FarawayIsland_Water_Frame7
+};
+
+static const u16 sTilesetAnims_FarawayIsland_Flower_Frame0[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/flower/0.4bpp");
+static const u16 sTilesetAnims_FarawayIsland_Flower_Frame1[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/flower/1.4bpp");
+static const u16 sTilesetAnims_FarawayIsland_Flower_Frame2[] = INCBIN_U16("data/tilesets/secondary/faraway_island/anim/flower/2.4bpp");
+
+static const u16 *const sTilesetAnims_FarawayIsland_Flower[] = {
+    sTilesetAnims_FarawayIsland_Flower_Frame0,
+    sTilesetAnims_FarawayIsland_Flower_Frame1,
+    sTilesetAnims_FarawayIsland_Flower_Frame0,
+    sTilesetAnims_FarawayIsland_Flower_Frame2
+};
+
 static const u16 sTilesetAnims_VermilionGym_MotorizedDoor_Frame0[] = INCBIN_U16("data/tilesets/secondary/vermilion_gym/anim/motorizeddoor/0.4bpp");
 static const u16 sTilesetAnims_VermilionGym_MotorizedDoor_Frame1[] = INCBIN_U16("data/tilesets/secondary/vermilion_gym/anim/motorizeddoor/1.4bpp");
 
@@ -386,6 +418,22 @@ void InitTilesetAnim_SkyPillar(void)
     sSecondaryTilesetAnimCounter = 0;
     sSecondaryTilesetAnimCounterMax = 256;
     sSecondaryTilesetAnimCallback = TilesetAnim_SkyPillar;
+}
+
+// The 30 water tiles, then the 4 flower tiles, are the first of the tileset (dev_scripts/faraway_island/build.py)
+static void TilesetAnim_FarawayIsland(u16 timer)
+{
+    if (timer % 16 == 0)
+        AppendTilesetAnimToBuffer(sTilesetAnims_FarawayIsland_Flower[(timer / 16) % ARRAY_COUNT(sTilesetAnims_FarawayIsland_Flower)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(640 + 30)), 4 * TILE_SIZE_4BPP);
+    if (timer % 16 == 1)
+        AppendTilesetAnimToBuffer(sTilesetAnims_FarawayIsland_Water[(timer / 16) % ARRAY_COUNT(sTilesetAnims_FarawayIsland_Water)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(640)), 30 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_FarawayIsland(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 256;
+    sSecondaryTilesetAnimCallback = TilesetAnim_FarawayIsland;
 }
 
 static void QueueAnimTiles_VermilionGym_MotorizedDoor(u16 timer)

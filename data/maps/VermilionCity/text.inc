@@ -162,3 +162,16 @@ VermilionCity_Text_BillExplainDexNav::
     .string "Ah, but that's a project for\n"
     .string "another day!\p"
     .string "Enjoy the party on the S.S. ANNE!$"
+
+VermilionCity_Text_OldSeaMapFarawayIsland::
+    .string "SAILOR: Well, would you look at\n"
+    .string "that! An OLD SEA MAP!\p"
+    .string "I haven't seen a chart like this in\n"
+    .string "years.\p"
+    .string "Hm… This island is quite a ways from\n"
+    .string "KANTO.\p"
+    .string "It isn't on any of our modern charts,\n"
+    .string "but the course is clear enough.\p"
+    .string "FARAWAY ISLAND, eh?\p"
+    .string "Just say the word, and we'll set\n"
+    .string "sail!$"

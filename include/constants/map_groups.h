@@ -219,6 +219,8 @@
 #define MAP_SKY_PILLAR_4F                               (76 | (2 << 8))
 #define MAP_SKY_PILLAR_5F                               (77 | (2 << 8))
 #define MAP_SKY_PILLAR_TOP                              (78 | (2 << 8))
+#define MAP_FARAWAY_ISLAND_ENTRANCE                     (79 | (2 << 8))
+#define MAP_FARAWAY_ISLAND_INTERIOR                     (80 | (2 << 8))
 
 // gMapGroup_TownsAndRoutes
 #define MAP_PALLET_TOWN                          (0 | (3 << 8))

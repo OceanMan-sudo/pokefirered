@@ -592,6 +592,9 @@ const u32 gItemIconPalette_BlueOrb[] = INCBIN_U32("graphics/items/icon_palettes/
 const u32 gItemIcon_Scanner[] = INCBIN_U32("graphics/items/icons/scanner.4bpp.lz");
 const u32 gItemIconPalette_Scanner[] = INCBIN_U32("graphics/items/icon_palettes/scanner.gbapal.lz");
 
+const u32 gItemIcon_OldSeaMap[] = INCBIN_U32("graphics/items/icons/old_sea_map.4bpp.lz");
+const u32 gItemIconPalette_OldSeaMap[] = INCBIN_U32("graphics/items/icon_palettes/old_sea_map.gbapal.lz");
+
 const u32 gItemIcon_PortablePc[] = INCBIN_U32("graphics/items/icons/portable_pc.4bpp.lz");
 const u32 gItemIconPalette_PortablePc[] = INCBIN_U32("graphics/items/icon_palettes/portable_pc.gbapal.lz");
 

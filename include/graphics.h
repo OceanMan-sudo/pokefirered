@@ -3281,6 +3281,8 @@ extern const u32 gItemIconPalette_RedOrb[];
 extern const u32 gItemIconPalette_BlueOrb[];
 extern const u32 gItemIcon_Scanner[];
 extern const u32 gItemIconPalette_Scanner[];
+extern const u32 gItemIcon_OldSeaMap[];
+extern const u32 gItemIconPalette_OldSeaMap[];
 extern const u32 gItemIcon_PortablePc[];
 extern const u32 gItemIconPalette_PortablePc[];
 extern const u32 gItemIcon_Meteorite[];

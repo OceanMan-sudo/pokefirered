@@ -22,6 +22,7 @@
 #include "wild_encounter.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
+#include "constants/maps.h"
 #include "constants/songs.h"
 #include "constants/metatile_behaviors.h"
 #include "constants/moves.h"
@@ -64,6 +65,7 @@ static u8 CheckMovementInputNotOnBike(u8 direction);
 static void PlayerNotOnBikeNotMoving(u8 direction, u16 heldKeys);
 static void PlayerNotOnBikeTurningInPlace(u8 direction, u16 heldKeys);
 static void PlayerNotOnBikeMoving(u8 direction, u16 heldKeys);
+static void PlayerSetAnimId(u8 movementActionId, u8 copyableMovement);
 static u8 CheckForPlayerAvatarCollision(u8 direction);
 static bool8 CanStopSurfing(s16 x, s16 y, u8 direction);
 static bool8 ShouldJumpLedge(s16 x, s16 y, u8 direction);
@@ -482,6 +484,22 @@ static void PlayerNotOnBikeTurningInPlace(u8 direction, u16 heldKeys)
     PlayerTurnInPlace(direction);
 }
 
+// The player bumps into the place MEW is just leaving: no sound, or it would give MEW away (as in Emerald)
+static bool32 IsPlayerCollidingWithFarawayIslandMew(u8 direction)
+{
+    u8 mewObjectId;
+    struct ObjectEvent *object = &gObjectEvents[gPlayerAvatar.objectEventId];
+    s16 x = object->currentCoords.x;
+    s16 y = object->currentCoords.y;
+
+    if (TryGetObjectEventIdByLocalIdAndMap(LOCALID_FARAWAY_ISLAND_MEW, MAP_NUM(FARAWAY_ISLAND_INTERIOR), MAP_GROUP(FARAWAY_ISLAND_INTERIOR), &mewObjectId))
+        return FALSE;
+    MoveCoords(direction, &x, &y);
+    object = &gObjectEvents[mewObjectId];
+    return object->previousCoords.x == x && object->previousCoords.y == y
+        && (object->currentCoords.x != x || object->currentCoords.y != y);
+}
+
 static void PlayerNotOnBikeMoving(u8 direction, u16 heldKeys)
 {
     u8 collision = CheckForPlayerAvatarCollision(direction);
@@ -495,6 +513,10 @@ static void PlayerNotOnBikeMoving(u8 direction, u16 heldKeys)
         else if (collision == COLLISION_DIRECTIONAL_STAIR_WARP)
         {
             PlayerFaceDirection(direction);
+        }
+        else if (collision == COLLISION_OBJECT_EVENT && IsPlayerCollidingWithFarawayIslandMew(direction))
+        {
+            PlayerSetAnimId(GetWalkInPlaceSlowMovementAction(direction), 2);
         }
         else if (collision != COLLISION_STOP_SURFING
               && collision != COLLISION_LEDGE_JUMP

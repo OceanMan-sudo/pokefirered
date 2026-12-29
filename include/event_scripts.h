@@ -1184,6 +1184,7 @@ extern const u8 EventScript_BagItemCanBeRegistered[];
 
 // fldeff_cut
 extern const u8 EventScript_FldEffCut[];
+extern const u8 FarawayIsland_Interior_EventScript_HideMewWhenGrassCut[];
 
 // cable_club
 extern const u8 CableClub_Text_WhenAllPlayersReadyAConfirmBCancel[];

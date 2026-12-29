@@ -881,3 +881,9 @@ $(MID_SUBDIR)/mus_rse_mt_chimney.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_rse_vs_wild.s: %.s: %.mid
 	$(MID) $< $@ -E -R$(STD_REVERB) -G204 -V080 -P1
+
+$(MID_SUBDIR)/mus_rse_vs_mew.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G205 -V090
+
+$(MID_SUBDIR)/mus_rse_abandoned_ship.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G206 -V080

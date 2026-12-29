@@ -90,6 +90,7 @@ static const u16 sNeverTintedMaps[] =
 {
     MAP_VIRIDIAN_FOREST,           // the woods have a shade of their own
     MAP_THREE_ISLAND_BERRY_FOREST,
+    MAP_FARAWAY_ISLAND_INTERIOR,   // so have MEW's woods
     MAP_BIRTH_ISLAND_EXTERIOR,     // boss scene, like ZAPDOS's roof and Mt. Ember's summit (left out by their type)
 };
 

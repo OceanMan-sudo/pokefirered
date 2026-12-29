@@ -364,6 +364,8 @@ gSongTable::
 	song mus_rse_vs_kyogre_groudon, 0, 0
 	song mus_rse_mt_chimney, 0, 0
 	song mus_rse_vs_wild, 0, 0
+	song mus_rse_vs_mew, 0, 0
+	song mus_rse_abandoned_ship, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

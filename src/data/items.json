@@ -4449,12 +4449,12 @@
       "secondaryId": 0
     },
     {
-      "english": "SCANNER",
-      "itemId": "ITEM_SCANNER",
+      "english": "OLD SEA MAP",
+      "itemId": "ITEM_OLD_SEA_MAP",
       "price": 0,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "A device used to search for\\nlife-forms in water.\\nIt looks too difficult to use.",
+      "description_english": "An old nautical chart that shows the\\nway to a distant island.",
       "importance": 1,
       "registrability": 0,
       "pocket": "POCKET_KEY_ITEMS",

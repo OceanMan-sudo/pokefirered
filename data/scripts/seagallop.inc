@@ -139,7 +139,8 @@ VermilionCity_Movement_WalkUp::
 	step_end
 
 @ One scrolling list instead of two pages with "OTHER" (owner, 28 December 2026). VAR_0x8004 = where the ferry is now, which is
-@ left out. SKY PILLAR needs the SKY PASS; NAVEL ROCK and BIRTH ISLAND are only offered in VERMILION, with their tickets
+@ left out. SKY PILLAR needs the SKY PASS; NAVEL ROCK, BIRTH ISLAND and FARAWAY ISLAND are only offered in
+@ VERMILION, with their tickets or the OLD SEA MAP
 EventScript_SeviiDestinations::
 	call_if_ne VAR_0x8004, SEAGALLOP_VERMILION_CITY, EventScript_SeviiList_VermilionCity
 	call_if_ne VAR_0x8004, SEAGALLOP_ONE_ISLAND, EventScript_SeviiList_OneIsland
@@ -158,6 +159,7 @@ EventScript_SeviiDestinations::
 	case SCR_MENU_CANCEL, EventScript_CancelSail
 	case SEAGALLOP_NAVEL_ROCK, EventScript_SailToNavelRock
 	case SEAGALLOP_BIRTH_ISLAND, EventScript_SailToBirthIsland
+	case SEAGALLOP_FARAWAY_ISLAND, EventScript_SailToFarawayIsland
 	goto EventScript_SailToDest
 	end
 
@@ -203,6 +205,7 @@ EventScript_SeviiList_TicketIslands::
 	call_if_eq VAR_RESULT, TRUE, EventScript_SeviiList_NavelRock
 	call VermilionCity_EventScript_CheckHasAuroraTicket
 	call_if_eq VAR_RESULT, TRUE, EventScript_SeviiList_BirthIsland
+	call_if_ge VAR_MEW_QUEST, 2, EventScript_SeviiList_FarawayIsland
 	return
 
 EventScript_SeviiList_NavelRock::
@@ -213,7 +216,11 @@ EventScript_SeviiList_BirthIsland::
 	dynmultipush gText_BirthIsland, SEAGALLOP_BIRTH_ISLAND
 	return
 
-@ NAVEL ROCK's and BIRTH ISLAND's sailors only go back to VERMILION
+EventScript_SeviiList_FarawayIsland::
+	dynmultipush gText_FarawayIsland, SEAGALLOP_FARAWAY_ISLAND
+	return
+
+@ NAVEL ROCK's, BIRTH ISLAND's and FARAWAY ISLAND's sailors only go back to VERMILION
 EventScript_SailToVermilionCity::
 	setvar VAR_0x8006, SEAGALLOP_VERMILION_CITY
 	goto EventScript_SailToDest

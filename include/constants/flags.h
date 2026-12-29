@@ -133,7 +133,7 @@
 #define FLAG_HIDE_TWO_ISLAND_GAME_CORNER_LOSTELLE          0x075
 #define FLAG_HIDE_LOSTELLE_IN_HER_HOME                     0x076
 #define FLAG_GOT_SAFARI_DRATINI                            0x077 // was FLAG_0x077: Safari hi-score prize
-#define FLAG_0x078                                         0x078
+#define FLAG_FOUGHT_MEW                                    0x078 // was FLAG_0x078: MEW knocked out; cleared by the Hall of Fame
 #define FLAG_HIDE_THREE_ISLAND_BIKERS                      0x079
 #define FLAG_HIDE_LOSTELLE_IN_BERRY_FOREST                 0x07A
 #define FLAG_HIDE_TWO_ISLAND_WOMAN                         0x07B
@@ -704,7 +704,7 @@
 #define FLAG_GOT_TEA                                     0x2A6
 #define FLAG_RECEIVED_AURORA_TICKET                      0x2A7
 #define FLAG_RECEIVED_MYSTIC_TICKET                      0x2A8
-#define FLAG_RECEIVED_OLD_SEA_MAP                        0x2A9
+#define FLAG_RECEIVED_OLD_SEA_MAP                        0x2A9 // unused: PROF. OAK's map is VAR_MEW_QUEST
 #define FLAG_WONDER_CARD_UNUSED_1                        0x2AA
 #define FLAG_WONDER_CARD_UNUSED_2                        0x2AB
 #define FLAG_WONDER_CARD_UNUSED_3                        0x2AC

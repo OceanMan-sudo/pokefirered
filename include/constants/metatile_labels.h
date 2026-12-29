@@ -310,6 +310,11 @@
 #define METATILE_VermilionGym_Beam_Node_TopRight_On              0x2AC
 #define METATILE_VermilionGym_Floor                              0x281
 
+// gTileset_FarawayIsland (the first three, dev_scripts/faraway_island/build.py)
+#define METATILE_FarawayIsland_Grass           0x280
+#define METATILE_FarawayIsland_LongGrass       0x281
+#define METATILE_FarawayIsland_LongGrass_Root  0x282
+
 // gTileset_ViridianCity
 #define METATILE_ViridianCity_Door  0x299
 

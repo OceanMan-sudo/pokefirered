@@ -3,6 +3,7 @@
 #include "event_object_lock.h"
 #include "event_object_movement.h"
 #include "event_scripts.h"
+#include "faraway_island.h"
 #include "fieldmap.h"
 #include "field_camera.h"
 #include "field_specials.h"
@@ -15,6 +16,7 @@
 #include "script.h"
 #include "trig.h"
 #include "constants/event_objects.h"
+#include "constants/layouts.h"
 #include "constants/songs.h"
 #include "constants/metatile_labels.h"
 
@@ -28,6 +30,7 @@ static void FieldCallback_CutGrass(void);
 static void FieldCallback_CutTree(void);
 static void FieldMoveCallback_CutGrass(void);
 static void SetCutGrassMetatileAt(s16 x, s16 y);
+static void FixFarawayIslandLongGrassRoots(s16 x, s16 y);
 static void SpriteCallback_CutGrass_Init(struct Sprite *sprite);
 static void SpriteCallback_CutGrass_Run(struct Sprite *sprite);
 static void SpriteCallback_CutGrass_Cleanup(struct Sprite *sprite);
@@ -224,6 +227,14 @@ bool8 FldEff_CutGrass(void)
             }
         }
     }
+    if (gMapHeader.mapLayoutId == LAYOUT_FARAWAY_ISLAND_INTERIOR)
+    {
+        for (i = 0; i < CUT_SIDE + 1; i++)
+        {
+            for (j = 0; j < CUT_SIDE; j++)
+                FixFarawayIslandLongGrassRoots(gPlayerFacingPosition.x - 1 + j, gPlayerFacingPosition.y - 1 + i);
+        }
+    }
     DrawWholeMapView();
     sCutGrassSpriteArrayPtr = Alloc(CUT_GRASS_SPRITE_COUNT);
     for (i = 0; i < 8; i++)
@@ -238,6 +249,12 @@ static void SetCutGrassMetatileAt(s16 x, s16 y)
 {
     u16 i = 0;
     u16 metatileId = MapGridGetMetatileIdAt(x, y);
+
+    if (gMapHeader.mapLayoutId == LAYOUT_FARAWAY_ISLAND_INTERIOR)
+    {
+        MapGridSetMetatileIdAt(x, y, METATILE_FarawayIsland_Grass); // only grass gets here
+        return;
+    }
     while (1)
     {
         if (sCutGrassMetatileMapping[i][0] == 0xFFFF)
@@ -249,6 +266,18 @@ static void SetCutGrassMetatileAt(s16 x, s16 y)
         }
         i++;
     }
+}
+
+// FARAWAY ISLAND's long grass, whose bottom edge is drawn on the row below it
+static void FixFarawayIslandLongGrassRoots(s16 x, s16 y)
+{
+    u32 id = MapGridGetMetatileIdAt(x, y);
+    bool32 below = (MapGridGetMetatileIdAt(x, y - 1) == METATILE_FarawayIsland_LongGrass);
+
+    if (id == METATILE_FarawayIsland_Grass && below)
+        MapGridSetMetatileIdAt(x, y, METATILE_FarawayIsland_LongGrass_Root);
+    else if (id == METATILE_FarawayIsland_LongGrass_Root && !below)
+        MapGridSetMetatileIdAt(x, y, METATILE_FarawayIsland_Grass);
 }
 
 static void SpriteCallback_CutGrass_Init(struct Sprite *sprite)
@@ -285,6 +314,9 @@ static void SpriteCallback_CutGrass_Cleanup(struct Sprite *sprite)
     Free(sCutGrassSpriteArrayPtr);
     ClearPlayerHeldMovementAndUnfreezeObjectEvents();
     UnlockPlayerFieldControls();
+
+    if (IsMewPlayingHideAndSeek())
+        ScriptContext_SetupScript(FarawayIsland_Interior_EventScript_HideMewWhenGrassCut);
 }
 
 static void FieldMoveCallback_CutTree(void)

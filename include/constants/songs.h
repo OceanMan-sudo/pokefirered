@@ -372,6 +372,8 @@
 #define MUS_RSE_VS_KYOGRE_GROUDON 362 // Emerald's KYOGRE and GROUDON battle song
 #define MUS_RSE_MT_CHIMNEY        363 // Emerald's Mt. Chimney and SKY PILLAR song: SKY PILLAR
 #define MUS_RSE_VS_WILD           364 // Emerald's wild battle song, which LATIAS and LATIOS have there: both when roaming
+#define MUS_RSE_VS_MEW            365 // Emerald's MEW battle song
+#define MUS_RSE_ABANDONED_SHIP    366 // Emerald's Abandoned Ship and FARAWAY ISLAND song: FARAWAY ISLAND
 
 #define MUS_NONE                    0xFFFF
 
