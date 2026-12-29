@@ -8080,7 +8080,7 @@ voicegroup191:: @ for the added songs (dev_scripts/music/arrange.py)
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_detuned_ep1_low, 255, 249, 0, 165 @ 4
 	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_detuned_ep1_high, 255, 204, 77, 246 @ 5
-	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_detuned_ep1_high, 90, 238, 0, 200 @ 6: slow attack, fades to nothing
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 165, 51, 235 @ 9
