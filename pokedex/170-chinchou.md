@@ -43,6 +43,9 @@
 | Vermilion City | Good Rod | 18–21 | 60% |
 | Vermilion City | Super Rod | 25–30 | 40% |
 | Vermilion City | Surfing | 20–30 | 40% |
+| Vermilion Seapath | Good Rod | 18–21 | 60% |
+| Vermilion Seapath | Super Rod | 25–30 | 40% |
+| Vermilion Seapath | Surfing | 20–30 | 40% |
 
 ## Level-up moves
 

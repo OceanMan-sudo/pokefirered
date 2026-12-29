@@ -34,6 +34,8 @@
 | S.S. Anne Exterior | Super Rod | 25–31 | 40% |
 | Vermilion City | Good Rod | 18–22 | 20% |
 | Vermilion City | Super Rod | 25–31 | 40% |
+| Vermilion Seapath | Good Rod | 18–22 | 20% |
+| Vermilion Seapath | Super Rod | 25–31 | 40% |
 
 ## Level-up moves
 

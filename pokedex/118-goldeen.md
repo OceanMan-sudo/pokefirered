@@ -73,6 +73,7 @@
 | Two Island Cape Brink | Good Rod | 28–33 | 20% |
 | Two Island Cape Brink | Old Rod | 15–20 | 70% |
 | Vermilion City | Old Rod | 12–15 | 70% |
+| Vermilion Seapath | Old Rod | 12–15 | 70% |
 | Viridian City | Old Rod | 5–10 | 30% |
 
 ## Level-up moves

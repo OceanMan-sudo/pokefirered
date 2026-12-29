@@ -47,6 +47,7 @@
 | S.S. Anne Exterior | Surfing | 32–38 | 35% |
 | Three Island Bond Bridge | Surfing | 37–40 | 40% |
 | Vermilion City | Surfing | 32–38 | 35% |
+| Vermilion Seapath | Surfing | 32–38 | 35% |
 
 ## Level-up moves
 

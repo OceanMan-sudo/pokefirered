@@ -4956,6 +4956,18 @@
       "secondary_tileset": "gTileset_FarawayIsland",
       "border_filepath": "data/layouts/FarawayIsland_Interior/border.bin",
       "blockdata_filepath": "data/layouts/FarawayIsland_Interior/map.bin"
+    },
+    {
+      "id": "LAYOUT_VERMILION_SEAPATH",
+      "name": "VermilionSeapath_Layout",
+      "width": 34,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_VermilionCity",
+      "border_filepath": "data/layouts/VermilionSeapath/border.bin",
+      "blockdata_filepath": "data/layouts/VermilionSeapath/map.bin"
     }
   ]
 }

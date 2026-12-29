@@ -1,4 +1,4 @@
-# RAIKOU, ENTEI and SUICUNE (not started: ask the owner for his idea first)
+# RAIKOU, ENTEI and SUICUNE
 
 29 December 2026, owner: the beasts are next, in a new chat; "I think this will be particularly difficult".
 
@@ -6,7 +6,6 @@
 - 28 November: the beasts stop roaming and get proper encounters.
 - 3 December: a SURF route west of Vermilion to a small beach with a cave holding RAIKOU ([Vermilion notes](2026-12-03_vermilion.md)). An idea for after 1.0.
 - 28 December: they never roam, at any point. One already roaming in a save is removed on loading.
-- No place has been given for ENTEI or SUICUNE.
 
 ## What the game has today (checked 29 December)
 - No way to catch any of them. They and CELEBI and JIRACHI are the last POKéMON one save can't get.
@@ -14,3 +13,15 @@
 - Patterns to reuse: boss battles (ZAPDOS, GROUDON, RAYQUAZA), ordinary battle with a scene (MEW), roaming (LATIAS, LATIOS), new areas from Emerald ([SYSTEMS](../../SYSTEMS.md)).
 - Limits: only 3 key item places left (57 of 60 used); free flag 0x07F plus the unused ones in [FLAGS](../../FLAGS.md); variables from 0x40B0.
 - Testing: `dev_scripts/emulator/emu.py` plays the built game from Python.
+
+## The owner's plan (29 December)
+- One beast at a time, RAIKOU first. Show a picture of each new area before building it.
+- **RAIKOU:** west of Vermilion. **ENTEI:** a new volcano west of Cinnabar, hinted at by an NPC there. **SUICUNE:** a forest with water, maybe near Viridian.
+- Suggested by Claude, not settled: 2-3 dark cave rooms with lightning for RAIKOU, a climb to a crater for ENTEI, a misty forest off Viridian's eastern lake for SUICUNE; whether they are boss fights like ZAPDOS.
+
+## VERMILION SEAPATH (built 29 December, waiting for the owner's test)
+- He approved the picture, then asked for: a BATTLE GIRL who talks about training, the way opening with the **7th badge** (the sailor says lightning destroyed the rocks), no gap in the rocks at the join, and its own name sign.
+- 34x24. SAILOR (14, 14), TUBER (16, 15), BATTLE GIRL (7, 15). The Vermilion dock SAILOR has the lightning line from the 7th badge on, instead of the S.S. ANNE one. Lines are Claude's drafts.
+- Claude's choices: Vermilion's water table (nearby places share one), the sea routes' music, ordinary day and night.
+- **The cave is closed:** "Sparks leap across the mouth of the cave!" until its rooms exist.
+- Checked in an emulator: closed before the badge (all four rows), open after it, the name sign, every line, night, the Town Map.

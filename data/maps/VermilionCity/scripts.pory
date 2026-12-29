@@ -12,8 +12,26 @@ VermilionCity_MapScripts::
 @ the gangway's arrow warps (22-24, 34) lead to the harbour (SSAnne_Exterior) as before, so the
 @ player can reach the truck there (owner, 4 December). The harbour blanks its own warp onto the
 @ ship once it has gone. The SEAGALLOP ferry is boarded by the sailor's menu and arrives at (23, 32).
+@ The rocks west of town, on the way to the VERMILION SEAPATH, are gone in the map itself, so they also look right
+@ from the SEAPATH. Before the 7th badge they are put back here (owner, 29 December).
 VermilionCity_OnLoad::
+	call_if_unset FLAG_BADGE07_GET, VermilionCity_EventScript_BlockSeapath
 	end
+
+VermilionCity_EventScript_BlockSeapath::
+	setmetatile 0, 11, 473, TRUE
+	setmetatile 0, 12, 473, TRUE
+	setmetatile 0, 13, 473, TRUE
+	setmetatile 0, 14, 473, TRUE
+	setmetatile 1, 11, 272, TRUE
+	setmetatile 2, 11, 273, TRUE
+	setmetatile 1, 12, 280, TRUE
+	setmetatile 2, 12, 281, TRUE
+	setmetatile 1, 13, 272, TRUE
+	setmetatile 2, 13, 273, TRUE
+	setmetatile 1, 14, 280, TRUE
+	setmetatile 2, 14, 281, TRUE
+	return
 
 VermilionCity_OnFrame::
 	map_script_2 VAR_MAP_SCENE_VERMILION_CITY, 2, VermilionCity_EventScript_ExitSSAnne
@@ -286,6 +304,7 @@ VermilionCity_EventScript_DockOpenWalkThrough::
 	end
 
 VermilionCity_EventScript_Sailor::
+	goto_if_set FLAG_BADGE07_GET, VermilionCity_EventScript_SailorRocksGone
 	msgbox VermilionCity_Text_SSAnneVisitsOnceAYear, MSGBOX_NPC
 	end
 
@@ -375,5 +394,10 @@ script VermilionCity_Lab {
 # Battle girl placed by the owner (3 December)
 script VermilionCity_EventScript_BattleGirl {
     msgbox(format("This town reminds me of a place called YOKOHAMA. The weather, the dock, the wide-open sea… It's all very similar.\pThe only thing this place needs is a life-sized GUNDAM!"), MSGBOX_NPC)
+    end
+}
+# The way to the VERMILION SEAPATH is open (owner, 29 December)
+script VermilionCity_EventScript_SailorRocksGone {
+    msgbox(format("You should have seen it! A blast of lightning came out of nowhere and blew apart the rocks blocking the sea west of town!\pWith a POKéMON that knows SURF, you could ride right through there now.", 200), MSGBOX_NPC)
     end
 }

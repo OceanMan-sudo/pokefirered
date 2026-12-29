@@ -35,6 +35,7 @@
 | S.S. Anne Exterior | Super Rod | 30–35 | 15% |
 | Three Island Bond Bridge | Super Rod | 35–39 | 40% |
 | Vermilion City | Super Rod | 30–35 | 15% |
+| Vermilion Seapath | Super Rod | 30–35 | 15% |
 
 ## Level-up moves
 

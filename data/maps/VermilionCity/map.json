@@ -23,6 +23,11 @@
       "map": "MAP_ROUTE11",
       "offset": 10,
       "direction": "right"
+    },
+    {
+      "map": "MAP_VERMILION_SEAPATH",
+      "offset": 0,
+      "direction": "left"
     }
   ],
   "object_events": [

@@ -33,6 +33,8 @@
 | S.S. Anne Exterior | Surfing | 37–40 | 5% |
 | Vermilion City | Super Rod | 34–40 | 5% |
 | Vermilion City | Surfing | 37–40 | 5% |
+| Vermilion Seapath | Super Rod | 34–40 | 5% |
+| Vermilion Seapath | Surfing | 37–40 | 5% |
 
 ## Level-up moves
 

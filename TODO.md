@@ -256,7 +256,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Plan | Notes |
 |---|---|
-| **Vermilion west expansion** | Owner, 3 December: a Surf route west of Vermilion to a small beach with a cave holding RAIKOU |
+| **Vermilion west expansion** | Owner, 3 December: a Surf route west of Vermilion to a small beach with a cave holding RAIKOU. **Beach built 29 December (VERMILION SEAPATH); the cave is next** ([notes](docs/owner_notes/2026-12-29_legendary_beasts.md)) |
 | **Lavender: THE GRAVEYARD** | Owner, 9 December: a gatehouse between the Pokémon Tower and the Mart (Lavender widened 24 → 32) leads to a misty forest burial ground for people. Assessment and mockups: [plan](docs/owner_notes/2026-12-09_the_graveyard.md) |
 | **Cinnabar expansion** | Owner, 20 December: a beach with a volcano. Nothing designed yet |
 | **CELADON PARK** | Owner (named 8–9 December). The Celadon BEAUTY's what's-new menu gets a CELADON PARK entry when it exists. Nothing designed yet |

@@ -210,8 +210,9 @@
 #define MAPSEC_SKY_PILLAR_2                 0xC8 // MAPSEC_SKY_PILLAR is the unused Hoenn one
 #define MAPSEC_FARAWAY_ISLAND               0xC9
 #define MAPSEC_SPECIAL_AREA                 0xCA
-#define MAPSEC_NONE                         0xCB
-#define MAPSEC_COUNT                        0xCC
+#define MAPSEC_VERMILION_SEAPATH            0xCB // new names go here, last, so POKeMON keep their "met at" place
+#define MAPSEC_NONE                         0xCC
+#define MAPSEC_COUNT                        0xCD
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE

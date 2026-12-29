@@ -58,6 +58,8 @@
 | Three Island Bond Bridge | Good Rod | 28–33 | 60% |
 | Vermilion City | Good Rod | 20–24 | 20% |
 | Vermilion City | Surfing | 20–30 | 20% |
+| Vermilion Seapath | Good Rod | 20–24 | 20% |
+| Vermilion Seapath | Surfing | 20–30 | 20% |
 
 ## Level-up moves
 
