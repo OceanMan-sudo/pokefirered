@@ -26,10 +26,7 @@
 
 ## Where to find it (FireRed)
 
-| Place | Method | Levels | Chance |
-|---|---|---|---|
-| Seaside Cavern | Grass | 47–48 | 10% |
-| Seaside Cavern Entrance | Grass | 47–48 | 10% |
+Not found in the wild in FireRed. Evolve Pikachu.
 
 ## Level-up moves
 

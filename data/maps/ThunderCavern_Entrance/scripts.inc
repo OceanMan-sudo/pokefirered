@@ -60,32 +60,44 @@ ThunderCavern_Entrance_EventScript_RaikouAppears::
 	waitmoncry
 # 40 "data/maps/ThunderCavern_Entrance/scripts.pory"
 	delay 30
-# 41 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	call ThunderCavern_Entrance_EventScript_Lightning
 # 42 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	delay 3
+	call ThunderCavern_Entrance_EventScript_Lightning
 # 43 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	removeobject 1
+	delay 54
 # 44 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	waitse
+	call ThunderCavern_Entrance_EventScript_Lightning
 # 45 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	delay 20
+	delay 38
 # 46 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	msgbox ThunderCavern_Entrance_EventScript_RaikouAppears_Text_0
+	call ThunderCavern_Entrance_EventScript_Lightning
 # 47 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	closemessage
+	delay 24
 # 48 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	call ThunderCavern_Entrance_EventScript_Lightning
+# 49 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	delay 3
+# 50 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	removeobject 1
+# 51 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	waitse
+# 52 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	delay 20
+# 53 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	msgbox ThunderCavern_Entrance_EventScript_RaikouAppears_Text_0
+# 54 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	closemessage
+# 55 "data/maps/ThunderCavern_Entrance/scripts.pory"
 	releaseall
 	end
 
 
-# 52 "data/maps/ThunderCavern_Entrance/scripts.pory"
+# 59 "data/maps/ThunderCavern_Entrance/scripts.pory"
 ThunderCavern_Entrance_Movement_RaikouHop:
-# 53 "data/maps/ThunderCavern_Entrance/scripts.pory"
+# 60 "data/maps/ThunderCavern_Entrance/scripts.pory"
 	jump_in_place_down
 	step_end
 
 ThunderCavern_Entrance_EventScript_RaikouAppears_Text_0:
-# 46 "data/maps/ThunderCavern_Entrance/scripts.pory"
+# 53 "data/maps/ThunderCavern_Entrance/scripts.pory"
 	.string "It disappeared further into the\n"
 	.string "cave!$"

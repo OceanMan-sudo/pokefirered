@@ -705,6 +705,6 @@ DiglettsCave_B1F_EventScript_ItemSoftSand::
 	finditem ITEM_SOFT_SAND
 	end
 
-ThunderCavern_EventScript_ItemRareCandy::
-	finditem ITEM_RARE_CANDY
+ThunderCavern_EventScript_ItemThunderStone::
+	finditem ITEM_THUNDER_STONE
 	end

@@ -1,5 +1,5 @@
 # SEASIDE CAVERN, front room (owner, 29 December 2026). Stepping onto row 5 the first time, RAIKOU appears in a flash
-# of lightning, and is gone in the next flash. VAR_RAIKOU: 0 not seen, 1 it waits in the back room,
+# of lightning; three more cracks follow, and it is gone in the last flash. VAR_RAIKOU: 0 not seen, 1 it waits in the back room,
 # 2 beaten and gone until the next Hall of Fame, 3 caught.
 # If the room is made bigger in Porymap, keep the step triggers across the whole way in.
 const LOCALID_RAIKOU = 1
@@ -38,6 +38,13 @@ script ThunderCavern_Entrance_EventScript_RaikouAppears {
     waitmovement(0)
     waitmoncry
     delay(30)
+    # Three cracks, closer and closer together, then the one it vanishes in
+    call(ThunderCavern_Entrance_EventScript_Lightning)
+    delay(54)
+    call(ThunderCavern_Entrance_EventScript_Lightning)
+    delay(38)
+    call(ThunderCavern_Entrance_EventScript_Lightning)
+    delay(24)
     call(ThunderCavern_Entrance_EventScript_Lightning)
     delay(3) # gone while the screen is still white
     removeobject(LOCALID_RAIKOU)

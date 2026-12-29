@@ -9,7 +9,7 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | Number | Name | Used by |
 |---|---|---|
 | 0x40B0 | `VAR_RAIKOU` (was `VAR_0x40B0`, a variable) | RAIKOU: 0 not seen, 1 waits in the back room, 2 beaten and gone until the next Hall of Fame, 3 caught (29 December) |
-| 0x07F | `FLAG_HIDE_THUNDER_CAVERN_RARE_CANDY` (was `FLAG_0x07F`) | SEASIDE CAVERN item ball (29 December) |
+| 0x07F | `FLAG_HIDE_THUNDER_CAVERN_THUNDER_STONE` (was `FLAG_0x07F`) | SEASIDE CAVERN item ball (29 December) |
 | 0x023 | `FLAG_MET_GROUDON` (was `FLAG_0x023`) | GROUDON was met, however the battle ended; MAY goes back to BIRCH's lab. Never cleared (28 December) |
 | 0x024 | `FLAG_MET_KYOGRE` (was `FLAG_0x024`) | KYOGRE was met, however the battle ended; BRENDAN goes back to BIRCH's lab. Never cleared (28 December) |
 | 0x025 | `FLAG_MET_RAYQUAZA` (was `FLAG_0x025`) | RAYQUAZA was met, however the battle ended; BIRCH's reward. Never cleared (28 December) |

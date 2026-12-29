@@ -153,6 +153,7 @@ def write(name, m, plan):
 
 
 if __name__ == "__main__":
+    raise SystemExit("The owner has reworked both rooms in Porymap (29 December 2026): running this would undo that.")
     safe_tiles()
     write("ThunderCavern_Entrance", r1, PLAN1)
     write("ThunderCavern", r2, PLAN2)

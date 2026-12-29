@@ -1148,9 +1148,12 @@ void SlightlyDarkenPalsInWeather(u16 *palbuf, u16 *unused, u32 size)
 
 // Special: a lightning flash for a script (Power Plant roof). Goes through the weather's own brightness fade, like the
 // thunderstorm's lightning, so the weather's palette is left as it should be (a fadescreen to white left it stuck bright).
-// If the weather is already flashing or fading, that flash stands in for this one.
+// If the weather is already flashing or fading, that flash stands in for this one. Without weather (SEASIDE CAVERN) only
+// an earlier scripted flash can be fading, so a new one starts over it: cracks can follow each other quickly.
 void DoScriptedThunderFlash(void)
 {
+    if (gWeatherPtr->currWeather == WEATHER_NONE && gWeatherPtr->palProcessingState == WEATHER_PAL_STATE_CHANGING_WEATHER)
+        gWeatherPtr->palProcessingState = WEATHER_PAL_STATE_IDLE;
     if (gWeatherPtr->palProcessingState == WEATHER_PAL_STATE_IDLE)
         WeatherBeginGammaFade(19, gWeatherPtr->gammaTargetIndex, 5); // 3 in rain, 0 (normal light) in SEASIDE CAVERN
 }
