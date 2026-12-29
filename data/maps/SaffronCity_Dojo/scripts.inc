@@ -7,21 +7,7 @@
 .set TOOK_PRIZE_NOW,   FLAG_TEMP_2 @ the next bout waits until the player has left and come back
 
 SaffronCity_Dojo_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, SaffronCity_Dojo_OnTransition
 	.byte 0
-
-@ BRUNO visits once BRAWLY is beaten at TANOBY RUINS (owner, 28 December 2026). FLAG_TEMP_3 is cleared on every map load
-SaffronCity_Dojo_OnTransition::
-	call_if_not_defeated TRAINER_LEADER_BRAWLY, SaffronCity_Dojo_EventScript_HideBruno
-	end
-
-SaffronCity_Dojo_EventScript_HideBruno::
-	setflag FLAG_TEMP_3
-	return
-
-SaffronCity_Dojo_EventScript_Bruno::
-	msgbox SaffronCity_Dojo_Text_Bruno, MSGBOX_NPC
-	end
 
 SaffronCity_Dojo_EventScript_TriggerMasterBattleLeft::
 	lockall

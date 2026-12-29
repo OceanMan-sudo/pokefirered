@@ -18,13 +18,13 @@ Status: **the five visits and the door guard are built and tested by the owner (
 4. His edits in the Claude doc are in: AGATHA's "an old woman and her GENGAR", the rival's "Same people.", "nobody gets lucky THAT many times" and "Raise it right."
 5. Viridian's old man (34, 11): the scary old lady and her GENGAR, ending "What's next?" (same conditions as AGATHA being there; before that, his old "empty again" line).
 6. The VIRIDIAN GYM's guide is scared of them while AGATHA is there, in place of his GIOVANNI line. The FAME CHECKER entry still comes either way.
-7. BRUNO (44, 5) and BRAWLY (45, 5) face each other at the top of the island. They can't be talked to from the water; there is sand to land on at both sides.
-8. After BRAWLY is beaten they stay until the player leaves. Then BRUNO is in the SAFFRON DOJO beside the KARATE MASTER (7, 5) and BRAWLY by the water at the TANOBY RUINS' entrance (65, 4); SEVAULT CANYON has a clone of him so he doesn't pop in.
+7. BRUNO (65, 4) and BRAWLY (66, 4) stand on the grass at the TANOBY RUINS' entrance, just before the water, facing each other (the owner's later choice the same night; first they were moved to the top of the island). SEVAULT CANYON has clones of both so they don't pop in.
+8. **Taken back by the owner the same night:** BRUNO does not go to the SAFFRON DOJO and BRAWLY has no new lines. Both stay at the ruins for good with their original scene, battle and after-lines.
 9. The rival's starter can't be turned down. With the party and all boxes full he keeps it and offers it again when talked to.
 
-Claude's wording, for him to change: the old man, the gym guide, BRAWLY by the water, BRUNO in the DOJO, and the rival's "What's the matter? No room for another POKéMON?".
+Claude's wording, for him to change: the old man, the gym guide, and the rival's "What's the matter? No room for another POKéMON?".
 
-**Check for dead ends (28 December, emulator), all passed:** BRAWLY won and lost; LANCE & CLAIR won, lost and with one usable Pokémon; the starter to the party, to the PC and with everything full (then again with one free slot); the DOJO's prizes and the KARATE MASTER's trigger with BRUNO there; walking between SEVAULT CANYON and the ruins before and after; the guard opening the door; a whole League rematch to the HALL OF FAME and credits. A full Bag only delays CLAIR's DRAGON SCALE and GIOVANNI's TM26, both can be fetched later.
+**Check for dead ends (28 December, emulator), all passed:** BRAWLY won and lost; LANCE & CLAIR won, lost and with one usable Pokémon; the starter to the party, to the PC and with everything full (then again with one free slot); walking between SEVAULT CANYON and the ruins before and after; the guard opening the door; a whole League rematch to the HALL OF FAME and credits. A full Bag only delays CLAIR's DRAGON SCALE and GIOVANNI's TM26, both can be fetched later.
 
 ## Owner's answers (28 December)
 - **Five challengers to start: rival, STEVEN, CLAIR, BRENDAN, MAY.** No OAK: he dislikes OAK as a battler in hacks. WALLACE and KAREN not for now.

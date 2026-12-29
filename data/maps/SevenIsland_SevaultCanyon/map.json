@@ -322,10 +322,18 @@
     },
     {
       "type": "clone",
-      "graphics_id": "OBJ_EVENT_GFX_BRAWLY",
+      "graphics_id": "OBJ_EVENT_GFX_BRUNO",
       "x": 17,
       "y": 84,
-      "target_local_id": 4,
+      "target_local_id": 2,
+      "target_map": "MAP_SEVEN_ISLAND_TANOBY_RUINS"
+    },
+    {
+      "type": "clone",
+      "graphics_id": "OBJ_EVENT_GFX_BRAWLY",
+      "x": 18,
+      "y": 84,
+      "target_local_id": 3,
       "target_map": "MAP_SEVEN_ISLAND_TANOBY_RUINS"
     }
   ],

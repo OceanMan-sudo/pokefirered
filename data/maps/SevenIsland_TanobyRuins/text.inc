@@ -73,16 +73,3 @@ SevenIsland_TanobyRuins_Text_BrunoAfter::
 SevenIsland_TanobyRuins_Text_BrawlyAfter::
     .string "BRAWLY: Dude, I thought we were\n"
     .string "done for the day.$"
-
-SevenIsland_TanobyRuins_Text_BrawlyWaves::
-    .string "BRAWLY: Yo, CHAMP! Check out those\n"
-    .string "waves!\p"
-    .string "They roll in all the way from\n"
-    .string "HOENN, you know. Same water,\l"
-    .string "different beach.\p"
-    .string "BRUNO's gone back to his old DOJO\n"
-    .string "to train some more. That dude\l"
-    .string "never quits!\p"
-    .string "Me? I'm gonna watch the swell a\n"
-    .string "while longer. You've gotta be\l"
-    .string "ready when the big one comes!$"

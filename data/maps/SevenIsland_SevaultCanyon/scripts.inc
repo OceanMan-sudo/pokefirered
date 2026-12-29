@@ -3,16 +3,10 @@ SevenIsland_SevaultCanyon_MapScripts::
 	.byte 0
 
 SevenIsland_SevaultCanyon_OnTransition::
-	call_if_not_defeated TRAINER_LEADER_BRAWLY, SevenIsland_SevaultCanyon_EventScript_HideBrawly
 	call_if_eq VAR_MAY_SCENE, 0, SevenIsland_SevaultCanyon_EventScript_HideMay
 	call EventScript_CheckMayIsBack
 	call_if_eq VAR_RESULT, TRUE, SevenIsland_SevaultCanyon_EventScript_HideMay
 	end
-
-@ BRAWLY by the water in TANOBY RUINS, seen from here (a clone)
-SevenIsland_SevaultCanyon_EventScript_HideBrawly::
-	setflag FLAG_TEMP_3
-	return
 
 SevenIsland_SevaultCanyon_EventScript_RouteSign::
 	msgbox SevenIsland_SevaultCanyon_Text_RouteSign, MSGBOX_SIGN
