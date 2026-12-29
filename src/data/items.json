@@ -4454,7 +4454,7 @@
       "price": 0,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "An old nautical chart that shows the\\nway to a distant island.",
+      "description_english": "An old nautical chart that shows\\nthe way to a distant island.",
       "importance": 1,
       "registrability": 0,
       "pocket": "POCKET_KEY_ITEMS",
