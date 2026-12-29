@@ -52,7 +52,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | MIRACLE SEED | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | BLACKGLASSES | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B3F (item ball) |
 | BLACK BELT | Celadon City Game Corner Prize Room (Game Corner prize); Saffron City Dojo (held by a gift POKéMON) |
-| MAGNET | Celadon City Game Corner Prize Room (Game Corner prize); Power Plant (item ball) |
+| MAGNET | Celadon City Game Corner Prize Room (Game Corner prize); Thunder Cavern (item ball) |
 | MYSTIC WATER | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
 | SHARP BEAK | Celadon City Game Corner Prize Room (Game Corner prize); Route 14 (given or found (script)) |
 | POISON BARB | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B1F (item ball) |

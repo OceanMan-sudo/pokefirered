@@ -62,10 +62,19 @@
 - **Idea for later, undecided (owner):** a quest after ENTEI is defeated in which you stop the volcano from erupting, a nod to the eruption in Gold and Silver. Don't build it until he brings it up.
 - **Next: SUICUNE.** His first idea: a forest with water, maybe near Viridian. Ask for his plan, then mockups before building.
 
-## SUICUNE (next, in a new chat; nothing built or decided)
-- The owner's first idea: a forest with water, maybe near Viridian. Mockups before anything is built.
-- **Claude's suggestion, not answered:** a forest east of Viridian. The pond on Viridian's east side (46-59, 18-22) already runs off the map's right edge, so you could SURF across it into the forest; the Town Map square east of the city, (5, 8), is free.
-- **Questions put to him, all open:** the location; what blocks the way (ROCK SMASH rocks as before, CUT trees or a WATERFALL); the mood (misty, quiet, ending at a clear lake with SUICUNE on the water, or brighter); the scene (the mist parts and SUICUNE runs across the lake, leaving ripples); the name (MISTY WOODS or CRYSTAL LAKE suggested); MYSTIC WATER and MIRACLE SEED as the items.
-- Assume a Lv 55 boss with a LUM BERRY like the other two, but ask for level and moves. Its overworld sprite is on his sheet (project file 26795.png) at cell (650, 1425).
-- Save space: variable 0x40B2, flags from 0x203.
-- For map drawing, see `dev_scripts/cinnabar_beach/build.py` (mountains, shores, dark water). Check in the emulator with `dev_scripts/emulator/`.
+## SUICUNE (plan settled 29 December; pictures wait for the owner's answer, nothing built)
+- **Location (owner):** a forest east of Viridian, by SURF across the pond on the city's east side (46-59, 18-22). That pond is closed at the map's edge today (column 59 is bank), so open it: 423 to 422, 431 to 430. Town Map square (5, 8) is free.
+- **No lock (owner):** no ROCK SMASH rocks. SURF is enough; SUICUNE may be fought early, "they gotta fight for it".
+- **Names:** SERENE WOODS (owner) for the forest; CRYSTALMERE (owner's suggestion, instead of CRYSTAL LAKE) for the lake.
+- **Mood (owner):** quiet, eerie, misty. **Scene (approved):** the mist thins, SUICUNE stands on the water, looks at you, then runs off across the surface: "It vanished toward the lake!"
+- **Boss (approved):** Lv 55, LUM BERRY, SURF, ICE BEAM, EXTREMESPEED, CALM MIND, and **mist shrouds it** (owner). Claude's reading: MIST stays up all battle, as for RAYQUAZA (`IsRayquazaBoss`), with a line when the battle starts. Told to him, not answered.
+- **Items (owner):** MYSTIC WATER and WATER STONE (no MIRACLE SEED).
+- **Wild POKeMON, SURF only (owner):** POLIWAG, POLIWHIRL, MISDREAVUS, SKIPLOOM, and MURKROW if there is room (there is: five slots). Suggested, not answered: POLIWAG 40% (30-33), POLIWHIRL 20% (34-37), MISDREAVUS 20% (34-37), SKIPLOOM 15% (33-36), MURKROW 5% (35-38). No long grass; rods share Viridian's table unless he says otherwise.
+- **CELEBI (owner):** this would be a great place for it later. He asked for a shrine if it looks good. It is drawn (original art, `shrine()` in the script) on the lake's north shore; only scenery until CELEBI's quest.
+- **Pictures:** [SERENE WOODS](serene_woods.png) ([mist](serene_woods_mist.png)), [CRYSTALMERE](crystalmere.png) ([mist](crystalmere_mist.png)), drawn by `dev_scripts/serene_woods/mockup.py`.
+- **For the build:** the woods need their own tileset: Viridian City's tiles first and unchanged, then Viridian Forest's trees, the shrine and two new water corners (`BL`, `BR`). The first eight columns must use General tiles only, and Viridian's house at (51-55, 24-28) must still draw right from the woods. Woods row y is Viridian's row y+6.
+- SUICUNE's sprite is on his sheet (project file 26795.png); facing down is cell (650, 1489).
+- Save space: variable 0x40B2, flags from 0x204.
+
+### MAGNET (owner, 29 December; built, not tested by him)
+- MAGNET is now also in SEASIDE CAVERN's back room, top right (18, 3), opposite the THUNDER STONE. Its old Power Plant ball (40, 22) is a PARALYZE HEAL. A save that already took the Power Plant's ball keeps that MAGNET and can find a second one.

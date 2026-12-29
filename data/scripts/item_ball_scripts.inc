@@ -289,8 +289,8 @@ PowerPlant_EventScript_ItemMaxPotion::
 	finditem ITEM_MAX_POTION
 	end
 
-PowerPlant_EventScript_ItemMagnet::
-	finditem ITEM_MAGNET
+PowerPlant_EventScript_ItemParalyzeHeal::
+	finditem ITEM_PARALYZE_HEAL
 	end
 
 PowerPlant_EventScript_ItemFullRestore::
@@ -707,6 +707,10 @@ DiglettsCave_B1F_EventScript_ItemSoftSand::
 
 ThunderCavern_EventScript_ItemThunderStone::
 	finditem ITEM_THUNDER_STONE
+	end
+
+ThunderCavern_EventScript_ItemMagnet::
+	finditem ITEM_MAGNET
 	end
 
 CinnabarVolcano_1F_EventScript_ItemFireStone::
