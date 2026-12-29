@@ -1,6 +1,20 @@
 # Elite Four rematch quest and title defences
 
-Status: **the owner's idea, 28 December 2026. Nothing is built or approved yet.** Claude's assessment is below; the open questions wait for his answers.
+Status: **the owner's idea, 28 December 2026. Nothing is in the game yet.** First the five visits and the door guard; then the League (teams, dialogue, challengers).
+
+## Owner's answers (28 December)
+- **Five challengers to start: rival, STEVEN, CLAIR, BRENDAN, MAY.** No OAK: he dislikes OAK as a battler in hacks. WALLACE and KAREN not for now.
+- What happens at the fifth defence, and same teams +10 or new teams at the end: discussed later, when making the League teams.
+- Levels look about right: first defences 66-72, challengers 72-75; final 76-82, challengers 82-85.
+- He supplied CLAIR's battle picture and asked for it to be fitted and combined with LANCE's, like BUTCH & CASSIDY.
+
+## Sprites
+- `dev_scripts/lance_clair/` holds CLAIR's picture and the shared LANCE & CLAIR one (64x64, 16 colours, made by `make_gfx.py`), sent to him for his opinion. **Not in the game yet.** Add to CREDITS.md when used (owner-supplied, artist unknown; LANCE is FireRed's).
+- BRAWLY's overworld sprite: Emerald's `gym_leaders/brawly.png` (three standing frames, no walking; its NPC colours make his hair grey, so recolour it to match his blue-haired battle picture).
+- GENGAR's overworld sprite: from the owner's Kanto sheet (Dragoon, TSR; `dev_scripts/cut_overworld_kanto.py`), which is not in the repository.
+
+## Waiting on him for the visits
+1. The sprites: good as they are? 2. The Kanto sheet, for GENGAR. 3. Teams for BRAWLY and LANCE & CLAIR (Claude suggested BRAWLY 64-66, LANCE & CLAIR 66-68, three each). 4. Who learns DRACO METEOR (Claude's proposal: every DRAGON-type that can use tutors, except AERODACTYL and SCEPTILE). 5. Whether Claude drafts the dialogue for him to edit.
 
 ## Owner's idea
 Finding all five people opens the League again (today: finishing CELIO's machine).
@@ -47,6 +61,3 @@ Finding all five people opens the League again (today: finishing CELIO's machine
 - Last level rise done in code (same teams, about +10) instead of a second set of teams.
 - Levels: first defence Elite Four 66-72, challengers 72-75; final Elite Four 76-82, challengers 82-85.
 - OAK's walk-in scene, which scolds the rival, only plays on the first League win.
-
-## Open questions
-1. Which challengers at first? 2. OAK on the fifth defence? 3. Same teams +10 at the end, or new teams? 4. Levels? 5. Can he find pictures for CLAIR (and KAREN)?
