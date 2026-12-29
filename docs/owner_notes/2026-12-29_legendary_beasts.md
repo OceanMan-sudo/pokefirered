@@ -61,3 +61,11 @@
 - **Finished for now** ("this is incredible", 29 December). The house stays empty as a place to come back to.
 - **Idea for later, undecided (owner):** a quest after ENTEI is defeated in which you stop the volcano from erupting, a nod to the eruption in Gold and Silver. Don't build it until he brings it up.
 - **Next: SUICUNE.** His first idea: a forest with water, maybe near Viridian. Ask for his plan, then mockups before building.
+
+## SUICUNE (next, in a new chat; nothing built or decided)
+- The owner's first idea: a forest with water, maybe near Viridian. Mockups before anything is built.
+- **Claude's suggestion, not answered:** a forest east of Viridian. The pond on Viridian's east side (46-59, 18-22) already runs off the map's right edge, so you could SURF across it into the forest; the Town Map square east of the city, (5, 8), is free.
+- **Questions put to him, all open:** the location; what blocks the way (ROCK SMASH rocks as before, CUT trees or a WATERFALL); the mood (misty, quiet, ending at a clear lake with SUICUNE on the water, or brighter); the scene (the mist parts and SUICUNE runs across the lake, leaving ripples); the name (MISTY WOODS or CRYSTAL LAKE suggested); MYSTIC WATER and MIRACLE SEED as the items.
+- Assume a Lv 55 boss with a LUM BERRY like the other two, but ask for level and moves. Its overworld sprite is on his sheet (project file 26795.png) at cell (650, 1425).
+- Save space: variable 0x40B2, flags from 0x203.
+- For map drawing, see `dev_scripts/cinnabar_beach/build.py` (mountains, shores, dark water). Check in the emulator with `dev_scripts/emulator/`.
