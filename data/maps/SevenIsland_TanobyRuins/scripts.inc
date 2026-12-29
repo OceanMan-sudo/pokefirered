@@ -2,7 +2,19 @@
 .equ LOCALID_BRAWLY, 3
 
 SevenIsland_TanobyRuins_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SevenIsland_TanobyRuins_OnTransition
 	.byte 0
+
+@ BRUNO and BRAWLY train on the island. Once BRAWLY is beaten and the player has left, they are on the grass by the water at
+@ the way in (owner, 28 December 2026). Their FLAG_TEMP_3 is only for the clones in SEVAULT CANYON, never set here
+SevenIsland_TanobyRuins_OnTransition::
+	call_if_defeated TRAINER_LEADER_BRAWLY, SevenIsland_TanobyRuins_EventScript_MoveToEntrance
+	end
+
+SevenIsland_TanobyRuins_EventScript_MoveToEntrance::
+	setobjectxyperm LOCALID_BRUNO, 65, 4
+	setobjectxyperm LOCALID_BRAWLY, 66, 4
+	return
 
 @ BRUNO and BRAWLY train on the sand (owner, 28 December 2026). Beating BRAWLY (his trainer flag) counts as finding BRUNO
 SevenIsland_TanobyRuins_EventScript_BrunoAndBrawly::
