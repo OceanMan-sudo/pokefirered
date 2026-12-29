@@ -1,6 +1,6 @@
 # HOENN SAFARI ZONE and every POKéMON in one playthrough
 
-**The HOENN SAFARI, the LATIAS contest and the LATIOS final challenge are built (28 December), checked in an emulator, waiting for the owner's test.** Next: the POKéMON a single save still can't get (table below).
+**The HOENN SAFARI, the LATIAS contest, the LATIOS final challenge and the SAFARI hi-score are built, tested by the owner and working (28 December: "everything works").** Still open: the POKéMON a single save can't get (table below).
 
 ## As built (28 December)
 - **Clerk:** with the RAINBOW PASS (`VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F` >= 5) he asks SAFARI ZONE, HOENN SAFARI or EXIT after you agree to play; no other condition (owner). Only the wild POKéMON change: same maps, item balls, ¥500, 30 balls and 600 steps.
@@ -33,7 +33,7 @@
 - The owner rewrote the clerk's first-time line and the nephew's opening; the rest is Claude's draft, which he approved, except the LATIOS lines (new, he hasn't commented yet).
 
 ### Owner's test, first round (28 December): works up to LATIAS knocked out; cry and DEXNAV liked
-Built from his notes, checked in an emulator, waiting for his test:
+Built from his notes; tested by him the same night, everything works:
 - **Nephew:** one matter per talk (SHINY CHARM, then the HOENN opening or prize on the next talk) and one "more POKéMON to catch" line for both challenges, no numbers, pointing at the left bookshelf.
 - **Hi-score:** right bookshelf (4-5, 1) shows the most caught in one game, normal or HOENN (`VAR_SAFARI_HI_SCORE`; `CountSafariCatch`, `src/safari_zone.c`). The WORKER by the right wall gives a shiny DRATINI, level 20, once (`FLAG_GOT_SAFARI_DRATINI`), before or after the Champion.
 - **Goal: 18 in one game (owner, 28 December)**, down from his first idea of 30: with 30 SAFARI BALLS and at most a 50% chance per ball, 30 is practically impossible. Simulated, playing well: 18 in about 1 game in 15 (best area of the normal SAFARI 1 in 13, HOENN West 1 in 6 or 7). One number to change: `SAFARI_GOAL` in the office's `scripts.pory` (and the debug option's 18).
