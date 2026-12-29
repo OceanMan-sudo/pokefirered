@@ -431,6 +431,8 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	release
 	end
 
+@ One matter per talk (owner, 29 December 2026): no POKeDEX rating, and no MEW, while the last starter is on the desk;
+@ no rating either from the OLD SEA MAP until he has been told about MEW.
 @ MEW (owner, 28 December 2026): with the first 150 caught, OAK gives the OLD SEA MAP to FARAWAY ISLAND.
 @ VAR_MEW_QUEST: 1 he gave it, 2 the VERMILION sailor saw it, 3 MEW caught, 4 he was told
 PalletTown_ProfessorOaksLab_EventScript_CheckMew::
@@ -453,11 +455,13 @@ PalletTown_ProfessorOaksLab_EventScript_CheckMew::
 
 PalletTown_ProfessorOaksLab_EventScript_NoRoomForOldSeaMap::
 	msgbox PalletTown_ProfessorOaksLab_Text_OakBagFullOldSeaMap
-	return
+	release
+	end
 
 PalletTown_ProfessorOaksLab_EventScript_RemindOldSeaMap::
 	msgbox PalletTown_ProfessorOaksLab_Text_OakInvestigatedOldSeaMap
-	return
+	release
+	end
 
 PalletTown_ProfessorOaksLab_EventScript_SeesMew::
 	goto_if_questlog EventScript_ReleaseEnd
@@ -490,7 +494,8 @@ PalletTown_ProfessorOaksLab_EventScript_RemindLastStarter::
 
 PalletTown_ProfessorOaksLab_EventScript_LastStarterStillWaiting::
 	msgbox PalletTown_ProfessorOaksLab_Text_OakLastStarterStillWaiting
-	return
+	release
+	end
 
 PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex::
 	msgbox PokedexRating_Text_ThankYouMadeDreamReality

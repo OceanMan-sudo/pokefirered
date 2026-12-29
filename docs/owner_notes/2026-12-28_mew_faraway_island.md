@@ -1,9 +1,11 @@
-# MEW at FARAWAY ISLAND (built 28 December 2026, waiting for the owner's test)
+# MEW at FARAWAY ISLAND (built 28 December 2026, tested by the owner 29 December)
+
+**The owner (29 December):** "spectacular", "genuinely incredible translation of faraway island into firered". His one change, OAK's order of talk (step 1), is in and played in an emulator.
 
 **The owner's idea:** MEW's place from Emerald, "with the same events playing out". OAK gives the ticket once he is shown the first 150 KANTO POKéMON (MEW not counted). His answers (28 December): Lv 30, Emerald's battle song, sails from VERMILION only, his own rewrite of OAK's and the sailor's lines (in the game word for word).
 
 ## How it goes
-1. **OAK** (Lab, after the Champion, first 150 caught): the owner's scene and the OLD SEA MAP. Until MEW is caught he asks about it before the usual rating.
+1. **OAK** (Lab, after the Champion, first 150 caught): the owner's scene and the OLD SEA MAP. One matter per talk (owner, 29 December): while the last starter is on the desk he only talks about that, and the quest can't start; from the map until he is told about MEW he only talks about the quest. No POKéDEX rating in either case (the PC and the pay phones still rate).
 2. **VERMILION sailor:** sees the map once; FARAWAY ISLAND is then in the ferry list, only there. The island's sailor goes back to VERMILION only.
 3. **The island:** Emerald's two maps, sign, clouds (they show only in the ponds, as in Emerald) and song. No FLY, TELEPORT, DIG, ESCAPE ROPE, bike or SURF.
 4. **MEW:** seen for a moment on entering, then hides in the long grass. It moves whenever the player steps, shakes the grass every 4th step and shows itself every 8th. Press A facing it. An ordinary battle, catchable, Lv 30: POUND, TRANSFORM, MEGA PUNCH, METRONOME.
