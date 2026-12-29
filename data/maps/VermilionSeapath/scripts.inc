@@ -22,11 +22,12 @@ VermilionSeapath_EventScript_BattleGirl::
 
 VermilionSeapath_EventScript_Sailor_Text_0:
 # 7 "data/maps/VermilionSeapath/scripts.pory"
-	.string "I've sailed through a hundred\n"
-	.string "storms, but I've never heard\l"
-	.string "thunder come from under the\l"
-	.string "ground before.\p"
-	.string "It's coming from that cave…$"
+	.string "I've sailed through more storms than\n"
+	.string "I can count.\p"
+	.string "But thunder rumbling inside a cave?\n"
+	.string "That's a first.\p"
+	.string "I'll take rough seas over whatever's\n"
+	.string "in there.$"
 
 VermilionSeapath_EventScript_Tuber_Text_0:
 # 12 "data/maps/VermilionSeapath/scripts.pory"

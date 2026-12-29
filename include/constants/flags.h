@@ -538,7 +538,7 @@
 #define FLAG_VISITED_CRYSTALMERE 0x204 // was FLAG_0x204: Town Map, set on entering (29 December 2026)
 #define FLAG_HIDE_SERENE_WOODS_WATER_STONE 0x205 // was FLAG_0x205 (29 December 2026)
 #define FLAG_HIDE_CRYSTALMERE_MYSTIC_WATER 0x206 // was FLAG_0x206 (29 December 2026)
-#define FLAG_0x207               0x207
+#define FLAG_HIDE_VERMILION_SEAPATH_CHERI_BERRY 0x207 // was FLAG_0x207 (29 December 2026)
 #define FLAG_0x208               0x208
 #define FLAG_0x209               0x209
 #define FLAG_0x20A               0x20A

@@ -728,3 +728,7 @@ SereneWoods_EventScript_ItemWaterStone::
 Crystalmere_EventScript_ItemMysticWater::
 	finditem ITEM_MYSTIC_WATER
 	end
+
+VermilionSeapath_EventScript_ItemCheriBerry::
+	finditem ITEM_CHERI_BERRY
+	end

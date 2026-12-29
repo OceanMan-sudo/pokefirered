@@ -735,6 +735,12 @@ VermilionCity_EventScript_BattleGirl::
 	end
 
 
+VermilionCity_EventScript_SeapathRocker::
+# 382 "data/maps/VermilionCity/scripts.pory"
+	msgbox VermilionCity_EventScript_SeapathRocker_Text_0, MSGBOX_NPC
+	end
+
+
 VermillionCity_FossilNerd_Text_0:
 # 341 "data/maps/VermilionCity/scripts.pory"
 	.string "The researchers in that lab up there\n"
@@ -773,3 +779,12 @@ VermilionCity_EventScript_BattleGirl_Text_0:
 	.string "very similar.\p"
 	.string "The only thing this place needs is a\n"
 	.string "life-sized GUNDAM!$"
+
+VermilionCity_EventScript_SeapathRocker_Text_0:
+# 382 "data/maps/VermilionCity/scripts.pory"
+	.string "The VERMILION SEAPATH leads to an\n"
+	.string "island with an old cave.\p"
+	.string "I've never been inside, but on some\n"
+	.string "nights, I can see bolts of\l"
+	.string "lightning bursting from the area!\p"
+	.string "I wonder what's in there?$"

@@ -13,7 +13,8 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x204 | `FLAG_VISITED_CRYSTALMERE` (was `FLAG_0x204`) | Town Map: set on entering (29 December) |
 | 0x205 | `FLAG_HIDE_SERENE_WOODS_WATER_STONE` (was `FLAG_0x205`) | SERENE WOODS item ball (29 December) |
 | 0x206 | `FLAG_HIDE_CRYSTALMERE_MYSTIC_WATER` (was `FLAG_0x206`) | CRYSTALMERE item ball (29 December) |
-| 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x207 to 0x22F are free too |
+| 0x207 | `FLAG_HIDE_VERMILION_SEAPATH_CHERI_BERRY` (was `FLAG_0x207`) | VERMILION SEAPATH item ball (29 December) |
+| 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x208 to 0x22F are free too |
 | 0x201 | `FLAG_HIDE_CINNABAR_VOLCANO_CHARCOAL` (was `FLAG_0x201`) | CINNABAR VOLCANO, second room's item ball (29 December) |
 | 0x202 | `FLAG_VISITED_CINNABAR_VOLCANO` (was `FLAG_0x202`) | Town Map: set on entering (29 December) |
 | 0x203 | `FLAG_HIDE_THUNDER_CAVERN_MAGNET` (was `FLAG_0x203`) | SEASIDE CAVERN, second item ball: MAGNET (29 December) |

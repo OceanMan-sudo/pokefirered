@@ -84,5 +84,12 @@
 - `dev_scripts/serene_woods/build.py` now writes only the tileset; with the word `maps` it also rewrites the maps, **which would lose his Porymap edits**. In Porymap, keep the step triggers (column 18) across the whole way to the second water.
 - Save space used: `VAR_SUICUNE` (0x40B2), flags 0x204 to 0x206. Next free: variable 0x40B3, flag 0x207.
 
+## Second round after his test (29 December, all in and checked in an emulator)
+- "Music sounds great in all areas" (owner): Eterna Forest, Burned Tower and the beasts' battle song stay.
+- **Running from RAIKOU, ENTEI or SUICUNE** (owner): it leaves with the same line as when it is let go, and comes back after the next Hall of Fame. It used to stay. (The three birds differ: run before they are worn down and they fly off, but are back on the next visit. Told to him, not answered.) Losing the battle still leaves the beast in place.
+- **Cinnabar's SWIMMER popped in** when coming back from the beach: solved with clones, not by moving the border. The beach shows a copy of her (Cinnabar's object 8), Cinnabar a copy of the beach's man in the water (the beach's object 10). If objects before them are ever removed, fix `target_local_id`.
+- **ZAPDOS, ARTICUNO and MOLTRES** have new overworld sprites from his Kanto sheet (project file `26794.png`), with all directions.
+- VERMILION SEAPATH: new lines for the SAILOR, a CHERI BERRY behind the mountain (14, 6). Vermilion's ROCKER (14, 10, placed by him) has the owner's line about the SEAPATH.
+
 ### MAGNET (owner, 29 December; built, not tested by him)
 - MAGNET is now also in SEASIDE CAVERN's back room, top right (18, 3), opposite the THUNDER STONE. Its old Power Plant ball (40, 22) is a PARALYZE HEAL. A save that already took the Power Plant's ball keeps that MAGNET and can find a second one.

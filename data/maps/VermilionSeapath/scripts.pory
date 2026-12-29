@@ -4,7 +4,7 @@
 mapscripts VermilionSeapath_MapScripts {}
 
 script VermilionSeapath_EventScript_Sailor {
-    msgbox(format("I've sailed through a hundred storms, but I've never heard thunder come from under the ground before.\pIt's coming from that cave…", 200), MSGBOX_NPC)
+    msgbox(format("I've sailed through more storms than I can count.\pBut thunder rumbling inside a cave? That's a first.\pI'll take rough seas over whatever's in there.", 200), MSGBOX_NPC)
     end
 }
 

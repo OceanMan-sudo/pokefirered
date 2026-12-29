@@ -48,23 +48,19 @@ script CinnabarVolcano_Crater_EventScript_Entei {
         release
         end
     }
-    if (flag(FLAG_BOSS_EXHAUSTED)) {
-        clearflag(FLAG_BOSS_EXHAUSTED)
-        setvar(VAR_ENTEI, 2)
-        playmoncry(SPECIES_ENTEI, CRY_MODE_NORMAL)
-        waitmoncry
-        copyvar(VAR_0x8004, VAR_LAST_TALKED)
-        playse(SE_M_FLAME_WHEEL2)
-        special(DoFireBurst)
-        delay(6) # gone behind the flames
-        removeobject(VAR_LAST_TALKED)
-        waitstate
-        msgbox(format("ENTEI vanished in a burst of flame!", 200))
-        closemessage
-        release
-        end
-    }
-    # The player ran: it stays
+    # Let go, or the player ran (owner, 29 December): it leaves and comes back after the next Hall of Fame
+    clearflag(FLAG_BOSS_EXHAUSTED)
+    setvar(VAR_ENTEI, 2)
+    playmoncry(SPECIES_ENTEI, CRY_MODE_NORMAL)
+    waitmoncry
+    copyvar(VAR_0x8004, VAR_LAST_TALKED)
+    playse(SE_M_FLAME_WHEEL2)
+    special(DoFireBurst)
+    delay(6) # gone behind the flames
+    removeobject(VAR_LAST_TALKED)
+    waitstate
+    msgbox(format("ENTEI vanished in a burst of flame!", 200))
+    closemessage
     release
     end
 }

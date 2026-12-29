@@ -377,3 +377,8 @@ script VermilionCity_EventScript_BattleGirl {
     msgbox(format("This town reminds me of a place called YOKOHAMA. The weather, the dock, the wide-open sea… It's all very similar.\pThe only thing this place needs is a life-sized GUNDAM!"), MSGBOX_NPC)
     end
 }
+
+script VermilionCity_EventScript_SeapathRocker {
+    msgbox(format("The VERMILION SEAPATH leads to an island with an old cave.\pI've never been inside, but on some nights, I can see bolts of lightning bursting from the area!\pI wonder what's in there?", 200), MSGBOX_NPC)
+    end
+}

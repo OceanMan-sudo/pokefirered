@@ -49,18 +49,14 @@ script ThunderCavern_EventScript_Raikou {
         release
         end
     }
-    if (flag(FLAG_BOSS_EXHAUSTED)) {
-        clearflag(FLAG_BOSS_EXHAUSTED)
-        setvar(VAR_RAIKOU, 2)
-        playmoncry(SPECIES_RAIKOU, CRY_MODE_NORMAL)
-        waitmoncry
-        msgbox(format("RAIKOU vanished in a flash of lightning!", 200))
-        closemessage
-        goto(EventScript_RemoveStaticMon)
-    }
-    # The player ran: it stays
-    release
-    end
+    # Let go, or the player ran (owner, 29 December): it leaves and comes back after the next Hall of Fame
+    clearflag(FLAG_BOSS_EXHAUSTED)
+    setvar(VAR_RAIKOU, 2)
+    playmoncry(SPECIES_RAIKOU, CRY_MODE_NORMAL)
+    waitmoncry
+    msgbox(format("RAIKOU vanished in a flash of lightning!", 200))
+    closemessage
+    goto(EventScript_RemoveStaticMon)
 }
 
 text ThunderCavern_Text_RaikouCry {

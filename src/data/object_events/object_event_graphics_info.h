@@ -2572,14 +2572,15 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lapras = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// ZAPDOS: cut from the Kanto overworld sheet by Dragoon (TSR) at cell (714, 1161)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Zapdos = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_BLUE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_ZAPDOS,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 512,
     .width = 32,
     .height = 32,
-    .paletteSlot = PALSLOT_NPC_1,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
     .shadowSize = SHADOW_SIZE_M,
     .inanimate = FALSE,
     .disableReflectionPaletteLoad = FALSE,
@@ -2591,14 +2592,15 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Zapdos = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// MOLTRES: cut from the Kanto overworld sheet by Dragoon (TSR) at cell (779, 1161)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Moltres = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_BLUE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_MOLTRES,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 512,
     .width = 32,
     .height = 32,
-    .paletteSlot = PALSLOT_NPC_1,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
     .shadowSize = SHADOW_SIZE_M,
     .inanimate = FALSE,
     .disableReflectionPaletteLoad = FALSE,
@@ -2610,14 +2612,15 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Moltres = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// ARTICUNO: cut from the Kanto overworld sheet by Dragoon (TSR) at cell (649, 1161)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Articuno = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_PINK,
+    .paletteTag = OBJ_EVENT_PAL_TAG_ARTICUNO,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 512,
     .width = 32,
     .height = 32,
-    .paletteSlot = PALSLOT_NPC_2,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
     .shadowSize = SHADOW_SIZE_M,
     .inanimate = FALSE,
     .disableReflectionPaletteLoad = FALSE,

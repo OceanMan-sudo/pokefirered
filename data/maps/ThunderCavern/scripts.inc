@@ -85,23 +85,6 @@ ThunderCavern_EventScript_Raikou::
 # 46 "data/maps/ThunderCavern/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_CAUGHT
 	goto_if_eq ThunderCavern_EventScript_Raikou_2
-# 52 "data/maps/ThunderCavern/scripts.pory"
-	goto_if_set FLAG_BOSS_EXHAUSTED, ThunderCavern_EventScript_Raikou_5
-ThunderCavern_EventScript_Raikou_4:
-# 62 "data/maps/ThunderCavern/scripts.pory"
-	release
-	end
-
-ThunderCavern_EventScript_Raikou_2:
-# 47 "data/maps/ThunderCavern/scripts.pory"
-	clearflag FLAG_BOSS_EXHAUSTED
-# 48 "data/maps/ThunderCavern/scripts.pory"
-	setvar VAR_RAIKOU, 3
-# 49 "data/maps/ThunderCavern/scripts.pory"
-	release
-	end
-
-ThunderCavern_EventScript_Raikou_5:
 # 53 "data/maps/ThunderCavern/scripts.pory"
 	clearflag FLAG_BOSS_EXHAUSTED
 # 54 "data/maps/ThunderCavern/scripts.pory"
@@ -116,7 +99,16 @@ ThunderCavern_EventScript_Raikou_5:
 	closemessage
 # 59 "data/maps/ThunderCavern/scripts.pory"
 	goto EventScript_RemoveStaticMon
-	goto ThunderCavern_EventScript_Raikou_4
+	return
+
+ThunderCavern_EventScript_Raikou_2:
+# 47 "data/maps/ThunderCavern/scripts.pory"
+	clearflag FLAG_BOSS_EXHAUSTED
+# 48 "data/maps/ThunderCavern/scripts.pory"
+	setvar VAR_RAIKOU, 3
+# 49 "data/maps/ThunderCavern/scripts.pory"
+	release
+	end
 
 
 ThunderCavern_EventScript_Raikou_Text_0:
@@ -125,5 +117,5 @@ ThunderCavern_EventScript_Raikou_Text_0:
 	.string "lightning!$"
 
 ThunderCavern_Text_RaikouCry::
-# 66 "data/maps/ThunderCavern/scripts.pory"
+# 62 "data/maps/ThunderCavern/scripts.pory"
 	.string "Grrrroooar!$"

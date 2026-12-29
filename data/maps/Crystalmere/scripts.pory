@@ -50,30 +50,26 @@ script Crystalmere_EventScript_Suicune {
         release
         end
     }
-    if (flag(FLAG_BOSS_EXHAUSTED)) {
-        clearflag(FLAG_BOSS_EXHAUSTED)
-        setvar(VAR_SUICUNE, 2)
-        playmoncry(SPECIES_SUICUNE, CRY_MODE_NORMAL)
-        waitmoncry
-        # It runs off over the water, away from the player
-        playse(SE_M_WATERFALL)
-        if (var(VAR_FACING) == DIR_NORTH) {
-            applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunUp)
-        } elif (var(VAR_FACING) == DIR_SOUTH) {
-            applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunDown)
-        } elif (var(VAR_FACING) == DIR_WEST) {
-            applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunLeft)
-        } else {
-            applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunRight)
-        }
-        waitmovement(0)
-        removeobject(VAR_LAST_TALKED)
-        msgbox(format("SUICUNE vanished into the mist!", 200))
-        closemessage
-        release
-        end
+    # Let go, or the player ran (owner, 29 December): it leaves and comes back after the next Hall of Fame
+    clearflag(FLAG_BOSS_EXHAUSTED)
+    setvar(VAR_SUICUNE, 2)
+    playmoncry(SPECIES_SUICUNE, CRY_MODE_NORMAL)
+    waitmoncry
+    # It runs off over the water, away from the player
+    playse(SE_M_WATERFALL)
+    if (var(VAR_FACING) == DIR_NORTH) {
+        applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunUp)
+    } elif (var(VAR_FACING) == DIR_SOUTH) {
+        applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunDown)
+    } elif (var(VAR_FACING) == DIR_WEST) {
+        applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunLeft)
+    } else {
+        applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunRight)
     }
-    # The player ran: it stays
+    waitmovement(0)
+    removeobject(VAR_LAST_TALKED)
+    msgbox(format("SUICUNE vanished into the mist!", 200))
+    closemessage
     release
     end
 }

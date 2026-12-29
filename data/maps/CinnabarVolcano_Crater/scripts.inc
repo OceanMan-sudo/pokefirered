@@ -85,22 +85,6 @@ CinnabarVolcano_Crater_EventScript_Entei::
 # 45 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_CAUGHT
 	goto_if_eq CinnabarVolcano_Crater_EventScript_Entei_2
-# 51 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	goto_if_set FLAG_BOSS_EXHAUSTED, CinnabarVolcano_Crater_EventScript_Entei_5
-# 68 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	release
-	end
-
-CinnabarVolcano_Crater_EventScript_Entei_2:
-# 46 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	clearflag FLAG_BOSS_EXHAUSTED
-# 47 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setvar VAR_ENTEI, 3
-# 48 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	release
-	end
-
-CinnabarVolcano_Crater_EventScript_Entei_5:
 # 52 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	clearflag FLAG_BOSS_EXHAUSTED
 # 53 "data/maps/CinnabarVolcano_Crater/scripts.pory"
@@ -129,11 +113,20 @@ CinnabarVolcano_Crater_EventScript_Entei_5:
 	release
 	end
 
+CinnabarVolcano_Crater_EventScript_Entei_2:
+# 46 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	clearflag FLAG_BOSS_EXHAUSTED
+# 47 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setvar VAR_ENTEI, 3
+# 48 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	release
+	end
+
 
 CinnabarVolcano_Crater_EventScript_Entei_Text_0:
 # 62 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "ENTEI vanished in a burst of flame!$"
 
 CinnabarVolcano_Crater_Text_EnteiCry::
-# 72 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 68 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "Gwoooooar!$"

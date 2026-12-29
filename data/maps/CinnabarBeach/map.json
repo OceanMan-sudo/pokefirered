@@ -188,6 +188,14 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "CinnabarBeach_EventScript_Vendor",
       "flag": "0"
+    },
+    {
+      "type": "clone",
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_LAND",
+      "x": 49,
+      "y": 18,
+      "target_local_id": 8,
+      "target_map": "MAP_CINNABAR_ISLAND"
     }
   ],
   "warp_events": [
