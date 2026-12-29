@@ -261,7 +261,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | **Cinnabar expansion** | Owner, 20 December: a beach with a volcano. Nothing designed yet |
 | **CELADON PARK** | Owner (named 8–9 December). The Celadon BEAUTY's what's-new menu gets a CELADON PARK entry when it exists. Nothing designed yet |
 | **Saffron Hoenn expansion** | Owner, 20 December: a Hoenn area reached from Saffron, including all the Hoenn legendaries. The Hoenn Safari idea (13 December) may belong here. Nothing designed yet |
-| **FARAWAY ISLAND (MEW)** | Owner, 25 December: do this when new areas start. Once the player has caught the original 150 (MEW not counted), OAK either gives a ticket to FARAWAY ISLAND or offers another way to meet MEW; which one is still open. FireRed has no FARAWAY ISLAND map (it's from Emerald), so it would be a new area. Settle first: one save can only get two of the three KANTO starters without trading, so 150 can't be reached alone yet |
+| **FARAWAY ISLAND (MEW)** | Owner, 25 December: do this when new areas start. Once the player has caught the original 150 (MEW not counted), OAK either gives a ticket to FARAWAY ISLAND or offers another way to meet MEW; which one is still open. FireRed has no FARAWAY ISLAND map (it's from Emerald), so it would be a new area. Settled 28 December: OAK gives a ticket, and 150 can be reached on one save since the rival gives the third KANTO starter ([notes](docs/owner_notes/2026-12-28_mew_faraway_island.md)) |
 | **Silph Co. rooftop** | Owner, 17 December: PIKACHU and JIGGLYPUFF to talk to, lots of SMASH BROS. references (the 11F worker already complains about the noise) |
 | **Battle Island and secret boss** | From the original roadmap. Waiting on ideas |
 
