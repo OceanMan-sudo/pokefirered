@@ -7,6 +7,7 @@ mapscripts Crystalmere_MapScripts {
         }
     }
     MAP_SCRIPT_ON_TRANSITION {
+        setescapewarp(MAP_VIRIDIAN_CITY, 52, 14) # DIG and ESCAPE ROPE
         setflag(FLAG_VISITED_CRYSTALMERE) # Town Map
         if (var(VAR_SUICUNE) <= 1) {
             clearflag(FLAG_TEMP_2)
@@ -55,7 +56,7 @@ script Crystalmere_EventScript_Suicune {
         playmoncry(SPECIES_SUICUNE, CRY_MODE_NORMAL)
         waitmoncry
         # It runs off over the water, away from the player
-        playse(SE_M_BUBBLE)
+        playse(SE_M_WATERFALL)
         if (var(VAR_FACING) == DIR_NORTH) {
             applymovement(VAR_LAST_TALKED, Crystalmere_Movement_RunUp)
         } elif (var(VAR_FACING) == DIR_SOUTH) {

@@ -374,6 +374,8 @@
 #define MUS_RSE_VS_WILD           364 // Emerald's wild battle song, which LATIAS and LATIOS have there: both when roaming
 #define MUS_RSE_VS_MEW            365 // Emerald's MEW battle song
 #define MUS_RSE_ABANDONED_SHIP    366 // Emerald's Abandoned Ship and FARAWAY ISLAND song: FARAWAY ISLAND
+#define MUS_C_VS_LEGEND_BEAST     367 // Emerald's unused GBA version of Crystal's battle with the beasts: RAIKOU, ENTEI, SUICUNE
+#define MUS_RSE_MT_PYRE_EXTERIOR  368 // Emerald's misty top of Mt. Pyre: SERENE WOODS and CRYSTALMERE
 
 #define MUS_NONE                    0xFFFF
 

@@ -26565,36 +26565,6 @@
         {
           "map": "MAP_CRYSTALMERE",
           "base_label": "sCrystalmere",
-          "water_mons": {
-            "encounter_rate": 2,
-            "mons": [
-              {
-                "min_level": 30,
-                "max_level": 33,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 34,
-                "max_level": 37,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 34,
-                "max_level": 37,
-                "species": "SPECIES_MISDREAVUS"
-              },
-              {
-                "min_level": 33,
-                "max_level": 36,
-                "species": "SPECIES_SKIPLOOM"
-              },
-              {
-                "min_level": 35,
-                "max_level": 38,
-                "species": "SPECIES_MURKROW"
-              }
-            ]
-          },
           "fishing_mons": {
             "encounter_rate": 10,
             "mons": [

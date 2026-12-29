@@ -71,27 +71,33 @@ def shrine():
     d.rectangle((14,0,17,4),fill=w[2],outline=o)
     for p in((6,13),(9,11),(21,9),(24,14),(12,15)): im.putpixel(p,r[3])
     return im
-big=Image.new('P',(32,48),0);big.paste(shrine(),(0,8));bp=big.load();SHRINE=len(sa)+640   # 685 to 690: two wide, three high
+big=Image.new('P',(48,48),0);big.paste(shrine(),(8,8));bp=big.load();SHRINE=len(sa)+640   # 685 to 693: three by three, so it can stand in the middle of the glade
 for my in range(3):
-    for mx in range(2):
+    for mx in range(3):
         up=[]
         for q in range(4):
             t=tuple(bp[mx*16+q%2*8+i,my*16+q//2*8+j] for j in range(8) for i in range(8))
             up.append(640+st.add(t)|10<<12 if any(t) else 0)
-        g=[[8,9],[16,17]][my%2][mx];sm+=gm[g*8:g*8+4]+up
+        g=[[16,17],[8,9]][my%2][mx%2];sm+=gm[g*8:g*8+4]+up
         sa.append(0)
 open(NEW+'palettes/10.pal','w',newline='').write('JASC-PAL\r\n0100\r\n16\r\n'+''.join('%d %d %d\r\n'%c for c in SHPAL+[(0,0,0)]*(16-len(SHPAL))))
 sa=[a|0x20000000 if a>>29==0 else a for a in sa]   # every tile under the sprites: the mist can't cover the layer above them
+# but the treetop (641) goes over the player, on palette 11, which MixFogIntoTreetops (src/field_weather_effects.c) turns misty
+sa[1]=0
+for q in range(4,8):
+    if sm[8+q]>>12==8: sm[8+q]=sm[8+q]&0xFFF|11<<12
+shutil.copy(NEW+'palettes/08.pal',NEW+'palettes/11.pal')
 st.save(NEW+'tiles.png');wr(NEW+'metatiles.bin','H',sm);wr(NEW+'metatile_attributes.bin','I',sa)
 
-# ---- the two maps ----
+# ---- the two maps (only with the word 'maps': the owner has edited them) ----
+import sys
 SEEN=defaultdict(Counter)
 for n in('VIRIDIAN_FOREST','THREE_ISLAND_BERRY_FOREST','SIX_ISLAND_PATTERN_BUSH'):
     for r in raw(n):
         for v in r: SEEN[v&1023][v&0xFC00]+=1
 def full(t):
     if t in(683,684,435,436): return t|1<<12
-    if SHRINE<=t<SHRINE+6: return t|1<<10
+    if SHRINE<=t<SHRINE+9: return t|1<<10
     if 656<=t<=658 or 664<=t<=666 or 672<=t<=677 or 648<=t<=650: return t|1<<10
     if t in(219,220,221): return t|1<<10
     return t|SEEN[t].most_common(1)[0][0]
@@ -128,7 +134,7 @@ P=3   # columns of trees added on the left since the picture, so the map's edge 
 W,H=51,46
 q=lambda l:[(a+P,b,c+P,d) for a,b,c,d in l];p2=lambda l:[(x+P,y) for x,y in l]
 ex={(12+k,40):680+k for k in range(3)};ex.update({(12+k,y):219+k for k in range(3) for y in range(41,H)})
-ex.update({(36+i,21+j):SHRINE+j*2+i for i in(0,1) for j in range(3)})
+ex.update({(36+i,21+j):SHRINE+j*3+i for i in range(3) for j in range(3)})
 WOODS=paint(W,H,q([(9,34,27,40),(21,22,27,40),(6,22,27,28),(12,20,18,30),(6,10,12,28),(6,10,39,16),(18,8,27,18),(33,0,39,16),(27,36,36,38),(33,26,36,38),(30,20,39,28),(9,40,12,H)]),
   rects(*q([(12,21,18,29),(18,9,27,17)])),
   p2([(13,37),(14,38),(18,36),(19,37),(25,37),(22,31),(23,30),(25,26),(20,24),(19,25),(7,25),(8,26),(10,20),(7,17),(8,16),(7,12),(15,13),(16,14),(29,13),(30,14),(36,12),(37,11),(34,6),(37,4),(31,22),(32,23),(36,22),(37,23),(31,25),(37,25)]),ex)
@@ -137,6 +143,7 @@ LAKE=paint(42,30,q([(6,6,30,24),(12,4,24,6),(15,24,21,30)]),rects(*q([(9,10,27,2
 foot,all_=walk(WOODS,(13,39),False),walk(WOODS,(13,39),True)
 assert (36,24) in foot and (36,1) not in foot and (36,1) in all_ and (9,20) not in foot,'SURF must be needed for the path, not for the shrine'
 assert not [c for c in all_ if c[0] in(0,W-1) or c[1]==0 and not 36<=c[0]<42]
+if 'maps' not in sys.argv: raise SystemExit('tileset written, maps left alone')
 save('SereneWoods',WOODS);save('Crystalmere',LAKE)
 
 # ---- Viridian City: the forest gap's tiles, then the land north of the pond ----

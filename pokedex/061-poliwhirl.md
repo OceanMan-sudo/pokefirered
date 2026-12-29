@@ -33,7 +33,6 @@
 | Cerulean Cave B1F | Super Rod | 20–30 | 40% |
 | Crystalmere | Good Rod | 18–21 | 60% |
 | Crystalmere | Super Rod | 25–30 | 40% |
-| Crystalmere | Surfing | 34–37 | 20% |
 | Pallet Town | Good Rod | 18–21 | 60% |
 | Pallet Town | Super Rod | 25–30 | 40% |
 | Pallet Town | Surfing | 30–34 | 20% |

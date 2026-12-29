@@ -1288,7 +1288,9 @@ bool8 IsMapTypeOutdoors(u8 mapType)
 bool8 Overworld_MapTypeAllowsTeleportAndFly(u8 mapType)
 {
     if (gMapHeader.regionMapSectionId == MAPSEC_SKY_PILLAR_2 // only the SEAGALLOP leaves SKY PILLAR (owner, 28 December 2026)
-     || gMapHeader.regionMapSectionId == MAPSEC_FARAWAY_ISLAND) // and FARAWAY ISLAND, as in Emerald
+     || gMapHeader.regionMapSectionId == MAPSEC_FARAWAY_ISLAND // and FARAWAY ISLAND, as in Emerald
+     || gMapHeader.regionMapSectionId == MAPSEC_SERENE_WOODS // deep in the misty forest (owner, 29 December 2026)
+     || gMapHeader.regionMapSectionId == MAPSEC_CRYSTALMERE)
         return FALSE;
     if (mapType == MAP_TYPE_ROUTE
         || mapType == MAP_TYPE_TOWN

@@ -28,6 +28,7 @@ void Drought_Main(void);
 void FogHorizontal_InitAll(void);
 void FogHorizontal_InitVars(void);
 void FogHorizontal_Main(void);
+void MixFogIntoTreetops(u16 *palettes);
 void FogDiagonal_InitAll(void);
 void FogDiagonal_InitVars(void);
 void FogDiagonal_Main(void);

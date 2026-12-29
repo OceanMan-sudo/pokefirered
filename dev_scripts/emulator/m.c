@@ -24,3 +24,8 @@ int m_call(uint32_t fn,uint32_t wlo,uint32_t whi,uint32_t*a,uint32_t*ret){struct
 uint32_t m_reg(int i){return ((struct ARMCore*)c->cpu)->gprs[i];}
 void m_step(int n){while(n--)c->step(c);}
 void m_reset(){c->reset(c);}
+#include <mgba/core/blip_buf.h>
+// Sound: runs n frames and writes stereo 32768 Hz samples to out; returns how many pairs
+void m_audio_on(){for(int i=0;i<2;i++){blip_clear(c->getAudioChannel(c,i));blip_set_rates(c->getAudioChannel(c,i),c->frequency(c),32768);}}
+int m_audio(int n,int keys,int16_t*out,int max){int t=0;c->setKeys(c,keys);while(n--){c->runFrame(c);int a=blip_samples_avail(c->getAudioChannel(c,0));if(t+a>max)a=max-t;
+ blip_read_samples(c->getAudioChannel(c,0),out+2*t,a,1);blip_read_samples(c->getAudioChannel(c,1),out+2*t+1,a,1);t+=a;}return t;}

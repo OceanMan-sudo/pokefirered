@@ -1,11 +1,12 @@
 # SERENE WOODS (owner, 29 December 2026): the misty path from Viridian's pond to CRYSTALMERE. Coming to the second water the
-# first time (steps on column 16), the mist thins: SUICUNE stands on the water, looks at the player, and runs off over it.
+# first time (steps on column 18), the mist thins: SUICUNE stands on the water, looks at the player, and runs off over it.
 # VAR_SUICUNE: 0 not seen, 1 it waits on the lake, 2 beaten and gone until the next Hall of Fame, 3 caught.
 # If the map is changed in Porymap, keep the step triggers across the whole way to the second water.
 const LOCALID_SUICUNE = 1
 
 mapscripts SereneWoods_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
+        setescapewarp(MAP_VIRIDIAN_CITY, 52, 14) # DIG and ESCAPE ROPE
         setflag(FLAG_TEMP_2)
     }
 }
@@ -30,7 +31,7 @@ script SereneWoods_EventScript_SuicuneAppears {
     playmoncry(SPECIES_SUICUNE, CRY_MODE_ENCOUNTER)
     waitmoncry
     delay(50)
-    playse(SE_M_BUBBLE)
+    playse(SE_M_WATERFALL)
     applymovement(LOCALID_SUICUNE, SereneWoods_Movement_SuicuneRun)
     waitmovement(0)
     removeobject(LOCALID_SUICUNE)
@@ -48,11 +49,11 @@ script SereneWoods_EventScript_SuicuneAppears {
 }
 
 movement SereneWoods_Movement_CameraToWater {
-    walk_right * 8
+    walk_right * 5
 }
 
 movement SereneWoods_Movement_CameraBack {
-    walk_fast_left * 8
+    walk_fast_left * 5
 }
 
 movement SereneWoods_Movement_SuicuneLook {

@@ -359,7 +359,8 @@ void StartLegendaryBattle(void)
     gMain.savedCallback = CB2_EndScriptedWildBattle;
     gBattleTypeFlags = BATTLE_TYPE_LEGENDARY | BATTLE_TYPE_LEGENDARY_FRLG;
     species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
-    if (FlagGet(FLAG_BOSS_BATTLE) && species != SPECIES_GROUDON && species != SPECIES_KYOGRE && species != SPECIES_RAYQUAZA) // boss battles (Power Plant ZAPDOS) use the Deoxys theme
+    if (FlagGet(FLAG_BOSS_BATTLE) && species != SPECIES_GROUDON && species != SPECIES_KYOGRE && species != SPECIES_RAYQUAZA
+     && species != SPECIES_RAIKOU && species != SPECIES_ENTEI && species != SPECIES_SUICUNE) // boss battles (Power Plant ZAPDOS) use the Deoxys theme
         species = SPECIES_DEOXYS;
     switch (species)
     {
@@ -380,6 +381,11 @@ void StartLegendaryBattle(void)
     case SPECIES_KYOGRE:
     case SPECIES_RAYQUAZA: // Emerald's RAYQUAZA song is the same one
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RSE_VS_KYOGRE_GROUDON);
+        break;
+    case SPECIES_RAIKOU: // Crystal's song for the beasts
+    case SPECIES_ENTEI:
+    case SPECIES_SUICUNE:
+        CreateBattleStartTask(B_TRANSITION_BLUR, MUS_C_VS_LEGEND_BEAST);
         break;
     case SPECIES_MEW: // FARAWAY ISLAND: Emerald's own song and transition
         CreateBattleStartTask(B_TRANSITION_GRID_SQUARES, MUS_RSE_VS_MEW);

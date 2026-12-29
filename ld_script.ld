@@ -1005,6 +1005,8 @@ SECTIONS {
         sound/songs/midi/mus_rse_vs_wild.o(.rodata);
         sound/songs/midi/mus_rse_vs_mew.o(.rodata);
         sound/songs/midi/mus_rse_abandoned_ship.o(.rodata);
+        sound/songs/midi/mus_c_vs_legend_beast.o(.rodata);
+        sound/songs/midi/mus_rse_mt_pyre_exterior.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 

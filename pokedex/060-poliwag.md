@@ -34,7 +34,6 @@
 | Cerulean Cave B1F | Good Rod | 5–15 | 60% |
 | Cerulean Cave B1F | Super Rod | 15–25 | 40% |
 | Crystalmere | Old Rod | 5–10 | 70% |
-| Crystalmere | Surfing | 30–33 | 40% |
 | Pallet Town | Old Rod | 5–10 | 70% |
 | Pallet Town | Surfing | 20–25 | 40% |
 | Route 12 | Grass | 22–26 | 20% |

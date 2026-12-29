@@ -68,12 +68,19 @@
 - **Viridian:** land at (48-57, 14-17), the gap at (52-53, 13), a sign (50, 15). The trees right of the HOUSE OF NUZLOCKE now reach the pond (owner); their tops use Green Path's own pieces. The OLD ROD FISHERMAN stood there, so he moved two squares left, (56, 23).
 - **Scene:** coming to the second water, the camera glides over it, the mist thins, SUICUNE looks round, cries, and runs off over the water leaving ripples ([in the game](serene_woods_scene_game.png)). "It vanished toward the lake!"
 - **Boss:** Lv 55, LUM BERRY, CALM MIND, SURF, EXTREMESPEED, ICE BEAM; MIST stays up the whole battle. ENTEI's rules otherwise (caught, let go, back after a Hall of Fame).
-- **Wild (SURF only, both maps):** POLIWAG 40% (30-33), POLIWHIRL 20% (34-37), MISDREAVUS 20% (34-37), SKIPLOOM 15% (33-36), MURKROW 5% (35-38); species his, levels and chances Claude's. Rods share Viridian's table.
-- **Items:** WATER STONE (woods, 10, 12), MYSTIC WATER (lake, 20, 6). He will move the item balls himself.
+- **Wild (SURF only, SERENE WOODS only; none on the lake, owner, so nothing interrupts SUICUNE; rods still work there):** POLIWAG 40% (30-33), POLIWHIRL 20% (34-37), MISDREAVUS 20% (34-37), SKIPLOOM 15% (33-36), MURKROW 5% (35-38); species his, levels and chances Claude's. Rods share Viridian's table.
+- **Items:** WATER STONE (woods, 10, 12), MYSTIC WATER (lake, 21, 5, moved by him).
 - **The shrine** (original art) is only scenery, kept for CELEBI later (owner's idea).
 - **Claude's choices, open to change:** the sign's and the shrine's lines; Viridian Forest's music in both; a thinner mist than the game's usual fog, to match the picture; day and night on ([night](serene_woods_night_game.png)); VIRIDIAN FOREST's picture on CRYSTALMERE's Town Map guide page; square (5, 8) on the Town Map; trees added at the edges so the map's border never shows.
 - **Checked in an emulator:** the entrance both ways, the scene by day and night, walking between the maps, SURF, the battle (MIST through seven turns, exhausted, let go, caught, the player fainting), its return after a Hall of Fame, the three item balls (MAGNET too), the Town Map, evening and night. Not played: a wild battle (the table was read from the built game), fishing, the debug menu entry.
-- **Never rerun** `dev_scripts/serene_woods/build.py` once he has edited the maps in Porymap. In Porymap, keep the step triggers (column 16) across the whole way to the second water.
+- **After his first look (29 December), all in and checked in an emulator:**
+  - The player now goes behind the treetops. They have a palette of their own that is mixed with the mist's colour (`MixFogIntoTreetops`), because the fog can't cover anything drawn over the player.
+  - The shrine stands in the middle of its glade. One tile to the right would only have put it off centre the other way, so it became three tiles wide with the picture in the middle.
+  - The scene starts two steps later (column 18), the camera moves 5 squares instead of 8, and the run's sound is WATERFALL's instead of BUBBLE's.
+  - No FLY or TELEPORT in either place; DIG and ESCAPE ROPE lead back to the land north of the pond. SEASIDE CAVERN and CINNABAR VOLCANO already had cave rules; VERMILION SEAPATH and CINNABAR BEACH are open beaches, so FLY stays. The original game allows FLY in VIRIDIAN FOREST, PATTERN BUSH and BERRY FOREST: told to him, not answered.
+  - **Music (Claude's pick, he hasn't heard it in the game yet):** Emerald's MT. PYRE exterior in the woods and at the lake. From LibertyTwins' pack he was offered PMD Dusk Forest for the woods and DPPt Lake Theme for the lake.
+  - **RAIKOU, ENTEI and SUICUNE's battle song:** Crystal's beast battle in the GBA version that lies unused in Emerald. He was also told that HGSS has a separate theme for each beast; he would send the MIDIs.
+- `dev_scripts/serene_woods/build.py` now writes only the tileset; with the word `maps` it also rewrites the maps, **which would lose his Porymap edits**. In Porymap, keep the step triggers (column 18) across the whole way to the second water.
 - Save space used: `VAR_SUICUNE` (0x40B2), flags 0x204 to 0x206. Next free: variable 0x40B3, flag 0x207.
 
 ### MAGNET (owner, 29 December; built, not tested by him)

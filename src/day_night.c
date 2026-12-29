@@ -10,6 +10,7 @@
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "field_weather.h"
+#include "field_weather_effects.h"
 #include "lamp_light.h"
 #include "overworld.h"
 #include "quest_log.h"
@@ -515,6 +516,8 @@ void DayNight_ApplyTint(void)
         }
     }
     LampLights_KeepColors();
+    if (gWeatherPtr->currWeather == WEATHER_FOG_HORIZONTAL)
+        MixFogIntoTreetops((u16 *)gPaletteDecompressionBuffer); // SERENE WOODS
     gFieldTintState = FIELD_TINT_READY;
 }
 
