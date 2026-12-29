@@ -170,7 +170,7 @@ CinnabarBeach_EventScript_Vendor_Text_0:
 # 61 "data/maps/CinnabarBeach/scripts.pory"
 	.string "Hot day, isn't it? With a volcano\n"
 	.string "next door, it always is!\p"
-	.string "Cold drinks, burn cures, and real\n"
+	.string "Cold drinks, juicy berries, and real\n"
 	.string "CASTELIACONES from UNOVA!$"
 
 CinnabarBeach_EventScript_VolcanoSign_Text_0:
