@@ -375,7 +375,9 @@
 #define MUS_RSE_VS_MEW            365 // Emerald's MEW battle song
 #define MUS_RSE_ABANDONED_SHIP    366 // Emerald's Abandoned Ship and FARAWAY ISLAND song: FARAWAY ISLAND
 #define MUS_C_VS_LEGEND_BEAST     367 // Emerald's unused GBA version of Crystal's battle with the beasts: RAIKOU, ENTEI, SUICUNE
-#define MUS_RSE_MT_PYRE_EXTERIOR  368 // Emerald's misty top of Mt. Pyre: SERENE WOODS and CRYSTALMERE
+#define MUS_RSE_MT_PYRE_EXTERIOR  368 // Emerald's misty top of Mt. Pyre: spare since 29 December (was SERENE WOODS)
+#define MUS_DP_ETERNA_FOREST      369 // SERENE WOODS and CRYSTALMERE (owner's pick)
+#define MUS_HG_BURNED_TOWER       370 // SEASIDE CAVERN and CINNABAR VOLCANO (owner's pick)
 
 #define MUS_NONE                    0xFFFF
 

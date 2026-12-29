@@ -9,7 +9,8 @@ sound/voice_groups.inc), drums go on the real drum kit, and the song is cut to t
 game can play. To change how a song sounds, edit its list below and run this again.
 
 A part is (source channels, instrument, volume, pan, options). Volume is 0-127, pan 0-127 (64 = middle).
-Options: up = semitones, top/low = keep only the highest/lowest note, after = leave out everything before this beat.
+Options: up = semitones, top/low = keep only the highest/lowest note, after = leave out everything before this beat,
+change = {beat: instrument} for a part that switches instrument on the way.
 KIT and HATS parts instead give {source channel: {source note: drum note}}; "*" means any other note.
 """
 import os
@@ -89,6 +90,29 @@ SONGS = {
         ([4], DIST_LOW, 40, 88, {}),
         ([5], SQUARE1, 58, 40, {'top': 1}),
         ('HATS', {3: GM_HATS}, 100, 64),
+    ]),
+    # Five sampled notes at once is the limit: the bass and the echoes are on Game Boy channels
+    'mus_dp_eterna_forest': ('DPPT_Eterna_Forest.mid', [
+        ([0], FLUTE, 92, 60, {'change': {104: STRINGS, 128: EP_HIGH, 143: FLUTE}}),
+        ([6], WAVE, 84, 64, {}),
+        ([2], EP_HIGH, 58, 44, {'top': 1, 'change': {152: HARP, 160: EP_HIGH}}),
+        ([3], EP_HIGH, 54, 64, {'change': {152: HARP, 160: EP_HIGH}}),
+        ([4], EP_HIGH, 54, 84, {'change': {144: STRINGS, 152: HARP, 160: EP_HIGH}}),
+        ([5], GLOCK, 42, 88, {'change': {120: EP_HIGH, 132: HARP, 177: GLOCK}}),
+        ([1], SQUARE1, 26, 96, {}),
+        ('KIT', {7: {36: KICK, 37: STICK}}, 58, 64),
+        ('HATS', {7: {42: CLOSED, 44: CLOSED}}, 52, 64),
+    ]),
+    'mus_hg_burned_tower': ('HGSS_Burned_Tower.mid', [
+        ([3], FLUTE, 104, 60, {'top': 1}),
+        ([2], FINGER_BASS, 92, 64, {}),
+        ([11], TIMPANI, 100, 64, {}),
+        ([1], STRINGS, 62, 56, {}),
+        ([0, 6], NYLON, 84, 72, {}),
+        ([8], HARP, 80, 88, {}),
+        ([4], SQUARE1, 28, 92, {'top': 1}),
+        ([7], WAVE, 34, 40, {'top': 1}),
+        ('KIT', {5: {'*': STICK}, 10: {'*': 45}}, 54, 64),
     ]),
 }
 
@@ -201,9 +225,14 @@ def build(name, source, parts):
                 n[3] += opt.get('up', 0)
             mybends = [(t, p) for t, c, p in bends if c in chans and t < end]
         assert mine, (name, part)
+        change = part[4].get('change', {}) if part[0] not in ('KIT', 'HATS') else {}
+        for beat, slot in change.items():
+            if beat * tpb not in (0, start) and beat * tpb < end:
+                ev.append((beat * tpb, 2, mido.Message('program_change', channel=ch, program=slot)))
         for t in (0, start):  # said again at the loop point, so the second time round matches the first
             if t == 0 or part[0] != 'HATS':
-                ev.append((t, 2, mido.Message('program_change', channel=ch, program=program)))
+                ev.append((t, 2, mido.Message('program_change', channel=ch,
+                                                  program=last_before(sorted((b * tpb, p) for b, p in change.items()), t, program))))
             ev.append((t, 2, mido.Message('control_change', channel=ch, control=7, value=volume)))
             ev.append((t, 2, mido.Message('control_change', channel=ch, control=10, value=pan)))
             if mybends:

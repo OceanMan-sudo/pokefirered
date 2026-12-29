@@ -893,3 +893,9 @@ $(MID_SUBDIR)/mus_c_vs_legend_beast.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_rse_mt_pyre_exterior.s: %.s: %.mid
 	$(MID) $< $@ -E -R$(STD_REVERB) -G208 -V080
+
+$(MID_SUBDIR)/mus_dp_eterna_forest.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V100
+
+$(MID_SUBDIR)/mus_hg_burned_tower.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V100

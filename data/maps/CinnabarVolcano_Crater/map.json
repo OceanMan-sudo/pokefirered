@@ -2,7 +2,7 @@
   "id": "MAP_CINNABAR_VOLCANO_CRATER",
   "name": "CinnabarVolcano_Crater",
   "layout": "LAYOUT_CINNABAR_VOLCANO_CRATER",
-  "music": "MUS_SEVII_CAVE",
+  "music": "MUS_HG_BURNED_TOWER",
   "region_map_section": "MAPSEC_CINNABAR_VOLCANO",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

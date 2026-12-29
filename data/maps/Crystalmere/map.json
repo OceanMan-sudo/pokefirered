@@ -2,7 +2,7 @@
   "id": "MAP_CRYSTALMERE",
   "name": "Crystalmere",
   "layout": "LAYOUT_CRYSTALMERE",
-  "music": "MUS_RSE_MT_PYRE_EXTERIOR",
+  "music": "MUS_DP_ETERNA_FOREST",
   "region_map_section": "MAPSEC_CRYSTALMERE",
   "requires_flash": false,
   "weather": "WEATHER_FOG_HORIZONTAL",
