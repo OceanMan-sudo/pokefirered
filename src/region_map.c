@@ -3389,9 +3389,6 @@ static u8 GetSelectedMapSection(u8 whichMap, u8 layer, s16 y, s16 x)
     switch (whichMap)
     {
     case REGIONMAP_KANTO:
-        // The VERMILION SEAPATH and SEASIDE CAVERN share a square, unmarked until the 8th badge opens the way
-        if (sRegionMapSections_Kanto[LAYER_MAP][y][x] == MAPSEC_VERMILION_SEAPATH && !FlagGet(FLAG_BADGE08_GET))
-            return MAPSEC_NONE;
         return sRegionMapSections_Kanto[layer][y][x];
     case REGIONMAP_SEVII123:
         return sRegionMapSections_Sevii123[layer][y][x];

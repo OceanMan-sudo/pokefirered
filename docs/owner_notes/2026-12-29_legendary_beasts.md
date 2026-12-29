@@ -20,8 +20,8 @@
 - Suggested by Claude, not settled: a climb to a crater for ENTEI, a misty forest off Viridian's eastern lake for SUICUNE.
 
 ## VERMILION SEAPATH (built and tested 29 December; the water was redone after his test)
-- He approved the picture, then asked for: a BATTLE GIRL who talks about training, the way opening with the **8th badge** (first the 7th, changed the same day; the sailor says lightning destroyed the rocks), no gap in the rocks at the join, and its own name sign.
-- 37x29 (three more columns west, three rows north and two south since the water rework). SAILOR (17, 17), TUBER (19, 18), BATTLE GIRL (10, 18). The Vermilion dock SAILOR has the lightning line from the 8th badge on, instead of the S.S. ANNE one. Lines are Claude's drafts.
+- He approved the picture, then asked for: a BATTLE GIRL who talks about training, no gap in the rocks at the join, and its own name sign.
+- 37x29 (three more columns west, three rows north and two south since the water rework). SAILOR (17, 17), TUBER (19, 18), BATTLE GIRL (10, 18). The Vermilion dock SAILOR keeps his original S.S. ANNE line. Lines are Claude's drafts.
 - **Water (owner, 29 December): dark and light water must look like the other sea routes.** Their rule: rocks stand in light water on both sides, and dark water lies further out in patches whose outer corners are the rounded tiles 464 (NW), 466 (NE), 480 (SW), 482 (SE), never against a rock. `dark_water` in the build script does it; use the same for ENTEI's and SUICUNE's water.
 - Claude's choices: Vermilion's water table (nearby places share one), the sea routes' music, ordinary day and night.
 - Checked in an emulator: closed before the badge (all four rows), open after it, the name sign, every line, night, the Town Map.
@@ -29,10 +29,11 @@
 ## SEASIDE CAVERN and RAIKOU (built and tested 29 December)
 - **Tested by the owner: "tested and works".** He is fixing some of the cave's tiles himself in Porymap: don't touch or rebuild its rooms.
 - His idea: a simple cave where RAIKOU appears and runs off deeper; an entrance room, then a second room that isn't just a hallway; NAVEL ROCK's tileset; a few wild POKeMON; a **boss battle** (Lv 50, raised to **55** the same day after his test) with CALM MIND, THUNDERBOLT, EXTREMESPEED and SHADOW BALL. He approved the picture and may make the rooms bigger himself in Porymap.
-- Open from the 8th badge, like the beach.
+- **The lock (owner, 29 December):** three ROCK SMASH rocks in front of the cave, like STRANGE CAVE; the beach itself is open to anyone with SURF. This replaced sea rocks that vanished with a badge, and the dock SAILOR's lightning line. HM06 comes from the Ember Spa, so in practice the cave opens after BLAINE (level cap 52).
 - The front room's scene (owner, 29 December): RAIKOU doesn't walk through the door; it vanishes in the last flash, then "It disappeared further into the cave!"
-- Wild (both rooms, not on RAIKOU's platform): GOLBAT 44-46 (40%), ELECTRODE 45-47 (30%), MAGNETON 45-47 (20%), RAICHU 47-48 (10%); four levels higher since the way opens with the 8th badge.
-- **Name and Town Map (owner, 29 December):** SEASIDE CAVERN (Claude had first called it THUNDER CAVERN; the files and constants still say `ThunderCavern`). The beach and cave have their own square one step west of VERMILION on the Town Map, showing VERMILION SEAPATH with SEASIDE CAVERN under it, from the 8th badge on; the cave's guide page (A) opens once RAIKOU has been seen.
+- Wild (both rooms, not on RAIKOU's platform): GOLBAT 44-46 (40%), ELECTRODE 45-47 (30%), MAGNETON 45-47 (20%), RAICHU 47-48 (10%).
+- **Name and Town Map (owner, 29 December):** SEASIDE CAVERN (Claude had first called it THUNDER CAVERN; the files and constants still say `ThunderCavern`). The beach and cave have their own square one step west of VERMILION on the Town Map, showing VERMILION SEAPATH with SEASIDE CAVERN under it; the cave's guide page (A) opens once RAIKOU has been seen.
 - Claude's choices: LUM BERRY, a RARE CANDY in the back room's top-left corner, no weather of its own.
 - Checked in an emulator: the scene, wild battles, the safe platform, the boss caught, let go, run from, its return after a Hall of Fame, the item, the exits and the Town Map.
 - **RAIKOU's overworld sprite** (29 December): from the owner's Johto sheet (project file `26795.png`), 32x32 with running frames. ENTEI and SUICUNE are on the same sheet, so use those for their areas.
+- Told the owner, not answered: RAIKOU (Lv 55) is now above the level cap of 52 that applies between BLAINE and GIOVANNI.

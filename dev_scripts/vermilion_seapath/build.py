@@ -87,7 +87,7 @@ def seapath():
 
 
 def vermilion():
-    """The city's own rocks at (1, 11) and (1, 13) go; VermilionCity_OnLoad puts them back before the 8th badge."""
+    """The city's own rocks at (1, 11) and (1, 13) go."""
     path = os.path.join(ROOT, "data/layouts/VermilionCity/map.bin")
     b = struct.unpack("<%dH" % (CITY_W * CITY_H), open(path, "rb").read())
     m = [list(b[y * CITY_W:(y + 1) * CITY_W]) for y in range(CITY_H)]

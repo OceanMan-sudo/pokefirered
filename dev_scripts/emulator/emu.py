@@ -54,7 +54,7 @@ def script(b,n=60):
     call('ScriptContext_SetupScript',SCRADDR); f(n)
 def givemon(sp,lv):
     s=K(sp) if isinstance(sp,str) else sp
-    script([0x79,s&255,s>>8,lv,0,0,0,0,0,0,0,0,0,0,0x02],20)
+    script([0x79,s&255,s>>8,lv]+[0]*11+[0x02],20)  # 11: one short and the script runs on into garbage
 def names():
     s2=r32(S['gSaveBlock2Ptr'])
     for i,c in enumerate([0xBB+ord(x)-65 for x in 'ASHLEYS']+[0xFF]): w8(s2+i,c)
