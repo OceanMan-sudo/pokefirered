@@ -98,6 +98,7 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_REPEL]          = {gItemIcon_Repel, gItemIconPalette_Repel},
     // ????????
     [ITEM_ACAI_BOWL]      = {gItemIcon_AcaiBowl, gItemIconPalette_AcaiBowl},
+    [ITEM_CASTELIACONE]   = {gItemIcon_Casteliacone, gItemIconPalette_Casteliacone},
     [ITEM_SMOOTHIE]       = {gItemIcon_Smoothie, gItemIconPalette_Smoothie},
     [ITEM_COLD_BREW]      = {gItemIcon_ColdBrew, gItemIconPalette_ColdBrew},
     [ITEM_FLAME_ORB]       = {gItemIcon_FlameOrb, gItemIconPalette_FlameOrb},
@@ -111,7 +112,6 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_WATER_STONE]    = {gItemIcon_WaterStone, gItemIconPalette_WaterStone},
     [ITEM_LEAF_STONE]     = {gItemIcon_LeafStone, gItemIconPalette_LeafStone},
     // ????????
-    [ITEM_063]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     [ITEM_064]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     [ITEM_065]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     [ITEM_066]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},

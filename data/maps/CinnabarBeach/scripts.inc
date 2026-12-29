@@ -86,7 +86,7 @@ CinnabarBeach_Items_Stall:
 # 70 "data/maps/CinnabarBeach/scripts.pory"
 	.2byte ITEM_FRESH_WATER
 # 71 "data/maps/CinnabarBeach/scripts.pory"
-	.2byte ITEM_LAVA_COOKIE
+	.2byte ITEM_CASTELIACONE
 # 72 "data/maps/CinnabarBeach/scripts.pory"
 	.2byte ITEM_RAWST_BERRY
 	.2byte ITEM_NONE
@@ -170,8 +170,8 @@ CinnabarBeach_EventScript_Vendor_Text_0:
 # 61 "data/maps/CinnabarBeach/scripts.pory"
 	.string "Hot day, isn't it? With a volcano\n"
 	.string "next door, it always is!\p"
-	.string "Cold drinks, warm cookies, and\n"
-	.string "something for burns!$"
+	.string "Cold drinks, burn cures, and real\n"
+	.string "CASTELIACONES from UNOVA!$"
 
 CinnabarBeach_EventScript_VolcanoSign_Text_0:
 # 76 "data/maps/CinnabarBeach/scripts.pory"

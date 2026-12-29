@@ -441,6 +441,7 @@ const u8 *const gItemEffectTable[] =
     [ITEM_ELIXIR - ITEM_POTION]        = sItemEffect_Elixir,
     [ITEM_MAX_ELIXIR - ITEM_POTION]    = sItemEffect_MaxElixir,
     [ITEM_LAVA_COOKIE - ITEM_POTION]   = sItemEffect_LavaCookie,
+    [ITEM_CASTELIACONE - ITEM_POTION]  = sItemEffect_LavaCookie,
     [ITEM_BLUE_FLUTE - ITEM_POTION]    = sItemEffect_BlueFlute,
     [ITEM_YELLOW_FLUTE - ITEM_POTION]  = sItemEffect_YellowFlute,
     [ITEM_RED_FLUTE - ITEM_POTION]     = sItemEffect_RedFlute,

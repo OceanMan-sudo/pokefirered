@@ -55,7 +55,7 @@
 - **Edges redone** after his screenshots, following Emerald's TERRA CAVE (rules at the top of `dev_scripts/cinnabar_volcano/build.py`): rounded pool corners one square in from the rim, ENTEI's island with rounded cliffs over lava (Emerald's cliffs made for water), brown ledges only against straight purple wall.
 - **Lava falls removed** (he didn't love them): plain MAGMA CAVERN lava.
 - **Wild POKeMON** in the first two rooms, his species and chances, levels by Claude (MT. EMBER's range): SLUGMA 30% (36-38), MAGMAR 20% (39-41), HOUNDOUR 20% (37-39), RHYHORN 20% (38-40), MAGCARGO 10% (41-43). None in the crater.
-- **Drink stall** with Two Island's awning (his idea): FRESH WATER, LAVA COOKIE, RAWST BERRY. Drawn by `dev_scripts/cinnabar_beach/stall.py`; the vendor's line is Claude's draft.
+- **Drink stall** with Two Island's awning (his idea): FRESH WATER, CASTELIACONE, RAWST BERRY, ¥200 each. The CASTELIACONE (UNOVA's ice cream, his idea in place of LAVA COOKIE) is a new item that cures any status problem. Drawn by `dev_scripts/cinnabar_beach/stall.py`; the vendor's line is Claude's draft.
 - Cinnabar's SWIMMER already hinted at the volcano; her last line is gone (you can get there now).
 - **CHARCOAL, MYSTIC WATER and MIRACLE SEED:** don't count the Game Corner as a source of any item (owner: it is a failsafe). Besides OAK's AIDE they are not to be had, so they are good items for new areas. CHARCOAL stays in the volcano; MYSTIC WATER and MIRACLE SEED suggested for SUICUNE's forest (not answered).
 - The house is still undecided.

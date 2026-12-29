@@ -58,7 +58,7 @@ script CinnabarBeach_EventScript_SwimmerMWater {
 script CinnabarBeach_EventScript_Vendor {
     lock
     faceplayer
-    message(format("Hot day, isn't it? With a volcano next door, it always is!\pCold drinks, warm cookies, and something for burns!", 200))
+    message(format("Hot day, isn't it? With a volcano next door, it always is!\pCold drinks, burn cures, and real CASTELIACONES from UNOVA!", 200))
     waitmessage
     pokemart(CinnabarBeach_Items_Stall)
     msgbox(Text_PleaseComeAgain)
@@ -68,7 +68,7 @@ script CinnabarBeach_EventScript_Vendor {
 
 mart CinnabarBeach_Items_Stall {
     ITEM_FRESH_WATER
-    ITEM_LAVA_COOKIE
+    ITEM_CASTELIACONE
     ITEM_RAWST_BERRY
 }
 
