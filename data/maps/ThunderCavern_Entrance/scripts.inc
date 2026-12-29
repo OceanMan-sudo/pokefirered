@@ -61,38 +61,40 @@ ThunderCavern_Entrance_EventScript_RaikouAppears::
 # 41 "data/maps/ThunderCavern_Entrance/scripts.pory"
 	call ThunderCavern_Entrance_EventScript_Lightning
 # 42 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	applymovement 1, ThunderCavern_Entrance_Movement_RaikouRun
+	delay 24
 # 43 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	waitmovement 0
+	applymovement 1, ThunderCavern_Entrance_Movement_RaikouRun
 # 44 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	removeobject 1
+	waitmovement 0
 # 45 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	waitse
+	removeobject 1
 # 46 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	delay 20
+	waitse
 # 47 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	msgbox ThunderCavern_Entrance_EventScript_RaikouAppears_Text_0
+	delay 20
 # 48 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	closemessage
+	msgbox ThunderCavern_Entrance_EventScript_RaikouAppears_Text_0
 # 49 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	closemessage
+# 50 "data/maps/ThunderCavern_Entrance/scripts.pory"
 	releaseall
 	end
 
 
-# 53 "data/maps/ThunderCavern_Entrance/scripts.pory"
-ThunderCavern_Entrance_Movement_RaikouHop:
 # 54 "data/maps/ThunderCavern_Entrance/scripts.pory"
+ThunderCavern_Entrance_Movement_RaikouHop:
+# 55 "data/maps/ThunderCavern_Entrance/scripts.pory"
 	jump_in_place_down
 	step_end
 
-# 57 "data/maps/ThunderCavern_Entrance/scripts.pory"
+# 58 "data/maps/ThunderCavern_Entrance/scripts.pory"
 ThunderCavern_Entrance_Movement_RaikouRun:
-# 58 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	slide_up
-# 58 "data/maps/ThunderCavern_Entrance/scripts.pory"
-	slide_up
+# 59 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	walk_fast_up
+# 59 "data/maps/ThunderCavern_Entrance/scripts.pory"
+	walk_fast_up
 	step_end
 
 ThunderCavern_Entrance_EventScript_RaikouAppears_Text_0:
-# 47 "data/maps/ThunderCavern_Entrance/scripts.pory"
+# 48 "data/maps/ThunderCavern_Entrance/scripts.pory"
 	.string "It bolted deeper into the cave!$"

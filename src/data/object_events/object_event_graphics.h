@@ -277,6 +277,7 @@ const u16 gObjectEventPal_Rayquaza[] = INCBIN_U16("graphics/object_events/palett
 const u16 gObjectEventPal_Brawly[] = INCBIN_U16("graphics/object_events/palettes/brawly.gbapal");
 const u16 gObjectEventPal_Gengar[] = INCBIN_U16("graphics/object_events/palettes/gengar.gbapal");
 const u16 gObjectEventPal_Registeel[] = INCBIN_U16("graphics/object_events/palettes/registeel.gbapal");
+const u16 gObjectEventPal_Raikou[] = INCBIN_U16("graphics/object_events/palettes/raikou.gbapal");
 const u16 gObjectEventPic_SSAnne[] = INCBIN_U16("graphics/object_events/pics/misc/ss_anne.4bpp");
 const u16 gObjectEventPic_SurfBlob[] = INCBIN_U16("graphics/object_events/pics/misc/surf_blob.4bpp");
 const u16 gObjectEventPic_Policeman[] = INCBIN_U16("graphics/object_events/pics/people/policeman.4bpp");

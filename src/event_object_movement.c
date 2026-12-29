@@ -518,6 +518,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_RAYQUAZA                       0x1145
 #define OBJ_EVENT_PAL_TAG_BRAWLY                         0x1146
 #define OBJ_EVENT_PAL_TAG_GENGAR                         0x1147
+#define OBJ_EVENT_PAL_TAG_RAIKOU                         0x1148
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -586,6 +587,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Regirock,                  OBJ_EVENT_PAL_TAG_REGIROCK},
     {gObjectEventPal_Roselia,                   OBJ_EVENT_PAL_TAG_ROSELIA},
     {gObjectEventPal_Registeel,                 OBJ_EVENT_PAL_TAG_REGISTEEL},
+    {gObjectEventPal_Raikou,                    OBJ_EVENT_PAL_TAG_RAIKOU},
     {gObjectEventPal_MayRuby,                 OBJ_EVENT_PAL_TAG_MAY_RUBY},
     {gObjectEventPal_Groudon,                 OBJ_EVENT_PAL_TAG_GROUDON},
     {gObjectEventPal_Kyogre,                  OBJ_EVENT_PAL_TAG_KYOGRE},
@@ -8254,6 +8256,7 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
      || objEvent->graphicsId == OBJ_EVENT_GFX_RAYQUAZA // SKY PILLAR, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_BRAWLY // TANOBY RUINS, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_GENGAR // VIRIDIAN GYM, same reason
+     || objEvent->graphicsId == OBJ_EVENT_GFX_RAIKOU // THUNDER CAVERN, same reason
      || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_REGISTEEL))
     {
         objEvent->hasReflection = 0;

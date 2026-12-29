@@ -39,6 +39,7 @@ script ThunderCavern_Entrance_EventScript_RaikouAppears {
     waitmoncry
     delay(30)
     call(ThunderCavern_Entrance_EventScript_Lightning)
+    delay(24) # the run shows as the flash clears
     applymovement(LOCALID_RAIKOU, ThunderCavern_Entrance_Movement_RaikouRun)
     waitmovement(0)
     removeobject(LOCALID_RAIKOU)
@@ -55,5 +56,5 @@ movement ThunderCavern_Entrance_Movement_RaikouHop {
 }
 
 movement ThunderCavern_Entrance_Movement_RaikouRun {
-    slide_up * 2
+    walk_fast_up * 2
 }

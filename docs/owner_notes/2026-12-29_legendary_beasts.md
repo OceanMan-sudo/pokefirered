@@ -31,4 +31,4 @@
 - Wild (both rooms, not on RAIKOU's platform): GOLBAT 40-42 (40%), ELECTRODE 41-43 (30%), MAGNETON 41-43 (20%), RAICHU 43-44 (10%).
 - Claude's choices: the name THUNDER CAVERN, LUM BERRY, a RARE CANDY in the back room's top-left corner, no weather of its own.
 - Checked in an emulator: the scene, wild battles, the safe platform, the boss caught, let go, run from, its return after a Hall of Fame, the item, the exits and the Town Map.
-- **Next: a RAIKOU overworld sprite of our own** (owner). FireRed's is 16x16 with a single pose. He has reference sprites in a "context folder" that the chat of 29 December couldn't see: ask him to attach them.
+- **RAIKOU's overworld sprite** (29 December): from the owner's Johto sheet (project file `26795.png`), 32x32 with running frames. ENTEI and SUICUNE are on the same sheet, so use those for their areas.
