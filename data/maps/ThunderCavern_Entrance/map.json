@@ -13,7 +13,7 @@
   "show_map_name": true,
   "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
-  "connections": null,
+  "connections": 0,
   "object_events": [
     {
       "type": "object",
@@ -147,5 +147,7 @@
       "script": "ThunderCavern_Entrance_EventScript_RaikouAppears"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+
+  ]
 }
