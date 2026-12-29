@@ -38,9 +38,9 @@
 - **RAIKOU's overworld sprite** (29 December): from the owner's Johto sheet (project file `26795.png`), 32x32 with running frames. ENTEI and SUICUNE are on the same sheet, so use those for their areas.
 - RAIKOU stays at Lv 55, above the level cap of 52 that applies between BLAINE and GIOVANNI ("55 is fine", owner, 29 December).
 
-## CINNABAR BEACH, CINNABAR VOLCANO and ENTEI (built 29 December, waiting for the owner's test)
+## CINNABAR BEACH, CINNABAR VOLCANO and ENTEI (built and played 29 December; second round waits for his look)
 - **His idea:** a nice beach west or south of Cinnabar (whichever suits the Town Map) with people relaxing and a house like Cinnabar's; a big MT. MOON-like volcano running off the left edge, closed by ROCK SMASH rocks; inside, a climb to the top with MAGMA CAVERN's tiles and flowing lava. West it is: Cinnabar is on the Town Map's bottom row.
-- **He approved the pictures** ([beach](cinnabar_beach.png), [volcano](volcano_inside.png)) and chose: the name CINNABAR VOLCANO; ENTEI faces down in its scene; Lv 55 boss with FLAMETHROWER, EXTREMESPEED, CRUNCH, CALM MIND and a LUM BERRY; FIRE STONE and CHARCOAL as the items; no wild POKeMON inside.
+- **He approved the pictures** ([beach](cinnabar_beach.png), [volcano](volcano_inside.png)) and chose: the name CINNABAR VOLCANO; ENTEI faces down in its scene; Lv 55 boss with FLAMETHROWER, EXTREMESPEED, CRUNCH, CALM MIND and a LUM BERRY; FIRE STONE and CHARCOAL as the items.
 - **The house is empty on purpose:** he wants to see the area before deciding who lives there. Its room is a copy of Cinnabar's left house (`CinnabarBeach_House`, own layout, free to edit in Porymap).
 - **ENTEI's scene:** on coming up the first stairs (the only way to the ladder) the ground shakes, the camera pans up, ENTEI appears in a burst of fire, roars, turns and leaps up the wall. "It leapt up toward the crater!"
 - **Claude's choices, open to change:** all the beach lines are drafts; Cinnabar's music and water table on the beach; MT. EMBER's cave music inside and its picture on the Town Map guide page; one loose rock moved out of the SURF passage since the picture.
@@ -49,3 +49,13 @@
 - Checked in an emulator: SURF from Cinnabar, the rocks, the house, both signs' map, the scene, the climb, both items, the boss caught, let go and run from, its return after a Hall of Fame, evening and night, the Town Map.
 - **Never rerun** `dev_scripts/cinnabar_beach/build.py` or `cinnabar_volcano/build.py` once he has edited the maps in Porymap.
 - Save space used: `VAR_ENTEI` (0x40B1), flags 0x200 to 0x202. SUICUNE: 0x40B2 and flag 0x203 on; its sprite is at cell (650, 1425).
+
+### After his first test (29 December)
+- ENTEI's scene is "jaw-dropping good"; he likes all the beach dialogue. He moved the beach people in Porymap and took some out; only the TUBER girl was an accident, so she is back.
+- **Edges redone** after his screenshots, following Emerald's TERRA CAVE (rules at the top of `dev_scripts/cinnabar_volcano/build.py`): rounded pool corners one square in from the rim, ENTEI's island with rounded cliffs over lava (Emerald's cliffs made for water), brown ledges only against straight purple wall.
+- **Lava falls removed** (he didn't love them): plain MAGMA CAVERN lava.
+- **Wild POKeMON** in the first two rooms, his species and chances, levels by Claude (MT. EMBER's range): SLUGMA 30% (36-38), MAGMAR 20% (39-41), HOUNDOUR 20% (37-39), RHYHORN 20% (38-40), MAGCARGO 10% (41-43). None in the crater.
+- **Drink stall** with Two Island's awning (his idea): FRESH WATER, LAVA COOKIE, RAWST BERRY. Drawn by `dev_scripts/cinnabar_beach/stall.py`; the vendor's line is Claude's draft.
+- Cinnabar's SWIMMER already hinted at the volcano; her last line is gone (you can get there now).
+- **CHARCOAL, MYSTIC WATER and MIRACLE SEED:** don't count the Game Corner as a source of any item (owner: it is a failsafe). Besides OAK's AIDE they are not to be had, so they are good items for new areas. CHARCOAL stays in the volcano; MYSTIC WATER and MIRACLE SEED suggested for SUICUNE's forest (not answered).
+- The house is still undecided.

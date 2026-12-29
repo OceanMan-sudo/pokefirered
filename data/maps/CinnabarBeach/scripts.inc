@@ -62,14 +62,43 @@ CinnabarBeach_EventScript_SwimmerMWater::
 	end
 
 
+CinnabarBeach_EventScript_Vendor::
+# 59 "data/maps/CinnabarBeach/scripts.pory"
+	lock
+# 60 "data/maps/CinnabarBeach/scripts.pory"
+	faceplayer
+# 61 "data/maps/CinnabarBeach/scripts.pory"
+	message CinnabarBeach_EventScript_Vendor_Text_0
+# 62 "data/maps/CinnabarBeach/scripts.pory"
+	waitmessage
+# 63 "data/maps/CinnabarBeach/scripts.pory"
+	pokemart CinnabarBeach_Items_Stall
+# 64 "data/maps/CinnabarBeach/scripts.pory"
+	msgbox Text_PleaseComeAgain
+# 65 "data/maps/CinnabarBeach/scripts.pory"
+	release
+	end
+
+
+	.align 2
+# 69 "data/maps/CinnabarBeach/scripts.pory"
+CinnabarBeach_Items_Stall:
+# 70 "data/maps/CinnabarBeach/scripts.pory"
+	.2byte ITEM_FRESH_WATER
+# 71 "data/maps/CinnabarBeach/scripts.pory"
+	.2byte ITEM_LAVA_COOKIE
+# 72 "data/maps/CinnabarBeach/scripts.pory"
+	.2byte ITEM_RAWST_BERRY
+	.2byte ITEM_NONE
+
 CinnabarBeach_EventScript_VolcanoSign::
-# 58 "data/maps/CinnabarBeach/scripts.pory"
+# 76 "data/maps/CinnabarBeach/scripts.pory"
 	msgbox CinnabarBeach_EventScript_VolcanoSign_Text_0, MSGBOX_SIGN
 	end
 
 
 CinnabarBeach_EventScript_BeachSign::
-# 63 "data/maps/CinnabarBeach/scripts.pory"
+# 81 "data/maps/CinnabarBeach/scripts.pory"
 	msgbox CinnabarBeach_EventScript_BeachSign_Text_0, MSGBOX_SIGN
 	end
 
@@ -137,12 +166,19 @@ CinnabarBeach_EventScript_SwimmerMWater_Text_0:
 	.string "I'm not lost. I'm floating with a\n"
 	.string "purpose.$"
 
+CinnabarBeach_EventScript_Vendor_Text_0:
+# 61 "data/maps/CinnabarBeach/scripts.pory"
+	.string "Hot day, isn't it? With a volcano\n"
+	.string "next door, it always is!\p"
+	.string "Cold drinks, warm cookies, and\n"
+	.string "something for burns!$"
+
 CinnabarBeach_EventScript_VolcanoSign_Text_0:
-# 58 "data/maps/CinnabarBeach/scripts.pory"
+# 76 "data/maps/CinnabarBeach/scripts.pory"
 	.string "CINNABAR VOLCANO\n"
 	.string "DANGER! Falling rocks and hot lava!$"
 
 CinnabarBeach_EventScript_BeachSign_Text_0:
-# 63 "data/maps/CinnabarBeach/scripts.pory"
+# 81 "data/maps/CinnabarBeach/scripts.pory"
 	.string "CINNABAR BEACH\n"
 	.string "The warmest sand in KANTO!$"

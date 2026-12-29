@@ -32,14 +32,14 @@
   ],
   "warp_events": [
     {
-      "x": 9,
+      "x": 5,
       "y": 16,
       "elevation": 3,
       "dest_map": "MAP_CINNABAR_VOLCANO_1F",
       "dest_warp_id": "2"
     },
     {
-      "x": 14,
+      "x": 17,
       "y": 2,
       "elevation": 3,
       "dest_map": "MAP_CINNABAR_VOLCANO_CRATER",

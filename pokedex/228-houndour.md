@@ -28,6 +28,8 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Cerulean City | Grass | 16 | 20% |
+| Cinnabar Volcano 1F | Grass | 37–39 | 20% |
+| Cinnabar Volcano 2F | Grass | 37–39 | 20% |
 | One Island Kindle Road | Grass | 37–39 | 15% |
 | Route 24 | Grass | 12–16 | 10% |
 | Route 25 | Grass | 13–16 | 20% |

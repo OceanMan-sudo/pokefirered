@@ -800,9 +800,7 @@ CinnabarIsland_EventScript_SwimmerF_Text_0:
 # 365 "data/maps/CinnabarIsland/scripts.pory"
 	.string "Have you seen the volcano nearby?\n"
 	.string "There's a lovely little beach at\l"
-	.string "its base!\p"
-	.string "I hope we'll be able to go swimming\n"
-	.string "there someday.$"
+	.string "its base!$"
 
 PsyduckTrainer_Text_0:
 # 370 "data/maps/CinnabarIsland/scripts.pory"

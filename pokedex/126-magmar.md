@@ -27,6 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Volcano 1F | Grass | 39–41 | 20% |
+| Cinnabar Volcano 2F | Grass | 39–41 | 20% |
 | Mt. Ember Exterior | Grass | 39–41 | 15% |
 | Pokémon Mansion B1F | Grass | 35 | 10% |
 

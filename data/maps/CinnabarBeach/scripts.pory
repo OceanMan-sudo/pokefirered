@@ -54,6 +54,24 @@ script CinnabarBeach_EventScript_SwimmerMWater {
     end
 }
 
+# The drink stall (owner, 29 December): Two Island's awning, drawn by dev_scripts/cinnabar_beach/stall.py
+script CinnabarBeach_EventScript_Vendor {
+    lock
+    faceplayer
+    message(format("Hot day, isn't it? With a volcano next door, it always is!\pCold drinks, warm cookies, and something for burns!", 200))
+    waitmessage
+    pokemart(CinnabarBeach_Items_Stall)
+    msgbox(Text_PleaseComeAgain)
+    release
+    end
+}
+
+mart CinnabarBeach_Items_Stall {
+    ITEM_FRESH_WATER
+    ITEM_LAVA_COOKIE
+    ITEM_RAWST_BERRY
+}
+
 script CinnabarBeach_EventScript_VolcanoSign {
     msgbox(format("CINNABAR VOLCANO\nDANGER! Falling rocks and hot lava!", 200), MSGBOX_SIGN)
     end

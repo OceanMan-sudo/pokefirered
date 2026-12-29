@@ -128,18 +128,6 @@ static const u16 *const sTilesetAnims_MagmaCavern_Lava[] = {
     sTilesetAnims_MagmaCavern_Lava_Frame3
 };
 
-// CINNABAR VOLCANO's lava falls: 8 frames of 4 tiles (dev_scripts/cinnabar_volcano/build.py)
-static const u16 sTilesetAnims_MagmaCavern_LavaFall[][4 * TILE_SIZE_4BPP / 2] = {
-    INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lavafall/0.4bpp"),
-    INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lavafall/1.4bpp"),
-    INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lavafall/2.4bpp"),
-    INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lavafall/3.4bpp"),
-    INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lavafall/4.4bpp"),
-    INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lavafall/5.4bpp"),
-    INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lavafall/6.4bpp"),
-    INCBIN_U16("data/tilesets/secondary/magma_cavern/anim/lavafall/7.4bpp"),
-};
-
 // Emerald's sea water
 static const u16 sTilesetAnims_MarineCavern_Water_Frame0[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/0.4bpp");
 static const u16 sTilesetAnims_MarineCavern_Water_Frame1[] = INCBIN_U16("data/tilesets/secondary/marine_cavern/anim/water/1.4bpp");
@@ -395,8 +383,6 @@ static void TilesetAnim_MagmaCavern(u16 timer)
 {
     if (timer % 16 == 1)
         AppendTilesetAnimToBuffer(sTilesetAnims_MagmaCavern_Lava[(timer / 16) % ARRAY_COUNT(sTilesetAnims_MagmaCavern_Lava)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(640)), 4 * TILE_SIZE_4BPP);
-    if (timer % 8 == 2)
-        AppendTilesetAnimToBuffer(sTilesetAnims_MagmaCavern_LavaFall[(timer / 8) % ARRAY_COUNT(sTilesetAnims_MagmaCavern_LavaFall)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(752)), 4 * TILE_SIZE_4BPP);
 }
 
 void InitTilesetAnim_MagmaCavern(void)

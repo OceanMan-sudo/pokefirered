@@ -27,6 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Volcano 1F | Grass | 38–40 | 20% |
+| Cinnabar Volcano 2F | Grass | 38–40 | 20% |
 | Rock Tunnel B1F | Grass | 17–21 | 15% |
 | Safari Zone Center | Grass | 28–30 | 20% |
 | Safari Zone North | Grass | 29–31 | 20% |

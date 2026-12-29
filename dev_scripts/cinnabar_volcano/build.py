@@ -1,11 +1,15 @@
 """CINNABAR VOLCANO (29 December 2026): ENTEI's three rooms, on MAGMA CAVERN's tileset (gTileset_MagmaCavern).
-Run once: python3 dev_scripts/cinnabar_volcano/build.py
+Run: python3 dev_scripts/cinnabar_volcano/build.py <pokeemerald folder>
 1. Adds to the END of that tileset (its first 112 tiles and 49 metatiles stay as dev_scripts/magma_cavern/build.py made
-   them; run that one first if it is ever run again): the lava falls (animated: anim/lavafall/0-7.png, tiles 752-755),
-   a mirrored wall corner, FireRed's ladder down (palette 12) and an exit mat.
-2. Writes the three rooms' map.bin and border.bin. Porymap edits to the rooms are lost if it is run again."""
-import struct,os,math
+   them; run that one first if it is ever run again): a mirrored wall corner, FireRed's ladder down (palette 12), an exit
+   mat, and Emerald's cliff edges over lava for the crater's island.
+2. Writes the three rooms' map.bin and border.bin. Porymap edits to the rooms are lost if it is run again.
+Edge rules, copied from Emerald's TERRA CAVE (owner, 29 December): a pool's rounded bottom corner sits one square IN from
+its side rim, whose own column ends in the floor's lip; an island's edges are land squares (rounded cliffs over lava), not
+the pool's rims; a brown ledge only meets a straight stretch of the purple wall."""
+import struct,os,sys
 from PIL import Image
+EM=os.path.abspath(sys.argv[1])+'/data/tilesets/secondary/cave/'
 os.chdir(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 P='data/tilesets/secondary/';T=P+'magma_cavern/'
 rd=lambda f:open(f,'rb').read()
@@ -22,21 +26,24 @@ def pal(f):
 u16=lambda b:list(struct.unpack('<%dH'%(len(b)//2),b))
 TS=tiles(T+'tiles.png')[:112]
 M=u16(rd(T+'metatiles.bin'))[:49*8];A=list(struct.unpack('<49I',rd(T+'metatile_attributes.bin')[:196]))
-# --- lava falls: 16x16, seamless, running down 2 pixels a frame; palette 8 is the lava's
-RAMP=[10,9,9,9,9,6,12,12,6,9,9,9,10,10,9,9]
-PH=[0,1,9,10,11,4,5,14,13,2,3,8,7,15,6,5]
-def frame(f): return [[RAMP[(y-2*f-PH[x])%16] if (x*5)%7!=3 else [9,9,10,9][((y-2*f)%16)//4] for x in range(16)] for y in range(16)]
-def cut(p): return [tuple(p[b+j][a+i] for j in range(8) for i in range(8)) for b in(0,8) for a in(0,8)]
-os.makedirs(T+'anim/lavafall',exist_ok=True)
-for f in range(8): save(T+'anim/lavafall/%d.png'%f,cut(frame(f)),2)
-FALL=640+len(TS);TS+=cut(frame(0));assert FALL==752
 new={}
 def meta(name,e,attr):
     new[name]=640+len(A);M.extend(e);A.append(attr)
-fall=[FALL+i|8<<12 for i in range(4)];COVER=1<<29
+COVER=1<<29
+for m in(664,672,685): A[m-640]|=1<<24     # floor squares can start wild battles (GROUDON's room has no wild table)
 old=lambda i:M[(i-640)*8:(i-640)*8+8]
-meta('fallL',fall+old(680)[4:],COVER);meta('fall',fall+[0]*4,COVER);meta('fallR',fall+old(681)[4:],COVER)
 k=[e^0x400 for e in old(656)];meta('corner',[k[i] for i in(1,0,3,2,5,4,7,6)],COVER)
+# --- Emerald's cliffs over water (603, 605, 611-613) and concave corners (540, 539), over lava; Emerald palette 6 is 7 here
+ET=tiles(EM+'tiles.png');EMT=u16(rd(EM+'metatiles.bin'));where={}
+def em(e):
+    i=(e&1023)-512
+    if e&1023==0: return 0
+    assert e>>12==6 and i>=0
+    if ET[i] not in where: where[ET[i]]=TS.index(ET[i]) if ET[i] in TS else len(TS);TS.append(ET[i]) if where[ET[i]]==len(TS) else None
+    return 640+where[ET[i]]|e&0xC00|7<<12
+for n,i in dict(w=603,e=605,sw=611,s=612,se=613,csw=540,cse=539).items():
+    k=EMT[(i-512)*8:(i-512)*8+8]
+    meta('isle_'+n,old(677)[:4]+[em(e) for e in k[4:]] if k[4] else [em(e) for e in k],COVER if k[4] else 0)
 # --- FireRed's ladder down (cave tileset 0x285): its pixels that differ from the plain floor
 C=P+'cave/';CT=tiles(C+'tiles.png');CM=u16(rd(C+'metatiles.bin'));CP=[pal(C+'palettes/%02d.pal'%i) for i in range(16)]
 PT=tiles('data/tilesets/primary/general/tiles.png')
@@ -57,7 +64,7 @@ for a,b in zip(rgb(645),rgb(641)):
 assert len(cols)<=14,len(cols)
 i=640+len(TS);TS+=lad
 meta('down',old(664)[:4]+[i+k|12<<12 for k in range(4)],0x61|COVER)
-meta('mat',old(664),0x65)
+meta('mat',old(664),0x65|1<<24)
 p12=pal(T+'palettes/12.pal')
 for n,c in enumerate(cols): p12[1+n]=c
 open(T+'palettes/12.pal','wb').write(b'JASC-PAL\r\n0100\r\n16\r\n'+b''.join(b'%d %d %d\r\n'%c for c in p12))
@@ -66,12 +73,17 @@ save(T+'tiles.png',TS,16)
 open(T+'metatiles.bin','wb').write(struct.pack('<%dH'%len(M),*M));open(T+'metatile_attributes.bin','wb').write(struct.pack('<%dI'%len(A),*A))
 
 # --- rooms. '#' rock wall, digits are the height of the floor
-def room(name,txt,lava,falls,stairs,**ex):
+def room(name,txt,lava,stairs,**ex):
     g=txt.strip().split('\n');W,H=len(g[0]),len(g);assert all(len(r)==W for r in g)
     at=lambda x,y:g[min(max(y,0),H-1)][min(max(x,0),W-1)]
     L={(x,y) for a,b,c,d in lava for x in range(a,c+1) for y in range(b,d+1)}
     for a,b,c,d in ex.get('land',[]): L-={(x,y) for x in range(a,c+1) for y in range(b,d+1)}
-    F=set(falls);m=[[0]*W for _ in range(H)];block=set()
+    isle={(x,y) for a,b,c,d in ex.get('isle',[]) for x in range(a,c+1) for y in range(b,d+1)};L-=isle;pool=L|isle;shift={}
+    # the rounded bottom corners move one square in
+    for x,y in sorted(L):
+        for s in(-1,1):
+            if (x+s,y) not in pool and (x,y+1) not in pool and (x,y-1) in pool and (x+s,y-1) not in pool: shift[x,y]=s
+    L-=set(shift);pool-=set(shift);m=[[0]*W for _ in range(H)];block=set()
     def edge(I,T):
         n,s,w,e=I(0,-1),I(0,1),I(-1,0),I(1,0)
         if not n: return T['nw'] if not w else T['ne'] if not e else T['n']
@@ -90,9 +102,19 @@ def room(name,txt,lava,falls,stairs,**ex):
             for k in range(int(c),0,-1):
                 q=edge(lambda i,j:at(x+i,y+j)=='#' or int(at(x+i,y+j))>=k,dict(n=668,nw=667,ne=669,s=661,sw=666,se=665,w=670,e=671,cnw=672,cne=672,csw=662,cse=659))
                 if q: t=q;block.add((x,y));break
-            if (x,y) in F: t=new['fallL'] if (x-1,y) not in F else new['fallR'] if (x+1,y) not in F else new['fall'];block.add((x,y))
-            elif (x,y) in L:
-                t=edge(lambda i,j:(x+i,y+j) in L or (x+i,y+j) in F,dict(n=674,nw=673,ne=675,s=679,sw=683,se=684,w=680,e=681,cnw=676,cne=678,csw=679,cse=679)) or (677 if (x*7+y*5)%3==0 else 679);block.add((x,y))
+            if (x,y) in L:
+                p=lambda i,j:(x+i,y+j) in pool
+                if (x-1,y) in shift: t=683
+                elif (x+1,y) in shift: t=684
+                elif (x,y+1) in shift: t=680 if shift[x,y+1]<0 else 681
+                else: t=edge(p,dict(n=674,nw=673,ne=675,s=679,sw=683,se=684,w=680,e=681,cnw=676,cne=678,csw=679,cse=679)) or (677 if (x*7+y*5)%3==0 else 679)
+                block.add((x,y))
+            elif (x,y) in isle:
+                I=lambda i,j:(x+i,y+j) not in L
+                q=edge(I,dict(n=685,nw=684,ne=683,s=new['isle_s'],sw=new['isle_sw'],se=new['isle_se'],w=new['isle_w'],e=new['isle_e'],cnw=664,cne=664,csw=new['isle_csw'],cse=new['isle_cse']))
+                if q:
+                    t=q
+                    if q!=685: block.add((x,y))
             elif (x,y-1) in L: t=685
         m[y][x]=t
     for x,y in stairs: m[y][x]=660;block.discard((x,y))
@@ -115,9 +137,9 @@ def room(name,txt,lava,falls,stairs,**ex):
 a=room("CinnabarVolcano_1F","""
 ####################
 ####################
-###2222222222222####
-###2222222222222####
-###2222222222222####
+###22222222222222###
+##2222222222222222##
+##2222222222222222##
 ##1111111111111111##
 ##1111111111111111##
 ##1111111111111111##
@@ -127,17 +149,16 @@ a=room("CinnabarVolcano_1F","""
 ##0000000000000000##
 ##0000000000000000##
 ##0000000000000000##
-##0000000000000000##
-#######00###########""",[(11,2,13,3),(11,5,13,7),(10,9,15,12)],[(x,y) for x in(11,12,13) for y in(4,8)],[(8,4),(4,8),(16,8)],up=[(4,2)],rocks=[(2,14),(9,6),(16,14),(3,10)],mat=[(7,15),(8,15)],start=(7,15),reach=[(4,2),(15,6),(8,3)])
+###00000000000000###
+#######00###########""",[(11,2,13,8),(10,9,15,12)],[(8,4),(4,8),(16,8)],up=[(4,2)],rocks=[(2,13),(9,6),(16,2),(16,13),(3,10)],mat=[(7,15),(8,15)],start=(7,15),reach=[(4,2),(15,6),(8,3)])
 assert (4,7) in a and not {(3,8),(5,8)}&a # the step trigger (4, 7) is the only way to the ladder
-
 room("CinnabarVolcano_2F","""
 ######################
 ######################
-##33333333333333######
-##333333333333333#####
-##3333333333333333####
-##22222222222222222###
+###3333333333333333###
+##333333333333333333##
+##333333333333333333##
+##222222222222222222##
 ##222222222222222222##
 ##222222222222222222##
 ##222222222222222222##
@@ -145,16 +166,16 @@ room("CinnabarVolcano_2F","""
 ##111111111111111111##
 ##111111111111111111##
 ##111111111111111111##
-###11111111111111111##
-####0000000000000000##
-####0000000000000000##
-####0000000000000000##
-####0000000000000000##
-######################""",[(6,2,9,3),(6,5,9,7),(6,6,14,7),(11,8,14,8),(11,10,14,12),(11,14,14,16)],[(x,4) for x in(6,7,8,9)]+[(x,13) for x in(11,12,13,14)]+[(x,9) for x in(11,12,13,14)],[(17,13),(17,9),(12,4),(5,13),(4,9)],up=[(14,2)],down=[(9,16)],rocks=[(2,5),(18,7),(8,11),(4,17),(19,17)],start=(9,16),reach=[(14,2),(3,7)])
+##111111111111111111##
+##000000000000000000##
+##000000000000000000##
+##000000000000000000##
+###0000000000000000###
+######################""",[(10,2,13,13),(8,14,15,16)],[(16,13),(18,9),(16,4),(5,13),(4,9)],up=[(17,2)],down=[(5,16)],rocks=[(2,5),(6,3),(15,7),(8,11),(2,15),(19,15)],start=(5,16),reach=[(17,2),(3,7)])
 room("CinnabarVolcano_Crater","""
 #######################
 #######################
-####0000000000000000###
+####000000000000000####
 ###00000000000000000###
 ##0000000000000000000##
 ##0000000000000000000##
@@ -168,4 +189,4 @@ room("CinnabarVolcano_Crater","""
 ####000000000000000####
 ######00000000000######
 ########0000000########
-#######################""",[(5,2,17,11),(4,3,18,11),(3,4,19,10)],[],[],land=[(8,5,14,9),(10,10,12,11)],rocks=[(2,8),(20,5),(6,13),(16,13)],down=[(11,14)],start=(11,14),reach=[(11,8)])
+#######################""",[(5,2,17,11),(4,3,18,10),(3,4,19,10)],[],isle=[(7,5,15,9),(9,10,13,11)],rocks=[(2,8),(20,5),(6,13),(16,13)],down=[(11,14)],start=(11,14),reach=[(11,8)])

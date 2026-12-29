@@ -27,6 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cinnabar Volcano 1F | Grass | 41–43 | 10% |
+| Cinnabar Volcano 2F | Grass | 41–43 | 10% |
 | Mt. Ember Exterior | Rock Smash | 40–42 | 10% |
 | Mt. Ember Summit Path 1F | Grass | 40–42 | 15% |
 | Mt. Ember Summit Path 2F | Grass | 40–42 | 15% |
