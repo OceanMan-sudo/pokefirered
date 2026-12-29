@@ -44,3 +44,10 @@
 - **What worked for RAIKOU:** a picture first, made from the game's own tiles; a small sea map on the town's tileset, then two small rooms; ROCK SMASH rocks as the lock (STRANGE CAVE's layout); the beast appears, vanishes in a flash and waits in the next room; boss rules as ZAPDOS, no weather; a flavour item; no wild POKeMON.
 - **Get right from the start:** the water rule above (`dark_water` in `dev_scripts/vermilion_seapath/build.py`); no gaps in the rocks at the join; its own name and Town Map square, with "visited" set on **entering** the cave; new map names last in `region_map_sections`; the sprite from the Johto sheet, cell (585, 1425).
 - Save space: `VAR_RAIKOU` (0x40B0) holds all of RAIKOU's stages in one variable; 0x40B1 is next.
+
+### The owner's idea and the first mockups (29 December, waiting for his answer; nothing built)
+- **His idea:** CINNABAR BEACH west or south of Cinnabar, whichever is easier for the Town Map: a nice beach with people relaxing and maybe a house like Cinnabar's. The volcano is a big mountain like MT. MOON's that runs off the left edge, its entrance blocked by ROCK SMASH rocks as at RAIKOU's cave. Inside, a climb to the top with MAGMA CAVERN's kind of tiles and flowing lava. Mockups before anything is built.
+- **West, not south:** Cinnabar is on the Town Map's bottom row, so there is no square below it; the one to the west is free.
+- **Pictures:** [beach](cinnabar_beach.png), [volcano](volcano_inside.png), drawn by `dev_scripts/cinnabar_beach_mockup/` from the game's tiles. Beach 44x34 on Cinnabar's tileset (joined with offset 4), two sea rocks on Cinnabar's west side removed, (0, 10) and (1, 12). Three rooms: foot (20x16), climb (22x19), crater (23x17).
+- New art needed: the lava falls and one mirrored wall corner (MAGMA CAVERN's tileset has neither).
+- **Claude's suggestions, not answered:** ENTEI appears by the first ladder, roars and leaps up the volcano, then waits in the crater; Lv 55 boss with the usual rules; the volcano's name; who lives in the house; the two items; no wild POKeMON, as for RAIKOU.
