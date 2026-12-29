@@ -116,7 +116,7 @@ if __name__=='__main__':
     for i in range(256):
         if bp[i%16,i//16]==bk: bp[i%16,i//16]=(0,0,0,0)
     ball=ball.crop((0,0,16,16))
-    # SERENE WOODS: Viridian's row y is row y-4 here; the way in is on rows 19-22 (Viridian 23-26)
+    # SERENE WOODS: Viridian's row y is row y+1 here; the way in is on rows 19-23 (Viridian 18-22)
     W,H=36,32
     wat=rects((15,9,21,27),(21,21,27,27))
     op=[(0,18,6,24),(3,12,15,24),(15,8,21,28),(21,10,33,28),(24,0,30,10)]
@@ -124,13 +124,19 @@ if __name__=='__main__':
     a=paint(W,H,0,op,wat,fl,{(2,19):3})
     if sui: put(a,sui,18*16,17*16)
     put(a,ball,31*16+8,27*16)
-    # Viridian's east side next to it, two rows of its trees taken out for the way in
+    # Viridian's east side next to it, with the pond's new bank
     L=[x for x in json.load(open(ROOT+'data/layouts/layouts.json'))['layouts'] if x.get('id')=='LAYOUT_VIRIDIAN_CITY'][0]
     b=open(ROOT+L['blockdata_filepath'],'rb').read();v=struct.unpack('<%dH'%(len(b)//2),b);v=[[t&1023 for t in v[y*60:y*60+60]] for y in range(40)]
-    v[25][58:],v[26][58:],v[27][58:]=[16,17],[8,9],[14,15]
-    CW=14;j=Image.new('RGB',((CW+W)*16,H*16));j.paste(a,(CW*16,0))
+    # the pond ends four columns short of the edge: SURF across, land on the bank, walk east into the woods
+    for y in range(18,23):
+        v[y][55]=423 if y==18 else 431
+        v[y][56:]=[8,9,8,9] if y%2==0 else [16,17,16,17]
+    v[22][56:]=[14,15,14,15]
+    for y in range(23,26): v[y][56:]=([28,29] if y%2==0 else [20,21])*2
+    v[25][56:58]=[36,37];v[23][55]=307
+    CW=18;j=Image.new('RGB',((CW+W)*16,H*16));j.paste(a,(CW*16,0))
     for y in range(H):
-        for x in range(CW): j.paste(draw(v[y+4][60-CW+x],True),(x*16,y*16))
+        for x in range(CW): j.paste(draw(v[y-1 if y else 1][60-CW+x],True),(x*16,y*16))
     d=ImageDraw.Draw(j)
     for y in range(0,H*16,12): d.line((CW*16,y,CW*16,y+5),fill=(224,48,48))
     # CRYSTALMERE: everything on one middle line (between columns 17 and 18)
