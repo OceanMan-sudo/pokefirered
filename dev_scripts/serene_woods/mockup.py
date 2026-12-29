@@ -1,7 +1,8 @@
 """Pictures of SERENE WOODS and CRYSTALMERE for the owner to approve (29 December 2026). Nothing in the game reads this.
 python3 dev_scripts/serene_woods/mockup.py <SUICUNE sheet or -> <output folder>
-Trees and grass are Viridian Forest's. Second round, after the owner's notes: no water at the maps' edges, forest trees
-everywhere, plain straight shores, the lake's entrance in the middle."""
+Trees and grass are Viridian Forest's. Fourth round (the owner's plan): SURF across Viridian's pond to a bit of land on its
+north side, a dark gap in the trees as on Six Island's Green Path (a warp), a winding path with two waters to cross, the
+shrine in a hidden glade, then CRYSTALMERE."""
 import sys,struct,os,json
 from PIL import Image,ImageDraw
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))+'/'
@@ -17,9 +18,11 @@ P,S=R+'primary/general/',R+'secondary/viridian_forest/';C=R+'secondary/viridian_
 PALS=[pal(P+'palettes/%02d.pal'%i) for i in range(7)]+[pal(S+'palettes/%02d.pal'%i) for i in range(7,13)]
 T,T2,M,M2=tl(P+'tiles.png'),tl(S+'tiles.png'),mt(P+'metatiles.bin'),mt(S+'metatiles.bin')
 CITY=(PALS[:7]+[pal(C+'palettes/%02d.pal'%i) for i in range(7,13)],tl(C+'tiles.png'),mt(C+'metatiles.bin'))
+I67=R+'secondary/sevii_islands_67/'
+ISLE=(PALS[:7]+[pal(I67+'palettes/%02d.pal'%i) for i in range(7,13)],tl(I67+'tiles.png'),mt(I67+'metatiles.bin'))
 cache={}
 def draw(mid,city=False):
-    if city: return draw2(mid,*CITY)
+    if city: return draw2(mid,*(ISLE if 768<=mid<788 else CITY))
     if mid in cache: return cache[mid]
     if mid in('BL','BR'):            # two new corner pieces: water with land at the lower left / lower right
         im=draw(430).copy();im.paste(draw(429 if mid=='BL' else 431).crop((0,13,5,16) if mid=='BL' else (11,13,16,16)),(0 if mid=='BL' else 11,13))
@@ -116,39 +119,35 @@ if __name__=='__main__':
     for i in range(256):
         if bp[i%16,i//16]==bk: bp[i%16,i//16]=(0,0,0,0)
     ball=ball.crop((0,0,16,16))
-    # SERENE WOODS: Viridian's row y is row y+1 here; the way in is on rows 19-23 (Viridian 18-22)
-    W,H=36,32
-    wat=rects((15,9,21,27),(21,21,27,27))
-    op=[(0,18,6,24),(3,12,15,24),(15,8,21,28),(21,10,33,28),(24,0,30,10)]
-    fl=[(5,14),(6,15),(12,14),(5,22),(12,21),(13,22),(23,13),(22,14),(31,12),(30,13),(31,23),(30,24),(25,5),(28,7),(23,18)]
-    a=paint(W,H,0,op,wat,fl,{(2,19):3})
-    if sui: put(a,sui,18*16,17*16)
-    put(a,ball,31*16+8,27*16)
-    # Viridian's east side next to it, with the pond's new bank
+    # Viridian's north-east: land north of the pond (48-57, 14-17), the gap in the trees at (52-53, 13)
     L=[x for x in json.load(open(ROOT+'data/layouts/layouts.json'))['layouts'] if x.get('id')=='LAYOUT_VIRIDIAN_CITY'][0]
     b=open(ROOT+L['blockdata_filepath'],'rb').read();v=struct.unpack('<%dH'%(len(b)//2),b);v=[[t&1023 for t in v[y*60:y*60+60]] for y in range(40)]
-    # the pond ends four columns short of the edge: SURF across, land on the bank, walk east into the woods
-    for y in range(18,23):
-        v[y][55]=423 if y==18 else 431
-        v[y][56:]=[8,9,8,9] if y%2==0 else [16,17,16,17]
-    v[22][56:]=[14,15,14,15]
-    for y in range(23,26): v[y][56:]=([28,29] if y%2==0 else [20,21])*2
-    v[25][56:58]=[36,37];v[23][55]=307
-    CW=18;j=Image.new('RGB',((CW+W)*16,H*16));j.paste(a,(CW*16,0))
-    for y in range(H):
-        for x in range(CW): j.paste(draw(v[y-1 if y else 1][60-CW+x],True),(x*16,y*16))
-    d=ImageDraw.Draw(j)
-    for y in range(0,H*16,12): d.line((CW*16,y,CW*16,y+5),fill=(224,48,48))
+    for x in range(48,58):
+        v[13][x]=[36,37][x%2]
+        for y in range(14,18): v[y][x]=[[8,9],[16,17]][y%2][x%2]
+    v[11][51:55]=[768,769,770,771];v[12][51:55]=[776,777,778,779];v[13][51:55]=[784,785,786,787];v[15][50]=3
+    X0,Y0,Y1=36,4,32;c=Image.new('RGB',((60-X0)*16,(Y1-Y0)*16))
+    for y in range(Y0,Y1):
+        for x in range(X0,60): c.paste(draw(v[y][x],True),((x-X0)*16,(y-Y0)*16))
+    # SERENE WOODS: in at the bottom left, out at the top right
+    W,H=42,44
+    wat=rects((12,21,18,29),(18,9,27,17))
+    op=[(9,34,27,40),(21,22,27,40),(6,22,27,28),(12,20,18,30),(6,10,12,28),(6,10,39,16),(18,8,27,18),(33,0,39,16),(27,36,36,38),(33,26,36,38),(30,20,39,28)]
+    ex={(9+k,40):680+k for k in range(3)};ex.update({(9+k,y):219+k for k in range(3) for y in range(41,44)})
+    op.append((9,40,12,44))
+    fl=[(13,37),(14,38),(18,36),(19,37),(25,37),(22,31),(23,30),(25,26),(20,24),(19,25),(7,25),(8,26),(10,20),(7,17),(8,16),(7,12),(15,13),(16,14),(29,13),(30,14),(36,12),(37,11),(34,6),(37,4),
+        (31,22),(32,23),(37,22),(36,23),(31,25),(37,25)]
+    a=paint(W,H,0,op,wat,fl,ex)
+    put(a,shrine(),34*16+8,24*16-4)
+    if sui: put(a,sui,22*16+8,14*16)
     # CRYSTALMERE: everything on one middle line (between columns 17 and 18)
     W2,H2=36,30
     wat2=rects((9,10,27,20),(11,9,25,21))
     op2=[(6,6,30,24),(12,4,24,6),(15,24,21,30)]
     fl2=[(x,y) for a,y in((14,6),(13,7),(7,11),(7,18),(8,19),(12,22),(16,25),(15,27)) for x in(a,35-a)]
     b=paint(W2,H2,0,op2,wat2,fl2)
-    put(b,shrine(),18*16,8*16-4)
     if sui: put(b,sui,18*16,15*16)
-    put(b,ball,28*16+8,9*16)
-    for n,i in(('serene_woods',j),('crystalmere',b)):
+    for n,i in(('viridian_entrance',c),('serene_woods',a),('crystalmere',b)):
         i.resize((i.width*2,i.height*2),0).save(out+n+'.png')
     f=fog(b);f.resize((f.width*2,f.height*2),0).save(out+'crystalmere_mist.png')
     f=fog(a);f.resize((f.width*2,f.height*2),0).save(out+'serene_woods_mist.png')
