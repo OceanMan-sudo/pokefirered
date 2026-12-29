@@ -39,11 +39,12 @@
 #define TUTOR_MOVE_IRON_HEAD       26
 #define TUTOR_MOVE_EARTH_POWER     27
 #define TUTOR_MOVE_SUPERPOWER      28
-#define TUTOR_MOVE_COUNT           29 // regular tutor move count (at most 32: tutor learnsets are 32-bit masks)
+#define TUTOR_MOVE_DRACO_METEOR    29
+#define TUTOR_MOVE_COUNT           30 // regular tutor move count (at most 32: tutor learnsets are 32-bit masks)
 
-#define TUTOR_MOVE_FRENZY_PLANT    29
-#define TUTOR_MOVE_BLAST_BURN      30
-#define TUTOR_MOVE_HYDRO_CANNON    31
+#define TUTOR_MOVE_FRENZY_PLANT    30
+#define TUTOR_MOVE_BLAST_BURN      31
+#define TUTOR_MOVE_HYDRO_CANNON    32
 
 #define FIELD_MOVE_FLASH        0
 #define FIELD_MOVE_CUT          1

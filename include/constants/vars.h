@@ -216,11 +216,11 @@
 #define VAR_HOENN_SAFARI_CHALLENGE 0x40A2 // was VAR_0x40A2: Safari nephew: 1 HOENN SAFARI challenge given, 2 LATIAS roams KANTO, 3 told him LATIAS is caught, 4 LATIOS roams KANTO, 5 told him LATIOS is caught, 6 got the SOUL DEW
 #define VAR_SAFARI_CATCHES         0x40A3 // was VAR_0x40A3: POKeMON caught in the current or last SAFARI game
 #define VAR_SAFARI_HI_SCORE        0x40A4 // was VAR_0x40A4: the most caught in one SAFARI game
-#define VAR_0x40A5                 0x40A5
-#define VAR_0x40A6                 0x40A6
-#define VAR_0x40A7                 0x40A7
-#define VAR_0x40A8                 0x40A8
-#define VAR_0x40A9                 0x40A9
+#define VAR_LORELEI_QUEST          0x40A5 // was VAR_0x40A5: LORELEI: 1 thanked the player after the ROCKET WAREHOUSE (found), 2 beaten at the League since
+#define VAR_AGATHA_QUEST           0x40A6 // was VAR_0x40A6: AGATHA: 1 talked to in the VIRIDIAN GYM (found)
+#define VAR_RIVAL_QUEST            0x40A7 // was VAR_0x40A7: rival in PALLET: 1 gave his starter (found)
+#define VAR_CLAIR_DRACO_METEOR     0x40A8 // was VAR_0x40A8: CLAIR: 1 taught DRACO METEOR; unlocks it at the Game Corner prize room
+#define VAR_LEAGUE_REOPENED        0x40A9 // was VAR_0x40A9: Indigo Plateau door guard: 1 said the ELITE FOUR are back
 
 #define VAR_QLBAK_TRAINER_REMATCHES 0x40AA // array of 4
 #define VAR_QLBAK_MAP_LAYOUT        0x40AE

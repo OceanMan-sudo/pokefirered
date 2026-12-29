@@ -66,3 +66,123 @@ Route12_NorthEntrance_2F_Text_ItsPokemonTower::
     .string "to show…\p"
     .string "It's POKéMON TOWER!$"
 
+Route12_NorthEntrance_2F_Text_ClairYouLost::
+    .string "CLAIR: You lost, LANCE! To a\n"
+    .string "child! Do you know what they're\l"
+    .string "saying back in BLACKTHORN?$"
+
+Route12_NorthEntrance_2F_Text_LanceBetterTrainer::
+    .string "LANCE: That I met a better\n"
+    .string "TRAINER, I'd hope.$"
+
+Route12_NorthEntrance_2F_Text_ClairOurClan::
+    .string "CLAIR: Our clan has raised dragons\n"
+    .string "for generations! We do not simply\l"
+    .string "lose!$"
+
+Route12_NorthEntrance_2F_Text_LanceHeart::
+    .string "LANCE: Our clan also teaches that a\n"
+    .string "dragon answers to the heart,\l"
+    .string "cousin. Not to the family name.$"
+
+Route12_NorthEntrance_2F_Text_ClairGrandfather::
+    .string "CLAIR: Don't you quote Grandfather\n"
+    .string "at me!$"
+
+Route12_NorthEntrance_2F_Text_LanceHello::
+    .string "LANCE: …And here is the CHAMPION\n"
+    .string "now. Hello, {PLAYER}.$"
+
+Route12_NorthEntrance_2F_Text_ClairWorthy::
+    .string "CLAIR: You? The one I gave that\n"
+    .string "DRAGON SCALE to?\p"
+    .string "I told you I'd battle you when you\n"
+    .string "were worthy of my attention. Fine!\l"
+    .string "You have it!$"
+
+Route12_NorthEntrance_2F_Text_LanceEasy::
+    .string "LANCE: Easy, CLAIR.$"
+
+Route12_NorthEntrance_2F_Text_ClairBeingEasy::
+    .string "CLAIR: I am being easy! Draw your\n"
+    .string "POKé BALLS!$"
+
+Route12_NorthEntrance_2F_Text_LanceForgiveHer::
+    .string "LANCE: Forgive her. Though I admit,\n"
+    .string "I'd like to see this myself.$"
+
+Route12_NorthEntrance_2F_Text_LanceAndClairIntro::
+    .string "Shall we show the CHAMPION what\n"
+    .string "two dragon masters can do?$"
+
+Route12_NorthEntrance_2F_Text_LanceNotEnough::
+    .string "LANCE: There are two of us,\n"
+    .string "{PLAYER}. Come back with at least\l"
+    .string "two POKéMON that can fight.$"
+
+Route12_NorthEntrance_2F_Text_LanceAndClairDefeat::
+    .string "CLAIR: No! Not both of us!$"
+
+Route12_NorthEntrance_2F_Text_ClairDontAccept::
+    .string "CLAIR: …I don't accept this.$"
+
+Route12_NorthEntrance_2F_Text_LanceClair::
+    .string "LANCE: CLAIR.$"
+
+Route12_NorthEntrance_2F_Text_ClairFine::
+    .string "CLAIR: …Fine. I accept it. You were\n"
+    .string "better. Today!$"
+
+Route12_NorthEntrance_2F_Text_LanceSecretTechnique::
+    .string "LANCE: You see? The sky didn't\n"
+    .string "fall.\p"
+    .string "You know, CLAIR, I think our\n"
+    .string "CHAMPION has proven worthy of\l"
+    .string "learning our clan's secret\l"
+    .string "technique.$"
+
+Route12_NorthEntrance_2F_Text_ClairDracoMeteor::
+    .string "CLAIR: Hmph… I suppose so.\p"
+    .string "Few TRAINERS have earned the\n"
+    .string "privilege of learning this move.\p"
+    .string "It's the most powerful technique\n"
+    .string "passed down through our clan.\p"
+    .string "It's called DRACO METEOR.\p"
+    .string "Bring me a DRAGON-type POKéMON,\n"
+    .string "and I'll teach it the move myself.\p"
+    .string "But don't think this means I've given\n"
+    .string "up on beating you!$"
+
+Route12_NorthEntrance_2F_Text_ClairTeach::
+    .string "CLAIR: Well? Shall I teach DRACO\n"
+    .string "METEOR to one of your dragons?$"
+
+Route12_NorthEntrance_2F_Text_ClairWhichDragon::
+    .string "CLAIR: Which dragon will it be?$"
+
+Route12_NorthEntrance_2F_Text_ClairTaught::
+    .string "CLAIR: It calls the stars down on\n"
+    .string "your opponent. Don't you dare\l"
+    .string "waste it.$"
+
+Route12_NorthEntrance_2F_Text_ClairDeclined::
+    .string "CLAIR: You're turning down DRACO\n"
+    .string "METEOR?! …I'll wait here until you\l"
+    .string "come to your senses.$"
+
+Route12_NorthEntrance_2F_Text_LanceGoodbye::
+    .string "LANCE: I'm glad we did this,\n"
+    .string "{PLAYER}. But this was a family\l"
+    .string "matter.$"
+
+Route12_NorthEntrance_2F_Text_LanceNextTime::
+    .string "LANCE: The next time we battle, it\n"
+    .string "will be at the LEAGUE. I'll be\l"
+    .string "testing whether you deserve to\l"
+    .string "stay CHAMPION.\p"
+    .string "I'm looking forward to it.$"
+
+Route12_NorthEntrance_2F_Text_ClairAfter::
+    .string "CLAIR: Don't think this makes us\n"
+    .string "even. One day I'll come for that\l"
+    .string "title of yours myself.$"

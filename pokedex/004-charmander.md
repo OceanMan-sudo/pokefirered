@@ -27,6 +27,7 @@
 ## Where to find it (FireRed)
 
 - Gift: Oak's Lab, level 5: your starter choice, or the last one on his desk after the Champion with 60 or more species caught, if you chose Squirtle
+- Gift: Pallet Town, the rival outside his house, level 5 (after the Champion and his Six Island scene, if your first Pokémon was Bulbasaur)
 
 ## Level-up moves
 

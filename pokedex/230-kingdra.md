@@ -76,6 +76,7 @@ Not found in the wild in FireRed. Evolve Seadra.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Draco Meteor | Dragon | Special | 140 | 90 | Route 12 north gatehouse 2F, CLAIR (once, after beating LANCE & CLAIR); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -86,4 +87,4 @@ See the first stage of its family.
 - **Abilities:** Swift Swim → Swift Swim or Sniper
 - **Level-up moves:** rebuilt; added Draco Meteor, Focus Energy, Bubblebeam, Dragonbreath, Dragon Pulse
 - **TMs and HMs:** removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind, Iron Head
+- **Tutor moves:** added Draco Meteor, Icy Wind, Iron Head

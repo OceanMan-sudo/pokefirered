@@ -10,6 +10,7 @@ PalletTown_MapScripts::
 	.byte 0
 
 PalletTown_OnTransition::
+	call PalletTown_EventScript_CheckRival
 	setworldmapflag FLAG_WORLD_MAP_PALLET_TOWN
 	call_if_set FLAG_PALLET_LADY_NOT_BLOCKING_SIGN, PalletTown_EventScript_TryReadySignLady
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 0, PalletTown_EventScript_SetSignLadyPos
@@ -523,3 +524,104 @@ script PalletTown_EventScript_NostalgicBoy {
     release
     end
 }
+
+raw `
+@ The rival outside his house (owner, 28 December 2026): there once he has said on SIX ISLAND that he is going home. If the
+@ player never saw that but CELIO's machine works, he is here anyway and the SIX ISLAND scene no longer plays.
+@ FLAG_TEMP_3 is cleared on every map load.
+PalletTown_EventScript_CheckRival::
+	setflag FLAG_TEMP_3
+	goto_if_unset FLAG_SYS_GAME_CLEAR, EventScript_Return
+	goto_if_eq VAR_MAP_SCENE_SIX_ISLAND_POKEMON_CENTER_1F, 1, PalletTown_EventScript_ShowRival
+	goto_if_unset FLAG_SYS_CAN_LINK_WITH_RS, EventScript_Return
+	setvar VAR_MAP_SCENE_SIX_ISLAND_POKEMON_CENTER_1F, 1
+PalletTown_EventScript_ShowRival:
+	clearflag FLAG_TEMP_3
+	return
+
+@ He gives his own starter, the one strong against the player's. FLAG_TEMP_4 = turned it down on this visit
+PalletTown_EventScript_Rival::
+	lock
+	faceplayer
+	goto_if_eq VAR_RIVAL_QUEST, 1, PalletTown_EventScript_RivalAfter
+	@ VAR_STARTER_MON: 0 BULBASAUR, 1 SQUIRTLE, 2 CHARMANDER. VAR_TEMP_1 = species (EventScript_TransferredToPC names it)
+	setvar VAR_TEMP_1, SPECIES_CHARMANDER
+	setvar VAR_TEMP_4, SPECIES_BULBASAUR
+	call_if_eq VAR_STARTER_MON, 1, PalletTown_EventScript_RivalHasBulbasaur
+	call_if_eq VAR_STARTER_MON, 2, PalletTown_EventScript_RivalHasSquirtle
+	bufferspeciesname STR_VAR_1, VAR_TEMP_4
+	bufferspeciesname STR_VAR_2, VAR_TEMP_1
+	goto_if_set FLAG_TEMP_4, PalletTown_EventScript_RivalOffer
+	msgbox PalletTown_Text_RivalWellWell
+	playse SE_SELECT
+PalletTown_EventScript_RivalOffer:
+	msgbox PalletTown_Text_RivalOffer
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox PalletTown_Text_RivalTakeStarter, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_RivalDeclined
+	givemon VAR_TEMP_1, 5
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, PalletTown_EventScript_RivalStarterParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, PalletTown_EventScript_RivalStarterPC
+	msgbox Text_NoMoreRoomForPokemon
+	goto PalletTown_EventScript_RivalDeclined
+	end
+
+PalletTown_EventScript_RivalHasBulbasaur::
+	setvar VAR_TEMP_1, SPECIES_BULBASAUR
+	setvar VAR_TEMP_4, SPECIES_SQUIRTLE
+	return
+
+PalletTown_EventScript_RivalHasSquirtle::
+	setvar VAR_TEMP_1, SPECIES_SQUIRTLE
+	setvar VAR_TEMP_4, SPECIES_CHARMANDER
+	return
+
+PalletTown_EventScript_RivalDeclined::
+	setflag FLAG_TEMP_4
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox PalletTown_Text_RivalDeclined
+	release
+	end
+
+PalletTown_EventScript_RivalStarterParty::
+	call PalletTown_EventScript_RivalStarterObtained
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_RivalRaiseItRight
+	getpartysize
+	subvar VAR_RESULT, 1
+	copyvar VAR_0x8004, VAR_RESULT
+	call EventScript_ChangePokemonNickname
+	goto PalletTown_EventScript_RivalRaiseItRight
+	end
+
+PalletTown_EventScript_RivalStarterPC::
+	call PalletTown_EventScript_RivalStarterObtained
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_RivalStarterSentToPC
+	call EventScript_NameReceivedBoxMon
+PalletTown_EventScript_RivalStarterSentToPC:
+	call EventScript_TransferredToPC
+	goto PalletTown_EventScript_RivalRaiseItRight
+	end
+
+PalletTown_EventScript_RivalStarterObtained::
+	setvar VAR_RIVAL_QUEST, 1
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	playfanfare MUS_LEVEL_UP
+	message Text_PlayerObtainedTheMon
+	waitmessage
+	waitfanfare
+	return
+
+PalletTown_EventScript_RivalRaiseItRight::
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox PalletTown_Text_RivalRaiseItRight
+	release
+	end
+
+PalletTown_EventScript_RivalAfter::
+	msgbox PalletTown_Text_RivalAfter
+	release
+	end
+`

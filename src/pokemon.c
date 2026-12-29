@@ -6227,6 +6227,8 @@ static u16 GetBattleBGM(void)
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_ELITE_FOUR:
         case TRAINER_CLASS_GRANDMASTER:
+        case TRAINER_CLASS_RS_LEADER:  // BRAWLY
+        case TRAINER_CLASS_DRAGON_DUO: // LANCE & CLAIR
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_TEAM_ROCKET:
         case TRAINER_CLASS_ROCKET_DUO:    // JESSIE & JAMES

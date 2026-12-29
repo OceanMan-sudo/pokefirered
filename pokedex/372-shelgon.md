@@ -83,6 +83,7 @@ Not found in the wild in FireRed. Evolve Bagon.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Draco Meteor | Dragon | Special | 140 | 90 | Route 12 north gatehouse 2F, CLAIR (once, after beating LANCE & CLAIR); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -93,4 +94,4 @@ See the first stage of its family.
 - **Abilities:** Rock Head → Rock Head
 - **Level-up moves:** rebuilt; added Dragon Rage
 - **TMs and HMs:** removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Iron Head, Shadow Claw
+- **Tutor moves:** added Draco Meteor, Iron Head, Shadow Claw

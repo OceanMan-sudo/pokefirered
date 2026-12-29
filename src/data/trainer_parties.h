@@ -311,8 +311,86 @@ static const struct TrainerMonItemCustomMoves sParty_GentlemanSebastian[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_EliteFourSidney[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_EliteFourPhoebe[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_LeaderRoxanne[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_LeaderBrawly[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_LeaderTateLiza[] = {DUMMY_TRAINER_MON};
+// BRAWLY, TANOBY RUINS (owner, 28 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_LeaderBrawly[] = {
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_MEDICHAM,
+        .heldItem = ITEM_EXPERT_BELT,
+        .moves = {MOVE_HI_JUMP_KICK, MOVE_PSYCHO_POWER, MOVE_ICE_PUNCH, MOVE_FIRE_PUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_POLIWRATH,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_WATERFALL, MOVE_DRAIN_PUNCH, MOVE_ICE_PUNCH, MOVE_HYPNOSIS},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_BRELOOM,
+        .heldItem = ITEM_BLACK_BELT,
+        .secondAbility = TRUE,
+        .moves = {MOVE_MACH_PUNCH, MOVE_SEED_BOMB, MOVE_LEECH_SEED, MOVE_STUN_SPORE},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_HARIYAMA,
+        .heldItem = ITEM_FLAME_ORB,
+        .secondAbility = TRUE,
+        .moves = {MOVE_CLOSE_COMBAT, MOVE_FACADE, MOVE_KNOCK_OFF, MOVE_FAKE_OUT},
+    },
+};
+// LANCE & CLAIR, Route 12 gatehouse 2F: one shared team, LANCE's and CLAIR's in turn (owner, 28 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_LanceAndClair[] = {
+    {
+        .iv = 255,
+        .lvl = 65,
+        .species = SPECIES_AERODACTYL,
+        .heldItem = ITEM_EXPERT_BELT,
+        .secondAbility = TRUE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_CRUNCH, MOVE_TAILWIND, MOVE_DRAGON_CLAW},
+    },
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_FOCUS_SASH,
+        .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_IRON_HEAD, MOVE_DRAGON_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 65,
+        .species = SPECIES_CHARIZARD,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_DRAGON_PULSE, MOVE_HEAT_WAVE, MOVE_AIR_SLASH, MOVE_OVERHEAT},
+    },
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_DRAGONAIR,
+        .heldItem = ITEM_DRAGON_FANG,
+        .moves = {MOVE_DRAGON_PULSE, MOVE_ICE_BEAM, MOVE_THUNDER_WAVE, MOVE_LIGHT_SCREEN},
+    },
+    {
+        .iv = 255,
+        .lvl = 66,
+        .species = SPECIES_DRAGONITE,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_DRAGON_CLAW, MOVE_FIRE_PUNCH, MOVE_THUNDER_PUNCH, MOVE_ROOST},
+    },
+    {
+        .iv = 255,
+        .lvl = 65,
+        .species = SPECIES_KINGDRA,
+        .heldItem = ITEM_WHITE_HERB,
+        .secondAbility = TRUE,
+        .moves = {MOVE_DRACO_METEOR, MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_SMOKESCREEN},
+    },
+};
 // Viridian City Trainer school students: one lesson each
 static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidM[] = {   // TIMMY: the FAIRY type
     {

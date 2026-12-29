@@ -88,6 +88,7 @@ Does not evolve.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Seed Bomb | Grass | Physical | 80 | 100 | Celadon City (old man behind the pond); Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
+| Draco Meteor | Dragon | Special | 140 | 90 | Route 12 north gatehouse 2F, CLAIR (once, after beating LANCE & CLAIR); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -111,4 +112,4 @@ Does not evolve.
 - **Abilities:** Chlorophyll → Chlorophyll or Solar Power
 - **Level-up moves:** rebuilt; added Dragonbreath, Air Slash, Dragon Pulse
 - **TMs and HMs:** added TM02 Dragon Claw, TM04 Calm Mind, TM18 Rain Dance, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Seed Bomb, Tailwind
+- **Tutor moves:** added Draco Meteor, Seed Bomb, Tailwind

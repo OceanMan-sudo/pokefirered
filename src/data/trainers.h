@@ -272,25 +272,25 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_LeaderRoxanne),
     },
-    [TRAINER_LEADER_BRAWLY] = {
+    [TRAINER_LEADER_BRAWLY] = { // TANOBY RUINS, with BRUNO (28 December 2026)
         .trainerClass = TRAINER_CLASS_RS_LEADER,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
         .trainerPic = TRAINER_PIC_LEADER_BRAWLY,
         .trainerName = _("BRAWLY"),
-        .items = {},
+        .items = {ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_LeaderBrawly),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_LeaderBrawly),
     },
-    [TRAINER_LEADER_TATE_LIZA] = {
-        .trainerClass = TRAINER_CLASS_RS_LEADER,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-        .trainerPic = TRAINER_PIC_LEADER_TATE_AND_LIZA,
-        .trainerName = _("TATE&LIZA"),
-        .items = {},
+    [TRAINER_LANCE_AND_CLAIR] = { // Route 12 gatehouse 2F (28 December 2026)
+        .trainerClass = TRAINER_CLASS_DRAGON_DUO,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_ELITE_FOUR,
+        .trainerPic = TRAINER_PIC_CLAIR, // LANCE's picture stands beside it (src/battle_controller_opponent.c)
+        .trainerName = _("CLAIR"),
+        .items = {ITEM_FULL_RESTORE},
         .doubleBattle = TRUE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_LeaderTateLiza),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_LanceAndClair),
     },
     [TRAINER_SCHOOL_KID_M] = {
         .trainerClass = TRAINER_CLASS_SCHOOL_KID,
@@ -796,7 +796,7 @@ const struct Trainer gTrainers[] = {
         .party = NO_ITEM_DEFAULT_MOVES(sParty_AquaAdminShelly),
     },
     [TRAINER_MAGMA_ADMIN_TABITHA] = {
-        .trainerClass = TRAINER_CLASS_MAGMA_ADMIN,
+        .trainerClass = TRAINER_CLASS_DRAGON_DUO,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MAGMA,
         .trainerPic = TRAINER_PIC_MAGMA_ADMIN_M,
         .trainerName = _("TABITHA"),
@@ -806,7 +806,7 @@ const struct Trainer gTrainers[] = {
         .party = NO_ITEM_DEFAULT_MOVES(sParty_MagmaAdminTabitha),
     },
     [TRAINER_MAGMA_ADMIN_COURTNEY] = {
-        .trainerClass = TRAINER_CLASS_MAGMA_ADMIN,
+        .trainerClass = TRAINER_CLASS_DRAGON_DUO,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MAGMA,
         .trainerPic = TRAINER_PIC_MAGMA_ADMIN_F,
         .trainerName = _("COURTNEY"),

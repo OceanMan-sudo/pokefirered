@@ -1,6 +1,15 @@
 # Elite Four rematch quest and title defences
 
-Status: **the owner's idea, 28 December 2026. Nothing is in the game yet.** First the five visits and the door guard; then the League (teams, dialogue, challengers).
+Status: **the five visits and the door guard are built (28 December 2026) and wait for the owner's test.** Next: the League itself (Elite Four teams and dialogue, the empty CHAMPION's room, challengers, the last level rise).
+
+## Built (28 December)
+- Dialogue: the owner's edited version of the [Claude doc](https://claude.ai/artifact/41KLrUC66azteBAGSKUUr2). Lines Claude had to add: the guard's "until CELIO on ONE ISLAND gets his NETWORK MACHINE linked up with HOENN", CLAIR's "Well? Shall I teach DRACO METEOR to one of your dragons?" and "Which dragon will it be?", "Take the CHARMANDER?" for the rival's gift, and Four Island's old woman now says LORELEI "spends more time at home these days" (was "has gone back").
+- **CELIO's machine (RUBY and SAPPHIRE) is still needed**, as in the original (owner).
+- LANCE only appears once CLAIR has given the DRAGON SCALE, from the next visit to the gatehouse, and stays there for good. The others stay too (owner for LANCE; the rest Claude's choice).
+- Old saves: LORELEI is put back, and the League is closed again until the quest is done, also for a save that already had rematches. If CELIO's machine works but the rival's Six Island scene was missed, he is in PALLET anyway and that scene is skipped.
+- GYARADOS had no moves of its own in the doc (FLYGON's were left there): Claude gave WATERFALL, CRUNCH, IRON HEAD, DRAGON DANCE. MEDICHAM already learns PSYCHO POWER by level, so no new tutor was made.
+- BRAWLY and LANCE & CLAIR carry one FULL RESTORE and use the gym leader battle song (Claude's choice). DRACO METEOR costs 5,000 COINS in the prize room (Claude's choice, like EXPLOSION).
+- Played in an emulator from start to finish: all five visits, both battles, the lesson (taught, refused, wrong Pokémon), the starter (party, PC, refused), the guard with people missing, without the machine and open, and all three places before the Champion.
 
 ## Owner's answers (28 December)
 - **Five challengers to start: rival, STEVEN, CLAIR, BRENDAN, MAY.** No OAK: he dislikes OAK as a battler in hacks. WALLACE and KAREN not for now.
@@ -8,16 +17,15 @@ Status: **the owner's idea, 28 December 2026. Nothing is in the game yet.** Firs
 - Levels look about right: first defences 66-72, challengers 72-75; final 76-82, challengers 82-85.
 - He supplied CLAIR's battle picture and asked for it to be fitted and combined with LANCE's, like BUTCH & CASSIDY.
 
-## Sprites (not in the game yet; add to CREDITS.md when used)
+## Sprites (in the game)
 - **CLAIR's battle picture:** `dev_scripts/lance_clair/clair_front_pic.png` (`make_gfx.py`). Fixed after his first look: white of the eye, stray white pixel, ponytail tip and boot redrawn where his image was cut off.
-- **LANCE & CLAIR in one picture: dropped** (owner: "super smooshed", CLAIR should be in front). Proposed instead, waiting for his yes: two full pictures side by side, CLAIR in front on the left (sprite centres about x 144 and 198 instead of one at 176). Needs a second sprite in `OpponentHandleDrawTrainerPic`, `OpponentHandleTrainerSlide` and the slide-out and free code (`src/battle_controller_opponent.c`), as Emerald does for two opponents. Not written or tested; check free palettes and tiles, above all at the defeat scene.
+- **LANCE & CLAIR in one picture: dropped** (owner: "super smooshed", CLAIR should be in front). Two full pictures side by side instead, closer and evenly centred after his comment (sprite centres x 150 and 196): built, see SYSTEMS.md.
 - **BRAWLY's overworld sprite:** `dev_scripts/elite_four_quest/brawly.png` (`brawly.py`: Emerald's, recoloured blue and orange to match his battle picture; three standing frames, no walking).
-- **GENGAR's overworld sprite:** `dev_scripts/elite_four_quest/gengar.png`, cut from the project's Kanto sheet (`26794.png` in the claude.ai Project's files, Dragoon, TSR). Needs its `sOverworldMonSpecies` row.
+- **GENGAR's overworld sprite:** `dev_scripts/elite_four_quest/gengar.png`, cut from the project's Kanto sheet (`26794.png` in the claude.ai Project's files, Dragoon, TSR).
 
 ## Dialogue and teams
 - Claude's drafts of all five visits, the door guard, BRAWLY's team (61-63) and LANCE & CLAIR's (64-66) are in the Claude doc "Elite Four visits: dialogue and teams" (https://claude.ai/artifact/41KLrUC66azteBAGSKUUr2). **The owner revises them there; read the doc again before building.** He asked for BRAWLY in the lower 60s and LANCE & CLAIR in the mid 60s.
 - DRACO METEOR learners approved (28 December): DRATINI, DRAGONAIR, DRAGONITE, KINGDRA, VIBRAVA, FLYGON, ALTARIA, TROPIUS, BAGON, SHELGON, SALAMENCE, LATIAS, LATIOS, RAYQUAZA (not AERODACTYL or SCEPTILE).
-- Drafted so that LORELEI clears on the first talk after the ROCKET WAREHOUSE: CELIO's machine would no longer be needed for the League (tell him; not approved yet).
 
 ## Owner's idea
 Finding all five people opens the League again (today: finishing CELIO's machine).

@@ -190,6 +190,7 @@ TUTOR_PLACES = {
     "IRON_HEAD": "Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor)",
     "EARTH_POWER": "Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor)",
     "SUPERPOWER": "Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor)",
+    "DRACO_METEOR": "Route 12 north gatehouse 2F, CLAIR (once, after beating LANCE & CLAIR); Celadon Game Corner prize room (coins, after the tutor)",
     "FRENZY_PLANT": "Two Island, Cape Brink", "BLAST_BURN": "Two Island, Cape Brink",
     "HYDRO_CANNON": "Two Island, Cape Brink",
 }
@@ -343,6 +344,8 @@ for sp, price in prices.items():
 for sp in ("HITMONLEE", "HITMONCHAN", "HITMONTOP"):
     OTHER.setdefault(sp, set()).add("Gift: Saffron Fighting Dojo, level 30, holding a Black Belt (choose one of the three after beating the KARATE MASTER; the other two, at level 50, for beating him again after the Champion)")
 OTHER.setdefault("PONYTA", set()).add("Gift: Route 18 gatehouse, level 30, shiny (Cycling Road time trial under 0:19)")
+for sp, starter in (("CHARMANDER", "BULBASAUR"), ("BULBASAUR", "SQUIRTLE"), ("SQUIRTLE", "CHARMANDER")):
+    OTHER.setdefault(sp, set()).add("Gift: Pallet Town, the rival outside his house, level 5 (after the Champion and his Six Island scene, if your first POKeMON was %s)".replace("POKeMON", "Pokémon") % starter.title())
 for sp, starter in (("CYNDAQUIL", "BULBASAUR"), ("CHIKORITA", "SQUIRTLE"), ("TOTODILE", "CHARMANDER")):
     OTHER.setdefault(sp, set()).add("Gift: Silph Co. 4F, level 5, if you chose %s (for saving the building)" % SPECIES_NAMES.get(starter, starter.title()))
 for sp in ("TREECKO", "TORCHIC", "MUDKIP"):

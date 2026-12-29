@@ -14,14 +14,6 @@ IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck::
     .string "If you win, a door opens to the\n"
     .string "next TRAINER. Good luck!$"
 
-IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing::
-    .string "I am so sorry, but you've wasted\n"
-    .string "your time coming here.\p"
-    .string "LORELEI of the ELITE FOUR is\n"
-    .string "absent, you see.\p"
-    .string "As a result, the POKéMON LEAGUE is\n"
-    .string "closed for the time being.$"
-
 IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::
     .string "AGATHA's GHOST-type POKéMON are\n"
     .string "horrifically terrifying in toughness.\p"
@@ -55,3 +47,52 @@ IndigoPlateau_PokemonCenter_1F_Text_Lass::
     .string "POKéMON?\p"
     .string "Do you have the skills to be\n"
     .string "number one?$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LeagueClosed::
+    .string "CHAMPION {PLAYER}! Welcome back.\p"
+    .string "I'm afraid the LEAGUE is closed.\n"
+    .string "The ELITE FOUR are all out\l"
+    .string "exploring.\p"
+    .string "If you want a rematch, you may\n"
+    .string "have to go find them yourself.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_MissingLorelei::
+    .string "LORELEI went home to FOUR ISLAND.\n"
+    .string "She was worried about something\l"
+    .string "there.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_MissingBruno::
+    .string "BRUNO is off training. He said\n"
+    .string "something about ruins, sand and\l"
+    .string "SEVEN ISLAND.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_MissingAgatha::
+    .string "AGATHA had business in VIRIDIAN\n"
+    .string "CITY. She wouldn't say what. I\l"
+    .string "was too afraid to ask!$"
+
+IndigoPlateau_PokemonCenter_1F_Text_MissingLance::
+    .string "LANCE is meeting family. Try\n"
+    .string "checking around ROUTE 12.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_MissingRival::
+    .string "And that {RIVAL}… Well, who knows\n"
+    .string "where he is?$"
+
+IndigoPlateau_PokemonCenter_1F_Text_MissingLink::
+    .string "You found everyone? Wonderful!\p"
+    .string "But the LEAGUE can't open again\n"
+    .string "until CELIO on ONE ISLAND gets\l"
+    .string "his NETWORK MACHINE linked up\l"
+    .string "with HOENN.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LeagueReopened::
+    .string "They're back! All of them!\p"
+    .string "And they're all talking about you,\n"
+    .string "CHAMPION.\p"
+    .string "The door is open. Go and defend\n"
+    .string "your title!$"
+
+IndigoPlateau_PokemonCenter_1F_Text_EliteFourWaiting::
+    .string "The ELITE FOUR are waiting,\n"
+    .string "CHAMPION. Good luck in there!$"

@@ -91,6 +91,7 @@
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
+| Draco Meteor | Dragon | Special | 140 | 90 | Route 12 north gatehouse 2F, CLAIR (once, after beating LANCE & CLAIR); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -101,4 +102,4 @@ See the first stage of its family.
 - **Abilities:** Natural Cure → Natural Cure or Cloud Nine
 - **Level-up moves:** rebuilt; added Dragon Claw
 - **TMs and HMs:** added TM15 Fae Voice, TM41 Dazzle Gleam, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Tailwind
+- **Tutor moves:** added Draco Meteor, Tailwind

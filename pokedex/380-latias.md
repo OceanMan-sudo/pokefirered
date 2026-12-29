@@ -96,6 +96,7 @@ Does not evolve.
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
+| Draco Meteor | Dragon | Special | 140 | 90 | Route 12 north gatehouse 2F, CLAIR (once, after beating LANCE & CLAIR); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -104,4 +105,4 @@ None.
 ## Changed from FireRed
 
 - **TMs and HMs:** added TM15 Fae Voice, TM20 Thunder Wave, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Icy Wind, Shadow Claw, Tailwind, Trick; removed Thunder Wave
+- **Tutor moves:** added Draco Meteor, Icy Wind, Shadow Claw, Tailwind, Trick; removed Thunder Wave

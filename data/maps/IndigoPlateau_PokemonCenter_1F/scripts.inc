@@ -10,29 +10,117 @@ IndigoPlateau_PokemonCenter_1F_OnTransition::
 	call_if_set FLAG_SYS_GAME_CLEAR, IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor
 	end
 
+@ After the first League win the League is closed until the ELITE FOUR and the rival have all been found and CELIO's
+@ machine works (owner, 28 December 2026). The guard blocks the door until she has said so once.
 IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor::
-	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, EventScript_Return
+	goto_if_eq VAR_LEAGUE_REOPENED, 1, EventScript_Return
 	setobjectxyperm LOCALID_DOOR_GUARD, 4, 2
+	return
+
+@ VAR_TEMP_1 = how many of the five are still missing
+IndigoPlateau_PokemonCenter_1F_EventScript_CountMissing::
+	setvar VAR_TEMP_1, 0
+	call_if_eq VAR_LORELEI_QUEST, 0, IndigoPlateau_PokemonCenter_1F_EventScript_OneMissing
+	call_if_not_defeated TRAINER_LEADER_BRAWLY, IndigoPlateau_PokemonCenter_1F_EventScript_OneMissing
+	call_if_eq VAR_AGATHA_QUEST, 0, IndigoPlateau_PokemonCenter_1F_EventScript_OneMissing
+	call_if_not_defeated TRAINER_LANCE_AND_CLAIR, IndigoPlateau_PokemonCenter_1F_EventScript_OneMissing
+	call_if_eq VAR_RIVAL_QUEST, 0, IndigoPlateau_PokemonCenter_1F_EventScript_OneMissing
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_OneMissing::
+	addvar VAR_TEMP_1, 1
 	return
 
 IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuard::
 	lock
 	faceplayer
-	goto_if_set FLAG_SYS_GAME_CLEAR, IndigoPlateau_PokemonCenter_1F_EventScript_CheckSeviiIslandComplete
+	goto_if_set FLAG_SYS_GAME_CLEAR, IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuardChampion
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck
 	release
 	end
 
-IndigoPlateau_PokemonCenter_1F_EventScript_CheckSeviiIslandComplete::
-	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, IndigoPlateau_PokemonCenter_1F_EventScript_SeviiIslandComplete
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing
+IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuardChampion::
+	goto_if_eq VAR_LEAGUE_REOPENED, 1, IndigoPlateau_PokemonCenter_1F_EventScript_EliteFourWaiting
+	call IndigoPlateau_PokemonCenter_1F_EventScript_CountMissing
+	goto_if_ne VAR_TEMP_1, 0, IndigoPlateau_PokemonCenter_1F_EventScript_LeagueClosed
+	goto_if_unset FLAG_SYS_CAN_LINK_WITH_RS, IndigoPlateau_PokemonCenter_1F_EventScript_MissingLink
+	setvar VAR_LEAGUE_REOPENED, 1
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LeagueReopened
+	closemessage
+	getplayerxy VAR_TEMP_2, VAR_TEMP_3
+	call_if_eq VAR_TEMP_3, 3, IndigoPlateau_PokemonCenter_1F_EventScript_GuardStepsRight
+	call_if_ne VAR_TEMP_3, 3, IndigoPlateau_PokemonCenter_1F_EventScript_GuardStepsDown
+	copyobjectxytoperm LOCALID_DOOR_GUARD
 	release
 	end
 
-IndigoPlateau_PokemonCenter_1F_EventScript_SeviiIslandComplete::
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck
+@ The player is below her
+IndigoPlateau_PokemonCenter_1F_EventScript_GuardStepsRight::
+	applymovement LOCALID_DOOR_GUARD, IndigoPlateau_PokemonCenter_1F_Movement_GuardStepsRight
+	waitmovement 0
+	return
+
+@ The player is beside her
+IndigoPlateau_PokemonCenter_1F_EventScript_GuardStepsDown::
+	applymovement LOCALID_DOOR_GUARD, IndigoPlateau_PokemonCenter_1F_Movement_GuardStepsDown
+	waitmovement 0
+	return
+
+IndigoPlateau_PokemonCenter_1F_Movement_GuardStepsRight::
+	walk_right
+	walk_down
+	step_end
+
+IndigoPlateau_PokemonCenter_1F_Movement_GuardStepsDown::
+	walk_down
+	walk_right
+	walk_in_place_faster_down
+	step_end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_EliteFourWaiting::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_EliteFourWaiting
 	release
 	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_MissingLink::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_MissingLink
+	release
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LeagueClosed::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LeagueClosed
+	call_if_eq VAR_LORELEI_QUEST, 0, IndigoPlateau_PokemonCenter_1F_EventScript_MissingLorelei
+	call_if_not_defeated TRAINER_LEADER_BRAWLY, IndigoPlateau_PokemonCenter_1F_EventScript_MissingBruno
+	call_if_eq VAR_AGATHA_QUEST, 0, IndigoPlateau_PokemonCenter_1F_EventScript_MissingAgatha
+	call_if_not_defeated TRAINER_LANCE_AND_CLAIR, IndigoPlateau_PokemonCenter_1F_EventScript_MissingLance
+	call_if_eq VAR_RIVAL_QUEST, 0, IndigoPlateau_PokemonCenter_1F_EventScript_MissingRival
+	release
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_MissingLorelei::
+	playse SE_SELECT
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_MissingLorelei
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_MissingBruno::
+	playse SE_SELECT
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_MissingBruno
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_MissingAgatha::
+	playse SE_SELECT
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_MissingAgatha
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_MissingLance::
+	playse SE_SELECT
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_MissingLance
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_MissingRival::
+	playse SE_SELECT
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_MissingRival
+	return
 
 IndigoPlateau_PokemonCenter_1F_EventScript_GymGuy::
 	lock

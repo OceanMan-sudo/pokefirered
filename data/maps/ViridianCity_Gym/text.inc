@@ -187,3 +187,45 @@ ViridianCity_Gym_Text_GymStatuePlayerWon::
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
+ViridianCity_Gym_Text_Agatha::
+    .string "AGATHA: Hm? Oh, it's you, child.\p"
+    .string "You're wondering what an old woman\n"
+    .string "is doing in an empty GYM.\p"
+    .string "GIOVANNI sat in this very spot for\n"
+    .string "years. A GYM LEADER, and the\l"
+    .string "BOSS of TEAM ROCKET besides!\p"
+    .string "And not one of those clever people\n"
+    .string "at the LEAGUE noticed. Hah!\p"
+    .string "Now I've been asked to help find a\n"
+    .string "new GYM LEADER for VIRIDIAN\l"
+    .string "CITY.\p"
+    .string "It's no small task. A GYM LEADER\n"
+    .string "must be someone the people of\l"
+    .string "this city can put their faith in.\p"
+    .string "I've had my eye on a promising\n"
+    .string "young TRAINER from PALLET TOWN.\p"
+    .string "A little headstrong, perhaps, but I\n"
+    .string "suppose I was much the same at\l"
+    .string "that age! Hohoho!\p"
+    .string "Speaking of PALLET TOWN, how is\n"
+    .string "that old OAK doing?\p"
+    .string "He must be awfully proud of you.\n"
+    .string "He was quite the TRAINER himself,\l"
+    .string "once upon a time.\p"
+    .string "But enough about him!\p"
+    .string "I'll be returning to the LEAGUE\n"
+    .string "shortly.\p"
+    .string "You may have beaten me once,\n"
+    .string "child, but don't think I've run out\l"
+    .string "of tricks!$"
+
+ViridianCity_Gym_Text_AgathaAfter::
+    .string "AGATHA: Still here? The LEAGUE is\n"
+    .string "that way.\p"
+    .string "Run along now, child!$"
+
+ViridianCity_Gym_Text_Gengar::
+    .string "GENGAR: Geng… gar… gar!$"
+
+ViridianCity_Gym_Text_GengarGrin::
+    .string "It's grinning at your shadow.$"

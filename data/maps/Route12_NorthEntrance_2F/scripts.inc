@@ -1,5 +1,20 @@
+.equ LOCALID_CLAIR, 4
+.equ LOCALID_LANCE, 5
+
 Route12_NorthEntrance_2F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route12_NorthEntrance_2F_OnTransition
 	.byte 0
+
+@ LANCE joins CLAIR once the player is Champion and has met her (she gave the DRAGON SCALE), from the next visit on
+@ (owner, 28 December 2026). FLAG_TEMP_2 is cleared on every map load.
+Route12_NorthEntrance_2F_OnTransition::
+	setflag FLAG_TEMP_2
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Route12_NorthEntrance_2F_EventScript_OnTransitionEnd
+	goto_if_unset FLAG_GOT_CLAIR_DRAGON_SCALE, Route12_NorthEntrance_2F_EventScript_OnTransitionEnd
+	clearflag FLAG_TEMP_2
+	setobjectmovementtype LOCALID_CLAIR, MOVEMENT_TYPE_FACE_RIGHT
+Route12_NorthEntrance_2F_EventScript_OnTransitionEnd:
+	end
 
 Route12_NorthEntrance_2F_EventScript_LeftBinoculars::
 	msgbox Route12_NorthEntrance_2F_Text_TheresManFishing, MSGBOX_SIGN
@@ -35,6 +50,7 @@ Route12_NorthEntrance_2F_EventScript_BattleGirl::
 	end
 
 Route12_NorthEntrance_2F_EventScript_Clair::
+	goto_if_unset FLAG_TEMP_2, Route12_NorthEntrance_2F_EventScript_ClairWithLance
 	lock
 	faceplayer
 	goto_if_set FLAG_GOT_CLAIR_DRAGON_SCALE, Route12_NorthEntrance_2F_EventScript_ClairAfterScale
@@ -49,4 +65,143 @@ Route12_NorthEntrance_2F_EventScript_Clair::
 Route12_NorthEntrance_2F_EventScript_ClairAfterScale::
 	msgbox Route12_NorthEntrance_2F_Text_ClairDontBeRidiculous
 	release
+	end
+
+Route12_NorthEntrance_2F_EventScript_ClairWithLance::
+	lockall
+	goto_if_not_defeated TRAINER_LANCE_AND_CLAIR, Route12_NorthEntrance_2F_EventScript_LanceAndClairScene
+	applymovement LOCALID_CLAIR, Common_Movement_FacePlayer
+	waitmovement 0
+	goto_if_eq VAR_CLAIR_DRACO_METEOR, 0, Route12_NorthEntrance_2F_EventScript_ClairOfferAgain
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairAfter
+	goto Route12_NorthEntrance_2F_EventScript_LanceAndClairDone
+	end
+
+Route12_NorthEntrance_2F_EventScript_ClairOfferAgain::
+	call Route12_NorthEntrance_2F_EventScript_DracoMeteorTutor
+	goto Route12_NorthEntrance_2F_EventScript_LanceAndClairDone
+	end
+
+Route12_NorthEntrance_2F_EventScript_Lance::
+	lockall
+	goto_if_not_defeated TRAINER_LANCE_AND_CLAIR, Route12_NorthEntrance_2F_EventScript_LanceAndClairScene
+	applymovement LOCALID_LANCE, Common_Movement_FacePlayer
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceNextTime
+	goto Route12_NorthEntrance_2F_EventScript_LanceAndClairDone
+	end
+
+@ Beating them (their trainer flag) counts as finding LANCE
+Route12_NorthEntrance_2F_EventScript_LanceAndClairScene::
+	special HasEnoughMonsForDoubleBattle
+	goto_if_ne VAR_RESULT, PLAYER_HAS_TWO_USABLE_MONS, Route12_NorthEntrance_2F_EventScript_LanceNotEnough
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairYouLost
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceBetterTrainer
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairOurClan
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceHeart
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairGrandfather
+	closemessage
+	call Route12_NorthEntrance_2F_EventScript_LanceAndClairFacePlayer
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceHello
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairWorthy
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceEasy
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairBeingEasy
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceForgiveHer
+	playse SE_SELECT
+	trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT_DOUBLE, TRAINER_LANCE_AND_CLAIR, LOCALID_CLAIR, Route12_NorthEntrance_2F_Text_LanceAndClairIntro, Route12_NorthEntrance_2F_Text_LanceAndClairDefeat, Route12_NorthEntrance_2F_Text_LanceNotEnough, Route12_NorthEntrance_2F_EventScript_LanceAndClairBeaten
+	goto Route12_NorthEntrance_2F_EventScript_LanceAndClairDone
+	end
+
+Route12_NorthEntrance_2F_EventScript_LanceNotEnough::
+	call Route12_NorthEntrance_2F_EventScript_LanceAndClairFacePlayer
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceNotEnough
+	goto Route12_NorthEntrance_2F_EventScript_LanceAndClairDone
+	end
+
+Route12_NorthEntrance_2F_EventScript_LanceAndClairFacePlayer::
+	applymovement LOCALID_CLAIR, Common_Movement_FacePlayer
+	applymovement LOCALID_LANCE, Common_Movement_FacePlayer
+	waitmovement 0
+	return
+
+Route12_NorthEntrance_2F_EventScript_LanceAndClairBeaten::
+	lockall
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairDontAccept
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceClair
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairFine
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceSecretTechnique
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairDracoMeteor
+	playse SE_SELECT
+	call Route12_NorthEntrance_2F_EventScript_DracoMeteorTutor
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceGoodbye
+	playse SE_SELECT
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox Route12_NorthEntrance_2F_Text_LanceNextTime
+	goto Route12_NorthEntrance_2F_EventScript_LanceAndClairDone
+	end
+
+@ Once; then it is at the Celadon Game Corner prize room (VAR_CLAIR_DRACO_METEOR)
+Route12_NorthEntrance_2F_EventScript_DracoMeteorTutor::
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairTeach, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route12_NorthEntrance_2F_EventScript_DracoMeteorDeclined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, Route12_NorthEntrance_2F_EventScript_DracoMeteorDeclined
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairWhichDragon
+	setvar VAR_0x8005, MOVETUTOR_DRACO_METEOR
+	special ChooseMonForMoveTutor
+	waitstate
+	lockall
+	goto_if_eq VAR_RESULT, FALSE, Route12_NorthEntrance_2F_EventScript_DracoMeteorDeclined
+	setvar VAR_CLAIR_DRACO_METEOR, 1
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairTaught
+	return
+
+Route12_NorthEntrance_2F_EventScript_DracoMeteorDeclined::
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox Route12_NorthEntrance_2F_Text_ClairDeclined
+	return
+
+@ Back to each other (a battle changes the talked-to one's original direction, so it is given here)
+Route12_NorthEntrance_2F_EventScript_LanceAndClairDone::
+	closemessage
+	applymovement LOCALID_CLAIR, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_LANCE, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_DEFAULT
+	releaseall
 	end

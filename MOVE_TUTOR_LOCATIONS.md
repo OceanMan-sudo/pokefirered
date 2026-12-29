@@ -35,6 +35,7 @@ Documentation only. Built from the game files on 5 December 2026, updated 6 Dece
 | Iron Head | Four Island, House 1 FAT MAN at (8, 3): show the two a WALREIN, then he teaches it once (`FLAG_TUTOR_IRON_HEAD`; 27 December) + prize room (2,000 COINS) | — | — |
 | Earth Power | Five Island, Memorial Pillar man at (8, 44): leave a LEMONADE on TECTONIX's grave, then he teaches it once (`FLAG_TUTOR_EARTH_POWER`; 27 December) + prize room (2,000 COINS) | — | — |
 | Superpower | Seven Island, man at (7, 18), once (`FLAG_TUTOR_SUPERPOWER`; 28 December) + prize room (2,000 COINS) | — | — |
+| Draco Meteor | Route 12 north gatehouse 2F, CLAIR at (9, 2): beat LANCE & CLAIR (Champion), then she teaches it once (`VAR_CLAIR_DRACO_METEOR`; 28 December) + prize room (5,000 COINS) | — | — |
 | Frenzy Plant | Two Island, Cape Brink, any number of times (22 December; VENUSAUR in the lead at max friendship) | Frenzy Plant | Two Island, Cape Brink |
 | Blast Burn | Two Island, Cape Brink, any number of times (22 December; CHARIZARD in the lead at max friendship) | Blast Burn | Two Island, Cape Brink |
 | Hydro Cannon | Two Island, Cape Brink, any number of times (22 December; BLASTOISE in the lead at max friendship) | Hydro Cannon | Two Island, Cape Brink |

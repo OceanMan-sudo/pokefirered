@@ -177,6 +177,7 @@
 #define TRAINER_PIC_BUTCH                 156 // Viridian Gym (owner's picture, 23 December 2026)
 #define TRAINER_PIC_CASSIDY               157 // Viridian Gym (owner's picture, 23 December 2026)
 #define TRAINER_PIC_BRENDAN_EMERALD       158 // Seven Island (Emerald's own picture, 28 December 2026)
+#define TRAINER_PIC_CLAIR                 159 // Route 12 gatehouse 2F, beside LANCE (owner's picture, 28 December 2026)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0
@@ -247,7 +248,7 @@
 #define TRAINER_CLASS_OLD_COUPLE          53
 #define TRAINER_CLASS_RS_SIS_AND_BRO      54
 #define TRAINER_CLASS_AQUA_ADMIN          55
-#define TRAINER_CLASS_MAGMA_ADMIN         56
+#define TRAINER_CLASS_DRAGON_DUO          56 // was TRAINER_CLASS_MAGMA_ADMIN (unused RS class): LANCE & CLAIR, Route 12 gatehouse 2F; shown as "LANCE &" before the name "CLAIR"
 #define TRAINER_CLASS_YOUNGSTER           57
 #define TRAINER_CLASS_BUG_CATCHER         58
 #define TRAINER_CLASS_LASS                59

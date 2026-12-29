@@ -13,7 +13,13 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x025 | `FLAG_MET_RAYQUAZA` (was `FLAG_0x025`) | RAYQUAZA was met, however the battle ended; BIRCH's reward. Never cleared (28 December) |
 | 0x026 | `FLAG_FOUGHT_RAYQUAZA` (was `FLAG_0x026`) | RAYQUAZA was caught or worn down and left (28 December). It is hidden with a temporary flag, no saved one |
 | 0x027 | `FLAG_CAUGHT_RAYQUAZA` (was `FLAG_0x027`) | RAYQUAZA was caught (until then it comes back after each Hall of Fame) (28 December) |
-| 0x40A0 | `VAR_RAYQUAZA_QUEST` (was `VAR_0x40A0`, a variable) | 0 before, 1 BIRCH gave the SKY PASS, 2 BIRCH gave the MASTER BALL (28 December). Next free variable: 0x40A5 |
+| 0x40A0 | `VAR_RAYQUAZA_QUEST` (was `VAR_0x40A0`, a variable) | 0 before, 1 BIRCH gave the SKY PASS, 2 BIRCH gave the MASTER BALL (28 December). Next free variable: 0x40AF (0x40A5 to 0x40A9 taken 28 December by the Elite Four quest, 0x40AA to 0x40AE are the quest log's) |
+| 0x40A5 | `VAR_LORELEI_QUEST` (was `VAR_0x40A5`, a variable) | LORELEI at home: 1 thanked the player after the ROCKET WAREHOUSE (found), 2 beaten at the League since (28 December) |
+| 0x40A6 | `VAR_AGATHA_QUEST` (was `VAR_0x40A6`, a variable) | 1 AGATHA was talked to in the VIRIDIAN GYM (found) (28 December) |
+| 0x40A7 | `VAR_RIVAL_QUEST` (was `VAR_0x40A7`, a variable) | 1 the rival gave his starter in PALLET (found) (28 December) |
+| 0x40A8 | `VAR_CLAIR_DRACO_METEOR` (was `VAR_0x40A8`, a variable) | 1 CLAIR taught DRACO METEOR; unlocks it at the Game Corner prize room (28 December) |
+| 0x40A9 | `VAR_LEAGUE_REOPENED` (was `VAR_0x40A9`, a variable) | 1 the Indigo Plateau door guard said the ELITE FOUR are back; opens the door (28 December) |
+| trainer flags 28, 29 | `TRAINER_LEADER_BRAWLY`, `TRAINER_LANCE_AND_CLAIR` (was `TRAINER_LEADER_TATE_LIZA`) | Beaten = BRUNO found, LANCE found (28 December) |
 | 0x40A3 | `VAR_SAFARI_CATCHES` (was `VAR_0x40A3`, a variable) | POKéMON caught in the current or last SAFARI game (28 December) |
 | 0x40A4 | `VAR_SAFARI_HI_SCORE` (was `VAR_0x40A4`, a variable) | Most caught in one SAFARI game (28 December) |
 | 0x077 | `FLAG_GOT_SAFARI_DRATINI` (was `FLAG_0x077`) | Safari office WORKER gave the shiny DRATINI (28 December) |

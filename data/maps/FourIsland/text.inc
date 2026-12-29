@@ -8,7 +8,8 @@ FourIsland_Text_LoreleiHasReturned::
     .string "stressful, I wonder?$"
 
 FourIsland_Text_LoreleiMetLaprasAsChild::
-    .string "LORELEI has gone back.\p"
+    .string "LORELEI spends more time at home\n"
+    .string "these days.\p"
     .string "The LAPRAS she has, I imagine it\n"
     .string "to be the one she met as a child.\p"
     .string "I believe it was in ICEFALL CAVE\n"

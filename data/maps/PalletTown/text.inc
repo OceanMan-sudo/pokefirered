@@ -103,4 +103,57 @@ PalletTown_Text_OakYouEnjoyingTraveling::
     .string "Hohoho.$"
 	
 
+PalletTown_Text_RivalWellWell::
+    .string "{RIVAL}: Well, well! If it isn't the\n"
+    .string "CHAMP! Took you long enough.\p"
+    .string "Weird being back here, huh? Same\n"
+    .string "grass. Same two houses. Gramps\l"
+    .string "still forgets my birthday.\p"
+    .string "You know, I beat the ELITE FOUR\n"
+    .string "first. I had it all figured out.\p"
+    .string "And then you walked in.\p"
+    .string "I used to think you were just\n"
+    .string "lucky. But nobody gets that lucky\l"
+    .string "THAT many times.\p"
+    .string "Don't let it go to your head,\n"
+    .string "though!$"
 
+PalletTown_Text_RivalOffer::
+    .string "{RIVAL}: Here, I've got something\n"
+    .string "for you. I caught another\l"
+    .string "{STR_VAR_2}, and I don't need two.\p"
+    .string "I know better than anyone how\n"
+    .string "strong {STR_VAR_2} can get.\p"
+    .string "And after seeing that weakling\n"
+    .string "{STR_VAR_1} you picked back at the\l"
+    .string "LAB, I figured you could use the\l"
+    .string "help!$"
+
+PalletTown_Text_RivalTakeStarter::
+    .string "Take the {STR_VAR_2}?$"
+
+PalletTown_Text_RivalRaiseItRight::
+    .string "{RIVAL}: Raise it right, or I'm\n"
+    .string "taking it back.\p"
+    .string "I'm heading to the LEAGUE soon. I\n"
+    .string "left something there, and I'm\l"
+    .string "getting it back!\p"
+    .string "Smell ya later!$"
+
+PalletTown_Text_RivalDeclined::
+    .string "{RIVAL}: What's the matter? Afraid\n"
+    .string "you can't handle another POKéMON?\p"
+    .string "Fine! I'll hang on to it for now.$"
+
+PalletTown_Text_RivalAfter::
+    .string "{RIVAL}: Funny, isn't it? We both\n"
+    .string "started out right here.\p"
+    .string "No matter how far I went or how\n"
+    .string "strong I got, you were right\l"
+    .string "there.\p"
+    .string "Something tells me that's never\n"
+    .string "going to change.\p"
+    .string "Heh! Guess we've still got a\n"
+    .string "lifetime to settle who's better.\p"
+    .string "Here's to the battles ahead,\n"
+    .string "{PLAYER}.$"

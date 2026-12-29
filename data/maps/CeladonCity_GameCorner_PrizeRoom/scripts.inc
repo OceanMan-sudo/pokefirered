@@ -398,6 +398,7 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTutor::
 	case 21, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorIronHead
 	case 22, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorEarthPower
 	case 23, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSuperpower
+	case 24, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorDracoMeteor
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
@@ -561,6 +562,13 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedWildCharge:
 	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipWildCharge
 	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuWildCharge, 14
 CeladonCity_GameCorner_PrizeRoom_EventScript_SkipWildCharge:
+	goto_if_eq VAR_CLAIR_DRACO_METEOR, 1, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedDracoMeteor
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipDracoMeteor
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedDracoMeteor:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipDracoMeteor
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuDracoMeteor, 24
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipDracoMeteor:
 	goto_if_set FLAG_TUTOR_EXPLOSION, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedExplosion
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipExplosion
 CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedExplosion:
@@ -687,6 +695,13 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_TutorRockSlide:
 	setvar VAR_0x8005, MOVETUTOR_ROCK_SLIDE
 	setvar VAR_TEMP_3, MOVE_ROCK_SLIDE
 	setvar VAR_TEMP_2, 2000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorDracoMeteor:
+	setvar VAR_0x8005, MOVETUTOR_DRACO_METEOR
+	setvar VAR_TEMP_3, MOVE_DRACO_METEOR
+	setvar VAR_TEMP_2, 5000
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
 	end
 

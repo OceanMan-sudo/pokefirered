@@ -1119,6 +1119,77 @@ static void DoSwitchOutAnimation(void)
     }
 }
 
+// LANCE and CLAIR (Route 12 gatehouse 2F) are one opponent with two pictures: CLAIR's is the battle's own, LANCE's is an
+// extra sprite behind it. The main sprite's data[1] holds the extra one's id; both slide in and out together.
+#define PARTNER_PIC     TRAINER_PIC_ELITE_FOUR_LANCE
+#define MAIN_PIC_INTRO_X_OFFSET  -26
+#define MAIN_PIC_DEFEAT_X_OFFSET -46 // further in than one trainer, so LANCE isn't cut off by the screen's edge
+#define DEFEAT_EXTRA_SLIDE        32 // and starting further out, so CLAIR isn't on screen before she slides in
+#define PARTNER_PIC_X_OFFSET  46 // from the main picture
+
+static bool8 HasPartnerPic(void)
+{
+    return gTrainerBattleOpponent_A == TRAINER_LANCE_AND_CLAIR
+        && (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+        && !(gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_TRAINER_TOWER | BATTLE_TYPE_EREADER_TRAINER));
+}
+
+static void CreatePartnerPic(s16 mainPicXOffset, s16 extraSlide)
+{
+    struct Sprite *main;
+    struct Sprite *partner;
+    u8 spriteId;
+
+    if (!HasPartnerPic())
+        return;
+
+    main = &gSprites[gBattlerSpriteIds[gActiveBattler]];
+    main->x += mainPicXOffset;
+    main->x2 += extraSlide;
+    main->data[1] = MAX_SPRITES;
+    // Use the other opponent's picture buffer: both pictures are copied from their buffers a frame later
+    DecompressTrainerFrontPic(PARTNER_PIC, gActiveBattler ^ BIT_FLANK);
+    SetMultiuseSpriteTemplateToTrainerBack(PARTNER_PIC, GetBattlerPosition(gActiveBattler ^ BIT_FLANK));
+    spriteId = CreateSprite(&gMultiuseSpriteTemplate,
+                            main->x + PARTNER_PIC_X_OFFSET,
+                            (8 - gTrainerFrontPicCoords[PARTNER_PIC].size) * 4 + 40,
+                            main->subpriority + 1);
+    if (spriteId == MAX_SPRITES)
+        return;
+
+    partner = &gSprites[spriteId];
+    partner->x2 = main->x2;
+    partner->data[0] = main->data[0];
+    partner->oam.paletteNum = IndexOfSpritePaletteTag(gTrainerFrontPicPaletteTable[PARTNER_PIC].tag);
+    partner->data[5] = partner->oam.tileNum;
+    partner->oam.tileNum = GetSpriteTileStartByTag(gTrainerFrontPicTable[PARTNER_PIC].tag);
+    partner->oam.affineParam = PARTNER_PIC;
+    partner->callback = SpriteCB_TrainerSlideIn;
+    main->data[1] = spriteId;
+}
+
+// Call before the main picture starts to slide out (that uses its data)
+static void SlidePartnerPicOut(void)
+{
+    struct Sprite *partner;
+    u8 spriteId;
+
+    if (!HasPartnerPic())
+        return;
+
+    spriteId = gSprites[gBattlerSpriteIds[gActiveBattler]].data[1];
+    if (spriteId >= MAX_SPRITES)
+        return;
+
+    partner = &gSprites[spriteId];
+    SetSpritePrimaryCoordsFromSecondaryCoords(partner);
+    partner->data[0] = 35;
+    partner->data[2] = 280 + PARTNER_PIC_X_OFFSET;
+    partner->data[4] = partner->y;
+    partner->callback = StartAnimLinearTranslation;
+    StoreSpriteCallbackInData6(partner, SpriteCB_FreeOpponentSprite);
+}
+
 static void OpponentHandleDrawTrainerPic(void)
 {
     u32 trainerPicId;
@@ -1146,6 +1217,7 @@ static void OpponentHandleDrawTrainerPic(void)
     gSprites[gBattlerSpriteIds[gActiveBattler]].oam.tileNum = GetSpriteTileStartByTag(gTrainerFrontPicTable[trainerPicId].tag);
     gSprites[gBattlerSpriteIds[gActiveBattler]].oam.affineParam = trainerPicId;
     gSprites[gBattlerSpriteIds[gActiveBattler]].callback = SpriteCB_TrainerSlideIn;
+    CreatePartnerPic(MAIN_PIC_INTRO_X_OFFSET, 0);
     gBattlerControllerFuncs[gActiveBattler] = CompleteOnBattlerSpriteCallbackDummy;
 }
 
@@ -1177,11 +1249,13 @@ static void OpponentHandleTrainerSlide(void)
     gSprites[gBattlerSpriteIds[gActiveBattler]].oam.tileNum = GetSpriteTileStartByTag(gTrainerFrontPicTable[trainerPicId].tag);
     gSprites[gBattlerSpriteIds[gActiveBattler]].oam.affineParam = trainerPicId;
     gSprites[gBattlerSpriteIds[gActiveBattler]].callback = SpriteCB_TrainerSlideIn;
+    CreatePartnerPic(MAIN_PIC_DEFEAT_X_OFFSET, DEFEAT_EXTRA_SLIDE);
     gBattlerControllerFuncs[gActiveBattler] = CompleteOnBattlerSpriteCallbackDummy2;
 }
 
 static void OpponentHandleTrainerSlideBack(void)
 {
+    SlidePartnerPicOut();
     SetSpritePrimaryCoordsFromSecondaryCoords(&gSprites[gBattlerSpriteIds[gActiveBattler]]);
     gSprites[gBattlerSpriteIds[gActiveBattler]].data[0] = 35;
     gSprites[gBattlerSpriteIds[gActiveBattler]].data[2] = 280;
@@ -1629,6 +1703,7 @@ static void OpponentHandleIntroTrainerBallThrow(void)
     u8 paletteNum;
     u8 taskId;
 
+    SlidePartnerPicOut();
     SetSpritePrimaryCoordsFromSecondaryCoords(&gSprites[gBattlerSpriteIds[gActiveBattler]]);
     gSprites[gBattlerSpriteIds[gActiveBattler]].data[0] = 35;
     gSprites[gBattlerSpriteIds[gActiveBattler]].data[2] = 280;

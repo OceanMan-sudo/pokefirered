@@ -30,8 +30,8 @@
 #define TRAINER_ELITE_FOUR_SIDNEY                 25
 #define TRAINER_ELITE_FOUR_PHOEBE                 26
 #define TRAINER_LEADER_ROXANNE                    27
-#define TRAINER_LEADER_BRAWLY                     28
-#define TRAINER_LEADER_TATE_LIZA                  29
+#define TRAINER_LEADER_BRAWLY                     28 // TANOBY RUINS, 28 December 2026
+#define TRAINER_LANCE_AND_CLAIR                   29 // Route 12 gatehouse 2F, 28 December 2026 (was the unused TRAINER_LEADER_TATE_LIZA)
 #define TRAINER_SCHOOL_KID_M                      30
 #define TRAINER_SCHOOL_KID_F                      31
 #define TRAINER_SR_AND_JR                         32

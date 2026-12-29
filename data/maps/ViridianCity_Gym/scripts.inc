@@ -9,7 +9,46 @@
 .set LOCALID_GYM_BUTCH, 9
 
 ViridianCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, ViridianCity_Gym_OnTransition
 	.byte 0
+
+@ AGATHA and her GENGAR stand where GIOVANNI was once the player is Champion (owner, 28 December 2026). GIOVANNI stays
+@ after his battle until he is talked to again, so clear him away first (unless he still has the TM to give).
+@ FLAG_TEMP_2 is cleared on every map load.
+ViridianCity_Gym_OnTransition::
+	setflag FLAG_TEMP_2
+	goto_if_unset FLAG_SYS_GAME_CLEAR, ViridianCity_Gym_EventScript_OnTransitionEnd
+	goto_if_unset FLAG_GOT_TM26_FROM_GIOVANNI, ViridianCity_Gym_EventScript_OnTransitionEnd
+	setflag FLAG_HIDE_VIRIDIAN_GIOVANNI
+	clearflag FLAG_TEMP_2
+ViridianCity_Gym_EventScript_OnTransitionEnd:
+	end
+
+ViridianCity_Gym_EventScript_Agatha::
+	lock
+	faceplayer
+	goto_if_eq VAR_AGATHA_QUEST, 1, ViridianCity_Gym_EventScript_AgathaAfter
+	setvar VAR_AGATHA_QUEST, 1
+	msgbox ViridianCity_Gym_Text_Agatha
+	release
+	end
+
+ViridianCity_Gym_EventScript_AgathaAfter::
+	msgbox ViridianCity_Gym_Text_AgathaAfter
+	release
+	end
+
+ViridianCity_Gym_EventScript_Gengar::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_GENGAR, CRY_MODE_NORMAL
+	msgbox ViridianCity_Gym_Text_Gengar
+	waitmoncry
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox ViridianCity_Gym_Text_GengarGrin
+	release
+	end
 
 ViridianCity_Gym_EventScript_Giovanni::
 	famechecker FAMECHECKER_GIOVANNI, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005

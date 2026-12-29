@@ -25,7 +25,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | EVIOLITE | Five Island Lost Cave Room 15 (given or found (script)) |
 | BRIGHTPOWDER | Saffron City Battle House (given or found (script)) |
 | WHITE HERB | Celadon City Department Store 5F (shop) |
-| MACHO BRACE | Celadon City Vitamin House (given or found (script)); Viridian City Gym (hidden) |
+| MACHO BRACE | Celadon City Vitamin House (given or found (script)) |
 | EXP. SHARE | Cerulean City Battle House (given or found (script)) |
 | QUICK CLAW | Safari Zone North (item ball) |
 | SOOTHE BELL | Viridian City School (given or found (script)) |

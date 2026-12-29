@@ -80,6 +80,11 @@ PokemonLeague_LoreleisRoom_EventScript_Rematch::
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_LORELEI_2, PokemonLeague_LoreleisRoom_Text_Defeat
 	return
 
+@ Changes her lines at home on FOUR ISLAND
+PokemonLeague_LoreleisRoom_EventScript_BeatenAsChampion::
+	setvar VAR_LORELEI_QUEST, 2
+	return
+
 PokemonLeague_LoreleisRoom_EventScript_PostBattle::
 	msgbox PokemonLeague_LoreleisRoom_Text_PostBattle
 	release
@@ -87,6 +92,7 @@ PokemonLeague_LoreleisRoom_EventScript_PostBattle::
 
 PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 	setflag FLAG_DEFEATED_LORELEI
+	call_if_eq VAR_LORELEI_QUEST, 1, PokemonLeague_LoreleisRoom_EventScript_BeatenAsChampion
 	call PokemonLeague_EventScript_OpenDoor
 	msgbox PokemonLeague_LoreleisRoom_Text_PostBattle
 	release
