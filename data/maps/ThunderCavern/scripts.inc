@@ -39,7 +39,7 @@ ThunderCavern_EventScript_Raikou::
 # 23 "data/maps/ThunderCavern/scripts.pory"
 	faceplayer
 # 24 "data/maps/ThunderCavern/scripts.pory"
-	setwildbattle SPECIES_RAIKOU, 50, ITEM_LUM_BERRY
+	setwildbattle SPECIES_RAIKOU, 55, ITEM_LUM_BERRY
 # 25 "data/maps/ThunderCavern/scripts.pory"
 	setvar VAR_0x8004, MOVE_CALM_MIND
 # 26 "data/maps/ThunderCavern/scripts.pory"

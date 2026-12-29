@@ -26253,63 +26253,63 @@
             "encounter_rate": 7,
             "mons": [
               {
-                "min_level": 40,
-                "max_level": 42,
+                "min_level": 44,
+                "max_level": 46,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 40,
-                "max_level": 42,
+                "min_level": 44,
+                "max_level": 46,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_ELECTRODE"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_ELECTRODE"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_ELECTRODE"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 43,
-                "max_level": 44,
+                "min_level": 47,
+                "max_level": 48,
                 "species": "SPECIES_RAICHU"
               },
               {
-                "min_level": 43,
-                "max_level": 44,
+                "min_level": 47,
+                "max_level": 48,
                 "species": "SPECIES_RAICHU"
               },
               {
-                "min_level": 43,
-                "max_level": 44,
+                "min_level": 47,
+                "max_level": 48,
                 "species": "SPECIES_RAICHU"
               },
               {
-                "min_level": 43,
-                "max_level": 44,
+                "min_level": 47,
+                "max_level": 48,
                 "species": "SPECIES_RAICHU"
               }
             ]
@@ -26322,63 +26322,63 @@
             "encounter_rate": 7,
             "mons": [
               {
-                "min_level": 40,
-                "max_level": 42,
+                "min_level": 44,
+                "max_level": 46,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 40,
-                "max_level": 42,
+                "min_level": 44,
+                "max_level": 46,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_ELECTRODE"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_ELECTRODE"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_ELECTRODE"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 41,
-                "max_level": 43,
+                "min_level": 45,
+                "max_level": 47,
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 43,
-                "max_level": 44,
+                "min_level": 47,
+                "max_level": 48,
                 "species": "SPECIES_RAICHU"
               },
               {
-                "min_level": 43,
-                "max_level": 44,
+                "min_level": 47,
+                "max_level": 48,
                 "species": "SPECIES_RAICHU"
               },
               {
-                "min_level": 43,
-                "max_level": 44,
+                "min_level": 47,
+                "max_level": 48,
                 "species": "SPECIES_RAICHU"
               },
               {
-                "min_level": 43,
-                "max_level": 44,
+                "min_level": 47,
+                "max_level": 48,
                 "species": "SPECIES_RAICHU"
               }
             ]

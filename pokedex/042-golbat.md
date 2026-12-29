@@ -37,8 +37,8 @@
 | Seafoam Islands B3F | Grass | 34–38 | 20% |
 | Seafoam Islands B3F | Surfing | 34–38 | 20% |
 | Seafoam Islands B4F | Surfing | 34–38 | 20% |
-| Seaside Cavern | Grass | 40–42 | 40% |
-| Seaside Cavern Entrance | Grass | 40–42 | 40% |
+| Seaside Cavern | Grass | 44–46 | 40% |
+| Seaside Cavern Entrance | Grass | 44–46 | 40% |
 | Sky Pillar 1F | Grass | 51 | 30% |
 | Sky Pillar 3F | Grass | 51 | 30% |
 | Sky Pillar 5F | Grass | 51 | 30% |

@@ -28,8 +28,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Seaside Cavern | Grass | 43–44 | 10% |
-| Seaside Cavern Entrance | Grass | 43–44 | 10% |
+| Seaside Cavern | Grass | 47–48 | 10% |
+| Seaside Cavern Entrance | Grass | 47–48 | 10% |
 
 ## Level-up moves
 

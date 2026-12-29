@@ -26,7 +26,7 @@
     },
     {
       "map": "MAP_VERMILION_SEAPATH",
-      "offset": 0,
+      "offset": -3,
       "direction": "left"
     }
   ],

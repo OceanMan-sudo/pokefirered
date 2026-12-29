@@ -4960,8 +4960,8 @@
     {
       "id": "LAYOUT_VERMILION_SEAPATH",
       "name": "VermilionSeapath_Layout",
-      "width": 34,
-      "height": 24,
+      "width": 37,
+      "height": 29,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",

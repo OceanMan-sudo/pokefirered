@@ -21,7 +21,7 @@ script ThunderCavern_EventScript_Raikou {
     special(QuestLog_CutRecording)
     lock
     faceplayer
-    setwildbattle(SPECIES_RAIKOU, 50, ITEM_LUM_BERRY)
+    setwildbattle(SPECIES_RAIKOU, 55, ITEM_LUM_BERRY)
     setvar(VAR_0x8004, MOVE_CALM_MIND)
     setvar(VAR_0x8005, MOVE_THUNDERBOLT)
     setvar(VAR_0x8006, MOVE_EXTREME_SPEED)

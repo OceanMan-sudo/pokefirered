@@ -12,10 +12,12 @@ import random
 import struct
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-W, H = 34, 24
+W, H = 37, 29
+OX, OY = 3, 3  # the drawing below is 34x24; open sea was added on the north, west (3) and south (2) sides
 CITY_W, CITY_H = 48, 40
 SEA = 299 | 1 << 12
 DEEP = 473
+ROUNDED = {"NW": 464, "NE": 466, "SW": 480, "SE": 482}  # dark water's outer corners
 SAND = 3 << 12
 SOLID = 1 << 10
 ROCKS = (((272, 273), (280, 281)), ((459, 460), (467, 468)))
@@ -36,7 +38,7 @@ MOUND = """0 0 0 152 153 153 153 154 0 0 0
 0 0 168 121 121 169 121 121 170 0 0"""
 
 # The ring of rocks, clockwise from the north side of the gap. (33, 9) is half in Vermilion City.
-RING = [(33, 9), (31, 8), (29, 8), (27, 7), (25, 6), (23, 5), (22, 3), (20, 2), (18, 1), (17, 0), (15, 0), (13, 0),
+RING = [(33, 9), (31, 8), (29, 8), (27, 7), (25, 6), (23, 4), (21, 2), (19, 1), (17, 0), (15, 0), (13, 0),
         (11, 0), (9, 0), (7, 0), (5, 1), (3, 2), (1, 4), (1, 6), (0, 8), (1, 10), (0, 12), (1, 14), (1, 16),
         (2, 18), (4, 19), (6, 20), (8, 21), (10, 21), (12, 21), (14, 21), (16, 21), (18, 20), (20, 19), (22, 18),
         (24, 18), (26, 17), (28, 16), (30, 16), (32, 15)]
@@ -53,7 +55,7 @@ def rock(grid, x, y, kind):
 def seapath():
     rnd = random.Random(4)
     m = [[SEA] * W for _ in range(H)]
-    sand = {(x, y) for y, (a, b) in BEACH.items() for x in range(a, b + 1)}
+    sand = {(x + OX, y + OY) for y, (a, b) in BEACH.items() for x in range(a, b + 1)}
     for x, y in sand:
         def has(i, j):
             return (x + i, y + j) in sand
@@ -75,27 +77,12 @@ def seapath():
     for j, row in enumerate(MOUND.split("\n")):
         for i, t in enumerate(map(int, row.split())):
             if t:
-                m[MOUND_Y + j][MOUND_X + i] = t | SOLID
-    m[12][11] = 169 | SAND  # the cave door leads to SEASIDE CAVERN
-    wall = set()
+                m[MOUND_Y + OY + j][MOUND_X + OX + i] = t | SOLID
+    m[12 + OY][11 + OX] = 169 | SAND  # the cave door leads to SEASIDE CAVERN
     for x, y in RING:
-        rock(m, x, y, 1 if (x, y) == (33, 9) else rnd.randrange(2))
-        wall |= {(x + i, y + j) for i in (0, 1) for j in (0, 1)}
+        rock(m, x + OX, y + OY, 1 if (x, y) == (33, 9) else rnd.randrange(2))
     for x, y in LOOSE:
-        rock(m, x, y, rnd.randrange(2))
-    # deep water everywhere outside the ring
-    todo = [(x, y) for x in range(W) for y in range(H)
-            if (x in (0, W - 1) or y in (0, H - 1)) and not (x == W - 1 and y in GAP)]
-    seen = set()
-    while todo:
-        x, y = todo.pop()
-        if (x, y) in seen or (x, y) in wall or not (0 <= x < W and 0 <= y < H):
-            continue
-        seen.add((x, y))
-        todo += [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)]
-    assert not seen & sand and not any((W - 1, y) in seen for y in GAP), "the ring of rocks has a hole"
-    for x, y in seen:
-        m[y][x] = DEEP
+        rock(m, x + OX, y + OY, rnd.randrange(2))
     return m
 
 
@@ -110,7 +97,60 @@ def vermilion():
     for j in (0, 1):  # right half of the SEAPATH's rock at (33, 9)
         m[9 + j][0] = ROCKS[1][j][1] | SOLID
     rock(m, 0, 15, 0)
-    write(path, m)
+    return m
+
+
+CITY_COLUMNS, CITY_ROWS = 3, 25  # the city's own sea west of its rocks, redone with the SEAPATH's
+
+
+def dark_water(sea, city):
+    """As on the game's own sea routes: rocks stand in light water, and the dark water beyond them lies in patches with
+    rounded corners, never against a rock. Both maps are done together so the patches join at the border."""
+    rocks = {t for kind in ROCKS for row in kind for t in row}
+    water = {299, DEEP} | set(ROUNDED.values())
+    grid = {(x, y): sea[y][x] for y in range(H) for x in range(W)}
+    grid.update({(W + x, y + OY): city[y][x] for y in range(CITY_H) for x in range(CITY_W)})
+    todo, inside = [(W - 1, OY + GAP[0])], set()  # everywhere a surfing player can get to stays light
+    while todo:
+        x, y = todo.pop()
+        if (x, y) in inside or grid.get((x, y), 0) & 1023 not in water or grid[x, y] & SOLID:
+            continue
+        inside.add((x, y))
+        todo += [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)]
+    assert not any((x, y) in inside for x, y in grid if x < W and (x == 0 or y in (0, H - 1))), "the ring has a hole"
+
+    def dark(x, y):
+        if (x, y) not in grid:
+            return True  # both maps' border
+        if grid[x, y] & 1023 not in water or (x, y) in inside:
+            return False
+        return not any(grid.get((x + i, y + j), 0) & 1023 in rocks for i in (-1, 0, 1) for j in (-1, 0, 1))
+    area = [(x, y) for x in range(-6, W + 12) for y in range(-6, H + 24)]
+    deep = {c for c in area if dark(*c)}
+    # keep only what a 3x2 or 2x3 block fits in: no thin strips
+    kept = set()
+    for x, y in area:
+        for w, h in ((3, 2), (2, 3)):
+            block = {(x + i, y + j) for i in range(w) for j in range(h)}
+            if block <= deep:
+                kept |= block
+    for x, y in area:
+        mine = 0 <= x < W and 0 <= y < H
+        theirs = W <= x < W + CITY_COLUMNS and 0 <= y - OY < CITY_ROWS
+        if not (mine or theirs) or grid[x, y] & 1023 not in water:
+            continue
+        t = SEA
+        if (x, y) in kept:
+            t = DEEP
+            for corner, tile in ROUNDED.items():
+                j = -1 if corner[0] == "N" else 1
+                i = -1 if corner[1] == "W" else 1
+                if (x, y + j) not in kept and (x + i, y) not in kept:
+                    t = tile
+        if mine:
+            sea[y][x] = t
+        else:
+            city[y - OY][x - W] = t
 
 
 def write(path, m):
@@ -122,6 +162,8 @@ def write(path, m):
 if __name__ == "__main__":
     folder = os.path.join(ROOT, "data/layouts/VermilionSeapath")
     os.makedirs(folder, exist_ok=True)
-    write(os.path.join(folder, "map.bin"), seapath())
+    sea, city = seapath(), vermilion()
+    dark_water(sea, city)
+    write(os.path.join(folder, "map.bin"), sea)
+    write(os.path.join(ROOT, "data/layouts/VermilionCity/map.bin"), city)
     write(os.path.join(folder, "border.bin"), [[DEEP] * 4])
-    vermilion()

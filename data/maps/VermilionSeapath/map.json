@@ -16,7 +16,7 @@
   "connections": [
     {
       "map": "MAP_VERMILION_CITY",
-      "offset": 0,
+      "offset": 3,
       "direction": "right"
     }
   ],
@@ -24,8 +24,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR",
-      "x": 14,
-      "y": 14,
+      "x": 17,
+      "y": 17,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -38,8 +38,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_TUBER_M_LAND",
-      "x": 16,
-      "y": 15,
+      "x": 19,
+      "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -52,8 +52,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL",
-      "x": 7,
-      "y": 15,
+      "x": 10,
+      "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -66,8 +66,8 @@
   ],
   "warp_events": [
     {
-      "x": 11,
-      "y": 12,
+      "x": 14,
+      "y": 15,
       "elevation": 3,
       "dest_map": "MAP_THUNDER_CAVERN_ENTRANCE",
       "dest_warp_id": "0"
