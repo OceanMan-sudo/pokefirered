@@ -539,7 +539,7 @@ PalletTown_EventScript_ShowRival:
 	clearflag FLAG_TEMP_3
 	return
 
-@ He gives his own starter, the one strong against the player's. FLAG_TEMP_4 = turned it down on this visit
+@ He gives his own starter, the one strong against the player's. FLAG_TEMP_4 = there was no room for it on this visit
 PalletTown_EventScript_Rival::
 	lock
 	faceplayer
@@ -556,15 +556,17 @@ PalletTown_EventScript_Rival::
 	playse SE_SELECT
 PalletTown_EventScript_RivalOffer:
 	msgbox PalletTown_Text_RivalOffer
-	playse SE_SELECT
+	closemessage
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-	msgbox PalletTown_Text_RivalTakeStarter, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_RivalDeclined
 	givemon VAR_TEMP_1, 5
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, PalletTown_EventScript_RivalStarterParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, PalletTown_EventScript_RivalStarterPC
 	msgbox Text_NoMoreRoomForPokemon
-	goto PalletTown_EventScript_RivalDeclined
+	playse SE_SELECT
+	setflag FLAG_TEMP_4
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox PalletTown_Text_RivalNoRoom
+	release
 	end
 
 PalletTown_EventScript_RivalHasBulbasaur::
@@ -576,13 +578,6 @@ PalletTown_EventScript_RivalHasSquirtle::
 	setvar VAR_TEMP_1, SPECIES_SQUIRTLE
 	setvar VAR_TEMP_4, SPECIES_CHARMANDER
 	return
-
-PalletTown_EventScript_RivalDeclined::
-	setflag FLAG_TEMP_4
-	textcolor NPC_TEXT_COLOR_MALE
-	msgbox PalletTown_Text_RivalDeclined
-	release
-	end
 
 PalletTown_EventScript_RivalStarterParty::
 	call PalletTown_EventScript_RivalStarterObtained

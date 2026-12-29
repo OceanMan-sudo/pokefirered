@@ -187,10 +187,22 @@ ViridianCity_Gym_Text_GymStatuePlayerWon::
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
+ViridianCity_Gym_Text_AgathaAfter::
+    .string "AGATHA: Still here? The LEAGUE is\n"
+    .string "that way.\p"
+    .string "Run along now, child!$"
+
+ViridianCity_Gym_Text_Gengar::
+    .string "GENGAR: Geng… gar… gar!$"
+
+ViridianCity_Gym_Text_GengarGrin::
+    .string "It's grinning at your shadow.$"
+
 ViridianCity_Gym_Text_Agatha::
     .string "AGATHA: Hm? Oh, it's you, child.\p"
     .string "You're wondering what an old woman\n"
-    .string "is doing in an empty GYM.\p"
+    .string "and her GENGAR are doing in an\l"
+    .string "empty GYM.\p"
     .string "GIOVANNI sat in this very spot for\n"
     .string "years. A GYM LEADER, and the\l"
     .string "BOSS of TEAM ROCKET besides!\p"
@@ -219,13 +231,12 @@ ViridianCity_Gym_Text_Agatha::
     .string "child, but don't think I've run out\l"
     .string "of tricks!$"
 
-ViridianCity_Gym_Text_AgathaAfter::
-    .string "AGATHA: Still here? The LEAGUE is\n"
-    .string "that way.\p"
-    .string "Run along now, child!$"
-
-ViridianCity_Gym_Text_Gengar::
-    .string "GENGAR: Geng… gar… gar!$"
-
-ViridianCity_Gym_Text_GengarGrin::
-    .string "It's grinning at your shadow.$"
+ViridianCity_Gym_Text_GymGuyAgatha::
+    .string "Yo, CHAMP! Boy, am I glad to see\n"
+    .string "you!\p"
+    .string "There's an old lady and a GENGAR\n"
+    .string "haunting this GYM!\p"
+    .string "She cackles! It grins! Then she\n"
+    .string "cackles some more!\p"
+    .string "I'm scared out of my wits! I'd run\n"
+    .string "for it, but my legs won't move!$"

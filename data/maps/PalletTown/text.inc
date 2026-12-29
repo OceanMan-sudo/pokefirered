@@ -103,21 +103,6 @@ PalletTown_Text_OakYouEnjoyingTraveling::
     .string "Hohoho.$"
 	
 
-PalletTown_Text_RivalWellWell::
-    .string "{RIVAL}: Well, well! If it isn't the\n"
-    .string "CHAMP! Took you long enough.\p"
-    .string "Weird being back here, huh? Same\n"
-    .string "grass. Same two houses. Gramps\l"
-    .string "still forgets my birthday.\p"
-    .string "You know, I beat the ELITE FOUR\n"
-    .string "first. I had it all figured out.\p"
-    .string "And then you walked in.\p"
-    .string "I used to think you were just\n"
-    .string "lucky. But nobody gets that lucky\l"
-    .string "THAT many times.\p"
-    .string "Don't let it go to your head,\n"
-    .string "though!$"
-
 PalletTown_Text_RivalOffer::
     .string "{RIVAL}: Here, I've got something\n"
     .string "for you. I caught another\l"
@@ -128,22 +113,6 @@ PalletTown_Text_RivalOffer::
     .string "{STR_VAR_1} you picked back at the\l"
     .string "LAB, I figured you could use the\l"
     .string "help!$"
-
-PalletTown_Text_RivalTakeStarter::
-    .string "Take the {STR_VAR_2}?$"
-
-PalletTown_Text_RivalRaiseItRight::
-    .string "{RIVAL}: Raise it right, or I'm\n"
-    .string "taking it back.\p"
-    .string "I'm heading to the LEAGUE soon. I\n"
-    .string "left something there, and I'm\l"
-    .string "getting it back!\p"
-    .string "Smell ya later!$"
-
-PalletTown_Text_RivalDeclined::
-    .string "{RIVAL}: What's the matter? Afraid\n"
-    .string "you can't handle another POKéMON?\p"
-    .string "Fine! I'll hang on to it for now.$"
 
 PalletTown_Text_RivalAfter::
     .string "{RIVAL}: Funny, isn't it? We both\n"
@@ -157,3 +126,30 @@ PalletTown_Text_RivalAfter::
     .string "lifetime to settle who's better.\p"
     .string "Here's to the battles ahead,\n"
     .string "{PLAYER}.$"
+
+PalletTown_Text_RivalWellWell::
+    .string "{RIVAL}: Well, well! If it isn't the\n"
+    .string "CHAMP! Took you long enough.\p"
+    .string "Weird being back here, huh? Same\n"
+    .string "grass. Same people. Gramps still\l"
+    .string "forgets my birthday.\p"
+    .string "You know, I beat the ELITE FOUR\n"
+    .string "first. I had it all figured out.\p"
+    .string "And then you walked in.\p"
+    .string "I used to think you were just\n"
+    .string "lucky. But nobody gets lucky THAT\l"
+    .string "many times.\p"
+    .string "Don't let it go to your head,\n"
+    .string "though!$"
+
+PalletTown_Text_RivalRaiseItRight::
+    .string "{RIVAL}: Raise it right.\p"
+    .string "I'm heading to the LEAGUE soon. I\n"
+    .string "left something there, and I'm\l"
+    .string "getting it back!\p"
+    .string "Smell ya later!$"
+
+PalletTown_Text_RivalNoRoom::
+    .string "{RIVAL}: What's the matter? No room\n"
+    .string "for another POKéMON?\p"
+    .string "Fine! I'll hang on to it for now.$"

@@ -136,3 +136,10 @@ ViridianCity_Text_GymSign::
 ViridianCity_Text_GymDoorsAreLocked::
     .string "VIRIDIAN GYM's doors are locked…$"
 
+ViridianCity_Text_ScaryLadyInGym::
+    .string "First the GYM was always closed.\n"
+    .string "Then the LEADER came back, and\l"
+    .string "then it was empty again!\p"
+    .string "Now there's a scary old lady in\n"
+    .string "there with a GENGAR!\p"
+    .string "What's next?$"

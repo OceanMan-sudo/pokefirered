@@ -144,3 +144,17 @@ SaffronCity_Dojo_Text_MasterKoichiNothingLeftToTeach::
     .string "even my own!\p"
     .string "Our DOJO's doors are always open\n"
     .string "to you!$"
+
+SaffronCity_Dojo_Text_Bruno::
+    .string "BRUNO: {PLAYER}! So you have found\n"
+    .string "me again!\p"
+    .string "Long before I joined the ELITE\n"
+    .string "FOUR, this was my GYM.\p"
+    .string "I threw my first punch on these\n"
+    .string "very mats. I lost my first battle\l"
+    .string "on them, too!\p"
+    .string "It does the spirit good to return to\n"
+    .string "where one began.\p"
+    .string "Train well, CHAMPION! I will see\n"
+    .string "you at the LEAGUE!\p"
+    .string "Hoo hah!$"

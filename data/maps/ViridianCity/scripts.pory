@@ -105,6 +105,14 @@ ViridianCity_EventScript_OldManGymLeaderReturned::
 	end
 
 ViridianCity_EventScript_OldManGymEmptyAgain::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, ViridianCity_EventScript_OldManGymStillEmpty
+	goto_if_unset FLAG_GOT_TM26_FROM_GIOVANNI, ViridianCity_EventScript_OldManGymStillEmpty
+	@ AGATHA and her GENGAR are inside (same conditions as in the gym)
+	msgbox ViridianCity_Text_ScaryLadyInGym
+	release
+	end
+
+ViridianCity_EventScript_OldManGymStillEmpty::
 	msgbox ViridianCity_Text_GymEmptyAgain
 	release
 	end

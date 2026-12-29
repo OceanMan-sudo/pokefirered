@@ -1020,7 +1020,7 @@ PalletTown_EventScript_ShowRival:
 # 541 "data/maps/PalletTown/scripts.pory"
 
 # 542 "data/maps/PalletTown/scripts.pory"
-@ He gives his own starter, the one strong against the player's. FLAG_TEMP_4 = turned it down on this visit
+@ He gives his own starter, the one strong against the player's. FLAG_TEMP_4 = there was no room for it on this visit
 # 543 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_Rival::
 # 544 "data/maps/PalletTown/scripts.pory"
@@ -1054,140 +1054,130 @@ PalletTown_EventScript_RivalOffer:
 # 558 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_RivalOffer
 # 559 "data/maps/PalletTown/scripts.pory"
-	playse SE_SELECT
+	closemessage
 # 560 "data/maps/PalletTown/scripts.pory"
 	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 561 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_RivalTakeStarter, MSGBOX_YESNO
-# 562 "data/maps/PalletTown/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_RivalDeclined
-# 563 "data/maps/PalletTown/scripts.pory"
 	givemon VAR_TEMP_1, 5
-# 564 "data/maps/PalletTown/scripts.pory"
+# 562 "data/maps/PalletTown/scripts.pory"
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, PalletTown_EventScript_RivalStarterParty
-# 565 "data/maps/PalletTown/scripts.pory"
+# 563 "data/maps/PalletTown/scripts.pory"
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, PalletTown_EventScript_RivalStarterPC
-# 566 "data/maps/PalletTown/scripts.pory"
+# 564 "data/maps/PalletTown/scripts.pory"
 	msgbox Text_NoMoreRoomForPokemon
-# 567 "data/maps/PalletTown/scripts.pory"
-	goto PalletTown_EventScript_RivalDeclined
-# 568 "data/maps/PalletTown/scripts.pory"
-	end
-# 569 "data/maps/PalletTown/scripts.pory"
-
-# 570 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_RivalHasBulbasaur::
-# 571 "data/maps/PalletTown/scripts.pory"
-	setvar VAR_TEMP_1, SPECIES_BULBASAUR
-# 572 "data/maps/PalletTown/scripts.pory"
-	setvar VAR_TEMP_4, SPECIES_SQUIRTLE
-# 573 "data/maps/PalletTown/scripts.pory"
-	return
-# 574 "data/maps/PalletTown/scripts.pory"
-
-# 575 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_RivalHasSquirtle::
-# 576 "data/maps/PalletTown/scripts.pory"
-	setvar VAR_TEMP_1, SPECIES_SQUIRTLE
-# 577 "data/maps/PalletTown/scripts.pory"
-	setvar VAR_TEMP_4, SPECIES_CHARMANDER
-# 578 "data/maps/PalletTown/scripts.pory"
-	return
-# 579 "data/maps/PalletTown/scripts.pory"
-
-# 580 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_RivalDeclined::
-# 581 "data/maps/PalletTown/scripts.pory"
+# 565 "data/maps/PalletTown/scripts.pory"
+	playse SE_SELECT
+# 566 "data/maps/PalletTown/scripts.pory"
 	setflag FLAG_TEMP_4
-# 582 "data/maps/PalletTown/scripts.pory"
+# 567 "data/maps/PalletTown/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 583 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_RivalDeclined
-# 584 "data/maps/PalletTown/scripts.pory"
+# 568 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_RivalNoRoom
+# 569 "data/maps/PalletTown/scripts.pory"
 	release
-# 585 "data/maps/PalletTown/scripts.pory"
+# 570 "data/maps/PalletTown/scripts.pory"
 	end
-# 586 "data/maps/PalletTown/scripts.pory"
+# 571 "data/maps/PalletTown/scripts.pory"
 
-# 587 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_RivalStarterParty::
-# 588 "data/maps/PalletTown/scripts.pory"
-	call PalletTown_EventScript_RivalStarterObtained
-# 589 "data/maps/PalletTown/scripts.pory"
-	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
-# 590 "data/maps/PalletTown/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_RivalRaiseItRight
-# 591 "data/maps/PalletTown/scripts.pory"
-	getpartysize
-# 592 "data/maps/PalletTown/scripts.pory"
-	subvar VAR_RESULT, 1
-# 593 "data/maps/PalletTown/scripts.pory"
-	copyvar VAR_0x8004, VAR_RESULT
-# 594 "data/maps/PalletTown/scripts.pory"
-	call EventScript_ChangePokemonNickname
-# 595 "data/maps/PalletTown/scripts.pory"
-	goto PalletTown_EventScript_RivalRaiseItRight
-# 596 "data/maps/PalletTown/scripts.pory"
-	end
-# 597 "data/maps/PalletTown/scripts.pory"
-
-# 598 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_RivalStarterPC::
-# 599 "data/maps/PalletTown/scripts.pory"
-	call PalletTown_EventScript_RivalStarterObtained
-# 600 "data/maps/PalletTown/scripts.pory"
-	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
-# 601 "data/maps/PalletTown/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_RivalStarterSentToPC
-# 602 "data/maps/PalletTown/scripts.pory"
-	call EventScript_NameReceivedBoxMon
-# 603 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_RivalStarterSentToPC:
-# 604 "data/maps/PalletTown/scripts.pory"
-	call EventScript_TransferredToPC
-# 605 "data/maps/PalletTown/scripts.pory"
-	goto PalletTown_EventScript_RivalRaiseItRight
-# 606 "data/maps/PalletTown/scripts.pory"
-	end
-# 607 "data/maps/PalletTown/scripts.pory"
-
-# 608 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_RivalStarterObtained::
-# 609 "data/maps/PalletTown/scripts.pory"
-	setvar VAR_RIVAL_QUEST, 1
-# 610 "data/maps/PalletTown/scripts.pory"
-	bufferspeciesname STR_VAR_1, VAR_TEMP_1
-# 611 "data/maps/PalletTown/scripts.pory"
-	playfanfare MUS_LEVEL_UP
-# 612 "data/maps/PalletTown/scripts.pory"
-	message Text_PlayerObtainedTheMon
-# 613 "data/maps/PalletTown/scripts.pory"
-	waitmessage
-# 614 "data/maps/PalletTown/scripts.pory"
-	waitfanfare
-# 615 "data/maps/PalletTown/scripts.pory"
+# 572 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_RivalHasBulbasaur::
+# 573 "data/maps/PalletTown/scripts.pory"
+	setvar VAR_TEMP_1, SPECIES_BULBASAUR
+# 574 "data/maps/PalletTown/scripts.pory"
+	setvar VAR_TEMP_4, SPECIES_SQUIRTLE
+# 575 "data/maps/PalletTown/scripts.pory"
 	return
-# 616 "data/maps/PalletTown/scripts.pory"
+# 576 "data/maps/PalletTown/scripts.pory"
 
-# 617 "data/maps/PalletTown/scripts.pory"
+# 577 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_RivalHasSquirtle::
+# 578 "data/maps/PalletTown/scripts.pory"
+	setvar VAR_TEMP_1, SPECIES_SQUIRTLE
+# 579 "data/maps/PalletTown/scripts.pory"
+	setvar VAR_TEMP_4, SPECIES_CHARMANDER
+# 580 "data/maps/PalletTown/scripts.pory"
+	return
+# 581 "data/maps/PalletTown/scripts.pory"
+
+# 582 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_RivalStarterParty::
+# 583 "data/maps/PalletTown/scripts.pory"
+	call PalletTown_EventScript_RivalStarterObtained
+# 584 "data/maps/PalletTown/scripts.pory"
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+# 585 "data/maps/PalletTown/scripts.pory"
+	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_RivalRaiseItRight
+# 586 "data/maps/PalletTown/scripts.pory"
+	getpartysize
+# 587 "data/maps/PalletTown/scripts.pory"
+	subvar VAR_RESULT, 1
+# 588 "data/maps/PalletTown/scripts.pory"
+	copyvar VAR_0x8004, VAR_RESULT
+# 589 "data/maps/PalletTown/scripts.pory"
+	call EventScript_ChangePokemonNickname
+# 590 "data/maps/PalletTown/scripts.pory"
+	goto PalletTown_EventScript_RivalRaiseItRight
+# 591 "data/maps/PalletTown/scripts.pory"
+	end
+# 592 "data/maps/PalletTown/scripts.pory"
+
+# 593 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_RivalStarterPC::
+# 594 "data/maps/PalletTown/scripts.pory"
+	call PalletTown_EventScript_RivalStarterObtained
+# 595 "data/maps/PalletTown/scripts.pory"
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+# 596 "data/maps/PalletTown/scripts.pory"
+	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_RivalStarterSentToPC
+# 597 "data/maps/PalletTown/scripts.pory"
+	call EventScript_NameReceivedBoxMon
+# 598 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_RivalStarterSentToPC:
+# 599 "data/maps/PalletTown/scripts.pory"
+	call EventScript_TransferredToPC
+# 600 "data/maps/PalletTown/scripts.pory"
+	goto PalletTown_EventScript_RivalRaiseItRight
+# 601 "data/maps/PalletTown/scripts.pory"
+	end
+# 602 "data/maps/PalletTown/scripts.pory"
+
+# 603 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_RivalStarterObtained::
+# 604 "data/maps/PalletTown/scripts.pory"
+	setvar VAR_RIVAL_QUEST, 1
+# 605 "data/maps/PalletTown/scripts.pory"
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+# 606 "data/maps/PalletTown/scripts.pory"
+	playfanfare MUS_LEVEL_UP
+# 607 "data/maps/PalletTown/scripts.pory"
+	message Text_PlayerObtainedTheMon
+# 608 "data/maps/PalletTown/scripts.pory"
+	waitmessage
+# 609 "data/maps/PalletTown/scripts.pory"
+	waitfanfare
+# 610 "data/maps/PalletTown/scripts.pory"
+	return
+# 611 "data/maps/PalletTown/scripts.pory"
+
+# 612 "data/maps/PalletTown/scripts.pory"
 PalletTown_EventScript_RivalRaiseItRight::
-# 618 "data/maps/PalletTown/scripts.pory"
+# 613 "data/maps/PalletTown/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 619 "data/maps/PalletTown/scripts.pory"
+# 614 "data/maps/PalletTown/scripts.pory"
 	msgbox PalletTown_Text_RivalRaiseItRight
+# 615 "data/maps/PalletTown/scripts.pory"
+	release
+# 616 "data/maps/PalletTown/scripts.pory"
+	end
+# 617 "data/maps/PalletTown/scripts.pory"
+
+# 618 "data/maps/PalletTown/scripts.pory"
+PalletTown_EventScript_RivalAfter::
+# 619 "data/maps/PalletTown/scripts.pory"
+	msgbox PalletTown_Text_RivalAfter
 # 620 "data/maps/PalletTown/scripts.pory"
 	release
 # 621 "data/maps/PalletTown/scripts.pory"
-	end
-# 622 "data/maps/PalletTown/scripts.pory"
-
-# 623 "data/maps/PalletTown/scripts.pory"
-PalletTown_EventScript_RivalAfter::
-# 624 "data/maps/PalletTown/scripts.pory"
-	msgbox PalletTown_Text_RivalAfter
-# 625 "data/maps/PalletTown/scripts.pory"
-	release
-# 626 "data/maps/PalletTown/scripts.pory"
 	end
 
 PalletTown_EventScript_HelloSign_Text_0:
