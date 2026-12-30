@@ -266,13 +266,34 @@ static u32 MixColors(u32 from, u32 to, s32 step, s32 numSteps)
     return RGB2(r, g, b);
 }
 
+// CONTINUE: the last picture of the recap is the place the player is in, first in grey, then getting its colours back
+// (RestoreScreenAfterPlayback, src/quest_log.c). The lights are on all the while and do the same (30 December 2026)
+bool32 DayNight_IsRecapEnding(void)
+{
+    return gGlobalFieldTintMode == QL_TINT_BACKUP_GRAYSCALE;
+}
+
+u32 DayNight_GetRecapColor(u32 color)
+{
+    u32 gray;
+
+    if (!DayNight_IsRecapEnding() || gQuestLogState == 0)
+        return color;
+    gray = ((color & 31) * 77 + ((color >> 5) & 31) * 151 + ((color >> 10) & 31) * 29) >> 8;
+    return RGB2(gray, gray, gray);
+}
+
 static void SetFieldColor(u32 palette, u32 colorNum, u32 color)
 {
     u32 offset = BG_PLTT_ID(palette) + colorNum;
 
+    color = DayNight_GetRecapColor(color);
     if (gPlttBufferUnfaded[offset] != color)
     {
         gPlttBufferUnfaded[offset] = color;
+        // The recap is bringing the colours back by itself
+        if (DayNight_IsRecapEnding() && gQuestLogState == 0)
+            return;
         // While the screen fades, the fade itself picks up the new colour
         if (!gPaletteFade.active && gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN)
             ApplyWeatherGammaShiftToPal(palette);
@@ -358,7 +379,8 @@ void DayNight_Update(bool32 canChange)
     {
         if (IsDayNightMap())
             time = GetTimeOfDay();
-        wantLights = (time == TIME_NIGHT || time == TIME_FIRST_LIGHT) && gGlobalFieldTintMode == QL_TINT_NONE
+        wantLights = (time == TIME_NIGHT || time == TIME_FIRST_LIGHT)
+                  && (gGlobalFieldTintMode == QL_TINT_NONE || DayNight_IsRecapEnding())
                   && (HasWindowTiles() || IsGatehouseUpstairs());
 
         if (gDayNightJustLoaded)
@@ -374,6 +396,11 @@ void DayNight_Update(bool32 canChange)
             sCopyWindows = wantLights;
             if (wantLights)
                 UpdateLightColors();
+        }
+        else if (DayNight_IsRecapEnding())
+        {
+            if (sLightsOn)
+                UpdateLightColors(); // the recap puts the usual colours back over them
         }
         else if (!ArePlayerFieldControlsLocked() && !gPaletteFade.active
               && gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN

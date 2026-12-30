@@ -31,6 +31,8 @@ void DayNight_TintBattleBackdrop(u32 offset, u32 count);
 bool8 IsNightForEvents(void);
 bool8 IsDaytimeForEvents(void);
 bool32 IsPlayerInThePast(void);
+bool32 DayNight_IsRecapEnding(void);
+u32 DayNight_GetRecapColor(u32 color);
 void DebugMenu_SetTimeOfDay(void);
 
 #endif // GUARD_DAY_NIGHT_H

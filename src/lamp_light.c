@@ -4,6 +4,8 @@
 // lights need no palette of their own. Other weather uses those numbers or the blending: no lights then.
 
 #include "global.h"
+#include "day_night.h"
+#include "quest_log.h"
 #include "gflib.h"
 #include "event_object_movement.h"
 #include "field_weather.h"
@@ -183,6 +185,22 @@ static void UpdateLamps(bool32 lookEverywhere)
         FindLamps(0, VIEW_WIDTH, 0, 1);
 }
 
+// What the light adds to the night colours in its middle: 15, 9 and 0
+static u32 GetLightColor(u32 colorNum)
+{
+    u32 strength = (colorNum + 1) * sLampLevel;
+
+    return DayNight_GetRecapColor(RGB2(strength * 15 / (NUM_COLORS * LEVELS), strength * 9 / (NUM_COLORS * LEVELS), 0));
+}
+
+// The recap on CONTINUE puts the usual colours back over the light's
+static bool32 AreLightColorsLost(void)
+{
+    u32 palette = 16 + gWeatherPtr->weatherPicSpritePalIndex;
+
+    return gPlttBufferUnfaded[palette * 16 + FIRST_COLOR + NUM_COLORS - 1] != GetLightColor(NUM_COLORS - 1);
+}
+
 static void SetLightColors(void)
 {
     u32 i;
@@ -190,13 +208,9 @@ static void SetLightColors(void)
 
     sColorLevel = sLampLevel;
     for (i = 0; i < NUM_COLORS; i++)
-    {
-        u32 strength = (i + 1) * sLampLevel;
-        // What the light adds to the night colours in its middle: 15, 9 and 0
-        gPlttBufferUnfaded[palette * 16 + FIRST_COLOR + i] = RGB2(strength * 15 / (NUM_COLORS * LEVELS),
-                                                                  strength * 9 / (NUM_COLORS * LEVELS),
-                                                                  0);
-    }
+        gPlttBufferUnfaded[palette * 16 + FIRST_COLOR + i] = GetLightColor(i);
+    if (DayNight_IsRecapEnding() && gQuestLogState == 0)
+        return; // the recap is bringing the colours back by itself
     if (!gPaletteFade.active && gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN)
         CpuCopy16(&gPlttBufferUnfaded[palette * 16 + FIRST_COLOR], &gPlttBufferFaded[palette * 16 + FIRST_COLOR], NUM_COLORS * 2);
 }
@@ -245,7 +259,7 @@ void LampLights_Update(u32 level)
     {
         if (sColorLevel == 0)
             UpdateLamps(TRUE);
-        if (sColorLevel != level)
+        if (sColorLevel != level || AreLightColorsLost())
             SetLightColors();
         UpdateLamps(FALSE);
     }
