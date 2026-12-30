@@ -33,3 +33,8 @@ script MtMoon_Square_Shop_EventScript_Woman {
     release
     end
 }
+
+script MtMoon_Square_Shop_EventScript_Shelves {
+    msgbox(format("The shelves are full of CLEFAIRY souvenirs!", 200), MSGBOX_SIGN)
+    end
+}

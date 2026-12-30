@@ -256,7 +256,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CLEFAIRY",
-      "x": 33,
+      "x": 44,
       "y": 36,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -266,6 +266,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0x0",
       "flag": "FLAG_TEMP_2"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST",
+      "x": 44,
+      "y": 37,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MtMoon_1F_EventScript_MeadowGuard",
+      "flag": "FLAG_TEMP_3"
     }
   ],
   "warp_events": [
@@ -298,18 +312,11 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 33,
+      "x": 44,
       "y": 37,
       "elevation": 3,
       "dest_map": "MAP_MT_MOON_SQUARE",
       "dest_warp_id": "1"
-    },
-    {
-      "x": 11,
-      "y": 37,
-      "elevation": 3,
-      "dest_map": "MAP_MT_MOON_SQUARE",
-      "dest_warp_id": "2"
     }
   ],
   "coord_events": [
@@ -342,7 +349,7 @@
     },
     {
       "type": "trigger",
-      "x": 26,
+      "x": 40,
       "y": 33,
       "elevation": 3,
       "var": "VAR_TEMP_3",
@@ -351,7 +358,7 @@
     },
     {
       "type": "trigger",
-      "x": 27,
+      "x": 41,
       "y": 33,
       "elevation": 3,
       "var": "VAR_TEMP_3",
@@ -360,7 +367,7 @@
     },
     {
       "type": "trigger",
-      "x": 28,
+      "x": 42,
       "y": 33,
       "elevation": 3,
       "var": "VAR_TEMP_3",
@@ -369,7 +376,7 @@
     },
     {
       "type": "trigger",
-      "x": 29,
+      "x": 43,
       "y": 33,
       "elevation": 3,
       "var": "VAR_TEMP_3",
@@ -378,7 +385,7 @@
     },
     {
       "type": "trigger",
-      "x": 30,
+      "x": 44,
       "y": 33,
       "elevation": 3,
       "var": "VAR_TEMP_3",
@@ -387,7 +394,7 @@
     },
     {
       "type": "trigger",
-      "x": 31,
+      "x": 45,
       "y": 33,
       "elevation": 3,
       "var": "VAR_TEMP_3",
@@ -396,35 +403,8 @@
     },
     {
       "type": "trigger",
-      "x": 32,
-      "y": 33,
-      "elevation": 3,
-      "var": "VAR_TEMP_3",
-      "var_value": "1",
-      "script": "MtMoon_1F_EventScript_ClefairyHopsOut"
-    },
-    {
-      "type": "trigger",
-      "x": 36,
-      "y": 33,
-      "elevation": 3,
-      "var": "VAR_TEMP_3",
-      "var_value": "1",
-      "script": "MtMoon_1F_EventScript_ClefairyHopsOut"
-    },
-    {
-      "type": "trigger",
-      "x": 37,
-      "y": 33,
-      "elevation": 3,
-      "var": "VAR_TEMP_3",
-      "var_value": "1",
-      "script": "MtMoon_1F_EventScript_ClefairyHopsOut"
-    },
-    {
-      "type": "trigger",
-      "x": 38,
-      "y": 33,
+      "x": 39,
+      "y": 32,
       "elevation": 3,
       "var": "VAR_TEMP_3",
       "var_value": "1",
@@ -441,16 +421,7 @@
     },
     {
       "type": "trigger",
-      "x": 40,
-      "y": 33,
-      "elevation": 3,
-      "var": "VAR_TEMP_3",
-      "var_value": "1",
-      "script": "MtMoon_1F_EventScript_ClefairyHopsOut"
-    },
-    {
-      "type": "trigger",
-      "x": 40,
+      "x": 39,
       "y": 34,
       "elevation": 3,
       "var": "VAR_TEMP_3",
@@ -459,7 +430,7 @@
     },
     {
       "type": "trigger",
-      "x": 40,
+      "x": 39,
       "y": 35,
       "elevation": 3,
       "var": "VAR_TEMP_3",
@@ -468,7 +439,7 @@
     },
     {
       "type": "trigger",
-      "x": 40,
+      "x": 39,
       "y": 36,
       "elevation": 3,
       "var": "VAR_TEMP_3",
@@ -477,7 +448,7 @@
     },
     {
       "type": "trigger",
-      "x": 40,
+      "x": 39,
       "y": 37,
       "elevation": 3,
       "var": "VAR_TEMP_3",

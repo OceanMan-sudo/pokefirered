@@ -1,6 +1,6 @@
 """MT. MOON SQUARE (29 December 2026): python3 dev_scripts/mt_moon_square/build.py <pokemonHnS folder>
 Run once from the project folder. Writes gTileset_MtMoonSquare (General's palettes plus Heart & Soul's lamp post, metatiles
-640-642), data/layouts/MtMoon_Square (square.txt's tiles with Heart & Soul's walkable squares) and data/layouts/MtMoon_Square_Shop.
+640-642, and the edge above the pond, 643), data/layouts/MtMoon_Square (square.txt's tiles with Heart & Soul's walkable squares) and data/layouts/MtMoon_Square_Shop.
 Porymap edits to the two maps are lost if it is run again."""
 import os, shutil, struct, sys
 from PIL import Image
@@ -30,8 +30,9 @@ for k, m in enumerate((42, 50, 58)):
     g = gen[grass[k] * 8:grass[k] * 8 + 4]; top = [(NEW[v & 1023] if v & 1023 in NEW else 640) | v & 0xFC00 if v & 1023 in NEW else 0 for v in hm[m * 8 + 4:m * 8 + 8]]
     if k == 0: top[:2] = [0, 0] if hm[m * 8 + 4] & 1023 not in NEW else top[:2]
     out += list(g) + top
+out += gen[307 * 8:307 * 8 + 8]                                # the edge above the pond, which now stops steps across it (0x32)
 wr(T + "metatiles.bin", "H", out)
-wr(T + "metatile_attributes.bin", "I", [0, 0, 1 << 29])  # the post hides the player behind it; its foot doesn't
+wr(T + "metatile_attributes.bin", "I", [0, 0, 1 << 29, 0x32])  # the post hides the player behind it; its foot doesn't
 # ---- the square ----
 M = [[int(v) for v in l.split()] for l in open("dev_scripts/mt_moon_square/square.txt")]
 hb = rd(H + "data/layouts/MtMoon_Outside/map.bin")
@@ -40,19 +41,13 @@ for y in range(29):
     for x in range(49):
         m, a = M[y][x], hb[y * 49 + x] >> 10
         if m in (113, 167) or y < 2 or x < 4: a = 1              # mountain around the square
-        elif a == 0: a = 3 << 2 if m != 307 else a                # flowers and grass: plain ground
+        elif a == 0 or m == 643: a = 3 << 2                       # flowers, grass and the pond's edge: plain ground
         if m == 169: a = 0x30a9 >> 10                             # cave doors, as on Route 4
+        if (x, y) == (36, 22): a |= 1                             # was a cave door in Heart & Soul (owner: one way in only)
         B.append(m | a << 10)
 S = "data/layouts/MtMoon_Square/"
 wr(S + "map.bin", "H", B); wr(S + "border.bin", "H", [113 | 1 << 10] * 4)
-# ---- the gift shop: Seven Island's house (Building + SeafoamIslands) with shelves, crates and a display table ----
-R = list(rd("data/layouts/SevenIsland_House_Room1/map.bin")); w = 11
-R = [R[y * w:y * w + w] for y in range(9)]
-for y in range(3): R[y][3], R[y][4] = R[y][0], R[y][1]           # one more shelf
-wall = [R[y][8] for y in range(3)]
-for y in range(3): R[y][2] = wall[y]
-R[0][5], R[1][5], R[2][5] = 0x180 | 1 << 10, 0x181 | 1 << 10, 0x182 | 3 << 12
-R[2][5] |= 1 << 10
-for y in (4, 5): R[y][4] = R[y][7] = R[4][3]                      # no chairs
+# ---- the gift shop: the Safari Zone rest house's room as it is (its first idea, a made-up room, looked wrong) ----
 D = "data/layouts/MtMoon_Square_Shop/"
-wr(D + "map.bin", "H", [v for r in R for v in r]); shutil.copy("data/layouts/SevenIsland_House_Room1/border.bin", D + "border.bin")
+os.makedirs(D, exist_ok=True)
+for f in ("map.bin", "border.bin"): shutil.copy("data/layouts/SafariZone_RestHouse/" + f, D + f)

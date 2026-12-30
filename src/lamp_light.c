@@ -218,7 +218,8 @@ void LampLights_Update(u32 level)
     }
 
     sLampLevel = level;
-    if (gWeatherPtr->currBlendEVA != 16 || gWeatherPtr->currBlendEVB != 16)
+    // The register too: coming out of a door sets it without gWeather knowing, and the lights turned black (29 December 2026)
+    if (gWeatherPtr->currBlendEVA != 16 || gWeatherPtr->currBlendEVB != 16 || GetGpuReg(REG_OFFSET_BLDALPHA) != BLDALPHA_BLEND(16, 16))
         Weather_SetBlendCoeffs(16, 16);
 
     // The graphics are gone after every new map or screen, and the sprites and colours with them

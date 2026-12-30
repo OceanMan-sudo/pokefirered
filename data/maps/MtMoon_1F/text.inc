@@ -154,5 +154,14 @@ MtMoon_1F_Text_RocketTrioAgain::
     .string "cave is still closed!$"
 
 MtMoon_1F_Text_ClefairyHoppedOut::
-    .string "A CLEFAIRY hopped outside!\p"
-    .string "Was that opening always there?$"
+    .string "A CLEFAIRY hopped outside!$"
+
+MtMoon_1F_Text_MeadowGuard::
+    .string "Sorry, nobody gets past here!\p"
+    .string "Our team is studying the meadow\n"
+    .string "outside. It's MT. MOON SQUARE.\p"
+    .string "They say CLEFAIRY gather there\n"
+    .string "at night, but they're very shy.\p"
+    .string "We can't let just anyone in.\p"
+    .string "Now, if you were the CHAMPION,\n"
+    .string "that would be another story!$"

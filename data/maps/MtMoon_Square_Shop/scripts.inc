@@ -60,6 +60,12 @@ MtMoon_Square_Shop_EventScript_Woman_2:
 	goto MtMoon_Square_Shop_EventScript_Woman_1
 
 
+MtMoon_Square_Shop_EventScript_Shelves::
+# 38 "data/maps/MtMoon_Square_Shop/scripts.pory"
+	msgbox MtMoon_Square_Shop_EventScript_Shelves_Text_0, MSGBOX_SIGN
+	end
+
+
 MtMoon_Square_Shop_EventScript_Woman_Text_0:
 # 29 "data/maps/MtMoon_Square_Shop/scripts.pory"
 	.string "Shh! It's dark out.\p"
@@ -73,3 +79,8 @@ MtMoon_Square_Shop_EventScript_Woman_Text_1:
 	.string "But you should see it after dark.\n"
 	.string "That's when the CLEFAIRY come out\l"
 	.string "to play!$"
+
+MtMoon_Square_Shop_EventScript_Shelves_Text_0:
+# 38 "data/maps/MtMoon_Square_Shop/scripts.pory"
+	.string "The shelves are full of CLEFAIRY\n"
+	.string "souvenirs!$"

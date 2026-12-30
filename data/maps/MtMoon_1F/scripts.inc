@@ -8,7 +8,6 @@
 
 MtMoon_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, MtMoon_1F_OnTransition
-	map_script MAP_SCRIPT_ON_LOAD, MtMoon_1F_OnLoad
 	.byte 0
 
 MtMoon_1F_OnTransition::
@@ -21,22 +20,10 @@ MtMoon_1F_OnTransition::
 	call_if_set FLAG_SYS_GAME_CLEAR, MtMoon_1F_EventScript_TryReadyClefairy
 	end
 
-@ MT. MOON SQUARE (owner, 29 December 2026; docs/owner_notes/2026-12-29_jirachi.md): once the player is Champion, the south
-@ wall has two openings to it, at (33, 37) and (11, 37). The first time the player comes near the first one, a CLEFAIRY hops out.
-@ The warps are always there, but plain floor doesn't use them.
-MtMoon_1F_OnLoad::
-	goto_if_unset FLAG_SYS_GAME_CLEAR, EventScript_Return
-	setmetatile 33, 37, 0x287, 0
-	setmetatile 32, 38, 0x2C8, 1
-	setmetatile 33, 38, 0x2C9, 1
-	setmetatile 34, 38, 0x2CA, 1
-	setmetatile 11, 37, 0x287, 0
-	setmetatile 10, 38, 0x2C8, 1
-	setmetatile 11, 38, 0x2C9, 1
-	setmetatile 12, 38, 0x2CA, 1
-	end
-
+@ MT. MOON SQUARE (owner, 29 December 2026; docs/owner_notes/2026-12-29_jirachi.md): its opening is in the south wall at (44, 37).
+@ A SCIENTIST stands in it until the player is Champion. The first time the player comes near after that, a CLEFAIRY hops out.
 MtMoon_1F_EventScript_TryReadyClefairy::
+	setflag FLAG_TEMP_3
 	goto_if_ne VAR_JIRACHI_QUEST, 0, EventScript_Return
 	clearflag FLAG_TEMP_2
 	setvar VAR_TEMP_3, 1
@@ -61,6 +48,10 @@ MtMoon_1F_EventScript_ClefairyHopsOut::
 	msgbox MtMoon_1F_Text_ClefairyHoppedOut
 	closemessage
 	releaseall
+	end
+
+MtMoon_1F_EventScript_MeadowGuard::
+	msgbox MtMoon_1F_Text_MeadowGuard, MSGBOX_NPC
 	end
 
 MtMoon_1F_Movement_ClefairyHop::

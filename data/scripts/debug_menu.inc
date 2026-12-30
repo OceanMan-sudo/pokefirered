@@ -1029,7 +1029,7 @@ EventScript_DebugLegendJirachi::
 	clearflag FLAG_JIRACHI_WISH_RIGHT
 	clearflag FLAG_JIRACHI_WISH_BOTTOM
 	call EventScript_DebugBeforeWarp
-	warp MAP_MT_MOON_1F, 31, 30
+	warp MAP_MT_MOON_1F, 43, 27
 	waitstate
 	releaseall
 	end

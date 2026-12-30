@@ -1,5 +1,4 @@
-"""Mockup only (29 December 2026): MT. MOON SQUARE in FireRed's own tiles (General + MtMoonSquare), and the new opening
-in Mt. Moon 1F. Writes pictures, not game files.
+"""Mockup only (29 December 2026): MT. MOON SQUARE in FireRed's own tiles (General + MtMoonSquare). Writes pictures, not game files.
 Usage: python3 dev_scripts/mt_moon_square/mockup.py OUT_DIR HOENN_SHEET.png"""
 import sys, os
 from PIL import Image, ImageDraw
@@ -34,7 +33,7 @@ def frame(path, n, w, h):
     f = f.convert("RGBA"); f.putalpha(a); return f
 P = "graphics/object_events/pics/"
 clef = lambda n: frame(P + "pokemon/clefairy.png", n, 16, 16)
-red_up, red_down = frame(P + "people/red_normal.png", 1, 16, 32), frame(P + "people/red_normal.png", 0, 16, 32)
+red_up = frame(P + "people/red_normal.png", 1, 16, 32)
 s = Image.open(sheet).convert("RGB"); j = s.crop((455, 1290+64, 487, 1290+96)).convert("RGBA"); bg = j.getpixel((1, 1))
 j.putdata([(0, 0, 0, 0) if p == bg else p for p in j.get_flattened_data()])
 def put(im, f, x, y): im.paste(f, (x*16 + 8 - f.width//2, y*16 + 16 - f.height), f)
@@ -45,11 +44,3 @@ big(square, 2).save(os.path.join(out, "mt_moon_square_day.png"))
 a = square.copy(); put(a, clef(0), 8, 11); put(a, clef(0), 18, 11); put(a, clef(0), 13, 16); put(a, red_up, 13, 19)
 put(a, j, 13, 11)
 big(night(a), 2).save(os.path.join(out, "mt_moon_square_night.png"))
-# Mt. Moon 1F: the new opening in the south wall
-c = load("LAYOUT_MT_MOON_1F"); w = c["w"]
-B = [[c["blocks"][y*w+x] & 1023 for x in range(w)] for y in range(c["h"])]
-before = draw(c, [r[14:42] for r in B[28:40]])
-B[37][33] = 647; B[38][32:35] = [712, 713, 714]
-after = draw(c, [r[14:42] for r in B[28:40]]); put(after, clef(0), 33-14, 36-28); put(after, red_down, 29-14, 34-28)
-im = Image.new("RGB", (before.width, before.height*2 + 8), "white"); im.paste(before, (0, 0)); im.paste(after, (0, before.height+8))
-big(im, 2).save(os.path.join(out, "mt_moon_1f_opening.png"))

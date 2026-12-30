@@ -1,6 +1,8 @@
 # MT. MOON SQUARE (owner, 29 December 2026; docs/owner_notes/2026-12-29_jirachi.md). VAR_JIRACHI_QUEST: 0 nothing, 1 the CLEFAIRY
 # went out of Mt. Moon 1F, 2 JIRACHI was seen and the three CLEFAIRY have their notes, 3 the player has JIRACHI. All of it is
-# at night only. The gate's triggers (row 18) must cover the whole way into the garden. VAR_TEMP_1: 0 the gate is armed.
+# at night only. The gate's triggers (row 18) must cover the whole way into the garden.
+# A step trigger that starts a script which changes nothing starts it again every frame, and the player can't move any more. So the
+# rows on both sides of the gate (17 and 19) run ReadyGate, which stops nobody, and it sets VAR_TEMP_1 to 2 only if there is a scene.
 const LOCALID_SQUARE_CLEFAIRY_LEFT = 1
 const LOCALID_SQUARE_CLEFAIRY_RIGHT = 2
 const LOCALID_SQUARE_CLEFAIRY_BOTTOM = 3
@@ -19,9 +21,6 @@ mapscripts MtMoon_Square_MapScripts {
                 clearflag(FLAG_TEMP_3)
                 clearflag(FLAG_TEMP_4)
             }
-            if (var(VAR_JIRACHI_QUEST) == 3 || !flag(FLAG_JIRACHI_WISH_LEFT) || !flag(FLAG_JIRACHI_WISH_RIGHT) || !flag(FLAG_JIRACHI_WISH_BOTTOM)) {
-                setvar(VAR_TEMP_1, 1)
-            }
         }
     }
 }
@@ -31,16 +30,34 @@ script MtMoon_Square_EventScript_Sign {
     end
 }
 
-script MtMoon_Square_EventScript_Gate {
+script MtMoon_Square_EventScript_ReadyGate {
+    setvar(VAR_TEMP_1, 0)
+    if (var(VAR_JIRACHI_QUEST) == 3) {
+        end
+    }
+    if (var(VAR_JIRACHI_QUEST) == 2 && (!flag(FLAG_JIRACHI_WISH_LEFT) || !flag(FLAG_JIRACHI_WISH_RIGHT) || !flag(FLAG_JIRACHI_WISH_BOTTOM))) {
+        end
+    }
     specialvar(VAR_RESULT, IsNightForEvents)
     if (var(VAR_RESULT) == FALSE) {
         end
     }
+    if (flag(FLAG_TEMP_6)) { # told once that there is no room
+        specialvar(VAR_RESULT, HasRoomForGiftMon)
+        if (var(VAR_RESULT) == FALSE) {
+            end
+        }
+    }
+    setvar(VAR_TEMP_1, 2)
+    end
+}
+
+script MtMoon_Square_EventScript_Gate {
     if (var(VAR_JIRACHI_QUEST) == 2) {
         goto(MtMoon_Square_EventScript_WishesCameTrue)
     }
     lockall
-    setvar(VAR_TEMP_1, 1)
+    setvar(VAR_TEMP_1, 0)
     special(QuestLog_CutRecording)
     call(MtMoon_Square_EventScript_StepInside)
     delay(30)
@@ -125,17 +142,15 @@ script MtMoon_Square_EventScript_JirachiComesDown {
 
 script MtMoon_Square_EventScript_WishesCameTrue {
     lockall
+    setvar(VAR_TEMP_1, 0)
     specialvar(VAR_RESULT, HasRoomForGiftMon)
     if (var(VAR_RESULT) == FALSE) {
-        if (!flag(FLAG_TEMP_6)) { # once per visit
-            setflag(FLAG_TEMP_6)
-            msgbox(format("The pond is shimmering…\pYou may need room for another POKéMON.", 200))
-            closemessage
-        }
+        setflag(FLAG_TEMP_6)
+        msgbox(format("The pond is shimmering…\pYou may need room for another POKéMON.", 200))
+        closemessage
         releaseall
         end
     }
-    setvar(VAR_TEMP_1, 1)
     special(QuestLog_CutRecording)
     call(MtMoon_Square_EventScript_StepInside)
     # If night fell while the player was here, they aren't out yet
@@ -199,9 +214,9 @@ script MtMoon_Square_EventScript_WishesCameTrue {
             waitstate
             lockall
         }
-        setvar(VAR_TEMP_2, SPECIES_JIRACHI)
-        copyvar(VAR_TEMP_1, VAR_TEMP_2) # EventScript_TransferredToPC names the species in VAR_TEMP_1; the gate stays off with it
+        setvar(VAR_TEMP_1, SPECIES_JIRACHI) # EventScript_TransferredToPC names the species in VAR_TEMP_1
         call(EventScript_TransferredToPC)
+        setvar(VAR_TEMP_1, 0)
         closemessage
     }
     releaseall

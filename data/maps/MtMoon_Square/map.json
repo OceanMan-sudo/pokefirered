@@ -81,18 +81,11 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 36,
-      "y": 22,
-      "elevation": 0,
-      "dest_map": "MAP_MT_MOON_1F",
-      "dest_warp_id": "4"
-    },
-    {
       "x": 32,
       "y": 10,
       "elevation": 0,
       "dest_map": "MAP_MT_MOON_1F",
-      "dest_warp_id": "5"
+      "dest_warp_id": "4"
     }
   ],
   "coord_events": [
@@ -102,7 +95,7 @@
       "y": 18,
       "elevation": 3,
       "var": "VAR_TEMP_1",
-      "var_value": "0",
+      "var_value": "2",
       "script": "MtMoon_Square_EventScript_Gate"
     },
     {
@@ -111,7 +104,7 @@
       "y": 18,
       "elevation": 3,
       "var": "VAR_TEMP_1",
-      "var_value": "0",
+      "var_value": "2",
       "script": "MtMoon_Square_EventScript_Gate"
     },
     {
@@ -120,8 +113,62 @@
       "y": 18,
       "elevation": 3,
       "var": "VAR_TEMP_1",
-      "var_value": "0",
+      "var_value": "2",
       "script": "MtMoon_Square_EventScript_Gate"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 19,
+      "elevation": 3,
+      "var": "0x0",
+      "var_value": "0",
+      "script": "MtMoon_Square_EventScript_ReadyGate"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 19,
+      "elevation": 3,
+      "var": "0x0",
+      "var_value": "0",
+      "script": "MtMoon_Square_EventScript_ReadyGate"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 19,
+      "elevation": 3,
+      "var": "0x0",
+      "var_value": "0",
+      "script": "MtMoon_Square_EventScript_ReadyGate"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 17,
+      "elevation": 3,
+      "var": "0x0",
+      "var_value": "0",
+      "script": "MtMoon_Square_EventScript_ReadyGate"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 17,
+      "elevation": 3,
+      "var": "0x0",
+      "var_value": "0",
+      "script": "MtMoon_Square_EventScript_ReadyGate"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 17,
+      "elevation": 3,
+      "var": "0x0",
+      "var_value": "0",
+      "script": "MtMoon_Square_EventScript_ReadyGate"
     }
   ],
   "bg_events": [
