@@ -2,6 +2,8 @@
 apt-get update && apt-get install -y binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev libmgba-dev; agbcc into tools/agbcc; make
 gcc -shared -fPIC -O2 -o /tmp/m.so dev_scripts/emulator/m.c -lmgba
 from emu import *; init(); start()   # postgame-ish save in the player's room; then warp('MAP_...', x, y), press(A), shot(file)
+On an ARM machine tools/poryscript/poryscript (x86) does not run: build github.com/huderlem/poryscript 3.5.2 with go and
+use make SCRIPT=/path/to/it (same output, compared 30 December 2026).
 Save states stop working after a rebuild (addresses move). mew_example.py: battle helpers from the MEW tests."""
 import ctypes as C, subprocess, os, re
 from PIL import Image
