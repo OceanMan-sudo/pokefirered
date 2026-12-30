@@ -47,7 +47,8 @@ for y in range(29):
         B.append(m | a << 10)
 S = "data/layouts/MtMoon_Square/"
 wr(S + "map.bin", "H", B); wr(S + "border.bin", "H", [113 | 1 << 10] * 4)
-# ---- the gift shop: the Safari Zone rest house's room as it is (its first idea, a made-up room, looked wrong) ----
-D = "data/layouts/MtMoon_Square_Shop/"
-os.makedirs(D, exist_ok=True)
-for f in ("map.bin", "border.bin"): shutil.copy("data/layouts/SafariZone_RestHouse/" + f, D + f)
+# ---- the house: FireRed's standard house (LAYOUT_HOUSE4) without the notice on its wall (owner: no bells and whistles) ----
+D, w = "data/layouts/MtMoon_Square_Shop/", 11
+R = list(rd("data/layouts/House4/map.bin"))
+for y in (0, 1): R[y * w + 9] = R[y * w + 8]
+wr(D + "map.bin", "H", R); shutil.copy("data/layouts/House4/border.bin", D + "border.bin")

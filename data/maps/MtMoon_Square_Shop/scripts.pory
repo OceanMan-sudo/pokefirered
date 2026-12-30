@@ -1,4 +1,4 @@
-# The gift shop at MT. MOON SQUARE (29 December 2026), as in Heart & Soul
+# The house at MT. MOON SQUARE (29 December 2026): the man sells what Heart & Soul's gift shop has
 mapscripts MtMoon_Square_Shop_MapScripts {}
 
 script MtMoon_Square_Shop_EventScript_Clerk {
@@ -31,10 +31,5 @@ script MtMoon_Square_Shop_EventScript_Woman {
         msgbox(format("It's pretty here, isn't it?\pBut you should see it after dark. That's when the CLEFAIRY come out to play!", 200))
     }
     release
-    end
-}
-
-script MtMoon_Square_Shop_EventScript_Shelves {
-    msgbox(format("The shelves are full of CLEFAIRY souvenirs!", 200), MSGBOX_SIGN)
     end
 }
