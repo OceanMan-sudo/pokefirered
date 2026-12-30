@@ -10,7 +10,9 @@ while q:
         if 0<=Y<H and 0<=X<W and not seen[Y,X] and bg[Y,X]: seen[Y,X]=1; q.append((Y,X))
 fg=~seen
 rows=[(43,280),(280,529),(529,765)]; cols=[(260,440),(520,695),(770,945),(1025,1200)]
-NH=19
+NH=19 # as tall as the YOUNGSTER
+# As wide as OAK, 14 pixels (owner): cut at 16, then one column goes from each half, so the face stays sharp
+DROP={0:(3,12),1:(3,12),2:(3,12)} # front, back, side
 def frame(r,c):
     y0,y1=rows[r]; x0,x1=cols[c]; f=fg[y0:y1,x0:x1]
     xs=np.where(f.sum(0)>2)[0]; l=x0+xs[0]; w=xs[-1]+1-xs[0]
@@ -42,6 +44,9 @@ for n,(o,m) in enumerate(F):
     for y in range(32):
         for x in range(16):
             if m[y,x]: sh.putpixel((n*16+x,y),int(((K-o[y,x])**2).sum(1).argmin())+1)
+for n,(r,c) in enumerate(order):
+    f=np.array(sh.crop((n*16,0,n*16+16,32))); keep=[x for x in range(16) if x not in DROP[r]]
+    g=np.zeros((32,16),'uint8'); g[:,1:15]=f[:,keep]; sh.paste(Image.fromarray(g),(n*16,0))
 sh.save('sammy.png'); open('sammy.pal','w',newline='').write('JASC-PAL\r\n0100\r\n16\r\n'+''.join('%d %d %d\r\n'%c for c in pal))
 R='/home/claude/pokefirered/'
 def rgba(im):
@@ -56,7 +61,7 @@ def sep(c,t=(300,250,180)):
     r,g,b=[int(v)>>3 for v in c]; y=(r*76+g*151+b*29)>>8
     return tuple(min(31,(k*y)>>8)*255//31 for k in t)
 subprocess.run(['python3','dev_scripts/render_map.py','.','LAYOUT_CRYSTALMERE','/home/claude/prev/_m.png'],cwd=R,check=True)
-im=Image.open('_m.png').convert('RGBA'); im.alpha_composite(S.crop((16,0,32,32)),(21*16,21*16-16)); im.alpha_composite(S.crop((0,0,16,32)),(18*16,22*16-16)); im.alpha_composite(ref('youngster'),(24*16,22*16-16))
+im=Image.open('_m.png').convert('RGBA'); im.alpha_composite(S.crop((16,0,32,32)),(21*16,21*16-16)); im.alpha_composite(S.crop((0,0,16,32)),(18*16,22*16-16)); im.alpha_composite(ref('prof_oak'),(24*16,22*16-16))
 im=im.crop((224,224,464,384)).convert('RGB'); s=Image.new('RGB',im.size); s.putdata([sep(c) for c in im.getdata()])
 o=Image.new('RGB',(1460,490),(255,255,255)); o.paste(im.resize((720,480),0),(5,5)); o.paste(s.resize((720,480),0),(735,5)); o.save('sammy_lake.png')
 print(pal)
