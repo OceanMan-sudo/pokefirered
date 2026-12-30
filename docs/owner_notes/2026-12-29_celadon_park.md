@@ -61,5 +61,17 @@ Limits: 274 free tiles, palettes 10 to 12. The arcs in front of the houses (row 
    **Asked, not answered:** does he fill it in, or does Claude draft one for him to edit? Does the bug-catching contest interest him (then the table leans towards Bug types)?
 2. **People, trainers, a few more items,** and his review of the draft texts (attendant, old man, signs, BEAUTY).
 3. **Gym leader rematches** in one cottage. TORY no longer needs the other one, so its use is open.
-4. **Idea: a bug-catching contest,** as in the National Park. A bigger job; assess it before building.
+4. **Idea: a bug-catching contest,** as in the National Park: assessed 30 December, [below](#bug-catching-contest-assessed-30-december-nothing-built). Waiting for the owner's yes or no.
 5. Heart & Soul's `mus_hg_national_park.mid` (offered earlier, not answered; Celadon's song plays now).
+
+## Bug-catching contest: assessed 30 December, nothing built
+**Owner (30 December):** the park opens after Lavender, about a third of the way in, so scale it for that. Talk to the receptionist by day to enter a copy of the park with no people, closed houses and its own encounters. Not set on it: only if it is easy work. Asked for Johto's scoring and whether Heart & Soul's can be used.
+
+**Verdict: medium, low risk**, roughly the size of the Cycling Road time trial. Read, not built or tested:
+- **Second map:** can use the park's own layout (`LAYOUT_CELADON_PARK`), so Porymap tile edits reach both and the lamps work (they go by tileset). No people; no cottage warps, so the doors stay shut.
+- **Heart & Soul (`src/bug_contest.c`, `data/scripts/bug_contest.inc`, `Gate_NationalPark`):** good pattern for the flow (entry, one POKeMON, balls, timer, RETIRE, whiting out). **Don't copy its judging:** it only looks at max HP plus a dice roll, always against the same two rivals (SHAUN, BELINDA), at fixed levels.
+- **Real scoring:** pret/pokeheartgold `src/overlay_bug_contest.c`. Score = species points (60, 80 or 100) + level x 100 / that species' top contest level + IV total x 100 / 186 + HP left x 100 / max HP; at most 400. Five rivals drawn from ten, each a base score plus or minus a random amount (`files/data/mushi/mushi_trainer.csv`; encounters in `mushi_encount.csv`). Level is relative, so our levels can be higher without touching the formula.
+- **Already in the hack:** SAFARI BALLS and the Safari's RETIRE menu, `SavePlayerParty`/`LoadPlayerParty` (space in the save block, no new memory), the time trial's timer box, day/night.
+- **Needs care:** the party must always come back (time up, balls gone, RETIRE, fainting, no catch); no saving inside; keeping one catch or swapping it; a full party and PC; night falling mid-contest; balls only from the contest.
+- **Songs:** Heart & Soul has the contest's five as MIDI (`mus_hg_bug_catching_contest`, `_contest_prep`, `_1st_place`, `_2nd_place`, `_3rd_place`).
+- **Claude's suggestions, not answered:** levels about 18-24; 20 balls; 10 minutes instead of 20; once per in-game day; the park's normal grass then need not lean towards Bug types.
