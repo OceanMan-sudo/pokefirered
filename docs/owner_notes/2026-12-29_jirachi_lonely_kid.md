@@ -8,6 +8,12 @@
 
 - **Owner, 29 December (later):** this is the TORY-like wish: help the boy overcome his fear of POKeMON and make friends with a PLUSLE and a MINUN. It takes place in [CELADON PARK](2026-12-29_celadon_park.md), which is built (29 December; this answers question 1; the quiet lawn at (38-45, 16-21) was made with him in mind).
 
+## PLUSLE and MINUN in the park: they can be there (tested 30 December)
+- The owner asked, because it decides whether the boy is inside or outside. Tried in a test build ([picture](2026-12-30_plusle_minun_test.png)): both walking around, day and night, in the grass, by the pond, beside people and POKeMON of every colour slot, after the START menu, talking to one. No glitches.
+- **How:** 12 colours together, so they share ONE palette in the special slot (`PALSLOT_NPC_SPECIAL`). No reflection in water.
+- **The one limit:** no other sprite with its own palette may be on the park's map, because there is one such slot: BUTTERFREE, BEEDRILL, HOPPIP's family, TEDDIURSA, EXEGGCUTE, ROSELIA, JIRACHI, OFFICER JENNY, BUTCH, CLAIR, JANINE and more. Shared-colour ones are fine: PSYDUCK, PIDGEY, PIKACHU, CLEFAIRY, JIGGLYPUFF, the NIDORANs, MEOWTH, ordinary people. MISTY, ERIKA, SABRINA, BROCK, LT. SURGE, KOGA, BLAINE and GIOVANNI are shared-colour too. Inside a house is another map.
+- **Not in the game yet.** Ready to add: `git apply dev_scripts/celadon_park/plusle_minun.patch` (sprites 211 and 212, palette tag 0x1150, text colours, POKeDEX rows; it also adds the script that cut them from the owner's sheet). Add the CREDITS.md line (same sheet as JIRACHI's) and SYSTEMS.md row then.
+
 ## Open questions (Claude's, sent 29 December, not answered yet)
 1. Where is he? Claude's thought: near other kids who play without him, in a town the player already passes through.
 2. How does the player get PLUSLE and MINUN: catch and bring them, or a quest that leads to a pair needing a home (Claude's favourite)?

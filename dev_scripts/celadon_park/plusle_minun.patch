@@ -1,0 +1,307 @@
+diff --git a/dev_scripts/celadon_park/plusle_minun.py b/dev_scripts/celadon_park/plusle_minun.py
+new file mode 100644
+index 0000000..10412d5
+--- /dev/null
++++ b/dev_scripts/celadon_park/plusle_minun.py
+@@ -0,0 +1,23 @@
++"""PLUSLE and MINUN overworld sprites with ONE shared palette (12 colours): python3 dev_scripts/celadon_park/plusle_minun.py SHEET.png
++SHEET: the owner's Generation 3 sheet (project file 26828.png), cells (455, 516) and (520, 516). Run from the project folder."""
++import sys
++from PIL import Image
++im = Image.open(sys.argv[1]).convert("RGB"); D = "graphics/object_events/"
++order = [(0, 2), (0, 0), (1, 0), (0, 3), (0, 2), (0, 1), (0, 0), (1, 1), (1, 0)]
++colors = [(136, 184, 104)]; sheets = {}
++for name, x0 in (("plusle", 455), ("minun", 520)):
++    out = Image.new("P", (32 * 9, 32)); px = out.load()
++    for n, (c, r) in enumerate(order):
++        f = im.crop((x0 + 32 * c, 516 + 32 * r, x0 + 32 * c + 32, 516 + 32 * r + 32)).load()
++        for y in range(32):
++            for x in range(32):
++                p = f[x, y]
++                if p == (255, 255, 255): p = colors[0]        # the sheet's grid lines
++                if p not in colors: colors.append(p)
++                px[32 * n + x, y] = colors.index(p)
++    sheets[name] = out
++assert len(colors) == 13, colors
++colors += [(0, 0, 0)] * (16 - len(colors))
++for name, out in sheets.items():
++    out.putpalette([v for c in colors for v in c]); out.save(f"{D}pics/pokemon/{name}.png")
++open(D + "palettes/plusle_minun.pal", "w", newline="").write("JASC-PAL\r\n0100\r\n16\r\n" + "".join("%d %d %d\r\n" % c for c in colors))
+diff --git a/graphics/object_events/palettes/plusle_minun.pal b/graphics/object_events/palettes/plusle_minun.pal
+new file mode 100644
+index 0000000..fb8a94c
+--- /dev/null
++++ b/graphics/object_events/palettes/plusle_minun.pal
+@@ -0,0 +1,19 @@
++JASC-PAL
++0100
++16
++136 184 104
++0 0 0
++224 112 120
++184 72 88
++136 40 64
++112 88 48
++248 224 136
++168 136 104
++200 168 96
++232 232 248
++112 176 208
++80 128 160
++48 80 120
++0 0 0
++0 0 0
++0 0 0
+diff --git a/graphics/object_events/pics/pokemon/minun.png b/graphics/object_events/pics/pokemon/minun.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..f5ea0bc992de126028d6a70aadcc27af97cf022e
+GIT binary patch
+literal 658
+zcmV;D0&V??P)<h;3K|Lk000e1NJLTq00AHX001Ba0{{R3K-#zm0000mP)t-sh`49~
+z007`{c(_Pdh$ujCSTOkDh^UBY$f#iG==gB3&`^M&Fi>~^00000000004yWP*0006V
+zNkl<ZcwX(6PfHt76vfZWAA>SzW+6eWWRTLO>#m9xTuKdPa3ktRs6y!{D0JhdOHDB@
+zvdKyp?V_t_Q8Ct_;HqFN2!T|PEF&$M@@A5Gciv09AE0v=A%{8V_ipZclNlhcxZ;W{
+zuDIg*56aHU9~peAZ%X@RRl`Yee(t)?)3vDV0}x+#yDN&yfz-904*X}*<d^AxJkRkW
+z{DiL_vcN=3orR{<H<7b3)(Qt``nf#E146!R$aC=7b@!0(cHlWEyKX7eawvAmmQ=s`
+z_#e%4ya?Z)P~mUUwu)l0H<H5WciXDlp+?$Wy8NjIX84&r$D@3|p~gi9861au)~F6)
+z2w&75zRq^)-QDf$XYw46^8JRqoenzQPB;SZ(=T|}N@E7XLON{F@H2UiNBO~_o|D@+
+ztM)|GX?eags{^ldd5%Z<K||Ffl2HFMI0TR&8c8p|M(#r0&*eED;Rg++pQAlb@A7FR
+z9HO1}%j6rPbw8Kqc!VD`)c7Gr)R_jF7t_wEn#iAz!{4w?CZ_wDJjbK_pdoDC|1OaU
+zq^7RUpAy}?TX=XuC#d<kJjWyaRIp5WB~f}sR=nNlY!c}m0ncbdx}V8&JcEz%5AVs7
+z0T{0xMYMJDc9I@)!_VY7p3aA`mm&>_Cz^g&AWwTBSFq{8jC^icyRPw&TaWN`zI^$J
+sEMREuT|`9MH}l+e2yH!$AJ^de2eVWh>R!v|>i_@%07*qoM6N<$g47p12><{9
+
+literal 0
+HcmV?d00001
+
+diff --git a/graphics/object_events/pics/pokemon/plusle.png b/graphics/object_events/pics/pokemon/plusle.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..f857f9aefa380358f1aaedb5c5b1881c5ad211df
+GIT binary patch
+literal 664
+zcmV;J0%!e+P)<h;3K|Lk000e1NJLTq00AHX001Ba0{{R3K-#zm0000mP)t-sh`49~
+z007`{c(_Pdh$ujCSTOkDh^UBY$f#iG==gB3&`^M&Fi>~^00000000004yWP*0006b
+zNkl<ZcwX(6K}+L66vzLQR=p@@ME0~@Q_-ue2Ty`_@5{2Ts9!_aPqDBkJ&WQ8@Vp=e
+z(UTxj#p9}3dJ;6W>OrvWEYnFdFBA3Y*}OyOKl#63Uf;Y)0_2fL9(m-EM;`AWq_6*^
+zIoe-VccWNII>Gt5>n@LK4}g$meJsoPjzUgrJ>ApBKi}*Xl=Z)y&+$@xT@cXp0oky#
+z@K5V7H5<c?q=8vKm(THlgkJ=pf^f#iO*nRGN>D*K8Q{Fp)4E-LATRv5<R|<u=5xFh
+zzuTdc;zv0+A!@yroP78y2bX1{(YLg+aA6yk@iX}xkMg?(Mc)T7fN#l~MU{T^W6rMO
+zqTe}=SNBOjlh5%ezgv*n?4YAIlNP9rOQ>_JF$FP-p`^f!pULNVly8Rmi(W>%tzF%x
+z=X*Gwuvhrs%A<T!&|U!r?AamN2jCHnf*K3SE_D4|KF1?`Q&9U49;$SgkHZUy4j%Rk
+zt3<ngE}!EOz9}gBAv`<Nz*TKLIJ6ykTobccCrj%3nS72%`T98oV7r1H(t%>>NK6oY
+zbyxp17m*W=pUdZXgl{^8(m|Cj5$e$$eNd}v>8yND3Ud8SKF1?`Q;@2!{v?|Sk5#mH
+z=}g_;23zFS;rh9Jjz{=$hpvB}();83bR?zQpZ_*n<cxRtn`}B{^1YFx^mT{Vs<l!)
+ym#;rQQUzqR^DQDsyG*3>x$6+l{TzNC&&Pj2jx?w?v9RF)0000<MNUMnLSTZ9H9zS9
+
+literal 0
+HcmV?d00001
+
+diff --git a/include/constants/event_objects.h b/include/constants/event_objects.h
+index 6af0e63..ca8fdc0 100644
+--- a/include/constants/event_objects.h
++++ b/include/constants/event_objects.h
+@@ -220,7 +220,9 @@
+ #define OBJ_EVENT_GFX_SAMMY 208 // CRYSTALMERE in the past, CELEBI event
+ #define OBJ_EVENT_GFX_JIRACHI 209 // MT. MOON SQUARE
+ #define OBJ_EVENT_GFX_RUINS_RESEARCHER 210 // MOLLY's father, LIPTOO CHAMBER
+-#define NUM_OBJ_EVENT_GFX     211
++#define OBJ_EVENT_GFX_PLUSLE 211 // CELADON PARK
++#define OBJ_EVENT_GFX_MINUN 212 // CELADON PARK
++#define NUM_OBJ_EVENT_GFX     213
+ 
+ // These are dynamic object gfx ids.
+ // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
+diff --git a/spritesheet_rules.mk b/spritesheet_rules.mk
+index 55171ad..4148cdf 100644
+--- a/spritesheet_rules.mk
++++ b/spritesheet_rules.mk
+@@ -244,6 +244,12 @@ $(OBJEVENTGFXDIR)/pokemon/girafarig.4bpp: %.4bpp: %.png
+ $(OBJEVENTGFXDIR)/pokemon/jirachi.4bpp: %.4bpp: %.png
+ 	$(GFX) $< $@ -mwidth 4 -mheight 4
+ 
++$(OBJEVENTGFXDIR)/pokemon/plusle.4bpp: %.4bpp: %.png
++	$(GFX) $< $@ -mwidth 4 -mheight 4
++
++$(OBJEVENTGFXDIR)/pokemon/minun.4bpp: %.4bpp: %.png
++	$(GFX) $< $@ -mwidth 4 -mheight 4
++
+ $(OBJEVENTGFXDIR)/pokemon/ditto.4bpp: %.4bpp: %.png
+ 	$(GFX) $< $@ -mwidth 4 -mheight 4
+ 
+diff --git a/src/data/object_events/object_event_graphics.h b/src/data/object_events/object_event_graphics.h
+index a93966e..98671cb 100644
+--- a/src/data/object_events/object_event_graphics.h
++++ b/src/data/object_events/object_event_graphics.h
+@@ -124,6 +124,8 @@ const u16 gObjectEventPic_Groudon[] = INCBIN_U16("graphics/object_events/pics/po
+ const u16 gObjectEventPic_Kyogre[] = INCBIN_U16("graphics/object_events/pics/pokemon/kyogre.4bpp");
+ const u16 gObjectEventPic_Rayquaza[] = INCBIN_U16("graphics/object_events/pics/pokemon/rayquaza.4bpp");
+ const u16 gObjectEventPic_Jirachi[] = INCBIN_U16("graphics/object_events/pics/pokemon/jirachi.4bpp");
++const u16 gObjectEventPic_Plusle[] = INCBIN_U16("graphics/object_events/pics/pokemon/plusle.4bpp");
++const u16 gObjectEventPic_Minun[] = INCBIN_U16("graphics/object_events/pics/pokemon/minun.4bpp");
+ const u16 gObjectEventPic_Sammy[] = INCBIN_U16("graphics/object_events/pics/people/sammy.4bpp");
+ const u16 gObjectEventPic_Brawly[] = INCBIN_U16("graphics/object_events/pics/people/brawly.4bpp");
+ const u16 gObjectEventPic_Gengar[] = INCBIN_U16("graphics/object_events/pics/pokemon/gengar.4bpp");
+@@ -278,6 +280,7 @@ const u16 gObjectEventPal_Groudon[] = INCBIN_U16("graphics/object_events/palette
+ const u16 gObjectEventPal_Kyogre[] = INCBIN_U16("graphics/object_events/palettes/kyogre.gbapal");
+ const u16 gObjectEventPal_Rayquaza[] = INCBIN_U16("graphics/object_events/palettes/rayquaza.gbapal");
+ const u16 gObjectEventPal_Jirachi[] = INCBIN_U16("graphics/object_events/palettes/jirachi.gbapal");
++const u16 gObjectEventPal_PlusleMinun[] = INCBIN_U16("graphics/object_events/palettes/plusle_minun.gbapal");
+ const u16 gObjectEventPal_Sammy[] = INCBIN_U16("graphics/object_events/palettes/sammy.gbapal");
+ const u16 gObjectEventPal_Brawly[] = INCBIN_U16("graphics/object_events/palettes/brawly.gbapal");
+ const u16 gObjectEventPal_Gengar[] = INCBIN_U16("graphics/object_events/palettes/gengar.gbapal");
+diff --git a/src/data/object_events/object_event_graphics_info.h b/src/data/object_events/object_event_graphics_info.h
+index 766da4f..d388b36 100644
+--- a/src/data/object_events/object_event_graphics_info.h
++++ b/src/data/object_events/object_event_graphics_info.h
+@@ -4126,3 +4126,42 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jirachi = {
+     .images = sPicTable_Jirachi,
+     .affineAnims = gDummySpriteAffineAnimTable,
+ };
++
++// PLUSLE and MINUN (CELADON PARK, 30 December 2026): one palette for both, special NPC slot
++const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Plusle = {
++    .tileTag = TAG_NONE,
++    .paletteTag = OBJ_EVENT_PAL_TAG_PLUSLE_MINUN,
++    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
++    .size = 512,
++    .width = 32,
++    .height = 32,
++    .paletteSlot = PALSLOT_NPC_SPECIAL,
++    .shadowSize = SHADOW_SIZE_S,
++    .inanimate = FALSE,
++    .disableReflectionPaletteLoad = FALSE,
++    .tracks = TRACKS_FOOT,
++    .oam = &gObjectEventBaseOam_32x32,
++    .subspriteTables = gObjectEventSpriteOamTables_32x32,
++    .anims = sAnimTable_Standard,
++    .images = sPicTable_Plusle,
++    .affineAnims = gDummySpriteAffineAnimTable,
++};
++
++const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Minun = {
++    .tileTag = TAG_NONE,
++    .paletteTag = OBJ_EVENT_PAL_TAG_PLUSLE_MINUN,
++    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
++    .size = 512,
++    .width = 32,
++    .height = 32,
++    .paletteSlot = PALSLOT_NPC_SPECIAL,
++    .shadowSize = SHADOW_SIZE_S,
++    .inanimate = FALSE,
++    .disableReflectionPaletteLoad = FALSE,
++    .tracks = TRACKS_FOOT,
++    .oam = &gObjectEventBaseOam_32x32,
++    .subspriteTables = gObjectEventSpriteOamTables_32x32,
++    .anims = sAnimTable_Standard,
++    .images = sPicTable_Minun,
++    .affineAnims = gDummySpriteAffineAnimTable,
++};
+diff --git a/src/data/object_events/object_event_graphics_info_pointers.h b/src/data/object_events/object_event_graphics_info_pointers.h
+index b3375b3..5dc09e0 100644
+--- a/src/data/object_events/object_event_graphics_info_pointers.h
++++ b/src/data/object_events/object_event_graphics_info_pointers.h
+@@ -75,6 +75,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rayquaza;
+ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Brawly;
+ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sammy;
+ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jirachi;
++const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Plusle;
++const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Minun;
+ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RuinsResearcher;
+ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gengar;
+ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanBlueSlot;
+@@ -422,5 +424,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
+     [OBJ_EVENT_GFX_GENGAR]                 = &gObjectEventGraphicsInfo_Gengar,
+     [OBJ_EVENT_GFX_SAMMY]                  = &gObjectEventGraphicsInfo_Sammy,
+     [OBJ_EVENT_GFX_JIRACHI]                = &gObjectEventGraphicsInfo_Jirachi,
++    [OBJ_EVENT_GFX_PLUSLE]                 = &gObjectEventGraphicsInfo_Plusle,
++    [OBJ_EVENT_GFX_MINUN]                  = &gObjectEventGraphicsInfo_Minun,
+     [OBJ_EVENT_GFX_RUINS_RESEARCHER]       = &gObjectEventGraphicsInfo_RuinsResearcher,
+ };
+diff --git a/src/data/object_events/object_event_pic_tables.h b/src/data/object_events/object_event_pic_tables.h
+index 2671dde..8c59ee4 100644
+--- a/src/data/object_events/object_event_pic_tables.h
++++ b/src/data/object_events/object_event_pic_tables.h
+@@ -2418,3 +2418,27 @@ static const struct SpriteFrameImage sPicTable_Jirachi[] = {
+     overworld_frame(gObjectEventPic_Jirachi, 4, 4, 7),
+     overworld_frame(gObjectEventPic_Jirachi, 4, 4, 8),
+ };
++
++static const struct SpriteFrameImage sPicTable_Plusle[] = {
++    overworld_frame(gObjectEventPic_Plusle, 4, 4, 0),
++    overworld_frame(gObjectEventPic_Plusle, 4, 4, 1),
++    overworld_frame(gObjectEventPic_Plusle, 4, 4, 2),
++    overworld_frame(gObjectEventPic_Plusle, 4, 4, 3),
++    overworld_frame(gObjectEventPic_Plusle, 4, 4, 4),
++    overworld_frame(gObjectEventPic_Plusle, 4, 4, 5),
++    overworld_frame(gObjectEventPic_Plusle, 4, 4, 6),
++    overworld_frame(gObjectEventPic_Plusle, 4, 4, 7),
++    overworld_frame(gObjectEventPic_Plusle, 4, 4, 8),
++};
++
++static const struct SpriteFrameImage sPicTable_Minun[] = {
++    overworld_frame(gObjectEventPic_Minun, 4, 4, 0),
++    overworld_frame(gObjectEventPic_Minun, 4, 4, 1),
++    overworld_frame(gObjectEventPic_Minun, 4, 4, 2),
++    overworld_frame(gObjectEventPic_Minun, 4, 4, 3),
++    overworld_frame(gObjectEventPic_Minun, 4, 4, 4),
++    overworld_frame(gObjectEventPic_Minun, 4, 4, 5),
++    overworld_frame(gObjectEventPic_Minun, 4, 4, 6),
++    overworld_frame(gObjectEventPic_Minun, 4, 4, 7),
++    overworld_frame(gObjectEventPic_Minun, 4, 4, 8),
++};
+diff --git a/src/dynamic_placeholder_text_util.c b/src/dynamic_placeholder_text_util.c
+index 7a0c298..e68c3a1 100644
+--- a/src/dynamic_placeholder_text_util.c
++++ b/src/dynamic_placeholder_text_util.c
+@@ -114,7 +114,8 @@ static const u8 sTextColorTable[] =
+     [OBJ_EVENT_GFX_BRENDAN_BLUE_SLOT / 2]       = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_FEMALE), // OBJ_EVENT_GFX_MAY_GREEN_SLOT
+     [OBJ_EVENT_GFX_BRAWLY / 2]                  = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_MON), // OBJ_EVENT_GFX_GENGAR
+     [OBJ_EVENT_GFX_SAMMY / 2]                   = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_MON), // OBJ_EVENT_GFX_JIRACHI
+-    [OBJ_EVENT_GFX_RUINS_RESEARCHER / 2]        = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_NEUTRAL),
++    [OBJ_EVENT_GFX_RUINS_RESEARCHER / 2]        = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_MON), // OBJ_EVENT_GFX_PLUSLE
++    [OBJ_EVENT_GFX_MINUN / 2]                   = COLORS(NPC_TEXT_COLOR_MON, NPC_TEXT_COLOR_NEUTRAL),
+ };
+ 
+ void DynamicPlaceholderTextUtil_Reset(void)
+diff --git a/src/event_object_movement.c b/src/event_object_movement.c
+index 16a04f7..09bfbbd 100644
+--- a/src/event_object_movement.c
++++ b/src/event_object_movement.c
+@@ -526,6 +526,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
+ #define OBJ_EVENT_PAL_TAG_MOLTRES                        0x114D
+ #define OBJ_EVENT_PAL_TAG_SAMMY                          0x114E
+ #define OBJ_EVENT_PAL_TAG_JIRACHI                        0x114F
++#define OBJ_EVENT_PAL_TAG_PLUSLE_MINUN                   0x1150
+ #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
+ #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
+ 
+@@ -607,6 +608,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
+     {gObjectEventPal_Brawly,                  OBJ_EVENT_PAL_TAG_BRAWLY},
+     {gObjectEventPal_Sammy,                   OBJ_EVENT_PAL_TAG_SAMMY},
+     {gObjectEventPal_Jirachi,                 OBJ_EVENT_PAL_TAG_JIRACHI},
++    {gObjectEventPal_PlusleMinun,             OBJ_EVENT_PAL_TAG_PLUSLE_MINUN},
+     {gObjectEventPal_Gengar,                  OBJ_EVENT_PAL_TAG_GENGAR},
+     {},
+ };
+@@ -8277,6 +8279,8 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
+      || objEvent->graphicsId == OBJ_EVENT_GFX_ARTICUNO
+      || objEvent->graphicsId == OBJ_EVENT_GFX_SAMMY // CRYSTALMERE, same reason
+      || objEvent->graphicsId == OBJ_EVENT_GFX_JIRACHI // MT. MOON SQUARE, same reason
++     || objEvent->graphicsId == OBJ_EVENT_GFX_PLUSLE // CELADON PARK, same reason
++     || objEvent->graphicsId == OBJ_EVENT_GFX_MINUN
+      || objEvent->graphicsId == OBJ_EVENT_GFX_MOLTRES
+      || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_REGISTEEL))
+     {
+diff --git a/src/field_control_avatar.c b/src/field_control_avatar.c
+index 922d531..3bd06ce 100644
+--- a/src/field_control_avatar.c
++++ b/src/field_control_avatar.c
+@@ -547,6 +547,8 @@ static const u16 sOverworldMonSpecies[][2] = {
+     {OBJ_EVENT_GFX_KYOGRE,        SPECIES_KYOGRE},
+     {OBJ_EVENT_GFX_RAYQUAZA,      SPECIES_RAYQUAZA},
+     {OBJ_EVENT_GFX_JIRACHI,       SPECIES_JIRACHI},
++    {OBJ_EVENT_GFX_PLUSLE,        SPECIES_PLUSLE},
++    {OBJ_EVENT_GFX_MINUN,         SPECIES_MINUN},
+ };
+ 
+ static void MarkTalkedToMonAsSeen(u8 objectEventId, const u8 *script)
