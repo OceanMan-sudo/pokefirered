@@ -264,6 +264,13 @@ Found by the owner 23 December: seven badges, the old man says the LEADER is bac
 
 **Sevii Islands review, 28 December (owner's request):** every changed island script read against FireRed (`539ed3616`); every gift checked for a full Bag, party or PC; every flag, trigger, warp, clone and shared item flag checked; a walk-through of all maps by script (every door, person and item reachable in FireRed still is, except the ones closed on purpose, and no place without a way out). Only BUG-28 was found. Difficulty, and the main Kanto story beyond those map and flag checks (reviewed 23 December), were not replayed.
 
+### BUG-31: The recap on CONTINUE ran the bug-catching contest for real
+**Status (2026-12-30):** Found by Claude while trying to break the contest; fixed the same day, checked in an emulator. Claude's mistake.
+- **What happened:** after a save made more than 10 minutes after a contest, "Previously on your quest…" replayed a contest scene, called "Time's up!", ran the judging and got stuck, with a mixed-up party. The save itself was not damaged.
+- **Cause:** the recap brings back the scene's saved variables, so the contest counted as running with its time long over, and the usual field checks run during the recap.
+- **Fix:** nothing is recorded on the contest's map (`InQuestLogDisabledLocation`, `src/quest_log_events.c`), the time is never checked during a recap (`BugContest_TryEndForTime`), and the judging and goodbye scenes don't start in one. Scenes already in a save play harmlessly.
+- **Rule:** a new game mode kept in variables must do nothing while `gQuestLogState == QL_STATE_PLAYBACK`.
+
 ### BUG-30: A scene froze when a wandering character had to act in it
 
 **Fixed 30 December 2026** (`ScriptMovement_TakeStep`, `src/script_movement.c`). From the original game: `lockall` stops a wandering character in the middle of a step, and an `applymovement` for it then waits for ever. Found in TORY's scene with DEOXYS (2 of 8 tries). The character now finishes its step first; 40 of 40 tries fine.

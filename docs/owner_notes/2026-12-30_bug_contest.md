@@ -315,6 +315,8 @@ A slash is a new page. Each line starts with the rival's name in the game.
 > It won't have any effect on an EGG.
 
 ## Checked in an emulator
+Trying to break it (30 December): found and fixed [BUG-31](../../BUGS.md) (the recap on CONTINUE). Fine: time running out on the BICYCLE, evolving after a catch, giving an item, one POKeMON only, fainted ones refused, REPEL, SWEET SCENT, FLY/TELEPORT/DIG off, night falling during a contest, the clock passing an hour, ten contests of random buttons, saving and continuing, five rivals never cutting off a square. The normal park by day and night: gatehouse and both cottages in and out. TORY from all four sides, on foot and on the BICYCLE, with random buttons, with and without DEOXYS, and straight after a contest.
+
 Second round: both receptionists, the ten rivals' spots can be reached, talking to them, the line-up, winning, third place, no catch, and every way to end but the last ball; TORY's quest from all four sides.
 
 First round: Entering, the ball box, first and second catch, every way to end (RETIRE, door, time up in the field and in battle, last ball, fainting in the field and in battle), all four prizes, no catch, a full party with a nickname in the PC, closed doors, the daily limit, evening and night, the table over 1,500 POKeMON, the score formula 200 times, the BOTTLE CAP from the Bag. Leaving in an unforeseen way (debug warp) gives the party back too. **Not checked:** how the song sounds to a person, evolving during the contest.
