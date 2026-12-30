@@ -14,6 +14,10 @@ The full reference: rules, wild POKeMON, prizes, scoring, rivals and every line 
 
 - **After his first test (30 December):** the BOTTLE CAP is silver; one receptionist only welcomes, the other, at the bottom of the counter facing down, runs the contest; ever so slightly harder (he won with a PARAS on his first try); the rivals walk about the park and attend the judging, which is at the fountain as in Johto; then back to the gatehouse for the bug and the party. The rivals should have dialogue.
 
+## PARK BALL (approved 30 December, not in the game yet)
+The owner wants a PARK BALL in place of the contest's SAFARI BALLS and said to go ahead. **Waiting: which of three looks** ([picture](2026-12-30_park_ball_options.png), drawn by `dev_scripts/park_ball/draw.py`): A plain gold, B gold with green sides, C gold with a white stripe.
+Then: a new ball item (spare numbers: `ITEM_065`, `ITEM_066`, `ITEM_069`), stored ball number **14** (15 stays free), the same steps as the QUICK BALL's row in SYSTEMS.md, SAFARI BALL's catch rate, and the contest's lines (receptionist, no balls left, OTIS, ROBBY). It never goes in the Bag. Bugs already caught stay in SAFARI BALLS.
+
 ## How it works
 - The receptionist at the bottom of the counter (`CeladonPark_Gatehouse`, (11, 6); talk to her from (11, 8)) takes entries in the daytime only (not evening, night or sunrise), once per in-game day (two hours of play time). A contest that has begun can be finished after dark.
 - One POKeMON of the player's choice, 20 SAFARI BALLS, 10 minutes (battles and menus count). No Bag and no saving; SELECT and L only work for the BICYCLE. FLY and TELEPORT are off. In battle, BAG and R both open the small ball box.
