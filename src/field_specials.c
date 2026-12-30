@@ -3174,7 +3174,7 @@ void DoFireBurst(void)
     }
 }
 
-// ENTEI's fire at the walls (MOLLY's quest, DILFORD CHAMBER): a stream of flames flies from the object whose local ID is in
+// ENTEI's fire at the walls (MOLLY's quest, LIPTOO CHAMBER): a stream of flames flies from the object whose local ID is in
 // VAR_0x8004 to the map square (VAR_0x8005, VAR_0x8006) and bursts there. Follow it with waitstate.
 // VAR_0x8007 TRUE leaves out the red flash.
 #define NUM_FIREBALL_FLAMES 6

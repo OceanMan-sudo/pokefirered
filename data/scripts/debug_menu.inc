@@ -1049,14 +1049,14 @@ EventScript_DebugLegendJirachiEnd::
 	releaseall
 	end
 
-@ To DILFORD CHAMBER with the wishes open and MOLLY's not granted. Bring an ENTEI (this menu can give one), or see her without it
+@ To LIPTOO CHAMBER with the wishes open and MOLLY's not granted. Bring an ENTEI (this menu can give one), or see her without it
 EventScript_DebugLegendMolly::
 	setflag FLAG_SYS_GAME_CLEAR
 	setvar VAR_JIRACHI_QUEST, 2
 	clearflag FLAG_JIRACHI_WISH_LEFT
 	clearflag FLAG_JIRACHI_TOLD_WISH_LEFT
 	call EventScript_DebugBeforeWarp
-	warp MAP_SEVEN_ISLAND_TANOBY_RUINS_DILFORD_CHAMBER, 11, 14
+	warp MAP_SEVEN_ISLAND_TANOBY_RUINS_LIPTOO_CHAMBER, 11, 14
 	waitstate
 	releaseall
 	end

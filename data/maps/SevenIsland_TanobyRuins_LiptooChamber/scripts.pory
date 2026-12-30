@@ -1,0 +1,359 @@
+# LIPTOO CHAMBER: MOLLY's wish (owner, 29 December 2026; docs/owner_notes/2026-12-29_jirachi_molly.md). She is here once the
+# CLEFAIRY's notes are out (VAR_JIRACHI_QUEST 2). FLAG_JIRACHI_WISH_LEFT: her parents are back. FLAG_TEMP_5: they only just came
+# back, and are dazed until the player leaves. The stone puzzle (FLAG_SYS_UNLOCKED_TANOBY_RUINS) changes only the light and the wild UNOWN.
+# The scene plays in the open middle the owner made in Porymap (x 5-18, rows 5-11). The camera stands at (11, 6), so whoever is
+# on row 8 or below is behind the text box. The back ruins' gap (x 10-12, rows 3-4) lets the last blast through to the wall.
+const LOCALID_MOLLY = 1
+const LOCALID_MOLLY_FATHER = 2
+const LOCALID_MOLLY_MOTHER = 3
+const LOCALID_MOLLY_ENTEI = 4
+
+mapscripts SevenIsland_TanobyRuins_LiptooChamber_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        call(EventScript_TryDarkenRuins)
+        setflag(FLAG_TEMP_2)
+        setflag(FLAG_TEMP_3)
+        setflag(FLAG_TEMP_4)
+        if (var(VAR_JIRACHI_QUEST) >= 2) {
+            clearflag(FLAG_TEMP_2)
+        }
+        if (flag(FLAG_JIRACHI_WISH_LEFT)) {
+            clearflag(FLAG_TEMP_2)
+            clearflag(FLAG_TEMP_3)
+        }
+    }
+}
+
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_Molly {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    lockall
+    setvar(VAR_0x8005, SPECIES_ENTEI)
+    specialvar(VAR_0x8009, PartyHasSpecies)
+    applymovement(LOCALID_MOLLY, Common_Movement_FacePlayer)
+    waitmovement(0)
+    if (flag(FLAG_JIRACHI_WISH_LEFT)) {
+        goto(SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy)
+    }
+    if (!flag(FLAG_TEMP_6)) { # her whole story once per visit
+        setflag(FLAG_TEMP_6)
+        msgbox(format("MOLLY: …Mama? Papa?\pOh. It's not them…\pMama went to study the UNOWN, and she never came home.\pPapa came here to find her. Then the letters started spinning all around him, and he was gone, too!\pI keep calling, but nobody answers. I don't want to be all alone…\pPapa's research books have drawings of a big, red POKéMON. It looks so strong, and so kind.\pI wish it were here. It would save them. I just know it would!", 200))
+    } elif (var(VAR_0x8009) == FALSE) {
+        msgbox(format("MOLLY: I'm not leaving without Mama and Papa.\pI wish that big, red POKéMON would come…", 200))
+    }
+    if (var(VAR_0x8009) == TRUE) {
+        goto(SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue)
+    }
+    closemessage
+    releaseall
+    end
+}
+
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue {
+    special(QuestLog_CutRecording)
+    closemessage
+    playse(SE_PIN)
+    applymovement(LOCALID_MOLLY, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_MOLLY, Common_Movement_Delay48)
+    waitmovement(0)
+    msgbox(format("MOLLY: Huh? That POKéMON with you… It's the one from Papa's books!\pPlease! The UNOWN took my mama and papa! You'll help me, won't you?", 200))
+    closemessage
+    # MOLLY goes to (7, 7) and the player to (15, 7), so ENTEI has the middle to itself
+    call(SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly)
+    special(Overworld_FadeOutMapMusic)
+    applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyAside)
+    delay(20)
+    applymovement(OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerAside)
+    waitmovement(LOCALID_MOLLY)
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, SevenIsland_TanobyRuins_LiptooChamber_Movement_CameraToMiddle)
+    waitmovement(0)
+    delay(20)
+    setobjectxyperm(LOCALID_MOLLY_ENTEI, 11, 6)
+    clearflag(FLAG_TEMP_4)
+    playse(SE_BALL_OPEN)
+    addobject(LOCALID_MOLLY_ENTEI)
+    setvar(VAR_0x8004, LOCALID_MOLLY_ENTEI)
+    playse(SE_M_FLAME_WHEEL2)
+    special(DoFireBurst)
+    waitstate
+    playbgm(MUS_C_VS_LEGEND_BEAST, 0)
+    playmoncry(SPECIES_ENTEI, CRY_MODE_ENCOUNTER)
+    applymovement(LOCALID_MOLLY_ENTEI, SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHop)
+    textcolor(NPC_TEXT_COLOR_MON)
+    msgbox(format("ENTEI: Gwoooooar!", 200))
+    closemessage
+    waitmovement(0)
+    waitmoncry
+    call(SevenIsland_TanobyRuins_LiptooChamber_EventScript_UnownCry)
+    # Left
+    applymovement(LOCALID_MOLLY_ENTEI, SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiLeapLeft)
+    waitmovement(0)
+    setvar(VAR_0x8005, 6)
+    call(SevenIsland_TanobyRuins_LiptooChamber_EventScript_Blast)
+    applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyCheer)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("MOLLY: You can do it, ENTEI!", 200))
+    closemessage
+    waitmovement(0)
+    # Right
+    applymovement(LOCALID_MOLLY_ENTEI, SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiLeapRightTwice)
+    waitmovement(0)
+    setvar(VAR_0x8005, 16)
+    call(SevenIsland_TanobyRuins_LiptooChamber_EventScript_Blast)
+    applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyCheer)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("MOLLY: They're getting weaker! Don't give up!", 200))
+    closemessage
+    waitmovement(0)
+    # And back to the middle, across the wall
+    applymovement(LOCALID_MOLLY_ENTEI, SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiLeapLeft)
+    waitmovement(0)
+    setvar(VAR_0x8005, 8)
+    call(SevenIsland_TanobyRuins_LiptooChamber_EventScript_Blast)
+    applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyCheer)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("MOLLY: Give me back my family!", 200))
+    closemessage
+    waitmovement(0)
+    delay(20)
+    textcolor(NPC_TEXT_COLOR_MON) # ENTEI is speaking, and nothing says so (owner)
+    msgbox(format("MOLLY!", 200))
+    closemessage
+    delay(20)
+    playmoncry(SPECIES_ENTEI, CRY_MODE_ENCOUNTER)
+    applymovement(LOCALID_MOLLY_ENTEI, SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHopUp)
+    waitmovement(0)
+    waitmoncry
+    setvar(VAR_0x8004, LOCALID_MOLLY_ENTEI)
+    setvar(VAR_0x8005, 11)
+    setvar(VAR_0x8006, 1)
+    setvar(VAR_0x8007, 1) # no red flash: the white one follows at once
+    playse(SE_M_SACRED_FIRE)
+    special(DoFireballAtWall)
+    delay(18)
+    fadescreen(FADE_TO_WHITE)
+    special(Overworld_FadeOutMapMusic) # never fadeoutbgm: it only pauses the song, and leaving the room then hangs
+    playmoncry(SPECIES_UNOWN, CRY_MODE_FAINT)
+    setflag(FLAG_JIRACHI_WISH_LEFT)
+    setflag(FLAG_TEMP_5)
+    clearflag(FLAG_TEMP_3)
+    setobjectxyperm(LOCALID_MOLLY_FATHER, 10, 4) # in the gap, where the last blast went
+    setobjectxyperm(LOCALID_MOLLY_MOTHER, 12, 4)
+    addobject(LOCALID_MOLLY_FATHER)
+    addobject(LOCALID_MOLLY_MOTHER)
+    setobjectxy(LOCALID_MOLLY_ENTEI, 14, 5)
+    turnobject(LOCALID_MOLLY_ENTEI, DIR_WEST)
+    waitmoncry
+    delay(90)
+    fadescreen(FADE_FROM_WHITE)
+    fadedefaultbgm
+    delay(40)
+    applymovement(LOCALID_MOLLY_FATHER, SevenIsland_TanobyRuins_LiptooChamber_Movement_Dazed)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("FATHER: Ugh… My head… Where am I? There were letters everywhere…", 200))
+    playse(SE_SELECT)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("MOTHER: …MOLLY? MOLLY! Where are you?", 200))
+    closemessage
+    playse(SE_PIN)
+    applymovement(LOCALID_MOLLY, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    msgbox(format("MOLLY: Mama! Papa!", 200))
+    closemessage
+    # They meet in the middle, where they stay from now on (as in map.json)
+    applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyRuns)
+    applymovement(LOCALID_MOLLY_FATHER, SevenIsland_TanobyRuins_LiptooChamber_Movement_FatherToMolly)
+    applymovement(LOCALID_MOLLY_MOTHER, SevenIsland_TanobyRuins_LiptooChamber_Movement_MotherToMolly)
+    waitmovement(LOCALID_MOLLY)
+    waitmovement(LOCALID_MOLLY_FATHER)
+    waitmovement(LOCALID_MOLLY_MOTHER)
+    setobjectxyperm(LOCALID_MOLLY_FATHER, 10, 6)
+    setobjectxyperm(LOCALID_MOLLY_MOTHER, 12, 6)
+    msgbox(format("MOTHER: Oh, MOLLY! I heard your voice the whole time!", 200))
+    playse(SE_SELECT)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("FATHER: You're both here… But how?", 200))
+    playse(SE_SELECT)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("MOLLY: I made a wish! And ENTEI came and saved you!", 200))
+    closemessage
+    applymovement(LOCALID_MOLLY, Common_Movement_WalkInPlaceFasterRight)
+    applymovement(LOCALID_MOLLY_FATHER, Common_Movement_WalkInPlaceFasterRight)
+    applymovement(LOCALID_MOLLY_MOTHER, Common_Movement_WalkInPlaceFasterRight)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Thank you, {PLAYER}! Thank you, ENTEI!", 200))
+    closemessage
+    playmoncry(SPECIES_ENTEI, CRY_MODE_NORMAL)
+    applymovement(LOCALID_MOLLY_ENTEI, SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHopLeft)
+    waitmovement(0)
+    waitmoncry
+    call(SevenIsland_TanobyRuins_LiptooChamber_EventScript_EnteiReturns)
+    applymovement(OBJ_EVENT_ID_CAMERA, SevenIsland_TanobyRuins_LiptooChamber_Movement_CameraToPlayer)
+    waitmovement(0)
+    special(RemoveCameraObject)
+    applymovement(LOCALID_MOLLY, Common_Movement_FaceDown)
+    applymovement(LOCALID_MOLLY_FATHER, Common_Movement_FaceDown)
+    applymovement(LOCALID_MOLLY_MOTHER, Common_Movement_FaceDown)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+# ENTEI's fire at the ruins at the back, x in VAR_0x8005, with its cry before and the UNOWN's after
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_Blast {
+    playmoncry(SPECIES_ENTEI, CRY_MODE_ENCOUNTER)
+    delay(20)
+    setvar(VAR_0x8004, LOCALID_MOLLY_ENTEI)
+    setvar(VAR_0x8006, 4)
+    setvar(VAR_0x8007, 0)
+    playse(SE_M_FLAMETHROWER)
+    special(DoFireballAtWall)
+    waitstate
+    call(SevenIsland_TanobyRuins_LiptooChamber_EventScript_UnownCry)
+    return
+}
+
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_UnownCry {
+    waitmoncry
+    playmoncry(SPECIES_UNOWN, CRY_MODE_ENCOUNTER)
+    setvar(VAR_0x8004, 2)   # vertical pan
+    setvar(VAR_0x8005, 1)   # horizontal pan
+    setvar(VAR_0x8006, 8)   # number of shakes
+    setvar(VAR_0x8007, 3)   # delay between shakes
+    special(ShakeScreen)
+    waitstate
+    waitmoncry
+    return
+}
+
+# From any side of MOLLY (11, 6) to (11, 7), below her
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly {
+    getplayerxy(VAR_0x8006, VAR_0x8007)
+    if (var(VAR_0x8007) == 5) {
+        applymovement(OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromAbove)
+    } elif (var(VAR_0x8006) == 10) {
+        applymovement(OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromLeft)
+    } elif (var(VAR_0x8006) == 12) {
+        applymovement(OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromRight)
+    } else {
+        applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp)
+    }
+    waitmovement(0)
+    return
+}
+
+# With her parents beside her the player is above or below MOLLY: to (10, 7), out of ENTEI's way
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches {
+    getplayerxy(VAR_0x8006, VAR_0x8007)
+    if (var(VAR_0x8007) == 5) {
+        applymovement(OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerWatchesFromAbove)
+    } else {
+        applymovement(OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerWatchesFromBelow)
+    }
+    waitmovement(0)
+    return
+}
+
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_EnteiReturns {
+    playse(SE_BALL_OPEN)
+    removeobject(LOCALID_MOLLY_ENTEI)
+    setflag(FLAG_TEMP_4)
+    delay(20)
+    return
+}
+
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy {
+    msgbox(format("MOLLY: We're all together again! Thank you, {PLAYER}!", 200))
+    if (var(VAR_0x8009) == TRUE) { # every time (owner)
+        closemessage
+        special(QuestLog_CutRecording)
+        call(SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches)
+        setobjectxyperm(LOCALID_MOLLY_ENTEI, 14, 7)
+        clearflag(FLAG_TEMP_4)
+        playse(SE_BALL_OPEN)
+        addobject(LOCALID_MOLLY_ENTEI)
+        turnobject(LOCALID_MOLLY_ENTEI, DIR_WEST)
+        playmoncry(SPECIES_ENTEI, CRY_MODE_NORMAL)
+        waitmoncry
+        applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyHappyHop)
+        waitmovement(0)
+        msgbox(format("MOLLY: ENTEI! You came to see me!", 200))
+        closemessage
+        applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyToEntei)
+        waitmovement(0)
+        applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets)
+        waitmovement(0)
+        playmoncry(SPECIES_ENTEI, CRY_MODE_NORMAL)
+        textcolor(NPC_TEXT_COLOR_NEUTRAL)
+        msgbox(format("MOLLY is petting ENTEI.\pENTEI rumbles happily.", 200))
+        closemessage
+        waitmoncry
+        applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets)
+        waitmovement(0)
+        textcolor(NPC_TEXT_COLOR_FEMALE)
+        msgbox(format("MOLLY: Hee hee! You're so warm!", 200))
+        closemessage
+        call(SevenIsland_TanobyRuins_LiptooChamber_EventScript_EnteiReturns)
+        applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyBack)
+        waitmovement(0)
+        textcolor(NPC_TEXT_COLOR_DEFAULT)
+    }
+    closemessage
+    applymovement(LOCALID_MOLLY, Common_Movement_FaceDown)
+    waitmovement(0)
+    releaseall
+    end
+}
+
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father {
+    lock
+    faceplayer
+    if (flag(FLAG_TEMP_5)) {
+        msgbox(format("FATHER: The letters are still spinning when I close my eyes…", 200))
+    } else {
+        msgbox(format("FATHER: You freed us from the spell of the UNOWN. I can't thank you enough.\pWe spent so long chasing a mystery that we left our daughter all alone.\pNever again.", 200))
+    }
+    release
+    end
+}
+
+script SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother {
+    lock
+    faceplayer
+    if (flag(FLAG_TEMP_5)) {
+        msgbox(format("MOTHER: How long was I gone?", 200))
+    } else {
+        msgbox(format("MOTHER: MOLLY tells me the story every night.\pYou and ENTEI get braver each time!", 200))
+    }
+    release
+    end
+}
+
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromLeft { walk_down walk_right walk_in_place_faster_up }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromRight { walk_down walk_left walk_in_place_faster_up }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyAside { walk_left * 4 walk_down walk_in_place_faster_right }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerAside { walk_right * 4 walk_in_place_faster_left }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_CameraToMiddle { walk_left * 4 walk_up }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_CameraToPlayer { walk_down walk_right * 4 }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHop { jump_in_place_down }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHopUp { jump_in_place_up }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHopLeft { jump_in_place_left }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiLeapLeft { jump_2_left face_up delay_8 }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiLeapRightTwice { jump_2_right jump_2_right face_up delay_8 }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyCheer { jump_in_place_right jump_in_place_right }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyRuns { walk_fast_right * 4 walk_fast_up }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_Dazed { face_left delay_16 face_right delay_16 face_left delay_16 face_down delay_16 }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyHappyHop { face_right jump_in_place_right }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyToEntei { walk_down walk_right * 2 }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets { walk_in_place_slow_right walk_in_place_slow_right }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyBack { walk_left * 2 walk_up }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromAbove { walk_right walk_down * 2 walk_left walk_in_place_faster_up }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerWatchesFromBelow { walk_left walk_in_place_faster_right }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerWatchesFromAbove { walk_left * 2 walk_down * 2 walk_right }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_FatherToMolly { walk_down * 2 walk_in_place_faster_right }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MotherToMolly { walk_down * 2 walk_in_place_faster_left }
