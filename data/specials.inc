@@ -540,9 +540,12 @@ gSpecials::
 	def_special BugContest_CheckNewMon
 	def_special BugContest_KeepNewMon
 	def_special BugContest_GetBallsLeft
+	def_special BugContest_PlaceRivals
+	def_special BugContest_BeginJudging
 	def_special BugContest_Finish
 	def_special BugContest_Judge
 	def_special BugContest_BufferPlace
+	def_special BugContest_BufferPlayersScore
 	def_special BugContest_BufferPlayersMon
 	def_special BugContest_DebugReset
 	def_special BottleCap_CheckMon

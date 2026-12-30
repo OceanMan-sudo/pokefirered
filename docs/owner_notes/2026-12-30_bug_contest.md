@@ -2,7 +2,7 @@
 
 The full reference: rules, wild POKeMON, prizes, scoring, rivals and every line of dialogue. If a line, a number or a rival changes in the game, change it here too.
 
-**State:** built 30 December 2026 and played in an emulator; **waiting for the owner's test.** All texts and the ten rivals' names are Claude's drafts, not reviewed yet.
+**State:** built and first tested by the owner 30 December 2026 ("It functions right. I didn't run into any issues after a few tests"). His second round (silver cap, two receptionists, a little harder, rivals in the park, judging by the pond, two dialogue changes) is built and played in an emulator; **waiting for his test.** He has reviewed the dialogue except the rivals' lines, which are Claude's.
 
 ## The owner's decisions (30 December)
 - Go ahead: it's doable and not a big lift. The park opens after Lavender, about a third of the way in, so it is scaled for that.
@@ -12,11 +12,13 @@ The full reference: rules, wild POKeMON, prizes, scoring, rivals and every line 
 - BUTTERFREE and BEEDRILL 5% each, PARAS 10%, HERACROSS added at 5%.
 - Scoring: whichever is closer to HeartGold and SoulSilver, so theirs exactly: HP, IVs, level and species all count.
 
+- **After his first test (30 December):** the BOTTLE CAP is silver; one receptionist only welcomes, the other, at the bottom of the counter facing down, runs the contest; ever so slightly harder (he won with a PARAS on his first try); the rivals walk about the park and attend the judging, which is at the fountain as in Johto; then back to the gatehouse for the bug and the party. The rivals should have dialogue.
+
 ## How it works
-- The attendant (`CeladonPark_Gatehouse`) takes entries in the daytime only (not evening, night or sunrise), once per in-game day (two hours of play time). A contest that has begun can be finished after dark.
+- The receptionist at the bottom of the counter (`CeladonPark_Gatehouse`, (11, 6); talk to her from (11, 8)) takes entries in the daytime only (not evening, night or sunrise), once per in-game day (two hours of play time). A contest that has begun can be finished after dark.
 - One POKeMON of the player's choice, 20 SAFARI BALLS, 10 minutes (battles and menus count). No Bag and no saving; SELECT and L only work for the BICYCLE. FLY and TELEPORT are off. In battle, BAG and R both open the small ball box.
 - One bug is kept. After another catch the player chooses between the two (level and HP shown).
-- It ends when time or balls run out, the POKeMON faints (no money lost), with RETIRE in the START menu, or at the gatehouse door. The party always comes back, and the POKeMON that took part is healed and keeps its EXP. The bug joins the party, or goes to the PC, with a nickname if wanted.
+- It ends when time or balls run out, the POKeMON faints (no money lost), with RETIRE in the START menu, or at the gatehouse door. Then everyone lines up south of the pond, the judge reads out the best three (each steps forward) and gives the prize, and the player is taken to the gatehouse. The party always comes back, and the POKeMON that took part is healed and keeps its EXP. The bug joins the party, or goes to the PC, with a nickname if wanted.
 
 | POKeMON | Chance | Levels | Species points |
 |---|---|---|---|
@@ -55,38 +57,39 @@ HeartGold's formula. Four parts are added up, at most 400 points, and every divi
 - The player's own score is only read out if they place, or in the "Better luck next time" line.
 
 ### Rivals
-Five of these ten are drawn each time, each with one of their two bugs (even chance). The score is the base plus or minus a random amount. The player wins ties. Table: `sRivals` in `src/bug_contest.c`.
+Five of these ten are drawn each time, each with one of their two bugs (even chance). They are drawn when the contest begins, walk about the park and stand in the line-up. The score is the base plus or minus a random amount; the bases are HeartGold's plus 10 (a little harder, owner, 30 December). The player wins ties. Table: `sRivals` in `src/bug_contest.c`.
 
-| Rival | Bug (base score) | Plus or minus |
-|---|---|---|
-| BUG CATCHER IGGY | SCYTHER (320) or HERACROSS (310) | 20 |
-| COOLTRAINER BEATRIX | PINSIR (300) or SCYTHER (310) | 30 |
-| LASS HAZEL | PARAS or VENONAT (280) | 50 |
-| GENTLEMAN OTIS | VENONAT or PARAS (280) | 50 |
-| BUG CATCHER PERCY | BEEDRILL or BUTTERFREE (260) | 50 |
-| PICNICKER CLOVER | BUTTERFREE or BEEDRILL (260) | 50 |
-| CAMPER GUS | KAKUNA or METAPOD (240) | 90 |
-| AROMA LADY JUNE | METAPOD or KAKUNA (240) | 90 |
-| PICNICKER TILLY | LEDYBA or SPINARAK (220) | 110 |
-| YOUNGSTER ROBBY | SPINARAK or LEDYBA (220) | 110 |
+| Rival | Bug (base score) | Plus or minus | Where |
+|---|---|---|---|
+| BUG CATCHER IGGY | SCYTHER (330) or HERACROSS (320) | 20 | in the long grass, left (12, 10) |
+| COOLTRAINER BEATRIX | PINSIR (310) or SCYTHER (320) | 30 | south grass (24, 30) |
+| LASS HAZEL | PARAS or VENONAT (290) | 50 | west grass (9, 24) |
+| GENTLEMAN OTIS | VENONAT or PARAS (290) | 50 | by the bench (23, 42) |
+| BUG CATCHER PERCY | BEEDRILL or BUTTERFREE (270) | 50 | east of the pond (28, 19) |
+| PICNICKER CLOVER | BUTTERFREE or BEEDRILL (270) | 50 | east grass (33, 24) |
+| CAMPER GUS | KAKUNA or METAPOD (250) | 90 | south grass (15, 31) |
+| AROMA LADY JUNE | METAPOD or KAKUNA (250) | 90 | behind the flowerbed (28, 43) |
+| PICNICKER TILLY | LEDYBA or SPINARAK (230) | 110 | west path (8, 20) |
+| YOUNGSTER ROBBY | SPINARAK or LEDYBA (230) | 110 | the green cottage's lawn (39, 20) |
 
 ### Chance of winning
-Simulated with the final table, 40,000 contests for each entry (the winning rival usually scores about 290 to 330):
+Simulated, 15,000 contests for each entry (the winning rival usually scores about 300 to 340). Before the change of 30 December a PARAS at full HP won 69% of the time.
 
 | Bug entered | 1st at full HP | at 75% | at 50% | at 25% |
 |---|---|---|---|---|
-| SCYTHER, PINSIR, HERACROSS | 98% | 69% | 22% | 4% |
-| BUTTERFREE, BEEDRILL | 73% | 26% | 5% | 1% |
-| PARAS, VENONAT | 69% | 23% | 4% | 1% |
-| LEDYBA, SPINARAK, METAPOD, KAKUNA | 30% | 6% | 1% | 0% |
+| SCYTHER, PINSIR, HERACROSS | 91% | 48% | 11% | 2% |
+| BUTTERFREE, BEEDRILL | 54% | 14% | 2% | 0% |
+| PARAS, VENONAT | 50% | 12% | 2% | 0% |
+| LEDYBA, SPINARAK, METAPOD, KAKUNA | 16% | 3% | 0% | 0% |
 
-## All the dialogue (Claude's drafts, for the owner to review)
-A line break is a new page or message. Words in [brackets] are filled in by the game. Files: the attendant and the judging are in `data/maps/CeladonPark_Gatehouse/scripts.pory`, the gatehouse door in `data/maps/CeladonPark_Contest/scripts.pory`, the rest in `data/scripts/bug_contest.pory`.
+## All the dialogue (reviewed by the owner 30 December, except the rivals')
+A line break is a new page or message. Words in [brackets] are filled in by the game. Files: the gatehouse is in `data/maps/CeladonPark_Gatehouse/scripts.pory`; the rivals, the judging and the gatehouse door in `data/maps/CeladonPark_Contest/scripts.pory`, the rest in `data/scripts/bug_contest.pory`.
 
-### The attendant
-**Evening, night or sunrise**
+### The receptionist by the park door
 > Welcome to CELADON PARK! We're open day and night, so please take your time.
->
+
+### The contest's receptionist
+**Evening, night or sunrise**
 > Our BUG-CATCHING CONTEST is held once a day, while the sun is up.
 
 **Already entered today**
@@ -178,9 +181,60 @@ A line break is a new page or message. Words in [brackets] are filled in by the 
 **The POKéMON fainted**
 > Your POKéMON can't go on. Your contest is over.
 
-### The judging (the attendant)
-> Welcome back! Your POKéMON are all here and well.
->
+### The rivals (Claude's, new)
+A slash is a new page. Each line starts with the rival's name in the game.
+
+**IGGY**
+- In the park: "I've been standing so still that a LEDYBA landed on my hat!"
+- If they win: "Yes! I knew that one was special the second I saw it!"
+- If the player wins and they come second: "Aw, man! Your bug is amazing. Can I look at it a little longer?"
+
+**BEATRIX**
+- In the park: "Patience wins contests. I've already let nine of them go."
+- If they win: "Naturally. I did my homework."
+- If the player wins and they come second: "Hmph. Next time I'll be even pickier."
+
+**HAZEL**
+- In the park: "Shh! You'll scare them away! / …Oh, sorry. You can stay if you tiptoe."
+- If they win: "Me? I won? I have to call my mom!"
+- If the player wins and they come second: "You must have been so quiet out there! Teach me how!"
+
+**OTIS**
+- In the park: "I only came to read my newspaper on that bench. / Then somebody handed me twenty SAFARI BALLS."
+- If they win: "Good heavens! And I only sat down for a moment!"
+- If the player wins and they come second: "Splendid work! I shall go back to my newspaper now."
+
+**PERCY**
+- In the park: "A BEEDRILL chased me around the pond twice. I think it likes me!"
+- If they win: "It was worth every single sting!"
+- If the player wins and they come second: "Wow! You beat me, and you didn't even get stung!"
+
+**CLOVER**
+- In the park: "I packed sandwiches for my break, but a PARAS got to them first."
+- If they win: "This calls for a picnic! Everybody's invited!"
+- If the player wins and they come second: "Congratulations! Here, you've earned a sandwich! / …Oh, right. They're all gone."
+
+**GUS**
+- In the park: "Here's a camping tip: never pitch your tent under a KAKUNA."
+- If they win: "All those nights in the woods paid off!"
+- If the player wins and they come second: "You beat me fair and square! Next time I'm leaving the bug spray at home."
+
+**JUNE**
+- In the park: "The flowers here bring the bugs right to me. I hardly have to move."
+- If they win: "A sweet scent and a gentle step. That's my secret!"
+- If the player wins and they come second: "How lovely! A bug like that belongs among beautiful flowers."
+
+**TILLY**
+- In the park: "I'm giving every bug I meet a name. That one was DOT. So was that one."
+- If they win: "We did it, DOT!"
+- If the player wins and they come second: "DOT tried her best. Your bug is really pretty, though!"
+
+**ROBBY**
+- In the park: "I threw half of my SAFARI BALLS at a tree. It looked just like a PINSIR!"
+- If they win: "No way! And with my very last ball!"
+- If the player wins and they come second: "Whoa! Hey, can I borrow some of your luck?"
+
+### The judging (the judge, by the pond)
 > Now, the results of today's BUG-CATCHING CONTEST!
 >
 > In third place, with [score] points…
@@ -195,12 +249,14 @@ A line break is a new page or message. Words in [brackets] are filled in by the 
 >
 > [class and name] with [bug]!
 
+*(Then the winning rival speaks, or the runner-up if the player won.)*
+
 **1st**
 > Congratulations, [PLAYER]!
 >
 > First prize is a BOTTLE CAP!
 >
-> Use it to raise one of a POKéMON's IVs to 31.
+> Use it to raise one of your POKéMON's stats!
 
 **2nd**
 > Well done, [PLAYER]! So close!
@@ -222,6 +278,9 @@ A line break is a new page or message. Words in [brackets] are filled in by the 
 >
 > Please take this ORAN BERRY as thanks for entering.
 
+### Back in the gatehouse (the contest's receptionist)
+> Welcome back! Your POKéMON are all here and well.
+
 **The bug** (left out if none was caught)
 > The [bug] you caught is yours to keep.
 >
@@ -234,7 +293,7 @@ A line break is a new page or message. Words in [brackets] are filled in by the 
 
 ### The BOTTLE CAP
 **In the BAG**
-> A lovely bottle cap that brings out a POKéMON's potential. It raises one IV of your choice to 31.
+> A lovely bottle cap that brings out a POKéMON's potential. It raises one IV of your choice to the max.
 
 **Using it**
 > Raise which of [POKéMON]'s IVs? *(HP, ATTACK, DEFENSE, SP. ATK, SP. DEF, SPEED)*
@@ -253,7 +312,9 @@ A line break is a new page or message. Words in [brackets] are filled in by the 
 > It won't have any effect on an EGG.
 
 ## Checked in an emulator
-Entering, the ball box, first and second catch, every way to end (RETIRE, door, time up in the field and in battle, last ball, fainting in the field and in battle), all four prizes, no catch, a full party with a nickname in the PC, closed doors, the daily limit, evening and night, the table over 1,500 POKeMON, the score formula 200 times, the BOTTLE CAP from the Bag. Leaving in an unforeseen way (debug warp) gives the party back too. **Not checked:** how the song sounds to a person, evolving during the contest.
+Second round: both receptionists, the ten rivals' spots can be reached, talking to them, the line-up, winning, third place, no catch, and every way to end but the last ball; TORY's quest from all four sides.
+
+First round: Entering, the ball box, first and second catch, every way to end (RETIRE, door, time up in the field and in battle, last ball, fainting in the field and in battle), all four prizes, no catch, a full party with a nickname in the PC, closed doors, the daily limit, evening and night, the table over 1,500 POKeMON, the score formula 200 times, the BOTTLE CAP from the Bag. Leaving in an unforeseen way (debug warp) gives the party back too. **Not checked:** how the song sounds to a person, evolving during the contest.
 
 ## For testing
 Debug menu: PROGRESS, **BUG CONTEST** (last in the list; moved from BATTLE, LEGENDARY at the owner's request): daytime, at the counter, with another contest today.

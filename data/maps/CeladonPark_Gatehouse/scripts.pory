@@ -15,12 +15,12 @@ mapscripts CeladonPark_Gatehouse_MapScripts {
         }
     }
     MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE [
-        VAR_BUG_CONTEST_STATE, 2 {
-            turnobject(OBJ_EVENT_ID_PLAYER, DIR_EAST)
+        VAR_BUG_CONTEST_STATE, 3 {
+            turnobject(OBJ_EVENT_ID_PLAYER, DIR_NORTH)
         }
     ]
     MAP_SCRIPT_ON_FRAME_TABLE [
-        VAR_BUG_CONTEST_STATE, 2: CeladonPark_Gatehouse_EventScript_Judging
+        VAR_BUG_CONTEST_STATE, 3: CeladonPark_Gatehouse_EventScript_AfterContest
     ]
 }
 
@@ -222,15 +222,24 @@ movement CeladonPark_Gatehouse_Movement_PlusleLeaves { walk_fast_left * 3 walk_f
 movement CeladonPark_Gatehouse_Movement_MinunLeaves { delay_16 walk_fast_left * 4 walk_fast_up * 9 }
 movement CeladonPark_Gatehouse_Movement_ToryLeaves { delay_16 delay_16 delay_8 walk_fast_left * 4 walk_fast_up * 8 }
 
+# The receptionist by the park door only says welcome; the one at the bottom of the counter runs the contest.
 # The bug-catching contest (owner, 30 December 2026): once per daytime. Rules in src/bug_contest.c, the contest's other scripts
 # in data/scripts/bug_contest.pory. Texts are Claude's drafts.
 script CeladonPark_Gatehouse_EventScript_Attendant {
+    lock
+    faceplayer
+    msgbox(format("Welcome to CELADON PARK! We're open day and night, so please take your time.", 200))
+    release
+    end
+}
+
+script CeladonPark_Gatehouse_EventScript_ContestReceptionist {
     goto_if_questlog(EventScript_ReleaseEnd)
     lock
     faceplayer
     specialvar(VAR_RESULT, BugContest_GetEntryBlocker)
     if (var(VAR_RESULT) == 1) {
-        msgbox(format("Welcome to CELADON PARK! We're open day and night, so please take your time.\pOur BUG-CATCHING CONTEST is held once a day, while the sun is up.", 200))
+        msgbox(format("Our BUG-CATCHING CONTEST is held once a day, while the sun is up.", 200))
         release
         end
     }
@@ -290,57 +299,11 @@ script CeladonPark_Gatehouse_EventScript_ContestNo {
     end
 }
 
-# After the contest: the player stands at the counter
-script CeladonPark_Gatehouse_EventScript_Judging {
+# After the judging in the park (CeladonPark_Contest): the player stands at the counter, and the party is back
+script CeladonPark_Gatehouse_EventScript_AfterContest {
     lockall
     textcolor(NPC_TEXT_COLOR_FEMALE)
-    msgbox(format("Welcome back! Your POKéMON are all here and well.\pNow, the results of today's BUG-CATCHING CONTEST!", 200))
-    special(BugContest_Judge)
-    copyvar(VAR_TEMP_1, VAR_RESULT)
-    setvar(VAR_0x8004, 3)
-    special(BugContest_BufferPlace)
-    msgbox("In third place, with {STR_VAR_3} points…\p"
-        "{STR_VAR_1} with\n"
-        "{STR_VAR_2}!")
-    setvar(VAR_0x8004, 2)
-    special(BugContest_BufferPlace)
-    msgbox("In second place, with {STR_VAR_3} points…\p"
-        "{STR_VAR_1} with\n"
-        "{STR_VAR_2}!")
-    setvar(VAR_0x8004, 1)
-    special(BugContest_BufferPlace)
-    msgbox("And the winner, with {STR_VAR_3} points…")
-    if (var(VAR_RESULT) == TRUE) {
-        message(CeladonPark_Gatehouse_Text_Winner)
-        waitmessage
-        playfanfare(MUS_OBTAIN_BADGE)
-        waitfanfare
-        waitbuttonpress
-    } else {
-        playse(SE_APPLAUSE)
-        msgbox(CeladonPark_Gatehouse_Text_Winner)
-    }
-    specialvar(VAR_0x8009, BugContest_BufferPlayersMon)
-    switch (var(VAR_TEMP_1)) {
-        case 1:
-            msgbox(format("Congratulations, {PLAYER}!\pFirst prize is a BOTTLE CAP!\pUse it to raise one of a POKéMON's IVs to 31.", 200))
-            giveitem(ITEM_BOTTLE_CAP)
-        case 2:
-            msgbox(format("Well done, {PLAYER}! So close!\pSecond prize is a NUGGET.", 200))
-            giveitem(ITEM_NUGGET)
-        case 3:
-            msgbox(format("Well done, {PLAYER}!\pThird prize is a SITRUS BERRY.", 200))
-            giveitem(ITEM_SITRUS_BERRY)
-        default:
-            if (var(VAR_0x8009) == 0) {
-                msgbox(format("You didn't bring back a bug? They can be hard to catch!", 200))
-            } else {
-                msgbox("Your {STR_VAR_1} scored {STR_VAR_2} points.\nBetter luck next time!")
-            }
-            msgbox(format("Please take this ORAN BERRY as thanks for entering.", 200))
-            giveitem(ITEM_ORAN_BERRY)
-    }
-    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Welcome back! Your POKéMON are all here and well.", 200))
     specialvar(VAR_0x8009, BugContest_BufferPlayersMon)
     if (var(VAR_0x8009) != 0) {
         msgbox("The {STR_VAR_1} you caught is\nyours to keep.")
@@ -366,11 +329,6 @@ script CeladonPark_Gatehouse_EventScript_Judging {
     textcolor(NPC_TEXT_COLOR_DEFAULT)
     releaseall
     end
-}
-
-text CeladonPark_Gatehouse_Text_Winner {
-    "{STR_VAR_1} with\n"
-    "{STR_VAR_2}!"
 }
 
 script CeladonPark_Gatehouse_EventScript_OldMan {

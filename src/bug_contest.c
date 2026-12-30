@@ -10,6 +10,8 @@
 #include "constants/trainers.h"
 #include "data.h"
 #include "day_night.h"
+#include "constants/event_object_movement.h"
+#include "constants/event_objects.h"
 #include "event_data.h"
 #include "event_scripts.h"
 #include "field_screen_effect.h"
@@ -30,7 +32,8 @@
 // The gatehouse's attendant starts it (VAR_BUG_CONTEST_STATE 1): the whole party goes to the save block's party
 // (SavePlayerParty; there is no saving during a contest, so that space is free) and only the chosen POKeMON stays in
 // gPlayerParty. The chosen one's own place in the save block's party holds the bug the player keeps.
-// Every way out ends in BugContest_Finish, which gives the party back (state 2), and the gatehouse judges (state 0).
+// The rivals are drawn at the start and walk about the park. Every way out leads to the judging by the pond (state 2);
+// then BugContest_Finish gives the party back (state 3), and the gatehouse's attendant says goodbye (state 0).
 
 extern bool8 HasRoomForGiftMon(void); // src/field_specials.c
 
@@ -41,17 +44,27 @@ extern bool8 HasRoomForGiftMon(void); // src/field_specials.c
 #define PLAYER_ENTRY     NUM_RIVALS // the player's number in the ranking
 #define SCORE_NONE       0
 
-// VAR_BUG_CONTEST_DATA during a contest: the chosen POKeMON's party slot, and whether a bug is kept.
+// VAR_BUG_CONTEST_DATA during a contest: the chosen POKeMON's party slot, whether a bug is kept, and which rivals came
+// (one bit each, from DATA_RIVALS_SHIFT up).
 // Afterwards: the bug's species (0 for none), and whether it went to the PC
 #define DATA_SLOT_MASK 0x7
 #define DATA_KEPT      0x8
+#define DATA_RIVALS_SHIFT 4
 #define DATA_TO_PC     0x8000
+
+// The judging: the judge south of the pond, and three contestants in a row on each side below him. The map's objects are the ten rivals (local IDs 1
+// to 10, in the order of sRivals), hidden by FLAG_TEMP_5 to FLAG_TEMP_E, then the judge, hidden by FLAG_TEMP_F
+#define JUDGING_ROW_X    17
+#define JUDGING_PLAYER_X 19 // the warp in BugContest_EventScript_End goes there
+#define JUDGING_JUDGE_X  20
+#define JUDGING_ROW_Y    27
 
 enum
 {
     CONTEST_IDLE,
     CONTEST_RUNNING,
     CONTEST_JUDGING,
+    CONTEST_GOODBYE,
 };
 
 struct ContestMon
@@ -99,19 +112,20 @@ static const u8 sName_June[]    = _("JUNE");
 static const u8 sName_Robby[]   = _("ROBBY");
 static const u8 sName_Beatrix[] = _("BEATRIX");
 
-// HeartGold's ten rivals' scores, with our bugs. Five are drawn for each contest
+// HeartGold's ten rivals' scores plus 10 (the owner found it a little easy, 30 December), with our bugs. Five are drawn for
+// each contest. The order is also that of the objects in CeladonPark_Contest and of their lines in its scripts
 static const struct ContestRival sRivals[NUM_RIVALS] =
 {
-    {sName_Iggy,    TRAINER_CLASS_BUG_CATCHER,  20, {SPECIES_SCYTHER,    SPECIES_HERACROSS},  {320, 310}},
-    {sName_Beatrix, TRAINER_CLASS_COOLTRAINER,  30, {SPECIES_PINSIR,     SPECIES_SCYTHER},    {300, 310}},
-    {sName_Hazel,   TRAINER_CLASS_LASS,         50, {SPECIES_PARAS,      SPECIES_VENONAT},    {280, 280}},
-    {sName_Otis,    TRAINER_CLASS_GENTLEMAN,    50, {SPECIES_VENONAT,    SPECIES_PARAS},      {280, 280}},
-    {sName_Percy,   TRAINER_CLASS_BUG_CATCHER,  50, {SPECIES_BEEDRILL,   SPECIES_BUTTERFREE}, {260, 260}},
-    {sName_Clover,  TRAINER_CLASS_PICNICKER,    50, {SPECIES_BUTTERFREE, SPECIES_BEEDRILL},   {260, 260}},
-    {sName_Gus,     TRAINER_CLASS_CAMPER,       90, {SPECIES_KAKUNA,     SPECIES_METAPOD},    {240, 240}},
-    {sName_June,    TRAINER_CLASS_AROMA_LADY,   90, {SPECIES_METAPOD,    SPECIES_KAKUNA},     {240, 240}},
-    {sName_Tilly,   TRAINER_CLASS_PICNICKER,   110, {SPECIES_LEDYBA,     SPECIES_SPINARAK},   {220, 220}},
-    {sName_Robby,   TRAINER_CLASS_YOUNGSTER,   110, {SPECIES_SPINARAK,   SPECIES_LEDYBA},     {220, 220}},
+    {sName_Iggy,    TRAINER_CLASS_BUG_CATCHER,  20, {SPECIES_SCYTHER,    SPECIES_HERACROSS},  {330, 320}},
+    {sName_Beatrix, TRAINER_CLASS_COOLTRAINER,  30, {SPECIES_PINSIR,     SPECIES_SCYTHER},    {310, 320}},
+    {sName_Hazel,   TRAINER_CLASS_LASS,         50, {SPECIES_PARAS,      SPECIES_VENONAT},    {290, 290}},
+    {sName_Otis,    TRAINER_CLASS_GENTLEMAN,    50, {SPECIES_VENONAT,    SPECIES_PARAS},      {290, 290}},
+    {sName_Percy,   TRAINER_CLASS_BUG_CATCHER,  50, {SPECIES_BEEDRILL,   SPECIES_BUTTERFREE}, {270, 270}},
+    {sName_Clover,  TRAINER_CLASS_PICNICKER,    50, {SPECIES_BUTTERFREE, SPECIES_BEEDRILL},   {270, 270}},
+    {sName_Gus,     TRAINER_CLASS_CAMPER,       90, {SPECIES_KAKUNA,     SPECIES_METAPOD},    {250, 250}},
+    {sName_June,    TRAINER_CLASS_AROMA_LADY,   90, {SPECIES_METAPOD,    SPECIES_KAKUNA},     {250, 250}},
+    {sName_Tilly,   TRAINER_CLASS_PICNICKER,   110, {SPECIES_LEDYBA,     SPECIES_SPINARAK},   {230, 230}},
+    {sName_Robby,   TRAINER_CLASS_YOUNGSTER,   110, {SPECIES_SPINARAK,   SPECIES_LEDYBA},     {230, 230}},
 };
 
 // Top right, where the time trial's timer box goes (src/time_trial.c); the two are never on screen together
@@ -208,16 +222,59 @@ static struct Pokemon *GetKeptMonSlot(void)
 void BugContest_Start(void)
 {
     u16 slot = gSpecialVar_0x8004;
+    u32 rivals = 0;
+    u32 rival, i;
 
+    for (i = 0; i < NUM_RIVALS_DRAWN; i++)
+    {
+        do
+            rival = Random() % NUM_RIVALS;
+        while (rivals & (1 << rival));
+        rivals |= 1 << rival;
+    }
     SavePlayerParty();
     ZeroPlayerPartyMons();
     gPlayerParty[0] = gSaveBlock1Ptr->playerParty[slot];
     CalculatePlayerPartyCount();
-    VarSet(VAR_BUG_CONTEST_DATA, slot);
+    VarSet(VAR_BUG_CONTEST_DATA, slot | (rivals << DATA_RIVALS_SHIFT));
     VarSet(VAR_BUG_CONTEST_TIME, GetClock());
     VarSet(VAR_BUG_CONTEST_DAY, GetToday());
     VarSet(VAR_BUG_CONTEST_STATE, CONTEST_RUNNING);
     gNumSafariBalls = CONTEST_BALLS;
+}
+
+static bool32 IsRivalHere(u32 rival)
+{
+    return (VarGet(VAR_BUG_CONTEST_DATA) >> (DATA_RIVALS_SHIFT + rival)) & 1;
+}
+
+// The contest map's ON_TRANSITION: shows this contest's five rivals, and lines them up for the judging
+void BugContest_PlaceRivals(void)
+{
+    bool32 judging = VarGet(VAR_BUG_CONTEST_STATE) == CONTEST_JUDGING;
+    u32 x = JUDGING_ROW_X;
+    u32 i;
+
+    for (i = 0; i < NUM_RIVALS; i++)
+    {
+        if (!IsRivalHere(i))
+        {
+            FlagSet(FLAG_TEMP_5 + i);
+            continue;
+        }
+        FlagClear(FLAG_TEMP_5 + i);
+        if (judging)
+        {
+            while (x == JUDGING_PLAYER_X || x == JUDGING_JUDGE_X)
+                x++;
+            SetObjEventTemplateCoords(i + 1, x++, JUDGING_ROW_Y);
+            SetObjEventTemplateMovementType(i + 1, MOVEMENT_TYPE_FACE_UP);
+        }
+    }
+    if (judging)
+        FlagClear(FLAG_TEMP_F);
+    else
+        FlagSet(FLAG_TEMP_F);
 }
 
 // ---------- The bugs ----------
@@ -300,9 +357,10 @@ static u16 GetScore(struct Pokemon *mon)
     return score;
 }
 
+// Until BugContest_Finish
 const struct Pokemon *BugContest_GetKeptMon(void)
 {
-    if (!IsBugContestRunning() || !(VarGet(VAR_BUG_CONTEST_DATA) & DATA_KEPT))
+    if (!(VarGet(VAR_BUG_CONTEST_DATA) & DATA_KEPT))
         return NULL;
     return GetKeptMonSlot();
 }
@@ -400,18 +458,23 @@ static void HealMon(struct Pokemon *mon)
     MonRestorePP(mon);
 }
 
+// The contest is over, but the party is still away: the script goes on to the judging
+void BugContest_BeginJudging(void)
+{
+    VarSet(VAR_BUG_CONTEST_STATE, CONTEST_JUDGING);
+}
+
 // Gives the party back, with the POKeMON that entered as it is now but healed, and the kept bug, which goes to the
-// party or the PC. VAR_BUG_CONTEST_TIME becomes the score.
+// party or the PC.
 void BugContest_Finish(void)
 {
     u16 data = VarGet(VAR_BUG_CONTEST_DATA);
     u16 slot = data & DATA_SLOT_MASK;
     struct Pokemon *entrant;
     struct Pokemon *bug;
-    u16 score = SCORE_NONE;
     u16 result = SPECIES_NONE;
 
-    if (!IsBugContestRunning())
+    if (VarGet(VAR_BUG_CONTEST_STATE) != CONTEST_RUNNING && VarGet(VAR_BUG_CONTEST_STATE) != CONTEST_JUDGING)
         return;
     entrant = AllocZeroed(sizeof(struct Pokemon));
     bug = AllocZeroed(sizeof(struct Pokemon));
@@ -423,7 +486,6 @@ void BugContest_Finish(void)
     CalculatePlayerPartyCount();
     if (data & DATA_KEPT)
     {
-        score = GetScore(bug);
         result = GetMonData(bug, MON_DATA_SPECIES);
         if (GiveMonToPlayer(bug) != MON_GIVEN_TO_PARTY)
             result |= DATA_TO_PC;
@@ -431,33 +493,33 @@ void BugContest_Finish(void)
     Free(entrant);
     Free(bug);
     VarSet(VAR_BUG_CONTEST_DATA, result);
-    VarSet(VAR_BUG_CONTEST_TIME, score);
-    VarSet(VAR_BUG_CONTEST_STATE, CONTEST_JUDGING);
+    VarSet(VAR_BUG_CONTEST_STATE, CONTEST_GOODBYE);
     gNumSafariBalls = 0;
 }
 
-// ---------- Judging, in the gatehouse ----------
+// ---------- Judging, by the pond ----------
 
-// Draws the rivals and ranks everyone. The best three are kept in VAR_0x8005-0x800A (who and which of their two bugs,
+// Scores and ranks everyone. The best three are kept in VAR_0x8005-0x800A (who and which of their two bugs,
 // then the score). VAR_RESULT: the player's place, 1 to 3, or 4 for any lower one. Ties go to the player.
 void BugContest_Judge(void)
 {
     u8 who[NUM_RIVALS_DRAWN + 1];
     u16 scores[NUM_RIVALS_DRAWN + 1];
-    u32 drawn = 0;
+    struct Pokemon *kept = (struct Pokemon *)BugContest_GetKeptMon();
+    u32 count = 1;
     u32 i, j, rival, bug;
 
     who[0] = PLAYER_ENTRY;
-    scores[0] = VarGet(VAR_BUG_CONTEST_TIME);
-    for (i = 1; i <= NUM_RIVALS_DRAWN; i++)
+    scores[0] = kept != NULL ? GetScore(kept) : SCORE_NONE;
+    VarSet(VAR_BUG_CONTEST_TIME, scores[0]);
+    for (rival = 0; rival < NUM_RIVALS && count <= NUM_RIVALS_DRAWN; rival++)
     {
-        do
-            rival = Random() % NUM_RIVALS;
-        while (drawn & (1 << rival));
-        drawn |= 1 << rival;
+        if (!IsRivalHere(rival))
+            continue;
         bug = Random() & 1;
-        who[i] = rival | (bug << 4);
-        scores[i] = sRivals[rival].score[bug] + Random() % (2 * sRivals[rival].spread) - sRivals[rival].spread;
+        who[count] = rival | (bug << 4);
+        scores[count] = sRivals[rival].score[bug] + Random() % (2 * sRivals[rival].spread) - sRivals[rival].spread;
+        count++;
     }
     // Best first; the player starts in front, so an equal score never passes them
     for (i = 1; i <= NUM_RIVALS_DRAWN; i++)
@@ -497,7 +559,7 @@ void BugContest_Judge(void)
 }
 
 // VAR_0x8004: 1 for the winner, 2, 3. STR_VAR_1 = "BUG CATCHER IGGY" or the player, STR_VAR_2 = the bug, STR_VAR_3 = the
-// score. VAR_RESULT: TRUE for the player
+// score, VAR_0x800B = the local ID. VAR_RESULT: 0 to 9 for a rival, 10 for the player
 void BugContest_BufferPlace(void)
 {
     u16 who, score;
@@ -523,8 +585,10 @@ void BugContest_BufferPlace(void)
     if (who == PLAYER_ENTRY)
     {
         StringCopy(gStringVar1, gSaveBlock2Ptr->playerName);
-        StringCopy(gStringVar2, gSpeciesNames[VarGet(VAR_BUG_CONTEST_DATA) & ~DATA_TO_PC]);
-        gSpecialVar_Result = TRUE;
+        // A player without a bug has 0 points and is never among the best three
+        StringCopy(gStringVar2, gSpeciesNames[GetMonData((struct Pokemon *)BugContest_GetKeptMon(), MON_DATA_SPECIES)]);
+        gSpecialVar_0x800B = OBJ_EVENT_ID_PLAYER;
+        gSpecialVar_Result = PLAYER_ENTRY;
         return;
     }
     rival = &sRivals[who & 15];
@@ -532,10 +596,23 @@ void BugContest_BufferPlace(void)
     *dest++ = CHAR_SPACE;
     StringCopy(dest, rival->name);
     StringCopy(gStringVar2, gSpeciesNames[rival->species[who >> 4]]);
-    gSpecialVar_Result = FALSE;
+    gSpecialVar_0x800B = (who & 15) + 1;
+    gSpecialVar_Result = who & 15;
 }
 
-// STR_VAR_1 = the player's bug, STR_VAR_2 = its score. 0 no bug, 1 it is in the party, 2 in the PC
+// During the judging. STR_VAR_1 = the player's bug, STR_VAR_2 = its score. FALSE without a bug
+bool8 BugContest_BufferPlayersScore(void)
+{
+    struct Pokemon *kept = (struct Pokemon *)BugContest_GetKeptMon();
+
+    if (kept == NULL)
+        return FALSE;
+    StringCopy(gStringVar1, gSpeciesNames[GetMonData(kept, MON_DATA_SPECIES)]);
+    ConvertIntToDecimalStringN(gStringVar2, VarGet(VAR_BUG_CONTEST_TIME), STR_CONV_MODE_LEFT_ALIGN, 3);
+    return TRUE;
+}
+
+// Back in the gatehouse. STR_VAR_1 = the player's bug. 0 no bug, 1 it is in the party, 2 in the PC
 u16 BugContest_BufferPlayersMon(void)
 {
     u16 data = VarGet(VAR_BUG_CONTEST_DATA);
@@ -543,7 +620,6 @@ u16 BugContest_BufferPlayersMon(void)
     if (data == SPECIES_NONE)
         return 0;
     StringCopy(gStringVar1, gSpeciesNames[data & ~DATA_TO_PC]);
-    ConvertIntToDecimalStringN(gStringVar2, VarGet(VAR_BUG_CONTEST_TIME), STR_CONV_MODE_LEFT_ALIGN, 3);
     return (data & DATA_TO_PC) ? 2 : 1;
 }
 

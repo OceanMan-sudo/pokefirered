@@ -1090,7 +1090,7 @@ EventScript_DebugBugContest::
 	setvar VAR_0x8004, 0
 	special DebugMenu_SetTimeOfDay
 	call EventScript_DebugBeforeWarp
-	warp MAP_CELADON_PARK_GATEHOUSE, 8, 5
+	warp MAP_CELADON_PARK_GATEHOUSE, 11, 9
 	waitstate
 	releaseall
 	end

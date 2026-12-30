@@ -1,10 +1,20 @@
-# CELADON PARK during the bug-catching contest (30 December 2026): the park's own layout, so tile edits show in both, but
-# nobody is here and the doors are shut. The wild POKeMON are in src/bug_contest.c. Notes: docs/owner_notes/2026-12-30_bug_contest.md
+# CELADON PARK during the bug-catching contest (30 December 2026): the park's own layout, so tile edits show in both, but only the
+# contest's five rivals are here (BugContest_PlaceRivals) and the doors are shut. The wild POKeMON are in src/bug_contest.c.
+# VAR_BUG_CONTEST_STATE 2: the judging. Notes: docs/owner_notes/2026-12-30_bug_contest.md. The rivals' lines are Claude's.
 mapscripts CeladonPark_Contest_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        special(BugContest_PlaceRivals)
+    }
     MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE [
         VAR_BUG_CONTEST_STATE, 1 {
             turnobject(OBJ_EVENT_ID_PLAYER, DIR_NORTH)
         }
+        VAR_BUG_CONTEST_STATE, 2 {
+            turnobject(OBJ_EVENT_ID_PLAYER, DIR_NORTH)
+        }
+    ]
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_BUG_CONTEST_STATE, 2: CeladonPark_Contest_EventScript_Judging
     ]
 }
 
@@ -25,3 +35,240 @@ script CeladonPark_Contest_EventScript_Exit {
 }
 
 movement CeladonPark_Contest_Movement_StepBack { walk_up }
+
+# ---------- The rivals in the park ----------
+
+script CeladonPark_Contest_EventScript_Iggy {
+    lock
+    faceplayer
+    msgbox(format("IGGY: I've been standing so still that a LEDYBA landed on my hat!", 200))
+    release
+    end
+}
+
+script CeladonPark_Contest_EventScript_Beatrix {
+    lock
+    faceplayer
+    msgbox(format("BEATRIX: Patience wins contests. I've already let nine of them go.", 200))
+    release
+    end
+}
+
+script CeladonPark_Contest_EventScript_Hazel {
+    lock
+    faceplayer
+    msgbox(format("HAZEL: Shh! You'll scare them away!\p…Oh, sorry. You can stay if you tiptoe.", 200))
+    release
+    end
+}
+
+script CeladonPark_Contest_EventScript_Otis {
+    lock
+    faceplayer
+    msgbox(format("OTIS: I only came to read my newspaper on that bench.\pThen somebody handed me twenty SAFARI BALLS.", 200))
+    release
+    end
+}
+
+script CeladonPark_Contest_EventScript_Percy {
+    lock
+    faceplayer
+    msgbox(format("PERCY: A BEEDRILL chased me around the pond twice. I think it likes me!", 200))
+    release
+    end
+}
+
+script CeladonPark_Contest_EventScript_Clover {
+    lock
+    faceplayer
+    msgbox(format("CLOVER: I packed sandwiches for my break, but a PARAS got to them first.", 200))
+    release
+    end
+}
+
+script CeladonPark_Contest_EventScript_Gus {
+    lock
+    faceplayer
+    msgbox(format("GUS: Here's a camping tip: never pitch your tent under a KAKUNA.", 200))
+    release
+    end
+}
+
+script CeladonPark_Contest_EventScript_June {
+    lock
+    faceplayer
+    msgbox(format("JUNE: The flowers here bring the bugs right to me. I hardly have to move.", 200))
+    release
+    end
+}
+
+script CeladonPark_Contest_EventScript_Tilly {
+    lock
+    faceplayer
+    msgbox(format("TILLY: I'm giving every bug I meet a name. That one was DOT. So was that one.", 200))
+    release
+    end
+}
+
+script CeladonPark_Contest_EventScript_Robby {
+    lock
+    faceplayer
+    msgbox(format("ROBBY: I threw half of my SAFARI BALLS at a tree. It looked just like a PINSIR!", 200))
+    release
+    end
+}
+
+# ---------- The judging: the judge by the pond, three contestants on each side ----------
+
+script CeladonPark_Contest_EventScript_Judging {
+    lockall
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Now, the results of today's BUG-CATCHING CONTEST!", 200))
+    special(BugContest_Judge)
+    copyvar(VAR_TEMP_1, VAR_RESULT)
+    setvar(VAR_0x8004, 3)
+    special(BugContest_BufferPlace)
+    msgbox("In third place, with {STR_VAR_3} points…")
+    call(CeladonPark_Contest_EventScript_StepForward)
+    msgbox(CeladonPark_Contest_Text_NameAndBug)
+    setvar(VAR_0x8004, 2)
+    special(BugContest_BufferPlace)
+    msgbox("In second place, with {STR_VAR_3} points…")
+    call(CeladonPark_Contest_EventScript_StepForward)
+    msgbox(CeladonPark_Contest_Text_NameAndBug)
+    setvar(VAR_0x8004, 1)
+    special(BugContest_BufferPlace)
+    msgbox("And the winner, with {STR_VAR_3} points…")
+    call(CeladonPark_Contest_EventScript_StepForward)
+    message(CeladonPark_Contest_Text_NameAndBug)
+    waitmessage
+    if (var(VAR_TEMP_1) == 1) {
+        playfanfare(MUS_OBTAIN_BADGE)
+        waitfanfare
+        waitbuttonpress
+        # The best rival has something to say
+        setvar(VAR_0x8004, 2)
+        special(BugContest_BufferPlace)
+        call(CeladonPark_Contest_EventScript_RivalCongratulates)
+    } else {
+        playse(SE_APPLAUSE)
+        waitse
+        waitbuttonpress
+        call(CeladonPark_Contest_EventScript_RivalWins)
+    }
+    textcolor(NPC_TEXT_COLOR_MALE)
+    switch (var(VAR_TEMP_1)) {
+        case 1:
+            msgbox(format("Congratulations, {PLAYER}!\pFirst prize is a BOTTLE CAP!\pUse it to raise one of your POKéMON's stats!", 200))
+            giveitem(ITEM_BOTTLE_CAP)
+        case 2:
+            msgbox(format("Well done, {PLAYER}! So close!\pSecond prize is a NUGGET.", 200))
+            giveitem(ITEM_NUGGET)
+        case 3:
+            msgbox(format("Well done, {PLAYER}!\pThird prize is a SITRUS BERRY.", 200))
+            giveitem(ITEM_SITRUS_BERRY)
+        default:
+            specialvar(VAR_0x8009, BugContest_BufferPlayersScore)
+            if (var(VAR_0x8009) == FALSE) {
+                msgbox(format("You didn't bring back a bug? They can be hard to catch!", 200))
+            } else {
+                msgbox("Your {STR_VAR_1} scored {STR_VAR_2} points.\nBetter luck next time!")
+            }
+            msgbox(format("Please take this ORAN BERRY as thanks for entering.", 200))
+            giveitem(ITEM_ORAN_BERRY)
+    }
+    closemessage
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    special(BugContest_Finish)
+    warp(MAP_CELADON_PARK_GATEHOUSE, 11, 8)
+    waitstate
+    end
+}
+
+# VAR_0x800B: who
+script CeladonPark_Contest_EventScript_StepForward {
+    closemessage
+    applymovement(VAR_0x800B, CeladonPark_Contest_Movement_StepForward)
+    waitmovement(0)
+    return
+}
+
+movement CeladonPark_Contest_Movement_StepForward { walk_up }
+
+text CeladonPark_Contest_Text_NameAndBug {
+    "{STR_VAR_1} with\n"
+    "{STR_VAR_2}!"
+}
+
+# VAR_RESULT: which rival, from BugContest_BufferPlace
+script CeladonPark_Contest_EventScript_RivalWins {
+    switch (var(VAR_RESULT)) {
+        case 0:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("IGGY: Yes! I knew that one was special the second I saw it!", 200))
+        case 1:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("BEATRIX: Naturally. I did my homework.", 200))
+        case 2:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("HAZEL: Me? I won? I have to call my mom!", 200))
+        case 3:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("OTIS: Good heavens! And I only sat down for a moment!", 200))
+        case 4:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("PERCY: It was worth every single sting!", 200))
+        case 5:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("CLOVER: This calls for a picnic! Everybody's invited!", 200))
+        case 6:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("GUS: All those nights in the woods paid off!", 200))
+        case 7:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("JUNE: A sweet scent and a gentle step. That's my secret!", 200))
+        case 8:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("TILLY: We did it, DOT!", 200))
+        case 9:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("ROBBY: No way! And with my very last ball!", 200))
+    }
+    return
+}
+
+script CeladonPark_Contest_EventScript_RivalCongratulates {
+    switch (var(VAR_RESULT)) {
+        case 0:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("IGGY: Aw, man! Your bug is amazing. Can I look at it a little longer?", 200))
+        case 1:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("BEATRIX: Hmph. Next time I'll be even pickier.", 200))
+        case 2:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("HAZEL: You must have been so quiet out there! Teach me how!", 200))
+        case 3:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("OTIS: Splendid work! I shall go back to my newspaper now.", 200))
+        case 4:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("PERCY: Wow! You beat me, and you didn't even get stung!", 200))
+        case 5:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("CLOVER: Congratulations! Here, you've earned a sandwich!\p…Oh, right. They're all gone.", 200))
+        case 6:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("GUS: You beat me fair and square! Next time I'm leaving the bug spray at home.", 200))
+        case 7:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("JUNE: How lovely! A bug like that belongs among beautiful flowers.", 200))
+        case 8:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(format("TILLY: DOT tried her best. Your bug is really pretty, though!", 200))
+        case 9:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(format("ROBBY: Whoa! Hey, can I borrow some of your luck?", 200))
+    }
+    return
+}

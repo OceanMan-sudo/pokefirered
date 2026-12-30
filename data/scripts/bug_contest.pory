@@ -1,5 +1,6 @@
 # CELADON PARK's bug-catching contest (30 December 2026), and the BOTTLE CAP, its first prize. The rules and the scoring are in
-# src/bug_contest.c; entering and the judging are in data/maps/CeladonPark_Gatehouse/scripts.pory.
+# src/bug_contest.c; entering and the end are in data/maps/CeladonPark_Gatehouse/scripts.pory, the rivals and
+# the judging in data/maps/CeladonPark_Contest/scripts.pory.
 # Texts are Claude's drafts; the owner reviews them.
 
 # After a battle in which a bug was caught
@@ -66,14 +67,13 @@ script BugContest_EventScript_RetirePrompt {
     end
 }
 
-# Every way out comes through here: the party comes back, then the gatehouse judges
+# Every way out comes through here: to the judging by the pond (data/maps/CeladonPark_Contest/scripts.pory)
 script BugContest_EventScript_End {
     closemessage
     textcolor(NPC_TEXT_COLOR_DEFAULT)
     special(QuestLog_CutRecording)
-    special(BugContest_Finish)
-    playse(SE_EXIT)
-    warp(MAP_CELADON_PARK_GATEHOUSE, 9, 5)
+    special(BugContest_BeginJudging)
+    warp(MAP_CELADON_PARK_CONTEST, 19, 27)
     waitstate
     end
 }

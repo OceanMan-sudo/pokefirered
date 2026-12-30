@@ -1,129 +1,127 @@
 BugContest_EventScript_Caught::
-# 7 "data/scripts/bug_contest.pory"
-	lockall
 # 8 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
+	lockall
 # 9 "data/scripts/bug_contest.pory"
-	specialvar VAR_RESULT, BugContest_CheckNewMon
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 10 "data/scripts/bug_contest.pory"
+	specialvar VAR_RESULT, BugContest_CheckNewMon
+# 11 "data/scripts/bug_contest.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq BugContest_EventScript_Caught_2
-# 14 "data/scripts/bug_contest.pory"
+# 15 "data/scripts/bug_contest.pory"
 	msgbox BugContest_EventScript_Caught_Text_1
-# 17 "data/scripts/bug_contest.pory"
-	msgbox BugContest_EventScript_Caught_Text_2, MSGBOX_YESNO
 # 18 "data/scripts/bug_contest.pory"
+	msgbox BugContest_EventScript_Caught_Text_2, MSGBOX_YESNO
+# 19 "data/scripts/bug_contest.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq BugContest_EventScript_Caught_8
-# 22 "data/scripts/bug_contest.pory"
+# 23 "data/scripts/bug_contest.pory"
 	msgbox BugContest_EventScript_Caught_Text_4
 BugContest_EventScript_Caught_1:
-# 25 "data/scripts/bug_contest.pory"
-	specialvar VAR_RESULT, BugContest_GetBallsLeft
 # 26 "data/scripts/bug_contest.pory"
+	specialvar VAR_RESULT, BugContest_GetBallsLeft
+# 27 "data/scripts/bug_contest.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq BugContest_EventScript_Caught_6
 BugContest_EventScript_Caught_5:
-# 29 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
 # 30 "data/scripts/bug_contest.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 31 "data/scripts/bug_contest.pory"
 	releaseall
 	end
 
 BugContest_EventScript_Caught_2:
-# 11 "data/scripts/bug_contest.pory"
+# 12 "data/scripts/bug_contest.pory"
 	msgbox BugContest_EventScript_Caught_Text_0
 	goto BugContest_EventScript_Caught_1
 
 BugContest_EventScript_Caught_6:
-# 27 "data/scripts/bug_contest.pory"
+# 28 "data/scripts/bug_contest.pory"
 	goto BugContest_EventScript_OutOfBalls
 	goto BugContest_EventScript_Caught_5
 
 BugContest_EventScript_Caught_8:
-# 19 "data/scripts/bug_contest.pory"
-	special BugContest_KeepNewMon
 # 20 "data/scripts/bug_contest.pory"
+	special BugContest_KeepNewMon
+# 21 "data/scripts/bug_contest.pory"
 	msgbox BugContest_EventScript_Caught_Text_3
 	goto BugContest_EventScript_Caught_1
 
 
 BugContest_EventScript_OutOfBalls::
-# 35 "data/scripts/bug_contest.pory"
-	lockall
 # 36 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
+	lockall
 # 37 "data/scripts/bug_contest.pory"
-	playse SE_DING_DONG
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 38 "data/scripts/bug_contest.pory"
-	msgbox BugContest_EventScript_OutOfBalls_Text_0
+	playse SE_DING_DONG
 # 39 "data/scripts/bug_contest.pory"
+	msgbox BugContest_EventScript_OutOfBalls_Text_0
+# 40 "data/scripts/bug_contest.pory"
 	goto BugContest_EventScript_End
 	return
 
 
 BugContest_EventScript_TimesUp::
-# 43 "data/scripts/bug_contest.pory"
-	lockall
 # 44 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
+	lockall
 # 45 "data/scripts/bug_contest.pory"
-	playse SE_DING_DONG
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 46 "data/scripts/bug_contest.pory"
-	msgbox BugContest_EventScript_TimesUp_Text_0
+	playse SE_DING_DONG
 # 47 "data/scripts/bug_contest.pory"
+	msgbox BugContest_EventScript_TimesUp_Text_0
+# 48 "data/scripts/bug_contest.pory"
 	goto BugContest_EventScript_End
 	return
 
 
 BugContest_EventScript_Fainted::
-# 51 "data/scripts/bug_contest.pory"
-	lockall
 # 52 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
+	lockall
 # 53 "data/scripts/bug_contest.pory"
-	msgbox BugContest_EventScript_Fainted_Text_0
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 54 "data/scripts/bug_contest.pory"
+	msgbox BugContest_EventScript_Fainted_Text_0
+# 55 "data/scripts/bug_contest.pory"
 	goto BugContest_EventScript_End
 	return
 
 
 BugContest_EventScript_RetirePrompt::
-# 58 "data/scripts/bug_contest.pory"
-	lockall
 # 59 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
+	lockall
 # 60 "data/scripts/bug_contest.pory"
-	msgbox BugContest_EventScript_RetirePrompt_Text_0, MSGBOX_YESNO
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 61 "data/scripts/bug_contest.pory"
+	msgbox BugContest_EventScript_RetirePrompt_Text_0, MSGBOX_YESNO
+# 62 "data/scripts/bug_contest.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq BugContest_EventScript_RetirePrompt_2
 BugContest_EventScript_RetirePrompt_1:
-# 64 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
 # 65 "data/scripts/bug_contest.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 66 "data/scripts/bug_contest.pory"
 	releaseall
 	end
 
 BugContest_EventScript_RetirePrompt_2:
-# 62 "data/scripts/bug_contest.pory"
+# 63 "data/scripts/bug_contest.pory"
 	goto BugContest_EventScript_End
 	goto BugContest_EventScript_RetirePrompt_1
 
 
 BugContest_EventScript_End::
-# 71 "data/scripts/bug_contest.pory"
-	closemessage
 # 72 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
+	closemessage
 # 73 "data/scripts/bug_contest.pory"
-	special QuestLog_CutRecording
+	textcolor NPC_TEXT_COLOR_DEFAULT
 # 74 "data/scripts/bug_contest.pory"
-	special BugContest_Finish
+	special QuestLog_CutRecording
 # 75 "data/scripts/bug_contest.pory"
-	playse SE_EXIT
+	special BugContest_BeginJudging
 # 76 "data/scripts/bug_contest.pory"
-	warp MAP_CELADON_PARK_GATEHOUSE, 9, 5
+	warp MAP_CELADON_PARK_CONTEST, 19, 27
 # 77 "data/scripts/bug_contest.pory"
 	waitstate
 	end
@@ -258,47 +256,47 @@ EventScript_BottleCapEnd::
 
 
 BugContest_EventScript_Caught_Text_0:
-# 11 "data/scripts/bug_contest.pory"
+# 12 "data/scripts/bug_contest.pory"
 	.string "The {STR_VAR_1} is now your entry\n"
 	.string "for the contest!$"
 
 BugContest_EventScript_Caught_Text_1:
-# 14 "data/scripts/bug_contest.pory"
+# 15 "data/scripts/bug_contest.pory"
 	.string "You can only enter one POKéMON.\p"
 	.string "Old: {STR_VAR_1}\n"
 	.string "New: {STR_VAR_2}$"
 
 BugContest_EventScript_Caught_Text_2:
-# 17 "data/scripts/bug_contest.pory"
+# 18 "data/scripts/bug_contest.pory"
 	.string "Enter the new one instead?$"
 
 BugContest_EventScript_Caught_Text_3:
-# 20 "data/scripts/bug_contest.pory"
+# 21 "data/scripts/bug_contest.pory"
 	.string "You let the old one go and entered\n"
 	.string "the new one.$"
 
 BugContest_EventScript_Caught_Text_4:
-# 22 "data/scripts/bug_contest.pory"
+# 23 "data/scripts/bug_contest.pory"
 	.string "You let the new one go.$"
 
 BugContest_EventScript_OutOfBalls_Text_0:
-# 38 "data/scripts/bug_contest.pory"
+# 39 "data/scripts/bug_contest.pory"
 	.string "Ding-dong!\p"
 	.string "You're out of SAFARI BALLS! Your\n"
 	.string "contest is over.$"
 
 BugContest_EventScript_TimesUp_Text_0:
-# 46 "data/scripts/bug_contest.pory"
+# 47 "data/scripts/bug_contest.pory"
 	.string "Ding-dong! Time's up!\p"
 	.string "The BUG-CATCHING CONTEST is over.$"
 
 BugContest_EventScript_Fainted_Text_0:
-# 53 "data/scripts/bug_contest.pory"
+# 54 "data/scripts/bug_contest.pory"
 	.string "Your POKéMON can't go on. Your\n"
 	.string "contest is over.$"
 
 BugContest_EventScript_RetirePrompt_Text_0:
-# 60 "data/scripts/bug_contest.pory"
+# 61 "data/scripts/bug_contest.pory"
 	.string "Do you want to stop here and have\n"
 	.string "your catch judged?$"
 
