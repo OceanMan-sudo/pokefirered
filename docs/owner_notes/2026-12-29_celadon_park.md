@@ -55,13 +55,13 @@ He wants something nicer than the blue-roofed house, as with Cinnabar's, **befor
 Limits: 274 free tiles, palettes 10 to 12. The arcs in front of the houses (row 41) and some trees go; the benches, lamps and hidden path stay. Each needs its door animation (`src/field_door.c`) and lit windows (`dev_scripts/day_night/build.py`). Mockup: `dev_scripts/celadon_park/house_mockup/opt.py`.
 
 ## Still open
-**The owner's next stop (30 December).** Claude's plan, not answered yet:
+**The owner's plan for the next chat (30 December): he sprinkles in some people and gives their dialogue, and we tackle the wild POKeMON together.** Claude's earlier list:
 1. **Wild POKeMON** (one table for all the grass). Levels about 19-24, like Routes 7, 8 and 16, which open at the same time; Generation 1 and 2 only. In no wild table: BUTTERFREE, BEEDRILL. In one place only: SUNKERN (Pewter), LEDYBA and SPINARAK (VIRIDIAN FOREST), STANTLER (Route 13). **Start the next chat here.** The blank table shown to him (30 December), species still to choose:
    20% 18-20 / 20% 18-20 / 10% 19-21 / 10% 19-21 / 10% 20-22 / 10% 20-22 / 5% 21-23 / 5% 21-23 / 4% 22-24 / 4% 22-24 / 1% 24 / 1% 24.
    **Asked, not answered:** does he fill it in, or does Claude draft one for him to edit? The bug-catching contest is in, so this table need not lean towards Bug types.
 2. **People, trainers, a few more items,** and his review of the draft texts (attendant, old man, signs, BEAUTY).
 3. **Gym leader rematches** in one cottage. TORY no longer needs the other one, so its use is open.
-4. **Idea: a bug-catching contest,** as in the National Park: **built 30 December, to test** ([notes](2026-12-30_bug_contest.md)).
+4. **Idea: a bug-catching contest,** as in the National Park: **built and approved 30 December** ([notes](2026-12-30_bug_contest.md)).
 5. Heart & Soul's `mus_hg_national_park.mid` (offered earlier, not answered; Celadon's song plays now).
 
 ## Bug-catching contest: assessed and approved 30 December

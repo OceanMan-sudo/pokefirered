@@ -171,6 +171,11 @@ A line break is a new page or message. Words in [brackets] are filled in by the 
 >
 > Do you want to stop here? *(YES/NO)*
 
+**At the cottages' doors** (walking into them or pressing A)
+> There's a note on the door…
+>
+> "Closed during the BUG-CATCHING CONTEST."
+
 **Time up**
 > Ding-dong! Time's up!
 >

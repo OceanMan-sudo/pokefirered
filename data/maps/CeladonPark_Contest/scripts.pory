@@ -36,6 +36,12 @@ script CeladonPark_Contest_EventScript_Exit {
 
 movement CeladonPark_Contest_Movement_StepBack { walk_up }
 
+# Both cottages' doors: walking into them or pressing A (TryWalkIntoScriptedDoor)
+script CeladonPark_Contest_EventScript_CottageDoor {
+    msgbox(format("There's a note on the door…\p“Closed during the BUG-CATCHING CONTEST.”", 200), MSGBOX_SIGN)
+    end
+}
+
 # ---------- The rivals in the park ----------
 
 script CeladonPark_Contest_EventScript_Iggy {
