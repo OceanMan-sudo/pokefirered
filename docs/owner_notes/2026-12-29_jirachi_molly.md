@@ -1,6 +1,12 @@
 # MOLLY's wish (JIRACHI quest)
 
-**State:** built 29 December 2026 and played in an emulator; **waiting for the owner's test.** The whole quest: [JIRACHI](2026-12-29_jirachi.md).
+**State:** built and **tested by the owner 29 December 2026** ("everything functions and the event is awesome"). **Open: moving it to LIPTOO CHAMBER**, below. The whole quest: [JIRACHI](2026-12-29_jirachi.md).
+
+## Move to LIPTOO CHAMBER (owner's idea after his test, 29 December; not built yet)
+- Against DILFORD's back wall everything is squeezed together. Move the event to another chamber, LIPTOO for example, and take out the ruins in the middle; it also leaves BRUNO and BRAWLY's island to them.
+- **Checked:** the ruins are only wall and floor tiles. No script, sign or item uses them; wild UNOWN (Lv 25) and the stone puzzle don't depend on them.
+- **Mockups** ([picture](liptoo_mockup.png); the red frame is what the screen shows): A everything cleared, B the inside cleared but the side and bottom walls kept (Claude's suggestion). Waiting for his choice.
+- **Staging:** MOLLY waits in the middle; ENTEI fights from the centre with MOLLY and the player on either side, two rows of space to the wall; her parents appear at the wall and she runs to them. Petting in the open. DILFORD gets its original empty room back.
 
 ## As built (29 December)
 - **Final decisions (owner):** the mother's "you've grown so much" line is out; after MOLLY's last cheer comes a box with only "MOLLY!" in the POKeMON text colour (ENTEI speaking, never said outright); **a player who released ENTEI is locked out, on purpose: no safety net.**
