@@ -527,7 +527,7 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | `NewMap1` (Vermilion) | Surge fan, truck rumour | Reachable; placeholder name |
 | Celadon Vitamin House | Two shops, Macho Brace, EV talk | In use |
 | Celadon Berry House (CELADON PARK, green cottage) | Berry shop | In use |
-| Celadon house left of the GYM (`CeladonCity_House2`) | Empty; the Berry House until 30 December | Purpose to be decided |
+| Celadon house left of the GYM (`CeladonCity_House2`) | LASS and BEAUTY talk about the PARK and ERIKA; the Berry House until 30 December | In use |
 | CELADON PARK rose cottage | Empty; for the gym leader rematches | Later |
 | Celadon Poké Ball shop | Ball shop | In use |
 | Saffron Battle House | 4 trainers, Bright Powder | In use |

@@ -398,6 +398,18 @@ CeladonPark_EventScript_Youngster::
 	end
 
 
+CeladonPark_EventScript_Scientist::
+# 234 "data/maps/CeladonPark/scripts.pory"
+	lock
+# 235 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 236 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_Scientist_Text_0
+# 237 "data/maps/CeladonPark/scripts.pory"
+	release
+	end
+
+
 CeladonPark_EventScript_Tory_Text_0:
 # 27 "data/maps/CeladonPark/scripts.pory"
 	.string "TORY: PLUSLE! MINUN! Over here!$"
@@ -531,3 +543,15 @@ CeladonPark_EventScript_Youngster_Text_0:
 	.string "print pictures of your POKéMON\l"
 	.string "here with something called a GAME\l"
 	.string "BOY PRINTER. What's that?$"
+
+CeladonPark_EventScript_Scientist_Text_0:
+# 236 "data/maps/CeladonPark/scripts.pory"
+	.string "I genuinely can't believe we got\n"
+	.string "this park up and running. We even\l"
+	.string "got the BUG-CATCHING CONTEST\l"
+	.string "here now!\p"
+	.string "This whole thing started with me\n"
+	.string "wanting to get my stinking GOLBAT\l"
+	.string "to evolve in the vanilla version.\l"
+	.string "Talk about hitting our stretch\l"
+	.string "goals!$"

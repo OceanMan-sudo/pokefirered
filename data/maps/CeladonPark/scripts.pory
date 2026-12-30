@@ -229,3 +229,11 @@ script CeladonPark_EventScript_Youngster {
     release
     end
 }
+
+script CeladonPark_EventScript_Scientist {
+    lock
+    faceplayer
+    msgbox(format("I genuinely can't believe we got this park up and running. We even got the BUG-CATCHING CONTEST here now!\pThis whole thing started with me wanting to get my stinking GOLBAT to evolve in the vanilla version. Talk about hitting our stretch goals!", 200))
+    release
+    end
+}

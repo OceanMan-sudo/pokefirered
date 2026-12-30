@@ -58,10 +58,10 @@ Limits: 274 free tiles, palettes 10 to 12. The arcs in front of the houses (row 
 Built and played in an emulator; **waiting for the owner's test.**
 - **People (owner's spots and dialogue):** OLD MAN (34, 42), ROCKER (19, 4), LASS (26, 32), BUG CATCHER (29, 12), BEAUTY (29, 46), COOLTRAINER (9, 19), WOMAN (13, 42) and her son (12, 42); a BUG CATCHER in the gatehouse (3, 7). Claude's fixes: "either patches" is "either patch"; the park's BUG CATCHER says **"most of the"** BUG POKeMON only show up during the contest, because VENONAT is in the grass now.
 - **Grass table** (both kinds of grass; rate 21, as on Routes 7, 8 and 16): VENONAT 20% 18-20, SUNKERN 20% 18-20, SNUBBULL 20% 19-21, SKIPLOOM 20% 20-22, HOOTHOOT 10% 19-21, SUNFLORA 10% 22-24. The contest keeps its own table.
-- **The Celadon BERRY HOUSE is the green cottage now**, same shop and people, with a sign at (45, 19) (also in the contest's copy of the park). Maps renamed: `CeladonCity_BerryHouse` is `CeladonPark_BerryHouse`, and the cottage's empty room, `CeladonPark_GreenCottage`, is `CeladonCity_House2`, the old BERRY HOUSE left of the GYM. Its sign is gone. **What goes in there: to be decided after the park** (owner).
+- **The Celadon BERRY HOUSE is the green cottage now**, same shop and people, with a sign at (45, 19) (also in the contest's copy of the park). Maps renamed: `CeladonCity_BerryHouse` is `CeladonPark_BerryHouse`, and the cottage's empty room, `CeladonPark_GreenCottage`, is `CeladonCity_House2`, the old BERRY HOUSE left of the GYM. Its sign is gone. What went in there: below.
 - Nothing in Celadon said the BERRY HOUSE was by the GYM. Three lines now say it is in CELADON PARK: Celadon's TRAINER TIPS sign, the BEAUTY's menu, Route 8's nurse (SITRUS BERRY).
 - **Rose cottage:** worked on with the gym leader rematches (owner).
-- **Room for more people:** 15 objects of 64 on the map, never more than 8 near the player at once (the game's limit is 15 besides the player). A sprite with its own palette would clash with PLUSLE and MINUN near the fountain.
+- **Room for more people:** 16 objects of 64 on the map, never more than 8 near the player at once (the game's limit is 15 besides the player). A sprite with its own palette would clash with PLUSLE and MINUN near the fountain.
 
 ## Last fixes (30 December)
 Owner: once these are in, **CELADON PARK is good and the gym leader rematches are next.** Checked in an emulator; he has not seen them yet.
@@ -70,6 +70,11 @@ Owner: once these are in, **CELADON PARK is good and the gym leader rematches ar
 - **Light brown specks on both cottage doors at night:** the door posts shared two colours with the lamps; they use palette 12 now.
 - **TRAINER TIPS sign (14, 4):** opens by walking up to it, like other signs (its tile had no sign behaviour). Last line: "Don't get lost in it!"
 - **Gatehouse OLD MAN:** the owner's new line.
+
+## The old BERRY HOUSE and a scientist (30 December)
+- **`CeladonCity_House2`** (left of the GYM) is a standard Celadon home now: its own copy of FireRed's room (`LAYOUT_HOUSE5`, as in the Rocket chief's house), with a LASS (4, 4) and a BEAUTY (7, 4) at the table, owner's dialogue. He may use the house for something else one day; nothing is planned.
+- **Park:** the owner's "scientist" at (10, 33), his dialogue (GOLBAT, stretch goals). The sprite he placed is the SUPER NERD.
+- **CELADON PARK is finished** (owner), but for his look at the last fixes above.
 
 ## Still open
 1. ~~Wild POKeMON and people~~: in (above).

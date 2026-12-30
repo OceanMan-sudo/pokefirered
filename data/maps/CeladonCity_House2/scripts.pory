@@ -1,2 +1,19 @@
-# The house left of Celadon's GYM, the BERRY HOUSE until 30 December 2026 (now in CELADON PARK): empty until the owner decides
+# The house left of Celadon's GYM, the BERRY HOUSE until 30 December 2026 (now in CELADON PARK). Dialogue is the owner's; he may
+# use the house for something else one day. The room is a copy of FireRed's own Celadon house (LAYOUT_HOUSE5)
 mapscripts CeladonCity_House2_MapScripts {}
+
+script CeladonCity_House2_EventScript_Lass {
+    lock
+    faceplayer
+    msgbox(format("The PARK is my favorite part of CELADON CITY. It's nice to have a little greenery among all these big buildings.", 200))
+    release
+    end
+}
+
+script CeladonCity_House2_EventScript_Beauty {
+    lock
+    faceplayer
+    msgbox(format("ERIKA often visits the PARK to admire the flowers. I hear she knows the name of every flower growing there!", 200))
+    release
+    end
+}
