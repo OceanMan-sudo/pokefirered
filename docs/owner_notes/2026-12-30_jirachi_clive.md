@@ -37,3 +37,9 @@
 
 **Afterwards**
 - CLIVE: Hello again! I was just remembering the time GROWLITHE ate my game board pieces. I was furious! But I laughed about it later. Thanks again for your help, {PLAYER}.
+
+## Dialogue changes asked for (owner, 30 December): shown back to him, NOT in the game until he says yes
+- "some lovely holiday I once took" becomes "some nice vacation I once took".
+- "more than I'd like to admit." ends in "…".
+- "But I only miss him this much because I loved him. / I don't suppose I can give up one and keep the other." becomes "But I wouldn't miss him this much if he hadn't meant so much to me. / I don't suppose I can part with the sorrow without losing something precious, too."
+- **JIRACHI, before it joins** (now "JIRACHI is smiling at you. / JIRACHI wants to go with you!"): his "You've granted three wishes! JIRACHI the WISHMAKER now wishes to join you!", or something better. Claude's offer: "JIRACHI is smiling at you. / You've granted three wishes! / Now JIRACHI, the WISHMAKER, has a wish of its own… / It wishes to join you!"
