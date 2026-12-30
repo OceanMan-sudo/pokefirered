@@ -1,6 +1,6 @@
 # MOLLY's wish (JIRACHI quest)
 
-**State:** built and tested by the owner in DILFORD CHAMBER (29 December 2026, "everything functions and the event is awesome"), then moved to **LIPTOO CHAMBER** the same day for more room; **the new staging waits for his test.** The whole quest: [JIRACHI](2026-12-29_jirachi.md).
+**State:** built and tested by the owner in DILFORD CHAMBER (29 December 2026, "everything functions and the event is awesome"), then moved to **LIPTOO CHAMBER** the same day for more room; tested there too ("works like a charm"). **Finished.** His last change: on return visits her mother says the UNOWN never meant to hurt anybody and everyone is safe now. The whole quest: [JIRACHI](2026-12-29_jirachi.md).
 
 ## Moved to LIPTOO CHAMBER (29 December, owner's idea after his test)
 - Against DILFORD's back wall everything was squeezed together, and that island belongs to BRUNO and BRAWLY. DILFORD is its original empty room again.

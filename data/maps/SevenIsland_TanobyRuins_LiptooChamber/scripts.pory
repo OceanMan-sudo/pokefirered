@@ -328,7 +328,7 @@ script SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother {
     if (flag(FLAG_TEMP_5)) {
         msgbox(format("MOTHER: How long was I gone?", 200))
     } else {
-        msgbox(format("MOTHER: MOLLY tells me the story every night.\pYou and ENTEI get braver each time!", 200))
+        msgbox(format("MOTHER: The UNOWN never meant to hurt anybody. I'm sure of it.\pThey're at peace now, and we're all safe. Thank you.", 200))
     }
     release
     end

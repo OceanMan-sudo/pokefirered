@@ -997,7 +997,7 @@ SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_Text_0:
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_Text_1:
 # 331 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	.string "MOTHER: MOLLY tells me the story\n"
-	.string "every night.\p"
-	.string "You and ENTEI get braver each\n"
-	.string "time!$"
+	.string "MOTHER: The UNOWN never meant to\n"
+	.string "hurt anybody. I'm sure of it.\p"
+	.string "They're at peace now, and we're all\n"
+	.string "safe. Thank you.$"
