@@ -432,7 +432,9 @@
     "CeladonCity_VitaminHouse",
     "CeladonCity_BerryHouse",
     "CeladonCity_PokeballShop",
-    "CeladonPark_Gatehouse"
+    "CeladonPark_Gatehouse",
+    "CeladonPark_GreenCottage",
+    "CeladonPark_RoseCottage"
   ],
   "gMapGroup_IndoorFuchsia": [
     "FuchsiaCity_SafariZone_Entrance",

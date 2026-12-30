@@ -58,6 +58,20 @@
       "elevation": 3,
       "dest_map": "MAP_CELADON_PARK_GATEHOUSE",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 29,
+      "y": 40,
+      "elevation": 0,
+      "dest_map": "MAP_CELADON_PARK_GREEN_COTTAGE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 42,
+      "y": 19,
+      "elevation": 0,
+      "dest_map": "MAP_CELADON_PARK_ROSE_COTTAGE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [

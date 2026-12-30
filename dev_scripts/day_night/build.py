@@ -30,7 +30,7 @@ LIGHTS = {
     "SeviiIslands123": {11: (9, 9)},
     "SeviiIslands45": {9: (14, 14)},
     "SeviiIslands67": {9: (15, 15)},
-    "CeladonPark": {7: (8, 8)},
+    "CeladonPark": {7: (8, 8), 10: (15, 7), 11: (15, 7)},
 }
 INSTEAD = {3: 9, 8: 10, 9: 15}             # what other tiles use in place of the light colour
 TOWNS = ["CeladonCity", "PalletTown", "ViridianCity", "PewterCity", "CeruleanCity", "VermilionCity",
@@ -100,7 +100,11 @@ GLASS = {
         796: (3, (11, 12, 13), ALL), 798: (3, (11, 12, 13), ALL),           # left house
         **{t: (10, (14, 15), ALL) for t in (819, 820, 821, 830, 832, 833)}, # Battle House
     },
-    "CeladonPark": {t: (7, (8,), ALL) for t in (1020, 1021)},               # the lamps' glass
+    "CeladonPark": {
+        **{t: (7, (8,), ALL) for t in (1000, 1001)},                        # the lamps' glass
+        781: (10, (7,), range(5, 8)), 782: (10, (7,), range(1)),            # green cottage: attic
+        793: (11, (7,), range(5, 8)), 794: (11, (7,), range(1)),            # rose cottage: attic
+    },
     "MtMoonSquare": {642: (3, (10,), ALL)},                                 # the lamp's glass
     "IndigoPlateau": {t: (10, (12, 13, 14), ALL) for t in (882, 883, 823, 824)},
     # The Sevii Islands' houses all share one window (676, 677). Harbours have no glass; the ROCKET WAREHOUSE and the
