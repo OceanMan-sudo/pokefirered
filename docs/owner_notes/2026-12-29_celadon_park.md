@@ -30,7 +30,13 @@ City to park and back through both halves of each door, Route 7 and Route 16 bor
 ## Items (owner, 29 December)
 He placed two item balls in Porymap: NET BALL at (3, 43), west, and MIRACLE SEED at (39, 29), east. Both picked up in an emulator.
 
-## Houses: waiting for the owner's choice ([four options](2026-12-29_celadon_park_house_options.png))
+## Houses: the owner likes A (30 December); spots and go-ahead still open
+- He finds the first spots awkward with the benches in front, suggested the quiet lawn for one house, and likes the benches for flavour.
+- **Proposed ([picture](2026-12-30_celadon_park_cottages.png), `house_mockup/a2.py`):** rose cottage on the quiet lawn (40-44, 16-19, door (42, 19)) in place of the lone tree; green cottage right of the entrance path (27-31, 37-40, door (29, 40)) with a paved path through the gap already between the benches. No bench moves; the left side stays as it is.
+- **Colours:** two of the three free palettes. Green is the Route 5 building's own palette, copied; rose is one new palette; the 8 extra colours fit into the lamps' palette 7 (9 free places). One palette stays free.
+- The lawn was meant for the lonely kid; there is still room in front of the cottage.
+
+## The first four house options ([four options](2026-12-29_celadon_park_house_options.png))
 He wants something nicer than the blue-roofed house, as with Cinnabar's, **before anything else goes in**. Two houses, one for the gym leader rematches (which one is open). All are FireRed's own buildings, recoloured, one each side of the path (left at x 10-14, right at x 27-31, bottom row y 40):
 - **A Garden cottages:** the Route 5 card shop's building twice, green and rose. Fits with the most room to spare.
 - **B Storybook houses:** Route 5 Day Care's building twice, blue and rose.
