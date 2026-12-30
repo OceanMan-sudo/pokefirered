@@ -1,6 +1,6 @@
 # CELADON PARK
 
-**State:** Celadon's extra rows, the gatehouse and the park are **built (29 December 2026), waiting for the owner's test**. It comes before the lonely kid's quest ([notes](2026-12-29_jirachi_lonely_kid.md)), which takes place here. ![In the game](2026-12-29_celadon_park_in_game.png)
+**State:** Celadon's extra rows, the gatehouse and the park are **built and tested by the owner (29 December 2026): "This is incredible."** Next: populating the park (wild POKeMON, people, trainers, items). It comes before the lonely kid's quest ([notes](2026-12-29_jirachi_lonely_kid.md)), which takes place here. ![In the game](2026-12-29_celadon_park_in_game.png)
 
 ## The owner's decisions (29 December)
 - A gatehouse at Celadon's north end leads to CELADON PARK, heavily inspired by Heart & Soul's National Park.
@@ -19,6 +19,10 @@
 - The BEAUTY's menu (45, 16) has a CELADON PARK entry.
 - **All new texts are Claude's drafts** (attendant, old man, three park signs, city sign, BEAUTY's entry): the owner has not reviewed them.
 - `dev_scripts/celadon_park/build.py` made the maps: **never run it again**.
+
+## After his first look (29 December)
+- **Lamp light** now falls on the lamps, trees and fences too, as at MT. MOON SQUARE (`dev_scripts/celadon_park/light_cells.py`). Nobody can stand behind a lamp any more; the four outer posts (13, 2), (28, 2), (7, 6), (34, 6) stay passable, because the hidden path to the deep grass in the west runs past them: **don't block them**.
+- **The rock in the pond is gone.**
 
 ## Checked in an emulator
 City to park and back through both halves of each door, Route 7 and Route 16 borders, POKeMON CENTER exit, all signs, the BEAUTY's menu, day and night. Not checked: FLY itself, the credits scene.
