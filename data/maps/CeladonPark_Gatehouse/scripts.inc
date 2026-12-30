@@ -170,162 +170,170 @@ CeladonPark_Gatehouse_EventScript_ToryScene_4:
 # 88 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	addobject 4
 # 89 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	playmoncry SPECIES_PLUSLE, CRY_MODE_NORMAL
+	setvar VAR_0x8004, 4
 # 90 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmoncry
+	special SpawnBallPuffAtObject
 # 91 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	playse SE_BALL_OPEN
-# 92 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	addobject 5
-# 93 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	playmoncry SPECIES_MINUN, CRY_MODE_NORMAL
-# 94 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmoncry
-# 95 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 3, Common_Movement_WalkInPlaceFasterLeft
-# 96 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 0
-# 97 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	playse SE_PIN
-# 98 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 3, Common_Movement_ExclamationMark
-# 99 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 0
-# 100 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 3, Common_Movement_Delay48
-# 101 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 0
-# 102 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
-# 103 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_1
-# 104 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	closemessage
-# 105 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 4, CeladonPark_Gatehouse_Movement_FriendComesCloser
-# 106 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 5, CeladonPark_Gatehouse_Movement_FriendComesCloser
-# 107 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	delay 8
-# 108 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 3, CeladonPark_Gatehouse_Movement_ToryBacksAway
-# 109 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 4
-# 110 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 5
-# 111 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 3
-# 112 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_2
-# 113 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	closemessage
-# 115 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 4, CeladonPark_Gatehouse_Movement_PlusleSad
-# 116 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 5, CeladonPark_Gatehouse_Movement_MinunSad
-# 117 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 4
-# 118 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 5
-# 119 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	playmoncry SPECIES_PLUSLE, CRY_MODE_NORMAL
-# 120 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 4, CeladonPark_Gatehouse_Movement_Cheer
-# 121 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 0
-# 122 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 92 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	waitmoncry
-# 123 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 93 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	playse SE_BALL_OPEN
+# 94 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	addobject 5
+# 95 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	setvar VAR_0x8004, 5
+# 96 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	special SpawnBallPuffAtObject
+# 97 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	playmoncry SPECIES_MINUN, CRY_MODE_NORMAL
+# 98 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmoncry
+# 99 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 3, Common_Movement_WalkInPlaceFasterLeft
+# 100 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 0
+# 101 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	playse SE_PIN
+# 102 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 3, Common_Movement_ExclamationMark
+# 103 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 0
+# 104 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 3, Common_Movement_Delay48
+# 105 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 0
+# 106 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 107 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_1
+# 108 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	closemessage
+# 109 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 4, CeladonPark_Gatehouse_Movement_FriendComesCloser
+# 110 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 5, CeladonPark_Gatehouse_Movement_FriendComesCloser
+# 111 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	delay 8
+# 112 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 3, CeladonPark_Gatehouse_Movement_ToryBacksAway
+# 113 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 4
+# 114 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 5
+# 115 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 3
+# 116 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_2
+# 117 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	closemessage
+# 119 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 4, CeladonPark_Gatehouse_Movement_PlusleSad
+# 120 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 5, CeladonPark_Gatehouse_Movement_MinunSad
+# 121 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 4
+# 122 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 5
+# 123 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	playmoncry SPECIES_PLUSLE, CRY_MODE_NORMAL
 # 124 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 5, CeladonPark_Gatehouse_Movement_Cheer
+	applymovement 4, CeladonPark_Gatehouse_Movement_Cheer
 # 125 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	waitmovement 0
 # 126 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	waitmoncry
 # 127 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 4, CeladonPark_Gatehouse_Movement_Cheer
+	playmoncry SPECIES_MINUN, CRY_MODE_NORMAL
 # 128 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	applymovement 5, CeladonPark_Gatehouse_Movement_Cheer
 # 129 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 4
+	waitmovement 0
 # 130 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 5
-# 131 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_3
-# 132 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	closemessage
-# 133 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	delay 40
-# 134 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 3, CeladonPark_Gatehouse_Movement_ToryStep
-# 135 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 0
-# 136 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_4
-# 137 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	closemessage
-# 138 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	playse SE_LEDGE
-# 139 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 4, CeladonPark_Gatehouse_Movement_PlusleLeaps
-# 140 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 5, CeladonPark_Gatehouse_Movement_MinunLeaps
-# 141 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 4
-# 142 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 5
-# 143 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	playmoncry SPECIES_PLUSLE, CRY_MODE_NORMAL
-# 144 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 3, CeladonPark_Gatehouse_Movement_ToryLaughs
-# 145 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 4, CeladonPark_Gatehouse_Movement_Cheer
-# 146 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 5, CeladonPark_Gatehouse_Movement_CheerUp
-# 147 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 3
-# 148 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 4
-# 149 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 5
-# 150 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	waitmoncry
-# 151 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_5
-# 152 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 131 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 4, CeladonPark_Gatehouse_Movement_Cheer
+# 132 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 5, CeladonPark_Gatehouse_Movement_Cheer
+# 133 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 4
+# 134 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 5
+# 135 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_3
+# 136 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	closemessage
-# 153 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 3, Common_Movement_WalkInPlaceFasterDown
-# 154 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 137 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	delay 40
+# 138 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 3, CeladonPark_Gatehouse_Movement_ToryStep
+# 139 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	waitmovement 0
+# 140 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_4
+# 141 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	closemessage
+# 142 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	playse SE_LEDGE
+# 143 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 4, CeladonPark_Gatehouse_Movement_PlusleLeaps
+# 144 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 5, CeladonPark_Gatehouse_Movement_MinunLeaps
+# 145 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 4
+# 146 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 5
+# 147 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	playmoncry SPECIES_PLUSLE, CRY_MODE_NORMAL
+# 148 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 3, CeladonPark_Gatehouse_Movement_ToryLaughs
+# 149 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 4, CeladonPark_Gatehouse_Movement_Cheer
+# 150 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	applymovement 5, CeladonPark_Gatehouse_Movement_CheerUp
+# 151 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 3
+# 152 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 4
+# 153 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 5
+# 154 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmoncry
 # 155 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_6
+	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_5
 # 156 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	closemessage
 # 157 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 4, CeladonPark_Gatehouse_Movement_PlusleLeaves
+	applymovement 3, Common_Movement_WalkInPlaceFasterDown
 # 158 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 5, CeladonPark_Gatehouse_Movement_MinunLeaves
+	waitmovement 0
 # 159 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	applymovement 3, CeladonPark_Gatehouse_Movement_ToryLeaves
+	msgbox CeladonPark_Gatehouse_EventScript_ToryScene_Text_6
 # 160 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 4
+	closemessage
 # 161 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	playse SE_EXIT
+	applymovement 4, CeladonPark_Gatehouse_Movement_PlusleLeaves
 # 162 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	removeobject 4
+	applymovement 5, CeladonPark_Gatehouse_Movement_MinunLeaves
 # 163 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 5
+	applymovement 3, CeladonPark_Gatehouse_Movement_ToryLeaves
 # 164 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	removeobject 5
+	waitmovement 4
 # 165 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	waitmovement 3
+	playse SE_EXIT
 # 166 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	removeobject 3
+	removeobject 4
 # 167 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
+	waitmovement 5
 # 168 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	removeobject 5
+# 169 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	waitmovement 3
+# 170 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	removeobject 3
+# 171 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 172 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	releaseall
 	end
 
@@ -345,264 +353,264 @@ CeladonPark_Gatehouse_EventScript_ToryScene_6:
 	goto CeladonPark_Gatehouse_EventScript_ToryScene_4
 
 
-# 172 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_PlayerFromLeft:
-# 172 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_down
-# 172 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_down
-# 172 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 173 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_PlayerFromRight:
-# 173 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_down
-# 173 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_down
-# 173 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_left
-# 173 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_left
-# 173 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 174 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_PlayerFromBelow:
-# 174 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_down
-# 174 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_left
-# 174 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 175 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 179 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_FriendComesCloser:
-# 175 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 179 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_right
 	step_end
 
-# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 180 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_ToryBacksAway:
-# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 180 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	lock_facing_direction
-# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 180 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_right
-# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 180 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_right
-# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 180 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	unlock_facing_direction
-# 176 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 180 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	face_left
 	step_end
 
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_PlusleSad:
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	face_left
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	face_down
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 177 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	face_right
 	step_end
 
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_MinunSad:
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	face_left
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	face_up
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 178 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	face_right
 	step_end
 
-# 179 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 183 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_Cheer:
-# 179 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 183 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	jump_in_place_right
-# 179 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 183 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	jump_in_place_right
 	step_end
 
-# 180 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 184 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_CheerUp:
-# 180 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 184 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	jump_in_place_up
-# 180 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 184 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	jump_in_place_up
 	step_end
 
-# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_ToryStep:
-# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_slow_left
-# 181 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
 	step_end
 
-# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_PlusleLeaps:
-# 182 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_right
 	step_end
 
-# 183 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_MinunLeaps:
-# 183 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_right
-# 183 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_right
-# 183 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	face_up
 	step_end
 
-# 184 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 188 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_ToryLaughs:
-# 184 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 188 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	jump_in_place_left
-# 184 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 188 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	jump_in_place_down
 	step_end
 
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_PlusleLeaves:
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 185 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 189 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
 	step_end
 
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_MinunLeaves:
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 186 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
 	step_end
 
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 CeladonPark_Gatehouse_Movement_ToryLeaves:
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_8
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_left
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
-# 187 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_fast_up
 	step_end
 
 CeladonPark_Gatehouse_EventScript_Attendant::
-# 190 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 194 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	lock
-# 191 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 195 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	faceplayer
-# 192 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 196 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	msgbox CeladonPark_Gatehouse_EventScript_Attendant_Text_0
-# 193 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 197 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	release
 	end
 
 
 CeladonPark_Gatehouse_EventScript_OldMan::
-# 198 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 202 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	lock
-# 199 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 203 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	faceplayer
-# 200 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 204 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	msgbox CeladonPark_Gatehouse_EventScript_OldMan_Text_0
-# 201 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 205 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	release
 	end
 
@@ -672,44 +680,44 @@ CeladonPark_Gatehouse_EventScript_ToryScene_Text_0:
 	.string "into the BAG.$"
 
 CeladonPark_Gatehouse_EventScript_ToryScene_Text_1:
-# 103 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 107 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "TORY: Huh? Those sparks… It's you!$"
 
 CeladonPark_Gatehouse_EventScript_ToryScene_Text_2:
-# 112 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 116 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "TORY: W-wait! Don't come any\n"
 	.string "closer!$"
 
 CeladonPark_Gatehouse_EventScript_ToryScene_Text_3:
-# 131 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 135 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "TORY: …You're cheering? For me?\p"
 	.string "You came all this way, and I'm\n"
 	.string "still…$"
 
 CeladonPark_Gatehouse_EventScript_ToryScene_Text_4:
-# 136 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 140 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "TORY: No. I'm not running this time.$"
 
 CeladonPark_Gatehouse_EventScript_ToryScene_Text_5:
-# 151 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 155 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "TORY: Ha ha! Hey, that tickles!\p"
 	.string "I'm not scared… I'm not scared\n"
 	.string "anymore!$"
 
 CeladonPark_Gatehouse_EventScript_ToryScene_Text_6:
-# 155 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 159 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "TORY: Thank you, {PLAYER}!\p"
 	.string "PLUSLE, MINUN, come on! Let's go\n"
 	.string "and play in the park!$"
 
 CeladonPark_Gatehouse_EventScript_Attendant_Text_0:
-# 192 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 196 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "Welcome to CELADON PARK! We're\n"
 	.string "open day and night, so please\l"
 	.string "take your time.$"
 
 CeladonPark_Gatehouse_EventScript_OldMan_Text_0:
-# 200 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 204 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "I walk around the pond every single\n"
 	.string "day. Then I sit down here for\l"
 	.string "twice as long.$"

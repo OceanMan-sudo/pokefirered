@@ -3117,6 +3117,23 @@ void SpawnSmokeAtObject(void)
     }
 }
 
+// The little puff at the feet of a POKéMON going in or out of its ball: the dust of a landing hop (as CELEBI's in OAK's lab).
+// Local ID in VAR_0x8004. Call it after addobject, or before removeobject. A POKéMON that hops just before it goes in has it already
+void SpawnBallPuffAtObject(void)
+{
+    u8 objectEventId;
+    struct ObjectEvent *object;
+
+    if (TryGetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId))
+        return;
+    object = &gObjectEvents[objectEventId];
+    gFieldEffectArguments[0] = object->currentCoords.x;
+    gFieldEffectArguments[1] = object->currentCoords.y;
+    gFieldEffectArguments[2] = object->currentElevation;
+    gFieldEffectArguments[3] = gSprites[object->spriteId].oam.priority;
+    FieldEffectStart(FLDEFF_DUST);
+}
+
 #define tState data[0]
 
 // Fades the screen to a fiery red and back, then lets the waiting script go on (waitstate)

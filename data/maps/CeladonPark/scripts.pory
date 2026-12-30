@@ -61,6 +61,8 @@ script CeladonPark_EventScript_ToryAndDeoxys {
     clearflag(FLAG_TEMP_3)
     playse(SE_BALL_OPEN)
     addobject(LOCALID_PARK_DEOXYS)
+    setvar(VAR_0x8004, LOCALID_PARK_DEOXYS)
+    special(SpawnBallPuffAtObject)
     if (var(VAR_0x8006) == 19) {
         turnobject(LOCALID_PARK_DEOXYS, DIR_EAST)
         applymovement(LOCALID_PARK_TORY, Common_Movement_WalkInPlaceFasterLeft)
@@ -103,6 +105,8 @@ script CeladonPark_EventScript_ToryAndDeoxys {
     msgbox(format("TORY: Ha ha! Now everybody's here!", 200))
     closemessage
     playse(SE_BALL_OPEN)
+    setvar(VAR_0x8004, LOCALID_PARK_DEOXYS)
+    special(SpawnBallPuffAtObject)
     removeobject(LOCALID_PARK_DEOXYS)
     setflag(FLAG_TEMP_3)
     delay(20)

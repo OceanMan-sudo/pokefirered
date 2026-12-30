@@ -75,6 +75,8 @@ script SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue {
     playse(SE_BALL_OPEN)
     addobject(LOCALID_MOLLY_ENTEI)
     setvar(VAR_0x8004, LOCALID_MOLLY_ENTEI)
+    special(SpawnBallPuffAtObject)
+    delay(20) # the puff, then the fire
     playse(SE_M_FLAME_WHEEL2)
     special(DoFireBurst)
     waitstate
@@ -261,6 +263,8 @@ script SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches {
 
 script SevenIsland_TanobyRuins_LiptooChamber_EventScript_EnteiReturns {
     playse(SE_BALL_OPEN)
+    setvar(VAR_0x8004, LOCALID_MOLLY_ENTEI)
+    special(SpawnBallPuffAtObject)
     removeobject(LOCALID_MOLLY_ENTEI)
     setflag(FLAG_TEMP_4)
     delay(20)
@@ -278,6 +282,8 @@ script SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy {
         playse(SE_BALL_OPEN)
         addobject(LOCALID_MOLLY_ENTEI)
         turnobject(LOCALID_MOLLY_ENTEI, DIR_WEST)
+        setvar(VAR_0x8004, LOCALID_MOLLY_ENTEI)
+        special(SpawnBallPuffAtObject)
         playmoncry(SPECIES_ENTEI, CRY_MODE_NORMAL)
         waitmoncry
         applymovement(LOCALID_MOLLY, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyHappyHop)

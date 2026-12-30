@@ -82,93 +82,101 @@ CeladonPark_EventScript_ToryAndDeoxys_5:
 # 63 "data/maps/CeladonPark/scripts.pory"
 	addobject 7
 # 64 "data/maps/CeladonPark/scripts.pory"
+	setvar VAR_0x8004, 7
+# 65 "data/maps/CeladonPark/scripts.pory"
+	special SpawnBallPuffAtObject
+# 66 "data/maps/CeladonPark/scripts.pory"
 	compare VAR_0x8006, 19
 	goto_if_eq CeladonPark_EventScript_ToryAndDeoxys_9
-# 68 "data/maps/CeladonPark/scripts.pory"
+# 70 "data/maps/CeladonPark/scripts.pory"
 	turnobject 7, DIR_WEST
-# 69 "data/maps/CeladonPark/scripts.pory"
+# 71 "data/maps/CeladonPark/scripts.pory"
 	applymovement 4, Common_Movement_WalkInPlaceFasterRight
 CeladonPark_EventScript_ToryAndDeoxys_8:
-# 71 "data/maps/CeladonPark/scripts.pory"
-	playmoncry SPECIES_DEOXYS, CRY_MODE_NORMAL
-# 72 "data/maps/CeladonPark/scripts.pory"
-	waitmovement 0
 # 73 "data/maps/CeladonPark/scripts.pory"
-	waitmoncry
+	playmoncry SPECIES_DEOXYS, CRY_MODE_NORMAL
 # 74 "data/maps/CeladonPark/scripts.pory"
+	waitmovement 0
+# 75 "data/maps/CeladonPark/scripts.pory"
+	waitmoncry
+# 76 "data/maps/CeladonPark/scripts.pory"
 	goto_if_unset FLAG_TORY_MET_DEOXYS, CeladonPark_EventScript_ToryAndDeoxys_13
-# 78 "data/maps/CeladonPark/scripts.pory"
+# 80 "data/maps/CeladonPark/scripts.pory"
 	msgbox CeladonPark_EventScript_ToryAndDeoxys_Text_3
 CeladonPark_EventScript_ToryAndDeoxys_12:
-# 80 "data/maps/CeladonPark/scripts.pory"
+# 82 "data/maps/CeladonPark/scripts.pory"
 	closemessage
-# 81 "data/maps/CeladonPark/scripts.pory"
+# 83 "data/maps/CeladonPark/scripts.pory"
 	compare VAR_0x8006, 19
 	goto_if_eq CeladonPark_EventScript_ToryAndDeoxys_17
-# 84 "data/maps/CeladonPark/scripts.pory"
+# 86 "data/maps/CeladonPark/scripts.pory"
 	applymovement 7, CeladonPark_Movement_HopLeft
 CeladonPark_EventScript_ToryAndDeoxys_16:
-# 86 "data/maps/CeladonPark/scripts.pory"
-	playmoncry SPECIES_DEOXYS, CRY_MODE_NORMAL
-# 87 "data/maps/CeladonPark/scripts.pory"
-	waitmovement 0
 # 88 "data/maps/CeladonPark/scripts.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playmoncry SPECIES_DEOXYS, CRY_MODE_NORMAL
 # 89 "data/maps/CeladonPark/scripts.pory"
-	msgbox CeladonPark_EventScript_ToryAndDeoxys_Text_4
+	waitmovement 0
 # 90 "data/maps/CeladonPark/scripts.pory"
-	closemessage
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 91 "data/maps/CeladonPark/scripts.pory"
-	waitmoncry
+	msgbox CeladonPark_EventScript_ToryAndDeoxys_Text_4
 # 92 "data/maps/CeladonPark/scripts.pory"
-	playmoncry SPECIES_PLUSLE, CRY_MODE_NORMAL
+	closemessage
 # 93 "data/maps/CeladonPark/scripts.pory"
-	applymovement 5, CeladonPark_Movement_HopUp
+	waitmoncry
 # 94 "data/maps/CeladonPark/scripts.pory"
-	waitmovement 0
+	playmoncry SPECIES_PLUSLE, CRY_MODE_NORMAL
 # 95 "data/maps/CeladonPark/scripts.pory"
-	waitmoncry
+	applymovement 5, CeladonPark_Movement_HopUp
 # 96 "data/maps/CeladonPark/scripts.pory"
-	playmoncry SPECIES_MINUN, CRY_MODE_NORMAL
+	waitmovement 0
 # 97 "data/maps/CeladonPark/scripts.pory"
-	applymovement 6, CeladonPark_Movement_HopUp
-# 98 "data/maps/CeladonPark/scripts.pory"
-	waitmovement 0
-# 99 "data/maps/CeladonPark/scripts.pory"
 	waitmoncry
+# 98 "data/maps/CeladonPark/scripts.pory"
+	playmoncry SPECIES_MINUN, CRY_MODE_NORMAL
+# 99 "data/maps/CeladonPark/scripts.pory"
+	applymovement 6, CeladonPark_Movement_HopUp
 # 100 "data/maps/CeladonPark/scripts.pory"
-	applymovement 4, CeladonPark_Movement_HopUp
+	waitmovement 0
 # 101 "data/maps/CeladonPark/scripts.pory"
-	waitmovement 0
+	waitmoncry
 # 102 "data/maps/CeladonPark/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
+	applymovement 4, CeladonPark_Movement_HopUp
 # 103 "data/maps/CeladonPark/scripts.pory"
-	msgbox CeladonPark_EventScript_ToryAndDeoxys_Text_5
-# 104 "data/maps/CeladonPark/scripts.pory"
-	closemessage
-# 105 "data/maps/CeladonPark/scripts.pory"
-	playse SE_BALL_OPEN
-# 106 "data/maps/CeladonPark/scripts.pory"
-	removeobject 7
-# 107 "data/maps/CeladonPark/scripts.pory"
-	setflag FLAG_TEMP_3
-# 108 "data/maps/CeladonPark/scripts.pory"
-	delay 20
-# 109 "data/maps/CeladonPark/scripts.pory"
-	applymovement 4, Common_Movement_FacePlayer
-# 110 "data/maps/CeladonPark/scripts.pory"
 	waitmovement 0
-# 111 "data/maps/CeladonPark/scripts.pory"
-	msgbox CeladonPark_EventScript_ToryAndDeoxys_Text_6
-# 112 "data/maps/CeladonPark/scripts.pory"
+# 104 "data/maps/CeladonPark/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 105 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_ToryAndDeoxys_Text_5
+# 106 "data/maps/CeladonPark/scripts.pory"
 	closemessage
+# 107 "data/maps/CeladonPark/scripts.pory"
+	playse SE_BALL_OPEN
+# 108 "data/maps/CeladonPark/scripts.pory"
+	setvar VAR_0x8004, 7
+# 109 "data/maps/CeladonPark/scripts.pory"
+	special SpawnBallPuffAtObject
+# 110 "data/maps/CeladonPark/scripts.pory"
+	removeobject 7
+# 111 "data/maps/CeladonPark/scripts.pory"
+	setflag FLAG_TEMP_3
+# 112 "data/maps/CeladonPark/scripts.pory"
+	delay 20
 # 113 "data/maps/CeladonPark/scripts.pory"
-	applymovement 4, Common_Movement_FaceDown
+	applymovement 4, Common_Movement_FacePlayer
 # 114 "data/maps/CeladonPark/scripts.pory"
 	waitmovement 0
 # 115 "data/maps/CeladonPark/scripts.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
+	msgbox CeladonPark_EventScript_ToryAndDeoxys_Text_6
 # 116 "data/maps/CeladonPark/scripts.pory"
+	closemessage
+# 117 "data/maps/CeladonPark/scripts.pory"
+	applymovement 4, Common_Movement_FaceDown
+# 118 "data/maps/CeladonPark/scripts.pory"
+	waitmovement 0
+# 119 "data/maps/CeladonPark/scripts.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 120 "data/maps/CeladonPark/scripts.pory"
 	releaseall
 	end
 
@@ -199,91 +207,91 @@ CeladonPark_EventScript_ToryAndDeoxys_6:
 	goto CeladonPark_EventScript_ToryAndDeoxys_5
 
 CeladonPark_EventScript_ToryAndDeoxys_9:
-# 65 "data/maps/CeladonPark/scripts.pory"
+# 67 "data/maps/CeladonPark/scripts.pory"
 	turnobject 7, DIR_EAST
-# 66 "data/maps/CeladonPark/scripts.pory"
+# 68 "data/maps/CeladonPark/scripts.pory"
 	applymovement 4, Common_Movement_WalkInPlaceFasterLeft
 	goto CeladonPark_EventScript_ToryAndDeoxys_8
 
 CeladonPark_EventScript_ToryAndDeoxys_13:
-# 75 "data/maps/CeladonPark/scripts.pory"
+# 77 "data/maps/CeladonPark/scripts.pory"
 	setflag FLAG_TORY_MET_DEOXYS
-# 76 "data/maps/CeladonPark/scripts.pory"
+# 78 "data/maps/CeladonPark/scripts.pory"
 	msgbox CeladonPark_EventScript_ToryAndDeoxys_Text_2
 	goto CeladonPark_EventScript_ToryAndDeoxys_12
 
 CeladonPark_EventScript_ToryAndDeoxys_17:
-# 82 "data/maps/CeladonPark/scripts.pory"
+# 84 "data/maps/CeladonPark/scripts.pory"
 	applymovement 7, CeladonPark_Movement_HopRight
 	goto CeladonPark_EventScript_ToryAndDeoxys_16
 
 
 CeladonPark_EventScript_Plusle::
-# 121 "data/maps/CeladonPark/scripts.pory"
-	lock
-# 122 "data/maps/CeladonPark/scripts.pory"
-	faceplayer
-# 123 "data/maps/CeladonPark/scripts.pory"
-	playmoncry SPECIES_PLUSLE, CRY_MODE_NORMAL
-# 124 "data/maps/CeladonPark/scripts.pory"
-	msgbox CeladonPark_EventScript_Plusle_Text_0
 # 125 "data/maps/CeladonPark/scripts.pory"
-	waitmoncry
+	lock
 # 126 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 127 "data/maps/CeladonPark/scripts.pory"
+	playmoncry SPECIES_PLUSLE, CRY_MODE_NORMAL
+# 128 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_Plusle_Text_0
+# 129 "data/maps/CeladonPark/scripts.pory"
+	waitmoncry
+# 130 "data/maps/CeladonPark/scripts.pory"
 	release
 	end
 
 
 CeladonPark_EventScript_Minun::
-# 131 "data/maps/CeladonPark/scripts.pory"
-	lock
-# 132 "data/maps/CeladonPark/scripts.pory"
-	faceplayer
-# 133 "data/maps/CeladonPark/scripts.pory"
-	playmoncry SPECIES_MINUN, CRY_MODE_NORMAL
-# 134 "data/maps/CeladonPark/scripts.pory"
-	msgbox CeladonPark_EventScript_Minun_Text_0
 # 135 "data/maps/CeladonPark/scripts.pory"
-	waitmoncry
+	lock
 # 136 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 137 "data/maps/CeladonPark/scripts.pory"
+	playmoncry SPECIES_MINUN, CRY_MODE_NORMAL
+# 138 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_Minun_Text_0
+# 139 "data/maps/CeladonPark/scripts.pory"
+	waitmoncry
+# 140 "data/maps/CeladonPark/scripts.pory"
 	release
 	end
 
 
-# 140 "data/maps/CeladonPark/scripts.pory"
+# 144 "data/maps/CeladonPark/scripts.pory"
 CeladonPark_Movement_HopLeft:
-# 140 "data/maps/CeladonPark/scripts.pory"
+# 144 "data/maps/CeladonPark/scripts.pory"
 	jump_in_place_left
 	step_end
 
-# 141 "data/maps/CeladonPark/scripts.pory"
+# 145 "data/maps/CeladonPark/scripts.pory"
 CeladonPark_Movement_HopRight:
-# 141 "data/maps/CeladonPark/scripts.pory"
+# 145 "data/maps/CeladonPark/scripts.pory"
 	jump_in_place_right
 	step_end
 
-# 142 "data/maps/CeladonPark/scripts.pory"
+# 146 "data/maps/CeladonPark/scripts.pory"
 CeladonPark_Movement_HopUp:
-# 142 "data/maps/CeladonPark/scripts.pory"
+# 146 "data/maps/CeladonPark/scripts.pory"
 	jump_in_place_up
-# 142 "data/maps/CeladonPark/scripts.pory"
+# 146 "data/maps/CeladonPark/scripts.pory"
 	jump_in_place_up
 	step_end
 
 CeladonPark_EventScript_ParkSign::
-# 145 "data/maps/CeladonPark/scripts.pory"
+# 149 "data/maps/CeladonPark/scripts.pory"
 	msgbox CeladonPark_EventScript_ParkSign_Text_0, MSGBOX_SIGN
 	end
 
 
 CeladonPark_EventScript_GrassSign::
-# 150 "data/maps/CeladonPark/scripts.pory"
+# 154 "data/maps/CeladonPark/scripts.pory"
 	msgbox CeladonPark_EventScript_GrassSign_Text_0, MSGBOX_SIGN
 	end
 
 
 CeladonPark_EventScript_TrainerTips::
-# 155 "data/maps/CeladonPark/scripts.pory"
+# 159 "data/maps/CeladonPark/scripts.pory"
 	msgbox CeladonPark_EventScript_TrainerTips_Text_0, MSGBOX_SIGN
 	end
 
@@ -309,7 +317,7 @@ CeladonPark_EventScript_ToryAndDeoxys_Text_1:
 	.string "light!$"
 
 CeladonPark_EventScript_ToryAndDeoxys_Text_2:
-# 76 "data/maps/CeladonPark/scripts.pory"
+# 78 "data/maps/CeladonPark/scripts.pory"
 	.string "TORY: DEOXYS! It really is you!\p"
 	.string "When I was too scared to play with\n"
 	.string "anybody, a little green light kept\l"
@@ -318,45 +326,45 @@ CeladonPark_EventScript_ToryAndDeoxys_Text_2:
 	.string "just knew it was my friend.$"
 
 CeladonPark_EventScript_ToryAndDeoxys_Text_3:
-# 78 "data/maps/CeladonPark/scripts.pory"
+# 80 "data/maps/CeladonPark/scripts.pory"
 	.string "TORY: DEOXYS! You came back!$"
 
 CeladonPark_EventScript_ToryAndDeoxys_Text_4:
-# 89 "data/maps/CeladonPark/scripts.pory"
+# 91 "data/maps/CeladonPark/scripts.pory"
 	.string "DEOXYS's crystal is glowing softly.$"
 
 CeladonPark_EventScript_ToryAndDeoxys_Text_5:
-# 103 "data/maps/CeladonPark/scripts.pory"
+# 105 "data/maps/CeladonPark/scripts.pory"
 	.string "TORY: Ha ha! Now everybody's here!$"
 
 CeladonPark_EventScript_ToryAndDeoxys_Text_6:
-# 111 "data/maps/CeladonPark/scripts.pory"
+# 115 "data/maps/CeladonPark/scripts.pory"
 	.string "TORY: Thank you, {PLAYER}. Bring\n"
 	.string "DEOXYS again sometime, okay?$"
 
 CeladonPark_EventScript_Plusle_Text_0:
-# 124 "data/maps/CeladonPark/scripts.pory"
+# 128 "data/maps/CeladonPark/scripts.pory"
 	.string "PLUSLE: Plaa plaah!$"
 
 CeladonPark_EventScript_Minun_Text_0:
-# 134 "data/maps/CeladonPark/scripts.pory"
+# 138 "data/maps/CeladonPark/scripts.pory"
 	.string "MINUN: Mai maaai!\p"
 	.string "It keeps glancing at the trash can.$"
 
 CeladonPark_EventScript_ParkSign_Text_0:
-# 145 "data/maps/CeladonPark/scripts.pory"
+# 149 "data/maps/CeladonPark/scripts.pory"
 	.string "CELADON PARK\p"
 	.string "A place to walk, rest and meet\n"
 	.string "POKéMON. Please use the trash cans!$"
 
 CeladonPark_EventScript_GrassSign_Text_0:
-# 150 "data/maps/CeladonPark/scripts.pory"
+# 154 "data/maps/CeladonPark/scripts.pory"
 	.string "CAUTION!\p"
 	.string "Wild POKéMON make their homes in\n"
 	.string "the tall grass.$"
 
 CeladonPark_EventScript_TrainerTips_Text_0:
-# 155 "data/maps/CeladonPark/scripts.pory"
+# 159 "data/maps/CeladonPark/scripts.pory"
 	.string "TRAINER TIPS\p"
 	.string "The grass north of the pond grows\n"
 	.string "taller than a person. Listen for a\l"

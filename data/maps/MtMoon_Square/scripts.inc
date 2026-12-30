@@ -448,10 +448,10 @@ MtMoon_Square_EventScript_ClefairyLeft::
 	goto_if_eq MtMoon_Square_EventScript_ClefairyLeft_2
 # 235 "data/maps/MtMoon_Square/scripts.pory"
 	goto_if_set FLAG_JIRACHI_WISH_LEFT, MtMoon_Square_EventScript_ClefairyLeft_3
-# 248 "data/maps/MtMoon_Square/scripts.pory"
+# 250 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_EventScript_ClefairyLeft_Text_0
 MtMoon_Square_EventScript_ClefairyLeft_1:
-# 250 "data/maps/MtMoon_Square/scripts.pory"
+# 252 "data/maps/MtMoon_Square/scripts.pory"
 	release
 	end
 
@@ -463,10 +463,12 @@ MtMoon_Square_EventScript_ClefairyLeft_2:
 MtMoon_Square_EventScript_ClefairyLeft_3:
 # 236 "data/maps/MtMoon_Square/scripts.pory"
 	goto_if_unset FLAG_JIRACHI_TOLD_WISH_LEFT, MtMoon_Square_EventScript_ClefairyLeft_8
-# 244 "data/maps/MtMoon_Square/scripts.pory"
+# 245 "data/maps/MtMoon_Square/scripts.pory"
+	msgbox MtMoon_Square_Text_StarOnNote
+# 246 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_Text_MollyWishGranted
 MtMoon_Square_EventScript_ClefairyLeft_7:
-# 246 "data/maps/MtMoon_Square/scripts.pory"
+# 248 "data/maps/MtMoon_Square/scripts.pory"
 	call MtMoon_Square_EventScript_WishesToGo
 	goto MtMoon_Square_EventScript_ClefairyLeft_1
 
@@ -474,388 +476,394 @@ MtMoon_Square_EventScript_ClefairyLeft_8:
 # 237 "data/maps/MtMoon_Square/scripts.pory"
 	setflag FLAG_JIRACHI_TOLD_WISH_LEFT
 # 238 "data/maps/MtMoon_Square/scripts.pory"
-	playfanfare MUS_OBTAIN_KEY_ITEM
+	msgbox MtMoon_Square_Text_StarOnNote
 # 239 "data/maps/MtMoon_Square/scripts.pory"
-	message MtMoon_Square_Text_MollyWishGranted
+	playfanfare MUS_OBTAIN_KEY_ITEM
 # 240 "data/maps/MtMoon_Square/scripts.pory"
-	waitmessage
+	message MtMoon_Square_Text_MollyWishGranted
 # 241 "data/maps/MtMoon_Square/scripts.pory"
-	waitfanfare
+	waitmessage
 # 242 "data/maps/MtMoon_Square/scripts.pory"
+	waitfanfare
+# 243 "data/maps/MtMoon_Square/scripts.pory"
 	waitbuttonpress
 	goto MtMoon_Square_EventScript_ClefairyLeft_7
 
 
 MtMoon_Square_EventScript_ClefairyRight::
-# 255 "data/maps/MtMoon_Square/scripts.pory"
-	lock
-# 256 "data/maps/MtMoon_Square/scripts.pory"
-	faceplayer
 # 257 "data/maps/MtMoon_Square/scripts.pory"
-	call MtMoon_Square_EventScript_ClefairyNote
+	lock
 # 258 "data/maps/MtMoon_Square/scripts.pory"
+	faceplayer
+# 259 "data/maps/MtMoon_Square/scripts.pory"
+	call MtMoon_Square_EventScript_ClefairyNote
+# 260 "data/maps/MtMoon_Square/scripts.pory"
 	compare VAR_JIRACHI_QUEST, 3
 	goto_if_eq MtMoon_Square_EventScript_ClefairyRight_2
-# 260 "data/maps/MtMoon_Square/scripts.pory"
+# 262 "data/maps/MtMoon_Square/scripts.pory"
 	goto_if_set FLAG_JIRACHI_WISH_RIGHT, MtMoon_Square_EventScript_ClefairyRight_3
-# 273 "data/maps/MtMoon_Square/scripts.pory"
+# 277 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_EventScript_ClefairyRight_Text_0
 MtMoon_Square_EventScript_ClefairyRight_1:
-# 275 "data/maps/MtMoon_Square/scripts.pory"
+# 279 "data/maps/MtMoon_Square/scripts.pory"
 	release
 	end
 
 MtMoon_Square_EventScript_ClefairyRight_2:
-# 259 "data/maps/MtMoon_Square/scripts.pory"
+# 261 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_Text_HappyClefairy
 	goto MtMoon_Square_EventScript_ClefairyRight_1
 
 MtMoon_Square_EventScript_ClefairyRight_3:
-# 261 "data/maps/MtMoon_Square/scripts.pory"
+# 263 "data/maps/MtMoon_Square/scripts.pory"
 	goto_if_unset FLAG_JIRACHI_TOLD_WISH_RIGHT, MtMoon_Square_EventScript_ClefairyRight_8
-# 269 "data/maps/MtMoon_Square/scripts.pory"
+# 272 "data/maps/MtMoon_Square/scripts.pory"
+	msgbox MtMoon_Square_Text_StarOnNote
+# 273 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_Text_ToryWishGranted
 MtMoon_Square_EventScript_ClefairyRight_7:
-# 271 "data/maps/MtMoon_Square/scripts.pory"
+# 275 "data/maps/MtMoon_Square/scripts.pory"
 	call MtMoon_Square_EventScript_WishesToGo
 	goto MtMoon_Square_EventScript_ClefairyRight_1
 
 MtMoon_Square_EventScript_ClefairyRight_8:
-# 262 "data/maps/MtMoon_Square/scripts.pory"
-	setflag FLAG_JIRACHI_TOLD_WISH_RIGHT
-# 263 "data/maps/MtMoon_Square/scripts.pory"
-	playfanfare MUS_OBTAIN_KEY_ITEM
 # 264 "data/maps/MtMoon_Square/scripts.pory"
-	message MtMoon_Square_Text_ToryWishGranted
+	setflag FLAG_JIRACHI_TOLD_WISH_RIGHT
 # 265 "data/maps/MtMoon_Square/scripts.pory"
-	waitmessage
+	msgbox MtMoon_Square_Text_StarOnNote
 # 266 "data/maps/MtMoon_Square/scripts.pory"
-	waitfanfare
+	playfanfare MUS_OBTAIN_KEY_ITEM
 # 267 "data/maps/MtMoon_Square/scripts.pory"
+	message MtMoon_Square_Text_ToryWishGranted
+# 268 "data/maps/MtMoon_Square/scripts.pory"
+	waitmessage
+# 269 "data/maps/MtMoon_Square/scripts.pory"
+	waitfanfare
+# 270 "data/maps/MtMoon_Square/scripts.pory"
 	waitbuttonpress
 	goto MtMoon_Square_EventScript_ClefairyRight_7
 
 
 MtMoon_Square_EventScript_ClefairyBottom::
-# 280 "data/maps/MtMoon_Square/scripts.pory"
+# 284 "data/maps/MtMoon_Square/scripts.pory"
 	lock
-# 281 "data/maps/MtMoon_Square/scripts.pory"
+# 285 "data/maps/MtMoon_Square/scripts.pory"
 	faceplayer
-# 282 "data/maps/MtMoon_Square/scripts.pory"
+# 286 "data/maps/MtMoon_Square/scripts.pory"
 	call MtMoon_Square_EventScript_ClefairyNote
-# 283 "data/maps/MtMoon_Square/scripts.pory"
+# 287 "data/maps/MtMoon_Square/scripts.pory"
 	compare VAR_JIRACHI_QUEST, 3
 	goto_if_eq MtMoon_Square_EventScript_ClefairyBottom_2
-# 285 "data/maps/MtMoon_Square/scripts.pory"
+# 289 "data/maps/MtMoon_Square/scripts.pory"
 	goto_if_set FLAG_JIRACHI_WISH_BOTTOM, MtMoon_Square_EventScript_ClefairyBottom_3
-# 288 "data/maps/MtMoon_Square/scripts.pory"
+# 292 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_EventScript_ClefairyBottom_Text_0
 MtMoon_Square_EventScript_ClefairyBottom_1:
-# 290 "data/maps/MtMoon_Square/scripts.pory"
+# 294 "data/maps/MtMoon_Square/scripts.pory"
 	release
 	end
 
 MtMoon_Square_EventScript_ClefairyBottom_2:
-# 284 "data/maps/MtMoon_Square/scripts.pory"
+# 288 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_Text_HappyClefairy
 	goto MtMoon_Square_EventScript_ClefairyBottom_1
 
 MtMoon_Square_EventScript_ClefairyBottom_3:
-# 286 "data/maps/MtMoon_Square/scripts.pory"
+# 290 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_Text_WishGranted
 	goto MtMoon_Square_EventScript_ClefairyBottom_1
 
 
 MtMoon_Square_EventScript_ClefairyNote::
-# 295 "data/maps/MtMoon_Square/scripts.pory"
+# 299 "data/maps/MtMoon_Square/scripts.pory"
 	playmoncry SPECIES_CLEFAIRY, CRY_MODE_NORMAL
-# 296 "data/maps/MtMoon_Square/scripts.pory"
+# 300 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_EventScript_ClefairyNote_Text_0
-# 297 "data/maps/MtMoon_Square/scripts.pory"
+# 301 "data/maps/MtMoon_Square/scripts.pory"
 	waitmoncry
-# 298 "data/maps/MtMoon_Square/scripts.pory"
+# 302 "data/maps/MtMoon_Square/scripts.pory"
 	compare VAR_JIRACHI_QUEST, 3
 	goto_if_ne MtMoon_Square_EventScript_ClefairyNote_2
 MtMoon_Square_EventScript_ClefairyNote_1:
 	return
 
 MtMoon_Square_EventScript_ClefairyNote_2:
-# 299 "data/maps/MtMoon_Square/scripts.pory"
+# 303 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_EventScript_ClefairyNote_Text_1
 	goto MtMoon_Square_EventScript_ClefairyNote_1
 
 
 MtMoon_Square_EventScript_WishesToGo::
-# 306 "data/maps/MtMoon_Square/scripts.pory"
+# 310 "data/maps/MtMoon_Square/scripts.pory"
 	setvar VAR_0x8008, 3
-# 307 "data/maps/MtMoon_Square/scripts.pory"
+# 311 "data/maps/MtMoon_Square/scripts.pory"
 	goto_if_set FLAG_JIRACHI_WISH_LEFT, MtMoon_Square_EventScript_WishesToGo_2
 MtMoon_Square_EventScript_WishesToGo_1:
-# 310 "data/maps/MtMoon_Square/scripts.pory"
+# 314 "data/maps/MtMoon_Square/scripts.pory"
 	goto_if_set FLAG_JIRACHI_WISH_RIGHT, MtMoon_Square_EventScript_WishesToGo_5
 MtMoon_Square_EventScript_WishesToGo_4:
-# 313 "data/maps/MtMoon_Square/scripts.pory"
+# 317 "data/maps/MtMoon_Square/scripts.pory"
 	goto_if_set FLAG_JIRACHI_WISH_BOTTOM, MtMoon_Square_EventScript_WishesToGo_8
 MtMoon_Square_EventScript_WishesToGo_7:
-# 316 "data/maps/MtMoon_Square/scripts.pory"
+# 320 "data/maps/MtMoon_Square/scripts.pory"
 	switch VAR_0x8008
-# 317 "data/maps/MtMoon_Square/scripts.pory"
+# 321 "data/maps/MtMoon_Square/scripts.pory"
 	case 0, MtMoon_Square_EventScript_WishesToGo_12
-# 318 "data/maps/MtMoon_Square/scripts.pory"
+# 322 "data/maps/MtMoon_Square/scripts.pory"
 	case 1, MtMoon_Square_EventScript_WishesToGo_13
-# 319 "data/maps/MtMoon_Square/scripts.pory"
+# 323 "data/maps/MtMoon_Square/scripts.pory"
 	case 2, MtMoon_Square_EventScript_WishesToGo_14
 MtMoon_Square_EventScript_WishesToGo_10:
 	return
 
 MtMoon_Square_EventScript_WishesToGo_2:
-# 308 "data/maps/MtMoon_Square/scripts.pory"
+# 312 "data/maps/MtMoon_Square/scripts.pory"
 	subvar VAR_0x8008, 1
 	goto MtMoon_Square_EventScript_WishesToGo_1
 
 MtMoon_Square_EventScript_WishesToGo_5:
-# 311 "data/maps/MtMoon_Square/scripts.pory"
+# 315 "data/maps/MtMoon_Square/scripts.pory"
 	subvar VAR_0x8008, 1
 	goto MtMoon_Square_EventScript_WishesToGo_4
 
 MtMoon_Square_EventScript_WishesToGo_8:
-# 314 "data/maps/MtMoon_Square/scripts.pory"
+# 318 "data/maps/MtMoon_Square/scripts.pory"
 	subvar VAR_0x8008, 1
 	goto MtMoon_Square_EventScript_WishesToGo_7
 
 MtMoon_Square_EventScript_WishesToGo_12:
-# 317 "data/maps/MtMoon_Square/scripts.pory"
+# 321 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_EventScript_WishesCameTrue_Text_1
 	goto MtMoon_Square_EventScript_WishesToGo_10
 
 MtMoon_Square_EventScript_WishesToGo_13:
-# 318 "data/maps/MtMoon_Square/scripts.pory"
+# 322 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_EventScript_WishesToGo_Text_0
 	goto MtMoon_Square_EventScript_WishesToGo_10
 
 MtMoon_Square_EventScript_WishesToGo_14:
-# 319 "data/maps/MtMoon_Square/scripts.pory"
+# 323 "data/maps/MtMoon_Square/scripts.pory"
 	msgbox MtMoon_Square_EventScript_WishesToGo_Text_1
 	goto MtMoon_Square_EventScript_WishesToGo_10
 
 
-# 329 "data/maps/MtMoon_Square/scripts.pory"
+# 334 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_In:
-# 329 "data/maps/MtMoon_Square/scripts.pory"
+# 334 "data/maps/MtMoon_Square/scripts.pory"
 	walk_up
-# 329 "data/maps/MtMoon_Square/scripts.pory"
+# 334 "data/maps/MtMoon_Square/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 330 "data/maps/MtMoon_Square/scripts.pory"
+# 335 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_InFromLeft:
-# 330 "data/maps/MtMoon_Square/scripts.pory"
+# 335 "data/maps/MtMoon_Square/scripts.pory"
 	walk_right
-# 330 "data/maps/MtMoon_Square/scripts.pory"
+# 335 "data/maps/MtMoon_Square/scripts.pory"
 	walk_up
-# 330 "data/maps/MtMoon_Square/scripts.pory"
+# 335 "data/maps/MtMoon_Square/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 331 "data/maps/MtMoon_Square/scripts.pory"
+# 336 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_InFromRight:
-# 331 "data/maps/MtMoon_Square/scripts.pory"
+# 336 "data/maps/MtMoon_Square/scripts.pory"
 	walk_left
-# 331 "data/maps/MtMoon_Square/scripts.pory"
+# 336 "data/maps/MtMoon_Square/scripts.pory"
 	walk_up
-# 331 "data/maps/MtMoon_Square/scripts.pory"
+# 336 "data/maps/MtMoon_Square/scripts.pory"
 	walk_in_place_faster_up
-	step_end
-
-# 332 "data/maps/MtMoon_Square/scripts.pory"
-MtMoon_Square_Movement_CameraToPond:
-# 332 "data/maps/MtMoon_Square/scripts.pory"
-	walk_up
-# 332 "data/maps/MtMoon_Square/scripts.pory"
-	walk_up
-# 332 "data/maps/MtMoon_Square/scripts.pory"
-	walk_up
-# 332 "data/maps/MtMoon_Square/scripts.pory"
-	walk_up
-# 332 "data/maps/MtMoon_Square/scripts.pory"
-	walk_up
-	step_end
-
-# 333 "data/maps/MtMoon_Square/scripts.pory"
-MtMoon_Square_Movement_CameraFromPond:
-# 333 "data/maps/MtMoon_Square/scripts.pory"
-	walk_down
-# 333 "data/maps/MtMoon_Square/scripts.pory"
-	walk_down
-# 333 "data/maps/MtMoon_Square/scripts.pory"
-	walk_down
-# 333 "data/maps/MtMoon_Square/scripts.pory"
-	walk_down
-# 333 "data/maps/MtMoon_Square/scripts.pory"
-	walk_down
-	step_end
-
-# 334 "data/maps/MtMoon_Square/scripts.pory"
-MtMoon_Square_Movement_CameraToFlowers:
-# 334 "data/maps/MtMoon_Square/scripts.pory"
-	walk_up
-# 334 "data/maps/MtMoon_Square/scripts.pory"
-	walk_up
-# 334 "data/maps/MtMoon_Square/scripts.pory"
-	walk_up
-# 334 "data/maps/MtMoon_Square/scripts.pory"
-	walk_up
-	step_end
-
-# 335 "data/maps/MtMoon_Square/scripts.pory"
-MtMoon_Square_Movement_CameraFromFlowers:
-# 335 "data/maps/MtMoon_Square/scripts.pory"
-	walk_down
-# 335 "data/maps/MtMoon_Square/scripts.pory"
-	walk_down
-# 335 "data/maps/MtMoon_Square/scripts.pory"
-	walk_down
-# 335 "data/maps/MtMoon_Square/scripts.pory"
-	walk_down
 	step_end
 
 # 337 "data/maps/MtMoon_Square/scripts.pory"
+MtMoon_Square_Movement_CameraToPond:
+# 337 "data/maps/MtMoon_Square/scripts.pory"
+	walk_up
+# 337 "data/maps/MtMoon_Square/scripts.pory"
+	walk_up
+# 337 "data/maps/MtMoon_Square/scripts.pory"
+	walk_up
+# 337 "data/maps/MtMoon_Square/scripts.pory"
+	walk_up
+# 337 "data/maps/MtMoon_Square/scripts.pory"
+	walk_up
+	step_end
+
+# 338 "data/maps/MtMoon_Square/scripts.pory"
+MtMoon_Square_Movement_CameraFromPond:
+# 338 "data/maps/MtMoon_Square/scripts.pory"
+	walk_down
+# 338 "data/maps/MtMoon_Square/scripts.pory"
+	walk_down
+# 338 "data/maps/MtMoon_Square/scripts.pory"
+	walk_down
+# 338 "data/maps/MtMoon_Square/scripts.pory"
+	walk_down
+# 338 "data/maps/MtMoon_Square/scripts.pory"
+	walk_down
+	step_end
+
+# 339 "data/maps/MtMoon_Square/scripts.pory"
+MtMoon_Square_Movement_CameraToFlowers:
+# 339 "data/maps/MtMoon_Square/scripts.pory"
+	walk_up
+# 339 "data/maps/MtMoon_Square/scripts.pory"
+	walk_up
+# 339 "data/maps/MtMoon_Square/scripts.pory"
+	walk_up
+# 339 "data/maps/MtMoon_Square/scripts.pory"
+	walk_up
+	step_end
+
+# 340 "data/maps/MtMoon_Square/scripts.pory"
+MtMoon_Square_Movement_CameraFromFlowers:
+# 340 "data/maps/MtMoon_Square/scripts.pory"
+	walk_down
+# 340 "data/maps/MtMoon_Square/scripts.pory"
+	walk_down
+# 340 "data/maps/MtMoon_Square/scripts.pory"
+	walk_down
+# 340 "data/maps/MtMoon_Square/scripts.pory"
+	walk_down
+	step_end
+
+# 342 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_JirachiAppears:
-# 338 "data/maps/MtMoon_Square/scripts.pory"
+# 343 "data/maps/MtMoon_Square/scripts.pory"
 	set_invisible
-# 338 "data/maps/MtMoon_Square/scripts.pory"
+# 343 "data/maps/MtMoon_Square/scripts.pory"
 	delay_4
-# 338 "data/maps/MtMoon_Square/scripts.pory"
+# 343 "data/maps/MtMoon_Square/scripts.pory"
 	set_visible
-# 338 "data/maps/MtMoon_Square/scripts.pory"
+# 343 "data/maps/MtMoon_Square/scripts.pory"
 	delay_4
-# 339 "data/maps/MtMoon_Square/scripts.pory"
+# 344 "data/maps/MtMoon_Square/scripts.pory"
 	set_invisible
-# 339 "data/maps/MtMoon_Square/scripts.pory"
+# 344 "data/maps/MtMoon_Square/scripts.pory"
 	delay_4
-# 339 "data/maps/MtMoon_Square/scripts.pory"
+# 344 "data/maps/MtMoon_Square/scripts.pory"
 	set_visible
-# 339 "data/maps/MtMoon_Square/scripts.pory"
+# 344 "data/maps/MtMoon_Square/scripts.pory"
 	delay_4
-# 340 "data/maps/MtMoon_Square/scripts.pory"
+# 345 "data/maps/MtMoon_Square/scripts.pory"
 	set_invisible
-# 340 "data/maps/MtMoon_Square/scripts.pory"
+# 345 "data/maps/MtMoon_Square/scripts.pory"
 	delay_4
-# 340 "data/maps/MtMoon_Square/scripts.pory"
+# 345 "data/maps/MtMoon_Square/scripts.pory"
 	set_visible
-# 340 "data/maps/MtMoon_Square/scripts.pory"
+# 345 "data/maps/MtMoon_Square/scripts.pory"
 	delay_16
 	step_end
 
-# 343 "data/maps/MtMoon_Square/scripts.pory"
+# 348 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_JirachiToPlayer:
-# 343 "data/maps/MtMoon_Square/scripts.pory"
+# 348 "data/maps/MtMoon_Square/scripts.pory"
 	walk_down
-# 343 "data/maps/MtMoon_Square/scripts.pory"
+# 348 "data/maps/MtMoon_Square/scripts.pory"
 	walk_down
-# 343 "data/maps/MtMoon_Square/scripts.pory"
+# 348 "data/maps/MtMoon_Square/scripts.pory"
 	walk_down
-# 343 "data/maps/MtMoon_Square/scripts.pory"
+# 348 "data/maps/MtMoon_Square/scripts.pory"
 	walk_down
-# 343 "data/maps/MtMoon_Square/scripts.pory"
+# 348 "data/maps/MtMoon_Square/scripts.pory"
 	walk_down
 	step_end
 
-# 346 "data/maps/MtMoon_Square/scripts.pory"
+# 351 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_JirachiCircles:
-# 347 "data/maps/MtMoon_Square/scripts.pory"
+# 352 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_right
-# 347 "data/maps/MtMoon_Square/scripts.pory"
+# 352 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_down
-# 347 "data/maps/MtMoon_Square/scripts.pory"
+# 352 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_down
-# 347 "data/maps/MtMoon_Square/scripts.pory"
+# 352 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_left
-# 347 "data/maps/MtMoon_Square/scripts.pory"
+# 352 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_left
-# 347 "data/maps/MtMoon_Square/scripts.pory"
+# 352 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_up
-# 347 "data/maps/MtMoon_Square/scripts.pory"
+# 352 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_up
-# 347 "data/maps/MtMoon_Square/scripts.pory"
+# 352 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_right
-# 348 "data/maps/MtMoon_Square/scripts.pory"
+# 353 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_right
-# 348 "data/maps/MtMoon_Square/scripts.pory"
+# 353 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_down
-# 348 "data/maps/MtMoon_Square/scripts.pory"
+# 353 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_down
-# 348 "data/maps/MtMoon_Square/scripts.pory"
+# 353 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_left
-# 348 "data/maps/MtMoon_Square/scripts.pory"
+# 353 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_left
-# 348 "data/maps/MtMoon_Square/scripts.pory"
+# 353 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_up
-# 348 "data/maps/MtMoon_Square/scripts.pory"
+# 353 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_up
-# 348 "data/maps/MtMoon_Square/scripts.pory"
+# 353 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_right
-# 349 "data/maps/MtMoon_Square/scripts.pory"
+# 354 "data/maps/MtMoon_Square/scripts.pory"
 	face_down
-# 349 "data/maps/MtMoon_Square/scripts.pory"
+# 354 "data/maps/MtMoon_Square/scripts.pory"
 	delay_16
 	step_end
 
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_JirachiFliesOff:
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 	walk_fast_up
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 	walk_faster_up
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 	walk_faster_up
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 	walk_faster_up
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 	walk_faster_up
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 	walk_faster_up
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 	walk_faster_up
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 	walk_faster_up
-# 352 "data/maps/MtMoon_Square/scripts.pory"
+# 357 "data/maps/MtMoon_Square/scripts.pory"
 	walk_faster_up
 	step_end
 
-# 353 "data/maps/MtMoon_Square/scripts.pory"
+# 358 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_JirachiHop:
-# 353 "data/maps/MtMoon_Square/scripts.pory"
+# 358 "data/maps/MtMoon_Square/scripts.pory"
 	jump_in_place_down
-# 353 "data/maps/MtMoon_Square/scripts.pory"
+# 358 "data/maps/MtMoon_Square/scripts.pory"
 	jump_in_place_down
 	step_end
 
-# 354 "data/maps/MtMoon_Square/scripts.pory"
+# 359 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_ClefairyHop:
-# 354 "data/maps/MtMoon_Square/scripts.pory"
+# 359 "data/maps/MtMoon_Square/scripts.pory"
 	jump_in_place_down
-# 354 "data/maps/MtMoon_Square/scripts.pory"
+# 359 "data/maps/MtMoon_Square/scripts.pory"
 	delay_8
 	step_end
 
-# 355 "data/maps/MtMoon_Square/scripts.pory"
+# 360 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_ClefairyDance:
-# 355 "data/maps/MtMoon_Square/scripts.pory"
+# 360 "data/maps/MtMoon_Square/scripts.pory"
 	jump_in_place_left
-# 355 "data/maps/MtMoon_Square/scripts.pory"
+# 360 "data/maps/MtMoon_Square/scripts.pory"
 	jump_in_place_right
-# 355 "data/maps/MtMoon_Square/scripts.pory"
+# 360 "data/maps/MtMoon_Square/scripts.pory"
 	jump_in_place_down
-# 355 "data/maps/MtMoon_Square/scripts.pory"
+# 360 "data/maps/MtMoon_Square/scripts.pory"
 	delay_8
 	step_end
 
-# 356 "data/maps/MtMoon_Square/scripts.pory"
+# 361 "data/maps/MtMoon_Square/scripts.pory"
 MtMoon_Square_Movement_ClefairyAside:
-# 356 "data/maps/MtMoon_Square/scripts.pory"
+# 361 "data/maps/MtMoon_Square/scripts.pory"
 	walk_left
-# 356 "data/maps/MtMoon_Square/scripts.pory"
+# 361 "data/maps/MtMoon_Square/scripts.pory"
 	face_right
 	step_end
 
@@ -893,7 +901,7 @@ MtMoon_Square_EventScript_WishesCameTrue_Text_3:
 	.string "JIRACHI wants to go with you!$"
 
 MtMoon_Square_EventScript_ClefairyLeft_Text_0:
-# 248 "data/maps/MtMoon_Square/scripts.pory"
+# 250 "data/maps/MtMoon_Square/scripts.pory"
 	.string "“Someone has made a wish!\p"
 	.string "A girl named MOLLY has lost her\n"
 	.string "parents. She waits for them in the\l"
@@ -903,7 +911,7 @@ MtMoon_Square_EventScript_ClefairyLeft_Text_0:
 	.string "UNOWN!”$"
 
 MtMoon_Square_EventScript_ClefairyRight_Text_0:
-# 273 "data/maps/MtMoon_Square/scripts.pory"
+# 277 "data/maps/MtMoon_Square/scripts.pory"
 	.string "“Someone has made a wish!\p"
 	.string "A boy named TORY, in the gatehouse\n"
 	.string "of CELADON PARK, is afraid of\l"
@@ -912,47 +920,47 @@ MtMoon_Square_EventScript_ClefairyRight_Text_0:
 	.string "his courage!”$"
 
 MtMoon_Square_EventScript_ClefairyBottom_Text_0:
-# 288 "data/maps/MtMoon_Square/scripts.pory"
+# 292 "data/maps/MtMoon_Square/scripts.pory"
 	.string "“testing”$"
 
 MtMoon_Square_EventScript_ClefairyNote_Text_0:
-# 296 "data/maps/MtMoon_Square/scripts.pory"
+# 300 "data/maps/MtMoon_Square/scripts.pory"
 	.string "CLEFAIRY: Pippi!$"
 
 MtMoon_Square_EventScript_ClefairyNote_Text_1:
-# 299 "data/maps/MtMoon_Square/scripts.pory"
+# 303 "data/maps/MtMoon_Square/scripts.pory"
 	.string "CLEFAIRY handed you a note.$"
 
 MtMoon_Square_EventScript_WishesToGo_Text_0:
-# 318 "data/maps/MtMoon_Square/scripts.pory"
+# 322 "data/maps/MtMoon_Square/scripts.pory"
 	.string "There is one wish to go!$"
 
 MtMoon_Square_EventScript_WishesToGo_Text_1:
-# 319 "data/maps/MtMoon_Square/scripts.pory"
+# 323 "data/maps/MtMoon_Square/scripts.pory"
 	.string "There are two wishes to go!$"
 
 MtMoon_Square_Text_ReceivedJirachi::
 # 226 "data/maps/MtMoon_Square/scripts.pory"
 	.string "{PLAYER} received JIRACHI!$"
 
+MtMoon_Square_Text_StarOnNote::
+# 328 "data/maps/MtMoon_Square/scripts.pory"
+	.string "A little star is drawn on the note.$"
+
 MtMoon_Square_Text_MollyWishGranted::
-# 324 "data/maps/MtMoon_Square/scripts.pory"
-	.string "A little star is drawn on the\n"
-	.string "note.\p"
+# 329 "data/maps/MtMoon_Square/scripts.pory"
 	.string "MOLLY's wish has come true!$"
 
 MtMoon_Square_Text_ToryWishGranted::
-# 325 "data/maps/MtMoon_Square/scripts.pory"
-	.string "A little star is drawn on the\n"
-	.string "note.\p"
+# 330 "data/maps/MtMoon_Square/scripts.pory"
 	.string "TORY's wish has come true!$"
 
 MtMoon_Square_Text_WishGranted::
-# 326 "data/maps/MtMoon_Square/scripts.pory"
+# 331 "data/maps/MtMoon_Square/scripts.pory"
 	.string "“testing”\p"
 	.string "A little star is drawn on the note.\n"
 	.string "This wish has come true!$"
 
 MtMoon_Square_Text_HappyClefairy::
-# 327 "data/maps/MtMoon_Square/scripts.pory"
+# 332 "data/maps/MtMoon_Square/scripts.pory"
 	.string "CLEFAIRY looks very happy.$"

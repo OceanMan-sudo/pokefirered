@@ -532,4 +532,5 @@ gSpecials::
 	def_special DoFireballAtWall
 	def_special CheckMonsForTory
 	def_special GiveMonsToTory
+	def_special SpawnBallPuffAtObject
 gSpecialsEnd::

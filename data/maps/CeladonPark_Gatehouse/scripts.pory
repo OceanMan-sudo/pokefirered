@@ -86,10 +86,14 @@ script CeladonPark_Gatehouse_EventScript_ToryScene {
     clearflag(FLAG_TEMP_3)
     playse(SE_BALL_OPEN)
     addobject(LOCALID_GATE_PLUSLE)
+    setvar(VAR_0x8004, LOCALID_GATE_PLUSLE)
+    special(SpawnBallPuffAtObject)
     playmoncry(SPECIES_PLUSLE, CRY_MODE_NORMAL)
     waitmoncry
     playse(SE_BALL_OPEN)
     addobject(LOCALID_GATE_MINUN)
+    setvar(VAR_0x8004, LOCALID_GATE_MINUN)
+    special(SpawnBallPuffAtObject)
     playmoncry(SPECIES_MINUN, CRY_MODE_NORMAL)
     waitmoncry
     applymovement(LOCALID_GATE_TORY, Common_Movement_WalkInPlaceFasterLeft)

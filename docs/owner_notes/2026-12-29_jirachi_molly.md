@@ -2,6 +2,11 @@
 
 **State:** built and tested by the owner in DILFORD CHAMBER (29 December 2026, "everything functions and the event is awesome"), then moved to **LIPTOO CHAMBER** the same day for more room; tested there too ("works like a charm"). **Finished.** His last change: on return visits her mother says the UNOWN never meant to hurt anybody and everyone is safe now. The whole quest: [JIRACHI](2026-12-29_jirachi.md).
 
+## Touches after TORY's quest (owner, 30 December, to test)
+- **Her father is a SCIENTIST now** (`OBJ_EVENT_GFX_SCIENTIST`): the TRAINER TOWER owner has no walking frames, so he slid. The gray-haired copy (`OBJ_EVENT_GFX_RUINS_RESEARCHER`, 210) is unused; keep it, or the sprites after it would be renumbered.
+- **ENTEI gets a little puff** when it comes out and goes in; at its first appearance the fire follows 20 frames later.
+- **The CLEFAIRY's chime** plays on "MOLLY's wish has come true!", not on the star. TORY's too.
+
 ## Moved to LIPTOO CHAMBER (29 December, owner's idea after his test)
 - Against DILFORD's back wall everything was squeezed together, and that island belongs to BRUNO and BRAWLY. DILFORD is its original empty room again.
 - **The owner cleared the middle himself in Porymap** and kept the ruins around it, with a wide gap at the back (x 10-12): use his room as it is. The ruins were only decoration; the blasts need only go toward the back (owner).
