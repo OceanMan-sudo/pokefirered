@@ -12,7 +12,7 @@
 - **The dialogue below is the owner's own** (30 December). Don't change it without his OK. (With the three small edits he approved: "best friend", "I was furious!", and no second "Zee!" from DROWZEE.)
 
 ## As built (30 December; [picture](2026-12-30_clive_quest.png))
-- **CLIVE** (sprite `UNUSED_MALE_RECEPTIONIST`, used by nobody else; Claude's choice, the owner only asked that he not look old) at (9, 3) on POKeMON TOWER 2F, facing the headstone at (9, 2). 1F has no headstones. Script: `PokemonTower_2F/scripts.pory`.
+- **CLIVE** (sprite `MAN`, owner's choice; `UNUSED_MALE_RECEPTIONIST` is only for the Battle Houses) at (9, 3) on POKeMON TOWER 2F, facing the headstone at (9, 2). 1F has no headstones. Script: `PokemonTower_2F/scripts.pory`.
 - **Before the wishes open** (`VAR_JIRACHI_QUEST` under 2) only his first part, DROWZEE or not. From 2 on, the line about DROWZEE too. With DROWZEE in the party (Eggs don't count, nor does HYPNO) the scene follows; the player keeps DROWZEE.
 - **Claude's staging, for the owner to judge:** the music fades out for the scene and comes back at the end; CLIVE faces the headstone while he remembers and for his last line; DROWZEE goes back into its ball after the thanks; a star twinkles above the headstone with a small chime. The fanfare is the CLEFAIRY's, as with the other wishes.
 - **CLEFAIRY's note** (bottom; owner's OK): "Someone has made a wish! / A man named CLIVE is grieving at a headstone in the POKeMON TOWER. / Fulfill the wish, and help make CLIVE's pain a little easier to bear!" Then star, "CLIVE's wish has come true!", count.

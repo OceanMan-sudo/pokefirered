@@ -73,7 +73,7 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_UNUSED_MALE_RECEPTIONIST",
+      "graphics_id": "OBJ_EVENT_GFX_MAN",
       "x": 9,
       "y": 3,
       "elevation": 3,
