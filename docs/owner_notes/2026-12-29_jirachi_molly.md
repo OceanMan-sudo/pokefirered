@@ -1,24 +1,28 @@
 # MOLLY's wish (JIRACHI quest)
 
-**State:** not started; to be planned in a new chat (owner, 29 December 2026). Start from the draft below: he hasn't answered it yet. Settle the story, then the dialogue, and build only once he approves. The whole quest: [JIRACHI](2026-12-29_jirachi.md).
+**State:** the owner gave his version of the quest (29 December 2026, second round, below). Claude's plan and dialogue draft were sent the same day and wait for his answer. **Nothing is built.** The whole quest: [JIRACHI](2026-12-29_jirachi.md).
 
 ## The owner's idea (29 December)
 - The CLEFAIRY's note: "A girl in the TANOBY RUINS wishes to be reunited with her father. Help free MOLLY's father from the power of the UNOWN!"
 - With ENTEI in the party, ENTEI comes out, shoots fire at the ruin's walls, and frees her father. No UNOWN sprites: the fire at the walls stands for the fight.
 - The wish is then marked on the CLEFAIRY's note.
 
-## Claude's draft (sent 29 December, waiting for his answer)
-1. MOLLY stands alone outside one of the chambers. Her papa went in to study the UNOWN and never came out.
-2. Inside, the chamber looks empty, but someone can be heard behind the back wall. Without ENTEI, that is as far as it goes.
-3. Her hint: she keeps dreaming of a big, warm POKeMON that breathes fire, and it feels like her papa.
-4. With ENTEI in the party she follows the player in. ENTEI leaps out, roars and blasts the wall; the room shakes and flashes until the wall gives way.
-5. Her father stumbles out, dazed, and MOLLY runs to him. ENTEI looks at the two for a moment, then returns to the player.
-6. The CLEFAIRY's note gets its star.
+## The owner's version (29 December, second round; replaces Claude's first draft)
+- MOLLY is **inside** the most open chamber (Claude's choice of room). She is distressed: the UNOWN took her father. She mentions the drawings of a big red POKeMON in his research books and wishes it were here to save him.
+- With ENTEI in the party she notices it and asks for help. **No refusing.** ENTEI comes out, dramatic music, it blasts here and there while MOLLY cheers, ENTEI's and the UNOWN's cries going back and forth with each blast; the last one hits the top wall. The white flash lingers until her father is there, disoriented.
+- MOLLY is grateful: her wish came true. Leave and return: her father is himself again and thanks the player for freeing him from the spell of the UNOWN; MOLLY thanks the player too.
+- With ENTEI in the party, it can come out and MOLLY pets it, **every time**, not once.
+- The CLEFAIRY then notes the finished wish with a celebratory chime and says how many wishes are left.
+- Sprites: the little girl; for her father whichever existing sprite is closest. The canyon's stone puzzle must not break any of it. Claude drafts the dialogue, he reviews it.
 
-## Open questions
-- What he would change in the draft; which chamber; sprites for MOLLY and her father (does he have some, or the little girl and a SCIENTIST for now?).
-- Which of the three CLEFAIRY holds this wish.
-- What happens if ENTEI was released: nothing may become impossible (his rule for the CELEBI event).
+## Claude's plan (sent 29 December, waiting for his answer)
+- **Room:** DILFORD CHAMBER. All seven are the same size with inner walls; this one has a straight aisle (x 11) from the door (11, 15) to the back wall, and the scene plays on the open strip in front of it (rows 2-3).
+- **Stone puzzle (checked in the files):** it only sets `FLAG_SYS_UNLOCKED_TANOBY_RUINS`, which lifts the chambers' dim light and lets wild UNOWN appear. It removes nothing. Test the scene before and after it.
+- **Dead end found:** a caught ENTEI (`VAR_ENTEI` 3) never comes back, so releasing it would block this wish and JIRACHI. Proposed: until the wish is granted, ENTEI returns to the crater after a Hall of Fame if the player no longer owns one.
+- **State:** hidden until `VAR_JIRACHI_QUEST` is 2; the wish's flag is the "done" state; a FLAG_TEMP keeps her father dazed until the player leaves.
+- **New code:** a fireball that flies from ENTEI to a spot on the wall (`DoFireBurst` only makes a ring around an object).
+- **Palettes:** ENTEI special slot, little girl pink, SCIENTIST white: no clash.
+- **Suggested, open:** the left CLEFAIRY; SCIENTIST for her father; whether her mother is mentioned (in the movie she comes home at the end).
 
 ## Useful pieces
 - **Finishing the wish:** set `FLAG_JIRACHI_WISH_LEFT`, `_RIGHT` or `_BOTTOM`; put the note's text in `data/maps/MtMoon_Square/scripts.pory`. The quest should count only once `VAR_JIRACHI_QUEST` is 2 (the notes are out).
