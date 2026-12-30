@@ -1,0 +1,19 @@
+# The lonely kid's wish (JIRACHI quest, second wish)
+
+**State:** not started; to be planned in a new chat (owner, 29 December 2026). Settle the story, then the dialogue, and build only once he approves. The whole quest: [JIRACHI](2026-12-29_jirachi.md). The model to follow: [MOLLY](2026-12-29_jirachi_molly.md), finished and tested.
+
+## The owner's idea
+- A lonely kid somewhere wishes he had friends; you give him a PLUSLE and a MINUN. (Not based on TORY by name; the owner didn't know him.)
+- Every CLEFAIRY's note starts "Someone has made a wish!", says who and where, and asks the player to fulfill the wish.
+
+## Open questions (Claude's, sent 29 December, not answered yet)
+1. Where is he? Claude's thought: near other kids who play without him, in a town the player already passes through.
+2. How does the player get PLUSLE and MINUN: catch and bring them, or a quest that leads to a pair needing a home (Claude's favourite)?
+3. Afterwards: he could be out playing with both on every visit, like MOLLY and ENTEI.
+4. Which CLEFAIRY: right or bottom (the left one is MOLLY's).
+
+## Useful pieces
+- **Finishing the wish:** set `FLAG_JIRACHI_WISH_RIGHT` or `_BOTTOM`. The note, the chime (first time only) and the count: copy `ClefairyLeft` and use `WishesToGo` in `data/maps/MtMoon_Square/scripts.pory`. The chime needs its own flag, as `FLAG_JIRACHI_TOLD_WISH_LEFT` does.
+- The quest should count only once `VAR_JIRACHI_QUEST` is 2. Next free: flag 0x20C, variable 0x40BE, sprite 211 (check [FLAGS.md](../../FLAGS.md) and the files first).
+- PLUSLE and MINUN need overworld sprites if they aren't in yet, with a row each in `sOverworldMonSpecies`. Never use `fadeoutbgm` in a scene.
+- Give it a debug menu entry like MOLLY'S WISH (BATTLE, LEGENDARY).
