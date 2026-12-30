@@ -22,7 +22,15 @@
 - **State:** hidden until `VAR_JIRACHI_QUEST` is 2; the wish's flag is the "done" state; a FLAG_TEMP keeps her father dazed until the player leaves.
 - **New code:** a fireball that flies from ENTEI to a spot on the wall (`DoFireBurst` only makes a ring around an object).
 - **Palettes:** ENTEI special slot, little girl pink, SCIENTIST white: no clash.
-- **Suggested, open:** the left CLEFAIRY; SCIENTIST for her father; whether her mother is mentioned (in the movie she comes home at the end).
+- **Third round, see below:** the CLEFAIRY, the father and the mother are settled.
+
+## Decided (owner, 29 December, third round)
+- **Left CLEFAIRY** holds this wish (`FLAG_JIRACHI_WISH_LEFT`).
+- **Every note starts the same way**, saying that someone has made a wish. This one: a girl named MOLLY has lost her parents; go to the TANOBY RUINS; fulfill the wish and save MOLLY's family from the spell of the UNOWN.
+- **Her mother comes back too** and calls for MOLLY. A fitting woman sprite.
+- **Father:** the TRAINER TOWER owner's sprite, hair white or gray if that causes no trouble. It needs its own copy (next sprite number, 210), so the tower's owner keeps his dark hair; same white palette, no new colours.
+- Claude suggests (waiting for his answer): gray hair and WOMAN_2 for the mother ([picture](molly_family_sprites.png)). Both use the white palette, so nothing clashes with MOLLY (pink) or ENTEI (special slot).
+- Note and dialogue drafts, with both parents missing, were sent in chat. Still nothing built.
 
 ## Useful pieces
 - **Finishing the wish:** set `FLAG_JIRACHI_WISH_LEFT`, `_RIGHT` or `_BOTTOM`; put the note's text in `data/maps/MtMoon_Square/scripts.pory`. The quest should count only once `VAR_JIRACHI_QUEST` is 2 (the notes are out).
