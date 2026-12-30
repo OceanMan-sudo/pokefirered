@@ -58,13 +58,14 @@ Limits: 274 free tiles, palettes 10 to 12. The arcs in front of the houses (row 
 **The owner's next stop (30 December).** Claude's plan, not answered yet:
 1. **Wild POKeMON** (one table for all the grass). Levels about 19-24, like Routes 7, 8 and 16, which open at the same time; Generation 1 and 2 only. In no wild table: BUTTERFREE, BEEDRILL. In one place only: SUNKERN (Pewter), LEDYBA and SPINARAK (VIRIDIAN FOREST), STANTLER (Route 13). **Start the next chat here.** The blank table shown to him (30 December), species still to choose:
    20% 18-20 / 20% 18-20 / 10% 19-21 / 10% 19-21 / 10% 20-22 / 10% 20-22 / 5% 21-23 / 5% 21-23 / 4% 22-24 / 4% 22-24 / 1% 24 / 1% 24.
-   **Asked, not answered:** does he fill it in, or does Claude draft one for him to edit? Does the bug-catching contest interest him (then the table leans towards Bug types)?
+   **Asked, not answered:** does he fill it in, or does Claude draft one for him to edit? The bug-catching contest is in, so this table need not lean towards Bug types.
 2. **People, trainers, a few more items,** and his review of the draft texts (attendant, old man, signs, BEAUTY).
 3. **Gym leader rematches** in one cottage. TORY no longer needs the other one, so its use is open.
-4. **Idea: a bug-catching contest,** as in the National Park: **the owner said yes (30 December)**, [plan below](#bug-catching-contest-approved-30-december-plan-with-the-owner-nothing-built); prizes and table wait for his OK.
+4. **Idea: a bug-catching contest,** as in the National Park: **built 30 December, to test** ([notes](2026-12-30_bug_contest.md)).
 5. Heart & Soul's `mus_hg_national_park.mid` (offered earlier, not answered; Celadon's song plays now).
 
-## Bug-catching contest: approved 30 December, plan with the owner, nothing built
+## Bug-catching contest: assessed and approved 30 December
+**Built the same day: [its own page](2026-12-30_bug_contest.md) has the final rules, table and prizes. What follows is the assessment before that.**
 **Owner (30 December):** the park opens after Lavender, about a third of the way in, so scale it for that. Talk to the receptionist by day to enter a copy of the park with no people, closed houses and its own encounters. Not set on it: only if it is easy work. Asked for Johto's scoring and whether Heart & Soul's can be used.
 
 **Verdict: medium, low risk**, roughly the size of the Cycling Road time trial. Read, not built or tested:

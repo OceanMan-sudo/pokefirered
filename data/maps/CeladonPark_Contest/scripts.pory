@@ -1,0 +1,27 @@
+# CELADON PARK during the bug-catching contest (30 December 2026): the park's own layout, so tile edits show in both, but
+# nobody is here and the doors are shut. The wild POKeMON are in src/bug_contest.c. Notes: docs/owner_notes/2026-12-30_bug_contest.md
+mapscripts CeladonPark_Contest_MapScripts {
+    MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE [
+        VAR_BUG_CONTEST_STATE, 1 {
+            turnobject(OBJ_EVENT_ID_PLAYER, DIR_NORTH)
+        }
+    ]
+}
+
+# In front of the gatehouse's door
+script CeladonPark_Contest_EventScript_Exit {
+    lockall
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox(format("Going back inside ends the contest.\pDo you want to stop here?", 200), MSGBOX_YESNO)
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    if (var(VAR_RESULT) == YES) {
+        goto(BugContest_EventScript_End)
+    }
+    closemessage
+    applymovement(OBJ_EVENT_ID_PLAYER, CeladonPark_Contest_Movement_StepBack)
+    waitmovement(0)
+    releaseall
+    end
+}
+
+movement CeladonPark_Contest_Movement_StepBack { walk_up }

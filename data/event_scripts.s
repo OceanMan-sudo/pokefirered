@@ -1502,6 +1502,8 @@ Text_TestMsg::
 	.include "data/maps/MtMoon_Square_Shop/scripts.inc"
 	.include "data/maps/CeladonPark/scripts.inc"
 	.include "data/maps/CeladonPark_Gatehouse/scripts.inc"
+	.include "data/maps/CeladonPark_Contest/scripts.inc"
+	.include "data/scripts/bug_contest.inc"
 	.include "data/maps/CeladonPark_GreenCottage/scripts.inc"
 	.include "data/maps/CeladonPark_RoseCottage/scripts.inc"
 	.include "data/maps/CinnabarIsland_LegendsHouse/scripts.inc"

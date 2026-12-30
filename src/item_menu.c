@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bug_contest.h"
 #include "gflib.h"
 #include "bag.h"
 #include "battle_controllers.h"
@@ -2244,6 +2245,8 @@ static bool8 UseRegisteredItem(u16 *slot)
 {
     u8 taskId;
     if (InUnionRoom() == TRUE)
+        return FALSE;
+    if (IsBugContestRunning() && *slot != ITEM_BICYCLE) // no Bag in the contest (PORTABLE PC, TEACHY TV, DEXNAV…)
         return FALSE;
     DismissMapNamePopup();
     ChangeBgY(0, 0, 0);

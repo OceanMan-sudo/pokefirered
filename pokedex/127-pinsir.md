@@ -32,6 +32,8 @@ Does not evolve.
 | Route 15 | Grass | 30–34 | 10% |
 | Safari Zone Center | Grass | 35 | 5% |
 
+- Celadon Park's bug-catching contest, levels 22–24, 5%
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

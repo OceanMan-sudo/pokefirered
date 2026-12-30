@@ -123,6 +123,16 @@ SONGS = {
         ([3], GLOCK, 58, 70, {}),
         ([4], GLOCK, 34, 44, {}),
     ]),
+    # From Heart & Soul's files
+    'mus_hg_bug_catching_contest': ('HGSS_Bug_Catching_Contest.mid', [
+        ([0], FLUTE, 88, 70, {}),
+        ([1], NYLON, 80, 56, {}),
+        ([2], FINGER_BASS, 92, 64, {}),
+        ([3], PIZZ, 66, 36, {}),
+        ([4], XYLO, 60, 84, {}),
+        ([8], GLOCK, 30, 30, {}),
+        ('KIT', {5: {38: KICK, 48: STICK}, 6: {47: 47, 57: CRASH}}, 70, 64),
+    ]),
 }
 
 # Songs in the game. A new one also needs a line in

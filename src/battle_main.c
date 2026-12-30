@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bug_contest.h"
 #include "gflib.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -4059,7 +4060,7 @@ static void HandleEndTurn_BattleLost(void)
         {
             gBattleCommunication[MULTISTRING_CHOOSER] = 0;
         }
-        gBattlescriptCurrInstr = BattleScript_LocalBattleLost;
+        gBattlescriptCurrInstr = IsBugContestRunning() ? BattleScript_BugContestLost : BattleScript_LocalBattleLost;
     }
     gBattleMainFunc = HandleEndTurn_FinishBattle;
 }

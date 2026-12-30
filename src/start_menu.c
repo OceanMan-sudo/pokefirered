@@ -1,4 +1,6 @@
 #include "global.h"
+#include "bug_contest.h"
+#include "data.h"
 #include "gflib.h"
 #include "scanline_effect.h"
 #include "overworld.h"
@@ -75,6 +77,7 @@ static void SetUpStartMenu_Link(void);
 static void SetUpStartMenu_UnionRoom(void);
 static void SetUpStartMenu_SafariZone(void);
 static void SetUpStartMenu_NormalField(void);
+static void SetUpStartMenu_BugContest(void);
 static bool8 StartCB_HandleInput(void);
 static void StartMenu_FadeScreenIfLeavingOverworld(void);
 static bool8 StartMenuPokedexSanityCheck(void);
@@ -200,6 +203,8 @@ static void SetUpStartMenu(void)
         SetUpStartMenu_UnionRoom();
     else if (GetSafariZoneFlag() == TRUE)
         SetUpStartMenu_SafariZone();
+    else if (IsBugContestRunning())
+        SetUpStartMenu_BugContest();
     else
         SetUpStartMenu_NormalField();
 }
@@ -233,6 +238,17 @@ static void SetUpStartMenu_SafariZone(void)
     AppendToStartMenuItems(STARTMENU_EXIT);
 }
 
+// No Bag and no saving
+static void SetUpStartMenu_BugContest(void)
+{
+    AppendToStartMenuItems(STARTMENU_RETIRE);
+    AppendToStartMenuItems(STARTMENU_POKEDEX);
+    AppendToStartMenuItems(STARTMENU_POKEMON);
+    AppendToStartMenuItems(STARTMENU_PLAYER);
+    AppendToStartMenuItems(STARTMENU_OPTION);
+    AppendToStartMenuItems(STARTMENU_EXIT);
+}
+
 static void SetUpStartMenu_Link(void)
 {
     AppendToStartMenuItems(STARTMENU_POKEMON);
@@ -251,6 +267,9 @@ static void SetUpStartMenu_UnionRoom(void)
     AppendToStartMenuItems(STARTMENU_EXIT);
 }
 
+static const u8 sText_ContestStats[] = _("BALLS {STR_VAR_3}\n{STR_VAR_1}");
+static const u8 sText_NoContestMon[] = _("No bug yet");
+
 static void DrawSafariZoneStatsWindow(void)
 {
     sSafariZoneStatsWindowId = AddWindow(&sSafariZoneStatsWindowTemplate);
@@ -259,14 +278,25 @@ static void DrawSafariZoneStatsWindow(void)
     ConvertIntToDecimalStringN(gStringVar1, gSafariZoneStepCounter, STR_CONV_MODE_RIGHT_ALIGN, 3);
     ConvertIntToDecimalStringN(gStringVar2, 600, STR_CONV_MODE_RIGHT_ALIGN, 3);
     ConvertIntToDecimalStringN(gStringVar3, gNumSafariBalls, STR_CONV_MODE_RIGHT_ALIGN, 2);
-    StringExpandPlaceholders(gStringVar4, gText_MenuSafariStats);
+    if (IsBugContestRunning())
+    {
+        const struct Pokemon *kept = BugContest_GetKeptMon();
+
+        if (kept != NULL)
+            StringCopy(gStringVar1, gSpeciesNames[GetMonData((struct Pokemon *)kept, MON_DATA_SPECIES)]);
+        else
+            StringCopy(gStringVar1, sText_NoContestMon);
+        StringExpandPlaceholders(gStringVar4, sText_ContestStats);
+    }
+    else
+        StringExpandPlaceholders(gStringVar4, gText_MenuSafariStats);
     AddTextPrinterParameterized(sSafariZoneStatsWindowId, FONT_NORMAL, gStringVar4, 4, 3, 0xFF, NULL);
     CopyWindowToVram(sSafariZoneStatsWindowId, COPYWIN_GFX);
 }
 
 static void DestroySafariZoneStatsWindow(void)
 {
-    if (GetSafariZoneFlag())
+    if (GetSafariZoneFlag() || IsBugContestRunning())
     {
         ClearStdWindowAndFrameToTransparent(sSafariZoneStatsWindowId, FALSE);
         CopyWindowToVram(sSafariZoneStatsWindowId, COPYWIN_GFX);
@@ -316,7 +346,7 @@ static s8 DoDrawStartMenu(void)
         sDrawStartMenuState[0]++;
         break;
     case 3:
-        if (GetSafariZoneFlag())
+        if (GetSafariZoneFlag() || IsBugContestRunning())
             DrawSafariZoneStatsWindow();
         sDrawStartMenuState[0]++;
         break;
@@ -547,7 +577,10 @@ static bool8 StartMenuSafariZoneRetireCallback(void)
     DestroySafariZoneStatsWindow();
     DestroyHelpMessageWindow_();
     CloseStartMenu();
-    SafariZoneRetirePrompt();
+    if (IsBugContestRunning())
+        BugContest_RetirePrompt();
+    else
+        SafariZoneRetirePrompt();
     return TRUE;
 }
 

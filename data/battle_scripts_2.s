@@ -102,6 +102,25 @@ BattleScript_CaughtPokemonDone::
 	setbyte gBattleOutcome, B_OUTCOME_CAUGHT
 	finishturn
 
+@ Bug-catching contest: no nickname and nothing given yet; the field script asks which bug to keep (src/bug_contest.c)
+BattleScript_BugContestCatch::
+	incrementgamestat GAME_STAT_POKEMON_CAPTURES
+	printstring STRINGID_GOTCHAPKMNCAUGHT
+	setbyte sGIVEEXP_STATE, 0
+	getexp BS_TARGET
+	trysetcaughtmondexflags BattleScript_CaughtPokemonDone
+	printstring STRINGID_PKMNDATAADDEDTODEX
+	waitstate
+	setbyte gBattleCommunication, 0
+	displaydexinfo
+	goto BattleScript_CaughtPokemonDone
+
+@ and losing costs no money
+BattleScript_BugContestLost::
+	printstring STRINGID_PLAYERWHITEOUT
+	waitmessage B_WAIT_TIME_LONG
+	end2
+
 BattleScript_OldMan_Pokedude_CaughtMessage::
 	printstring STRINGID_GOTCHAPKMNCAUGHT2
 	setbyte gBattleOutcome, B_OUTCOME_CAUGHT

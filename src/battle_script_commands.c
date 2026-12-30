@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bug_contest.h"
 #include "gflib.h"
 #include "item.h"
 #include "level_cap.h"
@@ -9864,7 +9865,7 @@ static void Cmd_handleballthrow(void)
         u32 odds;
         u8 catchRate;
 
-        if (gLastUsedItem == ITEM_SAFARI_BALL)
+        if (gLastUsedItem == ITEM_SAFARI_BALL && !IsBugContestRunning())
             catchRate = gBattleStruct->safariCatchFactor * 1275 / 100;
         else
             catchRate = gSpeciesInfo[gBattleMons[gBattlerTarget].species].catchRate;
@@ -9956,7 +9957,7 @@ static void Cmd_handleballthrow(void)
         {
             BtlController_EmitBallThrowAnim(BUFFER_A, BALL_3_SHAKES_SUCCESS);
             MarkBattlerForControllerExec(gActiveBattler);
-            gBattlescriptCurrInstr = BattleScript_SuccessBallThrow;
+            gBattlescriptCurrInstr = IsBugContestRunning() ? BattleScript_BugContestCatch : BattleScript_SuccessBallThrow;
             gCaughtWildMonBattler = gBattlerTarget + 1;
             { u16 storedBall = BALL_ITEM_TO_STORED(gLastUsedItem); SetMonData(&gEnemyParty[gBattlerPartyIndexes[gBattlerTarget]], MON_DATA_POKEBALL, &storedBall); }
 
@@ -9982,7 +9983,7 @@ static void Cmd_handleballthrow(void)
 
             if (shakes == BALL_3_SHAKES_SUCCESS) // mon caught, copy of the code above
             {
-                gBattlescriptCurrInstr = BattleScript_SuccessBallThrow;
+                gBattlescriptCurrInstr = IsBugContestRunning() ? BattleScript_BugContestCatch : BattleScript_SuccessBallThrow;
             gCaughtWildMonBattler = gBattlerTarget + 1;
                 { u16 storedBall = BALL_ITEM_TO_STORED(gLastUsedItem); SetMonData(&gEnemyParty[gBattlerPartyIndexes[gBattlerTarget]], MON_DATA_POKEBALL, &storedBall); }
 

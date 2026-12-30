@@ -379,6 +379,7 @@
 #define MUS_DP_ETERNA_FOREST      369 // SERENE WOODS and CRYSTALMERE (owner's pick)
 #define MUS_HG_BURNED_TOWER       370 // SEASIDE CAVERN and CINNABAR VOLCANO (owner's pick)
 #define MUS_HG_MT_MOON_SQUARE     371 // MT. MOON SQUARE
+#define MUS_HG_BUG_CATCHING_CONTEST 372 // CELADON PARK bug-catching contest
 
 #define MUS_NONE                    0xFFFF
 

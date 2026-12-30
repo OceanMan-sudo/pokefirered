@@ -25,6 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
+- Gift: Mt. Moon Square, level 5
 - Gift: Mt. Moon Square, level 5 (at night, once the wishes of the three CLEFAIRY have come true)
 
 ## Level-up moves

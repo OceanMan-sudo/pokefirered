@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bug_contest.h"
 #include "time_trial.h"
 #include "gflib.h"
 #include "help_message.h"
@@ -380,6 +381,7 @@ void InitStandardTextBoxWindows(void)
     InitWindows(sStandardTextBox_WindowTemplates);
     sStartMenuWindowId = 0xFF;
     MapNamePopupWindowIdSetDummy();
+    BugContest_ResetHud();
     TimeTrial_ResetHud(); // the time trial's timer box went with the old windows
 }
 

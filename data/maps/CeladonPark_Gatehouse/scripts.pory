@@ -14,6 +14,14 @@ mapscripts CeladonPark_Gatehouse_MapScripts {
             clearflag(FLAG_TEMP_2)
         }
     }
+    MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE [
+        VAR_BUG_CONTEST_STATE, 2 {
+            turnobject(OBJ_EVENT_ID_PLAYER, DIR_EAST)
+        }
+    ]
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_BUG_CONTEST_STATE, 2: CeladonPark_Gatehouse_EventScript_Judging
+    ]
 }
 
 script CeladonPark_Gatehouse_EventScript_Tory {
@@ -214,12 +222,155 @@ movement CeladonPark_Gatehouse_Movement_PlusleLeaves { walk_fast_left * 3 walk_f
 movement CeladonPark_Gatehouse_Movement_MinunLeaves { delay_16 walk_fast_left * 4 walk_fast_up * 9 }
 movement CeladonPark_Gatehouse_Movement_ToryLeaves { delay_16 delay_16 delay_8 walk_fast_left * 4 walk_fast_up * 8 }
 
+# The bug-catching contest (owner, 30 December 2026): once per daytime. Rules in src/bug_contest.c, the contest's other scripts
+# in data/scripts/bug_contest.pory. Texts are Claude's drafts.
 script CeladonPark_Gatehouse_EventScript_Attendant {
+    goto_if_questlog(EventScript_ReleaseEnd)
     lock
     faceplayer
-    msgbox(format("Welcome to CELADON PARK! We're open day and night, so please take your time.", 200))
+    specialvar(VAR_RESULT, BugContest_GetEntryBlocker)
+    if (var(VAR_RESULT) == 1) {
+        msgbox(format("Welcome to CELADON PARK! We're open day and night, so please take your time.\pOur BUG-CATCHING CONTEST is held once a day, while the sun is up.", 200))
+        release
+        end
+    }
+    if (var(VAR_RESULT) == 2) {
+        msgbox(format("Thank you for taking part in today's BUG-CATCHING CONTEST!\pPlease come back tomorrow for the next one.", 200))
+        release
+        end
+    }
+    msgbox(format("Welcome to CELADON PARK's BUG-CATCHING CONTEST!\pYou get one POKéMON, 20 SAFARI BALLS and 10 minutes.\pCatch the best BUG POKéMON you can find!\pThe healthier it is, the better it scores.", 200))
+    msgbox("Would you like to enter?", MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        goto(CeladonPark_Gatehouse_EventScript_ContestNo)
+    }
+    specialvar(VAR_RESULT, BugContest_GetEntryBlocker)
+    if (var(VAR_RESULT) == 3) {
+        msgbox(format("Oh dear… Your party and your PC BOXES are full.\pPlease make room for the POKéMON you catch, then come back.", 200))
+        release
+        end
+    }
+    if (var(VAR_RESULT) == 4) {
+        msgbox(format("Oh dear… Your BAG is full.\pPlease make room for a prize, then come back.", 200))
+        release
+        end
+    }
+    goto(CeladonPark_Gatehouse_EventScript_ContestChooseMon)
+}
+
+script CeladonPark_Gatehouse_EventScript_ContestChooseMon {
+    msgbox(format("Which POKéMON will you take with you?", 200))
+    special(ChoosePartyMon)
+    waitstate
+    if (var(VAR_0x8004) >= PARTY_SIZE) {
+        goto(CeladonPark_Gatehouse_EventScript_ContestNo)
+    }
+    specialvar(VAR_RESULT, BugContest_CheckChosenMon)
+    if (var(VAR_RESULT) == 1) {
+        msgbox(format("An EGG can't catch any bugs, I'm afraid.", 200))
+        goto(CeladonPark_Gatehouse_EventScript_ContestChooseMon)
+    }
+    if (var(VAR_RESULT) == 2) {
+        msgbox("{STR_VAR_1} has fainted. It should\nrest first.")
+        goto(CeladonPark_Gatehouse_EventScript_ContestChooseMon)
+    }
+    msgbox(format("We'll look after your other POKéMON and your BAG until you're back.\pHere are your 20 SAFARI BALLS.\pReady? Good luck!", 200))
+    closemessage
+    special(QuestLog_CutRecording)
+    special(BugContest_Start)
+    playse(SE_EXIT)
+    warp(MAP_CELADON_PARK_CONTEST, 12, 48)
+    waitstate
+    end
+}
+
+script CeladonPark_Gatehouse_EventScript_ContestNo {
+    msgbox(format("All right. Enjoy the park!", 200))
     release
     end
+}
+
+# After the contest: the player stands at the counter
+script CeladonPark_Gatehouse_EventScript_Judging {
+    lockall
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Welcome back! Your POKéMON are all here and well.\pNow, the results of today's BUG-CATCHING CONTEST!", 200))
+    special(BugContest_Judge)
+    copyvar(VAR_TEMP_1, VAR_RESULT)
+    setvar(VAR_0x8004, 3)
+    special(BugContest_BufferPlace)
+    msgbox("In third place, with {STR_VAR_3} points…\p"
+        "{STR_VAR_1} with\n"
+        "{STR_VAR_2}!")
+    setvar(VAR_0x8004, 2)
+    special(BugContest_BufferPlace)
+    msgbox("In second place, with {STR_VAR_3} points…\p"
+        "{STR_VAR_1} with\n"
+        "{STR_VAR_2}!")
+    setvar(VAR_0x8004, 1)
+    special(BugContest_BufferPlace)
+    msgbox("And the winner, with {STR_VAR_3} points…")
+    if (var(VAR_RESULT) == TRUE) {
+        message(CeladonPark_Gatehouse_Text_Winner)
+        waitmessage
+        playfanfare(MUS_OBTAIN_BADGE)
+        waitfanfare
+        waitbuttonpress
+    } else {
+        playse(SE_APPLAUSE)
+        msgbox(CeladonPark_Gatehouse_Text_Winner)
+    }
+    specialvar(VAR_0x8009, BugContest_BufferPlayersMon)
+    switch (var(VAR_TEMP_1)) {
+        case 1:
+            msgbox(format("Congratulations, {PLAYER}!\pFirst prize is a BOTTLE CAP!\pUse it to raise one of a POKéMON's IVs to 31.", 200))
+            giveitem(ITEM_BOTTLE_CAP)
+        case 2:
+            msgbox(format("Well done, {PLAYER}! So close!\pSecond prize is a NUGGET.", 200))
+            giveitem(ITEM_NUGGET)
+        case 3:
+            msgbox(format("Well done, {PLAYER}!\pThird prize is a SITRUS BERRY.", 200))
+            giveitem(ITEM_SITRUS_BERRY)
+        default:
+            if (var(VAR_0x8009) == 0) {
+                msgbox(format("You didn't bring back a bug? They can be hard to catch!", 200))
+            } else {
+                msgbox("Your {STR_VAR_1} scored {STR_VAR_2} points.\nBetter luck next time!")
+            }
+            msgbox(format("Please take this ORAN BERRY as thanks for entering.", 200))
+            giveitem(ITEM_ORAN_BERRY)
+    }
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    specialvar(VAR_0x8009, BugContest_BufferPlayersMon)
+    if (var(VAR_0x8009) != 0) {
+        msgbox("The {STR_VAR_1} you caught is\nyours to keep.")
+        if (var(VAR_0x8009) == 2) {
+            msgbox(format("Your party is full, so we've sent it to your PC.", 200))
+        }
+        msgbox("Would you like to give it a nickname?", MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            closemessage
+            fadescreen(FADE_TO_BLACK)
+            if (var(VAR_0x8009) == 2) {
+                special(ChangeBoxPokemonNickname)
+                waitstate
+            } else {
+                call(EventScript_GetGiftMonPartySlot)
+                special(ChangePokemonNickname)
+                waitstate
+            }
+        }
+    }
+    setvar(VAR_BUG_CONTEST_STATE, 0)
+    msgbox(format("Thank you for taking part. We hope to see you again!", 200))
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+text CeladonPark_Gatehouse_Text_Winner {
+    "{STR_VAR_1} with\n"
+    "{STR_VAR_2}!"
 }
 
 script CeladonPark_Gatehouse_EventScript_OldMan {

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bug_contest.h"
 #include "day_night.h"
 #include "gflib.h"
 #include "bike.h"
@@ -220,6 +221,9 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
         return TRUE;
 
     if (TryRunOnFrameMapScript() == TRUE)
+        return TRUE;
+
+    if (BugContest_TryEndForTime())
         return TRUE;
 
     if (input->tookStep)

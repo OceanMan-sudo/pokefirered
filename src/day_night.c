@@ -709,6 +709,13 @@ bool8 IsNightForEvents(void)
     return time == TIME_NIGHT || time == TIME_FIRST_LIGHT;
 }
 
+// The same for events that only happen by day (not in the evening or at sunrise). Always TRUE when the player can
+// never see the time change.
+bool8 IsDaytimeForEvents(void)
+{
+    return gSaveBlock2Ptr->optionsDayNightOff || GetTimeOfDay() == TIME_DAY;
+}
+
 // TEMPORARY, with the debug menu. Moves the day/night clock, which then runs on from there.
 // The play time itself is not touched, and a reset brings the usual clock back.
 void DebugMenu_SetTimeOfDay(void)

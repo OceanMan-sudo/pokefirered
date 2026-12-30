@@ -74,6 +74,7 @@ static void Task_UseFameCheckerFromField(u8 taskId);
 static void UseDexNavFromBag(void);
 static void Task_UseDexNavFromField(u8 taskId);
 static void ItemUseOnFieldCB_PortablePc(u8 taskId);
+static void ItemUseOnFieldCB_BottleCap(u8 taskId);
 static void Task_BattleUse_StatBooster_DelayAndPrint(u8 taskId);
 static void Task_BattleUse_StatBooster_WaitButton_ReturnToBattle(u8 taskId);
 
@@ -830,6 +831,19 @@ void FieldUseFunc_PortablePc(u8 taskId)
 static void ItemUseOnFieldCB_PortablePc(u8 taskId)
 {
     ScriptContext_SetupScript(EventScript_PortablePC);
+    DestroyTask(taskId);
+}
+
+// BOTTLE CAP: a script asks for the POKeMON and the stat (EventScript_BottleCap, data/scripts/bug_contest.pory)
+void FieldUseFunc_BottleCap(u8 taskId)
+{
+    sItemUseOnFieldCB = ItemUseOnFieldCB_BottleCap;
+    SetUpItemUseOnFieldCallback(taskId);
+}
+
+static void ItemUseOnFieldCB_BottleCap(u8 taskId)
+{
+    ScriptContext_SetupScript(EventScript_BottleCap);
     DestroyTask(taskId);
 }
 

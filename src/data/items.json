@@ -1601,17 +1601,17 @@
       "secondaryId": 0
     },
     {
-      "english": "????????",
-      "itemId": "ITEM_NONE",
+      "english": "BOTTLE CAP",
+      "itemId": "ITEM_BOTTLE_CAP",
       "price": 0,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "?????",
+      "description_english": "A lovely bottle cap that brings out\\na POKéMON's potential. It raises\\none IV of your choice to 31.",
       "importance": 0,
       "registrability": 0,
-      "pocket": "POCKET_ITEMS",
-      "type": "ITEM_TYPE_BAG_MENU",
-      "fieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "pocket": "POCKET_MEDICINE",
+      "type": "ITEM_TYPE_FIELD",
+      "fieldUseFunc": "FieldUseFunc_BottleCap",
       "battleUsage": 0,
       "battleUseFunc": "NULL",
       "secondaryId": 0

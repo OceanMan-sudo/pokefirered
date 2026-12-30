@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bug_contest.h"
 #include "random.h"
 #include "wild_encounter.h"
 #include "event_data.h"
@@ -449,6 +450,8 @@ enum
     WILD_AREA_FISHING,
 };
 
+#define BUG_CONTEST_ENCOUNTER_RATE 25 // the routes have 21
+
 #define WILD_CHECK_REPEL    0x1
 #define WILD_CHECK_KEEN_EYE 0x2
 
@@ -557,6 +560,23 @@ bool8 StandardWildEncounter(u32 currMetatileAttrs, u16 previousMetatileBehavior)
         return FALSE;
 #endif
 
+    // Bug-catching contest: its own table (src/bug_contest.c); REPELS don't count
+    if (IsBugContestRunning())
+    {
+        if (ExtractMetatileAttribute(currMetatileAttrs, METATILE_ATTRIBUTE_ENCOUNTER_TYPE) != TILE_ENCOUNTER_LAND)
+            return FALSE;
+        if (previousMetatileBehavior != ExtractMetatileAttribute(currMetatileAttrs, METATILE_ATTRIBUTE_BEHAVIOR) && !DoGlobalWildEncounterDiceRoll())
+            return FALSE;
+        if (!DoWildEncounterRateTest(BUG_CONTEST_ENCOUNTER_RATE, FALSE))
+        {
+            AddToWildEncounterRateBuff(BUG_CONTEST_ENCOUNTER_RATE);
+            return FALSE;
+        }
+        BugContest_CreateWildMon();
+        StartWildBattle();
+        return TRUE;
+    }
+
     headerId = GetCurrentMapWildMonHeaderId();
     if (headerId != HEADER_NONE)
     {
@@ -664,6 +684,14 @@ bool8 SweetScentWildEncounter(void)
     u16 headerId;
 
     PlayerGetDestCoords(&x, &y);
+    if (IsBugContestRunning())
+    {
+        if (MapGridGetMetatileAttributeAt(x, y, METATILE_ATTRIBUTE_ENCOUNTER_TYPE) != TILE_ENCOUNTER_LAND)
+            return FALSE;
+        BugContest_CreateWildMon();
+        StartWildBattle();
+        return TRUE;
+    }
     headerId = GetCurrentMapWildMonHeaderId();
     if (headerId != HEADER_NONE)
     {
@@ -870,6 +898,8 @@ static u16 WildEncounterRandom(void)
 static u8 GetMapBaseEncounterCooldown(u8 encounterType)
 {
     u16 headerIdx = GetCurrentMapWildMonHeaderId();
+    if (IsBugContestRunning())
+        return encounterType == TILE_ENCOUNTER_LAND ? 4 : 0xFF; // the routes have 6: ten minutes go by quickly
     if (headerIdx == HEADER_NONE)
         return 0xFF;
     if (encounterType == TILE_ENCOUNTER_LAND)

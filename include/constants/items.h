@@ -107,7 +107,7 @@
 #define ITEM_WATER_STONE 97
 #define ITEM_LEAF_STONE 98
 #define ITEM_CASTELIACONE 99 // was ITEM_063 (unused): CINNABAR BEACH stall, works like LAVA COOKIE
-#define ITEM_064 100
+#define ITEM_BOTTLE_CAP 100 // was ITEM_064 (unused): raises one IV to 31, first prize of the bug-catching contest
 #define ITEM_065 101
 #define ITEM_066 102
 #define ITEM_TINY_MUSHROOM 103

@@ -1,4 +1,6 @@
 #include "global.h"
+#include "bug_contest.h"
+#include "safari_zone.h"
 #include "gflib.h"
 #include "data.h"
 #include "event_data.h"
@@ -267,6 +269,11 @@ static void HandleInputChooseAction(void)
             BtlController_EmitTwoReturnValues(1, B_ACTION_USE_MOVE, 0);
             break;
         case 1:
+            if (IsBugContestRunning()) // no Bag in the contest, only its SAFARI BALLS
+            {
+                OpenBallMenu();
+                return;
+            }
             BtlController_EmitTwoReturnValues(1, B_ACTION_USE_ITEM, 0);
             break;
         case 2:
@@ -3244,6 +3251,8 @@ static u16 GetNextBall(u16 ball, s32 step)
     s32 slot;
     s32 i;
 
+    if (IsBugContestRunning())
+        return ball;
     for (slot = 0; slot < pocket->capacity; slot++)
     {
         if (pocket->itemSlots[slot].itemId == ball)
@@ -3268,6 +3277,8 @@ static u16 ChooseFirstBallToShow(void)
     u16 ball = VarGet(VAR_LAST_BALL_THROWN);
     s32 i;
 
+    if (IsBugContestRunning())
+        return gNumSafariBalls != 0 ? ITEM_SAFARI_BALL : ITEM_NONE;
     if (IsThrowableBall(ball) && CheckBagHasItem(ball, 1))
         return ball;
     for (i = 0; i < pocket->capacity; i++)
@@ -3290,7 +3301,7 @@ static void PrintBallMenuText(void)
     AddTextPrinterParameterized4(sBallMenuWindow, FONT_SMALL, 22, 5, 0, 0, sMoveInfoTextColor, TEXT_SKIP_DRAW, gDisplayedStringBattle);
     txtPtr = gDisplayedStringBattle;
     *txtPtr++ = CHAR_MULT_SIGN;
-    ConvertIntToDecimalStringN(txtPtr, BagGetQuantityByItemId(sLastBallItem), STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(txtPtr, IsBugContestRunning() ? gNumSafariBalls : BagGetQuantityByItemId(sLastBallItem), STR_CONV_MODE_LEFT_ALIGN, 3);
     AddTextPrinterParameterized4(sBallMenuWindow, FONT_SMALL, 103 - GetStringWidth(FONT_SMALL, gDisplayedStringBattle, 0), 5, 0, 0, sMoveInfoTextColor, TEXT_SKIP_DRAW, gDisplayedStringBattle);
     CopyWindowToVram(sBallMenuWindow, COPYWIN_GFX);
 }
@@ -3367,7 +3378,10 @@ static void HandleInputBallMenu(void)
         PlaySE(SE_SELECT);
         CloseBallMenu();
         // The Bag would take the ball away; do the same here
-        RemoveBagItem(sLastBallItem, 1);
+        if (IsBugContestRunning())
+            gNumSafariBalls--;
+        else
+            RemoveBagItem(sLastBallItem, 1);
         sThrowLastBall = TRUE;
         BtlController_EmitTwoReturnValues(1, B_ACTION_USE_ITEM, 0);
         PlayerBufferExecCompleted();

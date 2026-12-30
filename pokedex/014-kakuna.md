@@ -30,6 +30,8 @@
 |---|---|---|---|
 | Viridian Forest | Grass | 4–5 | 9% |
 
+- Celadon Park's bug-catching contest, levels 18–22, 10%
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

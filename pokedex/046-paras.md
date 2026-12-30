@@ -34,6 +34,8 @@
 | Safari Zone North | Grass | 26–29 | 10% |
 | Two Island Cape Brink | Grass | 38–40 | 20% |
 
+- Celadon Park's bug-catching contest, levels 19–23, 10%
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bug_contest.h"
 #include "time_trial.h"
 #include "gflib.h"
 #include "task.h"
@@ -34,7 +35,7 @@ void ShowMapNamePopup(bool32 palIntoFadedBuffer)
     u8 taskId;
     // No popup while the time trial's timer box shows: the popup slides in by scrolling all of
     // BG0, which would move the timer box with it (12 December 2026).
-    if (FlagGet(FLAG_DONT_SHOW_MAP_NAME_POPUP) != TRUE && !QL_IS_PLAYBACK_STATE && !TimeTrial_ShouldShowHud())
+    if (FlagGet(FLAG_DONT_SHOW_MAP_NAME_POPUP) != TRUE && !QL_IS_PLAYBACK_STATE && !TimeTrial_ShouldShowHud() && !IsBugContestRunning())
     {
         taskId = FindTaskIdByFunc(Task_MapNamePopup);
         if (taskId == TASK_NONE)

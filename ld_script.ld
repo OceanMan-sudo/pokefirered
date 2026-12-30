@@ -193,6 +193,7 @@ SECTIONS {
         src/battle_intro.o(.text);
         src/bike.o(.text);
         src/time_trial.o(.text);
+        src/bug_contest.o(.text);
         src/day_night.o(.text);
         src/lamp_light.o(.text);
         src/easy_chat.o(.text);
@@ -515,6 +516,7 @@ SECTIONS {
         src/battle_intro.o(.rodata);
         src/bike.o(.rodata);
         src/time_trial.o(.rodata);
+        src/bug_contest.o(.rodata);
         src/day_night.o(.rodata);
         src/lamp_light.o(.rodata);
         src/easy_chat.o(.rodata);
@@ -1010,6 +1012,7 @@ SECTIONS {
         sound/songs/midi/mus_dp_eterna_forest.o(.rodata);
         sound/songs/midi/mus_hg_burned_tower.o(.rodata);
         sound/songs/midi/mus_hg_mt_moon_square.o(.rodata);
+        sound/songs/midi/mus_hg_bug_catching_contest.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 

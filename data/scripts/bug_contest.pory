@@ -1,0 +1,149 @@
+# CELADON PARK's bug-catching contest (30 December 2026), and the BOTTLE CAP, its first prize. The rules and the scoring are in
+# src/bug_contest.c; entering and the judging are in data/maps/CeladonPark_Gatehouse/scripts.pory.
+# Texts are Claude's drafts; the owner reviews them.
+
+# After a battle in which a bug was caught
+script BugContest_EventScript_Caught {
+    lockall
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    specialvar(VAR_RESULT, BugContest_CheckNewMon)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox("The {STR_VAR_1} is now your entry\n"
+            "for the contest!")
+    } else {
+        msgbox("You can only enter one POKéMON.\p"
+            "Old: {STR_VAR_1}\n"
+            "New: {STR_VAR_2}")
+        msgbox("Enter the new one instead?", MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            special(BugContest_KeepNewMon)
+            msgbox(format("You let the old one go and entered the new one.", 200))
+        } else {
+            msgbox(format("You let the new one go.", 200))
+        }
+    }
+    specialvar(VAR_RESULT, BugContest_GetBallsLeft)
+    if (var(VAR_RESULT) == 0) {
+        goto(BugContest_EventScript_OutOfBalls)
+    }
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+script BugContest_EventScript_OutOfBalls {
+    lockall
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    playse(SE_DING_DONG)
+    msgbox(format("Ding-dong!\pYou're out of SAFARI BALLS! Your contest is over.", 200))
+    goto(BugContest_EventScript_End)
+}
+
+script BugContest_EventScript_TimesUp {
+    lockall
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    playse(SE_DING_DONG)
+    msgbox(format("Ding-dong! Time's up!\pThe BUG-CATCHING CONTEST is over.", 200))
+    goto(BugContest_EventScript_End)
+}
+
+script BugContest_EventScript_Fainted {
+    lockall
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox(format("Your POKéMON can't go on. Your contest is over.", 200))
+    goto(BugContest_EventScript_End)
+}
+
+script BugContest_EventScript_RetirePrompt {
+    lockall
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox(format("Do you want to stop here and have your catch judged?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == YES) {
+        goto(BugContest_EventScript_End)
+    }
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+# Every way out comes through here: the party comes back, then the gatehouse judges
+script BugContest_EventScript_End {
+    closemessage
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    special(QuestLog_CutRecording)
+    special(BugContest_Finish)
+    playse(SE_EXIT)
+    warp(MAP_CELADON_PARK_GATEHOUSE, 9, 5)
+    waitstate
+    end
+}
+
+# Used from the Bag
+script EventScript_BottleCap {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    special(QuestLog_CutRecording)
+    lockall
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    goto(EventScript_BottleCapChooseMon)
+}
+
+script EventScript_BottleCapChooseMon {
+    special(ChoosePartyMon)
+    waitstate
+    if (var(VAR_0x8004) >= PARTY_SIZE) {
+        goto(EventScript_BottleCapEnd)
+    }
+    specialvar(VAR_RESULT, BottleCap_CheckMon)
+    if (var(VAR_RESULT) == 0) {
+        msgbox(format("It won't have any effect on an EGG.", 200))
+        goto(EventScript_BottleCapChooseMon)
+    }
+    if (var(VAR_RESULT) == 1) {
+        msgbox("{STR_VAR_1}'s IVs are all perfect!")
+        goto(EventScript_BottleCapChooseMon)
+    }
+    goto(EventScript_BottleCapChooseStat)
+}
+
+script EventScript_BottleCapChooseStat {
+    message(BottleCap_Text_WhichStat)
+    waitmessage
+    dynmultichoice(0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, BottleCap_Text_HP, BottleCap_Text_Attack, BottleCap_Text_Defense, BottleCap_Text_SpAtk, BottleCap_Text_SpDef, BottleCap_Text_Speed)
+    if (var(VAR_RESULT) >= NUM_STATS) {
+        closemessage
+        goto(EventScript_BottleCapChooseMon)
+    }
+    copyvar(VAR_0x8005, VAR_RESULT)
+    specialvar(VAR_RESULT, BottleCap_GetIV)
+    if (var(VAR_RESULT) == MAX_PER_STAT_IVS) {
+        msgbox("Its {STR_VAR_2} IV is already 31.")
+        goto(EventScript_BottleCapChooseStat)
+    }
+    msgbox("Its {STR_VAR_2} IV is {STR_VAR_3}.\nRaise it to 31?", MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        goto(EventScript_BottleCapChooseStat)
+    }
+    special(BottleCap_RaiseIV)
+    playfanfare(MUS_LEVEL_UP)
+    message(BottleCap_Text_Raised)
+    waitmessage
+    waitfanfare
+    waitbuttonpress
+    goto(EventScript_BottleCapEnd)
+}
+
+script EventScript_BottleCapEnd {
+    closemessage
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+text BottleCap_Text_WhichStat { "Raise which of {STR_VAR_1}'s IVs?" }
+text BottleCap_Text_Raised { "{STR_VAR_1}'s {STR_VAR_2} IV is now 31!" }
+text BottleCap_Text_HP { "HP" }
+text BottleCap_Text_Attack { "ATTACK" }
+text BottleCap_Text_Defense { "DEFENSE" }
+text BottleCap_Text_SpAtk { "SP. ATK" }
+text BottleCap_Text_SpDef { "SP. DEF" }
+text BottleCap_Text_Speed { "SPEED" }

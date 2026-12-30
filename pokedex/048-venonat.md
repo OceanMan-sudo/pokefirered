@@ -32,6 +32,8 @@
 | Route 9 | Grass | 17–20 | 20% |
 | Safari Zone Center | Grass | 26–29 | 15% |
 
+- Celadon Park's bug-catching contest, levels 19–23, 5%
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

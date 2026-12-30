@@ -1,5 +1,6 @@
 #include "global.h"
 #include "time_trial.h"
+#include "bug_contest.h"
 #include "gflib.h"
 #include "bg_regs.h"
 #include "cable_club.h"
@@ -644,7 +645,9 @@ void UpdateEscapeWarp(s16 x, s16 y)
     u8 delta;
     if (IsMapTypeOutdoors(currMapType) && IsMapTypeOutdoors(destMapType) != TRUE && !(gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(VIRIDIAN_FOREST) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(VIRIDIAN_FOREST))
      // MT. MOON SQUARE is only reached through the cave, so DIG and ESCAPE ROPE still lead out to ROUTE 4
-     && !(gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MT_MOON_SQUARE) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MT_MOON_SQUARE)))
+     && !(gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MT_MOON_SQUARE) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MT_MOON_SQUARE))
+     // nor may they ever lead back into the bug-catching contest's park
+     && !(gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(CELADON_PARK_CONTEST) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(CELADON_PARK_CONTEST)))
     {
         delta = GetPlayerFacingDirection() != DIR_SOUTH;
         SetEscapeWarp(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, -1, x - 7, y - 7 + delta);
@@ -1289,6 +1292,8 @@ bool8 IsMapTypeOutdoors(u8 mapType)
 
 bool8 Overworld_MapTypeAllowsTeleportAndFly(u8 mapType)
 {
+    if (IsBugContestRunning()) // the contest is left through the attendant only
+        return FALSE;
     if (gMapHeader.regionMapSectionId == MAPSEC_SKY_PILLAR_2 // only the SEAGALLOP leaves SKY PILLAR (owner, 28 December 2026)
      || gMapHeader.regionMapSectionId == MAPSEC_FARAWAY_ISLAND) // and FARAWAY ISLAND, as in Emerald
         return FALSE;
@@ -1508,6 +1513,7 @@ void CB1_Overworld(void)
         else
         {
             DoCB1_Overworld(gMain.newKeys, gMain.heldKeys);
+            BugContest_Update(); // CELADON PARK bug-catching contest: timer box (30 December 2026)
             TimeTrial_Update(); // Cycling Road time trial clock and timer box (12 December 2026)
         }
     }

@@ -31,6 +31,8 @@ Does not evolve.
 | Safari Zone East | Grass | 33 | 5% |
 | Six Island Pattern Bush | Grass | 47–51 | 10% |
 
+- Celadon Park's bug-catching contest, levels 22–24, 5%
+
 ## Level-up moves
 
 | Level | Move | Type | Category | Power | Accuracy |

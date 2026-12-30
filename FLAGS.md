@@ -188,6 +188,10 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x4091 | `VAR_TIME_TRIAL_STATE` (was `VAR_0x4091`, a variable) | Cycling Road time trial: 0 idle, 1 starting (countdown), 2 running, 3 finished (time not handed in) |
 | 0x4092 | `VAR_TIME_TRIAL_TIME` (was `VAR_0x4092`, a variable) | Cycling Road time trial: the current or finished run's time in frames |
 | 0x4093 | `VAR_TIME_TRIAL_BEST` (was `VAR_0x4093`, a variable) | Cycling Road time trial: best handed-in time in frames (0 = none) |
+| 0x40BE | `VAR_BUG_CONTEST_STATE` (was `VAR_0x40BE`, a variable) | CELADON PARK bug-catching contest: 0 none, 1 running, 2 over and to be judged |
+| 0x40BF | `VAR_BUG_CONTEST_TIME` (was `VAR_0x40BF`, a variable) | CELADON PARK bug-catching contest: when it began, then the score |
+| 0x40C0 | `VAR_BUG_CONTEST_DATA` (was `VAR_0x40C0`, a variable) | CELADON PARK bug-catching contest: who entered and whether a bug is kept, then the bug |
+| 0x40C1 | `VAR_BUG_CONTEST_DAY` (was `VAR_0x40C1`, a variable) | CELADON PARK bug-catching contest: the last day a contest was entered |
 | 0x4094 | `VAR_WONDER_TRADE_STEPS` (was `VAR_0x4094`, a variable) | Silph Co. 7F wonder trade: steps left before it can trade again (0 = ready; set to 1,000 after a trade) |
 | 0x4095 | `VAR_WONDER_TRADE_SEED` (was `VAR_0x4095`, a variable) | Silph Co. 7F wonder trade: decides the next result; changes only after a trade, so reloading doesn't reroll it |
 | 0x4097 | `VAR_POWER_PLANT_THUNDER` (was `VAR_0x4097`, a variable) | Power Plant roof thunderclaps: how many of the three have happened (0-3); each happens once ever |

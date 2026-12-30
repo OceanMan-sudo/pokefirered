@@ -303,6 +303,7 @@
 #define MAP_CRYSTALMERE_PAST                     (72 | (3 << 8))
 #define MAP_MT_MOON_SQUARE                       (73 | (3 << 8))
 #define MAP_CELADON_PARK                         (74 | (3 << 8))
+#define MAP_CELADON_PARK_CONTEST                 (75 | (3 << 8))
 
 // gMapGroup_IndoorPallet
 #define MAP_PALLET_TOWN_PLAYERS_HOUSE_1F   (0 | (4 << 8))
