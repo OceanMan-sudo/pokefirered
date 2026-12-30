@@ -122,11 +122,6 @@ script DragonQuestFan {
     end
 }
 
-script CeladonBerryHouse {
-    msgbox("CELADON CITY BERRY HOUSE", MSGBOX_SIGN)
-    end
-}
-
 script CeladonCity_EventScript_ParkSign {
     msgbox("CELADON PARK\nStraight ahead!", MSGBOX_SIGN)
     end
@@ -143,7 +138,7 @@ script CeladonCity_EventScript_TrainerTips1 {
 }
 
 script CeladonCity_EventScript_TrainerTips2 {
-    msgbox(format("TRAINER TIPS\pNeed BERRIES or vitamins? Visit CELADON NUTRITION and the BERRY HOUSE!\pLooking for special POKé BALLS? Try the new POKé BALL SHOP!"), MSGBOX_SIGN)
+    msgbox(format("TRAINER TIPS\pNeed BERRIES or vitamins? Visit CELADON NUTRITION and the BERRY HOUSE in CELADON PARK!\pLooking for special POKé BALLS? Try the new POKé BALL SHOP!"), MSGBOX_SIGN)
     end
 }
 
@@ -229,7 +224,7 @@ script CeladonCity_EventScript_ChangesBeautyMenu {
         case 0:
             msgbox(format("CELADON NUTRITION sells berries and vitamins that shape how your POKéMON grow. They even stock rare berries!"))
         case 1:
-            msgbox(format("The BERRY HOUSE sells berries that kick in when a POKéMON's HP gets low. Perfect for a tough battle!"))
+            msgbox(format("The BERRY HOUSE in CELADON PARK sells berries that kick in when a POKéMON's HP gets low. Perfect for a tough battle!"))
         case 2:
             msgbox(format("The GAME CORNER has four brand-new games! Win enough COINS and you can trade them for rare POKéMON and items."))
         case 3:

@@ -1414,8 +1414,8 @@ Text_TestMsg::
 	.include "data/maps/CeladonCity_VitaminHouse/scripts.inc"
 	.include "data/maps/CeladonCity_VitaminHouse/text.inc"
 
-	.include "data/maps/CeladonCity_BerryHouse/scripts.inc"
-	.include "data/maps/CeladonCity_BerryHouse/text.inc"
+	.include "data/maps/CeladonPark_BerryHouse/scripts.inc"
+	.include "data/maps/CeladonPark_BerryHouse/text.inc"
 
 	.include "data/maps/CeladonCity_PokeballShop/scripts.inc"
 	.include "data/maps/CeladonCity_PokeballShop/text.inc"
@@ -1504,7 +1504,7 @@ Text_TestMsg::
 	.include "data/maps/CeladonPark_Gatehouse/scripts.inc"
 	.include "data/maps/CeladonPark_Contest/scripts.inc"
 	.include "data/scripts/bug_contest.inc"
-	.include "data/maps/CeladonPark_GreenCottage/scripts.inc"
+	.include "data/maps/CeladonCity_House2/scripts.inc"
 	.include "data/maps/CeladonPark_RoseCottage/scripts.inc"
 	.include "data/maps/CinnabarIsland_LegendsHouse/scripts.inc"
 	.include "data/maps/PowerPlant/text.inc"

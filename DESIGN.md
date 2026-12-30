@@ -462,7 +462,7 @@ Apart from the new held items above, no items were created. These sources were a
 | Celadon Poké Ball shop | Poké, Great, Ultra, Quick (1000, 6 December), Nest, Net, Dive, Timer, Repeat and Luxury (3000, last; 6 December) Balls |
 | Pewter Berry House | Cheri, Chesto, Pecha, Rawst, Aspear, Leppa, Oran, Persim Berries |
 | Vermilion Berry House | Cheri, Figy, Oran Berries |
-| Celadon Berry House | Sitrus, Lum, Leppa Berries; Liechi, Ganlon, Salac, Petaya, Apicot, Lansat, Starf Berries (2000 each, 6 December) |
+| Celadon Berry House (in CELADON PARK since 30 December) | Sitrus, Lum, Leppa Berries; Liechi, Ganlon, Salac, Petaya, Apicot, Lansat, Starf Berries (2000 each, 6 December) |
 | Route 8, MOO MOO MEADOWS BEAUTY | MooMoo Milk: ¥500 each or a dozen for ¥5000 (after the MILTANK quest) |
 
 ### Gifts
@@ -526,7 +526,9 @@ Other Pokémon changes worth knowing: wild Horsea and Seadra can hold a Dragon S
 | Vermilion Fossil House | Fossil revival | In use |
 | `NewMap1` (Vermilion) | Surge fan, truck rumour | Reachable; placeholder name |
 | Celadon Vitamin House | Two shops, Macho Brace, EV talk | In use |
-| Celadon Berry House | Berry shop | In use |
+| Celadon Berry House (CELADON PARK, green cottage) | Berry shop | In use |
+| Celadon house left of the GYM (`CeladonCity_House2`) | Empty; the Berry House until 30 December | Purpose to be decided |
+| CELADON PARK rose cottage | Empty; for the gym leader rematches | Later |
 | Celadon Poké Ball shop | Ball shop | In use |
 | Saffron Battle House | 4 trainers, Bright Powder | In use |
 | Saffron ability changer's house (1F, 2F) | Ability changer for 1,000 coins (16 December) | In use |
@@ -675,6 +677,7 @@ The original game has 113 wild species across FireRed's tables; this hack has 21
 | Route 13 | **Grass/floor:** Ledian 24–29, Stantler 24–28, Girafarig 22–27, Tauros 26, Miltank 26, Shuckle 25–26, Chansey 30<br>**Surf:** Tentacool 5–40<br>**Fishing:** Magikarp 5–15, Horsea 5–35, Krabby 5–15, Gyarados 15–25, Psyduck 25–35 |
 | Route 14 | Grass in the east meadow, (17–20, 32–37) and (17–20, 49–54), placed by the owner 10 December. A joke bird route. **Grass:** Pidgey 18–22 20%, Spearow 18–22 20%, Pidgeotto 24–28 20%, Fearow 24–28 20%, Doduo 20–26 10%, Dodrio 24–28 10% (GIRAFARIG, FURRET, LEDIAN, DITTO and the NIDO pair left 10 December; the owner will put GIRAFARIG in the Safari Zone) |
 | Route 15 | **Grass/floor:** Gloom 24, Weepinbell 24, Gligar 22–26, Pidgeotto 25–27, Ditto 25, Mr. Mime 28–30 |
+| Celadon Park | **Grass/floor:** Venonat 18–20 (20%), Sunkern 18–20 (20%), Snubbull 19–21 (20%), Skiploom 20–22 (20%), Hoothoot 19–21 (10%), Sunflora 22–24 (10%) (30 December) |
 | Route 16 | **Grass/floor:** Pidgey 18–20, Meowth 18–20, Pidgeotto 18–23, Snubbull 18–20, Persian 24, Granbull 24, Eevee 22–25 (12 December) |
 | Route 17 | **Grass/floor:** Doduo 24–26, Ponyta 24–26, Raticate 25–27, Fearow 25–27, Koffing 24–26 (12 December) |
 | Route 18 | **Grass/floor:** Koffing 20–22, Doduo 24–26, Raticate 25–29, Fearow 25, Ariados 26–28, Dodrio 27–29, Weezing 29 |

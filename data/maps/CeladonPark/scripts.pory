@@ -159,3 +159,73 @@ script CeladonPark_EventScript_TrainerTips {
     msgbox(format("TRAINER TIPS\pThe grass north of the pond grows taller than a person. Listen for a rustle!", 200), MSGBOX_SIGN)
     end
 }
+
+script CeladonPark_EventScript_BerryHouseSign {
+    msgbox("CELADON CITY BERRY HOUSE", MSGBOX_SIGN)
+    end
+}
+
+# The people in the park (owner's dialogue, 30 December 2026)
+script CeladonPark_EventScript_OldMan {
+    lock
+    faceplayer
+    msgbox(format("The evening's the best part of the day. You've done your day's work. Now you can put your feet up and enjoy it. That's how I look at it.", 200))
+    release
+    end
+}
+
+script CeladonPark_EventScript_Rocker {
+    lock
+    faceplayer
+    msgbox(format("Time's a goon, right? Isn't that the expression? It'll make fools of us all.", 200))
+    release
+    end
+}
+
+script CeladonPark_EventScript_Lass {
+    lock
+    faceplayer
+    msgbox(format("If you're thinking this place looks familiar, you'd be correct.\pIt's almost a one-for-one of the NATIONAL PARK near GOLDENROD CITY. It has such a lovely design, why change it?", 200))
+    release
+    end
+}
+
+script CeladonPark_EventScript_BugCatcher {
+    lock
+    faceplayer
+    msgbox(format("Funny, most of the BUG POKéMON only show up during the BUG-CATCHING CONTEST. How do they do it?", 200))
+    release
+    end
+}
+
+script CeladonPark_EventScript_Beauty {
+    lock
+    faceplayer
+    msgbox(format("I come here whenever I need a break from the city. It's so peaceful among all these lovely flowers!", 200))
+    release
+    end
+}
+
+script CeladonPark_EventScript_CooltrainerF {
+    lock
+    faceplayer
+    msgbox(format("I thought I'd find rarer POKéMON in the taller grass, but the same ones seem to appear in either patch.", 200))
+    release
+    end
+}
+
+script CeladonPark_EventScript_Mother {
+    lock
+    faceplayer
+    msgbox(format("My son and I come here quite often. A little fresh air does us both some good!", 200))
+    release
+    end
+}
+
+script CeladonPark_EventScript_Youngster {
+    lock
+    faceplayer
+    msgbox(format("Mom says you used to be able to print pictures of your POKéMON here with something called a GAME BOY PRINTER. What's that?", 200))
+    release
+    end
+}

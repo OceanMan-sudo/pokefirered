@@ -889,6 +889,18 @@ CeladonPark_Gatehouse_EventScript_OldMan::
 	end
 
 
+CeladonPark_Gatehouse_EventScript_BugCatcher::
+# 344 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	lock
+# 345 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	faceplayer
+# 346 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	msgbox CeladonPark_Gatehouse_EventScript_BugCatcher_Text_0
+# 347 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	release
+	end
+
+
 CeladonPark_Gatehouse_EventScript_Tory_Text_0:
 # 40 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "Back home in HOENN, I had two\n"
@@ -1075,6 +1087,12 @@ CeladonPark_Gatehouse_EventScript_OldMan_Text_0:
 	.string "I walk around the pond every single\n"
 	.string "day. Then I sit down here for\l"
 	.string "twice as long.$"
+
+CeladonPark_Gatehouse_EventScript_BugCatcher_Text_0:
+# 346 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	.string "I can't wait for the BUG-CATCHING\n"
+	.string "CONTEST to start! I'm gonna catch\l"
+	.string "the biggest bug in the whole park!$"
 
 CeladonPark_Gatehouse_Text_ToryAfraid::
 # 67 "data/maps/CeladonPark_Gatehouse/scripts.pory"

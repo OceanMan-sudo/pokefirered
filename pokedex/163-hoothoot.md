@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Celadon Park | Grass | 19–21 | 10% |
 | Pewter City | Grass | 7 | 24% |
 | Route 2 | Grass | 5 | 10% |
 

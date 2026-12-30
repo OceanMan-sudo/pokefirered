@@ -523,7 +523,7 @@ Route8_EventScript_FarmNurse_Text_1:
 	.string "her right up.\p"
 	.string "Would you mind finding one for her? I\n"
 	.string "have to stay by her side.\p"
-	.string "The BERRY HOUSE in CELADON CITY\n"
+	.string "The BERRY HOUSE in CELADON PARK\n"
 	.string "should have some in stock.$"
 
 Route8_EventScript_FarmNurse_Text_2:

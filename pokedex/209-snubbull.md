@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Celadon Park | Grass | 19–21 | 20% |
 | Cerulean City | Grass | 17 | 10% |
 | Route 16 | Grass | 18–20 | 20% |
 | Route 24 | Grass | 12–14 | 20% |

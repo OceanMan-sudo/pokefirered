@@ -231,6 +231,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "CeladonPark_Contest_EventScript_CottageDoor"
+    },
+    {
+      "type": "sign",
+      "x": 45,
+      "y": 19,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CeladonPark_EventScript_BerryHouseSign"
     }
   ]
 }

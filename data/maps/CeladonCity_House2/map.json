@@ -1,7 +1,7 @@
 {
-  "id": "MAP_CELADON_PARK_GREEN_COTTAGE",
-  "name": "CeladonPark_GreenCottage",
-  "layout": "LAYOUT_CELADON_PARK_GREEN_COTTAGE",
+  "id": "MAP_CELADON_CITY_HOUSE2",
+  "name": "CeladonCity_House2",
+  "layout": "LAYOUT_CELADON_CITY_HOUSE2",
   "music": "MUS_CELADON",
   "region_map_section": "MAPSEC_CELADON_CITY",
   "requires_flash": false,
@@ -20,8 +20,8 @@
       "x": 3,
       "y": 7,
       "elevation": 3,
-      "dest_map": "MAP_CELADON_PARK",
-      "dest_warp_id": "3"
+      "dest_map": "MAP_CELADON_CITY",
+      "dest_warp_id": "14"
     }
   ],
   "coord_events": [],

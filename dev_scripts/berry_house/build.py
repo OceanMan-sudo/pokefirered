@@ -10,7 +10,7 @@ from PIL import Image
 E = sys.argv[1] + "/data/"
 PRIMARY, SHOP = E + "tilesets/primary/building/", E + "tilesets/secondary/pretty_petal_flower_shop/"
 OUT = "data/tilesets/secondary/berry_house"
-HOUSES = ("PewterCity_BerryHouse", "VermillionCity_BerryHouse", "CeladonCity_BerryHouse")
+HOUSES = ("PewterCity_BerryHouse", "VermillionCity_BerryHouse", "CeladonPark_BerryHouse")
 BASE = 640                                  # FireRed's first secondary tile and metatile (Emerald's is 512)
 MAT = (6, 7)                                # Emerald's two-square door mat (primary metatiles)
 PALS = {6: (SHOP, 7), 7: (SHOP, 8), 1: (PRIMARY, 9)}   # Emerald palette: where it comes from, FireRed slot

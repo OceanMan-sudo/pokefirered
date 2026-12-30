@@ -54,12 +54,18 @@ He wants something nicer than the blue-roofed house, as with Cinnabar's, **befor
 
 Limits: 274 free tiles, palettes 10 to 12. The arcs in front of the houses (row 41) and some trees go; the benches, lamps and hidden path stay. Each needs its door animation (`src/field_door.c`) and lit windows (`dev_scripts/day_night/build.py`). Mockup: `dev_scripts/celadon_park/house_mockup/opt.py`.
 
+## People, wild POKeMON and the BERRY HOUSE (30 December)
+Built and played in an emulator; **waiting for the owner's test.**
+- **People (owner's spots and dialogue):** OLD MAN (34, 42), ROCKER (19, 4), LASS (26, 32), BUG CATCHER (29, 12), BEAUTY (29, 46), COOLTRAINER (9, 19), WOMAN (13, 42) and her son (12, 42); a BUG CATCHER in the gatehouse (3, 7). Claude's fixes: "either patches" is "either patch"; the park's BUG CATCHER says **"most of the"** BUG POKeMON only show up during the contest, because VENONAT is in the grass now.
+- **Grass table** (both kinds of grass; rate 21, as on Routes 7, 8 and 16): VENONAT 20% 18-20, SUNKERN 20% 18-20, SNUBBULL 20% 19-21, SKIPLOOM 20% 20-22, HOOTHOOT 10% 19-21, SUNFLORA 10% 22-24. The contest keeps its own table.
+- **The Celadon BERRY HOUSE is the green cottage now**, same shop and people, with a sign at (45, 19) (also in the contest's copy of the park). Maps renamed: `CeladonCity_BerryHouse` is `CeladonPark_BerryHouse`, and the cottage's empty room, `CeladonPark_GreenCottage`, is `CeladonCity_House2`, the old BERRY HOUSE left of the GYM. Its sign is gone. **What goes in there: to be decided after the park** (owner).
+- Nothing in Celadon said the BERRY HOUSE was by the GYM. Three lines now say it is in CELADON PARK: Celadon's TRAINER TIPS sign, the BEAUTY's menu, Route 8's nurse (SITRUS BERRY).
+- **Rose cottage:** worked on with the gym leader rematches (owner).
+- **Room for more people:** 15 objects of 64 on the map, never more than 8 near the player at once (the game's limit is 15 besides the player). A sprite with its own palette would clash with PLUSLE and MINUN near the fountain.
+
 ## Still open
-**The owner's plan for the next chat (30 December): he sprinkles in some people and gives their dialogue, and we tackle the wild POKeMON together.** Claude's earlier list:
-1. **Wild POKeMON** (one table for all the grass). Levels about 19-24, like Routes 7, 8 and 16, which open at the same time; Generation 1 and 2 only. In no wild table: BUTTERFREE, BEEDRILL. In one place only: SUNKERN (Pewter), LEDYBA and SPINARAK (VIRIDIAN FOREST), STANTLER (Route 13). **Start the next chat here.** The blank table shown to him (30 December), species still to choose:
-   20% 18-20 / 20% 18-20 / 10% 19-21 / 10% 19-21 / 10% 20-22 / 10% 20-22 / 5% 21-23 / 5% 21-23 / 4% 22-24 / 4% 22-24 / 1% 24 / 1% 24.
-   **Asked, not answered:** does he fill it in, or does Claude draft one for him to edit? The bug-catching contest is in, so this table need not lean towards Bug types.
-2. **People, trainers, a few more items,** and his review of the draft texts (attendant, old man, signs, BEAUTY).
+1. ~~Wild POKeMON and people~~: in (above).
+2. **Trainers, a few more items,** if he wants them, and his review of the draft texts (attendant, old man, signs, BEAUTY).
 3. **Gym leader rematches** in one cottage. TORY no longer needs the other one, so its use is open.
 4. **Idea: a bug-catching contest,** as in the National Park: **built and approved 30 December** ([notes](2026-12-30_bug_contest.md)).
 5. Heart & Soul's `mus_hg_national_park.mid` (offered earlier, not answered; Celadon's song plays now).

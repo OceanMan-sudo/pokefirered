@@ -296,6 +296,108 @@ CeladonPark_EventScript_TrainerTips::
 	end
 
 
+CeladonPark_EventScript_BerryHouseSign::
+# 164 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_BerryHouseSign_Text_0, MSGBOX_SIGN
+	end
+
+
+CeladonPark_EventScript_OldMan::
+# 170 "data/maps/CeladonPark/scripts.pory"
+	lock
+# 171 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 172 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_OldMan_Text_0
+# 173 "data/maps/CeladonPark/scripts.pory"
+	release
+	end
+
+
+CeladonPark_EventScript_Rocker::
+# 178 "data/maps/CeladonPark/scripts.pory"
+	lock
+# 179 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 180 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_Rocker_Text_0
+# 181 "data/maps/CeladonPark/scripts.pory"
+	release
+	end
+
+
+CeladonPark_EventScript_Lass::
+# 186 "data/maps/CeladonPark/scripts.pory"
+	lock
+# 187 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 188 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_Lass_Text_0
+# 189 "data/maps/CeladonPark/scripts.pory"
+	release
+	end
+
+
+CeladonPark_EventScript_BugCatcher::
+# 194 "data/maps/CeladonPark/scripts.pory"
+	lock
+# 195 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 196 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_BugCatcher_Text_0
+# 197 "data/maps/CeladonPark/scripts.pory"
+	release
+	end
+
+
+CeladonPark_EventScript_Beauty::
+# 202 "data/maps/CeladonPark/scripts.pory"
+	lock
+# 203 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 204 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_Beauty_Text_0
+# 205 "data/maps/CeladonPark/scripts.pory"
+	release
+	end
+
+
+CeladonPark_EventScript_CooltrainerF::
+# 210 "data/maps/CeladonPark/scripts.pory"
+	lock
+# 211 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 212 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_CooltrainerF_Text_0
+# 213 "data/maps/CeladonPark/scripts.pory"
+	release
+	end
+
+
+CeladonPark_EventScript_Mother::
+# 218 "data/maps/CeladonPark/scripts.pory"
+	lock
+# 219 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 220 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_Mother_Text_0
+# 221 "data/maps/CeladonPark/scripts.pory"
+	release
+	end
+
+
+CeladonPark_EventScript_Youngster::
+# 226 "data/maps/CeladonPark/scripts.pory"
+	lock
+# 227 "data/maps/CeladonPark/scripts.pory"
+	faceplayer
+# 228 "data/maps/CeladonPark/scripts.pory"
+	msgbox CeladonPark_EventScript_Youngster_Text_0
+# 229 "data/maps/CeladonPark/scripts.pory"
+	release
+	end
+
+
 CeladonPark_EventScript_Tory_Text_0:
 # 27 "data/maps/CeladonPark/scripts.pory"
 	.string "TORY: PLUSLE! MINUN! Over here!$"
@@ -369,3 +471,63 @@ CeladonPark_EventScript_TrainerTips_Text_0:
 	.string "The grass north of the pond grows\n"
 	.string "taller than a person. Listen for a\l"
 	.string "rustle!$"
+
+CeladonPark_EventScript_BerryHouseSign_Text_0:
+# 164 "data/maps/CeladonPark/scripts.pory"
+	.string "CELADON CITY BERRY HOUSE$"
+
+CeladonPark_EventScript_OldMan_Text_0:
+# 172 "data/maps/CeladonPark/scripts.pory"
+	.string "The evening's the best part of the\n"
+	.string "day. You've done your day's work.\l"
+	.string "Now you can put your feet up and\l"
+	.string "enjoy it. That's how I look at it.$"
+
+CeladonPark_EventScript_Rocker_Text_0:
+# 180 "data/maps/CeladonPark/scripts.pory"
+	.string "Time's a goon, right? Isn't that the\n"
+	.string "expression? It'll make fools of us\l"
+	.string "all.$"
+
+CeladonPark_EventScript_Lass_Text_0:
+# 188 "data/maps/CeladonPark/scripts.pory"
+	.string "If you're thinking this place looks\n"
+	.string "familiar, you'd be correct.\p"
+	.string "It's almost a one-for-one of the\n"
+	.string "NATIONAL PARK near GOLDENROD\l"
+	.string "CITY. It has such a lovely\l"
+	.string "design, why change it?$"
+
+CeladonPark_EventScript_BugCatcher_Text_0:
+# 196 "data/maps/CeladonPark/scripts.pory"
+	.string "Funny, most of the BUG POKéMON\n"
+	.string "only show up during the\l"
+	.string "BUG-CATCHING CONTEST. How do\l"
+	.string "they do it?$"
+
+CeladonPark_EventScript_Beauty_Text_0:
+# 204 "data/maps/CeladonPark/scripts.pory"
+	.string "I come here whenever I need a\n"
+	.string "break from the city. It's so\l"
+	.string "peaceful among all these lovely\l"
+	.string "flowers!$"
+
+CeladonPark_EventScript_CooltrainerF_Text_0:
+# 212 "data/maps/CeladonPark/scripts.pory"
+	.string "I thought I'd find rarer POKéMON in\n"
+	.string "the taller grass, but the same\l"
+	.string "ones seem to appear in either\l"
+	.string "patch.$"
+
+CeladonPark_EventScript_Mother_Text_0:
+# 220 "data/maps/CeladonPark/scripts.pory"
+	.string "My son and I come here quite often.\n"
+	.string "A little fresh air does us both\l"
+	.string "some good!$"
+
+CeladonPark_EventScript_Youngster_Text_0:
+# 228 "data/maps/CeladonPark/scripts.pory"
+	.string "Mom says you used to be able to\n"
+	.string "print pictures of your POKéMON\l"
+	.string "here with something called a GAME\l"
+	.string "BOY PRINTER. What's that?$"

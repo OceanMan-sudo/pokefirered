@@ -392,10 +392,10 @@
 #define MAP_CELADON_CITY_HOUSE1                    (18 | (10 << 8))
 #define MAP_CELADON_CITY_HOTEL                     (19 | (10 << 8))
 #define MAP_CELADON_CITY_VITAMIN_HOUSE             (20 | (10 << 8))
-#define MAP_CELADON_CITY_BERRY_HOUSE               (21 | (10 << 8))
+#define MAP_CELADON_PARK_BERRY_HOUSE               (21 | (10 << 8))
 #define MAP_CELADON_CITY_POKEBALL_SHOP             (22 | (10 << 8))
 #define MAP_CELADON_PARK_GATEHOUSE                 (23 | (10 << 8))
-#define MAP_CELADON_PARK_GREEN_COTTAGE             (24 | (10 << 8))
+#define MAP_CELADON_CITY_HOUSE2                    (24 | (10 << 8))
 #define MAP_CELADON_PARK_ROSE_COTTAGE              (25 | (10 << 8))
 
 // gMapGroup_IndoorFuchsia

@@ -339,3 +339,11 @@ script CeladonPark_Gatehouse_EventScript_OldMan {
     release
     end
 }
+
+script CeladonPark_Gatehouse_EventScript_BugCatcher {
+    lock
+    faceplayer
+    msgbox(format("I can't wait for the BUG-CATCHING CONTEST to start! I'm gonna catch the biggest bug in the whole park!", 200))
+    release
+    end
+}

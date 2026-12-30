@@ -25,7 +25,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Sunkern.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Celadon Park | Grass | 22–24 | 10% |
 
 ## Level-up moves
 

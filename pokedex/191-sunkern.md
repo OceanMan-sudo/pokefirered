@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Celadon Park | Grass | 18–20 | 20% |
 | Pewter City | Grass | 6–8 | 22% |
 
 ## Level-up moves

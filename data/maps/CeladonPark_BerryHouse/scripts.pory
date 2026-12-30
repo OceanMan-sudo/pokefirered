@@ -1,4 +1,4 @@
-mapscripts CeladonCity_BerryHouse_MapScripts {}
+mapscripts CeladonPark_BerryHouse_MapScripts {}
 
 script CeladonBerrySister {
     lock

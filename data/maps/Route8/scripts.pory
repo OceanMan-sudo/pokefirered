@@ -168,7 +168,7 @@ script Route8_EventScript_FarmNurse {
     copyvar(VAR_0x8004, VAR_RESULT)
     if (!flag(FLAG_ROUTE8_NURSE_MET) || var(VAR_0x8004) == FALSE) {
         setflag(FLAG_ROUTE8_NURSE_MET)
-        msgbox(format("This MILTANK isn't feeling well. Thankfully, a SITRUS BERRY will fix her right up.\pWould you mind finding one for her? I have to stay by her side.\pThe BERRY HOUSE in CELADON CITY should have some in stock."))
+        msgbox(format("This MILTANK isn't feeling well. Thankfully, a SITRUS BERRY will fix her right up.\pWould you mind finding one for her? I have to stay by her side.\pThe BERRY HOUSE in CELADON PARK should have some in stock."))
         if (var(VAR_0x8004) == FALSE) {
             release
             end

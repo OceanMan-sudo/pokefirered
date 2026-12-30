@@ -29,6 +29,7 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Celadon City | Surfing | 34–38 | 15% |
+| Celadon Park | Grass | 20–22 | 20% |
 | Route 21 North | Grass | 34–37 | 20% |
 | Route 7 | Grass | 21–24 | 10% |
 | Serene Woods | Surfing | 33–36 | 15% |
