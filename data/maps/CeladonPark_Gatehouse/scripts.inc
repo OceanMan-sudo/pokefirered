@@ -996,7 +996,7 @@ CeladonPark_Gatehouse_EventScript_ContestReceptionist_Text_2:
 # 251 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "Welcome to CELADON PARK's\n"
 	.string "BUG-CATCHING CONTEST!\p"
-	.string "You get one POKéMON, 20 SAFARI\n"
+	.string "You get one POKéMON, 20 PARK\n"
 	.string "BALLS and 10 minutes.\p"
 	.string "Catch the best BUG POKéMON you can\n"
 	.string "find!\p"
@@ -1038,7 +1038,7 @@ CeladonPark_Gatehouse_EventScript_ContestChooseMon_Text_3:
 # 286 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "We'll look after your other POKéMON\n"
 	.string "and your BAG until you're back.\p"
-	.string "Here are your 20 SAFARI BALLS.\p"
+	.string "Here are your 20 PARK BALLS.\p"
 	.string "Ready? Good luck!$"
 
 CeladonPark_Gatehouse_EventScript_ContestNo_Text_0:

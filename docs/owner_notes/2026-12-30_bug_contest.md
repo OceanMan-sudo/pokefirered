@@ -14,13 +14,12 @@ The full reference: rules, wild POKeMON, prizes, scoring, rivals and every line 
 
 - **After his first test (30 December):** the BOTTLE CAP is silver; one receptionist only welcomes, the other, at the bottom of the counter facing down, runs the contest; ever so slightly harder (he won with a PARAS on his first try); the rivals walk about the park and attend the judging, which is at the fountain as in Johto; then back to the gatehouse for the bug and the party. The rivals should have dialogue.
 
-## PARK BALL (approved 30 December, not in the game yet)
-The owner wants a PARK BALL in place of the contest's SAFARI BALLS and said to go ahead. **Waiting: which of three looks** ([picture](2026-12-30_park_ball_options.png), drawn by `dev_scripts/park_ball/draw.py`): A plain gold, B gold with green sides, C gold with a white stripe.
-Then: a new ball item (spare numbers: `ITEM_065`, `ITEM_066`, `ITEM_069`), stored ball number **14** (15 stays free), the same steps as the QUICK BALL's row in SYSTEMS.md, SAFARI BALL's catch rate, and the contest's lines (receptionist, no balls left, OTIS, ROBBY). It never goes in the Bag. Bugs already caught stay in SAFARI BALLS.
+## PARK BALL (30 December)
+In place of the SAFARI BALLS the contest began with. **The look is the owner's pick from his ball sheet: HeartGold's Sport Ball** (orange with a white S; he turned down Claude's three gold ones, [picture](2026-12-30_park_ball_options.png)). The name stays PARK BALL, Gold and Silver's name for the contest's ball; he was told the S is for Sport. Same catch rate as a SAFARI BALL. It never goes in the Bag. Bugs caught in his first tests stay in SAFARI BALLS.
 
 ## How it works
 - The receptionist at the bottom of the counter (`CeladonPark_Gatehouse`, (11, 6); talk to her from (11, 8)) takes entries in the daytime only (not evening, night or sunrise), once per in-game day (two hours of play time). A contest that has begun can be finished after dark.
-- One POKeMON of the player's choice, 20 SAFARI BALLS, 10 minutes (battles and menus count). No Bag and no saving; SELECT and L only work for the BICYCLE. FLY and TELEPORT are off. In battle, BAG and R both open the small ball box.
+- One POKeMON of the player's choice, 20 PARK BALLS, 10 minutes (battles and menus count). No Bag and no saving; SELECT and L only work for the BICYCLE. FLY and TELEPORT are off. In battle, BAG and R both open the small ball box.
 - One bug is kept. After another catch the player chooses between the two (level and HP shown).
 - It ends when time or balls run out, the POKeMON faints (no money lost), with RETIRE in the START menu, or at the gatehouse door. Then everyone lines up south of the pond, the judge reads out the best three (each steps forward) and gives the prize, and the player is taken to the gatehouse. The party always comes back, and the POKeMON that took part is healed and keeps its EXP. The bug joins the party, or goes to the PC, with a nickname if wanted.
 
@@ -104,7 +103,7 @@ A line break is a new page or message. Words in [brackets] are filled in by the 
 **Daytime**
 > Welcome to CELADON PARK's BUG-CATCHING CONTEST!
 >
-> You get one POKéMON, 20 SAFARI BALLS and 10 minutes.
+> You get one POKéMON, 20 PARK BALLS and 10 minutes.
 >
 > Catch the best BUG POKéMON you can find!
 >
@@ -137,7 +136,7 @@ A line break is a new page or message. Words in [brackets] are filled in by the 
 **A POKéMON that can enter**
 > We'll look after your other POKéMON and your BAG until you're back.
 >
-> Here are your 20 SAFARI BALLS.
+> Here are your 20 PARK BALLS.
 >
 > Ready? Good luck!
 
@@ -180,7 +179,7 @@ A line break is a new page or message. Words in [brackets] are filled in by the 
 **No balls left**
 > Ding-dong!
 >
-> You're out of SAFARI BALLS! Your contest is over.
+> You're out of PARK BALLS! Your contest is over.
 
 **The POKéMON fainted**
 > Your POKéMON can't go on. Your contest is over.
@@ -204,7 +203,7 @@ A slash is a new page. Each line starts with the rival's name in the game.
 - If the player wins and they come second: "You must have been so quiet out there! Teach me how!"
 
 **OTIS**
-- In the park: "I only came to read my newspaper on that bench. / Then somebody handed me twenty SAFARI BALLS."
+- In the park: "I only came to read my newspaper on that bench. / Then somebody handed me twenty PARK BALLS."
 - If they win: "Good heavens! And I only sat down for a moment!"
 - If the player wins and they come second: "Splendid work! I shall go back to my newspaper now."
 
@@ -234,7 +233,7 @@ A slash is a new page. Each line starts with the rival's name in the game.
 - If the player wins and they come second: "DOT tried her best. Your bug is really pretty, though!"
 
 **ROBBY**
-- In the park: "I threw half of my SAFARI BALLS at a tree. It looked just like a PINSIR!"
+- In the park: "I threw half of my PARK BALLS at a tree. It looked just like a PINSIR!"
 - If they win: "No way! And with my very last ball!"
 - If the player wins and they come second: "Whoa! Hey, can I borrow some of your luck?"
 

@@ -560,7 +560,7 @@ CeladonPark_Contest_EventScript_Otis_Text_0:
 	.string "OTIS: I only came to read my\n"
 	.string "newspaper on that bench.\p"
 	.string "Then somebody handed me twenty\n"
-	.string "SAFARI BALLS.$"
+	.string "PARK BALLS.$"
 
 CeladonPark_Contest_EventScript_Percy_Text_0:
 # 76 "data/maps/CeladonPark_Contest/scripts.pory"
@@ -592,7 +592,7 @@ CeladonPark_Contest_EventScript_Tilly_Text_0:
 
 CeladonPark_Contest_EventScript_Robby_Text_0:
 # 116 "data/maps/CeladonPark_Contest/scripts.pory"
-	.string "ROBBY: I threw half of my SAFARI\n"
+	.string "ROBBY: I threw half of my PARK\n"
 	.string "BALLS at a tree. It looked just\l"
 	.string "like a PINSIR!$"
 

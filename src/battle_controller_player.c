@@ -269,7 +269,7 @@ static void HandleInputChooseAction(void)
             BtlController_EmitTwoReturnValues(1, B_ACTION_USE_MOVE, 0);
             break;
         case 1:
-            if (IsBugContestRunning()) // no Bag in the contest, only its SAFARI BALLS
+            if (IsBugContestRunning()) // no Bag in the contest, only its PARK BALLS
             {
                 OpenBallMenu();
                 return;
@@ -3241,7 +3241,7 @@ static const struct OamData sBallMenuOamData = {
 
 static bool8 IsThrowableBall(u16 item)
 {
-    return IS_ITEM_POKEBALL(item) && item != ITEM_SAFARI_BALL;
+    return IS_ITEM_POKEBALL(item) && item != ITEM_SAFARI_BALL && item != ITEM_PARK_BALL;
 }
 
 // The next ball in Bag order after (step 1) or before (step -1) the given one, wrapping around
@@ -3278,7 +3278,7 @@ static u16 ChooseFirstBallToShow(void)
     s32 i;
 
     if (IsBugContestRunning())
-        return gNumSafariBalls != 0 ? ITEM_SAFARI_BALL : ITEM_NONE;
+        return gNumSafariBalls != 0 ? ITEM_PARK_BALL : ITEM_NONE;
     if (IsThrowableBall(ball) && CheckBagHasItem(ball, 1))
         return ball;
     for (i = 0; i < pocket->capacity; i++)

@@ -1617,20 +1617,20 @@
       "secondaryId": 0
     },
     {
-      "english": "????????",
-      "itemId": "ITEM_NONE",
+      "english": "PARK BALL",
+      "itemId": "ITEM_PARK_BALL",
       "price": 0,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "?????",
+      "description_english": "A special BALL that is used only in\\nCELADON PARK's BUG-CATCHING\\nCONTEST.",
       "importance": 0,
       "registrability": 0,
-      "pocket": "POCKET_ITEMS",
-      "type": "ITEM_TYPE_BAG_MENU",
-      "fieldUseFunc": "FieldUseFunc_OakStopsYou",
-      "battleUsage": 0,
-      "battleUseFunc": "NULL",
-      "secondaryId": 0
+      "pocket": "POCKET_POKE_BALLS",
+      "type": 12,
+      "fieldUseFunc": "NULL",
+      "battleUsage": 2,
+      "battleUseFunc": "BattleUseFunc_PokeBallEtc",
+      "secondaryId": 3
     },
     {
       "english": "????????",

@@ -252,4 +252,5 @@ static const u16 sItemTypeOrder[] =
     ITEM_NEST_BALL,
     ITEM_LUXURY_BALL,
     ITEM_SAFARI_BALL,
+    ITEM_PARK_BALL,
 };

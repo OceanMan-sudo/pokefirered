@@ -18,6 +18,7 @@ enum
     BALL_LUXURY,
     BALL_PREMIER,
     BALL_QUICK,
+    BALL_PARK,
     POKEBALL_COUNT
 };
 

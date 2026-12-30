@@ -9838,7 +9838,7 @@ static void Cmd_handleballthrow(void)
     gBattlerTarget = gBattlerAttacker ^ BIT_SIDE;
 
     // Remembered for the R button "throw the last ball" prompt
-    if (gLastUsedItem != ITEM_SAFARI_BALL
+    if (gLastUsedItem != ITEM_SAFARI_BALL && gLastUsedItem != ITEM_PARK_BALL
      && !(gBattleTypeFlags & (BATTLE_TYPE_OLD_MAN_TUTORIAL | BATTLE_TYPE_POKEDUDE)))
         VarSet(VAR_LAST_BALL_THROWN, gLastUsedItem);
 
@@ -9865,7 +9865,7 @@ static void Cmd_handleballthrow(void)
         u32 odds;
         u8 catchRate;
 
-        if (gLastUsedItem == ITEM_SAFARI_BALL && !IsBugContestRunning())
+        if (gLastUsedItem == ITEM_SAFARI_BALL)
             catchRate = gBattleStruct->safariCatchFactor * 1275 / 100;
         else
             catchRate = gSpeciesInfo[gBattleMons[gBattlerTarget].species].catchRate;
@@ -9915,6 +9915,9 @@ static void Cmd_handleballthrow(void)
             case ITEM_LUXURY_BALL:
             case ITEM_PREMIER_BALL:
                 ballMultiplier = 10;
+                break;
+            case ITEM_PARK_BALL: // the same as a SAFARI BALL
+                ballMultiplier = 15;
                 break;
             case ITEM_QUICK_BALL:
                 // 5x on the first turn of the battle

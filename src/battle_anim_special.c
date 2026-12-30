@@ -30,6 +30,7 @@
 #define TAG_PARTICLES_LUXURYBALL  55030
 #define TAG_PARTICLES_PREMIERBALL 55031
 #define TAG_PARTICLES_QUICKBALL   55032
+#define TAG_PARTICLES_PARKBALL    55033
 
 u32 gMonShrinkDuration;
 u16 gMonShrinkDelta;
@@ -130,6 +131,7 @@ const struct CompressedSpriteSheet gBallParticleSpritesheets[] =
     [BALL_LUXURY]  = {gBattleAnimSpriteGfx_Particles, 0x100, TAG_PARTICLES_LUXURYBALL},
     [BALL_PREMIER] = {gBattleAnimSpriteGfx_Particles, 0x100, TAG_PARTICLES_PREMIERBALL},
     [BALL_QUICK]   = {gBattleAnimSpriteGfx_Particles, 0x100, TAG_PARTICLES_QUICKBALL},
+    [BALL_PARK]    = {gBattleAnimSpriteGfx_Particles, 0x100, TAG_PARTICLES_PARKBALL},
 };
 
 const struct CompressedSpritePalette gBallParticlePalettes[] =
@@ -147,6 +149,7 @@ const struct CompressedSpritePalette gBallParticlePalettes[] =
     [BALL_LUXURY]  = {gBattleAnimSpritePal_CircleImpact, TAG_PARTICLES_LUXURYBALL},
     [BALL_PREMIER] = {gBattleAnimSpritePal_CircleImpact, TAG_PARTICLES_PREMIERBALL},
     [BALL_QUICK]   = {gBattleAnimSpritePal_CircleImpact, TAG_PARTICLES_QUICKBALL},
+    [BALL_PARK]    = {gBattleAnimSpritePal_CircleImpact, TAG_PARTICLES_PARKBALL},
 };
 
 static const union AnimCmd sAnim_RegularBall[] =
@@ -216,6 +219,7 @@ static const u8 sBallParticleAnimNums[] =
     [BALL_LUXURY]  = 4,
     [BALL_PREMIER] = 4,
     [BALL_QUICK]   = 0,
+    [BALL_PARK]    = 0,
 };
 
 static const TaskFunc sBallParticleAnimationFuncs[] =
@@ -233,6 +237,7 @@ static const TaskFunc sBallParticleAnimationFuncs[] =
     [BALL_LUXURY]  = GreatBallOpenParticleAnimation,
     [BALL_PREMIER] = PremierBallOpenParticleAnimation,
     [BALL_QUICK]   = PokeBallOpenParticleAnimation,
+    [BALL_PARK]    = PokeBallOpenParticleAnimation,
 };
 
 static const struct SpriteTemplate sBallParticlesSpriteTemplates[] =
@@ -354,6 +359,15 @@ static const struct SpriteTemplate sBallParticlesSpriteTemplates[] =
         .affineAnims = gDummySpriteAffineAnimTable,
         .callback = SpriteCallbackDummy,
     },
+    [BALL_PARK] = {
+        .tileTag = TAG_PARTICLES_PARKBALL,
+        .paletteTag = TAG_PARTICLES_PARKBALL,
+        .oam = &gOamData_AffineOff_ObjNormal_8x8,
+        .anims = sAnims_BallParticles,
+        .images = NULL,
+        .affineAnims = gDummySpriteAffineAnimTable,
+        .callback = SpriteCallbackDummy,
+    },
 };
 
 static const u16 sBallOpenFadeColors[] =
@@ -371,6 +385,7 @@ static const u16 sBallOpenFadeColors[] =
     [BALL_LUXURY]  = RGB(31, 17, 10),
     [BALL_PREMIER] = RGB(31, 9, 10),
     [BALL_QUICK]   = RGB(31, 22, 30),
+    [BALL_PARK]    = RGB(31, 22, 30),
 
     // Unused
     RGB_BLACK,
@@ -743,6 +758,9 @@ u8 ItemIdToBallId(u16 ballItem)
     case ITEM_QUICK_BALL:
     case POKEBALL_STORED_QUICK: // what a caught Pokémon stores
         return BALL_QUICK;
+    case ITEM_PARK_BALL:
+    case POKEBALL_STORED_PARK:
+        return BALL_PARK;
     case ITEM_POKE_BALL:
     default:
         return BALL_POKE;

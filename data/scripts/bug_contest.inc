@@ -282,7 +282,7 @@ BugContest_EventScript_Caught_Text_4:
 BugContest_EventScript_OutOfBalls_Text_0:
 # 39 "data/scripts/bug_contest.pory"
 	.string "Ding-dong!\p"
-	.string "You're out of SAFARI BALLS! Your\n"
+	.string "You're out of PARK BALLS! Your\n"
 	.string "contest is over.$"
 
 BugContest_EventScript_TimesUp_Text_0:

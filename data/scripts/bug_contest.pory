@@ -36,7 +36,7 @@ script BugContest_EventScript_OutOfBalls {
     lockall
     textcolor(NPC_TEXT_COLOR_NEUTRAL)
     playse(SE_DING_DONG)
-    msgbox(format("Ding-dong!\pYou're out of SAFARI BALLS! Your contest is over.", 200))
+    msgbox(format("Ding-dong!\pYou're out of PARK BALLS! Your contest is over.", 200))
     goto(BugContest_EventScript_End)
 }
 

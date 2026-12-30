@@ -65,7 +65,7 @@ script CeladonPark_Contest_EventScript_Hazel {
 script CeladonPark_Contest_EventScript_Otis {
     lock
     faceplayer
-    msgbox(format("OTIS: I only came to read my newspaper on that bench.\pThen somebody handed me twenty SAFARI BALLS.", 200))
+    msgbox(format("OTIS: I only came to read my newspaper on that bench.\pThen somebody handed me twenty PARK BALLS.", 200))
     release
     end
 }
@@ -113,7 +113,7 @@ script CeladonPark_Contest_EventScript_Tilly {
 script CeladonPark_Contest_EventScript_Robby {
     lock
     faceplayer
-    msgbox(format("ROBBY: I threw half of my SAFARI BALLS at a tree. It looked just like a PINSIR!", 200))
+    msgbox(format("ROBBY: I threw half of my PARK BALLS at a tree. It looked just like a PINSIR!", 200))
     release
     end
 }

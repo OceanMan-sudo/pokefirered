@@ -16,10 +16,11 @@
 #define ITEM_PREMIER_BALL 12
 
 // Balls past PREMIER BALL have item numbers above 15, but a Pokémon stores its ball in 4 bits,
-// so each one gets a stored ball number of its own (13-15 are free)
+// so each one gets a stored ball number of its own (only 15 is still free)
 #define POKEBALL_STORED_QUICK 13
-#define IS_ITEM_POKEBALL(item) (((item) >= ITEM_MASTER_BALL && (item) <= ITEM_PREMIER_BALL) || (item) == ITEM_QUICK_BALL)
-#define BALL_ITEM_TO_STORED(item) ((item) == ITEM_QUICK_BALL ? POKEBALL_STORED_QUICK : (item))
+#define POKEBALL_STORED_PARK  14
+#define IS_ITEM_POKEBALL(item) (((item) >= ITEM_MASTER_BALL && (item) <= ITEM_PREMIER_BALL) || (item) == ITEM_QUICK_BALL || (item) == ITEM_PARK_BALL)
+#define BALL_ITEM_TO_STORED(item) ((item) == ITEM_QUICK_BALL ? POKEBALL_STORED_QUICK : (item) == ITEM_PARK_BALL ? POKEBALL_STORED_PARK : (item))
 #define ITEM_POTION 13
 #define ITEM_ANTIDOTE 14
 #define ITEM_BURN_HEAL 15
@@ -108,7 +109,7 @@
 #define ITEM_LEAF_STONE 98
 #define ITEM_CASTELIACONE 99 // was ITEM_063 (unused): CINNABAR BEACH stall, works like LAVA COOKIE
 #define ITEM_BOTTLE_CAP 100 // was ITEM_064 (unused): raises one IV to 31, first prize of the bug-catching contest
-#define ITEM_065 101
+#define ITEM_PARK_BALL 101 // was ITEM_065 (unused): bug-catching contest only, never in the Bag
 #define ITEM_066 102
 #define ITEM_TINY_MUSHROOM 103
 #define ITEM_BIG_MUSHROOM 104

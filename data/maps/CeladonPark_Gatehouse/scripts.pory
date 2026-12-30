@@ -248,7 +248,7 @@ script CeladonPark_Gatehouse_EventScript_ContestReceptionist {
         release
         end
     }
-    msgbox(format("Welcome to CELADON PARK's BUG-CATCHING CONTEST!\pYou get one POKéMON, 20 SAFARI BALLS and 10 minutes.\pCatch the best BUG POKéMON you can find!\pThe healthier it is, the better it scores.", 200))
+    msgbox(format("Welcome to CELADON PARK's BUG-CATCHING CONTEST!\pYou get one POKéMON, 20 PARK BALLS and 10 minutes.\pCatch the best BUG POKéMON you can find!\pThe healthier it is, the better it scores.", 200))
     msgbox("Would you like to enter?", MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         goto(CeladonPark_Gatehouse_EventScript_ContestNo)
@@ -283,7 +283,7 @@ script CeladonPark_Gatehouse_EventScript_ContestChooseMon {
         msgbox("{STR_VAR_1} has fainted. It should\nrest first.")
         goto(CeladonPark_Gatehouse_EventScript_ContestChooseMon)
     }
-    msgbox(format("We'll look after your other POKéMON and your BAG until you're back.\pHere are your 20 SAFARI BALLS.\pReady? Good luck!", 200))
+    msgbox(format("We'll look after your other POKéMON and your BAG until you're back.\pHere are your 20 PARK BALLS.\pReady? Good luck!", 200))
     closemessage
     special(QuestLog_CutRecording)
     special(BugContest_Start)

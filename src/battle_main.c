@@ -4427,7 +4427,7 @@ static void HandleAction_UseItem(void)
     gLastUsedItem = gBattleBufferB[gBattlerAttacker][1] | (gBattleBufferB[gBattlerAttacker][2] << 8);
     if (IS_ITEM_POKEBALL(gLastUsedItem)) // is ball
     {
-        if (gLastUsedItem == ITEM_QUICK_BALL)
+        if (gLastUsedItem == ITEM_QUICK_BALL || gLastUsedItem == ITEM_PARK_BALL)
             gBattlescriptCurrInstr = gBattlescriptsForBallThrow[ITEM_POKE_BALL];
         else
             gBattlescriptCurrInstr = gBattlescriptsForBallThrow[gLastUsedItem];

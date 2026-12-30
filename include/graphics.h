@@ -5,8 +5,10 @@
 
 extern const u32 gBallGfx_Poke[];
 extern const u32 gBallGfx_Quick[];
+extern const u32 gBallGfx_Park[];
 extern const u32 gBallPal_Poke[];
 extern const u32 gBallPal_Quick[];
+extern const u32 gBallPal_Park[];
 extern const u32 gBallGfx_Great[];
 extern const u32 gBallPal_Great[];
 extern const u32 gBallGfx_Safari[];
@@ -3126,7 +3128,9 @@ extern const u32 gItemIconPalette_MewtwoCard[];
 extern const u32 gItemIcon_CharizardCard[];
 extern const u32 gItemIconPalette_CharizardCard[];
 extern const u32 gItemIcon_QuickBall[];
+extern const u32 gItemIcon_ParkBall[];
 extern const u32 gItemIconPalette_QuickBall[];
+extern const u32 gItemIconPalette_ParkBall[];
 extern const u32 gItemIcon_LifeOrb[];
 extern const u32 gItemIconPalette_LifeOrb[];
 extern const u32 gItemIcon_FairyFeather[];

@@ -1,7 +1,9 @@
 const u32 gBallGfx_Poke[] = INCBIN_U32("graphics/interface/ball/poke.4bpp.lz");
 const u32 gBallPal_Poke[] = INCBIN_U32("graphics/interface/ball/poke.gbapal.lz");
 const u32 gBallGfx_Quick[] = INCBIN_U32("graphics/interface/ball/quick.4bpp.lz");
+const u32 gBallGfx_Park[] = INCBIN_U32("graphics/interface/ball/park.4bpp.lz");
 const u32 gBallPal_Quick[] = INCBIN_U32("graphics/interface/ball/quick.gbapal.lz");
+const u32 gBallPal_Park[] = INCBIN_U32("graphics/interface/ball/park.gbapal.lz");
 
 const u32 gBallGfx_Great[] = INCBIN_U32("graphics/interface/ball/great.4bpp.lz");
 const u32 gBallPal_Great[] = INCBIN_U32("graphics/interface/ball/great.gbapal.lz");

@@ -1,56 +1,40 @@
 #!/usr/bin/env python3
-"""Draws the PARK BALL from FireRed's own POKe BALL sprites (throw sprite and Bag icon), in three looks for the owner to choose.
-python3 dev_scripts/park_ball/draw.py OUTDIR
-A plain gold (as in Gen 4), B gold with green sides, C gold with a white stripe."""
-import sys, warnings
+"""Draws the PARK BALL (30 December 2026) from FireRed's POKe BALL: the Bag icon is the owner's Sport Ball sprite from his ball
+sheet (that very ball with an S on it, so only the S is drawn here), and the throw sprite has the same colours and a small S.
+Run from the project folder: python3 dev_scripts/park_ball/draw.py"""
+import warnings
 from PIL import Image
 warnings.filterwarnings('ignore')
-out = sys.argv[1]
-THROW, ICON = 'graphics/interface/ball/poke.png', 'graphics/items/icons/poke_ball.png'
-# throw sprite: 1 dark, 2 shade, 3 main, 4 shine; accents 9 dark, 10 main (unused numbers of the palette)
-GOLD_T = {1: (172, 115, 0), 2: (213, 156, 0), 3: (255, 205, 24), 4: (255, 238, 139)}
-ACC_T = {'A': None, 'B': {9: (32, 115, 57), 10: (65, 172, 82)}, 'C': {9: (180, 180, 189), 10: (255, 255, 255)}}
-# icon: 9 shade, 10 main, 11 shine; 7 and 8 the red parts by the button; accents 13 dark, 14 main
-GOLD_I = {7: (148, 98, 24), 8: (180, 123, 24), 9: (222, 156, 16), 10: (255, 205, 41), 11: (255, 246, 164)}
-ACC_I = {'A': None, 'B': {13: (41, 123, 65), 14: (82, 189, 98)}, 'C': {13: (205, 205, 222), 14: (255, 255, 255)}}
+W, Y = 6, 11  # icon colours: white, yellow
+# (row, first column, colours) on the icon's 24x24 grid, read off the owner's sheet
+S_ICON = {6: (7, [Y, Y, W, W, W]), 7: (7, [Y, W, W, Y, None, Y, W]), 8: (7, [W, W, W, W]), 9: (7, [Y, Y, W, W, W, None, Y]),
+          10: (7, [W, Y, None, None, W, Y]), 11: (8, [W, W, W, Y])}
 
 
-def pal(im, colours):
-    p = (im.getpalette() + [0] * 768)[:768]
-    for i, c in colours.items():
-        p[i * 3:i * 3 + 3] = c
-    im.putpalette(p)
+def save_pal(path, colours):
+    open(path, 'w', newline='').write('JASC-PAL\r\n0100\r\n16\r\n' + ''.join('%d %d %d\r\n' % tuple(c) for c in colours))
 
 
-def accent_throw(look, x, y):
-    if look == 'B':   # sides
-        return abs(x - 7.5) >= 4 if y >= 16 or y > 2 else False
-    return x in (7, 8)  # C: a stripe down the middle
+ic = Image.open('graphics/items/icons/poke_ball.png').copy(); ic.info.clear()
+for y, (x, row) in S_ICON.items():
+    for i, v in enumerate(row):
+        if v is not None:
+            ic.putpixel((x + i, y), v)
+ic.save('graphics/items/icons/park_ball.png', bits=4)
+p = ic.getpalette()
+save_pal('graphics/items/icon_palettes/park_ball.pal', [p[i * 3:i * 3 + 3] for i in range(16)])
 
-
-for look in 'ABC':
-    im = Image.open(THROW).copy(); im.info.clear(); pal(im, GOLD_T)
-    if ACC_T[look]:
-        pal(im, ACC_T[look])
-        for y in list(range(3, 8)) + list(range(20, 25)):
-            for x in range(16):
-                v = im.getpixel((x, y))
-                if v in (1, 2, 3, 4) and accent_throw(look, x, y):
-                    im.putpixel((x, y), 9 if v in (1, 2) else 10)
-    im.save('%s/throw_%s.png' % (out, look))
-    ic = Image.open(ICON).copy(); ic.info.clear(); pal(ic, GOLD_I)
-    if ACC_I[look]:
-        pal(ic, ACC_I[look])
-        for y in range(3, 16):
-            for x in range(24):
-                v = ic.getpixel((x, y))
-                if v not in (7, 9, 10, 11):
-                    continue
-                if look == 'B':
-                    hit = abs(x - 11.5) >= 6 - (y - 4) * .12 and v != 11
-                else:
-                    c = 13.5 - ((y - 11) ** 2) * .03
-                    hit = abs(x - c) < 1.6
-                if hit:
-                    ic.putpixel((x, y), 13 if v in (7, 9) else 14)
-    ic.save('%s/icon_%s.png' % (out, look))
+th = Image.open('graphics/interface/ball/poke.png').copy(); th.info.clear()
+p = (th.getpalette() + [0] * 768)[:768]
+for i, c in {1: (189, 74, 32), 2: (222, 98, 49), 3: (255, 148, 57), 4: (255, 213, 57)}.items():
+    p[i * 3:i * 3 + 3] = c
+th.putpalette(p)
+for y, xs in {3: (5, 6, 7), 4: (4, 5), 5: (5, 6, 7), 6: (4, 7), 7: (4, 5)}.items():  # closed
+    for x in xs:
+        if 1 <= th.getpixel((x, y)) <= 4:
+            th.putpixel((x, y), 5)
+for y, xs in {21: (5, 6, 7), 22: (4, 5)}.items():  # open: the top of the S
+    for x in xs:
+        if 1 <= th.getpixel((x, y)) <= 4:
+            th.putpixel((x, y), 5)
+th.save('graphics/interface/ball/park.png', bits=4)
