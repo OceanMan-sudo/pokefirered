@@ -999,5 +999,5 @@ SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_Text_1:
 # 331 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "MOTHER: The UNOWN never meant to\n"
 	.string "hurt anybody. I'm sure of it.\p"
-	.string "They're at peace now, and we're all\n"
-	.string "safe. Thank you.$"
+	.string "They're safe now, and so are we.\n"
+	.string "Thank you.$"
