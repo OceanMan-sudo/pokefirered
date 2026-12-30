@@ -1,6 +1,6 @@
 # The lonely kid's wish (JIRACHI quest, second wish)
 
-**State:** **built (30 December 2026), waiting for the owner's test.** He is TORY. He approved the story, the dialogue, a yes/no before the two are given away, and the small fountain. The whole quest: [JIRACHI](2026-12-29_jirachi.md). Next after his test: the third wish, the grieving man.
+**State:** **built (30 December 2026), waiting for the owner's test (morning of 30 December).** Order of the wishes and awkward cases [checked](2026-12-29_jirachi.md#the-wishes-in-any-order-checked-by-claude-in-the-emulator-30-december-2026). He is TORY. He approved the story, the dialogue, a yes/no before the two are given away, and the small fountain. The whole quest: [JIRACHI](2026-12-29_jirachi.md). Next after his test: the third wish, the grieving man.
 
 ## The owner's idea
 - A lonely kid somewhere wishes he had friends; you give him a PLUSLE and a MINUN. (Not based on TORY by name; the owner didn't know him.)
