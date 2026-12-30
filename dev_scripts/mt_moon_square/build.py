@@ -1,7 +1,7 @@
 """MT. MOON SQUARE (29 December 2026): python3 dev_scripts/mt_moon_square/build.py <pokemonHnS folder>
 Run once from the project folder. Writes gTileset_MtMoonSquare (General's palettes plus Heart & Soul's lamp post, metatiles
 640-642, and the edge above the pond, 643), data/layouts/MtMoon_Square (square.txt's tiles with Heart & Soul's walkable squares) and data/layouts/MtMoon_Square_Shop.
-Porymap edits to the two maps are lost if it is run again."""
+The owner has edited the square in Porymap since (29 December): NEVER RUN THIS AGAIN, it would undo that and light_cells.py."""
 import os, shutil, struct, sys
 from PIL import Image
 H = sys.argv[1] + "/"
