@@ -1648,3 +1648,26 @@ const u16 gTilesetPalettes_MtMoonSquare[][16] =
 };
 
 const u32 gTilesetTiles_MtMoonSquare[] = INCBIN_U32("data/tilesets/secondary/mt_moon_square/tiles.4bpp.lz");
+
+// CELADON PARK (dev_scripts/celadon_park/build.py)
+const u16 gTilesetPalettes_CeladonPark[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_park/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_CeladonPark[] = INCBIN_U32("data/tilesets/secondary/celadon_park/tiles.4bpp.lz");

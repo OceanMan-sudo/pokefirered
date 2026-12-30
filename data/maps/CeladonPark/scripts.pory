@@ -1,0 +1,17 @@
+# CELADON PARK (29 December 2026): the map only. Texts are Claude's drafts; the owner reviews them.
+mapscripts CeladonPark_MapScripts {}
+
+script CeladonPark_EventScript_ParkSign {
+    msgbox(format("CELADON PARK\pA place to walk, rest and meet POKéMON. Please use the trash cans!", 200), MSGBOX_SIGN)
+    end
+}
+
+script CeladonPark_EventScript_GrassSign {
+    msgbox(format("CAUTION!\pWild POKéMON make their homes in the tall grass.", 200), MSGBOX_SIGN)
+    end
+}
+
+script CeladonPark_EventScript_TrainerTips {
+    msgbox(format("TRAINER TIPS\pThe grass north of the pond grows taller than a person. Listen for a rustle!", 200), MSGBOX_SIGN)
+    end
+}

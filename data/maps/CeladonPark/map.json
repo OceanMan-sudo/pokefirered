@@ -1,0 +1,61 @@
+{
+  "id": "MAP_CELADON_PARK",
+  "name": "CeladonPark",
+  "layout": "LAYOUT_CELADON_PARK",
+  "music": "MUS_CELADON",
+  "region_map_section": "MAPSEC_CELADON_CITY",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": 0,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 12,
+      "y": 49,
+      "elevation": 3,
+      "dest_map": "MAP_CELADON_PARK_GATEHOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 13,
+      "y": 49,
+      "elevation": 3,
+      "dest_map": "MAP_CELADON_PARK_GATEHOUSE",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 16,
+      "y": 45,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CeladonPark_EventScript_ParkSign"
+    },
+    {
+      "type": "sign",
+      "x": 31,
+      "y": 33,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CeladonPark_EventScript_GrassSign"
+    },
+    {
+      "type": "sign",
+      "x": 14,
+      "y": 4,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CeladonPark_EventScript_TrainerTips"
+    }
+  ]
+}

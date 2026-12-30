@@ -302,6 +302,7 @@
 #define MAP_SERENE_WOODS_PAST                    (71 | (3 << 8))
 #define MAP_CRYSTALMERE_PAST                     (72 | (3 << 8))
 #define MAP_MT_MOON_SQUARE                       (73 | (3 << 8))
+#define MAP_CELADON_PARK                         (74 | (3 << 8))
 
 // gMapGroup_IndoorPallet
 #define MAP_PALLET_TOWN_PLAYERS_HOUSE_1F   (0 | (4 << 8))
@@ -392,6 +393,7 @@
 #define MAP_CELADON_CITY_VITAMIN_HOUSE             (20 | (10 << 8))
 #define MAP_CELADON_CITY_BERRY_HOUSE               (21 | (10 << 8))
 #define MAP_CELADON_CITY_POKEBALL_SHOP             (22 | (10 << 8))
+#define MAP_CELADON_PARK_GATEHOUSE                 (23 | (10 << 8))
 
 // gMapGroup_IndoorFuchsia
 #define MAP_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE (0 | (11 << 8))

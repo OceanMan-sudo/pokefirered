@@ -611,7 +611,7 @@ static const struct CreditsOverworldCmd sOverworldCmd_Route10[] = {
 };
 
 static const struct CreditsOverworldCmd sOverworldCmd_CeladonCity[] = {
-    CREDITSOVWLDLOADMAP(CELADON_CITY, 48, 16, 1),
+    CREDITSOVWLDLOADMAP(CELADON_CITY, 48, 20, 1),
     CREDITSOVWLDSCROLL(-1, 0, 0x0500), // Scroll left
     CREDITSOVWLDEND
 };

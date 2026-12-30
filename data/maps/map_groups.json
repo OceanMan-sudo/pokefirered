@@ -340,7 +340,8 @@
     "Crystalmere",
     "SereneWoodsPast",
     "CrystalmerePast",
-    "MtMoon_Square"
+    "MtMoon_Square",
+    "CeladonPark"
   ],
   "gMapGroup_IndoorPallet": [
     "PalletTown_PlayersHouse_1F",
@@ -430,7 +431,8 @@
     "CeladonCity_Hotel",
     "CeladonCity_VitaminHouse",
     "CeladonCity_BerryHouse",
-    "CeladonCity_PokeballShop"
+    "CeladonCity_PokeballShop",
+    "CeladonPark_Gatehouse"
   ],
   "gMapGroup_IndoorFuchsia": [
     "FuchsiaCity_SafariZone_Entrance",

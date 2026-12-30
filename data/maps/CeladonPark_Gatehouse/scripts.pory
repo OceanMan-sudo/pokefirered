@@ -1,0 +1,18 @@
+# The gatehouse between Celadon City and CELADON PARK (29 December 2026). Texts are Claude's drafts; the owner reviews them.
+mapscripts CeladonPark_Gatehouse_MapScripts {}
+
+script CeladonPark_Gatehouse_EventScript_Attendant {
+    lock
+    faceplayer
+    msgbox(format("Welcome to CELADON PARK! We're open day and night, so please take your time.", 200))
+    release
+    end
+}
+
+script CeladonPark_Gatehouse_EventScript_OldMan {
+    lock
+    faceplayer
+    msgbox(format("I walk around the pond every single day. Then I sit down here for twice as long.", 200))
+    release
+    end
+}

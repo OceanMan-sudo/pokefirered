@@ -127,6 +127,11 @@ script CeladonBerryHouse {
     end
 }
 
+script CeladonCity_EventScript_ParkSign {
+    msgbox("CELADON PARK\nStraight ahead!", MSGBOX_SIGN)
+    end
+}
+
 script YeOlde {
     msgbox("CELADON CITY POKé BALL SHOP", MSGBOX_SIGN)
     end
@@ -219,7 +224,7 @@ script CeladonCity_EventScript_ChangesBeauty {
 
 script CeladonCity_EventScript_ChangesBeautyMenu {
     // Menu on the right edge (left 28 is moved left by its width) so it doesn't cover the player (owner, 8 December)
-    dynmultichoice(28, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, CeladonCity_Text_ChangesMenuNutrition, CeladonCity_Text_ChangesMenuBerryHouse, CeladonCity_Text_ChangesMenuGameCorner, CeladonCity_Text_ChangesMenuDeptStore, CeladonCity_Text_ChangesMenuExit)
+    dynmultichoice(28, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, CeladonCity_Text_ChangesMenuNutrition, CeladonCity_Text_ChangesMenuBerryHouse, CeladonCity_Text_ChangesMenuGameCorner, CeladonCity_Text_ChangesMenuDeptStore, CeladonCity_Text_ChangesMenuPark, CeladonCity_Text_ChangesMenuExit)
     switch (var(VAR_RESULT)) {
         case 0:
             msgbox(format("CELADON NUTRITION sells berries and vitamins that shape how your POKéMON grow. They even stock rare berries!"))
@@ -229,6 +234,8 @@ script CeladonCity_EventScript_ChangesBeautyMenu {
             msgbox(format("The GAME CORNER has four brand-new games! Win enough COINS and you can trade them for rare POKéMON and items."))
         case 3:
             msgbox(format("Every floor of the DEPT. STORE has changed. There's even a RETRO GAMES floor on 3F now!"))
+        case 4:
+            msgbox(format("CELADON PARK is just past the gatehouse at the north end of the city. It has a big pond, and it's lovely at night, too!", 200))
         default:
             goto(CeladonCity_EventScript_ChangesBeautyBye)
     }
@@ -248,6 +255,7 @@ text CeladonCity_Text_ChangesMenuNutrition { "NUTRITION" }
 text CeladonCity_Text_ChangesMenuBerryHouse { "BERRY HOUSE" }
 text CeladonCity_Text_ChangesMenuGameCorner { "GAME CORNER" }
 text CeladonCity_Text_ChangesMenuDeptStore { "DEPT. STORE" }
+text CeladonCity_Text_ChangesMenuPark { "CELADON PARK" }
 text CeladonCity_Text_ChangesMenuExit { "EXIT" }
 
 // Actor at (55, 9) (8 December 2026): gives the KING'S ROCK once for listening to his

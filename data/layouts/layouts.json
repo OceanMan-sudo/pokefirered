@@ -797,7 +797,7 @@
       "id": "LAYOUT_CELADON_CITY",
       "name": "CeladonCity_Layout",
       "width": 60,
-      "height": 40,
+      "height": 44,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
@@ -5100,6 +5100,30 @@
       "secondary_tileset": "gTileset_GenericBuilding2",
       "border_filepath": "data/layouts/MtMoon_Square_Shop/border.bin",
       "blockdata_filepath": "data/layouts/MtMoon_Square_Shop/map.bin"
+    },
+    {
+      "id": "LAYOUT_CELADON_PARK",
+      "name": "CeladonPark_Layout",
+      "width": 48,
+      "height": 56,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_CeladonPark",
+      "border_filepath": "data/layouts/CeladonPark/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonPark/map.bin"
+    },
+    {
+      "id": "LAYOUT_CELADON_PARK_GATEHOUSE",
+      "name": "CeladonPark_Gatehouse_Layout",
+      "width": 13,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding2",
+      "border_filepath": "data/layouts/CeladonPark_Gatehouse/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonPark_Gatehouse/map.bin"
     }
   ]
 }

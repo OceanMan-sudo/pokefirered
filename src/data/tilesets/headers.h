@@ -876,3 +876,15 @@ const struct Tileset gTileset_MtMoonSquare =
     .metatileAttributes = gMetatileAttributes_MtMoonSquare,
     .callback = NULL,
 };
+
+// CELADON PARK (dev_scripts/celadon_park/build.py)
+const struct Tileset gTileset_CeladonPark =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_CeladonPark,
+    .palettes = gTilesetPalettes_CeladonPark,
+    .metatiles = gMetatiles_CeladonPark,
+    .metatileAttributes = gMetatileAttributes_CeladonPark,
+    .callback = InitTilesetAnim_CeladonPark,
+};

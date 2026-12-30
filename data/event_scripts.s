@@ -1500,5 +1500,7 @@ Text_TestMsg::
 	.include "data/maps/CrystalmerePast/scripts.inc"
 	.include "data/maps/MtMoon_Square/scripts.inc"
 	.include "data/maps/MtMoon_Square_Shop/scripts.inc"
+	.include "data/maps/CeladonPark/scripts.inc"
+	.include "data/maps/CeladonPark_Gatehouse/scripts.inc"
 	.include "data/maps/CinnabarIsland_LegendsHouse/scripts.inc"
 	.include "data/maps/PowerPlant/text.inc"

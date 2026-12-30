@@ -17,6 +17,7 @@ extern const struct Tileset gTileset_SeviiIslands123;
 extern const struct Tileset gTileset_SeviiIslands45;
 extern const struct Tileset gTileset_SeviiIslands67;
 extern const struct Tileset gTileset_MtMoonSquare;
+extern const struct Tileset gTileset_CeladonPark;
 
 static const struct WindowLight sWindowLights_General[] = {{2, 15, 15}, {3, 8, 12}};
 
@@ -562,6 +563,22 @@ static const u32 sWindowTiles_MtMoonSquare_Normal[][8] =
     {0xAAA60000, 0xAAC70000, 0xAC700000, 0x77000000, 0x57700000, 0x77470000, 0x57700000, 0x77000000},
 };
 
+static const struct WindowLight sWindowLights_CeladonPark[] = {{7, 8, 8}};
+
+static const u16 sWindowTileIds_CeladonPark[] = {1020, 1021};
+
+static const u32 sWindowTiles_CeladonPark_Lit[][8] =
+{
+    {0x70000000, 0x27700000, 0x47570000, 0x56767000, 0x77666700, 0x56666700, 0x55677000, 0x66687000},
+    {0x88860000, 0x88870000, 0x88700000, 0x77000000, 0x47700000, 0x77470000, 0x47700000, 0x77000000},
+};
+
+static const u32 sWindowTiles_CeladonPark_Normal[][8] =
+{
+    {0x70000000, 0x27700000, 0x47570000, 0x56767000, 0x77666700, 0x56666700, 0x55677000, 0x66687000},
+    {0x88860000, 0x88870000, 0x88700000, 0x77000000, 0x47700000, 0x77470000, 0x47700000, 0x77000000},
+};
+
 static const struct WindowTiles sWindowTiles[] =
 {
     {&gTileset_General, sWindowLights_General, sWindowTileIds_General, sWindowTiles_General_Lit, sWindowTiles_General_Normal, ARRAY_COUNT(sWindowTileIds_General), ARRAY_COUNT(sWindowLights_General)},
@@ -581,4 +598,5 @@ static const struct WindowTiles sWindowTiles[] =
     {&gTileset_SeviiIslands45, sWindowLights_SeviiIslands45, sWindowTileIds_SeviiIslands45, sWindowTiles_SeviiIslands45_Lit, sWindowTiles_SeviiIslands45_Normal, ARRAY_COUNT(sWindowTileIds_SeviiIslands45), ARRAY_COUNT(sWindowLights_SeviiIslands45)},
     {&gTileset_SeviiIslands67, sWindowLights_SeviiIslands67, sWindowTileIds_SeviiIslands67, sWindowTiles_SeviiIslands67_Lit, sWindowTiles_SeviiIslands67_Normal, ARRAY_COUNT(sWindowTileIds_SeviiIslands67), ARRAY_COUNT(sWindowLights_SeviiIslands67)},
     {&gTileset_MtMoonSquare, NULL, sWindowTileIds_MtMoonSquare, sWindowTiles_MtMoonSquare_Lit, sWindowTiles_MtMoonSquare_Normal, ARRAY_COUNT(sWindowTileIds_MtMoonSquare), 0},
+    {&gTileset_CeladonPark, sWindowLights_CeladonPark, sWindowTileIds_CeladonPark, sWindowTiles_CeladonPark_Lit, sWindowTiles_CeladonPark_Normal, ARRAY_COUNT(sWindowTileIds_CeladonPark), ARRAY_COUNT(sWindowLights_CeladonPark)},
 };

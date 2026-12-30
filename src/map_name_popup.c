@@ -17,6 +17,7 @@ static void MapNamePopupPrintMapNameOnWindow(u16 windowId);
 static u8 *MapNamePopupAppendFloorNum(u8 *dest, s8 flags);
 
 static const u8 sText_MtMoonSquare[] = _("MT. MOON SQUARE");
+static const u8 sText_CeladonPark[] = _("CELADON PARK");
 
 #define tState              data[0]
 #define tTimer              data[1]
@@ -202,6 +203,8 @@ static void MapNamePopupPrintMapNameOnWindow(u16 windowId)
     // On the Town Map it is part of MT. MOON (29 December 2026)
     if (gMapHeader.mapLayoutId == LAYOUT_MT_MOON_SQUARE)
         ptr = StringCopy(mapName, sText_MtMoonSquare);
+    if (gMapHeader.mapLayoutId == LAYOUT_CELADON_PARK) // part of CELADON CITY
+        ptr = StringCopy(mapName, sText_CeladonPark);
     if (gMapHeader.floorNum != 0)
     {
         ptr = MapNamePopupAppendFloorNum(ptr, gMapHeader.floorNum);

@@ -31,6 +31,7 @@ struct Lamp
 
 extern const struct Tileset gTileset_CeladonCity;
 extern const struct Tileset gTileset_MtMoonSquare;
+extern const struct Tileset gTileset_CeladonPark;
 extern u8 gPaletteDecompressionBuffer[];
 
 static const struct Lamp sLamps[] =
@@ -38,6 +39,11 @@ static const struct Lamp sLamps[] =
     {&gTileset_CeladonCity, 0x324, 4, 18},  // Cycling Road, lamp to the right of its post
     {&gTileset_CeladonCity, 0x32C, 12, 18}, // the same, to the left
     {&gTileset_MtMoonSquare, 0x280, 8, 18}, // MT. MOON SQUARE, beside the gift shop
+    {&gTileset_CeladonPark, 0x2DA, 8, 18}, // CELADON PARK: the same lamp in front of different ground
+    {&gTileset_CeladonPark, 0x2DB, 8, 18},
+    {&gTileset_CeladonPark, 0x2DD, 8, 18},
+    {&gTileset_CeladonPark, 0x2DE, 8, 18},
+    {&gTileset_CeladonPark, 0x2DF, 8, 18},
 };
 
 static const u32 sLampLight_Gfx[] = INCBIN_U32("graphics/field_effects/pics/lamp_light.4bpp");

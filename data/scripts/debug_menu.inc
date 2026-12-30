@@ -159,7 +159,7 @@ EventScript_DebugWarpTowns5::
 
 EventScript_DebugWarpTowns6::
 	call EventScript_DebugBeforeWarp
-	warp MAP_CELADON_CITY, 48, 12
+	warp MAP_CELADON_CITY, 48, 16
 	waitstate
 	releaseall
 	end

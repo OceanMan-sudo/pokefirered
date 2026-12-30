@@ -221,6 +221,55 @@ static const u16 *const sTilesetAnims_CeladonGym_Flowers[] = {
     sTilesetAnims_CeladonGym_Flowers_Frame1
 };
 
+// CELADON PARK: Heart & Soul's animations
+static const u16 sTilesetAnims_CeladonPark_LargeFountain_Frame0[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/large_fountain/0.4bpp");
+static const u16 sTilesetAnims_CeladonPark_LargeFountain_Frame1[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/large_fountain/1.4bpp");
+static const u16 sTilesetAnims_CeladonPark_LargeFountain_Frame2[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/large_fountain/2.4bpp");
+static const u16 sTilesetAnims_CeladonPark_LargeFountain_Frame3[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/large_fountain/3.4bpp");
+
+static const u16 *const sTilesetAnims_CeladonPark_LargeFountain[] = {
+    sTilesetAnims_CeladonPark_LargeFountain_Frame0,
+    sTilesetAnims_CeladonPark_LargeFountain_Frame1,
+    sTilesetAnims_CeladonPark_LargeFountain_Frame2,
+    sTilesetAnims_CeladonPark_LargeFountain_Frame3
+};
+
+static const u16 sTilesetAnims_CeladonPark_SmallFountain_Frame0[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/small_fountain/0.4bpp");
+static const u16 sTilesetAnims_CeladonPark_SmallFountain_Frame1[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/small_fountain/1.4bpp");
+static const u16 sTilesetAnims_CeladonPark_SmallFountain_Frame2[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/small_fountain/2.4bpp");
+static const u16 sTilesetAnims_CeladonPark_SmallFountain_Frame3[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/small_fountain/3.4bpp");
+static const u16 sTilesetAnims_CeladonPark_SmallFountain_Frame4[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/small_fountain/4.4bpp");
+
+static const u16 *const sTilesetAnims_CeladonPark_SmallFountain[] = {
+    sTilesetAnims_CeladonPark_SmallFountain_Frame0,
+    sTilesetAnims_CeladonPark_SmallFountain_Frame1,
+    sTilesetAnims_CeladonPark_SmallFountain_Frame2,
+    sTilesetAnims_CeladonPark_SmallFountain_Frame3,
+    sTilesetAnims_CeladonPark_SmallFountain_Frame4
+};
+
+static const u16 sTilesetAnims_CeladonPark_RedFlower_Frame0[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/red_flower/0.4bpp");
+static const u16 sTilesetAnims_CeladonPark_RedFlower_Frame1[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/red_flower/1.4bpp");
+static const u16 sTilesetAnims_CeladonPark_RedFlower_Frame2[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/red_flower/2.4bpp");
+
+static const u16 *const sTilesetAnims_CeladonPark_RedFlower[] = {
+    sTilesetAnims_CeladonPark_RedFlower_Frame0,
+    sTilesetAnims_CeladonPark_RedFlower_Frame1,
+    sTilesetAnims_CeladonPark_RedFlower_Frame2,
+    sTilesetAnims_CeladonPark_RedFlower_Frame1
+};
+
+static const u16 sTilesetAnims_CeladonPark_YellowFlower_Frame0[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/yellow_flower/0.4bpp");
+static const u16 sTilesetAnims_CeladonPark_YellowFlower_Frame1[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/yellow_flower/1.4bpp");
+static const u16 sTilesetAnims_CeladonPark_YellowFlower_Frame2[] = INCBIN_U16("data/tilesets/secondary/celadon_park/anim/yellow_flower/2.4bpp");
+
+static const u16 *const sTilesetAnims_CeladonPark_YellowFlower[] = {
+    sTilesetAnims_CeladonPark_YellowFlower_Frame2,
+    sTilesetAnims_CeladonPark_YellowFlower_Frame1,
+    sTilesetAnims_CeladonPark_YellowFlower_Frame0,
+    sTilesetAnims_CeladonPark_YellowFlower_Frame1
+};
+
 static void ResetTilesetAnimBuffer(void)
 {
     sTilesetDMA3TransferBufferSize = 0;
@@ -340,6 +389,45 @@ void InitTilesetAnim_CeladonCity(void)
     sSecondaryTilesetAnimCounter = 0;
     sSecondaryTilesetAnimCounterMax = 120;
     sSecondaryTilesetAnimCallback = TilesetAnim_CeladonCity;
+}
+
+static void QueueAnimTiles_CeladonPark_LargeFountain(u16 timer)
+{
+    AppendTilesetAnimToBuffer(sTilesetAnims_CeladonPark_LargeFountain[timer % ARRAY_COUNT(sTilesetAnims_CeladonPark_LargeFountain)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(728)), 8 * TILE_SIZE_4BPP);
+}
+
+static void QueueAnimTiles_CeladonPark_SmallFountain(u16 timer)
+{
+    AppendTilesetAnimToBuffer(sTilesetAnims_CeladonPark_SmallFountain[timer % ARRAY_COUNT(sTilesetAnims_CeladonPark_SmallFountain)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(744)), 8 * TILE_SIZE_4BPP);
+}
+
+static void QueueAnimTiles_CeladonPark_RedFlower(u16 timer)
+{
+    AppendTilesetAnimToBuffer(sTilesetAnims_CeladonPark_RedFlower[timer % ARRAY_COUNT(sTilesetAnims_CeladonPark_RedFlower)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(736)), 4 * TILE_SIZE_4BPP);
+}
+
+static void QueueAnimTiles_CeladonPark_YellowFlower(u16 timer)
+{
+    AppendTilesetAnimToBuffer(sTilesetAnims_CeladonPark_YellowFlower[timer % ARRAY_COUNT(sTilesetAnims_CeladonPark_YellowFlower)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(740)), 4 * TILE_SIZE_4BPP);
+}
+
+static void TilesetAnim_CeladonPark(u16 timer)
+{
+    if (timer % 10 == 0)
+        QueueAnimTiles_CeladonPark_LargeFountain(timer / 10);
+    if (timer % 12 == 1)
+        QueueAnimTiles_CeladonPark_SmallFountain(timer / 12);
+    if (timer % 16 == 2)
+        QueueAnimTiles_CeladonPark_RedFlower(timer / 16);
+    if (timer % 16 == 12)
+        QueueAnimTiles_CeladonPark_YellowFlower(timer / 16);
+}
+
+void InitTilesetAnim_CeladonPark(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 960;
+    sSecondaryTilesetAnimCallback = TilesetAnim_CeladonPark;
 }
 
 static void QueueAnimTiles_SilphCo_Fountain(u16 timer)
