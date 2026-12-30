@@ -261,7 +261,8 @@ void LampLights_KeepColors(void)
     CpuCopy16(&gPlttBufferFaded[offset], (u16 *)gPaletteDecompressionBuffer + offset, NUM_COLORS * 2);
 
     // CELADON PARK's lamps are drawn above people, so that you can walk behind them, and so above the light as well:
-    // here the light goes straight into their colours. It takes part in fades, as it comes from the light's own colour
+    // here the light goes straight into their colours. It takes part in fades, as it comes from the light's own colour.
+    // The foot of a lamp is under the light, so it has the same colours in palette 12, or it would be lit twice
     if (gMapHeader.mapLayout->secondaryTileset == &gTileset_CeladonPark)
     {
         u32 light = gPlttBufferFaded[offset + NUM_COLORS - 1];

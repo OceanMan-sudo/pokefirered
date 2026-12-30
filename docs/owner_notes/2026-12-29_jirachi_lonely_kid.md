@@ -10,7 +10,7 @@
 
 ## As built (30 December; [picture](2026-12-30_tory_quest.png))
 - **Note:** the right CLEFAIRY; chime and count as MOLLY's (`FLAG_JIRACHI_WISH_RIGHT`, `FLAG_JIRACHI_TOLD_WISH_RIGHT`).
-- **Gatehouse** (`CeladonPark_Gatehouse/scripts.pory`): TORY at (10, 9) while `VAR_JIRACHI_QUEST` is 2 and the wish is open. His whole story once per visit; other lines with none or only one of the two. With both: a yes/no that says they stay for good. The player walks to (9, 11), the scene plays, and the three run out to the park.
+- **Gatehouse** (`CeladonPark_Gatehouse/scripts.pory`): TORY at (10, 9) from the start of the game (owner, 30 December) until the wish is granted; before `VAR_JIRACHI_QUEST` 2 he only tells of the stampede. His whole story once per visit; other lines with none or only one of the two. With both: a yes/no that says they stay for good. The player walks to (9, 11), the scene plays, and the three run out to the park.
 - **Safeguards** (`CheckMonsForTory`, `GiveMonsToTory`, `src/field_specials.c`): Eggs don't count; another POKeMON that can battle must stay; held items go back to the BAG, and nothing happens if one is MAIL or doesn't fit; with several PLUSLE or MINUN the lowest-level one goes.
 - **Park** (`CeladonPark/scripts.pory`): TORY at (18, 45) by the small fountain, PLUSLE and MINUN walking on row 47.
 - **DEOXYS (owner's idea):** its sprite uses a shared colour slot, so it fits. With DEOXYS in the party, talking to TORY brings it out, every time, as with MOLLY and ENTEI. The first time he recognises the green light that kept him company (from the movie; `FLAG_TORY_MET_DEOXYS`). **These lines are Claude's and not reviewed yet**, like "Let's go and play in the park!", the yes/no text, the "still together" line and MINUN's trash can.

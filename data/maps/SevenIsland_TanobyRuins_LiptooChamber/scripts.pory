@@ -182,6 +182,15 @@ script SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue {
     textcolor(NPC_TEXT_COLOR_FEMALE)
     msgbox(format("MOLLY: I made a wish! And ENTEI came and saved you!", 200))
     closemessage
+    # A little star twinkles over them, as at CLIVE's headstone (owner)
+    delay(20)
+    playse(SE_SHINY)
+    setfieldeffectargument(0, 11)
+    setfieldeffectargument(1, 4)
+    setfieldeffectargument(2, 1)
+    dofieldeffect(FLDEFF_SPARKLE)
+    waitfieldeffect(FLDEFF_SPARKLE)
+    waitse
     applymovement(LOCALID_MOLLY, Common_Movement_WalkInPlaceFasterRight)
     applymovement(LOCALID_MOLLY_FATHER, Common_Movement_WalkInPlaceFasterRight)
     applymovement(LOCALID_MOLLY_MOTHER, Common_Movement_WalkInPlaceFasterRight)

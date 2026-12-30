@@ -1,6 +1,7 @@
 # The gatehouse between Celadon City and CELADON PARK (29 December 2026). Texts are Claude's drafts; the owner reviews them.
-# TORY's wish (owner, 30 December 2026; docs/owner_notes/2026-12-29_jirachi_lonely_kid.md). He is here once the CLEFAIRY's notes are
-# out (VAR_JIRACHI_QUEST 2) and until FLAG_JIRACHI_WISH_RIGHT; then he is in the park, by the small fountain.
+# TORY's wish (owner, 30 December 2026; docs/owner_notes/2026-12-29_jirachi_lonely_kid.md). He is here from the start of the game
+# until FLAG_JIRACHI_WISH_RIGHT; then he is in the park, by the small fountain. He tells of his two friends, and the wish can be
+# granted, only once the CLEFAIRY's notes are out (VAR_JIRACHI_QUEST 2).
 const LOCALID_GATE_TORY = 3
 const LOCALID_GATE_PLUSLE = 4
 const LOCALID_GATE_MINUN = 5
@@ -9,7 +10,7 @@ mapscripts CeladonPark_Gatehouse_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
         setflag(FLAG_TEMP_2)
         setflag(FLAG_TEMP_3)
-        if (var(VAR_JIRACHI_QUEST) >= 2 && !flag(FLAG_JIRACHI_WISH_RIGHT)) {
+        if (!flag(FLAG_JIRACHI_WISH_RIGHT)) {
             clearflag(FLAG_TEMP_2)
         }
     }
@@ -20,10 +21,15 @@ script CeladonPark_Gatehouse_EventScript_Tory {
     lockall
     applymovement(LOCALID_GATE_TORY, Common_Movement_FacePlayer)
     waitmovement(0)
+    if (var(VAR_JIRACHI_QUEST) < 2) {
+        msgbox(CeladonPark_Gatehouse_Text_ToryAfraid)
+        goto(CeladonPark_Gatehouse_EventScript_ToryEnd)
+    }
     specialvar(VAR_0x8009, CheckMonsForTory)
     if (!flag(FLAG_TEMP_6)) { # his whole story once per visit
         setflag(FLAG_TEMP_6)
-        msgbox(format("TORY: Oh! You're a TRAINER… Your POKéMON won't come out, will they?\p…Sorry. I like POKéMON. I really do.\pBut when I was little, I got caught in a stampede. Now I freeze up whenever one gets close.\pBack home in HOENN, I had two friends who never gave up on me.\pOne had red ears and one had blue, and sparks flew whenever they played.\pBut we got separated…\pI wish I weren't so scared. Then maybe I could go and find them.", 200))
+        msgbox(CeladonPark_Gatehouse_Text_ToryAfraid)
+        msgbox(format("Back home in HOENN, I had two friends who never gave up on me.\pOne had red ears and one had blue, and sparks flew whenever they played.\pBut we got separated…\pI wish I weren't so scared. Then maybe I could go and find them.", 200))
     } elif (var(VAR_0x8009) == 0) {
         msgbox(format("TORY: One had red ears and one had blue…\pI hope they're still together.", 200))
     }
@@ -39,12 +45,18 @@ script CeladonPark_Gatehouse_EventScript_Tory {
             msgbox(format("PLUSLE and MINUN are looking at TORY.\pBut you need another POKéMON that can battle before you give them away.", 200))
             textcolor(NPC_TEXT_COLOR_DEFAULT)
     }
+    goto(CeladonPark_Gatehouse_EventScript_ToryEnd)
+}
+
+script CeladonPark_Gatehouse_EventScript_ToryEnd {
     closemessage
     applymovement(LOCALID_GATE_TORY, Common_Movement_WalkInPlaceFasterUp)
     waitmovement(0)
     releaseall
     end
 }
+
+text CeladonPark_Gatehouse_Text_ToryAfraid { format("TORY: Oh! You're a TRAINER… Your POKéMON won't come out, will they?\p…Sorry. I like POKéMON. I really do.\pBut when I was little, I got caught in a stampede. Now I freeze up whenever one gets close.", 200) }
 
 script CeladonPark_Gatehouse_EventScript_ToryAsk {
     textcolor(NPC_TEXT_COLOR_NEUTRAL)
@@ -74,7 +86,9 @@ script CeladonPark_Gatehouse_EventScript_ToryScene {
     }
     closemessage
     getplayerxy(VAR_0x8006, VAR_0x8007)
-    if (var(VAR_0x8007) == 10) {
+    if (var(VAR_0x8007) == 8) {
+        applymovement(OBJ_EVENT_ID_PLAYER, CeladonPark_Gatehouse_Movement_PlayerFromAbove)
+    } elif (var(VAR_0x8007) == 10) {
         applymovement(OBJ_EVENT_ID_PLAYER, CeladonPark_Gatehouse_Movement_PlayerFromBelow)
     } elif (var(VAR_0x8006) == 9) {
         applymovement(OBJ_EVENT_ID_PLAYER, CeladonPark_Gatehouse_Movement_PlayerFromLeft)
@@ -154,6 +168,15 @@ script CeladonPark_Gatehouse_EventScript_ToryScene {
     waitmoncry
     msgbox(format("TORY: Ha ha! Hey, that tickles!\pI'm not scared… I'm not scared anymore!", 200))
     closemessage
+    # A little star twinkles over his head, as at CLIVE's headstone (owner)
+    delay(20)
+    playse(SE_SHINY)
+    setfieldeffectargument(0, 11)
+    setfieldeffectargument(1, 7)
+    setfieldeffectargument(2, 1)
+    dofieldeffect(FLDEFF_SPARKLE)
+    waitfieldeffect(FLDEFF_SPARKLE)
+    waitse
     applymovement(LOCALID_GATE_TORY, Common_Movement_WalkInPlaceFasterDown)
     waitmovement(0)
     msgbox(format("TORY: Thank you, {PLAYER}!\pPLUSLE, MINUN, come on! Let's go and play in the park!", 200))
@@ -173,6 +196,7 @@ script CeladonPark_Gatehouse_EventScript_ToryScene {
     end
 }
 
+movement CeladonPark_Gatehouse_Movement_PlayerFromAbove { walk_left walk_down * 3 walk_in_place_faster_up }
 movement CeladonPark_Gatehouse_Movement_PlayerFromLeft { walk_down * 2 walk_in_place_faster_up }
 movement CeladonPark_Gatehouse_Movement_PlayerFromRight { walk_down * 2 walk_left * 2 walk_in_place_faster_up }
 movement CeladonPark_Gatehouse_Movement_PlayerFromBelow { walk_down walk_left walk_in_place_faster_up }

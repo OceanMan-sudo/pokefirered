@@ -1,6 +1,6 @@
 # JIRACHI, wish 3: CLIVE
 
-**State:** built 30 December 2026, checked in an emulator, **waits for the owner's test**. The whole quest: [JIRACHI](2026-12-29_jirachi.md)
+**State:** built 30 December 2026, **tested by the owner the same day, "works great"**; he loves the star. He may still change some dialogue. The whole quest: [JIRACHI](2026-12-29_jirachi.md)
 
 ## Decided (owner, 30 December)
 - The man is **CLIVE** (C. S. Lewis's first name). Ideas from *A Grief Observed*, never quoted.

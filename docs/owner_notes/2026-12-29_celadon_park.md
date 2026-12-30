@@ -35,7 +35,7 @@ Option A of the four below, in new spots because the benches stood in front of t
 - **Rose**, right of the entrance path: (27-31, 37-40), door (29, 40), `CeladonPark_RoseCottage`. A three-square path centred on the door (owner); for it the two right benches moved one square right and the trash can to (25, 42).
 - **Green**, on the quiet lawn: (40-44, 16-19), door (42, 19), `CeladonPark_GreenCottage`. The lone tree is gone. **The owner swapped the roofs on 30 December**: at first green stood by the entrance.
 - **Inside:** FireRed's standard house, one own copy each, empty; edit freely in Porymap. **One will be the gym leader rematch house (later), the other perhaps the lonely boy's home** (owner, 30 December); which is which is not said. Claude's suggestion: rose by the entrance for the rematches, green on the lawn for the boy.
-- **Colours:** palettes 10 (rose roof) and 11 (the Route 5 card shop's own green); 8 more colours sit in the lamps' palette 7. Palette 12 is free. The attic windows light up at night.
+- **Colours:** palettes 10 (rose roof) and 11 (the Route 5 card shop's own green); 8 more colours sit in the lamps' palette 7. Palette 12 is the lamp feet's since 30 December. The attic windows light up at night.
 - Made once by `dev_scripts/celadon_park/cottages.py`, then `move_lamp_tiles.py`: an opening door is drawn into tiles 1016-1023, where the lamps were, so they flickered. Tiles 1016-1023 must stay unused.
 - Checked in an emulator: both doors in and out, day and night, both items and the hidden path still reachable.
 

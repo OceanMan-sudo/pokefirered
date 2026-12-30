@@ -1,6 +1,7 @@
 # MT. MOON SQUARE (owner, 29 December 2026; docs/owner_notes/2026-12-29_jirachi.md). VAR_JIRACHI_QUEST: 0 nothing, 1 the CLEFAIRY
 # went out of Mt. Moon 1F, 2 JIRACHI was seen and the three CLEFAIRY have their notes, 3 the player has JIRACHI. All of it is
-# at night only. The gate's triggers (row 18) must cover the whole way into the garden.
+# at night only. The gate's triggers (row 18) must cover the whole way into the garden. They only start the first scene; the last
+# one (JIRACHI joins) starts when the player has read the third finished note, with any of the three CLEFAIRY (owner, 30 December).
 # A step trigger that starts a script which changes nothing starts it again every frame, and the player can't move any more. So the
 # rows on both sides of the gate (17 and 19) run ReadyGate, which stops nobody, and it sets VAR_TEMP_1 to 2 only if there is a scene.
 const LOCALID_SQUARE_CLEFAIRY_LEFT = 1
@@ -32,30 +33,18 @@ script MtMoon_Square_EventScript_Sign {
 
 script MtMoon_Square_EventScript_ReadyGate {
     setvar(VAR_TEMP_1, 0)
-    if (var(VAR_JIRACHI_QUEST) == 3) {
-        end
-    }
-    if (var(VAR_JIRACHI_QUEST) == 2 && (!flag(FLAG_JIRACHI_WISH_LEFT) || !flag(FLAG_JIRACHI_WISH_RIGHT) || !flag(FLAG_JIRACHI_WISH_BOTTOM))) {
+    if (var(VAR_JIRACHI_QUEST) >= 2) {
         end
     }
     specialvar(VAR_RESULT, IsNightForEvents)
     if (var(VAR_RESULT) == FALSE) {
         end
     }
-    if (flag(FLAG_TEMP_6)) { # told once that there is no room
-        specialvar(VAR_RESULT, HasRoomForGiftMon)
-        if (var(VAR_RESULT) == FALSE) {
-            end
-        }
-    }
     setvar(VAR_TEMP_1, 2)
     end
 }
 
 script MtMoon_Square_EventScript_Gate {
-    if (var(VAR_JIRACHI_QUEST) == 2) {
-        goto(MtMoon_Square_EventScript_WishesCameTrue)
-    }
     lockall
     setvar(VAR_TEMP_1, 0)
     special(QuestLog_CutRecording)
@@ -125,6 +114,15 @@ script MtMoon_Square_EventScript_StepInside {
 
 # The camera is over the pond, and goes back to the player with it
 script MtMoon_Square_EventScript_JirachiComesDown {
+    call(MtMoon_Square_EventScript_JirachiAppears)
+    applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiToPlayer)
+    applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraFromPond)
+    waitmovement(OBJ_EVENT_ID_CAMERA)
+    waitmovement(LOCALID_SQUARE_JIRACHI)
+    return
+}
+
+script MtMoon_Square_EventScript_JirachiAppears {
     playse(SE_M_MOONLIGHT)
     clearflag(FLAG_TEMP_5)
     addobject(LOCALID_SQUARE_JIRACHI)
@@ -133,50 +131,92 @@ script MtMoon_Square_EventScript_JirachiComesDown {
     playmoncry(SPECIES_JIRACHI, CRY_MODE_ENCOUNTER)
     waitmoncry
     delay(20)
-    applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiToPlayer)
-    applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraFromPond)
-    waitmovement(OBJ_EVENT_ID_CAMERA)
-    waitmovement(LOCALID_SQUARE_JIRACHI)
     return
+}
+
+# After every finished note. All three read: JIRACHI comes, wherever the player stands. The player first goes to a fixed square:
+# (13, 17) below the bottom CLEFAIRY, or two below the left one (8, 13) or the right one (18, 13)
+script MtMoon_Square_EventScript_AfterFinishedNote {
+    call(MtMoon_Square_EventScript_WishesToGo)
+    if (flag(FLAG_JIRACHI_TOLD_WISH_LEFT) && flag(FLAG_JIRACHI_TOLD_WISH_RIGHT) && flag(FLAG_JIRACHI_TOLD_WISH_BOTTOM)) {
+        goto(MtMoon_Square_EventScript_WishesCameTrue)
+    }
+    release
+    end
 }
 
 script MtMoon_Square_EventScript_WishesCameTrue {
     lockall
-    setvar(VAR_TEMP_1, 0)
     specialvar(VAR_RESULT, HasRoomForGiftMon)
     if (var(VAR_RESULT) == FALSE) {
-        setflag(FLAG_TEMP_6)
         msgbox(format("The pond is shimmering…\pYou may need room for another POKéMON.", 200))
         closemessage
         releaseall
         end
     }
+    closemessage
     special(QuestLog_CutRecording)
-    call(MtMoon_Square_EventScript_StepInside)
-    # If night fell while the player was here, they aren't out yet
-    if (flag(FLAG_TEMP_4)) {
-        clearflag(FLAG_TEMP_2)
-        clearflag(FLAG_TEMP_3)
-        clearflag(FLAG_TEMP_4)
-        playse(SE_LEDGE)
-        addobject(LOCALID_SQUARE_CLEFAIRY_BOTTOM)
-        applymovement(LOCALID_SQUARE_CLEFAIRY_BOTTOM, MtMoon_Square_Movement_ClefairyHop)
-        waitmovement(0)
-    }
     playmoncry(SPECIES_CLEFAIRY, CRY_MODE_NORMAL)
-    applymovement(LOCALID_SQUARE_CLEFAIRY_BOTTOM, MtMoon_Square_Movement_ClefairyDance)
+    applymovement(VAR_LAST_TALKED, MtMoon_Square_Movement_ClefairyDance)
     waitmovement(0)
     waitmoncry
-    msgbox(format("All three wishes have come true!", 200))
-    closemessage
-    # It makes room in front of the player
-    applymovement(LOCALID_SQUARE_CLEFAIRY_BOTTOM, MtMoon_Square_Movement_ClefairyAside)
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    if (var(VAR_LAST_TALKED) == LOCALID_SQUARE_CLEFAIRY_LEFT) {
+        if (var(VAR_0x8005) == 10) {
+            applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_LeftFromAbove)
+        } elif (var(VAR_0x8005) == 11) {
+            applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_LeftFromSide)
+        } else {
+            applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_SideFromBelow)
+        }
+    } elif (var(VAR_LAST_TALKED) == LOCALID_SQUARE_CLEFAIRY_RIGHT) {
+        if (var(VAR_0x8005) == 10) {
+            applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_RightFromAbove)
+        } elif (var(VAR_0x8005) == 11) {
+            applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_RightFromSide)
+        } else {
+            applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_SideFromBelow)
+        }
+    } else {
+        if (var(VAR_0x8005) == 15) {
+            applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_BottomFromAbove)
+        } elif (var(VAR_0x8004) == 12) {
+            applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_BottomFromLeft)
+        } elif (var(VAR_0x8004) == 14) {
+            applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_BottomFromRight)
+        }
+    }
+    waitmovement(0)
+    if (var(VAR_LAST_TALKED) == LOCALID_SQUARE_CLEFAIRY_BOTTOM) {
+        # It makes room in front of the player
+        applymovement(LOCALID_SQUARE_CLEFAIRY_BOTTOM, MtMoon_Square_Movement_ClefairyAside)
+    } else {
+        applymovement(VAR_LAST_TALKED, MtMoon_Square_Movement_ClefairyBack)
+    }
     waitmovement(0)
     special(SpawnCameraObject)
-    applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraToPond)
+    if (var(VAR_LAST_TALKED) == LOCALID_SQUARE_CLEFAIRY_LEFT) {
+        applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraLeftToPond)
+    } elif (var(VAR_LAST_TALKED) == LOCALID_SQUARE_CLEFAIRY_RIGHT) {
+        applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraRightToPond)
+    } else {
+        applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraToPond)
+    }
     waitmovement(0)
     delay(30)
-    call(MtMoon_Square_EventScript_JirachiComesDown)
+    call(MtMoon_Square_EventScript_JirachiAppears)
+    if (var(VAR_LAST_TALKED) == LOCALID_SQUARE_CLEFAIRY_LEFT) {
+        applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiToLeft)
+        applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraLeftFromPond)
+    } elif (var(VAR_LAST_TALKED) == LOCALID_SQUARE_CLEFAIRY_RIGHT) {
+        applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiToRight)
+        applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraRightFromPond)
+    } else {
+        applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiToPlayer)
+        applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraFromPond)
+    }
+    waitmovement(OBJ_EVENT_ID_CAMERA)
+    waitmovement(LOCALID_SQUARE_JIRACHI)
     special(RemoveCameraObject)
     applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiHop)
     waitmovement(0)
@@ -245,7 +285,7 @@ script MtMoon_Square_EventScript_ClefairyLeft {
             msgbox(MtMoon_Square_Text_StarOnNote)
             msgbox(MtMoon_Square_Text_MollyWishGranted)
         }
-        call(MtMoon_Square_EventScript_WishesToGo)
+        goto(MtMoon_Square_EventScript_AfterFinishedNote)
     } else {
         msgbox(format("“Someone has made a wish!\pA girl named MOLLY has lost her parents. She waits for them in the TANOBY RUINS.\pFulfill the wish, and save MOLLY's family from the spell of the UNOWN!”", 200))
     }
@@ -272,7 +312,7 @@ script MtMoon_Square_EventScript_ClefairyRight {
             msgbox(MtMoon_Square_Text_StarOnNote)
             msgbox(MtMoon_Square_Text_ToryWishGranted)
         }
-        call(MtMoon_Square_EventScript_WishesToGo)
+        goto(MtMoon_Square_EventScript_AfterFinishedNote)
     } else {
         msgbox(format("“Someone has made a wish!\pA boy named TORY, in the gatehouse of CELADON PARK, is afraid of POKéMON.\pFulfill the wish, and help TORY find his courage!”", 200))
     }
@@ -299,7 +339,7 @@ script MtMoon_Square_EventScript_ClefairyBottom {
             msgbox(MtMoon_Square_Text_StarOnNote)
             msgbox(MtMoon_Square_Text_CliveWishGranted)
         }
-        call(MtMoon_Square_EventScript_WishesToGo)
+        goto(MtMoon_Square_EventScript_AfterFinishedNote)
     } else {
         msgbox(format("“Someone has made a wish!\pA man named CLIVE is grieving at a headstone in the POKéMON TOWER.\pFulfill the wish, and help make CLIVE's pain a little easier to bear!”", 200))
     }
@@ -317,16 +357,16 @@ script MtMoon_Square_EventScript_ClefairyNote {
     return
 }
 
-# After a finished wish's text: how many of the three are left
+# After a finished wish's text: how many of the three notes are left to finish (one counts once the player has read its star)
 script MtMoon_Square_EventScript_WishesToGo {
     setvar(VAR_0x8008, 3)
-    if (flag(FLAG_JIRACHI_WISH_LEFT)) {
+    if (flag(FLAG_JIRACHI_TOLD_WISH_LEFT)) {
         subvar(VAR_0x8008, 1)
     }
-    if (flag(FLAG_JIRACHI_WISH_RIGHT)) {
+    if (flag(FLAG_JIRACHI_TOLD_WISH_RIGHT)) {
         subvar(VAR_0x8008, 1)
     }
-    if (flag(FLAG_JIRACHI_WISH_BOTTOM)) {
+    if (flag(FLAG_JIRACHI_TOLD_WISH_BOTTOM)) {
         subvar(VAR_0x8008, 1)
     }
     switch (var(VAR_0x8008)) {
@@ -371,3 +411,19 @@ movement MtMoon_Square_Movement_JirachiHop { jump_in_place_down jump_in_place_do
 movement MtMoon_Square_Movement_ClefairyHop { jump_in_place_down delay_8 }
 movement MtMoon_Square_Movement_ClefairyDance { jump_in_place_left jump_in_place_right jump_in_place_down delay_8 }
 movement MtMoon_Square_Movement_ClefairyAside { walk_left face_right }
+
+movement MtMoon_Square_Movement_ClefairyBack { walk_up walk_in_place_faster_down }
+movement MtMoon_Square_Movement_LeftFromAbove { walk_left walk_down * 3 walk_right walk_in_place_faster_up }
+movement MtMoon_Square_Movement_LeftFromSide { walk_down * 2 walk_right walk_in_place_faster_up }
+movement MtMoon_Square_Movement_RightFromAbove { walk_right walk_down * 3 walk_left walk_in_place_faster_up }
+movement MtMoon_Square_Movement_RightFromSide { walk_down * 2 walk_left walk_in_place_faster_up }
+movement MtMoon_Square_Movement_SideFromBelow { walk_down walk_in_place_faster_up }
+movement MtMoon_Square_Movement_BottomFromAbove { walk_right walk_down * 2 walk_left walk_in_place_faster_up }
+movement MtMoon_Square_Movement_BottomFromLeft { walk_down walk_right walk_in_place_faster_up }
+movement MtMoon_Square_Movement_BottomFromRight { walk_down walk_left walk_in_place_faster_up }
+movement MtMoon_Square_Movement_CameraLeftToPond { walk_right * 4 }
+movement MtMoon_Square_Movement_CameraLeftFromPond { walk_left * 4 }
+movement MtMoon_Square_Movement_CameraRightToPond { walk_left * 4 }
+movement MtMoon_Square_Movement_CameraRightFromPond { walk_right * 4 }
+movement MtMoon_Square_Movement_JirachiToLeft { walk_down walk_left * 5 face_down }
+movement MtMoon_Square_Movement_JirachiToRight { walk_down walk_right * 5 face_down }

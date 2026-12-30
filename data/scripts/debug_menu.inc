@@ -1029,22 +1029,27 @@ EventScript_DebugLegendJirachi::
 	setflag FLAG_SYS_GAME_CLEAR
 	setvar VAR_JIRACHI_QUEST, 0
 	clearflag FLAG_JIRACHI_WISH_LEFT
-	clearflag FLAG_JIRACHI_TOLD_WISH_LEFT
 	clearflag FLAG_JIRACHI_WISH_RIGHT
 	clearflag FLAG_JIRACHI_WISH_BOTTOM
+	clearflag FLAG_JIRACHI_TOLD_WISH_LEFT
+	clearflag FLAG_JIRACHI_TOLD_WISH_RIGHT
+	clearflag FLAG_JIRACHI_TOLD_WISH_BOTTOM
 	call EventScript_DebugBeforeWarp
 	warp MAP_MT_MOON_1F, 43, 27
 	waitstate
 	releaseall
 	end
 
-@ To the garden of MT. MOON SQUARE with all three wishes granted: at night, the gate starts the ending
+@ To the garden of MT. MOON SQUARE with all three wishes granted and no finished note read: at night, the third one read starts the ending
 EventScript_DebugLegendJirachiEnd::
 	setflag FLAG_SYS_GAME_CLEAR
 	setvar VAR_JIRACHI_QUEST, 2
 	setflag FLAG_JIRACHI_WISH_LEFT
 	setflag FLAG_JIRACHI_WISH_RIGHT
 	setflag FLAG_JIRACHI_WISH_BOTTOM
+	clearflag FLAG_JIRACHI_TOLD_WISH_LEFT
+	clearflag FLAG_JIRACHI_TOLD_WISH_RIGHT
+	clearflag FLAG_JIRACHI_TOLD_WISH_BOTTOM
 	call EventScript_DebugBeforeWarp
 	warp MAP_MT_MOON_SQUARE, 13, 21
 	waitstate

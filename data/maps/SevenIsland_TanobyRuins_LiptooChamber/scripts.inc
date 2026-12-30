@@ -345,543 +345,559 @@ SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue::
 	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue_Text_11
 # 184 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	closemessage
-# 185 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 1, Common_Movement_WalkInPlaceFasterRight
 # 186 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 2, Common_Movement_WalkInPlaceFasterRight
+	delay 20
 # 187 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 3, Common_Movement_WalkInPlaceFasterRight
+	playse SE_SHINY
 # 188 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	waitmovement 0
+	setfieldeffectargument 0, 11
 # 189 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	textcolor NPC_TEXT_COLOR_FEMALE
+	setfieldeffectargument 1, 4
 # 190 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue_Text_12
+	setfieldeffectargument 2, 1
 # 191 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	closemessage
+	dofieldeffect FLDEFF_SPARKLE
 # 192 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	playmoncry SPECIES_ENTEI, CRY_MODE_NORMAL
+	waitfieldeffect FLDEFF_SPARKLE
 # 193 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 4, SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHopLeft
+	waitse
 # 194 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	waitmovement 0
+	applymovement 1, Common_Movement_WalkInPlaceFasterRight
 # 195 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	waitmoncry
+	applymovement 2, Common_Movement_WalkInPlaceFasterRight
 # 196 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	call SevenIsland_TanobyRuins_LiptooChamber_EventScript_EnteiReturns
+	applymovement 3, Common_Movement_WalkInPlaceFasterRight
 # 197 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, SevenIsland_TanobyRuins_LiptooChamber_Movement_CameraToPlayer
-# 198 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmovement 0
+# 198 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
 # 199 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	special RemoveCameraObject
+	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue_Text_12
 # 200 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 1, Common_Movement_FaceDown
+	closemessage
 # 201 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 2, Common_Movement_FaceDown
+	playmoncry SPECIES_ENTEI, CRY_MODE_NORMAL
 # 202 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 3, Common_Movement_FaceDown
+	applymovement 4, SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHopLeft
 # 203 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmovement 0
 # 204 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
+	waitmoncry
 # 205 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	call SevenIsland_TanobyRuins_LiptooChamber_EventScript_EnteiReturns
+# 206 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	applymovement OBJ_EVENT_ID_CAMERA, SevenIsland_TanobyRuins_LiptooChamber_Movement_CameraToPlayer
+# 207 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	waitmovement 0
+# 208 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	special RemoveCameraObject
+# 209 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	applymovement 1, Common_Movement_FaceDown
+# 210 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	applymovement 2, Common_Movement_FaceDown
+# 211 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	applymovement 3, Common_Movement_FaceDown
+# 212 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	waitmovement 0
+# 213 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 214 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	releaseall
 	end
 
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Blast::
-# 211 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 220 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	playmoncry SPECIES_ENTEI, CRY_MODE_ENCOUNTER
-# 212 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 221 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	delay 20
-# 213 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 222 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	setvar VAR_0x8004, 4
-# 214 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 223 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	setvar VAR_0x8006, 4
-# 215 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 224 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	setvar VAR_0x8007, 0
-# 216 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 225 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	playse SE_M_FLAMETHROWER
-# 217 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 226 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	special DoFireballAtWall
-# 218 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 227 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitstate
-# 219 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 228 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	call SevenIsland_TanobyRuins_LiptooChamber_EventScript_UnownCry
 	return
 
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_UnownCry::
-# 224 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 233 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmoncry
-# 225 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 234 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	playmoncry SPECIES_UNOWN, CRY_MODE_ENCOUNTER
-# 226 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 235 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	setvar VAR_0x8004, 2
-# 227 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 236 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	setvar VAR_0x8005, 1
-# 228 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 237 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	setvar VAR_0x8006, 8
-# 229 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 238 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	setvar VAR_0x8007, 3
-# 230 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 239 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	special ShakeScreen
-# 231 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 240 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitstate
-# 232 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 241 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmoncry
 	return
 
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly::
-# 238 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 247 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	getplayerxy VAR_0x8006, VAR_0x8007
-# 239 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 248 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	compare VAR_0x8007, 5
 	goto_if_eq SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_2
-# 241 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 250 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	compare VAR_0x8006, 10
 	goto_if_eq SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_3
-# 243 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 252 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	compare VAR_0x8006, 12
 	goto_if_eq SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_4
-# 246 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 255 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_1:
-# 248 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 257 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmovement 0
 	return
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_2:
-# 240 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 249 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromAbove
 	goto SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_1
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_3:
-# 242 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 251 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromLeft
 	goto SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_1
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_4:
-# 244 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 253 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromRight
 	goto SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerBelowMolly_1
 
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches::
-# 254 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 263 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	getplayerxy VAR_0x8006, VAR_0x8007
-# 255 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 264 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	compare VAR_0x8007, 5
 	goto_if_eq SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches_2
-# 258 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 267 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerWatchesFromBelow
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches_1:
-# 260 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 269 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmovement 0
 	return
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches_2:
-# 256 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 265 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerWatchesFromAbove
 	goto SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches_1
 
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_EnteiReturns::
-# 265 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 274 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	playse SE_BALL_OPEN
-# 266 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 275 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	setvar VAR_0x8004, 4
-# 267 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 276 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	special SpawnBallPuffAtObject
-# 268 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 277 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	removeobject 4
-# 269 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 278 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	setflag FLAG_TEMP_4
-# 270 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 279 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	delay 20
 	return
 
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy::
-# 275 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 284 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_0
-# 276 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 285 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	compare VAR_0x8009, TRUE
 	goto_if_eq SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_2
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_1:
-# 312 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 321 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	closemessage
-# 313 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 322 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	applymovement 1, Common_Movement_FaceDown
-# 314 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 323 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmovement 0
-# 315 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 324 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	releaseall
 	end
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_2:
-# 277 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	closemessage
-# 278 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	special QuestLog_CutRecording
-# 279 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	call SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches
-# 280 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	setobjectxyperm 4, 14, 7
-# 281 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	clearflag FLAG_TEMP_4
-# 282 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	playse SE_BALL_OPEN
-# 283 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	addobject 4
-# 284 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	turnobject 4, DIR_WEST
-# 285 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	setvar VAR_0x8004, 4
 # 286 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	special SpawnBallPuffAtObject
+	closemessage
 # 287 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	playmoncry SPECIES_ENTEI, CRY_MODE_NORMAL
+	special QuestLog_CutRecording
 # 288 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	waitmoncry
+	call SevenIsland_TanobyRuins_LiptooChamber_EventScript_PlayerWatches
 # 289 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyHappyHop
+	setobjectxyperm 4, 14, 7
 # 290 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	waitmovement 0
+	clearflag FLAG_TEMP_4
 # 291 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_1
+	playse SE_BALL_OPEN
 # 292 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	closemessage
+	addobject 4
 # 293 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyToEntei
+	turnobject 4, DIR_WEST
 # 294 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	waitmovement 0
+	setvar VAR_0x8004, 4
 # 295 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets
+	special SpawnBallPuffAtObject
 # 296 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	waitmovement 0
-# 297 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	playmoncry SPECIES_ENTEI, CRY_MODE_NORMAL
-# 298 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 299 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_2
-# 300 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	closemessage
-# 301 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 297 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmoncry
+# 298 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyHappyHop
+# 299 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	waitmovement 0
+# 300 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_1
+# 301 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	closemessage
 # 302 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets
+	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyToEntei
 # 303 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmovement 0
 # 304 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	textcolor NPC_TEXT_COLOR_FEMALE
+	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets
 # 305 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_3
-# 306 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	closemessage
-# 307 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	call SevenIsland_TanobyRuins_LiptooChamber_EventScript_EnteiReturns
-# 308 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
-	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyBack
-# 309 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	waitmovement 0
+# 306 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	playmoncry SPECIES_ENTEI, CRY_MODE_NORMAL
+# 307 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+# 308 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_2
+# 309 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	closemessage
 # 310 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	waitmoncry
+# 311 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets
+# 312 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	waitmovement 0
+# 313 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 314 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_3
+# 315 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	closemessage
+# 316 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	call SevenIsland_TanobyRuins_LiptooChamber_EventScript_EnteiReturns
+# 317 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	applymovement 1, SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyBack
+# 318 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	waitmovement 0
+# 319 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	textcolor NPC_TEXT_COLOR_DEFAULT
 	goto SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_1
 
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father::
-# 320 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 329 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	lock
-# 321 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 330 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	faceplayer
-# 322 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 331 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	goto_if_set FLAG_TEMP_5, SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father_2
-# 325 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 334 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father_Text_1
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father_1:
-# 327 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 336 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	release
 	end
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father_2:
-# 323 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 332 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father_Text_0
 	goto SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father_1
 
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother::
-# 332 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 341 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	lock
-# 333 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 342 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	faceplayer
-# 334 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 343 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	goto_if_set FLAG_TEMP_5, SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_2
-# 337 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 346 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_Text_1
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_1:
-# 339 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 348 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	release
 	end
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_2:
-# 335 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 344 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	msgbox SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_Text_0
 	goto SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_1
 
 
-# 343 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 352 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromLeft:
-# 343 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 352 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 343 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 352 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 343 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 352 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 344 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 353 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromRight:
-# 344 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 353 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 344 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 353 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 344 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 353 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 345 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyAside:
-# 345 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 345 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 345 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 345 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 345 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 345 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_faster_right
 	step_end
 
-# 346 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerAside:
-# 346 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 346 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 346 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 346 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 346 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_faster_left
 	step_end
 
-# 347 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_CameraToMiddle:
-# 347 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 347 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 347 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 347 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 347 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_up
 	step_end
 
-# 348 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 357 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_CameraToPlayer:
-# 348 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 357 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 348 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 357 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 348 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 357 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 348 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 357 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 348 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 357 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
 	step_end
 
-# 349 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 358 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHop:
-# 349 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 358 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	jump_in_place_down
 	step_end
 
-# 350 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 359 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHopUp:
-# 350 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 359 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	jump_in_place_up
 	step_end
 
-# 351 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 360 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiHopLeft:
-# 351 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 360 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	jump_in_place_left
 	step_end
 
-# 352 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiLeapLeft:
-# 352 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	jump_2_left
-# 352 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	face_up
-# 352 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	delay_8
 	step_end
 
-# 353 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 362 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_EnteiLeapRightTwice:
-# 353 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 362 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	jump_2_right
-# 353 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 362 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	jump_2_right
-# 353 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 362 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	face_up
-# 353 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 362 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	delay_8
 	step_end
 
-# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 363 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyCheer:
-# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 363 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	jump_in_place_right
-# 354 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 363 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	jump_in_place_right
 	step_end
 
-# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyRuns:
-# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_fast_right
-# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_fast_right
-# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_fast_right
-# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_fast_right
-# 355 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_fast_up
 	step_end
 
-# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_Dazed:
-# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	face_left
-# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	delay_16
-# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	face_right
-# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	delay_16
-# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	face_left
-# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	delay_16
-# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	face_down
-# 356 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	delay_16
 	step_end
 
-# 357 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 366 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyHappyHop:
-# 357 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 366 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	face_right
-# 357 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 366 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	jump_in_place_right
 	step_end
 
-# 358 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 367 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyToEntei:
-# 358 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 367 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 358 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 367 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 358 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 367 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
 	step_end
 
-# 359 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 368 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets:
-# 359 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 368 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_slow_right
-# 359 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 368 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_slow_right
 	step_end
 
-# 360 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 369 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyBack:
-# 360 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 369 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 360 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 369 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 360 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 369 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_up
 	step_end
 
-# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 370 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromAbove:
-# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 370 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
-# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 370 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 370 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 370 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 361 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 370 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 362 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 371 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerWatchesFromBelow:
-# 362 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 371 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 362 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 371 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_faster_right
 	step_end
 
-# 363 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 372 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerWatchesFromAbove:
-# 363 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 372 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 363 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 372 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_left
-# 363 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 372 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 363 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 372 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 363 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 372 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_right
 	step_end
 
-# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 373 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_FatherToMolly:
-# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 373 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 373 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 364 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 373 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_faster_right
 	step_end
 
-# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 374 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 SevenIsland_TanobyRuins_LiptooChamber_Movement_MotherToMolly:
-# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 374 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 374 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_down
-# 365 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 374 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_faster_left
 	step_end
 
@@ -966,35 +982,35 @@ SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue_Text_11:
 	.string "came and saved you!$"
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Rescue_Text_12:
-# 190 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 199 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "Thank you, {PLAYER}! Thank you,\n"
 	.string "ENTEI!$"
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_0:
-# 275 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 284 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "MOLLY: We're all together again!\n"
 	.string "Thank you, {PLAYER}!$"
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_1:
-# 291 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 300 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "MOLLY: ENTEI! You came to see me!$"
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_2:
-# 299 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 308 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "MOLLY is petting ENTEI.\p"
 	.string "ENTEI rumbles happily.$"
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_MollyHappy_Text_3:
-# 305 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 314 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "MOLLY: Hee hee! You're so warm!$"
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father_Text_0:
-# 323 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 332 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "FATHER: The letters are still\n"
 	.string "spinning when I close my eyes…$"
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father_Text_1:
-# 325 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 334 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "FATHER: You freed us from the spell\n"
 	.string "of the UNOWN. I can't thank you\l"
 	.string "enough.\p"
@@ -1004,11 +1020,11 @@ SevenIsland_TanobyRuins_LiptooChamber_EventScript_Father_Text_1:
 	.string "Never again.$"
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_Text_0:
-# 335 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 344 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "MOTHER: How long was I gone?$"
 
 SevenIsland_TanobyRuins_LiptooChamber_EventScript_Mother_Text_1:
-# 337 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+# 346 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	.string "MOTHER: The UNOWN never meant to\n"
 	.string "hurt anybody. I'm sure of it.\p"
 	.string "They're safe now, and so are we.\n"
