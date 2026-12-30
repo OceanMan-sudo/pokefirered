@@ -35,7 +35,7 @@
 Entering, the ball box, first and second catch, every way to end (RETIRE, door, time up in the field and in battle, last ball, fainting in the field and in battle), all four prizes, no catch, a full party with a nickname in the PC, closed doors, the daily limit, evening and night, the table over 1,500 POKeMON, the score formula 200 times, the BOTTLE CAP from the Bag. Leaving in an unforeseen way (debug warp) gives the party back too. **Not checked:** how the song sounds to a person, evolving during the contest.
 
 ## For testing
-Debug menu: BATTLE, LEGENDARY, **BUG CONTEST** (near the end of the list): daytime, at the counter, with another contest today.
+Debug menu: PROGRESS, **BUG CONTEST** (last in the list; moved from BATTLE, LEGENDARY at the owner's request): daytime, at the counter, with another contest today.
 
 ## Technical
 [SYSTEMS.md](../../SYSTEMS.md), row "Bug-catching contest". Assessment and sources: [CELADON PARK](2026-12-29_celadon_park.md#bug-catching-contest-assessed-and-approved-30-december).
