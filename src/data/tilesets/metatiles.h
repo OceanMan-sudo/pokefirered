@@ -231,3 +231,6 @@ const u32 gMetatileAttributes_FarawayIsland[] = INCBIN_U32("data/tilesets/second
 
 const u16 gMetatiles_SereneWoods[] = INCBIN_U16("data/tilesets/secondary/serene_woods/metatiles.bin");
 const u32 gMetatileAttributes_SereneWoods[] = INCBIN_U32("data/tilesets/secondary/serene_woods/metatile_attributes.bin");
+
+const u16 gMetatiles_MtMoonSquare[] = INCBIN_U16("data/tilesets/secondary/mt_moon_square/metatiles.bin");
+const u32 gMetatileAttributes_MtMoonSquare[] = INCBIN_U32("data/tilesets/secondary/mt_moon_square/metatile_attributes.bin");

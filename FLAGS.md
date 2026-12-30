@@ -9,11 +9,13 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | Number | Name | Used by |
 |---|---|---|
 | 0x40B1 | `VAR_ENTEI` (was `VAR_0x40B1`, a variable) | ENTEI: 0 not seen, 1 waits in the crater, 2 beaten and gone until the next Hall of Fame, 3 caught (29 December). Next free variable: 0x40BD (check first) |
+| 0x40BD | `VAR_JIRACHI_QUEST` (was `VAR_0x40BD`, a variable) | JIRACHI quest: 1 the CLEFAIRY left Mt. Moon, 2 the wishes are open, 3 has JIRACHI (29 December) |
 | 0x40B3 | `VAR_CELEBI_QUEST` (was `VAR_0x40B3`, a variable) | CELEBI event: 1 OAK gave the GS BALL, 2-4 during the event, 5 has CELEBI, 6 OAK saw it (29 December) |
 | 0x40B2 | `VAR_SUICUNE` (was `VAR_0x40B2`, a variable) | SUICUNE: 0 not seen, 1 waits on the lake, 2 beaten and gone until the next Hall of Fame, 3 caught (29 December) |
 | 0x204 | `FLAG_VISITED_CRYSTALMERE` (was `FLAG_0x204`) | Town Map: set on entering (29 December) |
 | 0x205 | `FLAG_HIDE_SERENE_WOODS_WATER_STONE` (was `FLAG_0x205`) | SERENE WOODS item ball (29 December) |
 | 0x206 | `FLAG_HIDE_CRYSTALMERE_MYSTIC_WATER` (was `FLAG_0x206`) | CRYSTALMERE item ball (29 December) |
+| 0x208, 0x209, 0x20A | `FLAG_JIRACHI_WISH_LEFT`, `_RIGHT`, `_BOTTOM` (were `FLAG_0x208` to `FLAG_0x20A`) | That CLEFAIRY's wish at MT. MOON SQUARE came true (29 December; so far only the debug menu sets them) |
 | 0x207 | `FLAG_HIDE_VERMILION_SEAPATH_CHERI_BERRY` (was `FLAG_0x207`) | VERMILION SEAPATH item ball (29 December) |
 | 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x208 to 0x22F are free too |
 | 0x201 | `FLAG_HIDE_CINNABAR_VOLCANO_CHARCOAL` (was `FLAG_0x201`) | CINNABAR VOLCANO, second room's item ball (29 December) |

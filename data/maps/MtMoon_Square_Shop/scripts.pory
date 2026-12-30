@@ -1,0 +1,35 @@
+# The gift shop at MT. MOON SQUARE (29 December 2026), as in Heart & Soul
+mapscripts MtMoon_Square_Shop_MapScripts {}
+
+script MtMoon_Square_Shop_EventScript_Clerk {
+    lock
+    faceplayer
+    message(Text_MayIHelpYou)
+    waitmessage
+    pokemart(MtMoon_Square_Shop_Items)
+    msgbox(Text_PleaseComeAgain)
+    release
+    end
+}
+
+mart MtMoon_Square_Shop_Items {
+    ITEM_MOON_STONE
+    ITEM_POKE_DOLL
+    ITEM_FRESH_WATER
+    ITEM_SODA_POP
+    ITEM_LEMONADE
+    ITEM_REPEL
+}
+
+script MtMoon_Square_Shop_EventScript_Woman {
+    lock
+    faceplayer
+    specialvar(VAR_RESULT, IsNightForEvents)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("Shh! It's dark out.\pGo and have a peek at the pond. You might not be the only one there.", 200))
+    } else {
+        msgbox(format("It's pretty here, isn't it?\pBut you should see it after dark. That's when the CLEFAIRY come out to play!", 200))
+    }
+    release
+    end
+}

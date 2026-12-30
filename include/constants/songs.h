@@ -378,6 +378,7 @@
 #define MUS_RSE_MT_PYRE_EXTERIOR  368 // Emerald's misty top of Mt. Pyre: spare since 29 December (was SERENE WOODS)
 #define MUS_DP_ETERNA_FOREST      369 // SERENE WOODS and CRYSTALMERE (owner's pick)
 #define MUS_HG_BURNED_TOWER       370 // SEASIDE CAVERN and CINNABAR VOLCANO (owner's pick)
+#define MUS_HG_MT_MOON_SQUARE     371 // MT. MOON SQUARE
 
 #define MUS_NONE                    0xFFFF
 

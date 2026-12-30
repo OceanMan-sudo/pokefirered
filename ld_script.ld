@@ -1009,6 +1009,7 @@ SECTIONS {
         sound/songs/midi/mus_rse_mt_pyre_exterior.o(.rodata);
         sound/songs/midi/mus_dp_eterna_forest.o(.rodata);
         sound/songs/midi/mus_hg_burned_tower.o(.rodata);
+        sound/songs/midi/mus_hg_mt_moon_square.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 

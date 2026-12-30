@@ -370,6 +370,7 @@ gSongTable::
 	song mus_rse_mt_pyre_exterior, 0, 0
 	song mus_dp_eterna_forest, 0, 0
 	song mus_hg_burned_tower, 0, 0
+	song mus_hg_mt_moon_square, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

@@ -3321,6 +3321,10 @@ static void GetPlayerPositionOnRegionMap_HandleOverrides(void)
         sMapCursor->x = 16;
         sMapCursor->y = 8;
         break;
+    case MAPSEC_MT_MOON: // the cave and MT. MOON SQUARE
+        sMapCursor->x = 9;
+        sMapCursor->y = 3;
+        break;
     case MAPSEC_VIRIDIAN_FOREST:
         sMapCursor->x = 4;
         sMapCursor->y = 6;

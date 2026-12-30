@@ -864,3 +864,15 @@ const struct Tileset gTileset_SereneWoods =
     .metatileAttributes = gMetatileAttributes_SereneWoods,
     .callback = NULL,
 };
+
+// MT. MOON SQUARE (dev_scripts/mt_moon_square/build.py)
+const struct Tileset gTileset_MtMoonSquare =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_MtMoonSquare,
+    .palettes = gTilesetPalettes_MtMoonSquare,
+    .metatiles = gMetatiles_MtMoonSquare,
+    .metatileAttributes = gMetatileAttributes_MtMoonSquare,
+    .callback = NULL,
+};

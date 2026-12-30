@@ -34,7 +34,7 @@ LIGHTS = {
 INSTEAD = {3: 9, 8: 10, 9: 15}             # what other tiles use in place of the light colour
 TOWNS = ["CeladonCity", "PalletTown", "ViridianCity", "PewterCity", "CeruleanCity", "VermilionCity",
          "LavenderTown", "SaffronCity", "Route14", "FuchsiaCity", "CinnabarIsland", "IndigoPlateau",
-         "SeviiIslands123", "SeviiIslands45", "SeviiIslands67"]
+         "SeviiIslands123", "SeviiIslands45", "SeviiIslands67", "MtMoonSquare"]
 # tile: (palette, colours that are glass, rows of the tile that hold glass)
 ALL = range(8)
 GLASS = {
@@ -99,6 +99,7 @@ GLASS = {
         796: (3, (11, 12, 13), ALL), 798: (3, (11, 12, 13), ALL),           # left house
         **{t: (10, (14, 15), ALL) for t in (819, 820, 821, 830, 832, 833)}, # Battle House
     },
+    "MtMoonSquare": {642: (3, (10,), ALL)},                                 # the lamp's glass
     "IndigoPlateau": {t: (10, (12, 13, 14), ALL) for t in (882, 883, 823, 824)},
     # The Sevii Islands' houses all share one window (676, 677). Harbours have no glass; the ROCKET WAREHOUSE and the
     # angled sides of TRAINER TOWER stay dark on purpose

@@ -539,9 +539,9 @@
 #define FLAG_HIDE_SERENE_WOODS_WATER_STONE 0x205 // was FLAG_0x205 (29 December 2026)
 #define FLAG_HIDE_CRYSTALMERE_MYSTIC_WATER 0x206 // was FLAG_0x206 (29 December 2026)
 #define FLAG_HIDE_VERMILION_SEAPATH_CHERI_BERRY 0x207 // was FLAG_0x207 (29 December 2026)
-#define FLAG_0x208               0x208
-#define FLAG_0x209               0x209
-#define FLAG_0x20A               0x20A
+#define FLAG_JIRACHI_WISH_LEFT 0x208 // was FLAG_0x208: the wish of the left CLEFAIRY at MT. MOON SQUARE came true (29 December 2026)
+#define FLAG_JIRACHI_WISH_RIGHT 0x209 // was FLAG_0x209: the wish of the right CLEFAIRY at MT. MOON SQUARE came true (29 December 2026)
+#define FLAG_JIRACHI_WISH_BOTTOM 0x20A // was FLAG_0x20A: the wish of the bottom CLEFAIRY at MT. MOON SQUARE came true (29 December 2026)
 #define FLAG_0x20B               0x20B
 #define FLAG_0x20C               0x20C
 #define FLAG_0x20D               0x20D

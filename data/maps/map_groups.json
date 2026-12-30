@@ -339,7 +339,8 @@
     "SereneWoods",
     "Crystalmere",
     "SereneWoodsPast",
-    "CrystalmerePast"
+    "CrystalmerePast",
+    "MtMoon_Square"
   ],
   "gMapGroup_IndoorPallet": [
     "PalletTown_PlayersHouse_1F",
@@ -485,7 +486,8 @@
   ],
   "gMapGroup_IndoorRoute4": [
     "Route4_PokemonCenter_1F",
-    "Route4_PokemonCenter_2F"
+    "Route4_PokemonCenter_2F",
+    "MtMoon_Square_Shop"
   ],
   "gMapGroup_IndoorRoute5": [
     "Route5_PokemonDayCare",

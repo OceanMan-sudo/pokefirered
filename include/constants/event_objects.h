@@ -218,7 +218,8 @@
 #define OBJ_EVENT_GFX_GENGAR 207 // VIRIDIAN GYM, with AGATHA
 
 #define OBJ_EVENT_GFX_SAMMY 208 // CRYSTALMERE in the past, CELEBI event
-#define NUM_OBJ_EVENT_GFX     209
+#define OBJ_EVENT_GFX_JIRACHI 209 // MT. MOON SQUARE
+#define NUM_OBJ_EVENT_GFX     210
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

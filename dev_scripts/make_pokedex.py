@@ -353,6 +353,7 @@ for sp in ("TREECKO", "TORCHIC", "MUDKIP"):
 OTHER["BELDUM"] = {"Gift: Pewter Museum 2F, level 5 (STEVEN, for showing him a DEOXYS)"}
 OTHER.setdefault("DEOXYS", set()).add("Battle: Birth Island, level 70, boss battle, holding a Lum Berry (AURORATICKET from STEVEN, Pewter Museum 2F)")
 OTHER.setdefault("CELEBI", set()).add("Gift: Crystalmere, level 30 (GS BALL from PROF. OAK for catching RAIKOU, ENTEI and SUICUNE, then the shrine in Serene Woods)")
+OTHER.setdefault("JIRACHI", set()).add("Gift: Mt. Moon Square, level 5 (at night, once the wishes of the three CLEFAIRY have come true)")
 OTHER.setdefault("MEW", set()).add("Battle: Faraway Island, level 30 (OLD SEA MAP from PROF. OAK for catching the first 150, then the sailor in Vermilion City)")
 OTHER.setdefault("SNORLAX", set()).add("Gift: Celadon Game Corner, level 35, shiny (the gambler, for a JACKPOT on all four new games)")
 for sp, starter in (("BULBASAUR", "CHARMANDER"), ("SQUIRTLE", "BULBASAUR"), ("CHARMANDER", "SQUIRTLE")):

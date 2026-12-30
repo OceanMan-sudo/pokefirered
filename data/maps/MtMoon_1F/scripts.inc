@@ -1,12 +1,14 @@
 .set LOCALID_JESSIE, 15
 .set LOCALID_JAMES,  16
 .set LOCALID_MEOWTH, 17
+.set LOCALID_MT_MOON_CLEFAIRY, 18
 
 @ JESSIE, JAMES and MEOWTH: 0 = not met, 1 = blocking the way (player could not double battle, or lost), 2 = done
 .set ROCKET_TRIO_STATE, VAR_TEMP_2
 
 MtMoon_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, MtMoon_1F_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, MtMoon_1F_OnLoad
 	.byte 0
 
 MtMoon_1F_OnTransition::
@@ -15,7 +17,62 @@ MtMoon_1F_OnTransition::
 	call_if_set FLAG_MET_ROCKET_TRIO_MT_MOON, MtMoon_1F_EventScript_RocketTrioStillHere
 	call_if_defeated TRAINER_ROCKET_DUO_MT_MOON, MtMoon_1F_EventScript_RocketTrioGone
 	call_if_set FLAG_WORLD_MAP_CERULEAN_CITY, MtMoon_1F_EventScript_RocketTrioGone
+	setflag FLAG_TEMP_2
+	call_if_set FLAG_SYS_GAME_CLEAR, MtMoon_1F_EventScript_TryReadyClefairy
 	end
+
+@ MT. MOON SQUARE (owner, 29 December 2026; docs/owner_notes/2026-12-29_jirachi.md): once the player is Champion, the south
+@ wall has two openings to it, at (33, 37) and (11, 37). The first time the player comes near the first one, a CLEFAIRY hops out.
+@ The warps are always there, but plain floor doesn't use them.
+MtMoon_1F_OnLoad::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, EventScript_Return
+	setmetatile 33, 37, 0x287, 0
+	setmetatile 32, 38, 0x2C8, 1
+	setmetatile 33, 38, 0x2C9, 1
+	setmetatile 34, 38, 0x2CA, 1
+	setmetatile 11, 37, 0x287, 0
+	setmetatile 10, 38, 0x2C8, 1
+	setmetatile 11, 38, 0x2C9, 1
+	setmetatile 12, 38, 0x2CA, 1
+	end
+
+MtMoon_1F_EventScript_TryReadyClefairy::
+	goto_if_ne VAR_JIRACHI_QUEST, 0, EventScript_Return
+	clearflag FLAG_TEMP_2
+	setvar VAR_TEMP_3, 1
+	return
+
+MtMoon_1F_EventScript_ClefairyHopsOut::
+	lockall
+	setvar VAR_TEMP_3, 0
+	setvar VAR_JIRACHI_QUEST, 1
+	playse SE_PIN
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	playmoncry SPECIES_CLEFAIRY, CRY_MODE_NORMAL
+	applymovement LOCALID_MT_MOON_CLEFAIRY, MtMoon_1F_Movement_ClefairyHop
+	waitmovement 0
+	waitmoncry
+	applymovement LOCALID_MT_MOON_CLEFAIRY, MtMoon_1F_Movement_ClefairyOut
+	waitmovement 0
+	playse SE_EXIT
+	removeobject LOCALID_MT_MOON_CLEFAIRY
+	delay 30
+	msgbox MtMoon_1F_Text_ClefairyHoppedOut
+	closemessage
+	releaseall
+	end
+
+MtMoon_1F_Movement_ClefairyHop::
+	jump_in_place_down
+	jump_in_place_down
+	delay_16
+	step_end
+
+MtMoon_1F_Movement_ClefairyOut::
+	walk_down
+	delay_8
+	step_end
 
 @ JESSIE, JAMES and MEOWTH's first fight (owner, 25 December 2026; docs/owner_notes/2026-12-25_mt_moon_jessie_james.md).
 @ As at Silph Co. 11F, whose motto texts are used here. The scene starts on row 34 (x 17-19, the whole corridor);

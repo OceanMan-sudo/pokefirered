@@ -152,3 +152,7 @@ MtMoon_1F_Text_RocketTrioNotEnough2::
 MtMoon_1F_Text_RocketTrioAgain::
     .string "JESSIE: Back again, twerp? This\n"
     .string "cave is still closed!$"
+
+MtMoon_1F_Text_ClefairyHoppedOut::
+    .string "A CLEFAIRY hopped outside!\p"
+    .string "Was that opening always there?$"

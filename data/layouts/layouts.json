@@ -5076,6 +5076,30 @@
       "secondary_tileset": "gTileset_SereneWoods",
       "border_filepath": "data/layouts/Crystalmere/border.bin",
       "blockdata_filepath": "data/layouts/Crystalmere/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_MOON_SQUARE",
+      "name": "MtMoon_Square_Layout",
+      "width": 49,
+      "height": 29,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MtMoonSquare",
+      "border_filepath": "data/layouts/MtMoon_Square/border.bin",
+      "blockdata_filepath": "data/layouts/MtMoon_Square/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_MOON_SQUARE_SHOP",
+      "name": "MtMoon_Square_Shop_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SeafoamIslands",
+      "border_filepath": "data/layouts/MtMoon_Square_Shop/border.bin",
+      "blockdata_filepath": "data/layouts/MtMoon_Square_Shop/map.bin"
     }
   ]
 }

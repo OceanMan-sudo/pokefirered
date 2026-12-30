@@ -1,0 +1,299 @@
+# MT. MOON SQUARE (owner, 29 December 2026; docs/owner_notes/2026-12-29_jirachi.md). VAR_JIRACHI_QUEST: 0 nothing, 1 the CLEFAIRY
+# went out of Mt. Moon 1F, 2 JIRACHI was seen and the three CLEFAIRY have their notes, 3 the player has JIRACHI. All of it is
+# at night only. The gate's triggers (row 18) must cover the whole way into the garden. VAR_TEMP_1: 0 the gate is armed.
+const LOCALID_SQUARE_CLEFAIRY_LEFT = 1
+const LOCALID_SQUARE_CLEFAIRY_RIGHT = 2
+const LOCALID_SQUARE_CLEFAIRY_BOTTOM = 3
+const LOCALID_SQUARE_JIRACHI = 4
+
+mapscripts MtMoon_Square_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_TEMP_2)
+        setflag(FLAG_TEMP_3)
+        setflag(FLAG_TEMP_4)
+        setflag(FLAG_TEMP_5)
+        if (var(VAR_JIRACHI_QUEST) >= 2) {
+            specialvar(VAR_RESULT, IsNightForEvents)
+            if (var(VAR_RESULT) == TRUE) {
+                clearflag(FLAG_TEMP_2)
+                clearflag(FLAG_TEMP_3)
+                clearflag(FLAG_TEMP_4)
+            }
+            if (var(VAR_JIRACHI_QUEST) == 3 || !flag(FLAG_JIRACHI_WISH_LEFT) || !flag(FLAG_JIRACHI_WISH_RIGHT) || !flag(FLAG_JIRACHI_WISH_BOTTOM)) {
+                setvar(VAR_TEMP_1, 1)
+            }
+        }
+    }
+}
+
+script MtMoon_Square_EventScript_Sign {
+    msgbox(format("MT. MOON SQUARE\pPlease don't litter!", 200), MSGBOX_SIGN)
+    end
+}
+
+script MtMoon_Square_EventScript_Gate {
+    specialvar(VAR_RESULT, IsNightForEvents)
+    if (var(VAR_RESULT) == FALSE) {
+        end
+    }
+    if (var(VAR_JIRACHI_QUEST) == 2) {
+        goto(MtMoon_Square_EventScript_WishesCameTrue)
+    }
+    lockall
+    setvar(VAR_TEMP_1, 1)
+    special(QuestLog_CutRecording)
+    call(MtMoon_Square_EventScript_StepInside)
+    delay(30)
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraToPond)
+    waitmovement(0)
+    delay(30)
+    call(MtMoon_Square_EventScript_JirachiComesDown)
+    applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp)
+    applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiCircles)
+    waitmovement(LOCALID_SQUARE_JIRACHI)
+    playmoncry(SPECIES_JIRACHI, CRY_MODE_NORMAL)
+    waitmoncry
+    delay(20)
+    playse(SE_M_MORNING_SUN)
+    applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiFliesOff)
+    waitmovement(0)
+    removeobject(LOCALID_SQUARE_JIRACHI)
+    setflag(FLAG_TEMP_5)
+    delay(30)
+    msgbox(format("It flew off into the night sky!", 200))
+    closemessage
+    delay(20)
+    applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraToFlowers)
+    waitmovement(0)
+    delay(20)
+    clearflag(FLAG_TEMP_2)
+    playse(SE_LEDGE)
+    addobject(LOCALID_SQUARE_CLEFAIRY_LEFT)
+    applymovement(LOCALID_SQUARE_CLEFAIRY_LEFT, MtMoon_Square_Movement_ClefairyHop)
+    waitmovement(0)
+    clearflag(FLAG_TEMP_3)
+    playse(SE_LEDGE)
+    addobject(LOCALID_SQUARE_CLEFAIRY_RIGHT)
+    applymovement(LOCALID_SQUARE_CLEFAIRY_RIGHT, MtMoon_Square_Movement_ClefairyHop)
+    waitmovement(0)
+    clearflag(FLAG_TEMP_4)
+    playse(SE_LEDGE)
+    addobject(LOCALID_SQUARE_CLEFAIRY_BOTTOM)
+    applymovement(LOCALID_SQUARE_CLEFAIRY_BOTTOM, MtMoon_Square_Movement_ClefairyHop)
+    waitmovement(0)
+    playmoncry(SPECIES_CLEFAIRY, CRY_MODE_NORMAL)
+    waitmoncry
+    applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraFromFlowers)
+    waitmovement(0)
+    special(RemoveCameraObject)
+    setvar(VAR_JIRACHI_QUEST, 2)
+    msgbox(format("Three CLEFAIRY hopped out of the flowers!\pEach of them is holding a note…", 200))
+    closemessage
+    releaseall
+    end
+}
+
+# From any of the gate's three squares to (13, 17), facing the pond
+script MtMoon_Square_EventScript_StepInside {
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    switch (var(VAR_0x8004)) {
+        case 12: applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_InFromLeft)
+        case 13: applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_In)
+        case 14: applymovement(OBJ_EVENT_ID_PLAYER, MtMoon_Square_Movement_InFromRight)
+    }
+    waitmovement(0)
+    return
+}
+
+# The camera is over the pond, and goes back to the player with it
+script MtMoon_Square_EventScript_JirachiComesDown {
+    playse(SE_M_MOONLIGHT)
+    clearflag(FLAG_TEMP_5)
+    addobject(LOCALID_SQUARE_JIRACHI)
+    applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiAppears)
+    waitmovement(0)
+    playmoncry(SPECIES_JIRACHI, CRY_MODE_ENCOUNTER)
+    waitmoncry
+    delay(20)
+    applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiToPlayer)
+    applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraFromPond)
+    waitmovement(OBJ_EVENT_ID_CAMERA)
+    waitmovement(LOCALID_SQUARE_JIRACHI)
+    return
+}
+
+script MtMoon_Square_EventScript_WishesCameTrue {
+    lockall
+    specialvar(VAR_RESULT, HasRoomForGiftMon)
+    if (var(VAR_RESULT) == FALSE) {
+        if (!flag(FLAG_TEMP_6)) { # once per visit
+            setflag(FLAG_TEMP_6)
+            msgbox(format("The pond is shimmering…\pYou may need room for another POKéMON.", 200))
+            closemessage
+        }
+        releaseall
+        end
+    }
+    setvar(VAR_TEMP_1, 1)
+    special(QuestLog_CutRecording)
+    call(MtMoon_Square_EventScript_StepInside)
+    # If night fell while the player was here, they aren't out yet
+    if (flag(FLAG_TEMP_4)) {
+        clearflag(FLAG_TEMP_2)
+        clearflag(FLAG_TEMP_3)
+        clearflag(FLAG_TEMP_4)
+        playse(SE_LEDGE)
+        addobject(LOCALID_SQUARE_CLEFAIRY_BOTTOM)
+        applymovement(LOCALID_SQUARE_CLEFAIRY_BOTTOM, MtMoon_Square_Movement_ClefairyHop)
+        waitmovement(0)
+    }
+    playmoncry(SPECIES_CLEFAIRY, CRY_MODE_NORMAL)
+    applymovement(LOCALID_SQUARE_CLEFAIRY_BOTTOM, MtMoon_Square_Movement_ClefairyDance)
+    waitmovement(0)
+    waitmoncry
+    msgbox(format("All three wishes have come true!", 200))
+    closemessage
+    # It makes room in front of the player
+    applymovement(LOCALID_SQUARE_CLEFAIRY_BOTTOM, MtMoon_Square_Movement_ClefairyAside)
+    waitmovement(0)
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, MtMoon_Square_Movement_CameraToPond)
+    waitmovement(0)
+    delay(30)
+    call(MtMoon_Square_EventScript_JirachiComesDown)
+    special(RemoveCameraObject)
+    applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiHop)
+    waitmovement(0)
+    playmoncry(SPECIES_JIRACHI, CRY_MODE_NORMAL)
+    msgbox(format("JIRACHI is smiling at you.", 200))
+    waitmoncry
+    msgbox(format("JIRACHI wants to go with you!", 200))
+    closemessage
+    setvar(VAR_JIRACHI_QUEST, 3) # before the naming screen, which loads the map again
+    applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiHop)
+    waitmovement(0)
+    playse(SE_BALL_OPEN)
+    removeobject(LOCALID_SQUARE_JIRACHI)
+    setflag(FLAG_TEMP_5)
+    delay(20)
+    givemon(SPECIES_JIRACHI, 5)
+    copyvar(VAR_0x8009, VAR_RESULT)
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(MtMoon_Square_Text_ReceivedJirachi)
+    waitmessage
+    waitfanfare
+    bufferspeciesname(STR_VAR_1, SPECIES_JIRACHI)
+    msgbox(Text_GiveNicknameToThisMon, MSGBOX_YESNO)
+    copyvar(VAR_0x800A, VAR_RESULT)
+    closemessage
+    if (var(VAR_0x8009) == 0) {
+        if (var(VAR_0x800A) == YES) {
+            call(EventScript_GetGiftMonPartySlot)
+            call(EventScript_ChangePokemonNickname)
+        }
+    } else {
+        if (var(VAR_0x800A) == YES) {
+            fadescreen(FADE_TO_BLACK)
+            special(ChangeBoxPokemonNickname)
+            waitstate
+            lockall
+        }
+        setvar(VAR_TEMP_2, SPECIES_JIRACHI)
+        copyvar(VAR_TEMP_1, VAR_TEMP_2) # EventScript_TransferredToPC names the species in VAR_TEMP_1; the gate stays off with it
+        call(EventScript_TransferredToPC)
+        closemessage
+    }
+    releaseall
+    end
+}
+
+text MtMoon_Square_Text_ReceivedJirachi { format("{PLAYER} received JIRACHI!", 200) }
+
+# The three wishes. The notes only say "testing" until each quest is made; the quest sets its flag when the wish comes true.
+script MtMoon_Square_EventScript_ClefairyLeft {
+    lock
+    faceplayer
+    call(MtMoon_Square_EventScript_ClefairyNote)
+    if (var(VAR_JIRACHI_QUEST) == 3) {
+        msgbox(MtMoon_Square_Text_HappyClefairy)
+    } elif (flag(FLAG_JIRACHI_WISH_LEFT)) {
+        msgbox(MtMoon_Square_Text_WishGranted)
+    } else {
+        msgbox(format("“testing”", 200))
+    }
+    release
+    end
+}
+
+script MtMoon_Square_EventScript_ClefairyRight {
+    lock
+    faceplayer
+    call(MtMoon_Square_EventScript_ClefairyNote)
+    if (var(VAR_JIRACHI_QUEST) == 3) {
+        msgbox(MtMoon_Square_Text_HappyClefairy)
+    } elif (flag(FLAG_JIRACHI_WISH_RIGHT)) {
+        msgbox(MtMoon_Square_Text_WishGranted)
+    } else {
+        msgbox(format("“testing”", 200))
+    }
+    release
+    end
+}
+
+script MtMoon_Square_EventScript_ClefairyBottom {
+    lock
+    faceplayer
+    call(MtMoon_Square_EventScript_ClefairyNote)
+    if (var(VAR_JIRACHI_QUEST) == 3) {
+        msgbox(MtMoon_Square_Text_HappyClefairy)
+    } elif (flag(FLAG_JIRACHI_WISH_BOTTOM)) {
+        msgbox(MtMoon_Square_Text_WishGranted)
+    } else {
+        msgbox(format("“testing”", 200))
+    }
+    release
+    end
+}
+
+script MtMoon_Square_EventScript_ClefairyNote {
+    playmoncry(SPECIES_CLEFAIRY, CRY_MODE_NORMAL)
+    msgbox(format("CLEFAIRY: Pippi!", 200))
+    waitmoncry
+    if (var(VAR_JIRACHI_QUEST) != 3) {
+        msgbox(format("CLEFAIRY handed you a note.", 200))
+    }
+    return
+}
+
+text MtMoon_Square_Text_WishGranted { format("“testing”\pA little star is drawn on the note. This wish has come true!", 200) }
+text MtMoon_Square_Text_HappyClefairy { format("CLEFAIRY looks very happy.", 200) }
+
+movement MtMoon_Square_Movement_In { walk_up walk_in_place_faster_up }
+movement MtMoon_Square_Movement_InFromLeft { walk_right walk_up walk_in_place_faster_up }
+movement MtMoon_Square_Movement_InFromRight { walk_left walk_up walk_in_place_faster_up }
+movement MtMoon_Square_Movement_CameraToPond { walk_up * 5 }
+movement MtMoon_Square_Movement_CameraFromPond { walk_down * 5 }
+movement MtMoon_Square_Movement_CameraToFlowers { walk_up * 4 }
+movement MtMoon_Square_Movement_CameraFromFlowers { walk_down * 4 }
+
+movement MtMoon_Square_Movement_JirachiAppears {
+    set_invisible delay_4 set_visible delay_4
+    set_invisible delay_4 set_visible delay_4
+    set_invisible delay_4 set_visible delay_16
+}
+
+movement MtMoon_Square_Movement_JirachiToPlayer { walk_down * 5 }
+
+# Twice round the player, from above
+movement MtMoon_Square_Movement_JirachiCircles {
+    walk_fast_right walk_fast_down * 2 walk_fast_left * 2 walk_fast_up * 2 walk_fast_right
+    walk_fast_right walk_fast_down * 2 walk_fast_left * 2 walk_fast_up * 2 walk_fast_right
+    face_down delay_16
+}
+
+movement MtMoon_Square_Movement_JirachiFliesOff { walk_fast_up walk_faster_up * 8 }
+movement MtMoon_Square_Movement_JirachiHop { jump_in_place_down jump_in_place_down }
+movement MtMoon_Square_Movement_ClefairyHop { jump_in_place_down delay_8 }
+movement MtMoon_Square_Movement_ClefairyDance { jump_in_place_left jump_in_place_right jump_in_place_down delay_8 }
+movement MtMoon_Square_Movement_ClefairyAside { walk_left face_right }

@@ -1625,3 +1625,26 @@ const u16 gTilesetPalettes_SereneWoods[][16] =
 };
 
 const u32 gTilesetTiles_SereneWoods[] = INCBIN_U32("data/tilesets/secondary/serene_woods/tiles.4bpp.lz");
+
+// MT. MOON SQUARE: only the lamp post (dev_scripts/mt_moon_square/build.py)
+const u16 gTilesetPalettes_MtMoonSquare[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_moon_square/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_MtMoonSquare[] = INCBIN_U32("data/tilesets/secondary/mt_moon_square/tiles.4bpp.lz");

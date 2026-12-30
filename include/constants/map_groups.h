@@ -301,6 +301,7 @@
 #define MAP_CRYSTALMERE                          (70 | (3 << 8))
 #define MAP_SERENE_WOODS_PAST                    (71 | (3 << 8))
 #define MAP_CRYSTALMERE_PAST                     (72 | (3 << 8))
+#define MAP_MT_MOON_SQUARE                       (73 | (3 << 8))
 
 // gMapGroup_IndoorPallet
 #define MAP_PALLET_TOWN_PLAYERS_HOUSE_1F   (0 | (4 << 8))
@@ -447,6 +448,7 @@
 // gMapGroup_IndoorRoute4
 #define MAP_ROUTE4_POKEMON_CENTER_1F (0 | (16 << 8))
 #define MAP_ROUTE4_POKEMON_CENTER_2F (1 | (16 << 8))
+#define MAP_MT_MOON_SQUARE_SHOP      (2 | (16 << 8))
 
 // gMapGroup_IndoorRoute5
 #define MAP_ROUTE5_POKEMON_DAY_CARE (0 | (17 << 8))

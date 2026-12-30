@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Gift: Mt. Moon Square, level 5 (at night, once the wishes of the three CLEFAIRY have come true)
 
 ## Level-up moves
 

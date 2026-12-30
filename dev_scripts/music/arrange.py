@@ -115,6 +115,14 @@ SONGS = {
         ([7], WAVE, 34, 40, {'top': 1}),
         ('KIT', {5: {'*': STICK}, 10: {'*': 45}}, 54, 64),
     ]),
+    # From Heart & Soul's files: a music box and piano, each with its own echoes
+    'mus_hg_mt_moon_square': ('HGSS_Mt_Moon_Square.mid', [
+        ([0], PIANO, 92, 58, {}),
+        ([1], PIANO, 60, 84, {}),
+        ([2], PIANO, 40, 40, {}),
+        ([3], GLOCK, 58, 70, {}),
+        ([4], GLOCK, 34, 44, {}),
+    ]),
 }
 
 # Songs in the game. A new one also needs a line in

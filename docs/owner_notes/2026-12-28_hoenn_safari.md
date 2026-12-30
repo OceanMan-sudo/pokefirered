@@ -56,7 +56,7 @@ Read from `pokedex/`, every gift, item and trade script and the wonder trade poo
 
 | Missing | Why |
 |---|---|
-| JIRACHI | No source at all: [starting notes](2026-12-29_jirachi.md) (CELEBI: [event](2026-12-29_celebi.md), built 29 December; MEW: [FARAWAY ISLAND](2026-12-28_mew_faraway_island.md), built 28 December) |
+| JIRACHI | MT. MOON SQUARE, once three wishes are granted (scenes built 29 December, the wish quests to come): [notes](2026-12-29_jirachi.md) (CELEBI: [event](2026-12-29_celebi.md), built 29 December; MEW: [FARAWAY ISLAND](2026-12-28_mew_faraway_island.md), built 28 December) |
 | ~~One of the three KANTO starter lines~~ | Solved 28 December: the rival gives the third in PALLET ([notes](2026-12-28_elite_four_quest.md)) |
 | RAIKOU, ENTEI and SUICUNE | No longer roam (28 December); encounters still to be made |
 

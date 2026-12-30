@@ -1,4 +1,4 @@
-"""Mockup only (29 December 2026): MT. MOON SQUARE in FireRed's own tiles (General + CeladonCity), and the new opening
+"""Mockup only (29 December 2026): MT. MOON SQUARE in FireRed's own tiles (General + MtMoonSquare), and the new opening
 in Mt. Moon 1F. Writes pictures, not game files.
 Usage: python3 dev_scripts/mt_moon_square/mockup.py OUT_DIR HOENN_SHEET.png"""
 import sys, os
@@ -26,9 +26,9 @@ def draw(g, rows):
     for y, r in enumerate(rows):
         for x, m in enumerate(r): im.paste(mt(g, m), (x*16, y*16))
     return im
-# 49x29, converted from Heart & Soul's MtMoon_Outside to FireRed's tiles (General + CeladonCity)
+# 49x29, converted from Heart & Soul's MtMoon_Outside to FireRed's tiles (General + MtMoonSquare)
 M = [[int(v) for v in l.split()] for l in open("dev_scripts/mt_moon_square/square.txt")]
-square = draw(load("LAYOUT_ROUTE17"), M)
+square = draw(load("LAYOUT_MT_MOON_SQUARE"), M)
 def frame(path, n, w, h):
     im = Image.open(path); f = im.crop((n*w, 0, n*w+w, h)); a = Image.new("L", f.size); a.putdata([255 if v else 0 for v in f.get_flattened_data()])
     f = f.convert("RGBA"); f.putalpha(a); return f

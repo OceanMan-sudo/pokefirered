@@ -16,6 +16,7 @@ extern const struct Tileset gTileset_IndigoPlateau;
 extern const struct Tileset gTileset_SeviiIslands123;
 extern const struct Tileset gTileset_SeviiIslands45;
 extern const struct Tileset gTileset_SeviiIslands67;
+extern const struct Tileset gTileset_MtMoonSquare;
 
 static const struct WindowLight sWindowLights_General[] = {{2, 15, 15}, {3, 8, 12}};
 
@@ -549,6 +550,18 @@ static const u32 sWindowTiles_SeviiIslands67_Normal[][8] =
     {0x11111111, 0x2DDDDDD2, 0x2DCCCCD2, 0x2DCCCCD2, 0x2DCCCCD2, 0x2DBBBBD2, 0x2DBBBBD2, 0x2DBBBBD2},
 };
 
+static const u16 sWindowTileIds_MtMoonSquare[] = {642};
+
+static const u32 sWindowTiles_MtMoonSquare_Lit[][8] =
+{
+    {0x88860000, 0x88C70000, 0x8C700000, 0x77000000, 0x57700000, 0x77470000, 0x57700000, 0x77000000},
+};
+
+static const u32 sWindowTiles_MtMoonSquare_Normal[][8] =
+{
+    {0xAAA60000, 0xAAC70000, 0xAC700000, 0x77000000, 0x57700000, 0x77470000, 0x57700000, 0x77000000},
+};
+
 static const struct WindowTiles sWindowTiles[] =
 {
     {&gTileset_General, sWindowLights_General, sWindowTileIds_General, sWindowTiles_General_Lit, sWindowTiles_General_Normal, ARRAY_COUNT(sWindowTileIds_General), ARRAY_COUNT(sWindowLights_General)},
@@ -567,4 +580,5 @@ static const struct WindowTiles sWindowTiles[] =
     {&gTileset_SeviiIslands123, sWindowLights_SeviiIslands123, sWindowTileIds_SeviiIslands123, sWindowTiles_SeviiIslands123_Lit, sWindowTiles_SeviiIslands123_Normal, ARRAY_COUNT(sWindowTileIds_SeviiIslands123), ARRAY_COUNT(sWindowLights_SeviiIslands123)},
     {&gTileset_SeviiIslands45, sWindowLights_SeviiIslands45, sWindowTileIds_SeviiIslands45, sWindowTiles_SeviiIslands45_Lit, sWindowTiles_SeviiIslands45_Normal, ARRAY_COUNT(sWindowTileIds_SeviiIslands45), ARRAY_COUNT(sWindowLights_SeviiIslands45)},
     {&gTileset_SeviiIslands67, sWindowLights_SeviiIslands67, sWindowTileIds_SeviiIslands67, sWindowTiles_SeviiIslands67_Lit, sWindowTiles_SeviiIslands67_Normal, ARRAY_COUNT(sWindowTileIds_SeviiIslands67), ARRAY_COUNT(sWindowLights_SeviiIslands67)},
+    {&gTileset_MtMoonSquare, NULL, sWindowTileIds_MtMoonSquare, sWindowTiles_MtMoonSquare_Lit, sWindowTiles_MtMoonSquare_Normal, ARRAY_COUNT(sWindowTileIds_MtMoonSquare), 0},
 };
