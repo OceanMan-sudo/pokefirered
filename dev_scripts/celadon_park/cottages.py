@@ -1,4 +1,6 @@
-"""CELADON PARK's two cottages (owner, 30 December 2026): python3 dev_scripts/celadon_park/cottages.py
+"""AFTER THIS SCRIPT the two roofs were swapped (owner, 30 December): palettes 10 and 11 changed places, so ROSE stands by the
+entrance and GREEN on the lawn.
+CELADON PARK's two cottages (owner, 30 December 2026): python3 dev_scripts/celadon_park/cottages.py
 Run ONCE from the project folder, after build.py and light_cells.py; afterwards edit in Porymap.
 The Route 5 card shop's building twice: green right of the entrance path (27-31, 37-40), door (29, 40), with a three-square
 path centred on the door (two benches moved one to the right, the trash can to (25, 42)); rose on the quiet lawn (40-44, 16-19), door (42, 19).

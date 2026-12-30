@@ -102,8 +102,8 @@ GLASS = {
     },
     "CeladonPark": {
         **{t: (7, (8,), ALL) for t in (1000, 1001)},                        # the lamps' glass
-        781: (10, (7,), range(5, 8)), 782: (10, (7,), range(1)),            # green cottage: attic
-        793: (11, (7,), range(5, 8)), 794: (11, (7,), range(1)),            # rose cottage: attic
+        781: (10, (7,), range(5, 8)), 782: (10, (7,), range(1)),            # rose cottage (entrance): attic
+        793: (11, (7,), range(5, 8)), 794: (11, (7,), range(1)),            # green cottage (lawn): attic
     },
     "MtMoonSquare": {642: (3, (10,), ALL)},                                 # the lamp's glass
     "IndigoPlateau": {t: (10, (12, 13, 14), ALL) for t in (882, 883, 823, 824)},
