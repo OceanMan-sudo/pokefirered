@@ -6,6 +6,8 @@
 - A lonely kid somewhere wishes he had friends; you give him a PLUSLE and a MINUN. (Not based on TORY by name; the owner didn't know him.)
 - Every CLEFAIRY's note starts "Someone has made a wish!", says who and where, and asks the player to fulfill the wish.
 
+- **Owner, 29 December (later):** this is the TORY-like wish: help the boy overcome his fear of POKeMON and make friends with a PLUSLE and a MINUN. It takes place in [CELADON PARK](2026-12-29_celadon_park.md), which is built first (this answers question 1).
+
 ## Open questions (Claude's, sent 29 December, not answered yet)
 1. Where is he? Claude's thought: near other kids who play without him, in a town the player already passes through.
 2. How does the player get PLUSLE and MINUN: catch and bring them, or a quest that leads to a pair needing a home (Claude's favourite)?
