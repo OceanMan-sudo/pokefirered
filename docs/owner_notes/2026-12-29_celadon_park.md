@@ -61,10 +61,10 @@ Limits: 274 free tiles, palettes 10 to 12. The arcs in front of the houses (row 
    **Asked, not answered:** does he fill it in, or does Claude draft one for him to edit? Does the bug-catching contest interest him (then the table leans towards Bug types)?
 2. **People, trainers, a few more items,** and his review of the draft texts (attendant, old man, signs, BEAUTY).
 3. **Gym leader rematches** in one cottage. TORY no longer needs the other one, so its use is open.
-4. **Idea: a bug-catching contest,** as in the National Park: assessed 30 December, [below](#bug-catching-contest-assessed-30-december-nothing-built). Waiting for the owner's yes or no.
+4. **Idea: a bug-catching contest,** as in the National Park: **the owner said yes (30 December)**, [plan below](#bug-catching-contest-approved-30-december-plan-with-the-owner-nothing-built); prizes and table wait for his OK.
 5. Heart & Soul's `mus_hg_national_park.mid` (offered earlier, not answered; Celadon's song plays now).
 
-## Bug-catching contest: assessed 30 December, nothing built
+## Bug-catching contest: approved 30 December, plan with the owner, nothing built
 **Owner (30 December):** the park opens after Lavender, about a third of the way in, so scale it for that. Talk to the receptionist by day to enter a copy of the park with no people, closed houses and its own encounters. Not set on it: only if it is easy work. Asked for Johto's scoring and whether Heart & Soul's can be used.
 
 **Verdict: medium, low risk**, roughly the size of the Cycling Road time trial. Read, not built or tested:
@@ -75,3 +75,10 @@ Limits: 274 free tiles, palettes 10 to 12. The arcs in front of the houses (row 
 - **Needs care:** the party must always come back (time up, balls gone, RETIRE, fainting, no catch); no saving inside; keeping one catch or swapping it; a full party and PC; night falling mid-contest; balls only from the contest.
 - **Songs:** Heart & Soul has the contest's five as MIDI (`mus_hg_bug_catching_contest`, `_contest_prep`, `_1st_place`, `_2nd_place`, `_3rd_place`).
 - **Claude's suggestions, not answered:** levels about 18-24; 20 balls; 10 minutes instead of 20; once per in-game day; the park's normal grass then need not lean towards Bug types.
+
+**The owner said yes (30 December).** His worry: the prizes won't be worth it, he can't think of anything left to give. Claude's proposal, **not answered yet**:
+- **1st:** the judge raises one stat's IV of any party POKeMON to 31 (the player picks the POKeMON and the stat). Nothing in the hack can raise IVs; natures and abilities already have a changer. Repeatable, once per in-game day. Changing IVs can change HIDDEN POWER's type.
+- **2nd:** RARE CANDY. **3rd:** SITRUS BERRY. **Below that:** ORAN BERRY. Everyone keeps the catch.
+- Stones are out: the Celadon Dept. Store sells all six.
+- **Table** (the game's normal 12 slots give exactly these chances): LEDYBA 20% 18-22, SPINARAK 20% 18-22, METAPOD 10% 18-22, KAKUNA 10% 18-22, BUTTERFREE 10% 20-23, BEEDRILL 10% 20-23, VENONAT 5% 19-23, PARAS 5% 19-23, SCYTHER 5% 22-24, PINSIR 5% 22-24. Species points: 60 for the first four, 80 for the next four, 100 for the last two. BUTTERFREE and BEEDRILL are in no wild table today.
+- **Simulated with HeartGold's rivals (20,000 tries each), chance of 1st:** SCYTHER 95% at full HP, 17% at half; BUTTERFREE 65% and 4%; a 60-point bug 24% and 1%. HP left matters most, so sleep and paralysis beat hitting it.
