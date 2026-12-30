@@ -32,7 +32,7 @@ script RoseCourt_EventScript_GymGuy {
     end
 }
 
-# The phone is at (10, 2), so the player always stands at (10, 3)
+# The phone is at (10, 1), so the player always stands at (10, 2), on its base
 script RoseCourt_EventScript_PayPhone {
     goto_if_questlog(EventScript_ReleaseEnd)
     special(QuestLog_CutRecording)
@@ -125,7 +125,7 @@ text RoseCourt_Text_BrockDefeat {
 
 # ---------- Shared by every leader ----------
 
-# The player walks onto the court while the screen is black: from the phone (10, 3) to (5, 8). The leader comes in
+# The player walks onto the court while the screen is black: from the phone (10, 2) to (5, 8). The leader comes in
 # at the door mat (12, 10) and goes round the court to (5, 4)
 script RoseCourt_EventScript_LeaderArrives {
     closemessage
@@ -173,7 +173,7 @@ script RoseCourt_EventScript_LeaderLeaves {
 }
 
 movement RoseCourt_Movement_PlayerToCourt {
-    walk_faster_down * 5
+    walk_faster_down * 6
     walk_faster_left * 5
     face_up
 }

@@ -287,6 +287,8 @@ RoseCourt_Movement_PlayerToCourt:
 	walk_faster_down
 # 176 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
+# 176 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	walk_faster_down
 # 177 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
 # 177 "data/maps/CeladonPark_RoseCottage/scripts.pory"

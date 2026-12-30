@@ -1,6 +1,6 @@
 # Gym leader rematches (rose cottage, CELADON PARK)
 
-**State: the proof of concept with BROCK is built (30 December 2026), checked in an emulator, waiting for the owner's test and his edits to the dialogue. The other six leaders wait for his teams and a talk about places.**
+**State: the proof of concept with BROCK is built (30 December 2026), checked in an emulator, tested by the owner the same day ("it all worked", "exactly as I had envisioned"). He is reworking the dialogue; the second round below waits for his look. The other six leaders wait for his teams and a talk about places.**
 
 ## The owner's idea
 - After the Champion, the gym leaders leave their gyms and are scattered across the region, each in a place of their own. Some only appear once a condition is met. Beating one there makes them available at the rematch house.
@@ -30,11 +30,18 @@
 
 ## As built
 - **BROCK's team (owner):** ONIX 64, TYRANITAR 62, OMASTAR 61, KABUTOPS 61, SUDOWOODO 63, GOLEM 63, with his items, moves and abilities. Natures not given, so the game's own.
-- **Mt. Moon 1F (45, 36):** from the Champion on, once his TM is collected and the CLEFAIRY has hopped out (it would do so right beside him). Yes/no, battle, phone number. Gone on the next visit. Until he is beaten the Pewter guide says where he is; his gym stays empty afterwards.
-- **ROSE COURT (rose cottage):** 16x12, a Battle House with a small counter; phone at (10, 2). Sign at (31, 41) in the park. The GYM GUY heals the party for free (Claude's idea). Battle House music.
+- **Mt. Moon 1F (17, 7), moved there by the owner:** from the Champion on, once his TM is collected. Yes/no, battle, phone number. Gone on the next visit. Until he is beaten the Pewter guide says where he is; his gym stays empty afterwards.
+- **ROSE COURT (rose cottage):** 16x12, a Battle House with a small counter; phone at (10, 1), used from its base (10, 2). Sign at (31, 41) in the park. The GYM GUY heals the party for free (Claude's idea). Battle House music.
 - **Match:** call, black screen, leader in by the door to (5, 4), player at (5, 8), one step each, splash, battle, leader walks out. Another call can follow at once. Losing is an ordinary blackout.
 - **Claude's choices:** the splash only in the ROSE COURT, with a brown banner for BROCK; the Kanto gym song in both places; at Mt. Moon the cave backdrop.
 - **Checked in an emulator:** door guard, sign, both gym states, Mt. Moon battle, call, hanging up (menu and B), too little money, two matches in a row, level bump and payout ($6,300, then $6,600), healing, blackout, the League's trigger, JANINE staying beaten. **Not checked:** how the song sounds (the owner is the ears), the sign in the bug-catching contest's copy of the park.
+
+## Second round (owner, 30 December, to look at)
+- **Phone:** the player steps up onto its base, as in the Dept. Store.
+- **PCs:** right of the phone in the ROSE COURT (11, 1), and in the park's gatehouse at (1, 1), between the corner plant and the window. The full PC, like a POKeMON CENTER's.
+- **Walking sprites** for all seven leaders, drawn by Claude in FireRed's style (`dev_scripts/leader_steps/build.py`): they only had standing frames, so they slid. JANINE, CLAIR, STEVEN, BRENDAN and MAY already walk; LANCE, BRUNO and AGATHA don't.
+- With BROCK moved, he no longer waits for the CLEFAIRY's scene, and the Pewter guide no longer mentions a meadow.
+- Checked in an emulator: both PCs on, menu and off; the phone; every leader walking left, up and down; repeated matches.
 
 ## Open
 - The other leaders' places and teams. Claude's ideas: MISTY on Route 25's cape, LT. SURGE at the Power Plant, ERIKA in CELADON PARK, KOGA in SERENE WOODS at night, SABRINA in the Saffron Dojo once its master is out of rematches, BLAINE in CINNABAR VOLCANO after ENTEI.

@@ -125,6 +125,4 @@ PewterCity_Gym_Text_BrockIsAtMtMoon::
     .string "Yo, CHAMPION!\n"
     .string "Looking for BROCK?\p"
     .string "He packed his bag and went to\n"
-    .string "train at MT. MOON.\p"
-    .string "He said something about a meadow\n"
-    .string "beyond the cave.$"
+    .string "train at MT. MOON.$"
