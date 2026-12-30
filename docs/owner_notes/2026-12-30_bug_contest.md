@@ -322,6 +322,7 @@ Second round: both receptionists, the ten rivals' spots can be reached, talking 
 First round: Entering, the ball box, first and second catch, every way to end (RETIRE, door, time up in the field and in battle, last ball, fainting in the field and in battle), all four prizes, no catch, a full party with a nickname in the PC, closed doors, the daily limit, evening and night, the table over 1,500 POKeMON, the score formula 200 times, the BOTTLE CAP from the Bag. Leaving in an unforeseen way (debug warp) gives the party back too. **Not checked:** how the song sounds to a person, evolving during the contest.
 
 ## For testing
+Choosing DAY in the debug menu's TIME OF DAY also allows another contest (owner, 30 December: night and back to day still said "come back tomorrow", because the menu only changes the look of the time, not the play time that days are counted by). In normal play a new day comes every two hours of play time.
 Debug menu: PROGRESS, **BUG CONTEST** (last in the list; moved from BATTLE, LEGENDARY at the owner's request): daytime, at the counter, with another contest today.
 
 ## Technical

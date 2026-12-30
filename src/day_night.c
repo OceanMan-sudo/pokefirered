@@ -722,6 +722,10 @@ void DebugMenu_SetTimeOfDay(void)
 {
     static const u16 sStarts[] = {0, EVENING_START, NIGHT_START, SUNRISE_START};
 
+    // Days are counted by play time, which this doesn't move, so a new day must be made here for the bug-catching contest
+    if (gSpecialVar_0x8004 == DEBUG_TIME_DAY)
+        VarSet(VAR_BUG_CONTEST_DAY, 0);
+
     if (gSpecialVar_0x8004 >= ARRAY_COUNT(sStarts))
         sDebugSeconds = 0;
     else
