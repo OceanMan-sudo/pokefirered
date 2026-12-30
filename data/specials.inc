@@ -533,4 +533,5 @@ gSpecials::
 	def_special CheckMonsForTory
 	def_special GiveMonsToTory
 	def_special SpawnBallPuffAtObject
+	def_special DimMapScreen
 gSpecialsEnd::

@@ -1,0 +1,301 @@
+# CLIVE's wish (owner, 30 December 2026; docs/owner_notes/2026-12-30_jirachi_clive.md): the bottom CLEFAIRY's. He stands at the
+# headstone from the start of the game. His lines are the owner's own: don't reword them.
+# DROWZEE has its own palette (special slot): no other sprite with one on this map.
+const LOCALID_CLIVE = 5
+const LOCALID_CLIVE_DROWZEE = 6
+
+mapscripts PokemonTower_2F_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_TEMP_3) # DROWZEE is in its ball
+    }
+}
+
+script PokemonTower_2F_EventScript_Clive {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    lockall
+    applymovement(LOCALID_CLIVE, Common_Movement_FacePlayer)
+    waitmovement(0)
+    if (flag(FLAG_JIRACHI_WISH_BOTTOM)) {
+        msgbox(format("CLIVE: Hello again! I was just remembering the time GROWLITHE ate my game board pieces.\pI was furious! But I laughed about it later.\pThanks again for your help, {PLAYER}.", 200))
+        goto(PokemonTower_2F_EventScript_CliveEnd)
+    }
+    setvar(VAR_0x8009, FALSE)
+    if (var(VAR_JIRACHI_QUEST) >= 2) {
+        setvar(VAR_0x8005, SPECIES_DROWZEE)
+        specialvar(VAR_0x8009, PartyHasSpecies)
+    }
+    if (var(VAR_0x8009) == FALSE || !flag(FLAG_TEMP_6)) { # with DROWZEE along, not the whole story again if he just told it
+        msgbox(format("CLIVE: Oh, hello. I'm just visiting my GROWLITHE.\pHe was my best friend. He never hurt anyone.\pHe's been gone for a few months now. Some mornings I still go to fill his bowl…\pI suppose one day I'll get used to life without him. But that frightens me, too.\pWhat if all those years together end up feeling like some lovely holiday I once took?\pSomething that hardly feels real anymore?\pAnd yet, there are days when the thought of him is almost too much to bear.\pEven the happiest memories hurt now…\pI know it sounds awful, but sometimes I wish I could forget him altogether.\pJust so I wouldn't have to feel this way anymore…", 200))
+        if (var(VAR_JIRACHI_QUEST) >= 2) {
+            setflag(FLAG_TEMP_6)
+            msgbox(format("I've heard DROWZEE can eat memories the way it eats dreams.\pI've thought about that more than I'd like to admit.", 200))
+        }
+    }
+    if (var(VAR_0x8009) == TRUE) {
+        goto(PokemonTower_2F_EventScript_CliveScene)
+    }
+    goto(PokemonTower_2F_EventScript_CliveEnd)
+}
+
+script PokemonTower_2F_EventScript_CliveEnd {
+    closemessage
+    applymovement(LOCALID_CLIVE, Common_Movement_WalkInPlaceFasterUp)
+    waitmovement(0)
+    releaseall
+    end
+}
+
+# CLIVE is at (9, 3), his headstone at (9, 2). He can be reached only from (10, 3) and (9, 4); DROWZEE comes out on the other one
+script PokemonTower_2F_EventScript_CliveScene {
+    special(QuestLog_CutRecording)
+    closemessage
+    getplayerxy(VAR_0x8006, VAR_0x8007)
+    if (var(VAR_0x8007) == 3) {
+        setobjectxyperm(LOCALID_CLIVE_DROWZEE, 9, 4)
+    } else {
+        setobjectxyperm(LOCALID_CLIVE_DROWZEE, 10, 3)
+    }
+    clearflag(FLAG_TEMP_3)
+    playse(SE_BALL_OPEN)
+    addobject(LOCALID_CLIVE_DROWZEE)
+    if (var(VAR_0x8007) == 3) {
+        turnobject(LOCALID_CLIVE_DROWZEE, DIR_NORTH)
+    } else {
+        turnobject(LOCALID_CLIVE_DROWZEE, DIR_WEST)
+    }
+    setvar(VAR_0x8004, LOCALID_CLIVE_DROWZEE)
+    special(SpawnBallPuffAtObject)
+    playmoncry(SPECIES_DROWZEE, CRY_MODE_NORMAL)
+    waitmoncry
+    playse(SE_PIN)
+    applymovement(LOCALID_CLIVE, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    call(PokemonTower_2F_EventScript_CliveFaceDrowzee)
+    delay(30)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("CLIVE: Is that a DROWZEE?\pThen perhaps it could help me forget.", 200))
+    closemessage
+    applymovement(LOCALID_CLIVE, Common_Movement_WalkInPlaceFasterUp)
+    waitmovement(0)
+    delay(30)
+    msgbox(format("I'd like to try. I'm tired of missing GROWLITHE…", 200))
+    closemessage
+    special(Overworld_FadeOutMapMusic)
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox(format("DROWZEE closed its eyes and began to sway.", 200))
+    closemessage
+    call(PokemonTower_2F_EventScript_DrowzeeSways)
+    setvar(VAR_0x8004, TRUE)
+    special(DimMapScreen)
+    waitstate
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("CLIVE: Let's see…\pHe used to walk me to school. He'd wait outside until the bell rang, then walk me home again.", 200))
+    closemessage
+    call(PokemonTower_2F_EventScript_DrowzeeSways)
+    waitmovement(0)
+    msgbox(format("Whenever I took him for a walk, he'd stop to smell the flowers at the corner of the road.\pI'd let him sniff for as long as he wanted.", 200))
+    closemessage
+    call(PokemonTower_2F_EventScript_DrowzeeSways)
+    waitmovement(0)
+    msgbox(format("When he got too old to climb the stairs, I started sleeping downstairs so he wouldn't be alone.", 200))
+    closemessage
+    call(PokemonTower_2F_EventScript_DrowzeeSways)
+    waitmovement(0)
+    msgbox(format("…… ……", 200))
+    closemessage
+    delay(60)
+    call(PokemonTower_2F_EventScript_CliveFaceDrowzee)
+    msgbox(format("No. Stop, please.\pI don't want to lose those memories.", 200))
+    closemessage
+    setvar(VAR_0x8004, FALSE)
+    special(DimMapScreen)
+    waitstate
+    delay(30)
+    playmoncry(SPECIES_DROWZEE, CRY_MODE_NORMAL)
+    if (var(VAR_0x8007) == 3) {
+        applymovement(LOCALID_CLIVE_DROWZEE, PokemonTower_2F_Movement_HopUp)
+    } else {
+        applymovement(LOCALID_CLIVE_DROWZEE, PokemonTower_2F_Movement_HopLeft)
+    }
+    textcolor(NPC_TEXT_COLOR_MON)
+    msgbox(format("DROWZEE: Zee! Zee!", 200))
+    waitmoncry
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox(format("DROWZEE didn't take any of CLIVE's memories.", 200))
+    closemessage
+    delay(20)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("CLIVE: I'm sorry. I really thought that was what I wanted.\pBut I only miss him this much because I loved him.\pI don't suppose I can give up one and keep the other.\pAnd how lucky I was to have had a friend I could love that much.\pIt's going to hurt for a while yet. But I think that's all right.", 200))
+    closemessage
+    applymovement(LOCALID_CLIVE, Common_Movement_FacePlayer)
+    waitmovement(0)
+    msgbox(format("Thank you, {PLAYER}.", 200))
+    closemessage
+    call(PokemonTower_2F_EventScript_CliveFaceDrowzee)
+    msgbox(format("And thank you, DROWZEE.", 200))
+    closemessage
+    playse(SE_BALL_OPEN)
+    setvar(VAR_0x8004, LOCALID_CLIVE_DROWZEE)
+    special(SpawnBallPuffAtObject)
+    removeobject(LOCALID_CLIVE_DROWZEE)
+    setflag(FLAG_TEMP_3)
+    delay(40)
+    applymovement(LOCALID_CLIVE, Common_Movement_WalkInPlaceFasterUp)
+    waitmovement(0)
+    delay(40)
+    msgbox(format("You know… I'd do it all over again, even knowing how much it would hurt to say goodbye.", 200))
+    closemessage
+    # A little star twinkles above the headstone; the fanfare is the CLEFAIRY's, as with the other wishes
+    delay(20)
+    setflag(FLAG_JIRACHI_WISH_BOTTOM)
+    playse(SE_SHINY)
+    setfieldeffectargument(0, 9)
+    setfieldeffectargument(1, 1) # against the dark wall: it can't be seen on the white stone
+    setfieldeffectargument(2, 1)
+    dofieldeffect(FLDEFF_SPARKLE)
+    waitfieldeffect(FLDEFF_SPARKLE)
+    waitse
+    fadedefaultbgm
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+script PokemonTower_2F_EventScript_CliveFaceDrowzee {
+    if (var(VAR_0x8007) == 3) {
+        applymovement(LOCALID_CLIVE, Common_Movement_WalkInPlaceFasterDown)
+    } else {
+        applymovement(LOCALID_CLIVE, Common_Movement_WalkInPlaceFasterRight)
+    }
+    waitmovement(0)
+    return
+}
+
+script PokemonTower_2F_EventScript_DrowzeeSways {
+    if (var(VAR_0x8007) == 3) {
+        applymovement(LOCALID_CLIVE_DROWZEE, PokemonTower_2F_Movement_SwayUp)
+    } else {
+        applymovement(LOCALID_CLIVE_DROWZEE, PokemonTower_2F_Movement_SwayLeft)
+    }
+    return
+}
+
+movement PokemonTower_2F_Movement_SwayUp { walk_in_place_slow_up * 3 }
+movement PokemonTower_2F_Movement_SwayLeft { walk_in_place_slow_left * 3 }
+movement PokemonTower_2F_Movement_HopUp { jump_in_place_up * 2 }
+movement PokemonTower_2F_Movement_HopLeft { jump_in_place_left * 2 }
+
+raw `
+.set LOCALID_RIVAL, 1
+
+PokemonTower_2F_EventScript_Channeler::
+	msgbox PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts, MSGBOX_NPC
+	end
+
+PokemonTower_2F_EventScript_OldManLyingDown::
+	lock
+	msgbox PokemonTower_2F_Text_ImNotDead
+	release
+	end
+
+PokemonTower_2F_EventScript_Deliveryman::
+	msgbox PokemonTower_2F_Text_BringOutYourDead, MSGBOX_NPC
+	end
+
+PokemonTower_2F_EventScript_RivalTriggerRight::
+	lockall
+	setvar VAR_TEMP_1, 0
+	goto PokemonTower_2F_EventScript_Rival
+	end
+
+PokemonTower_2F_EventScript_RivalTriggerDown::
+	lockall
+	setvar VAR_TEMP_1, 1
+	goto PokemonTower_2F_EventScript_Rival
+	end
+
+PokemonTower_2F_EventScript_Rival::
+	textcolor NPC_TEXT_COLOR_MALE
+	playbgm MUS_ENCOUNTER_RIVAL, 0
+	call_if_eq VAR_TEMP_1, 0, PokemonTower_2F_EventScript_RivalFacePlayerRight
+	call_if_eq VAR_TEMP_1, 1, PokemonTower_2F_EventScript_RivalFacePlayerDown
+	applymovement LOCALID_RIVAL, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_RIVAL, Common_Movement_Delay48
+	waitmovement 0
+	msgbox PokemonTower_2F_Text_RivalIntro
+	setvar VAR_LAST_TALKED, LOCALID_RIVAL
+	call_if_eq VAR_STARTER_MON, 2, PokemonTower_2F_EventScript_RivalSquirtle
+	call_if_eq VAR_STARTER_MON, 1, PokemonTower_2F_EventScript_RivalBulbasaur
+	call_if_eq VAR_STARTER_MON, 0, PokemonTower_2F_EventScript_RivalCharmander
+	msgbox PokemonTower_2F_Text_RivalPostBattle
+	closemessage
+	playbgm MUS_RIVAL_EXIT, 0
+	call_if_eq VAR_TEMP_1, 0, PokemonTower_2F_EventScript_RivalExitRight
+	call_if_eq VAR_TEMP_1, 1, PokemonTower_2F_EventScript_RivalExitDown
+	playse SE_EXIT
+	delay 25
+	fadedefaultbgm
+	removeobject LOCALID_RIVAL
+	setvar VAR_MAP_SCENE_POKEMON_TOWER_2F, 1
+	releaseall
+	end
+
+PokemonTower_2F_EventScript_RivalFacePlayerRight::
+	applymovement LOCALID_RIVAL, Common_Movement_WalkInPlaceFasterRight
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	return
+
+PokemonTower_2F_EventScript_RivalFacePlayerDown::
+	applymovement LOCALID_RIVAL, Common_Movement_WalkInPlaceFasterDown
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	return
+
+PokemonTower_2F_EventScript_RivalSquirtle::
+	trainerbattle_no_intro TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE, PokemonTower_2F_Text_RivalDefeat
+	return
+
+PokemonTower_2F_EventScript_RivalBulbasaur::
+	trainerbattle_no_intro TRAINER_RIVAL_POKEMON_TOWER_BULBASAUR, PokemonTower_2F_Text_RivalDefeat
+	return
+
+PokemonTower_2F_EventScript_RivalCharmander::
+	trainerbattle_no_intro TRAINER_RIVAL_POKEMON_TOWER_CHARMANDER, PokemonTower_2F_Text_RivalDefeat
+	return
+
+PokemonTower_2F_EventScript_RivalExitRight::
+	applymovement LOCALID_RIVAL, PokemonTower_2F_Movement_RivalExitRight
+	waitmovement 0
+	return
+
+PokemonTower_2F_EventScript_RivalExitDown::
+	applymovement LOCALID_RIVAL, PokemonTower_2F_Movement_RivalExitDown
+	waitmovement 0
+	return
+
+PokemonTower_2F_Movement_RivalExitRight::
+	walk_down
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_in_place_faster_right
+	step_end
+
+PokemonTower_2F_Movement_RivalExitDown::
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_in_place_faster_right
+	step_end
+`

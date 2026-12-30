@@ -1,6 +1,6 @@
 # JIRACHI, wish 3: CLIVE
 
-**State:** being designed (30 December 2026). Nothing built. The whole quest: [JIRACHI](2026-12-29_jirachi.md)
+**State:** built 30 December 2026, checked in an emulator, **waits for the owner's test**. The whole quest: [JIRACHI](2026-12-29_jirachi.md)
 
 ## Decided (owner, 30 December)
 - The man is **CLIVE** (C. S. Lewis's first name). Ideas from *A Grief Observed*, never quoted.
@@ -9,17 +9,20 @@
 - He doesn't sleep at the headstone (awkward). He agrees to let DROWZEE eat his memories, then stops himself; DROWZEE is happy about it (maybe).
 - The lost POKeMON is a **GROWLITHE, with no nickname** (JACKSIE turned down).
 - **CLIVE is there from the start of the game**, grieving; nothing brings him in. Before the wishes open he says only the first part. (Owner.)
-- **The dialogue below is the owner's own** (30 December). Don't change it without his OK. **Nothing is built yet.**
+- **The dialogue below is the owner's own** (30 December). Don't change it without his OK. (With the three small edits he approved: "best friend", "I was furious!", and no second "Zee!" from DROWZEE.)
 
-## Open (asked 30 December)
-- **Where:** 1F has no headstones at all (Claude had wrongly suggested it). Claude's pick: **2F, (9, 3)**, facing the headstone at (9, 2): free, doesn't block the way up, and away from the two joking men in the south. Then the SHADOW CLAW tutor can stay on 1F. The owner had asked about moving her because 1F is getting packed.
-- **Woman on 1F who mourns a GROWLITHE** (`PokemonTower_1F_EventScript_Woman1`): Claude suggests VULPIX.
-- **CLEFAIRY's note, Claude's draft:** "Someone has made a wish! / A man named CLIVE is grieving at a headstone in the POKeMON TOWER. / Fulfill the wish, and help make CLIVE's pain a little easier to bear!"
-- **Claude's small suggestions:** "best friend" for "best bud"; "I was furious" for "Boy, was I mad!"; drop DROWZEE's second "Zee! It looks satisfied!", so CLIVE's thanks run straight into his last line.
+## As built (30 December; [picture](2026-12-30_clive_quest.png))
+- **CLIVE** (sprite `UNUSED_MALE_RECEPTIONIST`, used by nobody else; Claude's choice, the owner only asked that he not look old) at (9, 3) on POKeMON TOWER 2F, facing the headstone at (9, 2). 1F has no headstones. Script: `PokemonTower_2F/scripts.pory`.
+- **Before the wishes open** (`VAR_JIRACHI_QUEST` under 2) only his first part, DROWZEE or not. From 2 on, the line about DROWZEE too. With DROWZEE in the party (Eggs don't count, nor does HYPNO) the scene follows; the player keeps DROWZEE.
+- **Claude's staging, for the owner to judge:** the music fades out for the scene and comes back at the end; CLIVE faces the headstone while he remembers and for his last line; DROWZEE goes back into its ball after the thanks; a star twinkles above the headstone with a small chime. The fanfare is the CLEFAIRY's, as with the other wishes.
+- **CLEFAIRY's note** (bottom; owner's OK): "Someone has made a wish! / A man named CLIVE is grieving at a headstone in the POKeMON TOWER. / Fulfill the wish, and help make CLIVE's pain a little easier to bear!" Then star, "CLIVE's wish has come true!", count.
+- The woman on 1F mourns a VULPIX now (was GROWLITHE; owner's OK). The SHADOW CLAW tutor stays on 1F.
+- **New:** special `DimMapScreen`, flag 0x210. **Debug menu:** BATTLE, LEGENDARY, CLIVE'S WISH (gives a DROWZEE; leave one place free).
+- **Checked in an emulator:** the scene from both sides he can be reached from, before the wishes with and without DROWZEE, afterwards, the note before and after, the debug entry, the 1F woman.
 
 ## The owner's dialogue
 **From the start of the game**
-- CLIVE: Oh, hello. I'm just visiting my GROWLITHE. He was my best bud. He never hurt anyone. / He's been gone for a few months now. Some mornings I still go to fill his bowl… / I suppose one day I'll get used to life without him. But that frightens me, too. / What if all those years together end up feeling like some lovely holiday I once took? Something that hardly feels real anymore? / And yet, there are days when the thought of him is almost too much to bear. / Even the happiest memories hurt now… / I know it sounds awful, but sometimes I wish I could forget him altogether. Just so I wouldn't have to feel this way anymore…
+- CLIVE: Oh, hello. I'm just visiting my GROWLITHE. He was my best friend. He never hurt anyone. / He's been gone for a few months now. Some mornings I still go to fill his bowl… / I suppose one day I'll get used to life without him. But that frightens me, too. / What if all those years together end up feeling like some lovely holiday I once took? Something that hardly feels real anymore? / And yet, there are days when the thought of him is almost too much to bear. / Even the happiest memories hurt now… / I know it sounds awful, but sometimes I wish I could forget him altogether. Just so I wouldn't have to feel this way anymore…
 
 **Added once the wishes are open**
 - I've heard DROWZEE can eat memories the way it eats dreams. I've thought about that more than I'd like to admit.
@@ -30,8 +33,7 @@
 - CLIVE: Let's see… / He used to walk me to school. He'd wait outside until the bell rang, then walk me home again. / Whenever I took him for a walk, he'd stop to smell the flowers at the corner of the road. I'd let him sniff for as long as he wanted. / When he got too old to climb the stairs, I started sleeping downstairs so he wouldn't be alone. / …… …… / No. Stop, please. / I don't want to lose those memories. [Light returns]
 - DROWZEE: Zee! Zee! / DROWZEE didn't take any of CLIVE's memories.
 - CLIVE: I'm sorry. I really thought that was what I wanted. / But I only miss him this much because I loved him. I don't suppose I can give up one and keep the other. / And how lucky I was to have had a friend I could love that much. / It's going to hurt for a while yet. But I think that's all right. / Thank you, {PLAYER}. / And thank you, DROWZEE.
-- DROWZEE: Zee! It looks satisfied!
 - (CLIVE) You know… I'd do it all over again, even knowing how much it would hurt to say goodbye. [Star animation, chime]
 
 **Afterwards**
-- CLIVE: Hello again! I was just remembering the time GROWLITHE ate my game board pieces. Boy, was I mad! But I laughed about it later. Thanks again for your help, {PLAYER}.
+- CLIVE: Hello again! I was just remembering the time GROWLITHE ate my game board pieces. I was furious! But I laughed about it later. Thanks again for your help, {PLAYER}.

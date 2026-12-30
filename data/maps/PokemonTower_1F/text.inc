@@ -18,8 +18,8 @@ PokemonTower_1F_Text_CameToPrayForDepartedClefairy::
     .string "Sniff!\n"
     .string "I'm awash in tears…$"
 
-PokemonTower_1F_Text_GrowlitheWhyDidYouDie::
-    .string "My GROWLITHE…\n"
+PokemonTower_1F_Text_VulpixWhyDidYouDie::
+    .string "My VULPIX…\n"
     .string "Why did you die?$"
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief::

@@ -41,7 +41,7 @@ PokemonTower_1F_EventScript_Channeler::
 # 21 "data/maps/PokemonTower_1F/scripts.pory"
 PokemonTower_1F_EventScript_Woman1::
 # 22 "data/maps/PokemonTower_1F/scripts.pory"
-	msgbox PokemonTower_1F_Text_GrowlitheWhyDidYouDie, MSGBOX_NPC
+	msgbox PokemonTower_1F_Text_VulpixWhyDidYouDie, MSGBOX_NPC
 # 23 "data/maps/PokemonTower_1F/scripts.pory"
 	end
 # 24 "data/maps/PokemonTower_1F/scripts.pory"

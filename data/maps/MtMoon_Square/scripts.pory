@@ -225,7 +225,7 @@ script MtMoon_Square_EventScript_WishesCameTrue {
 
 text MtMoon_Square_Text_ReceivedJirachi { format("{PLAYER} received JIRACHI!", 200) }
 
-# The three wishes. The notes only say "testing" until each quest is made; the quest sets its flag when the wish comes true.
+# The three wishes. Each quest sets its flag when the wish comes true.
 script MtMoon_Square_EventScript_ClefairyLeft {
     lock
     faceplayer
@@ -287,9 +287,21 @@ script MtMoon_Square_EventScript_ClefairyBottom {
     if (var(VAR_JIRACHI_QUEST) == 3) {
         msgbox(MtMoon_Square_Text_HappyClefairy)
     } elif (flag(FLAG_JIRACHI_WISH_BOTTOM)) {
-        msgbox(MtMoon_Square_Text_WishGranted)
+        if (!flag(FLAG_JIRACHI_TOLD_WISH_BOTTOM)) {
+            setflag(FLAG_JIRACHI_TOLD_WISH_BOTTOM)
+            msgbox(MtMoon_Square_Text_StarOnNote)
+            playfanfare(MUS_OBTAIN_KEY_ITEM)
+            message(MtMoon_Square_Text_CliveWishGranted)
+            waitmessage
+            waitfanfare
+            waitbuttonpress
+        } else {
+            msgbox(MtMoon_Square_Text_StarOnNote)
+            msgbox(MtMoon_Square_Text_CliveWishGranted)
+        }
+        call(MtMoon_Square_EventScript_WishesToGo)
     } else {
-        msgbox(format("“testing”", 200))
+        msgbox(format("“Someone has made a wish!\pA man named CLIVE is grieving at a headstone in the POKéMON TOWER.\pFulfill the wish, and help make CLIVE's pain a little easier to bear!”", 200))
     }
     release
     end
@@ -328,7 +340,7 @@ script MtMoon_Square_EventScript_WishesToGo {
 text MtMoon_Square_Text_StarOnNote { format("A little star is drawn on the note.", 200) }
 text MtMoon_Square_Text_MollyWishGranted { format("MOLLY's wish has come true!", 200) }
 text MtMoon_Square_Text_ToryWishGranted { format("TORY's wish has come true!", 200) }
-text MtMoon_Square_Text_WishGranted { format("“testing”\pA little star is drawn on the note. This wish has come true!", 200) }
+text MtMoon_Square_Text_CliveWishGranted { format("CLIVE's wish has come true!", 200) }
 text MtMoon_Square_Text_HappyClefairy { format("CLEFAIRY looks very happy.", 200) }
 
 movement MtMoon_Square_Movement_In { walk_up walk_in_place_faster_up }

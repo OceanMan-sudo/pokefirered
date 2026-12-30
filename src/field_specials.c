@@ -3165,6 +3165,29 @@ void FlashScreenRed(void)
     CreateTask(Task_FlashScreenRed, 8);
 }
 
+#define MAP_PALETTES (0x1FFF | PALETTES_OBJECTS) // not the text box's
+
+static void Task_DimMapScreen(u8 taskId)
+{
+    if (gPaletteFade.active)
+        return;
+    DestroyTask(taskId);
+    ScriptContext_Enable();
+}
+
+// Special: slowly darkens the map and everyone on it, with the text box left bright, or lights it up again (CLIVE's memories,
+// POKEMON TOWER 2F). VAR_0x8004: TRUE darkens, FALSE lights. Follow it with waitstate. Don't add an object while it is dark
+void DimMapScreen(void)
+{
+    if (gSpecialVar_0x8004)
+        BeginNormalPaletteFade(MAP_PALETTES, 3, 0, 9, RGB_BLACK);
+    else
+        BeginNormalPaletteFade(MAP_PALETTES, 1, 9, 0, RGB_BLACK);
+    CreateTask(Task_DimMapScreen, 8);
+}
+
+#undef MAP_PALETTES
+
 // ENTEI's burst of fire (CINNABAR VOLCANO): flames fly out in a ring from the object whose local ID is in VAR_0x8004,
 // with a red flash. The flames are EMBER's battle graphics, loaded only while they burn.
 #define TAG_FIRE_BURST 0x2712

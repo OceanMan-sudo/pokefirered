@@ -19,7 +19,7 @@ PokemonTower_1F_EventScript_Channeler::
 	end
 
 PokemonTower_1F_EventScript_Woman1::
-	msgbox PokemonTower_1F_Text_GrowlitheWhyDidYouDie, MSGBOX_NPC
+	msgbox PokemonTower_1F_Text_VulpixWhyDidYouDie, MSGBOX_NPC
 	end
 
 PokemonTower_1F_EventScript_BaldingMan::
