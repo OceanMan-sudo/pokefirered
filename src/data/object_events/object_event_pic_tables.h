@@ -2418,3 +2418,27 @@ static const struct SpriteFrameImage sPicTable_Jirachi[] = {
     overworld_frame(gObjectEventPic_Jirachi, 4, 4, 7),
     overworld_frame(gObjectEventPic_Jirachi, 4, 4, 8),
 };
+
+static const struct SpriteFrameImage sPicTable_Plusle[] = {
+    overworld_frame(gObjectEventPic_Plusle, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Plusle, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Plusle, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Plusle, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Plusle, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Plusle, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Plusle, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Plusle, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Plusle, 4, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Minun[] = {
+    overworld_frame(gObjectEventPic_Minun, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Minun, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Minun, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Minun, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Minun, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Minun, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Minun, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Minun, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Minun, 4, 4, 8),
+};

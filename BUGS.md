@@ -264,6 +264,10 @@ Found by the owner 23 December: seven badges, the old man says the LEADER is bac
 
 **Sevii Islands review, 28 December (owner's request):** every changed island script read against FireRed (`539ed3616`); every gift checked for a full Bag, party or PC; every flag, trigger, warp, clone and shared item flag checked; a walk-through of all maps by script (every door, person and item reachable in FireRed still is, except the ones closed on purpose, and no place without a way out). Only BUG-28 was found. Difficulty, and the main Kanto story beyond those map and flag checks (reviewed 23 December), were not replayed.
 
+### BUG-30: A scene froze when a wandering character had to act in it
+
+**Fixed 30 December 2026** (`ScriptMovement_TakeStep`, `src/script_movement.c`). From the original game: `lockall` stops a wandering character in the middle of a step, and an `applymovement` for it then waits for ever. Found in TORY's scene with DEOXYS (2 of 8 tries). The character now finishes its step first; 40 of 40 tries fine.
+
 ### BUG-29: Opening the map froze the game in MAGMA CAVERN and MARINE CAVERN
 **Status (2026-12-28):** Seen by the owner; fixed, checked in an emulator. Claude's mistake; the Sevii review above missed it because it never opened the map there.
 - **Cause:** `InitRegionMapType` (`src/region_map.c`) looks a SEVII ISLANDS place up in `sSeviiMapsecs` and searched forever when it wasn't listed. STRANGE CAVE (a new name too, but in KANTO) had the same freeze.

@@ -1,5 +1,145 @@
 # CELADON PARK (29 December 2026): the map only. Texts are Claude's drafts; the owner reviews them.
-mapscripts CeladonPark_MapScripts {}
+# After TORY's wish he is by the small fountain with PLUSLE and MINUN. With DEOXYS in the party it comes out to him, every time
+# (owner, 30 December 2026). PLUSLE and MINUN use the special palette slot: no other sprite with its own palette on this map.
+const LOCALID_PARK_TORY = 4
+const LOCALID_PARK_PLUSLE = 5
+const LOCALID_PARK_MINUN = 6
+const LOCALID_PARK_DEOXYS = 7
+
+mapscripts CeladonPark_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_TEMP_2)
+        setflag(FLAG_TEMP_3)
+        if (flag(FLAG_JIRACHI_WISH_RIGHT)) {
+            clearflag(FLAG_TEMP_2)
+        }
+    }
+}
+
+script CeladonPark_EventScript_Tory {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    lockall
+    setvar(VAR_0x8005, SPECIES_DEOXYS)
+    specialvar(VAR_0x8009, PartyHasSpecies)
+    if (var(VAR_0x8009) == TRUE) {
+        goto(CeladonPark_EventScript_ToryAndDeoxys)
+    }
+    msgbox(format("TORY: PLUSLE! MINUN! Over here!", 200))
+    closemessage
+    applymovement(LOCALID_PARK_TORY, Common_Movement_FacePlayer)
+    waitmovement(0)
+    msgbox(format("TORY: …Oh, {PLAYER}!\pWe come here every day now. You should play with us, too!", 200))
+    closemessage
+    applymovement(LOCALID_PARK_TORY, Common_Movement_FaceDown)
+    waitmovement(0)
+    releaseall
+    end
+}
+
+# TORY is at (18, 45). DEOXYS comes out on his right, or on his left if the player stands there
+script CeladonPark_EventScript_ToryAndDeoxys {
+    special(QuestLog_CutRecording)
+    applymovement(LOCALID_PARK_TORY, Common_Movement_FacePlayer)
+    waitmovement(0)
+    getplayerxy(VAR_0x8006, VAR_0x8007)
+    if (var(VAR_0x8006) == 19) {
+        setobjectxyperm(LOCALID_PARK_DEOXYS, 17, 45)
+    } else {
+        setobjectxyperm(LOCALID_PARK_DEOXYS, 19, 45)
+    }
+    if (!flag(FLAG_TORY_MET_DEOXYS)) {
+        msgbox(format("TORY: Oh, {PLAYER}! We come here every day now. You should…", 200))
+        closemessage
+        playse(SE_PIN)
+        applymovement(LOCALID_PARK_TORY, Common_Movement_ExclamationMark)
+        waitmovement(0)
+        applymovement(LOCALID_PARK_TORY, Common_Movement_Delay48)
+        waitmovement(0)
+        msgbox(format("TORY: Wait… That light… I know that light!", 200))
+        closemessage
+    }
+    clearflag(FLAG_TEMP_3)
+    playse(SE_BALL_OPEN)
+    addobject(LOCALID_PARK_DEOXYS)
+    if (var(VAR_0x8006) == 19) {
+        turnobject(LOCALID_PARK_DEOXYS, DIR_EAST)
+        applymovement(LOCALID_PARK_TORY, Common_Movement_WalkInPlaceFasterLeft)
+    } else {
+        turnobject(LOCALID_PARK_DEOXYS, DIR_WEST)
+        applymovement(LOCALID_PARK_TORY, Common_Movement_WalkInPlaceFasterRight)
+    }
+    playmoncry(SPECIES_DEOXYS, CRY_MODE_NORMAL)
+    waitmovement(0)
+    waitmoncry
+    if (!flag(FLAG_TORY_MET_DEOXYS)) {
+        setflag(FLAG_TORY_MET_DEOXYS)
+        msgbox(format("TORY: DEOXYS! It really is you!\pWhen I was too scared to play with anybody, a little green light kept me company.\pI never knew it was a POKéMON. I just knew it was my friend.", 200))
+    } else {
+        msgbox(format("TORY: DEOXYS! You came back!", 200))
+    }
+    closemessage
+    if (var(VAR_0x8006) == 19) {
+        applymovement(LOCALID_PARK_DEOXYS, CeladonPark_Movement_HopRight)
+    } else {
+        applymovement(LOCALID_PARK_DEOXYS, CeladonPark_Movement_HopLeft)
+    }
+    playmoncry(SPECIES_DEOXYS, CRY_MODE_NORMAL)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox(format("DEOXYS's crystal is glowing softly.", 200))
+    closemessage
+    waitmoncry
+    playmoncry(SPECIES_PLUSLE, CRY_MODE_NORMAL)
+    applymovement(LOCALID_PARK_PLUSLE, CeladonPark_Movement_HopUp)
+    waitmovement(0)
+    waitmoncry
+    playmoncry(SPECIES_MINUN, CRY_MODE_NORMAL)
+    applymovement(LOCALID_PARK_MINUN, CeladonPark_Movement_HopUp)
+    waitmovement(0)
+    waitmoncry
+    applymovement(LOCALID_PARK_TORY, CeladonPark_Movement_HopUp)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("TORY: Ha ha! Now everybody's here!", 200))
+    closemessage
+    playse(SE_BALL_OPEN)
+    removeobject(LOCALID_PARK_DEOXYS)
+    setflag(FLAG_TEMP_3)
+    delay(20)
+    applymovement(LOCALID_PARK_TORY, Common_Movement_FacePlayer)
+    waitmovement(0)
+    msgbox(format("TORY: Thank you, {PLAYER}. Bring DEOXYS again sometime, okay?", 200))
+    closemessage
+    applymovement(LOCALID_PARK_TORY, Common_Movement_FaceDown)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+script CeladonPark_EventScript_Plusle {
+    lock
+    faceplayer
+    playmoncry(SPECIES_PLUSLE, CRY_MODE_NORMAL)
+    msgbox(format("PLUSLE: Plaa plaah!", 200))
+    waitmoncry
+    release
+    end
+}
+
+script CeladonPark_EventScript_Minun {
+    lock
+    faceplayer
+    playmoncry(SPECIES_MINUN, CRY_MODE_NORMAL)
+    msgbox(format("MINUN: Mai maaai!\pIt keeps glancing at the trash can.", 200))
+    waitmoncry
+    release
+    end
+}
+
+movement CeladonPark_Movement_HopLeft { jump_in_place_left }
+movement CeladonPark_Movement_HopRight { jump_in_place_right }
+movement CeladonPark_Movement_HopUp { jump_in_place_up jump_in_place_up }
 
 script CeladonPark_EventScript_ParkSign {
     msgbox(format("CELADON PARK\pA place to walk, rest and meet POKéMON. Please use the trash cans!", 200), MSGBOX_SIGN)

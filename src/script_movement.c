@@ -222,5 +222,11 @@ static void ScriptMovement_TakeStep(u8 taskId, u8 moveScrId, u8 objEventId, cons
             movementScript++;
             SetMovementScript(moveScrId, movementScript);
         }
+        else if (gObjectEvents[objEventId].singleMovementActive && gObjectEvents[objEventId].frozen)
+        {
+            // It was wandering, and lockall stopped it in the middle of a step: let it finish that step first. The original
+            // game waits for ever here (TORY's scene with DEOXYS, 30 December 2026)
+            UnfreezeObjectEvent(&gObjectEvents[objEventId]);
+        }
     }
 }

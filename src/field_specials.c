@@ -2814,6 +2814,71 @@ void GiveAwayPartyMon(void)
     gSpecialVar_Result = TRUE;
 }
 
+// TORY's wish (CELADON PARK): the lowest-level one of a species in the party, Eggs left out, or PARTY_SIZE
+static u32 FindLowestLevelPartyMon(u32 species)
+{
+    u32 i, level, best = PARTY_SIZE, bestLevel = MAX_LEVEL + 1;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG, NULL) != species)
+            continue;
+        level = GetMonData(&gPlayerParty[i], MON_DATA_LEVEL, NULL);
+        if (level < bestLevel)
+        {
+            best = i;
+            bestLevel = level;
+        }
+    }
+    return best;
+}
+
+// 0 neither PLUSLE nor MINUN, 1 only PLUSLE, 2 only MINUN, 3 both, 4 both but nobody else who can battle
+u16 CheckMonsForTory(void)
+{
+    u32 plusle = FindLowestLevelPartyMon(SPECIES_PLUSLE);
+    u32 minun = FindLowestLevelPartyMon(SPECIES_MINUN);
+    u32 i;
+
+    if (plusle == PARTY_SIZE || minun == PARTY_SIZE)
+        return (plusle != PARTY_SIZE) + (minun != PARTY_SIZE) * 2;
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        u32 species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG, NULL);
+        if (i != plusle && i != minun && species != SPECIES_NONE && species != SPECIES_EGG
+         && GetMonData(&gPlayerParty[i], MON_DATA_HP, NULL) != 0)
+            return 3;
+    }
+    return 4;
+}
+
+// Gives him both, after CheckMonsForTory said 3. Their held items go back to the Bag; FALSE, and nothing happens, if one is
+// MAIL or doesn't fit. VAR_0x8005: how many items came back
+u16 GiveMonsToTory(void)
+{
+    struct Pokemon *plusle = &gPlayerParty[FindLowestLevelPartyMon(SPECIES_PLUSLE)];
+    struct Pokemon *minun = &gPlayerParty[FindLowestLevelPartyMon(SPECIES_MINUN)];
+    u16 item1 = GetMonData(plusle, MON_DATA_HELD_ITEM, NULL);
+    u16 item2 = GetMonData(minun, MON_DATA_HELD_ITEM, NULL);
+
+    gSpecialVar_0x8005 = (item1 != ITEM_NONE) + (item2 != ITEM_NONE);
+    if ((item1 != ITEM_NONE && ItemIsMail(item1)) || (item2 != ITEM_NONE && ItemIsMail(item2)))
+        return FALSE;
+    if (item1 != ITEM_NONE && !AddBagItem(item1, 1))
+        return FALSE;
+    if (item2 != ITEM_NONE && !AddBagItem(item2, 1))
+    {
+        if (item1 != ITEM_NONE)
+            RemoveBagItem(item1, 1);
+        return FALSE;
+    }
+    ZeroMonData(plusle);
+    ZeroMonData(minun);
+    CompactPartySlots();
+    CalculatePlayerPartyCount();
+    return TRUE;
+}
+
 // Counts the species in a map's wild tables that the player has not caught. VAR_0x8004 = map group,
 // VAR_0x8005 = map number. Each species is counted once. Used by "catch every POKeMON in an area"
 // rewards: CountUncaughtWildSpecies checks grass, water, Rock Smash and fishing (the Route 5 card

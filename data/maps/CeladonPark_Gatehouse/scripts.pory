@@ -1,5 +1,190 @@
 # The gatehouse between Celadon City and CELADON PARK (29 December 2026). Texts are Claude's drafts; the owner reviews them.
-mapscripts CeladonPark_Gatehouse_MapScripts {}
+# TORY's wish (owner, 30 December 2026; docs/owner_notes/2026-12-29_jirachi_lonely_kid.md). He is here once the CLEFAIRY's notes are
+# out (VAR_JIRACHI_QUEST 2) and until FLAG_JIRACHI_WISH_RIGHT; then he is in the park, by the small fountain.
+const LOCALID_GATE_TORY = 3
+const LOCALID_GATE_PLUSLE = 4
+const LOCALID_GATE_MINUN = 5
+
+mapscripts CeladonPark_Gatehouse_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_TEMP_2)
+        setflag(FLAG_TEMP_3)
+        if (var(VAR_JIRACHI_QUEST) >= 2 && !flag(FLAG_JIRACHI_WISH_RIGHT)) {
+            clearflag(FLAG_TEMP_2)
+        }
+    }
+}
+
+script CeladonPark_Gatehouse_EventScript_Tory {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    lockall
+    applymovement(LOCALID_GATE_TORY, Common_Movement_FacePlayer)
+    waitmovement(0)
+    specialvar(VAR_0x8009, CheckMonsForTory)
+    if (!flag(FLAG_TEMP_6)) { # his whole story once per visit
+        setflag(FLAG_TEMP_6)
+        msgbox(format("TORY: Oh! You're a TRAINER… Your POKéMON won't come out, will they?\p…Sorry. I like POKéMON. I really do.\pBut when I was little, I got caught in a stampede. Now I freeze up whenever one gets close.\pBack home in HOENN, I had two friends who never gave up on me.\pOne had red ears and one had blue, and sparks flew whenever they played.\pBut we got separated…\pI wish I weren't so scared. Then maybe I could go and find them.", 200))
+    } elif (var(VAR_0x8009) == 0) {
+        msgbox(format("TORY: One had red ears and one had blue…\pI hope they're still together.", 200))
+    }
+    switch (var(VAR_0x8009)) {
+        case 1:
+            msgbox(format("TORY: Those red ears… I know you!\pBut where's your friend? You two were never apart.", 200))
+        case 2:
+            msgbox(format("TORY: Those blue ears… I know you!\pBut where's your friend? You two were never apart.", 200))
+        case 3:
+            goto(CeladonPark_Gatehouse_EventScript_ToryAsk)
+        case 4:
+            textcolor(NPC_TEXT_COLOR_NEUTRAL)
+            msgbox(format("PLUSLE and MINUN are looking at TORY.\pBut you need another POKéMON that can battle before you give them away.", 200))
+            textcolor(NPC_TEXT_COLOR_DEFAULT)
+    }
+    closemessage
+    applymovement(LOCALID_GATE_TORY, Common_Movement_WalkInPlaceFasterUp)
+    waitmovement(0)
+    releaseall
+    end
+}
+
+script CeladonPark_Gatehouse_EventScript_ToryAsk {
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox(format("PLUSLE and MINUN are looking at TORY.\pGive them to TORY? They will stay with him for good.", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == YES) {
+        specialvar(VAR_RESULT, GiveMonsToTory)
+        if (var(VAR_RESULT) == TRUE) {
+            goto(CeladonPark_Gatehouse_EventScript_ToryScene)
+        }
+        msgbox(format("One of them is holding something that can't be put in the BAG.", 200))
+    }
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    closemessage
+    applymovement(LOCALID_GATE_TORY, Common_Movement_WalkInPlaceFasterUp)
+    waitmovement(0)
+    releaseall
+    end
+}
+
+# The player goes to (9, 11), where the text box covers nobody. PLUSLE and MINUN come out at (8, 9) and (8, 10); TORY, at (10, 9),
+# backs away to (12, 9) and comes back to (11, 9), where they leap at him
+script CeladonPark_Gatehouse_EventScript_ToryScene {
+    special(QuestLog_CutRecording)
+    setflag(FLAG_JIRACHI_WISH_RIGHT)
+    if (var(VAR_0x8005) != 0) {
+        msgbox(format("What they were holding went back into the BAG.", 200))
+    }
+    closemessage
+    getplayerxy(VAR_0x8006, VAR_0x8007)
+    if (var(VAR_0x8007) == 10) {
+        applymovement(OBJ_EVENT_ID_PLAYER, CeladonPark_Gatehouse_Movement_PlayerFromBelow)
+    } elif (var(VAR_0x8006) == 9) {
+        applymovement(OBJ_EVENT_ID_PLAYER, CeladonPark_Gatehouse_Movement_PlayerFromLeft)
+    } else {
+        applymovement(OBJ_EVENT_ID_PLAYER, CeladonPark_Gatehouse_Movement_PlayerFromRight)
+    }
+    waitmovement(0)
+    delay(20)
+    clearflag(FLAG_TEMP_3)
+    playse(SE_BALL_OPEN)
+    addobject(LOCALID_GATE_PLUSLE)
+    playmoncry(SPECIES_PLUSLE, CRY_MODE_NORMAL)
+    waitmoncry
+    playse(SE_BALL_OPEN)
+    addobject(LOCALID_GATE_MINUN)
+    playmoncry(SPECIES_MINUN, CRY_MODE_NORMAL)
+    waitmoncry
+    applymovement(LOCALID_GATE_TORY, Common_Movement_WalkInPlaceFasterLeft)
+    waitmovement(0)
+    playse(SE_PIN)
+    applymovement(LOCALID_GATE_TORY, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_GATE_TORY, Common_Movement_Delay48)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("TORY: Huh? Those sparks… It's you!", 200))
+    closemessage
+    applymovement(LOCALID_GATE_PLUSLE, CeladonPark_Gatehouse_Movement_FriendComesCloser)
+    applymovement(LOCALID_GATE_MINUN, CeladonPark_Gatehouse_Movement_FriendComesCloser)
+    delay(8)
+    applymovement(LOCALID_GATE_TORY, CeladonPark_Gatehouse_Movement_ToryBacksAway)
+    waitmovement(LOCALID_GATE_PLUSLE)
+    waitmovement(LOCALID_GATE_MINUN)
+    waitmovement(LOCALID_GATE_TORY)
+    msgbox(format("TORY: W-wait! Don't come any closer!", 200))
+    closemessage
+    # They stop and hang their heads, look at each other, and start to cheer
+    applymovement(LOCALID_GATE_PLUSLE, CeladonPark_Gatehouse_Movement_PlusleSad)
+    applymovement(LOCALID_GATE_MINUN, CeladonPark_Gatehouse_Movement_MinunSad)
+    waitmovement(LOCALID_GATE_PLUSLE)
+    waitmovement(LOCALID_GATE_MINUN)
+    playmoncry(SPECIES_PLUSLE, CRY_MODE_NORMAL)
+    applymovement(LOCALID_GATE_PLUSLE, CeladonPark_Gatehouse_Movement_Cheer)
+    waitmovement(0)
+    waitmoncry
+    playmoncry(SPECIES_MINUN, CRY_MODE_NORMAL)
+    applymovement(LOCALID_GATE_MINUN, CeladonPark_Gatehouse_Movement_Cheer)
+    waitmovement(0)
+    waitmoncry
+    applymovement(LOCALID_GATE_PLUSLE, CeladonPark_Gatehouse_Movement_Cheer)
+    applymovement(LOCALID_GATE_MINUN, CeladonPark_Gatehouse_Movement_Cheer)
+    waitmovement(LOCALID_GATE_PLUSLE)
+    waitmovement(LOCALID_GATE_MINUN)
+    msgbox(format("TORY: …You're cheering? For me?\pYou came all this way, and I'm still…", 200))
+    closemessage
+    delay(40)
+    applymovement(LOCALID_GATE_TORY, CeladonPark_Gatehouse_Movement_ToryStep)
+    waitmovement(0)
+    msgbox(format("TORY: No. I'm not running this time.", 200))
+    closemessage
+    playse(SE_LEDGE)
+    applymovement(LOCALID_GATE_PLUSLE, CeladonPark_Gatehouse_Movement_PlusleLeaps)
+    applymovement(LOCALID_GATE_MINUN, CeladonPark_Gatehouse_Movement_MinunLeaps)
+    waitmovement(LOCALID_GATE_PLUSLE)
+    waitmovement(LOCALID_GATE_MINUN)
+    playmoncry(SPECIES_PLUSLE, CRY_MODE_NORMAL)
+    applymovement(LOCALID_GATE_TORY, CeladonPark_Gatehouse_Movement_ToryLaughs)
+    applymovement(LOCALID_GATE_PLUSLE, CeladonPark_Gatehouse_Movement_Cheer)
+    applymovement(LOCALID_GATE_MINUN, CeladonPark_Gatehouse_Movement_CheerUp)
+    waitmovement(LOCALID_GATE_TORY)
+    waitmovement(LOCALID_GATE_PLUSLE)
+    waitmovement(LOCALID_GATE_MINUN)
+    waitmoncry
+    msgbox(format("TORY: Ha ha! Hey, that tickles!\pI'm not scared… I'm not scared anymore!", 200))
+    closemessage
+    applymovement(LOCALID_GATE_TORY, Common_Movement_WalkInPlaceFasterDown)
+    waitmovement(0)
+    msgbox(format("TORY: Thank you, {PLAYER}!\pPLUSLE, MINUN, come on! Let's go and play in the park!", 200))
+    closemessage
+    applymovement(LOCALID_GATE_PLUSLE, CeladonPark_Gatehouse_Movement_PlusleLeaves)
+    applymovement(LOCALID_GATE_MINUN, CeladonPark_Gatehouse_Movement_MinunLeaves)
+    applymovement(LOCALID_GATE_TORY, CeladonPark_Gatehouse_Movement_ToryLeaves)
+    waitmovement(LOCALID_GATE_PLUSLE)
+    playse(SE_EXIT)
+    removeobject(LOCALID_GATE_PLUSLE)
+    waitmovement(LOCALID_GATE_MINUN)
+    removeobject(LOCALID_GATE_MINUN)
+    waitmovement(LOCALID_GATE_TORY)
+    removeobject(LOCALID_GATE_TORY)
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+movement CeladonPark_Gatehouse_Movement_PlayerFromLeft { walk_down * 2 walk_in_place_faster_up }
+movement CeladonPark_Gatehouse_Movement_PlayerFromRight { walk_down * 2 walk_left * 2 walk_in_place_faster_up }
+movement CeladonPark_Gatehouse_Movement_PlayerFromBelow { walk_down walk_left walk_in_place_faster_up }
+movement CeladonPark_Gatehouse_Movement_FriendComesCloser { walk_right }
+movement CeladonPark_Gatehouse_Movement_ToryBacksAway { lock_facing_direction walk_fast_right * 2 unlock_facing_direction face_left }
+movement CeladonPark_Gatehouse_Movement_PlusleSad { delay_16 face_left delay_16 delay_16 delay_16 face_down delay_16 delay_16 face_right }
+movement CeladonPark_Gatehouse_Movement_MinunSad { delay_16 face_left delay_16 delay_16 delay_16 face_up delay_16 delay_16 face_right }
+movement CeladonPark_Gatehouse_Movement_Cheer { jump_in_place_right jump_in_place_right }
+movement CeladonPark_Gatehouse_Movement_CheerUp { jump_in_place_up jump_in_place_up }
+movement CeladonPark_Gatehouse_Movement_ToryStep { walk_slow_left delay_16 }
+movement CeladonPark_Gatehouse_Movement_PlusleLeaps { walk_fast_right }
+movement CeladonPark_Gatehouse_Movement_MinunLeaps { walk_fast_right * 2 face_up }
+movement CeladonPark_Gatehouse_Movement_ToryLaughs { jump_in_place_left jump_in_place_down }
+movement CeladonPark_Gatehouse_Movement_PlusleLeaves { walk_fast_left * 3 walk_fast_up * 8 }
+movement CeladonPark_Gatehouse_Movement_MinunLeaves { delay_16 walk_fast_left * 4 walk_fast_up * 9 }
+movement CeladonPark_Gatehouse_Movement_ToryLeaves { delay_16 delay_16 delay_8 walk_fast_left * 4 walk_fast_up * 8 }
 
 script CeladonPark_Gatehouse_EventScript_Attendant {
     lock

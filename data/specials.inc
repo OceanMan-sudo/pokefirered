@@ -530,4 +530,6 @@ gSpecials::
 	def_special DoCelebiTimeWarp
 	def_special Overworld_FadeOutMapMusic
 	def_special DoFireballAtWall
+	def_special CheckMonsForTory
+	def_special GiveMonsToTory
 gSpecialsEnd::

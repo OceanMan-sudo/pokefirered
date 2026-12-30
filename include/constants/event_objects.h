@@ -220,7 +220,9 @@
 #define OBJ_EVENT_GFX_SAMMY 208 // CRYSTALMERE in the past, CELEBI event
 #define OBJ_EVENT_GFX_JIRACHI 209 // MT. MOON SQUARE
 #define OBJ_EVENT_GFX_RUINS_RESEARCHER 210 // MOLLY's father, LIPTOO CHAMBER
-#define NUM_OBJ_EVENT_GFX     211
+#define OBJ_EVENT_GFX_PLUSLE 211 // CELADON PARK
+#define OBJ_EVENT_GFX_MINUN 212 // CELADON PARK
+#define NUM_OBJ_EVENT_GFX     213
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
