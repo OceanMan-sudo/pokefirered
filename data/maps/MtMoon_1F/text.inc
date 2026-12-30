@@ -165,3 +165,43 @@ MtMoon_1F_Text_MeadowGuard::
     .string "We can't let just anyone in.\p"
     .string "Now, if you were the CHAMPION,\n"
     .string "that would be another story!$"
+
+MtMoon_1F_Text_BrockAskBattle::
+    .string "BROCK: Well, if it isn't {PLAYER}!\p"
+    .string "MT. MOON is where I came to train\n"
+    .string "as a boy. These rocks taught me\l"
+    .string "everything I know.\p"
+    .string "I heard you became the CHAMPION.\n"
+    .string "To think it all started in my GYM!\p"
+    .string "Back then, I had to go easy on you.\n"
+    .string "I don't have to anymore.\p"
+    .string "How about a real battle?$"
+
+MtMoon_1F_Text_BrockIntro::
+    .string "BROCK: That's what I like to hear!\p"
+    .string "This is the team I've raised my\n"
+    .string "whole life. Show me the strength\l"
+    .string "of a CHAMPION!$"
+
+MtMoon_1F_Text_BrockLater::
+    .string "BROCK: No rush. Rocks are patient,\n"
+    .string "and so am I.$"
+
+MtMoon_1F_Text_BrockDefeat::
+    .string "BROCK: You broke right through\n"
+    .string "my defense!$"
+
+MtMoon_1F_Text_BrockPostBattle::
+    .string "BROCK: Incredible! The TRAINER I\n"
+    .string "met in PEWTER is long gone.\p"
+    .string "I'd love to battle you again.\n"
+    .string "Here, take my number.$"
+
+MtMoon_1F_Text_GotBrocksNumber::
+    .string "{PLAYER} got BROCK's phone number!$"
+
+MtMoon_1F_Text_BrockCallMe::
+    .string "BROCK: There's a place called the\n"
+    .string "ROSE COURT in CELADON PARK.\p"
+    .string "Call me from the pay phone there,\n"
+    .string "and I'll come right over!$"

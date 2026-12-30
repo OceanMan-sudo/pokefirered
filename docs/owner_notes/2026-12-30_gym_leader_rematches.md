@@ -1,6 +1,6 @@
 # Gym leader rematches (rose cottage, CELADON PARK)
 
-**State: the owner's idea of 30 December 2026, being discussed. Nothing is built.**
+**State: the proof of concept with BROCK is built (30 December 2026), checked in an emulator, waiting for the owner's test and his edits to the dialogue. The other six leaders wait for his teams and a talk about places.**
 
 ## The owner's idea
 - After the Champion, the gym leaders leave their gyms and are scattered across the region, each in a place of their own. Some only appear once a condition is met. Beating one there makes them available at the rematch house.
@@ -20,8 +20,23 @@
 - A LEADER pays 100 x the last POKeMON's level: about $6,500 at Lv 65, for a $50 call.
 - The rose cottage's room is 11x9, the Battle Houses' 17x12.
 
-## Claude's suggestions, not answered
-- Places: MISTY on Route 25's cape, LT. SURGE at the Power Plant, ERIKA in CELADON PARK, BROCK at MT. MOON SQUARE, KOGA in SERENE WOODS at night, SABRINA in the Saffron Dojo once its master is out of rematches, BLAINE in CINNABAR VOLCANO after ENTEI.
-- The gym guides hint at where their leader went. The clerk heals the party. Smaller prize money in the house.
-- STEVEN (67-70), BRENDAN and MAY (64-67) keep their higher levels.
-- Names: ROSE COURT, LEADERS' LODGE.
+## The owner's decisions (30 December, second message)
+- Places of the other leaders are brainstormed later. He writes the teams. Payouts stay as they are.
+- JANINE is a one-time battle; unlocking her for the rematches comes later.
+- ROSE COURT is the name for now (may change), with a sign placed as at the BERRY HOUSE.
+- The GYM GUY is the clerk, and blocks the door until the player is Champion.
+- BROCK is near Mt. Moon's exit to the CLEFAIRY. Dialogue by Claude for now; the owner works on it later.
+- **Levels:** the same in both places, and all 3 higher once the player enters the League a second time (replaces "low 60s, then mid 60s").
+
+## As built
+- **BROCK's team (owner):** ONIX 64, TYRANITAR 62, OMASTAR 61, KABUTOPS 61, SUDOWOODO 63, GOLEM 63, with his items, moves and abilities. Natures not given, so the game's own.
+- **Mt. Moon 1F (45, 36):** from the Champion on, once his TM is collected and the CLEFAIRY has hopped out (it would do so right beside him). Yes/no, battle, phone number. Gone on the next visit. Until he is beaten the Pewter guide says where he is; his gym stays empty afterwards.
+- **ROSE COURT (rose cottage):** 16x12, a Battle House with a small counter; phone at (10, 2). Sign at (31, 41) in the park. The GYM GUY heals the party for free (Claude's idea). Battle House music.
+- **Match:** call, black screen, leader in by the door to (5, 4), player at (5, 8), one step each, splash, battle, leader walks out. Another call can follow at once. Losing is an ordinary blackout.
+- **Claude's choices:** the splash only in the ROSE COURT, with a brown banner for BROCK; the Kanto gym song in both places; at Mt. Moon the cave backdrop.
+- **Checked in an emulator:** door guard, sign, both gym states, Mt. Moon battle, call, hanging up (menu and B), too little money, two matches in a row, level bump and payout ($6,300, then $6,600), healing, blackout, the League's trigger, JANINE staying beaten. **Not checked:** how the song sounds (the owner is the ears), the sign in the bug-catching contest's copy of the park.
+
+## Open
+- The other leaders' places and teams. Claude's ideas: MISTY on Route 25's cape, LT. SURGE at the Power Plant, ERIKA in CELADON PARK, KOGA in SERENE WOODS at night, SABRINA in the Saffron Dojo once its master is out of rematches, BLAINE in CINNABAR VOLCANO after ENTEI.
+- Whether BROCK goes back to his gym once beaten.
+- STEVEN (67-70), BRENDAN and MAY (64-67) are already above these levels: keep theirs?

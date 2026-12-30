@@ -8,6 +8,7 @@
 #include "graphics.h"
 #include "link.h"
 #include "new_menu_helpers.h"
+#include "battle_setup.h"
 #include "overworld.h"
 #include "text_window.h"
 #include "trig.h"
@@ -28,6 +29,7 @@ struct BattleBackground
 
 static void CB2_unused(void);
 static u8 GetBattleTerrainOverride(void);
+static bool8 IsGymLeaderAwayFromGym(void);
 
 static const u8 sUnused[] = {1, 2};
 
@@ -1023,7 +1025,7 @@ void DrawBattleEntryBackground(void)
         if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
         {
             u8 trainerClass = gTrainers[gTrainerBattleOpponent_A].trainerClass;
-            if (trainerClass == TRAINER_CLASS_LEADER)
+            if (trainerClass == TRAINER_CLASS_LEADER && !IsGymLeaderAwayFromGym())
             {
                 LoadBattleTerrainEntryGfx(BATTLE_TERRAIN_BUILDING);
                 return;
@@ -1046,6 +1048,12 @@ void DrawBattleEntryBackground(void)
     }
 }
 
+// Gym leaders met after the Champion fight on the place's own ground, except in the ROSE COURT
+static bool8 IsGymLeaderAwayFromGym(void)
+{
+    return GetGymChallengeLeader(gTrainerBattleOpponent_A) >= 0 && gMapHeader.mapType != MAP_TYPE_INDOOR;
+}
+
 static u8 GetBattleTerrainOverride(void)
 {
     u8 battleScene;
@@ -1060,7 +1068,7 @@ static u8 GetBattleTerrainOverride(void)
     }
     else if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
     {
-        if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_LEADER)
+        if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_LEADER && !IsGymLeaderAwayFromGym())
             return BATTLE_TERRAIN_LEADER;
         else if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_CHAMPION)
             return BATTLE_TERRAIN_CHAMPION;

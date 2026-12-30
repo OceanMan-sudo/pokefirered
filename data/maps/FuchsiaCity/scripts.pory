@@ -7,7 +7,6 @@ FuchsiaCity_OnTransition::
 	call_if_set FLAG_GOT_DOME_FOSSIL, FuchsiaCity_EventScript_SetOmanyteGfx
 	call_if_unset FLAG_GOT_DOME_FOSSIL, FuchsiaCity_EventScript_SetKabutoGfx
 	call_if_unset FLAG_ZOO_GIRAFARIG_DONATED, FuchsiaCity_EventScript_HideZooGirafarig
-	cleartrainerflag TRAINER_KUNOICHI_JANINE
 	end
 
 FuchsiaCity_EventScript_HideZooGirafarig::
@@ -283,8 +282,8 @@ script FuchsiaCity_EventScript_GirafarigSign {
 }
 
 # ---- KUNOICHI JANINE (40, 6): there from the start; after the Champion she battles
-# (TRAINER_KUNOICHI_JANINE; FuchsiaCity_OnTransition clears her trainer flag, so leaving
-# and coming back allows a rematch) (owner's lines, 13 December 2026)
+# (TRAINER_KUNOICHI_JANINE), once only since 30 December 2026: her rematches will be at the ROSE COURT
+# (owner's lines, 13 December 2026)
 script FuchsiaCity_EventScript_Janine {
     lock
     faceplayer

@@ -219,7 +219,57 @@ static const struct TrainerMonItemCustomMoves sParty_RocketDuoGatehouse[] = {
         .moves = {MOVE_FLAMETHROWER, MOVE_DARK_PULSE, MOVE_WILL_O_WISP, MOVE_TAUNT},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_RSRuinManiac[] = {DUMMY_TRAINER_MON};
+// BROCK after the Champion (owner's team, 30 December 2026). The gym leaders met after the Champion gain 3 levels
+// once the player enters the League again: GetGymChallengeLevelBonus, src/battle_setup.c
+static const struct TrainerMonItemCustomMoves sParty_GymChallengeBrock[] = {
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_ONIX,
+        .heldItem = ITEM_QUICK_CLAW,
+        .secondAbility = TRUE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EXPLOSION, MOVE_BULLDOZE, MOVE_SANDSTORM},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_TYRANITAR,
+        .heldItem = ITEM_CHOPLE_BERRY,
+        .moves = {MOVE_STRENGTH, MOVE_CRUNCH, MOVE_SCARY_FACE, MOVE_ICE_PUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_OMASTAR,
+        .heldItem = ITEM_WHITE_HERB,
+        .secondAbility = TRUE,
+        .moves = {MOVE_SHELL_SMASH, MOVE_ICE_BEAM, MOVE_SURF, MOVE_POWER_GEM},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_KABUTOPS,
+        .heldItem = ITEM_LIFE_ORB,
+        .secondAbility = TRUE,
+        .moves = {MOVE_WATERFALL, MOVE_ROCK_SLIDE, MOVE_AQUA_JET, MOVE_SWORDS_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_SUDOWOODO,
+        .heldItem = ITEM_ROCKY_HELMET,
+        .secondAbility = TRUE,
+        .moves = {MOVE_DOUBLE_EDGE, MOVE_ROCK_SLIDE, MOVE_LOW_KICK, MOVE_MIMIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_GOLEM,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .secondAbility = TRUE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_DOUBLE_EDGE, MOVE_FIRE_PUNCH},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_Interviewer[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSTuberF[] = {DUMMY_TRAINER_STARMIE};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSTuberM[] = {DUMMY_TRAINER_STARMIE};

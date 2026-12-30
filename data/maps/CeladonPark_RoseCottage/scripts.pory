@@ -1,2 +1,205 @@
-# CELADON PARK's rose cottage (30 December 2026): an empty room until the owner decides what goes in
-mapscripts CeladonPark_RoseCottage_MapScripts {}
+# The ROSE COURT, CELADON PARK's rose cottage (owner, 30 December 2026; docs/owner_notes/2026-12-30_gym_leader_rematches.md).
+# The pay phone calls a gym leader the player has beaten somewhere in Kanto after the Champion; the leader walks in and battles.
+# There is one visitor object, whose looks are VAR_OBJ_GFX_ID_0. To add a leader: a line in PhoneNumbers, a case in PayPhone
+# and a script like Brock's here, then sGymChallengeLeaders (src/battle_setup.c) and the splash (src/battle_transition.c).
+const LOCALID_ROSE_COURT_VISITOR = 2
+const ROSE_COURT_BROCK = 0
+const ROSE_COURT_HANG_UP = 100
+
+mapscripts CeladonPark_RoseCottage_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_TEMP_2)
+    }
+}
+
+script RoseCourt_EventScript_GymGuy {
+    lock
+    faceplayer
+    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK)) {
+        msgbox(format("Yo, CHAMPION! Welcome to the ROSE COURT!\pThis is where GYM LEADERS come to battle just for the fun of it.\pMost of them are out seeing KANTO these days. Track them down and beat them, and they'll give you their number.\pThen ring them up on that pay phone, and they'll come running!", 200))
+    } else {
+        msgbox(format("Yo, CHAMPION! Welcome back to the ROSE COURT!\pFeel like a rematch? Just pick up that pay phone and call a LEADER.", 200))
+    }
+    msgbox(format("Want me to patch up your POKéMON first? It's on the house!", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == YES) {
+        closemessage
+        call(EventScript_OutOfCenterPartyHeal)
+        msgbox(format("There! Good as new!\pNow get out there and show them what a CHAMPION can do!", 200))
+    } else {
+        msgbox(format("All right! I'll be right here if you need me.", 200))
+    }
+    release
+    end
+}
+
+# The phone is at (10, 2), so the player always stands at (10, 3)
+script RoseCourt_EventScript_PayPhone {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    special(QuestLog_CutRecording)
+    lockall
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK)) {
+        msgbox(format("It's a pay phone. A call costs ¥50.\pBut you don't have any GYM LEADER's number yet…", 200))
+        goto(RoseCourt_EventScript_PhoneExit)
+    }
+    showmoneybox(0, 0)
+    message(RoseCourt_Text_PayPhone)
+    waitmessage
+    call(RoseCourt_EventScript_PhoneNumbers)
+    copyvar(VAR_TEMP_1, VAR_RESULT)
+    if (var(VAR_TEMP_1) >= ROSE_COURT_HANG_UP) {
+        goto(RoseCourt_EventScript_PhoneExit)
+    }
+    checkmoney(50)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(CeladonCity_DepartmentStore_1F_Text_PhoneNoMoney)
+        goto(RoseCourt_EventScript_PhoneExit)
+    }
+    playse(SE_SHOP)
+    removemoney(50)
+    updatemoneybox
+    waitse
+    delay(20)
+    closemessage
+    hidemoneybox
+    call(CeladonCity_DepartmentStore_1F_EventScript_PhoneRing)
+    switch (var(VAR_TEMP_1)) {
+        case ROSE_COURT_BROCK:
+            goto(RoseCourt_EventScript_Brock)
+    }
+    goto(RoseCourt_EventScript_PhoneExit)
+}
+
+text RoseCourt_Text_PayPhone {
+    format("It's a pay phone. A call costs ¥50.\pWho would you like to call?", 200)
+}
+
+script RoseCourt_EventScript_PhoneExit {
+    closemessage
+    hidemoneybox
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+# Only the leaders beaten so far are listed. B hangs up too (127)
+raw `
+.set ROSE_COURT_BROCK, 0 @ the same numbers as the constants above
+.set ROSE_COURT_HANG_UP, 100
+
+RoseCourt_EventScript_PhoneNumbers::
+	call_if_defeated TRAINER_GYM_CHALLENGE_BROCK, RoseCourt_EventScript_PushBrock
+	dynmultipush CeladonCity_DepartmentStore_1F_Text_PhoneHangUp, ROSE_COURT_HANG_UP
+	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+
+RoseCourt_EventScript_PushBrock::
+	dynmultipush RoseCourt_Text_PhoneBrock, ROSE_COURT_BROCK
+	return
+`
+
+text RoseCourt_Text_PhoneBrock {
+    "BROCK"
+}
+
+# ---------- BROCK ----------
+
+script RoseCourt_EventScript_Brock {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("BROCK: Hello, this is BROCK.\p…{PLAYER}! I was hoping you'd call. A rematch at the ROSE COURT?\pMy POKéMON are ready and raring to go. Give me a moment, and I'll be right there!", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BROCK)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("BROCK: Thanks for waiting, {PLAYER}!\pI've been training from the ground up since our last battle. Let's see you crack my defense this time!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_BROCK, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_BrockDefeat)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("BROCK: Even solid rock wears down in the end. You really are something, {PLAYER}.\pCall me anytime. I'll always be up for another round!", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_BrockDefeat {
+    format("My rock-hard defense, broken again!", 200)
+}
+
+# ---------- Shared by every leader ----------
+
+# The player walks onto the court while the screen is black: from the phone (10, 3) to (5, 8). The leader comes in
+# at the door mat (12, 10) and goes round the court to (5, 4)
+script RoseCourt_EventScript_LeaderArrives {
+    closemessage
+    playse(SE_CLICK)
+    waitse
+    fadescreen(FADE_TO_BLACK)
+    applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerToCourt)
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox("…a short while later.")
+    closemessage
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    delay(20)
+    fadescreen(FADE_FROM_BLACK)
+    delay(30)
+    clearflag(FLAG_TEMP_2)
+    playse(SE_EXIT)
+    addobject(LOCALID_ROSE_COURT_VISITOR)
+    applymovement(LOCALID_ROSE_COURT_VISITOR, RoseCourt_Movement_LeaderIn)
+    waitmovement(0)
+    delay(15)
+    return
+}
+
+script RoseCourt_EventScript_StepUp {
+    special(Overworld_FadeOutMapMusic)
+    delay(20)
+    applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_StepUp)
+    applymovement(LOCALID_ROSE_COURT_VISITOR, RoseCourt_Movement_StepDown)
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    waitmovement(LOCALID_ROSE_COURT_VISITOR)
+    delay(20)
+    return
+}
+
+script RoseCourt_EventScript_LeaderLeaves {
+    closemessage
+    applymovement(LOCALID_ROSE_COURT_VISITOR, RoseCourt_Movement_LeaderOut)
+    waitmovement(0)
+    playse(SE_EXIT)
+    removeobject(LOCALID_ROSE_COURT_VISITOR)
+    delay(20)
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+movement RoseCourt_Movement_PlayerToCourt {
+    walk_faster_down * 5
+    walk_faster_left * 5
+    face_up
+}
+
+movement RoseCourt_Movement_LeaderIn {
+    delay_16
+    walk_up
+    walk_left * 3
+    walk_up * 5
+    walk_left * 4
+    walk_in_place_faster_down
+}
+
+movement RoseCourt_Movement_StepUp {
+    walk_up
+}
+
+movement RoseCourt_Movement_StepDown {
+    walk_down
+}
+
+# From (5, 5), after the step
+movement RoseCourt_Movement_LeaderOut {
+    walk_right * 4
+    walk_down * 4
+    walk_right * 3
+    walk_down
+    delay_8
+}

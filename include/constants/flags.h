@@ -548,7 +548,7 @@
 #define FLAG_JIRACHI_TOLD_WISH_RIGHT 0x20E // was FLAG_0x20E: the right CLEFAIRY has played its chime for the finished wish (30 December 2026)
 #define FLAG_TORY_MET_DEOXYS 0x20F // was FLAG_0x20F: CELADON PARK: TORY has met DEOXYS again (30 December 2026)
 #define FLAG_JIRACHI_TOLD_WISH_BOTTOM 0x210 // was FLAG_0x210: the bottom CLEFAIRY has played its chime for the finished wish (30 December 2026)
-#define FLAG_0x211               0x211
+#define FLAG_GYM_CHALLENGE_LEVEL_UP 0x211 // was FLAG_0x211: entered the League again as Champion, so the gym leaders met after the Champion are 3 levels higher (30 December 2026)
 #define FLAG_0x212               0x212
 #define FLAG_0x213               0x213
 #define FLAG_0x214               0x214

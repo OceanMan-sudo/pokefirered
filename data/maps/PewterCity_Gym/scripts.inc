@@ -1,5 +1,16 @@
 PewterCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PewterCity_Gym_OnTransition
 	.byte 0
+
+@ After the Champion BROCK is at Mt. Moon (owner, 30 December 2026), but never before his TM is collected
+PewterCity_Gym_OnTransition::
+	call_if_set FLAG_SYS_GAME_CLEAR, PewterCity_Gym_EventScript_TryHideBrock
+	end
+
+PewterCity_Gym_EventScript_TryHideBrock::
+	goto_if_unset FLAG_GOT_TM39_FROM_BROCK, EventScript_Return
+	setflag FLAG_TEMP_1
+	return
 
 PewterCity_Gym_EventScript_Brock::
 	famechecker FAMECHECKER_BROCK, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
@@ -43,11 +54,18 @@ PewterCity_Gym_EventScript_Liam::
 PewterCity_Gym_EventScript_GymGuy::
 	lock
 	faceplayer
-	goto_if_set FLAG_SYS_GAME_CLEAR, GymGuy_EventScript_Champion
+	goto_if_set FLAG_SYS_GAME_CLEAR, PewterCity_Gym_EventScript_GymGuyChampion
 	goto_if_set FLAG_DEFEATED_BROCK, PewterCity_Gym_EventScript_GymGuyPostVictory
 	msgbox PewterCity_Gym_Text_LetMeTakeYouToTheTop, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, PewterCity_Gym_EventScript_GymGuyTakeMeToTop
 	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_EventScript_GymGuyDontTakeMeToTop
+	end
+
+PewterCity_Gym_EventScript_GymGuyChampion::
+	goto_if_unset FLAG_TEMP_1, GymGuy_EventScript_Champion
+	goto_if_defeated TRAINER_GYM_CHALLENGE_BROCK, GymGuy_EventScript_Champion
+	msgbox PewterCity_Gym_Text_BrockIsAtMtMoon
+	release
 	end
 
 PewterCity_Gym_EventScript_GymGuyPostVictory::

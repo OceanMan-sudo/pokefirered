@@ -10,6 +10,7 @@ enum
     MUGSHOT_AGATHA,
     MUGSHOT_LANCE,
     MUGSHOT_BLUE,
+    MUGSHOT_BROCK, // from here on in the order of sGymChallengeLeaders (src/battle_setup.c)
     MUGSHOTS_COUNT
 };
 
@@ -32,6 +33,7 @@ enum {
     B_TRANSITION_LANCE,
     B_TRANSITION_BLUE,
     B_TRANSITION_SPIRAL,
+    B_TRANSITION_GYM_LEADER, // ROSE COURT
     B_TRANSITION_COUNT
 };
 

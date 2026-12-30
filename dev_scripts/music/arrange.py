@@ -11,7 +11,10 @@ game can play. To change how a song sounds, edit its list below and run this aga
 A part is (source channels, instrument, volume, pan, options). Volume is 0-127, pan 0-127 (64 = middle).
 Options: up = semitones, top/low = keep only the highest/lowest note, after = leave out everything before this beat,
 change = {beat: instrument} for a part that switches instrument on the way.
+voices = {source program: instrument or (instrument, loudness)}: for songs whose channels keep switching instruments
+(HGSS Gym Kanto). Notes of programs that are not listed are left out.
 KIT and HATS parts instead give {source channel: {source note: drum note}}; "*" means any other note.
+A (channel, program) pair in place of the channel takes only that program's notes.
 """
 import os
 import mido
@@ -133,6 +136,25 @@ SONGS = {
         ([8], GLOCK, 30, 30, {}),
         ('KIT', {5: {38: KICK, 48: STICK}, 6: {47: 47, 57: CRASH}}, 70, 64),
     ]),
+    # The source has 11 channels that swap instruments all the time, so each is followed by program ('voices').
+    # Channel 7 (a few doublings) is left out; the three quietest parts are on the Game Boy channels
+    'mus_hg_vs_gym_leader_kanto': ('HGSS_Battle_Gym_Kanto.mid', [
+        ([2], TRUMPET, 98, 60, {'voices': {23: TRUMPET, 0: PIANO, 11: (STRINGS, .8), 29: (OVERDRIVE, .5), 16: HORN,
+                                           63: STRINGS, 4: (GLOCK, .7), 21: SYNTH_BASS}}),
+        ([3], SYNTH_BASS, 84, 64, {'voices': {62: SYNTH_BASS, 49: SYNTH_BASS, 30: SYNTH_BASS, 22: SYNTH_BASS,
+                                              21: SYNTH_BASS, 11: (STRINGS, .8)}}),
+        ('KIT', {10: {**GM_KIT, 36: KICK, 38: SNARE, 30: 41, 33: 43, 34: 45}, (0, 64): {'*': CRASH}, (2, 64): {'*': CRASH},
+                 (4, 64): {'*': CRASH}, (6, 64): {'*': CRASH}, (7, 64): {'*': CRASH}}, 80, 64),
+        ([1], TRUMPET, 84, 76, {'voices': {22: TRUMPET, 23: TRUMPET, 35: TRUMPET, 16: HORN, 11: (STRINGS, .8),
+                                           0: PIANO, 46: STRINGS, 29: (OVERDRIVE, .5)}}),
+        ([6], HORN, 80, 48, {'voices': {23: TRUMPET, 16: HORN, 61: TIMPANI, 65: TIMPANI, 8: (GLOCK, .7), 22: HORN}}),
+        ([4], STRINGS, 66, 80, {'voices': {61: TIMPANI, 16: HORN, 5: (GLOCK, .7), 29: (OVERDRIVE, .5), 46: STRINGS,
+                                           11: STRINGS}}),
+        ([11], SQUARE2, 50, 84, {'top': 1, 'voices': {p: SQUARE2 for p in (33, 0, 11, 16, 29, 23, 24, 8)}}),
+        ([0], SQUARE1, 50, 44, {'top': 1, 'voices': {p: SQUARE1 for p in (23, 16, 2, 29, 32)}}),
+        ([5], WAVE, 60, 56, {'top': 1, 'voices': {p: WAVE for p in (16, 8, 29, 23, 7, 63)}}),
+        ('HATS', {8: {'*': CLOSED}, 10: {42: CLOSED, 44: CLOSED, 46: OPEN}}, 90, 64),
+    ]),
 }
 
 # Songs in the game. A new one also needs a line in
@@ -143,9 +165,9 @@ INSTALLED = list(SONGS)
 def read(path):
     """Notes, pitch bends, tempos and loop points, with times in ticks."""
     song = mido.MidiFile(path, clip=True)
-    notes, bends, tempos, loop = [], [], [], {}
+    notes, bends, tempos, loop, programs = [], [], [], {}, {}
     for track in song.tracks:
-        now, on = 0, {}
+        now, on, prog = 0, {}, {}
         for e in track:
             now += e.time
             if e.type == 'marker' and e.text in '[]':
@@ -154,12 +176,15 @@ def read(path):
                 tempos.append((now, e.tempo))
             elif e.type == 'pitchwheel':
                 bends.append((now, e.channel, e.pitch))
+            elif e.type == 'program_change':
+                prog[e.channel] = e.program
             elif e.type == 'note_on' and e.velocity:
+                programs[now, e.channel, e.note] = prog.get(e.channel, 0)
                 on[e.channel, e.note] = (now, e.velocity)
             elif e.type in ('note_on', 'note_off') and (e.channel, e.note) in on:
                 start, vel = on.pop((e.channel, e.note))
                 notes.append([start, max(now, start + 1), e.channel, e.note, vel])
-    return song.ticks_per_beat, sorted(notes), bends, sorted(tempos), loop['['], loop[']']
+    return song.ticks_per_beat, sorted(notes), bends, sorted(tempos), loop['['], loop[']'], programs
 
 
 def one_voice(notes, top):
@@ -180,7 +205,7 @@ def last_before(items, time, default):
 
 
 def build(name, source, parts):
-    tpb, notes, bends, tempos, start, end = read(os.path.join(HERE, 'source', source))
+    tpb, notes, bends, tempos, start, end, programs = read(os.path.join(HERE, 'source', source))
     song = mido.MidiFile(type=1, ticks_per_beat=tpb)
     notes = [[a, min(b, end), c, n, v] for a, b, c, n, v in notes if a < end]
 
@@ -212,7 +237,8 @@ def build(name, source, parts):
             kind, table, volume, pan = part
             hits = {}
             for a, b, c, n, v in notes:
-                drum = table.get(c, {}).get(n, table.get(c, {}).get('*'))
+                row = table.get(c, table.get((c, programs[a, c, n]), {}))
+                drum = row.get(n, row.get('*'))
                 if drum:
                     key = (a, drum) if kind == 'KIT' else a
                     if key not in hits or hits[key][2] < v:
@@ -238,20 +264,32 @@ def build(name, source, parts):
         else:
             chans, program, volume, pan, opt = part
             mine = [list(n) for n in notes if n[2] in chans and n[0] >= opt.get('after', 0) * tpb]
+            change = dict(opt.get('change', {}))
+            if 'voices' in opt:
+                mine = [n for n in mine if programs[n[0], n[2], n[3]] in opt['voices']]
+                now = None
+                for n in mine:
+                    voice = opt['voices'][programs[n[0], n[2], n[3]]]
+                    slot, gain = voice if isinstance(voice, tuple) else (voice, 1)
+                    n[4] = max(1, min(127, round(n[4] * gain)))
+                    if slot != now:
+                        change[n[0] / tpb] = now = slot
             if 'top' in opt or 'low' in opt:
                 mine = one_voice(mine, 'top' in opt)
             for n in mine:
                 n[3] += opt.get('up', 0)
             mybends = [(t, p) for t, c, p in bends if c in chans and t < end]
         assert mine, (name, part)
-        change = part[4].get('change', {}) if part[0] not in ('KIT', 'HATS') else {}
+        if part[0] in ('KIT', 'HATS'):
+            change = {}
+        change = {round(beat * tpb): slot for beat, slot in change.items()}
         for beat, slot in change.items():
-            if beat * tpb not in (0, start) and beat * tpb < end:
-                ev.append((beat * tpb, 2, mido.Message('program_change', channel=ch, program=slot)))
+            if beat not in (0, start) and beat < end:
+                ev.append((beat, 2, mido.Message('program_change', channel=ch, program=slot)))
         for t in (0, start):  # said again at the loop point, so the second time round matches the first
             if t == 0 or part[0] != 'HATS':
                 ev.append((t, 2, mido.Message('program_change', channel=ch,
-                                                  program=last_before(sorted((b * tpb, p) for b, p in change.items()), t, program))))
+                                                  program=last_before(sorted(change.items()), t, program))))
             ev.append((t, 2, mido.Message('control_change', channel=ch, control=7, value=volume)))
             ev.append((t, 2, mido.Message('control_change', channel=ch, control=10, value=pan)))
             if mybends:

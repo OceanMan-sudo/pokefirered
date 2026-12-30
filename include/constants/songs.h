@@ -380,6 +380,7 @@
 #define MUS_HG_BURNED_TOWER       370 // SEASIDE CAVERN and CINNABAR VOLCANO (owner's pick)
 #define MUS_HG_MT_MOON_SQUARE     371 // MT. MOON SQUARE
 #define MUS_HG_BUG_CATCHING_CONTEST 372 // CELADON PARK bug-catching contest
+#define MUS_HG_VS_GYM_LEADER_KANTO  373 // gym leaders met after the Champion, and in the ROSE COURT
 
 #define MUS_NONE                    0xFFFF
 

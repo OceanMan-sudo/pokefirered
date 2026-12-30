@@ -16,6 +16,7 @@
 #include "pokemon_summary_screen.h"
 #include "task.h"
 #include "naming_screen.h"
+#include "battle_setup.h"
 #include "overworld.h"
 #include "party_menu.h"
 #include "trainer_pokemon_sprites.h"
@@ -5635,6 +5636,7 @@ static void Cmd_getmoneyreward(void)
                     break;
             }
             party4 = gTrainers[gTrainerBattleOpponent_A].party.ItemCustomMoves; // Needed to Match. Has no effect.
+            lastMonLevel += GetGymChallengeLevelBonus(gTrainerBattleOpponent_A);
             moneyReward = 4 * lastMonLevel * gBattleStruct->moneyMultiplier * (gBattleTypeFlags & BATTLE_TYPE_DOUBLE ? 2 : 1) * gTrainerMoneyTable[i].value;
         }
         AddMoney(&gSaveBlock1Ptr->money, moneyReward);

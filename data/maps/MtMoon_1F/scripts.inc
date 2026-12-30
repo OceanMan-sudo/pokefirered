@@ -18,6 +18,41 @@ MtMoon_1F_OnTransition::
 	call_if_set FLAG_WORLD_MAP_CERULEAN_CITY, MtMoon_1F_EventScript_RocketTrioGone
 	setflag FLAG_TEMP_2
 	call_if_set FLAG_SYS_GAME_CLEAR, MtMoon_1F_EventScript_TryReadyClefairy
+	setflag FLAG_TEMP_4
+	call_if_set FLAG_SYS_GAME_CLEAR, MtMoon_1F_EventScript_TryShowBrock
+	end
+
+@ BROCK after the Champion (owner, 30 December 2026; docs/owner_notes/2026-12-30_gym_leader_rematches.md). He comes once the
+@ CLEFAIRY has hopped out, because it would do so right beside him, and goes for good on the next visit after losing
+MtMoon_1F_EventScript_TryShowBrock::
+	goto_if_eq VAR_JIRACHI_QUEST, 0, EventScript_Return
+	goto_if_unset FLAG_GOT_TM39_FROM_BROCK, EventScript_Return
+	goto_if_defeated TRAINER_GYM_CHALLENGE_BROCK, EventScript_Return
+	clearflag FLAG_TEMP_4
+	return
+
+MtMoon_1F_EventScript_Brock::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_GYM_CHALLENGE_BROCK, MtMoon_1F_EventScript_BrockBeaten
+	msgbox MtMoon_1F_Text_BrockAskBattle, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MtMoon_1F_EventScript_BrockLater
+	msgbox MtMoon_1F_Text_BrockIntro
+	closemessage
+	trainerbattle_no_intro TRAINER_GYM_CHALLENGE_BROCK, MtMoon_1F_Text_BrockDefeat
+	msgbox MtMoon_1F_Text_BrockPostBattle
+	playfanfare MUS_OBTAIN_KEY_ITEM
+	message MtMoon_1F_Text_GotBrocksNumber
+	waitmessage
+	waitfanfare
+MtMoon_1F_EventScript_BrockBeaten::
+	msgbox MtMoon_1F_Text_BrockCallMe
+	release
+	end
+
+MtMoon_1F_EventScript_BrockLater::
+	msgbox MtMoon_1F_Text_BrockLater
+	release
 	end
 
 @ MT. MOON SQUARE (owner, 29 December 2026; docs/owner_notes/2026-12-29_jirachi.md): its opening is in the south wall at (44, 37).

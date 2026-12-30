@@ -20,6 +20,7 @@ All eight MIDIs are in `dev_scripts/music/source/`. `dev_scripts/music/arrange.p
 | Victory Road | RSE Victory Road |
 | MEWTWO, LUGIA, HO-OH and later box legends | Second Dark Matter Battle (the pack lists it under Super Mystery Dungeon; he called it Sky) |
 | JANINE | HGSS Gym Battle Johto |
+| Gym leaders met after the Champion (30 December, to hear) | HGSS Gym Battle Kanto (the owner's MIDI; its channels swap instruments, so `voices` in the script follows them) |
 | SERENE WOODS and CRYSTALMERE (29 December, on trial) | DPPt Eterna Forest |
 | SEASIDE CAVERN and CINNABAR VOLCANO (29 December, on trial) | HGSS Burned Tower |
 | Battle Houses, as room music (Claude's suggestion; he said to try it) | HGSS Pokeathlon |

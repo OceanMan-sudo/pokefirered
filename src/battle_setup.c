@@ -665,6 +665,35 @@ static u8 GetWildBattleTransition(void)
         return sBattleTransitionTable_Wild[transitionType][1];
 }
 
+// The gym leaders met after the Champion, in the order of MUGSHOT_BROCK onwards (include/battle_transition.h).
+// Each is met somewhere in Kanto, then can be called to the ROSE COURT in CELADON PARK (30 December 2026)
+static const u16 sGymChallengeLeaders[] =
+{
+    TRAINER_GYM_CHALLENGE_BROCK,
+};
+
+s32 GetGymChallengeLeader(u16 trainerId)
+{
+    s32 i;
+
+    for (i = 0; i < (s32)ARRAY_COUNT(sGymChallengeLeaders); i++)
+    {
+        if (sGymChallengeLeaders[i] == trainerId)
+            return i;
+    }
+    return -1;
+}
+
+// 3 levels more once the player has entered the League again as Champion (owner). The second Hall of Fame entry
+// covers saves that did so before the flag existed
+u8 GetGymChallengeLevelBonus(u16 trainerId)
+{
+    if (GetGymChallengeLeader(trainerId) >= 0
+     && (FlagGet(FLAG_GYM_CHALLENGE_LEVEL_UP) || GetGameStat(GAME_STAT_ENTERED_HOF) >= 2))
+        return 3;
+    return 0;
+}
+
 static u8 GetTrainerBattleTransition(void)
 {
     u8 minPartyCount;
@@ -674,6 +703,11 @@ static u8 GetTrainerBattleTransition(void)
 
     if (gTrainerBattleOpponent_A == TRAINER_SECRET_BASE)
         return B_TRANSITION_BLUE;
+    // The Elite Four's splash, only in the ROSE COURT (owner)
+    if (GetGymChallengeLeader(gTrainerBattleOpponent_A) >= 0
+     && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(CELADON_PARK_ROSE_COTTAGE)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(CELADON_PARK_ROSE_COTTAGE))
+        return B_TRANSITION_GYM_LEADER;
     if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ELITE_FOUR)
     {
         if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LORELEI || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LORELEI_2)

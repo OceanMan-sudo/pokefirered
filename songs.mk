@@ -905,3 +905,6 @@ $(MID_SUBDIR)/mus_hg_mt_moon_square.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_hg_bug_catching_contest.s: %.s: %.mid
 	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V100
+
+$(MID_SUBDIR)/mus_hg_vs_gym_leader_kanto.s: %.s: %.mid
+	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V116

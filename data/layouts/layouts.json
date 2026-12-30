@@ -5140,12 +5140,12 @@
     {
       "id": "LAYOUT_CELADON_PARK_ROSE_COTTAGE",
       "name": "CeladonPark_RoseCottage_Layout",
-      "width": 11,
-      "height": 9,
+      "width": 16,
+      "height": 12,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding2",
+      "secondary_tileset": "gTileset_BattleHouse",
       "border_filepath": "data/layouts/CeladonPark_RoseCottage/border.bin",
       "blockdata_filepath": "data/layouts/CeladonPark_RoseCottage/map.bin"
     }

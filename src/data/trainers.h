@@ -42,15 +42,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = ITEM_CUSTOM_MOVES(sParty_RocketDuoGatehouse),
     },
-    [TRAINER_RS_RUIN_MANIAC] = {
-        .trainerClass = TRAINER_CLASS_RS_RUIN_MANIAC,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_HIKER,
-        .trainerPic = TRAINER_PIC_RS_RUIN_MANIAC,
-        .trainerName = _(""),
+    [TRAINER_GYM_CHALLENGE_BROCK] = { // Mt. Moon 1F and the ROSE COURT (30 December 2026)
+        .trainerClass = TRAINER_CLASS_LEADER,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
+        .trainerPic = TRAINER_PIC_LEADER_BROCK,
+        .trainerName = _("BROCK"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_RSRuinManiac),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_GymChallengeBrock),
     },
     [TRAINER_KUNOICHI_JANINE] = {
         .trainerClass = TRAINER_CLASS_KUNOICHI,
