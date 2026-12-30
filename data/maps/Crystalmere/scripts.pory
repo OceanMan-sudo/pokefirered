@@ -14,7 +14,20 @@ mapscripts Crystalmere_MapScripts {
         } else {
             setflag(FLAG_TEMP_2)
         }
+        if (var(VAR_CELEBI_QUEST) == 4) {
+            clearflag(FLAG_TEMP_3)
+        } else {
+            setflag(FLAG_TEMP_3)
+        }
     }
+    MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE [
+        VAR_CELEBI_QUEST, 4 {
+            turnobject(OBJ_EVENT_ID_PLAYER, DIR_NORTH)
+        }
+    ]
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_CELEBI_QUEST, 4: Crystalmere_EventScript_BackFromThePast
+    ]
 }
 
 script Crystalmere_EventScript_Suicune {
@@ -96,3 +109,61 @@ movement Crystalmere_Movement_RunLeft {
 movement Crystalmere_Movement_RunRight {
     walk_faster_right * 9
 }
+
+# CELEBI event (owner, 29 December 2026): back from CrystalmerePast, CELEBI joins the player. The shrine checked there is room.
+const LOCALID_CRYSTALMERE_CELEBI = 3
+
+script Crystalmere_EventScript_BackFromThePast {
+    lockall
+    setvar(VAR_CELEBI_QUEST, 5) # first, because the naming screen loads the map again
+    delay(40)
+    msgbox(format("The lake is quiet again.", 200))
+    closemessage
+    delay(20)
+    applymovement(LOCALID_CRYSTALMERE_CELEBI, Crystalmere_Movement_CelebiHop)
+    waitmovement(0)
+    applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight)
+    waitmovement(0)
+    playmoncry(SPECIES_CELEBI, CRY_MODE_NORMAL)
+    msgbox(format("CELEBI is still here!", 200))
+    waitmoncry
+    msgbox(format("CELEBI wants to go with you!", 200))
+    closemessage
+    applymovement(LOCALID_CRYSTALMERE_CELEBI, Crystalmere_Movement_CelebiHop)
+    waitmovement(0)
+    playse(SE_BALL_OPEN)
+    removeobject(LOCALID_CRYSTALMERE_CELEBI)
+    delay(20)
+    givemon(SPECIES_CELEBI, 30)
+    copyvar(VAR_0x8009, VAR_RESULT)
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(Crystalmere_Text_ReceivedCelebi)
+    waitmessage
+    waitfanfare
+    bufferspeciesname(STR_VAR_1, SPECIES_CELEBI)
+    msgbox(Text_GiveNicknameToThisMon, MSGBOX_YESNO)
+    copyvar(VAR_0x800A, VAR_RESULT)
+    closemessage
+    if (var(VAR_0x8009) == 0) {
+        if (var(VAR_0x800A) == YES) {
+            call(EventScript_GetGiftMonPartySlot)
+            call(EventScript_ChangePokemonNickname)
+        }
+    } else {
+        if (var(VAR_0x800A) == YES) {
+            fadescreen(FADE_TO_BLACK)
+            special(ChangeBoxPokemonNickname)
+            waitstate
+            lockall
+        }
+        setvar(VAR_TEMP_1, SPECIES_CELEBI) # EventScript_TransferredToPC names the species in VAR_TEMP_1
+        call(EventScript_TransferredToPC)
+        closemessage
+    }
+    releaseall
+    end
+}
+
+text Crystalmere_Text_ReceivedCelebi { format("{PLAYER} received CELEBI!", 200) }
+
+movement Crystalmere_Movement_CelebiHop { jump_in_place_left jump_in_place_left }

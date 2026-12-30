@@ -337,7 +337,9 @@
     "VermilionSeapath",
     "CinnabarBeach",
     "SereneWoods",
-    "Crystalmere"
+    "Crystalmere",
+    "SereneWoodsPast",
+    "CrystalmerePast"
   ],
   "gMapGroup_IndoorPallet": [
     "PalletTown_PlayersHouse_1F",

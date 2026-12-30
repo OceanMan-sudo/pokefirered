@@ -1,4 +1,7 @@
 #include "global.h"
+#include "constants/vars.h"
+#include "constants/maps.h"
+#include "event_data.h"
 #include "gflib.h"
 #include "field_fadetransition.h"
 #include "overworld.h"
@@ -959,4 +962,31 @@ static bool8 WaitStairExitMovementFinished(s16 *speedX, s16 *speedY, s16 *offset
         sprite->y2 = 0;
         return FALSE;
     }
+}
+
+// CELEBI event: a white flash there and back. VAR_CELEBI_QUEST is set first: 2 goes to the past, 4 comes back.
+static void FieldCB_TimeWarpExit(void)
+{
+    Overworld_PlaySpecialMapMusic();
+    palette_bg_faded_fill_white();
+    FadeScreen(FADE_FROM_WHITE, 2);
+    palette_bg_faded_fill_white();
+    CreateTask(Task_ExitNonDoor, 10);
+    LockPlayerFieldControls();
+}
+
+void DoCelebiTimeWarp(void)
+{
+    u16 map = VarGet(VAR_CELEBI_QUEST) == 2 ? MAP_SERENE_WOODS_PAST : MAP_CRYSTALMERE;
+
+    if (map == MAP_CRYSTALMERE)
+        SetWarpDestination(map >> 8, map & 0xFF, -1, 21, 23);
+    else
+        SetWarpDestination(map >> 8, map & 0xFF, -1, 37, 24);
+    LockPlayerFieldControls();
+    TryFadeOutOldMapMusic();
+    FadeScreen(FADE_TO_WHITE, 0);
+    gFieldCallback = FieldCB_TimeWarpExit;
+    CreateTask(Task_Teleport2Warp, 10);
+    ResetInitialPlayerAvatarState();
 }

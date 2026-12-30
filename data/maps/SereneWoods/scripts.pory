@@ -3,11 +3,15 @@
 # VAR_SUICUNE: 0 not seen, 1 it waits on the lake, 2 beaten and gone until the next Hall of Fame, 3 caught.
 # If the map is changed in Porymap, keep the step triggers across the whole way to the second water.
 const LOCALID_SUICUNE = 1
+# CELEBI event (owner, 29 December 2026): with OAK's GS BALL (VAR_CELEBI_QUEST 1) the shrine takes the player to SereneWoodsPast.
+# If the map is changed, keep the row 27 triggers across the whole way into the shrine's clearing.
+const LOCALID_SERENE_WOODS_CELEBI = 3
 
 mapscripts SereneWoods_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
         setescapewarp(MAP_VIRIDIAN_CITY, 52, 14) # DIG and ESCAPE ROPE
         setflag(FLAG_TEMP_2)
+        setflag(FLAG_TEMP_3)
     }
 }
 
@@ -68,6 +72,130 @@ movement SereneWoods_Movement_SuicuneRun {
 }
 
 script SereneWoods_EventScript_Shrine {
+    if (var(VAR_CELEBI_QUEST) == 1) {
+        lockall
+        specialvar(VAR_RESULT, GetCelebiEventBlocker)
+        if (var(VAR_RESULT) != 0) {
+            goto(SereneWoods_EventScript_CelebiNotReady)
+        }
+        getplayerxy(VAR_0x8004, VAR_0x8005)
+        switch (var(VAR_0x8004)) {
+            case 35: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_FromLeftSide)
+            case 36: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_OneRight)
+            case 38: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_OneLeft)
+            case 39: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_FromRightSide)
+        }
+        waitmovement(0)
+        goto(SereneWoods_EventScript_CelebiEvent)
+    }
     msgbox(format("It's a small old shrine. The air is very still around it.", 200), MSGBOX_SIGN)
     end
+}
+
+# On the way into the clearing. The hint shows once per visit here; the shrine itself always gives it.
+script SereneWoods_EventScript_CelebiTrigger {
+    lockall
+    specialvar(VAR_RESULT, GetCelebiEventBlocker)
+    if (var(VAR_RESULT) != 0) {
+        if (flag(FLAG_TEMP_4)) {
+            releaseall
+            end
+        }
+        goto(SereneWoods_EventScript_CelebiNotReady)
+    }
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    switch (var(VAR_0x8004)) {
+        case 36: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_ToShrineFromLeft)
+        case 37: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_ToShrine)
+        case 38: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_ToShrineFromRight)
+    }
+    waitmovement(0)
+    goto(SereneWoods_EventScript_CelebiEvent)
+}
+
+script SereneWoods_EventScript_CelebiNotReady {
+    setflag(FLAG_TEMP_4)
+    if (var(VAR_RESULT) == 1) {
+        msgbox(format("The GS BALL trembles…\pBut nothing happens. You may need a POKéMON that can SURF.", 200))
+    } else {
+        msgbox(format("The GS BALL trembles…\pBut nothing happens. You may need room for another POKéMON.", 200))
+    }
+    closemessage
+    releaseall
+    end
+}
+
+# The player stands at (37, 24), facing the shrine
+script SereneWoods_EventScript_CelebiEvent {
+    special(QuestLog_CutRecording)
+    msgbox(format("The GS BALL is trembling!\pThere's a hollow in the shrine, just the right size…", 200))
+    closemessage
+    delay(20)
+    playse(SE_BALL)
+    removeitem(ITEM_GS_BALL)
+    msgbox(format("{PLAYER} set the GS BALL inside.", 200))
+    closemessage
+    special(Overworld_FadeOutMapMusic) # fadeoutbgm only pauses the song: the next change of music would then wait for ever
+    delay(60)
+    msgbox(format("The leaves stopped rustling.", 200))
+    closemessage
+    delay(50)
+    playse(SE_M_MOONLIGHT)
+    clearflag(FLAG_TEMP_3)
+    addobject(LOCALID_SERENE_WOODS_CELEBI)
+    applymovement(LOCALID_SERENE_WOODS_CELEBI, SereneWoods_Movement_CelebiAppears)
+    waitmovement(0)
+    applymovement(LOCALID_SERENE_WOODS_CELEBI, SereneWoods_Movement_CelebiCircles)
+    waitmovement(0)
+    playmoncry(SPECIES_CELEBI, CRY_MODE_ENCOUNTER)
+    msgbox(format("CELEBI: Biii!", 200))
+    waitmoncry
+    closemessage
+    applymovement(LOCALID_SERENE_WOODS_CELEBI, SereneWoods_Movement_CelebiTakesBall)
+    waitmovement(0)
+    playse(SE_BALL)
+    msgbox(format("CELEBI snatched up the GS BALL!", 200))
+    closemessage
+    applymovement(LOCALID_SERENE_WOODS_CELEBI, SereneWoods_Movement_CelebiHopsAway)
+    waitmovement(0)
+    applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterDown)
+    waitmovement(0)
+    playmoncry(SPECIES_CELEBI, CRY_MODE_NORMAL)
+    msgbox(format("It seems to want you to follow.", 200))
+    waitmoncry
+    closemessage
+    delay(20)
+    special(HealPlayerParty)
+    setvar(VAR_CELEBI_QUEST, 2)
+    playse(SE_M_MORNING_SUN)
+    special(DoCelebiTimeWarp)
+    waitstate
+    end
+}
+
+movement SereneWoods_Movement_ToShrineFromLeft { walk_right walk_up * 3 }
+movement SereneWoods_Movement_ToShrine { walk_up * 3 }
+movement SereneWoods_Movement_ToShrineFromRight { walk_left walk_up * 3 }
+movement SereneWoods_Movement_OneRight { walk_right walk_in_place_faster_up }
+movement SereneWoods_Movement_OneLeft { walk_left walk_in_place_faster_up }
+movement SereneWoods_Movement_FromLeftSide { walk_down walk_right * 2 walk_in_place_faster_up }
+movement SereneWoods_Movement_FromRightSide { walk_down walk_left * 2 walk_in_place_faster_up }
+
+movement SereneWoods_Movement_CelebiAppears {
+    set_invisible delay_4 set_visible delay_4
+    set_invisible delay_4 set_visible delay_4
+    set_invisible delay_4 set_visible delay_16
+}
+
+# Twice round the player, from the left side
+movement SereneWoods_Movement_CelebiCircles {
+    walk_fast_up walk_fast_right * 2 walk_fast_down * 2 walk_fast_left * 2 walk_fast_up
+    walk_fast_up walk_fast_right * 2 walk_fast_down * 2 walk_fast_left * 2 walk_fast_up
+    face_right delay_16
+}
+
+movement SereneWoods_Movement_CelebiTakesBall { walk_fast_up walk_fast_right face_down delay_16 }
+
+movement SereneWoods_Movement_CelebiHopsAway {
+    walk_fast_right jump_down jump_down walk_fast_left face_up delay_16
 }

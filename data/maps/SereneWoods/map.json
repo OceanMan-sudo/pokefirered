@@ -48,6 +48,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SereneWoods_EventScript_ItemWaterStone",
       "flag": "FLAG_HIDE_SERENE_WOODS_WATER_STONE"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_CELEBI",
+      "x": 36,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_TEMP_3"
     }
   ],
   "warp_events": [
@@ -118,6 +132,33 @@
       "var": "VAR_SUICUNE",
       "var_value": "0",
       "script": "SereneWoods_EventScript_SuicuneAppears"
+    },
+    {
+      "type": "trigger",
+      "x": 36,
+      "y": 27,
+      "elevation": 3,
+      "var": "VAR_CELEBI_QUEST",
+      "var_value": "1",
+      "script": "SereneWoods_EventScript_CelebiTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 37,
+      "y": 27,
+      "elevation": 3,
+      "var": "VAR_CELEBI_QUEST",
+      "var_value": "1",
+      "script": "SereneWoods_EventScript_CelebiTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 38,
+      "y": 27,
+      "elevation": 3,
+      "var": "VAR_CELEBI_QUEST",
+      "var_value": "1",
+      "script": "SereneWoods_EventScript_CelebiTrigger"
     }
   ],
   "bg_events": [

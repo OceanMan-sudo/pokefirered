@@ -299,6 +299,8 @@
 #define MAP_CINNABAR_BEACH                       (68 | (3 << 8))
 #define MAP_SERENE_WOODS                         (69 | (3 << 8))
 #define MAP_CRYSTALMERE                          (70 | (3 << 8))
+#define MAP_SERENE_WOODS_PAST                    (71 | (3 << 8))
+#define MAP_CRYSTALMERE_PAST                     (72 | (3 << 8))
 
 // gMapGroup_IndoorPallet
 #define MAP_PALLET_TOWN_PLAYERS_HOUSE_1F   (0 | (4 << 8))

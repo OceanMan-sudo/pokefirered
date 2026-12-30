@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed.
+- Gift: Crystalmere, level 30 (GS BALL from PROF. OAK for catching RAIKOU, ENTEI and SUICUNE, then the shrine in Serene Woods)
 
 ## Level-up moves
 

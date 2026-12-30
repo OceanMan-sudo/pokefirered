@@ -231,7 +231,7 @@
 #define VAR_RAIKOU                 0x40B0 // was VAR_0x40B0: 1 it ran into the back room, 2 beaten and gone, 3 caught (29 December 2026)
 #define VAR_ENTEI                  0x40B1 // was VAR_0x40B1: 1 it leapt up to the crater, 2 beaten and gone, 3 caught (29 December 2026)
 #define VAR_SUICUNE                0x40B2 // was VAR_0x40B2: 1 it ran to CRYSTALMERE, 2 beaten and gone, 3 caught (29 December 2026)
-#define VAR_0x40B3                 0x40B3
+#define VAR_CELEBI_QUEST           0x40B3 // was VAR_0x40B3: 1 OAK gave the GS BALL, 2-4 during the event only (2 going to the past, 3 there, 4 coming back), 5 got CELEBI, 6 OAK saw it
 #define VAR_PORTHOLE               0x40B4
 #define VAR_EVENT_PICHU_SLOT       0x40B5
 #define VAR_MYSTERY_GIFT_1         0x40B6

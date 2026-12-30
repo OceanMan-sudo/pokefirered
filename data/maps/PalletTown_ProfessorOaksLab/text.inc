@@ -396,3 +396,73 @@ PalletTown_ProfessorOaksLab_Text_OakBagFullOldSeaMap::
     .string "I have something I'd like to give\n"
     .string "you. Come back when you've made\l"
     .string "some room.$"
+
+PalletTown_ProfessorOaksLab_Text_OakNotWithoutYourPartner::
+    .string "OAK: Hold on, {PLAYER}!\p"
+    .string "You're not leaving without your new\n"
+    .string "partner, are you?$"
+
+PalletTown_ProfessorOaksLab_Text_OakCaughtAllThreeBeasts::
+    .string "OAK: {PLAYER}! RAIKOU, ENTEI and\n"
+    .string "SUICUNE…\p"
+    .string "You've caught all three!\p"
+    .string "That reminds me of something. Now,\n"
+    .string "where did I put it…$"
+
+PalletTown_ProfessorOaksLab_Text_OakHereItIs::
+    .string "OAK: Ah! Here it is!$"
+
+PalletTown_ProfessorOaksLab_Text_OakAboutGSBall::
+    .string "OAK: I've had this odd BALL since I\n"
+    .string "was a boy.\p"
+    .string "I've tried everything, but it has\n"
+    .string "never once opened.\p"
+    .string "And for the life of me, I can't\n"
+    .string "recall how I came by it.\p"
+    .string "Lately it's been trembling,\n"
+    .string "especially when I'm close to\l"
+    .string "VIRIDIAN.\p"
+    .string "I wonder if there's some\n"
+    .string "connection…\p"
+    .string "Here, {PLAYER}. Why don't you take\n"
+    .string "it with you?\p"
+    .string "Perhaps you can solve a mystery\n"
+    .string "that's puzzled me since I was a\l"
+    .string "boy!$"
+
+PalletTown_ProfessorOaksLab_Text_ReceivedGSBallFromOak::
+    .string "{PLAYER} received the GS BALL from\n"
+    .string "PROF. OAK.$"
+
+PalletTown_ProfessorOaksLab_Text_OakBagFullGSBall::
+    .string "OAK: I have something for you, but\n"
+    .string "your BAG is full.\p"
+    .string "Make some room and come back!$"
+
+PalletTown_ProfessorOaksLab_Text_OakSecretOfTheBall::
+    .string "OAK: Ah, {PLAYER}! Did you ever\n"
+    .string "discover the secret of that\l"
+    .string "peculiar POKé BALL?$"
+
+PalletTown_ProfessorOaksLab_Text_OakSeesCelebi::
+    .string "OAK: …!\p"
+    .string "That POKéMON…\p"
+    .string "Well, well… Now there's a sight I\n"
+    .string "haven't seen in many years.\p"
+    .string "……$"
+
+PalletTown_ProfessorOaksLab_Text_OakGoodToSeeYouAgain::
+    .string "OAK: Tell me, {PLAYER}. Did you\n"
+    .string "happen to meet anyone on your\l"
+    .string "little adventure?\p"
+    .string "…Hoho! Never mind.\p"
+    .string "Some things are best left a\n"
+    .string "mystery.\p"
+    .string "You know, when I was a boy, I\n"
+    .string "believed that neither time nor\l"
+    .string "distance could change a true\l"
+    .string "friendship.\p"
+    .string "I'm rather pleased to find that I\n"
+    .string "was right.\p"
+    .string "It's good to see you again,\n"
+    .string "{PLAYER}.$"

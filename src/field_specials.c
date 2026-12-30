@@ -3173,3 +3173,32 @@ void DoFireBurst(void)
         StartSpriteAnim(&gSprites[spriteId], 0);
     }
 }
+
+// TRUE if the party or a box can still take a gift POKeMON
+bool8 HasRoomForGiftMon(void)
+{
+    u32 boxId, pos;
+
+    if (CalculatePlayerPartyCount() < PARTY_SIZE)
+        return TRUE;
+    for (boxId = 0; boxId < TOTAL_BOXES_COUNT; boxId++)
+    {
+        for (pos = 0; pos < IN_BOX_COUNT; pos++)
+        {
+            if (GetBoxMonDataAt(boxId, pos, MON_DATA_SPECIES) == SPECIES_NONE)
+                return TRUE;
+        }
+    }
+    return FALSE;
+}
+
+// CELEBI event, checked at the shrine because there is no menu in the past.
+// 0 ready, 1 nobody in the party can SURF (two ponds lie on the way to the lake), 2 no room for CELEBI
+u16 GetCelebiEventBlocker(void)
+{
+    if (GetPartyMonForFieldMove(MOVE_SURF) == PARTY_SIZE)
+        return 1;
+    if (!HasRoomForGiftMon())
+        return 2;
+    return 0;
+}

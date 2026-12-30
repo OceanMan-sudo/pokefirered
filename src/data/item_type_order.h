@@ -208,7 +208,6 @@ static const u16 sItemTypeOrder[] =
     ITEM_CARD_KEY,
     ITEM_LIFT_KEY,
     ITEM_SECRET_KEY,
-    ITEM_STORAGE_KEY,
     ITEM_ROOM_1_KEY,
     ITEM_ROOM_2_KEY,
     ITEM_ROOM_4_KEY,
@@ -223,6 +222,7 @@ static const u16 sItemTypeOrder[] =
     ITEM_RED_ORB,
     ITEM_BLUE_ORB,
     ITEM_OLD_SEA_MAP,
+    ITEM_GS_BALL,
     // Key Items: fossils
     ITEM_HELIX_FOSSIL,
     ITEM_DOME_FOSSIL,

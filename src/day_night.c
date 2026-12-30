@@ -127,6 +127,18 @@ struct WindowTiles
 // sWindowTiles: entry 0 is the shared outdoor tileset, then one entry for each town tileset that needs one
 #include "data/day_night_windows.h"
 
+// SERENE WOODS and CRYSTALMERE as they were when OAK was a boy (CELEBI event, 29 December 2026)
+static const u16 sPastMaps[] =
+{
+    MAP_SERENE_WOODS_PAST,
+    MAP_CRYSTALMERE_PAST,
+};
+
+// Their old-photograph colours: how much of a colour's brightness goes to red, green and blue, out of 256
+#define SEPIA_RED   300
+#define SEPIA_GREEN 250
+#define SEPIA_BLUE  180
+
 EWRAM_DATA u8 gFieldTintState = FIELD_TINT_OFF;
 EWRAM_DATA bool8 gDayNightJustLoaded = FALSE; // set by SetMainCallback2: change at once, without a fade
 static EWRAM_DATA u16 sDebugSeconds = 0;      // debug menu: added to the clock, not saved
@@ -175,6 +187,11 @@ static bool32 IsMapInList(const u16 *maps, u32 count)
     return FALSE;
 }
 
+bool32 IsPlayerInThePast(void)
+{
+    return IsMapInList(sPastMaps, ARRAY_COUNT(sPastMaps));
+}
+
 // The five gatehouses with an upstairs (Routes 11, 12, 15, 16 and 18) share one room
 static bool32 IsGatehouseUpstairs(void)
 {
@@ -188,7 +205,7 @@ static bool32 IsDayNightMap(void)
     if (IsGatehouseUpstairs())
         return TRUE;
     if (gMapHeader.mapType == MAP_TYPE_TOWN || gMapHeader.mapType == MAP_TYPE_ROUTE)
-        return !IsMapInList(sNeverTintedMaps, ARRAY_COUNT(sNeverTintedMaps));
+        return !IsMapInList(sNeverTintedMaps, ARRAY_COUNT(sNeverTintedMaps)) && !IsPlayerInThePast();
     return IsMapInList(sOpenAirMaps, ARRAY_COUNT(sOpenAirMaps));
 }
 
@@ -396,7 +413,7 @@ void DayNight_Update(bool32 canChange)
     if (canChange)
         LampLights_Update(sLightsOn ? sLightLevel : 0);
 
-    if (!sLightsOn && sTint[0] == TINT_ONE && sTint[1] == TINT_ONE && sTint[2] == TINT_ONE)
+    if (!IsPlayerInThePast() && !sLightsOn && sTint[0] == TINT_ONE && sTint[1] == TINT_ONE && sTint[2] == TINT_ONE)
         gFieldTintState = FIELD_TINT_OFF;
     else
         DayNight_ApplyTint();
@@ -461,6 +478,46 @@ static void KeepLightColors(const struct WindowTiles *windows)
     }
 }
 
+static u32 SepiaColor(u32 color, u32 strength)
+{
+    u32 r = color & 31, g = (color >> 5) & 31, b = (color >> 10) & 31;
+    u32 gray = (r * 77 + g * 151 + b * 29) >> 8;
+    u32 r2 = min((gray * SEPIA_RED) >> 8, 31);
+    u32 g2 = (gray * SEPIA_GREEN) >> 8;
+    u32 b2 = (gray * SEPIA_BLUE) >> 8;
+
+    r = (r * (16 - strength) + r2 * strength) >> 4;
+    g = (g * (16 - strength) + g2 * strength) >> 4;
+    b = (b * (16 - strength) + b2 * strength) >> 4;
+    return RGB2(r, g, b);
+}
+
+static void ApplySepia(void)
+{
+    const u16 *src = gPlttBufferFaded;
+    u16 *dest = (u16 *)gPaletteDecompressionBuffer;
+    u32 strength = GetTintStrength();
+    u32 i, j;
+
+    for (i = 0; i < 32; i++)
+    {
+        if (i < 16 ? i < NUM_TINTED_BG_PALS : IsSpritePaletteTinted(i - 16))
+        {
+            for (j = 0; j < 16; j++)
+                dest[j] = SepiaColor(src[j], strength);
+        }
+        else
+        {
+            CpuFastCopy(src, dest, PLTT_SIZE_4BPP);
+        }
+        src += 16;
+        dest += 16;
+    }
+    if (gWeatherPtr->currWeather == WEATHER_FOG_HORIZONTAL)
+        MixFogIntoTreetops((u16 *)gPaletteDecompressionBuffer);
+    gFieldTintState = FIELD_TINT_READY;
+}
+
 void DayNight_ApplyTint(void)
 {
     // On the stack, which is in fast memory
@@ -469,6 +526,11 @@ void DayNight_ApplyTint(void)
     u16 *dest = (u16 *)gPaletteDecompressionBuffer;
     u32 i, r, g, b, strength;
 
+    if (IsPlayerInThePast())
+    {
+        ApplySepia();
+        return;
+    }
     strength = GetTintStrength();
     r = TINT_ONE * 16 - (TINT_ONE - sTint[0]) * strength;
     g = TINT_ONE * 16 - (TINT_ONE - sTint[1]) * strength;

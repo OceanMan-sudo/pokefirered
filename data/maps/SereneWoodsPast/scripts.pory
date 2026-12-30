@@ -1,0 +1,59 @@
+# SERENE WOODS when OAK was a boy (CELEBI event, owner, 29 December 2026). Same layout as SereneWoods, so Porymap tile edits show in both;
+# events are its own. Sepia colours: src/day_night.c. No menu: src/field_control_avatar.c. VAR_CELEBI_QUEST: 2 arriving, 3 here.
+const LOCALID_PAST_WOODS_CELEBI = 1
+
+mapscripts SereneWoodsPast_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_TEMP_3)
+    }
+    MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE [
+        VAR_CELEBI_QUEST, 2 {
+            turnobject(OBJ_EVENT_ID_PLAYER, DIR_NORTH)
+        }
+    ]
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_CELEBI_QUEST, 2: SereneWoodsPast_EventScript_Arrive
+    ]
+}
+
+script SereneWoodsPast_EventScript_Arrive {
+    lockall
+    setvar(VAR_CELEBI_QUEST, 3)
+    delay(40)
+    msgbox(format("…\pThe shrine looks brand new.\pYour POKéMON seem full of energy!", 200))
+    closemessage
+    delay(20)
+    clearflag(FLAG_TEMP_3)
+    addobject(LOCALID_PAST_WOODS_CELEBI)
+    playmoncry(SPECIES_CELEBI, CRY_MODE_NORMAL)
+    applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight)
+    waitmovement(0)
+    waitmoncry
+    applymovement(OBJ_EVENT_ID_PLAYER, SereneWoodsPast_Movement_WatchCelebiGo)
+    applymovement(LOCALID_PAST_WOODS_CELEBI, SereneWoodsPast_Movement_CelebiFliesNorth)
+    waitmovement(0)
+    removeobject(LOCALID_PAST_WOODS_CELEBI)
+    msgbox(format("CELEBI flew off to the north!", 200))
+    closemessage
+    releaseall
+    end
+}
+
+script SereneWoodsPast_EventScript_WayOut {
+    lockall
+    msgbox(format("The path fades into the mist. CELEBI went the other way.", 200))
+    closemessage
+    applymovement(OBJ_EVENT_ID_PLAYER, SereneWoodsPast_Movement_BackUp)
+    waitmovement(0)
+    releaseall
+    end
+}
+
+script SereneWoodsPast_EventScript_Shrine {
+    msgbox(format("The wood still smells freshly cut.", 200), MSGBOX_SIGN)
+    end
+}
+
+movement SereneWoodsPast_Movement_WatchCelebiGo { delay_16 delay_16 face_up }
+movement SereneWoodsPast_Movement_CelebiFliesNorth { jump_in_place_left walk_fast_right walk_faster_up * 9 }
+movement SereneWoodsPast_Movement_BackUp { walk_up }

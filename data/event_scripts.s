@@ -1496,5 +1496,7 @@ Text_TestMsg::
 	.include "data/maps/CinnabarVolcano_Crater/scripts.inc"
 	.include "data/maps/SereneWoods/scripts.inc"
 	.include "data/maps/Crystalmere/scripts.inc"
+	.include "data/maps/SereneWoodsPast/scripts.inc"
+	.include "data/maps/CrystalmerePast/scripts.inc"
 	.include "data/maps/CinnabarIsland_LegendsHouse/scripts.inc"
 	.include "data/maps/PowerPlant/text.inc"

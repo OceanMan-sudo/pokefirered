@@ -217,7 +217,8 @@
 #define OBJ_EVENT_GFX_BRAWLY 206 // TANOBY RUINS, with BRUNO
 #define OBJ_EVENT_GFX_GENGAR 207 // VIRIDIAN GYM, with AGATHA
 
-#define NUM_OBJ_EVENT_GFX     208
+#define OBJ_EVENT_GFX_SAMMY 208 // CRYSTALMERE in the past, CELEBI event
+#define NUM_OBJ_EVENT_GFX     209
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

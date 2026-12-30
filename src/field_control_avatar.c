@@ -1,4 +1,5 @@
 #include "global.h"
+#include "day_night.h"
 #include "gflib.h"
 #include "bike.h"
 #include "coord_event_weather.h"
@@ -305,6 +306,10 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
         return TRUE;
     }
 #endif
+
+    // CELEBI event: no menu in the past, so no saving, FLY, DIG, ESCAPE ROPE, PORTABLE PC or DEXNAV there
+    if (IsPlayerInThePast())
+        return FALSE;
 
     if (input->pressedStartButton)
     {

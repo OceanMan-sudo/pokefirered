@@ -10,7 +10,7 @@ while q:
         if 0<=Y<H and 0<=X<W and not seen[Y,X] and bg[Y,X]: seen[Y,X]=1; q.append((Y,X))
 fg=~seen
 rows=[(43,280),(280,529),(529,765)]; cols=[(260,440),(520,695),(770,945),(1025,1200)]
-NH=22
+NH=19
 def frame(r,c):
     y0,y1=rows[r]; x0,x1=cols[c]; f=fg[y0:y1,x0:x1]
     xs=np.where(f.sum(0)>2)[0]; l=x0+xs[0]; w=xs[-1]+1-xs[0]
@@ -23,7 +23,7 @@ def frame(r,c):
             ya,yb=int(t+(j+.25)*ph),int(t+(j+.75)*ph)+1; xa,xb=int(l+(i+.25)*pw),int(l+(i+.75)*pw)+1
             ff=fg[ya:yb,xa:xb]
             if ff.mean()<.5: continue
-            px=a[ya:yb,xa:xb,:3][ff]; Y=32-1-NH+j
+            px=a[ya:yb,xa:xb,:3][ff]; Y=31-NH+j
             if Y<32: out[Y,i]=np.median(px,0); m[Y,i]=1
     return out,m
 order=[(0,0),(1,0),(2,0),(0,1),(0,3),(1,1),(1,3),(2,1),(2,3)]

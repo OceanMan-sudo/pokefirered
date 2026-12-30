@@ -1,0 +1,95 @@
+{
+  "id": "MAP_SERENE_WOODS_PAST",
+  "name": "SereneWoodsPast",
+  "layout": "LAYOUT_SERENE_WOODS",
+  "music": "MUS_DP_ETERNA_FOREST",
+  "region_map_section": "MAPSEC_SERENE_WOODS",
+  "requires_flash": false,
+  "weather": "WEATHER_FOG_HORIZONTAL",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_CRYSTALMERE_PAST",
+      "offset": 18,
+      "direction": "up"
+    }
+  ],
+  "object_events": [
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_CELEBI",
+      "x": 38,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_TEMP_3"
+    }
+  ],
+  "warp_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_CELEBI_QUEST",
+      "var_value": "3",
+      "script": "SereneWoodsPast_EventScript_WayOut"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_CELEBI_QUEST",
+      "var_value": "3",
+      "script": "SereneWoodsPast_EventScript_WayOut"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 40,
+      "elevation": 3,
+      "var": "VAR_CELEBI_QUEST",
+      "var_value": "3",
+      "script": "SereneWoodsPast_EventScript_WayOut"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 36,
+      "y": 23,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SereneWoodsPast_EventScript_Shrine"
+    },
+    {
+      "type": "sign",
+      "x": 37,
+      "y": 23,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SereneWoodsPast_EventScript_Shrine"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 23,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SereneWoodsPast_EventScript_Shrine"
+    }
+  ]
+}

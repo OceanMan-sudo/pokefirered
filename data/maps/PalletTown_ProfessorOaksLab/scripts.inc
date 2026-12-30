@@ -5,6 +5,7 @@
 .equ LOCALID_RIVAL,           8
 .equ LOCALID_POKEDEX_1,       9
 .equ LOCALID_POKEDEX_2,       10
+.equ LOCALID_LAB_CELEBI,      11
 
 .equ PLAYER_STARTER_NUM,      VAR_TEMP_1
 .equ PLAYER_STARTER_SPECIES,  VAR_TEMP_2
@@ -21,6 +22,8 @@ PalletTown_ProfessorOaksLab_MapScripts::
 
 PalletTown_ProfessorOaksLab_OnTransition::
 	setflag FLAG_VISITED_OAKS_LAB
+	setflag FLAG_TEMP_3 @ CELEBI is only there during its scene
+	call PalletTown_ProfessorOaksLab_EventScript_SetLastStarterLock
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1, PalletTown_ProfessorOaksLab_EventScript_ReadyOakForStarterScene
 	call_if_set FLAG_GOT_POKEBALLS_FROM_OAK_AFTER_22_RIVAL, PalletTown_ProfessorOaksLab_EventScript_SetSkipPokeBallCheck
 	end
@@ -419,6 +422,7 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
 	call_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_CheckLastStarter
+	call_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_CheckCelebi
 	call_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_CheckMew
 	goto_if_set SHOWED_OAK_COMPLETE_DEX, PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex
 	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
@@ -430,6 +434,238 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	msgbox PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose
 	release
 	end
+
+@ OAK's talks after the Champion (owner, 29 December 2026): only the first of these that applies, and the talk ends there.
+@ 1 the starter he offered is still on the desk, 2 he offers it, 3 he gives the GS BALL, 4 he sees CELEBI, 5 he gives the OLD SEA
+@ MAP, 6 he sees MEW, 7 he asks about the MAP, 8 the POKeDEX rating. So every branch below must end, not return, once he has spoken.
+
+@ VAR_TEMP_5: 1 while the starter he offered is on the desk; the triggers on row 8 then keep the player in the lab
+PalletTown_ProfessorOaksLab_EventScript_SetLastStarterLock::
+	setvar VAR_TEMP_5, 0
+	goto_if_unset FLAG_OAK_OFFERED_LAST_STARTER, EventScript_Return
+	goto_if_unset FLAG_HIDE_BULBASAUR_BALL, PalletTown_ProfessorOaksLab_EventScript_LockUntilStarterTaken
+	goto_if_unset FLAG_HIDE_SQUIRTLE_BALL, PalletTown_ProfessorOaksLab_EventScript_LockUntilStarterTaken
+	goto_if_unset FLAG_HIDE_CHARMANDER_BALL, PalletTown_ProfessorOaksLab_EventScript_LockUntilStarterTaken
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_LockUntilStarterTaken::
+	setvar VAR_TEMP_5, 1
+	return
+
+@ With no room for the starter, the player may leave to make some
+PalletTown_ProfessorOaksLab_EventScript_LeaveLastStarterTrigger::
+	lockall
+	specialvar VAR_RESULT, HasRoomForGiftMon
+	goto_if_eq VAR_RESULT, FALSE, PalletTown_ProfessorOaksLab_EventScript_MayLeaveWithoutStarter
+	textcolor NPC_TEXT_COLOR_MALE
+	applymovement LOCALID_PROF_OAK, Common_Movement_FaceDown
+	waitmovement 0
+	msgbox PalletTown_ProfessorOaksLab_Text_OakNotWithoutYourPartner
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, PalletTown_ProfessorOaksLab_Movement_PlayerWalkUp
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_DEFAULT
+	releaseall
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_MayLeaveWithoutStarter::
+	setvar VAR_TEMP_5, 0
+	releaseall
+	end
+
+@ CELEBI event. VAR_CELEBI_QUEST: 1 he gave the GS BALL, 2-4 during the event, 5 the player has CELEBI, 6 he saw it
+PalletTown_ProfessorOaksLab_EventScript_CheckCelebi::
+	goto_if_eq VAR_CELEBI_QUEST, 5, PalletTown_ProfessorOaksLab_EventScript_TrySeeCelebi
+	goto_if_ge VAR_CELEBI_QUEST, 1, EventScript_Return
+	goto_if_ne VAR_RAIKOU, 3, EventScript_Return
+	goto_if_ne VAR_ENTEI, 3, EventScript_Return
+	goto_if_ne VAR_SUICUNE, 3, EventScript_Return
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	checkitemspace ITEM_GS_BALL
+	goto_if_eq VAR_RESULT, FALSE, PalletTown_ProfessorOaksLab_EventScript_NoRoomForGSBall
+	msgbox PalletTown_ProfessorOaksLab_Text_OakCaughtAllThreeBeasts
+	closemessage
+	call_if_ne VAR_FACING, DIR_SOUTH, PalletTown_ProfessorOaksLab_EventScript_OakToDesk
+	call_if_eq VAR_FACING, DIR_SOUTH, PalletTown_ProfessorOaksLab_EventScript_OakToDeskSouth
+	delay 30
+	msgbox PalletTown_ProfessorOaksLab_Text_OakHereItIs
+	closemessage
+	call_if_ne VAR_FACING, DIR_SOUTH, PalletTown_ProfessorOaksLab_EventScript_OakFromDesk
+	call_if_eq VAR_FACING, DIR_SOUTH, PalletTown_ProfessorOaksLab_EventScript_OakFromDeskSouth
+	applymovement LOCALID_PROF_OAK, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox PalletTown_ProfessorOaksLab_Text_OakAboutGSBall
+	giveitem_msg PalletTown_ProfessorOaksLab_Text_ReceivedGSBallFromOak, ITEM_GS_BALL, 1, MUS_OBTAIN_KEY_ITEM
+	setvar VAR_CELEBI_QUEST, 1
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_NoRoomForGSBall::
+	msgbox PalletTown_ProfessorOaksLab_Text_OakBagFullGSBall
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_OakToDesk::
+	applymovement LOCALID_PROF_OAK, PalletTown_ProfessorOaksLab_Movement_OakToDesk
+	waitmovement 0
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_OakToDeskSouth::
+	applymovement LOCALID_PROF_OAK, PalletTown_ProfessorOaksLab_Movement_OakToDeskSouth
+	waitmovement 0
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_OakFromDesk::
+	applymovement LOCALID_PROF_OAK, PalletTown_ProfessorOaksLab_Movement_OakFromDesk
+	waitmovement 0
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_OakFromDeskSouth::
+	applymovement LOCALID_PROF_OAK, PalletTown_ProfessorOaksLab_Movement_OakFromDeskSouth
+	waitmovement 0
+	return
+
+@ Waits, blocking nothing, until the player brings CELEBI. It pops out beside the player and goes round to OAK's free side
+PalletTown_ProfessorOaksLab_EventScript_TrySeeCelebi::
+	setvar VAR_0x8004, SPECIES_CELEBI
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, FALSE, EventScript_Return
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	msgbox PalletTown_ProfessorOaksLab_Text_OakSecretOfTheBall
+	closemessage
+	call_if_eq VAR_FACING, DIR_NORTH, PalletTown_ProfessorOaksLab_EventScript_PlaceCelebiNorth
+	call_if_eq VAR_FACING, DIR_SOUTH, PalletTown_ProfessorOaksLab_EventScript_PlaceCelebiSouth
+	call_if_eq VAR_FACING, DIR_EAST, PalletTown_ProfessorOaksLab_EventScript_PlaceCelebiEast
+	call_if_eq VAR_FACING, DIR_WEST, PalletTown_ProfessorOaksLab_EventScript_PlaceCelebiWest
+	clearflag FLAG_TEMP_3
+	playse SE_BALL_OPEN
+	addobject LOCALID_LAB_CELEBI
+	playmoncry SPECIES_CELEBI, CRY_MODE_NORMAL
+	waitmoncry
+	call_if_eq VAR_FACING, DIR_NORTH, PalletTown_ProfessorOaksLab_EventScript_CelebiToOakNorth
+	call_if_eq VAR_FACING, DIR_SOUTH, PalletTown_ProfessorOaksLab_EventScript_CelebiToOakSouth
+	call_if_eq VAR_FACING, DIR_EAST, PalletTown_ProfessorOaksLab_EventScript_CelebiToOakEast
+	call_if_eq VAR_FACING, DIR_WEST, PalletTown_ProfessorOaksLab_EventScript_CelebiToOakWest
+	playse SE_PIN
+	applymovement LOCALID_PROF_OAK, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_PROF_OAK, Common_Movement_Delay48
+	waitmovement 0
+	msgbox PalletTown_ProfessorOaksLab_Text_OakSeesCelebi
+	closemessage
+	applymovement LOCALID_PROF_OAK, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox PalletTown_ProfessorOaksLab_Text_OakGoodToSeeYouAgain
+	closemessage
+	applymovement LOCALID_LAB_CELEBI, PalletTown_ProfessorOaksLab_Movement_CelebiHop
+	waitmovement 0
+	playse SE_BALL_OPEN
+	removeobject LOCALID_LAB_CELEBI
+	delay 20
+	setvar VAR_CELEBI_QUEST, 6
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_PlaceCelebiNorth::
+	setobjectxyperm LOCALID_LAB_CELEBI, 7, 4
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_PlaceCelebiSouth::
+	setobjectxyperm LOCALID_LAB_CELEBI, 7, 2
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_PlaceCelebiEast::
+	setobjectxyperm LOCALID_LAB_CELEBI, 5, 4
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_PlaceCelebiWest::
+	setobjectxyperm LOCALID_LAB_CELEBI, 7, 4
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_CelebiToOakNorth::
+	applymovement LOCALID_LAB_CELEBI, PalletTown_ProfessorOaksLab_Movement_CelebiToOakNorth
+	waitmovement 0
+	applymovement LOCALID_PROF_OAK, Common_Movement_FaceRight
+	waitmovement 0
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_CelebiToOakSouth::
+	applymovement LOCALID_LAB_CELEBI, PalletTown_ProfessorOaksLab_Movement_CelebiToOakSouth
+	waitmovement 0
+	applymovement LOCALID_PROF_OAK, Common_Movement_FaceRight
+	waitmovement 0
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_CelebiToOakEast::
+	applymovement LOCALID_LAB_CELEBI, PalletTown_ProfessorOaksLab_Movement_CelebiToOakEast
+	waitmovement 0
+	applymovement LOCALID_PROF_OAK, Common_Movement_FaceDown
+	waitmovement 0
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_CelebiToOakWest::
+	applymovement LOCALID_LAB_CELEBI, PalletTown_ProfessorOaksLab_Movement_CelebiToOakWest
+	waitmovement 0
+	applymovement LOCALID_PROF_OAK, Common_Movement_FaceDown
+	waitmovement 0
+	return
+
+PalletTown_ProfessorOaksLab_Movement_OakToDesk::
+	walk_up
+	walk_left
+	walk_in_place_faster_up
+	step_end
+
+PalletTown_ProfessorOaksLab_Movement_OakFromDesk::
+	walk_right
+	walk_down
+	step_end
+
+PalletTown_ProfessorOaksLab_Movement_OakToDeskSouth::
+	walk_left
+	walk_up
+	walk_in_place_faster_up
+	step_end
+
+PalletTown_ProfessorOaksLab_Movement_OakFromDeskSouth::
+	walk_down
+	walk_right
+	step_end
+
+PalletTown_ProfessorOaksLab_Movement_CelebiToOakNorth::
+	jump_in_place_up
+	walk_up
+	face_left
+	delay_16
+	step_end
+
+PalletTown_ProfessorOaksLab_Movement_CelebiToOakSouth::
+	jump_in_place_down
+	walk_down
+	face_left
+	delay_16
+	step_end
+
+PalletTown_ProfessorOaksLab_Movement_CelebiToOakEast::
+	jump_in_place_right
+	walk_right
+	face_up
+	delay_16
+	step_end
+
+PalletTown_ProfessorOaksLab_Movement_CelebiToOakWest::
+	jump_in_place_left
+	walk_left
+	face_up
+	delay_16
+	step_end
+
+PalletTown_ProfessorOaksLab_Movement_CelebiHop::
+	jump_in_place_down
+	delay_8
+	step_end
 
 @ One matter per talk (owner, 29 December 2026): no POKeDEX rating, and no MEW, while the last starter is on the desk;
 @ no rating either from the OLD SEA MAP until he has been told about MEW.
@@ -477,11 +713,14 @@ PalletTown_ProfessorOaksLab_EventScript_CheckLastStarter::
 	setvar VAR_0x8004, 1
 	specialvar VAR_RESULT, GetPokedexCount
 	goto_if_lt VAR_0x8006, 60, EventScript_Return
+	specialvar VAR_RESULT, HasRoomForGiftMon
+	goto_if_eq VAR_RESULT, FALSE, EventScript_Return
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	buffernumberstring STR_VAR_1, VAR_0x8006
 	msgbox PalletTown_ProfessorOaksLab_Text_OakOfferLastStarter
 	setflag FLAG_OAK_OFFERED_LAST_STARTER
+	setvar VAR_TEMP_5, 1
 	release
 	end
 
@@ -1178,6 +1417,7 @@ PalletTown_ProfessorOaksLab_EventScript_LastStarterToPC::
 
 PalletTown_ProfessorOaksLab_EventScript_ReceiveLastStarter::
 	removeobject VAR_LAST_TALKED
+	setvar VAR_TEMP_5, 0
 	bufferspeciesname STR_VAR_1, PLAYER_STARTER_SPECIES
 	message PalletTown_ProfessorOaksLab_Text_ReceivedMonFromOak
 	waitmessage

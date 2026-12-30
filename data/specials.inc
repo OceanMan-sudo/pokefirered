@@ -525,4 +525,8 @@ gSpecials::
 	def_special RestorePalettesAfterFade
 	def_special DebugMenu_SetKantoSpeciesCaught
 	def_special DoFireBurst
+	def_special HasRoomForGiftMon
+	def_special GetCelebiEventBlocker
+	def_special DoCelebiTimeWarp
+	def_special Overworld_FadeOutMapMusic
 gSpecialsEnd::

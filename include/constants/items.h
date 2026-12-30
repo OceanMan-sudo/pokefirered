@@ -300,7 +300,7 @@
 #define ITEM_ROOM_2_KEY 282
 #define ITEM_ROOM_4_KEY 283
 #define ITEM_ROOM_6_KEY 284
-#define ITEM_STORAGE_KEY 285
+#define ITEM_GS_BALL 285 // was ITEM_STORAGE_KEY (unused Hoenn key item): PROF. OAK's ball for SERENE WOODS' shrine
 #define ITEM_ROOT_FOSSIL 286
 #define ITEM_CLAW_FOSSIL 287
 #define ITEM_DEVON_SCOPE 288

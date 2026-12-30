@@ -1,0 +1,120 @@
+# CRYSTALMERE when OAK was a boy (CELEBI event; the owner's dialogue, 29 December 2026). SAMMY stands at the water, CELEBI by him.
+# The row 24 triggers cover the whole way in: keep them so if the map is changed.
+const LOCALID_SAMMY = 1
+const LOCALID_PAST_LAKE_CELEBI = 2
+
+mapscripts CrystalmerePast_MapScripts {}
+
+script CrystalmerePast_EventScript_Meeting {
+    lockall
+    special(QuestLog_CutRecording)
+    getplayerxy(VAR_0x8004, VAR_0x8005)
+    switch (var(VAR_0x8004)) {
+        case 18: applymovement(OBJ_EVENT_ID_PLAYER, CrystalmerePast_Movement_From18)
+        case 19: applymovement(OBJ_EVENT_ID_PLAYER, CrystalmerePast_Movement_From19)
+        case 20: applymovement(OBJ_EVENT_ID_PLAYER, CrystalmerePast_Movement_From20)
+        case 21: applymovement(OBJ_EVENT_ID_PLAYER, CrystalmerePast_Movement_From21)
+        case 22: applymovement(OBJ_EVENT_ID_PLAYER, CrystalmerePast_Movement_From22)
+        case 23: applymovement(OBJ_EVENT_ID_PLAYER, CrystalmerePast_Movement_From23)
+    }
+    waitmovement(0)
+    delay(20)
+    applymovement(LOCALID_PAST_LAKE_CELEBI, CrystalmerePast_Movement_CelebiCirclesSammy)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("SAMMY: Hold still, would you? I've nearly got your wings!\pI missed this lake. Thanks for bringing me home.\pRemember the friend we made where you took me?\pHe had a machine that knew every POKéMON by name!\pMe, I've just got this pencil.", 200))
+    closemessage
+    delay(30)
+    playse(SE_PIN)
+    applymovement(LOCALID_SAMMY, Common_Movement_WalkInPlaceFasterDown)
+    waitmovement(0)
+    applymovement(LOCALID_SAMMY, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_SAMMY, Common_Movement_Delay48)
+    waitmovement(0)
+    msgbox(format("SAMMY: Oh! I didn't see you there!\pI'm SAMMY. And you are?\p…{PLAYER}?\pStrange, that sounds familiar. But we've never met!", 200))
+    closemessage
+    delay(30)
+    msgbox(format("SAMMY: Say, what's that little device you have there?\pYou have a POKéMON encyclopedia, too!\pThen you've come a long way, haven't you?\pDon't worry. I won't ask how far.\pSomeday I'd like to make one of those myself.\pImagine being able to carry everything we know about POKéMON in your pocket!\pI'd still keep my sketchbook, though!", 200))
+    closemessage
+    delay(20)
+    applymovement(LOCALID_SAMMY, Common_Movement_WalkInPlaceFasterUp)
+    waitmovement(0)
+    delay(60)
+    msgbox(format("SAMMY: Say, {PLAYER}, do you think people can remain friends no matter how far apart they are?\pEven if years and years go by without them seeing each other?\pI'd like to think so.\pIf a friendship is strong enough, neither time nor distance can change it.\pAt least, that's what I believe!", 200))
+    closemessage
+    delay(40)
+    applymovement(LOCALID_SAMMY, Common_Movement_WalkInPlaceFasterDown)
+    waitmovement(0)
+    msgbox(format("SAMMY: I should go. They'll be worried at home.", 200))
+    closemessage
+    # CELEBI brings him the GS BALL
+    applymovement(LOCALID_PAST_LAKE_CELEBI, CrystalmerePast_Movement_CelebiHop)
+    waitmovement(0)
+    playmoncry(SPECIES_CELEBI, CRY_MODE_NORMAL)
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox(format("CELEBI: Biii!", 200))
+    waitmoncry
+    closemessage
+    applymovement(LOCALID_SAMMY, Common_Movement_WalkInPlaceFasterRight)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("SAMMY: Hm? What's this?\pThis is quite a peculiar POKé BALL!\pYou want me to have it?", 200))
+    closemessage
+    applymovement(LOCALID_PAST_LAKE_CELEBI, CrystalmerePast_Movement_CelebiHop)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(CrystalmerePast_Text_SammyReceivedBall)
+    waitmessage
+    waitfanfare
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("SAMMY: That's very kind of you! It'll help me remember today.", 200))
+    closemessage
+    applymovement(LOCALID_SAMMY, Common_Movement_WalkInPlaceFasterDown)
+    waitmovement(0)
+    msgbox(format("SAMMY: Goodbye, {PLAYER}! I hope we meet again!", 200))
+    closemessage
+    applymovement(LOCALID_SAMMY, CrystalmerePast_Movement_SammyLeaves)
+    applymovement(OBJ_EVENT_ID_PLAYER, CrystalmerePast_Movement_WatchSammyGo)
+    waitmovement(0)
+    removeobject(LOCALID_SAMMY)
+    delay(40)
+    applymovement(LOCALID_PAST_LAKE_CELEBI, CrystalmerePast_Movement_CelebiComesOver)
+    waitmovement(0)
+    applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight)
+    waitmovement(0)
+    playmoncry(SPECIES_CELEBI, CRY_MODE_ENCOUNTER)
+    textcolor(NPC_TEXT_COLOR_NEUTRAL)
+    msgbox(format("CELEBI: Bii!", 200))
+    waitmoncry
+    closemessage
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    delay(20)
+    special(Overworld_FadeOutMapMusic) # fadeoutbgm only pauses the song: the next change of music would then wait for ever
+    setvar(VAR_CELEBI_QUEST, 4)
+    playse(SE_M_MORNING_SUN)
+    special(DoCelebiTimeWarp)
+    waitstate
+    end
+}
+
+text CrystalmerePast_Text_SammyReceivedBall { format("SAMMY received the GS BALL from CELEBI!", 200) }
+
+# To (21, 23), two squares below SAMMY
+movement CrystalmerePast_Movement_From18 { walk_right * 3 walk_up }
+movement CrystalmerePast_Movement_From19 { walk_right * 2 walk_up }
+movement CrystalmerePast_Movement_From20 { walk_right walk_up }
+movement CrystalmerePast_Movement_From21 { walk_up }
+movement CrystalmerePast_Movement_From22 { walk_left walk_up }
+movement CrystalmerePast_Movement_From23 { walk_left * 2 walk_up }
+
+movement CrystalmerePast_Movement_CelebiCirclesSammy {
+    walk_fast_up walk_fast_left * 2 walk_fast_down * 2 walk_fast_right * 2 walk_fast_up
+    walk_fast_up walk_fast_left * 2 walk_fast_down * 2 walk_fast_right * 2 walk_fast_up
+    face_left delay_16
+}
+movement CrystalmerePast_Movement_CelebiHop { jump_in_place_left jump_in_place_left delay_8 }
+movement CrystalmerePast_Movement_CelebiComesOver { walk_down walk_down face_left delay_16 }
+movement CrystalmerePast_Movement_SammyLeaves { walk_left walk_down * 7 }
+movement CrystalmerePast_Movement_WatchSammyGo { delay_16 face_left delay_16 delay_16 delay_16 face_down }

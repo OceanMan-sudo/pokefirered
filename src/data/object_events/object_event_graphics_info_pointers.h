@@ -73,6 +73,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Groudon;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Kyogre;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Rayquaza;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Brawly;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sammy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gengar;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanBlueSlot;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayGreenSlot;
@@ -417,4 +418,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_MAY_GREEN_SLOT]         = &gObjectEventGraphicsInfo_MayGreenSlot,
     [OBJ_EVENT_GFX_BRAWLY]                 = &gObjectEventGraphicsInfo_Brawly,
     [OBJ_EVENT_GFX_GENGAR]                 = &gObjectEventGraphicsInfo_Gengar,
+    [OBJ_EVENT_GFX_SAMMY]                  = &gObjectEventGraphicsInfo_Sammy,
 };
