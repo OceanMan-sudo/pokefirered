@@ -811,78 +811,80 @@ CeladonPark_Gatehouse_EventScript_ContestNo::
 
 CeladonPark_Gatehouse_EventScript_AfterContest::
 # 304 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	lockall
+	goto_if_questlog BugContest_EventScript_NotInRecap
 # 305 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	textcolor NPC_TEXT_COLOR_FEMALE
+	lockall
 # 306 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_AfterContest_Text_0
+	textcolor NPC_TEXT_COLOR_FEMALE
 # 307 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	specialvar VAR_0x8009, BugContest_BufferPlayersMon
+	msgbox CeladonPark_Gatehouse_EventScript_AfterContest_Text_0
 # 308 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	specialvar VAR_0x8009, BugContest_BufferPlayersMon
+# 309 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	compare VAR_0x8009, 0
 	goto_if_ne CeladonPark_Gatehouse_EventScript_AfterContest_2
 CeladonPark_Gatehouse_EventScript_AfterContest_1:
-# 327 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	setvar VAR_BUG_CONTEST_STATE, 0
 # 328 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_AfterContest_Text_4
+	setvar VAR_BUG_CONTEST_STATE, 0
 # 329 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
+	msgbox CeladonPark_Gatehouse_EventScript_AfterContest_Text_4
 # 330 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 331 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	releaseall
 	end
 
 CeladonPark_Gatehouse_EventScript_AfterContest_2:
-# 309 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_AfterContest_Text_1
 # 310 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	msgbox CeladonPark_Gatehouse_EventScript_AfterContest_Text_1
+# 311 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	compare VAR_0x8009, 2
 	goto_if_eq CeladonPark_Gatehouse_EventScript_AfterContest_5
 CeladonPark_Gatehouse_EventScript_AfterContest_4:
-# 313 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_AfterContest_Text_3, MSGBOX_YESNO
 # 314 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	msgbox CeladonPark_Gatehouse_EventScript_AfterContest_Text_3, MSGBOX_YESNO
+# 315 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq CeladonPark_Gatehouse_EventScript_AfterContest_7
 	goto CeladonPark_Gatehouse_EventScript_AfterContest_1
 
 CeladonPark_Gatehouse_EventScript_AfterContest_5:
-# 311 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 312 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	msgbox CeladonPark_Gatehouse_EventScript_AfterContest_Text_2
 	goto CeladonPark_Gatehouse_EventScript_AfterContest_4
 
 CeladonPark_Gatehouse_EventScript_AfterContest_7:
-# 315 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	closemessage
 # 316 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	fadescreen FADE_TO_BLACK
+	closemessage
 # 317 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 318 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	compare VAR_0x8009, 2
 	goto_if_eq CeladonPark_Gatehouse_EventScript_AfterContest_9
-# 321 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	call EventScript_GetGiftMonPartySlot
 # 322 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	special ChangePokemonNickname
+	call EventScript_GetGiftMonPartySlot
 # 323 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	special ChangePokemonNickname
+# 324 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	waitstate
 	goto CeladonPark_Gatehouse_EventScript_AfterContest_1
 
 CeladonPark_Gatehouse_EventScript_AfterContest_9:
-# 318 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	special ChangeBoxPokemonNickname
 # 319 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	special ChangeBoxPokemonNickname
+# 320 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	waitstate
 	goto CeladonPark_Gatehouse_EventScript_AfterContest_1
 
 
 CeladonPark_Gatehouse_EventScript_OldMan::
-# 335 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	lock
 # 336 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	faceplayer
+	lock
 # 337 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	msgbox CeladonPark_Gatehouse_EventScript_OldMan_Text_0
+	faceplayer
 # 338 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	msgbox CeladonPark_Gatehouse_EventScript_OldMan_Text_0
+# 339 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	release
 	end
 
@@ -1046,30 +1048,30 @@ CeladonPark_Gatehouse_EventScript_ContestNo_Text_0:
 	.string "All right. Enjoy the park!$"
 
 CeladonPark_Gatehouse_EventScript_AfterContest_Text_0:
-# 306 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 307 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "Welcome back! Your POKéMON are all\n"
 	.string "here and well.$"
 
 CeladonPark_Gatehouse_EventScript_AfterContest_Text_1:
-# 309 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 310 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "The {STR_VAR_1} you caught is\nyours to keep.$"
 
 CeladonPark_Gatehouse_EventScript_AfterContest_Text_2:
-# 311 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 312 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "Your party is full, so we've sent it\n"
 	.string "to your PC.$"
 
 CeladonPark_Gatehouse_EventScript_AfterContest_Text_3:
-# 313 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 314 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "Would you like to give it a nickname?$"
 
 CeladonPark_Gatehouse_EventScript_AfterContest_Text_4:
-# 328 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 329 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "Thank you for taking part. We hope\n"
 	.string "to see you again!$"
 
 CeladonPark_Gatehouse_EventScript_OldMan_Text_0:
-# 337 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+# 338 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	.string "I walk around the pond every single\n"
 	.string "day. Then I sit down here for\l"
 	.string "twice as long.$"

@@ -78,6 +78,13 @@ script BugContest_EventScript_End {
     end
 }
 
+# The "Previously on your quest" recap never plays the contest's own scenes (the real variables come back after it)
+script BugContest_EventScript_NotInRecap {
+    setvar(VAR_BUG_CONTEST_STATE, 0)
+    releaseall
+    end
+}
+
 # Used from the Bag
 script EventScript_BottleCap {
     goto_if_questlog(EventScript_ReleaseEnd)

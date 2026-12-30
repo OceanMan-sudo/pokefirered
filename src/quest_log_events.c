@@ -570,6 +570,12 @@ static bool8 InQuestLogDisabledLocation(void)
       && gSaveBlock1Ptr->location.mapNum == MAP_NUM(SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB))
         return TRUE;
 
+    // In the bug-catching contest: the recap must never replay it, because it would bring back the contest's variables
+    // and run its scripts for real (30 December 2026). A scene already in a save plays harmlessly (BugContest_TryEndForTime)
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(CELADON_PARK_CONTEST)
+      && gSaveBlock1Ptr->location.mapNum == MAP_NUM(CELADON_PARK_CONTEST))
+        return TRUE;
+
     // In E-Reader house
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(SEVEN_ISLAND_HOUSE_ROOM1) &&
         (gSaveBlock1Ptr->location.mapNum == MAP_NUM(SEVEN_ISLAND_HOUSE_ROOM1)

@@ -121,6 +121,7 @@ script CeladonPark_Contest_EventScript_Robby {
 # ---------- The judging: the judge by the pond, three contestants on each side ----------
 
 script CeladonPark_Contest_EventScript_Judging {
+    goto_if_questlog(BugContest_EventScript_NotInRecap)
     lockall
     textcolor(NPC_TEXT_COLOR_MALE)
     msgbox(format("Now, the results of today's BUG-CATCHING CONTEST!", 200))

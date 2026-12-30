@@ -21,6 +21,7 @@
 #include "new_menu_helpers.h"
 #include "overworld.h"
 #include "pokemon_storage_system.h"
+#include "quest_log.h"
 #include "random.h"
 #include "safari_zone.h"
 #include "script.h"
@@ -437,7 +438,7 @@ void CB2_EndBugContestBattle(void)
 // Every frame that the player can move
 bool32 BugContest_TryEndForTime(void)
 {
-    if (!IsBugContestRunning() || !IsOnContestMap() || BugContest_GetSecondsLeft() != 0)
+    if (gQuestLogState == QL_STATE_PLAYBACK || !IsBugContestRunning() || !IsOnContestMap() || BugContest_GetSecondsLeft() != 0)
         return FALSE;
     ScriptContext_SetupScript(BugContest_EventScript_TimesUp);
     return TRUE;

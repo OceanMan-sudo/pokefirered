@@ -301,6 +301,7 @@ script CeladonPark_Gatehouse_EventScript_ContestNo {
 
 # After the judging in the park (CeladonPark_Contest): the player stands at the counter, and the party is back
 script CeladonPark_Gatehouse_EventScript_AfterContest {
+    goto_if_questlog(BugContest_EventScript_NotInRecap)
     lockall
     textcolor(NPC_TEXT_COLOR_FEMALE)
     msgbox(format("Welcome back! Your POKéMON are all here and well.", 200))
