@@ -39,6 +39,12 @@ Option A of the four below, in new spots because the benches stood in front of t
 - Made once by `dev_scripts/celadon_park/cottages.py`, then `move_lamp_tiles.py`: an opening door is drawn into tiles 1016-1023, where the lamps were, so they flickered. Tiles 1016-1023 must stay unused.
 - Checked in an emulator: both doors in and out, day and night, both items and the hidden path still reachable.
 
+## Second round (30 December, to test; [picture](2026-12-30_celadon_park_walk_behind.png))
+- **The owner's edits (Porymap), checked:** the green cottage is now at (41-45, 15-18), door (43, 18), with a stone path, thin trees and flowers; its warp moved with it. Benches at (25-26, 42) and (32-35, 42), trash can (24, 42). The actor (KING'S ROCK) moved from Celadon to (33, 4), his script still works. In Celadon the trees behind the POKeMON CENTER's row are gone. All paths, items and doors are fine. Two slips fixed: the thin trees could be walked through, and the trees at (46-47, 22) had the wrong top.
+- **Walk behind (owner):** the heads and posts of the lamps by the paths, and the top row of both cottages' roofs. The lamps in the fence line stay blocked, as the fence is.
+- **Lamps are above people now, so also above the light:** `LampLights_KeepColors` (`src/lamp_light.c`) puts the light into their own colours (palette 7, numbers 2, 4 to 7). This replaces the covered lamp copies of `light_cells.py`; the trees and fences keep theirs.
+- **Vitamin House:** its bottom row, under the door mat, could be walked on. Blocked. `dev_scripts/check_room_edges.py` looks for this in every building: no other one has it (it also names the Champion's room, whose dark corners are FireRed's own).
+
 ## The first four house options ([four options](2026-12-29_celadon_park_house_options.png))
 He wants something nicer than the blue-roofed house, as with Cinnabar's, **before anything else goes in**. Two houses, one for the gym leader rematches (which one is open). All are FireRed's own buildings, recoloured, one each side of the path (left at x 10-14, right at x 27-31, bottom row y 40):
 - **A Garden cottages:** the Route 5 card shop's building twice, green and rose. Fits with the most room to spare.

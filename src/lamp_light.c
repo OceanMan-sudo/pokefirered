@@ -46,6 +46,10 @@ static const struct Lamp sLamps[] =
     {&gTileset_CeladonPark, 0x2DF, 8, 18},
 };
 
+// The lamps' own colours in CELADON PARK: palette 7 without its glass (8, a window light) and the cottages' colours
+#define PARK_LAMP_PAL     7
+static const u8 sParkLampColors[] = {2, 4, 5, 6, 7};
+
 static const u32 sLampLight_Gfx[] = INCBIN_U32("graphics/field_effects/pics/lamp_light.4bpp");
 static const struct SpriteSheet sLampLight_Sheet = {sLampLight_Gfx, sizeof(sLampLight_Gfx), TAG_LAMP_LIGHT};
 
@@ -252,6 +256,25 @@ void LampLights_KeepColors(void)
 {
     u32 offset = (16 + gWeatherPtr->weatherPicSpritePalIndex) * 16 + FIRST_COLOR;
 
-    if (sLampLevel != 0)
-        CpuCopy16(&gPlttBufferFaded[offset], (u16 *)gPaletteDecompressionBuffer + offset, NUM_COLORS * 2);
+    if (sLampLevel == 0)
+        return;
+    CpuCopy16(&gPlttBufferFaded[offset], (u16 *)gPaletteDecompressionBuffer + offset, NUM_COLORS * 2);
+
+    // CELADON PARK's lamps are drawn above people, so that you can walk behind them, and so above the light as well:
+    // here the light goes straight into their colours. It takes part in fades, as it comes from the light's own colour
+    if (gMapHeader.mapLayout->secondaryTileset == &gTileset_CeladonPark)
+    {
+        u32 light = gPlttBufferFaded[offset + NUM_COLORS - 1];
+        u32 i;
+
+        for (i = 0; i < ARRAY_COUNT(sParkLampColors); i++)
+        {
+            u16 *color = (u16 *)gPaletteDecompressionBuffer + PARK_LAMP_PAL * 16 + sParkLampColors[i];
+            u32 r = min((*color & 31) + (light & 31) * 2 / 3, 31);
+            u32 g = min(((*color >> 5) & 31) + ((light >> 5) & 31) * 2 / 3, 31);
+            u32 b = min(((*color >> 10) & 31) + ((light >> 10) & 31) * 2 / 3, 31);
+
+            *color = RGB2(r, g, b);
+        }
+    }
 }

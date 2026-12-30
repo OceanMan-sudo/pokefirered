@@ -1,4 +1,5 @@
-"""Run after build.py (and again if a lamp or what is around it moves in Porymap): python3 dev_scripts/celadon_park/light_cells.py
+"""The lamps themselves changed again on 30 December (you can walk behind them, src/lamp_light.c lights them): don't run this any more.
+Run after build.py (and again if a lamp or what is around it moves in Porymap): python3 dev_scripts/celadon_park/light_cells.py
 As at MT. MOON SQUARE: a lamp's light is a sprite under the map's upper layer, so it only lit the ground. Every blocked square in
 its reach (the lamp, trees, fences) gets a copy, at the end of gTileset_CeladonPark, that lies wholly under the sprites, and nobody
 can stand behind a lamp any more. Also takes the rock out of the pond (owner, 29 December)."""
