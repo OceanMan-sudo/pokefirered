@@ -223,7 +223,7 @@ script MtMoon_Square_EventScript_WishesCameTrue {
     playmoncry(SPECIES_JIRACHI, CRY_MODE_NORMAL)
     msgbox(format("JIRACHI is smiling at you.", 200))
     waitmoncry
-    msgbox(format("JIRACHI wants to go with you!", 200))
+    msgbox(format("You've granted three wishes!\pNow JIRACHI, the WISHMAKER, has a wish of its own…\pIt wishes to join you!", 200))
     closemessage
     setvar(VAR_JIRACHI_QUEST, 3) # before the naming screen, which loads the map again
     applymovement(LOCALID_SQUARE_JIRACHI, MtMoon_Square_Movement_JirachiHop)

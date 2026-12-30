@@ -1205,7 +1205,10 @@ MtMoon_Square_EventScript_WishesCameTrue_Text_1:
 
 MtMoon_Square_EventScript_WishesCameTrue_Text_2:
 # 226 "data/maps/MtMoon_Square/scripts.pory"
-	.string "JIRACHI wants to go with you!$"
+	.string "You've granted three wishes!\p"
+	.string "Now JIRACHI, the WISHMAKER, has a\n"
+	.string "wish of its own…\p"
+	.string "It wishes to join you!$"
 
 MtMoon_Square_EventScript_ClefairyLeft_Text_0:
 # 290 "data/maps/MtMoon_Square/scripts.pory"

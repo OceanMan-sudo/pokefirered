@@ -25,10 +25,10 @@ script PokemonTower_2F_EventScript_Clive {
         specialvar(VAR_0x8009, PartyHasSpecies)
     }
     if (var(VAR_0x8009) == FALSE || !flag(FLAG_TEMP_6)) { # with DROWZEE along, not the whole story again if he just told it
-        msgbox(format("CLIVE: Oh, hello. I'm just visiting my GROWLITHE.\pHe was my best friend. He never hurt anyone.\pHe's been gone for a few months now. Some mornings I still go to fill his bowl…\pI suppose one day I'll get used to life without him. But that frightens me, too.\pWhat if all those years together end up feeling like some lovely holiday I once took?\pSomething that hardly feels real anymore?\pAnd yet, there are days when the thought of him is almost too much to bear.\pEven the happiest memories hurt now…\pI know it sounds awful, but sometimes I wish I could forget him altogether.\pJust so I wouldn't have to feel this way anymore…", 200))
+        msgbox(format("CLIVE: Oh, hello. I'm just visiting my GROWLITHE.\pHe was my best friend. He never hurt anyone.\pHe's been gone for a few months now. Some mornings I still go to fill his bowl…\pI suppose one day I'll get used to life without him. But that frightens me, too.\pWhat if all those years together end up feeling like some nice vacation I once took?\pSomething that hardly feels real anymore?\pAnd yet, there are days when the thought of him is almost too much to bear.\pEven the happiest memories hurt now…\pI know it sounds awful, but sometimes I wish I could forget him altogether.\pJust so I wouldn't have to feel this way anymore…", 200))
         if (var(VAR_JIRACHI_QUEST) >= 2) {
             setflag(FLAG_TEMP_6)
-            msgbox(format("I've heard DROWZEE can eat memories the way it eats dreams.\pI've thought about that more than I'd like to admit.", 200))
+            msgbox(format("I've heard DROWZEE can eat memories the way it eats dreams.\pI've thought about that more than I'd like to admit…", 200))
         }
     }
     if (var(VAR_0x8009) == TRUE) {
@@ -127,7 +127,7 @@ script PokemonTower_2F_EventScript_CliveScene {
     closemessage
     delay(20)
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("CLIVE: I'm sorry. I really thought that was what I wanted.\pBut I only miss him this much because I loved him.\pI don't suppose I can give up one and keep the other.\pAnd how lucky I was to have had a friend I could love that much.\pIt's going to hurt for a while yet. But I think that's all right.", 200))
+    msgbox(format("CLIVE: I'm sorry. I really thought that was what I wanted.\pBut I wouldn't miss him this much if he hadn't meant so much to me.\pI don't suppose I can part with the grief without losing something precious, too.\pAnd how lucky I was to have had a friend I could care for that much.\pIt's going to hurt for a while. But I think that's all right.", 200))
     closemessage
     applymovement(LOCALID_CLIVE, Common_Movement_FacePlayer)
     waitmovement(0)
