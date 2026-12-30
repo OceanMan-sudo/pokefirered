@@ -469,8 +469,8 @@ CeladonPark_EventScript_TrainerTips_Text_0:
 # 159 "data/maps/CeladonPark/scripts.pory"
 	.string "TRAINER TIPS\p"
 	.string "The grass north of the pond grows\n"
-	.string "taller than a person. Listen for a\l"
-	.string "rustle!$"
+	.string "taller than a person. Don't get\l"
+	.string "lost in it!$"
 
 CeladonPark_EventScript_BerryHouseSign_Text_0:
 # 164 "data/maps/CeladonPark/scripts.pory"

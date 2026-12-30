@@ -4,6 +4,7 @@
 // lights need no palette of their own. Other weather uses those numbers or the blending: no lights then.
 
 #include "global.h"
+#include "battle_transition.h"
 #include "day_night.h"
 #include "quest_log.h"
 #include "gflib.h"
@@ -80,6 +81,7 @@ static EWRAM_DATA s16 sLastX = 0;
 static EWRAM_DATA s16 sLastY = 0;
 static EWRAM_DATA u8 sLampLevel = 0;  // 0: no lights
 static EWRAM_DATA u8 sColorLevel = 0; // the level the colours were made for
+static EWRAM_DATA bool8 sOffForBattle = FALSE;
 
 static bool32 IsLightWeather(void)
 {
@@ -121,10 +123,27 @@ static void AddLight(s16 mapX, s16 mapY, const struct Lamp *lamp)
             return;
     }
 
-    // The lowest place among the sprites: people walk in front of the light
-    i = CreateSpriteAtEnd(&sLampLight_Template, mapX, mapY, 0xFF);
+    // The lowest place among the sprites but for lit grass effects: people walk in front of the light
+    i = CreateSpriteAtEnd(&sLampLight_Template, mapX, mapY, LAMP_LIGHT_SUBPRIORITY);
     if (i != MAX_SPRITES)
         gSprites[i].coordOffsetEnabled = TRUE;
+}
+
+// Whether a grass effect (16x16) is in reach of a light. Such effects are drawn under the light, where the lit ground shows
+// instead of them: drawn over it they were dark squares in the light (owner, 30 December 2026).
+bool32 LampLights_IsGrassLit(const struct Sprite *grass)
+{
+    u32 i;
+
+    if (sLampLevel == 0)
+        return FALSE;
+    for (i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && gSprites[i].callback == SpriteCB_LampLight
+         && abs(gSprites[i].x - grass->x) < 40 && abs(gSprites[i].y - grass->y) < 40)
+            return TRUE;
+    }
+    return FALSE;
 }
 
 // Looks for lamps in a part of the map around the player: x and y count from the top left of what can be in view
@@ -209,10 +228,14 @@ static void SetLightColors(void)
     sColorLevel = sLampLevel;
     for (i = 0; i < NUM_COLORS; i++)
         gPlttBufferUnfaded[palette * 16 + FIRST_COLOR + i] = GetLightColor(i);
+    gPlttBufferUnfaded[palette * 16] = RGB_BLACK; // never drawn; shows what a fade adds (GetFadedLight)
     if (DayNight_IsRecapEnding() && gQuestLogState == 0)
         return; // the recap is bringing the colours back by itself
     if (!gPaletteFade.active && gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN)
+    {
         CpuCopy16(&gPlttBufferUnfaded[palette * 16 + FIRST_COLOR], &gPlttBufferFaded[palette * 16 + FIRST_COLOR], NUM_COLORS * 2);
+        gPlttBufferFaded[palette * 16] = RGB_BLACK;
+    }
 }
 
 // level: 0 (day) to 16. Every frame of the overworld, before the night tint is put on.
@@ -234,6 +257,7 @@ void LampLights_Update(u32 level)
             // Give the weather its colours and blending back
             sLampLevel = 0;
             sColorLevel = 0;
+            gPlttBufferUnfaded[(16 + gWeatherPtr->weatherPicSpritePalIndex) * 16] = gDefaultWeatherSpritePalette[0];
             CpuCopy16(&gDefaultWeatherSpritePalette[FIRST_COLOR], &gPlttBufferUnfaded[(16 + gWeatherPtr->weatherPicSpritePalIndex) * 16 + FIRST_COLOR], NUM_COLORS * 2);
             if (IsLightWeather())
                 Weather_SetBlendCoeffs(16, 0);
@@ -265,21 +289,44 @@ void LampLights_Update(u32 level)
     }
 }
 
+// A light is added to what is under it, so in a fade to any colour it must only get weaker. Without this the grey flash
+// before a battle made every light a bright white circle (owner, 30 December 2026).
+// fade: what the fade has made of black, which is just what it adds to every colour
+static u32 GetFadedLight(u32 color, u32 fade)
+{
+    s32 r = (color & 31) - (fade & 31);
+    s32 g = ((color >> 5) & 31) - ((fade >> 5) & 31);
+    s32 b = ((color >> 10) & 31) - ((fade >> 10) & 31);
+
+    return RGB2(max(r, 0), max(g, 0), max(b, 0));
+}
+
 // The light's own colours are not tinted
 void LampLights_KeepColors(void)
 {
     u32 offset = (16 + gWeatherPtr->weatherPicSpritePalIndex) * 16 + FIRST_COLOR;
+    u16 *dest = (u16 *)gPaletteDecompressionBuffer + offset;
+    u32 fade = gPlttBufferFaded[offset - FIRST_COLOR];
+    u32 j;
 
     if (sLampLevel == 0)
         return;
-    CpuCopy16(&gPlttBufferFaded[offset], (u16 *)gPaletteDecompressionBuffer + offset, NUM_COLORS * 2);
+
+    // The lights go out in the flash before a battle: they don't move with the ground when the screen is cut up after it
+    if (!IsBattleTransitionRunning())
+        sOffForBattle = FALSE;
+    else if (GetFadedLight(gPlttBufferFaded[offset + NUM_COLORS - 1], fade) == RGB_BLACK)
+        sOffForBattle = TRUE;
+
+    for (j = 0; j < NUM_COLORS; j++)
+        dest[j] = sOffForBattle ? RGB_BLACK : GetFadedLight(gPlttBufferFaded[offset + j], fade);
 
     // CELADON PARK's lamps are drawn above people, so that you can walk behind them, and so above the light as well:
     // here the light goes straight into their colours. It takes part in fades, as it comes from the light's own colour.
     // The foot of a lamp is under the light, so it has the same colours in palette 12, or it would be lit twice
     if (gMapHeader.mapLayout->secondaryTileset == &gTileset_CeladonPark)
     {
-        u32 light = gPlttBufferFaded[offset + NUM_COLORS - 1];
+        u32 light = dest[NUM_COLORS - 1];
         u32 i;
 
         for (i = 0; i < ARRAY_COUNT(sParkLampColors); i++)

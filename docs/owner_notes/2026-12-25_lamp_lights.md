@@ -26,3 +26,8 @@
 ## Problems met
 - Searching the whole view for lamps at every step slowed the bike by a quarter: now only the row or column coming into view is searched.
 - Sprite heights wrap at 256, so lamps far above the screen drew again at its bottom: lights outside the view are now hidden.
+
+## Fixes of 30 December
+- **Fades:** a light is added to the ground, so in a fade it may only get weaker. `GetFadedLight` takes off what the fade adds, read from the palette's never-drawn colour 0, which `SetLightColors` keeps black. In the flash before a battle the lights go out and stay out (`sOffForBattle`): they would not move with the ground when the screen is cut up.
+- **Grass effects in reach of a light** (`LampLights_IsGrassLit`) are drawn under it, so the lit ground shows instead. They can't cover people there, so in long grass a person's lower half isn't drawn (`HideObjectEventInLitGrass`, subsprite table 6 of the 16x32 and 32x32 sprites). In short grass by a lamp the feet stay visible.
+- **One-frame blink of CELADON PARK's lamps:** the screen could take the night colours half finished; `DayNight_ApplyTint` now marks them `FIELD_TINT_STALE` while it works.

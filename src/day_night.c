@@ -553,6 +553,7 @@ void DayNight_ApplyTint(void)
     u16 *dest = (u16 *)gPaletteDecompressionBuffer;
     u32 i, r, g, b, strength;
 
+    gFieldTintState = FIELD_TINT_STALE; // while the copy is half done: one frame showed a lamp without its light (30 December 2026)
     if (IsPlayerInThePast())
     {
         ApplySepia();

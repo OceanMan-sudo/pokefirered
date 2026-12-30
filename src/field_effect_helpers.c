@@ -1,4 +1,5 @@
 #include "global.h"
+#include "lamp_light.h"
 #include "gflib.h"
 #include "event_object_movement.h"
 #include "field_camera.h"
@@ -327,6 +328,8 @@ void UpdateTallGrassFieldEffect(struct Sprite *sprite)
 
         UpdateObjectEventSpriteInvisibility(sprite, FALSE);
         UpdateGrassFieldEffectSubpriority(sprite, sprite->data[0], metatileBehavior);
+        if (LampLights_IsGrassLit(sprite))
+            sprite->subpriority = LIT_GRASS_SUBPRIORITY;
     }
 }
 
@@ -430,6 +433,13 @@ void UpdateLongGrassFieldEffect(struct Sprite *sprite)
         }
         UpdateObjectEventSpriteInvisibility(sprite, FALSE);
         UpdateGrassFieldEffectSubpriority(sprite, sprite->data[0], 0);
+        if (LampLights_IsGrassLit(sprite))
+        {
+            // Under the light it can't cover anybody, so whoever is in it is drawn without the lower half
+            sprite->subpriority = LIT_GRASS_SUBPRIORITY;
+            if (!sprite->data[7])
+                HideObjectEventInLitGrass(objectEvent, sprite);
+        }
     }
 }
 

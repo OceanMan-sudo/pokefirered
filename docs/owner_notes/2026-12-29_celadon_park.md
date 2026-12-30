@@ -63,9 +63,17 @@ Built and played in an emulator; **waiting for the owner's test.**
 - **Rose cottage:** worked on with the gym leader rematches (owner).
 - **Room for more people:** 15 objects of 64 on the map, never more than 8 near the player at once (the game's limit is 15 besides the player). A sprite with its own palette would clash with PLUSLE and MINUN near the fountain.
 
+## Last fixes (30 December)
+Owner: once these are in, **CELADON PARK is good and the gym leader rematches are next.** Checked in an emulator; he has not seen them yet.
+- **White circles before a battle:** the grey flash turned each light into a bright circle, on Cycling Road and MT. MOON SQUARE too. The lights now go out in the flash ([lamp notes](2026-12-25_lamp_lights.md#fixes-of-30-december)).
+- **Long grass by a lamp:** the rustling square was drawn over the light and stayed dark. Now the lit grass shows.
+- **Light brown specks on both cottage doors at night:** the door posts shared two colours with the lamps; they use palette 12 now.
+- **TRAINER TIPS sign (14, 4):** opens by walking up to it, like other signs (its tile had no sign behaviour). Last line: "Don't get lost in it!"
+- **Gatehouse OLD MAN:** the owner's new line.
+
 ## Still open
 1. ~~Wild POKeMON and people~~: in (above).
-2. **Trainers, a few more items,** if he wants them, and his review of the draft texts (attendant, old man, signs, BEAUTY).
+2. **Trainers, a few more items,** if he wants them, and his review of the draft texts (attendant, the other signs, BEAUTY).
 3. **Gym leader rematches** in one cottage. TORY no longer needs the other one, so its use is open.
 4. **Idea: a bug-catching contest,** as in the National Park: **built and approved 30 December** ([notes](2026-12-30_bug_contest.md)).
 5. Heart & Soul's `mus_hg_national_park.mid` (offered earlier, not answered; Celadon's song plays now).

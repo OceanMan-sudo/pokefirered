@@ -156,7 +156,7 @@ script CeladonPark_EventScript_GrassSign {
 }
 
 script CeladonPark_EventScript_TrainerTips {
-    msgbox(format("TRAINER TIPS\pThe grass north of the pond grows taller than a person. Listen for a rustle!", 200), MSGBOX_SIGN)
+    msgbox(format("TRAINER TIPS\pThe grass north of the pond grows taller than a person. Don't get lost in it!", 200), MSGBOX_SIGN)
     end
 }
 

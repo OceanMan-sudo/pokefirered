@@ -180,6 +180,7 @@ const struct SubspriteTable gObjectEventSpriteOamTables_16x32[] = {
     {3, gObjectEventSpriteOamTable_16x32_2},
     {2, gObjectEventSpriteOamTable_16x32_3},
     {2, gObjectEventSpriteOamTable_16x32_4},
+    {1, gObjectEventSpriteOamTable_16x32_3}, // SUBSPRITE_TABLE_UPPER_HALF
 };
 
 const struct Subsprite gObjectEventSpriteOamTable_32x32_0[] = {
@@ -276,6 +277,7 @@ const struct SubspriteTable gObjectEventSpriteOamTables_32x32[] = {
     {3, gObjectEventSpriteOamTable_32x32_2},
     {2, gObjectEventSpriteOamTable_32x32_3},
     {2, gObjectEventSpriteOamTable_32x32_4},
+    {1, gObjectEventSpriteOamTable_32x32_3}, // SUBSPRITE_TABLE_UPPER_HALF
 };
 
 const struct Subsprite gObjectEventSpriteOamTable_48x48[] = {

@@ -1084,9 +1084,9 @@ CeladonPark_Gatehouse_EventScript_AfterContest_Text_4:
 
 CeladonPark_Gatehouse_EventScript_OldMan_Text_0:
 # 338 "data/maps/CeladonPark_Gatehouse/scripts.pory"
-	.string "I walk around the pond every single\n"
-	.string "day. Then I sit down here for\l"
-	.string "twice as long.$"
+	.string "I walk a few laps around the\n"
+	.string "fountain every day. Gotta keep\l"
+	.string "these old legs moving!$"
 
 CeladonPark_Gatehouse_EventScript_BugCatcher_Text_0:
 # 346 "data/maps/CeladonPark_Gatehouse/scripts.pory"

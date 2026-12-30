@@ -8606,6 +8606,24 @@ static void UpdateObjectEventElevationAndPriority(struct ObjectEvent *objEvent, 
     sprite->oam.priority = sElevationToPriority[objEvent->previousElevation];
 }
 
+#define SUBSPRITE_TABLE_UPPER_HALF 6 // only the 16x32 and 32x32 tables have it
+
+// Called every frame for the long grass that objEvent is in, going into or leaving, if a lamp lights it (src/lamp_light.c)
+void HideObjectEventInLitGrass(struct ObjectEvent *objEvent, const struct Sprite *grass)
+{
+    struct Sprite *sprite = &gSprites[objEvent->spriteId];
+
+    if (sprite->subspriteTables != gObjectEventSpriteOamTables_16x32 && sprite->subspriteTables != gObjectEventSpriteOamTables_32x32)
+        return;
+
+    if (MetatileBehavior_IsLongGrass(objEvent->currentMetatileBehavior) && MetatileBehavior_IsLongGrass(objEvent->previousMetatileBehavior))
+        sprite->subspriteTableNum = SUBSPRITE_TABLE_UPPER_HALF;
+    else if (abs(sprite->x - grass->x) + abs(sprite->y + 8 - grass->y) < 8) // more in it than out of it
+        sprite->subspriteTableNum = SUBSPRITE_TABLE_UPPER_HALF;
+    else if (sprite->subspriteTableNum == SUBSPRITE_TABLE_UPPER_HALF)
+        sprite->subspriteTableNum = sElevationToSubspriteTableNum[objEvent->previousElevation];
+}
+
 static void InitObjectPriorityByElevation(struct Sprite *sprite, u8 elevation)
 {
     sprite->subspriteTableNum = sElevationToSubspriteTableNum[elevation];

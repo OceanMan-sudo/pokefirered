@@ -335,7 +335,7 @@ script CeladonPark_Gatehouse_EventScript_AfterContest {
 script CeladonPark_Gatehouse_EventScript_OldMan {
     lock
     faceplayer
-    msgbox(format("I walk around the pond every single day. Then I sit down here for twice as long.", 200))
+    msgbox(format("I walk a few laps around the fountain every day. Gotta keep these old legs moving!", 200))
     release
     end
 }

@@ -641,6 +641,11 @@ bool8 IsBattleTransitionDone(void)
     }
 }
 
+bool32 IsBattleTransitionRunning(void)
+{
+    return FuncIsActiveTask(Task_BattleTransition);
+}
+
 static void LaunchBattleTransitionTask(u8 transitionId)
 {
     u8 taskId = CreateTask(Task_BattleTransition, 2);
