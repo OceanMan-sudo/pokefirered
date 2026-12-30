@@ -16,7 +16,8 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x205 | `FLAG_HIDE_SERENE_WOODS_WATER_STONE` (was `FLAG_0x205`) | SERENE WOODS item ball (29 December) |
 | 0x206 | `FLAG_HIDE_CRYSTALMERE_MYSTIC_WATER` (was `FLAG_0x206`) | CRYSTALMERE item ball (29 December) |
 | 0x208, 0x209, 0x20A | `FLAG_JIRACHI_WISH_LEFT`, `_RIGHT`, `_BOTTOM` (were `FLAG_0x208` to `FLAG_0x20A`) | That CLEFAIRY's wish at MT. MOON SQUARE came true (29 December; LEFT is set by MOLLY's quest, the others so far only by the debug menu) |
-| 0x20B | `FLAG_JIRACHI_TOLD_WISH_LEFT` (was `FLAG_0x20B`) | The left CLEFAIRY has played its chime for the finished wish (29 December). Next free: 0x20C |
+| 0x20B | `FLAG_JIRACHI_TOLD_WISH_LEFT` (was `FLAG_0x20B`) | The left CLEFAIRY has played its chime for the finished wish (29 December). |
+| 0x20C, 0x20D | `FLAG_HIDE_CELADON_PARK_NET_BALL`, `FLAG_HIDE_CELADON_PARK_MIRACLE_SEED` (were `FLAG_0x20C`, `FLAG_0x20D`) | CELADON PARK item balls (29 December). Next free: 0x20E |
 | 0x207 | `FLAG_HIDE_VERMILION_SEAPATH_CHERI_BERRY` (was `FLAG_0x207`) | VERMILION SEAPATH item ball (29 December) |
 | 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x208 to 0x22F are free too |
 | 0x201 | `FLAG_HIDE_CINNABAR_VOLCANO_CHARCOAL` (was `FLAG_0x201`) | CINNABAR VOLCANO, second room's item ball (29 December) |

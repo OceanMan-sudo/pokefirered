@@ -49,7 +49,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | LIGHT BALL | Pewter City Museum 2F (given or found (script)) |
 | SOFT SAND | Celadon City Game Corner Prize Room (Game Corner prize); Digletts Cave B1F (item ball) |
 | HARD STONE | Celadon City Game Corner Prize Room (Game Corner prize); Rock Tunnel B1F (item ball) |
-| MIRACLE SEED | Celadon City Game Corner Prize Room (Game Corner prize); Pewter City (given or found (script)) |
+| MIRACLE SEED | Celadon City Game Corner Prize Room (Game Corner prize); Celadon Park (item ball); Pewter City (given or found (script)) |
 | BLACKGLASSES | Celadon City Game Corner Prize Room (Game Corner prize); Rocket Hideout B3F (item ball) |
 | BLACK BELT | Celadon City Game Corner Prize Room (Game Corner prize); Saffron City Dojo (held by a gift POKéMON) |
 | MAGNET | Celadon City Game Corner Prize Room (Game Corner prize); Thunder Cavern (item ball) |

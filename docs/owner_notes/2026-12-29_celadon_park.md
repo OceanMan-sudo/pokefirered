@@ -27,8 +27,17 @@
 ## Checked in an emulator
 City to park and back through both halves of each door, Route 7 and Route 16 borders, POKeMON CENTER exit, all signs, the BEAUTY's menu, day and night. Not checked: FLY itself, the credits scene.
 
-## Houses later ([spots](2026-12-29_celadon_park_house_spots.png))
-Possible: the tileset has room, and FireRed's shared house graphics cost nothing. Claude's suggestion: one each side of the path from the entrance, where there are only trees and fences now. The quiet lawn is a third option.
+## Items (owner, 29 December)
+He placed two item balls in Porymap: NET BALL at (3, 43), west, and MIRACLE SEED at (39, 29), east. Both picked up in an emulator.
+
+## Houses: waiting for the owner's choice ([four options](2026-12-29_celadon_park_house_options.png))
+He wants something nicer than the blue-roofed house, as with Cinnabar's, **before anything else goes in**. Two houses, one for the gym leader rematches (which one is open). All are FireRed's own buildings, recoloured, one each side of the path (left at x 10-14, right at x 27-31, bottom row y 40):
+- **A Garden cottages:** the Route 5 card shop's building twice, green and rose. Fits with the most room to spare.
+- **B Storybook houses:** Route 5 Day Care's building twice, blue and rose.
+- **C Clubhouse and lodge:** Sevii house in teal, VERMILION FAN CLUB building in blue (same building as Cinnabar's Battle House). The tightest fit: three near-identical colours must be merged.
+- **D One of each:** green cottage and rose storybook house. Exactly fills the third palette.
+
+Limits: 274 free tiles, palettes 10 to 12. The arcs in front of the houses (row 41) and some trees go; the benches, lamps and hidden path stay. Each needs its door animation (`src/field_door.c`) and lit windows (`dev_scripts/day_night/build.py`). Mockup: `dev_scripts/celadon_park/house_mockup/opt.py`.
 
 ## Still open
 Wild POKeMON, trainers, items, people; Heart & Soul's `mus_hg_national_park.mid` (offered, not answered).

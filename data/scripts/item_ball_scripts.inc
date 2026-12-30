@@ -732,3 +732,11 @@ Crystalmere_EventScript_ItemMysticWater::
 VermilionSeapath_EventScript_ItemCheriBerry::
 	finditem ITEM_CHERI_BERRY
 	end
+
+CeladonPark_EventScript_ItemNetBall::
+	finditem ITEM_NET_BALL
+	end
+
+CeladonPark_EventScript_ItemMiracleSeed::
+	finditem ITEM_MIRACLE_SEED
+	end

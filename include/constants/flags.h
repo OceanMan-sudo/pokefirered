@@ -543,8 +543,8 @@
 #define FLAG_JIRACHI_WISH_RIGHT 0x209 // was FLAG_0x209: the wish of the right CLEFAIRY at MT. MOON SQUARE came true (29 December 2026)
 #define FLAG_JIRACHI_WISH_BOTTOM 0x20A // was FLAG_0x20A: the wish of the bottom CLEFAIRY at MT. MOON SQUARE came true (29 December 2026)
 #define FLAG_JIRACHI_TOLD_WISH_LEFT 0x20B // was FLAG_0x20B: the left CLEFAIRY has played its chime for the finished wish (29 December 2026)
-#define FLAG_0x20C               0x20C
-#define FLAG_0x20D               0x20D
+#define FLAG_HIDE_CELADON_PARK_NET_BALL 0x20C // was FLAG_0x20C: CELADON PARK item ball (29 December 2026)
+#define FLAG_HIDE_CELADON_PARK_MIRACLE_SEED 0x20D // was FLAG_0x20D: CELADON PARK item ball (29 December 2026)
 #define FLAG_0x20E               0x20E
 #define FLAG_0x20F               0x20F
 #define FLAG_0x210               0x210
