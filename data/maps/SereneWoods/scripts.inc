@@ -154,7 +154,7 @@ SereneWoods_EventScript_Shrine::
 	compare VAR_CELEBI_QUEST, 1
 	goto_if_eq SereneWoods_EventScript_Shrine_2
 SereneWoods_EventScript_Shrine_1:
-# 91 "data/maps/SereneWoods/scripts.pory"
+# 100 "data/maps/SereneWoods/scripts.pory"
 	msgbox SereneWoods_EventScript_Shrine_Text_0, MSGBOX_SIGN
 	end
 
@@ -170,19 +170,23 @@ SereneWoods_EventScript_Shrine_4:
 # 81 "data/maps/SereneWoods/scripts.pory"
 	getplayerxy VAR_0x8004, VAR_0x8005
 # 82 "data/maps/SereneWoods/scripts.pory"
-	switch VAR_0x8004
-# 83 "data/maps/SereneWoods/scripts.pory"
-	case 35, SereneWoods_EventScript_Shrine_9
-# 84 "data/maps/SereneWoods/scripts.pory"
-	case 36, SereneWoods_EventScript_Shrine_10
-# 85 "data/maps/SereneWoods/scripts.pory"
-	case 38, SereneWoods_EventScript_Shrine_11
-# 86 "data/maps/SereneWoods/scripts.pory"
-	case 39, SereneWoods_EventScript_Shrine_12
+	compare VAR_0x8005, 22
+	goto_if_eq SereneWoods_EventScript_Shrine_8
 SereneWoods_EventScript_Shrine_7:
-# 88 "data/maps/SereneWoods/scripts.pory"
+# 91 "data/maps/SereneWoods/scripts.pory"
+	switch VAR_0x8004
+# 92 "data/maps/SereneWoods/scripts.pory"
+	case 35, SereneWoods_EventScript_Shrine_12
+# 93 "data/maps/SereneWoods/scripts.pory"
+	case 36, SereneWoods_EventScript_Shrine_13
+# 94 "data/maps/SereneWoods/scripts.pory"
+	case 38, SereneWoods_EventScript_Shrine_14
+# 95 "data/maps/SereneWoods/scripts.pory"
+	case 39, SereneWoods_EventScript_Shrine_15
+SereneWoods_EventScript_Shrine_10:
+# 97 "data/maps/SereneWoods/scripts.pory"
 	waitmovement 0
-# 89 "data/maps/SereneWoods/scripts.pory"
+# 98 "data/maps/SereneWoods/scripts.pory"
 	goto SereneWoods_EventScript_CelebiEvent
 	goto SereneWoods_EventScript_Shrine_1
 
@@ -191,359 +195,444 @@ SereneWoods_EventScript_Shrine_5:
 	goto SereneWoods_EventScript_CelebiNotReady
 	goto SereneWoods_EventScript_Shrine_4
 
-SereneWoods_EventScript_Shrine_9:
+SereneWoods_EventScript_Shrine_8:
 # 83 "data/maps/SereneWoods/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_FromLeftSide
-	goto SereneWoods_EventScript_Shrine_7
-
-SereneWoods_EventScript_Shrine_10:
+	switch VAR_0x8004
 # 84 "data/maps/SereneWoods/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_OneRight
-	goto SereneWoods_EventScript_Shrine_7
-
-SereneWoods_EventScript_Shrine_11:
+	case 36, SereneWoods_EventScript_Shrine_18
 # 85 "data/maps/SereneWoods/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_OneLeft
+	case 37, SereneWoods_EventScript_Shrine_19
+# 86 "data/maps/SereneWoods/scripts.pory"
+	case 38, SereneWoods_EventScript_Shrine_20
+SereneWoods_EventScript_Shrine_16:
+# 88 "data/maps/SereneWoods/scripts.pory"
+	waitmovement 0
+# 89 "data/maps/SereneWoods/scripts.pory"
+	goto SereneWoods_EventScript_CelebiEvent
 	goto SereneWoods_EventScript_Shrine_7
 
 SereneWoods_EventScript_Shrine_12:
-# 86 "data/maps/SereneWoods/scripts.pory"
+# 92 "data/maps/SereneWoods/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_FromLeftSide
+	goto SereneWoods_EventScript_Shrine_10
+
+SereneWoods_EventScript_Shrine_13:
+# 93 "data/maps/SereneWoods/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_OneRight
+	goto SereneWoods_EventScript_Shrine_10
+
+SereneWoods_EventScript_Shrine_14:
+# 94 "data/maps/SereneWoods/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_OneLeft
+	goto SereneWoods_EventScript_Shrine_10
+
+SereneWoods_EventScript_Shrine_15:
+# 95 "data/maps/SereneWoods/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_FromRightSide
-	goto SereneWoods_EventScript_Shrine_7
+	goto SereneWoods_EventScript_Shrine_10
+
+SereneWoods_EventScript_Shrine_18:
+# 84 "data/maps/SereneWoods/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_RoundFrom36
+	goto SereneWoods_EventScript_Shrine_16
+
+SereneWoods_EventScript_Shrine_19:
+# 85 "data/maps/SereneWoods/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_RoundFrom37
+	goto SereneWoods_EventScript_Shrine_16
+
+SereneWoods_EventScript_Shrine_20:
+# 86 "data/maps/SereneWoods/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_RoundFrom38
+	goto SereneWoods_EventScript_Shrine_16
 
 
 SereneWoods_EventScript_CelebiTrigger::
-# 97 "data/maps/SereneWoods/scripts.pory"
+# 106 "data/maps/SereneWoods/scripts.pory"
 	lockall
-# 98 "data/maps/SereneWoods/scripts.pory"
+# 107 "data/maps/SereneWoods/scripts.pory"
 	specialvar VAR_RESULT, GetCelebiEventBlocker
-# 99 "data/maps/SereneWoods/scripts.pory"
+# 108 "data/maps/SereneWoods/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_ne SereneWoods_EventScript_CelebiTrigger_2
 SereneWoods_EventScript_CelebiTrigger_1:
-# 106 "data/maps/SereneWoods/scripts.pory"
+# 115 "data/maps/SereneWoods/scripts.pory"
 	getplayerxy VAR_0x8004, VAR_0x8005
-# 107 "data/maps/SereneWoods/scripts.pory"
+# 116 "data/maps/SereneWoods/scripts.pory"
 	switch VAR_0x8004
-# 108 "data/maps/SereneWoods/scripts.pory"
+# 117 "data/maps/SereneWoods/scripts.pory"
 	case 36, SereneWoods_EventScript_CelebiTrigger_6
-# 109 "data/maps/SereneWoods/scripts.pory"
+# 118 "data/maps/SereneWoods/scripts.pory"
 	case 37, SereneWoods_EventScript_CelebiTrigger_7
-# 110 "data/maps/SereneWoods/scripts.pory"
+# 119 "data/maps/SereneWoods/scripts.pory"
 	case 38, SereneWoods_EventScript_CelebiTrigger_8
 SereneWoods_EventScript_CelebiTrigger_4:
-# 112 "data/maps/SereneWoods/scripts.pory"
+# 121 "data/maps/SereneWoods/scripts.pory"
 	waitmovement 0
-# 113 "data/maps/SereneWoods/scripts.pory"
+# 122 "data/maps/SereneWoods/scripts.pory"
 	goto SereneWoods_EventScript_CelebiEvent
 	return
 
 SereneWoods_EventScript_CelebiTrigger_2:
-# 100 "data/maps/SereneWoods/scripts.pory"
+# 109 "data/maps/SereneWoods/scripts.pory"
 	goto_if_set FLAG_TEMP_4, SereneWoods_EventScript_CelebiTrigger_10
-# 104 "data/maps/SereneWoods/scripts.pory"
+# 113 "data/maps/SereneWoods/scripts.pory"
 	goto SereneWoods_EventScript_CelebiNotReady
 	goto SereneWoods_EventScript_CelebiTrigger_1
 
 SereneWoods_EventScript_CelebiTrigger_6:
-# 108 "data/maps/SereneWoods/scripts.pory"
+# 117 "data/maps/SereneWoods/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_ToShrineFromLeft
 	goto SereneWoods_EventScript_CelebiTrigger_4
 
 SereneWoods_EventScript_CelebiTrigger_7:
-# 109 "data/maps/SereneWoods/scripts.pory"
+# 118 "data/maps/SereneWoods/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_ToShrine
 	goto SereneWoods_EventScript_CelebiTrigger_4
 
 SereneWoods_EventScript_CelebiTrigger_8:
-# 110 "data/maps/SereneWoods/scripts.pory"
+# 119 "data/maps/SereneWoods/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_ToShrineFromRight
 	goto SereneWoods_EventScript_CelebiTrigger_4
 
 SereneWoods_EventScript_CelebiTrigger_10:
-# 101 "data/maps/SereneWoods/scripts.pory"
+# 110 "data/maps/SereneWoods/scripts.pory"
 	releaseall
 	end
 
 
 SereneWoods_EventScript_CelebiNotReady::
-# 117 "data/maps/SereneWoods/scripts.pory"
+# 126 "data/maps/SereneWoods/scripts.pory"
 	setflag FLAG_TEMP_4
-# 118 "data/maps/SereneWoods/scripts.pory"
+# 127 "data/maps/SereneWoods/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq SereneWoods_EventScript_CelebiNotReady_2
-# 121 "data/maps/SereneWoods/scripts.pory"
+# 130 "data/maps/SereneWoods/scripts.pory"
 	msgbox SereneWoods_EventScript_CelebiNotReady_Text_1
 SereneWoods_EventScript_CelebiNotReady_1:
-# 123 "data/maps/SereneWoods/scripts.pory"
+# 132 "data/maps/SereneWoods/scripts.pory"
 	closemessage
-# 124 "data/maps/SereneWoods/scripts.pory"
+# 133 "data/maps/SereneWoods/scripts.pory"
 	releaseall
 	end
 
 SereneWoods_EventScript_CelebiNotReady_2:
-# 119 "data/maps/SereneWoods/scripts.pory"
+# 128 "data/maps/SereneWoods/scripts.pory"
 	msgbox SereneWoods_EventScript_CelebiNotReady_Text_0
 	goto SereneWoods_EventScript_CelebiNotReady_1
 
 
 SereneWoods_EventScript_CelebiEvent::
-# 130 "data/maps/SereneWoods/scripts.pory"
-	special QuestLog_CutRecording
-# 131 "data/maps/SereneWoods/scripts.pory"
-	msgbox SereneWoods_EventScript_CelebiEvent_Text_0
-# 132 "data/maps/SereneWoods/scripts.pory"
-	closemessage
-# 133 "data/maps/SereneWoods/scripts.pory"
-	delay 20
-# 134 "data/maps/SereneWoods/scripts.pory"
-	playse SE_BALL
-# 135 "data/maps/SereneWoods/scripts.pory"
-	removeitem ITEM_GS_BALL
-# 136 "data/maps/SereneWoods/scripts.pory"
-	msgbox SereneWoods_EventScript_CelebiEvent_Text_1
-# 137 "data/maps/SereneWoods/scripts.pory"
-	closemessage
-# 138 "data/maps/SereneWoods/scripts.pory"
-	special Overworld_FadeOutMapMusic
 # 139 "data/maps/SereneWoods/scripts.pory"
-	delay 60
+	special QuestLog_CutRecording
 # 140 "data/maps/SereneWoods/scripts.pory"
-	msgbox SereneWoods_EventScript_CelebiEvent_Text_2
+	msgbox SereneWoods_EventScript_CelebiEvent_Text_0
 # 141 "data/maps/SereneWoods/scripts.pory"
 	closemessage
 # 142 "data/maps/SereneWoods/scripts.pory"
-	delay 50
-# 143 "data/maps/SereneWoods/scripts.pory"
-	playse SE_M_MOONLIGHT
-# 144 "data/maps/SereneWoods/scripts.pory"
-	clearflag FLAG_TEMP_3
-# 145 "data/maps/SereneWoods/scripts.pory"
-	addobject 3
-# 146 "data/maps/SereneWoods/scripts.pory"
-	applymovement 3, SereneWoods_Movement_CelebiAppears
-# 147 "data/maps/SereneWoods/scripts.pory"
-	waitmovement 0
-# 148 "data/maps/SereneWoods/scripts.pory"
-	applymovement 3, SereneWoods_Movement_CelebiCircles
-# 149 "data/maps/SereneWoods/scripts.pory"
-	waitmovement 0
-# 150 "data/maps/SereneWoods/scripts.pory"
-	playmoncry SPECIES_CELEBI, CRY_MODE_ENCOUNTER
-# 151 "data/maps/SereneWoods/scripts.pory"
-	msgbox SereneWoods_EventScript_CelebiEvent_Text_3
-# 152 "data/maps/SereneWoods/scripts.pory"
-	waitmoncry
-# 153 "data/maps/SereneWoods/scripts.pory"
-	closemessage
-# 154 "data/maps/SereneWoods/scripts.pory"
-	applymovement 3, SereneWoods_Movement_CelebiTakesBall
-# 155 "data/maps/SereneWoods/scripts.pory"
-	waitmovement 0
-# 156 "data/maps/SereneWoods/scripts.pory"
-	playse SE_BALL
-# 157 "data/maps/SereneWoods/scripts.pory"
-	msgbox SereneWoods_EventScript_CelebiEvent_Text_4
-# 158 "data/maps/SereneWoods/scripts.pory"
-	closemessage
-# 159 "data/maps/SereneWoods/scripts.pory"
-	applymovement 3, SereneWoods_Movement_CelebiHopsAway
-# 160 "data/maps/SereneWoods/scripts.pory"
-	waitmovement 0
-# 161 "data/maps/SereneWoods/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterDown
-# 162 "data/maps/SereneWoods/scripts.pory"
-	waitmovement 0
-# 163 "data/maps/SereneWoods/scripts.pory"
-	playmoncry SPECIES_CELEBI, CRY_MODE_NORMAL
-# 164 "data/maps/SereneWoods/scripts.pory"
-	msgbox SereneWoods_EventScript_CelebiEvent_Text_5
-# 165 "data/maps/SereneWoods/scripts.pory"
-	waitmoncry
-# 166 "data/maps/SereneWoods/scripts.pory"
-	closemessage
-# 167 "data/maps/SereneWoods/scripts.pory"
 	delay 20
+# 143 "data/maps/SereneWoods/scripts.pory"
+	playse SE_BALL
+# 144 "data/maps/SereneWoods/scripts.pory"
+	removeitem ITEM_GS_BALL
+# 145 "data/maps/SereneWoods/scripts.pory"
+	msgbox SereneWoods_EventScript_CelebiEvent_Text_1
+# 146 "data/maps/SereneWoods/scripts.pory"
+	closemessage
+# 147 "data/maps/SereneWoods/scripts.pory"
+	special Overworld_FadeOutMapMusic
+# 148 "data/maps/SereneWoods/scripts.pory"
+	delay 60
+# 149 "data/maps/SereneWoods/scripts.pory"
+	msgbox SereneWoods_EventScript_CelebiEvent_Text_2
+# 150 "data/maps/SereneWoods/scripts.pory"
+	closemessage
+# 151 "data/maps/SereneWoods/scripts.pory"
+	delay 50
+# 152 "data/maps/SereneWoods/scripts.pory"
+	playse SE_M_MOONLIGHT
+# 153 "data/maps/SereneWoods/scripts.pory"
+	clearflag FLAG_TEMP_3
+# 154 "data/maps/SereneWoods/scripts.pory"
+	addobject 3
+# 155 "data/maps/SereneWoods/scripts.pory"
+	applymovement 3, SereneWoods_Movement_CelebiAppears
+# 156 "data/maps/SereneWoods/scripts.pory"
+	waitmovement 0
+# 157 "data/maps/SereneWoods/scripts.pory"
+	applymovement 3, SereneWoods_Movement_CelebiCircles
+# 158 "data/maps/SereneWoods/scripts.pory"
+	waitmovement 0
+# 159 "data/maps/SereneWoods/scripts.pory"
+	playmoncry SPECIES_CELEBI, CRY_MODE_ENCOUNTER
+# 160 "data/maps/SereneWoods/scripts.pory"
+	msgbox SereneWoods_EventScript_CelebiEvent_Text_3
+# 161 "data/maps/SereneWoods/scripts.pory"
+	waitmoncry
+# 162 "data/maps/SereneWoods/scripts.pory"
+	closemessage
+# 163 "data/maps/SereneWoods/scripts.pory"
+	applymovement 3, SereneWoods_Movement_CelebiTakesBall
+# 164 "data/maps/SereneWoods/scripts.pory"
+	waitmovement 0
+# 165 "data/maps/SereneWoods/scripts.pory"
+	playse SE_BALL
+# 166 "data/maps/SereneWoods/scripts.pory"
+	msgbox SereneWoods_EventScript_CelebiEvent_Text_4
+# 167 "data/maps/SereneWoods/scripts.pory"
+	closemessage
 # 168 "data/maps/SereneWoods/scripts.pory"
-	special HealPlayerParty
+	applymovement 3, SereneWoods_Movement_CelebiHopsAway
 # 169 "data/maps/SereneWoods/scripts.pory"
-	setvar VAR_CELEBI_QUEST, 2
+	waitmovement 0
 # 170 "data/maps/SereneWoods/scripts.pory"
-	playse SE_M_MORNING_SUN
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 # 171 "data/maps/SereneWoods/scripts.pory"
-	special DoCelebiTimeWarp
+	waitmovement 0
 # 172 "data/maps/SereneWoods/scripts.pory"
+	playmoncry SPECIES_CELEBI, CRY_MODE_NORMAL
+# 173 "data/maps/SereneWoods/scripts.pory"
+	msgbox SereneWoods_EventScript_CelebiEvent_Text_5
+# 174 "data/maps/SereneWoods/scripts.pory"
+	waitmoncry
+# 175 "data/maps/SereneWoods/scripts.pory"
+	closemessage
+# 176 "data/maps/SereneWoods/scripts.pory"
+	delay 20
+# 177 "data/maps/SereneWoods/scripts.pory"
+	special HealPlayerParty
+# 178 "data/maps/SereneWoods/scripts.pory"
+	setvar VAR_CELEBI_QUEST, 2
+# 179 "data/maps/SereneWoods/scripts.pory"
+	playse SE_M_MORNING_SUN
+# 180 "data/maps/SereneWoods/scripts.pory"
+	special DoCelebiTimeWarp
+# 181 "data/maps/SereneWoods/scripts.pory"
 	waitstate
 	end
 
 
-# 176 "data/maps/SereneWoods/scripts.pory"
+# 185 "data/maps/SereneWoods/scripts.pory"
 SereneWoods_Movement_ToShrineFromLeft:
-# 176 "data/maps/SereneWoods/scripts.pory"
+# 185 "data/maps/SereneWoods/scripts.pory"
 	walk_right
-# 176 "data/maps/SereneWoods/scripts.pory"
+# 185 "data/maps/SereneWoods/scripts.pory"
 	walk_up
-# 176 "data/maps/SereneWoods/scripts.pory"
+# 185 "data/maps/SereneWoods/scripts.pory"
 	walk_up
-# 176 "data/maps/SereneWoods/scripts.pory"
+# 185 "data/maps/SereneWoods/scripts.pory"
 	walk_up
 	step_end
 
-# 177 "data/maps/SereneWoods/scripts.pory"
+# 186 "data/maps/SereneWoods/scripts.pory"
 SereneWoods_Movement_ToShrine:
-# 177 "data/maps/SereneWoods/scripts.pory"
+# 186 "data/maps/SereneWoods/scripts.pory"
 	walk_up
-# 177 "data/maps/SereneWoods/scripts.pory"
+# 186 "data/maps/SereneWoods/scripts.pory"
 	walk_up
-# 177 "data/maps/SereneWoods/scripts.pory"
+# 186 "data/maps/SereneWoods/scripts.pory"
 	walk_up
 	step_end
 
-# 178 "data/maps/SereneWoods/scripts.pory"
+# 187 "data/maps/SereneWoods/scripts.pory"
 SereneWoods_Movement_ToShrineFromRight:
-# 178 "data/maps/SereneWoods/scripts.pory"
+# 187 "data/maps/SereneWoods/scripts.pory"
 	walk_left
-# 178 "data/maps/SereneWoods/scripts.pory"
+# 187 "data/maps/SereneWoods/scripts.pory"
 	walk_up
-# 178 "data/maps/SereneWoods/scripts.pory"
+# 187 "data/maps/SereneWoods/scripts.pory"
 	walk_up
-# 178 "data/maps/SereneWoods/scripts.pory"
+# 187 "data/maps/SereneWoods/scripts.pory"
 	walk_up
 	step_end
 
-# 179 "data/maps/SereneWoods/scripts.pory"
+# 188 "data/maps/SereneWoods/scripts.pory"
 SereneWoods_Movement_OneRight:
-# 179 "data/maps/SereneWoods/scripts.pory"
+# 188 "data/maps/SereneWoods/scripts.pory"
 	walk_right
-# 179 "data/maps/SereneWoods/scripts.pory"
+# 188 "data/maps/SereneWoods/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 180 "data/maps/SereneWoods/scripts.pory"
+# 189 "data/maps/SereneWoods/scripts.pory"
 SereneWoods_Movement_OneLeft:
-# 180 "data/maps/SereneWoods/scripts.pory"
+# 189 "data/maps/SereneWoods/scripts.pory"
 	walk_left
-# 180 "data/maps/SereneWoods/scripts.pory"
+# 189 "data/maps/SereneWoods/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
-# 181 "data/maps/SereneWoods/scripts.pory"
+# 190 "data/maps/SereneWoods/scripts.pory"
 SereneWoods_Movement_FromLeftSide:
-# 181 "data/maps/SereneWoods/scripts.pory"
+# 190 "data/maps/SereneWoods/scripts.pory"
 	walk_down
-# 181 "data/maps/SereneWoods/scripts.pory"
+# 190 "data/maps/SereneWoods/scripts.pory"
 	walk_right
-# 181 "data/maps/SereneWoods/scripts.pory"
+# 190 "data/maps/SereneWoods/scripts.pory"
 	walk_right
-# 181 "data/maps/SereneWoods/scripts.pory"
+# 190 "data/maps/SereneWoods/scripts.pory"
 	walk_in_place_faster_up
-	step_end
-
-# 182 "data/maps/SereneWoods/scripts.pory"
-SereneWoods_Movement_FromRightSide:
-# 182 "data/maps/SereneWoods/scripts.pory"
-	walk_down
-# 182 "data/maps/SereneWoods/scripts.pory"
-	walk_left
-# 182 "data/maps/SereneWoods/scripts.pory"
-	walk_left
-# 182 "data/maps/SereneWoods/scripts.pory"
-	walk_in_place_faster_up
-	step_end
-
-# 184 "data/maps/SereneWoods/scripts.pory"
-SereneWoods_Movement_CelebiAppears:
-# 185 "data/maps/SereneWoods/scripts.pory"
-	set_invisible
-# 185 "data/maps/SereneWoods/scripts.pory"
-	delay_4
-# 185 "data/maps/SereneWoods/scripts.pory"
-	set_visible
-# 185 "data/maps/SereneWoods/scripts.pory"
-	delay_4
-# 186 "data/maps/SereneWoods/scripts.pory"
-	set_invisible
-# 186 "data/maps/SereneWoods/scripts.pory"
-	delay_4
-# 186 "data/maps/SereneWoods/scripts.pory"
-	set_visible
-# 186 "data/maps/SereneWoods/scripts.pory"
-	delay_4
-# 187 "data/maps/SereneWoods/scripts.pory"
-	set_invisible
-# 187 "data/maps/SereneWoods/scripts.pory"
-	delay_4
-# 187 "data/maps/SereneWoods/scripts.pory"
-	set_visible
-# 187 "data/maps/SereneWoods/scripts.pory"
-	delay_16
 	step_end
 
 # 191 "data/maps/SereneWoods/scripts.pory"
-SereneWoods_Movement_CelebiCircles:
-# 192 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_up
-# 192 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_right
-# 192 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_right
-# 192 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_down
-# 192 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_down
-# 192 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_left
-# 192 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_left
-# 192 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_up
+SereneWoods_Movement_FromRightSide:
+# 191 "data/maps/SereneWoods/scripts.pory"
+	walk_down
+# 191 "data/maps/SereneWoods/scripts.pory"
+	walk_left
+# 191 "data/maps/SereneWoods/scripts.pory"
+	walk_left
+# 191 "data/maps/SereneWoods/scripts.pory"
+	walk_in_place_faster_up
+	step_end
+
 # 193 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_up
+SereneWoods_Movement_RoundFrom36:
 # 193 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_right
+	walk_right
 # 193 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_right
+	walk_right
 # 193 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_down
+	walk_right
 # 193 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_down
+	walk_down
 # 193 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_left
+	walk_down
 # 193 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_left
+	walk_left
 # 193 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_up
+	walk_left
+# 193 "data/maps/SereneWoods/scripts.pory"
+	walk_in_place_faster_up
+	step_end
+
 # 194 "data/maps/SereneWoods/scripts.pory"
-	face_right
+SereneWoods_Movement_RoundFrom37:
 # 194 "data/maps/SereneWoods/scripts.pory"
-	delay_16
+	walk_right
+# 194 "data/maps/SereneWoods/scripts.pory"
+	walk_right
+# 194 "data/maps/SereneWoods/scripts.pory"
+	walk_down
+# 194 "data/maps/SereneWoods/scripts.pory"
+	walk_down
+# 194 "data/maps/SereneWoods/scripts.pory"
+	walk_left
+# 194 "data/maps/SereneWoods/scripts.pory"
+	walk_left
+# 194 "data/maps/SereneWoods/scripts.pory"
+	walk_in_place_faster_up
+	step_end
+
+# 195 "data/maps/SereneWoods/scripts.pory"
+SereneWoods_Movement_RoundFrom38:
+# 195 "data/maps/SereneWoods/scripts.pory"
+	walk_right
+# 195 "data/maps/SereneWoods/scripts.pory"
+	walk_down
+# 195 "data/maps/SereneWoods/scripts.pory"
+	walk_down
+# 195 "data/maps/SereneWoods/scripts.pory"
+	walk_left
+# 195 "data/maps/SereneWoods/scripts.pory"
+	walk_left
+# 195 "data/maps/SereneWoods/scripts.pory"
+	walk_in_place_faster_up
 	step_end
 
 # 197 "data/maps/SereneWoods/scripts.pory"
-SereneWoods_Movement_CelebiTakesBall:
-# 197 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_up
-# 197 "data/maps/SereneWoods/scripts.pory"
-	walk_fast_right
-# 197 "data/maps/SereneWoods/scripts.pory"
-	face_down
-# 197 "data/maps/SereneWoods/scripts.pory"
-	delay_16
-	step_end
-
+SereneWoods_Movement_CelebiAppears:
+# 198 "data/maps/SereneWoods/scripts.pory"
+	set_invisible
+# 198 "data/maps/SereneWoods/scripts.pory"
+	delay_4
+# 198 "data/maps/SereneWoods/scripts.pory"
+	set_visible
+# 198 "data/maps/SereneWoods/scripts.pory"
+	delay_4
 # 199 "data/maps/SereneWoods/scripts.pory"
-SereneWoods_Movement_CelebiHopsAway:
+	set_invisible
+# 199 "data/maps/SereneWoods/scripts.pory"
+	delay_4
+# 199 "data/maps/SereneWoods/scripts.pory"
+	set_visible
+# 199 "data/maps/SereneWoods/scripts.pory"
+	delay_4
 # 200 "data/maps/SereneWoods/scripts.pory"
+	set_invisible
+# 200 "data/maps/SereneWoods/scripts.pory"
+	delay_4
+# 200 "data/maps/SereneWoods/scripts.pory"
+	set_visible
+# 200 "data/maps/SereneWoods/scripts.pory"
+	delay_16
+	step_end
+
+# 204 "data/maps/SereneWoods/scripts.pory"
+SereneWoods_Movement_CelebiCircles:
+# 205 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_up
+# 205 "data/maps/SereneWoods/scripts.pory"
 	walk_fast_right
-# 200 "data/maps/SereneWoods/scripts.pory"
-	jump_down
-# 200 "data/maps/SereneWoods/scripts.pory"
-	jump_down
-# 200 "data/maps/SereneWoods/scripts.pory"
+# 205 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_right
+# 205 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_down
+# 205 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_down
+# 205 "data/maps/SereneWoods/scripts.pory"
 	walk_fast_left
-# 200 "data/maps/SereneWoods/scripts.pory"
+# 205 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_left
+# 205 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_up
+# 206 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_up
+# 206 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_right
+# 206 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_right
+# 206 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_down
+# 206 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_down
+# 206 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_left
+# 206 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_left
+# 206 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_up
+# 207 "data/maps/SereneWoods/scripts.pory"
+	face_right
+# 207 "data/maps/SereneWoods/scripts.pory"
+	delay_16
+	step_end
+
+# 210 "data/maps/SereneWoods/scripts.pory"
+SereneWoods_Movement_CelebiTakesBall:
+# 210 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_up
+# 210 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_right
+# 210 "data/maps/SereneWoods/scripts.pory"
+	face_down
+# 210 "data/maps/SereneWoods/scripts.pory"
+	delay_16
+	step_end
+
+# 212 "data/maps/SereneWoods/scripts.pory"
+SereneWoods_Movement_CelebiHopsAway:
+# 213 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_right
+# 213 "data/maps/SereneWoods/scripts.pory"
+	jump_down
+# 213 "data/maps/SereneWoods/scripts.pory"
+	jump_down
+# 213 "data/maps/SereneWoods/scripts.pory"
+	walk_fast_left
+# 213 "data/maps/SereneWoods/scripts.pory"
 	face_up
-# 200 "data/maps/SereneWoods/scripts.pory"
+# 213 "data/maps/SereneWoods/scripts.pory"
 	delay_16
 	step_end
 
@@ -552,44 +641,44 @@ SereneWoods_EventScript_SuicuneAppears_Text_0:
 	.string "It vanished toward the lake!$"
 
 SereneWoods_EventScript_Shrine_Text_0:
-# 91 "data/maps/SereneWoods/scripts.pory"
+# 100 "data/maps/SereneWoods/scripts.pory"
 	.string "It's a small old shrine. The air is\n"
 	.string "very still around it.$"
 
 SereneWoods_EventScript_CelebiNotReady_Text_0:
-# 119 "data/maps/SereneWoods/scripts.pory"
+# 128 "data/maps/SereneWoods/scripts.pory"
 	.string "The GS BALL trembles…\p"
 	.string "But nothing happens. You may need a\n"
 	.string "POKéMON that can SURF.$"
 
 SereneWoods_EventScript_CelebiNotReady_Text_1:
-# 121 "data/maps/SereneWoods/scripts.pory"
+# 130 "data/maps/SereneWoods/scripts.pory"
 	.string "The GS BALL trembles…\p"
 	.string "But nothing happens. You may need\n"
 	.string "room for another POKéMON.$"
 
 SereneWoods_EventScript_CelebiEvent_Text_0:
-# 131 "data/maps/SereneWoods/scripts.pory"
+# 140 "data/maps/SereneWoods/scripts.pory"
 	.string "The GS BALL is trembling!\p"
 	.string "There's a hollow in the shrine, just\n"
 	.string "the right size…$"
 
 SereneWoods_EventScript_CelebiEvent_Text_1:
-# 136 "data/maps/SereneWoods/scripts.pory"
+# 145 "data/maps/SereneWoods/scripts.pory"
 	.string "{PLAYER} set the GS BALL inside.$"
 
 SereneWoods_EventScript_CelebiEvent_Text_2:
-# 140 "data/maps/SereneWoods/scripts.pory"
+# 149 "data/maps/SereneWoods/scripts.pory"
 	.string "The leaves stopped rustling.$"
 
 SereneWoods_EventScript_CelebiEvent_Text_3:
-# 151 "data/maps/SereneWoods/scripts.pory"
+# 160 "data/maps/SereneWoods/scripts.pory"
 	.string "CELEBI: Biii!$"
 
 SereneWoods_EventScript_CelebiEvent_Text_4:
-# 157 "data/maps/SereneWoods/scripts.pory"
+# 166 "data/maps/SereneWoods/scripts.pory"
 	.string "CELEBI snatched up the GS BALL!$"
 
 SereneWoods_EventScript_CelebiEvent_Text_5:
-# 164 "data/maps/SereneWoods/scripts.pory"
+# 173 "data/maps/SereneWoods/scripts.pory"
 	.string "It seems to want you to follow.$"

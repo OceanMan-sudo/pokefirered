@@ -77,16 +77,18 @@ for my in range(3):
         up=[]
         for q in range(4):
             t=tuple(bp[mx*16+q%2*8+i,my*16+q//2*8+j] for j in range(8) for i in range(8))
-            up.append(640+st.add(t)|10<<12 if any(t) else 0)
+            up.append(640+st.add(t)|(12 if my<2 else 10)<<12 if any(t) else 0)
         g=[[16,17],[8,9]][my%2][mx%2];sm+=gm[g*8:g*8+4]+up
         sa.append(0)
 open(NEW+'palettes/10.pal','w',newline='').write('JASC-PAL\r\n0100\r\n16\r\n'+''.join('%d %d %d\r\n'%c for c in SHPAL+[(0,0,0)]*(16-len(SHPAL))))
 sa=[a|0x20000000 if a>>29==0 else a for a in sa]   # every tile under the sprites: the mist can't cover the layer above them
 # but the treetop (641) goes over the player, on palette 11, which MixFogIntoTreetops (src/field_weather_effects.c) turns misty
 sa[1]=0
+# so do the shrine's two upper rows (685-690), on palette 12: the player can walk behind the roof (owner)
+for i in range(6): sa[SHRINE-640+i]=0
 for q in range(4,8):
     if sm[8+q]>>12==8: sm[8+q]=sm[8+q]&0xFFF|11<<12
-shutil.copy(NEW+'palettes/08.pal',NEW+'palettes/11.pal')
+shutil.copy(NEW+'palettes/08.pal',NEW+'palettes/11.pal');shutil.copy(NEW+'palettes/10.pal',NEW+'palettes/12.pal')
 st.save(NEW+'tiles.png');wr(NEW+'metatiles.bin','H',sm);wr(NEW+'metatile_attributes.bin','I',sa)
 
 # ---- the two maps (only with the word 'maps': the owner has edited them) ----
@@ -97,7 +99,8 @@ for n in('VIRIDIAN_FOREST','THREE_ISLAND_BERRY_FOREST','SIX_ISLAND_PATTERN_BUSH'
         for v in r: SEEN[v&1023][v&0xFC00]+=1
 def full(t):
     if t in(683,684,435,436): return t|1<<12
-    if SHRINE<=t<SHRINE+9: return t|1<<10
+    if SHRINE<=t<SHRINE+6: return t|3<<12
+    if SHRINE+6<=t<SHRINE+9: return t|1<<10
     if 656<=t<=658 or 664<=t<=666 or 672<=t<=677 or 648<=t<=650: return t|1<<10
     if t in(219,220,221): return t|1<<10
     return t|SEEN[t].most_common(1)[0][0]

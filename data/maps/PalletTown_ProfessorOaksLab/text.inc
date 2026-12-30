@@ -421,7 +421,7 @@ PalletTown_ProfessorOaksLab_Text_OakAboutGSBall::
     .string "recall how I came by it.\p"
     .string "Lately it's been trembling,\n"
     .string "especially when I'm close to\l"
-    .string "VIRIDIAN.\p"
+    .string "VIRIDIAN CITY.\p"
     .string "I wonder if there's some\n"
     .string "connection…\p"
     .string "Here, {PLAYER}. Why don't you take\n"

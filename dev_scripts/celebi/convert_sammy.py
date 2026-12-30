@@ -47,6 +47,12 @@ for n,(o,m) in enumerate(F):
 for n,(r,c) in enumerate(order):
     f=np.array(sh.crop((n*16,0,n*16+16,32))); keep=[x for x in range(16) if x not in DROP[r]]
     g=np.zeros((32,16),'uint8'); g[:,1:15]=f[:,keep]; sh.paste(Image.fromarray(g),(n*16,0))
+# Touch-ups by hand (owner, 29 December)
+WHITE,SKIN,EDGE,LINE,BLACK=1,4,13,14,15
+for n in (2,7,8): # side: the white of the eye, as in the front view
+    for y in (20,21): sh.putpixel((n*16+6,y),WHITE)
+for n in (1,5,6): # back: the right hand as wide as the left one, without the stray pixel beside it
+    for x,y,c in ((12,24,SKIN),(13,24,SKIN),(14,24,EDGE),(12,25,SKIN),(13,25,SKIN),(14,25,LINE),(12,26,BLACK),(13,26,BLACK)): sh.putpixel((n*16+x,y),c)
 sh.save('sammy.png'); open('sammy.pal','w',newline='').write('JASC-PAL\r\n0100\r\n16\r\n'+''.join('%d %d %d\r\n'%c for c in pal))
 R='/home/claude/pokefirered/'
 def rgba(im):

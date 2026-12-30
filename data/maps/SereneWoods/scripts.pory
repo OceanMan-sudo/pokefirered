@@ -79,6 +79,15 @@ script SereneWoods_EventScript_Shrine {
             goto(SereneWoods_EventScript_CelebiNotReady)
         }
         getplayerxy(VAR_0x8004, VAR_0x8005)
+        if (var(VAR_0x8005) == 22) { # behind the shrine: round the right side to the front
+            switch (var(VAR_0x8004)) {
+                case 36: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_RoundFrom36)
+                case 37: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_RoundFrom37)
+                case 38: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_RoundFrom38)
+            }
+            waitmovement(0)
+            goto(SereneWoods_EventScript_CelebiEvent)
+        }
         switch (var(VAR_0x8004)) {
             case 35: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_FromLeftSide)
             case 36: applymovement(OBJ_EVENT_ID_PLAYER, SereneWoods_Movement_OneRight)
@@ -180,6 +189,10 @@ movement SereneWoods_Movement_OneRight { walk_right walk_in_place_faster_up }
 movement SereneWoods_Movement_OneLeft { walk_left walk_in_place_faster_up }
 movement SereneWoods_Movement_FromLeftSide { walk_down walk_right * 2 walk_in_place_faster_up }
 movement SereneWoods_Movement_FromRightSide { walk_down walk_left * 2 walk_in_place_faster_up }
+
+movement SereneWoods_Movement_RoundFrom36 { walk_right * 3 walk_down * 2 walk_left * 2 walk_in_place_faster_up }
+movement SereneWoods_Movement_RoundFrom37 { walk_right * 2 walk_down * 2 walk_left * 2 walk_in_place_faster_up }
+movement SereneWoods_Movement_RoundFrom38 { walk_right walk_down * 2 walk_left * 2 walk_in_place_faster_up }
 
 movement SereneWoods_Movement_CelebiAppears {
     set_invisible delay_4 set_visible delay_4

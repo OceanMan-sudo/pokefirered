@@ -367,8 +367,8 @@ CrystalmerePast_Movement_WatchSammyGo:
 
 CrystalmerePast_EventScript_Meeting_Text_0:
 # 25 "data/maps/CrystalmerePast/scripts.pory"
-	.string "SAMMY: Hold still, would you? I've\n"
-	.string "nearly got your wings!\p"
+	.string "SAMMY: Hold still, would you? I'm\n"
+	.string "almost done drawing your wings!\p"
 	.string "I missed this lake. Thanks for\n"
 	.string "bringing me home.\p"
 	.string "Remember the friend we made where\n"

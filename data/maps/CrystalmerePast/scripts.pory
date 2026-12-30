@@ -22,7 +22,7 @@ script CrystalmerePast_EventScript_Meeting {
     applymovement(LOCALID_PAST_LAKE_CELEBI, CrystalmerePast_Movement_CelebiCirclesSammy)
     waitmovement(0)
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("SAMMY: Hold still, would you? I've nearly got your wings!\pI missed this lake. Thanks for bringing me home.\pRemember the friend we made where you took me?\pHe had a machine that knew every POKéMON by name!\pMe, I've just got this pencil.", 200))
+    msgbox(format("SAMMY: Hold still, would you? I'm almost done drawing your wings!\pI missed this lake. Thanks for bringing me home.\pRemember the friend we made where you took me?\pHe had a machine that knew every POKéMON by name!\pMe, I've just got this pencil.", 200))
     closemessage
     delay(30)
     playse(SE_PIN)

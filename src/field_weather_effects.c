@@ -1332,6 +1332,9 @@ void FogHorizontal_InitAll(void)
 // palette of their own, and it is mixed here with the fog's average colour just as the hardware mixes the rest.
 #define TREE_PAL       8
 #define TREETOP_PAL    11
+// The same for the shrine's roof, which the player can walk behind
+#define SHRINE_PAL     10
+#define SHRINE_ROOF_PAL 12
 
 // At night DayNight_ApplyTint does it again with the darkened colours.
 void MixFogIntoTreetops(u16 *palettes)
@@ -1339,10 +1342,9 @@ void MixFogIntoTreetops(u16 *palettes)
     // How many of the fog picture's 4096 pixels have each colour, in 64ths
     static const u8 sFogColors[][2] = {{4, 1}, {5, 14}, {6, 7}, {7, 5}, {8, 4}, {12, 13}, {13, 10}, {14, 9}, {15, 1}};
     const u16 *fog = &palettes[OBJ_PLTT_ID(gWeatherPtr->weatherPicSpritePalIndex)];
-    const u16 *tree = &palettes[BG_PLTT_ID(TREE_PAL)];
-    u16 *top = &palettes[BG_PLTT_ID(TREETOP_PAL)];
+    static const u8 sMixedPals[][2] = {{TREE_PAL, TREETOP_PAL}, {SHRINE_PAL, SHRINE_ROOF_PAL}};
     u32 eva = gWeatherPtr->currBlendEVA, evb = gWeatherPtr->currBlendEVB;
-    u32 i, r = 0, g = 0, b = 0;
+    u32 i, j, r = 0, g = 0, b = 0;
 
     if (gMapHeader.regionMapSectionId != MAPSEC_SERENE_WOODS && gMapHeader.regionMapSectionId != MAPSEC_CRYSTALMERE)
         return;
@@ -1353,12 +1355,18 @@ void MixFogIntoTreetops(u16 *palettes)
         g += ((color >> 5) & 31) * sFogColors[i][1];
         b += ((color >> 10) & 31) * sFogColors[i][1];
     }
-    for (i = 1; i < 16; i++)
+    for (j = 0; j < ARRAY_COUNT(sMixedPals); j++)
     {
-        u32 r2 = ((tree[i] & 31) * evb + r * eva / 64) / 16;
-        u32 g2 = (((tree[i] >> 5) & 31) * evb + g * eva / 64) / 16;
-        u32 b2 = (((tree[i] >> 10) & 31) * evb + b * eva / 64) / 16;
-        top[i] = RGB2(min(r2, 31), min(g2, 31), min(b2, 31));
+        const u16 *from = &palettes[BG_PLTT_ID(sMixedPals[j][0])];
+        u16 *to = &palettes[BG_PLTT_ID(sMixedPals[j][1])];
+
+        for (i = 1; i < 16; i++)
+        {
+            u32 r2 = ((from[i] & 31) * evb + r * eva / 64) / 16;
+            u32 g2 = (((from[i] >> 5) & 31) * evb + g * eva / 64) / 16;
+            u32 b2 = (((from[i] >> 10) & 31) * evb + b * eva / 64) / 16;
+            to[i] = RGB2(min(r2, 31), min(g2, 31), min(b2, 31));
+        }
     }
 }
 
