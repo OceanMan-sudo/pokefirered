@@ -182,8 +182,8 @@ script PokemonTower_2F_EventScript_DrowzeeSways {
     return
 }
 
-movement PokemonTower_2F_Movement_SwayUp { walk_in_place_slow_up * 3 }
-movement PokemonTower_2F_Movement_SwayLeft { walk_in_place_slow_left * 3 }
+movement PokemonTower_2F_Movement_SwayUp { walk_in_place_slow_up * 3 face_up }
+movement PokemonTower_2F_Movement_SwayLeft { walk_in_place_slow_left * 3 face_left }
 movement PokemonTower_2F_Movement_HopUp { jump_in_place_up * 2 }
 movement PokemonTower_2F_Movement_HopLeft { jump_in_place_left * 2 }
 

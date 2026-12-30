@@ -523,6 +523,8 @@ CeladonPark_Gatehouse_Movement_ToryStep:
 # 209 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	walk_slow_left
 # 209 "data/maps/CeladonPark_Gatehouse/scripts.pory"
+	face_left
+# 209 "data/maps/CeladonPark_Gatehouse/scripts.pory"
 	delay_16
 	step_end
 

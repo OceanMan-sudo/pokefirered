@@ -359,6 +359,8 @@ PokemonTower_2F_Movement_SwayUp:
 	walk_in_place_slow_up
 # 185 "data/maps/PokemonTower_2F/scripts.pory"
 	walk_in_place_slow_up
+# 185 "data/maps/PokemonTower_2F/scripts.pory"
+	face_up
 	step_end
 
 # 186 "data/maps/PokemonTower_2F/scripts.pory"
@@ -369,6 +371,8 @@ PokemonTower_2F_Movement_SwayLeft:
 	walk_in_place_slow_left
 # 186 "data/maps/PokemonTower_2F/scripts.pory"
 	walk_in_place_slow_left
+# 186 "data/maps/PokemonTower_2F/scripts.pory"
+	face_left
 	step_end
 
 # 187 "data/maps/PokemonTower_2F/scripts.pory"

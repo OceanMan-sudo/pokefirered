@@ -833,6 +833,8 @@ SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets:
 	walk_in_place_slow_right
 # 368 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
 	walk_in_place_slow_right
+# 368 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"
+	face_right
 	step_end
 
 # 369 "data/maps/SevenIsland_TanobyRuins_LiptooChamber/scripts.pory"

@@ -206,7 +206,7 @@ movement CeladonPark_Gatehouse_Movement_PlusleSad { delay_16 face_left delay_16 
 movement CeladonPark_Gatehouse_Movement_MinunSad { delay_16 face_left delay_16 delay_16 delay_16 face_up delay_16 delay_16 face_right }
 movement CeladonPark_Gatehouse_Movement_Cheer { jump_in_place_right jump_in_place_right }
 movement CeladonPark_Gatehouse_Movement_CheerUp { jump_in_place_up jump_in_place_up }
-movement CeladonPark_Gatehouse_Movement_ToryStep { walk_slow_left delay_16 }
+movement CeladonPark_Gatehouse_Movement_ToryStep { walk_slow_left face_left delay_16 }
 movement CeladonPark_Gatehouse_Movement_PlusleLeaps { walk_fast_right }
 movement CeladonPark_Gatehouse_Movement_MinunLeaps { walk_fast_right * 2 face_up }
 movement CeladonPark_Gatehouse_Movement_ToryLaughs { jump_in_place_left jump_in_place_down }

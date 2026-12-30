@@ -365,7 +365,7 @@ movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyRuns { walk_fast_ri
 movement SevenIsland_TanobyRuins_LiptooChamber_Movement_Dazed { face_left delay_16 face_right delay_16 face_left delay_16 face_down delay_16 }
 movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyHappyHop { face_right jump_in_place_right }
 movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyToEntei { walk_down walk_right * 2 }
-movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets { walk_in_place_slow_right walk_in_place_slow_right }
+movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyPets { walk_in_place_slow_right walk_in_place_slow_right face_right }
 movement SevenIsland_TanobyRuins_LiptooChamber_Movement_MollyBack { walk_left * 2 walk_up }
 movement SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerFromAbove { walk_right walk_down * 2 walk_left walk_in_place_faster_up }
 movement SevenIsland_TanobyRuins_LiptooChamber_Movement_PlayerWatchesFromBelow { walk_left walk_in_place_faster_right }
