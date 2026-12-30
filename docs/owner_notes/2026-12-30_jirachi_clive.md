@@ -8,24 +8,30 @@
 - **He stops DROWZEE before it takes anything.** He never forgets.
 - He doesn't sleep at the headstone (awkward). He agrees to let DROWZEE eat his memories, then stops himself; DROWZEE is happy about it (maybe).
 - The lost POKeMON is a **GROWLITHE, with no nickname** (JACKSIE turned down).
-- Claude's first dialogue draft felt "really awkward". A second, plainer one is below; **he expects to rework it himself**. Don't build before he has.
+- **CLIVE is there from the start of the game**, grieving; nothing brings him in. Before the wishes open he says only the first part. (Owner.)
+- **The dialogue below is the owner's own** (30 December). Don't change it without his OK. **Nothing is built yet.**
 
-## Claude's proposals (not answered)
-- The woman on 1F who mourns a GROWLITHE (`PokemonTower_1F_EventScript_Woman1`) gets another species, so the two don't clash.
-- To give a memory away, CLIVE has to think of it, and remembering is what makes him stop.
-- Place: POKeMON TOWER 1F (the floors above are full of jokes).
+## Open (asked 30 December)
+- **Where:** 1F has no headstones at all (Claude had wrongly suggested it). Claude's pick: **2F, (9, 3)**, facing the headstone at (9, 2): free, doesn't block the way up, and away from the two joking men in the south. Then the SHADOW CLAW tutor can stay on 1F. The owner had asked about moving her because 1F is getting packed.
+- **Woman on 1F who mourns a GROWLITHE** (`PokemonTower_1F_EventScript_Woman1`): Claude suggests VULPIX.
+- **CLEFAIRY's note, Claude's draft:** "Someone has made a wish! / A man named CLIVE is grieving at a headstone in the POKeMON TOWER. / Fulfill the wish, and help make CLIVE's pain a little easier to bear!"
+- **Claude's small suggestions:** "best friend" for "best bud"; "I was furious" for "Boy, was I mad!"; drop DROWZEE's second "Zee! It looks satisfied!", so CLIVE's thanks run straight into his last line.
 
-## Second dialogue draft (30 December, waiting for his edits)
-**Without DROWZEE**
-- CLIVE: Oh, hello. I'm just visiting my GROWLITHE. / We grew up together. He's been gone a year now, and some mornings I still go to fill his bowl. / I don't want to stop caring about him. I only wish it didn't hurt so much. / I've heard DROWZEE can eat memories the way it eats dreams. I've thought about that more than I'd like to admit.
+## The owner's dialogue
+**From the start of the game**
+- CLIVE: Oh, hello. I'm just visiting my GROWLITHE. He was my best bud. He never hurt anyone. / He's been gone for a few months now. Some mornings I still go to fill his bowl… / I suppose one day I'll get used to life without him. But that frightens me, too. / What if all those years together end up feeling like some lovely holiday I once took? Something that hardly feels real anymore? / And yet, there are days when the thought of him is almost too much to bear. / Even the happiest memories hurt now… / I know it sounds awful, but sometimes I wish I could forget him altogether. Just so I wouldn't have to feel this way anymore…
 
-**With DROWZEE** (it pops out)
-- CLIVE: Is that a DROWZEE? / Then maybe it could help me forget him. / I think I'd like to try. I'm tired of missing him.
-- DROWZEE closed its eyes and began to sway. (screen dims)
-- CLIVE: Let's see… He used to walk me to school. He'd wait outside until the bell rang, then walk me home again. / When he got too old for the stairs, I slept downstairs so he wouldn't be alone. / … / No. Stop, please. I don't want to lose that.
-- (light returns) DROWZEE: Zee! Zee! / DROWZEE didn't take anything. It looks happy!
-- CLIVE: I'm sorry. I really thought that's what I wanted. / But I only miss him this much because I loved him. I can't give up one and keep the other. / It still hurts, but I think I can live with it now. / Thank you, {PLAYER}. And thank you, DROWZEE.
-- (star, chime)
+**Added once the wishes are open**
+- I've heard DROWZEE can eat memories the way it eats dreams. I've thought about that more than I'd like to admit.
 
-**Return visits**
-- CLIVE: Hello again! I was just remembering the time he ate my father's hat. / Father was furious. I laughed about it for a week.
+**With DROWZEE in the party**
+- CLIVE: Is that a DROWZEE? / Then perhaps it could help me forget. / I'd like to try. I'm tired of missing GROWLITHE…
+- DROWZEE closed its eyes and began to sway. [Screen dims]
+- CLIVE: Let's see… / He used to walk me to school. He'd wait outside until the bell rang, then walk me home again. / Whenever I took him for a walk, he'd stop to smell the flowers at the corner of the road. I'd let him sniff for as long as he wanted. / When he got too old to climb the stairs, I started sleeping downstairs so he wouldn't be alone. / …… …… / No. Stop, please. / I don't want to lose those memories. [Light returns]
+- DROWZEE: Zee! Zee! / DROWZEE didn't take any of CLIVE's memories.
+- CLIVE: I'm sorry. I really thought that was what I wanted. / But I only miss him this much because I loved him. I don't suppose I can give up one and keep the other. / And how lucky I was to have had a friend I could love that much. / It's going to hurt for a while yet. But I think that's all right. / Thank you, {PLAYER}. / And thank you, DROWZEE.
+- DROWZEE: Zee! It looks satisfied!
+- (CLIVE) You know… I'd do it all over again, even knowing how much it would hurt to say goodbye. [Star animation, chime]
+
+**Afterwards**
+- CLIVE: Hello again! I was just remembering the time GROWLITHE ate my game board pieces. Boy, was I mad! But I laughed about it later. Thanks again for your help, {PLAYER}.
