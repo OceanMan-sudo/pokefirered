@@ -233,9 +233,19 @@ script MtMoon_Square_EventScript_ClefairyLeft {
     if (var(VAR_JIRACHI_QUEST) == 3) {
         msgbox(MtMoon_Square_Text_HappyClefairy)
     } elif (flag(FLAG_JIRACHI_WISH_LEFT)) {
-        msgbox(MtMoon_Square_Text_WishGranted)
+        if (!flag(FLAG_JIRACHI_TOLD_WISH_LEFT)) {
+            setflag(FLAG_JIRACHI_TOLD_WISH_LEFT)
+            playfanfare(MUS_OBTAIN_KEY_ITEM)
+            message(MtMoon_Square_Text_MollyWishGranted)
+            waitmessage
+            waitfanfare
+            waitbuttonpress
+        } else {
+            msgbox(MtMoon_Square_Text_MollyWishGranted)
+        }
+        call(MtMoon_Square_EventScript_WishesToGo)
     } else {
-        msgbox(format("“testing”", 200))
+        msgbox(format("“Someone has made a wish!\pA girl named MOLLY has lost her parents. She waits for them in the TANOBY RUINS.\pFulfill the wish, and save MOLLY's family from the spell of the UNOWN!”", 200))
     }
     release
     end
@@ -281,6 +291,27 @@ script MtMoon_Square_EventScript_ClefairyNote {
     return
 }
 
+# After a finished wish's text: how many of the three are left
+script MtMoon_Square_EventScript_WishesToGo {
+    setvar(VAR_0x8008, 3)
+    if (flag(FLAG_JIRACHI_WISH_LEFT)) {
+        subvar(VAR_0x8008, 1)
+    }
+    if (flag(FLAG_JIRACHI_WISH_RIGHT)) {
+        subvar(VAR_0x8008, 1)
+    }
+    if (flag(FLAG_JIRACHI_WISH_BOTTOM)) {
+        subvar(VAR_0x8008, 1)
+    }
+    switch (var(VAR_0x8008)) {
+        case 0: msgbox(format("All three wishes have come true!", 200))
+        case 1: msgbox(format("There is one wish to go!", 200))
+        case 2: msgbox(format("There are two wishes to go!", 200))
+    }
+    return
+}
+
+text MtMoon_Square_Text_MollyWishGranted { format("A little star is drawn on the note.\pMOLLY's wish has come true!", 200) }
 text MtMoon_Square_Text_WishGranted { format("“testing”\pA little star is drawn on the note. This wish has come true!", 200) }
 text MtMoon_Square_Text_HappyClefairy { format("CLEFAIRY looks very happy.", 200) }
 

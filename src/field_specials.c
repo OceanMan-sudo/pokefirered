@@ -3174,6 +3174,108 @@ void DoFireBurst(void)
     }
 }
 
+// ENTEI's fire at the walls (MOLLY's quest, DILFORD CHAMBER): a stream of flames flies from the object whose local ID is in
+// VAR_0x8004 to the map square (VAR_0x8005, VAR_0x8006) and bursts there. Follow it with waitstate.
+// VAR_0x8007 TRUE leaves out the red flash.
+#define NUM_FIREBALL_FLAMES 6
+#define FIREBALL_FLIGHT     16
+#define NUM_IMPACT_FLAMES   8
+
+#define sBallDx data[0]
+#define sBallDy data[1]
+
+#define tTimer  data[0]
+#define tDx     data[1]
+#define tDy     data[2]
+#define tX      data[3]
+#define tY      data[4]
+#define tCoord  data[5]
+
+static void SpriteCB_Fireball(struct Sprite *sprite)
+{
+    sprite->sFlameTimer++;
+    sprite->x2 = sprite->sBallDx * sprite->sFlameTimer / FIREBALL_FLIGHT;
+    sprite->y2 = sprite->sBallDy * sprite->sFlameTimer / FIREBALL_FLIGHT;
+    if (sprite->sFlameTimer >= FIREBALL_FLIGHT)
+        DestroySprite(sprite);
+}
+
+static u8 CreateFireballFlame(struct Task *task, s16 x, s16 y)
+{
+    u8 spriteId = CreateSprite(&sSpriteTemplate_FireBurst, x, y, 0);
+
+    if (spriteId != MAX_SPRITES)
+    {
+        gSprites[spriteId].coordOffsetEnabled = task->tCoord;
+        StartSpriteAnim(&gSprites[spriteId], 0);
+    }
+    return spriteId;
+}
+
+static void Task_FireballAtWall(u8 taskId)
+{
+    struct Task *task = &gTasks[taskId];
+    u8 spriteId, i;
+
+    if (task->tTimer < NUM_FIREBALL_FLAMES * 3 && task->tTimer % 3 == 0)
+    {
+        spriteId = CreateFireballFlame(task, task->tX, task->tY);
+        if (spriteId != MAX_SPRITES)
+        {
+            gSprites[spriteId].sBallDx = task->tDx;
+            gSprites[spriteId].sBallDy = task->tDy;
+            gSprites[spriteId].callback = SpriteCB_Fireball;
+        }
+    }
+    if (task->tTimer == FIREBALL_FLIGHT)
+    {
+        PlaySE(SE_M_EXPLOSION);
+        if (!gSpecialVar_0x8007)
+            BeginNormalPaletteFade(PALETTES_ALL, 1, 10, 0, RGB(31, 6, 0));
+        for (i = 0; i < NUM_IMPACT_FLAMES; i++)
+        {
+            spriteId = CreateFireballFlame(task, task->tX + task->tDx, task->tY + task->tDy);
+            if (spriteId != MAX_SPRITES)
+                gSprites[spriteId].sFlameAngle = i * 256 / NUM_IMPACT_FLAMES;
+        }
+    }
+    if (++task->tTimer <= FIREBALL_FLIGHT + 30 || gPaletteFade.active)
+        return;
+    FreeSpriteTilesByTag(TAG_FIRE_BURST);
+    FreeSpritePaletteByTag(TAG_FIRE_BURST);
+    DestroyTask(taskId);
+    ScriptContext_Enable();
+}
+
+void DoFireballAtWall(void)
+{
+    u8 objectEventId, taskId;
+    struct Sprite *source;
+    struct ObjectEvent *object;
+
+    taskId = CreateTask(Task_FireballAtWall, 8);
+    if (TryGetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId))
+        objectEventId = gPlayerAvatar.objectEventId;
+    object = &gObjectEvents[objectEventId];
+    source = &gSprites[object->spriteId];
+    LoadCompressedSpriteSheet(&sSpriteSheet_FireBurst);
+    LoadCompressedSpritePalette(&sSpritePalette_FireBurst);
+    gTasks[taskId].tX = source->x;
+    gTasks[taskId].tY = source->y;
+    gTasks[taskId].tDx = ((s16)gSpecialVar_0x8005 + MAP_OFFSET - object->currentCoords.x) * 16;
+    gTasks[taskId].tDy = ((s16)gSpecialVar_0x8006 + MAP_OFFSET - object->currentCoords.y) * 16;
+    gTasks[taskId].tCoord = source->coordOffsetEnabled;
+}
+
+#undef sBallDx
+#undef sBallDy
+#undef tTimer
+#undef tDx
+#undef tDy
+#undef tX
+#undef tY
+#undef tCoord
+
 // TRUE if the party or a box can still take a gift POKeMON
 bool8 HasRoomForGiftMon(void)
 {

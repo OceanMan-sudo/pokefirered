@@ -996,6 +996,18 @@ static const struct SpriteFrameImage sPicTable_TrainerTowerDude[] = {
     overworld_frame(gObjectEventPic_TrainerTowerDude, 2, 4, 2),
 };
 
+static const struct SpriteFrameImage sPicTable_RuinsResearcher[] = {
+    overworld_frame(gObjectEventPic_RuinsResearcher, 2, 4, 0),
+    overworld_frame(gObjectEventPic_RuinsResearcher, 2, 4, 1),
+    overworld_frame(gObjectEventPic_RuinsResearcher, 2, 4, 2),
+    overworld_frame(gObjectEventPic_RuinsResearcher, 2, 4, 0),
+    overworld_frame(gObjectEventPic_RuinsResearcher, 2, 4, 0),
+    overworld_frame(gObjectEventPic_RuinsResearcher, 2, 4, 1),
+    overworld_frame(gObjectEventPic_RuinsResearcher, 2, 4, 1),
+    overworld_frame(gObjectEventPic_RuinsResearcher, 2, 4, 2),
+    overworld_frame(gObjectEventPic_RuinsResearcher, 2, 4, 2),
+};
+
 static const struct SpriteFrameImage sPicTable_CableClubReceptionist[] = {
     overworld_frame(gObjectEventPic_CableClubReceptionist, 2, 4, 0),
     overworld_frame(gObjectEventPic_CableClubReceptionist, 2, 4, 1),

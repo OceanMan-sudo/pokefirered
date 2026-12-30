@@ -529,4 +529,5 @@ gSpecials::
 	def_special GetCelebiEventBlocker
 	def_special DoCelebiTimeWarp
 	def_special Overworld_FadeOutMapMusic
+	def_special DoFireballAtWall
 gSpecialsEnd::

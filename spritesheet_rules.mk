@@ -355,6 +355,9 @@ $(OBJEVENTGFXDIR)/people/teachy_tv_host.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/trainer_tower_dude.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/ruins_researcher.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/tuber_f.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2
 

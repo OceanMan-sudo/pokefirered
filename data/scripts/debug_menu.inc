@@ -853,7 +853,7 @@ EventScript_DebugBattleKind::
 @ Brings the legendary back (even if it was caught or beaten) and drops the player a few steps away,
 @ so its scene, battle and music play exactly as in the game
 EventScript_DebugBattleLegend::
-	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_LegendLatios, DebugMenu_Text_LegendMew, DebugMenu_Text_LegendRaikou, DebugMenu_Text_LegendEntei, DebugMenu_Text_LegendSuicune, DebugMenu_Text_LegendCelebiOak, DebugMenu_Text_LegendCelebi, DebugMenu_Text_LegendJirachi, DebugMenu_Text_LegendJirachiEnd, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 8, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_LegendZapdos, DebugMenu_Text_LegendArticuno, DebugMenu_Text_LegendMoltres, DebugMenu_Text_LegendMewtwo, DebugMenu_Text_LegendLugia, DebugMenu_Text_LegendHoOh, DebugMenu_Text_LegendDeoxys, DebugMenu_Text_LegendRegice, DebugMenu_Text_LegendDusclops, DebugMenu_Text_LegendRegirock, DebugMenu_Text_LegendRegisteel, DebugMenu_Text_LegendGroudon, DebugMenu_Text_LegendKyogre, DebugMenu_Text_LegendRayquaza, DebugMenu_Text_LegendLatias, DebugMenu_Text_LegendLatios, DebugMenu_Text_LegendMew, DebugMenu_Text_LegendRaikou, DebugMenu_Text_LegendEntei, DebugMenu_Text_LegendSuicune, DebugMenu_Text_LegendCelebiOak, DebugMenu_Text_LegendCelebi, DebugMenu_Text_LegendJirachi, DebugMenu_Text_LegendJirachiEnd, DebugMenu_Text_LegendMolly, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugLegendZapdos
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugLegendArticuno
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugLegendMoltres
@@ -878,6 +878,7 @@ EventScript_DebugBattleLegend::
 	goto_if_eq VAR_RESULT, 21, EventScript_DebugLegendCelebi
 	goto_if_eq VAR_RESULT, 22, EventScript_DebugLegendJirachi
 	goto_if_eq VAR_RESULT, 23, EventScript_DebugLegendJirachiEnd
+	goto_if_eq VAR_RESULT, 24, EventScript_DebugLegendMolly
 	goto EventScript_DebugBattleKind
 
 @ No warp: a fresh LATIAS or LATIOS roams, and is on this route if the player stands on a KANTO route
@@ -1026,6 +1027,7 @@ EventScript_DebugLegendJirachi::
 	setflag FLAG_SYS_GAME_CLEAR
 	setvar VAR_JIRACHI_QUEST, 0
 	clearflag FLAG_JIRACHI_WISH_LEFT
+	clearflag FLAG_JIRACHI_TOLD_WISH_LEFT
 	clearflag FLAG_JIRACHI_WISH_RIGHT
 	clearflag FLAG_JIRACHI_WISH_BOTTOM
 	call EventScript_DebugBeforeWarp
@@ -1043,6 +1045,18 @@ EventScript_DebugLegendJirachiEnd::
 	setflag FLAG_JIRACHI_WISH_BOTTOM
 	call EventScript_DebugBeforeWarp
 	warp MAP_MT_MOON_SQUARE, 13, 21
+	waitstate
+	releaseall
+	end
+
+@ To DILFORD CHAMBER with the wishes open and MOLLY's not granted. Bring an ENTEI (this menu can give one), or see her without it
+EventScript_DebugLegendMolly::
+	setflag FLAG_SYS_GAME_CLEAR
+	setvar VAR_JIRACHI_QUEST, 2
+	clearflag FLAG_JIRACHI_WISH_LEFT
+	clearflag FLAG_JIRACHI_TOLD_WISH_LEFT
+	call EventScript_DebugBeforeWarp
+	warp MAP_SEVEN_ISLAND_TANOBY_RUINS_DILFORD_CHAMBER, 11, 14
 	waitstate
 	releaseall
 	end
@@ -1826,6 +1840,9 @@ DebugMenu_Text_LegendJirachi::
 
 DebugMenu_Text_LegendJirachiEnd::
     .string "JIRACHI (WISHES)$"
+
+DebugMenu_Text_LegendMolly::
+    .string "MOLLY'S WISH$"
 
 DebugMenu_Text_Kanto150::
     .string "KANTO 150 DONE$"

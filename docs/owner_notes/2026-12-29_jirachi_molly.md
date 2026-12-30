@@ -1,6 +1,15 @@
 # MOLLY's wish (JIRACHI quest)
 
-**State:** the owner gave his version of the quest (29 December 2026, second round, below). Claude's plan and dialogue draft were sent the same day and wait for his answer. **Nothing is built.** The whole quest: [JIRACHI](2026-12-29_jirachi.md).
+**State:** built 29 December 2026 and played in an emulator; **waiting for the owner's test.** The whole quest: [JIRACHI](2026-12-29_jirachi.md).
+
+## As built (29 December)
+- **Final decisions (owner):** the mother's "you've grown so much" line is out; after MOLLY's last cheer comes a box with only "MOLLY!" in the POKeMON text colour (ENTEI speaking, never said outright); **a player who released ENTEI is locked out, on purpose: no safety net.**
+- DILFORD CHAMBER, row 2 along the back wall: the inner walls hide whoever stands on row 3. Texts: the map's `scripts.pory`.
+- MOLLY tells her story once per visit, then a short line. With ENTEI in the party (not an Egg) the rescue follows at once, no yes/no. The parents are dazed until the player leaves.
+- Before the stone puzzle the room is dim; ENTEI's first fire lights it up for the fight, and it is dim again after the white flash.
+- **Trap found:** `fadeoutbgm` before the end of the scene hung the game when leaving the room (now a rule in [CLAUDE.md](../../CLAUDE.md)).
+- **Played in an emulator:** hidden before the notes; first and second talk without ENTEI; the rescue from all three sides, puzzle solved, and from below unsolved; dazed parents; out and back in by the door; petting from both sides and twice in a row; afterwards without ENTEI; the CLEFAIRY's note, chime, and two, one and no wishes left. Not judged: how the sounds feel together.
+- ![The scene](molly_rescue_game.png)
 
 ## The owner's idea (29 December)
 - The CLEFAIRY's note: "A girl in the TANOBY RUINS wishes to be reunited with her father. Help free MOLLY's father from the power of the UNOWN!"
@@ -18,7 +27,7 @@
 ## Claude's plan (sent 29 December, waiting for his answer)
 - **Room:** DILFORD CHAMBER. All seven are the same size with inner walls; this one has a straight aisle (x 11) from the door (11, 15) to the back wall, and the scene plays on the open strip in front of it (rows 2-3).
 - **Stone puzzle (checked in the files):** it only sets `FLAG_SYS_UNLOCKED_TANOBY_RUINS`, which lifts the chambers' dim light and lets wild UNOWN appear. It removes nothing. Test the scene before and after it.
-- **Dead end found:** a caught ENTEI (`VAR_ENTEI` 3) never comes back, so releasing it would block this wish and JIRACHI. Proposed: until the wish is granted, ENTEI returns to the crater after a Hall of Fame if the player no longer owns one.
+- **Dead end found (the owner wants it so, see above):** a caught ENTEI (`VAR_ENTEI` 3) never comes back, so releasing it would block this wish and JIRACHI. Proposed: until the wish is granted, ENTEI returns to the crater after a Hall of Fame if the player no longer owns one.
 - **State:** hidden until `VAR_JIRACHI_QUEST` is 2; the wish's flag is the "done" state; a FLAG_TEMP keeps her father dazed until the player leaves.
 - **New code:** a fireball that flies from ENTEI to a spot on the wall (`DoFireBurst` only makes a ring around an object).
 - **Palettes:** ENTEI special slot, little girl pink, SCIENTIST white: no clash.
@@ -30,7 +39,7 @@
 - **Her mother comes back too** and calls for MOLLY. A fitting woman sprite.
 - **Father:** the TRAINER TOWER owner's sprite, hair white or gray if that causes no trouble. It needs its own copy (next sprite number, 210), so the tower's owner keeps his dark hair; same white palette, no new colours.
 - Claude suggests (waiting for his answer): gray hair and WOMAN_2 for the mother ([picture](molly_family_sprites.png)). Both use the white palette, so nothing clashes with MOLLY (pink) or ENTEI (special slot).
-- Note and dialogue drafts, with both parents missing, were sent in chat. Still nothing built.
+- Note and dialogue drafts, with both parents missing, were sent in chat.
 
 ## Useful pieces
 - **Finishing the wish:** set `FLAG_JIRACHI_WISH_LEFT`, `_RIGHT` or `_BOTTOM`; put the note's text in `data/maps/MtMoon_Square/scripts.pory`. The quest should count only once `VAR_JIRACHI_QUEST` is 2 (the notes are out).
