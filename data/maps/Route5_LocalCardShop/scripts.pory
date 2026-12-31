@@ -84,9 +84,15 @@ script Route5_LocalCardShop_EventScript_Flareon {
     playmoncry(SPECIES_FLAREON, CRY_MODE_NORMAL)
     msgbox(format("FLAREON: Flaaa!"))
     waitmoncry
+    closemessage
+    # back to its card game (owner, 31 December)
+    applymovement(VAR_LAST_TALKED, Route5_LocalCardShop_Movement_FaceLeft)
+    waitmovement(0)
     release
     end
 }
+
+movement Route5_LocalCardShop_Movement_FaceLeft { face_left }
 
 script Route5_LocalCardShop_EventScript_CooltrainerF {
     msgbox(format("Collecting POKéMON cards is a wonderful hobby!\pBut the game has gotten very popular to the point where people have been buying them all up just to sell cards for ridiculous prices.\pIt's a shame, really. Some kids can't even get their hands on a single pack anymore.\pI wish more people collected cards for the joy of it, rather than the money."), MSGBOX_NPC)
@@ -162,5 +168,30 @@ script Route5_LocalCardShop_EventScript_DisplayCase {
 
 script Route5_LocalCardShop_EventScript_Binders {
     msgbox(format("They have all sorts of different trading cards in these binders."), MSGBOX_SIGN)
+    end
+}
+
+# ---- The card tables (owner, 31 December). FLAREON's half changes once LT. SURGE sits there (FLAG_TEMP_1 hides him)
+script Route5_LocalCardShop_EventScript_TopTable {
+    msgbox(format("An incredibly confusing card game is underway.\pWhy do these cards have so much text on them?", 200), MSGBOX_SIGN)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_FlareonTable {
+    if (flag(FLAG_TEMP_1)) {
+        msgbox(format("A game of the POKéMON TCG is all set up.\pFLAREON seems to be waiting for an opponent.", 200), MSGBOX_SIGN)
+        end
+    }
+    msgbox(format("An intense game of the POKéMON TCG is underway.\pIt seems LT. SURGE has been outflanked by a FLAREON!", 200), MSGBOX_SIGN)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_BottomTable {
+    msgbox(format("A friendly game of the POKéMON TCG is underway.\pBoth players are down to their last PRIZE CARD!", 200), MSGBOX_SIGN)
+    end
+}
+
+script Route5_LocalCardShop_EventScript_RightTable {
+    msgbox(format("A game of the POKéMON TCG is underway.\pSomeone just flipped a coin… Tails!", 200), MSGBOX_SIGN)
     end
 }

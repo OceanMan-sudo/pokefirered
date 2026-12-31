@@ -141,121 +141,164 @@ Route5_LocalCardShop_EventScript_Flareon::
 # 86 "data/maps/Route5_LocalCardShop/scripts.pory"
 	waitmoncry
 # 87 "data/maps/Route5_LocalCardShop/scripts.pory"
+	closemessage
+# 89 "data/maps/Route5_LocalCardShop/scripts.pory"
+	applymovement VAR_LAST_TALKED, Route5_LocalCardShop_Movement_FaceLeft
+# 90 "data/maps/Route5_LocalCardShop/scripts.pory"
+	waitmovement 0
+# 91 "data/maps/Route5_LocalCardShop/scripts.pory"
 	release
 	end
 
 
+# 95 "data/maps/Route5_LocalCardShop/scripts.pory"
+Route5_LocalCardShop_Movement_FaceLeft:
+# 95 "data/maps/Route5_LocalCardShop/scripts.pory"
+	face_left
+	step_end
+
 Route5_LocalCardShop_EventScript_CooltrainerF::
-# 92 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 98 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_CooltrainerF_Text_0, MSGBOX_NPC
 	end
 
 
 Route5_LocalCardShop_EventScript_CooltrainerM::
-# 97 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 103 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_CooltrainerM_Text_0, MSGBOX_NPC
 	end
 
 
 Route5_LocalCardShop_EventScript_Lass::
-# 102 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 108 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_Lass_Text_0, MSGBOX_NPC
 	end
 
 
 Route5_LocalCardShop_EventScript_SuperNerd::
-# 107 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 113 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_SuperNerd_Text_0, MSGBOX_NPC
 	end
 
 
 Route5_LocalCardShop_EventScript_BaldingMan::
-# 112 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 118 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_BaldingMan_Text_0, MSGBOX_NPC
 	end
 
 
 Route5_LocalCardShop_EventScript_FatMan::
-# 117 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 123 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_FatMan_Text_0, MSGBOX_NPC
 	end
 
 
 Route5_LocalCardShop_EventScript_Scientist::
-# 123 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 129 "data/maps/Route5_LocalCardShop/scripts.pory"
 	lock
-# 124 "data/maps/Route5_LocalCardShop/scripts.pory"
-	faceplayer
-# 125 "data/maps/Route5_LocalCardShop/scripts.pory"
-	goto_if_set FLAG_GOT_ROUTE5_WIDE_LENS, Route5_LocalCardShop_EventScript_Scientist_2
 # 130 "data/maps/Route5_LocalCardShop/scripts.pory"
-	setvar VAR_0x8004, MAP_GROUP ( ROUTE5 )
+	faceplayer
 # 131 "data/maps/Route5_LocalCardShop/scripts.pory"
+	goto_if_set FLAG_GOT_ROUTE5_WIDE_LENS, Route5_LocalCardShop_EventScript_Scientist_2
+# 136 "data/maps/Route5_LocalCardShop/scripts.pory"
+	setvar VAR_0x8004, MAP_GROUP ( ROUTE5 )
+# 137 "data/maps/Route5_LocalCardShop/scripts.pory"
 	setvar VAR_0x8005, MAP_NUM ( ROUTE5 )
-# 132 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 138 "data/maps/Route5_LocalCardShop/scripts.pory"
 	specialvar VAR_RESULT, CountUncaughtWildSpecies
-# 133 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 139 "data/maps/Route5_LocalCardShop/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_ne Route5_LocalCardShop_EventScript_Scientist_5
-# 143 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 149 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_Scientist_Text_3
-# 144 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 150 "data/maps/Route5_LocalCardShop/scripts.pory"
 	checkitemspace ITEM_WIDE_LENS, 1
-# 145 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 151 "data/maps/Route5_LocalCardShop/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq Route5_LocalCardShop_EventScript_Scientist_8
-# 150 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 156 "data/maps/Route5_LocalCardShop/scripts.pory"
 	giveitem ITEM_WIDE_LENS
-# 151 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 157 "data/maps/Route5_LocalCardShop/scripts.pory"
 	setflag FLAG_GOT_ROUTE5_WIDE_LENS
-# 152 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 158 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_Scientist_Text_5
-# 153 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 159 "data/maps/Route5_LocalCardShop/scripts.pory"
 	release
 	end
 
 Route5_LocalCardShop_EventScript_Scientist_2:
-# 126 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 132 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_Scientist_Text_0
-# 127 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 133 "data/maps/Route5_LocalCardShop/scripts.pory"
 	release
 	end
 
 Route5_LocalCardShop_EventScript_Scientist_5:
-# 134 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 140 "data/maps/Route5_LocalCardShop/scripts.pory"
 	buffernumberstring STR_VAR_1, VAR_RESULT
-# 135 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 141 "data/maps/Route5_LocalCardShop/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Route5_LocalCardShop_EventScript_Scientist_11
-# 138 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 144 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_Scientist_Text_2
 Route5_LocalCardShop_EventScript_Scientist_10:
-# 140 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 146 "data/maps/Route5_LocalCardShop/scripts.pory"
 	release
 	end
 
 Route5_LocalCardShop_EventScript_Scientist_8:
-# 146 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 152 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_Scientist_Text_4
-# 147 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 153 "data/maps/Route5_LocalCardShop/scripts.pory"
 	release
 	end
 
 Route5_LocalCardShop_EventScript_Scientist_11:
-# 136 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 142 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_Scientist_Text_1
 	goto Route5_LocalCardShop_EventScript_Scientist_10
 
 
 Route5_LocalCardShop_EventScript_DisplayCase::
-# 159 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 165 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_DisplayCase_Text_0, MSGBOX_SIGN
 	end
 
 
 Route5_LocalCardShop_EventScript_Binders::
-# 164 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 170 "data/maps/Route5_LocalCardShop/scripts.pory"
 	msgbox Route5_LocalCardShop_EventScript_Binders_Text_0, MSGBOX_SIGN
+	end
+
+
+Route5_LocalCardShop_EventScript_TopTable::
+# 176 "data/maps/Route5_LocalCardShop/scripts.pory"
+	msgbox Route5_LocalCardShop_EventScript_TopTable_Text_0, MSGBOX_SIGN
+	end
+
+
+Route5_LocalCardShop_EventScript_FlareonTable::
+# 181 "data/maps/Route5_LocalCardShop/scripts.pory"
+	goto_if_set FLAG_TEMP_1, Route5_LocalCardShop_EventScript_FlareonTable_2
+# 185 "data/maps/Route5_LocalCardShop/scripts.pory"
+	msgbox Route5_LocalCardShop_EventScript_FlareonTable_Text_1, MSGBOX_SIGN
+	end
+
+Route5_LocalCardShop_EventScript_FlareonTable_2:
+# 182 "data/maps/Route5_LocalCardShop/scripts.pory"
+	msgbox Route5_LocalCardShop_EventScript_FlareonTable_Text_0, MSGBOX_SIGN
+	end
+
+
+Route5_LocalCardShop_EventScript_BottomTable::
+# 190 "data/maps/Route5_LocalCardShop/scripts.pory"
+	msgbox Route5_LocalCardShop_EventScript_BottomTable_Text_0, MSGBOX_SIGN
+	end
+
+
+Route5_LocalCardShop_EventScript_RightTable::
+# 195 "data/maps/Route5_LocalCardShop/scripts.pory"
+	msgbox Route5_LocalCardShop_EventScript_RightTable_Text_0, MSGBOX_SIGN
 	end
 
 
@@ -390,7 +433,7 @@ Route5_LocalCardShop_EventScript_Flareon_Text_0:
 	.string "FLAREON: Flaaa!$"
 
 Route5_LocalCardShop_EventScript_CooltrainerF_Text_0:
-# 92 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 98 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "Collecting POKéMON cards is a\n"
 	.string "wonderful hobby!\p"
 	.string "But the game has gotten very popular\n"
@@ -405,18 +448,18 @@ Route5_LocalCardShop_EventScript_CooltrainerF_Text_0:
 	.string "money.$"
 
 Route5_LocalCardShop_EventScript_CooltrainerM_Text_0:
-# 97 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 103 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "Remember kids: scalpers aren't people\n"
 	.string "so feel free to throw batteries at\l"
 	.string "them whenever you spot one!$"
 
 Route5_LocalCardShop_EventScript_Lass_Text_0:
-# 102 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 108 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "Those four guys in the corner over\n"
 	.string "there kind of smell…$"
 
 Route5_LocalCardShop_EventScript_SuperNerd_Text_0:
-# 107 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 113 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "POKéMON isn't the only card game we\n"
 	.string "play around here.\p"
 	.string "There is this one Ancient Egyptian\n"
@@ -433,7 +476,7 @@ Route5_LocalCardShop_EventScript_SuperNerd_Text_0:
 	.string "It's a game of intelligence, you see.$"
 
 Route5_LocalCardShop_EventScript_BaldingMan_Text_0:
-# 112 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 118 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "Wait, WHAT?!\p"
 	.string "So I discard a card to activate this\n"
 	.string "effect, but that's not actually part\l"
@@ -445,7 +488,7 @@ Route5_LocalCardShop_EventScript_BaldingMan_Text_0:
 	.string "game, not taking a grammar exam!$"
 
 Route5_LocalCardShop_EventScript_FatMan_Text_0:
-# 117 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 123 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "Get a load of this guy. He doesn't\n"
 	.string "know the difference between cost\l"
 	.string "and effect.\p"
@@ -454,12 +497,12 @@ Route5_LocalCardShop_EventScript_FatMan_Text_0:
 	.string "forgot it was fusion summoned.$"
 
 Route5_LocalCardShop_EventScript_Scientist_Text_0:
-# 126 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 132 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "This WIDE LENS sure helps. Now, back\n"
 	.string "to reading children's trading cards.$"
 
 Route5_LocalCardShop_EventScript_Scientist_Text_1:
-# 136 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 142 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "The text on these cards can be hard\n"
 	.string "to read. Thankfully, I have a new\l"
 	.string "lens for my glasses that helps out\l"
@@ -472,7 +515,7 @@ Route5_LocalCardShop_EventScript_Scientist_Text_1:
 	.string "there.$"
 
 Route5_LocalCardShop_EventScript_Scientist_Text_2:
-# 138 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 144 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "The text on these cards can be hard\n"
 	.string "to read. Thankfully, I have a new\l"
 	.string "lens for my glasses that helps out\l"
@@ -485,30 +528,64 @@ Route5_LocalCardShop_EventScript_Scientist_Text_2:
 	.string "to catch there.$"
 
 Route5_LocalCardShop_EventScript_Scientist_Text_3:
-# 143 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 149 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "That's all of them! Way to go.\p"
 	.string "Here, take this WIDE LENS. It'll\n"
 	.string "improve your POKéMON's accuracy!$"
 
 Route5_LocalCardShop_EventScript_Scientist_Text_4:
-# 146 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 152 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "Oh, your BAG is full. Come back when\n"
 	.string "you have room.$"
 
 Route5_LocalCardShop_EventScript_Scientist_Text_5:
-# 152 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 158 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "Now, back to reading children's\n"
 	.string "trading cards.$"
 
 Route5_LocalCardShop_EventScript_DisplayCase_Text_0:
-# 159 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 165 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "There are tons of rare TRADING CARDS\n"
 	.string "on display!$"
 
 Route5_LocalCardShop_EventScript_Binders_Text_0:
-# 164 "data/maps/Route5_LocalCardShop/scripts.pory"
+# 170 "data/maps/Route5_LocalCardShop/scripts.pory"
 	.string "They have all sorts of different\n"
 	.string "trading cards in these binders.$"
+
+Route5_LocalCardShop_EventScript_TopTable_Text_0:
+# 176 "data/maps/Route5_LocalCardShop/scripts.pory"
+	.string "An incredibly confusing card game is\n"
+	.string "underway.\p"
+	.string "Why do these cards have so much\n"
+	.string "text on them?$"
+
+Route5_LocalCardShop_EventScript_FlareonTable_Text_0:
+# 182 "data/maps/Route5_LocalCardShop/scripts.pory"
+	.string "A game of the POKéMON TCG is all\n"
+	.string "set up.\p"
+	.string "FLAREON seems to be waiting for an\n"
+	.string "opponent.$"
+
+Route5_LocalCardShop_EventScript_FlareonTable_Text_1:
+# 185 "data/maps/Route5_LocalCardShop/scripts.pory"
+	.string "An intense game of the POKéMON TCG\n"
+	.string "is underway.\p"
+	.string "It seems LT. SURGE has been\n"
+	.string "outflanked by a FLAREON!$"
+
+Route5_LocalCardShop_EventScript_BottomTable_Text_0:
+# 190 "data/maps/Route5_LocalCardShop/scripts.pory"
+	.string "A friendly game of the POKéMON TCG\n"
+	.string "is underway.\p"
+	.string "Both players are down to their last\n"
+	.string "PRIZE CARD!$"
+
+Route5_LocalCardShop_EventScript_RightTable_Text_0:
+# 195 "data/maps/Route5_LocalCardShop/scripts.pory"
+	.string "A game of the POKéMON TCG is\n"
+	.string "underway.\p"
+	.string "Someone just flipped a coin… Tails!$"
 
 Route5_LocalCardShop_Text_ReceivedRattataCard::
 # 62 "data/maps/Route5_LocalCardShop/scripts.pory"

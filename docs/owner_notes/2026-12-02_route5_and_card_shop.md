@@ -107,3 +107,8 @@ These would all be key items that are removed upon trade. Only the Charizard is 
 - Route 25 breeder CHAD's line: "There's a DAY CARE on ROUTE 5 where you can drop off two of your POKéMON. Sometimes, the DAY CARE will even find an EGG!"
 - The egg-giving woman outside the Route 5 Day Care uses WOMAN_3 (curly hair, apron).
 - Card key items reuse unused Hoenn key items: CONTEST PASS, WAILMER PAIL, DEVON GOODS, SOOT SACK, BASEMENT KEY, POKéBLOCK CASE, LETTER.
+
+## Card tables and FLAREON (owner, 31 December 2026)
+
+- FLAREON turns back to its game (left) after you talk to it.
+- The three tables can be read. FLAREON's half has the owner's line once LT. SURGE sits there (`FLAG_TEMP_1` hides him), and a waiting-for-an-opponent line before. The other lines are Claude's wording, for the owner to look at. Scripts: `..._TopTable`, `..._FlareonTable`, `..._BottomTable`, `..._RightTable`. Checked in an emulator.
