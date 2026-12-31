@@ -1,6 +1,6 @@
 # BATTLE PAVILION: special challenges
 
-**State: the owner's idea (31 December 2026), checked against the files. His main decisions are in; only the counter is built. Next: his word on the GYM GUY's lines, then the meeting places.**
+**State: the owner's idea (31 December 2026), checked against the files. His main decisions are in; the PAVILION part is built. Next: his test, then all teams and meeting places from him.**
 
 ## The owner's idea
 - **Scene** once all seven KANTO leaders' numbers are collected: the GYM GUY says the PAVILION has become popular with other strong trainers, and mentions the new receptionist (nobody knows who he is or how he got in; devilish grin, evil laugh; played for laughs).
@@ -46,10 +46,10 @@
 > We're so busy, we even have a new receptionist!
 > *(looks at him, then back; pause)* ...I didn't hire a receptionist.
 > I don't know who he is. I don't know how he got in. I locked up last night, and this morning, there he was!
-> He says he's cooked up some special challenges, just for you. I asked him what kind, and he just grinned at me.
-> It was a devilish grin, champ. And then came the laugh...
+> He says he's cooked up some special challenges, just for you. He's awfully excited about this, champ.
+> And then there's the laugh...
 > RECEPTIONIST: Mwah hah hah hah! *(the GYM GUY jumps)*
-> GYM GUY: That's the one! He's been at it all morning!
+> GYM GUY: There it is again! He's been at it all morning!
 > Go and see what he wants, will you? You've got a whole counter between you and him. I'm stuck on this side!
 
 **B. GYM GUY, first visit ever, with all seven numbers**
@@ -94,5 +94,11 @@
 - The challenge man is not comically evil: he loves a challenge and knows it will be difficult. His own lines (E, F) are reworded for that; the GYM GUY's scene keeps the one laugh, unless the owner says otherwise.
 - 10,000 each for the choice items, LIFE ORB, ASSAULT VEST and ROCKY HELMET. The item is called GOLD CAP.
 
-## Open questions for the owner
-His word on the reworded lines and on starting the build (everything in the PAVILION first); the meeting places; the teams.
+## Built 31 December (the PAVILION part), waiting for the owner's test
+- Both GYM GUY scenes, the challenge man, GOLD CAP, the shopkeeper after the seventh win (the screen goes black for a moment while she comes in: her sprite has no walking frames), phone menu, prices, debug option.
+- The owner's last word on the scene: no devilish grin, "he's awfully excited about this"; the laugh once, and the GYM GUY jumps.
+- **Claude's own lines, not yet seen by him:** the man's short reminder on later talks, the same after all seven, the full Bag line, the GOLD CAP's texts and HIDDEN POWER warning.
+- The new prices apply everywhere, so the shop items now also sell for 5,000 (half). The caps can't be sold.
+- **CHALLENGE is not on the phone yet** (nothing to fight), though the man already mentions it; it shows after a debug win, so the marks can be looked at.
+- Checked in an emulator: both scenes, ordinary welcome, man, loss, seven wins, an eighth, shop (buying two at 40,000, refusing to buy caps), GOLD CAP from the Bag, ERIKA's ordinary rematch up to the battle.
+- **Next:** the owner sends all teams and meeting places. Then the battles: levels set to 50 on a copy of the party, no EXP, no Bag, no blackout, warps.

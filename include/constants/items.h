@@ -110,7 +110,7 @@
 #define ITEM_CASTELIACONE 99 // was ITEM_063 (unused): CINNABAR BEACH stall, works like LAVA COOKIE
 #define ITEM_BOTTLE_CAP 100 // was ITEM_064 (unused): raises one IV to 31, first prize of the bug-catching contest
 #define ITEM_PARK_BALL 101 // was ITEM_065 (unused): bug-catching contest only, never in the Bag
-#define ITEM_066 102
+#define ITEM_GOLD_CAP 102 // was ITEM_066 (unused): raises all IVs to 31, from the special challenges at the BATTLE PAVILION
 #define ITEM_TINY_MUSHROOM 103
 #define ITEM_BIG_MUSHROOM 104
 #define ITEM_069 105

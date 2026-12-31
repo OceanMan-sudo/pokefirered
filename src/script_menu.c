@@ -94,6 +94,7 @@ static const struct DynamicListMenuEventCollection sDynamicListMenuEventCollecti
         .OnDestroy = MultichoiceDynamicEventShowItem_OnDestroy
     },
     [DYN_MULTICHOICE_CB_SAFARI_DEX] = {0}, // no events: only a different row drawing (see SafariDex_PrintRow)
+    [DYN_MULTICHOICE_CB_PAVILION] = {0},   // the same (see PavilionChallenge_PrintRow)
 };
 
 // ---- Safari office bookshelf (13 December 2026): every SAFARI ZONE species, a POKe BALL beside caught ones.
@@ -107,12 +108,38 @@ static const u8 sSafariDexCaughtBall[] = {
     0x12, 0x11, 0x42, 0x24, 0x12, 0x31, 0x33, 0x23, 0x21, 0x33, 0x33, 0x12, 0x11, 0x22, 0x22, 0x11,
 };
 
-static void SafariDex_PrintRow(u8 windowId, u32 species, u8 y)
+static void PrintRowBall(u8 windowId, bool32 hasBall, u8 y)
 {
-    if (species < NUM_SPECIES && GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
+    if (hasBall)
         BlitBitmapRectToWindow(windowId, sSafariDexCaughtBall, 0, 0, 8, 8, SAFARI_DEX_BALL_X, y + 4, 8, 8);
     else
         FillWindowPixelRect(windowId, PIXEL_FILL(1), SAFARI_DEX_BALL_X, y + 4, 8, 8);
+}
+
+static void SafariDex_PrintRow(u8 windowId, u32 species, u8 y)
+{
+    PrintRowBall(windowId, species < NUM_SPECIES && GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT), y);
+}
+
+// ---- BATTLE PAVILION (31 December 2026): the gym leaders' special challenges, in the phone's order (0 BROCK to 6 BLAINE).
+// The flags follow each other in the same order.
+#define PAVILION_CHALLENGES_COUNT (FLAG_BEAT_PAVILION_CHALLENGE_BLAINE - FLAG_BEAT_PAVILION_CHALLENGE_BROCK + 1)
+
+static void PavilionChallenge_PrintRow(u8 windowId, u32 leader, u8 y)
+{
+    PrintRowBall(windowId, leader < PAVILION_CHALLENGES_COUNT && FlagGet(FLAG_BEAT_PAVILION_CHALLENGE_BROCK + leader), y);
+}
+
+// Specials: the leader in VAR_0x8004
+u16 PavilionChallenge_IsBeaten(void)
+{
+    return FlagGet(FLAG_BEAT_PAVILION_CHALLENGE_BROCK + gSpecialVar_0x8004);
+}
+
+void PavilionChallenge_SetBeaten(void)
+{
+    if (gSpecialVar_0x8004 < PAVILION_CHALLENGES_COUNT)
+        FlagSet(FLAG_BEAT_PAVILION_CHALLENGE_BROCK + gSpecialVar_0x8004);
 }
 
 // Special: puts every species of the SAFARI in VAR_0x8004 (SAFARI_SET_KANTO or SAFARI_SET_HOENN; POKeDEX order) on the dynamic multichoice stack, for
@@ -1051,7 +1078,7 @@ static void DrawMultichoiceMenuDynamic(u8 left, u8 top, u8 argc, struct ListMenu
     {
         width = DisplayTextAndGetWidth(items[i].label, width);
     }
-    if (callbackSet == DYN_MULTICHOICE_CB_SAFARI_DEX)
+    if (callbackSet == DYN_MULTICHOICE_CB_SAFARI_DEX || callbackSet == DYN_MULTICHOICE_CB_PAVILION)
         width += SAFARI_DEX_NAME_SHIFT;
 
     windowHeight = (argc < maxBeforeScroll) ? argc * 2 : maxBeforeScroll * 2;
@@ -1081,6 +1108,11 @@ static void DrawMultichoiceMenuDynamic(u8 left, u8 top, u8 argc, struct ListMenu
     {
         gMultiuseListMenuTemplate.item_X += SAFARI_DEX_NAME_SHIFT;
         gMultiuseListMenuTemplate.itemPrintFunc = SafariDex_PrintRow;
+    }
+    if (callbackSet == DYN_MULTICHOICE_CB_PAVILION)
+    {
+        gMultiuseListMenuTemplate.item_X += SAFARI_DEX_NAME_SHIFT;
+        gMultiuseListMenuTemplate.itemPrintFunc = PavilionChallenge_PrintRow;
     }
 
     taskId = CreateTask(Task_HandleScrollingMultichoiceInput, 80);

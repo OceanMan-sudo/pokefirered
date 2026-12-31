@@ -786,5 +786,6 @@ const u32 gItemIconPalette_ParkBall[] = INCBIN_U32("graphics/items/icon_palettes
 
 const u32 gItemIcon_BottleCap[] = INCBIN_U32("graphics/items/icons/bottle_cap.4bpp.lz");
 const u32 gItemIconPalette_BottleCap[] = INCBIN_U32("graphics/items/icon_palettes/bottle_cap.gbapal.lz");
+const u32 gItemIconPalette_GoldCap[] = INCBIN_U32("graphics/items/icon_palettes/gold_cap.gbapal.lz"); // the BOTTLE CAP's icon
 const u32 gItemIcon_Casteliacone[] = INCBIN_U32("graphics/items/icons/casteliacone.4bpp.lz");
 const u32 gItemIconPalette_Casteliacone[] = INCBIN_U32("graphics/items/icon_palettes/casteliacone.gbapal.lz");

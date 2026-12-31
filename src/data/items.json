@@ -835,7 +835,7 @@
     {
       "english": "LIFE ORB",
       "itemId": "ITEM_LIFE_ORB",
-      "price": 2000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_LIFE_ORB",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nMoves hit harder, but the holder\\nloses a little HP with each hit.",
@@ -851,7 +851,7 @@
     {
       "english": "CHOICE SPECS",
       "itemId": "ITEM_CHOICE_SPECS",
-      "price": 2000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_CHOICE_SPECS",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt boosts SP. ATK, but only one\\nmove can be used.",
@@ -867,7 +867,7 @@
     {
       "english": "CHOICE SCARF",
       "itemId": "ITEM_CHOICE_SCARF",
-      "price": 2000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_CHOICE_SCARF",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt boosts SPEED, but only one\\nmove can be used.",
@@ -963,7 +963,7 @@
     {
       "english": "ROCKY HELMET",
       "itemId": "ITEM_ROCKY_HELMET",
-      "price": 1000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_ROCKY_HELMET",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nAttackers that touch the holder\\nare hurt by it.",
@@ -979,7 +979,7 @@
     {
       "english": "ASSAULT VEST",
       "itemId": "ITEM_ASSAULT_VEST",
-      "price": 2000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_ASSAULT_VEST",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt boosts SP. DEF, but the holder\\ncan't use status moves.",
@@ -1603,7 +1603,7 @@
     {
       "english": "BOTTLE CAP",
       "itemId": "ITEM_BOTTLE_CAP",
-      "price": 0,
+      "price": 8000,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
       "description_english": "A lovely bottle cap that brings out\\na POKéMON's potential. It raises\\none IV of your choice to the max.",
@@ -1633,17 +1633,17 @@
       "secondaryId": 3
     },
     {
-      "english": "????????",
-      "itemId": "ITEM_NONE",
-      "price": 0,
+      "english": "GOLD CAP",
+      "itemId": "ITEM_GOLD_CAP",
+      "price": 40000,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "?????",
+      "description_english": "A gleaming golden bottle cap. It\\nraises all of a POKéMON's IVs to\\nthe max.",
       "importance": 0,
       "registrability": 0,
-      "pocket": "POCKET_ITEMS",
-      "type": "ITEM_TYPE_BAG_MENU",
-      "fieldUseFunc": "FieldUseFunc_OakStopsYou",
+      "pocket": "POCKET_MEDICINE",
+      "type": "ITEM_TYPE_FIELD",
+      "fieldUseFunc": "FieldUseFunc_GoldCap",
       "battleUsage": 0,
       "battleUseFunc": "NULL",
       "secondaryId": 0
@@ -2979,7 +2979,7 @@
     {
       "english": "CHOICE BAND",
       "itemId": "ITEM_CHOICE_BAND",
-      "price": 100,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_CHOICE_BAND",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt powers up one move, which\\nbecomes the only usable one.",

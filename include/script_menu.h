@@ -28,6 +28,8 @@ bool32 MultichoiceDynamic_StackEmpty(void);
 u32 MultichoiceDynamic_StackSize(void);
 void MultichoiceDynamic_PushElement(struct ListMenuItem item);
 void SafariDex_PushList(void);
+u16 PavilionChallenge_IsBeaten(void);
+void PavilionChallenge_SetBeaten(void);
 struct ListMenuItem *MultichoiceDynamic_PopElement(void);
 struct ListMenuItem *MultichoiceDynamic_PeekElement(void);
 struct ListMenuItem *MultichoiceDynamic_PeekElementAt(u32 index);

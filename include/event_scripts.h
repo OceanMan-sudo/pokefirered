@@ -1134,6 +1134,7 @@ extern const u8 BugContest_EventScript_OutOfBalls[];
 extern const u8 BugContest_EventScript_TimesUp[];
 extern const u8 BugContest_EventScript_RetirePrompt[];
 extern const u8 EventScript_BottleCap[];
+extern const u8 EventScript_GoldCap[];
 extern const u8 SafariZone_EventScript_RetirePrompt[];
 extern const u8 SafariZone_EventScript_OutOfBallsMidBattle[];
 extern const u8 SafariZone_EventScript_OutOfBalls[];

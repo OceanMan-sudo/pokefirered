@@ -603,7 +603,7 @@ EventScript_DebugItemFailed::
 
 EventScript_DebugProgress::
 	closemessage
-	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_WonderTradeReady, DebugMenu_Text_HoennLink, DebugMenu_Text_RainbowPass, DebugMenu_Text_HoennSafariDexDone, DebugMenu_Text_SafariHiScore, DebugMenu_Text_HallOfFame, DebugMenu_Text_Kanto150, DebugMenu_Text_BugContest, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 7, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_AllBadges, DebugMenu_Text_BadgesAndHms, DebugMenu_Text_UnlockFlyMap, DebugMenu_Text_Pokedex, DebugMenu_Text_BeatTheChampion, DebugMenu_Text_AllJackpots, DebugMenu_Text_ClearedSilphCo, DebugMenu_Text_CyclingRoadTrainers, DebugMenu_Text_BikeGears, DebugMenu_Text_TrialReset, DebugMenu_Text_TrialBest, DebugMenu_Text_SafariDexDone, DebugMenu_Text_SwapFossil, DebugMenu_Text_WonderTradeReady, DebugMenu_Text_HoennLink, DebugMenu_Text_RainbowPass, DebugMenu_Text_HoennSafariDexDone, DebugMenu_Text_SafariHiScore, DebugMenu_Text_HallOfFame, DebugMenu_Text_Kanto150, DebugMenu_Text_BugContest, DebugMenu_Text_Pavilion, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugBadges
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugHms
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugFly
@@ -625,6 +625,7 @@ EventScript_DebugProgress::
 	goto_if_eq VAR_RESULT, 18, EventScript_DebugHallOfFame
 	goto_if_eq VAR_RESULT, 19, EventScript_DebugKanto150
 	goto_if_eq VAR_RESULT, 20, EventScript_DebugBugContest
+	goto_if_eq VAR_RESULT, 21, EventScript_DebugPavilion
 	goto EventScript_DebugMain
 
 @ RAINBOW PASS as if CELIO had just been given the RUBY (skips that quest): all seven Sevii Islands by ferry, and
@@ -1080,6 +1081,78 @@ EventScript_DebugLegendTory::
 	givemon SPECIES_MINUN, 46
 	call EventScript_DebugBeforeWarp
 	warp MAP_CELADON_PARK_GATEHOUSE, 7, 10
+	waitstate
+	releaseall
+	end
+
+@ The BATTLE PAVILION's special challenges (31 December): both scenes for all seven numbers (every challenge forgotten),
+@ then coming back from a challenge won (the next leader not beaten yet; BLAINE again once all are) or lost
+EventScript_DebugPavilion::
+	setflag FLAG_SYS_GAME_CLEAR
+	settrainerflag TRAINER_GYM_CHALLENGE_BROCK
+	settrainerflag TRAINER_GYM_CHALLENGE_MISTY
+	settrainerflag TRAINER_GYM_CHALLENGE_LT_SURGE
+	settrainerflag TRAINER_GYM_CHALLENGE_ERIKA
+	settrainerflag TRAINER_GYM_CHALLENGE_KOGA
+	settrainerflag TRAINER_GYM_CHALLENGE_SABRINA
+	settrainerflag TRAINER_GYM_CHALLENGE_BLAINE
+	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_PavilionScene, DebugMenu_Text_PavilionFirst, DebugMenu_Text_PavilionWin, DebugMenu_Text_PavilionLose, DebugMenu_Text_Back
+	goto_if_eq VAR_RESULT, 0, EventScript_DebugPavilionScene
+	goto_if_eq VAR_RESULT, 1, EventScript_DebugPavilionFirst
+	goto_if_eq VAR_RESULT, 2, EventScript_DebugPavilionWin
+	goto_if_eq VAR_RESULT, 3, EventScript_DebugPavilionLose
+	goto EventScript_DebugProgress
+
+EventScript_DebugPavilionScene::
+	setflag FLAG_BATTLE_PAVILION_WELCOMED
+	goto EventScript_DebugPavilionReset
+
+EventScript_DebugPavilionFirst::
+	clearflag FLAG_BATTLE_PAVILION_WELCOMED
+EventScript_DebugPavilionReset::
+	clearflag FLAG_PAVILION_CHALLENGE_SCENE
+	clearflag FLAG_PAVILION_CHALLENGE_OFFERED
+	clearflag FLAG_BEAT_PAVILION_CHALLENGE_BROCK
+	clearflag FLAG_BEAT_PAVILION_CHALLENGE_MISTY
+	clearflag FLAG_BEAT_PAVILION_CHALLENGE_LT_SURGE
+	clearflag FLAG_BEAT_PAVILION_CHALLENGE_ERIKA
+	clearflag FLAG_BEAT_PAVILION_CHALLENGE_KOGA
+	clearflag FLAG_BEAT_PAVILION_CHALLENGE_SABRINA
+	clearflag FLAG_BEAT_PAVILION_CHALLENGE_BLAINE
+	clearflag FLAG_PAVILION_SHOP_OPEN
+	clearflag FLAG_PAVILION_SHOP_MET
+	setvar VAR_PAVILION_CHALLENGE, 0
+	call EventScript_DebugBeforeWarp
+	warp MAP_CELADON_PARK_ROSE_COTTAGE, 12, 10
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugPavilionLose::
+	setvar VAR_PAVILION_CHALLENGE, 21
+	goto EventScript_DebugPavilionWarpMan
+
+EventScript_DebugPavilionWin::
+	setvar VAR_PAVILION_CHALLENGE, 11
+	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_BROCK, EventScript_DebugPavilionWarpMan
+	setvar VAR_PAVILION_CHALLENGE, 12
+	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_MISTY, EventScript_DebugPavilionWarpMan
+	setvar VAR_PAVILION_CHALLENGE, 13
+	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_LT_SURGE, EventScript_DebugPavilionWarpMan
+	setvar VAR_PAVILION_CHALLENGE, 14
+	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_ERIKA, EventScript_DebugPavilionWarpMan
+	setvar VAR_PAVILION_CHALLENGE, 15
+	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_KOGA, EventScript_DebugPavilionWarpMan
+	setvar VAR_PAVILION_CHALLENGE, 16
+	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_SABRINA, EventScript_DebugPavilionWarpMan
+	setvar VAR_PAVILION_CHALLENGE, 17
+	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_BLAINE, EventScript_DebugPavilionWarpMan
+EventScript_DebugPavilionWarpMan::
+	setflag FLAG_BATTLE_PAVILION_WELCOMED
+	setflag FLAG_PAVILION_CHALLENGE_SCENE
+	setflag FLAG_PAVILION_CHALLENGE_OFFERED
+	call EventScript_DebugBeforeWarp
+	warp MAP_CELADON_PARK_ROSE_COTTAGE, 11, 3
 	waitstate
 	releaseall
 	end
@@ -1895,6 +1968,21 @@ DebugMenu_Text_LegendMolly::
 
 DebugMenu_Text_LegendTory::
     .string "TORY'S WISH$"
+
+DebugMenu_Text_Pavilion::
+	.string "BATTLE PAVILION$"
+
+DebugMenu_Text_PavilionScene::
+	.string "RESET, ALL 7 NUMBERS$"
+
+DebugMenu_Text_PavilionFirst::
+	.string "RESET, FIRST VISIT$"
+
+DebugMenu_Text_PavilionWin::
+	.string "WIN NEXT CHALLENGE$"
+
+DebugMenu_Text_PavilionLose::
+	.string "LOSE A CHALLENGE$"
 
 DebugMenu_Text_BugContest::
 	.string "BUG CONTEST$"

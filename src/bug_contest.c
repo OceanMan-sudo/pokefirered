@@ -4,6 +4,7 @@
 #include "bug_contest.h"
 #include "constants/battle.h"
 #include "constants/items.h"
+#include "constants/moves.h"
 #include "constants/maps.h"
 #include "constants/songs.h"
 #include "constants/species.h"
@@ -741,4 +742,30 @@ void BottleCap_RaiseIV(void)
     SetMonData(mon, MON_DATA_HP_IV + sBottleCapStats[gSpecialVar_0x8005], &iv);
     CalculateMonStats(mon);
     RemoveBagItem(ITEM_BOTTLE_CAP, 1);
+}
+
+// GOLD CAP (special challenges at the BATTLE PAVILION): all six IVs of party slot VAR_0x8004
+void GoldCap_RaiseAllIVs(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u8 iv = MAX_PER_STAT_IVS;
+    s32 i;
+
+    for (i = 0; i < NUM_STATS; i++)
+        SetMonData(mon, MON_DATA_HP_IV + i, &iv);
+    CalculateMonStats(mon);
+    RemoveBagItem(ITEM_GOLD_CAP, 1);
+}
+
+// With perfect IVs HIDDEN POWER is always DARK, so the script warns about it
+u16 GoldCap_MonKnowsHiddenPower(void)
+{
+    s32 i;
+
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        if (GetMonData(&gPlayerParty[gSpecialVar_0x8004], MON_DATA_MOVE1 + i) == MOVE_HIDDEN_POWER)
+            return TRUE;
+    }
+    return FALSE;
 }

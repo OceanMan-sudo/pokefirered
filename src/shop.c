@@ -639,13 +639,14 @@ static void BuyMenuPrintPriceInList(u8 windowId, u32 item, u8 y)
 
     if (item != INDEX_CANCEL)
     {
-        ConvertIntToDecimalStringN(gStringVar1, ItemId_GetPrice(item), 0, 4);
+        // Up to 5 digits (the original printed 4); a price of 10,000 or more starts one digit further left
+        ConvertIntToDecimalStringN(gStringVar1, ItemId_GetPrice(item), 0, 5);
         x = 4 - StringLength(gStringVar1);
         loc = gStringVar4;
-        while (x-- != 0)
+        while (x-- > 0)
             *loc++ = 0;
         StringExpandPlaceholders(loc, gText_PokedollarVar1);
-        BuyMenuPrint(windowId, FONT_SMALL, gStringVar4, 0x69, y, 0, 0, TEXT_SKIP_DRAW, 1);
+        BuyMenuPrint(windowId, FONT_SMALL, gStringVar4, StringLength(gStringVar1) > 4 ? 0x69 - 5 : 0x69, y, 0, 0, TEXT_SKIP_DRAW, 1);
     }
 }
 

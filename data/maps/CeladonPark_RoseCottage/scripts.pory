@@ -12,16 +12,54 @@ const ROSE_COURT_KOGA = 4
 const ROSE_COURT_SABRINA = 5
 const ROSE_COURT_BLAINE = 6
 const ROSE_COURT_HANG_UP = 100
+const PHONE_LEADERS = 0
+const PHONE_CHALLENGE = 1
+const LOCALID_ROSE_COURT_CHALLENGER = 3
+const LOCALID_ROSE_COURT_SHOPKEEPER = 4
+# VAR_TEMP_2: the scene that plays on entering
+const SCENE_WELCOME = 1
+const SCENE_ALL_NUMBERS = 2
+const SCENE_WELCOME_ALL_NUMBERS = 3
+const SCENE_CHALLENGE_OVER = 4
+# VAR_PAVILION_CHALLENGE: 0 none, 1 to 7 on the way to that leader (BROCK to BLAINE), 11 to 17 won, 21 to 27 lost.
+# A challenge ends with `warp(MAP_CELADON_PARK_ROSE_COTTAGE, 11, 3)`, with one of the last two set
+const CHALLENGE_WON = 10
+const CHALLENGE_LOST = 20
 
 mapscripts CeladonPark_RoseCottage_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
         setflag(FLAG_TEMP_2)
-        if (!flag(FLAG_BATTLE_PAVILION_WELCOMED)) {
-            setvar(VAR_TEMP_2, 1)
+        setflag(FLAG_TEMP_3)
+        setflag(FLAG_TEMP_4)
+        # The challenge man is there from the scene after all seven numbers, the shopkeeper after all seven challenges
+        if (defeated(TRAINER_GYM_CHALLENGE_BROCK) && defeated(TRAINER_GYM_CHALLENGE_MISTY) && defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && defeated(TRAINER_GYM_CHALLENGE_ERIKA) && defeated(TRAINER_GYM_CHALLENGE_KOGA) && defeated(TRAINER_GYM_CHALLENGE_SABRINA) && defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
+            clearflag(FLAG_TEMP_3)
+        }
+        if (flag(FLAG_PAVILION_SHOP_OPEN)) {
+            clearflag(FLAG_TEMP_4)
+        }
+        if (var(VAR_PAVILION_CHALLENGE) > CHALLENGE_WON) {
+            setvar(VAR_TEMP_2, SCENE_CHALLENGE_OVER)
+        } elif (!flag(FLAG_PAVILION_CHALLENGE_SCENE) && defeated(TRAINER_GYM_CHALLENGE_BROCK) && defeated(TRAINER_GYM_CHALLENGE_MISTY) && defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && defeated(TRAINER_GYM_CHALLENGE_ERIKA) && defeated(TRAINER_GYM_CHALLENGE_KOGA) && defeated(TRAINER_GYM_CHALLENGE_SABRINA) && defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
+            if (flag(FLAG_BATTLE_PAVILION_WELCOMED)) {
+                setvar(VAR_TEMP_2, SCENE_ALL_NUMBERS)
+            } else {
+                setvar(VAR_TEMP_2, SCENE_WELCOME_ALL_NUMBERS)
+            }
+        } elif (!flag(FLAG_BATTLE_PAVILION_WELCOMED)) {
+            setvar(VAR_TEMP_2, SCENE_WELCOME)
         }
     }
+    MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE [
+        VAR_TEMP_2, SCENE_CHALLENGE_OVER {
+            turnobject(OBJ_EVENT_ID_PLAYER, DIR_EAST)
+        }
+    ]
     MAP_SCRIPT_ON_FRAME_TABLE [
-        VAR_TEMP_2, 1: RoseCourt_EventScript_Welcome
+        VAR_TEMP_2, SCENE_WELCOME: RoseCourt_EventScript_Welcome
+        VAR_TEMP_2, SCENE_ALL_NUMBERS: RoseCourt_EventScript_AllNumbers
+        VAR_TEMP_2, SCENE_WELCOME_ALL_NUMBERS: RoseCourt_EventScript_WelcomeAllNumbers
+        VAR_TEMP_2, SCENE_CHALLENGE_OVER: RoseCourt_EventScript_ChallengeOver
     ]
 }
 
@@ -32,6 +70,15 @@ script RoseCourt_EventScript_Welcome {
     lockall
     setvar(VAR_TEMP_2, 0)
     setflag(FLAG_BATTLE_PAVILION_WELCOMED)
+    call(RoseCourt_EventScript_GymGuyNotices)
+    msgbox("Yo, champ!")
+    call(RoseCourt_EventScript_WalkToCounter)
+    msgbox(format("Welcome to the CELADON BATTLE PAVILION! We've been waiting for you!\pThis is where powerful TRAINERS come to battle just for the fun of it. No BADGES on the line, just pride!\pMost of them are out seeing KANTO these days. Track them down and beat them, and they'll give you their number.\pThen ring them up on that pay phone, and they'll come running!\pTalk to me anytime you want your POKéMON patched up. It's on the house!", 200))
+    goto(RoseCourt_EventScript_SceneEnd)
+}
+
+# The player at the door mat, the camera on the GYM GUY
+script RoseCourt_EventScript_GymGuyNotices {
     delay(20)
     special(SpawnCameraObject)
     applymovement(OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_CameraUp)
@@ -43,18 +90,190 @@ script RoseCourt_EventScript_Welcome {
     applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_Delay48)
     waitmovement(0)
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox("Yo, champ!")
+    return
+}
+
+script RoseCourt_EventScript_WalkToCounter {
     closemessage
     applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerUp)
     waitmovement(0)
     special(RemoveCameraObject)
     applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerToCounter)
     waitmovement(0)
-    msgbox(format("Welcome to the CELADON BATTLE PAVILION! We've been waiting for you!\pThis is where powerful TRAINERS come to battle just for the fun of it. No BADGES on the line, just pride!\pMost of them are out seeing KANTO these days. Track them down and beat them, and they'll give you their number.\pThen ring them up on that pay phone, and they'll come running!\pTalk to me anytime you want your POKéMON patched up. It's on the house!", 200))
+    return
+}
+
+script RoseCourt_EventScript_SceneEnd {
     closemessage
     textcolor(NPC_TEXT_COLOR_DEFAULT)
     releaseall
     end
+}
+
+# ---------- The special challenges (owner, 31 December 2026; docs/owner_notes/2026-12-31_pavilion_special_challenges.md) ----------
+
+# Once, on entering with all seven leaders' numbers
+script RoseCourt_EventScript_AllNumbers {
+    lockall
+    setvar(VAR_TEMP_2, 0)
+    setflag(FLAG_PAVILION_CHALLENGE_SCENE)
+    call(RoseCourt_EventScript_GymGuyNotices)
+    msgbox("Yo, champ! Get over here!")
+    call(RoseCourt_EventScript_WalkToCounter)
+    msgbox(format("You did it! You've got the number of every GYM LEADER in KANTO!\pWord's gotten out, too. This place is really taking off! Other strong TRAINERS are coming by to drop off their numbers for a battle!\pWe're so busy, we even have a new receptionist!", 200))
+    goto(RoseCourt_EventScript_NewReceptionist)
+}
+
+# The first visit, when it comes after all seven numbers
+script RoseCourt_EventScript_WelcomeAllNumbers {
+    lockall
+    setvar(VAR_TEMP_2, 0)
+    setflag(FLAG_BATTLE_PAVILION_WELCOMED)
+    setflag(FLAG_PAVILION_CHALLENGE_SCENE)
+    call(RoseCourt_EventScript_GymGuyNotices)
+    msgbox("Yo, champ!")
+    call(RoseCourt_EventScript_WalkToCounter)
+    msgbox(format("Welcome to the CELADON BATTLE PAVILION! We've been waiting for you!\pThis is where powerful TRAINERS come to battle just for the fun of it. No BADGES on the line, just pride!\pNow, here's how it works. You track down the GYM LEADERS all over KANTO, beat them, and get their…", 200))
+    closemessage
+    playse(SE_PIN)
+    applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_Delay48)
+    waitmovement(0)
+    msgbox(format("Hold on. You already have all seven?!\pI had a whole speech ready! There were hand gestures!\pWell, that saves us some time. Just ring them up on that pay phone, and they'll come running!\pTalk to me anytime you want your POKéMON patched up. It's on the house!\pOh, and that's our new receptionist over there.", 200))
+    goto(RoseCourt_EventScript_NewReceptionist)
+}
+
+script RoseCourt_EventScript_NewReceptionist {
+    closemessage
+    applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_WalkInPlaceFasterUp)
+    waitmovement(0)
+    delay(50)
+    applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_WalkInPlaceFasterDown)
+    waitmovement(0)
+    delay(20)
+    msgbox(format("…I didn't hire a receptionist.\pI don't know who he is. I don't know how he got in. I locked up last night, and this morning, there he was!\pHe says he's cooked up some special challenges, just for you. He's awfully excited about this, champ.\pAnd then there's the laugh…", 200))
+    closemessage
+    delay(30)
+    msgbox("RECEPTIONIST: Mwah hah hah hah!")
+    closemessage
+    playse(SE_PIN)
+    applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_ROSE_COURT_GYM_GUY, RoseCourt_Movement_GymGuyJumps)
+    waitmovement(0)
+    delay(20)
+    msgbox(format("GYM GUY: There it is again! He's been at it all morning!\pGo and see what he wants, will you? You've got a whole counter between you and him. I'm stuck on this side!", 200))
+    goto(RoseCourt_EventScript_SceneEnd)
+}
+
+movement RoseCourt_Movement_GymGuyJumps {
+    jump_in_place_down * 2
+}
+
+script RoseCourt_EventScript_Challenger {
+    lock
+    faceplayer
+    if (!flag(FLAG_PAVILION_CHALLENGE_OFFERED)) {
+        setflag(FLAG_PAVILION_CHALLENGE_OFFERED)
+        msgbox(format("Greetings, CHAMPION. I've been looking forward to this.\pI have prepared some special challenges. The GYM LEADERS of KANTO have all agreed to take part.\pThe rules are simple. Every POKéMON battles at level 50. Six against six. And no items from your BAG!\pPick CHALLENGE on that pay phone, and a LEADER will tell you where to meet.\pWin, and I'll have a prize for you. Beat all seven, and there's a special reward.\pI'll be honest with you. These will be some of the hardest battles you've ever had. Heh… I can't wait to see how you do!", 200))
+    } elif (flag(FLAG_PAVILION_SHOP_OPEN)) {
+        msgbox(format("You've beaten all seven of my challenges, CHAMPION, and the LEADERS still want more!\pPick CHALLENGE on that pay phone whenever you feel like another go.", 200))
+    } else {
+        msgbox(format("Ready for a challenge? Pick CHALLENGE on that pay phone, and a LEADER will tell you where to meet.\pLevel 50, six against six, and no items from your BAG. Good luck!", 200))
+    }
+    release
+    end
+}
+
+# Back from a challenge, in front of the man
+script RoseCourt_EventScript_ChallengeOver {
+    lockall
+    setvar(VAR_TEMP_2, 0)
+    copyvar(VAR_TEMP_1, VAR_PAVILION_CHALLENGE)
+    setvar(VAR_PAVILION_CHALLENGE, 0)
+    special(HealPlayerParty)
+    delay(30)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    if (var(VAR_TEMP_1) > CHALLENGE_LOST) {
+        msgbox(format("Tough, wasn't it? That's what makes it a challenge!\pYour POKéMON are all patched up, so try again whenever you're ready.", 200))
+        goto(RoseCourt_EventScript_SceneEnd)
+    }
+    subvar(VAR_TEMP_1, 11) # 0 BROCK to 6 BLAINE
+    copyvar(VAR_0x8004, VAR_TEMP_1)
+    specialvar(VAR_RESULT, PavilionChallenge_IsBeaten)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("Another win! I have no more prizes for that one, but what a battle it must have been.", 200))
+        goto(RoseCourt_EventScript_SceneEnd)
+    }
+    msgbox(format("You won! I knew that would be a good one.\pA deal is a deal. Here is your prize.", 200))
+    checkitemspace(ITEM_GOLD_CAP, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Oh, your BAG is full! Make some room, then win that one again, and the prize is yours.", 200))
+        goto(RoseCourt_EventScript_SceneEnd)
+    }
+    giveitem(ITEM_GOLD_CAP)
+    copyvar(VAR_0x8004, VAR_TEMP_1)
+    special(PavilionChallenge_SetBeaten)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("It brings out everything a POKéMON has to give. Use it well.", 200))
+    if (!flag(FLAG_PAVILION_SHOP_OPEN) && flag(FLAG_BEAT_PAVILION_CHALLENGE_BROCK) && flag(FLAG_BEAT_PAVILION_CHALLENGE_MISTY) && flag(FLAG_BEAT_PAVILION_CHALLENGE_LT_SURGE) && flag(FLAG_BEAT_PAVILION_CHALLENGE_ERIKA) && flag(FLAG_BEAT_PAVILION_CHALLENGE_KOGA) && flag(FLAG_BEAT_PAVILION_CHALLENGE_SABRINA) && flag(FLAG_BEAT_PAVILION_CHALLENGE_BLAINE)) {
+        goto(RoseCourt_EventScript_AllChallengesWon)
+    }
+    goto(RoseCourt_EventScript_SceneEnd)
+}
+
+script RoseCourt_EventScript_AllChallengesWon {
+    closemessage
+    playse(SE_PIN)
+    applymovement(LOCALID_ROSE_COURT_CHALLENGER, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_ROSE_COURT_CHALLENGER, Common_Movement_Delay48)
+    waitmovement(0)
+    msgbox(format("All seven! I made those challenges as tough as I could, and you beat every one of them. I couldn't be happier!\pNow, a promise is a promise. A colleague of mine deals in rare and powerful items.\pShe only sells to the very best, and that would be you.", 200))
+    closemessage
+    # Her sprite has no walking frames, so she comes in while the screen is black
+    fadescreen(FADE_TO_BLACK)
+    setflag(FLAG_PAVILION_SHOP_OPEN)
+    clearflag(FLAG_TEMP_4)
+    addobject(LOCALID_ROSE_COURT_SHOPKEEPER)
+    playse(SE_EXIT)
+    waitse
+    delay(40)
+    fadescreen(FADE_FROM_BLACK)
+    goto(RoseCourt_EventScript_SceneEnd)
+}
+
+script RoseCourt_EventScript_Shopkeeper {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    lock
+    faceplayer
+    if (flag(FLAG_PAVILION_SHOP_MET)) {
+        message(RoseCourt_Text_ShopWelcomeBack)
+    } else {
+        setflag(FLAG_PAVILION_SHOP_MET)
+        msgbox(format("Welcome, CHAMPION! I deal in rare and powerful items, the kind that can turn a battle around.\pI don't sell to just anyone, but you've more than proven yourself.", 200))
+        message(RoseCourt_Text_ShopFirstTime)
+    }
+    waitmessage
+    pokemart(RoseCourt_PavilionShop)
+    msgbox(format("Come back anytime. The strongest TRAINERS always do!", 200))
+    release
+    end
+}
+
+text RoseCourt_Text_ShopWelcomeBack { format("Welcome back, CHAMPION! Care to see my rare and powerful items?", 200) }
+text RoseCourt_Text_ShopFirstTime { format("They aren't cheap, but true power never is. Please, take a look!", 200) }
+
+mart RoseCourt_PavilionShop {
+    ITEM_CHOICE_BAND
+    ITEM_CHOICE_SPECS
+    ITEM_CHOICE_SCARF
+    ITEM_LIFE_ORB
+    ITEM_ASSAULT_VEST
+    ITEM_ROCKY_HELMET
+    ITEM_BOTTLE_CAP
+    ITEM_GOLD_CAP
 }
 
 movement RoseCourt_Movement_CameraUp {
@@ -75,6 +294,10 @@ script RoseCourt_EventScript_GymGuy {
     faceplayer
     if (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA) && !defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
         msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThere are powerful TRAINERS out there all over KANTO. Beat one, and you'll get their number!", 200))
+    } elif (flag(FLAG_PAVILION_SHOP_OPEN)) {
+        msgbox(format("Yo, CHAMPION! You won all seven special challenges! What a run!\pThe LEADERS can't stop talking about those battles. They'd love another go, so pick up that phone anytime!", 200))
+    } elif (flag(FLAG_PAVILION_CHALLENGE_SCENE)) {
+        msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pHaving fun? Call up a LEADER for a rematch, or take on a special challenge. Either way, you're in for a great battle!", 200))
     } else {
         msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pFeel like a rematch? Just pick up that pay phone and call someone!", 200))
     }
@@ -103,10 +326,36 @@ script RoseCourt_EventScript_PayPhone {
     showmoneybox(0, 0)
     message(RoseCourt_Text_PayPhone)
     waitmessage
+    goto(RoseCourt_EventScript_PhoneMenu)
+}
+
+# LEADERS, CHALLENGE, HANG UP. Visitors and virtual matches come here later (owner)
+script RoseCourt_EventScript_PhoneMenu {
+    call(RoseCourt_EventScript_PhoneMenuList)
+    switch (var(VAR_RESULT)) {
+        case PHONE_LEADERS:
+            goto(RoseCourt_EventScript_PhoneLeaders)
+        case PHONE_CHALLENGE:
+            goto(RoseCourt_EventScript_PhoneChallenge)
+    }
+    goto(RoseCourt_EventScript_PhoneExit)
+}
+
+# TODO: no challenge can be fought yet, so each only says so, and costs nothing
+script RoseCourt_EventScript_PhoneChallenge {
+    call(RoseCourt_EventScript_ChallengeList)
+    if (var(VAR_RESULT) >= ROSE_COURT_HANG_UP) {
+        goto(RoseCourt_EventScript_PhoneMenu)
+    }
+    msgbox("(This challenge isn't built yet.)")
+    goto(RoseCourt_EventScript_PhoneExit)
+}
+
+script RoseCourt_EventScript_PhoneLeaders {
     call(RoseCourt_EventScript_PhoneNumbers)
     copyvar(VAR_TEMP_1, VAR_RESULT)
     if (var(VAR_TEMP_1) >= ROSE_COURT_HANG_UP) {
-        goto(RoseCourt_EventScript_PhoneExit)
+        goto(RoseCourt_EventScript_PhoneMenu)
     }
     checkmoney(50)
     if (var(VAR_RESULT) == FALSE) {
@@ -152,7 +401,10 @@ script RoseCourt_EventScript_PhoneExit {
     end
 }
 
-# Only the leaders beaten so far are listed. B hangs up too (127)
+# Only the leaders beaten so far are listed. B goes back too (127), and hangs up in the first menu.
+# CHALLENGE needs all seven numbers anyway (the man who offers it does), so it lists everyone, with a POKe BALL beside
+# those beaten. Until the first challenge is built it only shows once one is beaten, which only the debug menu can do:
+# then change the line in PhoneMenuList to FLAG_PAVILION_CHALLENGE_OFFERED
 raw `
 @ the same numbers as the constants above
 .set ROSE_COURT_BROCK, 0
@@ -164,6 +416,39 @@ raw `
 .set ROSE_COURT_BLAINE, 6
 .set ROSE_COURT_HANG_UP, 100
 
+RoseCourt_EventScript_PhoneMenuList::
+	dynmultipush RoseCourt_Text_PhoneLeaders, 0
+	call RoseCourt_EventScript_TryPushChallenge
+	dynmultipush CeladonCity_DepartmentStore_1F_Text_PhoneHangUp, ROSE_COURT_HANG_UP
+	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+
+RoseCourt_EventScript_TryPushChallenge::
+	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_BROCK, RoseCourt_EventScript_PushChallenge
+	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_MISTY, RoseCourt_EventScript_PushChallenge
+	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_LT_SURGE, RoseCourt_EventScript_PushChallenge
+	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_ERIKA, RoseCourt_EventScript_PushChallenge
+	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_KOGA, RoseCourt_EventScript_PushChallenge
+	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_SABRINA, RoseCourt_EventScript_PushChallenge
+	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_BLAINE, RoseCourt_EventScript_PushChallenge
+	return
+
+RoseCourt_EventScript_PushChallenge::
+	dynmultipush RoseCourt_Text_PhoneChallenge, 1
+	return
+
+RoseCourt_EventScript_ChallengeList::
+	call RoseCourt_EventScript_PushBrock
+	call RoseCourt_EventScript_PushMisty
+	call RoseCourt_EventScript_PushLtSurge
+	call RoseCourt_EventScript_PushErika
+	call RoseCourt_EventScript_PushKoga
+	call RoseCourt_EventScript_PushSabrina
+	call RoseCourt_EventScript_PushBlaine
+	dynmultipush RoseCourt_Text_PhoneBack, ROSE_COURT_HANG_UP
+	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_PAVILION
+	return
+
 RoseCourt_EventScript_PhoneNumbers::
 	call_if_defeated TRAINER_GYM_CHALLENGE_BROCK, RoseCourt_EventScript_PushBrock
 	call_if_defeated TRAINER_GYM_CHALLENGE_MISTY, RoseCourt_EventScript_PushMisty
@@ -172,7 +457,7 @@ RoseCourt_EventScript_PhoneNumbers::
 	call_if_defeated TRAINER_GYM_CHALLENGE_KOGA, RoseCourt_EventScript_PushKoga
 	call_if_defeated TRAINER_GYM_CHALLENGE_SABRINA, RoseCourt_EventScript_PushSabrina
 	call_if_defeated TRAINER_GYM_CHALLENGE_BLAINE, RoseCourt_EventScript_PushBlaine
-	dynmultipush CeladonCity_DepartmentStore_1F_Text_PhoneHangUp, ROSE_COURT_HANG_UP
+	dynmultipush RoseCourt_Text_PhoneBack, ROSE_COURT_HANG_UP
 	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	return
 
@@ -204,6 +489,10 @@ RoseCourt_EventScript_PushBlaine::
 	dynmultipush RoseCourt_Text_PhoneBlaine, ROSE_COURT_BLAINE
 	return
 `
+
+text RoseCourt_Text_PhoneLeaders { "LEADERS" }
+text RoseCourt_Text_PhoneChallenge { "CHALLENGE" }
+text RoseCourt_Text_PhoneBack { "BACK" }
 
 text RoseCourt_Text_PhoneBrock {
     "BROCK"

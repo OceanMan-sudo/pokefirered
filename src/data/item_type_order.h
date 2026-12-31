@@ -164,6 +164,7 @@ static const u16 sItemTypeOrder[] =
     ITEM_SMOOTHIE,
     ITEM_COLD_BREW,
     // Medicine: permanent boosts
+    ITEM_GOLD_CAP,
     ITEM_BOTTLE_CAP,
     ITEM_RARE_CANDY,
     ITEM_HP_UP,

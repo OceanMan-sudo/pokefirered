@@ -554,4 +554,8 @@ gSpecials::
 	def_special BottleCap_CheckMon
 	def_special BottleCap_GetIV
 	def_special BottleCap_RaiseIV
+	def_special GoldCap_RaiseAllIVs
+	def_special GoldCap_MonKnowsHiddenPower
+	def_special PavilionChallenge_IsBeaten
+	def_special PavilionChallenge_SetBeaten
 gSpecialsEnd::

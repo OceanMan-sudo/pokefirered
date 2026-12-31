@@ -75,6 +75,7 @@ static void UseDexNavFromBag(void);
 static void Task_UseDexNavFromField(u8 taskId);
 static void ItemUseOnFieldCB_PortablePc(u8 taskId);
 static void ItemUseOnFieldCB_BottleCap(u8 taskId);
+static void ItemUseOnFieldCB_GoldCap(u8 taskId);
 static void Task_BattleUse_StatBooster_DelayAndPrint(u8 taskId);
 static void Task_BattleUse_StatBooster_WaitButton_ReturnToBattle(u8 taskId);
 
@@ -844,6 +845,19 @@ void FieldUseFunc_BottleCap(u8 taskId)
 static void ItemUseOnFieldCB_BottleCap(u8 taskId)
 {
     ScriptContext_SetupScript(EventScript_BottleCap);
+    DestroyTask(taskId);
+}
+
+// GOLD CAP: the same for all six stats at once (EventScript_GoldCap)
+void FieldUseFunc_GoldCap(u8 taskId)
+{
+    sItemUseOnFieldCB = ItemUseOnFieldCB_GoldCap;
+    SetUpItemUseOnFieldCallback(taskId);
+}
+
+static void ItemUseOnFieldCB_GoldCap(u8 taskId)
+{
+    ScriptContext_SetupScript(EventScript_GoldCap);
     DestroyTask(taskId);
 }
 

@@ -557,17 +557,17 @@
 #define FLAG_SMASHED_VERMILION_SEAPATH_ROCK_1 0x217 // was FLAG_0x217: a ROCK SMASH rock before SEASIDE CAVERN, gone for good once smashed (owner, 31 December 2026)
 #define FLAG_SMASHED_VERMILION_SEAPATH_ROCK_2 0x218 // was FLAG_0x218: a ROCK SMASH rock before SEASIDE CAVERN, gone for good once smashed (owner, 31 December 2026)
 #define FLAG_SMASHED_VERMILION_SEAPATH_ROCK_3 0x219 // was FLAG_0x219: a ROCK SMASH rock before SEASIDE CAVERN, gone for good once smashed (owner, 31 December 2026)
-#define FLAG_0x21A               0x21A
-#define FLAG_0x21B               0x21B
-#define FLAG_0x21C               0x21C
-#define FLAG_0x21D               0x21D
-#define FLAG_0x21E               0x21E
-#define FLAG_0x21F               0x21F
-#define FLAG_0x220               0x220
-#define FLAG_0x221               0x221
-#define FLAG_0x222               0x222
-#define FLAG_0x223               0x223
-#define FLAG_0x224               0x224
+#define FLAG_PAVILION_CHALLENGE_SCENE               0x21A
+#define FLAG_PAVILION_CHALLENGE_OFFERED             0x21B
+#define FLAG_BEAT_PAVILION_CHALLENGE_BROCK          0x21C
+#define FLAG_BEAT_PAVILION_CHALLENGE_MISTY          0x21D
+#define FLAG_BEAT_PAVILION_CHALLENGE_LT_SURGE       0x21E
+#define FLAG_BEAT_PAVILION_CHALLENGE_ERIKA          0x21F
+#define FLAG_BEAT_PAVILION_CHALLENGE_KOGA           0x220
+#define FLAG_BEAT_PAVILION_CHALLENGE_SABRINA        0x221
+#define FLAG_BEAT_PAVILION_CHALLENGE_BLAINE         0x222
+#define FLAG_PAVILION_SHOP_OPEN                     0x223
+#define FLAG_PAVILION_SHOP_MET                      0x224
 #define FLAG_0x225               0x225
 #define FLAG_0x226               0x226
 #define FLAG_0x227               0x227

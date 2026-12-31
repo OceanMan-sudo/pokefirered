@@ -8,6 +8,10 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 
 | Number | Name | Used by |
 |---|---|---|
+| 0x21A, 0x21B | `FLAG_PAVILION_CHALLENGE_SCENE`, `FLAG_PAVILION_CHALLENGE_OFFERED` | BATTLE PAVILION: the scene for all seven numbers has played; the challenge man has explained the challenges (31 December) |
+| 0x21C to 0x222 | `FLAG_BEAT_PAVILION_CHALLENGE_BROCK` to `_BLAINE` | That leader's special challenge is won: a POKe BALL on the phone. Keep the seven together and in this order (31 December) |
+| 0x223, 0x224 | `FLAG_PAVILION_SHOP_OPEN`, `FLAG_PAVILION_SHOP_MET` | BATTLE PAVILION: the shopkeeper has come (all seven won); she has introduced herself (31 December). **Next free flag: 0x225** |
+| 0x40C3 | `VAR_PAVILION_CHALLENGE` (a variable) | 0 none, 1 to 7 on the way to that leader, 11 to 17 won, 21 to 27 lost (31 December). **Next free variable: 0x40C4** |
 | 0x40B1 | `VAR_ENTEI` (was `VAR_0x40B1`, a variable) | ENTEI: 0 not seen, 1 waits in the crater, 2 beaten and gone until the next Hall of Fame, 3 caught (29 December). Next free variable: 0x40BD (check first) |
 | 0x40BD | `VAR_JIRACHI_QUEST` (was `VAR_0x40BD`, a variable) | JIRACHI quest: 1 the CLEFAIRY left Mt. Moon, 2 the wishes are open, 3 has JIRACHI (29 December) |
 | 0x40B3 | `VAR_CELEBI_QUEST` (was `VAR_0x40B3`, a variable) | CELEBI event: 1 OAK gave the GS BALL, 2-4 during the event, 5 has CELEBI, 6 OAK saw it (29 December) |
@@ -20,15 +24,15 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x20C, 0x20D | `FLAG_HIDE_CELADON_PARK_NET_BALL`, `FLAG_HIDE_CELADON_PARK_MIRACLE_SEED` (were `FLAG_0x20C`, `FLAG_0x20D`) | CELADON PARK item balls (29 December). |
 | 0x20E | `FLAG_JIRACHI_TOLD_WISH_RIGHT` (was `FLAG_0x20E`) | The right CLEFAIRY has played its chime for the finished wish (TORY's, 30 December) |
 | 0x20F | `FLAG_TORY_MET_DEOXYS` (was `FLAG_0x20F`) | CELADON PARK: TORY has met DEOXYS again (30 December) |
-| 0x217 to 0x219 | `FLAG_SMASHED_VERMILION_SEAPATH_ROCK_1` to `_3` (were `FLAG_0x217` to `_0x219`) | The same for the three rocks before SEASIDE CAVERN (31 December). Next free: 0x21A |
+| 0x217 to 0x219 | `FLAG_SMASHED_VERMILION_SEAPATH_ROCK_1` to `_3` (were `FLAG_0x217` to `_0x219`) | The same for the three rocks before SEASIDE CAVERN (31 December). |
 | 0x214 to 0x216 | `FLAG_SMASHED_CINNABAR_BEACH_ROCK_1` to `_3` (were `FLAG_0x214` to `_0x216`) | The three ROCK SMASH rocks before CINNABAR VOLCANO: gone for good once smashed (31 December).  |
 | 0x213 | `FLAG_TUTOR_HEAT_WAVE` (was `FLAG_0x213`) | BLAINE has taught HEAT WAVE; unlocks it at the prize room (31 December). |
-| 0x40C2 | `VAR_BLAINE_QUEST` (was `VAR_0x40C2`, a variable) | 0 not met, 1 "BLAKE" waits in the crater, 2 volcano calm, on the beach, 3 in the crater for the battle, until it is won (31 December). Next free variable: 0x40C3 |
+| 0x40C2 | `VAR_BLAINE_QUEST` (was `VAR_0x40C2`, a variable) | 0 not met, 1 "BLAKE" waits in the crater, 2 volcano calm, on the beach, 3 in the crater for the battle, until it is won (31 December). |
 | 0x212 | `FLAG_BATTLE_PAVILION_WELCOMED` (was `FLAG_0x212`) | The GYM GUY has explained the BATTLE PAVILION on the first visit (30 December) |
 | 0x211 | `FLAG_GYM_CHALLENGE_LEVEL_UP` (was `FLAG_0x211`) | Entered the League again as Champion: the gym leaders met after the Champion are 3 levels higher (30 December) |
 | 0x210 | `FLAG_JIRACHI_TOLD_WISH_BOTTOM` (was `FLAG_0x210`) | The bottom CLEFAIRY has played its chime for the finished wish (CLIVE's, 30 December) |
 | 0x207 | `FLAG_HIDE_VERMILION_SEAPATH_CHERI_BERRY` (was `FLAG_0x207`) | VERMILION SEAPATH item ball (29 December) |
-| 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x21A to 0x22F are free too |
+| 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x225 to 0x22F are free too |
 | 0x201 | `FLAG_HIDE_CINNABAR_VOLCANO_CHARCOAL` (was `FLAG_0x201`) | CINNABAR VOLCANO, second room's item ball (29 December) |
 | 0x202 | `FLAG_VISITED_CINNABAR_VOLCANO` (was `FLAG_0x202`) | Town Map: set on entering (29 December) |
 | 0x203 | `FLAG_HIDE_THUNDER_CAVERN_MAGNET` (was `FLAG_0x203`) | SEASIDE CAVERN, second item ball: MAGNET (29 December) |
