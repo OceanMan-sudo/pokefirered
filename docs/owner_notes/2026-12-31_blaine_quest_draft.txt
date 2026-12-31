@@ -1,0 +1,279 @@
+BLAINE'S QUEST: DIALOGUE DRAFT (Claude, 31 December 2026, for the owner to edit)
+
+[Square brackets] are what happens on screen. Each line is its own text box or two.
+
+
+==================================================
+1. CINNABAR GYM, AFTER HE HAS LEFT
+==================================================
+BLAINE leaves for good once ENTEI is caught, you have the 8th badge and you have his TM.
+
+GYM GUY (until the quest is done):
+BLAINE's out. He said he had "volcano business" on CINNABAR BEACH.
+Then he asked me if blond was his color. I didn't ask.
+
+GYM GUY (after the quest):
+BLAINE says he's done with the GYM for now. He'd rather be on the beach!
+
+
+==================================================
+2. THE BEACH, WHILE THE VOLCANO IS RESTLESS
+==================================================
+[The ground rumbles once each time you arrive.]
+
+HIKER:
+Every time this mountain rumbled, something used to roar back.
+Now it rumbles, and nothing answers. I don't like that one bit.
+
+BEAUTY:
+Is it me, or are the flowers wilting? The ground is much too hot!
+
+SWIMMER (on the sand):
+Ow! Ow! Ow! The sand's never been THIS warm!
+
+FAT MAN:
+Sun, sand and a mild sense of doom!
+...Maybe the SEVII ISLANDS aren't so bad.
+
+TUBER BOY:
+Why is Mister BLAINE wearing a wig?
+
+TUBER GIRL:
+My sand volcano fell down. Is the real one going to fall down, too?
+
+SAILOR:
+I've got my boat ready to go. If that mountain blows, I'm not staying to watch!
+
+SWIMMER (in the water):
+I'm still floating with a purpose.
+The purpose is staying away from that volcano.
+
+DRINK STALL:
+Business is booming!
+...Sorry. Poor choice of words.
+
+
+==================================================
+3. BLAINE IN DISGUISE, FIRST TALK
+==================================================
+Why, hello there, young stranger!
+We have never met. Not once! Certainly not in a GYM!
+The name's BLA...
+...KE. BLAKE! Just a simple beach bum. Hah!
+
+[Rumble. He looks at the volcano, then back at you.]
+
+Did you feel that? The volcano's been acting up for days.
+They say a great POKéMON lives in the crater. Its roar keeps the fire below at peace.
+But I went up to check, and it's gone! Vanished!
+Now, what kind of fool would go and take a...
+
+[He stops. "!" over his head. A pause.]
+
+...You have a very guilty face.
+You caught ENTEI, didn't you?
+
+[A pause.]
+
+You CAUGHT the POKéMON that was holding the VOLCANO together?!
+And you didn't stop to think about it? Not even for a second?!
+
+[He runs in a small circle, then stops in front of you.]
+
+If that mountain blows, there'll be nothing left of CINNABAR but the POKéMON CENTER!
+
+[A pause. He calms down.]
+
+Ahem. All right. No need to panic. I'm calm. You're calm.
+Meet me in the crater, and bring ENTEI with you!
+Oh, and one more thing...
+Hah! You better have BURN HEAL!
+
+[He hurries off to the left and is gone once he is off screen.]
+
+
+==================================================
+4. THE CRATER
+==================================================
+He stands where ENTEI stood, still in disguise.
+
+WITHOUT ENTEI IN YOUR PARTY:
+There you are! And ENTEI is...?
+...You left it behind? The ONE thing I asked you to bring?!
+Go and get it! I'll just stay here. With the lava.
+
+WITH ENTEI:
+You made it! And just in time!
+
+[A long rumble. The screen flashes red.]
+
+It's getting worse! Quickly, send out ENTEI!
+
+[ENTEI comes out of its ball between you and the lava.]
+
+ENTEI: Gwoooooar!
+
+[Fire bursts up around the crater, with red flashes. One burst lands on BLAINE.]
+
+Hah! Magnificent! Look at those flames! I can feel the heat from here!
+...I can REALLY feel the heat from here.
+Do you smell something burning?
+
+["!" over his head.]
+
+MY WIG! MY WIG IS ON FIRE!
+
+[He runs back and forth across the platform.]
+
+HOT! HOT! HOT! HOT!
+
+[ENTEI hops and roars again.]
+
+ENTEI: GWOOOOOOAR!
+
+[A white flash. The rumbling stops and it goes quiet. BLAINE stands there as himself.]
+
+...It stopped. The volcano's gone quiet!
+
+[He turns to you.]
+
+And now, prepare yourself, child! For I am no simple beach bum!
+It was I all along! BLAINE, the red-hot LEADER of CINNABAR GYM!
+
+[A pause. Nothing happens.]
+
+...You're supposed to gasp.
+Did I fool you?   YES / NO
+
+  YES:
+  Hah! I knew it! A flawless disguise!
+  ...Why is ENTEI shaking its head?
+
+  NO:
+  (goes straight on)
+
+What do you mean, you knew the whole time?!
+
+[A pause.]
+
+...The kid on the beach knew, too?
+
+BURN HEAL (one of these three):
+
+  YOU HAVE A BURN HEAL:
+  Now, about that BURN HEAL...
+  [You hand over a BURN HEAL.]
+  Ahhh. That's the stuff.
+
+  NO BURN HEAL, BUT A RAWST BERRY:
+  Now, about that BURN HEAL...
+  A RAWST BERRY? That'll do nicely!
+  [You hand over a RAWST BERRY.]
+  Ahhh. That's the stuff.
+
+  NEITHER:
+  Now, about that BURN HEAL...
+  You don't have one? I've been telling you since the day we met!
+  ...I'm fine. This is fine.
+
+THEN:
+Joking aside, thank you, {PLAYER}. And thank you, ENTEI.
+I've lived on this island since before the LAB was built. I'd hate to have seen it go.
+ENTEI's roar should keep the volcano asleep for a long, long time.
+Come and see me on the beach. I owe you both!
+
+[ENTEI goes back into its ball. BLAINE walks out.]
+
+
+==================================================
+5. BACK ON THE BEACH, HEAT WAVE
+==================================================
+He is himself now, on the same spot as before.
+
+Hah! There's the hero of CINNABAR!
+After a day like that, there's only one fitting reward. I'll teach a POKéMON of yours HEAT WAVE!
+It scorches everything in front of it. Wigs included!
+Would you like me to teach it?   YES / NO
+
+  NO:
+  Hah! Come back when you've warmed up to the idea!
+
+  YES:
+  [The usual "can only be learned once" question.]
+  Hah! Which POKéMON can take the heat?
+
+  TAUGHT:
+  Splendid! Now that's what I call red-hot!
+
+AFTERWARDS, BEFORE THE CHAMPION:
+Hah! The volcano's asleep, the sand's warm, and my head can finally breathe!
+You're heading for the POKéMON LEAGUE, aren't you?
+Come back as the CHAMPION, and I'll show you a REAL eruption!
+
+
+THE BEACH PEOPLE, ONCE IT IS OVER (then their old lines return, where they still fit)
+
+HIKER:
+I heard that roar again! Louder than ever!
+Then the mountain went as quiet as a SNORLAX.
+
+TUBER BOY:
+Mister BLAINE isn't wearing his wig anymore. I liked it.
+
+TUBER GIRL:
+I'm building a new sand volcano! This one's sleeping, just like the real one.
+
+
+==================================================
+6. AFTER THE CHAMPION
+==================================================
+ON THE BEACH:
+Hah! So the CHAMPION returns!
+I've been waiting for this. A battle like ours deserves a proper stage!
+Meet me in the crater, {PLAYER}!
+And you better have...
+...You know what? You know.
+
+[He hurries off, as before.]
+
+IN THE CRATER:
+Hah! Lava on every side, and ENTEI's own ground beneath our feet!
+No quizzes. No locked doors. No disguises!
+Are you ready to burn, {PLAYER}?   YES / NO
+
+  NO:
+  Hah! Go and cool off, then. I'm not going anywhere!
+
+  YES:
+  Then let's make this mountain jealous!
+
+BEATEN:
+Burned down to nothing... again! Not even my eyebrows remain!
+
+AFTER THE BATTLE:
+Hah! I haven't felt a fire like that in years!
+We GYM LEADERS have a place to battle in CELADON PARK, the BATTLE PAVILION.
+Here, take my number. Call me whenever you want to turn up the heat!
+[{PLAYER} got BLAINE's phone number!]
+Now, if you'll excuse me, there's a beach chair with my name on it.
+My real name!
+
+[He walks out.]
+
+ON THE BEACH FOR GOOD:
+Hah! Sun, sand and a sleeping volcano. What more could an old man want?
+...A new wig, perhaps.
+
+
+==================================================
+7. BATTLE PAVILION
+==================================================
+WHEN HE ARRIVES:
+Hah! You called for some heat?
+I hope they have a fire extinguisher in here!
+
+BEATEN:
+Snuffed out again!
+
+LEAVING:
+Hah! Call again soon. I never burn out for long!

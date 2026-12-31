@@ -1,6 +1,6 @@
 # BLAINE's quest at CINNABAR VOLCANO
 
-**State: idea and Claude's first answer (31 December 2026). Nothing is built. Waiting for the owner's decisions.** Belongs to the [gym leader rematches](2026-12-30_gym_leader_rematches.md).
+**State: decided in outline; Claude's [dialogue draft](2026-12-31_blaine_quest_draft.txt) waits for the owner's review (31 December 2026). Nothing is built.** Belongs to the [gym leader rematches](2026-12-30_gym_leader_rematches.md).
 
 ## The owner's idea (31 December)
 - A nod to Gold and Silver, where the volcano destroys Cinnabar: here the player and ENTEI prevent it.
@@ -19,10 +19,21 @@
 - There already: `DoFireBurst`, `DoFireballAtWall`, `SpawnBallPuffAtObject`, `PartyHasSpecies`, the volcano's rumble. Free variable: 0x40C2.
 - His gym intro already ends "You better have BURN HEAL!"
 
-## Claude's suggestions (none decided)
-- Keep ENTEI. He leaves the gym as the disguise appears, and only once TM38 is collected.
-- BURN HEAL is a joke, never a lock: afterwards he asks for one (or a RAWST BERRY, sold at the beach stall).
-- The beach rumbles and its people get new lines while the volcano is restless.
-- The house: BLAINE's BIG RIDDLE INN, from the anime episode the disguise comes from: free rest and his riddles.
-- The battle in the crater after the Champion.
-- A player who released ENTEI could not do the quest, so never battle BLAINE: the owner chose "locked out" for MOLLY; ask for this one.
+## The owner's decisions (31 December, second message)
+- **ENTEI stays.** The battle after the Champion is in the **crater** ("love" it); afterwards BLAINE goes to the beach, his final spot in the game.
+- BLAINE leaves the gym for good, and only once TM38 is collected.
+- A player who released ENTEI is locked out, on purpose.
+- Claude drafts the dialogue, the owner reviews. He likes the beach people being worried.
+- The disguise's maker: Kalarie, he thinks (add to CREDITS.md when the sprite goes in). It must not be oversized next to the player and BLAINE.
+- **Not sure about the BIG RIDDLE INN:** the beach house is still open.
+
+## Size check
+[Picture](blaine_disguise_size_check.png), at real size without the feet's shadow: player 14 wide, 19 tall; BLAINE and OAK 14 by 20; the disguise 16 by 21. The extra pixels are only the wig.
+
+## Claude's proposals, not yet approved
+- BURN HEAL (or RAWST BERRY) is used up in the scene if the player has one; without it the quest goes on.
+- BLAINE's spot on the beach, disguised and later: (29, 14).
+- HEAT WAVE is taught once, then in the prize room; learners by the usual Gen 9 rule, list to be shown first.
+- After the Champion he invites the player from the beach, so he is never missing: then the crater, then the beach for good.
+- Beach house: BLAINE's own home (wigs on a shelf, a photo with MR. FUJI), no inn.
+- His battle team comes from the owner.
