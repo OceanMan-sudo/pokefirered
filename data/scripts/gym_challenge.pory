@@ -274,7 +274,7 @@ script GymChallenge_EventScript_Koga {
     }
     msgbox(format("…… ……\pAh, {PLAYER}. I sensed your presence.", 200))
     faceplayer
-    msgbox(format("I come to VIRIDIAN FOREST to meditate.\pTo maintain one's concentration amid the buzz of so many insects is no simple feat.\pA true ninja must be as still and silent as the trees themselves!\pFwahahaha! Shall we see how your training has progressed?", 200), MSGBOX_YESNO)
+    msgbox(format("I come to VIRIDIAN FOREST to meditate.\pThe forest is never truly silent.\pTo find stillness within it is no simple feat.\pA true ninja must be as still and silent as the trees themselves!\pFwahahaha! Shall we see how your training has progressed?", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Very well. I shall resume my meditation.", 200))
         release
