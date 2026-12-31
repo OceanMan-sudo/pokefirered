@@ -203,7 +203,7 @@ script CeladonCity_EventScript_Koffing {
 }
 
 // BEAUTY at (45, 12) (8 December 2026): explains what's new in Celadon from a menu.
-// Add CELADON PARK as another choice once the park exists.
+// CELADON PARK also covers the bug-catching contest and, after the Champion, the BATTLE PAVILION (owner, 31 December).
 script CeladonCity_EventScript_ChangesBeauty {
     lock
     faceplayer
@@ -230,7 +230,10 @@ script CeladonCity_EventScript_ChangesBeautyMenu {
         case 3:
             msgbox(format("Every floor of the DEPT. STORE has changed. There's even a RETRO GAMES floor on 3F now!"))
         case 4:
-            msgbox(format("CELADON PARK is just past the gatehouse at the north end of the city. It has a big pond, and it's lovely at night, too!", 200))
+            msgbox(format("CELADON PARK is just past the gatehouse at the north end of the city. It has a big pond, and it's lovely at night, too!\pThey hold a BUG-CATCHING CONTEST there every day while the sun is up. You can sign up in the gatehouse!", 200))
+            if (flag(FLAG_SYS_GAME_CLEAR)) {
+                msgbox(format("Oh, and the BATTLE PAVILION in the park has finally opened! I hear powerful TRAINERS from all over KANTO gather there to battle.", 200))
+            }
         default:
             goto(CeladonCity_EventScript_ChangesBeautyBye)
     }

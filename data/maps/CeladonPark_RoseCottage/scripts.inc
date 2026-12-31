@@ -616,166 +616,186 @@ RoseCourt_EventScript_LeaderArrives::
 	closemessage
 # 362 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 363 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	delay 20
 # 364 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	fadescreen FADE_FROM_BLACK
+	special SpawnCameraObject
 # 365 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	delay 30
+	applymovement OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_CameraToCourt
 # 366 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	clearflag FLAG_TEMP_2
+	waitmovement OBJ_EVENT_ID_CAMERA
 # 367 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	playse SE_EXIT
+	delay 20
 # 368 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	addobject 2
+	fadescreen FADE_FROM_BLACK
 # 369 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	applymovement 2, RoseCourt_Movement_LeaderIn
+	delay 30
 # 370 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	waitmovement 0
+	clearflag FLAG_TEMP_2
 # 371 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	playse SE_EXIT
+# 372 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	addobject 2
+# 373 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	applymovement 2, RoseCourt_Movement_LeaderIn
+# 374 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	waitmovement 0
+# 375 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay 15
 	return
 
 
 RoseCourt_EventScript_StepUp::
-# 376 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	special Overworld_FadeOutMapMusic
-# 377 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	delay 20
-# 378 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_StepUp
-# 379 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	applymovement 2, RoseCourt_Movement_StepDown
 # 380 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
+	special Overworld_FadeOutMapMusic
 # 381 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	waitmovement 2
+	delay 20
 # 382 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_StepUp
+# 383 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	applymovement 2, RoseCourt_Movement_StepDown
+# 385 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	applymovement OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_StepDown
+# 386 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	waitmovement OBJ_EVENT_ID_PLAYER
+# 387 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	waitmovement 2
+# 388 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	waitmovement OBJ_EVENT_ID_CAMERA
+# 389 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	special RemoveCameraObject
+# 390 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay 20
 	return
 
 
 RoseCourt_EventScript_LeaderLeaves::
-# 387 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 395 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	closemessage
-# 388 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 396 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	applymovement 2, RoseCourt_Movement_LeaderOut
-# 389 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 397 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitmovement 0
-# 390 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 398 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	playse SE_EXIT
-# 391 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	removeobject 2
-# 392 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay 20
-# 393 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 401 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	textcolor NPC_TEXT_COLOR_DEFAULT
-# 394 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 402 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	releaseall
 	end
 
 
-# 398 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 406 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_PlayerToCourt:
-# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 401 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 409 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	face_up
 	step_end
 
-# 404 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 412 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_LeaderIn:
-# 405 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 413 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay_16
-# 406 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 414 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 415 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 415 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 415 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 416 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 416 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 416 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 416 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 416 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 409 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 417 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 409 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 417 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 409 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 417 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 409 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 417 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 410 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 418 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_in_place_faster_down
 	step_end
 
-# 413 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 421 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+RoseCourt_Movement_CameraToCourt:
+# 422 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	walk_faster_up
+# 422 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	walk_faster_up
+	step_end
+
+# 425 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_StepUp:
-# 414 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 426 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
 	step_end
 
-# 417 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 429 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_StepDown:
-# 418 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 430 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
 	step_end
 
-# 422 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 434 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_LeaderOut:
-# 423 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 435 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 423 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 435 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 423 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 435 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 423 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 435 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 424 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 436 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 424 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 436 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 424 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 436 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 424 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 436 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 425 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 437 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 425 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 437 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 425 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 437 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 426 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 438 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 427 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 439 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay_8
 	step_end
 

@@ -360,6 +360,10 @@ script RoseCourt_EventScript_LeaderArrives {
     msgbox("…a short while later.")
     closemessage
     waitmovement(OBJ_EVENT_ID_PLAYER)
+    # The camera shows the whole court, centred (owner, 31 December): two squares above the player, still in the dark
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_CameraToCourt)
+    waitmovement(OBJ_EVENT_ID_CAMERA)
     delay(20)
     fadescreen(FADE_FROM_BLACK)
     delay(30)
@@ -377,8 +381,12 @@ script RoseCourt_EventScript_StepUp {
     delay(20)
     applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_StepUp)
     applymovement(LOCALID_ROSE_COURT_VISITOR, RoseCourt_Movement_StepDown)
+    # The camera meets the player at (5, 7) and is given back before the battle, or the room would come back off centre
+    applymovement(OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_StepDown)
     waitmovement(OBJ_EVENT_ID_PLAYER)
     waitmovement(LOCALID_ROSE_COURT_VISITOR)
+    waitmovement(OBJ_EVENT_ID_CAMERA)
+    special(RemoveCameraObject)
     delay(20)
     return
 }
@@ -408,6 +416,10 @@ movement RoseCourt_Movement_LeaderIn {
     walk_up * 5
     walk_left * 4
     walk_in_place_faster_down
+}
+
+movement RoseCourt_Movement_CameraToCourt {
+    walk_faster_up * 2
 }
 
 movement RoseCourt_Movement_StepUp {

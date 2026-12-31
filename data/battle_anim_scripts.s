@@ -11427,17 +11427,14 @@ Move_BUG_BUZZ:
 	waitforvisualfinish
 	end
 
+@ No more than two rings overlap: with four, the GBA ran out of drawing time on a line and a strip of the user vanished
 BugBuzzRings:
 	playsewithpan SE_M_SUPERSONIC, SOUND_PAN_ATTACKER
 	createsprite gBugBuzzRingSpriteTemplate, ANIM_ATTACKER, 0, 30, 0, 0, 0, 0, 0, 1
-	delay 7
-	createsprite gBugBuzzRingSpriteTemplate, ANIM_ATTACKER, 0, 30, 0, 0, 0, 0, 0, 1
-	delay 7
+	delay 14
 	playsewithpan SE_M_SUPERSONIC, SOUND_PAN_TARGET
 	createsprite gBugBuzzRingSpriteTemplate, ANIM_ATTACKER, 0, 30, 0, 0, 0, 0, 0, 1
-	delay 7
-	createsprite gBugBuzzRingSpriteTemplate, ANIM_ATTACKER, 0, 30, 0, 0, 0, 0, 0, 1
-	delay 7
+	delay 14
 	return
 
 Move_POWER_GEM:

@@ -79,3 +79,11 @@
 - **KOGA moved to VIRIDIAN FOREST (owner, 31 December):** the flower clearing at (22, 34), his back to you; he was in the SEAFOAM ISLANDS. Claude reworded three texts for it (why he is there, his line after the battle, the gym guide's hint); the owner saw them and picked a new line about the forest's silence (31 December). Checked in an emulator. The draft file keeps his first version.
 - **The owner moved MISTY, ERIKA, KOGA and SABRINA in Porymap (31 December);** the places above are his. Claude checked all four in an emulator (gym, hint, battle, later lines, nobody's way blocked, MISTY's wandering) and set KOGA's movement back to facing down. Next: his full test of all six, then BLAINE in a new chat.
 - **After a no, KOGA and ERIKA turn away again** (owner, 31 December), so the next talk starts with him sensing you and her dozing. Checked in an emulator.
+
+## The owner's test and last touches (31 December)
+
+- **He is happy with it ("an awesome addition to the game") and wants BLAINE next, in a new chat.**
+- SABRINA's team is one level higher: MR. MIME 64, GIRAFARIG 62, JYNX 62, GENGAR 63, ESPEON 64, ALAKAZAM 65 (+3 later, as for everyone).
+- At the PAVILION the camera shows the whole court, centred, while the leader walks in (a camera object two squares above the player, placed in the dark). It meets the player again as both step forward and is removed before the battle: the game saves the camera's position as the player's, so a battle started off centre would come back off centre.
+- Celadon's BEAUTY: her CELADON PARK choice also tells of the bug-catching contest, and of the BATTLE PAVILION after the Champion (Claude's wording).
+- All checked in an emulator: three calls in a row, a loss, both of the BEAUTY's versions.
