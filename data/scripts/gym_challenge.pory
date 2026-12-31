@@ -223,6 +223,10 @@ script GymChallenge_EventScript_Erika {
     msgbox(format("Oh! I beg your pardon.\pI must have dozed off again.\pThe fragrance of the flowers here is ever so soothing.\pWhy, {PLAYER}! How lovely to see you again.\pI trust your journey has been a pleasant one?\pIf you have a little time to spare, perhaps we could enjoy a POKéMON battle together?", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Oh, that's quite all right. There's no need to hurry.", 200))
+        closemessage
+        // back to meditating or dozing, so the next talk starts the same way
+        applymovement(VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterDown)
+        waitmovement(0)
         release
         end
     }
@@ -277,6 +281,10 @@ script GymChallenge_EventScript_Koga {
     msgbox(format("I come to VIRIDIAN FOREST to meditate.\pThe forest is never truly silent.\pTo find stillness within it is no simple feat.\pA true ninja must be as still and silent as the trees themselves!\pFwahahaha! Shall we see how your training has progressed?", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Very well. I shall resume my meditation.", 200))
+        closemessage
+        // back to meditating or dozing, so the next talk starts the same way
+        applymovement(VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterDown)
+        waitmovement(0)
         release
         end
     }
