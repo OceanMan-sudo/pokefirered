@@ -282,7 +282,7 @@ script FuchsiaCity_EventScript_GirafarigSign {
 }
 
 # ---- KUNOICHI JANINE (40, 6): there from the start; after the Champion she battles
-# (TRAINER_KUNOICHI_JANINE), once only since 30 December 2026: her rematches will be at the ROSE COURT
+# (TRAINER_KUNOICHI_JANINE), once only since 30 December 2026: her rematches will be at the BATTLE PAVILION
 # (owner's lines, 13 December 2026)
 script FuchsiaCity_EventScript_Janine {
     lock

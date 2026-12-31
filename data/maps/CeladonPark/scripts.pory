@@ -13,7 +13,7 @@ mapscripts CeladonPark_MapScripts {
         if (flag(FLAG_JIRACHI_WISH_RIGHT)) {
             clearflag(FLAG_TEMP_2)
         }
-        # The GYM GUY stands at the ROSE COURT's door until the player is Champion (owner, 30 December 2026)
+        # The GYM GUY stands at the BATTLE PAVILION's door until the player is Champion (owner, 30 December 2026)
         if (flag(FLAG_SYS_GAME_CLEAR)) {
             setflag(FLAG_TEMP_4)
         }
@@ -165,12 +165,12 @@ script CeladonPark_EventScript_TrainerTips {
 }
 
 script CeladonPark_EventScript_RoseCourtSign {
-    msgbox("ROSE COURT\nWhere GYM LEADERS come to play!", MSGBOX_SIGN)
+    msgbox("CELADON BATTLE PAVILION\nWhere GYM LEADERS come to play!", MSGBOX_SIGN)
     end
 }
 
 script CeladonPark_EventScript_GymGuy {
-    msgbox(format("Yo, champ in the making!\pThis is the ROSE COURT, where only the best of the best get to battle.\pSorry, but nobody gets in until they've beaten the ELITE FOUR and become the CHAMPION.\pI know you've got it in you! Come see me when you make it to the top!", 200), MSGBOX_NPC)
+    msgbox(format("Yo, champ in the making!\pThis is the CELADON BATTLE PAVILION, where only the best of the best get to battle.\pSorry, but nobody gets in until they've beaten the ELITE FOUR and become the CHAMPION.\pI know you've got it in you! Come see me when you make it to the top!", 200), MSGBOX_NPC)
     end
 }
 

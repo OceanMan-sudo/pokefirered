@@ -1,7 +1,8 @@
-# The ROSE COURT, CELADON PARK's rose cottage (owner, 30 December 2026; docs/owner_notes/2026-12-30_gym_leader_rematches.md).
+# The CELADON BATTLE PAVILION (first called the ROSE COURT, so the labels say RoseCourt), CELADON PARK's rose cottage (owner, 30 December 2026; docs/owner_notes/2026-12-30_gym_leader_rematches.md).
 # The pay phone calls a gym leader the player has beaten somewhere in Kanto after the Champion; the leader walks in and battles.
 # There is one visitor object, whose looks are VAR_OBJ_GFX_ID_0. To add a leader: a line in PhoneNumbers, a case in PayPhone
 # and a script like Brock's here, then sGymChallengeLeaders (src/battle_setup.c) and the splash (src/battle_transition.c).
+const LOCALID_ROSE_COURT_GYM_GUY = 1
 const LOCALID_ROSE_COURT_VISITOR = 2
 const ROSE_COURT_BROCK = 0
 const ROSE_COURT_HANG_UP = 100
@@ -9,16 +10,67 @@ const ROSE_COURT_HANG_UP = 100
 mapscripts CeladonPark_RoseCottage_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
         setflag(FLAG_TEMP_2)
+        if (!flag(FLAG_BATTLE_PAVILION_WELCOMED)) {
+            setvar(VAR_TEMP_2, 1)
+        }
     }
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_TEMP_2, 1: RoseCourt_EventScript_Welcome
+    ]
+}
+
+# First visit (owner, 30 December 2026): the GYM GUY notices the player, who walks to the counter to hear about the place.
+# He is out of sight from the door mat (12, 10), so the camera goes up 4 squares first; the player then walks up the same
+# 4, so nothing jumps when the camera goes back to following the player
+script RoseCourt_EventScript_Welcome {
+    lockall
+    setvar(VAR_TEMP_2, 0)
+    setflag(FLAG_BATTLE_PAVILION_WELCOMED)
+    delay(20)
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_CameraUp)
+    waitmovement(0)
+    delay(10)
+    playse(SE_PIN)
+    applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_Delay48)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox("Yo, champ!")
+    closemessage
+    applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerUp)
+    waitmovement(0)
+    special(RemoveCameraObject)
+    applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerToCounter)
+    waitmovement(0)
+    msgbox(format("Welcome to the CELADON BATTLE PAVILION! We've been waiting for you!\pThis is where GYM LEADERS come to battle just for the fun of it. No BADGES on the line, just pride!\pMost of them are out seeing KANTO these days. Track them down and beat them, and they'll give you their number.\pThen ring them up on that pay phone, and they'll come running!\pTalk to me anytime you want your POKéMON patched up. It's on the house!", 200))
+    closemessage
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    releaseall
+    end
+}
+
+movement RoseCourt_Movement_CameraUp {
+    walk_up * 4
+}
+
+movement RoseCourt_Movement_PlayerUp {
+    walk_up * 4
+}
+
+movement RoseCourt_Movement_PlayerToCounter {
+    walk_right * 2
+    walk_in_place_faster_up
 }
 
 script RoseCourt_EventScript_GymGuy {
     lock
     faceplayer
     if (!defeated(TRAINER_GYM_CHALLENGE_BROCK)) {
-        msgbox(format("Yo, CHAMPION! Welcome to the ROSE COURT!\pThis is where GYM LEADERS come to battle just for the fun of it.\pMost of them are out seeing KANTO these days. Track them down and beat them, and they'll give you their number.\pThen ring them up on that pay phone, and they'll come running!", 200))
+        msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThe GYM LEADERS are out there somewhere in KANTO. Beat one, and you'll get their number!", 200))
     } else {
-        msgbox(format("Yo, CHAMPION! Welcome back to the ROSE COURT!\pFeel like a rematch? Just pick up that pay phone and call a LEADER.", 200))
+        msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pFeel like a rematch? Just pick up that pay phone and call a LEADER.", 200))
     }
     msgbox(format("Want me to patch up your POKéMON first? It's on the house!", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == YES) {
@@ -106,7 +158,7 @@ text RoseCourt_Text_PhoneBrock {
 
 script RoseCourt_EventScript_Brock {
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("BROCK: Hello, this is BROCK.\p…{PLAYER}! I was hoping you'd call. A rematch at the ROSE COURT?\pMy POKéMON are ready and raring to go. Give me a moment, and I'll be right there!", 200))
+    msgbox(format("BROCK: Hello, this is BROCK.\p…{PLAYER}! I was hoping you'd call. A rematch at the BATTLE PAVILION?\pMy POKéMON are ready and raring to go. Give me a moment, and I'll be right there!", 200))
     setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BROCK)
     call(RoseCourt_EventScript_LeaderArrives)
     textcolor(NPC_TEXT_COLOR_MALE)

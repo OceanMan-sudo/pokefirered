@@ -42,7 +42,7 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = ITEM_CUSTOM_MOVES(sParty_RocketDuoGatehouse),
     },
-    [TRAINER_GYM_CHALLENGE_BROCK] = { // Mt. Moon 1F and the ROSE COURT (30 December 2026)
+    [TRAINER_GYM_CHALLENGE_BROCK] = { // Mt. Moon 1F and the BATTLE PAVILION (30 December 2026)
         .trainerClass = TRAINER_CLASS_LEADER,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
         .trainerPic = TRAINER_PIC_LEADER_BROCK,

@@ -23,7 +23,7 @@
 ## The owner's decisions (30 December, second message)
 - Places of the other leaders are brainstormed later. He writes the teams. Payouts stay as they are.
 - JANINE is a one-time battle; unlocking her for the rematches comes later.
-- ROSE COURT is the name for now (may change), with a sign placed as at the BERRY HOUSE.
+- Name for now: BATTLE PAVILION, in full CELADON BATTLE PAVILION (owner, late 30 December; before that ROSE COURT, which the script labels and `dev_scripts/rose_court/` still use). It has a sign placed as at the BERRY HOUSE.
 - The GYM GUY is the clerk, and blocks the door until the player is Champion.
 - BROCK is near Mt. Moon's exit to the CLEFAIRY. Dialogue by Claude for now; the owner works on it later.
 - **Levels:** the same in both places, and all 3 higher once the player enters the League a second time (replaces "low 60s, then mid 60s").
@@ -31,19 +31,23 @@
 ## As built
 - **BROCK's team (owner):** ONIX 64, TYRANITAR 62, OMASTAR 61, KABUTOPS 61, SUDOWOODO 63, GOLEM 63, with his items, moves and abilities. Natures not given, so the game's own.
 - **Mt. Moon 1F (17, 7), moved there by the owner:** from the Champion on, once his TM is collected. Yes/no, battle, phone number. Gone on the next visit. Until he is beaten the Pewter guide says where he is; his gym stays empty afterwards.
-- **ROSE COURT (rose cottage):** 16x12, a Battle House with a small counter; phone at (10, 1), used from its base (10, 2). Sign at (31, 41) in the park. The GYM GUY heals the party for free (Claude's idea). Battle House music.
+- **BATTLE PAVILION (rose cottage):** 16x12, a Battle House with a small counter; phone at (10, 1), used from its base (10, 2). Sign at (31, 41) in the park. The GYM GUY heals the party for free (Claude's idea). Battle House music.
 - **Match:** call, black screen, leader in by the door to (5, 4), player at (5, 8), one step each, splash, battle, leader walks out. Another call can follow at once. Losing is an ordinary blackout.
-- **Claude's choices:** the splash only in the ROSE COURT, with a brown banner for BROCK; the Kanto gym song in both places; at Mt. Moon the cave backdrop.
+- **Claude's choices:** the splash only in the BATTLE PAVILION, with a brown banner for BROCK; the Kanto gym song in both places; at Mt. Moon the cave backdrop.
 - **Checked in an emulator:** door guard, sign, both gym states, Mt. Moon battle, call, hanging up (menu and B), too little money, two matches in a row, level bump and payout ($6,300, then $6,600), healing, blackout, the League's trigger, JANINE staying beaten. **Not checked:** how the song sounds (the owner is the ears), the sign in the bug-catching contest's copy of the park.
 
 ## Second round (owner, 30 December, to look at)
 - **Phone:** the player steps up onto its base, as in the Dept. Store.
-- **PCs:** right of the phone in the ROSE COURT (11, 1), and in the park's gatehouse at (1, 1), between the corner plant and the window. The full PC, like a POKeMON CENTER's.
+- **PCs:** right of the phone in the BATTLE PAVILION (11, 1), and in the park's gatehouse at (1, 1), between the corner plant and the window. The full PC, like a POKeMON CENTER's.
 - **Walking sprites** for all seven leaders, drawn by Claude in FireRed's style (`dev_scripts/leader_steps/build.py`): they only had standing frames, so they slid. JANINE, CLAIR, STEVEN, BRENDAN and MAY already walk; LANCE, BRUNO and AGATHA don't.
 - With BROCK moved, he no longer waits for the CLEFAIRY's scene, and the Pewter guide no longer mentions a meadow.
 - Checked in an emulator: both PCs on, menu and off; the phone; every leader walking left, up and down; repeated matches.
 
+## Welcome scene (owner, late 30 December, to look at)
+- On the first visit the GYM GUY gets an exclamation point and says "Yo, champ!"; the player walks to the counter, where he explains the place. Once per save (`FLAG_BATTLE_PAVILION_WELCOMED`), also for a player who already has BROCK's number. The explanation is Claude's placeholder; his later greeting without any numbers is shorter now.
+
 ## Open
+- The owner asked how best to hand over the leaders' teams and dialogue; Claude suggested everything in one document, then building in two or three batches.
 - The other leaders' places and teams. Claude's ideas: MISTY on Route 25's cape, LT. SURGE at the Power Plant, ERIKA in CELADON PARK, KOGA in SERENE WOODS at night, SABRINA in the Saffron Dojo once its master is out of rematches, BLAINE in CINNABAR VOLCANO after ENTEI.
 - Whether BROCK goes back to his gym once beaten.
 - STEVEN (67-70), BRENDAN and MAY (64-67) are already above these levels: keep theirs?

@@ -202,6 +202,6 @@ MtMoon_1F_Text_GotBrocksNumber::
 
 MtMoon_1F_Text_BrockCallMe::
     .string "BROCK: There's a place called the\n"
-    .string "ROSE COURT in CELADON PARK.\p"
+    .string "BATTLE PAVILION in CELADON PARK.\p"
     .string "Call me from the pay phone there,\n"
     .string "and I'll come right over!$"

@@ -1,4 +1,4 @@
-"""Added the PCs to the ROSE COURT and CELADON PARK's gatehouse, and let the player step up to the pay phone (30 December 2026).
+"""Added the PCs to the BATTLE PAVILION and CELADON PARK's gatehouse, and let the player step up to the pay phone (30 December 2026).
 Run once: never run it again. The PC's body is the shared indoor metatile 0x62 (it lights up as 0x63); only its top and its
 base are new, drawn over each room's own wall and floor, so they are two metatiles at the end of each room's tileset."""
 import struct

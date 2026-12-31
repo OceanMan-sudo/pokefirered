@@ -7,7 +7,7 @@
 #define TRAINER_ROCKET_DUO_CAFE_CHAMPION           2 // was TRAINER_AQUA_GRUNT_M (RS dummy): JESSIE & JAMES at the ROOST CAFE after the Champion
 #define TRAINER_ROCKET_DUO_BIKE_PARTS              3 // was TRAINER_AQUA_GRUNT_F (RS dummy): BUTCH & CASSIDY on Route 18 (bike parts quest)
 #define TRAINER_ROCKET_DUO_GATEHOUSE               4 // was TRAINER_RS_AROMA_LADY (RS dummy): BUTCH & CASSIDY on the Route 18 gatehouse 2F after the Champion, rematch on re-entering (26 December 2026)
-#define TRAINER_GYM_CHALLENGE_BROCK                5 // Mt. Moon 1F after the Champion, then the ROSE COURT, 30 December 2026 (was the unused TRAINER_RS_RUIN_MANIAC)
+#define TRAINER_GYM_CHALLENGE_BROCK                5 // Mt. Moon 1F after the Champion, then the BATTLE PAVILION, 30 December 2026 (was the unused TRAINER_RS_RUIN_MANIAC)
 #define TRAINER_KUNOICHI_JANINE                    6 // was TRAINER_INTERVIEWER (RS dummy): JANINE in Fuchsia City after the Champion, once only (13 December 2026)
 #define TRAINER_RS_TUBER_F                         7
 #define TRAINER_RS_TUBER_M                         8

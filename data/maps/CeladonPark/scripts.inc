@@ -506,14 +506,14 @@ CeladonPark_EventScript_TrainerTips_Text_0:
 
 CeladonPark_EventScript_RoseCourtSign_Text_0:
 # 168 "data/maps/CeladonPark/scripts.pory"
-	.string "ROSE COURT\nWhere GYM LEADERS come to play!$"
+	.string "CELADON BATTLE PAVILION\nWhere GYM LEADERS come to play!$"
 
 CeladonPark_EventScript_GymGuy_Text_0:
 # 173 "data/maps/CeladonPark/scripts.pory"
 	.string "Yo, champ in the making!\p"
-	.string "This is the ROSE COURT, where only\n"
-	.string "the best of the best get to\l"
-	.string "battle.\p"
+	.string "This is the CELADON BATTLE\n"
+	.string "PAVILION, where only the best of\l"
+	.string "the best get to battle.\p"
 	.string "Sorry, but nobody gets in until\n"
 	.string "they've beaten the ELITE FOUR and\l"
 	.string "become the CHAMPION.\p"

@@ -666,7 +666,7 @@ static u8 GetWildBattleTransition(void)
 }
 
 // The gym leaders met after the Champion, in the order of MUGSHOT_BROCK onwards (include/battle_transition.h).
-// Each is met somewhere in Kanto, then can be called to the ROSE COURT in CELADON PARK (30 December 2026)
+// Each is met somewhere in Kanto, then can be called to the BATTLE PAVILION in CELADON PARK (30 December 2026)
 static const u16 sGymChallengeLeaders[] =
 {
     TRAINER_GYM_CHALLENGE_BROCK,
@@ -703,7 +703,7 @@ static u8 GetTrainerBattleTransition(void)
 
     if (gTrainerBattleOpponent_A == TRAINER_SECRET_BASE)
         return B_TRANSITION_BLUE;
-    // The Elite Four's splash, only in the ROSE COURT (owner)
+    // The Elite Four's splash, only in the BATTLE PAVILION (owner)
     if (GetGymChallengeLeader(gTrainerBattleOpponent_A) >= 0
      && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(CELADON_PARK_ROSE_COTTAGE)
      && gSaveBlock1Ptr->location.mapNum == MAP_NUM(CELADON_PARK_ROSE_COTTAGE))

@@ -1,4 +1,4 @@
-"""Made the ROSE COURT's room (CELADON PARK's rose cottage, 30 December 2026). Run once: never run it again, because it
+"""Made the BATTLE PAVILION's room (CELADON PARK's rose cottage, 30 December 2026). Run once: never run it again, because it
 would add the phone twice and undo Porymap edits to the room. Edit the room freely in Porymap.
 1. Adds the Celadon Dept. Store's pay phone to the end of the battle_house tileset (palette 11, 8 tiles, 3 metatiles).
    dev_scripts/battle_house/build.py makes that tileset from scratch: running it again would lose the phone.
