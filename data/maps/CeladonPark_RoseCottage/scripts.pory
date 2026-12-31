@@ -58,11 +58,11 @@ script RoseCourt_EventScript_Welcome {
 }
 
 movement RoseCourt_Movement_CameraUp {
-    walk_up * 4
+    walk_up * 3
 }
 
 movement RoseCourt_Movement_PlayerUp {
-    walk_up * 4
+    walk_up * 3
 }
 
 movement RoseCourt_Movement_PlayerToCounter {

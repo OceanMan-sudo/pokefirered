@@ -85,14 +85,10 @@ RoseCourt_Movement_CameraUp:
 	walk_up
 # 61 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 61 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	walk_up
 	step_end
 
 # 64 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_PlayerUp:
-# 65 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	walk_up
 # 65 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
 # 65 "data/maps/CeladonPark_RoseCottage/scripts.pory"
