@@ -14,9 +14,7 @@ CeruleanCity_PokemonCenter_1F_EventScript_Nurse::
 	release
 	end
 
-CeruleanCity_PokemonCenter_1F_EventScript_Gentleman::
-	msgbox CeruleanCity_PokemonCenter_1F_Text_EveryoneCallsBillPokemaniac, MSGBOX_NPC
-	end
+@ The GENTLEMAN explains the BADGES: CeruleanCity_BattleHouse_EventScript_BadgeGuy, in CeruleanCity_BattleHouse/scripts.pory (owner, 31 December)
 
 CeruleanCity_PokemonCenter_1F_EventScript_Rocker::
 	msgbox CeruleanCity_PokemonCenter_1F_Text_BillDoesWhateverForRareMons, MSGBOX_NPC
