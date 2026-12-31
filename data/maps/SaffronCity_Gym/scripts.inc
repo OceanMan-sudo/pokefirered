@@ -1,5 +1,11 @@
 SaffronCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SaffronCity_Gym_OnTransition
 	.byte 0
+
+@ After the Champion SABRINA is out in KANTO (data/scripts/gym_challenge.pory)
+SaffronCity_Gym_OnTransition::
+	call GymChallenge_EventScript_TryLeaveGymSabrina
+	end
 
 SaffronCity_Gym_EventScript_Sabrina::
 	famechecker FAMECHECKER_SABRINA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
@@ -73,7 +79,7 @@ SaffronCity_Gym_EventScript_Tasha::
 SaffronCity_Gym_EventScript_GymGuy::
 	lock
 	faceplayer
-	goto_if_set FLAG_SYS_GAME_CLEAR, GymGuy_EventScript_Champion
+	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_SabrinaGuide
 	goto_if_set FLAG_DEFEATED_SABRINA, SaffronCity_Gym_EventScript_GymGuyPostVictory
 	msgbox SaffronCity_Gym_Text_GymGuyAdvice
 	release

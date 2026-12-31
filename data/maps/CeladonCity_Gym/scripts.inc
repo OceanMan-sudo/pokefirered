@@ -1,5 +1,11 @@
 CeladonCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CeladonCity_Gym_OnTransition
 	.byte 0
+
+@ After the Champion ERIKA is out in KANTO (data/scripts/gym_challenge.pory)
+CeladonCity_Gym_OnTransition::
+	call GymChallenge_EventScript_TryLeaveGymErika
+	end
 
 CeladonCity_Gym_EventScript_Erika::
 	famechecker FAMECHECKER_ERIKA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005

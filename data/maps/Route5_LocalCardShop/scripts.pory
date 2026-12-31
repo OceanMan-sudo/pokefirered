@@ -1,5 +1,9 @@
 # Route 5 local card shop (owner's people and lines, 2 December 2026)
-mapscripts Route5_LocalCardShop_MapScripts {}
+mapscripts Route5_LocalCardShop_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        call(GymChallenge_EventScript_TryShowLtSurge) # data/scripts/gym_challenge.pory
+    }
+}
 
 # ---- The shop owner: starts the card trading quest and takes the BASE SET CHARIZARD at the end.
 # VAR_CARD_SHOP_QUEST: 0 not started, 1 has had the RATTATA CARD, 2 got the MYSTIC TICKET.

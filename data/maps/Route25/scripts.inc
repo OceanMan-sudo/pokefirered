@@ -1,5 +1,10 @@
 Route25_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route25_OnTransition
 	.byte 0
+
+Route25_OnTransition::
+	call GymChallenge_EventScript_TryShowMisty @ data/scripts/gym_challenge.pory
+	end
 
 Route25_EventScript_SeaCottageSign::
 	msgbox Route25_Text_SeaCottageSign, MSGBOX_SIGN

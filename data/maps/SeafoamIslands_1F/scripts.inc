@@ -4,6 +4,7 @@ SeafoamIslands_1F_MapScripts::
 
 SeafoamIslands_1F_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_SEAFOAM_ISLANDS_1F
+	call GymChallenge_EventScript_TryShowKoga @ data/scripts/gym_challenge.pory
 	end
 
 SeafoamIslands_1F_EventScript_Thomas::

@@ -1,0 +1,375 @@
+# The gym leaders after the Champion, out in KANTO (owner's lines, 31 December 2026;
+# docs/owner_notes/2026-12-30_gym_leader_rematches.md). Once the player is Champion and has a leader's TM, the leader leaves the
+# GYM for good and stays in the new place, before and after the battle. Winning gives the phone number for the BATTLE PAVILION
+# (the trainer flag). Each of these maps, and each GYM, calls its leader's TryShow or TryLeaveGym script when it loads.
+
+# ---------- BROCK ----------
+
+script GymChallenge_EventScript_TryShowBrock {
+    setflag(FLAG_TEMP_4)
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM39_FROM_BROCK)) {
+        clearflag(FLAG_TEMP_4)
+    }
+    return
+}
+
+script GymChallenge_EventScript_TryLeaveGymBrock {
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM39_FROM_BROCK)) {
+        setflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_Brock {
+    lock
+    if (defeated(TRAINER_GYM_CHALLENGE_BROCK)) {
+        faceplayer
+        msgbox(format("Most people come to MT. MOON in search of FOSSILS.\pMe? I'm just as happy studying the ROCK-type POKéMON that live here today.\pThere's always something new to learn about them!", 200))
+        release
+        end
+    }
+    faceplayer
+    msgbox(format("Oh! {PLAYER}! It's been a while!\pI come to MT. MOON from time to time to help excavate FOSSILS.\pThere's still so much we don't know about the POKéMON that lived here long ago.\pBut enough about that! You've become quite an accomplished TRAINER since we first met.\pHow about showing me how far you've come?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Very well! Let me know when you're ready.", 200))
+        release
+        end
+    }
+    msgbox(format("Fuhaha! That's the spirit!", 200))
+    closemessage
+    trainerbattle_no_intro(TRAINER_GYM_CHALLENGE_BROCK, GymChallenge_Text_BrockDefeat)
+    msgbox(format("Fuhaha! That was a fine battle!\pYou know, we GYM LEADERS have a place to gather in CELADON PARK called the BATTLE PAVILION.\pHere, take down my number.\pWhenever you feel like having another battle, give me a call. I'll meet you there!", 200))
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(GymChallenge_Text_GotBrockNumber)
+    waitmessage
+    waitfanfare
+    closemessage
+    release
+    end
+}
+
+text GymChallenge_Text_BrockDefeat {
+    format("Even my rock-hard defense couldn't withstand that!", 200)
+}
+
+text GymChallenge_Text_GotBrockNumber {
+    format("{PLAYER} got BROCK's phone number!", 200)
+}
+
+# The gym guide, until the player has beaten BROCK out there
+script GymChallenge_EventScript_BrockGuide {
+    if (!flag(FLAG_TEMP_1) || defeated(TRAINER_GYM_CHALLENGE_BROCK)) {
+        goto(GymGuy_EventScript_Champion)
+    }
+    msgbox(format("BROCK? He went to MT. MOON to help excavate FOSSILS. You might find him there!", 200))
+    release
+    end
+}
+
+# ---------- MISTY ----------
+
+script GymChallenge_EventScript_TryShowMisty {
+    setflag(FLAG_TEMP_1)
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM03_FROM_MISTY)) {
+        clearflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_TryLeaveGymMisty {
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM03_FROM_MISTY)) {
+        setflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_Misty {
+    lock
+    if (defeated(TRAINER_GYM_CHALLENGE_MISTY)) {
+        faceplayer
+        msgbox(format("Looking out over the ocean makes me wonder what lies beyond KANTO.\pThere must be all sorts of WATER-type POKéMON I've never even seen!", 200))
+        release
+        end
+    }
+    faceplayer
+    msgbox(format("Oh, {PLAYER}! It's been a while!\pI like coming up here when I have some time away from the GYM.\pSomeday, I'm going to travel the world and battle all sorts of powerful TRAINERS!\pYou've been doing quite a bit of traveling yourself, haven't you?\pCome on, then! Let's see how much stronger you've gotten!", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Oh, come on! Well, some other time, then.", 200))
+        release
+        end
+    }
+    msgbox(format("All right! I hope you're ready for me!", 200))
+    closemessage
+    trainerbattle_no_intro(TRAINER_GYM_CHALLENGE_MISTY, GymChallenge_Text_MistyDefeat)
+    msgbox(format("That was fun! We ought to do this more often.\pHave you heard of the BATTLE PAVILION in CELADON PARK?\pHere, I'll give you my number.\pGive me a call whenever you're up for a battle. I'll meet you there!", 200))
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(GymChallenge_Text_GotMistyNumber)
+    waitmessage
+    waitfanfare
+    closemessage
+    release
+    end
+}
+
+text GymChallenge_Text_MistyDefeat {
+    format("Wow, you're even tougher than before!", 200)
+}
+
+text GymChallenge_Text_GotMistyNumber {
+    format("{PLAYER} got MISTY's phone number!", 200)
+}
+
+# The gym guide, until the player has beaten MISTY out there
+script GymChallenge_EventScript_MistyGuide {
+    if (!flag(FLAG_TEMP_1) || defeated(TRAINER_GYM_CHALLENGE_MISTY)) {
+        goto(GymGuy_EventScript_Champion)
+    }
+    msgbox(format("MISTY likes to spend her free time up at CERULEAN CAPE. She's probably there right now.", 200))
+    release
+    end
+}
+
+# ---------- LT. SURGE ----------
+
+script GymChallenge_EventScript_TryShowLtSurge {
+    setflag(FLAG_TEMP_1)
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM34_FROM_SURGE)) {
+        clearflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_TryLeaveGymLtSurge {
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM34_FROM_SURGE)) {
+        setflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_LtSurge {
+    lock
+    if (defeated(TRAINER_GYM_CHALLENGE_LT_SURGE)) {
+        faceplayer
+        msgbox(format("I've been making some adjustments to my deck.\pNext time that FLAREON hits the field, I'll be ready for it!\pI've got my special BIRTHDAY PIKACHU CARD!", 200))
+        release
+        end
+    }
+    msgbox(format("WHAT?! That lousy FLAREON wiped out my whole squad!\p…… ……", 200))
+    faceplayer
+    msgbox(format("Hey, {PLAYER}! Long time no see, kid!\pThese card games are nothing like a real POKéMON battle!\pOn the battlefield, my electric POKéMON would make short work of my opponent!\pSay, kid! How about a REAL battle?\pI'll show you some proper firepower!", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("What's the matter, kid? Low on ammunition?", 200))
+        release
+        end
+    }
+    msgbox(format("That's the spirit, kid! Let's get this show on the road!", 200))
+    closemessage
+    trainerbattle_no_intro(TRAINER_GYM_CHALLENGE_LT_SURGE, GymChallenge_Text_LtSurgeDefeat)
+    msgbox(format("Hahaha! You've gotten pretty tough, kid!\pYou'd make a fine soldier!\pListen up! There's a place in CELADON PARK called the BATTLE PAVILION.\pI'll give you my number. Call me whenever you're ready for another round!", 200))
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(GymChallenge_Text_GotLtSurgeNumber)
+    waitmessage
+    waitfanfare
+    closemessage
+    release
+    end
+}
+
+text GymChallenge_Text_LtSurgeDefeat {
+    format("WHAT?! Another crushing defeat?!", 200)
+}
+
+text GymChallenge_Text_GotLtSurgeNumber {
+    format("{PLAYER} got LT. SURGE's phone number!", 200)
+}
+
+# The gym guide, until the player has beaten LT. SURGE out there
+script GymChallenge_EventScript_LtSurgeGuide {
+    if (!flag(FLAG_TEMP_1) || defeated(TRAINER_GYM_CHALLENGE_LT_SURGE)) {
+        goto(GymGuy_EventScript_Champion)
+    }
+    msgbox(format("LT. SURGE has taken up playing POKéMON cards lately.\pLast I heard, he wasn't having much luck at the CARD SHOP!", 200))
+    release
+    end
+}
+
+# ---------- ERIKA ----------
+
+script GymChallenge_EventScript_TryShowErika {
+    setflag(FLAG_TEMP_4)
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM19_FROM_ERIKA)) {
+        clearflag(FLAG_TEMP_4)
+    }
+    return
+}
+
+script GymChallenge_EventScript_TryLeaveGymErika {
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM19_FROM_ERIKA)) {
+        setflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_Erika {
+    lock
+    if (defeated(TRAINER_GYM_CHALLENGE_ERIKA)) {
+        faceplayer
+        msgbox(format("I find that tending to flowers requires much the same patience as raising POKéMON.\pWith a little love and care, even the most unassuming little bud can blossom beautifully.", 200))
+        release
+        end
+    }
+    msgbox(format("…… ……", 200))
+    faceplayer
+    msgbox(format("Oh! I beg your pardon.\pI must have dozed off again.\pThe fragrance of the flowers here is ever so soothing.\pWhy, {PLAYER}! How lovely to see you again.\pI trust your journey has been a pleasant one?\pIf you have a little time to spare, perhaps we could enjoy a POKéMON battle together?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Oh, that's quite all right. There's no need to hurry.", 200))
+        release
+        end
+    }
+    msgbox(format("Wonderful! Let us begin.", 200))
+    closemessage
+    trainerbattle_no_intro(TRAINER_GYM_CHALLENGE_ERIKA, GymChallenge_Text_ErikaDefeat)
+    msgbox(format("That was quite invigorating!\pHave you visited the BATTLE PAVILION here in the park?\pWe GYM LEADERS gather there from time to time.\pPlease, do take my number.\pShould you ever wish to battle again, I would be delighted to join you.", 200))
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(GymChallenge_Text_GotErikaNumber)
+    waitmessage
+    waitfanfare
+    closemessage
+    release
+    end
+}
+
+text GymChallenge_Text_ErikaDefeat {
+    format("Oh, my… How splendidly you've raised your POKéMON!", 200)
+}
+
+text GymChallenge_Text_GotErikaNumber {
+    format("{PLAYER} got ERIKA's phone number!", 200)
+}
+
+# ---------- KOGA ----------
+
+script GymChallenge_EventScript_TryShowKoga {
+    setflag(FLAG_TEMP_1)
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM06_FROM_KOGA)) {
+        clearflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_TryLeaveGymKoga {
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM06_FROM_KOGA)) {
+        setflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_Koga {
+    lock
+    if (defeated(TRAINER_GYM_CHALLENGE_KOGA)) {
+        faceplayer
+        msgbox(format("The cold numbs the body, but sharpens the mind.\pThrough meditation, one learns to endure discomfort without losing concentration.\pSuch is the discipline of a ninja!", 200))
+        release
+        end
+    }
+    msgbox(format("…… ……\pAh, {PLAYER}. I sensed your presence.", 200))
+    faceplayer
+    msgbox(format("I come to the SEAFOAM ISLANDS to meditate.\pTo maintain one's concentration in this bitter cold is no simple feat.\pA true ninja must remain composed under even the harshest conditions!\pFwahahaha! Shall we see how your training has progressed?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Very well. I shall resume my meditation.", 200))
+        release
+        end
+    }
+    msgbox(format("Excellent! Prepare yourself for my ninja techniques!", 200))
+    closemessage
+    trainerbattle_no_intro(TRAINER_GYM_CHALLENGE_KOGA, GymChallenge_Text_KogaDefeat)
+    msgbox(format("There is much to be gained from battling a TRAINER of your caliber.\pWe GYM LEADERS gather at the BATTLE PAVILION in CELADON PARK.\pTake my number, {PLAYER}.\pShould you wish to test your skills again, you need only call.", 200))
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(GymChallenge_Text_GotKogaNumber)
+    waitmessage
+    waitfanfare
+    closemessage
+    release
+    end
+}
+
+text GymChallenge_Text_KogaDefeat {
+    format("Fwahahaha! Your skills have improved considerably!", 200)
+}
+
+text GymChallenge_Text_GotKogaNumber {
+    format("{PLAYER} got KOGA's phone number!", 200)
+}
+
+# The gym guide, until the player has beaten KOGA out there
+script GymChallenge_EventScript_KogaGuide {
+    if (!flag(FLAG_TEMP_1) || defeated(TRAINER_GYM_CHALLENGE_KOGA)) {
+        goto(GymGuy_EventScript_Champion)
+    }
+    msgbox(format("KOGA has gone to the SEAFOAM ISLANDS to meditate.\pMeditating in that freezing cave? I get cold just thinking about it!", 200))
+    release
+    end
+}
+
+# ---------- SABRINA ----------
+
+script GymChallenge_EventScript_TryShowSabrina {
+    setflag(FLAG_TEMP_1)
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM04_FROM_SABRINA)) {
+        clearflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_TryLeaveGymSabrina {
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM04_FROM_SABRINA)) {
+        setflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script GymChallenge_EventScript_Sabrina {
+    lock
+    if (defeated(TRAINER_GYM_CHALLENGE_SABRINA)) {
+        faceplayer
+        msgbox(format("I try not to use my psychic powers when shopping.\pIt's rather unpleasant knowing that something will go on sale the day after you've bought it.", 200))
+        release
+        end
+    }
+    faceplayer
+    msgbox(format("Oh, hello, {PLAYER}.\pYou seem surprised to see me here.\pEven those of us with psychic powers have ordinary errands to attend to, you know.\pThough I must admit, knowing what I'm getting for my birthday does take some of the fun out of shopping.\p…… ……\pI sense that you've become considerably stronger since we last met.\pWould you care to battle?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("That's all right. I still have some shopping to do.", 200))
+        release
+        end
+    }
+    msgbox(format("Very well. Let us begin.", 200))
+    closemessage
+    trainerbattle_no_intro(TRAINER_GYM_CHALLENGE_SABRINA, GymChallenge_Text_SabrinaDefeat)
+    msgbox(format("How interesting. There are still things that even I cannot foresee.\pAre you familiar with the BATTLE PAVILION in CELADON PARK?\pI would like to battle you there sometime.\pHere, take my number.\pAnd please, do call. I can't be expected to read your mind all the way from SAFFRON CITY.", 200))
+    playfanfare(MUS_OBTAIN_KEY_ITEM)
+    message(GymChallenge_Text_GotSabrinaNumber)
+    waitmessage
+    waitfanfare
+    closemessage
+    release
+    end
+}
+
+text GymChallenge_Text_SabrinaDefeat {
+    format("Your strength exceeds even my expectations…", 200)
+}
+
+text GymChallenge_Text_GotSabrinaNumber {
+    format("{PLAYER} got SABRINA's phone number!", 200)
+}
+
+# The gym guide, until the player has beaten SABRINA out there
+script GymChallenge_EventScript_SabrinaGuide {
+    if (!flag(FLAG_TEMP_1) || defeated(TRAINER_GYM_CHALLENGE_SABRINA)) {
+        goto(GymGuy_EventScript_Champion)
+    }
+    msgbox(format("SABRINA? She went shopping at the CELADON DEPT. STORE.\pWhat? You didn't think she spent all her time bending spoons, did you?", 200))
+    release
+    end
+}

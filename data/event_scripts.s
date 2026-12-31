@@ -1421,6 +1421,7 @@ Text_TestMsg::
 	.include "data/maps/CeladonCity_PokeballShop/text.inc"
 
 	.include "data/scripts/battle_house.inc"
+	.include "data/scripts/gym_challenge.inc"
 	.include "data/scripts/fuji_diaries.inc"
 	.include "data/scripts/lost_cave_quest.inc"
 

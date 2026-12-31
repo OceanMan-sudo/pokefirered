@@ -42,6 +42,7 @@ VermilionCity_Gym_EventScript_SetBeamsOff::
 	return
 
 VermilionCity_Gym_OnTransition::
+	call GymChallenge_EventScript_TryLeaveGymLtSurge @ in the card shop after the Champion
 	call VermilionCity_Gym_EventScript_InitTrashCans
 	end
 
@@ -253,7 +254,7 @@ VermilionCity_Gym_EventScript_DefeatedTucker::
 VermilionCity_Gym_EventScript_GymGuy::
 	lock
 	faceplayer
-	goto_if_set FLAG_SYS_GAME_CLEAR, GymGuy_EventScript_Champion
+	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_LtSurgeGuide
 	goto_if_set FLAG_DEFEATED_LT_SURGE, VermilionCity_Gym_EventScript_GymGuyPostVictory
 	msgbox VermilionCity_Gym_Text_GymGuyAdvice
 	release

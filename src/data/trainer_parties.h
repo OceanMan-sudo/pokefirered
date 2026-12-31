@@ -271,10 +271,192 @@ static const struct TrainerMonItemCustomMoves sParty_GymChallengeBrock[] = {
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_Interviewer[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_RSTuberF[] = {DUMMY_TRAINER_STARMIE};
-static const struct TrainerMonNoItemDefaultMoves sParty_RSTuberM[] = {DUMMY_TRAINER_STARMIE};
-static const struct TrainerMonNoItemDefaultMoves sParty_RSCooltrainerM[] = {DUMMY_TRAINER_MON_IV};
-static const struct TrainerMonNoItemDefaultMoves sParty_RSCooltrainerF[] = {DUMMY_TRAINER_MON_IV};
+// MISTY after the Champion (owner's team, 31 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_GymChallengeMisty[] = {
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_WACAN_BERRY,
+        .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_HYPER_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_KINGDRA,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_RAIN_DANCE, MOVE_SURF, MOVE_DRAGON_PULSE, MOVE_FLASH_CANNON},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_QUAGSIRE,
+        .heldItem = ITEM_LEFTOVERS,
+        .secondAbility = TRUE,
+        .moves = {MOVE_EARTHQUAKE, MOVE_CURSE, MOVE_YAWN, MOVE_WATERFALL},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_GOLDUCK,
+        .heldItem = ITEM_CHOICE_SPECS,
+        .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_POWER_GEM},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_MILOTIC,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_REST, MOVE_SLEEP_TALK, MOVE_ICE_BEAM, MOVE_SURF},
+    },
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_STARMIE,
+        .heldItem = ITEM_EXPERT_BELT,
+        .moves = {MOVE_THUNDERBOLT, MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_PSYCHIC},
+    },
+};
+// LT. SURGE after the Champion (owner's team, 31 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_GymChallengeLtSurge[] = {
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_ELECTABUZZ,
+        .heldItem = ITEM_LIFE_ORB,
+        .moves = {MOVE_THUNDERBOLT, MOVE_CROSS_CHOP, MOVE_FIRE_PUNCH, MOVE_PSYCHO_POWER},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_JOLTEON,
+        .heldItem = ITEM_FOCUS_SASH,
+        .moves = {MOVE_THUNDERBOLT, MOVE_SHADOW_BALL, MOVE_BATON_PASS, MOVE_CALM_MIND},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_MAGNETON,
+        .heldItem = ITEM_SHUCA_BERRY,
+        .secondAbility = TRUE,
+        .moves = {MOVE_FLASH_CANNON, MOVE_THUNDERBOLT, MOVE_EXPLOSION, MOVE_REFLECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_ELECTRODE,
+        .heldItem = ITEM_FOCUS_BAND,
+        .secondAbility = TRUE,
+        .moves = {MOVE_RAIN_DANCE, MOVE_THUNDER, MOVE_EXPLOSION, MOVE_LIGHT_SCREEN},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_LANTURN,
+        .heldItem = ITEM_EXPERT_BELT,
+        .moves = {MOVE_THUNDERBOLT, MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_SIGNAL_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_RAICHU,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_DOUBLE_TEAM, MOVE_THUNDERBOLT, MOVE_SURF, MOVE_FOCUS_BLAST},
+    },
+};
+// KOGA after the Champion (owner's team, 31 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_GymChallengeKoga[] = {
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_VENOMOTH,
+        .heldItem = ITEM_FOCUS_SASH,
+        .secondAbility = TRUE,
+        .moves = {MOVE_QUIVER_DANCE, MOVE_PSYCHIC, MOVE_SIGNAL_BEAM, MOVE_SLEEP_POWDER},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_FORRETRESS,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SPIKES, MOVE_TOXIC, MOVE_PROTECT, MOVE_IRON_HEAD},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_NINJASK,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_AERIAL_ACE, MOVE_X_SCISSOR, MOVE_BATON_PASS},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_TENTACRUEL,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SURF, MOVE_SLUDGE_BOMB, MOVE_ICE_BEAM, MOVE_GIGA_DRAIN},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_MUK,
+        .heldItem = ITEM_LUM_BERRY,
+        .secondAbility = TRUE,
+        .moves = {MOVE_CURSE, MOVE_POISON_JAB, MOVE_BRICK_BREAK, MOVE_SHADOW_PUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_CROBAT,
+        .heldItem = ITEM_LIFE_ORB,
+        .moves = {MOVE_POISON_JAB, MOVE_AERIAL_ACE, MOVE_CONFUSE_RAY, MOVE_STEEL_WING},
+    },
+};
+// ERIKA after the Champion (owner's team, 31 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_GymChallengeErika[] = {
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_MEGANIUM,
+        .heldItem = ITEM_FLAME_ORB,
+        .secondAbility = TRUE,
+        .moves = {MOVE_MOONBLAST, MOVE_PROTECT, MOVE_GIGA_DRAIN, MOVE_SYNTHESIS},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_BELLOSSOM,
+        .heldItem = ITEM_FOCUS_SASH,
+        .moves = {MOVE_SUNNY_DAY, MOVE_SOLAR_BEAM, MOVE_SLEEP_POWDER, MOVE_DRAIN_PUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_TANGELA,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_LEECH_SEED, MOVE_SUNNY_DAY, MOVE_TOXIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_JUMPLUFF,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SLEEP_POWDER, MOVE_LEECH_SEED, MOVE_SUBSTITUTE, MOVE_AIR_SLASH},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_VICTREEBEL,
+        .heldItem = ITEM_LIFE_ORB,
+        .moves = {MOVE_LEAF_BLADE, MOVE_SLUDGE_BOMB, MOVE_SUNNY_DAY, MOVE_GROWTH},
+    },
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_VILEPLUME,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_ENERGY_BALL, MOVE_SLUDGE_BOMB, MOVE_MOONLIGHT, MOVE_SUNNY_DAY},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_HexManiac[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonItemDefaultMoves sParty_LadyJacki2[] = {
     {
@@ -305,7 +487,52 @@ static const struct TrainerMonItemDefaultMoves sParty_LadyGillian2[] = {
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_RichBoy[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_RSPokemaniac[] = {DUMMY_TRAINER_MON};
+// SABRINA after the Champion (owner's team, 31 December 2026)
+static const struct TrainerMonItemCustomMoves sParty_GymChallengeSabrina[] = {
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_MR_MIME,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_PSYCHIC, MOVE_DAZZLE_GLEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_GIRAFARIG,
+        .heldItem = ITEM_CHOICE_SPECS,
+        .moves = {MOVE_PSYCHIC, MOVE_HYPER_VOICE, MOVE_THUNDERBOLT, MOVE_DAZZLE_GLEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_JYNX,
+        .heldItem = ITEM_COLBUR_BERRY,
+        .moves = {MOVE_LOVELY_KISS, MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_FOCUS_BLAST},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_GENGAR,
+        .heldItem = ITEM_LIFE_ORB,
+        .moves = {MOVE_SHADOW_BALL, MOVE_SLUDGE_BOMB, MOVE_THUNDERBOLT, MOVE_DESTINY_BOND},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_ESPEON,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_PSYCHIC, MOVE_SIGNAL_BEAM, MOVE_CALM_MIND, MOVE_SHADOW_BALL},
+    },
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_ALAKAZAM,
+        .heldItem = ITEM_FOCUS_SASH,
+        .secondAbility = TRUE,
+        .moves = {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_CALM_MIND, MOVE_DAZZLE_GLEAM},
+    },
+};
 static const struct TrainerMonNoItemCustomMoves sParty_SwimmerMaleToby2[] = {
     {
         .iv = 150,

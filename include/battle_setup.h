@@ -34,6 +34,7 @@ void PlayTrainerEncounterMusic(void);
 const u8 *GetTrainerALoseText(void);
 const u8 *GetTrainerWonSpeech(void);
 s32 GetGymChallengeLeader(u16 trainerId);
+bool8 IsPlayerInBattlePavilion(void);
 u8 GetGymChallengeLevelBonus(u16 trainerId);
 
 #endif // GUARD_BATTLE_SETUP_H

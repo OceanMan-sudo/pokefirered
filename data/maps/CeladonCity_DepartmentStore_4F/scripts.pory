@@ -1,6 +1,11 @@
 raw `
 CeladonCity_DepartmentStore_4F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CeladonCity_DepartmentStore_4F_OnTransition
 	.byte 0
+
+CeladonCity_DepartmentStore_4F_OnTransition::
+	call GymChallenge_EventScript_TryShowSabrina @ data/scripts/gym_challenge.pory
+	end
 
 CeladonCity_DepartmentStore_4F_EventScript_Man::
 	msgbox CeladonCity_DepartmentStore_4F_Text_GettingPokeDollAsPresent, MSGBOX_NPC

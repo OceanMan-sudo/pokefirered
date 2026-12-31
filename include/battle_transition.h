@@ -11,6 +11,11 @@ enum
     MUGSHOT_LANCE,
     MUGSHOT_BLUE,
     MUGSHOT_BROCK, // from here on in the order of sGymChallengeLeaders (src/battle_setup.c)
+    MUGSHOT_MISTY,
+    MUGSHOT_LT_SURGE,
+    MUGSHOT_ERIKA,
+    MUGSHOT_KOGA,
+    MUGSHOT_SABRINA,
     MUGSHOTS_COUNT
 };
 

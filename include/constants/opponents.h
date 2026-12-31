@@ -9,15 +9,15 @@
 #define TRAINER_ROCKET_DUO_GATEHOUSE               4 // was TRAINER_RS_AROMA_LADY (RS dummy): BUTCH & CASSIDY on the Route 18 gatehouse 2F after the Champion, rematch on re-entering (26 December 2026)
 #define TRAINER_GYM_CHALLENGE_BROCK                5 // Mt. Moon 1F after the Champion, then the BATTLE PAVILION, 30 December 2026 (was the unused TRAINER_RS_RUIN_MANIAC)
 #define TRAINER_KUNOICHI_JANINE                    6 // was TRAINER_INTERVIEWER (RS dummy): JANINE in Fuchsia City after the Champion, once only (13 December 2026)
-#define TRAINER_RS_TUBER_F                         7
-#define TRAINER_RS_TUBER_M                         8
-#define TRAINER_RS_COOLTRAINER_M                   9
-#define TRAINER_RS_COOLTRAINER_F                  10
+#define TRAINER_GYM_CHALLENGE_MISTY                7 // Route 25 after the Champion, then the BATTLE PAVILION, 31 December 2026 (was the unused TRAINER_RS_TUBER_F)
+#define TRAINER_GYM_CHALLENGE_LT_SURGE             8 // the Route 5 card shop after the Champion, then the BATTLE PAVILION, 31 December 2026 (was the unused TRAINER_RS_TUBER_M)
+#define TRAINER_GYM_CHALLENGE_KOGA                 9 // Seafoam Islands 1F after the Champion, then the BATTLE PAVILION, 31 December 2026 (was the unused TRAINER_RS_COOLTRAINER_M)
+#define TRAINER_GYM_CHALLENGE_ERIKA                10 // CELADON PARK after the Champion, then the BATTLE PAVILION, 31 December 2026 (was the unused TRAINER_RS_COOLTRAINER_F)
 #define TRAINER_HEX_MANIAC                        11
 #define TRAINER_LADY_JACKI_2                       12 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_RS_LADY)
 #define TRAINER_LADY_GILLIAN_2                     13 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_RS_BEAUTY)
 #define TRAINER_RICH_BOY                          14
-#define TRAINER_RS_POKEMANIAC                     15
+#define TRAINER_GYM_CHALLENGE_SABRINA              15 // the Celadon Dept. Store 4F after the Champion, then the BATTLE PAVILION, 31 December 2026 (was the unused TRAINER_RS_POKEMANIAC)
 #define TRAINER_SWIMMER_MALE_TOBY_2                16 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_RS_SWIMMER_M)
 #define TRAINER_RS_BLACK_BELT                     17
 #define TRAINER_GUITARIST                         18

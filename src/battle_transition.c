@@ -369,6 +369,11 @@ static const u8 sMugshotsTrainerPicIDsTable[MUGSHOTS_COUNT] =
     [MUGSHOT_LANCE]   = TRAINER_PIC_ELITE_FOUR_LANCE,
     [MUGSHOT_BLUE]    = TRAINER_PIC_CHAMPION_RIVAL,
     [MUGSHOT_BROCK]   = TRAINER_PIC_LEADER_BROCK,
+    [MUGSHOT_MISTY]   = TRAINER_PIC_LEADER_MISTY,
+    [MUGSHOT_LT_SURGE] = TRAINER_PIC_LEADER_LT_SURGE,
+    [MUGSHOT_ERIKA]   = TRAINER_PIC_LEADER_ERIKA,
+    [MUGSHOT_KOGA]    = TRAINER_PIC_LEADER_KOGA,
+    [MUGSHOT_SABRINA] = TRAINER_PIC_LEADER_SABRINA,
 };
 
 static const s16 sMugshotsOpponentRotationScales[MUGSHOTS_COUNT][2] =
@@ -379,6 +384,11 @@ static const s16 sMugshotsOpponentRotationScales[MUGSHOTS_COUNT][2] =
     [MUGSHOT_LANCE]   = {0x200, 0x200},
     [MUGSHOT_BLUE]    = {0x200, 0x200},
     [MUGSHOT_BROCK]   = {0x200, 0x200},
+    [MUGSHOT_MISTY]   = {0x200, 0x200},
+    [MUGSHOT_LT_SURGE] = {0x200, 0x200},
+    [MUGSHOT_ERIKA]   = {0x200, 0x200},
+    [MUGSHOT_KOGA]    = {0x200, 0x200},
+    [MUGSHOT_SABRINA] = {0x200, 0x200},
 };
 
 static const s16 sMugshotsOpponentCoords[MUGSHOTS_COUNT][2] =
@@ -389,6 +399,11 @@ static const s16 sMugshotsOpponentCoords[MUGSHOTS_COUNT][2] =
     [MUGSHOT_LANCE]   = { -32,  0 },
     [MUGSHOT_BLUE]    = {   0,  0 },
     [MUGSHOT_BROCK]   = {   0,  0 },
+    [MUGSHOT_MISTY]   = {   0,  0 },
+    [MUGSHOT_LT_SURGE] = {   0,  0 },
+    [MUGSHOT_ERIKA]   = {   0,  0 },
+    [MUGSHOT_KOGA]    = {   0,  0 },
+    [MUGSHOT_SABRINA] = {   0,  0 },
 };
 
 static const TransitionSpriteCallback sMugshotTrainerPicFuncs[] =
@@ -588,6 +603,11 @@ static const u16 sMugshotPal_Agatha[] = INCBIN_U16("graphics/battle_transitions/
 static const u16 sMugshotPal_Lance[] = INCBIN_U16("graphics/battle_transitions/lance_bg.gbapal");
 static const u16 sMugshotPal_Blue[] = INCBIN_U16("graphics/battle_transitions/blue_bg.gbapal");
 static const u16 sMugshotPal_Brock[] = INCBIN_U16("graphics/battle_transitions/brock_bg.gbapal");
+static const u16 sMugshotPal_Misty[] = INCBIN_U16("graphics/battle_transitions/misty_bg.gbapal");
+static const u16 sMugshotPal_LtSurge[] = INCBIN_U16("graphics/battle_transitions/lt_surge_bg.gbapal");
+static const u16 sMugshotPal_Erika[] = INCBIN_U16("graphics/battle_transitions/erika_bg.gbapal");
+static const u16 sMugshotPal_Koga[] = INCBIN_U16("graphics/battle_transitions/koga_bg.gbapal");
+static const u16 sMugshotPal_Sabrina[] = INCBIN_U16("graphics/battle_transitions/sabrina_bg.gbapal");
 static const u16 sMugshotPal_Red[] = INCBIN_U16("graphics/battle_transitions/red_bg.gbapal");
 static const u16 sMugshotPal_Green[] = INCBIN_U16("graphics/battle_transitions/green_bg.gbapal");
 
@@ -599,6 +619,11 @@ static const u16 *const sOpponentMugshotsPals[MUGSHOTS_COUNT] =
     [MUGSHOT_LANCE]   = sMugshotPal_Lance,
     [MUGSHOT_BLUE]    = sMugshotPal_Blue,
     [MUGSHOT_BROCK]   = sMugshotPal_Brock,
+    [MUGSHOT_MISTY]   = sMugshotPal_Misty,
+    [MUGSHOT_LT_SURGE] = sMugshotPal_LtSurge,
+    [MUGSHOT_ERIKA]   = sMugshotPal_Erika,
+    [MUGSHOT_KOGA]    = sMugshotPal_Koga,
+    [MUGSHOT_SABRINA] = sMugshotPal_Sabrina,
 };
 
 static const u16 *const sPlayerMugshotsPals[GENDER_COUNT] =

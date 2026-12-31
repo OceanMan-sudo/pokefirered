@@ -1,5 +1,11 @@
 CeruleanCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CeruleanCity_Gym_OnTransition
 	.byte 0
+
+@ After the Champion MISTY is out in KANTO (data/scripts/gym_challenge.pory)
+CeruleanCity_Gym_OnTransition::
+	call GymChallenge_EventScript_TryLeaveGymMisty
+	end
 
 CeruleanCity_Gym_EventScript_Misty::
 	famechecker FAMECHECKER_MISTY, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
@@ -47,7 +53,7 @@ CeruleanCity_Gym_EventScript_Luis::
 CeruleanCity_Gym_EventScript_GymGuy::
 	lock
 	faceplayer
-	goto_if_set FLAG_SYS_GAME_CLEAR, GymGuy_EventScript_Champion
+	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_MistyGuide
 	goto_if_set FLAG_DEFEATED_MISTY, CeruleanCity_Gym_EventScript_GymGuyPostVictory
 	msgbox CeruleanCity_Gym_Text_GymGuyAdvice
 	release

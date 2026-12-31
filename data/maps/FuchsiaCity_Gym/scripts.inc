@@ -1,5 +1,11 @@
 FuchsiaCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FuchsiaCity_Gym_OnTransition
 	.byte 0
+
+@ After the Champion KOGA is out in KANTO (data/scripts/gym_challenge.pory)
+FuchsiaCity_Gym_OnTransition::
+	call GymChallenge_EventScript_TryLeaveGymKoga
+	end
 
 FuchsiaCity_Gym_EventScript_Koga::
 	famechecker FAMECHECKER_KOGA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
@@ -67,7 +73,7 @@ FuchsiaCity_Gym_EventScript_Nate::
 FuchsiaCity_Gym_EventScript_GymGuy::
 	lock
 	faceplayer
-	goto_if_set FLAG_SYS_GAME_CLEAR, GymGuy_EventScript_Champion
+	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_KogaGuide
 	goto_if_set FLAG_DEFEATED_KOGA, FuchsiaCity_Gym_EventScript_GymGuyPostVictory
 	msgbox FuchsiaCity_Gym_Text_GymGuyAdvice
 	release

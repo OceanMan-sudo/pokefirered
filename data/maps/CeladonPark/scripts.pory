@@ -13,6 +13,7 @@ mapscripts CeladonPark_MapScripts {
         if (flag(FLAG_JIRACHI_WISH_RIGHT)) {
             clearflag(FLAG_TEMP_2)
         }
+        call(GymChallenge_EventScript_TryShowErika) # data/scripts/gym_challenge.pory
     }
 }
 

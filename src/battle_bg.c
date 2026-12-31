@@ -1051,7 +1051,7 @@ void DrawBattleEntryBackground(void)
 // Gym leaders met after the Champion fight on the place's own ground, except in the BATTLE PAVILION
 static bool8 IsGymLeaderAwayFromGym(void)
 {
-    return GetGymChallengeLeader(gTrainerBattleOpponent_A) >= 0 && gMapHeader.mapType != MAP_TYPE_INDOOR;
+    return GetGymChallengeLeader(gTrainerBattleOpponent_A) >= 0 && !IsPlayerInBattlePavilion();
 }
 
 static u8 GetBattleTerrainOverride(void)

@@ -1,492 +1,790 @@
 CeladonPark_RoseCottage_MapScripts::
-# 11 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 16 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	map_script MAP_SCRIPT_ON_TRANSITION, CeladonPark_RoseCottage_MapScripts_MAP_SCRIPT_ON_TRANSITION
-# 17 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 22 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, CeladonPark_RoseCottage_MapScripts_MAP_SCRIPT_ON_FRAME_TABLE
 	.byte 0
 
 CeladonPark_RoseCottage_MapScripts_MAP_SCRIPT_ON_TRANSITION:
-# 12 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 17 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	setflag FLAG_TEMP_2
-# 13 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 18 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	goto_if_unset FLAG_BATTLE_PAVILION_WELCOMED, CeladonPark_RoseCottage_MapScripts_MAP_SCRIPT_ON_TRANSITION_1
 	return
 
 CeladonPark_RoseCottage_MapScripts_MAP_SCRIPT_ON_TRANSITION_1:
-# 14 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 19 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	setvar VAR_TEMP_2, 1
 	return
 
 CeladonPark_RoseCottage_MapScripts_MAP_SCRIPT_ON_FRAME_TABLE:
-# 18 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 23 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	map_script_2 VAR_TEMP_2, 1, RoseCourt_EventScript_Welcome
 	.2byte 0
 
 
 RoseCourt_EventScript_Welcome::
-# 26 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	lockall
-# 27 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	setvar VAR_TEMP_2, 0
-# 28 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	setflag FLAG_BATTLE_PAVILION_WELCOMED
-# 29 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	delay 20
-# 30 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	special SpawnCameraObject
 # 31 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_CameraUp
+	lockall
 # 32 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	waitmovement 0
+	setvar VAR_TEMP_2, 0
 # 33 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	delay 10
+	setflag FLAG_BATTLE_PAVILION_WELCOMED
 # 34 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	playse SE_PIN
+	delay 20
 # 35 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	applymovement 1, Common_Movement_ExclamationMark
+	special SpawnCameraObject
 # 36 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	waitmovement 0
+	applymovement OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_CameraUp
 # 37 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	applymovement 1, Common_Movement_Delay48
-# 38 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitmovement 0
+# 38 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	delay 10
 # 39 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
+	playse SE_PIN
 # 40 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	msgbox RoseCourt_EventScript_Welcome_Text_0
+	applymovement 1, Common_Movement_ExclamationMark
 # 41 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	closemessage
+	waitmovement 0
 # 42 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerUp
+	applymovement 1, Common_Movement_Delay48
 # 43 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitmovement 0
 # 44 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	special RemoveCameraObject
+	textcolor NPC_TEXT_COLOR_MALE
 # 45 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerToCounter
+	msgbox RoseCourt_EventScript_Welcome_Text_0
 # 46 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	waitmovement 0
-# 47 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	msgbox RoseCourt_EventScript_Welcome_Text_1
-# 48 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	closemessage
+# 47 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerUp
+# 48 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	waitmovement 0
 # 49 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
+	special RemoveCameraObject
 # 50 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerToCounter
+# 51 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	waitmovement 0
+# 52 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Welcome_Text_1
+# 53 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	closemessage
+# 54 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 55 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	releaseall
 	end
 
 
-# 54 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 59 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_CameraUp:
-# 55 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 60 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 55 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 60 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 55 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 60 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 55 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 60 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
 	step_end
 
-# 58 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 63 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_PlayerUp:
-# 59 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 64 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 59 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 64 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 59 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 64 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 59 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 64 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
 	step_end
 
-# 62 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 67 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_PlayerToCounter:
-# 63 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 68 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 63 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 68 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 64 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 69 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
 RoseCourt_EventScript_GymGuy::
-# 68 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	lock
-# 69 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	faceplayer
-# 70 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	checktrainerflag TRAINER_GYM_CHALLENGE_BROCK
-	goto_if 0, RoseCourt_EventScript_GymGuy_2
 # 73 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	lock
+# 74 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	faceplayer
+# 75 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_BROCK
+	goto_if 0, RoseCourt_EventScript_GymGuy_5
+RoseCourt_EventScript_GymGuy_3:
+# 78 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_GymGuy_Text_1
 RoseCourt_EventScript_GymGuy_1:
-# 75 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 80 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_GymGuy_Text_2, MSGBOX_YESNO
-# 76 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	compare VAR_RESULT, YES
-	goto_if_eq RoseCourt_EventScript_GymGuy_6
 # 81 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	compare VAR_RESULT, YES
+	goto_if_eq RoseCourt_EventScript_GymGuy_16
+# 86 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_GymGuy_Text_4
-RoseCourt_EventScript_GymGuy_5:
-# 83 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+RoseCourt_EventScript_GymGuy_15:
+# 88 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	release
 	end
 
 RoseCourt_EventScript_GymGuy_2:
-# 71 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 76 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_GymGuy_Text_0
 	goto RoseCourt_EventScript_GymGuy_1
 
-RoseCourt_EventScript_GymGuy_6:
-# 77 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+RoseCourt_EventScript_GymGuy_4:
+# 75 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_LT_SURGE
+	goto_if 0, RoseCourt_EventScript_GymGuy_9
+	goto RoseCourt_EventScript_GymGuy_3
+
+RoseCourt_EventScript_GymGuy_5:
+# 75 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_MISTY
+	goto_if 0, RoseCourt_EventScript_GymGuy_4
+	goto RoseCourt_EventScript_GymGuy_3
+
+RoseCourt_EventScript_GymGuy_8:
+# 75 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_KOGA
+	goto_if 0, RoseCourt_EventScript_GymGuy_12
+	goto RoseCourt_EventScript_GymGuy_3
+
+RoseCourt_EventScript_GymGuy_9:
+# 75 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_ERIKA
+	goto_if 0, RoseCourt_EventScript_GymGuy_8
+	goto RoseCourt_EventScript_GymGuy_3
+
+RoseCourt_EventScript_GymGuy_12:
+# 75 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_SABRINA
+	goto_if 0, RoseCourt_EventScript_GymGuy_2
+	goto RoseCourt_EventScript_GymGuy_3
+
+RoseCourt_EventScript_GymGuy_16:
+# 82 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	closemessage
-# 78 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 83 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	call EventScript_OutOfCenterPartyHeal
-# 79 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 84 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_GymGuy_Text_3
-	goto RoseCourt_EventScript_GymGuy_5
+	goto RoseCourt_EventScript_GymGuy_15
 
 
 RoseCourt_EventScript_PayPhone::
-# 89 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 94 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	goto_if_questlog EventScript_ReleaseEnd
-# 90 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 95 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	special QuestLog_CutRecording
-# 91 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 96 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	lockall
-# 92 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 93 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	checktrainerflag TRAINER_GYM_CHALLENGE_BROCK
-	goto_if 0, RoseCourt_EventScript_PayPhone_2
-RoseCourt_EventScript_PayPhone_1:
 # 97 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	showmoneybox 0, 0
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 98 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	message RoseCourt_Text_PayPhone
-# 99 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	waitmessage
-# 100 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	call RoseCourt_EventScript_PhoneNumbers
-# 101 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	copyvar VAR_TEMP_1, VAR_RESULT
+	checktrainerflag TRAINER_GYM_CHALLENGE_BROCK
+	goto_if 0, RoseCourt_EventScript_PayPhone_4
+RoseCourt_EventScript_PayPhone_1:
 # 102 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	compare VAR_TEMP_1, 100
-	goto_if_ge RoseCourt_EventScript_PayPhone_5
-RoseCourt_EventScript_PayPhone_4:
+	showmoneybox 0, 0
+# 103 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	message RoseCourt_Text_PayPhone
+# 104 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	waitmessage
 # 105 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	checkmoney 50
+	call RoseCourt_EventScript_PhoneNumbers
 # 106 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	compare VAR_RESULT, FALSE
-	goto_if_eq RoseCourt_EventScript_PayPhone_8
-RoseCourt_EventScript_PayPhone_7:
+	copyvar VAR_TEMP_1, VAR_RESULT
+# 107 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	compare VAR_TEMP_1, 100
+	goto_if_ge RoseCourt_EventScript_PayPhone_15
+RoseCourt_EventScript_PayPhone_14:
 # 110 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	playse SE_SHOP
+	checkmoney 50
 # 111 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	removemoney 50
-# 112 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	updatemoneybox
-# 113 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	waitse
-# 114 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	delay 20
+	compare VAR_RESULT, FALSE
+	goto_if_eq RoseCourt_EventScript_PayPhone_18
+RoseCourt_EventScript_PayPhone_17:
 # 115 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	closemessage
+	playse SE_SHOP
 # 116 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	hidemoneybox
+	removemoney 50
 # 117 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	call CeladonCity_DepartmentStore_1F_EventScript_PhoneRing
+	updatemoneybox
 # 118 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	switch VAR_TEMP_1
+	waitse
 # 119 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	case 0, RoseCourt_EventScript_PayPhone_12
-RoseCourt_EventScript_PayPhone_10:
+	delay 20
+# 120 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	closemessage
+# 121 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	hidemoneybox
 # 122 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call CeladonCity_DepartmentStore_1F_EventScript_PhoneRing
+# 123 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	switch VAR_TEMP_1
+# 124 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	case 0, RoseCourt_EventScript_PayPhone_22
+# 126 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	case 1, RoseCourt_EventScript_PayPhone_23
+# 128 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	case 2, RoseCourt_EventScript_PayPhone_24
+# 130 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	case 3, RoseCourt_EventScript_PayPhone_25
+# 132 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	case 4, RoseCourt_EventScript_PayPhone_26
+# 134 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	case 5, RoseCourt_EventScript_PayPhone_27
+RoseCourt_EventScript_PayPhone_20:
+# 137 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	goto RoseCourt_EventScript_PhoneExit
 	return
 
 RoseCourt_EventScript_PayPhone_2:
-# 94 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 99 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_PayPhone_Text_0
-# 95 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 100 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	goto RoseCourt_EventScript_PhoneExit
 	goto RoseCourt_EventScript_PayPhone_1
 
-RoseCourt_EventScript_PayPhone_5:
-# 103 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	goto RoseCourt_EventScript_PhoneExit
-	goto RoseCourt_EventScript_PayPhone_4
+RoseCourt_EventScript_PayPhone_3:
+# 98 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_LT_SURGE
+	goto_if 0, RoseCourt_EventScript_PayPhone_8
+	goto RoseCourt_EventScript_PayPhone_1
+
+RoseCourt_EventScript_PayPhone_4:
+# 98 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_MISTY
+	goto_if 0, RoseCourt_EventScript_PayPhone_3
+	goto RoseCourt_EventScript_PayPhone_1
+
+RoseCourt_EventScript_PayPhone_7:
+# 98 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_KOGA
+	goto_if 0, RoseCourt_EventScript_PayPhone_11
+	goto RoseCourt_EventScript_PayPhone_1
 
 RoseCourt_EventScript_PayPhone_8:
-# 107 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	msgbox CeladonCity_DepartmentStore_1F_Text_PhoneNoMoney
+# 98 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_ERIKA
+	goto_if 0, RoseCourt_EventScript_PayPhone_7
+	goto RoseCourt_EventScript_PayPhone_1
+
+RoseCourt_EventScript_PayPhone_11:
+# 98 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_SABRINA
+	goto_if 0, RoseCourt_EventScript_PayPhone_2
+	goto RoseCourt_EventScript_PayPhone_1
+
+RoseCourt_EventScript_PayPhone_15:
 # 108 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	goto RoseCourt_EventScript_PhoneExit
-	goto RoseCourt_EventScript_PayPhone_7
+	goto RoseCourt_EventScript_PayPhone_14
 
-RoseCourt_EventScript_PayPhone_12:
-# 120 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+RoseCourt_EventScript_PayPhone_18:
+# 112 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox CeladonCity_DepartmentStore_1F_Text_PhoneNoMoney
+# 113 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_PhoneExit
+	goto RoseCourt_EventScript_PayPhone_17
+
+RoseCourt_EventScript_PayPhone_22:
+# 125 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	goto RoseCourt_EventScript_Brock
-	goto RoseCourt_EventScript_PayPhone_10
+	goto RoseCourt_EventScript_PayPhone_20
+
+RoseCourt_EventScript_PayPhone_23:
+# 127 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_Misty
+	goto RoseCourt_EventScript_PayPhone_20
+
+RoseCourt_EventScript_PayPhone_24:
+# 129 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_LtSurge
+	goto RoseCourt_EventScript_PayPhone_20
+
+RoseCourt_EventScript_PayPhone_25:
+# 131 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_Erika
+	goto RoseCourt_EventScript_PayPhone_20
+
+RoseCourt_EventScript_PayPhone_26:
+# 133 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_Koga
+	goto RoseCourt_EventScript_PayPhone_20
+
+RoseCourt_EventScript_PayPhone_27:
+# 135 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_Sabrina
+	goto RoseCourt_EventScript_PayPhone_20
 
 
 RoseCourt_EventScript_PhoneExit::
-# 130 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 145 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	closemessage
-# 131 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 146 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	hidemoneybox
-# 132 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 147 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	textcolor NPC_TEXT_COLOR_DEFAULT
-# 133 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 148 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	releaseall
 	end
 
 
-# 138 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 153 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 
-# 139 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-.set ROSE_COURT_BROCK, 0 @ the same numbers as the constants above
-# 140 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 154 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+@ the same numbers as the constants above
+# 155 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+.set ROSE_COURT_BROCK, 0
+# 156 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+.set ROSE_COURT_MISTY, 1
+# 157 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+.set ROSE_COURT_LT_SURGE, 2
+# 158 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+.set ROSE_COURT_ERIKA, 3
+# 159 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+.set ROSE_COURT_KOGA, 4
+# 160 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+.set ROSE_COURT_SABRINA, 5
+# 161 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 .set ROSE_COURT_HANG_UP, 100
-# 141 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 162 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 
-# 142 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 163 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_EventScript_PhoneNumbers::
-# 143 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 164 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	call_if_defeated TRAINER_GYM_CHALLENGE_BROCK, RoseCourt_EventScript_PushBrock
-# 144 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 165 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call_if_defeated TRAINER_GYM_CHALLENGE_MISTY, RoseCourt_EventScript_PushMisty
+# 166 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call_if_defeated TRAINER_GYM_CHALLENGE_LT_SURGE, RoseCourt_EventScript_PushLtSurge
+# 167 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call_if_defeated TRAINER_GYM_CHALLENGE_ERIKA, RoseCourt_EventScript_PushErika
+# 168 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call_if_defeated TRAINER_GYM_CHALLENGE_KOGA, RoseCourt_EventScript_PushKoga
+# 169 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call_if_defeated TRAINER_GYM_CHALLENGE_SABRINA, RoseCourt_EventScript_PushSabrina
+# 170 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	dynmultipush CeladonCity_DepartmentStore_1F_Text_PhoneHangUp, ROSE_COURT_HANG_UP
-# 145 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 171 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 146 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 172 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	return
-# 147 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 173 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 
-# 148 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 174 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_EventScript_PushBrock::
-# 149 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 175 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	dynmultipush RoseCourt_Text_PhoneBrock, ROSE_COURT_BROCK
-# 150 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 176 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	return
+# 177 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+
+# 178 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+RoseCourt_EventScript_PushMisty::
+# 179 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	dynmultipush RoseCourt_Text_PhoneMisty, ROSE_COURT_MISTY
+# 180 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	return
+# 181 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+
+# 182 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+RoseCourt_EventScript_PushLtSurge::
+# 183 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	dynmultipush RoseCourt_Text_PhoneLtSurge, ROSE_COURT_LT_SURGE
+# 184 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	return
+# 185 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+
+# 186 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+RoseCourt_EventScript_PushErika::
+# 187 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	dynmultipush RoseCourt_Text_PhoneErika, ROSE_COURT_ERIKA
+# 188 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	return
+# 189 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+
+# 190 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+RoseCourt_EventScript_PushKoga::
+# 191 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	dynmultipush RoseCourt_Text_PhoneKoga, ROSE_COURT_KOGA
+# 192 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	return
+# 193 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+
+# 194 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+RoseCourt_EventScript_PushSabrina::
+# 195 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	dynmultipush RoseCourt_Text_PhoneSabrina, ROSE_COURT_SABRINA
+# 196 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	return
 
 RoseCourt_EventScript_Brock::
-# 160 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 226 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 161 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 227 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_Brock_Text_0
-# 162 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 228 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BROCK
-# 163 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 229 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	call RoseCourt_EventScript_LeaderArrives
-# 164 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 230 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 165 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 231 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_Brock_Text_1
-# 166 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 232 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	closemessage
-# 167 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 233 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	call RoseCourt_EventScript_StepUp
-# 168 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 234 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	trainerbattle TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_BROCK, 2, RoseCourt_Text_BrockDefeat
-# 169 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 235 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 170 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 236 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_Brock_Text_2
-# 171 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 237 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_LeaderLeaves
+	return
+
+
+RoseCourt_EventScript_Misty::
+# 247 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 248 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Misty_Text_0
+# 249 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MISTY
+# 250 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_LeaderArrives
+# 251 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 252 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Misty_Text_1
+# 253 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	closemessage
+# 254 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_StepUp
+# 255 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	trainerbattle TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_MISTY, 2, RoseCourt_Text_MistyDefeat
+# 256 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 257 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Misty_Text_2
+# 258 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_LeaderLeaves
+	return
+
+
+RoseCourt_EventScript_LtSurge::
+# 268 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 269 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_LtSurge_Text_0
+# 270 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LT_SURGE
+# 271 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_LeaderArrives
+# 272 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 273 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_LtSurge_Text_1
+# 274 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	closemessage
+# 275 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_StepUp
+# 276 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	trainerbattle TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_LT_SURGE, 2, RoseCourt_Text_LtSurgeDefeat
+# 277 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 278 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_LtSurge_Text_2
+# 279 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_LeaderLeaves
+	return
+
+
+RoseCourt_EventScript_Erika::
+# 289 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 290 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Erika_Text_0
+# 291 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ERIKA
+# 292 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_LeaderArrives
+# 293 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 294 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Erika_Text_1
+# 295 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	closemessage
+# 296 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_StepUp
+# 297 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	trainerbattle TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_ERIKA, 2, RoseCourt_Text_ErikaDefeat
+# 298 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 299 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Erika_Text_2
+# 300 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_LeaderLeaves
+	return
+
+
+RoseCourt_EventScript_Koga::
+# 310 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 311 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Koga_Text_0
+# 312 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_KOGA
+# 313 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_LeaderArrives
+# 314 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 315 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Koga_Text_1
+# 316 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	closemessage
+# 317 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_StepUp
+# 318 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	trainerbattle TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_KOGA, 2, RoseCourt_Text_KogaDefeat
+# 319 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 320 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Koga_Text_2
+# 321 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	goto RoseCourt_EventScript_LeaderLeaves
+	return
+
+
+RoseCourt_EventScript_Sabrina::
+# 331 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 332 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Sabrina_Text_0
+# 333 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_SABRINA
+# 334 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_LeaderArrives
+# 335 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 336 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Sabrina_Text_1
+# 337 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	closemessage
+# 338 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	call RoseCourt_EventScript_StepUp
+# 339 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	trainerbattle TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_SABRINA, 2, RoseCourt_Text_SabrinaDefeat
+# 340 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	textcolor NPC_TEXT_COLOR_FEMALE
+# 341 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	msgbox RoseCourt_EventScript_Sabrina_Text_2
+# 342 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	goto RoseCourt_EventScript_LeaderLeaves
 	return
 
 
 RoseCourt_EventScript_LeaderArrives::
-# 183 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 354 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	closemessage
-# 184 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 355 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	playse SE_CLICK
-# 185 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 356 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitse
-# 186 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 357 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	fadescreen FADE_TO_BLACK
-# 187 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 358 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerToCourt
-# 188 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 359 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 189 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 360 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	msgbox RoseCourt_EventScript_LeaderArrives_Text_0
-# 190 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 361 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	closemessage
-# 191 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 362 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 192 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 363 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay 20
-# 193 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 364 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	fadescreen FADE_FROM_BLACK
-# 194 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 365 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay 30
-# 195 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 366 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	clearflag FLAG_TEMP_2
-# 196 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 367 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	playse SE_EXIT
-# 197 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 368 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	addobject 2
-# 198 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 369 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	applymovement 2, RoseCourt_Movement_LeaderIn
-# 199 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 370 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitmovement 0
-# 200 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 371 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay 15
 	return
 
 
 RoseCourt_EventScript_StepUp::
-# 205 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 376 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	special Overworld_FadeOutMapMusic
-# 206 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 377 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay 20
-# 207 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 378 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_StepUp
-# 208 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 379 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	applymovement 2, RoseCourt_Movement_StepDown
-# 209 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 380 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 210 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 381 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitmovement 2
-# 211 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 382 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay 20
 	return
 
 
 RoseCourt_EventScript_LeaderLeaves::
-# 216 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 387 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	closemessage
-# 217 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 388 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	applymovement 2, RoseCourt_Movement_LeaderOut
-# 218 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 389 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	waitmovement 0
-# 219 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 390 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	playse SE_EXIT
-# 220 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 391 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	removeobject 2
-# 221 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 392 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay 20
-# 222 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 393 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	textcolor NPC_TEXT_COLOR_DEFAULT
-# 223 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 394 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	releaseall
 	end
 
 
-# 227 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 398 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_PlayerToCourt:
-# 228 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 228 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 228 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 228 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 228 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 228 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 399 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_down
-# 229 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 229 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 229 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 229 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 229 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 400 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_faster_left
-# 230 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 401 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	face_up
 	step_end
 
-# 233 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 404 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_LeaderIn:
-# 234 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 405 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay_16
-# 235 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 406 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 236 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 236 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 236 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 407 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 237 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 237 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 237 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 237 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 237 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 408 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
-# 238 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 409 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 238 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 409 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 238 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 409 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 238 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 409 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_left
-# 239 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 410 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_in_place_faster_down
 	step_end
 
-# 242 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 413 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_StepUp:
-# 243 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 414 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_up
 	step_end
 
-# 246 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 417 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_StepDown:
-# 247 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 418 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
 	step_end
 
-# 251 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 422 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 RoseCourt_Movement_LeaderOut:
-# 252 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 423 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 252 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 423 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 252 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 423 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 252 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 423 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 253 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 424 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 253 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 424 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 253 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 424 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 253 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 424 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 254 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 425 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 254 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 425 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 254 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 425 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_right
-# 255 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 426 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	walk_down
-# 256 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 427 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	delay_8
 	step_end
 
 RoseCourt_EventScript_Welcome_Text_0:
-# 40 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 45 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "Yo, champ!$"
 
 RoseCourt_EventScript_Welcome_Text_1:
-# 47 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 52 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "Welcome to the CELADON BATTLE\n"
 	.string "PAVILION! We've been waiting for\l"
 	.string "you!\p"
@@ -505,7 +803,7 @@ RoseCourt_EventScript_Welcome_Text_1:
 	.string "house!$"
 
 RoseCourt_EventScript_GymGuy_Text_0:
-# 71 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 76 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "Yo, CHAMPION! No numbers to call\n"
 	.string "yet?\p"
 	.string "There are powerful TRAINERS out\n"
@@ -513,75 +811,252 @@ RoseCourt_EventScript_GymGuy_Text_0:
 	.string "and you'll get their number!$"
 
 RoseCourt_EventScript_GymGuy_Text_1:
-# 73 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 78 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "Yo, CHAMPION! Welcome back to the\n"
 	.string "BATTLE PAVILION!\p"
 	.string "Feel like a rematch? Just pick up\n"
 	.string "that pay phone and call someone!$"
 
 RoseCourt_EventScript_GymGuy_Text_2:
-# 75 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 80 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "Want me to patch up your POKéMON\n"
 	.string "first? It's on the house!$"
 
 RoseCourt_EventScript_GymGuy_Text_3:
-# 79 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 84 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "There! Good as new!\p"
 	.string "Now get out there and show them\n"
 	.string "what a CHAMPION can do!$"
 
 RoseCourt_EventScript_GymGuy_Text_4:
-# 81 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 86 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "All right! I'll be right here if you\n"
 	.string "need me.$"
 
 RoseCourt_EventScript_PayPhone_Text_0:
-# 94 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 99 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "It's a pay phone. A call costs\n"
 	.string "¥50.\p"
 	.string "But you don't have anyone's number\n"
 	.string "yet…$"
 
 RoseCourt_EventScript_Brock_Text_0:
-# 161 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "BROCK: Hello, this is BROCK.\p"
-	.string "…{PLAYER}! I was hoping you'd\n"
-	.string "call. A rematch at the BATTLE\l"
-	.string "PAVILION?\p"
-	.string "My POKéMON are ready and raring to\n"
-	.string "go. Give me a moment, and I'll be\l"
-	.string "right there!$"
+# 227 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Hello, {PLAYER}! Up for another\n"
+	.string "battle?\p"
+	.string "I'll meet you at the BATTLE\n"
+	.string "PAVILION!$"
 
 RoseCourt_EventScript_Brock_Text_1:
-# 165 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "BROCK: Thanks for waiting,\n"
-	.string "{PLAYER}!\p"
-	.string "I've been training from the ground\n"
-	.string "up since our last battle. Let's\l"
-	.string "see you crack my defense this time!$"
+# 231 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "{PLAYER}! I've been looking\n"
+	.string "forward to this!\p"
+	.string "You may have earned my BADGE, but\n"
+	.string "my POKéMON and I haven't been\l"
+	.string "resting on our laurels!\p"
+	.string "Allow me to demonstrate the true\n"
+	.string "strength of ROCK-type POKéMON!$"
 
 RoseCourt_EventScript_Brock_Text_2:
-# 170 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "BROCK: Even solid rock wears down\n"
-	.string "in the end. You really are\l"
-	.string "something, {PLAYER}.\p"
-	.string "Call me anytime. I'll always be up\n"
-	.string "for another round!$"
+# 236 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "No matter how strong you become,\n"
+	.string "there's always room for\l"
+	.string "improvement.\p"
+	.string "That's as true for a CHAMPION as it\n"
+	.string "is for a TRAINER just starting\l"
+	.string "out.\p"
+	.string "Let's both keep working to become\n"
+	.string "stronger, {PLAYER}!$"
+
+RoseCourt_EventScript_Misty_Text_0:
+# 248 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Hey, {PLAYER}! I've been itching\n"
+	.string "for a battle!\p"
+	.string "See you at the BATTLE PAVILION!$"
+
+RoseCourt_EventScript_Misty_Text_1:
+# 252 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Hey, {PLAYER}! Ready for another\n"
+	.string "battle?\p"
+	.string "You haven't forgotten my policy as\n"
+	.string "a TRAINER, have you?\p"
+	.string "An all-out offensive with\n"
+	.string "WATER-type POKéMON!\p"
+	.string "Here we go!$"
+
+RoseCourt_EventScript_Misty_Text_2:
+# 257 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "You're a tough one to figure out,\n"
+	.string "{PLAYER}!\p"
+	.string "I'll have to come up with some new\n"
+	.string "strategies for our next battle.\p"
+	.string "Don't keep me waiting too long,\n"
+	.string "okay?$"
+
+RoseCourt_EventScript_LtSurge_Text_0:
+# 269 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Hey, kid! Ready for another\n"
+	.string "round?\p"
+	.string "Report to the BATTLE PAVILION!$"
+
+RoseCourt_EventScript_LtSurge_Text_1:
+# 273 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Hey, kid! Ready for some shock\n"
+	.string "therapy?\p"
+	.string "My electric POKéMON have been\n"
+	.string "through some rigorous training!\p"
+	.string "Let's see if you can withstand their\n"
+	.string "full firepower!$"
+
+RoseCourt_EventScript_LtSurge_Text_2:
+# 278 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Hahaha! You're one tough customer,\n"
+	.string "{PLAYER}!\p"
+	.string "But a good soldier never gives up\n"
+	.string "after a defeat!\p"
+	.string "My POKéMON and I will be ready for\n"
+	.string "you next time!$"
+
+RoseCourt_EventScript_Erika_Text_0:
+# 290 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Oh, hello, {PLAYER}!\p"
+	.string "A POKéMON battle? Why, I'd be\n"
+	.string "delighted!\p"
+	.string "I'll meet you at the BATTLE\n"
+	.string "PAVILION.$"
+
+RoseCourt_EventScript_Erika_Text_1:
+# 294 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Ah, {PLAYER}! How lovely to see\n"
+	.string "you.\p"
+	.string "My POKéMON have been flourishing\n"
+	.string "since our last encounter.\p"
+	.string "I do hope you'll find their growth\n"
+	.string "impressive.\p"
+	.string "Shall we begin?$"
+
+RoseCourt_EventScript_Erika_Text_2:
+# 299 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "What a lovely battle that was.\p"
+	.string "There is always something to be\n"
+	.string "learned from watching another\l"
+	.string "TRAINER and their POKéMON.\p"
+	.string "Thank you for a most enjoyable\n"
+	.string "meeting, {PLAYER}.$"
+
+RoseCourt_EventScript_Koga_Text_0:
+# 311 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Ah, {PLAYER}. You wish to\n"
+	.string "challenge me again?\p"
+	.string "Very well. I shall meet you at the\n"
+	.string "BATTLE PAVILION.$"
+
+RoseCourt_EventScript_Koga_Text_1:
+# 315 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Fwahahaha!\p"
+	.string "Strength alone is not enough to\n"
+	.string "overcome a master of ninja\l"
+	.string "techniques!\p"
+	.string "Poison! Confusion! Sleep!\p"
+	.string "Let us see how you contend with my\n"
+	.string "arsenal of tricks!$"
+
+RoseCourt_EventScript_Koga_Text_2:
+# 320 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Even the most refined techniques\n"
+	.string "can be overcome.\p"
+	.string "A ninja must constantly adapt, lest\n"
+	.string "his opponents learn to anticipate\l"
+	.string "his every move.\p"
+	.string "I shall bear that in mind for our\n"
+	.string "next encounter, {PLAYER}.$"
+
+RoseCourt_EventScript_Sabrina_Text_0:
+# 332 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Hello, {PLAYER}.\p"
+	.string "I had a feeling you might call.\p"
+	.string "I'll meet you at the BATTLE\n"
+	.string "PAVILION.$"
+
+RoseCourt_EventScript_Sabrina_Text_1:
+# 336 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "The bond between a TRAINER and\n"
+	.string "their POKéMON is a curious thing.\p"
+	.string "Even with my psychic abilities, I\n"
+	.string "cannot fully comprehend its power.\p"
+	.string "Perhaps our battle will bring me a\n"
+	.string "little closer to understanding it.$"
+
+RoseCourt_EventScript_Sabrina_Text_2:
+# 341 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "I've possessed psychic powers since\n"
+	.string "I was a little girl.\p"
+	.string "For all that they have taught me,\n"
+	.string "there is still much that I do not\l"
+	.string "understand.\p"
+	.string "Battling you is a pleasant reminder\n"
+	.string "of that, {PLAYER}.$"
 
 RoseCourt_EventScript_LeaderArrives_Text_0:
-# 189 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 360 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "…a short while later.$"
 
 RoseCourt_Text_PayPhone::
-# 125 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 140 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "It's a pay phone. A call costs\n"
 	.string "¥50.\p"
 	.string "Who would you like to call?$"
 
 RoseCourt_Text_PhoneBrock::
-# 153 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+# 199 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "BROCK$"
 
+RoseCourt_Text_PhoneMisty::
+# 203 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "MISTY$"
+
+RoseCourt_Text_PhoneLtSurge::
+# 207 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "LT. SURGE$"
+
+RoseCourt_Text_PhoneErika::
+# 211 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "ERIKA$"
+
+RoseCourt_Text_PhoneKoga::
+# 215 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "KOGA$"
+
+RoseCourt_Text_PhoneSabrina::
+# 219 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "SABRINA$"
+
 RoseCourt_Text_BrockDefeat::
-# 174 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "My rock-hard defense, broken again!$"
+# 240 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Gah! I've still got some training to\n"
+	.string "do!$"
+
+RoseCourt_Text_MistyDefeat::
+# 261 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Ugh! I really thought I had you\n"
+	.string "this time!$"
+
+RoseCourt_Text_LtSurgeDefeat::
+# 282 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "ARGH! My defenses have been\n"
+	.string "breached!$"
+
+RoseCourt_Text_ErikaDefeat::
+# 303 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Oh, dear… You've quite overwhelmed\n"
+	.string "me!$"
+
+RoseCourt_Text_KogaDefeat::
+# 324 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Magnificent! You've seen through my\n"
+	.string "techniques!$"
+
+RoseCourt_Text_SabrinaDefeat::
+# 345 "data/maps/CeladonPark_RoseCottage/scripts.pory"
+	.string "Remarkable… I could not foresee\n"
+	.string "that outcome.$"

@@ -1,10 +1,15 @@
 # The CELADON BATTLE PAVILION (first called the ROSE COURT, so the labels say RoseCourt), CELADON PARK's rose cottage (owner, 30 December 2026; docs/owner_notes/2026-12-30_gym_leader_rematches.md).
 # The pay phone calls a gym leader the player has beaten somewhere in Kanto after the Champion; the leader walks in and battles.
 # There is one visitor object, whose looks are VAR_OBJ_GFX_ID_0. To add a leader: a line in PhoneNumbers, a case in PayPhone
-# and a script like Brock's here, then sGymChallengeLeaders (src/battle_setup.c) and the splash (src/battle_transition.c).
+# and a script like Brock's here, one in data/scripts/gym_challenge.pory, then sGymChallengeLeaders (src/battle_setup.c) and the splash (src/battle_transition.c).
 const LOCALID_ROSE_COURT_GYM_GUY = 1
 const LOCALID_ROSE_COURT_VISITOR = 2
 const ROSE_COURT_BROCK = 0
+const ROSE_COURT_MISTY = 1
+const ROSE_COURT_LT_SURGE = 2
+const ROSE_COURT_ERIKA = 3
+const ROSE_COURT_KOGA = 4
+const ROSE_COURT_SABRINA = 5
 const ROSE_COURT_HANG_UP = 100
 
 mapscripts CeladonPark_RoseCottage_MapScripts {
@@ -67,7 +72,7 @@ movement RoseCourt_Movement_PlayerToCounter {
 script RoseCourt_EventScript_GymGuy {
     lock
     faceplayer
-    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK)) {
+    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA)) {
         msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThere are powerful TRAINERS out there all over KANTO. Beat one, and you'll get their number!", 200))
     } else {
         msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pFeel like a rematch? Just pick up that pay phone and call someone!", 200))
@@ -90,7 +95,7 @@ script RoseCourt_EventScript_PayPhone {
     special(QuestLog_CutRecording)
     lockall
     textcolor(NPC_TEXT_COLOR_NEUTRAL)
-    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK)) {
+    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA)) {
         msgbox(format("It's a pay phone. A call costs ¥50.\pBut you don't have anyone's number yet…", 200))
         goto(RoseCourt_EventScript_PhoneExit)
     }
@@ -118,6 +123,16 @@ script RoseCourt_EventScript_PayPhone {
     switch (var(VAR_TEMP_1)) {
         case ROSE_COURT_BROCK:
             goto(RoseCourt_EventScript_Brock)
+        case ROSE_COURT_MISTY:
+            goto(RoseCourt_EventScript_Misty)
+        case ROSE_COURT_LT_SURGE:
+            goto(RoseCourt_EventScript_LtSurge)
+        case ROSE_COURT_ERIKA:
+            goto(RoseCourt_EventScript_Erika)
+        case ROSE_COURT_KOGA:
+            goto(RoseCourt_EventScript_Koga)
+        case ROSE_COURT_SABRINA:
+            goto(RoseCourt_EventScript_Sabrina)
     }
     goto(RoseCourt_EventScript_PhoneExit)
 }
@@ -136,11 +151,22 @@ script RoseCourt_EventScript_PhoneExit {
 
 # Only the leaders beaten so far are listed. B hangs up too (127)
 raw `
-.set ROSE_COURT_BROCK, 0 @ the same numbers as the constants above
+@ the same numbers as the constants above
+.set ROSE_COURT_BROCK, 0
+.set ROSE_COURT_MISTY, 1
+.set ROSE_COURT_LT_SURGE, 2
+.set ROSE_COURT_ERIKA, 3
+.set ROSE_COURT_KOGA, 4
+.set ROSE_COURT_SABRINA, 5
 .set ROSE_COURT_HANG_UP, 100
 
 RoseCourt_EventScript_PhoneNumbers::
 	call_if_defeated TRAINER_GYM_CHALLENGE_BROCK, RoseCourt_EventScript_PushBrock
+	call_if_defeated TRAINER_GYM_CHALLENGE_MISTY, RoseCourt_EventScript_PushMisty
+	call_if_defeated TRAINER_GYM_CHALLENGE_LT_SURGE, RoseCourt_EventScript_PushLtSurge
+	call_if_defeated TRAINER_GYM_CHALLENGE_ERIKA, RoseCourt_EventScript_PushErika
+	call_if_defeated TRAINER_GYM_CHALLENGE_KOGA, RoseCourt_EventScript_PushKoga
+	call_if_defeated TRAINER_GYM_CHALLENGE_SABRINA, RoseCourt_EventScript_PushSabrina
 	dynmultipush CeladonCity_DepartmentStore_1F_Text_PhoneHangUp, ROSE_COURT_HANG_UP
 	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	return
@@ -148,31 +174,176 @@ RoseCourt_EventScript_PhoneNumbers::
 RoseCourt_EventScript_PushBrock::
 	dynmultipush RoseCourt_Text_PhoneBrock, ROSE_COURT_BROCK
 	return
+
+RoseCourt_EventScript_PushMisty::
+	dynmultipush RoseCourt_Text_PhoneMisty, ROSE_COURT_MISTY
+	return
+
+RoseCourt_EventScript_PushLtSurge::
+	dynmultipush RoseCourt_Text_PhoneLtSurge, ROSE_COURT_LT_SURGE
+	return
+
+RoseCourt_EventScript_PushErika::
+	dynmultipush RoseCourt_Text_PhoneErika, ROSE_COURT_ERIKA
+	return
+
+RoseCourt_EventScript_PushKoga::
+	dynmultipush RoseCourt_Text_PhoneKoga, ROSE_COURT_KOGA
+	return
+
+RoseCourt_EventScript_PushSabrina::
+	dynmultipush RoseCourt_Text_PhoneSabrina, ROSE_COURT_SABRINA
+	return
 `
 
 text RoseCourt_Text_PhoneBrock {
     "BROCK"
 }
 
+text RoseCourt_Text_PhoneMisty {
+    "MISTY"
+}
+
+text RoseCourt_Text_PhoneLtSurge {
+    "LT. SURGE"
+}
+
+text RoseCourt_Text_PhoneErika {
+    "ERIKA"
+}
+
+text RoseCourt_Text_PhoneKoga {
+    "KOGA"
+}
+
+text RoseCourt_Text_PhoneSabrina {
+    "SABRINA"
+}
+
 # ---------- BROCK ----------
 
 script RoseCourt_EventScript_Brock {
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("BROCK: Hello, this is BROCK.\p…{PLAYER}! I was hoping you'd call. A rematch at the BATTLE PAVILION?\pMy POKéMON are ready and raring to go. Give me a moment, and I'll be right there!", 200))
+    msgbox(format("Hello, {PLAYER}! Up for another battle?\pI'll meet you at the BATTLE PAVILION!", 200))
     setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BROCK)
     call(RoseCourt_EventScript_LeaderArrives)
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("BROCK: Thanks for waiting, {PLAYER}!\pI've been training from the ground up since our last battle. Let's see you crack my defense this time!", 200))
+    msgbox(format("{PLAYER}! I've been looking forward to this!\pYou may have earned my BADGE, but my POKéMON and I haven't been resting on our laurels!\pAllow me to demonstrate the true strength of ROCK-type POKéMON!", 200))
     closemessage
     call(RoseCourt_EventScript_StepUp)
     trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_BROCK, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_BrockDefeat)
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("BROCK: Even solid rock wears down in the end. You really are something, {PLAYER}.\pCall me anytime. I'll always be up for another round!", 200))
+    msgbox(format("No matter how strong you become, there's always room for improvement.\pThat's as true for a CHAMPION as it is for a TRAINER just starting out.\pLet's both keep working to become stronger, {PLAYER}!", 200))
     goto(RoseCourt_EventScript_LeaderLeaves)
 }
 
 text RoseCourt_Text_BrockDefeat {
-    format("My rock-hard defense, broken again!", 200)
+    format("Gah! I've still got some training to do!", 200)
+}
+
+# ---------- MISTY ----------
+
+script RoseCourt_EventScript_Misty {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Hey, {PLAYER}! I've been itching for a battle!\pSee you at the BATTLE PAVILION!", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MISTY)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Hey, {PLAYER}! Ready for another battle?\pYou haven't forgotten my policy as a TRAINER, have you?\pAn all-out offensive with WATER-type POKéMON!\pHere we go!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_MISTY, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_MistyDefeat)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("You're a tough one to figure out, {PLAYER}!\pI'll have to come up with some new strategies for our next battle.\pDon't keep me waiting too long, okay?", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_MistyDefeat {
+    format("Ugh! I really thought I had you this time!", 200)
+}
+
+# ---------- LT. SURGE ----------
+
+script RoseCourt_EventScript_LtSurge {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hey, kid! Ready for another round?\pReport to the BATTLE PAVILION!", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LT_SURGE)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hey, kid! Ready for some shock therapy?\pMy electric POKéMON have been through some rigorous training!\pLet's see if you can withstand their full firepower!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_LT_SURGE, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_LtSurgeDefeat)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hahaha! You're one tough customer, {PLAYER}!\pBut a good soldier never gives up after a defeat!\pMy POKéMON and I will be ready for you next time!", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_LtSurgeDefeat {
+    format("ARGH! My defenses have been breached!", 200)
+}
+
+# ---------- ERIKA ----------
+
+script RoseCourt_EventScript_Erika {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Oh, hello, {PLAYER}!\pA POKéMON battle? Why, I'd be delighted!\pI'll meet you at the BATTLE PAVILION.", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ERIKA)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Ah, {PLAYER}! How lovely to see you.\pMy POKéMON have been flourishing since our last encounter.\pI do hope you'll find their growth impressive.\pShall we begin?", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_ERIKA, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_ErikaDefeat)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("What a lovely battle that was.\pThere is always something to be learned from watching another TRAINER and their POKéMON.\pThank you for a most enjoyable meeting, {PLAYER}.", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_ErikaDefeat {
+    format("Oh, dear… You've quite overwhelmed me!", 200)
+}
+
+# ---------- KOGA ----------
+
+script RoseCourt_EventScript_Koga {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Ah, {PLAYER}. You wish to challenge me again?\pVery well. I shall meet you at the BATTLE PAVILION.", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_KOGA)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Fwahahaha!\pStrength alone is not enough to overcome a master of ninja techniques!\pPoison! Confusion! Sleep!\pLet us see how you contend with my arsenal of tricks!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_KOGA, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_KogaDefeat)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Even the most refined techniques can be overcome.\pA ninja must constantly adapt, lest his opponents learn to anticipate his every move.\pI shall bear that in mind for our next encounter, {PLAYER}.", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_KogaDefeat {
+    format("Magnificent! You've seen through my techniques!", 200)
+}
+
+# ---------- SABRINA ----------
+
+script RoseCourt_EventScript_Sabrina {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Hello, {PLAYER}.\pI had a feeling you might call.\pI'll meet you at the BATTLE PAVILION.", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_SABRINA)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("The bond between a TRAINER and their POKéMON is a curious thing.\pEven with my psychic abilities, I cannot fully comprehend its power.\pPerhaps our battle will bring me a little closer to understanding it.", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_SABRINA, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_SabrinaDefeat)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("I've possessed psychic powers since I was a little girl.\pFor all that they have taught me, there is still much that I do not understand.\pBattling you is a pleasant reminder of that, {PLAYER}.", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_SabrinaDefeat {
+    format("Remarkable… I could not foresee that outcome.", 200)
 }
 
 # ---------- Shared by every leader ----------

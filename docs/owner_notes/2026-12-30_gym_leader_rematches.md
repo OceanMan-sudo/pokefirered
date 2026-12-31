@@ -50,13 +50,20 @@
 - No GYM GUY outside any more. Until the player is Champion the door has a note: "Closed for renovations. Please come back later!" (replaces "the GYM GUY blocks the door" above). He is still the clerk inside.
 - "Powerful TRAINERS" instead of GYM LEADERS on the sign, in the GYM GUY's lines and at the phone, because others will come too. The owner is happy with the rest of the welcome.
 
-## Six leaders' teams and dialogue (owner, 31 December: drafts, nothing built)
+## Six leaders built (31 December, waiting for the owner's test)
+- **In the game:** BROCK, MISTY, LT. SURGE, ERIKA, KOGA and SABRINA, in their places, on the phone and with their own splash colour. In KANTO their lines are in `data/scripts/gym_challenge.pory`, at the PAVILION in its own `scripts.pory`. The files hold the final text; the draft below is older.
+- **They stay put** once beaten ("part of the world", owner) with their evergreen lines, and their GYMS stay empty.
+- **Places:** BROCK Mt. Moon (17, 7), MISTY Route 25 (55, 12), LT. SURGE card shop (1, 7), ERIKA park (26, 43), KOGA Seafoam 1F (5, 16), SABRINA Dept. Store 4F (5, 11). SURGE, ERIKA and KOGA say their first words without turning round (Claude's touch).
+- **Changes to his draft he approved:** CROBAT POISON JAB (no CROSS POISON in the hack), VENOMOTH SLEEP POWDER for SLUDGE BOMB, LEFTOVERS on MILOTIC and JUMPLUFF, SHUCA BERRY on MAGNETON, VILEPLUME SUNNY DAY for SLEEP POWDER, "That's the spirit, kid!", CELADON PARK instead of CELADON CITY. **His own:** RAICHU stays annoying on purpose, ERIKA needs no hint, "a most enjoyable meeting", new lines for MISTY after the battle.
+- The card shop became an indoor map (`MAP_TYPE_INDOOR`), or SURGE's battle there was on grass. Cerulean's Battle House has no map type either, so its battles likely show grass too: offered to the owner, not changed.
+- Checked in an emulator: each gym before and after, every battle, call, splash, walk and payout, the evergreen lines, saying no, +3 levels, HANG UP. Difficulty is for the owner.
+
+## His drafts (31 December)
 - His text, word for word, is in [2026-12-31_gym_leaders_draft.txt](2026-12-31_gym_leaders_draft.txt): BROCK, MISTY, LT. SURGE, ERIKA, KOGA, SABRINA. He asked for suggestions and corrections first. BLAINE comes later, tied to a quest.
 - Found while checking: CROSS POISON is not in the hack; MISTY has no lines for giving her number, and her place is headed Cinnabar but her lines say CERULEAN CAPE; Celadon's gym has no guide to give ERIKA's hint; KOGA speaks of sleep but nobody on his team has a sleep move. "Evergreen dialogue" means a beaten leader stays put, while BROCK now leaves.
 - Spots Claude suggests: MISTY (55, 12) on Route 25, LT. SURGE in the card shop's empty seat (1, 7) opposite FLAREON, KOGA in Seafoam 1F's west half, SABRINA on the Dept. Store's 4F (the POKe DOLL counter).
 
 ## Open
 - The owner asked how best to hand over the leaders' teams and dialogue; Claude suggested everything in one document, then building in two or three batches.
-- The other leaders' places and teams. Claude's ideas: MISTY on Route 25's cape, LT. SURGE at the Power Plant, ERIKA in CELADON PARK, KOGA in SERENE WOODS at night, SABRINA in the Saffron Dojo once its master is out of rematches, BLAINE in CINNABAR VOLCANO after ENTEI.
-- Whether BROCK goes back to his gym once beaten.
+- BLAINE: tied to a quest of his own (owner), to be talked through next. Then JANINE, CLAIR, BRENDAN, MAY and STEVEN.
 - STEVEN (67-70), BRENDAN and MAY (64-67) are already above these levels: keep theirs?

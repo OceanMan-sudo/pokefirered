@@ -670,7 +670,18 @@ static u8 GetWildBattleTransition(void)
 static const u16 sGymChallengeLeaders[] =
 {
     TRAINER_GYM_CHALLENGE_BROCK,
+    TRAINER_GYM_CHALLENGE_MISTY,
+    TRAINER_GYM_CHALLENGE_LT_SURGE,
+    TRAINER_GYM_CHALLENGE_ERIKA,
+    TRAINER_GYM_CHALLENGE_KOGA,
+    TRAINER_GYM_CHALLENGE_SABRINA,
 };
+
+bool8 IsPlayerInBattlePavilion(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(CELADON_PARK_ROSE_COTTAGE)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(CELADON_PARK_ROSE_COTTAGE);
+}
 
 s32 GetGymChallengeLeader(u16 trainerId)
 {
@@ -705,8 +716,7 @@ static u8 GetTrainerBattleTransition(void)
         return B_TRANSITION_BLUE;
     // The Elite Four's splash, only in the BATTLE PAVILION (owner)
     if (GetGymChallengeLeader(gTrainerBattleOpponent_A) >= 0
-     && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(CELADON_PARK_ROSE_COTTAGE)
-     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(CELADON_PARK_ROSE_COTTAGE))
+     && IsPlayerInBattlePavilion())
         return B_TRANSITION_GYM_LEADER;
     if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ELITE_FOUR)
     {
