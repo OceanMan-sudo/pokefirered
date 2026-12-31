@@ -143,7 +143,7 @@ SONGS = {
                                            63: STRINGS, 4: (GLOCK, .7), 21: SYNTH_BASS}}),
         ([3], SYNTH_BASS, 84, 64, {'voices': {62: SYNTH_BASS, 49: SYNTH_BASS, 30: SYNTH_BASS, 22: SYNTH_BASS,
                                               21: SYNTH_BASS, 11: (STRINGS, .8)}}),
-        ('KIT', {10: {**GM_KIT, 36: KICK, 38: SNARE, 30: 41, 33: 43, 34: 45}, (0, 64): {'*': CRASH}, (2, 64): {'*': CRASH},
+        ('KIT', {10: {**GM_KIT, 36: KICK, 38: SNARE, 30: SNARE, 33: KICK, 34: SNARE}, 8: {'*': SNARE}, (0, 64): {'*': CRASH}, (2, 64): {'*': CRASH},
                  (4, 64): {'*': CRASH}, (6, 64): {'*': CRASH}, (7, 64): {'*': CRASH}}, 80, 64),
         ([1], TRUMPET, 84, 76, {'voices': {22: TRUMPET, 23: TRUMPET, 35: TRUMPET, 16: HORN, 11: (STRINGS, .8),
                                            0: PIANO, 46: STRINGS, 29: (OVERDRIVE, .5)}}),
@@ -153,9 +153,16 @@ SONGS = {
         ([11], SQUARE2, 50, 84, {'top': 1, 'voices': {p: SQUARE2 for p in (33, 0, 11, 16, 29, 23, 24, 8)}}),
         ([0], SQUARE1, 50, 44, {'top': 1, 'voices': {p: SQUARE1 for p in (23, 16, 2, 29, 32)}}),
         ([5], WAVE, 60, 56, {'top': 1, 'voices': {p: WAVE for p in (16, 8, 29, 23, 7, 63)}}),
-        ('HATS', {8: {'*': CLOSED}, 10: {42: CLOSED, 44: CLOSED, 46: OPEN}}, 90, 64),
+        ('HATS', {10: {42: CLOSED, 44: CLOSED, 46: OPEN}}, 90, 64),
     ]),
 }
+
+# The loop point in beats, where the source file's own is wrong (Kanto: its end matches beat 11, but it says 10.75,
+# so every repeat stuttered by a sixteenth note)
+LOOP_START = {'mus_hg_vs_gym_leader_kanto': 11}
+# Songs with more than five sampled notes at once: the least important are taken out here (see thin), instead of
+# the game cutting off whichever it likes
+THIN = {'mus_hg_vs_gym_leader_kanto'}
 
 # Songs in the game. A new one also needs a line in
 # include/constants/songs.h, sound/song_table.inc, songs.mk and ld_script.ld.
@@ -199,6 +206,54 @@ def one_voice(notes, top):
     return out
 
 
+def thin(song, limit=5):
+    """Leaves at most `limit` sampled notes at once. Kept first: each part's top note, in the order of the parts;
+    then inner notes; a note another part already plays goes first."""
+    game_boy = {SQUARE1, SQUARE2, WAVE, HAT_OPEN, HAT_CLOSED}
+    tracks, notes = [], []
+    for i, track in enumerate(song.tracks):
+        now, slot, on, events = 0, 0, {}, []
+        for m in track:
+            now += m.time
+            if m.type == 'program_change':
+                slot = m.program
+            if m.type == 'note_on':
+                on[m.note] = {'a': now, 'part': i, 'note': m.note, 'on': m, 'kit': slot == 0, 'gb': slot in game_boy}
+            elif m.type == 'note_off':
+                n = on.pop(m.note)
+                n.update(b=now, off=m)
+                notes.append(n)
+            else:
+                events.append((now, 9 if m.type == 'end_of_track' else 2, m))
+        tracks.append(events)
+    sampled = sorted((n for n in notes if not n['gb']), key=lambda n: n['a'])
+    playing, dropped, cut = [], 0, 0
+    for time in sorted({n['a'] for n in sampled}):
+        playing = [n for n in playing if n['b'] > time] + [n for n in sampled if n['a'] == time]
+        while len(playing) > limit:
+            def rank(n):
+                same = any(m['note'] == n['note'] and m['part'] < n['part'] and not m['kit'] for m in playing)
+                inner = any(m['note'] > n['note'] and m['part'] == n['part'] for m in playing)
+                return (0, 0, 0) if n['kit'] else (same, inner, n['part'])
+            worst = max(playing, key=rank)
+            playing.remove(worst)
+            if worst['a'] == time:
+                dropped += 1
+            else:
+                cut += 1
+            worst['b'] = time
+    for n in notes:
+        if n['b'] > n['a']:
+            tracks[n['part']] += [(n['a'], 5, n['on']), (n['b'], 1, n['off'])]
+    for track, events in zip(song.tracks, tracks):
+        now, new = 0, []
+        for time, _, m in sorted(events, key=lambda x: (x[0], x[1])):
+            new.append(m.copy(time=time - now))
+            now = time
+        track[:] = new
+    print('  thinned:', dropped, 'notes left out,', cut, 'shortened, of', len(notes))
+
+
 def last_before(items, time, default):
     values = [v for t, v in items if t <= time]
     return values[-1] if values else default
@@ -206,6 +261,7 @@ def last_before(items, time, default):
 
 def build(name, source, parts):
     tpb, notes, bends, tempos, start, end, programs = read(os.path.join(HERE, 'source', source))
+    start = LOOP_START[name] * tpb if name in LOOP_START else start
     song = mido.MidiFile(type=1, ticks_per_beat=tpb)
     notes = [[a, min(b, end), c, n, v] for a, b, c, n, v in notes if a < end]
 
@@ -303,8 +359,10 @@ def build(name, source, parts):
                 ev.append((a, 5, mido.Message('note_on', channel=ch, note=n, velocity=v)))
                 ev.append((b, 1, mido.Message('note_off', channel=ch, note=n, velocity=0)))
         add(ev)
+    if name in THIN:
+        thin(song)
     song.save(os.path.join(OUT, name + '.mid'))
-    print(name, len(parts), 'tracks, loops from beat', start // tpb, 'to', end // tpb)
+    print(name, len(parts), 'tracks, loops from beat', start / tpb, 'to', end // tpb)
 
 
 if __name__ == '__main__':

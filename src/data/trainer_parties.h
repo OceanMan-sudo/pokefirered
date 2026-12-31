@@ -432,7 +432,7 @@ static const struct TrainerMonItemCustomMoves sParty_GymChallengeErika[] = {
         .iv = 255,
         .lvl = 61,
         .species = SPECIES_TANGELA,
-        .heldItem = ITEM_LEFTOVERS,
+        .heldItem = ITEM_MIRACLE_SEED,
         .moves = {MOVE_GIGA_DRAIN, MOVE_LEECH_SEED, MOVE_SUNNY_DAY, MOVE_TOXIC},
     },
     {
