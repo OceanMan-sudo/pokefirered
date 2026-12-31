@@ -554,9 +554,9 @@
 #define FLAG_SMASHED_CINNABAR_BEACH_ROCK_1 0x214 // was FLAG_0x214: a ROCK SMASH rock before CINNABAR VOLCANO, gone for good once smashed (owner, 31 December 2026)
 #define FLAG_SMASHED_CINNABAR_BEACH_ROCK_2 0x215 // was FLAG_0x215: a ROCK SMASH rock before CINNABAR VOLCANO, gone for good once smashed (owner, 31 December 2026)
 #define FLAG_SMASHED_CINNABAR_BEACH_ROCK_3 0x216 // was FLAG_0x216: a ROCK SMASH rock before CINNABAR VOLCANO, gone for good once smashed (owner, 31 December 2026)
-#define FLAG_0x217               0x217
-#define FLAG_0x218               0x218
-#define FLAG_0x219               0x219
+#define FLAG_SMASHED_VERMILION_SEAPATH_ROCK_1 0x217 // was FLAG_0x217: a ROCK SMASH rock before SEASIDE CAVERN, gone for good once smashed (owner, 31 December 2026)
+#define FLAG_SMASHED_VERMILION_SEAPATH_ROCK_2 0x218 // was FLAG_0x218: a ROCK SMASH rock before SEASIDE CAVERN, gone for good once smashed (owner, 31 December 2026)
+#define FLAG_SMASHED_VERMILION_SEAPATH_ROCK_3 0x219 // was FLAG_0x219: a ROCK SMASH rock before SEASIDE CAVERN, gone for good once smashed (owner, 31 December 2026)
 #define FLAG_0x21A               0x21A
 #define FLAG_0x21B               0x21B
 #define FLAG_0x21C               0x21C

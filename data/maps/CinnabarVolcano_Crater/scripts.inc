@@ -887,7 +887,7 @@ CinnabarVolcano_Crater_EventScript_Blaine_Text_12:
 
 CinnabarVolcano_Crater_EventScript_Blaine_Text_13:
 # 232 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	.string "…Why is ENTEI shaking its head?$"
+	.string "…Did ENTEI see through my disguise?$"
 
 CinnabarVolcano_Crater_EventScript_Blaine_Text_14:
 # 237 "data/maps/CinnabarVolcano_Crater/scripts.pory"

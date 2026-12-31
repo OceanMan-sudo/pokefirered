@@ -49,8 +49,8 @@
 ## After the owner's test (31 December)
 - **His lines in the doc:** BLAINE's arrival, goodbye and phone call at the BATTLE PAVILION, all three his now.
 - **Spot:** (16, 22), from his screenshot, looking up and left. He hurries off up past the flowers, towards the cave, and is gone 6 to 8 rows up, off the screen from all four sides.
-- **Rocks:** the three before the cave are gone for good once smashed. VERMILION SEAPATH's three and STRANGE CAVE's still come back (offered).
-- **ENTEI** turns up, then down, instead of shaking its head. BLAINE's line after it still says "Why is ENTEI shaking its head?": asked the owner.
+- **Rocks:** the three before the cave are gone for good once smashed. VERMILION SEAPATH's three (RAIKOU) too, the owner said yes; STRANGE CAVE's still come back.
+- **ENTEI** turns up, then down, instead of shaking its head. BLAINE's line after it is now the owner's "…Did ENTEI see through my disguise?"
 - **Rumble:** on every arrival while the quest is on, which he is fine with. No side effects found: surfing in, both doors, bike, saving, random buttons.
 - All 29 orders replayed with the new spot: no problem.
-- He has "quite a few more expansions" planned for the BATTLE PAVILION: ask him.
+- He has "quite a few more expansions" planned for the BATTLE PAVILION: he will bring the list in the next chat.

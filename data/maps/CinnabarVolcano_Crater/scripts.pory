@@ -229,7 +229,7 @@ script CinnabarVolcano_Crater_EventScript_Blaine {
         applymovement(LOCALID_CRATER_BLAINE, Common_Movement_WalkInPlaceFasterUp)
         waitmovement(LOCALID_CRATER_BLAINE)
         waitmovement(LOCALID_CRATER_ENTEI)
-        msgbox(format("…Why is ENTEI shaking its head?", 200))
+        msgbox(format("…Did ENTEI see through my disguise?", 200))
         closemessage
         applymovement(LOCALID_CRATER_BLAINE, Common_Movement_WalkInPlaceFasterDown)
         waitmovement(0)

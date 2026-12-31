@@ -1,5 +1,5 @@
 # VERMILION SEAPATH: RAIKOU's beach, west of Vermilion City (owner, 29 December 2026). Reached by SURF.
-# Drawn by dev_scripts/vermilion_seapath/build.py. The cave door leads to SEASIDE CAVERN; three ROCK SMASH rocks close
+# Drawn by dev_scripts/vermilion_seapath/build.py. The cave door leads to SEASIDE CAVERN; three ROCK SMASH rocks (gone for good once smashed, owner, 31 December 2026) close
 # it off, as at STRANGE CAVE: the square before the door stays free, so the way out works when they have come back.
 mapscripts VermilionSeapath_MapScripts {}
 
