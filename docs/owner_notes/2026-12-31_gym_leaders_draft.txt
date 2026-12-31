@@ -1,0 +1,303 @@
+Brock
+Location: Mt Moon
+Dialogue
+First encounter
+Oh! [player]! It's been a while!
+I come to MT. MOON from time to time to help excavate FOSSILS.
+There's still so much we don't know about the POKéMON that lived here long ago.
+But enough about that! You've become quite an accomplished TRAINER since we first met.
+How about showing me how far you've come?
+
+You say yes:
+Fuhaha! That's the spirit!
+You say no:
+Very well! Let me know when you're ready.
+Defeat
+Even my rock-hard defense couldn't withstand that!
+Post-battle
+Fuhaha! That was a fine battle!
+You know, we GYM LEADERS have a place to gather in CELADON CITY called the BATTLE PAVILION.
+Here, take down my number.
+Whenever you feel like having another battle, give me a call. I'll meet you there!
+Evergreen dialogue
+Most people come to MT. MOON in search of FOSSILS.
+Me? I'm just as happy studying the ROCK-type POKéMON that live here today.
+There's always something new to learn about them!
+Battle Pavilion
+Before battle
+[player]! I've been looking forward to this!
+You may have earned my BADGE, but my POKéMON and I haven't been resting on our laurels!
+Allow me to demonstrate the true strength of ROCK-type POKéMON!
+Defeat
+Gah! I've still got some training to do!
+Post-battle
+No matter how strong you become, there's always room for improvement.
+That's as true for a CHAMPION as it is for a TRAINER just starting out.
+Let's both keep working to become stronger, [player]!
+GYM GUIDE's hint:
+BROCK? He went to MT. MOON to help excavate FOSSILS. You might find him there!
+On the phone:
+Hello, [player]! Up for another battle?
+I'll meet you at the BATTLE PAVILION!
+
+
+Onix	64	Quick Claw	Sturdy	Rock Slide	Explosion	Bulldoze	Sandstorm
+Tyranitar	62	Chople Berry	Sandstream	Strength	Crunch	Scary Face	Ice Punch
+Omastar	61	White Herb	Shell Armor	Shell Smash	Ice Beam	Surf	Power Gem
+Kabutops	61	Life Orb	Battle Armor	Waterfall	Rock Slide	Aqua Jet	Swords Dance
+Sudowoodo	63	Rocky Helmet	Rock Head	Double Edge	Rock Slide	Low Kick	Mimc
+Golem	63	Sitrus Berry	Sturdy	Rock Slide	Earthquake	Double Edge	Fire Punch
+
+
+Misty
+Location: Cinnabar Island - Northern Point
+Dialogue:
+First encounter
+Oh, [player]! It's been a while!
+I like coming up here when I have some time away from the GYM.
+Someday, I'm going to travel the world and battle all sorts of powerful TRAINERS!
+You've been doing quite a bit of traveling yourself, haven't you?
+Come on, then! Let's see how much stronger you've gotten!
+You say yes:
+All right! I hope you're ready for me!
+You say no:
+Oh, come on! Well, some other time, then.
+Defeat:
+Wow, you’re even tougher than before!
+Evergreen dialogue
+I'd love to travel the world someday and meet all sorts of WATER-type POKéMON.
+But for now, I've got a GYM to look after!
+Evergreen dialogue
+Looking out over the ocean makes me wonder what lies beyond KANTO.
+There must be all sorts of WATER-type POKéMON I've never even seen!
+Battle Pavilion
+Before battle
+Hey, [player]! Ready for another battle?
+You haven't forgotten my policy as a TRAINER, have you?
+An all-out offensive with WATER-type POKéMON!
+Here we go!
+Defeat
+Ugh! I really thought I had you this time!
+Post-battle
+You're a tough one to figure out, [player]!
+I'll have to come up with some new strategies for our next battle.
+Don't keep me waiting too long, okay?
+GYM GUIDE's hint:
+MISTY likes to spend her free time up at CERULEAN CAPE. She's probably there right now.
+On the phone:
+Hey, [player]! I've been itching for a battle!
+See you at the BATTLE PAVILION!
+
+
+Gyarados	63	Wacan Berry	Intimidate	Waterfall	Crunch	Earthquake	Hyper Beam
+Kingdra	62	Mystic Water	Swift Swim	Rain Dance	Surf	Dragon Pulse	Flash Cannon
+Quagsire	61	Leftovers	Water Absorb	Earthquake	Curse	Yawn	Waterfall
+Golduck	61	Choice Specs	Damp	Surf	Psychic	Ice Beam	Power Gem
+Milotic	63	Chesto Berry	Marvel Scale	Rest	Sleep Talk	Ice Beam	Surf
+Starmie	64	Expert Belt	Rain Dish	Thunderbolt	Hydro Pump	Ice Beam	Psychic
+
+Surge
+Location: TCG Shop
+Dialogue:
+First encounter
+WHAT?! That lousy FLAREON wiped out my whole squad!
+…… ……
+Hey, [player]! Long time no see, kid!
+These card games are nothing like a real POKéMON battle!
+On the battlefield, my electric POKéMON would make short work of my opponent!
+Say, kid! How about a REAL battle?
+I'll show you some proper firepower!
+You say yes:
+Attaboy, kid! Let's get this show on the road!
+You say no:
+What's the matter, kid? Low on ammunition?
+Defeat
+WHAT?! Another crushing defeat?!
+Post-battle
+Hahaha! You've gotten pretty tough, kid!
+You'd make a fine soldier!
+Listen up! There's a place in CELADON CITY called the BATTLE PAVILION.
+I'll give you my number. Call me whenever you're ready for another round!
+Evergreen dialogue
+I've been making some adjustments to my deck.
+Next time that FLAREON hits the field, I'll be ready for it!
+I've got my special BIRTHDAY PIKACHU CARD!
+
+LT. SURGE — BATTLE PAVILION
+Before battle
+Hey, kid! Ready for some shock therapy?
+My electric POKéMON have been through some rigorous training!
+Let's see if you can withstand their full firepower!
+Defeat
+ARGH! My defenses have been breached!
+Post-battle
+Hahaha! You're one tough customer, [player]!
+But a good soldier never gives up after a defeat!
+My POKéMON and I will be ready for you next time!
+GYM GUIDE's hint:
+LT. SURGE has taken up playing POKéMON cards lately.
+Last I heard, he wasn't having much luck at the CARD SHOP!
+On the phone:
+Hey, kid! Ready for another round?
+Report to the BATTLE PAVILION!
+
+Electabuzz	63	Life Orb	Static	Thunderbolt	Cross Chop	Fire Punch	Psycho Power
+Jolteon	62	Focus Sash	Volt Absorb	Thunderbolt	Shadow Ball	Baton Pass	Calm Mind
+Magneton	61	Occa Berry	Sturdy	Flash Cannon	Thunderbolt	Explosion	Reflect
+Electrode	61	Focus Band	Static	Rain Dance	Thunder	Explosion	Light Screen
+Lanturn	63	Expert Belt	Volt Absorb	Thunderbolt	Hydro Pump	Ice Beam	Signal Beam
+Raichu	64	Brightpowder	Static	Double Team	Thunderbolt	Surf	Focus Blast
+
+Erika
+Location: Celadon Park
+Dialogue:
+First encounter
+…… ……
+Oh! I beg your pardon.
+I must have dozed off again.
+The fragrance of the flowers here is ever so soothing.
+Why, [player]! How lovely to see you again.
+I trust your journey has been a pleasant one?
+If you have a little time to spare, perhaps we could enjoy a POKéMON battle together?
+You say yes:
+Wonderful! Let us begin.
+You say no:
+Oh, that's quite all right. There's no need to hurry.
+Defeat
+Oh, my… How splendidly you've raised your POKéMON!
+Post-battle
+That was quite invigorating!
+Have you visited the BATTLE PAVILION here in the park?
+We GYM LEADERS gather there from time to time.
+Please, do take my number.
+Should you ever wish to battle again, I would be delighted to join you.
+Evergreen dialogue
+I find that tending to flowers requires much the same patience as raising POKéMON.
+With a little love and care, even the most unassuming little bud can blossom beautifully.
+ERIKA — BATTLE PAVILION
+Before battle
+Ah, [player]! How lovely to see you.
+My POKéMON have been flourishing since our last encounter.
+I do hope you'll find their growth impressive.
+Shall we begin?
+Defeat
+Oh, dear… You've quite overwhelmed me!
+Post-battle
+What a lovely battle that was.
+There is always something to be learned from watching another TRAINER and their POKéMON.
+Thank you for a most enjoyable afternoon, [player].
+GYM GUIDE's hint:
+ERIKA often spends her afternoons among the flowers in CELADON PARK.
+She's rather fond of that place.
+On the phone:
+Oh, hello, [player]!
+A POKéMON battle? Why, I'd be delighted!
+I'll meet you at the BATTLE PAVILION.
+
+Meganium	63	Flame Orb	Marvel Scale	Moonblast	Protect	Giga Drain	Synthesis
+Bellossom	62	Focus Sash	Chlorophyll	Sunny Day	Solar Beam	Sleep Powder	Drain Punch
+Tangela	61	Leftovers	Chlorophyll	Giga Drain	Leech Seed	Sunny Day	Toxic
+Jumpluff	61	Focus Sash	Chlorophyll	Sleep Powder	Leech Seed	Substitute	Air Slash
+Victreebel	63	Life Orb	Chlorophyll	Leaf Blade	Sludge Bomb	Sunny Day	Growth
+Vileplume	64	Sitrus Berry	Chlorophyll	Energy Ball	Sludge Bomb	Moonlight	Sleep Powder
+
+KOGA — SEAFOAM ISLANDS (near the entrance)
+Greeting / asks to battle:
+…… ……
+Ah, [player]. I sensed your presence.
+I come to the SEAFOAM ISLANDS to meditate.
+To maintain one's concentration in this bitter cold is no simple feat.
+A true ninja must remain composed under even the harshest conditions!
+Fwahahaha! Shall we see how your training has progressed?
+You say yes:
+Excellent! Prepare yourself for my ninja techniques!
+You say no:
+Very well. I shall resume my meditation.
+When beaten:
+Fwahahaha! Your skills have improved considerably!
+After the battle:
+There is much to be gained from battling a TRAINER of your caliber.
+We GYM LEADERS gather at the BATTLE PAVILION in CELADON CITY.
+Take my number, [player].
+Should you wish to test your skills again, you need only call.
+Evergreen dialogue:
+The cold numbs the body, but sharpens the mind.
+Through meditation, one learns to endure discomfort without losing concentration.
+Such is the discipline of a ninja!
+GYM GUIDE's hint:
+KOGA has gone to the SEAFOAM ISLANDS to meditate.
+Meditating in that freezing cave? I get cold just thinking about it!
+KOGA — BATTLE PAVILION
+On the phone:
+Ah, [player]. You wish to challenge me again?
+Very well. I shall meet you at the BATTLE PAVILION.
+Before the battle:
+Fwahahaha!
+Strength alone is not enough to overcome a master of ninja techniques!
+Poison! Confusion! Sleep!
+Let us see how you contend with my arsenal of tricks!
+When beaten:
+Magnificent! You've seen through my techniques!
+After the battle:
+Even the most refined techniques can be overcome.
+A ninja must constantly adapt, lest his opponents learn to anticipate his every move.
+I shall bear that in mind for our next encounter, [player].
+
+Venomoth	61	Focus Sash	Tinted Lens	Quiver Dance	Psychic	Signal Beam	Sludge Bomb
+Forretress	62	Leftovers	Sturdy	Spikes	Toxic	Protect	Iron Head
+Ninjask	61	Bright Powder	Speed Boost	Swords Dance	Aerial Ace	X-Scissors	Baton Pass
+Tentacruel	63	Sitrus Berry	Clear Body	Surf	Sludge Bomb	Ice Beam	Giga Drain
+Muk	63	Lum Berry	Sticky Hold	Curse	Poison Jab	Brick Break	Shadow Punch
+Crobat	64	Life Orb	Inner Focus	Cross Poison	Aerial Ace	Confuse Ray	Steel Wing
+
+SABRINA — CELADON DEPT. STORE (maybe the floor with the dolls)
+Greeting / asks to battle:
+Oh, hello, [player].
+You seem surprised to see me here.
+Even those of us with psychic powers have ordinary errands to attend to, you know.
+Though I must admit, knowing what I'm getting for my birthday does take some of the fun out of shopping.
+…… ……
+I sense that you've become considerably stronger since we last met.
+Would you care to battle?
+You say yes:
+Very well. Let us begin.
+You say no:
+That's all right. I still have some shopping to do.
+When beaten:
+Your strength exceeds even my expectations…
+After the battle:
+How interesting. There are still things that even I cannot foresee.
+Are you familiar with the BATTLE PAVILION in CELADON PARK?
+I would like to battle you there sometime.
+Here, take my number.
+And please, do call. I can't be expected to read your mind all the way from SAFFRON CITY.
+Evergreen dialogue:
+I try not to use my psychic powers when shopping.
+It's rather unpleasant knowing that something will go on sale the day after you've bought it.
+GYM GUIDE's hint:
+SABRINA? She went shopping at the CELADON DEPT. STORE.
+What? You didn't think she spent all her time bending spoons, did you?
+SABRINA — BATTLE PAVILION
+On the phone:
+Hello, [player].
+I had a feeling you might call.
+I'll meet you at the BATTLE PAVILION.
+Before the battle:
+The bond between a TRAINER and their POKéMON is a curious thing.
+Even with my psychic abilities, I cannot fully comprehend its power.
+Perhaps our battle will bring me a little closer to understanding it.
+When beaten:
+Remarkable… I could not foresee that outcome.
+After the battle:
+I've possessed psychic powers since I was a little girl.
+For all that they have taught me, there is still much that I do not understand.
+Battling you is a pleasant reminder of that, [player].
+
+Pokémon	Lv.	Item	Ability	Move 1	Move 2	Move 3	Move 4
+Mr. Mime	63	Brightpowder	Soundproof	Reflect	Light Screen	Psychic	Dazzle Gleam
+Girafarig	61	Choice Specs	Armor Tail	Psychic	Hyper Voice	Thunderbolt	Dazzle Gleam
+Jynx	61	Colbur Berry	Oblivious	Lovely Kiss	Ice Beam	Psychic	Focus Blast
+Gengar	62	Life Orb	Levitate	Shadow Ball	Sludge Bomb	Thunderbolt	Destiny Bond
+Espeon	63	Twistedspoon	Synchronize	Psychic	Signal Beam	Calm Mind	Shadow Ball
+Alakazam	64	Focus Sash	Inner Focus	Psychic	Shadow Ball	Calm Mind	Dazzle Gleam
+
