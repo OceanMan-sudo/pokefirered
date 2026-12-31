@@ -89,6 +89,10 @@ for d in sorted(glob.glob(os.path.join(ROOT, 'data/maps/*'))):
         for it in re.findall(r'ITEM_\w+', block):
             if it != 'ITEM_NONE':
                 add(it, map_title(folder), 'shop')
+    # The same in Poryscript: mart Name { ITEM_x ... }
+    for block in re.findall(r'^mart \w+ \{(.*?)\}', text, re.S | re.M):
+        for it in re.findall(r'ITEM_\w+', block):
+            add(it, map_title(folder), 'shop')
 
 # TM number -> move name, from sTMHMMoves (src/data/party_menu.h) and move_names.h
 _pm = open(os.path.join(ROOT, 'src/data/party_menu.h')).read()
