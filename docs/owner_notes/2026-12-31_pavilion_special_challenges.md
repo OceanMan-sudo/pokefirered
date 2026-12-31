@@ -83,7 +83,7 @@
 > *First win:* You won! I knew that would be a good one. A deal is a deal. Here is your prize. *(gold cap)* It brings out everything a POKeMON has to give. Use it well.
 > *Repeat win:* Another win! I have no more prizes for that one, but what a battle it must have been.
 > *Loss:* Tough, wasn't it? That's what makes it a challenge! Your POKeMON are all patched up, so try again whenever you're ready.
-> *All seven:* All seven! I made those challenges as tough as I could, and you beat every one of them. What a run! Now, a promise is a promise. A colleague of mine deals in rare and powerful items. She only sells to the very best, and that would be you.
+> *All seven:* All seven! I made those challenges as tough as I could, and you beat every one of them. I couldn't be happier! Now, a promise is a promise. A colleague of mine deals in rare and powerful items. She only sells to the very best, and that would be you.
 
 **G. Shopkeeper**
 > *First talk:* Welcome, CHAMPION! I deal in rare and powerful items, the kind that can turn a battle around. I don't sell to just anyone, but you've more than proven yourself. They aren't cheap, but true power never is. Please, take a look!
