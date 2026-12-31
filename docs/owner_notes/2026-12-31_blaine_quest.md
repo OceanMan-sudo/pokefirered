@@ -33,7 +33,7 @@
 ## As built (31 December)
 - **His last decisions:** HEAT WAVE for all 58 (the 40 of Generation 9 plus the 18 that had it before, as IRON HEAD); the beach house stays empty for now. He took the FAT MAN off the beach himself.
 - **Order:** gym empty and "BLAKE" at (29, 14) once ENTEI is caught, with the 8th badge and TM38; crater; BLAINE on the beach (HEAT WAVE); as Champion the invitation, the battle in the crater, then the beach for good.
-- **HEAT WAVE** is offered once per visit; after a no, the next talk goes on, so a CHAMPION without a learner still gets the battle.
+- **HEAT WAVE** comes first (owner, 31 December): until he has taught it, every talk on the beach is that offer; the invitation to the crater and his other lines wait, so it can't be missed. ENTEI can learn it, so nobody gets stuck.
 - **BURN HEAL,** then RAWST BERRY, is used up if the player has one; without either the quest goes on.
 - **Team (owner):** NINETALES 64 (DROUGHT, FOCUS SASH), MAGCARGO 62 (SHUCA BERRY), OCTILLERY 62 (SNIPER, EXPERT BELT), RAPIDASH 63 (SPEED BOOST, WIDE LENS), MAGMAR 64 (ASSAULT VEST), ARCANINE 65 (INTIMIDATE, LIFE ORB); 3 levels more later, as for all.
 - **Claude's touches, for him to judge:** his line on the phone ("Is it hot in here, or is that just the phone?", the draft had none); the beasts' battle song during the eruption and the gym leader fanfare for the reveal; an orange splash.

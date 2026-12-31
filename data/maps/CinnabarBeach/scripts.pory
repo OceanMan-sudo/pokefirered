@@ -4,7 +4,7 @@
 # The house (CinnabarBeach_House) is empty until the owner decides who lives there.
 # BLAINE's quest (owner, 31 December 2026; docs/owner_notes/2026-12-31_blaine_quest.md): once he has left his GYM he stands here as
 # "BLAKE" (VAR_BLAINE_QUEST 0), then waits in the crater (1), then is here as himself (2), in the crater for the battle (3, until he
-# is beaten) and here for good. FLAG_TEMP_3: the volcano is restless (0 and 1). FLAG_TEMP_4: he has offered HEAT WAVE this visit.
+# is beaten) and here for good. FLAG_TEMP_3: the volcano is restless (0 and 1).
 # If he is moved in Porymap, check his three ways off the screen below (Movement_BlaineAway and ...AwayPast).
 const LOCALID_BEACH_BLAINE = 13
 
@@ -51,12 +51,11 @@ script CinnabarBeach_EventScript_Blaine {
     if (var(VAR_BLAINE_QUEST) == 0) {
         goto(CinnabarBeach_EventScript_Blake)
     }
-    # As CHAMPION, a no to HEAT WAVE doesn't stand in the way of the battle: the next talk is about that
-    if (!flag(FLAG_TUTOR_HEAT_WAVE) && !flag(FLAG_TEMP_4)) {
+    # Nothing more until HEAT WAVE is taught, so it can't be missed (owner). ENTEI can learn it, so nobody gets stuck
+    if (!flag(FLAG_TUTOR_HEAT_WAVE)) {
         goto(CinnabarBeach_EventScript_HeatWave)
     }
     if (defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
-        clearflag(FLAG_TEMP_4)
         msgbox(format("Hah! Sun, sand and a sleeping volcano. What more could an old man want?\p…A new wig, perhaps.", 200))
         closemessage
         releaseall
@@ -65,7 +64,6 @@ script CinnabarBeach_EventScript_Blaine {
     if (flag(FLAG_SYS_GAME_CLEAR)) {
         goto(CinnabarBeach_EventScript_Invitation)
     }
-    clearflag(FLAG_TEMP_4)
     msgbox(format("Hah! The volcano's asleep, the sand's warm, and CINNABAR ISLAND is safe!", 200))
     closemessage
     releaseall
@@ -130,7 +128,6 @@ script CinnabarBeach_EventScript_BlaineHurriesOff {
 }
 
 script CinnabarBeach_EventScript_HeatWave {
-    setflag(FLAG_TEMP_4)
     msgbox(format("Hah! There's the hero of CINNABAR!\pAfter a day like that, there's only one fitting reward. I'll teach a POKéMON of yours HEAT WAVE!\pIt scorches everything in front of it. Wigs included!\pWould you like me to teach it?", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         goto(CinnabarBeach_EventScript_HeatWaveDeclined)
