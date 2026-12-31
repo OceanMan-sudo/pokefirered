@@ -22,8 +22,8 @@
 ## The owner's decisions (31 December, second message)
 - Losing: back to the receptionist, no blackout, no money lost. **No Bag items.** Healed before and after. 6 against 6, any POKeMON ("essentially a 6v6 Battle Tower match").
 - CHALLENGE appears on the phone only after talking to the receptionist. A beaten challenge can be repeated for money; a call stays at 50.
-- **The receptionist is a woman:** the female counterpart of the Battle Houses' man (`OBJ_EVENT_GFX_CABLE_CLUB_RECEPTIONIST`, the same uniform).
-- **Shop** after all seven: a NEW NPC, not the receptionist. Choice items, LIFE ORB, ASSAULT VEST, ROCKY HELMET, the BOTTLE CAP items (all but the gold cap already exist).
+- **Third message (31 December), replaces the above:** the challenge giver is the man who gives the prizes in the Battle Houses (`OBJ_EVENT_GFX_UNUSED_MALE_RECEPTIONIST`), with the devilish grin and laugh. The female receptionist (`OBJ_EVENT_GFX_CABLE_CLUB_RECEPTIONIST`) is the shopkeeper after all seven; her lines are about rare and powerful items. Level 50. C and D are about enjoying the battles, not jokes about him.
+- **Shop:** choice items, LIFE ORB, ASSAULT VEST, ROCKY HELMET, BOTTLE CAP 8,000, gold BOTTLE CAP 40,000 (five times that). All expensive; Claude suggests 10,000 for the other items.
 - The leaders' PAVILION lines are reused, with small changes.
 - Meeting places: he drafts them once the rest is settled.
 - **First visit with all seven numbers already:** a different first scene; the receptionist is already there and the GYM GUY notices he has them all.
@@ -31,26 +31,29 @@
 
 ## Counter (built 31 December)
 - One square longer downwards; the GYM GUY is at (14, 5), the player talks from (14, 7), and the welcome scene walks one step less. Checked in an emulator: welcome scene, talking to him, a call up to the battle's start.
-- The receptionist's place: (13, 3), facing left, talked to from (11, 3).
+- The challenge man's place: (13, 3), facing left, talked to from (11, 3). Shopkeeper (Claude's suggestion): (15, 5), facing down, talked to from (15, 7), only after all seven.
 
-## GYM GUY dialogue (Claude's draft, 31 December, waiting for the owner)
-**A. Entering with all seven numbers, already welcomed before** (once)
-> GYM GUY: Yo, champ! Get over here! *(the player walks to the counter)*
+## Shop limits (checked)
+- Prices are stored up to 65,535, so 40,000 fits. The shop's list prints only 4 digits (`src/shop.c`): widen it to 5.
+- An item's price is the same everywhere and sells for half. The BOTTLE CAP is unsellable now only because its price is 0: with a price, both caps need a "can't be sold" check. Now: choice SPECS and SCARF, LIFE ORB, ASSAULT VEST 2,000, ROCKY HELMET 1,000, CHOICE BAND 100.
+- Item names hold 14 letters: GOLD BOTTLE CAP is 15.
+
+## Dialogue (Claude's second draft, 31 December, waiting for the owner)
+**A. GYM GUY, entering with all seven numbers, welcomed before** (once)
+> Yo, champ! Get over here! *(the player walks to the counter)*
 > You did it! You've got the number of every GYM LEADER in KANTO!
 > Word's gotten out, too. This place is really taking off! Other strong TRAINERS are coming by to drop off their numbers for a battle!
 > We're so busy, we even have a new receptionist!
-> *(he turns to look at her, then back; pause)*
-> ...I didn't hire a receptionist.
-> I don't know who she is. I don't know how she got in. I locked up last night, and this morning, there she was!
-> She says she's cooked up some special challenges, just for you. I asked her what kind, and she just grinned at me.
+> *(looks at him, then back; pause)* ...I didn't hire a receptionist.
+> I don't know who he is. I don't know how he got in. I locked up last night, and this morning, there he was!
+> He says he's cooked up some special challenges, just for you. I asked him what kind, and he just grinned at me.
 > It was a devilish grin, champ. And then came the laugh...
-> RECEPTIONIST: Mwah hah hah hah!
-> *(he jumps)*
-> GYM GUY: That's the one! She's been at it all morning!
-> Go and see what she wants, will you? You've got a whole counter between you and her. I'm stuck on this side!
+> RECEPTIONIST: Mwah hah hah hah! *(the GYM GUY jumps)*
+> GYM GUY: That's the one! He's been at it all morning!
+> Go and see what he wants, will you? You've got a whole counter between you and him. I'm stuck on this side!
 
-**B. First visit ever, with all seven numbers**
-> GYM GUY: Yo, champ! *(the player walks to the counter)*
+**B. GYM GUY, first visit ever, with all seven numbers**
+> Yo, champ! *(the player walks to the counter)*
 > Welcome to the CELADON BATTLE PAVILION! We've been waiting for you!
 > This is where powerful TRAINERS come to battle just for the fun of it. No BADGES on the line, just pride!
 > Now, here's how it works. You track down the GYM LEADERS all over KANTO, beat them, and get their...
@@ -58,16 +61,34 @@
 > I had a whole speech ready! There were hand gestures!
 > Well, that saves us some time. Just ring them up on that pay phone, and they'll come running!
 > Talk to me anytime you want your POKeMON patched up. It's on the house!
-> Oh, and that's our new receptionist over there.
-> *(continues as in A from "...I didn't hire a receptionist.")*
+> Oh, and that's our new receptionist over there. *(continues as in A from "...I didn't hire a receptionist.")*
 
-**C. Talking to him afterwards** (then his usual offer to heal)
+**C. GYM GUY afterwards** (then his offer to heal)
 > Yo, CHAMPION! Welcome back to the BATTLE PAVILION!
-> Pick up that pay phone for a rematch, or go and see... her. She's still smiling. Why is she still smiling?
+> Having fun? Call up a LEADER for a rematch, or take on a special challenge. Either way, you're in for a great battle!
 
-**D. After all seven challenges are won**
-> Yo, CHAMPION! You beat every one of her challenges!
-> She hasn't laughed once all day. Somehow, that's even worse.
+**D. GYM GUY after all seven challenges** (then his offer to heal)
+> Yo, CHAMPION! You won all seven special challenges! What a run!
+> The LEADERS can't stop talking about those battles. They'd love another go, so pick up that phone anytime!
+
+**E. Challenge man, first talk**
+> Greetings, CHAMPION. I've been expecting you. Heh heh heh...
+> I have prepared some special challenges. The GYM LEADERS of KANTO have all agreed to take part.
+> The rules are simple. Every POKeMON battles at level 50. Six against six. And no items from your BAG!
+> Pick CHALLENGE on that pay phone, and a LEADER will tell you where to meet.
+> Win, and I'll have a prize for you. Beat all seven, and there's a special reward...
+> Mwah hah hah hah! ...Ahem. Good luck.
+
+**F. Challenge man, back at the PAVILION**
+> *First win:* Heh heh... So you won. A deal is a deal. Here is your prize. *(gold cap)* It brings out everything a POKeMON has to give. Use it well.
+> *Repeat win:* Another win! I have no more prizes for that one, but what a battle it must have been.
+> *Loss:* Mwah hah hah! So close! Your POKeMON are all patched up. Do try again.
+> *All seven:* All seven?! But I designed those challenges to be unbeatable! ...Well, a promise is a promise. A colleague of mine deals in rare and powerful items. She only sells to the very best, and that would be you.
+
+**G. Shopkeeper**
+> *First talk:* Welcome, CHAMPION! I deal in rare and powerful items, the kind that can turn a battle around. I don't sell to just anyone, but you've more than proven yourself. They aren't cheap, but true power never is. Please, take a look!
+> *Later:* Welcome back, CHAMPION! Care to see my rare and powerful items?
+> *Leaving:* Come back anytime. The strongest TRAINERS always do!
 
 ## Open questions for the owner
-The dialogue above; whether "a beaten leader's challenge" is announced by her; level 50 (Claude's suggestion, not objected to); shop prices and the seller's look; the meeting places; the teams.
+The dialogue above; the other shop prices; the gold cap's name; the meeting places; the teams.
