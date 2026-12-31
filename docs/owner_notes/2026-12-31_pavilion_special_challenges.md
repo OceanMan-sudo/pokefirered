@@ -38,7 +38,7 @@
 - An item's price is the same everywhere and sells for half. The BOTTLE CAP is unsellable now only because its price is 0: with a price, both caps need a "can't be sold" check. Now: choice SPECS and SCARF, LIFE ORB, ASSAULT VEST 2,000, ROCKY HELMET 1,000, CHOICE BAND 100.
 - Item names hold 14 letters: GOLD BOTTLE CAP is 15.
 
-## Dialogue (Claude's second draft, 31 December, waiting for the owner)
+## Dialogue (Claude's draft, 31 December; only the challenge man's rewording is new to the owner)
 **A. GYM GUY, entering with all seven numbers, welcomed before** (once)
 > Yo, champ! Get over here! *(the player walks to the counter)*
 > You did it! You've got the number of every GYM LEADER in KANTO!
@@ -72,23 +72,27 @@
 > The LEADERS can't stop talking about those battles. They'd love another go, so pick up that phone anytime!
 
 **E. Challenge man, first talk**
-> Greetings, CHAMPION. I've been expecting you. Heh heh heh...
+> Greetings, CHAMPION. I've been looking forward to this.
 > I have prepared some special challenges. The GYM LEADERS of KANTO have all agreed to take part.
 > The rules are simple. Every POKeMON battles at level 50. Six against six. And no items from your BAG!
 > Pick CHALLENGE on that pay phone, and a LEADER will tell you where to meet.
-> Win, and I'll have a prize for you. Beat all seven, and there's a special reward...
-> Mwah hah hah hah! ...Ahem. Good luck.
+> Win, and I'll have a prize for you. Beat all seven, and there's a special reward.
+> I'll be honest with you. These will be some of the hardest battles you've ever had. Heh... I can't wait to see how you do!
 
 **F. Challenge man, back at the PAVILION**
-> *First win:* Heh heh... So you won. A deal is a deal. Here is your prize. *(gold cap)* It brings out everything a POKeMON has to give. Use it well.
+> *First win:* You won! I knew that would be a good one. A deal is a deal. Here is your prize. *(gold cap)* It brings out everything a POKeMON has to give. Use it well.
 > *Repeat win:* Another win! I have no more prizes for that one, but what a battle it must have been.
-> *Loss:* Mwah hah hah! So close! Your POKeMON are all patched up. Do try again.
-> *All seven:* All seven?! But I designed those challenges to be unbeatable! ...Well, a promise is a promise. A colleague of mine deals in rare and powerful items. She only sells to the very best, and that would be you.
+> *Loss:* Tough, wasn't it? That's what makes it a challenge! Your POKeMON are all patched up, so try again whenever you're ready.
+> *All seven:* All seven! I made those challenges as tough as I could, and you beat every one of them. What a run! Now, a promise is a promise. A colleague of mine deals in rare and powerful items. She only sells to the very best, and that would be you.
 
 **G. Shopkeeper**
 > *First talk:* Welcome, CHAMPION! I deal in rare and powerful items, the kind that can turn a battle around. I don't sell to just anyone, but you've more than proven yourself. They aren't cheap, but true power never is. Please, take a look!
 > *Later:* Welcome back, CHAMPION! Care to see my rare and powerful items?
 > *Leaving:* Come back anytime. The strongest TRAINERS always do!
 
+## Settled in his fourth message (31 December)
+- The challenge man is not comically evil: he loves a challenge and knows it will be difficult. His own lines (E, F) are reworded for that; the GYM GUY's scene keeps the one laugh, unless the owner says otherwise.
+- 10,000 each for the choice items, LIFE ORB, ASSAULT VEST and ROCKY HELMET. The item is called GOLD CAP.
+
 ## Open questions for the owner
-The dialogue above; the other shop prices; the gold cap's name; the meeting places; the teams.
+His word on the reworded lines and on starting the build (everything in the PAVILION first); the meeting places; the teams.
