@@ -224,7 +224,7 @@ script CinnabarVolcano_Crater_EventScript_Blaine {
     if (var(VAR_RESULT) == YES) {
         msgbox(format("Hah! I knew it! A flawless disguise!", 200))
         closemessage
-        applymovement(LOCALID_CRATER_ENTEI, CinnabarVolcano_Crater_Movement_EnteiShakesHead)
+        applymovement(LOCALID_CRATER_ENTEI, CinnabarVolcano_Crater_Movement_EnteiLooksAway)
         delay(30)
         applymovement(LOCALID_CRATER_BLAINE, Common_Movement_WalkInPlaceFasterUp)
         waitmovement(LOCALID_CRATER_BLAINE)
@@ -390,16 +390,13 @@ movement CinnabarVolcano_Crater_Movement_BlaineOnFire {
     walk_fast_left * 4
 }
 
-movement CinnabarVolcano_Crater_Movement_EnteiShakesHead {
-    face_left
-    delay_8
-    face_right
-    delay_8
-    face_left
-    delay_8
-    face_right
-    delay_8
+movement CinnabarVolcano_Crater_Movement_EnteiLooksAway {
+    face_up
+    delay_16
+    delay_16
+    delay_16
     face_down
+    delay_16
 }
 
 # From (11, 7) round the player to the ladder at (11, 14)

@@ -363,16 +363,16 @@ text RoseCourt_Text_SabrinaDefeat {
 
 script RoseCourt_EventScript_Blaine {
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("Hah! Is it hot in here, or is that just the phone?\pI'll meet you at the BATTLE PAVILION!", 200)) # Claude's line
+    msgbox(format("Hah! Looking for a little heat, are you?\pI'll meet you at the BATTLE PAVILION!", 200))
     setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLAINE)
     call(RoseCourt_EventScript_LeaderArrives)
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("Hah! You called for some heat?\pI hope they have a fire extinguisher in here!", 200))
+    msgbox(format("I've been a TRAINER for more years than I care to count!\pBut the fire in my heart burns as fiercely as ever!\pCome on, {PLAYER}! Let's turn up the heat!", 200))
     closemessage
     call(RoseCourt_EventScript_StepUp)
     trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_BLAINE, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_BlaineDefeat)
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("Hah! Call again soon. I never burn out for long!", 200))
+    msgbox(format("Hah! A battle like that makes me feel young again!\pAs long as there's a spark left in me, I'll keep battling!\pCall again soon, {PLAYER}!", 200))
     goto(RoseCourt_EventScript_LeaderLeaves)
 }
 

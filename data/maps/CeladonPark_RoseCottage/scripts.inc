@@ -1078,21 +1078,27 @@ RoseCourt_EventScript_Sabrina_Text_2:
 
 RoseCourt_EventScript_Blaine_Text_0:
 # 366 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "Hah! Is it hot in here, or is that\n"
-	.string "just the phone?\p"
+	.string "Hah! Looking for a little heat, are\n"
+	.string "you?\p"
 	.string "I'll meet you at the BATTLE\n"
 	.string "PAVILION!$"
 
 RoseCourt_EventScript_Blaine_Text_1:
 # 370 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "Hah! You called for some heat?\p"
-	.string "I hope they have a fire\n"
-	.string "extinguisher in here!$"
+	.string "I've been a TRAINER for more years\n"
+	.string "than I care to count!\p"
+	.string "But the fire in my heart burns as\n"
+	.string "fiercely as ever!\p"
+	.string "Come on, {PLAYER}! Let's turn up\n"
+	.string "the heat!$"
 
 RoseCourt_EventScript_Blaine_Text_2:
 # 375 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "Hah! Call again soon. I never burn\n"
-	.string "out for long!$"
+	.string "Hah! A battle like that makes me\n"
+	.string "feel young again!\p"
+	.string "As long as there's a spark left in\n"
+	.string "me, I'll keep battling!\p"
+	.string "Call again soon, {PLAYER}!$"
 
 RoseCourt_EventScript_LeaderArrives_Text_0:
 # 394 "data/maps/CeladonPark_RoseCottage/scripts.pory"

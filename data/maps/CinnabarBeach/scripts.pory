@@ -1,11 +1,12 @@
 # CINNABAR BEACH: ENTEI's beach, west of Cinnabar Island (owner, 29 December 2026). Reached by SURF.
 # Drawn by dev_scripts/cinnabar_beach/build.py. The cave door leads to CINNABAR VOLCANO; three ROCK SMASH rocks close it
-# off, as at STRANGE CAVE: the square before the door stays free, so the way out works when they have come back.
+# off, as at STRANGE CAVE, but once smashed each is gone for good (owner, 31 December 2026).
 # The house (CinnabarBeach_House) is empty until the owner decides who lives there.
 # BLAINE's quest (owner, 31 December 2026; docs/owner_notes/2026-12-31_blaine_quest.md): once he has left his GYM he stands here as
 # "BLAKE" (VAR_BLAINE_QUEST 0), then waits in the crater (1), then is here as himself (2), in the crater for the battle (3, until he
 # is beaten) and here for good. FLAG_TEMP_3: the volcano is restless (0 and 1).
-# If he is moved in Porymap, check his three ways off the screen below (Movement_BlaineAway and ...AwayPast).
+# He stands at (16, 22) looking up and left at the volcano (owner's spot). If he is moved in Porymap, check his two ways off the
+# screen below (Movement_BlaineAway and ...AwayPast): up towards the cave, at least 6 rows, past the flowers at (16, 17).
 const LOCALID_BEACH_BLAINE = 13
 
 mapscripts CinnabarBeach_MapScripts {
@@ -75,7 +76,11 @@ script CinnabarBeach_EventScript_Blake {
     closemessage
     call(CinnabarVolcano_EventScript_Rumble)
     waitstate
-    applymovement(LOCALID_BEACH_BLAINE, Common_Movement_WalkInPlaceFasterLeft)
+    if (var(VAR_FACING) == DIR_SOUTH) { # the player is above him: the mountain is on his left, too
+        applymovement(LOCALID_BEACH_BLAINE, Common_Movement_WalkInPlaceFasterLeft)
+    } else {
+        applymovement(LOCALID_BEACH_BLAINE, Common_Movement_WalkInPlaceFasterUp)
+    }
     waitmovement(0)
     delay(40)
     applymovement(LOCALID_BEACH_BLAINE, Common_Movement_FacePlayer)
@@ -116,7 +121,7 @@ script CinnabarBeach_EventScript_Blake {
 
 # He is only taken off the map once he is off the screen (owner)
 script CinnabarBeach_EventScript_BlaineHurriesOff {
-    if (var(VAR_FACING) == DIR_NORTH) { # the player is below him, in the way down
+    if (var(VAR_FACING) == DIR_EAST) { # the player is on his left, in the way
         applymovement(LOCALID_BEACH_BLAINE, CinnabarBeach_Movement_BlaineAwayPast)
     } else {
         applymovement(LOCALID_BEACH_BLAINE, CinnabarBeach_Movement_BlaineAway)
@@ -188,14 +193,14 @@ movement CinnabarBeach_Movement_BlaineCircleRight {
 }
 
 movement CinnabarBeach_Movement_BlaineAway {
-    walk_fast_down * 2
-    walk_fast_left * 10
+    walk_fast_left
+    walk_fast_up * 7
 }
 
 movement CinnabarBeach_Movement_BlaineAwayPast {
-    walk_fast_left * 2
-    walk_fast_down * 2
-    walk_fast_left * 8
+    walk_fast_up * 4
+    walk_fast_left
+    walk_fast_up * 3
 }
 
 script CinnabarBeach_EventScript_Hiker {

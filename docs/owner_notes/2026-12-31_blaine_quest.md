@@ -1,6 +1,6 @@
 # BLAINE's quest at CINNABAR VOLCANO
 
-**State: built 31 December 2026 with the owner's dialogue and team, checked in an emulator, waiting for his test.** Belongs to the [gym leader rematches](2026-12-30_gym_leader_rematches.md). His wording is the [Claude doc](https://claude.ai/artifact/9YyHKGrYWzG5fz2XTgHHDo) as he left it that day; the [text file](2026-12-31_blaine_quest_draft.txt) is only Claude's first draft.
+**State: built 31 December 2026 with the owner's dialogue and team, checked in an emulator, tested by the owner the same day ("incredible"); his changes from that test are in (below).** Belongs to the [gym leader rematches](2026-12-30_gym_leader_rematches.md). His wording is the [Claude doc](https://claude.ai/artifact/9YyHKGrYWzG5fz2XTgHHDo) as he left it that day; the [text file](2026-12-31_blaine_quest_draft.txt) is only Claude's first draft.
 
 ## The owner's idea (31 December)
 - A nod to Gold and Silver, where the volcano destroys Cinnabar: here the player and ENTEI prevent it.
@@ -32,7 +32,7 @@
 
 ## As built (31 December)
 - **His last decisions:** HEAT WAVE for all 58 (the 40 of Generation 9 plus the 18 that had it before, as IRON HEAD); the beach house stays empty for now. He took the FAT MAN off the beach himself.
-- **Order:** gym empty and "BLAKE" at (29, 14) once ENTEI is caught, with the 8th badge and TM38; crater; BLAINE on the beach (HEAT WAVE); as Champion the invitation, the battle in the crater, then the beach for good.
+- **Order:** gym empty and "BLAKE" at (16, 22) (first (29, 14)) once ENTEI is caught, with the 8th badge and TM38; crater; BLAINE on the beach (HEAT WAVE); as Champion the invitation, the battle in the crater, then the beach for good.
 - **HEAT WAVE** comes first (owner, 31 December): until he has taught it, every talk on the beach is that offer; the invitation to the crater and his other lines wait, so it can't be missed. ENTEI can learn it, so nobody gets stuck.
 - **BURN HEAL,** then RAWST BERRY, is used up if the player has one; without either the quest goes on.
 - **Team (owner):** NINETALES 64 (DROUGHT, FOCUS SASH), MAGCARGO 62 (SHUCA BERRY), OCTILLERY 62 (SNIPER, EXPERT BELT), RAPIDASH 63 (SPEED BOOST, WIDE LENS), MAGMAR 64 (ASSAULT VEST), ARCANINE 65 (INTIMIDATE, LIFE ORB); 3 levels more later, as for all.
@@ -45,3 +45,12 @@
 - **No bug found, nothing changed.**
 - **The only lockout is losing ENTEI before the crater scene:** releasing it (wanted by the owner), or giving it to SILPH CO.'s wonder trade machine, which takes any POKeMON after "TRADE IS FINAL". That stops only this quest, HEAT WAVE and BLAINE's rematch (and MOLLY's wish, so JIRACHI). Told the owner; the machine is unchanged.
 - **Phone numbers (owner's rule, 31 December): only a win gives one.** Already so for all seven leaders, checked by losing to and then beating each in his or her place: after a loss there is no number and the leader still waits there. Losing a rematch at the PAVILION keeps the number, since it was won before.
+
+## After the owner's test (31 December)
+- **His lines in the doc:** BLAINE's arrival, goodbye and phone call at the BATTLE PAVILION, all three his now.
+- **Spot:** (16, 22), from his screenshot, looking up and left. He hurries off up past the flowers, towards the cave, and is gone 6 to 8 rows up, off the screen from all four sides.
+- **Rocks:** the three before the cave are gone for good once smashed. VERMILION SEAPATH's three and STRANGE CAVE's still come back (offered).
+- **ENTEI** turns up, then down, instead of shaking its head. BLAINE's line after it still says "Why is ENTEI shaking its head?": asked the owner.
+- **Rumble:** on every arrival while the quest is on, which he is fine with. No side effects found: surfing in, both doors, bike, saving, random buttons.
+- All 29 orders replayed with the new spot: no problem.
+- He has "quite a few more expansions" planned for the BATTLE PAVILION: ask him.

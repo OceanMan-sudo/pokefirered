@@ -3,7 +3,7 @@
   "name": "CeladonPark_Contest",
   "layout": "LAYOUT_CELADON_PARK",
   "music": "MUS_HG_BUG_CATCHING_CONTEST",
-  "region_map_section": "MAPSEC_CELADON_CITY",
+  "region_map_section": "MAPSEC_CELADON_PARK",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",
   "map_type": "MAP_TYPE_ROUTE",

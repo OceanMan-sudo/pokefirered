@@ -551,9 +551,9 @@
 #define FLAG_GYM_CHALLENGE_LEVEL_UP 0x211 // was FLAG_0x211: entered the League again as Champion, so the gym leaders met after the Champion are 3 levels higher (30 December 2026)
 #define FLAG_BATTLE_PAVILION_WELCOMED 0x212 // was FLAG_0x212: the GYM GUY has explained the BATTLE PAVILION on the first visit (30 December 2026)
 #define FLAG_TUTOR_HEAT_WAVE     0x213 // was FLAG_0x213: BLAINE has taught HEAT WAVE on CINNABAR BEACH; unlocks it at the Game Corner prize room (31 December 2026)
-#define FLAG_0x214               0x214
-#define FLAG_0x215               0x215
-#define FLAG_0x216               0x216
+#define FLAG_SMASHED_CINNABAR_BEACH_ROCK_1 0x214 // was FLAG_0x214: a ROCK SMASH rock before CINNABAR VOLCANO, gone for good once smashed (owner, 31 December 2026)
+#define FLAG_SMASHED_CINNABAR_BEACH_ROCK_2 0x215 // was FLAG_0x215: a ROCK SMASH rock before CINNABAR VOLCANO, gone for good once smashed (owner, 31 December 2026)
+#define FLAG_SMASHED_CINNABAR_BEACH_ROCK_3 0x216 // was FLAG_0x216: a ROCK SMASH rock before CINNABAR VOLCANO, gone for good once smashed (owner, 31 December 2026)
 #define FLAG_0x217               0x217
 #define FLAG_0x218               0x218
 #define FLAG_0x219               0x219

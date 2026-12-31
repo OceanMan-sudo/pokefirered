@@ -216,8 +216,9 @@
 #define MAPSEC_CINNABAR_VOLCANO             0xCE
 #define MAPSEC_SERENE_WOODS                 0xCF
 #define MAPSEC_CRYSTALMERE                  0xD0
-#define MAPSEC_NONE                         0xD1
-#define MAPSEC_COUNT                        0xD2
+#define MAPSEC_CELADON_PARK                 0xD1 // 31 December 2026
+#define MAPSEC_NONE                         0xD2
+#define MAPSEC_COUNT                        0xD3
 
 #define METLOC_SPECIAL_EGG                  0xFD
 #define METLOC_IN_GAME_TRADE                0xFE

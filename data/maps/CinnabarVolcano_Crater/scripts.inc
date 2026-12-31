@@ -500,7 +500,7 @@ CinnabarVolcano_Crater_EventScript_Blaine_14:
 # 226 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	closemessage
 # 227 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiShakesHead
+	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiLooksAway
 # 228 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	delay 30
 # 229 "data/maps/CinnabarVolcano_Crater/scripts.pory"
@@ -754,68 +754,62 @@ CinnabarVolcano_Crater_Movement_BlaineOnFire:
 	step_end
 
 # 393 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_EnteiShakesHead:
+CinnabarVolcano_Crater_Movement_EnteiLooksAway:
 # 394 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	face_left
+	face_up
 # 395 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay_8
+	delay_16
 # 396 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	face_right
+	delay_16
 # 397 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay_8
+	delay_16
 # 398 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	face_left
-# 399 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay_8
-# 400 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	face_right
-# 401 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay_8
-# 402 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	face_down
+# 399 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay_16
 	step_end
 
-# 406 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 403 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 CinnabarVolcano_Crater_Movement_BlaineOutLeft:
-# 407 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 404 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_left
-# 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 405 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 405 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 405 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 405 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 405 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 405 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 409 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 406 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_right
-# 410 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 407 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 	step_end
 
-# 413 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 410 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 CinnabarVolcano_Crater_Movement_BlaineOutRight:
-# 414 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 411 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_right
-# 415 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 412 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 415 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 412 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 415 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 412 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 415 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 412 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 415 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 412 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 415 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 412 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 416 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 413 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_left
-# 417 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 414 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 	step_end
 
