@@ -160,6 +160,10 @@ SONGS = {
 # The loop point in beats, where the source file's own is wrong (Kanto: its end matches beat 11, but it says 10.75,
 # so every repeat stuttered by a sixteenth note)
 LOOP_START = {'mus_hg_vs_gym_leader_kanto': 11}
+# Notes changed by hand: {(source channel, beat, note): new note}
+# Kanto: one lone high horn note and its echo in a phrase that otherwise follows the strings (owner heard a stray trumpet)
+EDITS = {'mus_hg_vs_gym_leader_kanto': {(1, 24.5, 82): 63, (11, 24.75, 82): 63,
+                                        (1, 45, 86): 50}}  # the same kind of jump at 14.7 seconds, three octaves down
 # Songs with more than five sampled notes at once: the least important are taken out here (see thin), instead of
 # the game cutting off whichever it likes
 THIN = {'mus_hg_vs_gym_leader_kanto'}
@@ -261,6 +265,10 @@ def last_before(items, time, default):
 
 def build(name, source, parts):
     tpb, notes, bends, tempos, start, end, programs = read(os.path.join(HERE, 'source', source))
+    for (c, beat, old), new in EDITS.get(name, {}).items():
+        n, = [n for n in notes if n[2] == c and n[0] == beat * tpb and n[3] == old]
+        programs[n[0], c, new] = programs[n[0], c, old]
+        n[3] = new
     start = LOOP_START[name] * tpb if name in LOOP_START else start
     song = mido.MidiFile(type=1, ticks_per_beat=tpb)
     notes = [[a, min(b, end), c, n, v] for a, b, c, n, v in notes if a < end]
