@@ -44,7 +44,7 @@ script RoseCourt_EventScript_Welcome {
     special(RemoveCameraObject)
     applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerToCounter)
     waitmovement(0)
-    msgbox(format("Welcome to the CELADON BATTLE PAVILION! We've been waiting for you!\pThis is where GYM LEADERS come to battle just for the fun of it. No BADGES on the line, just pride!\pMost of them are out seeing KANTO these days. Track them down and beat them, and they'll give you their number.\pThen ring them up on that pay phone, and they'll come running!\pTalk to me anytime you want your POKéMON patched up. It's on the house!", 200))
+    msgbox(format("Welcome to the CELADON BATTLE PAVILION! We've been waiting for you!\pThis is where powerful TRAINERS come to battle just for the fun of it. No BADGES on the line, just pride!\pMost of them are out seeing KANTO these days. Track them down and beat them, and they'll give you their number.\pThen ring them up on that pay phone, and they'll come running!\pTalk to me anytime you want your POKéMON patched up. It's on the house!", 200))
     closemessage
     textcolor(NPC_TEXT_COLOR_DEFAULT)
     releaseall
@@ -68,9 +68,9 @@ script RoseCourt_EventScript_GymGuy {
     lock
     faceplayer
     if (!defeated(TRAINER_GYM_CHALLENGE_BROCK)) {
-        msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThe GYM LEADERS are out there somewhere in KANTO. Beat one, and you'll get their number!", 200))
+        msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThere are powerful TRAINERS out there all over KANTO. Beat one, and you'll get their number!", 200))
     } else {
-        msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pFeel like a rematch? Just pick up that pay phone and call a LEADER.", 200))
+        msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pFeel like a rematch? Just pick up that pay phone and call someone!", 200))
     }
     msgbox(format("Want me to patch up your POKéMON first? It's on the house!", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == YES) {
@@ -91,7 +91,7 @@ script RoseCourt_EventScript_PayPhone {
     lockall
     textcolor(NPC_TEXT_COLOR_NEUTRAL)
     if (!defeated(TRAINER_GYM_CHALLENGE_BROCK)) {
-        msgbox(format("It's a pay phone. A call costs ¥50.\pBut you don't have any GYM LEADER's number yet…", 200))
+        msgbox(format("It's a pay phone. A call costs ¥50.\pBut you don't have anyone's number yet…", 200))
         goto(RoseCourt_EventScript_PhoneExit)
     }
     showmoneybox(0, 0)

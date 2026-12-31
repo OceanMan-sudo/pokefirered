@@ -490,9 +490,10 @@ RoseCourt_EventScript_Welcome_Text_1:
 	.string "Welcome to the CELADON BATTLE\n"
 	.string "PAVILION! We've been waiting for\l"
 	.string "you!\p"
-	.string "This is where GYM LEADERS come to\n"
-	.string "battle just for the fun of it. No\l"
-	.string "BADGES on the line, just pride!\p"
+	.string "This is where powerful TRAINERS\n"
+	.string "come to battle just for the fun\l"
+	.string "of it. No BADGES on the line, just\l"
+	.string "pride!\p"
 	.string "Most of them are out seeing KANTO\n"
 	.string "these days. Track them down and\l"
 	.string "beat them, and they'll give you\l"
@@ -507,16 +508,16 @@ RoseCourt_EventScript_GymGuy_Text_0:
 # 71 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "Yo, CHAMPION! No numbers to call\n"
 	.string "yet?\p"
-	.string "The GYM LEADERS are out there\n"
-	.string "somewhere in KANTO. Beat one, and\l"
-	.string "you'll get their number!$"
+	.string "There are powerful TRAINERS out\n"
+	.string "there all over KANTO. Beat one,\l"
+	.string "and you'll get their number!$"
 
 RoseCourt_EventScript_GymGuy_Text_1:
 # 73 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "Yo, CHAMPION! Welcome back to the\n"
 	.string "BATTLE PAVILION!\p"
 	.string "Feel like a rematch? Just pick up\n"
-	.string "that pay phone and call a LEADER.$"
+	.string "that pay phone and call someone!$"
 
 RoseCourt_EventScript_GymGuy_Text_2:
 # 75 "data/maps/CeladonPark_RoseCottage/scripts.pory"
@@ -538,8 +539,8 @@ RoseCourt_EventScript_PayPhone_Text_0:
 # 94 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "It's a pay phone. A call costs\n"
 	.string "¥50.\p"
-	.string "But you don't have any GYM LEADER's\n"
-	.string "number yet…$"
+	.string "But you don't have anyone's number\n"
+	.string "yet…$"
 
 RoseCourt_EventScript_Brock_Text_0:
 # 161 "data/maps/CeladonPark_RoseCottage/scripts.pory"

@@ -13,10 +13,6 @@ mapscripts CeladonPark_MapScripts {
         if (flag(FLAG_JIRACHI_WISH_RIGHT)) {
             clearflag(FLAG_TEMP_2)
         }
-        # The GYM GUY stands at the BATTLE PAVILION's door until the player is Champion (owner, 30 December 2026)
-        if (flag(FLAG_SYS_GAME_CLEAR)) {
-            setflag(FLAG_TEMP_4)
-        }
     }
 }
 
@@ -165,12 +161,16 @@ script CeladonPark_EventScript_TrainerTips {
 }
 
 script CeladonPark_EventScript_RoseCourtSign {
-    msgbox("CELADON BATTLE PAVILION\nWhere GYM LEADERS come to play!", MSGBOX_SIGN)
+    msgbox("CELADON BATTLE PAVILION\nWhere powerful TRAINERS gather!", MSGBOX_SIGN)
     end
 }
 
-script CeladonPark_EventScript_GymGuy {
-    msgbox(format("Yo, champ in the making!\pThis is the CELADON BATTLE PAVILION, where only the best of the best get to battle.\pSorry, but nobody gets in until they've beaten the ELITE FOUR and become the CHAMPION.\pI know you've got it in you! Come see me when you make it to the top!", 200), MSGBOX_NPC)
+# The BATTLE PAVILION's door until the player is Champion (owner, 31 December 2026): walking into it or pressing A.
+# From then on TryWalkIntoScriptedDoor (src/field_control_avatar.c) lets the player in, and only A gets here
+script CeladonPark_EventScript_PavilionDoor {
+    if (!flag(FLAG_SYS_GAME_CLEAR)) {
+        msgbox(format("There's a note on the door…\p“Closed for renovations. Please come back later!”", 200), MSGBOX_SIGN)
+    }
     end
 }
 

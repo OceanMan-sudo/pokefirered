@@ -46,6 +46,10 @@
 ## Welcome scene (owner, late 30 December, to look at)
 - On the first visit the GYM GUY gets an exclamation point and says "Yo, champ!"; the player walks to the counter, where he explains the place. Once per save (`FLAG_BATTLE_PAVILION_WELCOMED`), also for a player who already has BROCK's number. The explanation is Claude's placeholder; his later greeting without any numbers is shorter now.
 
+## Door note and wording (owner, 31 December, to look at)
+- No GYM GUY outside any more. Until the player is Champion the door has a note: "Closed for renovations. Please come back later!" (replaces "the GYM GUY blocks the door" above). He is still the clerk inside.
+- "Powerful TRAINERS" instead of GYM LEADERS on the sign, in the GYM GUY's lines and at the phone, because others will come too. The owner is happy with the rest of the welcome.
+
 ## Open
 - The owner asked how best to hand over the leaders' teams and dialogue; Claude suggested everything in one document, then building in two or three batches.
 - The other leaders' places and teams. Claude's ideas: MISTY on Route 25's cape, LT. SURGE at the Power Plant, ERIKA in CELADON PARK, KOGA in SERENE WOODS at night, SABRINA in the Saffron Dojo once its master is out of rematches, BLAINE in CINNABAR VOLCANO after ENTEI.

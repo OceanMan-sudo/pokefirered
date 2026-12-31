@@ -923,6 +923,9 @@ static bool8 TryWalkIntoScriptedDoor(struct MapPosition * position, u16 metatile
     bgEvent = GetBackgroundEventAtPosition(&gMapHeader, position->x - MAP_OFFSET, position->y - MAP_OFFSET, position->elevation);
     if (bgEvent == NULL || bgEvent->kind != BG_EVENT_PLAYER_FACING_NORTH || bgEvent->bgUnion.script == NULL)
         return FALSE;
+    // The BATTLE PAVILION is closed until the player is Champion, then an ordinary door (31 December 2026)
+    if (bgEvent->bgUnion.script == CeladonPark_EventScript_PavilionDoor && FlagGet(FLAG_SYS_GAME_CLEAR))
+        return FALSE;
     gSpecialVar_Facing = playerDirection;
     ScriptContext_SetupScript(bgEvent->bgUnion.script);
     return TRUE;
