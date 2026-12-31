@@ -1,6 +1,6 @@
 # BLAINE's quest at CINNABAR VOLCANO
 
-**State: decided in outline; Claude's [dialogue draft](2026-12-31_blaine_quest_draft.txt) waits for the owner's review (31 December 2026). Nothing is built.** Belongs to the [gym leader rematches](2026-12-30_gym_leader_rematches.md).
+**State: decided in outline; Claude's [dialogue draft](2026-12-31_blaine_quest_draft.txt) waits for the owner's review (31 December 2026). **He edits it in the [Claude doc](https://claude.ai/artifact/9YyHKGrYWzG5fz2XTgHHDo): that version counts, the text file is only Claude's first draft.** Nothing is built.** Belongs to the [gym leader rematches](2026-12-30_gym_leader_rematches.md).
 
 ## The owner's idea (31 December)
 - A nod to Gold and Silver, where the volcano destroys Cinnabar: here the player and ENTEI prevent it.
