@@ -53,7 +53,7 @@
 ## Six leaders built (31 December, waiting for the owner's test)
 - **In the game:** BROCK, MISTY, LT. SURGE, ERIKA, KOGA and SABRINA, in their places, on the phone and with their own splash colour. In KANTO their lines are in `data/scripts/gym_challenge.pory`, at the PAVILION in its own `scripts.pory`. The files hold the final text; the draft below is older.
 - **They stay put** once beaten ("part of the world", owner) with their evergreen lines, and their GYMS stay empty.
-- **Places:** BROCK Mt. Moon (17, 7), MISTY Route 25 (55, 12), LT. SURGE card shop (1, 7), ERIKA park (26, 43), KOGA Seafoam 1F (5, 16), SABRINA Dept. Store 4F (5, 11). SURGE, ERIKA and KOGA say their first words without turning round (Claude's touch).
+- **Places:** BROCK Mt. Moon (17, 7), MISTY Route 25 (52, 12), LT. SURGE card shop (1, 7), ERIKA park (27, 42), KOGA Seafoam 1F (5, 16), SABRINA Dept. Store 4F (5, 11). SURGE, ERIKA and KOGA say their first words without turning round (Claude's touch).
 - **Changes to his draft he approved:** CROBAT POISON JAB (no CROSS POISON in the hack), VENOMOTH SLEEP POWDER for SLUDGE BOMB, LEFTOVERS on MILOTIC and JUMPLUFF, SHUCA BERRY on MAGNETON, VILEPLUME SUNNY DAY for SLEEP POWDER, "That's the spirit, kid!", CELADON PARK instead of CELADON CITY. **His own:** RAICHU stays annoying on purpose, ERIKA needs no hint, "a most enjoyable meeting", new lines for MISTY after the battle.
 - The card shop became an indoor map (`MAP_TYPE_INDOOR`), or SURGE's battle there was on grass. Cerulean's Battle House has no map type either, so its battles likely show grass too: offered to the owner, not changed.
 - Checked in an emulator: each gym before and after, every battle, call, splash, walk and payout, the evergreen lines, saying no, +3 levels, HANG UP. Difficulty is for the owner.
@@ -67,3 +67,10 @@
 - The owner asked how best to hand over the leaders' teams and dialogue; Claude suggested everything in one document, then building in two or three batches.
 - BLAINE: tied to a quest of his own (owner), to be talked through next. Then JANINE, CLAIR, BRENDAN, MAY and STEVEN.
 - STEVEN (67-70), BRENDAN and MAY (64-67) are already above these levels: keep theirs?
+
+## Second check and BLAINE (31 December)
+
+- Trying to break the six leaders found two blocked paths, fixed by moving them: MISTY at (55, 12) closed the grass by the fence, so the OCTILLERY man further east could not be reached on foot (now (52, 12)); ERIKA at (26, 43) made the way round to the Pavilion longer (now (27, 42)).
+- Fine: saving with the START menu, resetting and continuing after BROCK, MISTY, ERIKA and a Pavilion match (the "Previously on your quest" replay too, watched or skipped); losing with no money left; paying with exactly 50; seven full battles with random buttons and no cheats (all lost, none froze).
+- Cerulean's Battle House is now `MAP_TYPE_INDOOR` (owner), so its battles should no longer show grass; not looked at in a battle.
+- **BLAINE (owner, for a new chat; he has the whole idea):** the quest is at CINNABAR VOLCANO. BLAINE is in disguise in the unused house there, appears once the player has ROCK SMASH, and leaves his gym early. Ask the owner for the rest before planning.
