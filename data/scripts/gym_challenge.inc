@@ -833,11 +833,11 @@ GymChallenge_EventScript_Erika_Text_5:
 
 GymChallenge_EventScript_Koga_Text_0:
 # 271 "data/scripts/gym_challenge.pory"
-	.string "The cold numbs the body, but\n"
-	.string "sharpens the mind.\p"
+	.string "A rustling leaf. A snapping twig.\n"
+	.string "The hum of distant wings.\p"
 	.string "Through meditation, one learns to\n"
-	.string "endure discomfort without losing\l"
-	.string "concentration.\p"
+	.string "hear everything, yet be disturbed\l"
+	.string "by nothing.\p"
 	.string "Such is the discipline of a ninja!$"
 
 GymChallenge_EventScript_Koga_Text_1:
@@ -848,13 +848,13 @@ GymChallenge_EventScript_Koga_Text_1:
 
 GymChallenge_EventScript_Koga_Text_2:
 # 277 "data/scripts/gym_challenge.pory"
-	.string "I come to the SEAFOAM ISLANDS to\n"
+	.string "I come to VIRIDIAN FOREST to\n"
 	.string "meditate.\p"
-	.string "To maintain one's concentration in\n"
-	.string "this bitter cold is no simple feat.\p"
-	.string "A true ninja must remain composed\n"
-	.string "under even the harshest\l"
-	.string "conditions!\p"
+	.string "To maintain one's concentration amid\n"
+	.string "the buzz of so many insects is no\l"
+	.string "simple feat.\p"
+	.string "A true ninja must be as still and\n"
+	.string "silent as the trees themselves!\p"
 	.string "Fwahahaha! Shall we see how your\n"
 	.string "training has progressed?$"
 
@@ -881,10 +881,11 @@ GymChallenge_EventScript_Koga_Text_5:
 
 GymChallenge_EventScript_KogaGuide_Text_0:
 # 309 "data/scripts/gym_challenge.pory"
-	.string "KOGA has gone to the SEAFOAM\n"
-	.string "ISLANDS to meditate.\p"
-	.string "Meditating in that freezing cave? I\n"
-	.string "get cold just thinking about it!$"
+	.string "KOGA has gone to VIRIDIAN FOREST\n"
+	.string "to meditate.\p"
+	.string "Meditating with all those bugs\n"
+	.string "crawling around? I get itchy just\l"
+	.string "thinking about it!$"
 
 GymChallenge_EventScript_Sabrina_Text_0:
 # 335 "data/scripts/gym_challenge.pory"

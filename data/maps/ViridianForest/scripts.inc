@@ -4,6 +4,7 @@ ViridianForest_MapScripts::
 
 ViridianForest_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_VIRIDIAN_FOREST
+	call GymChallenge_EventScript_TryShowKoga @ data/scripts/gym_challenge.pory
 	end
 
 ViridianForest_EventScript_Youngster::
