@@ -639,6 +639,75 @@ GymChallenge_EventScript_SabrinaGuide_2:
 	goto GymChallenge_EventScript_SabrinaGuide_1
 
 
+GymChallenge_EventScript_HasBlaineLeft::
+# 391 "data/scripts/gym_challenge.pory"
+	setvar VAR_RESULT, FALSE
+# 392 "data/scripts/gym_challenge.pory"
+	compare VAR_BLAINE_QUEST, 1
+	goto_if_ge GymChallenge_EventScript_HasBlaineLeft_2
+# 392 "data/scripts/gym_challenge.pory"
+	compare VAR_ENTEI, 3
+	goto_if_eq GymChallenge_EventScript_HasBlaineLeft_6
+GymChallenge_EventScript_HasBlaineLeft_1:
+	return
+
+GymChallenge_EventScript_HasBlaineLeft_2:
+# 393 "data/scripts/gym_challenge.pory"
+	setvar VAR_RESULT, TRUE
+	goto GymChallenge_EventScript_HasBlaineLeft_1
+
+GymChallenge_EventScript_HasBlaineLeft_5:
+# 392 "data/scripts/gym_challenge.pory"
+	goto_if_set FLAG_GOT_TM38_FROM_BLAINE, GymChallenge_EventScript_HasBlaineLeft_2
+	goto GymChallenge_EventScript_HasBlaineLeft_1
+
+GymChallenge_EventScript_HasBlaineLeft_6:
+# 392 "data/scripts/gym_challenge.pory"
+	goto_if_set FLAG_BADGE08_GET, GymChallenge_EventScript_HasBlaineLeft_5
+	goto GymChallenge_EventScript_HasBlaineLeft_1
+
+
+GymChallenge_EventScript_TryLeaveGymBlaine::
+# 399 "data/scripts/gym_challenge.pory"
+	call GymChallenge_EventScript_HasBlaineLeft
+# 400 "data/scripts/gym_challenge.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq GymChallenge_EventScript_TryLeaveGymBlaine_2
+GymChallenge_EventScript_TryLeaveGymBlaine_1:
+	return
+
+GymChallenge_EventScript_TryLeaveGymBlaine_2:
+# 401 "data/scripts/gym_challenge.pory"
+	setflag FLAG_TEMP_1
+	goto GymChallenge_EventScript_TryLeaveGymBlaine_1
+
+
+GymChallenge_EventScript_BlaineGuide::
+# 408 "data/scripts/gym_challenge.pory"
+	checktrainerflag TRAINER_GYM_CHALLENGE_BLAINE
+	goto_if 1, GymChallenge_EventScript_BlaineGuide_2
+GymChallenge_EventScript_BlaineGuide_1:
+# 411 "data/scripts/gym_challenge.pory"
+	compare VAR_BLAINE_QUEST, 2
+	goto_if_ge GymChallenge_EventScript_BlaineGuide_5
+# 414 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_BlaineGuide_Text_1
+GymChallenge_EventScript_BlaineGuide_4:
+# 416 "data/scripts/gym_challenge.pory"
+	release
+	end
+
+GymChallenge_EventScript_BlaineGuide_2:
+# 409 "data/scripts/gym_challenge.pory"
+	goto GymGuy_EventScript_Champion
+	goto GymChallenge_EventScript_BlaineGuide_1
+
+GymChallenge_EventScript_BlaineGuide_5:
+# 412 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_BlaineGuide_Text_0
+	goto GymChallenge_EventScript_BlaineGuide_4
+
+
 GymChallenge_EventScript_Brock_Text_0:
 # 27 "data/scripts/gym_challenge.pory"
 	.string "Most people come to MT. MOON in\n"
@@ -953,6 +1022,19 @@ GymChallenge_EventScript_SabrinaGuide_Text_0:
 	.string "CELADON DEPT. STORE.\p"
 	.string "What? You didn't think she spent all\n"
 	.string "her time bending spoons, did you?$"
+
+GymChallenge_EventScript_BlaineGuide_Text_0:
+# 412 "data/scripts/gym_challenge.pory"
+	.string "BLAINE says he's taking a break for\n"
+	.string "now. He'd rather be on the beach!$"
+
+GymChallenge_EventScript_BlaineGuide_Text_1:
+# 414 "data/scripts/gym_challenge.pory"
+	.string "BLAINE's out. He said he had\n"
+	.string "“volcano business” on CINNABAR\l"
+	.string "BEACH.\p"
+	.string "Then he asked me if blond was his\n"
+	.string "color. I didn't ask.$"
 
 GymChallenge_Text_BrockDefeat::
 # 51 "data/scripts/gym_challenge.pory"

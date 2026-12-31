@@ -85,6 +85,7 @@ Does not evolve.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Icy Wind | Ice | Special | 55 | 95 | Route 25 (beat every trainer); Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -111,4 +112,4 @@ Does not evolve.
 - **Abilities:** Insomnia → Super Luck or Moxie
 - **Level-up moves:** rebuilt; added Tailwind, Wing Attack, Night Slash, Drill Peck, Dark Pulse, Torment, Roost, Brave Bird
 - **TMs and HMs:** added TM20 Thunder Wave, TM29 Psychic, TM49 Dark Pulse; removed TM21 Frustration, TM41 Torment, TM43 Secret Power, TM45 Attract, TM49 Snatch
-- **Tutor moves:** added Icy Wind, Tailwind; removed Thunder Wave
+- **Tutor moves:** added Heat Wave, Icy Wind, Tailwind; removed Thunder Wave

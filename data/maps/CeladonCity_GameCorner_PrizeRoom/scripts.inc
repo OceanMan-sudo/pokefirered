@@ -399,6 +399,7 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTutor::
 	case 22, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorEarthPower
 	case 23, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorSuperpower
 	case 24, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorDracoMeteor
+	case 25, CeladonCity_GameCorner_PrizeRoom_EventScript_TutorHeatWave
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
@@ -527,6 +528,13 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedEarthPower:
 	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipEarthPower
 	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuEarthPower, 22
 CeladonCity_GameCorner_PrizeRoom_EventScript_SkipEarthPower:
+	goto_if_set FLAG_TUTOR_HEAT_WAVE, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedHeatWave
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipHeatWave
+CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedHeatWave:
+	addvar VAR_TEMP_4, 1
+	goto_if_ne VAR_TEMP_5, TRUE, CeladonCity_GameCorner_PrizeRoom_EventScript_SkipHeatWave
+	dynmultipush CeladonCity_GameCorner_PrizeRoom_Text_MenuHeatWave, 25
+CeladonCity_GameCorner_PrizeRoom_EventScript_SkipHeatWave:
 	goto_if_set FLAG_TUTOR_POWER_GEM, CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedPowerGem
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_SkipPowerGem
 CeladonCity_GameCorner_PrizeRoom_EventScript_UnlockedPowerGem:
@@ -702,6 +710,13 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_TutorDracoMeteor:
 	setvar VAR_0x8005, MOVETUTOR_DRACO_METEOR
 	setvar VAR_TEMP_3, MOVE_DRACO_METEOR
 	setvar VAR_TEMP_2, 5000
+	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
+	end
+
+CeladonCity_GameCorner_PrizeRoom_EventScript_TutorHeatWave:
+	setvar VAR_0x8005, MOVETUTOR_HEAT_WAVE
+	setvar VAR_TEMP_3, MOVE_HEAT_WAVE
+	setvar VAR_TEMP_2, 2000
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmTutorMove
 	end
 

@@ -87,6 +87,7 @@ Does not evolve.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -97,4 +98,4 @@ None.
 - **Stats:** HP 70 → 90 (total 440 → 460)
 - **Level-up moves:** rebuilt; added Flare Blitz
 - **TMs and HMs:** added TM18 Rain Dance, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM48 Skill Swap
-- **Tutor moves:** added Earth Power, Iron Head
+- **Tutor moves:** added Earth Power, Heat Wave, Iron Head

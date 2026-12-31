@@ -79,6 +79,7 @@
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -89,3 +90,4 @@ See the first stage of its family.
 - **Abilities:** Keen Eye → Sniper or Super Luck
 - **Level-up moves:** rebuilt; added Night Slash, Wing Attack, Slash, Aerial Ace, Roost, Brave Bird
 - **TMs and HMs:** added HM01 Cut; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Heat Wave

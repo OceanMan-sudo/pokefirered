@@ -90,6 +90,7 @@ Does not evolve.
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
 | Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -110,4 +111,4 @@ Does not evolve.
 
 - **Abilities:** White Smoke → White Smoke or Drought
 - **TMs and HMs:** added TM22 Solarbeam, TM26 Earthquake, TM37 Sandstorm, TM39 Rock Tomb, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Earth Power, Scorch Sand, Superpower
+- **Tutor moves:** added Earth Power, Heat Wave, Scorch Sand, Superpower

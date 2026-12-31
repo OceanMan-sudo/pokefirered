@@ -10,6 +10,7 @@ const ROSE_COURT_LT_SURGE = 2
 const ROSE_COURT_ERIKA = 3
 const ROSE_COURT_KOGA = 4
 const ROSE_COURT_SABRINA = 5
+const ROSE_COURT_BLAINE = 6
 const ROSE_COURT_HANG_UP = 100
 
 mapscripts CeladonPark_RoseCottage_MapScripts {
@@ -72,7 +73,7 @@ movement RoseCourt_Movement_PlayerToCounter {
 script RoseCourt_EventScript_GymGuy {
     lock
     faceplayer
-    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA)) {
+    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA) && !defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
         msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThere are powerful TRAINERS out there all over KANTO. Beat one, and you'll get their number!", 200))
     } else {
         msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pFeel like a rematch? Just pick up that pay phone and call someone!", 200))
@@ -95,7 +96,7 @@ script RoseCourt_EventScript_PayPhone {
     special(QuestLog_CutRecording)
     lockall
     textcolor(NPC_TEXT_COLOR_NEUTRAL)
-    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA)) {
+    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA) && !defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
         msgbox(format("It's a pay phone. A call costs ¥50.\pBut you don't have anyone's number yet…", 200))
         goto(RoseCourt_EventScript_PhoneExit)
     }
@@ -133,6 +134,8 @@ script RoseCourt_EventScript_PayPhone {
             goto(RoseCourt_EventScript_Koga)
         case ROSE_COURT_SABRINA:
             goto(RoseCourt_EventScript_Sabrina)
+        case ROSE_COURT_BLAINE:
+            goto(RoseCourt_EventScript_Blaine)
     }
     goto(RoseCourt_EventScript_PhoneExit)
 }
@@ -158,6 +161,7 @@ raw `
 .set ROSE_COURT_ERIKA, 3
 .set ROSE_COURT_KOGA, 4
 .set ROSE_COURT_SABRINA, 5
+.set ROSE_COURT_BLAINE, 6
 .set ROSE_COURT_HANG_UP, 100
 
 RoseCourt_EventScript_PhoneNumbers::
@@ -167,6 +171,7 @@ RoseCourt_EventScript_PhoneNumbers::
 	call_if_defeated TRAINER_GYM_CHALLENGE_ERIKA, RoseCourt_EventScript_PushErika
 	call_if_defeated TRAINER_GYM_CHALLENGE_KOGA, RoseCourt_EventScript_PushKoga
 	call_if_defeated TRAINER_GYM_CHALLENGE_SABRINA, RoseCourt_EventScript_PushSabrina
+	call_if_defeated TRAINER_GYM_CHALLENGE_BLAINE, RoseCourt_EventScript_PushBlaine
 	dynmultipush CeladonCity_DepartmentStore_1F_Text_PhoneHangUp, ROSE_COURT_HANG_UP
 	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	return
@@ -194,6 +199,10 @@ RoseCourt_EventScript_PushKoga::
 RoseCourt_EventScript_PushSabrina::
 	dynmultipush RoseCourt_Text_PhoneSabrina, ROSE_COURT_SABRINA
 	return
+
+RoseCourt_EventScript_PushBlaine::
+	dynmultipush RoseCourt_Text_PhoneBlaine, ROSE_COURT_BLAINE
+	return
 `
 
 text RoseCourt_Text_PhoneBrock {
@@ -218,6 +227,10 @@ text RoseCourt_Text_PhoneKoga {
 
 text RoseCourt_Text_PhoneSabrina {
     "SABRINA"
+}
+
+text RoseCourt_Text_PhoneBlaine {
+    "BLAINE"
 }
 
 # ---------- BROCK ----------
@@ -344,6 +357,27 @@ script RoseCourt_EventScript_Sabrina {
 
 text RoseCourt_Text_SabrinaDefeat {
     format("Remarkable… I could not foresee that outcome.", 200)
+}
+
+# ---------- BLAINE ----------
+
+script RoseCourt_EventScript_Blaine {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hah! Is it hot in here, or is that just the phone?\pI'll meet you at the BATTLE PAVILION!", 200)) # Claude's line
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLAINE)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hah! You called for some heat?\pI hope they have a fire extinguisher in here!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_GYM_CHALLENGE_BLAINE, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_BlaineDefeat)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hah! Call again soon. I never burn out for long!", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_BlaineDefeat {
+    format("Snuffed out again!", 200)
 }
 
 # ---------- Shared by every leader ----------

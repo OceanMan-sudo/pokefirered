@@ -87,6 +87,7 @@ Not found in the wild in FireRed. Evolve Natu.
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Trick | Psychic | Status | — | 100 | Silph Co. 2F; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -97,4 +98,4 @@ See the first stage of its family.
 - **Abilities:** Synchronize or Early Bird → Synchronize or Trace
 - **Level-up moves:** rebuilt; added Nasty Plot, Confusion, Ominous Wind, Detect, Psybeam, Air Slash, Roost, Featherdance, Magic Coat, Psycho Power
 - **TMs and HMs:** added TM20 Thunder Wave, TM41 Dazzle Gleam; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract, TM48 Skill Swap
-- **Tutor moves:** added Trick; removed Thunder Wave
+- **Tutor moves:** added Heat Wave, Trick; removed Thunder Wave

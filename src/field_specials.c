@@ -3254,10 +3254,90 @@ static void Task_FireBurst(u8 taskId)
     ScriptContext_Enable();
 }
 
+// Flames in a ring from a spot on the screen
+static void CreateFireBurstFlames(s16 x, s16 y, bool8 coordOffsetEnabled)
+{
+    u8 spriteId, i;
+
+    for (i = 0; i < NUM_FIRE_BURST_FLAMES; i++)
+    {
+        spriteId = CreateSprite(&sSpriteTemplate_FireBurst, x, y, 0);
+        if (spriteId == MAX_SPRITES)
+            break;
+        gSprites[spriteId].coordOffsetEnabled = coordOffsetEnabled;
+        gSprites[spriteId].sFlameAngle = i * 256 / NUM_FIRE_BURST_FLAMES;
+        StartSpriteAnim(&gSprites[spriteId], 0);
+    }
+}
+
+// Special: follow it with waitstate. The same burst at the map square (VAR_0x8005, VAR_0x8006): the lava in BLAINE's quest
+void DoFireBurstAtSquare(void)
+{
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    struct Sprite *source = &gSprites[player->spriteId];
+
+    CreateTask(Task_FireBurst, 8);
+    LoadCompressedSpriteSheet(&sSpriteSheet_FireBurst);
+    LoadCompressedSpritePalette(&sSpritePalette_FireBurst);
+    BeginNormalPaletteFade(PALETTES_ALL, 1, 12, 0, RGB(31, 6, 0));
+    if (IndexOfSpritePaletteTag(TAG_FIRE_BURST) == 0xFF)
+        return;
+    CreateFireBurstFlames(source->x + ((s16)gSpecialVar_0x8005 + MAP_OFFSET - player->currentCoords.x) * 16,
+                          source->y + ((s16)gSpecialVar_0x8006 + MAP_OFFSET - player->currentCoords.y) * 16,
+                          source->coordOffsetEnabled);
+}
+
+// BLAINE's wig on fire: a flame that stays on the head of the object whose local ID is in VAR_0x8004, wherever it runs,
+// until PutOutWigFire. No burst or fireball may run meanwhile: they free the same graphics when they end
+#define sWearer data[0]
+
+static void SpriteCB_WigFire(struct Sprite *sprite)
+{
+    struct Sprite *wearer = &gSprites[gObjectEvents[sprite->sWearer].spriteId];
+
+    sprite->x = wearer->x + wearer->x2;
+    sprite->y = wearer->y + wearer->y2 - 12;
+}
+
+void LightWigFire(void)
+{
+    u8 objectEventId, spriteId;
+
+    if (TryGetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId))
+        return;
+    LoadCompressedSpriteSheet(&sSpriteSheet_FireBurst);
+    LoadCompressedSpritePalette(&sSpritePalette_FireBurst);
+    if (IndexOfSpritePaletteTag(TAG_FIRE_BURST) == 0xFF)
+        return;
+    spriteId = CreateSprite(&sSpriteTemplate_FireBurst, 0, 0, 0x54); // behind his "!" (0x53)
+    if (spriteId == MAX_SPRITES)
+        return;
+    gSprites[spriteId].sWearer = objectEventId;
+    gSprites[spriteId].coordOffsetEnabled = gSprites[gObjectEvents[objectEventId].spriteId].coordOffsetEnabled;
+    gSprites[spriteId].callback = SpriteCB_WigFire;
+    StartSpriteAnim(&gSprites[spriteId], 0);
+    SpriteCB_WigFire(&gSprites[spriteId]);
+}
+
+void PutOutWigFire(void)
+{
+    u8 i;
+
+    for (i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && gSprites[i].callback == SpriteCB_WigFire)
+            DestroySprite(&gSprites[i]);
+    }
+    FreeSpriteTilesByTag(TAG_FIRE_BURST);
+    FreeSpritePaletteByTag(TAG_FIRE_BURST);
+}
+
+#undef sWearer
+
 // Special: follow it with waitstate
 void DoFireBurst(void)
 {
-    u8 objectEventId, spriteId, i;
+    u8 objectEventId;
     struct Sprite *source;
 
     CreateTask(Task_FireBurst, 8);
@@ -3268,15 +3348,7 @@ void DoFireBurst(void)
      || TryGetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId))
         return;
     source = &gSprites[gObjectEvents[objectEventId].spriteId];
-    for (i = 0; i < NUM_FIRE_BURST_FLAMES; i++)
-    {
-        spriteId = CreateSprite(&sSpriteTemplate_FireBurst, source->x, source->y, 0);
-        if (spriteId == MAX_SPRITES)
-            break;
-        gSprites[spriteId].coordOffsetEnabled = source->coordOffsetEnabled;
-        gSprites[spriteId].sFlameAngle = i * 256 / NUM_FIRE_BURST_FLAMES;
-        StartSpriteAnim(&gSprites[spriteId], 0);
-    }
+    CreateFireBurstFlames(source->x, source->y, source->coordOffsetEnabled);
 }
 
 // ENTEI's fire at the walls (MOLLY's quest, LIPTOO CHAMBER): a stream of flames flies from the object whose local ID is in

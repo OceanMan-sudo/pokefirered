@@ -4165,3 +4165,24 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Minun = {
     .images = sPicTable_Minun,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// BLAINE in his disguise (31 December 2026): own palette in the shared green slot, because the SAILOR on the beach and BLAINE
+// himself are pink and ENTEI has the special slot. Nothing green may share a map with him
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BlaineDisguise = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_BLAINE_DISGUISE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_3,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_BlaineDisguise,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

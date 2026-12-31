@@ -89,6 +89,7 @@ Not found in the wild in FireRed. Evolve Eevee.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
 | Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -98,4 +99,4 @@ See the first stage of its family.
 
 - **Level-up moves:** rebuilt; added Flame Wheel, Crunch, Wish, Flare Blitz; removed Leer
 - **TMs and HMs:** added HM04 Strength, HM06 Rock Smash, TM04 Calm Mind, TM22 Solarbeam, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Scorch Sand, Superpower
+- **Tutor moves:** added Heat Wave, Scorch Sand, Superpower

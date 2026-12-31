@@ -84,6 +84,7 @@
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -95,3 +96,4 @@ See the first stage of its family.
 - **Abilities:** Run Away or Flash Fire → Speed Boost or Flash Fire
 - **Level-up moves:** rebuilt; added Megahorn, Poison Jab, Flame Wheel, Horn Attack, Flare Blitz, Hi Jump Kick, Horn Drill; removed Fury Attack
 - **TMs and HMs:** added TM21 Poison Jab, TM33 Reflect, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Heat Wave

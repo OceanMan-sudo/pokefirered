@@ -97,6 +97,7 @@
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -108,4 +109,4 @@ See the first stage of its family.
 - **Abilities:** Flame Body → Flame Body or Vital Spirit
 - **Level-up moves:** rebuilt; added Helping Hand, Fire Spin, Faint Attack, Sludge, Psycho Power
 - **TMs and HMs:** added TM05 Roar, TM12 Taunt, TM15 Fae Voice, TM21 Poison Jab, TM22 Solarbeam, TM36 Sludge Bomb, TM45 Will-O-Wisp, TM50 Overheat; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Scorch Sand, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Heat Wave, Scorch Sand, Thunderpunch

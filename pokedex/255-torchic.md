@@ -83,6 +83,7 @@
 | Rock Slide | Rock | Physical | 90 | 90 | Rock Tunnel; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -107,4 +108,4 @@
 
 - **Abilities:** Blaze → Blaze or Speed Boost
 - **TMs and HMs:** added TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Shadow Claw
+- **Tutor moves:** added Heat Wave, Shadow Claw

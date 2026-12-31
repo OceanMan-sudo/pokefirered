@@ -81,6 +81,7 @@
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -107,4 +108,4 @@
 - **Abilities:** Blaze → Blaze or Flash Fire
 - **Level-up moves:** rebuilt; added Defense Curl, Rollout, Double-Edge, Crush Claw, Extrasensory, Reversal
 - **TMs and HMs:** added TM05 Roar, TM23 Iron Tail, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Iron Head, Wild Charge
+- **Tutor moves:** added Heat Wave, Iron Head, Wild Charge

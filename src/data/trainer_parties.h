@@ -547,7 +547,52 @@ static const struct TrainerMonNoItemCustomMoves sParty_SwimmerMaleToby2[] = {
         .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_SWAGGER, MOVE_SKULL_BASH},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_RSBlackBelt[] = {DUMMY_TRAINER_MON_IV};
+static const struct TrainerMonItemCustomMoves sParty_GymChallengeBlaine[] = {
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_NINETALES,
+        .heldItem = ITEM_FOCUS_SASH,
+        .secondAbility = TRUE, // Drought
+        .moves = {MOVE_FLAMETHROWER, MOVE_SOLAR_BEAM, MOVE_WILL_O_WISP, MOVE_NASTY_PLOT},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_MAGCARGO,
+        .heldItem = ITEM_SHUCA_BERRY,
+        .moves = {MOVE_FLAMETHROWER, MOVE_EARTH_POWER, MOVE_POWER_GEM, MOVE_RECOVER},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_OCTILLERY,
+        .heldItem = ITEM_EXPERT_BELT,
+        .secondAbility = TRUE, // Sniper
+        .moves = {MOVE_SURF, MOVE_FLAMETHROWER, MOVE_SEED_BOMB, MOVE_ICE_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_RAPIDASH,
+        .heldItem = ITEM_WIDE_LENS,
+        .moves = {MOVE_FLARE_BLITZ, MOVE_MEGAHORN, MOVE_HI_JUMP_KICK, MOVE_POISON_JAB},
+    },
+    {
+        .iv = 255,
+        .lvl = 64,
+        .species = SPECIES_MAGMAR,
+        .heldItem = ITEM_ASSAULT_VEST,
+        .moves = {MOVE_FIRE_BLAST, MOVE_PSYCHIC, MOVE_FOCUS_BLAST, MOVE_THUNDER_PUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 65,
+        .species = SPECIES_ARCANINE,
+        .heldItem = ITEM_LIFE_ORB,
+        .moves = {MOVE_FLARE_BLITZ, MOVE_EXTREME_SPEED, MOVE_CLOSE_COMBAT, MOVE_WILD_CHARGE},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_Guitarist[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_Kindler[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSCamper[] = {DUMMY_TRAINER_MON};

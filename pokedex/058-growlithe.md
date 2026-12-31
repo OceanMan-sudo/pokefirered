@@ -83,6 +83,7 @@
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Wild Charge | Electric | Physical | 110 | 100 | Route 8, OFFICER JENNY (beat her five POLICEMEN); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -107,4 +108,4 @@
 
 - **Level-up moves:** rebuilt; added Reversal, Snarl, Morning Sun, Outrage, Flare Blitz; removed Agility
 - **TMs and HMs:** added TM33 Reflect, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Wild Charge
+- **Tutor moves:** added Heat Wave, Wild Charge

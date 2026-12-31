@@ -527,6 +527,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_SAMMY                          0x114E
 #define OBJ_EVENT_PAL_TAG_JIRACHI                        0x114F
 #define OBJ_EVENT_PAL_TAG_PLUSLE_MINUN                   0x1150
+#define OBJ_EVENT_PAL_TAG_BLAINE_DISGUISE                0x1151
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -609,6 +610,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Sammy,                   OBJ_EVENT_PAL_TAG_SAMMY},
     {gObjectEventPal_Jirachi,                 OBJ_EVENT_PAL_TAG_JIRACHI},
     {gObjectEventPal_PlusleMinun,             OBJ_EVENT_PAL_TAG_PLUSLE_MINUN},
+    {gObjectEventPal_BlaineDisguise,          OBJ_EVENT_PAL_TAG_BLAINE_DISGUISE},
     {gObjectEventPal_Gengar,                  OBJ_EVENT_PAL_TAG_GENGAR},
     {},
 };

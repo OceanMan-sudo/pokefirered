@@ -81,6 +81,7 @@
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -101,3 +102,4 @@
 
 - **Level-up moves:** rebuilt; added Flame Wheel, Flare Blitz
 - **TMs and HMs:** added TM33 Reflect, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Heat Wave

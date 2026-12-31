@@ -550,7 +550,7 @@
 #define FLAG_JIRACHI_TOLD_WISH_BOTTOM 0x210 // was FLAG_0x210: the bottom CLEFAIRY has played its chime for the finished wish (30 December 2026)
 #define FLAG_GYM_CHALLENGE_LEVEL_UP 0x211 // was FLAG_0x211: entered the League again as Champion, so the gym leaders met after the Champion are 3 levels higher (30 December 2026)
 #define FLAG_BATTLE_PAVILION_WELCOMED 0x212 // was FLAG_0x212: the GYM GUY has explained the BATTLE PAVILION on the first visit (30 December 2026)
-#define FLAG_0x213               0x213
+#define FLAG_TUTOR_HEAT_WAVE     0x213 // was FLAG_0x213: BLAINE has taught HEAT WAVE on CINNABAR BEACH; unlocks it at the Game Corner prize room (31 December 2026)
 #define FLAG_0x214               0x214
 #define FLAG_0x215               0x215
 #define FLAG_0x216               0x216

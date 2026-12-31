@@ -675,6 +675,7 @@ static const u16 sGymChallengeLeaders[] =
     TRAINER_GYM_CHALLENGE_ERIKA,
     TRAINER_GYM_CHALLENGE_KOGA,
     TRAINER_GYM_CHALLENGE_SABRINA,
+    TRAINER_GYM_CHALLENGE_BLAINE,
 };
 
 bool8 IsPlayerInBattlePavilion(void)

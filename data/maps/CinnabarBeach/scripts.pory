@@ -2,19 +2,232 @@
 # Drawn by dev_scripts/cinnabar_beach/build.py. The cave door leads to CINNABAR VOLCANO; three ROCK SMASH rocks close it
 # off, as at STRANGE CAVE: the square before the door stays free, so the way out works when they have come back.
 # The house (CinnabarBeach_House) is empty until the owner decides who lives there.
-mapscripts CinnabarBeach_MapScripts {}
+# BLAINE's quest (owner, 31 December 2026; docs/owner_notes/2026-12-31_blaine_quest.md): once he has left his GYM he stands here as
+# "BLAKE" (VAR_BLAINE_QUEST 0), then waits in the crater (1), then is here as himself (2), in the crater for the battle (3, until he
+# is beaten) and here for good. FLAG_TEMP_3: the volcano is restless (0 and 1). FLAG_TEMP_4: he has offered HEAT WAVE this visit.
+# If he is moved in Porymap, check his three ways off the screen below (Movement_BlaineAway and ...AwayPast).
+const LOCALID_BEACH_BLAINE = 13
+
+mapscripts CinnabarBeach_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_TEMP_2)
+        clearflag(FLAG_TEMP_3)
+        setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLAINE)
+        call(GymChallenge_EventScript_HasBlaineLeft)
+        if (var(VAR_RESULT) == TRUE) {
+            if (var(VAR_BLAINE_QUEST) <= 1) {
+                setflag(FLAG_TEMP_3)
+                setvar(VAR_TEMP_2, 1)
+            }
+            if (var(VAR_BLAINE_QUEST) == 0) {
+                setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLAINE_DISGUISE)
+                clearflag(FLAG_TEMP_2)
+            }
+            if (var(VAR_BLAINE_QUEST) == 2 || defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
+                clearflag(FLAG_TEMP_2)
+            }
+        }
+    }
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_TEMP_2, 1: CinnabarBeach_EventScript_Rumble
+    ]
+}
+
+script CinnabarBeach_EventScript_Rumble {
+    lockall
+    setvar(VAR_TEMP_2, 0)
+    call(CinnabarVolcano_EventScript_Rumble)
+    waitstate
+    releaseall
+    end
+}
+
+script CinnabarBeach_EventScript_Blaine {
+    goto_if_questlog(EventScript_ReleaseEnd)
+    special(QuestLog_CutRecording)
+    lockall
+    applymovement(LOCALID_BEACH_BLAINE, Common_Movement_FacePlayer)
+    waitmovement(0)
+    if (var(VAR_BLAINE_QUEST) == 0) {
+        goto(CinnabarBeach_EventScript_Blake)
+    }
+    # As CHAMPION, a no to HEAT WAVE doesn't stand in the way of the battle: the next talk is about that
+    if (!flag(FLAG_TUTOR_HEAT_WAVE) && !flag(FLAG_TEMP_4)) {
+        goto(CinnabarBeach_EventScript_HeatWave)
+    }
+    if (defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
+        clearflag(FLAG_TEMP_4)
+        msgbox(format("Hah! Sun, sand and a sleeping volcano. What more could an old man want?\p…A new wig, perhaps.", 200))
+        closemessage
+        releaseall
+        end
+    }
+    if (flag(FLAG_SYS_GAME_CLEAR)) {
+        goto(CinnabarBeach_EventScript_Invitation)
+    }
+    clearflag(FLAG_TEMP_4)
+    msgbox(format("Hah! The volcano's asleep, the sand's warm, and CINNABAR ISLAND is safe!", 200))
+    closemessage
+    releaseall
+    end
+}
+
+script CinnabarBeach_EventScript_Blake {
+    msgbox(format("Why, hello there, young stranger!\pWe have never met. Not once! Certainly not in a GYM!\pThe name's BLA…\p…KE. BLAKE! Just a simple beach bum. Hah!", 200))
+    closemessage
+    call(CinnabarVolcano_EventScript_Rumble)
+    waitstate
+    applymovement(LOCALID_BEACH_BLAINE, Common_Movement_WalkInPlaceFasterLeft)
+    waitmovement(0)
+    delay(40)
+    applymovement(LOCALID_BEACH_BLAINE, Common_Movement_FacePlayer)
+    waitmovement(0)
+    msgbox(format("Did you feel that? The volcano's been acting up for days.\pThey say a great POKéMON lives in the crater. Its roar keeps the fire below at peace.\pBut I went up to check, and it's gone! Vanished!\pNow, what kind of fool would go and take a…", 200))
+    closemessage
+    playse(SE_PIN)
+    applymovement(LOCALID_BEACH_BLAINE, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_BEACH_BLAINE, Common_Movement_Delay48)
+    waitmovement(0)
+    delay(40)
+    msgbox(format("…You have a very guilty face.\pYou caught ENTEI, didn't you?", 200))
+    closemessage
+    delay(60)
+    msgbox(format("You CAUGHT the POKéMON that was holding the VOLCANO together?!\pAnd you didn't stop to think about it? Not even for a second?!", 200))
+    closemessage
+    # Round in a circle, on the side away from the player
+    switch (var(VAR_FACING)) {
+        case DIR_SOUTH:
+            applymovement(LOCALID_BEACH_BLAINE, CinnabarBeach_Movement_BlaineCircleBelow)
+        case DIR_WEST:
+            applymovement(LOCALID_BEACH_BLAINE, CinnabarBeach_Movement_BlaineCircleLeft)
+        default:
+            applymovement(LOCALID_BEACH_BLAINE, CinnabarBeach_Movement_BlaineCircleRight)
+    }
+    waitmovement(0)
+    applymovement(LOCALID_BEACH_BLAINE, Common_Movement_FacePlayer)
+    waitmovement(0)
+    msgbox(format("If that mountain blows, there'll be nothing left of CINNABAR but the POKéMON CENTER!", 200))
+    closemessage
+    delay(60)
+    msgbox(format("Ahem. All right. No need to panic. I'm calm. You're calm.\pMeet me in the crater, and bring ENTEI with you!\pOh, and one more thing…\pHah! You better have BURN HEAL!", 200))
+    closemessage
+    setvar(VAR_BLAINE_QUEST, 1)
+    goto(CinnabarBeach_EventScript_BlaineHurriesOff)
+}
+
+# He is only taken off the map once he is off the screen (owner)
+script CinnabarBeach_EventScript_BlaineHurriesOff {
+    if (var(VAR_FACING) == DIR_NORTH) { # the player is below him, in the way down
+        applymovement(LOCALID_BEACH_BLAINE, CinnabarBeach_Movement_BlaineAwayPast)
+    } else {
+        applymovement(LOCALID_BEACH_BLAINE, CinnabarBeach_Movement_BlaineAway)
+    }
+    waitmovement(0)
+    removeobject(LOCALID_BEACH_BLAINE)
+    releaseall
+    end
+}
+
+script CinnabarBeach_EventScript_HeatWave {
+    setflag(FLAG_TEMP_4)
+    msgbox(format("Hah! There's the hero of CINNABAR!\pAfter a day like that, there's only one fitting reward. I'll teach a POKéMON of yours HEAT WAVE!\pIt scorches everything in front of it. Wigs included!\pWould you like me to teach it?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        goto(CinnabarBeach_EventScript_HeatWaveDeclined)
+    }
+    call(EventScript_CanOnlyBeLearnedOnce)
+    if (var(VAR_RESULT) == NO) {
+        goto(CinnabarBeach_EventScript_HeatWaveDeclined)
+    }
+    msgbox(format("Hah! Which POKéMON can take the heat?", 200))
+    setvar(VAR_0x8005, MOVETUTOR_HEAT_WAVE)
+    call(EventScript_ChooseMoveTutorMon)
+    if (var(VAR_RESULT) == FALSE) {
+        goto(CinnabarBeach_EventScript_HeatWaveDeclined)
+    }
+    setflag(FLAG_TUTOR_HEAT_WAVE)
+    msgbox(format("Splendid! Now that's what I call red-hot!", 200))
+    closemessage
+    releaseall
+    end
+}
+
+script CinnabarBeach_EventScript_HeatWaveDeclined {
+    msgbox(format("Hah! Come back when you've warmed up to the idea!", 200))
+    closemessage
+    releaseall
+    end
+}
+
+script CinnabarBeach_EventScript_Invitation {
+    msgbox(format("Hah! So the CHAMPION returns!\pI've been waiting for this. A battle like ours deserves a proper stage!\pMeet me in the crater, {PLAYER}!\pIt's time for a red-hot showdown!", 200))
+    closemessage
+    setvar(VAR_BLAINE_QUEST, 3)
+    goto(CinnabarBeach_EventScript_BlaineHurriesOff)
+}
+
+# The player is above him
+movement CinnabarBeach_Movement_BlaineCircleBelow {
+    walk_fast_down
+    walk_fast_right
+    walk_fast_up
+    walk_fast_left
+}
+
+# The player is on his right
+movement CinnabarBeach_Movement_BlaineCircleLeft {
+    walk_fast_up
+    walk_fast_left
+    walk_fast_down
+    walk_fast_right
+}
+
+# The player is below him or on his left
+movement CinnabarBeach_Movement_BlaineCircleRight {
+    walk_fast_up
+    walk_fast_right
+    walk_fast_down
+    walk_fast_left
+}
+
+movement CinnabarBeach_Movement_BlaineAway {
+    walk_fast_down * 2
+    walk_fast_left * 10
+}
+
+movement CinnabarBeach_Movement_BlaineAwayPast {
+    walk_fast_left * 2
+    walk_fast_down * 2
+    walk_fast_left * 8
+}
 
 script CinnabarBeach_EventScript_Hiker {
+    if (flag(FLAG_TEMP_3)) {
+        msgbox(format("Every time this mountain rumbled, something used to roar back.\pNow it rumbles, and nothing answers. I don't like that one bit.", 200), MSGBOX_NPC)
+        end
+    }
+    if (var(VAR_BLAINE_QUEST) >= 2) {
+        msgbox(format("I heard that roar again! Louder than ever!\pThen the mountain went as quiet as a SNORLAX.", 200), MSGBOX_NPC)
+        end
+    }
     msgbox(format("I've climbed MT. MOON and MT. EMBER, but this mountain scares me.\pEvery time it rumbles, I hear something roar back from the crater!", 200), MSGBOX_NPC)
     end
 }
 
 script CinnabarBeach_EventScript_Beauty {
+    if (flag(FLAG_TEMP_3)) {
+        msgbox(format("Is it me, or are the flowers wilting? The ground is much too hot!", 200), MSGBOX_NPC)
+        end
+    }
     msgbox(format("Flowers grow so well next to a volcano. The ash is good for the soil!", 200), MSGBOX_NPC)
     end
 }
 
 script CinnabarBeach_EventScript_SwimmerF {
+    if (flag(FLAG_TEMP_3)) {
+        msgbox(format("Ow! Ow! Ow! The sand's never been THIS warm!", 200), MSGBOX_NPC)
+        end
+    }
     msgbox(format("The sand here is always warm, even at night. The volcano heats it from below!", 200), MSGBOX_NPC)
     end
 }
@@ -30,16 +243,36 @@ script CinnabarBeach_EventScript_FatMan {
 }
 
 script CinnabarBeach_EventScript_TuberF {
+    if (flag(FLAG_TEMP_3)) {
+        msgbox(format("My sand volcano fell down. Is the real one going to fall down, too?", 200), MSGBOX_NPC)
+        end
+    }
+    if (var(VAR_BLAINE_QUEST) >= 2) {
+        msgbox(format("I'm building a new sand volcano! This one's sleeping, just like the real one.", 200), MSGBOX_NPC)
+        end
+    }
     msgbox(format("I'm building a sand volcano! It's just like the real one, but mine doesn't growl.", 200), MSGBOX_NPC)
     end
 }
 
 script CinnabarBeach_EventScript_TuberM {
+    if (flag(FLAG_TEMP_3)) {
+        msgbox(format("Why is Mister BLAINE wearing a wig?", 200), MSGBOX_NPC)
+        end
+    }
+    if (var(VAR_BLAINE_QUEST) >= 2) {
+        msgbox(format("Mister BLAINE isn't wearing his wig anymore. I liked it.", 200), MSGBOX_NPC)
+        end
+    }
     msgbox(format("My big sister says a giant POKéMON jumped right over the mountain!\pNobody believes her…", 200), MSGBOX_NPC)
     end
 }
 
 script CinnabarBeach_EventScript_Sailor {
+    if (flag(FLAG_TEMP_3)) {
+        msgbox(format("I've got my boat ready to go. If that mountain blows, I'm not staying to watch!", 200), MSGBOX_NPC)
+        end
+    }
     msgbox(format("Sailors say a volcano is born wherever a certain POKéMON lets out its roar.\pMakes you wonder about this one, doesn't it?", 200), MSGBOX_NPC)
     end
 }
@@ -50,6 +283,10 @@ script CinnabarBeach_EventScript_SwimmerFWater {
 }
 
 script CinnabarBeach_EventScript_SwimmerMWater {
+    if (flag(FLAG_TEMP_3)) {
+        msgbox(format("I'm still floating with a purpose.\pThe purpose is staying away from that volcano.", 200), MSGBOX_NPC)
+        end
+    }
     msgbox(format("I'm not lost. I'm floating with a purpose.", 200), MSGBOX_NPC)
     end
 }
@@ -58,7 +295,11 @@ script CinnabarBeach_EventScript_SwimmerMWater {
 script CinnabarBeach_EventScript_Vendor {
     lock
     faceplayer
-    message(format("Hot day, isn't it? With a volcano next door, it always is!\pCold drinks, juicy berries, and real CASTELIACONES from UNOVA!", 200))
+    if (flag(FLAG_TEMP_3)) {
+        message(format("Business is booming!\p…Sorry. Poor choice of words.", 200))
+    } else {
+        message(format("Hot day, isn't it? With a volcano next door, it always is!\pCold drinks, juicy berries, and real CASTELIACONES from UNOVA!", 200))
+    }
     waitmessage
     pokemart(CinnabarBeach_Items_Stall)
     msgbox(Text_PleaseComeAgain)

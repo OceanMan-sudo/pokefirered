@@ -85,6 +85,7 @@ Does not evolve.
 | Double-Edge | Normal | Physical | 120 | 100 | Victory Road; Celadon Game Corner prize room (coins, after the tutor) |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -113,3 +114,4 @@ Does not evolve.
 - **Abilities:** Keen Eye or Inner Focus → Guts or Super Luck
 - **Level-up moves:** rebuilt; added Karate Chop, Wing Attack, Mach Punch, Aerial Ace, Leaf Blade, Air Slash, Sky Uppercut, Brave Bird, Roost, Featherdance, Cross Chop; removed Agility, False Swipe, Fury Attack
 - **TMs and HMs:** added TM08 Bulk Up, TM21 Poison Jab, TM31 Brick Break, TM33 Reflect; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Heat Wave

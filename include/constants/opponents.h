@@ -19,7 +19,7 @@
 #define TRAINER_RICH_BOY                          14
 #define TRAINER_GYM_CHALLENGE_SABRINA              15 // the Celadon Dept. Store 4F after the Champion, then the BATTLE PAVILION, 31 December 2026 (was the unused TRAINER_RS_POKEMANIAC)
 #define TRAINER_SWIMMER_MALE_TOBY_2                16 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_RS_SWIMMER_M)
-#define TRAINER_RS_BLACK_BELT                     17
+#define TRAINER_GYM_CHALLENGE_BLAINE               17 // CINNABAR VOLCANO's crater after his quest and the Champion, then the BATTLE PAVILION, 31 December 2026 (was the unused TRAINER_RS_BLACK_BELT)
 #define TRAINER_GUITARIST                         18
 #define TRAINER_KINDLER                           19
 #define TRAINER_RS_CAMPER                         20

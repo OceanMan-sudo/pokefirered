@@ -94,6 +94,7 @@
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 | Earth Power | Ground | Special | 80 | 100 | Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -104,4 +105,4 @@ See the first stage of its family.
 - **Abilities:** Magma Armor → Magma Armor or Solid Rock
 - **Level-up moves:** rebuilt; added Scorch Sand, Flamethrower
 - **TMs and HMs:** added TM18 Rain Dance, TM22 Solarbeam, TM43 Bulldoze, TM45 Will-O-Wisp; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Earth Power, Iron Head, Scorch Sand
+- **Tutor moves:** added Earth Power, Heat Wave, Iron Head, Scorch Sand

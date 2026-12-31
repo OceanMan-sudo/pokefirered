@@ -7,7 +7,13 @@
 
 CinnabarIsland_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, CinnabarIsland_Gym_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, CinnabarIsland_Gym_OnTransition
 	.byte 0
+
+@ BLAINE leaves for CINNABAR BEACH, for good (data/scripts/gym_challenge.pory)
+CinnabarIsland_Gym_OnTransition::
+	call GymChallenge_EventScript_TryLeaveGymBlaine
+	end
 
 CinnabarIsland_Gym_OnLoad::
 	goto_if_set FLAG_DEFEATED_BLAINE, CinnabarIsland_Gym_OnLoadOpenAllDoors
@@ -179,6 +185,7 @@ CinnabarIsland_Gym_EventScript_Quiz5CompleteTrainer::
 CinnabarIsland_Gym_EventScript_GymGuy::
 	lock
 	faceplayer
+	goto_if_set FLAG_TEMP_1, GymChallenge_EventScript_BlaineGuide
 	goto_if_set FLAG_SYS_GAME_CLEAR, GymGuy_EventScript_Champion
 	goto_if_set FLAG_DEFEATED_BLAINE, CinnabarIsland_Gym_EventScript_GymGuyPostVictory
 	msgbox CinnabarIsland_Gym_Text_GymGuyAdvice

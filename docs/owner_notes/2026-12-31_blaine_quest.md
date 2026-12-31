@@ -1,6 +1,6 @@
 # BLAINE's quest at CINNABAR VOLCANO
 
-**State: decided in outline; Claude's [dialogue draft](2026-12-31_blaine_quest_draft.txt) waits for the owner's review (31 December 2026). **He edits it in the [Claude doc](https://claude.ai/artifact/9YyHKGrYWzG5fz2XTgHHDo): that version counts, the text file is only Claude's first draft.** Nothing is built.** Belongs to the [gym leader rematches](2026-12-30_gym_leader_rematches.md).
+**State: built 31 December 2026 with the owner's dialogue and team, checked in an emulator, waiting for his test.** Belongs to the [gym leader rematches](2026-12-30_gym_leader_rematches.md). His wording is the [Claude doc](https://claude.ai/artifact/9YyHKGrYWzG5fz2XTgHHDo) as he left it that day; the [text file](2026-12-31_blaine_quest_draft.txt) is only Claude's first draft.
 
 ## The owner's idea (31 December)
 - A nod to Gold and Silver, where the volcano destroys Cinnabar: here the player and ENTEI prevent it.
@@ -30,10 +30,11 @@
 ## Size check
 [Picture](blaine_disguise_size_check.png), at real size without the feet's shadow: player 14 wide, 19 tall; BLAINE and OAK 14 by 20; the disguise 16 by 21. The extra pixels are only the wig.
 
-## Claude's proposals, not yet approved
-- BURN HEAL (or RAWST BERRY) is used up in the scene if the player has one; without it the quest goes on.
-- BLAINE's spot on the beach, disguised and later: (29, 14).
-- HEAT WAVE is taught once, then in the prize room; learners by the usual Gen 9 rule, list to be shown first.
-- After the Champion he invites the player from the beach, so he is never missing: then the crater, then the beach for good.
-- Beach house: BLAINE's own home (wigs on a shelf, a photo with MR. FUJI), no inn.
-- His battle team comes from the owner.
+## As built (31 December)
+- **His last decisions:** HEAT WAVE for all 58 (the 40 of Generation 9 plus the 18 that had it before, as IRON HEAD); the beach house stays empty for now. He took the FAT MAN off the beach himself.
+- **Order:** gym empty and "BLAKE" at (29, 14) once ENTEI is caught, with the 8th badge and TM38; crater; BLAINE on the beach (HEAT WAVE); as Champion the invitation, the battle in the crater, then the beach for good.
+- **HEAT WAVE** is offered once per visit; after a no, the next talk goes on, so a CHAMPION without a learner still gets the battle.
+- **BURN HEAL,** then RAWST BERRY, is used up if the player has one; without either the quest goes on.
+- **Team (owner):** NINETALES 64 (DROUGHT, FOCUS SASH), MAGCARGO 62 (SHUCA BERRY), OCTILLERY 62 (SNIPER, EXPERT BELT), RAPIDASH 63 (SPEED BOOST, WIDE LENS), MAGMAR 64 (ASSAULT VEST), ARCANINE 65 (INTIMIDATE, LIFE ORB); 3 levels more later, as for all.
+- **Claude's touches, for him to judge:** his line on the phone ("Is it hot in here, or is that just the phone?", the draft had none); the beasts' battle song during the eruption and the gym leader fanfare for the reveal; an orange splash.
+- **Played in an emulator:** beach and crater from all four sides, with random buttons too; no ENTEI; all three BURN HEAL versions; YES and NO; each condition missing; both sets of beach lines; HEAT WAVE taught and refused; the battle from all four sides, NO first; the PAVILION; the prize room; surfing in. Not judged: difficulty, and how the sounds feel together.

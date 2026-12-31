@@ -113,6 +113,7 @@ Not found in the wild in FireRed. Evolve Dragonair.
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 | Superpower | Fighting | Physical | 120 | 100 | Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor) |
 | Draco Meteor | Dragon | Special | 140 | 90 | Route 12 north gatehouse 2F, CLAIR (once, after beating LANCE & CLAIR); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -123,4 +124,4 @@ See the first stage of its family.
 - **Abilities:** Inner Focus → Inner Focus or Multiscale
 - **Level-up moves:** rebuilt; added Draco Meteor, Roost, Waterfall, Dragon Pulse, Dragon Claw, Dragon Dance
 - **TMs and HMs:** added TM16 Light Screen, TM20 Thunder Wave, TM33 Reflect, TM43 Bulldoze; removed TM15 Hyper Beam, TM20 Safeguard, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Draco Meteor, Fire Punch, Focus Blast, Ice Punch, Icy Wind, Iron Head, Superpower, Tailwind, Thunderpunch; removed Thunder Wave
+- **Tutor moves:** added Draco Meteor, Fire Punch, Focus Blast, Heat Wave, Ice Punch, Icy Wind, Iron Head, Superpower, Tailwind, Thunderpunch; removed Thunder Wave

@@ -87,3 +87,4 @@
 - At the PAVILION the camera shows the whole court, centred, while the leader walks in (a camera object two squares above the player, placed in the dark). It meets the player again as both step forward and is removed before the battle: the game saves the camera's position as the player's, so a battle started off centre would come back off centre.
 - Celadon's BEAUTY: her CELADON PARK choice also tells of the bug-catching contest, and of the BATTLE PAVILION after the Champion (Claude's wording).
 - All checked in an emulator: three calls in a row, a loss, both of the BEAUTY's versions.
+- **BLAINE is built (31 December):** [his quest](2026-12-31_blaine_quest.md), then the crater, the beach and the PAVILION's phone.

@@ -162,15 +162,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_CUSTOM_MOVES(sParty_SwimmerMaleToby2),
     },
-    [TRAINER_RS_BLACK_BELT] = {
-        .trainerClass = TRAINER_CLASS_RS_BLACK_BELT,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-        .trainerPic = TRAINER_PIC_RS_BLACK_BELT,
-        .trainerName = _(""),
+    [TRAINER_GYM_CHALLENGE_BLAINE] = { // CINNABAR VOLCANO's crater and the BATTLE PAVILION (31 December 2026)
+        .trainerClass = TRAINER_CLASS_LEADER,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
+        .trainerPic = TRAINER_PIC_LEADER_BLAINE,
+        .trainerName = _("BLAINE"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_RSBlackBelt),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_GymChallengeBlaine),
     },
     [TRAINER_GUITARIST] = {
         .trainerClass = TRAINER_CLASS_GUITARIST,

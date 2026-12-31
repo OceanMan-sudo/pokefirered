@@ -246,7 +246,7 @@
 #define VAR_BUG_CONTEST_TIME       0x40BF // was VAR_0x40BF: when the contest began (seconds of play time, low 16 bits), then the score (30 December 2026)
 #define VAR_BUG_CONTEST_DATA       0x40C0 // was VAR_0x40C0: during: party slot of the POKeMON that entered, +8 if a bug is kept, then a bit for each rival; afterwards the bug's species, +0x8000 if it is in the PC (30 December 2026)
 #define VAR_BUG_CONTEST_DAY        0x40C1 // was VAR_0x40C1: last day a contest was entered: play time hours / 2 + 1 (30 December 2026)
-#define VAR_0x40C2                 0x40C2
+#define VAR_BLAINE_QUEST           0x40C2 // was VAR_0x40C2: 1 "BLAKE" waits in the crater, 2 the volcano is calm and BLAINE is on the beach, 3 he waits in the crater for the battle (31 December 2026)
 #define VAR_0x40C3                 0x40C3
 #define VAR_0x40C4                 0x40C4
 #define VAR_0x40C5                 0x40C5

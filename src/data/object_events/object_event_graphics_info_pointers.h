@@ -77,6 +77,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sammy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jirachi;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Plusle;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Minun;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BlaineDisguise;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RuinsResearcher;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gengar;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanBlueSlot;
@@ -426,5 +427,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_JIRACHI]                = &gObjectEventGraphicsInfo_Jirachi,
     [OBJ_EVENT_GFX_PLUSLE]                 = &gObjectEventGraphicsInfo_Plusle,
     [OBJ_EVENT_GFX_MINUN]                  = &gObjectEventGraphicsInfo_Minun,
+    [OBJ_EVENT_GFX_BLAINE_DISGUISE]        = &gObjectEventGraphicsInfo_BlaineDisguise,
     [OBJ_EVENT_GFX_RUINS_RESEARCHER]       = &gObjectEventGraphicsInfo_RuinsResearcher,
 };

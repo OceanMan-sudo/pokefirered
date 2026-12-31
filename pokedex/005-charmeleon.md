@@ -94,6 +94,7 @@ Not found in the wild in FireRed. Evolve Charmander.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Focus Blast | Fighting | Special | 120 | 70 | Route 13 (BLACK BELT by the maze, beat its nine trainers); Celadon Game Corner prize room (coins, after the tutor) |
 | Shadow Claw | Ghost | Physical | 70 | 100 | Pokémon Tower 1F (after MR. FUJI is rescued); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -104,4 +105,4 @@ See the first stage of its family.
 - **Abilities:** Blaze → Blaze or Solar Power
 - **Level-up moves:** rebuilt; added Fire Punch, Seismic Toss, Fire Blast, Overheat
 - **TMs and HMs:** added TM05 Roar, TM33 Reflect, TM39 Rock Tomb, TM45 Will-O-Wisp; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Focus Blast, Shadow Claw, Thunderpunch
+- **Tutor moves:** added Fire Punch, Focus Blast, Heat Wave, Shadow Claw, Thunderpunch

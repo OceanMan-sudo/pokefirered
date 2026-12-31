@@ -82,6 +82,7 @@
 | Dream Eater | Dark | Special | 100 | 120 |  |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -102,4 +103,4 @@
 
 - **Level-up moves:** rebuilt; added Uproar, Wing Attack, Extrasensory, Air Slash, Roost
 - **TMs and HMs:** added TM04 Calm Mind; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Tailwind
+- **Tutor moves:** added Heat Wave, Tailwind

@@ -71,6 +71,7 @@
 | Counter | Fighting | Physical | — | 100 | Not implemented |
 | Mimic | Normal | Status | — | 100 | Saffron City, Copycat's house; Celadon Game Corner prize room (coins, after the tutor) |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -81,3 +82,4 @@ See the first stage of its family.
 - **Stats:** SpA 50 → 75 (total 430 → 455)
 - **Level-up moves:** rebuilt; added Air Slash, Brave Bird
 - **TMs and HMs:** removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
+- **Tutor moves:** added Heat Wave

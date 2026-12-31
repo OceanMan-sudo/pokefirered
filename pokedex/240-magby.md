@@ -84,6 +84,7 @@
 | Fire Punch | Fire | Physical | 75 | 100 | Route 15, House of Elements |
 | Thunderpunch | Electric | Physical | 75 | 100 | Route 15, House of Elements |
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -109,4 +110,4 @@
 - **Abilities:** Flame Body → Flame Body or Vital Spirit
 - **Level-up moves:** rebuilt; added Helping Hand, Fire Spin, Faint Attack, Sludge; removed Fire Blast, Sunny Day
 - **TMs and HMs:** added TM15 Fae Voice, TM21 Poison Jab, TM45 Will-O-Wisp, TM50 Overheat; removed TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Fire Punch, Thunderpunch
+- **Tutor moves:** added Fire Punch, Heat Wave, Thunderpunch

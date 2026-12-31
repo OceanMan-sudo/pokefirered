@@ -381,3 +381,38 @@ script GymChallenge_EventScript_SabrinaGuide {
     release
     end
 }
+
+# ---------- BLAINE ----------
+# His quest (docs/owner_notes/2026-12-31_blaine_quest.md): CINNABAR BEACH, then CINNABAR VOLCANO's crater. The battle is in the
+# crater too, so his scripts are in those two maps; VAR_BLAINE_QUEST is described in include/constants/vars.h.
+
+# VAR_RESULT TRUE once BLAINE has left his GYM: ENTEI caught, the 8th badge, and his TM collected
+script GymChallenge_EventScript_HasBlaineLeft {
+    setvar(VAR_RESULT, FALSE)
+    if (var(VAR_BLAINE_QUEST) >= 1 || (var(VAR_ENTEI) == 3 && flag(FLAG_BADGE08_GET) && flag(FLAG_GOT_TM38_FROM_BLAINE))) {
+        setvar(VAR_RESULT, TRUE)
+    }
+    return
+}
+
+script GymChallenge_EventScript_TryLeaveGymBlaine {
+    call(GymChallenge_EventScript_HasBlaineLeft)
+    if (var(VAR_RESULT) == TRUE) {
+        setflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+# The gym guide, until the player has beaten BLAINE in the crater
+script GymChallenge_EventScript_BlaineGuide {
+    if (defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
+        goto(GymGuy_EventScript_Champion)
+    }
+    if (var(VAR_BLAINE_QUEST) >= 2) {
+        msgbox(format("BLAINE says he's taking a break for now. He'd rather be on the beach!", 200))
+    } else {
+        msgbox(format("BLAINE's out. He said he had “volcano business” on CINNABAR BEACH.\pThen he asked me if blond was his color. I didn't ask.", 200))
+    }
+    release
+    end
+}

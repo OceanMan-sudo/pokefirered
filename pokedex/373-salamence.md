@@ -92,6 +92,7 @@ Not found in the wild in FireRed. Evolve Shelgon.
 | Tailwind | Flying | Status | — | — | Route 14, ROOST CAFE (YOUNGSTER); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
 | Draco Meteor | Dragon | Special | 140 | 90 | Route 12 north gatehouse 2F, CLAIR (once, after beating LANCE & CLAIR); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -102,4 +103,4 @@ See the first stage of its family.
 - **Abilities:** Intimidate → Intimidate or Moxie
 - **Level-up moves:** rebuilt; added Dragon Rage, Outrage
 - **TMs and HMs:** added TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
-- **Tutor moves:** added Draco Meteor, Iron Head, Shadow Claw, Tailwind
+- **Tutor moves:** added Draco Meteor, Heat Wave, Iron Head, Shadow Claw, Tailwind

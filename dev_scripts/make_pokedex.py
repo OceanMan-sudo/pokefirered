@@ -191,6 +191,7 @@ TUTOR_PLACES = {
     "EARTH_POWER": "Five Island, Memorial Pillar (leave a LEMONADE on TECTONIX's grave); Celadon Game Corner prize room (coins, after the tutor)",
     "SUPERPOWER": "Seven Island, the man on the path south of town; Celadon Game Corner prize room (coins, after the tutor)",
     "DRACO_METEOR": "Route 12 north gatehouse 2F, CLAIR (once, after beating LANCE & CLAIR); Celadon Game Corner prize room (coins, after the tutor)",
+    "HEAT_WAVE": "CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor)",
     "FRENZY_PLANT": "Two Island, Cape Brink", "BLAST_BURN": "Two Island, Cape Brink",
     "HYDRO_CANNON": "Two Island, Cape Brink",
 }

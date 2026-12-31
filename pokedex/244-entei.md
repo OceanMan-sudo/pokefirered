@@ -85,6 +85,7 @@ Does not evolve.
 | Substitute | Normal | Status | — | — | Fuchsia City; Celadon Game Corner prize room (coins, after the tutor) |
 | Scorch Sand | Ground | Special | 70 | 100 | Route 19 (beach SWIMMER, beat every trainer on the route); Celadon Game Corner prize room (coins, after the tutor) |
 | Iron Head | Steel | Physical | 80 | 100 | Four Island, the FAT MEN's house (show them a WALREIN); Celadon Game Corner prize room (coins, after the tutor) |
+| Heat Wave | Fire | Special | 100 | 90 | CINNABAR BEACH, BLAINE (once, after his quest at CINNABAR VOLCANO); Celadon Game Corner prize room (coins, after the tutor) |
 
 ## Egg moves
 
@@ -95,4 +96,4 @@ None.
 - **Abilities:** Pressure → Flash Fire
 - **Level-up moves:** rebuilt; added Eruption, Extrasensory, Sunny Day, Sacred Fire; removed Fire Spin, Swagger
 - **TMs and HMs:** added TM30 Shadow Ball, TM43 Bulldoze, TM45 Will-O-Wisp, TM50 Overheat; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
-- **Tutor moves:** added Iron Head, Scorch Sand
+- **Tutor moves:** added Heat Wave, Iron Head, Scorch Sand
