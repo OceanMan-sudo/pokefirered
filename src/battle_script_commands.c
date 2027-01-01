@@ -9155,8 +9155,10 @@ static void Cmd_trysethelpinghand(void)
 static void Cmd_tryswapitems(void)
 {
     // opponent can't swap items with player in regular battles
+    // (but can in a special challenge: the player's own party is put aside and gets everything back)
     if (gBattleTypeFlags & BATTLE_TYPE_TRAINER_TOWER
         || (GetBattlerSide(gBattlerAttacker) == B_SIDE_OPPONENT
+            && !IsPavilionChallengeBattle()
             && !(gBattleTypeFlags & (BATTLE_TYPE_LINK
                                   | BATTLE_TYPE_BATTLE_TOWER
                                   | BATTLE_TYPE_EREADER_TRAINER))

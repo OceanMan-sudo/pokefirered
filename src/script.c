@@ -477,9 +477,6 @@ bool8 TryRunOnFrameMapScript(void)
     if (gQuestLogState == QL_STATE_PLAYBACK_LAST)
         return FALSE;
 
-    if (PavilionChallenge_TryStartScene())
-        return TRUE;
-
     ptr = MapHeaderCheckScriptTable(MAP_SCRIPT_ON_FRAME_TABLE);
 
     if (!ptr)

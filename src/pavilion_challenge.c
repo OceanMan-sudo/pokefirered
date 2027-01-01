@@ -8,6 +8,7 @@
 #include "load_save.h"
 #include "pavilion_challenge.h"
 #include "pokemon.h"
+#include "quest_log.h"
 #include "script.h"
 #include "script_pokemon_util.h"
 #include "constants/event_object_movement.h"
@@ -64,10 +65,10 @@ void PavilionChallenge_TryPlaceLeader(void)
     ObjectEventTurnByLocalIdAndMap(OBJ_EVENT_ID_PLAYER, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, place->playerDirection);
 }
 
-// Called before the map's own frame scripts
+// Called before trainers look for the player and before the map's own frame scripts. Not in the "Previously on your quest" recap
 bool32 PavilionChallenge_TryStartScene(void)
 {
-    if (!IsArriving())
+    if (gQuestLogState == QL_STATE_PLAYBACK || gQuestLogState == QL_STATE_PLAYBACK_LAST || !IsArriving())
         return FALSE;
     ScriptContext_SetupScript(PavilionChallenge_EventScript_Scene);
     return TRUE;

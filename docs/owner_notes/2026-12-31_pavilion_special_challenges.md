@@ -153,3 +153,9 @@
 | Blaine | Rapidash | Wide Lens | Speed Boost | Adamant | 252 Atk / 252 Spe / 4 HP | Flare Blitz, Megahorn, Hi Jump Kick, Poison Jab |
 | Blaine | Magmar | Assault Vest | Flame Body | Mild | 252 SpA / 252 Spe / 4 Atk | Fire Blast, Psychic, Focus Blast, ThunderPunch |
 | Blaine | Arcanine | Life Orb | Intimidate | Jolly | 252 Atk / 252 Spe / 4 HP | Flare Blitz, ExtremeSpeed, Close Combat, Wild Charge |
+
+## Trying to break it (31 December, asked by the owner; all in an emulator)
+- **One bug, fixed:** SABRINA's ESPEON could not use TRICK (the original game forbids it to trainers) and its CHOICE SPECS then locked it into the failing move. In a challenge it works now, and the player's item comes back afterwards.
+- **Made safer, nothing had gone wrong:** the scene starts before trainers nearby can notice the player, and never in the "Previously on your quest" recap.
+- **Fine:** random buttons during every warp; parties of one, of six mixed levels, with an Egg, fainted or poisoned; used-up held items; a draw (counts as a loss); 49, 50 and 999,999 money; 260 menus in a row; saving, resetting and the recap after a win, a loss, the scene and the shop; night colours; the widest name; the leaders' usual selves back afterwards; music; the door; GOLD CAP on an Egg and cancelled; the shop at full money; over 20 full battles; every leader won and lost again on the fixed build. OMASTAR opens with SHELL SMASH and the WHITE HERB undoes the drops.
+- **Only odd, left alone:** the recap says "Took on CELADON PARK GYM LEADER ERIKA" (it names the place of the battle), as for the ordinary rematches.
