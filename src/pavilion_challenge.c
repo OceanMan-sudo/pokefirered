@@ -4,13 +4,18 @@
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "event_scripts.h"
+#include "field_fadetransition.h"
 #include "fieldmap.h"
 #include "load_save.h"
+#include "map_name_popup.h"
+#include "map_preview_screen.h"
+#include "overworld.h"
 #include "pavilion_challenge.h"
 #include "pokemon.h"
 #include "quest_log.h"
 #include "script.h"
 #include "script_pokemon_util.h"
+#include "task.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
 #include "constants/maps.h"
@@ -19,7 +24,7 @@
 
 // The gym leaders' special challenges (owner, 31 December 2026; docs/owner_notes/2026-12-31_pavilion_special_challenges.md).
 // The BATTLE PAVILION's phone sets VAR_PAVILION_CHALLENGE to 1 (BROCK) to 7 (BLAINE) and warps to that leader's meeting
-// place. There, whatever the map, the leader is put down beside the player and the scene starts
+// place. There, whatever the map, the leader is put down near the player and the scene starts
 // (PavilionChallenge_EventScript_Scene, data/scripts/pavilion_challenge.pory), so the maps themselves need no changes.
 // Everyone battles at level 50 with a copy of the party: nothing that happens to it in the battle stays.
 
@@ -53,25 +58,58 @@ static bool32 IsArriving(void)
     return leader >= 1 && leader <= ARRAY_COUNT(sChallengePlaces) && !IsPlayerInBattlePavilion();
 }
 
-// Called as the map appears after a warp, still in the dark
+// Colours loaded after the screen went black (the ripples around a swimmer) would show, so it is made black every frame
+static void Task_KeepScreenBlack(u8 taskId)
+{
+    palette_bg_faded_fill_black();
+}
+
+// Special: just before the scene fades in
+void PavilionChallenge_EndBlackScreen(void)
+{
+    u8 taskId = FindTaskIdByFunc(Task_KeepScreenBlack);
+
+    if (taskId != TASK_NONE)
+        DestroyTask(taskId);
+}
+
+// Special: some places (Power Plant, Viridian Forest) first show a picture, which fades in by itself and then melts into the
+// map. Until it is gone a second fade would spoil it, and it wipes any message box
+bool16 PavilionChallenge_IsPlacePictureUp(void)
+{
+    return !ForestMapPreviewScreenIsRunning(); // the name is the wrong way round in the original
+}
+
+// Special: the picture, or the place's name sliding in at the top. The name moves the whole text layer, so a message box
+// would sit too low meanwhile
+bool16 PavilionChallenge_IsPlaceNameUp(void)
+{
+    return PavilionChallenge_IsPlacePictureUp() || IsMapNamePopupTaskActive();
+}
+
+// Instead of the usual fade in: the scene starts in the dark, centres the camera and then fades in itself. So nothing,
+// such as a trainer nearby, can come before it
+static void FieldCB_StartScene(void)
+{
+    LockPlayerFieldControls();
+    Overworld_PlaySpecialMapMusic();
+    palette_bg_faded_fill_black();
+    if (!PavilionChallenge_IsPlacePictureUp())
+        CreateTask(Task_KeepScreenBlack, 0xFF);
+    ScriptContext_SetupScript(PavilionChallenge_EventScript_Scene);
+}
+
+// Called as the map is loaded after a warp. Not in the "Previously on your quest" recap
 void PavilionChallenge_TryPlaceLeader(void)
 {
     const struct ChallengePlace *place;
 
-    if (!IsArriving())
+    if (gQuestLogState == QL_STATE_PLAYBACK || gQuestLogState == QL_STATE_PLAYBACK_LAST || !IsArriving())
         return;
+    gFieldCallback = FieldCB_StartScene;
     place = &sChallengePlaces[VarGet(VAR_PAVILION_CHALLENGE) - 1];
     SpawnSpecialObjectEventParameterized(place->graphicsId, place->movementType, LOCALID_PAVILION_LEADER, place->x + MAP_OFFSET, place->y + MAP_OFFSET, 3);
     ObjectEventTurnByLocalIdAndMap(OBJ_EVENT_ID_PLAYER, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, place->playerDirection);
-}
-
-// Called before trainers look for the player and before the map's own frame scripts. Not in the "Previously on your quest" recap
-bool32 PavilionChallenge_TryStartScene(void)
-{
-    if (gQuestLogState == QL_STATE_PLAYBACK || gQuestLogState == QL_STATE_PLAYBACK_LAST || !IsArriving())
-        return FALSE;
-    ScriptContext_SetupScript(PavilionChallenge_EventScript_Scene);
-    return TRUE;
 }
 
 // Special: the party waits in the save block (nobody can save during a challenge) while a healed copy battles at level 50

@@ -85,13 +85,14 @@ script BugContest_EventScript_NotInRecap {
     end
 }
 
-# Used from the Bag
+# After choosing the POKeMON (VAR_0x8004) in the party menu, straight from the Bag (ItemUseCB_BottleCap, src/party_menu.c)
 script EventScript_BottleCap {
     goto_if_questlog(EventScript_ReleaseEnd)
     special(QuestLog_CutRecording)
     lockall
     textcolor(NPC_TEXT_COLOR_NEUTRAL)
-    goto(EventScript_BottleCapChooseMon)
+    specialvar(VAR_RESULT, BottleCap_CheckMon) # its name
+    goto(EventScript_BottleCapChooseStat)
 }
 
 script EventScript_BottleCapChooseMon {
@@ -146,49 +147,6 @@ script EventScript_BottleCapEnd {
     end
 }
 
-# GOLD CAP, used from the Bag
-script EventScript_GoldCap {
-    goto_if_questlog(EventScript_ReleaseEnd)
-    special(QuestLog_CutRecording)
-    lockall
-    textcolor(NPC_TEXT_COLOR_NEUTRAL)
-    goto(EventScript_GoldCapChooseMon)
-}
-
-script EventScript_GoldCapChooseMon {
-    special(ChoosePartyMon)
-    waitstate
-    if (var(VAR_0x8004) >= PARTY_SIZE) {
-        goto(EventScript_BottleCapEnd)
-    }
-    specialvar(VAR_RESULT, BottleCap_CheckMon)
-    if (var(VAR_RESULT) == 0) {
-        msgbox(format("It won't have any effect on an EGG.", 200))
-        goto(EventScript_GoldCapChooseMon)
-    }
-    if (var(VAR_RESULT) == 1) {
-        msgbox("{STR_VAR_1}'s IVs are all perfect!")
-        goto(EventScript_GoldCapChooseMon)
-    }
-    specialvar(VAR_RESULT, GoldCap_MonKnowsHiddenPower)
-    if (var(VAR_RESULT) == TRUE) {
-        msgbox("With perfect IVs, {STR_VAR_1}'s\nHIDDEN POWER will be DARK-type.")
-    }
-    msgbox("Raise all of {STR_VAR_1}'s\nIVs to 31?", MSGBOX_YESNO)
-    if (var(VAR_RESULT) == NO) {
-        closemessage
-        goto(EventScript_GoldCapChooseMon)
-    }
-    special(GoldCap_RaiseAllIVs)
-    playfanfare(MUS_LEVEL_UP)
-    message(GoldCap_Text_Raised)
-    waitmessage
-    waitfanfare
-    waitbuttonpress
-    goto(EventScript_BottleCapEnd)
-}
-
-text GoldCap_Text_Raised { "All of {STR_VAR_1}'s IVs are now 31!" }
 text BottleCap_Text_WhichStat { "Raise which of {STR_VAR_1}'s IVs?" }
 text BottleCap_Text_Raised { "{STR_VAR_1}'s {STR_VAR_2} IV is now 31!" }
 text BottleCap_Text_HP { "HP" }

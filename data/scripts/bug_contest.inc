@@ -145,215 +145,124 @@ EventScript_BottleCap::
 # 93 "data/scripts/bug_contest.pory"
 	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 94 "data/scripts/bug_contest.pory"
-	goto EventScript_BottleCapChooseMon
+	specialvar VAR_RESULT, BottleCap_CheckMon
+# 95 "data/scripts/bug_contest.pory"
+	goto EventScript_BottleCapChooseStat
 	return
 
 
 EventScript_BottleCapChooseMon::
-# 98 "data/scripts/bug_contest.pory"
-	special ChoosePartyMon
 # 99 "data/scripts/bug_contest.pory"
-	waitstate
+	special ChoosePartyMon
 # 100 "data/scripts/bug_contest.pory"
+	waitstate
+# 101 "data/scripts/bug_contest.pory"
 	compare VAR_0x8004, PARTY_SIZE
 	goto_if_ge EventScript_BottleCapChooseMon_2
 EventScript_BottleCapChooseMon_1:
-# 103 "data/scripts/bug_contest.pory"
-	specialvar VAR_RESULT, BottleCap_CheckMon
 # 104 "data/scripts/bug_contest.pory"
+	specialvar VAR_RESULT, BottleCap_CheckMon
+# 105 "data/scripts/bug_contest.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq EventScript_BottleCapChooseMon_5
 EventScript_BottleCapChooseMon_4:
-# 108 "data/scripts/bug_contest.pory"
+# 109 "data/scripts/bug_contest.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq EventScript_BottleCapChooseMon_8
 EventScript_BottleCapChooseMon_7:
-# 112 "data/scripts/bug_contest.pory"
+# 113 "data/scripts/bug_contest.pory"
 	goto EventScript_BottleCapChooseStat
 	return
 
 EventScript_BottleCapChooseMon_2:
-# 101 "data/scripts/bug_contest.pory"
+# 102 "data/scripts/bug_contest.pory"
 	goto EventScript_BottleCapEnd
 	goto EventScript_BottleCapChooseMon_1
 
 EventScript_BottleCapChooseMon_5:
-# 105 "data/scripts/bug_contest.pory"
-	msgbox EventScript_BottleCapChooseMon_Text_0
 # 106 "data/scripts/bug_contest.pory"
+	msgbox EventScript_BottleCapChooseMon_Text_0
+# 107 "data/scripts/bug_contest.pory"
 	goto EventScript_BottleCapChooseMon
 	goto EventScript_BottleCapChooseMon_4
 
 EventScript_BottleCapChooseMon_8:
-# 109 "data/scripts/bug_contest.pory"
-	msgbox EventScript_BottleCapChooseMon_Text_1
 # 110 "data/scripts/bug_contest.pory"
+	msgbox EventScript_BottleCapChooseMon_Text_1
+# 111 "data/scripts/bug_contest.pory"
 	goto EventScript_BottleCapChooseMon
 	goto EventScript_BottleCapChooseMon_7
 
 
 EventScript_BottleCapChooseStat::
-# 116 "data/scripts/bug_contest.pory"
-	message BottleCap_Text_WhichStat
 # 117 "data/scripts/bug_contest.pory"
-	waitmessage
+	message BottleCap_Text_WhichStat
 # 118 "data/scripts/bug_contest.pory"
-	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, BottleCap_Text_HP, BottleCap_Text_Attack, BottleCap_Text_Defense, BottleCap_Text_SpAtk, BottleCap_Text_SpDef, BottleCap_Text_Speed
+	waitmessage
 # 119 "data/scripts/bug_contest.pory"
+	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, BottleCap_Text_HP, BottleCap_Text_Attack, BottleCap_Text_Defense, BottleCap_Text_SpAtk, BottleCap_Text_SpDef, BottleCap_Text_Speed
+# 120 "data/scripts/bug_contest.pory"
 	compare VAR_RESULT, NUM_STATS
 	goto_if_ge EventScript_BottleCapChooseStat_2
 EventScript_BottleCapChooseStat_1:
-# 123 "data/scripts/bug_contest.pory"
-	copyvar VAR_0x8005, VAR_RESULT
 # 124 "data/scripts/bug_contest.pory"
-	specialvar VAR_RESULT, BottleCap_GetIV
+	copyvar VAR_0x8005, VAR_RESULT
 # 125 "data/scripts/bug_contest.pory"
+	specialvar VAR_RESULT, BottleCap_GetIV
+# 126 "data/scripts/bug_contest.pory"
 	compare VAR_RESULT, MAX_PER_STAT_IVS
 	goto_if_eq EventScript_BottleCapChooseStat_5
 EventScript_BottleCapChooseStat_4:
-# 129 "data/scripts/bug_contest.pory"
-	msgbox EventScript_BottleCapChooseStat_Text_1, MSGBOX_YESNO
 # 130 "data/scripts/bug_contest.pory"
+	msgbox EventScript_BottleCapChooseStat_Text_1, MSGBOX_YESNO
+# 131 "data/scripts/bug_contest.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq EventScript_BottleCapChooseStat_8
 EventScript_BottleCapChooseStat_7:
-# 133 "data/scripts/bug_contest.pory"
-	special BottleCap_RaiseIV
 # 134 "data/scripts/bug_contest.pory"
-	playfanfare MUS_LEVEL_UP
+	special BottleCap_RaiseIV
 # 135 "data/scripts/bug_contest.pory"
-	message BottleCap_Text_Raised
+	playfanfare MUS_LEVEL_UP
 # 136 "data/scripts/bug_contest.pory"
-	waitmessage
+	message BottleCap_Text_Raised
 # 137 "data/scripts/bug_contest.pory"
-	waitfanfare
+	waitmessage
 # 138 "data/scripts/bug_contest.pory"
-	waitbuttonpress
+	waitfanfare
 # 139 "data/scripts/bug_contest.pory"
+	waitbuttonpress
+# 140 "data/scripts/bug_contest.pory"
 	goto EventScript_BottleCapEnd
 	return
 
 EventScript_BottleCapChooseStat_2:
-# 120 "data/scripts/bug_contest.pory"
-	closemessage
 # 121 "data/scripts/bug_contest.pory"
+	closemessage
+# 122 "data/scripts/bug_contest.pory"
 	goto EventScript_BottleCapChooseMon
 	goto EventScript_BottleCapChooseStat_1
 
 EventScript_BottleCapChooseStat_5:
-# 126 "data/scripts/bug_contest.pory"
-	msgbox EventScript_BottleCapChooseStat_Text_0
 # 127 "data/scripts/bug_contest.pory"
+	msgbox EventScript_BottleCapChooseStat_Text_0
+# 128 "data/scripts/bug_contest.pory"
 	goto EventScript_BottleCapChooseStat
 	goto EventScript_BottleCapChooseStat_4
 
 EventScript_BottleCapChooseStat_8:
-# 131 "data/scripts/bug_contest.pory"
+# 132 "data/scripts/bug_contest.pory"
 	goto EventScript_BottleCapChooseStat
 	goto EventScript_BottleCapChooseStat_7
 
 
 EventScript_BottleCapEnd::
-# 143 "data/scripts/bug_contest.pory"
-	closemessage
 # 144 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
+	closemessage
 # 145 "data/scripts/bug_contest.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 146 "data/scripts/bug_contest.pory"
 	releaseall
 	end
-
-
-EventScript_GoldCap::
-# 151 "data/scripts/bug_contest.pory"
-	goto_if_questlog EventScript_ReleaseEnd
-# 152 "data/scripts/bug_contest.pory"
-	special QuestLog_CutRecording
-# 153 "data/scripts/bug_contest.pory"
-	lockall
-# 154 "data/scripts/bug_contest.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 155 "data/scripts/bug_contest.pory"
-	goto EventScript_GoldCapChooseMon
-	return
-
-
-EventScript_GoldCapChooseMon::
-# 159 "data/scripts/bug_contest.pory"
-	special ChoosePartyMon
-# 160 "data/scripts/bug_contest.pory"
-	waitstate
-# 161 "data/scripts/bug_contest.pory"
-	compare VAR_0x8004, PARTY_SIZE
-	goto_if_ge EventScript_GoldCapChooseMon_2
-EventScript_GoldCapChooseMon_1:
-# 164 "data/scripts/bug_contest.pory"
-	specialvar VAR_RESULT, BottleCap_CheckMon
-# 165 "data/scripts/bug_contest.pory"
-	compare VAR_RESULT, 0
-	goto_if_eq EventScript_GoldCapChooseMon_5
-EventScript_GoldCapChooseMon_4:
-# 169 "data/scripts/bug_contest.pory"
-	compare VAR_RESULT, 1
-	goto_if_eq EventScript_GoldCapChooseMon_8
-EventScript_GoldCapChooseMon_7:
-# 173 "data/scripts/bug_contest.pory"
-	specialvar VAR_RESULT, GoldCap_MonKnowsHiddenPower
-# 174 "data/scripts/bug_contest.pory"
-	compare VAR_RESULT, TRUE
-	goto_if_eq EventScript_GoldCapChooseMon_11
-EventScript_GoldCapChooseMon_10:
-# 177 "data/scripts/bug_contest.pory"
-	msgbox EventScript_GoldCapChooseMon_Text_1, MSGBOX_YESNO
-# 178 "data/scripts/bug_contest.pory"
-	compare VAR_RESULT, NO
-	goto_if_eq EventScript_GoldCapChooseMon_14
-EventScript_GoldCapChooseMon_13:
-# 182 "data/scripts/bug_contest.pory"
-	special GoldCap_RaiseAllIVs
-# 183 "data/scripts/bug_contest.pory"
-	playfanfare MUS_LEVEL_UP
-# 184 "data/scripts/bug_contest.pory"
-	message GoldCap_Text_Raised
-# 185 "data/scripts/bug_contest.pory"
-	waitmessage
-# 186 "data/scripts/bug_contest.pory"
-	waitfanfare
-# 187 "data/scripts/bug_contest.pory"
-	waitbuttonpress
-# 188 "data/scripts/bug_contest.pory"
-	goto EventScript_BottleCapEnd
-	return
-
-EventScript_GoldCapChooseMon_2:
-# 162 "data/scripts/bug_contest.pory"
-	goto EventScript_BottleCapEnd
-	goto EventScript_GoldCapChooseMon_1
-
-EventScript_GoldCapChooseMon_5:
-# 166 "data/scripts/bug_contest.pory"
-	msgbox EventScript_BottleCapChooseMon_Text_0
-# 167 "data/scripts/bug_contest.pory"
-	goto EventScript_GoldCapChooseMon
-	goto EventScript_GoldCapChooseMon_4
-
-EventScript_GoldCapChooseMon_8:
-# 170 "data/scripts/bug_contest.pory"
-	msgbox EventScript_BottleCapChooseMon_Text_1
-# 171 "data/scripts/bug_contest.pory"
-	goto EventScript_GoldCapChooseMon
-	goto EventScript_GoldCapChooseMon_7
-
-EventScript_GoldCapChooseMon_11:
-# 175 "data/scripts/bug_contest.pory"
-	msgbox EventScript_GoldCapChooseMon_Text_0
-	goto EventScript_GoldCapChooseMon_10
-
-EventScript_GoldCapChooseMon_14:
-# 179 "data/scripts/bug_contest.pory"
-	closemessage
-# 180 "data/scripts/bug_contest.pory"
-	goto EventScript_GoldCapChooseMon
-	goto EventScript_GoldCapChooseMon_13
 
 
 BugContest_EventScript_Caught_Text_0:
@@ -402,61 +311,49 @@ BugContest_EventScript_RetirePrompt_Text_0:
 	.string "your catch judged?$"
 
 EventScript_BottleCapChooseMon_Text_0:
-# 105 "data/scripts/bug_contest.pory"
+# 106 "data/scripts/bug_contest.pory"
 	.string "It won't have any effect on an EGG.$"
 
 EventScript_BottleCapChooseMon_Text_1:
-# 109 "data/scripts/bug_contest.pory"
+# 110 "data/scripts/bug_contest.pory"
 	.string "{STR_VAR_1}'s IVs are all perfect!$"
 
 EventScript_BottleCapChooseStat_Text_0:
-# 126 "data/scripts/bug_contest.pory"
+# 127 "data/scripts/bug_contest.pory"
 	.string "Its {STR_VAR_2} IV is already 31.$"
 
 EventScript_BottleCapChooseStat_Text_1:
-# 129 "data/scripts/bug_contest.pory"
+# 130 "data/scripts/bug_contest.pory"
 	.string "Its {STR_VAR_2} IV is {STR_VAR_3}.\nRaise it to 31?$"
 
-EventScript_GoldCapChooseMon_Text_0:
-# 175 "data/scripts/bug_contest.pory"
-	.string "With perfect IVs, {STR_VAR_1}'s\nHIDDEN POWER will be DARK-type.$"
-
-EventScript_GoldCapChooseMon_Text_1:
-# 177 "data/scripts/bug_contest.pory"
-	.string "Raise all of {STR_VAR_1}'s\nIVs to 31?$"
-
-GoldCap_Text_Raised::
-# 191 "data/scripts/bug_contest.pory"
-	.string "All of {STR_VAR_1}'s IVs are now 31!$"
-
 BottleCap_Text_WhichStat::
-# 192 "data/scripts/bug_contest.pory"
+# 150 "data/scripts/bug_contest.pory"
 	.string "Raise which of {STR_VAR_1}'s IVs?$"
 
 BottleCap_Text_Raised::
-# 193 "data/scripts/bug_contest.pory"
+# 151 "data/scripts/bug_contest.pory"
 	.string "{STR_VAR_1}'s {STR_VAR_2} IV is now 31!$"
 
 BottleCap_Text_HP::
-# 194 "data/scripts/bug_contest.pory"
+# 152 "data/scripts/bug_contest.pory"
 	.string "HP$"
 
 BottleCap_Text_Attack::
-# 195 "data/scripts/bug_contest.pory"
+# 153 "data/scripts/bug_contest.pory"
 	.string "ATTACK$"
 
 BottleCap_Text_Defense::
-# 196 "data/scripts/bug_contest.pory"
+# 154 "data/scripts/bug_contest.pory"
 	.string "DEFENSE$"
 
 BottleCap_Text_SpAtk::
-# 197 "data/scripts/bug_contest.pory"
+# 155 "data/scripts/bug_contest.pory"
 	.string "SP. ATK$"
 
 BottleCap_Text_SpDef::
-# 198 "data/scripts/bug_contest.pory"
+# 156 "data/scripts/bug_contest.pory"
 	.string "SP. DEF$"
 
 BottleCap_Text_Speed::
-# 199 "data/scripts/bug_contest.pory"
+# 157 "data/scripts/bug_contest.pory"
 	.string "SPEED$"

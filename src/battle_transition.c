@@ -393,6 +393,8 @@ static const s16 sMugshotsOpponentRotationScales[MUGSHOTS_COUNT][2] =
     [MUGSHOT_BLAINE]  = {0x200, 0x200},
 };
 
+// How far off screen each picture waits. At 0, anything drawn right of its column 47 (top 32 rows) already shows before it
+// slides in. Steps of 12, the slide's speed, keep the place where it stops
 static const s16 sMugshotsOpponentCoords[MUGSHOTS_COUNT][2] =
 {
     [MUGSHOT_LORELEI] = {  -8,  0 },
@@ -401,12 +403,12 @@ static const s16 sMugshotsOpponentCoords[MUGSHOTS_COUNT][2] =
     [MUGSHOT_LANCE]   = { -32,  0 },
     [MUGSHOT_BLUE]    = {   0,  0 },
     [MUGSHOT_BROCK]   = {   0,  0 },
-    [MUGSHOT_MISTY]   = {   0,  0 },
-    [MUGSHOT_LT_SURGE] = {   0,  0 },
-    [MUGSHOT_ERIKA]   = {   0,  0 },
-    [MUGSHOT_KOGA]    = {   0,  0 },
-    [MUGSHOT_SABRINA] = {   0,  0 },
-    [MUGSHOT_BLAINE]  = {   0,  0 },
+    [MUGSHOT_MISTY]   = { -12,  0 },
+    [MUGSHOT_LT_SURGE] = { -12,  0 },
+    [MUGSHOT_ERIKA]   = { -12,  0 },
+    [MUGSHOT_KOGA]    = { -36,  0 },
+    [MUGSHOT_SABRINA] = { -12,  0 },
+    [MUGSHOT_BLAINE]  = { -12,  0 },
 };
 
 static const TransitionSpriteCallback sMugshotTrainerPicFuncs[] =
@@ -2208,7 +2210,7 @@ static void Mugshots_CreateTrainerPics(struct Task *task)
                                                   sMugshotsOpponentCoords[mugshotId][1] + 42,
                                                   0, gDecompressionBuffer);
     task->tPlayerSpriteId = CreateTrainerSprite(PlayerGenderToFrontTrainerPicId(gSaveBlock2Ptr->playerGender, TRUE),
-                                                DISPLAY_WIDTH + 32,
+                                                DISPLAY_WIDTH + 32 + 12, // 12 more than the original: 2 pixels showed
                                                 106,
                                                 0, gDecompressionBuffer);
     gReservedSpritePaletteCount = 12;

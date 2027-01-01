@@ -62,6 +62,8 @@ bool8 BoxMonCanUseFieldMove(struct BoxPokemon *boxMon, u16 move);
 u8 GetPartyMonForFieldMove(u16 move);
 void ItemUseCB_TMHM(u8 taskId, TaskFunc func);
 void ItemUseCB_RareCandy(u8 taskId, TaskFunc func);
+void ItemUseCB_BottleCap(u8 taskId, TaskFunc func);
+void ItemUseCB_GoldCap(u8 taskId, TaskFunc func);
 void ItemUseCB_SacredAsh(u8 taskId, TaskFunc func);
 void ItemUseCB_EvolutionStone(u8 taskId, TaskFunc func);
 u8 GetItemEffectType(u16 item);

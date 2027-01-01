@@ -1,4 +1,5 @@
 #include "global.h"
+#include "battle_setup.h"
 #include "gflib.h"
 #include "battle.h"
 #include "data.h"
@@ -1763,7 +1764,11 @@ static const u16 *LoadEvent_DefeatedGymLeader(const u16 *eventData)
     QuestLog_GetSpeciesName(eventData[0], 0, 2);
     QuestLog_GetSpeciesName(eventData[1], 0, 3);
     DynamicPlaceholderTextUtil_SetPlaceholderPtr(4, sDefeatedOpponentFlavorTexts[r6[1]]);
-    DynamicPlaceholderTextUtil_ExpandPlaceholders(gStringVar4, gText_QuestLog_TookOnGymLeadersMonWithMonAndWon);
+    // After the Champion the leaders battle away from their GYMS: "In CELADON PARK, took on ERIKA's..." (owner)
+    if (GetGymChallengeLeader(eventData[2]) >= 0)
+        DynamicPlaceholderTextUtil_ExpandPlaceholders(gStringVar4, gText_QuestLog_TookOnTrainersMonWithMonAndWon);
+    else
+        DynamicPlaceholderTextUtil_ExpandPlaceholders(gStringVar4, gText_QuestLog_TookOnGymLeadersMonWithMonAndWon);
     return eventData + 4;
 }
 

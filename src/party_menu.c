@@ -1,4 +1,6 @@
 #include "global.h"
+#include "event_scripts.h"
+#include "bug_contest.h"
 #include "gflib.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -250,6 +252,9 @@ static void DisplayCancelChooseMonYesNo(u8 taskId);
 static void Task_CancelChooseMonYesNo(u8 taskId);
 static void Task_HandleCancelChooseMonYesNoInput(u8 taskId);
 static void PartyMenuDisplayYesNoMenu(void);
+static void Task_GoldCapYesNo(u8 taskId);
+static void Task_HandleGoldCapYesNoInput(u8 taskId);
+static void ItemUseCB_GoldCapStep(u8 taskId, TaskFunc func);
 static void Task_ReturnToChooseMonAfterText(u8 taskId);
 static void UpdateCurrentPartySelection(s8 *slotPtr, s8 movementDir);
 static void UpdatePartySelectionSingleLayout(s8 *slotPtr, s8 movementDir);
@@ -5234,6 +5239,98 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc func)
         Task_DoUseItemAnim(taskId);
         gItemUseCB = ItemUseCB_RareCandyStep;
     }
+}
+
+// ---- BOTTLE CAP and GOLD CAP (the GOLD CAP asks here, as in "RARE CANDY"; no trip to the field in between) ----
+
+static const u8 sText_IVsAllPerfect[] = _("{STR_VAR_1}'s IVs are all perfect!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_RaiseAllIVs[] = _("Raise all of {STR_VAR_1}'s\nIVs to 31?");
+static const u8 sText_HiddenPowerDark[] = _("Its HIDDEN POWER will be DARK-type.\nRaise all of its IVs to 31?");
+static const u8 sText_AllIVsRaised[] = _("All of {STR_VAR_1}'s IVs are now 31!{PAUSE_UNTIL_PRESS}");
+
+// TRUE, with the message, if the POKeMON chosen has nothing left to raise
+static bool8 TryShowPerfectIVs(u8 taskId, TaskFunc func)
+{
+    PlaySE(SE_SELECT);
+    gSpecialVar_0x8004 = gPartyMenu.slotId;
+    if (BottleCap_CheckMon() != 1)
+        return FALSE;
+    gPartyMenuUseExitCallback = FALSE;
+    StringExpandPlaceholders(gStringVar4, sText_IVsAllPerfect);
+    DisplayPartyMenuMessage(gStringVar4, TRUE);
+    ScheduleBgCopyTilemapToVram(2);
+    gTasks[taskId].func = func;
+    return TRUE;
+}
+
+static void FieldCB_BottleCapChooseStat(void)
+{
+    ScriptContext_SetupScript(EventScript_BottleCap);
+}
+
+void ItemUseCB_BottleCap(u8 taskId, TaskFunc func)
+{
+    if (TryShowPerfectIVs(taskId, func))
+        return;
+    gFieldCallback2 = FieldCallback_PrepareFadeInFromMenu;
+    gPostMenuFieldCallback = FieldCB_BottleCapChooseStat;
+    sPartyMenuInternal->exitCallback = CB2_ReturnToField;
+    Task_ClosePartyMenu(taskId);
+}
+
+void ItemUseCB_GoldCap(u8 taskId, TaskFunc func)
+{
+    if (TryShowPerfectIVs(taskId, func))
+        return;
+    StringExpandPlaceholders(gStringVar4, GoldCap_MonKnowsHiddenPower() ? sText_HiddenPowerDark : sText_RaiseAllIVs);
+    DisplayPartyMenuMessage(gStringVar4, TRUE);
+    ScheduleBgCopyTilemapToVram(2);
+    gTasks[taskId].func = Task_GoldCapYesNo;
+}
+
+static void Task_GoldCapYesNo(u8 taskId)
+{
+    if (IsPartyMenuTextPrinterActive() != TRUE)
+    {
+        PartyMenuDisplayYesNoMenu();
+        gTasks[taskId].func = Task_HandleGoldCapYesNoInput;
+    }
+}
+
+static void Task_HandleGoldCapYesNoInput(u8 taskId)
+{
+    switch (Menu_ProcessInputNoWrapClearOnChoose())
+    {
+    case 0:
+        Task_DoUseItemAnim(taskId);
+        gItemUseCB = ItemUseCB_GoldCapStep;
+        break;
+    case MENU_B_PRESSED:
+        PlaySE(SE_SELECT);
+        // fallthrough
+    case 1:
+        ClearStdWindowAndFrameToTransparent(6, FALSE);
+        ClearWindowTilemap(6);
+        ReturnToUseOnWhichMon(taskId);
+        break;
+    }
+}
+
+static void ItemUseCB_GoldCapStep(u8 taskId, TaskFunc func)
+{
+    struct Pokemon *mon = &gPlayerParty[gPartyMenu.slotId];
+
+    gPartyMenuUseExitCallback = TRUE;
+    gSpecialVar_0x8004 = gPartyMenu.slotId;
+    GoldCap_RaiseAllIVs();
+    ItemUse_SetQuestLogEvent(QL_EVENT_USED_ITEM, mon, gSpecialVar_ItemId, 0xFFFF);
+    PlayFanfareByFanfareNum(FANFARE_LEVEL_UP);
+    UpdateMonDisplayInfoAfterRareCandy(gPartyMenu.slotId, mon);
+    GetMonNickname(mon, gStringVar1);
+    StringExpandPlaceholders(gStringVar4, sText_AllIVsRaised);
+    DisplayPartyMenuMessage(gStringVar4, TRUE);
+    ScheduleBgCopyTilemapToVram(2);
+    gTasks[taskId].func = func;
 }
 
 static void ItemUseCB_RareCandyStep(u8 taskId, TaskFunc func)

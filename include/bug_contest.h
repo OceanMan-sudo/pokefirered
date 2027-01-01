@@ -11,4 +11,9 @@ void BugContest_Update(void);
 void BugContest_ResetHud(void);
 void BugContest_RetirePrompt(void);
 
+// BOTTLE CAP and GOLD CAP, for the party slot in VAR_0x8004
+u16 BottleCap_CheckMon(void);
+void GoldCap_RaiseAllIVs(void);
+u16 GoldCap_MonKnowsHiddenPower(void);
+
 #endif // GUARD_BUG_CONTEST_H

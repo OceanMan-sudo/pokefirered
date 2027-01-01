@@ -2,7 +2,7 @@
 #define GUARD_PAVILION_CHALLENGE_H
 
 void PavilionChallenge_TryPlaceLeader(void);
-bool32 PavilionChallenge_TryStartScene(void);
+bool16 PavilionChallenge_IsPlacePictureUp(void);
 bool32 IsPavilionChallengeTrainer(u16 trainerId);
 bool32 IsPavilionChallengeBattle(void);
 

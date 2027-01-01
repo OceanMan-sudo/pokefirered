@@ -74,8 +74,6 @@ static void Task_UseFameCheckerFromField(u8 taskId);
 static void UseDexNavFromBag(void);
 static void Task_UseDexNavFromField(u8 taskId);
 static void ItemUseOnFieldCB_PortablePc(u8 taskId);
-static void ItemUseOnFieldCB_BottleCap(u8 taskId);
-static void ItemUseOnFieldCB_GoldCap(u8 taskId);
 static void Task_BattleUse_StatBooster_DelayAndPrint(u8 taskId);
 static void Task_BattleUse_StatBooster_WaitButton_ReturnToBattle(u8 taskId);
 
@@ -835,30 +833,18 @@ static void ItemUseOnFieldCB_PortablePc(u8 taskId)
     DestroyTask(taskId);
 }
 
-// BOTTLE CAP: a script asks for the POKeMON and the stat (EventScript_BottleCap, data/scripts/bug_contest.pory)
+// BOTTLE CAP: the POKeMON is chosen in the party menu, the stat by a script (EventScript_BottleCap, data/scripts/bug_contest.pory)
 void FieldUseFunc_BottleCap(u8 taskId)
 {
-    sItemUseOnFieldCB = ItemUseOnFieldCB_BottleCap;
-    SetUpItemUseOnFieldCallback(taskId);
+    gItemUseCB = ItemUseCB_BottleCap;
+    DoSetUpItemUseCallback(taskId);
 }
 
-static void ItemUseOnFieldCB_BottleCap(u8 taskId)
-{
-    ScriptContext_SetupScript(EventScript_BottleCap);
-    DestroyTask(taskId);
-}
-
-// GOLD CAP: the same for all six stats at once (EventScript_GoldCap)
+// GOLD CAP: all in the party menu
 void FieldUseFunc_GoldCap(u8 taskId)
 {
-    sItemUseOnFieldCB = ItemUseOnFieldCB_GoldCap;
-    SetUpItemUseOnFieldCallback(taskId);
-}
-
-static void ItemUseOnFieldCB_GoldCap(u8 taskId)
-{
-    ScriptContext_SetupScript(EventScript_GoldCap);
-    DestroyTask(taskId);
+    gItemUseCB = ItemUseCB_GoldCap;
+    DoSetUpItemUseCallback(taskId);
 }
 
 void FieldUseFunc_VsSeeker(u8 taskId)

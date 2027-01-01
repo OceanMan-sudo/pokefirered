@@ -1,5 +1,4 @@
 #include "global.h"
-#include "pavilion_challenge.h"
 #include "bug_contest.h"
 #include "day_night.h"
 #include "gflib.h"
@@ -217,10 +216,6 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
 
     FieldClearPlayerInput(&gFieldInputRecord);
     gFieldInputRecord.dpadDirection = input->dpadDirection;
-
-    // Before any trainer nearby can walk up
-    if (PavilionChallenge_TryStartScene())
-        return TRUE;
 
     if (CheckForTrainersWantingBattle() == TRUE)
         return TRUE;

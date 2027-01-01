@@ -159,3 +159,12 @@
 - **Made safer, nothing had gone wrong:** the scene starts before trainers nearby can notice the player, and never in the "Previously on your quest" recap.
 - **Fine:** random buttons during every warp; parties of one, of six mixed levels, with an Egg, fainted or poisoned; used-up held items; a draw (counts as a loss); 49, 50 and 999,999 money; 260 menus in a row; saving, resetting and the recap after a win, a loss, the scene and the shop; night colours; the widest name; the leaders' usual selves back afterwards; music; the door; GOLD CAP on an Egg and cancelled; the shop at full money; over 20 full battles; every leader won and lost again on the fixed build. OMASTAR opens with SHELL SMASH and the WHITE HERB undoes the drops.
 - **Only odd, left alone:** the recap says "Took on CELADON PARK GYM LEADER ERIKA" (it names the place of the battle), as for the ordinary rematches.
+
+## The owner's first test (31 December) and what changed
+- **"Wow this is incredible."** With his in-game team he beat ERIKA ("a really dramatic battle") and SABRINA (a sweep with BUTTERFREE) at the first try; LT. SURGE beat him. No red flags on difficulty. The battle music "sounds really good".
+- **Camera** centred between the two in the meeting, before and after the battle (owner).
+- **GOLD CAP** and BOTTLE CAP go straight from the Bag to the party, without showing the field first (owner).
+- **Splash:** six of the seven leaders' pictures stuck out at the left edge before sliding in (KOGA 28 pixels, MISTY and BLAINE 12, SABRINA 8, LT. SURGE 6, ERIKA 2), and the player's 2 at the right: now all wait off screen (`sMugshotsOpponentCoords`). The same in the ordinary rematches.
+- **Recap:** "In CELADON PARK, took on ERIKA's..." instead of "CELADON PARK GYM LEADER ERIKA" (owner), for the ordinary rematches too.
+- **Found on the way:** the leader now waits until the place's name or picture is gone; a text box shown with it sat too low or was wiped.
+- All checked in an emulator; to look at by the owner.

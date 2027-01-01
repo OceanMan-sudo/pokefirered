@@ -10,7 +10,30 @@ script PavilionChallenge_EventScript_Scene {
     copyvar(VAR_TEMP_1, VAR_PAVILION_CHALLENGE)
     setvar(VAR_PAVILION_CHALLENGE, 30)
     setvar(VAR_LAST_TALKED, LOCALID_PAVILION_LEADER)
-    delay(40)
+    # Still black: the camera moves to the middle between the two (owner) and stays there until the warp back
+    special(SpawnCameraObject)
+    switch (var(VAR_TEMP_1)) {
+        case 1:
+            applymovement(OBJ_EVENT_ID_CAMERA, PavilionChallenge_Movement_CameraRight3)
+        case 2:
+        case 5:
+        case 7:
+            applymovement(OBJ_EVENT_ID_CAMERA, PavilionChallenge_Movement_CameraRight2)
+        case 3:
+        case 4:
+            applymovement(OBJ_EVENT_ID_CAMERA, PavilionChallenge_Movement_CameraRight1)
+        case 6:
+            applymovement(OBJ_EVENT_ID_CAMERA, PavilionChallenge_Movement_CameraUp1)
+    }
+    waitmovement(OBJ_EVENT_ID_CAMERA)
+    delay(10)
+    special(PavilionChallenge_EndBlackScreen)
+    specialvar(VAR_RESULT, PavilionChallenge_IsPlacePictureUp)
+    if (var(VAR_RESULT) == FALSE) {
+        fadescreen(FADE_FROM_BLACK)
+    }
+    call(PavilionChallenge_EventScript_WaitForPlaceName)
+    delay(20)
     switch (var(VAR_TEMP_1)) {
         case 1:
             goto(PavilionChallenge_EventScript_Brock)
@@ -28,6 +51,15 @@ script PavilionChallenge_EventScript_Scene {
             goto(PavilionChallenge_EventScript_Blaine)
     }
     goto(PavilionChallenge_EventScript_Leave)
+}
+
+script PavilionChallenge_EventScript_WaitForPlaceName {
+    delay(1)
+    specialvar(VAR_RESULT, PavilionChallenge_IsPlaceNameUp)
+    if (var(VAR_RESULT) == TRUE) {
+        goto(PavilionChallenge_EventScript_WaitForPlaceName)
+    }
+    return
 }
 
 script PavilionChallenge_EventScript_StepUp {
@@ -56,6 +88,11 @@ script PavilionChallenge_EventScript_StepUpVertical {
     special(PavilionChallenge_SetUpParty)
     return
 }
+
+movement PavilionChallenge_Movement_CameraRight3 { walk_faster_right * 3 }
+movement PavilionChallenge_Movement_CameraRight2 { walk_faster_right * 2 }
+movement PavilionChallenge_Movement_CameraRight1 { walk_faster_right }
+movement PavilionChallenge_Movement_CameraUp1 { walk_faster_up }
 
 movement PavilionChallenge_Movement_StepRight { walk_right }
 movement PavilionChallenge_Movement_StepLeft { walk_left }
