@@ -79,11 +79,11 @@
 #define TRAINER_VISITOR_MAY_2                     74 // BATTLE PAVILION visitor, when BIRCH gave you TORCHIC, 31 December 2026 (was the unused TRAINER_RS_HIKER)
 #define TRAINER_VISITOR_MAY_3                     75 // BATTLE PAVILION visitor, when BIRCH gave you MUDKIP, 31 December 2026 (was the unused TRAINER_RS_YOUNG_COUPLE)
 #define TRAINER_OLD_COUPLE                        76
-#define TRAINER_RS_SIS_AND_BRO                    77
+#define TRAINER_VISITOR_BUGSY                     77 // BATTLE PAVILION visitor, 1 January 2027 (was the unused TRAINER_RS_SIS_AND_BRO)
 #define TRAINER_LEADER_BUGSY                      78 // Pewter City, 1 January 2027 (was the unused TRAINER_AQUA_ADMIN_MATT)
 #define TRAINER_ELITE_FOUR_KAREN                  79 // Celadon Condominiums roof at night, 1 January 2027 (was the unused TRAINER_AQUA_ADMIN_SHELLY)
-#define TRAINER_MAGMA_ADMIN_TABITHA               80
-#define TRAINER_MAGMA_ADMIN_COURTNEY              81
+#define TRAINER_VISITOR_PHOEBE                    80 // BATTLE PAVILION visitor, 1 January 2027 (was the unused TRAINER_MAGMA_ADMIN_TABITHA)
+#define TRAINER_VISITOR_KAREN                     81 // BATTLE PAVILION visitor, 1 January 2027 (was the unused TRAINER_MAGMA_ADMIN_COURTNEY)
 #define TRAINER_LEADER_WATTSON                    82
 #define TRAINER_SCHOOL_KID_SHELLY             83
 #define TRAINER_KINDLER_KEVIN                        84

@@ -6233,7 +6233,11 @@ static u16 GetBattleBGM(void)
         {
         case 0: // JANINE
         case 1: // CLAIR
+        case 6: // BUGSY
+        case 8: // KAREN
             return MUS_HG_VS_GYM_LEADER_JOHTO;
+        case 7: // PHOEBE
+            return MUS_RSE_VS_ELITE_FOUR;
         case 4: // BRENDAN
         case 5: // MAY
             return MUS_RSE_VS_RIVAL;

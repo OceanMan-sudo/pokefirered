@@ -381,6 +381,9 @@ static const u8 sMugshotsTrainerPicIDsTable[MUGSHOTS_COUNT] =
     [MUGSHOT_STEVEN] = TRAINER_PIC_CHAMPION_STEVEN,
     [MUGSHOT_BRENDAN] = TRAINER_PIC_BRENDAN_EMERALD,
     [MUGSHOT_MAY] = TRAINER_PIC_RS_MAY_1,
+    [MUGSHOT_BUGSY] = TRAINER_PIC_BUGSY,
+    [MUGSHOT_PHOEBE] = TRAINER_PIC_ELITE_FOUR_PHOEBE,
+    [MUGSHOT_KAREN] = TRAINER_PIC_KAREN,
 };
 
 static const s16 sMugshotsOpponentRotationScales[MUGSHOTS_COUNT][2] =
@@ -403,6 +406,9 @@ static const s16 sMugshotsOpponentRotationScales[MUGSHOTS_COUNT][2] =
     [MUGSHOT_STEVEN] = {0x200, 0x200},
     [MUGSHOT_BRENDAN] = {0x200, 0x200},
     [MUGSHOT_MAY] = {0x200, 0x200},
+    [MUGSHOT_BUGSY] = {0x200, 0x200},
+    [MUGSHOT_PHOEBE] = {0x200, 0x200},
+    [MUGSHOT_KAREN] = {0x200, 0x200},
 };
 
 // How far off screen each picture waits. At 0, anything drawn right of its column 47 (top 32 rows) already shows before it
@@ -427,6 +433,9 @@ static const s16 sMugshotsOpponentCoords[MUGSHOTS_COUNT][2] =
     [MUGSHOT_STEVEN] = { -12,  0 },
     [MUGSHOT_BRENDAN] = { -12,  0 },
     [MUGSHOT_MAY] = {   0,  0 },
+    [MUGSHOT_BUGSY] = { -24,  0 },
+    [MUGSHOT_PHOEBE] = {   0,  0 },
+    [MUGSHOT_KAREN] = {   0,  0 },
 };
 
 static const TransitionSpriteCallback sMugshotTrainerPicFuncs[] =
@@ -638,6 +647,9 @@ static const u16 sMugshotPal_Brawly[] = INCBIN_U16("graphics/battle_transitions/
 static const u16 sMugshotPal_Steven[] = INCBIN_U16("graphics/battle_transitions/steven_bg.gbapal");
 static const u16 sMugshotPal_Brendan[] = INCBIN_U16("graphics/battle_transitions/brendan_bg.gbapal");
 static const u16 sMugshotPal_May[] = INCBIN_U16("graphics/battle_transitions/may_bg.gbapal");
+static const u16 sMugshotPal_Bugsy[] = INCBIN_U16("graphics/battle_transitions/bugsy_bg.gbapal");
+static const u16 sMugshotPal_Phoebe[] = INCBIN_U16("graphics/battle_transitions/phoebe_bg.gbapal");
+static const u16 sMugshotPal_Karen[] = INCBIN_U16("graphics/battle_transitions/karen_bg.gbapal");
 static const u16 sMugshotPal_Red[] = INCBIN_U16("graphics/battle_transitions/red_bg.gbapal");
 static const u16 sMugshotPal_Green[] = INCBIN_U16("graphics/battle_transitions/green_bg.gbapal");
 
@@ -661,6 +673,9 @@ static const u16 *const sOpponentMugshotsPals[MUGSHOTS_COUNT] =
     [MUGSHOT_STEVEN] = sMugshotPal_Steven,
     [MUGSHOT_BRENDAN] = sMugshotPal_Brendan,
     [MUGSHOT_MAY] = sMugshotPal_May,
+    [MUGSHOT_BUGSY] = sMugshotPal_Bugsy,
+    [MUGSHOT_PHOEBE] = sMugshotPal_Phoebe,
+    [MUGSHOT_KAREN] = sMugshotPal_Karen,
 };
 
 static const u16 *const sPlayerMugshotsPals[GENDER_COUNT] =

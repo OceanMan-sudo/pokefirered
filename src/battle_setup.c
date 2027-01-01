@@ -722,6 +722,12 @@ s32 GetPavilionVisitor(u16 trainerId)
     case TRAINER_VISITOR_MAY_2:
     case TRAINER_VISITOR_MAY_3:
         return 5;
+    case TRAINER_VISITOR_BUGSY:
+        return 6;
+    case TRAINER_VISITOR_PHOEBE:
+        return 7;
+    case TRAINER_VISITOR_KAREN:
+        return 8;
     }
     return -1;
 }

@@ -17,6 +17,9 @@ const ROSE_COURT_BRAWLY = 9
 const ROSE_COURT_STEVEN = 10
 const ROSE_COURT_BRENDAN = 11
 const ROSE_COURT_MAY = 12
+const ROSE_COURT_BUGSY = 13
+const ROSE_COURT_PHOEBE = 14
+const ROSE_COURT_KAREN = 15
 const ROSE_COURT_HANG_UP = 100
 const PHONE_LEADERS = 0
 const PHONE_CHALLENGE = 1
@@ -483,6 +486,12 @@ script RoseCourt_EventScript_PhoneCall {
             goto(RoseCourt_EventScript_Brendan)
         case ROSE_COURT_MAY:
             goto(RoseCourt_EventScript_May)
+        case ROSE_COURT_BUGSY:
+            goto(RoseCourt_EventScript_Bugsy)
+        case ROSE_COURT_PHOEBE:
+            goto(RoseCourt_EventScript_Phoebe)
+        case ROSE_COURT_KAREN:
+            goto(RoseCourt_EventScript_Karen)
     }
     goto(RoseCourt_EventScript_PhoneExit)
 }
@@ -517,6 +526,9 @@ raw `
 .set ROSE_COURT_STEVEN, 10
 .set ROSE_COURT_BRENDAN, 11
 .set ROSE_COURT_MAY, 12
+.set ROSE_COURT_BUGSY, 13
+.set ROSE_COURT_PHOEBE, 14
+.set ROSE_COURT_KAREN, 15
 .set ROSE_COURT_HANG_UP, 100
 
 RoseCourt_EventScript_PhoneMenuList::
@@ -536,6 +548,9 @@ RoseCourt_EventScript_TryPushVisitors::
 	goto_if_defeated TRAINER_CHAMPION_STEVEN, RoseCourt_EventScript_PushVisitors
 	goto_if_ge VAR_BRENDAN_SCENE, 2, RoseCourt_EventScript_PushVisitors
 	goto_if_ge VAR_MAY_SCENE, 2, RoseCourt_EventScript_PushVisitors
+	goto_if_defeated TRAINER_LEADER_BUGSY, RoseCourt_EventScript_PushVisitors
+	goto_if_defeated TRAINER_ELITE_FOUR_PHOEBE, RoseCourt_EventScript_PushVisitors
+	goto_if_defeated TRAINER_ELITE_FOUR_KAREN, RoseCourt_EventScript_PushVisitors
 RoseCourt_EventScript_NoVisitors::
 	return
 
@@ -550,6 +565,9 @@ RoseCourt_EventScript_VisitorNumbers::
 	call_if_defeated TRAINER_CHAMPION_STEVEN, RoseCourt_EventScript_PushSteven
 	call_if_ge VAR_BRENDAN_SCENE, 2, RoseCourt_EventScript_PushBrendan
 	call_if_ge VAR_MAY_SCENE, 2, RoseCourt_EventScript_PushMay
+	call_if_defeated TRAINER_LEADER_BUGSY, RoseCourt_EventScript_PushBugsy
+	call_if_defeated TRAINER_ELITE_FOUR_PHOEBE, RoseCourt_EventScript_PushPhoebe
+	call_if_defeated TRAINER_ELITE_FOUR_KAREN, RoseCourt_EventScript_PushKaren
 	dynmultipush RoseCourt_Text_PhoneBack, ROSE_COURT_HANG_UP
 	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	return
@@ -576,6 +594,18 @@ RoseCourt_EventScript_PushBrendan::
 
 RoseCourt_EventScript_PushMay::
 	dynmultipush RoseCourt_Text_PhoneMay, ROSE_COURT_MAY
+	return
+
+RoseCourt_EventScript_PushBugsy::
+	dynmultipush RoseCourt_Text_PhoneBugsy, ROSE_COURT_BUGSY
+	return
+
+RoseCourt_EventScript_PushPhoebe::
+	dynmultipush RoseCourt_Text_PhonePhoebe, ROSE_COURT_PHOEBE
+	return
+
+RoseCourt_EventScript_PushKaren::
+	dynmultipush RoseCourt_Text_PhoneKaren, ROSE_COURT_KAREN
 	return
 
 RoseCourt_EventScript_TryPushChallenge::
@@ -828,6 +858,9 @@ text RoseCourt_Text_PhoneBrawly { "BRAWLY" }
 text RoseCourt_Text_PhoneSteven { "STEVEN" }
 text RoseCourt_Text_PhoneBrendan { "BRENDAN" }
 text RoseCourt_Text_PhoneMay { "MAY" }
+text RoseCourt_Text_PhoneBugsy { "BUGSY" }
+text RoseCourt_Text_PhonePhoebe { "PHOEBE" }
+text RoseCourt_Text_PhoneKaren { "KAREN" }
 
 # ---------- JANINE ----------
 
@@ -966,6 +999,69 @@ script RoseCourt_EventScript_May {
 
 text RoseCourt_Text_MayDefeat {
     format("No way! I was so close!", 200)
+}
+
+# ---------- BUGSY ----------
+
+script RoseCourt_EventScript_Bugsy {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hi, {PLAYER}! I'm just finishing up some fieldwork!\pA battle? Of course! I'll be right over!", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BUGSY)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("You know, when I first started catching BUG POKéMON, everyone told me how quickly they evolved.\pWhat nobody told me was how much there was to learn about them afterward!\pLet me show you the results of my research!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_BUGSY, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_BugsyDefeat)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("I've filled three notebooks since I arrived in KANTO!\pAt this rate, I'll have to make another trip to the DEPT. STORE before heading home!", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_BugsyDefeat {
+    format("There's so much I still don't know!", 200)
+}
+
+# ---------- PHOEBE ----------
+
+script RoseCourt_EventScript_Phoebe {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Oh, {PLAYER}! How funny!\pWe were just talking about you! We'll be right there!", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PHOEBE)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Have you ever wondered what your POKéMON are thinking during a battle?\pMine are usually very well behaved, but today they're being awfully mischievous!\pHehehe! I hope you don't scare easily!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_PHOEBE, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_PhoebeDefeat)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Did you hear all that cheering during our battle?\p…You didn't?\pHehehe! Never mind!", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_PhoebeDefeat {
+    format("Oh! You got us again!", 200)
+}
+
+# ---------- KAREN ----------
+
+script RoseCourt_EventScript_Karen {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Well, hello, {PLAYER}.\pI was beginning to wonder when you'd ask for another battle. I'll be there shortly.", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_KAREN)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("I've always found it amusing when TRAINERS ask me which POKéMON they ought to raise.\pHow should I know? They're the ones who'll be traveling together!\pFufufu… Now, let's see how your little companions have grown!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_KAREN, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_KarenDefeat)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("There's a certain satisfaction in losing to a TRAINER like you.\p…Though I suspect I'd find winning considerably more satisfying.\pFufufu! Until next time, {PLAYER}.", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_KarenDefeat {
+    format("Magnificent. Absolutely magnificent.", 200)
 }
 
 # ---------- Shared by every leader and visitor ----------

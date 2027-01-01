@@ -80,9 +80,36 @@
 - Songs: PHOEBE has Emerald's Elite Four battle song (new, `MUS_RSE_VS_ELITE_FOUR`). BUGSY and KAREN both have HGSS's JOHTO gym leader song: the JOHTO games play that one for the Elite Four too, there is no separate song.
 - Checked in an emulator: who is there by day, evening, night and sunrise, before and after the Champion; each refused, battled and beaten; every line; teams, items, moves, abilities and IVs read back; songs. Not checked: how hard they are, and how PHOEBE's song sounds (owner).
 - The item ball the owner put on the Celadon roof at (3, 17) is a FAIRY FEATHER (owner; flag 0x225).
-- **Still needed for the BATTLE PAVILION (asked 1 January):** for each of the three a phone line, an arriving line, a defeat line and a line after the battle, and a team of six with levels (first battles: BUGSY 59-61, PHOEBE 60-62, KAREN 61-63). Claude suggested BUGSY 61-64, PHOEBE and KAREN 64-67, and banners green, purple and dark blue.
+- Their BATTLE PAVILION teams and lines came the same day: [below](#phoebe-bugsy-and-karen-at-the-battle-pavilion-built-1-january-2027-waiting-for-the-owners-test).
 
 ## Stolen items at the BATTLE PAVILION (owner, built 1 January 2027, waiting for his test)
 - The owner noticed THIEF could farm the leaders' and visitors' items by calling them again and again. Now an item taken there with THIEF, COVET or TRICK is only borrowed: it works for the rest of the battle, and when the battle ends (won or lost, before PICKUP) each POKeMON involved holds again what it held before. An item given away with TRICK comes back. Items used up without a swap stay used up, as before.
 - Only phone battles in the PAVILION. The special challenges already gave everything back. Everywhere else nothing changed (checked with BUGSY in Pewter), so the first battles with the three, VS SEEKER rematches and the League still let you keep a stolen item.
 - Code: `RememberItemBeforeSwap` and `UndoPavilionItemSwaps` (end of `src/battle_util.c`), state in `gBattleStruct`'s padding.
+
+## PHOEBE, BUGSY and KAREN at the BATTLE PAVILION (built 1 January 2027, waiting for the owner's test)
+- The owner's teams (below) and lines (in `data/maps/CeladonPark_RoseCottage/scripts.pory`), word for word. Every POKeMON, item, ability and move was checked: nothing off. DAZZLING GLEAM is called DAZZLE GLEAM in the game.
+- On the phone after MAY, each once beaten in their own place, and like all VISITORS only after the scene for all seven numbers. Nine visitors now.
+- Claude's choices: banners green (BUGSY), purple (PHOEBE) and dark blue (KAREN); the songs of their first battles. Payouts: BUGSY 6,400, PHOEBE and KAREN 6,700.
+- Checked in an emulator: the phone list with one and with all nine, each called, battled, beaten and walking out; teams read back; songs, splash and every line. Not checked: how hard they are.
+
+| Visitor | POKeMON | Level | Item | Ability | Moves |
+|---|---|---|---|---|---|
+| BUGSY | Forretress | 62 | Rocky Helmet | Sturdy | Spikes, Iron Head, Earthquake, Explosion |
+| BUGSY | Butterfree | 61 | Focus Sash | Compound Eyes | Sleep Powder, Quiver Dance, Bug Buzz, Air Slash |
+| BUGSY | Beedrill | 61 | Choice Band | Adaptability | X Scissor, Poison Jab, Brick Break, Aerial Ace |
+| BUGSY | Pinsir | 62 | Assault Vest | Hyper Cutter | X Scissor, Earthquake, Rock Slide, Close Combat |
+| BUGSY | Heracross | 63 | Choice Scarf | Moxie | Megahorn, Close Combat, Rock Slide, Earthquake |
+| BUGSY | Scyther | 64 | Eviolite | Technician | Swords Dance, Wing Attack, Quick Attack, X Scissor |
+| PHOEBE | Sableye | 65 | Bright Powder | Keen Eye | Fake Out, Will O Wisp, Shadow Claw, Recover |
+| PHOEBE | Banette | 64 | Spell Tag | Insomnia | Shadow Claw, Shadow Sneak, Thunder Wave, Destiny Bond |
+| PHOEBE | Misdreavus | 64 | Sitrus Berry | Levitate | Calm Mind, Shadow Ball, Dazzling Gleam, Power Gem |
+| PHOEBE | Shedinja | 65 | Focus Sash | Wonder Guard | Shadow Claw, X Scissor, Will O Wisp, Confuse Ray |
+| PHOEBE | Marowak | 66 | Thick Club | Rock Head | Bonemerang, Shadow Punch, Double Edge, Fire Punch |
+| PHOEBE | Dusclops | 67 | Leftovers | Pressure | Will O Wisp, Pain Split, Seismic Toss, Shadow Punch |
+| KAREN | Murkrow | 65 | Focus Sash | Super Luck | Tailwind, Night Slash, Brave Bird, Thunder Wave |
+| KAREN | Vileplume | 64 | Sitrus Berry | Effect Spore | Sleep Powder, Giga Drain, Sludge Bomb, Moonlight |
+| KAREN | Sneasel | 64 | Never Melt Ice | Inner Focus | Fake Out, Icicle Crash, Night Slash, Ice Shard |
+| KAREN | Absol | 65 | Scope Lens | Super Luck | Swords Dance, Night Slash, Superpower, Rock Slide |
+| KAREN | Umbreon | 66 | Leftovers | Synchronize | Toxic, Wish, Protect, Dark Pulse |
+| KAREN | Houndoom | 67 | Life Orb | Flash Fire | Nasty Plot, Flamethrower, Dark Pulse, Sludge Bomb |
