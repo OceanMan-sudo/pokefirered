@@ -47,3 +47,4 @@
 - KAREN, PHOEBE, BUGSY and maybe one more man.
 - Art: PHOEBE is ready (battle picture and walking sprite). KAREN and BUGSY have neither in the game.
 - Claude's suggestions (not decided): NORMAN as the man (battle picture in the files but not registered, overworld sprite in Emerald; no NORMAL-type visitor yet; BRENDAN's father); first battles before the PAVILION: BUGSY at the bug-catching contest, PHOEBE at Five Island's memorial, KAREN somewhere only at night, NORMAN near BIRCH's lab on Four Island.
+- The owner finds NORMAN "kinda boring" and asked for other men, and for women (1 January). Claude's list, nothing decided: EUSINE (favourite; SUICUNE's CRYSTALMERE), FALKNER, GIOVANNI, PRYCE, WALLY; CYNTHIA (walking sprite already in the game), WHITNEY, WINONA, GLACIA.
