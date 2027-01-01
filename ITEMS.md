@@ -19,7 +19,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | WIDE LENS | Route 5 Local Card Shop (given or found (script)) |
 | ROCKY HELMET | Celadon Park Rose Cottage (shop); Route 18 East Entrance 1F (given or found (script)) |
 | ASSAULT VEST | Celadon Park Rose Cottage (shop); Route 15 West Entrance 2F (given or found (script)) |
-| FAIRY FEATHER | Celadon City Game Corner Prize Room (Game Corner prize) |
+| FAIRY FEATHER | Celadon City Condominiums Roof (item ball); Celadon City Game Corner Prize Room (Game Corner prize) |
 | FLAME ORB | Cinnabar Island Battle House (given or found (script)) |
 | TOXIC ORB | Safari Zone West (item ball) |
 | EVIOLITE | Five Island Lost Cave Room 15 (given or found (script)) |

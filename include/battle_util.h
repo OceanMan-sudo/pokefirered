@@ -102,4 +102,7 @@ bool8 IsBossExhausted(void);
 bool8 IsRayquazaBoss(void);
 bool8 IsSuicuneBoss(void);
 
+void RememberItemBeforeSwap(u8 battler);
+void UndoPavilionItemSwaps(void);
+
 #endif // GUARD_BATTLE_UTIL_H

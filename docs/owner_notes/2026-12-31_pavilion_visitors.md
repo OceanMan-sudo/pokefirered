@@ -79,5 +79,10 @@
 - Claude's choices: all three appear only once the player is Champion (their lines call the player CHAMPION); saying no and talking again repeats the whole first conversation, as with the gym leaders; KAREN is shown as ELITE FOUR KAREN; the gym leader victory song after a win. KAREN follows `IsNightForEvents`, so with DAY AND NIGHT off she is always there.
 - Songs: PHOEBE has Emerald's Elite Four battle song (new, `MUS_RSE_VS_ELITE_FOUR`). BUGSY and KAREN both have HGSS's JOHTO gym leader song: the JOHTO games play that one for the Elite Four too, there is no separate song.
 - Checked in an emulator: who is there by day, evening, night and sunrise, before and after the Champion; each refused, battled and beaten; every line; teams, items, moves, abilities and IVs read back; songs. Not checked: how hard they are, and how PHOEBE's song sounds (owner).
-- **Open:** the owner also put an item ball on the Celadon roof at (3, 17), still without an item or a flag: ask him what is in it.
+- The item ball the owner put on the Celadon roof at (3, 17) is a FAIRY FEATHER (owner; flag 0x225).
 - **Still needed for the BATTLE PAVILION (asked 1 January):** for each of the three a phone line, an arriving line, a defeat line and a line after the battle, and a team of six with levels (first battles: BUGSY 59-61, PHOEBE 60-62, KAREN 61-63). Claude suggested BUGSY 61-64, PHOEBE and KAREN 64-67, and banners green, purple and dark blue.
+
+## Stolen items at the BATTLE PAVILION (owner, built 1 January 2027, waiting for his test)
+- The owner noticed THIEF could farm the leaders' and visitors' items by calling them again and again. Now an item taken there with THIEF, COVET or TRICK is only borrowed: it works for the rest of the battle, and when the battle ends (won or lost, before PICKUP) each POKeMON involved holds again what it held before. An item given away with TRICK comes back. Items used up without a swap stay used up, as before.
+- Only phone battles in the PAVILION. The special challenges already gave everything back. Everywhere else nothing changed (checked with BUGSY in Pewter), so the first battles with the three, VS SEEKER rematches and the League still let you keep a stolen item.
+- Code: `RememberItemBeforeSwap` and `UndoPavilionItemSwaps` (end of `src/battle_util.c`), state in `gBattleStruct`'s padding.

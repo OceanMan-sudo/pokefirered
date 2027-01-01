@@ -493,7 +493,9 @@ struct BattleStruct
     u8 aiSwitchedWhenWalled; // stops a boss doing so two turns running
     u8 bossIntroDone;   // boss battle (FLAG_BOSS_BATTLE): the +2 to every stat has been given
     u8 bossExhausted;   // boss battle: the boss is down to 1 HP and can now be caught
-    u8 padding_1E6[0x18];
+    u16 itemsBeforeSwap[PARTY_SIZE]; // BATTLE PAVILION: what the player's POKeMON held before the first THIEF, COVET or TRICK
+    u8 itemSwappedMons;              // which of them that is (a bit each)
+    u8 padding_1F3[0xB];
 }; // size == 0x200 bytes
 
 extern struct BattleStruct *gBattleStruct;

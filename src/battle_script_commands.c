@@ -2892,6 +2892,7 @@ void SetMoveEffect(bool8 primary, u8 certain)
                     else
                     {
                         u16 *changedItem = &gBattleStruct->changedItems[gBattlerAttacker];
+                        RememberItemBeforeSwap(gBattlerAttacker);
                         gLastUsedItem = *changedItem = gBattleMons[gBattlerTarget].item;
                         gBattleMons[gBattlerTarget].item = ITEM_NONE;
 
@@ -9202,6 +9203,8 @@ static void Cmd_tryswapitems(void)
         {
             u16 oldItemAtk, *newItemAtk;
 
+            RememberItemBeforeSwap(gBattlerAttacker);
+            RememberItemBeforeSwap(gBattlerTarget);
             newItemAtk = &gBattleStruct->changedItems[gBattlerAttacker];
             oldItemAtk = gBattleMons[gBattlerAttacker].item;
             *newItemAtk = gBattleMons[gBattlerTarget].item;

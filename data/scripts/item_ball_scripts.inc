@@ -740,3 +740,7 @@ CeladonPark_EventScript_ItemNetBall::
 CeladonPark_EventScript_ItemMiracleSeed::
 	finditem ITEM_MIRACLE_SEED
 	end
+
+CeladonCity_Condominiums_Roof_EventScript_ItemFairyFeather::
+	finditem ITEM_FAIRY_FEATHER
+	end

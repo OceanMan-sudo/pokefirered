@@ -10,6 +10,7 @@
 #include "field_weather.h"
 #include "event_data.h"
 #include "battle.h"
+#include "battle_setup.h"
 #include "battle_anim.h"
 #include "battle_scripts.h"
 #include "battle_message.h"
@@ -3800,4 +3801,33 @@ bool8 IsWeatherLockedBattle(void)
     species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
     return species == SPECIES_ARTICUNO || species == SPECIES_ZAPDOS || species == SPECIES_MOLTRES
         || species == SPECIES_GROUDON || species == SPECIES_KYOGRE;
+}
+
+// BATTLE PAVILION (owner, 1 January 2027): an item taken from a leader or visitor is only borrowed, or calling them again and
+// again would farm their items. Called just before THIEF, COVET or TRICK moves an item to or from a POKeMON.
+// The special challenges don't need it (the player's own party is put aside there)
+void RememberItemBeforeSwap(u8 battler)
+{
+    u8 mon = gBattlerPartyIndexes[battler];
+
+    if (!(gBattleTypeFlags & BATTLE_TYPE_TRAINER) || !IsPlayerInBattlePavilion() || GetBattlerSide(battler) != B_SIDE_PLAYER)
+        return;
+    if (!(gBattleStruct->itemSwappedMons & gBitTable[mon]))
+    {
+        gBattleStruct->itemSwappedMons |= gBitTable[mon];
+        gBattleStruct->itemsBeforeSwap[mon] = gBattleMons[battler].item;
+    }
+}
+
+// When the battle ends, before PICKUP: those POKeMON hold again what they held before. Items used up without a swap stay used up
+void UndoPavilionItemSwaps(void)
+{
+    s32 i;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (gBattleStruct->itemSwappedMons & gBitTable[i])
+            SetMonData(&gPlayerParty[i], MON_DATA_HELD_ITEM, &gBattleStruct->itemsBeforeSwap[i]);
+    }
+    gBattleStruct->itemSwappedMons = 0;
 }
