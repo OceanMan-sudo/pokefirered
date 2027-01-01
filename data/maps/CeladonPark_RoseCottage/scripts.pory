@@ -31,17 +31,22 @@ const SCENE_WELCOME = 1
 const SCENE_ALL_NUMBERS = 2
 const SCENE_WELCOME_ALL_NUMBERS = 3
 const SCENE_CHALLENGE_OVER = 4
-# VAR_PAVILION_CHALLENGE: 0 none, 1 to 7 on the way to that leader (BROCK to BLAINE), 11 to 17 won, 21 to 27 lost.
+const SCENE_VISITORS_JOIN = 5
+# VAR_PAVILION_CHALLENGE: 0 none, 1 to 7 on the way to that leader (BROCK to BLAINE), 8 to 16 a visitor (JANINE to KAREN),
+# 101 to 116 won, 201 to 216 lost, 90 during the scene. Number - 1 (or - 101, - 201) is the one on the phone (ROSE_COURT_BROCK = 0).
 # A challenge ends with `warp(MAP_CELADON_PARK_ROSE_COTTAGE, 11, 3)`, with one of the last two set
-const CHALLENGE_WON = 10
-const CHALLENGE_LOST = 20
+const CHALLENGE_WON = 100
+const CHALLENGE_LOST = 200
+# For PavilionChallenge_IsSetWon
+const CHALLENGE_SET_LEADERS = 0
+const CHALLENGE_SET_VISITORS = 1
 
 mapscripts CeladonPark_RoseCottage_MapScripts {
     MAP_SCRIPT_ON_TRANSITION {
         setflag(FLAG_TEMP_2)
         setflag(FLAG_TEMP_3)
         setflag(FLAG_TEMP_4)
-        # The challenge man is there from the scene after all seven numbers, the shopkeeper after all seven challenges
+        # The challenge man is there from the scene after all seven numbers, the shopkeeper once either set of challenges is won
         if (defeated(TRAINER_GYM_CHALLENGE_BROCK) && defeated(TRAINER_GYM_CHALLENGE_MISTY) && defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && defeated(TRAINER_GYM_CHALLENGE_ERIKA) && defeated(TRAINER_GYM_CHALLENGE_KOGA) && defeated(TRAINER_GYM_CHALLENGE_SABRINA) && defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
             clearflag(FLAG_TEMP_3)
         }
@@ -58,6 +63,12 @@ mapscripts CeladonPark_RoseCottage_MapScripts {
             }
         } elif (!flag(FLAG_BATTLE_PAVILION_WELCOMED)) {
             setvar(VAR_TEMP_2, SCENE_WELCOME)
+        } elif (flag(FLAG_PAVILION_CHALLENGE_OFFERED) && !flag(FLAG_PAVILION_VISITORS_OFFERED)) {
+            # The ninth visitor was beaten since the last visit. Before the first talk with the man, he offers both sets then
+            specialvar(VAR_RESULT, PavilionChallenge_AreAllVisitorsBeaten)
+            if (var(VAR_RESULT) == TRUE) {
+                setvar(VAR_TEMP_2, SCENE_VISITORS_JOIN)
+            }
         }
     }
     MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE [
@@ -70,6 +81,7 @@ mapscripts CeladonPark_RoseCottage_MapScripts {
         VAR_TEMP_2, SCENE_ALL_NUMBERS: RoseCourt_EventScript_AllNumbers
         VAR_TEMP_2, SCENE_WELCOME_ALL_NUMBERS: RoseCourt_EventScript_WelcomeAllNumbers
         VAR_TEMP_2, SCENE_CHALLENGE_OVER: RoseCourt_EventScript_ChallengeOver
+        VAR_TEMP_2, SCENE_VISITORS_JOIN: RoseCourt_EventScript_VisitorsJoin
     ]
 }
 
@@ -181,19 +193,133 @@ movement RoseCourt_Movement_GymGuyJumps {
     jump_in_place_down * 2
 }
 
+# Once, on entering after the ninth visitor was beaten: the challenge man calls the player over. The camera goes up to him, the
+# player walks under it, and both go on together
+script RoseCourt_EventScript_VisitorsJoin {
+    lockall
+    setvar(VAR_TEMP_2, 0)
+    setflag(FLAG_PAVILION_VISITORS_OFFERED)
+    delay(20)
+    special(SpawnCameraObject)
+    applymovement(OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_CameraUp4)
+    waitmovement(0)
+    delay(10)
+    playse(SE_PIN)
+    applymovement(LOCALID_ROSE_COURT_CHALLENGER, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(LOCALID_ROSE_COURT_CHALLENGER, Common_Movement_Delay48)
+    waitmovement(0)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox("CHAMPION! Over here!")
+    closemessage
+    applymovement(OBJ_EVENT_ID_CAMERA, RoseCourt_Movement_CameraLeft1)
+    applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerUnderCamera)
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+    special(RemoveCameraObject)
+    applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerToMan)
+    waitmovement(0)
+    delay(10)
+    msgbox(RoseCourt_Text_VisitorsJoin)
+    goto(RoseCourt_EventScript_SceneEnd)
+}
+
+movement RoseCourt_Movement_CameraUp4 { walk_up * 4 }
+movement RoseCourt_Movement_CameraLeft1 { walk_left }
+movement RoseCourt_Movement_PlayerUnderCamera {
+    walk_left
+    walk_up * 4
+}
+movement RoseCourt_Movement_PlayerToMan {
+    walk_up * 3
+    walk_in_place_faster_right
+}
+
+text RoseCourt_Text_VisitorsJoin {
+    format("You've done it! You've beaten every one of our VISITORS!\pThey came from all over, and now they all want the same thing. Another shot at you!\pSo I've been busy. I have nine new challenges, one for each of them!\pThe rules haven't changed. Level 50, six against six, and no items from your BAG.\pThere's a rare item waiting for you after each one. You wouldn't believe the trouble I went to for those!\pPick CHALLENGE on that pay phone, then VISITORS. Heh… This is going to be good!", 200)
+}
+
 script RoseCourt_EventScript_Challenger {
     lock
     faceplayer
     if (!flag(FLAG_PAVILION_CHALLENGE_OFFERED)) {
         setflag(FLAG_PAVILION_CHALLENGE_OFFERED)
-        msgbox(format("Greetings, CHAMPION. I've been looking forward to this.\pI have prepared some special challenges. The GYM LEADERS of KANTO have all agreed to take part.\pThe rules are simple. Every POKéMON battles at level 50. Six against six. And no items from your BAG!\pPick CHALLENGE on that pay phone, and a LEADER will tell you where to meet.\pWin, and I'll have a prize for you. Beat all seven, and there's a special reward.\pI'll be honest with you. These will be some of the hardest battles you've ever had. Heh… I can't wait to see how you do!", 200))
-    } elif (flag(FLAG_PAVILION_SHOP_OPEN)) {
-        msgbox(format("You've beaten all seven of my challenges, CHAMPION, and the LEADERS still want more!\pPick CHALLENGE on that pay phone whenever you feel like another go.", 200))
+        specialvar(VAR_RESULT, PavilionChallenge_AreAllVisitorsBeaten)
+        if (var(VAR_RESULT) == TRUE) {
+            setflag(FLAG_PAVILION_VISITORS_OFFERED)
+            msgbox(format("Greetings, CHAMPION. I've been looking forward to this.\pI have prepared some special challenges. The GYM LEADERS of KANTO have all agreed to take part.\pAnd I hear you've already beaten every one of our VISITORS! They all want another shot at you, so I made challenges for them, too.\pThe rules are simple. Every POKéMON battles at level 50. Six against six. And no items from your BAG!\pPick CHALLENGE on that pay phone, and your opponent will tell you where to meet.\pWin, and I'll have a prize for you. Beat all seven LEADERS, or all nine VISITORS, and there's a special reward.\pI'll be honest with you. These will be some of the hardest battles you've ever had. Heh… I can't wait to see how you do!", 200))
+        } else {
+            msgbox(format("Greetings, CHAMPION. I've been looking forward to this.\pI have prepared some special challenges. The GYM LEADERS of KANTO have all agreed to take part.\pThe rules are simple. Every POKéMON battles at level 50. Six against six. And no items from your BAG!\pPick CHALLENGE on that pay phone, and a LEADER will tell you where to meet.\pWin, and I'll have a prize for you. Beat all seven, and there's a special reward.\pI'll be honest with you. These will be some of the hardest battles you've ever had. Heh… I can't wait to see how you do!", 200))
+        }
+        release
+        end
+    }
+    specialvar(VAR_RESULT, PavilionChallenge_FindKeptPrize)
+    if (var(VAR_RESULT) == TRUE) {
+        goto(RoseCourt_EventScript_KeptPrize)
+    }
+    call(RoseCourt_EventScript_WhichSetsWon)
+    if (!flag(FLAG_PAVILION_VISITORS_OFFERED)) {
+        if (var(VAR_TEMP_3) == TRUE) {
+            msgbox(format("You've beaten all seven of my challenges, CHAMPION, and the LEADERS still want more!\pPick CHALLENGE on that pay phone whenever you feel like another go.", 200))
+        } else {
+            msgbox(format("Ready for a challenge? Pick CHALLENGE on that pay phone, and a LEADER will tell you where to meet.\pLevel 50, six against six, and no items from your BAG. Good luck!", 200))
+        }
+    } elif (var(VAR_TEMP_3) == TRUE && var(VAR_TEMP_4) == TRUE) {
+        msgbox(format("You've beaten every challenge I have, CHAMPION, and they all still want more!\pPick CHALLENGE on that pay phone whenever you feel like another go.", 200))
+    } elif (var(VAR_TEMP_3) == TRUE) {
+        msgbox(format("You've beaten all seven LEADERS, CHAMPION. Now it's the VISITORS' turn!\pPick CHALLENGE on that pay phone. Level 50, six against six, and no items from your BAG. Good luck!", 200))
+    } elif (var(VAR_TEMP_4) == TRUE) {
+        msgbox(format("You've beaten all nine VISITORS, CHAMPION. Now it's the LEADERS' turn!\pPick CHALLENGE on that pay phone. Level 50, six against six, and no items from your BAG. Good luck!", 200))
     } else {
-        msgbox(format("Ready for a challenge? Pick CHALLENGE on that pay phone, and a LEADER will tell you where to meet.\pLevel 50, six against six, and no items from your BAG. Good luck!", 200))
+        msgbox(format("Ready for a challenge? LEADERS or VISITORS, the choice is yours. Just pick CHALLENGE on that pay phone!\pLevel 50, six against six, and no items from your BAG. Good luck!", 200))
     }
     release
     end
+}
+
+# VAR_TEMP_3: all seven leaders' challenges won, VAR_TEMP_4: all nine visitors'
+script RoseCourt_EventScript_WhichSetsWon {
+    setvar(VAR_0x8004, CHALLENGE_SET_LEADERS)
+    specialvar(VAR_TEMP_3, PavilionChallenge_IsSetWon)
+    setvar(VAR_0x8004, CHALLENGE_SET_VISITORS)
+    specialvar(VAR_TEMP_4, PavilionChallenge_IsSetWon)
+    return
+}
+
+# A prize that did not fit in the Bag. VAR_0x8004: its challenge
+script RoseCourt_EventScript_KeptPrize {
+    copyvar(VAR_TEMP_1, VAR_0x8004)
+    specialvar(VAR_TEMP_5, PavilionChallenge_GetPrize)
+    checkitemspace(VAR_TEMP_5, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Your BAG is still full! Don't worry. Your prize isn't going anywhere.", 200))
+        release
+        end
+    }
+    msgbox(format("There you are! I still have a prize for you.", 200))
+    call(RoseCourt_EventScript_KeptPrizeGive)
+    msgbox(format("You earned it. Use it well.", 200))
+    release
+    end
+}
+
+# All of those that fit
+script RoseCourt_EventScript_KeptPrizeGive {
+    giveitem(VAR_TEMP_5)
+    copyvar(VAR_0x8004, VAR_TEMP_1)
+    special(PavilionChallenge_HandOverPrize)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    specialvar(VAR_RESULT, PavilionChallenge_FindKeptPrize)
+    if (var(VAR_RESULT) == FALSE) {
+        return
+    }
+    copyvar(VAR_TEMP_1, VAR_0x8004)
+    specialvar(VAR_TEMP_5, PavilionChallenge_GetPrize)
+    checkitemspace(VAR_TEMP_5, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        return
+    }
+    goto(RoseCourt_EventScript_KeptPrizeGive)
 }
 
 # Back from a challenge, in front of the man
@@ -209,38 +335,70 @@ script RoseCourt_EventScript_ChallengeOver {
         msgbox(format("Tough, wasn't it? That's what makes it a challenge!\pYour POKéMON are all patched up, so try again whenever you're ready.", 200))
         goto(RoseCourt_EventScript_SceneEnd)
     }
-    subvar(VAR_TEMP_1, 11) # 0 BROCK to 6 BLAINE
+    subvar(VAR_TEMP_1, 101) # 0 BROCK to 6 BLAINE, 7 JANINE to 15 KAREN
     copyvar(VAR_0x8004, VAR_TEMP_1)
     specialvar(VAR_RESULT, PavilionChallenge_IsBeaten)
     if (var(VAR_RESULT) == TRUE) {
         msgbox(format("Another win! I have no more prizes for that one, but what a battle it must have been.", 200))
         goto(RoseCourt_EventScript_SceneEnd)
     }
-    msgbox(format("You won! I knew that would be a good one.\pA deal is a deal. Here is your prize.", 200))
-    checkitemspace(ITEM_GOLD_CAP, 1)
-    if (var(VAR_RESULT) == FALSE) {
-        msgbox(format("Oh, your BAG is full! Make some room, then win that one again, and the prize is yours.", 200))
-        goto(RoseCourt_EventScript_SceneEnd)
-    }
-    giveitem(ITEM_GOLD_CAP)
-    copyvar(VAR_0x8004, VAR_TEMP_1)
     special(PavilionChallenge_SetBeaten)
-    textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("It brings out everything a POKéMON has to give. Use it well.", 200))
-    if (!flag(FLAG_PAVILION_SHOP_OPEN) && flag(FLAG_BEAT_PAVILION_CHALLENGE_BROCK) && flag(FLAG_BEAT_PAVILION_CHALLENGE_MISTY) && flag(FLAG_BEAT_PAVILION_CHALLENGE_LT_SURGE) && flag(FLAG_BEAT_PAVILION_CHALLENGE_ERIKA) && flag(FLAG_BEAT_PAVILION_CHALLENGE_KOGA) && flag(FLAG_BEAT_PAVILION_CHALLENGE_SABRINA) && flag(FLAG_BEAT_PAVILION_CHALLENGE_BLAINE)) {
-        goto(RoseCourt_EventScript_AllChallengesWon)
+    specialvar(VAR_TEMP_5, PavilionChallenge_GetPrize)
+    msgbox(format("You won! I knew that would be a good one.\pA deal is a deal. Here is your prize.", 200))
+    checkitemspace(VAR_TEMP_5, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        copyvar(VAR_0x8004, VAR_TEMP_1)
+        special(PavilionChallenge_KeepPrize)
+        msgbox(format("Oh, your BAG is full! I'll hold on to it for you. Make some room, then come and see me.", 200))
+    } else {
+        giveitem(VAR_TEMP_5)
+        textcolor(NPC_TEXT_COLOR_MALE)
+        if (var(VAR_TEMP_1) <= ROSE_COURT_BLAINE) {
+            msgbox(format("It brings out everything a POKéMON has to give. Use it well.", 200))
+        } else {
+            msgbox(format("You won't find many of those. Use it well.", 200))
+        }
+    }
+    # Was that the last one of its set?
+    call(RoseCourt_EventScript_WhichSetsWon)
+    if (var(VAR_TEMP_1) <= ROSE_COURT_BLAINE && var(VAR_TEMP_3) == TRUE) {
+        call(RoseCourt_EventScript_ManIsThrilled)
+        if (var(VAR_TEMP_4) == TRUE) {
+            msgbox(format("All seven! And all nine VISITORS before them! That's every challenge I have!\pI didn't think anyone would ever do it. I've never been so happy to be wrong.\pIf you ever want another go, they're all just a phone call away.", 200))
+            goto(RoseCourt_EventScript_SceneEnd)
+        }
+        msgbox(format("All seven! I made those challenges as tough as I could, and you beat every one of them. I couldn't be happier!", 200))
+        goto(RoseCourt_EventScript_ShopkeeperComes)
+    }
+    if (var(VAR_TEMP_1) > ROSE_COURT_BLAINE && var(VAR_TEMP_4) == TRUE) {
+        call(RoseCourt_EventScript_ManIsThrilled)
+        if (var(VAR_TEMP_3) == TRUE) {
+            msgbox(format("All nine! And all seven LEADERS before them! That's every challenge I have!\pI didn't think anyone would ever do it. I've never been so happy to be wrong.\pMy colleague is impressed, too. From now on, she'll sell you the same items you won from the VISITORS.\pAnd if you ever want another go, they're all just a phone call away.", 200))
+            goto(RoseCourt_EventScript_SceneEnd)
+        }
+        setflag(FLAG_PAVILION_VISITORS_FIRST)
+        msgbox(format("All nine! They came from all over to beat you, and you won every single time. I couldn't be happier!", 200))
+        goto(RoseCourt_EventScript_ShopkeeperComes)
     }
     goto(RoseCourt_EventScript_SceneEnd)
 }
 
-script RoseCourt_EventScript_AllChallengesWon {
+script RoseCourt_EventScript_ManIsThrilled {
     closemessage
     playse(SE_PIN)
     applymovement(LOCALID_ROSE_COURT_CHALLENGER, Common_Movement_ExclamationMark)
     waitmovement(0)
     applymovement(LOCALID_ROSE_COURT_CHALLENGER, Common_Movement_Delay48)
     waitmovement(0)
-    msgbox(format("All seven! I made those challenges as tough as I could, and you beat every one of them. I couldn't be happier!\pNow, a promise is a promise. A colleague of mine deals in rare and powerful items.\pShe only sells to the very best, and that would be you.", 200))
+    return
+}
+
+# The first set of challenges won, whichever it is (owner, 1 January 2027)
+script RoseCourt_EventScript_ShopkeeperComes {
+    msgbox(format("Now, a promise is a promise. A colleague of mine deals in rare and powerful items.\pShe only sells to the very best, and that would be you.", 200))
+    if (flag(FLAG_PAVILION_VISITORS_FIRST)) {
+        msgbox(format("She'll even sell you the same items you won from the VISITORS.", 200))
+    }
     closemessage
     # Her sprite has no walking frames, so she comes in while the screen is black
     fadescreen(FADE_TO_BLACK)
@@ -266,7 +424,12 @@ script RoseCourt_EventScript_Shopkeeper {
         message(RoseCourt_Text_ShopFirstTime)
     }
     waitmessage
-    pokemart(RoseCourt_PavilionShop)
+    call(RoseCourt_EventScript_WhichSetsWon)
+    if (var(VAR_TEMP_4) == TRUE) {
+        pokemart(RoseCourt_PavilionShopWithPrizes)
+    } else {
+        pokemart(RoseCourt_PavilionShop)
+    }
     msgbox(format("Come back anytime. The strongest TRAINERS always do!", 200))
     release
     end
@@ -284,6 +447,27 @@ mart RoseCourt_PavilionShop {
     ITEM_ROCKY_HELMET
     ITEM_BOTTLE_CAP
     ITEM_GOLD_CAP
+}
+
+# With the visitors' prizes, once all nine of their challenges are won (owner, 1 January 2027)
+mart RoseCourt_PavilionShopWithPrizes {
+    ITEM_CHOICE_BAND
+    ITEM_CHOICE_SPECS
+    ITEM_CHOICE_SCARF
+    ITEM_LIFE_ORB
+    ITEM_ASSAULT_VEST
+    ITEM_ROCKY_HELMET
+    ITEM_BOTTLE_CAP
+    ITEM_GOLD_CAP
+    ITEM_FOCUS_SASH
+    ITEM_EXPERT_BELT
+    ITEM_SCOPE_LENS
+    ITEM_LEFTOVERS
+    ITEM_EVIOLITE
+    ITEM_FLAME_ORB
+    ITEM_TOXIC_ORB
+    ITEM_BRIGHT_POWDER
+    ITEM_LUCKY_EGG
 }
 
 movement RoseCourt_Movement_CameraUp {
@@ -304,10 +488,19 @@ script RoseCourt_EventScript_GymGuy {
     faceplayer
     if (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA) && !defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
         msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThere are powerful TRAINERS out there all over KANTO. Beat one, and you'll get their number!", 200))
-    } elif (flag(FLAG_PAVILION_SHOP_OPEN)) {
-        msgbox(format("Yo, CHAMPION! You won all seven special challenges! What a run!\pThe LEADERS can't stop talking about those battles. They'd love another go, so pick up that phone anytime!", 200))
     } elif (flag(FLAG_PAVILION_CHALLENGE_SCENE)) {
-        msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pHaving fun? Call up a LEADER for a rematch, or take on a special challenge. Either way, you're in for a great battle!", 200))
+        call(RoseCourt_EventScript_WhichSetsWon)
+        if (var(VAR_TEMP_3) == TRUE && var(VAR_TEMP_4) == TRUE) {
+            msgbox(format("Yo, CHAMPION! You won every last special challenge! LEADERS, VISITORS, all of them!\pI've seen a lot of TRAINERS in my time, and I've never seen anything like it!\pThey'd all love another go, so pick up that phone anytime!", 200))
+        } elif (var(VAR_TEMP_3) == TRUE) {
+            msgbox(format("Yo, CHAMPION! You won all seven of the LEADERS' special challenges! What a run!\pThe LEADERS can't stop talking about those battles. They'd love another go, so pick up that phone anytime!", 200))
+        } elif (var(VAR_TEMP_4) == TRUE) {
+            msgbox(format("Yo, CHAMPION! You won all nine of the VISITORS' special challenges! What a run!\pThey came a long way for those battles, and they'd love another go. Pick up that phone anytime!", 200))
+        } elif (flag(FLAG_PAVILION_VISITORS_OFFERED)) {
+            msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pHaving fun? LEADERS, VISITORS, special challenges… Whoever you call, you're in for a great battle!", 200))
+        } else {
+            msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pHaving fun? Call up a LEADER for a rematch, or take on a special challenge. Either way, you're in for a great battle!", 200))
+        }
     } else {
         msgbox(format("Yo, CHAMPION! Welcome back to the BATTLE PAVILION!\pFeel like a rematch? Just pick up that pay phone and call someone!", 200))
     }
@@ -355,10 +548,36 @@ script RoseCourt_EventScript_PhoneMenu {
 
 # The leader names the meeting place, and the player is taken there (data/scripts/pavilion_challenge.pory)
 script RoseCourt_EventScript_PhoneChallenge {
-    call(RoseCourt_EventScript_ChallengeList)
+    if (!flag(FLAG_PAVILION_VISITORS_OFFERED)) {
+        call(RoseCourt_EventScript_ChallengeList)
+        copyvar(VAR_TEMP_1, VAR_RESULT)
+        if (var(VAR_TEMP_1) >= ROSE_COURT_HANG_UP) {
+            goto(RoseCourt_EventScript_PhoneMenu)
+        }
+        goto(RoseCourt_EventScript_PhoneChallengeCall)
+    }
+    # LEADERS or VISITORS first
+    call(RoseCourt_EventScript_ChallengeSetList)
+    if (var(VAR_RESULT) >= ROSE_COURT_HANG_UP) {
+        goto(RoseCourt_EventScript_PhoneMenu)
+    }
+    if (var(VAR_RESULT) == PHONE_LEADERS) {
+        call(RoseCourt_EventScript_ChallengeList)
+    } else {
+        call(RoseCourt_EventScript_VisitorChallengeList)
+    }
     copyvar(VAR_TEMP_1, VAR_RESULT)
     if (var(VAR_TEMP_1) >= ROSE_COURT_HANG_UP) {
-        goto(RoseCourt_EventScript_PhoneMenu)
+        goto(RoseCourt_EventScript_PhoneChallenge)
+    }
+    goto(RoseCourt_EventScript_PhoneChallengeCall)
+}
+
+script RoseCourt_EventScript_PhoneChallengeCall {
+    # TEMPORARY, until the visitors' challenges are built
+    if (var(VAR_TEMP_1) > ROSE_COURT_BLAINE) {
+        msgbox(format("…No one is picking up yet.", 200))
+        goto(RoseCourt_EventScript_PhoneExit)
     }
     checkmoney(50)
     if (var(VAR_RESULT) == FALSE) {
@@ -624,6 +843,27 @@ RoseCourt_EventScript_ChallengeList::
 	call RoseCourt_EventScript_PushKoga
 	call RoseCourt_EventScript_PushSabrina
 	call RoseCourt_EventScript_PushBlaine
+	dynmultipush RoseCourt_Text_PhoneBack, ROSE_COURT_HANG_UP
+	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_PAVILION
+	return
+
+RoseCourt_EventScript_ChallengeSetList::
+	dynmultipush RoseCourt_Text_PhoneLeaders, 0
+	dynmultipush RoseCourt_Text_PhoneVisitors, 2
+	dynmultipush RoseCourt_Text_PhoneBack, ROSE_COURT_HANG_UP
+	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+
+RoseCourt_EventScript_VisitorChallengeList::
+	call RoseCourt_EventScript_PushJanine
+	call RoseCourt_EventScript_PushClair
+	call RoseCourt_EventScript_PushBrawly
+	call RoseCourt_EventScript_PushSteven
+	call RoseCourt_EventScript_PushBrendan
+	call RoseCourt_EventScript_PushMay
+	call RoseCourt_EventScript_PushBugsy
+	call RoseCourt_EventScript_PushPhoebe
+	call RoseCourt_EventScript_PushKaren
 	dynmultipush RoseCourt_Text_PhoneBack, ROSE_COURT_HANG_UP
 	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_PAVILION
 	return

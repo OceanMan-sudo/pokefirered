@@ -3,12 +3,12 @@
 # Each leader has six texts: Phone, Before (the battle), Defeat (in battle, the player won), AfterWin, Victory (in battle, the
 # player lost) and AfterLoss. The owner's lines (31 December 2026).
 
-# Starts by itself when the player arrives at a meeting place. 30 keeps it from starting again
+# Starts by itself when the player arrives at a meeting place. 90 keeps it from starting again
 script PavilionChallenge_EventScript_Scene {
     lockall
     special(QuestLog_CutRecording)
     copyvar(VAR_TEMP_1, VAR_PAVILION_CHALLENGE)
-    setvar(VAR_PAVILION_CHALLENGE, 30)
+    setvar(VAR_PAVILION_CHALLENGE, 90)
     setvar(VAR_LAST_TALKED, LOCALID_PAVILION_LEADER)
     # Still black: the camera moves to the middle between the two (owner) and stays there until the warp back
     special(SpawnCameraObject)
@@ -120,10 +120,10 @@ script PavilionChallenge_EventScript_Brock {
     trainerbattle_earlyrival(TRAINER_PAVILION_BROCK, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_BrockDefeat, PavilionChallenge_Text_BrockVictory)
     textcolor(NPC_TEXT_COLOR_MALE)
     if (var(VAR_RESULT) == FALSE) {
-        setvar(VAR_PAVILION_CHALLENGE, 11)
+        setvar(VAR_PAVILION_CHALLENGE, 101)
         msgbox(PavilionChallenge_Text_BrockAfterWin)
     } else {
-        setvar(VAR_PAVILION_CHALLENGE, 21)
+        setvar(VAR_PAVILION_CHALLENGE, 201)
         msgbox(PavilionChallenge_Text_BrockAfterLoss)
     }
     goto(PavilionChallenge_EventScript_Leave)
@@ -145,10 +145,10 @@ script PavilionChallenge_EventScript_Misty {
     trainerbattle_earlyrival(TRAINER_PAVILION_MISTY, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_MistyDefeat, PavilionChallenge_Text_MistyVictory)
     textcolor(NPC_TEXT_COLOR_FEMALE)
     if (var(VAR_RESULT) == FALSE) {
-        setvar(VAR_PAVILION_CHALLENGE, 12)
+        setvar(VAR_PAVILION_CHALLENGE, 102)
         msgbox(PavilionChallenge_Text_MistyAfterWin)
     } else {
-        setvar(VAR_PAVILION_CHALLENGE, 22)
+        setvar(VAR_PAVILION_CHALLENGE, 202)
         msgbox(PavilionChallenge_Text_MistyAfterLoss)
     }
     goto(PavilionChallenge_EventScript_Leave)
@@ -170,10 +170,10 @@ script PavilionChallenge_EventScript_LtSurge {
     trainerbattle_earlyrival(TRAINER_PAVILION_LT_SURGE, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_LtSurgeDefeat, PavilionChallenge_Text_LtSurgeVictory)
     textcolor(NPC_TEXT_COLOR_MALE)
     if (var(VAR_RESULT) == FALSE) {
-        setvar(VAR_PAVILION_CHALLENGE, 13)
+        setvar(VAR_PAVILION_CHALLENGE, 103)
         msgbox(PavilionChallenge_Text_LtSurgeAfterWin)
     } else {
-        setvar(VAR_PAVILION_CHALLENGE, 23)
+        setvar(VAR_PAVILION_CHALLENGE, 203)
         msgbox(PavilionChallenge_Text_LtSurgeAfterLoss)
     }
     goto(PavilionChallenge_EventScript_Leave)
@@ -195,10 +195,10 @@ script PavilionChallenge_EventScript_Erika {
     trainerbattle_earlyrival(TRAINER_PAVILION_ERIKA, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_ErikaDefeat, PavilionChallenge_Text_ErikaVictory)
     textcolor(NPC_TEXT_COLOR_FEMALE)
     if (var(VAR_RESULT) == FALSE) {
-        setvar(VAR_PAVILION_CHALLENGE, 14)
+        setvar(VAR_PAVILION_CHALLENGE, 104)
         msgbox(PavilionChallenge_Text_ErikaAfterWin)
     } else {
-        setvar(VAR_PAVILION_CHALLENGE, 24)
+        setvar(VAR_PAVILION_CHALLENGE, 204)
         msgbox(PavilionChallenge_Text_ErikaAfterLoss)
     }
     goto(PavilionChallenge_EventScript_Leave)
@@ -220,10 +220,10 @@ script PavilionChallenge_EventScript_Koga {
     trainerbattle_earlyrival(TRAINER_PAVILION_KOGA, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_KogaDefeat, PavilionChallenge_Text_KogaVictory)
     textcolor(NPC_TEXT_COLOR_MALE)
     if (var(VAR_RESULT) == FALSE) {
-        setvar(VAR_PAVILION_CHALLENGE, 15)
+        setvar(VAR_PAVILION_CHALLENGE, 105)
         msgbox(PavilionChallenge_Text_KogaAfterWin)
     } else {
-        setvar(VAR_PAVILION_CHALLENGE, 25)
+        setvar(VAR_PAVILION_CHALLENGE, 205)
         msgbox(PavilionChallenge_Text_KogaAfterLoss)
     }
     goto(PavilionChallenge_EventScript_Leave)
@@ -245,10 +245,10 @@ script PavilionChallenge_EventScript_Sabrina {
     trainerbattle_earlyrival(TRAINER_PAVILION_SABRINA, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_SabrinaDefeat, PavilionChallenge_Text_SabrinaVictory)
     textcolor(NPC_TEXT_COLOR_FEMALE)
     if (var(VAR_RESULT) == FALSE) {
-        setvar(VAR_PAVILION_CHALLENGE, 16)
+        setvar(VAR_PAVILION_CHALLENGE, 106)
         msgbox(PavilionChallenge_Text_SabrinaAfterWin)
     } else {
-        setvar(VAR_PAVILION_CHALLENGE, 26)
+        setvar(VAR_PAVILION_CHALLENGE, 206)
         msgbox(PavilionChallenge_Text_SabrinaAfterLoss)
     }
     goto(PavilionChallenge_EventScript_Leave)
@@ -270,10 +270,10 @@ script PavilionChallenge_EventScript_Blaine {
     trainerbattle_earlyrival(TRAINER_PAVILION_BLAINE, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_BlaineDefeat, PavilionChallenge_Text_BlaineVictory)
     textcolor(NPC_TEXT_COLOR_MALE)
     if (var(VAR_RESULT) == FALSE) {
-        setvar(VAR_PAVILION_CHALLENGE, 17)
+        setvar(VAR_PAVILION_CHALLENGE, 107)
         msgbox(PavilionChallenge_Text_BlaineAfterWin)
     } else {
-        setvar(VAR_PAVILION_CHALLENGE, 27)
+        setvar(VAR_PAVILION_CHALLENGE, 207)
         msgbox(PavilionChallenge_Text_BlaineAfterLoss)
     }
     goto(PavilionChallenge_EventScript_Leave)

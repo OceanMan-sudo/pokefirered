@@ -1096,12 +1096,14 @@ EventScript_DebugPavilion::
 	settrainerflag TRAINER_GYM_CHALLENGE_KOGA
 	settrainerflag TRAINER_GYM_CHALLENGE_SABRINA
 	settrainerflag TRAINER_GYM_CHALLENGE_BLAINE
-	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_PavilionScene, DebugMenu_Text_PavilionFirst, DebugMenu_Text_PavilionWin, DebugMenu_Text_PavilionLose, DebugMenu_Text_PavilionAllWon, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_PavilionScene, DebugMenu_Text_PavilionFirst, DebugMenu_Text_PavilionWin, DebugMenu_Text_PavilionLose, DebugMenu_Text_PavilionAllWon, DebugMenu_Text_PavilionVisitors, DebugMenu_Text_PavilionWinVisitor, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugPavilionScene
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugPavilionFirst
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugPavilionWin
 	goto_if_eq VAR_RESULT, 3, EventScript_DebugPavilionLose
 	goto_if_eq VAR_RESULT, 4, EventScript_DebugPavilionAllWon
+	goto_if_eq VAR_RESULT, 5, EventScript_DebugPavilionVisitors
+	goto_if_eq VAR_RESULT, 6, EventScript_DebugPavilionWinVisitor
 	goto EventScript_DebugProgress
 
 EventScript_DebugPavilionScene::
@@ -1122,6 +1124,10 @@ EventScript_DebugPavilionReset::
 	clearflag FLAG_BEAT_PAVILION_CHALLENGE_BLAINE
 	clearflag FLAG_PAVILION_SHOP_OPEN
 	clearflag FLAG_PAVILION_SHOP_MET
+	clearflag FLAG_PAVILION_VISITORS_OFFERED
+	clearflag FLAG_PAVILION_VISITORS_FIRST
+	setvar VAR_PAVILION_VISITOR_WINS, 0
+	setvar VAR_PAVILION_PRIZES_OWED, 0
 	setvar VAR_PAVILION_CHALLENGE, 0
 	call EventScript_DebugBeforeWarp
 	warp MAP_CELADON_PARK_ROSE_COTTAGE, 12, 10
@@ -1149,24 +1155,52 @@ EventScript_DebugPavilionAllWon::
 	releaseall
 	end
 
+@ All nine visitors beaten in their own places. After the man's first talk, he calls the player over on entering.
+@ BRENDAN's and MAY's gifts are skipped: only for a save made for testing
+EventScript_DebugPavilionVisitors::
+	settrainerflag TRAINER_KUNOICHI_JANINE
+	settrainerflag TRAINER_LANCE_AND_CLAIR
+	settrainerflag TRAINER_LEADER_BRAWLY
+	settrainerflag TRAINER_CHAMPION_STEVEN
+	settrainerflag TRAINER_LEADER_BUGSY
+	settrainerflag TRAINER_ELITE_FOUR_PHOEBE
+	settrainerflag TRAINER_ELITE_FOUR_KAREN
+	setvar VAR_BRENDAN_SCENE, 3
+	setvar VAR_MAY_SCENE, 3
+	clearflag FLAG_PAVILION_VISITORS_OFFERED
+	setvar VAR_PAVILION_CHALLENGE, 0
+	call EventScript_DebugBeforeWarp
+	warp MAP_CELADON_PARK_ROSE_COTTAGE, 12, 10
+	waitstate
+	releaseall
+	end
+
+@ Back from the next visitor's challenge, won
+EventScript_DebugPavilionWinVisitor::
+	setflag FLAG_PAVILION_VISITORS_OFFERED
+	specialvar VAR_RESULT, PavilionChallenge_DebugNextVisitor
+	copyvar VAR_PAVILION_CHALLENGE, VAR_RESULT
+	addvar VAR_PAVILION_CHALLENGE, 101
+	goto EventScript_DebugPavilionWarpMan
+
 EventScript_DebugPavilionLose::
-	setvar VAR_PAVILION_CHALLENGE, 21
+	setvar VAR_PAVILION_CHALLENGE, 201
 	goto EventScript_DebugPavilionWarpMan
 
 EventScript_DebugPavilionWin::
-	setvar VAR_PAVILION_CHALLENGE, 11
+	setvar VAR_PAVILION_CHALLENGE, 101
 	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_BROCK, EventScript_DebugPavilionWarpMan
-	setvar VAR_PAVILION_CHALLENGE, 12
+	setvar VAR_PAVILION_CHALLENGE, 102
 	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_MISTY, EventScript_DebugPavilionWarpMan
-	setvar VAR_PAVILION_CHALLENGE, 13
+	setvar VAR_PAVILION_CHALLENGE, 103
 	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_LT_SURGE, EventScript_DebugPavilionWarpMan
-	setvar VAR_PAVILION_CHALLENGE, 14
+	setvar VAR_PAVILION_CHALLENGE, 104
 	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_ERIKA, EventScript_DebugPavilionWarpMan
-	setvar VAR_PAVILION_CHALLENGE, 15
+	setvar VAR_PAVILION_CHALLENGE, 105
 	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_KOGA, EventScript_DebugPavilionWarpMan
-	setvar VAR_PAVILION_CHALLENGE, 16
+	setvar VAR_PAVILION_CHALLENGE, 106
 	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_SABRINA, EventScript_DebugPavilionWarpMan
-	setvar VAR_PAVILION_CHALLENGE, 17
+	setvar VAR_PAVILION_CHALLENGE, 107
 	goto_if_unset FLAG_BEAT_PAVILION_CHALLENGE_BLAINE, EventScript_DebugPavilionWarpMan
 EventScript_DebugPavilionWarpMan::
 	setflag FLAG_BATTLE_PAVILION_WELCOMED
@@ -1998,6 +2032,12 @@ DebugMenu_Text_PavilionScene::
 
 DebugMenu_Text_PavilionFirst::
 	.string "RESET, FIRST VISIT$"
+
+DebugMenu_Text_PavilionVisitors::
+	.string "VISITORS BEATEN$"
+
+DebugMenu_Text_PavilionWinVisitor::
+	.string "WIN A VISITOR$"
 
 DebugMenu_Text_PavilionWin::
 	.string "WIN NEXT CHALLENGE$"

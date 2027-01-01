@@ -556,6 +556,13 @@ gSpecials::
 	def_special BottleCap_RaiseIV
 	def_special PavilionChallenge_IsBeaten
 	def_special PavilionChallenge_SetBeaten
+	def_special PavilionChallenge_GetPrize
+	def_special PavilionChallenge_KeepPrize
+	def_special PavilionChallenge_HandOverPrize
+	def_special PavilionChallenge_FindKeptPrize
+	def_special PavilionChallenge_IsSetWon
+	def_special PavilionChallenge_AreAllVisitorsBeaten
+	def_special PavilionChallenge_DebugNextVisitor
 	def_special PavilionChallenge_SetUpParty
 	def_special PavilionChallenge_EndBlackScreen
 	def_special PavilionChallenge_IsPlacePictureUp

@@ -16,6 +16,8 @@
 #include "script.h"
 #include "script_pokemon_util.h"
 #include "task.h"
+#include "constants/flags.h"
+#include "constants/items.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
 #include "constants/maps.h"
@@ -23,7 +25,8 @@
 #include "constants/vars.h"
 
 // The gym leaders' special challenges (owner, 31 December 2026; docs/owner_notes/2026-12-31_pavilion_special_challenges.md).
-// The BATTLE PAVILION's phone sets VAR_PAVILION_CHALLENGE to 1 (BROCK) to 7 (BLAINE) and warps to that leader's meeting
+// The BATTLE PAVILION's phone sets VAR_PAVILION_CHALLENGE to 1 (BROCK) to 7 (BLAINE), 8 (JANINE) to 16 (KAREN) for the
+// visitors once they are built, and warps to that leader's meeting
 // place. There, whatever the map, the leader is put down near the player and the scene starts
 // (PavilionChallenge_EventScript_Scene, data/scripts/pavilion_challenge.pory), so the maps themselves need no changes.
 // Everyone battles at level 50 with a copy of the party: nothing that happens to it in the battle stays.
@@ -140,4 +143,125 @@ bool32 IsPavilionChallengeTrainer(u16 trainerId)
 bool32 IsPavilionChallengeBattle(void)
 {
     return (gBattleTypeFlags & BATTLE_TYPE_TRAINER) && IsPavilionChallengeTrainer(gTrainerBattleOpponent_A);
+}
+
+// ---- Which challenges are won, and the prizes (owner, 1 January 2027; docs/owner_notes/2026-12-31_pavilion_visitors.md).
+// Numbered as on the phone: 0 BROCK to 6 BLAINE, 7 JANINE to 15 KAREN
+
+#define LEADERS_COUNT    (FLAG_BEAT_PAVILION_CHALLENGE_BLAINE - FLAG_BEAT_PAVILION_CHALLENGE_BROCK + 1)
+#define VISITORS_COUNT   9
+#define CHALLENGES_COUNT (LEADERS_COUNT + VISITORS_COUNT)
+
+static const u16 sVisitorPrizes[VISITORS_COUNT] =
+{
+    ITEM_TOXIC_ORB,     // JANINE
+    ITEM_LUCKY_EGG,     // CLAIR
+    ITEM_FLAME_ORB,     // BRAWLY
+    ITEM_EVIOLITE,      // STEVEN
+    ITEM_EXPERT_BELT,   // BRENDAN
+    ITEM_LEFTOVERS,     // MAY
+    ITEM_FOCUS_SASH,    // BUGSY
+    ITEM_BRIGHT_POWDER, // PHOEBE
+    ITEM_SCOPE_LENS,    // KAREN
+};
+
+bool32 IsPavilionChallengeWon(u32 challenge)
+{
+    if (challenge < LEADERS_COUNT)
+        return FlagGet(FLAG_BEAT_PAVILION_CHALLENGE_BROCK + challenge);
+    if (challenge < CHALLENGES_COUNT)
+        return (VarGet(VAR_PAVILION_VISITOR_WINS) >> (challenge - LEADERS_COUNT)) & 1;
+    return FALSE;
+}
+
+// Specials: the challenge in VAR_0x8004
+bool16 PavilionChallenge_IsBeaten(void)
+{
+    return IsPavilionChallengeWon(gSpecialVar_0x8004);
+}
+
+void PavilionChallenge_SetBeaten(void)
+{
+    u32 challenge = gSpecialVar_0x8004;
+
+    if (challenge < LEADERS_COUNT)
+        FlagSet(FLAG_BEAT_PAVILION_CHALLENGE_BROCK + challenge);
+    else if (challenge < CHALLENGES_COUNT)
+        VarSet(VAR_PAVILION_VISITOR_WINS, VarGet(VAR_PAVILION_VISITOR_WINS) | (1 << (challenge - LEADERS_COUNT)));
+}
+
+u16 PavilionChallenge_GetPrize(void)
+{
+    if (gSpecialVar_0x8004 >= LEADERS_COUNT && gSpecialVar_0x8004 < CHALLENGES_COUNT)
+        return sVisitorPrizes[gSpecialVar_0x8004 - LEADERS_COUNT];
+    return ITEM_GOLD_CAP;
+}
+
+// The Bag was full: the man keeps the prize
+void PavilionChallenge_KeepPrize(void)
+{
+    VarSet(VAR_PAVILION_PRIZES_OWED, VarGet(VAR_PAVILION_PRIZES_OWED) | (1 << gSpecialVar_0x8004));
+}
+
+void PavilionChallenge_HandOverPrize(void)
+{
+    VarSet(VAR_PAVILION_PRIZES_OWED, VarGet(VAR_PAVILION_PRIZES_OWED) & ~(1 << gSpecialVar_0x8004));
+}
+
+// Special: is the man keeping a prize? Its challenge goes into VAR_0x8004
+bool16 PavilionChallenge_FindKeptPrize(void)
+{
+    u16 owed = VarGet(VAR_PAVILION_PRIZES_OWED);
+    u32 i;
+
+    for (i = 0; i < CHALLENGES_COUNT; i++)
+    {
+        if ((owed >> i) & 1)
+        {
+            gSpecialVar_0x8004 = i;
+            return TRUE;
+        }
+    }
+    return FALSE;
+}
+
+// Special: has every challenge of a set been won? VAR_0x8004: 0 the seven leaders, 1 the nine visitors
+bool16 PavilionChallenge_IsSetWon(void)
+{
+    u32 i = gSpecialVar_0x8004 == 0 ? 0 : LEADERS_COUNT;
+    u32 end = gSpecialVar_0x8004 == 0 ? LEADERS_COUNT : CHALLENGES_COUNT;
+
+    for (; i < end; i++)
+    {
+        if (!IsPavilionChallengeWon(i))
+            return FALSE;
+    }
+    return TRUE;
+}
+
+// Special: can all nine visitors be called? The same conditions as VisitorNumbers on the phone
+bool16 PavilionChallenge_AreAllVisitorsBeaten(void)
+{
+    return HasTrainerBeenFought(TRAINER_KUNOICHI_JANINE)
+        && HasTrainerBeenFought(TRAINER_LANCE_AND_CLAIR)
+        && HasTrainerBeenFought(TRAINER_LEADER_BRAWLY)
+        && HasTrainerBeenFought(TRAINER_CHAMPION_STEVEN)
+        && VarGet(VAR_BRENDAN_SCENE) >= 2
+        && VarGet(VAR_MAY_SCENE) >= 2
+        && HasTrainerBeenFought(TRAINER_LEADER_BUGSY)
+        && HasTrainerBeenFought(TRAINER_ELITE_FOUR_PHOEBE)
+        && HasTrainerBeenFought(TRAINER_ELITE_FOUR_KAREN);
+}
+
+// TEMPORARY, with the debug menu: the first visitor's challenge not won yet, KAREN's once all are
+u16 PavilionChallenge_DebugNextVisitor(void)
+{
+    u32 i;
+
+    for (i = LEADERS_COUNT; i < CHALLENGES_COUNT - 1; i++)
+    {
+        if (!IsPavilionChallengeWon(i))
+            break;
+    }
+    return i;
 }

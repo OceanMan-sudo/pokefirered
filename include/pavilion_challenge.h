@@ -6,4 +6,6 @@ bool16 PavilionChallenge_IsPlacePictureUp(void);
 bool32 IsPavilionChallengeTrainer(u16 trainerId);
 bool32 IsPavilionChallengeBattle(void);
 
+bool32 IsPavilionChallengeWon(u32 challenge);
+
 #endif // GUARD_PAVILION_CHALLENGE_H

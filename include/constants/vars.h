@@ -248,8 +248,8 @@
 #define VAR_BUG_CONTEST_DAY        0x40C1 // was VAR_0x40C1: last day a contest was entered: play time hours / 2 + 1 (30 December 2026)
 #define VAR_BLAINE_QUEST           0x40C2 // was VAR_0x40C2: 1 "BLAKE" waits in the crater, 2 the volcano is calm and BLAINE is on the beach, 3 he waits in the crater for the battle (31 December 2026)
 #define VAR_PAVILION_CHALLENGE     0x40C3
-#define VAR_0x40C4                 0x40C4
-#define VAR_0x40C5                 0x40C5
+#define VAR_PAVILION_VISITOR_WINS  0x40C4 // a bit for each visitor's special challenge won, in the phone's order (bit 0 JANINE)
+#define VAR_PAVILION_PRIZES_OWED   0x40C5 // a bit for each challenge whose prize did not fit in the Bag (bit 0 BROCK, 7 JANINE)
 #define VAR_0x40C6                 0x40C6
 #define VAR_0x40C7                 0x40C7
 #define VAR_0x40C8                 0x40C8

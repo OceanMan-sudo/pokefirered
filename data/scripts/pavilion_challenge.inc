@@ -6,7 +6,7 @@ PavilionChallenge_EventScript_Scene::
 # 10 "data/scripts/pavilion_challenge.pory"
 	copyvar VAR_TEMP_1, VAR_PAVILION_CHALLENGE
 # 11 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 30
+	setvar VAR_PAVILION_CHALLENGE, 90
 # 12 "data/scripts/pavilion_challenge.pory"
 	setvar VAR_LAST_TALKED, LOCALID_PAVILION_LEADER
 # 14 "data/scripts/pavilion_challenge.pory"
@@ -274,7 +274,7 @@ PavilionChallenge_EventScript_Brock::
 	compare VAR_RESULT, FALSE
 	goto_if_eq PavilionChallenge_EventScript_Brock_2
 # 126 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 21
+	setvar VAR_PAVILION_CHALLENGE, 201
 # 127 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_BrockAfterLoss
 PavilionChallenge_EventScript_Brock_1:
@@ -284,7 +284,7 @@ PavilionChallenge_EventScript_Brock_1:
 
 PavilionChallenge_EventScript_Brock_2:
 # 123 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 11
+	setvar VAR_PAVILION_CHALLENGE, 101
 # 124 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_BrockAfterWin
 	goto PavilionChallenge_EventScript_Brock_1
@@ -305,7 +305,7 @@ PavilionChallenge_EventScript_Misty::
 	compare VAR_RESULT, FALSE
 	goto_if_eq PavilionChallenge_EventScript_Misty_2
 # 151 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 22
+	setvar VAR_PAVILION_CHALLENGE, 202
 # 152 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_MistyAfterLoss
 PavilionChallenge_EventScript_Misty_1:
@@ -315,7 +315,7 @@ PavilionChallenge_EventScript_Misty_1:
 
 PavilionChallenge_EventScript_Misty_2:
 # 148 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 12
+	setvar VAR_PAVILION_CHALLENGE, 102
 # 149 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_MistyAfterWin
 	goto PavilionChallenge_EventScript_Misty_1
@@ -336,7 +336,7 @@ PavilionChallenge_EventScript_LtSurge::
 	compare VAR_RESULT, FALSE
 	goto_if_eq PavilionChallenge_EventScript_LtSurge_2
 # 176 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 23
+	setvar VAR_PAVILION_CHALLENGE, 203
 # 177 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_LtSurgeAfterLoss
 PavilionChallenge_EventScript_LtSurge_1:
@@ -346,7 +346,7 @@ PavilionChallenge_EventScript_LtSurge_1:
 
 PavilionChallenge_EventScript_LtSurge_2:
 # 173 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 13
+	setvar VAR_PAVILION_CHALLENGE, 103
 # 174 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_LtSurgeAfterWin
 	goto PavilionChallenge_EventScript_LtSurge_1
@@ -367,7 +367,7 @@ PavilionChallenge_EventScript_Erika::
 	compare VAR_RESULT, FALSE
 	goto_if_eq PavilionChallenge_EventScript_Erika_2
 # 201 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 24
+	setvar VAR_PAVILION_CHALLENGE, 204
 # 202 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_ErikaAfterLoss
 PavilionChallenge_EventScript_Erika_1:
@@ -377,7 +377,7 @@ PavilionChallenge_EventScript_Erika_1:
 
 PavilionChallenge_EventScript_Erika_2:
 # 198 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 14
+	setvar VAR_PAVILION_CHALLENGE, 104
 # 199 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_ErikaAfterWin
 	goto PavilionChallenge_EventScript_Erika_1
@@ -398,7 +398,7 @@ PavilionChallenge_EventScript_Koga::
 	compare VAR_RESULT, FALSE
 	goto_if_eq PavilionChallenge_EventScript_Koga_2
 # 226 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 25
+	setvar VAR_PAVILION_CHALLENGE, 205
 # 227 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_KogaAfterLoss
 PavilionChallenge_EventScript_Koga_1:
@@ -408,7 +408,7 @@ PavilionChallenge_EventScript_Koga_1:
 
 PavilionChallenge_EventScript_Koga_2:
 # 223 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 15
+	setvar VAR_PAVILION_CHALLENGE, 105
 # 224 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_KogaAfterWin
 	goto PavilionChallenge_EventScript_Koga_1
@@ -429,7 +429,7 @@ PavilionChallenge_EventScript_Sabrina::
 	compare VAR_RESULT, FALSE
 	goto_if_eq PavilionChallenge_EventScript_Sabrina_2
 # 251 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 26
+	setvar VAR_PAVILION_CHALLENGE, 206
 # 252 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_SabrinaAfterLoss
 PavilionChallenge_EventScript_Sabrina_1:
@@ -439,7 +439,7 @@ PavilionChallenge_EventScript_Sabrina_1:
 
 PavilionChallenge_EventScript_Sabrina_2:
 # 248 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 16
+	setvar VAR_PAVILION_CHALLENGE, 106
 # 249 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_SabrinaAfterWin
 	goto PavilionChallenge_EventScript_Sabrina_1
@@ -460,7 +460,7 @@ PavilionChallenge_EventScript_Blaine::
 	compare VAR_RESULT, FALSE
 	goto_if_eq PavilionChallenge_EventScript_Blaine_2
 # 276 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 27
+	setvar VAR_PAVILION_CHALLENGE, 207
 # 277 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_BlaineAfterLoss
 PavilionChallenge_EventScript_Blaine_1:
@@ -470,7 +470,7 @@ PavilionChallenge_EventScript_Blaine_1:
 
 PavilionChallenge_EventScript_Blaine_2:
 # 273 "data/scripts/pavilion_challenge.pory"
-	setvar VAR_PAVILION_CHALLENGE, 17
+	setvar VAR_PAVILION_CHALLENGE, 107
 # 274 "data/scripts/pavilion_challenge.pory"
 	msgbox PavilionChallenge_Text_BlaineAfterWin
 	goto PavilionChallenge_EventScript_Blaine_1

@@ -61,7 +61,7 @@
 ### Checked and suggested (Claude, 1 January)
 - Trainer card now: a star each for the Hall of Fame, all of KANTO's POKeDEX (without MEW), the whole NATIONAL DEX (without the event ones), and 200 berries plus 200 jumps in the two Joyful GAME CORNER games. The card has five colours, for 0 to 4 stars; more stars need a new colour and `sTrainerCardColorNames` (link) extended, or the game reads past the lists. Suggestion: the PAVILION star (both sets won) replaces the berries and jumps one.
 - Save "trophy won" in flags of their own, so a visitor added later can't take a trophy or star away again.
-- Suggestion: bronze for the leaders, silver for the visitors, gold for both, along the PAVILION's back wall left of the phone, each with a plaque to read.
+- (Replaced: two trophies, see the sequence of events below.) Suggestion: bronze for the leaders, silver for the visitors, gold for both, along the PAVILION's back wall left of the phone, each with a plaque to read.
 - Not settled: an item for each visitor's first win, and those items in the shop afterwards (Claude's idea; he hasn't said).
 - **BRAWLY's arrival no longer mentions BRUNO** (owner, 1 January, so that his character is not all about BRUNO; their TANOBY RUINS event stays as it is): "I was out surfing when you called. / I was on a roll, too! / Then this huge wave came along and took me out!" (Claude's wording.)
 
@@ -114,7 +114,7 @@
 | KAREN | Umbreon | 66 | Leftovers | Synchronize | Toxic, Wish, Protect, Dark Pulse |
 | KAREN | Houndoom | 67 | Life Orb | Flash Fire | Nasty Plot, Flamethrower, Dark Pulse, Sludge Bomb |
 
-## The visitors' special challenges (owner, 1 January 2027: he is drafting, nothing built)
+## The visitors' special challenges (owner, 1 January 2027: he is drafting the battles; the events around them are built)
 - **Decided:** the line-up is final at nine. Same rules as the leaders' challenges ([notes](2026-12-31_pavilion_special_challenges.md)): level 50, six against six, no Bag, no EXP., no blackout. **Each visitor gets a meeting place of their own**, like the leaders (replaces the colosseum room idea above).
 - **Asked him for, per visitor:** place with the player's and the visitor's squares; six POKeMON with item, ability, nature, EVs and moves; six texts (Phone, Before, Defeat, AfterWin, Victory, AfterLoss). BRENDAN and MAY: five shared POKeMON and three starter versions, or his choice.
 - **Decided (owner, second message):** a rare item for each first win, one per visitor. All nine challenges open together, once the challenge man has been met and all nine visitors can be called to the PAVILION. On the phone CHALLENGE opens LEADERS / VISITORS, and VISITORS lists the nine. All nine won: a trophy, and the nine prize items join the PAVILION shop.
@@ -124,16 +124,21 @@
 - Phone: CHALLENGE would first ask LEADERS or VISITORS.
 - **Decided (owner, third message):** the shopkeeper comes once EITHER set is finished, all seven leaders or all nine visitors.
 
-### Sequence of events (Claude's overview, 1 January 2027; the suggestions wait for the owner's answer)
-**In the game now:** Champion: the door opens, GYM GUY's welcome. Each leader beaten in KANTO joins LEADERS. All seven: scene, the challenge man is there, VISITORS opens (each visitor once beaten in their own place). Talking to the man: CHALLENGE opens. All seven challenges won: shopkeeper.
+### Sequence of events (owner's answers, built 1 January 2027, waiting for his test)
+The owner left the dialogue of the challenge man, the GYM GUY and the seller to Claude. No hints at the visitors: they stay a mystery. Nothing here needs the two sets in a fixed order.
 
-**Suggested for the rest:**
-1. Man met and all nine visitors beaten: on entering, a short scene, he calls the player over; then CHALLENGE asks LEADERS or VISITORS. Until then it goes straight to the leaders. If all nine were beaten before he is first met, he offers both at once.
-2. First set finished, whichever: that set's trophy, then the shopkeeper comes, with her eight items.
-3. All nine visitors won: their nine items join her stock, in either order.
-4. Second set finished: its trophy and the gold one for both, then the trainer card star.
-5. GYM GUY hints at one visitor not beaten yet, after the all-numbers scene: nothing in the game points to them, and some are far into the postgame (BRENDAN and MAY need the RUBY and SAPPHIRE, STEVEN the RAINBOW PASS, KAREN the night).
-6. Bag full at a prize: the man keeps it until the next talk, instead of the challenge having to be won again.
+1. Champion: the door opens, GYM GUY's welcome. Each leader beaten in KANTO joins LEADERS on the phone.
+2. All seven leaders: the scene with the challenge man; VISITORS opens, each once beaten in their own place.
+3. First talk with the man: CHALLENGE opens, straight to the leaders.
+4. All nine visitors beaten and the man met: on the next visit he calls the player over ("CHAMPION! Over here!"), and CHALLENGE asks LEADERS or VISITORS. If all nine were beaten before the first talk, that talk offers both at once and the scene never plays. If the player is just back from a challenge, that scene goes first and this one waits for the next visit.
+5. Each first win: a prize (leaders a GOLD CAP, visitors their item). Bag full: the man keeps it until there is room (`VAR_PAVILION_PRIZES_OWED`).
+6. First set finished, whichever: its own line, then the shopkeeper comes. Visitors first: her stock has their nine items from the start, and the man says so.
+7. Second set finished: a line for having won everything. Visitors second: the man says she now sells their items.
 
-**Must change with the owner's shop rule:** the GYM GUY's and the man's lines about "all seven" are tied to the shop's flag (`FLAG_PAVILION_SHOP_OPEN`), so they would be wrong if the visitors came first: tie them to the real wins. The man's line that introduces the shopkeeper is part of the all-seven line: split it.
-**Technical:** `VAR_PAVILION_CHALLENGE` uses 1-7, 11-17, 21-27 and 30, so nine more need numbers of their own (e.g. 31-39, 41-49, 51-59).
+- The man's and the GYM GUY's other lines go by which sets are really won (neither, leaders, visitors, both), no longer by the shop's flag.
+- **Shopkeeper at (13, 4) facing left** (owner), next to the man; talk to her from (11, 4).
+- Shop prices: the eight visitors' items 10,000 each, LUCKY EGG 20,000. They now sell for half of that.
+- **Temporary:** choosing a visitor's challenge on the phone says "…No one is picking up yet." and costs nothing, until the challenges are built (`RoseCourt_EventScript_PhoneChallengeCall`).
+- **Trophies (owner):** two, not three, by the order won: **the first red, the second green**. Maybe in the top left corner; he has questions for later. Nothing built, and no line mentions them yet. `FLAG_PAVILION_VISITORS_FIRST` already keeps which set was first. Then the trainer card star.
+- Debug menu, PROGRESS > BATTLE PAVILION: VISITORS BEATEN (all nine; skips BRENDAN's and MAY's gifts, so not on his real save) and WIN A VISITOR (the next one's challenge, won).
+- Checked in an emulator: man first then the ninth visitor; all nine before the man; leaders' set first; visitors' set first; both finished; winning and losing again; a full Bag with two prizes waiting; a real trip to BROCK, won and lost; both stocks; the phone's menus; the new debug options. Not checked: a full Bag with a GOLD CAP (same script as the others).

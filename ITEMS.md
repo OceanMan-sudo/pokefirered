@@ -12,18 +12,18 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | LIFE ORB | Celadon Park Rose Cottage (shop); Pokemon Tower 7F (given or found (script)); Six Island Water Path House 1 (given or found (script)) |
 | CHOICE SPECS | Celadon Park Rose Cottage (shop); Silph Co 6F (given or found (script)) |
 | CHOICE SCARF | Celadon Park Rose Cottage (shop); Route 18 East Entrance 1F (given or found (script)) |
-| FOCUS SASH | Safari Zone East Rest House (given or found (script)) |
-| EXPERT BELT | Route 12 (given or found (script)) |
+| FOCUS SASH | Celadon Park Rose Cottage (shop); Safari Zone East Rest House (given or found (script)) |
+| EXPERT BELT | Celadon Park Rose Cottage (shop); Route 12 (given or found (script)) |
 | MUSCLE BAND | Celadon City Department Store 5F (shop) |
 | WISE GLASSES | Celadon City Department Store 5F (shop); Rocket Hideout B2F (item ball) |
 | WIDE LENS | Route 5 Local Card Shop (given or found (script)) |
 | ROCKY HELMET | Celadon Park Rose Cottage (shop); Route 18 East Entrance 1F (given or found (script)) |
 | ASSAULT VEST | Celadon Park Rose Cottage (shop); Route 15 West Entrance 2F (given or found (script)) |
 | FAIRY FEATHER | Celadon City Condominiums Roof (item ball); Celadon City Game Corner Prize Room (Game Corner prize) |
-| FLAME ORB | Cinnabar Island Battle House (given or found (script)) |
-| TOXIC ORB | Safari Zone West (item ball) |
-| EVIOLITE | Five Island Lost Cave Room 15 (given or found (script)) |
-| BRIGHTPOWDER | Saffron City Battle House (given or found (script)) |
+| FLAME ORB | Celadon Park Rose Cottage (shop); Cinnabar Island Battle House (given or found (script)) |
+| TOXIC ORB | Celadon Park Rose Cottage (shop); Safari Zone West (item ball) |
+| EVIOLITE | Celadon Park Rose Cottage (shop); Five Island Lost Cave Room 15 (given or found (script)) |
+| BRIGHTPOWDER | Celadon Park Rose Cottage (shop); Saffron City Battle House (given or found (script)) |
 | WHITE HERB | Celadon City Department Store 5F (shop) |
 | MACHO BRACE | Celadon City Vitamin House (given or found (script)) |
 | EXP. SHARE | Cerulean City Battle House (given or found (script)) |
@@ -41,10 +41,10 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | SMOKE BALL | Digletts Cave South Entrance (given or found (script)) |
 | EVERSTONE | Route 10 Pokemon Center 1F (given or found (script)) |
 | FOCUS BAND | Celadon City Department Store 5F (shop); Viridian City House Of Nuzlocke (given or found (script)) |
-| LUCKY EGG | Route 11 East Entrance 2F (given or found (script)) |
-| SCOPE LENS | Silph Co 6F (item ball) |
+| LUCKY EGG | Celadon Park Rose Cottage (shop); Route 11 East Entrance 2F (given or found (script)) |
+| SCOPE LENS | Celadon Park Rose Cottage (shop); Silph Co 6F (item ball) |
 | METAL COAT | Celadon City Department Store 4F (shop); Celadon City Game Corner Prize Room (Game Corner prize); Five Island Memorial Pillar (item ball) |
-| LEFTOVERS | Route 12 (hidden); Route 16 (hidden) |
+| LEFTOVERS | Celadon Park Rose Cottage (shop); Route 12 (hidden); Route 16 (hidden) |
 | DRAGON SCALE | Celadon City Department Store 4F (shop); Route 12 North Entrance 2F (given or found (script)); Six Island Water Path (item ball) |
 | LIGHT BALL | Pewter City Museum 2F (given or found (script)) |
 | SOFT SAND | Celadon City Game Corner Prize Room (Game Corner prize); Digletts Cave B1F (item ball) |

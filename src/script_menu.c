@@ -2,6 +2,7 @@
 #include "gflib.h"
 #include "menu.h"
 #include "task.h"
+#include "pavilion_challenge.h"
 #include "script_menu.h"
 #include "quest_log.h"
 #include "new_menu_helpers.h"
@@ -121,25 +122,11 @@ static void SafariDex_PrintRow(u8 windowId, u32 species, u8 y)
     PrintRowBall(windowId, species < NUM_SPECIES && GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT), y);
 }
 
-// ---- BATTLE PAVILION (31 December 2026): the gym leaders' special challenges, in the phone's order (0 BROCK to 6 BLAINE).
-// The flags follow each other in the same order.
-#define PAVILION_CHALLENGES_COUNT (FLAG_BEAT_PAVILION_CHALLENGE_BLAINE - FLAG_BEAT_PAVILION_CHALLENGE_BROCK + 1)
-
-static void PavilionChallenge_PrintRow(u8 windowId, u32 leader, u8 y)
+// ---- BATTLE PAVILION (31 December 2026): the special challenges, in the phone's order (0 BROCK to 6 BLAINE, 7 JANINE to
+// 15 KAREN). A POKe BALL beside those won
+static void PavilionChallenge_PrintRow(u8 windowId, u32 challenge, u8 y)
 {
-    PrintRowBall(windowId, leader < PAVILION_CHALLENGES_COUNT && FlagGet(FLAG_BEAT_PAVILION_CHALLENGE_BROCK + leader), y);
-}
-
-// Specials: the leader in VAR_0x8004
-u16 PavilionChallenge_IsBeaten(void)
-{
-    return FlagGet(FLAG_BEAT_PAVILION_CHALLENGE_BROCK + gSpecialVar_0x8004);
-}
-
-void PavilionChallenge_SetBeaten(void)
-{
-    if (gSpecialVar_0x8004 < PAVILION_CHALLENGES_COUNT)
-        FlagSet(FLAG_BEAT_PAVILION_CHALLENGE_BROCK + gSpecialVar_0x8004);
+    PrintRowBall(windowId, IsPavilionChallengeWon(challenge), y);
 }
 
 // Special: puts every species of the SAFARI in VAR_0x8004 (SAFARI_SET_KANTO or SAFARI_SET_HOENN; POKeDEX order) on the dynamic multichoice stack, for

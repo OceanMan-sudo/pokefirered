@@ -883,7 +883,7 @@
     {
       "english": "FOCUS SASH",
       "itemId": "ITEM_FOCUS_SASH",
-      "price": 2000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_FOCUS_SASH",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nAt full HP, the holder survives a\\nKO hit with 1 HP. Used up once.",
@@ -899,7 +899,7 @@
     {
       "english": "EXPERT BELT",
       "itemId": "ITEM_EXPERT_BELT",
-      "price": 1000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_EXPERT_BELT",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt powers up moves that are\\nsuper effective.",
@@ -1443,7 +1443,7 @@
     {
       "english": "FLAME ORB",
       "itemId": "ITEM_FLAME_ORB",
-      "price": 2000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_FLAME_ORB",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nA bizarre orb that burns the\\nholder during battle.",
@@ -1459,7 +1459,7 @@
     {
       "english": "TOXIC ORB",
       "itemId": "ITEM_TOXIC_ORB",
-      "price": 2000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_TOXIC_ORB",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nA bizarre orb that badly poisons\\nthe holder during battle.",
@@ -1475,7 +1475,7 @@
     {
       "english": "EVIOLITE",
       "itemId": "ITEM_EVIOLITE",
-      "price": 2000,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_EVIOLITE",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nIt boosts DEFENSE and SP. DEF if\\nthe holder can still evolve.",
@@ -2867,7 +2867,7 @@
     {
       "english": "BRIGHTPOWDER",
       "itemId": "ITEM_BRIGHT_POWDER",
-      "price": 10,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_EVASION_UP",
       "holdEffectParam": 10,
       "description_english": "An item to be held by a POKéMON.\\nIt casts a tricky glare that lowers\\nthe opponent's accuracy.",
@@ -3155,7 +3155,7 @@
     {
       "english": "LUCKY EGG",
       "itemId": "ITEM_LUCKY_EGG",
-      "price": 200,
+      "price": 20000,
       "holdEffect": "HOLD_EFFECT_LUCKY_EGG",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nAn egg filled with happiness that\\nearns extra EXP. points in battle.",
@@ -3171,7 +3171,7 @@
     {
       "english": "SCOPE LENS",
       "itemId": "ITEM_SCOPE_LENS",
-      "price": 200,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_SCOPE_LENS",
       "holdEffectParam": 0,
       "description_english": "An item to be held by a POKéMON.\\nA lens that boosts the critical-hit\\nratio of the holding POKéMON.",
@@ -3203,7 +3203,7 @@
     {
       "english": "LEFTOVERS",
       "itemId": "ITEM_LEFTOVERS",
-      "price": 200,
+      "price": 10000,
       "holdEffect": "HOLD_EFFECT_LEFTOVERS",
       "holdEffectParam": 10,
       "description_english": "An item to be held by a POKéMON.\\nThe holding POKéMON gradually\\nregains HP during battle.",
