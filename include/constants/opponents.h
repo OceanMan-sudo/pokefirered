@@ -67,17 +67,17 @@
 #define TRAINER_MAY                               62 // Seven Island, when BIRCH gave you TREECKO: has SWAMPERT
 #define TRAINER_MAY_2                             63 // Seven Island, when BIRCH gave you TORCHIC: has SCEPTILE
 #define TRAINER_MAY_3                             64 // Seven Island, when BIRCH gave you MUDKIP: has BLAZIKEN
-#define TRAINER_RS_PKMN_BREEDER_M                 65
-#define TRAINER_RS_PKMN_BREEDER_F                 66
-#define TRAINER_RS_PKMN_RANGER_M                  67
-#define TRAINER_RS_PKMN_RANGER_F                  68
-#define TRAINER_MAGMA_LEADER                      69
-#define TRAINER_MAGMA_GRUNT_M                     70
-#define TRAINER_MAMGA_GRUNT_F                     71
-#define TRAINER_RS_LASS                           72
+#define TRAINER_VISITOR_JANINE                    65 // BATTLE PAVILION visitor, 31 December 2026 (was the unused TRAINER_RS_PKMN_BREEDER_M)
+#define TRAINER_VISITOR_CLAIR                     66 // BATTLE PAVILION visitor, 31 December 2026 (was the unused TRAINER_RS_PKMN_BREEDER_F)
+#define TRAINER_VISITOR_BRAWLY                    67 // BATTLE PAVILION visitor, 31 December 2026 (was the unused TRAINER_RS_PKMN_RANGER_M)
+#define TRAINER_VISITOR_STEVEN                    68 // BATTLE PAVILION visitor, 31 December 2026 (was the unused TRAINER_RS_PKMN_RANGER_F)
+#define TRAINER_VISITOR_BRENDAN                   69 // BATTLE PAVILION visitor, when BIRCH gave you TREECKO, 31 December 2026 (was the unused TRAINER_MAGMA_LEADER)
+#define TRAINER_VISITOR_BRENDAN_2                 70 // BATTLE PAVILION visitor, when BIRCH gave you TORCHIC, 31 December 2026 (was the unused TRAINER_MAGMA_GRUNT_M)
+#define TRAINER_VISITOR_BRENDAN_3                 71 // BATTLE PAVILION visitor, when BIRCH gave you MUDKIP, 31 December 2026 (was the unused TRAINER_MAMGA_GRUNT_F)
+#define TRAINER_VISITOR_MAY                       72 // BATTLE PAVILION visitor, when BIRCH gave you TREECKO, 31 December 2026 (was the unused TRAINER_RS_LASS)
 #define TRAINER_BUG_CATCHER_WENDELL               73 // Five Island MEADOW, 27 December 2026 (was the unused TRAINER_RS_BUG_CATCHER)
-#define TRAINER_RS_HIKER                          74
-#define TRAINER_RS_YOUNG_COUPLE                   75
+#define TRAINER_VISITOR_MAY_2                     74 // BATTLE PAVILION visitor, when BIRCH gave you TORCHIC, 31 December 2026 (was the unused TRAINER_RS_HIKER)
+#define TRAINER_VISITOR_MAY_3                     75 // BATTLE PAVILION visitor, when BIRCH gave you MUDKIP, 31 December 2026 (was the unused TRAINER_RS_YOUNG_COUPLE)
 #define TRAINER_OLD_COUPLE                        76
 #define TRAINER_RS_SIS_AND_BRO                    77
 #define TRAINER_AQUA_ADMIN_MATT                   78

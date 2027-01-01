@@ -548,7 +548,7 @@
 #define FLAG_JIRACHI_TOLD_WISH_RIGHT 0x20E // was FLAG_0x20E: the right CLEFAIRY has played its chime for the finished wish (30 December 2026)
 #define FLAG_TORY_MET_DEOXYS 0x20F // was FLAG_0x20F: CELADON PARK: TORY has met DEOXYS again (30 December 2026)
 #define FLAG_JIRACHI_TOLD_WISH_BOTTOM 0x210 // was FLAG_0x210: the bottom CLEFAIRY has played its chime for the finished wish (30 December 2026)
-#define FLAG_GYM_CHALLENGE_LEVEL_UP 0x211 // was FLAG_0x211: entered the League again as Champion, so the gym leaders met after the Champion are 3 levels higher (30 December 2026)
+#define FLAG_0x211 0x211 // free, but may already be set in the owner's save (30-31 December 2026: gym leaders +3 levels, dropped)
 #define FLAG_BATTLE_PAVILION_WELCOMED 0x212 // was FLAG_0x212: the GYM GUY has explained the BATTLE PAVILION on the first visit (30 December 2026)
 #define FLAG_TUTOR_HEAT_WAVE     0x213 // was FLAG_0x213: BLAINE has taught HEAT WAVE on CINNABAR BEACH; unlocks it at the Game Corner prize room (31 December 2026)
 #define FLAG_SMASHED_CINNABAR_BEACH_ROCK_1 0x214 // was FLAG_0x214: a ROCK SMASH rock before CINNABAR VOLCANO, gone for good once smashed (owner, 31 December 2026)

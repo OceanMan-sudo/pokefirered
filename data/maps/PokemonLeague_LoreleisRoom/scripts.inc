@@ -44,14 +44,8 @@ PokemonLeague_LoreleisRoom_EventScript_EnterRoom::
 	lockall
 	call PokemonLeague_EventScript_EnterRoom
 	setvar VAR_MAP_SCENE_POKEMON_LEAGUE, 1
-	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_LoreleisRoom_EventScript_GymLeadersLevelUp
 	releaseall
 	end
-
-@ In the League again as Champion: the gym leaders met after the Champion gain 3 levels (owner, 30 December 2026)
-PokemonLeague_LoreleisRoom_EventScript_GymLeadersLevelUp::
-	setflag FLAG_GYM_CHALLENGE_LEVEL_UP
-	return
 
 PokemonLeague_LoreleisRoom_EventScript_Lorelei::
 	lock

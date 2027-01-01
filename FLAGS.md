@@ -29,7 +29,7 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x213 | `FLAG_TUTOR_HEAT_WAVE` (was `FLAG_0x213`) | BLAINE has taught HEAT WAVE; unlocks it at the prize room (31 December). |
 | 0x40C2 | `VAR_BLAINE_QUEST` (was `VAR_0x40C2`, a variable) | 0 not met, 1 "BLAKE" waits in the crater, 2 volcano calm, on the beach, 3 in the crater for the battle, until it is won (31 December). |
 | 0x212 | `FLAG_BATTLE_PAVILION_WELCOMED` (was `FLAG_0x212`) | The GYM GUY has explained the BATTLE PAVILION on the first visit (30 December) |
-| 0x211 | `FLAG_GYM_CHALLENGE_LEVEL_UP` (was `FLAG_0x211`) | Entered the League again as Champion: the gym leaders met after the Champion are 3 levels higher (30 December) |
+| 0x211 | `FLAG_0x211` (was `FLAG_GYM_CHALLENGE_LEVEL_UP`, 30-31 December) | Free again, but may already be set in the owner's save: clear it before reusing it |
 | 0x210 | `FLAG_JIRACHI_TOLD_WISH_BOTTOM` (was `FLAG_0x210`) | The bottom CLEFAIRY has played its chime for the finished wish (CLIVE's, 30 December) |
 | 0x207 | `FLAG_HIDE_VERMILION_SEAPATH_CHERI_BERRY` (was `FLAG_0x207`) | VERMILION SEAPATH item ball (29 December) |
 | 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x225 to 0x22F are free too |

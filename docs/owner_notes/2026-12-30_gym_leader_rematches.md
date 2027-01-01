@@ -26,7 +26,7 @@
 - Name for now: BATTLE PAVILION, in full CELADON BATTLE PAVILION (owner, late 30 December; before that ROSE COURT, which the script labels and `dev_scripts/rose_court/` still use). It has a sign placed as at the BERRY HOUSE.
 - The GYM GUY is the clerk, and blocks the door until the player is Champion.
 - BROCK is near Mt. Moon's exit to the CLEFAIRY. Dialogue by Claude for now; the owner works on it later.
-- **Levels:** the same in both places, and all 3 higher once the player enters the League a second time (replaces "low 60s, then mid 60s").
+- **Levels:** the same in both places (replaces "low 60s, then mid 60s"). The rise of 3 after entering the League a second time was dropped and removed on 31 December (owner); mentions of +3 below are history.
 
 ## As built
 - **BROCK's team (owner):** ONIX 64, TYRANITAR 62, OMASTAR 61, KABUTOPS 61, SUDOWOODO 63, GOLEM 63, with his items, moves and abilities. Natures not given, so the game's own.

@@ -17,6 +17,12 @@ enum
     MUGSHOT_KOGA,
     MUGSHOT_SABRINA,
     MUGSHOT_BLAINE,
+    MUGSHOT_JANINE, // from here on in the order of GetPavilionVisitor (src/battle_setup.c)
+    MUGSHOT_CLAIR,
+    MUGSHOT_BRAWLY,
+    MUGSHOT_STEVEN,
+    MUGSHOT_BRENDAN,
+    MUGSHOT_MAY,
     MUGSHOTS_COUNT
 };
 

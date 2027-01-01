@@ -375,6 +375,12 @@ static const u8 sMugshotsTrainerPicIDsTable[MUGSHOTS_COUNT] =
     [MUGSHOT_KOGA]    = TRAINER_PIC_LEADER_KOGA,
     [MUGSHOT_SABRINA] = TRAINER_PIC_LEADER_SABRINA,
     [MUGSHOT_BLAINE]  = TRAINER_PIC_LEADER_BLAINE,
+    [MUGSHOT_JANINE] = TRAINER_PIC_KUNOICHI_JANINE,
+    [MUGSHOT_CLAIR] = TRAINER_PIC_CLAIR,
+    [MUGSHOT_BRAWLY] = TRAINER_PIC_LEADER_BRAWLY,
+    [MUGSHOT_STEVEN] = TRAINER_PIC_CHAMPION_STEVEN,
+    [MUGSHOT_BRENDAN] = TRAINER_PIC_BRENDAN_EMERALD,
+    [MUGSHOT_MAY] = TRAINER_PIC_RS_MAY_1,
 };
 
 static const s16 sMugshotsOpponentRotationScales[MUGSHOTS_COUNT][2] =
@@ -391,6 +397,12 @@ static const s16 sMugshotsOpponentRotationScales[MUGSHOTS_COUNT][2] =
     [MUGSHOT_KOGA]    = {0x200, 0x200},
     [MUGSHOT_SABRINA] = {0x200, 0x200},
     [MUGSHOT_BLAINE]  = {0x200, 0x200},
+    [MUGSHOT_JANINE] = {0x200, 0x200},
+    [MUGSHOT_CLAIR] = {0x200, 0x200},
+    [MUGSHOT_BRAWLY] = {0x200, 0x200},
+    [MUGSHOT_STEVEN] = {0x200, 0x200},
+    [MUGSHOT_BRENDAN] = {0x200, 0x200},
+    [MUGSHOT_MAY] = {0x200, 0x200},
 };
 
 // How far off screen each picture waits. At 0, anything drawn right of its column 47 (top 32 rows) already shows before it
@@ -409,6 +421,12 @@ static const s16 sMugshotsOpponentCoords[MUGSHOTS_COUNT][2] =
     [MUGSHOT_KOGA]    = { -36,  0 },
     [MUGSHOT_SABRINA] = { -12,  0 },
     [MUGSHOT_BLAINE]  = { -12,  0 },
+    [MUGSHOT_JANINE] = { -24,  0 },
+    [MUGSHOT_CLAIR] = {   0,  0 },
+    [MUGSHOT_BRAWLY] = { -24,  0 },
+    [MUGSHOT_STEVEN] = { -12,  0 },
+    [MUGSHOT_BRENDAN] = { -12,  0 },
+    [MUGSHOT_MAY] = {   0,  0 },
 };
 
 static const TransitionSpriteCallback sMugshotTrainerPicFuncs[] =
@@ -614,6 +632,12 @@ static const u16 sMugshotPal_Erika[] = INCBIN_U16("graphics/battle_transitions/e
 static const u16 sMugshotPal_Koga[] = INCBIN_U16("graphics/battle_transitions/koga_bg.gbapal");
 static const u16 sMugshotPal_Sabrina[] = INCBIN_U16("graphics/battle_transitions/sabrina_bg.gbapal");
 static const u16 sMugshotPal_Blaine[] = INCBIN_U16("graphics/battle_transitions/blaine_bg.gbapal");
+static const u16 sMugshotPal_Janine[] = INCBIN_U16("graphics/battle_transitions/janine_bg.gbapal");
+static const u16 sMugshotPal_Clair[] = INCBIN_U16("graphics/battle_transitions/clair_bg.gbapal");
+static const u16 sMugshotPal_Brawly[] = INCBIN_U16("graphics/battle_transitions/brawly_bg.gbapal");
+static const u16 sMugshotPal_Steven[] = INCBIN_U16("graphics/battle_transitions/steven_bg.gbapal");
+static const u16 sMugshotPal_Brendan[] = INCBIN_U16("graphics/battle_transitions/brendan_bg.gbapal");
+static const u16 sMugshotPal_May[] = INCBIN_U16("graphics/battle_transitions/may_bg.gbapal");
 static const u16 sMugshotPal_Red[] = INCBIN_U16("graphics/battle_transitions/red_bg.gbapal");
 static const u16 sMugshotPal_Green[] = INCBIN_U16("graphics/battle_transitions/green_bg.gbapal");
 
@@ -631,6 +655,12 @@ static const u16 *const sOpponentMugshotsPals[MUGSHOTS_COUNT] =
     [MUGSHOT_KOGA]    = sMugshotPal_Koga,
     [MUGSHOT_SABRINA] = sMugshotPal_Sabrina,
     [MUGSHOT_BLAINE]  = sMugshotPal_Blaine,
+    [MUGSHOT_JANINE] = sMugshotPal_Janine,
+    [MUGSHOT_CLAIR] = sMugshotPal_Clair,
+    [MUGSHOT_BRAWLY] = sMugshotPal_Brawly,
+    [MUGSHOT_STEVEN] = sMugshotPal_Steven,
+    [MUGSHOT_BRENDAN] = sMugshotPal_Brendan,
+    [MUGSHOT_MAY] = sMugshotPal_May,
 };
 
 static const u16 *const sPlayerMugshotsPals[GENDER_COUNT] =
@@ -1924,7 +1954,10 @@ static void Task_Blue(u8 taskId)
 
 static void Task_GymLeader(u8 taskId)
 {
-    gTasks[taskId].tMugshotId = MUGSHOT_BROCK + GetGymChallengeLeader(gTrainerBattleOpponent_A);
+    if (GetPavilionVisitor(gTrainerBattleOpponent_A) >= 0)
+        gTasks[taskId].tMugshotId = MUGSHOT_JANINE + GetPavilionVisitor(gTrainerBattleOpponent_A);
+    else
+        gTasks[taskId].tMugshotId = MUGSHOT_BROCK + GetGymChallengeLeader(gTrainerBattleOpponent_A);
     DoMugshotTransition(taskId);
 }
 
@@ -2204,6 +2237,9 @@ static void Mugshots_CreateTrainerPics(struct Task *task)
     s16 mugshotId;
 
     gReservedSpritePaletteCount = 10;
+    // JANINE, CLAIR, BRAWLY, STEVEN and BRENDAN stand there in the special slot (10): the pictures take reflection slots instead
+    if (task->tMugshotId >= MUGSHOT_JANINE)
+        gReservedSpritePaletteCount = 6;
     mugshotId = task->tMugshotId;
     task->tOpponentSpriteId = CreateTrainerSprite(sMugshotsTrainerPicIDsTable[mugshotId],
                                                   sMugshotsOpponentCoords[mugshotId][0] - 32,

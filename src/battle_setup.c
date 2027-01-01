@@ -700,15 +700,30 @@ s32 GetGymChallengeLeader(u16 trainerId)
     return -1;
 }
 
-// 3 levels more once the player has entered the League again as Champion (owner). The second Hall of Fame entry
-// covers saves that did so before the flag existed
-u8 GetGymChallengeLevelBonus(u16 trainerId)
+// The BATTLE PAVILION's other visitors, in the order of MUGSHOT_JANINE onwards (include/battle_transition.h).
+// Each can be called once beaten in their own place, with a team of their own for the PAVILION (31 December 2026)
+s32 GetPavilionVisitor(u16 trainerId)
 {
-    if (GetGymChallengeLeader(trainerId) >= 0
-     && !IsPavilionChallengeTrainer(trainerId)
-     && (FlagGet(FLAG_GYM_CHALLENGE_LEVEL_UP) || GetGameStat(GAME_STAT_ENTERED_HOF) >= 2))
+    switch (trainerId)
+    {
+    case TRAINER_VISITOR_JANINE:
+        return 0;
+    case TRAINER_VISITOR_CLAIR:
+        return 1;
+    case TRAINER_VISITOR_BRAWLY:
+        return 2;
+    case TRAINER_VISITOR_STEVEN:
         return 3;
-    return 0;
+    case TRAINER_VISITOR_BRENDAN:
+    case TRAINER_VISITOR_BRENDAN_2:
+    case TRAINER_VISITOR_BRENDAN_3:
+        return 4;
+    case TRAINER_VISITOR_MAY:
+    case TRAINER_VISITOR_MAY_2:
+    case TRAINER_VISITOR_MAY_3:
+        return 5;
+    }
+    return -1;
 }
 
 static u8 GetTrainerBattleTransition(void)
@@ -723,6 +738,8 @@ static u8 GetTrainerBattleTransition(void)
     // The Elite Four's splash, only in the BATTLE PAVILION (owner)
     if (GetGymChallengeLeader(gTrainerBattleOpponent_A) >= 0
      && (IsPlayerInBattlePavilion() || IsPavilionChallengeTrainer(gTrainerBattleOpponent_A)))
+        return B_TRANSITION_GYM_LEADER;
+    if (GetPavilionVisitor(gTrainerBattleOpponent_A) >= 0)
         return B_TRANSITION_GYM_LEADER;
     if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ELITE_FOUR)
     {

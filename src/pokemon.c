@@ -6222,6 +6222,15 @@ static u16 GetBattleBGM(void)
             return MUS_HG_VS_GYM_LEADER_KANTO;
         if (gTrainerBattleOpponent_A >= TRAINER_BRENDAN && gTrainerBattleOpponent_A <= TRAINER_MAY_3)
             return MUS_RSE_VS_RIVAL;
+        switch (GetPavilionVisitor(gTrainerBattleOpponent_A)) // each keeps their own song; BRAWLY's and STEVEN's go by class
+        {
+        case 0: // JANINE
+        case 1: // CLAIR
+            return MUS_HG_VS_GYM_LEADER_JOHTO;
+        case 4: // BRENDAN
+        case 5: // MAY
+            return MUS_RSE_VS_RIVAL;
+        }
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
         case TRAINER_CLASS_CHAMPION:

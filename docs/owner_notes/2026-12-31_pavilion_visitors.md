@@ -1,6 +1,6 @@
 # BATTLE PAVILION: visitors
 
-**State: started 31 December 2026. The owner's teams and dialogue are in and checked; waiting for his answers to the open points, then build. Only the sprites are built.**
+**State: started 31 December 2026. All six are built, waiting for the owner's test.**
 
 ## The owner's decisions (31 December)
 - For now: JANINE, CLAIR, BRAWLY, BRENDAN, MAY and STEVEN. A couple more come later.
@@ -20,15 +20,20 @@
 ## The owner's answers and teams (31 December, second message)
 - VISITORS shows on the phone only after the all-seven-numbers scene, listing whoever is beaten.
 - The GYM GUY's extra sentence for `WelcomeAllNumbers` is approved: "Other strong TRAINERS have been dropping off their numbers, too!"
-- His teams and lines: [draft](2026-12-31_pavilion_visitors_draft.md). He has not reviewed them himself and asked Claude what seems off.
+- His teams and lines: [draft](2026-12-31_pavilion_visitors_draft.md). Claude checked them and the owner agreed to the changes below.
 - **BRAWLY's levels:** highest 64, the rest down by the same step (his sheet had 65): HITMONTOP 62, MEDICHAM 61, POLIWRATH 61, BRELOOM 62, MACHAMP 63, HARIYAMA 64. If that were below his Seven Island team, that team would drop; it isn't (61, 61, 62, 63), so the island stays as it is.
 - The teams are for the PAVILION only; the earlier battles keep theirs. CLAIR gets a single battle of her own. 31 IVs, no EVs, no items from the Bag.
 
 ## Claude's check of the draft
 - Every POKeMON, item, ability and move exists, and every move can be learned (level, TM, tutor or egg) by then. Ten trainer entries are needed; enough unused ones are left.
 
-## Open (asked 31 December)
-- +3 levels after the player enters the League a second time, as for the leaders?
-- MAY's TORKOAL: WILL-O-WISP and YAWN get in each other's way (a burned POKeMON can't be put to sleep). Claude suggests IRON DEFENSE for YAWN, as in her Seven Island team.
-- CLAIR's "I said I'd take your title myself" quotes `ClairAfter`, seen only by talking to her again once she has taught DRACO METEOR. Claude suggests "I said I hadn't given up on beating you.", which everyone hears after her battle with LANCE. And no "finally" in her phone line, as it plays at every call.
-- BRAWLY's defeat line is the same as on Seven Island, MAY's nearly.
+## Settled (owner, 31 December, third message: "all your suggestions work for me")
+- **No level rise for anyone.** The gym leaders' +3 levels after entering the League again is dropped too, and taken out of the game.
+- CLAIR: "So, {PLAYER}. You're ready to face me alone?" and "I said I hadn't given up on beating you." MAY's TORKOAL has IRON DEFENSE for YAWN. MAY's defeat line: "No way! I was so close!" BRAWLY's stays.
+
+## Built 31 December, waiting for the owner's test
+- All six with his teams and lines; VISITORS on the phone between LEADERS and CHALLENGE, after the all-seven-numbers scene and once one of them is beaten; the GYM GUY's extra sentence.
+- **Claude's choices:** banner colours (JANINE pink, CLAIR teal, BRAWLY orange, STEVEN steel, BRENDAN green, MAY red). Songs: each keeps the one from their first battle, except CLAIR, who has the JOHTO gym song like JANINE (with LANCE it is FireRed's gym song).
+- Payouts for a win: STEVEN 14,800; CLAIR 6,600; JANINE and BRAWLY 6,400; BRENDAN and MAY 4,200.
+- Checked in an emulator: the menu with nobody, one and all six beaten; all ten teams from call to walking out, read back from the game; songs, splash, payouts; three calls in a row. Found and fixed: the splash's pictures took the colours of sprites with their own palette (STEVEN turned pink). Not checked: how hard they are (owner).
+- **Next:** virtual matches, or more visitors (PHOEBE's sprite is ready).

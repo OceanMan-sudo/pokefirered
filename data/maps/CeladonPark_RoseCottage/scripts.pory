@@ -11,9 +11,16 @@ const ROSE_COURT_ERIKA = 3
 const ROSE_COURT_KOGA = 4
 const ROSE_COURT_SABRINA = 5
 const ROSE_COURT_BLAINE = 6
+const ROSE_COURT_JANINE = 7
+const ROSE_COURT_CLAIR = 8
+const ROSE_COURT_BRAWLY = 9
+const ROSE_COURT_STEVEN = 10
+const ROSE_COURT_BRENDAN = 11
+const ROSE_COURT_MAY = 12
 const ROSE_COURT_HANG_UP = 100
 const PHONE_LEADERS = 0
 const PHONE_CHALLENGE = 1
+const PHONE_VISITORS = 2
 const LOCALID_ROSE_COURT_CHALLENGER = 3
 const LOCALID_ROSE_COURT_SHOPKEEPER = 4
 # VAR_TEMP_2: the scene that plays on entering
@@ -140,7 +147,7 @@ script RoseCourt_EventScript_WelcomeAllNumbers {
     waitmovement(0)
     applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_Delay48)
     waitmovement(0)
-    msgbox(format("Hold on. You already have all seven?!\pI had a whole speech ready! There were hand gestures!\pWell, that saves us some time. Just ring them up on that pay phone, and they'll come running!\pTalk to me anytime you want your POKéMON patched up. It's on the house!\pOh, and that's our new receptionist over there.", 200))
+    msgbox(format("Hold on. You already have all seven?!\pI had a whole speech ready! There were hand gestures!\pWell, that saves us some time. Just ring them up on that pay phone, and they'll come running!\pOther strong TRAINERS have been dropping off their numbers, too!\pTalk to me anytime you want your POKéMON patched up. It's on the house!\pOh, and that's our new receptionist over there.", 200))
     goto(RoseCourt_EventScript_NewReceptionist)
 }
 
@@ -329,12 +336,14 @@ script RoseCourt_EventScript_PayPhone {
     goto(RoseCourt_EventScript_PhoneMenu)
 }
 
-# LEADERS, CHALLENGE, HANG UP. Visitors and virtual matches come here later (owner)
+# LEADERS, VISITORS, CHALLENGE, HANG UP. Virtual matches come here later (owner)
 script RoseCourt_EventScript_PhoneMenu {
     call(RoseCourt_EventScript_PhoneMenuList)
     switch (var(VAR_RESULT)) {
         case PHONE_LEADERS:
             goto(RoseCourt_EventScript_PhoneLeaders)
+        case PHONE_VISITORS:
+            goto(RoseCourt_EventScript_PhoneVisitors)
         case PHONE_CHALLENGE:
             goto(RoseCourt_EventScript_PhoneChallenge)
     }
@@ -418,8 +427,18 @@ script RoseCourt_EventScript_HangUp {
     return
 }
 
+script RoseCourt_EventScript_PhoneVisitors {
+    call(RoseCourt_EventScript_VisitorNumbers)
+    goto(RoseCourt_EventScript_PhoneCall)
+}
+
 script RoseCourt_EventScript_PhoneLeaders {
     call(RoseCourt_EventScript_PhoneNumbers)
+    goto(RoseCourt_EventScript_PhoneCall)
+}
+
+# VAR_RESULT: who was chosen
+script RoseCourt_EventScript_PhoneCall {
     copyvar(VAR_TEMP_1, VAR_RESULT)
     if (var(VAR_TEMP_1) >= ROSE_COURT_HANG_UP) {
         goto(RoseCourt_EventScript_PhoneMenu)
@@ -452,6 +471,18 @@ script RoseCourt_EventScript_PhoneLeaders {
             goto(RoseCourt_EventScript_Sabrina)
         case ROSE_COURT_BLAINE:
             goto(RoseCourt_EventScript_Blaine)
+        case ROSE_COURT_JANINE:
+            goto(RoseCourt_EventScript_Janine)
+        case ROSE_COURT_CLAIR:
+            goto(RoseCourt_EventScript_Clair)
+        case ROSE_COURT_BRAWLY:
+            goto(RoseCourt_EventScript_Brawly)
+        case ROSE_COURT_STEVEN:
+            goto(RoseCourt_EventScript_Steven)
+        case ROSE_COURT_BRENDAN:
+            goto(RoseCourt_EventScript_Brendan)
+        case ROSE_COURT_MAY:
+            goto(RoseCourt_EventScript_May)
     }
     goto(RoseCourt_EventScript_PhoneExit)
 }
@@ -480,13 +511,71 @@ raw `
 .set ROSE_COURT_KOGA, 4
 .set ROSE_COURT_SABRINA, 5
 .set ROSE_COURT_BLAINE, 6
+.set ROSE_COURT_JANINE, 7
+.set ROSE_COURT_CLAIR, 8
+.set ROSE_COURT_BRAWLY, 9
+.set ROSE_COURT_STEVEN, 10
+.set ROSE_COURT_BRENDAN, 11
+.set ROSE_COURT_MAY, 12
 .set ROSE_COURT_HANG_UP, 100
 
 RoseCourt_EventScript_PhoneMenuList::
 	dynmultipush RoseCourt_Text_PhoneLeaders, 0
+	call RoseCourt_EventScript_TryPushVisitors
 	call RoseCourt_EventScript_TryPushChallenge
 	dynmultipush CeladonCity_DepartmentStore_1F_Text_PhoneHangUp, ROSE_COURT_HANG_UP
 	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+
+@ VISITORS: after the scene for all seven numbers (owner), once one of them is beaten
+RoseCourt_EventScript_TryPushVisitors::
+	goto_if_unset FLAG_PAVILION_CHALLENGE_SCENE, RoseCourt_EventScript_NoVisitors
+	goto_if_defeated TRAINER_KUNOICHI_JANINE, RoseCourt_EventScript_PushVisitors
+	goto_if_defeated TRAINER_LANCE_AND_CLAIR, RoseCourt_EventScript_PushVisitors
+	goto_if_defeated TRAINER_LEADER_BRAWLY, RoseCourt_EventScript_PushVisitors
+	goto_if_defeated TRAINER_CHAMPION_STEVEN, RoseCourt_EventScript_PushVisitors
+	goto_if_ge VAR_BRENDAN_SCENE, 2, RoseCourt_EventScript_PushVisitors
+	goto_if_ge VAR_MAY_SCENE, 2, RoseCourt_EventScript_PushVisitors
+RoseCourt_EventScript_NoVisitors::
+	return
+
+RoseCourt_EventScript_PushVisitors::
+	dynmultipush RoseCourt_Text_PhoneVisitors, 2
+	return
+
+RoseCourt_EventScript_VisitorNumbers::
+	call_if_defeated TRAINER_KUNOICHI_JANINE, RoseCourt_EventScript_PushJanine
+	call_if_defeated TRAINER_LANCE_AND_CLAIR, RoseCourt_EventScript_PushClair
+	call_if_defeated TRAINER_LEADER_BRAWLY, RoseCourt_EventScript_PushBrawly
+	call_if_defeated TRAINER_CHAMPION_STEVEN, RoseCourt_EventScript_PushSteven
+	call_if_ge VAR_BRENDAN_SCENE, 2, RoseCourt_EventScript_PushBrendan
+	call_if_ge VAR_MAY_SCENE, 2, RoseCourt_EventScript_PushMay
+	dynmultipush RoseCourt_Text_PhoneBack, ROSE_COURT_HANG_UP
+	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+
+RoseCourt_EventScript_PushJanine::
+	dynmultipush RoseCourt_Text_PhoneJanine, ROSE_COURT_JANINE
+	return
+
+RoseCourt_EventScript_PushClair::
+	dynmultipush RoseCourt_Text_PhoneClair, ROSE_COURT_CLAIR
+	return
+
+RoseCourt_EventScript_PushBrawly::
+	dynmultipush RoseCourt_Text_PhoneBrawly, ROSE_COURT_BRAWLY
+	return
+
+RoseCourt_EventScript_PushSteven::
+	dynmultipush RoseCourt_Text_PhoneSteven, ROSE_COURT_STEVEN
+	return
+
+RoseCourt_EventScript_PushBrendan::
+	dynmultipush RoseCourt_Text_PhoneBrendan, ROSE_COURT_BRENDAN
+	return
+
+RoseCourt_EventScript_PushMay::
+	dynmultipush RoseCourt_Text_PhoneMay, ROSE_COURT_MAY
 	return
 
 RoseCourt_EventScript_TryPushChallenge::
@@ -551,6 +640,7 @@ RoseCourt_EventScript_PushBlaine::
 `
 
 text RoseCourt_Text_PhoneLeaders { "LEADERS" }
+text RoseCourt_Text_PhoneVisitors { "VISITORS" }
 text RoseCourt_Text_PhoneChallenge { "CHALLENGE" }
 text RoseCourt_Text_PhoneBack { "BACK" }
 
@@ -729,7 +819,156 @@ text RoseCourt_Text_BlaineDefeat {
     format("Snuffed out again!", 200)
 }
 
-# ---------- Shared by every leader ----------
+# ---------- The visitors (owner's teams and lines, 31 December 2026; docs/owner_notes/2026-12-31_pavilion_visitors.md) ----------
+# Called once beaten in their own places. Their teams here are their own trainers, TRAINER_VISITOR_*
+
+text RoseCourt_Text_PhoneJanine { "JANINE" }
+text RoseCourt_Text_PhoneClair { "CLAIR" }
+text RoseCourt_Text_PhoneBrawly { "BRAWLY" }
+text RoseCourt_Text_PhoneSteven { "STEVEN" }
+text RoseCourt_Text_PhoneBrendan { "BRENDAN" }
+text RoseCourt_Text_PhoneMay { "MAY" }
+
+# ---------- JANINE ----------
+
+script RoseCourt_EventScript_Janine {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("{PLAYER}? You're on! I'll be right there!", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_JANINE)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("I told my father I'd beat you today.\pHe wished me luck.\pI won't need it!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_JANINE, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_JanineDefeat)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("First you, then my father!\pI'll beat you both. Just watch!", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_JanineDefeat {
+    format("I spoke too soon!", 200)
+}
+
+# ---------- CLAIR ----------
+
+script RoseCourt_EventScript_Clair {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("So, {PLAYER}. You're ready to face me alone?\pVery well. I'll be there.", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_CLAIR)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Remember what I told you?\pI said I hadn't given up on beating you.\pLANCE isn't here today. Let's see how you fare against me!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_CLAIR, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_ClairDefeat)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Well? What are you waiting for?\pI said you won, didn't I?\p…You battled beautifully, {PLAYER}.", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_ClairDefeat {
+    format("I concede. You win.", 200)
+}
+
+# ---------- BRAWLY ----------
+
+script RoseCourt_EventScript_Brawly {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hey, {PLAYER}! A battle?\pHang loose, dude! I'm on my way!", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BRAWLY)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("BRUNO and I were sparring in the surf when you called.\pI had him on the ropes, too!\pThen this huge wave came along and took us both out!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_BRAWLY, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_BrawlyDefeat)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Heh! I got so caught up in my own attack, I never saw yours coming!\pMan, that's twice today!", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_BrawlyDefeat {
+    format("Whoa! Total wipeout!", 200)
+}
+
+# ---------- STEVEN ----------
+
+script RoseCourt_EventScript_Steven {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hello, {PLAYER}. STEVEN speaking.\pA chance to battle you again? I'd be delighted.", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_STEVEN)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Have you ever held a rare stone up to the light?\pGive it the slightest turn, and a color you never suspected was there comes shining through.\pI wonder what I'll see in your POKéMON today.", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_STEVEN, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_StevenDefeat)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("I thought I knew just what your POKéMON could do.\pIt seems I was admiring the stone from only one side.\pThank you, {PLAYER}. I do hope you'll call again.", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_StevenDefeat {
+    format("What a splendid battle!", 200)
+}
+
+# ---------- BRENDAN ----------
+
+script RoseCourt_EventScript_Brendan {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Hey, {PLAYER}! I just finished checking the tide tables.\pSure, I'll come battle you!", 200))
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BRENDAN_EMERALD)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("You know, I can tell you just when the tide will turn off the coast of HOENN.\pI've beaten the best TRAINERS in HOENN, too.\pBut I'm still no good at guessing what you'll do next!", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    if (var(VAR_BIRCH_STARTER) == 3) { # TORCHIC
+        trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_BRENDAN_2, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_BrendanDefeat)
+    } elif (var(VAR_BIRCH_STARTER) == 4) { # MUDKIP
+        trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_BRENDAN_3, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_BrendanDefeat)
+    } else {
+        trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_BRENDAN, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_BrendanDefeat)
+    }
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("I had you right where I wanted you. At least, I thought I did!\pNext time, let's see how good you are at reading my moves!", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_BrendanDefeat {
+    format("When did you get ahead of me?!", 200)
+}
+
+# ---------- MAY ----------
+
+script RoseCourt_EventScript_May {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("Oh, {PLAYER}! You want to battle?\pYou just said my favorite words! I'll be right over!", 200))
+    # The pink slot is the GYM GUY's
+    setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MAY_GREEN_SLOT)
+    call(RoseCourt_EventScript_LeaderArrives)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("PROF. BIRCH told me to take a break from my research.\pSo I thought I'd go out and find some POKéMON…\p…Which is exactly what I do for research!\pGood thing you called, huh?", 200))
+    closemessage
+    call(RoseCourt_EventScript_StepUp)
+    if (var(VAR_BIRCH_STARTER) == 3) { # TORCHIC
+        trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_MAY_2, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_MayDefeat)
+    } elif (var(VAR_BIRCH_STARTER) == 4) { # MUDKIP
+        trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_MAY_3, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_MayDefeat)
+    } else {
+        trainerbattle(TRAINER_BATTLE_SINGLE_NO_INTRO_TEXT, TRAINER_VISITOR_MAY, LOCALID_ROSE_COURT_VISITOR, RoseCourt_Text_MayDefeat)
+    }
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(format("That was fun! I can't wait to tell the PROFESSOR!\pOh, I'd better jot down a few things before I forget…\p…There I go again!", 200))
+    goto(RoseCourt_EventScript_LeaderLeaves)
+}
+
+text RoseCourt_Text_MayDefeat {
+    format("No way! I was so close!", 200)
+}
+
+# ---------- Shared by every leader and visitor ----------
 
 # The player walks onto the court while the screen is black: from the phone (10, 2) to (5, 8). The leader comes in
 # at the door mat (12, 10) and goes round the court to (5, 4)
