@@ -2477,11 +2477,11 @@ RoseCourt_EventScript_Brawly_Text_0:
 
 RoseCourt_EventScript_Brawly_Text_1:
 # 882 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "BRUNO and I were sparring in the\n"
-	.string "surf when you called.\p"
-	.string "I had him on the ropes, too!\p"
+	.string "I was out surfing when you\n"
+	.string "called.\p"
+	.string "I was on a roll, too!\p"
 	.string "Then this huge wave came along and\n"
-	.string "took us both out!$"
+	.string "took me out!$"
 
 RoseCourt_EventScript_Brawly_Text_2:
 # 887 "data/maps/CeladonPark_RoseCottage/scripts.pory"

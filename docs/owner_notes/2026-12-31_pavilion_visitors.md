@@ -63,3 +63,4 @@
 - Save "trophy won" in flags of their own, so a visitor added later can't take a trophy or star away again.
 - Suggestion: bronze for the leaders, silver for the visitors, gold for both, along the PAVILION's back wall left of the phone, each with a plaque to read.
 - Not settled: an item for each visitor's first win, and those items in the shop afterwards (Claude's idea; he hasn't said).
+- **BRAWLY's arrival no longer mentions BRUNO** (owner, 1 January, because their event is being reworked): "I was out surfing when you called. / I was on a roll, too! / Then this huge wave came along and took me out!" (Claude's wording.)
