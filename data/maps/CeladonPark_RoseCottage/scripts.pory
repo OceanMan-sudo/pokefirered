@@ -142,7 +142,12 @@ script RoseCourt_EventScript_AllNumbers {
     call(RoseCourt_EventScript_GymGuyNotices)
     msgbox("Yo, champ! Get over here!")
     call(RoseCourt_EventScript_WalkToCounter)
-    msgbox(format("You did it! You've got the number of every GYM LEADER in KANTO!\pWord's gotten out, too. This place is really taking off! Other strong TRAINERS are coming by to drop off their numbers for a battle!\pWe're so busy, we even have a new receptionist!", 200))
+    msgbox(format("You did it! You've got the number of every GYM LEADER in KANTO!\pWord's gotten out, too. This place is really taking off! Other strong TRAINERS are coming by to drop off their numbers for a battle!", 200))
+    specialvar(VAR_RESULT, PavilionChallenge_AreAllVisitorsBeaten)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("And you've beaten all nine of our VISITORS, too?! Champ, is there anyone left?!", 200))
+    }
+    msgbox(format("We're so busy, we even have a new receptionist!", 200))
     goto(RoseCourt_EventScript_NewReceptionist)
 }
 
@@ -162,7 +167,14 @@ script RoseCourt_EventScript_WelcomeAllNumbers {
     waitmovement(0)
     applymovement(LOCALID_ROSE_COURT_GYM_GUY, Common_Movement_Delay48)
     waitmovement(0)
-    msgbox(format("Hold on. You already have all seven?!\pI had a whole speech ready! There were hand gestures!\pWell, that saves us some time. Just ring them up on that pay phone, and they'll come running!\pOther strong TRAINERS have been dropping off their numbers, too!\pTalk to me anytime you want your POKéMON patched up. It's on the house!\pOh, and that's our new receptionist over there.", 200))
+    msgbox(format("Hold on. You already have all seven?!\pI had a whole speech ready! There were hand gestures!\pWell, that saves us some time. Just ring them up on that pay phone, and they'll come running!", 200))
+    specialvar(VAR_RESULT, PavilionChallenge_AreAllVisitorsBeaten)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("And you've beaten all nine of our VISITORS, too?! Champ, is there anyone left?!", 200))
+    } else {
+        msgbox(format("Other strong TRAINERS have been dropping off their numbers, too!", 200))
+    }
+    msgbox(format("Talk to me anytime you want your POKéMON patched up. It's on the house!\pOh, and that's our new receptionist over there.", 200))
     goto(RoseCourt_EventScript_NewReceptionist)
 }
 
@@ -490,7 +502,9 @@ script RoseCourt_EventScript_GymGuy {
         msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThere are powerful TRAINERS out there all over KANTO. Beat one, and you'll get their number!", 200))
     } elif (flag(FLAG_PAVILION_CHALLENGE_SCENE)) {
         call(RoseCourt_EventScript_WhichSetsWon)
-        if (var(VAR_TEMP_3) == TRUE && var(VAR_TEMP_4) == TRUE) {
+        if (!flag(FLAG_PAVILION_CHALLENGE_OFFERED)) {
+            msgbox(format("Yo, CHAMPION! Have you talked to that receptionist yet? He keeps looking over here. Please, go and see what he wants!", 200))
+        } elif (var(VAR_TEMP_3) == TRUE && var(VAR_TEMP_4) == TRUE) {
             msgbox(format("Yo, CHAMPION! You won every last special challenge! LEADERS, VISITORS, all of them!\pI've seen a lot of TRAINERS in my time, and I've never seen anything like it!\pThey'd all love another go, so pick up that phone anytime!", 200))
         } elif (var(VAR_TEMP_3) == TRUE) {
             msgbox(format("Yo, CHAMPION! You won all seven of the LEADERS' special challenges! What a run!\pThe LEADERS can't stop talking about those battles. They'd love another go, so pick up that phone anytime!", 200))

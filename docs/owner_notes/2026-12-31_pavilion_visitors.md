@@ -136,6 +136,7 @@ The owner left the dialogue of the challenge man, the GYM GUY and the seller to 
 7. Second set finished: a line for having won everything. Visitors second: the man says she now sells their items.
 
 - The man's and the GYM GUY's other lines go by which sets are really won (neither, leaders, visitors, both), no longer by the shop's flag.
+- **Two lines added after his question about a first visit with all seven leaders and all nine visitors already beaten (owner approved, 1 January):** in the all-seven scene, either version, the GYM GUY reacts if all nine are beaten ("And you've beaten all nine of our VISITORS, too?! Champ, is there anyone left?!"); until the man has been talked to, the GYM GUY only sends the player to him, because CHALLENGE isn't on the phone yet.
 - **Shopkeeper at (13, 4) facing left** (owner), next to the man; talk to her from (11, 4).
 - Shop prices: the eight visitors' items 10,000 each, LUCKY EGG 20,000. They now sell for half of that.
 - **Temporary:** choosing a visitor's challenge on the phone says "…No one is picking up yet." and costs nothing, until the challenges are built (`RoseCourt_EventScript_PhoneChallengeCall`).
