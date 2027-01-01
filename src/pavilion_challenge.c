@@ -184,6 +184,19 @@ bool32 IsPavilionChallengeWon(u32 challenge)
     return FALSE;
 }
 
+// For the trainer card's fourth star (owner, 1 January 2027)
+bool32 AreAllPavilionChallengesWon(void)
+{
+    u32 i;
+
+    for (i = 0; i < CHALLENGES_COUNT; i++)
+    {
+        if (!IsPavilionChallengeWon(i))
+            return FALSE;
+    }
+    return TRUE;
+}
+
 // Specials: the challenge in VAR_0x8004
 bool16 PavilionChallenge_IsBeaten(void)
 {

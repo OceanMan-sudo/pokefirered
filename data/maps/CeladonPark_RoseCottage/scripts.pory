@@ -40,8 +40,17 @@ const CHALLENGE_LOST = 200
 # For PavilionChallenge_IsSetWon
 const CHALLENGE_SET_LEADERS = 0
 const CHALLENGE_SET_VISITORS = 1
+# The trophies' metatiles in the battle_house tileset (dev_scripts/rose_court/trophies.py): the cup, then its pedestal below.
+# To move one: its two lines in PlaceCups and its sign in map.json
+const METATILE_CHALLENGER_CUP_TOP = 0x328
+const METATILE_CHALLENGER_CUP_BASE = 0x329
+const METATILE_MASTER_CUP_TOP = 0x32A
+const METATILE_MASTER_CUP_BASE = 0x32B
 
 mapscripts CeladonPark_RoseCottage_MapScripts {
+    MAP_SCRIPT_ON_LOAD {
+        call(RoseCourt_EventScript_PlaceCups)
+    }
     MAP_SCRIPT_ON_TRANSITION {
         setflag(FLAG_TEMP_2)
         setflag(FLAG_TEMP_3)
@@ -303,6 +312,43 @@ script RoseCourt_EventScript_WhichSetsWon {
     return
 }
 
+# The trophies (owner, 1 January 2027): the CHALLENGER CUP for the first set of challenges won, whichever it is, the MASTER CUP
+# for the second. Nobody mentions them, they just show up. They go by the wins, so there is no flag for them
+script RoseCourt_EventScript_PlaceCups {
+    call(RoseCourt_EventScript_WhichSetsWon)
+    if (var(VAR_TEMP_3) == TRUE || var(VAR_TEMP_4) == TRUE) {
+        setmetatile(1, 1, METATILE_CHALLENGER_CUP_TOP, TRUE)
+        setmetatile(1, 2, METATILE_CHALLENGER_CUP_BASE, TRUE)
+    }
+    if (var(VAR_TEMP_3) == TRUE && var(VAR_TEMP_4) == TRUE) {
+        setmetatile(3, 1, METATILE_MASTER_CUP_TOP, TRUE)
+        setmetatile(3, 2, METATILE_MASTER_CUP_BASE, TRUE)
+    }
+    return
+}
+
+script RoseCourt_EventScript_ChallengerCup {
+    lockall
+    call(RoseCourt_EventScript_WhichSetsWon)
+    if (var(VAR_TEMP_3) == TRUE || var(VAR_TEMP_4) == TRUE) {
+        if (flag(FLAG_PAVILION_VISITORS_FIRST)) {
+            msgbox(format("It's a gleaming silver trophy.\p“CHALLENGER CUP. Awarded to {PLAYER}, who defeated all nine VISITORS at their very best.”", 200))
+        } else {
+            msgbox(format("It's a gleaming silver trophy.\p“CHALLENGER CUP. Awarded to {PLAYER}, who defeated all seven KANTO LEADERS at their very best.”", 200))
+        }
+    }
+    goto(RoseCourt_EventScript_SceneEnd)
+}
+
+script RoseCourt_EventScript_MasterCup {
+    lockall
+    call(RoseCourt_EventScript_WhichSetsWon)
+    if (var(VAR_TEMP_3) == TRUE && var(VAR_TEMP_4) == TRUE) {
+        msgbox(format("It's a magnificent golden trophy. You can see your reflection in it.\p“MASTER CUP. Awarded to {PLAYER}, who conquered every challenge of the CELADON BATTLE PAVILION.”", 200))
+    }
+    goto(RoseCourt_EventScript_SceneEnd)
+}
+
 # A prize that did not fit in the Bag. VAR_0x8004: its challenge
 script RoseCourt_EventScript_KeptPrize {
     copyvar(VAR_TEMP_1, VAR_0x8004)
@@ -376,8 +422,8 @@ script RoseCourt_EventScript_ChallengeOver {
             msgbox(format("You won't find many of those. Use it well.", 200))
         }
     }
-    # Was that the last one of its set?
-    call(RoseCourt_EventScript_WhichSetsWon)
+    # Was that the last one of its set? Then its trophy is there too (off the screen from here, so it needs no scene)
+    call(RoseCourt_EventScript_PlaceCups)
     if (var(VAR_TEMP_1) <= ROSE_COURT_BLAINE && var(VAR_TEMP_3) == TRUE) {
         call(RoseCourt_EventScript_ManIsThrilled)
         if (var(VAR_TEMP_4) == TRUE) {
