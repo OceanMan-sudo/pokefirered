@@ -45,7 +45,7 @@
 
 ## More visitors (the owner's idea, 1 January 2027, open)
 - KAREN, PHOEBE, BUGSY and maybe one more man.
-- Art: PHOEBE is ready (battle picture and walking sprite). KAREN and BUGSY have neither in the game.
+- Art: **all three are ready in the game (1 January 2027)**, see [below](#karen-and-bugsys-art-and-the-class-sprites-1-january-2027).
 - Claude's suggestions (not decided): NORMAN as the man (battle picture in the files but not registered, overworld sprite in Emerald; no NORMAL-type visitor yet; BRENDAN's father); first battles before the PAVILION: BUGSY at the bug-catching contest, PHOEBE at Five Island's memorial, KAREN somewhere only at night, NORMAN near BIRCH's lab on Four Island.
 - The owner finds NORMAN "kinda boring" and asked for other men, and for women (1 January). Claude's list, nothing decided: EUSINE (favourite; SUICUNE's CRYSTALMERE), FALKNER, GIOVANNI, PRYCE, WALLY; CYNTHIA (walking sprite already in the game), WHITNEY, WINONA, GLACIA.
 - **Challenges for the visitors too?** (owner's question, 1 January, undecided; he likes it as "a fun completionist thing"). Claude's suggestion: one gauntlet instead of a second set of seven-style challenges: several visitors in a row on the PAVILION's court, level 50, no Bag, no healing in between, with their existing teams, one prize. Build it once the line-up is final.
@@ -64,3 +64,11 @@
 - Suggestion: bronze for the leaders, silver for the visitors, gold for both, along the PAVILION's back wall left of the phone, each with a plaque to read.
 - Not settled: an item for each visitor's first win, and those items in the shop afterwards (Claude's idea; he hasn't said).
 - **BRAWLY's arrival no longer mentions BRUNO** (owner, 1 January, so that his character is not all about BRUNO; their TANOBY RUINS event stays as it is): "I was out surfing when you called. / I was on a roll, too! / Then this huge wave came along and took me out!" (Claude's wording.)
+
+## KAREN and BUGSY's art, and the class sprites (1 January 2027)
+- KAREN and BUGSY: the owner's overworld sheets (purplezaffre, aveontrainer) and the last frame of their HeartGold/SoulSilver battle pictures, shrunk to FireRed's size (KAREN 78 to 62 pixels tall, BUGSY 67 to 55). **Waiting for the owner's look.** They are in the game files but placed nowhere, like PHOEBE.
+- Colours: the owner found the HGSS colours more vivid. Measured, KAREN and BUGSY are about as vivid as FireRed's own pictures on average; what stood out was the skin tones. So they use FireRed's own skin colours, 10% less colour and slightly lighter darks. The same, with a smaller skin change, is on JANINE's battle picture ("if it looks good we can apply it to janine"). CLAIR is unchanged (owner).
+- Claude's choice: KAREN's grey overworld hair is now the blue of her battle picture.
+- Class sprites: all 32 EXPERTS, KINDLERS, PKMN RANGERS, PAINTERS and RUIN MANIACS on 17 maps have the owner's sprites, and TRAINER TOWER's too.
+- Checked in an emulator: every one of the 32 at two times of day, and again after opening a menu, with each character's colours compared to their own; the raised hand; battles; KAREN, BUGSY, PHOEBE and JANINE through a whole PAVILION arrival, splash and battle start (standing in for CLAIR). Not played: TRAINER TOWER.
+- Still needed for the three: teams, levels, lines (phone, arriving, defeat, after), where they are first met and beaten, banner colours and songs.

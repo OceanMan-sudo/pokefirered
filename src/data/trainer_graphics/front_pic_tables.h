@@ -160,6 +160,8 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     {.size = 8, .y_offset = 0}, // CASSIDY
     {.size = 8, .y_offset = 1}, // BRENDAN_EMERALD
     {.size = 8, .y_offset = 0}, // CLAIR
+    {.size = 8, .y_offset = 0}, // KAREN
+    {.size = 8, .y_offset = 0}, // BUGSY
 };
 
 const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
@@ -324,6 +326,8 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(CASSIDY, gTrainerFrontPic_Cassidy, 0x800),
     TRAINER_SPRITE(BRENDAN_EMERALD, gTrainerFrontPic_BrendanEmerald, 0x800),
     TRAINER_SPRITE(CLAIR, gTrainerFrontPic_Clair, 0x800),
+    TRAINER_SPRITE(KAREN, gTrainerFrontPic_Karen, 0x800),
+    TRAINER_SPRITE(BUGSY, gTrainerFrontPic_Bugsy, 0x800),
 };
 
 const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
@@ -488,4 +492,6 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(CASSIDY, gTrainerPalette_Cassidy),
     TRAINER_PAL(BRENDAN_EMERALD, gTrainerPalette_BrendanEmerald),
     TRAINER_PAL(CLAIR, gTrainerPalette_Clair),
+    TRAINER_PAL(KAREN, gTrainerPalette_Karen),
+    TRAINER_PAL(BUGSY, gTrainerPalette_Bugsy),
 };

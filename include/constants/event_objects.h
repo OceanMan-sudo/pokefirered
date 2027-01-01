@@ -224,7 +224,15 @@
 #define OBJ_EVENT_GFX_MINUN 212 // CELADON PARK
 #define OBJ_EVENT_GFX_BLAINE_DISGUISE 213 // CINNABAR BEACH and CINNABAR VOLCANO, BLAINE's quest
 #define OBJ_EVENT_GFX_PHOEBE 214 // not placed yet, for the BATTLE PAVILION
-#define NUM_OBJ_EVENT_GFX     215
+#define OBJ_EVENT_GFX_KAREN 215 // for the BATTLE PAVILION, not placed yet
+#define OBJ_EVENT_GFX_BUGSY 216 // for the BATTLE PAVILION, not placed yet
+#define OBJ_EVENT_GFX_PAINTER 217 // the class sprites (owner's, 1 January 2027); shared palettes, so safe on any map
+#define OBJ_EVENT_GFX_PKMN_RANGER_F 218
+#define OBJ_EVENT_GFX_PKMN_RANGER_M 219
+#define OBJ_EVENT_GFX_RUIN_MANIAC 220
+#define OBJ_EVENT_GFX_EXPERT_M 221
+#define OBJ_EVENT_GFX_KINDLER 222 // own palette in the special slot: only on maps with no other special-slot sprite
+#define NUM_OBJ_EVENT_GFX     223
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

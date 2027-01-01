@@ -178,6 +178,8 @@
 #define TRAINER_PIC_CASSIDY               157 // Viridian Gym (owner's picture, 23 December 2026)
 #define TRAINER_PIC_BRENDAN_EMERALD       158 // Seven Island (Emerald's own picture, 28 December 2026)
 #define TRAINER_PIC_CLAIR                 159 // Route 12 gatehouse 2F, beside LANCE (owner's picture, 28 December 2026)
+#define TRAINER_PIC_KAREN                 160 // for the BATTLE PAVILION (owner's picture, 1 January 2027)
+#define TRAINER_PIC_BUGSY                 161 // for the BATTLE PAVILION (owner's picture, 1 January 2027)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

@@ -79,6 +79,14 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Plusle;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Minun;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BlaineDisguise;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Phoebe;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Karen;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Bugsy;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Painter;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PkmnRangerF;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PkmnRangerM;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RuinManiac;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ExpertM;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Kindler;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RuinsResearcher;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gengar;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanBlueSlot;
@@ -430,5 +438,13 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_MINUN]                  = &gObjectEventGraphicsInfo_Minun,
     [OBJ_EVENT_GFX_BLAINE_DISGUISE]        = &gObjectEventGraphicsInfo_BlaineDisguise,
     [OBJ_EVENT_GFX_PHOEBE]                 = &gObjectEventGraphicsInfo_Phoebe,
+    [OBJ_EVENT_GFX_KAREN]                  = &gObjectEventGraphicsInfo_Karen,
+    [OBJ_EVENT_GFX_BUGSY]                  = &gObjectEventGraphicsInfo_Bugsy,
+    [OBJ_EVENT_GFX_PAINTER]                = &gObjectEventGraphicsInfo_Painter,
+    [OBJ_EVENT_GFX_PKMN_RANGER_F]          = &gObjectEventGraphicsInfo_PkmnRangerF,
+    [OBJ_EVENT_GFX_PKMN_RANGER_M]          = &gObjectEventGraphicsInfo_PkmnRangerM,
+    [OBJ_EVENT_GFX_RUIN_MANIAC]            = &gObjectEventGraphicsInfo_RuinManiac,
+    [OBJ_EVENT_GFX_EXPERT_M]               = &gObjectEventGraphicsInfo_ExpertM,
+    [OBJ_EVENT_GFX_KINDLER]                = &gObjectEventGraphicsInfo_Kindler,
     [OBJ_EVENT_GFX_RUINS_RESEARCHER]       = &gObjectEventGraphicsInfo_RuinsResearcher,
 };
