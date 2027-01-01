@@ -4,8 +4,8 @@
 
 ## HO-OH and LUGIA as boss battles (owner, built 1 January 2027, waiting for his test)
 - Both Lv 75, double omniboost, SAFEGUARD and MIST that never wear off (`IsVeiledBoss`, shared with RAYQUAZA).
-- **HO-OH:** CHARTI BERRY; SACRED FIRE, SOLAR BEAM, AIR SLASH, EARTHQUAKE. **LUGIA:** COLBUR BERRY; HYDRO PUMP, THUNDER, AEROBLAST, PSYCHIC.
-- **No weather:** he first asked for permanent sun and rain, then dropped both the same day ("hard enough without"). So SOLAR BEAM takes its charging turn and THUNDER has its usual 75% accuracy.
+- **HO-OH:** CHARTI BERRY; SACRED FIRE, THUNDERBOLT, AIR SLASH, EARTHQUAKE (THUNDERBOLT in place of SOLAR BEAM the same day: the owner asked for another powerful coverage move, Claude chose it). **LUGIA:** COLBUR BERRY; HYDRO PUMP, THUNDER, AEROBLAST, PSYCHIC.
+- **No weather:** he first asked for permanent sun and rain, then dropped both the same day ("hard enough without"). So LUGIA's THUNDER has its usual 75% accuracy.
 - FireRed's entrance scenes and the song Second Dark Matter Battle stay. They stay if the player runs or loses; worn down but not caught, they fly off until the next Hall of Fame.
 - **RAYQUAZA** went from Lv 80 to 75 the same day, nothing else changed.
 - Played in an emulator: level, item, moves, boosts, song and no weather for both; MIST and SAFEGUARD after eight turns (HO-OH); back after running; worn down and refused, gone until the Hall of Fame; caught. RAYQUAZA's new level was built, not replayed.

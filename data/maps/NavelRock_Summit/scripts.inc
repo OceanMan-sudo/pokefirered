@@ -63,7 +63,7 @@ NavelRock_Summit_EventScript_HoOh::
 	special RemoveCameraObject
 	seteventmon SPECIES_HO_OH, 75, ITEM_CHARTI_BERRY
 	setvar VAR_0x8004, MOVE_SACRED_FIRE
-	setvar VAR_0x8005, MOVE_SOLAR_BEAM
+	setvar VAR_0x8005, MOVE_THUNDERBOLT
 	setvar VAR_0x8006, MOVE_AIR_SLASH
 	setvar VAR_0x8007, MOVE_EARTHQUAKE
 	special SetWildMonMovesFromVars
