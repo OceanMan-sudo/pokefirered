@@ -144,19 +144,19 @@ The owner left the dialogue of the challenge man, the GYM GUY and the seller to 
 - Checked in an emulator: man first then the ninth visitor; all nine before the man; leaders' set first; visitors' set first; both finished; winning and losing again; a full Bag with two prizes waiting; a real trip to BROCK, won and lost; both stocks; the phone's menus; the new debug options. Not checked: a full Bag with a GOLD CAP (same script as the others).
 
 ### The nine challenges (owner's sheet "Visitor Challenges", built 1 January 2027, waiting for his test)
-- **His sheet is built word for word:** 58 POKeMON, 54 lines, nine places. Every item, ability, nature, EV spread and move was checked. All can be learned; six moves only above level 50 (CLOSE COMBAT on HITMONTOP 56, SPORE on SHROOMISH 54, DESTINY BOND on QWILFISH 53, POWER GEM on CRADILY 54, AGILITY on METANG 56, FLARE BLITZ on BLAZIKEN 54), which the player's own scaled-down POKeMON can have too.
+- **His sheet is built word for word** (three sets changed since, below)**:** 58 POKeMON, 54 lines, nine places. Every item, ability, nature, EV spread and move was checked. All can be learned; six moves only above level 50 (CLOSE COMBAT on HITMONTOP 56, SPORE on SHROOMISH 54, DESTINY BOND on QWILFISH 53, POWER GEM on CRADILY 54, AGILITY on METANG 56, FLARE BLITZ on BLAZIKEN 54), which the player's own scaled-down POKeMON can have too.
 - **One change, the fallback he wrote himself:** BUGSY's spot is (11, 23)/(15, 23), not row 25. By the pond only the player had a reflection: sprites with their own palette have no mirrored one.
 - Places, player / visitor (they then take one step): JANINE Fuchsia Gym (5,2)/(9,2), CLAIR ICEFALL CAVE entrance (15,28)/(19,28), BRAWLY Route 20 (21,8)/(26,8), STEVEN DOTTED HOLE 1F (6,4)/(6,1), BRENDAN VERMILION SEAPATH (14,21)/(14,18), MAY EMBER SPA (11,8)/(15,8), BUGSY above, PHOEBE POKeMON MANSION 3F (10,6)/(14,6), KAREN Indigo Plateau (11,12)/(11,8). No people, triggers or doors on any of the squares. The visitors exist only during their challenge, so KAREN can't meet the credits scene.
 - Songs and splash: the same as at the PAVILION. Payouts: 5,000; STEVEN 10,000; BRENDAN and MAY 3,000.
 - Checked in an emulator, from the phone to the prize: all nine won and lost, and BRENDAN and MAY won in all three starter versions. Teams, natures, EVs and IVs read back from the game; level 50 on both sides; the player's party unchanged afterwards; every line; prizes; colours at four times of day. Not checked: how hard they are, and the credits after a League rematch.
-- Mentioned to the owner, his to decide: TYRANITAR's sandstorm hurts all of KAREN's other POKeMON and weakens VILEPLUME's MOONLIGHT; STEVEN's "these little marks in the stone" has no writing near him on 1F (it is on the door outside and the floors below); BRAWLY and BRENDAN have the same BRELOOM, CLAIR and BRENDAN the same FLYGON.
+- **Changes after his answer (1 January):** ABSOL for KAREN's TYRANITAR, whose sandstorm hurt her own team (owner; set by Claude); BRAWLY's BRELOOM and BRENDAN's FLYGON have sets of their own (Claude's choice, left to him by the owner), so they no longer match BRENDAN's BRELOOM and CLAIR's FLYGON. STEVEN's "little marks in the stone" stays (owner). The table below is the game's, his sheet still has the old three.
 
 | Visitor | Starter | POKeMON | Item | Ability | Nature | EVs | Moves |
 |---|---|---|---|---|---|---|---|
 | Brawly | Any | Hitmontop | Rocky Helmet | Intimidate | Impish | 252 HP / 252 Def / 4 Atk | Close Combat, Mach Punch, Rock Slide, Earthquake |
 | Brawly | Any | Medicham | Choice Scarf | Pure Power | Adamant | 252 Atk / 252 Spe / 4 HP | Hi Jump Kick, Psycho Power, Ice Punch, Thunder Punch |
 | Brawly | Any | Poliwrath | Sitrus Berry | Water Absorb | Adamant | 252 HP / 252 Atk / 4 SpD | Belly Drum, Drain Punch, Waterfall, Ice Punch |
-| Brawly | Any | Breloom | Focus Sash | Technician | Adamant | 252 Atk / 252 Spe / 4 HP | Spore, Bullet Seed, Mach Punch, Swords Dance |
+| Brawly | Any | Breloom | Life Orb | Technician | Adamant | 252 Atk / 252 Spe / 4 HP | Swords Dance, Bullet Seed, Mach Punch, Rock Tomb |
 | Brawly | Any | Machamp | Assault Vest | No Guard | Adamant | 252 HP / 252 Atk / 4 SpD | Dynamic Punch, Rock Slide, Ice Punch, Bullet Punch |
 | Brawly | Any | Hariyama | Flame Orb | Guts | Adamant | 252 HP / 252 Atk / 4 SpD | Close Combat, Facade, Ice Punch, Fake Out |
 | Janine | Any | Qwilfish | Focus Sash | Poison Point | Jolly | 252 Atk / 252 Spe / 4 HP | Spikes, Poison Jab, Waterfall, Destiny Bond |
@@ -179,7 +179,7 @@ The owner left the dialogue of the challenge man, the GYM GUY and the seller to 
 | Steven | Any | Metagross | Life Orb | Clear Body | Adamant | 252 Atk / 252 Spe / 4 HP | Agility, Meteor Mash, Earthquake, Psycho Power |
 | Brendan | Any | Swellow | Flame Orb | Guts | Jolly | 252 Atk / 252 Spe / 4 HP | Protect, Facade, Brave Bird, Quick Attack |
 | Brendan | Any | Breloom | Focus Sash | Technician | Adamant | 252 Atk / 252 Spe / 4 HP | Spore, Bullet Seed, Mach Punch, Swords Dance |
-| Brendan | Any | Flygon | Choice Scarf | Levitate | Jolly | 252 Atk / 252 Spe / 4 HP | Earthquake, Dragon Claw, Rock Slide, Fire Punch |
+| Brendan | Any | Flygon | Expert Belt | Levitate | Jolly | 252 Atk / 252 Spe / 4 HP | Earthquake, Dragon Claw, Fire Punch, Thunder Punch |
 | Brendan | Any | Slaking | Choice Band | Truant | Jolly | 252 Atk / 252 Spe / 4 HP | Double-Edge, Earthquake, Shadow Claw, Rock Slide |
 | Brendan | Any | Latios | Choice Specs | Levitate | Timid | 252 Spe / 252 SpA / 4 HP | Draco Meteor, Psychic, Surf, Thunderbolt |
 | Brendan | Treecko | Blaziken | Life Orb | Speed Boost | Adamant | 252 Atk / 252 Spe / 4 HP | Swords Dance, Flare Blitz, Sky Uppercut, Rock Slide |
@@ -208,6 +208,6 @@ The owner left the dialogue of the challenge man, the GYM GUY and the seller to 
 | Karen | Any | Murkrow | Focus Sash | Super Luck | Jolly | 252 Atk / 252 Spe / 4 HP | Taunt, Night Slash, Brave Bird, Thunder Wave |
 | Karen | Any | Vileplume | Sitrus Berry | Effect Spore | Bold | 252 HP / 252 Def / 4 SpA | Sleep Powder, Giga Drain, Sludge Bomb, Moonlight |
 | Karen | Any | Sneasel | Expert Belt | Inner Focus | Jolly | 252 Atk / 252 Spe / 4 HP | Swords Dance, Icicle Crash, Night Slash, Ice Shard |
-| Karen | Any | Tyranitar | Chople Berry | Sand Stream | Adamant | 252 HP / 252 Atk / 4 SpD | Rock Slide, Crunch, Earthquake, Ice Punch |
+| Karen | Any | Absol | Scope Lens | Super Luck | Adamant | 252 Atk / 252 Spe / 4 HP | Swords Dance, Night Slash, Play Rough, Superpower |
 | Karen | Any | Umbreon | Leftovers | Synchronize | Bold | 252 HP / 252 Def / 4 SpD | Toxic, Wish, Protect, Dark Pulse |
 | Karen | Any | Houndoom | Life Orb | Flash Fire | Timid | 252 Spe / 252 SpA / 4 HP | Nasty Plot, Flamethrower, Dark Pulse, Sludge Bomb |
