@@ -2523,13 +2523,10 @@ RoseCourt_EventScript_Brendan_Text_0:
 
 RoseCourt_EventScript_Brendan_Text_1:
 # 924 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "You know, I can tell you just when\n"
-	.string "the tide will turn off the coast\l"
-	.string "of HOENN.\p"
-	.string "I've beaten the best TRAINERS in\n"
-	.string "HOENN, too.\p"
-	.string "But I'm still no good at guessing\n"
-	.string "what you'll do next!$"
+	.string "You're tough, but I've beaten the\n"
+	.string "best TRAINERS in HOENN.\p"
+	.string "This is my chance to beat the best\n"
+	.string "in KANTO!$"
 
 RoseCourt_EventScript_Brendan_Text_2:
 # 935 "data/maps/CeladonPark_RoseCottage/scripts.pory"

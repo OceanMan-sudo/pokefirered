@@ -33,6 +33,7 @@ Not found in the wild in FireRed. Evolve Metang.
 | Level | Move | Type | Category | Power | Accuracy |
 |---|---|---|---|---|---|
 | 1 | Take Down | Normal | Physical | 90 | 85 |
+| 1 | Psycho Power | Psychic | Physical | 90 | 100 |
 | 20 | Confusion | Psychic | Special | 50 | 100 |
 | 20 | Metal Claw | Steel | Physical | 50 | 100 |
 | 26 | Scary Face | Normal | Status | — | 90 |

@@ -40,6 +40,7 @@ Also keep in mind:
 ## Calls already made
 
 - **OMASTAR has SHELL SMASH at level 1** (owner, 31 December 2026; BROCK uses it in his special challenge). OMANYTE doesn't, so only the move relearner gives it, like OMASTAR's SPIKES.
+- **METAGROSS has PSYCHO POWER at level 1** (owner, 1 January 2027; STEVEN uses it at the BATTLE PAVILION). Only the move relearner gives it; BELDUM and METANG don't have it.
 
 Do not suggest a declined change again without a new reason.
 

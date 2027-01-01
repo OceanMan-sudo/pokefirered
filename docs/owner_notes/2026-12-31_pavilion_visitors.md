@@ -1,6 +1,6 @@
 # BATTLE PAVILION: visitors
 
-**State: started 31 December 2026. All six are built, waiting for the owner's test.**
+**State: started 31 December 2026. All six are built and tested by the owner (1 January 2027); his changes are in. Next: more visitors, below.**
 
 ## The owner's decisions (31 December)
 - For now: JANINE, CLAIR, BRAWLY, BRENDAN, MAY and STEVEN. A couple more come later.
@@ -34,6 +34,16 @@
 ## Built 31 December, waiting for the owner's test
 - All six with his teams and lines; VISITORS on the phone between LEADERS and CHALLENGE, after the all-seven-numbers scene and once one of them is beaten; the GYM GUY's extra sentence.
 - **Claude's choices:** banner colours (JANINE pink, CLAIR teal, BRAWLY orange, STEVEN steel, BRENDAN green, MAY red). Songs: each keeps the one from their first battle, except CLAIR, who has the JOHTO gym song like JANINE (with LANCE it is FireRed's gym song).
-- Payouts for a win: STEVEN 14,800; CLAIR 6,600; JANINE and BRAWLY 6,400; BRENDAN and MAY 4,200.
+- Payouts for a win: STEVEN 14,800; CLAIR 6,600; JANINE 6,300; BRAWLY 6,400; BRENDAN and MAY 4,200.
 - Checked in an emulator: the menu with nobody, one and all six beaten; all ten teams from call to walking out, read back from the game; songs, splash, payouts; three calls in a row. Found and fixed: the splash's pictures took the colours of sprites with their own palette (STEVEN turned pink). Not checked: how hard they are (owner).
-- **Next:** virtual matches, or more visitors (PHOEBE's sprite is ready).
+
+## The owner's changes after testing (built 1 January 2027)
+- STEVEN's METAGROSS: PSYCHO POWER for SHADOW CLAW (PAVILION only; his museum team keeps PSYCHIC and SHADOW CLAW). METAGROSS didn't learn it, so it has it at level 1.
+- JANINE one level lower, "her status as a rookie": 60, 61, 61, 62, 62, 63 (PAVILION only; 58-60 in Fuchsia).
+- BRENDAN's arrival: "You're tough, but I've beaten the best TRAINERS in HOENN. / This is my chance to beat the best in KANTO!"
+- Debug: PROGRESS > BATTLE PAVILION > ALL CHALLENGES WON: all seven won and the shop open, no GOLD CAPS given; warps to the PAVILION.
+
+## More visitors (the owner's idea, 1 January 2027, open)
+- KAREN, PHOEBE, BUGSY and maybe one more man.
+- Art: PHOEBE is ready (battle picture and walking sprite). KAREN and BUGSY have neither in the game.
+- Claude's suggestions (not decided): NORMAN as the man (battle picture in the files but not registered, overworld sprite in Emerald; no NORMAL-type visitor yet; BRENDAN's father); first battles before the PAVILION: BUGSY at the bug-catching contest, PHOEBE at Five Island's memorial, KAREN somewhere only at night, NORMAN near BIRCH's lab on Four Island.

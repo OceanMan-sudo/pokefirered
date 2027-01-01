@@ -6503,6 +6503,7 @@ static const u16 sMetangLevelUpLearnset[] = {
 
 static const u16 sMetagrossLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_TAKE_DOWN),
+    LEVEL_UP_MOVE(1, MOVE_PSYCHO_POWER),
     LEVEL_UP_MOVE(20, MOVE_CONFUSION),
     LEVEL_UP_MOVE(20, MOVE_METAL_CLAW),
     LEVEL_UP_MOVE(26, MOVE_SCARY_FACE),

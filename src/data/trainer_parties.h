@@ -1573,14 +1573,14 @@ static const struct TrainerMonNoItemDefaultMoves sParty_AquaAdminShelly[] = {DUM
 static const struct TrainerMonItemCustomMoves sParty_PavilionVisitorJanine[] = {
     {
         .iv = 255,
-        .lvl = 61,
+        .lvl = 60,
         .species = SPECIES_QWILFISH,
         .heldItem = ITEM_FOCUS_SASH,
         .moves = {MOVE_SPIKES, MOVE_TAUNT, MOVE_WATERFALL, MOVE_DESTINY_BOND},
     },
     {
         .iv = 255,
-        .lvl = 62,
+        .lvl = 61,
         .species = SPECIES_ARIADOS,
         .heldItem = ITEM_SCOPE_LENS,
         .secondAbility = TRUE,
@@ -1588,14 +1588,14 @@ static const struct TrainerMonItemCustomMoves sParty_PavilionVisitorJanine[] = {
     },
     {
         .iv = 255,
-        .lvl = 62,
+        .lvl = 61,
         .species = SPECIES_ARBOK,
         .heldItem = ITEM_ROCKY_HELMET,
         .moves = {MOVE_GLARE, MOVE_CRUNCH, MOVE_POISON_JAB, MOVE_EARTHQUAKE},
     },
     {
         .iv = 255,
-        .lvl = 63,
+        .lvl = 62,
         .species = SPECIES_NIDOQUEEN,
         .heldItem = ITEM_LIFE_ORB,
         .secondAbility = TRUE,
@@ -1603,7 +1603,7 @@ static const struct TrainerMonItemCustomMoves sParty_PavilionVisitorJanine[] = {
     },
     {
         .iv = 255,
-        .lvl = 63,
+        .lvl = 62,
         .species = SPECIES_VENOMOTH,
         .heldItem = ITEM_WIDE_LENS,
         .secondAbility = TRUE,
@@ -1611,7 +1611,7 @@ static const struct TrainerMonItemCustomMoves sParty_PavilionVisitorJanine[] = {
     },
     {
         .iv = 255,
-        .lvl = 64,
+        .lvl = 63,
         .species = SPECIES_CROBAT,
         .heldItem = ITEM_BRIGHT_POWDER,
         .moves = {MOVE_BRAVE_BIRD, MOVE_POISON_FANG, MOVE_CONFUSE_RAY, MOVE_DOUBLE_TEAM},
@@ -1755,7 +1755,7 @@ static const struct TrainerMonItemCustomMoves sParty_PavilionVisitorSteven[] = {
         .lvl = 74,
         .species = SPECIES_METAGROSS,
         .heldItem = ITEM_SHUCA_BERRY,
-        .moves = {MOVE_AGILITY, MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_SHADOW_CLAW},
+        .moves = {MOVE_AGILITY, MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_PSYCHO_POWER},
     },
 };
 

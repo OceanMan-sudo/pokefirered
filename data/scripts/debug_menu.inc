@@ -1096,11 +1096,12 @@ EventScript_DebugPavilion::
 	settrainerflag TRAINER_GYM_CHALLENGE_KOGA
 	settrainerflag TRAINER_GYM_CHALLENGE_SABRINA
 	settrainerflag TRAINER_GYM_CHALLENGE_BLAINE
-	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_PavilionScene, DebugMenu_Text_PavilionFirst, DebugMenu_Text_PavilionWin, DebugMenu_Text_PavilionLose, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_PavilionScene, DebugMenu_Text_PavilionFirst, DebugMenu_Text_PavilionWin, DebugMenu_Text_PavilionLose, DebugMenu_Text_PavilionAllWon, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugPavilionScene
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugPavilionFirst
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugPavilionWin
 	goto_if_eq VAR_RESULT, 3, EventScript_DebugPavilionLose
+	goto_if_eq VAR_RESULT, 4, EventScript_DebugPavilionAllWon
 	goto EventScript_DebugProgress
 
 EventScript_DebugPavilionScene::
@@ -1121,6 +1122,26 @@ EventScript_DebugPavilionReset::
 	clearflag FLAG_BEAT_PAVILION_CHALLENGE_BLAINE
 	clearflag FLAG_PAVILION_SHOP_OPEN
 	clearflag FLAG_PAVILION_SHOP_MET
+	setvar VAR_PAVILION_CHALLENGE, 0
+	call EventScript_DebugBeforeWarp
+	warp MAP_CELADON_PARK_ROSE_COTTAGE, 12, 10
+	waitstate
+	releaseall
+	end
+
+@ All seven challenges won and the shop open, without the GOLD CAPS (owner, 1 January 2027)
+EventScript_DebugPavilionAllWon::
+	setflag FLAG_BATTLE_PAVILION_WELCOMED
+	setflag FLAG_PAVILION_CHALLENGE_SCENE
+	setflag FLAG_PAVILION_CHALLENGE_OFFERED
+	setflag FLAG_BEAT_PAVILION_CHALLENGE_BROCK
+	setflag FLAG_BEAT_PAVILION_CHALLENGE_MISTY
+	setflag FLAG_BEAT_PAVILION_CHALLENGE_LT_SURGE
+	setflag FLAG_BEAT_PAVILION_CHALLENGE_ERIKA
+	setflag FLAG_BEAT_PAVILION_CHALLENGE_KOGA
+	setflag FLAG_BEAT_PAVILION_CHALLENGE_SABRINA
+	setflag FLAG_BEAT_PAVILION_CHALLENGE_BLAINE
+	setflag FLAG_PAVILION_SHOP_OPEN
 	setvar VAR_PAVILION_CHALLENGE, 0
 	call EventScript_DebugBeforeWarp
 	warp MAP_CELADON_PARK_ROSE_COTTAGE, 12, 10
@@ -1980,6 +2001,9 @@ DebugMenu_Text_PavilionFirst::
 
 DebugMenu_Text_PavilionWin::
 	.string "WIN NEXT CHALLENGE$"
+
+DebugMenu_Text_PavilionAllWon::
+	.string "ALL CHALLENGES WON$"
 
 DebugMenu_Text_PavilionLose::
 	.string "LOSE A CHALLENGE$"

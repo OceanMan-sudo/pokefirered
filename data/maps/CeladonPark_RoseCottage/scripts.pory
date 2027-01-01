@@ -921,7 +921,7 @@ script RoseCourt_EventScript_Brendan {
     setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BRENDAN_EMERALD)
     call(RoseCourt_EventScript_LeaderArrives)
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("You know, I can tell you just when the tide will turn off the coast of HOENN.\pI've beaten the best TRAINERS in HOENN, too.\pBut I'm still no good at guessing what you'll do next!", 200))
+    msgbox(format("You're tough, but I've beaten the best TRAINERS in HOENN.\pThis is my chance to beat the best in KANTO!", 200))
     closemessage
     call(RoseCourt_EventScript_StepUp)
     if (var(VAR_BIRCH_STARTER) == 3) { # TORCHIC
