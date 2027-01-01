@@ -3125,15 +3125,15 @@ static void TryDoEventsBeforeFirstTurn(void)
                 gBattleMons[boss].statStages[i] = MAX_STAT_STAGE;
         }
         gBattlerAttacker = boss;
-        // SKY PILLAR's RAYQUAZA has SAFEGUARD and MIST for the whole battle (see ENDTURN_MIST and ENDTURN_SAFEGUARD, src/battle_util.c)
-        if (IsRayquazaBoss())
+        // RAYQUAZA, HO-OH and LUGIA have SAFEGUARD and MIST for the whole battle (see ENDTURN_MIST and ENDTURN_SAFEGUARD, src/battle_util.c)
+        if (IsVeiledBoss())
         {
             gSideStatuses[B_SIDE_OPPONENT] |= SIDE_STATUS_MIST | SIDE_STATUS_SAFEGUARD;
             gSideTimers[B_SIDE_OPPONENT].mistTimer = 5;
             gSideTimers[B_SIDE_OPPONENT].mistBattlerId = boss;
             gSideTimers[B_SIDE_OPPONENT].safeguardTimer = 5;
             gSideTimers[B_SIDE_OPPONENT].safeguardBattlerId = boss;
-            BattleScriptPushCursorAndCallback(BattleScript_RayquazaIntro);
+            BattleScriptPushCursorAndCallback(BattleScript_VeiledBossIntro);
             return;
         }
         // CRYSTALMERE's SUICUNE has MIST for the whole battle (see ENDTURN_MIST)

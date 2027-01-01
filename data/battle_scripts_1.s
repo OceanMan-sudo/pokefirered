@@ -4500,14 +4500,14 @@ BattleScript_BossIntro::
 	waitmessage B_WAIT_TIME_LONG
 	end3
 
-BattleScript_RayquazaIntro::
+BattleScript_VeiledBossIntro::
 	printstring STRINGID_BOSSINTRO
 	waitmessage B_WAIT_TIME_LONG
 	setbyte sSTAT_ANIM_PLAYED, FALSE
 	playstatchangeanimation BS_ATTACKER, BIT_ATK | BIT_DEF | BIT_SPEED | BIT_SPATK | BIT_SPDEF, STAT_CHANGE_BY_TWO
 	printstring STRINGID_BOSSSTATSROSE
 	waitmessage B_WAIT_TIME_LONG
-	printstring STRINGID_RAYQUAZAVEIL
+	printstring STRINGID_BOSSVEIL
 	waitmessage B_WAIT_TIME_LONG
 	end3
 

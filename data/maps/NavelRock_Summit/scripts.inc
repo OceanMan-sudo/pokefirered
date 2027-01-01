@@ -32,6 +32,8 @@ NavelRock_Summit_EventScript_TryRemoveHoOh::
 	removeobject LOCALID_HO_OH
 	return
 
+@ HO-OH is a boss battle (owner, 1 January 2027), like DEOXYS: FLAG_BOSS_BATTLE, IsBossBattle in src/battle_util.c.
+@ SAFEGUARD and MIST last all battle (IsVeiledBoss). seteventmon, not setwildbattle: it keeps the fateful-encounter mark.
 NavelRock_Summit_EventScript_HoOh::
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
@@ -59,21 +61,36 @@ NavelRock_Summit_EventScript_HoOh::
 	applymovement LOCALID_HO_OH, Movement_HoOhApproach
 	waitmovement 0
 	special RemoveCameraObject
-	seteventmon SPECIES_HO_OH, 70
+	seteventmon SPECIES_HO_OH, 75, ITEM_CHARTI_BERRY
+	setvar VAR_0x8004, MOVE_SACRED_FIRE
+	setvar VAR_0x8005, MOVE_SOLAR_BEAM
+	setvar VAR_0x8006, MOVE_AIR_SLASH
+	setvar VAR_0x8007, MOVE_EARTHQUAKE
+	special SetWildMonMovesFromVars
+	clearflag FLAG_BOSS_EXHAUSTED
+	setflag FLAG_BOSS_BATTLE
 	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	special StartLegendaryBattle
 	waitstate
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	clearflag FLAG_BOSS_BATTLE
 	setvar VAR_LAST_TALKED, LOCALID_HO_OH
 	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, NavelRock_Summit_EventScript_CaughtHoOh
+	goto_if_set FLAG_BOSS_EXHAUSTED, NavelRock_Summit_EventScript_DefeatedHoOh
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, NavelRock_Summit_EventScript_DefeatedHoOh
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, NavelRock_Summit_EventScript_RanFromHoOh
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, NavelRock_Summit_EventScript_RanFromHoOh
+	goto NavelRock_Summit_EventScript_RanFromHoOh
+	end
+
+NavelRock_Summit_EventScript_CaughtHoOh::
+	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_FOUGHT_HO_OH
 	releaseall
 	end
 
+@ Worn down but not caught: it comes back after the next Hall of Fame (EventScript_ResetLegendaries)
 NavelRock_Summit_EventScript_DefeatedHoOh::
+	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_HO_OH_FLEW_AWAY
 	setvar VAR_0x8004, SPECIES_HO_OH
 	goto EventScript_MonFlewAway

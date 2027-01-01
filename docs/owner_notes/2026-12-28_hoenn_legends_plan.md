@@ -112,7 +112,7 @@ Built to his plan and answers (next section), with his edited dialogue.
 - **MASTER BALL:** BIRCH's thanks once RAYQUAZA has been met and he is told (owner offered "second MASTER BALL or something simpler"; Claude chose the MASTER BALL). With a full BAG he keeps it.
 - **SKY PILLAR:** Emerald's island, five floors and summit. Left out: the small cave between the beach and the tower (its two mouths lead straight to each other), all cracked floors, and one rock on 4F, (1, 4). The tower door is always open. The sailor (16, 22) sails anywhere.
 - **Wild POKeMON (1F, 3F and 5F only, as in Emerald):** SABLEYE 50-51 (30%), GOLBAT 51 (30%), CLAYDOL 52-54 (25%; 19% on 5F), BANETTE 53-54 (15%), ALTARIA 54 (6%, 5F only).
-- **RAYQUAZA:** Lv 80, DRAGON FANG, +2 in every stat, MIST and SAFEGUARD never wear off. OUTRAGE, EXTREMESPEED, FLAMETHROWER, SURF. OUTRAGE's confusion still works on it. FAIRY types are immune to OUTRAGE, ICE hits it four times as hard, HAZE clears its boosts.
+- **RAYQUAZA:** Lv 75 (80 until 1 January 2027, owner), DRAGON FANG, +2 in every stat, MIST and SAFEGUARD never wear off. OUTRAGE, EXTREMESPEED, FLAMETHROWER, SURF. OUTRAGE's confusion still works on it. FAIRY types are immune to OUTRAGE, ICE hits it four times as hard, HAZE clears its boosts.
 - **Claude's own lines, for the owner to check:** "RAYQUAZA has awakened!", "RAYQUAZA flew back into the sky!", "SAFEGUARD and MIST protect RAYQUAZA!", BIRCH's MASTER BALL lines, and the drafts the owner left as they were.
 - **NAVEL ROCK and BIRTH ISLAND** are now in VERMILION's one list, for whoever could already go (before, a separate first menu).
 - Debug menu: LEGENDARY > RAYQUAZA (the summit).

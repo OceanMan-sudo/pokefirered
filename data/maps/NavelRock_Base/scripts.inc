@@ -29,6 +29,8 @@ NavelRock_Base_EventScript_TryRemoveLugia::
 	removeobject LOCALID_LUGIA
 	return
 
+@ LUGIA is a boss battle (owner, 1 January 2027), like DEOXYS: FLAG_BOSS_BATTLE, IsBossBattle in src/battle_util.c.
+@ SAFEGUARD and MIST last all battle (IsVeiledBoss). seteventmon, not setwildbattle: it keeps the fateful-encounter mark.
 NavelRock_Base_EventScript_Lugia::
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
@@ -55,20 +57,35 @@ NavelRock_Base_EventScript_Lugia::
 	playmoncry SPECIES_LUGIA, CRY_MODE_ENCOUNTER
 	waitmoncry
 	delay 20
-	seteventmon SPECIES_LUGIA, 70
+	seteventmon SPECIES_LUGIA, 75, ITEM_COLBUR_BERRY
+	setvar VAR_0x8004, MOVE_HYDRO_PUMP
+	setvar VAR_0x8005, MOVE_THUNDER
+	setvar VAR_0x8006, MOVE_AEROBLAST
+	setvar VAR_0x8007, MOVE_PSYCHIC
+	special SetWildMonMovesFromVars
+	clearflag FLAG_BOSS_EXHAUSTED
+	setflag FLAG_BOSS_BATTLE
 	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	special StartLegendaryBattle
 	waitstate
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	clearflag FLAG_BOSS_BATTLE
 	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, NavelRock_Base_EventScript_CaughtLugia
+	goto_if_set FLAG_BOSS_EXHAUSTED, NavelRock_Base_EventScript_DefeatedLugia
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, NavelRock_Base_EventScript_DefeatedLugia
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, NavelRock_Base_EventScript_RanFromLugia
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, NavelRock_Base_EventScript_RanFromLugia
+	goto NavelRock_Base_EventScript_RanFromLugia
+	end
+
+NavelRock_Base_EventScript_CaughtLugia::
+	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_FOUGHT_LUGIA
 	release
 	end
 
+@ Worn down but not caught: it comes back after the next Hall of Fame (EventScript_ResetLegendaries)
 NavelRock_Base_EventScript_DefeatedLugia::
+	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_LUGIA_FLEW_AWAY
 	setvar VAR_0x8004, SPECIES_LUGIA
 	goto EventScript_MonFlewAway

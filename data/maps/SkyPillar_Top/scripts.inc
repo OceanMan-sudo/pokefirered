@@ -1,7 +1,7 @@
 .equ LOCALID_SKY_PILLAR_RAYQUAZA, 1
 
 @ SKY PILLAR's summit (owner, 28 December 2026): Emerald's scene of RAYQUAZA waking up, but it attacks instead of flying off.
-@ A boss battle (FLAG_BOSS_BATTLE) like GROUDON and KYOGRE: Lv 80, +2 to its five stats, SAFEGUARD and MIST all battle
+@ A boss battle (FLAG_BOSS_BATTLE) like GROUDON and KYOGRE: Lv 75, +2 to its five stats, SAFEGUARD and MIST all battle
 @ (TryDoEventsBeforeFirstTurn, src/battle_main.c). FLAG_FOUGHT_RAYQUAZA: caught, or worn down and left; back after every Hall of
 @ Fame until it is caught. FLAG_MET_RAYQUAZA: BIRCH, BRENDAN and MAY talk about it. FLAG_TEMP_2 hides it when it is gone.
 SkyPillar_Top_MapScripts::
@@ -68,7 +68,7 @@ SkyPillar_Top_EventScript_Rayquaza::
 	waitmessage
 	waitbuttonpress
 	textcolor NPC_TEXT_COLOR_DEFAULT
-	setwildbattle SPECIES_RAYQUAZA, 80, ITEM_DRAGON_FANG
+	setwildbattle SPECIES_RAYQUAZA, 75, ITEM_DRAGON_FANG
 	setvar VAR_0x8004, MOVE_OUTRAGE
 	setvar VAR_0x8005, MOVE_EXTREME_SPEED
 	setvar VAR_0x8006, MOVE_FLAMETHROWER

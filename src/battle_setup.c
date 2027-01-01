@@ -377,7 +377,8 @@ void StartLegendaryBattle(void)
     gBattleTypeFlags = BATTLE_TYPE_LEGENDARY | BATTLE_TYPE_LEGENDARY_FRLG;
     species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
     if (FlagGet(FLAG_BOSS_BATTLE) && species != SPECIES_GROUDON && species != SPECIES_KYOGRE && species != SPECIES_RAYQUAZA
-     && species != SPECIES_RAIKOU && species != SPECIES_ENTEI && species != SPECIES_SUICUNE) // boss battles (Power Plant ZAPDOS) use the Deoxys theme
+     && species != SPECIES_RAIKOU && species != SPECIES_ENTEI && species != SPECIES_SUICUNE
+     && species != SPECIES_HO_OH && species != SPECIES_LUGIA) // boss battles (Power Plant ZAPDOS) use the Deoxys theme
         species = SPECIES_DEOXYS;
     switch (species)
     {

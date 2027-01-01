@@ -599,7 +599,7 @@ u8 DoFieldEndTurnEffects(void)
             {
                 side = gBattleStruct->turnSideTracker;
                 gActiveBattler = gBattlerAttacker = gSideTimers[side].mistBattlerId;
-                if (side == B_SIDE_OPPONENT && (IsRayquazaBoss() || IsSuicuneBoss()))
+                if (side == B_SIDE_OPPONENT && (IsVeiledBoss() || IsSuicuneBoss()))
                     ; // never wears off
                 else if (gSideTimers[side].mistTimer != 0 && --gSideTimers[side].mistTimer == 0)
                 {
@@ -624,7 +624,7 @@ u8 DoFieldEndTurnEffects(void)
             {
                 side = gBattleStruct->turnSideTracker;
                 gActiveBattler = gBattlerAttacker = gSideTimers[side].safeguardBattlerId;
-                if (gSideStatuses[side] & SIDE_STATUS_SAFEGUARD && !(side == B_SIDE_OPPONENT && IsRayquazaBoss()))
+                if (gSideStatuses[side] & SIDE_STATUS_SAFEGUARD && !(side == B_SIDE_OPPONENT && IsVeiledBoss()))
                 {
                     if (--gSideTimers[side].safeguardTimer == 0)
                     {
@@ -3770,10 +3770,15 @@ bool8 IsBossExhausted(void)
     return IsBossBattle() && gBattleStruct->bossExhausted;
 }
 
-// SKY PILLAR (28 December 2026): SAFEGUARD and MIST never wear off
-bool8 IsRayquazaBoss(void)
+// SAFEGUARD and MIST never wear off: SKY PILLAR's RAYQUAZA (28 December 2026), NAVEL ROCK's HO-OH and LUGIA (1 January 2027)
+bool8 IsVeiledBoss(void)
 {
-    return IsBossBattle() && GetMonData(&gEnemyParty[0], MON_DATA_SPECIES) == SPECIES_RAYQUAZA;
+    u16 species;
+
+    if (!IsBossBattle())
+        return FALSE;
+    species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
+    return species == SPECIES_RAYQUAZA || species == SPECIES_HO_OH || species == SPECIES_LUGIA;
 }
 
 // CRYSTALMERE (29 December 2026): MIST never wears off

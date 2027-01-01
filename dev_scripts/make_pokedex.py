@@ -355,6 +355,8 @@ for _sp, _lo, _hi, _pct in re.findall(r"\{SPECIES_(\w+),\s*(\d+), (\d+),\s*(\d+)
     OTHER.setdefault(_sp, set()).add("Celadon Park's bug-catching contest, levels %s–%s, %s%%" % (_lo, _hi, _pct))
 OTHER["BELDUM"] = {"Gift: Pewter Museum 2F, level 5 (STEVEN, for showing him a DEOXYS)"}
 OTHER.setdefault("DEOXYS", set()).add("Battle: Birth Island, level 70, boss battle, holding a Lum Berry (AURORATICKET from STEVEN, Pewter Museum 2F)")
+OTHER.setdefault("LUGIA", set()).add("Battle: Navel Rock, base, level 75, boss battle, holding a Colbur Berry (MYSTIC TICKET from the Route 5 card shop)")
+OTHER.setdefault("HO_OH", set()).add("Battle: Navel Rock, summit, level 75, boss battle, holding a Charti Berry (MYSTIC TICKET from the Route 5 card shop)")
 OTHER.setdefault("CELEBI", set()).add("Gift: Crystalmere, level 30 (GS BALL from PROF. OAK for catching RAIKOU, ENTEI and SUICUNE, then the shrine in Serene Woods)")
 OTHER.setdefault("JIRACHI", set()).add("Gift: Mt. Moon Square, level 5 (at night, once the wishes of the three CLEFAIRY have come true)")
 OTHER.setdefault("MEW", set()).add("Battle: Faraway Island, level 30 (OLD SEA MAP from PROF. OAK for catching the first 150, then the sailor in Vermilion City)")

@@ -412,7 +412,7 @@
 
 #define STRINGID_KYOGRERAIN                 409
 
-#define STRINGID_RAYQUAZAVEIL               410
+#define STRINGID_BOSSVEIL                   410
 // CRYSTALMERE's SUICUNE
 #define STRINGID_SUICUNEMIST                411
 
