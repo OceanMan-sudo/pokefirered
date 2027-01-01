@@ -457,13 +457,13 @@
 #define TRAINER_CHANNELER_ANGELICA               451
 #define TRAINER_CHANNELER_EMILIA                 452
 #define TRAINER_CHANNELER_JENNIFER               453
-#define TRAINER_CHANNELER_1                      454
-#define TRAINER_CHANNELER_2                      455
-#define TRAINER_CHANNELER_3                      456
-#define TRAINER_CHANNELER_4                      457
-#define TRAINER_CHANNELER_5                      458
-#define TRAINER_CHANNELER_6                      459
-#define TRAINER_CHANNELER_7                      460
+#define TRAINER_PAVILION_JANINE           454 // special challenge, 1 January 2027 (was the unused TRAINER_CHANNELER_1); keep these seven together
+#define TRAINER_PAVILION_CLAIR            455 // special challenge, 1 January 2027 (was the unused TRAINER_CHANNELER_2); keep these seven together
+#define TRAINER_PAVILION_BRAWLY           456 // special challenge, 1 January 2027 (was the unused TRAINER_CHANNELER_3); keep these seven together
+#define TRAINER_PAVILION_STEVEN           457 // special challenge, 1 January 2027 (was the unused TRAINER_CHANNELER_4); keep these seven together
+#define TRAINER_PAVILION_BUGSY            458 // special challenge, 1 January 2027 (was the unused TRAINER_CHANNELER_5); keep these seven together
+#define TRAINER_PAVILION_PHOEBE           459 // special challenge, 1 January 2027 (was the unused TRAINER_CHANNELER_6); keep these seven together
+#define TRAINER_PAVILION_KAREN            460 // special challenge, 1 January 2027 (was the unused TRAINER_CHANNELER_7); keep these seven together
 #define TRAINER_CHANNELER_8                      461
 #define TRAINER_CHANNELER_AMANDA                 462
 #define TRAINER_CHANNELER_STACY                  463
@@ -495,12 +495,12 @@
 #define TRAINER_YOUNG_COUPLE_LEA_JED             489
 #define TRAINER_SIS_AND_BRO_LIA_LUC              490
 #define TRAINER_SIS_AND_BRO_LIL_IAN              491
-#define TRAINER_BUG_CATCHER_3                    492
-#define TRAINER_BUG_CATCHER_4                    493
-#define TRAINER_BUG_CATCHER_5                    494
-#define TRAINER_BUG_CATCHER_6                    495
-#define TRAINER_BUG_CATCHER_7                    496
-#define TRAINER_BUG_CATCHER_8                    497
+#define TRAINER_PAVILION_BRENDAN          492 // special challenge, when BIRCH gave you TREECKO, 1 January 2027 (was the unused TRAINER_BUG_CATCHER_3); keep these six together
+#define TRAINER_PAVILION_BRENDAN_2        493 // special challenge, when BIRCH gave you TORCHIC, 1 January 2027 (was the unused TRAINER_BUG_CATCHER_4); keep these six together
+#define TRAINER_PAVILION_BRENDAN_3        494 // special challenge, when BIRCH gave you MUDKIP, 1 January 2027 (was the unused TRAINER_BUG_CATCHER_5); keep these six together
+#define TRAINER_PAVILION_MAY              495 // special challenge, when BIRCH gave you TREECKO, 1 January 2027 (was the unused TRAINER_BUG_CATCHER_6); keep these six together
+#define TRAINER_PAVILION_MAY_2            496 // special challenge, when BIRCH gave you TORCHIC, 1 January 2027 (was the unused TRAINER_BUG_CATCHER_7); keep these six together
+#define TRAINER_PAVILION_MAY_3            497 // special challenge, when BIRCH gave you MUDKIP, 1 January 2027 (was the unused TRAINER_BUG_CATCHER_8); keep these six together
 #define TRAINER_YOUNGSTER_BEN_3                  498
 #define TRAINER_YOUNGSTER_BEN_4                  499
 #define TRAINER_YOUNGSTER_CHAD_2                 500

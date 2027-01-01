@@ -690,7 +690,7 @@ s32 GetGymChallengeLeader(u16 trainerId)
     s32 i;
 
     // The same leaders in the special challenges: same song, splash and ground
-    if (IsPavilionChallengeTrainer(trainerId))
+    if (trainerId >= TRAINER_PAVILION_BROCK && trainerId <= TRAINER_PAVILION_BLAINE)
         return trainerId - TRAINER_PAVILION_BROCK;
     for (i = 0; i < (s32)ARRAY_COUNT(sGymChallengeLeaders); i++)
     {
@@ -701,32 +701,46 @@ s32 GetGymChallengeLeader(u16 trainerId)
 }
 
 // The BATTLE PAVILION's other visitors, in the order of MUGSHOT_JANINE onwards (include/battle_transition.h).
-// Each can be called once beaten in their own place, with a team of their own for the PAVILION (31 December 2026)
+// Each can be called once beaten in their own place, with a team of their own for the PAVILION (31 December 2026),
+// and another for the special challenge (1 January 2027)
 s32 GetPavilionVisitor(u16 trainerId)
 {
     switch (trainerId)
     {
     case TRAINER_VISITOR_JANINE:
+    case TRAINER_PAVILION_JANINE:
         return 0;
     case TRAINER_VISITOR_CLAIR:
+    case TRAINER_PAVILION_CLAIR:
         return 1;
     case TRAINER_VISITOR_BRAWLY:
+    case TRAINER_PAVILION_BRAWLY:
         return 2;
     case TRAINER_VISITOR_STEVEN:
+    case TRAINER_PAVILION_STEVEN:
         return 3;
     case TRAINER_VISITOR_BRENDAN:
+    case TRAINER_PAVILION_BRENDAN:
     case TRAINER_VISITOR_BRENDAN_2:
+    case TRAINER_PAVILION_BRENDAN_2:
     case TRAINER_VISITOR_BRENDAN_3:
+    case TRAINER_PAVILION_BRENDAN_3:
         return 4;
     case TRAINER_VISITOR_MAY:
+    case TRAINER_PAVILION_MAY:
     case TRAINER_VISITOR_MAY_2:
+    case TRAINER_PAVILION_MAY_2:
     case TRAINER_VISITOR_MAY_3:
+    case TRAINER_PAVILION_MAY_3:
         return 5;
     case TRAINER_VISITOR_BUGSY:
+    case TRAINER_PAVILION_BUGSY:
         return 6;
     case TRAINER_VISITOR_PHOEBE:
+    case TRAINER_PAVILION_PHOEBE:
         return 7;
     case TRAINER_VISITOR_KAREN:
+    case TRAINER_PAVILION_KAREN:
         return 8;
     }
     return -1;

@@ -588,11 +588,6 @@ script RoseCourt_EventScript_PhoneChallenge {
 }
 
 script RoseCourt_EventScript_PhoneChallengeCall {
-    # TEMPORARY, until the visitors' challenges are built
-    if (var(VAR_TEMP_1) > ROSE_COURT_BLAINE) {
-        msgbox(format("…No one is picking up yet.", 200))
-        goto(RoseCourt_EventScript_PhoneExit)
-    }
     checkmoney(50)
     if (var(VAR_RESULT) == FALSE) {
         msgbox(CeladonCity_DepartmentStore_1F_Text_PhoneNoMoney)
@@ -649,6 +644,60 @@ script RoseCourt_EventScript_PhoneChallengeCall {
             call(RoseCourt_EventScript_HangUp)
             setvar(VAR_PAVILION_CHALLENGE, 7)
             warp(MAP_CINNABAR_VOLCANO_CRATER, 9, 6)
+        case ROSE_COURT_JANINE:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(PavilionChallenge_Text_JaninePhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 8)
+            warp(MAP_FUCHSIA_CITY_GYM, 5, 2)
+        case ROSE_COURT_CLAIR:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(PavilionChallenge_Text_ClairPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 9)
+            warp(MAP_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE, 15, 28)
+        case ROSE_COURT_BRAWLY:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(PavilionChallenge_Text_BrawlyPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 10)
+            warp(MAP_ROUTE20, 21, 8)
+        case ROSE_COURT_STEVEN:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(PavilionChallenge_Text_StevenPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 11)
+            warp(MAP_SIX_ISLAND_DOTTED_HOLE_1F, 6, 4)
+        case ROSE_COURT_BRENDAN:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(PavilionChallenge_Text_BrendanPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 12)
+            warp(MAP_VERMILION_SEAPATH, 14, 21)
+        case ROSE_COURT_MAY:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(PavilionChallenge_Text_MayPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 13)
+            warp(MAP_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA, 11, 8)
+        case ROSE_COURT_BUGSY:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(PavilionChallenge_Text_BugsyPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 14)
+            warp(MAP_THREE_ISLAND_BERRY_FOREST, 11, 23)
+        case ROSE_COURT_PHOEBE:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(PavilionChallenge_Text_PhoebePhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 15)
+            warp(MAP_POKEMON_MANSION_3F, 10, 6)
+        case ROSE_COURT_KAREN:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(PavilionChallenge_Text_KarenPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 16)
+            warp(MAP_INDIGO_PLATEAU_EXTERIOR, 11, 12)
     }
     waitstate
     releaseall

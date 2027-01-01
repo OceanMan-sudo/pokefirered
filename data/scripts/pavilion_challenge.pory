@@ -1,7 +1,7 @@
 # The gym leaders' special challenges (owner, 31 December 2026; docs/owner_notes/2026-12-31_pavilion_special_challenges.md).
 # The code is in src/pavilion_challenge.c, the phone and the man with the prizes in data/maps/CeladonPark_RoseCottage/scripts.pory.
 # Each leader has six texts: Phone, Before (the battle), Defeat (in battle, the player won), AfterWin, Victory (in battle, the
-# player lost) and AfterLoss. The owner's lines (31 December 2026).
+# player lost) and AfterLoss. The owner's lines (31 December 2026; the visitors', from JANINE on, 1 January 2027).
 
 # Starts by itself when the player arrives at a meeting place. 90 keeps it from starting again
 script PavilionChallenge_EventScript_Scene {
@@ -18,12 +18,22 @@ script PavilionChallenge_EventScript_Scene {
         case 2:
         case 5:
         case 7:
+        case 8:
+        case 9:
+        case 10:
+        case 13:
+        case 14:
+        case 15:
             applymovement(OBJ_EVENT_ID_CAMERA, PavilionChallenge_Movement_CameraRight2)
         case 3:
         case 4:
             applymovement(OBJ_EVENT_ID_CAMERA, PavilionChallenge_Movement_CameraRight1)
         case 6:
+        case 11:
+        case 12:
             applymovement(OBJ_EVENT_ID_CAMERA, PavilionChallenge_Movement_CameraUp1)
+        case 16:
+            applymovement(OBJ_EVENT_ID_CAMERA, PavilionChallenge_Movement_CameraUp2)
     }
     waitmovement(OBJ_EVENT_ID_CAMERA)
     delay(10)
@@ -49,6 +59,24 @@ script PavilionChallenge_EventScript_Scene {
             goto(PavilionChallenge_EventScript_Sabrina)
         case 7:
             goto(PavilionChallenge_EventScript_Blaine)
+        case 8:
+            goto(PavilionChallenge_EventScript_Janine)
+        case 9:
+            goto(PavilionChallenge_EventScript_Clair)
+        case 10:
+            goto(PavilionChallenge_EventScript_Brawly)
+        case 11:
+            goto(PavilionChallenge_EventScript_Steven)
+        case 12:
+            goto(PavilionChallenge_EventScript_Brendan)
+        case 13:
+            goto(PavilionChallenge_EventScript_May)
+        case 14:
+            goto(PavilionChallenge_EventScript_Bugsy)
+        case 15:
+            goto(PavilionChallenge_EventScript_Phoebe)
+        case 16:
+            goto(PavilionChallenge_EventScript_Karen)
     }
     goto(PavilionChallenge_EventScript_Leave)
 }
@@ -75,7 +103,7 @@ script PavilionChallenge_EventScript_StepUp {
     return
 }
 
-# SABRINA stands above the player
+# SABRINA, STEVEN, BRENDAN and KAREN stand above the player
 script PavilionChallenge_EventScript_StepUpVertical {
     closemessage
     special(Overworld_FadeOutMapMusic)
@@ -93,6 +121,7 @@ movement PavilionChallenge_Movement_CameraRight3 { walk_faster_right * 3 }
 movement PavilionChallenge_Movement_CameraRight2 { walk_faster_right * 2 }
 movement PavilionChallenge_Movement_CameraRight1 { walk_faster_right }
 movement PavilionChallenge_Movement_CameraUp1 { walk_faster_up }
+movement PavilionChallenge_Movement_CameraUp2 { walk_faster_up * 2 }
 
 movement PavilionChallenge_Movement_StepRight { walk_right }
 movement PavilionChallenge_Movement_StepLeft { walk_left }
@@ -285,3 +314,240 @@ text PavilionChallenge_Text_BlaineDefeat { format("YEOWCH! Now that's what I cal
 text PavilionChallenge_Text_BlaineAfterWin { format("To think that the POKéMON that once saved my life would someday battle by my side…\pAnd that I'd live to see a TRAINER capable of defeating us both!\pHah! What a wonderful thing it is to grow old!", 200) }
 text PavilionChallenge_Text_BlaineVictory { format("Hah! Still too hot to handle!", 200) }
 text PavilionChallenge_Text_BlaineAfterLoss { format("Here's a little quiz for you, {PLAYER}!\pWhat burns brighter with every defeat?\p…\pA true TRAINER's fighting spirit!\pHah! I'll be expecting another call!", 200) }
+
+# ---------- JANINE ----------
+
+script PavilionChallenge_EventScript_Janine {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(PavilionChallenge_Text_JanineBefore)
+    call(PavilionChallenge_EventScript_StepUp)
+    trainerbattle_earlyrival(TRAINER_PAVILION_JANINE, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_JanineDefeat, PavilionChallenge_Text_JanineVictory)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    if (var(VAR_RESULT) == FALSE) {
+        setvar(VAR_PAVILION_CHALLENGE, 108)
+        msgbox(PavilionChallenge_Text_JanineAfterWin)
+    } else {
+        setvar(VAR_PAVILION_CHALLENGE, 208)
+        msgbox(PavilionChallenge_Text_JanineAfterLoss)
+    }
+    goto(PavilionChallenge_EventScript_Leave)
+}
+
+text PavilionChallenge_Text_JaninePhone { format("A challenge? I accept!\pMeet me at FUCHSIA GYM!", 200) }
+text PavilionChallenge_Text_JanineBefore { format("Go on. Stand where the challengers stand.\pI'll stand here.\p…I've wanted to say that for ages!", 200) }
+text PavilionChallenge_Text_JanineDefeat { format("Aw! I had you!", 200) }
+text PavilionChallenge_Text_JanineAfterWin { format("You know what I could see from here?\pEvery time you looked at your POKéMON, they looked right back.\pI wonder if FATHER noticed that, too.", 200) }
+text PavilionChallenge_Text_JanineVictory { format("I did it! I beat you!", 200) }
+text PavilionChallenge_Text_JanineAfterLoss { format("I thought I'd run straight home and tell FATHER.\p…I think I'll stay here a little longer.", 200) }
+
+# ---------- CLAIR ----------
+
+script PavilionChallenge_EventScript_Clair {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(PavilionChallenge_Text_ClairBefore)
+    call(PavilionChallenge_EventScript_StepUp)
+    trainerbattle_earlyrival(TRAINER_PAVILION_CLAIR, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_ClairDefeat, PavilionChallenge_Text_ClairVictory)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    if (var(VAR_RESULT) == FALSE) {
+        setvar(VAR_PAVILION_CHALLENGE, 109)
+        msgbox(PavilionChallenge_Text_ClairAfterWin)
+    } else {
+        setvar(VAR_PAVILION_CHALLENGE, 209)
+        msgbox(PavilionChallenge_Text_ClairAfterLoss)
+    }
+    goto(PavilionChallenge_EventScript_Leave)
+}
+
+text PavilionChallenge_Text_ClairPhone { format("Of course I accept.\pI'll be waiting just inside ICEFALL CAVE on FOUR ISLAND.", 200) }
+text PavilionChallenge_Text_ClairBefore { format("Cold? Good.\pEvery DRAGON TRAINER knows what ice can do.\pI want you to see what my dragons can do about it!", 200) }
+text PavilionChallenge_Text_ClairDefeat { format("…You earned that one.", 200) }
+text PavilionChallenge_Text_ClairAfterWin { format("I hate to admit it, but you're strong.\pThere is no shame in losing.\pBut don't think I've given up on defeating you!", 200) }
+text PavilionChallenge_Text_ClairVictory { format("Well? Still feeling cold?", 200) }
+text PavilionChallenge_Text_ClairAfterLoss { format("I told you I'd come for your title myself.\pWhen I do, {PLAYER}, I expect a battle every bit as good as this one.", 200) }
+
+# ---------- BRAWLY ----------
+
+script PavilionChallenge_EventScript_Brawly {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(PavilionChallenge_Text_BrawlyBefore)
+    call(PavilionChallenge_EventScript_StepUp)
+    trainerbattle_earlyrival(TRAINER_PAVILION_BRAWLY, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_BrawlyDefeat, PavilionChallenge_Text_BrawlyVictory)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    if (var(VAR_RESULT) == FALSE) {
+        setvar(VAR_PAVILION_CHALLENGE, 110)
+        msgbox(PavilionChallenge_Text_BrawlyAfterWin)
+    } else {
+        setvar(VAR_PAVILION_CHALLENGE, 210)
+        msgbox(PavilionChallenge_Text_BrawlyAfterLoss)
+    }
+    goto(PavilionChallenge_EventScript_Leave)
+}
+
+text PavilionChallenge_Text_BrawlyPhone { format("Hey, {PLAYER}! You bet I'm in!\pMeet me out on ROUTE 20!", 200) }
+text PavilionChallenge_Text_BrawlyBefore { format("See that little break in the waves?\pWhen I first started surfing, I'd paddle right out there for a breather.\pThen I learned what comes next. Hang on, dude!", 200) }
+text PavilionChallenge_Text_BrawlyDefeat { format("Whoa! Right over my head!", 200) }
+text PavilionChallenge_Text_BrawlyAfterWin { format("Heh! I was waiting for the big one.\pYou caught me with a little one first!", 200) }
+text PavilionChallenge_Text_BrawlyVictory { format("Now THAT'S a wave!", 200) }
+text PavilionChallenge_Text_BrawlyAfterLoss { format("You know what I do when a wave knocks me down?\pI get right back up!\pYou've gotta do the same, dude!", 200) }
+
+# ---------- STEVEN ----------
+
+script PavilionChallenge_EventScript_Steven {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(PavilionChallenge_Text_StevenBefore)
+    call(PavilionChallenge_EventScript_StepUpVertical)
+    trainerbattle_earlyrival(TRAINER_PAVILION_STEVEN, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_StevenDefeat, PavilionChallenge_Text_StevenVictory)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    if (var(VAR_RESULT) == FALSE) {
+        setvar(VAR_PAVILION_CHALLENGE, 111)
+        msgbox(PavilionChallenge_Text_StevenAfterWin)
+    } else {
+        setvar(VAR_PAVILION_CHALLENGE, 211)
+        msgbox(PavilionChallenge_Text_StevenAfterLoss)
+    }
+    goto(PavilionChallenge_EventScript_Leave)
+}
+
+text PavilionChallenge_Text_StevenPhone { format("Hello, {PLAYER}. I'd be delighted.\pShall we meet inside the DOTTED HOLE on SIX ISLAND? I'll stay near the entrance.", 200) }
+text PavilionChallenge_Text_StevenBefore { format("See these little marks in the stone?\pI spent a good hour studying them before I noticed something.\pMy METAGROSS had been reading them over my shoulder!", 200) }
+text PavilionChallenge_Text_StevenDefeat { format("How very clever!", 200) }
+text PavilionChallenge_Text_StevenAfterWin { format("I must ask you something, {PLAYER}.\pWhen you chose that last move, how far ahead had you thought?\pI have a feeling METAGROSS knew before I did.", 200) }
+text PavilionChallenge_Text_StevenVictory { format("We came to the same conclusion!", 200) }
+text PavilionChallenge_Text_StevenAfterLoss { format("Occasionally, METAGROSS settles on a move before I've made up my mind.\pJust now, I was rather pleased to find we'd agreed!", 200) }
+
+# ---------- BRENDAN ----------
+
+script PavilionChallenge_EventScript_Brendan {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(PavilionChallenge_Text_BrendanBefore)
+    call(PavilionChallenge_EventScript_StepUpVertical)
+    if (var(VAR_BIRCH_STARTER) == 3) { # TORCHIC
+        trainerbattle_earlyrival(TRAINER_PAVILION_BRENDAN_2, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_BrendanDefeat, PavilionChallenge_Text_BrendanVictory)
+    } elif (var(VAR_BIRCH_STARTER) == 4) { # MUDKIP
+        trainerbattle_earlyrival(TRAINER_PAVILION_BRENDAN_3, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_BrendanDefeat, PavilionChallenge_Text_BrendanVictory)
+    } else { # TREECKO
+        trainerbattle_earlyrival(TRAINER_PAVILION_BRENDAN, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_BrendanDefeat, PavilionChallenge_Text_BrendanVictory)
+    }
+    textcolor(NPC_TEXT_COLOR_MALE)
+    if (var(VAR_RESULT) == FALSE) {
+        setvar(VAR_PAVILION_CHALLENGE, 112)
+        msgbox(PavilionChallenge_Text_BrendanAfterWin)
+    } else {
+        setvar(VAR_PAVILION_CHALLENGE, 212)
+        msgbox(PavilionChallenge_Text_BrendanAfterLoss)
+    }
+    goto(PavilionChallenge_EventScript_Leave)
+}
+
+text PavilionChallenge_Text_BrendanPhone { format("You're on, {PLAYER}!\pMeet me out on VERMILION SEAPATH. The tide's just right!", 200) }
+text PavilionChallenge_Text_BrendanBefore { format("See that mark the water left?\pBy the time it reaches us again, I'll have beaten the CHAMPION of KANTO!\pLet's go!", 200) }
+text PavilionChallenge_Text_BrendanDefeat { format("So much for my forecast!", 200) }
+text PavilionChallenge_Text_BrendanAfterWin { format("Heh! The tide's right on schedule, anyway.\pI've beaten the best in HOENN, {PLAYER}. I'm coming back for you!", 200) }
+text PavilionChallenge_Text_BrendanVictory { format("Right on time!", 200) }
+text PavilionChallenge_Text_BrendanAfterLoss { format("I could get used to battling you out here.\pSame spot next time?", 200) }
+
+# ---------- MAY ----------
+
+script PavilionChallenge_EventScript_May {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(PavilionChallenge_Text_MayBefore)
+    call(PavilionChallenge_EventScript_StepUp)
+    if (var(VAR_BIRCH_STARTER) == 3) { # TORCHIC
+        trainerbattle_earlyrival(TRAINER_PAVILION_MAY_2, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_MayDefeat, PavilionChallenge_Text_MayVictory)
+    } elif (var(VAR_BIRCH_STARTER) == 4) { # MUDKIP
+        trainerbattle_earlyrival(TRAINER_PAVILION_MAY_3, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_MayDefeat, PavilionChallenge_Text_MayVictory)
+    } else { # TREECKO
+        trainerbattle_earlyrival(TRAINER_PAVILION_MAY, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_MayDefeat, PavilionChallenge_Text_MayVictory)
+    }
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    if (var(VAR_RESULT) == FALSE) {
+        setvar(VAR_PAVILION_CHALLENGE, 113)
+        msgbox(PavilionChallenge_Text_MayAfterWin)
+    } else {
+        setvar(VAR_PAVILION_CHALLENGE, 213)
+        msgbox(PavilionChallenge_Text_MayAfterLoss)
+    }
+    goto(PavilionChallenge_EventScript_Leave)
+}
+
+text PavilionChallenge_Text_MayPhone { format("A battle? Oh, yes!\pCome to EMBER SPA on ONE ISLAND. I'll save you a spot!", 200) }
+text PavilionChallenge_Text_MayBefore { format("I came here to see which POKéMON like hot springs.\pThen I dipped my feet in…\p{PLAYER}, that was two hours ago! Come on, let's battle!", 200) }
+text PavilionChallenge_Text_MayDefeat { format("Oh! Is it over already?", 200) }
+text PavilionChallenge_Text_MayAfterWin { format("You know what? I'm taking the rest of the day off!\pIf PROF. BIRCH asks, tell him you saw me working up a sweat!", 200) }
+text PavilionChallenge_Text_MayVictory { format("Whew! I needed that!", 200) }
+text PavilionChallenge_Text_MayAfterLoss { format("I was going to hop right back in after our battle.\pNow I'm so wide awake I could hike all the way up MT. EMBER!", 200) }
+
+# ---------- BUGSY ----------
+
+script PavilionChallenge_EventScript_Bugsy {
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(PavilionChallenge_Text_BugsyBefore)
+    call(PavilionChallenge_EventScript_StepUp)
+    trainerbattle_earlyrival(TRAINER_PAVILION_BUGSY, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_BugsyDefeat, PavilionChallenge_Text_BugsyVictory)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    if (var(VAR_RESULT) == FALSE) {
+        setvar(VAR_PAVILION_CHALLENGE, 114)
+        msgbox(PavilionChallenge_Text_BugsyAfterWin)
+    } else {
+        setvar(VAR_PAVILION_CHALLENGE, 214)
+        msgbox(PavilionChallenge_Text_BugsyAfterLoss)
+    }
+    goto(PavilionChallenge_EventScript_Leave)
+}
+
+text PavilionChallenge_Text_BugsyPhone { format("Shh! {PLAYER}?\pYes, I'll battle you! Come to BERRY FOREST on THREE ISLAND!", 200) }
+text PavilionChallenge_Text_BugsyBefore { format("Sorry I whispered on the phone.\pI was watching a CATERPIE eat a leaf. It took an hour!\pYou should see how fast my SCYTHER can cut one!", 200) }
+text PavilionChallenge_Text_BugsyDefeat { format("I missed something!", 200) }
+text PavilionChallenge_Text_BugsyAfterWin { format("I watched your POKéMON so closely, I forgot to watch you!\pCould we do that again sometime? I've got a whole page left!", 200) }
+text PavilionChallenge_Text_BugsyVictory { format("Did you see that?!", 200) }
+text PavilionChallenge_Text_BugsyAfterLoss { format("SCYTHER and SCIZOR can cut the very same leaf.\pBut if you look at the edge under a lens, you can tell which one did it!", 200) }
+
+# ---------- PHOEBE ----------
+
+script PavilionChallenge_EventScript_Phoebe {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(PavilionChallenge_Text_PhoebeBefore)
+    call(PavilionChallenge_EventScript_StepUp)
+    trainerbattle_earlyrival(TRAINER_PAVILION_PHOEBE, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_PhoebeDefeat, PavilionChallenge_Text_PhoebeVictory)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    if (var(VAR_RESULT) == FALSE) {
+        setvar(VAR_PAVILION_CHALLENGE, 115)
+        msgbox(PavilionChallenge_Text_PhoebeAfterWin)
+    } else {
+        setvar(VAR_PAVILION_CHALLENGE, 215)
+        msgbox(PavilionChallenge_Text_PhoebeAfterLoss)
+    }
+    goto(PavilionChallenge_EventScript_Leave)
+}
+
+text PavilionChallenge_Text_PhoebePhone { format("Oh, {PLAYER}! We'd love to!\pCome upstairs to the third floor of the POKéMON MANSION on CINNABAR ISLAND!", 200) }
+text PavilionChallenge_Text_PhoebeBefore { format("Did you hear footsteps on the stairs behind you?\pI told everyone to wait up here with me.\pHehehe! Somebody wanted to walk you up!", 200) }
+text PavilionChallenge_Text_PhoebeDefeat { format("Oh! Listen to that!", 200) }
+text PavilionChallenge_Text_PhoebeAfterWin { format("That knocking means they want an encore!\p…Oh, dear. I hope nobody downstairs thinks we're trying to get out!", 200) }
+text PavilionChallenge_Text_PhoebeVictory { format("We did it! All of us!", 200) }
+text PavilionChallenge_Text_PhoebeAfterLoss { format("One of my friends wants to walk you back down.\pDon't worry if you hear two sets of footsteps.\pHe's got a friend, too!", 200) }
+
+# ---------- KAREN ----------
+
+script PavilionChallenge_EventScript_Karen {
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    msgbox(PavilionChallenge_Text_KarenBefore)
+    call(PavilionChallenge_EventScript_StepUpVertical)
+    trainerbattle_earlyrival(TRAINER_PAVILION_KAREN, RIVAL_BATTLE_HEAL_AFTER, PavilionChallenge_Text_KarenDefeat, PavilionChallenge_Text_KarenVictory)
+    textcolor(NPC_TEXT_COLOR_FEMALE)
+    if (var(VAR_RESULT) == FALSE) {
+        setvar(VAR_PAVILION_CHALLENGE, 116)
+        msgbox(PavilionChallenge_Text_KarenAfterWin)
+    } else {
+        setvar(VAR_PAVILION_CHALLENGE, 216)
+        msgbox(PavilionChallenge_Text_KarenAfterLoss)
+    }
+    goto(PavilionChallenge_EventScript_Leave)
+}
+
+text PavilionChallenge_Text_KarenPhone { format("A challenge from you? Gladly.\pMeet me outside the POKéMON LEAGUE at INDIGO PLATEAU.", 200) }
+text PavilionChallenge_Text_KarenBefore { format("I've watched any number of TRAINERS climb those steps.\pSome stop at the door and change their minds about which POKéMON to take inside.\pDid you, {PLAYER}?", 200) }
+text PavilionChallenge_Text_KarenDefeat { format("I see why you chose them.", 200) }
+text PavilionChallenge_Text_KarenAfterWin { format("I think I know what I'd do if I could start my journey over.\pI'd go looking for the very same POKéMON.\pFufufu… I imagine you would, too.", 200) }
+text PavilionChallenge_Text_KarenVictory { format("I wouldn't trade a single one.", 200) }
+text PavilionChallenge_Text_KarenAfterLoss { format("The first time I climbed those steps, I had my doubts, too.\pAbout myself, mind you. Never about them.", 200) }

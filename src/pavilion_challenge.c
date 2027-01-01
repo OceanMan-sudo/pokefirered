@@ -26,8 +26,7 @@
 
 // The gym leaders' special challenges (owner, 31 December 2026; docs/owner_notes/2026-12-31_pavilion_special_challenges.md).
 // The BATTLE PAVILION's phone sets VAR_PAVILION_CHALLENGE to 1 (BROCK) to 7 (BLAINE), 8 (JANINE) to 16 (KAREN) for the
-// visitors once they are built, and warps to that leader's meeting
-// place. There, whatever the map, the leader is put down near the player and the scene starts
+// visitors (owner, 1 January 2027), and warps to that leader's or visitor's meeting place. There, whatever the map, the leader is put down near the player and the scene starts
 // (PavilionChallenge_EventScript_Scene, data/scripts/pavilion_challenge.pory), so the maps themselves need no changes.
 // Everyone battles at level 50 with a copy of the party: nothing that happens to it in the battle stays.
 
@@ -51,6 +50,15 @@ static const struct ChallengePlace sChallengePlaces[] =
     {OBJ_EVENT_GFX_KOGA,     MOVEMENT_TYPE_FACE_LEFT, DIR_EAST,  23, 31}, // Viridian Forest
     {OBJ_EVENT_GFX_SABRINA,  MOVEMENT_TYPE_FACE_DOWN, DIR_NORTH, 11, 13}, // Pokemon Tower 5F
     {OBJ_EVENT_GFX_BLAINE,   MOVEMENT_TYPE_FACE_LEFT, DIR_EAST,  13,  6}, // CINNABAR VOLCANO's crater
+    {OBJ_EVENT_GFX_JANINE,           MOVEMENT_TYPE_FACE_LEFT, DIR_EAST,   9,  2}, // Fuchsia Gym
+    {OBJ_EVENT_GFX_CLAIR,            MOVEMENT_TYPE_FACE_LEFT, DIR_EAST,  19, 28}, // Icefall Cave, entrance
+    {OBJ_EVENT_GFX_BRAWLY,           MOVEMENT_TYPE_FACE_LEFT, DIR_EAST,  26,  8}, // Route 20
+    {OBJ_EVENT_GFX_STEVEN,           MOVEMENT_TYPE_FACE_DOWN, DIR_NORTH,  6,  1}, // Dotted Hole 1F
+    {OBJ_EVENT_GFX_BRENDAN_EMERALD,  MOVEMENT_TYPE_FACE_DOWN, DIR_NORTH, 14, 18}, // VERMILION SEAPATH
+    {OBJ_EVENT_GFX_MAY_GREEN_SLOT,   MOVEMENT_TYPE_FACE_LEFT, DIR_EAST,  15,  8}, // Ember Spa (the bathers have the other slots)
+    {OBJ_EVENT_GFX_BUGSY,            MOVEMENT_TYPE_FACE_LEFT, DIR_EAST,  15, 23}, // Berry Forest (on row 25 the pond mirrors only the player)
+    {OBJ_EVENT_GFX_PHOEBE,           MOVEMENT_TYPE_FACE_LEFT, DIR_EAST,  14,  6}, // Pokemon Mansion 3F
+    {OBJ_EVENT_GFX_KAREN,            MOVEMENT_TYPE_FACE_DOWN, DIR_NORTH, 11,  8}, // Indigo Plateau
 };
 
 // On the way to a leader: the phone has warped the player and the scene has not started
@@ -136,7 +144,9 @@ void PavilionChallenge_SetUpParty(void)
 
 bool32 IsPavilionChallengeTrainer(u16 trainerId)
 {
-    return trainerId >= TRAINER_PAVILION_BROCK && trainerId <= TRAINER_PAVILION_BLAINE;
+    return (trainerId >= TRAINER_PAVILION_BROCK && trainerId <= TRAINER_PAVILION_BLAINE)
+        || (trainerId >= TRAINER_PAVILION_JANINE && trainerId <= TRAINER_PAVILION_KAREN)
+        || (trainerId >= TRAINER_PAVILION_BRENDAN && trainerId <= TRAINER_PAVILION_MAY_3);
 }
 
 // For the rules: no items from the Bag, no EXP. Points

@@ -114,7 +114,7 @@
 | KAREN | Umbreon | 66 | Leftovers | Synchronize | Toxic, Wish, Protect, Dark Pulse |
 | KAREN | Houndoom | 67 | Life Orb | Flash Fire | Nasty Plot, Flamethrower, Dark Pulse, Sludge Bomb |
 
-## The visitors' special challenges (owner, 1 January 2027: he is drafting the battles; the events around them are built)
+## The visitors' special challenges (owner, 1 January 2027: all built, waiting for his test)
 - **Decided:** the line-up is final at nine. Same rules as the leaders' challenges ([notes](2026-12-31_pavilion_special_challenges.md)): level 50, six against six, no Bag, no EXP., no blackout. **Each visitor gets a meeting place of their own**, like the leaders (replaces the colosseum room idea above).
 - **Asked him for, per visitor:** place with the player's and the visitor's squares; six POKeMON with item, ability, nature, EVs and moves; six texts (Phone, Before, Defeat, AfterWin, Victory, AfterLoss). BRENDAN and MAY: five shared POKeMON and three starter versions, or his choice.
 - **Decided (owner, second message):** a rare item for each first win, one per visitor. All nine challenges open together, once the challenge man has been met and all nine visitors can be called to the PAVILION. On the phone CHALLENGE opens LEADERS / VISITORS, and VISITORS lists the nine. All nine won: a trophy, and the nine prize items join the PAVILION shop.
@@ -139,7 +139,75 @@ The owner left the dialogue of the challenge man, the GYM GUY and the seller to 
 - **Two lines added after his question about a first visit with all seven leaders and all nine visitors already beaten (owner approved, 1 January):** in the all-seven scene, either version, the GYM GUY reacts if all nine are beaten ("And you've beaten all nine of our VISITORS, too?! Champ, is there anyone left?!"); until the man has been talked to, the GYM GUY only sends the player to him, because CHALLENGE isn't on the phone yet.
 - **Shopkeeper at (13, 4) facing left** (owner), next to the man; talk to her from (11, 4).
 - Shop prices: the eight visitors' items 10,000 each, LUCKY EGG 20,000. They now sell for half of that.
-- **Temporary:** choosing a visitor's challenge on the phone says "…No one is picking up yet." and costs nothing, until the challenges are built (`RoseCourt_EventScript_PhoneChallengeCall`).
 - **Trophies (owner):** two, not three, by the order won: **the first red, the second green**. Maybe in the top left corner; he has questions for later. Nothing built, and no line mentions them yet. `FLAG_PAVILION_VISITORS_FIRST` already keeps which set was first. Then the trainer card star.
 - Debug menu, PROGRESS > BATTLE PAVILION: VISITORS BEATEN (all nine; skips BRENDAN's and MAY's gifts, so not on his real save) and WIN A VISITOR (the next one's challenge, won).
 - Checked in an emulator: man first then the ninth visitor; all nine before the man; leaders' set first; visitors' set first; both finished; winning and losing again; a full Bag with two prizes waiting; a real trip to BROCK, won and lost; both stocks; the phone's menus; the new debug options. Not checked: a full Bag with a GOLD CAP (same script as the others).
+
+### The nine challenges (owner's sheet "Visitor Challenges", built 1 January 2027, waiting for his test)
+- **His sheet is built word for word:** 58 POKeMON, 54 lines, nine places. Every item, ability, nature, EV spread and move was checked. All can be learned; six moves only above level 50 (CLOSE COMBAT on HITMONTOP 56, SPORE on SHROOMISH 54, DESTINY BOND on QWILFISH 53, POWER GEM on CRADILY 54, AGILITY on METANG 56, FLARE BLITZ on BLAZIKEN 54), which the player's own scaled-down POKeMON can have too.
+- **One change, the fallback he wrote himself:** BUGSY's spot is (11, 23)/(15, 23), not row 25. By the pond only the player had a reflection: sprites with their own palette have no mirrored one.
+- Places, player / visitor (they then take one step): JANINE Fuchsia Gym (5,2)/(9,2), CLAIR ICEFALL CAVE entrance (15,28)/(19,28), BRAWLY Route 20 (21,8)/(26,8), STEVEN DOTTED HOLE 1F (6,4)/(6,1), BRENDAN VERMILION SEAPATH (14,21)/(14,18), MAY EMBER SPA (11,8)/(15,8), BUGSY above, PHOEBE POKeMON MANSION 3F (10,6)/(14,6), KAREN Indigo Plateau (11,12)/(11,8). No people, triggers or doors on any of the squares. The visitors exist only during their challenge, so KAREN can't meet the credits scene.
+- Songs and splash: the same as at the PAVILION. Payouts: 5,000; STEVEN 10,000; BRENDAN and MAY 3,000.
+- Checked in an emulator, from the phone to the prize: all nine won and lost, and BRENDAN and MAY won in all three starter versions. Teams, natures, EVs and IVs read back from the game; level 50 on both sides; the player's party unchanged afterwards; every line; prizes; colours at four times of day. Not checked: how hard they are, and the credits after a League rematch.
+- Mentioned to the owner, his to decide: TYRANITAR's sandstorm hurts all of KAREN's other POKeMON and weakens VILEPLUME's MOONLIGHT; STEVEN's "these little marks in the stone" has no writing near him on 1F (it is on the door outside and the floors below); BRAWLY and BRENDAN have the same BRELOOM, CLAIR and BRENDAN the same FLYGON.
+
+| Visitor | Starter | POKeMON | Item | Ability | Nature | EVs | Moves |
+|---|---|---|---|---|---|---|---|
+| Brawly | Any | Hitmontop | Rocky Helmet | Intimidate | Impish | 252 HP / 252 Def / 4 Atk | Close Combat, Mach Punch, Rock Slide, Earthquake |
+| Brawly | Any | Medicham | Choice Scarf | Pure Power | Adamant | 252 Atk / 252 Spe / 4 HP | Hi Jump Kick, Psycho Power, Ice Punch, Thunder Punch |
+| Brawly | Any | Poliwrath | Sitrus Berry | Water Absorb | Adamant | 252 HP / 252 Atk / 4 SpD | Belly Drum, Drain Punch, Waterfall, Ice Punch |
+| Brawly | Any | Breloom | Focus Sash | Technician | Adamant | 252 Atk / 252 Spe / 4 HP | Spore, Bullet Seed, Mach Punch, Swords Dance |
+| Brawly | Any | Machamp | Assault Vest | No Guard | Adamant | 252 HP / 252 Atk / 4 SpD | Dynamic Punch, Rock Slide, Ice Punch, Bullet Punch |
+| Brawly | Any | Hariyama | Flame Orb | Guts | Adamant | 252 HP / 252 Atk / 4 SpD | Close Combat, Facade, Ice Punch, Fake Out |
+| Janine | Any | Qwilfish | Focus Sash | Poison Point | Jolly | 252 Atk / 252 Spe / 4 HP | Spikes, Poison Jab, Waterfall, Destiny Bond |
+| Janine | Any | Arbok | Leftovers | Intimidate | Impish | 252 HP / 252 Def / 4 Atk | Glare, Crunch, Poison Jab, Earthquake |
+| Janine | Any | Nidoqueen | Life Orb | Sheer Force | Modest | 252 Spe / 252 SpA / 4 HP | Earth Power, Sludge Bomb, Ice Beam, Thunderbolt |
+| Janine | Any | Gengar | Expert Belt | Levitate | Timid | 252 Spe / 252 SpA / 4 HP | Shadow Ball, Sludge Bomb, Thunderbolt, Destiny Bond |
+| Janine | Any | Venomoth | Wide Lens | Tinted Lens | Timid | 252 Spe / 252 SpA / 4 HP | Quiver Dance, Sleep Powder, Signal Beam, Psychic |
+| Janine | Any | Crobat | Choice Band | Inner Focus | Jolly | 252 Atk / 252 Spe / 4 HP | Brave Bird, Steel Wing, X-Scissor, Double-Edge |
+| Clair | Any | Gyarados | Wacan Berry | Intimidate | Jolly | 252 Atk / 252 Spe / 4 HP | Dragon Dance, Waterfall, Crunch, Iron Head |
+| Clair | Any | Dragonair | Eviolite | Shed Skin | Bold | 252 HP / 252 Def / 4 SpA | Thunder Wave, Light Screen, Dragon Pulse, Ice Beam |
+| Clair | Any | Flygon | Choice Scarf | Levitate | Jolly | 252 Atk / 252 Spe / 4 HP | Earthquake, Dragon Claw, Rock Slide, Fire Punch |
+| Clair | Any | Lapras | Sitrus Berry | Water Absorb | Modest | 252 HP / 252 SpA / 4 Def | Surf, Ice Beam, Thunderbolt, Recover |
+| Clair | Any | Dragonite | Lum Berry | Multiscale | Adamant | 252 Atk / 252 Spe / 4 HP | Dragon Dance, Dragon Claw, Fire Punch, Iron Head |
+| Clair | Any | Kingdra | Life Orb | Swift Swim | Modest | 252 Spe / 252 SpA / 4 HP | Rain Dance, Surf, Dragon Pulse, Ice Beam |
+| Steven | Any | Skarmory | Rocky Helmet | Sturdy | Impish | 252 HP / 252 Def / 4 Atk | Spikes, Brave Bird, Roost, Whirlwind |
+| Steven | Any | Claydol | Lum Berry | Levitate | Bold | 252 HP / 252 Def / 4 SpA | Reflect, Light Screen, Earth Power, Psychic |
+| Steven | Any | Cradily | Leftovers | Suction Cups | Modest | 252 HP / 252 SpA / 4 Def | Giga Drain, Power Gem, Recover, Toxic |
+| Steven | Any | Aggron | Choice Band | Rock Head | Adamant | 252 HP / 252 Atk / 4 SpD | Double-Edge, Iron Head, Rock Slide, Earthquake |
+| Steven | Any | Registeel | Chesto Berry | Clear Body | Careful | 252 HP / 252 SpD / 4 Atk | Curse, Iron Head, Earthquake, Rest |
+| Steven | Any | Metagross | Life Orb | Clear Body | Adamant | 252 Atk / 252 Spe / 4 HP | Agility, Meteor Mash, Earthquake, Psycho Power |
+| Brendan | Any | Swellow | Flame Orb | Guts | Jolly | 252 Atk / 252 Spe / 4 HP | Protect, Facade, Brave Bird, Quick Attack |
+| Brendan | Any | Breloom | Focus Sash | Technician | Adamant | 252 Atk / 252 Spe / 4 HP | Spore, Bullet Seed, Mach Punch, Swords Dance |
+| Brendan | Any | Flygon | Choice Scarf | Levitate | Jolly | 252 Atk / 252 Spe / 4 HP | Earthquake, Dragon Claw, Rock Slide, Fire Punch |
+| Brendan | Any | Slaking | Choice Band | Truant | Jolly | 252 Atk / 252 Spe / 4 HP | Double-Edge, Earthquake, Shadow Claw, Rock Slide |
+| Brendan | Any | Latios | Choice Specs | Levitate | Timid | 252 Spe / 252 SpA / 4 HP | Draco Meteor, Psychic, Surf, Thunderbolt |
+| Brendan | Treecko | Blaziken | Life Orb | Speed Boost | Adamant | 252 Atk / 252 Spe / 4 HP | Swords Dance, Flare Blitz, Sky Uppercut, Rock Slide |
+| Brendan | Torchic | Swampert | Assault Vest | Torrent | Adamant | 252 HP / 252 Atk / 4 SpD | Waterfall, Earthquake, Ice Punch, Rock Slide |
+| Brendan | Mudkip | Sceptile | White Herb | Overgrow | Timid | 252 Spe / 252 SpA / 4 HP | Leaf Storm, Dragon Pulse, Focus Blast, Giga Drain |
+| May | Any | Beautifly | Focus Sash | Tinted Lens | Timid | 252 Spe / 252 SpA / 4 HP | Quiver Dance, Bug Buzz, Giga Drain, Psychic |
+| May | Any | Torkoal | Rocky Helmet | White Smoke | Relaxed | 252 HP / 252 Def / 4 SpA | Flamethrower, Earth Power, Will-O-Wisp, Explosion |
+| May | Any | Milotic | Flame Orb | Marvel Scale | Bold | 252 HP / 252 Def / 4 SpA | Surf, Ice Beam, Recover, Haze |
+| May | Any | Snorlax | Chesto Berry | Thick Fat | Careful | 252 HP / 252 SpD / 4 Atk | Curse, Body Slam, Crunch, Rest |
+| May | Any | Latias | Lum Berry | Levitate | Timid | 252 Spe / 252 SpA / 4 HP | Calm Mind, Psychic, Surf, Recover |
+| May | Treecko | Swampert | Leftovers | Torrent | Adamant | 252 HP / 252 Atk / 4 SpD | Curse, Waterfall, Earthquake, Ice Punch |
+| May | Torchic | Sceptile | Leftovers | Overgrow | Timid | 252 Spe / 252 SpA / 4 HP | Giga Drain, Dragon Pulse, Leech Seed, Substitute |
+| May | Mudkip | Blaziken | Life Orb | Speed Boost | Jolly | 252 Atk / 252 Spe / 4 HP | Protect, Blaze Kick, Sky Uppercut, Rock Slide |
+| Bugsy | Any | Forretress | Rocky Helmet | Sturdy | Relaxed | 252 HP / 252 Def / 4 Atk | Spikes, Iron Head, Earthquake, Explosion |
+| Bugsy | Any | Butterfree | Focus Sash | Compound Eyes | Timid | 252 Spe / 252 SpA / 4 HP | Sleep Powder, Quiver Dance, Bug Buzz, Air Slash |
+| Bugsy | Any | Pinsir | Assault Vest | Moxie | Adamant | 252 HP / 252 Atk / 4 SpD | X-Scissor, Earthquake, Rock Slide, Close Combat |
+| Bugsy | Any | Heracross | Choice Scarf | Moxie | Jolly | 252 Atk / 252 Spe / 4 HP | Megahorn, Close Combat, Rock Slide, Earthquake |
+| Bugsy | Any | Scizor | Choice Band | Technician | Adamant | 252 HP / 252 Atk / 4 SpD | Bullet Punch, X-Scissor, Superpower, Quick Attack |
+| Bugsy | Any | Scyther | Eviolite | Technician | Jolly | 252 Atk / 252 Spe / 4 HP | Swords Dance, Wing Attack, Quick Attack, X-Scissor |
+| Phoebe | Any | Sableye | Sitrus Berry | Keen Eye | Impish | 252 HP / 252 Def / 4 Atk | Fake Out, Will-O-Wisp, Shadow Claw, Recover |
+| Phoebe | Any | Banette | Choice Band | Insomnia | Adamant | 252 Atk / 252 Spe / 4 HP | Shadow Claw, Shadow Sneak, Double-Edge, Trick |
+| Phoebe | Any | Misdreavus | Life Orb | Levitate | Timid | 252 Spe / 252 SpA / 4 HP | Calm Mind, Shadow Ball, Dazzling Gleam, Power Gem |
+| Phoebe | Any | Shedinja | Focus Sash | Wonder Guard | Adamant | 252 Atk / 252 Spe / 4 HP | Shadow Claw, X-Scissor, Will-O-Wisp, Confuse Ray |
+| Phoebe | Any | Marowak | Thick Club | Rock Head | Adamant | 252 HP / 252 Atk / 4 SpD | Bonemerang, Shadow Punch, Double-Edge, Fire Punch |
+| Phoebe | Any | Dusclops | Leftovers | Pressure | Careful | 252 HP / 252 SpD / 4 Atk | Will-O-Wisp, Pain Split, Seismic Toss, Shadow Punch |
+| Karen | Any | Murkrow | Focus Sash | Super Luck | Jolly | 252 Atk / 252 Spe / 4 HP | Taunt, Night Slash, Brave Bird, Thunder Wave |
+| Karen | Any | Vileplume | Sitrus Berry | Effect Spore | Bold | 252 HP / 252 Def / 4 SpA | Sleep Powder, Giga Drain, Sludge Bomb, Moonlight |
+| Karen | Any | Sneasel | Expert Belt | Inner Focus | Jolly | 252 Atk / 252 Spe / 4 HP | Swords Dance, Icicle Crash, Night Slash, Ice Shard |
+| Karen | Any | Tyranitar | Chople Berry | Sand Stream | Adamant | 252 HP / 252 Atk / 4 SpD | Rock Slide, Crunch, Earthquake, Ice Punch |
+| Karen | Any | Umbreon | Leftovers | Synchronize | Bold | 252 HP / 252 Def / 4 SpD | Toxic, Wish, Protect, Dark Pulse |
+| Karen | Any | Houndoom | Life Orb | Flash Fire | Timid | 252 Spe / 252 SpA / 4 HP | Nasty Plot, Flamethrower, Dark Pulse, Sludge Bomb |
