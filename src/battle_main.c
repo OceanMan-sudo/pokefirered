@@ -4043,7 +4043,8 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_CHAMPION:
         case TRAINER_CLASS_RS_CHAMPION: // STEVEN
         case TRAINER_CLASS_GRANDMASTER:
-        case TRAINER_CLASS_RS_LEADER:  // BRAWLY
+        case TRAINER_CLASS_RS_LEADER:  // BRAWLY, BUGSY
+        case TRAINER_CLASS_RS_ELITE_FOUR: // PHOEBE, KAREN
         case TRAINER_CLASS_DRAGON_DUO: // LANCE & CLAIR
             PlayBGM(MUS_VICTORY_GYM_LEADER);
             break;

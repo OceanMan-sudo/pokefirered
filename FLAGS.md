@@ -53,6 +53,7 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x40A7 | `VAR_RIVAL_QUEST` (was `VAR_0x40A7`, a variable) | 1 the rival gave his starter in PALLET (found) (28 December) |
 | 0x40A8 | `VAR_CLAIR_DRACO_METEOR` (was `VAR_0x40A8`, a variable) | 1 CLAIR taught DRACO METEOR; unlocks it at the Game Corner prize room (28 December) |
 | 0x40A9 | `VAR_LEAGUE_REOPENED` (was `VAR_0x40A9`, a variable) | 1 the Indigo Plateau door guard said the ELITE FOUR are back; opens the door (28 December) |
+| trainer flags 26, 78, 79 | `TRAINER_ELITE_FOUR_PHOEBE`, `TRAINER_LEADER_BUGSY` (was `TRAINER_AQUA_ADMIN_MATT`), `TRAINER_ELITE_FOUR_KAREN` (was `TRAINER_AQUA_ADMIN_SHELLY`) | Beaten in their own place; will put them on the BATTLE PAVILION's phone (1 January 2027) |
 | trainer flags 28, 29 | `TRAINER_LEADER_BRAWLY`, `TRAINER_LANCE_AND_CLAIR` (was `TRAINER_LEADER_TATE_LIZA`) | Beaten = BRUNO found, LANCE found (28 December) |
 | 0x40A3 | `VAR_SAFARI_CATCHES` (was `VAR_0x40A3`, a variable) | POKéMON caught in the current or last SAFARI game (28 December) |
 | 0x40A4 | `VAR_SAFARI_HI_SCORE` (was `VAR_0x40A4`, a variable) | Most caught in one SAFARI game (28 December) |

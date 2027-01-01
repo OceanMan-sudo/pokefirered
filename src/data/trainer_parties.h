@@ -630,7 +630,30 @@ static const struct TrainerMonItemCustomMoves sParty_GentlemanSebastian[] = {
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_EliteFourSidney[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_EliteFourPhoebe[] = {DUMMY_TRAINER_MON};
+// PHOEBE, BUGSY and KAREN where they are first met (owner's teams, 1 January 2027)
+static const struct TrainerMonItemCustomMoves sParty_EliteFourPhoebe[] = {
+    {
+        .iv = 255,
+        .lvl = 60,
+        .species = SPECIES_SABLEYE,
+        .heldItem = ITEM_BRIGHT_POWDER,
+        .moves = {MOVE_FAKE_OUT, MOVE_KNOCK_OFF, MOVE_CONFUSE_RAY, MOVE_SHADOW_CLAW},
+    },
+    {
+        .iv = 255,
+        .lvl = 60,
+        .species = SPECIES_BANETTE,
+        .heldItem = ITEM_SPELL_TAG,
+        .moves = {MOVE_SHADOW_CLAW, MOVE_WILL_O_WISP, MOVE_THUNDERBOLT, MOVE_CURSE},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_DUSCLOPS,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SHADOW_PUNCH, MOVE_ICE_PUNCH, MOVE_FIRE_PUNCH, MOVE_WILL_O_WISP},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_LeaderRoxanne[] = {DUMMY_TRAINER_MON};
 // BRAWLY, TANOBY RUINS (owner, 28 December 2026)
 static const struct TrainerMonItemCustomMoves sParty_LeaderBrawly[] = {
@@ -1566,8 +1589,55 @@ static const struct TrainerMonNoItemCustomMoves sParty_BugCatcherWendell[] = {
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_OldCouple[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSSisAndBro[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_AquaAdminMatt[] = {DUMMY_TRAINER_MON};
-static const struct TrainerMonNoItemDefaultMoves sParty_AquaAdminShelly[] = {DUMMY_TRAINER_MON};
+static const struct TrainerMonItemCustomMoves sParty_LeaderBugsy[] = {
+    {
+        .iv = 255,
+        .lvl = 59,
+        .species = SPECIES_BUTTERFREE,
+        .heldItem = ITEM_SILVER_POWDER,
+        .moves = {MOVE_SLEEP_POWDER, MOVE_BUG_BUZZ, MOVE_AIR_SLASH, MOVE_GIGA_DRAIN},
+    },
+    {
+        .iv = 255,
+        .lvl = 59,
+        .species = SPECIES_BEEDRILL,
+        .heldItem = ITEM_POISON_BARB,
+        .secondAbility = TRUE,
+        .moves = {MOVE_POISON_JAB, MOVE_X_SCISSOR, MOVE_BRICK_BREAK, MOVE_FOCUS_ENERGY},
+    },
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_SCYTHER,
+        .heldItem = ITEM_SHARP_BEAK,
+        .secondAbility = TRUE,
+        .moves = {MOVE_WING_ATTACK, MOVE_QUICK_ATTACK, MOVE_X_SCISSOR, MOVE_SWORDS_DANCE},
+    },
+};
+static const struct TrainerMonItemCustomMoves sParty_EliteFourKaren[] = {
+    {
+        .iv = 255,
+        .lvl = 61,
+        .species = SPECIES_MURKROW,
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_NIGHT_SLASH, MOVE_DRILL_PECK, MOVE_THUNDER_WAVE, MOVE_TAUNT},
+    },
+    {
+        .iv = 255,
+        .lvl = 62,
+        .species = SPECIES_UMBREON,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_DARK_PULSE, MOVE_CONFUSE_RAY, MOVE_MOONLIGHT, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 63,
+        .species = SPECIES_HOUNDOOM,
+        .heldItem = ITEM_CHARCOAL,
+        .secondAbility = TRUE,
+        .moves = {MOVE_FLAMETHROWER, MOVE_DARK_PULSE, MOVE_SLUDGE_BOMB, MOVE_DESTINY_BOND},
+    },
+};
 // The BATTLE PAVILION's visitors (owner's teams, 31 December 2026). BRENDAN's and MAY's second and third teams are for a
 // player who chose TORCHIC or MUDKIP from BIRCH, as on Seven Island
 static const struct TrainerMonItemCustomMoves sParty_PavilionVisitorJanine[] = {

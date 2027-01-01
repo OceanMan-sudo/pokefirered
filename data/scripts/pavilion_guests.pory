@@ -1,0 +1,114 @@
+# PHOEBE, BUGSY and KAREN where the player first meets them (owner's lines and teams, 1 January 2027;
+# docs/owner_notes/2026-12-31_pavilion_visitors.md). They are there once the player is Champion, before and after the battle.
+# Their maps call TryShow when they load. Beating them (the trainer flag) is what will put them on the BATTLE PAVILION's phone.
+
+# ---------- PHOEBE: Cape Brink ----------
+
+script PavilionGuests_EventScript_TryShowPhoebe {
+    setflag(FLAG_TEMP_1)
+    if (flag(FLAG_SYS_GAME_CLEAR)) {
+        clearflag(FLAG_TEMP_1)
+    }
+    return
+}
+
+script PavilionGuests_EventScript_Phoebe {
+    lock
+    faceplayer
+    if (defeated(TRAINER_ELITE_FOUR_PHOEBE)) {
+        msgbox(format("Sometimes people come here to be alone with their thoughts.\pHehehe!\pIf only they knew!", 200))
+        release
+        end
+    }
+    msgbox(format("Oh! Hello there!\pI'm PHOEBE of the HOENN ELITE FOUR!\pI did my training on MT. PYRE, where I learned to communicate with GHOST POKéMON.\pI've been told the SEVII ISLANDS are positively teeming with spirits!\pAnd you know what? They were right!\pHehehe! You should see how many of them are here with us now!\pSay, you're {PLAYER}, aren't you? The CHAMPION of KANTO!\pHow about a POKéMON battle?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Oh, that's all right!\pI think some of them were looking forward to it, though…", 200))
+        release
+        end
+    }
+    msgbox(format("Wonderful!\pEveryone, come a little closer! You won't want to miss this!", 200))
+    closemessage
+    trainerbattle_no_intro(TRAINER_ELITE_FOUR_PHOEBE, PavilionGuests_Text_PhoebeDefeat)
+    msgbox(format("There's a very special bond between you and your POKéMON.\pI can tell how happy they are to be with you!\pHehehe! It seems you've made quite a few new admirers today, too!", 200))
+    release
+    end
+}
+
+text PavilionGuests_Text_PhoebeDefeat {
+    format("Oh, my! What a frightfully good battle!", 200)
+}
+
+# ---------- BUGSY: Pewter City ----------
+
+script PavilionGuests_EventScript_TryShowBugsy {
+    setflag(FLAG_TEMP_4)
+    if (flag(FLAG_SYS_GAME_CLEAR)) {
+        clearflag(FLAG_TEMP_4)
+    }
+    return
+}
+
+script PavilionGuests_EventScript_Bugsy {
+    lock
+    faceplayer
+    if (defeated(TRAINER_LEADER_BUGSY)) {
+        msgbox(format("Say, you're from KANTO, right?\pThere's something I've been meaning to ask someone since I arrived in PEWTER CITY.\p…What's a jabroni?", 200))
+        release
+        end
+    }
+    msgbox(format("Hi! I'm BUGSY! I'm the GYM LEADER of AZALEA TOWN in JOHTO!\pI'm here conducting research on the BUG POKéMON of VIRIDIAN FOREST.\pIt's fascinating! Even POKéMON of the same species can exhibit different behaviors depending on their habitat!\p…Oh! You're {PLAYER}, the KANTO CHAMPION!\pThis is a wonderful opportunity to put my research into practice!\pWould you battle me?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Oh, that's okay!\pI've got plenty of fieldwork to keep me busy!", 200))
+        release
+        end
+    }
+    msgbox(format("Great!\pLet me show you what I've learned about BUG POKéMON!", 200))
+    closemessage
+    trainerbattle_no_intro(TRAINER_LEADER_BUGSY, PavilionGuests_Text_BugsyDefeat)
+    msgbox(format("Wow! There's still so much I have to learn!\pThat's what I love about BUG POKéMON. Every discovery leads to more questions!", 200))
+    release
+    end
+}
+
+text PavilionGuests_Text_BugsyDefeat {
+    format("Amazing! I didn't account for that!", 200)
+}
+
+# ---------- KAREN: the roof of the Celadon Condominiums, only at night ----------
+
+script PavilionGuests_EventScript_TryShowKaren {
+    setflag(FLAG_TEMP_1)
+    if (flag(FLAG_SYS_GAME_CLEAR)) {
+        specialvar(VAR_RESULT, IsNightForEvents)
+        if (var(VAR_RESULT) == TRUE) {
+            clearflag(FLAG_TEMP_1)
+        }
+    }
+    return
+}
+
+script PavilionGuests_EventScript_Karen {
+    lock
+    faceplayer
+    if (defeated(TRAINER_ELITE_FOUR_KAREN)) {
+        msgbox(format("People often assume that DARK-type POKéMON are inherently wicked.\pHow curious.\pI've met far more wicked people than I have POKéMON.", 200))
+        release
+        end
+    }
+    msgbox(format("…Quite a view, isn't it?\pI rather like CELADON CITY. Especially after dark.\pAll those lights, and yet you can hardly see a single star…\pOh, forgive me. I'm KAREN. I'm visiting from the JOHTO region.\pI adore DARK-type POKéMON. There's a certain wild elegance to them that I find irresistible.\pAnd you must be {PLAYER}. I've heard quite a bit about you.\pWell? Care to show me what all the fuss is about?", 200), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Suit yourself.\pI don't mind enjoying the view a little longer.", 200))
+        release
+        end
+    }
+    msgbox(format("Fufufu… I was hoping you'd say that.\pLet's see what sort of TRAINER has conquered the INDIGO LEAGUE!", 200))
+    closemessage
+    trainerbattle_no_intro(TRAINER_ELITE_FOUR_KAREN, PavilionGuests_Text_KarenDefeat)
+    msgbox(format("Strong POKéMON. Weak POKéMON.\pI've always found it rather silly how readily TRAINERS make that distinction.\pI'd much sooner earn a victory alongside the POKéMON I love.\pLooking at you and your POKéMON, I suspect you understand that quite well.", 200))
+    release
+    end
+}
+
+text PavilionGuests_Text_KarenDefeat {
+    format("Fufufu… So the rumors were true!", 200)
+}

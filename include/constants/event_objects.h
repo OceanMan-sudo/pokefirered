@@ -223,9 +223,9 @@
 #define OBJ_EVENT_GFX_PLUSLE 211 // CELADON PARK
 #define OBJ_EVENT_GFX_MINUN 212 // CELADON PARK
 #define OBJ_EVENT_GFX_BLAINE_DISGUISE 213 // CINNABAR BEACH and CINNABAR VOLCANO, BLAINE's quest
-#define OBJ_EVENT_GFX_PHOEBE 214 // not placed yet, for the BATTLE PAVILION
-#define OBJ_EVENT_GFX_KAREN 215 // for the BATTLE PAVILION, not placed yet
-#define OBJ_EVENT_GFX_BUGSY 216 // for the BATTLE PAVILION, not placed yet
+#define OBJ_EVENT_GFX_PHOEBE 214 // CAPE BRINK, later the BATTLE PAVILION
+#define OBJ_EVENT_GFX_KAREN 215 // Celadon Condominiums roof, later the BATTLE PAVILION
+#define OBJ_EVENT_GFX_BUGSY 216 // Pewter City, later the BATTLE PAVILION
 #define OBJ_EVENT_GFX_PAINTER 217 // the class sprites (owner's, 1 January 2027); shared palettes, so safe on any map
 #define OBJ_EVENT_GFX_PKMN_RANGER_F 218
 #define OBJ_EVENT_GFX_PKMN_RANGER_M 219

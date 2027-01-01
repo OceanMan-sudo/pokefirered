@@ -1422,6 +1422,7 @@ Text_TestMsg::
 
 	.include "data/scripts/battle_house.inc"
 	.include "data/scripts/gym_challenge.inc"
+	.include "data/scripts/pavilion_guests.inc"
 	.include "data/scripts/pavilion_challenge.inc"
 	.include "data/scripts/fuji_diaries.inc"
 	.include "data/scripts/lost_cave_quest.inc"

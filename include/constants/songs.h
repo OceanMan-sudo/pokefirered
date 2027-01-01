@@ -381,6 +381,7 @@
 #define MUS_HG_MT_MOON_SQUARE     371 // MT. MOON SQUARE
 #define MUS_HG_BUG_CATCHING_CONTEST 372 // CELADON PARK bug-catching contest
 #define MUS_HG_VS_GYM_LEADER_KANTO  373 // gym leaders met after the Champion, and in the BATTLE PAVILION
+#define MUS_RSE_VS_ELITE_FOUR       374 // Emerald's Elite Four battle song: PHOEBE
 
 #define MUS_NONE                    0xFFFF
 

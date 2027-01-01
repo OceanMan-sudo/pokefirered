@@ -1016,6 +1016,7 @@ SECTIONS {
         sound/songs/midi/mus_hg_mt_moon_square.o(.rodata);
         sound/songs/midi/mus_hg_bug_catching_contest.o(.rodata);
         sound/songs/midi/mus_hg_vs_gym_leader_kanto.o(.rodata);
+        sound/songs/midi/mus_rse_vs_elite_four.o(.rodata);
         sound/songs/midi/mus_hg_vs_rocket.o(.rodata);
     } > ROM =0
 

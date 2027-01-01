@@ -908,3 +908,6 @@ $(MID_SUBDIR)/mus_hg_bug_catching_contest.s: %.s: %.mid
 
 $(MID_SUBDIR)/mus_hg_vs_gym_leader_kanto.s: %.s: %.mid
 	$(MID) $< $@ -E -X -R$(STD_REVERB) -G191 -V116
+
+$(MID_SUBDIR)/mus_rse_vs_elite_four.s: %.s: %.mid
+	$(MID) $< $@ -E -R$(STD_REVERB) -G210 -V080 -P1

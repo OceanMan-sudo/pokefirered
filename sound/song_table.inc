@@ -373,6 +373,7 @@ gSongTable::
 	song mus_hg_mt_moon_square, 0, 0
 	song mus_hg_bug_catching_contest, 0, 0
 	song mus_hg_vs_gym_leader_kanto, 0, 0
+	song mus_rse_vs_elite_four, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

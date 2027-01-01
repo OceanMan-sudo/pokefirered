@@ -6216,8 +6216,15 @@ static u16 GetBattleBGM(void)
         return MUS_RS_VS_TRAINER;
     if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
     {
-        if (gTrainerBattleOpponent_A == TRAINER_KUNOICHI_JANINE)
+        switch (gTrainerBattleOpponent_A)
+        {
+        case TRAINER_KUNOICHI_JANINE:
+        case TRAINER_LEADER_BUGSY:
+        case TRAINER_ELITE_FOUR_KAREN: // the JOHTO games play the gym leaders' song for the Elite Four too
             return MUS_HG_VS_GYM_LEADER_JOHTO;
+        case TRAINER_ELITE_FOUR_PHOEBE:
+            return MUS_RSE_VS_ELITE_FOUR;
+        }
         if (GetGymChallengeLeader(gTrainerBattleOpponent_A) >= 0)
             return MUS_HG_VS_GYM_LEADER_KANTO;
         if (gTrainerBattleOpponent_A >= TRAINER_BRENDAN && gTrainerBattleOpponent_A <= TRAINER_MAY_3)

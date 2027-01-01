@@ -1,5 +1,10 @@
 CeladonCity_Condominiums_Roof_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CeladonCity_Condominiums_Roof_OnTransition
 	.byte 0
+
+CeladonCity_Condominiums_Roof_OnTransition::
+	call PavilionGuests_EventScript_TryShowKaren @ data/scripts/pavilion_guests.pory
+	end
 
 CeladonCity_Condominiums_Roof_EventScript_Sign::
 	msgbox CeladonCity_Condominiums_Roof_Text_IKnowEverything, MSGBOX_SIGN

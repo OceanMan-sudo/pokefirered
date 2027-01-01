@@ -28,7 +28,7 @@
 #define TRAINER_RS_PSYCHIC_F                      23
 #define TRAINER_GENTLEMAN_SEBASTIAN               24 // SELPHY's butler, RESORT GORGEOUS, 27 December 2026 (was the unused TRAINER_RS_GENTLEMAN)
 #define TRAINER_ELITE_FOUR_SIDNEY                 25
-#define TRAINER_ELITE_FOUR_PHOEBE                 26
+#define TRAINER_ELITE_FOUR_PHOEBE                 26 // Cape Brink, 1 January 2027
 #define TRAINER_LEADER_ROXANNE                    27
 #define TRAINER_LEADER_BRAWLY                     28 // TANOBY RUINS, 28 December 2026
 #define TRAINER_LANCE_AND_CLAIR                   29 // Route 12 gatehouse 2F, 28 December 2026 (was the unused TRAINER_LEADER_TATE_LIZA)
@@ -80,8 +80,8 @@
 #define TRAINER_VISITOR_MAY_3                     75 // BATTLE PAVILION visitor, when BIRCH gave you MUDKIP, 31 December 2026 (was the unused TRAINER_RS_YOUNG_COUPLE)
 #define TRAINER_OLD_COUPLE                        76
 #define TRAINER_RS_SIS_AND_BRO                    77
-#define TRAINER_AQUA_ADMIN_MATT                   78
-#define TRAINER_AQUA_ADMIN_SHELLY                 79
+#define TRAINER_LEADER_BUGSY                      78 // Pewter City, 1 January 2027 (was the unused TRAINER_AQUA_ADMIN_MATT)
+#define TRAINER_ELITE_FOUR_KAREN                  79 // Celadon Condominiums roof at night, 1 January 2027 (was the unused TRAINER_AQUA_ADMIN_SHELLY)
 #define TRAINER_MAGMA_ADMIN_TABITHA               80
 #define TRAINER_MAGMA_ADMIN_COURTNEY              81
 #define TRAINER_LEADER_WATTSON                    82
