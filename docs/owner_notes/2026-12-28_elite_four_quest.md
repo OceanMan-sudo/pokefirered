@@ -1,5 +1,7 @@
 # Elite Four rematch quest and title defences
 
+> **31 December 2026 (owner): no alternating challengers.** Too much effort for the reward, and the BATTLE PAVILION does it better. Every mention of challengers and an empty CHAMPION's room below is dropped. Still to settle when the League is made: the last battle (the rival, as now, unless he says otherwise), the Elite Four's new teams and lines, the last level rise. CLAIR's "One day I'll come for that title of yours myself" still fits as a boast; Claude suggested leaving it.
+
 Status: **the five visits and the door guard are built and tested by the owner (28 December 2026: "It's all good I think", the League opened after everything).** His nine follow-up notes are built the same day (below) and wait for his look. The difficulty of BRAWLY and LANCE & CLAIR is fine (owner). Later, not next (owner): the League itself (Elite Four teams and dialogue, the empty CHAMPION's room, challengers, the last level rise).
 
 ## Built (28 December)

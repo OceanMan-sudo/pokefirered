@@ -56,5 +56,6 @@ Credit these in the hack's release notes. Add a line whenever outside art or cod
 | Bug-catching contest scoring and rivals' scores | `src/bug_contest.c` | Rewritten from pret/pokeheartgold (`src/overlay_bug_contest.c`, `mushi_trainer.csv`) |
 | JIRACHI overworld sprite (`jirachi.png`, 29 December 2026) | MT. MOON SQUARE | Generation 3 overworld sheet supplied by the owner, ripped by redblueyellow ("no credit needed"). Not our own work |
 | PLUSLE and MINUN overworld sprites (`plusle.png`, `minun.png`, 30 December 2026) | CELADON PARK and its gatehouse | The same sheet as JIRACHI's, ripped by redblueyellow ("no credit needed"). Not our own work |
-| BRAWLY overworld sprite (`brawly.png`, 28 December 2026) | TANOBY RUINS | Pokémon Emerald (Game Freak), taken from pret/pokeemerald, recoloured by `dev_scripts/elite_four_quest/brawly.py`. Not our own work |
+| BRAWLY overworld sprite (`brawly.png`, 28 December 2026) | TANOBY RUINS | Pokémon Emerald (Game Freak), taken from pret/pokeemerald, recoloured by `dev_scripts/elite_four_quest/brawly.py`; walking frames drawn for this hack (31 December). Not our own work |
+| PHOEBE overworld sprite (`phoebe.png`, 31 December 2026) | Not placed yet | Pokémon Emerald (Game Freak), taken from pret/pokeemerald, recoloured by `dev_scripts/leader_steps/phoebe.py`; walking frames drawn for this hack. Not our own work |
 | GENGAR overworld sprite (`gengar.png`, 28 December 2026) | VIRIDIAN GYM | The owner's Kanto overworld sheet, ripped by Dragoon for TSR ("credit wanted, but not needed"). Not our own work |

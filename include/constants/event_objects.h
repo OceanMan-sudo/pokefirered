@@ -223,7 +223,8 @@
 #define OBJ_EVENT_GFX_PLUSLE 211 // CELADON PARK
 #define OBJ_EVENT_GFX_MINUN 212 // CELADON PARK
 #define OBJ_EVENT_GFX_BLAINE_DISGUISE 213 // CINNABAR BEACH and CINNABAR VOLCANO, BLAINE's quest
-#define NUM_OBJ_EVENT_GFX     214
+#define OBJ_EVENT_GFX_PHOEBE 214 // not placed yet, for the BATTLE PAVILION
+#define NUM_OBJ_EVENT_GFX     215
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
