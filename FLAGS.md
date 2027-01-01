@@ -4,6 +4,8 @@ A running list of every flag the hack uses beyond the original game. **Before ta
 
 Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 December by GROUDON; 0x021 and 0x022 by KYOGRE, 0x023 to 0x027 by RAYQUAZA's quest; 0x07F taken 29 December by SEASIDE CAVERN; 0x078 taken 28 December by MEW; 0x14F to 0x152 taken 28 December, 0x135 to 0x14E 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x40A0` and up (0x409F is `VAR_MARINE_CAVERN_OPEN` and 0x409E `VAR_MAGMA_CAVERN_OPEN` since 28 December; 0x409B is `VAR_BIRCH_STARTER` since 27 December, 0x409C `VAR_BRENDAN_SCENE` and 0x409D `VAR_MAY_SCENE` since 28 December). 0x110 is free again (0x10F taken 29 December by SEASIDE CAVERN's Town Map entry) but both were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
+**Plenty left (checked 1 January 2027):** besides 0x225 to 0x22F, nothing in `data/`, `src/` or `include/` uses 0x300 to 0x3D7 (216 flags) or 0x4BD to 0x4FF (67). They are already part of the save, so taking them changes nothing in its layout. Go on there once 0x22F is taken, after the usual search for the name and number.
+
 ## Added during the Claude-assisted work
 
 | Number | Name | Used by |

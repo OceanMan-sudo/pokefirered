@@ -52,3 +52,14 @@
 - **The owner prefers individual challenges, all in one place:** the unused-looking `BattleColosseum_2P` room, with the dialogue adjusted; he makes the teams. Open: how progress is kept, and the prizes (1 January).
 - Checked: the room is still the link battle room (`cable_club.inc`, `union_room.c`, `save_location.c`), so make a copy of the map with the same layout, for the PAVILION only. Progress fits in one variable (16 yes/no marks, `0x40C4`), so the 11 free flags stay free. Trainer numbers are enough.
 - Claude's prize suggestion: each first win gives an item that can otherwise be found only once, matching the visitor; all won: the shopkeeper sells them, a trophy stands in the PAVILION, and the HIDDEN POWER setter (owner's own idea) opens there.
+
+### Decided by the owner (1 January 2027)
+- KAREN, PHOEBE and BUGSY join, making nine visitors. A tenth is undecided ("I'll sleep on" it, or nine may be enough).
+- Individual challenges for the visitors, all in a PAVILION copy of the colosseum room: he likes the plan.
+- **Trophies are the grand prize, not HIDDEN POWER** (that stays on the later list): one for all KANTO leaders' challenges, one for all visitors', one for both. A star on the trainer card too, by changing the star system.
+
+### Checked and suggested (Claude, 1 January)
+- Trainer card now: a star each for the Hall of Fame, all of KANTO's POKeDEX (without MEW), the whole NATIONAL DEX (without the event ones), and 200 berries plus 200 jumps in the two Joyful GAME CORNER games. The card has five colours, for 0 to 4 stars; more stars need a new colour and `sTrainerCardColorNames` (link) extended, or the game reads past the lists. Suggestion: the PAVILION star (both sets won) replaces the berries and jumps one.
+- Save "trophy won" in flags of their own, so a visitor added later can't take a trophy or star away again.
+- Suggestion: bronze for the leaders, silver for the visitors, gold for both, along the PAVILION's back wall left of the phone, each with a plaque to read.
+- Not settled: an item for each visitor's first win, and those items in the shop afterwards (Claude's idea; he hasn't said).
