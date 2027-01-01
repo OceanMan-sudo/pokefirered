@@ -12,7 +12,8 @@ mapscripts CinnabarVolcano_Crater_MapScripts {
         }
     }
     MAP_SCRIPT_ON_TRANSITION {
-        if (var(VAR_ENTEI) <= 1) {
+        # Never during BLAINE's special challenge (7), which is fought right here
+        if (var(VAR_ENTEI) <= 1 && var(VAR_PAVILION_CHALLENGE) != 7) {
             clearflag(FLAG_TEMP_2)
         } else {
             setflag(FLAG_TEMP_2)
@@ -25,6 +26,10 @@ mapscripts CinnabarVolcano_Crater_MapScripts {
         }
         if (var(VAR_BLAINE_QUEST) == 3 && !defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
             clearflag(FLAG_TEMP_3)
+        }
+        # ENTEI, released and back (data/scripts/hall_of_fame.inc), is on his square: he comes once it is caught again
+        if (var(VAR_ENTEI) <= 1) {
+            setflag(FLAG_TEMP_3)
         }
     }
 }
@@ -59,6 +64,13 @@ script CinnabarVolcano_Crater_EventScript_Entei {
     if (var(VAR_RESULT) == B_OUTCOME_CAUGHT) {
         clearflag(FLAG_BOSS_EXHAUSTED)
         setvar(VAR_ENTEI, 3)
+        if (var(VAR_BLAINE_QUEST) == 1 || (var(VAR_BLAINE_QUEST) == 3 && !defeated(TRAINER_GYM_CHALLENGE_BLAINE))) {
+            fadescreen(FADE_TO_BLACK)
+            clearflag(FLAG_TEMP_3)
+            delay(40)
+            addobject(LOCALID_CRATER_BLAINE) # last: his colours show on the black screen
+            fadescreen(FADE_FROM_BLACK)
+        }
         release
         end
     }

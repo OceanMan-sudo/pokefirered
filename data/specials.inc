@@ -459,6 +459,7 @@ gSpecials::
 	def_special IsBButtonHeld
 	def_special GiveLockeTheNuzleaf
 	def_special PartyHasSpecies
+	def_special PlayerOwnsSpecies
 	def_special GiveAwayPartyMon
 	def_special GetAbilityChangeInfo
 	def_special ChangeMonAbility

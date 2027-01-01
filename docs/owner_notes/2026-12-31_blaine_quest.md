@@ -22,7 +22,7 @@
 ## The owner's decisions (31 December, second message)
 - **ENTEI stays.** The battle after the Champion is in the **crater** ("love" it); afterwards BLAINE goes to the beach, his final spot in the game.
 - BLAINE leaves the gym for good, and only once TM38 is collected.
-- A player who released ENTEI is locked out, on purpose.
+- A player who released ENTEI is locked out, on purpose. (Changed 1 January 2027, [below](#a-released-entei-comes-back-1-january-2027).)
 - Claude drafts the dialogue, the owner reviews. He likes the beach people being worried.
 - The disguise's maker: Kalarie, he thinks (add to CREDITS.md when the sprite goes in). It must not be oversized next to the player and BLAINE.
 - **Not sure about the BIG RIDDLE INN:** the beach house is still open.
@@ -54,3 +54,9 @@
 - **Rumble:** on every arrival while the quest is on, which he is fine with. No side effects found: surfing in, both doors, bike, saving, random buttons.
 - All 29 orders replayed with the new spot: no problem.
 - He has "quite a few more expansions" planned for the BATTLE PAVILION: he will bring the list in the next chat.
+
+## A released ENTEI comes back (1 January 2027)
+The owner's decision, because the BATTLE PAVILION's challenges now depend on BLAINE's number. `EventScript_TryRespawnCaughtEntei` (`data/scripts/hall_of_fame.inc`): after a League win, `VAR_ENTEI` goes from 3 back to 1 if `PlayerOwnsSpecies` (`src/field_specials.c`) finds no ENTEI, and BLAINE's quest is below 2 or MOLLY's wish is not granted.
+- BLAINE waits on ENTEI's square in the crater, so he is not there while ENTEI is; once it is caught again the screen goes black for a moment and he is in place. In his special challenge a loose ENTEI is hidden.
+- Nothing in the game tells the player that it came back.
+- Checked in an emulator: 128 cases at the Hall of Fame (party, PC, Day Care or gone, every stage of ENTEI, BLAINE and MOLLY), the crater at every stage, caught again at three stages (the catch itself was forced, not done with a ball). Not replayed: a whole League.

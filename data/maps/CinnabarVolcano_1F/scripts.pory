@@ -1,6 +1,7 @@
 # CINNABAR VOLCANO, foot of the volcano (owner, 29 December 2026). Coming up the first stairs onto (4, 7), ENTEI appears
 # in a burst of fire on the ledge above, roars, and leaps up the volcano. VAR_ENTEI: 0 not seen, 1 it waits in the crater,
-# 2 beaten and gone until the next Hall of Fame, 3 caught.
+# 2 beaten and gone until the next Hall of Fame, 3 caught. Released after that, it is
+# back at 1 after a Hall of Fame while a quest still needs it (data/scripts/hall_of_fame.inc).
 # If the room is changed in Porymap, keep the step trigger across the whole way to the ladder.
 const LOCALID_ENTEI = 1
 

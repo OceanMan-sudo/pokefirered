@@ -2761,6 +2761,29 @@ bool8 PartyHasSpecies(void)
     return FALSE;
 }
 
+// Special: is the species in VAR_0x8005 in the party, the PC or the Day Care?
+bool8 PlayerOwnsSpecies(void)
+{
+    u8 i, j;
+
+    if (PartyHasSpecies())
+        return TRUE;
+    for (i = 0; i < TOTAL_BOXES_COUNT; i++)
+    {
+        for (j = 0; j < IN_BOX_COUNT; j++)
+        {
+            if (GetBoxMonDataAt(i, j, MON_DATA_SPECIES_OR_EGG) == gSpecialVar_0x8005)
+                return TRUE;
+        }
+    }
+    for (i = 0; i < DAYCARE_MON_COUNT; i++)
+    {
+        if (GetBoxMonData(&gSaveBlock1Ptr->daycare.mons[i].mon, MON_DATA_SPECIES_OR_EGG, NULL) == gSpecialVar_0x8005)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 // The direction the player must face to look at the selected NPC (after a battle the player may be facing elsewhere)
 u8 GetDirectionToSelectedNpc(void)
 {

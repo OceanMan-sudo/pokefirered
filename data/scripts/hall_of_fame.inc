@@ -27,6 +27,7 @@ EventScript_ResetLegendaries::
 	call_if_unset FLAG_CAUGHT_RAYQUAZA, EventScript_RespawnRayquaza
 	call_if_eq VAR_RAIKOU, 2, EventScript_RespawnRaikou
 	call_if_eq VAR_ENTEI, 2, EventScript_RespawnEntei
+	call_if_eq VAR_ENTEI, 3, EventScript_TryRespawnCaughtEntei
 	call_if_eq VAR_SUICUNE, 2, EventScript_RespawnSuicune
 	call_if_eq VAR_HOENN_SAFARI_CHALLENGE, 2, EventScript_RespawnRoamer
 	call_if_eq VAR_HOENN_SAFARI_CHALLENGE, 4, EventScript_RespawnRoamer
@@ -85,6 +86,19 @@ EventScript_RespawnRaikou::
 @ The CINNABAR VOLCANO ENTEI too (it waits in the crater; the first scene plays only once)
 EventScript_RespawnEntei::
 	setvar VAR_ENTEI, 1
+	return
+
+@ Caught but released since (owner, 1 January 2027): back in the crater while BLAINE's quest (and so the BATTLE PAVILION's
+@ challenges) or MOLLY's wish still needs it
+EventScript_TryRespawnCaughtEntei::
+	goto_if_lt VAR_BLAINE_QUEST, 2, EventScript_RespawnEnteiIfGone
+	goto_if_unset FLAG_JIRACHI_WISH_LEFT, EventScript_RespawnEnteiIfGone
+	return
+
+EventScript_RespawnEnteiIfGone::
+	setvar VAR_0x8005, SPECIES_ENTEI
+	specialvar VAR_RESULT, PlayerOwnsSpecies
+	call_if_eq VAR_RESULT, FALSE, EventScript_RespawnEntei
 	return
 
 @ CRYSTALMERE's SUICUNE too
