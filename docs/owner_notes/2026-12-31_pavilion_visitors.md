@@ -211,3 +211,12 @@ The owner left the dialogue of the challenge man, the GYM GUY and the seller to 
 | Karen | Any | Absol | Scope Lens | Super Luck | Adamant | 252 Atk / 252 Spe / 4 HP | Swords Dance, Night Slash, Play Rough, Superpower |
 | Karen | Any | Umbreon | Leftovers | Synchronize | Bold | 252 HP / 252 Def / 4 SpD | Toxic, Wish, Protect, Dark Pulse |
 | Karen | Any | Houndoom | Life Orb | Flash Fire | Timid | 252 Spe / 252 SpA / 4 HP | Nasty Plot, Flamethrower, Dark Pulse, Sludge Bomb |
+
+## Stress test of the whole PAVILION (owner's request, 1 January 2027)
+An automatic player in the emulator, checked after every step against a separate model of what should be true. He tests the difficulty himself.
+- **Random games:** 29 full games, 3,330 steps, in random orders (leaders early, visitors early, mixed): real door, phone, menus, talks, shop, court battles, challenges won, lost and drawn, full Bag, changed parties and time of day, real saves with a restart. No wrong line, prize, person or flag, and nobody stuck. Leaders and visitors were marked as beaten in their own places, not fought there again.
+- **"Previously on your quest":** after each of the 16 challenges, watched, skipped and with random buttons. It replays the meeting places correctly and starts nothing; the save comes back unchanged. Forged worst cases (a scene that begins in the PAVILION in mid-result, old saves' numbers) too.
+- **Found and made safe:** if a recap scene began by entering the PAVILION, the room's scenes would have run for real in the recap. Ordinary play can't make such a scene; the room now checks for the recap anyway.
+- **Places:** all 16 with everyone on the map shown and hidden, at every time of day, and with the clock changing during the scene and the battle; ENTEI, BLAINE's, JIRACHI's and BIRCH's quests at every stage. ENTEI stands between the two in the crater if it has not been caught, which only the debug menu can do.
+- **Also fine:** an EGG first, one POKeMON, level 2, SHEDINJA; 49, 50 and 999,999 in money; a girl with the widest name; random buttons through 32 challenges; a reset in the scene and in battle; the credits after a League rematch (KAREN never appears).
+- **The one lock-out, by an earlier decision of the owner:** releasing ENTEI before BLAINE's quest. It now costs the whole PAVILION part (no seventh number, so no challenge man, visitors on the phone, challenges, shop or trophies). He is asked whether ENTEI should come back to the crater after another League win if the player no longer has one.

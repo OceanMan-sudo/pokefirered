@@ -70,6 +70,11 @@ mapscripts CeladonPark_RoseCottage_MapScripts {
                 setvar(VAR_TEMP_2, SCENE_VISITORS_JOIN)
             }
         }
+        # None of them in "Previously on your quest" (BUG-31's rule)
+        special(GetQuestLogState)
+        if (var(VAR_RESULT) == 2) {
+            setvar(VAR_TEMP_2, 0)
+        }
     }
     MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE [
         VAR_TEMP_2, SCENE_CHALLENGE_OVER {
