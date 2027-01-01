@@ -58,5 +58,5 @@
 ## A released ENTEI comes back (1 January 2027)
 The owner's decision, because the BATTLE PAVILION's challenges now depend on BLAINE's number. `EventScript_TryRespawnCaughtEntei` (`data/scripts/hall_of_fame.inc`): after a League win, `VAR_ENTEI` goes from 3 back to 1 if `PlayerOwnsSpecies` (`src/field_specials.c`) finds no ENTEI, and BLAINE's quest is below 2 or MOLLY's wish is not granted.
 - BLAINE waits on ENTEI's square in the crater, so he is not there while ENTEI is; once it is caught again the screen goes black for a moment and he is in place. In his special challenge a loose ENTEI is hidden.
-- Nothing in the game tells the player that it came back.
+- Hint (owner asked for a line, Claude's wording): talking to BLAINE in the crater without an ENTEI anywhere, he says it will come back after another League win, and that he will clear out until it is caught.
 - Checked in an emulator: 128 cases at the Hall of Fame (party, PC, Day Care or gone, every stage of ENTEI, BLAINE and MOLLY), the crater at every stage, caught again at three stages (the catch itself was forced, not done with a ball). Not replayed: a whole League.

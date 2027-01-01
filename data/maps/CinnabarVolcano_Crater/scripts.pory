@@ -109,6 +109,13 @@ script CinnabarVolcano_Crater_EventScript_Blaine {
     setvar(VAR_0x8005, SPECIES_ENTEI)
     specialvar(VAR_RESULT, PartyHasSpecies)
     if (var(VAR_RESULT) == FALSE) {
+        # Released, or beaten since it came back: a hint (owner, 1 January 2027; data/scripts/hall_of_fame.inc)
+        specialvar(VAR_RESULT, PlayerOwnsSpecies)
+        if (var(VAR_RESULT) == FALSE) {
+            msgbox(format("There you are! And ENTEI is…?\p…It's GONE?! You had a legendary POKéMON, and now it's GONE?!\pWell, a fire like that never stays out for long. Conquer the POKéMON LEAGUE, and I'd bet my sunglasses it comes back to this very crater!\pIf it does, I'll clear out until you've caught it. I have my hair to think of. Hah!", 200))
+            release
+            end
+        }
         msgbox(format("There you are! And ENTEI is…?\p…You left it behind? After I politely asked you to bring it? That's quite a choice.\pGo and get it, if you don't mind. I'll just stay here with the lava. Hah!", 200))
         release
         end

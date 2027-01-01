@@ -221,286 +221,286 @@ CinnabarVolcano_Crater_EventScript_Blaine_1:
 # 111 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq CinnabarVolcano_Crater_EventScript_Blaine_5
-# 116 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	lockall
-# 117 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_1
-# 118 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
-# 120 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	switch VAR_FACING
-# 121 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	case DIR_NORTH, CinnabarVolcano_Crater_EventScript_Blaine_9
 # 123 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	case DIR_EAST, CinnabarVolcano_Crater_EventScript_Blaine_10
+	lockall
+# 124 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_2
 # 125 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	case DIR_WEST, CinnabarVolcano_Crater_EventScript_Blaine_11
+	closemessage
 # 127 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	switch VAR_FACING
+# 128 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	case DIR_NORTH, CinnabarVolcano_Crater_EventScript_Blaine_9
+# 130 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	case DIR_EAST, CinnabarVolcano_Crater_EventScript_Blaine_10
+# 132 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	case DIR_WEST, CinnabarVolcano_Crater_EventScript_Blaine_11
+# 134 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	case DIR_SOUTH, CinnabarVolcano_Crater_EventScript_Blaine_12
 CinnabarVolcano_Crater_EventScript_Blaine_7:
-# 130 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 0
-# 131 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineAside
-# 132 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 0
-# 133 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	special SpawnCameraObject
-# 134 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, CinnabarVolcano_Crater_Movement_CameraUp
-# 135 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 0
-# 136 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	call CinnabarVolcano_EventScript_Rumble
 # 137 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitstate
+	waitmovement 0
 # 138 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playbgm MUS_C_VS_LEGEND_BEAST, 0
+	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineAside
 # 139 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	special FlashScreenRed
+	waitmovement 0
 # 140 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitstate
+	special SpawnCameraObject
 # 141 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	call CinnabarVolcano_EventScript_Rumble
+	applymovement OBJ_EVENT_ID_CAMERA, CinnabarVolcano_Crater_Movement_CameraUp
 # 142 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitstate
+	waitmovement 0
 # 143 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	special FlashScreenRed
+	call CinnabarVolcano_EventScript_Rumble
 # 144 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	waitstate
 # 145 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
+	playbgm MUS_C_VS_LEGEND_BEAST, 0
 # 146 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_2
+	special FlashScreenRed
 # 147 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
-# 148 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setobjectxyperm 1, 11, 6
-# 149 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	clearflag FLAG_TEMP_2
-# 150 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playse SE_BALL_OPEN
-# 151 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	addobject 1
-# 152 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setvar VAR_0x8004, 1
-# 153 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	special SpawnBallPuffAtObject
-# 154 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 30
-# 155 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 1, Common_Movement_WalkInPlaceFasterUp
-# 156 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, Common_Movement_WalkInPlaceFasterUp
-# 157 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 1
-# 158 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 2
-# 159 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playmoncry SPECIES_ENTEI, CRY_MODE_ENCOUNTER
-# 160 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiHopUp
-# 161 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MON
-# 162 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_3
-# 163 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
-# 164 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 0
-# 165 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmoncry
-# 167 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setvar VAR_0x8005, 16
-# 168 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setvar VAR_0x8006, 6
-# 169 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	call CinnabarVolcano_Crater_EventScript_LavaBurst
-# 170 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setvar VAR_0x8005, 6
-# 171 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setvar VAR_0x8006, 5
-# 172 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	call CinnabarVolcano_Crater_EventScript_LavaBurst
-# 173 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setvar VAR_0x8004, 2
-# 174 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playse SE_M_FLAME_WHEEL2
-# 175 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	special DoFireBurst
-# 176 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	waitstate
-# 177 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	special LightWigFire
-# 178 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 30
-# 179 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 148 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	call CinnabarVolcano_EventScript_Rumble
+# 149 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitstate
+# 150 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	special FlashScreenRed
+# 151 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitstate
+# 152 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 180 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 153 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_3
+# 154 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	closemessage
+# 155 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setobjectxyperm 1, 11, 6
+# 156 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	clearflag FLAG_TEMP_2
+# 157 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	playse SE_BALL_OPEN
+# 158 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	addobject 1
+# 159 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setvar VAR_0x8004, 1
+# 160 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	special SpawnBallPuffAtObject
+# 161 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay 30
+# 162 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	applymovement 1, Common_Movement_WalkInPlaceFasterUp
+# 163 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	applymovement 2, Common_Movement_WalkInPlaceFasterUp
+# 164 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement 1
+# 165 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement 2
+# 166 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	playmoncry SPECIES_ENTEI, CRY_MODE_ENCOUNTER
+# 167 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiHopUp
+# 168 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MON
+# 169 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_4
+# 170 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	closemessage
+# 171 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement 0
+# 172 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmoncry
+# 174 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setvar VAR_0x8005, 16
+# 175 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setvar VAR_0x8006, 6
+# 176 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	call CinnabarVolcano_Crater_EventScript_LavaBurst
+# 177 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setvar VAR_0x8005, 6
+# 178 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setvar VAR_0x8006, 5
+# 179 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	call CinnabarVolcano_Crater_EventScript_LavaBurst
+# 180 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setvar VAR_0x8004, 2
 # 181 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
+	playse SE_M_FLAME_WHEEL2
 # 182 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 40
+	special DoFireBurst
 # 183 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_5
+	waitstate
 # 184 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
+	special LightWigFire
 # 185 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playse SE_PIN
+	delay 30
 # 186 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, Common_Movement_ExclamationMark
+	textcolor NPC_TEXT_COLOR_MALE
 # 187 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 0
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_5
 # 188 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, Common_Movement_Delay48
+	closemessage
 # 189 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 0
+	delay 40
 # 190 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_6
 # 191 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	closemessage
 # 192 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineOnFire
+	playse SE_PIN
 # 193 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 50
+	applymovement 2, Common_Movement_ExclamationMark
 # 194 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_7
+	waitmovement 0
 # 195 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
+	applymovement 2, Common_Movement_Delay48
 # 196 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 2
+	waitmovement 0
 # 197 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineOnFire
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_7
 # 198 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 20
+	closemessage
 # 199 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playmoncry SPECIES_ENTEI, CRY_MODE_ENCOUNTER
+	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineOnFire
 # 200 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiHopUp
+	delay 50
 # 201 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MON
-# 202 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_8
+# 202 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	closemessage
 # 203 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
+	waitmovement 2
 # 204 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	call CinnabarVolcano_EventScript_Rumble
+	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineOnFire
 # 205 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitstate
+	delay 20
 # 206 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playse SE_M_SACRED_FIRE
+	playmoncry SPECIES_ENTEI, CRY_MODE_ENCOUNTER
 # 207 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	fadescreen FADE_TO_WHITE
+	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiHopUp
 # 208 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	special Overworld_FadeOutMapMusic
+	textcolor NPC_TEXT_COLOR_MON
 # 209 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 2
-# 210 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 1
-# 212 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	special PutOutWigFire
-# 213 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	removeobject 2
-# 214 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLAINE
-# 215 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setobjectxyperm 2, 11, 7
-# 216 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	clearflag FLAG_TEMP_3
-# 217 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	addobject 2
-# 218 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	turnobject 2, DIR_NORTH
-# 219 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	turnobject 1, DIR_SOUTH
-# 220 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmoncry
-# 221 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 60
-# 222 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	fadescreen FADE_FROM_WHITE
-# 223 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 60
-# 224 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
-# 225 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_9
-# 226 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 210 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	closemessage
-# 227 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 20
-# 228 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, Common_Movement_WalkInPlaceFasterDown
-# 229 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 0
-# 230 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playbgm MUS_ENCOUNTER_GYM_LEADER, 0
-# 231 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_10
-# 232 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
-# 233 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 211 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	call CinnabarVolcano_EventScript_Rumble
+# 212 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitstate
+# 213 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	playse SE_M_SACRED_FIRE
+# 214 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	fadescreen FADE_TO_WHITE
+# 215 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	special Overworld_FadeOutMapMusic
-# 234 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 90
-# 235 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_11, MSGBOX_YESNO
-# 236 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	compare VAR_RESULT, YES
-	goto_if_eq CinnabarVolcano_Crater_EventScript_Blaine_14
-CinnabarVolcano_Crater_EventScript_Blaine_13:
-# 249 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_14
-# 250 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
-# 251 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 60
-# 252 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_15
-# 253 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	call CinnabarVolcano_Crater_EventScript_BurnHeal
-# 254 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playbgm MUS_HG_BURNED_TOWER, 0
-# 255 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_16
-# 256 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
-# 257 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	setvar VAR_BLAINE_QUEST, 2
-# 258 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, CinnabarVolcano_Crater_Movement_CameraDown
-# 259 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineOutLeft
-# 260 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement OBJ_EVENT_ID_CAMERA
-# 261 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	special RemoveCameraObject
-# 262 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 216 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	waitmovement 2
-# 263 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playse SE_EXIT
-# 264 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 217 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement 1
+# 219 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	special PutOutWigFire
+# 220 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	removeobject 2
-# 265 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 20
-# 266 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playmoncry SPECIES_ENTEI, CRY_MODE_NORMAL
-# 267 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiHopDown
-# 268 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 0
-# 269 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 221 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLAINE
+# 222 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setobjectxyperm 2, 11, 7
+# 223 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	clearflag FLAG_TEMP_3
+# 224 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	addobject 2
+# 225 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	turnobject 2, DIR_NORTH
+# 226 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	turnobject 1, DIR_SOUTH
+# 227 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	waitmoncry
+# 228 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay 60
+# 229 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	fadescreen FADE_FROM_WHITE
+# 230 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay 60
+# 231 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 232 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_10
+# 233 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	closemessage
+# 234 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay 20
+# 235 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	applymovement 2, Common_Movement_WalkInPlaceFasterDown
+# 236 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement 0
+# 237 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	playbgm MUS_ENCOUNTER_GYM_LEADER, 0
+# 238 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_11
+# 239 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	closemessage
+# 240 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	special Overworld_FadeOutMapMusic
+# 241 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay 90
+# 242 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_12, MSGBOX_YESNO
+# 243 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	compare VAR_RESULT, YES
+	goto_if_eq CinnabarVolcano_Crater_EventScript_Blaine_17
+CinnabarVolcano_Crater_EventScript_Blaine_16:
+# 256 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_15
+# 257 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	closemessage
+# 258 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay 60
+# 259 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_16
+# 260 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	call CinnabarVolcano_Crater_EventScript_BurnHeal
+# 261 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	playbgm MUS_HG_BURNED_TOWER, 0
+# 262 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_17
+# 263 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	closemessage
+# 264 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	setvar VAR_BLAINE_QUEST, 2
+# 265 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	applymovement OBJ_EVENT_ID_CAMERA, CinnabarVolcano_Crater_Movement_CameraDown
+# 266 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineOutLeft
+# 267 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement OBJ_EVENT_ID_CAMERA
+# 268 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	special RemoveCameraObject
+# 269 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement 2
 # 270 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playse SE_BALL_OPEN
+	playse SE_EXIT
 # 271 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	removeobject 1
+	removeobject 2
 # 272 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	delay 20
 # 273 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	textcolor NPC_TEXT_COLOR_DEFAULT
+	playmoncry SPECIES_ENTEI, CRY_MODE_NORMAL
 # 274 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiHopDown
+# 275 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement 0
+# 276 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmoncry
+# 277 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	playse SE_BALL_OPEN
+# 278 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	removeobject 1
+# 279 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay 20
+# 280 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	textcolor NPC_TEXT_COLOR_DEFAULT
+# 281 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	releaseall
 	end
 
@@ -510,64 +510,76 @@ CinnabarVolcano_Crater_EventScript_Blaine_2:
 	goto CinnabarVolcano_Crater_EventScript_Blaine_1
 
 CinnabarVolcano_Crater_EventScript_Blaine_5:
-# 112 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_0
 # 113 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	specialvar VAR_RESULT, PlayerOwnsSpecies
+# 114 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq CinnabarVolcano_Crater_EventScript_Blaine_14
+# 119 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_1
+# 120 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	release
 	end
 
 CinnabarVolcano_Crater_EventScript_Blaine_9:
-# 122 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 129 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, CinnabarVolcano_Crater_Movement_PlayerFromBelow
 	goto CinnabarVolcano_Crater_EventScript_Blaine_7
 
 CinnabarVolcano_Crater_EventScript_Blaine_10:
-# 124 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 131 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, CinnabarVolcano_Crater_Movement_PlayerFromLeft
 	goto CinnabarVolcano_Crater_EventScript_Blaine_7
 
 CinnabarVolcano_Crater_EventScript_Blaine_11:
-# 126 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 133 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, CinnabarVolcano_Crater_Movement_PlayerFromRight
 	goto CinnabarVolcano_Crater_EventScript_Blaine_7
 
 CinnabarVolcano_Crater_EventScript_Blaine_12:
-# 128 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 135 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, CinnabarVolcano_Crater_Movement_PlayerFromAbove
 	goto CinnabarVolcano_Crater_EventScript_Blaine_7
 
 CinnabarVolcano_Crater_EventScript_Blaine_14:
-# 237 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_12
-# 238 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
-# 239 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiLooksAway
-# 240 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay 30
-# 241 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, Common_Movement_WalkInPlaceFasterUp
-# 242 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 2
-# 243 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmovement 1
+# 115 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_0
+# 116 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	release
+	end
+
+CinnabarVolcano_Crater_EventScript_Blaine_17:
 # 244 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_13
 # 245 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	closemessage
 # 246 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	applymovement 2, Common_Movement_WalkInPlaceFasterDown
+	applymovement 1, CinnabarVolcano_Crater_Movement_EnteiLooksAway
 # 247 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay 30
+# 248 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	applymovement 2, Common_Movement_WalkInPlaceFasterUp
+# 249 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement 2
+# 250 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmovement 1
+# 251 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_Blaine_Text_14
+# 252 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	closemessage
+# 253 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	applymovement 2, Common_Movement_WalkInPlaceFasterDown
+# 254 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	waitmovement 0
-	goto CinnabarVolcano_Crater_EventScript_Blaine_13
+	goto CinnabarVolcano_Crater_EventScript_Blaine_16
 
 
 CinnabarVolcano_Crater_EventScript_LavaBurst::
-# 279 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 286 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	playse SE_M_FLAME_WHEEL2
-# 280 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 287 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	special DoFireBurstAtSquare
-# 281 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 288 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	waitstate
 	return
 
@@ -581,116 +593,104 @@ CinnabarVolcano_Crater_EventScript_BurnHeal::
 # 0 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_ne CinnabarVolcano_Crater_EventScript_BurnHeal_5
-# 306 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 313 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_BurnHeal_Text_4
 	return
 
 CinnabarVolcano_Crater_EventScript_BurnHeal_2:
-# 288 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 295 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	removeitem ITEM_BURN_HEAL, 1
-# 289 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 296 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 290 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 297 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	playse SE_USE_ITEM
-# 291 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 298 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_BurnHeal_Text_0
-# 292 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 299 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 293 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 300 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_BurnHeal_Text_1
 	return
 
 CinnabarVolcano_Crater_EventScript_BurnHeal_5:
-# 297 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 304 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_BurnHeal_Text_2
-# 298 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 305 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	removeitem ITEM_RAWST_BERRY, 1
-# 299 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 306 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 300 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 307 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	playse SE_USE_ITEM
-# 301 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 308 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_BurnHeal_Text_3
-# 302 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 309 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 303 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 310 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_BurnHeal_Text_1
 	return
 
 
 CinnabarVolcano_Crater_EventScript_BlaineBattle::
-# 311 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 318 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_0, MSGBOX_YESNO
-# 312 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 319 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq CinnabarVolcano_Crater_EventScript_BlaineBattle_2
-# 317 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_2
-# 318 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	closemessage
-# 319 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	trainerbattle_no_intro TRAINER_GYM_CHALLENGE_BLAINE, CinnabarVolcano_Crater_Text_BlaineDefeat
-# 320 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	lockall
-# 321 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_3
-# 322 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	playfanfare MUS_OBTAIN_KEY_ITEM
-# 323 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	message CinnabarVolcano_Crater_Text_GotBlaineNumber
 # 324 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitmessage
+	msgbox CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_2
 # 325 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	waitfanfare
-# 326 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	msgbox CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_4
-# 327 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	closemessage
+# 326 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	trainerbattle_no_intro TRAINER_GYM_CHALLENGE_BLAINE, CinnabarVolcano_Crater_Text_BlaineDefeat
+# 327 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	lockall
 # 328 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	getplayerxy VAR_0x8004, VAR_0x8005
+	msgbox CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_3
 # 329 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	playfanfare MUS_OBTAIN_KEY_ITEM
+# 330 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	message CinnabarVolcano_Crater_Text_GotBlaineNumber
+# 331 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitmessage
+# 332 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	waitfanfare
+# 333 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	msgbox CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_4
+# 334 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	closemessage
+# 335 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	getplayerxy VAR_0x8004, VAR_0x8005
+# 336 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	compare VAR_0x8004, 10
 	goto_if_eq CinnabarVolcano_Crater_EventScript_BlaineBattle_5
-# 332 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 339 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineOutLeft
 CinnabarVolcano_Crater_EventScript_BlaineBattle_4:
-# 334 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 341 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	waitmovement 0
-# 335 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 342 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	playse SE_EXIT
-# 336 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 343 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	removeobject 2
-# 337 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 344 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	releaseall
 	end
 
 CinnabarVolcano_Crater_EventScript_BlaineBattle_2:
-# 313 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 320 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	msgbox CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_1
-# 314 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 321 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	release
 	end
 
 CinnabarVolcano_Crater_EventScript_BlaineBattle_5:
-# 330 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 337 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	applymovement 2, CinnabarVolcano_Crater_Movement_BlaineOutRight
 	goto CinnabarVolcano_Crater_EventScript_BlaineBattle_4
 
 
-# 349 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_PlayerFromBelow:
-# 350 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
-# 351 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_in_place_faster_up
-	step_end
-
-# 354 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_PlayerFromLeft:
-# 355 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
 # 356 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_right
+CinnabarVolcano_Crater_Movement_PlayerFromBelow:
 # 357 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 # 358 "data/maps/CinnabarVolcano_Crater/scripts.pory"
@@ -698,11 +698,11 @@ CinnabarVolcano_Crater_Movement_PlayerFromLeft:
 	step_end
 
 # 361 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_PlayerFromRight:
+CinnabarVolcano_Crater_Movement_PlayerFromLeft:
 # 362 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 # 363 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_left
+	walk_right
 # 364 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 # 365 "data/maps/CinnabarVolcano_Crater/scripts.pory"
@@ -710,133 +710,123 @@ CinnabarVolcano_Crater_Movement_PlayerFromRight:
 	step_end
 
 # 368 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_PlayerFromAbove:
+CinnabarVolcano_Crater_Movement_PlayerFromRight:
 # 369 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_right
-# 370 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 # 370 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
-# 371 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_left
-# 372 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 371 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
-# 373 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 372 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_in_place_faster_up
 	step_end
 
+# 375 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_Movement_PlayerFromAbove:
 # 376 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_BlaineAside:
+	walk_right
 # 377 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_left
+	walk_down
 # 377 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_left
+	walk_down
 # 378 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_left
+# 379 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_down
+# 380 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_in_place_faster_up
+	step_end
+
+# 383 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_Movement_BlaineAside:
+# 384 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_left
+# 384 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_left
+# 385 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_in_place_faster_right
 	step_end
 
-# 381 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 388 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 CinnabarVolcano_Crater_Movement_CameraUp:
-# 382 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 389 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_up
 	step_end
 
-# 385 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 392 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 CinnabarVolcano_Crater_Movement_CameraDown:
-# 386 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 393 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 	step_end
 
-# 389 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 396 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 CinnabarVolcano_Crater_Movement_EnteiHopUp:
-# 390 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 397 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	jump_in_place_up
 	step_end
 
-# 393 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 400 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 CinnabarVolcano_Crater_Movement_EnteiHopDown:
-# 394 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 401 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	jump_in_place_down
 	step_end
 
-# 398 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_BlaineOnFire:
-# 399 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_right
-# 399 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_right
-# 399 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_right
-# 399 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_right
-# 400 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_left
-# 400 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_left
-# 400 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_left
-# 400 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_left
-# 401 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_right
-# 401 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_right
-# 401 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_right
-# 401 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_right
-# 402 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_left
-# 402 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_left
-# 402 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_left
-# 402 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_fast_left
-	step_end
-
 # 405 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_EnteiLooksAway:
+CinnabarVolcano_Crater_Movement_BlaineOnFire:
 # 406 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	face_up
+	walk_fast_right
+# 406 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_right
+# 406 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_right
+# 406 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_right
 # 407 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay_16
+	walk_fast_left
+# 407 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_left
+# 407 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_left
+# 407 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_left
 # 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay_16
+	walk_fast_right
+# 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_right
+# 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_right
+# 408 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_right
 # 409 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay_16
-# 410 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	face_down
-# 411 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	delay_16
+	walk_fast_left
+# 409 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_left
+# 409 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_left
+# 409 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_fast_left
 	step_end
 
+# 412 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_Movement_EnteiLooksAway:
+# 413 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	face_up
+# 414 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	delay_16
 # 415 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_BlaineOutLeft:
+	delay_16
 # 416 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_left
+	delay_16
 # 417 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
-# 417 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
-# 417 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
-# 417 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
-# 417 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
-# 417 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
+	face_down
 # 418 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_right
-# 419 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_down
+	delay_16
 	step_end
 
 # 422 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-CinnabarVolcano_Crater_Movement_BlaineOutRight:
+CinnabarVolcano_Crater_Movement_BlaineOutLeft:
 # 423 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_right
+	walk_left
 # 424 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 # 424 "data/maps/CinnabarVolcano_Crater/scripts.pory"
@@ -850,8 +840,30 @@ CinnabarVolcano_Crater_Movement_BlaineOutRight:
 # 424 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 # 425 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	walk_left
+	walk_right
 # 426 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_down
+	step_end
+
+# 429 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_Movement_BlaineOutRight:
+# 430 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_right
+# 431 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_down
+# 431 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_down
+# 431 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_down
+# 431 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_down
+# 431 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_down
+# 431 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_down
+# 432 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	walk_left
+# 433 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	walk_down
 	step_end
 
@@ -860,7 +872,20 @@ CinnabarVolcano_Crater_EventScript_Entei_Text_0:
 	.string "ENTEI vanished in a burst of flame!$"
 
 CinnabarVolcano_Crater_EventScript_Blaine_Text_0:
-# 112 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 115 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	.string "There you are! And ENTEI is…?\p"
+	.string "…It's GONE?! You had a legendary\n"
+	.string "POKéMON, and now it's GONE?!\p"
+	.string "Well, a fire like that never stays\n"
+	.string "out for long. Conquer the POKéMON\l"
+	.string "LEAGUE, and I'd bet my sunglasses\l"
+	.string "it comes back to this very crater!\p"
+	.string "If it does, I'll clear out until\n"
+	.string "you've caught it. I have my hair\l"
+	.string "to think of. Hah!$"
+
+CinnabarVolcano_Crater_EventScript_Blaine_Text_1:
+# 119 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "There you are! And ENTEI is…?\p"
 	.string "…You left it behind? After I\n"
 	.string "politely asked you to bring it?\l"
@@ -869,80 +894,80 @@ CinnabarVolcano_Crater_EventScript_Blaine_Text_0:
 	.string "I'll just stay here with the lava.\l"
 	.string "Hah!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_1:
-# 117 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_2:
+# 124 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "You made it! And just in time!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_2:
-# 146 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_3:
+# 153 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "It's getting worse! Quickly, send\n"
 	.string "out ENTEI!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_3:
-# 162 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_4:
+# 169 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "ENTEI: Gwoooooar!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_4:
-# 180 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_5:
+# 187 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "Hah! Magnificent! Look at those\n"
 	.string "flames! I can feel the heat from\l"
 	.string "here!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_5:
-# 183 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_6:
+# 190 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "…I can REALLY feel the heat from\n"
 	.string "here.\p"
 	.string "Do you smell something burning?$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_6:
-# 190 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_7:
+# 197 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "MY WIG! MY WIG IS ON FIRE!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_7:
-# 194 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_8:
+# 201 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "HOT! HOT! HOT! HOT!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_8:
-# 202 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_9:
+# 209 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "ENTEI: GWOOOOOOAR!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_9:
-# 225 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_10:
+# 232 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "…It stopped. The volcano's gone\n"
 	.string "quiet!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_10:
-# 231 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_11:
+# 238 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "And now, prepare yourself, child!\n"
 	.string "For I am no simple beach bum!\p"
 	.string "It was I all along! BLAINE, the\n"
 	.string "red-hot LEADER of CINNABAR GYM!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_11:
-# 235 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_12:
+# 242 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "…You're supposed to gasp.\p"
 	.string "Did I fool you?$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_12:
-# 237 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	.string "Hah! I knew it! A flawless disguise!$"
-
 CinnabarVolcano_Crater_EventScript_Blaine_Text_13:
 # 244 "data/maps/CinnabarVolcano_Crater/scripts.pory"
-	.string "…Did ENTEI see through my disguise?$"
+	.string "Hah! I knew it! A flawless disguise!$"
 
 CinnabarVolcano_Crater_EventScript_Blaine_Text_14:
-# 249 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 251 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+	.string "…Did ENTEI see through my disguise?$"
+
+CinnabarVolcano_Crater_EventScript_Blaine_Text_15:
+# 256 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "What do you mean, you knew the\n"
 	.string "whole time?!$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_15:
-# 252 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_16:
+# 259 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "…Well, I knew you knew! Hah!\p"
 	.string "Now, about that BURN HEAL…$"
 
-CinnabarVolcano_Crater_EventScript_Blaine_Text_16:
-# 255 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+CinnabarVolcano_Crater_EventScript_Blaine_Text_17:
+# 262 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "BURN HEALS aside, thank you,\n"
 	.string "{PLAYER}. And thank you, ENTEI.\p"
 	.string "I've lived on this island since\n"
@@ -955,48 +980,48 @@ CinnabarVolcano_Crater_EventScript_Blaine_Text_16:
 	.string "owe you both!$"
 
 CinnabarVolcano_Crater_EventScript_BurnHeal_Text_0:
-# 291 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 298 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "{PLAYER} handed over the BURN\n"
 	.string "HEAL.$"
 
 CinnabarVolcano_Crater_EventScript_BurnHeal_Text_1:
-# 293 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 300 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "Ahhh. That's the stuff.$"
 
 CinnabarVolcano_Crater_EventScript_BurnHeal_Text_2:
-# 297 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 304 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "A RAWST BERRY? That'll do nicely!$"
 
 CinnabarVolcano_Crater_EventScript_BurnHeal_Text_3:
-# 301 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 308 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "{PLAYER} handed over the RAWST\n"
 	.string "BERRY.$"
 
 CinnabarVolcano_Crater_EventScript_BurnHeal_Text_4:
-# 306 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 313 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "You don't have one? I've been\n"
 	.string "telling you since the day we met!\p"
 	.string "…I'm fine. This is fine.$"
 
 CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_0:
-# 311 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 318 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "Hah! You've arrived!\p"
 	.string "No quizzes. No locked doors. No\n"
 	.string "disguises!\p"
 	.string "Are you ready to burn, {PLAYER}?$"
 
 CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_1:
-# 313 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 320 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "Hah! Go and cool off, then. I'm not\n"
 	.string "going anywhere!$"
 
 CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_2:
-# 317 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 324 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "Then get ready for a volcanic\n"
 	.string "panic!$"
 
 CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_3:
-# 321 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 328 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "Hah! I haven't felt a fire like that\n"
 	.string "in years!\p"
 	.string "We GYM LEADERS have a place to\n"
@@ -1008,7 +1033,7 @@ CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_3:
 	.string "heat!$"
 
 CinnabarVolcano_Crater_EventScript_BlaineBattle_Text_4:
-# 326 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 333 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "Now, if you'll excuse me, there's a\n"
 	.string "beach chair with my name on it.\p"
 	.string "Until next time!$"
@@ -1018,10 +1043,10 @@ CinnabarVolcano_Crater_Text_EnteiCry::
 	.string "Gwoooooar!$"
 
 CinnabarVolcano_Crater_Text_BlaineDefeat::
-# 341 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 348 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "Burned down to nothing… again!$"
 
 CinnabarVolcano_Crater_Text_GotBlaineNumber::
-# 345 "data/maps/CinnabarVolcano_Crater/scripts.pory"
+# 352 "data/maps/CinnabarVolcano_Crater/scripts.pory"
 	.string "{PLAYER} got BLAINE's phone\n"
 	.string "number!$"
