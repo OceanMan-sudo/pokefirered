@@ -197,7 +197,8 @@ script GymChallenge_EventScript_LtSurgeGuide {
 
 script GymChallenge_EventScript_TryShowErika {
     setflag(FLAG_TEMP_4)
-    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM19_FROM_ERIKA)) {
+    # Not during a special challenge, which is on this map too
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM19_FROM_ERIKA) && var(VAR_PAVILION_CHALLENGE) == 0) {
         clearflag(FLAG_TEMP_4)
     }
     return
@@ -255,7 +256,8 @@ text GymChallenge_Text_GotErikaNumber {
 
 script GymChallenge_EventScript_TryShowKoga {
     setflag(FLAG_TEMP_1)
-    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM06_FROM_KOGA)) {
+    # Not during a special challenge, which is on this map too
+    if (flag(FLAG_SYS_GAME_CLEAR) && flag(FLAG_GOT_TM06_FROM_KOGA) && var(VAR_PAVILION_CHALLENGE) == 0) {
         clearflag(FLAG_TEMP_1)
     }
     return

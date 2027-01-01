@@ -1,4 +1,5 @@
 #include "global.h"
+#include "pavilion_challenge.h"
 #include "bug_contest.h"
 #include "gflib.h"
 #include "item.h"
@@ -3382,7 +3383,8 @@ static void Cmd_getexp(void)
               | BATTLE_TYPE_TRAINER_TOWER
               | BATTLE_TYPE_BATTLE_TOWER
               | BATTLE_TYPE_SAFARI
-              | BATTLE_TYPE_EREADER_TRAINER)))
+              | BATTLE_TYPE_EREADER_TRAINER))
+         || IsPavilionChallengeBattle())
         {
             gBattleScripting.getexpState = 6; // goto last case
         }

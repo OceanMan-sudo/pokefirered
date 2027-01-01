@@ -194,6 +194,7 @@ SECTIONS {
         src/bike.o(.text);
         src/time_trial.o(.text);
         src/bug_contest.o(.text);
+        src/pavilion_challenge.o(.text);
         src/day_night.o(.text);
         src/lamp_light.o(.text);
         src/easy_chat.o(.text);
@@ -517,6 +518,7 @@ SECTIONS {
         src/bike.o(.rodata);
         src/time_trial.o(.rodata);
         src/bug_contest.o(.rodata);
+        src/pavilion_challenge.o(.rodata);
         src/day_night.o(.rodata);
         src/lamp_light.o(.rodata);
         src/easy_chat.o(.rodata);

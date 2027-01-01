@@ -1,0 +1,9 @@
+#ifndef GUARD_PAVILION_CHALLENGE_H
+#define GUARD_PAVILION_CHALLENGE_H
+
+void PavilionChallenge_TryPlaceLeader(void);
+bool32 PavilionChallenge_TryStartScene(void);
+bool32 IsPavilionChallengeTrainer(u16 trainerId);
+bool32 IsPavilionChallengeBattle(void);
+
+#endif // GUARD_PAVILION_CHALLENGE_H

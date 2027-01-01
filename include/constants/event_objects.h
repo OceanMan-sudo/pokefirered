@@ -277,4 +277,6 @@
 
 #define LOCALID_FARAWAY_ISLAND_MEW 1 // FarawayIsland_Interior's only object, also used by src/faraway_island.c
 
+#define LOCALID_PAVILION_LEADER 101 // the gym leader in a special challenge, put down by src/pavilion_challenge.c (no map has this many objects)
+
 #endif // GUARD_CONSTANTS_EVENT_OBJECTS_H

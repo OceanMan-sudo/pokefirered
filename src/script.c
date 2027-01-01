@@ -1,4 +1,5 @@
 #include "global.h"
+#include "pavilion_challenge.h"
 #include "script.h"
 #include "event_data.h"
 #include "quest_log.h"
@@ -476,6 +477,9 @@ bool8 TryRunOnFrameMapScript(void)
     if (gQuestLogState == QL_STATE_PLAYBACK_LAST)
         return FALSE;
 
+    if (PavilionChallenge_TryStartScene())
+        return TRUE;
+
     ptr = MapHeaderCheckScriptTable(MAP_SCRIPT_ON_FRAME_TABLE);
 
     if (!ptr)
@@ -490,6 +494,7 @@ void TryRunOnWarpIntoMapScript(void)
     u8 *ptr = MapHeaderCheckScriptTable(MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE);
     if (ptr)
         RunScriptImmediately(ptr);
+    PavilionChallenge_TryPlaceLeader();
 }
 
 u32 CalculateRamScriptChecksum(void)

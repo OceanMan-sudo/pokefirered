@@ -1,4 +1,5 @@
 #include "global.h"
+#include "pavilion_challenge.h"
 #include "bug_contest.h"
 #include "gflib.h"
 #include "battle.h"
@@ -1568,6 +1569,26 @@ static void SetTrainerMonAbility(struct Pokemon *mon, bool8 secondAbility)
         SetMonData(mon, MON_DATA_ABILITY_NUM, &abilityNum);
 }
 
+// HP, ATTACK, DEFENSE, SPEED, SP. ATK, SP. DEF (the order of MON_DATA_HP_EV)
+static const u8 sTrainerEvSpreads[][NUM_STATS] =
+{
+    [TRAINER_EVS_HP_ATK_SPD4] = {252, 252, 0, 0, 0, 4},
+    [TRAINER_EVS_HP_SPA_DEF4] = {252, 0, 4, 0, 252, 0},
+    [TRAINER_EVS_ATK_SPE_HP4] = {4, 252, 0, 252, 0, 0},
+    [TRAINER_EVS_HP_SPD_ATK4] = {252, 4, 0, 0, 0, 252},
+    [TRAINER_EVS_HP_DEF_SPA4] = {252, 0, 252, 0, 4, 0},
+    [TRAINER_EVS_SPE_SPA_HP4] = {4, 0, 0, 252, 252, 0},
+    [TRAINER_EVS_HP_DEF_SPD4] = {252, 0, 252, 0, 0, 4},
+    [TRAINER_EVS_ATK_SPE_SPA4] = {0, 252, 0, 252, 4, 0},
+    [TRAINER_EVS_DEF_SPA_HP4] = {4, 0, 252, 0, 252, 0},
+    [TRAINER_EVS_HP_DEF_SPE4] = {252, 0, 252, 4, 0, 0},
+    [TRAINER_EVS_HP_SPE_SPA4] = {252, 0, 0, 252, 4, 0},
+    [TRAINER_EVS_HP_DEF_ATK4] = {252, 4, 252, 0, 0, 0},
+    [TRAINER_EVS_HP_SPE_DEF4] = {252, 0, 4, 252, 0, 0},
+    [TRAINER_EVS_SPE_SPA_DEF4] = {0, 0, 4, 252, 252, 0},
+    [TRAINER_EVS_SPE_SPA_ATK4] = {0, 4, 0, 252, 252, 0},
+};
+
 static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
 {
     u32 nameHash = 0;
@@ -1667,6 +1688,12 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
                 {
                     natureOverride = partyData[i].nature;
                     SetMonData(&party[i], MON_DATA_NATURE_OVERRIDE, &natureOverride);
+                    CalculateMonStats(&party[i]);
+                }
+                if (partyData[i].evs != TRAINER_EVS_NONE)
+                {
+                    for (j = 0; j < NUM_STATS; j++)
+                        SetMonData(&party[i], MON_DATA_HP_EV + j, &sTrainerEvSpreads[partyData[i].evs][j]);
                     CalculateMonStats(&party[i]);
                 }
                 break;
@@ -3435,7 +3462,8 @@ static void HandleTurnActionSelectionState(void)
                     if (gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_EREADER_TRAINER)
                      // The "items vs trainers" rule, switchable in the Options menu
                      || ((gBattleTypeFlags & BATTLE_TYPE_TRAINER) && !(gBattleTypeFlags & BATTLE_TYPE_POKEDUDE)
-                         && !gSaveBlock2Ptr->optionsTrainerItemsOn))
+                         && !gSaveBlock2Ptr->optionsTrainerItemsOn)
+                     || IsPavilionChallengeBattle())
                     {
                         gSelectionBattleScripts[gActiveBattler] = BattleScript_ActionSelectionItemsCantBeUsed;
                         gBattleCommunication[gActiveBattler] = STATE_SELECTION_SCRIPT;

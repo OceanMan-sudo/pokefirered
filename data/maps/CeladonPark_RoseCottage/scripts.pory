@@ -341,14 +341,81 @@ script RoseCourt_EventScript_PhoneMenu {
     goto(RoseCourt_EventScript_PhoneExit)
 }
 
-# TODO: no challenge can be fought yet, so each only says so, and costs nothing
+# The leader names the meeting place, and the player is taken there (data/scripts/pavilion_challenge.pory)
 script RoseCourt_EventScript_PhoneChallenge {
     call(RoseCourt_EventScript_ChallengeList)
-    if (var(VAR_RESULT) >= ROSE_COURT_HANG_UP) {
+    copyvar(VAR_TEMP_1, VAR_RESULT)
+    if (var(VAR_TEMP_1) >= ROSE_COURT_HANG_UP) {
         goto(RoseCourt_EventScript_PhoneMenu)
     }
-    msgbox("(This challenge isn't built yet.)")
-    goto(RoseCourt_EventScript_PhoneExit)
+    checkmoney(50)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(CeladonCity_DepartmentStore_1F_Text_PhoneNoMoney)
+        goto(RoseCourt_EventScript_PhoneExit)
+    }
+    playse(SE_SHOP)
+    removemoney(50)
+    updatemoneybox
+    waitse
+    delay(20)
+    closemessage
+    hidemoneybox
+    call(CeladonCity_DepartmentStore_1F_EventScript_PhoneRing)
+    switch (var(VAR_TEMP_1)) {
+        case ROSE_COURT_BROCK:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(PavilionChallenge_Text_BrockPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 1)
+            warp(MAP_PEWTER_CITY, 28, 32)
+        case ROSE_COURT_MISTY:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(PavilionChallenge_Text_MistyPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 2)
+            warp(MAP_THREE_ISLAND_BOND_BRIDGE, 36, 9)
+        case ROSE_COURT_LT_SURGE:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(PavilionChallenge_Text_LtSurgePhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 3)
+            warp(MAP_POWER_PLANT, 22, 9)
+        case ROSE_COURT_ERIKA:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(PavilionChallenge_Text_ErikaPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 4)
+            warp(MAP_CELADON_PARK, 19, 26)
+        case ROSE_COURT_KOGA:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(PavilionChallenge_Text_KogaPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 5)
+            warp(MAP_VIRIDIAN_FOREST, 18, 31)
+        case ROSE_COURT_SABRINA:
+            textcolor(NPC_TEXT_COLOR_FEMALE)
+            msgbox(PavilionChallenge_Text_SabrinaPhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 6)
+            warp(MAP_POKEMON_TOWER_5F, 11, 16)
+        case ROSE_COURT_BLAINE:
+            textcolor(NPC_TEXT_COLOR_MALE)
+            msgbox(PavilionChallenge_Text_BlainePhone)
+            call(RoseCourt_EventScript_HangUp)
+            setvar(VAR_PAVILION_CHALLENGE, 7)
+            warp(MAP_CINNABAR_VOLCANO_CRATER, 9, 6)
+    }
+    waitstate
+    releaseall
+    end
+}
+
+script RoseCourt_EventScript_HangUp {
+    closemessage
+    playse(SE_CLICK)
+    waitse
+    textcolor(NPC_TEXT_COLOR_DEFAULT)
+    return
 }
 
 script RoseCourt_EventScript_PhoneLeaders {
@@ -403,8 +470,7 @@ script RoseCourt_EventScript_PhoneExit {
 
 # Only the leaders beaten so far are listed. B goes back too (127), and hangs up in the first menu.
 # CHALLENGE needs all seven numbers anyway (the man who offers it does), so it lists everyone, with a POKe BALL beside
-# those beaten. Until the first challenge is built it only shows once one is beaten, which only the debug menu can do:
-# then change the line in PhoneMenuList to FLAG_PAVILION_CHALLENGE_OFFERED
+# those beaten. It shows once he has explained the challenges
 raw `
 @ the same numbers as the constants above
 .set ROSE_COURT_BROCK, 0
@@ -424,13 +490,7 @@ RoseCourt_EventScript_PhoneMenuList::
 	return
 
 RoseCourt_EventScript_TryPushChallenge::
-	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_BROCK, RoseCourt_EventScript_PushChallenge
-	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_MISTY, RoseCourt_EventScript_PushChallenge
-	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_LT_SURGE, RoseCourt_EventScript_PushChallenge
-	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_ERIKA, RoseCourt_EventScript_PushChallenge
-	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_KOGA, RoseCourt_EventScript_PushChallenge
-	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_SABRINA, RoseCourt_EventScript_PushChallenge
-	goto_if_set FLAG_BEAT_PAVILION_CHALLENGE_BLAINE, RoseCourt_EventScript_PushChallenge
+	goto_if_set FLAG_PAVILION_CHALLENGE_OFFERED, RoseCourt_EventScript_PushChallenge
 	return
 
 RoseCourt_EventScript_PushChallenge::

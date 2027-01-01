@@ -41,13 +41,13 @@
 #define TRAINER_EXPERT_F                          36
 #define TRAINER_SCHOOL_KID_M2                     37 // Viridian Trainer school (was the unused RS Youngster)
 #define TRAINER_CHAMPION_STEVEN                   38 // Pewter Museum 2F, 25 December 2026 (was the unused TRAINER_RS_CHAMPION)
-#define TRAINER_RS_FISHERMAN                      39
-#define TRAINER_CYCLING_TRIATHLETE_M              40
-#define TRAINER_CYCLING_TRIATHLETE_F              41
-#define TRAINER_RUNNING_TRIATHLETE_M              42
-#define TRAINER_RUNNING_TRIATHLETE_F              43
-#define TRAINER_SWIMMING_TRIATHLETE_M             44
-#define TRAINER_SWIMMING_TRIATHLETE_F             45
+#define TRAINER_PAVILION_BROCK                    39 // special challenge, 31 December 2026 (was the unused TRAINER_RS_FISHERMAN); keep the seven together
+#define TRAINER_PAVILION_MISTY                    40 // special challenge, 31 December 2026 (was the unused TRAINER_CYCLING_TRIATHLETE_M); keep the seven together
+#define TRAINER_PAVILION_LT_SURGE                 41 // special challenge, 31 December 2026 (was the unused TRAINER_CYCLING_TRIATHLETE_F); keep the seven together
+#define TRAINER_PAVILION_ERIKA                    42 // special challenge, 31 December 2026 (was the unused TRAINER_RUNNING_TRIATHLETE_M); keep the seven together
+#define TRAINER_PAVILION_KOGA                     43 // special challenge, 31 December 2026 (was the unused TRAINER_RUNNING_TRIATHLETE_F); keep the seven together
+#define TRAINER_PAVILION_SABRINA                  44 // special challenge, 31 December 2026 (was the unused TRAINER_SWIMMING_TRIATHLETE_M); keep the seven together
+#define TRAINER_PAVILION_BLAINE                   45 // special challenge, 31 December 2026 (was the unused TRAINER_SWIMMING_TRIATHLETE_F); keep the seven together
 #define TRAINER_DRAGON_TAMER                      46
 #define TRAINER_RS_BIRD_KEEPER                    47
 #define TRAINER_NINJA_BOY                         48

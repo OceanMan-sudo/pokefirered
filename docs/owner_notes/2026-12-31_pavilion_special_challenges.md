@@ -1,6 +1,6 @@
 # BATTLE PAVILION: special challenges
 
-**State: the owner's idea (31 December 2026), checked against the files. His main decisions are in; the PAVILION part is built. Next: his test, then all teams and meeting places from him.**
+**State: the owner's idea (31 December 2026), checked against the files. His main decisions are in; everything is built, with temporary lines. Next: his lines, his word on the Roster tab and BROCK's place, and his test.**
 
 ## The owner's idea
 - **Scene** once all seven KANTO leaders' numbers are collected: the GYM GUY says the PAVILION has become popular with other strong trainers, and mentions the new receptionist (nobody knows who he is or how he got in; devilish grin, evil laugh; played for laughs).
@@ -99,6 +99,57 @@
 - The owner's last word on the scene: no devilish grin, "he's awfully excited about this"; the laugh once, and the GYM GUY jumps.
 - **Claude's own lines, not yet seen by him:** the man's short reminder on later talks, the same after all seven, the full Bag line, the GOLD CAP's texts and HIDDEN POWER warning.
 - The new prices apply everywhere, so the shop items now also sell for 5,000 (half). The caps can't be sold.
-- **CHALLENGE is not on the phone yet** (nothing to fight), though the man already mentions it; it shows after a debug win, so the marks can be looked at.
+- (CHALLENGE was off the phone in this part; it is there since the battles below.)
 - Checked in an emulator: both scenes, ordinary welcome, man, loss, seven wins, an eighth, shop (buying two at 40,000, refusing to buy caps), GOLD CAP from the Bag, ERIKA's ordinary rematch up to the battle.
 - **Next:** the owner sends all teams and meeting places. Then the battles: levels set to 50 on a copy of the party, no EXP, no Bag, no blackout, warps.
+
+## The battles, built 31 December with the owner's places and teams, waiting for his test
+- **Places (his):** BROCK Pewter (28,32)/(34,32), MISTY Bond Bridge (36,9)/(41,9), LT. SURGE Power Plant (22,9)/(25,9), ERIKA CELADON PARK (19,26)/(22,26), KOGA Viridian Forest (18,31)/(23,31), SABRINA POKeMON TOWER 5F (11,16)/(11,13), BLAINE the crater (9,6)/(13,6); player first, then the leader. All clear of walls, people, trainers' sight and triggers. ERIKA's and KOGA's usual selves are hidden during their challenge. He is open to another place for BROCK; Claude suggested his old PEWTER GYM.
+- **Teams:** his spreadsheet (Battle_Pavilion.xlsx). Its Roster tab was edited by hand in 13 places and differs from the leader tabs there (e.g. EXEGGUTOR for VENUSAUR, GARDEVOIR for METAGROSS). **The Roster was built; he still has to confirm that.** OMASTAR does not learn SHELL SMASH in the hack (trainers can have it anyway).
+- **All six lines of each leader are temporary** (`data/scripts/pavilion_challenge.pory`): Phone, Before, Defeat, AfterWin, Victory, AfterLoss. The owner is writing them.
+- Checked in an emulator: every leader from the phone to the prize, full battles won against all seven, several lost; level 50 on both sides, EVs, no Bag, no EXP, own party unchanged after, 5,000 for a win, nothing lost for a loss. Difficulty is for the owner.
+
+| Leader | POKeMON | Item | Ability | Nature | EVs | Moves |
+|---|---|---|---|---|---|---|
+| Brock | Golem | Salac Berry | Sturdy | Adamant | 252 HP / 252 Atk / 4 SpD | Spikes, Earthquake, Rock Slide, Explosion |
+| Brock | Tyranitar | Chople Berry | Sand Stream | Adamant | 252 HP / 252 Atk / 4 SpD | Crunch, Rock Slide, Earthquake, Ice Punch |
+| Brock | Omastar | White Herb | Shell Armor | Modest | 252 HP / 252 SpA / 4 Def | Surf, Ice Beam, Power Gem, Shell Smash |
+| Brock | Kabutops | Life Orb | Swift Swim | Adamant | 252 Atk / 252 Spe / 4 HP | Swords Dance, Aqua Jet, Waterfall, Rock Slide |
+| Brock | Aerodactyl | Choice Band | Rock Head | Jolly | 252 Atk / 252 Spe / 4 HP | Rock Slide, Earthquake, Double-Edge, Dragon Claw |
+| Brock | Steelix | Leftovers | Sturdy | Careful | 252 HP / 252 SpD / 4 Atk | Curse, Earthquake, Iron Head, Rock Slide |
+| Misty | Politoed | Sitrus Berry | Drizzle | Bold | 252 HP / 252 Def / 4 SpA | Surf, Ice Beam, Perish Song, Hypnosis |
+| Misty | Kingdra | Life Orb | Swift Swim | Modest | 252 SpA / 252 Spe / 4 HP | Surf, Dragon Pulse, Ice Beam, Rain Dance |
+| Misty | Gyarados | Wacan Berry | Intimidate | Jolly | 252 Atk / 252 Spe / 4 HP | Dragon Dance, Waterfall, Earthquake, Crunch |
+| Misty | Quagsire | Rocky Helmet | Water Absorb | Impish | 252 HP / 252 Def / 4 SpD | Curse, Earthquake, Waterfall, Yawn |
+| Misty | Milotic | Leftovers | Marvel Scale | Bold | 252 HP / 252 Def / 4 SpA | Recover, Toxic, Ice Beam, Surf |
+| Misty | Starmie | Expert Belt | Rain Dish | Timid | 252 SpA / 252 Spe / 4 HP | Hydro Pump, Psychic, Ice Beam, Thunderbolt |
+| Lt. Surge | Electabuzz | Expert Belt | Static | Naive | 252 Atk / 252 Spe / 4 SpA | Thunderbolt, Ice Punch, Fire Punch, Cross Chop |
+| Lt. Surge | Magneton | Shuca Berry | Sturdy | Rash | 252 SpA / 252 Spe / 4 HP | Thunderbolt, Flash Cannon, Thunder Wave, Explosion |
+| Lt. Surge | Jolteon | Bright Powder | Volt Absorb | Timid | 252 SpA / 252 Spe / 4 HP | Thunderbolt, Shadow Ball, Wish, Protect |
+| Lt. Surge | Lanturn | Assault Vest | Water Absorb | Modest | 252 Def / 252 SpA / 4 HP | Surf, Ice Beam, Thunderbolt, Signal Beam |
+| Lt. Surge | Zapdos | Rocky Helmet | Static | Bold | 252 HP / 252 Def / 4 Spe | Thunderbolt, Heat Wave, Roost, Thunder Wave |
+| Lt. Surge | Raichu | Focus Sash | Lightning Rod | Timid | 252 SpA / 252 Spe / 4 HP | Calm Mind, Thunderbolt, Surf, Focus Blast |
+| Erika | Jumpluff | Focus Sash | Chlorophyll | Timid | 252 HP / 252 Spe / 4 SpA | Sunny Day, Sleep Powder, Leech Seed, Giga Drain |
+| Erika | Meganium | Flame Orb | Marvel Scale | Bold | 252 HP / 252 Def / 4 SpD | Moonblast, Giga Drain, Synthesis, Sunny Day |
+| Erika | Tangela | Leftovers | Regenerator | Bold | 252 HP / 252 Def / 4 SpA | Sleep Powder, Leaf Storm, Leech Seed, Shock Wave |
+| Erika | Exeggutor | Life Orb | Chlorophyll | Modest | 252 SpA / 252 Spe / 4 HP | Solar Beam, Psychic, Sleep Powder, Giga Drain |
+| Erika | Victreebel | Lum Berry | Chlorophyll | Adamant | 252 Atk / 252 Spe / 4 HP | Swords Dance, Leaf Blade, Poison Jab, Sleep Powder |
+| Erika | Vileplume | Sitrus Berry | Chlorophyll | Modest | 252 SpA / 252 Spe / 4 HP | Sunny Day, Giga Drain, Sludge Bomb, Dazzle Gleam |
+| Koga | Forretress | Leftovers | Sturdy | Relaxed | 252 HP / 252 Def / 4 Atk | Spikes, Earthquake, Iron Head, Explosion |
+| Koga | Venomoth | Focus Sash | Tinted Lens | Timid | 252 SpA / 252 Spe / 4 HP | Quiver Dance, Sleep Powder, Signal Beam, Psychic |
+| Koga | Weezing | Rocky Helmet | Levitate | Bold | 252 HP / 252 Def / 4 SpA | Will-O-Wisp, Sludge Bomb, Flamethrower, Explosion |
+| Koga | Tentacruel | Assault Vest | Liquid Ooze | Modest | 252 SpA / 252 Spe / 4 HP | Surf, Sludge Bomb, Ice Beam, Giga Drain |
+| Koga | Muk | Choice Band | Poison Point | Adamant | 252 HP / 252 Atk / 4 SpD | Poison Jab, Ice Punch, Fire Punch, Brick Break |
+| Koga | Crobat | Life Orb | Inner Focus | Timid | 252 SpA / 252 Spe / 4 HP | Nasty Plot, Sludge Bomb, Air Slash, Heat Wave |
+| Sabrina | Mr. Mime | Sitrus Berry | Soundproof | Timid | 252 HP / 252 Spe / 4 Def | Reflect, Light Screen, Psychic, Dazzle Gleam |
+| Sabrina | Gardevoir | Leftovers | Trace | Modest | 252 HP / 252 SpA / 4 Def | Moonblast, Psychic, Will-O-Wisp, Thunderbolt |
+| Sabrina | Jynx | Colbur Berry | Oblivious | Timid | 252 SpA / 252 Spe / 4 HP | Lovely Kiss, Ice Beam, Psychic, Focus Blast |
+| Sabrina | Gengar | Life Orb | Levitate | Timid | 252 SpA / 252 Spe / 4 HP | Shadow Ball, Sludge Bomb, Thunderbolt, Destiny Bond |
+| Sabrina | Espeon | Choice Specs | Synchronize | Timid | 252 SpA / 252 Spe / 4 HP | Psychic, Shadow Ball, Signal Beam, Trick |
+| Sabrina | Alakazam | Focus Sash | Inner Focus | Timid | 252 SpA / 252 Spe / 4 HP | Calm Mind, Psychic, Shadow Ball, Dazzle Gleam |
+| Blaine | Ninetales | Focus Sash | Drought | Timid | 252 SpA / 252 Spe / 4 HP | Nasty Plot, Flamethrower, SolarBeam, Will-O-Wisp |
+| Blaine | Magcargo | Shuca Berry | Magma Armor | Bold | 252 HP / 252 Def / 4 SpA | Flamethrower, Earth Power, Power Gem, Recover |
+| Blaine | Moltres | Leftovers | Flame Body | Timid | 252 SpA / 252 Spe / 4 Def | Flamethrower, Air Slash, Scorch Sand, Roost |
+| Blaine | Rapidash | Wide Lens | Speed Boost | Adamant | 252 Atk / 252 Spe / 4 HP | Flare Blitz, Megahorn, Hi Jump Kick, Poison Jab |
+| Blaine | Magmar | Assault Vest | Flame Body | Mild | 252 SpA / 252 Spe / 4 Atk | Fire Blast, Psychic, Focus Blast, ThunderPunch |
+| Blaine | Arcanine | Life Orb | Intimidate | Jolly | 252 Atk / 252 Spe / 4 HP | Flare Blitz, ExtremeSpeed, Close Combat, Wild Charge |

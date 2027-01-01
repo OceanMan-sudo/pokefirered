@@ -98,7 +98,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 ### To discuss later
 
 - **HIDDEN POWER setter** (owner, 31 December, not for now): an NPC who sets a POKeMON's HIDDEN POWER type whatever its IVs. There are 7 unused bits in each saved POKeMON (`unusedBits`, `unusedRibbons` in `include/pokemon.h`), enough for the type.
-- **EVs for trainers** (owner, 31 December, maybe later): no trainer's POKeMON has any, as in the original game; the party data has no field for them yet. The special challenges at the BATTLE PAVILION come first.
+- **EVs for trainers** (owner, 31 December, maybe later): no trainer's POKeMON has any, as in the original game; the special challenges at the BATTLE PAVILION were the first to get them (`.evs`, 31 December); only teams with both items and moves can have them.
 - [ ] **House selling the type damage reduction berries** on the post-game Sevii Islands (owner, 26 December; the berries are built): island, look, lines and prices to be planned; trainers holding them to be discussed later ([notes](docs/owner_notes/2026-12-26_resist_berries.md))
 - **Two Island's Joyful GAME CORNER:** both minigames are one-player (built 26 December, to test); lending a POKéMON and one-time prizes not decided ([notes](docs/owner_notes/2026-12-26_joyful_game_corner.md))
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges, so taking on Koga before Erika means a cap of 34 against a team of up to level 43 (the cap can be switched off in Options meanwhile).

@@ -103,9 +103,31 @@ struct TrainerMonItemCustomMoves
     u16 heldItem;
     u16 moves[MAX_MON_MOVES];
     u8 nature; // 0: from the personality as usual; TRAINER_NATURE(NATURE_x) sets it (13 December 2026)
+    u8 evs;    // 0: none as usual; TRAINER_EVS_x below (sTrainerEvSpreads in src/battle_main.c, 31 December 2026)
 };
 
 #define TRAINER_NATURE(nature) ((nature) + 1)
+
+// The effort values a trainer's POKeMON can have. To add one: a name here and its row in sTrainerEvSpreads
+enum
+{
+    TRAINER_EVS_NONE,
+    TRAINER_EVS_HP_ATK_SPD4, // 252 HP, 252 Atk, 4 SpD
+    TRAINER_EVS_HP_SPA_DEF4, // 252 HP, 4 Def, 252 SpA
+    TRAINER_EVS_ATK_SPE_HP4, // 4 HP, 252 Atk, 252 Spe
+    TRAINER_EVS_HP_SPD_ATK4, // 252 HP, 4 Atk, 252 SpD
+    TRAINER_EVS_HP_DEF_SPA4, // 252 HP, 252 Def, 4 SpA
+    TRAINER_EVS_SPE_SPA_HP4, // 4 HP, 252 Spe, 252 SpA
+    TRAINER_EVS_HP_DEF_SPD4, // 252 HP, 252 Def, 4 SpD
+    TRAINER_EVS_ATK_SPE_SPA4, // 252 Atk, 252 Spe, 4 SpA
+    TRAINER_EVS_DEF_SPA_HP4, // 4 HP, 252 Def, 252 SpA
+    TRAINER_EVS_HP_DEF_SPE4, // 252 HP, 252 Def, 4 Spe
+    TRAINER_EVS_HP_SPE_SPA4, // 252 HP, 252 Spe, 4 SpA
+    TRAINER_EVS_HP_DEF_ATK4, // 252 HP, 4 Atk, 252 Def
+    TRAINER_EVS_HP_SPE_DEF4, // 252 HP, 4 Def, 252 Spe
+    TRAINER_EVS_SPE_SPA_DEF4, // 4 Def, 252 Spe, 252 SpA
+    TRAINER_EVS_SPE_SPA_ATK4, // 4 Atk, 252 Spe, 252 SpA
+};
 
 #define NO_ITEM_DEFAULT_MOVES(party) { .NoItemDefaultMoves = party }, .partySize = ARRAY_COUNT(party), .partyFlags = 0
 #define NO_ITEM_CUSTOM_MOVES(party) { .NoItemCustomMoves = party }, .partySize = ARRAY_COUNT(party), .partyFlags = F_TRAINER_PARTY_CUSTOM_MOVESET

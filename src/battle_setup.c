@@ -1,4 +1,5 @@
 #include "global.h"
+#include "pavilion_challenge.h"
 #include "bug_contest.h"
 #include "task.h"
 #include "help_system.h"
@@ -688,6 +689,9 @@ s32 GetGymChallengeLeader(u16 trainerId)
 {
     s32 i;
 
+    // The same leaders in the special challenges: same song, splash and ground
+    if (IsPavilionChallengeTrainer(trainerId))
+        return trainerId - TRAINER_PAVILION_BROCK;
     for (i = 0; i < (s32)ARRAY_COUNT(sGymChallengeLeaders); i++)
     {
         if (sGymChallengeLeaders[i] == trainerId)
@@ -701,6 +705,7 @@ s32 GetGymChallengeLeader(u16 trainerId)
 u8 GetGymChallengeLevelBonus(u16 trainerId)
 {
     if (GetGymChallengeLeader(trainerId) >= 0
+     && !IsPavilionChallengeTrainer(trainerId)
      && (FlagGet(FLAG_GYM_CHALLENGE_LEVEL_UP) || GetGameStat(GAME_STAT_ENTERED_HOF) >= 2))
         return 3;
     return 0;
@@ -717,7 +722,7 @@ static u8 GetTrainerBattleTransition(void)
         return B_TRANSITION_BLUE;
     // The Elite Four's splash, only in the BATTLE PAVILION (owner)
     if (GetGymChallengeLeader(gTrainerBattleOpponent_A) >= 0
-     && IsPlayerInBattlePavilion())
+     && (IsPlayerInBattlePavilion() || IsPavilionChallengeTrainer(gTrainerBattleOpponent_A)))
         return B_TRANSITION_GYM_LEADER;
     if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ELITE_FOUR)
     {
@@ -985,7 +990,7 @@ void ClearTrainerFlag(u16 trainerId)
 void StartTrainerBattle(void)
 {
     gBattleTypeFlags = BATTLE_TYPE_TRAINER;
-    if (GetTrainerBattleMode() == TRAINER_BATTLE_EARLY_RIVAL && GetRivalBattleFlags() & RIVAL_BATTLE_TUTORIAL)
+    if (GetTrainerBattleMode() == TRAINER_BATTLE_EARLY_RIVAL && (GetRivalBattleFlags() & RIVAL_BATTLE_TUTORIAL) == RIVAL_BATTLE_TUTORIAL)
         gBattleTypeFlags |= BATTLE_TYPE_FIRST_BATTLE;
     gMain.savedCallback = CB2_EndTrainerBattle;
     DoTrainerBattle();

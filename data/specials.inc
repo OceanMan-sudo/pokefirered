@@ -558,4 +558,5 @@ gSpecials::
 	def_special GoldCap_MonKnowsHiddenPower
 	def_special PavilionChallenge_IsBeaten
 	def_special PavilionChallenge_SetBeaten
+	def_special PavilionChallenge_SetUpParty
 gSpecialsEnd::

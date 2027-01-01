@@ -324,386 +324,398 @@ GymChallenge_EventScript_LtSurgeGuide_2:
 GymChallenge_EventScript_TryShowErika::
 # 199 "data/scripts/gym_challenge.pory"
 	setflag FLAG_TEMP_4
-# 200 "data/scripts/gym_challenge.pory"
-	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_TryShowErika_3
+# 201 "data/scripts/gym_challenge.pory"
+	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_TryShowErika_4
 GymChallenge_EventScript_TryShowErika_1:
 	return
 
 GymChallenge_EventScript_TryShowErika_2:
-# 201 "data/scripts/gym_challenge.pory"
+# 202 "data/scripts/gym_challenge.pory"
 	clearflag FLAG_TEMP_4
 	goto GymChallenge_EventScript_TryShowErika_1
 
 GymChallenge_EventScript_TryShowErika_3:
-# 200 "data/scripts/gym_challenge.pory"
-	goto_if_set FLAG_GOT_TM19_FROM_ERIKA, GymChallenge_EventScript_TryShowErika_2
+# 201 "data/scripts/gym_challenge.pory"
+	compare VAR_PAVILION_CHALLENGE, 0
+	goto_if_eq GymChallenge_EventScript_TryShowErika_2
+	goto GymChallenge_EventScript_TryShowErika_1
+
+GymChallenge_EventScript_TryShowErika_4:
+# 201 "data/scripts/gym_challenge.pory"
+	goto_if_set FLAG_GOT_TM19_FROM_ERIKA, GymChallenge_EventScript_TryShowErika_3
 	goto GymChallenge_EventScript_TryShowErika_1
 
 
 GymChallenge_EventScript_TryLeaveGymErika::
-# 207 "data/scripts/gym_challenge.pory"
+# 208 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_TryLeaveGymErika_3
 GymChallenge_EventScript_TryLeaveGymErika_1:
 	return
 
 GymChallenge_EventScript_TryLeaveGymErika_2:
-# 208 "data/scripts/gym_challenge.pory"
+# 209 "data/scripts/gym_challenge.pory"
 	setflag FLAG_TEMP_1
 	goto GymChallenge_EventScript_TryLeaveGymErika_1
 
 GymChallenge_EventScript_TryLeaveGymErika_3:
-# 207 "data/scripts/gym_challenge.pory"
+# 208 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_GOT_TM19_FROM_ERIKA, GymChallenge_EventScript_TryLeaveGymErika_2
 	goto GymChallenge_EventScript_TryLeaveGymErika_1
 
 
 GymChallenge_EventScript_Erika::
-# 214 "data/scripts/gym_challenge.pory"
-	lock
 # 215 "data/scripts/gym_challenge.pory"
+	lock
+# 216 "data/scripts/gym_challenge.pory"
 	checktrainerflag TRAINER_GYM_CHALLENGE_ERIKA
 	goto_if 1, GymChallenge_EventScript_Erika_2
-# 221 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Erika_Text_1
 # 222 "data/scripts/gym_challenge.pory"
-	faceplayer
+	msgbox GymChallenge_EventScript_Erika_Text_1
 # 223 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Erika_Text_2, MSGBOX_YESNO
+	faceplayer
 # 224 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Erika_Text_2, MSGBOX_YESNO
+# 225 "data/scripts/gym_challenge.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq GymChallenge_EventScript_Erika_5
-# 233 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Erika_Text_4
 # 234 "data/scripts/gym_challenge.pory"
-	closemessage
+	msgbox GymChallenge_EventScript_Erika_Text_4
 # 235 "data/scripts/gym_challenge.pory"
-	trainerbattle_no_intro TRAINER_GYM_CHALLENGE_ERIKA, GymChallenge_Text_ErikaDefeat
-# 236 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Erika_Text_5
-# 237 "data/scripts/gym_challenge.pory"
-	playfanfare MUS_OBTAIN_KEY_ITEM
-# 238 "data/scripts/gym_challenge.pory"
-	message GymChallenge_Text_GotErikaNumber
-# 239 "data/scripts/gym_challenge.pory"
-	waitmessage
-# 240 "data/scripts/gym_challenge.pory"
-	waitfanfare
-# 241 "data/scripts/gym_challenge.pory"
 	closemessage
+# 236 "data/scripts/gym_challenge.pory"
+	trainerbattle_no_intro TRAINER_GYM_CHALLENGE_ERIKA, GymChallenge_Text_ErikaDefeat
+# 237 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Erika_Text_5
+# 238 "data/scripts/gym_challenge.pory"
+	playfanfare MUS_OBTAIN_KEY_ITEM
+# 239 "data/scripts/gym_challenge.pory"
+	message GymChallenge_Text_GotErikaNumber
+# 240 "data/scripts/gym_challenge.pory"
+	waitmessage
+# 241 "data/scripts/gym_challenge.pory"
+	waitfanfare
 # 242 "data/scripts/gym_challenge.pory"
+	closemessage
+# 243 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 GymChallenge_EventScript_Erika_2:
-# 216 "data/scripts/gym_challenge.pory"
-	faceplayer
 # 217 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Erika_Text_0
+	faceplayer
 # 218 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Erika_Text_0
+# 219 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 GymChallenge_EventScript_Erika_5:
-# 225 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Erika_Text_3
 # 226 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Erika_Text_3
+# 227 "data/scripts/gym_challenge.pory"
 	closemessage
-# 228 "data/scripts/gym_challenge.pory"
-	applymovement VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterDown
 # 229 "data/scripts/gym_challenge.pory"
-	waitmovement 0
+	applymovement VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterDown
 # 230 "data/scripts/gym_challenge.pory"
+	waitmovement 0
+# 231 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 
 GymChallenge_EventScript_TryShowKoga::
-# 257 "data/scripts/gym_challenge.pory"
-	setflag FLAG_TEMP_1
 # 258 "data/scripts/gym_challenge.pory"
-	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_TryShowKoga_3
+	setflag FLAG_TEMP_1
+# 260 "data/scripts/gym_challenge.pory"
+	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_TryShowKoga_4
 GymChallenge_EventScript_TryShowKoga_1:
 	return
 
 GymChallenge_EventScript_TryShowKoga_2:
-# 259 "data/scripts/gym_challenge.pory"
+# 261 "data/scripts/gym_challenge.pory"
 	clearflag FLAG_TEMP_1
 	goto GymChallenge_EventScript_TryShowKoga_1
 
 GymChallenge_EventScript_TryShowKoga_3:
-# 258 "data/scripts/gym_challenge.pory"
-	goto_if_set FLAG_GOT_TM06_FROM_KOGA, GymChallenge_EventScript_TryShowKoga_2
+# 260 "data/scripts/gym_challenge.pory"
+	compare VAR_PAVILION_CHALLENGE, 0
+	goto_if_eq GymChallenge_EventScript_TryShowKoga_2
+	goto GymChallenge_EventScript_TryShowKoga_1
+
+GymChallenge_EventScript_TryShowKoga_4:
+# 260 "data/scripts/gym_challenge.pory"
+	goto_if_set FLAG_GOT_TM06_FROM_KOGA, GymChallenge_EventScript_TryShowKoga_3
 	goto GymChallenge_EventScript_TryShowKoga_1
 
 
 GymChallenge_EventScript_TryLeaveGymKoga::
-# 265 "data/scripts/gym_challenge.pory"
+# 267 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_TryLeaveGymKoga_3
 GymChallenge_EventScript_TryLeaveGymKoga_1:
 	return
 
 GymChallenge_EventScript_TryLeaveGymKoga_2:
-# 266 "data/scripts/gym_challenge.pory"
+# 268 "data/scripts/gym_challenge.pory"
 	setflag FLAG_TEMP_1
 	goto GymChallenge_EventScript_TryLeaveGymKoga_1
 
 GymChallenge_EventScript_TryLeaveGymKoga_3:
-# 265 "data/scripts/gym_challenge.pory"
+# 267 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_GOT_TM06_FROM_KOGA, GymChallenge_EventScript_TryLeaveGymKoga_2
 	goto GymChallenge_EventScript_TryLeaveGymKoga_1
 
 
 GymChallenge_EventScript_Koga::
-# 272 "data/scripts/gym_challenge.pory"
+# 274 "data/scripts/gym_challenge.pory"
 	lock
-# 273 "data/scripts/gym_challenge.pory"
+# 275 "data/scripts/gym_challenge.pory"
 	checktrainerflag TRAINER_GYM_CHALLENGE_KOGA
 	goto_if 1, GymChallenge_EventScript_Koga_2
-# 279 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Koga_Text_1
-# 280 "data/scripts/gym_challenge.pory"
-	faceplayer
 # 281 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Koga_Text_2, MSGBOX_YESNO
+	msgbox GymChallenge_EventScript_Koga_Text_1
 # 282 "data/scripts/gym_challenge.pory"
+	faceplayer
+# 283 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Koga_Text_2, MSGBOX_YESNO
+# 284 "data/scripts/gym_challenge.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq GymChallenge_EventScript_Koga_5
-# 291 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Koga_Text_4
-# 292 "data/scripts/gym_challenge.pory"
-	closemessage
 # 293 "data/scripts/gym_challenge.pory"
-	trainerbattle_no_intro TRAINER_GYM_CHALLENGE_KOGA, GymChallenge_Text_KogaDefeat
+	msgbox GymChallenge_EventScript_Koga_Text_4
 # 294 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Koga_Text_5
-# 295 "data/scripts/gym_challenge.pory"
-	playfanfare MUS_OBTAIN_KEY_ITEM
-# 296 "data/scripts/gym_challenge.pory"
-	message GymChallenge_Text_GotKogaNumber
-# 297 "data/scripts/gym_challenge.pory"
-	waitmessage
-# 298 "data/scripts/gym_challenge.pory"
-	waitfanfare
-# 299 "data/scripts/gym_challenge.pory"
 	closemessage
+# 295 "data/scripts/gym_challenge.pory"
+	trainerbattle_no_intro TRAINER_GYM_CHALLENGE_KOGA, GymChallenge_Text_KogaDefeat
+# 296 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Koga_Text_5
+# 297 "data/scripts/gym_challenge.pory"
+	playfanfare MUS_OBTAIN_KEY_ITEM
+# 298 "data/scripts/gym_challenge.pory"
+	message GymChallenge_Text_GotKogaNumber
+# 299 "data/scripts/gym_challenge.pory"
+	waitmessage
 # 300 "data/scripts/gym_challenge.pory"
+	waitfanfare
+# 301 "data/scripts/gym_challenge.pory"
+	closemessage
+# 302 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 GymChallenge_EventScript_Koga_2:
-# 274 "data/scripts/gym_challenge.pory"
-	faceplayer
-# 275 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Koga_Text_0
 # 276 "data/scripts/gym_challenge.pory"
+	faceplayer
+# 277 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Koga_Text_0
+# 278 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 GymChallenge_EventScript_Koga_5:
-# 283 "data/scripts/gym_challenge.pory"
+# 285 "data/scripts/gym_challenge.pory"
 	msgbox GymChallenge_EventScript_Koga_Text_3
-# 284 "data/scripts/gym_challenge.pory"
-	closemessage
 # 286 "data/scripts/gym_challenge.pory"
-	applymovement VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterDown
-# 287 "data/scripts/gym_challenge.pory"
-	waitmovement 0
+	closemessage
 # 288 "data/scripts/gym_challenge.pory"
+	applymovement VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterDown
+# 289 "data/scripts/gym_challenge.pory"
+	waitmovement 0
+# 290 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 
 GymChallenge_EventScript_KogaGuide::
-# 314 "data/scripts/gym_challenge.pory"
+# 316 "data/scripts/gym_challenge.pory"
 	goto_if_unset FLAG_TEMP_1, GymChallenge_EventScript_KogaGuide_2
-# 314 "data/scripts/gym_challenge.pory"
+# 316 "data/scripts/gym_challenge.pory"
 	checktrainerflag TRAINER_GYM_CHALLENGE_KOGA
 	goto_if 1, GymChallenge_EventScript_KogaGuide_2
 GymChallenge_EventScript_KogaGuide_1:
-# 317 "data/scripts/gym_challenge.pory"
+# 319 "data/scripts/gym_challenge.pory"
 	msgbox GymChallenge_EventScript_KogaGuide_Text_0
-# 318 "data/scripts/gym_challenge.pory"
+# 320 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 GymChallenge_EventScript_KogaGuide_2:
-# 315 "data/scripts/gym_challenge.pory"
+# 317 "data/scripts/gym_challenge.pory"
 	goto GymGuy_EventScript_Champion
 	goto GymChallenge_EventScript_KogaGuide_1
 
 
 GymChallenge_EventScript_TryShowSabrina::
-# 325 "data/scripts/gym_challenge.pory"
+# 327 "data/scripts/gym_challenge.pory"
 	setflag FLAG_TEMP_1
-# 326 "data/scripts/gym_challenge.pory"
+# 328 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_TryShowSabrina_3
 GymChallenge_EventScript_TryShowSabrina_1:
 	return
 
 GymChallenge_EventScript_TryShowSabrina_2:
-# 327 "data/scripts/gym_challenge.pory"
+# 329 "data/scripts/gym_challenge.pory"
 	clearflag FLAG_TEMP_1
 	goto GymChallenge_EventScript_TryShowSabrina_1
 
 GymChallenge_EventScript_TryShowSabrina_3:
-# 326 "data/scripts/gym_challenge.pory"
+# 328 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_GOT_TM04_FROM_SABRINA, GymChallenge_EventScript_TryShowSabrina_2
 	goto GymChallenge_EventScript_TryShowSabrina_1
 
 
 GymChallenge_EventScript_TryLeaveGymSabrina::
-# 333 "data/scripts/gym_challenge.pory"
+# 335 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_SYS_GAME_CLEAR, GymChallenge_EventScript_TryLeaveGymSabrina_3
 GymChallenge_EventScript_TryLeaveGymSabrina_1:
 	return
 
 GymChallenge_EventScript_TryLeaveGymSabrina_2:
-# 334 "data/scripts/gym_challenge.pory"
+# 336 "data/scripts/gym_challenge.pory"
 	setflag FLAG_TEMP_1
 	goto GymChallenge_EventScript_TryLeaveGymSabrina_1
 
 GymChallenge_EventScript_TryLeaveGymSabrina_3:
-# 333 "data/scripts/gym_challenge.pory"
+# 335 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_GOT_TM04_FROM_SABRINA, GymChallenge_EventScript_TryLeaveGymSabrina_2
 	goto GymChallenge_EventScript_TryLeaveGymSabrina_1
 
 
 GymChallenge_EventScript_Sabrina::
-# 340 "data/scripts/gym_challenge.pory"
+# 342 "data/scripts/gym_challenge.pory"
 	lock
-# 341 "data/scripts/gym_challenge.pory"
+# 343 "data/scripts/gym_challenge.pory"
 	checktrainerflag TRAINER_GYM_CHALLENGE_SABRINA
 	goto_if 1, GymChallenge_EventScript_Sabrina_2
-# 347 "data/scripts/gym_challenge.pory"
-	faceplayer
-# 348 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Sabrina_Text_1, MSGBOX_YESNO
 # 349 "data/scripts/gym_challenge.pory"
+	faceplayer
+# 350 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Sabrina_Text_1, MSGBOX_YESNO
+# 351 "data/scripts/gym_challenge.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq GymChallenge_EventScript_Sabrina_5
-# 354 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Sabrina_Text_3
-# 355 "data/scripts/gym_challenge.pory"
-	closemessage
 # 356 "data/scripts/gym_challenge.pory"
-	trainerbattle_no_intro TRAINER_GYM_CHALLENGE_SABRINA, GymChallenge_Text_SabrinaDefeat
+	msgbox GymChallenge_EventScript_Sabrina_Text_3
 # 357 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Sabrina_Text_4
-# 358 "data/scripts/gym_challenge.pory"
-	playfanfare MUS_OBTAIN_KEY_ITEM
-# 359 "data/scripts/gym_challenge.pory"
-	message GymChallenge_Text_GotSabrinaNumber
-# 360 "data/scripts/gym_challenge.pory"
-	waitmessage
-# 361 "data/scripts/gym_challenge.pory"
-	waitfanfare
-# 362 "data/scripts/gym_challenge.pory"
 	closemessage
+# 358 "data/scripts/gym_challenge.pory"
+	trainerbattle_no_intro TRAINER_GYM_CHALLENGE_SABRINA, GymChallenge_Text_SabrinaDefeat
+# 359 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Sabrina_Text_4
+# 360 "data/scripts/gym_challenge.pory"
+	playfanfare MUS_OBTAIN_KEY_ITEM
+# 361 "data/scripts/gym_challenge.pory"
+	message GymChallenge_Text_GotSabrinaNumber
+# 362 "data/scripts/gym_challenge.pory"
+	waitmessage
 # 363 "data/scripts/gym_challenge.pory"
+	waitfanfare
+# 364 "data/scripts/gym_challenge.pory"
+	closemessage
+# 365 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 GymChallenge_EventScript_Sabrina_2:
-# 342 "data/scripts/gym_challenge.pory"
-	faceplayer
-# 343 "data/scripts/gym_challenge.pory"
-	msgbox GymChallenge_EventScript_Sabrina_Text_0
 # 344 "data/scripts/gym_challenge.pory"
+	faceplayer
+# 345 "data/scripts/gym_challenge.pory"
+	msgbox GymChallenge_EventScript_Sabrina_Text_0
+# 346 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 GymChallenge_EventScript_Sabrina_5:
-# 350 "data/scripts/gym_challenge.pory"
+# 352 "data/scripts/gym_challenge.pory"
 	msgbox GymChallenge_EventScript_Sabrina_Text_2
-# 351 "data/scripts/gym_challenge.pory"
+# 353 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 
 GymChallenge_EventScript_SabrinaGuide::
-# 377 "data/scripts/gym_challenge.pory"
+# 379 "data/scripts/gym_challenge.pory"
 	goto_if_unset FLAG_TEMP_1, GymChallenge_EventScript_SabrinaGuide_2
-# 377 "data/scripts/gym_challenge.pory"
+# 379 "data/scripts/gym_challenge.pory"
 	checktrainerflag TRAINER_GYM_CHALLENGE_SABRINA
 	goto_if 1, GymChallenge_EventScript_SabrinaGuide_2
 GymChallenge_EventScript_SabrinaGuide_1:
-# 380 "data/scripts/gym_challenge.pory"
+# 382 "data/scripts/gym_challenge.pory"
 	msgbox GymChallenge_EventScript_SabrinaGuide_Text_0
-# 381 "data/scripts/gym_challenge.pory"
+# 383 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 GymChallenge_EventScript_SabrinaGuide_2:
-# 378 "data/scripts/gym_challenge.pory"
+# 380 "data/scripts/gym_challenge.pory"
 	goto GymGuy_EventScript_Champion
 	goto GymChallenge_EventScript_SabrinaGuide_1
 
 
 GymChallenge_EventScript_HasBlaineLeft::
-# 391 "data/scripts/gym_challenge.pory"
+# 393 "data/scripts/gym_challenge.pory"
 	setvar VAR_RESULT, FALSE
-# 392 "data/scripts/gym_challenge.pory"
+# 394 "data/scripts/gym_challenge.pory"
 	compare VAR_BLAINE_QUEST, 1
 	goto_if_ge GymChallenge_EventScript_HasBlaineLeft_2
-# 392 "data/scripts/gym_challenge.pory"
+# 394 "data/scripts/gym_challenge.pory"
 	compare VAR_ENTEI, 3
 	goto_if_eq GymChallenge_EventScript_HasBlaineLeft_6
 GymChallenge_EventScript_HasBlaineLeft_1:
 	return
 
 GymChallenge_EventScript_HasBlaineLeft_2:
-# 393 "data/scripts/gym_challenge.pory"
+# 395 "data/scripts/gym_challenge.pory"
 	setvar VAR_RESULT, TRUE
 	goto GymChallenge_EventScript_HasBlaineLeft_1
 
 GymChallenge_EventScript_HasBlaineLeft_5:
-# 392 "data/scripts/gym_challenge.pory"
+# 394 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_GOT_TM38_FROM_BLAINE, GymChallenge_EventScript_HasBlaineLeft_2
 	goto GymChallenge_EventScript_HasBlaineLeft_1
 
 GymChallenge_EventScript_HasBlaineLeft_6:
-# 392 "data/scripts/gym_challenge.pory"
+# 394 "data/scripts/gym_challenge.pory"
 	goto_if_set FLAG_BADGE08_GET, GymChallenge_EventScript_HasBlaineLeft_5
 	goto GymChallenge_EventScript_HasBlaineLeft_1
 
 
 GymChallenge_EventScript_TryLeaveGymBlaine::
-# 399 "data/scripts/gym_challenge.pory"
+# 401 "data/scripts/gym_challenge.pory"
 	call GymChallenge_EventScript_HasBlaineLeft
-# 400 "data/scripts/gym_challenge.pory"
+# 402 "data/scripts/gym_challenge.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq GymChallenge_EventScript_TryLeaveGymBlaine_2
 GymChallenge_EventScript_TryLeaveGymBlaine_1:
 	return
 
 GymChallenge_EventScript_TryLeaveGymBlaine_2:
-# 401 "data/scripts/gym_challenge.pory"
+# 403 "data/scripts/gym_challenge.pory"
 	setflag FLAG_TEMP_1
 	goto GymChallenge_EventScript_TryLeaveGymBlaine_1
 
 
 GymChallenge_EventScript_BlaineGuide::
-# 408 "data/scripts/gym_challenge.pory"
+# 410 "data/scripts/gym_challenge.pory"
 	checktrainerflag TRAINER_GYM_CHALLENGE_BLAINE
 	goto_if 1, GymChallenge_EventScript_BlaineGuide_2
 GymChallenge_EventScript_BlaineGuide_1:
-# 411 "data/scripts/gym_challenge.pory"
+# 413 "data/scripts/gym_challenge.pory"
 	compare VAR_BLAINE_QUEST, 2
 	goto_if_ge GymChallenge_EventScript_BlaineGuide_5
-# 414 "data/scripts/gym_challenge.pory"
+# 416 "data/scripts/gym_challenge.pory"
 	msgbox GymChallenge_EventScript_BlaineGuide_Text_1
 GymChallenge_EventScript_BlaineGuide_4:
-# 416 "data/scripts/gym_challenge.pory"
+# 418 "data/scripts/gym_challenge.pory"
 	release
 	end
 
 GymChallenge_EventScript_BlaineGuide_2:
-# 409 "data/scripts/gym_challenge.pory"
+# 411 "data/scripts/gym_challenge.pory"
 	goto GymGuy_EventScript_Champion
 	goto GymChallenge_EventScript_BlaineGuide_1
 
 GymChallenge_EventScript_BlaineGuide_5:
-# 412 "data/scripts/gym_challenge.pory"
+# 414 "data/scripts/gym_challenge.pory"
 	msgbox GymChallenge_EventScript_BlaineGuide_Text_0
 	goto GymChallenge_EventScript_BlaineGuide_4
 
@@ -865,7 +877,7 @@ GymChallenge_EventScript_LtSurgeGuide_Text_0:
 	.string "luck at the CARD SHOP!$"
 
 GymChallenge_EventScript_Erika_Text_0:
-# 217 "data/scripts/gym_challenge.pory"
+# 218 "data/scripts/gym_challenge.pory"
 	.string "I find that tending to flowers\n"
 	.string "requires much the same patience\l"
 	.string "as raising POKéMON.\p"
@@ -874,11 +886,11 @@ GymChallenge_EventScript_Erika_Text_0:
 	.string "blossom beautifully.$"
 
 GymChallenge_EventScript_Erika_Text_1:
-# 221 "data/scripts/gym_challenge.pory"
+# 222 "data/scripts/gym_challenge.pory"
 	.string "…… ……$"
 
 GymChallenge_EventScript_Erika_Text_2:
-# 223 "data/scripts/gym_challenge.pory"
+# 224 "data/scripts/gym_challenge.pory"
 	.string "Oh! I beg your pardon.\p"
 	.string "I must have dozed off again.\p"
 	.string "The fragrance of the flowers here\n"
@@ -892,16 +904,16 @@ GymChallenge_EventScript_Erika_Text_2:
 	.string "battle together?$"
 
 GymChallenge_EventScript_Erika_Text_3:
-# 225 "data/scripts/gym_challenge.pory"
+# 226 "data/scripts/gym_challenge.pory"
 	.string "Oh, that's quite all right. There's\n"
 	.string "no need to hurry.$"
 
 GymChallenge_EventScript_Erika_Text_4:
-# 233 "data/scripts/gym_challenge.pory"
+# 234 "data/scripts/gym_challenge.pory"
 	.string "Wonderful! Let us begin.$"
 
 GymChallenge_EventScript_Erika_Text_5:
-# 236 "data/scripts/gym_challenge.pory"
+# 237 "data/scripts/gym_challenge.pory"
 	.string "That was quite invigorating!\p"
 	.string "Have you visited the BATTLE\n"
 	.string "PAVILION here in the park?\p"
@@ -913,7 +925,7 @@ GymChallenge_EventScript_Erika_Text_5:
 	.string "join you.$"
 
 GymChallenge_EventScript_Koga_Text_0:
-# 275 "data/scripts/gym_challenge.pory"
+# 277 "data/scripts/gym_challenge.pory"
 	.string "A rustling leaf. A snapping twig.\n"
 	.string "The hum of distant wings.\p"
 	.string "Through meditation, one learns to\n"
@@ -922,13 +934,13 @@ GymChallenge_EventScript_Koga_Text_0:
 	.string "Such is the discipline of a ninja!$"
 
 GymChallenge_EventScript_Koga_Text_1:
-# 279 "data/scripts/gym_challenge.pory"
+# 281 "data/scripts/gym_challenge.pory"
 	.string "…… ……\p"
 	.string "Ah, {PLAYER}. I sensed your\n"
 	.string "presence.$"
 
 GymChallenge_EventScript_Koga_Text_2:
-# 281 "data/scripts/gym_challenge.pory"
+# 283 "data/scripts/gym_challenge.pory"
 	.string "I come to VIRIDIAN FOREST to\n"
 	.string "meditate.\p"
 	.string "The forest is never truly silent.\p"
@@ -940,17 +952,17 @@ GymChallenge_EventScript_Koga_Text_2:
 	.string "training has progressed?$"
 
 GymChallenge_EventScript_Koga_Text_3:
-# 283 "data/scripts/gym_challenge.pory"
+# 285 "data/scripts/gym_challenge.pory"
 	.string "Very well. I shall resume my\n"
 	.string "meditation.$"
 
 GymChallenge_EventScript_Koga_Text_4:
-# 291 "data/scripts/gym_challenge.pory"
+# 293 "data/scripts/gym_challenge.pory"
 	.string "Excellent! Prepare yourself for my\n"
 	.string "ninja techniques!$"
 
 GymChallenge_EventScript_Koga_Text_5:
-# 294 "data/scripts/gym_challenge.pory"
+# 296 "data/scripts/gym_challenge.pory"
 	.string "There is much to be gained from\n"
 	.string "battling a TRAINER of your\l"
 	.string "caliber.\p"
@@ -961,7 +973,7 @@ GymChallenge_EventScript_Koga_Text_5:
 	.string "again, you need only call.$"
 
 GymChallenge_EventScript_KogaGuide_Text_0:
-# 317 "data/scripts/gym_challenge.pory"
+# 319 "data/scripts/gym_challenge.pory"
 	.string "KOGA has gone to VIRIDIAN FOREST\n"
 	.string "to meditate.\p"
 	.string "Meditating with all those bugs\n"
@@ -969,7 +981,7 @@ GymChallenge_EventScript_KogaGuide_Text_0:
 	.string "thinking about it!$"
 
 GymChallenge_EventScript_Sabrina_Text_0:
-# 343 "data/scripts/gym_challenge.pory"
+# 345 "data/scripts/gym_challenge.pory"
 	.string "I try not to use my psychic powers\n"
 	.string "when shopping.\p"
 	.string "It's rather unpleasant knowing that\n"
@@ -977,7 +989,7 @@ GymChallenge_EventScript_Sabrina_Text_0:
 	.string "after you've bought it.$"
 
 GymChallenge_EventScript_Sabrina_Text_1:
-# 348 "data/scripts/gym_challenge.pory"
+# 350 "data/scripts/gym_challenge.pory"
 	.string "Oh, hello, {PLAYER}.\p"
 	.string "You seem surprised to see me\n"
 	.string "here.\p"
@@ -995,16 +1007,16 @@ GymChallenge_EventScript_Sabrina_Text_1:
 	.string "Would you care to battle?$"
 
 GymChallenge_EventScript_Sabrina_Text_2:
-# 350 "data/scripts/gym_challenge.pory"
+# 352 "data/scripts/gym_challenge.pory"
 	.string "That's all right. I still have some\n"
 	.string "shopping to do.$"
 
 GymChallenge_EventScript_Sabrina_Text_3:
-# 354 "data/scripts/gym_challenge.pory"
+# 356 "data/scripts/gym_challenge.pory"
 	.string "Very well. Let us begin.$"
 
 GymChallenge_EventScript_Sabrina_Text_4:
-# 357 "data/scripts/gym_challenge.pory"
+# 359 "data/scripts/gym_challenge.pory"
 	.string "How interesting. There are still\n"
 	.string "things that even I cannot foresee.\p"
 	.string "Are you familiar with the BATTLE\n"
@@ -1017,19 +1029,19 @@ GymChallenge_EventScript_Sabrina_Text_4:
 	.string "the way from SAFFRON CITY.$"
 
 GymChallenge_EventScript_SabrinaGuide_Text_0:
-# 380 "data/scripts/gym_challenge.pory"
+# 382 "data/scripts/gym_challenge.pory"
 	.string "SABRINA? She went shopping at the\n"
 	.string "CELADON DEPT. STORE.\p"
 	.string "What? You didn't think she spent all\n"
 	.string "her time bending spoons, did you?$"
 
 GymChallenge_EventScript_BlaineGuide_Text_0:
-# 412 "data/scripts/gym_challenge.pory"
+# 414 "data/scripts/gym_challenge.pory"
 	.string "BLAINE says he's taking a break for\n"
 	.string "now. He'd rather be on the beach!$"
 
 GymChallenge_EventScript_BlaineGuide_Text_1:
-# 414 "data/scripts/gym_challenge.pory"
+# 416 "data/scripts/gym_challenge.pory"
 	.string "BLAINE's out. He said he had\n"
 	.string "“volcano business” on CINNABAR\l"
 	.string "BEACH.\p"
@@ -1066,30 +1078,30 @@ GymChallenge_Text_GotLtSurgeNumber::
 	.string "number!$"
 
 GymChallenge_Text_ErikaDefeat::
-# 246 "data/scripts/gym_challenge.pory"
+# 247 "data/scripts/gym_challenge.pory"
 	.string "Oh, my… How splendidly you've\n"
 	.string "raised your POKéMON!$"
 
 GymChallenge_Text_GotErikaNumber::
-# 250 "data/scripts/gym_challenge.pory"
+# 251 "data/scripts/gym_challenge.pory"
 	.string "{PLAYER} got ERIKA's phone\n"
 	.string "number!$"
 
 GymChallenge_Text_KogaDefeat::
-# 304 "data/scripts/gym_challenge.pory"
+# 306 "data/scripts/gym_challenge.pory"
 	.string "Fwahahaha! Your skills have\n"
 	.string "improved considerably!$"
 
 GymChallenge_Text_GotKogaNumber::
-# 308 "data/scripts/gym_challenge.pory"
+# 310 "data/scripts/gym_challenge.pory"
 	.string "{PLAYER} got KOGA's phone number!$"
 
 GymChallenge_Text_SabrinaDefeat::
-# 367 "data/scripts/gym_challenge.pory"
+# 369 "data/scripts/gym_challenge.pory"
 	.string "Your strength exceeds even my\n"
 	.string "expectations…$"
 
 GymChallenge_Text_GotSabrinaNumber::
-# 371 "data/scripts/gym_challenge.pory"
+# 373 "data/scripts/gym_challenge.pory"
 	.string "{PLAYER} got SABRINA's phone\n"
 	.string "number!$"

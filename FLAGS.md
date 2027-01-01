@@ -11,7 +11,7 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x21A, 0x21B | `FLAG_PAVILION_CHALLENGE_SCENE`, `FLAG_PAVILION_CHALLENGE_OFFERED` | BATTLE PAVILION: the scene for all seven numbers has played; the challenge man has explained the challenges (31 December) |
 | 0x21C to 0x222 | `FLAG_BEAT_PAVILION_CHALLENGE_BROCK` to `_BLAINE` | That leader's special challenge is won: a POKe BALL on the phone. Keep the seven together and in this order (31 December) |
 | 0x223, 0x224 | `FLAG_PAVILION_SHOP_OPEN`, `FLAG_PAVILION_SHOP_MET` | BATTLE PAVILION: the shopkeeper has come (all seven won); she has introduced herself (31 December). **Next free flag: 0x225** |
-| 0x40C3 | `VAR_PAVILION_CHALLENGE` (a variable) | 0 none, 1 to 7 on the way to that leader, 11 to 17 won, 21 to 27 lost (31 December). **Next free variable: 0x40C4** |
+| 0x40C3 | `VAR_PAVILION_CHALLENGE` (a variable) | 0 none, 1 to 7 on the way to that leader, 11 to 17 won, 21 to 27 lost, 30 during the scene (31 December). **Next free variable: 0x40C4** |
 | 0x40B1 | `VAR_ENTEI` (was `VAR_0x40B1`, a variable) | ENTEI: 0 not seen, 1 waits in the crater, 2 beaten and gone until the next Hall of Fame, 3 caught (29 December). Next free variable: 0x40BD (check first) |
 | 0x40BD | `VAR_JIRACHI_QUEST` (was `VAR_0x40BD`, a variable) | JIRACHI quest: 1 the CLEFAIRY left Mt. Moon, 2 the wishes are open, 3 has JIRACHI (29 December) |
 | 0x40B3 | `VAR_CELEBI_QUEST` (was `VAR_0x40B3`, a variable) | CELEBI event: 1 OAK gave the GS BALL, 2-4 during the event, 5 has CELEBI, 6 OAK saw it (29 December) |
