@@ -1,6 +1,6 @@
 # BATTLE PAVILION: special challenges
 
-**State: the owner's idea (31 December 2026), checked against the files. His main decisions are in; everything is built, with his lines. Next: his test, then the other visitors and the virtual matches.**
+**State: the owner's idea (31 December 2026), checked against the files. His main decisions are in; everything is built, with his lines, and fine for now (owner, 31 December); he tests more once the rest is built. Next, in a new chat: the visitors' squads, then the virtual matches.**
 
 ## The owner's idea
 - **Scene** once all seven KANTO leaders' numbers are collected: the GYM GUY says the PAVILION has become popular with other strong trainers, and mentions the new receptionist (nobody knows who he is or how he got in; devilish grin, evil laugh; played for laughs).
@@ -168,3 +168,10 @@
 - **Recap:** "In CELADON PARK, took on ERIKA's..." instead of "CELADON PARK GYM LEADER ERIKA" (owner), for the ordinary rematches too.
 - **Found on the way:** the leader now waits until the place's name or picture is gone; a text box shown with it sat too low or was wiped.
 - All checked in an emulator; to look at by the owner.
+
+## Next chat: the visitors' squads
+Named so far: JANINE, CLAIR, BRENDAN, MAY and STEVEN, maybe more. Ask the owner first, and build nothing before he confirms:
+- who else visits, and whether they come by phone like the leaders, with an ordinary match, a special challenge or both;
+- their teams (he sent the leaders' as a spreadsheet), and the level for anything that isn't a level 50 challenge;
+- each one's meeting place, if they get special challenges, and their lines: give him the list of lines needed, as for the leaders;
+- what has to happen before each can be called (each is met elsewhere in the game first).
