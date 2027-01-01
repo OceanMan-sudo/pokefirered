@@ -118,7 +118,22 @@
 - **Decided:** the line-up is final at nine. Same rules as the leaders' challenges ([notes](2026-12-31_pavilion_special_challenges.md)): level 50, six against six, no Bag, no EXP., no blackout. **Each visitor gets a meeting place of their own**, like the leaders (replaces the colosseum room idea above).
 - **Asked him for, per visitor:** place with the player's and the visitor's squares; six POKeMON with item, ability, nature, EVs and moves; six texts (Phone, Before, Defeat, AfterWin, Victory, AfterLoss). BRENDAN and MAY: five shared POKeMON and three starter versions, or his choice.
 - **Decided (owner, second message):** a rare item for each first win, one per visitor. All nine challenges open together, once the challenge man has been met and all nine visitors can be called to the PAVILION. On the phone CHALLENGE opens LEADERS / VISITORS, and VISITORS lists the nine. All nine won: a trophy, and the nine prize items join the PAVILION shop.
-- **Claude's item suggestions, waiting for his answer:** JANINE WIDE LENS, CLAIR LUCKY EGG, BRAWLY FLAME ORB, STEVEN EVIOLITE, BRENDAN EXPERT BELT, MAY LEFTOVERS, BUGSY FOCUS SASH, PHOEBE BRIGHTPOWDER, KAREN SCOPE LENS (spare: TOXIC ORB, QUICK CLAW). None is sold anywhere now. Shop prices suggested: 10,000 each, LUCKY EGG 20,000. If the visitors are finished before the seven leaders, the shopkeeper isn't there yet, so the items wait for her.
+- **Prize items:** JANINE TOXIC ORB (owner: "over wide lens for sure"); the other eight are Claude's suggestions, which he didn't change: CLAIR LUCKY EGG, BRAWLY FLAME ORB, STEVEN EVIOLITE, BRENDAN EXPERT BELT, MAY LEFTOVERS, BUGSY FOCUS SASH, PHOEBE BRIGHTPOWDER, KAREN SCOPE LENS (spare: WIDE LENS, QUICK CLAW). None is sold anywhere now. Shop prices suggested: 10,000 each, LUCKY EGG 20,000.
 - **Claude's place ideas, not decided:** JANINE Fuchsia Gym, CLAIR ICEFALL CAVE, BRAWLY TREASURE BEACH, STEVEN the SAPPHIRE's room in the DOTTED HOLE, BRENDAN MARINE CAVERN, MAY BERRY FOREST, BUGSY PATTERN BUSH, PHOEBE LOST CAVE, KAREN MT. MOON SQUARE. Taken by the leaders: Pewter, BOND BRIDGE, Power Plant, CELADON PARK, Viridian Forest, POKeMON TOWER 5F, CINNABAR VOLCANO's crater. Not checked yet: what else stands or triggers at each place.
 - **Room in the save (checked):** nine win marks fit in one variable (`0x40C4`), flags 0x226 to 0x22F are free for trophies, 41 unused trainer numbers (13 needed, with three versions each of BRENDAN and MAY).
 - Phone: CHALLENGE would first ask LEADERS or VISITORS.
+- **Decided (owner, third message):** the shopkeeper comes once EITHER set is finished, all seven leaders or all nine visitors.
+
+### Sequence of events (Claude's overview, 1 January 2027; the suggestions wait for the owner's answer)
+**In the game now:** Champion: the door opens, GYM GUY's welcome. Each leader beaten in KANTO joins LEADERS. All seven: scene, the challenge man is there, VISITORS opens (each visitor once beaten in their own place). Talking to the man: CHALLENGE opens. All seven challenges won: shopkeeper.
+
+**Suggested for the rest:**
+1. Man met and all nine visitors beaten: on entering, a short scene, he calls the player over; then CHALLENGE asks LEADERS or VISITORS. Until then it goes straight to the leaders. If all nine were beaten before he is first met, he offers both at once.
+2. First set finished, whichever: that set's trophy, then the shopkeeper comes, with her eight items.
+3. All nine visitors won: their nine items join her stock, in either order.
+4. Second set finished: its trophy and the gold one for both, then the trainer card star.
+5. GYM GUY hints at one visitor not beaten yet, after the all-numbers scene: nothing in the game points to them, and some are far into the postgame (BRENDAN and MAY need the RUBY and SAPPHIRE, STEVEN the RAINBOW PASS, KAREN the night).
+6. Bag full at a prize: the man keeps it until the next talk, instead of the challenge having to be won again.
+
+**Must change with the owner's shop rule:** the GYM GUY's and the man's lines about "all seven" are tied to the shop's flag (`FLAG_PAVILION_SHOP_OPEN`), so they would be wrong if the visitors came first: tie them to the real wins. The man's line that introduces the shopkeeper is part of the all-seven line: split it.
+**Technical:** `VAR_PAVILION_CHALLENGE` uses 1-7, 11-17, 21-27 and 30, so nine more need numbers of their own (e.g. 31-39, 41-49, 51-59).
