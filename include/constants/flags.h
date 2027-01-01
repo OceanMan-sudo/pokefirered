@@ -573,12 +573,12 @@
 #define FLAG_PAVILION_VISITORS_FIRST                0x227 // all nine visitors' challenges were won before the seven leaders' (for the trophies)
 #define FLAG_PAVILION_GYM_GUY_ON_PORYGON            0x228 // the GYM GUY has said his piece about PORYGON
 #define FLAG_PAVILION_PORYGON_MET                   0x229
-#define FLAG_0x22A               0x22A
-#define FLAG_0x22B               0x22B
-#define FLAG_0x22C               0x22C
-#define FLAG_0x22D               0x22D
-#define FLAG_0x22E               0x22E
-#define FLAG_0x22F               0x22F
+#define FLAG_ITEM_VICTORY_ROAD_2F_MUSCLE_BAND              0x22A // item ball, was PP MAX (1 January 2027)
+#define FLAG_ITEM_THREE_ISLAND_BERRY_FOREST_WHITE_HERB     0x22B // item ball, was MAX ETHER (1 January 2027)
+#define FLAG_ITEM_THREE_ISLAND_BERRY_FOREST_MENTAL_HERB    0x22C // item ball, was MAX ELIXIR (1 January 2027)
+#define FLAG_ITEM_ONE_ISLAND_KINDLE_ROAD_SHELL_BELL        0x22D // item ball, was ETHER (1 January 2027)
+#define FLAG_ITEM_SIX_ISLAND_OUTCAST_ISLAND_DEEP_SEA_TOOTH 0x22E // item ball, was PP UP (1 January 2027)
+#define FLAG_ITEM_FIVE_ISLAND_MEADOW_DEEP_SEA_SCALE        0x22F // item ball, was PP UP (1 January 2027)
 
 // Story flags
 #define STORY_FLAGS_START 0x230

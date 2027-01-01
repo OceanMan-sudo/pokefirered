@@ -365,8 +365,8 @@ VictoryRoad_2F_EventScript_ItemFullHeal::
 	finditem ITEM_FULL_HEAL
 	end
 
-VictoryRoad_2F_EventScript_ItemPPMax::
-	finditem ITEM_PP_MAX
+VictoryRoad_2F_EventScript_ItemMuscleBand::
+	finditem ITEM_MUSCLE_BAND
 	end
 
 VictoryRoad_3F_EventScript_ItemMaxRevive::
@@ -541,8 +541,8 @@ FourIsland_EventScript_ItemStardust::
 	finditem ITEM_STARDUST
 	end
 
-OneIsland_KindleRoad_EventScript_ItemEther::
-	finditem ITEM_ETHER
+OneIsland_KindleRoad_EventScript_ItemShellBell::
+	finditem ITEM_SHELL_BELL
 	end
 
 OneIsland_KindleRoad_EventScript_ItemMaxRepel::
@@ -557,16 +557,16 @@ FiveIsland_Meadow_EventScript_ItemMaxPotion::
 	finditem ITEM_FULL_RESTORE
 	end
 
-FiveIsland_Meadow_EventScript_ItemPPUp::
-	finditem ITEM_PP_UP
+FiveIsland_Meadow_EventScript_ItemDeepSeaScale::
+	finditem ITEM_DEEP_SEA_SCALE
 	end
 
 FiveIsland_MemorialPillar_EventScript_ItemMetalCoat::
 	finditem ITEM_METAL_COAT
 	end
 
-SixIsland_OutcastIsland_EventScript_ItemPPUp::
-	finditem ITEM_PP_UP
+SixIsland_OutcastIsland_EventScript_ItemDeepSeaTooth::
+	finditem ITEM_DEEP_SEA_TOOTH
 	end
 
 SixIsland_WaterPath_EventScript_ItemElixir::
@@ -601,16 +601,16 @@ SevenIsland_SevaultCanyon_EventScript_ItemNugget::
 	finditem ITEM_NUGGET
 	end
 
-ThreeIsland_BerryForest_EventScript_ItemMaxEther::
-	finditem ITEM_MAX_ETHER
+ThreeIsland_BerryForest_EventScript_ItemWhiteHerb::
+	finditem ITEM_WHITE_HERB
 	end
 
 ThreeIsland_BerryForest_EventScript_ItemFullHeal::
 	finditem ITEM_FULL_HEAL
 	end
 
-ThreeIsland_BerryForest_EventScript_ItemMaxElixir::
-	finditem ITEM_MAX_ELIXIR
+ThreeIsland_BerryForest_EventScript_ItemMentalHerb::
+	finditem ITEM_MENTAL_HERB
 	end
 
 MtEmber_Exterior_EventScript_ItemUltraBall::

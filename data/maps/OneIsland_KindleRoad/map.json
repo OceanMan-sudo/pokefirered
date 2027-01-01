@@ -382,8 +382,8 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "OneIsland_KindleRoad_EventScript_ItemEther",
-      "flag": "FLAG_HIDE_ONE_ISLAND_KINDLE_ROAD_ETHER"
+      "script": "OneIsland_KindleRoad_EventScript_ItemShellBell",
+      "flag": "FLAG_ITEM_ONE_ISLAND_KINDLE_ROAD_SHELL_BELL"
     },
     {
       "type": "object",

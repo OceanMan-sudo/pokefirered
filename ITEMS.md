@@ -14,7 +14,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | CHOICE SCARF | Celadon Park Rose Cottage (shop); Route 18 East Entrance 1F (given or found (script)) |
 | FOCUS SASH | Celadon Park Rose Cottage (shop); Safari Zone East Rest House (given or found (script)) |
 | EXPERT BELT | Celadon Park Rose Cottage (shop); Route 12 (given or found (script)) |
-| MUSCLE BAND | Celadon City Department Store 5F (shop) |
+| MUSCLE BAND | Celadon City Department Store 5F (shop); Victory Road 2F (item ball) |
 | WISE GLASSES | Celadon City Department Store 5F (shop); Rocket Hideout B2F (item ball) |
 | WIDE LENS | Route 5 Local Card Shop (given or found (script)) |
 | ROCKY HELMET | Celadon Park Rose Cottage (shop); Route 18 East Entrance 1F (given or found (script)) |
@@ -24,20 +24,20 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | TOXIC ORB | Celadon Park Rose Cottage (shop); Safari Zone West (item ball) |
 | EVIOLITE | Celadon Park Rose Cottage (shop); Five Island Lost Cave Room 15 (given or found (script)) |
 | BRIGHTPOWDER | Celadon Park Rose Cottage (shop); Saffron City Battle House (given or found (script)) |
-| WHITE HERB | Celadon City Department Store 5F (shop) |
+| WHITE HERB | Celadon City Department Store 5F (shop); Three Island Berry Forest (item ball) |
 | MACHO BRACE | Celadon City Vitamin House (given or found (script)) |
 | EXP. SHARE | Cerulean City Battle House (given or found (script)) |
 | QUICK CLAW | Safari Zone North (item ball) |
 | SOOTHE BELL | Viridian City School (given or found (script)) |
-| MENTAL HERB | Celadon City Department Store 5F (shop) |
+| MENTAL HERB | Celadon City Department Store 5F (shop); Three Island Berry Forest (item ball) |
 | CHOICE BAND | Celadon Park Rose Cottage (shop); Route 15 West Entrance 2F (given or found (script)) |
 | KING'S ROCK | Celadon City (given or found (script)); Celadon City Department Store 4F (shop); Seven Island Sevault Canyon (item ball) |
 | SILVERPOWDER | Celadon City Game Corner Prize Room (Game Corner prize); Route 2 Viridian Forest North Entrance (given or found (script)) |
 | AMULET COIN | Route 16 North Entrance 2F (given or found (script)) |
 | CLEANSE TAG | Pokemon Tower 5F (item ball) |
 | SOUL DEW | Fuchsia City Safari Zone Office (given or found (script)) |
-| DEEPSEATOOTH | Celadon City Department Store 4F (shop) |
-| DEEPSEASCALE | Celadon City Department Store 4F (shop) |
+| DEEPSEATOOTH | Celadon City Department Store 4F (shop); Six Island Outcast Island (item ball) |
+| DEEPSEASCALE | Celadon City Department Store 4F (shop); Five Island Meadow (item ball) |
 | SMOKE BALL | Digletts Cave South Entrance (given or found (script)) |
 | EVERSTONE | Route 10 Pokemon Center 1F (given or found (script)) |
 | FOCUS BAND | Celadon City Department Store 5F (shop); Viridian City House Of Nuzlocke (given or found (script)) |
@@ -63,7 +63,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | DRAGON FANG | Celadon City Game Corner Prize Room (Game Corner prize); Route 12 (item ball) |
 | SILK SCARF | Celadon City Game Corner Prize Room (Game Corner prize); Route 8 Farmhouse (item ball) |
 | UP-GRADE | Celadon City Department Store 4F (shop); Five Island Rocket Warehouse (item ball) |
-| SHELL BELL | Celadon City Department Store 5F (shop) |
+| SHELL BELL | Celadon City Department Store 5F (shop); One Island Kindle Road (item ball) |
 | SEA INCENSE | Five Island Lost Cave Room 12 (item ball) |
 | LAX INCENSE | Five Island Lost Cave Room 11 (item ball) |
 | LUCKY PUNCH | Seven Island Sevault Canyon House (item ball) |

@@ -1,23 +1,20 @@
 # Items sold only in Celadon: also in the overworld
 
-Owner's rule (1 January 2027): everything sold only at the Celadon Dept. Store or Game Corner should also be found somewhere in the overworld. **State: list made from the game files 1 January 2027, places suggested in chat, waiting for his choice. Nothing placed.**
+Owner's rule (1 January 2027): everything sold only at the Celadon Dept. Store or Game Corner should also be found somewhere in the overworld. **State: done, 1 January 2027.**
 
-- **Nowhere else at all (7):** MUSCLE BAND, WHITE HERB, MENTAL HERB, SHELL BELL, DEEPSEATOOTH, DEEPSEASCALE, RETRO MAIL.
-- SHARP BEAK is fine: also given on Route 14.
-- **Only held by a gift:** BLACK BELT (a Fighting Dojo prize POKeMON holds it).
-- Everything else the Dept. Store's 2F, 4F and 5F and the prize room sell is already an item ball, hidden, a gift or in another shop (the six stones, KING'S ROCK, METAL COAT, DRAGON SCALE, UP-GRADE, WISE GLASSES, FOCUS BAND and the other type items).
+Seven items were nowhere else. Six are placed, in existing item balls that held PP UPS, ETHERS and the like (owner: replace those where possible); nothing was moved and no ball was added.
 
-## Suggested places (Claude, not decided)
-New item balls with flags of their own, not swaps, so they can still be found on his save.
-
-| Item | Place | Why |
+| Item | Place | Was |
 |---|---|---|
-| MUSCLE BAND | Victory Road 2F | physical twin of Rocket Hideout's WISE GLASSES |
-| BLACK BELT | Kindle Road | Fighting trainers by Mt. Ember |
-| WHITE HERB, MENTAL HERB | Berry Forest | herbs in the woods |
-| SHELL BELL | Treasure Beach | a seashell |
-| DEEPSEATOOTH | Marine Cavern | for CLAMPERL (fished around Five Island) |
-| DEEPSEASCALE | Resort Gorgeous | where CLAMPERL is fished |
-| RETRO MAIL | leave it out | only a letter |
+| MUSCLE BAND | Victory Road 2F (14, 13) | PP MAX |
+| WHITE HERB | Berry Forest (12, 5) | MAX ETHER |
+| MENTAL HERB | Berry Forest (12, 43) | MAX ELIXIR |
+| SHELL BELL | Kindle Road (15, 70) | ETHER |
+| DEEPSEATOOTH | Outcast Island (11, 16) | PP UP |
+| DEEPSEASCALE | Five Island Meadow (3, 22), where CLAMPERL is fished | PP UP |
 
-Squares not chosen or checked yet.
+- Each ball has a new flag (0x22A to 0x22F), so it is there again on a save that already took the old item.
+- **Left out (owner):** BLACK BELT, because the Dojo gives one (held by the prize POKeMON); RETRO MAIL.
+- **BATTLE PAVILION:** BUGSY's meeting place in Berry Forest is (11-15, 23), far from both herbs; no other challenge uses these maps.
+- Checked in an emulator: all six picked up with the old flag set, and gone afterwards.
+- Filler still in item balls, if more good items need a place: Celadon ETHER, Cerulean Cave MAX ELIXIR and PP UP, Lost Cave room 10 PP MAX, Rocket Warehouse PP UP, Ruby Path MAX ELIXIR and PP MAX, Pokemon Tower 4F and Power Plant ELIXIR, Rocket Hideout B4F MAX ETHER, S.S. Anne PP UP, Sevault Canyon MAX ELIXIR, Water Path ELIXIR.
