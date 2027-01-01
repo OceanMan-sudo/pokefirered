@@ -373,200 +373,346 @@ PavilionChallenge_EventScript_Blaine_2:
 
 PavilionChallenge_Text_BrockPhone::
 # 95 "data/scripts/pavilion_challenge.pory"
-	.string "A special challenge, {PLAYER}?\n"
-	.string "You're on! Meet me at PEWTER CITY!$"
+	.string "Hello, {PLAYER}! A challenge, you\n"
+	.string "say?\p"
+	.string "I know just the place! Meet me in\n"
+	.string "PEWTER CITY!$"
 
 PavilionChallenge_Text_BrockBefore::
 # 96 "data/scripts/pavilion_challenge.pory"
-	.string "You made it, {PLAYER}! This time,\n"
-	.string "I won't hold anything back!$"
+	.string "Standing here with you again…\p"
+	.string "It brings back memories of our very\n"
+	.string "first battle.\p"
+	.string "You were just starting out on your\n"
+	.string "journey, and I was the first GYM\l"
+	.string "LEADER standing in your way.\p"
+	.string "And now, here you are, the\n"
+	.string "CHAMPION of the POKéMON LEAGUE!\p"
+	.string "Well, {PLAYER}…\p"
+	.string "Allow me to stand in your way once\n"
+	.string "more!$"
 
 PavilionChallenge_Text_BrockDefeat::
 # 97 "data/scripts/pavilion_challenge.pory"
-	.string "Incredible!$"
+	.string "Your determination is as rock-solid\n"
+	.string "as ever!$"
 
 PavilionChallenge_Text_BrockAfterWin::
 # 98 "data/scripts/pavilion_challenge.pory"
-	.string "What a battle, {PLAYER}! Go and\n"
-	.string "get your prize!$"
+	.string "Do you remember how it felt to earn\n"
+	.string "your first BADGE?\p"
+	.string "I hope I've given you a little of\n"
+	.string "that feeling again today.\p"
+	.string "It's been a privilege watching you\n"
+	.string "grow as a TRAINER, {PLAYER}.$"
 
 PavilionChallenge_Text_BrockVictory::
 # 99 "data/scripts/pavilion_challenge.pory"
-	.string "That's the match!$"
+	.string "Haha! I've still got it!$"
 
 PavilionChallenge_Text_BrockAfterLoss::
 # 100 "data/scripts/pavilion_challenge.pory"
-	.string "So close, {PLAYER}! Call me when\n"
-	.string "you want another try!$"
+	.string "You know, I think I was looking\n"
+	.string "forward to this battle even more\l"
+	.string "than you were!\p"
+	.string "There's something special about\n"
+	.string "facing an old opponent who's come\l"
+	.string "so far.\p"
+	.string "Let's do it again sometime,\n"
+	.string "{PLAYER}!$"
 
 PavilionChallenge_Text_MistyPhone::
 # 120 "data/scripts/pavilion_challenge.pory"
-	.string "A special challenge, {PLAYER}?\n"
-	.string "You're on! Meet me at BOND BRIDGE!$"
+	.string "Hey, {PLAYER}! You read my\n"
+	.string "mind!\p"
+	.string "I know a great spot for a battle!\n"
+	.string "Meet me at BOND BRIDGE on THREE\l"
+	.string "ISLAND!$"
 
 PavilionChallenge_Text_MistyBefore::
 # 121 "data/scripts/pavilion_challenge.pory"
-	.string "You made it, {PLAYER}! This time,\n"
-	.string "I won't hold anything back!$"
+	.string "Isn't it beautiful here?\p"
+	.string "Sometimes I come all the way out\n"
+	.string "here just to swim with my\l"
+	.string "POKéMON.\p"
+	.string "Of course, there's one thing my\n"
+	.string "POKéMON love even more than\l"
+	.string "swimming…\p"
+	.string "And that's a good battle!\p"
+	.string "Ready, {PLAYER}? Here we go!$"
 
 PavilionChallenge_Text_MistyDefeat::
 # 122 "data/scripts/pavilion_challenge.pory"
-	.string "Incredible!$"
+	.string "Aw, come on! I was sure I'd win!$"
 
 PavilionChallenge_Text_MistyAfterWin::
 # 123 "data/scripts/pavilion_challenge.pory"
-	.string "What a battle, {PLAYER}! Go and\n"
-	.string "get your prize!$"
+	.string "You're really something,\n"
+	.string "{PLAYER}!\p"
+	.string "I spent the whole morning thinking\n"
+	.string "about how I'd beat you.\p"
+	.string "Well, there goes my afternoon, too!$"
 
 PavilionChallenge_Text_MistyVictory::
 # 124 "data/scripts/pavilion_challenge.pory"
-	.string "That's the match!$"
+	.string "Yes! That's how it's done!$"
 
 PavilionChallenge_Text_MistyAfterLoss::
 # 125 "data/scripts/pavilion_challenge.pory"
-	.string "So close, {PLAYER}! Call me when\n"
-	.string "you want another try!$"
+	.string "Hehe! You should've seen the look\n"
+	.string "on your face!\p"
+	.string "Don't go easy on me next time,\n"
+	.string "okay?\p"
+	.string "Because I sure won't go easy on\n"
+	.string "you!$"
 
 PavilionChallenge_Text_LtSurgePhone::
 # 145 "data/scripts/pavilion_challenge.pory"
-	.string "A special challenge, {PLAYER}?\n"
-	.string "You're on! Meet me at the POWER\l"
-	.string "PLANT!$"
+	.string "Well, well! If it isn't the\n"
+	.string "CHAMPION!\p"
+	.string "You want a challenge, kid? You've\n"
+	.string "got one!\p"
+	.string "Report to the POWER PLANT!$"
 
 PavilionChallenge_Text_LtSurgeBefore::
 # 146 "data/scripts/pavilion_challenge.pory"
-	.string "You made it, {PLAYER}! This time,\n"
-	.string "I won't hold anything back!$"
+	.string "You know, kid, I've been training\n"
+	.string "electric POKéMON for a long time.\p"
+	.string "I thought I'd seen just about\n"
+	.string "everything they were capable of.\p"
+	.string "Then I met ZAPDOS!\p"
+	.string "Hahaha! Even an old soldier like me\n"
+	.string "gets goosebumps when that bird\l"
+	.string "spreads its wings!\p"
+	.string "Brace yourself, kid! You're in for\n"
+	.string "one heck of a shock!$"
 
 PavilionChallenge_Text_LtSurgeDefeat::
 # 147 "data/scripts/pavilion_challenge.pory"
-	.string "Incredible!$"
+	.string "Unbelievable! What kind of training\n"
+	.string "have you been doing?!$"
 
 PavilionChallenge_Text_LtSurgeAfterWin::
 # 148 "data/scripts/pavilion_challenge.pory"
-	.string "What a battle, {PLAYER}! Go and\n"
-	.string "get your prize!$"
+	.string "Hahaha! Outstanding, kid!\p"
+	.string "Back in the army, I would've given\n"
+	.string "anything to have a TRAINER like\l"
+	.string "you in my unit!\p"
+	.string "Say, you ever consider enlisting?$"
 
 PavilionChallenge_Text_LtSurgeVictory::
 # 149 "data/scripts/pavilion_challenge.pory"
-	.string "That's the match!$"
+	.string "Mission accomplished!$"
 
 PavilionChallenge_Text_LtSurgeAfterLoss::
 # 150 "data/scripts/pavilion_challenge.pory"
-	.string "So close, {PLAYER}! Call me when\n"
-	.string "you want another try!$"
+	.string "Chin up, soldier!\p"
+	.string "I've lost more battles than you've\n"
+	.string "probably fought!\p"
+	.string "What matters is that you're ready\n"
+	.string "for the next one!$"
 
 PavilionChallenge_Text_ErikaPhone::
 # 170 "data/scripts/pavilion_challenge.pory"
-	.string "A special challenge, {PLAYER}?\n"
-	.string "You're on! Meet me at the pond in\l"
-	.string "CELADON PARK!$"
+	.string "Oh, {PLAYER}! How lovely to hear\n"
+	.string "from you.\p"
+	.string "A challenge? Why, I'd be\n"
+	.string "delighted!\p"
+	.string "I'll be waiting for you in CELADON\n"
+	.string "PARK.$"
 
 PavilionChallenge_Text_ErikaBefore::
 # 171 "data/scripts/pavilion_challenge.pory"
-	.string "You made it, {PLAYER}! This time,\n"
-	.string "I won't hold anything back!$"
+	.string "Quite often, people will tell me\n"
+	.string "how lovely my POKéMON are.\p"
+	.string "How delicate their petals are, or\n"
+	.string "how sweetly they smell…\p"
+	.string "I do wish more people could\n"
+	.string "appreciate just how formidable\l"
+	.string "they are in battle.\p"
+	.string "I trust you won't make that mistake,\n"
+	.string "{PLAYER}.\p"
+	.string "Shall we begin?$"
 
 PavilionChallenge_Text_ErikaDefeat::
 # 172 "data/scripts/pavilion_challenge.pory"
-	.string "Incredible!$"
+	.string "Oh, my! What a splendid\n"
+	.string "performance!$"
 
 PavilionChallenge_Text_ErikaAfterWin::
 # 173 "data/scripts/pavilion_challenge.pory"
-	.string "What a battle, {PLAYER}! Go and\n"
-	.string "get your prize!$"
+	.string "I must confess, {PLAYER}…\p"
+	.string "I'm rather more competitive than\n"
+	.string "you might have imagined.\p"
+	.string "Even now, I'm thinking of all the\n"
+	.string "things I might have done\l"
+	.string "differently.\p"
+	.string "Hehe… I do hope you'll indulge me\n"
+	.string "in another battle someday.$"
 
 PavilionChallenge_Text_ErikaVictory::
 # 174 "data/scripts/pavilion_challenge.pory"
-	.string "That's the match!$"
+	.string "Oh! How very gratifying!$"
 
 PavilionChallenge_Text_ErikaAfterLoss::
 # 175 "data/scripts/pavilion_challenge.pory"
-	.string "So close, {PLAYER}! Call me when\n"
-	.string "you want another try!$"
+	.string "Did you notice how pleased my\n"
+	.string "POKéMON looked?\p"
+	.string "They do so enjoy an opportunity to\n"
+	.string "show off.\p"
+	.string "I suppose we have that in common…\p"
+	.string "Oh, dear! I've said too much!$"
 
 PavilionChallenge_Text_KogaPhone::
 # 195 "data/scripts/pavilion_challenge.pory"
-	.string "A special challenge, {PLAYER}?\n"
-	.string "You're on! Meet me at VIRIDIAN\l"
-	.string "FOREST!$"
+	.string "Ah, {PLAYER}. So, you wish to\n"
+	.string "test your skills against mine?\p"
+	.string "Very well! Come to VIRIDIAN\n"
+	.string "FOREST.\p"
+	.string "I shall find you there.$"
 
 PavilionChallenge_Text_KogaBefore::
 # 196 "data/scripts/pavilion_challenge.pory"
-	.string "You made it, {PLAYER}! This time,\n"
-	.string "I won't hold anything back!$"
+	.string "How many BUG POKéMON do you\n"
+	.string "suppose inhabit this forest?\p"
+	.string "Now, how many can you see?\p"
+	.string "Fwahahaha!\p"
+	.string "Even the smallest WEEDLE\n"
+	.string "understands the value of\l"
+	.string "concealment!\p"
+	.string "There is much a ninja can learn\n"
+	.string "from the creatures of this forest.\p"
+	.string "Allow me to demonstrate!$"
 
 PavilionChallenge_Text_KogaDefeat::
 # 197 "data/scripts/pavilion_challenge.pory"
-	.string "Incredible!$"
+	.string "Fwahahaha! I am thoroughly beaten!$"
 
 PavilionChallenge_Text_KogaAfterWin::
 # 198 "data/scripts/pavilion_challenge.pory"
-	.string "What a battle, {PLAYER}! Go and\n"
-	.string "get your prize!$"
+	.string "A ninja spends a lifetime perfecting\n"
+	.string "his techniques.\p"
+	.string "Yet a single battle can reveal\n"
+	.string "flaws that have escaped him for\l"
+	.string "years.\p"
+	.string "You have given me much to consider,\n"
+	.string "{PLAYER}.\p"
+	.string "For that, I thank you.$"
 
 PavilionChallenge_Text_KogaVictory::
 # 199 "data/scripts/pavilion_challenge.pory"
-	.string "That's the match!$"
+	.string "Fwahahaha! You fell right into my\n"
+	.string "trap!$"
 
 PavilionChallenge_Text_KogaAfterLoss::
 # 200 "data/scripts/pavilion_challenge.pory"
-	.string "So close, {PLAYER}! Call me when\n"
-	.string "you want another try!$"
+	.string "Tell me, {PLAYER}. At what point\n"
+	.string "did you realize my intentions?\p"
+	.string "And at what point was it too late\n"
+	.string "to act?\p"
+	.string "Consider the difference between the\n"
+	.string "two, and you will be a formidable\l"
+	.string "opponent indeed!$"
 
 PavilionChallenge_Text_SabrinaPhone::
 # 220 "data/scripts/pavilion_challenge.pory"
-	.string "A special challenge, {PLAYER}?\n"
-	.string "You're on! Meet me at POKéMON\l"
-	.string "TOWER!$"
+	.string "Hello, {PLAYER}.\p"
+	.string "Yes, I accept your challenge.\p"
+	.string "…You hadn't asked me yet?\p"
+	.string "Forgive me. I'll be waiting at\n"
+	.string "POKéMON TOWER.$"
 
 PavilionChallenge_Text_SabrinaBefore::
 # 221 "data/scripts/pavilion_challenge.pory"
-	.string "You made it, {PLAYER}! This time,\n"
-	.string "I won't hold anything back!$"
+	.string "I've grown rather fond of the GHOST\n"
+	.string "POKéMON that inhabit this tower.\p"
+	.string "They have a peculiar sense of\n"
+	.string "humor.\p"
+	.string "One HAUNTER in particular goes to\n"
+	.string "considerable lengths to make me\l"
+	.string "laugh.\p"
+	.string "…It's usually quite successful.\p"
+	.string "Well, {PLAYER}… Shall we give\n"
+	.string "them something to watch?$"
 
 PavilionChallenge_Text_SabrinaDefeat::
 # 222 "data/scripts/pavilion_challenge.pory"
-	.string "Incredible!$"
+	.string "How curious… I find myself smiling.$"
 
 PavilionChallenge_Text_SabrinaAfterWin::
 # 223 "data/scripts/pavilion_challenge.pory"
-	.string "What a battle, {PLAYER}! Go and\n"
-	.string "get your prize!$"
+	.string "There was a time when losing a\n"
+	.string "battle would have made me\l"
+	.string "terribly angry.\p"
+	.string "Now, I find myself looking forward\n"
+	.string "to the next one.\p"
+	.string "Perhaps those GHOST POKéMON have\n"
+	.string "had a greater influence on me\l"
+	.string "than I realized.$"
 
 PavilionChallenge_Text_SabrinaVictory::
 # 224 "data/scripts/pavilion_challenge.pory"
-	.string "That's the match!$"
+	.string "Just as I foresaw…$"
 
 PavilionChallenge_Text_SabrinaAfterLoss::
 # 225 "data/scripts/pavilion_challenge.pory"
-	.string "So close, {PLAYER}! Call me when\n"
-	.string "you want another try!$"
+	.string "…\p"
+	.string "Please excuse me.\p"
+	.string "There's a HAUNTER behind you doing\n"
+	.string "a rather unflattering impression of\l"
+	.string "me.\p"
+	.string "…Hehe.$"
 
 PavilionChallenge_Text_BlainePhone::
 # 245 "data/scripts/pavilion_challenge.pory"
-	.string "A special challenge, {PLAYER}?\n"
-	.string "You're on! Meet me at the volcano!$"
+	.string "Hah! So, you're ready for the\n"
+	.string "ultimate challenge, eh?\p"
+	.string "Meet me at the crater of CINNABAR\n"
+	.string "VOLCANO!\p"
+	.string "And leave your sweater at home!$"
 
 PavilionChallenge_Text_BlaineBefore::
 # 246 "data/scripts/pavilion_challenge.pory"
-	.string "You made it, {PLAYER}! This time,\n"
-	.string "I won't hold anything back!$"
+	.string "Many years ago, I became\n"
+	.string "hopelessly lost in the mountains.\p"
+	.string "Night had fallen, and I couldn't see\n"
+	.string "a thing.\p"
+	.string "Then, out of the darkness, appeared\n"
+	.string "a POKéMON wreathed in brilliant\l"
+	.string "flames!\p"
+	.string "By its light, I found my way down\n"
+	.string "the mountain.\p"
+	.string "I've never forgotten the sight of\n"
+	.string "those magnificent wings…\p"
+	.string "Hah! And today, {PLAYER}, you'll\n"
+	.string "see them for yourself!$"
 
 PavilionChallenge_Text_BlaineDefeat::
 # 247 "data/scripts/pavilion_challenge.pory"
-	.string "Incredible!$"
+	.string "YEOWCH! Now that's what I call\n"
+	.string "heat!$"
 
 PavilionChallenge_Text_BlaineAfterWin::
 # 248 "data/scripts/pavilion_challenge.pory"
-	.string "What a battle, {PLAYER}! Go and\n"
-	.string "get your prize!$"
+	.string "To think that the POKéMON that once\n"
+	.string "saved my life would someday\l"
+	.string "battle by my side…\p"
+	.string "And that I'd live to see a TRAINER\n"
+	.string "capable of defeating us both!\p"
+	.string "Hah! What a wonderful thing it is to\n"
+	.string "grow old!$"
 
 PavilionChallenge_Text_BlaineVictory::
 # 249 "data/scripts/pavilion_challenge.pory"
-	.string "That's the match!$"
+	.string "Hah! Still too hot to handle!$"
 
 PavilionChallenge_Text_BlaineAfterLoss::
 # 250 "data/scripts/pavilion_challenge.pory"
-	.string "So close, {PLAYER}! Call me when\n"
-	.string "you want another try!$"
+	.string "Here's a little quiz for you,\n"
+	.string "{PLAYER}!\p"
+	.string "What burns brighter with every\n"
+	.string "defeat?\p"
+	.string "…\p"
+	.string "A true TRAINER's fighting spirit!\p"
+	.string "Hah! I'll be expecting another\n"
+	.string "call!$"

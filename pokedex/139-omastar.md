@@ -33,6 +33,7 @@ Not found in the wild in FireRed. Evolve Omanyte.
 |---|---|---|---|---|---|
 | 1 | Constrict | Normal | Physical | 10 | 100 |
 | 1 | Rock Blast | Rock | Physical | 25 | 90 |
+| 1 | Shell Smash | Normal | Status | — | — |
 | 1 | Spikes | Ground | Status | — | — |
 | 1 | Withdraw | Water | Status | — | — |
 | 7 | Bite | Dark | Physical | 60 | 100 |
@@ -92,6 +93,6 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
-- **Level-up moves:** rebuilt; added Rock Blast, Spikes, Rollout, Bubblebeam, Power Gem
+- **Level-up moves:** rebuilt; added Rock Blast, Shell Smash, Spikes, Rollout, Bubblebeam, Power Gem
 - **TMs and HMs:** added TM33 Reflect; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power, TM45 Attract
 - **Tutor moves:** added Earth Power, Icy Wind

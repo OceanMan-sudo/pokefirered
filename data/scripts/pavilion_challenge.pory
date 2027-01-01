@@ -1,7 +1,7 @@
 # The gym leaders' special challenges (owner, 31 December 2026; docs/owner_notes/2026-12-31_pavilion_special_challenges.md).
 # The code is in src/pavilion_challenge.c, the phone and the man with the prizes in data/maps/CeladonPark_RoseCottage/scripts.pory.
 # Each leader has six texts: Phone, Before (the battle), Defeat (in battle, the player won), AfterWin, Victory (in battle, the
-# player lost) and AfterLoss. ALL OF THEM ARE TEMPORARY until the owner's lines come.
+# player lost) and AfterLoss. The owner's lines (31 December 2026).
 
 # Starts by itself when the player arrives at a meeting place. 30 keeps it from starting again
 script PavilionChallenge_EventScript_Scene {
@@ -92,12 +92,12 @@ script PavilionChallenge_EventScript_Brock {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_BrockPhone { format("A special challenge, {PLAYER}? You're on! Meet me at PEWTER CITY!", 200) }
-text PavilionChallenge_Text_BrockBefore { format("You made it, {PLAYER}! This time, I won't hold anything back!", 200) }
-text PavilionChallenge_Text_BrockDefeat { format("Incredible!", 200) }
-text PavilionChallenge_Text_BrockAfterWin { format("What a battle, {PLAYER}! Go and get your prize!", 200) }
-text PavilionChallenge_Text_BrockVictory { format("That's the match!", 200) }
-text PavilionChallenge_Text_BrockAfterLoss { format("So close, {PLAYER}! Call me when you want another try!", 200) }
+text PavilionChallenge_Text_BrockPhone { format("Hello, {PLAYER}! A challenge, you say?\pI know just the place! Meet me in PEWTER CITY!", 200) }
+text PavilionChallenge_Text_BrockBefore { format("Standing here with you again…\pIt brings back memories of our very first battle.\pYou were just starting out on your journey, and I was the first GYM LEADER standing in your way.\pAnd now, here you are, the CHAMPION of the POKéMON LEAGUE!\pWell, {PLAYER}…\pAllow me to stand in your way once more!", 200) }
+text PavilionChallenge_Text_BrockDefeat { format("Your determination is as rock-solid as ever!", 200) }
+text PavilionChallenge_Text_BrockAfterWin { format("Do you remember how it felt to earn your first BADGE?\pI hope I've given you a little of that feeling again today.\pIt's been a privilege watching you grow as a TRAINER, {PLAYER}.", 200) }
+text PavilionChallenge_Text_BrockVictory { format("Haha! I've still got it!", 200) }
+text PavilionChallenge_Text_BrockAfterLoss { format("You know, I think I was looking forward to this battle even more than you were!\pThere's something special about facing an old opponent who's come so far.\pLet's do it again sometime, {PLAYER}!", 200) }
 
 # ---------- MISTY ----------
 
@@ -117,12 +117,12 @@ script PavilionChallenge_EventScript_Misty {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_MistyPhone { format("A special challenge, {PLAYER}? You're on! Meet me at BOND BRIDGE!", 200) }
-text PavilionChallenge_Text_MistyBefore { format("You made it, {PLAYER}! This time, I won't hold anything back!", 200) }
-text PavilionChallenge_Text_MistyDefeat { format("Incredible!", 200) }
-text PavilionChallenge_Text_MistyAfterWin { format("What a battle, {PLAYER}! Go and get your prize!", 200) }
-text PavilionChallenge_Text_MistyVictory { format("That's the match!", 200) }
-text PavilionChallenge_Text_MistyAfterLoss { format("So close, {PLAYER}! Call me when you want another try!", 200) }
+text PavilionChallenge_Text_MistyPhone { format("Hey, {PLAYER}! You read my mind!\pI know a great spot for a battle! Meet me at BOND BRIDGE on THREE ISLAND!", 200) }
+text PavilionChallenge_Text_MistyBefore { format("Isn't it beautiful here?\pSometimes I come all the way out here just to swim with my POKéMON.\pOf course, there's one thing my POKéMON love even more than swimming…\pAnd that's a good battle!\pReady, {PLAYER}? Here we go!", 200) }
+text PavilionChallenge_Text_MistyDefeat { format("Aw, come on! I was sure I'd win!", 200) }
+text PavilionChallenge_Text_MistyAfterWin { format("You're really something, {PLAYER}!\pI spent the whole morning thinking about how I'd beat you.\pWell, there goes my afternoon, too!", 200) }
+text PavilionChallenge_Text_MistyVictory { format("Yes! That's how it's done!", 200) }
+text PavilionChallenge_Text_MistyAfterLoss { format("Hehe! You should've seen the look on your face!\pDon't go easy on me next time, okay?\pBecause I sure won't go easy on you!", 200) }
 
 # ---------- LT. SURGE ----------
 
@@ -142,12 +142,12 @@ script PavilionChallenge_EventScript_LtSurge {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_LtSurgePhone { format("A special challenge, {PLAYER}? You're on! Meet me at the POWER PLANT!", 200) }
-text PavilionChallenge_Text_LtSurgeBefore { format("You made it, {PLAYER}! This time, I won't hold anything back!", 200) }
-text PavilionChallenge_Text_LtSurgeDefeat { format("Incredible!", 200) }
-text PavilionChallenge_Text_LtSurgeAfterWin { format("What a battle, {PLAYER}! Go and get your prize!", 200) }
-text PavilionChallenge_Text_LtSurgeVictory { format("That's the match!", 200) }
-text PavilionChallenge_Text_LtSurgeAfterLoss { format("So close, {PLAYER}! Call me when you want another try!", 200) }
+text PavilionChallenge_Text_LtSurgePhone { format("Well, well! If it isn't the CHAMPION!\pYou want a challenge, kid? You've got one!\pReport to the POWER PLANT!", 200) }
+text PavilionChallenge_Text_LtSurgeBefore { format("You know, kid, I've been training electric POKéMON for a long time.\pI thought I'd seen just about everything they were capable of.\pThen I met ZAPDOS!\pHahaha! Even an old soldier like me gets goosebumps when that bird spreads its wings!\pBrace yourself, kid! You're in for one heck of a shock!", 200) }
+text PavilionChallenge_Text_LtSurgeDefeat { format("Unbelievable! What kind of training have you been doing?!", 200) }
+text PavilionChallenge_Text_LtSurgeAfterWin { format("Hahaha! Outstanding, kid!\pBack in the army, I would've given anything to have a TRAINER like you in my unit!\pSay, you ever consider enlisting?", 200) }
+text PavilionChallenge_Text_LtSurgeVictory { format("Mission accomplished!", 200) }
+text PavilionChallenge_Text_LtSurgeAfterLoss { format("Chin up, soldier!\pI've lost more battles than you've probably fought!\pWhat matters is that you're ready for the next one!", 200) }
 
 # ---------- ERIKA ----------
 
@@ -167,12 +167,12 @@ script PavilionChallenge_EventScript_Erika {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_ErikaPhone { format("A special challenge, {PLAYER}? You're on! Meet me at the pond in CELADON PARK!", 200) }
-text PavilionChallenge_Text_ErikaBefore { format("You made it, {PLAYER}! This time, I won't hold anything back!", 200) }
-text PavilionChallenge_Text_ErikaDefeat { format("Incredible!", 200) }
-text PavilionChallenge_Text_ErikaAfterWin { format("What a battle, {PLAYER}! Go and get your prize!", 200) }
-text PavilionChallenge_Text_ErikaVictory { format("That's the match!", 200) }
-text PavilionChallenge_Text_ErikaAfterLoss { format("So close, {PLAYER}! Call me when you want another try!", 200) }
+text PavilionChallenge_Text_ErikaPhone { format("Oh, {PLAYER}! How lovely to hear from you.\pA challenge? Why, I'd be delighted!\pI'll be waiting for you in CELADON PARK.", 200) }
+text PavilionChallenge_Text_ErikaBefore { format("Quite often, people will tell me how lovely my POKéMON are.\pHow delicate their petals are, or how sweetly they smell…\pI do wish more people could appreciate just how formidable they are in battle.\pI trust you won't make that mistake, {PLAYER}.\pShall we begin?", 200) }
+text PavilionChallenge_Text_ErikaDefeat { format("Oh, my! What a splendid performance!", 200) }
+text PavilionChallenge_Text_ErikaAfterWin { format("I must confess, {PLAYER}…\pI'm rather more competitive than you might have imagined.\pEven now, I'm thinking of all the things I might have done differently.\pHehe… I do hope you'll indulge me in another battle someday.", 200) }
+text PavilionChallenge_Text_ErikaVictory { format("Oh! How very gratifying!", 200) }
+text PavilionChallenge_Text_ErikaAfterLoss { format("Did you notice how pleased my POKéMON looked?\pThey do so enjoy an opportunity to show off.\pI suppose we have that in common…\pOh, dear! I've said too much!", 200) }
 
 # ---------- KOGA ----------
 
@@ -192,12 +192,12 @@ script PavilionChallenge_EventScript_Koga {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_KogaPhone { format("A special challenge, {PLAYER}? You're on! Meet me at VIRIDIAN FOREST!", 200) }
-text PavilionChallenge_Text_KogaBefore { format("You made it, {PLAYER}! This time, I won't hold anything back!", 200) }
-text PavilionChallenge_Text_KogaDefeat { format("Incredible!", 200) }
-text PavilionChallenge_Text_KogaAfterWin { format("What a battle, {PLAYER}! Go and get your prize!", 200) }
-text PavilionChallenge_Text_KogaVictory { format("That's the match!", 200) }
-text PavilionChallenge_Text_KogaAfterLoss { format("So close, {PLAYER}! Call me when you want another try!", 200) }
+text PavilionChallenge_Text_KogaPhone { format("Ah, {PLAYER}. So, you wish to test your skills against mine?\pVery well! Come to VIRIDIAN FOREST.\pI shall find you there.", 200) }
+text PavilionChallenge_Text_KogaBefore { format("How many BUG POKéMON do you suppose inhabit this forest?\pNow, how many can you see?\pFwahahaha!\pEven the smallest WEEDLE understands the value of concealment!\pThere is much a ninja can learn from the creatures of this forest.\pAllow me to demonstrate!", 200) }
+text PavilionChallenge_Text_KogaDefeat { format("Fwahahaha! I am thoroughly beaten!", 200) }
+text PavilionChallenge_Text_KogaAfterWin { format("A ninja spends a lifetime perfecting his techniques.\pYet a single battle can reveal flaws that have escaped him for years.\pYou have given me much to consider, {PLAYER}.\pFor that, I thank you.", 200) }
+text PavilionChallenge_Text_KogaVictory { format("Fwahahaha! You fell right into my trap!", 200) }
+text PavilionChallenge_Text_KogaAfterLoss { format("Tell me, {PLAYER}. At what point did you realize my intentions?\pAnd at what point was it too late to act?\pConsider the difference between the two, and you will be a formidable opponent indeed!", 200) }
 
 # ---------- SABRINA ----------
 
@@ -217,12 +217,12 @@ script PavilionChallenge_EventScript_Sabrina {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_SabrinaPhone { format("A special challenge, {PLAYER}? You're on! Meet me at POKéMON TOWER!", 200) }
-text PavilionChallenge_Text_SabrinaBefore { format("You made it, {PLAYER}! This time, I won't hold anything back!", 200) }
-text PavilionChallenge_Text_SabrinaDefeat { format("Incredible!", 200) }
-text PavilionChallenge_Text_SabrinaAfterWin { format("What a battle, {PLAYER}! Go and get your prize!", 200) }
-text PavilionChallenge_Text_SabrinaVictory { format("That's the match!", 200) }
-text PavilionChallenge_Text_SabrinaAfterLoss { format("So close, {PLAYER}! Call me when you want another try!", 200) }
+text PavilionChallenge_Text_SabrinaPhone { format("Hello, {PLAYER}.\pYes, I accept your challenge.\p…You hadn't asked me yet?\pForgive me. I'll be waiting at POKéMON TOWER.", 200) }
+text PavilionChallenge_Text_SabrinaBefore { format("I've grown rather fond of the GHOST POKéMON that inhabit this tower.\pThey have a peculiar sense of humor.\pOne HAUNTER in particular goes to considerable lengths to make me laugh.\p…It's usually quite successful.\pWell, {PLAYER}… Shall we give them something to watch?", 200) }
+text PavilionChallenge_Text_SabrinaDefeat { format("How curious… I find myself smiling.", 200) }
+text PavilionChallenge_Text_SabrinaAfterWin { format("There was a time when losing a battle would have made me terribly angry.\pNow, I find myself looking forward to the next one.\pPerhaps those GHOST POKéMON have had a greater influence on me than I realized.", 200) }
+text PavilionChallenge_Text_SabrinaVictory { format("Just as I foresaw…", 200) }
+text PavilionChallenge_Text_SabrinaAfterLoss { format("…\pPlease excuse me.\pThere's a HAUNTER behind you doing a rather unflattering impression of me.\p…Hehe.", 200) }
 
 # ---------- BLAINE ----------
 
@@ -242,9 +242,9 @@ script PavilionChallenge_EventScript_Blaine {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_BlainePhone { format("A special challenge, {PLAYER}? You're on! Meet me at the volcano!", 200) }
-text PavilionChallenge_Text_BlaineBefore { format("You made it, {PLAYER}! This time, I won't hold anything back!", 200) }
-text PavilionChallenge_Text_BlaineDefeat { format("Incredible!", 200) }
-text PavilionChallenge_Text_BlaineAfterWin { format("What a battle, {PLAYER}! Go and get your prize!", 200) }
-text PavilionChallenge_Text_BlaineVictory { format("That's the match!", 200) }
-text PavilionChallenge_Text_BlaineAfterLoss { format("So close, {PLAYER}! Call me when you want another try!", 200) }
+text PavilionChallenge_Text_BlainePhone { format("Hah! So, you're ready for the ultimate challenge, eh?\pMeet me at the crater of CINNABAR VOLCANO!\pAnd leave your sweater at home!", 200) }
+text PavilionChallenge_Text_BlaineBefore { format("Many years ago, I became hopelessly lost in the mountains.\pNight had fallen, and I couldn't see a thing.\pThen, out of the darkness, appeared a POKéMON wreathed in brilliant flames!\pBy its light, I found my way down the mountain.\pI've never forgotten the sight of those magnificent wings…\pHah! And today, {PLAYER}, you'll see them for yourself!", 200) }
+text PavilionChallenge_Text_BlaineDefeat { format("YEOWCH! Now that's what I call heat!", 200) }
+text PavilionChallenge_Text_BlaineAfterWin { format("To think that the POKéMON that once saved my life would someday battle by my side…\pAnd that I'd live to see a TRAINER capable of defeating us both!\pHah! What a wonderful thing it is to grow old!", 200) }
+text PavilionChallenge_Text_BlaineVictory { format("Hah! Still too hot to handle!", 200) }
+text PavilionChallenge_Text_BlaineAfterLoss { format("Here's a little quiz for you, {PLAYER}!\pWhat burns brighter with every defeat?\p…\pA true TRAINER's fighting spirit!\pHah! I'll be expecting another call!", 200) }

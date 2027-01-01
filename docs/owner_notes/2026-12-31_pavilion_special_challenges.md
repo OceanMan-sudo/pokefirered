@@ -1,6 +1,6 @@
 # BATTLE PAVILION: special challenges
 
-**State: the owner's idea (31 December 2026), checked against the files. His main decisions are in; everything is built, with temporary lines. Next: his lines, his word on the Roster tab and BROCK's place, and his test.**
+**State: the owner's idea (31 December 2026), checked against the files. His main decisions are in; everything is built, with his lines. Next: his test, then the other visitors and the virtual matches.**
 
 ## The owner's idea
 - **Scene** once all seven KANTO leaders' numbers are collected: the GYM GUY says the PAVILION has become popular with other strong trainers, and mentions the new receptionist (nobody knows who he is or how he got in; devilish grin, evil laugh; played for laughs).
@@ -104,9 +104,9 @@
 - **Next:** the owner sends all teams and meeting places. Then the battles: levels set to 50 on a copy of the party, no EXP, no Bag, no blackout, warps.
 
 ## The battles, built 31 December with the owner's places and teams, waiting for his test
-- **Places (his):** BROCK Pewter (28,32)/(34,32), MISTY Bond Bridge (36,9)/(41,9), LT. SURGE Power Plant (22,9)/(25,9), ERIKA CELADON PARK (19,26)/(22,26), KOGA Viridian Forest (18,31)/(23,31), SABRINA POKeMON TOWER 5F (11,16)/(11,13), BLAINE the crater (9,6)/(13,6); player first, then the leader. All clear of walls, people, trainers' sight and triggers. ERIKA's and KOGA's usual selves are hidden during their challenge. He is open to another place for BROCK; Claude suggested his old PEWTER GYM.
-- **Teams:** his spreadsheet (Battle_Pavilion.xlsx). Its Roster tab was edited by hand in 13 places and differs from the leader tabs there (e.g. EXEGGUTOR for VENUSAUR, GARDEVOIR for METAGROSS). **The Roster was built; he still has to confirm that.** OMASTAR does not learn SHELL SMASH in the hack (trainers can have it anyway).
-- **All six lines of each leader are temporary** (`data/scripts/pavilion_challenge.pory`): Phone, Before, Defeat, AfterWin, Victory, AfterLoss. The owner is writing them.
+- **Places (his):** BROCK Pewter (28,32)/(34,32), MISTY Bond Bridge (36,9)/(41,9), LT. SURGE Power Plant (22,9)/(25,9), ERIKA CELADON PARK (19,26)/(22,26), KOGA Viridian Forest (18,31)/(23,31), SABRINA POKeMON TOWER 5F (11,16)/(11,13), BLAINE the crater (9,6)/(13,6); player first, then the leader. All clear of walls, people, trainers' sight and triggers. ERIKA's and KOGA's usual selves are hidden during their challenge. BROCK stays in PEWTER CITY: the owner's lines are written for it.
+- **Teams:** his spreadsheet (Battle_Pavilion.xlsx). Its Roster tab was edited by hand in 13 places and differs from the leader tabs there (e.g. EXEGGUTOR for VENUSAUR, GARDEVOIR for METAGROSS). The Roster was built: he kept its SHELL SMASH OMASTAR and ERIKA's four SLEEP POWDER users ("fine"), and raised nothing else. OMASTAR learns SHELL SMASH at level 1 now (owner).
+- **The owner's 42 lines are in** (`data/scripts/pavilion_challenge.pory`): Phone, Before, Defeat, AfterWin, Victory, AfterLoss. Each "/" in his text is a new box. Played through won and lost in an emulator; every line fits.
 - Checked in an emulator: every leader from the phone to the prize, full battles won against all seven, several lost; level 50 on both sides, EVs, no Bag, no EXP, own party unchanged after, 5,000 for a win, nothing lost for a loss. Difficulty is for the owner.
 
 | Leader | POKeMON | Item | Ability | Nature | EVs | Moves |

@@ -2415,6 +2415,7 @@ static const u16 sOmanyteLevelUpLearnset[] = {
 static const u16 sOmastarLevelUpLearnset[] = {
     LEVEL_UP_MOVE(1, MOVE_CONSTRICT),
     LEVEL_UP_MOVE(1, MOVE_ROCK_BLAST),
+    LEVEL_UP_MOVE(1, MOVE_SHELL_SMASH),
     LEVEL_UP_MOVE(1, MOVE_SPIKES),
     LEVEL_UP_MOVE(1, MOVE_WITHDRAW),
     LEVEL_UP_MOVE(7, MOVE_BITE),

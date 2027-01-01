@@ -39,6 +39,8 @@ Also keep in mind:
 
 ## Calls already made
 
+- **OMASTAR has SHELL SMASH at level 1** (owner, 31 December 2026; BROCK uses it in his special challenge). OMANYTE doesn't, so only the move relearner gives it, like OMASTAR's SPIKES.
+
 Do not suggest a declined change again without a new reason.
 
 **Liked:** evolution moves at the evolution level or signature to the species; filling a missing attack of the Pokémon's own type; TM compatibility that follows changed types; Roost on birds; Solar Beam as a Grass type's last, "ultimate" move (Meganium: Giga Drain at 40, Solar Beam at 53); the abilities Tinted Lens, Adaptability, Sniper, Sand Rush, Sheer Force, Moxie, Iron Fist, Skill Link, Download, Multiscale, Regenerator (Slowking), Sap Sipper (Girafarig), Armor Tail (Girafarig, in place of Inner Focus, 13 December) and Poison Point in place of Stench.
