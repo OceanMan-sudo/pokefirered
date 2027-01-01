@@ -43,6 +43,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CooltrainerM;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CooltrainerF;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cynthia;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Porygon;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PorygonPavilion;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hoppip;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Skiploom;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jumpluff;
@@ -447,4 +448,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_EXPERT_M]               = &gObjectEventGraphicsInfo_ExpertM,
     [OBJ_EVENT_GFX_KINDLER]                = &gObjectEventGraphicsInfo_Kindler,
     [OBJ_EVENT_GFX_RUINS_RESEARCHER]       = &gObjectEventGraphicsInfo_RuinsResearcher,
+    [OBJ_EVENT_GFX_PORYGON_PAVILION]       = &gObjectEventGraphicsInfo_PorygonPavilion,
 };

@@ -8,6 +8,7 @@ Compared with the original decompilation at commit `539ed3616` (29 August 2024).
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
 ## Reference files
+- **PORYGON's virtual battles at the BATTLE PAVILION (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_pavilion_virtual_battles.md)):** moves in beside the GYM GUY on the first visit after the MASTER CUP; GIOVANNI's gym team at level 50 is the first opponent. Checked in an emulator.
 - **BATTLE PAVILION trophies and trainer card star (1 January 2027, owner, [notes](docs/owner_notes/2026-12-31_pavilion_visitors.md#the-two-trophies-and-the-trainer-card-star-built-1-january-2027-waiting-for-the-owners-test)):** the CHALLENGER CUP and MASTER CUP appear in the room; winning every challenge gives a trainer card star in place of the berry-picking and jumping games' one. Checked in an emulator.
 - **A released ENTEI comes back after a League win while BLAINE's quest or MOLLY's wish still needs it (1 January 2027, owner, [notes](docs/owner_notes/2026-12-31_blaine_quest.md#a-released-entei-comes-back-1-january-2027)).** Checked in an emulator.
 - **BATTLE PAVILION stress test (1 January 2027, [notes](docs/owner_notes/2026-12-31_pavilion_visitors.md#stress-test-of-the-whole-pavilion-owners-request-1-january-2027)):** nothing broke; the room's scenes can no longer start in the recap on CONTINUE.

@@ -2324,6 +2324,11 @@ static void PatchOwnPaletteIntoSharedSlot(const struct ObjectEventGraphicsInfo *
         PatchObjectPalette(graphicsInfo->paletteTag, slot);
         sSharedNpcSlotPaletteTags[slot - PALSLOT_NPC_1] = graphicsInfo->paletteTag;
     }
+    // The BATTLE PAVILION's PORYGON. Only on maps where nothing is reflected
+    else if (slot >= PALSLOT_NPC_1_REFLECTION && slot <= PALSLOT_NPC_4_REFLECTION)
+    {
+        PatchObjectPalette(graphicsInfo->paletteTag, slot);
+    }
 }
 
 void PatchObjectPaletteRange(const u16 *paletteTags, u8 minSlot, u8 maxSlot)

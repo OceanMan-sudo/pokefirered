@@ -1,6 +1,6 @@
 # BATTLE PAVILION: PORYGON's virtual battles
 
-**State (1 January 2027): the owner's idea, checked against the files; dialogue drafted in chat and waiting for his yes. Nothing built.** He calls it the last thing to add to the PAVILION.
+**State: built 1 January 2027 with the dialogue he approved ("Lol works for me"), waiting for his test. Next: the opponents he adds.** He calls it the last thing to add to the PAVILION.
 
 ## Owner's idea
 - A PORYGON (or PORYGON2, whichever sprite we have: it is PORYGON, `OBJ_EVENT_GFX_PORYGON`) to the right of the GYM GUY, facing down, offers virtual battles against trainers he will add over time.
@@ -9,9 +9,11 @@
 - PORYGON talks, robotically, and is a bit eccentric.
 - First test: GIOVANNI with his gym team, same rules as the special challenges.
 
-## Checked (Claude)
-- Spot: (15, 5), free and behind the counter; talk to it from (15, 7).
-- Appears: both sets won (`PavilionChallenge_IsSetWon`), read in ON_TRANSITION. The last win is only marked after that, so it can't be there until the next entry.
-- **Colours:** PORYGON's sprite uses `PALSLOT_NPC_SPECIAL`, like eight of the nine visitors who walk in (all but MAY; none of the leaders). Both at once would spoil one's colours. PORYGON needs a copy with another slot here; all four ordinary slots are used by the GYM GUY, the receptionists or a caller, so try a reflection slot (nothing reflects in this room; the splash uses 6 and 7).
-- Battle: straight from the room with `PavilionChallenge_SetUpParty` and `trainerbattle_earlyrival`, no meeting place. Needs its own trainer, added to `IsPavilionChallengeTrainer`.
-- Flags: 0x228 (GYM GUY's line said), 0x229 (PORYGON met). Trainer numbers never named in a script or in the code: over 100, check each before use.
+## Built (1 January 2027)
+- PORYGON at (15, 5), object 5, hidden by `FLAG_TEMP_5` until both sets are won, read in ON_TRANSITION. The last win is only marked after that, so PORYGON is never there until the next entry.
+- **Colours (his main worry):** `OBJ_EVENT_GFX_PORYGON_PAVILION` (223), the same sprite with its palette in `PALSLOT_NPC_4_REFLECTION` (slot 9). No caller uses that slot: the visitors with own colours use the special slot (10), everyone else the four shared ones, the splash 6 and 7. Only for rooms where nothing is reflected.
+- Battle from the counter: `PavilionChallenge_SetUpParty`, `trainerbattle_earlyrival`, then the real party back, healed. Level 50, no Bag, no EXP, no blackout, 5,000 a win, no prize.
+- `TRAINER_VIRTUAL_GIOVANNI` (51, was the unused `TRAINER_RS_SWIMMER_F`), `sParty_VirtualGiovanni`: his gym six with the same moves and items, all at 50; like in the gym, no IVs and no EVs, so easier than the special challenges. No HYPER POTIONS, as for the other challenges.
+- **To add an opponent:** the next trainer number (52 to 56 are free and follow on; move `TRAINER_VIRTUAL_LAST`), a line in `RoseCourt_EventScript_VirtualList`, a case in `RoseCourt_EventScript_Porygon` and a script like `RoseCourt_EventScript_VirtualGiovanni`.
+- Flags: `FLAG_PAVILION_GYM_GUY_ON_PORYGON` (0x228), `FLAG_PAVILION_PORYGON_MET` (0x229). The debug menu's two scene options clear them.
+- **Checked in an emulator:** the last win (no PORYGON), leaving and coming back (PORYGON); the GYM GUY's line once; all sixteen callers, by phone and next to PORYGON on one screen, colours right for everyone; GIOVANNI won and lost: level 50 on both sides, the real party unchanged and healed, money, every line, EXIT. Not checked: how hard he is.

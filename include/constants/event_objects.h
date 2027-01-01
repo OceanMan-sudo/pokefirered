@@ -232,7 +232,8 @@
 #define OBJ_EVENT_GFX_RUIN_MANIAC 220
 #define OBJ_EVENT_GFX_EXPERT_M 221
 #define OBJ_EVENT_GFX_KINDLER 222 // own palette in the special slot: only on maps with no other special-slot sprite
-#define NUM_OBJ_EVENT_GFX     223
+#define OBJ_EVENT_GFX_PORYGON_PAVILION 223 // the same PORYGON as 153 for the BATTLE PAVILION, in a slot no caller uses
+#define NUM_OBJ_EVENT_GFX     224
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

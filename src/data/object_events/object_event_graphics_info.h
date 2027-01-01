@@ -669,6 +669,27 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Porygon = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+// The same PORYGON for the BATTLE PAVILION (1 January 2027), where the callers use the special slot and the four shared ones.
+// Its palette goes into a reflection slot, which is free in a room where nothing is reflected
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PorygonPavilion = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_PORYGON,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_4_REFLECTION,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Porygon,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // HOPPIP, SKIPLOOM and JUMPLUFF (beside the berry shop ladies in Pewter, Vermilion and Celadon):
 // same pattern as Porygon, from the Johto overworld sheet by Dragoon (TSR)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hoppip = {

@@ -146,7 +146,8 @@ bool32 IsPavilionChallengeTrainer(u16 trainerId)
 {
     return (trainerId >= TRAINER_PAVILION_BROCK && trainerId <= TRAINER_PAVILION_BLAINE)
         || (trainerId >= TRAINER_PAVILION_JANINE && trainerId <= TRAINER_PAVILION_KAREN)
-        || (trainerId >= TRAINER_PAVILION_BRENDAN && trainerId <= TRAINER_PAVILION_MAY_3);
+        || (trainerId >= TRAINER_PAVILION_BRENDAN && trainerId <= TRAINER_PAVILION_MAY_3)
+        || (trainerId >= TRAINER_VIRTUAL_GIOVANNI && trainerId <= TRAINER_VIRTUAL_LAST); // PORYGON's
 }
 
 // For the rules: no items from the Bag, no EXP. Points

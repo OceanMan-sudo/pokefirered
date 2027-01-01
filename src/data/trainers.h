@@ -505,15 +505,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_CUSTOM_MOVES(sParty_PainterDaisy2),
     },
-    [TRAINER_RS_SWIMMER_F] = {
-        .trainerClass = TRAINER_CLASS_RS_SWIMMER_F,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-        .trainerPic = TRAINER_PIC_RS_SWIMMER_F,
-        .trainerName = _(""),
+    [TRAINER_VIRTUAL_GIOVANNI] = { // PORYGON at the BATTLE PAVILION (1 January 2027)
+        .trainerClass = TRAINER_CLASS_LEADER,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_AQUA,
+        .trainerPic = TRAINER_PIC_LEADER_GIOVANNI,
+        .trainerName = _("GIOVANNI"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_RSSwimmerF),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_VirtualGiovanni),
     },
     [TRAINER_RS_PICNICKER] = {
         .trainerClass = TRAINER_CLASS_RS_PICNICKER,

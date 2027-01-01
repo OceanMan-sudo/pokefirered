@@ -4,7 +4,7 @@ A running list of every flag the hack uses beyond the original game. **Before ta
 
 Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 December by GROUDON; 0x021 and 0x022 by KYOGRE, 0x023 to 0x027 by RAYQUAZA's quest; 0x07F taken 29 December by SEASIDE CAVERN; 0x078 taken 28 December by MEW; 0x14F to 0x152 taken 28 December, 0x135 to 0x14E 27 December; 0x12A to 0x130 taken 26 December, 0x131 to 0x134 on 27 December) (0x125–0x129 taken 25 December, 0x10A–0x10E taken 19 December, 0x10F–0x122 on 21 December, 0x123 and 0x124 on 22 December) (check before using them); `VAR_0x40A0` and up (0x409F is `VAR_MARINE_CAVERN_OPEN` and 0x409E `VAR_MAGMA_CAVERN_OPEN` since 28 December; 0x409B is `VAR_BIRCH_STARTER` since 27 December, 0x409C `VAR_BRENDAN_SCENE` and 0x409D `VAR_MAY_SCENE` since 28 December). 0x110 is free again (0x10F taken 29 December by SEASIDE CAVERN's Town Map entry) but both were set in the owner's save during the LIN KUEI playtest, so a reuse must not depend on them starting clear. The temporary flags (`FLAG_TEMP_*`) are cleared on every map change and must not be used for anything that needs remembering.
 
-**Plenty left (checked 1 January 2027):** besides 0x228 to 0x22F, nothing in `data/`, `src/` or `include/` uses 0x300 to 0x3D7 (216 flags) or 0x4BD to 0x4FF (67). They are already part of the save, so taking them changes nothing in its layout. Go on there once 0x22F is taken, after the usual search for the name and number.
+**Plenty left (checked 1 January 2027):** besides 0x22A to 0x22F, nothing in `data/`, `src/` or `include/` uses 0x300 to 0x3D7 (216 flags) or 0x4BD to 0x4FF (67). They are already part of the save, so taking them changes nothing in its layout. Go on there once 0x22F is taken, after the usual search for the name and number.
 
 ## Added during the Claude-assisted work
 
@@ -14,7 +14,8 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x21C to 0x222 | `FLAG_BEAT_PAVILION_CHALLENGE_BROCK` to `_BLAINE` | That leader's special challenge is won: a POKe BALL on the phone. Keep the seven together and in this order (31 December) |
 | 0x223, 0x224 | `FLAG_PAVILION_SHOP_OPEN`, `FLAG_PAVILION_SHOP_MET` | BATTLE PAVILION: the shopkeeper has come (either set won); she has introduced herself (31 December) |
 | 0x225 | `FLAG_HIDE_CELADON_ROOF_FAIRY_FEATHER` (was `FLAG_0x225`) | Celadon Condominiums roof item ball (1 January 2027) |
-| 0x226, 0x227 | `FLAG_PAVILION_VISITORS_OFFERED`, `FLAG_PAVILION_VISITORS_FIRST` | BATTLE PAVILION: the man has offered the visitors' challenges; the visitors' set was won before the leaders' (1 January 2027). **Next free flag: 0x228** |
+| 0x226, 0x227 | `FLAG_PAVILION_VISITORS_OFFERED`, `FLAG_PAVILION_VISITORS_FIRST` | BATTLE PAVILION: the man has offered the visitors' challenges; the visitors' set was won before the leaders' (1 January 2027). |
+| 0x228, 0x229 | `FLAG_PAVILION_GYM_GUY_ON_PORYGON`, `FLAG_PAVILION_PORYGON_MET` | BATTLE PAVILION: the GYM GUY's one-time line about PORYGON; PORYGON has introduced itself (1 January 2027). **Next free flag: 0x22A** |
 | 0x40C3 | `VAR_PAVILION_CHALLENGE` (a variable) | 0 none, 1 to 7 on the way to that leader, 8 to 16 that visitor, 101 to 116 won, 201 to 216 lost, 90 during the scene (renumbered 1 January 2027) |
 | 0x40C4 | `VAR_PAVILION_VISITOR_WINS` (a variable) | A bit for each visitor's challenge won, JANINE bit 0 to KAREN bit 8 (1 January 2027) |
 | 0x40C5 | `VAR_PAVILION_PRIZES_OWED` (a variable) | A bit for each prize the man is keeping, BROCK bit 0 to KAREN bit 15 (1 January 2027). **Next free variable: 0x40C6** |
@@ -38,7 +39,7 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x211 | `FLAG_0x211` (was `FLAG_GYM_CHALLENGE_LEVEL_UP`, 30-31 December) | Free again, but may already be set in the owner's save: clear it before reusing it |
 | 0x210 | `FLAG_JIRACHI_TOLD_WISH_BOTTOM` (was `FLAG_0x210`) | The bottom CLEFAIRY has played its chime for the finished wish (CLIVE's, 30 December) |
 | 0x207 | `FLAG_HIDE_VERMILION_SEAPATH_CHERI_BERRY` (was `FLAG_0x207`) | VERMILION SEAPATH item ball (29 December) |
-| 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x228 to 0x22F are free too |
+| 0x200 | `FLAG_HIDE_CINNABAR_VOLCANO_FIRE_STONE` (was `FLAG_0x200`) | CINNABAR VOLCANO, first room's item ball (29 December). 0x22A to 0x22F are free too |
 | 0x201 | `FLAG_HIDE_CINNABAR_VOLCANO_CHARCOAL` (was `FLAG_0x201`) | CINNABAR VOLCANO, second room's item ball (29 December) |
 | 0x202 | `FLAG_VISITED_CINNABAR_VOLCANO` (was `FLAG_0x202`) | Town Map: set on entering (29 December) |
 | 0x203 | `FLAG_HIDE_THUNDER_CAVERN_MAGNET` (was `FLAG_0x203`) | SEASIDE CAVERN, second item ball: MAGNET (29 December) |

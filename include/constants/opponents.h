@@ -53,7 +53,8 @@
 #define TRAINER_NINJA_BOY                         48
 #define TRAINER_BATTLE_GIRL                       49
 #define TRAINER_PAINTER_DAISY_2                    50 // Five Island VS SEEKER rematch, 27 December 2026 (was the unused TRAINER_PARASOL_LADY)
-#define TRAINER_RS_SWIMMER_F                      51
+#define TRAINER_VIRTUAL_GIOVANNI                  51 // PORYGON's virtual battles, 1 January 2027 (was the unused TRAINER_RS_SWIMMER_F); the next ones from 52 on
+#define TRAINER_VIRTUAL_LAST                      TRAINER_VIRTUAL_GIOVANNI
 #define TRAINER_RS_PICNICKER                      52
 #define TRAINER_RS_TWINS                          53
 #define TRAINER_RS_SAILOR                         54

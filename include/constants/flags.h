@@ -571,8 +571,8 @@
 #define FLAG_HIDE_CELADON_ROOF_FAIRY_FEATHER        0x225 // was FLAG_0x225: Celadon Condominiums roof item ball (1 January 2027)
 #define FLAG_PAVILION_VISITORS_OFFERED              0x226 // the challenge man has offered the visitors' challenges
 #define FLAG_PAVILION_VISITORS_FIRST                0x227 // all nine visitors' challenges were won before the seven leaders' (for the trophies)
-#define FLAG_0x228               0x228
-#define FLAG_0x229               0x229
+#define FLAG_PAVILION_GYM_GUY_ON_PORYGON            0x228 // the GYM GUY has said his piece about PORYGON
+#define FLAG_PAVILION_PORYGON_MET                   0x229
 #define FLAG_0x22A               0x22A
 #define FLAG_0x22B               0x22B
 #define FLAG_0x22C               0x22C

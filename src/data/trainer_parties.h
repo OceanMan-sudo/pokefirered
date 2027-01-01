@@ -1256,7 +1256,6 @@ static const struct TrainerMonNoItemCustomMoves sParty_PainterDaisy2[] = {
         .moves = {MOVE_CRABHAMMER, MOVE_SWORDS_DANCE, MOVE_NIGHT_SLASH, MOVE_CRUNCH},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_RSSwimmerF[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSPicnicker[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSTwins[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSSailor[] = {DUMMY_TRAINER_MON};
@@ -7117,6 +7116,56 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderGiovanni[] = {
     {
         .iv = 0,
         .lvl = 52,
+        .secondAbility = TRUE, // Sheer Force
+        .species = SPECIES_NIDOKING,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_EARTHQUAKE, MOVE_POISON_JAB, MOVE_FIRE_BLAST, MOVE_THUNDER},
+    },
+};
+
+// PORYGON's virtual GIOVANNI: his gym team, all at level 50 (owner, 1 January 2027)
+static const struct TrainerMonItemCustomMoves sParty_VirtualGiovanni[] = {
+    {
+        .iv = 0,
+        .lvl = 50,
+        .secondAbility = TRUE, // Technician
+        .species = SPECIES_PERSIAN,
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_SLASH, MOVE_NIGHT_SLASH, MOVE_AERIAL_ACE, MOVE_FAKE_OUT},
+    },
+    {
+        .iv = 0,
+        .lvl = 50,
+        .secondAbility = TRUE, // Arena Trap
+        .species = SPECIES_DUGTRIO,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_EARTHQUAKE, MOVE_SLASH, MOVE_SHADOW_CLAW, MOVE_BULLDOZE},
+    },
+    {
+        .iv = 0,
+        .lvl = 50,
+        .species = SPECIES_RHYDON,
+        .heldItem = ITEM_MUSCLE_BAND,
+        .moves = {MOVE_EARTHQUAKE, MOVE_HORN_DRILL, MOVE_CURSE, MOVE_STRENGTH},
+    },
+    {
+        .iv = 0,
+        .lvl = 50,
+        .species = SPECIES_KANGASKHAN,
+        .heldItem = ITEM_SALAC_BERRY,
+        .moves = {MOVE_MEGA_PUNCH, MOVE_ICE_PUNCH, MOVE_THUNDER_PUNCH, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 0,
+        .lvl = 50,
+        .secondAbility = TRUE, // Sheer Force
+        .species = SPECIES_NIDOQUEEN,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_EARTHQUAKE, MOVE_SLUDGE_BOMB, MOVE_BLIZZARD, MOVE_SEISMIC_TOSS},
+    },
+    {
+        .iv = 0,
+        .lvl = 50,
         .secondAbility = TRUE, // Sheer Force
         .species = SPECIES_NIDOKING,
         .heldItem = ITEM_SITRUS_BERRY,

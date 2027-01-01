@@ -26,6 +26,7 @@ const PHONE_CHALLENGE = 1
 const PHONE_VISITORS = 2
 const LOCALID_ROSE_COURT_CHALLENGER = 3
 const LOCALID_ROSE_COURT_SHOPKEEPER = 4
+# 5 is PORYGON (FLAG_TEMP_5)
 # VAR_TEMP_2: the scene that plays on entering
 const SCENE_WELCOME = 1
 const SCENE_ALL_NUMBERS = 2
@@ -55,12 +56,18 @@ mapscripts CeladonPark_RoseCottage_MapScripts {
         setflag(FLAG_TEMP_2)
         setflag(FLAG_TEMP_3)
         setflag(FLAG_TEMP_4)
+        setflag(FLAG_TEMP_5)
         # The challenge man is there from the scene after all seven numbers, the shopkeeper once either set of challenges is won
         if (defeated(TRAINER_GYM_CHALLENGE_BROCK) && defeated(TRAINER_GYM_CHALLENGE_MISTY) && defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && defeated(TRAINER_GYM_CHALLENGE_ERIKA) && defeated(TRAINER_GYM_CHALLENGE_KOGA) && defeated(TRAINER_GYM_CHALLENGE_SABRINA) && defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
             clearflag(FLAG_TEMP_3)
         }
         if (flag(FLAG_PAVILION_SHOP_OPEN)) {
             clearflag(FLAG_TEMP_4)
+        }
+        # PORYGON comes on the first visit after the MASTER CUP (owner, 1 January 2027): the last win is only marked after this
+        call(RoseCourt_EventScript_WhichSetsWon)
+        if (var(VAR_TEMP_3) == TRUE && var(VAR_TEMP_4) == TRUE) {
+            clearflag(FLAG_TEMP_5)
         }
         if (var(VAR_PAVILION_CHALLENGE) > CHALLENGE_WON) {
             setvar(VAR_TEMP_2, SCENE_CHALLENGE_OVER)
@@ -549,7 +556,11 @@ movement RoseCourt_Movement_PlayerToCounter {
 script RoseCourt_EventScript_GymGuy {
     lock
     faceplayer
-    if (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA) && !defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
+    if (!flag(FLAG_TEMP_5) && !flag(FLAG_PAVILION_GYM_GUY_ON_PORYGON)) {
+        # Once, when PORYGON has moved in (owner, 1 January 2027)
+        setflag(FLAG_PAVILION_GYM_GUY_ON_PORYGON)
+        msgbox(format("Yo, CHAMPION! Okay, be honest. Is there a sign outside that says “FREE COUNTER SPACE”?\pFirst that receptionist breaks in. Then his colleague sets up a shop. And now a POKéMON?!\pIt keeps making these strange noises, and it says it's offering virtual battles… in CYBERSPACE!\pI don't even know who to complain to anymore!", 200))
+    } elif (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA) && !defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
         msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThere are powerful TRAINERS out there all over KANTO. Beat one, and you'll get their number!", 200))
     } elif (flag(FLAG_PAVILION_CHALLENGE_SCENE)) {
         call(RoseCourt_EventScript_WhichSetsWon)
@@ -582,6 +593,91 @@ script RoseCourt_EventScript_GymGuy {
 }
 
 # The phone is at (10, 1), so the player always stands at (10, 2), on its base
+# ---------- PORYGON's virtual battles (owner, 1 January 2027; docs/owner_notes/2027-01-01_pavilion_virtual_battles.md) ----------
+# The special challenges' rules, but fought from the counter: no meeting place, no prize. To add an opponent: a trainer after
+# TRAINER_VIRTUAL_GIOVANNI (move TRAINER_VIRTUAL_LAST), a line in VirtualList, a case in VirtualMenu and a script like GIOVANNI's
+
+const VIRTUAL_GIOVANNI = 0
+const VIRTUAL_EXIT = 100
+
+script RoseCourt_EventScript_Porygon {
+    lock
+    faceplayer
+    textcolor(NPC_TEXT_COLOR_MON)
+    playmoncry(SPECIES_PORYGON, CRY_MODE_NORMAL)
+    if (!flag(FLAG_PAVILION_PORYGON_MET)) {
+        setflag(FLAG_PAVILION_PORYGON_MET)
+        msgbox(format("BZZT… PORYY! HUMAN DETECTED. SCANNING…\pRESULT: CHAMPION. ALSO: 70 PERCENT WATER. CONGRATULATIONS ON BOTH.\pTHIS UNIT IS PORYGON. THIS UNIT OFFERS VIRTUAL BATTLES IN CYBERSPACE.\pOPPONENTS ARE NOT REAL. DEFEAT WILL FEEL REAL.\pTHIS IS A FEATURE.", 200))
+    } else {
+        msgbox(format("PORYY! WELCOME BACK, {PLAYER}. THIS UNIT COUNTED THE SECONDS. THERE WERE MANY.", 200))
+    }
+    waitmoncry
+    message(RoseCourt_Text_SelectOpponent)
+    waitmessage
+    call(RoseCourt_EventScript_VirtualList)
+    switch (var(VAR_RESULT)) {
+        case VIRTUAL_GIOVANNI:
+            goto(RoseCourt_EventScript_VirtualGiovanni)
+    }
+    msgbox(format("LOGGING OFF. PLEASE DO NOT UNPLUG THIS UNIT.", 200))
+    goto(RoseCourt_EventScript_SceneEnd)
+}
+
+text RoseCourt_Text_SelectOpponent { "SELECT OPPONENT." }
+
+script RoseCourt_EventScript_VirtualGiovanni {
+    msgbox(format("LOADING GIOVANNI… REMOVING CRIMES… ERROR. TOO MANY CRIMES. LOADING ANYWAY.", 200))
+    call(RoseCourt_EventScript_EnterCyberspace)
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("So, you've found me again. Even here, TEAM ROCKET's boss bows to no one!", 200))
+    closemessage
+    trainerbattle_earlyrival(TRAINER_VIRTUAL_GIOVANNI, RIVAL_BATTLE_HEAL_AFTER, RoseCourt_Text_VirtualGiovanniDefeat, RoseCourt_Text_VirtualGiovanniVictory)
+    call(RoseCourt_EventScript_LeaveCyberspace)
+    if (var(VAR_TEMP_1) == FALSE) {
+        msgbox(format("VICTORY CONFIRMED. GIOVANNI HAS BEEN PLACED IN THE RECYCLE BIN.", 200))
+    } else {
+        msgbox(format("DEFEAT CONFIRMED. HAVE YOU TRIED TURNING YOURSELF OFF AND ON AGAIN?", 200))
+    }
+    goto(RoseCourt_EventScript_SceneEnd)
+}
+
+text RoseCourt_Text_VirtualGiovanniDefeat { format("Ha! Beaten again, even in a world of numbers!", 200) }
+text RoseCourt_Text_VirtualGiovanniVictory { format("Fwahahaha! Real or not, I am still the greatest!", 200) }
+
+# For every opponent: a white flash, and a healed copy of the party at level 50
+script RoseCourt_EventScript_EnterCyberspace {
+    closemessage
+    special(QuestLog_CutRecording)
+    playse(SE_PC_LOGIN)
+    waitse
+    playse(SE_WARP_IN)
+    fadescreen(FADE_TO_WHITE)
+    fadescreen(FADE_FROM_WHITE)
+    special(PavilionChallenge_SetUpParty)
+    return
+}
+
+# The real party comes back, healed. VAR_TEMP_1: FALSE the player won
+script RoseCourt_EventScript_LeaveCyberspace {
+    copyvar(VAR_TEMP_1, VAR_RESULT)
+    special(LoadPlayerParty)
+    special(HealPlayerParty)
+    playse(SE_PC_OFF)
+    textcolor(NPC_TEXT_COLOR_MON)
+    return
+}
+
+raw `
+RoseCourt_EventScript_VirtualList::
+	dynmultipush RoseCourt_Text_VirtualGiovanni, 0
+	dynmultipush RoseCourt_Text_VirtualExit, 100
+	dynmultistack 28, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	return
+`
+
+text RoseCourt_Text_VirtualGiovanni { "GIOVANNI" }
+text RoseCourt_Text_VirtualExit { "EXIT" }
+
 script RoseCourt_EventScript_PayPhone {
     goto_if_questlog(EventScript_ReleaseEnd)
     special(QuestLog_CutRecording)
