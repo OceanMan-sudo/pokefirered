@@ -113,3 +113,11 @@
 | KAREN | Absol | 65 | Scope Lens | Super Luck | Swords Dance, Night Slash, Superpower, Rock Slide |
 | KAREN | Umbreon | 66 | Leftovers | Synchronize | Toxic, Wish, Protect, Dark Pulse |
 | KAREN | Houndoom | 67 | Life Orb | Flash Fire | Nasty Plot, Flamethrower, Dark Pulse, Sludge Bomb |
+
+## The visitors' special challenges (owner, 1 January 2027: he is drafting, nothing built)
+- **Decided:** the line-up is final at nine. Same rules as the leaders' challenges ([notes](2026-12-31_pavilion_special_challenges.md)): level 50, six against six, no Bag, no EXP., no blackout. **Each visitor gets a meeting place of their own**, like the leaders (replaces the colosseum room idea above).
+- **Asked him for, per visitor:** place with the player's and the visitor's squares; six POKeMON with item, ability, nature, EVs and moves; six texts (Phone, Before, Defeat, AfterWin, Victory, AfterLoss). BRENDAN and MAY: five shared POKeMON and three starter versions, or his choice.
+- **Asked him to decide:** the prize for each first win (Claude suggested GOLD CAP again), when these challenges open (suggested: once the challenge man has been met and that visitor is beaten in their own place), and the challenge man's new lines.
+- **Claude's place ideas, not decided:** JANINE Fuchsia Gym, CLAIR ICEFALL CAVE, BRAWLY TREASURE BEACH, STEVEN the SAPPHIRE's room in the DOTTED HOLE, BRENDAN MARINE CAVERN, MAY BERRY FOREST, BUGSY PATTERN BUSH, PHOEBE LOST CAVE, KAREN MT. MOON SQUARE. Taken by the leaders: Pewter, BOND BRIDGE, Power Plant, CELADON PARK, Viridian Forest, POKeMON TOWER 5F, CINNABAR VOLCANO's crater. Not checked yet: what else stands or triggers at each place.
+- **Room in the save (checked):** nine win marks fit in one variable (`0x40C4`), flags 0x226 to 0x22F are free for trophies, 41 unused trainer numbers (13 needed, with three versions each of BRENDAN and MAY).
+- Phone: CHALLENGE would first ask LEADERS or VISITORS.
