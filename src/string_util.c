@@ -28,6 +28,8 @@ extern u8 gExpandedPlaceholder_Kun[];
 extern u8 gExpandedPlaceholder_Chan[];
 extern u8 gExpandedPlaceholder_He[];
 extern u8 gExpandedPlaceholder_She[];
+extern u8 gExpandedPlaceholder_Dude[];
+extern u8 gExpandedPlaceholder_Champ[];
 extern u8 gExpandedPlaceholder_Sapphire[];
 extern u8 gExpandedPlaceholder_Ruby[];
 extern u8 gExpandedPlaceholder_Aqua[];
@@ -397,6 +399,14 @@ static u8 *ExpandPlaceholder_HeShe(void)
         return gExpandedPlaceholder_She;
 }
 
+static u8 *ExpandPlaceholder_Dude(void)
+{
+    if (gSaveBlock2Ptr->playerGender == MALE)
+        return gExpandedPlaceholder_Dude;
+    else
+        return gExpandedPlaceholder_Champ;
+}
+
 static u8 *ExpandPlaceholder_RivalName(void)
 {
     if (gSaveBlock1Ptr->rivalName[0] == EOS)
@@ -496,6 +506,7 @@ u8 *GetExpandedPlaceholder(u32 id)
         [PLACEHOLDER_ID_GROUDON]      = ExpandPlaceholder_Groudon,
         [PLACEHOLDER_ID_KYOGRE]       = ExpandPlaceholder_Kyogre,
         [PLACEHOLDER_ID_HE_SHE]       = ExpandPlaceholder_HeShe,
+        [PLACEHOLDER_ID_DUDE]         = ExpandPlaceholder_Dude,
     };
 
     if (id >= NELEMS(funcs))

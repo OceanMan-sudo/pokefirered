@@ -345,6 +345,7 @@ GOOD_LEADER    = FD 0B @ "ARCHIE"  / "MAXIE"
 EVIL_LEGENDARY = FD 0C @ "GROUDON" / "KYOGRE"
 GOOD_LEGENDARY = FD 0D @ "KYOGRE"  / "GROUDON"
 HE_SHE         = FD 0E @ "he"      / "she" (the player)
+DUDE           = FD 0F @ "dude"    / "champ" (the player; BRAWLY)
 
 @ battle macros
 

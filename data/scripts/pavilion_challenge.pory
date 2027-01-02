@@ -384,11 +384,11 @@ script PavilionChallenge_EventScript_Brawly {
 }
 
 text PavilionChallenge_Text_BrawlyPhone { format("Hey, {PLAYER}! You bet I'm in!\pMeet me out on ROUTE 20!", 200) }
-text PavilionChallenge_Text_BrawlyBefore { format("See that little break in the waves?\pWhen I first started surfing, I'd paddle right out there for a breather.\pThen I learned what comes next. Hang on, dude!", 200) }
+text PavilionChallenge_Text_BrawlyBefore { format("See that little break in the waves?\pWhen I first started surfing, I'd paddle right out there for a breather.\pThen I learned what comes next. Hang on, {DUDE}!", 200) }
 text PavilionChallenge_Text_BrawlyDefeat { format("Whoa! Right over my head!", 200) }
 text PavilionChallenge_Text_BrawlyAfterWin { format("Heh! I was waiting for the big one.\pYou caught me with a little one first!", 200) }
 text PavilionChallenge_Text_BrawlyVictory { format("Now THAT'S a wave!", 200) }
-text PavilionChallenge_Text_BrawlyAfterLoss { format("You know what I do when a wave knocks me down?\pI get right back up!\pYou've gotta do the same, dude!", 200) }
+text PavilionChallenge_Text_BrawlyAfterLoss { format("You know what I do when a wave knocks me down?\pI get right back up!\pYou've gotta do the same, {DUDE}!", 200) }
 
 # ---------- STEVEN ----------
 

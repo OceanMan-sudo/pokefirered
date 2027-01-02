@@ -224,7 +224,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| Cerulean Cave | Wild tables (Lv 50–62), surfing, rods and two items in the game 1 January 2027, to test ([notes](docs/owner_notes/2027-01-01_last_legends.md)) | ☐ | ☐ | — |
+| Cerulean Cave | Wild tables (Lv 50–62), surfing, rods and two items in the game and tested 1 January 2027 ([notes](docs/owner_notes/2027-01-01_last_legends.md)) | ☐ | ☐ | — |
 | Four Island | Rocket Lv 55 and all wild tables in 27 December, to test; the old Body Slam tutor teaches Iron Head for a WALREIN (27 December); Day Care replaced by BIRCH's lab 27 December | ☐ | ☐ | ☐ |
 | Five Island | Quests tested; trainers (50-56), wild tables (45-51) and items built and tested 27 December; ROCKET WAREHOUSE teams (57-61), police, music and REGISTEEL built 28 December, his fixes in, tested 28 December | ☐ | ☐ | ☐ |
 | Six Island | Grass tables (46–51), 12 trainers (17 cut, Lv 51–54), REGIROCK, the HERACROSS prizes, ALTERING CAVE and water tables built 27 December, tested 28 December, the rival's new lines and the BERRY HOUSE (28 December) ([notes](docs/owner_notes/2026-12-27_six_island.md)) | ✅ | ✅ | ✅ |
@@ -306,7 +306,6 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 Only untested items are listed; tested ones have been moved out (they are in [CHANGELOG.md](CHANGELOG.md) and the git history).
 
 ### Recent
-- [ ] LUGIA and HO-OH (Lv 75) and MEWTWO (Lv 80) as boss battles (1 January 2027), with their new song (23 December); RAYQUAZA at Lv 75: debug menu, LEGENDARY. [Notes](docs/owner_notes/2027-01-01_last_legends.md)
 - [ ] Team swaps (22 December): Silph Co. 2F JERRY (KABUTOPS), Rock Tunnel 1F LENNY (OMANYTE, KABUTO, new defeat line). Needs a save where they aren't beaten yet.
 - [ ] Cinnabar follow-ups elsewhere (22 December): Cerulean's Battle House sign reads itself when you walk up into it; the VERMILION lab worker (3, 5) has his new line.
 - [ ] TM17 PROTECT on Route 2 (17, 4), behind DIGLETT's CAVE: pick it up, leave and come back, it stays gone. On a save that hasn't collected them: HARD STONE in Rock Tunnel B1F (9, 2), PARALYZE HEAL in the Power Plant (40, 22) (was the MAGNET, now in SEASIDE CAVERN).

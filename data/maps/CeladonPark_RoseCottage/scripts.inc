@@ -3436,8 +3436,7 @@ RoseCourt_EventScript_GymGuy_Text_0:
 	.string "It keeps making these strange\n"
 	.string "noises, and it says it's offering\l"
 	.string "virtual battles… in CYBERSPACE!\p"
-	.string "I don't even know who to complain\n"
-	.string "to anymore!$"
+	.string "What the heck is CYBERSPACE!?$"
 
 RoseCourt_EventScript_GymGuy_Text_1:
 # 564 "data/maps/CeladonPark_RoseCottage/scripts.pory"
@@ -3538,9 +3537,8 @@ RoseCourt_EventScript_Porygon_Text_1:
 	.string "RESULT: CHAMPION. ALSO: 70\n"
 	.string "PERCENT WATER. CONGRATULATIONS\l"
 	.string "ON BOTH.\p"
-	.string "THIS UNIT IS PORYGON. THIS UNIT\n"
-	.string "OFFERS VIRTUAL BATTLES IN\l"
-	.string "CYBERSPACE.\p"
+	.string "I AM PORYGON. PORYGON OFFERS\n"
+	.string "VIRTUAL BATTLES IN CYBERSPACE!\p"
 	.string "OPPONENTS ARE NOT REAL. DEFEAT\n"
 	.string "WILL FEEL REAL.\p"
 	.string "THIS IS A FEATURE.$"
@@ -3548,13 +3546,13 @@ RoseCourt_EventScript_Porygon_Text_1:
 RoseCourt_EventScript_Porygon_Text_2:
 # 616 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "PORYY! WELCOME BACK, {PLAYER}.\n"
-	.string "THIS UNIT COUNTED THE SECONDS.\l"
+	.string "PORYGON COUNTED THE SECONDS!\l"
 	.string "THERE WERE MANY.$"
 
 RoseCourt_EventScript_Porygon_Text_3:
 # 626 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "LOGGING OFF. PLEASE DO NOT UNPLUG\n"
-	.string "THIS UNIT.$"
+	.string "PORYGON!$"
 
 RoseCourt_EventScript_VirtualGiovanni_Text_0:
 # 633 "data/maps/CeladonPark_RoseCottage/scripts.pory"
@@ -3808,7 +3806,7 @@ RoseCourt_EventScript_Clair_Text_2:
 RoseCourt_EventScript_Brawly_Text_0:
 # 1365 "data/maps/CeladonPark_RoseCottage/scripts.pory"
 	.string "Hey, {PLAYER}! A battle?\p"
-	.string "Hang loose, dude! I'm on my way!$"
+	.string "Hang loose, {DUDE}! I'm on my way!$"
 
 RoseCourt_EventScript_Brawly_Text_1:
 # 1369 "data/maps/CeladonPark_RoseCottage/scripts.pory"

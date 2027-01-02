@@ -279,5 +279,6 @@
 #define PLACEHOLDER_ID_GROUDON       0xC
 #define PLACEHOLDER_ID_KYOGRE        0xD
 #define PLACEHOLDER_ID_HE_SHE        0xE // {HE_SHE} in field text: "he" or "she" for the player
+#define PLACEHOLDER_ID_DUDE          0xF // {DUDE} in field text: BRAWLY's "dude" for a boy, "champ" for a girl
 
 #endif // GUARD_CHARACTERS_H

@@ -1316,7 +1316,7 @@ PavilionChallenge_Text_BrawlyBefore::
 	.string "paddle right out there for a\l"
 	.string "breather.\p"
 	.string "Then I learned what comes next.\n"
-	.string "Hang on, dude!$"
+	.string "Hang on, {DUDE}!$"
 
 PavilionChallenge_Text_BrawlyDefeat::
 # 388 "data/scripts/pavilion_challenge.pory"
@@ -1338,7 +1338,7 @@ PavilionChallenge_Text_BrawlyAfterLoss::
 	.string "You know what I do when a wave\n"
 	.string "knocks me down?\p"
 	.string "I get right back up!\p"
-	.string "You've gotta do the same, dude!$"
+	.string "You've gotta do the same, {DUDE}!$"
 
 PavilionChallenge_Text_StevenPhone::
 # 411 "data/scripts/pavilion_challenge.pory"

@@ -559,7 +559,7 @@ script RoseCourt_EventScript_GymGuy {
     if (!flag(FLAG_TEMP_5) && !flag(FLAG_PAVILION_GYM_GUY_ON_PORYGON)) {
         # Once, when PORYGON has moved in (owner, 1 January 2027)
         setflag(FLAG_PAVILION_GYM_GUY_ON_PORYGON)
-        msgbox(format("Yo, CHAMPION! Okay, be honest. Is there a sign outside that says “FREE COUNTER SPACE”?\pFirst that receptionist breaks in. Then his colleague sets up a shop. And now a POKéMON?!\pIt keeps making these strange noises, and it says it's offering virtual battles… in CYBERSPACE!\pI don't even know who to complain to anymore!", 200))
+        msgbox(format("Yo, CHAMPION! Okay, be honest. Is there a sign outside that says “FREE COUNTER SPACE”?\pFirst that receptionist breaks in. Then his colleague sets up a shop. And now a POKéMON?!\pIt keeps making these strange noises, and it says it's offering virtual battles… in CYBERSPACE!\pWhat the heck is CYBERSPACE!?", 200))
     } elif (!defeated(TRAINER_GYM_CHALLENGE_BROCK) && !defeated(TRAINER_GYM_CHALLENGE_MISTY) && !defeated(TRAINER_GYM_CHALLENGE_LT_SURGE) && !defeated(TRAINER_GYM_CHALLENGE_ERIKA) && !defeated(TRAINER_GYM_CHALLENGE_KOGA) && !defeated(TRAINER_GYM_CHALLENGE_SABRINA) && !defeated(TRAINER_GYM_CHALLENGE_BLAINE)) {
         msgbox(format("Yo, CHAMPION! No numbers to call yet?\pThere are powerful TRAINERS out there all over KANTO. Beat one, and you'll get their number!", 200))
     } elif (flag(FLAG_PAVILION_CHALLENGE_SCENE)) {
@@ -611,9 +611,9 @@ script RoseCourt_EventScript_Porygon {
         textcolor(NPC_TEXT_COLOR_NEUTRAL)
         msgbox(format("PORYGON is hooked up to a small computer.\pWords begin to appear on its screen…", 200))
         textcolor(NPC_TEXT_COLOR_MON)
-        msgbox(format("BZZT… PORYY! HUMAN DETECTED. SCANNING…\pRESULT: CHAMPION. ALSO: 70 PERCENT WATER. CONGRATULATIONS ON BOTH.\pTHIS UNIT IS PORYGON. THIS UNIT OFFERS VIRTUAL BATTLES IN CYBERSPACE.\pOPPONENTS ARE NOT REAL. DEFEAT WILL FEEL REAL.\pTHIS IS A FEATURE.", 200))
+        msgbox(format("BZZT… PORYY! HUMAN DETECTED. SCANNING…\pRESULT: CHAMPION. ALSO: 70 PERCENT WATER. CONGRATULATIONS ON BOTH.\pI AM PORYGON. PORYGON OFFERS VIRTUAL BATTLES IN CYBERSPACE!\pOPPONENTS ARE NOT REAL. DEFEAT WILL FEEL REAL.\pTHIS IS A FEATURE.", 200))
     } else {
-        msgbox(format("PORYY! WELCOME BACK, {PLAYER}. THIS UNIT COUNTED THE SECONDS. THERE WERE MANY.", 200))
+        msgbox(format("PORYY! WELCOME BACK, {PLAYER}. PORYGON COUNTED THE SECONDS! THERE WERE MANY.", 200))
     }
     waitmoncry
     message(RoseCourt_Text_SelectOpponent)
@@ -623,7 +623,7 @@ script RoseCourt_EventScript_Porygon {
         case VIRTUAL_GIOVANNI:
             goto(RoseCourt_EventScript_VirtualGiovanni)
     }
-    msgbox(format("LOGGING OFF. PLEASE DO NOT UNPLUG THIS UNIT.", 200))
+    msgbox(format("LOGGING OFF. PLEASE DO NOT UNPLUG PORYGON!", 200))
     goto(RoseCourt_EventScript_SceneEnd)
 }
 
@@ -1362,7 +1362,7 @@ text RoseCourt_Text_ClairDefeat {
 
 script RoseCourt_EventScript_Brawly {
     textcolor(NPC_TEXT_COLOR_MALE)
-    msgbox(format("Hey, {PLAYER}! A battle?\pHang loose, dude! I'm on my way!", 200))
+    msgbox(format("Hey, {PLAYER}! A battle?\pHang loose, {DUDE}! I'm on my way!", 200))
     setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BRAWLY)
     call(RoseCourt_EventScript_LeaderArrives)
     textcolor(NPC_TEXT_COLOR_MALE)
