@@ -23,3 +23,4 @@
 - **Still to put in with step 2:** the lines for later talks, YES, NO, after a run and a new high score (in the draft), and the score on the chalkboard. The line about the calm sea is a stand-in: take it out then.
 - Claude's addition: PUKA's tiny board and its text.
 - Checked in an emulator: all talks, every sign, the door both ways.
+- **Wall rearranged (owner, 1 January):** window in the exact middle (own copy moved 4 pixels, metatiles 0x343-0x348, `dev_scripts/beach_house/window.py`, run once), on each side a photo and a note: old photo and tip 1 on the left, tip 2 and the new photo on the right; chalkboard in the right corner; the bookshelf is gone. Signs moved with them, checked in an emulator.
