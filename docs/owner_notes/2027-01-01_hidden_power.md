@@ -32,3 +32,5 @@ Warm, confident, hands-on researcher: came on her GYARADOS, runs tests, three as
 - The back wall looked off: the wall pieces are FireRed's usual ones, but the boxes had hidden a long bare stretch. Left bookshelf taken out (owner); a plant in the corner and a curtained window put in (Claude's choice, primary tiles that other houses use).
 - The picture is a photo of IVY and her assistants at the lab, with BROCK at the back in an apron. The bookshelf holds a guide to the ORANGE ISLANDS (PINKAN, SUNBURST and PUMMELO ISLAND, the boy and his PIKACHU).
 - Checked in an emulator: both texts from every square, EEVEE without the move, CATERPIE (can't learn it).
+- Played by Claude at the owner's request: EEVEE without the move set to FIRE, then taught TM10 from the TM CASE: FIRE on the summary screen, FIRE and power 70 in battle. Nothing left to test here but the look of the room.
+- The owner asked about the darker strip down the left side: it is FireRed's own (the same squares in LAYOUT_HOUSE3 and every house of this design). Offered to take it out of this house (floor 0x109, plants 0x155/0x15D); waiting for his answer.
