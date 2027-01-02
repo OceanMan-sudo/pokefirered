@@ -127,6 +127,18 @@ struct WindowTiles
 // sWindowTiles: entry 0 is the shared outdoor tileset, then one entry for each town tileset that needs one
 #include "data/day_night_windows.h"
 
+// Rooms: at night the glass of their windows goes dark, and that is all. Their lamps are on, so nothing is tinted.
+struct RoomWindows
+{
+    const struct Tileset *tileset;
+    const u16 *ids;
+    const u32 (*night)[8];
+    const u32 (*day)[8];
+    u32 numIds;
+};
+
+#include "data/day_night_rooms.h"
+
 // SERENE WOODS and CRYSTALMERE as they were when OAK was a boy (CELEBI event, 29 December 2026)
 static const u16 sPastMaps[] =
 {
@@ -148,6 +160,8 @@ static EWRAM_DATA u8 sFrame = 0;
 static EWRAM_DATA u8 sLightLevel = 0;
 static EWRAM_DATA bool8 sLightsOn = FALSE;     // the lit window tiles are in use
 static EWRAM_DATA bool8 sCopyWindows = FALSE;  // send the window tiles at the next screen refresh
+static EWRAM_DATA bool8 sRoomIsDark = FALSE;   // the night tiles of a room's windows are in use
+static EWRAM_DATA bool8 sCopyRoomWindows = FALSE;
 static EWRAM_DATA u8 sFrom[3] = {0};
 static EWRAM_DATA u8 sTint[3] = {0};
 
@@ -225,6 +239,24 @@ static const struct WindowTiles *GetTownWindowTiles(void)
             return &sWindowTiles[i];
     }
     return NULL;
+}
+
+static bool32 HasRoomWindows(const struct RoomWindows *windows)
+{
+    return gMapHeader.mapLayout->primaryTileset == windows->tileset || gMapHeader.mapLayout->secondaryTileset == windows->tileset;
+}
+
+// Is it night behind the windows of this room? (Upstairs in the gatehouses UpdateGatehouseColors does it instead)
+static bool32 IsNightOutsideRoom(void)
+{
+    u32 time;
+
+    if (gSaveBlock2Ptr->optionsDayNightOff || IsGatehouseUpstairs() || IsDayNightMap())
+        return FALSE;
+    if (gGlobalFieldTintMode != QL_TINT_NONE && !DayNight_IsRecapEnding())
+        return FALSE;
+    time = GetTimeOfDay();
+    return time == TIME_NIGHT || time == TIME_FIRST_LIGHT;
 }
 
 static u32 TintColor(u32 color)
@@ -382,6 +414,18 @@ void DayNight_Update(bool32 canChange)
         wantLights = (time == TIME_NIGHT || time == TIME_FIRST_LIGHT)
                   && (gGlobalFieldTintMode == QL_TINT_NONE || DayNight_IsRecapEnding())
                   && (HasWindowTiles() || IsGatehouseUpstairs());
+
+        // Rooms. Loading a map or screen has just brought the day tiles back
+        if (gDayNightJustLoaded)
+        {
+            sRoomIsDark = IsNightOutsideRoom();
+            sCopyRoomWindows = sRoomIsDark;
+        }
+        else if (sRoomIsDark != IsNightOutsideRoom())
+        {
+            sRoomIsDark ^= TRUE;
+            sCopyRoomWindows = TRUE;
+        }
 
         if (gDayNightJustLoaded)
         {
@@ -639,11 +683,32 @@ void DayNight_KeepTilesLit(void)
     }
 }
 
+static void TransferRoomWindowTiles(void)
+{
+    u32 i, j;
+
+    if (!sCopyRoomWindows)
+        return;
+
+    sCopyRoomWindows = FALSE;
+    for (i = 0; i < ARRAY_COUNT(sRoomWindows); i++)
+    {
+        const struct RoomWindows *windows = &sRoomWindows[i];
+        const u32 (*tiles)[8] = sRoomIsDark ? windows->night : windows->day;
+
+        if (!HasRoomWindows(windows))
+            continue;
+        for (j = 0; j < windows->numIds; j++)
+            CpuFastCopy(tiles[j], (void *)(BG_VRAM + TILE_OFFSET_4BPP(windows->ids[j])), TILE_SIZE_4BPP);
+    }
+}
+
 // Runs at the screen refresh, together with the colours, so tiles and colours change in the same frame
 void DayNight_TransferWindowTiles(void)
 {
     const struct WindowTiles *town;
 
+    TransferRoomWindowTiles();
     if (!sCopyWindows)
         return;
 
