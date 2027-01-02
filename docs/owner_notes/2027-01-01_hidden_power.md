@@ -6,7 +6,7 @@
 - PROF. IVY on Seven Island changes one POKeMON's HIDDEN POWER to a chosen type for any UNOWN. She takes the UNOWN only when a swap really happens.
 - Maximum power (70) only for POKeMON she has changed; every other HIDDEN POWER stays as its IVs decide.
 - FAIRY is allowed, through her only.
-- She sits where the OLD WOMAN sat in the e-Reader house; the boxes and the back door are plain wall. Dreamy, as in the anime, and interested in the UNOWN.
+- She sits where the OLD WOMAN sat in the e-Reader house; the boxes and the back door are plain wall. Interested in the UNOWN, and true to the anime (see below).
 
 ## How it works
 - House: `data/maps/SevenIsland_House_Room1/scripts.pory`. Order: POKeMON, type, UNOWN, last YES/NO. Saying no at any point costs nothing.
@@ -25,5 +25,5 @@ Swap to FAIRY and FIGHTING, UNOWN before the POKeMON in the party, held item ret
 ## Same day
 The MAGIKARP salesman (Route 4 POKeMON CENTER) has the owner's sprite.
 
-## Open: her character (owner asked 1 January 2027 whether she is true to the anime)
-Lab, research and BROCK are accurate (BROCK cleaned and cooked there, "Poké Ball Peril"). The absent-minded daydreaming is Claude's reading of "dreamy", not something the sources show: there she is a capable, hands-on researcher who swims with a GYARADOS. Offered him a rewrite along those lines; change nothing until he chooses.
+## Her character (owner, 1 January 2027: "a more faithful anime version")
+Warm, confident, hands-on researcher: came on her GYARADOS, runs tests, three assistants who can't keep house, BROCK who cleaned and cooked ("Poké Ball Peril") and left without a reason. The first, daydreaming version is gone. The UNOWN interest is the owner's idea, not the anime's. New lines are Claude's, built and played in an emulator, waiting for the owner's edits.

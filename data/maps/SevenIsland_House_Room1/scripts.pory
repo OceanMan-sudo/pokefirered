@@ -9,25 +9,25 @@ script SevenIsland_House_Room1_EventScript_ProfIvy {
     lock
     faceplayer
     if (var(IVY_STATE) == 0) {
-        msgbox(format("… … …\pOh! Forgive me… I was daydreaming again.\pI'm PROF. IVY. My lab is far from here, on VALENCIA ISLAND.\pI study how POKéMON differ from one place to the next. The same species, under a different sky… Isn't it wonderful?\pBut lately, my thoughts keep drifting to the UNOWN. They live in the TANOBY RUINS on this island.\pSo many shapes, like letters in a message… And every one of them knows only a single move.\pHIDDEN POWER… I believe that's what the message is about.\pIf I had an UNOWN to study, I could change the HIDDEN POWER of one of your POKéMON.", 200))
+        msgbox(format("Oh, a visitor! Hello there.\pI'm PROF. IVY, from VALENCIA ISLAND. I study how POKéMON of the same species differ from region to region.\pI rode here on my GYARADOS to see the UNOWN of the TANOBY RUINS for myself!\pThey come in so many shapes, yet every one of them knows the same single move: HIDDEN POWER.\pI've been running tests, and the results are remarkable. By studying an UNOWN, I can change the HIDDEN POWER of another POKéMON!", 200))
         setvar(IVY_STATE, 1)
     } else {
-        msgbox(format("Hm? Oh, {PLAYER}… I was miles away, dreaming of the UNOWN.", 200))
+        msgbox(format("Welcome back, {PLAYER}! You're just in time. I was about to start another test.", 200))
     }
     specialvar(VAR_RESULT, Ivy_CountUnown)
     if (var(VAR_RESULT) == 0) {
         if (flag(FLAG_SYS_UNLOCKED_TANOBY_RUINS)) {
-            msgbox(format("You don't have an UNOWN with you… The chambers of the TANOBY RUINS are full of them.\pAny one will do. They're all lovely.", 200))
+            msgbox(format("I'll need an UNOWN for my research, but you don't have one with you.\pTry the chambers of the TANOBY RUINS. Any shape will do!", 200))
         } else {
-            msgbox(format("You don't have an UNOWN with you… And the TANOBY RUINS are so very quiet.\pThey say there's a key to the ruins in SEVAULT CANYON. Something heavy has to be moved there…\pPerhaps then the UNOWN will wake.", 200))
+            msgbox(format("I'll need an UNOWN for my research, but I haven't seen a single one in the TANOBY RUINS yet.\pI believe the key is in SEVAULT CANYON. There are boulders there that look like they're meant to be moved.\pWould you look into it for me?", 200))
         }
         goto(SevenIsland_House_Room1_EventScript_End)
     }
-    msgbox(format("Oh… You have an UNOWN with you!\pMay I keep it? In return, I'll give the HIDDEN POWER of one of your POKéMON the type you wish for, at its greatest power.", 200), MSGBOX_YESNO)
+    msgbox(format("And I see you have an UNOWN with you!\pIf you let me keep it for my research, I'll change the HIDDEN POWER of one of your POKéMON.\pYou pick the type, and I'll bring out its full power. What do you say?", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         goto(SevenIsland_House_Room1_EventScript_Declined)
     }
-    msgbox(format("Wonderful… Whose HIDDEN POWER shall I change?", 200))
+    msgbox(format("Excellent! Which POKéMON shall we work with?", 200))
     goto(SevenIsland_House_Room1_EventScript_ChooseMon)
 }
 
@@ -42,13 +42,13 @@ script SevenIsland_House_Room1_EventScript_ChooseMon {
     specialvar(VAR_RESULT, Ivy_CheckMon)
     switch (var(VAR_RESULT)) {
         case 0:
-            msgbox(format("An EGG… I wonder what it's dreaming about. Let's not wake it. Who else?", 200))
+            msgbox(format("That's an EGG! Let's give it time to hatch first. Which other POKéMON?", 200))
             goto(SevenIsland_House_Room1_EventScript_ChooseMon)
         case 1:
-            msgbox(format("{STR_VAR_1} doesn't know HIDDEN POWER. There's nothing for me to change. Who else?", 200))
+            msgbox(format("{STR_VAR_1} doesn't know HIDDEN POWER, so there's nothing for me to change. Which other POKéMON?", 200))
             goto(SevenIsland_House_Room1_EventScript_ChooseMon)
         case 2:
-            msgbox(format("But {STR_VAR_1} is the only UNOWN you have with you… I'd need another one to study. Who else?", 200))
+            msgbox(format("That's the only UNOWN you have with you, and I'd need a second one to study. Which other POKéMON?", 200))
             goto(SevenIsland_House_Room1_EventScript_ChooseMon)
     }
     message(SevenIsland_House_Room1_Text_WhichType)
@@ -63,11 +63,11 @@ script SevenIsland_House_Room1_EventScript_ChooseMon {
     copyvar(VAR_0x8006, VAR_TEMP_2)
     specialvar(VAR_RESULT, Ivy_BufferChosenType)
     if (var(VAR_RESULT) == TRUE) {
-        msgbox(format("But that's what it is already, and at its greatest power… You were daydreaming too, weren't you?", 200))
+        msgbox(format("According to my notes, it's that type already, and at full power. There's nothing left for me to improve!", 200))
         release
         end
     }
-    msgbox(format("{STR_VAR_2}… What a lovely choice.\pNow, which UNOWN may I keep?", 200))
+    msgbox(format("{STR_VAR_2}? Good choice!\pNow, which UNOWN can I keep for my research?", 200))
     goto(SevenIsland_House_Room1_EventScript_ChooseUnown)
 }
 
@@ -82,59 +82,59 @@ script SevenIsland_House_Room1_EventScript_ChooseUnown {
     specialvar(VAR_RESULT, Ivy_CheckUnown)
     switch (var(VAR_RESULT)) {
         case 0:
-            msgbox(format("It's charming, but it isn't an UNOWN… Which UNOWN may I keep?", 200))
+            msgbox(format("That's a fine POKéMON, but it isn't an UNOWN. Which UNOWN can I keep?", 200))
             goto(SevenIsland_House_Room1_EventScript_ChooseUnown)
         case 1:
-            msgbox(format("But that's the one whose HIDDEN POWER I'm changing… Which other UNOWN may I keep?", 200))
+            msgbox(format("That's the one we're changing! Which other UNOWN can I keep?", 200))
             goto(SevenIsland_House_Room1_EventScript_ChooseUnown)
         case 2:
-            msgbox(format("It's holding MAIL… I couldn't take someone's letter. Please take it back first.", 200))
+            msgbox(format("This UNOWN is holding MAIL. Please take it back first. I wouldn't want your letter to get lost in my lab!", 200))
             release
             end
         case 3:
-            msgbox(format("If I kept this UNOWN, you'd have no POKéMON left that can battle. I may be a dreamer, but I can't allow that…", 200))
+            msgbox(format("I can't accept that. Without this UNOWN, you'd have no POKéMON left that can battle.", 200))
             release
             end
         case 5:
-            msgbox(format("Oh, my… Look at that color! This UNOWN is shiny. Are you quite sure I may keep it?", 200), MSGBOX_YESNO)
+            msgbox(format("Wait, look at its color! This UNOWN is shiny. That's extremely rare. Are you sure I can keep it?", 200), MSGBOX_YESNO)
             if (var(VAR_RESULT) == NO) {
                 goto(SevenIsland_House_Room1_EventScript_Declined)
             }
     }
     specialvar(VAR_RESULT, Ivy_CheckMon)
     specialvar(VAR_RESULT, Ivy_BufferChosenType)
-    msgbox(format("I keep the UNOWN, and {STR_VAR_1}'s HIDDEN POWER becomes {STR_VAR_2}. Is that all right?", 200), MSGBOX_YESNO)
+    msgbox(format("So, I keep the UNOWN, and {STR_VAR_1}'s HIDDEN POWER becomes {STR_VAR_2}. Shall we begin?", 200), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         goto(SevenIsland_House_Room1_EventScript_Declined)
     }
     specialvar(VAR_RESULT, Ivy_Swap)
     if (var(VAR_RESULT) == 0) {
-        msgbox(format("Your UNOWN is holding an item, but your BAG has no room for it. Please make some space first.", 200))
+        msgbox(format("Your UNOWN is holding an item, but there's no room for it in your BAG. Please make some space first.", 200))
         release
         end
     }
     copyvar(VAR_TEMP_3, VAR_RESULT)
-    msgbox(format("Come here, little one… Show me what you're hiding.", 200))
+    msgbox(format("All right, UNOWN. Let's see what you can do!", 200))
     closemessage
     playmoncry(SPECIES_UNOWN, CRY_MODE_NORMAL)
     waitmoncry
     playse(SE_EXP_MAX)
     waitse
-    msgbox(format("There… {STR_VAR_1}'s HIDDEN POWER is {STR_VAR_2} now, and as strong as it can ever be.", 200))
+    msgbox(format("It worked! {STR_VAR_1}'s HIDDEN POWER is {STR_VAR_2} now, and at full power.", 200))
     if (var(VAR_TEMP_3) == 2) {
-        msgbox(format("Oh, and your UNOWN was holding this {STR_VAR_3}. I've put it in your BAG.", 200))
+        msgbox(format("Your UNOWN was holding an item, too: {STR_VAR_3}. I've put it in your BAG.", 200))
     }
     if (var(IVY_STATE) == 1) {
         setvar(IVY_STATE, 2)
-        msgbox(format("You know, you remind me of a young man who once helped out at my lab. BROCK, his name was.\pSuch a good cook… I do wonder why he left in such a hurry.", 200))
+        msgbox(format("Three assistants work at my lab, and not one of us can cook or clean. The place is a disaster!\pA young man named BROCK once stayed to help us. He had the whole lab spotless in no time, and his cooking was wonderful!\pThen one day, he was gone. I still don't know why…", 200))
     } else {
-        msgbox(format("Thank you, {PLAYER}. I'll take good care of this UNOWN.", 200))
+        msgbox(format("Thank you, {PLAYER}! This UNOWN will be a great help, and I'll take good care of it.", 200))
     }
     goto(SevenIsland_House_Room1_EventScript_End)
 }
 
 script SevenIsland_House_Room1_EventScript_Declined {
-    msgbox(format("That's all right… I'll be here, dreaming. Come back if you change your mind.", 200))
+    msgbox(format("That's all right. If you change your mind, you know where to find me!", 200))
     goto(SevenIsland_House_Room1_EventScript_End)
 }
 
