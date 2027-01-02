@@ -99,7 +99,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 
 - [x] **Every item sold only at the Celadon Game Corner or Dept. Store should also be found somewhere in the overworld** (owner, 1 January 2027): done 1 January 2027 ([notes](docs/owner_notes/2027-01-01_celadon_only_items.md)). The FAIRY FEATHER is done (Celadon Condominiums roof). Don't replace items that don't need it, and no PP MAXES.
 
-- [x] **HIDDEN POWER setter**: PROF. IVY on Seven Island, built 1 January 2027, waiting for the owner's test ([notes](docs/owner_notes/2027-01-01_hidden_power.md)).
+- [x] **HIDDEN POWER setter**: PROF. IVY on Seven Island, finished and tested 1 January 2027 ([notes](docs/owner_notes/2027-01-01_hidden_power.md)).
 - **EVs for trainers** (owner, 31 December, maybe later): no trainer's POKeMON has any, as in the original game; the special challenges at the BATTLE PAVILION were the first to get them (`.evs`, 31 December); only teams with both items and moves can have them.
 - [ ] **House selling the type damage reduction berries** on the post-game Sevii Islands (owner, 26 December; the berries are built): island, look, lines and prices to be planned; trainers holding them to be discussed later ([notes](docs/owner_notes/2026-12-26_resist_berries.md))
 - **Two Island's Joyful GAME CORNER:** both minigames are one-player (built 26 December, to test); lending a POKéMON and one-time prizes not decided ([notes](docs/owner_notes/2026-12-26_joyful_game_corner.md))
