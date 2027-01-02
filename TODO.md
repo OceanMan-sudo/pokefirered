@@ -97,6 +97,7 @@ Added by the owner as reminders; each needs its plan agreed before building.
 
 ### To discuss later
 
+- **Day and night seen from indoors** (owner, 1 January 2027: "We'll have to revisit that soon"): rooms are never tinted, so their windows show bright daylight at night. The upstairs gatehouses already follow the time of day (25 December). Windows come from a few shared pieces of the `building` tileset (0x118/0x160/0x120/0x168 on the blue-gray wall, 0x021/0x022/0x029/0x02A, 0x161/0x169, and the surf shack's own 0x343-0x348), used in roughly 50 rooms, so changing only the glass (night, sunrise and sunset) would cover most of them at once. Claude's suggestion: glass only, rooms stay lit as if the lamps are on. To settle: that, or dimmed rooms too.
 - [x] **Every item sold only at the Celadon Game Corner or Dept. Store should also be found somewhere in the overworld** (owner, 1 January 2027): done 1 January 2027 ([notes](docs/owner_notes/2027-01-01_celadon_only_items.md)). The FAIRY FEATHER is done (Celadon Condominiums roof). Don't replace items that don't need it, and no PP MAXES.
 
 - [x] **HIDDEN POWER setter**: PROF. IVY on Seven Island, finished and tested 1 January 2027 ([notes](docs/owner_notes/2027-01-01_hidden_power.md)).
