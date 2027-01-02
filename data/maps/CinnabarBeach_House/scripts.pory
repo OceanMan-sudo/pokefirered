@@ -48,16 +48,49 @@ script CinnabarBeach_House_EventScript_OfferRide {
     msgbox(format("Cowabunga! Lean with LEFT and RIGHT, and land flat on the wave!", 200))
     closemessage
     fadescreen(FADE_TO_BLACK)
-    special(PlaySurfingPikachu)   # src/surfing_pikachu.c; VAR_RESULT: a new high score
+    special(PlaySurfingPikachu)   # src/surfing_pikachu.c; VAR_RESULT: a new high score, VAR_0x8004: the total
     waitstate
+    copyvar(VAR_TEMP_1, VAR_0x8004)
     if (var(VAR_RESULT) == TRUE) {
         msgbox(format("Now THAT was surfing! That's going up on the wall!", 200))
     } else {
         msgbox(format("Not bad at all! The sea's always here if you want another go.", 200))
     }
+    if (var(VAR_TEMP_1) > 0) {
+        call(CinnabarBeach_House_EventScript_Prize)
+    }
     closemessage
     release
     end
+}
+
+# A berry for every ride that reaches the goal (owner, 1 January 2027). Scores: PIKACHU left alone about 1,200, a casual
+# player 2,200 to 3,500, a good one 4,000 to 5,000 (Claude's test players)
+const SCORE_SITRUS = 2500
+const SCORE_LUM = 3500
+const SCORE_STARF = 5000
+
+script CinnabarBeach_House_EventScript_Prize {
+    if (var(VAR_TEMP_1) >= SCORE_STARF) {
+        setvar(VAR_TEMP_2, ITEM_STARF_BERRY)
+        msgbox(format("PUKA and I have never seen a ride like that! You get the best snack in the house!", 200))
+    } elif (var(VAR_TEMP_1) >= SCORE_LUM) {
+        setvar(VAR_TEMP_2, ITEM_LUM_BERRY)
+        msgbox(format("That was totally rad! You've earned something special.", 200))
+    } elif (var(VAR_TEMP_1) >= SCORE_SITRUS) {
+        setvar(VAR_TEMP_2, ITEM_SITRUS_BERRY)
+        msgbox(format("Smooth ride! Here, have a snack.", 200))
+    } else {
+        setvar(VAR_TEMP_2, ITEM_ORAN_BERRY)
+        msgbox(format("Surfing sure makes you hungry! Here, have a snack.", 200))
+    }
+    checkitemspace(VAR_TEMP_2, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Whoa, you've got no room for it! Oh, well. More for PUKA!", 200))
+        return
+    }
+    giveitem(VAR_TEMP_2)
+    return
 }
 
 movement CinnabarBeach_House_Movement_PukaHops {

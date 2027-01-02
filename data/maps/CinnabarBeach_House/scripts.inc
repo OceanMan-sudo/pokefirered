@@ -72,14 +72,20 @@ CinnabarBeach_House_EventScript_OfferRide_1:
 # 52 "data/maps/CinnabarBeach_House/scripts.pory"
 	waitstate
 # 53 "data/maps/CinnabarBeach_House/scripts.pory"
+	copyvar VAR_TEMP_1, VAR_0x8004
+# 54 "data/maps/CinnabarBeach_House/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq CinnabarBeach_House_EventScript_OfferRide_9
-# 56 "data/maps/CinnabarBeach_House/scripts.pory"
+# 57 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_OfferRide_Text_7
 CinnabarBeach_House_EventScript_OfferRide_8:
-# 58 "data/maps/CinnabarBeach_House/scripts.pory"
-	closemessage
 # 59 "data/maps/CinnabarBeach_House/scripts.pory"
+	compare VAR_TEMP_1, 0
+	goto_if_gt CinnabarBeach_House_EventScript_OfferRide_13
+CinnabarBeach_House_EventScript_OfferRide_12:
+# 62 "data/maps/CinnabarBeach_House/scripts.pory"
+	closemessage
+# 63 "data/maps/CinnabarBeach_House/scripts.pory"
 	release
 	end
 
@@ -112,85 +118,141 @@ CinnabarBeach_House_EventScript_OfferRide_6:
 	end
 
 CinnabarBeach_House_EventScript_OfferRide_9:
-# 54 "data/maps/CinnabarBeach_House/scripts.pory"
+# 55 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_OfferRide_Text_6
 	goto CinnabarBeach_House_EventScript_OfferRide_8
 
+CinnabarBeach_House_EventScript_OfferRide_13:
+# 60 "data/maps/CinnabarBeach_House/scripts.pory"
+	call CinnabarBeach_House_EventScript_Prize
+	goto CinnabarBeach_House_EventScript_OfferRide_12
 
-# 63 "data/maps/CinnabarBeach_House/scripts.pory"
+
+CinnabarBeach_House_EventScript_Prize::
+# 74 "data/maps/CinnabarBeach_House/scripts.pory"
+	compare VAR_TEMP_1, 5000
+	goto_if_ge CinnabarBeach_House_EventScript_Prize_2
+# 77 "data/maps/CinnabarBeach_House/scripts.pory"
+	compare VAR_TEMP_1, 3500
+	goto_if_ge CinnabarBeach_House_EventScript_Prize_3
+# 80 "data/maps/CinnabarBeach_House/scripts.pory"
+	compare VAR_TEMP_1, 2500
+	goto_if_ge CinnabarBeach_House_EventScript_Prize_4
+# 84 "data/maps/CinnabarBeach_House/scripts.pory"
+	setvar VAR_TEMP_2, ITEM_ORAN_BERRY
+# 85 "data/maps/CinnabarBeach_House/scripts.pory"
+	msgbox CinnabarBeach_House_EventScript_Prize_Text_3
+CinnabarBeach_House_EventScript_Prize_1:
+# 87 "data/maps/CinnabarBeach_House/scripts.pory"
+	checkitemspace VAR_TEMP_2, 1
+# 88 "data/maps/CinnabarBeach_House/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq CinnabarBeach_House_EventScript_Prize_10
+# 92 "data/maps/CinnabarBeach_House/scripts.pory"
+	giveitem VAR_TEMP_2
+	return
+
+CinnabarBeach_House_EventScript_Prize_2:
+# 75 "data/maps/CinnabarBeach_House/scripts.pory"
+	setvar VAR_TEMP_2, ITEM_STARF_BERRY
+# 76 "data/maps/CinnabarBeach_House/scripts.pory"
+	msgbox CinnabarBeach_House_EventScript_Prize_Text_0
+	goto CinnabarBeach_House_EventScript_Prize_1
+
+CinnabarBeach_House_EventScript_Prize_3:
+# 78 "data/maps/CinnabarBeach_House/scripts.pory"
+	setvar VAR_TEMP_2, ITEM_LUM_BERRY
+# 79 "data/maps/CinnabarBeach_House/scripts.pory"
+	msgbox CinnabarBeach_House_EventScript_Prize_Text_1
+	goto CinnabarBeach_House_EventScript_Prize_1
+
+CinnabarBeach_House_EventScript_Prize_4:
+# 81 "data/maps/CinnabarBeach_House/scripts.pory"
+	setvar VAR_TEMP_2, ITEM_SITRUS_BERRY
+# 82 "data/maps/CinnabarBeach_House/scripts.pory"
+	msgbox CinnabarBeach_House_EventScript_Prize_Text_2
+	goto CinnabarBeach_House_EventScript_Prize_1
+
+CinnabarBeach_House_EventScript_Prize_10:
+# 89 "data/maps/CinnabarBeach_House/scripts.pory"
+	msgbox CinnabarBeach_House_EventScript_Prize_Text_4
+	return
+
+
+# 96 "data/maps/CinnabarBeach_House/scripts.pory"
 CinnabarBeach_House_Movement_PukaHops:
-# 64 "data/maps/CinnabarBeach_House/scripts.pory"
+# 97 "data/maps/CinnabarBeach_House/scripts.pory"
 	jump_in_place_down
-# 65 "data/maps/CinnabarBeach_House/scripts.pory"
+# 98 "data/maps/CinnabarBeach_House/scripts.pory"
 	jump_in_place_down
 	step_end
 
 CinnabarBeach_House_EventScript_Puka::
-# 69 "data/maps/CinnabarBeach_House/scripts.pory"
+# 102 "data/maps/CinnabarBeach_House/scripts.pory"
 	lock
-# 70 "data/maps/CinnabarBeach_House/scripts.pory"
+# 103 "data/maps/CinnabarBeach_House/scripts.pory"
 	faceplayer
-# 71 "data/maps/CinnabarBeach_House/scripts.pory"
+# 104 "data/maps/CinnabarBeach_House/scripts.pory"
 	playmoncry SPECIES_PIKACHU, CRY_MODE_NORMAL
-# 72 "data/maps/CinnabarBeach_House/scripts.pory"
+# 105 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_Puka_Text_0
-# 73 "data/maps/CinnabarBeach_House/scripts.pory"
+# 106 "data/maps/CinnabarBeach_House/scripts.pory"
 	waitmoncry
-# 74 "data/maps/CinnabarBeach_House/scripts.pory"
+# 107 "data/maps/CinnabarBeach_House/scripts.pory"
 	closemessage
-# 75 "data/maps/CinnabarBeach_House/scripts.pory"
+# 108 "data/maps/CinnabarBeach_House/scripts.pory"
 	release
 	end
 
 
 CinnabarBeach_House_EventScript_JansBoard::
-# 80 "data/maps/CinnabarBeach_House/scripts.pory"
+# 113 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_JansBoard_Text_0, MSGBOX_SIGN
 	end
 
 
 CinnabarBeach_House_EventScript_PukasBoard::
-# 86 "data/maps/CinnabarBeach_House/scripts.pory"
+# 119 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_PukasBoard_Text_0, MSGBOX_SIGN
 	end
 
 
 CinnabarBeach_House_EventScript_OldPhoto::
-# 91 "data/maps/CinnabarBeach_House/scripts.pory"
+# 124 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_OldPhoto_Text_0, MSGBOX_SIGN
 	end
 
 
 CinnabarBeach_House_EventScript_NewPhoto::
-# 96 "data/maps/CinnabarBeach_House/scripts.pory"
+# 129 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_NewPhoto_Text_0, MSGBOX_SIGN
 	end
 
 
 CinnabarBeach_House_EventScript_Tip1::
-# 101 "data/maps/CinnabarBeach_House/scripts.pory"
+# 134 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_Tip1_Text_0, MSGBOX_SIGN
 	end
 
 
 CinnabarBeach_House_EventScript_Tip2::
-# 106 "data/maps/CinnabarBeach_House/scripts.pory"
+# 139 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_Tip2_Text_0, MSGBOX_SIGN
 	end
 
 
 CinnabarBeach_House_EventScript_ScoreBoard::
-# 111 "data/maps/CinnabarBeach_House/scripts.pory"
+# 144 "data/maps/CinnabarBeach_House/scripts.pory"
 	compare VAR_SURF_HIGH_SCORE, 0
 	goto_if_eq CinnabarBeach_House_EventScript_ScoreBoard_2
-# 115 "data/maps/CinnabarBeach_House/scripts.pory"
+# 148 "data/maps/CinnabarBeach_House/scripts.pory"
 	buffernumberstring STR_VAR_1, VAR_SURF_HIGH_SCORE
-# 116 "data/maps/CinnabarBeach_House/scripts.pory"
+# 149 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_ScoreBoard_Text_1, MSGBOX_SIGN
 	end
 
 CinnabarBeach_House_EventScript_ScoreBoard_2:
-# 112 "data/maps/CinnabarBeach_House/scripts.pory"
+# 145 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_ScoreBoard_Text_0, MSGBOX_SIGN
 	end
 
@@ -261,41 +323,66 @@ CinnabarBeach_House_EventScript_OfferRide_Text_5:
 	.string "RIGHT, and land flat on the wave!$"
 
 CinnabarBeach_House_EventScript_OfferRide_Text_6:
-# 54 "data/maps/CinnabarBeach_House/scripts.pory"
+# 55 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "Now THAT was surfing! That's going\n"
 	.string "up on the wall!$"
 
 CinnabarBeach_House_EventScript_OfferRide_Text_7:
-# 56 "data/maps/CinnabarBeach_House/scripts.pory"
+# 57 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "Not bad at all! The sea's always\n"
 	.string "here if you want another go.$"
 
+CinnabarBeach_House_EventScript_Prize_Text_0:
+# 76 "data/maps/CinnabarBeach_House/scripts.pory"
+	.string "PUKA and I have never seen a ride\n"
+	.string "like that! You get the best snack\l"
+	.string "in the house!$"
+
+CinnabarBeach_House_EventScript_Prize_Text_1:
+# 79 "data/maps/CinnabarBeach_House/scripts.pory"
+	.string "That was totally rad! You've earned\n"
+	.string "something special.$"
+
+CinnabarBeach_House_EventScript_Prize_Text_2:
+# 82 "data/maps/CinnabarBeach_House/scripts.pory"
+	.string "Smooth ride! Here, have a snack.$"
+
+CinnabarBeach_House_EventScript_Prize_Text_3:
+# 85 "data/maps/CinnabarBeach_House/scripts.pory"
+	.string "Surfing sure makes you hungry!\n"
+	.string "Here, have a snack.$"
+
+CinnabarBeach_House_EventScript_Prize_Text_4:
+# 89 "data/maps/CinnabarBeach_House/scripts.pory"
+	.string "Whoa, you've got no room for it!\n"
+	.string "Oh, well. More for PUKA!$"
+
 CinnabarBeach_House_EventScript_Puka_Text_0:
-# 72 "data/maps/CinnabarBeach_House/scripts.pory"
+# 105 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "PUKA: Pika!\p"
 	.string "PUKA has one ear turned toward the\n"
 	.string "sea…$"
 
 CinnabarBeach_House_EventScript_JansBoard_Text_0:
-# 80 "data/maps/CinnabarBeach_House/scripts.pory"
+# 113 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "An old surfboard, polished until it\n"
 	.string "shines.\p"
 	.string "The name JAN is carved into it.$"
 
 CinnabarBeach_House_EventScript_PukasBoard_Text_0:
-# 86 "data/maps/CinnabarBeach_House/scripts.pory"
+# 119 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "A tiny surfboard. It's just the\n"
 	.string "right size for a PIKACHU!$"
 
 CinnabarBeach_House_EventScript_OldPhoto_Text_0:
-# 91 "data/maps/CinnabarBeach_House/scripts.pory"
+# 124 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "A photo of a young VICTOR beside a\n"
 	.string "famous surfer named JAN.\p"
 	.string "“You can do it too. Keep the\n"
 	.string "board. -JAN”$"
 
 CinnabarBeach_House_EventScript_NewPhoto_Text_0:
-# 96 "data/maps/CinnabarBeach_House/scripts.pory"
+# 129 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "It's VICTOR and PUKA on top of a\n"
 	.string "tall rock in the sea, next to two\l"
 	.string "flags.\p"
@@ -303,22 +390,22 @@ CinnabarBeach_House_EventScript_NewPhoto_Text_0:
 	.string "brand-new!$"
 
 CinnabarBeach_House_EventScript_Tip1_Text_0:
-# 101 "data/maps/CinnabarBeach_House/scripts.pory"
+# 134 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "SURFING TIP 1!\p"
 	.string "Flip in the air! One is good, more\n"
 	.string "in a row are better.$"
 
 CinnabarBeach_House_EventScript_Tip2_Text_0:
-# 106 "data/maps/CinnabarBeach_House/scripts.pory"
+# 139 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "SURFING TIP 2!\p"
 	.string "Mix flips in both directions for a\n"
 	.string "totally rad score!$"
 
 CinnabarBeach_House_EventScript_ScoreBoard_Text_0:
-# 112 "data/maps/CinnabarBeach_House/scripts.pory"
+# 145 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "There's no score here yet. The\n"
 	.string "chalk is ready!$"
 
 CinnabarBeach_House_EventScript_ScoreBoard_Text_1:
-# 116 "data/maps/CinnabarBeach_House/scripts.pory"
+# 149 "data/maps/CinnabarBeach_House/scripts.pory"
 	.string "BEST RIDE: {STR_VAR_1}$"

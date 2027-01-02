@@ -362,11 +362,13 @@ static const struct SpriteTemplate sTemplate_Cloud = {TAG_CLOUD, TAG_PIKACHU, &s
 static const struct SpriteTemplate sTemplate_Spray = {TAG_SPRAY, TAG_PIKACHU, &sOam_16x16, gDummySpriteAnimTable, NULL, gDummySpriteAffineAnimTable, SpriteCallbackDummy};
 static const struct SpriteTemplate sTemplate_Marker = {TAG_MARKER, TAG_PIKACHU, &sOam_8x8, gDummySpriteAnimTable, NULL, gDummySpriteAffineAnimTable, SpriteCallbackDummy};
 
-// A special, then waitstate. VAR_RESULT: TRUE for a new high score (VAR_SURF_HIGH_SCORE)
+// A special, then waitstate. VAR_RESULT: TRUE for a new high score (VAR_SURF_HIGH_SCORE).
+// VAR_0x8004: the total, 0 after running out of HP or quitting
 void PlaySurfingPikachu(void)
 {
     sSurf = AllocZeroed(sizeof(*sSurf));
     gSpecialVar_Result = FALSE;
+    gSpecialVar_0x8004 = 0;
     QuestLog_CutRecording();
     SetMainCallback2(CB2_InitSurfingPikachu);
 }
@@ -849,6 +851,7 @@ static bool8 UpdateResults(void)
         break;
     case 2:
         PrintResult(2, sText_Total, total);
+        gSpecialVar_0x8004 = total;
         PlaySE(SE_SUCCESS);
         break;
     case 3:
@@ -1002,7 +1005,8 @@ static void Task_SurfingPikachu(u8 taskId)
         ShowBg(0);
         ShowBg(BG_SEA);
         BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, RGB_BLACK);
-        PlayBGM(MUS_SURF);
+        // Not PlayBGM: the map music code must know the song changed, or it never brings the map's song back (owner's test, 1 January)
+        PlayNewMapMusic(MUS_SURF);
         tState = STATE_START;
         break;
     case STATE_START:
@@ -1072,12 +1076,14 @@ static void Task_SurfingPikachu(u8 taskId)
         break;
     case STATE_FADE_OUT:
         BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
-        UpdateSongSpeed(0);
+        FadeOutMapMusic(4);
         tState = STATE_EXIT;
         break;
     case STATE_EXIT:
         if (gPaletteFade.active)
             break;
+        m4aSongNumStop(SE_APPLAUSE); // longer than the results may be looked at
+        m4aMPlayTempoControl(&gMPlayInfo_BGM, sTempos[0]);
         SetVBlankCallback(NULL);
         DestroyTask(taskId);
         FreeSurfingPikachu();
