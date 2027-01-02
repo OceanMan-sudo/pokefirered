@@ -820,6 +820,10 @@ static bool8 TryActivateStatusOrb(u8 battler)
     if (gBattleMons[battler].hp == 0 || (gBattleMons[battler].status1 & STATUS1_ANY))
         return FALSE;
 
+    // Not in the turn the holder came in (BUG-27, owner): it is 2 then, and 1 at the end of a full turn on the field
+    if (gDisableStructs[battler].isFirstTurn == 2)
+        return FALSE;
+
     if (holdEffect == HOLD_EFFECT_FLAME_ORB)
     {
         if (IS_BATTLER_OF_TYPE(battler, TYPE_FIRE) || gBattleMons[battler].ability == ABILITY_WATER_VEIL)

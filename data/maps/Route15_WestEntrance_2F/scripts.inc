@@ -11,7 +11,7 @@ Route15_WestEntrance_2F_MapScripts::
 # 6 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 @ Left binoculars: ARTICUNO flying toward the sea until it is caught (IsSpeciesCaught, owner 12 December 2026),
 # 7 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-@ then a resort being built near the SEAFOAM ISLANDS.
+@ then CINNABAR VOLCANO (owner, 1 January 2027; was a resort being built).
 # 8 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 Route15_WestEntrance_2F_EventScript_LeftBinoculars::
 # 9 "data/maps/Route15_WestEntrance_2F/scripts.pory"
@@ -21,7 +21,7 @@ Route15_WestEntrance_2F_EventScript_LeftBinoculars::
 # 11 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	specialvar VAR_RESULT, IsSpeciesCaught
 # 12 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	goto_if_eq VAR_RESULT, TRUE, Route15_WestEntrance_2F_EventScript_LeftBinocularsResort
+	goto_if_eq VAR_RESULT, TRUE, Route15_WestEntrance_2F_EventScript_LeftBinocularsVolcano
 # 13 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	msgbox Route15_WestEntrance_2F_Text_LargeShiningBird
 # 14 "data/maps/Route15_WestEntrance_2F/scripts.pory"
@@ -43,9 +43,9 @@ Route15_WestEntrance_2F_EventScript_LeftBinoculars::
 # 22 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 
 # 23 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-Route15_WestEntrance_2F_EventScript_LeftBinocularsResort::
+Route15_WestEntrance_2F_EventScript_LeftBinocularsVolcano::
 # 24 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	msgbox Route15_WestEntrance_2F_Text_ResortConstruction
+	msgbox Route15_WestEntrance_2F_Text_CinnabarVolcano
 # 25 "data/maps/Route15_WestEntrance_2F/scripts.pory"
 	releaseall
 # 26 "data/maps/Route15_WestEntrance_2F/scripts.pory"
@@ -342,13 +342,13 @@ Route15_WestEntrance_2F_EventScript_Picnicker_Text_1:
 	.string "off toward the SEAFOAM ISLANDS. I\l"
 	.string "bet that's where it lives!$"
 
-Route15_WestEntrance_2F_Text_ResortConstruction::
+Route15_WestEntrance_2F_Text_CinnabarVolcano::
 # 169 "data/maps/Route15_WestEntrance_2F/scripts.pory"
-	.string "Let's see what the binoculars have to\n"
-	.string "show…\p"
-	.string "Cranes are at work on an island near\n"
-	.string "the SEAFOAM ISLANDS. It looks like\l"
-	.string "a huge resort is being built!$"
+	.string "Let's see what the binoculars have\n"
+	.string "to show…\p"
+	.string "Smoke is rising from a huge mountain\n"
+	.string "far across the sea!\p"
+	.string "It must be CINNABAR VOLCANO.$"
 
 Route15_WestEntrance_2F_Text_ExplainChoiceBand::
 # 173 "data/maps/Route15_WestEntrance_2F/scripts.pory"

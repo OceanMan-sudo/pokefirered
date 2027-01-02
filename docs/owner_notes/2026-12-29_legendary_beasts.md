@@ -60,7 +60,7 @@
 - Cinnabar's SWIMMER already hinted at the volcano; her last line is gone (you can get there now).
 - **CHARCOAL, MYSTIC WATER and MIRACLE SEED:** don't count the Game Corner as a source of any item (owner: it is a failsafe). Besides OAK's AIDE they are not to be had, so they are good items for new areas. CHARCOAL stays in the volcano; MYSTIC WATER and MIRACLE SEED suggested for SUICUNE's forest (not answered).
 - **Finished for now** ("this is incredible", 29 December). The house stays empty as a place to come back to.
-- **Idea for later, undecided (owner):** a quest after ENTEI is defeated in which you stop the volcano from erupting, a nod to the eruption in Gold and Silver. Don't build it until he brings it up.
+- **The eruption quest is done** (BLAINE's quest, owner, 1 January 2027; [notes](2026-12-31_blaine_quest.md)).
 - **Next: SUICUNE.** His first idea: a forest with water, maybe near Viridian. Ask for his plan, then mockups before building.
 
 ## SERENE WOODS, CRYSTALMERE and SUICUNE (built 29 December, waits for the owner's test)

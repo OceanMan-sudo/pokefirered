@@ -54,7 +54,7 @@ Islands 4-7, every POKéMON in one playthrough, legendary encounters and areas, 
 | Running | Run from the start (no shoes needed), allowed everywhere. Auto-run switchable, off at first |
 | Wild battles | Hold B as the wild Pokémon slides in to get an escape prompt (usual escape checks; a failed escape costs the turn) |
 | All 386 obtainable | Not required for version 1; some can wait |
-| Unfinished areas | Seafoam Resort and `NewMap1` are part of version 1 |
+| Unfinished areas | `NewMap1` needs a name; Seafoam Resort stays in the files, unreachable (owner, 1 January 2027) |
 | Friendship evolutions | Keep as they are (owner, 29 November) |
 | Move relearner | The FAT MAN in the Fuchsia SAFARI ZONE office, free and unlimited once a TAUROS is caught (13 December) |
 | Egg moves without a parent, Gen 1–2-only TM entries | Drop them (owner, 29 November). List to be shown before removal |
@@ -101,9 +101,11 @@ Added by the owner as reminders; each needs its plan agreed before building.
 - [x] **Every item sold only at the Celadon Game Corner or Dept. Store should also be found somewhere in the overworld** (owner, 1 January 2027): done 1 January 2027 ([notes](docs/owner_notes/2027-01-01_celadon_only_items.md)). The FAIRY FEATHER is done (Celadon Condominiums roof). Don't replace items that don't need it, and no PP MAXES.
 
 - [x] **HIDDEN POWER setter**: PROF. IVY on Seven Island, finished and tested 1 January 2027 ([notes](docs/owner_notes/2027-01-01_hidden_power.md)).
+- **Trainers' type damage reduction berries and EVs:** leave as they are (owner, 1 January 2027); maybe for the Elite Four rematches.
+- **Massive audit at the end of the game** (owner, 1 January 2027): he considers the hack really close to a release version; the Battle Frontier could come after it.
 - **EVs for trainers** (owner, 31 December, maybe later): no trainer's POKeMON has any, as in the original game; the special challenges at the BATTLE PAVILION were the first to get them (`.evs`, 31 December); only teams with both items and moves can have them.
 - [x] **House selling the type damage reduction berries**: Six Island, tested 28 December; only trainers holding them is open. On the post-game Sevii Islands (owner, 26 December; the berries are built): island, look, lines and prices to be planned; trainers holding them to be discussed later ([notes](docs/owner_notes/2026-12-26_resist_berries.md))
-- **Two Island's Joyful GAME CORNER:** both minigames are one-player (built 26 December, to test); lending a POKéMON and one-time prizes not decided ([notes](docs/owner_notes/2026-12-26_joyful_game_corner.md))
+- [x] **Two Island's Joyful GAME CORNER:** done (owner, 1 January 2027).
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges, so taking on Koga before Erika means a cap of 34 against a team of up to level 43 (the cap can be switched off in Options meanwhile).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
 - **Trainer slots.** 3 numbers are unused (765–767; 748–752 belong to the dropped LIN KUEI battles and could be reused), and about 130 existing entries (mostly Ruby/Sapphire leftovers) are not referred to by name anywhere, so could be reused after checking each. Going past 768 needs new save space for the extra "defeated" flags; simply raising `MAX_TRAINERS_COUNT` would shift the badge flags and break saves.
@@ -244,7 +246,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | `NewMap1` | Vermilion's SURGE hype house (3 December); needs a proper name | ✅ | — | — |
 
 ## Phase 7: finish version 1
-- [ ] Finish the unfinished areas: Seafoam Resort (BUG-08; left alone for now, owner, 27 December), name `NewMap1`
+- [ ] Name `NewMap1`. Seafoam Resort: left in the files on purpose (owner, 1 January 2027: leave it if removing it is risky; it can't be reached and harms nothing). To remove it later its map number, layout number and place name must keep their slots, or saves and "met at" places shift
 - [x] After-Champion VS SEEKER teams follow the new teams (done 20–23 December; BEN, TIMMY, CHAD, KELSEY, RICKY, JEFF and ISABELLE rechecked in the files 26 December)
 - [ ] Check every NPC line, sign and hint against the changed game (includes BUG-07 and BUG-18); list first
 - [ ] Remaining bugs in [BUGS.md](BUGS.md) (rechecked 20 December): BUG-03 and 08 come with Cinnabar and Seafoam (09 fixed 21 December); BUG-07 (Vermilion GOOD ROD hint) with the water sweep; BUG-15 to decide; small leftovers in BUG-14, 16 and 18; BUG-21 to test

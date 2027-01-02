@@ -78,6 +78,7 @@ Owner: once these are in, **CELADON PARK is good and the gym leader rematches ar
 
 ## Still open
 1. ~~Wild POKeMON and people~~: in (above).
+*Owner, 1 January 2027: the park is good as it is; nothing below is wanted now.*
 2. **Trainers, a few more items,** if he wants them, and his review of the draft texts (attendant, the other signs, BEAUTY).
 3. **Gym leader rematches** in one cottage. TORY no longer needs the other one, so its use is open.
 4. **Idea: a bug-catching contest,** as in the National Park: **built and approved 30 December** ([notes](2026-12-30_bug_contest.md)).

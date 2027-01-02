@@ -4,12 +4,12 @@ raw `
 .equ REQUIRED_CAUGHT_MONS, 50
 
 @ Left binoculars: ARTICUNO flying toward the sea until it is caught (IsSpeciesCaught, owner 12 December 2026),
-@ then a resort being built near the SEAFOAM ISLANDS.
+@ then CINNABAR VOLCANO (owner, 1 January 2027; was a resort being built).
 Route15_WestEntrance_2F_EventScript_LeftBinoculars::
 	lockall
 	setvar VAR_0x8004, SPECIES_ARTICUNO
 	specialvar VAR_RESULT, IsSpeciesCaught
-	goto_if_eq VAR_RESULT, TRUE, Route15_WestEntrance_2F_EventScript_LeftBinocularsResort
+	goto_if_eq VAR_RESULT, TRUE, Route15_WestEntrance_2F_EventScript_LeftBinocularsVolcano
 	msgbox Route15_WestEntrance_2F_Text_LargeShiningBird
 	showmonpic SPECIES_ARTICUNO, 10, 3
 	delay 20
@@ -20,8 +20,8 @@ Route15_WestEntrance_2F_EventScript_LeftBinoculars::
 	releaseall
 	end
 
-Route15_WestEntrance_2F_EventScript_LeftBinocularsResort::
-	msgbox Route15_WestEntrance_2F_Text_ResortConstruction
+Route15_WestEntrance_2F_EventScript_LeftBinocularsVolcano::
+	msgbox Route15_WestEntrance_2F_Text_CinnabarVolcano
 	releaseall
 	end
 
@@ -166,8 +166,8 @@ script Route15_WestEntrance_2F_EventScript_Picnicker {
     end
 }
 
-text Route15_WestEntrance_2F_Text_ResortConstruction {
-    format("Let's see what the binoculars have to show…\pCranes are at work on an island near the SEAFOAM ISLANDS. It looks like a huge resort is being built!")
+text Route15_WestEntrance_2F_Text_CinnabarVolcano {
+    format("Let's see what the binoculars have to show…\pSmoke is rising from a huge mountain far across the sea!\pIt must be CINNABAR VOLCANO.", 200)
 }
 
 text Route15_WestEntrance_2F_Text_ExplainChoiceBand {

@@ -54,7 +54,7 @@
 - Claude's prize suggestion: each first win gives an item that can otherwise be found only once, matching the visitor; all won: the shopkeeper sells them, a trophy stands in the PAVILION, and the HIDDEN POWER setter (owner's own idea) opens there.
 
 ### Decided by the owner (1 January 2027)
-- KAREN, PHOEBE and BUGSY join, making nine visitors. A tenth is undecided ("I'll sleep on" it, or nine may be enough).
+- KAREN, PHOEBE and BUGSY join, making nine visitors. No tenth (owner, 1 January 2027).
 - Individual challenges for the visitors, all in a PAVILION copy of the colosseum room: he likes the plan.
 - **Trophies are the grand prize, not HIDDEN POWER** (that stays on the later list): one for all KANTO leaders' challenges, one for all visitors', one for both. A star on the trainer card too, by changing the star system.
 
