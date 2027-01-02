@@ -11,6 +11,11 @@
 - Played in an emulator: level, item, moves, boosts, song and no weather for both; MIST and SAFEGUARD after eight turns (HO-OH); back after running; worn down and refused, gone until the Hall of Fame; caught. RAYQUAZA's new level was built, not replayed.
 - Debug menu: LEGENDARY > LUGIA / HO-OH.
 
+## MEWTWO and CERULEAN CAVE (talked about 1 January 2027, nothing changed yet)
+- Owner: "I think we just need to look at the encounter tables and items." Waiting for his answers: wild tables and levels, which items to swap, and whether MEWTWO becomes a boss battle.
+- The cave opens when CELIO gets the SAPPHIRE (`FLAG_HIDE_CERULEAN_CAVE_GUARD`, One Island POKeMON CENTER), as in FireRed.
+- Found: knocking MEWTWO out sets `FLAG_FOUGHT_MEWTWO` and nothing clears it (not in `EventScript_ResetLegendaries`), so it is gone for good, unlike the other legends. Told to the owner.
+
 ## As they were before (MEWTWO still is)
 - All three were FireRed's own encounters at level 70: no boss fight (omniboost, worn down to 1 HP, then any ball), unlike the birds, the beasts, GROUDON, KYOGRE, RAYQUAZA and DEOXYS. They already share the song Second Dark Matter Battle (not yet reported as tested for LUGIA and HO-OH).
 - **HO-OH:** NAVEL ROCK, summit. **LUGIA:** NAVEL ROCK, base. Reached with the MYSTIC TICKET from the Route 5 card shop's quest, once the player has the RAINBOW PASS. NAVEL ROCK has no trainers and no wild POKeMON.
