@@ -97,12 +97,12 @@ Added by the owner as reminders; each needs its plan agreed before building.
 
 ### To discuss later
 
-- [x] **Day and night seen from indoors**: done 1 January 2027, only the window glass changes (owner); to look at ([notes](docs/owner_notes/2026-12-23_day_night.md#windows-seen-from-indoors-1-january-2027)).
+- [x] **Day and night seen from indoors**: done 1 January 2027, only the window glass changes (owner: "Looks good to me") ([notes](docs/owner_notes/2026-12-23_day_night.md#windows-seen-from-indoors-1-january-2027)).
 - [x] **Every item sold only at the Celadon Game Corner or Dept. Store should also be found somewhere in the overworld** (owner, 1 January 2027): done 1 January 2027 ([notes](docs/owner_notes/2027-01-01_celadon_only_items.md)). The FAIRY FEATHER is done (Celadon Condominiums roof). Don't replace items that don't need it, and no PP MAXES.
 
 - [x] **HIDDEN POWER setter**: PROF. IVY on Seven Island, finished and tested 1 January 2027 ([notes](docs/owner_notes/2027-01-01_hidden_power.md)).
 - **EVs for trainers** (owner, 31 December, maybe later): no trainer's POKeMON has any, as in the original game; the special challenges at the BATTLE PAVILION were the first to get them (`.evs`, 31 December); only teams with both items and moves can have them.
-- [ ] **House selling the type damage reduction berries** on the post-game Sevii Islands (owner, 26 December; the berries are built): island, look, lines and prices to be planned; trainers holding them to be discussed later ([notes](docs/owner_notes/2026-12-26_resist_berries.md))
+- [x] **House selling the type damage reduction berries**: Six Island, tested 28 December; only trainers holding them is open. On the post-game Sevii Islands (owner, 26 December; the berries are built): island, look, lines and prices to be planned; trainers holding them to be discussed later ([notes](docs/owner_notes/2026-12-26_resist_berries.md))
 - **Two Island's Joyful GAME CORNER:** both minigames are one-player (built 26 December, to test); lending a POKéMON and one-time prizes not decided ([notes](docs/owner_notes/2026-12-26_joyful_game_corner.md))
 - **Level caps and gym order (Erika, Koga, Sabrina).** The cap counts badges, so taking on Koga before Erika means a cap of 34 against a team of up to level 43 (the cap can be switched off in Options meanwhile).
 - **Variable gym teams by the order played.** Possible: a gym can check your badges and start a different trainer entry. Each variant needs a trainer slot.
@@ -234,7 +234,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 | Navel Rock and Birth Island | No trainers or wild Pokémon; LUGIA and HO-OH: MYSTIC TICKET from the Route 5 card shop; DEOXYS: AURORATICKET from STEVEN | ☐ | — | — |
 
 **Right after the post-game Sevii Islands:**
-- [ ] **Rival outside his house in Pallet Town** (owner, 25 December; since 27 December his Six Island scene tells the player to come find him there): he stands by his front door after the Champion and can be talked to. Dialogue not written yet: draft it for the owner first. Watch for OAK's one-time scene outside the player's house
+- [x] **Rival outside his house in Pallet Town**: built 28 December with the Elite Four quest (`PalletTown_EventScript_Rival`), tested. (Owner, 25 December; since 27 December his Six Island scene tells the player to come find him there): he stands by his front door after the Champion and can be talked to. Dialogue not written yet: draft it for the owner first. Watch for OAK's one-time scene outside the player's house
 
 ### Unfinished new areas
 
