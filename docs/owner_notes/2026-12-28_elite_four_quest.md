@@ -6,6 +6,20 @@
 
 Status: **the five visits and the door guard are built and tested by the owner (28 December 2026: "It's all good I think", the League opened after everything).** His nine follow-up notes are built the same day (below) and wait for his look. The difficulty of BRAWLY and LANCE & CLAIR is fine (owner). Later, not next (owner): the League itself (Elite Four teams and dialogue, the empty CHAMPION's room, challengers, the last level rise).
 
+## The League's script changes: owner's plan (1 January 2027, late; nothing built, wants Claude's view; his teams follow)
+1. The Elite Four's lines treat the player as the CHAMPION.
+2. The rival's lines: he is the one challenging.
+3. The CHAMPION's room is empty. The player walks to the rival's old spot, faces down, and the rival comes in and walks up to battle. If possible the splash is flipped, with the rival at the bottom.
+4. OAK reflects on it having been a good match, then asks the player to follow him to the HALL OF FAME.
+5. Winning a second time unlocks at least one more thing (not said what), so it needs a flag.
+
+**Claude's findings (read in the files, not tried in the game) and suggestions, not approved yet:**
+- The rematch intros exist but are nearly the first-time lines. The defeat and after-battle lines have no rematch version at all: LANCE's still says the rival is "the real CHAMPION", the rival's mourns his "reign". The HALL OF FAME's OAK also says "new LEAGUE CHAMPION".
+- The rematch teams' class is CHAMPION, so the battle would announce the rival as CHAMPION. He needs another class; the champion song, splash, prize money and backdrop are picked by that class and must be kept (`battle_setup.c`, `pokemon.c`, `battle_bg.c`, `battle_main.c`, quest log).
+- Room: the rival's old spot is (6, 8); he can wait out of sight in the entrance corridor and stop at (6, 9). OAK's walk in and the walk out need new paths.
+- Splash flip looks possible: swap rows, sides and the banner's two colour sets, for this battle only.
+- Item 5: a variable counting title defences (`VAR_0x40C8` is the next free one) instead of a flag, so it also serves the level rise after five. The game's own Hall of Fame count includes wins from before the rework.
+
 ## Built (28 December)
 - Dialogue: the owner's edited version of the [Claude doc](https://claude.ai/artifact/41KLrUC66azteBAGSKUUr2). Lines Claude had to add: the guard's "until CELIO on ONE ISLAND gets his NETWORK MACHINE linked up with HOENN", CLAIR's "Well? Shall I teach DRACO METEOR to one of your dragons?" and "Which dragon will it be?", "Take the CHARMANDER?" for the rival's gift, and Four Island's old woman now says LORELEI "spends more time at home these days" (was "has gone back").
 - **CELIO's machine (RUBY and SAPPHIRE) is still needed**, as in the original (owner).
