@@ -138,8 +138,8 @@ PokemonLeague_ChampionsRoom_EventScript_TitleDefense::
 	msgbox PokemonLeague_ChampionsRoom_Text_RematchOakArrives
 	closemessage
 	applymovement LOCALID_RIVAL, PokemonLeague_ChampionsRoom_Movement_RivalWatchOakPassBy
-	applymovement LOCALID_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakEnter
 	applymovement OBJ_EVENT_ID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerWatchOakPassBy
+	applymovement LOCALID_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakEnter
 	waitmovement 0
 	delay 25
 	call_if_eq VAR_TITLE_DEFENSES, 0, PokemonLeague_ChampionsRoom_EventScript_OakFirstDefense
@@ -147,8 +147,8 @@ PokemonLeague_ChampionsRoom_EventScript_TitleDefense::
 	closemessage
 	delay 13
 	applymovement LOCALID_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakExit
-	applymovement OBJ_EVENT_ID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerFollowOak
 	applymovement LOCALID_RIVAL, PokemonLeague_ChampionsRoom_Movement_RivalWatchThemLeave
+	applymovement OBJ_EVENT_ID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerFollowOak @ last: waitmovement 0 waits for the last one
 	waitmovement 0
 	setvar VAR_TEMP_1, 1
 	warp MAP_POKEMON_LEAGUE_HALL_OF_FAME, 5, 12

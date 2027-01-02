@@ -6,7 +6,7 @@
 
 > **New chat starts here (1 January 2027): the Elite Four rematches.** Read the [quest notes](docs/owner_notes/2026-12-28_elite_four_quest.md) first, then talk them through with the owner before building.
 > - **Settled:** no rotating challengers, so the rival stays the last battle; no last level rise (owner, 1 January, late). His "about right" levels: Elite Four 66-72, Champion 72-75.
-> - **Built 2 January, waiting for the owner's first build and test (never compiled or played):** his lines, the empty last room with the rival walking in, the flipped splash, OAK's new scene, the HALL OF FAME lines ([notes and test list](docs/owner_notes/2026-12-28_elite_four_quest.md)).
+> - **Built 2 January, played in an emulator, waiting for the owner's test:** his lines, the empty last room with the rival walking in, the flipped splash, OAK's new scene, the HALL OF FAME lines ([notes and test list](docs/owner_notes/2026-12-28_elite_four_quest.md)).
 > - **NEXT: the five teams.** After the League: MT. SILVER, opened by the first title defense (`VAR_TITLE_DEFENSES`), probably with an OAK scene.
 > - **Open:** the five teams (from him), their items and EVs ("maybe for the elite four rematch").
 > - **In the files now:** FireRed's own rematch teams (`TRAINER_ELITE_FOUR_*_2`, `TRAINER_CHAMPION_REMATCH_*`).
