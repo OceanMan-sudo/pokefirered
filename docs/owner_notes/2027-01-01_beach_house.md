@@ -1,6 +1,6 @@
 # The house on CINNABAR BEACH (1 January 2027)
 
-**State:** empty (`CinnabarBeach_House`, standard house layout); **the surfing PIKACHU house is chosen (owner: "brilliant").** No timed race and no new prizes ("we're really out of stuff to give away"). He would love Yellow's real wave-riding game; if it is too much, the small version. **Go-ahead given (1 January): the full game in three steps, VICTOR and PUKA, and only a PIKACHU that knows SURF can play.** **Step 1, the house, is built with his approved dialogue (1 January), to look at.** NEXT: step 2, the bare playable version.
+**State:** empty (`CinnabarBeach_House`, standard house layout); **the surfing PIKACHU house is chosen (owner: "brilliant").** No timed race and no new prizes ("we're really out of stuff to give away"). He would love Yellow's real wave-riding game; if it is too much, the small version. **Go-ahead given (1 January): the full game in three steps, VICTOR and PUKA, and only a PIKACHU that knows SURF can play.** **Step 1, the house, is finished and tested (owner, 1 January). Step 2, the playable game, is built with results and high score already in (1 January), waiting for his verdict on the feel.** Then step 3, the extras below.
 
 ## Claude's ideas
 1. **Recommended: Yellow's Summer Beach House.** The Surfin' Dude with a surfing PIKACHU (Yellow's Route 19; anime "The Pi-Kahuna": Victor and Puka, the wave Humunga-Dunga). Surf decor, an old wave story, a reward for showing a PIKACHU that knows SURF (it already learns HM03 in the hack).
@@ -24,3 +24,12 @@
 - Claude's addition: PUKA's tiny board and its text.
 - Checked in an emulator: all talks, every sign, the door both ways.
 - **Wall rearranged (owner, 1 January):** window in the exact middle (own copy moved 4 pixels, metatiles 0x343-0x348, `dev_scripts/beach_house/window.py`, run once), on each side a photo and a note: old photo and tip 1 on the left, tip 2 and the new photo on the right; chalkboard in the right corner; the bookshelf is gone. Signs moved with them, checked in an emulator.
+
+## The game as built (1 January 2027, [src/surfing_pikachu.c](../../src/surfing_pikachu.c))
+- **Same as Yellow:** wave shapes and sequences (written by `dev_scripts/surfing_pikachu/make_waves.py` from Yellow's source), speed, jump curve, landing rules, turning (one of 14 steps every 2 frames), flips (12 steps left, 14 right), points, 6,000 HP losing 1 a frame, 24 sections, SELECT to quit, music that speeds up with PIKACHU.
+- **Different:** a wider view; PIKACHU left of the middle so the waves are seen earlier; the Big Kahuna is called one section earlier because it has further to come; "Goal" is shown (unused in Yellow); the total is not cut off at 9,999; running out of HP gives no score, as in Yellow.
+- **How to play:** PIKACHU speeds up by itself and jumps off a wave's top once fast enough (speed 320 of 512, about 2 seconds of clean riding). LEFT or RIGHT turns it in the air. Land along the water: flat on flat sea, tipped with the slope on a wave. A bad angle costs speed, upside down is a crash.
+- High score: `VAR_SURF_HIGH_SCORE` (0x40C7), on the chalkboard. No prizes (owner).
+- Sounds are FireRed stand-ins picked by name, not by ear: BIKE HOP (jump), RAZOR WIND (flip), PUDDLE (landing), DIVE (crash), APPLAUSE (high score). Song: FireRed's SURF.
+- **Checked in an emulator:** full runs with a simple test player (21 landings, 3 crashes, 3,723 points), out of HP riding and in the air, SELECT, the Big Kahuna, a new and a lower score, three runs of random buttons, VICTOR's first scene with YES and NO, the chalkboard, the field afterwards. One frame of game per frame, no slowdown. **Not judged: the feel, the sounds.**
+- **Step 3, if he likes it:** Yellow's title picture, its own song (converted), arriving at the beach at the end, other sounds.

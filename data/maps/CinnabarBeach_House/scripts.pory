@@ -1,6 +1,5 @@
 # VICTOR and PUKA's surf shack (owner, 1 January 2027; anime "The Pi-Kahuna", Yellow's Summer Beach House)
-# Notes: docs/owner_notes/2027-01-01_beach_house.md. The owner approved every line but the two marked STAND-IN and PUKA's board.
-# Step 1 of 3: the surfing game is not in yet. VAR_VICTOR stays at 1 until it is, so the "Whoa!" scene can lead into the first ride.
+# Notes: docs/owner_notes/2027-01-01_beach_house.md. The owner approved the lines (PUKA's board is Claude's, kept).
 const LOCALID_VICTOR = 1
 const LOCALID_PUKA = 2
 
@@ -20,15 +19,41 @@ script CinnabarBeach_House_EventScript_Victor {
         case 1:
             msgbox(format("Hey, that's a fine PIKACHU! It has surfer's feet, I can tell.\pTeach it SURF, and the two of you can hit the waves!", 200))
         case 2:
-            msgbox(format("Whoa! Your PIKACHU knows SURF? I thought PUKA was the only one!", 200))
-            closemessage
-            playmoncry(SPECIES_PIKACHU, CRY_MODE_NORMAL)
-            applymovement(LOCALID_PUKA, CinnabarBeach_House_Movement_PukaHops)
-            waitmovement(LOCALID_PUKA)
-            waitmoncry
-            msgbox(format("PUKA: Pika pika!", 200))
-            # STAND-IN until the surfing game is built
-            msgbox(format("Too bad the sea's so calm today. Come back when the waves roll in, and we'll see what you two can do!", 200))
+            goto(CinnabarBeach_House_EventScript_OfferRide)
+    }
+    closemessage
+    release
+    end
+}
+
+script CinnabarBeach_House_EventScript_OfferRide {
+    if (var(VAR_VICTOR) < 2) {
+        msgbox(format("Whoa! Your PIKACHU knows SURF? I thought PUKA was the only one!", 200))
+        closemessage
+        playmoncry(SPECIES_PIKACHU, CRY_MODE_NORMAL)
+        applymovement(LOCALID_PUKA, CinnabarBeach_House_Movement_PukaHops)
+        waitmovement(LOCALID_PUKA)
+        waitmoncry
+        msgbox(format("PUKA: Pika pika!", 200))
+        setvar(VAR_VICTOR, 2)
+        msgbox(format("Then the waves are all yours! Want to give it a go?", 200), MSGBOX_YESNO)
+    } else {
+        msgbox(format("Surf's up, {PLAYER}! Want to hit the waves?", 200), MSGBOX_YESNO)
+    }
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("No rush. The ocean isn't going anywhere.", 200))
+        release
+        end
+    }
+    msgbox(format("Cowabunga! Lean with LEFT and RIGHT, and land flat on the wave!", 200))
+    closemessage
+    fadescreen(FADE_TO_BLACK)
+    special(PlaySurfingPikachu)   # src/surfing_pikachu.c; VAR_RESULT: a new high score
+    waitstate
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("Now THAT was surfing! That's going up on the wall!", 200))
+    } else {
+        msgbox(format("Not bad at all! The sea's always here if you want another go.", 200))
     }
     closemessage
     release
@@ -82,8 +107,12 @@ script CinnabarBeach_House_EventScript_Tip2 {
     end
 }
 
-# The best ride goes here once the surfing game is built
 script CinnabarBeach_House_EventScript_ScoreBoard {
-    msgbox(format("There's no score here yet. The chalk is ready!", 200), MSGBOX_SIGN)
+    if (var(VAR_SURF_HIGH_SCORE) == 0) {
+        msgbox(format("There's no score here yet. The chalk is ready!", 200), MSGBOX_SIGN)
+        end
+    }
+    buffernumberstring(STR_VAR_1, VAR_SURF_HIGH_SCORE)
+    msgbox(format("BEST RIDE: {STR_VAR_1}", 200), MSGBOX_SIGN)
     end
 }

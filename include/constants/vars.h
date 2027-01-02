@@ -251,7 +251,7 @@
 #define VAR_PAVILION_VISITOR_WINS  0x40C4 // a bit for each visitor's special challenge won, in the phone's order (bit 0 JANINE)
 #define VAR_PAVILION_PRIZES_OWED   0x40C5 // a bit for each challenge whose prize did not fit in the Bag (bit 0 BROCK, 7 JANINE)
 #define VAR_VICTOR                 0x40C6 // CINNABAR BEACH house: 1 met, 2 has seen a PIKACHU that knows SURF
-#define VAR_0x40C7                 0x40C7
+#define VAR_SURF_HIGH_SCORE        0x40C7 // best total in the surfing PIKACHU game, 0 for none
 #define VAR_0x40C8                 0x40C8
 #define VAR_0x40C9                 0x40C9
 #define VAR_0x40CA                 0x40CA

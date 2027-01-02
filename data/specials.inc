@@ -461,6 +461,7 @@ gSpecials::
 	def_special PartyHasSpecies
 	def_special PlayerOwnsSpecies
 	def_special Victor_CheckPikachu
+	def_special PlaySurfingPikachu
 	def_special GiveAwayPartyMon
 	def_special Ivy_CountUnown
 	def_special Ivy_CheckMon
