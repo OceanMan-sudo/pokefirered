@@ -8,6 +8,7 @@ Compared with the original decompilation at commit `539ed3616` (29 August 2024).
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
 ## Reference files
+- **MEWTWO is a boss battle (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_last_legends.md)):** Lv 80, double omniboost, SAFEGUARD and MIST, SITRUS BERRY, set moves; it now comes back after a Hall of Fame until caught. Checked in an emulator. *Not yet tested by the owner.*
 - **HO-OH and LUGIA are boss battles (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_last_legends.md)):** Lv 75, double omniboost, SAFEGUARD and MIST all battle, CHARTI and COLBUR BERRY, set moves, no weather. RAYQUAZA is Lv 75 instead of 80. Checked in an emulator. *Not yet tested by the owner.*
 - **Items once sold only in Celadon (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_celadon_only_items.md)):** MUSCLE BAND, WHITE HERB, MENTAL HERB, SHELL BELL, DEEPSEATOOTH and DEEPSEASCALE replace PP UPS, ETHERS and ELIXIRS in six item balls. Checked in an emulator.
 - **PORYGON's virtual battles at the BATTLE PAVILION (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_pavilion_virtual_battles.md)):** moves in beside the GYM GUY on the first visit after the MASTER CUP; GIOVANNI's gym team at level 50 is the first opponent. Checked in an emulator.

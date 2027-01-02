@@ -15,6 +15,7 @@ EventScript_ResetLegendaries::
 	clearflag FLAG_LUGIA_FLEW_AWAY
 	clearflag FLAG_HO_OH_FLEW_AWAY
 	clearflag FLAG_DEOXYS_FLEW_AWAY
+	clearflag FLAG_MEWTWO_FLEW_AWAY
 	clearflag FLAG_FOUGHT_MEW
 	call_if_unset FLAG_CAUGHT_ZAPDOS, EventScript_RespawnZapdos
 	call_if_unset FLAG_CAUGHT_ARTICUNO, EventScript_RespawnArticuno

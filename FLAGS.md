@@ -16,7 +16,8 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x225 | `FLAG_HIDE_CELADON_ROOF_FAIRY_FEATHER` (was `FLAG_0x225`) | Celadon Condominiums roof item ball (1 January 2027) |
 | 0x226, 0x227 | `FLAG_PAVILION_VISITORS_OFFERED`, `FLAG_PAVILION_VISITORS_FIRST` | BATTLE PAVILION: the man has offered the visitors' challenges; the visitors' set was won before the leaders' (1 January 2027). |
 | 0x228, 0x229 | `FLAG_PAVILION_GYM_GUY_ON_PORYGON`, `FLAG_PAVILION_PORYGON_MET` | BATTLE PAVILION: the GYM GUY's one-time line about PORYGON; PORYGON has introduced itself (1 January 2027). |
-| 0x22A to 0x22F | `FLAG_ITEM_VICTORY_ROAD_2F_MUSCLE_BAND` and five more `FLAG_ITEM_` names | Item balls whose filler became an item sold only in Celadon (1 January 2027). **Next free flag: 0x300** |
+| 0x22A to 0x22F | `FLAG_ITEM_VICTORY_ROAD_2F_MUSCLE_BAND` and five more `FLAG_ITEM_` names | Item balls whose filler became an item sold only in Celadon (1 January 2027). Next free flag: 0x301 |
+| 0x300 | `FLAG_MEWTWO_FLEW_AWAY` (was `FLAG_0x300`) | MEWTWO worn down but not caught; cleared by the Hall of Fame (1 January 2027). **Next free flag: 0x301** |
 | 0x40C3 | `VAR_PAVILION_CHALLENGE` (a variable) | 0 none, 1 to 7 on the way to that leader, 8 to 16 that visitor, 101 to 116 won, 201 to 216 lost, 90 during the scene (renumbered 1 January 2027) |
 | 0x40C4 | `VAR_PAVILION_VISITOR_WINS` (a variable) | A bit for each visitor's challenge won, JANINE bit 0 to KAREN bit 8 (1 January 2027) |
 | 0x40C5 | `VAR_PAVILION_PRIZES_OWED` (a variable) | A bit for each prize the man is keeping, BROCK bit 0 to KAREN bit 15 (1 January 2027). **Next free variable: 0x40C6** |

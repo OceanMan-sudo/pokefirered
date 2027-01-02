@@ -1,6 +1,6 @@
 # The remaining legends: HO-OH, LUGIA and MEWTWO
 
-**State (1 January 2027): HO-OH and LUGIA are built as boss battles, waiting for the owner's test. NEXT: MEWTWO ("we'll tackle in a second"): ask for his ideas first; nothing changed there yet.**
+**State (1 January 2027): HO-OH, LUGIA and MEWTWO are built as boss battles, waiting for the owner's test. NEXT: CERULEAN CAVE's wild tables (he fills in the blanks) and items.**
 
 ## HO-OH and LUGIA as boss battles (owner, built 1 January 2027, waiting for his test)
 - Both Lv 75, double omniboost, SAFEGUARD and MIST that never wear off (`IsVeiledBoss`, shared with RAYQUAZA).
@@ -11,12 +11,19 @@
 - Played in an emulator: level, item, moves, boosts, song and no weather for both; MIST and SAFEGUARD after eight turns (HO-OH); back after running; worn down and refused, gone until the Hall of Fame; caught. RAYQUAZA's new level was built, not replayed.
 - Debug menu: LEGENDARY > LUGIA / HO-OH.
 
-## MEWTWO and CERULEAN CAVE (talked about 1 January 2027, nothing changed yet)
-- Owner: "I think we just need to look at the encounter tables and items." Waiting for his answers: wild tables and levels, which items to swap, and whether MEWTWO becomes a boss battle.
-- The cave opens when CELIO gets the SAPPHIRE (`FLAG_HIDE_CERULEAN_CAVE_GUARD`, One Island POKeMON CENTER), as in FireRed.
-- Found: knocking MEWTWO out sets `FLAG_FOUGHT_MEWTWO` and nothing clears it (not in `EventScript_ResetLegendaries`), so it is gone for good, unlike the other legends. Told to the owner.
+## MEWTWO as a boss battle (owner, built 1 January 2027, waiting for his test)
+- Lv 80, double omniboost, SAFEGUARD and MIST all battle, SITRUS BERRY; PSYCHIC, FIRE BLAST, THUNDERBOLT, ICE BEAM. Its "Mew!" scene and song stay.
+- Behaves like the others: stays if the player runs or loses; worn down but not caught, it leaves until the next Hall of Fame (`FLAG_MEWTWO_FLEW_AWAY`; before, a knocked-out MEWTWO was gone for good). `FLAG_FOUGHT_MEWTWO` now means caught.
+- Played in an emulator: setup, song, no lasting effects, back after running, refused and gone until the Hall of Fame, caught.
+- Found in the test and fixed: worn down to 1 HP in one hit, it still ate its SITRUS BERRY after "It can't fight any longer!". A worn-down boss no longer uses a healing berry (`src/battle_util.c`). The berry restores 30 HP.
+- Debug menu: LEGENDARY > MEWTWO.
 
-## As they were before (MEWTWO still is)
+## CERULEAN CAVE (nothing changed yet)
+- It opens when CELIO gets the SAPPHIRE (`FLAG_HIDE_CERULEAN_CAVE_GUARD`), as in FireRed.
+- **Wild tables:** the owner fills in blank tables himself (given to him 1 January). Claude's levels: 1F 52-56, 2F 54-58, B1F 56-62; surfing 50-58; ROCK SMASH 50-58; OLD ROD 30-35, GOOD ROD 40-45, SUPER ROD 45-55. One shared water table for 1F and B1F and one ROCK SMASH table for all three floors were suggested.
+- **Items:** Claude suggested swapping only the MAX ELIXIR (1F) and PP UP (2F); he hasn't answered.
+
+## As they were before
 - All three were FireRed's own encounters at level 70: no boss fight (omniboost, worn down to 1 HP, then any ball), unlike the birds, the beasts, GROUDON, KYOGRE, RAYQUAZA and DEOXYS. They already share the song Second Dark Matter Battle (not yet reported as tested for LUGIA and HO-OH).
 - **HO-OH:** NAVEL ROCK, summit. **LUGIA:** NAVEL ROCK, base. Reached with the MYSTIC TICKET from the Route 5 card shop's quest, once the player has the RAINBOW PASS. NAVEL ROCK has no trainers and no wild POKeMON.
 - **MEWTWO:** CERULEAN CAVE B1F. The cave still has FireRed's wild tables (1F 46-61, 2F 49-64, B1F 52-67) and its water waits for this visit ([water notes](2026-12-24_water_encounters.md)). Filler in its item balls: MAX ELIXIR (1F), PP UP (2F).

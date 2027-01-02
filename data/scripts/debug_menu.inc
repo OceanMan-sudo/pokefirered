@@ -1258,6 +1258,7 @@ EventScript_DebugLegendDusclops::
 
 EventScript_DebugLegendMewtwo::
 	clearflag FLAG_FOUGHT_MEWTWO
+	clearflag FLAG_MEWTWO_FLEW_AWAY
 	call EventScript_DebugBeforeWarp
 	warp MAP_CERULEAN_CAVE_B1F, 7, 14
 	waitstate

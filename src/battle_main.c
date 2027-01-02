@@ -3125,7 +3125,7 @@ static void TryDoEventsBeforeFirstTurn(void)
                 gBattleMons[boss].statStages[i] = MAX_STAT_STAGE;
         }
         gBattlerAttacker = boss;
-        // RAYQUAZA, HO-OH and LUGIA have SAFEGUARD and MIST for the whole battle (see ENDTURN_MIST and ENDTURN_SAFEGUARD, src/battle_util.c)
+        // RAYQUAZA, HO-OH, LUGIA and MEWTWO have SAFEGUARD and MIST for the whole battle (see ENDTURN_MIST and ENDTURN_SAFEGUARD, src/battle_util.c)
         if (IsVeiledBoss())
         {
             gSideStatuses[B_SIDE_OPPONENT] |= SIDE_STATUS_MIST | SIDE_STATUS_SAFEGUARD;

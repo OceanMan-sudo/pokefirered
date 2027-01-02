@@ -18,9 +18,12 @@ CeruleanCave_B1F_OnTransition::
 	end
 
 CeruleanCave_B1F_EventScript_ShowMewtwo::
+	goto_if_set FLAG_MEWTWO_FLEW_AWAY, EventScript_Return
 	clearflag FLAG_HIDE_MEWTWO
 	return
 
+@ MEWTWO is a boss battle (owner, 1 January 2027), like the other legends: FLAG_BOSS_BATTLE, IsBossBattle in src/battle_util.c.
+@ SAFEGUARD and MIST last all battle (IsVeiledBoss). FLAG_FOUGHT_MEWTWO: caught.
 CeruleanCave_B1F_EventScript_Mewtwo::
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
@@ -34,22 +37,38 @@ CeruleanCave_B1F_EventScript_Mewtwo::
 	delay 20
 	playbgm MUS_ENCOUNTER_GYM_LEADER, 0
 	waitbuttonpress
-	setwildbattle SPECIES_MEWTWO, 70
+	setwildbattle SPECIES_MEWTWO, 80, ITEM_SITRUS_BERRY
+	setvar VAR_0x8004, MOVE_PSYCHIC
+	setvar VAR_0x8005, MOVE_FIRE_BLAST
+	setvar VAR_0x8006, MOVE_THUNDERBOLT
+	setvar VAR_0x8007, MOVE_ICE_BEAM
+	special SetWildMonMovesFromVars
+	clearflag FLAG_BOSS_EXHAUSTED
+	setflag FLAG_BOSS_BATTLE
 	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	special StartLegendaryBattle
 	waitstate
 	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	clearflag FLAG_BOSS_BATTLE
 	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, CeruleanCave_B1F_EventScript_CaughtMewtwo
+	goto_if_set FLAG_BOSS_EXHAUSTED, CeruleanCave_B1F_EventScript_DefeatedMewtwo
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, CeruleanCave_B1F_EventScript_DefeatedMewtwo
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, CeruleanCave_B1F_EventScript_RanFromMewtwo
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, CeruleanCave_B1F_EventScript_RanFromMewtwo
+	goto CeruleanCave_B1F_EventScript_RanFromMewtwo
+	end
+
+CeruleanCave_B1F_EventScript_CaughtMewtwo::
+	clearflag FLAG_BOSS_EXHAUSTED
 	setflag FLAG_FOUGHT_MEWTWO
 	release
 	end
 
+@ Worn down but not caught: it comes back after the next Hall of Fame (EventScript_ResetLegendaries)
 CeruleanCave_B1F_EventScript_DefeatedMewtwo::
-	setflag FLAG_FOUGHT_MEWTWO
-	goto EventScript_RemoveStaticMon
+	clearflag FLAG_BOSS_EXHAUSTED
+	setflag FLAG_MEWTWO_FLEW_AWAY
+	setvar VAR_0x8004, SPECIES_MEWTWO
+	goto EventScript_MonFlewAway
 	end
 
 CeruleanCave_B1F_EventScript_RanFromMewtwo::

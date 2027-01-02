@@ -2808,6 +2808,9 @@ static u8 TryPinchBerryAfterHit(u8 battlerId, u8 holdEffect, u8 param)
     case HOLD_EFFECT_CONFUSE_SWEET:
     case HOLD_EFFECT_CONFUSE_BITTER:
     case HOLD_EFFECT_CONFUSE_SOUR:
+        // A worn-down boss doesn't heal itself (MEWTWO's SITRUS BERRY, 1 January 2027)
+        if (IsBossExhausted() && IsBossBattler(battlerId))
+            return ITEM_NO_EFFECT;
         // A move with no effect skips the HP update, so leave those to the end of the turn
         if (mon->hp > mon->maxHP / 2 || mon->hp == mon->maxHP || (gMoveResultFlags & MOVE_RESULT_NO_EFFECT))
             return ITEM_NO_EFFECT;
@@ -2985,7 +2988,8 @@ u8 ItemBattleEffects(u8 caseID, u8 battlerId, bool8 moveTurn)
             switch (battlerHoldEffect)
             {
             case HOLD_EFFECT_RESTORE_HP:
-                if (gBattleMons[battlerId].hp <= gBattleMons[battlerId].maxHP / 2 && !moveTurn)
+                if (gBattleMons[battlerId].hp <= gBattleMons[battlerId].maxHP / 2 && !moveTurn
+                    && !(IsBossExhausted() && IsBossBattler(battlerId)))
                 {
                     gBattleMoveDamage = battlerHoldEffectParam;
                     if (gBattleMons[battlerId].hp + battlerHoldEffectParam > gBattleMons[battlerId].maxHP)
@@ -3770,7 +3774,8 @@ bool8 IsBossExhausted(void)
     return IsBossBattle() && gBattleStruct->bossExhausted;
 }
 
-// SAFEGUARD and MIST never wear off: SKY PILLAR's RAYQUAZA (28 December 2026), NAVEL ROCK's HO-OH and LUGIA (1 January 2027)
+// SAFEGUARD and MIST never wear off: SKY PILLAR's RAYQUAZA (28 December 2026), NAVEL ROCK's HO-OH and LUGIA
+// and CERULEAN CAVE's MEWTWO (1 January 2027)
 bool8 IsVeiledBoss(void)
 {
     u16 species;
@@ -3778,7 +3783,8 @@ bool8 IsVeiledBoss(void)
     if (!IsBossBattle())
         return FALSE;
     species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
-    return species == SPECIES_RAYQUAZA || species == SPECIES_HO_OH || species == SPECIES_LUGIA;
+    return species == SPECIES_RAYQUAZA || species == SPECIES_HO_OH || species == SPECIES_LUGIA
+        || species == SPECIES_MEWTWO;
 }
 
 // CRYSTALMERE (29 December 2026): MIST never wears off

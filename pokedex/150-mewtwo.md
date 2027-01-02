@@ -25,7 +25,7 @@ Does not evolve.
 
 ## Where to find it (FireRed)
 
-- Battle: Cerulean Cave B1F, level 70
+- Battle: Cerulean Cave B1F, level 80
 
 ## Level-up moves
 
