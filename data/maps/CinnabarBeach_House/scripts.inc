@@ -161,14 +161,14 @@ CinnabarBeach_House_EventScript_Prize_2:
 
 CinnabarBeach_House_EventScript_Prize_3:
 # 78 "data/maps/CinnabarBeach_House/scripts.pory"
-	setvar VAR_TEMP_2, ITEM_LUM_BERRY
+	setvar VAR_TEMP_2, ITEM_SITRUS_BERRY
 # 79 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_Prize_Text_1
 	goto CinnabarBeach_House_EventScript_Prize_1
 
 CinnabarBeach_House_EventScript_Prize_4:
 # 81 "data/maps/CinnabarBeach_House/scripts.pory"
-	setvar VAR_TEMP_2, ITEM_SITRUS_BERRY
+	setvar VAR_TEMP_2, ITEM_LUM_BERRY
 # 82 "data/maps/CinnabarBeach_House/scripts.pory"
 	msgbox CinnabarBeach_House_EventScript_Prize_Text_2
 	goto CinnabarBeach_House_EventScript_Prize_1

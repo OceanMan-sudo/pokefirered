@@ -66,19 +66,19 @@ script CinnabarBeach_House_EventScript_OfferRide {
 
 # A berry for every ride that reaches the goal (owner, 1 January 2027). Scores: PIKACHU left alone about 1,200, a casual
 # player 2,200 to 3,500, a good one 4,000 to 5,000 (Claude's test players)
-const SCORE_SITRUS = 2500
-const SCORE_LUM = 3500
+const SCORE_LUM = 2500
+const SCORE_SITRUS = 3500
 const SCORE_STARF = 5000
 
 script CinnabarBeach_House_EventScript_Prize {
     if (var(VAR_TEMP_1) >= SCORE_STARF) {
         setvar(VAR_TEMP_2, ITEM_STARF_BERRY)
         msgbox(format("PUKA and I have never seen a ride like that! You get the best snack in the house!", 200))
-    } elif (var(VAR_TEMP_1) >= SCORE_LUM) {
-        setvar(VAR_TEMP_2, ITEM_LUM_BERRY)
-        msgbox(format("That was totally rad! You've earned something special.", 200))
     } elif (var(VAR_TEMP_1) >= SCORE_SITRUS) {
         setvar(VAR_TEMP_2, ITEM_SITRUS_BERRY)
+        msgbox(format("That was totally rad! You've earned something special.", 200))
+    } elif (var(VAR_TEMP_1) >= SCORE_LUM) {
+        setvar(VAR_TEMP_2, ITEM_LUM_BERRY)
         msgbox(format("Smooth ride! Here, have a snack.", 200))
     } else {
         setvar(VAR_TEMP_2, ITEM_ORAN_BERRY)
