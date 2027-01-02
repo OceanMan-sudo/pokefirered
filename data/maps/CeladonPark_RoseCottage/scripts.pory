@@ -1525,7 +1525,7 @@ script RoseCourt_EventScript_LeaderArrives {
     fadescreen(FADE_TO_BLACK)
     applymovement(OBJ_EVENT_ID_PLAYER, RoseCourt_Movement_PlayerToCourt)
     textcolor(NPC_TEXT_COLOR_NEUTRAL)
-    msgbox("…a short while later.")
+    msgbox("…A short while later.")
     closemessage
     waitmovement(OBJ_EVENT_ID_PLAYER)
     # The camera shows the whole court, centred (owner, 31 December): two squares above the player, still in the dark

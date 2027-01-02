@@ -3959,7 +3959,7 @@ RoseCourt_EventScript_Karen_Text_2:
 
 RoseCourt_EventScript_LeaderArrives_Text_0:
 # 1528 "data/maps/CeladonPark_RoseCottage/scripts.pory"
-	.string "…a short while later.$"
+	.string "…A short while later.$"
 
 RoseCourt_Text_VisitorsJoin::
 # 270 "data/maps/CeladonPark_RoseCottage/scripts.pory"

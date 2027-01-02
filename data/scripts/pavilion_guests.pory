@@ -104,7 +104,7 @@ script PavilionGuests_EventScript_Karen {
     msgbox(format("Fufufu… I was hoping you'd say that.\pLet's see what sort of TRAINER has conquered the INDIGO LEAGUE!", 200))
     closemessage
     trainerbattle_no_intro(TRAINER_ELITE_FOUR_KAREN, PavilionGuests_Text_KarenDefeat)
-    msgbox(format("Strong POKéMON. Weak POKéMON.\pI've always found it rather silly how readily TRAINERS make that distinction.\pI'd much sooner earn a victory alongside the POKéMON I love.\pLooking at you and your POKéMON, I suspect you understand that quite well.", 200))
+    msgbox(format("Strong POKéMON. Weak POKéMON.\pThat is only the selfish perception of people.\pTruly skilled TRAINERS should try to win with their favorites.\pLooking at you and your POKéMON, I suspect you understand that quite well.", 200))
     release
     end
 }

@@ -82,6 +82,8 @@
 - The item ball the owner put on the Celadon roof at (3, 17) is a FAIRY FEATHER (owner; flag 0x225).
 - Their BATTLE PAVILION teams and lines came the same day: [below](#phoebe-bugsy-and-karen-at-the-battle-pavilion-built-1-january-2027-waiting-for-the-owners-test).
 
+- **After his first test (1 January):** KAREN's line right after the battle is his new one ("Strong POKéMON. Weak POKéMON…"); the line between a phone call and the arrival starts with a capital: "…A short while later."
+
 ## Stolen items at the BATTLE PAVILION (owner, built 1 January 2027, waiting for his test)
 - The owner noticed THIEF could farm the leaders' and visitors' items by calling them again and again. Now an item taken there with THIEF, COVET or TRICK is only borrowed: it works for the rest of the battle, and when the battle ends (won or lost, before PICKUP) each POKeMON involved holds again what it held before. An item given away with TRICK comes back. Items used up without a swap stay used up, as before.
 - Only phone battles in the PAVILION. The special challenges already gave everything back. Everywhere else nothing changed (checked with BUGSY in Pewter), so the first battles with the three, VS SEEKER rematches and the League still let you keep a stolen item.
@@ -140,7 +142,7 @@ The owner left the dialogue of the challenge man, the GYM GUY and the seller to 
 - **Shopkeeper at (13, 4) facing left** (owner), next to the man; talk to her from (11, 4).
 - Shop prices: the eight visitors' items 10,000 each, LUCKY EGG 20,000. They now sell for half of that.
 - **Trophies and trainer card star:** see [below](#the-two-trophies-and-the-trainer-card-star-built-1-january-2027-waiting-for-the-owners-test).
-- Debug menu, PROGRESS > BATTLE PAVILION: VISITORS BEATEN (all nine; skips BRENDAN's and MAY's gifts, so not on his real save) and WIN A VISITOR (the next one's challenge, won).
+- Debug menu, PROGRESS > BATTLE PAVILION (1 January, second round): EVERYTHING WON (every number and challenge: both cups, PORYGON, the star, no prizes) and ALL 9 VISITOR NUMBERS (was VISITORS BEATEN; skips BRENDAN's and MAY's gifts, so not on his real save) and WIN A VISITOR (the next one's challenge, won).
 - Checked in an emulator: man first then the ninth visitor; all nine before the man; leaders' set first; visitors' set first; both finished; winning and losing again; a full Bag with two prizes waiting; a real trip to BROCK, won and lost; both stocks; the phone's menus; the new debug options. Not checked: a full Bag with a GOLD CAP (same script as the others).
 
 ### The nine challenges (owner's sheet "Visitor Challenges", built 1 January 2027, waiting for his test)

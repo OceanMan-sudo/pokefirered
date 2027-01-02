@@ -1096,7 +1096,7 @@ EventScript_DebugPavilion::
 	settrainerflag TRAINER_GYM_CHALLENGE_KOGA
 	settrainerflag TRAINER_GYM_CHALLENGE_SABRINA
 	settrainerflag TRAINER_GYM_CHALLENGE_BLAINE
-	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_PavilionScene, DebugMenu_Text_PavilionFirst, DebugMenu_Text_PavilionWin, DebugMenu_Text_PavilionLose, DebugMenu_Text_PavilionAllWon, DebugMenu_Text_PavilionVisitors, DebugMenu_Text_PavilionWinVisitor, DebugMenu_Text_Back
+	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, DebugMenu_Text_PavilionScene, DebugMenu_Text_PavilionFirst, DebugMenu_Text_PavilionWin, DebugMenu_Text_PavilionLose, DebugMenu_Text_PavilionAllWon, DebugMenu_Text_PavilionVisitors, DebugMenu_Text_PavilionWinVisitor, DebugMenu_Text_PavilionEverything, DebugMenu_Text_Back
 	goto_if_eq VAR_RESULT, 0, EventScript_DebugPavilionScene
 	goto_if_eq VAR_RESULT, 1, EventScript_DebugPavilionFirst
 	goto_if_eq VAR_RESULT, 2, EventScript_DebugPavilionWin
@@ -1104,6 +1104,7 @@ EventScript_DebugPavilion::
 	goto_if_eq VAR_RESULT, 4, EventScript_DebugPavilionAllWon
 	goto_if_eq VAR_RESULT, 5, EventScript_DebugPavilionVisitors
 	goto_if_eq VAR_RESULT, 6, EventScript_DebugPavilionWinVisitor
+	goto_if_eq VAR_RESULT, 7, EventScript_DebugPavilionEverything
 	goto EventScript_DebugProgress
 
 EventScript_DebugPavilionScene::
@@ -1157,9 +1158,19 @@ EventScript_DebugPavilionAllWon::
 	releaseall
 	end
 
-@ All nine visitors beaten in their own places. After the man's first talk, he calls the player over on entering.
+@ All nine visitors' numbers: beaten in their own places. After the man's first talk, he calls the player over on entering.
 @ BRENDAN's and MAY's gifts are skipped: only for a save made for testing
 EventScript_DebugPavilionVisitors::
+	call EventScript_DebugPavilionNineNumbers
+	clearflag FLAG_PAVILION_VISITORS_OFFERED
+	setvar VAR_PAVILION_CHALLENGE, 0
+	call EventScript_DebugBeforeWarp
+	warp MAP_CELADON_PARK_ROSE_COTTAGE, 12, 10
+	waitstate
+	releaseall
+	end
+
+EventScript_DebugPavilionNineNumbers::
 	settrainerflag TRAINER_KUNOICHI_JANINE
 	settrainerflag TRAINER_LANCE_AND_CLAIR
 	settrainerflag TRAINER_LEADER_BRAWLY
@@ -1169,13 +1180,18 @@ EventScript_DebugPavilionVisitors::
 	settrainerflag TRAINER_ELITE_FOUR_KAREN
 	setvar VAR_BRENDAN_SCENE, 3
 	setvar VAR_MAY_SCENE, 3
-	clearflag FLAG_PAVILION_VISITORS_OFFERED
-	setvar VAR_PAVILION_CHALLENGE, 0
-	call EventScript_DebugBeforeWarp
-	warp MAP_CELADON_PARK_ROSE_COTTAGE, 12, 10
-	waitstate
-	releaseall
-	end
+	return
+
+@ Every number and every challenge: both cups, both stocks in the shop, the trainer card star and PORYGON, whose first
+@ lines play again. No prizes. BRENDAN's and MAY's gifts are skipped here too
+EventScript_DebugPavilionEverything::
+	call EventScript_DebugPavilionNineNumbers
+	setflag FLAG_PAVILION_VISITORS_OFFERED
+	setvar VAR_PAVILION_VISITOR_WINS, 511
+	setvar VAR_PAVILION_PRIZES_OWED, 0
+	clearflag FLAG_PAVILION_GYM_GUY_ON_PORYGON
+	clearflag FLAG_PAVILION_PORYGON_MET
+	goto EventScript_DebugPavilionAllWon
 
 @ Back from the next visitor's challenge, won
 EventScript_DebugPavilionWinVisitor::
@@ -2037,7 +2053,10 @@ DebugMenu_Text_PavilionFirst::
 	.string "RESET, FIRST VISIT$"
 
 DebugMenu_Text_PavilionVisitors::
-	.string "VISITORS BEATEN$"
+	.string "ALL 9 VISITOR NUMBERS$"
+
+DebugMenu_Text_PavilionEverything::
+	.string "EVERYTHING WON$"
 
 DebugMenu_Text_PavilionWinVisitor::
 	.string "WIN A VISITOR$"
