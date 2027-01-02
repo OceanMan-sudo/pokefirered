@@ -27,6 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave 1F | Surfing | 52–56 | 15% |
+| Cerulean Cave B1F | Surfing | 52–56 | 15% |
 | One Island | Super Rod | 35–39 | 40% |
 | One Island Kindle Road | Super Rod | 35–39 | 40% |
 | One Island Treasure Beach | Grass | 40–41 | 14% |

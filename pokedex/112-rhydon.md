@@ -27,6 +27,9 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave 1F | Rock Smash | 55–58 | 10% |
+| Cerulean Cave 2F | Rock Smash | 55–58 | 10% |
+| Cerulean Cave B1F | Rock Smash | 55–58 | 10% |
 | Victory Road 3F | Grass | 48 | 10% |
 
 ## Level-up moves

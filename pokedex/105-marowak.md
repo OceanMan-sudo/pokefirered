@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave 2F | Grass | 55–57 | 15% |
 | Mt. Ember Summit Path 1F | Grass | 39–41 | 14% |
 | Mt. Ember Summit Path 2F | Grass | 39–41 | 14% |
 | Mt. Ember Summit Path 3F | Grass | 39–41 | 14% |

@@ -28,8 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 2F | Grass | 55–64 | 11% |
-| Cerulean Cave B1F | Grass | 58–67 | 25% |
+| Cerulean Cave 1F | Grass | 53–55 | 15% |
 
 ## Level-up moves
 

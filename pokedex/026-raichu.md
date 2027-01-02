@@ -26,7 +26,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Pikachu.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Cerulean Cave 2F | Grass | 56–58 | 10% |
 
 ## Level-up moves
 

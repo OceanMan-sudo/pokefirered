@@ -28,6 +28,10 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave 1F | Super Rod | 45–50 | 40% |
+| Cerulean Cave 1F | Surfing | 50–54 | 20% |
+| Cerulean Cave B1F | Super Rod | 45–50 | 40% |
+| Cerulean Cave B1F | Surfing | 50–54 | 20% |
 | Route 23 | Super Rod | 40–44 | 20% |
 | Route 23 | Surfing | 44–46 | 15% |
 

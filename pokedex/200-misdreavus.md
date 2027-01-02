@@ -27,6 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave 1F | Grass | 55–56 | 5% |
 | Pokémon Tower 4F | Grass | 20–25 | 20% |
 | Pokémon Tower 5F | Grass | 20–25 | 20% |
 | Pokémon Tower 6F | Grass | 22–27 | 30% |

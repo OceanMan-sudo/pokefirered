@@ -28,9 +28,10 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Rock Smash | 40–55 | 35% |
-| Cerulean Cave 2F | Rock Smash | 45–60 | 35% |
-| Cerulean Cave B1F | Rock Smash | 50–65 | 35% |
+| Cerulean Cave 1F | Rock Smash | 50–54 | 60% |
+| Cerulean Cave 2F | Grass | 54–56 | 30% |
+| Cerulean Cave 2F | Rock Smash | 50–54 | 60% |
+| Cerulean Cave B1F | Rock Smash | 50–54 | 60% |
 | Mt. Ember Exterior | Grass | 38–40 | 30% |
 | Mt. Ember Exterior | Rock Smash | 37–40 | 60% |
 | Mt. Ember Summit Path 1F | Grass | 38–40 | 20% |

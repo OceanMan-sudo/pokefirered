@@ -27,7 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Grass | 52–61 | 11% |
+| Cerulean Cave B1F | Grass | 56–58 | 20% |
 | One Island Kindle Road | Grass | 38–40 | 20% |
 | Route 23 | Grass | 45–46 | 20% |
 

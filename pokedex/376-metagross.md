@@ -97,6 +97,6 @@ See the first stage of its family.
 
 ## Changed from FireRed
 
-- **Level-up moves:** rebuilt
+- **Level-up moves:** rebuilt; added Psycho Power
 - **TMs and HMs:** added TM01 Focus Punch, TM43 Bulldoze; removed TM15 Hyper Beam, TM21 Frustration, TM43 Secret Power
 - **Tutor moves:** added Ice Punch, Icy Wind, Iron Head, Shadow Claw, Thunderpunch, Trick

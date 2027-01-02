@@ -13,7 +13,7 @@ The owner wants nearby places to share one water table per region. One region at
 | South sea | Cinnabar Island, Routes 19, 20, 21 | **In the game 24 December** (not tested; the routes keep their own surfing tables) |
 | Celadon's pond | Celadon City | **In the game 24 December** (not tested) |
 | Route 23 | Route 23 | **In the game 24 December** (not tested; surfing done 23 December) |
-| Cerulean Cave | 1F and B1F | Everything; waits until we get there (owner) |
+| Cerulean Cave | 1F and B1F | **In the game 1 January 2027** ([tables](2027-01-01_last_legends.md)) |
 | Islands 1-3 | One Island, Kindle Road, Treasure Beach, Bond Bridge | **In the game 24 December** (not tested) |
 | Berry Forest | Three Island | **In the game 24 December** (not tested) |
 | Cape Brink | Two Island | **In the game 24 December** (not tested) |

@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave 1F | Grass | 52–54 | 20% |
 | Route 23 | Grass | 44 | 20% |
 
 ## Level-up moves

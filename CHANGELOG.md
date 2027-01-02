@@ -8,6 +8,7 @@ Compared with the original decompilation at commit `539ed3616` (29 August 2024).
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
 ## Reference files
+- **CERULEAN CAVE wild tables (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_last_legends.md)):** new walking, ROCK SMASH, surfing and fishing tables, Lv 50-62 (rods 30-54 and a 1% SEAKING at Lv 99). Checked in an emulator. *Not yet tested by the owner.*
 - **CERULEAN CAVE items (1 January 2027, owner):** WIDE LENS on 1F (was MAX ELIXIR), GOLD CAP on 2F (was PP UP). Checked in an emulator.
 - **SITRUS BERRY restores 1/4 of max HP (1 January 2027, owner):** held or used from the Bag, instead of 30 HP; it heals more than before only above 120 max HP. Checked in an emulator. *Not yet tested by the owner.*
 - **MEWTWO is a boss battle (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_last_legends.md)):** Lv 80, double omniboost, SAFEGUARD and MIST, SITRUS BERRY, set moves; it now comes back after a Hall of Fame until caught. Checked in an emulator. *Not yet tested by the owner.*

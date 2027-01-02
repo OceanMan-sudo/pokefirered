@@ -27,6 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave 2F | Grass | 55–57 | 20% |
 | Route 15 | Grass | 30–34 | 10% |
 | Safari Zone Center | Grass | 31 | 10% |
 | Safari Zone West | Grass | 31–33 | 5% |

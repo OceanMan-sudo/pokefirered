@@ -27,6 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave B1F | Grass | 57–59 | 15% |
 | Safari Zone East (Hoenn Safari) | Grass | 50 | 5% |
 
 ## Level-up moves

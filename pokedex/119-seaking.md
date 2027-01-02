@@ -28,6 +28,10 @@
 | Place | Method | Levels | Chance |
 |---|---|---|---|
 | Celadon City | Super Rod | 25–31 | 80% |
+| Cerulean Cave 1F | Super Rod | 99 | 1% |
+| Cerulean Cave 1F | Surfing | 56–58 | 5% |
+| Cerulean Cave B1F | Super Rod | 99 | 1% |
+| Cerulean Cave B1F | Surfing | 56–58 | 5% |
 | Cerulean City | Super Rod | 30–35 | 15% |
 | Crystalmere | Super Rod | 34–40 | 5% |
 | Pallet Town | Super Rod | 34–40 | 5% |

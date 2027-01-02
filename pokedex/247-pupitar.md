@@ -28,6 +28,9 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave 1F | Rock Smash | 52–56 | 30% |
+| Cerulean Cave 2F | Rock Smash | 52–56 | 30% |
+| Cerulean Cave B1F | Rock Smash | 52–56 | 30% |
 | Victory Road 2F | Grass | 46–49 | 5% |
 | Victory Road 3F | Grass | 48–49 | 5% |
 

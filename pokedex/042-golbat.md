@@ -28,9 +28,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Grass | 46–55 | 14% |
-| Cerulean Cave 2F | Grass | 49–58 | 25% |
-| Cerulean Cave B1F | Grass | 52–61 | 11% |
+| Cerulean Cave 1F | Grass | 52–54 | 30% |
 | Seafoam Islands 1F | Grass | 34–38 | 20% |
 | Seafoam Islands B1F | Grass | 34–38 | 20% |
 | Seafoam Islands B2F | Grass | 34–38 | 20% |

@@ -27,9 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Grass | 58 | 5% |
-| Cerulean Cave 2F | Grass | 61 | 4% |
-| Cerulean Cave B1F | Grass | 64 | 4% |
+| Cerulean Cave B1F | Grass | 57–59 | 20% |
 
 - Battle: Power Plant, level 40
 - In-game trade for Raichu

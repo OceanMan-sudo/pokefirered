@@ -30,10 +30,8 @@
 | Celadon City | Good Rod | 20–24 | 60% |
 | Celadon City | Old Rod | 15–18 | 70% |
 | Celadon City | Surfing | 20–30 | 40% |
-| Cerulean Cave 1F | Good Rod | 5–15 | 20% |
-| Cerulean Cave 1F | Old Rod | 5 | 70% |
-| Cerulean Cave B1F | Good Rod | 5–15 | 20% |
-| Cerulean Cave B1F | Old Rod | 5 | 70% |
+| Cerulean Cave 1F | Old Rod | 30–35 | 100% |
+| Cerulean Cave B1F | Old Rod | 30–35 | 100% |
 | Cerulean City | Old Rod | 10–13 | 70% |
 | Crystalmere | Old Rod | 5–10 | 30% |
 | Five Island | Old Rod | 15–20 | 70% |

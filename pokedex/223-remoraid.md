@@ -27,8 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Old Rod | 5 | 30% |
-| Cerulean Cave B1F | Old Rod | 5 | 30% |
 | Cerulean City | Old Rod | 10–15 | 30% |
 | Cinnabar Beach | Old Rod | 15–20 | 30% |
 | Cinnabar Beach | Surfing | 34–38 | 20% |

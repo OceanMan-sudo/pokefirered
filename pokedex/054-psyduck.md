@@ -27,10 +27,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Super Rod | 15–35 | 5% |
-| Cerulean Cave 1F | Surfing | 30–50 | 60% |
-| Cerulean Cave B1F | Super Rod | 15–25 | 4% |
-| Cerulean Cave B1F | Surfing | 40–60 | 60% |
 | Cerulean City | Good Rod | 18–22 | 20% |
 | Cerulean City | Grass | 15–17 | 35% |
 | Cerulean City | Surfing | 20–30 | 40% |

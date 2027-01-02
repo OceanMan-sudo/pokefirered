@@ -29,10 +29,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Good Rod | 5–15 | 60% |
-| Cerulean Cave 1F | Super Rod | 15–25 | 40% |
-| Cerulean Cave B1F | Good Rod | 5–15 | 60% |
-| Cerulean Cave B1F | Super Rod | 15–25 | 40% |
 | Crystalmere | Old Rod | 5–10 | 70% |
 | Pallet Town | Old Rod | 5–10 | 70% |
 | Pallet Town | Surfing | 20–25 | 40% |

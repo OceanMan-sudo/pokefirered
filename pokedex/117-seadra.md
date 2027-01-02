@@ -28,6 +28,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
+| Cerulean Cave 1F | Surfing | 50–54 | 40% |
+| Cerulean Cave B1F | Surfing | 50–54 | 40% |
 | Cerulean City | Super Rod | 30–35 | 40% |
 | One Island | Super Rod | 35–39 | 40% |
 | One Island Kindle Road | Super Rod | 35–39 | 40% |

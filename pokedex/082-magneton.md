@@ -27,9 +27,7 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Grass | 49 | 20% |
-| Cerulean Cave 2F | Grass | 52 | 10% |
-| Cerulean Cave B1F | Grass | 55 | 10% |
+| Cerulean Cave 2F | Grass | 54–56 | 20% |
 | Power Plant | Grass | 36–38 | 10% |
 | Seaside Cavern | Grass | 41–43 | 10% |
 | Seaside Cavern Entrance | Grass | 41–43 | 10% |

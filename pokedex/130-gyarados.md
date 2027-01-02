@@ -27,8 +27,8 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Super Rod | 15–25 | 15% |
-| Cerulean Cave B1F | Super Rod | 15–35 | 16% |
+| Cerulean Cave 1F | Super Rod | 48–54 | 19% |
+| Cerulean Cave B1F | Super Rod | 48–54 | 19% |
 | Cerulean City | Super Rod | 34–40 | 5% |
 | One Island | Super Rod | 40–50 | 5% |
 | One Island Kindle Road | Super Rod | 40–50 | 5% |

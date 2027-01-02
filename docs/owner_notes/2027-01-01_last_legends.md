@@ -1,6 +1,6 @@
 # The remaining legends: HO-OH, LUGIA and MEWTWO
 
-**State (1 January 2027): HO-OH, LUGIA and MEWTWO are built as boss battles, waiting for the owner's test. NEXT: CERULEAN CAVE's wild tables (he fills in the blanks) and items.**
+**State (1 January 2027): all built, waiting for the owner's test: HO-OH, LUGIA and MEWTWO as boss battles, CERULEAN CAVE's wild tables and items.**
 
 ## HO-OH and LUGIA as boss battles (owner, built 1 January 2027, waiting for his test)
 - Both Lv 75, double omniboost, SAFEGUARD and MIST that never wear off (`IsVeiledBoss`, shared with RAYQUAZA).
@@ -18,9 +18,27 @@
 - Found in the test and fixed: worn down to 1 HP in one hit, it still ate its SITRUS BERRY after "It can't fight any longer!". A worn-down boss no longer uses a healing berry (`src/battle_util.c`). The SITRUS BERRY was changed the same day from 30 HP to a quarter of max HP (owner), about 68 HP for MEWTWO.
 - Debug menu: LEGENDARY > MEWTWO.
 
-## CERULEAN CAVE (items done, wild tables to come)
+## CERULEAN CAVE (built 1 January 2027, waiting for the owner's test)
 - It opens when CELIO gets the SAPPHIRE (`FLAG_HIDE_CERULEAN_CAVE_GUARD`), as in FireRed.
-- **Wild tables:** the owner fills in blank tables himself (given to him 1 January). Claude's levels: 1F 52-56, 2F 54-58, B1F 56-62; surfing 50-58; ROCK SMASH 50-58; OLD ROD 30-35, GOOD ROD 40-45, SUPER ROD 45-55. One shared water table for 1F and B1F and one ROCK SMASH table for all three floors were suggested.
+- **Wild tables (owner's, in the game 1 January 2027, FireRed tables only):**
+
+| Chance | 1F | 2F | B1F |
+|---|---|---|---|
+| 30% | GOLBAT 52-54 | GRAVELER 54-56 | MACHOKE 56-58 |
+| 20% | ARBOK 52-54 | MAGNETON 54-56 | PRIMEAPE 56-58 |
+| 20% | SANDSLASH 53-55 | VENOMOTH 55-57 | ELECTRODE 57-59 |
+| 15% | KADABRA 53-55 | MAROWAK 55-57 | ABSOL 57-59 |
+| 10% | PARASECT 54-56 | RAICHU 56-58 | WOBBUFFET 58-60 |
+| 5% | MISDREAVUS 55-56 | WIGGLYTUFF 57-58 | DITTO 60-62 |
+
+| Way | Table |
+|---|---|
+| ROCK SMASH (all floors) | GRAVELER 50-54 60%, PUPITAR 52-56 30%, RHYDON 55-58 10% |
+| Surfing (1F, B1F) | SEADRA 50-54 40%, SLOWBRO 50-54 20%, GOLDUCK 52-56 20%, KINGLER 52-56 15%, SEAKING 56-58 5% |
+| OLD ROD | GOLDEEN 30-35 |
+| GOOD ROD | GOLDUCK 40-45 60%, POLIWHIRL 40-45 40% |
+| SUPER ROD | SLOWBRO 45-50 40%, SLOWKING 45-50 40%, GYARADOS 48-52 15%, GYARADOS 50-54 4%, SEAKING **99** 1% (his number) |
+
 - **Items (owner, built 1 January 2027):** 1F MAX ELIXIR (25, 5) is now a WIDE LENS, 2F PP UP (9, 18) a GOLD CAP, both with new flags, so they are there on a save that took the old item. The rest stays. Picked up in an emulator.
 
 ## As they were before

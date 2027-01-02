@@ -27,9 +27,7 @@ Does not evolve.
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Grass | 52–61 | 11% |
-| Cerulean Cave 2F | Grass | 55–64 | 11% |
-| Cerulean Cave B1F | Grass | 58–67 | 25% |
+| Cerulean Cave B1F | Grass | 60–62 | 5% |
 | Pokémon Mansion B1F | Grass | 35–38 | 5% |
 | Route 15 | Grass | 25 | 5% |
 

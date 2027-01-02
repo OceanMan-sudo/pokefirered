@@ -224,7 +224,7 @@ Each area's full write-up is in its [owner notes](docs/owner_notes/) and in [CHA
 
 | Area | Now | Clean-up | Encounters | Teams |
 |---|---|---|---|---|
-| Cerulean Cave | Wild tables changed 0/3, Lv 46–67; surfing and rods also wait until then (owner, 24 December) | ☐ | ☐ | — |
+| Cerulean Cave | Wild tables (Lv 50–62), surfing, rods and two items in the game 1 January 2027, to test ([notes](docs/owner_notes/2027-01-01_last_legends.md)) | ☐ | ☐ | — |
 | Four Island | Rocket Lv 55 and all wild tables in 27 December, to test; the old Body Slam tutor teaches Iron Head for a WALREIN (27 December); Day Care replaced by BIRCH's lab 27 December | ☐ | ☐ | ☐ |
 | Five Island | Quests tested; trainers (50-56), wild tables (45-51) and items built and tested 27 December; ROCKET WAREHOUSE teams (57-61), police, music and REGISTEEL built 28 December, his fixes in, tested 28 December | ☐ | ☐ | ☐ |
 | Six Island | Grass tables (46–51), 12 trainers (17 cut, Lv 51–54), REGIROCK, the HERACROSS prizes, ALTERING CAVE and water tables built 27 December, tested 28 December, the rival's new lines and the BERRY HOUSE (28 December) ([notes](docs/owner_notes/2026-12-27_six_island.md)) | ✅ | ✅ | ✅ |

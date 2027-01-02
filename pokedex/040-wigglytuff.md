@@ -26,7 +26,9 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Jigglypuff.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Cerulean Cave 2F | Grass | 57–58 | 5% |
 
 ## Level-up moves
 

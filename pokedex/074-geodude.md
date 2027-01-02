@@ -28,9 +28,6 @@
 
 | Place | Method | Levels | Chance |
 |---|---|---|---|
-| Cerulean Cave 1F | Rock Smash | 30–50 | 65% |
-| Cerulean Cave 2F | Rock Smash | 35–55 | 65% |
-| Cerulean Cave B1F | Rock Smash | 40–60 | 65% |
 | Mt. Moon 1F | Grass | 8–10 | 25% |
 | Mt. Moon B2F | Grass | 9–10 | 30% |
 | Rock Tunnel 1F | Grass | 17–21 | 20% |

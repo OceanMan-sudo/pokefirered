@@ -26,7 +26,10 @@
 
 ## Where to find it (FireRed)
 
-Not found in the wild in FireRed. Evolve Slowpoke.
+| Place | Method | Levels | Chance |
+|---|---|---|---|
+| Cerulean Cave 1F | Super Rod | 45–50 | 40% |
+| Cerulean Cave B1F | Super Rod | 45–50 | 40% |
 
 ## Level-up moves
 
