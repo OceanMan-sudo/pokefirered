@@ -2790,6 +2790,21 @@ enum
 static EWRAM_DATA s32 sPinchBerrySavedDamage = 0;
 static EWRAM_DATA bool8 sPinchBerryRestoreDamage = FALSE;
 
+// SITRUS BERRY restores a quarter of the holder's max HP, as since Gen 4 (owner, 1 January 2027);
+// ORAN BERRY and BERRY JUICE restore a fixed amount
+static s32 GetHeldItemHealAmount(u8 battlerId, u8 param)
+{
+    s32 amount = param;
+
+    if (gBattleMons[battlerId].item == ITEM_SITRUS_BERRY)
+    {
+        amount = gBattleMons[battlerId].maxHP / 4;
+        if (amount == 0)
+            amount = 1;
+    }
+    return amount;
+}
+
 static u8 TryPinchBerryAfterHit(u8 battlerId, u8 holdEffect, u8 param)
 {
     u8 stat, flavor, i;
@@ -2818,7 +2833,7 @@ static u8 TryPinchBerryAfterHit(u8 battlerId, u8 holdEffect, u8 param)
         sPinchBerryRestoreDamage = TRUE;
         if (holdEffect == HOLD_EFFECT_RESTORE_HP)
         {
-            gBattleMoveDamage = param;
+            gBattleMoveDamage = GetHeldItemHealAmount(battlerId, param);
             script = BattleScript_BerryHealHPRet;
         }
         else
@@ -2991,8 +3006,8 @@ u8 ItemBattleEffects(u8 caseID, u8 battlerId, bool8 moveTurn)
                 if (gBattleMons[battlerId].hp <= gBattleMons[battlerId].maxHP / 2 && !moveTurn
                     && !(IsBossExhausted() && IsBossBattler(battlerId)))
                 {
-                    gBattleMoveDamage = battlerHoldEffectParam;
-                    if (gBattleMons[battlerId].hp + battlerHoldEffectParam > gBattleMons[battlerId].maxHP)
+                    gBattleMoveDamage = GetHeldItemHealAmount(battlerId, battlerHoldEffectParam);
+                    if (gBattleMons[battlerId].hp + gBattleMoveDamage > gBattleMons[battlerId].maxHP)
                         gBattleMoveDamage = gBattleMons[battlerId].maxHP - gBattleMons[battlerId].hp;
                     gBattleMoveDamage *= -1;
                     BattleScriptExecute(BattleScript_ItemHealHP_RemoveItem);

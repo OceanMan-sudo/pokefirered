@@ -15,7 +15,7 @@
 - Lv 80, double omniboost, SAFEGUARD and MIST all battle, SITRUS BERRY; PSYCHIC, FIRE BLAST, THUNDERBOLT, ICE BEAM. Its "Mew!" scene and song stay.
 - Behaves like the others: stays if the player runs or loses; worn down but not caught, it leaves until the next Hall of Fame (`FLAG_MEWTWO_FLEW_AWAY`; before, a knocked-out MEWTWO was gone for good). `FLAG_FOUGHT_MEWTWO` now means caught.
 - Played in an emulator: setup, song, no lasting effects, back after running, refused and gone until the Hall of Fame, caught.
-- Found in the test and fixed: worn down to 1 HP in one hit, it still ate its SITRUS BERRY after "It can't fight any longer!". A worn-down boss no longer uses a healing berry (`src/battle_util.c`). The berry restores 30 HP.
+- Found in the test and fixed: worn down to 1 HP in one hit, it still ate its SITRUS BERRY after "It can't fight any longer!". A worn-down boss no longer uses a healing berry (`src/battle_util.c`). The SITRUS BERRY was changed the same day from 30 HP to a quarter of max HP (owner), about 68 HP for MEWTWO.
 - Debug menu: LEGENDARY > MEWTWO.
 
 ## CERULEAN CAVE (nothing changed yet)

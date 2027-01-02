@@ -159,6 +159,7 @@ Pokémon with Sturdy as their first ability: Sudowoodo, Pineco, Forretress, Shuc
 - Enemy trainers never use items, including gym leaders and the League.
 - By default you cannot use your Bag in trainer battles either (see [Rules and settings](#rules-and-settings)).
 - **Quick escape** (below).
+- **SITRUS BERRY restores a quarter of max HP** (was 30 HP; 1 January 2027, owner), held or from the Bag, as since Gen 4.
 - **Berries work as soon as HP drops** (8 December): ORAN, SITRUS, FIGY and the pinch berries (LIECHI, GANLON, SALAC, PETAYA, APICOT, LANSAT, STARF) are eaten right after the move that brings HP low enough, as in later games, instead of waiting for the end of the turn. They still work at the end of the turn for HP lost other ways (poison, weather, Leech Seed). After a move that misses or has no effect, the healing berries wait for the end of the turn.
 
 ### Quick escape

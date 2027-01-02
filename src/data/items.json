@@ -2278,7 +2278,7 @@
       "price": 500,
       "holdEffect": "HOLD_EFFECT_RESTORE_HP",
       "holdEffectParam": 30,
-      "description_english": "When held by a POKéMON, it will be\\nused in battle to restore 30 HP.",
+      "description_english": "When held by a POKéMON, it will be\\nused to restore 1/4 of its max HP.",
       "importance": 0,
       "registrability": 0,
       "pocket": "POCKET_BERRY_POUCH",
