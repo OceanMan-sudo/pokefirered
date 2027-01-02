@@ -536,6 +536,9 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_MEWTWO                         0x1157
 #define OBJ_EVENT_PAL_TAG_LUGIA                          0x1158
 #define OBJ_EVENT_PAL_TAG_HO_OH                          0x1159
+#define OBJ_EVENT_PAL_TAG_SUICUNE_REFLECTION             0x115B
+#define OBJ_EVENT_PAL_TAG_LOTAD_REFLECTION               0x115C
+#define OBJ_EVENT_PAL_TAG_JIRACHI_REFLECTION             0x115E
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -621,6 +624,9 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_BlaineDisguise,          OBJ_EVENT_PAL_TAG_BLAINE_DISGUISE},
     {gObjectEventPal_Phoebe,                  OBJ_EVENT_PAL_TAG_PHOEBE},
     {gObjectEventPal_PhoebeReflection,        OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION},
+    {gObjectEventPal_SuicuneReflection,       OBJ_EVENT_PAL_TAG_SUICUNE_REFLECTION},
+    {gObjectEventPal_LotadReflection,         OBJ_EVENT_PAL_TAG_LOTAD_REFLECTION},
+    {gObjectEventPal_JirachiReflection,       OBJ_EVENT_PAL_TAG_JIRACHI_REFLECTION},
     {gObjectEventPal_Mewtwo,                  OBJ_EVENT_PAL_TAG_MEWTWO},
     {gObjectEventPal_Lugia,                   OBJ_EVENT_PAL_TAG_LUGIA},
     {gObjectEventPal_HoOh,                    OBJ_EVENT_PAL_TAG_HO_OH},
@@ -730,7 +736,8 @@ static const u16 sGreenNPCReflectionPaletteTags[] = {
 };
 
 // CAPE BRINK's pond. An own-palette sprite only mirrors properly with a mirror palette of its own (made by
-// dev_scripts/leader_steps/reflection.py): tag, set, line below, reflectionPaletteTag, and off the list in GetGroundEffectFlags_Reflection
+// dev_scripts/leader_steps/reflection.py): tag, set, line below, and off the list in GetGroundEffectFlags_Reflection. Leave its
+// reflectionPaletteTag at NONE: the mirror is loaded with the sprite, and loading it again whitens it in fog (SUICUNE)
 static const u16 sPhoebeReflectionPaletteTags[] = {
     OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION,
     OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION,
@@ -738,7 +745,23 @@ static const u16 sPhoebeReflectionPaletteTags[] = {
     OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION,
 };
 
+static const u16 sSuicuneReflectionPaletteTags[] = {
+    OBJ_EVENT_PAL_TAG_SUICUNE_REFLECTION,
+    OBJ_EVENT_PAL_TAG_SUICUNE_REFLECTION,
+    OBJ_EVENT_PAL_TAG_SUICUNE_REFLECTION,
+    OBJ_EVENT_PAL_TAG_SUICUNE_REFLECTION,
+};
+
+static const u16 sJirachiReflectionPaletteTags[] = {
+    OBJ_EVENT_PAL_TAG_JIRACHI_REFLECTION,
+    OBJ_EVENT_PAL_TAG_JIRACHI_REFLECTION,
+    OBJ_EVENT_PAL_TAG_JIRACHI_REFLECTION,
+    OBJ_EVENT_PAL_TAG_JIRACHI_REFLECTION,
+};
+
 static const struct PairedPalettes gSpecialObjectReflectionPaletteSets[] = {
+    {OBJ_EVENT_PAL_TAG_SUICUNE,             sSuicuneReflectionPaletteTags},
+    {OBJ_EVENT_PAL_TAG_JIRACHI,             sJirachiReflectionPaletteTags},
     {OBJ_EVENT_PAL_TAG_PHOEBE,              sPhoebeReflectionPaletteTags},
     {OBJ_EVENT_PAL_TAG_PLAYER_RED,          sPlayerReflectionPaletteTags},
     {OBJ_EVENT_PAL_TAG_PLAYER_GREEN,        sPlayerReflectionPaletteTags},
@@ -8296,9 +8319,9 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
     u32 reflectionFlags[2] = { GROUND_EFFECT_FLAG_REFLECTION, GROUND_EFFECT_FLAG_ICE_REFLECTION };
     u8 type;
 
-    // Sprites with no reflection: EXEGGCUTE's showed glitched in the Celadon City pond (6 December);
+    // Sprites with no reflection of their own (EXEGGCUTE and REGICE: only a speck would show). PHOEBE, SUICUNE, LOTAD and JIRACHI have one since 1 January 2027;
     // KOFFING shares its palette and floats near the Celadon fountain (8 December)
-    // LOTAD, ZIGZAGOON and SKITTY (BIRCH's yard) REGICE (by the ice) DUSCLOPS (LOST CAVE), REGIROCK (DOTTED HOLE), ROSELIA (Berry House) and REGISTEEL (ROCKET WAREHOUSE) have no reflection palettes of their own (27 December)
+    // ZIGZAGOON and SKITTY (BIRCH's yard) REGICE (by the ice) DUSCLOPS (LOST CAVE), REGIROCK (DOTTED HOLE), ROSELIA (Berry House) and REGISTEEL (ROCKET WAREHOUSE) have no reflection palettes of their own (27 December)
     if (objEvent->graphicsId == OBJ_EVENT_GFX_EXEGGCUTE || objEvent->graphicsId == OBJ_EVENT_GFX_KOFFING
      || objEvent->graphicsId == OBJ_EVENT_GFX_GROUDON // MAGMA CAVERN, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_KYOGRE // MARINE CAVERN, same reason
@@ -8313,15 +8336,13 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
      || objEvent->graphicsId == OBJ_EVENT_GFX_GENGAR // VIRIDIAN GYM, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_RAIKOU // SEASIDE CAVERN, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_ENTEI // CINNABAR VOLCANO, same reason
-     || objEvent->graphicsId == OBJ_EVENT_GFX_SUICUNE // SERENE WOODS, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_ZAPDOS // the birds, same reason (29 December)
      || objEvent->graphicsId == OBJ_EVENT_GFX_ARTICUNO
      || objEvent->graphicsId == OBJ_EVENT_GFX_SAMMY // CRYSTALMERE, same reason
-     || objEvent->graphicsId == OBJ_EVENT_GFX_JIRACHI // MT. MOON SQUARE, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_PLUSLE // CELADON PARK, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_MINUN
      || objEvent->graphicsId == OBJ_EVENT_GFX_MOLTRES
-     || (objEvent->graphicsId >= OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_REGISTEEL))
+     || (objEvent->graphicsId > OBJ_EVENT_GFX_LOTAD && objEvent->graphicsId <= OBJ_EVENT_GFX_REGISTEEL))
     {
         objEvent->hasReflection = 0;
         return;

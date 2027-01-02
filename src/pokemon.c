@@ -6252,10 +6252,11 @@ static u16 GetBattleBGM(void)
         case TRAINER_CLASS_CHAMPION:
         case TRAINER_CLASS_RS_CHAMPION: // STEVEN
             return MUS_VS_CHAMPION;
+        case TRAINER_CLASS_RS_LEADER: // BRAWLY: HOENN's gym leader song, FireRed's own copy (owner, 1 January 2027)
+            return MUS_RS_VS_GYM_LEADER;
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_ELITE_FOUR:
         case TRAINER_CLASS_GRANDMASTER:
-        case TRAINER_CLASS_RS_LEADER:  // BRAWLY
         case TRAINER_CLASS_DRAGON_DUO: // LANCE & CLAIR
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_TEAM_ROCKET:

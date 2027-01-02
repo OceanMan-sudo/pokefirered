@@ -85,9 +85,9 @@
 - **After his first test (1 January):** KAREN's line right after the battle is his new one ("Strong POKéMON. Weak POKéMON…"); the line between a phone call and the arrival starts with a capital: "…A short while later."
 
 - **His second round of notes (1 January), all in:**
-  - PHOEBE's song had a beep all through it: the drum kit was read 36 instruments too far along (`voicegroup210`, now `voicegroup197 - 36 * 12` like the other Hoenn songs). Emerald's song stays. BRAWLY has FireRed's gym leader song, STEVEN the Champion's (owner likes it).
+  - PHOEBE's song had a beep all through it: the drum kit was read 36 instruments too far along (`voicegroup210`, now `voicegroup197 - 36 * 12` like the other Hoenn songs). Emerald's song stays. PHOEBE's is the Elite Four song, so BRAWLY got HOENN's gym leader song (owner), which FireRed already had (`MUS_RS_VS_GYM_LEADER`, the same file as Emerald's); STEVEN keeps the Champion's (owner likes it). `python3 dev_scripts/check_song_voices.py` finds notes that would beep: run it after adding a song. It flags `mus_rs_vs_trainer` (FireRed's own) and four notes of `mus_rse_mt_chimney` (Emerald's own): both are like that in the original games.
   - KAREN's walking sprite is two pixels shorter (20 like most people, was 22).
-  - PHOEBE has a reflection in CAPE BRINK's pond. Also by mirror water or ice without one (scan of every map): EXEGGCUTE (Celadon), SUICUNE (CRYSTALMERE, SERENE WOODS), LOTAD (Four Island), REGICE, JIRACHI (MT. MOON SQUARE). Told to the owner; not changed.
+  - PHOEBE has a reflection in CAPE BRINK's pond. Also by mirror water or ice without one (scan of every map): EXEGGCUTE (Celadon), SUICUNE (CRYSTALMERE, SERENE WOODS), LOTAD (Four Island), REGICE, JIRACHI (MT. MOON SQUARE). **Done the same day (owner: only if it causes no issue):** SUICUNE, LOTAD and JIRACHI mirror now, watched by day, evening and night, in their scenes and after the menu. EXEGGCUTE and REGICE stay without: they stand too far off, so only a speck would show. CRYSTALMERE's mist hides SUICUNE's, as it hides the player's.
   - New challenge lines for BUGSY, PHOEBE, KAREN and STEVEN, word for word; they replace the ones in his sheet.
   - PORYGON's first talk starts with a narrator: it is hooked up to a small computer and the words appear on its screen (Claude's wording).
 

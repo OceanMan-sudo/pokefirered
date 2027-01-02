@@ -86,6 +86,8 @@ static void LoadObjectRegularReflectionPalette(struct ObjectEvent * objectEvent,
             LoadPlayerObjectReflectionPalette(graphicsInfo->paletteTag, paletteIndex);
         else if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
             LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, paletteIndex);
+        else if (graphicsInfo->paletteTag != GetObjectPaletteTag(graphicsInfo->paletteSlot))
+            PatchObjectPalette(graphicsInfo->reflectionPaletteTag, paletteIndex); // own colours in a shared slot: LOTAD
         else
             PatchObjectPalette(GetObjectPaletteTag(paletteIndex), paletteIndex);
         UpdateSpritePaletteWithWeather(paletteIndex);

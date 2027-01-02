@@ -8,6 +8,7 @@ Compared with the original decompilation at commit `539ed3616` (29 August 2024).
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
 ## Reference files
+- **BRAWLY's battles play HOENN's gym leader song; SUICUNE, LOTAD and JIRACHI have reflections (1 January 2027, owner).** Checked in an emulator. *Not yet tested by the owner.*
 - **After the owner's PAVILION and legends test (1 January 2027):** PHOEBE's song without its beep, her reflection, a slightly smaller KAREN, new challenge lines for BUGSY, PHOEBE, KAREN and STEVEN, PORYGON's computer, and new walking sprites for HO-OH, LUGIA and MEWTWO ([notes](docs/owner_notes/2026-12-31_pavilion_visitors.md)). Checked in an emulator. *Not yet tested by the owner.*
 - **PAVILION touches (1 January 2027, owner):** KAREN's new line after her first battle, "…A short while later." with a capital, debug options EVERYTHING WON and ALL 9 VISITOR NUMBERS. Checked in an emulator.
 - **CERULEAN CAVE wild tables (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_last_legends.md)):** new walking, ROCK SMASH, surfing and fishing tables, Lv 50-62 (rods 30-54 and a 1% SEAKING at Lv 99). Checked in an emulator. *Not yet tested by the owner.*
