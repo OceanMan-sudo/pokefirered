@@ -8,6 +8,7 @@ Compared with the original decompilation at commit `539ed3616` (29 August 2024).
 Tables were generated from the game files, so they show the **net difference** from the original. **Confirmed** means present in the code. **Tested** is used only where you reported that something worked in game.
 
 ## Reference files
+- **VICTOR and PUKA's surf shack (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_beach_house.md)):** the empty house on CINNABAR BEACH is theirs, from the anime's "The Pi-Kahuna". A surfing game like Yellow's comes next. Checked in an emulator.
 - **PROF. IVY changes HIDDEN POWER (1 January 2027, owner, [notes](docs/owner_notes/2027-01-01_hidden_power.md)):** Seven Island's e-Reader house is hers; for an UNOWN she gives a POKeMON's HIDDEN POWER any type (FAIRY included) at 70 power. The POKeMON needn't know the move yet. New sprites for her and for the MAGIKARP salesman on Route 4. Checked in an emulator. *Tested by the owner, 1 January.*
 - **PORYGON, GYM GUY and BRAWLY lines (1 January 2027, owner):** no more "this unit", "What the heck is CYBERSPACE!?", and BRAWLY calls a girl "champ" instead of "dude". Checked in an emulator.
 - **BRAWLY's battles play HOENN's gym leader song; LOTAD and JIRACHI have reflections (1 January 2027, owner).** Checked in an emulator. *Tested by the owner, 1 January.*

@@ -1,2 +1,89 @@
-# The house on CINNABAR BEACH: empty until the owner decides who lives there (29 December 2026)
+# VICTOR and PUKA's surf shack (owner, 1 January 2027; anime "The Pi-Kahuna", Yellow's Summer Beach House)
+# Notes: docs/owner_notes/2027-01-01_beach_house.md. The owner approved every line but the two marked STAND-IN and PUKA's board.
+# Step 1 of 3: the surfing game is not in yet. VAR_VICTOR stays at 1 until it is, so the "Whoa!" scene can lead into the first ride.
+const LOCALID_VICTOR = 1
+const LOCALID_PUKA = 2
+
 mapscripts CinnabarBeach_House_MapScripts {}
+
+script CinnabarBeach_House_EventScript_Victor {
+    lock
+    faceplayer
+    if (var(VAR_VICTOR) == 0) {
+        msgbox(format("Well, hey there! You came all this way to see the waves?\pThe name's VICTOR, and this little guy is PUKA. We've been surfing together for 20 years!\pWe rode the biggest wave of them all, over by SEAFOAM ISLANDS. HUMUNGADUNGA! It only comes once every 20 years.\pThe first time, it beat me. I was ready to give up surfing for good.\pThen I found PUKA, all alone on a tiny raft. He needed a friend, and so did I.\pSo we waited 20 years for our second chance. And this time, we rode it all the way to the top!", 200))
+        setvar(VAR_VICTOR, 1)
+    }
+    specialvar(VAR_RESULT, Victor_CheckPikachu)
+    switch (var(VAR_RESULT)) {
+        case 0:
+            msgbox(format("Next one's 20 years away, but there are always good waves on this beach.\pBring me a PIKACHU that knows SURF, and I'll show you how it's done!", 200))
+        case 1:
+            msgbox(format("Hey, that's a fine PIKACHU! It has surfer's feet, I can tell.\pTeach it SURF, and the two of you can hit the waves!", 200))
+        case 2:
+            msgbox(format("Whoa! Your PIKACHU knows SURF? I thought PUKA was the only one!", 200))
+            closemessage
+            playmoncry(SPECIES_PIKACHU, CRY_MODE_NORMAL)
+            applymovement(LOCALID_PUKA, CinnabarBeach_House_Movement_PukaHops)
+            waitmovement(LOCALID_PUKA)
+            waitmoncry
+            msgbox(format("PUKA: Pika pika!", 200))
+            # STAND-IN until the surfing game is built
+            msgbox(format("Too bad the sea's so calm today. Come back when the waves roll in, and we'll see what you two can do!", 200))
+    }
+    closemessage
+    release
+    end
+}
+
+movement CinnabarBeach_House_Movement_PukaHops {
+    jump_in_place_down
+    jump_in_place_down
+}
+
+script CinnabarBeach_House_EventScript_Puka {
+    lock
+    faceplayer
+    playmoncry(SPECIES_PIKACHU, CRY_MODE_NORMAL)
+    msgbox(format("PUKA: Pika!\pPUKA has one ear turned toward the sea…", 200))
+    waitmoncry
+    closemessage
+    release
+    end
+}
+
+script CinnabarBeach_House_EventScript_JansBoard {
+    msgbox(format("An old surfboard, polished until it shines.\pThe name JAN is carved into it.", 200), MSGBOX_SIGN)
+    end
+}
+
+# Claude's addition, for the owner to judge
+script CinnabarBeach_House_EventScript_PukasBoard {
+    msgbox(format("A tiny surfboard. It's just the right size for a PIKACHU!", 200), MSGBOX_SIGN)
+    end
+}
+
+script CinnabarBeach_House_EventScript_OldPhoto {
+    msgbox(format("A photo of a young VICTOR beside a famous surfer named JAN.\p“You can do it too. Keep the board. -JAN”", 200), MSGBOX_SIGN)
+    end
+}
+
+script CinnabarBeach_House_EventScript_NewPhoto {
+    msgbox(format("It's VICTOR and PUKA on top of a tall rock in the sea, next to two flags.\pOne is old and faded. The other is brand-new!", 200), MSGBOX_SIGN)
+    end
+}
+
+script CinnabarBeach_House_EventScript_Tip1 {
+    msgbox(format("SURFING TIP 1!\pFlip in the air! One is good, more in a row are better.", 200), MSGBOX_SIGN)
+    end
+}
+
+script CinnabarBeach_House_EventScript_Tip2 {
+    msgbox(format("SURFING TIP 2!\pMix flips in both directions for a totally rad score!", 200), MSGBOX_SIGN)
+    end
+}
+
+# The best ride goes here once the surfing game is built
+script CinnabarBeach_House_EventScript_ScoreBoard {
+    msgbox(format("There's no score here yet. The chalk is ready!", 200), MSGBOX_SIGN)
+    end
+}

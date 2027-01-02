@@ -1,7 +1,7 @@
 # CINNABAR BEACH: ENTEI's beach, west of Cinnabar Island (owner, 29 December 2026). Reached by SURF.
 # Drawn by dev_scripts/cinnabar_beach/build.py. The cave door leads to CINNABAR VOLCANO; three ROCK SMASH rocks close it
 # off, as at STRANGE CAVE, but once smashed each is gone for good (owner, 31 December 2026).
-# The house (CinnabarBeach_House) is empty until the owner decides who lives there.
+# The house (CinnabarBeach_House) is VICTOR and PUKA's surf shack (1 January 2027).
 # BLAINE's quest (owner, 31 December 2026; docs/owner_notes/2026-12-31_blaine_quest.md): once he has left his GYM he stands here as
 # "BLAKE" (VAR_BLAINE_QUEST 0), then waits in the crater (1), then is here as himself (2), in the crater for the battle (3, until he
 # is beaten) and here for good. FLAG_TEMP_3: the volcano is restless (0 and 1).

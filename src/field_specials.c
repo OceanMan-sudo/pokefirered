@@ -2761,6 +2761,26 @@ bool8 PartyHasSpecies(void)
     return FALSE;
 }
 
+// VICTOR (CinnabarBeach_House): 0 no PIKACHU in the party (Eggs don't count), 1 none that knows SURF, 2 one that does
+u16 Victor_CheckPikachu(void)
+{
+    u32 i, j;
+    u16 result = 0;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG, NULL) != SPECIES_PIKACHU)
+            continue;
+        result = 1;
+        for (j = 0; j < MAX_MON_MOVES; j++)
+        {
+            if (GetMonData(&gPlayerParty[i], MON_DATA_MOVE1 + j, NULL) == MOVE_SURF)
+                return 2;
+        }
+    }
+    return result;
+}
+
 // Special: is the species in VAR_0x8005 in the party, the PC or the Day Care?
 bool8 PlayerOwnsSpecies(void)
 {
