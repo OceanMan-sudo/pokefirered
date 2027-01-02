@@ -1,0 +1,61 @@
+VICTOR, PUKA and the house on CINNABAR BEACH. Claude's first draft, 1 January 2027; the owner edits it before anything is built.
+
+[VICTOR, first talk]
+Well, hey there! You came all this way to see the waves?
+The name's VICTOR, and this little guy is PUKA. We've been surfing together for 20 years!
+We rode the biggest wave of them all, over by SEAFOAM ISLANDS. HUMUNGADUNGA! It only comes once every 20 years.
+The first time, it beat me. I was ready to give up surfing for good.
+Then I found PUKA, all alone on a tiny raft. He needed a friend, and so did I.
+So we waited 20 years for our second chance. And this time, we rode it all the way to the top!
+
+[no PIKACHU with SURF, after the above and on later talks]
+Next one's 20 years away, but there are always good waves on this beach.
+Bring me a PIKACHU that knows SURF, and I'll show you how it's done!
+
+[a PIKACHU in the party without SURF]
+Hey, that's a fine PIKACHU! It has surfer's feet, I can tell.
+Teach it SURF, and the two of you can hit the waves!
+
+[first time with a PIKACHU that knows SURF]
+Whoa! Your PIKACHU knows SURF? I thought PUKA was the only one!
+PUKA: Pika pika!
+Then the waves are all yours! Want to give it a go?
+
+[later talks with one]
+Surf's up, {PLAYER}! Want to hit the waves?
+
+[YES]
+Cowabunga! Lean with LEFT and RIGHT, and land flat on the wave!
+
+[NO]
+No rush. The ocean isn't going anywhere.
+
+[back from a run]
+Not bad at all! The sea's always here if you want another go.
+
+[back with a new high score]
+Now THAT was surfing! That's going up on the wall!
+
+[PUKA]
+(cry) PUKA: Pika!
+PUKA has one ear turned toward the sea…
+
+[old photo, left]
+A photo of a young VICTOR beside a famous surfer named JAN.
+"You can do it too. Keep the board. -JAN"
+
+[new photo, right]
+It's VICTOR and PUKA on top of a tall rock in the sea, next to two flags.
+One is old and faded. The other is brand-new!
+
+[surfboard by the wall]
+An old surfboard, polished until it shines. The name JAN is carved into it.
+
+[poster, tip 1]
+SURFING TIP 1! Flip in the air! One is good, more in a row are better.
+
+[poster, tip 2]
+SURFING TIP 2! Mix flips in both directions for a totally rad score!
+
+[high score board]
+BEST RIDE: {score} / or: There's no score here yet. The chalk is ready!
