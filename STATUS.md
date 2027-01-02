@@ -1,12 +1,13 @@
 # STATUS.md — where things stand
 
-**Last updated:** 1 January 2027 (League beaten: first full run done; final Kanto pass next; Battle Frontier on hold). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
+**Last updated:** 2 January 2027 (League beaten: first full run done; final Kanto pass next; Battle Frontier on hold). Keep this to one screen: replace old entries instead of adding to them. History goes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Now
 
 > **New chat starts here (1 January 2027): the Elite Four rematches.** Read the [quest notes](docs/owner_notes/2026-12-28_elite_four_quest.md) first, then talk them through with the owner before building.
 > - **Settled:** no rotating challengers, so the rival stays the last battle; no last level rise (owner, 1 January, late). His "about right" levels: Elite Four 66-72, Champion 72-75.
-> - **Owner's plan for the scripts (1 January, late), nothing built:** CHAMPION lines, empty last room with the rival walking in, flipped splash, OAK's new scene, the second win unlocks MT. SILVER (talked through after the League) ([notes](docs/owner_notes/2026-12-28_elite_four_quest.md)). **Dialogue and sequence first: Claude's draft waits for his edits in the [Claude doc](https://claude.ai/artifact/FfGdUGM3WEK6DpbkoPUFq3); then the teams.**
+> - **Built 2 January, waiting for the owner's first build and test (never compiled or played):** his lines, the empty last room with the rival walking in, the flipped splash, OAK's new scene, the HALL OF FAME lines ([notes and test list](docs/owner_notes/2026-12-28_elite_four_quest.md)).
+> - **NEXT: the five teams.** After the League: MT. SILVER, opened by the first title defense (`VAR_TITLE_DEFENSES`), probably with an OAK scene.
 > - **Open:** the five teams (from him), their items and EVs ("maybe for the elite four rematch").
 > - **In the files now:** FireRed's own rematch teams (`TRAINER_ELITE_FOUR_*_2`, `TRAINER_CHAMPION_REMATCH_*`).
 > - **To look at, not urgent:** the orb fix (BUG-27) and Route 15's left binoculars.

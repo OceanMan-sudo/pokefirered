@@ -252,7 +252,7 @@
 #define VAR_PAVILION_PRIZES_OWED   0x40C5 // a bit for each challenge whose prize did not fit in the Bag (bit 0 BROCK, 7 JANINE)
 #define VAR_VICTOR                 0x40C6 // CINNABAR BEACH house: 1 met, 2 has seen a PIKACHU that knows SURF
 #define VAR_SURF_HIGH_SCORE        0x40C7 // best total in the surfing PIKACHU game, 0 for none
-#define VAR_0x40C8                 0x40C8
+#define VAR_TITLE_DEFENSES         0x40C8 // was VAR_0x40C8: LEAGUE wins as the CHAMPION since the rematches were reworked (2 January 2027): 0 full lines, 1 or more short ones
 #define VAR_0x40C9                 0x40C9
 #define VAR_0x40CA                 0x40CA
 #define VAR_0x40CB                 0x40CB

@@ -23,7 +23,8 @@ Free and checked (14 December 2026): nothing left in this block (0x153 taken 28 
 | 0x40C4 | `VAR_PAVILION_VISITOR_WINS` (a variable) | A bit for each visitor's challenge won, JANINE bit 0 to KAREN bit 8 (1 January 2027) |
 | 0x40C5 | `VAR_PAVILION_PRIZES_OWED` (a variable) | A bit for each prize the man is keeping, BROCK bit 0 to KAREN bit 15 (1 January 2027). |
 | 0x40C6 | `VAR_VICTOR` (a variable) | VICTOR on CINNABAR BEACH: 1 met, 2 has seen a PIKACHU that knows SURF (1 January 2027). |
-| 0x40C7 | `VAR_SURF_HIGH_SCORE` (a variable) | Best total in the surfing PIKACHU game, 0 for none (1 January 2027). **Next free variable: 0x40C8** |
+| 0x40C7 | `VAR_SURF_HIGH_SCORE` (a variable) | Best total in the surfing PIKACHU game, 0 for none (1 January 2027). |
+| 0x40C8 | `VAR_TITLE_DEFENSES` (was `VAR_0x40C8`, a variable) | LEAGUE wins as the CHAMPION since the rematch rework (2 January 2027); earlier wins are not counted. 0: full lines, 1 or more: short ones. To open MT. SILVER at 1. **Next free variable: 0x40C9** |
 | 0x40B1 | `VAR_ENTEI` (was `VAR_0x40B1`, a variable) | ENTEI: 0 not seen, 1 waits in the crater, 2 beaten and gone until the next Hall of Fame, 3 caught (29 December). Next free variable: 0x40BD (check first) |
 | 0x40BD | `VAR_JIRACHI_QUEST` (was `VAR_0x40BD`, a variable) | JIRACHI quest: 1 the CLEFAIRY left Mt. Moon, 2 the wishes are open, 3 has JIRACHI (29 December) |
 | 0x40B3 | `VAR_CELEBI_QUEST` (was `VAR_0x40B3`, a variable) | CELEBI event: 1 OAK gave the GS BALL, 2-4 during the event, 5 has CELEBI, 6 OAK saw it (29 December) |

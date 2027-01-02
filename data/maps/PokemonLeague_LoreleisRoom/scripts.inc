@@ -54,8 +54,8 @@ PokemonLeague_LoreleisRoom_EventScript_Lorelei::
 	goto_if_set FLAG_DEFEATED_LORELEI, PokemonLeague_LoreleisRoom_EventScript_PostBattle
 	famechecker FAMECHECKER_LORELEI, 0
 	famechecker FAMECHECKER_LORELEI, 1
-	call_if_unset FLAG_SYS_CAN_LINK_WITH_RS, PokemonLeague_LoreleisRoom_EventScript_Intro
-	call_if_set FLAG_SYS_CAN_LINK_WITH_RS, PokemonLeague_LoreleisRoom_EventScript_RematchIntro
+	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_LoreleisRoom_EventScript_Intro
+	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_LoreleisRoom_EventScript_RematchIntro
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
 	call_if_unset FLAG_SYS_CAN_LINK_WITH_RS, PokemonLeague_LoreleisRoom_EventScript_Battle
@@ -68,8 +68,14 @@ PokemonLeague_LoreleisRoom_EventScript_Intro::
 	msgbox PokemonLeague_LoreleisRoom_Text_Intro
 	return
 
+@ The player is the CHAMPION: the full lines until the title has been defended once, shorter ones afterwards
 PokemonLeague_LoreleisRoom_EventScript_RematchIntro::
+	goto_if_ge VAR_TITLE_DEFENSES, 1, PokemonLeague_LoreleisRoom_EventScript_LaterIntro
 	msgbox PokemonLeague_LoreleisRoom_Text_RematchIntro
+	return
+
+PokemonLeague_LoreleisRoom_EventScript_LaterIntro::
+	msgbox PokemonLeague_LoreleisRoom_Text_LaterIntro
 	return
 
 PokemonLeague_LoreleisRoom_EventScript_Battle::
@@ -77,7 +83,7 @@ PokemonLeague_LoreleisRoom_EventScript_Battle::
 	return
 
 PokemonLeague_LoreleisRoom_EventScript_Rematch::
-	trainerbattle_no_intro TRAINER_ELITE_FOUR_LORELEI_2, PokemonLeague_LoreleisRoom_Text_Defeat
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_LORELEI_2, PokemonLeague_LoreleisRoom_Text_RematchDefeat
 	return
 
 @ Changes her lines at home on FOUR ISLAND
@@ -86,7 +92,7 @@ PokemonLeague_LoreleisRoom_EventScript_BeatenAsChampion::
 	return
 
 PokemonLeague_LoreleisRoom_EventScript_PostBattle::
-	msgbox PokemonLeague_LoreleisRoom_Text_PostBattle
+	call PokemonLeague_LoreleisRoom_EventScript_PostBattleLine
 	release
 	end
 
@@ -94,6 +100,15 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 	setflag FLAG_DEFEATED_LORELEI
 	call_if_eq VAR_LORELEI_QUEST, 1, PokemonLeague_LoreleisRoom_EventScript_BeatenAsChampion
 	call PokemonLeague_EventScript_OpenDoor
-	msgbox PokemonLeague_LoreleisRoom_Text_PostBattle
+	call PokemonLeague_LoreleisRoom_EventScript_PostBattleLine
 	release
 	end
+
+PokemonLeague_LoreleisRoom_EventScript_PostBattleLine::
+	goto_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_LoreleisRoom_EventScript_RematchPostBattleLine
+	msgbox PokemonLeague_LoreleisRoom_Text_PostBattle
+	return
+
+PokemonLeague_LoreleisRoom_EventScript_RematchPostBattleLine::
+	msgbox PokemonLeague_LoreleisRoom_Text_RematchPostBattle
+	return

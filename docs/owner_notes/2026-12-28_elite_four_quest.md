@@ -6,6 +6,16 @@
 
 Status: **the five visits and the door guard are built and tested by the owner (28 December 2026: "It's all good I think", the League opened after everything).** His nine follow-up notes are built the same day (below) and wait for his look. The difficulty of BRAWLY and LANCE & CLAIR is fine (owner). Later, not next (owner): the League itself (Elite Four teams and dialogue, the empty CHAMPION's room, challengers, the last level rise).
 
+## The title defense: built 2 January 2027, NOT compiled or played yet
+The owner edited the lines in the Claude doc and called them good (2 January, 1:00). The game files now hold the final text.
+- **Checked by Claude:** syntax of the three C files, the scripts and text through the project's own text tool and an assembler, every label found. **Not done:** a real build or any play, because installing the ARM tools and an emulator was blocked in that chat.
+- **Elite Four** (`data/maps/PokemonLeague_*Room`): `RematchIntro`, `LaterIntro`, `RematchDefeat`, `RematchPostBattle`, used once the player is CHAMPION (`FLAG_SYS_GAME_CLEAR`). `VAR_TITLE_DEFENSES` picks full or short.
+- **CHAMPION's room:** `EventScript_TitleDefense`. The rival is hidden by `FLAG_TEMP_6`, starts at (6, 15), stops at (6, 9); the player stands at (6, 8); OAK stops at (5, 8).
+- **Splash and title:** `IsTitleChallenger` (`src/battle_setup.c`) is true for the three `TRAINER_CHAMPION_REMATCH_*`. They stay class CHAMPION, so song, prize and backdrop are unchanged; only the shown title becomes RIVAL (`battle_message.c`), and the splash swaps places and colors (`battle_transition.c`).
+- **HALL OF FAME:** OAK's new lines; the win is counted there, before the game saves.
+- **To test:** the whole run twice (full, then short lines): the rival must not be seen on entering, his walk in, the splash (colors, faces, nothing sticking out before it slides), "RIVAL" in the battle text, OAK's walk, the walk out, and a loss. The first League win must be unchanged (new save or debug menu).
+- The teams are still FireRed's rematch teams.
+
 ## The League's script changes: owner's plan (1 January 2027, late; nothing built, wants Claude's view; his teams follow)
 1. The Elite Four's lines treat the player as the CHAMPION.
 2. The rival's lines: he is the one challenging.

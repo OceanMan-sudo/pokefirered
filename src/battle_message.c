@@ -2113,6 +2113,8 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
                     toCpy = gTrainerClassNames[GetTrainerTowerOpponentClass()];
                 else if (gBattleTypeFlags & BATTLE_TYPE_EREADER_TRAINER)
                     toCpy = gTrainerClassNames[GetEreaderTrainerClassId()];
+                else if (IsTitleChallenger(gTrainerBattleOpponent_A)) // the player is the CHAMPION; the class keeps the song, prize and backdrop
+                    toCpy = gTrainerClassNames[TRAINER_CLASS_RIVAL_LATE];
                 else
                     toCpy = gTrainerClassNames[gTrainers[gTrainerBattleOpponent_A].trainerClass];
                 break;

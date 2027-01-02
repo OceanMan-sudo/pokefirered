@@ -36,5 +36,6 @@ const u8 *GetTrainerWonSpeech(void);
 s32 GetGymChallengeLeader(u16 trainerId);
 bool8 IsPlayerInBattlePavilion(void);
 s32 GetPavilionVisitor(u16 trainerId);
+bool32 IsTitleChallenger(u16 trainerId);
 
 #endif // GUARD_BATTLE_SETUP_H

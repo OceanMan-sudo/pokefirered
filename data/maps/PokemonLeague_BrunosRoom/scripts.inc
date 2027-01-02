@@ -65,8 +65,14 @@ PokemonLeague_BrunosRoom_EventScript_Intro::
 	msgbox PokemonLeague_BrunosRoom_Text_Intro
 	return
 
+@ The player is the CHAMPION: the full lines until the title has been defended once, shorter ones afterwards
 PokemonLeague_BrunosRoom_EventScript_RematchIntro::
+	goto_if_ge VAR_TITLE_DEFENSES, 1, PokemonLeague_BrunosRoom_EventScript_LaterIntro
 	msgbox PokemonLeague_BrunosRoom_Text_RematchIntro
+	return
+
+PokemonLeague_BrunosRoom_EventScript_LaterIntro::
+	msgbox PokemonLeague_BrunosRoom_Text_LaterIntro
 	return
 
 PokemonLeague_BrunosRoom_EventScript_Battle::
@@ -74,11 +80,11 @@ PokemonLeague_BrunosRoom_EventScript_Battle::
 	return
 
 PokemonLeague_BrunosRoom_EventScript_Rematch::
-	trainerbattle_no_intro TRAINER_ELITE_FOUR_BRUNO_2, PokemonLeague_BrunosRoom_Text_Defeat
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_BRUNO_2, PokemonLeague_BrunosRoom_Text_RematchDefeat
 	return
 
 PokemonLeague_BrunosRoom_EventScript_PostBattle::
-	msgbox PokemonLeague_BrunosRoom_Text_PostBattle
+	call PokemonLeague_BrunosRoom_EventScript_PostBattleLine
 	closemessage
 	call_if_eq VAR_FACING, DIR_NORTH, PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayRight
 	call_if_eq VAR_FACING, DIR_SOUTH, PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayLeft
@@ -90,7 +96,7 @@ PokemonLeague_BrunosRoom_EventScript_PostBattle::
 PokemonLeague_BrunosRoom_EventScript_DefeatedBruno::
 	setflag FLAG_DEFEATED_BRUNO
 	call PokemonLeague_EventScript_OpenDoor
-	msgbox PokemonLeague_BrunosRoom_Text_PostBattle
+	call PokemonLeague_BrunosRoom_EventScript_PostBattleLine
 	closemessage
 	call_if_eq VAR_FACING, DIR_NORTH, PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayRight
 	call_if_eq VAR_FACING, DIR_SOUTH, PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayLeft
@@ -112,4 +118,13 @@ PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayRight::
 PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayDown::
 	applymovement LOCALID_BRUNO, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
+	return
+
+PokemonLeague_BrunosRoom_EventScript_PostBattleLine::
+	goto_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_BrunosRoom_EventScript_RematchPostBattleLine
+	msgbox PokemonLeague_BrunosRoom_Text_PostBattle
+	return
+
+PokemonLeague_BrunosRoom_EventScript_RematchPostBattleLine::
+	msgbox PokemonLeague_BrunosRoom_Text_RematchPostBattle
 	return

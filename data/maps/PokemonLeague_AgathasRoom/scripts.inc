@@ -64,8 +64,14 @@ PokemonLeague_AgathasRoom_EventScript_Intro::
 	msgbox PokemonLeague_AgathasRoom_Text_Intro
 	return
 
+@ The player is the CHAMPION: the full lines until the title has been defended once, shorter ones afterwards
 PokemonLeague_AgathasRoom_EventScript_RematchIntro::
+	goto_if_ge VAR_TITLE_DEFENSES, 1, PokemonLeague_AgathasRoom_EventScript_LaterIntro
 	msgbox PokemonLeague_AgathasRoom_Text_RematchIntro
+	return
+
+PokemonLeague_AgathasRoom_EventScript_LaterIntro::
+	msgbox PokemonLeague_AgathasRoom_Text_LaterIntro
 	return
 
 PokemonLeague_AgathasRoom_EventScript_Battle::
@@ -73,17 +79,26 @@ PokemonLeague_AgathasRoom_EventScript_Battle::
 	return
 
 PokemonLeague_AgathasRoom_EventScript_Rematch::
-	trainerbattle_no_intro TRAINER_ELITE_FOUR_AGATHA_2, PokemonLeague_AgathasRoom_Text_Defeat
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_AGATHA_2, PokemonLeague_AgathasRoom_Text_RematchDefeat
 	return
 
 PokemonLeague_AgathasRoom_EventScript_PostBattle::
-	msgbox PokemonLeague_AgathasRoom_Text_PostBattle
+	call PokemonLeague_AgathasRoom_EventScript_PostBattleLine
 	release
 	end
 
 PokemonLeague_AgathasRoom_EventScript_DefeatedAgatha::
 	setflag FLAG_DEFEATED_AGATHA
 	call PokemonLeague_EventScript_OpenDoor
-	msgbox PokemonLeague_AgathasRoom_Text_PostBattle
+	call PokemonLeague_AgathasRoom_EventScript_PostBattleLine
 	release
 	end
+
+PokemonLeague_AgathasRoom_EventScript_PostBattleLine::
+	goto_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_AgathasRoom_EventScript_RematchPostBattleLine
+	msgbox PokemonLeague_AgathasRoom_Text_PostBattle
+	return
+
+PokemonLeague_AgathasRoom_EventScript_RematchPostBattleLine::
+	msgbox PokemonLeague_AgathasRoom_Text_RematchPostBattle
+	return

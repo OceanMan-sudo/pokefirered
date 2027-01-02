@@ -13,3 +13,25 @@ PokemonLeague_HallOfFame_Text_OakCongratulations::
     .string "Congratulations, {PLAYER}, you and\n"
     .string "your POKéMON are HALL OF FAMERS!$"
 
+PokemonLeague_HallOfFame_Text_OakTitleDefended::
+    .string "OAK: Er-hem! Welcome back to the\n"
+    .string "HALL OF FAME, {PLAYER}!\p"
+    .string "The first time I brought you here,\n"
+    .string "you had just become the CHAMPION.\p"
+    .string "Today you've done something rarer.\n"
+    .string "You've defended that title against\l"
+    .string "the strongest TRAINERS I know.\p"
+    .string "The POKéMON that fought beside you\n"
+    .string "deserve to have this day recorded.\p"
+    .string "Congratulations, {PLAYER}! You\n"
+    .string "and your POKéMON are HALL OF\l"
+    .string "FAMERS once again!$"
+
+PokemonLeague_HallOfFame_Text_OakTitleDefendedAgain::
+    .string "OAK: Er-hem! Welcome back,\n"
+    .string "{PLAYER}!\p"
+    .string "Once again, let us honor the\n"
+    .string "POKéMON that fought so valiantly\l"
+    .string "beside you!\p"
+    .string "Congratulations, CHAMPION!$"
+

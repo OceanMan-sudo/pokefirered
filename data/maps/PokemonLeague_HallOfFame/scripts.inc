@@ -26,7 +26,8 @@ PokemonLeague_HallOfFame_EventScript_EnterRoom::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	delay 18
-	msgbox PokemonLeague_HallOfFame_Text_OakCongratulations
+	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_HallOfFame_EventScript_NewChampion
+	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_HallOfFame_EventScript_TitleDefended
 	closemessage
 	applymovement LOCALID_PROF_OAK, Common_Movement_WalkInPlaceFasterUp
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
@@ -36,6 +37,7 @@ PokemonLeague_HallOfFame_EventScript_EnterRoom::
 	waitfieldeffect FLDEFF_HALL_OF_FAME_RECORD
 	delay 40
 	setvar VAR_TEMP_1, 1
+	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_HallOfFame_EventScript_CountTitleDefense @ before the game saves itself in EnterHallOfFame
 	call EventScript_SetDefeatedEliteFourFlagsVars
 	setrespawn SPAWN_PALLET_TOWN
 	fadescreenspeed FADE_TO_BLACK, 24
@@ -43,6 +45,23 @@ PokemonLeague_HallOfFame_EventScript_EnterRoom::
 	waitstate
 	releaseall
 	end
+
+PokemonLeague_HallOfFame_EventScript_NewChampion::
+	msgbox PokemonLeague_HallOfFame_Text_OakCongratulations
+	return
+
+PokemonLeague_HallOfFame_EventScript_TitleDefended::
+	goto_if_ge VAR_TITLE_DEFENSES, 1, PokemonLeague_HallOfFame_EventScript_TitleDefendedAgain
+	msgbox PokemonLeague_HallOfFame_Text_OakTitleDefended
+	return
+
+PokemonLeague_HallOfFame_EventScript_TitleDefendedAgain::
+	msgbox PokemonLeague_HallOfFame_Text_OakTitleDefendedAgain
+	return
+
+PokemonLeague_HallOfFame_EventScript_CountTitleDefense::
+	addvar VAR_TITLE_DEFENSES, 1
+	return
 
 PokemonLeague_HallOfFame_Movement_EnterRoom::
 	walk_up

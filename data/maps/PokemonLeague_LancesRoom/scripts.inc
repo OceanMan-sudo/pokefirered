@@ -119,8 +119,14 @@ PokemonLeague_LancesRoom_EventScript_Intro::
 	msgbox PokemonLeague_LancesRoom_Text_Intro
 	return
 
+@ The player is the CHAMPION: the full lines until the title has been defended once, shorter ones afterwards
 PokemonLeague_LancesRoom_EventScript_RematchIntro::
+	goto_if_ge VAR_TITLE_DEFENSES, 1, PokemonLeague_LancesRoom_EventScript_LaterIntro
 	msgbox PokemonLeague_LancesRoom_Text_RematchIntro
+	return
+
+PokemonLeague_LancesRoom_EventScript_LaterIntro::
+	msgbox PokemonLeague_LancesRoom_Text_LaterIntro
 	return
 
 PokemonLeague_LancesRoom_EventScript_Battle::
@@ -128,11 +134,11 @@ PokemonLeague_LancesRoom_EventScript_Battle::
 	return
 
 PokemonLeague_LancesRoom_EventScript_Rematch::
-	trainerbattle_no_intro TRAINER_ELITE_FOUR_LANCE_2, PokemonLeague_LancesRoom_Text_Defeat
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_LANCE_2, PokemonLeague_LancesRoom_Text_RematchDefeat
 	return
 
 PokemonLeague_LancesRoom_EventScript_PostBattle::
-	msgbox PokemonLeague_LancesRoom_Text_PostBattle
+	call PokemonLeague_LancesRoom_EventScript_PostBattleLine
 	release
 	end
 
@@ -141,7 +147,7 @@ PokemonLeague_LancesRoom_EventScript_DefeatedLance::
 	special Script_TryGainNewFanFromCounter
 	setflag FLAG_DEFEATED_LANCE
 	call PokemonLeague_EventScript_OpenDoorLance
-	msgbox PokemonLeague_LancesRoom_Text_PostBattle
+	call PokemonLeague_LancesRoom_EventScript_PostBattleLine
 	closemessage
 	release
 	end
@@ -165,3 +171,12 @@ PokemonLeague_LancesRoom_Movement_LanceMoveOutOfWayRight::
 	walk_right
 	walk_in_place_faster_left
 	step_end
+
+PokemonLeague_LancesRoom_EventScript_PostBattleLine::
+	goto_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_LancesRoom_EventScript_RematchPostBattleLine
+	msgbox PokemonLeague_LancesRoom_Text_PostBattle
+	return
+
+PokemonLeague_LancesRoom_EventScript_RematchPostBattleLine::
+	msgbox PokemonLeague_LancesRoom_Text_RematchPostBattle
+	return

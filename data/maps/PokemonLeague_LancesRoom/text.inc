@@ -15,20 +15,28 @@ PokemonLeague_LancesRoom_Text_Intro::
     .string "me, {PLAYER}!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LancesRoom_Text_RematchIntro::
-    .string "Ah!\n"
-    .string "So, you've returned, {PLAYER}!\p"
-    .string "I lead the ELITE FOUR.\p"
-    .string "You can call me LANCE the dragon\n"
-    .string "TRAINER.\p"
-    .string "You know that dragons are\n"
-    .string "mythical POKéMON.\p"
-    .string "They're hard to catch and raise,\n"
-    .string "but their powers are superior.\p"
-    .string "They're virtually indestructible.\n"
-    .string "There's no being clever with them.\p"
-    .string "Well, are you ready to lose?\p"
-    .string "Your LEAGUE challenge ends with\n"
-    .string "me, {PLAYER}!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+    .string "Welcome, {PLAYER}. I've been\n"
+    .string "looking forward to this.\p"
+    .string "The last time you stood before me,\n"
+    .string "you were a challenger. Today, you\l"
+    .string "stand before me as CHAMPION!\p"
+    .string "But winning the title is one thing.\n"
+    .string "Defending it is quite another.\p"
+    .string "My dragons have grown stronger\n"
+    .string "since our last encounter. I trust\l"
+    .string "the same can be said of your\l"
+    .string "POKéMON.\p"
+    .string "Come, {PLAYER}! Show me the\n"
+    .string "strength of the CHAMPION!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+PokemonLeague_LancesRoom_Text_LaterIntro::
+    .string "Welcome back, {PLAYER}.\p"
+    .string "CLAIR asks about you from time to\n"
+    .string "time. She's particularly interested\l"
+    .string "in whether you've suffered a defeat\l"
+    .string "yet.\p"
+    .string "Haha! Perhaps I'll have some news\n"
+    .string "for her today!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LancesRoom_Text_Defeat::
     .string "That's it!\p"
@@ -49,4 +57,19 @@ PokemonLeague_LancesRoom_Text_PostBattle::
     .string "you.\p"
     .string "He is the real POKéMON LEAGUE\n"
     .string "CHAMPION.$"
+
+PokemonLeague_LancesRoom_Text_RematchDefeat::
+    .string "Outstanding! Even my dragons were\n"
+    .string "no match for you!$"
+
+PokemonLeague_LancesRoom_Text_RematchPostBattle::
+    .string "It seems my dragons and I still\n"
+    .string "have much to learn.\p"
+    .string "The room ahead is yours,\n"
+    .string "{PLAYER}. Go and take your place\l"
+    .string "as CHAMPION.\p"
+    .string "Oh, and one more thing…\p"
+    .string "A challenger approaches. I suspect\n"
+    .string "he'll be here shortly.\p"
+    .string "I think you know who it is.$"
 

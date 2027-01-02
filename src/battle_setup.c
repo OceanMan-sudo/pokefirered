@@ -747,6 +747,12 @@ s32 GetPavilionVisitor(u16 trainerId)
     return -1;
 }
 
+// The rival in the LEAGUE once the player is the CHAMPION: announced as RIVAL, and at the bottom of the splash
+bool32 IsTitleChallenger(u16 trainerId)
+{
+    return trainerId >= TRAINER_CHAMPION_REMATCH_SQUIRTLE && trainerId <= TRAINER_CHAMPION_REMATCH_CHARMANDER;
+}
+
 static u8 GetTrainerBattleTransition(void)
 {
     u8 minPartyCount;

@@ -2012,6 +2012,12 @@ static bool8 Mugshot_SetGfx(struct Task *task)
     CpuCopy16(sMugshotBanner_Gfx, tileset, sizeof(sMugshotBanner_Gfx));
     LoadPalette(sOpponentMugshotsPals[task->tMugshotId], BG_PLTT_ID(15), PLTT_SIZE_4BPP);
     LoadPalette(sPlayerMugshotsPals[gSaveBlock2Ptr->playerGender], BG_PLTT_ID(15) + 10, PLTT_SIZEOF(16 - 10));
+    // The player on top: swap the two banners' colors (5 to 9 are the top one's, 10 to 14 the bottom one's)
+    if (IsTitleChallenger(gTrainerBattleOpponent_A))
+    {
+        LoadPalette(sPlayerMugshotsPals[gSaveBlock2Ptr->playerGender], BG_PLTT_ID(15) + 5, PLTT_SIZEOF(5));
+        LoadPalette(sOpponentMugshotsPals[task->tMugshotId] + 5, BG_PLTT_ID(15) + 10, PLTT_SIZEOF(5));
+    }
     
     for (i = 0; i < 20; i++)
         for (j = 0; j < 32; j++, mugshotsMap++)
@@ -2289,6 +2295,22 @@ static void Mugshots_CreateTrainerPics(struct Task *task)
 
     SetOamMatrixRotationScaling(opponentSprite->oam.matrixNum, sMugshotsOpponentRotationScales[mugshotId][0], sMugshotsOpponentRotationScales[mugshotId][1], 0);
     SetOamMatrixRotationScaling(playerSprite->oam.matrixNum, -512, 512, 0);
+
+    // The rival challenges the player for the title: the player is on top, from the left, and he is at the bottom, from the
+    // right, both mirrored. From here on the "opponent" sprite is just the one on top, which slides in first
+    if (IsTitleChallenger(gTrainerBattleOpponent_A))
+    {
+        s16 topSpriteId = task->tPlayerSpriteId;
+
+        playerSprite->x = -32 - 12;
+        playerSprite->y = 42;
+        opponentSprite->x = DISPLAY_WIDTH + 32 - sMugshotsOpponentCoords[mugshotId][0];
+        opponentSprite->y = 106;
+        SetOamMatrixRotationScaling(playerSprite->oam.matrixNum, 512, 512, 0);
+        SetOamMatrixRotationScaling(opponentSprite->oam.matrixNum, -512, 512, 0);
+        task->tPlayerSpriteId = task->tOpponentSpriteId;
+        task->tOpponentSpriteId = topSpriteId;
+    }
 }
 
 static void SpriteCB_MugshotTrainerPic(struct Sprite *sprite)
