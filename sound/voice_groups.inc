@@ -10081,7 +10081,7 @@ voicegroup209:: @ Emerald's first voicegroup, for mus_c_vs_legend_beast
 
 	.align 2
 voicegroup210:: @ Emerald's vs_elite_four, for mus_rse_vs_elite_four
-	voice_keysplit_all voicegroup197
+	voice_keysplit_all voicegroup197 - 36 * 12
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0

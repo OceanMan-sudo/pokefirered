@@ -101,6 +101,22 @@ def overworld(name, recolour):
     save(out, cols, 'graphics/object_events/pics/people/%s.png' % name, 'graphics/object_events/palettes/%s.pal' % name)
 
 
+def shorter(name, drop):
+    """KAREN stood two pixels taller than anyone else (owner, 1 January 2027): hair rows come out, counted from the top of
+    each frame, by direction (down, up, left). The feet stay where they were."""
+    path = 'graphics/object_events/pics/people/%s.png' % name
+    im = Image.open(path)
+    a = np.array(im)
+    for n, d in enumerate((0, 1, 2, 0, 0, 1, 1, 2, 2)):
+        f = a[:, n * 16:n * 16 + 16]
+        top = np.where(f.any(1))[0][0]
+        f = np.delete(f, [top + k for k in drop[d]], 0)
+        a[:, n * 16:n * 16 + 16] = np.vstack([np.zeros((32 - len(f), 16), a.dtype), f])
+    out = Image.fromarray(a, 'P')
+    out.putpalette(im.getpalette())
+    out.save(path, bits=4)
+
+
 def janine():
     """Her battle picture's palette only. The original is in source/kunoichi_janine_before.pal."""
     v = list(map(int, open(SRC + 'kunoichi_janine_before.pal').read().split()[3:]))
@@ -118,6 +134,7 @@ if __name__ == '__main__':
     bugsy()
     # KAREN's sheet has grey hair: given the blue of her battle picture
     overworld('karen', {(64, 80, 80): (64, 64, 112), (112, 128, 128): (96, 120, 168), (152, 168, 176): (136, 160, 208), (192, 208, 208): (176, 200, 240)})
+    shorter('karen', ((4, 7), (5,), (4, 6)))
     overworld('bugsy', {(8, 8, 8): (0, 0, 0), (142, 101, 194): (136, 104, 184), (64, 47, 97): (72, 56, 104), (109, 85, 151): (104, 88, 144), (177, 151, 229): (168, 152, 216),
                          (248, 192, 144): (240, 184, 144), (56, 136, 0): (87, 145, 47)})  # two near-doubles, to fit 15 colours
     janine()

@@ -1,6 +1,8 @@
 # The remaining legends: HO-OH, LUGIA and MEWTWO
 
-**State (1 January 2027): all built, waiting for the owner's test: HO-OH, LUGIA and MEWTWO as boss battles, CERULEAN CAVE's wild tables and items.**
+**State (1 January 2027): all built. Tested by the owner: MEWTWO "is a monster but as a final boss that's fine"; HO-OH and LUGIA were "a piece of cake" (he asked for no change). Still to test: CERULEAN CAVE's wild tables and items, RAYQUAZA at Lv 75.**
+
+**New walking sprites (owner, 1 January):** HO-OH and LUGIA (64x64) and MEWTWO from his overworld sheets. Both NAVEL ROCK scenes and MEWTWO's from three sides were watched in an emulator and play as before.
 
 ## HO-OH and LUGIA as boss battles (owner, built 1 January 2027, waiting for his test)
 - Both Lv 75, double omniboost, SAFEGUARD and MIST that never wear off (`IsVeiledBoss`, shared with RAYQUAZA).

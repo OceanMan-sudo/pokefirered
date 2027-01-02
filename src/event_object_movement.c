@@ -532,6 +532,10 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_KAREN                          0x1153
 #define OBJ_EVENT_PAL_TAG_BUGSY                          0x1154
 #define OBJ_EVENT_PAL_TAG_KINDLER                        0x1155
+#define OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION              0x1156
+#define OBJ_EVENT_PAL_TAG_MEWTWO                         0x1157
+#define OBJ_EVENT_PAL_TAG_LUGIA                          0x1158
+#define OBJ_EVENT_PAL_TAG_HO_OH                          0x1159
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -616,6 +620,10 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_PlusleMinun,             OBJ_EVENT_PAL_TAG_PLUSLE_MINUN},
     {gObjectEventPal_BlaineDisguise,          OBJ_EVENT_PAL_TAG_BLAINE_DISGUISE},
     {gObjectEventPal_Phoebe,                  OBJ_EVENT_PAL_TAG_PHOEBE},
+    {gObjectEventPal_PhoebeReflection,        OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION},
+    {gObjectEventPal_Mewtwo,                  OBJ_EVENT_PAL_TAG_MEWTWO},
+    {gObjectEventPal_Lugia,                   OBJ_EVENT_PAL_TAG_LUGIA},
+    {gObjectEventPal_HoOh,                    OBJ_EVENT_PAL_TAG_HO_OH},
     {gObjectEventPal_Karen,                   OBJ_EVENT_PAL_TAG_KAREN},
     {gObjectEventPal_Bugsy,                   OBJ_EVENT_PAL_TAG_BUGSY},
     {gObjectEventPal_Kindler,                 OBJ_EVENT_PAL_TAG_KINDLER},
@@ -721,7 +729,17 @@ static const u16 sGreenNPCReflectionPaletteTags[] = {
     OBJ_EVENT_PAL_TAG_NPC_GREEN_REFLECTION,
 };
 
+// CAPE BRINK's pond. An own-palette sprite only mirrors properly with a mirror palette of its own (made by
+// dev_scripts/leader_steps/reflection.py): tag, set, line below, reflectionPaletteTag, and off the list in GetGroundEffectFlags_Reflection
+static const u16 sPhoebeReflectionPaletteTags[] = {
+    OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION,
+    OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION,
+    OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION,
+    OBJ_EVENT_PAL_TAG_PHOEBE_REFLECTION,
+};
+
 static const struct PairedPalettes gSpecialObjectReflectionPaletteSets[] = {
+    {OBJ_EVENT_PAL_TAG_PHOEBE,              sPhoebeReflectionPaletteTags},
     {OBJ_EVENT_PAL_TAG_PLAYER_RED,          sPlayerReflectionPaletteTags},
     {OBJ_EVENT_PAL_TAG_PLAYER_GREEN,        sPlayerReflectionPaletteTags},
     {OBJ_EVENT_PAL_TAG_RS_QUINTY_PLUMP,     sRSQuintyPlumpReflectionPaletteTags},
@@ -8286,7 +8304,9 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
      || objEvent->graphicsId == OBJ_EVENT_GFX_KYOGRE // MARINE CAVERN, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_RAYQUAZA // SKY PILLAR, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_BRAWLY // TANOBY RUINS, same reason
-     || objEvent->graphicsId == OBJ_EVENT_GFX_PHOEBE // same reason
+     || objEvent->graphicsId == OBJ_EVENT_GFX_MEWTWO // CERULEAN CAVE, same reason
+     || objEvent->graphicsId == OBJ_EVENT_GFX_LUGIA // NAVEL ROCK, same reason
+     || objEvent->graphicsId == OBJ_EVENT_GFX_HO_OH
      || objEvent->graphicsId == OBJ_EVENT_GFX_KAREN // same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_BUGSY // same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_KINDLER // same reason

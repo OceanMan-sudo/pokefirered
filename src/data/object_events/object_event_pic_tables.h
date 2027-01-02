@@ -1650,15 +1650,15 @@ static const struct SpriteFrameImage sPicTable_DeoxysN[] = {
 };
 
 static const struct SpriteFrameImage sPicTable_Mewtwo[] = {
-    overworld_frame(gObjectEventPic_Mewtwo, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Mewtwo, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Mewtwo, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Mewtwo, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Mewtwo, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Mewtwo, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Mewtwo, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Mewtwo, 2, 2, 0),
-    overworld_frame(gObjectEventPic_Mewtwo, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Mewtwo, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Mewtwo, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Mewtwo, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Mewtwo, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Mewtwo, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Mewtwo, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Mewtwo, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Mewtwo, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Mewtwo, 4, 4, 8),
 };
 
 static const struct SpriteFrameImage sPicTable_Mew[] = {
@@ -1710,27 +1710,27 @@ static const struct SpriteFrameImage sPicTable_Suicune[] = {
 };
 
 static const struct SpriteFrameImage sPicTable_Lugia[] = {
-    overworld_frame(gObjectEventPic_Lugia, 4, 4, 0),
-    overworld_frame(gObjectEventPic_Lugia, 4, 4, 0),
-    overworld_frame(gObjectEventPic_Lugia, 4, 4, 0),
-    overworld_frame(gObjectEventPic_Lugia, 4, 4, 0),
-    overworld_frame(gObjectEventPic_Lugia, 4, 4, 1),
-    overworld_frame(gObjectEventPic_Lugia, 4, 4, 0),
-    overworld_frame(gObjectEventPic_Lugia, 4, 4, 1),
-    overworld_frame(gObjectEventPic_Lugia, 4, 4, 0),
-    overworld_frame(gObjectEventPic_Lugia, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Lugia, 8, 8, 0),
+    overworld_frame(gObjectEventPic_Lugia, 8, 8, 2),
+    overworld_frame(gObjectEventPic_Lugia, 8, 8, 4),
+    overworld_frame(gObjectEventPic_Lugia, 8, 8, 0),
+    overworld_frame(gObjectEventPic_Lugia, 8, 8, 1),
+    overworld_frame(gObjectEventPic_Lugia, 8, 8, 2),
+    overworld_frame(gObjectEventPic_Lugia, 8, 8, 3),
+    overworld_frame(gObjectEventPic_Lugia, 8, 8, 4),
+    overworld_frame(gObjectEventPic_Lugia, 8, 8, 5),
 };
 
 static const struct SpriteFrameImage sPicTable_HoOh[] = {
-    overworld_frame(gObjectEventPic_HoOh, 4, 4, 0),
-    overworld_frame(gObjectEventPic_HoOh, 4, 4, 0),
-    overworld_frame(gObjectEventPic_HoOh, 4, 4, 0),
-    overworld_frame(gObjectEventPic_HoOh, 4, 4, 0),
-    overworld_frame(gObjectEventPic_HoOh, 4, 4, 1),
-    overworld_frame(gObjectEventPic_HoOh, 4, 4, 0),
-    overworld_frame(gObjectEventPic_HoOh, 4, 4, 1),
-    overworld_frame(gObjectEventPic_HoOh, 4, 4, 0),
-    overworld_frame(gObjectEventPic_HoOh, 4, 4, 1),
+    overworld_frame(gObjectEventPic_HoOh, 8, 8, 0),
+    overworld_frame(gObjectEventPic_HoOh, 8, 8, 2),
+    overworld_frame(gObjectEventPic_HoOh, 8, 8, 4),
+    overworld_frame(gObjectEventPic_HoOh, 8, 8, 0),
+    overworld_frame(gObjectEventPic_HoOh, 8, 8, 1),
+    overworld_frame(gObjectEventPic_HoOh, 8, 8, 2),
+    overworld_frame(gObjectEventPic_HoOh, 8, 8, 3),
+    overworld_frame(gObjectEventPic_HoOh, 8, 8, 4),
+    overworld_frame(gObjectEventPic_HoOh, 8, 8, 5),
 };
 
 static const struct SpriteFrameImage sPicTable_Celebi[] = {

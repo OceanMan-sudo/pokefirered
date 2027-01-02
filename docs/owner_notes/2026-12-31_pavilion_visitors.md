@@ -84,6 +84,13 @@
 
 - **After his first test (1 January):** KAREN's line right after the battle is his new one ("Strong POKéMON. Weak POKéMON…"); the line between a phone call and the arrival starts with a capital: "…A short while later."
 
+- **His second round of notes (1 January), all in:**
+  - PHOEBE's song had a beep all through it: the drum kit was read 36 instruments too far along (`voicegroup210`, now `voicegroup197 - 36 * 12` like the other Hoenn songs). Emerald's song stays. BRAWLY has FireRed's gym leader song, STEVEN the Champion's (owner likes it).
+  - KAREN's walking sprite is two pixels shorter (20 like most people, was 22).
+  - PHOEBE has a reflection in CAPE BRINK's pond. Also by mirror water or ice without one (scan of every map): EXEGGCUTE (Celadon), SUICUNE (CRYSTALMERE, SERENE WOODS), LOTAD (Four Island), REGICE, JIRACHI (MT. MOON SQUARE). Told to the owner; not changed.
+  - New challenge lines for BUGSY, PHOEBE, KAREN and STEVEN, word for word; they replace the ones in his sheet.
+  - PORYGON's first talk starts with a narrator: it is hooked up to a small computer and the words appear on its screen (Claude's wording).
+
 ## Stolen items at the BATTLE PAVILION (owner, built 1 January 2027, waiting for his test)
 - The owner noticed THIEF could farm the leaders' and visitors' items by calling them again and again. Now an item taken there with THIEF, COVET or TRICK is only borrowed: it works for the rest of the battle, and when the battle ends (won or lost, before PICKUP) each POKeMON involved holds again what it held before. An item given away with TRICK comes back. Items used up without a swap stay used up, as before.
 - Only phone battles in the PAVILION. The special challenges already gave everything back. Everywhere else nothing changed (checked with BUGSY in Pewter), so the first battles with the three, VS SEEKER rematches and the League still let you keep a stolen item.

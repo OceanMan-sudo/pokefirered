@@ -408,12 +408,12 @@ script PavilionChallenge_EventScript_Steven {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_StevenPhone { format("Hello, {PLAYER}. I'd be delighted.\pShall we meet inside the DOTTED HOLE on SIX ISLAND? I'll stay near the entrance.", 200) }
-text PavilionChallenge_Text_StevenBefore { format("See these little marks in the stone?\pI spent a good hour studying them before I noticed something.\pMy METAGROSS had been reading them over my shoulder!", 200) }
-text PavilionChallenge_Text_StevenDefeat { format("How very clever!", 200) }
-text PavilionChallenge_Text_StevenAfterWin { format("I must ask you something, {PLAYER}.\pWhen you chose that last move, how far ahead had you thought?\pI have a feeling METAGROSS knew before I did.", 200) }
-text PavilionChallenge_Text_StevenVictory { format("We came to the same conclusion!", 200) }
-text PavilionChallenge_Text_StevenAfterLoss { format("Occasionally, METAGROSS settles on a move before I've made up my mind.\pJust now, I was rather pleased to find we'd agreed!", 200) }
+text PavilionChallenge_Text_StevenPhone { format("Hello, {PLAYER}! A battle? I'd be delighted!\pI'm exploring the DOTTED HOLE on SIX ISLAND. I'll meet you just inside the entrance.", 200) }
+text PavilionChallenge_Text_StevenBefore { format("You know, I've traveled a great distance in search of rare stones.\pAlong the way, I've had the good fortune of meeting some truly exceptional TRAINERS.\pAnd you, {PLAYER}, are among the very best of them.\pNow, shall we begin?", 200) }
+text PavilionChallenge_Text_StevenDefeat { format("Magnificent! Simply magnificent!", 200) }
+text PavilionChallenge_Text_StevenAfterWin { format("There's something quite remarkable about you, {PLAYER}.\pEach time we meet, you and your POKéMON seem to have grown even stronger.\pI wonder just how far your journey will take you?", 200) }
+text PavilionChallenge_Text_StevenVictory { format("It seems this battle is mine!", 200) }
+text PavilionChallenge_Text_StevenAfterLoss { format("Even the most beautiful stones can lose their luster if left unpolished.\pI make it a point to train with my POKéMON whenever my travels permit.\pI do hope we'll have another opportunity to battle, {PLAYER}.", 200) }
 
 # ---------- BRENDAN ----------
 
@@ -495,12 +495,12 @@ script PavilionChallenge_EventScript_Bugsy {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_BugsyPhone { format("Shh! {PLAYER}?\pYes, I'll battle you! Come to BERRY FOREST on THREE ISLAND!", 200) }
-text PavilionChallenge_Text_BugsyBefore { format("Sorry I whispered on the phone.\pI was watching a CATERPIE eat a leaf. It took an hour!\pYou should see how fast my SCYTHER can cut one!", 200) }
-text PavilionChallenge_Text_BugsyDefeat { format("I missed something!", 200) }
-text PavilionChallenge_Text_BugsyAfterWin { format("I watched your POKéMON so closely, I forgot to watch you!\pCould we do that again sometime? I've got a whole page left!", 200) }
-text PavilionChallenge_Text_BugsyVictory { format("Did you see that?!", 200) }
-text PavilionChallenge_Text_BugsyAfterLoss { format("SCYTHER and SCIZOR can cut the very same leaf.\pBut if you look at the edge under a lens, you can tell which one did it!", 200) }
+text PavilionChallenge_Text_BugsyPhone { format("Oh, {PLAYER}! You're just in time!\pI'm studying BUG POKéMON in BERRY FOREST on THREE ISLAND!\pCome on over! I'd love a battle!", 200) }
+text PavilionChallenge_Text_BugsyBefore { format("I've discovered all sorts of interesting things about BUG POKéMON since coming to KANTO!\pOf course, there's only so much you can learn by observing them in the wild.\pThat's where you come in, {PLAYER}!", 200) }
+text PavilionChallenge_Text_BugsyDefeat { format("Whoa! You're incredible!", 200) }
+text PavilionChallenge_Text_BugsyAfterWin { format("Every time I think I've figured out everything there is to know about BUG POKéMON, I learn something new!\pThat's what makes studying them so much fun!", 200) }
+text PavilionChallenge_Text_BugsyVictory { format("I did it! I beat the CHAMPION!", 200) }
+text PavilionChallenge_Text_BugsyAfterLoss { format("This is incredible! My BUG POKéMON beat the CHAMPION of KANTO!\pJust wait until I tell everyone back in AZALEA TOWN!\pOh! I'd better write this down while I still remember every move!", 200) }
 
 # ---------- PHOEBE ----------
 
@@ -520,12 +520,12 @@ script PavilionChallenge_EventScript_Phoebe {
     goto(PavilionChallenge_EventScript_Leave)
 }
 
-text PavilionChallenge_Text_PhoebePhone { format("Oh, {PLAYER}! We'd love to!\pCome upstairs to the third floor of the POKéMON MANSION on CINNABAR ISLAND!", 200) }
-text PavilionChallenge_Text_PhoebeBefore { format("Did you hear footsteps on the stairs behind you?\pI told everyone to wait up here with me.\pHehehe! Somebody wanted to walk you up!", 200) }
-text PavilionChallenge_Text_PhoebeDefeat { format("Oh! Listen to that!", 200) }
-text PavilionChallenge_Text_PhoebeAfterWin { format("That knocking means they want an encore!\p…Oh, dear. I hope nobody downstairs thinks we're trying to get out!", 200) }
-text PavilionChallenge_Text_PhoebeVictory { format("We did it! All of us!", 200) }
-text PavilionChallenge_Text_PhoebeAfterLoss { format("One of my friends wants to walk you back down.\pDon't worry if you hear two sets of footsteps.\pHe's got a friend, too!", 200) }
+text PavilionChallenge_Text_PhoebePhone { format("Oh, {PLAYER}! I'd love to!\pCome to the third floor of the POKéMON MANSION on CINNABAR ISLAND!\pI've made some wonderful friends here!", 200) }
+text PavilionChallenge_Text_PhoebeBefore { format("Did you hear footsteps on the stairs behind you?\pThe spirits here have been looking forward to meeting you!\pHehehe! I think one of them went downstairs to greet you!", 200) }
+text PavilionChallenge_Text_PhoebeDefeat { format("Ahaha! What a wonderful battle!", 200) }
+text PavilionChallenge_Text_PhoebeAfterWin { format("Do you hear that knocking?\pThat's the spirits applauding you!\pHehehe! I suppose it does sound a little frightening if you don't know what they're saying!", 200) }
+text PavilionChallenge_Text_PhoebeVictory { format("Ahaha! We did it!", 200) }
+text PavilionChallenge_Text_PhoebeAfterLoss { format("One of the spirits offered to walk you back downstairs!\pOh, but don't be alarmed if you hear more than one set of footsteps.\pHehehe! You're quite popular around here!", 200) }
 
 # ---------- KAREN ----------
 
@@ -546,8 +546,8 @@ script PavilionChallenge_EventScript_Karen {
 }
 
 text PavilionChallenge_Text_KarenPhone { format("A challenge from you? Gladly.\pMeet me outside the POKéMON LEAGUE at INDIGO PLATEAU.", 200) }
-text PavilionChallenge_Text_KarenBefore { format("I've watched any number of TRAINERS climb those steps.\pSome stop at the door and change their minds about which POKéMON to take inside.\pDid you, {PLAYER}?", 200) }
-text PavilionChallenge_Text_KarenDefeat { format("I see why you chose them.", 200) }
-text PavilionChallenge_Text_KarenAfterWin { format("I think I know what I'd do if I could start my journey over.\pI'd go looking for the very same POKéMON.\pFufufu… I imagine you would, too.", 200) }
-text PavilionChallenge_Text_KarenVictory { format("I wouldn't trade a single one.", 200) }
-text PavilionChallenge_Text_KarenAfterLoss { format("The first time I climbed those steps, I had my doubts, too.\pAbout myself, mind you. Never about them.", 200) }
+text PavilionChallenge_Text_KarenBefore { format("I've always wondered something about you, {PLAYER}.\pOf all the POKéMON you've encountered on your journey, what made you choose the ones standing by your side today?\pFufufu… Perhaps I'll find my answer in battle.", 200) }
+text PavilionChallenge_Text_KarenDefeat { format("I think I have my answer.", 200) }
+text PavilionChallenge_Text_KarenAfterWin { format("If I could start my journey all over again, I know exactly what I'd do.\pI'd go looking for the very same POKéMON.\pFufufu… I imagine you would, too.", 200) }
+text PavilionChallenge_Text_KarenVictory { format("Fufufu… It seems I've won.", 200) }
+text PavilionChallenge_Text_KarenAfterLoss { format("I've always maintained that a truly skilled TRAINER should try to win with their favorites.\pAnd here I am, having defeated the CHAMPION of KANTO with mine.\pFufufu… You'll have to forgive me for feeling a little pleased with myself.", 200) }

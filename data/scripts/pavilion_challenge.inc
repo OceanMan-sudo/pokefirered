@@ -1342,45 +1342,51 @@ PavilionChallenge_Text_BrawlyAfterLoss::
 
 PavilionChallenge_Text_StevenPhone::
 # 411 "data/scripts/pavilion_challenge.pory"
-	.string "Hello, {PLAYER}. I'd be\n"
-	.string "delighted.\p"
-	.string "Shall we meet inside the DOTTED\n"
-	.string "HOLE on SIX ISLAND? I'll stay\l"
-	.string "near the entrance.$"
+	.string "Hello, {PLAYER}! A battle? I'd be\n"
+	.string "delighted!\p"
+	.string "I'm exploring the DOTTED HOLE on\n"
+	.string "SIX ISLAND. I'll meet you just\l"
+	.string "inside the entrance.$"
 
 PavilionChallenge_Text_StevenBefore::
 # 412 "data/scripts/pavilion_challenge.pory"
-	.string "See these little marks in the\n"
-	.string "stone?\p"
-	.string "I spent a good hour studying them\n"
-	.string "before I noticed something.\p"
-	.string "My METAGROSS had been reading them\n"
-	.string "over my shoulder!$"
+	.string "You know, I've traveled a great\n"
+	.string "distance in search of rare stones.\p"
+	.string "Along the way, I've had the good\n"
+	.string "fortune of meeting some truly\l"
+	.string "exceptional TRAINERS.\p"
+	.string "And you, {PLAYER}, are among the\n"
+	.string "very best of them.\p"
+	.string "Now, shall we begin?$"
 
 PavilionChallenge_Text_StevenDefeat::
 # 413 "data/scripts/pavilion_challenge.pory"
-	.string "How very clever!$"
+	.string "Magnificent! Simply magnificent!$"
 
 PavilionChallenge_Text_StevenAfterWin::
 # 414 "data/scripts/pavilion_challenge.pory"
-	.string "I must ask you something,\n"
-	.string "{PLAYER}.\p"
-	.string "When you chose that last move, how\n"
-	.string "far ahead had you thought?\p"
-	.string "I have a feeling METAGROSS knew\n"
-	.string "before I did.$"
+	.string "There's something quite remarkable\n"
+	.string "about you, {PLAYER}.\p"
+	.string "Each time we meet, you and your\n"
+	.string "POKéMON seem to have grown even\l"
+	.string "stronger.\p"
+	.string "I wonder just how far your journey\n"
+	.string "will take you?$"
 
 PavilionChallenge_Text_StevenVictory::
 # 415 "data/scripts/pavilion_challenge.pory"
-	.string "We came to the same conclusion!$"
+	.string "It seems this battle is mine!$"
 
 PavilionChallenge_Text_StevenAfterLoss::
 # 416 "data/scripts/pavilion_challenge.pory"
-	.string "Occasionally, METAGROSS settles on\n"
-	.string "a move before I've made up my\l"
-	.string "mind.\p"
-	.string "Just now, I was rather pleased to\n"
-	.string "find we'd agreed!$"
+	.string "Even the most beautiful stones can\n"
+	.string "lose their luster if left\l"
+	.string "unpolished.\p"
+	.string "I make it a point to train with my\n"
+	.string "POKéMON whenever my travels\l"
+	.string "permit.\p"
+	.string "I do hope we'll have another\n"
+	.string "opportunity to battle, {PLAYER}.$"
 
 PavilionChallenge_Text_BrendanPhone::
 # 442 "data/scripts/pavilion_challenge.pory"
@@ -1456,78 +1462,92 @@ PavilionChallenge_Text_MayAfterLoss::
 
 PavilionChallenge_Text_BugsyPhone::
 # 498 "data/scripts/pavilion_challenge.pory"
-	.string "Shh! {PLAYER}?\p"
-	.string "Yes, I'll battle you! Come to BERRY\n"
-	.string "FOREST on THREE ISLAND!$"
+	.string "Oh, {PLAYER}! You're just in\n"
+	.string "time!\p"
+	.string "I'm studying BUG POKéMON in BERRY\n"
+	.string "FOREST on THREE ISLAND!\p"
+	.string "Come on over! I'd love a battle!$"
 
 PavilionChallenge_Text_BugsyBefore::
 # 499 "data/scripts/pavilion_challenge.pory"
-	.string "Sorry I whispered on the phone.\p"
-	.string "I was watching a CATERPIE eat a\n"
-	.string "leaf. It took an hour!\p"
-	.string "You should see how fast my SCYTHER\n"
-	.string "can cut one!$"
+	.string "I've discovered all sorts of\n"
+	.string "interesting things about BUG\l"
+	.string "POKéMON since coming to KANTO!\p"
+	.string "Of course, there's only so much you\n"
+	.string "can learn by observing them in the\l"
+	.string "wild.\p"
+	.string "That's where you come in,\n"
+	.string "{PLAYER}!$"
 
 PavilionChallenge_Text_BugsyDefeat::
 # 500 "data/scripts/pavilion_challenge.pory"
-	.string "I missed something!$"
+	.string "Whoa! You're incredible!$"
 
 PavilionChallenge_Text_BugsyAfterWin::
 # 501 "data/scripts/pavilion_challenge.pory"
-	.string "I watched your POKéMON so closely,\n"
-	.string "I forgot to watch you!\p"
-	.string "Could we do that again sometime?\n"
-	.string "I've got a whole page left!$"
+	.string "Every time I think I've figured out\n"
+	.string "everything there is to know about\l"
+	.string "BUG POKéMON, I learn something\l"
+	.string "new!\p"
+	.string "That's what makes studying them so\n"
+	.string "much fun!$"
 
 PavilionChallenge_Text_BugsyVictory::
 # 502 "data/scripts/pavilion_challenge.pory"
-	.string "Did you see that?!$"
+	.string "I did it! I beat the CHAMPION!$"
 
 PavilionChallenge_Text_BugsyAfterLoss::
 # 503 "data/scripts/pavilion_challenge.pory"
-	.string "SCYTHER and SCIZOR can cut the\n"
-	.string "very same leaf.\p"
-	.string "But if you look at the edge under a\n"
-	.string "lens, you can tell which one did it!$"
+	.string "This is incredible! My BUG POKéMON\n"
+	.string "beat the CHAMPION of KANTO!\p"
+	.string "Just wait until I tell everyone back\n"
+	.string "in AZALEA TOWN!\p"
+	.string "Oh! I'd better write this down while\n"
+	.string "I still remember every move!$"
 
 PavilionChallenge_Text_PhoebePhone::
 # 523 "data/scripts/pavilion_challenge.pory"
-	.string "Oh, {PLAYER}! We'd love to!\p"
-	.string "Come upstairs to the third floor of\n"
-	.string "the POKéMON MANSION on CINNABAR\l"
-	.string "ISLAND!$"
+	.string "Oh, {PLAYER}! I'd love to!\p"
+	.string "Come to the third floor of the\n"
+	.string "POKéMON MANSION on CINNABAR\l"
+	.string "ISLAND!\p"
+	.string "I've made some wonderful friends\n"
+	.string "here!$"
 
 PavilionChallenge_Text_PhoebeBefore::
 # 524 "data/scripts/pavilion_challenge.pory"
 	.string "Did you hear footsteps on the stairs\n"
 	.string "behind you?\p"
-	.string "I told everyone to wait up here\n"
-	.string "with me.\p"
-	.string "Hehehe! Somebody wanted to walk\n"
-	.string "you up!$"
+	.string "The spirits here have been looking\n"
+	.string "forward to meeting you!\p"
+	.string "Hehehe! I think one of them went\n"
+	.string "downstairs to greet you!$"
 
 PavilionChallenge_Text_PhoebeDefeat::
 # 525 "data/scripts/pavilion_challenge.pory"
-	.string "Oh! Listen to that!$"
+	.string "Ahaha! What a wonderful battle!$"
 
 PavilionChallenge_Text_PhoebeAfterWin::
 # 526 "data/scripts/pavilion_challenge.pory"
-	.string "That knocking means they want an\n"
-	.string "encore!\p"
-	.string "…Oh, dear. I hope nobody downstairs\n"
-	.string "thinks we're trying to get out!$"
+	.string "Do you hear that knocking?\p"
+	.string "That's the spirits applauding you!\p"
+	.string "Hehehe! I suppose it does sound a\n"
+	.string "little frightening if you don't\l"
+	.string "know what they're saying!$"
 
 PavilionChallenge_Text_PhoebeVictory::
 # 527 "data/scripts/pavilion_challenge.pory"
-	.string "We did it! All of us!$"
+	.string "Ahaha! We did it!$"
 
 PavilionChallenge_Text_PhoebeAfterLoss::
 # 528 "data/scripts/pavilion_challenge.pory"
-	.string "One of my friends wants to walk you\n"
-	.string "back down.\p"
-	.string "Don't worry if you hear two sets of\n"
+	.string "One of the spirits offered to walk\n"
+	.string "you back downstairs!\p"
+	.string "Oh, but don't be alarmed if you\n"
+	.string "hear more than one set of\l"
 	.string "footsteps.\p"
-	.string "He's got a friend, too!$"
+	.string "Hehehe! You're quite popular around\n"
+	.string "here!$"
 
 PavilionChallenge_Text_KarenPhone::
 # 548 "data/scripts/pavilion_challenge.pory"
@@ -1537,32 +1557,39 @@ PavilionChallenge_Text_KarenPhone::
 
 PavilionChallenge_Text_KarenBefore::
 # 549 "data/scripts/pavilion_challenge.pory"
-	.string "I've watched any number of\n"
-	.string "TRAINERS climb those steps.\p"
-	.string "Some stop at the door and change\n"
-	.string "their minds about which POKéMON\l"
-	.string "to take inside.\p"
-	.string "Did you, {PLAYER}?$"
+	.string "I've always wondered something\n"
+	.string "about you, {PLAYER}.\p"
+	.string "Of all the POKéMON you've\n"
+	.string "encountered on your journey, what\l"
+	.string "made you choose the ones standing\l"
+	.string "by your side today?\p"
+	.string "Fufufu… Perhaps I'll find my answer\n"
+	.string "in battle.$"
 
 PavilionChallenge_Text_KarenDefeat::
 # 550 "data/scripts/pavilion_challenge.pory"
-	.string "I see why you chose them.$"
+	.string "I think I have my answer.$"
 
 PavilionChallenge_Text_KarenAfterWin::
 # 551 "data/scripts/pavilion_challenge.pory"
-	.string "I think I know what I'd do if I\n"
-	.string "could start my journey over.\p"
+	.string "If I could start my journey all\n"
+	.string "over again, I know exactly what\l"
+	.string "I'd do.\p"
 	.string "I'd go looking for the very same\n"
 	.string "POKéMON.\p"
 	.string "Fufufu… I imagine you would, too.$"
 
 PavilionChallenge_Text_KarenVictory::
 # 552 "data/scripts/pavilion_challenge.pory"
-	.string "I wouldn't trade a single one.$"
+	.string "Fufufu… It seems I've won.$"
 
 PavilionChallenge_Text_KarenAfterLoss::
 # 553 "data/scripts/pavilion_challenge.pory"
-	.string "The first time I climbed those\n"
-	.string "steps, I had my doubts, too.\p"
-	.string "About myself, mind you. Never about\n"
-	.string "them.$"
+	.string "I've always maintained that a truly\n"
+	.string "skilled TRAINER should try to win\l"
+	.string "with their favorites.\p"
+	.string "And here I am, having defeated the\n"
+	.string "CHAMPION of KANTO with mine.\p"
+	.string "Fufufu… You'll have to forgive me\n"
+	.string "for feeling a little pleased with\l"
+	.string "myself.$"

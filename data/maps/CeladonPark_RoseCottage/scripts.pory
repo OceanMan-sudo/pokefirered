@@ -607,6 +607,10 @@ script RoseCourt_EventScript_Porygon {
     playmoncry(SPECIES_PORYGON, CRY_MODE_NORMAL)
     if (!flag(FLAG_PAVILION_PORYGON_MET)) {
         setflag(FLAG_PAVILION_PORYGON_MET)
+        # It "talks" through a computer (owner, 1 January 2027)
+        textcolor(NPC_TEXT_COLOR_NEUTRAL)
+        msgbox(format("PORYGON is hooked up to a small computer.\pWords begin to appear on its screen…", 200))
+        textcolor(NPC_TEXT_COLOR_MON)
         msgbox(format("BZZT… PORYY! HUMAN DETECTED. SCANNING…\pRESULT: CHAMPION. ALSO: 70 PERCENT WATER. CONGRATULATIONS ON BOTH.\pTHIS UNIT IS PORYGON. THIS UNIT OFFERS VIRTUAL BATTLES IN CYBERSPACE.\pOPPONENTS ARE NOT REAL. DEFEAT WILL FEEL REAL.\pTHIS IS A FEATURE.", 200))
     } else {
         msgbox(format("PORYY! WELCOME BACK, {PLAYER}. THIS UNIT COUNTED THE SECONDS. THERE WERE MANY.", 200))
