@@ -1,6 +1,6 @@
 # PROF. IVY and HIDDEN POWER (1 January 2027)
 
-**State:** built, checked in an emulator by Claude; **waiting for the owner's test.** Her lines are Claude's, for him to edit.
+**State:** built, checked in an emulator by Claude; **waiting for the owner's test.**
 
 ## Owner's decisions
 - PROF. IVY on Seven Island changes one POKeMON's HIDDEN POWER to a chosen type for any UNOWN. She takes the UNOWN only when a swap really happens.
@@ -26,4 +26,4 @@ Swap to FAIRY and FIGHTING, UNOWN before the POKeMON in the party, held item ret
 The MAGIKARP salesman (Route 4 POKeMON CENTER) has the owner's sprite.
 
 ## Her character (owner, 1 January 2027: "a more faithful anime version")
-Warm, confident, hands-on researcher: came on her GYARADOS, runs tests, three assistants who can't keep house, BROCK who cleaned and cooked ("Poké Ball Peril") and left without a reason. The first, daydreaming version is gone. The UNOWN interest is the owner's idea, not the anime's. New lines are Claude's, built and played in an emulator, waiting for the owner's edits.
+Warm, confident, hands-on researcher: came on her GYARADOS, runs tests, three assistants who can't keep house, BROCK who cleaned and cooked ("Poké Ball Peril") and left without a reason. The first, daydreaming version is gone. The UNOWN interest is the owner's idea, not the anime's. New lines are Claude's, built and played in an emulator; **approved by the owner ("works for me").** To test by him: a swap, then summary, SAVE and reload, and the PC; the salesman's sprite.
