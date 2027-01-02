@@ -572,8 +572,14 @@ CinnabarBeach_EventScript_VolcanoSign::
 	end
 
 
-CinnabarBeach_EventScript_BeachSign::
+CinnabarBeach_EventScript_HouseSign::
 # 324 "data/maps/CinnabarBeach/scripts.pory"
+	msgbox CinnabarBeach_EventScript_HouseSign_Text_0, MSGBOX_SIGN
+	end
+
+
+CinnabarBeach_EventScript_BeachSign::
+# 329 "data/maps/CinnabarBeach/scripts.pory"
 	msgbox CinnabarBeach_EventScript_BeachSign_Text_0, MSGBOX_SIGN
 	end
 
@@ -812,7 +818,12 @@ CinnabarBeach_EventScript_VolcanoSign_Text_0:
 	.string "CINNABAR VOLCANO\n"
 	.string "DANGER! Falling rocks and hot lava!$"
 
-CinnabarBeach_EventScript_BeachSign_Text_0:
+CinnabarBeach_EventScript_HouseSign_Text_0:
 # 324 "data/maps/CinnabarBeach/scripts.pory"
+	.string "SURFING DUDE's BEACH HOUSE\n"
+	.string "POKéMON welcome!$"
+
+CinnabarBeach_EventScript_BeachSign_Text_0:
+# 329 "data/maps/CinnabarBeach/scripts.pory"
 	.string "CINNABAR BEACH\n"
 	.string "The warmest sand in KANTO!$"

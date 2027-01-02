@@ -320,6 +320,11 @@ script CinnabarBeach_EventScript_VolcanoSign {
     end
 }
 
+script CinnabarBeach_EventScript_HouseSign {
+    msgbox(format("SURFING DUDE's BEACH HOUSE\nPOKéMON welcome!", 200), MSGBOX_SIGN)
+    end
+}
+
 script CinnabarBeach_EventScript_BeachSign {
     msgbox(format("CINNABAR BEACH\nThe warmest sand in KANTO!", 200), MSGBOX_SIGN)
     end
