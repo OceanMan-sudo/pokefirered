@@ -8841,7 +8841,10 @@ static void Cmd_recoverbasedonsunlight(void)
 u8 GetHiddenPowerType(u8 battler)
 {
     s32 typeBits;
-    u8 type;
+    u8 type = GetBattlerSetHiddenPowerType(battler); // PROF. IVY
+
+    if (type != TYPE_NORMAL)
+        return type;
 
     typeBits  = ((gBattleMons[battler].hpIV & 1) << 0)
               | ((gBattleMons[battler].attackIV & 1) << 1)
@@ -8863,6 +8866,9 @@ u8 GetHiddenPowerType(u8 battler)
 u8 GetHiddenPowerPower(u8 battler)
 {
     s32 powerBits;
+
+    if (GetBattlerSetHiddenPowerType(battler) != TYPE_NORMAL) // PROF. IVY
+        return HIDDEN_POWER_MAX_POWER;
 
     powerBits = ((gBattleMons[battler].hpIV & 2) >> 1)
               | ((gBattleMons[battler].attackIV & 2) << 0)

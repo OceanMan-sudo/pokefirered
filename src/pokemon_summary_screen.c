@@ -2291,11 +2291,14 @@ static void BufferMonMoves(void)
 #define GetRightAlignXpos_NDigits(a, b) ((6 * (a)) - StringLength((b)) * 6)
 
 // Hidden Power's real type from the Pokémon's IVs, worked out the same way as
-// GetHiddenPowerType in battle_script_commands.c (never Normal, ??? or Fairy)
-static u8 GetMonHiddenPowerType(struct Pokemon *mon)
+// GetHiddenPowerType in battle_script_commands.c (never Normal or ???; Fairy only from PROF. IVY)
+u8 GetMonHiddenPowerType(struct Pokemon *mon)
 {
     s32 typeBits;
-    u8 type;
+    u8 type = GetMonSetHiddenPowerType(mon); // PROF. IVY
+
+    if (type != TYPE_NORMAL)
+        return type;
 
     typeBits  = ((GetMonData(mon, MON_DATA_HP_IV) & 1) << 0)
               | ((GetMonData(mon, MON_DATA_ATK_IV) & 1) << 1)

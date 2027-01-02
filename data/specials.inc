@@ -461,6 +461,12 @@ gSpecials::
 	def_special PartyHasSpecies
 	def_special PlayerOwnsSpecies
 	def_special GiveAwayPartyMon
+	def_special Ivy_CountUnown
+	def_special Ivy_CheckMon
+	def_special Ivy_PushTypeList
+	def_special Ivy_BufferChosenType
+	def_special Ivy_CheckUnown
+	def_special Ivy_Swap
 	def_special GetAbilityChangeInfo
 	def_special ChangeMonAbility
 	def_special GetNatureChangeInfo

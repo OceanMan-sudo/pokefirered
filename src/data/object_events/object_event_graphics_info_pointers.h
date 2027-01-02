@@ -82,6 +82,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BlaineDisguise;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Phoebe;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Karen;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Bugsy;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ProfIvy;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MagikarpSalesman;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Painter;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PkmnRangerF;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PkmnRangerM;
@@ -449,4 +451,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_KINDLER]                = &gObjectEventGraphicsInfo_Kindler,
     [OBJ_EVENT_GFX_RUINS_RESEARCHER]       = &gObjectEventGraphicsInfo_RuinsResearcher,
     [OBJ_EVENT_GFX_PORYGON_PAVILION]       = &gObjectEventGraphicsInfo_PorygonPavilion,
+    [OBJ_EVENT_GFX_MAGIKARP_SALESMAN]      = &gObjectEventGraphicsInfo_MagikarpSalesman,
+    [OBJ_EVENT_GFX_PROF_IVY]               = &gObjectEventGraphicsInfo_ProfIvy,
 };

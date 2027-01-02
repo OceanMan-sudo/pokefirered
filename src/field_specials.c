@@ -2837,6 +2837,134 @@ void GiveAwayPartyMon(void)
     gSpecialVar_Result = TRUE;
 }
 
+// PROF. IVY (SevenIsland_House_Room1): gives HIDDEN POWER a chosen type and its highest power for an UNOWN.
+// VAR_0x8005 = party slot of the POKeMON to change, VAR_0x8006 = the new type, VAR_0x8004 = the UNOWN's slot
+static const u8 sIvyTypeNames[NUMBER_OF_MON_TYPES][9] =
+{
+    [TYPE_FIGHTING] = _("FIGHTING"),
+    [TYPE_FLYING] = _("FLYING"),
+    [TYPE_POISON] = _("POISON"),
+    [TYPE_GROUND] = _("GROUND"),
+    [TYPE_ROCK] = _("ROCK"),
+    [TYPE_BUG] = _("BUG"),
+    [TYPE_GHOST] = _("GHOST"),
+    [TYPE_STEEL] = _("STEEL"),
+    [TYPE_FIRE] = _("FIRE"),
+    [TYPE_WATER] = _("WATER"),
+    [TYPE_GRASS] = _("GRASS"),
+    [TYPE_ELECTRIC] = _("ELECTRIC"),
+    [TYPE_PSYCHIC] = _("PSYCHIC"),
+    [TYPE_ICE] = _("ICE"),
+    [TYPE_DRAGON] = _("DRAGON"),
+    [TYPE_DARK] = _("DARK"),
+    [TYPE_FAIRY] = _("FAIRY"),
+};
+static const u8 sText_IvyCancel[] = _("CANCEL");
+
+// How many UNOWN are in the party, Eggs left out
+u16 Ivy_CountUnown(void)
+{
+    u32 i, count = 0;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG, NULL) == SPECIES_UNOWN)
+            count++;
+    }
+    return count;
+}
+
+// 0: an Egg, 1: doesn't know HIDDEN POWER, 2: the only UNOWN here, 3: fine.
+// STR_VAR_1 = its name, STR_VAR_2 = its HIDDEN POWER's type now
+u16 Ivy_CheckMon(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8005];
+    u32 i;
+
+    if (GetMonData(mon, MON_DATA_IS_EGG, NULL))
+        return 0;
+    GetMonData(mon, MON_DATA_NICKNAME, gStringVar1);
+    StringGet_Nickname(gStringVar1);
+    StringCopy(gStringVar2, sIvyTypeNames[GetMonHiddenPowerType(mon)]);
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        if (GetMonData(mon, MON_DATA_MOVE1 + i, NULL) == MOVE_HIDDEN_POWER)
+            break;
+    }
+    if (i == MAX_MON_MOVES)
+        return 1;
+    if (GetMonData(mon, MON_DATA_SPECIES, NULL) == SPECIES_UNOWN && Ivy_CountUnown() == 1)
+        return 2;
+    return 3;
+}
+
+// The list of types, for `dynmultistack`. CANCEL is 0
+void Ivy_PushTypeList(void)
+{
+    struct ListMenuItem item;
+    u8 *label;
+    u32 i;
+
+    for (i = TYPE_NORMAL + 1; i <= NUMBER_OF_MON_TYPES; i++)
+    {
+        if (i == TYPE_MYSTERY)
+            continue;
+        label = Alloc(sizeof(sIvyTypeNames[0]));
+        StringCopy(label, i == NUMBER_OF_MON_TYPES ? sText_IvyCancel : sIvyTypeNames[i]);
+        item.label = label;
+        item.index = i % NUMBER_OF_MON_TYPES;
+        MultichoiceDynamic_PushElement(item);
+    }
+}
+
+// STR_VAR_2 = the chosen type. TRUE if she has already given it that one
+u16 Ivy_BufferChosenType(void)
+{
+    StringCopy(gStringVar2, sIvyTypeNames[gSpecialVar_0x8006]);
+    return GetMonSetHiddenPowerType(&gPlayerParty[gSpecialVar_0x8005]) == gSpecialVar_0x8006;
+}
+
+// 0: not an UNOWN, 1: the POKeMON to change itself, 2: holds MAIL, 3: nobody else could battle, 4: fine, 5: fine but shiny
+u16 Ivy_CheckUnown(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u32 i, species;
+
+    if (GetMonData(mon, MON_DATA_SPECIES_OR_EGG, NULL) != SPECIES_UNOWN)
+        return 0;
+    if (gSpecialVar_0x8004 == gSpecialVar_0x8005)
+        return 1;
+    if (ItemIsMail(GetMonData(mon, MON_DATA_HELD_ITEM, NULL)))
+        return 2;
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG, NULL);
+        if (i != gSpecialVar_0x8004 && species != SPECIES_NONE && species != SPECIES_EGG
+         && GetMonData(&gPlayerParty[i], MON_DATA_HP, NULL) != 0)
+            return IsMonShiny(mon) ? 5 : 4;
+    }
+    return 3;
+}
+
+// Takes the UNOWN and sets the type, both or neither. 0: no room for its held item, 1: done, 2: done, STR_VAR_3 = the item given back
+u16 Ivy_Swap(void)
+{
+    struct Pokemon *unown = &gPlayerParty[gSpecialVar_0x8004];
+    u16 item = GetMonData(unown, MON_DATA_HELD_ITEM, NULL);
+    u16 type = gSpecialVar_0x8006;
+
+    if (item != ITEM_NONE && !AddBagItem(item, 1))
+        return 0;
+    SetMonData(&gPlayerParty[gSpecialVar_0x8005], MON_DATA_HIDDEN_POWER_TYPE, &type);
+    ZeroMonData(unown);
+    CompactPartySlots();
+    CalculatePlayerPartyCount();
+    if (item == ITEM_NONE)
+        return 1;
+    CopyItemName(item, gStringVar3);
+    return 2;
+}
+
 // TORY's wish (CELADON PARK): the lowest-level one of a species in the party, Eggs left out, or PARTY_SIZE
 static u32 FindLowestLevelPartyMon(u32 species)
 {

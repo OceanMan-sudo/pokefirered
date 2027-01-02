@@ -1,0 +1,26 @@
+# PROF. IVY and HIDDEN POWER (1 January 2027)
+
+**State:** built, checked in an emulator by Claude; **waiting for the owner's test.** Her lines are Claude's, for him to edit.
+
+## Owner's decisions
+- PROF. IVY on Seven Island changes one POKeMON's HIDDEN POWER to a chosen type for any UNOWN. She takes the UNOWN only when a swap really happens.
+- Maximum power (70) only for POKeMON she has changed; every other HIDDEN POWER stays as its IVs decide.
+- FAIRY is allowed, through her only.
+- She sits where the OLD WOMAN sat in the e-Reader house; the boxes and the back door are plain wall. Dreamy, as in the anime, and interested in the UNOWN.
+
+## How it works
+- House: `data/maps/SevenIsland_House_Room1/scripts.pory`. Order: POKeMON, type, UNOWN, last YES/NO. Saying no at any point costs nothing.
+- The POKeMON must know HIDDEN POWER (TM10 is reusable). The UNOWN must be in the party, can't be the POKeMON being changed or the last one able to battle, and can't hold MAIL. Another held item goes back to the Bag (no room: nothing happens). She asks again if it is shiny. Choosing the type she already gave costs nothing.
+- Without an UNOWN she hints at the chambers, or at the SEVAULT CANYON stone puzzle while it is unsolved (`FLAG_SYS_UNLOCKED_TANOBY_RUINS`).
+- `VAR_MAP_SCENE_SEVEN_ISLAND_HOUSE_ROOM1`: 1 met, 2 after the first swap (her BROCK line, once).
+- Code: see "HIDDEN POWER setter" in [SYSTEMS.md](../../SYSTEMS.md).
+- The e-Reader battle room (`SevenIsland_House_Room2`) and the DOOR_OPEN layout stay in the files, unused, so map numbers don't change.
+
+## Anime facts used
+Her lab is on VALENCIA ISLAND; she studies regional differences; BROCK stayed with her and left without ever saying why. The UNOWN researcher of the third film is MOLLY's father (Spencer Hale), not IVY.
+
+## Checked in an emulator
+Swap to FAIRY and FIGHTING, UNOWN before the POKeMON in the party, held item returned, refusals (no UNOWN, MAIL, last one able to battle, CANCEL, the same UNOWN), and a battle: FAIRY, power 70 with all IVs 0. Not played: the shiny question, a full Bag.
+
+## Same day
+The MAGIKARP salesman (Route 4 POKeMON CENTER) has the owner's sprite.

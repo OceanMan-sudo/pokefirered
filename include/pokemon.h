@@ -118,7 +118,7 @@ struct BoxPokemon
     u8 otName[PLAYER_NAME_LENGTH];
     u8 markings;
     u16 checksum;
-    u16 unknown;
+    u16 hiddenPowerType; // PROF. IVY: TYPE_* she gave HIDDEN POWER, 0 for none (always 0 in the original game)
 
     union
     {
@@ -334,6 +334,8 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
 u8 CountAliveMonsInBattle(u8 caseId);
 
 u8 GetDefaultMoveTarget(u8 battlerId);
+u8 GetMonSetHiddenPowerType(struct Pokemon *mon);
+u8 GetBattlerSetHiddenPowerType(u8 battler);
 u8 GetMonGender(struct Pokemon *mon);
 u8 GetBoxMonGender(struct BoxPokemon *boxMon);
 u8 GetGenderFromSpeciesAndPersonality(u16 species, u32 personality);

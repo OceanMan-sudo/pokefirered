@@ -13,6 +13,7 @@
 #define MON_DATA_MARKINGS                  8
 #define MON_DATA_CHECKSUM                  9
 #define MON_DATA_ENCRYPT_SEPARATOR        10
+#define MON_DATA_HIDDEN_POWER_TYPE        MON_DATA_ENCRYPT_SEPARATOR // TYPE_* set by PROF. IVY, 0 for none
 #define MON_DATA_SPECIES                  11
 #define MON_DATA_HELD_ITEM                12
 #define MON_DATA_MOVE1                    13
@@ -91,6 +92,8 @@
 #define MON_DATA_SPEED2                   86
 #define MON_DATA_SPATK2                   87
 #define MON_DATA_SPDEF2                   88
+#define HIDDEN_POWER_MAX_POWER            70
+
 #define MON_DATA_DEBUG_ABILITY            89 // TEMPORARY, see DEBUG_MENU
 #define MON_DATA_NATURE_OVERRIDE          90 // 0 for none, otherwise nature + 1 (nature changer)
 

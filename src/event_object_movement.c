@@ -536,6 +536,8 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_MEWTWO                         0x1157
 #define OBJ_EVENT_PAL_TAG_LUGIA                          0x1158
 #define OBJ_EVENT_PAL_TAG_HO_OH                          0x1159
+#define OBJ_EVENT_PAL_TAG_PROF_IVY                       0x115A
+#define OBJ_EVENT_PAL_TAG_MAGIKARP_SALESMAN              0x115B
 #define OBJ_EVENT_PAL_TAG_LOTAD_REFLECTION               0x115C
 #define OBJ_EVENT_PAL_TAG_JIRACHI_REFLECTION             0x115E
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
@@ -630,6 +632,8 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_HoOh,                    OBJ_EVENT_PAL_TAG_HO_OH},
     {gObjectEventPal_Karen,                   OBJ_EVENT_PAL_TAG_KAREN},
     {gObjectEventPal_Bugsy,                   OBJ_EVENT_PAL_TAG_BUGSY},
+    {gObjectEventPal_ProfIvy,                 OBJ_EVENT_PAL_TAG_PROF_IVY},
+    {gObjectEventPal_MagikarpSalesman,        OBJ_EVENT_PAL_TAG_MAGIKARP_SALESMAN},
     {gObjectEventPal_Kindler,                 OBJ_EVENT_PAL_TAG_KINDLER},
     {gObjectEventPal_Gengar,                  OBJ_EVENT_PAL_TAG_GENGAR},
     {},
@@ -8322,6 +8326,8 @@ static void GetGroundEffectFlags_Reflection(struct ObjectEvent *objEvent, u32 *f
      || objEvent->graphicsId == OBJ_EVENT_GFX_HO_OH
      || objEvent->graphicsId == OBJ_EVENT_GFX_KAREN // same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_BUGSY // same reason
+     || objEvent->graphicsId == OBJ_EVENT_GFX_MAGIKARP_SALESMAN // same reason
+     || objEvent->graphicsId == OBJ_EVENT_GFX_PROF_IVY // same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_KINDLER // same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_GENGAR // VIRIDIAN GYM, same reason
      || objEvent->graphicsId == OBJ_EVENT_GFX_RAIKOU // SEASIDE CAVERN, same reason

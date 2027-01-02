@@ -3305,7 +3305,7 @@ u32 GetBoxMonData(struct BoxPokemon *boxMon, s32 field, u8 *data)
         retVal = boxMon->checksum;
         break;
     case MON_DATA_ENCRYPT_SEPARATOR:
-        retVal = boxMon->unknown;
+        retVal = boxMon->hiddenPowerType;
         break;
     case MON_DATA_SPECIES:
         retVal = boxMon->isBadEgg ? SPECIES_EGG : substruct0->species;
@@ -3703,7 +3703,7 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
         SET16(boxMon->checksum);
         break;
     case MON_DATA_ENCRYPT_SEPARATOR:
-        SET16(boxMon->unknown);
+        SET16(boxMon->hiddenPowerType);
         break;
     case MON_DATA_SPECIES:
     {
@@ -4078,6 +4078,27 @@ u8 GetBattlerPartyAbility(u8 battlerId)
     struct Pokemon *party = (GetBattlerSide(battlerId) == B_SIDE_PLAYER) ? gPlayerParty : gEnemyParty;
 
     return GetMonAbility(&party[gBattlerPartyIndexes[battlerId]]);
+}
+
+// The type PROF. IVY (Seven Island) gave this Pokémon's HIDDEN POWER, or 0 (TYPE_NORMAL) for none: then its IVs decide.
+// A type she gave always comes with the highest power (HIDDEN_POWER_MAX_POWER)
+u8 GetMonSetHiddenPowerType(struct Pokemon *mon)
+{
+    u16 type = GetMonData(mon, MON_DATA_HIDDEN_POWER_TYPE, NULL);
+
+    if (type == TYPE_MYSTERY || type >= NUMBER_OF_MON_TYPES)
+        return TYPE_NORMAL;
+    return type;
+}
+
+// A transformed Pokémon uses the IVs it copied, as in the original game
+u8 GetBattlerSetHiddenPowerType(u8 battler)
+{
+    struct Pokemon *party = (GetBattlerSide(battler) == B_SIDE_PLAYER) ? gPlayerParty : gEnemyParty;
+
+    if (gBattleMons[battler].status2 & STATUS2_TRANSFORMED)
+        return TYPE_NORMAL;
+    return GetMonSetHiddenPowerType(&party[gBattlerPartyIndexes[battler]]);
 }
 
 static void CreateSecretBaseEnemyParty(struct SecretBaseRecord *secretBaseRecord)

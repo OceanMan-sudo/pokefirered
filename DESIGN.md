@@ -90,7 +90,7 @@ Steel no longer resists Ghost or Dark.
 
 - Charm, Sweet Kiss and Moonlight are Fairy moves.
 - Damaging Fairy moves: [Fairy Wind, Drain Kiss, Dazzle Gleam, Fae Voice, Moonblast and Play Rough](#46-new-moves). Fairy Wind, Drain Kiss, Moonblast and Play Rough are on level-up lists; Fae Voice and Dazzle Gleam are TMs.
-- Hidden Power cannot be Fairy.
+- Hidden Power cannot be Fairy, except when PROF. IVY (Seven Island) sets it. She gives one Pokémon any type but Normal, at 70 power, for an UNOWN ([notes](docs/owner_notes/2027-01-01_hidden_power.md)).
 
 **Other type changes:** Meganium is Grass/Fairy, like its Mega Evolution in Legends: Z-A (owner, 28 December). Shellder is Water/Ice like Cloyster (owner, 1 December).
 - No held item boosts Fairy moves.

@@ -3,7 +3,7 @@
 Status: **trainers (57-59) tested 28 December: "solid" (owner).** All 14 have IVs of 12 in every stat (`.iv = 100`); BRENDAN and MAY 31. BRENDAN and MAY are built ([notes](2026-12-28_hoenn_legends_plan.md)). Still to come: BRAWLY. He sees more being added to this island.
 
 ## Owner's decisions (28 December)
-- **TRAINER TOWER is up in the air** until we work out whether the Battle Frontier is feasible; it may be reworked into a standard Battle Tower. Leave it alone for now. (Build nothing for the Frontier until he directly says to.) The town house's hidden battle room, which only works with e-Reader trainers, is parked with it (Claude).
+- **TRAINER TOWER is up in the air** until we work out whether the Battle Frontier is feasible; it may be reworked into a standard Battle Tower. Leave it alone for now. (Build nothing for the Frontier until he directly says to.) The town house's hidden battle room, which only works with e-Reader trainers, was parked with it (Claude); since 1 January 2027 the house is PROF. IVY's ([notes](2027-01-01_hidden_power.md)).
 - **Nobody is cut from the canyon** (entrance included): the ones Claude had cut there stay with new teams.
 - **UNOWN stay at their original level (25).**
 - SUPERPOWER for the old SWORDS DANCE tutor.

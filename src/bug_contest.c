@@ -757,10 +757,13 @@ void GoldCap_RaiseAllIVs(void)
     RemoveBagItem(ITEM_GOLD_CAP, 1);
 }
 
-// With perfect IVs HIDDEN POWER is always DARK, so the script warns about it
+// With perfect IVs HIDDEN POWER is always DARK, so the script warns about it (unless PROF. IVY has set its type)
 u16 GoldCap_MonKnowsHiddenPower(void)
 {
     s32 i;
+
+    if (GetMonSetHiddenPowerType(&gPlayerParty[gSpecialVar_0x8004]) != TYPE_NORMAL)
+        return FALSE;
 
     for (i = 0; i < MAX_MON_MOVES; i++)
     {

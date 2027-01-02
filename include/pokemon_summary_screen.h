@@ -67,4 +67,6 @@ enum PokemonSummaryScreenStat
 #define TAG_PSS_UNK_96 0x96
 #define TAG_PSS_UNK_A0 0xA0
 
+u8 GetMonHiddenPowerType(struct Pokemon *mon);
+
 #endif // GUARD_POKEMON_SUMMARY_SCREEN_H

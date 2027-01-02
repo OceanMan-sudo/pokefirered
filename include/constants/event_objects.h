@@ -233,7 +233,9 @@
 #define OBJ_EVENT_GFX_EXPERT_M 221
 #define OBJ_EVENT_GFX_KINDLER 222 // own palette in the special slot: only on maps with no other special-slot sprite
 #define OBJ_EVENT_GFX_PORYGON_PAVILION 223 // the same PORYGON as 153 for the BATTLE PAVILION, in a slot no caller uses
-#define NUM_OBJ_EVENT_GFX     224
+#define OBJ_EVENT_GFX_PROF_IVY 224 // Seven Island house, HIDDEN POWER; own palette in the special slot, no reflection
+#define OBJ_EVENT_GFX_MAGIKARP_SALESMAN 225 // Route 4 POKeMON CENTER; own palette in the special slot, no reflection
+#define NUM_OBJ_EVENT_GFX     226
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
