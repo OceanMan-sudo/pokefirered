@@ -18,10 +18,10 @@
 - Found in the test and fixed: worn down to 1 HP in one hit, it still ate its SITRUS BERRY after "It can't fight any longer!". A worn-down boss no longer uses a healing berry (`src/battle_util.c`). The SITRUS BERRY was changed the same day from 30 HP to a quarter of max HP (owner), about 68 HP for MEWTWO.
 - Debug menu: LEGENDARY > MEWTWO.
 
-## CERULEAN CAVE (nothing changed yet)
+## CERULEAN CAVE (items done, wild tables to come)
 - It opens when CELIO gets the SAPPHIRE (`FLAG_HIDE_CERULEAN_CAVE_GUARD`), as in FireRed.
 - **Wild tables:** the owner fills in blank tables himself (given to him 1 January). Claude's levels: 1F 52-56, 2F 54-58, B1F 56-62; surfing 50-58; ROCK SMASH 50-58; OLD ROD 30-35, GOOD ROD 40-45, SUPER ROD 45-55. One shared water table for 1F and B1F and one ROCK SMASH table for all three floors were suggested.
-- **Items:** Claude suggested swapping only the MAX ELIXIR (1F) and PP UP (2F); he hasn't answered.
+- **Items (owner, built 1 January 2027):** 1F MAX ELIXIR (25, 5) is now a WIDE LENS, 2F PP UP (9, 18) a GOLD CAP, both with new flags, so they are there on a save that took the old item. The rest stays. Picked up in an emulator.
 
 ## As they were before
 - All three were FireRed's own encounters at level 70: no boss fight (omniboost, worn down to 1 HP, then any ball), unlike the birds, the beasts, GROUDON, KYOGRE, RAYQUAZA and DEOXYS. They already share the song Second Dark Matter Battle (not yet reported as tested for LUGIA and HO-OH).

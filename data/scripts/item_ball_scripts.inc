@@ -377,8 +377,8 @@ VictoryRoad_3F_EventScript_ItemNugget::
 	finditem ITEM_NUGGET
 	end
 
-CeruleanCave_1F_EventScript_ItemMaxElixir::
-	finditem ITEM_MAX_ELIXIR
+CeruleanCave_1F_EventScript_ItemWideLens::
+	finditem ITEM_WIDE_LENS
 	end
 
 CeruleanCave_1F_EventScript_ItemNugget::
@@ -393,8 +393,8 @@ CeruleanCave_2F_EventScript_ItemFullRestore::
 	finditem ITEM_FULL_RESTORE
 	end
 
-CeruleanCave_2F_EventScript_ItemPPUp::
-	finditem ITEM_PP_UP
+CeruleanCave_2F_EventScript_ItemGoldCap::
+	finditem ITEM_GOLD_CAP
 	end
 
 CeruleanCave_2F_EventScript_ItemUltraBall::

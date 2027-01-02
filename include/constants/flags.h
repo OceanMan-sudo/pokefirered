@@ -796,8 +796,8 @@
 
 // Unused?
 #define FLAG_MEWTWO_FLEW_AWAY    0x300 // was FLAG_0x300: MEWTWO worn down but not caught; cleared by the Hall of Fame
-#define FLAG_0x301               0x301
-#define FLAG_0x302               0x302
+#define FLAG_ITEM_CERULEAN_CAVE_1F_WIDE_LENS 0x301 // was FLAG_0x301
+#define FLAG_ITEM_CERULEAN_CAVE_2F_GOLD_CAP  0x302 // was FLAG_0x302
 #define FLAG_0x303               0x303
 #define FLAG_0x304               0x304
 #define FLAG_0x305               0x305

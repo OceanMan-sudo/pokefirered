@@ -16,7 +16,7 @@ How: item ball, hidden, given or found (script), shop, Game Corner prize. A scri
 | EXPERT BELT | Celadon Park Rose Cottage (shop); Route 12 (given or found (script)) |
 | MUSCLE BAND | Celadon City Department Store 5F (shop); Victory Road 2F (item ball) |
 | WISE GLASSES | Celadon City Department Store 5F (shop); Rocket Hideout B2F (item ball) |
-| WIDE LENS | Route 5 Local Card Shop (given or found (script)) |
+| WIDE LENS | Cerulean Cave 1F (item ball); Route 5 Local Card Shop (given or found (script)) |
 | ROCKY HELMET | Celadon Park Rose Cottage (shop); Route 18 East Entrance 1F (given or found (script)) |
 | ASSAULT VEST | Celadon Park Rose Cottage (shop); Route 15 West Entrance 2F (given or found (script)) |
 | FAIRY FEATHER | Celadon City Condominiums Roof (item ball); Celadon City Game Corner Prize Room (Game Corner prize) |

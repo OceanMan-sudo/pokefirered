@@ -17,4 +17,4 @@ Seven items were nowhere else. Six are placed, in existing item balls that held 
 - **Left out (owner):** BLACK BELT, because the Dojo gives one (held by the prize POKeMON); RETRO MAIL.
 - **BATTLE PAVILION:** BUGSY's meeting place in Berry Forest is (11-15, 23), far from both herbs; no other challenge uses these maps.
 - Checked in an emulator: all six picked up with the old flag set, and gone afterwards.
-- Filler still in item balls, if more good items need a place: Celadon ETHER, Cerulean Cave MAX ELIXIR and PP UP, Lost Cave room 10 PP MAX, Rocket Warehouse PP UP, Ruby Path MAX ELIXIR and PP MAX, Pokemon Tower 4F and Power Plant ELIXIR, Rocket Hideout B4F MAX ETHER, S.S. Anne PP UP, Sevault Canyon MAX ELIXIR, Water Path ELIXIR.
+- Filler still in item balls, if more good items need a place: Celadon ETHER, Lost Cave room 10 PP MAX, Rocket Warehouse PP UP, Ruby Path MAX ELIXIR and PP MAX, Pokemon Tower 4F and Power Plant ELIXIR, Rocket Hideout B4F MAX ETHER, S.S. Anne PP UP, Sevault Canyon MAX ELIXIR, Water Path ELIXIR.

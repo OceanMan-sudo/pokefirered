@@ -54,8 +54,8 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CeruleanCave_1F_EventScript_ItemMaxElixir",
-      "flag": "FLAG_HIDE_CERULEAN_CAVE_1F_MAX_ELIXIR"
+      "script": "CeruleanCave_1F_EventScript_ItemWideLens",
+      "flag": "FLAG_ITEM_CERULEAN_CAVE_1F_WIDE_LENS"
     },
     {
       "type": "object",
