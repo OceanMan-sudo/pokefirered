@@ -8606,16 +8606,16 @@ static const struct TrainerMonItemCustomMoves sParty_EliteFourAgatha[] = {
     {
         .iv = 250,
         .lvl = 54,
-        .species = SPECIES_GENGAR,
+        .species = SPECIES_MAROWAK,
         .heldItem = ITEM_NONE,
-        .moves = {MOVE_SHADOW_BALL, MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_NIGHTMARE},
+        .moves = {MOVE_SHADOW_PUNCH, MOVE_DOUBLE_EDGE, MOVE_IRON_HEAD, MOVE_ICY_WIND},
     },
     {
         .iv = 250,
         .lvl = 53,
-        .species = SPECIES_CROBAT,
+        .species = SPECIES_PARASECT,
         .heldItem = ITEM_NONE,
-        .moves = {MOVE_CONFUSE_RAY, MOVE_POISON_FANG, MOVE_STEEL_WING, MOVE_SHADOW_BALL},
+        .moves = {MOVE_SHADOW_CLAW, MOVE_SEED_BOMB, MOVE_X_SCISSOR, MOVE_SPORE},
     },
     {
         .iv = 250,

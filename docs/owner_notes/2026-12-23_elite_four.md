@@ -16,8 +16,8 @@ He took Multiscale, Outrage and the Dragon Fang off Lance's Dragonite after the 
 |  | Hitmonchan 52 (Iron Fist) | Ice Punch, Fire Punch, Thunder Punch, Sky Uppercut |
 |  | Hitmonlee 52 (Reckless) | Blaze Kick, Double Edge, Hi Jump Kick, Focus Energy |
 |  | Machamp 54 (No Guard, Muscle Band) | Dynamic Punch, Bulk Up, Earthquake, Mega Kick |
-| AGATHA | Gengar 54 (Levitate) | Shadow Ball, Hypnosis, Dream Eater, Nightmare |
-|  | Crobat 53 (Inner Focus) | Confuse Ray, Poison Fang, Steel Wing, Shadow Ball |
+| AGATHA | Marowak 54 (Rock Head) (2 January 2027, was Gengar) | Shadow Punch, Double Edge, Iron Head, Icy Wind |
+|  | Parasect 53 (Effect Spore) (2 January 2027, was Crobat) | Shadow Claw, Seed Bomb, X Scissor, Spore |
 |  | Arbok 53 (Intimidate) | Egg Bomb, Slam, Poison Jab, Earthquake |
 |  | Misdreavus 55 (Levitate, Spell Tag) | Shadow Ball, Perish Song, Mean Look, Thunderbolt |
 |  | Gengar 56 (Levitate, Life Orb) | Shadow Ball, Dazzle Gleam, Will O Wisp, Mean Look |
