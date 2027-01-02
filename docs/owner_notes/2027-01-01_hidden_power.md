@@ -24,3 +24,6 @@ Swap to FAIRY and FIGHTING, UNOWN before the POKeMON in the party, held item ret
 
 ## Same day
 The MAGIKARP salesman (Route 4 POKeMON CENTER) has the owner's sprite.
+
+## Open: her character (owner asked 1 January 2027 whether she is true to the anime)
+Lab, research and BROCK are accurate (BROCK cleaned and cooked there, "Poké Ball Peril"). The absent-minded daydreaming is Claude's reading of "dreamy", not something the sources show: there she is a capable, hands-on researcher who swims with a GYARADOS. Offered him a rewrite along those lines; change nothing until he chooses.
