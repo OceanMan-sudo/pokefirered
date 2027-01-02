@@ -11,14 +11,18 @@ Status: **the five visits and the door guard are built and tested by the owner (
 2. The rival's lines: he is the one challenging.
 3. The CHAMPION's room is empty. The player walks to the rival's old spot, faces down, and the rival comes in and walks up to battle. If possible the splash is flipped, with the rival at the bottom.
 4. OAK reflects on it having been a good match, then asks the player to follow him to the HALL OF FAME.
-5. Winning a second time unlocks at least one more thing (not said what), so it needs a flag.
+5. Winning a second time unlocks MT. SILVER, probably through an OAK scene after the win. Nothing in the League's lines hints at it; discussed after the League.
+
+**Owner's answers (1 January, late):** no last level rise after five wins, as far as he is concerned it was dropped ("not sure it's needed"). Claude drafts the dialogue. Dialogue and sequence come first, the teams after.
+
+**Draft:** the Claude doc ["Elite Four rematches: dialogue and sequence"](https://claude.ai/artifact/FfGdUGM3WEK6DpbkoPUFq3). He edits it there; **read it again before building**. It has a full version for the first rematch and short intros for later ones, so the game must know whether the title has been defended before.
 
 **Claude's findings (read in the files, not tried in the game) and suggestions, not approved yet:**
 - The rematch intros exist but are nearly the first-time lines. The defeat and after-battle lines have no rematch version at all: LANCE's still says the rival is "the real CHAMPION", the rival's mourns his "reign". The HALL OF FAME's OAK also says "new LEAGUE CHAMPION".
 - The rematch teams' class is CHAMPION, so the battle would announce the rival as CHAMPION. He needs another class; the champion song, splash, prize money and backdrop are picked by that class and must be kept (`battle_setup.c`, `pokemon.c`, `battle_bg.c`, `battle_main.c`, quest log).
 - Room: the rival's old spot is (6, 8); he can wait out of sight in the entrance corridor and stop at (6, 9). OAK's walk in and the walk out need new paths.
 - Splash flip looks possible: swap rows, sides and the banner's two colour sets, for this battle only.
-- Item 5: a variable counting title defences (`VAR_0x40C8` is the next free one) instead of a flag, so it also serves the level rise after five. The game's own Hall of Fame count includes wins from before the rework.
+- Item 5: one variable (`VAR_0x40C8` is the next free one): has the title been defended. It picks the first or later lines and can open MT. SILVER. The game's own Hall of Fame count includes wins from before the rework.
 
 ## Built (28 December)
 - Dialogue: the owner's edited version of the [Claude doc](https://claude.ai/artifact/41KLrUC66azteBAGSKUUr2). Lines Claude had to add: the guard's "until CELIO on ONE ISLAND gets his NETWORK MACHINE linked up with HOENN", CLAIR's "Well? Shall I teach DRACO METEOR to one of your dragons?" and "Which dragon will it be?", "Take the CHARMANDER?" for the rival's gift, and Four Island's old woman now says LORELEI "spends more time at home these days" (was "has gone back").
