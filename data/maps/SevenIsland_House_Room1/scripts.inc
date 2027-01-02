@@ -80,38 +80,40 @@ SevenIsland_House_Room1_EventScript_ChooseMon_1:
 	case 0, SevenIsland_House_Room1_EventScript_ChooseMon_6
 # 47 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	case 1, SevenIsland_House_Room1_EventScript_ChooseMon_7
-# 50 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 53 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	case 2, SevenIsland_House_Room1_EventScript_ChooseMon_8
-SevenIsland_House_Room1_EventScript_ChooseMon_4:
-# 54 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	message SevenIsland_House_Room1_Text_WhichType
-# 55 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	waitmessage
 # 56 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	special Ivy_PushTypeList
-# 57 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	dynmultistack 28, 0, FALSE, 6, FALSE, TYPE_FIGHTING, DYN_MULTICHOICE_CB_NONE
-# 58 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	compare VAR_RESULT, 0
-	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseMon_10
-# 58 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	compare VAR_RESULT, NUMBER_OF_MON_TYPES
-	goto_if_ge SevenIsland_House_Room1_EventScript_ChooseMon_10
-SevenIsland_House_Room1_EventScript_ChooseMon_9:
+	case 4, SevenIsland_House_Room1_EventScript_ChooseMon_9
+SevenIsland_House_Room1_EventScript_ChooseMon_4:
+# 59 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	message SevenIsland_House_Room1_Text_WhichType
+# 60 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	waitmessage
 # 61 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	copyvar VAR_TEMP_2, VAR_RESULT
+	special Ivy_PushTypeList
 # 62 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	copyvar VAR_0x8005, VAR_TEMP_1
+	dynmultistack 28, 0, FALSE, 6, FALSE, TYPE_FIGHTING, DYN_MULTICHOICE_CB_NONE
 # 63 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseMon_11
+# 63 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	compare VAR_RESULT, NUMBER_OF_MON_TYPES
+	goto_if_ge SevenIsland_House_Room1_EventScript_ChooseMon_11
+SevenIsland_House_Room1_EventScript_ChooseMon_10:
+# 66 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	copyvar VAR_TEMP_2, VAR_RESULT
+# 67 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	copyvar VAR_0x8005, VAR_TEMP_1
+# 68 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	copyvar VAR_0x8006, VAR_TEMP_2
-# 64 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 69 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	specialvar VAR_RESULT, Ivy_BufferChosenType
-# 65 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	compare VAR_RESULT, TRUE
-	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseMon_15
 # 70 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_4
-# 71 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseMon_18
+# 75 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_6
+# 76 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown
 	return
 
@@ -129,188 +131,213 @@ SevenIsland_House_Room1_EventScript_ChooseMon_6:
 
 SevenIsland_House_Room1_EventScript_ChooseMon_7:
 # 48 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_1
+	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_1, MSGBOX_YESNO
 # 49 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	goto SevenIsland_House_Room1_EventScript_ChooseMon
+	compare VAR_RESULT, NO
+	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseMon_15
 	goto SevenIsland_House_Room1_EventScript_ChooseMon_4
 
 SevenIsland_House_Room1_EventScript_ChooseMon_8:
-# 51 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_2
-# 52 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 54 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_3
+# 55 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_ChooseMon
 	goto SevenIsland_House_Room1_EventScript_ChooseMon_4
 
-SevenIsland_House_Room1_EventScript_ChooseMon_10:
-# 59 "data/maps/SevenIsland_House_Room1/scripts.pory"
+SevenIsland_House_Room1_EventScript_ChooseMon_9:
+# 57 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_4
+	goto SevenIsland_House_Room1_EventScript_ChooseMon_4
+
+SevenIsland_House_Room1_EventScript_ChooseMon_11:
+# 64 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_Declined
-	goto SevenIsland_House_Room1_EventScript_ChooseMon_9
+	goto SevenIsland_House_Room1_EventScript_ChooseMon_10
 
 SevenIsland_House_Room1_EventScript_ChooseMon_15:
-# 66 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_3
-# 67 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 50 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_2
+# 51 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	goto SevenIsland_House_Room1_EventScript_ChooseMon
+	goto SevenIsland_House_Room1_EventScript_ChooseMon_4
+
+SevenIsland_House_Room1_EventScript_ChooseMon_18:
+# 71 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	msgbox SevenIsland_House_Room1_EventScript_ChooseMon_Text_5
+# 72 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	release
 	end
 
 
 SevenIsland_House_Room1_EventScript_ChooseUnown::
-# 75 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 80 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	special ChoosePartyMon
-# 76 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 81 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	waitstate
-# 77 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 82 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	compare VAR_0x8004, PARTY_SIZE
 	goto_if_ge SevenIsland_House_Room1_EventScript_ChooseUnown_2
 SevenIsland_House_Room1_EventScript_ChooseUnown_1:
-# 80 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 85 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	copyvar VAR_0x8005, VAR_TEMP_1
-# 81 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 86 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	copyvar VAR_0x8006, VAR_TEMP_2
-# 82 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	specialvar VAR_RESULT, Ivy_CheckUnown
-# 83 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	switch VAR_RESULT
-# 84 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	case 0, SevenIsland_House_Room1_EventScript_ChooseUnown_6
 # 87 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	specialvar VAR_RESULT, Ivy_CheckUnown
+# 88 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	switch VAR_RESULT
+# 89 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	case 0, SevenIsland_House_Room1_EventScript_ChooseUnown_6
+# 92 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	case 1, SevenIsland_House_Room1_EventScript_ChooseUnown_7
-# 90 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 95 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	case 2, SevenIsland_House_Room1_EventScript_ChooseUnown_8
-# 94 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 99 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	case 3, SevenIsland_House_Room1_EventScript_ChooseUnown_9
-# 98 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 103 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	case 5, SevenIsland_House_Room1_EventScript_ChooseUnown_10
 SevenIsland_House_Room1_EventScript_ChooseUnown_4:
-# 104 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 109 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	specialvar VAR_RESULT, Ivy_CheckMon
-# 105 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 110 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	specialvar VAR_RESULT, Ivy_BufferChosenType
-# 106 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 111 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_5, MSGBOX_YESNO
-# 107 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 112 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseUnown_12
 SevenIsland_House_Room1_EventScript_ChooseUnown_11:
-# 110 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 115 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	specialvar VAR_RESULT, Ivy_Swap
-# 111 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 116 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseUnown_17
-# 116 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	copyvar VAR_TEMP_3, VAR_RESULT
-# 117 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_7
-# 118 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	closemessage
-# 119 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	playmoncry SPECIES_UNOWN, CRY_MODE_NORMAL
-# 120 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	waitmoncry
 # 121 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	playse SE_EXP_MAX
+	copyvar VAR_TEMP_3, VAR_RESULT
 # 122 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	waitse
+	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_7
 # 123 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_8
+	closemessage
 # 124 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	playmoncry SPECIES_UNOWN, CRY_MODE_NORMAL
+# 125 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	waitmoncry
+# 126 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	playse SE_EXP_MAX
+# 127 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	waitse
+# 128 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_8
+# 129 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	compare VAR_TEMP_3, 2
 	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseUnown_20
 SevenIsland_House_Room1_EventScript_ChooseUnown_19:
-# 127 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 132 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	compare VAR_MAP_SCENE_SEVEN_ISLAND_HOUSE_ROOM1, 1
 	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseUnown_23
-# 131 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 136 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_11
 SevenIsland_House_Room1_EventScript_ChooseUnown_22:
-# 133 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 138 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_End
 	return
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_2:
-# 78 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 83 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_Declined
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown_1
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_6:
-# 85 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 90 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_0
-# 86 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 91 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown_4
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_7:
-# 88 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 93 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_1
-# 89 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 94 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown_4
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_8:
-# 91 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 96 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_2
-# 92 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 97 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	release
 	end
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_9:
-# 95 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 100 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_3
-# 96 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 101 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	release
 	end
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_10:
-# 99 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 104 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_4, MSGBOX_YESNO
-# 100 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 105 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq SevenIsland_House_Room1_EventScript_ChooseUnown_14
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown_4
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_12:
-# 108 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 113 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_Declined
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown_11
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_14:
-# 101 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 106 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_Declined
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown_4
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_17:
-# 112 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 117 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_6
-# 113 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 118 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	release
 	end
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_20:
-# 125 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 130 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_9
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown_19
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_23:
-# 128 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 133 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	setvar VAR_MAP_SCENE_SEVEN_ISLAND_HOUSE_ROOM1, 2
-# 129 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 134 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_ChooseUnown_Text_10
 	goto SevenIsland_House_Room1_EventScript_ChooseUnown_22
 
 
 SevenIsland_House_Room1_EventScript_Declined::
-# 137 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 142 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	msgbox SevenIsland_House_Room1_EventScript_Declined_Text_0
-# 138 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 143 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	goto SevenIsland_House_Room1_EventScript_End
 	return
 
 
 SevenIsland_House_Room1_EventScript_End::
-# 142 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 147 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	closemessage
-# 143 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 148 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	release
+	end
+
+
+SevenIsland_House_Room1_EventScript_Photo::
+# 158 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	msgbox SevenIsland_House_Room1_EventScript_Photo_Text_0, MSGBOX_SIGN
+	end
+
+
+SevenIsland_House_Room1_EventScript_Bookshelf::
+# 163 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	msgbox SevenIsland_House_Room1_EventScript_Bookshelf_Text_0, MSGBOX_SIGN
 	end
 
 
@@ -380,89 +407,100 @@ SevenIsland_House_Room1_EventScript_ChooseMon_Text_0:
 
 SevenIsland_House_Room1_EventScript_ChooseMon_Text_1:
 # 48 "data/maps/SevenIsland_House_Room1/scripts.pory"
-	.string "{STR_VAR_1} doesn't know HIDDEN\n"
-	.string "POWER, so there's nothing for me\l"
-	.string "to change. Which other POKéMON?$"
+	.string "{STR_VAR_1} can't learn HIDDEN\n"
+	.string "POWER, at least not as it is now.\l"
+	.string "Shall we go ahead anyway?$"
 
 SevenIsland_House_Room1_EventScript_ChooseMon_Text_2:
-# 51 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 50 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	.string "Good thinking! Which other POKéMON?$"
+
+SevenIsland_House_Room1_EventScript_ChooseMon_Text_3:
+# 54 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "That's the only UNOWN you have with\n"
 	.string "you, and I'd need a second one to\l"
 	.string "study. Which other POKéMON?$"
 
-SevenIsland_House_Room1_EventScript_ChooseMon_Text_3:
-# 66 "data/maps/SevenIsland_House_Room1/scripts.pory"
+SevenIsland_House_Room1_EventScript_ChooseMon_Text_4:
+# 57 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	.string "{STR_VAR_1} doesn't know HIDDEN\n"
+	.string "POWER yet, but that's no problem!\l"
+	.string "The change will be ready when it\l"
+	.string "learns it.$"
+
+SevenIsland_House_Room1_EventScript_ChooseMon_Text_5:
+# 71 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "According to my notes, it's that\n"
 	.string "type already, and at full power.\l"
 	.string "There's nothing left for me to\l"
 	.string "improve!$"
 
-SevenIsland_House_Room1_EventScript_ChooseMon_Text_4:
-# 70 "data/maps/SevenIsland_House_Room1/scripts.pory"
+SevenIsland_House_Room1_EventScript_ChooseMon_Text_6:
+# 75 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "{STR_VAR_2}? Good choice!\p"
 	.string "Now, which UNOWN can I keep for my\n"
 	.string "research?$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_0:
-# 85 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 90 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "That's a fine POKéMON, but it isn't\n"
 	.string "an UNOWN. Which UNOWN can I keep?$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_1:
-# 88 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 93 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "That's the one we're changing! Which\n"
 	.string "other UNOWN can I keep?$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_2:
-# 91 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 96 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "This UNOWN is holding MAIL. Please\n"
 	.string "take it back first. I wouldn't want\l"
 	.string "your letter to get lost in my lab!$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_3:
-# 95 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 100 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "I can't accept that. Without this\n"
 	.string "UNOWN, you'd have no POKéMON left\l"
 	.string "that can battle.$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_4:
-# 99 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 104 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "Wait, look at its color! This UNOWN\n"
 	.string "is shiny. That's extremely rare.\l"
 	.string "Are you sure I can keep it?$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_5:
-# 106 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 111 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "So, I keep the UNOWN, and\n"
 	.string "{STR_VAR_1}'s HIDDEN POWER\l"
 	.string "becomes {STR_VAR_2}. Shall we\l"
 	.string "begin?$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_6:
-# 112 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 117 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "Your UNOWN is holding an item, but\n"
 	.string "there's no room for it in your\l"
 	.string "BAG. Please make some space first.$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_7:
-# 117 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 122 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "All right, UNOWN. Let's see what\n"
 	.string "you can do!$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_8:
-# 123 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 128 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "It worked! {STR_VAR_1}'s HIDDEN\n"
 	.string "POWER is {STR_VAR_2} now, and\l"
 	.string "at full power.$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_9:
-# 125 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 130 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "Your UNOWN was holding an item,\n"
 	.string "too: {STR_VAR_3}. I've put it\l"
 	.string "in your BAG.$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_10:
-# 129 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 134 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "Three assistants work at my lab, and\n"
 	.string "not one of us can cook or clean.\l"
 	.string "The place is a disaster!\p"
@@ -474,18 +512,44 @@ SevenIsland_House_Room1_EventScript_ChooseUnown_Text_10:
 	.string "don't know why…$"
 
 SevenIsland_House_Room1_EventScript_ChooseUnown_Text_11:
-# 131 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 136 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "Thank you, {PLAYER}! This UNOWN\n"
 	.string "will be a great help, and I'll\l"
 	.string "take good care of it.$"
 
 SevenIsland_House_Room1_EventScript_Declined_Text_0:
-# 137 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 142 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "That's all right. If you change\n"
 	.string "your mind, you know where to find\l"
 	.string "me!$"
 
+SevenIsland_House_Room1_EventScript_Photo_Text_0:
+# 158 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	.string "It's a photo of PROF. IVY and her\n"
+	.string "assistants at their lab on\l"
+	.string "VALENCIA ISLAND.\p"
+	.string "Everything in it is spotless…\p"
+	.string "…Wait, is that BROCK back there in\n"
+	.string "an apron?$"
+
+SevenIsland_House_Room1_EventScript_Bookshelf_Text_0:
+# 163 "data/maps/SevenIsland_House_Room1/scripts.pory"
+	.string "It's a travel guide to the ORANGE\n"
+	.string "ISLANDS.\p"
+	.string "PINKAN ISLAND: The berries here\n"
+	.string "turn any POKéMON that eats them\l"
+	.string "pink!\p"
+	.string "SUNBURST ISLAND: Home of fine\n"
+	.string "glass, and of a legendary ONIX\l"
+	.string "made of crystal.\p"
+	.string "PUMMELO ISLAND: Beat all of the\n"
+	.string "ORANGE CREW, then challenge their\l"
+	.string "leader, DRAKE, for the WINNER'S\l"
+	.string "TROPHY!\p"
+	.string "A photo of a boy and his PIKACHU\n"
+	.string "marks the last page.$"
+
 SevenIsland_House_Room1_Text_WhichType::
-# 147 "data/maps/SevenIsland_House_Room1/scripts.pory"
+# 152 "data/maps/SevenIsland_House_Room1/scripts.pory"
 	.string "{STR_VAR_1}'s HIDDEN POWER is\n"
 	.string "{STR_VAR_2} now. Change it to…$"

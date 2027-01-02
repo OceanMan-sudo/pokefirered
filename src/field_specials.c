@@ -2874,7 +2874,7 @@ u16 Ivy_CountUnown(void)
     return count;
 }
 
-// 0: an Egg, 1: doesn't know HIDDEN POWER, 2: the only UNOWN here, 3: fine.
+// 0: an Egg, 1: can't learn HIDDEN POWER from TM10, 2: the only UNOWN here, 3: fine, 4: fine but doesn't know it yet.
 // STR_VAR_1 = its name, STR_VAR_2 = its HIDDEN POWER's type now
 u16 Ivy_CheckMon(void)
 {
@@ -2892,7 +2892,7 @@ u16 Ivy_CheckMon(void)
             break;
     }
     if (i == MAX_MON_MOVES)
-        return 1;
+        return CanMonLearnTMHM(mon, ITEM_TM10 - ITEM_TM01) ? 4 : 1;
     if (GetMonData(mon, MON_DATA_SPECIES, NULL) == SPECIES_UNOWN && Ivy_CountUnown() == 1)
         return 2;
     return 3;

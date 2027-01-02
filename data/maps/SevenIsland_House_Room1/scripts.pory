@@ -45,11 +45,16 @@ script SevenIsland_House_Room1_EventScript_ChooseMon {
             msgbox(format("That's an EGG! Let's give it time to hatch first. Which other POKéMON?", 200))
             goto(SevenIsland_House_Room1_EventScript_ChooseMon)
         case 1:
-            msgbox(format("{STR_VAR_1} doesn't know HIDDEN POWER, so there's nothing for me to change. Which other POKéMON?", 200))
-            goto(SevenIsland_House_Room1_EventScript_ChooseMon)
+            msgbox(format("{STR_VAR_1} can't learn HIDDEN POWER, at least not as it is now. Shall we go ahead anyway?", 200), MSGBOX_YESNO)
+            if (var(VAR_RESULT) == NO) {
+                msgbox(format("Good thinking! Which other POKéMON?", 200))
+                goto(SevenIsland_House_Room1_EventScript_ChooseMon)
+            }
         case 2:
             msgbox(format("That's the only UNOWN you have with you, and I'd need a second one to study. Which other POKéMON?", 200))
             goto(SevenIsland_House_Room1_EventScript_ChooseMon)
+        case 4:
+            msgbox(format("{STR_VAR_1} doesn't know HIDDEN POWER yet, but that's no problem! The change will be ready when it learns it.", 200))
     }
     message(SevenIsland_House_Room1_Text_WhichType)
     waitmessage
@@ -146,4 +151,15 @@ script SevenIsland_House_Room1_EventScript_End {
 
 text SevenIsland_House_Room1_Text_WhichType {
     format("{STR_VAR_1}'s HIDDEN POWER is {STR_VAR_2} now. Change it to…", 200)
+}
+
+# Owner, 1 January 2027: BROCK in the photo, the ORANGE ISLANDS on the shelf
+script SevenIsland_House_Room1_EventScript_Photo {
+    msgbox(format("It's a photo of PROF. IVY and her assistants at their lab on VALENCIA ISLAND.\pEverything in it is spotless…\p…Wait, is that BROCK back there in an apron?", 200), MSGBOX_SIGN)
+    end
+}
+
+script SevenIsland_House_Room1_EventScript_Bookshelf {
+    msgbox(format("It's a travel guide to the ORANGE ISLANDS.\pPINKAN ISLAND: The berries here turn any POKéMON that eats them pink!\pSUNBURST ISLAND: Home of fine glass, and of a legendary ONIX made of crystal.\pPUMMELO ISLAND: Beat all of the ORANGE CREW, then challenge their leader, DRAKE, for the WINNER'S TROPHY!\pA photo of a boy and his PIKACHU marks the last page.", 200), MSGBOX_SIGN)
+    end
 }
